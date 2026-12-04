@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.john-chrysostom.homilies-on-ephesians.1860-migne-pg62.complete-greek-text-041a0f1c"
+edition_id = "edition.john-chrysostom.homilies-on-ephesians.1860-migne-pg62"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The historical Greek is public domain by 1860 publication. Migne Reading Room explicitly identifies its Greek and Latin source text as public domain. Its modern English is separately licensed, and is outside this Greek-only reading. The missing Greek column is separately transcribed from its public-domain printed facsimile."
+rights_jurisdiction = "United States"
+provenance = "Complete Greek PG 62 in the order checked against its sermon headings, independent Greek witness and English translation. Retains the historical printed text and the Reading Room’s lexical reading defects."
+retrieved = "2026-12-03"
+sha256 = "041a0f1c9efafa35c60560101b999256f819f38c4890712ba84534270ec3d305"
+byte_size = 910848
+path = "src/sources/works/john-chrysostom/homilies-on-ephesians/editions/1860-migne-pg62/artifacts/complete-greek-text-041a0f1c/source.txt"
+indexable = true
+derived_from = "artifact.john-chrysostom.homilies-on-ephesians.1860-migne-pg62.greek-column-transcriptions-989225c8"
+transformation = "Issue the Greek column-paragraph texts in the independently matched homily sequence, one original paragraph per line; preserve Greek words and punctuation, including internal line-breaking defects in the web transcription."
+encoding = "utf-8"

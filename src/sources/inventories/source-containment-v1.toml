@@ -418,6 +418,14 @@ whole = true
 locator = "cols. 307-438D"
 basis = "edition.jerome.commentariorum-in-epistolam-ad-galatas.vallarsi-migne-pl26-1845, 'Vallarsi text reprinted in Patrologia Latina 26'; its DCO artifact notes: 'Complete work ... covering PL 26, cols. 307-438D'."
 
+[[containers.constituents]]
+author = "Jerome"
+title = "Commentariorum in Epistolam ad Ephesios libri tres"
+work_id = "work.jerome.commentariorum-in-epistolam-ad-ephesios"
+whole = true
+locator = "Paris 1845, PL 26, cols. 439A–554D, PDF pp. 227–284."
+basis = "New work title and Prologus at https://archive.org/details/patrologiaecurs240unkngoog/page/n226/mode/1up. The final in incorruptione ends on n283, and n284 begins Titus. The existing complete Harvard Google Books PDF, artifact.jacques-paul-migne.patrologia-latina-volume-26.paris-1845.internet-archive-google-pdf-0d889bd6, controls the verified Ephesians segment."
+
 [[containers]]
 id = "work.jacques-paul-migne.patrologia-latina-volume-24"
 manifest_sha256 = "51fcd63172a480ce0e1de7d97474342b8acacad81550164396549fadec4ab828"
@@ -1074,7 +1082,7 @@ author = "John Chrysostom"
 title = "Homiliae in Epistulam ad Ephesios"
 work_id = "work.john-chrysostom.homilies-on-ephesians"
 whole = true
-basis = "Segment segment.john-chrysostom.homilies-on-ephesians.english-npnf13-ccel-web-2026-09-05.complete-commentary: 'Chrysostom's Ephesians argument and Homilies I-XXIV'."
+basis = "Segment segment.john-chrysostom.homilies-on-ephesians.english-npnf13-ccel-web-2026-09-05.complete-commentary: 'Chrysostom's Ephesians argument and Homilies I-XXIV'. The complete English Argument and Homilies I–XXIV finish at physical line 16475. J. H. Newman explicitly credits the Oxford Ephesians translation to William John Copeland. Gross Alexander revised the American NPNF volume."
 
 [[containers.constituents]]
 author = "John Chrysostom"
@@ -66439,7 +66447,7 @@ author = "Richard Challoner"
 title = "Annotations to the Rheims New Testament"
 work_id = "work.richard-challoner.new-testament-annotations"
 locator = "The Matthew verse notes in Gutenberg eBook 1581, between the Matthew and Mark title headings. Its Matthew segment identifies each physical paragraph. The Mark annotations have their own book segment. The John annotations have their own book segment. The Acts segment identifies every note paragraph across 28 chapters. The Romans segment spans every annotation across sixteen chapters. The First Corinthians segment spans all sixteen chapters. The Galatians segment spans all six chapters."
-basis = "All seventy-five specific notes have independent verse-number and lemma controls in the American Douay-Rheims edition. The Bible text and the notes have separate authorship. The 10 Mark notes have been checked against the numbered American edition across all 16 chapters. The Luke segment preserves all 29 printed annotations in 28 source paragraphs across the 24 chapters, including the cross-reference at 8:10. The 32 John notes have been checked against the numbered American edition across all 21 chapters. All 20 Acts notes have been checked against the independent verse-numbered American edition. All 51 Romans notes have been checked against the independent verse-numbered text. All 36 annotations, including the two at 11:27, have been checked against their separate numbered controls. The Second Corinthians constituent contains twelve physically bounded Challoner annotations, all checked against independent numbered controls for its thirteen chapters. All nine annotations, including the two distinct lemmata in one printed note paragraph at 3:19, have been checked against their separate numbered controls."
+basis = "All seventy-five specific notes have independent verse-number and lemma controls in the American Douay-Rheims edition. The Bible text and the notes have separate authorship. The 10 Mark notes have been checked against the numbered American edition across all 16 chapters. The Luke segment preserves all 29 printed annotations in 28 source paragraphs across the 24 chapters, including the cross-reference at 8:10. The 32 John notes have been checked against the numbered American edition across all 21 chapters. All 20 Acts notes have been checked against the independent verse-numbered American edition. All 51 Romans notes have been checked against the independent verse-numbered text. All 36 annotations, including the two at 11:27, have been checked against their separate numbered controls. The Second Corinthians constituent contains twelve physically bounded Challoner annotations, all checked against independent numbered controls for its thirteen chapters. All nine annotations, including the two distinct lemmata in one printed note paragraph at 3:19, have been checked against their separate numbered controls. Eight Ephesians annotations in the six-chapter constituent are independently verse-numbered and text-checked."
 
 [[containers]]
 id = "artifact.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-1895.harvard-google-pdf-d03c5ca0"
@@ -67967,3 +67975,40 @@ work_id = "work.bede.in-principium-genesis"
 whole = true
 locator = "PL 91, cols. 9–190. Paris 1850, one-based PDF pp. 7–97. Paris 1862, one-based PDF pp. 9–99."
 basis = "artifact.jacques-paul-migne.patrologia-latina-volume-91.1850-paris.ia-pdf-ca912e45 PL 91, Paris 1850, printed columns 9–190; one-based PDF pp. 7–97. Bede’s four books with the prefatory letter to Acca, ending above In Pentateuchum commentarii. https://archive.org/download/bim_early-english-books-1641-1700_1850_91/bim_early-english-books-1641-1700_1850_91.pdf#page=7 artifact.jacques-paul-migne.patrologia-latina-volume-91.1862-paris.ia-pdf-ed4485d6 PL 91, Paris 1862, printed columns 9–190; one-based PDF pp. 9–99. Bede’s four books with the prefatory letter to Acca, ending above In Pentateuchum commentarii. https://archive.org/download/patrologiaecur91mign/patrologiaecur91mign.pdf#page=9"
+
+[[containers]]
+id = "work.jacques-paul-migne.patrologia-graeca-volume-62"
+manifest_sha256 = "f3965145d07e96b4d68bc1414df33e997c17ccd09c8b249d64bd40049f11ad29"
+status = "partial"
+basis = "Physical title on archive n4, public-domain 1860 Paris volume with 793 PDF pages. Each admitted constituent is edition-bound and separately verified."
+unresolved = "Additional Pauline and attributed writings in this volume require their own constituent and authorship review."
+
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Homiliae XXIV in epistulam ad Ephesios"
+work_id = "work.john-chrysostom.homilies-on-ephesians"
+whole = true
+locator = "Greek cols. 9–176, PDF pp. 10–177 (archive n9–176), Paris 1860 only."
+basis = "The initial Greek work-title and hypothesis on n9 and the closing Greek col. 176 on n176 precede the separate Philippians prefatory material on n177. artifact.jacques-paul-migne.patrologia-graeca-volume-62.1860-paris.ia-pdf-775b1628. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1860_62/page/n176/mode/1up"
+
+[[containers]]
+id = "work.john-chrysostom.oxford-library-of-the-fathers-volume-five"
+manifest_sha256 = "83e1b9d64910b3aae391609838a07e49be898665bbbd948de72fac3fac88c9db"
+status = "resolved"
+basis = "The series title, work title, prefatory translator notice and complete contents identify both constituent works and their full limits in the University of Toronto copy. Editorial indices and publishing matter are distinguished. See https://archive.org/download/commentaryonepis00john/commentaryonepis00john.pdf."
+
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Commentarius in epistulam ad Galatas"
+work_id = "work.john-chrysostom.in-epistulam-ad-galatas-commentarius"
+whole = true
+locator = "Commentary on the Epistle to the Galatians, pp. 1–98, PDF pp. 21–118."
+basis = "The title, complete table of contents, prefatory translator notice (PDF p. 12), independent opening and closure identify this constituent. segment.john-chrysostom.in-epistulam-ad-galatas-commentarius.1840-oxford-parker.complete-constituent; artifact.john-chrysostom.oxford-library-of-the-fathers-volume-five.1840-oxford-parker.ia-pdf-7389d61c."
+
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Homiliae in Epistulam ad Ephesios"
+work_id = "work.john-chrysostom.homilies-on-ephesians"
+whole = true
+locator = "Homilies on the Epistle to the Ephesians, pp. 99–381, PDF pp. 119–401."
+basis = "The title, complete table of contents, prefatory translator notice (PDF p. 12), independent opening and closure identify this constituent. segment.john-chrysostom.homilies-on-ephesians.1840-oxford-parker.complete-constituent; artifact.john-chrysostom.oxford-library-of-the-fathers-volume-five.1840-oxford-parker.ia-pdf-7389d61c."

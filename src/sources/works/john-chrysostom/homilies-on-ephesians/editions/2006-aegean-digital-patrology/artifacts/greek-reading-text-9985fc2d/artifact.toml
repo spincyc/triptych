@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.john-chrysostom.homilies-on-ephesians.2006-aegean-digital-patrology.greek-reading-text-9985fc2d"
+edition_id = "edition.john-chrysostom.homilies-on-ephesians.2006-aegean-digital-patrology"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "University of the Aegean, Department of Cultural Technology and Communication (© 2006). The publisher permits free use with acknowledgement of source. Every PDF page retains the University, laboratory, project and permission notice."
+rights_jurisdiction = "United States"
+provenance = "Derived from the complete University of the Aegean edition with the original PDF retained."
+retrieved = "2026-12-03"
+sha256 = "9985fc2d0ad91a049820f5d76a3988ac961cd7e9a02dd5ef136a92ca61aaf1a8"
+byte_size = 935761
+path = "src/sources/works/john-chrysostom/homilies-on-ephesians/editions/2006-aegean-digital-patrology/artifacts/greek-reading-text-9985fc2d/source.txt"
+indexable = true
+derived_from = "artifact.john-chrysostom.homilies-on-ephesians.2006-aegean-digital-patrology.complete-greek-pdf-a9c877ed"
+transformation = "pdftotext -layout; remove the checked repeated footer, folio, blank lines and PG 62 column labels. Preserve Greek words and separate native headings from adjoining text. Preserve the defective numeral at VI and the printed abbreviations of doxologies."
+encoding = "utf-8"
