@@ -11,6 +11,82 @@ schema: 1
 fragment_register: src/sources/commentary/fragment-loci.yaml
 harvest_register: src/sources/commentary/book-commentary-audit.yaml
 witnesses:
+  basil-hexaemeron-greek:
+    author: Basil of Caesarea
+    title: Homiliae in Hexaemeron
+    edition: PG 29, Migne’s Greek, 1857
+    work_id: work.basil-of-caesarea.homiliae-in-hexaemeron
+    edition_id: edition.basil-of-caesarea.homiliae-in-hexaemeron.migne-pg-29-1857
+    artifact_id: artifact.basil-of-caesarea.homiliae-in-hexaemeron.migne-pg-29-1857.numbered-text-f50f7b21
+    language: grc
+    url: https://archive.org/details/bim_early-english-books-1641-1700_1857_29
+    rights: Greek text and apparatus of the historical 1857 Paris Patrologia Graeca 29, cols. 3–208. The printed text is
+      public domain in the United States. https://archive.org/details/bim_early-english-books-1641-1700_1857_29
+    tradition: Nine homilies expounding Genesis with particular attention to the Greek text. Latin-derived and Greek-derived
+      translations retain their identified direct source.
+  basil-hexaemeron-latin:
+    author: Basil of Caesarea
+    title: Homiliae in Hexaemeron
+    edition: Eustathius’s fifth-century Latin; PL 53 (1847)
+    work_id: work.basil-of-caesarea.homiliae-in-hexaemeron
+    edition_id: edition.basil-of-caesarea.homiliae-in-hexaemeron.eustathius-migne-pl-53
+    artifact_id: artifact.basil-of-caesarea.homiliae-in-hexaemeron.eustathius-migne-pl-53.numbered-text-6aafc167
+    language: la
+    url: https://archive.org/details/bim_early-english-books-1641-1700_1847_53
+    rights: Ancient Latin translation of Eustathius, printed Paris 1847; public domain in the United States by publication
+      date. https://archive.org/details/bim_early-english-books-1641-1700_1847_53
+    tradition: Nine homilies expounding Genesis with particular attention to the Greek text. Latin-derived and Greek-derived
+      translations retain their identified direct source.
+  basil-hexaemeron-jackson:
+    author: Basil of Caesarea
+    title: Homiliae in Hexaemeron
+    edition: Blomfield Jackson, NPNF 2.8 (1895)
+    work_id: work.basil-of-caesarea.homiliae-in-hexaemeron
+    edition_id: edition.basil-of-caesarea.homiliae-in-hexaemeron.1895-blomfield-jackson
+    artifact_id: artifact.basil-of-caesarea.homiliae-in-hexaemeron.1895-blomfield-jackson.numbered-text-5e7e293d
+    language: en
+    url: https://archive.org/details/cu31924103070102
+    rights: Public domain in the United States by publication date, New York 1895, Blomfield Jackson. https://archive.org/details/cu31924103070102
+    tradition: Nine homilies expounding Genesis with particular attention to the Greek text. Latin-derived and Greek-derived
+      translations retain their identified direct source.
+  basil-hexaemeron-sophia-greek:
+    author: Basil of Caesarea
+    title: Homiliae in Hexaemeron
+    edition: Sophia Scriptura, English from Greek (2026)
+    work_id: work.basil-of-caesarea.homiliae-in-hexaemeron
+    edition_id: edition.basil-of-caesarea.homiliae-in-hexaemeron.2026-sophia-scriptura-from-greek
+    artifact_id: artifact.basil-of-caesarea.homiliae-in-hexaemeron.2026-sophia-scriptura-from-greek.numbered-text-c75440bb
+    language: en
+    url: https://sophiascriptura.com/fathers/basil-hexaemeron/
+    rights: Sophia Scriptura expressly dedicates this published English to the public domain under CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/
+      https://sophiascriptura.com/fathers/basil-hexaemeron/
+    tradition: Nine homilies expounding Genesis with particular attention to the Greek text. Latin-derived and Greek-derived
+      translations retain their identified direct source.
+  basil-hexaemeron-sophia-latin:
+    author: Basil of Caesarea
+    title: Homiliae in Hexaemeron
+    edition: Sophia Scriptura, English from Eustathius (2026)
+    work_id: work.basil-of-caesarea.homiliae-in-hexaemeron
+    edition_id: edition.basil-of-caesarea.homiliae-in-hexaemeron.2026-sophia-scriptura-from-eustathius
+    artifact_id: artifact.basil-of-caesarea.homiliae-in-hexaemeron.2026-sophia-scriptura-from-eustathius.numbered-text-e9bb827b
+    language: en
+    url: https://sophiascriptura.com/fathers/eustathius-hexaemeron-metaphrasis/
+    rights: Sophia Scriptura expressly dedicates this published English to the public domain under CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/
+      https://sophiascriptura.com/fathers/eustathius-hexaemeron-metaphrasis/
+    tradition: Nine homilies expounding Genesis with particular attention to the Greek text. Latin-derived and Greek-derived
+      translations retain their identified direct source.
+  basil-hexaemeron-wroot:
+    author: Basil of Caesarea
+    title: Homiliae in Hexaemeron
+    edition: Wroot Press selections from Eustathius (2026)
+    work_id: work.basil-of-caesarea.homiliae-in-hexaemeron
+    edition_id: edition.basil-of-caesarea.homiliae-in-hexaemeron.2026-wroot-press-bereshit
+    artifact_id: artifact.basil-of-caesarea.homiliae-in-hexaemeron.2026-wroot-press-bereshit.numbered-text-bde95b26
+    language: en
+    url: https://bereshit.wrootpress.com/persons/basil/
+    rights: Wroot Press, Bereshit / In Principio, CC BY 4.0. https://bereshit.wrootpress.com/colophon/ https://creativecommons.org/licenses/by/4.0/
+    tradition: Nine homilies expounding Genesis with particular attention to the Greek text. Latin-derived and Greek-derived
+      translations retain their identified direct source.
   augustine-literal-genesis-latin:
     author: Augustine of Hippo
     title: De Genesi ad litteram
@@ -1036,6 +1112,45 @@ witnesses:
 books:
   Gen:
     witnesses:
+    - id: basil-hexaemeron-greek
+      status: text-inspected
+      locator: Homily and section 2.1
+      url: https://archive.org/details/bim_early-english-books-1641-1700_1857_29
+      evidence: Explanation of invisible and unformed, the two adjectives in Swete. PG 29, PG 29:28b–29c, 1857 copy, one-based
+        facsimile pp. 412–413. https://archive.org/download/bim_early-english-books-1641-1700_1857_29/bim_early-english-books-1641-1700_1857_29.pdf#page=412
+    - id: basil-hexaemeron-latin
+      status: text-inspected
+      locator: Homily and section 2.1
+      url: https://archive.org/details/bim_early-english-books-1641-1700_1847_53
+      evidence: Explanation of invisible and unformed, the two adjectives in Swete. PL 53, 1847 copy. Printed running text,
+        one-based facsimile pp. 442–442. https://archive.org/download/bim_early-english-books-1641-1700_1847_53/bim_early-english-books-1641-1700_1847_53.pdf#page=442
+    - id: basil-hexaemeron-jackson
+      status: text-inspected
+      locator: Homily and section 2.1
+      url: https://archive.org/details/cu31924103070102
+      evidence: Explanation of invisible and unformed, the two adjectives in Swete. Blomfield Jackson, NPNF II.8 (1895),
+        pp. 58–59; Cornell PDF pp. 146–147. https://archive.org/download/cu31924103070102/cu31924103070102.pdf#page=146
+    - id: basil-hexaemeron-sophia-greek
+      status: text-inspected
+      locator: Homily and section 2.1
+      url: https://sophiascriptura.com/fathers/basil-hexaemeron/
+      evidence: 'Explanation of invisible and unformed, the two adjectives in Swete. Translation: Translated by Claude from
+        the Greek of Migne''s Patrologia Graeca 29 (scan OCR, corrections logged; lines lost in the scan marked …), then
+        compared section by section with the public-domain English of NPNF² 8 (Jackson, 1895); differences checked against
+        the Greek. Publisher locator PG 29:28b–29c. https://sophiascriptura.com/fathers/basil-hexaemeron/2-1/#p-2-1'
+    - id: basil-hexaemeron-sophia-latin
+      status: text-inspected
+      locator: Homily and section 2.1
+      url: https://sophiascriptura.com/fathers/eustathius-hexaemeron-metaphrasis/
+      evidence: 'Explanation of invisible and unformed, the two adjectives in Swete. Translation: Translated by Claude from
+        the Latin of the staged edition (digital text; corrections logged). No public-domain English translation exists and
+        no FOTC volume covers this work, so each batch was re-read against the Latin. Publisher locator PL 53:880a. https://sophiascriptura.com/fathers/eustathius-hexaemeron-metaphrasis/2-1/#p-2-1'
+    - id: basil-hexaemeron-wroot
+      status: text-inspected
+      locator: Homily and section 2.2
+      url: https://bereshit.wrootpress.com/persons/basil/
+      evidence: Rejection of interpreting the invisible and unformed earth as uncreated matter. Fresh draft (Claude), approved
+        by Wilson Pruitt · cc-by. PL 53, col. 880C. https://bereshit.wrootpress.com/witnesses/basil-hex-2-2-materia/
     - id: augustine-literal-genesis-latin
       status: text-inspected
       locator: Book and chapter 1.18

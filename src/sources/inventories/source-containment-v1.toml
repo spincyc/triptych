@@ -715,6 +715,15 @@ basis = "Segment segment.basil-of-caesarea.homilia-in-psalmum-33.1860-migne-pg29
 # Containers: collected works of Aquinas and Bonaventure
 # ---------------------------------------------------------------------------
 
+[[containers.constituents]]
+author = "Basil of Caesarea"
+title = "Homiliae in Hexaemeron"
+work_id = "work.basil-of-caesarea.homiliae-in-hexaemeron"
+whole = true
+locator = "edition.jacques-paul-migne.patrologia-graeca-volume-29.1857-paris, one-based PDF pp. 400–502."
+basis = "The volume identifies this work as Nine homilies on the Hexaemeron. Edition-specific constituent checked in the identified historical facsimile artifact.jacques-paul-migne.patrologia-graeca-volume-29.1857-paris.ia-pdf-d51d585b; exact bytes and opening/closure are registered in this work’s segment. https://archive.org/download/bim_early-english-books-1641-1700_1857_29/bim_early-english-books-1641-1700_1857_29.pdf#page=502"
+
+
 [[containers]]
 id = "work.thomas-aquinas.opera-editio-altera-veneta-tomus-3"
 manifest_sha256 = "231cbb47f1878df5d99fc44de0eb67f9ae6f08cbc5c9bcbad5ce3b26c35b59a1"
@@ -1283,7 +1292,9 @@ author = "Basil the Great"
 title = "Homiliae in Hexaemeron"
 work_id = "work.basil-of-caesarea.homiliae-in-hexaemeron"
 whole = true
-basis = "Description; the Hexaemeron fragments in src/sources/commentary/fragment-loci.yaml."
+basis = "Description; the Hexaemeron fragments in src/sources/commentary/fragment-loci.yaml. Edition-specific constituent checked in the identified historical facsimile artifact.nicene-and-post-nicene-fathers.series-2-volume-8.new-york-1895.ia-pdf-b4a0b7b1; exact bytes and opening/closure are registered in this work’s segment. https://archive.org/download/cu31924103070102/cu31924103070102.pdf#page=195"
+locator = " Also checked edition.nicene-and-post-nicene-fathers.series-2-volume-8.new-york-1895, one-based PDF pp. 140–195."
+
 
 [[containers.constituents]]
 author = "Basil of Caesarea"
@@ -67916,3 +67927,18 @@ work_id = "work.augustine.de-genesi-ad-litteram"
 whole = true
 locator = "Paris collected edition, series 1845, Augustine Opera III 1841, PL 34 cols. 245–486; one-based PDF pp. 128–248."
 basis = "The volume identifies this work as De Genesi ad litteram libri duodecim. The separate work title and opening follow the Admonitio. The twelfth book’s authorial closing precedes the notice of Locutiones. https://archive.org/download/patrologiaecurs226unkngoog/patrologiaecurs226unkngoog.pdf#page=248"
+
+[[containers]]
+id = "work.jacques-paul-migne.patrologia-latina-volume-53"
+manifest_sha256 = "d3bef61ecbbc2e1725ff8abb447e8f7d8b70ea612d263a0004ea1b2888228c5c"
+status = "partial"
+basis = "Historical authentic bound volume and the complete constituent checked in the specified edition. https://archive.org/download/bim_early-english-books-1641-1700_1847_53/bim_early-english-books-1641-1700_1847_53.pdf"
+unresolved = "Other constituents have not been audited here."
+
+[[containers.constituents]]
+author = "Basil of Caesarea"
+title = "Nine homilies on the Hexaemeron in Eustathius’s Latin version"
+work_id = "work.basil-of-caesarea.homiliae-in-hexaemeron"
+whole = true
+locator = "edition.jacques-paul-migne.patrologia-latina-volume-53.1847-paris, one-based PDF pp. 436–485."
+basis = "Edition-specific constituent checked in the identified historical facsimile artifact.jacques-paul-migne.patrologia-latina-volume-53.1847-paris.ia-pdf-ce18be83; exact bytes and opening/closure are registered in this work’s segment. https://archive.org/download/bim_early-english-books-1641-1700_1847_53/bim_early-english-books-1641-1700_1847_53.pdf#page=485"
