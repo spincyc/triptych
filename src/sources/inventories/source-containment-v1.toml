@@ -66345,14 +66345,14 @@ unresolved = "Restricted conference periodical issue; its individual newsletter 
 id = "work.english-college-of-douay.douay-rheims-bible"
 manifest_sha256 = "33a0a06dd333ec0a2105e8904a7383b02cfeddcd7c3149f102704a6b95fa0dbc"
 status = "partial"
-basis = "The Gutenberg 1581 edition of this work (artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.gutenberg-text-7d10da78) distinguishes the Douay-Rheims Scripture from the accompanying annotations. The annotations from Genesis through the Second Book of Kings (2 Samuel) are separately registered under Richard Challoner."
-unresolved = "This entry identifies the annotations in the first ten books. Later books and the original-spelling appendix material are outside this review."
+basis = "The Gutenberg 1581 edition of this work (artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.gutenberg-text-7d10da78) distinguishes the Douay-Rheims Scripture from the accompanying annotations. The annotations from Genesis through the Second Book of Kings (2 Samuel), and those on Amos and Jonah, are separately registered under Richard Challoner."
+unresolved = "This entry identifies the annotations in the first ten books and the books of Amos and Jonah. Other books and the original-spelling appendix material are outside this review."
 
 [[containers.constituents]]
 author = "Richard Challoner"
 title = "Annotations to the Douay Old Testament"
 work_id = "work.richard-challoner.old-testament-annotations"
-locator = "The verse notes from Genesis through the end of the Second Book of Kings, before the Third Book of Kings in eBook 1581. The ten book segments identify the physical lines."
+locator = "The verse notes in Genesis through the end of the Second Book of Kings, plus Amos and Jonah, in eBook 1581. The book-specific segments identify the physical lines."
 basis = "The numbered verses in the original delivery and the separately numbered notes of the American edition identify these as commentary. The holder’s edition record identifies the mixed-printing electronic witness."
 
 [[containers]]
@@ -67461,6 +67461,14 @@ whole = true
 locator = "1845 Paris only; 419B–500A, PDF pp. 210–250 (archive leaves n209–249)."
 basis = "artifact.jacques-paul-migne.patrologia-latina-volume-14.1845-paris.ia-pdf-b7dddf04 (SHA-256 b7dddf04dda771f1b2e56b1863341d5648dacd1785d15812fdd646ed7902260c). Both books and all 187 numbered sections are present. The following printed introduction is separately titled for De Isaac. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_14/page/n209/mode/1up https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_14/page/n249/mode/1up"
 
+[[containers.constituents]]
+author = "Ambrose of Milan"
+title = "De paradiso"
+work_id = "work.ambrose.de-paradiso"
+whole = true
+locator = "Paris, 1845, cols. 275–314 (PDF pp. 138–157). Paris, 1882, cols. 291–332 (PDF pp. 146–166)."
+basis = "The opening and final sections were checked in both physical printings. The editorial notice for De Cain et Abel follows the closing paragraph on the last page of each range."
+
 [[containers]]
 id = "work.gaudentius-of-brescia.tractatus"
 manifest_sha256 = "f7cb041e8951b415cd0624d7c5e716e6fc9b2f2a5c08bc3423d5e33c0d47c24c"
@@ -67620,3 +67628,49 @@ title = "Sermo XXI"
 whole = true
 locator = "PL 20, cols. 997–1002, facsimile PDF pp. 86–88."
 basis = "Printed bounds and the complete Latin text are registered at passage.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20.21. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_20/page/n500/mode/1up"
+
+[[containers]]
+id = "work.ambrose.opera-csel-32-1"
+manifest_sha256 = "d6596a4233927ed400a1af5912694985b4c3270f03640b207abdf4ea5eedf05c"
+status = "partial"
+basis = "The first fascicle and the bound volume have separate title pages and pagination. Each work listed here has checked physical boundaries."
+unresolved = "The table of contents includes other treatises. The later treatises beginning with De Abraham appear only in the bound volume."
+
+[[containers.constituents]]
+author = "Ambrose of Milan"
+title = "De paradiso"
+work_id = "work.ambrose.de-paradiso"
+whole = true
+locator = "Printed pp. 263–336. The first fascicle (1896) occupies PDF pp. 272–345 in both registered copies. The 1897 binding occupies PDF pp. 354–427."
+basis = "The work title and sigla precede the biblical lemma and sections 1–77. De Cain et Abel begins on the next leaf. https://archive.org/download/csel-32-1/AMBROSIUS%20CSEL%2032%2C%201%20%281897%29.pdf#page=354 https://archive.org/download/corpusscriptoru00wissgoog/corpusscriptoru00wissgoog.pdf#page=272"
+
+[[containers.constituents]]
+author = "Ambrose of Milan"
+title = "De Cain et Abel"
+work_id = "work.ambrose.de-cain-et-abel"
+whole = true
+locator = "Printed pp. 337–409. First fascicle (1896), PDF pp. 346–418; bound 1897 volume, PDF pp. 428–500."
+basis = "Work title, sigla, I.1–47 and II.1–38 in each issue. The 1897 text starts on PDF p. 430, and II starts on p. 468. artifact.ambrose.opera-csel-32-1.1897-schenkl.ia-pdf-b00db374 artifact.ambrose.opera-csel-32-1.1896-schenkl-fascicle-1.ia-pdf-34f12c93 https://archive.org/download/csel-32-1/AMBROSIUS%20CSEL%2032%2C%201%20%281897%29.pdf#page=430 https://archive.org/download/corpusscriptoru00wissgoog/corpusscriptoru00wissgoog.pdf#page=348"
+
+[[containers]]
+id = "work.john-j-savage.fathers-of-the-church-42"
+manifest_sha256 = "d2f89c34792cdb0868a1c3e83a078ae09c861fdddfd8cff44f4a3785547d5477"
+status = "partial"
+basis = "The original volume collects Savage’s translations of Hexameron, Paradise, and Cain and Abel. Each registered row identifies the boundaries of a translation."
+unresolved = "Constituent coverage is being checked against the three titles on the printed title page."
+
+[[containers.constituents]]
+author = "Ambrose of Milan"
+title = "Paradise"
+work_id = "work.ambrose.de-paradiso"
+whole = true
+locator = "Original New York edition, pp. 287–356 (PDF pp. 303–372)."
+basis = "The English text and translator’s footnotes follow the fifteen chapters to the end of section 77. https://archive.org/download/fathersofthechur027571mbp/fathersofthechur027571mbp.pdf#page=303"
+
+[[containers.constituents]]
+author = "Ambrose of Milan"
+title = "De Cain et Abel"
+work_id = "work.ambrose.de-cain-et-abel"
+whole = true
+locator = "Savage’s original 1961 edition, pp. 359–437; PDF pp. 375–453."
+basis = "Complete 85-section English, Book I printed pp. 359–400 and Book II pp. 401–437. artifact.john-j-savage.fathers-of-the-church-42.1961-new-york.ia-pdf-b9adc061 https://archive.org/download/fathersofthechur027571mbp/fathersofthechur027571mbp.pdf#page=375"

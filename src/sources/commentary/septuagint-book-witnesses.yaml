@@ -11,6 +11,72 @@ schema: 1
 fragment_register: src/sources/commentary/fragment-loci.yaml
 harvest_register: src/sources/commentary/book-commentary-audit.yaml
 witnesses:
+  ambrose-cain-abel-leipzig:
+    author: Ambrose of Milan
+    title: De Cain et Abel
+    edition: De Cain et Abel. Leipzig TEI after Schenkl, print-collated
+    work_id: work.ambrose.de-cain-et-abel
+    edition_id: edition.ambrose.de-cain-et-abel.2014-leipzig-schenkl-csel-32-1
+    artifact_id: artifact.ambrose.de-cain-et-abel.2014-leipzig-schenkl-csel-32-1.running-text-b947d250
+    language: la
+    url: https://archive.org/details/csel-32-1/page/n484/mode/1up
+    rights: CC BY-SA 4.0. https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0022/stoa021/stoa0022.stoa021.opp-lat1.xml
+    tradition: Ambrose’s Latin exegesis of the Greek-informed form of Genesis 4:7 in the Schenkl edition.
+  ambrose-cain-abel-savage-1961:
+    author: Ambrose of Milan
+    title: De Cain et Abel
+    edition: Cain and Abel. The Fathers of the Church 42
+    work_id: work.ambrose.de-cain-et-abel
+    edition_id: edition.ambrose.de-cain-et-abel.1961-savage
+    artifact_id: artifact.ambrose.de-cain-et-abel.1961-savage.running-text-15e429ae
+    language: en
+    url: https://archive.org/download/fathersofthechur027571mbp/fathersofthechur027571mbp.pdf#page=435
+    rights: Public domain in the United States, original 1961 issue. https://archive.org/download/fathersofthechur027571mbp/fathersofthechur027571mbp.pdf
+    tradition: John J. Savage’s English preserves the original 1961 printer’s divine rightly in II.18.
+  ambrose-cain-abel-hcf-savage:
+    author: Ambrose of Milan
+    title: De Cain et Abel
+    edition: Cain and Abel. Historical Christian Faith, corrected Savage transcription
+    work_id: work.ambrose.de-cain-et-abel
+    edition_id: edition.ambrose.de-cain-et-abel.2026-historical-christian-faith-savage
+    artifact_id: artifact.ambrose.de-cain-et-abel.2026-historical-christian-faith-savage.running-text-502a4921
+    language: en
+    url: https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/d35b8f0bdfabc0bd87fa13667c829c2393e26930/Ambrose%20of%20Milan/On%20Cain%20and%20Abel.html
+    rights: Public domain in the United States, revised electronic Savage. https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/d35b8f0bdfabc0bd87fa13667c829c2393e26930/Ambrose%20of%20Milan/On%20Cain%20and%20Abel.html
+    tradition: Historical Christian Faith’s credited revision of Savage corrects divine to divide in II.18.
+  ambrose-cain-abel-sophia:
+    author: Ambrose of Milan
+    title: De Cain et Abel
+    edition: On Cain and Abel. Sophia Scriptura
+    work_id: work.ambrose.de-cain-et-abel
+    edition_id: edition.ambrose.de-cain-et-abel.2026-sophia-scriptura-claude
+    artifact_id: artifact.ambrose.de-cain-et-abel.2026-sophia-scriptura-claude.running-text-84d438e6
+    language: en
+    url: https://sophiascriptura.com/fathers/ambrose-cain-abel/1-46/#p-2-18
+    rights: CC0, Sophia Scriptura. https://sophiascriptura.com/fathers/ambrose-cain-abel/
+    tradition: Sophia translated and checked against the 1961 edition, as reported by its publisher.
+  ambrose-cain-abel-hcf-chatgpt:
+    author: Ambrose of Milan
+    title: De Cain et Abel
+    edition: Two Books on Cain and Abel. Archived Historical Christian Faith translation
+    work_id: work.ambrose.de-cain-et-abel
+    edition_id: edition.ambrose.de-cain-et-abel.2024-historical-christian-faith-chatgpt
+    artifact_id: artifact.ambrose.de-cain-et-abel.2024-historical-christian-faith-chatgpt.running-text-5f375a54
+    language: en
+    url: https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/4981c707c301134f9fe6a0d0e8431dea640fd731/Ambrose%20of%20Milan/On%20Cain%20and%20Abel.html
+    rights: Public-domain declaration, archived HCF. https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/4981c707c301134f9fe6a0d0e8431dea640fd731/Ambrose%20of%20Milan/On%20Cain%20and%20Abel.html
+    tradition: Archived machine translation of the Migne text. The beginning of I.15 is untranslated.
+  ambrose-cain-abel-sabbatismus:
+    author: Ambrose of Milan
+    title: De Cain et Abel
+    edition: On Cain and Abel. Sabbatismus bilingual edition
+    work_id: work.ambrose.de-cain-et-abel
+    edition_id: edition.ambrose.de-cain-et-abel.2026-sabbatismus
+    artifact_id: artifact.ambrose.de-cain-et-abel.2026-sabbatismus.running-text-105d4d56
+    language: en
+    url: https://www.sabbatismus.com/en/san-ambrosio-de-milan/de-cain-et-abel/
+    rights: CC BY-SA 4.0, Sabbatismus. https://www.sabbatismus.com/en/san-ambrosio-de-milan/de-cain-et-abel/
+    tradition: Sabbatismus’s Migne-based translation lacks I.21.
   gaudentius-tractatus-latin:
     work_id: work.gaudentius-of-brescia.tractatus
     edition_id: edition.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20
@@ -662,6 +728,42 @@ witnesses:
 books:
   Gen:
     witnesses:
+    - id: ambrose-cain-abel-leipzig
+      status: text-inspected
+      locator: II.18 on Genesis 4:5–7
+      url: https://archive.org/details/csel-32-1/page/n484/mode/1up
+      evidence: The rebuke to Cain concerns his disposition in making the offering. The Greek distinction between correct
+        offering and correct division is addressed.
+    - id: ambrose-cain-abel-savage-1961
+      status: text-inspected
+      locator: II.18 on Genesis 4:5–7
+      url: https://archive.org/download/fathersofthechur027571mbp/fathersofthechur027571mbp.pdf#page=435
+      evidence: The rebuke to Cain concerns his disposition in making the offering. The dated original prints divine for
+        divide, whereas the later HCF text reads divide.
+    - id: ambrose-cain-abel-hcf-savage
+      status: text-inspected
+      locator: II.18 on Genesis 4:5–7
+      url: https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/d35b8f0bdfabc0bd87fa13667c829c2393e26930/Ambrose%20of%20Milan/On%20Cain%20and%20Abel.html
+      evidence: The rebuke to Cain concerns his disposition in making the offering. The Greek distinction between correct
+        offering and correct division is addressed.
+    - id: ambrose-cain-abel-sophia
+      status: text-inspected
+      locator: II.18 on Genesis 4:5–7
+      url: https://sophiascriptura.com/fathers/ambrose-cain-abel/1-46/#p-2-18
+      evidence: The rebuke to Cain concerns his disposition in making the offering. The Greek distinction between correct
+        offering and correct division is addressed.
+    - id: ambrose-cain-abel-hcf-chatgpt
+      status: text-inspected
+      locator: II.18 on Genesis 4:5–7
+      url: https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/4981c707c301134f9fe6a0d0e8431dea640fd731/Ambrose%20of%20Milan/On%20Cain%20and%20Abel.html
+      evidence: The rebuke to Cain concerns his disposition in making the offering. The Greek distinction between correct
+        offering and correct division is addressed.
+    - id: ambrose-cain-abel-sabbatismus
+      status: text-inspected
+      locator: II.18 on Genesis 4:5–7
+      url: https://www.sabbatismus.com/en/san-ambrosio-de-milan/de-cain-et-abel/
+      evidence: The rebuke to Cain concerns his disposition in making the offering. The Greek distinction between correct
+        offering and correct division is addressed.
     - id: ambrose-abraham-migne-1845
       status: text-inspected
       locator: I.3.16, Melchizedek and Abraham, PL 14 col. 427
