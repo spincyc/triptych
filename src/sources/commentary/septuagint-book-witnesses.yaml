@@ -11,6 +11,31 @@ schema: 1
 fragment_register: src/sources/commentary/fragment-loci.yaml
 harvest_register: src/sources/commentary/book-commentary-audit.yaml
 witnesses:
+  bede-in-principium-genesis-latin:
+    author: Bede
+    title: In principium Genesis
+    edition: Migne, PL 91, Paris 1850; checked with the 1862 reprint
+    work_id: work.bede.in-principium-genesis
+    edition_id: edition.bede.in-principium-genesis.latin-migne-pl-91
+    artifact_id: artifact.bede.in-principium-genesis.latin-migne-pl-91.bede-genesis-latin-text-dac5a6e2
+    language: la
+    url: https://archive.org/download/bim_early-english-books-1641-1700_1850_91/bim_early-english-books-1641-1700_1850_91.pdf
+    rights: Historical public-domain Latin print.
+    tradition: Bede’s Latin commentary compares Hebrew, older Latin and the Seventy. The Greek links identify particular
+      readings checked in Swete.
+  bede-in-principium-genesis-hcf:
+    author: Bede
+    title: In principium Genesis
+    edition: Historical Christian Faith, ChatGPT English (June 2024)
+    work_id: work.bede.in-principium-genesis
+    edition_id: edition.bede.in-principium-genesis.2024-historical-christian-faith-chatgpt
+    artifact_id: artifact.bede.in-principium-genesis.2024-historical-christian-faith-chatgpt.lemma-text-ea70b18c
+    language: en
+    url: https://github.com/HistoricalChristianFaith/Writings-Database/blob/d02d8dd426aaa9cee31fb4db113c0900a4986575/Bede/Commentary%20on%20Genesis.html
+    rights: Historical Christian Faith declares all works in its Writings-Database public domain. This is its own 2024
+      ChatGPT translation of Bede, identified by the first published byline. https://github.com/HistoricalChristianFaith/Writings-Database/blob/6b755a2d17e0a935177b4291bc69d7e9a895e334/README.md
+    tradition: Bede’s Latin commentary compares Hebrew, older Latin and the Seventy. The Greek links identify particular
+      readings checked in Swete.
   basil-hexaemeron-greek:
     author: Basil of Caesarea
     title: Homiliae in Hexaemeron
@@ -1112,6 +1137,22 @@ witnesses:
 books:
   Gen:
     witnesses:
+    - id: bede-in-principium-genesis-latin
+      status: text-inspected
+      locator: Bede I.7, Genesis 1:8.
+      url: https://archive.org/download/bim_early-english-books-1641-1700_1850_91/bim_early-english-books-1641-1700_1850_91.pdf
+      evidence: Bede explicitly discusses the addition “and God saw that it was good” on the second day, which he says is
+        absent from the Hebrew. Swete places the clause after naming the firmament; the Clementine Genesis 1:8 omits it.
+        Bede, 1.7. PL 91 (Paris 1850), one-based facsimile pp. 11–12; the independent 1862 impression has the passage on
+        pp. 13–14. https://archive.org/download/bim_early-english-books-1641-1700_1850_91/bim_early-english-books-1641-1700_1850_91.pdf#page=11
+    - id: bede-in-principium-genesis-hcf
+      status: text-inspected
+      locator: Bede I.7, Genesis 1:8.
+      url: https://github.com/HistoricalChristianFaith/Writings-Database/blob/d02d8dd426aaa9cee31fb4db113c0900a4986575/Bede/Commentary%20on%20Genesis.html
+      evidence: Bede explicitly discusses the addition “and God saw that it was good” on the second day, which he says is
+        absent from the Hebrew. Swete places the clause after naming the firmament; the Clementine Genesis 1:8 omits it.
+        Historical Christian Faith, June 15, 2024, explicitly credited to ChatGPT. Complete corresponding prose in the named
+        June edition. 16–16 of its text paragraphs including the work title and prefatory heading. https://github.com/HistoricalChristianFaith/Writings-Database/blob/d02d8dd426aaa9cee31fb4db113c0900a4986575/Bede/Commentary%20on%20Genesis.html
     - id: basil-hexaemeron-greek
       status: text-inspected
       locator: Homily and section 2.1

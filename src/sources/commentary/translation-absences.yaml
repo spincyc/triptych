@@ -234,31 +234,7 @@ absences:
 
 
 
-- work_id: work.bede.in-principium-genesis
-  language: en
-  finding: in-copyright
-  checked_on: 2026-08-01
-  reason: >-
-    Calvin B. Kendall's Bede: On Genesis, in the Translated Texts for Historians
-    series (Liverpool University Press, 2008), is the first English translation.
-    Carmen S. Hardin's partial rendering appears in the 2010 Ancient Christian
-    Texts Genesis volume. Both are in copyright.
-  nineteenth_century: >-
-    None, and the title page of the only candidate settles it. J. A. Giles's The
-    Complete Works of Venerable Bede, twelve volumes (London: Whittaker,
-    1843-44), is "accompanied by a new translation of the HISTORICAL works":
-    the scriptural commentaries occupy the later volumes in Latin only. Bede's
-    Genesis commentary had no English rendering at all before 2008.
-  aliases_searched:
-  - In principium Genesis
-  - In Genesim
-  - Hexaemeron
-  - On Genesis
-  - On the Six Days of Creation
-  - Beda Venerabilis
-  - Patrologia Latina 91
-  - The Complete Works of Venerable Bede
-  overturned_by: A HathiTrust full-text hit inside the Giles volumes.
+
 
 
 
@@ -420,6 +396,16 @@ absences:
 # English is a real offer to a reader and not a duplicate: Healey's Jacobean
 # City of God and Dods's Victorian one are two different books.
 also_found:
+- work_id: work.bede.in-principium-genesis
+  language: en
+  finding: separate-published-translation
+  checked_on: '2026-12-03'
+  note: Historical Christian Faith’s public-domain, ChatGPT-credited translation is complete in its June 2024 delivery;
+    nine independent Wroot Press CC BY 4.0 selections are also held. Eight are approved by Wilson Pruitt and the ninth
+    awaits approval. Calvin B. Kendall’s complete 2008 version and Carmen S. Hardin’s Book I in the 2010 Ancient Christian
+    Texts volume are distinct copyrighted translations and remain bibliographic controls. J. A. Giles’s nineteenth-century
+    Genesis is Latin. https://github.com/HistoricalChristianFaith/Writings-Database/blob/d02d8dd426aaa9cee31fb4db113c0900a4986575/Bede/Commentary%20on%20Genesis.html
+    https://bereshit.wrootpress.com/persons/bede/ https://www.ivpress.com/commentaries-on-genesis-1-3-ebook https://utpdistribution.com/9781846310881/bede-on-genesis/
 - work_id: work.augustine.de-genesi-ad-litteram
   language: en
   finding: separate-published-translation

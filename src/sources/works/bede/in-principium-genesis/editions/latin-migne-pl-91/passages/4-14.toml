@@ -5,15 +5,10 @@ edition_id = "edition.bede.in-principium-genesis.latin-migne-pl-91"
 artifact_id = "artifact.bede.in-principium-genesis.latin-migne-pl-91.bede-genesis-latin-text-dac5a6e2"
 artifact_sha256 = "dac5a6e2b5845552a4e47eb0a633f32ba3ef4dfae06d967b1991c05561cfe667"
 locus = "4.14"
-states = ["cataloged", "acquired", "inspected"]
-context = "One lemma of Bede's commentary with the exposition Migne prints under it, in 1 paragraph."
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Bede, 4.14. PL 91 (Paris 1850), one-based facsimile pp. 81–81; the independent 1862 impression has the passage on pp. 83–83. https://archive.org/download/bim_early-english-books-1641-1700_1850_91/bim_early-english-books-1641-1700_1850_91.pdf#page=81"
 physical_line_ranges = [[317, 317]]
-text = """
-In illo die pepigit Dominus foedus cum Abram, dicens: Semini tuo dabo terram hanc, a fluvio Aegypti usque ad fluvium magnum Euphraten. Fluvium Aegypti, hoc est Nilum, non dicit magnum sed parvum, qui dividit inter Aegyptum et Palaestinam, ubi est civitas Rinocorura. Pepigit ergo Dominus foedus cum Abram in die illo, quo ei hostias animantium et avium obtulerat; illud nimirum foedus, ut ipse ac semen ejus Domino vota orationum ac victimarum fideli semper corde offerret; et Dominus ipsi ac semini ejus terram Chanaan perpetuo possidendam donaret.\
-"""
-transcription_segments = [
-  { line = 317, text = """
-In illo die pepigit Dominus foedus cum Abram, dicens: Semini tuo dabo terram hanc, a fluvio Aegypti usque ad fluvium magnum Euphraten. Fluvium Aegypti, hoc est Nilum, non dicit magnum sed parvum, qui dividit inter Aegyptum et Palaestinam, ubi est civitas Rinocorura. Pepigit ergo Dominus foedus cum Abram in die illo, quo ei hostias animantium et avium obtulerat; illud nimirum foedus, ut ipse ac semen ejus Domino vota orationum ac victimarum fideli semper corde offerret; et Dominus ipsi ac semini ejus terram Chanaan perpetuo possidendam donaret.\
-""" },
-]
-notes = "Acquired 2026-08-01 for the Genesis catena from the hashed Latin Wikisource export named above, fetched with curl and transcribed by a tracked script with no model anywhere in the path. Held in Latin only. Inspected against the transcription, not collated against Migne's printed column."
+text = "In illo die pepigit Dominus foedus cum Abram, dicens: Semini tuo dabo terram hanc, a fluvio Aegypti usque ad fluvium magnum Euphraten. Fluvium Aegypti, hoc est Nilum, non dicit magnum sed parvum, qui dividit inter Aegyptum et Palaestinam, ubi est civitas Rinocorura. Pepigit ergo Dominus foedus cum Abram in die illo, quo ei hostias animantium et avium obtulerat; illud nimirum foedus, ut ipse ac semen ejus Domino vota orationum ac victimarum fideli semper corde offerret; et Dominus ipsi ac semini ejus terram Chanaan perpetuo possidendam donaret."
+transcription_segments = [{"line" = 317, "text" = "In illo die pepigit Dominus foedus cum Abram, dicens: Semini tuo dabo terram hanc, a fluvio Aegypti usque ad fluvium magnum Euphraten. Fluvium Aegypti, hoc est Nilum, non dicit magnum sed parvum, qui dividit inter Aegyptum et Palaestinam, ubi est civitas Rinocorura. Pepigit ergo Dominus foedus cum Abram in die illo, quo ei hostias animantium et avium obtulerat; illud nimirum foedus, ut ipse ac semen ejus Domino vota orationum ac victimarum fideli semper corde offerret; et Dominus ipsi ac semini ejus terram Chanaan perpetuo possidendam donaret."}]
+notes = "Text of the identified Latin digital witness, checked for passage identity and boundaries against the 1850 and 1862 printed impressions. The keyed spelling and punctuation are retained, including occasional transcription errors. https://archive.org/download/patrologiaecur91mign/patrologiaecur91mign.pdf#page=83"
+verified_on = "2026-12-03"
