@@ -282,6 +282,30 @@ class TestExpression(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "invalid unit roster"):
             self.evaluate()
 
+    def test_external_whole_source_distinguishes_verified_bytes_from_cold_delivery(self):
+        payload = self.body.read_bytes()
+        self.body.unlink()
+        entry = {"path": "full.txt", "sha256": self.row["sha256"], "bytes": len(payload),
+                 "kind": "source-evidence", "media_type": "application/pdf"}
+        with (self.root / "artifact.toml").open("a") as manifest:
+            manifest.write(f'byte_size={len(payload)}\nmedia_type="application/pdf"\n')
+        with patch.object(queue._artifact_store, "known_external", return_value=entry):
+            cached = queue._artifact_store.cache_path(self.root, entry)
+            self.assertEqual(self.evaluate()["delivery_state"], "declared-unhydrated")
+            self.assertFalse(cached.exists())
+            cached.parent.mkdir(parents=True)
+            cached.write_bytes(payload)
+            self.assertEqual(self.evaluate()["delivery_state"], "local-bytes-verified")
+            cached.write_bytes(b"corrupt")
+            with self.assertRaises(ValueError):
+                self.evaluate()
+            cached.unlink()
+            entry["bytes"] += 1
+            with self.assertRaisesRegex(ValueError, "delivery differs"):
+                self.evaluate()
+        with self.assertRaises(FileNotFoundError):
+            self.evaluate()
+
     def test_stale_or_foreign_bytes_and_binding_fail_closed(self):
         self.non[self.preface]["passage_sha256"] = "0" * 64
         with self.assertRaisesRegex(ValueError, "stale"):

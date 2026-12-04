@@ -19,6 +19,7 @@ from datetime import date
 from pathlib import Path
 from urllib.parse import quote
 
+import _artifact_store
 import _canon
 import _catena
 import _catena_audit
@@ -214,10 +215,24 @@ def expression_progress(root, row, library, edges, non_exegetical, native_review
         language = edition["language"]
         if codes.get(language, language) not in languages:
             raise ValueError(f"{eid}: original language is not established by its work")
+    delivery_state = None
     if manifest["storage"] == "tracked":
-        with (root / manifest["path"]).open("rb") as artifact:
-            if hashlib.file_digest(artifact, "sha256").hexdigest() != digest:
-                raise ValueError(f"{eid}: tracked whole-expression bytes differ")
+        path = root / manifest["path"]
+        delivery = _artifact_store.known_external(root, manifest["path"])
+        if delivery is None:
+            with path.open("rb") as artifact:
+                if hashlib.file_digest(artifact, "sha256").hexdigest() != digest:
+                    raise ValueError(f"{eid}: tracked whole-expression bytes differ")
+        else:
+            if (delivery["kind"] != "source-evidence" or delivery["sha256"] != digest
+                    or delivery["bytes"] != manifest["byte_size"]
+                    or delivery["media_type"] != manifest["media_type"]):
+                raise ValueError(f"{eid}: external whole-expression delivery differs from its artifact")
+            if path.exists() or _artifact_store.cache_path(root, delivery).exists():
+                _artifact_store.resolve(root, manifest["path"], fetch=False)
+                delivery_state = "local-bytes-verified"
+            else:
+                delivery_state = "declared-unhydrated"
     elif not manifest.get("retrieved") or not manifest.get("source_url"):
         raise ValueError(f"{eid}: off-tree expression has no recorded retrieval and source")
     units = distinct_strings(row.get("units", []), "units")
@@ -312,6 +327,7 @@ def expression_progress(root, row, library, edges, non_exegetical, native_review
         **{key: row[key] for key in ("work_id", "edition_id", "role", "artifact_id", "sha256", "basis")},
         "language": edition["language"], "storage": manifest["storage"],
         "source": manifest.get("source_url") or manifest.get("path"),
+        **({"delivery_state": delivery_state} if delivery_state is not None else {}),
         "segment_id": row.get("segment_id"), "unit_basis": row.get("unit_basis"),
         **({"volumes": row["volumes"]} if volumes else {}),
         "units": units, "admitted": {u: [pid for pid, _ in ids if pid in edges] for u, ids in by_unit.items() if any(p in edges for p, _ in ids)},
