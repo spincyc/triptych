@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v20
+WORKFLOW_DIGEST: 81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64
+RUN_ID: 8c9751d023c6a0bb
+COMMIT: f5339c9335108b1bfe6d8c19cae0a4aa566cfb60
+STAGE: homily-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-13","proper":"liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent","provider":"claude","research_handoff":"none"}
+DOCUMENT_ROOT: src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"HOM-003","location":"src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/homily/10-homily.tex lines 98-99","problem":"The speech says that the centurion said \"Lord, I am not worthy\" \"because he did not think his house was fit for him to enter.\" In Mt 8:8 he says it of himself: \"Lord, I am not worthy that thou shouldst enter under my roof.\" The people are about to hear those words three times, and the next sentences argue from a person's unworthiness, John's and then ours.","required_result":"Report what he said. For example: \"A centurion said that when Christ offered to come to his house.\"","severity":"advisory"},{"id":"HOM-004","location":"src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/homily/10-homily.tex lines 89-93","problem":"\"Do that person a kindness before Christmas\" cannot be done by a listener whose offender has died or cannot be found, or whom it would be unsafe to approach. The wording addresses everyone present and leaves such a listener with nothing to do.","required_result":"Word the response so that everyone can do it. For example, add: \"If you cannot go to that person, pray for him.\"","severity":"advisory"},{"id":"HOM-005","location":"src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/homily/90-note.tex lines 30-39 and 63","problem":"The list of the preacher's own connections reads as complete and leaves out three. The Offertory's \"Thou hast forgiven\" is set beside Augustine's sentence on guilt and punishment (Sermo 171.3); Augustine's own comment on that verse is elsewhere. The Secret is set beside his question about Christ's goods (171.5). The Communion antiphon is set beside our unworthiness to receive Christ. A reader would take these for the Fathers' or the study's. The Bernard entry also gives no page for a long sermon; the study gives pp. 344 and 355, and the words used here are on p. 355.","required_result":"Add the three connections to the list, or whichever of them remain after revision. If Bernard stays, add \"p. 355\" to his entry.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

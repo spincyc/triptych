@@ -1,9 +1,9 @@
 schema: triptych-missal-commentary-corpus/v1
 status: ok
 lead_scope_counts:
-  eligible: 7113
+  eligible: 7122
   excluded: 18
-  unreviewed: 1928
+  unreviewed: 1919
 numbering: vulgate
 numbering_note: 'Psalm loci are vulgate numbering, not Hebrew, though the book names are modern:
   Psalms 24 is Ad te levavi. Every other book stands as its missal printed it, which is the
@@ -26278,8 +26278,8 @@ masses:
     title: Commentaria in Scripturam Sacram
     date: '1637'
     role: saintly
-    confidence: 0.1667
-    score: 8.0762
+    confidence: 1.0
+    score: 7.9583
     passages:
     - 1 Corinthians 1:3-1:9
     - 1 Thessalonians 3:12-4:2
@@ -26289,8 +26289,6 @@ masses:
     - Luke 21:25-21:28; 21:34-21:36
     - Mark 13:33-13:37
     - Matthew 24:37-24:44
-    - Psalms 24:1-24:3
-    - Psalms 24:4-24:5ab; 24:8-24:9; 24:10; 24:14
     - Psalms 84:13
     - Psalms 84:8
     - Romans 13:11-13:14a
@@ -26351,7 +26349,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 1.8236
+    score: 1.8111
     passages:
     - 1 Corinthians 1:3-1:9
     - 1 Thessalonians 3:12-4:2
@@ -26388,7 +26386,7 @@ masses:
     date: '1263'
     role: saintly
     confidence: 0.3333
-    score: 1.4843
+    score: 1.4806
     passages:
     - 1 Corinthians 1:3-1:9
     - 1 Thessalonians 3:12-4:2
@@ -26411,7 +26409,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 1.4313
+    score: 1.4115
     passages:
     - 1 Corinthians 1:3-1:9
     - 1 Thessalonians 3:12-4:2
@@ -27886,7 +27884,7 @@ masses:
     date: '1637'
     role: saintly
     confidence: 1.0
-    score: 10.0048
+    score: 9.9958
     passages:
     - 2 Peter 3:8-3:14
     - Baruch 4:36
@@ -28056,7 +28054,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 1.3695
+    score: 1.3616
     passages:
     - Baruch 5:1-5:9
     - Baruch 5:5
@@ -28119,7 +28117,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.9445
+    score: 0.939
     passages:
     - 2 Peter 3:8-3:14
     - Baruch 4:36
@@ -28403,7 +28401,7 @@ masses:
     date: '1637'
     role: saintly
     confidence: 1.0
-    score: 2.7714
+    score: 2.7625
     passages:
     - Isaiah 35:1-35:10
     - Isaiah 35:4
@@ -28502,7 +28500,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.6056
+    score: 0.6
     passages:
     - Isaiah 35:1-35:10
     - Isaiah 35:4
@@ -29690,7 +29688,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.7689
+    score: 0.7648
     passages:
     - 1 Thessalonians 5:16-5:24
     - Isaiah 35:1-35:6a; 35:10
@@ -29956,13 +29954,12 @@ masses:
     date: '1637'
     role: saintly
     confidence: 1.0
-    score: 3.1214
+    score: 3.0625
     passages:
     - Isaiah 35:4
     - Isaiah 38:3
     - Jeremiah 31:10
     - Matthew 21:23-21:27
-    - Psalms 24:4-24:5ab; 24:6-24:7bc; 24:8-24:9
     - Psalms 84:8
   - work_id: work.augustine.enarrationes-in-psalmos
     author: Augustine of Hippo
@@ -30074,20 +30071,6 @@ masses:
     - Psalms 24:4-24:5ab; 24:6-24:7bc; 24:8-24:9
     - Psalms 84:8
   - work_id: null
-    author: Walafrid Strabo
-    title: Glossa ordinaria
-    date: '849'
-    role: saintly
-    confidence: 0.3333
-    score: 0.5014
-    passages:
-    - Isaiah 35:4
-    - Isaiah 38:3
-    - Jeremiah 31:10
-    - Matthew 21:23-21:27
-    - Psalms 105:4-105:5
-    - Psalms 84:8
-  - work_id: null
     author: Hilary of Poitiers
     title: Commentarius in Matthaeum
     date: '367'
@@ -30106,6 +30089,20 @@ masses:
     passages:
     - Psalms 105:4-105:5
     - Psalms 24:4-24:5ab; 24:6-24:7bc; 24:8-24:9
+    - Psalms 84:8
+  - work_id: null
+    author: Walafrid Strabo
+    title: Glossa ordinaria
+    date: '849'
+    role: saintly
+    confidence: 0.3333
+    score: 0.4958
+    passages:
+    - Isaiah 35:4
+    - Isaiah 38:3
+    - Jeremiah 31:10
+    - Matthew 21:23-21:27
+    - Psalms 105:4-105:5
     - Psalms 84:8
   - work_id: null
     author: Jerome
@@ -30143,7 +30140,7 @@ masses:
     date: '420'
     role: church-father
     confidence: 0.5
-    score: 0.2736
+    score: 0.2667
     passages:
     - Psalms 105:4-105:5
     - Psalms 24:4-24:5ab; 24:6-24:7bc; 24:8-24:9
@@ -30165,7 +30162,7 @@ masses:
     date: '1274'
     role: doctor
     confidence: 1.0
-    score: 0.2588
+    score: 0.2526
     passages:
     - Psalms 24:4-24:5ab; 24:6-24:7bc; 24:8-24:9
     - Psalms 84:8
@@ -30624,7 +30621,7 @@ masses:
     date: '1637'
     role: saintly
     confidence: 1.0
-    score: 5.3214
+    score: 5.3125
     passages:
     - 1 Corinthians 4:5
     - Habakkuk 2:3
@@ -30735,7 +30732,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 0.6913
+    score: 0.6835
     passages:
     - 1 Corinthians 4:5
     - Habakkuk 2:3
@@ -31659,7 +31656,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.2936
+    score: 0.2853
     passages:
     - Hebrews 10:37
     - Luke 1:5-1:25
@@ -31926,7 +31923,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.3603
+    score: 0.3519
     passages:
     - Isaiah 11:1; 40:5
     - Luke 1:26-1:38
@@ -32145,7 +32142,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.3103
+    score: 0.3019
     passages:
     - Isaiah 7:14; 8:10
     - Luke 1:39-1:45
@@ -32322,7 +32319,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.2103
+    score: 0.2019
     passages:
     - Luke 1:46-1:56
     - Luke 1:46; 1:49
@@ -32409,12 +32406,11 @@ masses:
     date: '1637'
     role: saintly
     confidence: 1.0
-    score: 3.25
+    score: 3.2
     passages:
     - Isaiah 9:5
     - Luke 1:57-1:66
     - Malachi 3:1-3:4; 3:23-3:24
-    - Psalms 24:4-24:5ab; 24:8-24:9; 24:10; 24:14
     - Revelation 3:20
   - work_id: work.augustine.enarrationes-in-psalmos
     author: Augustine of Hippo
@@ -32799,7 +32795,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.2333
+    score: 0.225
     passages:
     - 2 Samuel 7:1-7:5; 7:8b-7:12; 7:14a; 7:16
     - Luke 1:67-1:79
@@ -33209,7 +33205,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.4277
+    score: 0.4235
     passages:
     - Hebrews 10:4-10:10
     - Hebrews 10:5; 10:7
@@ -35912,18 +35908,6 @@ masses:
     - Luke 2:22-2:35
     - Luke 2:32
   - work_id: null
-    author: Walafrid Strabo
-    title: Glossa ordinaria
-    date: '849'
-    role: saintly
-    confidence: 0.3333
-    score: 0.275
-    passages:
-    - Luke 1:78
-    - Luke 2:22-2:35
-    - Luke 2:32
-    - Psalms 95:1-95:2a; 95:2b-95:3; 95:5b-95:6
-  - work_id: null
     author: Theophylact of Ohrid
     title: Enarratio in Evangelium Lucae
     date: '1107'
@@ -35934,6 +35918,18 @@ masses:
     - Luke 1:78
     - Luke 2:22-2:35
     - Luke 2:32
+  - work_id: null
+    author: Walafrid Strabo
+    title: Glossa ordinaria
+    date: '849'
+    role: saintly
+    confidence: 0.3333
+    score: 0.2708
+    passages:
+    - Luke 1:78
+    - Luke 2:22-2:35
+    - Luke 2:32
+    - Psalms 95:1-95:2a; 95:2b-95:3; 95:5b-95:6
   passage_count: 6
 - calendar: postconciliar
   mass_key: christmas-december-30
@@ -52476,17 +52472,6 @@ masses:
     - Psalms 29:11
     - Psalms 50:3-50:4; 50:5-50:6a; 50:18-50:19
   - work_id: null
-    author: Cornelius a Lapide
-    title: Commentaria in Scripturam Sacram
-    date: '1637'
-    role: saintly
-    confidence: 1.0
-    score: 1.55
-    passages:
-    - Isaiah 58:1-58:9a
-    - Matthew 9:14-9:15
-    - Psalms 24:4
-  - work_id: null
     author: Cassiodorus
     title: Expositio Psalmorum
     date: '585'
@@ -52497,6 +52482,16 @@ masses:
     - Psalms 24:4
     - Psalms 29:11
     - Psalms 50:3-50:4; 50:5-50:6a; 50:18-50:19
+  - work_id: null
+    author: Cornelius a Lapide
+    title: Commentaria in Scripturam Sacram
+    date: '1637'
+    role: saintly
+    confidence: 1.0
+    score: 1.5
+    passages:
+    - Isaiah 58:1-58:9a
+    - Matthew 9:14-9:15
   - work_id: null
     author: Nicholas of Lyra
     title: Postilla litteralis super totam Bibliam
@@ -54702,7 +54697,7 @@ masses:
     date: '1637'
     role: ecclesiastical-writer
     confidence: 1.0
-    score: 6.2167
+    score: 6.1667
     passages:
     - 1 Peter 3:18-3:22
     - Deuteronomy 26:4-26:10
@@ -54713,7 +54708,6 @@ masses:
     - Matthew 4:1-4:11
     - Matthew 4:4
     - Matthew 4:4b
-    - Psalms 24:4-24:5ab; 24:6-24:7bc; 24:8-24:9
     - Romans 10:8-10:13
     - Romans 5:12-5:19
     - Romans 5:12; 5:17-5:19
@@ -54992,14 +54986,13 @@ masses:
     title: Commentaria in Scripturam Sacram
     date: '1637'
     role: saintly
-    confidence: 0.1667
-    score: 3.3833
+    confidence: 1.0
+    score: 3.3333
     passages:
     - Ezekiel 18:21-18:28
     - Ezekiel 18:31
     - Ezekiel 33:11
     - Matthew 5:20-5:26
-    - Psalms 24:17-24:18
   - work_id: work.augustine.enarrationes-in-psalmos
     author: Augustine of Hippo
     title: Enarrationes in Psalmos
@@ -56118,13 +56111,12 @@ masses:
     title: Commentaria in Scripturam Sacram
     date: '1637'
     role: saintly
-    confidence: 0.1667
-    score: 2.25
+    confidence: 1.0
+    score: 2.2
     passages:
     - Joel 2:12-2:13
     - Jonah 3:1-3:10
     - Luke 11:29-11:32
-    - Psalms 24:6; 24:2; 24:22
   - work_id: null
     author: Cassiodorus
     title: Expositio Psalmorum
@@ -56334,9 +56326,9 @@ masses:
     author: Cornelius a Lapide
     title: Commentaria in Scripturam Sacram
     date: '1637'
-    role: saintly
-    confidence: 0.1667
-    score: 6.5333
+    role: ecclesiastical-writer
+    confidence: 1.0
+    score: 6.4833
     passages:
     - 2 Timothy 1:8b-1:10
     - Genesis 12:1-12:4a
@@ -56348,7 +56340,6 @@ masses:
     - Matthew 17:5
     - Philippians 3:17-4:1
     - Philippians 3:20-4:1
-    - Psalms 24:6; 24:2; 24:22
     - Romans 8:31b-8:34
   - work_id: work.augustine.enarrationes-in-psalmos
     author: Augustine of Hippo
@@ -57968,8 +57959,8 @@ masses:
     title: Commentaria in Scripturam Sacram
     date: '1637'
     role: saintly
-    confidence: 0.1667
-    score: 8.3333
+    confidence: 1.0
+    score: 8.2833
     passages:
     - 1 Corinthians 10:1-10:6; 10:10-10:12
     - 1 Corinthians 1:22-1:25
@@ -57986,7 +57977,6 @@ masses:
     - John 4:5-4:42
     - Luke 13:1-13:9
     - Matthew 4:17
-    - Psalms 24:15-24:16
     - Romans 5:1-5:2; 5:5-5:8
   - work_id: null
     author: Albert the Great
@@ -59285,14 +59275,13 @@ masses:
     date: '1637'
     role: saintly
     confidence: 1.0
-    score: 3.8833
+    score: 3.8333
     passages:
     - Daniel 3:25; 3:34-3:43
     - Exodus 17:1-17:7
     - Joel 2:12-2:13
     - John 4:5-4:42
     - Matthew 18:21-18:35
-    - Psalms 24:4bc-24:5ab; 24:6-24:7bc; 24:8-24:9
   - work_id: null
     author: Denis the Carthusian
     title: Enarrationes in universam Bibliam
@@ -64270,12 +64259,21 @@ masses:
     passages:
     - Luke 1:48
   - work_id: null
+    author: Bernard of Clairvaux
+    title: Homiliae super 'Missus est'
+    date: '1153'
+    role: doctor
+    confidence: 0.3333
+    score: 0.0667
+    passages:
+    - Luke 1:48
+  - work_id: null
     author: Walafrid Strabo
     title: Glossa ordinaria
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.0667
+    score: 0.0625
     passages:
     - Luke 1:48
   passage_count: 1
@@ -65287,7 +65285,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.44
+    score: 0.4359
     passages:
     - Isaiah 62:11-62:12
     - Luke 1:33
@@ -66172,7 +66170,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.4255
+    score: 0.4088
     passages:
     - Isaiah 49:1-49:6
     - John 1:6-1:7
@@ -66399,7 +66397,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.5517
+    score: 0.535
     passages:
     - 1 Peter 1:8-1:12
     - John 1:7
@@ -66702,7 +66700,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.44
+    score: 0.4359
     passages:
     - Isaiah 62:11-62:12
     - Luke 1:33
@@ -69674,7 +69672,7 @@ masses:
     date: '1637'
     role: saintly
     confidence: 1.0
-    score: 1.7381
+    score: 1.7292
     passages:
     - 2 Corinthians 3:15-4:1; 4:3-4:6
     - John 13:34
@@ -69819,7 +69817,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 0.3028
+    score: 0.2949
     passages:
     - 2 Corinthians 3:15-4:1; 4:3-4:6
     - Psalms 64:10abcd; 64:10e-64:11; 64:12-64:13
@@ -70105,11 +70103,10 @@ masses:
     date: '1637'
     role: saintly
     confidence: 1.0
-    score: 1.3833
+    score: 1.3333
     passages:
     - 2 Corinthians 3:4-3:11
     - Matthew 5:17-5:19
-    - Psalms 24:4b; 24:5a
   - work_id: null
     author: Albert the Great
     title: Super Matthaeum
@@ -72750,7 +72747,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.1667
-    score: 0.325
+    score: 0.3208
     passages:
     - Genesis 18:1-18:15
     - Luke 1:46-1:47; 1:48-1:49; 1:50; 1:53; 1:54-1:55
@@ -74193,7 +74190,7 @@ masses:
     date: '1637'
     role: ecclesiastical-writer
     confidence: 1.0
-    score: 2.2381
+    score: 2.2292
     passages:
     - Amos 9:11-9:15
     - Genesis 27:1-27:5; 27:15-27:29
@@ -74379,7 +74376,7 @@ masses:
     date: '849'
     role: ecclesiastical-writer
     confidence: 0.3333
-    score: 0.3324
+    score: 0.3269
     passages:
     - Amos 9:11-9:15
     - Genesis 27:1-27:5; 27:15-27:29
@@ -76628,7 +76625,7 @@ masses:
     date: '1637'
     role: saintly
     confidence: 1.0
-    score: 9.8214
+    score: 9.8125
     passages:
     - Amos 7:12-7:15
     - Colossians 1:15-1:20
@@ -76811,7 +76808,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 1.0562
+    score: 1.0484
     passages:
     - Colossians 1:15-1:20
     - John 6:56
@@ -76861,26 +76858,6 @@ masses:
     passages:
     - Deuteronomy 30:10-30:14
   - work_id: null
-    author: Walafrid Strabo
-    title: Glossa ordinaria
-    date: '849'
-    role: saintly
-    confidence: 0.3333
-    score: 0.9229
-    passages:
-    - Amos 7:12-7:15
-    - Deuteronomy 30:10-30:14
-    - Ephesians 1:17-1:18
-    - Ephesians 1:3-1:10
-    - Ephesians 1:3-1:14
-    - Isaiah 55:10-55:11
-    - John 6:56
-    - John 6:63c; 6:68c
-    - Psalms 16:15
-    - Psalms 68:14; 68:17; 68:30-68:31; 68:33-68:34; 68:36ab; 68:37
-    - Psalms 83:4-83:5
-    - Psalms 84:9ab-84:10; 84:11-84:12; 84:13-84:14
-  - work_id: null
     author: Theodoret of Cyrus
     title: Interpretatio in Psalmos
     date: '460'
@@ -76891,6 +76868,26 @@ masses:
     - Psalms 16:15
     - Psalms 18:8; 18:9; 18:10; 18:11
     - Psalms 64:10abcd; 64:10e-64:11; 64:12-64:13; 64:14
+    - Psalms 68:14; 68:17; 68:30-68:31; 68:33-68:34; 68:36ab; 68:37
+    - Psalms 83:4-83:5
+    - Psalms 84:9ab-84:10; 84:11-84:12; 84:13-84:14
+  - work_id: null
+    author: Walafrid Strabo
+    title: Glossa ordinaria
+    date: '849'
+    role: saintly
+    confidence: 0.3333
+    score: 0.9174
+    passages:
+    - Amos 7:12-7:15
+    - Deuteronomy 30:10-30:14
+    - Ephesians 1:17-1:18
+    - Ephesians 1:3-1:10
+    - Ephesians 1:3-1:14
+    - Isaiah 55:10-55:11
+    - John 6:56
+    - John 6:63c; 6:68c
+    - Psalms 16:15
     - Psalms 68:14; 68:17; 68:30-68:31; 68:33-68:34; 68:36ab; 68:37
     - Psalms 83:4-83:5
     - Psalms 84:9ab-84:10; 84:11-84:12; 84:13-84:14
@@ -79369,7 +79366,7 @@ masses:
     date: '1637'
     role: saintly
     confidence: 1.0
-    score: 2.6429
+    score: 2.6339
     passages:
     - Exodus 14:21-15:1
     - Exodus 15:8-15:9; 15:10; 15:12; 15:17
@@ -79532,18 +79529,6 @@ masses:
     passages:
     - Psalms 84:2-84:4; 84:5-84:6; 84:7-84:8
   - work_id: null
-    author: Denis the Carthusian
-    title: Enarrationes in omnes libros sacrae Scripturae
-    date: '1471'
-    role: saintly
-    confidence: 0.6667
-    score: 0.3167
-    passages:
-    - Exodus 14:21-15:1
-    - Exodus 15:8-15:9; 15:10; 15:12; 15:17
-    - John 14:23
-    - Psalms 84:2-84:4; 84:5-84:6; 84:7-84:8
-  - work_id: null
     author: Origen
     title: Homiliae in Exodum
     date: '254'
@@ -79564,6 +79549,18 @@ masses:
     - Exodus 14:21-15:1
     - Exodus 15:8-15:9; 15:10; 15:12; 15:17
     - Micah 7:14-7:15; 7:18-7:20
+  - work_id: null
+    author: Denis the Carthusian
+    title: Enarrationes in omnes libros sacrae Scripturae
+    date: '1471'
+    role: saintly
+    confidence: 0.6667
+    score: 0.3088
+    passages:
+    - Exodus 14:21-15:1
+    - Exodus 15:8-15:9; 15:10; 15:12; 15:17
+    - John 14:23
+    - Psalms 84:2-84:4; 84:5-84:6; 84:7-84:8
   - work_id: null
     author: Rabanus Maurus
     title: Commentaria in Exodum
@@ -82986,7 +82983,7 @@ masses:
     date: '1637'
     role: saintly
     confidence: 1.0
-    score: 9.4714
+    score: 9.4625
     passages:
     - 1 Kings 19:4-19:8
     - 1 Kings 19:9a; 19:11-19:13a
@@ -83175,7 +83172,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 1.4319
+    score: 1.4264
     passages:
     - 1 Kings 19:4-19:8
     - 1 Kings 19:9a; 19:11-19:13a
@@ -83220,7 +83217,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 1.3141
+    score: 1.3063
     passages:
     - Ephesians 4:30-5:2
     - Hebrews 11:1-11:2; 11:8-11:12
@@ -84897,7 +84894,7 @@ masses:
     date: '1637'
     role: saintly
     confidence: 0.1667
-    score: 1.5714
+    score: 1.5625
     passages:
     - 2 Corinthians 5:19
     - Mark 3:13-3:19
@@ -85031,7 +85028,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.1667
-    score: 0.2095
+    score: 0.2017
     passages:
     - Mark 3:13-3:19
     - Psalms 84:8; 84:10; 84:11-84:12; 84:13-84:14
@@ -85077,7 +85074,7 @@ masses:
     date: '420'
     role: church-father
     confidence: 0.1667
-    score: 0.1534
+    score: 0.1465
     passages:
     - Psalms 56:2; 56:3-56:4; 56:6; 56:11
     - Psalms 84:8; 84:10; 84:11-84:12; 84:13-84:14
@@ -86483,17 +86480,6 @@ masses:
     - Psalms 145:5-145:6; 145:7; 145:8-145:9a; 145:9bc-145:10
     - Psalms 24:4b; 24:5a
   - work_id: null
-    author: Cornelius a Lapide
-    title: Commentaria in Scripturam Sacram
-    date: '1637'
-    role: saintly
-    confidence: 1.0
-    score: 1.55
-    passages:
-    - Ezekiel 37:1-37:14
-    - Matthew 22:34-22:40
-    - Psalms 24:4b; 24:5a
-  - work_id: null
     author: Cassiodorus
     title: Expositio Psalmorum
     date: '585'
@@ -86504,6 +86490,16 @@ masses:
     - Psalms 106:2-106:3; 106:4-106:5; 106:6-106:7; 106:8-106:9
     - Psalms 145:5-145:6; 145:7; 145:8-145:9a; 145:9bc-145:10
     - Psalms 24:4b; 24:5a
+  - work_id: null
+    author: Cornelius a Lapide
+    title: Commentaria in Scripturam Sacram
+    date: '1637'
+    role: saintly
+    confidence: 1.0
+    score: 1.5
+    passages:
+    - Ezekiel 37:1-37:14
+    - Matthew 22:34-22:40
   - work_id: null
     author: Nicholas of Lyra
     title: Postilla litteralis super totam Bibliam
@@ -86915,7 +86911,7 @@ masses:
     date: '1637'
     role: saintly
     confidence: 0.1667
-    score: 1.0714
+    score: 1.0625
     passages:
     - Matthew 23:1-23:12
     - Matthew 23:9b; 23:10b
@@ -87328,7 +87324,7 @@ masses:
     date: '1637'
     role: saintly
     confidence: 0.1667
-    score: 1.5714
+    score: 1.5625
     passages:
     - 2 Corinthians 8:9
     - Deuteronomy 32:26-32:27ab; 32:27cd-32:28; 32:30; 32:35cd-32:36ab
@@ -87403,17 +87399,6 @@ masses:
     - Deuteronomy 32:26-32:27ab; 32:27cd-32:28; 32:30; 32:35cd-32:36ab
     - Psalms 84:9; 84:11-84:12; 84:13-84:14
   - work_id: null
-    author: Denis the Carthusian
-    title: Enarrationes in omnes libros sacrae Scripturae
-    date: '1471'
-    role: saintly
-    confidence: 0.1667
-    score: 0.3345
-    passages:
-    - 2 Corinthians 8:9
-    - Deuteronomy 32:26-32:27ab; 32:27cd-32:28; 32:30; 32:35cd-32:36ab
-    - Psalms 84:9; 84:11-84:12; 84:13-84:14
-  - work_id: null
     author: Isidore of Seville
     title: Quaestiones in Vetus Testamentum
     date: '636'
@@ -87430,6 +87415,17 @@ masses:
     confidence: 1.0
     score: 0.3333
     passages:
+    - Psalms 84:9; 84:11-84:12; 84:13-84:14
+  - work_id: null
+    author: Denis the Carthusian
+    title: Enarrationes in omnes libros sacrae Scripturae
+    date: '1471'
+    role: saintly
+    confidence: 0.1667
+    score: 0.3267
+    passages:
+    - 2 Corinthians 8:9
+    - Deuteronomy 32:26-32:27ab; 32:27cd-32:28; 32:30; 32:35cd-32:36ab
     - Psalms 84:9; 84:11-84:12; 84:13-84:14
   - work_id: null
     author: Peter Lombard
@@ -88111,7 +88107,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 0.6293
+    score: 0.6251
     passages:
     - 1 Corinthians 1:17-1:25
     - 1 Thessalonians 4:1-4:8
@@ -88125,7 +88121,7 @@ masses:
     date: '1263'
     role: saintly
     confidence: 0.6667
-    score: 0.5998
+    score: 0.5962
     passages:
     - 1 Corinthians 1:17-1:25
     - 1 Thessalonians 4:1-4:8
@@ -88149,7 +88145,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 0.5287
+    score: 0.5231
     passages:
     - 1 Corinthians 1:17-1:25
     - 1 Thessalonians 4:1-4:8
@@ -91007,7 +91003,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 1.0
-    score: 3.791
+    score: 3.7841
     passages:
     - 2 Corinthians 5:19
     - Ezekiel 33:7-33:9
@@ -95677,7 +95673,7 @@ masses:
     date: '1637'
     role: saintly
     confidence: 1.0
-    score: 15.1333
+    score: 15.0833
     passages:
     - 1 John 3:16
     - 1 Timothy 6:11-6:16
@@ -95698,7 +95694,6 @@ masses:
     - Numbers 11:25-11:29
     - Philippians 2:1-2:11
     - Philippians 2:1-2:5
-    - Psalms 24:4-24:5; 24:6-24:7; 24:8-24:9
   - work_id: null
     author: Denis the Carthusian
     title: Enarrationes in universam Bibliam
@@ -101661,7 +101656,7 @@ masses:
     date: '1637'
     role: saintly
     confidence: 1.0
-    score: 2.1048
+    score: 2.0958
     passages:
     - Ephesians 2:12-2:22
     - Luke 12:35-12:38
@@ -101704,7 +101699,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 1.0
-    score: 1.075
+    score: 1.0694
     passages:
     - Ephesians 2:12-2:22
     - Luke 12:35-12:38
@@ -101760,7 +101755,7 @@ masses:
     date: '1263'
     role: saintly
     confidence: 1.0
-    score: 0.8256
+    score: 0.822
     passages:
     - Ephesians 2:12-2:22
     - Luke 12:35-12:38
@@ -101846,18 +101841,6 @@ masses:
     passages:
     - Psalms 39:7-39:8a; 39:8b-39:9; 39:10; 39:17
     - Psalms 84:9ab-84:10; 84:11-84:12; 84:13-84:14
-  - work_id: null
-    author: Denis the Carthusian
-    title: Enarrationes in omnes libros sacrae Scripturae
-    date: '1471'
-    role: saintly
-    confidence: 0.3333
-    score: 0.3012
-    passages:
-    - Ephesians 2:12-2:22
-    - Luke 12:35-12:38
-    - Luke 21:36
-    - Psalms 84:9ab-84:10; 84:11-84:12; 84:13-84:14
   - work_id: work.gregory-the-great.homiliae-in-evangelia
     author: Gregory the Great
     title: Homiliae in Evangelia
@@ -101868,6 +101851,16 @@ masses:
     passages:
     - Luke 12:35-12:38
     - Luke 21:36
+  - work_id: null
+    author: Peter Lombard
+    title: Collectanea in omnes divi Pauli epistolas
+    date: '1160'
+    role: saintly
+    confidence: 0.6667
+    score: 0.2909
+    passages:
+    - Ephesians 2:12-2:22
+    - Romans 5:12; 5:15b; 5:17-5:19; 5:20b-5:21
   passage_count: 6
 - calendar: postconciliar
   mass_key: ot-29-wednesday
@@ -102093,7 +102086,7 @@ masses:
     date: '1637'
     role: saintly
     confidence: 1.0
-    score: 9.25
+    score: 9.2
     passages:
     - 1 Corinthians 12:12-12:14; 12:27
     - 1 Corinthians 12:12-12:30
@@ -102111,7 +102104,6 @@ masses:
     - Matthew 4:12-4:23
     - Matthew 4:23
     - Nehemiah 8:2-8:4a; 8:5-8:6; 8:8-8:10
-    - Psalms 24:4-24:5ab; 24:6-24:7bc; 24:8-24:9
   - work_id: work.augustine.enarrationes-in-psalmos
     author: Augustine of Hippo
     title: Enarrationes in Psalmos
@@ -106724,7 +106716,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.1667
-    score: 1.2406
+    score: 1.2337
     passages:
     - 1 Peter 4:14
     - Luke 14:25-14:33
@@ -107330,7 +107322,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 0.5253
+    score: 0.5198
     passages:
     - Luke 17:26-17:37
     - Luke 21:28
@@ -107342,7 +107334,7 @@ masses:
     date: '1263'
     role: saintly
     confidence: 0.6667
-    score: 0.4542
+    score: 0.4505
     passages:
     - Luke 17:26-17:37
     - Luke 21:28
@@ -108584,7 +108576,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 3.1071
+    score: 3.0904
     passages:
     - 1 Thessalonians 5:1-5:6
     - 2 Thessalonians 3:7-3:12
@@ -108622,7 +108614,7 @@ masses:
     date: '1263'
     role: saintly
     confidence: 0.6667
-    score: 2.7141
+    score: 2.7031
     passages:
     - 1 Thessalonians 5:1-5:6
     - 2 Thessalonians 3:7-3:12
@@ -108681,7 +108673,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 1.578
+    score: 1.5655
     passages:
     - Daniel 12:1-12:3
     - Jeremiah 29:11; 29:12; 29:14
@@ -110086,7 +110078,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 1.4444
+    score: 1.4333
     passages:
     - Daniel 3:75; 3:76; 3:77; 3:78; 3:79; 3:80; 3:81
     - Daniel 7:2-7:14
@@ -110110,7 +110102,7 @@ masses:
     date: '1263'
     role: saintly
     confidence: 0.6667
-    score: 1.1012
+    score: 1.0938
     passages:
     - Daniel 3:75; 3:76; 3:77; 3:78; 3:79; 3:80; 3:81
     - Daniel 7:2-7:14
@@ -110241,17 +110233,6 @@ masses:
     - Luke 21:28
     - Luke 21:29-21:33
   - work_id: null
-    author: Denis the Carthusian
-    title: Enarrationes in omnes libros sacrae Scripturae
-    date: '1471'
-    role: saintly
-    confidence: 0.3333
-    score: 0.2583
-    passages:
-    - Daniel 7:2-7:14
-    - Luke 21:28
-    - Luke 21:29-21:33
-  - work_id: null
     author: Albert the Great
     title: Super Lucam
     date: '1280'
@@ -110259,6 +110240,17 @@ masses:
     confidence: 0.8333
     score: 0.25
     passages:
+    - Luke 21:28
+    - Luke 21:29-21:33
+  - work_id: null
+    author: Denis the Carthusian
+    title: Enarrationes in omnes libros sacrae Scripturae
+    date: '1471'
+    role: saintly
+    confidence: 0.3333
+    score: 0.25
+    passages:
+    - Daniel 7:2-7:14
     - Luke 21:28
     - Luke 21:29-21:33
   - work_id: work.bede.in-lucae-evangelium-expositio
@@ -110326,7 +110318,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 1.0
-    score: 0.7715
+    score: 0.7659
     passages:
     - Daniel 3:52; 3:53; 3:54; 3:55; 3:56
     - Luke 21:1-21:4
@@ -110338,22 +110330,12 @@ masses:
     date: '1263'
     role: saintly
     confidence: 1.0
-    score: 0.5903
+    score: 0.5866
     passages:
     - Daniel 3:52; 3:53; 3:54; 3:55; 3:56
     - Luke 21:1-21:4
     - Matthew 24:42a; 24:44
     - Psalms 23:1-23:2; 23:3-23:4ab; 23:5-23:6
-  - work_id: null
-    author: Hilary of Poitiers
-    title: Commentarius in Matthaeum
-    date: '367'
-    role: church-father
-    confidence: 1.0
-    score: 0.55
-    passages:
-    - Luke 21:1-21:4
-    - Matthew 24:42a; 24:44
   - work_id: null
     author: Bonaventure
     title: Commentarius in Evangelium S. Lucae
@@ -110373,12 +110355,21 @@ masses:
     passages:
     - Psalms 23:1-23:2; 23:3-23:4ab; 23:5-23:6
   - work_id: null
+    author: Hilary of Poitiers
+    title: Commentarius in Matthaeum
+    date: '367'
+    role: church-father
+    confidence: 1.0
+    score: 0.5
+    passages:
+    - Matthew 24:42a; 24:44
+  - work_id: null
     author: Jerome
     title: Commentariorum in Matthaeum Libri IV
     date: '420'
     role: church-father
     confidence: 1.0
-    score: 0.3922
+    score: 0.3889
     passages:
     - Luke 21:1-21:4
     - Matthew 24:42a; 24:44
@@ -110436,7 +110427,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 0.2242
+    score: 0.2201
     passages:
     - Luke 21:1-21:4
     - Matthew 24:42a; 24:44
@@ -110539,7 +110530,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 1.1111
+    score: 1.1
     passages:
     - Daniel 3:82; 3:83; 3:84; 3:85; 3:86; 3:87
     - Daniel 7:15-7:27
@@ -110581,7 +110572,7 @@ masses:
     date: '1263'
     role: saintly
     confidence: 0.6667
-    score: 0.9123
+    score: 0.9049
     passages:
     - Daniel 3:82; 3:83; 3:84; 3:85; 3:86; 3:87
     - Daniel 7:15-7:27
@@ -110605,7 +110596,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 0.5262
+    score: 0.5179
     passages:
     - Daniel 7:15-7:27
     - Luke 21:34-21:36
@@ -110754,7 +110745,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 1.0
-    score: 0.9444
+    score: 0.9333
     passages:
     - Daniel 3:68; 3:69; 3:70; 3:71; 3:72; 3:73; 3:74
     - Luke 21:20-21:28
@@ -110766,7 +110757,7 @@ masses:
     date: '1263'
     role: saintly
     confidence: 1.0
-    score: 0.7083
+    score: 0.701
     passages:
     - Daniel 3:68; 3:69; 3:70; 3:71; 3:72; 3:73; 3:74
     - Luke 21:20-21:28
@@ -110952,7 +110943,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 1.0
-    score: 0.8889
+    score: 0.8833
     passages:
     - Daniel 3:57; 3:58; 3:59; 3:60; 3:61
     - Luke 21:5-21:11
@@ -110963,7 +110954,7 @@ masses:
     date: '1263'
     role: saintly
     confidence: 1.0
-    score: 0.6458
+    score: 0.6422
     passages:
     - Daniel 3:57; 3:58; 3:59; 3:60; 3:61
     - Luke 21:5-21:11
@@ -111148,7 +111139,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 1.0
-    score: 0.6389
+    score: 0.6333
     passages:
     - Daniel 3:62; 3:63; 3:64; 3:65; 3:66; 3:67
     - Luke 21:12-21:19
@@ -111170,7 +111161,7 @@ masses:
     date: '1263'
     role: saintly
     confidence: 1.0
-    score: 0.5069
+    score: 0.5033
     passages:
     - Daniel 3:62; 3:63; 3:64; 3:65; 3:66; 3:67
     - Luke 21:12-21:19
@@ -111244,7 +111235,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 0.1917
+    score: 0.1875
     passages:
     - Luke 21:12-21:19
     - Psalms 97:1; 97:2-97:3ab; 97:7-97:8; 97:9
@@ -119193,8 +119184,8 @@ masses:
     title: Commentaria in Scripturam Sacram
     date: '1637'
     role: saintly
-    confidence: 0.1667
-    score: 6.7
+    confidence: 1.0
+    score: 6.65
     passages:
     - 1 Kings 8:41-8:43
     - 2 Corinthians 4:6-4:11
@@ -119209,7 +119200,6 @@ masses:
     - Mark 2:23-2:28
     - Mark 2:23-3:6
     - Matthew 7:21-7:27
-    - Psalms 24:16; 24:18
     - Romans 3:21-3:25a; 3:28
   - work_id: work.augustine.enarrationes-in-psalmos
     author: Augustine of Hippo
@@ -120130,12 +120120,11 @@ masses:
     date: '1637'
     role: saintly
     confidence: 1.0
-    score: 2.55
+    score: 2.5
     passages:
     - 2 Timothy 1:10
     - 2 Timothy 2:8-2:15
     - Mark 12:28b-12:34
-    - Psalms 24:4-24:5ab; 24:8-24:9; 24:10; 24:14
   - work_id: work.augustine.enarrationes-in-psalmos
     author: Augustine of Hippo
     title: Enarrationes in Psalmos
@@ -120556,18 +120545,6 @@ masses:
   date: ordinary-time
   source_category: base
   works:
-  - work_id: null
-    author: Cornelius a Lapide
-    title: Commentaria in Scripturam Sacram
-    date: '1637'
-    role: saintly
-    confidence: 1.0
-    score: 2.05
-    passages:
-    - 2 Timothy 1:1-1:3; 1:6-1:12
-    - John 11:25a; 11:26
-    - Mark 12:18-12:27
-    - Psalms 24:2-24:3; 24:4-24:5ab; 24:6-24:7bc; 24:8-24:9
   - work_id: work.augustine.enarrationes-in-psalmos
     author: Augustine of Hippo
     title: Enarrationes in Psalmos
@@ -120578,6 +120555,17 @@ masses:
     passages:
     - Psalms 122:1-122:2a; 122:2bcd
     - Psalms 24:2-24:3; 24:4-24:5ab; 24:6-24:7bc; 24:8-24:9
+  - work_id: null
+    author: Cornelius a Lapide
+    title: Commentaria in Scripturam Sacram
+    date: '1637'
+    role: saintly
+    confidence: 1.0
+    score: 2.0
+    passages:
+    - 2 Timothy 1:1-1:3; 1:6-1:12
+    - John 11:25a; 11:26
+    - Mark 12:18-12:27
   - work_id: null
     author: Nicholas of Lyra
     title: Postilla litteralis super totam Bibliam
@@ -120902,7 +120890,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.2255
+    score: 0.2213
     passages:
     - Isaiah 66:10-66:14c
     - John 2:1-2:11
@@ -121148,7 +121136,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.1333
+    score: 0.1292
     passages:
     - Luke 11:28
     - Luke 1:46-1:47; 1:48-1:49; 1:50-1:51; 1:52-1:53; 1:54-1:55
@@ -121374,12 +121362,25 @@ masses:
     - Luke 1:31
     - Luke 1:46-1:47; 1:48-1:49; 1:50-1:51; 1:52-1:53; 1:54-1:55
   - work_id: null
+    author: Bernard of Clairvaux
+    title: Homiliae super 'Missus est'
+    date: '1153'
+    role: doctor
+    confidence: 0.3333
+    score: 0.3333
+    passages:
+    - Luke 1:26-1:38
+    - Luke 1:28
+    - Luke 1:28; 1:42
+    - Luke 1:31
+    - Luke 1:46-1:47; 1:48-1:49; 1:50-1:51; 1:52-1:53; 1:54-1:55
+  - work_id: null
     author: Walafrid Strabo
     title: Glossa ordinaria
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.3333
+    score: 0.3125
     passages:
     - Luke 1:26-1:38
     - Luke 1:28
@@ -121411,15 +121412,6 @@ masses:
     role: saintly
     confidence: 0.6667
     score: 0.1667
-    passages:
-    - Acts 1:12-1:14
-  - work_id: null
-    author: Bede
-    title: Expositio Actuum Apostolorum
-    date: '735'
-    role: doctor
-    confidence: 0.3333
-    score: 0.125
     passages:
     - Acts 1:12-1:14
   passage_count: 6
@@ -123132,7 +123124,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.1333
+    score: 0.1292
     passages:
     - Luke 11:28
     - Luke 1:46-1:47; 1:48-1:49; 1:50-1:51; 1:52-1:53; 1:54-1:55
@@ -123592,18 +123584,6 @@ masses:
     - Luke 1:28
     - Luke 1:45
   - work_id: null
-    author: Walafrid Strabo
-    title: Glossa ordinaria
-    date: '849'
-    role: saintly
-    confidence: 0.3333
-    score: 0.2769
-    passages:
-    - Luke 1:26-1:38
-    - Luke 1:28
-    - Luke 1:45
-    - Psalms 112:1-112:2; 112:3-112:4; 112:5-112:6; 112:7-112:8
-  - work_id: null
     author: Theophylact of Ohrid
     title: Enarratio in Evangelium Lucae
     date: '1107'
@@ -123624,6 +123604,18 @@ masses:
     passages:
     - Psalms 112:1-112:2; 112:3-112:4; 112:5-112:6; 112:7-112:8
     - Psalms 44:10
+  - work_id: null
+    author: Walafrid Strabo
+    title: Glossa ordinaria
+    date: '849'
+    role: saintly
+    confidence: 0.3333
+    score: 0.2644
+    passages:
+    - Luke 1:26-1:38
+    - Luke 1:28
+    - Luke 1:45
+    - Psalms 112:1-112:2; 112:3-112:4; 112:5-112:6; 112:7-112:8
   passage_count: 6
 - calendar: postconciliar
   mass_key: saint-agatha-virgin-martyr
@@ -153337,7 +153329,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 0.5595
+    score: 0.554
     passages:
     - 2 Timothy 4:1-4:5
     - Luke 12:35-12:40
@@ -153367,7 +153359,7 @@ masses:
     date: '1263'
     role: saintly
     confidence: 0.6667
-    score: 0.4784
+    score: 0.4747
     passages:
     - 2 Timothy 4:1-4:5
     - Luke 12:35-12:40
@@ -153447,7 +153439,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 0.2436
+    score: 0.2394
     passages:
     - 2 Timothy 4:1-4:5
     - Luke 12:35-12:40
@@ -160163,7 +160155,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.3769
+    score: 0.3644
     passages:
     - Luke 1:39-1:56
     - Luke 1:45
@@ -160284,13 +160276,10 @@ masses:
     title: Commentaria in Scripturam Sacram
     date: '1637'
     role: saintly
-    confidence: 0.1667
-    score: 1.7262
+    confidence: 1.0
+    score: 1.4583
     passages:
     - Luke 21:25-21:33
-    - Psalms 24:1-24:3
-    - Psalms 24:3
-    - Psalms 24:4
     - Psalms 84:13
     - Psalms 84:8
     - Romans 13:11-13:14
@@ -160300,7 +160289,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 1.2323
+    score: 1.2198
     passages:
     - Luke 21:25-21:33
     - Psalms 24:1-24:3
@@ -160328,7 +160317,7 @@ masses:
     date: '1274'
     role: doctor
     confidence: 1.0
-    score: 1.1176
+    score: 1.1053
     passages:
     - Psalms 24:1-24:3
     - Psalms 24:3
@@ -160378,7 +160367,7 @@ masses:
     date: '1263'
     role: saintly
     confidence: 0.3333
-    score: 0.695
+    score: 0.6913
     passages:
     - Luke 21:25-21:33
     - Psalms 24:1-24:3
@@ -160393,7 +160382,7 @@ masses:
     date: '420'
     role: church-father
     confidence: 0.5
-    score: 0.6806
+    score: 0.6667
     passages:
     - Psalms 24:1-24:3
     - Psalms 24:3
@@ -160419,7 +160408,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 0.6405
+    score: 0.6206
     passages:
     - Luke 21:25-21:33
     - Psalms 24:1-24:3
@@ -160441,6 +160430,21 @@ masses:
     - Psalms 24:4
     - Psalms 84:13
     - Psalms 84:8
+  - work_id: null
+    author: Bernard of Clairvaux
+    title: Sermones de Adventu Domini
+    date: '1153'
+    role: doctor
+    confidence: 0.1667
+    score: 0.531
+    passages:
+    - Luke 21:25-21:33
+    - Psalms 24:1-24:3
+    - Psalms 24:3
+    - Psalms 24:4
+    - Psalms 84:13
+    - Psalms 84:8
+    - Romans 13:11-13:14
   - work_id: null
     author: Bonaventure
     title: Commentarius in Evangelium S. Lucae
@@ -160466,19 +160470,6 @@ masses:
     role: doctor
     confidence: 0.1667
     score: 0.4444
-    passages:
-    - Psalms 24:1-24:3
-    - Psalms 24:3
-    - Psalms 24:4
-    - Psalms 84:13
-    - Psalms 84:8
-  - work_id: null
-    author: Bede the Venerable
-    title: In Psalmorum librum exegesis
-    date: '735'
-    role: doctor
-    confidence: 0.1667
-    score: 0.417
     passages:
     - Psalms 24:1-24:3
     - Psalms 24:3
@@ -160512,7 +160503,7 @@ masses:
     date: '1637'
     role: saintly
     confidence: 1.0
-    score: 4.5714
+    score: 4.5625
     passages:
     - Baruch 4:36
     - Baruch 5:5
@@ -160639,7 +160630,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 0.8492
+    score: 0.8414
     passages:
     - Baruch 5:5
     - Isaiah 30:30
@@ -160710,7 +160701,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.4752
+    score: 0.4696
     passages:
     - Baruch 4:36
     - Matthew 11:2-11:10
@@ -160724,7 +160715,7 @@ masses:
     date: '420'
     role: church-father
     confidence: 0.6667
-    score: 0.3933
+    score: 0.3863
     passages:
     - Psalms 121:1
     - Psalms 49:2-49:3
@@ -160776,7 +160767,7 @@ masses:
     date: '1637'
     role: saintly
     confidence: 1.0
-    score: 3.2143
+    score: 3.1875
     passages:
     - Isaiah 35:4
     - John 1:19-1:28
@@ -160914,7 +160905,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 0.7982
+    score: 0.7747
     passages:
     - John 1:19-1:28
     - Philippians 4:4-4:6
@@ -160985,7 +160976,7 @@ masses:
     date: '420'
     role: church-father
     confidence: 0.1667
-    score: 0.3875
+    score: 0.3667
     passages:
     - Psalms 79:2
     - Psalms 79:2-79:3
@@ -161301,7 +161292,7 @@ masses:
     date: '1637'
     role: saintly
     confidence: 1.0
-    score: 1.3429
+    score: 1.325
     passages:
     - Isaiah 11:1-11:5
     - Luke 1:39-1:47
@@ -161416,7 +161407,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.4854
+    score: 0.4701
     passages:
     - Isaiah 11:1-11:5
     - Luke 1:39-1:47
@@ -162710,17 +162701,6 @@ masses:
     - Psalms 44:2
     - Psalms 64:10
   - work_id: null
-    author: Walafrid Strabo
-    title: Glossa ordinaria
-    date: '849'
-    role: saintly
-    confidence: 0.3333
-    score: 0.2762
-    passages:
-    - Luke 1:26-1:31
-    - Luke 1:28
-    - Revelation 21:2
-  - work_id: null
     author: Theodoret of Cyrus
     title: Interpretatio in Psalmos
     date: '458'
@@ -162730,6 +162710,17 @@ masses:
     passages:
     - Psalms 44:2
     - Psalms 64:10
+  - work_id: null
+    author: Walafrid Strabo
+    title: Glossa ordinaria
+    date: '849'
+    role: saintly
+    confidence: 0.3333
+    score: 0.2679
+    passages:
+    - Luke 1:26-1:31
+    - Luke 1:28
+    - Revelation 21:2
   - work_id: null
     author: John Chrysostom
     title: Expositiones in Psalmos
@@ -164863,7 +164854,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.3333
+    score: 0.3167
     passages:
     - Luke 11:27-11:28
     - Luke 1:28
@@ -184199,7 +184190,7 @@ masses:
     date: '1637'
     role: saintly
     confidence: 0.1667
-    score: 1.3429
+    score: 1.325
     passages:
     - 1 Peter 4:13-4:19
     - Exodus 15:11
@@ -184299,20 +184290,6 @@ masses:
     - Psalms 78:2; 78:11
     - Psalms 84:2
     - Psalms 84:9
-  - work_id: null
-    author: Denis the Carthusian
-    title: Enarrationes in omnes libros sacrae Scripturae
-    date: '1471'
-    role: saintly
-    confidence: 0.1667
-    score: 0.5076
-    passages:
-    - Exodus 15:11
-    - Luke 6:17-6:23
-    - Psalms 31:11
-    - Psalms 78:2; 78:11
-    - Psalms 84:2
-    - Psalms 84:9
   - work_id: work.ambrose.expositio-evangelii-secundum-lucam
     author: Ambrose of Milan
     title: Expositio Evangelii secundum Lucam
@@ -184323,12 +184300,26 @@ masses:
     passages:
     - Luke 6:17-6:23
   - work_id: null
+    author: Denis the Carthusian
+    title: Enarrationes in omnes libros sacrae Scripturae
+    date: '1471'
+    role: saintly
+    confidence: 0.1667
+    score: 0.4919
+    passages:
+    - Exodus 15:11
+    - Luke 6:17-6:23
+    - Psalms 31:11
+    - Psalms 78:2; 78:11
+    - Psalms 84:2
+    - Psalms 84:9
+  - work_id: null
     author: Walafrid Strabo
     title: Glossa ordinaria
     date: '849'
     role: saintly
     confidence: 0.1667
-    score: 0.4847
+    score: 0.4736
     passages:
     - 1 Peter 4:13-4:19
     - Luke 6:17-6:23
@@ -184383,7 +184374,7 @@ masses:
     date: '420'
     role: church-father
     confidence: 0.1667
-    score: 0.2992
+    score: 0.2854
     passages:
     - Psalms 31:11
     - Psalms 78:2; 78:11
@@ -185166,7 +185157,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 1.0
-    score: 1.0764
+    score: 1.0708
     passages:
     - John 15:16
     - Luke 21:9-21:19
@@ -185199,7 +185190,7 @@ masses:
     date: '1263'
     role: saintly
     confidence: 1.0
-    score: 0.9403
+    score: 0.9366
     passages:
     - John 15:16
     - Luke 21:9-21:19
@@ -185301,7 +185292,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 0.3456
+    score: 0.3414
     passages:
     - John 15:16
     - Luke 21:9-21:19
@@ -192385,7 +192376,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.3333
+    score: 0.3167
     passages:
     - Luke 11:27-11:28
     - Luke 1:28
@@ -193492,7 +193483,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 1.0726
+    score: 1.067
     passages:
     - Exodus 15:11
     - Exodus 15:6
@@ -193510,7 +193501,7 @@ masses:
     date: '1263'
     role: saintly
     confidence: 0.6667
-    score: 1.0277
+    score: 1.024
     passages:
     - Exodus 15:11
     - Exodus 15:6
@@ -193551,7 +193542,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 0.9278
+    score: 0.9236
     passages:
     - Exodus 15:11
     - Exodus 15:6
@@ -193598,16 +193589,6 @@ masses:
     - Psalms 78:11
     - Psalms 78:12
   - work_id: null
-    author: Hilary of Poitiers
-    title: Commentarius in Matthaeum
-    date: '367'
-    role: church-father
-    confidence: 0.1667
-    score: 0.55
-    passages:
-    - Luke 21:9-21:19
-    - Matthew 24:3-24:13
-  - work_id: null
     author: Jerome
     title: Commentarioli in Psalmos
     date: '420'
@@ -193630,6 +193611,15 @@ masses:
     score: 0.5
     passages:
     - Luke 21:9-21:19
+  - work_id: null
+    author: Hilary of Poitiers
+    title: Commentarius in Matthaeum
+    date: '367'
+    role: church-father
+    confidence: 1.0
+    score: 0.5
+    passages:
+    - Matthew 24:3-24:13
   - work_id: null
     author: Isidore of Seville
     title: Quaestiones in Vetus Testamentum
@@ -196728,18 +196718,6 @@ masses:
     passages:
     - Psalms 29:2
   - work_id: null
-    author: Walafrid Strabo
-    title: Glossa ordinaria
-    date: '849'
-    role: saintly
-    confidence: 0.3333
-    score: 0.3353
-    passages:
-    - Luke 1:26-1:28
-    - Luke 1:28
-    - Proverbs 8:22-8:35
-    - Psalms 29:2
-  - work_id: null
     author: Cyril of Alexandria
     title: Commentarius in Isaiam
     date: '444'
@@ -196758,6 +196736,18 @@ masses:
     passages:
     - Luke 1:26-1:28
     - Luke 1:28
+  - work_id: null
+    author: Walafrid Strabo
+    title: Glossa ordinaria
+    date: '849'
+    role: saintly
+    confidence: 0.3333
+    score: 0.3269
+    passages:
+    - Luke 1:26-1:28
+    - Luke 1:28
+    - Proverbs 8:22-8:35
+    - Psalms 29:2
   - work_id: null
     author: Jerome
     title: Commentariorum in Isaiam libri XVIII
@@ -198209,7 +198199,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.3333
+    score: 0.3167
     passages:
     - Luke 11:27-11:28
     - Luke 1:28
@@ -202186,7 +202176,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 1.0497
+    score: 1.0427
     passages:
     - Luke 4:22
     - Matthew 8:23-8:27
@@ -205301,7 +205291,7 @@ masses:
     date: '1637'
     role: saintly
     confidence: 1.0
-    score: 3.4048
+    score: 3.3958
     passages:
     - Colossians 1:9-1:14
     - Jeremiah 29:11-29:12; 29:14
@@ -205421,7 +205411,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 0.6626
+    score: 0.6548
     passages:
     - Colossians 1:9-1:14
     - Jeremiah 29:11-29:12; 29:14
@@ -205481,7 +205471,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.1667
-    score: 0.4185
+    score: 0.4129
     passages:
     - Mark 11:24
     - Matthew 24:15-24:35
@@ -205860,18 +205850,6 @@ masses:
     - Psalms 78:8-78:9
     - Psalms 85:2; 85:6
   - work_id: null
-    author: Cornelius a Lapide
-    title: Commentaria in Scripturam Sacram
-    date: '1637'
-    role: saintly
-    confidence: 0.1667
-    score: 1.3
-    passages:
-    - Ezekiel 18:20-18:28
-    - John 5:1-5:15
-    - Psalms 24:1-24:2
-    - Psalms 24:17-24:18
-  - work_id: null
     author: Theodoret of Cyrus
     title: Interpretatio in Psalmos
     date: '458'
@@ -205886,6 +205864,16 @@ masses:
     - Psalms 6:11
     - Psalms 78:8-78:9
     - Psalms 85:2; 85:6
+  - work_id: null
+    author: Cornelius a Lapide
+    title: Commentaria in Scripturam Sacram
+    date: '1637'
+    role: saintly
+    confidence: 1.0
+    score: 1.2
+    passages:
+    - Ezekiel 18:20-18:28
+    - John 5:1-5:15
   - work_id: null
     author: Hugh of Saint-Cher
     title: Postillae in universa Biblia
@@ -206678,21 +206666,6 @@ masses:
     - Psalms 24:17-24:18; 24:1-24:4
     - Psalms 24:6; 24:3; 24:22
     - Psalms 5:2-5:4
-  - work_id: null
-    author: Cornelius a Lapide
-    title: Commentaria in Scripturam Sacram
-    date: '1637'
-    role: saintly
-    confidence: 0.1667
-    score: 1.7714
-    passages:
-    - 1 Kings 19:3-19:8
-    - Exodus 24:12-24:18
-    - Matthew 12:38-12:50
-    - Psalms 24:1-24:2
-    - Psalms 24:17-24:18
-    - Psalms 24:17-24:18; 24:1-24:4
-    - Psalms 24:6; 24:3; 24:22
   - work_id: work.robert-bellarmine.commentary-on-the-book-of-psalms
     author: Robert Bellarmine
     title: Explanatio in Psalmos
@@ -206707,6 +206680,17 @@ masses:
     - Psalms 24:17-24:18; 24:1-24:4
     - Psalms 24:6; 24:3; 24:22
     - Psalms 5:2-5:4
+  - work_id: null
+    author: Cornelius a Lapide
+    title: Commentaria in Scripturam Sacram
+    date: '1637'
+    role: saintly
+    confidence: 1.0
+    score: 1.5714
+    passages:
+    - 1 Kings 19:3-19:8
+    - Exodus 24:12-24:18
+    - Matthew 12:38-12:50
   - work_id: null
     author: Nicholas of Lyra
     title: Postilla litteralis super totam Bibliam
@@ -207716,21 +207700,6 @@ masses:
     - Psalms 24:6
     - Psalms 5:2-5:4
   - work_id: null
-    author: Cornelius a Lapide
-    title: Commentaria in Scripturam Sacram
-    date: '1637'
-    role: saintly
-    confidence: 0.1667
-    score: 1.75
-    passages:
-    - 1 Thessalonians 4:1-4:7
-    - Matthew 17:1-17:9
-    - Psalms 24:1-24:2
-    - Psalms 24:17-24:18
-    - Psalms 24:22
-    - Psalms 24:3
-    - Psalms 24:6
-  - work_id: null
     author: Nicholas of Lyra
     title: Postilla litteralis super totam Bibliam
     date: '1349'
@@ -207764,6 +207733,16 @@ masses:
     - Psalms 24:3
     - Psalms 24:6
     - Psalms 5:2-5:4
+  - work_id: null
+    author: Cornelius a Lapide
+    title: Commentaria in Scripturam Sacram
+    date: '1637'
+    role: saintly
+    confidence: 1.0
+    score: 1.5
+    passages:
+    - 1 Thessalonians 4:1-4:7
+    - Matthew 17:1-17:9
   - work_id: null
     author: Peter Lombard
     title: Commentarium in Psalmos
@@ -209289,18 +209268,6 @@ masses:
     - Psalms 37:22-37:23
     - Psalms 78:8-78:9
   - work_id: null
-    author: Cornelius a Lapide
-    title: Commentaria in Scripturam Sacram
-    date: '1637'
-    role: saintly
-    confidence: 1.0
-    score: 1.6167
-    passages:
-    - Esther 13:8-13:11; 13:15-13:17
-    - Matthew 20:17-20:28
-    - Psalms 10:8
-    - Psalms 24:1-24:3
-  - work_id: null
     author: Hugh of Saint-Cher
     title: Postillae in universa Biblia
     date: '1263'
@@ -209317,6 +209284,17 @@ masses:
     - Psalms 37:2
     - Psalms 37:22-37:23
     - Psalms 78:8-78:9
+  - work_id: null
+    author: Cornelius a Lapide
+    title: Commentaria in Scripturam Sacram
+    date: '1637'
+    role: saintly
+    confidence: 1.0
+    score: 1.5667
+    passages:
+    - Esther 13:8-13:11; 13:15-13:17
+    - Matthew 20:17-20:28
+    - Psalms 10:8
   - work_id: null
     author: Athanasius of Alexandria
     title: Expositiones in Psalmos
@@ -209551,18 +209529,6 @@ masses:
     - Psalms 9:20
     - Psalms 9:4
   - work_id: null
-    author: Cornelius a Lapide
-    title: Commentaria in Scripturam Sacram
-    date: '1637'
-    role: saintly
-    confidence: 0.1667
-    score: 1.3
-    passages:
-    - Ephesians 5:1-5:9
-    - Luke 11:14-11:28
-    - Psalms 24:1-24:2
-    - Psalms 24:15-24:16
-  - work_id: null
     author: Peter Lombard
     title: Commentarium in Psalmos
     date: '1160'
@@ -209594,6 +209560,16 @@ masses:
     - Psalms 83:4-83:5
     - Psalms 9:20
     - Psalms 9:4
+  - work_id: null
+    author: Cornelius a Lapide
+    title: Commentaria in Scripturam Sacram
+    date: '1637'
+    role: saintly
+    confidence: 1.0
+    score: 1.2
+    passages:
+    - Ephesians 5:1-5:9
+    - Luke 11:14-11:28
   - work_id: null
     author: Theodoret of Cyrus
     title: Interpretatio in Psalmos
@@ -214075,7 +214051,7 @@ masses:
     date: '1637'
     role: saintly
     confidence: 1.0
-    score: 6.9048
+    score: 6.8958
     passages:
     - 1 Corinthians 11:20-11:32
     - 1 Corinthians 13:13
@@ -214284,7 +214260,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 1.0295
+    score: 1.0239
     passages:
     - 1 Corinthians 13:13
     - John 13:1-13:15
@@ -214634,7 +214610,7 @@ masses:
     date: '1637'
     role: saintly
     confidence: 1.0
-    score: 2.6714
+    score: 2.6625
     passages:
     - Isaiah 45:8
     - Isaiah 7:10-7:15
@@ -214815,7 +214791,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 0.4798
+    score: 0.472
     passages:
     - Isaiah 45:8
     - Isaiah 7:10-7:15
@@ -217000,7 +216976,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.5538
+    score: 0.5413
     passages:
     - Isaiah 49:1-49:3; 49:5-49:7
     - Isaiah 49:1; 49:2
@@ -219373,17 +219349,6 @@ masses:
     - Psalms 42:1; 42:3
     - Psalms 9:11-9:13
   - work_id: null
-    author: Cornelius a Lapide
-    title: Commentaria in Scripturam Sacram
-    date: '1637'
-    role: ecclesiastical-writer
-    confidence: 1.0
-    score: 0.75
-    passages:
-    - Daniel 14:27; 14:28-14:42
-    - John 7:1-7:13
-    - Psalms 24:22
-  - work_id: null
     author: Thomas Aquinas
     title: Postilla super Psalmos
     date: '1274'
@@ -219396,6 +219361,16 @@ masses:
     - Psalms 26:14
     - Psalms 42:1; 42:3
     - Psalms 9:11-9:13
+  - work_id: null
+    author: Cornelius a Lapide
+    title: Commentaria in Scripturam Sacram
+    date: '1637'
+    role: ecclesiastical-writer
+    confidence: 1.0
+    score: 0.7
+    passages:
+    - Daniel 14:27; 14:28-14:42
+    - John 7:1-7:13
   - work_id: null
     author: Alcuin of York
     title: Commentaria in S. Ioannis Evangelium
@@ -220103,11 +220078,10 @@ masses:
     date: '1637'
     role: saintly
     confidence: 1.0
-    score: 1.25
+    score: 1.2
     passages:
     - 1 Corinthians 12:2-12:11
     - Luke 18:9-18:14
-    - Psalms 24:1-24:3
   - work_id: null
     author: Theodoret of Cyrus
     title: Interpretatio in Psalmos
@@ -223631,7 +223605,7 @@ masses:
     date: '1637'
     role: saintly
     confidence: 1.0
-    score: 3.4048
+    score: 3.3958
     passages:
     - Jeremiah 29:11-29:12; 29:14
     - Mark 11:24
@@ -223751,7 +223725,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 0.6369
+    score: 0.6291
     passages:
     - Jeremiah 29:11-29:12; 29:14
     - Matthew 9:18-9:26
@@ -223811,7 +223785,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.1667
-    score: 0.4115
+    score: 0.406
     passages:
     - Mark 11:24
     - Matthew 9:18-9:26
@@ -223980,19 +223954,6 @@ masses:
     passages:
     - 1 Peter 5:6-5:11
   - work_id: null
-    author: Cornelius a Lapide
-    title: Commentaria in Scripturam Sacram
-    date: '1637'
-    role: saintly
-    confidence: 0.1667
-    score: 1.0
-    passages:
-    - 1 Peter 5:6-5:11
-    - Luke 15:1-15:10
-    - Luke 15:10
-    - Psalms 24:1-24:2
-    - Psalms 24:16; 24:18
-  - work_id: null
     author: Hilary of Poitiers
     title: Tractatus super Psalmos
     date: '367'
@@ -224020,6 +223981,17 @@ masses:
     - Psalms 54:23
     - Psalms 7:12
     - Psalms 9:11-9:13
+  - work_id: null
+    author: Cornelius a Lapide
+    title: Commentaria in Scripturam Sacram
+    date: '1637'
+    role: saintly
+    confidence: 1.0
+    score: 0.9
+    passages:
+    - 1 Peter 5:6-5:11
+    - Luke 15:1-15:10
+    - Luke 15:10
   - work_id: null
     author: Thomas Aquinas
     title: Postilla super Psalmos
@@ -227627,7 +227599,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.3333
+    score: 0.3167
     passages:
     - Luke 11:27-11:28
     - Luke 1:28
@@ -228399,7 +228371,7 @@ masses:
     date: '1637'
     role: saintly
     confidence: 1.0
-    score: 2.9048
+    score: 2.8958
     passages:
     - Jeremiah 29:11-29:12; 29:14
     - Mark 11:24
@@ -228538,7 +228510,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 0.5364
+    score: 0.5286
     passages:
     - Jeremiah 29:11-29:12; 29:14
     - Psalms 129:1-129:2
@@ -228578,7 +228550,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.1667
-    score: 0.4185
+    score: 0.4129
     passages:
     - Mark 11:24
     - Matthew 8:1-8:13
@@ -228602,7 +228574,7 @@ masses:
     date: '420'
     role: church-father
     confidence: 0.1667
-    score: 0.2878
+    score: 0.2808
     passages:
     - Psalms 129:1-129:2
     - Psalms 43:8-43:9
@@ -228632,7 +228604,7 @@ masses:
     date: '1637'
     role: saintly
     confidence: 1.0
-    score: 2.9048
+    score: 2.8958
     passages:
     - Jeremiah 29:11-29:12; 29:14
     - Mark 11:24
@@ -228671,7 +228643,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 1.2931
+    score: 1.2861
     passages:
     - Jeremiah 29:11-29:12; 29:14
     - Mark 11:24
@@ -228771,7 +228743,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 0.5364
+    score: 0.5286
     passages:
     - Jeremiah 29:11-29:12; 29:14
     - Psalms 129:1-129:2
@@ -228811,7 +228783,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.1667
-    score: 0.4185
+    score: 0.4129
     passages:
     - Mark 11:24
     - Matthew 8:23-8:27
@@ -228863,7 +228835,7 @@ masses:
     date: '1637'
     role: saintly
     confidence: 1.0
-    score: 2.9048
+    score: 2.8958
     passages:
     - Colossians 3:12-3:17
     - Jeremiah 29:11-29:12; 29:14
@@ -228992,7 +228964,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 0.63
+    score: 0.6222
     passages:
     - Colossians 3:12-3:17
     - Jeremiah 29:11-29:12; 29:14
@@ -229054,7 +229026,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.1667
-    score: 0.356
+    score: 0.3504
     passages:
     - Mark 11:24
     - Psalms 129:1-129:2
@@ -229094,7 +229066,7 @@ masses:
     date: '1637'
     role: saintly
     confidence: 1.0
-    score: 2.9048
+    score: 2.8958
     passages:
     - 1 Thessalonians 1:2-1:10
     - Jeremiah 29:11-29:12; 29:14
@@ -229198,20 +229170,6 @@ masses:
     - Psalms 43:8-43:9
     - Psalms 84:2
   - work_id: null
-    author: Denis the Carthusian
-    title: Enarrationes in omnes libros sacrae Scripturae
-    date: '1471'
-    role: saintly
-    confidence: 0.6667
-    score: 0.6729
-    passages:
-    - 1 Thessalonians 1:2-1:10
-    - Jeremiah 29:11-29:12; 29:14
-    - Matthew 13:31-13:35
-    - Psalms 129:1-129:2
-    - Psalms 43:8-43:9
-    - Psalms 84:2
-  - work_id: null
     author: Hilary of Poitiers
     title: Tractatus super Psalmos
     date: '367'
@@ -229228,6 +229186,20 @@ masses:
     confidence: 1.0
     score: 0.6667
     passages:
+    - Psalms 129:1-129:2
+    - Psalms 43:8-43:9
+    - Psalms 84:2
+  - work_id: null
+    author: Denis the Carthusian
+    title: Enarrationes in omnes libros sacrae Scripturae
+    date: '1471'
+    role: saintly
+    confidence: 0.6667
+    score: 0.6651
+    passages:
+    - 1 Thessalonians 1:2-1:10
+    - Jeremiah 29:11-29:12; 29:14
+    - Matthew 13:31-13:35
     - Psalms 129:1-129:2
     - Psalms 43:8-43:9
     - Psalms 84:2
@@ -229285,7 +229257,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.1667
-    score: 0.356
+    score: 0.3504
     passages:
     - Mark 11:24
     - Psalms 129:1-129:2
@@ -229472,12 +229444,11 @@ masses:
     date: '1637'
     role: saintly
     confidence: 1.0
-    score: 0.95
+    score: 0.9
     passages:
     - James 5:16-5:20
     - Luke 11:5-11:13
     - Luke 11:9-11:10
-    - Psalms 24:17-24:18; 24:1-24:4
   - work_id: null
     author: Thomas Aquinas
     title: Postilla super Psalmos
@@ -245414,7 +245385,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.4944
+    score: 0.4861
     passages:
     - Daniel 3:58
     - Luke 1:26-1:38
@@ -268382,7 +268353,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.4519
+    score: 0.4478
     passages:
     - Isaiah 66:12-66:14
     - Luke 1:46-1:48; 1:49
@@ -271173,13 +271144,12 @@ masses:
     date: '1637'
     role: saintly
     confidence: 1.0
-    score: 2.7167
+    score: 2.6667
     passages:
     - Ephesians 3:8-3:12; 3:14-3:19
     - John 19:31-19:37
     - John 19:34
     - Matthew 11:29
-    - Psalms 24:8-24:9
   - work_id: null
     author: Albert the Great
     title: Super Iohannem
@@ -275085,7 +275055,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 1.0726
+    score: 1.067
     passages:
     - Exodus 15:11
     - Exodus 15:6
@@ -275103,7 +275073,7 @@ masses:
     date: '1263'
     role: saintly
     confidence: 0.6667
-    score: 1.0277
+    score: 1.024
     passages:
     - Exodus 15:11
     - Exodus 15:6
@@ -275144,7 +275114,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 0.9278
+    score: 0.9236
     passages:
     - Exodus 15:11
     - Exodus 15:6
@@ -275191,16 +275161,6 @@ masses:
     - Psalms 78:11
     - Psalms 78:12
   - work_id: null
-    author: Hilary of Poitiers
-    title: Commentarius in Matthaeum
-    date: '367'
-    role: church-father
-    confidence: 0.1667
-    score: 0.55
-    passages:
-    - Luke 21:9-21:19
-    - Matthew 24:3-24:13
-  - work_id: null
     author: Jerome
     title: Commentarioli in Psalmos
     date: '420'
@@ -275223,6 +275183,15 @@ masses:
     score: 0.5
     passages:
     - Luke 21:9-21:19
+  - work_id: null
+    author: Hilary of Poitiers
+    title: Commentarius in Matthaeum
+    date: '367'
+    role: church-father
+    confidence: 1.0
+    score: 0.5
+    passages:
+    - Matthew 24:3-24:13
   - work_id: null
     author: Isidore of Seville
     title: Quaestiones in Vetus Testamentum
@@ -276506,7 +276475,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 0.9182
+    score: 0.9126
     passages:
     - Exodus 15:11
     - Exodus 15:6
@@ -276521,7 +276490,7 @@ masses:
     date: '1263'
     role: saintly
     confidence: 0.6667
-    score: 0.7193
+    score: 0.7156
     passages:
     - Exodus 15:11
     - Exodus 15:6
@@ -276557,7 +276526,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 0.5778
+    score: 0.5736
     passages:
     - Exodus 15:11
     - Exodus 15:6
@@ -278891,7 +278860,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 1.0726
+    score: 1.067
     passages:
     - Exodus 15:11
     - Exodus 15:6
@@ -278909,7 +278878,7 @@ masses:
     date: '1263'
     role: saintly
     confidence: 0.6667
-    score: 1.0277
+    score: 1.024
     passages:
     - Exodus 15:11
     - Exodus 15:6
@@ -278950,7 +278919,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 0.9278
+    score: 0.9236
     passages:
     - Exodus 15:11
     - Exodus 15:6
@@ -278997,16 +278966,6 @@ masses:
     - Psalms 78:11
     - Psalms 78:12
   - work_id: null
-    author: Hilary of Poitiers
-    title: Commentarius in Matthaeum
-    date: '367'
-    role: church-father
-    confidence: 0.1667
-    score: 0.55
-    passages:
-    - Luke 21:9-21:19
-    - Matthew 24:3-24:13
-  - work_id: null
     author: Jerome
     title: Commentarioli in Psalmos
     date: '420'
@@ -279029,6 +278988,15 @@ masses:
     score: 0.5
     passages:
     - Luke 21:9-21:19
+  - work_id: null
+    author: Hilary of Poitiers
+    title: Commentarius in Matthaeum
+    date: '367'
+    role: church-father
+    confidence: 1.0
+    score: 0.5
+    passages:
+    - Matthew 24:3-24:13
   - work_id: null
     author: Isidore of Seville
     title: Quaestiones in Vetus Testamentum
@@ -279881,17 +279849,6 @@ masses:
     - Psalms 54:2-54:3
     - Psalms 54:23; 54:17-54:19
   - work_id: null
-    author: Cornelius a Lapide
-    title: Commentaria in Scripturam Sacram
-    date: '1637'
-    role: ecclesiastical-writer
-    confidence: 1.0
-    score: 1.05
-    passages:
-    - Isaiah 38:1-38:6
-    - Matthew 8:5-8:13
-    - Psalms 24:1-24:3
-  - work_id: null
     author: Albert the Great
     title: Postilla super Isaiam
     date: '1280'
@@ -279908,6 +279865,16 @@ masses:
     confidence: 1.0
     score: 1.0
     passages:
+    - Matthew 8:5-8:13
+  - work_id: null
+    author: Cornelius a Lapide
+    title: Commentaria in Scripturam Sacram
+    date: '1637'
+    role: ecclesiastical-writer
+    confidence: 1.0
+    score: 1.0
+    passages:
+    - Isaiah 38:1-38:6
     - Matthew 8:5-8:13
   - work_id: null
     author: Hilary of Poitiers
@@ -281154,20 +281121,6 @@ masses:
     - Psalms 20:6
     - Psalms 8:6-8:7
   - work_id: null
-    author: Walafrid Strabo
-    title: Glossa ordinaria
-    date: '849'
-    role: saintly
-    confidence: 0.3333
-    score: 0.4174
-    passages:
-    - John 1:6-1:7
-    - Luke 1:13; 1:15; 1:14
-    - Luke 1:5-1:17
-    - Psalms 20:2
-    - Psalms 20:6
-    - Psalms 8:6-8:7
-  - work_id: null
     author: Thomas Aquinas
     title: Postilla super Psalmos
     date: '1274'
@@ -281175,6 +281128,20 @@ masses:
     confidence: 1.0
     score: 0.4107
     passages:
+    - Psalms 20:2
+    - Psalms 20:6
+    - Psalms 8:6-8:7
+  - work_id: null
+    author: Walafrid Strabo
+    title: Glossa ordinaria
+    date: '849'
+    role: saintly
+    confidence: 0.3333
+    score: 0.4091
+    passages:
+    - John 1:6-1:7
+    - Luke 1:13; 1:15; 1:14
+    - Luke 1:5-1:17
     - Psalms 20:2
     - Psalms 20:6
     - Psalms 8:6-8:7
@@ -282537,11 +282504,6 @@ corpus:
   role: doctor
 - work_id: null
   author: Bede the Venerable
-  title: In Psalmorum librum exegesis
-  date: '735'
-  role: doctor
-- work_id: null
-  author: Bede the Venerable
   title: In Regum librum XXX quaestiones
   date: '735'
   role: doctor
@@ -282584,6 +282546,16 @@ corpus:
   author: Bede
   title: In epistolas septem catholicas
   date: '735'
+  role: doctor
+- work_id: null
+  author: Bernard of Clairvaux
+  title: Homiliae super 'Missus est'
+  date: '1153'
+  role: doctor
+- work_id: null
+  author: Bernard of Clairvaux
+  title: Sermones de Adventu Domini
+  date: '1153'
   role: doctor
 - work_id: null
   author: Bonaventure

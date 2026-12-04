@@ -1,5 +1,5 @@
 {
- "generation_commit": "54393a9533f3db8d3895d510bdcf7f7eb64610d7",
+ "generation_commit": "32bd4520b7e9f8e73331776fafa345667a916749",
  "readers": {
   "claude/articles/canon-law/clerical-celibacy-chastity-and-continence": {
    "canonical": "articles/canon-law/clerical-celibacy-chastity-and-continence",
@@ -1684,6 +1684,156 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "The Second Sunday of Advent: A Concise Study of the Proper in the 1962 Roman Missal"
+  },
+  "claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+    "eligibility": "eligible",
+    "inspected": "2026-12-03",
+    "inspected_by": "Anthropic Claude (claude-opus-5-5): proper-study v20 run 8c9751d023c6a0bb independent web-review iteration 0",
+    "inspection": "Iteration 0 reconverted current sources with tools/web-edition, reproducing the reviewed bytes, and read the whole conversion. A word-by-word comparison with the TeX sections found no difference in the body, the scope appendix or the References; the generated Scriptural Date and Location section was compared by eye. It checked the headings, the internal links, the four senses of each of the four interpretations, the three tables and the absence of TeX debris and production metadata, and compared the cited sources with the texts retained in the library, with the exceptions its result names. It viewed screenshots of a page made with the site's Markdown renderer, layout and stylesheets in headless Chromium, without site JavaScript and with a made-up navigation context: at 1280 px the opening, part of the appointed texts, one four-senses block, the comparison, the date table and the end; at about 485 px the top only, with a measurement showing no horizontal page scroll (conversion SHA-256 b10de1bb2f3d5569bdf8b647befcf40a969ebd2283108c1e9593adedff99d41c). The full site build, the synthesis and homily readers and all PDFs were outside this inspection.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-03",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/generation-metadata.tex",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/main.tex",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+   "edition": "main",
+   "entrypoint": "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+   "kind": "proper-1962",
+   "provider": "claude",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The Third Sunday of Advent: A Study of the Proper in the 1962 Roman Missal"
+  },
+  "claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-homily": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+    "eligibility": "eligible",
+    "inspected": "2026-12-03",
+    "inspected_by": "Anthropic Claude (claude-opus-5-5): proper-study v20 run 8c9751d023c6a0bb independent web-review iteration 0",
+    "inspection": "Iteration 0 reconverted current sources with tools/web-edition, reproducing the reviewed bytes, and read the whole conversion. A word-by-word comparison with the TeX sections found no difference in the body, the scope appendix or the References; the generated Scriptural Date and Location section was compared by eye. It checked the headings, the internal links, the four senses of each of the four interpretations, the three tables and the absence of TeX debris and production metadata, and compared the cited sources with the texts retained in the library, with the exceptions its result names. It viewed screenshots of a page made with the site's Markdown renderer, layout and stylesheets in headless Chromium, without site JavaScript and with a made-up navigation context: at 1280 px the opening, part of the appointed texts, one four-senses block, the comparison, the date table and the end; at about 485 px the top only, with a measurement showing no horizontal page scroll (conversion SHA-256 b10de1bb2f3d5569bdf8b647befcf40a969ebd2283108c1e9593adedff99d41c). The full site build, the synthesis and homily readers and all PDFs were outside this inspection.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-03",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/generation-metadata.tex",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/homily.tex",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-homily",
+   "edition": "homily",
+   "entrypoint": "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-homily",
+   "kind": "proper-1962",
+   "provider": "claude",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The Third Sunday of Advent: The Lord Is Nigh"
+  },
+  "claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-synthesis": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+    "eligibility": "eligible",
+    "inspected": "2026-12-03",
+    "inspected_by": "Anthropic Claude (claude-opus-5-5): proper-study v20 run 8c9751d023c6a0bb independent web-review iteration 0",
+    "inspection": "Iteration 0 reconverted current sources with tools/web-edition, reproducing the reviewed bytes, and read the whole conversion. A word-by-word comparison with the TeX sections found no difference in the body, the scope appendix or the References; the generated Scriptural Date and Location section was compared by eye. It checked the headings, the internal links, the four senses of each of the four interpretations, the three tables and the absence of TeX debris and production metadata, and compared the cited sources with the texts retained in the library, with the exceptions its result names. It viewed screenshots of a page made with the site's Markdown renderer, layout and stylesheets in headless Chromium, without site JavaScript and with a made-up navigation context: at 1280 px the opening, part of the appointed texts, one four-senses block, the comparison, the date table and the end; at about 485 px the top only, with a measurement showing no horizontal page scroll (conversion SHA-256 b10de1bb2f3d5569bdf8b647befcf40a969ebd2283108c1e9593adedff99d41c). The full site build, the synthesis and homily readers and all PDFs were outside this inspection.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-03",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/generation-metadata.tex",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/proper-components.toml",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-synthesis",
+   "kind": "proper-1962",
+   "provider": "claude",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The Third Sunday of Advent: A Concise Study of the Proper in the 1962 Roman Missal"
   },
   "claude/liturgy/roman-rite/1962/propers/temporal/48-eighth-after-pentecost": {
    "canonical": "liturgy/roman-rite/1962/propers/temporal/48-eighth-after-pentecost",
@@ -6284,100 +6434,6 @@
    "source_format": "latex",
    "title": "Abraham and the Daylight Stars"
   },
-  "gemini/articles/scripture/cleopas-emmaus-and-the-two-josephs": {
-   "canonical": "articles/scripture/cleopas-emmaus-and-the-two-josephs",
-   "command": [
-    "tools/tpt",
-    "print-document",
-    "build",
-    "--document",
-    "publication:gemini/articles/scripture/cleopas-emmaus-and-the-two-josephs"
-   ],
-   "declaration": {
-    "blocking_constructs": [],
-    "contents": true,
-    "document": "articles/scripture/cleopas-emmaus-and-the-two-josephs",
-    "eligibility": "eligible",
-    "record_type": "web-edition",
-    "reviewed": "2026-12-03",
-    "schema": 1
-   },
-   "dependencies": [
-    "Makefile",
-    "src/gemini/articles/scripture/cleopas-emmaus-and-the-two-josephs/generation-metadata.tex",
-    "src/gemini/articles/scripture/cleopas-emmaus-and-the-two-josephs/main.tex"
-   ],
-   "dependency_model": "selected Make target; recorder-checked during compilation",
-   "dependency_roots": [
-    "src/gemini/articles/scripture/cleopas-emmaus-and-the-two-josephs",
-    "src/common"
-   ],
-   "document": "articles/scripture/cleopas-emmaus-and-the-two-josephs",
-   "edition": "main",
-   "entrypoint": "src/gemini/articles/scripture/cleopas-emmaus-and-the-two-josephs/main.tex",
-   "family": "publication",
-   "formats": [
-    "pdf"
-   ],
-   "id": "publication:gemini/articles/scripture/cleopas-emmaus-and-the-two-josephs",
-   "kind": "article-scripture",
-   "provider": "gemini",
-   "qualifications": [
-    "Canonical authored layout, figures and source notices are preserved.",
-    "Generated output is not a new visual-review or publication approval."
-   ],
-   "recipe": "make doc",
-   "release_status": "alpha",
-   "source_format": "latex",
-   "title": "Cleopas, Emmaus, and the Two Josephs"
-  },
-  "gemini/articles/scripture/john-6-bread-from-heaven": {
-   "canonical": "articles/scripture/john-6-bread-from-heaven",
-   "command": [
-    "tools/tpt",
-    "print-document",
-    "build",
-    "--document",
-    "publication:gemini/articles/scripture/john-6-bread-from-heaven"
-   ],
-   "declaration": {
-    "blocking_constructs": [],
-    "contents": true,
-    "document": "articles/scripture/john-6-bread-from-heaven",
-    "eligibility": "eligible",
-    "record_type": "web-edition",
-    "reviewed": "2026-12-03",
-    "schema": 1
-   },
-   "dependencies": [
-    "Makefile",
-    "src/gemini/articles/scripture/john-6-bread-from-heaven/generation-metadata.tex",
-    "src/gemini/articles/scripture/john-6-bread-from-heaven/main.tex"
-   ],
-   "dependency_model": "selected Make target; recorder-checked during compilation",
-   "dependency_roots": [
-    "src/gemini/articles/scripture/john-6-bread-from-heaven",
-    "src/common"
-   ],
-   "document": "articles/scripture/john-6-bread-from-heaven",
-   "edition": "main",
-   "entrypoint": "src/gemini/articles/scripture/john-6-bread-from-heaven/main.tex",
-   "family": "publication",
-   "formats": [
-    "pdf"
-   ],
-   "id": "publication:gemini/articles/scripture/john-6-bread-from-heaven",
-   "kind": "article-scripture",
-   "provider": "gemini",
-   "qualifications": [
-    "Canonical authored layout, figures and source notices are preserved.",
-    "Generated output is not a new visual-review or publication approval."
-   ],
-   "recipe": "make doc",
-   "release_status": "alpha",
-   "source_format": "latex",
-   "title": "Bread from Heaven: John 6, Bethlehem, and the Manger"
-  },
   "gemini/articles/scripture/the-linen-cloths-at-the-empty-tomb": {
    "canonical": "articles/scripture/the-linen-cloths-at-the-empty-tomb",
    "command": [
@@ -6518,100 +6574,6 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "Pope Saint Gregory the Great: Monk, Pastor, and Consul of God"
-  },
-  "gemini/biographies/saint-john-chrysostom": {
-   "canonical": "biographies/saint-john-chrysostom",
-   "command": [
-    "tools/tpt",
-    "print-document",
-    "build",
-    "--document",
-    "publication:gemini/biographies/saint-john-chrysostom"
-   ],
-   "declaration": {
-    "blocking_constructs": [],
-    "contents": true,
-    "document": "biographies/saint-john-chrysostom",
-    "eligibility": "eligible",
-    "record_type": "web-edition",
-    "reviewed": "2026-12-03",
-    "schema": 1
-   },
-   "dependencies": [
-    "Makefile",
-    "src/gemini/biographies/saint-john-chrysostom/generation-metadata.tex",
-    "src/gemini/biographies/saint-john-chrysostom/main.tex"
-   ],
-   "dependency_model": "selected Make target; recorder-checked during compilation",
-   "dependency_roots": [
-    "src/gemini/biographies/saint-john-chrysostom",
-    "src/common"
-   ],
-   "document": "biographies/saint-john-chrysostom",
-   "edition": "main",
-   "entrypoint": "src/gemini/biographies/saint-john-chrysostom/main.tex",
-   "family": "publication",
-   "formats": [
-    "pdf"
-   ],
-   "id": "publication:gemini/biographies/saint-john-chrysostom",
-   "kind": "biography",
-   "provider": "gemini",
-   "qualifications": [
-    "Canonical authored layout, figures and source notices are preserved.",
-    "Generated output is not a new visual-review or publication approval."
-   ],
-   "recipe": "make doc",
-   "release_status": "alpha",
-   "source_format": "latex",
-   "title": "Saint John Chrysostom: Preacher of Antioch, Archbishop of Constantinople, and Doctor of the Church"
-  },
-  "gemini/biographies/saint-john-of-damascus": {
-   "canonical": "biographies/saint-john-of-damascus",
-   "command": [
-    "tools/tpt",
-    "print-document",
-    "build",
-    "--document",
-    "publication:gemini/biographies/saint-john-of-damascus"
-   ],
-   "declaration": {
-    "blocking_constructs": [],
-    "contents": true,
-    "document": "biographies/saint-john-of-damascus",
-    "eligibility": "eligible",
-    "record_type": "web-edition",
-    "reviewed": "2026-12-03",
-    "schema": 1
-   },
-   "dependencies": [
-    "Makefile",
-    "src/gemini/biographies/saint-john-of-damascus/generation-metadata.tex",
-    "src/gemini/biographies/saint-john-of-damascus/main.tex"
-   ],
-   "dependency_model": "selected Make target; recorder-checked during compilation",
-   "dependency_roots": [
-    "src/gemini/biographies/saint-john-of-damascus",
-    "src/common"
-   ],
-   "document": "biographies/saint-john-of-damascus",
-   "edition": "main",
-   "entrypoint": "src/gemini/biographies/saint-john-of-damascus/main.tex",
-   "family": "publication",
-   "formats": [
-    "pdf"
-   ],
-   "id": "publication:gemini/biographies/saint-john-of-damascus",
-   "kind": "biography",
-   "provider": "gemini",
-   "qualifications": [
-    "Canonical authored layout, figures and source notices are preserved.",
-    "Generated output is not a new visual-review or publication approval."
-   ],
-   "recipe": "make doc",
-   "release_status": "alpha",
-   "source_format": "latex",
-   "title": "Saint John of Damascus: Monk of Palestine, Defender of Icons, and Doctor of the Church"
   },
   "gemini/devotions/novenas/00-ascension-to-pentecost": {
    "canonical": "devotions/novenas/00-ascension-to-pentecost",
@@ -6800,53 +6762,6 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "The Vulgate: From Old Latin Plurality and Jerome's Workshop to the Nova Vulgata"
-  },
-  "gemini/history/catholic-exorcism/01-history-and-current-practice": {
-   "canonical": "history/catholic-exorcism/01-history-and-current-practice",
-   "command": [
-    "tools/tpt",
-    "print-document",
-    "build",
-    "--document",
-    "publication:gemini/history/catholic-exorcism/01-history-and-current-practice"
-   ],
-   "declaration": {
-    "blocking_constructs": [],
-    "contents": true,
-    "document": "history/catholic-exorcism/01-history-and-current-practice",
-    "eligibility": "eligible",
-    "record_type": "web-edition",
-    "reviewed": "2026-12-03",
-    "schema": 1
-   },
-   "dependencies": [
-    "Makefile",
-    "src/gemini/history/catholic-exorcism/01-history-and-current-practice/generation-metadata.tex",
-    "src/gemini/history/catholic-exorcism/01-history-and-current-practice/main.tex"
-   ],
-   "dependency_model": "selected Make target; recorder-checked during compilation",
-   "dependency_roots": [
-    "src/gemini/history/catholic-exorcism/01-history-and-current-practice",
-    "src/common"
-   ],
-   "document": "history/catholic-exorcism/01-history-and-current-practice",
-   "edition": "main",
-   "entrypoint": "src/gemini/history/catholic-exorcism/01-history-and-current-practice/main.tex",
-   "family": "publication",
-   "formats": [
-    "pdf"
-   ],
-   "id": "publication:gemini/history/catholic-exorcism/01-history-and-current-practice",
-   "kind": "history-account",
-   "provider": "gemini",
-   "qualifications": [
-    "Canonical authored layout, figures and source notices are preserved.",
-    "Generated output is not a new visual-review or publication approval."
-   ],
-   "recipe": "make doc",
-   "release_status": "alpha",
-   "source_format": "latex",
-   "title": "Catholic Exorcism: History, Discipline, and Pastoral Practice"
   },
   "gemini/liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent": {
    "canonical": "liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent",
@@ -7589,53 +7504,6 @@
    "source_format": "latex",
    "title": "Keeping Christmas: A Companion to the 1962 Roman Rite"
   },
-  "gemini/liturgy/roman-rite/comparative/two-missals-one-sacrifice": {
-   "canonical": "liturgy/roman-rite/comparative/two-missals-one-sacrifice",
-   "command": [
-    "tools/tpt",
-    "print-document",
-    "build",
-    "--document",
-    "publication:gemini/liturgy/roman-rite/comparative/two-missals-one-sacrifice"
-   ],
-   "declaration": {
-    "blocking_constructs": [],
-    "contents": true,
-    "document": "liturgy/roman-rite/comparative/two-missals-one-sacrifice",
-    "eligibility": "eligible",
-    "record_type": "web-edition",
-    "reviewed": "2026-12-03",
-    "schema": 1
-   },
-   "dependencies": [
-    "Makefile",
-    "src/gemini/liturgy/roman-rite/comparative/two-missals-one-sacrifice/generation-metadata.tex",
-    "src/gemini/liturgy/roman-rite/comparative/two-missals-one-sacrifice/main.tex"
-   ],
-   "dependency_model": "selected Make target; recorder-checked during compilation",
-   "dependency_roots": [
-    "src/gemini/liturgy/roman-rite/comparative/two-missals-one-sacrifice",
-    "src/common"
-   ],
-   "document": "liturgy/roman-rite/comparative/two-missals-one-sacrifice",
-   "edition": "main",
-   "entrypoint": "src/gemini/liturgy/roman-rite/comparative/two-missals-one-sacrifice/main.tex",
-   "family": "publication",
-   "formats": [
-    "pdf"
-   ],
-   "id": "publication:gemini/liturgy/roman-rite/comparative/two-missals-one-sacrifice",
-   "kind": "mass-comparison",
-   "provider": "gemini",
-   "qualifications": [
-    "Canonical authored layout, figures and source notices are preserved.",
-    "Generated output is not a new visual-review or publication approval."
-   ],
-   "recipe": "make doc",
-   "release_status": "alpha",
-   "source_format": "latex",
-   "title": "Two Missals, One Sacrifice: The 1962 and Postconciliar Roman Missals Compared"
-  },
   "gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/roman-sanctuary-dictionary/altar-server": {
    "canonical": "liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/roman-sanctuary-dictionary/altar-server",
    "command": [
@@ -8171,53 +8039,6 @@
    "source_format": "latex",
    "title": "The Watch of the Coming Lord: A Handbook for Advent in the Postconciliar Roman Rite"
   },
-  "gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas": {
-   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas",
-   "command": [
-    "tools/tpt",
-    "print-document",
-    "build",
-    "--document",
-    "publication:gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"
-   ],
-   "declaration": {
-    "blocking_constructs": [],
-    "contents": true,
-    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas",
-    "eligibility": "eligible",
-    "record_type": "web-edition",
-    "reviewed": "2026-12-03",
-    "schema": 1
-   },
-   "dependencies": [
-    "Makefile",
-    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/generation-metadata.tex",
-    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/main.tex"
-   ],
-   "dependency_model": "selected Make target; recorder-checked during compilation",
-   "dependency_roots": [
-    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas",
-    "src/common"
-   ],
-   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas",
-   "edition": "main",
-   "entrypoint": "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/main.tex",
-   "family": "publication",
-   "formats": [
-    "pdf"
-   ],
-   "id": "publication:gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas",
-   "kind": "seasonal-handbook-postconciliar",
-   "provider": "gemini",
-   "qualifications": [
-    "Canonical authored layout, figures and source notices are preserved.",
-    "Generated output is not a new visual-review or publication approval."
-   ],
-   "recipe": "make doc",
-   "release_status": "alpha",
-   "source_format": "latex",
-   "title": "The Word Made Flesh: A Handbook for Christmas Time in the Postconciliar Roman Rite"
-  },
   "gemini/theology/angelology": {
    "canonical": "theology/angelology",
    "command": [
@@ -8358,53 +8179,6 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "The Dwelling of the Living God: The Ark of the Covenant and the Mother of the Lord"
-  },
-  "gemini/theology/mariology/guadalupe": {
-   "canonical": "theology/mariology/guadalupe",
-   "command": [
-    "tools/tpt",
-    "print-document",
-    "build",
-    "--document",
-    "publication:gemini/theology/mariology/guadalupe"
-   ],
-   "declaration": {
-    "blocking_constructs": [],
-    "contents": true,
-    "document": "theology/mariology/guadalupe",
-    "eligibility": "eligible",
-    "record_type": "web-edition",
-    "reviewed": "2026-12-03",
-    "schema": 1
-   },
-   "dependencies": [
-    "Makefile",
-    "src/gemini/theology/mariology/guadalupe/generation-metadata.tex",
-    "src/gemini/theology/mariology/guadalupe/main.tex"
-   ],
-   "dependency_model": "selected Make target; recorder-checked during compilation",
-   "dependency_roots": [
-    "src/gemini/theology/mariology/guadalupe",
-    "src/common"
-   ],
-   "document": "theology/mariology/guadalupe",
-   "edition": "main",
-   "entrypoint": "src/gemini/theology/mariology/guadalupe/main.tex",
-   "family": "publication",
-   "formats": [
-    "pdf"
-   ],
-   "id": "publication:gemini/theology/mariology/guadalupe",
-   "kind": "marian-apparition",
-   "provider": "gemini",
-   "qualifications": [
-    "Canonical authored layout, figures and source notices are preserved.",
-    "Generated output is not a new visual-review or publication approval."
-   ],
-   "recipe": "make doc",
-   "release_status": "alpha",
-   "source_format": "latex",
-   "title": "Our Lady of Guadalupe: History, Documentary Strata, Inculturated Theology, Sacred Image, and Ecclesial Judgment"
   },
   "gemini/theology/mariology/immaculate-conception": {
    "canonical": "theology/mariology/immaculate-conception",
@@ -8550,57 +8324,6 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "The Seven Sacraments"
-  },
-  "gemini/theology/virtues": {
-   "canonical": "theology/virtues",
-   "command": [
-    "tools/tpt",
-    "print-document",
-    "build",
-    "--document",
-    "publication:gemini/theology/virtues"
-   ],
-   "declaration": {
-    "basis": "wide-matrix",
-    "blocking_constructs": [
-     "landscape"
-    ],
-    "contents": true,
-    "document": "theology/virtues",
-    "eligibility": "conditional",
-    "rationale": "Appendix B sets the fifty-one-row Synoptic Table of the Virtues in a five-column landscape table; the web reader renders it as a scrollable wide table.",
-    "record_type": "web-edition",
-    "reviewed": "2026-12-03",
-    "schema": 1
-   },
-   "dependencies": [
-    "Makefile",
-    "src/gemini/theology/virtues/generation-metadata.tex",
-    "src/gemini/theology/virtues/main.tex"
-   ],
-   "dependency_model": "selected Make target; recorder-checked during compilation",
-   "dependency_roots": [
-    "src/gemini/theology/virtues",
-    "src/common"
-   ],
-   "document": "theology/virtues",
-   "edition": "main",
-   "entrypoint": "src/gemini/theology/virtues/main.tex",
-   "family": "publication",
-   "formats": [
-    "pdf"
-   ],
-   "id": "publication:gemini/theology/virtues",
-   "kind": "virtues",
-   "provider": "gemini",
-   "qualifications": [
-    "Canonical authored layout, figures and source notices are preserved.",
-    "Generated output is not a new visual-review or publication approval."
-   ],
-   "recipe": "make doc",
-   "release_status": "alpha",
-   "source_format": "latex",
-   "title": "The Virtues: An Aristotelian, Augustinian, and Thomistic Reference Work"
   },
   "gpt/articles/canon-law/clerical-celibacy-chastity-and-continence": {
    "canonical": "articles/canon-law/clerical-celibacy-chastity-and-continence",
@@ -16186,6 +15909,156 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "Third Sunday of Advent, Year B: Concise study"
+  },
+  "gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-12-03",
+    "inspected_by": "GPT, proper-study v20 run 064ec68e4dfdf252, web-review iteration 0",
+    "inspection": "Compared the canonical TeX, generated Markdown and site-rendered article structure, including both interpretations and their four senses, 18 appointed-text anchors, 39 endnotes, 11 references and 79 internal links. No browser viewport was inspected. Markdown SHA-256 bccbf46eef9f24d0f850aab7e37869e20ce6ad4df5c92efb662b8b24f94e7955.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-03",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/main.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b",
+   "edition": "main",
+   "entrypoint": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b",
+   "kind": "proper-postconciliar",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Fourth Sunday of Advent, Year B: David’s house and Mary’s answer"
+  },
+  "gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b-homily": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-12-03",
+    "inspected_by": "GPT, proper-study v20 run 064ec68e4dfdf252, web-review iteration 0",
+    "inspection": "Compared the canonical TeX, generated Markdown and site-rendered article structure, including both interpretations and their four senses, 18 appointed-text anchors, 39 endnotes, 11 references and 79 internal links. No browser viewport was inspected. Markdown SHA-256 bccbf46eef9f24d0f850aab7e37869e20ce6ad4df5c92efb662b8b24f94e7955.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-03",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/homily.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b-homily",
+   "edition": "homily",
+   "entrypoint": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b-homily",
+   "kind": "proper-postconciliar",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Fourth Sunday of Advent, Year B: The question Mary asked"
+  },
+  "gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b-synthesis": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-12-03",
+    "inspected_by": "GPT, proper-study v20 run 064ec68e4dfdf252, web-review iteration 0",
+    "inspection": "Compared the canonical TeX, generated Markdown and site-rendered article structure, including both interpretations and their four senses, 18 appointed-text anchors, 39 endnotes, 11 references and 79 internal links. No browser viewport was inspected. Markdown SHA-256 bccbf46eef9f24d0f850aab7e37869e20ce6ad4df5c92efb662b8b24f94e7955.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-03",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/proper-components.toml",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b-synthesis",
+   "kind": "proper-postconciliar",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Fourth Sunday of Advent, Year B: Concise study"
   },
   "gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s26-most-holy-trinity-year-a": {
    "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s26-most-holy-trinity-year-a",

@@ -1,0 +1,7 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/publication.toml",
+  "disposition": "PASS",
+  "iteration": 0,
+  "stage": "build-artifacts",
+  "summary": "Validated the three declared source outputs: content schema check with its three owning gates, both artifact-gate commands, per-edition preflight and provenance, and fresh seals equal to the four accepted reviews. Source identities are recorded in research/production-review.md, the only file changed. No print export was requested or built. make -k check-sources fails only in check-publication-inventories, because the leaf is not yet in the Claude inventory (install-publication owns it). Not repaired, for the study's owner: sections/90-apparatus.tex lines 10-11 say the Sundays of Advent are preferred to any occurring feast, without the exception for the Immaculate Conception; it does not affect 13 December. To commit: the leaf's research/production-review.md, with the rest of the run's uncommitted source files."
+}

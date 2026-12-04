@@ -141,6 +141,24 @@ class EditionSelectionTests(unittest.TestCase):
         self.assertIn("Long.", selected["canonical_body"])  # the raw files, for paragraph audits
         self.assertEqual(selected["edition"], "synthesis")
 
+    def test_companion_projects_the_print_chronology_style_and_retains_its_source(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            src = Path(temporary) / "src"
+            leaf = src / "test/studies/subject"
+            leaf.mkdir(parents=True)
+            style = src / "common/chronology-passage-table.tex"
+            style.parent.mkdir()
+            style.write_bytes((ROOT / "src/common" / style.name).read_bytes())
+            entrypoint = leaf / "synthesis.tex"
+            entrypoint.write_text(
+                r"\begin{document}\input{common/chronology-passage-table}\end{document}")
+            with mock.patch.object(DRIVER, "SRC", src):
+                selected = DRIVER.edition_selection("test", entrypoint, "synthesis")
+            self.assertEqual(selected["sources"][style], selected["body"])
+            self.assertIn(r"\chronologypassagecells}[2]{#1 & #2}", selected["body"])
+            self.assertNotIn(r"\newsavebox", selected["body"])
+            self.assertIn(style.read_text(), selected["canonical_body"])
+
 
 class ReaderUniverseTests(unittest.TestCase):
     """Every eligible and conditional leaf has readers, companions included."""

@@ -11,7 +11,7 @@ Last reconciled: 2026-12-03.
 
 <!-- promised-deliverable: gemini-wave-4-showcase-and-cleopas-2026-12-03 -->
 
-**Committed and locally verified on `feature/triptych/docs` (not yet pushed).**
+**Reconciled with `origin/main` (`976ebf3fad`), locally verified across all deploy gates, and authorized for push to `origin/main`.**
 Gemini expanded from 41 to 56 publications with 15 new independently authored,
 blind-reader cold-reviewed, remediated, and sign-off certified (`PASS`) leaves
 across 10 parallel authoring lanes:
@@ -62,12 +62,93 @@ across 10 parallel authoring lanes:
 All 15 editions (349 pages total) prepared and compiled cleanly under the pinned
 `wasmtex-2026-47ff73bab1a2e548` native-print runtime (`0` failures), all 15
 leaves carry `research/cold-review.md` records with zero raw session UUIDs or
-machine paths, `tools/source-inventory` adds a Gemini-only nonpublication owner
-for the pre-existing `magnificat-icon` dossier so all three provider inventories
-check clean (56 Gemini publications), and local deploy gates
-(`check-corpus-index`, `check-release-bindings`, `check-deployment-sources`,
-`public-site`, `public-alpha verify --deployment-target github-pages`, and
-`check-promised-deliverables`) passed on `feature/triptych/docs`.
+machine paths, Gemini source inventories check clean (56 publications), and
+local deploy gates (`check-corpus-index`, `check-release-bindings`,
+`check-deployment-sources`, `public-site`, `public-alpha verify --deployment-target github-pages`,
+and `check-promised-deliverables`) passed over the merged tree before pushing
+to `origin/main`.
+
+## GPT U.S. Fourth Sunday of Advent, Year B, 20 December 2026
+
+<!-- promised-deliverable: gpt-pc-s04-b-2026-12-20 -->
+
+The U.S. calendar appoints Lectionary no. 11 for the Fourth Sunday of Advent,
+Year B, on 20 December 2026. The full study and its companions follow the
+promise to David through Psalm 89 and the Annunciation, alongside the
+obedience of faith in Romans. [Research scope](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/scope.md)
+
+Run `064ec68e4dfdf252` reached **ACCEPTED** after independent reviews of
+the research, full study, concise guide, homily and web reader. Two exports
+reproduced the archive byte for byte with 37 packets, 37
+results and 0 recorded interventions. [Production record](workflows/reviews/gpt-pc-s04-b-advent-2026-12-20/CYCLES.md)
+and [archive verification](workflows/reviews/gpt-pc-s04-b-advent-2026-12-20/ARCHIVE-VERIFICATION.json)
+
+Native print compilation verified the 24-page full study,
+10-page concise guide and 3-page parish homily.
+[Print receipts](workflows/reviews/gpt-pc-s04-b-advent-2026-12-20/NATIVE-PRINT/summary.json)
+
+After integration with the 1962 Advent III publication, the Fourth Sunday
+study and concise guide reproduced the reviewed text with updated revision
+timestamps. The homily reproduced byte for byte.
+
+GitHub Pages deployed revision `63b84a294b` after the Actions API recovered
+the named source-check results for that same commit. All three links in the live
+Novus Ordo catalog opened the expected readers. Their HTML matched the
+verified local build byte for byte. [Pages deployment](https://github.com/spincyc/triptych/actions/runs/47239867983) and
+[Novus Ordo catalog](https://mystago.gy/library/novus-ordo-liturgy.html)
+
+## Claude 1962 Third Sunday of Advent, 2026-12-13
+
+<!-- promised-deliverable: claude-1962-03-advent-2026-12-13 -->
+
+**Complete and verified live.** On 2026-12-03 the
+maintainer asked for the Claude 1962 proper-study documents for the Third
+Sunday of Advent, with publication to `main` on completion.
+
+Sunday, 13 December 2026 is the Third Sunday of Advent, permanent identity
+`03`, `liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent`.
+St Lucy's feast falls on the same date and is not commemorated (Rubricae
+generales 15, 95, 111 a). The production plan records the one-provider
+authorization. This is an independent Claude production; the published GPT and
+Gemini leaves for the same identity were closed to every stage.
+
+Run `8c9751d023c6a0bb` (`proper-study` v20) was seeded at the authorization commit
+`f5339c9335`. It reached ACCEPTED with 37 packets, 37 results and 25
+interventions, with no escalations. It went through five cycles, all content
+defects found by cold reviews:
+- research once: a misread quotation in Augustine, an interpretation its own witness contradicted, Anthony of Padua missing from a comparison, and Aquinas rows deferred without need;
+- the study twice: Fathers and appointed texts credited with the study's own inferences, John as the voice never explained, a difficulty left unanswered and English composed for two prayers, then one more credited claim;
+- the concise study once: a comparison that misled on which interpretation answers what;
+- the homily once: what the Lord's nearness is, and unclear pronouns.
+
+The web review passed on its first try.
+
+| Commit | What it holds |
+| --- | --- |
+| `d83fd90d8d` | source registrations and the chronology event for the Gospel |
+| `c317b7ac91` | the leaf; edition stamp `2026-12-03T17:51:36Z` |
+| `3ad4414aca` | the web receipt |
+| `2270706b1a` | installation: the Third Sunday row's Claude cell, three release records, products re-recorded, 120 binding paths refreshed |
+
+Advisories stand. SYN-002 (the study's scope appendix omits the Immaculate
+Conception exception), HOM-008, STU-023, STU-027 and WEB-001 are worth a first
+revision. The chronology event also adds a generated date row to the GPT and
+Gemini readers of this Sunday; their sources are unchanged. The run is archived
+in the leaf; the driver's account, with the defects left for other owners, is
+[CYCLES.md](workflows/reviews/claude-1962-03-production-2026-12-03/CYCLES.md).
+
+`main` took the work as a fast-forward to `c43a56d0ef` after every deployment
+gate passed locally, and the Pages run deployed that commit
+([47225960548](https://github.com/spincyc/triptych/actions/runs/47225960548)).
+The live study, concise study and homily readers, their three print pages, the
+Traditional Latin Mass catalog and the GPT and Gemini readers of this Sunday
+match the local build byte for byte, and the publication manifest is equal as
+JSON. Native print compiled the study at 23 pages, the concise study at 11 and
+the homily at 3.
+
+Merging `main` left two things to their owners: the GPT and Gemini publication
+inventories are stale on `main`, so the source-family ledger could not be
+refreshed. Neither is a deployment gate.
 
 ## GPT U.S. Third Sunday of Advent, Year B, 13 December 2026
 

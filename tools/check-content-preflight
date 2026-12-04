@@ -2821,7 +2821,7 @@ def _orientation_tables(printed, found, leaf, *, required):
     problems, cleaned, seen = [], {}, 0
     tables_seen = 0
     table_re = re.compile(
-        r"\\begin\{(?P<environment>chronology(?:orientation|shared|comparison)table)\}"
+        r"\\begin\{(?P<environment>chronology(?:orientation|shared|comparison|passage)table)\}"
         r"(?P<rows>.*?)\\end\{(?P=environment)\}", re.S,
     )
     for path, text in printed.items():
