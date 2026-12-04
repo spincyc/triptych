@@ -68787,6 +68787,7 @@ title = "Commentaria in Exodum"
 whole = true
 locator = "Munich canvas 394–785, original PDF pp. 395–786."
 basis = "Separate prologue and table, opening book I printed 382, fourth-book explicit printed 765. https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00036900/manifest"
+work_id = "work.rabanus-maurus.commentaria-in-exodum"
 
 [[containers]]
 id = "work.rudolf-peiper.alcimi-ecdicii-aviti-opera"
@@ -68815,3 +68816,31 @@ work_id = "work.avitus-of-vienne.de-spiritalis-historiae-gestis"
 whole = false
 locator = "Lecture XVIII, pp.148–156 = physical PDF pp.167–175."
 basis = "Six separately attributed excerpts from books I–III, surrounded by Guizot’s criticism and Milton quotations. https://archive.org/download/in.ernet.dli.2015.42539/2015.42539.The-History-Of-Civilization--Vol2.pdf#page=167"
+
+[[containers]]
+id = "work.jacques-paul-migne.patrologia-latina-volume-108"
+manifest_sha256 = "623316b3fb65165fe2451257182df423d54010a49718189735c64df067d8cc1f"
+status = "resolved"
+basis = "artifact.jacques-paul-migne.patrologia-latina-volume-108.1864-paris.toronto-ia-pdf-fd52e82d. Whole four-book Exodus, 1864 Toronto PDF pp.9–127, cols.9–246. The 1851 Lille physical order is separately recorded. https://archive.org/download/patrologiaecur108mign/patrologiaecur108mign.pdf#page=9"
+
+[[containers.constituents]]
+author = "Rabanus Maurus"
+title = "Commentaria in Exodum"
+work_id = "work.rabanus-maurus.commentaria-in-exodum"
+whole = true
+locator = "1864 PDF 9–127 and 1851 PDF 6–124, with first four work leaves out of order in the latter."
+basis = "Whole four-book Exodus, 1864 Toronto PDF pp.9–127, cols.9–246. The 1851 Lille physical order is separately recorded. https://archive.org/download/patrologiaecur108mign/patrologiaecur108mign.pdf#page=9"
+
+[[containers]]
+id = "work.henry-osborn-taylor.mediaeval-mind-volume-two"
+manifest_sha256 = "fb3d1083f7d8c2b99f26a5915db67c45c8cb0db42a86f3d9a33fcd790e5dc74e"
+status = "resolved"
+basis = "artifact.henry-osborn-taylor.mediaeval-mind-volume-two.1911-london.ia-pdf-3801dda0. Taylor’s historical discussion quotes the dedication on printed p.47, PDF p.59, note 2. https://archive.org/download/mediaevalmindhis02tayliala/mediaevalmindhis02tayliala.pdf#page=59"
+
+[[containers.constituents]]
+author = "Rabanus Maurus"
+title = "Commentaria in Exodum"
+work_id = "work.rabanus-maurus.commentaria-in-exodum"
+whole = false
+locator = "Vol. II, chapter XXVII, p.47, PDF p.59."
+basis = "Taylor’s historical discussion quotes the dedication on printed p.47, PDF p.59, note 2. https://archive.org/download/mediaevalmindhis02tayliala/mediaevalmindhis02tayliala.pdf#page=59"

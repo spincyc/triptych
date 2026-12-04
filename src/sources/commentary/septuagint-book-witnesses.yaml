@@ -11,6 +11,90 @@ schema: 1
 fragment_register: src/sources/commentary/fragment-loci.yaml
 harvest_register: src/sources/commentary/book-commentary-audit.yaml
 witnesses:
+  rabanus-exodus-prael:
+    author: Rabanus Maurus
+    title: Commentaria in Exodum, four books
+    edition: Johannes Prael, Cologne, 1532
+    language: la
+    url: https://www.digitale-sammlungen.de/en/view/bsb00036900?page=424
+    rights: Public domain in the United States. The historical print was issued before 1931. The project transcribed or
+      optically read these historical pages and retains source-specific credit.
+    tradition: Complete early printing in the shared Munich Genesis–Exodus volume.
+    work_id: work.rabanus-maurus.commentaria-in-exodum
+    edition_id: edition.rabanus-maurus.commentaria-in-exodum.1532-cologne-prael
+    artifact_id: artifact.rabanus-maurus.commentaria-in-exodum.1532-cologne-prael.checked-selections-23f3dd7c
+  rabanus-exodus-migne:
+    author: Rabanus Maurus
+    title: Commentariorum in Exodum libri quatuor
+    edition: J.-P. Migne, PL 108, Paris, 1864
+    language: la
+    url: https://archive.org/download/patrologiaecur108mign/patrologiaecur108mign.pdf#page=35
+    rights: Public domain in the United States. The historical print was issued before 1931. The project transcribed or
+      optically read these historical pages and retains source-specific credit.
+    tradition: The commentary distinguishes Greek, Hebrew and Latin readings and preserves some readings that differ from
+      the running text of Swete.
+    work_id: work.rabanus-maurus.commentaria-in-exodum
+    edition_id: edition.rabanus-maurus.commentaria-in-exodum.1864-paris-migne-pl108
+    artifact_id: artifact.rabanus-maurus.commentaria-in-exodum.1864-paris-migne-pl108.checked-selections-dcbc109b
+  rabanus-exodus-taylor:
+    author: Rabanus Maurus
+    title: Commentaria in Exodum, English preface selection
+    edition: Henry Osborn Taylor, The Mediaeval Mind II, London, 1911
+    language: en
+    url: https://archive.org/download/mediaevalmindhis02tayliala/mediaevalmindhis02tayliala.pdf#page=59
+    rights: Public domain in the United States. The historical print was issued before 1931. The project transcribed or
+      optically read these historical pages and retains source-specific credit.
+    tradition: Taylor renders part of Rabanus’s biblical interpretation in the preface to Freculph.
+    work_id: work.rabanus-maurus.commentaria-in-exodum
+    edition_id: edition.rabanus-maurus.commentaria-in-exodum.1911-taylor-preface
+    artifact_id: artifact.rabanus-maurus.commentaria-in-exodum.1911-taylor-preface.translated-opening-41da721e
+  rabanus-exodus-duemmler:
+    author: Rabanus Maurus
+    title: Hrabanus, Epistola 9, the Exodus preface
+    edition: Ernst Dümmler, Hrabanus Maurus, Epistola 9, in MGH Epistolae V, Epistolae Karolini aevi III, pp.394–396. The
+      BSB catalogue dates the bound volume to 1899. Its no.9 headnote assigns 822–829 and lists five manuscript witnesses.
+      https://www.dmgh.de/mgh_epp_5/index.htm#page/395/mode/1up
+    language: la
+    url: https://www.dmgh.de/mgh_epp_5/index.htm#page/395/mode/1up
+    rights: Public domain in the United States. The historical print was issued before 1931. The project transcribed or
+      optically read these historical pages and retains source-specific credit.
+    tradition: Independent Latin witness to part of the commentary.
+    work_id: work.rabanus-maurus.commentaria-in-exodum
+    edition_id: edition.rabanus-maurus.commentaria-in-exodum.1899-dummler-mgh-letter-9
+    artifact_id: artifact.rabanus-maurus.commentaria-in-exodum.1899-dummler-mgh-letter-9.letter-nine-a9045691
+  rabanus-exodus-karlsruhe:
+    author: Rabanus Maurus
+    title: Commentarius in Exodum, Karlsruhe manuscript
+    edition: Reichenau, tenth century, Badische Landesbibliothek Karlsruhe, Cod. Aug. perg. 49. Digitized by BLB in 2015.
+      The separately titled Exodus section runs from numbered p.103 to p.238. Dümmler identifies p.103 as the A manuscript
+      of letter 9. https://digital.blb-karlsruhe.de/i3f/v20/3204636/canvas/3206303
+    language: la
+    url: https://digital.blb-karlsruhe.de/i3f/v20/3204636/canvas/3206304
+    rights: Medieval manuscript. Its custodian marks the digitization as public domain. Project transcriptions were checked
+      on the specified leaves.
+    tradition: Independent Latin witness to part of the commentary.
+    work_id: work.rabanus-maurus.commentaria-in-exodum
+    edition_id: edition.rabanus-maurus.commentaria-in-exodum.karlsruhe-aug-perg-49
+    artifact_id: artifact.rabanus-maurus.commentaria-in-exodum.karlsruhe-aug-perg-49.checked-readings-cab020bd
+  haimo-auxerre-genesis-garnier-1884:
+    author: Haimo of Auxerre
+    title: Commentarius in Genesim
+    edition: Garnier frères, PL 131, Paris 1884. Printed under Remigius.
+    work_id: work.remigius-of-auxerre.commentarius-in-genesim
+    edition_id: edition.remigius-of-auxerre.commentarius-in-genesim.1884-garnier-pl131
+    artifact_id: artifact.remigius-of-auxerre.commentarius-in-genesim.1884-garnier-pl131.latin-columns-107-108-0701fda1
+    language: la
+    url: https://archive.org/download/patrologiaecursu0131mign/page/n59.jpg?scale=1
+    rights: The medieval Latin and the 1884 printing are public domain in the United States. The project provides its own
+      transcription.
+    tradition: Haimo explains Gad by a Greek word for fortune. The lexical comparison is documented from the Paris printing
+      and Swete’s Greek running text. A second gloss on Genesis 33:10 contrasts the Greek noun with and without the article.
+      Swete I, p. 63 reads πρόσωπον θεοῦ. The opening chapters also compare Eden, Cain and Abel, Noah, the ark and the
+      descendants of Noah with the Greek tradition, and identify the land of Job. Glosses in Genesis 13–28 compare twelve
+      passages in Greek Genesis and one each in Exodus, Deuteronomy and Habakkuk. The concordance records the readings
+      of the running text and variant apparatus separately. The ending compares Jacob, Joseph and their families with the
+      Greek text at ten edition-native Genesis addresses. The source concordance records four other versional comparisons
+      separately.
   gregory-apologia-migne-greek:
     author: Gregory of Nyssa
     title: Apologia in Hexaemeron
@@ -1190,6 +1274,21 @@ witnesses:
 books:
   Gen:
     witnesses:
+    - id: haimo-auxerre-genesis-garnier-1884
+      status: text-inspected
+      locator: PL 131, cols. 107D–108A, Genesis 30:11. Swete I, p. 54. PL 131, col. 110, Genesis 33:10. Swete I, p. 63. The
+        opening glosses on Genesis 2–10 occupy cols. 60–81. Glosses on Genesis 13–28, PL 131, cols. 83–106. PL 131, cols.
+        110–134. Swete I, Genesis 36:24, 37:28, 37:35, 40:16–17, 43:11, 46:27, 46:34, 47:31 and 50:10 (pp. 69, 72–73, 78,
+        85, 93–94, 96, 102).
+      url: https://archive.org/download/theoldtestamenti00unknuoft/page/n85.jpg?scale=2
+      evidence: Haimo gives the Greek term tychis for felicitas or fortuna. Swete reads Ἐν τύχῃ immediately before the naming
+        of Gad. The word for God has no article in the Greek phrase at Genesis 33:10, as Haimo observes in his separate gloss
+        on Jacob and Esau. The edition-specific source concordance distinguishes fourteen matched native addresses from four
+        comparisons that the running Greek cannot substantiate. Twelve further Genesis passages have an identified Greek
+        correspondence. Seven further Genesis comparisons differ in their wording and remain recorded in the concordance.
+        The individually checked Greek readings include the gold price for Joseph, his buyer’s office, the baker’s loaves,
+        the seventy-five persons and the staff. The printed running text and its physical locations are preserved in the
+        ending concordance.
     - id: gregory-apologia-migne-greek
       status: text-inspected
       locator: PG 44, opening objections and the interpretation of invisible and unwrought earth, cols. 61–80
@@ -1565,6 +1664,42 @@ books:
     held_example: passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.88
   Ex:
     witnesses:
+    - id: haimo-auxerre-genesis-garnier-1884
+      status: text-inspected
+      locator: Garnier 1884, gloss 15.9, PL 131, col. 86. Swete, Ex 13:18, p. 130.
+      url: https://archive.org/download/theoldtestamenti00unknuoft/page/n161.jpg?scale=2
+      evidence: Haimo compares the fourth generation returning in Genesis 15:16 with the fifth generation of the Israelites
+        leaving Egypt. Swete prints πέμπτῃ δὲ γενεᾷ in the running text of Exodus 13:18 on page 130, across the second line
+        of verse 18. The Clementine reads armati. The commentary ascribes the saying to Moses.
+    - id: rabanus-exodus-prael
+      status: text-inspected
+      locator: I.7 and I.8, Munich canvases 424–430, printed pp.404–410.
+      url: https://www.digitale-sammlungen.de/en/view/bsb00036900?page=424
+      evidence: Both chapters have the same printed heading. The body first explains Moses’ speech and then the return to
+        Egypt.
+    - id: rabanus-exodus-migne
+      status: text-inspected
+      locator: II.1 on Exodus 13:18, PL 108 cols.55–62.
+      url: https://archive.org/download/patrologiaecur108mign/patrologiaecur108mign.pdf#page=35
+      evidence: Rabanus distinguishes the fifth generation in the Septuagint from the armed ascent associated with Aquila
+        and Hebrew; Swete’s running Greek gives the fifth generation.
+    - id: rabanus-exodus-taylor
+      status: text-inspected
+      locator: Printed p.47, historical volume II, PDF p.59.
+      url: https://archive.org/download/mediaevalmindhis02tayliala/mediaevalmindhis02tayliala.pdf#page=59
+      evidence: The selection interprets the crossing as baptism and the manna and water as spiritual food and drink.
+    - id: rabanus-exodus-duemmler
+      status: text-inspected
+      locator: MGH Epp. V, pp.394–396, no.9, with the final blessing on p.396.
+      url: https://www.dmgh.de/mgh_epp_5/index.htm#page/395/mode/1up
+      evidence: The letter explains the Passover, the crossing of the sea, manna and the water from the rock using Pauline
+        and Johannine testimony.
+    - id: rabanus-exodus-karlsruhe
+      status: text-inspected
+      locator: Cod. Aug. perg. 49, pp.103–238, with the exposition beginning on p.104.
+      url: https://digital.blb-karlsruhe.de/i3f/v20/3204636/canvas/3206304
+      evidence: The text interprets the household that entered Egypt; its final extant leaf breaks off while interpreting
+        the prohibition of a covenant with the inhabitants of the land.
     - id: gregory-apologia-migne-greek
       status: text-inspected
       locator: PG 44 cols. 121–124, conclusion of the address to Peter
@@ -1733,6 +1868,14 @@ books:
     held_example: passage.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.4.3
   Deut:
     witnesses:
+    - id: haimo-auxerre-genesis-garnier-1884
+      status: text-inspected
+      locator: Garnier 1884, gloss 23.2, PL 131, col. 96. Swete, Deut 6:13, p. 355.
+      url: https://archive.org/download/theoldtestamenti00unknuoft/page/n386.jpg?scale=2
+      evidence: Haimo distinguishes the adoration and service owed to God. Swete’s Deuteronomy 6:13 prints φοβηθήσῃ and αὐτῷ
+        λατρεύσεις. Its apparatus records προσκυνήσεις for φοβηθήσῃ, the addition of μόνῳ after αὐτῷ and a form of λατρεύω
+        in witness A. Haimo’s quotation also corresponds to the Gospel forms of the command. No particular Greek witness
+        is identified by him.
     - id: theodoret-octateuch-sophia-greek
       status: text-inspected
       locator: Book and question 5.13, 5.28, 5.42
@@ -2142,6 +2285,12 @@ books:
     held_example: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.assuerus-regnum
   Job:
     witnesses:
+    - id: haimo-auxerre-genesis-garnier-1884
+      status: text-inspected
+      locator: PL 131, Garnier 1884, gloss 10.17, printed col. 81. Swete II, p. 519, Job 1:1.
+      url: https://archive.org/download/oldtestamentingr02swetuoft/page/n536.jpg?scale=2
+      evidence: Haimo explains Hus in the genealogy through the land of Job and refers to the Greek designation Ausititem.
+        Swete prints Αὐσίτιδι at Job 1:1.
     - id: haimo-auxerre-genesis-pl131
       status: text-inspected
       locator: PL 131, Genesis gloss 10.17 on the sons of Aram, and Swete II, p.519.
@@ -2494,6 +2643,13 @@ books:
         exposition and running scriptural lemmata.
   Hab:
     witnesses:
+    - id: haimo-auxerre-genesis-garnier-1884
+      status: text-inspected
+      locator: Garnier 1884, gloss 27.5, PL 131, col. 105. Swete, Hab 3:14, p. 62.
+      url: https://archive.org/download/theoldtestamenti03swetuoft/page/n85.jpg?scale=2
+      evidence: 'Haimo describes an unnamed prophet’s poor man eating in secret as he interprets Esau’s return. Swete III,
+        printed p. 62, Habakkuk 3:14, has the poor man as subject of eating in its third line. The Clementine has the poor
+        person as object. The opening clause differs: Haimo has mouths, while Swete has bridles.'
     - id: haimo-auxerre-genesis-pl131
       status: text-inspected
       locator: Haimo on Esau, unit 27.5. Swete III, p. 62, Habakkuk 3:14.
