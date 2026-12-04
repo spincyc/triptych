@@ -106,7 +106,8 @@ help (G, 0.65), bodily need (B, 0.66) and acceptance (A, 0.77).
 
 Both readers were Claude models, so this is not evidence that a human reader
 would agree. The comparison was made before the definitions above were written,
-and the codes have changed since.
+and the codes have changed since. `second-readers.tsv` keeps both readers' codes
+as they were compared.
 
 Later the same day another reader coded 100 fresh prayers (seed 20261204, in
 proportion to each kind) from the Latin, with only the definitions above to go
@@ -120,7 +121,8 @@ sample, as T, K and C have, cannot support a kappa of its own. Six of the 100 ha
 been in the first sample; without them kappa is 0.90. Of the 22 prayers coded
 differently, 6 showed the study departing from its own definitions. Those and
 four more like them have since been corrected. The figures are for the codes as
-they stood before.
+they stood before. `second-readers.tsv` keeps this reader's codes, which are the
+same as the corrected ones for 84 of the 100.
 
 ## Outside the scope
 
