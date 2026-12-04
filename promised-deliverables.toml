@@ -3,8 +3,8 @@ schema_version = 1
 [[deliverables]]
 id = "claude-showcase-publications-2026-12-03"
 owner = "PROJECT-WORK.md"
-promise = "Rewrite the Claude Creature Before God trilogy, its two companion essays and the life of Saint Thomas Aquinas; write new Claude studies of the prayers of the 1962 Missal and of the virtues; and give the Claude angelology treatise a multi-page web edition, on the workspace branch."
-state = "candidate"
+promise = "Rewrite the Claude Creature Before God trilogy, its two companion essays and the life of Saint Thomas Aquinas; write new Claude studies of the prayers of the 1962 Missal and of the virtues; and give the Claude angelology treatise a multi-page web edition, on the workspace branch; then, as asked on 2026-12-04, reconcile the work with main and push it."
+state = "complete"
 
   [[deliverables.requirements]]
   id = "claude-showcase-creature-trilogy"
@@ -76,6 +76,12 @@ state = "candidate"
     "src/claude/theology/virtues/research/cold-review-6.md",
     "src/claude/theology/virtues/research/cold-review-7.md",
   ]
+
+  [[deliverables.requirements]]
+  id = "claude-showcase-main-and-pages"
+  criterion = "The validated work reaches origin/main after the deploy gates pass locally, the Pages run (build, print-compile and deploy) succeeds, and the live reader routes match the local site build."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md"]
 
 [[deliverables]]
 id = "claude-pc-s03-advent-year-b-2026-12-13"

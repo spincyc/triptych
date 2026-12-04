@@ -13,8 +13,7 @@ Last reconciled: 2026-12-04.
 
 On 2026-12-03 the maintainer asked for the whole recommended list of Claude
 work, carried out in parallel, and on 2026-12-04 for it to be reconciled with
-`main` and pushed. **Finished, reviewed and merged with `main`; not yet verified
-live.**
+`main` and pushed. **Complete and verified live.**
 
 | Work | Kind | Leaf |
 | --- | --- | --- |
@@ -35,10 +34,17 @@ the reviewer's words. Each leaf's `research/` directory holds its reviews. All
 eight PDFs compile, with no text past a margin, and the whole site builds and
 passes `tools/public-alpha verify --deployment-target github-pages`.
 
+`main` took the work as a fast-forward to `0d71387677`, and the Pages run deployed
+that commit
+([47368029568](https://github.com/spincyc/triptych/actions/runs/47368029568)). The
+live readers of the eight works and *The Angels*, and the faith and biographies
+catalogs, match the local build byte for byte; the publication manifest is equal
+as JSON. The reviewers were all Claude agents.
+
 A comparison of the prayers of the two Missals is excluded, because the
 repository holds the text of only 69 of about 500 postconciliar Collects. The
-Claude Third Sunday of Advent is being produced separately and is not part of
-this deliverable.
+Claude Third Sunday of Advent was produced separately and is not part of this
+deliverable.
 
 ## Claude postconciliar Third Sunday of Advent, Year B, 2026-12-13
 
