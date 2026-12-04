@@ -309,7 +309,7 @@ in the registered printing, whose files are not kept here.
 | 54-parents-rulers-and-benefactors | See thou do it not. For I | Douay-Rheims, Apocalypse 22:9 |
 | 54-parents-rulers-and-benefactors | Adore God | Douay-Rheims, Apocalypse 22:9 |
 | 54-parents-rulers-and-benefactors | In every man is to be found | Summa II–II 103.2 |
-| 54-parents-rulers-and-benefactors | obedience is better than sacrifices: and to | Douay-Rheims, 1 Kings 15:22 |
+| 54-parents-rulers-and-benefactors | not my will, but thine be done | Douay-Rheims, Luke 22:42 |
 | 54-parents-rulers-and-benefactors | We ought to obey God rather than | Douay-Rheims, Acts 5:29 |
 | 54-parents-rulers-and-benefactors | by nature all men are equal | Summa II–II 104.5 |
 | 54-parents-rulers-and-benefactors | not only to the good and gentle | Douay-Rheims, 1 Peter 2:18 |

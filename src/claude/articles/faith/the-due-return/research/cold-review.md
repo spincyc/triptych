@@ -234,3 +234,39 @@ servants". The page images of the 1962 Missal and the Lectionary were not read a
 ## Final remediation
 
 2026-12-03. Every finding of the final review is repaired as its row says.
+
+## Confirming review
+
+2026-12-03 · confirming independent reader · the edition as committed
+
+Disposition: PASS (0 blocking, 5 revise). All seven repairs of the final review hold.
+
+| ID | File:line | Grade | Defect | Replacement wording |
+| --- | --- | --- | --- | --- |
+| CRF-001 | S/70-in-the-midst-of-thee-o-jerusalem.tex:11 | revise | "Nobody gets up from his knees after that owing God less than when he knelt down" is meant of thanks. But in the two sections before it a debt is a sin, and Trent, in the chapters cited at S/30:15, teaches that the Mass remits sins and is offered for the punishments due to them. In that sense the sentence is untrue. | "Nobody gets up from his knees after that owing God less thanks than when he knelt down." |
+| CRF-002 | S/50-thou-hast-broken-my-bonds.tex:19 | revise | "The good that a forgiven man does afterwards is rewarded with eternal life" leaves out a condition that Trent states in the chapter cited: "if so be, however, that they depart in grace". The parable in S/60 shows that forgiveness can be lost, so a reader is not left in error. | "The good that a forgiven man does afterwards is rewarded with eternal life, if he dies in God's grace." |
+| CRF-003 | S/30-the-son-of-thy-handmaid.tex:17 | revise | "And no one can separate them again" is stronger than Cyprian. He says that nothing can separate from Christ the people who are "faithfully and firmly persevering in that which they have believed" (Epistle 62.13). Part III says that the friendship of God can be lost. | "…the people is made one with Christ,'' and as long as they persevere in the faith nothing can separate them from him." |
+| CRF-004 | S/20-i-will-take-the-chalice.tex:9 | revise | "For Cyprian the chalice of the psalm is the martyr's death" is true of this letter. In Epistle 62.11, which S/30 uses, "the cup of salvation" is the chalice of the Mass. | "In this letter the chalice of the psalm is the martyr's death." |
+| CRF-005 | S/30-the-son-of-thy-handmaid.tex:3 | revise | "Saint Ambrose wondered who is speaking in this psalm." He does not wonder. He argues that it is Christ, and his question expects that answer (*On the Christian Faith* V.8, 107–111). | "Saint Ambrose held that it is Christ who speaks in this psalm." |
+
+The work was read from start to finish in the generated web edition before any record
+was opened. The quotations in the body were matched again with their sources. The two
+page images that the final reviewer did not read were read: the 1962 Missal, p. LXII,
+bears out every action in the opening, and the Lectionary, no. 39, bears out the close.
+These were read with what stands around them: Cyprian's Epistles 62.11–14, 76, 77 and 82
+and Pontius 16–19; Ambrose; Leo; Augustine on both psalms, on 1 John, against the
+Pelagians, in *The City of God* X.5–6 and in *Confessions* IX.1 and 13; both works of
+Bernard; Thomas in the four articles cited; Rupert; the Rule; Trent on merit, penance and
+the Mass; *Mediator Dei* 71–73; and Lightfoot on both pages. The garden now has its two
+prayers in order and agrees with Part III. Not reached: the Greek or Latin of the Fathers
+quoted in English. Rupert and Trent were read in machine-read text.
+
+## Confirming remediation
+
+| ID | Result | Where |
+| --- | --- | --- |
+| CRF-001 | Repaired with the reviewer's wording. | section 70 |
+| CRF-002 | Repaired with the reviewer's wording. | section 50 |
+| CRF-003 | Repaired with the reviewer's wording. | section 30 |
+| CRF-004 | Repaired with the reviewer's wording. | section 20 |
+| CRF-005 | Repaired with the reviewer's wording. | section 30 |

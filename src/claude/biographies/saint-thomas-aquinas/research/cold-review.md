@@ -248,3 +248,35 @@ I did not read the *Fontes* on page images.
 ## Final remediation
 
 2026-12-03. Every finding of the final review is repaired as its row says, except that the note proposed in CR3-002 was not added: neither the passages of the commentary on the *Sentences* nor the 1931 edition of the sermon is registered.
+
+## Confirming review
+
+2026-12-03 · independent confirming reader
+
+Disposition: PASS (0 blocking, 3 revise). The three blocking repairs of the
+final review hold at their sources, and so do the others.
+
+| ID | File:line | Defect | Repair | Grade |
+| --- | --- | --- | --- | --- |
+| CRF-001 | `sections/90-how-he-lived.tex`:33, first note | Chapter 36 has only the friar of Salerno. The parlor is in chapter 48, and the idle word is in the Naples inquiry, no. 77. | "Tocco, chs. 36 and 48; Inquiry at Naples, no. 77." | revise |
+| CRF-002 | `research/source-audit.md`:47 | The act of 1325 is "told in a note". Since CR3-005 the text tells it. | "told in the text" | revise |
+| CRF-003 | `research/scope.md`:33 | "His mistakes, his fears and his opponents". Since CR3-001 the work says that danger did not frighten him. | "His mistakes and his opponents" | revise |
+
+I read the whole web edition once before opening this record. I then checked
+most of the story, and every repair of the final review, against Tocco, the
+Naples inquiry, the canonization narratives, the *Documenta*, Ptolemy of Lucca,
+the *Chartularium* and Raymond Hugh, and the *Summa* on Our Lady and on Christ's
+knowledge in the registered English. The quotations in "Paris again" from *On
+the Unity of the Intellect*, *On the Eternity of the World* and *On the
+Perfection of the Spiritual Life* agree with the Parma text. I read the Latin in
+machine text and not on page images. I did not reach the critical edition of
+Tocco's last revision or the Leonine texts, and I did not check the modern papal
+acts in the appendix.
+
+## Confirming remediation
+
+| ID | Result | Where |
+| --- | --- | --- |
+| CRF-001 | Repaired with the reviewer's wording. | `90-how-he-lived.tex` |
+| CRF-002 | Repaired. | `source-audit.md` |
+| CRF-003 | Repaired. | `scope.md` |

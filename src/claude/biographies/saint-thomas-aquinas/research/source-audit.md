@@ -44,7 +44,7 @@ was done for this edition and finished on 2026-12-03.
 | He was sarcastic about those who said that a world without a beginning was a contradiction | *De aeternitate mundi*, Parma XVI, p. 320 |
 | Albert went to Paris in old age to defend Thomas's writings | Hugh of Lucca to Bartholomew, Naples 82. Told as Hugh's story. |
 | The Dominicans held the body before they asked the Pope for it, and he had begun process against their master | Raymond Hugh, *Acta Sanctorum*, March I, pp. 724-728 |
-| The act of 1325 annulled the condemnation only so far as it touched Thomas | *Documenta* pp. 666-669, told in a note |
+| The act of 1325 annulled the condemnation only so far as it touched Thomas | *Documenta* pp. 666-669, told in the text |
 | Pius V ranked his feast with those of the four Latin doctors | *Mirabilis Deus* |
 | *Cum hoc sit* made him patron and left existing patrons in place | Latin text read |
 

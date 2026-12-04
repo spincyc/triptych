@@ -203,3 +203,58 @@ Not reached: the PDF, and the page images of the missals.
 | RC-014 | repaired | The Sixteenth Sunday after Pentecost has W. So have two others that ask to be renewed: the Postcommunions of Ember Wednesday in Advent and of Thursday in the first week of Lent. |
 
 Ten prayers changed codes. No number in the text moved.
+
+## Confirming review
+
+2026-12-03 · third independent reader
+
+Disposition: CHANGES_REQUIRED (1 blocking, 3 revise). The second remediation
+holds. The blocking finding is one wrong number in the appendix, which earlier
+reviews passed because the script had the same fault.
+
+| ID | File:line | Grade | Defect | Replacement |
+| --- | --- | --- | --- | --- |
+| CRF-001 | S/90-scope-method-qualifications.tex:17 | blocking | "The prayers spoken to the Son are the fifty-seven that end *Qui vivis et regnas*." There are fifty-eight. The Secret of Saint Anthony of Padua (13 June, p. 552, no. 2777) is spoken to the Son, "pro quo dignatus es Patri tuo te viventem hostiam immolare", and ends *Qui cum eodem Deo Patre et Spiritu Sancto vivis et regnas*. The script looks only for *Qui vivis et regnas*. | "The prayers spoken to the Son are the fifty-eight whose ending has the words \latin{vivis et regnas}, ``livest and reignest.''" In `prayers.py`, line 175, search for `\bvivis et regnas` and run the script again. Only this number and that prayer's row change. |
+| CRF-002 | S/30-mind-and-body.tex:23 | revise | "The Church prays for those who have what they need, that they may 'so pass through the good things of this life…'". The Collect says "we": *sic transeamus*, "we may so pass". It is not a prayer for other people who are well off. | "On the Third Sunday after Pentecost the Church asks that we may ``so pass through the good things of this life as not to lose those which are eternal.''" |
+| CRF-003 | S/70-with-the-saints.tex:13 | revise | "Often the Church takes a prayer from the season and puts the saint's name into it." By the study's own grouping this is true of 13 seasonal prayers, in 40 of the 812 texts printed for the saints and Our Lady. *Haec nos communio* is the most frequent. | "Sometimes the Church takes a prayer from the season and puts the saint's name into it." |
+| CRF-004 | S/90-scope-method-qualifications.tex:13 | revise | The list of what was not counted leaves out the blessings of candles, ashes and palms, which stand in the parts of the Missal named and were not counted. | "Not counted are the votive Masses, the Masses and prayers for particular needs, the daily and funeral Masses for the dead, the blessings of candles, ashes and palms, the prayers between the lessons of the Easter Vigil, …" |
+
+Checked: the whole work in the web edition, before the records. A copy of
+`prayers.py` gave `counts.txt` and `prayers.tsv` byte for byte, and a second way of
+measuring the difference between two texts gave the same 893, 911 and 954. Every
+count and every "most", "half", "many" and "usually" in the text was tested against
+the prayers themselves, and the searches for single words were repeated over all
+1,295 printed texts with wider patterns. All hold except those above. The 28 prayers
+for bodily or present needs were read again, with 134 others that name the body, this
+life or sickness: none is a missed exception. So were the 51 that ask only for
+protection, and the 27 that ask for pardon and protection, of which 24 put pardon
+first. Letter 130 was read whole, with the editor's note on Proba, and the six
+articles of Saint Thomas. The quotations were searched for in the
+registered texts, and the three not found were read in Lasance. The page and number of
+every prayer cited from the 1962 Missal agree with the recorded collation. The sixteen
+Gelasian Masses were compared by their Collects only. Not reached: the page images of
+the missals and the PDF.
+
+## Confirming remediation
+
+| ID | Result | Where |
+| --- | --- | --- |
+| CRF-001 | Repaired in the text and in the script, which was run again. | section 90, `prayers.py`, `counts.txt`, `prayers.tsv` |
+| CRF-002 | Repaired with the reviewer's wording. | section 30 |
+| CRF-003 | Repaired with the reviewer's wording. | section 70 |
+| CRF-004 | Repaired with the reviewer's wording. | section 90 |
+
+## Confirmation
+
+2026-12-03 · the same reader as the confirming review
+
+Disposition: PASS. CRF-001 to CRF-004 are repaired, and each changed sentence
+reads correctly in its place. A copy of the corrected `prayers.py` gives
+`counts.txt` and `prayers.tsv` byte for byte, with 58 prayers to the Son; only
+that number and the row of Saint Anthony's Secret differ from before. No other
+sentence or note in the work depends on the old number or wording.
+
+One small point in the research notes, which no reader sees and which does not
+affect the disposition: the list of exclusions in `scope.md`, under "Corpus and
+counting", still leaves out the blessings. After "daily and funeral Masses for the
+dead," add "the blessings of candles, ashes and palms,".

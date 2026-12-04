@@ -37,8 +37,8 @@ teach about prayer?
 
 Included: Proper of Seasons, Proper of Saints, Commons, Saturday Masses of Our
 Lady, All Souls. Excluded: votive Masses, occasional prayers, daily and funeral
-Masses for the dead, the Easter Vigil prayers between the lessons, the Good
-Friday prayers.
+Masses for the dead, the blessings of candles, ashes and palms, the Easter Vigil
+prayers between the lessons, the Good Friday prayers.
 
 | Count | Number |
 | --- | --- |

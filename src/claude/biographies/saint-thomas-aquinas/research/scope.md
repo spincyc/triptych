@@ -30,7 +30,7 @@ he also gave the Church to sing.
 - The office of Corpus Christi, with *Adoro te*.
 - One account of what he taught, in the order of the *Summa*: God, man, happiness,
   charity, Christ. The teaching on the one form is told with the quarrel about it.
-- His mistakes, his fears and his opponents, where a witness or his own text
+- His mistakes and his opponents, where a witness or his own text
   shows them.
 - The condemnations of 1270 and 1277, the Oxford prohibition, and the
   canonization. The later papal acts are in the appendix.

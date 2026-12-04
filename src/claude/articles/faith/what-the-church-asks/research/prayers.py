@@ -172,7 +172,7 @@ def load():
                             mass=mass["key"], form=form, kind=kind,
                             name=proper["name"] + (f" {ordinal}" if ordinal > 1 else ""),
                             body=body, plain=plain(body), printed=True,
-                            to_son=bool(re.search(r"\b[Qq]ui vivis et regnas", text)),
+                            to_son=bool(re.search(r"\bvivis et regnas", text)),
                         )
                     )
     # A prayer that the data writes once and the Missal prints again in full.

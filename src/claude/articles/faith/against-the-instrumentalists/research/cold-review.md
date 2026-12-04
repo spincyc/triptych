@@ -257,3 +257,58 @@ the usual kind, is a conclusion that he draws himself (p. 172).
 
 To make room, the paragraph on the last page of the *Enquiry* was taken out, with a
 few shorter passages.
+
+## Confirming review
+
+2026-12-03 · whole work, read before any review · independent reader.
+
+Disposition: **changes required** (1 blocking, 3 revise).
+
+The third review's repairs hold at their sources. Hume's argument about necessary
+connexion is now reported fairly and answered from his own words, and his reply is
+given. The blocking finding is in the last section, which the second and third
+reviewers did not check against the *Confessions*.
+
+| ID | File:line | Grade | Defect | Replacement wording |
+| --- | --- | --- | --- | --- |
+| CRF-001 | S/60:7 | blocking | Augustine does not thank God for the astronomers' skill, and he does not grieve over them. In V.3.4 he says that God gave them their understanding, and he blames them: they "exult and are exalted; and by an impious pride, departing from Thee," fail to see their own darkness. The essay leaves the pride out. | For "He thanks God for their skill, which was God's gift, and he grieves over them." put "He says to God that their skill was God's gift, and he blames them for being proud of it and turning away from the giver." |
+| CRF-002 | S/40:31 | revise | On p. 168 "talking so" means saying that a power, or a "real connexion betwixt causes and effects," is needed. Here it follows the sentence about the baker, and Hume seems to say that nobody understands a sentence of the kind that he has just been quoted as writing himself. | For "Hume's answer is that" put "Hume's answer is that, if we mean some real connexion beyond the regular order," and keep the quotation. |
+| CRF-003 | S/30:15 | revise | The reason given is not the one in the article cited. I.7.1 says that the divine being "is not a being received in anything." That God has no cause, and so no limit, is Thomas's argument in the *Summa contra Gentiles* (I.43). | For "because the first cause does not receive them from anyone, and so has them" put "because God's being is not received in anything that could limit it, and so he has them". |
+| CRF-004 | S/40:7 | revise | The Advertisement does not name the *Enquiry* alone. It asks that "the following Pieces may alone be regarded as containing his philosophical sentiments," and the volume held four works. | For "asked to be judged by the *Enquiry* alone" put "asked to be judged only by the *Enquiry* and the other pieces printed with it". |
+
+**Verification.** Every quotation in the body was compared with the retained texts.
+These were read past the words quoted: *Treatise* I.iii.3, part of I.iii.14
+(pp. 167-170) and p. 269; *Enquiry* VII part II, XI (from p. 140) and XII part III;
+Pearson at each page cited except pp. 41 and 49-50; Eddington, pp. 251-257;
+*Confessions* V.3-5 and V.7; Augustine on faith, 1-3; the *Summa* at I.3.5, 4.2, 7.1,
+12.12, 13.3 and 44.1; cols. 79 and 130-132 of the *Acta*; and the first article of
+the oath in Latin. Uncorrected texts were used, not page images. The page of the
+*Acta Apostolicae Sedis* for 1967 was not reached.
+
+## Confirming remediation
+
+| ID | Result | Where |
+| --- | --- | --- |
+| CRF-001 | Repaired with the reviewer's wording. | `60-the-man-who-owns-the-tree.tex` |
+| CRF-002 | Repaired with the reviewer's wording. | section 40 |
+| CRF-003 | Repaired with the reviewer's wording. | section 30 |
+| CRF-004 | Repaired with the reviewer's wording. | section 40 |
+
+## Confirmation
+
+2026-12-03 · the reviewer of the section `## Confirming review`.
+
+Disposition: **PASS**.
+
+The four corrected sentences were read in place with the paragraphs around them, and
+checked against the passages read for that review. They are true, and no blocking
+finding remains. Three small faults of wording came in with the reviewer's own
+replacements. None prevents a PASS.
+
+| File:line | Grade | Defect | Replacement wording |
+| --- | --- | --- | --- |
+| S/30:15 | revise | "So he has them" can be read of Thomas. | For "and so he has them" put "and so God has them". |
+| S/40:7 | revise | "It" now means the *Enquiry* at the end of one sentence and the *Treatise* at the start of the next. | For "But it puts his case" put "But the *Treatise* puts his case". |
+| S/40:31 | revise | "Connexion" is Hume's spelling, and here it stands outside the quotation. | For "real connexion" put "real connection". |
+
+The three small points were repaired with this wording.

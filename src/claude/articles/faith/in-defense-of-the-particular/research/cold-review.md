@@ -142,3 +142,33 @@ English. The Latin of *On Christian Doctrine* was read in a transcription of Mig
 | CR2-008 | Repaired | `40`: our Lord is the subject. |
 | CR2-009 | Repaired | `90`, `00`, `70`: all three corrected. |
 | Plain reader | Repaired | `40`, `50` and `80` now end in the essay's own words. Quotation falls from 38 to 34 per cent of the body. |
+
+## Confirming review
+
+2026-12-03 · third independent reader · reviewed the text recorded under Second remediation
+
+Disposition: PASS (0 blocking, 3 revise).
+
+The blocking repair, CR2-001, holds: the text now says of Saul and of Cornelius what
+Galatians 1:12, Acts 9 and 10 and Augustine say. The other eight repairs hold too.
+
+| ID | File:line | Grade | Defect | Replacement |
+| --- | --- | --- | --- | --- |
+| CRF-001 | sections/60-how-many-men.tex:27 | revise | "People who thought it beneath them to learn from other men" gives a motive where Augustine gives a claim. He is answering Christians who "boast that they understand and can explain Scripture" without directions from man (preface, 4–5). His own description also brings them nearer to Rousseau's priest. | "Augustine put both stories to Christians who boasted that they understood the Scriptures without directions from any man." Note: "preface, 4--6". |
+| CRF-002 | sections/60-how-many-men.tex:19 | revise | "When Saint Augustine would still believe only what could be demonstrated, he noticed" is a little early. That was his state in VI.4.6. When he noticed how much he took on hearsay (VI.5.7), he already preferred the Catholic teaching and thought it honest in commanding belief in things not demonstrated. | "Saint Augustine had wanted to be as sure of what he could not see as he was that seven and three are ten. Then he noticed ``with how unalterable an assurance …''" Note: "VI.4.6 and 5.7--8", with the same locus in `source-bindings.toml`. |
+| CRF-003 | sections/60-how-many-men.tex:9 | revise | Rousseau's question is closed at "God and me?" The French has a comma there and goes on: "& pourquoi en faut-il de si éloignés, qui en ont besoin de tant d'autres?" The distance is half of his objection, and it leads to Moses in the next sentence. | "``But why must there be any between God and me, and why such distant ones, who need so many others?'' he wrote." |
+
+Read whole, in the web edition, before this record. Every quotation was then compared
+with its witness, and the passage around it was read for nearly all: the Fathers, Saint
+Thomas, *Dei Filius* 3, *Lumen gentium* 14 and 16, *Nostra aetate* 4, the *Catechism*,
+Lessing's two pieces, the Murbach list, and the page images of Rousseau, Jerome, Halm and
+the *Retractations*. The official pages and images were fetched again and match their
+registered digests. Augustine's *Tractates* were read only in English.
+
+## Confirming remediation
+
+| ID | Result | Where |
+| --- | --- | --- |
+| CRF-001 | Repaired with the reviewer's wording and locus. | `60-how-many-men.tex` |
+| CRF-002 | Repaired with the reviewer's wording; the binding has the new locus. | `60-how-many-men.tex`, `source-bindings.toml` |
+| CRF-003 | Repaired with the reviewer's wording. | `60-how-many-men.tex` |
