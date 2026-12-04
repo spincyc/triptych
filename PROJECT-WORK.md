@@ -7,6 +7,54 @@ handoff, and before reporting completion. “Published,” “built,” “commi
 
 Last reconciled: 2026-12-03.
 
+## Claude postconciliar Third Sunday of Advent, Year B, 2026-12-13
+
+<!-- promised-deliverable: claude-pc-s03-advent-year-b-2026-12-13 -->
+
+**Complete and verified live.** On 2026-12-03 the
+maintainer asked for the Claude Novus Ordo proper-study documents for the Third
+Sunday of Advent, with publication to `main` on completion.
+
+Sunday, 13 December 2026 is the Third Sunday of Advent in Lectionary Year B
+(no. 8), permanent identity `pc-s03`,
+`liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b`.
+The memorial of St Lucy falls on the same date and is omitted. The production plan
+records the one-provider authorization. This is an independent Claude production;
+the published GPT leaf for the same identity and the 1962 leaves were closed to
+every stage.
+
+Run `6ebc2e3cd4749e63` (`proper-study` v20) was seeded at the authorization commit
+`5c718c1d43`. It reached ACCEPTED with 37 packets, 37 results and 25 interventions, with no escalations. It went
+through five cycles, all content defects found by cold reviews:
+- research once: nine findings, among them Fathers recorded as not found in texts the library holds, and a difficulty in the third interpretation named and not worked through;
+- the study twice: answers credited to witnesses who do not give them, an order of judgement that its own witnesses dispute, then an appointed verse unused and a wrong book number;
+- the concise study once: interpretations numbered beside other numbered things, and a comparison the study does not support;
+- the homily once: the argument lost where John's joy is explained, and the unearned gift blurred.
+
+The web review passed on its first try.
+
+| Commit | What it holds |
+| --- | --- |
+| `1f71961385` | source registrations, the shared formulary owner and edition registry rows |
+| `7f6b1ca48b` | the leaf; edition stamp `2026-12-04T07:22:44Z` |
+| `89aed13557` | the web receipt |
+| `091adce111` | installation: the Third Sunday row's Claude cell, three release records, products re-recorded, 107 binding paths refreshed |
+
+`main` took the work as a fast-forward to `6fe63f898e` after every deployment
+gate passed locally, and the Pages run deployed that commit
+([47330917576](https://github.com/spincyc/triptych/actions/runs/47330917576)).
+The live study, concise study and homily readers, their three print pages, the
+Novus Ordo catalog and the GPT reader of this Sunday match the local build byte
+for byte, and the publication manifest is equal as JSON. Native print compiled
+the study at 24 pages, the concise study at 10 and the homily at 3.
+
+Advisories stand. HOM-08 comes first in a revision: the homily's closing
+encouragement could be heard as an invitation to receive Communion before
+confession. The shared edition registry rows also moved the "Last revised" stamp
+on twelve other Claude readers; their text is unchanged. The run is archived in
+the leaf; the driver's account, with the defects left for other owners, is
+[CYCLES.md](workflows/reviews/claude-pc-s03-production-2026-12-03/CYCLES.md).
+
 ## Gemini Wave 4 Showcase Slate and Saint Cleopas Study, 3 December 2026
 
 <!-- promised-deliverable: gemini-wave-4-showcase-and-cleopas-2026-12-03 -->

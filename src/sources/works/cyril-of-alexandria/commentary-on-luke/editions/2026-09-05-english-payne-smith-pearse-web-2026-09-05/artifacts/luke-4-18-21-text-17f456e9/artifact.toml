@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.luke-4-18-21-text-17f456e9"
+edition_id = "edition.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "Payne Smith's 1859 translation is public domain in the United States by publication date. The page it was taken from also states: \"All material on this page is in the public domain - copy freely\". That covers Roger Pearse's transcription, modernization and presentation."
+rights_jurisdiction = "United States"
+provenance = "Extracted by script on 2026-12-03 from the tracked parent page, whose SHA-256 was checked first."
+retrieved = "2026-12-03"
+sha256 = "17f456e9db6ef67ed28f8b342e7f9823381c9fc6b2b688cbfc92d0d29f5b3960"
+byte_size = 8649
+path = "src/sources/works/cyril-of-alexandria/commentary-on-luke/editions/2026-09-05-english-payne-smith-pearse-web-2026-09-05/artifacts/luke-4-18-21-text-17f456e9/text.txt"
+derived_from = "artifact.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.cyril-on-luke-02-sermons-12-25-01eecdb0"
+transformation = "Take every paragraph between the lemma Luke 4:18 and the next lemma (\"And all bare Him witness and wondered\", Luke 4:22, which the page misnumbers 4:11), one per LF-terminated UTF-8 line. Drop tags and linked page numbers, decode entities and collapse whitespace."
+indexable = true
+encoding = "utf-8"

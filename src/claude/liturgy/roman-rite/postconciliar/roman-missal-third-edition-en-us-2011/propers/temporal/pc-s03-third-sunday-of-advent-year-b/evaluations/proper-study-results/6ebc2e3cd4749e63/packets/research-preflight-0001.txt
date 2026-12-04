@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v20
+WORKFLOW_DIGEST: 81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64
+RUN_ID: 6ebc2e3cd4749e63
+COMMIT: 5c718c1d43676be2fbd6a5d98492b5bf1e546dec
+STAGE: research-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-13","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b","provider":"claude","research_handoff":"none"}
+DOCUMENT_ROOT: src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-BINDING-LOCI-INCOMPLETE","location":"research/source-bindings.toml bindings 15 and 16","problem":"The Ordo lectionum Missae binding lists Praenotanda 66-67 and 93, while context.md also relies on 68, 94, 119, 123 and 173-174. The Missal binding omits the pages used for the norms (52, 64-65, 67-68, 70-71, 81, 312).","required_result":"List every locus the context and owner records rely on, or name the record that carries them.","severity":"advisory"},{"id":"RES-HEADDRESS","location":"research/interpretations.md Reading 1 limits","problem":"The text says Augustine's bridegroom 'wears a headdress the appointed text does not name'. The appointed verse names one: decoratum corona. The difference is mitra against corona.","required_result":"Say that Augustine's Latin has a mitra where the appointed text has a crown.","severity":"advisory"},{"id":"RES-GREGORY-EDITOR-SENTENCE","location":"research/interpretations.md Reading 1 author evidence, Gregory the Great","problem":"'The Baptist is the one speaker of the day who will not say I for Christ' is the editor's remark and stands among Gregory's claims.","required_result":"Move the sentence to the inference and mark it as synthesis, or drop it.","severity":"advisory"},{"id":"RES-CYRIL-MYSTAGOGICAL","location":"research/scope.md 3, opening paragraph, and 3.1","problem":"Catecheses 19 and 22 are Mystagogical lectures, whose authorship is disputed between Cyril and his successor John. The scope does not say so. The section also says every author's standing is the registry's, while the Eusebius disposition correctly says he has no entry there.","required_result":"Add one sentence on the authorship of the Mystagogical lectures. Catechesis 3.2 is undisputed and can carry the point alone. Say that Eusebius has no registry entry and is used only in support.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)
