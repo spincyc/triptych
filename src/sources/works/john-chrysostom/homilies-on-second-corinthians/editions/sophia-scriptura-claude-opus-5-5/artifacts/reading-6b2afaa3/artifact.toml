@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.john-chrysostom.homilies-on-second-corinthians.sophia-scriptura-claude-opus-5-5.reading-6b2afaa3"
+edition_id = "edition.john-chrysostom.homilies-on-second-corinthians.sophia-scriptura-claude-opus-5-5"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "Sophia Scriptura dedicates its English translations, notes and data to the public domain under CC0 1.0. The publisher credits Claude (claude-opus-5-5) as the translator. The historic Greek has its own edition rights."
+rights_jurisdiction = "United States"
+derived_from = "artifact.john-chrysostom.homilies-on-second-corinthians.sophia-scriptura-claude-opus-5-5.publisher-data-6b146b8b"
+provenance = "Extract only the publisher’s English t field, sort numerically by homily and section, and join the published groups of each native homily on one line. Use the publisher’s explicit brackets and the historical Greek and Oxford parallels to move the three marked conclusions in 5.1, 27.1 and 29.1 back to IV, XXVI and XXVIII. Remove only the six routing labels, keeping all translated words in their authorial unit. Omit Greek optical data, HTML, transliterations, summary metadata and the f citation. The display of 88 groups is complete as distributed; the source’s loss of words, lines and occasional whole conclusions remains in this English. Field-era J. Ashworth supplies an independent integral translation."
+transformation = "Extract only the publisher’s English t field, sort numerically by homily and section, and join the published groups of each native homily on one line. Use the publisher’s explicit brackets and the historical Greek and Oxford parallels to move the three marked conclusions in 5.1, 27.1 and 29.1 back to IV, XXVI and XXVIII. Remove only the six routing labels, keeping all translated words in their authorial unit. Omit Greek optical data, HTML, transliterations, summary metadata and the f citation. The display of 88 groups is complete as distributed; the source’s loss of words, lines and occasional whole conclusions remains in this English. Field-era J. Ashworth supplies an independent integral translation."
+retrieved = "2026-12-03"
+sha256 = "6b2afaa3365f7c4aa0efd61db86fdc9a3cc1a2d56440736845e5f67b5161a6a2"
+byte_size = 653519
+encoding = "utf-8"
+path = "src/sources/works/john-chrysostom/homilies-on-second-corinthians/editions/sophia-scriptura-claude-opus-5-5/artifacts/reading-6b2afaa3/source.txt"
+indexable = true
