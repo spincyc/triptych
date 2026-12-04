@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.ambrose.de-paradiso.2014-leipzig-schenkl.lemma-and-sections-6a1aac1e"
+edition_id = "edition.ambrose.de-paradiso.2014-leipzig-schenkl"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+source_url = "https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0022/stoa042/stoa0022.stoa042.opp-lat1.xml"
+retrieved = "2026-12-03"
+byte_size = 94835
+sha256 = "6a1aac1e3d375e7ec6828315fb95aec0853a56b7cfcc609d41a8f113b43ab883"
+provenance = "Print-collated Latin of Schenkl’s edition. The unmodified TEI and the two print issues are separately registered."
+rights_status = "licensed"
+license = "CC-BY-SA-4.0"
+rights_jurisdiction = "International"
+rights_basis = "Jouve prepared the transcription and encoding for the University of Leipzig, 2014. The edition grants CC BY-SA 4.0. The print-collated reading retains that licence. https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0022/stoa042/stoa0022.stoa042.opp-lat1.xml https://creativecommons.org/licenses/by-sa/4.0/"
+encoding = "utf-8"
+indexable = true
+derived_from = "artifact.ambrose.de-paradiso.2014-leipzig-schenkl.tei-8fbe7eaa"
+transformation = "Remove the apparatus and marginal numerals. Match the words and printed divisions against the first fascicle and bound volume. Six electronic boundaries move to the printed divisions. Restore Greek words, print-verified readings, the opening lemma and the indicated lacunae. Each natural unit occupies one line."
+path = "src/sources/works/ambrose/de-paradiso/editions/2014-leipzig-schenkl/artifacts/lemma-and-sections-6a1aac1e/de-paradiso.txt"
