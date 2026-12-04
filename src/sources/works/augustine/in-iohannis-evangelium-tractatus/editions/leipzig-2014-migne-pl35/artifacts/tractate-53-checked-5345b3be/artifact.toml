@@ -1,0 +1,20 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.augustine.in-iohannis-evangelium-tractatus.leipzig-2014-migne-pl35.tractate-53-checked-5345b3be"
+edition_id = "edition.augustine.in-iohannis-evangelium-tractatus.leipzig-2014-migne-pl35"
+artifact_type = "verified-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_jurisdiction = "International"
+rights_basis = "University of Leipzig’s 2014 publication statement explicitly licenses Jouve’s OCR, correction and encoding under Creative Commons Attribution-ShareAlike 4.0 International (https://creativecommons.org/licenses/by-sa/4.0/). The 19th-century Latin printing is public domain in the United States."
+license = "CC-BY-SA-4.0"
+provenance = "Triptych paragraph transcription derived from Leipzig’s licensed XML at Tractate LIII, collation against the public-domain printing, PL 35, cols. 1774–1780 (IA leaves 235–238). Preserves the print’s postest at col. 1777, LIII.6; the independent Augustinus.it Latin reads potest. Restores missing/damaged words including dignum, facientis, poterant, excaecat, infirmitas, potest, quibusdam and aequalis from the page images. Removes editor’s reference parentheses, numbered section labels, critical notes and OCR markup, normalizes line ends, spacing and punctuation. Each line is one complete numbered section. https://archive.org/details/patrologiaecurs07saingoog/page/n237/mode/1up"
+retrieved = "2026-12-03"
+sha256 = "5345b3be7e95fccbe6032f6ec868ef3bc4c323a69783691efb768877c03ae1a4"
+byte_size = 15922
+encoding = "utf-8"
+indexable = true
+path = "src/sources/works/augustine/in-iohannis-evangelium-tractatus/editions/leipzig-2014-migne-pl35/artifacts/tractate-53-checked-5345b3be/source.txt"
+derived_from = "artifact.augustine.in-iohannis-evangelium-tractatus.leipzig-2014-migne-pl35.complete-latin-tei-48f4c147"
+transformation = "Extract and collate the thirteen complete Latin sections of Tractate LIII. Restore the words and section boundaries against PL 35, columns 1774–1780; normalize spacing and punctuation and omit the print apparatus and reference labels."
