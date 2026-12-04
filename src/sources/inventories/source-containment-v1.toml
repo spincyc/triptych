@@ -67780,3 +67780,26 @@ work_id = "work.angelomus-of-luxeuil.commentarius-in-genesim"
 whole = true
 locator = "PL 115, cols. 107–244A; 1852, PDF pp. 55–123; 1881, PDF pp. 58–126."
 basis = "The volume identifies this work as Commentarius in Genesin. The verse poem precedes the letter; the authorial closing address ends before the title Enarrationes in libros Regum. https://archive.org/download/patrologiaecur115mign/patrologiaecur115mign.pdf#page=126"
+
+[[containers]]
+id = "work.john-healey.citie-of-god-with-the-comments-of-vives"
+manifest_sha256 = "9142edc828c2ed104be3c32d306aa834a00cb31407ffd450195f0317026169d2"
+status = "partial"
+basis = "The 1610 title and the complete EEBO-TCP source identify two translated works. All 22 book divisions and the 587 Vives divisions have separate source segments."
+unresolved = "The correspondence of Vives’s 1610 English notes with every lemma of his 1522 Latin first printing has not been fully collated. The XML marks words and letters that the transcribers could not read."
+
+[[containers.constituents]]
+author = "Augustine of Hippo"
+title = "De civitate Dei"
+work_id = "work.augustine.de-civitate-dei"
+whole = true
+locator = "Books I–XXII in the TCP XML, one segment per book."
+basis = "All twenty-two book divisions of Healey’s 1610 Augustine are represented in the keyboarded witness, including the explicitly marked gaps."
+
+[[containers.constituents]]
+author = "Juan Luis Vives"
+title = "Commentarii in Augustini De civitate Dei"
+work_id = "work.juan-luis-vives.commentarii-in-de-civitate-dei"
+whole = false
+locator = "Books I–XXII in the TCP XML, one segment per book."
+basis = "The 587 separately encoded groups in the 1610 English translation have been bounded across all twenty-two books. The extent relative to the original Latin remains under review."
