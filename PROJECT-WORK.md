@@ -7,6 +7,20 @@ handoff, and before reporting completion. “Published,” “built,” “commi
 
 Last reconciled: 2026-12-03.
 
+## Claude postconciliar Third Sunday of Advent, Year B, 2026-12-13
+
+<!-- promised-deliverable: claude-pc-s03-advent-year-b-2026-12-13 -->
+
+**In progress: authorized; seeding.** On 2026-12-03 the maintainer asked for
+the Claude Novus Ordo proper-study documents for the Third Sunday of Advent,
+with publication to `main` on completion. Sunday, 13 December 2026 is the
+Third Sunday of Advent in Lectionary Year B, permanent identity `pc-s03`,
+`liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b`.
+The same date is St Lucy's memorial; the dated context settles whether she is
+commemorated. The production plan records the one-provider authorization. This
+is an independent Claude production; the published GPT leaf for the same
+identity and the 1962 leaves are not inputs to it.
+
 ## GPT U.S. Fourth Sunday of Advent, Year B, 20 December 2026
 
 <!-- promised-deliverable: gpt-pc-s04-b-2026-12-20 -->
