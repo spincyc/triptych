@@ -58,7 +58,7 @@ The public official sources are sufficient to establish the structural inventory
 | Gregory I | *Registrum* IX.26 (598), MGH *Epistolae* II, 59--60; *Regula pastoralis* III prologue | Alleluia, Roman Kyrie/Christe practice, Pater placement; differentiated preaching | Bounded report and pastoral rule; Gregory regulates and explains but is not called inventor of the rites. |
 | Thomas Aquinas | *ST* III q.78 aa.1--4; q.82 a.1; q.83 a.3 ad 2, a.4 and ad 8 | Effective words, ordained minister, altar symbolism, Canon unity and biblical offerings | Scholastic synthesis controls interpretation, not the early date or authorship of a ritual clause. |
 
-The Dods--Reith *First Apology* 61 and 65--67 were checked in the exact ANF
+The passages from Marcus Dods’s translation of the *First Apology* 61 and 65--67 were checked in the exact ANF
 volume 1 facsimile (Buffalo, 1887) at printed pp. 183 and 185--186 / artifact
 PDF pp. 201 and 203--204, together with the paired raw-OCR ranges. The complete
 translated apology is centrally bounded for later work-wide examination, but

@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.ambrose.de-paradiso.2026-sophia-scriptura-claude.sections-1-77-7f0cd059"
+edition_id = "edition.ambrose.de-paradiso.2026-sophia-scriptura-claude"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+source_url = "https://sophiascriptura.com/data/idx/text/ambrose-paradiso.json"
+retrieved = "2026-12-03"
+byte_size = 105472
+sha256 = "7f0cd059f0ded4d0e4dc808bb3b774ff7483e13efbdf0298f3823dd037b45c99"
+provenance = "Complete English series, checked against each section in the publisher’s JSON and its four published bilingual reading pages."
+rights_status = "licensed"
+license = "CC0-1.0"
+rights_jurisdiction = "International"
+rights_basis = "Sophia Scriptura dedicates its translations, notes and data to the public domain under CC0 1.0. This reading contains the publisher’s English. https://sophiascriptura.com/fathers/ambrose-paradiso/ https://creativecommons.org/publicdomain/zero/1.0/"
+encoding = "utf-8"
+indexable = true
+derived_from = "artifact.ambrose.de-paradiso.2026-sophia-scriptura-claude.bilingual-index-edaab059"
+transformation = "Retain the entire English text of each of the 77 numbered units in publication order. Normalize interword whitespace and delimit the publisher’s sections with line feeds. Publisher annotations and the parallel Latin are separately identifiable in the source."
+path = "src/sources/works/ambrose/de-paradiso/editions/2026-sophia-scriptura-claude/artifacts/sections-1-77-7f0cd059/on-paradise.txt"
