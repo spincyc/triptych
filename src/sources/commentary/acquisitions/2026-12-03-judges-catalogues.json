@@ -1,0 +1,1172 @@
+{
+  "schema": "triptych-commentary-acquisition/v1",
+  "audited_on": "2026-12-03",
+  "subject": "Judges whole-work catalogue discovery",
+  "selection": "Lightweight search of an edition catalogue, one manuscript record, two publishers, one digital PG delivery, the actual translated NPNF volume, and the current Judges queue. Six documented book-work leads include three additional Ambrosian book relationships. A seventh collective gloss remains an unresolved lead.",
+  "catalogues": [
+    {
+      "id": "sc-numeric",
+      "title": "Institut des Sources Chrétiennes, numerical list of editions",
+      "url": "https://sourceschretiennes.org/sites/default/files/documents/sc_liste_numerique_13.pdf",
+      "edition": "March 2025",
+      "checked_on": "2026-12-03",
+      "query": "Search the complete numerical catalogue for Juges. The direct patristic title match is Origen, SC 389.",
+      "sha256": "8e4ac38d96da15c9810d4a7825c837652106ba0f2f2e18507603bb5c6445b0aa"
+    },
+    {
+      "id": "sc389",
+      "title": "Institut des Sources Chrétiennes, bulletin 68",
+      "url": "https://sourceschretiennes.org/sites/default/files/documents/Bulletin68_juin1993.pdf",
+      "edition": "June 1993 bulletin accompanying SC 389",
+      "checked_on": "2026-12-03",
+      "query": "Search neuf Homélies sur les Juges and Gédéon. Inspect the description of the nine homilies and the explicit example VIII.4 on Gideon’s fleece.",
+      "sha256": "3ee77c4a206103bb3e00975f8e014b84759dd37a2605165a93760fa727086879"
+    },
+    {
+      "id": "gcs-30",
+      "title": "Origenes Werke VII, Baehrens, title and contents",
+      "url": "https://api.pageplace.de/preview/DT0400.9783110275414_A30488266/preview-9783110275414_A30488266.pdf#page=7",
+      "edition": "J. C. Hinrichs, Leipzig, 1921",
+      "checked_on": "2026-12-03",
+      "query": "Inspect the title and contents in the publisher’s preview at pp. 5–7: the nine homilies on Judges begin on printed p. 464, after the twenty-six homilies on Joshua. The introduction separately lists Greek fragments."
+    },
+    {
+      "id": "cu-origen",
+      "title": "Catholic University of America Press, Homilies on Judges",
+      "url": "https://www.cuapress.org/9780813227733/homilies-on-judges/",
+      "edition": "Elizabeth Dively Lauro, Fathers of the Church, paperback 2020 and electronic edition 2010 as listed",
+      "checked_on": "2026-12-03",
+      "query": "Read the credited translator, publication fields and discussion of the nine extant homilies transmitted in Rufinus’s Latin.",
+      "sha256": "38652455e4e237b9cc9fe0bea06355f9e469e59fd85d0828ecbbd4c49da4f1a5"
+    },
+    {
+      "id": "mrr-origen",
+      "title": "Migne Reading Room, PG 12 title register",
+      "url": "https://www.mignereadingroom.org/PG/12/homiliae_in_judices/",
+      "edition": "PG 12 web edition observed 3 December 2026",
+      "checked_on": "2026-12-03",
+      "query": "Inspect the work page, its language claim, the single linked member and footer credit. The anchor says Editors’ preface; follow it and inspect the delivered text.",
+      "sha256": "58d693c30d30e747491107ce0c917650aff60fa201071a47b3996a8a0deb93ed"
+    },
+    {
+      "id": "mrr-member",
+      "title": "Migne Reading Room, In librum Judicum homiliae",
+      "url": "https://www.mignereadingroom.org/PG/12/homiliae_in_judices/951-990.html",
+      "edition": "PG 12, printed columns 951–990, all delivered in one HTML file",
+      "checked_on": "2026-12-03",
+      "query": "Enumerate the 40 PG column section IDs. In the paired English cells locate Homily I through IX, then compare the facing source language and the publisher’s corrections and caveats.",
+      "sha256": "463ad8f4fc0e3d5bf193c864c8c959ebcbd8491a461d706432c03ef8a8dfd334"
+    },
+    {
+      "id": "bnf-official",
+      "title": "Bibliothèque nationale de France, Archives et manuscrits, Latin 2427",
+      "url": "https://archivesetmanuscrits.bnf.fr/ark:/12148/cc60248v",
+      "edition": "Latin manuscript, third quarter of the twelfth century, c. 1170",
+      "checked_on": "2026-12-03",
+      "query": "Search the BnF catalogue record for Commentarium in librum Judicum and identify folios assigned to the letters, table and the two commentary books. Compare the adjacent Joshua and Ruth works.",
+      "sha256": "8517070dc5ad74b300c2306cc2e3c212ae7d0b272a19b206c3349780228760fd"
+    },
+    {
+      "id": "bnf-catalogue",
+      "title": "Biblissima, BnF Latin 2427 IIIF catalogue",
+      "url": "https://iiif.biblissima.fr/collections/manifest/365b3c192c0f25742259c1178798daf4011f00f7",
+      "edition": "BnF Gallica copy, ark:/12148/btv1b105420753",
+      "checked_on": "2026-12-03",
+      "query": "Read the BnF-supplied contents at fols. 137b–184vb and trace the stable library and manuscript links. The Gallica IIIF manifest returned HTTP 403 in this session; no image collations claimed.",
+      "sha256": "f1ffc2c28f4bc3774308333d0215944cc750b933003a20aa8ca25e1492883240"
+    },
+    {
+      "id": "cu-theodoret",
+      "title": "Catholic University of America Press, The Questions on the Octateuch",
+      "url": "https://www.cuapress.org/9780813215013/questions-on-the-octateuch/",
+      "edition": "Robert C. Hill and John F. Petruccione, volume II, publisher lists 2008 paperback",
+      "checked_on": "2026-12-03",
+      "query": "Check Judges in the named scope of volume 2; consult the actual title page for the division of responsibilities.",
+      "sha256": "add02e66115e37acb5d5be612d67c1a53a575fb13e5850f4a5bd162147d1ca0b"
+    },
+    {
+      "id": "theodoret-toc",
+      "title": "The Questions on the Octateuch, CUA title and contents from the ETH Library",
+      "url": "https://toc.library.ethz.ch/objects/pdf/z01_978-0-8132-1498-6_01.pdf",
+      "edition": "Volume 2, The Library of Early Christianity",
+      "checked_on": "2026-12-03",
+      "query": "Read the separate title-page credits to the reviser of the Greek and translator of the English. Compare the starting pages of the Questions on Judges and Questions on Ruth, pp. 308 and 362.",
+      "sha256": "fcd40c20c419b5473fbc46b87503104bfe6776b5ab60ae89c16e2df903cbe5aa"
+    },
+    {
+      "id": "ccel-ambrose",
+      "title": "Christian Classics Ethereal Library, NPNF II/10: Ambrose",
+      "url": "https://ccel.org/ccel/s/schaff/npnf210/cache/npnf210.txt",
+      "edition": "H. de Romestin assisted by E. de Romestin and H. T. F. Duckworth, 1896 translation, acquired CCEL plaintext",
+      "checked_on": "2026-12-03",
+      "query": "Search the pinned volume case-insensitively for Jephtha, Gideon, Deborah, Barak, Jael. Read each returned paragraph in its native book/chapter with preceding and following paragraphs. The three identified intellectual works have different boundaries.",
+      "sha256": "14fa05cc98a67cb1ccf7613e63d5eb80fd48feb3e09dd29210e70f53dfcd7577"
+    },
+    {
+      "id": "ambrose-off",
+      "title": "New Advent, Ambrose, On the Duties of the Clergy, Book III",
+      "url": "https://www.newadvent.org/fathers/34013.htm",
+      "edition": "Separate HTML delivery of the NPNF historical English",
+      "checked_on": "2026-12-03",
+      "query": "Search for Jephtha and vow, read III.12.76–81 and compare the distinct retained CCEL source. New Advent’s editorial apparatus remains separately identified.",
+      "sha256": "e2e2a43b6c4ac34d886fe1da430630a426fd3b8d1b465311f1f78d71c008df4f"
+    },
+    {
+      "id": "ambrose-spirit",
+      "title": "New Advent, Ambrose, On the Holy Spirit, Book I",
+      "url": "https://www.newadvent.org/fathers/34021.htm",
+      "edition": "Separate HTML delivery of the NPNF historical English",
+      "checked_on": "2026-12-03",
+      "query": "Search for Gideon, fleece, dew, read Book I prologue §§2–11 and compare the distinct retained CCEL source. New Advent’s editorial apparatus remains separately identified.",
+      "sha256": "3928ccf1c0a3dd8323ad99cabdef4123973c8a71632303d57eca8356c6e40ceb"
+    },
+    {
+      "id": "ambrose-widows",
+      "title": "New Advent, Ambrose, Concerning Widows",
+      "url": "https://www.newadvent.org/fathers/3408.htm",
+      "edition": "Separate HTML delivery of the NPNF historical English",
+      "checked_on": "2026-12-03",
+      "query": "Search for Deborah, Barak and Jael, read VIII.43–51 and compare the distinct retained CCEL source. New Advent’s editorial apparatus remains separately identified.",
+      "sha256": "5e64307a725bcd1fbdd02907bc11096286bb58cc055403318ffca3766ee525b0"
+    },
+    {
+      "id": "fama",
+      "title": "Institut de recherche et d’histoire des textes, FAMA",
+      "url": "https://fama.irht.cnrs.fr/oeuvre/326601",
+      "edition": "FAMA work record 326601, Glossa ordinaria in librum Judicum",
+      "checked_on": "2026-12-03",
+      "query": "Search the register for Glossa ordinaria in librum Judicum, examine the work-level entry and its Rusch edition lead. A collective gloss alone does not establish a reviewed commentary author."
+    }
+  ],
+  "catalogue_leads": [
+    {
+      "token": "Judg",
+      "author": "Origen of Alexandria",
+      "title": "Homiliae in Iudices",
+      "aliases": [
+        "Homilies on Judges",
+        "In librum Judicum homiliae"
+      ],
+      "bibliographic_locator": "Nine homilies. SC 389. Baehrens GCS 30, beginning at printed p. 464; Migne PG 12, cols. 951–990, with nine independently located headings.",
+      "coverage_basis": "SC identifies VIII.4’s treatment of Gideon’s fleece. The Reading Room member delivers all nine headings, although the work index labels its single link as an editorial preface.",
+      "identity_limit": "Origen composed in Greek. The continuous surviving version examined is Rufinus’s Latin translation. Independent Greek fragments need their own edition and separate extents. Three baseline names point towards the same series.",
+      "rights_limit": "The 1921 printing and historical Rufinus text are public domain in the US. Dively Lauro’s CUA translation is separate and no grant has been identified. The Reading Room licenses its own machine-assisted English CC BY 4.0 and credits Ramon Bongiovanni and contributors.",
+      "next_action": "Collate all nine Latin homilies and section boundaries against Baehrens/PG. Test every translated block against its Latin source, and separate apparatus and missing cells before any English pairing. Record Rufinus in the surviving translation chain.",
+      "source_ids": [
+        "sc-numeric",
+        "sc389",
+        "gcs-30",
+        "cu-origen",
+        "mrr-origen",
+        "mrr-member"
+      ]
+    },
+    {
+      "token": "Judg",
+      "author": "Rabanus Maurus",
+      "title": "Commentary on the Book of Judges",
+      "aliases": [
+        "Commentarium in librum Judicum",
+        "Expositio in librum Iudicum"
+      ],
+      "bibliographic_locator": "BnF Latin 2427, ff. 137b–184vb; PL 108, cols. 1107–1200 including prefatory correspondence; Stegmüller 7031.",
+      "coverage_basis": "The manuscript’s Judges section follows Joshua, with Hunbert’s letter, Rabanus’s preface, then a table at 138vb–139va and two books of running commentary at 139vb–184vb. The table enumerates 14 and 21 chapters.",
+      "identity_limit": "The two-book commentary belongs to Rabanus. The opening letter is Hunbert’s, so its authorship requires its own annotation. Two baseline harvest titles plausibly name this work.",
+      "rights_limit": "The manuscript text and Migne printing are historical. The BnF’s digital-image reuse terms are separate. This search does not establish a complete English edition or verify manuscript images.",
+      "next_action": "Check a specific complete PL 108 printing at its title and cols. 1107–1200, preserve both prefatory texts, then collate the sequence against the BnF 14+21 table. Survey English independently.",
+      "source_ids": [
+        "bnf-official",
+        "bnf-catalogue"
+      ]
+    },
+    {
+      "token": "Judg",
+      "author": "Theodoret of Cyrus",
+      "title": "The Questions on the Octateuch",
+      "aliases": [
+        "Quaestiones in Iudices",
+        "Questions on Judges"
+      ],
+      "bibliographic_locator": "Library of Early Christianity 2, Questions on Judges, pp. 308–361. Ruth begins p. 362.",
+      "coverage_basis": "The printed contents isolate Judges between the Questions on Joshua and the Questions on Ruth.",
+      "identity_limit": "The Judges section is part of the intellectual work on the Octateuch. The print title assigns the Greek revision to John F. Petruccione and the English translation to Robert C. Hill.",
+      "rights_limit": "The CUA modern edition has a publisher listing and no established redistribution grant here. An older Greek expression requires separate verification.",
+      "next_action": "Identify the whole Octateuch work in a lawful older Greek printing and check the actual question roster before any body or verse admission. Preserve the distinction between constituent and whole-work holdings.",
+      "source_ids": [
+        "cu-theodoret",
+        "theodoret-toc"
+      ]
+    },
+    {
+      "token": "Judg",
+      "author": "Ambrose of Milan",
+      "title": "De viduis",
+      "aliases": [
+        "Concerning Widows"
+      ],
+      "bibliographic_locator": "Chapter VIII §§43–51, CCEL II/10 lines 39803ff.; §47 opens at line 39852.",
+      "coverage_basis": "Deborah’s judgment and summons to Barak ground Ambrose’s account of widows’ courage; he reads Jael’s victory over Sisera as a figure of the Church. Compare Judges 4:4–9, 17–22.",
+      "identity_limit": "The library already registers this Latin work. The historical English occurs inside the complete CCEL volume. Ambrose calls Barak Deborah’s son, a relationship the biblical wording does not establish.",
+      "rights_limit": "The 1896 translation is public domain in the US. The facing New Advent site furniture is a separate delivery. No Latin expression was newly acquired in this pass.",
+      "next_action": "Recover the full independent Latin work and complete CCEL constituent; check the named interpreter and paragraph boundaries throughout. Collate §§43–51 against Judges 4 and distinguish Ambrose’s family relationship from the biblical text.",
+      "source_ids": [
+        "ccel-ambrose",
+        "ambrose-widows"
+      ],
+      "work_id": "work.ambrose.de-viduis"
+    },
+    {
+      "token": "Judg",
+      "author": "Ambrose of Milan",
+      "title": "De Spiritu Sancto",
+      "aliases": [
+        "On the Holy Spirit"
+      ],
+      "bibliographic_locator": "Book I prologue §§2–11, CCEL II/10; §§5–11 open at lines 10316–10375.",
+      "coverage_basis": "Ambrose expounds Gideon’s offerings and successive signs of fleece and dew as figures of Christ and the extending gift of the Spirit. Compare Judges 6:19–21, 36–40.",
+      "identity_limit": "The library has Ambrose’s three-book work. Its Judges material is in Book I’s prologue, preceding chapter I; a book/chapter locus cannot silently turn that preface into a numbered chapter.",
+      "rights_limit": "The 1896 NPNF English is public domain in the US. Its complete supply and the ancient Latin original must be registered and validated independently.",
+      "next_action": "Compare the prologue’s actual native labeling across a Latin printing and the English source, then acquire all three books as the complete expression requires.",
+      "source_ids": [
+        "ccel-ambrose",
+        "ambrose-spirit"
+      ],
+      "work_id": "work.ambrose.de-spiritu-sancto"
+    },
+    {
+      "token": "Judg",
+      "author": "Ambrose of Milan",
+      "title": "De officiis",
+      "aliases": [
+        "On the Duties of the Clergy",
+        "De officiis ministrorum"
+      ],
+      "bibliographic_locator": "Book III, chapter XII §§76–81, CCEL II/10; §78 opens line 9170 and §80 line 9200.",
+      "coverage_basis": "The moral argument reads Jephthah’s vow, his daughter’s consent and Israel’s annual commemoration against the obligations created by a promise. Compare Judges 11:30–40.",
+      "identity_limit": "This is the third book of Ambrose’s distinct work on duties. The digest of a source owned by the NPNF volume cannot stand for an independently bounded complete ambrosian work.",
+      "rights_limit": "The held English from the 1896 historical translation is public domain in the US. An original Latin edition and work-level registration remain to be identified.",
+      "next_action": "Locate all three Latin books and the whole corresponding NPNF constituent, starting with the explicit three-book header at CCEL line 1360. Verify the attribution of each edition and the full roster before claiming acquisition.",
+      "source_ids": [
+        "ccel-ambrose",
+        "ambrose-off"
+      ]
+    }
+  ],
+  "queue_review": {
+    "command": "tools/tpt commentary-work-index queue --book Judg --json",
+    "snapshot_sha256": "0db8d039575702c90576fbb1f285956dca859e068f3ea2db67d72ddef583b2dd",
+    "scope": "Queue output observed before the six findings were integrated. The changing live queue, editions and admissions remain authoritative.",
+    "totals": {
+      "actions": {
+        "enumerate-native-units": 1,
+        "inspect-located-witness": 1,
+        "inspect-registered-edition": 1,
+        "locate-complete-edition": 28,
+        "original-verified-english-gap": 2,
+        "review-author-standing": 40,
+        "review-identity": 1
+      },
+      "book_attributions": 68,
+      "books": 1,
+      "queue_entries": 74,
+      "registered_works": 4,
+      "scope": {
+        "eligible": 34,
+        "unreviewed": 40
+      },
+      "verified_expressions": 2,
+      "whole_expressions": 3
+    },
+    "discovery_class_counts": {
+      "admitted_passages": 4,
+      "witnesses": 5,
+      "book_attributions": 68
+    },
+    "rows": [
+      {
+        "key": "work.augustine.quaestiones-in-heptateuchum",
+        "author": "Augustine of Hippo",
+        "title": "Quaestiones in Heptateuchum",
+        "work_id": "work.augustine.quaestiones-in-heptateuchum",
+        "scope": "eligible",
+        "next_action": "enumerate-native-units",
+        "discovery_classes": [
+          "admitted_passages",
+          "witnesses"
+        ]
+      },
+      {
+        "key": "work.richard-challoner.old-testament-annotations",
+        "author": "Richard Challoner",
+        "title": "Annotations to the Douay Old Testament",
+        "work_id": "work.richard-challoner.old-testament-annotations",
+        "scope": "eligible",
+        "next_action": "inspect-registered-edition",
+        "discovery_classes": [
+          "admitted_passages",
+          "witnesses"
+        ]
+      },
+      {
+        "key": "lead:theodoret%20of%20cyrus/the%20questions%20on%20the%20octateuch",
+        "author": "Theodoret of Cyrus",
+        "title": "The Questions on the Octateuch",
+        "work_id": null,
+        "scope": "eligible",
+        "next_action": "inspect-located-witness",
+        "discovery_classes": [
+          "witnesses"
+        ]
+      },
+      {
+        "key": "lead:cornelius%20a%20lapide/commentaria%20in%20scripturam%20sacram",
+        "author": "Cornelius a Lapide",
+        "title": "Commentaria in Scripturam Sacram",
+        "work_id": null,
+        "scope": "eligible",
+        "next_action": "review-identity",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:augustine%20of%20hippo/locutions%20on%20the%20heptateuch%2C%20book%20vii%3A%20judges",
+        "author": "Augustine of Hippo",
+        "title": "Locutions on the Heptateuch, Book VII: Judges",
+        "work_id": null,
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:augustine%20of%20hippo/quaestiones%20in%20heptateuchum%2C%20liber%20vii%3A%20quaestiones%20in%20iudicum",
+        "author": "Augustine of Hippo",
+        "title": "Quaestiones in Heptateuchum, liber VII: Quaestiones in Iudicum",
+        "work_id": null,
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:augustine%20of%20hippo/questions%20on%20judges%20%28quaestiones%20in%20heptateuchum%2C%20book%20vii%29",
+        "author": "Augustine of Hippo",
+        "title": "Questions on Judges (Quaestiones in Heptateuchum, Book VII)",
+        "work_id": null,
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:augustine%20of%20hippo/questions%20on%20the%20heptateuch%2C%20book%20vii%3A%20questions%20on%20judges",
+        "author": "Augustine of Hippo",
+        "title": "Questions on the Heptateuch, Book VII: Questions on Judges",
+        "work_id": null,
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:cornelius%20a%20lapide/commentary%20on%20joshua%2C%20judges%2C%20ruth%2C%20the%20four%20books%20of%20kings%20and%20chronicles",
+        "author": "Cornelius a Lapide",
+        "title": "Commentary on Joshua, Judges, Ruth, the Four Books of Kings and Chronicles",
+        "work_id": null,
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:cornelius%20a%20lapide/commentary%20on%20joshua%2C%20judges%2C%20ruth%2C%20the%20four%20books%20of%20kings%20and%20two%20of%20chronicles",
+        "author": "Cornelius a Lapide",
+        "title": "Commentary on Joshua, Judges, Ruth, the Four Books of Kings and Two of Chronicles",
+        "work_id": null,
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:denis%20the%20carthusian/enarratio%20in%20librum%20iudicum",
+        "author": "Denis the Carthusian",
+        "title": "Enarratio in librum Iudicum",
+        "work_id": null,
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:denis%20the%20carthusian/enarration%20on%20the%20book%20of%20judges",
+        "author": "Denis the Carthusian",
+        "title": "Enarration on the Book of Judges",
+        "work_id": null,
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:denis%20the%20carthusian/exposition%20of%20the%20book%20of%20judges",
+        "author": "Denis the Carthusian",
+        "title": "Exposition of the Book of Judges",
+        "work_id": null,
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:ephrem%20the%20syrian/commentary%20on%20joshua%20and%20judges",
+        "author": "Ephrem the Syrian",
+        "title": "Commentary on Joshua and Judges",
+        "work_id": null,
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:hugh%20of%20saint-cher/postill%20on%20the%20book%20of%20judges",
+        "author": "Hugh of Saint-Cher",
+        "title": "Postill on the Book of Judges",
+        "work_id": null,
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:hugh%20of%20saint-cher/postilla%20in%20librum%20iudicum",
+        "author": "Hugh of Saint-Cher",
+        "title": "Postilla in librum Iudicum",
+        "work_id": null,
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:hugh%20of%20saint-cher/postilla%20on%20the%20whole%20bible%3A%20on%20the%20book%20of%20judges",
+        "author": "Hugh of Saint-Cher",
+        "title": "Postilla on the Whole Bible: On the Book of Judges",
+        "work_id": null,
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:isidore%20of%20seville/quaestiones%20in%20vetus%20testamentum%3A%20in%20librum%20iudicum",
+        "author": "Isidore of Seville",
+        "title": "Quaestiones in Vetus Testamentum: In librum Iudicum",
+        "work_id": null,
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:isidore%20of%20seville/questions%20on%20the%20old%20testament%3A%20on%20judges",
+        "author": "Isidore of Seville",
+        "title": "Questions on the Old Testament: On Judges",
+        "work_id": null,
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:nicholas%20of%20lyra/literal%20postill%20on%20the%20book%20of%20judges",
+        "author": "Nicholas of Lyra",
+        "title": "Literal Postill on the Book of Judges",
+        "work_id": null,
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:nicholas%20of%20lyra/postilla%20litteralis%20super%20librum%20iudicum",
+        "author": "Nicholas of Lyra",
+        "title": "Postilla litteralis super librum Iudicum",
+        "work_id": null,
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:origen/homilies%20on%20judges",
+        "author": "Origen",
+        "title": "Homilies on Judges",
+        "work_id": null,
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:origen%20of%20alexandria/homiliae%20in%20iudices",
+        "author": "Origen of Alexandria",
+        "title": "Homiliae in Iudices",
+        "work_id": null,
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:origen%20of%20alexandria/homilies%20on%20judges",
+        "author": "Origen of Alexandria",
+        "title": "Homilies on Judges",
+        "work_id": null,
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:rabanus%20maurus/commentary%20on%20the%20book%20of%20judges",
+        "author": "Rabanus Maurus",
+        "title": "Commentary on the Book of Judges",
+        "work_id": null,
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:rabanus%20maurus/expositio%20in%20librum%20iudicum",
+        "author": "Rabanus Maurus",
+        "title": "Expositio in librum Iudicum",
+        "work_id": null,
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:rupert%20of%20deutz/de%20trinitate%20et%20operibus%20eius%3A%20in%20librum%20iudicum",
+        "author": "Rupert of Deutz",
+        "title": "De Trinitate et operibus eius: In librum Iudicum",
+        "work_id": null,
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:rupert%20of%20deutz/on%20the%20book%20of%20judges",
+        "author": "Rupert of Deutz",
+        "title": "On the Book of Judges",
+        "work_id": null,
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:rupert%20of%20deutz/on%20the%20book%20of%20judges%20%28de%20sancta%20trinitate%20et%20operibus%20eius%29",
+        "author": "Rupert of Deutz",
+        "title": "On the Book of Judges (De sancta Trinitate et operibus eius)",
+        "work_id": null,
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:theodoret%20of%20cyrus/quaestiones%20in%20iudices",
+        "author": "Theodoret of Cyrus",
+        "title": "Quaestiones in Iudices",
+        "work_id": null,
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:theodoret%20of%20cyrus/questions%20on%20judges",
+        "author": "Theodoret of Cyrus",
+        "title": "Questions on Judges",
+        "work_id": null,
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:walafrid%20strabo/glossa%20ordinaria%20on%20the%20book%20of%20judges",
+        "author": "Walafrid Strabo",
+        "title": "Glossa ordinaria on the Book of Judges",
+        "work_id": null,
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:adam%20clarke/the%20holy%20bible%20with%20a%20commentary%20and%20critical%20notes%3A%20judges",
+        "author": "Adam Clarke",
+        "title": "The Holy Bible with a Commentary and Critical Notes: Judges",
+        "work_id": null,
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:alonso%20tostado/commentaria%20in%20librum%20iudicum",
+        "author": "Alonso Tostado",
+        "title": "Commentaria in librum Iudicum",
+        "work_id": null,
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:alonso%20tostado/commentary%20on%20the%20book%20of%20judges",
+        "author": "Alonso Tostado",
+        "title": "Commentary on the Book of Judges",
+        "work_id": null,
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:andrew%20of%20saint%20victor/expositio%20super%20heptateuchum%3A%20in%20librum%20iudicum",
+        "author": "Andrew of Saint Victor",
+        "title": "Expositio super Heptateuchum: In librum Iudicum",
+        "work_id": null,
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:andrew%20of%20saint%20victor/historical%20exposition%20of%20the%20book%20of%20judges",
+        "author": "Andrew of Saint Victor",
+        "title": "Historical Exposition of the Book of Judges",
+        "work_id": null,
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:andrew%20of%20saint-victor/exposition%20on%20the%20heptateuch%3A%20on%20judges",
+        "author": "Andrew of Saint-Victor",
+        "title": "Exposition on the Heptateuch: On Judges",
+        "work_id": null,
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:augustin%20calmet/literal%20commentary%20on%20all%20the%20books%20of%20the%20old%20and%20new%20testament%3A%20judges",
+        "author": "Augustin Calmet",
+        "title": "Literal Commentary on All the Books of the Old and New Testament: Judges",
+        "work_id": null,
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:caesarius%20of%20arles/sermones%20de%20libro%20iudicum",
+        "author": "Caesarius of Arles",
+        "title": "Sermones de libro Iudicum",
+        "work_id": null,
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:carl%20friedrich%20keil/biblical%20commentary%20on%20joshua%2C%20judges%20and%20ruth",
+        "author": "Carl Friedrich Keil",
+        "title": "Biblical Commentary on Joshua, Judges and Ruth",
+        "work_id": null,
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:carl%20friedrich%20keil/josua%2C%20richter%20und%20ruth",
+        "author": "Carl Friedrich Keil",
+        "title": "Josua, Richter und Ruth",
+        "work_id": null,
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:christopher%20wordsworth/the%20holy%20bible%20with%20notes%20and%20introductions%3A%20judges",
+        "author": "Christopher Wordsworth",
+        "title": "The Holy Bible with Notes and Introductions: Judges",
+        "work_id": null,
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:claudius%20of%20turin/commentary%20on%20the%20book%20of%20judges",
+        "author": "Claudius of Turin",
+        "title": "Commentary on the Book of Judges",
+        "work_id": null,
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:ernst%20bertheau/das%20buch%20der%20richter%20und%20rut",
+        "author": "Ernst Bertheau",
+        "title": "Das Buch der Richter und Rut",
+        "work_id": null,
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:hugh%20of%20saint%20victor/adnotationes%20elucidatoriae%20in%20librum%20iudicum",
+        "author": "Hugh of Saint Victor",
+        "title": "Adnotationes elucidatoriae in librum Iudicum",
+        "work_id": null,
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:hugh%20of%20saint%20victor/explanatory%20notes%20on%20the%20book%20of%20judges",
+        "author": "Hugh of Saint Victor",
+        "title": "Explanatory Notes on the Book of Judges",
+        "work_id": null,
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:hugh%20of%20saint-victor/explanatory%20notes%20on%20the%20books%20of%20judges%20and%20ruth",
+        "author": "Hugh of Saint-Victor",
+        "title": "Explanatory Notes on the Books of Judges and Ruth",
+        "work_id": null,
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:jacques%20bonfr%C3%A8re/commentary%20on%20joshua%2C%20judges%20and%20ruth",
+        "author": "Jacques Bonfrère",
+        "title": "Commentary on Joshua, Judges and Ruth",
+        "work_id": null,
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:john%20gill/an%20exposition%20of%20the%20old%20testament%3A%20judges",
+        "author": "John Gill",
+        "title": "An Exposition of the Old Testament: Judges",
+        "work_id": null,
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:john%20wesley/explanatory%20notes%20upon%20the%20old%20testament%3A%20judges",
+        "author": "John Wesley",
+        "title": "Explanatory Notes upon the Old Testament: Judges",
+        "work_id": null,
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:karl%20friedrich%20keil/biblical%20commentary%20on%20joshua%2C%20judges%20and%20ruth",
+        "author": "Karl Friedrich Keil",
+        "title": "Biblical Commentary on Joshua, Judges and Ruth",
+        "work_id": null,
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:matthew%20henry/an%20exposition%20of%20the%20old%20and%20new%20testament%3A%20judges",
+        "author": "Matthew Henry",
+        "title": "An Exposition of the Old and New Testament: Judges",
+        "work_id": null,
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:matthew%20henry/exposition%20of%20the%20old%20and%20new%20testament%3A%20judges",
+        "author": "Matthew Henry",
+        "title": "Exposition of the Old and New Testament: Judges",
+        "work_id": null,
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:matthew%20poole/annotations%20upon%20the%20holy%20bible%3A%20judges",
+        "author": "Matthew Poole",
+        "title": "Annotations upon the Holy Bible: Judges",
+        "work_id": null,
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:medieval%20latin%20glossators/glossa%20ordinaria%20cum%20biblia%20latina",
+        "author": "Medieval Latin glossators",
+        "title": "Glossa ordinaria cum Biblia latina",
+        "work_id": null,
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "witnesses"
+        ]
+      },
+      {
+        "key": "lead:nicolaus%20serarius/commentarius%20in%20librum%20iudicum",
+        "author": "Nicolaus Serarius",
+        "title": "Commentarius in librum Iudicum",
+        "work_id": null,
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:nicolaus%20serarius/judges%20and%20ruth%20explained",
+        "author": "Nicolaus Serarius",
+        "title": "Judges and Ruth Explained",
+        "work_id": null,
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:nicolaus%20serarius/judges%20and%20ruth%20explained%20by%20commentaries",
+        "author": "Nicolaus Serarius",
+        "title": "Judges and Ruth Explained by Commentaries",
+        "work_id": null,
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:paulus%20cassel/das%20buch%20der%20richter%20und%20ruth",
+        "author": "Paulus Cassel",
+        "title": "Das Buch der Richter und Ruth",
+        "work_id": null,
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:peter%20comestor/scholastic%20history%3A%20history%20of%20the%20book%20of%20judges",
+        "author": "Peter Comestor",
+        "title": "Scholastic History: History of the Book of Judges",
+        "work_id": null,
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:peter%20comestor/scholastic%20history%3A%20the%20history%20of%20the%20book%20of%20judges",
+        "author": "Peter Comestor",
+        "title": "Scholastic History: The History of the Book of Judges",
+        "work_id": null,
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:peter%20martyr%20vermigli/commentary%20on%20the%20book%20of%20judges",
+        "author": "Peter Martyr Vermigli",
+        "title": "Commentary on the Book of Judges",
+        "work_id": null,
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:peter%20martyr%20vermigli/in%20librum%20iudicum%20commentarii%20doctissimi",
+        "author": "Peter Martyr Vermigli",
+        "title": "In librum Iudicum commentarii doctissimi",
+        "work_id": null,
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:procopius%20of%20gaza/commentarii%20in%20iudices",
+        "author": "Procopius of Gaza",
+        "title": "Commentarii in Iudices",
+        "work_id": null,
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:procopius%20of%20gaza/commentary%20on%20the%20octateuch%20%28on%20judges%29",
+        "author": "Procopius of Gaza",
+        "title": "Commentary on the Octateuch (on Judges)",
+        "work_id": null,
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:richard%20rogers/a%20commentary%20upon%20the%20whole%20book%20of%20judges",
+        "author": "Richard Rogers",
+        "title": "A Commentary upon the Whole Book of Judges",
+        "work_id": null,
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:richard%20rogers/a%20commentary%20upon%20the%20whole%20booke%20of%20judges",
+        "author": "Richard Rogers",
+        "title": "A Commentary upon the Whole Booke of Judges",
+        "work_id": null,
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:symon%20patrick/a%20commentary%20upon%20the%20historical%20books%20of%20the%20old%20testament%3A%20judges",
+        "author": "Symon Patrick",
+        "title": "A Commentary upon the Historical Books of the Old Testament: Judges",
+        "work_id": null,
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:thomas%20cajetan/in%20librum%20iudicum%20commentarii",
+        "author": "Thomas Cajetan",
+        "title": "In librum Iudicum commentarii",
+        "work_id": null,
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:thomas%20de%20vio%20cajetan/literal%20commentary%20on%20joshua%2C%20judges%2C%20ruth%20and%20kings",
+        "author": "Thomas de Vio Cajetan",
+        "title": "Literal Commentary on Joshua, Judges, Ruth and Kings",
+        "work_id": null,
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:thomas%20scott/the%20holy%20bible%20with%20explanatory%20notes%20and%20practical%20observations%3A%20judges",
+        "author": "Thomas Scott",
+        "title": "The Holy Bible with Explanatory Notes and Practical Observations: Judges",
+        "work_id": null,
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "work.ambrose.de-patriarchis",
+        "author": "Ambrose of Milan",
+        "title": "De patriarchis",
+        "work_id": "work.ambrose.de-patriarchis",
+        "scope": "eligible",
+        "next_action": "original-verified-english-gap",
+        "discovery_classes": [
+          "admitted_passages"
+        ]
+      },
+      {
+        "key": "work.augustine.locutiones-in-heptateuchum",
+        "author": "Augustine of Hippo",
+        "title": "Locutionum in Heptateuchum libri septem",
+        "work_id": "work.augustine.locutiones-in-heptateuchum",
+        "scope": "eligible",
+        "next_action": "original-verified-english-gap",
+        "discovery_classes": [
+          "admitted_passages",
+          "witnesses"
+        ]
+      }
+    ]
+  },
+  "reconciliations": [
+    {
+      "subject": "Augustine’s seven-book works",
+      "finding": "The baseline includes one constituent-style Locutions title and three constituent-style Questions titles alongside the two registered works. Book VII is Judges in each, but the two sequences remain independent. The held Zycha CSEL 28.1 and 28.2 printings and native Books VII identify their respective work parents.",
+      "works": [
+        "work.augustine.locutiones-in-heptateuchum",
+        "work.augustine.quaestiones-in-heptateuchum"
+      ]
+    },
+    {
+      "subject": "Origen’s Latin delivery and publisher label",
+      "finding": "The received PG web file actually contains 40 columns and the following nine independently located English headings alongside Latin. Lower apparatus and editorial notes also occur. This is a count of headings; native-unit or sentence coverage remains unproved.",
+      "columns": [
+        [
+          "Homily I.",
+          951
+        ],
+        [
+          "Homily II.",
+          956
+        ],
+        [
+          "Homily III.",
+          961
+        ],
+        [
+          "Homily IV.",
+          967
+        ],
+        [
+          "Homily V.",
+          970
+        ],
+        [
+          "Homily VI.",
+          974
+        ],
+        [
+          "Homily VII.",
+          978
+        ],
+        [
+          "Homily VIII.",
+          981
+        ],
+        [
+          "Homily IX.",
+          986
+        ]
+      ]
+    },
+    {
+      "subject": "Three work/book relationships absent from the baseline",
+      "finding": "The current Judges queue names Ambrose through De patriarchis. Separate complete works on widows, duties and the Spirit also actually interpret Judges in the specified stretches of the held English volume.",
+      "source_artifact": "artifact.nicene-and-post-nicene-fathers.series-2-volume-10.ccel-web-2026-10-13.ccel-text-14fa05cc",
+      "sha256": "14fa05cc98a67cb1ccf7613e63d5eb80fd48feb3e09dd29210e70f53dfcd7577"
+    },
+    {
+      "subject": "Glossa ordinaria in librum Judicum",
+      "finding": "FAMA work record 326601 identifies a Judges gloss, historical witnesses and the Rusch edition lead. The source is composite and does not establish a named and eligible constituent commentator. The public institutional web index was consulted; the downloaded front-end shell contains no standalone text witness.",
+      "source_ids": [
+        "fama"
+      ],
+      "next_action": "Inspect signed or explicitly attributed glosses separately, beginning from an identifiable leaf of the historical edition; establish author standing before any assignment."
+    }
+  ],
+  "bound": "Title, source and available-body search only. No newly admitted passages, rights clearance for modern CUA or SC, or proof of exhaustive Judges coverage. Forty baseline identities await author-standing review. Other languages, manuscript families, homiletic and liturgical collections, and all other harvest identities require further investigation."
+}

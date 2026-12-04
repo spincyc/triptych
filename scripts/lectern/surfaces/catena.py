@@ -229,8 +229,12 @@ class FragmentList(OptionList):
                 self.call_after_refresh(self.scroll_to_highlight)
 
 
+def _paired_versions(fragment: dict) -> list[dict]:
+    return fragment.get("sourceVersions") or fragment.get("englishVersions", [])
+
+
 class EnglishPick(Pick):
-    """Choose among linked English versions with clean spacing and first option highlighted."""
+    """Choose among linked versions with clean spacing and first option highlighted."""
 
     DEFAULT_CSS = Pick.DEFAULT_CSS + """
     EnglishPick OptionList > .option-list--option { padding: 0 1 1 1; }
@@ -251,7 +255,7 @@ class FragmentReading(Reading):
     BINDINGS = [
         Binding("z", "dismiss('unzoom')", "side-by-side"),
         Binding("c", "dismiss('context')", "full context"),
-        Binding("e", "dismiss('english')", "English version"),
+        Binding("e", "dismiss('english')", "Paired version"),
         Binding("j", "scroll_down", "down", show=False),
         Binding("k", "scroll_up", "up", show=False),
     ]
@@ -297,7 +301,7 @@ class Catena(Surface):
         ("v / V", "next commentary voice / choose everything held, original language, or translation"),
         ("enter", "open/close an author, read a fragment beside Scripture, or open research notes"),
         ("n / p", "in the commentary reader, step to the next or previous fragment (syncs Scripture)"),
-        ("e", "in the commentary reader, toggle paired English inline beside the original"),
+        ("e", "in the commentary reader, show or hide the paired source or English version"),
         ("c", "in the commentary reader with matched excerpts, switch to full context and back"),
         ("z", "zoom commentary to fullscreen and back to side-by-side"),
         ("s", "in the commentary reader, open the current passage in the Source Library"),
@@ -330,7 +334,7 @@ class Catena(Surface):
         Binding("A", "expand_all", "open all authors", show=False),
         Binding("n", "step_fragment(1)", "next", show=False),
         Binding("p", "step_fragment(-1)", "previous", show=False),
-        Binding("e", "toggle_english", "English", show=False),
+        Binding("e", "toggle_english", "Paired version", show=False),
         Binding("c", "toggle_context", "context", show=False),
         Binding("z", "zoom_reading", "zoom", show=False),
         Binding("s", "open_source", "source library", show=False),
@@ -579,7 +583,7 @@ class Catena(Surface):
             step = parameters[0] if parameters else 1
             return 0 <= idx + step < len(order)
         if action == "toggle_english":
-            return state is not None and bool(state.fragment.get("englishVersions"))
+            return state is not None and bool(_paired_versions(state.fragment))
         if action == "toggle_context":
             return state is not None and not state.body.get("missing") and bool(state.body.get("snippets"))
         if action in ("zoom_reading", "open_source"):
@@ -1184,7 +1188,7 @@ class Catena(Surface):
         # Build crisp tail: compact [en] / [+en] indicator + word count; locator takes remaining width.
         badges = []
         if fragment.get("language") == "en" and not fragment.get("text_refused"):
-            badges.append("[en]")
+            badges.append("[en + source]" if fragment.get("sourceVersions") else "[en]")
         elif fragment.get("englishVersions"):
             badges.append("[+en]")
         elif fragment.get("chip"):
@@ -1468,7 +1472,7 @@ class Catena(Surface):
         """Build compact header, required licence above prose, structured prose blocks,
         optional inline paired English blocks, below-prose apparatus, and combined Ink."""
         snippets = body.get("snippets", []) if not body.get("missing") else []
-        versions = fragment.get("englishVersions", [])
+        versions = _paired_versions(fragment)
         seen_notes: set[str] = set()
 
         # 1. Compact 2-line top header so prose starts immediately even at 60x16.
@@ -1492,7 +1496,7 @@ class Catena(Surface):
         if versions and english_version is None:
             head.line()(self.english_offer(versions) + " (e)", "bold $catena-color")
         elif english_version is not None:
-            head.line()("Paired English below (e toggle)", "bold $catena-color")
+            head.line()("Paired source below (e toggle)" if fragment.get("sourceVersions") else "Paired English below (e toggle)", "bold $catena-color")
 
         # 2. Required Licence ABOVE the prose (Rule 9).
         licence_ink: Ink | None = None
@@ -1673,10 +1677,10 @@ class Catena(Surface):
         count = len(order) or len((self.current.get("chain") or {}).get("fragments") or [])
         pos_num = (order.index(state.position) + 1) if state.position in order else state.position + 1
         snippets = state.body.get("snippets", []) if not state.body.get("missing") else []
-        versions = state.fragment.get("englishVersions", [])
+        versions = _paired_versions(state.fragment)
         hints = [f"{pos_num}/{count}"]
         if versions:
-            hints.append("e English")
+            hints.append("e source" if state.fragment.get("sourceVersions") else "e English")
         if snippets:
             hints.append("c excerpts" if state.full_context else "c full context")
         if count > 1:
@@ -1786,7 +1790,7 @@ class Catena(Surface):
         count = len(order) or len((self.current.get("chain") or {}).get("fragments") or [])
         pos_in_order = order.index(state.position) if state.position in order else state.position
         snippets = state.body.get("snippets", []) if not state.body.get("missing") else []
-        versions = state.fragment.get("englishVersions", [])
+        versions = _paired_versions(state.fragment)
         title = f"{state.fragment['author']} · {state.fragment['work']} {state.fragment['locator']}".strip()
         subtitle = self._reading_subtitle(state, zoomed=True)
 
@@ -1849,7 +1853,7 @@ class Catena(Surface):
         state = self.reading_state
         if state is None:
             return
-        versions = state.fragment.get("englishVersions", [])
+        versions = _paired_versions(state.fragment)
         if not versions:
             return
         if len(versions) == 1:
@@ -1875,6 +1879,8 @@ class Catena(Surface):
 
     @staticmethod
     def english_offer(versions: list[dict]) -> str:
+        if versions and versions[0]["fragment"].get("language") not in (None, "en"):
+            return "Source language available"
         if any(version["coverage"] == "whole" for version in versions):
             return "English version available"
         if len(versions) == 1:
@@ -1883,6 +1889,8 @@ class Catena(Surface):
 
     @staticmethod
     def version_label(version: dict) -> str:
+        if version["fragment"].get("language") not in (None, "en"):
+            return version["label"].split(" · ", 1)[0]
         return "English version · whole passage" if version["coverage"] == "whole" else "English version · excerpt"
 
     def choose_english(self, state: _ReadingState, versions: list[dict], *, zoomed: bool = False) -> None:
@@ -1926,9 +1934,13 @@ class Catena(Surface):
             elif counts[locators[index]] > 1 and version.get("basis"):
                 label.line()(version["basis"], "$text-muted")
             choices.append((str(index), label.content()))
+        source = bool(state.fragment.get("sourceVersions"))
         if state.english_version is not None:
-            choices.append(("hide", Ink()("Hide paired English", "italic $text-muted").content()))
+            hide = "Hide paired source" if source else "Hide paired English"
+            choices.append(("hide", Ink()(hide, "italic $text-muted").content()))
         self.app.push_screen(
-            EnglishPick("English versions", choices, "Choose an English version to read beside the original."),
+            EnglishPick("Source passages" if source else "English versions", choices,
+                        "Choose a source passage to read beside the English." if source
+                        else "Choose an English version to read beside the original."),
             answered,
         )

@@ -1,0 +1,2160 @@
+{
+ "mode": "zero-based word offsets (start inclusive, end exclusive), applied from the end of each unchanged input",
+ "stage_1": "Select text nodes of the TEI body in each numbered section div, omitting note elements and their descendants. Keep their tails. Collapse whitespace and split on whitespace.",
+ "stage_2": "For each original TEI block apply its listed changes in reverse order. Flatten the 128 blocks into one word sequence and apply the final print corrections in reverse order.",
+ "stage_3": "For English flatten the published English source-extract texts in natural order and split on whitespace. For both languages cut the resulting word sequences at cumulative unit lengths below. Join words with one space, then concatenate 128 lines with LF and include the final LF.",
+ "tei_blocks": [
+  {
+   "n": 1,
+   "changes": [
+    [
+     7,
+     8,
+     [
+      "quoque"
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "changes": [
+    [
+     50,
+     51,
+     [
+      "hominibus,"
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "changes": [
+    [
+     11,
+     12,
+     [
+      "bonum"
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "changes": [
+    [
+     7,
+     8,
+     [
+      "δ"
+     ]
+    ],
+    [
+     9,
+     10,
+     [
+      "μέσσον"
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "changes": [
+    [
+     234,
+     235,
+     [
+      "latitudo"
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 6,
+   "changes": [
+    [
+     0,
+     1,
+     [
+      "Nec"
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 7,
+   "changes": [
+    [
+     23,
+     24,
+     [
+      "sapientiam,"
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 8,
+   "changes": []
+  },
+  {
+   "n": 9,
+   "changes": []
+  },
+  {
+   "n": 10,
+   "changes": []
+  },
+  {
+   "n": 11,
+   "changes": [
+    [
+     120,
+     121,
+     [
+      "repleta"
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 12,
+   "changes": [
+    [
+     129,
+     130,
+     [
+      "domini"
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 13,
+   "changes": []
+  },
+  {
+   "n": 14,
+   "changes": [
+    [
+     74,
+     75,
+     [
+      "adtrahit."
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 15,
+   "changes": [
+    [
+     28,
+     29,
+     [
+      "€&",
+      "-v"
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 16,
+   "changes": []
+  },
+  {
+   "n": 17,
+   "changes": [
+    [
+     181,
+     183,
+     [
+      "est.;"
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 18,
+   "changes": [
+    [
+     3,
+     4,
+     [
+      "singula"
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 19,
+   "changes": []
+  },
+  {
+   "n": 20,
+   "changes": []
+  },
+  {
+   "n": 21,
+   "changes": []
+  },
+  {
+   "n": 22,
+   "changes": [
+    [
+     15,
+     17,
+     [
+      "internuntii?"
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 23,
+   "changes": [
+    [
+     48,
+     49,
+     [
+      "ualidiora"
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 24,
+   "changes": []
+  },
+  {
+   "n": 25,
+   "changes": []
+  },
+  {
+   "n": 26,
+   "changes": []
+  },
+  {
+   "n": 27,
+   "changes": []
+  },
+  {
+   "n": 28,
+   "changes": [
+    [
+     103,
+     104,
+     [
+      "his"
+     ]
+    ],
+    [
+     108,
+     110,
+     [
+      "continuatio."
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 29,
+   "changes": []
+  },
+  {
+   "n": 30,
+   "changes": [
+    [
+     79,
+     80,
+     [
+      "in"
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 31,
+   "changes": []
+  },
+  {
+   "n": 32,
+   "changes": []
+  },
+  {
+   "n": 33,
+   "changes": []
+  },
+  {
+   "n": 34,
+   "changes": [
+    [
+     0,
+     1,
+     []
+    ],
+    [
+     120,
+     121,
+     [
+      "inruerit?"
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 35,
+   "changes": []
+  },
+  {
+   "n": 36,
+   "changes": [
+    [
+     9,
+     10,
+     [
+      "quia"
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 37,
+   "changes": []
+  },
+  {
+   "n": 38,
+   "changes": []
+  },
+  {
+   "n": 39,
+   "changes": [
+    [
+     0,
+     1,
+     [
+      "Nunc"
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 40,
+   "changes": [
+    [
+     72,
+     73,
+     [
+      "ualida"
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 41,
+   "changes": []
+  },
+  {
+   "n": 42,
+   "changes": [
+    [
+     231,
+     232,
+     [
+      "uenia"
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 43,
+   "changes": []
+  },
+  {
+   "n": 44,
+   "changes": []
+  },
+  {
+   "n": 45,
+   "changes": [
+    [
+     0,
+     1,
+     []
+    ],
+    [
+     113,
+     114,
+     [
+      "delebo"
+     ]
+    ],
+    [
+     115,
+     116,
+     [
+      "corruptelam"
+     ]
+    ],
+    [
+     139,
+     140,
+     [
+      "uitae."
+     ]
+    ],
+    [
+     169,
+     171,
+     [
+      "misericordia"
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 46,
+   "changes": []
+  },
+  {
+   "n": 47,
+   "changes": []
+  },
+  {
+   "n": 48,
+   "changes": [
+    [
+     58,
+     59,
+     [
+      "ecce"
+     ]
+    ],
+    [
+     147,
+     148,
+     [
+      "moriatur."
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 49,
+   "changes": []
+  },
+  {
+   "n": 50,
+   "changes": [
+    [
+     0,
+     1,
+     []
+    ]
+   ]
+  },
+  {
+   "n": 51,
+   "changes": []
+  },
+  {
+   "n": 52,
+   "changes": []
+  },
+  {
+   "n": 53,
+   "changes": []
+  },
+  {
+   "n": 54,
+   "changes": []
+  },
+  {
+   "n": 55,
+   "changes": [
+    [
+     51,
+     52,
+     [
+      "coartare"
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 56,
+   "changes": []
+  },
+  {
+   "n": 57,
+   "changes": [
+    [
+     51,
+     53,
+     [
+      "declarari:"
+     ]
+    ],
+    [
+     54,
+     55,
+     [
+      "δ"
+     ]
+    ],
+    [
+     56,
+     57,
+     [
+      "μέσσον"
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 58,
+   "changes": [
+    [
+     96,
+     103,
+     [
+      "auertente",
+      "autem"
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 59,
+   "changes": [
+    [
+     151,
+     152,
+     [
+      "erroris,"
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 60,
+   "changes": []
+  },
+  {
+   "n": 61,
+   "changes": []
+  },
+  {
+   "n": 62,
+   "changes": []
+  },
+  {
+   "n": 63,
+   "changes": []
+  },
+  {
+   "n": 64,
+   "changes": [
+    [
+     108,
+     109,
+     [
+      "coruus"
+     ]
+    ],
+    [
+     139,
+     140,
+     [
+      "coruus"
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 65,
+   "changes": [
+    [
+     2,
+     3,
+     [
+      "uirtus"
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 66,
+   "changes": [
+    [
+     47,
+     48,
+     [
+      "enim"
+     ]
+    ],
+    [
+     111,
+     113,
+     [
+      "describitur"
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 67,
+   "changes": []
+  },
+  {
+   "n": 68,
+   "changes": []
+  },
+  {
+   "n": 69,
+   "changes": []
+  },
+  {
+   "n": 70,
+   "changes": [
+    [
+     253,
+     254,
+     [
+      "currunt"
+     ]
+    ],
+    [
+     295,
+     296,
+     [
+      "flumina"
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 71,
+   "changes": []
+  },
+  {
+   "n": 72,
+   "changes": []
+  },
+  {
+   "n": 73,
+   "changes": []
+  },
+  {
+   "n": 74,
+   "changes": []
+  },
+  {
+   "n": 75,
+   "changes": [
+    [
+     8,
+     9,
+     [
+      "arca",
+      "tu"
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 76,
+   "changes": [
+    [
+     53,
+     55,
+     [
+      "generationis,"
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 77,
+   "changes": [
+    [
+     5,
+     6,
+     [
+      "<ut>"
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 78,
+   "changes": []
+  },
+  {
+   "n": 79,
+   "changes": []
+  },
+  {
+   "n": 80,
+   "changes": [
+    [
+     87,
+     88,
+     [
+      "in"
+     ]
+    ],
+    [
+     178,
+     179,
+     [
+      "e"
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 81,
+   "changes": [
+    [
+     1,
+     2,
+     [
+      "adiciam"
+     ]
+    ],
+    [
+     33,
+     34,
+     [
+      "significare"
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 82,
+   "changes": [
+    [
+     10,
+     11,
+     [
+      "aestus,",
+      "aestas",
+      "et",
+      "uer,",
+      "die",
+      "et",
+      "nocte",
+      "non",
+      "requiescent."
+     ]
+    ],
+    [
+     32,
+     33,
+     [
+      "corrumpuntur"
+     ]
+    ],
+    [
+     45,
+     46,
+     [
+      "sit",
+      "temporum,"
+     ]
+    ],
+    [
+     136,
+     137,
+     [
+      "perseuerantiam"
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 83,
+   "changes": [
+    [
+     12,
+     13,
+     [
+      "intellegamus"
+     ]
+    ],
+    [
+     26,
+     27,
+     [
+      "ubi"
+     ]
+    ],
+    [
+     41,
+     42,
+     [
+      "recurrit."
+     ]
+    ],
+    [
+     87,
+     88,
+     [
+      "opus,"
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 84,
+   "changes": [
+    [
+     15,
+     16,
+     [
+      "terrarum"
+     ]
+    ],
+    [
+     36,
+     37,
+     [
+      "terrarum,"
+     ]
+    ],
+    [
+     50,
+     51,
+     [
+      "ἔαρι,"
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 85,
+   "changes": []
+  },
+  {
+   "n": 86,
+   "changes": [
+    [
+     84,
+     86,
+     [
+      "dominamini"
+     ]
+    ],
+    [
+     105,
+     106,
+     [
+      "geminam"
+     ]
+    ],
+    [
+     236,
+     237,
+     [
+      "terreno"
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 87,
+   "changes": [
+    [
+     58,
+     59,
+     [
+      "in"
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 88,
+   "changes": [
+    [
+     33,
+     34,
+     [
+      "reptilibus"
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 89,
+   "changes": []
+  },
+  {
+   "n": 90,
+   "changes": [
+    [
+     76,
+     77,
+     [
+      "in"
+     ]
+    ],
+    [
+     99,
+     100,
+     [
+      "corruptela"
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 91,
+   "changes": []
+  },
+  {
+   "n": 92,
+   "changes": [
+    [
+     231,
+     232,
+     [
+      "φλέψ"
+     ]
+    ],
+    [
+     244,
+     245,
+     [
+      "φλέψ,"
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 93,
+   "changes": [
+    [
+     168,
+     169,
+     [
+      "secretos"
+     ]
+    ],
+    [
+     198,
+     199,
+     [
+      "obseruatione",
+      "religionis"
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 94,
+   "changes": [
+    [
+     22,
+     23,
+     [
+      "hominis."
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 95,
+   "changes": []
+  },
+  {
+   "n": 96,
+   "changes": []
+  },
+  {
+   "n": 97,
+   "changes": []
+  },
+  {
+   "n": 98,
+   "changes": []
+  },
+  {
+   "n": 99,
+   "changes": []
+  },
+  {
+   "n": 100,
+   "changes": []
+  },
+  {
+   "n": 101,
+   "changes": [
+    [
+     6,
+     7,
+     [
+      "omnem"
+     ]
+    ],
+    [
+     17,
+     18,
+     [
+      "quod"
+     ]
+    ],
+    [
+     20,
+     21,
+     [
+      "terram"
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 102,
+   "changes": []
+  },
+  {
+   "n": 103,
+   "changes": []
+  },
+  {
+   "n": 104,
+   "changes": [
+    [
+     96,
+     98,
+     [
+      "sagittam",
+      "ponam."
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 105,
+   "changes": []
+  },
+  {
+   "n": 106,
+   "changes": [
+    [
+     8,
+     9,
+     [
+      "calor"
+     ]
+    ],
+    [
+     11,
+     13,
+     [
+      "turbatio",
+      "eorum."
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 107,
+   "changes": [
+    [
+     7,
+     8,
+     [
+      "uidetur"
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 108,
+   "changes": []
+  },
+  {
+   "n": 109,
+   "changes": [
+    [
+     93,
+     95,
+     [
+      "erat....."
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 110,
+   "changes": []
+  },
+  {
+   "n": 111,
+   "changes": [
+    [
+     77,
+     78,
+     [
+      "infirmitates."
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 112,
+   "changes": [
+    [
+     74,
+     75,
+     [
+      "immo",
+      "cum"
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 113,
+   "changes": []
+  },
+  {
+   "n": 114,
+   "changes": [
+    [
+     6,
+     8,
+     [
+      "dixerit:",
+      "uidit"
+     ]
+    ],
+    [
+     10,
+     11,
+     [
+      "patris,"
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 115,
+   "changes": [
+    [
+     86,
+     87,
+     [
+      "lapsus"
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 116,
+   "changes": [
+    [
+     5,
+     6,
+     [
+      "Iapheth"
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 117,
+   "changes": [
+    [
+     35,
+     36,
+     [
+      "est"
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 118,
+   "changes": [
+    [
+     129,
+     130,
+     [
+      "est"
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 119,
+   "changes": [
+    [
+     0,
+     1,
+     []
+    ],
+    [
+     33,
+     34,
+     [
+      "errauit?"
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 120,
+   "changes": [
+    [
+     81,
+     83,
+     [
+      "damnationem"
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 121,
+   "changes": [
+    [
+     20,
+     21,
+     [
+      "calor"
+     ]
+    ],
+    [
+     22,
+     23,
+     [
+      "conmotio"
+     ]
+    ],
+    [
+     24,
+     25,
+     [
+      "inquietudo."
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 122,
+   "changes": []
+  },
+  {
+   "n": 123,
+   "changes": [
+    [
+     0,
+     1,
+     [
+      "Nunc"
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 124,
+   "changes": [
+    [
+     3,
+     4,
+     [
+      "Iapheth:"
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 125,
+   "changes": []
+  },
+  {
+   "n": 126,
+   "changes": [
+    [
+     5,
+     6,
+     [
+      "illius"
+     ]
+    ],
+    [
+     69,
+     70,
+     [
+      "terrae,"
+     ]
+    ],
+    [
+     79,
+     80,
+     [
+      "anima,"
+     ]
+    ]
+   ]
+  },
+  {
+   "n": 127,
+   "changes": []
+  },
+  {
+   "n": 128,
+   "changes": [
+    [
+     42,
+     43,
+     [
+      "sicut"
+     ]
+    ],
+    [
+     47,
+     48,
+     [
+      "deum."
+     ]
+    ],
+    [
+     113,
+     114,
+     [
+      "confusio"
+     ]
+    ]
+   ]
+  }
+ ],
+ "final_latin_corrections": [
+  [
+   406,
+   407,
+   [
+    "δ’"
+   ]
+  ],
+  [
+   988,
+   989,
+   []
+  ],
+  [
+   2289,
+   2291,
+   [
+    "ἕξιν"
+   ]
+  ],
+  [
+   2335,
+   2336,
+   [
+    "ἄσφαλτος"
+   ]
+  ],
+  [
+   2337,
+   2340,
+   [
+    "ἀπὸ",
+    "τῆς",
+    "ἀσφαλείας,"
+   ]
+  ],
+  [
+   8421,
+   8423,
+   [
+    "κακοὺς",
+    "δ’"
+   ]
+  ],
+  [
+   14762,
+   14763,
+   [
+    "corrumpatur\\"
+   ]
+  ]
+ ],
+ "units": [
+  {
+   "locus": "1.1",
+   "latin_words": 125,
+   "english_words": 203,
+   "opening_printed_page": 413
+  },
+  {
+   "locus": "1.2",
+   "latin_words": 140,
+   "english_words": 192,
+   "opening_printed_page": 413
+  },
+  {
+   "locus": "2.3",
+   "latin_words": 108,
+   "english_words": 167,
+   "opening_printed_page": 414
+  },
+  {
+   "locus": "2.4",
+   "latin_words": 102,
+   "english_words": 160,
+   "opening_printed_page": 414
+  },
+  {
+   "locus": "2.5",
+   "latin_words": 237,
+   "english_words": 356,
+   "opening_printed_page": 415
+  },
+  {
+   "locus": "3.6",
+   "latin_words": 106,
+   "english_words": 173,
+   "opening_printed_page": 416
+  },
+  {
+   "locus": "3.7",
+   "latin_words": 214,
+   "english_words": 305,
+   "opening_printed_page": 416
+  },
+  {
+   "locus": "4.8",
+   "latin_words": 125,
+   "english_words": 208,
+   "opening_printed_page": 418
+  },
+  {
+   "locus": "4.9",
+   "latin_words": 189,
+   "english_words": 268,
+   "opening_printed_page": 418
+  },
+  {
+   "locus": "4.10",
+   "latin_words": 157,
+   "english_words": 237,
+   "opening_printed_page": 419
+  },
+  {
+   "locus": "5.11",
+   "latin_words": 148,
+   "english_words": 218,
+   "opening_printed_page": 420
+  },
+  {
+   "locus": "5.12",
+   "latin_words": 126,
+   "english_words": 188,
+   "opening_printed_page": 421
+  },
+  {
+   "locus": "6.13",
+   "latin_words": 209,
+   "english_words": 300,
+   "opening_printed_page": 421
+  },
+  {
+   "locus": "6.14",
+   "latin_words": 274,
+   "english_words": 392,
+   "opening_printed_page": 422
+  },
+  {
+   "locus": "6.15",
+   "latin_words": 108,
+   "english_words": 160,
+   "opening_printed_page": 424
+  },
+  {
+   "locus": "7.16",
+   "latin_words": 105,
+   "english_words": 151,
+   "opening_printed_page": 424
+  },
+  {
+   "locus": "7.17",
+   "latin_words": 182,
+   "english_words": 285,
+   "opening_printed_page": 425
+  },
+  {
+   "locus": "7.18",
+   "latin_words": 133,
+   "english_words": 199,
+   "opening_printed_page": 426
+  },
+  {
+   "locus": "7.19",
+   "latin_words": 95,
+   "english_words": 156,
+   "opening_printed_page": 426
+  },
+  {
+   "locus": "7.20",
+   "latin_words": 24,
+   "english_words": 46,
+   "opening_printed_page": 427
+  },
+  {
+   "locus": "7.21",
+   "latin_words": 94,
+   "english_words": 141,
+   "opening_printed_page": 427
+  },
+  {
+   "locus": "7.22",
+   "latin_words": 43,
+   "english_words": 63,
+   "opening_printed_page": 427
+  },
+  {
+   "locus": "7.23",
+   "latin_words": 97,
+   "english_words": 151,
+   "opening_printed_page": 427
+  },
+  {
+   "locus": "8.24",
+   "latin_words": 159,
+   "english_words": 243,
+   "opening_printed_page": 428
+  },
+  {
+   "locus": "8.25",
+   "latin_words": 133,
+   "english_words": 210,
+   "opening_printed_page": 429
+  },
+  {
+   "locus": "8.26",
+   "latin_words": 113,
+   "english_words": 169,
+   "opening_printed_page": 429
+  },
+  {
+   "locus": "9.27",
+   "latin_words": 73,
+   "english_words": 126,
+   "opening_printed_page": 430
+  },
+  {
+   "locus": "9.28",
+   "latin_words": 231,
+   "english_words": 348,
+   "opening_printed_page": 430
+  },
+  {
+   "locus": "9.29",
+   "latin_words": 123,
+   "english_words": 200,
+   "opening_printed_page": 431
+  },
+  {
+   "locus": "9.30",
+   "latin_words": 149,
+   "english_words": 227,
+   "opening_printed_page": 432
+  },
+  {
+   "locus": "10.31",
+   "latin_words": 121,
+   "english_words": 170,
+   "opening_printed_page": 432
+  },
+  {
+   "locus": "10.32",
+   "latin_words": 82,
+   "english_words": 135,
+   "opening_printed_page": 433
+  },
+  {
+   "locus": "10.33",
+   "latin_words": 88,
+   "english_words": 134,
+   "opening_printed_page": 433
+  },
+  {
+   "locus": "10.34",
+   "latin_words": 181,
+   "english_words": 283,
+   "opening_printed_page": 434
+  },
+  {
+   "locus": "10.35",
+   "latin_words": 180,
+   "english_words": 271,
+   "opening_printed_page": 435
+  },
+  {
+   "locus": "11.36",
+   "latin_words": 166,
+   "english_words": 253,
+   "opening_printed_page": 435
+  },
+  {
+   "locus": "11.37",
+   "latin_words": 71,
+   "english_words": 110,
+   "opening_printed_page": 436
+  },
+  {
+   "locus": "11.38",
+   "latin_words": 136,
+   "english_words": 194,
+   "opening_printed_page": 436
+  },
+  {
+   "locus": "12.39",
+   "latin_words": 146,
+   "english_words": 220,
+   "opening_printed_page": 437
+  },
+  {
+   "locus": "12.40",
+   "latin_words": 165,
+   "english_words": 246,
+   "opening_printed_page": 438
+  },
+  {
+   "locus": "12.41",
+   "latin_words": 179,
+   "english_words": 281,
+   "opening_printed_page": 439
+  },
+  {
+   "locus": "13.42",
+   "latin_words": 239,
+   "english_words": 362,
+   "opening_printed_page": 439
+  },
+  {
+   "locus": "13.43",
+   "latin_words": 176,
+   "english_words": 286,
+   "opening_printed_page": 440
+  },
+  {
+   "locus": "13.44",
+   "latin_words": 145,
+   "english_words": 219,
+   "opening_printed_page": 441
+  },
+  {
+   "locus": "13.45",
+   "latin_words": 315,
+   "english_words": 549,
+   "opening_printed_page": 442
+  },
+  {
+   "locus": "13.46",
+   "latin_words": 145,
+   "english_words": 240,
+   "opening_printed_page": 444
+  },
+  {
+   "locus": "13.47",
+   "latin_words": 181,
+   "english_words": 265,
+   "opening_printed_page": 444
+  },
+  {
+   "locus": "14.48",
+   "latin_words": 332,
+   "english_words": 528,
+   "opening_printed_page": 445
+  },
+  {
+   "locus": "14.49",
+   "latin_words": 230,
+   "english_words": 363,
+   "opening_printed_page": 447
+  },
+  {
+   "locus": "15.50",
+   "latin_words": 69,
+   "english_words": 108,
+   "opening_printed_page": 448
+  },
+  {
+   "locus": "15.51",
+   "latin_words": 88,
+   "english_words": 139,
+   "opening_printed_page": 448
+  },
+  {
+   "locus": "15.52",
+   "latin_words": 242,
+   "english_words": 339,
+   "opening_printed_page": 449
+  },
+  {
+   "locus": "15.53",
+   "latin_words": 203,
+   "english_words": 325,
+   "opening_printed_page": 450
+  },
+  {
+   "locus": "15.54",
+   "latin_words": 119,
+   "english_words": 186,
+   "opening_printed_page": 451
+  },
+  {
+   "locus": "15.55",
+   "latin_words": 132,
+   "english_words": 197,
+   "opening_printed_page": 451
+  },
+  {
+   "locus": "16.56",
+   "latin_words": 114,
+   "english_words": 151,
+   "opening_printed_page": 452
+  },
+  {
+   "locus": "16.57",
+   "latin_words": 152,
+   "english_words": 220,
+   "opening_printed_page": 452
+  },
+  {
+   "locus": "16.58",
+   "latin_words": 163,
+   "english_words": 264,
+   "opening_printed_page": 453
+  },
+  {
+   "locus": "17.59",
+   "latin_words": 170,
+   "english_words": 296,
+   "opening_printed_page": 454
+  },
+  {
+   "locus": "17.60",
+   "latin_words": 415,
+   "english_words": 647,
+   "opening_printed_page": 455
+  },
+  {
+   "locus": "17.61",
+   "latin_words": 100,
+   "english_words": 156,
+   "opening_printed_page": 457
+  },
+  {
+   "locus": "17.62",
+   "latin_words": 145,
+   "english_words": 209,
+   "opening_printed_page": 458
+  },
+  {
+   "locus": "17.63",
+   "latin_words": 118,
+   "english_words": 178,
+   "opening_printed_page": 458
+  },
+  {
+   "locus": "18.64",
+   "latin_words": 223,
+   "english_words": 330,
+   "opening_printed_page": 459
+  },
+  {
+   "locus": "18.65",
+   "latin_words": 157,
+   "english_words": 229,
+   "opening_printed_page": 460
+  },
+  {
+   "locus": "18.66",
+   "latin_words": 126,
+   "english_words": 201,
+   "opening_printed_page": 460
+  },
+  {
+   "locus": "19.67",
+   "latin_words": 252,
+   "english_words": 349,
+   "opening_printed_page": 461
+  },
+  {
+   "locus": "19.68",
+   "latin_words": 121,
+   "english_words": 183,
+   "opening_printed_page": 462
+  },
+  {
+   "locus": "19.69",
+   "latin_words": 97,
+   "english_words": 135,
+   "opening_printed_page": 463
+  },
+  {
+   "locus": "19.70",
+   "latin_words": 302,
+   "english_words": 481,
+   "opening_printed_page": 463
+  },
+  {
+   "locus": "20.71",
+   "latin_words": 194,
+   "english_words": 303,
+   "opening_printed_page": 465
+  },
+  {
+   "locus": "20.72",
+   "latin_words": 151,
+   "english_words": 236,
+   "opening_printed_page": 466
+  },
+  {
+   "locus": "20.73",
+   "latin_words": 37,
+   "english_words": 56,
+   "opening_printed_page": 466
+  },
+  {
+   "locus": "20.74",
+   "latin_words": 119,
+   "english_words": 161,
+   "opening_printed_page": 466
+  },
+  {
+   "locus": "21.75",
+   "latin_words": 64,
+   "english_words": 95,
+   "opening_printed_page": 467
+  },
+  {
+   "locus": "21.76",
+   "latin_words": 207,
+   "english_words": 304,
+   "opening_printed_page": 467
+  },
+  {
+   "locus": "21.77",
+   "latin_words": 118,
+   "english_words": 178,
+   "opening_printed_page": 468
+  },
+  {
+   "locus": "22.78",
+   "latin_words": 110,
+   "english_words": 172,
+   "opening_printed_page": 469
+  },
+  {
+   "locus": "22.79",
+   "latin_words": 48,
+   "english_words": 68,
+   "opening_printed_page": 469
+  },
+  {
+   "locus": "22.80",
+   "latin_words": 183,
+   "english_words": 278,
+   "opening_printed_page": 470
+  },
+  {
+   "locus": "22.81",
+   "latin_words": 181,
+   "english_words": 253,
+   "opening_printed_page": 470
+  },
+  {
+   "locus": "23.82",
+   "latin_words": 149,
+   "english_words": 207,
+   "opening_printed_page": 471
+  },
+  {
+   "locus": "23.83",
+   "latin_words": 131,
+   "english_words": 205,
+   "opening_printed_page": 472
+  },
+  {
+   "locus": "23.84",
+   "latin_words": 129,
+   "english_words": 182,
+   "opening_printed_page": 473
+  },
+  {
+   "locus": "23.85",
+   "latin_words": 82,
+   "english_words": 111,
+   "opening_printed_page": 473
+  },
+  {
+   "locus": "24.86",
+   "latin_words": 258,
+   "english_words": 369,
+   "opening_printed_page": 473
+  },
+  {
+   "locus": "24.87",
+   "latin_words": 136,
+   "english_words": 196,
+   "opening_printed_page": 475
+  },
+  {
+   "locus": "24.88",
+   "latin_words": 116,
+   "english_words": 156,
+   "opening_printed_page": 475
+  },
+  {
+   "locus": "25.89",
+   "latin_words": 119,
+   "english_words": 180,
+   "opening_printed_page": 476
+  },
+  {
+   "locus": "25.90",
+   "latin_words": 130,
+   "english_words": 177,
+   "opening_printed_page": 477
+  },
+  {
+   "locus": "25.91",
+   "latin_words": 78,
+   "english_words": 111,
+   "opening_printed_page": 477
+  },
+  {
+   "locus": "25.92",
+   "latin_words": 259,
+   "english_words": 373,
+   "opening_printed_page": 478
+  },
+  {
+   "locus": "25.93",
+   "latin_words": 216,
+   "english_words": 302,
+   "opening_printed_page": 479
+  },
+  {
+   "locus": "26.94",
+   "latin_words": 126,
+   "english_words": 206,
+   "opening_printed_page": 480
+  },
+  {
+   "locus": "26.95",
+   "latin_words": 91,
+   "english_words": 147,
+   "opening_printed_page": 481
+  },
+  {
+   "locus": "26.96",
+   "latin_words": 64,
+   "english_words": 97,
+   "opening_printed_page": 481
+  },
+  {
+   "locus": "26.97",
+   "latin_words": 85,
+   "english_words": 126,
+   "opening_printed_page": 481
+  },
+  {
+   "locus": "26.98",
+   "latin_words": 76,
+   "english_words": 121,
+   "opening_printed_page": 482
+  },
+  {
+   "locus": "26.99",
+   "latin_words": 108,
+   "english_words": 159,
+   "opening_printed_page": 482
+  },
+  {
+   "locus": "26.100",
+   "latin_words": 50,
+   "english_words": 72,
+   "opening_printed_page": 482
+  },
+  {
+   "locus": "27.101",
+   "latin_words": 61,
+   "english_words": 96,
+   "opening_printed_page": 483
+  },
+  {
+   "locus": "27.102",
+   "latin_words": 148,
+   "english_words": 216,
+   "opening_printed_page": 483
+  },
+  {
+   "locus": "27.103",
+   "latin_words": 131,
+   "english_words": 181,
+   "opening_printed_page": 484
+  },
+  {
+   "locus": "27.104",
+   "latin_words": 137,
+   "english_words": 207,
+   "opening_printed_page": 484
+  },
+  {
+   "locus": "28.105",
+   "latin_words": 129,
+   "english_words": 184,
+   "opening_printed_page": 485
+  },
+  {
+   "locus": "28.106",
+   "latin_words": 46,
+   "english_words": 73,
+   "opening_printed_page": 485
+  },
+  {
+   "locus": "29.107",
+   "latin_words": 180,
+   "english_words": 284,
+   "opening_printed_page": 485
+  },
+  {
+   "locus": "29.108",
+   "latin_words": 117,
+   "english_words": 175,
+   "opening_printed_page": 486
+  },
+  {
+   "locus": "29.109",
+   "latin_words": 101,
+   "english_words": 137,
+   "opening_printed_page": 487
+  },
+  {
+   "locus": "29.110",
+   "latin_words": 122,
+   "english_words": 175,
+   "opening_printed_page": 487
+  },
+  {
+   "locus": "29.111",
+   "latin_words": 166,
+   "english_words": 243,
+   "opening_printed_page": 488
+  },
+  {
+   "locus": "29.112",
+   "latin_words": 161,
+   "english_words": 262,
+   "opening_printed_page": 489
+  },
+  {
+   "locus": "29.113",
+   "latin_words": 71,
+   "english_words": 112,
+   "opening_printed_page": 490
+  },
+  {
+   "locus": "30.114",
+   "latin_words": 77,
+   "english_words": 119,
+   "opening_printed_page": 490
+  },
+  {
+   "locus": "30.115",
+   "latin_words": 234,
+   "english_words": 360,
+   "opening_printed_page": 490
+  },
+  {
+   "locus": "31.116",
+   "latin_words": 66,
+   "english_words": 94,
+   "opening_printed_page": 491
+  },
+  {
+   "locus": "31.117",
+   "latin_words": 111,
+   "english_words": 171,
+   "opening_printed_page": 492
+  },
+  {
+   "locus": "31.118",
+   "latin_words": 160,
+   "english_words": 236,
+   "opening_printed_page": 492
+  },
+  {
+   "locus": "31.119",
+   "latin_words": 115,
+   "english_words": 175,
+   "opening_printed_page": 493
+  },
+  {
+   "locus": "32.120",
+   "latin_words": 164,
+   "english_words": 246,
+   "opening_printed_page": 493
+  },
+  {
+   "locus": "32.121",
+   "latin_words": 44,
+   "english_words": 57,
+   "opening_printed_page": 494
+  },
+  {
+   "locus": "32.122",
+   "latin_words": 107,
+   "english_words": 151,
+   "opening_printed_page": 494
+  },
+  {
+   "locus": "33.123",
+   "latin_words": 57,
+   "english_words": 93,
+   "opening_printed_page": 495
+  },
+  {
+   "locus": "33.124",
+   "latin_words": 56,
+   "english_words": 79,
+   "opening_printed_page": 495
+  },
+  {
+   "locus": "33.125",
+   "latin_words": 54,
+   "english_words": 75,
+   "opening_printed_page": 495
+  },
+  {
+   "locus": "34.126",
+   "latin_words": 86,
+   "english_words": 112,
+   "opening_printed_page": 496
+  },
+  {
+   "locus": "34.127",
+   "latin_words": 52,
+   "english_words": 76,
+   "opening_printed_page": 496
+  },
+  {
+   "locus": "34.128",
+   "latin_words": 133,
+   "english_words": 179,
+   "opening_printed_page": 496
+  }
+ ]
+}

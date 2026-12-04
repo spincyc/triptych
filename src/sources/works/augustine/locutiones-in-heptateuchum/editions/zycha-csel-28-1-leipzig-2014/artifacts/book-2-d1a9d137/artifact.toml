@@ -1,0 +1,21 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.augustine.locutiones-in-heptateuchum.zycha-csel-28-1-leipzig-2014.book-2-d1a9d137"
+edition_id = "edition.augustine.locutiones-in-heptateuchum.zycha-csel-28-1-leipzig-2014"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+path = "src/sources/works/augustine/locutiones-in-heptateuchum/editions/zycha-csel-28-1-leipzig-2014/artifacts/book-2-d1a9d137/text.txt"
+encoding = "utf-8"
+sha256 = "d1a9d13766b165cd6a2e72e4d5988674a9bba05c16c7f8445fb532946d1b1467"
+byte_size = 35509
+source_url = "https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0040/stoa070/stoa0040.stoa070.opp-lat1.xml"
+rights_status = "licensed"
+rights_jurisdiction = "International"
+license = "CC-BY-SA-4.0"
+rights_basis = "Adapted from the 2014 University of Leipzig digital edition. Jouve is credited with OCR, correction and encoding of the text edited by Joseph Zycha. The TEI header licenses the digital text under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); the checked transcription is shared on the same terms."
+provenance = "Complete Book 2 on Exodus, 160 numbered entries, in CSEL 28.1 (1894), pp. 541–570. Checked using the Harvard scan (https://archive.org/details/corpusscriptoru10wiengoog) and a second copy of the same printing at the Getty Research Institute (https://archive.org/details/sanctiaureliaugu281augu). Book and section numbers were independently corroborated with Augustinus.it."
+retrieved = "2026-12-03"
+derived_from = "artifact.augustine.locutiones-in-heptateuchum.zycha-csel-28-1-leipzig-2014.tei-0aedd2c3"
+transformation = "Extract the authorial running text in source order, omitting the editorial title, manuscript variants, Scripture apparatus, folio numbers and catchwords. Check text, legible Greek and section limits against the print. Join wrapped words and normalize spaces and quotation marks. Each numbered entry occupies one physical line. Printed editorial angle brackets are retained."
+indexable = true

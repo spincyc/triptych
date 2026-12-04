@@ -1,0 +1,21 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.gregory-of-nyssa.de-hominis-opificio.2026-sophia-scriptura-claude.english-reading-e84078e2"
+edition_id = "edition.gregory-of-nyssa.de-hominis-opificio.2026-sophia-scriptura-claude"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its English translations and data to the public domain under CC0 1.0. Its individual work pages credit English to Claude (claude-opus-5-5); the Greek is a separate OCR of a public-domain 1863 printing. https://sophiascriptura.com/fathers/gregory-nyssa-hominis-opificio/ https://creativecommons.org/publicdomain/zero/1.0/"
+source_url = "https://sophiascriptura.com/fathers/gregory-nyssa-hominis-opificio/"
+provenance = "Complete published English delivery of all 31 groups, distinct from completeness against Gregory. In ten groups one or more publisher ellipses mark missing wording; exact Greek comparison and marker contexts are in the edition coverage report."
+retrieved = "2026-12-03"
+sha256 = "e84078e2f6cb3306de7a7fbc9246f587cf98db2f7bcb5ef432e17585c1a58ad6"
+byte_size = 174468
+indexable = true
+encoding = "utf-8"
+license = "CC0-1.0"
+rights_jurisdiction = "International"
+derived_from = "artifact.gregory-of-nyssa.de-hominis-opificio.2026-sophia-scriptura-claude.publisher-bilingual-export-3ef15d6b"
+transformation = "Extract only the publisher’s English string t for each numeric group 0–30, check it word for word against the eight public chapter batches, sort numerically and terminate each group with a line feed. Preserve the published ellipses and all wording."
+path = "src/sources/works/gregory-of-nyssa/de-hominis-opificio/editions/2026-sophia-scriptura-claude/artifacts/english-reading-e84078e2/on-the-making-of-man.txt"

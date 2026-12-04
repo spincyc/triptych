@@ -1,0 +1,2463 @@
+{
+  "schema": "triptych-commentary-acquisition/v1",
+  "audited_on": "2026-12-03",
+  "subject": "Proverbs book-by-book survey of witnesses, attributions and translations",
+  "selection": "Reconciled all 74 prior queue entries. The seven source works have 29 canonical passages across Latin, Greek and English editions. The checks include original biblical witnesses, whole Latin works, transmission in catenae, incomplete and misattributed carriers and English credit.",
+  "catalogues": [
+    {
+      "id": "swete",
+      "title": "Cambridge University Press, H. B. Swete",
+      "edition": "The Old Testament in Greek, II, p. 449, Proverbs 17:6a",
+      "url": "https://archive.org/details/oldtestamentingr02swetuoft/page/449/mode/1up",
+      "checked_on": "2026-12-03",
+      "query": "B running text after 17:6 includes the faithful man and riches. Apparatus reports A after verse 4. Local tlg0527.tlg029.1st1K-grc1 row 493 has a stray Latin a from the label. Clementine 17:6 terminates after the relation of parents and children."
+    },
+    {
+      "id": "nets",
+      "title": "NETS, Johann Cook",
+      "edition": "Greek Proverbs translated into English from Rahlfs; introductory remarks, especially headings, pluses and rearrangements",
+      "url": "https://ccat.sas.upenn.edu/nets/edition/25-proverbs-nets.pdf",
+      "checked_on": "2026-12-03",
+      "query": "NETS explains reordered chapters 24–31 and Greek expansion and omission. These edition-level facts do not identify the text of a particular commentary."
+    },
+    {
+      "id": "bede-pl",
+      "title": "Bede, historical Latin",
+      "edition": "PL 91.937B–1040D, Allegorica expositio in Parabolas Salomonis",
+      "url": "https://la.wikisource.org/wiki/Allegorica_expositio_in_Parabolas_Salomonis",
+      "checked_on": "2026-12-03",
+      "query": "Check the opening distinction between parabolae and proverbia, the Book III treatment of Agur and the handling of alternative translations."
+    },
+    {
+      "id": "bede-crit",
+      "title": "Brepols, Corpus Christianorum Series Latina",
+      "edition": "119B, Bedae Opera exegetica; In Proverbia Salomonis, ed. D. Hurst, 1983",
+      "url": "https://www.brepols.net/products/IS-9782503011950-1",
+      "checked_on": "2026-12-03",
+      "query": "Publisher singles out the early English copy Bodleian 819 as especially important for the text. In Tobiam and In Cantica are distinct works in this volume."
+    },
+    {
+      "id": "bede-ms",
+      "title": "Yale, Beinecke manuscript 1192",
+      "edition": "Nearly complete Super parabolas Solomonis, 56 leaves",
+      "url": "https://pre1600ms.beinecke.library.yale.edu/docs/pre1600.ms1192.htm",
+      "checked_on": "2026-12-03",
+      "query": "Manuscript catalogue establishes the work and the imperfect bounds of this particular witness."
+    },
+    {
+      "id": "bede-self",
+      "title": "Giles, Bede in Latin and English",
+      "edition": "Historia ecclesiastica V.24, author’s bibliography",
+      "url": "https://rosenfels.org/pll-v5/pdf/Bede_0990-03_EBk_v5.pdf#page=179",
+      "checked_on": "2026-12-03",
+      "query": "Bede lists three books on the proverbs of Solomon. The English rendering of this bibliography is not an English version of the commentary."
+    },
+    {
+      "id": "raban",
+      "title": "Migne, PL 111 under Hrabanus",
+      "edition": "Expositio in Proverbia Salomonis, cols. 679–792",
+      "url": "https://la.wikisource.org/wiki/Expositio_in_Proverbia_Salomonis_(Rabanus_Maurus)",
+      "checked_on": "2026-12-03",
+      "query": "Compare the Solomon/incarnation/temple opening with PL 91, and the later glosses on church as congregation. An independent eight-word comparison of the complete digital pages found 23,575 common distinct sequences."
+    },
+    {
+      "id": "carol",
+      "title": "Research catalogue of Carolingian biblical commentaries",
+      "edition": "The Transmission of Carolingian Bible Commentaries in Manuscripts and Printed Editions, entry for PL 111.679–792",
+      "url": "https://www.academia.edu/124955757/The_Transmission_of_Carolingian_Bible_Commentaries_in_Manuscripts_and_Printed_Editions",
+      "checked_on": "2026-12-03",
+      "query": "The cataloguer reports Berarducci’s identification of the PL 111 text with Bede. This corroborates the direct verbal comparison; a printed author heading alone would misidentify it."
+    },
+    {
+      "id": "evag-crit",
+      "title": "Éditions du Cerf",
+      "edition": "SC 340, Évagre le Pontique, Scholies aux Proverbes, Greek and French ed. and tr. Paul Géhin, 1987",
+      "url": "https://www.editionsducerf.fr/librairie/sc-340-scholies-aux-proverbes/",
+      "checked_on": "2026-12-03",
+      "query": "The publisher describes the scholion form, its scope and the transmission of the Greek."
+    },
+    {
+      "id": "evag-ms",
+      "title": "Cambridge University, Trinity O.1.55",
+      "edition": "Greek upper writing, ff. 2r–8v, incomplete at Prov 3:11, CPG 2456",
+      "url": "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00001-00055",
+      "checked_on": "2026-12-03",
+      "query": "The ΠΑΡΟΙΜΙΑΙ opening defines a proverb. The physical witness terminates mid-text and cannot be used as a complete edition."
+    },
+    {
+      "id": "evag-en",
+      "title": "Justin Gohl, translator’s own edition",
+      "edition": "Evagrius of Pontus, Scholia on Proverbs, English and notes, 2017, revised 2022",
+      "url": "https://www.academia.edu/34488070/Evagrius_of_Pontus_Scholia_on_Proverbs_Translation_and_Notes",
+      "checked_on": "2026-12-03",
+      "query": "Gohl names the Greek and distinguishes his translation from Luke Dysinger’s selected English. Public access carries no automatic reuse permission."
+    },
+    {
+      "id": "evag-cpg",
+      "title": "Joel Kalvesmaki, Guide to Evagrius Ponticus",
+      "edition": "CPG 2456, Greek Scholia; CPG 2457, Expositio in Parabolas et in Proverbia Salomonis",
+      "url": "https://evagriusponticus.net/corpus.htm",
+      "checked_on": "2026-12-03",
+      "query": "Work records distinguish the running scholia from twenty-eight separate maxims glossing words in Proverbs; editorial counts of scholia require the selected recension."
+    },
+    {
+      "id": "basil-gr",
+      "title": "Greek of Basil, PG 31",
+      "edition": "Homilia in principium Proverbiorum, col. 389 and preceding argument",
+      "url": "https://catholiclibrary.org/library/view?chunk.id=00000003&docId=Fathers-Synchronized-EN%2FBasilius_Caesariensis__Homilia_in_principium_proverbiorum.en.html",
+      "checked_on": "2026-12-03",
+      "query": "Read the Greek on the author’s name, the scope of a proverb, Solomon and divine wisdom."
+    },
+    {
+      "id": "basil-human",
+      "title": "Justin Gohl, Greek and independent English",
+      "edition": "Basil, Homily XII on the Beginning of Proverbs, revised 2021",
+      "url": "https://www.academia.edu/29768653/St_Basil_of_Caesarea_Homily_12_on_the_Beginning_of_Proverbs_An_English_Translation_Updated_2021_",
+      "checked_on": "2026-12-03",
+      "query": "Greek and English in parallel; 1:1–5 supplies the opening lemmata. Preserve Gohl’s translation and critical notes as a modern expression."
+    },
+    {
+      "id": "basil-ai",
+      "title": "Sophia Scriptura, Basil Homiliae variae",
+      "edition": "Homily XII, original Greek from Migne PG 31, English credited to Claude",
+      "url": "https://sophiascriptura.com/fathers/basil-homiliae-variae/11-1/#p-12-0",
+      "checked_on": "2026-12-03",
+      "query": "The site declares OCR correction and Benedictine section numbering and credits Claude with translating from the Greek. The page also includes Homily XI."
+    },
+    {
+      "id": "basil-latin-en",
+      "title": "Lapide.org version from the Latin translation",
+      "edition": "Homilia XII in principium Proverbiorum, PG 31",
+      "url": "https://lapide.org/basilius_magnus/Homilia_XII_In_Principium_Proverbiorum.html",
+      "checked_on": "2026-12-03",
+      "query": "English starts from the Latin in Migne. Distinguish this digital version from Sophia’s version directly from Greek and from Gohl."
+    },
+    {
+      "id": "publisher",
+      "title": "Lapide.org project",
+      "edition": "Publisher’s description of Claude and CC0 1.0 dedication",
+      "url": "https://lapide.org/",
+      "checked_on": "2026-12-03",
+      "query": "Read the stated digital English and rights and check the Proverbs chapter table through XXXI; the publisher identifies Job and Psalms as outside its series."
+    },
+    {
+      "id": "chrys-crit",
+      "title": "G. Bady, Lyon 2",
+      "edition": "Le Commentaire inédit sur les Proverbes attribué à Jean Chrysostome, 2003, Greek edition and French translation",
+      "url": "https://theses.univ-lyon2.fr/documents/lyon2/2003/bady_g",
+      "checked_on": "2026-12-03",
+      "query": "The author argues the attribution and edits the commentary from the direct manuscript tradition. Its identity cannot be determined from an isolated PG scholion."
+    },
+    {
+      "id": "chrys-ms",
+      "title": "IRHT Pinakes cataloguers",
+      "edition": "CPG 4445, Bady’s edition, manuscript and work references",
+      "url": "https://pinakes.irht.cnrs.fr/notices/bibliographie/ETW478RR/",
+      "checked_on": "2026-12-03",
+      "query": "Cross-check the direct transmission and bibliography against the attributed continuous commentary."
+    },
+    {
+      "id": "chrys-en",
+      "title": "Fourth Century Christianity, Wisconsin Lutheran College",
+      "edition": "John Chrysostom, Commentary on Proverbs, translated by Robert C. Hill, Holy Cross Orthodox Press 2006",
+      "url": "https://www.fourthcentury.com/a-commentary-on-proverbs/",
+      "checked_on": "2026-12-03",
+      "query": "The bibliography connects Hill’s separate English to CPG 4445 rather than a Greek catena or the independently published Job volume."
+    },
+    {
+      "id": "hipp-gr",
+      "title": "Migne Reading Room Greek",
+      "edition": "Hippolytus, Fragmenta in Proverbia, PG 10",
+      "url": "https://mignereadingroom.org/PG/10/hippolyti_in_proverbia/",
+      "checked_on": "2026-12-03",
+      "query": "The readings include the exposition of Wisdom building her house. The publisher credits Gemini with optical transcription and reports only sample collation."
+    },
+    {
+      "id": "hipp-en",
+      "title": "S. D. F. Salmond, historical English",
+      "edition": "Exegetical Fragments, On Proverbs, First fragment and Second fragment on Proverbs 9:1, ANF V, 1886",
+      "url": "https://www.newadvent.org/fathers/0502.htm",
+      "checked_on": "2026-12-03",
+      "query": "The Proverbs selection in this composite edition begins with Solomon’s identity and separately examines the house Wisdom built. Check the explicit modern editing notice."
+    },
+    {
+      "id": "hipp-print",
+      "title": "Ante-Nicene Fathers, V, published text",
+      "edition": "Fragments from Commentaries, p. 172 and following, Proverbs subdivision",
+      "url": "https://wesleyscholar.com/wp-content/uploads/2019/03/ANF-5.pdf#page=185",
+      "checked_on": "2026-12-03",
+      "query": "Control the print’s named selection, its variant Greek readings in notes, and the actual boundary of both excerpts."
+    },
+    {
+      "id": "athan",
+      "title": "NPNF II.4, Discourse II against the Arians",
+      "edition": "Athanasius, Oration II, discussion of Prov 8:22 and following context",
+      "url": "https://www.newadvent.org/fathers/28162.htm",
+      "checked_on": "2026-12-03",
+      "query": "The text expounds created Wisdom and the Greek verb in the controversy, with long sections explicitly on Prov 8:22. This material is inside the orations."
+    },
+    {
+      "id": "salonius",
+      "title": "Migne, PL 53",
+      "edition": "Expositio mystica in Parabolas Salomonis under Salonius, cols. 967–994",
+      "url": "https://la.wikisource.org/wiki/Expositio_mystica_in_Parabolas_Salomonis",
+      "checked_on": "2026-12-03",
+      "query": "Read dialogue between Veranus and Salonius, comparing the Greek title in an opening question. Final questions concern the woman praised in Proverbs 31."
+    },
+    {
+      "id": "sal-dispute",
+      "title": "Vandenhoeck & Ruprecht, scholarly edition and catalogue controls",
+      "edition": "Discussion of the dialogue attributed to Salonius and the Honorius attribution",
+      "url": "https://www.vandenhoeck-ruprecht-verlage.com/media/pdf/b2/27/82/978-3-412-02306-X-Bonus.pdf#page=19",
+      "checked_on": "2026-12-03",
+      "query": "The editions and attribution history record divergent dating and Honorius as a proposed author. Dialogue characters cannot by themselves settle authorship."
+    },
+    {
+      "id": "cat-ms",
+      "title": "Historical catalogue, Königliche Bibliothek zu Berlin",
+      "edition": "Phill. gr. 1411, ff. 1r–102r, 215r–217r; 1412, cognate catena",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Die_Handschriften-verzeichnisse_der_K%C3%B6niglichen_Bibliothek_zu_Berlin_%28IA_diehandschriften11preu%29.pdf#page=51",
+      "checked_on": "2026-12-03",
+      "query": "The description distinguishes the Procopian Proverbs epitome from the Mai/Migne PG 87.1221 printing. The Polychronian prologue stands separately at 215r–217r."
+    },
+    {
+      "id": "cat-pelt",
+      "title": "Biblioteca Digital de Madrid",
+      "edition": "Catena Graecorum Patrum in Proverbia Salomonis, Peltanus, Antwerp, Gaspar Beller, 1614",
+      "url": "https://bibliotecavirtualmadrid.comunidad.madrid/bvmadrid_publicacion/es/bib/55378.do",
+      "checked_on": "2026-12-03",
+      "query": "A Latin rendering of a Greek chain, bound with separately titled texts. Distinguish attributed fragments, translator, compiler and different constituent books."
+    },
+    {
+      "id": "albert-la",
+      "title": "University of Missouri Special Collections",
+      "edition": "De muliere forti, Cologne, Heinrich Quentell, 7 May 1499",
+      "url": "https://library.missouri.edu/specialcollections/items/show/927",
+      "checked_on": "2026-12-03",
+      "query": "The library describes Prov 31:10–31 and distinguishes the appended Orationes (ff. 150–160), falsely ascribed to Albert."
+    },
+    {
+      "id": "albert-en",
+      "title": "New Priory Press, publisher",
+      "edition": "The Valiant Woman, English with introduction by Benedict Ashley and Dominic Holtz",
+      "url": "https://www.newpriorypress.com/preaching",
+      "checked_on": "2026-12-03",
+      "query": "The acrostic poem concerns the valiant woman and the Church. This is a modern co-credited translation."
+    },
+    {
+      "id": "albert-att",
+      "title": "Dominican Friars, Province of St Albert the Great",
+      "edition": "Albert the Great, Lector Biblicus; 2013 English edition",
+      "url": "https://www.opcentral.org/node/3617",
+      "checked_on": "2026-12-03",
+      "query": "The publishing province describes the historical text as most likely written by Albert rather than declaring certain attribution."
+    },
+    {
+      "id": "hugh",
+      "title": "Durham Cathedral Library, A.I.14",
+      "edition": "Postilla in Proverbia, ff. 2r–76r, Stegmüller 3677",
+      "url": "https://reed.dur.ac.uk/xtf/view?docId=ark/32150_s1xd07gs79r.xml",
+      "checked_on": "2026-12-03",
+      "query": "Check the 31 running chapter rubrics, explicit and separation from the Ecclesiastes postil beginning on f. 76r."
+    },
+    {
+      "id": "lyra",
+      "title": "Université de Liège, manuscript facsimile",
+      "edition": "Nicolaus de Lyra, Postilla in Proverbia, ff. 2r–51r",
+      "url": "https://donum.ulg.ac.be/handle/2268.1/4473?locale=en",
+      "checked_on": "2026-12-03",
+      "query": "Proverbs is the first postil in the volume of five sapiential works. The catalogue supplies its separate bounds."
+    },
+    {
+      "id": "gloss",
+      "title": "Universitätsbibliothek Heidelberg, Pal. lat. 78",
+      "edition": "Proverbia Salomonis cum glossa, Frankenthal c. 1170–75, ff. 2rb–71r",
+      "url": "https://digi.ub.uni-heidelberg.de/de/bpd/beschreibungen/bav_pal_lat_78.html",
+      "checked_on": "2026-12-03",
+      "query": "Distinguish unfinished initial opening from the main text and the commentary attributed to Bede among its sources."
+    },
+    {
+      "id": "lap-lat",
+      "title": "Cornelius a Lapide, Vivès historical text",
+      "edition": "Tomus V, Proverbia Salomonis, Commentatores",
+      "url": "https://canadienfrancais.org/wp-content/uploads/editions/pdf/CorneliusALapide-CommentariaInScripturamSacram-T05-ProverbiaSalomonis-canadienfrancais.org.pdf#page=27",
+      "checked_on": "2026-12-03",
+      "query": "The author distinguishes his annotated Proverbs from Peltanus’s Latin translation of the Greek chain, from Peltanus’s own paraphrase, and from the work misleadingly printed as Holcot."
+    },
+    {
+      "id": "lap-en",
+      "title": "Lapide.org, English Proverbs",
+      "edition": "Commentary on the Proverbs of Solomon, Commentatores",
+      "url": "https://lapide.org/22_Proverbia_Commentatores.html",
+      "checked_on": "2026-12-03",
+      "query": "Compare the discussion of fifteen Greek contributors with the actual Latin; the author distinguishes the rabbinic catena in Latin by Giggeius."
+    },
+    {
+      "id": "salazar",
+      "title": "Biblioteca Foral de Bizkaia",
+      "edition": "Ferdinandi Quirini de Salazar, Expositio in Proverbia Salomonis, tomus alter, 1621",
+      "url": "https://liburutegibiltegi.bizkaia.eus/handle/20.500.11938/71833?show=full",
+      "checked_on": "2026-12-03",
+      "query": "This holding identifies the second volume and the Madrid bookseller. Acquire the first volume before declaring this expression complete."
+    },
+    {
+      "id": "calmet",
+      "title": "Bibliothèque nationale de France, 23-part edition",
+      "edition": "Calmet, Commentaire littéral, 1713 Proverbs–Wisdom, BnF 301873372",
+      "url": "https://catalogue.bnf.fr/ark:/12148/cb301873372",
+      "checked_on": "2026-12-03",
+      "query": "The book belongs to a distinct multi-book volume in the original Latin/French series."
+    },
+    {
+      "id": "calmet-print",
+      "title": "Pierre Emery, Paris 1713",
+      "edition": "Les Proverbes, l’Ecclésiaste, le Cantique des cantiques, et la Sagesse de Salomon",
+      "url": "https://books.google.com/books?id=DMBbAAAAQAAJ",
+      "checked_on": "2026-12-03",
+      "query": "The title page identifies Calmet and the four constituent books. English Bible or dictionary issues under Calmet’s name do not establish an English commentary."
+    },
+    {
+      "id": "aug-37",
+      "title": "Edmund Hill’s WSA III/2 English",
+      "edition": "Sermons 20–50, Sermon 37, especially p. 185 on Prov 31:10",
+      "url": "https://wesleyscholar.com/wp-content/uploads/2019/04/Augustine-Sermons-20-51.pdf#page=191",
+      "checked_on": "2026-12-03",
+      "query": "Sermon 37 directly reads the valiant woman in relation to the Church; compare its sermon heading and actual opening. The modern translator retains independent rights."
+    },
+    {
+      "id": "langton",
+      "title": "Durham Cathedral Priory manuscript A.I.7, digitized by Durham University",
+      "edition": "Stephen Langton, In Proverbia, ff. 206r–214r, section H, item q",
+      "url": "https://reed.dur.ac.uk/xtf/view?docId=ark/32150_s1tm70mv28n.xml",
+      "checked_on": "2026-12-03",
+      "query": "The owning library records the Latin Proverbs commentary separately. On f. 214r the same manuscript begins Langton’s independent In Ecclesiasten, which closes on f. 220r."
+    },
+    {
+      "id": "severus-ms",
+      "title": "British Library, manuscript description in Wright’s Syriac catalogue",
+      "edition": "Add. 12,144, compiled 861, copied 1081",
+      "url": "https://bl.syriac.uk/ms/19",
+      "query": "London, British Library Add. 12,144, f.117a: Proverbs 30:15.",
+      "checked_on": "2026-12-03"
+    }
+  ],
+  "catalogue_leads": [
+    {
+      "token": "Prov",
+      "author": "Bede the Venerable",
+      "title": "In Proverbia Salomonis",
+      "source_ids": [
+        "bede-self",
+        "bede-pl",
+        "bede-crit",
+        "bede-ms",
+        "raban",
+        "carol"
+      ],
+      "bibliographic_locator": "PL 91.937B–1040D; CCSL 119B; Yale Beinecke 1192 and Oxford Bodl. 819.",
+      "coverage_basis": "Bede himself counts three books. Book III starts at Prov 25, interprets the sayings of Agur and ends with the valiant woman of Prov 31. Four earlier Bede title/author spellings refer to this demonstrable work.",
+      "identity_limit": "PL 111 under Hrabanus reproduces Bede’s text: substantial shared wording at the opening, Prov 30 and Prov 31. Separate editorial or prefatory matter and the separately printed PL 91 Libellus and Fragmenta must keep their own boundaries. A modern English rendition of Bede’s list only translates the title.",
+      "next_action": "Acquire the whole historical Latin printing with attribution to Bede and compare all three book boundaries with Hurst. Seek an English edition of the actual third book and the whole text.",
+      "rights_limit": "Historical prints are candidates for US public-domain reuse. Review the specific digital witness, translator, images and editorial material individually."
+    },
+    {
+      "token": "Prov",
+      "author": "Rabanus Maurus",
+      "title": "Expositio in Proverbia Salomonis",
+      "source_ids": [
+        "raban",
+        "bede-pl",
+        "bede-crit",
+        "carol"
+      ],
+      "bibliographic_locator": "PL 111.679–792, printed under Hrabanus.",
+      "coverage_basis": "The physical PL volume labels this exposition Hrabanus; a text comparison found 23,575 identical eight-word runs with the PL 91 Bede out of 43,520 Bede runs. The secondary catalogue explicitly identifies the printed piece as Bede’s.",
+      "identity_limit": "The PL heading and its English title variants are attribution history, not an independently acquired work of Hrabanus. Other possible Hrabanus material would need a separately bounded primary witness.",
+      "next_action": "Treat this printing as a witness to Bede when relevant; compare the prefatory and final material before associating individual units or admitting a second text.",
+      "rights_limit": "Historical prints are candidates for US public-domain reuse. Review the specific digital witness, translator, images and editorial material individually."
+    },
+    {
+      "token": "Prov",
+      "author": "Basil of Caesarea",
+      "title": "Homily on the Beginning of Proverbs",
+      "source_ids": [
+        "basil-gr",
+        "basil-human",
+        "basil-ai",
+        "basil-latin-en",
+        "publisher"
+      ],
+      "bibliographic_locator": "Homily XII, On the Beginning of Proverbs, PG 31. The Greek homily concerns Prov 1:1–5.",
+      "coverage_basis": "Greek defines proverb, addresses Solomon’s authorship and turns to wisdom and instruction. Gohl translates the Greek, Sophia credits its own Claude Greek-based translation, and Lapide.org translates the intermediate Latin.",
+      "identity_limit": "The two supplied Basil author spellings identify the same homily. Three English witnesses have distinct authorship and source bases, and a short NPNF notice on this homily is a bibliographic description.",
+      "next_action": "Acquire a historical Greek scan of the complete homily; compare the English witnesses and ensure the preceding Homily XI and surrounding editor’s matter are separately accounted.",
+      "rights_limit": "Historical Greek and Migne Latin require individual source checks. Gohl is modern. Lapide.org expressly dedicates its digital text to CC0; verify the selected Sophia delivery separately."
+    },
+    {
+      "token": "Prov",
+      "author": "Evagrius Ponticus",
+      "title": "Scholia on Proverbs",
+      "source_ids": [
+        "evag-crit",
+        "evag-ms",
+        "evag-en",
+        "evag-cpg"
+      ],
+      "bibliographic_locator": "CPG 2456; SC 340; Cambridge Trinity O.1.55 ff. 2r–8v.",
+      "coverage_basis": "Géhin’s Greek/French edition and Gohl’s separate English concern the series of Greek exegetical scholia. The direct Cambridge witness covers the opening through 3:11 only.",
+      "identity_limit": "CPG 2457 is a different short work. The number of units must be read from the chosen edition; the present shelfmark or the incomplete opening cannot establish a complete reader delivery.",
+      "next_action": "Locate and compare the complete manuscript witness for CPG 2456 and establish the rights of the selected edition and English OCR or transcription.",
+      "rights_limit": "Modern SC/French and Gohl English remain separately rights-controlled. A manuscript catalogue links to the witness without granting a license for all images."
+    },
+    {
+      "token": "Prov",
+      "author": "Evagrius Ponticus",
+      "title": "Expositio in Parabolas et in Proverbia Salomonis",
+      "source_ids": [
+        "evag-cpg",
+        "evag-crit"
+      ],
+      "bibliographic_locator": "CPG 2457, 28 proverbial explanations.",
+      "coverage_basis": "The distinct work record describes a short glossary of proverbial expressions.",
+      "identity_limit": "Do not fold the twenty-eight sayings into the biblical scholion series under CPG 2456 merely because both are called explanations of Proverbs.",
+      "next_action": "Locate an original manuscript or printing for the independent short collection and assess its actual exegetical units.",
+      "rights_limit": "Historical prints are candidates for US public-domain reuse. Review the specific digital witness, translator, images and editorial material individually."
+    },
+    {
+      "token": "Prov",
+      "author": "John Chrysostom",
+      "title": "Commentary on Proverbs",
+      "source_ids": [
+        "chrys-crit",
+        "chrys-ms",
+        "chrys-en"
+      ],
+      "bibliographic_locator": "CPG 4445; Bady, Lyon 2003, with Patmos gr. 161; Robert C. Hill’s English, 2006.",
+      "coverage_basis": "The critical editor’s Greek and French address the direct manuscript commentary and argue its Chrysostom attribution. Hill supplies a distinct English version.",
+      "identity_limit": "Preserve the editor’s argued attribution and the limits of individual witnesses. An isolated catena ascription or the separate commentary on Job does not establish the identity of a numbered unit here.",
+      "next_action": "Locate an independently reusable Greek witness, inspect the original and Hill bounds, and review any excerpt against the actual manuscript division.",
+      "rights_limit": "Modern thesis, English and critical edition require permissions for reuse; manuscript images carry holder terms."
+    },
+    {
+      "token": "Prov",
+      "author": "Hippolytus of Rome",
+      "title": "Fragments on Proverbs",
+      "source_ids": [
+        "hipp-gr",
+        "hipp-print",
+        "hipp-en"
+      ],
+      "bibliographic_locator": "PG 10, Fragmenta in Proverbia; ANF V, pp. 172ff., historical translation by S. D. F. Salmond.",
+      "coverage_basis": "Two distinct Proverbs fragments appear within Salmond’s collected exegetical fragments: an opening discussion of Solomon and a second headed Prov 9:1, Wisdom’s house.",
+      "identity_limit": "These are the surviving excerpts in this carrier. The phraseology of the opening also resembles Basil’s Homily XII and calls for source criticism before assigning an individual scholion.",
+      "next_action": "Collate the named Greek excerpt with the critical fragment tradition, check its attribution and then compare both natural English boundaries against the original ANF print.",
+      "rights_limit": "Historical print and translation are public-domain candidates. The online English is a revised web edition; the Greek reading room labels its machine transcription and limited sample check."
+    },
+    {
+      "token": "Prov",
+      "author": "Athanasius of Alexandria",
+      "title": "Orationes contra Arianos",
+      "source_ids": [
+        "athan"
+      ],
+      "bibliographic_locator": "Discourse II, especially Prov 8:22 and its context, NPNF II.4.",
+      "coverage_basis": "The discourse expressly develops the meaning of created Wisdom in relation to creation; the verse is the subject of multiple named divisions.",
+      "identity_limit": "Athanasius’s separate harvested Fragments on Proverbs does not identify this discourse. The argument’s reach must be established separately for every numbered section.",
+      "next_action": "Check Greek and historical English, the section headings and the ancient form of the proverb before admitting the relevant complete discourse units.",
+      "rights_limit": "Historical prints are candidates for US public-domain reuse. Review the specific digital witness, translator, images and editorial material individually."
+    },
+    {
+      "token": "Prov",
+      "author": "Salonius of Geneva",
+      "title": "Mystical Exposition of the Parables of Solomon",
+      "source_ids": [
+        "salonius",
+        "sal-dispute"
+      ],
+      "bibliographic_locator": "PL 53.967–994, dialogue of Veranus and Salonius; Proverbs constituent.",
+      "coverage_basis": "The dialogue examines selected biblical lemmata through the final praise of the woman, asks explicitly about the Greek title, and is transmitted alongside distinct Ecclesiastes material.",
+      "identity_limit": "The historical heading and a speaker named Salonius do not settle authorship. A medieval date and Honorius of Autun have also been proposed; keep author, transmission and the disputed question separate.",
+      "next_action": "Collate the PL 53 and PL 172 dialogue witnesses and check the critical edition before assigning the work to a specific eligible author.",
+      "rights_limit": "Historical prints are candidates for US public-domain reuse. Review the specific digital witness, translator, images and editorial material individually."
+    },
+    {
+      "token": "Prov",
+      "author": "Procopius of Gaza",
+      "title": "Catena on Proverbs",
+      "source_ids": [
+        "cat-ms",
+        "cat-pelt"
+      ],
+      "bibliographic_locator": "Berlin Philippicus graecus 1411, ff. 1r–102r; compare 1412.",
+      "coverage_basis": "The Berlin catalogue identifies the Proverbs epitome, records its incipit and explicit and compares its Paris witnesses. The Polychronian prologue is separate at ff. 215r–217r.",
+      "identity_limit": "The cataloguer expressly distinguishes the epitome from Mai’s printing in PG 87.1221ff. The later Ecclesiastes and Song catenas are distinct constituents; a Procopian collection does not establish the author of a named or anonymous fragment.",
+      "next_action": "Locate a reusable complete Greek witness of this recension, verify all original commentator ascriptions and keep disputed labels visible.",
+      "rights_limit": "Historical prints are candidates for US public-domain reuse. Review the specific digital witness, translator, images and editorial material individually."
+    },
+    {
+      "token": "Prov",
+      "author": "Greek catena compilers",
+      "title": "Catena Graecorum Patrum in Proverbia Salomonis",
+      "source_ids": [
+        "cat-pelt",
+        "lap-lat",
+        "cat-ms"
+      ],
+      "bibliographic_locator": "Antwerp, Gaspar Beller, 1614, historical Latin by Theodor Peltanus; Madrid copy.",
+      "coverage_basis": "The historical Latin commentator a Lapide describes Peltanus’s translation of a Greek catena drawing on fifteen Fathers. The Madrid record lists separately titled texts in this composite.",
+      "identity_limit": "Peltanus’s own paraphrase differs from his translation. The first item and the subsequent bound works, the Polychronian manuscript prologue and the PG Mai compilation cannot be merged on the general title “Catena”.",
+      "next_action": "Identify the complete independent Greek Vorlage of the Peltanus rendering and separate any historic translator’s notes before mapping its constituent scholia.",
+      "rights_limit": "Historical prints are candidates for US public-domain reuse. Review the specific digital witness, translator, images and editorial material individually."
+    },
+    {
+      "token": "Prov",
+      "author": "Albert the Great",
+      "title": "De muliere forti",
+      "source_ids": [
+        "albert-la",
+        "albert-en",
+        "albert-att"
+      ],
+      "bibliographic_locator": "Cologne 1499, De muliere forti, on Prov 31:10–31; 2013 English translated by Benedict Ashley and Dominic Holtz.",
+      "coverage_basis": "The incunable and independent English both treat the concluding acrostic. The publishing province describes Albert’s attribution as probable.",
+      "identity_limit": "The separately appended prayers in the incunable are falsely attributed to Albert. Bede and Augustine’s readings of this same pericope are separate works.",
+      "next_action": "Acquire the original Latin treatise with its own ending, review attributed authorship and rights, and catalogue both named translators of the separate modern English.",
+      "rights_limit": "Historical Latin can be considered separately from the modern Ashley–Holtz English."
+    },
+    {
+      "token": "Prov",
+      "author": "Augustine of Hippo",
+      "title": "Sermo 37, De muliere forti",
+      "source_ids": [
+        "aug-37"
+      ],
+      "bibliographic_locator": "Sermon 37 on the valiant woman, WSA III/2, Edmund Hill, pp. 185ff. for Prov 31:10.",
+      "coverage_basis": "The named Augustine sermon interprets the valiant woman as the Church and develops the reading in its own homiletic argument.",
+      "identity_limit": "This is distinct from the registered De civitate Dei XVII.20, from Albert’s treatise and from Bede III. A sermon accession number cannot be inferred from a pericope alone.",
+      "next_action": "Find the original historical Latin edition and an eligible full English with independently checked boundaries.",
+      "rights_limit": "Modern English is recorded as evidence only; the rights of each version must be settled separately."
+    },
+    {
+      "token": "Prov",
+      "author": "Hugh of Saint-Cher",
+      "title": "Postilla on Proverbs",
+      "source_ids": [
+        "hugh"
+      ],
+      "bibliographic_locator": "Durham A.I.14, ff. 2r–76r, Stegmüller 3677.",
+      "coverage_basis": "The postil covers 31 chapter divisions, with its explicit immediately before the separate Ecclesiastes postil.",
+      "identity_limit": "Whole-Bible and book-qualified Hugh titles in the prior inventory describe different levels. Their distinct constituents must remain independently addressable.",
+      "next_action": "Use the stated incipit and explicit to identify the complete Proverbs constituent in a reusable historical print.",
+      "rights_limit": "Historical prints are candidates for US public-domain reuse. Review the specific digital witness, translator, images and editorial material individually."
+    },
+    {
+      "token": "Prov",
+      "author": "Nicholas of Lyra",
+      "title": "Literal Postill on Proverbs",
+      "source_ids": [
+        "lyra"
+      ],
+      "bibliographic_locator": "Liège, Postilla in Proverbia ff. 2r–51r, followed by other wisdom postils.",
+      "coverage_basis": "The manuscript identifies the postil on Proverbs and its full constituent bounds.",
+      "identity_limit": "The inclusion of five biblical works in a codex establishes neither common passage IDs nor a single undifferentiated commentary.",
+      "next_action": "Acquire the relevant constituent of a historical edition and check the printed closing against the Liège witness.",
+      "rights_limit": "Historical prints are candidates for US public-domain reuse. Review the specific digital witness, translator, images and editorial material individually."
+    },
+    {
+      "token": "Prov",
+      "author": "Medieval Latin glossators",
+      "title": "Glossa ordinaria cum Biblia latina",
+      "source_ids": [
+        "gloss"
+      ],
+      "bibliographic_locator": "Pal. lat. 78, Proverbs with gloss, ff. 2rb–71r, c. 1170–75.",
+      "coverage_basis": "The catalogue identifies marginal glosses and Bede as a source; a separate, initial incomplete beginning precedes the main body.",
+      "identity_limit": "Bede’s quoted text, the biblical lemmata and the compiler of the ordinary gloss have different roles. The old Walafrid attribution requires independent support.",
+      "next_action": "Collate the complete glossed constituent against a historical printing and keep identified sources attached to individual glosses.",
+      "rights_limit": "Historical prints are candidates for US public-domain reuse. Review the specific digital witness, translator, images and editorial material individually."
+    },
+    {
+      "token": "Prov",
+      "author": "Cornelius a Lapide",
+      "title": "Commentaria in Scripturam Sacram",
+      "source_ids": [
+        "lap-lat",
+        "lap-en",
+        "publisher"
+      ],
+      "bibliographic_locator": "Vivès, Commentaria, tomus V, Proverbia Salomonis, with chapter text and list of commentators; independent modern English at Lapide.org.",
+      "coverage_basis": "A Lapide’s own discussion identifies the books and earlier exegetes used. The project supplies a Proverbs introduction and numbered chapters through XXXI.",
+      "identity_limit": "The web project explicitly uses Claude and dedicates its text to CC0. Unlike Job and Psalms, Proverbs is genuinely one of the author’s commentaries. The English list of commentators alone cannot substitute for all chapters.",
+      "next_action": "Acquire both the complete historical Latin constituent and the whole modern English with verified attribution, method and native boundaries.",
+      "rights_limit": "Historical print; modern English and markup CC0 1.0 under the project’s express dedication. The image and text controls are independent."
+    },
+    {
+      "token": "Prov",
+      "author": "Ferdinand Quirino de Salazar",
+      "title": "Expositio in Proverbia Salomonis",
+      "source_ids": [
+        "salazar"
+      ],
+      "bibliographic_locator": "Ferdinandi Quirini de Salazar, Madrid, 1621, tomus alter in the Bizkaia collection.",
+      "coverage_basis": "The second historical volume identifies the author and the commentary; this clarifies the two harvested variants of the author/title.",
+      "identity_limit": "The second volume alone cannot establish that the whole work or all chapters were acquired.",
+      "next_action": "Locate the corresponding first volume and compare both titles, contents and endpoints before recording an integral expression.",
+      "rights_limit": "Historical prints are candidates for US public-domain reuse. Review the specific digital witness, translator, images and editorial material individually."
+    },
+    {
+      "token": "Prov",
+      "author": "Augustin Calmet",
+      "title": "Commentaire littéral sur les Proverbes",
+      "source_ids": [
+        "calmet",
+        "calmet-print"
+      ],
+      "bibliographic_locator": "Paris, Pierre Emery, 1713, Proverbs, Ecclesiastes, Canticle and Wisdom.",
+      "coverage_basis": "The original 1713 publication and BnF’s book-by-book register identify the Proverbs constituent of the Latin/French commentary.",
+      "identity_limit": "Calmet’s dictionary and the series-wide commentary title are distinct. Several biblical books appear in the same volume.",
+      "next_action": "Use the scan to establish the opening and closing of the named French Proverbs commentary and search for a verified English translation of this constituent.",
+      "rights_limit": "Historical prints are candidates for US public-domain reuse. Review the specific digital witness, translator, images and editorial material individually."
+    },
+    {
+      "token": "Prov",
+      "author": "Stephen Langton",
+      "title": "In Proverbia",
+      "source_ids": [
+        "langton"
+      ],
+      "bibliographic_locator": "Durham A.I.7, ff. 206r–214r, followed on that same leaf by the distinct Ecclesiastes commentary.",
+      "coverage_basis": "The digitized manuscript and the owning library’s constituent record identify the named Latin Proverbs commentary and its bounds.",
+      "identity_limit": "Do not treat the complete manuscript, the following Ecclesiastes or Wisdom, or Hugh of Saint-Cher’s and Nicholas of Lyra’s different postils as Langton’s Proverbs text.",
+      "next_action": "Inspect the start and finish against a second witness and review eligibility and the reuse conditions of the historical images.",
+      "rights_limit": "Historical prints are candidates for US public-domain reuse. Review the specific digital witness, translator, images and editorial material individually."
+    },
+    {
+      "token": "Prov",
+      "author": "Ephrem the Syrian",
+      "title": "Scholia on Proverbs transmitted in the Catena Severi",
+      "source_ids": [
+        "severus-ms"
+      ],
+      "bibliographic_locator": "London, British Library Add. 12,144, f.117a: Proverbs 30:15.",
+      "coverage_basis": "Wright’s description of Severus’s mixed catena explicitly identifies Ephrem as named at this verse. The shared Proverbs/Ecclesiastes manuscript item starts at f.116a. The note on Sirach 47:2 at f.123a does not assign it to Ephrem.",
+      "identity_limit": "A compiler’s use of Ephrem and the presence of other named authorities do not support assigning the complete catena to Ephrem.",
+      "next_action": "Collate the named Syriac excerpts against the manuscript and historical editions, inspect every rubric, and investigate English for the individual piece.",
+      "rights_limit": "Manuscript catalogue and historical source discovery. Check image and transcription rights independently."
+    }
+  ],
+  "queue_review": {
+    "command": "tools/commentary-work-index queue --book Prov --json",
+    "scope": "Captured at c1ec0c08bd8336126897e069b1e2cb9315970ea2. A book row counts distinct admitted passage IDs, including independently held editions.",
+    "totals": {
+      "actions": {
+        "all-requested-expressions-verified": 4,
+        "inspect-registered-edition": 2,
+        "locate-complete-edition": 24,
+        "original-verified-english-gap": 1,
+        "review-author-standing": 40,
+        "review-identity": 3
+      },
+      "book_attributions": 56,
+      "books": 1,
+      "queue_entries": 74,
+      "registered_works": 7,
+      "scope": {
+        "eligible": 34,
+        "unreviewed": 40
+      },
+      "verified_expressions": 9,
+      "whole_expressions": 9
+    },
+    "discovery_class_counts": {
+      "admitted_passages": 7,
+      "book_attributions": 56,
+      "chapter_leads": 11,
+      "witnesses": 1
+    },
+    "rows": [
+      {
+        "key": "work.augustine.de-civitate-dei",
+        "author": "Augustine of Hippo",
+        "title": "De civitate Dei",
+        "scope": "eligible",
+        "next_action": "inspect-registered-edition",
+        "discovery_classes": [
+          "admitted_passages"
+        ],
+        "observed_names": [
+          [
+            "Augustine",
+            "De civitate Dei"
+          ],
+          [
+            "Augustine of Hippo",
+            "De civitate Dei"
+          ]
+        ],
+        "work_id": "work.augustine.de-civitate-dei"
+      },
+      {
+        "key": "work.irenaeus.adversus-haereses",
+        "author": "Irenaeus of Lyons",
+        "title": "Adversus haereses",
+        "scope": "eligible",
+        "next_action": "inspect-registered-edition",
+        "discovery_classes": [
+          "admitted_passages"
+        ],
+        "observed_names": [
+          [
+            "Irenaeus of Lyons",
+            "Against Heresies"
+          ]
+        ],
+        "work_id": "work.irenaeus.adversus-haereses"
+      },
+      {
+        "key": "lead:athanasius%20of%20alexandria/orationes%20contra%20arianos",
+        "author": "Athanasius of Alexandria",
+        "title": "Orationes contra Arianos",
+        "scope": "eligible",
+        "next_action": "review-identity",
+        "discovery_classes": [
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Athanasius of Alexandria",
+            "Orationes contra Arianos"
+          ]
+        ]
+      },
+      {
+        "key": "lead:cornelius%20a%20lapide/commentaria%20in%20scripturam%20sacram",
+        "author": "Cornelius a Lapide",
+        "title": "Commentaria in Scripturam Sacram",
+        "scope": "eligible",
+        "next_action": "review-identity",
+        "discovery_classes": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Acta Apostolorum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Acta Apostolorum, Epistolas Canonicas et Apocalypsin"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Acta Apostolorum, Epistolas canonicas et Apocalypsin"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Danielem prophetam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Ecclesiasticum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Epistolas Canonicas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Esdram, Nehemiam, Tobiam, Iudith, Esther et Machabaeos"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Esdram, Nehemiam, Tobiam, Judith, Esther et Machabaeos"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Ieremiam prophetam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Ieremiam, Threnos et Baruch"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Iosue, Iudicum, Ruth, IV libros Regum et II Paralipomenon"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Isaiam prophetam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Jeremiam prophetam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Numeros"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Omnes Divi Pauli Epistolas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis: In Exodum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis: In Leviticum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis: In Numeros"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis: in Genesim"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Proverbia Salomonis"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Sapientiam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Scripturam Sacram"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in duodecim prophetas minores"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in epistolas canonicas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in librum Iob"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in omnes divi Pauli epistolas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in quatuor Evangelia"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in quatuor Evangelia: in Matthaeum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in Ecclesiasten"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in Ecclesiasticum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in Evangelium secundum Matthaeum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in Librum Sapientiae"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in epistolam ad Galatas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in quatuor Evangelia"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on Isaiah"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on the Gospel of John"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on the Pentateuch: Exodus"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on the Pentateuch: Genesis"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on the Pentateuch: Leviticus"
+          ]
+        ]
+      },
+      {
+        "key": "lead:hugh%20of%20saint-cher/postillae%20in%20universa%20biblia",
+        "author": "Hugh of Saint-Cher",
+        "title": "Postillae in universa Biblia",
+        "scope": "eligible",
+        "next_action": "review-identity",
+        "discovery_classes": [
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Acta Apostolorum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Apocalypsim"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Danielem"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Ecclesiasticum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Epistolam ad Romanos"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Evangelium secundum Matthaeum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Ezechielem"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Ieremiam"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Psalterium"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Sophoniam"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in epistolam ad Galatas"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in epistolam ad Philippenses"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in librum Iob"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in totam Bibliam"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla on Isaiah"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla on Jeremiah"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla on the Whole Bible"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla super Actus Apostolorum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in Psalterium"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in Universa Biblia"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in totam Bibliam"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia iuxta quadruplicem sensum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In Danielem"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In Exodum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In Leviticum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In Osee"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In librum Numerorum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: in Osee"
+          ]
+        ]
+      },
+      {
+        "key": "lead:athanasius%20of%20alexandria/fragments%20on%20proverbs",
+        "author": "Athanasius of Alexandria",
+        "title": "Fragments on Proverbs",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Athanasius of Alexandria",
+            "Fragments on Proverbs"
+          ]
+        ]
+      },
+      {
+        "key": "lead:basil%20of%20caesarea/homily%20on%20the%20beginning%20of%20proverbs",
+        "author": "Basil of Caesarea",
+        "title": "Homily on the Beginning of Proverbs",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Basil of Caesarea",
+            "Homily on the Beginning of Proverbs"
+          ]
+        ]
+      },
+      {
+        "key": "lead:basil%20the%20great/homily%20on%20the%20beginning%20of%20proverbs",
+        "author": "Basil the Great",
+        "title": "Homily on the Beginning of Proverbs",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Basil the Great",
+            "Homily on the Beginning of Proverbs"
+          ]
+        ]
+      },
+      {
+        "key": "lead:bede/in%20proverbia%20salomonis",
+        "author": "Bede",
+        "title": "In Proverbia Salomonis",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Bede",
+            "In Proverbia Salomonis"
+          ]
+        ]
+      },
+      {
+        "key": "lead:bede%20the%20venerable/in%20proverbia%20salomonis",
+        "author": "Bede the Venerable",
+        "title": "In Proverbia Salomonis",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Bede the Venerable",
+            "In Proverbia Salomonis"
+          ]
+        ]
+      },
+      {
+        "key": "lead:bede%20the%20venerable/on%20the%20proverbs%20of%20solomon%2C%20in%20three%20books",
+        "author": "Bede the Venerable",
+        "title": "On the Proverbs of Solomon, in Three Books",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Bede the Venerable",
+            "On the Proverbs of Solomon, in Three Books"
+          ]
+        ]
+      },
+      {
+        "key": "lead:bede%20the%20venerable/on%20the%20proverbs%20of%20solomon%2C%20three%20books",
+        "author": "Bede the Venerable",
+        "title": "On the Proverbs of Solomon, Three Books",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Bede the Venerable",
+            "On the Proverbs of Solomon, Three Books"
+          ]
+        ]
+      },
+      {
+        "key": "lead:cornelius%20a%20lapide/commentary%20on%20the%20proverbs%20of%20solomon",
+        "author": "Cornelius a Lapide",
+        "title": "Commentary on the Proverbs of Solomon",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Cornelius a Lapide",
+            "Commentary on the Proverbs of Solomon"
+          ]
+        ]
+      },
+      {
+        "key": "lead:denis%20the%20carthusian/enarratio%20in%20proverbia%20salomonis",
+        "author": "Denis the Carthusian",
+        "title": "Enarratio in Proverbia Salomonis",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Denis the Carthusian",
+            "Enarratio in Proverbia Salomonis"
+          ]
+        ]
+      },
+      {
+        "key": "lead:denis%20the%20carthusian/enarrationes%20in%20omnes%20libros%20sacrae%20scripturae",
+        "author": "Denis the Carthusian",
+        "title": "Enarrationes in omnes libros sacrae Scripturae",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Denis the Carthusian",
+            "Enarrationes in omnes libros sacrae Scripturae"
+          ]
+        ]
+      },
+      {
+        "key": "lead:denis%20the%20carthusian/enarrationes%20in%20universam%20bibliam",
+        "author": "Denis the Carthusian",
+        "title": "Enarrationes in universam Bibliam",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Denis the Carthusian",
+            "Commentary on Exodus"
+          ],
+          [
+            "Denis the Carthusian",
+            "Commentary on the Gospel of John"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Acta Apostolorum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Actus Apostolorum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Danielem prophetam"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Ecclesiasten"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Ecclesiasticum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Epistolam II ad Corinthios"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Epistolam ad Ephesios"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Epistolam ad Romanos"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Evangelium secundum Ioannem"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Evangelium secundum Lucam"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Evangelium secundum Marcum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Evangelium secundum Matthaeum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Exodum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Genesim"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Isaiam"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Isaiam prophetam"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Jeremiam prophetam"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Leviticum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Librum Sapientiae"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam I ad Thessalonicenses"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam I ad Timotheum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Colossenses"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Galatas"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Hebraeos"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Philemonem"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Philippenses"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Titum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ii ad Thessalonicenses"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Esther"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Iob"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Numerorum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Sapientiae"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Tobiae"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum primum Regum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarrationes in Psalmos"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarrationes in duodecim prophetas minores"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarrationes in quatuor Evangelistas"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarrationes in universam Bibliam"
+          ]
+        ]
+      },
+      {
+        "key": "lead:hugh%20of%20saint-cher/postilla%20on%20proverbs",
+        "author": "Hugh of Saint-Cher",
+        "title": "Postilla on Proverbs",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Hugh of Saint-Cher",
+            "Postilla on Proverbs"
+          ]
+        ]
+      },
+      {
+        "key": "lead:hugh%20of%20saint-cher/postillae%20in%20universa%20biblia%20%28on%20proverbs%29",
+        "author": "Hugh of Saint-Cher",
+        "title": "Postillae in universa Biblia (on Proverbs)",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia (on Proverbs)"
+          ]
+        ]
+      },
+      {
+        "key": "lead:hugh%20of%20saint-cher/postillae%20on%20the%20whole%20bible%3A%20proverbs",
+        "author": "Hugh of Saint-Cher",
+        "title": "Postillae on the Whole Bible: Proverbs",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Hugh of Saint-Cher",
+            "Postillae on the Whole Bible: Proverbs"
+          ]
+        ]
+      },
+      {
+        "key": "lead:john%20chrysostom/commentary%20on%20proverbs",
+        "author": "John Chrysostom",
+        "title": "Commentary on Proverbs",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "John Chrysostom",
+            "Commentary on Proverbs"
+          ]
+        ]
+      },
+      {
+        "key": "lead:nicholas%20of%20lyra/literal%20postill%20on%20proverbs",
+        "author": "Nicholas of Lyra",
+        "title": "Literal Postill on Proverbs",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Nicholas of Lyra",
+            "Literal Postill on Proverbs"
+          ]
+        ]
+      },
+      {
+        "key": "lead:nicholas%20of%20lyra/literal%20postill%20on%20the%20whole%20bible%3A%20proverbs",
+        "author": "Nicholas of Lyra",
+        "title": "Literal Postill on the Whole Bible: Proverbs",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Nicholas of Lyra",
+            "Literal Postill on the Whole Bible: Proverbs"
+          ]
+        ]
+      },
+      {
+        "key": "lead:nicholas%20of%20lyra/postilla%20litteralis%20super%20totam%20bibliam",
+        "author": "Nicholas of Lyra",
+        "title": "Postilla litteralis super totam Bibliam",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Nicholas of Lyra",
+            "Literal Postill on Leviticus"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Literal Postill on the Whole Bible"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Literal Postill on the Whole Bible: Leviticus"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla Litteralis super Totam Bibliam"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis on Jeremiah"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis on Luke"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super Evangelium Matthaei"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super Genesim"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super Isaiam"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super Psalterium"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super librum Sapientiae"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam (in Michaeam)"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: Genesis"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In Danielem"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In Exodum"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In Leviticum"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In Numeros"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In Osee"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In librum Numerorum"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: in Osee"
+          ]
+        ]
+      },
+      {
+        "key": "lead:nicholas%20of%20lyra/postilla%20litteralis%20super%20totam%20bibliam%20%28on%20proverbs%29",
+        "author": "Nicholas of Lyra",
+        "title": "Postilla litteralis super totam Bibliam (on Proverbs)",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam (on Proverbs)"
+          ]
+        ]
+      },
+      {
+        "key": "lead:origen%20of%20alexandria/fragments%20on%20proverbs",
+        "author": "Origen of Alexandria",
+        "title": "Fragments on Proverbs",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Origen of Alexandria",
+            "Fragments on Proverbs"
+          ]
+        ]
+      },
+      {
+        "key": "lead:rabanus%20maurus/expositio%20in%20proverbia%20salomonis",
+        "author": "Rabanus Maurus",
+        "title": "Expositio in Proverbia Salomonis",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Rabanus Maurus",
+            "Expositio in Proverbia Salomonis"
+          ]
+        ]
+      },
+      {
+        "key": "lead:rabanus%20maurus/exposition%20of%20the%20proverbs%20of%20solomon",
+        "author": "Rabanus Maurus",
+        "title": "Exposition of the Proverbs of Solomon",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Rabanus Maurus",
+            "Exposition of the Proverbs of Solomon"
+          ]
+        ]
+      },
+      {
+        "key": "lead:rabanus%20maurus/exposition%20on%20the%20proverbs%20of%20solomon",
+        "author": "Rabanus Maurus",
+        "title": "Exposition on the Proverbs of Solomon",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Rabanus Maurus",
+            "Exposition on the Proverbs of Solomon"
+          ]
+        ]
+      },
+      {
+        "key": "lead:walafrid%20strabo/glossa%20ordinaria",
+        "author": "Walafrid Strabo",
+        "title": "Glossa ordinaria",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Walafrid Strabo",
+            "Glossa Ordinaria"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria in Ieremiam"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria in Leviticum"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria in Zachariam"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria in duodecim prophetas minores"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria in libros Machabaeorum"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria in librum Sapientiae"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria on Exodus"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria on Isaiah"
+          ]
+        ]
+      },
+      {
+        "key": "lead:adam%20clarke/the%20holy%20bible%20with%20a%20commentary%20and%20critical%20notes%20%28on%20proverbs%29",
+        "author": "Adam Clarke",
+        "title": "The Holy Bible with a Commentary and Critical Notes (on Proverbs)",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Adam Clarke",
+            "The Holy Bible with a Commentary and Critical Notes (on Proverbs)"
+          ]
+        ]
+      },
+      {
+        "key": "lead:adam%20clarke/the%20holy%20bible%20with%20a%20commentary%20and%20critical%20notes%3A%20proverbs",
+        "author": "Adam Clarke",
+        "title": "The Holy Bible with a Commentary and Critical Notes: Proverbs",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Adam Clarke",
+            "The Holy Bible with a Commentary and Critical Notes: Proverbs"
+          ]
+        ]
+      },
+      {
+        "key": "lead:augustin%20calmet/commentaire%20litt%C3%A9ral%20sur%20les%20proverbes",
+        "author": "Augustin Calmet",
+        "title": "Commentaire littéral sur les Proverbes",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur les Proverbes"
+          ]
+        ]
+      },
+      {
+        "key": "lead:augustin%20calmet/commentaire%20litt%C3%A9ral%20sur%20tous%20les%20livres%20de%20l%27ancien%20et%20du%20nouveau%20testament%20%28on%20proverbs%29",
+        "author": "Augustin Calmet",
+        "title": "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament (on Proverbs)",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament (on Proverbs)"
+          ]
+        ]
+      },
+      {
+        "key": "lead:charles%20bridges/an%20exposition%20of%20the%20book%20of%20proverbs",
+        "author": "Charles Bridges",
+        "title": "An Exposition of the Book of Proverbs",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Charles Bridges",
+            "An Exposition of the Book of Proverbs"
+          ]
+        ]
+      },
+      {
+        "key": "lead:didymus%20the%20blind/commentary%20on%20proverbs",
+        "author": "Didymus the Blind",
+        "title": "Commentary on Proverbs",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Didymus the Blind",
+            "Commentary on Proverbs"
+          ]
+        ]
+      },
+      {
+        "key": "lead:ernst%20bertheau/the%20proverbs%20of%20solomon",
+        "author": "Ernst Bertheau",
+        "title": "The Proverbs of Solomon",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Ernst Bertheau",
+            "The Proverbs of Solomon"
+          ]
+        ]
+      },
+      {
+        "key": "lead:eusebius%20of%20caesarea/fragments%20on%20proverbs",
+        "author": "Eusebius of Caesarea",
+        "title": "Fragments on Proverbs",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Eusebius of Caesarea",
+            "Fragments on Proverbs"
+          ]
+        ]
+      },
+      {
+        "key": "lead:evagrius%20ponticus/scholia%20on%20proverbs",
+        "author": "Evagrius Ponticus",
+        "title": "Scholia on Proverbs",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Evagrius Ponticus",
+            "Scholia on Proverbs"
+          ]
+        ]
+      },
+      {
+        "key": "lead:ferdinand%20hitzig/die%20spr%C3%BCche%20salomo%27s",
+        "author": "Ferdinand Hitzig",
+        "title": "Die Sprüche Salomo's",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Ferdinand Hitzig",
+            "Die Sprüche Salomo's"
+          ]
+        ]
+      },
+      {
+        "key": "lead:ferdinand%20hitzig/the%20proverbs%20of%20solomon",
+        "author": "Ferdinand Hitzig",
+        "title": "The Proverbs of Solomon",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Ferdinand Hitzig",
+            "The Proverbs of Solomon"
+          ]
+        ]
+      },
+      {
+        "key": "lead:ferdinand%20quirino%20de%20salazar/expositio%20in%20proverbia%20salomonis",
+        "author": "Ferdinand Quirino de Salazar",
+        "title": "Expositio in Proverbia Salomonis",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Ferdinand Quirino de Salazar",
+            "Expositio in Proverbia Salomonis"
+          ]
+        ]
+      },
+      {
+        "key": "lead:ferdinand%20quirinus%20de%20salazar/exposition%20on%20the%20proverbs%20of%20solomon",
+        "author": "Ferdinand Quirinus de Salazar",
+        "title": "Exposition on the Proverbs of Solomon",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Ferdinand Quirinus de Salazar",
+            "Exposition on the Proverbs of Solomon"
+          ]
+        ]
+      },
+      {
+        "key": "lead:franz%20delitzsch/biblical%20commentary%20on%20the%20proverbs%20of%20solomon",
+        "author": "Franz Delitzsch",
+        "title": "Biblical Commentary on the Proverbs of Solomon",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Franz Delitzsch",
+            "Biblical Commentary on the Proverbs of Solomon"
+          ]
+        ]
+      },
+      {
+        "key": "lead:friedrich%20wilhelm%20carl%20umbreit/philological-critical%20and%20philosophical%20commentary%20on%20the%20proverbs%20of%20solomon",
+        "author": "Friedrich Wilhelm Carl Umbreit",
+        "title": "Philological-Critical and Philosophical Commentary on the Proverbs of Solomon",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Friedrich Wilhelm Carl Umbreit",
+            "Philological-Critical and Philosophical Commentary on the Proverbs of Solomon"
+          ]
+        ]
+      },
+      {
+        "key": "lead:george%20lawson/exposition%20of%20the%20book%20of%20proverbs",
+        "author": "George Lawson",
+        "title": "Exposition of the Book of Proverbs",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "George Lawson",
+            "Exposition of the Book of Proverbs"
+          ]
+        ]
+      },
+      {
+        "key": "lead:hippolytus%20of%20rome/fragments%20on%20proverbs",
+        "author": "Hippolytus of Rome",
+        "title": "Fragments on Proverbs",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Hippolytus of Rome",
+            "Fragments on Proverbs"
+          ]
+        ]
+      },
+      {
+        "key": "lead:jacques-b%C3%A9nigne%20bossuet/libri%20salomonis%3A%20proverbia%2C%20ecclesiastes%2C%20canticum%20canticorum%2C%20sapientia%2C%20ecclesiasticus",
+        "author": "Jacques-Bénigne Bossuet",
+        "title": "Libri Salomonis: Proverbia, Ecclesiastes, Canticum canticorum, Sapientia, Ecclesiasticus",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Jacques-Bénigne Bossuet",
+            "Libri Salomonis: Proverbia, Ecclesiastes, Canticum canticorum, Sapientia, Ecclesiasticus"
+          ]
+        ]
+      },
+      {
+        "key": "lead:jacques-b%C3%A9nigne%20bossuet/notes%20on%20proverbs",
+        "author": "Jacques-Bénigne Bossuet",
+        "title": "Notes on Proverbs",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Jacques-Bénigne Bossuet",
+            "Notes on Proverbs"
+          ]
+        ]
+      },
+      {
+        "key": "lead:jacques-b%C3%A9nigne%20bossuet/the%20books%20of%20solomon%2C%20with%20notes%3A%20proverbs",
+        "author": "Jacques-Bénigne Bossuet",
+        "title": "The Books of Solomon, with Notes: Proverbs",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Jacques-Bénigne Bossuet",
+            "The Books of Solomon, with Notes: Proverbs"
+          ]
+        ]
+      },
+      {
+        "key": "lead:jean%20mercier/commentaries%20on%20the%20proverbs%20of%20solomon",
+        "author": "Jean Mercier",
+        "title": "Commentaries on the Proverbs of Solomon",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Jean Mercier",
+            "Commentaries on the Proverbs of Solomon"
+          ]
+        ]
+      },
+      {
+        "key": "lead:john%20gill/an%20exposition%20of%20the%20old%20and%20new%20testaments%20%28on%20proverbs%29",
+        "author": "John Gill",
+        "title": "An Exposition of the Old and New Testaments (on Proverbs)",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "John Gill",
+            "An Exposition of the Old and New Testaments (on Proverbs)"
+          ]
+        ]
+      },
+      {
+        "key": "lead:john%20gill/an%20exposition%20of%20the%20old%20testament%3A%20proverbs",
+        "author": "John Gill",
+        "title": "An Exposition of the Old Testament: Proverbs",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "John Gill",
+            "An Exposition of the Old Testament: Proverbs"
+          ]
+        ]
+      },
+      {
+        "key": "lead:john%20trapp/a%20commentary%20or%20exposition%20upon%20the%20book%20of%20proverbs",
+        "author": "John Trapp",
+        "title": "A Commentary or Exposition upon the Book of Proverbs",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "John Trapp",
+            "A Commentary or Exposition upon the Book of Proverbs"
+          ]
+        ]
+      },
+      {
+        "key": "lead:john%20trapp/a%20commentary%20upon%20the%20books%20of%20solomon%3A%20proverbs",
+        "author": "John Trapp",
+        "title": "A Commentary upon the Books of Solomon: Proverbs",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "John Trapp",
+            "A Commentary upon the Books of Solomon: Proverbs"
+          ]
+        ]
+      },
+      {
+        "key": "lead:martin%20geier/proverbia%20salomonis",
+        "author": "Martin Geier",
+        "title": "Proverbia Salomonis",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Martin Geier",
+            "Proverbia Salomonis"
+          ]
+        ]
+      },
+      {
+        "key": "lead:matthew%20henry/an%20exposition%20of%20the%20old%20and%20new%20testament%20%28on%20proverbs%29",
+        "author": "Matthew Henry",
+        "title": "An Exposition of the Old and New Testament (on Proverbs)",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Matthew Henry",
+            "An Exposition of the Old and New Testament (on Proverbs)"
+          ]
+        ]
+      },
+      {
+        "key": "lead:matthew%20henry/an%20exposition%20of%20the%20old%20and%20new%20testament%3A%20proverbs",
+        "author": "Matthew Henry",
+        "title": "An Exposition of the Old and New Testament: Proverbs",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Matthew Henry",
+            "An Exposition of the Old and New Testament: Proverbs"
+          ]
+        ]
+      },
+      {
+        "key": "lead:medieval%20latin%20glossators/glossa%20ordinaria%20cum%20biblia%20latina",
+        "author": "Medieval Latin glossators",
+        "title": "Glossa ordinaria cum Biblia latina",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "witnesses"
+        ],
+        "observed_names": [
+          [
+            "Medieval Latin glossators",
+            "Glossa ordinaria cum Biblia latina"
+          ]
+        ]
+      },
+      {
+        "key": "lead:moses%20stuart/a%20commentary%20on%20the%20book%20of%20proverbs",
+        "author": "Moses Stuart",
+        "title": "A Commentary on the Book of Proverbs",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Moses Stuart",
+            "A Commentary on the Book of Proverbs"
+          ]
+        ]
+      },
+      {
+        "key": "lead:philip%20melanchthon/explication%20of%20the%20proverbs%20of%20solomon",
+        "author": "Philip Melanchthon",
+        "title": "Explication of the Proverbs of Solomon",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Philip Melanchthon",
+            "Explication of the Proverbs of Solomon"
+          ]
+        ]
+      },
+      {
+        "key": "lead:philipp%20melanchthon/commentary%20on%20the%20proverbs%20of%20solomon",
+        "author": "Philipp Melanchthon",
+        "title": "Commentary on the Proverbs of Solomon",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Philipp Melanchthon",
+            "Commentary on the Proverbs of Solomon"
+          ]
+        ]
+      },
+      {
+        "key": "lead:philipp%20melanchthon/explicatio%20proverbiorum%20salomonis",
+        "author": "Philipp Melanchthon",
+        "title": "Explicatio Proverbiorum Salomonis",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Philipp Melanchthon",
+            "Explicatio Proverbiorum Salomonis"
+          ]
+        ]
+      },
+      {
+        "key": "lead:procopius%20of%20gaza/catena%20on%20proverbs",
+        "author": "Procopius of Gaza",
+        "title": "Catena on Proverbs",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Procopius of Gaza",
+            "Catena on Proverbs"
+          ]
+        ]
+      },
+      {
+        "key": "lead:procopius%20of%20gaza/commentarii%20in%20proverbia",
+        "author": "Procopius of Gaza",
+        "title": "Commentarii in Proverbia",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Procopius of Gaza",
+            "Commentarii in Proverbia"
+          ]
+        ]
+      },
+      {
+        "key": "lead:procopius%20of%20gaza/commentary%20on%20proverbs",
+        "author": "Procopius of Gaza",
+        "title": "Commentary on Proverbs",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Procopius of Gaza",
+            "Commentary on Proverbs"
+          ]
+        ]
+      },
+      {
+        "key": "lead:ralph%20wardlaw/lectures%20on%20the%20book%20of%20proverbs",
+        "author": "Ralph Wardlaw",
+        "title": "Lectures on the Book of Proverbs",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Ralph Wardlaw",
+            "Lectures on the Book of Proverbs"
+          ]
+        ]
+      },
+      {
+        "key": "lead:salonius%20of%20geneva/mystical%20exposition%20of%20the%20parables%20of%20solomon",
+        "author": "Salonius of Geneva",
+        "title": "Mystical Exposition of the Parables of Solomon",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Salonius of Geneva",
+            "Mystical Exposition of the Parables of Solomon"
+          ]
+        ]
+      },
+      {
+        "key": "lead:thomas%20cajetan/literal%20commentary%20on%20the%20proverbs%20of%20solomon",
+        "author": "Thomas Cajetan",
+        "title": "Literal Commentary on the Proverbs of Solomon",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Thomas Cajetan",
+            "Literal Commentary on the Proverbs of Solomon"
+          ]
+        ]
+      },
+      {
+        "key": "lead:thomas%20de%20vio%20cajetan/literal%20commentary%20on%20the%20parables%20of%20solomon",
+        "author": "Thomas de Vio Cajetan",
+        "title": "Literal Commentary on the Parables of Solomon",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Thomas de Vio Cajetan",
+            "Literal Commentary on the Parables of Solomon"
+          ]
+        ]
+      },
+      {
+        "key": "work.augustine.locutiones-in-heptateuchum",
+        "author": "Augustine of Hippo",
+        "title": "Locutionum in Heptateuchum libri septem",
+        "scope": "eligible",
+        "next_action": "original-verified-english-gap",
+        "discovery_classes": [
+          "admitted_passages"
+        ],
+        "observed_names": [
+          [
+            "Augustine of Hippo",
+            "Locutiones in Heptateuchum, Book 1 (Genesis)"
+          ],
+          [
+            "Augustine of Hippo",
+            "Locutiones in Heptateuchum, Book 2 (Exodus)"
+          ],
+          [
+            "Augustine of Hippo",
+            "Locutiones in Heptateuchum, Book 3 (Leviticus)"
+          ],
+          [
+            "Augustine of Hippo",
+            "Locutiones in Heptateuchum, Book 4 (Numbers)"
+          ],
+          [
+            "Augustine of Hippo",
+            "Locutiones in Heptateuchum, Book 5 (Deuteronomy)"
+          ],
+          [
+            "Augustine of Hippo",
+            "Locutiones in Heptateuchum, Book 6 (Joshua)"
+          ],
+          [
+            "Augustine of Hippo",
+            "Locutiones in Heptateuchum, Book 7 (Judges)"
+          ],
+          [
+            "Augustine of Hippo",
+            "Locutionum in Heptateuchum libri septem"
+          ],
+          [
+            "Augustine of Hippo",
+            "Locutionum in Heptateuchum libri septem, liber IV: Locutiones de Numeris"
+          ]
+        ],
+        "work_id": "work.augustine.locutiones-in-heptateuchum"
+      },
+      {
+        "key": "work.ambrose.de-ioseph",
+        "author": "Ambrose of Milan",
+        "title": "De Ioseph",
+        "scope": "eligible",
+        "next_action": "all-requested-expressions-verified",
+        "discovery_classes": [
+          "admitted_passages"
+        ],
+        "observed_names": [
+          [
+            "Ambrose of Milan",
+            "De Ioseph"
+          ]
+        ],
+        "work_id": "work.ambrose.de-ioseph"
+      },
+      {
+        "key": "work.ambrose.de-noe",
+        "author": "Ambrose of Milan",
+        "title": "De Noe",
+        "scope": "eligible",
+        "next_action": "all-requested-expressions-verified",
+        "discovery_classes": [
+          "admitted_passages"
+        ],
+        "observed_names": [
+          [
+            "Ambrose of Milan",
+            "De Noe"
+          ],
+          [
+            "Ambrose of Milan",
+            "De Noe et arca"
+          ]
+        ],
+        "work_id": "work.ambrose.de-noe"
+      },
+      {
+        "key": "work.ambrose.de-tobia",
+        "author": "Ambrose of Milan",
+        "title": "De Tobia",
+        "scope": "eligible",
+        "next_action": "all-requested-expressions-verified",
+        "discovery_classes": [
+          "admitted_passages"
+        ],
+        "observed_names": [
+          [
+            "Ambrose of Milan",
+            "De Tobia"
+          ]
+        ],
+        "work_id": "work.ambrose.de-tobia"
+      },
+      {
+        "key": "work.john-chrysostom.sermones-in-genesim-octo",
+        "author": "John Chrysostom",
+        "title": "Eight sermons on Genesis",
+        "scope": "eligible",
+        "next_action": "all-requested-expressions-verified",
+        "discovery_classes": [
+          "admitted_passages"
+        ],
+        "observed_names": [
+          [
+            "John Chrysostom",
+            "Eight sermons on Genesis"
+          ],
+          [
+            "John Chrysostom",
+            "Sermones in Genesim octo"
+          ]
+        ],
+        "work_id": "work.john-chrysostom.sermones-in-genesim-octo"
+      }
+    ]
+  },
+  "reconciliations": [
+    "Swete II p. 449 has a distinct Greek addition 17:6a, B running text after 17:6, with A’s transposition recorded in the apparatus; it is native row 493. Ambrose De Nabuthae §50 expounds the faithful man and wealth there. Clementine 17:6 concerns children and fathers. This discovery record assigns no Clementine 17:6 edge. Cook documents rearranged Greek chapters 24–31 as a separate order problem.",
+    "The 29 prior canonical passages comprise De civitate Dei (1), Adversus haereses (1), Locutiones (1), De Ioseph (4), De Noe (6), De Tobia (14) and Chrysostom’s Eight Genesis Sermons (2). A book citation or established author does not establish a specific original or translated edition.",
+    "The old Rabanus/Proverbs forms and Bede/Proverbs title variants need witness-based treatment. Direct Latin comparison and separate manuscript and critical controls point to Bede as the author of the text printed as Rabanus in PL 111. The review retains the old historical attribution for provenance without counting the text twice as an acquisition.",
+    "The Greek catena bodies, their Latin translator, attributed scholia and complete independent commentaries have separate scopes. The earlier claims for fragments under Origen, Athanasius, Eusebius or Didymus require a named passage carrier, and claims for an entire lost work must not be inferred from a surviving scholion. Other prior names, including the unreviewed early modern and Protestant bibliographies, remain individually visible in the baseline."
+  ],
+  "bound": "Documentary catalogue and acquisition leads; no acquired passage, Scripture edge or whole-expression review is created."
+}

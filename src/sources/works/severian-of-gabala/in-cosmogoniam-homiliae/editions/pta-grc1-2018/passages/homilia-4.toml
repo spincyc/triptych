@@ -5,7 +5,8 @@ edition_id = "edition.severian-of-gabala.in-cosmogoniam-homiliae.pta-grc1-2018"
 artifact_id = "artifact.severian-of-gabala.in-cosmogoniam-homiliae.pta-grc1-2018.homilia-4-greek-text-8a067d36"
 artifact_sha256 = "8a067d368df6e716b4b4a2d48f07611cbd9efc758a9676e0260308235de4db75"
 locus = "4"
-states = ["cataloged", "acquired", "inspected"]
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
 context = "The whole of Severian's fourth homily on the creation of the world as the Patristic Text Archive prints it, in all 16 of its paragraphs, its title included."
 physical_line_ranges = [[1, 16]]
 text = """
@@ -91,4 +92,4 @@ transcription_segments = [
 Παρακαλῶ τὴν ὑμετέραν ἀγάπην, ἄχραντον ὑμῶν τὴν νηστείαν φυλάξαι, ἀμόλυντον ἀπὸ ἀδικίας, καθαρὰν ἀπὸ πλεονεξίας. Βλέπε ματαιότητα τῶν περὶ τὴν ἀποχὴν τῶν βρωμάτων σχολαζόντων καὶ τὴν ἀποχὴν τῶν ἁμαρτημάτων μὴ φροντιζόντων. Οὐ πίνω, φησίν, οἶνον, οὐκ ἐσθίω ἔλαιον, οὐ τρώγω κρέα. Καλῶς ἀληθῶς διὰ θεόν. Καλὰ καὶ ταῦτα. Ἀλλὰ ζητήσωμεν τὸ πρᾶγμα. Ἄρτος, ὕδωρ, οἶνος, κρέα, ἔλαιον, πάντα ταῦτα θεοῦ δημιουργήματα· πλεονεξία δὲ καὶ ἀδικία καὶ ἀσέβεια τοῦ διαβόλου ἔργα. Τῶν ἔργων τοῦ θεοῦ ἀφίστασαι διὰ νηστείαν, τῶν ἔργων τοῦ διαβόλου οὐκ ἀφίστασαι διὰ νηστείαν; Ἄρτος καὶ οἶνος καὶ ἔλαιον καὶ ὅσα ἄλλα θεοῦ εἰσιν ἔργα, ὅλα καλὰ καὶ καλὰ λίαν . Πᾶν κτίσμα θεοῦ καλὸν καὶ οὐδὲν ἀπόβλητον· μετ’ εὐχαριστίας λαμβάνωμεν· ἁγιάζεται γὰρ διὰ λόγου θεοῦ καὶ ἐντεύξεως. Εἰ οὖν εὐλογεῖται, εἰ οὖν ἁγιάζεται, διὰ τί ἀπεχόμεθα; Ἀδικίαι δὲ καὶ πλεονεξίαι καὶ τὰ τοιαῦτα τοῦ διαβόλου ἔργα εἰσί. Τῶν ἔργων τοῦ θεοῦ ἀφίστασαι διὰ νηστείαν καὶ τῶν ἔργων τοῦ διαβόλου οὐ χωρίζῃ δι’ εὐσέβειαν; Καὶ μήν, ἀδελφοί, κατὰ τοῦ μὴ νηστεύοντος κρίσις οὐχ ὥρισται, κατὰ δὲ τοῦ ἀδικοῦντος τιμωρίαν ἠπείλησεν. Τὰ ἀνεύθυνα φεύγομεν καὶ τὰ ὑπόδικα οὐ φεύγομεν; Ἀγαθὸν ἡ ἐλεημοσύνη· τῇ μὲν γὰρ ὄψει σκορπιζομένη, τῇ δὲ ἀληθείᾳ συνάγει. Ὥσπερ γὰρ γεωργὸς τῇ γῇ δανείζει, ἀφ’ ἧς ἐκδέχεται τὰ σπέρματα, οὕτως ἡ ἐλεημοσύνη δοκεῖ μὲν ἄλλοις δίδοσθαι, τῇ δὲ ἀληθείᾳ τῷ δεδωκότι ταμιεύεται. Ἐσκόρπισε γάρ φησιν ὁ Δαυίδ, ἔδωκε τοῖς πένησιν· ἡ δικαιοσύνη αὐτοῦ μένει εἰς τὸν αἰῶνα. Οὕτω νηστεύσωμεν, οὕτω προσκυνήσωμεν, οὕτω πιστεύσωμεν, τὸν πατέρα δοξάζοντες, τὸν υἱὸν ὑμνοῦντες, τὸ πνεῦμα τὸ ἅγιον προσκυνοῦντες, ὅτι αὐτῷ ἡ δόξα εἰς τοὺς αἰῶνας. Ἀμήν.\
 """ },
 ]
-notes = "Acquired 2026-08-01 for the Genesis catena from the hashed Patristic Text Archive TEI named above, fetched with curl and transcribed by a tracked script with no model anywhere in the path. Held in Greek only: no public-domain English translation of these homilies exists, and R. C. Hill's, Fathers of the Church, 2010, is in copyright. Inspected against the transcription, not collated against Migne's printed column."
+notes = "Complete homily 4, including its heading and final doxology, checked paragraph by paragraph against the exact PTA TEI, its recorded SHA-256 and the tracked Greek transcription. The PTA represents PG 56, cols. 457–471. Roger Pearse’s English version of Homily I, translated from Bareille’s French, is separately registered. Robert C. Hill’s complete English translation is in copyright (IVP Academic, 2010)."

@@ -1,0 +1,21 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.ambrose.de-noe.2014-leipzig-schenkl-csel-32-1.sections-1-128-20db9805"
+edition_id = "edition.ambrose.de-noe.2014-leipzig-schenkl-csel-32-1"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Jouve OCR-ed, corrected and encoded Schenkl’s Latin. The University of Leipzig published the electronic edition in 2014, with Gregory Crane as principal and the contributors named in the complete TEI header. The electronic text is CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). The reading copy retains that license. Sophia Scriptura’s digital Latin corresponding to this same source also retains the source license."
+rights_jurisdiction = "International"
+source_url = "https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0022/stoa039/stoa0022.stoa039.opp-lat1.xml"
+provenance = "One complete numbered unit per line. Physical print identification uses artifact.ambrose.de-noe.1896-schenkl-csel-32-1.facsimile-leaf-inventory-d02d8915 (SHA-256 d02d89158c1a12ceceebc5a3161a1a8b0cf53def758f3cc12bef681bad99bc8d). Both reading copies can be reconstructed using artifact.ambrose.de-noe.2014-leipzig-schenkl-csel-32-1.parallel-collation-1b884d36 (SHA-256 1b884d36a8fe628d024aa2852a546be318be219cf3cf1cb97cdc19ef9ca863ed). Corrected boundaries preserve the complete order of the words. The reader credits every digital expression to its own source."
+retrieved = "2026-12-03"
+sha256 = "20db9805152028522fba32c59d61f560e2c6bc4575d668f7577c128e6e1ed758"
+byte_size = 125854
+indexable = true
+license = "CC-BY-SA-4.0"
+encoding = "utf-8"
+derived_from = "artifact.ambrose.de-noe.2014-leipzig-schenkl-csel-32-1.csel-tei-5c83cea9"
+transformation = "Select only the running text, excluding notes, line numbers and marginal labels. Check it against the 1896 printed leaves and the separately delivered transcription on Sophia Scriptura. Repair optical errors, including the Greek terms in §§4, 15 and 57. Preserve the editorial lacuna in §§3 and 109 and the indirectly transmitted §7b inside §7."
+path = "src/sources/works/ambrose/de-noe/editions/2014-leipzig-schenkl-csel-32-1/artifacts/sections-1-128-20db9805/de-noe-latin.txt"

@@ -11,12 +11,15 @@
  * state — it is --section-ink (11.91:1 on white) and NEVER --section-accent.
  * The accent is for rules, markers and fills.
  *
- * WIDE COMPOSITION. At 60rem and above the chapter stands in a sticky,
- * independently scrollable left column and the chain reads beside it; below
- * that width the order is document flow. Held commentary takes a reading
- * serif at 66ch with structured lemmas, paragraphs and speaker leads, and
- * metadata beside names stays in one card-catalogue voice. Everything uses
- * the shared sheet's own tokens — no second palette lives here.
+ * WIDE COMPOSITION. At 60rem and above a compact masthead and sticky workspace
+ * bar sit over a twin-folio grid: the chapter stands in a sticky, independently
+ * scrollable left column beside the commentary chain, with Split / Scripture /
+ * Commentary layout modes and floating non-blocking supplemental panels. Below
+ * 60rem the order is document flow with a sticky Scripture / Commentary jump
+ * strip. Held commentary takes the reading serif at 66ch with structured
+ * lemmas, paragraphs and speaker leads, and metadata beside names stays in one
+ * card-catalogue voice. Everything uses the shared sheet's own tokens — no
+ * second palette lives here.
  *
  * SOLID MEANS TEXT, DASHED MEANS NOT. A fragment must never look like a
  * lead: an excerpt hangs off the chain's solid rules in the reading serif;
@@ -31,48 +34,56 @@
  * ======================================================================== */
 
 /* ---------------------------------------------------------------------------
- * The header: a compact reference, not a masthead
+ * The masthead: editorial reference and layout actions
  * ------------------------------------------------------------------------ */
 
 .catena-page .page-header {
-  margin-bottom: 0.45rem;
+  margin-bottom: 0.5rem;
 }
 
 .catena-page .page-header h1 {
-  margin-bottom: 0.1rem;
-  font-size: clamp(1.35rem, 2.8vw, 1.85rem);
+  margin: 0 0 0.15rem;
+  font-family: var(--font-display, var(--serif));
+  font-size: clamp(1.3rem, 2.5vw, 1.7rem);
+  font-weight: 500;
+  letter-spacing: 0.02em;
 }
 
 .catena-page .page-header h1::after {
-  margin-top: 0.2rem;
+  margin-top: 0.25rem;
 }
 
 .catena-page .page-header .reference-line {
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
-  gap: 0.35rem 0.65rem;
-  margin: 0.3rem 0 0;
+  gap: 0.25rem 0.6rem;
+  margin: 0.2rem 0 0;
   padding: 0;
-  font-family: var(--serif);
-  font-size: 1.25rem;
+  font-family: var(--font-display, var(--serif));
+  font-size: clamp(1.25rem, 2.3vw, 1.65rem);
   font-weight: 600;
-  line-height: 1.25;
+  line-height: 1.2;
+  letter-spacing: -0.005em;
   text-wrap: wrap;
   color: var(--ink);
 }
 
 .catena-page .page-header .reference-book {
-  font-size: 0.62em;
-  font-weight: 400;
-  letter-spacing: 0.06em;
+  font-family: var(--font-ui, var(--sans));
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.09em;
   text-transform: uppercase;
   color: var(--ink-faint);
 }
 
 .tally {
   margin: 0.2rem 0 0;
-  font-size: 0.85rem;
+  font-family: var(--font-ui, var(--sans));
+  font-size: 0.82rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-soft);
 }
 
 .tally b {
@@ -80,144 +91,380 @@
   color: var(--section-ink);
 }
 
-/* Canonical verse focus sits compactly below the main selector bar. */
-.passage-focus {
+/* Desktop layout mode switcher (hidden below 60rem). */
+.catena-page .layout-switcher {
+  display: none;
+  align-items: center;
+  border: 1px solid var(--section-line);
+  border-radius: var(--radius, 0.25rem);
+  background: var(--panel);
+  overflow: hidden;
+}
+
+.catena-page .layout-option {
+  min-height: var(--control-compact, 2.25rem);
+  padding: 0.2rem 0.65rem;
+  border: 0;
+  background: transparent;
+  color: var(--ink-soft);
+  font: 500 0.8rem var(--font-ui, var(--sans));
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.catena-page .layout-option + .layout-option {
+  border-left: 1px solid var(--section-pale);
+}
+
+.catena-page .layout-option[aria-pressed="true"] {
+  background: var(--section-row);
+  color: var(--section-ink);
+  font-weight: 600;
+}
+
+.catena-page .layout-option:hover {
+  color: var(--section-ink);
+}
+
+/* Mobile & tablet sticky Scripture / Commentary jump strip. */
+.catena-page .mobile-pane-tabs {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.35rem;
+  margin: 0 0 0.75rem;
+  padding: 0.35rem 0;
+  border-bottom: 1px solid var(--section-pale);
+  background: color-mix(in srgb, var(--page, #f8f5ef) 96%, transparent);
+  backdrop-filter: blur(6px);
+}
+
+.catena-page .mobile-pane-tabs[hidden] {
+  display: none;
+}
+
+.catena-page .mobile-pane-tab {
+  min-height: 2.75rem;
+  padding: 0.4rem 0.65rem;
+  border: 1px solid var(--section-line);
+  border-radius: var(--radius, 0.25rem);
+  background: var(--panel);
+  color: var(--ink-soft);
+  font: 600 0.84rem var(--font-ui, var(--sans));
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+}
+
+.catena-page .mobile-pane-tab[aria-pressed="true"] {
+  border-color: var(--section-accent);
+  background: var(--section-row);
+  color: var(--section-ink);
+}
+
+/* ---------------------------------------------------------------------------
+ * Unified workspace bar and supplemental discovery panel
+ * ------------------------------------------------------------------------ */
+
+.catena-page .workspace-bar {
+  margin: 0 0 0.65rem;
+}
+
+.catena-page .passage-focus {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0.4rem 0.55rem;
-  margin: 0.35rem 0 0.25rem;
+  gap: 0.4rem 0.5rem;
+  margin: 0.35rem 0 0.2rem;
   padding: 0.45rem 0;
   border-bottom: 1px solid var(--section-pale);
 }
-.passage-focus label { font-size: 0.85rem; font-weight: 600; }
-.focus-numbering { font-weight: 400; color: var(--ink-soft); }
-.passage-focus input {
+
+.catena-page .passage-focus label {
+  font-family: var(--font-ui, var(--sans));
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--section-ink);
+}
+
+.catena-page .focus-numbering {
+  font-weight: 400;
+  color: var(--ink-soft);
+}
+
+.catena-page .passage-focus input {
   width: 9rem;
   max-width: 100%;
   min-height: var(--control-compact, 2.25rem);
   padding: 0.3rem 0.55rem;
   border: 1px solid var(--hairline-strong, var(--ink-faint));
-  border-radius: var(--radius, 0.2rem);
+  border-radius: var(--radius, 0.25rem);
   color: var(--ink);
   background: var(--panel);
-  font: inherit;
+  font-family: var(--font-ui, var(--sans));
+  font-size: 0.92rem;
+  font-variant-numeric: tabular-nums;
 }
+
 .catena-page .passage-focus button,
 .catena-page .steps button {
   min-height: var(--control-compact, 2.25rem);
   padding: 0.3rem 0.7rem;
+  font-family: var(--font-ui, var(--sans));
+  font-size: 0.85rem;
 }
+
 .catena-page .field select {
   min-height: var(--control-compact, 2.25rem);
   padding: 0.35rem 0.55rem;
+  font-family: var(--font-ui, var(--sans));
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
 }
-.passage-focus p { flex-basis: 100%; margin: 0; font-size: 0.8rem; }
-#verse-help, .english-availability { color: var(--ink-soft); }
-#verse-error { color: var(--section-ink); font-weight: 600; }
-.focus-note {
+
+.catena-page .passage-focus p {
+  flex-basis: 100%;
+  margin: 0;
+  font-family: var(--font-ui, var(--sans));
+  font-size: 0.8rem;
+}
+
+.catena-page #verse-help,
+.catena-page .english-availability {
+  color: var(--ink-soft);
+}
+
+.catena-page #verse-error {
+  color: var(--section-ink);
+  font-weight: 600;
+}
+
+.catena-page .focus-note {
   margin: 0 0 0.75rem;
   padding-inline-start: 0.65rem;
   border-inline-start: 2px solid var(--section-ink);
+  font-family: var(--font-ui, var(--sans));
   font-size: 0.84rem;
 }
-.focus-chip {
+
+.catena-page .focus-chip {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: 0.35rem 0.75rem;
   margin: 0 0 0.75rem;
-  padding: 0.4rem 0.7rem;
-  border-inline-start: 2px solid var(--section-accent);
+  padding: 0.45rem 0.75rem;
+  border-inline-start: 2.5px solid var(--section-accent);
+  border-radius: 0 var(--radius, 0.25rem) var(--radius, 0.25rem) 0;
   background: var(--section-row);
+  font-family: var(--font-ui, var(--sans));
   font-size: 0.85rem;
   color: var(--section-ink);
 }
-.focus-chip .focus-clear {
+
+.catena-page .focus-chip .focus-clear {
   margin-inline-start: auto;
   min-height: var(--control-compact, 2.25rem);
   font-size: 0.82rem;
+  color: var(--section-ink);
 }
-.english-availability { margin: 0 0 0.55rem; font-size: 0.84rem; }
 
-.commentary-navigation {
+.catena-page .english-availability {
+  margin: 0 0 0.55rem;
+  font-family: var(--font-ui, var(--sans));
+  font-size: 0.83rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.catena-page .commentary-navigation {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
-  gap: 0 1rem;
-  margin: 0 0 0.25rem;
+  gap: 0.25rem 0.85rem;
+  margin: 0.2rem 0 0;
 }
-.commentary-navigation .link-button { min-height: var(--control-compact, 2.25rem); margin: 0; }
-.catena-page #commentary-finder { flex: 1 1 12rem; min-width: 0; margin: 0; }
-.catena-page #commentary-finder[open] { flex-basis: 100%; }
-.catena-page #commentary-finder > summary { border: 0; overflow-wrap: anywhere; }
-.catena-page #controls { margin-bottom: 0; padding: 0.5rem 0 0.55rem; gap: 0.55rem 0.75rem; }
-#finder-count, .finder-note {
+
+.catena-page .commentary-navigation .link-button {
+  min-height: var(--control-compact, 2.25rem);
+  margin: 0;
+  color: var(--section-ink);
+  font-family: var(--font-ui, var(--sans));
+  font-weight: 600;
+}
+
+.catena-page #commentary-finder {
+  flex: 1 1 12rem;
+  min-width: 0;
+  margin: 0;
+}
+
+.catena-page #commentary-finder[open] {
+  flex-basis: 100%;
+}
+
+.catena-page #commentary-finder > summary {
+  border: 0;
+  overflow-wrap: anywhere;
+}
+
+.catena-page #controls {
+  margin-bottom: 0;
+  padding: 0.5rem 0 0.55rem;
+  gap: 0.5rem 0.7rem;
+}
+
+.catena-page #finder-count,
+.catena-page .finder-note {
+  font-family: var(--font-ui, var(--sans));
   font-size: 0.8125rem;
   font-weight: 400;
+  font-variant-numeric: tabular-nums;
   color: var(--ink-soft);
 }
-#finder-count { margin-inline-start: 0.6em; }
-.finder-note { flex-basis: 100%; margin: 0; }
-.finder-english {
+
+.catena-page #finder-count {
+  margin-inline-start: 0.5em;
+}
+
+.catena-page .finder-note {
+  flex-basis: 100%;
+  margin: 0;
+}
+
+.catena-page .finder-english {
   display: flex;
   align-items: center;
   min-height: var(--control-compact, 2.25rem);
   gap: 0.5rem;
+  font-family: var(--font-ui, var(--sans));
+  font-size: 0.875rem;
 }
-.finder-english input { accent-color: var(--section-accent); }
 
-.paired-english {
-  margin: 0.8rem 0 0.7rem;
-  padding: 0.6rem 0.8rem;
-  border-inline-start: 2px solid var(--section-accent);
+.catena-page .finder-english input {
+  width: 1.1rem;
+  height: 1.1rem;
+  accent-color: var(--section-accent);
+}
+
+/* ---------------------------------------------------------------------------
+ * Top-mounted fragment actions & paired English
+ * ------------------------------------------------------------------------ */
+
+.catena-page [data-catena="fragment-actions"] {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 0.85rem;
+  margin: 0 0 0.65rem;
+  padding: 0.3rem 0.65rem;
+  border-radius: var(--radius, 0.25rem);
+  background: color-mix(in srgb, var(--section-accent) 6%, transparent);
+}
+
+.catena-page .fragment-jump {
+  display: inline-flex;
+  align-items: center;
+  margin: 0;
+  font-family: var(--font-ui, var(--sans));
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--section-ink);
+}
+
+.catena-page [data-catena="cross-jump"] {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--font-ui, var(--sans));
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--section-ink);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.catena-page .paired-english {
+  margin: 0 0 0.75rem;
+  padding: 0.45rem 0.75rem;
+  border: 1px solid var(--section-pale);
+  border-inline-start: 2.5px solid var(--section-accent);
+  border-radius: 0 var(--radius, 0.25rem) var(--radius, 0.25rem) 0;
   background: var(--panel);
 }
-.version-available, .version-title { color: var(--section-ink); }
-.version-available { font: 600 0.8rem var(--sans); }
-.paired-english .version-title {
+
+.catena-page .version-available,
+.catena-page .version-title {
+  color: var(--section-ink);
+}
+
+.catena-page .version-available {
+  padding: 0.05rem 0.42rem;
+  border-radius: 999px;
+  background: var(--section-row);
+  font: 600 0.74rem/1.4 var(--font-ui, var(--sans));
+}
+
+.catena-page .paired-english .version-title {
   display: block;
   width: 100%;
   min-height: var(--control-compact, 2.25rem);
   margin: 0;
-  padding: 0.35rem 0;
+  padding: 0.3rem 0;
   text-align: start;
-  font-size: 0.875rem;
+  font-family: var(--font-ui, var(--sans));
+  font-size: 0.85rem;
   font-weight: 600;
   text-decoration: none;
   border-bottom: 1px solid var(--section-wash);
 }
-.paired-english > div:last-child .version-title { border-bottom: 0; }
-.version-title::after { content: " +"; }
-.version-title[aria-expanded="true"]::after { content: " −"; }
-.english-edition { padding: 0.45rem 0 0.35rem; }
 
-/* ---------------------------------------------------------------------------
- * The chapter
- * ------------------------------------------------------------------------ */
-
-/* The anchor. Wide enough to read at and no wider; at 60rem and above it
-   takes the sticky, independently scrollable left column beside the chain. */
-.chapter {
-  width: 100%;
-  max-width: 46rem;
-  margin: 0 0 2rem;
+.catena-page .paired-english > div:last-child .version-title {
+  border-bottom: 0;
 }
 
-.chapter-body {
-  padding: 0.85rem 0 1.25rem;
-  border-block: 1px solid var(--ink-faint);
+.catena-page .version-title::after {
+  content: " +";
+}
+
+.catena-page .version-title[aria-expanded="true"]::after {
+  content: " −";
+}
+
+.catena-page .english-edition {
+  padding: 0.45rem 0 0.35rem;
+}
+
+/* ---------------------------------------------------------------------------
+ * The Scripture folio
+ * ------------------------------------------------------------------------ */
+
+.catena-page .chapter {
+  width: 100%;
+  max-width: 46rem;
+  margin: 0 0 1.75rem;
+}
+
+.catena-page [data-catena="chapter-part"] + [data-catena="chapter-part"] {
+  margin-top: 1.25rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--section-pale);
+}
+
+.catena-page .chapter-body {
+  padding: 0.75rem 0 1.1rem;
+  border-block: 1px solid var(--section-line);
 }
 
 .catena-page .passage {
   color: var(--ink);
-  font-family: var(--serif);
-  font-size: 1.04rem;
-  line-height: 1.66;
+  font-family: var(--font-text, var(--serif));
+  font-size: 1.125rem;
+  line-height: 1.68;
 }
 
 .catena-page .citation-recast {
-  margin: 0 0 0.5rem;
+  margin: 0 0 0.55rem;
+  font-family: var(--font-ui, var(--sans));
   font-size: 0.84rem;
   color: var(--ink-soft);
 }
@@ -226,28 +473,55 @@
   content: none;
 }
 
-/* Interactive verses linked to commentary. */
+/* Interactive verses linked to commentary with quiet count indicator. */
 .catena-page .verse-trigger {
   display: inline;
-  margin: 0 0.22em 0 0;
-  padding: 0 0.2em;
+  margin: 0 0.24em 0 0.04em;
+  padding: 0.04em 0.28em;
   border: 0;
   border-bottom: 1.5px solid var(--section-accent);
-  border-radius: 0.15rem;
+  border-radius: 0.2rem;
   background: var(--section-wash);
   color: var(--section-ink);
-  font-family: var(--sans);
+  font-family: var(--font-ui, var(--sans));
   font-size: 0.66em;
   font-weight: 700;
-  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+  line-height: 0;
   vertical-align: super;
+  text-decoration: none;
   cursor: pointer;
+  transition: background-color 0.14s ease, color 0.14s ease;
 }
 
-.catena-page .verse-trigger:hover,
-.catena-page .verse-focused .verse-trigger {
+.catena-page .verse[data-density="2"] > .verse-trigger {
+  border-bottom-width: 2px;
+}
+
+.catena-page .verse[data-density="3"] > .verse-trigger {
+  background: var(--section-row);
+  border-bottom-width: 2px;
+}
+
+.catena-page .verse-trigger[data-commentary-count]::after {
+  content: "·" attr(data-commentary-count);
+  margin-left: 0.14em;
+  font-size: 0.86em;
+  font-weight: 500;
+  opacity: 0.75;
+}
+
+.catena-page .verse > .verse-trigger:hover,
+.catena-page .verse[data-density] > .verse-trigger:hover,
+.catena-page .verse.verse-focused > .verse-trigger,
+.catena-page .verse[data-density].verse-focused > .verse-trigger {
   background: var(--section-accent);
   color: #fff;
+}
+
+.catena-page .verse-trigger:hover::after,
+.catena-page .verse-focused .verse-trigger::after {
+  opacity: 0.92;
 }
 
 .catena-page .verse.verse-focused {
@@ -258,150 +532,210 @@
 }
 
 .catena-page .verse.verse-active {
-  background: color-mix(in srgb, var(--section-accent) 18%, transparent);
+  background: color-mix(in srgb, var(--section-accent) 16%, transparent);
   border-radius: 0.15rem;
   box-decoration-break: clone;
   -webkit-box-decoration-break: clone;
 }
 
-.chapter-head {
+.catena-page .chapter-head {
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
   justify-content: space-between;
-  gap: 0.2rem 0.8rem;
+  gap: 0.2rem 0.75rem;
   margin: 0;
   position: relative;
 }
 
-.chapter-name {
-  font-family: var(--sans);
+.catena-page .chapter-name {
+  font-family: var(--font-display, var(--serif));
   font-weight: 600;
-  font-size: 1rem;
+  font-size: 1.15rem;
   color: var(--section-ink);
 }
 
-.chapter-count {
-  font-family: var(--sans);
+.catena-page .chapter-count {
+  font-family: var(--font-ui, var(--sans));
   font-size: 0.74rem;
+  font-variant-numeric: tabular-nums;
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--muted, var(--section-ink));
 }
 
-.chapter-body[open] > .passage {
+.catena-page .chapter-body[open] > .passage {
   margin: 0.65rem 0 0;
-  padding-top: 0.65rem;
+  padding-top: 0.7rem;
   border-top: 1px solid var(--section-pale);
 }
 
-.passage-paragraph {
-  margin: 0.8rem 0 0;
+/* Reserved 2px left edge stays inside the folio box so projected paragraph
+   breaks are never clipped by sticky overflow scrolling. */
+.catena-page .passage-paragraph {
+  margin: 0.85rem 0 0;
   border-left: 2px solid transparent;
-  padding-left: 0.7rem;
-  margin-left: -0.9rem;
+  padding-left: 0.75rem;
+  margin-left: 0;
 }
 
-.passage-paragraph:first-child {
+.catena-page .passage-paragraph:first-child {
   margin-top: 0;
 }
 
-.passage-paragraph.projected {
+.catena-page .passage-paragraph.projected {
   border-left-color: var(--section-pale);
 }
 
-.paragraph-note {
-  font-family: var(--sans);
-  font-size: 0.74rem;
-  line-height: 1.45;
+.catena-page .paragraph-note {
+  font-family: var(--font-ui, var(--sans));
+  font-size: 0.75rem;
+  line-height: 1.48;
   color: var(--ink-faint);
-  margin: 0.85rem 0 0;
-  padding-top: 0.5rem;
+  margin: 0.9rem 0 0;
+  padding-top: 0.55rem;
   border-top: 1px solid var(--section-wash);
   max-width: var(--measure);
 }
 
 /* ---------------------------------------------------------------------------
- * The chain
+ * The commentary chain
  * ------------------------------------------------------------------------ */
 
-.chain-toolbar {
+.catena-page .chain-toolbar {
+  position: relative;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0.4rem 0.75rem;
+  gap: 0.4rem 0.55rem;
   margin: 0 0 0.75rem;
 }
 
-.chain-views {
+.catena-page .chain-views {
   display: inline-flex;
   border: 1px solid var(--section-line);
-  border-radius: var(--radius, 0.2rem);
+  border-radius: var(--radius, 0.25rem);
   overflow: hidden;
+  background: var(--panel);
 }
 
-.chain-tool {
+.catena-page .chain-tool {
   min-height: var(--control-compact, 2.25rem);
-  padding: 0.25rem 0.65rem;
+  padding: 0.25rem 0.7rem;
   border: 0;
   background: var(--panel);
   color: var(--ink-soft);
-  font: 500 0.8125rem var(--sans);
+  font: 500 0.8125rem var(--font-ui, var(--sans));
   cursor: pointer;
 }
 
-.chain-views .chain-tool + .chain-tool {
+.catena-page .chain-views .chain-tool + .chain-tool {
   border-left: 1px solid var(--section-line);
 }
 
-.chain-tool[aria-pressed="true"] {
+.catena-page .chain-tool[aria-pressed="true"] {
   background: var(--section-row);
   color: var(--section-ink);
   font-weight: 600;
 }
 
-.chain-tool:hover {
+.catena-page .chain-tool:hover {
   color: var(--section-ink);
 }
 
-.chain-expand {
+.catena-page .chain-expand {
   margin-inline-start: auto;
   border: 1px solid var(--section-line);
-  border-radius: var(--radius, 0.2rem);
+  border-radius: var(--radius, 0.25rem);
 }
 
-.chain {
+.catena-page [data-catena="chain-jumps"] {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem 0.45rem;
+  margin: -0.25rem 0 0.75rem;
+}
+
+.catena-page [data-catena="jump-chip"] {
+  min-height: 2rem;
+  padding: 0.2rem 0.6rem;
+  border: 1px solid var(--section-pale);
+  border-radius: 999px;
+  background: var(--panel);
+  color: var(--section-ink);
+  font: 500 0.78rem var(--font-ui, var(--sans));
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+}
+
+.catena-page [data-catena="jump-chip"]:hover {
+  border-color: var(--section-accent);
+  background: var(--section-row);
+}
+
+.catena-page .chain {
   width: 100%;
   max-width: none;
   margin: 0;
-  padding: 0 0 0 1.25rem;
-  border-left: 1px solid var(--ink-faint);
+  padding: 0 0 0 1.15rem;
+  border-left: 1.5px solid var(--section-pale);
   list-style: none;
 }
 
-.section-heading {
-  font-family: var(--sans);
+.catena-page [data-catena="verse-divider"] {
+  margin: 1rem 0 0.2rem;
+  padding: 0.2rem 0;
+  border-bottom: 1px solid var(--section-pale);
+  font-family: var(--font-ui, var(--sans));
+  font-size: 0.75rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--section-ink);
+}
+
+.catena-page [data-catena="verse-divider"]:first-child {
+  margin-top: 0;
+}
+
+.catena-page [data-catena="verse-divider"][hidden] {
+  display: none;
+}
+
+.catena-page .section-heading {
+  font-family: var(--font-ui, var(--sans));
   font-size: 0.78rem;
   font-weight: 600;
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--section-ink);
-  margin: 0 0 0.65rem;
+  margin: 0 0 0.55rem;
   padding-bottom: 0.35rem;
   border-bottom: 1px solid var(--section-pale);
 }
 
-.author,
-.fragment {
+.catena-page .author,
+.catena-page .fragment {
   min-width: 0;
   margin: 0;
-  padding: 0.6rem 0 0.75rem;
+  padding: 0.55rem 0 0.7rem;
   border-bottom: 1px solid var(--section-pale);
+  transition: background-color 0.14s ease;
 }
 
-.fragment[hidden] { display: none; }
+.catena-page .author[data-verse-match="true"],
+.catena-page .fragment[data-verse-match="true"] {
+  background: color-mix(in srgb, var(--section-accent) 7%, transparent);
+  border-radius: var(--radius, 0.25rem);
+}
 
-.fragment-head {
+.catena-page .fragment[hidden] {
+  display: none;
+}
+
+.catena-page .fragment-head {
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
@@ -410,37 +744,37 @@
   position: relative;
 }
 
-.fragment-body[open] > .fragment-head {
-  margin-bottom: 0.55rem;
+.catena-page .fragment-body[open] > .fragment-head {
+  margin-bottom: 0.5rem;
 }
 
-.fragment-author {
-  font-family: var(--sans);
+.catena-page .fragment-author {
+  font-family: var(--font-ui, var(--sans));
   font-weight: 600;
   font-size: 0.92rem;
   color: var(--ink);
 }
 
-.fragment-work,
-.author-work {
-  font-family: var(--serif);
+.catena-page .fragment-work,
+.catena-page .author-work {
+  font-family: var(--font-text, var(--serif));
   font-style: italic;
-  font-size: 0.92rem;
+  font-size: 0.98rem;
   color: var(--ink-soft);
 }
 
-.fragment-date {
+.catena-page .fragment-date {
   margin-left: auto;
   white-space: nowrap;
 }
 
-.fragment-locator {
-  font-family: var(--sans);
+.catena-page .fragment-locator {
+  font-family: var(--font-ui, var(--sans));
   font-size: 0.8125rem;
   color: var(--ink-soft);
 }
 
-.fragment-extent {
+.catena-page .fragment-extent {
   flex-basis: auto;
 }
 
@@ -449,19 +783,19 @@
   color: var(--ink);
 }
 
-.fragment-extent .spans {
+.catena-page .fragment-extent .spans {
   color: var(--section-ink);
   font-weight: 600;
 }
 
-.fragment-language {
-  font-size: 0.75rem;
+.catena-page .fragment-language {
+  font-size: 0.74rem;
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.05em;
 }
 
-.fragment-length {
+.catena-page .fragment-length {
   white-space: nowrap;
 }
 
@@ -473,17 +807,18 @@
 .fragment-length,
 .author-date,
 .author-count {
-  font-family: var(--sans);
+  font-family: var(--font-ui, var(--sans));
   font-size: 0.8125rem;
+  font-variant-numeric: tabular-nums;
   color: var(--ink-soft);
 }
 
 /* Inside a single-work author group, the group summary already announces the
    author, work and date; keep them in the DOM for assistive technology while
    letting each fragment row lead cleanly with extent and locator. */
-.author-single-work .fragment-author,
-.author-single-work .fragment-work,
-.author-single-work:not(.author-undated) .fragment-date {
+.catena-page .author-single-work .fragment-author,
+.catena-page .author-single-work .fragment-work,
+.catena-page .author-single-work:not(.author-undated) .fragment-date {
   position: absolute;
   width: 1px;
   height: 1px;
@@ -493,35 +828,35 @@
 }
 
 /* Structured commentary prose: lemmas, paragraphs, speaker leads and notes. */
-.fragment-text {
+.catena-page .fragment-text {
   max-width: 66ch;
   margin: 0;
-  font-family: var(--serif);
-  font-size: 1rem;
-  line-height: 1.62;
+  font-family: var(--font-text, var(--serif));
+  font-size: 1.08rem;
+  line-height: 1.68;
   color: var(--ink);
   white-space: normal;
 }
 
-.fragment-text.missing {
-  font-family: var(--sans);
-  font-size: 0.85rem;
+.catena-page .fragment-text.missing {
+  font-family: var(--font-ui, var(--sans));
+  font-size: 0.86rem;
   color: var(--ink-faint);
   white-space: normal;
 }
 
-.fragment-para {
-  margin: 0 0 0.7rem;
+.catena-page .fragment-para {
+  margin: 0 0 0.75rem;
   white-space: pre-line;
 }
 
-.fragment-para:last-child {
+.catena-page .fragment-para:last-child {
   margin-bottom: 0;
 }
 
 .catena-page blockquote.fragment-lemma {
-  margin: 0.75rem 0 0.55rem;
-  padding: 0.35rem 0.75rem;
+  margin: 0.8rem 0 0.6rem;
+  padding: 0.4rem 0.8rem;
   border: 0;
   border-left: 2px solid var(--section-line);
   background: color-mix(in srgb, var(--section-accent) 5%, transparent);
@@ -538,88 +873,90 @@
   margin-top: 0.25rem;
 }
 
-.fragment-snippets > .fragment-basis {
+.catena-page .fragment-snippets > .fragment-basis {
   margin: 0.85rem 0 0.35rem;
   font-weight: 600;
   color: var(--section-ink);
 }
 
-.fragment-snippets > .fragment-basis:first-child {
+.catena-page .fragment-snippets > .fragment-basis:first-child {
   margin-top: 0;
 }
 
-.speaker-name {
-  font-family: var(--sans);
-  font-size: 0.9em;
+.catena-page .speaker-name {
+  font-family: var(--font-ui, var(--sans));
+  font-size: 0.88em;
   font-weight: 600;
   color: var(--section-ink);
 }
 
-.lemma-transition {
+.catena-page .lemma-transition {
   font-style: italic;
   color: var(--ink-soft);
 }
 
-.ed-note {
+.catena-page .ed-note {
   font-size: 0.88em;
   color: var(--ink-soft);
 }
 
-.fragment-jump {
-  display: inline-block;
-  margin: 0.45rem 0 0;
-  font-size: 0.8rem;
-  color: var(--section-ink);
+.catena-page .fragment-context {
+  margin-top: 0.9rem;
 }
 
-.fragment-context { margin-top: 0.9rem; }
-.fragment-context > summary { padding: 0.4rem 0; cursor: pointer; }
-.fragment-context[open] > summary { margin-bottom: 0.45rem; }
+.catena-page .fragment-context > summary {
+  padding: 0.4rem 0;
+  cursor: pointer;
+}
 
-.fragment-acknowledgement {
-  font-family: var(--sans);
+.catena-page .fragment-context[open] > summary {
+  margin-bottom: 0.45rem;
+}
+
+.catena-page .fragment-acknowledgement {
+  font-family: var(--font-ui, var(--sans));
   font-size: 0.78rem;
   line-height: 1.45;
   color: var(--section-ink);
-  margin: 0 0 0.55rem;
+  margin: 0 0 0.6rem;
   max-width: 66ch;
 }
 
-.fragment-apparatus {
+.catena-page .fragment-apparatus {
   margin: 0.55rem 0 0;
 }
 
-.fragment-notes > summary {
+.catena-page .fragment-notes > summary {
   min-height: 2rem;
   padding: 0.25rem 0;
-  font-family: var(--sans);
+  font-family: var(--font-ui, var(--sans));
   font-size: 0.78rem;
   color: var(--ink-faint);
 }
 
-.fragment-basis {
-  font-family: var(--sans);
+.catena-page .fragment-basis {
+  font-family: var(--font-ui, var(--sans));
   font-size: 0.78rem;
-  line-height: 1.45;
+  line-height: 1.48;
   color: var(--ink-faint);
   margin: 0.35rem 0 0;
 }
 
-.fragment-source {
-  font-family: var(--sans);
+.catena-page .fragment-source {
+  font-family: var(--font-ui, var(--sans));
   font-size: 0.76rem;
   color: var(--ink-faint);
-  margin: 0.6rem 0 0;
+  margin: 0.65rem 0 0;
   padding-top: 0.5rem;
   border-top: 1px solid var(--section-wash);
 }
 
-.fragment-source .sep::before {
+.catena-page .fragment-source .sep::before {
   content: "·";
   margin: 0 0.4rem;
 }
 
-.fragment-source .state {
+.catena-page .fragment-source .state {
   font-size: 0.72rem;
   font-weight: 600;
   text-transform: uppercase;
@@ -631,25 +968,25 @@
  * The things that are not fragments
  * ------------------------------------------------------------------------ */
 
-.aside {
+.catena-page .aside {
   max-width: var(--measure);
   margin: 2rem 0 0;
 }
 
-.aside .section-heading {
+.catena-page .aside .section-heading {
   color: var(--ink-faint);
   border-bottom-color: var(--section-wash);
 }
 
-.aside-note {
-  font-family: var(--sans);
+.catena-page .aside-note {
+  font-family: var(--font-ui, var(--sans));
   font-size: 0.82rem;
   color: var(--ink-faint);
   margin: 0 0 0.75rem;
   line-height: 1.5;
 }
 
-.lead-list {
+.catena-page .lead-list {
   margin: 0;
   padding: 0;
   list-style: none;
@@ -664,166 +1001,245 @@
   padding: 0.5rem 0;
   border-bottom: 1px dashed var(--ink-faint);
   color: var(--ink-soft);
-  font-family: var(--sans);
+  font-family: var(--font-ui, var(--sans));
   font-size: 0.875rem;
   line-height: 1.5;
 }
 
-.lead {
+.catena-page .lead {
   break-inside: avoid;
 }
 
-.lead .lead-work {
+.catena-page .lead .lead-work {
   color: var(--ink-faint);
   font-style: italic;
 }
 
-.blocked b {
+.catena-page .blocked b {
   color: var(--ink);
 }
 
-.blocked .why {
+.catena-page .blocked .why {
   display: block;
   margin-top: 0.4rem;
   color: var(--ink-faint);
 }
 
-.refusal {
+.catena-page .refusal {
   border-left: 0.2rem solid var(--notice);
   padding-left: 0.75rem;
   color: var(--notice);
   max-width: var(--measure);
 }
 
-.catena-error {
+.catena-page .catena-error {
   max-width: var(--measure);
   margin: 0 0 1.5rem;
 }
 
-.catena-error .section-heading {
+.catena-page .catena-error .section-heading {
   color: var(--notice);
   border-bottom-color: var(--notice);
 }
 
-.error-detail,
-.error-recovery {
-  font-family: var(--sans);
+.catena-page .error-detail,
+.catena-page .error-recovery {
+  font-family: var(--font-ui, var(--sans));
   font-size: 0.875rem;
   line-height: 1.5;
   color: var(--ink-soft);
   margin: 0 0 0.6rem;
 }
 
-.error-detail code {
+.catena-page .error-detail code {
   font-size: 0.85em;
   color: var(--notice);
-}
-
-/* ---------------------------------------------------------------------------
- * Narrow viewports
- * ------------------------------------------------------------------------ */
-
-@media (max-width: 40rem) {
-  .catena-page .page-action--print { max-width: 100%; white-space: normal; }
-  .catena-page .fragment-date { white-space: normal; }
-  .catena-page .passage-paragraph { margin-left: 0; padding-left: 0.55rem; }
-  .catena-page .chain { padding-left: 0.65rem; }
-  .catena-page .author-fragments { padding-left: 0.35rem; }
-  .catena-page .author-fragments .fragment {
-    border-left: 0;
-    border-bottom: 1px solid var(--section-wash);
-    padding-left: 0;
-  }
-  .catena-page .passage-focus input { flex: 1 1 8rem; width: auto; }
-  .lead-list { columns: 1; }
-}
-
-@media (max-width: 32rem) {
-  .fragment-text { font-size: 1rem; }
-
-  .catena-page .page-header .reference-line {
-    gap: 0.15rem 0.6rem;
-    font-size: 1.15rem;
-  }
-}
-
-@media (max-width: 30rem) {
-  .fragment-date { margin-left: 0; flex-basis: 100%; }
 }
 
 /* ---------------------------------------------------------------------------
  * The chain as a tree
  * ------------------------------------------------------------------------ */
 
-.author[hidden] { display: none; }
+.catena-page .author[hidden] {
+  display: none;
+}
 
-.author-head {
+.catena-page .author-head {
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
   gap: 0.2rem 0.6rem;
   position: relative;
+  border-radius: var(--radius, 0.25rem);
+  transition: background-color 0.14s ease;
 }
 
-.author-name {
-  font-family: var(--sans);
+.catena-page .author-head:hover,
+.catena-page summary.fragment-head:hover {
+  background: color-mix(in srgb, var(--section-accent) 4%, transparent);
+}
+
+.catena-page .author-name {
+  font-family: var(--font-ui, var(--sans));
   font-weight: 600;
   font-size: 1rem;
   color: var(--ink);
 }
 
-.author-date,
-.author-count {
-  letter-spacing: 0.05em;
+.catena-page .author-body[open] > .author-head .author-name {
+  color: var(--section-ink);
 }
 
-.author-count { margin-left: auto; }
+.catena-page .author-date,
+.catena-page .author-count {
+  letter-spacing: 0.03em;
+}
 
-.author-fragments {
+.catena-page .author-count {
+  margin-left: auto;
+}
+
+.catena-page .author-fragments {
   margin: 0;
   padding: 0 0 0 0.85rem;
   list-style: none;
 }
 
-.author-fragments .fragment {
+.catena-page .author-fragments .fragment {
   border: 0;
-  border-left: 1px solid var(--section-pale);
+  border-left: 1.5px solid var(--section-pale);
   padding: 0.45rem 0 0.65rem 0.85rem;
   margin: 0;
 }
 
-/* ---------------------------------------------------------------------------
- * Choosing who is read
- * ------------------------------------------------------------------------ */
-
-.author-filter {
-  display: flex;
-  flex-wrap: wrap;
-  max-width: none;
-  gap: 0.4rem 0.9rem;
-  margin: 0 0 0.85rem;
+.catena-page .author-fragments .fragment:has(> .fragment-body[open]) {
+  border-left: 2px solid var(--section-accent);
 }
 
-.author-toggle {
+/* ---------------------------------------------------------------------------
+ * Author filter panel (popover on desktop, clean disclosure on narrow)
+ * ------------------------------------------------------------------------ */
+
+.catena-page .author-filter-disclosure {
+  margin: 0;
+}
+
+.catena-page .author-filter-disclosure[open] {
+  flex-basis: 100%;
+}
+
+.catena-page .author-filter-disclosure > summary {
   display: inline-flex;
   align-items: center;
   gap: 0.45rem;
-  font-family: var(--sans);
-  font-size: 0.875rem;
+  min-height: var(--control-compact, 2.25rem);
+  padding: 0.25rem 0.65rem;
+  list-style: none;
+  border: 1px solid var(--section-line);
+  border-radius: var(--radius, 0.25rem);
+  background: var(--panel);
   color: var(--ink);
-  min-height: 2.75rem;
+  font-family: var(--font-ui, var(--sans));
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+
+.catena-page .author-filter-disclosure > summary::-webkit-details-marker {
+  display: none;
+}
+
+.catena-page .author-filter-disclosure > summary[data-hidden-count]::before {
+  content: attr(data-hidden-count);
+  padding: 0.05rem 0.4rem;
+  border-radius: 999px;
+  background: var(--section-row);
+  color: var(--section-ink);
+  font-size: 0.74rem;
+  font-weight: 600;
+}
+
+.catena-page .author-filter-disclosure > summary::after {
+  content: "+";
+  margin-left: 0.2rem;
+  color: var(--ink-soft);
+  font-size: 1.05em;
+  line-height: 1;
+}
+
+.catena-page .author-filter-disclosure[open] > summary::after {
+  content: "\2212";
+}
+
+.catena-page .author-filter {
+  display: flex;
+  flex-wrap: wrap;
+  max-width: none;
+  gap: 0.3rem 0.85rem;
+  margin: 0.45rem 0 0.25rem;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--section-pale);
+  border-radius: var(--radius, 0.25rem);
+  background: var(--panel);
+}
+
+.catena-page [data-catena="author-filter-bar"] {
+  display: flex;
+  flex-basis: 100%;
+  gap: 0.5rem;
+  padding-bottom: 0.35rem;
+  margin-bottom: 0.15rem;
+  border-bottom: 1px solid var(--section-wash);
+}
+
+.catena-page [data-catena="author-bulk"] {
+  min-height: 2rem;
+  padding: 0.15rem 0.55rem;
+  border: 1px solid var(--section-line);
+  border-radius: var(--radius, 0.25rem);
+  background: var(--panel);
+  color: var(--section-ink);
+  font: 600 0.76rem var(--font-ui, var(--sans));
   cursor: pointer;
 }
 
-.author-toggle input {
-  width: 1.15rem;
-  height: 1.15rem;
-  min-width: 1.15rem;
-  min-height: 1.15rem;
+.catena-page [data-catena="author-bulk"]:hover {
+  background: var(--section-row);
+}
+
+.catena-page [data-catena="author-item"] {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.catena-page .author-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-family: var(--font-ui, var(--sans));
+  font-size: 0.875rem;
+  color: var(--ink);
+  min-height: 2.25rem;
+  cursor: pointer;
+}
+
+.catena-page .author-toggle input {
+  width: 1.1rem;
+  height: 1.1rem;
+  min-width: 1.1rem;
+  min-height: 1.1rem;
+  accent-color: var(--section-accent);
+}
+
+.catena-page [data-catena="author-meta"] {
+  font-family: var(--font-ui, var(--sans));
+  font-size: 0.76rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-faint);
 }
 
 /* ---------------------------------------------------------------------------
- * Disclosure
+ * Disclosures
  * ------------------------------------------------------------------------ */
 
 .catena-page summary {
@@ -844,16 +1260,18 @@
   list-style: none;
 }
 
-.chapter-head::-webkit-details-marker,
-.fragment-head::-webkit-details-marker,
-.author-head::-webkit-details-marker { display: none; }
+.catena-page .chapter-head::-webkit-details-marker,
+.catena-page .fragment-head::-webkit-details-marker,
+.catena-page .author-head::-webkit-details-marker {
+  display: none;
+}
 
-.chapter-head::after,
-summary.fragment-head::after,
-.author-head::after {
+.catena-page .chapter-head::after,
+.catena-page summary.fragment-head::after,
+.catena-page .author-head::after {
   content: '';
   position: absolute;
-  right: 0.15rem;
+  right: 0.2rem;
   top: 0.85rem;
   width: 0.42rem;
   height: 0.42rem;
@@ -863,53 +1281,53 @@ summary.fragment-head::after,
   transition: transform 0.15s ease-in-out;
 }
 
-.chapter-head::after { top: 0.7rem; }
+.catena-page .chapter-head::after {
+  top: 0.75rem;
+}
 
-.chapter-body[open] > .chapter-head::after,
-.fragment-body[open] > .fragment-head::after,
-.author-body[open] > .author-head::after { transform: rotate(-135deg); }
+.catena-page .chapter-body[open] > .chapter-head::after,
+.catena-page .fragment-body[open] > .fragment-head::after,
+.catena-page .author-body[open] > .author-head::after {
+  transform: rotate(-135deg);
+}
 
 @media (prefers-reduced-motion: reduce) {
-  .chapter-head::after,
-  .fragment-head::after,
-  .author-head::after { transition: none; }
+  .catena-page .chapter-head::after,
+  .catena-page .fragment-head::after,
+  .catena-page .author-head::after,
+  .catena-page .verse-trigger,
+  .catena-page .author,
+  .catena-page .fragment {
+    transition: none;
+  }
 }
 
-/* ---------------------------------------------------------------------------
- * Wrapper disclosures
- * ------------------------------------------------------------------------ */
-
-.catena-page .controls-filter,
-.catena-page .author-filter-disclosure {
-  margin: 0 0 0.8rem;
+.catena-page .controls-filter {
+  margin: 0 0 0.5rem;
 }
 
-.catena-page details.controls-filter > summary,
-.catena-page details.author-filter-disclosure > summary {
+.catena-page details.controls-filter > summary {
   display: flex;
   align-items: center;
   min-height: var(--control-compact, 2.25rem);
   padding: 0.4rem 0;
   list-style: none;
   color: var(--ink);
-  font-family: var(--sans);
+  font-family: var(--font-ui, var(--sans));
   font-size: 0.875rem;
   font-weight: 600;
   border-block: 1px solid var(--section-pale);
 }
 
-.catena-page details.controls-filter[open] > summary,
-.catena-page details.author-filter-disclosure[open] > summary {
+.catena-page details.controls-filter[open] > summary {
   border-bottom: 0;
 }
 
-.catena-page details.controls-filter > summary::-webkit-details-marker,
-.catena-page details.author-filter-disclosure > summary::-webkit-details-marker {
+.catena-page details.controls-filter > summary::-webkit-details-marker {
   display: none;
 }
 
-.catena-page details.controls-filter > summary::after,
-.catena-page details.author-filter-disclosure > summary::after {
+.catena-page details.controls-filter > summary::after {
   content: "+";
   margin-left: auto;
   padding-left: 0.75rem;
@@ -918,36 +1336,22 @@ summary.fragment-head::after,
   line-height: 1;
 }
 
-.catena-page details.controls-filter[open] > summary::after,
-.catena-page details.author-filter-disclosure[open] > summary::after {
+.catena-page details.controls-filter[open] > summary::after {
   content: "\2212";
 }
 
-.catena-page .author-filter-disclosure {
-  margin-bottom: 0.75rem;
-}
-
 /* ---------------------------------------------------------------------------
- * The static entry
+ * The static entry and footer links
  * ------------------------------------------------------------------------ */
 
-.static-entry p {
-  font-family: var(--sans);
-  font-size: 0.9rem;
-  line-height: 1.55;
+.catena-page .static-entry p {
+  font-family: var(--font-ui, var(--sans));
+  font-size: 0.92rem;
+  line-height: 1.58;
   color: var(--ink-soft);
   max-width: var(--measure);
   margin: 0 0 0.8rem;
 }
-
-/* ---------------------------------------------------------------------------
- * The instrument: sticky chapter on the left, commentary chain beside it
- *
- * At 60rem (960px) and above the chapter takes the left column, sticky and
- * independently scrollable within the viewport so Scripture remains beside
- * long commentary chains while scrolling. Two explicit rows keep `1 / -1`
- * bounded to the real last line. Below 60rem, document flow.
- * ------------------------------------------------------------------------ */
 
 .catena-page .reading {
   width: 100%;
@@ -961,76 +1365,493 @@ summary.fragment-head::after,
   flex-wrap: wrap;
   gap: 0 1rem;
 }
+
 .catena-page .footer-entrances a {
   display: inline-flex;
   align-items: center;
   min-height: 2.75rem;
 }
 
+/* ---------------------------------------------------------------------------
+ * Narrow viewports (< 60rem): clean mobile reading & 44px touch targets
+ * ------------------------------------------------------------------------ */
+
 @media screen and (max-width: 59.9375rem) {
   .catena-page {
     --control-compact: 2.75rem;
   }
-  .catena-page .steps { flex-wrap: wrap; }
+  .catena-page .steps {
+    flex-wrap: wrap;
+  }
   .catena-page .fragment-jump,
+  .catena-page [data-catena="cross-jump"],
+  .catena-page [data-catena="jump-chip"],
+  .catena-page [data-catena="author-bulk"],
+  .catena-page .author-toggle,
   .catena-page .page-action,
   .catena-page details > summary {
     min-height: 2.75rem;
   }
+  .catena-page .chain-tool,
+  .catena-page .steps button,
+  .catena-page .passage-focus button,
+  .catena-page .mobile-pane-tab {
+    min-width: 2.75rem;
+    min-height: 2.75rem;
+  }
   .catena-page .verse-trigger {
-    display: inline-flex;
-    min-width: 1.5rem;
-    min-height: 1.5rem;
-    align-items: center;
-    justify-content: center;
-    vertical-align: text-top;
-    text-decoration: none;
+    padding: 0.08em 0.32em;
+    font-size: 0.68em;
+    line-height: 0;
+    vertical-align: super;
   }
 }
 
-@media (min-width: 60rem) {
-  #main-content.catena-page { max-width: 78rem; margin-top: 0.75rem; padding-top: 1rem; }
-  .catena-page .controls-filter { margin-bottom: 0.45rem; }
-  .catena-page details.controls-filter > summary { min-height: 1.9rem; padding: 0.2rem 0; }
-  .catena-page #controls { padding: 0.35rem 0 0.4rem; gap: 0.4rem 0.65rem; }
-  .catena-page #controls .field { flex: 1.1 1 9.5rem; }
-  .catena-page #controls .field-narrow { flex: 0 1 4.8rem; }
-  .catena-page #controls .field:has(#bible-select) { flex: 1.75 1 15.5rem; }
-  .catena-page .passage-focus { margin: 0.2rem 0 0; padding: 0.3rem 0; gap: 0.3rem 0.5rem; }
-  .catena-page .passage-focus #verse-help {
-    flex: 1 1 12rem;
-    margin-inline-start: 0.4rem;
-    font-size: 0.75rem;
-    line-height: 1.25;
+@media (max-width: 40rem) {
+  .catena-page .page-action--print {
+    max-width: 100%;
+    white-space: normal;
   }
+  .catena-page .fragment-date,
+  .catena-page .fragment-length,
+  .catena-page .chain-tool {
+    white-space: normal;
+  }
+  .catena-page .field {
+    flex: 1 1 100%;
+  }
+  .catena-page .passage {
+    font-size: 1.0625rem;
+  }
+  .catena-page .passage-paragraph {
+    margin-left: 0;
+    padding-left: 0.55rem;
+  }
+  .catena-page .chain {
+    padding-left: 0.65rem;
+  }
+  .catena-page .author-fragments {
+    padding-left: 0.35rem;
+  }
+  .catena-page .author-fragments .fragment {
+    border-left: 0;
+    border-bottom: 1px solid var(--section-wash);
+    padding-left: 0;
+  }
+  .catena-page .passage-focus input {
+    flex: 1 1 6rem;
+    width: 100%;
+    min-width: 0;
+  }
+  .catena-page .lead-list {
+    columns: 1;
+  }
+}
+
+@media (max-width: 30rem) {
+  .catena-page .fragment-date {
+    margin-left: 0;
+    flex-basis: 100%;
+  }
+}
+
+/* ---------------------------------------------------------------------------
+ * Wide twin-folio workbench (>= 60rem / 960px)
+ *
+ * At 60rem and above the chapter stands in a sticky, independently scrollable
+ * left column beside the commentary chain. Two explicit rows keep `1 / -1`
+ * bounded to the real last line. Below 60rem, document flow.
+ * ------------------------------------------------------------------------ */
+
+@media (min-width: 60rem) {
+  body:has(.catena-page) > .site-header {
+    max-width: 94rem;
+    padding: 0.55rem clamp(1rem, 2.2vw, 1.85rem);
+  }
+
+  body:has(.catena-page) .breadcrumb {
+    margin: 0 0 0.35rem;
+    font-size: 0.8rem;
+  }
+
+  #main-content.catena-page {
+    max-width: 94rem;
+    margin-top: 0.45rem;
+    padding: 0.75rem clamp(1rem, 2.2vw, 1.85rem) 2.5rem;
+  }
+
+  /* Compact single-strip masthead (~44px). */
+  .catena-page .page-header,
+  .catena-page .page-header.page-actions-host {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.25rem 0.9rem;
+    margin: 0 0 0.45rem;
+    padding: 0 0 0.4rem;
+    border-bottom: 1px solid var(--section-pale);
+  }
+
+  .catena-page .page-header h1 {
+    margin: 0;
+    font-size: 1.12rem;
+    line-height: 1.2;
+    white-space: nowrap;
+  }
+
+  .catena-page .page-header h1::after {
+    display: none;
+  }
+
+  .catena-page .page-header .page-mark {
+    float: none;
+    margin: 0 0.32em 0 0;
+    font-size: 0.88em;
+    opacity: 0.82;
+  }
+
+  .catena-page .page-header .reference-line {
+    margin: 0;
+    padding-left: 0.85rem;
+    border-left: 1px solid var(--section-pale);
+    font-size: clamp(1.25rem, 1.7vw, 1.55rem);
+  }
+
+  .catena-page .page-header .tally {
+    margin: 0;
+    font-size: 0.8rem;
+  }
+
+  .catena-page .layout-switcher {
+    display: inline-flex;
+    margin-left: auto;
+  }
+
+  .catena-page .page-header .browser-print-actions {
+    margin: 0;
+  }
+
+  .catena-page .mobile-pane-tabs {
+    display: none !important;
+  }
+
+  /* Unified sticky workspace bar (~46px at 1440px). */
+  .catena-page .workspace-bar {
+    position: sticky;
+    top: 0;
+    z-index: 25;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.35rem 0.55rem;
+    margin: 0 0 0.9rem;
+    padding: 0.4rem 0;
+    border-top: 1.5px solid var(--section-accent);
+    border-bottom: 1px solid var(--section-pale);
+    background: color-mix(in srgb, var(--page, #f8f5ef) 95%, transparent);
+    backdrop-filter: blur(8px);
+  }
+
+  .catena-page #controls-filter {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.35rem 0.5rem;
+    flex: 1 1 auto;
+    min-width: 0;
+    margin: 0;
+  }
+
+  .catena-page #controls-filter[open]::details-content {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.35rem 0.5rem;
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+
+  .catena-page #controls-filter > summary {
+    display: none;
+  }
+
+  .catena-page #controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.35rem 0.45rem;
+    padding: 0;
+    margin: 0;
+    border: 0;
+  }
+
+  .catena-page #controls .field {
+    flex: 0 1 auto;
+    flex-direction: row;
+    align-items: center;
+    gap: 0;
+  }
+
+  .catena-page #controls .field > label,
+  .catena-page #controls .field-legend,
+  .catena-page #controls .step-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  .catena-page #book-select {
+    width: auto;
+    min-width: 7.2rem;
+    max-width: 10.5rem;
+  }
+
+  .catena-page #chapter-select {
+    width: auto;
+    min-width: 3.5rem;
+  }
+
+  .catena-page #bible-select {
+    width: auto;
+    min-width: 9.5rem;
+    max-width: 13.5rem;
+  }
+
+  .catena-page #language-select {
+    width: auto;
+    min-width: 8.5rem;
+    max-width: 11.5rem;
+  }
+
+  .catena-page #controls .steps {
+    gap: 0.25rem;
+  }
+
+  .catena-page #controls .steps button {
+    min-width: 2.15rem;
+    padding: 0.25rem 0.5rem;
+  }
+
+  .catena-page .passage-focus {
+    position: relative;
+    flex-wrap: nowrap;
+    gap: 0.3rem;
+    margin: 0;
+    padding: 0 0 0 0.5rem;
+    border: 0;
+    border-left: 1px solid var(--section-pale);
+  }
+
+  .catena-page .passage-focus > label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  .catena-page .passage-focus input {
+    width: 6.8rem;
+    font-size: 0.84rem;
+  }
+
+  .catena-page .passage-focus button {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.8rem;
+    white-space: nowrap;
+  }
+
+  .catena-page .passage-focus #verse-help {
+    display: none;
+    position: absolute;
+    left: 0.5rem;
+    top: calc(100% + 0.35rem);
+    z-index: 40;
+    width: 22rem;
+    max-width: calc(100vw - 2rem);
+    padding: 0.45rem 0.65rem;
+    border: 1px solid var(--section-line);
+    border-radius: var(--radius, 0.25rem);
+    background: var(--panel);
+    box-shadow: 0 6px 18px rgba(34, 27, 46, 0.12);
+    font-size: 0.76rem;
+    line-height: 1.35;
+  }
+
+  .catena-page .passage-focus.is-focused #verse-help {
+    display: block;
+  }
+
+  .catena-page .passage-focus #verse-error:not([hidden]) {
+    position: absolute;
+    left: 0.5rem;
+    top: calc(100% + 0.35rem);
+    z-index: 42;
+    width: 24rem;
+    max-width: calc(100vw - 2rem);
+    padding: 0.45rem 0.65rem;
+    border: 1px solid var(--section-accent);
+    border-radius: var(--radius, 0.25rem);
+    background: var(--panel);
+    box-shadow: 0 6px 18px rgba(34, 27, 46, 0.14);
+    font-size: 0.78rem;
+  }
+
+  /* Orthogonal floating Find commentary popover anchored to .workspace-bar
+     so it never clips off-screen even if the bar wraps at 1024px. */
+  .catena-page .commentary-navigation {
+    flex-wrap: nowrap;
+    gap: 0.45rem;
+    margin: 0 0 0 auto;
+    padding-left: 0.5rem;
+    border-left: 1px solid var(--section-pale);
+  }
+
+  .catena-page #commentary-finder {
+    flex: 0 0 auto;
+  }
+
+  .catena-page #commentary-finder[open] {
+    flex-basis: auto;
+  }
+
+  .catena-page #commentary-finder > summary {
+    padding: 0.25rem 0.6rem;
+    border: 1px solid var(--section-line);
+    border-radius: var(--radius, 0.25rem);
+    background: var(--panel);
+    font-size: 0.8125rem;
+    white-space: nowrap;
+  }
+
+  .catena-page #commentary-finder[open] > summary {
+    border-color: var(--section-accent);
+    background: var(--section-row);
+    color: var(--section-ink);
+  }
+
+  .catena-page #commentary-finder[open] > #finder-form {
+    position: absolute;
+    top: calc(100% + 0.45rem);
+    right: 0;
+    z-index: 45;
+    width: min(26rem, 100%);
+    margin: 0;
+    padding: 0.9rem 1rem;
+    border: 1px solid var(--section-line);
+    border-top: 2.5px solid var(--section-accent);
+    border-radius: var(--radius-lg, 0.45rem);
+    background: var(--panel);
+    box-shadow: 0 14px 34px rgba(34, 27, 46, 0.15), 0 2px 6px rgba(34, 27, 46, 0.08);
+  }
+
+  .catena-page #finder-form .field {
+    flex: 1 1 100%;
+  }
+
+  .catena-page .commentary-navigation .link-button {
+    font-size: 0.8125rem;
+    white-space: nowrap;
+  }
+
+  /* Orthogonal floating Filter authors popover anchored to .chain-toolbar
+     (in-flow when auto-pinned so carried exclusions never obscure prose). */
+  .catena-page .author-filter-disclosure:not([data-pinned])[open] {
+    flex-basis: auto;
+  }
+
+  .catena-page .author-filter-disclosure:not([data-pinned])[open] > .author-filter {
+    position: absolute;
+    top: calc(100% + 0.35rem);
+    left: 0;
+    z-index: 35;
+    width: min(30rem, 100%);
+    max-height: 22rem;
+    overflow-y: auto;
+    margin: 0;
+    padding: 0.75rem 0.9rem;
+    border: 1px solid var(--section-line);
+    border-top: 2px solid var(--section-accent);
+    border-radius: var(--radius-lg, 0.45rem);
+    box-shadow: 0 12px 28px rgba(34, 27, 46, 0.14), 0 2px 6px rgba(34, 27, 46, 0.08);
+  }
+
+  /* Balanced twin-folio grid. */
   .catena-page .reading {
     display: grid;
-    grid-template-columns: minmax(19rem, 25rem) minmax(0, 44rem);
+    grid-template-columns: minmax(21rem, 43fr) minmax(0, 57fr);
     grid-template-rows: auto auto;
-    column-gap: 2rem;
+    column-gap: 2.25rem;
     align-items: start;
   }
 
-  .catena-page .reading > * { grid-column: 2; }
+  .catena-page .reading > * {
+    grid-column: 2;
+  }
 
   .catena-page .reading > .chapter {
     grid-column: 1;
     grid-row: 1 / -1;
     position: sticky;
-    top: 1rem;
+    top: var(--catena-sticky-top, 4rem);
     align-self: start;
-    max-height: calc(100vh - 2rem);
-    max-height: calc(100dvh - 2rem);
+    max-width: none;
+    max-height: calc(100vh - var(--catena-sticky-top, 4rem) - 1rem);
+    max-height: calc(100dvh - var(--catena-sticky-top, 4rem) - 1rem);
     overflow-y: auto;
     overscroll-behavior: contain;
-    padding-right: 0.75rem;
     margin-bottom: 0;
+    padding: 0.9rem 1.25rem 1.15rem;
+    border: 1px solid var(--section-pale);
+    border-radius: var(--radius-lg, 0.45rem);
+    background: var(--panel);
+    scrollbar-width: thin;
+    scrollbar-color: var(--section-pale) transparent;
+  }
+
+  .catena-page .reading > .chapter .chapter-body {
+    padding: 0;
+    border-block: 0;
   }
 
   .catena-page .reading > .catena-error,
   .catena-page .reading > .static-entry,
   .catena-page .reading > .placeholder,
-  .catena-page .reading > .error { grid-column: 1 / -1; }
+  .catena-page .reading > .error {
+    grid-column: 1 / -1;
+  }
+
+  /* Single-pane reading modes. */
+  .catena-page .reading[data-layout="scripture"],
+  .catena-page .reading[data-layout="commentary"] {
+    display: block;
+  }
+
+  .catena-page .reading[data-layout="scripture"] > .chapter {
+    position: static;
+    max-width: 44rem;
+    max-height: none;
+    overflow: visible;
+    margin: 0 auto;
+    padding: 1.25rem 1.75rem 1.5rem;
+  }
+
+  .catena-page .reading[data-layout="scripture"] > .chain-column {
+    display: none;
+  }
+
+  .catena-page .reading[data-layout="commentary"] > .chapter {
+    display: none;
+  }
+
+  .catena-page .reading[data-layout="commentary"] > .chain-column {
+    max-width: 56rem;
+    margin: 0 auto;
+  }
 }
 
 /* ---------------------------------------------------------------------------
@@ -1043,6 +1864,9 @@ summary.fragment-head::after,
   .catena-page .refusal { border-left-color: CanvasText; }
   .catena-page .verse.verse-focused,
   .catena-page .verse.verse-active { text-decoration: underline; }
+  .catena-page .layout-option[aria-pressed="true"],
+  .catena-page .chain-tool[aria-pressed="true"],
+  .catena-page .mobile-pane-tab[aria-pressed="true"] { border: 2px solid Highlight; }
 }
 
 /* ---------------------------------------------------------------------------
@@ -1052,7 +1876,10 @@ summary.fragment-head::after,
 @media print {
   .catena-page .commentary-navigation, .catena-page .paired-english,
   .catena-page .version-available, .catena-page .chain-toolbar,
-  .catena-page .focus-chip, .catena-page .fragment-jump { display: none !important; }
+  .catena-page .focus-chip, .catena-page .fragment-jump,
+  .catena-page .layout-switcher, .catena-page .mobile-pane-tabs,
+  .catena-page [data-catena="chain-jumps"],
+  .catena-page [data-catena="fragment-actions"] { display: none !important; }
   .catena-page .passage-focus { display: none; }
   .catena-page .skip-link,
   .catena-page .banner,
@@ -1065,19 +1892,33 @@ summary.fragment-head::after,
   .catena-page .fragment-snippets,
   .catena-page .error-recovery { display: none !important; }
 
+  .catena-page .workspace-bar {
+    position: static;
+    border: 0;
+    padding: 0;
+    background: none;
+  }
+
   .catena-page .reading { display: block; }
+  .catena-page .reading[data-layout="scripture"] > .chain-column,
+  .catena-page .reading[data-layout="commentary"] > .chapter { display: block !important; }
   .catena-page .chapter {
     position: static;
     max-height: none;
     overflow: visible;
-    padding-right: 0;
+    padding: 0;
+    border: 0;
+    background: none;
   }
   .catena-page .passage-paragraph { margin-left: 0; }
   .catena-page .verse-trigger { background: none; border: 0; padding: 0; }
+  .catena-page .verse-trigger::after { content: none; }
 
-  .catena-page .controls-filter { margin: 0; }
+  .catena-page .controls-filter { display: block; margin: 0; }
   .catena-page .controls-filter::details-content { content-visibility: visible; }
+  .catena-page #controls-filter::details-content { display: block; }
   .catena-page .controls {
+    display: flex;
     margin: 0 0 1rem;
     padding: 0;
     border: 0;
@@ -1087,6 +1928,15 @@ summary.fragment-head::after,
     flex-direction: row;
     align-items: baseline;
     gap: 0.4rem;
+  }
+  .catena-page .print-identity > label,
+  .catena-page #controls .field.print-identity > label {
+    position: static;
+    width: auto;
+    height: auto;
+    overflow: visible;
+    clip-path: none;
+    white-space: normal;
   }
   .catena-page .print-identity select {
     appearance: none;
@@ -1121,7 +1971,7 @@ summary.fragment-head::after,
       "canonical rendering; the page remains citable.";
     display: block;
     margin-top: 0.35rem;
-    font-family: var(--sans);
+    font-family: var(--font-ui, var(--sans));
     font-size: 0.7rem;
     color: var(--ink-faint);
   }

@@ -1,0 +1,21 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.john-chrysostom.sermones-in-genesim-octo.2026-migne-reading-room-pg54-english.sermons-1-8-4d5db47e"
+edition_id = "edition.john-chrysostom.sermones-in-genesim-octo.2026-migne-reading-room-pg54-english"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "The English translation is copyright 2026 Ramon Bongiovanni and contributors, Migne Reading Room, and is distributed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). The publisher describes its use of Claude (Anthropic) to translate from scanned pages and labels this installment provisional. https://www.mignereadingroom.org/about.html"
+source_url = "https://www.mignereadingroom.org/PG/54/mt/migne_581/"
+provenance = "The incipits and explicits were compared at all 24 boundaries in the two independent Greek deliveries and the 1859 printing. The original-language reading copy uses the Migne Reading Room Greek as its digital base. The separate English reading copy uses the English blocks published alongside that Greek. PDF page references in the passages refer to artifact.jacques-paul-migne.patrologia-graeca-volume-54.1859-paris.commons-pdf-f3aa4719; digital reference pages refer to artifact.john-chrysostom.in-genesim-nine-sermon-collection.2006-aegean.greek-pdf-5536d89a."
+retrieved = "2026-12-03"
+sha256 = "4d5db47ef8efdcd6ab31d8d0a3a008ddc01cdda35512b8681aaceb040e9539c5"
+byte_size = 125338
+indexable = true
+derived_from = "artifact.john-chrysostom.sermones-in-genesim-octo.2026-migne-reading-room-pg54-english.source-column-blocks-e800da15"
+transformation = "Join the selected blocks in the publisher’s order. Include each printed sermon title with §1. Put each numbered body section on one UTF-8 line and use the passage locus for its section number. Remove the leading presentation-only section number and join two words divided by column layout, box-wood (1.3) and unbelieving (5.1). Preserve the publisher’s wording, including its provisional machine translation. No Triptych translation was substituted."
+rights_jurisdiction = "International"
+encoding = "utf-8"
+license = "CC-BY-4.0"
+path = "src/sources/works/john-chrysostom/sermones-in-genesim-octo/editions/2026-migne-reading-room-pg54-english/artifacts/sermons-1-8-4d5db47e/eight-sermons-english.txt"

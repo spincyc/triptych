@@ -73,8 +73,19 @@ def _check_history(root, discovery):
     except ValueError as error:
         raise ValueError("publication metadata generation commit is missing or not an ancestor; "
                          "restore history and refresh publication metadata") from error
-    changed = _git(root, "log", "--full-history", "-m", "--format=", "--name-only",
-                   f"{base}..{head}", "--", *HISTORY_PATHS)
+    history = f"{base}..{head}"
+    # Walk both sides for ordinary edits (including reversions) and for paths
+    # a merge changed relative to every parent. Comparing a merge separately
+    # with each parent would misidentify source already present at generation.
+    changed = _git(root, "log", "--full-history", "--diff-merges=combined", "--no-renames",
+                   "--format=", "--name-only", history, "--", *HISTORY_PATHS)
+    if not changed:
+        # A merge can discard generated source by choosing an older parent's
+        # copy, then another merge can restore it without an ordinary edit.
+        # Check every merge descended from the generation, in either parent order.
+        merges = _git(root, "rev-list", "--ancestry-path", "--merges", history)
+        changed = any(_git(root, "diff", "--no-renames", "--name-only", base, merge,
+                           "--", *HISTORY_PATHS) for merge in merges.splitlines())
     if changed:
         raise ValueError("publication inputs changed since metadata generation; "
                          "refresh publication metadata")

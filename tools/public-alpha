@@ -323,34 +323,70 @@ WEB_BROWSER_FONT_ASSETS = {
 }
 # Explicit, rights-reviewed site-wide editorial webfonts and verbatim OFL
 # licences referenced by `release/public-alpha/assets/site.css`.
-SITE_FONT_FAMILIES = ("Libertinus Serif", "Triptych Sans", "Triptych Marks")
+SITE_FONT_FAMILIES = (
+    "Cormorant",
+    "EB Garamond",
+    "Triptych Sans",
+    "Triptych Mono",
+    "Triptych Marks",
+)
 SITE_FONT_ASSETS = {
-    "assets/fonts/libertinus-serif-regular-latin.woff2":
-        PurePosixPath("release/public-alpha/assets/fonts/libertinus-serif-regular-latin.woff2"),
-    "assets/fonts/libertinus-serif-regular-ext.woff2":
-        PurePosixPath("release/public-alpha/assets/fonts/libertinus-serif-regular-ext.woff2"),
-    "assets/fonts/libertinus-serif-italic-latin.woff2":
-        PurePosixPath("release/public-alpha/assets/fonts/libertinus-serif-italic-latin.woff2"),
-    "assets/fonts/libertinus-serif-italic-ext.woff2":
-        PurePosixPath("release/public-alpha/assets/fonts/libertinus-serif-italic-ext.woff2"),
-    "assets/fonts/libertinus-serif-semibold-latin.woff2":
-        PurePosixPath("release/public-alpha/assets/fonts/libertinus-serif-semibold-latin.woff2"),
-    "assets/fonts/libertinus-serif-semibold-ext.woff2":
-        PurePosixPath("release/public-alpha/assets/fonts/libertinus-serif-semibold-ext.woff2"),
-    "assets/fonts/libertinus-serif-bold-latin.woff2":
-        PurePosixPath("release/public-alpha/assets/fonts/libertinus-serif-bold-latin.woff2"),
-    "assets/fonts/libertinus-serif-bold-ext.woff2":
-        PurePosixPath("release/public-alpha/assets/fonts/libertinus-serif-bold-ext.woff2"),
-    "assets/fonts/triptych-sans-vf-latin.woff2":
-        PurePosixPath("release/public-alpha/assets/fonts/triptych-sans-vf-latin.woff2"),
-    "assets/fonts/triptych-sans-vf-ext.woff2":
-        PurePosixPath("release/public-alpha/assets/fonts/triptych-sans-vf-ext.woff2"),
-    "assets/fonts/triptych-marks.woff2":
-        PurePosixPath("release/public-alpha/assets/fonts/triptych-marks.woff2"),
-    "assets/fonts/OFL-Libertinus.txt":
-        PurePosixPath("release/public-alpha/assets/fonts/OFL-Libertinus.txt"),
-    "assets/fonts/OFL-Inter.txt":
-        PurePosixPath("release/public-alpha/assets/fonts/OFL-Inter.txt"),
+    "assets/fonts/cormorant-regular-latin.woff2":
+        PurePosixPath("release/public-alpha/assets/fonts/cormorant-regular-latin.woff2"),
+    "assets/fonts/cormorant-italic-latin.woff2":
+        PurePosixPath("release/public-alpha/assets/fonts/cormorant-italic-latin.woff2"),
+    "assets/fonts/cormorant-semibold-latin.woff2":
+        PurePosixPath("release/public-alpha/assets/fonts/cormorant-semibold-latin.woff2"),
+    "assets/fonts/ebgaramond-regular-latin.woff2":
+        PurePosixPath("release/public-alpha/assets/fonts/ebgaramond-regular-latin.woff2"),
+    "assets/fonts/ebgaramond-regular-ext.woff2":
+        PurePosixPath("release/public-alpha/assets/fonts/ebgaramond-regular-ext.woff2"),
+    "assets/fonts/ebgaramond-italic-latin.woff2":
+        PurePosixPath("release/public-alpha/assets/fonts/ebgaramond-italic-latin.woff2"),
+    "assets/fonts/ebgaramond-italic-ext.woff2":
+        PurePosixPath("release/public-alpha/assets/fonts/ebgaramond-italic-ext.woff2"),
+    "assets/fonts/ebgaramond-medium-latin.woff2":
+        PurePosixPath("release/public-alpha/assets/fonts/ebgaramond-medium-latin.woff2"),
+    "assets/fonts/ebgaramond-medium-ext.woff2":
+        PurePosixPath("release/public-alpha/assets/fonts/ebgaramond-medium-ext.woff2"),
+    "assets/fonts/ebgaramond-semibold-latin.woff2":
+        PurePosixPath("release/public-alpha/assets/fonts/ebgaramond-semibold-latin.woff2"),
+    "assets/fonts/ebgaramond-semibold-ext.woff2":
+        PurePosixPath("release/public-alpha/assets/fonts/ebgaramond-semibold-ext.woff2"),
+    "assets/fonts/ebgaramond-semibold-italic-latin.woff2":
+        PurePosixPath("release/public-alpha/assets/fonts/ebgaramond-semibold-italic-latin.woff2"),
+    "assets/fonts/ebgaramond-semibold-italic-ext.woff2":
+        PurePosixPath("release/public-alpha/assets/fonts/ebgaramond-semibold-italic-ext.woff2"),
+    "assets/fonts/triptych-sans-regular-latin.woff2":
+        PurePosixPath("release/public-alpha/assets/fonts/triptych-sans-regular-latin.woff2"),
+    "assets/fonts/triptych-sans-regular-ext.woff2":
+        PurePosixPath("release/public-alpha/assets/fonts/triptych-sans-regular-ext.woff2"),
+    "assets/fonts/triptych-sans-italic-latin.woff2":
+        PurePosixPath("release/public-alpha/assets/fonts/triptych-sans-italic-latin.woff2"),
+    "assets/fonts/triptych-sans-italic-ext.woff2":
+        PurePosixPath("release/public-alpha/assets/fonts/triptych-sans-italic-ext.woff2"),
+    "assets/fonts/triptych-sans-medium-latin.woff2":
+        PurePosixPath("release/public-alpha/assets/fonts/triptych-sans-medium-latin.woff2"),
+    "assets/fonts/triptych-sans-medium-ext.woff2":
+        PurePosixPath("release/public-alpha/assets/fonts/triptych-sans-medium-ext.woff2"),
+    "assets/fonts/triptych-sans-bold-latin.woff2":
+        PurePosixPath("release/public-alpha/assets/fonts/triptych-sans-bold-latin.woff2"),
+    "assets/fonts/triptych-sans-bold-ext.woff2":
+        PurePosixPath("release/public-alpha/assets/fonts/triptych-sans-bold-ext.woff2"),
+    "assets/fonts/triptych-mono-regular-latin.woff2":
+        PurePosixPath("release/public-alpha/assets/fonts/triptych-mono-regular-latin.woff2"),
+    "assets/fonts/triptych-marks-liturgical.woff2":
+        PurePosixPath("release/public-alpha/assets/fonts/triptych-marks-liturgical.woff2"),
+    "assets/fonts/triptych-marks-ornaments.woff2":
+        PurePosixPath("release/public-alpha/assets/fonts/triptych-marks-ornaments.woff2"),
+    "assets/fonts/OFL-Cormorant.txt":
+        PurePosixPath("release/public-alpha/assets/fonts/OFL-Cormorant.txt"),
+    "assets/fonts/OFL-EBGaramond.txt":
+        PurePosixPath("release/public-alpha/assets/fonts/OFL-EBGaramond.txt"),
+    "assets/fonts/OFL-AlegreyaSans.txt":
+        PurePosixPath("release/public-alpha/assets/fonts/OFL-AlegreyaSans.txt"),
+    "assets/fonts/OFL-JuliaMono.txt":
+        PurePosixPath("release/public-alpha/assets/fonts/OFL-JuliaMono.txt"),
     "assets/fonts/OFL-Junicode.txt":
         PurePosixPath("release/public-alpha/assets/fonts/OFL-Junicode.txt"),
 }
@@ -373,6 +409,8 @@ PAGE_MAP = {
     "docs/bibles.md": "docs/bibles.html",
     "docs/the-mass.md": "docs/the-mass.html",
     "docs/reading-and-commentary.md": "docs/reading-and-commentary.html",
+    "docs/papal-documents.md": "docs/papal-documents.html",
+    "docs/printing.md": "docs/printing.html",
     "library/biographies.md": "library/biographies.html",
     "library/catholic-exorcism.md": "library/catholic-exorcism.html",
     "library/curriculums.md": "library/curriculums.html",
@@ -6323,6 +6361,7 @@ def render_page(
             '<script src="' + relative_link(output_relative, "shared/catalogue-navigation.js")
             + '" defer></script>' if catalogue else ""
         ) + reader_body + body_extra,
+        declared_description=SITE_DESCRIPTION if source_relative == "README.md" else "",
         actions=actions,
     )
 

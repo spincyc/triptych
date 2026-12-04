@@ -74,10 +74,10 @@ RECOGNISED_HASH_KEYS = {
   "scripture/plan.js": ["period", "reading", "tier"],
   "scripture/track.js": ["bible", "period", "reading", "tier"],
   "sources/sources.js": [
-    "author", "category", "edition", "find", "language", "passage", "period",
+    "author", "category", "edition", "find", "language", "native", "passage", "period",
     "readable", "rights", "sort",
   ],
-  "texts/texts.js": ["author", "edition", "find", "reading", "section", "sort"],
+  "texts/texts.js": ["author", "edition", "find", "kind", "reading", "section", "sort"],
 }
 
 # Every `T.writeHash([...])` an instrument makes, in the order its keys are
@@ -90,7 +90,7 @@ WRITTEN_HASH_KEYS = {
   "law/law.js": [["canon", "par", "line", "act"]],
   "liturgy/liturgy.js": [["missal", "type", "mass", "bible", "orations"]],
   "sources/sources.js": [
-    ["edition", "passage"],
+    ["edition", "passage", "native"],
     ["author", "category", "language", "period", "rights", "readable", "find", "sort"],
   ],
   "texts/texts.js": [],
@@ -104,8 +104,8 @@ COMPUTED_HASH_WRITERS = {
   "scripture/track.js": ["hashPairs()"],
   # texts.js moved its literal into `const pairs` when the mainline
   # fragment-hygiene fix made the write conditional (an unnarrowed corpus
-  # clears the fragment instead of writing nothing); the six keys are pinned
-  # by test_the_texts_page_still_builds_its_six_pair_writer.
+  # clears the fragment instead of writing nothing); the keys are pinned
+  # by test_the_texts_page_preserves_its_filter_keys.
   "texts/texts.js": ["pairs"],
 }
 
@@ -500,6 +500,20 @@ const PROBES = {
   urlInventory() {
     const contract = require(path.join(BROWSER, 'liturgy/reader-state.js'));
     return contract.URL_INVENTORY;
+  },
+
+  /** The orthogonal reader workspace's cross-entrance Catena and Source Library links. */
+  workspaceLink(request) {
+    const workspace = require(path.join(BROWSER, 'liturgy/reader-workspace.js'));
+    const stubDoc = {
+      createElement(tag) {
+        return { tag, className: '', href: '', textContent: '', attrs: {}, setAttribute(k, v) { this.attrs[k] = v; } };
+      }
+    };
+    const node = request.kind === 'catena'
+      ? workspace.makeCatenaAnchor(stubDoc, request.ref, request.label)
+      : workspace.makeSourceAnchor(stubDoc, request.id, request.label);
+    return { href: node ? node.href : null, text: node ? node.textContent : null };
   }
 };
 
@@ -651,7 +665,7 @@ class WrittenHashKeysTest(unittest.TestCase):
         self.assertEqual(answer["literal"], calls)
         self.assertEqual(answer["computed"], COMPUTED_HASH_WRITERS.get(relative, []))
 
-  def test_the_texts_page_still_builds_its_six_pair_writer(self):
+  def test_the_texts_page_preserves_its_filter_keys(self):
     """The pinned keys survived the literal's move into `const pairs`.
 
     WEAK: derived from the source text, like RecognisedHashKeysTest, because
@@ -663,7 +677,7 @@ class WrittenHashKeysTest(unittest.TestCase):
     self.assertIsNotNone(literal, "texts.js no longer builds its `pairs` list")
     self.assertEqual(
       re.findall(r"\['([a-z]+)',", literal.group(1)),
-      ["author", "edition", "section", "reading", "sort", "find"],
+      ["author", "edition", "section", "kind", "reading", "sort", "find"],
     )
 
 
@@ -1131,7 +1145,7 @@ class CrossInstrumentLinkTest(unittest.TestCase):
     self.assertEqual(arriving, {"edition": edition, "passage": passage})
     self.assertLessEqual(set(arriving), set(hash_keys_read_by("sources/sources.js")))
     reader_side = probe(probe="writtenKeys", file="sources/sources.js")["literal"][0]
-    self.assertEqual(set(arriving), set(reader_side))
+    self.assertEqual(set(reader_side), {*arriving, "native"})
     reopened = probe(
       probe="replay", file="sources/sources.js", extract=["writeHash"], call="writeHash",
       hash=url[len("../sources/"):],
@@ -1181,6 +1195,118 @@ class CrossInstrumentLinkTest(unittest.TestCase):
     self.assertEqual(arriving_cat, {"record": "western:roman-1570"})
     self.assertLessEqual(set(arriving_cat), set(HISTORY_VIEW_HASH_KEYS["catalogue"]))
 
+  def test_liturgy_study_and_compare_link_typed_source_records_to_the_source_library(self):
+    sources_read = set(hash_keys_read_by("sources/sources.js"))
+    sources_written = set(probe(probe="writtenKeys", file="sources/sources.js")["literal"][0])
+    for record_id, expected_key in (
+      ("edition.missale-romanum.1962", "edition"),
+      ("passage.missale-romanum.1962.pentecost-collect", "passage"),
+    ):
+      with self.subTest(study_record=record_id):
+        url = probe(
+          probe="replay", file="liturgy/reader-study-view.js",
+          extract=["sourceHref"], call="sourceHref", args=[record_id],
+        )["returned"]
+        self.assertEqual(url, f"../sources/#{expected_key}={record_id}")
+        arriving = probe(probe="core", hash=url[len("../sources/"):])["read"]
+        self.assertEqual(arriving, {expected_key: record_id})
+        self.assertLessEqual(set(arriving), sources_read)
+        self.assertLessEqual(set(arriving), sources_written)
+      with self.subTest(compare_record=record_id):
+        written = probe(
+          probe="assigned", file="liturgy/reader-compare-view.js",
+          anchor="link.href =",
+          bindings={"sourceKey": expected_key + "=", "witnessMatch": ["", "", record_id]},
+        )
+        url = written["value"]
+        self.assertEqual(url, f"../sources/#{expected_key}={record_id}")
+        arriving = probe(probe="core", hash=url[len("../sources/"):])["read"]
+        self.assertEqual(arriving, {expected_key: record_id})
+        self.assertLessEqual(set(arriving), sources_read)
+        self.assertLessEqual(set(arriving), sources_written)
+    # Artifacts are not Source Library hash targets; Study declines to emit a broken link.
+    self.assertIsNone(
+      probe(
+        probe="replay", file="liturgy/reader-study-view.js",
+        extract=["sourceHref"], call="sourceHref", args=["artifact.example.scan"],
+      )["returned"]
+    )
+
+  def test_liturgy_workspace_links_scripture_to_catena_and_sources_to_the_source_library(self):
+    catena_read = set(hash_keys_read_by("catena/catena.js"))
+    catena_written = set(probe(probe="writtenKeys", file="catena/catena.js")["literal"][0])
+    catena_link = probe(
+      probe="workspaceLink", kind="catena",
+      ref={"book": "John", "chapter": 14, "verses": "23-31", "bibleId": "douay-rheims"},
+      label="John 14:23-31",
+    )
+    self.assertTrue(catena_link["href"].startswith("../catena/#"), catena_link)
+    arriving_catena = probe(probe="core", hash=catena_link["href"][len("../catena/"):])["read"]
+    self.assertEqual(
+      arriving_catena,
+      {"book": "John", "chapter": "14", "bible": "douay-rheims", "verses": "23-31"},
+    )
+    self.assertLessEqual(set(arriving_catena), catena_read)
+    self.assertLessEqual(set(arriving_catena), catena_written)
+
+    sources_read = set(hash_keys_read_by("sources/sources.js"))
+    sources_written = set(probe(probe="writtenKeys", file="sources/sources.js")["literal"][0])
+    for record_id, expected_key in (
+      ("edition.missale-romanum.1962", "edition"),
+      ("passage.lasance.1945.pentecost-collect", "passage"),
+    ):
+      with self.subTest(workspace_source=record_id):
+        source_link = probe(
+          probe="workspaceLink", kind="source", id=record_id, label="Open source",
+        )
+        self.assertEqual(source_link["href"], f"../sources/#{expected_key}={record_id}")
+        arriving_source = probe(probe="core", hash=source_link["href"][len("../sources/"):])["read"]
+        self.assertEqual(arriving_source, {expected_key: record_id})
+        self.assertLessEqual(set(arriving_source), sources_read)
+        self.assertLessEqual(set(arriving_source), sources_written)
+    self.assertIsNone(
+      probe(probe="workspaceLink", kind="source", id="artifact.example.scan", label="Open")["href"]
+    )
+
+  def test_a_native_address_round_trips_without_adding_the_selected_passage(self):
+    edition = "edition.swete.old-testament-in-greek.first1kgreek-tei-ed91552c"
+    native = "tlg0527.tlg034.1st1K-grc2/172"
+    reopened = probe(
+      probe="replay", file="sources/sources.js", extract=["writeHash"], call="writeHash",
+      bindings={
+        "open": {"edition": {"id": edition}, "at": 0, "nativeKey": native,
+                 "payload": {"passages": [{"id": "passage.fixture"}]}},
+        "state": {},
+      },
+    )
+    arriving = probe(probe="core", hash=reopened["hash"])["read"]
+    self.assertEqual(arriving, {"edition": edition, "native": native})
+
+  def test_historical_witness_links_resolve_to_edition_and_passage_in_the_source_library(self):
+    sources_read = set(hash_keys_read_by("sources/sources.js"))
+    sources_written = set(probe(probe="writtenKeys", file="sources/sources.js")["literal"][0])
+    witness = {"edition_id": "edition.missale-romanum.1570", "passage_id": "passage.mr1570.collect"}
+    expected_hash = probe(
+      probe="replay", file="shared/browser-core.js",
+      extract=["historicalPassageHash"], call="historicalPassageHash", args=[witness],
+    )["returned"]
+    for relative, expected_line in (
+      (
+        "liturgy/source-choice-controls.js",
+        "passage.href = '../sources/index.html' + root.location.search + '#' + T.historicalPassageHash(witness);",
+      ),
+      (
+        "shared/browser-core.js",
+        "text.href = '../sources/index.html' + window.location.search + '#' + historicalPassageHash(witness);",
+      ),
+    ):
+      with self.subTest(instrument=relative):
+        self.assertIn(expected_line, text_of(relative))
+        arriving = probe(probe="core", hash="#" + expected_hash)["read"]
+        self.assertEqual(arriving, {"edition": witness["edition_id"], "passage": witness["passage_id"]})
+        self.assertLessEqual(set(arriving), sources_read)
+        self.assertEqual(sources_written, {*arriving, "native"})
+
   def test_every_cross_entrance_deep_link_has_its_two_sided_contract_above(self):
     """Another link needs its own two-sided test; this catches its arrival.
 
@@ -1199,6 +1325,11 @@ class CrossInstrumentLinkTest(unittest.TestCase):
       "history/history.js",
       "liturgy/day.js",
       "liturgy/propers-reader.js",
+      "liturgy/reader-compare-view.js",
+      "liturgy/reader-workspace.js",
+      "liturgy/reader-workspace.js",
+      "liturgy/source-choice-controls.js",
+      "shared/browser-core.js",
       "sources/sources.js",
       "sources/sources.js",
       "sources/sources.js",

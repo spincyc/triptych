@@ -1,0 +1,21 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20.sophia-latin-ea605b19"
+edition_id = "edition.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20"
+artifact_type = "text-extract"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_jurisdiction = "International"
+license = "CC-BY-SA-4.0"
+rights_basis = "University of Leipzig and Digital Divide Data, 2015. The XML expressly licenses the digital edition under CC BY-SA 4.0. Sophia Scriptura’s corrected Latin also identifies CC BY-SA 4.0. The proofread Latin adaptation retains that license. https://creativecommons.org/licenses/by-sa/4.0/"
+source_url = "https://sophiascriptura.com/data/idx/text/gaudentius-tractatus.json"
+provenance = "The publisher’s corrected Latin in the twelve linked reading batches. Its declared source is the University of Leipzig transcription of PL 20. The identical book-level JSON and displayed paragraphs are checked with whitespace normalization."
+retrieved = "2026-12-03"
+sha256 = "ea605b19cc516aa440031a5fa01ea97371f22ff3aed7e0bf48828628cba32c37"
+byte_size = 270852
+path = "src/sources/works/gaudentius-of-brescia/tractatus/editions/2015-leipzig-migne-pl-20/artifacts/sophia-latin-ea605b19/publisher-latin.txt"
+encoding = "utf-8"
+indexable = false
+derived_from = "artifact.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20.tei-e70927cd"
+transformation = "Extract the publisher’s Latin only, one natural tractate per line. Preserve the publisher’s corrupted readings and missing ending in this intermediate artifact."

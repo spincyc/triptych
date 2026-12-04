@@ -1,0 +1,21 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.ambrose.de-interpellatione-iob-et-david.2014-leipzig-schenkl-csel-32-2.print-sections-2a73f947"
+edition_id = "edition.ambrose.de-interpellatione-iob-et-david.2014-leipzig-schenkl-csel-32-2"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_jurisdiction = "International"
+license = "CC-BY-SA-4.0"
+rights_basis = "Jouve supplied OCR, correction and encoding for the University of Leipzig digital edition in 2014. The TEI header licenses this digital text under CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/. The print-collated adaptation carries the same license. Karl Schenkl’s 1897 print is public domain."
+source_url = "https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0022/stoa032/stoa0022.stoa032.opp-lat1.xml"
+provenance = "Full running text, checked against artifact.ambrose.opera-csel-32-2.1897-schenkl.harvard-google-pdf-924ff27b, printed pp. 211–296. https://archive.org/details/corpusscriptoru13wiengoog/page/n269/mode/1up https://archive.org/details/corpusscriptoru13wiengoog/page/n354/mode/1up An independent New York Public Library copy supplies the obscured portions of printed p. 246. https://archive.org/download/corpusscriptoru24wiengoog/page/n330.jpg?scale=8"
+retrieved = "2026-12-03"
+sha256 = "2a73f94711b8db7f944dd4a4389fbde27458eb5da64a4fc7c67b768e38bb15c7"
+byte_size = 117870
+path = "src/sources/works/ambrose/de-interpellatione-iob-et-david/editions/2014-leipzig-schenkl-csel-32-2/artifacts/print-sections-2a73f947/de-interpellatione-latin.txt"
+encoding = "utf-8"
+indexable = true
+transformation = "Remove critical apparatus, titles, marginal section numerals and running heads. Normalize whitespace, join print line divisions, restore eight displaced section starts and correct printing and OCR discrepancies against print. Retain the edition’s angle brackets, lacunae and Greek words."
+derived_from = "artifact.ambrose.de-interpellatione-iob-et-david.2014-leipzig-schenkl-csel-32-2.tei-ed697e1f"
