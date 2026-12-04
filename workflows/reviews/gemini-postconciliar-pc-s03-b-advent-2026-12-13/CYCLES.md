@@ -119,7 +119,7 @@ the workflow packet's declared `high` or `xhigh` requirement);
    JSON pointers in `redaction-receipt.json` (schema 6), deterministically
    reproduced via `--output` (`diff -ru` zero differences), and verified free of
    private machine-path or username strings.
-2. **Reconciliation with `origin/main` (`c43a56d0ef`, `976ebf3fad`, and `64122a8c29`):** Merged
+2. **Reconciliation with `origin/main` (`c43a56d0ef`, `976ebf3fad`, `64122a8c29`, and `ad9c8a2879`):** Merged
    `origin/main` into `feature/triptych/propers` at `c43a56d0ef`
    (`c6e1e6e321`, including GPT's postconciliar Third Sunday of Advent Year B,
    Claude's 1962 Third Sunday of Advent, `3270cc8813` catalog reorganization,
@@ -128,14 +128,21 @@ the workflow packet's declared `high` or `xhigh` requirement);
    (`dbfebd5d7e`, including GPT's postconciliar Fourth Sunday of Advent Year B,
    `872e09a2b0` classifying `owner.theology.mariology.magnificat-icon` as
    `artwork-source-owner` in `tools/source-inventory`, chronology/web-edition
-   table updates, and the live Advent deployment records), and at `64122a8c29`
+   table updates, and the live Advent deployment records), at `64122a8c29`
    (`c7daf6213b`, PR #2 Catena Omnia expansion and editorial typography/Missal
-   reader overhaul). Preserved all provider authorizations in
-   `guidance/liturgy/propers-production-plan.md`, all provider links and
-   canonical markers in `library/novus-ordo-liturgy.md`, and all Catena edges
-   (including Gemini `pc-s03-b`'s three Chrysostom First Thessalonians edges) in
-   `src/sources/commentary/fragment-loci.yaml`. Regenerated
-   `research/chronology.toml`, `research/chronology-annotations.tex`,
+   reader overhaul), and at `ad9c8a2879` (`6bef24c626`, PR #3 Catena through
+   Mark), restoring `"expires_at": null` on `perpetual-public-repository-2026`
+   in `release/public-alpha.json` (dropped in `902b26eb58`) and aligning
+   `artifact.ambrose.de-paradiso.2026-sabbatismus-english.bilingual-epub-515a13ec`
+   to `storage = "remote"` (matching its paired Latin edition, since `.epub`
+   binaries are gitignored and it was absent from `artifact-delivery.json` in
+   `00387e7419`) so `tools/source-library validate`, `tools/public-alpha check`,
+   and `make public-site` pass cleanly. Preserved all
+   provider authorizations in `guidance/liturgy/propers-production-plan.md`, all
+   provider links and canonical markers in `library/novus-ordo-liturgy.md`, and
+   all Catena edges (including Gemini `pc-s03-b`'s three Chrysostom First
+   Thessalonians edges) in `src/sources/commentary/fragment-loci.yaml`.
+   Regenerated `research/chronology.toml`, `research/chronology-annotations.tex`,
    `research/chronology-table.tex`, and `generated/scriptural-date-location.tex`
    against `main`'s updated chronology corpus (15 generated orientation rows,
    resolving `RES-005` on `Phil. 4:4–5` while leaving all reviewed authored prose
