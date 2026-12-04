@@ -108,6 +108,61 @@ def review_digest(units, by_unit, edges, artifact_sha256):
     return hashlib.sha256(raw).hexdigest()
 
 
+def volume_assignments(root, row, library, units):
+    """Check the ordered source volumes and their complete partition of the unit roster."""
+    volumes = row["volumes"]
+    if not isinstance(volumes, list) or len(volumes) < 2:
+        raise ValueError("a multi-volume expression requires at least two volumes")
+    if not all(isinstance(v, dict) and set(v) == {"artifact_id", "sha256", "units"} for v in volumes):
+        raise ValueError("each source volume needs its artifact, checksum and units")
+    if (volumes[0]["artifact_id"], volumes[0]["sha256"]) != (row["artifact_id"], row["sha256"]):
+        raise ValueError("first volume differs from the primary expression artifact")
+    assignments = {}
+    seen = set()
+    for volume in volumes:
+        aid = volume["artifact_id"]
+        if aid in seen or aid not in library["artifacts"]:
+            raise ValueError(f"unknown or repeated source volume {aid}")
+        seen.add(aid)
+        record = read_toml(root / library["artifacts"][aid]["path"])
+        checksum = volume["sha256"]
+        if (record["edition_id"] != row["edition_id"] or record["sha256"] != checksum
+                or not re.fullmatch("[0-9a-f]{64}", checksum)):
+            raise ValueError(f"{aid}: foreign source volume or stale checksum")
+        if record["storage"] == "tracked":
+            with (root / record["path"]).open("rb") as source:
+                if hashlib.file_digest(source, "sha256").hexdigest() != checksum:
+                    raise ValueError(f"{aid}: tracked volume bytes differ")
+        elif not record.get("retrieved") or not record.get("source_url"):
+            raise ValueError(f"{aid}: off-tree volume has no recorded retrieval and source")
+        labels = distinct_strings(volume["units"], f"{aid} units")
+        if not labels or any(label in assignments for label in labels):
+            raise ValueError(f"{aid}: empty or overlapping source volume")
+        assignments.update(dict.fromkeys(labels, aid))
+    if list(assignments) != units:
+        raise ValueError("volume assignments must cover the complete unit roster in its declared order")
+    return assignments
+
+
+def passage_uses_volume(root, record, library, expected):
+    """Follow the passage's own segment and local derivative chain to its volume."""
+    if record.get("segment_id"):
+        segment = read_toml(root / library["segments"][record["segment_id"]]["path"])
+        artifact = segment["artifact_id"]
+    else:
+        artifact = record.get("artifact_id")
+    seen = set()
+    while artifact in library["artifacts"] and artifact not in seen:
+        if artifact == expected:
+            return True
+        seen.add(artifact)
+        parent = read_toml(root / library["artifacts"][artifact]["path"])
+        if parent["edition_id"] != record["edition_id"]:
+            return False
+        artifact = parent.get("derived_from")
+    return False
+
+
 def reviewed_constituents(root, work_id, library, containers, scope):
     """Resolve named scholarly constituents against their responsible source authors."""
     matches = [entry for entry in containers if entry.get("id") == work_id]
@@ -172,6 +227,8 @@ def expression_progress(root, row, library, edges, non_exegetical, native_review
             or not (set(reviewed) | set(gaps) | set(bindings)) <= set(units)
             or set(reviewed) & set(gaps) or any(not message.strip() for message in gaps.values())):
         raise ValueError(f"{eid}: invalid unit roster, binding, review or gap")
+    volumes = volume_assignments(root, row, library, units) if "volumes" in row else {}
+    volume_passages = {}
     anthology = row.get("review_constituents", False)
     if not isinstance(anthology, bool):
         raise ValueError(f"{eid}: review_constituents must be boolean")
@@ -228,6 +285,8 @@ def expression_progress(root, row, library, edges, non_exegetical, native_review
             evidence[pid] = finding
         else:
             continue
+        if volumes:
+            volume_passages[pid] = record
         passages[pid] = passage_sha
         by_locus[record["locus"]].append(pid)
     by_unit = {}
@@ -235,6 +294,8 @@ def expression_progress(root, row, library, edges, non_exegetical, native_review
         pids = distinct_strings(bindings.get(unit, by_locus[unit]), f"{eid} {unit}")
         if any(pid not in passages for pid in pids):
             raise ValueError(f"{eid}: {unit} binds a passage without reviewed text and an admitted edge or pinned disposition")
+        if volumes and any(not passage_uses_volume(root, volume_passages[pid], library, volumes[unit]) for pid in pids):
+            raise ValueError(f"{eid}: {unit} binds a passage outside its declared source volume")
         by_unit[unit] = [(pid, passages[pid]) for pid in sorted(pids)]
     if any(not by_unit[unit] for unit in reviewed):
         raise ValueError(f"{eid}: reviewed unit lacks inspected text and a verified disposition")
@@ -243,7 +304,7 @@ def expression_progress(root, row, library, edges, non_exegetical, native_review
         if unassigned:
             raise ValueError(f"{eid}: reviewed roster omits edition passage(s) {sorted(unassigned)}")
     if reviewed or "review_sha256" in row:
-        expected = review_digest(reviewed, by_unit, evidence, digest)
+        expected = review_digest(reviewed, by_unit, evidence, row["volumes"] if volumes else digest)
         if not reviewed or expected != row.get("review_sha256"):
             raise ValueError(f"{eid}: stale unit review checksum; current evidence for the declared reviewed units: {expected}")
     pending = [u for u in units if u not in reviewed and u not in gaps]
@@ -252,6 +313,7 @@ def expression_progress(root, row, library, edges, non_exegetical, native_review
         "language": edition["language"], "storage": manifest["storage"],
         "source": manifest.get("source_url") or manifest.get("path"),
         "segment_id": row.get("segment_id"), "unit_basis": row.get("unit_basis"),
+        **({"volumes": row["volumes"]} if volumes else {}),
         "units": units, "admitted": {u: [pid for pid, _ in ids if pid in edges] for u, ids in by_unit.items() if any(p in edges for p, _ in ids)},
         "native_admitted": {u: [native_reviews[pid] for pid, _ in ids if pid in native_reviews]
                             for u, ids in by_unit.items() if any(p in native_reviews for p, _ in ids)},
@@ -699,6 +761,8 @@ def render(payload, *, focused):
                     print(f"  {lead['next_action']}")
             for exp in row["expressions"]:
                 print(f"  {exp['role']} ({exp['language']}, {exp['storage']}): {exp['state']}, {exp['source']}")
+                for number, volume in enumerate(exp.get("volumes", []), 1):
+                    print(f"  volume {number}: {volume['artifact_id']} ({volume['units'][0]} through {volume['units'][-1]})")
                 if exp["units"]:
                     print(f"  {len(exp['reviewed'])}/{len(exp['units'])} units signed off; next: {', '.join(exp['pending'][:5]) or 'none'}")
                 if exp.get("attribution_held"):

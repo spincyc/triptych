@@ -150,6 +150,40 @@ class TestExpression(unittest.TestCase):
         by_unit = {"1": [(self.passage, self.sha[self.passage])], "preface": [(self.preface, self.sha[self.preface])]}
         self.row["review_sha256"] = queue.review_digest(units, by_unit, {**self.edge, **self.non}, self.row["sha256"])
 
+    def test_multi_volume_receipt_checks_bytes_unit_partition_and_passage_ownership(self):
+        other = self.root / "second.txt"
+        other.write_text("The second volume.")
+        second_sha = hashlib.sha256(other.read_bytes()).hexdigest()
+        (self.root / "second.toml").write_text(
+            f'edition_id="edition.a"\nstorage="tracked"\nsha256="{second_sha}"\npath="second.txt"\n')
+        self.library["artifacts"]["artifact.b"] = {"path": "second.toml"}
+        for unit, aid, pid in [("1", "artifact.a", self.passage), ("preface", "artifact.b", self.preface)]:
+            name = self.root / "passages" / (unit + ".toml")
+            name.write_text(name.read_text() + f'artifact_id="{aid}"\n')
+            self.sha[pid] = hashlib.sha256(name.read_bytes()).hexdigest()
+        self.non[self.preface]["passage_sha256"] = self.sha[self.preface]
+        self.row["units"] = self.row["reviewed"] = ["1", "preface"]
+        self.row["volumes"] = [
+            {"artifact_id": "artifact.a", "sha256": self.row["sha256"], "units": ["1"]},
+            {"artifact_id": "artifact.b", "sha256": second_sha, "units": ["preface"]}]
+        by_unit = {"1": [(self.passage, self.sha[self.passage])], "preface": [(self.preface, self.sha[self.preface])]}
+        self.row["review_sha256"] = queue.review_digest(
+            self.row["reviewed"], by_unit, {**self.edge, **self.non}, self.row["volumes"])
+        def read():
+            return queue.expression_progress(self.root, self.row, self.library, self.edge, self.non)
+        self.assertEqual(read()["volumes"], self.row["volumes"])
+        self.row["volumes"][1]["units"] = ["1"]
+        with self.assertRaisesRegex(ValueError, "overlapping"):
+            read()
+        self.row["volumes"][1]["units"] = ["preface"]
+        self.row["bindings"] = {"1": [self.preface]}
+        with self.assertRaisesRegex(ValueError, "outside its declared source volume"):
+            read()
+        self.row.pop("bindings")
+        other.write_text("Changed second volume.")
+        with self.assertRaisesRegex(ValueError, "volume bytes differ"):
+            read()
+
     def test_anthology_credits_the_constituent_and_separates_unresolved_authorship(self):
         container = self.root / "work.toml"
         container.write_text('id="work.a"')
