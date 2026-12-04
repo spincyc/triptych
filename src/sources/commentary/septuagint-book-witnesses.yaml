@@ -11,6 +11,129 @@ schema: 1
 fragment_register: src/sources/commentary/fragment-loci.yaml
 harvest_register: src/sources/commentary/book-commentary-audit.yaml
 witnesses:
+  ambrose-paradiso-schenkl:
+    author: Ambrose of Milan
+    title: De paradiso
+    edition: University of Leipzig, 2014. CSEL 32.1, pp. 263–336, edited by Karl Schenkl. The first fascicle appeared in
+      1896; the bound volume appeared in 1897. https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0022/stoa042/stoa0022.stoa042.opp-lat1.xml
+    work_id: work.ambrose.de-paradiso
+    edition_id: edition.ambrose.de-paradiso.2014-leipzig-schenkl
+    artifact_id: artifact.ambrose.de-paradiso.2014-leipzig-schenkl.lemma-and-sections-6a1aac1e
+    language: la
+    url: https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0022/stoa042/stoa0022.stoa042.opp-lat1.xml
+    rights: Jouve prepared the transcription and encoding for the University of Leipzig, 2014. The edition grants CC BY-SA
+      4.0. The print-collated reading retains that licence. https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0022/stoa042/stoa0022.stoa042.opp-lat1.xml
+      https://creativecommons.org/licenses/by-sa/4.0/
+    tradition: Ambrose interprets the wording of Greek Genesis and Isaiah. Print-collated Latin of Schenkl’s edition. The
+      unmodified TEI and the two print issues are separately registered.
+  ambrose-paradiso-savage-1961:
+    author: Ambrose of Milan
+    title: De paradiso
+    edition: Fathers of the Church, Inc., New York, 1961. The Fathers of the Church, a new translation, volume 42. https://archive.org/download/fathersofthechur027571mbp/fathersofthechur027571mbp.pdf
+    work_id: work.ambrose.de-paradiso
+    edition_id: edition.ambrose.de-paradiso.1961-savage
+    artifact_id: artifact.ambrose.de-paradiso.1961-savage.running-text-71ec353c
+    language: en
+    url: https://archive.org/download/fathersofthechur027571mbp/fathersofthechur027571mbp.pdf
+    rights: This 1961 New York printing is in the public domain in the United States for lack of renewal. The volume’s
+      rights-search-d6a91236 artifact records the independent Stanford and US Copyright Office searches and their controls.
+      https://publicrecords.copyright.gov/detailed-record/voyager_13313939 https://exhibits.stanford.edu/copyrightrenewals
+    tradition: Ambrose interprets the wording of Greek Genesis and Isaiah. Retain the 77 numbered sections of the 1961
+      translation, the ornamental opening and the print readings checked on the page images. Normalize quotation typography,
+      including the electronic comparator’s marked quotations, whitespace, and running section labels. The registered volume
+      preserves the original typography and the translator’s footnotes.
+  ambrose-paradiso-hcf-chatgpt:
+    author: Ambrose of Milan
+    title: De paradiso
+    edition: Historical Christian Faith, publication of 26 February 2024. The publisher credits ChatGPT and gives no model
+      version. Its later HTML layout retains the wording of the translation in all 92 units, before its replacement with
+      the Savage translation. https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/4981c707c301134f9fe6a0d0e8431dea640fd731/Ambrose%20of%20Milan/On%20Paradise.html
+    work_id: work.ambrose.de-paradiso
+    edition_id: edition.ambrose.de-paradiso.2024-historical-christian-faith-chatgpt
+    artifact_id: artifact.ambrose.de-paradiso.2024-historical-christian-faith-chatgpt.chapter-paragraphs-4a51ecad
+    language: en
+    url: https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/4981c707c301134f9fe6a0d0e8431dea640fd731/Ambrose%20of%20Milan/On%20Paradise.html
+    rights: The publisher states that the works in its repository are in the public domain. Its source is the public-domain
+      Latin of Ambrose in Patrologia Latina 14. https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/7ba211908a8452ec0288c62f9391edd2b41793e8/README.md
+    tradition: Ambrose interprets the wording of Greek Genesis and Isaiah. Full readable chapter arguments and numbered
+      paragraphs in publisher order.
+  ambrose-paradiso-hcf-latin:
+    author: Ambrose of Milan
+    title: De paradiso
+    edition: Historical Christian Faith, publication of 26 February 2024. The publisher credits Catholic Library and the
+      Migne editors for the Latin transcription. https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/4981c707c301134f9fe6a0d0e8431dea640fd731/Ambrose%20of%20Milan/Latin/On%20Paradise%20LATIN.html
+    work_id: work.ambrose.de-paradiso
+    edition_id: edition.ambrose.de-paradiso.2024-historical-christian-faith-migne-latin
+    artifact_id: artifact.ambrose.de-paradiso.2024-historical-christian-faith-migne-latin.chapter-paragraphs-af299890
+    language: la
+    url: https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/4981c707c301134f9fe6a0d0e8431dea640fd731/Ambrose%20of%20Milan/Latin/On%20Paradise%20LATIN.html
+    rights: The publisher states that the works in its repository are in the public domain. Its source is the public-domain
+      Latin of Ambrose in Patrologia Latina 14. https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/7ba211908a8452ec0288c62f9391edd2b41793e8/README.md
+    tradition: Ambrose interprets the wording of Greek Genesis and Isaiah. Full readable chapter arguments and numbered
+      paragraphs in publisher order.
+  ambrose-paradiso-hcf-savage:
+    author: Ambrose of Milan
+    title: De paradiso
+    edition: Historical Christian Faith, November 2026 electronic revision of John J. Savage’s 1961 translation, with the
+      publisher’s correction of misprints. https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/7ba211908a8452ec0288c62f9391edd2b41793e8/Ambrose%20of%20Milan/On%20Paradise.html
+    work_id: work.ambrose.de-paradiso
+    edition_id: edition.ambrose.de-paradiso.2026-historical-christian-faith-savage
+    artifact_id: artifact.ambrose.de-paradiso.2026-historical-christian-faith-savage.running-text-659e4e03
+    language: en
+    url: https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/7ba211908a8452ec0288c62f9391edd2b41793e8/Ambrose%20of%20Milan/On%20Paradise.html
+    rights: Savage’s 1961 printing lacks US renewal as documented in its registered parent volume. Historical Christian
+      Faith identifies the source and releases its repository texts in the public domain. The named November revision corrects
+      misprints. https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/7ba211908a8452ec0288c62f9391edd2b41793e8/Ambrose%20of%20Milan/On%20Paradise.html
+      https://github.com/HistoricalChristianFaith/Writings-Database
+    tradition: Ambrose interprets the wording of Greek Genesis and Isaiah. Keep the full revised reading of each of the
+      77 sections, with the publisher’s editorial wording. Represent marked quotations with quotation marks in plain text.
+      Retain the separate source artifact with original typography and notes.
+  ambrose-paradiso-sabbatismus-en:
+    author: Ambrose of Milan
+    title: De paradiso
+    edition: Sabbatismus, Inversiones San Juan Diego. Published bilingual edition of Ambrose’s De paradiso. The EPUB package
+      records 9 September 2026 as its modification date. https://www.sabbatismus.com/en/san-ambrosio-de-milan/de-paradiso/
+    work_id: work.ambrose.de-paradiso
+    edition_id: edition.ambrose.de-paradiso.2026-sabbatismus-english
+    artifact_id: artifact.ambrose.de-paradiso.2026-sabbatismus-english.parallel-paragraphs-81ad1239
+    language: en
+    url: https://www.sabbatismus.com/content/books/de-paradiso-ambrosio/de-paradiso-ambrosio-bi-en.epub
+    rights: Inversiones San Juan Diego (Sabbatismus) identifies Ambrose’s Latin as public domain and licenses the translation
+      and alignment under CC BY-SA 4.0. The title leaf and the EPUB package both identify the publisher. https://www.sabbatismus.com/en/san-ambrosio-de-milan/de-paradiso/
+      https://creativecommons.org/licenses/by-sa/4.0/
+    tradition: Ambrose interprets the wording of Greek Genesis and Isaiah. Bilingual publisher EPUB, 16 contents entries.
+      Each line follows one publisher paragraph. Four paragraphs of editorial notice and fifteen chapter arguments are
+      preserved with their own locators.
+  ambrose-paradiso-sabbatismus-la:
+    author: Ambrose of Milan
+    title: De paradiso
+    edition: Sabbatismus, Inversiones San Juan Diego. Published bilingual edition of Ambrose’s De paradiso. The EPUB package
+      records 9 September 2026 as its modification date. https://www.sabbatismus.com/en/san-ambrosio-de-milan/de-paradiso/
+    work_id: work.ambrose.de-paradiso
+    edition_id: edition.ambrose.de-paradiso.2026-sabbatismus-latin
+    artifact_id: artifact.ambrose.de-paradiso.2026-sabbatismus-latin.parallel-paragraphs-ab48361b
+    language: la
+    url: https://www.sabbatismus.com/content/books/de-paradiso-ambrosio/de-paradiso-ambrosio-bi-en.epub
+    rights: Inversiones San Juan Diego (Sabbatismus) identifies Ambrose’s Latin as public domain and licenses the translation
+      and alignment under CC BY-SA 4.0. The title leaf and the EPUB package both identify the publisher. https://www.sabbatismus.com/en/san-ambrosio-de-milan/de-paradiso/
+      https://creativecommons.org/licenses/by-sa/4.0/
+    tradition: Ambrose interprets the wording of Greek Genesis and Isaiah. Bilingual publisher EPUB, 16 contents entries.
+      Each line follows one publisher paragraph. Four paragraphs of editorial notice and fifteen chapter arguments are
+      preserved with their own locators.
+  ambrose-paradiso-sophia:
+    author: Ambrose of Milan
+    title: De paradiso
+    edition: Sophia Scriptura, 2026. The English translation accompanies the publisher’s electronic Latin formed from Schenkl’s
+      CSEL 32.1. https://sophiascriptura.com/fathers/ambrose-paradiso/
+    work_id: work.ambrose.de-paradiso
+    edition_id: edition.ambrose.de-paradiso.2026-sophia-scriptura-claude
+    artifact_id: artifact.ambrose.de-paradiso.2026-sophia-scriptura-claude.sections-1-77-7f0cd059
+    language: en
+    url: https://sophiascriptura.com/data/idx/text/ambrose-paradiso.json
+    rights: Sophia Scriptura dedicates its translations, notes and data to the public domain under CC0 1.0. This reading
+      contains the publisher’s English. https://sophiascriptura.com/fathers/ambrose-paradiso/ https://creativecommons.org/publicdomain/zero/1.0/
+    tradition: Ambrose interprets the wording of Greek Genesis and Isaiah. Complete English series, checked against each
+      section in the publisher’s JSON and its four published bilingual reading pages.
   alcuin-questions-genesis-latin:
     author: Alcuin of York
     title: Interrogationes et responsiones in Genesim
@@ -848,6 +971,46 @@ witnesses:
 books:
   Gen:
     witnesses:
+    - id: ambrose-paradiso-schenkl
+      status: text-inspected
+      locator: Section 26, Genesis 2:16–17
+      url: https://archive.org/download/csel-32-1/AMBROSIUS%20CSEL%2032%2C%201%20%281897%29.pdf#page=373
+      evidence: The change from singular permission to plural prohibition is explicitly compared.
+    - id: ambrose-paradiso-savage-1961
+      status: text-inspected
+      locator: Section 26, Genesis 2:16–17
+      url: https://archive.org/download/fathersofthechur027571mbp/fathersofthechur027571mbp.pdf#page=320
+      evidence: The change from singular permission to plural prohibition is explicitly compared.
+    - id: ambrose-paradiso-hcf-chatgpt
+      status: text-inspected
+      locator: Section 26, Genesis 2:16–17
+      url: https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/4981c707c301134f9fe6a0d0e8431dea640fd731/Ambrose%20of%20Milan/On%20Paradise.html#tocuniq7
+      evidence: The change from singular permission to plural prohibition is explicitly compared.
+    - id: ambrose-paradiso-hcf-latin
+      status: text-inspected
+      locator: Section 26, Genesis 2:16–17
+      url: https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/4981c707c301134f9fe6a0d0e8431dea640fd731/Ambrose%20of%20Milan/Latin/On%20Paradise%20LATIN.html#tocuniq7
+      evidence: The change from singular permission to plural prohibition is explicitly compared.
+    - id: ambrose-paradiso-hcf-savage
+      status: text-inspected
+      locator: Section 26, Genesis 2:16–17
+      url: https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/7ba211908a8452ec0288c62f9391edd2b41793e8/Ambrose%20of%20Milan/On%20Paradise.html
+      evidence: The change from singular permission to plural prohibition is explicitly compared.
+    - id: ambrose-paradiso-sabbatismus-en
+      status: text-inspected
+      locator: Section 26, Genesis 2:16–17
+      url: https://www.sabbatismus.com/en/san-ambrosio-de-milan/de-paradiso/
+      evidence: The change from singular permission to plural prohibition is explicitly compared.
+    - id: ambrose-paradiso-sabbatismus-la
+      status: text-inspected
+      locator: Section 26, Genesis 2:16–17
+      url: https://www.sabbatismus.com/en/san-ambrosio-de-milan/de-paradiso/
+      evidence: The change from singular permission to plural prohibition is explicitly compared.
+    - id: ambrose-paradiso-sophia
+      status: text-inspected
+      locator: Section 26, Genesis 2:16–17
+      url: https://sophiascriptura.com/p/ambrose-paradiso/26
+      evidence: The change from singular permission to plural prohibition is explicitly compared.
     - id: alcuin-questions-genesis-latin
       status: text-inspected
       locator: Question 30
@@ -1720,6 +1883,46 @@ books:
     held_example: passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.19
   Is:
     witnesses:
+    - id: ambrose-paradiso-schenkl
+      status: text-inspected
+      locator: Section 31, Isaiah 7:16
+      url: https://archive.org/download/csel-32-1/AMBROSIUS%20CSEL%2032%2C%201%20%281897%29.pdf#page=378
+      evidence: The child’s refusal of evil before knowing good or evil is compared with the following saying about Damascus.
+    - id: ambrose-paradiso-savage-1961
+      status: text-inspected
+      locator: Section 31, Isaiah 7:16
+      url: https://archive.org/download/fathersofthechur027571mbp/fathersofthechur027571mbp.pdf#page=325
+      evidence: The child’s refusal of evil before knowing good or evil is compared with the following saying about Damascus.
+    - id: ambrose-paradiso-hcf-chatgpt
+      status: text-inspected
+      locator: Section 31, Isaiah 7:16
+      url: https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/4981c707c301134f9fe6a0d0e8431dea640fd731/Ambrose%20of%20Milan/On%20Paradise.html#tocuniq8
+      evidence: The child’s refusal of evil before knowing good or evil is compared with the following saying about Damascus.
+    - id: ambrose-paradiso-hcf-latin
+      status: text-inspected
+      locator: Section 31, Isaiah 7:16
+      url: https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/4981c707c301134f9fe6a0d0e8431dea640fd731/Ambrose%20of%20Milan/Latin/On%20Paradise%20LATIN.html#tocuniq8
+      evidence: The child’s refusal of evil before knowing good or evil is compared with the following saying about Damascus.
+    - id: ambrose-paradiso-hcf-savage
+      status: text-inspected
+      locator: Section 31, Isaiah 7:16
+      url: https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/7ba211908a8452ec0288c62f9391edd2b41793e8/Ambrose%20of%20Milan/On%20Paradise.html
+      evidence: The child’s refusal of evil before knowing good or evil is compared with the following saying about Damascus.
+    - id: ambrose-paradiso-sabbatismus-en
+      status: text-inspected
+      locator: Section 31, Isaiah 7:16
+      url: https://www.sabbatismus.com/en/san-ambrosio-de-milan/de-paradiso/
+      evidence: The child’s refusal of evil before knowing good or evil is compared with the following saying about Damascus.
+    - id: ambrose-paradiso-sabbatismus-la
+      status: text-inspected
+      locator: Section 31, Isaiah 7:16
+      url: https://www.sabbatismus.com/en/san-ambrosio-de-milan/de-paradiso/
+      evidence: The child’s refusal of evil before knowing good or evil is compared with the following saying about Damascus.
+    - id: ambrose-paradiso-sophia
+      status: text-inspected
+      locator: Section 31, Isaiah 7:16
+      url: https://sophiascriptura.com/p/ambrose-paradiso/31
+      evidence: The child’s refusal of evil before knowing good or evil is compared with the following saying about Damascus.
     - id: glossa-irht
       status: text-inspected
       locator: Capitulum 1, marginal gloss 33_marg8
