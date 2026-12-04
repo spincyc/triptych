@@ -1088,8 +1088,9 @@ basis = "Segment segment.john-chrysostom.homilies-on-ephesians.english-npnf13-cc
 author = "John Chrysostom"
 title = "Homiliae in epistulam ad Philippenses"
 work_id = "work.john-chrysostom.homilies-on-philippians"
-locator = "Homilies III-IV and XIV bounded by segments"
-basis = "Segments segment.john-chrysostom.homilies-on-philippians.ccel-web-2026-09-17.homilies-3-4 and segment.john-chrysostom.homilies-on-philippians.ccel-web-2026-09-17.homily-14; the Ephesians segment's context."
+whole = true
+locator = "Complete introductory discourse and Homilies I–XV, CCEL physical lines 16592–23052."
+basis = "The full English constituent is bounded by segment.john-chrysostom.homilies-on-philippians.ccel-web-2026-09-17.complete-homilies; the earlier segments for III–IV and XIV remain authenticated. The Oxford prefatory credit and the NPNF revision notice identify Cotton and Broadus."
 
 [[containers.constituents]]
 author = "John Chrysostom"
@@ -66447,7 +66448,7 @@ author = "Richard Challoner"
 title = "Annotations to the Rheims New Testament"
 work_id = "work.richard-challoner.new-testament-annotations"
 locator = "The Matthew verse notes in Gutenberg eBook 1581, between the Matthew and Mark title headings. Its Matthew segment identifies each physical paragraph. The Mark annotations have their own book segment. The John annotations have their own book segment. The Acts segment identifies every note paragraph across 28 chapters. The Romans segment spans every annotation across sixteen chapters. The First Corinthians segment spans all sixteen chapters. The Galatians segment spans all six chapters."
-basis = "All seventy-five specific notes have independent verse-number and lemma controls in the American Douay-Rheims edition. The Bible text and the notes have separate authorship. The 10 Mark notes have been checked against the numbered American edition across all 16 chapters. The Luke segment preserves all 29 printed annotations in 28 source paragraphs across the 24 chapters, including the cross-reference at 8:10. The 32 John notes have been checked against the numbered American edition across all 21 chapters. All 20 Acts notes have been checked against the independent verse-numbered American edition. All 51 Romans notes have been checked against the independent verse-numbered text. All 36 annotations, including the two at 11:27, have been checked against their separate numbered controls. The Second Corinthians constituent contains twelve physically bounded Challoner annotations, all checked against independent numbered controls for its thirteen chapters. All nine annotations, including the two distinct lemmata in one printed note paragraph at 3:19, have been checked against their separate numbered controls. Eight Ephesians annotations in the six-chapter constituent are independently verse-numbered and text-checked."
+basis = "All seventy-five specific notes have independent verse-number and lemma controls in the American Douay-Rheims edition. The Bible text and the notes have separate authorship. The 10 Mark notes have been checked against the numbered American edition across all 16 chapters. The Luke segment preserves all 29 printed annotations in 28 source paragraphs across the 24 chapters, including the cross-reference at 8:10. The 32 John notes have been checked against the numbered American edition across all 21 chapters. All 20 Acts notes have been checked against the independent verse-numbered American edition. All 51 Romans notes have been checked against the independent verse-numbered text. All 36 annotations, including the two at 11:27, have been checked against their separate numbered controls. The Second Corinthians constituent contains twelve physically bounded Challoner annotations, all checked against independent numbered controls for its thirteen chapters. All nine annotations, including the two distinct lemmata in one printed note paragraph at 3:19, have been checked against their separate numbered controls. Eight Ephesians annotations in the six-chapter constituent are independently verse-numbered and text-checked. Philippians contains four continuous notes in four chapters, with the clauses of 4:8 kept in their original coherent exposition."
 
 [[containers]]
 id = "artifact.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-1895.harvard-google-pdf-d03c5ca0"
@@ -67991,6 +67992,14 @@ whole = true
 locator = "Greek cols. 9–176, PDF pp. 10–177 (archive n9–176), Paris 1860 only."
 basis = "The initial Greek work-title and hypothesis on n9 and the closing Greek col. 176 on n176 precede the separate Philippians prefatory material on n177. artifact.jacques-paul-migne.patrologia-graeca-volume-62.1860-paris.ia-pdf-775b1628. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1860_62/page/n176/mode/1up"
 
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Homiliae in epistulam ad Philippenses"
+work_id = "work.john-chrysostom.homilies-on-philippians"
+whole = true
+locator = "Hypothesis and Homiliae XV, Greek cols. 177–298, Paris 1860. Opening hypothesis, followed by homilies I–XV."
+basis = "The last Ephesian col. 176 precedes the separate Philippians opening. The physical Greek col. 183 was directly read on n184. The final fifteenth homily closes in col. 298 on n299, before the different Colossians title and lemma on n302. artifact.jacques-paul-migne.patrologia-graeca-volume-62.1860-paris.ia-pdf-775b1628. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1860_62/page/n299/mode/1up"
+
 [[containers]]
 id = "work.john-chrysostom.oxford-library-of-the-fathers-volume-five"
 manifest_sha256 = "83e1b9d64910b3aae391609838a07e49be898665bbbd948de72fac3fac88c9db"
@@ -68012,3 +68021,18 @@ work_id = "work.john-chrysostom.homilies-on-ephesians"
 whole = true
 locator = "Homilies on the Epistle to the Ephesians, pp. 99–381, PDF pp. 119–401."
 basis = "The title, complete table of contents, prefatory translator notice (PDF p. 12), independent opening and closure identify this constituent. segment.john-chrysostom.homilies-on-ephesians.1840-oxford-parker.complete-constituent; artifact.john-chrysostom.oxford-library-of-the-fathers-volume-five.1840-oxford-parker.ia-pdf-7389d61c."
+
+[[containers]]
+id = "work.john-chrysostom.oxford-library-of-the-fathers-volume-fourteen"
+manifest_sha256 = "c1736a3ab8bb9ceed58ab5ac0b84f2c0fa70881881429df25861b41ddbe474b7"
+status = "partial"
+basis = "1843 title, preface, contents and renderable volume identify the four discrete Pauline works and their three named translators. Constituents with independently checked bounds are listed."
+unresolved = "Remaining constituents and the terminal indices have distinct boundaries. Only individually reviewed works are enumerated."
+
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Homiliae in epistulam ad Philippenses"
+work_id = "work.john-chrysostom.homilies-on-philippians"
+whole = true
+locator = "Homilies on the Epistle to the Philippians, Oxford 1843, pp. 1–179; physical PDF pp. 31–209."
+basis = "The table of contents, independent first and last bodies and prefatory Cotton credit, plus the distinct Colossians opening after the intervening blank page. segment.john-chrysostom.homilies-on-philippians.1843-oxford-parker.complete-constituent; artifact.john-chrysostom.oxford-library-of-the-fathers-volume-fourteen.1843-oxford-parker.ia-pdf-1c500550."

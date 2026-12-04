@@ -2,7 +2,7 @@
 
 The Greek edition contains 57 texts and the English edition contains 53 books. The cross-index identifies all 46 Catholic Old Testament books and records checked verse correspondences for 449 distinct Clementine verses. Greek texts include recensions and appendix works.
 
-The Catena holds **12,273 distinct fragments** across **70 of 73 biblical books**. A fragment counts once in each book its reviewed Scripture extents reach. Zero means that the Catena has yet to admit a fragment for that book. The witness links lead to inspected texts or edition records. Each witness’s locator, scope and rights appear in the [commentary register](../src/sources/commentary/septuagint-book-witnesses.yaml).
+The Catena holds **12,322 distinct fragments** across **70 of 73 biblical books**. A fragment counts once in each book its reviewed Scripture extents reach. Zero means that the Catena has yet to admit a fragment for that book. The witness links lead to inspected texts or edition records. Each witness’s locator, scope and rights appear in the [commentary register](../src/sources/commentary/septuagint-book-witnesses.yaml).
 
 [Old Testament](#old-testament) · [Swete Greek texts](#swete-greek-texts) · [New Testament](#new-testament) · [Lookup examples](bibles.md#find-a-septuagint-book-or-passage)
 
@@ -31,13 +31,13 @@ The Catena holds **12,273 distinct fragments** across **70 of 73 biblical books*
 | <a id="book-Esth"></a>Esther (`Esth`) | 3 | [Esther](#swete-17) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=24&chapitre=24_1#24_marg506), [Rabanus Maurus](https://la.wikisource.org/wiki/Expositio_in_librum_Esther_(Rabanus_Maurus)), [Origen of Alexandria](https://www.newadvent.org/fathers/0414.htm) |
 | <a id="book-Job"></a>Job (`Job`) | 174 | [Job](#swete-29) | [Augustine of Hippo](https://archive.org/download/corpusscriptoru10wiengoog/corpusscriptoru10wiengoog.pdf#page=379), [Augustine of Hippo](https://sophiascriptura.com/fathers/augustine-genesi-litteram/11-15/#p-11-20), [Angelomus of Luxeuil](https://archive.org/download/patrologiaecur115mign/patrologiaecur115mign.pdf#page=87), [Ambrose of Milan](https://archive.org/details/corpusscriptoru13wiengoog/page/n291/mode/1up), [Ambrose of Milan](https://sophiascriptura.com/fathers/ambrose-interpellatione/1-30/#p-2-2), [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=25&chapitre=25_1#25_interl1862), [Origen of Alexandria](https://www.newadvent.org/fathers/0414.htm) |
 | <a id="book-Ps"></a>Psalms (`Ps`) | 1,057 | [Psalms](#swete-24) | [Augustine of Hippo](https://archive.org/download/corpusscriptoru10wiengoog/corpusscriptoru10wiengoog.pdf#page=83), [Augustine of Hippo](https://sophiascriptura.com/fathers/augustine-genesi-litteram/2-15/#p-2-15), [Angelomus of Luxeuil](https://archive.org/download/patrologiaecur115mign/patrologiaecur115mign.pdf#page=88), [Ambrose of Milan](https://archive.org/details/corpusscriptoru13wiengoog/page/n310/mode/1up), [Ambrose of Milan](https://sophiascriptura.com/fathers/ambrose-interpellatione/3-3/#p-3-7), [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=26&chapitre=26_2#26_interl82) |
-| <a id="book-Prov"></a>Proverbs (`Prov`) | 217 | [Proverbs](#swete-26) | [Ambrose of Milan](https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0022/stoa054/stoa0022.stoa054.opp-lat1.xml), [Ambrose of Milan](https://archive.org/download/fathersofthechur027571mbp/fathersofthechur027571mbp.pdf), [Ambrose of Milan](https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/e68562d3a06bbf8d73fbfe80b65d174291c9758b/Ambrose%20of%20Milan/The%20Six%20Days%20of%20Creation.html), [Ambrose of Milan](https://sophiascriptura.com/fathers/ambrose-hexameron/), [Ambrose of Milan](https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/4981c707c301134f9fe6a0d0e8431dea640fd731/Ambrose%20of%20Milan/The%20Six%20Days%20of%20Creation.html), [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=28&chapitre=28_1#28_marg9) |
+| <a id="book-Prov"></a>Proverbs (`Prov`) | 220 | [Proverbs](#swete-26) | [Ambrose of Milan](https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0022/stoa054/stoa0022.stoa054.opp-lat1.xml), [Ambrose of Milan](https://archive.org/download/fathersofthechur027571mbp/fathersofthechur027571mbp.pdf), [Ambrose of Milan](https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/e68562d3a06bbf8d73fbfe80b65d174291c9758b/Ambrose%20of%20Milan/The%20Six%20Days%20of%20Creation.html), [Ambrose of Milan](https://sophiascriptura.com/fathers/ambrose-hexameron/), [Ambrose of Milan](https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/4981c707c301134f9fe6a0d0e8431dea640fd731/Ambrose%20of%20Milan/The%20Six%20Days%20of%20Creation.html), [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=28&chapitre=28_1#28_marg9) |
 | <a id="book-Eccles"></a>Ecclesiastes (`Eccles`) | 58 | [Ecclesiastes](#swete-27) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=29&chapitre=29_2#29_interl1777) |
 | <a id="book-Cant"></a>Song of Songs (`Cant`) | 71 | [Song of Songs](#swete-28) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=30&chapitre=30_1#30_interl2524) |
 | <a id="book-Wis"></a>Wisdom (`Wis`) | 70 | [Wisdom of Solomon](#swete-30) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=31&chapitre=31_1#31_marg1309) |
 | <a id="book-Ecclus"></a>Sirach (`Ecclus`) | 81 | [Sirach](#swete-31) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=32&chapitre=32_1#32_marg1501) |
 | <a id="book-Is"></a>Isaiah (`Is`) | 381 | [Isaiah](#swete-45), [Odes (constituent)](#swete-25) | [Ambrose of Milan](https://archive.org/download/csel-32-1/AMBROSIUS%20CSEL%2032%2C%201%20%281897%29.pdf#page=378), [Ambrose of Milan](https://archive.org/download/fathersofthechur027571mbp/fathersofthechur027571mbp.pdf#page=325), [Ambrose of Milan](https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/4981c707c301134f9fe6a0d0e8431dea640fd731/Ambrose%20of%20Milan/On%20Paradise.html#tocuniq8), [Ambrose of Milan](https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/4981c707c301134f9fe6a0d0e8431dea640fd731/Ambrose%20of%20Milan/Latin/On%20Paradise%20LATIN.html#tocuniq8), [Ambrose of Milan](https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/7ba211908a8452ec0288c62f9391edd2b41793e8/Ambrose%20of%20Milan/On%20Paradise.html), [Ambrose of Milan](https://www.sabbatismus.com/en/san-ambrosio-de-milan/de-paradiso/), [Ambrose of Milan](https://www.sabbatismus.com/en/san-ambrosio-de-milan/de-paradiso/), [Ambrose of Milan](https://sophiascriptura.com/p/ambrose-paradiso/31), [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=33&chapitre=33_1#33_marg8) |
-| <a id="book-Jer"></a>Jeremiah (`Jer`) | 95 | [Jeremiah](#swete-46) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=34&chapitre=34_1#34_marg1630) |
+| <a id="book-Jer"></a>Jeremiah (`Jer`) | 98 | [Jeremiah](#swete-46) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=34&chapitre=34_1#34_marg1630) |
 | <a id="book-Lam"></a>Lamentations (`Lam`) | 7 | [Lamentations](#swete-48) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=35&chapitre=35_1#35_interl11171) |
 | <a id="book-Bar"></a>Baruch (`Bar`) | 2 | [Baruch](#swete-47), [Letter of Jeremiah](#swete-49) | [Irenaeus of Lyons](https://www.newadvent.org/fathers/0103535.htm), [Tertullian](https://www.newadvent.org/fathers/0318.htm) |
 | <a id="book-Ezech"></a>Ezekiel (`Ezech`) | 52 | [Ezekiel](#swete-50) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=37&chapitre=37_1#37_interl12138) |
@@ -144,25 +144,25 @@ The locators identify the passage a witness cites or discusses.
 
 | Book | Held Catena fragments |
 | --- | ---: |
-| Matthew (`Matt`) | 1,170 |
+| Matthew (`Matt`) | 1,173 |
 | Mark (`Mark`) | 441 |
 | Luke (`Luke`) | 1,311 |
 | John (`John`) | 622 |
-| Acts (`Acts`) | 170 |
-| Romans (`Rom`) | 428 |
+| Acts (`Acts`) | 173 |
+| Romans (`Rom`) | 434 |
 | 1 Corinthians (`1Cor`) | 484 |
 | 2 Corinthians (`2Cor`) | 281 |
 | Galatians (`Gal`) | 234 |
 | Ephesians (`Eph`) | 518 |
-| Philippians (`Phil`) | 92 |
+| Philippians (`Phil`) | 141 |
 | Colossians (`Col`) | 116 |
 | 1 Thessalonians (`1Thess`) | 25 |
 | 2 Thessalonians (`2Thess`) | 0 |
-| 1 Timothy (`1Tim`) | 118 |
+| 1 Timothy (`1Tim`) | 121 |
 | 2 Timothy (`2Tim`) | 50 |
-| Titus (`Tit`) | 5 |
+| Titus (`Tit`) | 8 |
 | Philemon (`Philem`) | 2 |
-| Hebrews (`Heb`) | 143 |
+| Hebrews (`Heb`) | 146 |
 | James (`James`) | 24 |
 | 1 Peter (`1Pet`) | 40 |
 | 2 Peter (`2Pet`) | 14 |

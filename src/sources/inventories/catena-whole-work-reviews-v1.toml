@@ -2056,3 +2056,103 @@ unit_basis = "Argument and twenty-four homilies. Table of contents verified agai
 units = ["argument", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24"]
 reviewed = []
 [expressions.bindings]
+
+[[expressions]]
+work_id = "work.john-chrysostom.homilies-on-philippians"
+edition_id = "edition.john-chrysostom.homilies-on-philippians.1860-pg62-migne-reading-room"
+artifact_id = "artifact.john-chrysostom.homilies-on-philippians.1860-pg62-migne-reading-room.complete-greek-homilies-35d0918c"
+sha256 = "35d0918c19400aaf924f987c3e1860157f29a7ffd3fb49c1a47a9ef309c3f111"
+role = "original"
+basis = "Historical Migne original in 16 native parts from hypothesis to the final doxology in XV; compared throughout with the independent 92-page Aegean witness."
+unit_basis = "A separate hypothesis precedes the fifteen homilies."
+units = ["introductory-discourse", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15"]
+reviewed = ["introductory-discourse", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15"]
+review_sha256 = "0c79e36efd0de7a2ab1dd529a3f47a56979fc2facc3dcbfab6854e264d8de0f0"
+[expressions.bindings]
+"introductory-discourse" = ["passage.john-chrysostom.homilies-on-philippians.1860-pg62-migne-reading-room.introductory-discourse"]
+"1" = ["passage.john-chrysostom.homilies-on-philippians.1860-pg62-migne-reading-room.1"]
+"2" = ["passage.john-chrysostom.homilies-on-philippians.1860-pg62-migne-reading-room.2"]
+"3" = ["passage.john-chrysostom.homilies-on-philippians.1860-pg62-migne-reading-room.3"]
+"4" = ["passage.john-chrysostom.homilies-on-philippians.1860-pg62-migne-reading-room.4"]
+"5" = ["passage.john-chrysostom.homilies-on-philippians.1860-pg62-migne-reading-room.5"]
+"6" = ["passage.john-chrysostom.homilies-on-philippians.1860-pg62-migne-reading-room.6"]
+"7" = ["passage.john-chrysostom.homilies-on-philippians.1860-pg62-migne-reading-room.7"]
+"8" = ["passage.john-chrysostom.homilies-on-philippians.1860-pg62-migne-reading-room.8"]
+"9" = ["passage.john-chrysostom.homilies-on-philippians.1860-pg62-migne-reading-room.9"]
+"10" = ["passage.john-chrysostom.homilies-on-philippians.1860-pg62-migne-reading-room.10"]
+"11" = ["passage.john-chrysostom.homilies-on-philippians.1860-pg62-migne-reading-room.11"]
+"12" = ["passage.john-chrysostom.homilies-on-philippians.1860-pg62-migne-reading-room.12"]
+"13" = ["passage.john-chrysostom.homilies-on-philippians.1860-pg62-migne-reading-room.13"]
+"14" = ["passage.john-chrysostom.homilies-on-philippians.1860-pg62-migne-reading-room.14"]
+"15" = ["passage.john-chrysostom.homilies-on-philippians.1860-pg62-migne-reading-room.15"]
+
+[[expressions]]
+work_id = "work.john-chrysostom.homilies-on-philippians"
+edition_id = "edition.john-chrysostom.homilies-on-philippians.ccel-web-2026-09-17"
+artifact_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-13.english-ccel-web-2026-09-05.ccel-npnf113-text-54274dd9"
+sha256 = "54274dd9aa73ca36e4da9e763e4a27d1818b09e42ffc73795529afec703a4210"
+role = "english-translation"
+basis = "William Charles Cotton’s English, revised by John A. Broadus. Introductory discourse and fifteen homilies in the complete NPNF I.13 transcript."
+unit_basis = "The unnumbered introductory discourse is followed by I–XV."
+units = ["introductory-discourse", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15"]
+reviewed = ["introductory-discourse", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15"]
+segment_id = "segment.john-chrysostom.homilies-on-philippians.ccel-web-2026-09-17.complete-homilies"
+review_sha256 = "c61d0cfa2bfa4aec7b56104da86a09795424167f8b2553d94effbe316b5f5436"
+[expressions.bindings]
+"introductory-discourse" = ["passage.john-chrysostom.homilies-on-philippians.ccel-web-2026-09-17.introductory-discourse"]
+"1" = ["passage.john-chrysostom.homilies-on-philippians.ccel-web-2026-09-17.1"]
+"2" = ["passage.john-chrysostom.homilies-on-philippians.ccel-web-2026-09-17.2"]
+"3" = ["passage.john-chrysostom.homilies-on-philippians.ccel-web-2026-09-17.3"]
+"4" = ["passage.john-chrysostom.homilies-on-philippians.ccel-web-2026-09-17.4"]
+"5" = ["passage.john-chrysostom.homilies-on-philippians.ccel-web-2026-09-17.5"]
+"6" = ["passage.john-chrysostom.homilies-on-philippians.ccel-web-2026-09-17.6"]
+"7" = ["passage.john-chrysostom.homilies-on-philippians.ccel-web-2026-09-17.7"]
+"8" = ["passage.john-chrysostom.homilies-on-philippians.ccel-web-2026-09-17.8"]
+"9" = ["passage.john-chrysostom.homilies-on-philippians.ccel-web-2026-09-17.9"]
+"10" = ["passage.john-chrysostom.homilies-on-philippians.ccel-web-2026-09-17.10"]
+"11" = ["passage.john-chrysostom.homilies-on-philippians.ccel-web-2026-09-17.11"]
+"12" = ["passage.john-chrysostom.homilies-on-philippians.ccel-web-2026-09-17.12"]
+"13" = ["passage.john-chrysostom.homilies-on-philippians.ccel-web-2026-09-17.13"]
+"14" = ["passage.john-chrysostom.homilies-on-philippians.ccel-web-2026-09-17.14"]
+"15" = ["passage.john-chrysostom.homilies-on-philippians.ccel-web-2026-09-17.15"]
+
+[[expressions]]
+work_id = "work.john-chrysostom.homilies-on-philippians"
+edition_id = "edition.john-chrysostom.homilies-on-philippians.sophia-scriptura-claude-opus-5-5"
+artifact_id = "artifact.john-chrysostom.homilies-on-philippians.sophia-scriptura-claude-opus-5-5.english-reading-1c87f8e1"
+sha256 = "1c87f8e15b732b57aa4294ce710a1ca401123ad19f3c2a7c164611c7b85cf2af"
+role = "english-translation"
+basis = "All 63 offered English groups, forming one introduction and fifteen numbered homilies in this digital edition. Each group was source-matched and explicitly distinguished from complete Greek where the optical source is defective."
+unit_basis = "One introduction and fifteen numbered homilies, preserving the publisher’s internal group labels including jumps."
+units = ["introductory-discourse", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15"]
+reviewed = ["introductory-discourse", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15"]
+review_sha256 = "5b113ddcc8ea45e6aafa6888ac214cf83e56365e895a04d0563f2785d59bcc4d"
+[expressions.bindings]
+"introductory-discourse" = ["passage.john-chrysostom.homilies-on-philippians.sophia-scriptura-claude-opus-5-5.introductory-discourse"]
+"1" = ["passage.john-chrysostom.homilies-on-philippians.sophia-scriptura-claude-opus-5-5.1"]
+"2" = ["passage.john-chrysostom.homilies-on-philippians.sophia-scriptura-claude-opus-5-5.2"]
+"3" = ["passage.john-chrysostom.homilies-on-philippians.sophia-scriptura-claude-opus-5-5.3"]
+"4" = ["passage.john-chrysostom.homilies-on-philippians.sophia-scriptura-claude-opus-5-5.4"]
+"5" = ["passage.john-chrysostom.homilies-on-philippians.sophia-scriptura-claude-opus-5-5.5"]
+"6" = ["passage.john-chrysostom.homilies-on-philippians.sophia-scriptura-claude-opus-5-5.6"]
+"7" = ["passage.john-chrysostom.homilies-on-philippians.sophia-scriptura-claude-opus-5-5.7"]
+"8" = ["passage.john-chrysostom.homilies-on-philippians.sophia-scriptura-claude-opus-5-5.8"]
+"9" = ["passage.john-chrysostom.homilies-on-philippians.sophia-scriptura-claude-opus-5-5.9"]
+"10" = ["passage.john-chrysostom.homilies-on-philippians.sophia-scriptura-claude-opus-5-5.10"]
+"11" = ["passage.john-chrysostom.homilies-on-philippians.sophia-scriptura-claude-opus-5-5.11"]
+"12" = ["passage.john-chrysostom.homilies-on-philippians.sophia-scriptura-claude-opus-5-5.12"]
+"13" = ["passage.john-chrysostom.homilies-on-philippians.sophia-scriptura-claude-opus-5-5.13"]
+"14" = ["passage.john-chrysostom.homilies-on-philippians.sophia-scriptura-claude-opus-5-5.14"]
+"15" = ["passage.john-chrysostom.homilies-on-philippians.sophia-scriptura-claude-opus-5-5.15"]
+
+[[expressions]]
+work_id = "work.john-chrysostom.homilies-on-philippians"
+edition_id = "edition.john-chrysostom.homilies-on-philippians.1843-oxford-parker"
+artifact_id = "artifact.john-chrysostom.oxford-library-of-the-fathers-volume-fourteen.1843-oxford-parker.ia-pdf-1c500550"
+sha256 = "1c50055052e1a76ea246557fed1233b2eae9decbf70d28e6a2f907364379fb46"
+role = "english-translation"
+basis = "Complete original Cotton on physical PDF pages 31–209. All native bounds are checked; this Oxford printing has its own readings and apparatus. The independently reviewed NPNF version is Broadus’s later revision. Optical marginalia, notes and defective OCR make a separate reading-text collation necessary before publication."
+unit_basis = "The freestanding introductory discourse and the fifteen numbered homilies. The 1843 print is independently held; page-bounded source segments cover every native unit."
+units = ["introductory-discourse", "homily-01", "homily-02", "homily-03", "homily-04", "homily-05", "homily-06", "homily-07", "homily-08", "homily-09", "homily-10", "homily-11", "homily-12", "homily-13", "homily-14", "homily-15"]
+reviewed = []
+segment_id = "segment.john-chrysostom.homilies-on-philippians.1843-oxford-parker.complete-constituent"
