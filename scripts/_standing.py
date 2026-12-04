@@ -61,6 +61,7 @@ PERSON_FIELDS = {
     "standing_basis",
     "basis_sources",
     "censures",
+    "work_attributions",
     "confession",
     "notes",
 }
@@ -155,6 +156,7 @@ def validate(root: Path = ROOT) -> list[str]:
     seen_names: dict[str, str] = {}
     seen_namespaces: dict[str, str] = {}
     works = Path(root) / WORKS_RELATIVE
+    attributions: dict[str, tuple[str, str]] = {}
     for ordinal, person in enumerate(rows, start=1):
         pid = str(person.get("id") or "")
         label = f"{where}: persons[{ordinal}] {pid}".rstrip()
@@ -198,6 +200,31 @@ def validate(root: Path = ROOT) -> list[str]:
             if space in seen_namespaces and seen_namespaces[space] != pid:
                 errors.append(f"{label} namespace {space!r} already belongs to {seen_namespaces[space]}")
             seen_namespaces[space] = pid
+        entries = person.get("work_attributions", [])
+        if not isinstance(entries, list):
+            errors.append(f"{label} work_attributions must be an array of tables")
+            entries = []
+        for entry in entries:
+            if not isinstance(entry, dict) or set(entry) != {"work_id", "basis", "source"}:
+                errors.append(f"{label} work_attributions require a work_id, basis, and source")
+                continue
+            work_id, basis, source = (entry[k] for k in ("work_id", "basis", "source"))
+            if not isinstance(work_id, str) or not re.fullmatch(r"work\.[a-z0-9-]+\.[a-z0-9-]+", work_id) or not _record_exists(root, work_id):
+                errors.append(f"{label} work attribution must identify an existing work: {work_id!r}")
+                continue
+            if work_id in attributions:
+                errors.append(f"{label} repeats an attribution for {work_id}")
+            attributions[work_id] = (pid, label)
+            if not isinstance(basis, str) or not basis.strip() or not isinstance(source, str) or not URL.fullmatch(source):
+                errors.append(f"{label} attribution for {work_id} requires a basis and an HTTPS source")
+            work = works.joinpath(*work_id.split(".")[1:], "work.toml")
+            try:
+                record = tomllib.loads(work.read_text(encoding="utf-8"))
+            except (OSError, tomllib.TOMLDecodeError) as exc:
+                errors.append(f"{label} cannot read attributed {work_id}: {exc}")
+                continue
+            if record.get("id") != work_id or fold(record.get("responsible")) not in {fold(n) for n in names}:
+                errors.append(f"{label} attributed {work_id} must name the reviewed person as responsible")
         sources = person.get("basis_sources")
         if not isinstance(sources, list) or not sources:
             errors.append(f"{label} basis_sources must cite at least one source")
@@ -229,6 +256,10 @@ def validate(root: Path = ROOT) -> list[str]:
             source = str(censure.get("source") or "")
             if source and not (URL.match(source) or (RECORD_ID.match(source) and _record_exists(root, source))):
                 errors.append(f"{clabel} source {source!r} is neither an https URL nor a library record id")
+    for work_id, (pid, label) in attributions.items():
+        prior = seen_namespaces.get(work_id.split(".")[1])
+        if prior is None or prior == pid:
+            errors.append(f"{label} attribution for {work_id} must correct a different registered namespace")
     return sorted(set(errors))
 
 
@@ -244,15 +275,23 @@ class Registry:
         self.rows = persons(self.data)
         self.by_id = {str(row.get("id")): row for row in self.rows}
         self.by_namespace: dict[str, dict[str, Any]] = {}
+        self.by_work: dict[str, dict[str, Any]] = {}
         self.by_name: dict[str, dict[str, Any]] = {}
         for row in self.rows:
+            entries = row.get("work_attributions")
+            if isinstance(entries, list):
+                for entry in entries:
+                    if isinstance(entry, dict) and isinstance(entry.get("work_id"), str):
+                        self.by_work.setdefault(entry["work_id"], row)
             for space in namespaces_of(row):
                 self.by_namespace.setdefault(space, row)
             for name in row.get("names") or []:
                 self.by_name.setdefault(fold(name), row)
 
     def for_work(self, work_id: str) -> dict[str, Any] | None:
-        """The person whose namespace a `work.<namespace>.<work>` id sits under."""
+        """Resolve a reviewed attribution, then the registered author namespace."""
+        if work_id in self.by_work:
+            return self.by_work[work_id]
         parts = str(work_id).split(".")
         return self.by_namespace.get(parts[1]) if len(parts) >= 3 else None
 

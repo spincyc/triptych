@@ -155,7 +155,8 @@ The retained Latin Wikisource transcriptions of Migne's *Patrologia Latina* --
 Ambrose's *Hexameron* (PL 14), Jerome's *Liber quaestionum hebraicarum in
 Genesim* (PL 23), Bede's *In principium Genesis* (PL 91), Alcuin's
 *Interrogationes et responsiones in Genesim* (PL 100), Angelomus of Luxeuil's
-and Remigius of Auxerre's *Commentarii in Genesim* (PL 115 and PL 131), and
+*Commentarius in Genesim* (PL 115), Haimo of Auxerre's *Commentarius in Genesim*
+(PL 131), printed under Remigius's name, and
 Augustine's *De Genesi ad litteram* (PL 34) -- reproduce printings of 1841 to
 1853 that are public domain in the United States. The wiki source of those pages
 is licensed CC BY-SA 4.0, a condition on the contributors' markup rather than on
@@ -2025,3 +2026,9 @@ The Migne Reading Room published two English renderings of the Greek and facing 
 Sophia Scriptura published a separate Greek OCR and an English rendering made with Claude Opus 5.5 under CC0 1.0. The source archive retains its 328 groups and the normalized texts join those groups into the 67 numbered homilies. Robert C. Hill’s three-volume English translation has separate bibliographic records. [Sophia Scriptura source](https://sophiascriptura.com/fathers/chrysostom-hom-genesim/) · [Publisher’s data and license](https://sophiascriptura.com/data/)
 
 The four-book Genesis abridgment (RB 8316) is reproduced from Herzog August Bibliothek Wolfenbüttel, Cod. Guelf. 25 Weiss., fols. 2r–121r. The library publishes images of its own holdings in the public domain. The project preserves all 239 original JPEGs within the facsimile and supplies selected independent Latin transcriptions. [Digital manuscript](https://diglib.hab.de/mss/25-weiss/start.htm) · [Library reuse terms](https://diglib.hab.de/nutzungshinweise.html)
+
+Haimo of Auxerre’s *Commentarius in Genesim* follows the historical PL 131 printings under the name of Remigius. The ten English selections in *Bereshit / In Principio*, Wroot Press, are credited to Claude. Nine pages credit review by Wilson Pruitt. The Genesis 1:26 page says his review is pending. The published wording is retained with the individual credits. [Selections](https://bereshit.wrootpress.com/persons/remigius/) · [Publisher colophon](https://bereshit.wrootpress.com/colophon/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+Avranches, Bibliothèque patrimoniale, MS 109, fols. 1r–35r. Bibliothèque virtuelle du Mont Saint-Michel, Université de Caen Normandie. The verified manuscript facsimile images are accessed from the library under CC BY-NC 3.0. Source: https://emmsm.unicaen.fr/manifests/Avranches_BM_109.json. Terms: http://creativecommons.org/licenses/by-nc/3.0/deed.fr.
+
+Avranches, Bibliothèque patrimoniale, MS 68, fols. 31r–72r. Bibliothèque virtuelle du Mont Saint-Michel, Université de Caen Normandie. The verified manuscript facsimile images are accessed from the library under CC BY-NC 3.0. Source: https://emmsm.unicaen.fr/manifests/Avranches_BM_68.json. Terms: http://creativecommons.org/licenses/by-nc/3.0/deed.fr.

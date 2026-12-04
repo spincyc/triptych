@@ -5,8 +5,9 @@ edition_id = "edition.remigius-of-auxerre.commentarius-in-genesim.latin-migne-pl
 artifact_id = "artifact.remigius-of-auxerre.commentarius-in-genesim.latin-migne-pl-131.remigius-latin-text-8c3d9117"
 artifact_sha256 = "8c3d91171ce4994fa2253817968f476367ceaf99a2f9f7afbdb9f1fcfd20b1c6"
 locus = "41.8"
-states = ["cataloged", "acquired", "inspected"]
-context = "One gloss of Remigius's commentary as Migne prints it, headed 'VERS. 56.' and running to the next such heading, in 2 paragraphs."
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-04"
+context = "One gloss of Haimo’s commentary as Migne prints it, headed 'VERS. 56.' and running to the next such heading, in 2 paragraphs."
 physical_line_ranges = [[403, 404]]
 text = """
 Vers. 56. Aperuit Joseph horrea et vendebat Aegyptiis frumenta. Et Christus in toto orbe horrea divini verbi aperuit, eisque vendidit frumenta divinorum eloquiorum, accipiens inde salutis illorum pretium.
@@ -21,4 +22,4 @@ Vers. 56. Aperuit Joseph horrea et vendebat Aegyptiis frumenta. Et Christus in t
 XLIII. Vers. 1. Dixit Jacob filiis suis: Descendite in Aegyptum. Jacob tenet hic figuram Dei Patris. Frumentum Christus est, qui se grano frumenti comparavit. Mittit Jacob pro frumento in Aegyptum et Deus Pater de Aegypto mundi hujus revocavit Filium dicens: Ex Aegypto vocavi Filium meum (Matth. II, 15). Decem majores fratres qui missi sunt, perfectiores designant ex plebe Judaica, | qui legis Decalogum spiritaliter noverant adimplere.\
 """ },
 ]
-notes = "Acquired 2026-08-01 for the Genesis catena from the hashed Latin Wikisource export named above, fetched with curl and transcribed by a tracked script with no model anywhere in the path. Held in Latin only. Inspected against the transcription, not collated against Migne's printed column."
+notes = "Exact keyed text and line range checked against the retained Wikisource transcription. Print location checked in PL 131, Garnier 1884, PDF p. 66 (https://archive.org/download/patrologiaecursu0131mign/patrologiaecursu0131mign.pdf#page=66). The collation report records separate physical and optical evidence for this unit. Historical names and spellings in the source text are preserved."

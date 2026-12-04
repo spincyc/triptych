@@ -5,8 +5,9 @@ edition_id = "edition.remigius-of-auxerre.commentarius-in-genesim.latin-migne-pl
 artifact_id = "artifact.remigius-of-auxerre.commentarius-in-genesim.latin-migne-pl-131.remigius-latin-text-8c3d9117"
 artifact_sha256 = "8c3d91171ce4994fa2253817968f476367ceaf99a2f9f7afbdb9f1fcfd20b1c6"
 locus = "prologus"
-states = ["cataloged", "acquired", "inspected"]
-context = "Remigius's glosses on Jerome's prologue to the Pentateuch, which stand before the commentary on Genesis and expound no verse of it."
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-04"
+context = "Haimo’s glosses on Jerome's prologue to the Pentateuch, which stand before the commentary on Genesis and expound no verse of it."
 physical_line_ranges = [[1, 31]]
 text = """
 Commentarius in Genesim
@@ -166,4 +167,4 @@ Et emendatiora sunt exemplaria Latina quam Graeca, Graeca quam Hebraea. Unaquaeq
 INCIPIT TEXTUS BRESITH.\
 """ },
 ]
-notes = "Acquired 2026-08-01 for the Genesis catena from the hashed Latin Wikisource export named above, fetched with curl and transcribed by a tracked script with no model anywhere in the path. Held in Latin only. Inspected against the transcription, not collated against Migne's printed column."
+notes = "Exact keyed text and line range checked against the retained Wikisource transcription. Print location checked in PL 131, Garnier 1884, PDF p. 33 (https://archive.org/download/patrologiaecursu0131mign/patrologiaecursu0131mign.pdf#page=33). The collation report records separate physical and optical evidence for this unit. Historical names and spellings in the source text are preserved."

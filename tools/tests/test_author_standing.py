@@ -35,7 +35,13 @@ class TrackedRegistryTests(unittest.TestCase):
         self.assertEqual(registry.for_work("work.augustine-of-hippo.sermones")["id"], "augustine")
         self.assertEqual(registry.for_name("  st   AUGUSTINE ")["id"], "augustine")
         self.assertEqual(registry.for_work("work.ildefonso-schuster.the-sacramentary")["standing"], "blessed")
-        self.assertIsNone(registry.for_name("Origen"))
+        self.assertEqual(registry.for_name("Origen")["id"], "origen")
+        self.assertIsNone(registry.for_name("Unregistered test author"))
+
+    def test_two_auxerre_commentaries_retain_their_authors(self) -> None:
+        registry = _standing.Registry(ROOT)
+        self.assertEqual(registry.for_work("work.remigius-of-auxerre.commentarius-in-genesim")["id"], "haimo-of-auxerre")
+        self.assertEqual(registry.for_work("work.remigius-of-auxerre.expositio-super-genesim")["id"], "remigius-of-auxerre")
 
     def test_the_recorded_censures(self) -> None:
         registry = _standing.Registry(ROOT)
@@ -82,6 +88,26 @@ class SandboxRegistryTests(unittest.TestCase):
 
     def test_a_well_formed_row_validates(self) -> None:
         self.assertEqual(self.errors(self.ROW), [])
+
+    def test_work_specific_attribution_requires_the_responsible_person(self) -> None:
+        owner = "work.rupert-of-deutz.de-divinis-officiis"
+        person = self.ROW.replace('id = "rupert-of-deutz"', 'id = "author-b"').replace(
+            'namespaces = ["rupert-of-deutz"]', 'namespaces = []').replace("Rupert of Deutz", "Author B")
+        entry = textwrap.dedent(f"""
+            [[persons.work_attributions]]
+            work_id = "{owner}"
+            basis = "The manuscript names Author B."
+            source = "https://example.org/witness"
+        """)
+        rows = textwrap.dedent(self.ROW) + textwrap.dedent(person) + entry
+        errors = self.errors(rows)
+        self.assertTrue(any("must name the reviewed person" in error for error in errors), errors)
+        work = self.root / "src/sources/works/rupert-of-deutz/de-divinis-officiis/work.toml"
+        work.write_text(f'id = "{owner}"\nresponsible = "Author B"\n', encoding="utf-8")
+        self.assertEqual(self.errors(rows), [])
+        self.assertTrue(any("repeats an attribution" in error for error in self.errors(rows + entry)))
+        self.assertTrue(any("HTTPS source" in error for error in self.errors(rows.replace(
+            "https://example.org/witness", "unknown"))))
 
     def test_a_standing_outside_the_set_is_refused(self) -> None:
         errors = self.errors(self.ROW.replace('"ecclesiastical-writer"', '"saintly"'))

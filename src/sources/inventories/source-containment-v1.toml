@@ -68735,3 +68735,18 @@ work_id = "work.john-chrysostom.homiliae-in-genesim"
 whole = false
 locator = "PG 53, homilies I–XLI, printed cols. 21–386, 1862 one-based PDF pp.23–387."
 basis = "The 1862 series title is on PDF 10. The Greek title and beginning are on PDF 23; the closing text and explicit of the first part appear on PDF 387. https://archive.org/download/patrologiae_cursus_completus_gr_vol_053/patrologiae_cursus_completus_gr_vol_053.pdf"
+
+[[containers]]
+id = "work.jacques-paul-migne.patrologia-latina-volume-131"
+manifest_sha256 = "08be64932ff61b78b60b375c54dd0451074b66c6753b6b5d9272b0cb7f61d4ee"
+status = "partial"
+basis = "Both complete printed volumes and their title pages were read. The Genesis commentary has a physical segment in each edition."
+unresolved = "The remaining works in these volumes require separate constituent review."
+
+[[containers.constituents]]
+author = "Haimo of Auxerre"
+title = "Commentarius in Genesim"
+work_id = "work.remigius-of-auxerre.commentarius-in-genesim"
+whole = true
+locator = "PL 131, cols. 51C–134C. Paris, Migne 1853, PDF pp. 26–67. Paris, Garnier frères 1884, pp. 32–73."
+basis = "The Desiderius prologue and the closing prayer distinguish this commentary from Remigius’s RB 7195. Both scans end it before the independent Psalms work. https://www.brepols.net/products/IS-9782503043616-1"

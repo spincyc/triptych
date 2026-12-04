@@ -11,6 +11,19 @@ schema: 1
 fragment_register: src/sources/commentary/fragment-loci.yaml
 harvest_register: src/sources/commentary/book-commentary-audit.yaml
 witnesses:
+  haimo-auxerre-genesis-pl131:
+    author: Haimo of Auxerre
+    title: Commentarius in Genesim
+    edition: Migne PL 131, Paris 1853, printed under Remigius
+    work_id: work.remigius-of-auxerre.commentarius-in-genesim
+    edition_id: edition.remigius-of-auxerre.commentarius-in-genesim.latin-migne-pl-131
+    artifact_id: artifact.remigius-of-auxerre.commentarius-in-genesim.latin-migne-pl-131.remigius-latin-text-8c3d9117
+    language: la
+    url: https://archive.org/details/patrologiaecursu0131mign/page/n31/mode/1up
+    rights: The medieval Latin and nineteenth-century print are public domain in the United States. The library retains
+      the provenance of its Latin transcription.
+    tradition: Haimo compares Latin, Hebrew and several Greek readings. The signed comparison identifies each Swete running-text
+      address independently, including cases where his reported Greek differs from Swete.
   rabanus-genesis-migne-1864:
     author: Rabanus Maurus
     title: Commentaria in Genesim
@@ -1151,6 +1164,12 @@ witnesses:
 books:
   Gen:
     witnesses:
+    - id: haimo-auxerre-genesis-pl131
+      status: text-inspected
+      locator: PL 131, cols. 51C–134C, including the glosses on Cain, the ark, the sale of Joseph and Jacob’s household.
+      url: https://archive.org/details/patrologiaecursu0131mign/page/n31/mode/1up
+      evidence: The print comparison records the actual prices in Genesis 37:28, the numeral in 46:27, the staff in 47:31,
+        and other individually located readings.
     - id: rabanus-genesis-migne-1864
       status: text-inspected
       locator: I.9 on Genesis 2:2; II.4 on Lamech; III.8–9 and IV.9.
@@ -2042,6 +2061,11 @@ books:
     held_example: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.assuerus-regnum
   Job:
     witnesses:
+    - id: haimo-auxerre-genesis-pl131
+      status: text-inspected
+      locator: PL 131, Genesis gloss 10.17 on the sons of Aram, and Swete II, p.519.
+      url: https://archive.org/download/oldtestamentingr02swetuoft/page/n536.jpg?scale=2
+      evidence: Haimo connects Hus with the country in Greek Job 1:1. The printed Greek explicitly names Ausitis.
     - id: augustine-literal-genesis-latin
       status: text-inspected
       locator: Book and chapter 11.20

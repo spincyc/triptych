@@ -2,15 +2,16 @@ schema = 1
 record_type = "work"
 id = "work.remigius-of-auxerre.commentarius-in-genesim"
 title = "Commentarius in Genesim"
-responsible = "Remigius of Auxerre"
+responsible = "Haimo of Auxerre"
 work_type = "biblical-commentary"
-composed = "c. 890-908"
-composed_basis = "Remigius taught at Reims and then at Paris and died about 908. His scriptural commentaries are products of that teaching and are not separately dated; the range covers the years in which he taught. The date is the writing, not Migne's 1853 printing."
+composed = "mid ninth century (c. 850)"
+composed_basis = "Approximate date from the author’s activity as a teacher at Saint-Germain of Auxerre in the middle of the ninth century (Sumi Shimahara, https://journals.openedition.org/cem/1081). The commentary itself supplies no dated colophon."
 alternate_titles = [
-  "Expositio super Genesim",
+  "Expositio in Genesim",
+  "Repertorium Biblicum 3075/7194",
   "Expositio Remigii super Bresith, id est super Genesim",
   "Commentarium in Genesim",
 ]
-languages = ["lat"]
-locus_pattern = '(?:prologus|[1-9][0-9]?\.[1-9][0-9]{0,2})'
-description = "A schoolmaster's commentary on the whole of Genesis: short glosses, one to a phrase, explaining a word, a Hebrew name, a difficulty or a figure, and moving on. It opens on Jerome's prologue rather than on Genesis 1, because the prologue is what a reader of the Vulgate meets first, and it runs to the last verse of Genesis 50."
+languages = ["la"]
+locus_pattern = '(?:prologus|[1-9][0-9]?\.[1-9][0-9]{0,2}|(?:excerpt-)?1-(?:1[bc]?|2(?:-tohu)?|3|4b?|5|26))'
+description = "Haimo comments on Jerome’s Genesis preface and on Genesis 1–50. Pez (1723) and Migne (PL 131) printed this work under the name of Remigius of Auxerre. The Avranches MS 68 rubric names Haimo. Edwards identifies a separate commentary by Remigius (RB 7195, CCCM 136). The historical work and passage identifiers remain stable."

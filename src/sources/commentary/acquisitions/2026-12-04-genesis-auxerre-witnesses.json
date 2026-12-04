@@ -1,0 +1,114 @@
+{
+  "schema": "triptych-commentary-acquisition/v1",
+  "audited_on": "2026-12-04",
+  "subject": "Genesis original-language witnesses of the two Auxerre commentaries",
+  "selection": "Resolve the distinct texts behind two medieval names from manuscript images, complete historical printings and the modern critical edition.",
+  "catalogues": [
+    {
+      "id": "brepols",
+      "title": "Brepols, CCCM 136",
+      "edition": "CCCM 136, 1999",
+      "url": "https://www.brepols.net/products/IS-9782503043616-1",
+      "checked_on": "2026-12-04",
+      "query": "Read the critical editor’s distinction between the authentic commentary and the Pez/Migne text, and the manuscript counts."
+    },
+    {
+      "id": "avr109",
+      "title": "Université de Caen, Avranches MS 109",
+      "edition": "Avranches BM 109, eleventh century",
+      "url": "https://emmsm.unicaen.fr/emmsm/bvmsm/Avranches/Manuscrits/01-BVMSM-Avranches_mss.xml/Avranches_BM_109.html",
+      "checked_on": "2026-12-04",
+      "query": "Compare the full catalogue and the 433-canvas IIIF manifest. Open every page in the commentary and visually check its first, last and following leaves."
+    },
+    {
+      "id": "avr68",
+      "title": "Université de Caen, Avranches MS 68",
+      "edition": "Avranches BM 68, twelfth century",
+      "url": "https://emmsm.unicaen.fr/emmsm/bvmsm/Avranches/Manuscrits/01-BVMSM-Avranches_mss.xml/Avranches_BM_68.html",
+      "checked_on": "2026-12-04",
+      "query": "Compare the full catalogue and the 486-canvas IIIF manifest. Open every page of the commentary and visually check its first, last and following leaves."
+    },
+    {
+      "id": "edwards",
+      "title": "Burton Van Name Edwards, The Transmission of Carolingian Bible Commentaries",
+      "edition": "Manuscript census, sections 23.1 and 42.1",
+      "url": "https://www.academia.edu/124955757/The_Transmission_of_Carolingian_Bible_Commentaries_in_Manuscripts_and_Printed_Editions",
+      "checked_on": "2026-12-04",
+      "query": "Check the separate manuscript and early-print records for Haimo §23.1 and Remigius §42.1."
+    },
+    {
+      "id": "eerdmans",
+      "title": "Eerdmans, The Book of Genesis",
+      "edition": "Grand Rapids, 2015",
+      "url": "https://www.eerdmans.com/9780802868459/the-book-of-genesis/",
+      "checked_on": "2026-12-04",
+      "query": "Check the 2015 translation volume and scope against Charles D. Wright’s bibliography."
+    },
+    {
+      "id": "wroot-person",
+      "title": "Bereshit, historical author page under Remigius",
+      "edition": "Bereshit, December 2026 web delivery",
+      "url": "https://bereshit.wrootpress.com/persons/remigius/",
+      "checked_on": "2026-12-04",
+      "query": "Compare all ten listed Genesis selections with the deposited Latin text and the signature of each manuscript."
+    }
+  ],
+  "catalogue_leads": [
+    {
+      "token": "Gen",
+      "author": "Remigius of Auxerre",
+      "title": "Expositio super Genesim",
+      "work_id": "work.remigius-of-auxerre.expositio-super-genesim",
+      "aliases": [
+        "RB 7195",
+        "Expositio super Genesim ad litteram"
+      ],
+      "bibliographic_locator": "Avranches BM 109, fols. 1r–35r. Edwards, CCCM 136 (1999). Schroeder, Genesis 1–3 (2015), pp. 42–85.",
+      "coverage_basis": "Complete continuous manuscript and the closing rubric. The final paragraph explains Joseph’s embalming in Clementine Gen 50:25.",
+      "identity_limit": "The manuscript’s first rubric names Alcuin. The critical editor identifies this witness with the authentic Remigius.",
+      "rights_limit": "Caen supplies the facsimiles under CC BY-NC 3.0. Modern critical and translated editions have their own rights.",
+      "next_action": "Transcribe and index the native glosses from the manuscript. Locate any licensed additional English and document the selection boundary.",
+      "source_ids": [
+        "brepols",
+        "avr109",
+        "edwards",
+        "eerdmans"
+      ]
+    },
+    {
+      "token": "Gen",
+      "author": "Haimo of Auxerre",
+      "title": "Expositio in Genesim",
+      "work_id": "work.remigius-of-auxerre.commentarius-in-genesim",
+      "aliases": [
+        "RB 3075",
+        "RB 7194",
+        "Commentarius in Genesim (PL 131)"
+      ],
+      "bibliographic_locator": "Avranches BM 68, fols. 31ra–72rb. Pez IV.1 (1723), cols. 1–126. PL 131, cols. 51–134.",
+      "coverage_basis": "The prologue and exposition reach the death and burial of Joseph and end in a prayer.",
+      "identity_limit": "Pez and Migne printed it as Remigius. The manuscript names Haimo, and the work’s incipit and ending distinguish it from RB 7195.",
+      "rights_limit": "Caen supplies the facsimiles under CC BY-NC 3.0. Modern critical and translated editions have their own rights.",
+      "next_action": "Correct source credits and review all original glosses and bounded English excerpts.",
+      "source_ids": [
+        "brepols",
+        "avr68",
+        "edwards",
+        "wroot-person"
+      ]
+    }
+  ],
+  "reconciliations": [
+    {
+      "work_id": "work.remigius-of-auxerre.expositio-super-genesim",
+      "control": "Avranches BM 109 opening and ending",
+      "reading": "The first image of fol. 1r has no ruler. Canvas 6 repeats the same page with a ruler. Canvas 74 shows the explicit on 35r. Canvas 75 shows a blank 35v."
+    },
+    {
+      "work_id": "work.remigius-of-auxerre.commentarius-in-genesim",
+      "control": "Avranches BM 68 opening and ending",
+      "reading": "The crossed rubric naming Haimo and the prologue occur on 31ra. Fol. 71v continues Genesis. On fol. 72rb the concluding Psalm text and Amen precede the separate Deuteronomy rubric."
+    }
+  ],
+  "bound": "The manuscript image sets are physically complete for these texts. They need transcription and unit-level review before manuscript-specific Catena claims."
+}

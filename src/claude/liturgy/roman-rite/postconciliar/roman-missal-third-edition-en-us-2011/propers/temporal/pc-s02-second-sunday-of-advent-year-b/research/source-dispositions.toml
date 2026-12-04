@@ -550,15 +550,14 @@ passage_ids = ["passage.gregory-the-great.homiliae-in-evangelia.wikisource-web-2
 [[sources]]
 id = "bede-in-marcum-1-1-8"
 binding_index = 44
-binding_sha256 = "2c80c38823559aae0458bc71e5fd2bca8ef5b1084af9b6543c9b111b889301d3"
+binding_sha256 = "42c0d1464641d2c19fea025ecb1a1ad889081ffe1412d44fdfa3d6d29e9d07ea"
 source_id = "artifact.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.latin-text-b8197766"
-source_fingerprint = "sha256:5faa0658dd17d4033de81f63ac4701d6ed12a0e188ab31e46d19f58eb115dbb7"
+source_fingerprint = "sha256:9e285d13912af5525a8cb174038628032d14538d9d7b2c3d2cfafc67661ad02a"
 locus = "In Marci evangelium expositio I on Mark 1:1-8, tracked Latin physical lines 4-11"
 relationship = "direct-exegesis"
-disposition = "deferred"
-reason = "Read whole in the tracked public-domain Latin; carries the Gospel. The work's locus_pattern admits only Mark 10 loci, so no passage record can carry this locus until the source library's owner widens it. Much of the block is other authors' text Bede takes over without naming them (Gregory, Hom. 7.2 and 20.2-3, on 1:3-4; Augustine, De consensu, on 1:2; Jerome on Matthew 11:10 and 3:4 on 1:2 and 1:6), so a fragment's natural boundary must be drawn around Bede's own sentences. Metadata review 2026-12-01: the work's locus_pattern was widened to books I-IV over the whole of Mark and now admits this locus, so work-locus-grammar is no longer a missing criterion; the row stays deferred for the others."
-missing_criteria = ["passage-record", "quoted-text-attribution", "natural-excerpt-boundary"]
-scripture_extents = [{ token = "Mark", first_chapter = 1, first_verse = 1, last_chapter = 1, last_verse = 8 }]
+disposition = "admitted"
+reason = "Mark 1:1–3 and 1:4–8 have separate checked readings. Bede treats the prophetic ascription, baptism, John’s clothing and his relation to Christ, with earlier patristic material preserved in his compilation. The passage records locate the complete readings in the same bound Latin artifact. Their Scripture limits and separately credited English versions are recorded in the canonical Catena."
+passage_ids = ["passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-1-1-3", "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-1-4-8"]
 
 [[sources]]
 id = "augustine-de-consensu-ii-mark-1-2-3"

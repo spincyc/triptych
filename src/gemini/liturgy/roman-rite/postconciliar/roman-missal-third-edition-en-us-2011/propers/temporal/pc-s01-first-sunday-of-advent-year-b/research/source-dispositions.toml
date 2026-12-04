@@ -845,15 +845,14 @@ passage_ids = ["passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epist
 [[sources]]
 id = "bede-in-marcum-4-13"
 binding_index = 74
-binding_sha256 = "f99925b9c612fa7c58de66a038549269184d59337f4f3a311f406497d98bef41"
+binding_sha256 = "8f5ed02528369c3eaeb78eb1a7b05e7ff3b5fa5e6313583f83c5951efa5e012e"
 source_id = "artifact.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.latin-text-b8197766"
-source_fingerprint = "sha256:5faa0658dd17d4033de81f63ac4701d6ed12a0e188ab31e46d19f58eb115dbb7"
+source_fingerprint = "sha256:9e285d13912af5525a8cb174038628032d14538d9d7b2c3d2cfafc67661ad02a"
 locus = "Bede the Venerable, In Marci Evangelium Expositio Lib. IV, cap. 13 on Mark 13:32–37 (Wikisource/Corpus Corporum lines 402–405)"
 relationship = "direct-exegesis"
-disposition = "deferred"
-reason = "Directly inspected clean Latin exposition of Mark 13:32–37, but work.bede.in-marci-evangelium-expositio currently restricts locus_pattern to Book III / Mark 10 ((?:III\\.Mc\\.10\\.42-45|Mc\\.10\\.32-45)), and modifying work.toml would alter pinned downstream fingerprints without coordinated consumer review; moreover Book IV cap. 13 lacks independent facsimile collation against Migne PL 92 cols. 266–267."
-missing_criteria = ["work-locus-pattern-update-with-fingerprint-review", "migne-pl-92-facsimile-collation", "verified-passage-registration"]
-scripture_extents = [{ token = "Mark", first_chapter = 13, first_verse = 32, last_chapter = 13, last_verse = 37 }]
+disposition = "admitted"
+reason = "The unknown day at line 402 and the exhortation to watch in lines 403–405 have distinct checked readings within Bede’s gathered commentary. The material shared with Jerome and Gregory remains in its transmitted context. The passage records locate the complete readings in the same bound Latin artifact. Their Scripture limits and separately credited English versions are recorded in the canonical Catena."
+passage_ids = ["passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-13-32", "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-13-33-37"]
 
 [[sources]]
 id = "aquinas-catena-aurea-mark-13-32-37"

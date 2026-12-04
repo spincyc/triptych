@@ -545,15 +545,14 @@ scripture_extents = [{ token = "Ps", first_chapter = 129, first_verse = 1, last_
 [[sources]]
 id = "bede-in-marc-11-22-25"
 binding_index = 32
-binding_sha256 = "298698c1d99acef802a2ae2e8d5952ae692a11cdba7761de9820a61fc9196903"
+binding_sha256 = "5e6c5ca956498c8f5e11f8784be6fba067a0d674592f3780356f5ad517c059cc"
 source_id = "artifact.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.latin-text-b8197766"
-source_fingerprint = "sha256:5faa0658dd17d4033de81f63ac4701d6ed12a0e188ab31e46d19f58eb115dbb7"
+source_fingerprint = "sha256:9e285d13912af5525a8cb174038628032d14538d9d7b2c3d2cfafc67661ad02a"
 locus = "In Marci evangelium expositio III, the comments on Mk 11:22-23 and 11:25, physical lines 338-339"
 relationship = "direct-exegesis"
-disposition = "deferred"
-reason = "Read in the bound Latin text: Notanda distinctio deprecantium; the not-yet-perfect obtain forgiveness if they first forgive. The two consecutive paragraphs are a natural unit (11:22-25). Not admitted: the work record's locus_pattern admits only Mk 10:32-45, so neither the binding nor a passage can carry this locus, and widening it would move the reviewed fingerprints of the work's other consumers; the comment was not collated with a PL 92 page image. No passage record. Metadata review 2026-12-01: the work's locus_pattern was widened to books I-IV over the whole of Mark and now admits this locus, so work-locus-grammar is no longer a missing criterion; the row stays deferred for the others."
-missing_criteria = ["page-image-collation", "passage-record"]
-scripture_extents = [{ token = "Mark", first_chapter = 11, first_verse = 22, last_chapter = 11, last_verse = 25 }]
+disposition = "admitted"
+reason = "Lines 338–339 explain faith, the mountain and forgiveness in prayer. The checked reading begins with the withered tree at line 337. Mark 11:24 belongs within that reading; it has no separate lemma here. The passage records locate the complete readings in the same bound Latin artifact. Their Scripture limits and separately credited English versions are recorded in the canonical Catena."
+passage_ids = ["passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-11-20-26"]
 
 [[sources]]
 id = "sicard-mitrale-vi-23-dicit-dominus-chants"
@@ -923,13 +922,13 @@ scripture_extents = [{ token = "Col", first_chapter = 3, first_verse = 13, last_
 [[sources]]
 id = "theophylact-in-col-3-13-16"
 binding_index = 53
-binding_sha256 = "d00e839fb95daf45801fa5500cd477a6b3775f9ede7e9bfdffc2b2cb5fc702dd"
+binding_sha256 = "5e121893e2076d62fc407a2d428ac4a2919a43ece27698ac0c145d6503cee4d5"
 source_id = "artifact.theophylact-of-ohrid.enarratio-in-evangelium-ioannis.migne-pg-124-latin-column-1864.ia-djvu-ocr-9a1fc730"
-source_fingerprint = "sha256:f613b2b003f7e7556a5cb9d38b84d668d3095cab69b4191dfe925907f05416b4"
+source_fingerprint = "sha256:9d8c2ef6b6c88f79d2cd557bd40413b3605d2a5c93b949b6c0d22c341d950a17"
 locus = "Expositio in Epistolam ad Colossenses 3:13-16, PG 124 cols. 1261-1264, physical lines 103300-103560 of the PG 124 layer"
 relationship = "direct-exegesis"
 disposition = "deferred"
-reason = "Read by research in the Latin column of the uncorrected OCR of the whole remote PG 124 layer, re-hashed here against its registered SHA-256 and byte size; the lemmata Vers. 15 Et pax Dei palmam ferat in cordibus (two thoughts contend; the peace of God as arbiter) and Vers. 16 Verbum Christi inhabitet in vobis abunde were confirmed in the layer. Not admitted: the Pauline commentary has no work record of its own (the layer is filed under the John commentary); the Latin is a translation and the edition names no translator; the Greek column was not read; the layer is remote and not collated with a page image; no passage record."
+reason = "The Latin OCR identifies the Colossians constituent, the competing thoughts on 3:15, peace as arbiter, and the word of Christ at 3:16. The checked PG 124 file contains multiple works. Oecolampadius’s established translator credit applies to the Gospel of John. The Pauline constituent still requires its own attribution, checked Greek and Latin readings, and a registered passage."
 missing_criteria = ["work-record", "edition-translator-credit", "original-language-text", "tracked-text-controller", "page-image-collation", "passage-record"]
 scripture_extents = [{ token = "Col", first_chapter = 3, first_verse = 13, last_chapter = 3, last_verse = 16 }]
 
