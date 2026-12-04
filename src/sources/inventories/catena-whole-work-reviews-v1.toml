@@ -1055,3 +1055,30 @@ reviewed = ["001-1", "001-2", "001-3", "001-4", "002-1", "003-1", "004-1a", "004
 review_sha256 = "b7f77d99dd3e79d9b61404508008baac47071069f5c8bb3cbb4e7f4f2ca88af2"
 [expressions.bindings]
 "297-1b" = ["passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-houghton-2-0-2020.scholium-297-1b-fragment-166", "passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-houghton-2-0-2020.scholium-297-1b-homily-34"]
+
+[[expressions]]
+work_id = "work.john-chrysostom.homilies-on-acts"
+edition_id = "edition.john-chrysostom.homilies-on-acts.1862-migne-pg60-harvard"
+artifact_id = "artifact.john-chrysostom.homilies-on-acts.1862-migne-pg60-harvard.complete-acts-ocr-24606925"
+sha256 = "246069256606d74ad6d1a44aac98cb43939b29aa1b0c9517cecc7eb6751d438e"
+role = "original"
+basis = "Harvard PG 60 Greek–Latin original, cols. 13–384, with 55 individually located headings. The digital OCR is an acquisition and location witness; no Greek passage is released from it without collation."
+unit_basis = "The edition’s numbered Homilies I–LV, represented decimally in sequence."
+units = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38", "39", "40", "41", "42", "43", "44", "45", "46", "47", "48", "49", "50", "51", "52", "53", "54", "55"]
+reviewed = []
+
+[[expressions]]
+work_id = "work.john-chrysostom.homilies-on-acts"
+edition_id = "edition.john-chrysostom.homilies-on-acts.1889-oxford-walker-sheppard-browne"
+artifact_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-11.ccel-web-2026-09-17.ccel-text-8bdb50c6"
+sha256 = "8bdb50c6fd132a9558cbd16808ae05000ddcc7059cfd6c1d282f4f734e539c15"
+role = "english-translation"
+basis = "The 55 numbered homilies, NPNF I.11, are separated from Romans in the same volume. Homilies XXXV and XLIII were checked from their Scripture lemma to their respective final Amen, with source notes and number shifts distinguished."
+unit_basis = "The edition’s numbered Homilies I–LV, represented decimally in sequence."
+units = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38", "39", "40", "41", "42", "43", "44", "45", "46", "47", "48", "49", "50", "51", "52", "53", "54", "55"]
+reviewed = ["35", "43"]
+segment_id = "segment.john-chrysostom.homilies-on-acts.1889-oxford-walker-sheppard-browne.complete-homilies"
+review_sha256 = "5685284429327ffbd09d08634fae2ab15e4c8f68900af65e03191fc15efd157d"
+[expressions.bindings]
+"35" = ["passage.john-chrysostom.homilies-on-acts.1889-oxford-walker-sheppard-browne.35"]
+"43" = ["passage.john-chrysostom.homilies-on-acts.1889-oxford-walker-sheppard-browne.43"]

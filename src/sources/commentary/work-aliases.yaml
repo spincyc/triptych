@@ -303,6 +303,13 @@ review:
     reason: Reviewed 2026-11-25 against the owning work record. Its canonical title Super
       Evangelium S. Ioannis lectura and alternates Commentary on the Gospel of John and Lectura
       super Ioannem match this alias group and identify Aquinas's complete Fourth-Gospel commentary.
+  - author: John Chrysostom
+    work: Homiliae in Acta Apostolorum
+    work_id: work.john-chrysostom.homilies-on-acts
+    reason: CPG 4426 is the 55 homilies of PG 60, cols. 13–384, documented by https://www.biblindex.org/en/work-edition/4473
+      and the Harvard print https://archive.org/details/patrologiaecurs28hopfgoog. The named
+      NPNF I.11 English witnesses the same 55 homilies. PG 51 has the separate four sermons
+      on the beginning of Acts.
   ambiguous_titles:
   - author: Bonaventure
     title: Commentarius in librum Sapientiae
@@ -435,6 +442,24 @@ review:
     - Commentarioli in Psalmos
     - Tractatus in librum Psalmorum
     reason: The same claim under a second of the Tractatus's titles.
+  - author: Bede
+    titles:
+    - Expositio Actuum Apostolorum
+    - Retractatio in Actus Apostolorum
+    reason: CCSL 121 separately edits the original Expositio and the later Retractatio, pp.
+      1–99 and 101–163 (https://www.brepols.net/products/IS-9782503012117-1). Heiligenkreuz
+      Cod. 237 physically transmits the first at ff. 1r–56v and the later work at ff. 63r–98v
+      (https://www.scriptoria.at/msdesc/AT3500/AT3500-237.pdf). The Latin printing separates
+      PL 92 cols. 937–996 from cols. 995–1032.
+  - author: Bede the Venerable
+    titles:
+    - Expositio Actuum Apostolorum
+    - Retractatio in Actus Apostolorum
+    reason: CCSL 121 separately edits the original Expositio and the later Retractatio, pp.
+      1–99 and 101–163 (https://www.brepols.net/products/IS-9782503012117-1). Heiligenkreuz
+      Cod. 237 physically transmits the first at ff. 1r–56v and the later work at ff. 63r–98v
+      (https://www.scriptoria.at/msdesc/AT3500/AT3500-237.pdf). The Latin printing separates
+      PL 92 cols. 937–996 from cols. 995–1032.
   also_aliases:
   - author: Isidore of Seville
     titles:
@@ -1816,7 +1841,6 @@ groups:
   - expositio actuum apostolorum
   - expositio super acta apostolorum
   - in actus apostolorum expositio
-  - retractatio in actus apostolorum
 - author: Bede
   work: In epistolas septem catholicas
   uses: 4
@@ -1910,16 +1934,6 @@ groups:
   - in lucam
   - in lucam libri sex
 - author: Bede the Venerable
-  work: Expositio Actuum Apostolorum
-  uses: 44
-  attested_by: 6
-  titles:
-  - commentary on the acts of the apostles
-  - expositio actuum apostolorum
-  - in actus apostolorum expositio
-  - retractatio in actus apostolorum
-  - retractation on the acts of the apostles
-- author: Bede the Venerable
   work: In Marci evangelium expositio
   uses: 42
   attested_by: 3
@@ -1930,6 +1944,14 @@ groups:
   - in marci evangelium expositio
   - in marci evangelium expositio libri iv
   - in marcum
+- author: Bede the Venerable
+  work: Expositio Actuum Apostolorum
+  uses: 41
+  attested_by: 6
+  titles:
+  - commentary on the acts of the apostles
+  - expositio actuum apostolorum
+  - in actus apostolorum expositio
 - author: Bede the Venerable
   work: In epistolas septem catholicas
   uses: 41
@@ -2025,6 +2047,13 @@ groups:
   - in librum tobiae allegorica interpretatio
   - in tobiam
   - on tobit
+- author: Bede the Venerable
+  work: Retractatio in Actus Apostolorum
+  uses: 3
+  attested_by: 3
+  titles:
+  - retractatio in actus apostolorum
+  - retractation on the acts of the apostles
 - author: Bede the Venerable
   work: De templo
   uses: 1

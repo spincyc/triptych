@@ -506,15 +506,22 @@ basis = "Container description ('containing the commentaries on Luke'); its OCR 
 author = "Bede the Venerable"
 title = "Expositio Actuum Apostolorum"
 whole = true
-locator = "the Liber retractationis stands at cols. 1025-1026 (leaf n521)"
-basis = "Container description ('the commentaries ... on Acts'); leaf ia-leaf-n521-0039807e carries PL 92 cols. 1025-1026 'under the running head of Bede's Liber retractationis in Actus apostolorum'. The index's alias group for this title includes 'retractatio in actus apostolorum', so both are listed under this one name."
+locator = "PL 92, cols. 937–996"
+basis = "Heiligenkreuz, Cod. 237, ff. 1r–56v (https://www.scriptoria.at/msdesc/AT3500/AT3500-237.pdf), identifies this independent work and gives the corresponding PL print range. The complete PL 92 host includes its columns."
+
+[[containers.constituents]]
+author = "Bede the Venerable"
+title = "Retractatio in Actus Apostolorum"
+whole = true
+locator = "PL 92, cols. 995–1032, including Harvard leaf n521 at cols. 1025–1026"
+basis = "Heiligenkreuz, Cod. 237, ff. 63r–98v, gives the separate Retractatio and its PL range. The stored PL 92 leaf ia-leaf-n521-0039807e bears the running title Liber retractationis; this image witnesses the later work specifically."
 
 [[containers.constituents]]
 author = "Bede"
 title = "Expositio Actuum Apostolorum"
 whole = true
-locator = "as above: the index lists the same work under both of Bede's spellings"
-basis = "Same work and evidence as the preceding row; repeated because the index carries it under 'Bede' as well as 'Bede the Venerable' and discover joins on the exact spelling."
+locator = "PL 92, cols. 937–996"
+basis = "Heiligenkreuz, Cod. 237, ff. 1r–56v (https://www.scriptoria.at/msdesc/AT3500/AT3500-237.pdf), identifies this independent work and gives the corresponding PL print range. The complete PL 92 host includes its columns."
 
 [[containers]]
 id = "work.jacques-paul-migne.patrologia-latina-volume-93"
@@ -1001,7 +1008,7 @@ author = "John Chrysostom"
 title = "Homiliae in Acta Apostolorum"
 work_id = "work.john-chrysostom.homilies-on-acts"
 whole = true
-basis = "Edition title; segment for Homily XXXV."
+basis = "NPNF I.11 gives the whole series of 55 homilies, from Homily I at CCEL line 531 through the editorial note ending at line 30994; Romans begins at line 30997. The constituent title names J. Walker, J. Sheppard and H. Browne, with George B. Stevens as reviser."
 
 [[containers.constituents]]
 author = "John Chrysostom"
@@ -66376,7 +66383,7 @@ unresolved = "Restricted conference periodical issue; its individual newsletter 
 id = "work.english-college-of-douay.douay-rheims-bible"
 manifest_sha256 = "33a0a06dd333ec0a2105e8904a7383b02cfeddcd7c3149f102704a6b95fa0dbc"
 status = "partial"
-basis = "The Gutenberg 1581 edition of this work (artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.gutenberg-text-7d10da78) distinguishes the Douay-Rheims Scripture from the accompanying annotations. The annotations from Genesis through the Second Book of Kings (2 Samuel), and those on Amos, Jonah, Nahum, Zephaniah, Zechariah and First Maccabees, are separately registered under Richard Challoner. The Matthew notes have their own New Testament annotation work and book-specific segment. The Mark notes are also checked. The John notes are also checked."
+basis = "The Gutenberg 1581 edition of this work (artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.gutenberg-text-7d10da78) distinguishes the Douay-Rheims Scripture from the accompanying annotations. The annotations from Genesis through the Second Book of Kings (2 Samuel), and those on Amos, Jonah, Nahum, Zephaniah, Zechariah and First Maccabees, are separately registered under Richard Challoner. The Matthew notes have their own New Testament annotation work and book-specific segment. The Mark notes are also checked. The John notes are also checked. The Acts annotations have been checked."
 unresolved = "This entry identifies the annotations in the first ten books and the books of Amos, Jonah, Nahum, Zephaniah, Zechariah and First Maccabees. Other books and the original-spelling appendix material are outside this review. The Matthew notes of the New Testament have been checked throughout. The Mark notes of the New Testament have been checked throughout. The John notes of the New Testament have been checked throughout."
 
 [[containers.constituents]]
@@ -66390,8 +66397,8 @@ basis = "The numbered verses in the original delivery and the separately numbere
 author = "Richard Challoner"
 title = "Annotations to the Rheims New Testament"
 work_id = "work.richard-challoner.new-testament-annotations"
-locator = "The Matthew verse notes in Gutenberg eBook 1581, between the Matthew and Mark title headings. Its Matthew segment identifies each physical paragraph. The Mark annotations have their own book segment. The John annotations have their own book segment."
-basis = "All seventy-five specific notes have independent verse-number and lemma controls in the American Douay-Rheims edition. The Bible text and the notes have separate authorship. The 10 Mark notes have been checked against the numbered American edition across all 16 chapters. The Luke segment preserves all 29 printed annotations in 28 source paragraphs across the 24 chapters, including the cross-reference at 8:10. The 32 John notes have been checked against the numbered American edition across all 21 chapters."
+locator = "The Matthew verse notes in Gutenberg eBook 1581, between the Matthew and Mark title headings. Its Matthew segment identifies each physical paragraph. The Mark annotations have their own book segment. The John annotations have their own book segment. The Acts segment identifies every note paragraph across 28 chapters."
+basis = "All seventy-five specific notes have independent verse-number and lemma controls in the American Douay-Rheims edition. The Bible text and the notes have separate authorship. The 10 Mark notes have been checked against the numbered American edition across all 16 chapters. The Luke segment preserves all 29 printed annotations in 28 source paragraphs across the 24 chapters, including the cross-reference at 8:10. The 32 John notes have been checked against the numbered American edition across all 21 chapters. All 20 Acts notes have been checked against the independent verse-numbered American edition."
 
 [[containers]]
 id = "artifact.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-1895.harvard-google-pdf-d03c5ca0"
