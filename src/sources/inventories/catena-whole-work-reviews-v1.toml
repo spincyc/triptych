@@ -645,3 +645,301 @@ unit_basis = "The Sophia Scriptura English contains all 77 numbered sections. Si
 units = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38", "39", "40", "41", "42", "43", "44", "45", "46", "47", "48", "49", "50", "51", "52", "53", "54", "55", "56", "57", "58", "59", "60", "61", "62", "63", "64", "65", "66", "67", "68", "69", "70", "71", "72", "73", "74", "75", "76", "77"]
 reviewed = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38", "39", "40", "41", "42", "43", "44", "45", "46", "47", "48", "49", "50", "51", "52", "53", "54", "55", "56", "57", "58", "59", "60", "61", "62", "63", "64", "65", "66", "67", "68", "69", "70", "71", "72", "73", "74", "75", "76", "77"]
 review_sha256 = "a6b118cbd9c92ef46c853d2be9690fb1bcca7f03e1dabb671ad7cff32341588c"
+
+[[expressions]]
+work_id = "work.bede.in-marci-evangelium-expositio"
+edition_id = "edition.bede.in-marci-evangelium-expositio.2026-sermonindex-ai"
+role = "english-translation"
+artifact_id = "artifact.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.complete-english-ec0dfa6e"
+sha256 = "ec0dfa6ef23c0da4ae66d0c44b0d91c7a2f5a3221c1cacc29df6b0b129db3ed7"
+basis = "The unchanged complete SermonIndex English file was compared with every chapter of the publisher’s separately served volume 95, pages 2–9. The work-specific colophon assigns the AI-assisted translation CC BY-SA 4.0. The original and English were aligned from the letter to the final return to Mark 16:7."
+unit_basis = "The publisher divides the English into the letter to Acca and sixteen Gospel chapters. Its separate Introduction is the one-line bibliographic “Translated from Migne…” label and supplies no authorial unit. All commentary, including the concluding retrospective on Mark 16:7, belongs to the chapter roster."
+units = ["Epistola ad Accam", "Chapter 1", "Chapter 2", "Chapter 3", "Chapter 4", "Chapter 5", "Chapter 6", "Chapter 7", "Chapter 8", "Chapter 9", "Chapter 10", "Chapter 11", "Chapter 12", "Chapter 13", "Chapter 14", "Chapter 15", "Chapter 16"]
+reviewed = ["Epistola ad Accam", "Chapter 1", "Chapter 2", "Chapter 3", "Chapter 4", "Chapter 5", "Chapter 6", "Chapter 7", "Chapter 8", "Chapter 9", "Chapter 10", "Chapter 11", "Chapter 12", "Chapter 13", "Chapter 14", "Chapter 15", "Chapter 16"]
+review_sha256 = "2b550fe28a0e41aaf0ee5af163f4814021f54813c8c1563eb1862e2c68849065"
+[expressions.bindings]
+"Epistola ad Accam" = [
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.epistola-ad-accam",
+]
+"Chapter 1" = [
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-1-1-3",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-1-4-8",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-1-9-11",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-1-12-13",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-1-14-15",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-1-16-22",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-1-23-28",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-1-29-31",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-1-32-34",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-1-35-39",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-1-40-45",
+]
+"Chapter 2" = [
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-2-1-13",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-2-14-17",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-2-18-22",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-2-23-28",
+]
+"Chapter 3" = [
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-3-1-6",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-3-7-12",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-3-13-19",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-3-20-21",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-3-22-30",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-3-31-35",
+]
+"Chapter 4" = [
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-4-1-20",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-4-21-25",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-4-26-29",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-4-30-34",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-4-35-40",
+]
+"Chapter 5" = [
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-5-1-21",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-5-22-24",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-5-25-35",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-5-36-43",
+]
+"Chapter 6" = [
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-6-1-6",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-6-6-13",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-6-14-16",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-6-17-29",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-6-30-31",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-6-32-44",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-6-45-53",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-6-54-56",
+]
+"Chapter 7" = [
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-7-1-23",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-7-24-30",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-7-31-37",
+]
+"Chapter 8" = [
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-8-1-10",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-8-11-14",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-8-15-21",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-8-22-26",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-8-27-31",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-8-32-33",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-8-34-38",
+]
+"Chapter 9" = [
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-8-39",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-9-1-7",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-9-8-12",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-9-13-28",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-9-29-31",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-9-32-36",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-9-37-40",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-9-41-47",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-9-48-49",
+]
+"Chapter 10" = [
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-10-1-12",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-10-13-16",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-10-17-22",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-10-23-27",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-10-28-31",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-10-32-34",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-10-35-41",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-10-42-45",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-10-46-52",
+]
+"Chapter 11" = [
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-11-1-11",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-11-12-14",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-11-15-19",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-11-20-26",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-11-27-33",
+]
+"Chapter 12" = [
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-12-1-12",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-12-13-17",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-12-18-27",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-12-28-34",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-12-35-37",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-12-38-40",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-12-41-44",
+]
+"Chapter 13" = [
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-13-1-2",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-13-3-8",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-13-9-13",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-13-14-23",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-13-24-27",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-13-28-31",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-13-32",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-13-33-37",
+]
+"Chapter 14" = [
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-14-1-2",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-14-3-9",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-14-10-11",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-14-12-16",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-14-17-21",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-14-22-25",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-14-26-31",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-14-32-43",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-14-44-50",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-14-51-52",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-14-53-65",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-14-66-72",
+]
+"Chapter 15" = [
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-15-1-15",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-15-16-19",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-15-20-24",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-15-25-32",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-15-33-37",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-15-38-41",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-15-42-47",
+]
+"Chapter 16" = [
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-16-1-8",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-16-9-11",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-16-12-13",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-16-14",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-16-15-18",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-16-19",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-16-20",
+  "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-16-7-reprise",
+]
+
+[[expressions]]
+work_id = "work.bede.in-marci-evangelium-expositio"
+edition_id = "edition.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne"
+role = "original"
+artifact_id = "artifact.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.latin-text-b8197766"
+sha256 = "b8197766e84dfbc56b1aee5ff09ebaa6b949131f964645733c907548b33049a2"
+basis = "The complete Latin prose of the letter and four books was reproduced byte for byte by the repository transcriber from Wikisource revision 263992. Original openings, four book divisions and final boundary were checked separately against Migne PL 92, cols. 131–302, in the 1862 facsimile."
+unit_basis = "The native letter and four books of the primary Migne witness. Book I begins at Mark 1:1, II at 4:35, III at Clementine 8:39, and IV at 13:1. Each complete reading unit has bound original words, corresponding English, and a checked primary exegetical disposition. The receipt covers the Markan sequence; further incidental or cross-book material can still be identified."
+units = ["Epistola ad Accam", "Liber I", "Liber II", "Liber III", "Liber IV"]
+reviewed = ["Epistola ad Accam", "Liber I", "Liber II", "Liber III", "Liber IV"]
+review_sha256 = "2ae5a6e562ee10abbd1376d3d185af67c123af3657b902dbd0cc7c5831fbdf38"
+[expressions.bindings]
+"Epistola ad Accam" = [
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.epistola-ad-accam",
+]
+"Liber I" = [
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-1-1-3",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-1-4-8",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-1-9-11",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-1-12-13",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-1-14-15",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-1-16-22",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-1-23-28",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-1-29-31",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-1-32-34",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-1-35-39",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-1-40-45",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-2-1-13",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-2-14-17",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-2-18-22",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-2-23-28",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-3-1-6",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-3-7-12",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-3-13-19",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-3-20-21",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-3-22-30",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-3-31-35",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-4-1-20",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-4-21-25",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-4-26-29",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-4-30-34",
+]
+"Liber II" = [
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-4-35-40",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-5-1-21",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-5-22-24",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-5-25-35",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-5-36-43",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-6-1-6",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-6-6-13",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-6-14-16",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-6-17-29",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-6-30-31",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-6-32-44",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-6-45-53",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-6-54-56",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-7-1-23",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-7-24-30",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-7-31-37",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-8-1-10",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-8-11-14",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-8-15-21",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-8-22-26",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-8-27-31",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-8-32-33",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-8-34-38",
+]
+"Liber III" = [
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-8-39",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-9-1-7",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-9-8-12",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-9-13-28",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-9-29-31",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-9-32-36",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-9-37-40",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-9-41-47",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-9-48-49",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-10-1-12",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-10-13-16",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-10-17-22",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-10-23-27",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-10-28-31",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-10-32-34",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-10-35-41",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-10-42-45",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-10-46-52",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-11-1-11",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-11-12-14",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-11-15-19",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-11-20-26",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-11-27-33",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-12-1-12",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-12-13-17",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-12-18-27",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-12-28-34",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-12-35-37",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-12-38-40",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-12-41-44",
+]
+"Liber IV" = [
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-13-1-2",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-13-3-8",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-13-9-13",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-13-14-23",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-13-24-27",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-13-28-31",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-13-32",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-13-33-37",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-14-1-2",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-14-3-9",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-14-10-11",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-14-12-16",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-14-17-21",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-14-22-25",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-14-26-31",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-14-32-43",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-14-44-50",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-14-51-52",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-14-53-65",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-14-66-72",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-15-1-15",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-15-16-19",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-15-20-24",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-15-25-32",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-15-33-37",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-15-38-41",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-15-42-47",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-16-1-8",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-16-9-11",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-16-12-13",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-16-14",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-16-15-18",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-16-19",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-16-20",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-16-7-reprise",
+]

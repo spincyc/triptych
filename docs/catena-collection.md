@@ -1,6 +1,6 @@
 # Catena collection by book
 
-Dated catalogue searches cover 47 of 73 books. Each link gives the sources searched, the prior queue, the identities reviewed and the limits of that search.
+Dated catalogue searches cover 48 of 73 books. Each link gives the sources searched, the prior queue, the identities reviewed and the limits of that search.
 
 The queue includes distinct works and unresolved bibliographic identities. Pending standing means that the author’s eligibility still requires review. The original and English columns count works with a complete edition whose native units and Scripture links have been checked. A work can count in several books. The fragment column counts distinct passages with Clementine verse links in each book.
 
@@ -18,7 +18,7 @@ Use `tools/tpt commentary-work-index queue --book Gen` with the token shown in t
 | Joshua (`Jos`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-joshua-catalogues.json) | 73 | 43 | 30 | 0 | 9 | 5 | 114 |
 | Judges (`Judg`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-judges-catalogues.json) | 80 | 40 | 40 | 0 | 6 | 4 | 169 |
 | Ruth (`Ruth`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-ruth-catalogues.json) | 68 | 23 | 45 | 0 | 1 | 0 | 13 |
-| 1 Samuel (`1Kings`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-1-samuel-catalogues.json) | 79 | 51 | 28 | 0 | 9 | 6 | 102 |
+| 1 Samuel (`1Kings`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-1-samuel-catalogues.json) | 80 | 52 | 28 | 0 | 10 | 7 | 104 |
 | 2 Samuel (`2Kings`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-2-samuel-catalogues.json) | 79 | 39 | 39 | 1 | 5 | 3 | 61 |
 | 1 Kings (`3Kings`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-1-kings-catalogues.json) | 69 | 42 | 27 | 0 | 9 | 6 | 165 |
 | 2 Kings (`4Kings`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-2-kings-catalogues.json) | 85 | 37 | 48 | 0 | 8 | 5 | 57 |
@@ -34,9 +34,9 @@ Use `tools/tpt commentary-work-index queue --book Gen` with the token shown in t
 | Proverbs (`Prov`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-proverbs-catalogues.json) | 89 | 46 | 43 | 0 | 14 | 11 | 193 |
 | Ecclesiastes (`Eccles`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-ecclesiastes-catalogues.json) | 52 | 27 | 25 | 0 | 10 | 9 | 54 |
 | Song of Songs (`Cant`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-canticles-catalogues.json) | 97 | 47 | 50 | 0 | 9 | 8 | 69 |
-| Wisdom (`Wis`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-wisdom-catalogues.json) | 60 | 30 | 30 | 0 | 8 | 7 | 47 |
+| Wisdom (`Wis`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-wisdom-catalogues.json) | 61 | 31 | 30 | 0 | 9 | 8 | 49 |
 | Sirach (`Ecclus`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-sirach-catalogues.json) | 68 | 26 | 42 | 0 | 8 | 5 | 65 |
-| Isaiah (`Is`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-isaiah-catalogues.json) | 97 | 53 | 43 | 1 | 17 | 13 | 293 |
+| Isaiah (`Is`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-isaiah-catalogues.json) | 98 | 54 | 43 | 1 | 18 | 14 | 295 |
 | Jeremiah (`Jer`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-jeremiah-catalogues.json) | 104 | 38 | 66 | 0 | 10 | 7 | 74 |
 | Lamentations (`Lam`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-lamentations-catalogues.json) | 71 | 30 | 41 | 0 | 2 | 2 | 7 |
 | Baruch (`Bar`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-baruch-catalogues.json) | 78 | 30 | 48 | 0 | 1 | 1 | 2 |
@@ -53,7 +53,7 @@ Use `tools/tpt commentary-work-index queue --book Gen` with the token shown in t
 | Zephaniah (`Soph`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-zephaniah-catalogues.json) | 67 | 28 | 39 | 0 | 1 | 0 | 11 |
 | Haggai (`Agg`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-haggai-catalogues.json) | 76 | 20 | 54 | 2 | 0 | 0 | 4 |
 | Zechariah (`Zach`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-zechariah-catalogues.json) | 75 | 26 | 48 | 1 | 4 | 4 | 81 |
-| Malachi (`Mal`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-malachi-catalogues.json) | 77 | 26 | 50 | 1 | 3 | 3 | 23 |
+| Malachi (`Mal`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-malachi-catalogues.json) | 79 | 28 | 50 | 1 | 4 | 4 | 26 |
 | 1 Maccabees (`1Mach`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-1-maccabees-catalogues.json) | 51 | 19 | 32 | 0 | 0 | 0 | 39 |
 | 2 Maccabees (`2Mach`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-2maccabees-catalogues.json) | 78 | 43 | 35 | 0 | 1 | 0 | 14 |
 
@@ -61,11 +61,11 @@ Use `tools/tpt commentary-work-index queue --book Gen` with the token shown in t
 
 | Book | Catalogue search | Queued | Eligible | Pending standing | Excluded | Verified original | Verified English | Fragments |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Matthew (`Matt`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-matthew-catalogues.json) | 113 | 79 | 34 | 0 | 20 | 15 | 1060 |
-| Mark (`Mark`) | Pending | 66 | 35 | 31 | 0 | 12 | 8 | 184 |
-| Luke (`Luke`) | Pending | 98 | 69 | 29 | 0 | 18 | 14 | 596 |
-| John (`John`) | Pending | 92 | 65 | 27 | 0 | 21 | 15 | 458 |
-| Acts (`Acts`) | Pending | 63 | 39 | 24 | 0 | 14 | 11 | 100 |
+| Matthew (`Matt`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-matthew-catalogues.json) | 114 | 80 | 34 | 0 | 21 | 16 | 1071 |
+| Mark (`Mark`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-mark-catalogues.json) | 72 | 36 | 36 | 0 | 13 | 9 | 423 |
+| Luke (`Luke`) | Pending | 100 | 71 | 29 | 0 | 19 | 15 | 616 |
+| John (`John`) | Pending | 94 | 67 | 27 | 0 | 22 | 16 | 466 |
+| Acts (`Acts`) | Pending | 65 | 41 | 24 | 0 | 15 | 12 | 107 |
 | Romans (`Rom`) | Pending | 103 | 59 | 44 | 0 | 16 | 13 | 282 |
 | 1 Corinthians (`1Cor`) | Pending | 125 | 71 | 54 | 0 | 19 | 15 | 322 |
 | 2 Corinthians (`2Cor`) | Pending | 93 | 42 | 51 | 0 | 12 | 10 | 128 |
@@ -81,9 +81,9 @@ Use `tools/tpt commentary-work-index queue --book Gen` with the token shown in t
 | Philemon (`Philem`) | Pending | 80 | 32 | 48 | 0 | 1 | 1 | 2 |
 | Hebrews (`Heb`) | Pending | 112 | 59 | 53 | 0 | 16 | 13 | 123 |
 | James (`James`) | Pending | 73 | 32 | 41 | 0 | 4 | 2 | 15 |
-| 1 Peter (`1Pet`) | Pending | 80 | 32 | 47 | 1 | 7 | 6 | 31 |
+| 1 Peter (`1Pet`) | Pending | 81 | 33 | 47 | 1 | 8 | 7 | 33 |
 | 2 Peter (`2Pet`) | Pending | 57 | 16 | 40 | 1 | 1 | 0 | 4 |
-| 1 John (`1John`) | Pending | 74 | 24 | 48 | 2 | 4 | 4 | 19 |
+| 1 John (`1John`) | Pending | 75 | 25 | 48 | 2 | 5 | 5 | 21 |
 | 2 John (`2John`) | Pending | 55 | 11 | 44 | 0 | 0 | 0 | 0 |
 | 3 John (`3John`) | Pending | 49 | 11 | 38 | 0 | 0 | 0 | 0 |
 | Jude (`Jude`) | Pending | 65 | 21 | 43 | 1 | 0 | 0 | 0 |
