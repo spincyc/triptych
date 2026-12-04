@@ -1,0 +1,1015 @@
+schema = 2
+record_type = "bindings"
+document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b"
+
+# Publication-local record of how this leaf's research used the reusable source
+# library. Written on 2026-12-03 by the research stage (iteration 0) of
+# proper-study run 6ebc2e3cd4749e63. It supplements propers/verified.md, the
+# shared owner's verified.md (findings 4-10) and research/scope.md.
+#
+# `inspected` means this run's research or context-resolution stage read the
+# stated loci itself, or searched the stated text layer. Nothing here is
+# `verified`: no reception witness was collated with a modern critical edition.
+# A `["cataloged"]` binding records a source that was not read.
+#
+# The source-registration stage (iteration 0) of the same run, on the same day,
+# registered the nine states this run had read and the library did not hold. It
+# bound them, the two dated calendar entries, three King James books and one
+# Augustine passage at the end of this file, and corrected some earlier rows.
+# research/source-dispositions.toml says what each binding was found to be.
+#
+# The research stage (iteration 1) corrected five rows after the cold review and
+# bound, at the end, three sources it then read: Bede on Luke in a clean
+# transcription, Lapide on Luke, and the page of Cyril of Alexandria on Luke that
+# holds his comment on 4:18-21. It also read Origen's homilies on Luke.
+#
+# The source-registration stage (iteration 1) registered and bound Origen's
+# homilies and bound Theodoret on 1 Thessalonians 5:16-24, which it transcribed
+# from the page images.
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-27-isaias-7c9a1228"
+loci = ["Isa.35.1-10", "Isa.61.1-11", "Isa.62.1-5"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:41639d5457be3a0a6446fe59d3c59c7561aacfef7bc43089f650a7353452bbf8"
+context = "First reading and Communion antiphon, in context. Public-domain study translation, not the proclaimed English."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-49-luke-d8269c33"
+loci = ["Luke.1.39-56", "Luke.4.14-30"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b6acab91674d3bbe04726da30c835175a133104d3db53fcf3f8e45b1d5b4ba6e"
+context = "Responsorial canticle and Alleluia verse, in context. Adds the day of reward at 4:19."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-50-john-27b8f3ed"
+loci = ["John.1.1-37", "John.3.25-30", "John.12.31"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4498ea55e49e3577649969ed0bcf456423b8aec2f9edda55586c37190dfe77a4"
+context = "Gospel, in context. Verse 27 adds a clause the Lectionary lacks (propers/verified.md finding 5)."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-57-philippians-4ff760a7"
+loci = ["Phil.4.4-9"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:54e63d9ca96234397f0c14d3931dc07c142fc0ee3372786d16091c899ccc0632"
+context = "Entrance antiphon, in context."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-59-1-thessalonians-bb539aec"
+loci = ["1Thess.5.1-28"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b4f496f1e9861b8f0047384d8644aca309128704d4d819ae3d52b9600955a61f"
+context = "Second reading, in context."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-27-isaias-0eb1c68d"
+loci = ["Isa.35.3-5", "Isa.61.1-11"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c8ebe298666fd689c0132d046e7f8fa2dfd6c20878929f328179eceec44e8ef5"
+context = "Clementine Latin compared with the Nova Vulgata and the appointed boundaries (propers/verified.md)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-49-luke-28ae5d9a"
+loci = ["Luke.1.46-56", "Luke.4.17-21"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c5eb7131bf4e265eeb034ea4bcbceb09f8cddff2c696746f2b4545321b823993"
+context = "Clementine Latin compared with the Nova Vulgata and the appointed boundaries (propers/verified.md)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-50-john-1542486b"
+loci = ["John.1.5-29"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c270c6a7cd8dcc3b81e1a00becf4d7749677c846e7c0f8abfa315e1b11bf210d"
+context = "Clementine Latin compared with the Nova Vulgata and the appointed boundaries (propers/verified.md)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-57-philippians-6a713d52"
+loci = ["Phil.4.4-7"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1fc788bbf3dabb568234efb74b3bd8af99bc07194b569682aa582748f2e47168"
+context = "Clementine Latin compared with the Nova Vulgata and the appointed boundaries (propers/verified.md)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-59-1-thessalonians-d9f2bcea"
+loci = ["1Thess.5.14-25"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:63f2390fac4a914ca715793f350af5a3465541fb51221869c18d8417916cd164"
+context = "Clementine Latin compared with the Nova Vulgata and the appointed boundaries (propers/verified.md)."
+
+[[bindings]]
+source_id = "artifact.church-of-england.king-james-version.ebible-engkjv.verse-text-56-luke-d197600a"
+loci = ["Luke.1.46-56", "Luke.4.17-21"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:8f0e09a24d36b520478242622fbea2720b59a5894ed160039dce9eb871095a0f"
+context = "Read by context resolution for verse boundaries and the end of the quotation at Luke 4:19."
+
+[[bindings]]
+source_id = "artifact.church-of-england.king-james-version.ebible-engkjv.verse-text-57-john-dcd7631a"
+loci = ["John.1.5-29"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:6a16ef47a0f4a8a474847b72fad34a9fa8f4613fa4d845312b808cb4fa3d8fb1"
+context = "Read by context resolution for verse boundaries, and for Bethabara at 1:28."
+
+[[bindings]]
+source_id = "artifact.catholic-church.nova-vulgata.vatican-official-web.liber-isaiae-9c9c78c4"
+loci = ["Isa.35.4-7", "Isa.61.1-62.8"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7474801b08df997852f5b4e259bb9bde5ca768542176bebac839ced9b61c78bc"
+context = "Lectionary Latin of the first reading, the response and the source of the Communion antiphon."
+
+[[bindings]]
+source_id = "artifact.catholic-church.nova-vulgata.vatican-official-web.evangelium-secundum-lucam-e87c89af"
+loci = ["Luke.1.46-56", "Luke.4.18-22"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:858c73da6f5bf5955bd4d37b71ee5f833d56bec82a5542eca489c4e6fe65fd96"
+context = "Lectionary Latin of the canticle; comparison for the Alleluia verse."
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.secondary-digital-pdf-0b458944"
+loci = ["p. 52", "pp. 64-65", "pp. 67-68", "pp. 70-71", "p. 81", "pp. 92-93", "pp. 98-99", "p. 102", "pp. 311-312", "pp. 370-371"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1cb25c1744f5977f70958c52c1b0cd3ee4aa100bdf216e36ae0da42b092fbce4"
+context = "Formulary, Advent Prefaces and blessing; the colour rule and calendar norms; and the pages the 2008 list changes, which are in other Masses. Read by context resolution and research (owner record)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e"
+loci = ["no. 7", "no. 8", "Praenotanda 66-68", "Praenotanda 93-94", "Praenotanda 119", "Praenotanda 123", "nos. 173-174"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:2296f2ff27bc0f11a41b7dcd2fdc09291f317bb57991d7e0dad0c08f7e7d206e"
+context = "Lectionary appointment and principles of selection; read by context resolution."
+
+[[bindings]]
+source_id = "artifact.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2027.usccb-pdf-d7997b57"
+loci = ["printed p. 12"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5968dc15a47039738f00ffdf0b412a94d165d0de22650fbe8bbf4327f4490fdc"
+context = "Occurrence, cycle and colour for 13 December 2026; read by context resolution."
+
+[[bindings]]
+source_id = "artifact.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2026.usccb-pdf-4bd9add0"
+loci = ["printed p. 46"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:6b03a6d576295053daafb5d76c438d24b48393994e5795a1b2aad2a8dd0340c0"
+context = "Same entry in the preceding calendar; read by context resolution."
+
+[[bindings]]
+source_id = "artifact.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021.usccb-chapter-ii-wayback-2026-10-15-b6bc5b79"
+loci = ["48", "51", "53", "61", "62", "66", "68", "74", "87"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:eb396fc25dcbf8037b0c03a666f014687759ad37558268f963a4e9b567a50d11"
+context = "Earlier capture that context resolution compared with the state read, which is bound below."
+
+[[bindings]]
+source_id = "artifact.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021.usccb-chapter-vii-wayback-2026-06-13-e973bb8f"
+loci = ["365"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d11e83592cd09bff2a5201e07275bfc8c7c6f983c6d0ed7525ac9d15659a9ab6"
+context = "Earlier capture that context resolution compared with the state read, which is bound below."
+
+[[bindings]]
+source_id = "artifact.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021.usccb-chapter-viii-wayback-2026-06-18-dbdf98d9"
+loci = ["372", "374"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:6a1dbfe7a21b7cc79cf19d3847735f71b56961fbcdb866daf707244a835b8a0b"
+context = "Earlier capture that context resolution compared with the state read, which is bound below."
+
+[[bindings]]
+source_id = "artifact.holy-see.notitiae.volume-44-numbers-503-504-2008.official-pdf-74c8d174"
+loci = ["journal p. 369 (physical p. 51)"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7aef8dc5b395801039529b65229dbc9b4cbe2dbf48ebf23452814b18af135031"
+context = "Emendations of the 2008 reprint for this formulary; read by context resolution."
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.2010-english-icel-antiphonary.antiphonary-pdf"
+loci = ["printed p. 7 (physical p. 15)"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3a0fc506c0d80243812d8c3fb34c5702b522cfe41a7cd70d4ab88948f44a4df5"
+context = "Antiphon identities in the ICEL antiphonary; read by context resolution. No English reproduced."
+
+[[bindings]]
+source_id = "artifact.united-states-conference-of-catholic-bishops.daily-readings.2026-12-02-page-for-2026-12-13.lectionary-8-74491114"
+loci = ["whole page"]
+role = "lead"
+states = ["cataloged"]
+context = "Earlier registered state of the readings page, known by its record only. Its bytes were not read. The state read is bound below."
+
+[[bindings]]
+source_id = "passage.catholic-church.sacramentarium-veronense.feltoe-1896.gap-campaign-20261114-advent-christmas-advent-3-main-prayer-over-the-offerings"
+loci = ["Feltoe 1896 Sacramentarium Leonianum (Veronense) printed p. 112 (artifact page 136)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:235dee8f93b4e061b90cfc85fb347b7dab64544d02896a61d44e73b3f7790643"
+context = "Source of the Prayer over the Offerings (owner finding 7)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.sacramentarium-veronense.feltoe-1896.gap-campaign-20261114-advent-christmas-latin"
+loci = ["p. 112"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:21c7abbf5e955e1a55c1650bb3c326fd28b161acc375b6918d2459e958a29af0"
+context = "Checked text in which the same prayer was read."
+
+[[bindings]]
+source_id = "artifact.catholic-church.sacramentarium-gelasianum-vetus.wilson-1894.historical-book-ocr-e4500b54"
+loci = ["p. 51", "p. 218"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:2d64972c72d09c7bfef6a319f05023a9752ba6eb5a5da0a57c90829339f3f5b2"
+context = "Early forms of the Prayer after Communion and the Prayer over the Offerings (owner findings 7, 8); text layer; also searched for Preface I."
+
+[[bindings]]
+source_id = "artifact.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.pdf-text-layout-6ca97fd7"
+loci = ["p. 114", "p. 311"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:0da5f3259e645fa4908aa632beef47483824fccf4e5b83ddc7e60b0f313fe9bb"
+context = "Third Sunday of Advent at St Peter, its chants, and the Advent blessings (owner findings 4-9); text layer; also searched for Preface I."
+
+[[bindings]]
+source_id = "artifact.catholic-church.liber-mozarabicus-sacramentorum.ferotin-1912.ia-djvu-ocr-lelibermozarabic06cath"
+role = "negative-search"
+states = ["searched"]
+source_fingerprint = "sha256:40b2ff92d2d27454d995322060ea0db49bc3059da68428e98ee4e7da47c7feb0"
+context = "Preface I: no antecedent found here (owner finding 10). Bounded: literal, within physical lines; OCR damage and line breaks can hide a match."
+search_scope = "The complete tracked OCR text of Férotin 1912."
+searched_on = "2026-12-03"
+search_mode = "raw-line-literal-casefold-v1"
+query = "humilitate carnis"
+method = "tools/source-library search, casefolded physical-line literal search, replayed by validation."
+matching_line_count = 0
+
+[[bindings]]
+source_id = "artifact.holy-see.notitiae.1989-volume-25-number-273.official-complete-pdf-f5c59bcb"
+loci = ["pp. 354-355"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:8b24b868478aba8a7703ff082fb7780ac681f2877de4f6808491405c602ce3e5"
+context = "Ward, text of the Rotulus of Ravenna no. 25: source of the Collect (owner finding 6). Fetched whole and hash-matched."
+
+[[bindings]]
+source_id = "passage.jerome.commentarii-in-isaiam.2026-12-02-wikisource-migne.isaiah-61-1-3"
+loci = ["Book 17, Isaiah 61:1–3"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:76fbe23d21d41f7a3c3f179cd9f25dba6421eb8918083cfbd5f3144d38bf8184"
+context = "Christ speaks as man; year of favour and day of recompense. Readings 1 and 3."
+
+[[bindings]]
+source_id = "passage.jerome.commentarii-in-isaiam.2026-12-02-wikisource-migne.isaiah-61-10-11"
+loci = ["Book 17, Isaiah 61:10–11"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:28646a3aa84f9a3a9fb782d14da40f351b4c940783acf49f17b6df995b34a9a6"
+context = "The Church answers Christ. Reading 1."
+
+[[bindings]]
+source_id = "passage.jerome.commentarii-in-isaiam.2026-12-02-wikisource-migne.isaiah-35-3-10"
+loci = ["Book 10, Isaiah 35:3–10"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a62a94fba227774005b6136258850bf746bdf07d09ed1cec8cbb57ba8e375deb"
+context = "The coming Judge as the reason not to fear. Reading 3."
+
+[[bindings]]
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.wikisource-part-8-latin-text"
+loci = ["74.2", "74.4"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:16b6bd931cc8d47c8c4027712cd065055300b817e371a88ac4d44029bc704d4e"
+context = "One speaker as bridegroom and bride in Isaiah 61:10. Reading 1."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-7.ccel-web-2026-09-17.ccel-text-266502c9"
+loci = ["Tract. in Ioh. 2.1-8", "Tract. in Ioh. 4.1-13"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:10294711891b3ca7163bf578e02d0a027dbd110257bdaf2fb0b89b65ffe858de"
+context = "Witness to the light; two comings and two heralds. Readings 2 and 3."
+
+[[bindings]]
+source_id = "passage.augustine.sermo-288.1845-migne-pl38.288.2"
+loci = ["288.2"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:827c4626fcc5a4cf5881df0c37c95a7527e195479a0949f58a5d70c30bcd19fe"
+context = "Voice and Word, the lamp and the hidden Lord. Reading 2."
+
+[[bindings]]
+source_id = "passage.augustine.sermo-288.1845-migne-pl38.288.5"
+loci = ["288.5"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:83e3a1433dbe92bd71d546fd1ef146080d3431acfa89b1fdb26fd66a97f5dfc2"
+context = "Voice and Word, the lamp and the hidden Lord. Reading 2."
+
+[[bindings]]
+source_id = "passage.augustine.sermo-293.1845-migne-pl38.293.3"
+loci = ["293.3"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:386af06e027dbcbff50e6975d944fd9145dea26c24d343a873368940a8257e23"
+context = "Lamp and weak eyes; God hidden in the man. Reading 2."
+
+[[bindings]]
+source_id = "passage.augustine.sermo-293.1845-migne-pl38.293.4"
+loci = ["293.4"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7121320c132b73a81453595c6f0a5fb67af40008f127f441e7a0bf7ceaab90f0"
+context = "Lamp and weak eyes; God hidden in the man. Reading 2."
+
+[[bindings]]
+source_id = "passage.augustine.sermo-293.1845-migne-pl38.293.5"
+loci = ["293.5"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:fb1891be37b9352624bb7846a4e1518acc305581d9e20e084846c3e26ef38705"
+context = "Lamp and weak eyes; God hidden in the man. Reading 2."
+
+[[bindings]]
+source_id = "passage.augustine.sermo-293.1845-migne-pl38.293.5-caro-factum"
+loci = ["293.5"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:17d49615dc91928c4d66e9b22c20b7f9885dd66df70ece1d7bdced69c2cdc831"
+context = "Lamp and weak eyes; God hidden in the man. Reading 2."
+
+[[bindings]]
+source_id = "passage.augustine.sermo-293.1845-migne-pl38.293.6"
+loci = ["293.6"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:0a2860fc4fb8bf73e5369cef8c88dbd4af70156e9c1e188775cc95dc0c9055ce"
+context = "Lamp and weak eyes; God hidden in the man. Reading 2."
+
+[[bindings]]
+source_id = "passage.augustine.sermo-171.1845-migne-pl38.171.1"
+loci = ["171.1"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:fd4590131f32b63664cd37449d33a92c41f9f7932bff2f21121b86ec3ed7570a"
+context = "Rejoice in the Lord who became near by mercy. Readings 1 and 2."
+
+[[bindings]]
+source_id = "passage.augustine.sermo-171.1845-migne-pl38.171.2"
+loci = ["171.2"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:44506e58e651207be1af0603aa06bdbfd11e383eff6f4a90f7fb5e20fa2ebb72"
+context = "Rejoice in the Lord who became near by mercy. Readings 1 and 2."
+
+[[bindings]]
+source_id = "passage.augustine.sermo-171.1845-migne-pl38.171.3"
+loci = ["171.3"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4fce662249b1e8415b59d87f0986f7643f815248fbf4dce97cf5128d31badf77"
+context = "Rejoice in the Lord who became near by mercy. Readings 1 and 2."
+
+[[bindings]]
+source_id = "passage.augustine.sermo-171.1845-migne-pl38.171.4"
+loci = ["171.4"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:18778bd7b61151b7356cabf16f5fd6bdb44555d6d486b58e583a122cb5c19f62"
+context = "Rejoice in the Lord who became near by mercy. Readings 1 and 2."
+
+[[bindings]]
+source_id = "passage.augustine.sermo-171.1845-migne-pl38.171.5"
+loci = ["171.5"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:95633238767626b90032358468d87a61254e345ee0cdf6ec954837005b939dc0"
+context = "Rejoice in the Lord who became near by mercy. Readings 1 and 2."
+
+[[bindings]]
+source_id = "passage.augustine.sermo-21.1845-migne-pl38.21.2"
+loci = ["21.2"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c25ce06fba9eefe7e7a9788f7a73e39b4cce6599095dbfd6c567343d3c4d67b7"
+context = "Near to the humble, far from the proud. Reading 2."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-1.ccel-web-2026-10-13.ccel-text-21000696"
+loci = ["Aug. Ep. 130.18"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:8107c8312db683f3a6bfab04fe1f0992df14d62972def172358894ca9f8ac889"
+context = "Unceasing prayer as unceasing desire (1 Thess 5:17). Reading 2."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-5.ccel-web-2026-09-17.ccel-text-bf3dd167"
+loci = ["Aug. De anima 4.19", "Aug. De anima 4.36"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:2faecd3dc73e33988e6c7ac3abd9fc216c3cce4161daa677940ab8a88e44baef"
+context = "Spirit, soul and body in 1 Thess 5:23 (scope.md 3.3)."
+
+[[bindings]]
+source_id = "passage.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.7.1-4-john-1"
+loci = ["7.1-4"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a2a8fae62b330806d857c39164a19dc9895f16ec991cbd4b064834ca47b90814"
+context = "Elijah in spirit; the hidden majesty; the sandal. All three readings."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-14.ccel-web-2026-12-03.ccel-text-e26f55f8"
+loci = ["Chrys. In Ioh. hom. 6", "Chrys. In Ioh. hom. 16", "Chrys. In Ioh. hom. 17"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3b305996f48b80c1fd796b6606f16b1b244871a5d0795c46f5e839719ef8786e"
+context = "Witness for the hearers; one among the many. Reading 2."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-13.english-ccel-web-2026-09-05.ccel-npnf113-text-54274dd9"
+loci = ["Chrys. In Phil. hom. 14", "Chrys. In 1 Thess. hom. 10", "Chrys. In 1 Thess. hom. 11"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:374d296602c0a52e4c252ad0e7704b9c9952d06f6b66b891bb391c8509c390db"
+context = "Nearness of the Judge and joy from sorrow; the lamp of the Spirit; spirit, soul and body."
+
+[[bindings]]
+source_id = "passage.john-chrysostom.homilies-on-philippians.ccel-web-2026-09-17.14"
+loci = ["14"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7fcb75054546e683934836cb185fd776f623029ab5dc362161e98338f06f3978"
+context = "The registered passage of the same homily."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-7.ccel-web-2026-10-06.ccel-text-56d84cfa"
+loci = ["Cyr. Hier. Cat. 3.2", "Cyr. Hier. Cat. 19.10", "Cyr. Hier. Cat. 22.8"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1f357ee73bda8276cc25eb0133278376e91529929c0187de2d364f9c3b192261"
+context = "John's cry and Isaiah 61:10 addressed to candidates for baptism. Reading 1."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-5.ccel-web-2026-11-30.ccel-text-cef97404"
+loci = ["Greg. Nyss. On the Baptism of Christ, close", "Greg. Nyss. On the Making of Man 8.5"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:f546e69770630b8ab74200223d99bac63b8bfc4b0e57d93b6371a4b2a1a2e74a"
+context = "The baptized sing Isaiah 61:10; spirit, soul and body."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-1.ccel-web-2026-11-30.ccel-text-b9104097"
+loci = ["Eus. HE 10.4.47-49"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:01d432663b03c2d45ffcf661261aa451876f2b4bd78017f564c053ed3d5a8c28"
+context = "The Church speaks Isaiah 61:10-11. Support only."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-10.ccel-web-2026-10-13.ccel-text-14fa05cc"
+loci = ["Ambr. Ep. 63.4-6"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:71c2da20461a210a60d7d1b536390ec6048ba02c13e0ded9ae509ae12ae1f926"
+context = "Christ standing in the midst; standing and seated. Readings 2 and 3."
+
+[[bindings]]
+source_id = "artifact.ante-nicene-fathers.volume-1.ccel-web-2026-10-13.ccel-text-ee9c7f0a"
+loci = ["Iren. Adv. haer. 3.10.2"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:55185d261b4711561d2908f7ad9d4398cd02feb77eac70722120ef8090518990"
+context = "Mary's song as prophecy on the Church's behalf. Reading 1."
+
+[[bindings]]
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.wikisource-liber-ii-4084596e"
+loci = ["2.26", "2.27", "2.28"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3847ea12c5eedcafb3dc33024c78f997d518de28e1a0f88b547de5e54777886e"
+context = "Mary's soul and spirit in each. Reading 1."
+
+[[bindings]]
+source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.luke-1-26"
+loci = ["2.26"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:bfa92c1f0e047a329909c1fcca62df0238a565def116c357c2fe9d0501a256ab"
+context = "Registered passage of the same section."
+
+[[bindings]]
+source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.luke-1-27"
+loci = ["2.27"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a6025936481ad284e3779500c11d83b818a3650185d8af944b315d126ef4246d"
+context = "The Lord is magnified in us. Registered passage."
+
+[[bindings]]
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.wikisource-liber-iv-350594c8"
+loci = ["4.44", "4.45"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d3ec3722605ea545b53a5679bd296b1619d3dbc44a32fa666f9197430fb19dfd"
+context = "The anointing; a year without end, of lasting fruit and rest. Support for Reading 3."
+
+[[bindings]]
+source_id = "artifact.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.ia-djvu-text-2681d6ae"
+loci = ["1"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3135edf75956831e8041fdb00aad271d810c034f0c1d968932aa87f1ddd5d666"
+context = "First reading of Bede on Luke 1:46-55, in OCR. The clean transcription bound below replaces it for use."
+
+[[bindings]]
+source_id = "passage.cyril-of-alexandria.commentary-on-john.english-pusey-randell-lfc-1874-1885.book-1-john-1-22-23"
+loci = ["1"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:8a116e460e9831ca579f0382eae281ca7697e3eca31a2c3088706d3acc2f580b"
+context = "The looked-for Lord within the doors. Reading 2."
+
+[[bindings]]
+source_id = "passage.cyril-of-alexandria.commentary-on-john.english-pusey-randell-lfc-1874-1885.book-1-john-1-26-28"
+loci = ["1"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:6527831c4e5423cc2d1f177983513ac366b30a27115a8fca8773ac0bc13966cb"
+context = "Unknown because of the veil of the flesh. Reading 2."
+
+[[bindings]]
+source_id = "passage.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.luke-4-16"
+loci = ["Luke 4:16, English translation pp. 58–59"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:cdf00c706a9ca539b8625110807d9bd03f75571248e70aa5c25dcd4dc041cacd"
+context = "The Son anointed in our nature. Reading 1."
+
+[[bindings]]
+source_id = "passage.origen.commentarii-in-iohannem.2026-12-03-menzies-anf9-ccel.6.15"
+loci = ["6.15"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a3a9fdc0a2add042ffb70bc6451d78acd05f6b1ba0c1438a8564af389379bc9a"
+context = "The Word in every rational being; Bethabara. Support only."
+
+[[bindings]]
+source_id = "passage.origen.commentarii-in-iohannem.2026-12-03-menzies-anf9-ccel.6.22"
+loci = ["6.22"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ca2c0ebed005814b1050a6b0fcd22778c9002582b8ed2871326e1ef046639e6e"
+context = "The Word in every rational being; Bethabara. Support only."
+
+[[bindings]]
+source_id = "passage.origen.commentarii-in-iohannem.2014-first1kgreek-preuschen.john-1-28-bethabara"
+loci = ["VI.204 (VI.40, older VI.24)"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:8df29c8763667b11edbec3a8d423b3ea7f1959a36ba74ff89ce0cf8ad8813253"
+context = "The Word in every rational being; Bethabara. Support only."
+
+[[bindings]]
+source_id = "passage.theodoret-of-cyrus.interpretatio-epistolae-ad-philippenses.1864-migne-pg82-paris.philippians-4-4-7"
+loci = ["Philippians 4:4-7"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:8ac56ec6593f1747cf935e04b08e0dc49d3b0d8eb31ce65a3a2474fbdcd83c4d"
+context = "The judge is near. Support only."
+
+[[bindings]]
+source_id = "artifact.theodoret-of-cyrus.interpretatio-epistolae-ad-galatas.1864-migne-pg82-paris.ia-djvu-ocr-db2067fd"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a87476c2b0a367a5ea19bffcd2900f76722fb54389febaaa91e58f5606dfc2fa"
+context = "Theodoret on 1 Thessalonians 5:16-24, read in Greek in this volume's text layer. Support for Readings 1, 2 and 3. Fetched whole and hash-matched."
+
+[[bindings]]
+source_id = "artifact.theophylact-of-ohrid.enarratio-in-evangelium-ioannis.migne-pg-124-latin-column-1864.ia-djvu-ocr-9a1fc730"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:9d8c2ef6b6c88f79d2cd557bd40413b3605d2a5c93b949b6c0d22c341d950a17"
+context = "Theophylact on 1 Thessalonians 5:16-24 read in this volume, carrying Chrysostom. Fetched whole and hash-matched."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.expositio-super-isaiam-ad-litteram.2026-11-23-corpus-thomisticum.chapters-50-66-5300798b"
+loci = ["Isa.61"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:22ba450dad5ea54b90bfd0503a3ab4661fc400d960caa9a3b87d84eef6935289"
+context = "Speaker, vengeance and bridal pair. Readings 1 and 3. Restricted; fetched whole and hash-matched."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.expositio-super-isaiam-ad-litteram.2026-12-01-corpus-thomisticum.chapters-34-39-dfe2d40d"
+loci = ["Isa.35"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ce06acb793daca3609ec91fb09ccefc3f5a3e27fa19a0ff050d5fc155c1c630b"
+context = "Literal and figurative senses of the coming. Reading 3. Restricted; fetched whole and hash-matched."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.super-primum-ad-thessalonicenses.latin-corpusthomisticum-2026-10-13.aquinas-thess-fe77f056"
+loci = ["1Thess.5.14-24"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7f738f242b6568cae5dd14d428fda1937788bfe718c50f14616e1bff13639722"
+context = "Unceasing prayer; spirit and soul; the coming. Readings 2 and 3. Restricted; fetched whole and hash-matched."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.super-evangelium-ioannis-lectura.2026-12-02-corpus-thomisticum.chapter-1-cbd03990"
+loci = ["1.4"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a29289829085ac83e786045c445c8c5a5735021220108b3014660faaa076387e"
+context = "Chapter 1, lectures 4, 12 and 13, on John 1:6-8 and 19-28 (the locus pattern admits one lecture digit). All three readings. Restricted; fetched whole and hash-matched."
+
+[[bindings]]
+source_id = "passage.thomas-aquinas.super-philippenses.dessain-volume-2-1857.philippians-4-4-7"
+loci = ["Cap. 4, on 4:4-7"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:016bb8808033a6fe214b0ac25153c3edfada9b22c0d6e2b370ac07751c8ebd95"
+context = "Five ways the Lord is near. Readings 2 and 3."
+
+[[bindings]]
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-adventu-3.4-triplicem-adventum-checked-text-83c9a85d"
+loci = ["column-45"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:eca7aa5a77abb61817d53314cf3a812a67af1aaa3807e80426da33fd719ebdbe"
+context = "Comings of Christ, checked extract. Readings 2 and 3; not a comment on this Mass. Sermon 3.4."
+
+[[bindings]]
+source_id = "passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-adventu-3.4-triplicem-adventum"
+loci = ["column-45"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a344780cc04f360cb67bd973e09e0102f521967246035752f46bdf78ca344c47"
+context = "The registered passage of the same extract."
+
+[[bindings]]
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-adventu-4.1-duo-adventus-checked-text-1280a8a1"
+loci = ["column-47"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:09f3e9bf13b0ee58f0762cdfa2047110e8dd67fbd2d8258997a6d3d7b98bf428"
+context = "Comings of Christ, checked extract. Readings 2 and 3; not a comment on this Mass. Sermon 4.1."
+
+[[bindings]]
+source_id = "passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-adventu-4.1-duo-adventus"
+loci = ["column-47"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ed89e92526f74f6b3d97e0729cce867cab0ae8a263ef091c47b16d4d865c2af2"
+context = "The registered passage of the same extract."
+
+[[bindings]]
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-adventu-5.1-checked-text-3ba65d87"
+loci = ["column-50"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3ab0475425ce23dd8df96b7998a4e604193a299ee8d678686697d0fa6d70c57a"
+context = "Comings of Christ, checked extract. Readings 2 and 3; not a comment on this Mass. Sermon 5.1."
+
+[[bindings]]
+source_id = "passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-adventu-5.1"
+loci = ["column-50"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:06ae8df3ff48172b7674b9d8a2f624d98750ddc724503db627ecb52f5daa5da5"
+context = "The registered passage of the same extract."
+
+[[bindings]]
+source_id = "artifact.cornelius-a-lapide.commentaria-in-quatuor-evangelia.1908-grant-mossman.volume-5-ocr-19cdd18b"
+loci = ["John.1.20-28"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:52ff600e2fdd9cf5e92157d35b2f7ee874162dfefc4beeff58787084fd3eac1b"
+context = "Two forerunners. Support for Reading 3."
+
+[[bindings]]
+source_id = "artifact.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.ia-djvu-text-197365b2"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:aa41c60535fe74b07ae88130bf2c70aba39ae301cac11cc10b42d19bc717db58"
+context = "Opened only to establish that it ends before Philippians and 1 Thessalonians."
+
+[[bindings]]
+source_id = "artifact.rupert-of-deutz.de-divinis-officiis.latin-migne-pl-170.ia-djvu-ocr-2e2ca850"
+loci = ["III.4"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7ec56124e31762f147f8aed197516894e92dc2d5ec7de99bcc91a9f11d1a98d3"
+context = "Introit and Communion. Support for Reading 3."
+
+[[bindings]]
+source_id = "artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.ia-djvu-ocr-ea9fd813"
+loci = ["V.3"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:f7ef227833c6454f7bea588021ba7c000d14f6dc1220746e710f6f3d8a19f761"
+context = "Follows Rupert; gives John 1:19 as one Gospel."
+
+[[bindings]]
+source_id = "artifact.honorius-augustodunensis.gemma-animae.1895-garnier-migne-pl-172.ia-djvu-ocr-2ebfcb5f"
+loci = ["III.2", "III.3", "IV.101"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:665511bc1fd8296ba8431c2e3e3717b6e29df4fa145e1b6706a78bf81dafd667"
+context = "Introit and the second coming. Support for Reading 3. Sacramentarium 91 read in the same volume."
+
+[[bindings]]
+source_id = "artifact.william-durandus.rationale-divinorum-officiorum.1568-durandus-and-beleth-composite.ia-djvu-ocr-2bd5ccb5"
+loci = ["VI.5"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:0743746c9c3b58e9410502e22024af6353831bc135a69f0530a4c7919a0a3b7e"
+context = "Introit and Communion. Support for Reading 3."
+
+[[bindings]]
+source_id = "artifact.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.ia-djvu-ocr-b9b266dd"
+loci = ["VI.5"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5be12620687e1829e19de144d3c79009d8b9dce221c126174799a60e3facbb4a"
+context = "Same chapter in a second printing."
+
+[[bindings]]
+source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1870-volume-1.ia-djvu-text-45b59caa"
+loci = ["vol-i-p-209", "vol-i-p-210", "vol-i-p-211", "vol-i-p-212", "vol-i-p-213", "vol-i-p-214", "vol-i-p-215"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1d8034d8c49335cfa0b95c6473da3bab76378c97bf83cf22648ab1410635864c"
+context = "Shared chants, Gospel and prayers; printed text of the older chants (owner findings 4 and 5). Support for Readings 2 and 3."
+
+[[bindings]]
+source_id = "artifact.ildefonso-schuster.the-sacramentary.1924-burns-oates-washbourne-volume-1-english.isidore-machine-text-e78f3515"
+loci = ["pp. 325-329"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ba1999084cfbd51b025743c26d07fc6b441d12c5bdd506f9d5ce07c875628280"
+context = "Shared chants, Gospel and prayers. Support for Readings 1 and 3."
+
+[[bindings]]
+source_id = "artifact.amalarius-of-metz.liber-de-ordine-antiphonarii.latin-migne-pl-105.ia-djvu-ocr-f6438466"
+loci = ["c. 10"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:fee49e6e75127cc9264d6a1d1194669c283f53418d51dcb74c97df395e0e8481"
+context = "An Office responsory, not this antiphon."
+
+[[bindings]]
+source_id = "artifact.berno-of-reichenau.libellus-de-quibusdam-rebus-ad-missae-officium-pertinentibus.latin-migne-pl-142.ia-djvu-ocr-991758f7"
+loci = ["incipit lists"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4778aee25531318267265263f4cd2dd69bb05dcae281e5fd650bbf8d6e3433d3"
+context = "Lists incipits only."
+
+[[bindings]]
+source_id = "artifact.john-beleth.summa-de-ecclesiasticis-officiis.latin-migne-pl-202.ia-djvu-ocr-22b781bf"
+role = "negative-search"
+states = ["searched"]
+source_fingerprint = "sha256:8364cabda52e3c0490a6ba2aced518d8ebe2c2b59f25ad29727ddb7cd4156904"
+context = "Beleth: no line has the Introit of this Sunday. Bounded: literal, within physical lines; OCR damage can hide a match."
+search_scope = "The complete tracked OCR text of PL 202."
+searched_on = "2026-12-03"
+search_mode = "raw-line-literal-casefold-v1"
+query = "Gaudete in Domino"
+method = "tools/source-library search, casefolded physical-line literal search, replayed by validation."
+matching_line_count = 0
+
+[[bindings]]
+source_id = "artifact.bernold-of-constance.micrologus-de-ecclesiasticis-observationibus.latin-migne-pl-151.ia-djvu-ocr-f7de4b32"
+role = "negative-search"
+states = ["searched"]
+source_fingerprint = "sha256:d18f2adf9a8a4257e4b9826ccbdb1d910b32559fefc9cadede2219c903d8a9bf"
+context = "Bernold of Constance: no line has the Introit of this Sunday. Bounded: literal, within physical lines; OCR damage can hide a match."
+search_scope = "The complete tracked OCR text of PL 151."
+searched_on = "2026-12-03"
+search_mode = "raw-line-literal-casefold-v1"
+query = "Gaudete in Domino"
+method = "tools/source-library search, casefolded physical-line literal search, replayed by validation."
+matching_line_count = 0
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-47-matthew-dd0ba183"
+loci = ["Matt.11.14"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ed47ecb092ecb6256fb84450e8ad39d0debf2efe6c65442199a76a7fb1a8b98b"
+context = "Jesus names John as Elijah; the text John 1:21 seems to contradict. Reading 3."
+
+[[bindings]]
+source_id = "artifact.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.ia-djvu-text-a66ad9a3"
+role = "negative-search"
+states = ["searched"]
+source_fingerprint = "sha256:7d7edebc95dca1e4cf1a7074359b2be96f8752ec435a17537ea6a4d303e02219"
+context = "Bernard: no line quotes Isaiah 61:10 in this wording. Bounded: literal, within physical lines. The Latin extracts used are bound separately."
+search_scope = "The complete tracked OCR text of the 1921 English volume."
+searched_on = "2026-12-03"
+search_mode = "raw-line-literal-casefold-v1"
+query = "garments of salvation"
+method = "tools/source-library search, casefolded physical-line literal search, replayed by validation."
+matching_line_count = 0
+
+[[bindings]]
+source_id = "passage.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.publish-adv-03-postcommunion"
+loci = ["adv-03/postcommunion"]
+role = "lead"
+states = ["cataloged"]
+context = "Public-domain English of the older Prayer after Communion, known from the translations inventory (propers/verified.md)."
+
+# Bound by the source-registration stage.
+
+[[bindings]]
+source_id = "artifact.church-of-england.king-james-version.ebible-engkjv.verse-text-23-isaiah-1cfe2701"
+loci = ["Isa.35.3-5", "Isa.61.1-11"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:56e9f08dd844a44e6c892ef09c7a8fd5eb6c1413983dc2703cf0bed6739ba024"
+context = "Read by context resolution for verse boundaries."
+
+[[bindings]]
+source_id = "artifact.church-of-england.king-james-version.ebible-engkjv.verse-text-64-philippians-7cb6794f"
+loci = ["Phil.4.4-7"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:e6e78f9f9c6d2c787f0312a53bf24c50b729f26e26470da9efd55eae3c18cd75"
+context = "Read by context resolution for verse boundaries."
+
+[[bindings]]
+source_id = "artifact.church-of-england.king-james-version.ebible-engkjv.verse-text-66-1-thessalonians-68b81afb"
+loci = ["1Thess.5.14-25"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:069ed17c898d2a8f114df4b46f08e2fda78399c06b195fe40d0860d844cb8164"
+context = "Read by context resolution for verse boundaries."
+
+[[bindings]]
+source_id = "artifact.catholic-church.nova-vulgata.vatican-official-web.evangelium-secundum-ioannem-bea22a15"
+loci = ["John.1.6-33"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:cae54b5eca35d40ef25233b9a098f5d2e1e4142f7e70227d1f1523c385dabf18"
+context = "Lectionary Latin of the Gospel, in context. Read by context resolution and research."
+
+[[bindings]]
+source_id = "artifact.catholic-church.nova-vulgata.vatican-official-web.epistula-i-ad-thessalonicenses-b0f61575"
+loci = ["1Thess.5.16-28"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b87d6e225283f3305e481c41879376b4f6fb08eb82be2639675caeeb02da932f"
+context = "Lectionary Latin of the second reading. Read by context resolution and research."
+
+[[bindings]]
+source_id = "artifact.catholic-church.nova-vulgata.vatican-official-web.epistula-ad-philippenses-3ffa8bf1"
+loci = ["Phil.4.4-8"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c771749498cee66e608c61a95a5002cad333f331eb00d3803b3efc37312bc0a2"
+context = "Latin compared with the Entrance antiphon. Read by context resolution and research."
+
+[[bindings]]
+source_id = "artifact.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021.usccb-chapter-ii-html-2026-12-03-5636017b"
+loci = ["48", "51", "53", "61", "62", "66", "68", "74", "87"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:cc029f9f8ace7c68a204712836451b217211aa9093ae803146c556906e56bb6f"
+context = "The state in which context resolution read these numbers."
+
+[[bindings]]
+source_id = "artifact.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021.usccb-chapter-vii-html-2026-12-03-f68f86e5"
+loci = ["365"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:61a474c67c49fddf8040f50fbccb4070bb9f4d33b195d31272d727639c2d84ce"
+context = "The state in which context resolution read these numbers."
+
+[[bindings]]
+source_id = "artifact.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021.usccb-chapter-viii-html-2026-12-03-27dc57d0"
+loci = ["372", "374"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ad41dcdfe3e1e9dd41499fa8d7d4440a70477a00c7ee85303b15ce40c80d31cd"
+context = "The state in which context resolution read these numbers."
+
+[[bindings]]
+source_id = "artifact.united-states-conference-of-catholic-bishops.daily-readings.2026-12-03-page-for-2026-12-13.lectionary-8-5b57ea68"
+loci = ["whole page"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:78f914009cba47784aa9207c3ceb7ae6e5c9f5d1822e9150a46dbe5ec2d0c142"
+context = "Headings, citations and extents of the appointed readings. Read by context resolution and research; no wording kept."
+
+[[bindings]]
+source_id = "passage.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2027.december-13-third-sunday-of-advent"
+loci = ["december-13-third-sunday-of-advent"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a4448804c0b197a5d3c281b5ba739221b8d0fc06d9c54d5fa4d8f5ee08960fcc"
+context = "The dated entry on which the occurrence rests."
+
+[[bindings]]
+source_id = "passage.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2026.december-13-third-sunday-of-advent"
+loci = ["december-13-third-sunday-of-advent"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d3accd4eab9c697fe9534dfc7427af71c072a92f67e8e73c344f51e52fc59883"
+context = "The same entry in the preceding calendar."
+
+[[bindings]]
+source_id = "artifact.catholic-church.de-benedictionibus.2026-12-03-catholic-culture-1989-us-transcription.advent-wreath-html-bfb600dc"
+loci = ["1509", "1510", "1511", "1512", "1513", "1514", "1515", "1516", "1517", "1518"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:6f81ccc626dce7862e215b6b6ac4fa825c9a864fc04e1583626392c976b5f177"
+context = "Order for an Advent wreath, read by context resolution for the branch advent-wreath."
+
+[[bindings]]
+source_id = "artifact.holy-see.notitiae.1986-volume-22-numbers-240-242.official-complete-pdf-3fa22ee9"
+loci = ["pp. 484-488"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:91fa4424d533c4f37e8688ae4336aadcf0fe578e077d9132003676888e306ef5"
+context = "Johnson and Ward on the sources of this formulary (owner findings 6-8)."
+
+[[bindings]]
+source_id = "passage.nicene-and-post-nicene-fathers.series-1-volume-7.new-york-1888.augustine-tract-in-io-4.7"
+loci = ["Augustine, In Iohannis Evangelium Tractatus IV.7"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ebbc4d5416f4a95ce3cc9e7a8643c9bf0b34b0c3f2f018d74bd22e39490b102b"
+context = "The herald who says come, not go away. Registered passage of a section also read in the volume bound above. Reading 3."
+
+# Bound by the research stage (iteration 1).
+
+[[bindings]]
+source_id = "artifact.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.wikisource-in-lucam-116db0ca"
+loci = ["Lc.1.46", "Lc.1.47", "Lc.1.48", "Lc.1.49", "Lc.1.50", "Lc.1.51", "Lc.1.52", "Lc.1.53", "Lc.1.54", "Lc.1.55", "Lc.4.16", "Lc.4.17", "Lc.4.18", "Lc.4.19", "Lc.4.20", "Lc.4.21"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a8214a57556d9412ed34e019cedb24cfaeaa8a7160276453c7b23875c0214805"
+context = "The year of favour and the day of recompense, for Reading 3; the Magnificat, for Reading 2. Fetched whole and hash-matched."
+
+[[bindings]]
+source_id = "artifact.cornelius-a-lapide.commentaria-in-quatuor-evangelia.1908-grant-mossman.volume-4-ocr-4597e03c"
+loci = ["Luke.1.46-55", "Luke.4.16-21"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b3e8ee8ed7e1edb5a0cb785f6824c0b79d5feacb24a37aba3eab32416b22bd9e"
+context = "Isaiah 61:10 heard in Luke 1:47; Isaiah 35:4 quoted on Luke 4:19. Support for Readings 1 and 3."
+
+[[bindings]]
+source_id = "artifact.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.cyril-on-luke-02-sermons-12-25-01eecdb0"
+loci = ["Luke 4:16-21, English translation pp. 58-63"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d35ef345afed6bdb64afe438a359fb7bcbe17cc9091bbe0f2d65a765bd149bf9"
+context = "The anointing for us, the captor bound and the acceptable year. Readings 1 and 3. The comment on 4:16 is also bound through its registered passage."
+
+[[bindings]]
+source_id = "artifact.origen.homiliae-in-lucam.2026-12-03-latin-migne-wikisource.wikisource-latin-text-6818be31"
+loci = ["Homily VIII", "Homily XXXII"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1e9c770ac99f56b6d9f21991ff71d0e5436d83c65e79d3182db0cec93b21c587"
+context = "The soul magnifies the Lord, then the spirit rejoices; the captives freed and the acceptable year. Support for Readings 2 and 3."
+
+[[bindings]]
+source_id = "passage.theodoret-of-cyrus.interpretatio-epistolae-i-ad-thessalonicenses.1864-migne-pg82-paris.1-thessalonians-5-16-19"
+loci = ["1 Thessalonians 5:16-19"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4aca25b0cc3006d50b6f6ce346ea1f67eb84bdcab4d3de8b967a58335200c78a"
+context = "Joy kept in affliction, and prayer at every task. Support for Readings 1, 2 and 3."
+
+[[bindings]]
+source_id = "passage.theodoret-of-cyrus.interpretatio-epistolae-i-ad-thessalonicenses.1864-migne-pg82-paris.1-thessalonians-5-20-24"
+loci = ["1 Thessalonians 5:20-24"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:81d22f6106471e5be7722885ff663211b47f6336166937658f70ea5dab9bd08a"
+context = "Prophecy tested and kept; the spirit is the gift. Support for Readings 1, 2 and 3."
