@@ -27,22 +27,23 @@
 
 /* ---- Links ---- */
 
-a {
+:is(.plan-page, .track-page) a {
   color: var(--section-ink);
   text-underline-offset: 0.15em;
   text-decoration-thickness: from-font;
 }
 
-a:hover { text-decoration-thickness: 2px; }
+:is(.plan-page, .track-page) a:hover { text-decoration-thickness: 2px; }
 
 /* ---- Header ---- */
 
 .eyebrow {
   margin: 0 0 0.35rem;
-  font-size: 0.78rem;
+  font-family: var(--sans);
+  font-size: 0.8125rem;
   font-weight: 600;
-  letter-spacing: 0.09em;
-  text-transform: uppercase;
+  letter-spacing: 0.015em;
+  font-variant-numeric: tabular-nums;
 }
 
 .eyebrow a { color: var(--ink-faint); }
@@ -62,7 +63,7 @@ a:hover { text-decoration-thickness: 2px; }
   margin: 0 0 2rem;
   padding: 0.85rem 1rem 1rem;
   border: 1px solid var(--section-line);
-  border-radius: var(--radius, 0.2rem);
+  border-radius: var(--radius, 0.25rem);
   background: var(--panel);
 }
 
@@ -71,10 +72,10 @@ a:hover { text-decoration-thickness: 2px; }
 .rail-heading {
   margin: 0 0 0.6rem;
   font-family: var(--sans);
-  font-size: 0.75rem;
-  font-weight: 700;
-  letter-spacing: 0.11em;
-  text-transform: uppercase;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  font-variant-numeric: tabular-nums;
   color: var(--section-ink);
 }
 
@@ -148,8 +149,9 @@ a:hover { text-decoration-thickness: 2px; }
 
 .crumbs {
   margin: 0 0 0.9rem;
-  font-size: 0.82rem;
-  letter-spacing: 0.02em;
+  font-size: 0.84rem;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.01em;
   color: var(--ink-faint);
 }
 
@@ -198,9 +200,10 @@ a:hover { text-decoration-thickness: 2px; }
 
 .view-title {
   margin: 0 0 1.25rem;
-  font-family: var(--serif);
-  font-size: 1.5rem;
+  font-family: var(--display);
+  font-size: 1.6rem;
   font-weight: 600;
+  line-height: 1.2;
   color: var(--section-ink);
 }
 
@@ -214,10 +217,10 @@ a:hover { text-decoration-thickness: 2px; }
   padding-bottom: 0.3rem;
   border-bottom: 1px solid var(--section-line);
   font-family: var(--sans);
-  font-size: 0.8rem;
-  font-weight: 700;
-  letter-spacing: 0.11em;
-  text-transform: uppercase;
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  font-variant-numeric: tabular-nums;
   color: var(--section-ink);
 }
 
@@ -230,6 +233,7 @@ a:hover { text-decoration-thickness: 2px; }
   margin: 0 0 0.8rem;
   font-family: var(--serif);
   font-size: 1.15rem;
+  font-variant-numeric: tabular-nums;
   color: var(--section-ink);
 }
 
@@ -326,7 +330,8 @@ a:hover { text-decoration-thickness: 2px; }
   margin: 0 0 0.3rem;
   color: var(--ink-faint);
   font-size: 0.82rem;
-  letter-spacing: 0.02em;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.01em;
 }
 
 .contents-line {
@@ -377,7 +382,8 @@ a:hover { text-decoration-thickness: 2px; }
   margin: 0 0 0.3rem;
   color: var(--ink-faint);
   font-size: 0.84rem;
-  letter-spacing: 0.02em;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.01em;
 }
 
 .entry-item-note {
@@ -391,17 +397,17 @@ a:hover { text-decoration-thickness: 2px; }
 .tier-badge {
   display: inline-block;
   margin-left: 0.5rem;
-  padding: 0.05rem 0.4rem;
+  padding: 0.08rem 0.45rem;
   border: 1px solid var(--section-line);
-  border-radius: var(--radius, 0.2rem);
+  border-radius: var(--radius, 0.25rem);
   background: var(--section-row);
   color: var(--section-ink);
   font-family: var(--sans);
-  font-size: 0.66rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  vertical-align: 0.15em;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  font-variant-numeric: tabular-nums;
+  vertical-align: 0.1em;
 }
 
 .period-steps {
@@ -421,10 +427,10 @@ a:hover { text-decoration-thickness: 2px; }
 .period-step-label {
   display: block;
   font-family: var(--sans);
-  font-size: 0.7rem;
-  font-weight: 700;
-  letter-spacing: 0.11em;
-  text-transform: uppercase;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  font-variant-numeric: tabular-nums;
   color: var(--section-ink);
 }
 
@@ -486,18 +492,18 @@ a:hover { text-decoration-thickness: 2px; }
 .reading-note-label {
   margin: 0 0 0.3rem;
   font-family: var(--sans);
-  font-size: 0.7rem;
-  font-weight: 700;
-  letter-spacing: 0.11em;
-  text-transform: uppercase;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
   color: var(--section-ink);
 }
 
 .reading-note-body {
   margin: 0;
   color: var(--ink);
-  font-size: 0.98rem;
-  line-height: 1.6;
+  font-family: var(--serif);
+  font-size: 1.04rem;
+  line-height: 1.62;
 }
 
 /* The recast reference, where the structure's numbering is not the edition's
@@ -526,10 +532,9 @@ a:hover { text-decoration-thickness: 2px; }
 .continuity-label {
   margin: 0 0 0.2rem;
   font-family: var(--sans);
-  font-size: 0.7rem;
-  font-weight: 700;
-  letter-spacing: 0.11em;
-  text-transform: uppercase;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
   color: var(--section-ink);
 }
 
@@ -580,9 +585,10 @@ a:hover { text-decoration-thickness: 2px; }
   margin: 0 0 0.8rem;
   padding-bottom: 0.35rem;
   border-bottom: 2px solid var(--section-accent);
-  font-family: var(--serif);
-  font-size: 1.4rem;
+  font-family: var(--display);
+  font-size: 1.5rem;
   font-weight: 600;
+  line-height: 1.2;
   color: var(--section-ink);
 }
 
@@ -599,7 +605,7 @@ a:hover { text-decoration-thickness: 2px; }
 
 .track-link {
   font-family: var(--serif);
-  font-size: 1.05rem;
+  font-size: 1.08rem;
   font-weight: 600;
   text-decoration: none;
 }
@@ -613,16 +619,16 @@ a:hover { text-decoration-thickness: 2px; }
   margin: 0 0 1.25rem;
   max-width: var(--measure);
   font-size: 0.92rem;
+  font-variant-numeric: tabular-nums;
 }
 
 .facts dt {
   font-family: var(--sans);
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.09em;
-  text-transform: uppercase;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
   color: var(--section-ink);
-  padding-top: 0.15rem;
+  padding-top: 0.1rem;
 }
 
 .facts dd { margin: 0; color: var(--ink-soft); }

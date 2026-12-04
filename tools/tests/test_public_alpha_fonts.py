@@ -175,18 +175,26 @@ class PublicAlphaFontTest(unittest.TestCase):
     def test_site_editorial_fonts_validate_and_join_topology_exception(self) -> None:
         assets = self.tool.site_font_files()
         self.assertEqual(set(assets), set(self.tool.SITE_FONT_ASSETS))
-        self.assertIn("assets/fonts/libertinus-serif-regular-latin.woff2", assets)
-        self.assertIn("assets/fonts/triptych-sans-vf-latin.woff2", assets)
-        self.assertIn("assets/fonts/triptych-marks.woff2", assets)
-        self.assertIn("assets/fonts/OFL-Libertinus.txt", assets)
-        self.assertIn("assets/fonts/OFL-Inter.txt", assets)
+        self.assertIn("assets/fonts/cormorant-regular-latin.woff2", assets)
+        self.assertIn("assets/fonts/ebgaramond-regular-latin.woff2", assets)
+        self.assertIn("assets/fonts/triptych-sans-regular-latin.woff2", assets)
+        self.assertIn("assets/fonts/triptych-mono-regular-latin.woff2", assets)
+        self.assertIn("assets/fonts/triptych-marks-liturgical.woff2", assets)
+        self.assertIn("assets/fonts/triptych-marks-ornaments.woff2", assets)
+        self.assertIn("assets/fonts/OFL-Cormorant.txt", assets)
+        self.assertIn("assets/fonts/OFL-EBGaramond.txt", assets)
+        self.assertIn("assets/fonts/OFL-AlegreyaSans.txt", assets)
+        self.assertIn("assets/fonts/OFL-JuliaMono.txt", assets)
         self.assertIn("assets/fonts/OFL-Junicode.txt", assets)
         sample = next(p for rel, p in assets.items() if rel.endswith(".woff2"))
         self.assertEqual(
             self.tool._artifact_topology_errors({
-                "assets/fonts/libertinus-serif-regular-latin.woff2": sample.stat(),
-                "assets/fonts/triptych-sans-vf-latin.woff2": sample.stat(),
-                "assets/fonts/triptych-marks.woff2": sample.stat(),
+                "assets/fonts/cormorant-regular-latin.woff2": sample.stat(),
+                "assets/fonts/ebgaramond-regular-latin.woff2": sample.stat(),
+                "assets/fonts/triptych-sans-regular-latin.woff2": sample.stat(),
+                "assets/fonts/triptych-mono-regular-latin.woff2": sample.stat(),
+                "assets/fonts/triptych-marks-liturgical.woff2": sample.stat(),
+                "assets/fonts/triptych-marks-ornaments.woff2": sample.stat(),
             }),
             [],
         )

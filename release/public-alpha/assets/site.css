@@ -1,124 +1,306 @@
 /* Self-hosted editorial webfonts (SIL OFL 1.1; see assets/fonts/OFL-*.txt
    and THIRD_PARTY.md). Core Latin slices load first; extended Latin and
-   polytonic Greek load on demand via unicode-range. */
+   polytonic Greek load on demand via unicode-range. Bold display and serif
+   weights map onto semibold faces to prevent synthetic faux bolding. */
+
+/* Display: Cormorant (400, 400 italic, 600; 700 mapped to 600) */
 @font-face {
-  font-family: "Libertinus Serif";
-  src: url("fonts/libertinus-serif-regular-latin.woff2") format("woff2");
+  font-family: "Cormorant";
+  src: url("fonts/cormorant-regular-latin.woff2") format("woff2");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
   unicode-range: U+0020-007E, U+00A0-017F, U+2010-2027, U+2030-2044, U+2190-2193;
 }
 @font-face {
-  font-family: "Libertinus Serif";
-  src: url("fonts/libertinus-serif-regular-ext.woff2") format("woff2");
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-  unicode-range: U+0180-024F, U+0300-03FF, U+1E00-1FFF, U+2070-209F, U+2100-214F, U+2627;
-}
-@font-face {
-  font-family: "Libertinus Serif";
-  src: url("fonts/libertinus-serif-italic-latin.woff2") format("woff2");
+  font-family: "Cormorant";
+  src: url("fonts/cormorant-italic-latin.woff2") format("woff2");
   font-weight: 400;
   font-style: italic;
   font-display: swap;
   unicode-range: U+0020-007E, U+00A0-017F, U+2010-2027, U+2030-2044, U+2190-2193;
 }
 @font-face {
-  font-family: "Libertinus Serif";
-  src: url("fonts/libertinus-serif-italic-ext.woff2") format("woff2");
+  font-family: "Cormorant";
+  src: url("fonts/cormorant-semibold-latin.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-017F, U+2010-2027, U+2030-2044, U+2190-2193;
+}
+@font-face {
+  font-family: "Cormorant";
+  src: url("fonts/cormorant-semibold-latin.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-017F, U+2010-2027, U+2030-2044, U+2190-2193;
+}
+
+/* Reading: EB Garamond (400, 400i, 500, 600, 600i; 700/700i mapped to 600/600i) */
+@font-face {
+  font-family: "EB Garamond";
+  src: url("fonts/ebgaramond-regular-latin.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-017F, U+03B1, U+03C9, U+2010-2027, U+2030-2044, U+211F, U+2123, U+2190-2193, U+2766-2767;
+}
+@font-face {
+  font-family: "EB Garamond";
+  src: url("fonts/ebgaramond-regular-ext.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0180-024F, U+0300-03B0, U+03B2-03C8, U+03CA-03FF, U+1E00-1FFF, U+2070-209F, U+2100-211E, U+2120-2122, U+2124-214F;
+}
+@font-face {
+  font-family: "EB Garamond";
+  src: url("fonts/ebgaramond-italic-latin.woff2") format("woff2");
   font-weight: 400;
   font-style: italic;
   font-display: swap;
-  unicode-range: U+0180-024F, U+0300-03FF, U+1E00-1FFF, U+2070-209F, U+2100-214F, U+2627;
+  unicode-range: U+0020-007E, U+00A0-017F, U+03B1, U+03C9, U+2010-2027, U+2030-2044, U+211F, U+2123, U+2190-2193, U+2766-2767;
 }
 @font-face {
-  font-family: "Libertinus Serif";
-  src: url("fonts/libertinus-serif-semibold-latin.woff2") format("woff2");
+  font-family: "EB Garamond";
+  src: url("fonts/ebgaramond-italic-ext.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+  unicode-range: U+0180-024F, U+0300-03B0, U+03B2-03C8, U+03CA-03FF, U+1E00-1FFF, U+2070-209F, U+2100-211E, U+2120-2122, U+2124-214F;
+}
+@font-face {
+  font-family: "EB Garamond";
+  src: url("fonts/ebgaramond-medium-latin.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-017F, U+03B1, U+03C9, U+2010-2027, U+2030-2044, U+211F, U+2123, U+2190-2193, U+2766-2767;
+}
+@font-face {
+  font-family: "EB Garamond";
+  src: url("fonts/ebgaramond-medium-ext.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0180-024F, U+0300-03B0, U+03B2-03C8, U+03CA-03FF, U+1E00-1FFF, U+2070-209F, U+2100-211E, U+2120-2122, U+2124-214F;
+}
+@font-face {
+  font-family: "EB Garamond";
+  src: url("fonts/ebgaramond-semibold-latin.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-017F, U+03B1, U+03C9, U+2010-2027, U+2030-2044, U+211F, U+2123, U+2190-2193, U+2766-2767;
+}
+@font-face {
+  font-family: "EB Garamond";
+  src: url("fonts/ebgaramond-semibold-ext.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0180-024F, U+0300-03B0, U+03B2-03C8, U+03CA-03FF, U+1E00-1FFF, U+2070-209F, U+2100-211E, U+2120-2122, U+2124-214F;
+}
+@font-face {
+  font-family: "EB Garamond";
+  src: url("fonts/ebgaramond-semibold-latin.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-017F, U+03B1, U+03C9, U+2010-2027, U+2030-2044, U+211F, U+2123, U+2190-2193, U+2766-2767;
+}
+@font-face {
+  font-family: "EB Garamond";
+  src: url("fonts/ebgaramond-semibold-ext.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0180-024F, U+0300-03B0, U+03B2-03C8, U+03CA-03FF, U+1E00-1FFF, U+2070-209F, U+2100-211E, U+2120-2122, U+2124-214F;
+}
+@font-face {
+  font-family: "EB Garamond";
+  src: url("fonts/ebgaramond-semibold-italic-latin.woff2") format("woff2");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-017F, U+03B1, U+03C9, U+2010-2027, U+2030-2044, U+211F, U+2123, U+2190-2193, U+2766-2767;
+}
+@font-face {
+  font-family: "EB Garamond";
+  src: url("fonts/ebgaramond-semibold-italic-ext.woff2") format("woff2");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+  unicode-range: U+0180-024F, U+0300-03B0, U+03B2-03C8, U+03CA-03FF, U+1E00-1FFF, U+2070-209F, U+2100-211E, U+2120-2122, U+2124-214F;
+}
+@font-face {
+  font-family: "EB Garamond";
+  src: url("fonts/ebgaramond-semibold-italic-latin.woff2") format("woff2");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-017F, U+03B1, U+03C9, U+2010-2027, U+2030-2044, U+211F, U+2123, U+2190-2193, U+2766-2767;
+}
+@font-face {
+  font-family: "EB Garamond";
+  src: url("fonts/ebgaramond-semibold-italic-ext.woff2") format("woff2");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+  unicode-range: U+0180-024F, U+0300-03B0, U+03B2-03C8, U+03CA-03FF, U+1E00-1FFF, U+2070-209F, U+2100-211E, U+2120-2122, U+2124-214F;
+}
+
+/* UI: Triptych Sans (Alegreya Sans: 400, 400i, 500; 600 and 700 mapped to bold) */
+@font-face {
+  font-family: "Triptych Sans";
+  src: url("fonts/triptych-sans-regular-latin.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-017F, U+2010-2027, U+2030-2044, U+2190-2193;
+}
+@font-face {
+  font-family: "Triptych Sans";
+  src: url("fonts/triptych-sans-regular-ext.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0180-024F, U+0300-03FF, U+1E00-1FFF, U+2070-209F, U+2100-214F;
+}
+@font-face {
+  font-family: "Triptych Sans";
+  src: url("fonts/triptych-sans-italic-latin.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-017F, U+2010-2027, U+2030-2044, U+2190-2193;
+}
+@font-face {
+  font-family: "Triptych Sans";
+  src: url("fonts/triptych-sans-italic-ext.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+  unicode-range: U+0180-024F, U+0300-03FF, U+1E00-1FFF, U+2070-209F, U+2100-214F;
+}
+@font-face {
+  font-family: "Triptych Sans";
+  src: url("fonts/triptych-sans-medium-latin.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-017F, U+2010-2027, U+2030-2044, U+2190-2193;
+}
+@font-face {
+  font-family: "Triptych Sans";
+  src: url("fonts/triptych-sans-medium-ext.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0180-024F, U+0300-03FF, U+1E00-1FFF, U+2070-209F, U+2100-214F;
+}
+@font-face {
+  font-family: "Triptych Sans";
+  src: url("fonts/triptych-sans-bold-latin.woff2") format("woff2");
   font-weight: 600;
   font-style: normal;
   font-display: swap;
   unicode-range: U+0020-007E, U+00A0-017F, U+2010-2027, U+2030-2044, U+2190-2193;
 }
 @font-face {
-  font-family: "Libertinus Serif";
-  src: url("fonts/libertinus-serif-semibold-ext.woff2") format("woff2");
+  font-family: "Triptych Sans";
+  src: url("fonts/triptych-sans-bold-ext.woff2") format("woff2");
   font-weight: 600;
   font-style: normal;
   font-display: swap;
-  unicode-range: U+0180-024F, U+0300-03FF, U+1E00-1FFF, U+2070-209F, U+2100-214F, U+2627;
+  unicode-range: U+0180-024F, U+0300-03FF, U+1E00-1FFF, U+2070-209F, U+2100-214F;
 }
 @font-face {
-  font-family: "Libertinus Serif";
-  src: url("fonts/libertinus-serif-bold-latin.woff2") format("woff2");
+  font-family: "Triptych Sans";
+  src: url("fonts/triptych-sans-bold-latin.woff2") format("woff2");
   font-weight: 700;
   font-style: normal;
   font-display: swap;
   unicode-range: U+0020-007E, U+00A0-017F, U+2010-2027, U+2030-2044, U+2190-2193;
 }
 @font-face {
-  font-family: "Libertinus Serif";
-  src: url("fonts/libertinus-serif-bold-ext.woff2") format("woff2");
+  font-family: "Triptych Sans";
+  src: url("fonts/triptych-sans-bold-ext.woff2") format("woff2");
   font-weight: 700;
   font-style: normal;
   font-display: swap;
-  unicode-range: U+0180-024F, U+0300-03FF, U+1E00-1FFF, U+2070-209F, U+2100-214F, U+2627;
+  unicode-range: U+0180-024F, U+0300-03FF, U+1E00-1FFF, U+2070-209F, U+2100-214F;
 }
+
+/* Mono: Triptych Mono (JuliaMono Regular) */
 @font-face {
-  font-family: "Triptych Sans";
-  src: url("fonts/triptych-sans-vf-latin.woff2") format("woff2");
-  font-weight: 400 700;
+  font-family: "Triptych Mono";
+  src: url("fonts/triptych-mono-regular-latin.woff2") format("woff2");
+  font-weight: 400;
   font-style: normal;
   font-display: swap;
   unicode-range: U+0020-007E, U+00A0-017F, U+2010-2027, U+2030-2044, U+2190-2193;
 }
+
+/* Marks: Triptych Marks (Junicode liturgical symbols + JuliaMono ornaments) */
 @font-face {
-  font-family: "Triptych Sans";
-  src: url("fonts/triptych-sans-vf-ext.woff2") format("woff2");
+  font-family: "Triptych Marks";
+  src: url("fonts/triptych-marks-liturgical.woff2") format("woff2");
   font-weight: 400 700;
   font-style: normal;
   font-display: swap;
-  unicode-range: U+0180-024F, U+0300-03FF, U+1E00-1FFF, U+2070-209F, U+2100-214F, U+2627;
+  unicode-range: U+2627, U+2720;
 }
 @font-face {
   font-family: "Triptych Marks";
-  src: url("fonts/triptych-marks.woff2") format("woff2");
+  src: url("fonts/triptych-marks-ornaments.woff2") format("woff2");
   font-weight: 400 700;
   font-style: normal;
   font-display: swap;
-  unicode-range: U+211F, U+2123, U+2627, U+2720, U+2766;
+  unicode-range: U+2723, U+2725, U+2726, U+2737, U+2756;
+}
+
+/* Metric-matched local fallbacks to minimize layout shift before font swap */
+@font-face {
+  font-family: "Triptych Display Fallback";
+  src: local("Georgia"), local("Liberation Serif"), local("Times New Roman");
+  ascent-override: 92%;
+  descent-override: 29%;
+  line-gap-override: 0%;
+  size-adjust: 90%;
 }
 @font-face {
   font-family: "Triptych Serif Fallback";
   src: local("Georgia"), local("Liberation Serif"), local("Times New Roman");
-  ascent-override: 94%;
-  descent-override: 25%;
+  ascent-override: 101%;
+  descent-override: 30%;
   line-gap-override: 0%;
-  size-adjust: 98%;
+  size-adjust: 92%;
 }
 @font-face {
   font-family: "Triptych Sans Fallback";
-  src: local("Inter"), local("Segoe UI"), local("Helvetica Neue"), local("Arial");
-  ascent-override: 97%;
-  descent-override: 24%;
+  src: local("Arial"), local("Helvetica Neue"), local("Liberation Sans"), local("Segoe UI");
+  ascent-override: 98%;
+  descent-override: 31%;
   line-gap-override: 0%;
-  size-adjust: 100%;
+  size-adjust: 92%;
 }
 
 :root {
   color-scheme: only light;
-  --ink: #302d29;
-  --muted: #6a635a;
+  --ink: #26221e;
+  --muted: #665f56;
   --paper: #ece7de;
   --surface: #f8f5ef;
+  --panel: #faf8f2;
   --line: #d2c8ba;
   --rubric: #8f3540;
   --rubric-dark: #6f2831;
   --banner: #641b25;
   --gold: #9f7018;
   --blue: #3f7180;
-  --shadow: 0 0.8rem 2.4rem rgba(63, 52, 42, 0.085);
+  --shadow: 0 1px 2px rgba(38, 34, 30, 0.045);
 
   /* Semantic roles (guidance/corpus-browser-vision.md, "Semantic visual
      system"). Every site page loads this file first, so these are the one
@@ -129,35 +311,33 @@
      instruments' stylesheet (src/web/browser/shared/browser-core.css) aliases
      its older names to these, so they reach Sources, Publications, Scripture,
      Commentary, History, Law, Encyclicals and Liturgy's Day and Propers too. */
-  --ink-soft: #55504a;
+  --ink-soft: #524c45;
   --notice: #7a2f2f;
   --notice-bg: #f8ecea;
-  --font-text: "Libertinus Serif", "Triptych Serif Fallback", "Iowan Old Style",
-    "Palatino Linotype", Georgia, serif;
-  --font-ui: "Triptych Sans", "Triptych Sans Fallback", system-ui,
-    -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  --font-mono: ui-monospace, "SFMono-Regular", Consolas, "Liberation Mono",
-    Menlo, monospace;
-  --font-mark: "Triptych Marks", "Libertinus Serif", Georgia, "Times New Roman",
-    serif;
+  --font-display: "Cormorant", "EB Garamond", "Triptych Display Fallback", Georgia, serif;
+  --font-text: "EB Garamond", "Triptych Serif Fallback", "Iowan Old Style", Georgia, serif;
+  --font-ui: "Triptych Sans", "Triptych Sans Fallback", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "Triptych Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --font-mark: "Triptych Marks", "EB Garamond", "Triptych Serif Fallback", Georgia, serif;
   --text-xs: 0.75rem;
   --text-sm: 0.8125rem;
   --text-ui: 0.875rem;
   --text-base: 1rem;
-  --text-prose: 1.0625rem;
-  --hairline: rgba(48, 45, 41, 0.13);
-  --hairline-strong: rgba(48, 45, 41, 0.32);
+  --text-prose: 1.125rem;
+  --hairline: rgba(38, 34, 30, 0.13);
+  --hairline-strong: rgba(38, 34, 30, 0.3);
   --focus-ring: #1f5d8b;
   --radius: 0.25rem;
   --radius-lg: 0.5rem;
   --control-min: 2.75rem;
   /* A page's top bar — the reader toolbar, the breadcrumb row with its page
-     actions — sets its controls on one compact line. Under a coarse pointer
-     they keep the full touch size. */
+     actions, and desktop instrument controls — sits on one compact line. Under
+     a coarse pointer or narrow viewport they expand to the full touch size. */
   --control-compact: 2.25rem;
+  --shell-max: 68rem;
   font-family: var(--font-text);
 }
-@media (pointer: coarse) {
+@media (pointer: coarse), (max-width: 47.5rem) {
   :root { --control-compact: var(--control-min); }
 }
 
@@ -165,23 +345,37 @@
 
 html { scroll-behavior: smooth; }
 
-:where(h1, h2, h3, h4, h5, h6) { font-family: var(--font-text); }
+:where(h1, h2) { font-family: var(--font-display); }
+:where(h3, h4, h5, h6) { font-family: var(--font-text); }
 :where(button, input, select, textarea) { font-family: var(--font-ui); }
 
 body {
   margin: 0;
   color: var(--ink);
   background:
-    radial-gradient(circle at top left, rgba(173, 133, 64, 0.07), transparent 32rem),
+    radial-gradient(circle at top left, rgba(173, 133, 64, 0.06), transparent 32rem),
     linear-gradient(180deg, #f0ece4 0, #e9e3da 34rem),
     var(--paper);
   font-size: var(--text-prose);
-  line-height: 1.72;
+  line-height: 1.62;
   font-kerning: normal;
-  font-feature-settings: "kern" 1, "liga" 1;
+  font-feature-settings: "kern" 1, "liga" 1, "pnum" 1;
+}
+@media (min-resolution: 2dppx) {
+  body { -webkit-font-smoothing: antialiased; }
 }
 
-a { color: var(--rubric); text-decoration-thickness: 0.08em; text-underline-offset: 0.16em; }
+/* Align header, page shell, and footer horizontally per page archetype. */
+body:has(.page-utility) { --shell-max: 68rem; }
+body:has(.page-shell.reading:not(:has(.publication-reader))) { --shell-max: 48rem; }
+body:has(.page-browser) { --shell-max: 72rem; }
+body:has(.catena-page) { --shell-max: 78rem; }
+body:has(.publication-reader),
+body:has(.encyclicals-page) { --shell-max: 88rem; }
+body:has(.page-home),
+body:has(.page-catalog) { --shell-max: 92rem; }
+
+a { color: var(--rubric); text-decoration-thickness: 0.07em; text-underline-offset: 0.16em; }
 a:hover { color: var(--rubric-dark); }
 a:focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 3px; }
 
@@ -193,6 +387,8 @@ a:focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 3px; }
   padding: 0.65rem 0.9rem;
   background: var(--surface);
   border: 2px solid var(--rubric);
+  font-family: var(--font-ui);
+  font-size: var(--text-ui);
 }
 .skip-link:focus { top: 1rem; }
 
@@ -201,9 +397,9 @@ a:focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 3px; }
   grid-template-columns: auto 1fr auto;
   gap: 1rem;
   align-items: center;
-  max-width: 74rem;
+  max-width: var(--shell-max);
   margin: 0 auto;
-  padding: 1.25rem clamp(1rem, 4vw, 2.5rem);
+  padding: 1.15rem clamp(1rem, 3vw, 2.25rem);
 }
 
 .triptych-mark {
@@ -223,20 +419,29 @@ a:focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 3px; }
 }
 .triptych-mark i:nth-child(2) { height: 1.9rem; }
 
-.brand { display: flex; flex-direction: column; line-height: 1.16; }
+.brand { display: flex; flex-direction: column; line-height: 1.15; gap: 0.12rem; }
 .site-header > .brand { min-width: 0; overflow-wrap: anywhere; }
-.brand a { color: var(--ink); font-size: 1.55rem; font-weight: 600; text-decoration: none; letter-spacing: 0.01em; }
+.brand a {
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: 1.65rem;
+  font-weight: 600;
+  text-decoration: none;
+  letter-spacing: 0.02em;
+}
 .brand span {
   max-width: 42rem;
-  color: var(--muted);
-  font-family: var(--font-ui);
-  font-size: var(--text-xs);
-  letter-spacing: 0.03em;
-  line-height: 1.35;
+  color: var(--ink-soft);
+  font-family: var(--font-text);
+  font-style: italic;
+  font-size: 0.98rem;
+  letter-spacing: 0.005em;
+  line-height: 1.32;
 }
 
-nav { display: flex; gap: 1.25rem; font-family: var(--font-ui); font-size: var(--text-ui); font-weight: 500; }
+nav { display: flex; gap: 1.35rem; font-family: var(--font-ui); font-size: var(--text-ui); font-weight: 500; }
 nav a { color: var(--ink); text-decoration: none; }
+nav a:hover { color: var(--rubric-dark); text-decoration: underline; text-underline-offset: 0.25rem; }
 
 .release-banner {
   padding: 0.65rem 1rem;
@@ -251,18 +456,21 @@ nav a { color: var(--ink); text-decoration: none; }
 .release-banner strong { margin-right: 0.35rem; }
 
 .page-shell {
-  max-width: 68rem;
+  max-width: var(--shell-max);
   min-height: 55vh;
-  margin: 1.6rem auto 3.2rem;
-  padding: clamp(1.5rem, 4vw, 3.6rem);
+  margin: 1.25rem auto 3rem;
+  padding: clamp(1.5rem, 3.5vw, 3.2rem);
   background: var(--surface);
   border: 1px solid var(--line);
-  border-radius: 0.22rem;
+  border-radius: var(--radius);
   box-shadow: var(--shadow);
 }
 
+.page-utility > :is(p, ul, ol, dl, blockquote) { max-width: 66ch; }
+.page-utility > p { text-wrap: pretty; }
+
 .page-home {
-  border-top: 0.2rem solid transparent;
+  border-top: 3px solid transparent;
   border-image: linear-gradient(
     90deg,
     #c0b189 0 14.285%,
@@ -277,16 +485,18 @@ nav a { color: var(--ink); text-decoration: none; }
 
 .page-home > h1,
 .page-catalog > h1 {
+  font-family: var(--font-display);
+  font-weight: 400;
   font-variant-caps: small-caps;
   font-feature-settings: "smcp" 1;
-  letter-spacing: 0.03em;
+  letter-spacing: 0.04em;
 }
 
 .page-catalog > h1::after,
 .page-utility > h1::after {
   display: block;
   width: 4.5rem;
-  margin-top: 0.7rem;
+  margin-top: 0.65rem;
   border-bottom: 1px solid var(--gold);
   content: "";
 }
@@ -301,15 +511,14 @@ nav a { color: var(--ink); text-decoration: none; }
   --section-symbol-primary: "";
   --section-symbol-secondary: "";
   background:
-    linear-gradient(90deg, var(--section-accent) 0 0.32rem, transparent 0.32rem),
-    radial-gradient(circle at 100% 0, var(--section-wash), transparent 30rem),
+    radial-gradient(circle at 100% 0, color-mix(in srgb, var(--section-accent) 6%, transparent), transparent 28rem),
     var(--surface);
-  border-color: var(--section-line);
-  border-top: 0.3rem solid var(--section-accent);
+  border-color: var(--line);
+  border-top: 3px solid var(--section-accent);
 }
 .section-white {
   --section-accent: #c0b189;
-  --section-ink: #877545;
+  --section-ink: #70603a;
   --section-wash: rgba(192, 177, 137, 0.16);
   --section-pale: #ede9de;
   --section-row: #f7f6f1;
@@ -405,15 +614,15 @@ nav a { color: var(--ink); text-decoration: none; }
 .section-toned ::selection { background: var(--section-pale); }
 
 /* A catalog is scanned across its full width; a document is read down a
-   column, so its page takes a measure of roughly 70 characters. */
-.page-shell.reading { max-width: 46rem; }
+   column, so its page takes a calm reading measure. */
+.page-shell.reading { max-width: 48rem; }
 
 /* The reading browsers. Wider than a page of prose because they carry a row of
    controls above the text, narrower than the catalogs because what is under the
    controls is still prose meant to be read. Everything inside them is styled by
    shared/browser-core.css and the section stylesheet beside it; what belongs
    here is only how the site frames them. */
-.page-shell.page-browser { max-width: 60rem; }
+.page-shell.page-browser { max-width: 72rem; }
 .page-shell.reading table { display: block; width: max-content; max-width: 100%; overflow-x: auto; }
 
 /* A reading table whose unbreakable words are wider than the column scrolls
@@ -454,21 +663,71 @@ nav a { color: var(--ink); text-decoration: none; }
 }
 
 h1, h2, h3, h4, h5, h6 { line-height: 1.2; text-wrap: balance; }
-h1 { margin-top: 0; font-size: clamp(2.1rem, 7vw, 4.1rem); font-weight: 400; letter-spacing: -0.025em; }
-h2 { margin-top: 2.4rem; padding-top: 0.25rem; font-size: clamp(1.45rem, 4vw, 2rem); color: var(--rubric-dark); }
-h3 { font-size: 1.25rem; }
-h4 { margin-top: 1.9rem; margin-bottom: 0.4rem; font-size: 1.08rem; color: var(--rubric-dark); }
-h5 { margin-top: 1.6rem; margin-bottom: 0.35rem; font-size: 1rem; font-style: italic; }
+h1 { margin-top: 0; font-size: clamp(2.15rem, 5.5vw, 3.6rem); font-weight: 400; letter-spacing: -0.015em; line-height: 1.12; }
+h2 { margin-top: 2.3rem; padding-top: 0.2rem; font-size: clamp(1.55rem, 3.4vw, 2.05rem); font-weight: 600; letter-spacing: -0.005em; line-height: 1.18; color: var(--rubric-dark); }
+h3 { font-size: 1.28rem; font-weight: 600; line-height: 1.26; }
+h4 { margin-top: 1.85rem; margin-bottom: 0.4rem; font-size: 1.12rem; font-weight: 600; color: var(--rubric-dark); }
+h5 { margin-top: 1.55rem; margin-bottom: 0.35rem; font-size: 1.04rem; font-style: italic; font-weight: 500; }
 h6 {
   margin-top: 1.4rem;
   margin-bottom: 0.3rem;
   color: var(--muted);
   font-family: var(--font-ui);
-  font-size: 0.82rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  letter-spacing: 0.015em;
 }
-h1 + p > em { color: var(--muted); font-size: 1.18rem; }
+h1 + p > em { color: var(--ink-soft); font-family: var(--font-text); font-style: italic; font-size: 1.22rem; }
+
+/* Source readers (Papal Documents and Reading Plans): calm editorial measure,
+   sculpted Cormorant title, muted Triptych Sans metadata, EB Garamond prose. */
+.source-reader > header {
+  margin: 0 0 1.75rem;
+  padding-bottom: 1.1rem;
+  border-bottom: 1px solid var(--hairline);
+}
+.source-reader > header h1 {
+  margin: 0 0 0.45rem;
+  color: var(--section-ink, var(--ink));
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4.5vw, 3rem);
+  font-weight: 400;
+  line-height: 1.14;
+  letter-spacing: -0.01em;
+}
+.source-reader > header p {
+  margin: 0;
+  color: var(--muted);
+  font-family: var(--font-ui);
+  font-size: var(--text-ui);
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+.source-reader .source-extent {
+  margin: 0 0 1.35rem;
+  padding: 0.65rem 0.9rem;
+  border-left: 3px solid var(--section-accent);
+  background: var(--section-row);
+  color: var(--ink-soft);
+  font-family: var(--font-ui);
+  font-size: var(--text-ui);
+}
+.source-reader .source-text {
+  font-family: var(--font-text);
+  font-size: 1.15rem;
+  line-height: 1.66;
+}
+.source-reader .source-text p { margin: 0 0 1rem; text-wrap: pretty; }
+.source-reader .source-apparatus {
+  margin-top: 2.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--hairline-strong);
+  color: var(--ink-soft);
+  font-family: var(--font-ui);
+  font-size: var(--text-ui);
+  line-height: 1.55;
+}
+.source-reader .source-apparatus h2 { margin-top: 0; font-size: 1.25rem; }
 
 ul, ol { margin: 1rem 0; padding-left: 1.6rem; }
 li + li { margin-top: 0.35rem; }
@@ -666,10 +925,9 @@ html:has(.sanctuary-table) { scroll-behavior: auto; }
   color: var(--section-ink, var(--rubric-dark));
   content: "Contents";
   font-family: var(--font-ui);
-  font-size: 0.82rem;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  letter-spacing: 0.015em;
 }
 .page-shell.reading .toc ul { margin: 0; }
 .page-shell.reading .toc li + li { margin-top: 0.25rem; }
@@ -729,18 +987,56 @@ tbody tr:last-child > :is(th, td) { border-bottom-color: var(--hairline-strong);
    spending height on wrapping. Reading pages keep their own text measure. */
 html:has(.page-catalog, .page-home) { scroll-behavior: auto; }
 :is(.page-catalog, .page-home) {
-  max-width: var(--catalogue-measure, 94rem);
-  padding: clamp(1rem, 2.5vw, 2.5rem);
+  max-width: var(--catalogue-measure, 92rem);
+  padding: clamp(1.15rem, 2.8vw, 2.75rem);
 }
-:is(.page-catalog, .page-home) > h1 { font-size: clamp(2rem, 5vw, 3rem); }
-:is(.page-catalog, .page-home) > p { max-width: 75ch; }
+:is(.page-catalog, .page-home) > h1 { font-size: clamp(2.1rem, 5vw, 3.1rem); }
+:is(.page-catalog, .page-home) > p { max-width: 72ch; }
+.page-home > h1 + p:has(> em) {
+  margin-top: -0.35rem;
+  margin-bottom: 1.5rem;
+  color: var(--ink-soft);
+  font-family: var(--font-text);
+  font-size: 1.2rem;
+  font-style: italic;
+  font-weight: 400;
+}
+.page-home > h1 + p:not(:has(> em)),
+.page-home > h2 + p {
+  margin-top: -0.25rem;
+  color: var(--muted);
+  font-family: var(--font-ui);
+  font-size: var(--text-ui);
+  font-weight: 500;
+}
+.page-home > h1 + p a,
+.page-home > h2 + p a { color: var(--rubric-dark); }
+/* Library portal top navigation (`[Return to ...]`) and intra-page anchor strips. */
+.page-catalog > h1 + p:has(> a:only-child) {
+  margin-top: -0.15rem;
+  margin-bottom: 1.15rem;
+  font-family: var(--font-ui);
+  font-size: var(--text-ui);
+  font-weight: 500;
+}
+.page-catalog > p:has(> a[href^="#"] + a[href^="#"]) {
+  max-width: none;
+  margin-block: 1.1rem 1.4rem;
+  padding-block: 0.55rem;
+  border-block: 1px solid var(--hairline);
+  color: var(--muted);
+  font-family: var(--font-ui);
+  font-size: var(--text-ui);
+  font-weight: 500;
+  line-height: 1.7;
+}
 /* Apps can opt a table into this component without adopting a landing layout.
    The sticky offset accommodates an owning app's persistent navigation. */
 .catalogue-table {
-  --catalogue-cell-padding: 0.78rem 0.9rem;
+  --catalogue-cell-padding: 0.8rem 0.9rem;
   display: table;
   overflow: visible;
-  line-height: 1.45;
+  line-height: 1.48;
 }
 .catalogue-table :is(th, td) { padding: var(--catalogue-cell-padding); }
 .catalogue-table thead {
@@ -762,7 +1058,43 @@ html:has(.page-catalog, .page-home) { scroll-behavior: auto; }
 }
 .section-white .catalogue-table { --section-ink: #70603a; }
 .section-gold .catalogue-table { --section-ink: #725000; }
-.page-home .catalogue-table:first-of-type a { color: var(--rubric-dark); }
+.page-home .catalogue-table a { color: var(--rubric-dark); }
+/* Home (`Library` and `Read in the browser`) and two-column library sub-portals
+   set both columns in EB Garamond for calm, uniform editorial typography. */
+.page-home .catalogue-table tbody td:first-child,
+.page-library-root .catalogue-table tbody td:first-child,
+.page-catalog .catalogue-table:has(> thead > tr > th:nth-child(2):last-child) tbody td:first-child {
+  width: 28%;
+  color: var(--ink);
+  font-family: var(--font-text);
+  font-size: 1.12rem;
+  font-weight: 600;
+  line-height: 1.38;
+}
+.page-home .catalogue-table tbody td:first-child :is(a, strong),
+.page-library-root .catalogue-table tbody td:first-child :is(a, strong),
+.page-catalog .catalogue-table:has(> thead > tr > th:nth-child(2):last-child) tbody td:first-child :is(a, strong) {
+  font-weight: 600;
+}
+.page-home .catalogue-table tbody td:last-child,
+.page-library-root .catalogue-table tbody td:last-child,
+.page-catalog .catalogue-table:has(> thead > tr > th:nth-child(2):last-child) tbody td:last-child {
+  color: var(--ink-soft);
+  font-family: var(--font-text);
+  font-size: 1.04rem;
+  font-weight: 400;
+  line-height: 1.52;
+}
+.page-home .catalogue-table tbody td:last-child strong,
+.page-library-root .catalogue-table tbody td:last-child strong,
+.page-catalog .catalogue-table:has(> thead > tr > th:nth-child(2):last-child) tbody td:last-child strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+.page-home .catalogue-table:nth-of-type(2) tbody tr:first-child td:first-child {
+  border-left: 3px solid var(--rubric);
+  background: linear-gradient(90deg, rgba(143, 53, 64, 0.085), transparent);
+}
 .catalogue-table td a {
   display: inline-block;
   font-weight: 500;
@@ -778,17 +1110,22 @@ html:has(.page-catalog, .page-home) { scroll-behavior: auto; }
 @media (min-width: 761px) {
   .catalogue-table td:has(> a) { min-width: 10.5rem; }
 }
-/* A work's title: set in the reading face; descriptive last columns stay in
-   the interface face even when a row emphasises a description. */
+/* A work's title and descriptive notes sit in the reading face; provider links,
+   identifiers, and format labels stay in the interface face. */
 .catalogue-table tbody td:not(:last-child):has(> strong) {
   color: var(--ink);
   font-family: var(--font-text);
-  font-size: 1.05rem;
-  line-height: 1.35;
+  font-size: 1.08rem;
+  line-height: 1.38;
 }
 .catalogue-table tbody td > strong { font-weight: 600; }
-/* Descriptive last columns (Focus, Role, Best for …) are secondary text. */
-.catalogue-table-notes tbody td:last-child { color: var(--muted); font-size: 0.9rem; }
+/* Descriptive last columns (Focus, Role, Best for …) read as calm editorial prose. */
+.catalogue-table-notes tbody td:last-child {
+  color: var(--ink-soft);
+  font-family: var(--font-text);
+  font-size: 1rem;
+  line-height: 1.5;
+}
 /* Stable series identifiers. */
 .catalogue-table-id tbody td:first-child {
   width: 3.5rem;
@@ -838,7 +1175,7 @@ html:has(.page-catalog, .page-home) { scroll-behavior: auto; }
   border-left: 3px solid var(--portal-accent);
   background: linear-gradient(90deg, color-mix(in srgb, var(--portal-pale) 75%, transparent), color-mix(in srgb, var(--portal-pale) 20%, transparent));
   font-family: var(--font-text);
-  font-size: 1.08rem;
+  font-size: 1.12rem;
 }
 .page-home table:first-of-type td:first-child::before,
 .page-library-root table:first-of-type td:first-child::before {
@@ -1066,9 +1403,9 @@ a.footnote-backref { text-decoration: none; }
 .section-toned .footnote li:target { background: var(--section-pale); }
 
 .site-footer {
-  max-width: 68rem;
+  max-width: var(--shell-max);
   margin: 0 auto;
-  padding: 0 1.25rem 2.8rem;
+  padding: 0 clamp(1rem, 3vw, 2.25rem) 2.8rem;
   color: var(--muted);
   font-family: var(--font-ui);
   font-size: 0.84rem;
@@ -1121,6 +1458,12 @@ a.footnote-backref { text-decoration: none; }
   .page-shell { margin-top: 0; border-left: 0; border-right: 0; border-radius: 0; box-shadow: none; }
   table { display: block; overflow-x: auto; }
   .catalogue-table { --catalogue-cell-padding: 0.45rem 0.4rem; font-size: 0.875rem; }
+  .page-home .catalogue-table tbody td:first-child,
+  .page-library-root .catalogue-table tbody td:first-child,
+  .page-catalog .catalogue-table:has(> thead > tr > th:nth-child(2):last-child) tbody td:first-child { width: auto; font-size: 1.02rem; }
+  .page-home .catalogue-table tbody td:last-child,
+  .page-library-root .catalogue-table tbody td:last-child,
+  .page-catalog .catalogue-table:has(> thead > tr > th:nth-child(2):last-child) tbody td:last-child { font-size: 0.96rem; }
   .catalogue-table :is(th, td) {
     min-width: 0;
     overflow-wrap: anywhere;

@@ -232,22 +232,27 @@ meaning alone.
 
 Since 2026-12-02, the site ships self-hosted, unicode-range-subsetted WOFF2
 editorial webfonts under `release/public-alpha/assets/fonts/` with verbatim
-SIL OFL 1.1 licence files (`OFL-Libertinus.txt`, `OFL-Inter.txt`,
-`OFL-Junicode.txt`) and explicit allowlisting in `tools/public-alpha`:
-**Libertinus Serif** (regular, italic, semibold, bold; Latin and extended
-Latin/polytonic Greek with OpenType kerning, ligatures, and true small caps)
-for reading prose and Scripture (`--font-text`, `--scripture`); **Triptych
-Sans** (Inter variable 400–700) for interface controls and metadata
-(`--font-ui`); and **Triptych Marks** (Junicode subset for `℣`, `℟`, `☧`,
-`✠`, `❦`) for liturgical and section symbols (`--font-mark`, `--font-response`).
-Metric-adjusted local fallback stacks remain in place to minimize layout shift,
-and no external font CDN or network font request is permitted. All production
-stylesheets use exact CSS font weights (`400`, `500`, `600`, `700`) and avoid
-faux sans-serif `small-caps`. The Liturgical Instrument shares Triptych's warm
-parchment/rubric palette, self-hosted editorial typography, compact
-fine-pointer date controls, structured translation-witness radio lists, and
-reorganized Mode/Date/Details surfaces while preserving its protected
-four-action navigation adapter and 39.75rem Read axis.
+SIL OFL 1.1 licence files (`OFL-Cormorant.txt`, `OFL-EBGaramond.txt`,
+`OFL-AlegreyaSans.txt`, `OFL-JuliaMono.txt`, `OFL-Junicode.txt`) and explicit
+allowlisting in `tools/public-alpha`: **Cormorant** (regular, italic, semibold)
+for display headings and the site wordmark (`--font-display`); **EB Garamond**
+(regular, italic, medium, semibold, semibold italic; Latin, native liturgical
+marks, and lazy extended Latin/polytonic Greek with OpenType kerning, ligatures,
+and true small caps) for reading prose and Scripture (`--font-text`,
+`--scripture`); **Triptych Sans** (Alegreya Sans regular, italic, medium, bold;
+Latin and lazy polytonic Greek with tabular figures) for interface controls and
+metadata (`--font-ui`); **Triptych Mono** (JuliaMono regular) for literal
+identifiers (`--font-mono`); and **Triptych Marks** (Junicode `☧`, `✠` plus
+JuliaMono `✣`, `✥`, `✦`, `✷`, `❖`, backed by EB Garamond `℣`, `℟`, `❦`, `❧`,
+`α`, `ω`) for all fourteen liturgical and section symbols (`--font-mark`,
+`--font-response`). Metric-adjusted local fallback stacks remain in place to
+minimize layout shift, and no external font CDN or network font request is
+permitted. All production stylesheets use exact CSS font weights (`400`, `500`,
+`600`, `700`) and avoid faux sans-serif `small-caps`. The Liturgical Instrument
+and Catena Omnia share Triptych's warm parchment/folio grammar, self-hosted
+editorial typography, compact fine-pointer controls, orthogonal non-blocking
+supplemental panels, and calm bidirectional cross-referencing while preserving
+their protected contracts.
 
 ### Composition rules
 

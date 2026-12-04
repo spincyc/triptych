@@ -28,8 +28,16 @@
   const verseApply = document.getElementById('verse-apply');
   const verseClear = document.getElementById('verse-clear');
   const readCommentary = document.getElementById('read-commentary');
+  const passageFocus = document.getElementById('passage-focus');
+  const pageHeader = document.querySelector('.page-header');
+  const workspaceBar = document.querySelector('.workspace-bar');
   let selectedVerses = '';
   let viewMode = 'author';
+  let layoutMode = 'split';
+  let layoutButtons = [];
+  let mobileTabs = null;
+  let mobileScriptureBtn = null;
+  let mobileCommentaryBtn = null;
 
   let index = null;
   let bibles = [];
@@ -51,10 +59,73 @@
   const seen = (file) => (file === ABSENT ? undefined : file);
   const textLoaders = new WeakMap();
   let printableChapter = false;
+
+  const isNarrow = () => typeof window.matchMedia === 'function' &&
+    window.matchMedia('(max-width: 59.9375rem)').matches;
+
+  function setLayout(next) {
+    layoutMode = next;
+    reading.setAttribute('data-layout', next);
+    for (const entry of layoutButtons) {
+      entry.button.setAttribute('aria-pressed', String(entry.mode === next));
+    }
+  }
+
+  function mountChrome() {
+    if (pageHeader) {
+      const switcher = T.el('div', 'layout-switcher');
+      switcher.setAttribute('role', 'group');
+      switcher.setAttribute('aria-label', 'Reading layout');
+      for (const [mode, label] of [['split', 'Split'], ['scripture', 'Scripture'], ['commentary', 'Commentary']]) {
+        const button = T.el('button', 'layout-option', label);
+        button.type = 'button';
+        button.setAttribute('aria-pressed', String(mode === layoutMode));
+        button.addEventListener('click', () => setLayout(mode));
+        switcher.appendChild(button);
+        layoutButtons.push({ mode, button });
+      }
+      pageHeader.appendChild(switcher);
+    }
+    reading.setAttribute('data-layout', layoutMode);
+
+    if (reading.parentNode) {
+      mobileTabs = T.el('div', 'mobile-pane-tabs');
+      mobileTabs.setAttribute('role', 'navigation');
+      mobileTabs.setAttribute('aria-label', 'Jump between Scripture and commentary');
+      mobileTabs.hidden = true;
+      mobileScriptureBtn = T.el('button', 'mobile-pane-tab', 'Scripture');
+      mobileCommentaryBtn = T.el('button', 'mobile-pane-tab', 'Commentary');
+      mobileScriptureBtn.type = mobileCommentaryBtn.type = 'button';
+      mobileScriptureBtn.setAttribute('aria-pressed', 'true');
+      mobileCommentaryBtn.setAttribute('aria-pressed', 'false');
+      mobileScriptureBtn.addEventListener('click', () => {
+        if (layoutMode === 'commentary') setLayout('split');
+        const chapterEl = document.querySelector('.chapter-body');
+        if (chapterEl) chapterEl.open = true;
+        const pane = document.querySelector('.chapter');
+        if (pane && typeof pane.scrollIntoView === 'function') {
+          pane.scrollIntoView({ behavior: reducedMotion() ? 'auto' : 'smooth', block: 'start' });
+        }
+        mobileScriptureBtn.setAttribute('aria-pressed', 'true');
+        mobileCommentaryBtn.setAttribute('aria-pressed', 'false');
+      });
+      mobileCommentaryBtn.addEventListener('click', () => {
+        focusCommentary();
+        mobileScriptureBtn.setAttribute('aria-pressed', 'false');
+        mobileCommentaryBtn.setAttribute('aria-pressed', 'true');
+      });
+      mobileTabs.appendChild(mobileScriptureBtn);
+      mobileTabs.appendChild(mobileCommentaryBtn);
+      reading.parentNode.insertBefore(mobileTabs, reading);
+    }
+  }
+
+  mountChrome();
+
   const printing = T.bindPrint({
     root: reading,
-    host: document.querySelector('.page-header'),
-    label: 'Print chapter and selected commentary',
+    host: pageHeader,
+    label: 'Print',
     identity: () => reference.textContent + ' — ' +
       bibleSelect.selectedOptions[0].textContent + ' — ' +
       voiceSelect.selectedOptions[0].textContent + (hiddenAuthors.size
@@ -67,6 +138,10 @@
       return results.every(Boolean);
     }
   });
+  if (printing && printing.button) {
+    printing.button.setAttribute('aria-label', 'Print chapter and selected commentary');
+    printing.button.setAttribute('title', 'Print chapter and selected commentary');
+  }
 
   /* --------------------------------------------------------------- data */
 
@@ -180,8 +255,29 @@
     }
   }
 
+  function highlightFragmentsForVerse(linkCtx, verseNum) {
+    if (!linkCtx) return;
+    for (const node of linkCtx.matched) node.removeAttribute('data-verse-match');
+    linkCtx.matched = [];
+    if (verseNum === null || verseNum === undefined) return;
+    const seenNodes = new Set();
+    for (const entry of linkCtx.fragments) {
+      const covers = entry.spans.some((s) =>
+        s.start <= verseNum && (s.end === null || verseNum <= s.end));
+      if (!covers) continue;
+      for (const node of [entry.item, entry.authorItem]) {
+        if (node && !seenNodes.has(node)) {
+          seenNodes.add(node);
+          node.setAttribute('data-verse-match', 'true');
+          linkCtx.matched.push(node);
+        }
+      }
+    }
+  }
+
   function renderChapter(container, bible, book, chapter, result, marks, linkCtx) {
-    const section = T.el('section', 'chapter');
+    const section = T.el('section');
+    section.setAttribute('data-catena', 'chapter-part');
     if (!result.ok) {
       section.appendChild(T.notice(M.humanRefusal(result.problem, bible.label)));
       container.appendChild(section);
@@ -225,17 +321,25 @@
       const hit = linkCtx && linkCtx.map && linkCtx.map.byVerse[vKey];
       if (hit) {
         verse.classList.add('has-commentary');
+        verse.setAttribute('data-commentary-count', String(hit.count));
+        verse.setAttribute('data-density', hit.count >= 6 ? '3' : hit.count >= 3 ? '2' : '1');
         const num = T.el('a', 'verse-num verse-trigger', vKey);
         const active = selectedVerses === vKey;
         num.href = currentHashText(active ? '' : vKey);
+        num.setAttribute('data-commentary-count', String(hit.count));
         const label = 'Verse ' + vKey + ' — ' + hit.count +
           (hit.count === 1 ? ' commentary fragment' : ' commentary fragments') +
           (active ? '; show whole chapter' : '; read commentary');
         num.setAttribute('aria-label', label);
         num.setAttribute('title', label);
+        num.addEventListener('mouseenter', () => highlightFragmentsForVerse(linkCtx, line.number));
+        num.addEventListener('mouseleave', () => highlightFragmentsForVerse(linkCtx, null));
+        num.addEventListener('focus', () => highlightFragmentsForVerse(linkCtx, line.number));
+        num.addEventListener('blur', () => highlightFragmentsForVerse(linkCtx, null));
         num.addEventListener('click', (event) => {
           if (event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
           event.preventDefault();
+          if (layoutMode === 'scripture') setLayout('split');
           if (selectedVerses === vKey) { resetVerses(); render('commentary'); }
           else {
             selectedVerses = verseInput.value = vKey;
@@ -335,17 +439,60 @@
     return block;
   }
 
-  function renderFragment(fragment, bookName, chapter, verses, versions, linkCtx) {
+  function crossChapterLinks(fragment, currentToken, chapter) {
+    const extents = [bag(fragment.extent)].concat(M.list(fragment.additional_extents).map(bag));
+    const seenTargets = new Set();
+    const links = [];
+    const pushTarget = (token, targetCh, label) => {
+      const entry = canonEntry(token);
+      if (!entry || !M.whole(targetCh) || targetCh < 1 || targetCh > entry.chapters) return;
+      const key = entry.token + ':' + targetCh;
+      if (seenTargets.has(key) || (entry.token === currentToken && targetCh === chapter)) return;
+      seenTargets.add(key);
+      links.push({ token: entry.token, chapter: targetCh, label });
+    };
+    for (const ext of extents) {
+      const tok = sound(ext.token);
+      const fc = M.whole(ext.first_chapter);
+      const lc = M.whole(ext.last_chapter);
+      if (!tok || fc === null || lc === null || lc < fc) continue;
+      const entry = canonEntry(tok);
+      if (!entry) continue;
+      if (tok === currentToken) {
+        if (fc < chapter && chapter <= lc) {
+          pushTarget(tok, chapter - 1, '← Continues from ' + entry.name + ' ' + (chapter - 1));
+        }
+        if (lc > chapter && fc <= chapter) {
+          pushTarget(tok, chapter + 1, 'Continues in ' + entry.name + ' ' + (chapter + 1) + ' →');
+        }
+        if (fc > chapter || lc < chapter) {
+          pushTarget(tok, fc, 'Also in ' + entry.name + ' ' + fc + ' →');
+        }
+      } else {
+        pushTarget(tok, fc, 'Also in ' + entry.name + ' ' + fc + ' →');
+      }
+    }
+    return links;
+  }
+
+  function renderFragment(fragment, bookToken, bookName, chapter, verses, versions, linkCtx, authorItem) {
     const item = T.el('li', 'fragment');
     item.setAttribute('data-state', 'held');
-    const details = fragmentDetails(fragment, bookName, chapter, verses, null, linkCtx, null);
+    const details = fragmentDetails(fragment, bookToken, bookName, chapter, verses, null, linkCtx, null);
     item.appendChild(details);
+    if (linkCtx) {
+      const chapterSpans = M.fragmentChapterSpans(fragment, chapter);
+      if (chapterSpans.length) {
+        linkCtx.fragments.push({ item, authorItem: authorItem || null, spans: chapterSpans });
+      }
+    }
     if (versions.length) {
       const head = details.firstChild;
       head.appendChild(T.el('span', 'version-available', fragment.language === 'en' ? 'Source language available' : 'English available'));
       const versionsBox = T.el('div', 'paired-english');
-      const apparatus = Array.from(details.children).find((c) => c.classList.contains('fragment-apparatus'));
-      details.insertBefore(versionsBox, apparatus || null);
+      const beforeNode = Array.from(details.children).find((c) =>
+        c.classList.contains('fragment-acknowledgement') || c.classList.contains('fragment-text'));
+      details.insertBefore(versionsBox, beforeNode || null);
       const labels = M.versionLabels(versions, bookName, canon.books);
       for (const [n, version] of versions.entries()) {
         const option = T.el('div');
@@ -358,7 +505,7 @@
         button.addEventListener('click', () => {
           const open = button.getAttribute('aria-expanded') === 'false';
           if (!edition) {
-            edition = fragmentDetails(version.fragment, bookName, chapter, verses, version, null, fragment);
+            edition = fragmentDetails(version.fragment, bookToken, bookName, chapter, verses, version, null, fragment);
             option.appendChild(edition);
           }
           edition.hidden = !open;
@@ -370,7 +517,7 @@
     return item;
   }
 
-  function fragmentDetails(fragment, bookName, chapter, verses, version, linkCtx, parent) {
+  function fragmentDetails(fragment, bookToken, bookName, chapter, verses, version, linkCtx, parent) {
     const details = version ? T.el('div', 'english-edition') : T.el('details', 'fragment-body');
     const sameWork = Boolean(version && parent &&
       fragment.author === parent.author && fragment.work === parent.work);
@@ -401,30 +548,47 @@
     }
     if (version) details.appendChild(T.el('p', 'fragment-basis', version.basis));
 
+    const spans = !version && linkCtx ? chapterSpans : [];
+    const crossLinks = !version ? crossChapterLinks(fragment, bookToken, chapter) : [];
+    if (spans.length || crossLinks.length) {
+      const actionBar = T.el('div');
+      actionBar.setAttribute('data-catena', 'fragment-actions');
+      for (const span of spans) {
+        const label = 'See ' + (span.end === null ? 'vv. ' + span.start + 'ff.'
+          : span.end !== span.start ? 'vv. ' + span.start + '–' + span.end : 'v. ' + span.start);
+        const jump = T.el('button', 'link-button fragment-jump', label);
+        jump.type = 'button';
+        jump.addEventListener('click', () => {
+          if (layoutMode === 'commentary') setLayout('split');
+          const target = linkCtx.nodes.get(span.start);
+          if (!target) return;
+          const chapterBox = typeof target.closest === 'function' ? target.closest('details') : null;
+          if (chapterBox) chapterBox.open = true;
+          linkCtx.pinned = spans;
+          highlightVerses(linkCtx, spans, false);
+          const trigger = typeof target.querySelector === 'function'
+            ? target.querySelector('.verse-trigger') : null;
+          if (trigger) trigger.focus({ preventScroll: true });
+          if (!scrollScriptureTo(linkCtx.container, target) &&
+              typeof target.scrollIntoView === 'function') {
+            target.scrollIntoView({ behavior: reducedMotion() ? 'auto' : 'smooth', block: 'center' });
+          }
+        });
+        actionBar.appendChild(jump);
+      }
+      for (const link of crossLinks) {
+        const anchor = T.el('a', null, link.label);
+        anchor.setAttribute('data-catena', 'cross-jump');
+        anchor.href = hashForChapter(link.token, link.chapter);
+        actionBar.appendChild(anchor);
+      }
+      details.appendChild(actionBar);
+    }
+
     const code = fragment.language;
     const text = T.el('div', 'fragment-text', 'Loading…');
     if (code) text.lang = code;
     details.appendChild(text);
-
-    const spans = !version && linkCtx ? chapterSpans : [];
-    for (const span of spans) {
-      const label = 'See ' + (span.end === null ? 'vv. ' + span.start + 'ff.'
-        : span.end !== span.start ? 'vv. ' + span.start + '–' + span.end : 'v. ' + span.start);
-      const jump = T.el('button', 'link-button fragment-jump', label);
-      jump.type = 'button';
-      jump.addEventListener('click', () => {
-        const target = linkCtx.nodes.get(span.start);
-        if (!target) return;
-        target.closest('details').open = true;
-        linkCtx.pinned = spans;
-        highlightVerses(linkCtx, spans, false);
-        target.querySelector('.verse-trigger').focus({ preventScroll: true });
-        if (!scrollScriptureTo(linkCtx.container, target)) {
-          target.scrollIntoView({ behavior: reducedMotion() ? 'auto' : 'smooth', block: 'center' });
-        }
-      });
-      details.appendChild(jump);
-    }
 
     const apparatus = T.el('div', 'fragment-apparatus');
     details.appendChild(apparatus);
@@ -589,12 +753,12 @@
 
   function renderAbsences(container, file, wanted) {
     const asked = M.parseVoiceKey(wanted);
-    if (!asked || asked.voice !== M.TRANSLATION) return;
+    if (!asked || asked.voice !== M.TRANSLATION) return null;
     const rows = M.absenceRows(index, file, asked.language);
     if (!rows.length) {
       const unread = M.absencesUnread(index);
       if (unread) container.appendChild(T.el('p', 'aside-note', unread));
-      return;
+      return null;
     }
 
     const note = T.el('details', 'absence-note');
@@ -616,6 +780,7 @@
     }
     note.appendChild(items);
     container.appendChild(note);
+    return { node: note, count: rows.length };
   }
 
   function renderChain(container, file, book, linkCtx, destination) {
@@ -638,8 +803,8 @@
     if (selection.contextNote) container.appendChild(T.el('p', 'aside-note', selection.contextNote));
     if (!held.length) {
       container.appendChild(T.el('p', 'aside-note', selection.empty));
-      renderAbsences(container, file, wanted);
-      return 0;
+      const absence = renderAbsences(container, file, wanted);
+      return { count: 0, undated: null, absence, jumpAnchor: null };
     }
 
     if (wanted) {
@@ -653,6 +818,14 @@
     const groups = M.commentaryGroups(held);
     const autoOpen = allChapterGroups.length === 1 ||
       (destination === 'verse-click' && groups.length <= 2);
+
+    const openAuthors = new Set();
+    const openFragments = new Set();
+    const fragmentIds = new WeakMap();
+    held.forEach((row, idx) => fragmentIds.set(row, row.id || ('f-' + idx)));
+    if (autoOpen) {
+      for (const g of groups) openAuthors.add(g.author);
+    }
 
     const toolbar = T.el('div', 'chain-toolbar');
     const views = T.el('div', 'chain-views');
@@ -670,14 +843,26 @@
     container.appendChild(toolbar);
 
     const authors = selection.authors;
+    const authorStats = new Map();
+    for (const g of groups) {
+      const prev = authorStats.get(g.author) || { count: 0, date: null };
+      prev.count += g.fragments.length;
+      if (prev.date === null && g.date !== null) prev.date = g.date;
+      authorStats.set(g.author, prev);
+    }
+
     let filterHolder = null;
+    let filterSummary = null;
+    const authorBoxes = [];
     const filterNote = T.el('p');
     filterNote.hidden = true;
     container.appendChild(filterNote);
 
     let chain = null;
     let undated = null;
+    let undatedInfo = null;
     let rendered = [];
+    let dividers = [];
     let toggleTargets = [];
 
     function syncExpandLabel() {
@@ -692,12 +877,23 @@
         const on = !(row.author && hiddenAuthors.has(row.author));
         row.item.hidden = !on;
       }
+      for (const div of dividers) {
+        div.node.hidden = div.items.every((item) => item.hidden);
+      }
       const filtered = M.passageSelection(file, chapter, selectedVerses, wanted, [...hiddenAuthors]);
       heading.textContent = filtered.heading;
       filterNote.textContent = filtered.empty;
       filterNote.hidden = !filtered.empty;
       filterNote.className = filtered.empty ? 'aside-note' : '';
-      if (!filtered.visible.length && filterHolder) filterHolder.open = true;
+      const hiddenCount = authors.filter((name) => hiddenAuthors.has(name)).length;
+      if (filterSummary) {
+        if (hiddenCount) filterSummary.setAttribute('data-hidden-count', hiddenCount + ' hidden');
+        else filterSummary.removeAttribute('data-hidden-count');
+      }
+      if (!filtered.visible.length && filterHolder) {
+        filterHolder.open = true;
+        filterHolder.setAttribute('data-pinned', 'true');
+      }
       syncExpandLabel();
     }
 
@@ -706,7 +902,36 @@
       const filter = T.el('div', 'author-filter');
       filter.setAttribute('role', 'group');
       filter.setAttribute('aria-label', 'Authors shown');
+      const actionsBar = T.el('div');
+      actionsBar.setAttribute('data-catena', 'author-filter-bar');
+      const showAllBtn = T.el('button', null, 'Show all');
+      const hideAllBtn = T.el('button', null, 'Hide all');
+      showAllBtn.type = hideAllBtn.type = 'button';
+      showAllBtn.setAttribute('data-catena', 'author-bulk');
+      hideAllBtn.setAttribute('data-catena', 'author-bulk');
+      showAllBtn.addEventListener('click', () => {
+        printing.invalidate();
+        for (const entry of authorBoxes) {
+          hiddenAuthors.delete(entry.name);
+          entry.box.checked = true;
+        }
+        applyFilter();
+      });
+      hideAllBtn.addEventListener('click', () => {
+        printing.invalidate();
+        for (const entry of authorBoxes) {
+          hiddenAuthors.add(entry.name);
+          entry.box.checked = false;
+        }
+        applyFilter();
+      });
+      actionsBar.appendChild(showAllBtn);
+      actionsBar.appendChild(hideAllBtn);
+      filter.appendChild(actionsBar);
+
       for (const name of authors) {
+        const wrap = T.el('span');
+        wrap.setAttribute('data-catena', 'author-item');
         const label = T.el('label', 'author-toggle');
         const box = document.createElement('input');
         box.type = 'checkbox';
@@ -719,35 +944,90 @@
         });
         label.appendChild(box);
         label.appendChild(textNode(name));
-        filter.appendChild(label);
+        wrap.appendChild(label);
+        const stat = authorStats.get(name);
+        if (stat) {
+          const meta = T.el('span');
+          meta.setAttribute('data-catena', 'author-meta');
+          meta.textContent = (stat.date !== null ? stat.date + ' · ' : '') + stat.count;
+          wrap.appendChild(meta);
+        }
+        filter.appendChild(wrap);
+        authorBoxes.push({ name, box });
       }
       filterHolder = T.el('details', 'author-filter-disclosure');
-      filterHolder.appendChild(T.el('summary', null, 'Filter authors'));
+      filterSummary = T.el('summary', null, 'Filter authors');
+      filterHolder.appendChild(filterSummary);
       filterHolder.appendChild(filter);
-      if (hiddenHere) filterHolder.open = true;
-      container.appendChild(filterHolder);
+      if (hiddenHere) {
+        filterHolder.open = true;
+        filterHolder.setAttribute('data-pinned', 'true');
+      }
+      filterHolder.addEventListener('toggle', () => {
+        if (!filterHolder.open) filterHolder.removeAttribute('data-pinned');
+      });
+      toolbar.insertBefore(filterHolder, expandBtn);
     }
+
+    const jumpAnchor = document.createTextNode('');
+    container.appendChild(jumpAnchor);
 
     // Anchor node keeps `<ul class="chain">` a direct child of `.chain-column`.
     const afterList = document.createTextNode('');
     container.appendChild(afterList);
 
+    function wireFragmentState(node, fragKey) {
+      if (openFragments.has(fragKey)) {
+        node.open = true;
+        if (textLoaders.has(node)) textLoaders.get(node)();
+      }
+      node.addEventListener('toggle', () => {
+        if (node.open) openFragments.add(fragKey);
+        else openFragments.delete(fragKey);
+      });
+    }
+
     function buildList() {
       if (chain && chain.parentNode) chain.parentNode.removeChild(chain);
       if (undated && undated.parentNode) undated.parentNode.removeChild(undated);
+      if (linkCtx) {
+        highlightFragmentsForVerse(linkCtx, null);
+        linkCtx.fragments = [];
+      }
       chain = T.el('ul', 'chain');
       undated = null;
+      undatedInfo = null;
       let undatedChain = null;
+      let undatedCount = 0;
       rendered = [];
+      dividers = [];
       toggleTargets = [];
       byAuthorBtn.setAttribute('aria-pressed', String(viewMode === 'author'));
       byVerseBtn.setAttribute('aria-pressed', String(viewMode === 'verse'));
 
       if (viewMode === 'verse') {
+        let lastBucket = null;
+        let currentDivider = null;
         for (const fragment of M.commentaryByVerse(held, chapter)) {
-          const item = renderFragment(fragment, book.name, chapter, selectedVerses,
-            M.pairedVersions(fragment, chapterRows), linkCtx);
+          const span = M.fragmentChapterSpan(fragment, chapter);
+          const bucket = span ? (span.crossesBefore ? '0' : String(span.start)) : 'other';
+          if (bucket !== lastBucket) {
+            lastBucket = bucket;
+            const label = span
+              ? (span.crossesBefore ? 'From previous chapter (v. 1)' : 'Verse ' + span.start)
+              : 'Chapter extent';
+            const divNode = T.el('li', null, label);
+            divNode.setAttribute('data-catena', 'verse-divider');
+            divNode.setAttribute('role', 'presentation');
+            chain.appendChild(divNode);
+            currentDivider = { node: divNode, items: [] };
+            dividers.push(currentDivider);
+          }
+          const item = renderFragment(fragment, book.token, book.name, chapter, selectedVerses,
+            M.pairedVersions(fragment, chapterRows), linkCtx, null);
+          wireFragmentState(item.firstChild, fragmentIds.get(fragment));
           chain.appendChild(item);
+          if (currentDivider) currentDivider.items.push(item);
           rendered.push({ author: fragment.author, item });
           toggleTargets.push({ item, node: item.firstChild });
         }
@@ -760,13 +1040,19 @@
             undatedChain = T.el('ul', 'chain');
             undated.appendChild(undatedChain);
           }
+          if (group.undated) undatedCount += group.fragments.length;
           const item = T.el('li', 'author');
           const works = new Set(group.fragments.map((f) => f.work).filter(Boolean));
           const singleWork = works.size === 1 && group.fragments.every((f) => f.work);
           if (singleWork) item.classList.add('author-single-work');
           if (group.undated) item.classList.add('author-undated');
           const node = T.el('details', 'author-body');
-          if (autoOpen) node.open = true;
+          const hasOpenFrag = group.fragments.some((f) => openFragments.has(fragmentIds.get(f)));
+          if (openAuthors.has(group.author) || hasOpenFrag) node.open = true;
+          node.addEventListener('toggle', () => {
+            if (node.open) openAuthors.add(group.author);
+            else openAuthors.delete(group.author);
+          });
 
           const summary = T.el('summary', 'author-head');
           summary.appendChild(T.el('span', 'author-name', group.author));
@@ -780,8 +1066,9 @@
 
           const inner = T.el('ul', 'author-fragments');
           for (const fragment of group.fragments) {
-            const row = renderFragment(fragment, book.name, chapter, selectedVerses,
-              M.pairedVersions(fragment, chapterRows), linkCtx);
+            const row = renderFragment(fragment, book.token, book.name, chapter, selectedVerses,
+              M.pairedVersions(fragment, chapterRows), linkCtx, item);
+            wireFragmentState(row.firstChild, fragmentIds.get(fragment));
             inner.appendChild(row);
             if (groups.length === 1) toggleTargets.push({ item, node: row.firstChild });
           }
@@ -791,6 +1078,7 @@
           rendered.push({ author: group.author, item });
           toggleTargets.push({ item, node });
         }
+        if (undated) undatedInfo = { node: undated, count: undatedCount };
       }
       for (const { node } of toggleTargets) node.addEventListener('toggle', syncExpandLabel);
       if (chain.children.length) container.insertBefore(chain, afterList);
@@ -817,18 +1105,31 @@
           if (shouldOpen && textLoaders.has(target.node)) textLoaders.get(target.node)();
         }
       }
+      if (shouldOpen) {
+        for (const g of groups) {
+          if (!hiddenAuthors.has(g.author)) openAuthors.add(g.author);
+        }
+        if (viewMode === 'verse' || groups.length === 1) {
+          for (const f of held) {
+            if (!hiddenAuthors.has(f.author)) openFragments.add(fragmentIds.get(f));
+          }
+        }
+      } else {
+        openAuthors.clear();
+        openFragments.clear();
+      }
       syncExpandLabel();
     });
 
     buildList();
-    renderAbsences(container, file, wanted);
-    return held.length;
+    const absence = renderAbsences(container, file, wanted);
+    return { count: held.length, undated: undatedInfo, absence, jumpAnchor };
   }
 
   /* ----------------------------------- the things that are not fragments */
 
   function renderLeads(container, leads) {
-    if (!leads.length) return;
+    if (!leads.length) return null;
     const section = T.el('section', 'aside');
     section.setAttribute('data-state', 'lead');
     section.appendChild(
@@ -851,10 +1152,11 @@
     }
     section.appendChild(items);
     container.appendChild(section);
+    return { node: section, count: leads.length };
   }
 
   function renderBlocked(container, blocked) {
-    if (!blocked.length) return;
+    if (!blocked.length) return null;
     const section = T.el('section', 'aside');
     section.appendChild(T.el('h2', 'section-heading', 'Held, and not renderable yet'));
     for (const entry of blocked) {
@@ -865,6 +1167,36 @@
       section.appendChild(node);
     }
     container.appendChild(section);
+    return { node: section, count: blocked.length };
+  }
+
+  function renderSectionJumps(container, anchor, entries) {
+    const valid = entries.filter((one) => one && one.node);
+    if (!valid.length || !anchor || !anchor.parentNode) return;
+    const bar = T.el('div');
+    bar.setAttribute('data-catena', 'chain-jumps');
+    bar.setAttribute('role', 'navigation');
+    bar.setAttribute('aria-label', 'Other sections in this chapter');
+    for (const entry of valid) {
+      const btn = T.el('button', null, entry.label + ' (' + entry.count + ') ↓');
+      btn.type = 'button';
+      btn.setAttribute('data-catena', 'jump-chip');
+      btn.addEventListener('click', () => {
+        const target = entry.node;
+        if (typeof target.scrollIntoView === 'function') {
+          target.scrollIntoView({ behavior: reducedMotion() ? 'auto' : 'smooth', block: 'start' });
+        }
+        const focusable = target.children[0];
+        if (focusable && focusable.localName === 'summary' && typeof focusable.focus === 'function') {
+          focusable.focus({ preventScroll: true });
+        } else if (typeof target.focus === 'function') {
+          target.setAttribute('tabindex', '-1');
+          target.focus({ preventScroll: true });
+        }
+      });
+      bar.appendChild(btn);
+    }
+    container.insertBefore(bar, anchor);
   }
 
   function renderRefusal(container, file, bible, book, chapter) {
@@ -898,6 +1230,7 @@
 
   function renderInvalid(bad) {
     readCommentary.disabled = true;
+    if (mobileTabs) mobileTabs.hidden = true;
     printableChapter = false;
     printing.invalidate();
     T.beginRender();
@@ -932,6 +1265,7 @@
 
   async function render(destination) {
     readCommentary.disabled = true;
+    if (mobileTabs) mobileTabs.hidden = true;
     printableChapter = false;
     printing.invalidate();
     const wasArrival = arrival;
@@ -995,6 +1329,8 @@
             focus: M.parseVerses(selectedVerses),
             active: [],
             pinned: null,
+            fragments: [],
+            matched: [],
             maxVerse: maxVerse || 0,
             container: scriptureColumn
           };
@@ -1018,11 +1354,24 @@
         column.setAttribute('tabindex', '-1');
         column.setAttribute('role', 'region');
         column.setAttribute('aria-label', 'Commentary fragments');
-        count = renderChain(column, file, book, linkCtx, destination);
-        renderLeads(column, leads);
-        renderBlocked(column, blocked);
+        const chainInfo = renderChain(column, file, book, linkCtx, destination);
+        count = chainInfo.count;
+        const leadsInfo = renderLeads(column, leads);
+        const blockedInfo = renderBlocked(column, blocked);
+        renderSectionJumps(column, chainInfo.jumpAnchor, [
+          chainInfo.undated ? { label: 'Undated', count: chainInfo.undated.count, node: chainInfo.undated.node } : null,
+          chainInfo.absence ? { label: 'Absences', count: chainInfo.absence.count, node: chainInfo.absence.node } : null,
+          leadsInfo ? { label: 'Leads', count: leadsInfo.count, node: leadsInfo.node } : null,
+          blockedInfo ? { label: 'Not renderable', count: blockedInfo.count, node: blockedInfo.node } : null
+        ]);
         reading.appendChild(column);
         readCommentary.disabled = false;
+        if (mobileTabs) {
+          mobileTabs.hidden = false;
+          mobileCommentaryBtn.textContent = count ? 'Commentary (' + count + ')' : 'Commentary';
+          mobileScriptureBtn.setAttribute('aria-pressed', String(destination !== 'commentary' && destination !== 'verse-click'));
+          mobileCommentaryBtn.setAttribute('aria-pressed', String(destination === 'commentary' || destination === 'verse-click'));
+        }
       }
       reading.setAttribute('aria-busy', 'false');
       printableChapter = !unfetched && !blocked.length && scripture.ok &&
@@ -1113,8 +1462,12 @@
   }
 
   function focusCommentary() {
-    const column = reading.querySelector('.chain-column');
-    if (column) { column.focus(); column.scrollIntoView({ block: 'start' }); }
+    if (layoutMode === 'scripture') setLayout('split');
+    const column = document.querySelector('.chain-column');
+    if (column) {
+      column.focus();
+      if (typeof column.scrollIntoView === 'function') column.scrollIntoView({ block: 'start' });
+    }
   }
 
   function bindFinder() {
@@ -1153,7 +1506,7 @@
     books.addEventListener('change', () => fillResults(''));
     finder.addEventListener('toggle', () => {
       if (finder.open) {
-        controlsDisclosure.open = false;
+        if (isNarrow()) controlsDisclosure.open = false;
         fillBooks(bookSelect.value, chapterSelect.value);
       }
     });
@@ -1189,6 +1542,15 @@
   }
 
   let selfWrote = null;
+
+  function hashForChapter(token, ch) {
+    const parts = [];
+    for (const pair of [['book', token], ['chapter', String(ch)],
+                        ['bible', bibleSelect.value], ['voice', voiceSelect.value]]) {
+      if (pair[1]) parts.push(pair[0] + '=' + encodeURIComponent(pair[1]));
+    }
+    return parts.length ? '#' + parts.join('&') : '';
+  }
 
   function currentHashText(verses = selectedVerses) {
     const parts = [];
@@ -1228,6 +1590,7 @@
   function labelSelects(label) {
     if (finderDisclosure) finderDisclosure.hidden = true;
     readCommentary.disabled = true;
+    if (mobileTabs) mobileTabs.hidden = true;
     verseInput.disabled = verseApply.disabled = verseClear.disabled = true;
     for (const select of [bookSelect, chapterSelect, bibleSelect, voiceSelect]) {
       T.fillSelect(select, [{ value: '', label: label }]);
@@ -1248,15 +1611,72 @@
     refocus();
   }
 
+  function bindPopovers() {
+    if (passageFocus) {
+      passageFocus.addEventListener('focusin', () => passageFocus.classList.add('is-focused'));
+      passageFocus.addEventListener('focusout', (event) => {
+        if (!passageFocus.contains(event.relatedTarget)) passageFocus.classList.remove('is-focused');
+      });
+    }
+    if (typeof window.matchMedia === 'function') {
+      const wide = window.matchMedia('(min-width: 60rem)');
+      if (wide && typeof wide.addEventListener === 'function') {
+        wide.addEventListener('change', (event) => {
+          controlsDisclosure.open = event.matches;
+          if (!event.matches && finderDisclosure && finderDisclosure.open) {
+            finderDisclosure.open = false;
+          }
+        });
+      }
+    }
+    if (workspaceBar && typeof ResizeObserver === 'function' &&
+        reading.style && typeof reading.style.setProperty === 'function') {
+      const syncSticky = () => {
+        const h = workspaceBar.offsetHeight;
+        if (h > 0) reading.style.setProperty('--catena-sticky-top', (h + 12) + 'px');
+      };
+      new ResizeObserver(syncSticky).observe(workspaceBar);
+      syncSticky();
+    }
+    document.addEventListener('keydown', (event) => {
+      if (event.key !== 'Escape') return;
+      if (finderDisclosure && finderDisclosure.open) {
+        finderDisclosure.open = false;
+        const sum = finderDisclosure.children[0];
+        if (sum && typeof sum.focus === 'function') sum.focus();
+        return;
+      }
+      const authorFilter = document.querySelector('.author-filter-disclosure');
+      if (authorFilter && authorFilter.open && !authorFilter.hasAttribute('data-pinned')) {
+        authorFilter.open = false;
+        const sum = authorFilter.children[0];
+        if (sum && typeof sum.focus === 'function') sum.focus();
+      }
+    });
+    document.addEventListener('click', (event) => {
+      if (isNarrow()) return;
+      const target = event.target;
+      if (finderDisclosure && finderDisclosure.open && !finderDisclosure.contains(target)) {
+        finderDisclosure.open = false;
+      }
+      const authorFilter = document.querySelector('.author-filter-disclosure');
+      if (authorFilter && authorFilter.open && !authorFilter.hasAttribute('data-pinned') &&
+          !authorFilter.contains(target)) {
+        authorFilter.open = false;
+      }
+    });
+  }
+
   async function start() {
-    if (window.matchMedia('(max-width: 59.9375rem)').matches) {
+    if (typeof window.matchMedia === 'function' && window.matchMedia('(max-width: 59.9375rem)').matches) {
       controlsDisclosure.open = false;
     }
     controlsDisclosure.addEventListener('toggle', () => {
-      if (controlsDisclosure.open && finderDisclosure && finderDisclosure.open) {
+      if (isNarrow() && controlsDisclosure.open && finderDisclosure && finderDisclosure.open) {
         finderDisclosure.open = false;
       }
     });
+    bindPopovers();
     reference.textContent = 'Loading…';
     labelSelects('Loading…');
 
@@ -1292,7 +1712,7 @@
     verseInput.disabled = verseApply.disabled = verseClear.disabled = false;
     bindFinder();
 
-    document.getElementById('passage-focus').addEventListener('submit', async (event) => {
+    passageFocus.addEventListener('submit', async (event) => {
       event.preventDefault();
       const draft = verseInput.value;
       const address = currentHashText();
@@ -1333,6 +1753,7 @@
       if (window.location.hash === selfWrote) return void (selfWrote = null);
       selfWrote = null;
       if (!showingError && window.location.hash === currentHashText()) return;
+      if (finderDisclosure && finderDisclosure.open) finderDisclosure.open = false;
       onArrival(T.readHash());
     });
 

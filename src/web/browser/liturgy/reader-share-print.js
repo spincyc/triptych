@@ -194,7 +194,7 @@
         closedCoverage = coverage;
         coverage.open = true;
       }
-      current.querySelectorAll('details.study-overview-disclosure').forEach(function (node) {
+      current.querySelectorAll('details.study-overview-disclosure, details.study-event-disclosure').forEach(function (node) {
         if (!node.open) {
           node.open = true;
           closedDisclosures.push(node);
