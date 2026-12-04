@@ -1,0 +1,77 @@
+{
+  "schema": "triptych-commentary-acquisition/v1",
+  "audited_on": "2026-12-03",
+  "bound": "Documented extent, already-acquired source, admitted reader passage, historical author standing, human English and modern digital translations are checked independently.",
+  "subject": "Theophylact of Ohrid’s two Thessalonian expositions",
+  "selection": "Separately bounded original Greek and historic Latin translation of both Thessalonian letters.",
+  "catalogues": [
+    {
+      "id": "pg124",
+      "title": "Migne, Paris 1864, PG 124",
+      "edition": "Migne, Paris 1864, PG 124",
+      "url": "https://archive.org/download/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1864_124/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1864_124.pdf",
+      "query": "Original volume inspected, SHA-256 c8d2a674…; the commentary on I Thessalonians begins at col. 1279 and ends on 1326, followed by II Thessalonians from 1327 to 1358. The volume index follows. The adjacent Latin is distinct from the Greek.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "basel1570",
+      "title": "Universitätsbibliothek Basel, UBH Rc 522, 1570",
+      "edition": "Universitätsbibliothek Basel, UBH Rc 522, 1570",
+      "url": "https://doi.org/10.3931/e-rara-149539",
+      "query": "The source title, publisher-held IIIF roster, each actual set of pages and the Pauline preface identify the Basel 1570 Latin revision. Compare local copies of both native PDF downloads and the printed text.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "lonicer",
+      "title": "Universitätsbibliothek Basel, GG 427",
+      "edition": "Universitätsbibliothek Basel, GG 427",
+      "url": "https://ub.unibas.ch/cmsdata/spezialkataloge/gg/higg0427.html",
+      "query": "The original 1540 Basel publication credits Johannes Lonicerus’s Latin translation of the Pauline corpus. In the 1570 copy Philippus Montanus explicitly describes retaining and revising Lonicerus’s version after collating Greek and checking an earlier version by Porsena.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "christina",
+      "title": "Lulu author/publisher record, English 2024",
+      "edition": "Lulu author/publisher record, English 2024",
+      "url": "https://www.lulu.com/shop/blessed-theophylact-of-ochrid-and-nun-christina/the-explanation-of-1-and-2-thessalonians/paperback/product-p67jgw5.html",
+      "query": "The publisher identifies Nun Christina alongside Theophylact for The Explanation of 1 and 2 Thessalonians, 30 December 2024, ISBN 9781326763664, 41 pages. Its item-specific copyright line is All Rights Reserved.",
+      "checked_on": "2026-12-03"
+    }
+  ],
+  "catalogue_leads": [
+    {
+      "author": "Theophylact of Ohrid",
+      "title": "Expositio in epistulam primam ad Thessalonicenses",
+      "work_id": "work.theophylact-of-ohrid.expositio-in-epistolam-primam-ad-thessalonicenses",
+      "token": "1Thess",
+      "source_ids": [
+        "pg124",
+        "basel1570",
+        "lonicer",
+        "christina"
+      ],
+      "bibliographic_locator": "Migne 1864, PG 124, cols. 1279–1326, one-based PDF pp. 640–663; the complete historical Greek constituent. Printed pp. 549–560, PDF pp. 2–13, beginning within the first leaf and closing above the next work title.",
+      "coverage_basis": "The complete distinct historical Greek and Latin witnesses have been acquired, with four fully collated Greek lemmata and four Latin lemmata for this letter, preserving each version independently.",
+      "identity_limit": "Specific letter-level constituent of the broader Pauline commentary. Three older harvest umbrella titles are documented in the containment inventory for the legacy OCR. They do not represent three different acquired works.",
+      "rights_limit": "Two historical editions are public domain in the United States. The 2024 English joint paperback reserves all rights.",
+      "next_action": "Collate further original Greek lemmata and the corresponding Latin from the historically complete sources. Compare any English independently before proposing a reader pairing."
+    },
+    {
+      "author": "Theophylact of Ohrid",
+      "title": "Expositio in epistulam ii ad Thessalonicenses",
+      "work_id": "work.theophylact-of-ohrid.expositio-in-epistolam-secundam-ad-thessalonicenses",
+      "token": "2Thess",
+      "source_ids": [
+        "pg124",
+        "basel1570",
+        "lonicer",
+        "christina"
+      ],
+      "bibliographic_locator": "Migne 1864, PG 124, cols. 1327–1358, one-based PDF pp. 664–679; the complete historical Greek constituent. Printed pp. 560–567, PDF pp. 2–9, beginning within the first leaf and closing above the next work title.",
+      "coverage_basis": "The complete distinct historical Greek and Latin witnesses have been acquired, with four fully collated Greek lemmata and four Latin lemmata for this letter, preserving each version independently.",
+      "identity_limit": "Specific letter-level constituent of the broader Pauline commentary. Three older harvest umbrella titles are documented in the containment inventory for the legacy OCR. They do not represent three different acquired works.",
+      "rights_limit": "Two historical editions are public domain in the United States. The 2024 English joint paperback reserves all rights.",
+      "next_action": "Collate further original Greek lemmata and the corresponding Latin from the historically complete sources. Compare any English independently before proposing a reader pairing."
+    }
+  ]
+}

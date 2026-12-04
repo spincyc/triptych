@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.john-chrysostom.homilies-on-first-thessalonians.sophia-scriptura-claude-opus-5-5.english-homilies-2078d80c"
+edition_id = "edition.john-chrysostom.homilies-on-first-thessalonians.sophia-scriptura-claude-opus-5-5"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its English translations, notes, and data to the public domain under CC0 1.0. The work credits Claude. The section credits identify claude-opus-5-5. Historic Greek in the raw source is separately identified by the publisher as the public-domain Migne printing."
+rights_jurisdiction = "United States"
+source_url = "https://sophiascriptura.com/fathers/chrysostom-hom-1-thessalonicenses/"
+provenance = "Extract every English t field in natural numeric order. The publisher’s two explicit homily labels in 6.4 begin VII and VIII; independent Greek comparison uniquely confirms both. Remove these two labels, retain all translated words, brackets and editorial ellipses, and join whitespace within each homily."
+retrieved = "2026-12-03"
+path = "src/sources/works/john-chrysostom/homilies-on-first-thessalonians/editions/sophia-scriptura-claude-opus-5-5/artifacts/english-homilies-2078d80c/source.txt"
+sha256 = "2078d80cf232a9dd3127f99939a3a6d623a292a43916eca8c9a9b2ec538c0bd2"
+byte_size = 236594
+indexable = true
+encoding = "utf-8"
+license = "CC0-1.0"
+derived_from = "artifact.john-chrysostom.homilies-on-first-thessalonians.sophia-scriptura-claude-opus-5-5.publisher-data-963709f9"
+transformation = "Extract every English t field in natural numeric order. The publisher’s two explicit homily labels in 6.4 begin VII and VIII; independent Greek comparison uniquely confirms both. Remove these two labels, retain all translated words, brackets and editorial ellipses, and join whitespace within each homily."

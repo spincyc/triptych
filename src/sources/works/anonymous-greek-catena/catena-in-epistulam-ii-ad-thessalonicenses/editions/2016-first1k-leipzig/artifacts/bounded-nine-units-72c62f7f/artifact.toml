@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.anonymous-greek-catena.catena-in-epistulam-ii-ad-thessalonicenses.2016-first1k-leipzig.bounded-nine-units-72c62f7f"
+edition_id = "edition.anonymous-greek-catena.catena-in-epistulam-ii-ad-thessalonicenses.2016-first1k-leipzig"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "University of Leipzig’s edition-specific TEI licence is Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0). Historical basis: J. A. Cramer, Catenae Graecorum Patrum in Novum Testamentum, VI, Oxford, 1842. https://creativecommons.org/licenses/by-sa/4.0/"
+rights_jurisdiction = "United States"
+provenance = "All nine source-native divisions of the II Thessalonian collection, leaving the volume-wide appendix in the intact full TEI."
+retrieved = "2026-12-03"
+sha256 = "72c62f7fcfb76951e42dd15f9939600e9de32f4b3aeab6ff395c4d61586731dd"
+byte_size = 75650
+path = "src/sources/works/anonymous-greek-catena/catena-in-epistulam-ii-ad-thessalonicenses/editions/2016-first1k-leipzig/artifacts/bounded-nine-units-72c62f7f/source.txt"
+indexable = true
+source_url = "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/8930f8b4471c24209b066c17d17e215a53951198/data/tlg4102/tlg024/tlg4102.tlg024.1st1K-grc1.xml"
+derived_from = "artifact.anonymous-greek-catena.catena-in-epistulam-ii-ad-thessalonicenses.2016-first1k-leipzig.complete-first1k-tei-a972c549"
+transformation = "Select edition-level child divs hyp, toc, praef and 1–6 from XML. Preserve their complete text including apparatus, collapse whitespace within units, and separate units by line. Explicitly exclude the following editorial supplement 19, index and addenda."
+license = "CC-BY-SA-4.0"
+encoding = "utf-8"

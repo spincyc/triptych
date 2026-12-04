@@ -826,6 +826,30 @@ whole = true
 locator = "Marietti Turin 1929, volume II, printed pp. 113–145, PDF pp. 121–153. Prologue and 15 lectiones; the separate Thessalonians commentary begins on p. 146."
 basis = "The full seventh Turin 1929 edition was hashed from the institutional facsimile and its Colossians constituent checked against its actual opening, closing, and all 68 editorial paragraph groups. This edition preserves the explanation at 3:12–15a missing from the separately held 1857 Dessain impression. artifact.thomas-aquinas.in-omnes-pauli-epistolas-commentaria.1929-marietti-volume-2.ia-facsimile-cf159807."
 
+[[containers.constituents]]
+author = "Thomas Aquinas"
+title = "Super Epistolam ad Thessalonicenses I lectura"
+work_id = "work.thomas-aquinas.super-primum-ad-thessalonicenses"
+whole = true
+locator = "Dessain III (1858), pp. 5–33, PDF 12–40; Marietti II (1929), pp. 146–167, PDF 154–175."
+basis = "Independent title, prologue, five chapters and ending in two editions of the Pauline commentaries. Each print has its own constituent segment: segment.thomas-aquinas.super-primum-ad-thessalonicenses.1858-dessain.constituent and segment.thomas-aquinas.super-primum-ad-thessalonicenses.1929-marietti.complete-constituent."
+
+[[containers.constituents]]
+author = "Thomas Aquinas"
+title = "Super Epistolam ad Thessalonicenses II lectura"
+work_id = "work.thomas-aquinas.super-secundum-ad-thessalonicenses"
+whole = true
+locator = "Liège 1858, Dessain volume III only, pp. 34–53."
+basis = "The California copy X1M7AQAAMAAJ preserves all twenty actual pages. The same print in the Oxford carrier artifact.thomas-aquinas.in-omnes-pauli-epistolas-commentaria.1858-dessain-volume-3.oxford-ia-facsimile-34341a23 starts on PDF p. 41 and ends on p. 58, but that copy lacks pp. 48–49. https://books.google.com/books?id=X1M7AQAAMAAJ&pg=PA34"
+
+[[containers.constituents]]
+author = "Thomas Aquinas"
+title = "Super Epistolam ad Timotheum II lectura"
+work_id = "work.thomas-aquinas.super-secundam-ad-timotheum"
+whole = true
+locator = "Marietti 1929, II, printed 230–258 (PDF 238–266); Dessain 1858, III, printed 116–154 (Oxford PDF 119–157, some cropped columns)."
+basis = "Marietti’s separate prologue and fourteen lectiones close before Titus on PDF p.267. The complete Oxford Dessain publication file was independently hashed and shows cropped words on its right columns, including the prologue and closing leaf. artifact.thomas-aquinas.in-omnes-pauli-epistolas-commentaria.1929-marietti-volume-2.ia-facsimile-cf159807."
+
 [[containers]]
 id = "work.bonaventure.opera-omnia-quaracchi"
 manifest_sha256 = "62ca04e422222a4c4a6cc436b8a0f9fb3d3ce70a4de9adf107d6a515500008b2"
@@ -1068,7 +1092,7 @@ id = "work.nicene-and-post-nicene-fathers.series-1-volume-13"
 manifest_sha256 = "3b9fcf5867eac27bc6875c69dcb8d5599aa1881228cb2bc28fdacfb5e5417f88"
 status = "partial"
 basis = "Edition title: 'NPNF1-13: Saint Chrysostom, Pauline commentaries'; artifact notes: 'collected Pauline commentaries'. Segments for Ephesians and Philippians; editions of Galatians and Colossians cite this volume; the Ephesians segment's context names 'the following Philippians/Colossians/Thessalonians section'."
-unresolved = "The record does not name the commentaries on Timothy, Titus or Philemon; they are not listed."
+unresolved = "Other constituents in the Pastoral epistles and Philemon require their own work and edition boundaries."
 
 [[containers.constituents]]
 author = "John Chrysostom"
@@ -1111,14 +1135,49 @@ basis = "edition.john-chrysostom.homilies-on-colossians.english-npnf1-13-new-adv
 author = "John Chrysostom"
 title = "Homiliae in epistulam i ad Thessalonicenses"
 work_id = "work.john-chrysostom.homilies-on-first-thessalonians"
-locator = "First-Thessalonians title at CCEL volume XIII lines 29086-29096; checked units in Homilies I-II at 29098-29901"
-basis = "The exact held complete CCEL volume XIII separately titles First Thessalonians. Its Oxford preface at 16557-16563 credits James Tweed; the complete Homily I-II segments and bounded inspected passage records establish the constituent, independently of the harvest lead."
+whole = true
+locator = "First Thessalonians, CCEL NPNF I.13, first-letter title at lines 29086–29096; Homilies I–XI at 29098–33638."
+basis = "The exact held complete CCEL volume XIII separately titles First Thessalonians. Its Oxford preface at 16557-16563 credits James Tweed; the complete Homily I-II segments and bounded inspected passage records establish the constituent, independently of the harvest lead. The complete eleven-homily first-letter series ends at line 33638. Tweed’s Oxford translation was revised by John A. Broadus in this NPNF expression."
 
 [[containers.constituents]]
 author = "John Chrysostom"
 title = "Homiliae in epistulam ii ad Thessalonicenses"
-locator = "in the section following Ephesians"
-basis = "As above; the context names 'Thessalonians' without number, and both epistles' homilies are listed so neither lead is reported absent on a guess."
+work_id = "work.john-chrysostom.homilies-on-second-thessalonians"
+whole = true
+locator = "NPNF I.13, CCEL physical lines 33714–35503."
+basis = "The five homilies (the first is the Argument) occupy the complete original English constituent. Its translator, James Tweed, is credited by the Oxford preface; the NPNF reviser is John A. Broadus. The next work is First Timothy."
+
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Homiliae in epistulam i ad Timotheum"
+work_id = "work.john-chrysostom.homilies-on-first-timothy"
+whole = true
+locator = "Argument and eighteen homilies, complete CCEL lines 35608–41565."
+basis = "The 1843 Oxford preface and volume XIII credits identify James Tweed as translator and Philip Schaff as editor of this NPNF expression. segment.john-chrysostom.homilies-on-first-timothy.npnf1-13-ccel.complete-homilies bounds the complete separate constituent."
+
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Homiliae in epistulam ii ad Timotheum"
+work_id = "work.john-chrysostom.homilies-on-second-timothy"
+whole = true
+locator = "NPNF I.13, Homilies I–X; historical CCEL source lines 41604–45478."
+basis = "The NPNF expression has Tweed’s English edited by Philip Schaff, separately from the unrevised Oxford physical edition; the source segment contains precisely this Second Timothy series."
+
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Homiliae in epistulam ad Titum"
+work_id = "work.john-chrysostom.homilies-on-titus"
+whole = true
+locator = "Six numbered homilies, CCEL NPNF I.13, physical lines 45529–47756."
+basis = "Tweed’s Oxford English as revised under Schaff. segment.john-chrysostom.homilies-on-titus.npnf1-13-ccel.complete-homilies records each of the six complete boundaries."
+
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Homiliae in epistulam ad Philemonem"
+work_id = "work.john-chrysostom.homilies-on-philemon"
+whole = true
+locator = "NPNF I.13, CCEL physical lines 47810–48949."
+basis = "Four native bodies, including the separate argument. Schaff’s signed editorial paragraph and the notes are omitted from every passage."
 
 [[containers]]
 id = "work.nicene-and-post-nicene-fathers.series-1-volume-14"
@@ -24452,6 +24511,13 @@ whole = true
 locator = "PG 82, the separately headed Romans commentary before First Corinthians. The Harvard OCR constituent is lines 2345–16350."
 basis = "The opening Argument and the concluding explanation and doxology are preserved in the complete Greek and parallel Latin volume, alongside other Pauline letters."
 
+[[containers.constituents]]
+author = "Theodoret of Cyrus"
+title = "Interpretation of the Second Epistle to the Thessalonians"
+work_id = "work.theodoret-of-cyrus.interpretatio-epistolae-secundae-ad-thessalonicenses"
+whole = true
+locator = "Paris 1864, PG 82:657–674, OCR lines 51073–52305."
+basis = "The nine independent historical leaves n357–365 run from the hypothesis to the final prayer above Hebrews. The complete optical volume contains the corresponding consecutively bounded constituent. https://archive.org/details/patrologiae_cursus_completus_gr_vol_082/page/n357/mode/1up"
 
 [[containers]]
 id = "artifact.theodoret-of-cyrus.interpretatio-epistolae-ad-galatas.1864-migne-pg82-paris.wikimedia-pdf-7d6dd76e"
@@ -66456,7 +66522,7 @@ author = "Richard Challoner"
 title = "Annotations to the Rheims New Testament"
 work_id = "work.richard-challoner.new-testament-annotations"
 locator = "The Matthew verse notes in Gutenberg eBook 1581, between the Matthew and Mark title headings. Its Matthew segment identifies each physical paragraph. The Mark annotations have their own book segment. The John annotations have their own book segment. The Acts segment identifies every note paragraph across 28 chapters. The Romans segment spans every annotation across sixteen chapters. The First Corinthians segment spans all sixteen chapters. The Galatians segment spans all six chapters."
-basis = "All seventy-five specific notes have independent verse-number and lemma controls in the American Douay-Rheims edition. The Bible text and the notes have separate authorship. The 10 Mark notes have been checked against the numbered American edition across all 16 chapters. The Luke segment preserves all 29 printed annotations in 28 source paragraphs across the 24 chapters, including the cross-reference at 8:10. The 32 John notes have been checked against the numbered American edition across all 21 chapters. All 20 Acts notes have been checked against the independent verse-numbered American edition. All 51 Romans notes have been checked against the independent verse-numbered text. All 36 annotations, including the two at 11:27, have been checked against their separate numbered controls. The Second Corinthians constituent contains twelve physically bounded Challoner annotations, all checked against independent numbered controls for its thirteen chapters. All nine annotations, including the two distinct lemmata in one printed note paragraph at 3:19, have been checked against their separate numbered controls. Eight Ephesians annotations in the six-chapter constituent are independently verse-numbered and text-checked. Philippians contains four continuous notes in four chapters, with the clauses of 4:8 kept in their original coherent exposition. The Colossians constituent contains six physically bounded Challoner annotations, checked against independent numbered controls for all four chapters."
+basis = "All seventy-five specific notes have independent verse-number and lemma controls in the American Douay-Rheims edition. The Bible text and the notes have separate authorship. The 10 Mark notes have been checked against the numbered American edition across all 16 chapters. The Luke segment preserves all 29 printed annotations in 28 source paragraphs across the 24 chapters, including the cross-reference at 8:10. The 32 John notes have been checked against the numbered American edition across all 21 chapters. All 20 Acts notes have been checked against the independent verse-numbered American edition. All 51 Romans notes have been checked against the independent verse-numbered text. All 36 annotations, including the two at 11:27, have been checked against their separate numbered controls. The Second Corinthians constituent contains twelve physically bounded Challoner annotations, all checked against independent numbered controls for its thirteen chapters. All nine annotations, including the two distinct lemmata in one printed note paragraph at 3:19, have been checked against their separate numbered controls. Eight Ephesians annotations in the six-chapter constituent are independently verse-numbered and text-checked. Philippians contains four continuous notes in four chapters, with the clauses of 4:8 kept in their original coherent exposition. The Colossians constituent contains six physically bounded Challoner annotations, checked against independent numbered controls for all four chapters. The First Thessalonians annotations comprise the two independently numbered notes at 2:16 and 5:14, verified across all five chapters. The five Second Thessalonian paragraphs contain six complete independently verified glosses (one paragraph has two numbered lemmata). First Timothy contains eight physical annotations, checked against all six chapters. The independent annotations on 2:5 and 2:6 remain separate. The Second Timothy constituent contains four complete Challoner notes, checked against all four numbered chapters. Titus contains one physical note at 3:11, checked against all three chapters."
 
 [[containers]]
 id = "artifact.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-1895.harvard-google-pdf-d03c5ca0"
@@ -68016,6 +68082,54 @@ whole = true
 locator = "Greek cols. 299–392, beginning on archive n302 (PDF p. 303), ending at the top of n394 (PDF p. 395) before the separate Thessalonians title."
 basis = "The 1860 Paris full facsimile shows Homily I after the work heading on n302 and the XII heading divided across Greek cols. 379–380 on n382. The Colossians doxology closes in printed col. 392 on n394, before the Thessalonians notice and Greek title. The Migne Reading Room gives the whole last Greek paragraph the block label PG62-391. artifact.jacques-paul-migne.patrologia-graeca-volume-62.1860-paris.ia-pdf-775b1628."
 
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Homiliae in epistulam i ad Thessalonicenses"
+work_id = "work.john-chrysostom.homilies-on-first-thessalonians"
+whole = true
+locator = "First Thessalonians, PG 62, Greek cols. 391–468; Paris 1860, physical PDF pp. 395–471 (archive n394–470)."
+basis = "The title and opening Greek follow the preceding Colossians closure on n394. The XI doxology occupies the right column 468 on n470, above the distinct beginning of Second Thessalonians. The complete 1860 parent is artifact.jacques-paul-migne.patrologia-graeca-volume-62.1860-paris.ia-pdf-775b1628."
+
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Homiliae in epistulam ii ad Thessalonicenses"
+work_id = "work.john-chrysostom.homilies-on-second-thessalonians"
+whole = true
+locator = "Paris 1860, PG 62, cols. 467–500, physical PDF pp. 471–503."
+basis = "The argument opens beneath the closing of First Thessalonians XI on archive n470. Homily V ends on n502; n503 opens First Timothy. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1860_62/page/n470/mode/1up"
+
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Homiliae in epistulam i ad Timotheum"
+work_id = "work.john-chrysostom.homilies-on-first-timothy"
+whole = true
+locator = "Argument and eighteen homilies, original Greek PG 62:501–600."
+basis = "Greek historical print, 1860, hypothetic opening and Homilies I–XVIII read through the conclusion at archive n602. The final text precedes the separate Second Timothy title on the same physical leaf. artifact.jacques-paul-migne.patrologia-graeca-volume-62.1860-paris.ia-pdf-775b1628."
+
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Homiliae in epistulam ii ad Timotheum"
+work_id = "work.john-chrysostom.homilies-on-second-timothy"
+whole = true
+locator = "Greek cols. 599–662, original Greek leaves n602 to n663, PDF pp.603–664."
+basis = "The ten homilies start below the closing words of First Timothy XVIII. Second Timothy X closes on n663. artifact.jacques-paul-migne.patrologia-graeca-volume-62.1860-paris.ia-pdf-775b1628."
+
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Homiliae in epistulam ad Titum"
+work_id = "work.john-chrysostom.homilies-on-titus"
+whole = true
+locator = "Six Greek homilies in the separate Titus constituent, 1860 PG 62:663–700."
+basis = "The six headings, source incipits, terminal doxology and the separate succeeding Philemon constituent were checked against the complete print and Aegean Greek."
+
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Homiliae in epistulam ad Philemonem"
+work_id = "work.john-chrysostom.homilies-on-philemon"
+whole = true
+locator = "1860 PG 62:701–720, IA n703–722, physical PDF 704–723."
+basis = "The work begins below the introductory notice and ends with its final Greek doxology above SPURIA. Aegean, the online historical Greek, and the original 1860 leaves establish the continuous bounds."
+
 [[containers]]
 id = "work.john-chrysostom.oxford-library-of-the-fathers-volume-five"
 manifest_sha256 = "83e1b9d64910b3aae391609838a07e49be898665bbbd948de72fac3fac88c9db"
@@ -68060,3 +68174,135 @@ work_id = "work.john-chrysostom.homilies-on-colossians"
 whole = true
 locator = "Oxford Parker 1843, printed pp. 181–334, PDF pp. 211–364, Homilies I–XII."
 basis = "Colossians I begins at the separate work title on printed p. 181. XII starts p. 318, concluding p. 334 before First Thessalonians. Ashworth translated this series. The historical Oxford preface assigns the other constituents separately, and the NPNF Broadus revision has its own edition. artifact.john-chrysostom.oxford-library-of-the-fathers-volume-fourteen.1843-oxford-parker.ia-pdf-1c500550."
+
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Homiliae in epistulam i ad Thessalonicenses"
+work_id = "work.john-chrysostom.homilies-on-first-thessalonians"
+whole = true
+locator = "Homilies on the First Epistle of S. Paul the Apostle to the Thessalonians, Oxford 1843, pp. 335–462; physical PDF pp. 365–492."
+basis = "The translator-identifying preface, all eleven independent openings, the Amen after XI and separate title for Second Thessalonians establish the 1843 extent. segment.john-chrysostom.homilies-on-first-thessalonians.1843-oxford-parker.complete-constituent; artifact.john-chrysostom.oxford-library-of-the-fathers-volume-fourteen.1843-oxford-parker.ia-pdf-1c500550."
+
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Homiliae in epistulam ii ad Thessalonicenses"
+work_id = "work.john-chrysostom.homilies-on-second-thessalonians"
+whole = true
+locator = "Oxford 1843, printed pp. 463–514, physical PDF pp. 493–544."
+basis = "Five complete original Oxford units; starts at PDF pp. 493, 499, 511, 521 and 532. The index follows, PDF p. 545. https://archive.org/details/homiliesofsjohnc14john/page/n492/mode/1up"
+
+[[containers]]
+id = "work.john-anthony-cramer.catenae-graecorum-patrum-in-novum-testamentum-volume-six"
+manifest_sha256 = "f6a46ab3a862389ff85d9436a24868d636ca3bbf40b1f941234321d142ccf8fd"
+status = "partial"
+basis = "The University of Toronto facsimile supplies the volume title and boundaries. Cramer VI contains separate Pauline compendia."
+unresolved = "Other letters in the Oxford volume and their distinct manuscript bases require separate identification and collation."
+
+[[containers.constituents]]
+author = "Anonymous Greek catena"
+title = "Catena in epistulam I ad Thessalonicenses (typus Parisinus)"
+work_id = "work.anonymous-greek-catena.catena-in-epistulam-i-ad-thessalonicenses"
+whole = true
+locator = "Oxford 1842, pp. 341–375, physical PDF pp. 351–385."
+basis = "Distinct titles separate Colossians, First Thessalonians and Second Thessalonians. The 1842 marginal/footnote references and the editorially supplied hypothesis retain their provenance. segment.anonymous-greek-catena.catena-in-epistulam-i-ad-thessalonicenses.1842-oxford.complete-constituent; artifact.john-anthony-cramer.catenae-graecorum-patrum-in-novum-testamentum-volume-six.1842-oxford.ia-pdf-4201b0ff."
+
+[[containers.constituents]]
+author = "Anonymous Greek catena"
+title = "Catena in epistulam II ad Thessalonicenses (typus Parisinus)"
+work_id = "work.anonymous-greek-catena.catena-in-epistulam-ii-ad-thessalonicenses"
+whole = true
+locator = "Oxford 1842, pp. 376–398, physical PDF pp. 386–408."
+basis = "Cramer VI prints the hypothesis, chapters list, prefatory exposition and six chapters. The closing prayer and explicit on n407 precede the general supplement opening with Galatians on n408. https://archive.org/details/catenaegraecorum06cramuoft/page/n385/mode/1up"
+
+[[containers]]
+id = "work.john-chrysostom.oxford-library-of-the-fathers-volume-seven"
+manifest_sha256 = "bf830883bf3675111945d02b6b74991ecba2ba2828b4cda7f4101ea6e7919aaf"
+status = "partial"
+basis = "1843 title, preface, contents and renderable volume identify the four discrete Pauline works and their named translator. Constituents with independently checked bounds are listed."
+unresolved = "Remaining constituents and the terminal indices have distinct boundaries. Only individually reviewed works are enumerated."
+
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Homiliae in epistulam i ad Timotheum"
+work_id = "work.john-chrysostom.homilies-on-first-timothy"
+whole = true
+locator = "Homilies on the Epistle to First Timothy, Oxford 1843, pp. 1–163; physical PDF pp. 25–187."
+basis = "The table of contents, independent first and last bodies and prefatory Tweed credit, plus the distinct Second Timothy opening after the intervening blank page. segment.john-chrysostom.homilies-on-first-timothy.1843-oxford-parker.complete-constituent; artifact.john-chrysostom.oxford-library-of-the-fathers-volume-seven.1843-oxford-parker.ia-pdf-7f887750."
+
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Homiliae in epistulam ii ad Timotheum"
+work_id = "work.john-chrysostom.homilies-on-second-timothy"
+whole = true
+locator = "Oxford 1843 printed pp.165–270, PDF pp.189–294."
+basis = "Ten complete homilies translated by James Tweed. Titus begins PDF 295. artifact.john-chrysostom.oxford-library-of-the-fathers-volume-seven.1843-oxford-parker.ia-pdf-7f887750."
+
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Homiliae in epistulam ad Titum"
+work_id = "work.john-chrysostom.homilies-on-titus"
+whole = true
+locator = "Oxford Library of the Fathers VII, Titus, printed pp. 271–331; physical PDF 295–355."
+basis = "Six homilies follow Second Timothy and end before the blank preceding the opening of Philemon. The physical preface credits James Tweed. segment.john-chrysostom.homilies-on-titus.1843-oxford-parker.complete-constituent."
+
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Homiliae in epistulam ad Philemonem"
+work_id = "work.john-chrysostom.homilies-on-philemon"
+whole = true
+locator = "1843 Oxford VII, printed 333–363, physical PDF 357–387."
+basis = "A separate argument and three numbered homilies ending before the volume indexes."
+
+[[containers]]
+id = "work.jacques-paul-migne.patrologia-graeca-volume-124"
+manifest_sha256 = "9c05b45ae9ad09d85cf08886506422baf16009e6ea38190e3345aa6f542cff10"
+status = "partial"
+basis = "The series title, date, volume index, primary Greek headings and ends of the two Thessalonian works were checked on the historical pages and against an independent full optical layer. https://archive.org/download/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1864_124/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1864_124.pdf"
+unresolved = "The John continuation and earlier Pauline works in the same binding require separate volume-specific extent attribution."
+
+[[containers.constituents]]
+author = "Theophylact of Ohrid"
+title = "Expositio in epistulam primam ad Thessalonicenses"
+work_id = "work.theophylact-of-ohrid.expositio-in-epistolam-primam-ad-thessalonicenses"
+whole = true
+locator = "Migne 1864, PG 124, cols. 1279–1326, one-based PDF pp. 640–663; the complete historical Greek constituent."
+basis = "Expositio in epistulam primam ad Thessalonicenses. Migne 1864, PG 124, cols. 1279–1326, one-based PDF pp. 640–663; the complete historical Greek constituent. Independently verified physical leaves and separate whole-volume digital OCR. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1864_124/page/n639/mode/1up"
+
+[[containers.constituents]]
+author = "Theophylact of Ohrid"
+title = "In omnes D. Pauli apostoli epistolas enarrationes"
+work_id = "work.theophylact-of-ohrid.expositio-in-epistolam-secundam-ad-thessalonicenses"
+whole = true
+locator = "Migne 1864, PG 124, cols. 1327–1358, one-based PDF pp. 664–679; the complete historical Greek constituent."
+basis = "Expositio in epistulam ii ad Thessalonicenses. Migne 1864, PG 124, cols. 1327–1358, one-based PDF pp. 664–679; the complete historical Greek constituent. Independently verified physical leaves and separate whole-volume digital OCR. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1864_124/page/n663/mode/1up"
+
+[[containers]]
+id = "artifact.theodoret-of-cyrus.interpretatio-epistolae-ad-galatas.1864-migne-pg82-paris.ia-full-facsimile-62dacbe2"
+manifest_sha256 = "0d080401e4f0eec70cfced5555f44853a989671844747c2a19809cd74b6de735"
+status = "partial"
+basis = "The complete 853-page Internet Archive PDF of the 1864 Paris PG 82 volume, held under its pre-existing Galatians edition. Individual constituent pages and texts are independently established."
+unresolved = "Other independently titled commentaries and works in the printed volume remain to be enumerated."
+
+[[containers.constituents]]
+author = "Theodoret of Cyrus"
+title = "Interpretation of the Second Epistle to Timothy"
+work_id = "work.theodoret-of-cyrus.interpretatio-epistolae-ii-ad-timotheum"
+whole = true
+locator = "PG 82:831–858; physical PDF pp.447–460."
+basis = "The separate title and hypothesis of Second Timothy begin on archive n446. Its closing doxology and subscription precede the title of Titus on archive n459."
+
+[[containers.constituents]]
+author = "Theodoret of Cyrus"
+title = "Interpretatio epistulae ad Titum"
+work_id = "work.theodoret-of-cyrus.interpretatio-epistolae-ad-titum"
+whole = true
+locator = "PG 82:857B–870; physical PDF pp.460–466."
+basis = "The separate Greek title below Second Timothy on archive n459 and the closing doxology and subscription on n465 identify the entire Titus constituent. The following page starts Philemon."
+
+[[containers.constituents]]
+author = "Theodoret of Cyrus"
+title = "Interpretatio epistulae ad Philemonem"
+work_id = "work.theodoret-of-cyrus.interpretatio-epistolae-ad-philemonem"
+whole = true
+locator = "Migne PG 82:871–878, IA n466–469, PDF 467–470."
+basis = "The original Greek begins with the independent hypothesis and ends in the full doxology following Philemon 1:25. A Roman subscription and the ensuing Historia ecclesiastica are outside the authorial exposition."

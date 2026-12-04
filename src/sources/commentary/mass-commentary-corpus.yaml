@@ -1,7 +1,7 @@
 schema: triptych-missal-commentary-corpus/v1
 status: ok
 lead_scope_counts:
-  eligible: 7160
+  eligible: 7163
   excluded: 18
   unreviewed: 1880
 numbering: vulgate
@@ -9,7 +9,7 @@ numbering_note: 'Psalm loci are vulgate numbering, not Hebrew, though the book n
   Psalms 24 is Ad te levavi. Every other book stands as its missal printed it, which is the
   Vulgate''s division for roman-1962 and the Lectionary''s for postconciliar; where those
   differ by a chapter the citation is listed under refused_loci or misrouted_citations below.'
-discovery_sha256: sha256:847e03d0388396856d2888f181067f9d73518c1e988b68a51e67635966c237af
+discovery_sha256: sha256:2619341b578904fa693c8fe487b59724e815da214f60e39a991e3bd3115aa7eb
 max_results_per_passage: 20
 max_results_per_mass: 20
 mass_count: 1097
@@ -27331,7 +27331,7 @@ masses:
     date: '1263'
     role: saintly
     confidence: 1.0
-    score: 0.6214
+    score: 0.6353
     passages:
     - Isaiah 55:6
     - Matthew 7:21; 7:24-7:27
@@ -27347,7 +27347,7 @@ masses:
     score: 0.5
     passages:
     - Matthew 7:21; 7:24-7:27
-  - work_id: null
+  - work_id: work.jerome.commentariorum-in-epistolam-ad-titum
     author: Jerome
     title: Commentarius in epistulam ad Titum
     date: '420'
@@ -27355,6 +27355,17 @@ masses:
     confidence: 1.0
     score: 0.5
     passages:
+    - Titus 2:12-2:13
+  - work_id: null
+    author: Denis the Carthusian
+    title: Enarrationes in omnes libros sacrae Scripturae
+    date: '1471'
+    role: saintly
+    confidence: 0.6667
+    score: 0.3373
+    passages:
+    - Matthew 7:21; 7:24-7:27
+    - Psalms 117:1; 117:8-117:9; 117:19-117:21; 117:25-117:27a
     - Titus 2:12-2:13
   - work_id: null
     author: Cyril of Alexandria
@@ -27374,7 +27385,7 @@ masses:
     score: 0.3333
     passages:
     - Psalms 117:1; 117:8-117:9; 117:19-117:21; 117:25-117:27a
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-titus
     author: John Chrysostom
     title: Homiliae in epistulam ad Titum
     date: '407'
@@ -27393,17 +27404,6 @@ masses:
     passages:
     - Psalms 117:1; 117:8-117:9; 117:19-117:21; 117:25-117:27a
     - Psalms 118:151-118:152
-  - work_id: null
-    author: Denis the Carthusian
-    title: Enarrationes in omnes libros sacrae Scripturae
-    date: '1471'
-    role: saintly
-    confidence: 0.6667
-    score: 0.3194
-    passages:
-    - Matthew 7:21; 7:24-7:27
-    - Psalms 117:1; 117:8-117:9; 117:19-117:21; 117:25-117:27a
-    - Titus 2:12-2:13
   - work_id: work.robert-bellarmine.commentary-on-the-book-of-psalms
     author: Robert Bellarmine
     title: Explanatio in Psalmos
@@ -27556,7 +27556,7 @@ masses:
     score: 0.5
     passages:
     - Psalms 71:2; 71:7-71:8; 71:12-71:13; 71:17
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -28901,7 +28901,7 @@ masses:
     date: '1263'
     role: saintly
     confidence: 1.0
-    score: 0.5611
+    score: 0.575
     passages:
     - Isaiah 45:8
     - Matthew 11:11-11:15
@@ -28936,7 +28936,7 @@ masses:
     score: 0.5
     passages:
     - Matthew 11:11-11:15
-  - work_id: null
+  - work_id: work.jerome.commentariorum-in-epistolam-ad-titum
     author: Jerome
     title: Commentarius in epistulam ad Titum
     date: '420'
@@ -28951,7 +28951,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 0.3659
+    score: 0.3838
     passages:
     - Isaiah 45:8
     - Matthew 11:11-11:15
@@ -28975,7 +28975,7 @@ masses:
     score: 0.3333
     passages:
     - Matthew 11:11-11:15
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-titus
     author: John Chrysostom
     title: Homiliae in epistulam ad Titum
     date: '407'
@@ -29135,7 +29135,7 @@ masses:
     score: 0.5
     passages:
     - Matthew 18:12-18:14
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -30288,7 +30288,7 @@ masses:
     date: '1263'
     role: saintly
     confidence: 1.0
-    score: 0.6556
+    score: 0.6694
     passages:
     - Isaiah 54:1-54:10
     - Luke 3:4; 3:6
@@ -30307,6 +30307,19 @@ masses:
     - Luke 3:4; 3:6
     - Luke 7:24-7:30
   - work_id: null
+    author: Denis the Carthusian
+    title: Enarrationes in omnes libros sacrae Scripturae
+    date: '1471'
+    role: saintly
+    confidence: 0.6667
+    score: 0.5072
+    passages:
+    - Isaiah 54:1-54:10
+    - Luke 3:4; 3:6
+    - Luke 7:24-7:30
+    - Psalms 29:2; 29:4; 29:5-29:6; 29:11-29:12a; 29:13b
+    - Titus 2:12-2:13
+  - work_id: work.jerome.commentariorum-in-epistolam-ad-titum
     author: Jerome
     title: Commentarius in epistulam ad Titum
     date: '420'
@@ -30314,19 +30327,6 @@ masses:
     confidence: 1.0
     score: 0.5
     passages:
-    - Titus 2:12-2:13
-  - work_id: null
-    author: Denis the Carthusian
-    title: Enarrationes in omnes libros sacrae Scripturae
-    date: '1471'
-    role: saintly
-    confidence: 0.6667
-    score: 0.4894
-    passages:
-    - Isaiah 54:1-54:10
-    - Luke 3:4; 3:6
-    - Luke 7:24-7:30
-    - Psalms 29:2; 29:4; 29:5-29:6; 29:11-29:12a; 29:13b
     - Titus 2:12-2:13
   - work_id: work.bede.in-lucae-evangelium-expositio
     author: Bede the Venerable
@@ -30367,7 +30367,7 @@ masses:
     score: 0.3333
     passages:
     - Isaiah 54:1-54:10
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-titus
     author: John Chrysostom
     title: Homiliae in epistulam ad Titum
     date: '407'
@@ -30502,7 +30502,7 @@ masses:
     score: 0.5
     passages:
     - Matthew 21:28-21:32
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -34543,7 +34543,7 @@ masses:
     date: '1263'
     role: saintly
     confidence: 0.6667
-    score: 2.5672
+    score: 2.5811
     passages:
     - 1 John 5:1-5:9
     - Acts 10:34-10:38
@@ -34624,7 +34624,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 1.2693
+    score: 1.2871
     passages:
     - 1 John 5:1-5:9
     - Isaiah 12:2-12:3; 12:4bcd; 12:5-12:6
@@ -34707,7 +34707,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.9697
+    score: 0.965
     passages:
     - Acts 10:34-10:38
     - Isaiah 55:1-55:11
@@ -38735,7 +38735,7 @@ masses:
     - 1 John 4:11-4:18
     - 1 Timothy 3:16
     - Psalms 71:2; 71:10-71:11; 71:12-71:13
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-first-timothy
     author: John Chrysostom
     title: Homiliae in epistulam i ad Timotheum
     date: '407'
@@ -39327,7 +39327,7 @@ masses:
     score: 0.5
     passages:
     - Psalms 116:1; 116:2
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -65285,7 +65285,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.4268
+    score: 0.422
     passages:
     - Isaiah 62:11-62:12
     - Luke 1:33
@@ -65651,7 +65651,7 @@ masses:
     date: '1263'
     role: saintly
     confidence: 0.6667
-    score: 0.8763
+    score: 0.8902
     passages:
     - Isaiah 9:1-9:6
     - John 1:14
@@ -65689,7 +65689,7 @@ masses:
     score: 0.5
     passages:
     - Isaiah 9:1-9:6
-  - work_id: null
+  - work_id: work.jerome.commentariorum-in-epistolam-ad-titum
     author: Jerome
     title: Commentarius in epistulam ad Titum
     date: '420'
@@ -65704,7 +65704,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 0.3708
+    score: 0.3887
     passages:
     - Isaiah 9:1-9:6
     - John 1:14
@@ -65757,7 +65757,7 @@ masses:
     score: 0.3333
     passages:
     - Psalms 2:7
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-titus
     author: John Chrysostom
     title: Homiliae in epistulam ad Titum
     date: '407'
@@ -66702,7 +66702,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.4268
+    score: 0.422
     passages:
     - Isaiah 62:11-62:12
     - Luke 1:33
@@ -67068,7 +67068,7 @@ masses:
     date: '1263'
     role: saintly
     confidence: 0.6667
-    score: 0.8763
+    score: 0.8902
     passages:
     - Isaiah 9:1-9:6
     - John 1:14
@@ -67106,7 +67106,7 @@ masses:
     score: 0.5
     passages:
     - Isaiah 9:1-9:6
-  - work_id: null
+  - work_id: work.jerome.commentariorum-in-epistolam-ad-titum
     author: Jerome
     title: Commentarius in epistulam ad Titum
     date: '420'
@@ -67121,7 +67121,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 0.3708
+    score: 0.3887
     passages:
     - Isaiah 9:1-9:6
     - John 1:14
@@ -67174,7 +67174,7 @@ masses:
     score: 0.3333
     passages:
     - Psalms 2:7
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-titus
     author: John Chrysostom
     title: Homiliae in epistulam ad Titum
     date: '407'
@@ -75671,7 +75671,7 @@ masses:
     score: 0.5
     passages:
     - Matthew 9:18-9:26
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -82194,7 +82194,7 @@ masses:
     score: 0.5
     passages:
     - Habakkuk 1:12-2:4
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -85626,7 +85626,7 @@ masses:
     score: 0.5
     passages:
     - Hebrews 7:25-8:6
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -91007,7 +91007,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 1.0
-    score: 3.7841
+    score: 3.802
     passages:
     - 2 Corinthians 5:19
     - Ezekiel 33:7-33:9
@@ -91059,7 +91059,7 @@ masses:
     date: '1263'
     role: saintly
     confidence: 1.0
-    score: 2.9817
+    score: 2.9956
     passages:
     - 2 Corinthians 5:19
     - Ezekiel 33:7-33:9
@@ -91365,7 +91365,7 @@ masses:
     score: 0.5
     passages:
     - Luke 6:39-6:42
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-first-timothy
     author: John Chrysostom
     title: Homiliae in epistulam i ad Timotheum
     date: '407'
@@ -91802,7 +91802,7 @@ masses:
     score: 0.5
     passages:
     - Luke 6:43-6:49
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-first-timothy
     author: John Chrysostom
     title: Homiliae in epistulam i ad Timotheum
     date: '407'
@@ -92976,7 +92976,7 @@ masses:
     score: 0.5
     passages:
     - 1 Corinthians 15:12-15:20
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-first-timothy
     author: John Chrysostom
     title: Homiliae in epistulam i ad Timotheum
     date: '407'
@@ -93213,7 +93213,7 @@ masses:
     score: 0.5
     passages:
     - 1 Corinthians 11:17-11:26; 11:33
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-first-timothy
     author: John Chrysostom
     title: Homiliae in epistulam i ad Timotheum
     date: '407'
@@ -93411,7 +93411,7 @@ masses:
     score: 0.5
     passages:
     - 1 Corinthians 15:35-15:37; 15:42-15:49
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-first-timothy
     author: John Chrysostom
     title: Homiliae in epistulam i ad Timotheum
     date: '407'
@@ -93889,7 +93889,7 @@ masses:
     passages:
     - 1 Corinthians 12:12-12:14; 12:27-12:31a
     - 1 Timothy 3:1-3:13
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-first-timothy
     author: John Chrysostom
     title: Homiliae in epistulam i ad Timotheum
     date: '407'
@@ -94936,7 +94936,7 @@ masses:
     score: 0.5
     passages:
     - Psalms 89:3-89:4; 89:5-89:6; 89:12-89:13; 89:14; 89:17
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -102717,7 +102717,7 @@ masses:
     score: 0.5
     passages:
     - 2 Samuel 5:1-5:7; 5:10
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -103903,7 +103903,7 @@ masses:
     score: 1.0
     passages:
     - Exodus 22:20-22:26
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -107910,6 +107910,20 @@ masses:
     - Psalms 145:7; 145:8-145:9a; 145:9bc-145:10
     - Wisdom 7:22-8:1
   - work_id: null
+    author: Denis the Carthusian
+    title: Enarrationes in universam Bibliam
+    date: '1471'
+    role: saintly
+    confidence: 1.0
+    score: 1.003
+    passages:
+    - John 15:5
+    - Luke 17:20-17:25
+    - Philemon 1:7-1:20
+    - Psalms 118:89; 118:90; 118:91; 118:130; 118:135; 118:175
+    - Psalms 145:7; 145:8-145:9a; 145:9bc-145:10
+    - Wisdom 7:22-8:1
+  - work_id: null
     author: Albert the Great
     title: Super Iohannem
     date: '1280'
@@ -107946,20 +107960,6 @@ masses:
     passages:
     - Wisdom 7:22-8:1
   - work_id: null
-    author: Denis the Carthusian
-    title: Enarrationes in universam Bibliam
-    date: '1471'
-    role: saintly
-    confidence: 1.0
-    score: 0.9851
-    passages:
-    - John 15:5
-    - Luke 17:20-17:25
-    - Philemon 1:7-1:20
-    - Psalms 118:89; 118:90; 118:91; 118:130; 118:135; 118:175
-    - Psalms 145:7; 145:8-145:9a; 145:9bc-145:10
-    - Wisdom 7:22-8:1
-  - work_id: null
     author: Cassiodorus
     title: Expositio Psalmorum
     date: '585'
@@ -107975,7 +107975,7 @@ masses:
     date: '1263'
     role: saintly
     confidence: 1.0
-    score: 0.8104
+    score: 0.8242
     passages:
     - John 15:5
     - Luke 17:20-17:25
@@ -108011,7 +108011,7 @@ masses:
     score: 0.5
     passages:
     - Luke 17:20-17:25
-  - work_id: null
+  - work_id: work.jerome.commentariorum-in-epistolam-ad-philemonem
     author: Jerome
     title: Commentarius in epistulam ad Philemonem
     date: '420'
@@ -108038,7 +108038,7 @@ masses:
     score: 0.3333
     passages:
     - Luke 17:20-17:25
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-philemon
     author: John Chrysostom
     title: Homiliae in epistulam ad Philemonem
     date: '407'
@@ -108170,7 +108170,7 @@ masses:
     date: '1263'
     role: saintly
     confidence: 0.6667
-    score: 0.7846
+    score: 0.7985
     passages:
     - John 14:23
     - Luke 17:7-17:10
@@ -108206,7 +108206,7 @@ masses:
     score: 0.5
     passages:
     - Psalms 33:2-33:3; 33:16-33:17; 33:18-33:19
-  - work_id: null
+  - work_id: work.jerome.commentariorum-in-epistolam-ad-titum
     author: Jerome
     title: Commentarius in epistulam ad Titum
     date: '420'
@@ -108221,7 +108221,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 0.4345
+    score: 0.4524
     passages:
     - John 14:23
     - Psalms 36:3-36:4; 36:18; 36:23; 36:27; 36:29
@@ -108255,7 +108255,7 @@ masses:
     score: 0.3333
     passages:
     - John 14:23
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-titus
     author: John Chrysostom
     title: Homiliae in epistulam ad Titum
     date: '407'
@@ -108422,21 +108422,11 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.2912
+    score: 0.2864
     passages:
     - 1 Thessalonians 5:18
     - Luke 17:11-17:19
     - Psalms 22:1-22:3a; 22:3b-22:4; 22:5; 22:6
-    - Titus 3:1-3:7
-  - work_id: null
-    author: Theodoret of Cyrus
-    title: Interpretatio in xiv epistulas sancti Pauli
-    date: '460'
-    role: church-father
-    confidence: 1.0
-    score: 0.2679
-    passages:
-    - 1 Thessalonians 5:18
     - Titus 3:1-3:7
   - work_id: null
     author: Bonaventure
@@ -108447,7 +108437,7 @@ masses:
     score: 0.25
     passages:
     - Luke 17:11-17:19
-  - work_id: null
+  - work_id: work.jerome.commentariorum-in-epistolam-ad-titum
     author: Jerome
     title: Commentarius in epistulam ad Titum
     date: '420'
@@ -108475,22 +108465,22 @@ masses:
     passages:
     - Wisdom 6:1-6:11
   - work_id: null
+    author: Theodoret of Cyrus
+    title: Interpretatio in xiv epistulas sancti Pauli
+    date: '460'
+    role: church-father
+    confidence: 0.6667
+    score: 0.2429
+    passages:
+    - 1 Thessalonians 5:18
+    - Titus 3:1-3:7
+  - work_id: null
     author: Peter Lombard
     title: Collectanea in omnes divi Pauli epistolas
     date: '1160'
     role: saintly
     confidence: 0.6667
-    score: 0.225
-    passages:
-    - 1 Thessalonians 5:18
-    - Titus 3:1-3:7
-  - work_id: null
-    author: Thomas Aquinas
-    title: Super Epistolas S. Pauli lectura
-    date: '1274'
-    role: doctor
-    confidence: 1.0
-    score: 0.2222
+    score: 0.2361
     passages:
     - 1 Thessalonians 5:18
     - Titus 3:1-3:7
@@ -108503,6 +108493,15 @@ masses:
     score: 0.2
     passages:
     - Wisdom 6:1-6:11
+  - work_id: work.john-chrysostom.homilies-on-titus
+    author: John Chrysostom
+    title: Homiliae in epistulam ad Titum
+    date: '407'
+    role: doctor
+    confidence: 1.0
+    score: 0.2
+    passages:
+    - Titus 3:1-3:7
   passage_count: 5
 - calendar: postconciliar
   mass_key: ot-33
@@ -109319,7 +109318,7 @@ masses:
     score: 0.5
     passages:
     - Luke 20:27-20:40
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -116646,7 +116645,7 @@ masses:
     - Mark 9:14-9:29
     - Psalms 18:8; 18:9; 18:10; 18:15
     - Psalms 92:1ab; 92:1c-92:2; 92:5
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -119663,7 +119662,7 @@ masses:
     score: 0.25
     passages:
     - Psalms 145:2abc; 145:7; 145:8-145:9a; 145:9bc-145:10
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -120014,7 +120013,7 @@ masses:
     score: 0.5
     passages:
     - Psalms 70:8-70:9; 70:14-70:15ab; 70:16-70:17; 70:22
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -120170,7 +120169,7 @@ masses:
     passages:
     - Psalms 127:1-127:2; 127:3; 127:4-127:5
     - Psalms 24:4-24:5ab; 24:8-24:9; 24:10; 24:14
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -120636,7 +120635,7 @@ masses:
     - Mark 12:18-12:27
     - Psalms 122:1-122:2a; 122:2bcd
     - Psalms 24:2-24:3; 24:4-24:5ab; 24:6-24:7bc; 24:8-24:9
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -126337,7 +126336,7 @@ masses:
     score: 0.5
     passages:
     - Matthew 11:25
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -131524,7 +131523,7 @@ masses:
     score: 0.5
     passages:
     - Psalms 88:2-88:3; 88:4-88:5; 88:21-88:22; 88:25; 88:27
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -136810,7 +136809,7 @@ masses:
     score: 0.5
     passages:
     - Malachi 2:6
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -138076,7 +138075,7 @@ masses:
     score: 0.25
     passages:
     - Matthew 13:47-13:52
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -138651,7 +138650,7 @@ masses:
     passages:
     - Matthew 18:1-18:5
     - Matthew 23:11; 23:12b
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -139693,7 +139692,7 @@ masses:
     passages:
     - Matthew 25:14-25:23
     - Matthew 25:14-25:30
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -143742,7 +143741,7 @@ masses:
     score: 0.5
     passages:
     - Psalms 144:10-144:11; 144:12-144:13ab; 144:17-144:18
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -144739,7 +144738,7 @@ masses:
     score: 0.5
     passages:
     - Psalms 125:1-125:2ab; 125:2cd-125:3; 125:4-125:5; 125:6
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -148089,7 +148088,7 @@ masses:
     score: 0.5
     passages:
     - Psalms 39:2; 39:4ab; 39:7-39:8a; 39:8b-39:9; 39:10
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -148704,7 +148703,7 @@ masses:
     score: 0.5
     passages:
     - Psalms 15:1-15:2a; 15:5; 15:7-15:8; 15:11
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -152733,7 +152732,7 @@ masses:
     score: 0.5
     passages:
     - Psalms 33:2-33:3; 33:4-33:5; 33:6-33:7; 33:8-33:9
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -152941,7 +152940,7 @@ masses:
     score: 0.5
     passages:
     - Matthew 9:35-9:38
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -153343,7 +153342,7 @@ masses:
     score: 0.5
     passages:
     - Psalms 39:2; 39:4ab; 39:7-39:8a; 39:8b-39:9; 39:10
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -157508,7 +157507,7 @@ masses:
     score: 0.5
     passages:
     - Psalms 33:2-33:3; 33:4-33:5; 33:6-33:7; 33:8-33:9
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -158790,7 +158789,7 @@ masses:
     passages:
     - Luke 10:1-10:9
     - Mark 16:15
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -166118,7 +166117,7 @@ masses:
     score: 0.5
     passages:
     - Matthew 24:46-24:47
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-first-timothy
     author: John Chrysostom
     title: Homiliae in epistulam i ad Timotheum
     date: '407'
@@ -170545,7 +170544,7 @@ masses:
     passages:
     - John 12:26
     - John 8:12
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -171005,7 +171004,7 @@ masses:
     score: 0.5
     passages:
     - John 15:1-15:7
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -171267,7 +171266,7 @@ masses:
     passages:
     - John 12:26
     - John 8:12
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -171782,7 +171781,7 @@ masses:
     passages:
     - John 12:26
     - John 8:12
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -174322,7 +174321,7 @@ masses:
     passages:
     - John 12:26
     - John 8:12
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -174837,7 +174836,7 @@ masses:
     passages:
     - John 12:26
     - John 8:12
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -177227,7 +177226,7 @@ masses:
     passages:
     - John 12:26
     - John 8:12
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -178002,7 +178001,7 @@ masses:
     passages:
     - John 12:26
     - John 8:12
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -179786,7 +179785,7 @@ masses:
     passages:
     - John 12:26
     - John 8:12
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -190156,7 +190155,7 @@ masses:
     score: 0.5
     passages:
     - 1 Corinthians 15:10
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -191880,7 +191879,7 @@ masses:
     passages:
     - Psalms 91:1
     - Psalms 91:13
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -192123,7 +192122,7 @@ masses:
     passages:
     - Psalms 91:1
     - Psalms 91:13
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -195318,7 +195317,7 @@ masses:
     passages:
     - John 12:26
     - John 8:12
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -196912,7 +196911,7 @@ masses:
     passages:
     - Psalms 138:1-138:2
     - Psalms 138:17
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -215033,7 +215032,7 @@ masses:
     score: 0.25
     passages:
     - Luke 2:15-2:20
-  - work_id: null
+  - work_id: work.jerome.commentariorum-in-epistolam-ad-titum
     author: Jerome
     title: Commentarius in epistulam ad Titum
     date: '420'
@@ -216180,7 +216179,7 @@ masses:
     date: '1263'
     role: saintly
     confidence: 0.6667
-    score: 1.2588
+    score: 1.2727
     passages:
     - Luke 2:1-2:14
     - Psalms 109:3
@@ -216292,7 +216291,7 @@ masses:
     score: 0.5
     passages:
     - Luke 2:1-2:14
-  - work_id: null
+  - work_id: work.jerome.commentariorum-in-epistolam-ad-titum
     author: Jerome
     title: Commentarius in epistulam ad Titum
     date: '420'
@@ -216320,7 +216319,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 0.425
+    score: 0.4429
     passages:
     - Psalms 2:1
     - Psalms 2:7
@@ -216540,7 +216539,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.3647
+    score: 0.3599
     passages:
     - Luke 2:15-2:20
     - Psalms 92:1
@@ -217141,11 +217140,26 @@ masses:
     date: '1263'
     role: saintly
     confidence: 0.6667
-    score: 0.8965
+    score: 0.9104
     passages:
     - Hebrews 1:1-1:2
     - Isaiah 9:6
     - Luke 2:21
+    - Psalms 88:12; 88:15
+    - Psalms 97:1
+    - Psalms 97:3
+    - Psalms 97:3-97:4; 97:2
+    - Titus 2:11-2:15
+  - work_id: null
+    author: Denis the Carthusian
+    title: Enarrationes in omnes libros sacrae Scripturae
+    date: '1471'
+    role: saintly
+    confidence: 0.3333
+    score: 0.8262
+    passages:
+    - Hebrews 1:1-1:2
+    - Isaiah 9:6
     - Psalms 88:12; 88:15
     - Psalms 97:1
     - Psalms 97:3
@@ -217162,21 +217176,6 @@ masses:
     - Hebrews 1:1-1:2
     - Isaiah 9:6
     - Luke 2:21
-    - Psalms 88:12; 88:15
-    - Psalms 97:1
-    - Psalms 97:3
-    - Psalms 97:3-97:4; 97:2
-    - Titus 2:11-2:15
-  - work_id: null
-    author: Denis the Carthusian
-    title: Enarrationes in omnes libros sacrae Scripturae
-    date: '1471'
-    role: saintly
-    confidence: 0.3333
-    score: 0.8083
-    passages:
-    - Hebrews 1:1-1:2
-    - Isaiah 9:6
     - Psalms 88:12; 88:15
     - Psalms 97:1
     - Psalms 97:3
@@ -217236,7 +217235,7 @@ masses:
     score: 0.5
     passages:
     - Isaiah 9:6
-  - work_id: null
+  - work_id: work.jerome.commentariorum-in-epistolam-ad-titum
     author: Jerome
     title: Commentarius in epistulam ad Titum
     date: '420'
@@ -217277,16 +217276,6 @@ masses:
     - Psalms 97:3
     - Psalms 97:3-97:4; 97:2
   - work_id: null
-    author: Theodoret of Cyrus
-    title: Interpretatio in xiv epistulas sancti Pauli
-    date: '458'
-    role: church-father
-    confidence: 1.0
-    score: 0.3667
-    passages:
-    - Hebrews 1:1-1:2
-    - Titus 2:11-2:15
-  - work_id: null
     author: Athanasius of Alexandria
     title: Expositiones in Psalmos
     date: '373'
@@ -217298,6 +217287,15 @@ masses:
     - Psalms 97:1
     - Psalms 97:3
     - Psalms 97:3-97:4; 97:2
+  - work_id: work.bede.in-lucae-evangelium-expositio
+    author: Bede the Venerable
+    title: In Lucae evangelium expositio
+    date: '735'
+    role: doctor
+    confidence: 1.0
+    score: 0.3333
+    passages:
+    - Luke 2:21
   passage_count: 8
 - calendar: roman-1962
   mass_key: omnium-sanctorum
@@ -230285,7 +230283,7 @@ masses:
     passages:
     - Psalms 91:1
     - Psalms 91:13
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -230452,7 +230450,7 @@ masses:
     - Luke 10:1-10:9
     - Luke 4:18
     - Proverbs 3:9; 3:27
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -230947,7 +230945,7 @@ masses:
     score: 0.5
     passages:
     - Matthew 5:13-5:19
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -232507,7 +232505,7 @@ masses:
     passages:
     - Psalms 91:1
     - Psalms 91:13
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -233451,7 +233449,7 @@ masses:
     passages:
     - Psalms 91:1
     - Psalms 91:13
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -234593,7 +234591,7 @@ masses:
     passages:
     - Psalms 91:13
     - Psalms 91:2
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -235323,7 +235321,7 @@ masses:
     passages:
     - Luke 12:42
     - Luke 14:26-14:35
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -235593,7 +235591,7 @@ masses:
     passages:
     - Psalms 91:1
     - Psalms 91:13
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -237081,7 +237079,7 @@ masses:
     score: 0.5
     passages:
     - Matthew 5:13-5:19
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -240442,7 +240440,7 @@ masses:
     passages:
     - Psalms 91:1
     - Psalms 91:13
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -241449,7 +241447,7 @@ masses:
     passages:
     - Psalms 91:13-91:14
     - Psalms 91:3
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -242470,7 +242468,7 @@ masses:
     passages:
     - Psalms 91:1
     - Psalms 91:13
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -244685,7 +244683,7 @@ masses:
     passages:
     - Psalms 91:1
     - Psalms 91:13
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -248411,7 +248409,7 @@ masses:
     passages:
     - Psalms 91:1
     - Psalms 91:13
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -248654,7 +248652,7 @@ masses:
     passages:
     - Psalms 91:1
     - Psalms 91:13
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -249373,7 +249371,7 @@ masses:
     passages:
     - Psalms 91:13-91:14
     - Psalms 91:3
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -250382,7 +250380,7 @@ masses:
     passages:
     - Psalms 91:1
     - Psalms 91:13
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -251723,7 +251721,7 @@ masses:
     passages:
     - Psalms 91:13
     - Psalms 91:2
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -254951,7 +254949,7 @@ masses:
     score: 0.3333
     passages:
     - Psalms 121:8
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -255200,7 +255198,7 @@ masses:
     passages:
     - Psalms 91:1
     - Psalms 91:13
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -255764,7 +255762,7 @@ masses:
     score: 0.5
     passages:
     - Philippians 3:8
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -256017,7 +256015,7 @@ masses:
     passages:
     - Psalms 91:1
     - Psalms 91:13
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -263379,7 +263377,7 @@ masses:
     passages:
     - Psalms 91:1
     - Psalms 91:13
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -263529,7 +263527,7 @@ masses:
     passages:
     - Psalms 91:13
     - Psalms 91:2
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -263850,7 +263848,7 @@ masses:
     passages:
     - Psalms 91:1
     - Psalms 91:13
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -264008,7 +264006,7 @@ masses:
     score: 0.5
     passages:
     - John 15:1-15:7
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-second-timothy
     author: John Chrysostom
     title: Homiliae in epistulam ii ad Timotheum
     date: '407'
@@ -269617,7 +269615,7 @@ masses:
     score: 0.5
     passages:
     - Luke 14:26-14:33
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-first-timothy
     author: John Chrysostom
     title: Homiliae in epistulam i ad Timotheum
     date: '407'
@@ -282690,16 +282688,6 @@ corpus:
   role: church-father
 - work_id: null
   author: Jerome
-  title: Commentarius in epistulam ad Philemonem
-  date: '420'
-  role: church-father
-- work_id: null
-  author: Jerome
-  title: Commentarius in epistulam ad Titum
-  date: '420'
-  role: doctor
-- work_id: null
-  author: Jerome
   title: Commentary on Jeremiah
   date: '420'
   role: doctor
@@ -282750,27 +282738,7 @@ corpus:
   role: doctor
 - work_id: null
   author: John Chrysostom
-  title: Homiliae in epistulam ad Philemonem
-  date: '407'
-  role: church-father
-- work_id: null
-  author: John Chrysostom
-  title: Homiliae in epistulam ad Titum
-  date: '407'
-  role: doctor
-- work_id: null
-  author: John Chrysostom
-  title: Homiliae in epistulam i ad Timotheum
-  date: '407'
-  role: church-father
-- work_id: null
-  author: John Chrysostom
   title: Homiliae in epistulam ii ad Thessalonicenses
-  date: '407'
-  role: church-father
-- work_id: null
-  author: John Chrysostom
-  title: Homiliae in epistulam ii ad Timotheum
   date: '407'
   role: church-father
 - work_id: null
@@ -283183,6 +283151,16 @@ corpus:
   title: Commentariorum in Isaiam libri XVIII
   date: '420'
   role: church-father
+- work_id: work.jerome.commentariorum-in-epistolam-ad-philemonem
+  author: Jerome
+  title: Commentarius in epistulam ad Philemonem
+  date: '420'
+  role: church-father
+- work_id: work.jerome.commentariorum-in-epistolam-ad-titum
+  author: Jerome
+  title: Commentarius in epistulam ad Titum
+  date: '420'
+  role: doctor
 - work_id: work.john-chrysostom.homilies-on-acts
   author: John Chrysostom
   title: Homiliae in Acta Apostolorum
@@ -283203,9 +283181,19 @@ corpus:
   title: Homiliae in epistulam i ad Thessalonicenses
   date: '407'
   role: doctor
+- work_id: work.john-chrysostom.homilies-on-first-timothy
+  author: John Chrysostom
+  title: Homiliae in epistulam i ad Timotheum
+  date: '407'
+  role: church-father
 - work_id: work.john-chrysostom.homilies-on-john
   author: John Chrysostom
   title: Homiliae in Ioannem
+  date: '407'
+  role: church-father
+- work_id: work.john-chrysostom.homilies-on-philemon
+  author: John Chrysostom
+  title: Homiliae in epistulam ad Philemonem
   date: '407'
   role: church-father
 - work_id: work.john-chrysostom.homilies-on-philippians
@@ -283223,6 +283211,16 @@ corpus:
   title: Homiliae in Epistulam II ad Corinthios
   date: '407'
   role: church-father
+- work_id: work.john-chrysostom.homilies-on-second-timothy
+  author: John Chrysostom
+  title: Homiliae in epistulam ii ad Timotheum
+  date: '407'
+  role: church-father
+- work_id: work.john-chrysostom.homilies-on-titus
+  author: John Chrysostom
+  title: Homiliae in epistulam ad Titum
+  date: '407'
+  role: doctor
 - work_id: work.john-chrysostom.in-epistulam-ad-galatas-commentarius
   author: John Chrysostom
   title: Commentarius in epistulam ad Galatas

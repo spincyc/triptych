@@ -1,0 +1,42 @@
+{
+  "schema": "triptych-commentary-acquisition/v1",
+  "audited_on": "2026-12-03",
+  "bound": "Documented extent, already-acquired source, admitted reader passage, historical author standing, human English and modern digital translations are checked independently.",
+  "subject": "Cassiodorus on Second Thessalonians",
+  "selection": "The independently collated second-letter constituent of the 1721 first edition.",
+  "catalogues": [
+    {
+      "id": "cass-florence",
+      "title": "Biblioteca Nazionale Centrale di Firenze, first edition of Maffei",
+      "edition": "Florence, Giuseppe Manni, 1721",
+      "url": "https://archive.org/details/bub_gb_AJjGiC3C3lwC/page/n130/mode/1up",
+      "query": "The whole received PDF is 347 pages. The three complete numbered sections of II Thessalonians are on pp. 72–73. The preceding letter has five sections and Colossians opens below the third section on p. 73.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "cass-brepols",
+      "title": "Brepols, Corpus Christianorum Series Latina 98B",
+      "edition": "Turnhout, Roger Gryson, 2016; CPL 903",
+      "url": "https://www.brepols.net/products/IS-9782503568294-1",
+      "query": "Identifies the Latin critical edition of the Epistles and Acts and the independently published editorial volume for the Apocalypse, CCSL 107.",
+      "checked_on": "2026-12-03"
+    }
+  ],
+  "catalogue_leads": [
+    {
+      "author": "Cassiodorus",
+      "title": "Complexiones in Epistulas Apostolorum",
+      "work_id": "work.cassiodorus.complexiones-in-epistulas-et-acta-apostolorum-et-apocalypsin",
+      "token": "2Thess",
+      "source_ids": [
+        "cass-florence",
+        "cass-brepols"
+      ],
+      "bibliographic_locator": "Scipione Maffei, Florence 1721, Second Thessalonians §§ I–III, pp. 72–73.",
+      "coverage_basis": "Independent visual transcription of all three complete numbered sections, historical PDF 131–132, also checked against Migne PL 70 cols. 1349–1352.",
+      "rights_limit": "The first edition and its ordinary facsimile are public domain; the modern Latin critical edition and any English translation require separate rights.",
+      "identity_limit": "Cassiodorus composed the Latin summaries. A second edition or modern treatment of the separately published Apocalypse is not a new Thessalonian work.",
+      "next_action": "Retain the three admitted passages. Check each other biblical constituent separately before asserting a whole-volume reviewed unit roster."
+    }
+  ]
+}

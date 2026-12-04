@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.theodoret-of-cyrus.interpretatio-epistolae-secundae-ad-thessalonicenses.sophia-scriptura-migne-greek.normalized-text-5cf9b3f2"
+edition_id = "edition.theodoret-of-cyrus.interpretatio-epistolae-secundae-ad-thessalonicenses.sophia-scriptura-migne-greek"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The publisher identifies the Greek as the public-domain 1864 Migne PG 82 Greek. The publisher’s full raw export retains its separate public-domain English and the original credit; no rights to Robert C. Hill’s translation are asserted. https://sophiascriptura.com/fathers/theodoret-interpretatio-2-thessalonicenses/"
+rights_jurisdiction = "United States"
+provenance = "Complete published digital group. Its words reproduce the Sophia optical Greek reading. Historical PG print carries additional words at some points."
+retrieved = "2026-12-03"
+sha256 = "5cf9b3f29aa24061be2437f9c17120458221ffa64109d03fe252c055ef78f930"
+byte_size = 37505
+path = "src/sources/works/theodoret-of-cyrus/interpretatio-epistolae-secundae-ad-thessalonicenses/editions/sophia-scriptura-migne-greek/artifacts/normalized-text-5cf9b3f2/source.txt"
+indexable = true
+source_url = "https://sophiascriptura.com/fathers/theodoret-interpretatio-2-thessalonicenses/0/"
+derived_from = "artifact.theodoret-of-cyrus.interpretatio-epistolae-secundae-ad-thessalonicenses.sophia-scriptura-migne-greek.source-data-a85c1348"
+transformation = "Select every original-language o field in native numeric order and join whitespace. Preserve the published optical readings as issued, including genuine lost lines and mistaken letters. Independent first and last matches for all 17 with the held primary OCR and scans are recorded."
+encoding = "utf-8"
