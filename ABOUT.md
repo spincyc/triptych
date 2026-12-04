@@ -28,6 +28,7 @@ figure in them was counted from the sources rather than recalled.
 | --- | --- |
 | **[The Bibles](docs/bibles.md)** | Why a citation is a three-part address of which only two parts are ever written down. |
 | **[The Mass](docs/the-mass.md)** | What a proper is, why two missals answer the same day differently, and where the calendar stops being arithmetic. |
+| **[The Catholic Rites Through History](docs/catholic-rites-history.md)** | Origin, development, and promulgation of every Catholic rite and *sui iuris* Church across all six historic liturgical traditions, backed by the [deep-research plan](docs/catholic-rites-deep-research-plan.md) and the derived parallel Git repository [`spincyc/acta-missalis`](https://github.com/spincyc/acta-missalis) ([publication runbook](docs/acta-missalis-publication.md)). |
 | **[Reading and Commentary](docs/reading-and-commentary.md)** | How the abridged cycle was chosen and what it leaves out; what the commentary harvest can and cannot establish. |
 
 Each begins at the level of someone meeting the subject for the first time and

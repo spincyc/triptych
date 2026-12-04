@@ -30,7 +30,11 @@ appointed passage rendered in the translation you choose.
 
 **[Eucharistic Books Through History](../history/?view=timeline)** — follow how
 the Roman Missal and other Catholic liturgical books developed across centuries,
-with verified primary-language witnesses and side-by-side comparisons.
+with verified primary-language witnesses and side-by-side comparisons; read the
+full historical synthesis in [Origin, Development, and Promulgation of the Catholic Rites](catholic-rites-history.md)
+and the [deep-research plan](catholic-rites-deep-research-plan.md), or inspect the
+versioned text history directly in [`spincyc/acta-missalis`](https://github.com/spincyc/acta-missalis)
+([publication runbook](acta-missalis-publication.md)).
 
 ---
 

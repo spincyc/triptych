@@ -34,8 +34,11 @@
 ## How this was built
 
 [The Bibles](docs/bibles.md) · [The Mass](docs/the-mass.md) ·
+[The Catholic Rites Through History](docs/catholic-rites-history.md) ·
+[Deep-Research Plan](docs/catholic-rites-deep-research-plan.md) ·
 [Reading and Commentary](docs/reading-and-commentary.md) ·
-[Papal Documents](docs/papal-documents.md)
+[Papal Documents](docs/papal-documents.md) ·
+[Acta Missalis (Parallel Git Repo)](docs/acta-missalis-publication.md)
 
 The repository keeps the plaintext, structured data, sources, and tools behind
 these readers. To generate a typeset PDF in your browser or print one edition, see
