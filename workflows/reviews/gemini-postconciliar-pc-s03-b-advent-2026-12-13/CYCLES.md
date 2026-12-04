@@ -119,7 +119,7 @@ the workflow packet's declared `high` or `xhigh` requirement);
    JSON pointers in `redaction-receipt.json` (schema 6), deterministically
    reproduced via `--output` (`diff -ru` zero differences), and verified free of
    private machine-path or username strings.
-2. **Reconciliation with `origin/main` (`c43a56d0ef`, `976ebf3fad`, `64122a8c29`, and `ad9c8a2879`):** Merged
+2. **Reconciliation with `origin/main` (`c43a56d0ef`, `976ebf3fad`, `64122a8c29`, `ad9c8a2879`, and `d1f571fef9`):** Merged
    `origin/main` into `feature/triptych/propers` at `c43a56d0ef`
    (`c6e1e6e321`, including GPT's postconciliar Third Sunday of Advent Year B,
    Claude's 1962 Third Sunday of Advent, `3270cc8813` catalog reorganization,
@@ -130,14 +130,10 @@ the workflow packet's declared `high` or `xhigh` requirement);
    `artwork-source-owner` in `tools/source-inventory`, chronology/web-edition
    table updates, and the live Advent deployment records), at `64122a8c29`
    (`c7daf6213b`, PR #2 Catena Omnia expansion and editorial typography/Missal
-   reader overhaul), and at `ad9c8a2879` (`6bef24c626`, PR #3 Catena through
-   Mark), restoring `"expires_at": null` on `perpetual-public-repository-2026`
-   in `release/public-alpha.json` (dropped in `902b26eb58`) and aligning
-   `artifact.ambrose.de-paradiso.2026-sabbatismus-english.bilingual-epub-515a13ec`
-   to `storage = "remote"` (matching its paired Latin edition, since `.epub`
-   binaries are gitignored and it was absent from `artifact-delivery.json` in
-   `00387e7419`) so `tools/source-library validate`, `tools/public-alpha check`,
-   and `make public-site` pass cleanly. Preserved all
+   reader overhaul), at `ad9c8a2879` (`6bef24c626`, PR #3 Catena through Mark),
+   and at `d1f571fef9` (`9e30132917`, Gemini Wave 4 showcase slate and PR #3
+   fixes, including `"expires_at": null` in `release/public-alpha.json` and
+   `storage = "remote"` on Sabbatismus *De Paradiso* EPUB). Preserved all
    provider authorizations in `guidance/liturgy/propers-production-plan.md`, all
    provider links and canonical markers in `library/novus-ordo-liturgy.md`, and
    all Catena edges (including Gemini `pc-s03-b`'s three Chrysostom First
@@ -147,13 +143,11 @@ the workflow packet's declared `high` or `xhigh` requirement);
    against `main`'s updated chronology corpus (15 generated orientation rows,
    resolving `RES-005` on `Phil. 4:4–5` while leaving all reviewed authored prose
    untouched). Refreshed and validated all three provider source inventories
-   (`gemini-publications-v1.toml`: 42 publications, 1,482 files, 8 owners;
-   `claude-publications-v1.toml`: 76 publications, 3,078 files, 6 owners;
-   `publications-v1.toml`: 167 publications, 4,541 files, 12 owners) and
-   `source-family-migration-v1.toml` (`179` review units), then ran the full
-   fixed-point corpus-index, browser-products, release-bindings,
-   native-print-compile, and Pages deployment gates locally before pushing to
-   `origin/main`.
+   (`gemini-publications-v1.toml`: 57 publications; `claude-publications-v1.toml`:
+   76 publications; `publications-v1.toml`: 167 publications) and
+   `source-family-migration-v1.toml`, then ran the full fixed-point
+   corpus-index, browser-products, release-bindings, native-print-compile, and
+   Pages deployment gates locally before pushing to `origin/main`.
 3. **Native print compilation (`tools/native-print-compile`):** All three admitted
    editions compiled cleanly over the reconciled tree under pinned
    `wasmtex-2026-47ff73bab1a2e548` (`pdftex`, 2 passes each, `failed: []`,
