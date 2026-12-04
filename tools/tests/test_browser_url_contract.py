@@ -59,12 +59,15 @@ NODE = shutil.which("node")
 HISTORY_VIEW_HASH_KEYS = {
   "map": ["station", "unit"],
   "catalogue": ["family", "q", "record"],
-  "timeline": ["tradition", "start", "end", "stage", "transition", "leads", "presentation"],
+  "timeline": [
+    "tradition", "start", "end", "stage", "transition", "leads", "presentation",
+    "rite", "region", "subregion", "q", "text", "pin", "lens",
+  ],
 }
 
 RECOGNISED_HASH_KEYS = {
   "catena/catena.js": ["bible", "book", "chapter", "verses", "voice"],
-  "history/history.js": sorted(key for keys in HISTORY_VIEW_HASH_KEYS.values() for key in keys),
+  "history/history.js": sorted({key for keys in HISTORY_VIEW_HASH_KEYS.values() for key in keys}),
   "law/law.js": ["act", "canon", "line", "par", "unit"],
   "liturgy/day.js": [
     "bible", "date", "form", "mass", "missal", "orations", "ordinary", "ordinary-lang",
@@ -835,10 +838,20 @@ class HistoryViewURLTest(unittest.TestCase):
   def test_timeline_hash_pairs_round_trip_through_real_router_without_legacy_selection(self):
     state=dict(tradition="Roman / recension",start=1450,end=2050,leads=True,stage="roman:1962",transition=None)
     answer=probe(probe="replay",file="history/history.js",extract=["timelinePairs"],call="timelinePairs",args=[state])
-    self.assertEqual([p[0] for p in answer["returned"]],["tradition","start","end","leads","stage","transition","presentation"])
+    self.assertEqual([p[0] for p in answer["returned"]],
+                     ["tradition","start","end","leads","stage","transition","presentation",
+                      "rite","region","subregion","q","text","pin","lens"])
     routed=probe(probe="core",hash="#station=old&unit=old",search="?view=timeline&data=fixture",writes=[answer["returned"]])
     self.assertEqual(routed["read"],dict(tradition="Roman / recension",start="1450",end="2050",leads="1",stage="roman:1962"))
     self.assertEqual(routed["search"],"?view=timeline&data=fixture")
+    discovery=dict(tradition="all",start=None,end=None,leads=False,stage=None,transition=None,
+                   rite="byzantine",region="rome-italy",subregion="Calabria & Sicily",q="greek",text=True,
+                   pin=["roman-stages-pian","ambrosian-milan"],lens="atlas")
+    disc_pairs=probe(probe="replay",file="history/history.js",extract=["timelinePairs"],call="timelinePairs",args=[discovery])
+    disc_routed=probe(probe="core",search="?view=timeline",writes=[disc_pairs["returned"]])
+    self.assertEqual(disc_routed["read"],dict(tradition="all",rite="byzantine",region="rome-italy",
+                                              subregion="Calabria & Sicily",q="greek",text="1",
+                                              pin="roman-stages-pian,ambrosian-milan",lens="atlas"))
 
   def test_timeline_controller_restores_decoded_window_and_ignores_old_map_keys(self):
     from tools.tests.test_history_catalogue import TimelineControllerTests
