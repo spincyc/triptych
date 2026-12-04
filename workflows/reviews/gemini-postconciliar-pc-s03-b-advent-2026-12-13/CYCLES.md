@@ -119,27 +119,30 @@ the workflow packet's declared `high` or `xhigh` requirement);
    JSON pointers in `redaction-receipt.json` (schema 6), deterministically
    reproduced via `--output` (`diff -ru` zero differences), and verified free of
    private machine-path or username strings.
-2. **Reconciliation with `origin/main` (`c43a56d0ef`):** Merged `origin/main`
-   (including GPT's postconciliar Third Sunday of Advent Year B, Claude's 1962
-   Third Sunday of Advent, `3270cc8813` catalog reorganization, `e7780cf6ca`
-   Gemini Magnificat icon dossier, and `63ba4fa2b8` scoped chronology updates
-   addressing `RES-005`) into `feature/triptych/propers` (`c6e1e6e321`). Preserved
-   all provider authorizations in `guidance/liturgy/propers-production-plan.md`,
-   both GPT and Gemini Year B links and canonical markers in
-   `library/novus-ordo-liturgy.md`, and all Catena edges in
-   `src/sources/commentary/fragment-loci.yaml`. Regenerated
+2. **Reconciliation with `origin/main` (`c43a56d0ef` and `976ebf3fad`):** Merged
+   `origin/main` into `feature/triptych/propers` first at `c43a56d0ef`
+   (`c6e1e6e321`, including GPT's postconciliar Third Sunday of Advent Year B,
+   Claude's 1962 Third Sunday of Advent, `3270cc8813` catalog reorganization,
+   `e7780cf6ca` Gemini Magnificat icon dossier, and `63ba4fa2b8` scoped
+   chronology updates addressing `RES-005`) and again at `976ebf3fad`
+   (`dbfebd5d7e`, including GPT's postconciliar Fourth Sunday of Advent Year B,
+   `872e09a2b0` classifying `owner.theology.mariology.magnificat-icon` as
+   `artwork-source-owner` in `tools/source-inventory`, chronology/web-edition
+   table updates, and the live Advent deployment records). Preserved all
+   provider authorizations in `guidance/liturgy/propers-production-plan.md`, all
+   provider links and canonical markers in `library/novus-ordo-liturgy.md`, and
+   all Catena edges in `src/sources/commentary/fragment-loci.yaml`. Regenerated
    `research/chronology.toml`, `research/chronology-annotations.tex`,
    `research/chronology-table.tex`, and `generated/scriptural-date-location.tex`
    against `main`'s updated chronology corpus (15 generated orientation rows,
    resolving `RES-005` on `Phil. 4:4–5` while leaving all reviewed authored prose
-   untouched). Added `owner.theology.mariology.magnificat-icon` to
-   `tools/source-inventory` for `origin/main`'s Magnificat icon dossier, refreshed
-   all three provider source inventories (`gemini-publications-v1.toml`: 42
-   publications, 1,482 files, 8 owners; `publications-v1.toml`: 166 publications,
-   4,464 files, 12 owners) and `source-family-migration-v1.toml` (`178` review
-   units), and ran the full fixed-point corpus-index, browser-products,
-   release-bindings, native-print-compile, and Pages deployment gates locally
-   before pushing to `origin/main`.
+   untouched). Refreshed and validated all three provider source inventories
+   (`gemini-publications-v1.toml`: 42 publications, 1,482 files, 8 owners;
+   `claude-publications-v1.toml`: 76 publications, 3,078 files, 6 owners;
+   `publications-v1.toml`: 167 publications, 4,541 files, 12 owners) and
+   `source-family-migration-v1.toml`, then ran the full fixed-point
+   corpus-index, browser-products, release-bindings, native-print-compile, and
+   Pages deployment gates locally before pushing to `origin/main`.
 3. **Native print compilation (`tools/native-print-compile`):** All three admitted
    editions compiled cleanly over the reconciled tree under pinned
    `wasmtex-2026-47ff73bab1a2e548` (`pdftex`, 2 passes each, `failed: []`,
