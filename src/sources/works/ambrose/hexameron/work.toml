@@ -13,5 +13,5 @@ alternate_titles = [
   "Six Days of Creation",
 ]
 languages = ["lat"]
-locus_pattern = '[1-6]'
-description = "Ambrose's exposition of the six days, preached in Lent and published in six books, one to a day. It follows Basil's Hexaemeron closely enough that Bede's preface names the two together, and departs from it constantly in the natural history and in the moral application Ambrose draws from every creature. It reaches the sixth day and the making of man and stops: nothing in it expounds Genesis 2 or 3 beyond the closing chapter on how God is said to have rested."
+locus_pattern = '(?:[1-6]|1\.(?:[1-9]|[12][0-9]|3[0-8])|2\.(?:[1-9]|1[0-9]|2[0-2])|3\.(?:[1-9]|[1-6][0-9]|7[0-2])|4\.(?:[1-9]|[12][0-9]|3[0-4])|5\.(?:[1-9]|[1-8][0-9]|9[0-2])|6\.(?:[1-9]|[1-6][0-9]|7[0-6]))'
+description = "Ambrose's exposition of the six days, preached in Lent and published in six books, one to a day. It follows Basil's Hexaemeron closely enough that Bede's preface names the two together, and departs from it constantly in the natural history and in the moral application Ambrose draws from every creature. The sixth book closes on the rest after creation. The discussion also interprets other passages, including the curse of the ground in III.45 and III.48, Old Testament wisdom and the Gospels."

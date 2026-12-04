@@ -11,6 +11,101 @@ schema: 1
 fragment_register: src/sources/commentary/fragment-loci.yaml
 harvest_register: src/sources/commentary/book-commentary-audit.yaml
 witnesses:
+  rufinus-benedictionibus-latin:
+    author: Rufinus of Aquileia
+    title: De benedictionibus patriarcharum
+    edition: De benedictionibus patriarcharum. Leipzig Latin, collated to the 1878 Paris printing
+    work_id: work.rufinus-of-aquileia.de-benedictionibus-patriarcharum
+    edition_id: edition.rufinus-of-aquileia.de-benedictionibus-patriarcharum.2015-leipzig-migne-pl-21
+    artifact_id: artifact.rufinus-of-aquileia.de-benedictionibus-patriarcharum.2015-leipzig-migne-pl-21.numbered-text-88f803c5
+    language: la
+    url: https://raw.githubusercontent.com/OpenGreekAndLatin/patrologia_latina-dev/8c651f859f821f0868755596f1a513946ca25350/corrected/PL21/%5BCC%5DPL21_1_TYR.xml
+    rights: The University of Leipzig issued the Digital Divide Data encoding under CC BY-SA 4.0. Corrections use the separately
+      attributed CC BY-SA Latin of Sophia Scriptura and independent examination of the public-domain 1878 printing. https://raw.githubusercontent.com/OpenGreekAndLatin/patrologia_latina-dev/8c651f859f821f0868755596f1a513946ca25350/corrected/PL21/%5BCC%5DPL21_1_TYR.xml
+      https://sophiascriptura.com/fathers/rufinus-benedictiones-patriarcharum/ https://creativecommons.org/licenses/by-sa/4.0/
+    tradition: Rufinus explicitly considers Greek ἕλικι in his Latin treatment of Genesis 49:11.
+  rufinus-benedictionibus-sophia:
+    author: Rufinus of Aquileia
+    title: De benedictionibus patriarcharum
+    edition: On the Benedictions of the Patriarchs
+    work_id: work.rufinus-of-aquileia.de-benedictionibus-patriarcharum
+    edition_id: edition.rufinus-of-aquileia.de-benedictionibus-patriarcharum.2026-sophia-scriptura-claude
+    artifact_id: artifact.rufinus-of-aquileia.de-benedictionibus-patriarcharum.2026-sophia-scriptura-claude.numbered-text-8084061a
+    language: en
+    url: https://sophiascriptura.com/fathers/rufinus-benedictiones-patriarcharum/
+    rights: All three bilingual pages credit Claude (claude-opus-5-5), an Anthropic model, and dedicate the English to
+      the public domain under CC0. The Latin has its separate license. https://sophiascriptura.com/fathers/rufinus-benedictiones-patriarcharum/
+      https://sophiascriptura.com/about/
+    tradition: English of the Latin treatment of Genesis 49:11, distinguishing the tendril from haircloth.
+  rufinus-benedictionibus-fremantle:
+    author: Rufinus of Aquileia
+    title: De benedictionibus patriarcharum
+    edition: Prefaces to the Commentary on the Benedictions of the Twelve Patriarchs
+    work_id: work.rufinus-of-aquileia.de-benedictionibus-patriarcharum
+    edition_id: edition.rufinus-of-aquileia.de-benedictionibus-patriarcharum.1892-fremantle-npnf-ccel
+    artifact_id: artifact.rufinus-of-aquileia.de-benedictionibus-patriarcharum.1892-fremantle-npnf-ccel.numbered-text-16463fa8
+    language: en
+    url: https://ccel.org/ccel/s/schaff/npnf203/cache/npnf203.txt
+    rights: The 1892 American print and original translation are public domain by age. The separately registered, unabridged
+      CCEL offering expressly states Public Domain. https://ccel.org/ccel/s/schaff/npnf203/cache/npnf203.txt
+    tradition: English of the Latin treatment of Genesis 49:11, distinguishing the tendril from haircloth.
+  ambrose-hexameron-leipzig:
+    author: Ambrose of Milan
+    title: Hexameron
+    edition: Leipzig TEI after Schenkl, print-collated
+    work_id: work.ambrose.hexameron
+    edition_id: edition.ambrose.hexameron.2014-leipzig-schenkl-csel-32-1
+    artifact_id: artifact.ambrose.hexameron.2014-leipzig-schenkl-csel-32-1.numbered-text-ffcb510b
+    language: la
+    url: https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0022/stoa054/stoa0022.stoa054.opp-lat1.xml
+    rights: CC BY-SA 4.0, University of Leipzig / Jouve; adapted using the Schenkl witnesses and Sophia’s credited Latin.
+      https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0022/stoa054/stoa0022.stoa054.opp-lat1.xml
+    tradition: Latin of Ambrose’s Latin exegesis using Greek biblical readings.
+  ambrose-hexameron-savage-1961:
+    author: Ambrose of Milan
+    title: Hexameron
+    edition: John J. Savage, The Six Days of Creation (New York, 1961)
+    work_id: work.ambrose.hexameron
+    edition_id: edition.ambrose.hexameron.1961-savage
+    artifact_id: artifact.ambrose.hexameron.1961-savage.numbered-text-8b59ac46
+    language: en
+    url: https://archive.org/download/fathersofthechur027571mbp/fathersofthechur027571mbp.pdf
+    rights: Public domain in the United States for nonrenewal, original 1961 issue. https://archive.org/download/fathersofthechur027571mbp/fathersofthechur027571mbp.pdf
+    tradition: English translation by John J. Savage of Ambrose’s Latin exegesis using Greek biblical readings.
+  ambrose-hexameron-hcf-savage:
+    author: Ambrose of Milan
+    title: Hexameron
+    edition: Historical Christian Faith, revised Savage
+    work_id: work.ambrose.hexameron
+    edition_id: edition.ambrose.hexameron.2026-historical-christian-faith-savage
+    artifact_id: artifact.ambrose.hexameron.2026-historical-christian-faith-savage.numbered-text-d13a1fa3
+    language: en
+    url: https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/e68562d3a06bbf8d73fbfe80b65d174291c9758b/Ambrose%20of%20Milan/The%20Six%20Days%20of%20Creation.html
+    rights: Public domain in the United States, with a publisher public-domain statement for the electronic version. https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/e68562d3a06bbf8d73fbfe80b65d174291c9758b/Ambrose%20of%20Milan/The%20Six%20Days%20of%20Creation.html
+    tradition: Edited English of John J. Savage of Ambrose’s Latin exegesis using Greek biblical readings.
+  ambrose-hexameron-sophia:
+    author: Ambrose of Milan
+    title: Hexameron
+    edition: Sophia Scriptura, Claude (claude-opus-5-5)
+    work_id: work.ambrose.hexameron
+    edition_id: edition.ambrose.hexameron.2026-sophia-scriptura-claude
+    artifact_id: artifact.ambrose.hexameron.2026-sophia-scriptura-claude.numbered-text-cd1f4af7
+    language: en
+    url: https://sophiascriptura.com/fathers/ambrose-hexameron/
+    rights: English dedicated under CC0 by the publisher. https://sophiascriptura.com/fathers/ambrose-hexameron/
+    tradition: Published machine-assisted English, with section-specific lacunae of Ambrose’s Latin exegesis using Greek
+      biblical readings.
+  ambrose-hexameron-hcf-chatgpt:
+    author: Ambrose of Milan
+    title: Hexameron
+    edition: Historical Christian Faith, original 2024 machine translation
+    work_id: work.ambrose.hexameron
+    edition_id: edition.ambrose.hexameron.2024-historical-christian-faith-chatgpt
+    artifact_id: artifact.ambrose.hexameron.2024-historical-christian-faith-chatgpt.numbered-text-b4737953
+    language: en
+    url: https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/4981c707c301134f9fe6a0d0e8431dea640fd731/Ambrose%20of%20Milan/The%20Six%20Days%20of%20Creation.html
+    rights: Original English snapshot explicitly placed in the public domain by the publisher. https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/4981c707c301134f9fe6a0d0e8431dea640fd731/Ambrose%20of%20Milan/The%20Six%20Days%20of%20Creation.html
+    tradition: ChatGPT translation of the Migne-based Latin of Ambrose’s Latin exegesis using Greek biblical readings.
   ambrose-cain-abel-leipzig:
     author: Ambrose of Milan
     title: De Cain et Abel
@@ -728,6 +823,46 @@ witnesses:
 books:
   Gen:
     witnesses:
+    - id: rufinus-benedictionibus-latin
+      status: text-inspected
+      locator: Rufinus to Paulinus, first reply, §II, 1878 PL 21 col. 299
+      url: https://raw.githubusercontent.com/OpenGreekAndLatin/patrologia_latina-dev/8c651f859f821f0868755596f1a513946ca25350/corrected/PL21/%5BCC%5DPL21_1_TYR.xml
+      evidence: Rufinus explains the mistaken rendering haircloth by the Greek term for the tendril that supports a vine.
+    - id: rufinus-benedictionibus-sophia
+      status: text-inspected
+      locator: Rufinus to Paulinus, first reply, §II, 1878 PL 21 col. 299
+      url: https://sophiascriptura.com/fathers/rufinus-benedictiones-patriarcharum/
+      evidence: Rufinus explains the mistaken rendering haircloth by the Greek term for the tendril that supports a vine.
+    - id: rufinus-benedictionibus-fremantle
+      status: text-inspected
+      locator: Rufinus to Paulinus, first reply, §II, 1878 PL 21 col. 299
+      url: https://ccel.org/ccel/s/schaff/npnf203/cache/npnf203.txt
+      evidence: Rufinus explains the mistaken rendering haircloth by the Greek term for the tendril that supports a vine.
+    - id: ambrose-hexameron-leipzig
+      status: text-inspected
+      locator: II.21
+      url: https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0022/stoa054/stoa0022.stoa054.opp-lat1.xml
+      evidence: Ambrose explains the divine approval attached to the second day in Swete’s Greek Genesis 1:8.
+    - id: ambrose-hexameron-savage-1961
+      status: text-inspected
+      locator: II.21
+      url: https://archive.org/download/fathersofthechur027571mbp/fathersofthechur027571mbp.pdf
+      evidence: Ambrose explains the divine approval attached to the second day in Swete’s Greek Genesis 1:8.
+    - id: ambrose-hexameron-hcf-savage
+      status: text-inspected
+      locator: II.21
+      url: https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/e68562d3a06bbf8d73fbfe80b65d174291c9758b/Ambrose%20of%20Milan/The%20Six%20Days%20of%20Creation.html
+      evidence: Ambrose explains the divine approval attached to the second day in Swete’s Greek Genesis 1:8.
+    - id: ambrose-hexameron-sophia
+      status: text-inspected
+      locator: II.21
+      url: https://sophiascriptura.com/fathers/ambrose-hexameron/
+      evidence: Ambrose explains the divine approval attached to the second day in Swete’s Greek Genesis 1:8.
+    - id: ambrose-hexameron-hcf-chatgpt
+      status: text-inspected
+      locator: II.21
+      url: https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/4981c707c301134f9fe6a0d0e8431dea640fd731/Ambrose%20of%20Milan/The%20Six%20Days%20of%20Creation.html
+      evidence: Ambrose explains the divine approval attached to the second day in Swete’s Greek Genesis 1:8.
     - id: ambrose-cain-abel-leipzig
       status: text-inspected
       locator: II.18 on Genesis 4:5–7
@@ -1480,6 +1615,31 @@ books:
     held_example: passage.augustine.de-civitate-dei.dods-1871.17.9
   Prov:
     witnesses:
+    - id: ambrose-hexameron-leipzig
+      status: text-inspected
+      locator: V.70
+      url: https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0022/stoa054/stoa0022.stoa054.opp-lat1.xml
+      evidence: The ant is followed in the Greek by an instruction from the bee. Ambrose quotes and expounds Proverbs 6:8a–c.
+    - id: ambrose-hexameron-savage-1961
+      status: text-inspected
+      locator: V.70
+      url: https://archive.org/download/fathersofthechur027571mbp/fathersofthechur027571mbp.pdf
+      evidence: The ant is followed in the Greek by an instruction from the bee. Ambrose quotes and expounds Proverbs 6:8a–c.
+    - id: ambrose-hexameron-hcf-savage
+      status: text-inspected
+      locator: V.70
+      url: https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/e68562d3a06bbf8d73fbfe80b65d174291c9758b/Ambrose%20of%20Milan/The%20Six%20Days%20of%20Creation.html
+      evidence: The ant is followed in the Greek by an instruction from the bee. Ambrose quotes and expounds Proverbs 6:8a–c.
+    - id: ambrose-hexameron-sophia
+      status: text-inspected
+      locator: V.70
+      url: https://sophiascriptura.com/fathers/ambrose-hexameron/
+      evidence: The ant is followed in the Greek by an instruction from the bee. Ambrose quotes and expounds Proverbs 6:8a–c.
+    - id: ambrose-hexameron-hcf-chatgpt
+      status: text-inspected
+      locator: V.70
+      url: https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/4981c707c301134f9fe6a0d0e8431dea640fd731/Ambrose%20of%20Milan/The%20Six%20Days%20of%20Creation.html
+      evidence: The ant is followed in the Greek by an instruction from the bee. Ambrose quotes and expounds Proverbs 6:8a–c.
     - id: glossa-irht
       status: text-inspected
       locator: Capitulum 1, marginal gloss 28_marg9

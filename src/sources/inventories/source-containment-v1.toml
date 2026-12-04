@@ -1139,7 +1139,7 @@ id = "work.nicene-and-post-nicene-fathers.series-2-volume-3"
 manifest_sha256 = "5988df0825c0586b34ae492e6a27ae0089baf71d5728fc0511c6050d8c240287"
 status = "partial"
 basis = "Description: 'Theodoret's ecclesiastical history and the historical and biographical writings of Jerome, Gennadius, and Rufinus'; edition notes attribute its De viris illustribus to Richardson."
-unresolved = "The writings of Gennadius and Rufinus, and Jerome's beyond De viris illustribus, are not named."
+unresolved = "The remaining writings of Gennadius, Rufinus and Jerome beyond the individually recorded constituents need review."
 
 [[containers.constituents]]
 author = "Theodoret of Cyrus"
@@ -1153,6 +1153,14 @@ title = "De viris illustribus"
 work_id = "work.jerome.de-viris-illustribus"
 whole = true
 basis = "Edition notes; edition.jerome.de-viris-illustribus.english-richardson-npnf2-3."
+
+[[containers.constituents]]
+author = "Rufinus of Aquileia"
+title = "De benedictionibus patriarcharum"
+work_id = "work.rufinus-of-aquileia.de-benedictionibus-patriarcharum"
+whole = false
+locator = "W. H. Fremantle, the four prefatory letters, CCEL lines 42789–43004"
+basis = "The volume expressly leaves the main exposition out; it translates four transmitted letters, two written by Paulinus. Rufinus’s first reply stops before its Latin paragraph IV. https://ccel.org/ccel/s/schaff/npnf203/cache/npnf203.txt"
 
 [[containers]]
 id = "work.nicene-and-post-nicene-fathers.series-2-volume-4"
@@ -1441,6 +1449,14 @@ title = "Apologia secunda"
 work_id = "work.justin-martyr.second-apology"
 whole = true
 basis = "Segment: 'Complete translated body of the conventionally named Second Apology, chapters 1-15'."
+
+[[containers.constituents]]
+author = "Justin Martyr"
+title = "Dialogus cum Tryphone"
+work_id = "work.justin-martyr.dialogus-cum-tryphone"
+whole = true
+locator = "CCEL ANF I, physical lines 17142–24934, chapters I–CXLII and their notes."
+basis = "The chapter I–CXLII delivery begins with Dialogue of Justin, Philosopher and Martyr, with Trypho, a Jew, ends with Justin’s farewell, then its concluding endnotes. The Discourse to the Greeks follows separately. Whole describes the offered edition, which retains the known manuscript lacuna. Segment segment.justin-martyr.dialogus-cum-tryphone.ccel-web-2026-10-13.dialogue. https://ccel.org/ccel/s/schaff/anf01/cache/anf01.txt"
 
 [[containers]]
 id = "work.ante-nicene-fathers.volume-3"
@@ -66345,14 +66361,14 @@ unresolved = "Restricted conference periodical issue; its individual newsletter 
 id = "work.english-college-of-douay.douay-rheims-bible"
 manifest_sha256 = "33a0a06dd333ec0a2105e8904a7383b02cfeddcd7c3149f102704a6b95fa0dbc"
 status = "partial"
-basis = "The Gutenberg 1581 edition of this work (artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.gutenberg-text-7d10da78) distinguishes the Douay-Rheims Scripture from the accompanying annotations. The annotations from Genesis through the Second Book of Kings (2 Samuel), and those on Amos and Jonah, are separately registered under Richard Challoner."
-unresolved = "This entry identifies the annotations in the first ten books and the books of Amos and Jonah. Other books and the original-spelling appendix material are outside this review."
+basis = "The Gutenberg 1581 edition of this work (artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.gutenberg-text-7d10da78) distinguishes the Douay-Rheims Scripture from the accompanying annotations. The annotations from Genesis through the Second Book of Kings (2 Samuel), and those on Amos, Jonah, Nahum, Zephaniah and Zechariah, are separately registered under Richard Challoner."
+unresolved = "This entry identifies the annotations in the first ten books and the books of Amos, Jonah, Nahum, Zephaniah and Zechariah. Other books and the original-spelling appendix material are outside this review."
 
 [[containers.constituents]]
 author = "Richard Challoner"
 title = "Annotations to the Douay Old Testament"
 work_id = "work.richard-challoner.old-testament-annotations"
-locator = "The verse notes in Genesis through the end of the Second Book of Kings, plus Amos and Jonah, in eBook 1581. The book-specific segments identify the physical lines."
+locator = "The verse notes in Genesis through the end of the Second Book of Kings, plus Amos, Jonah, Nahum, Zephaniah and Zechariah, in eBook 1581. The book-specific segments identify the physical lines."
 basis = "The numbered verses in the original delivery and the separately numbered notes of the American edition identify these as commentary. The holder’s edition record identifies the mixed-printing electronic witness."
 
 [[containers]]
@@ -67469,6 +67485,14 @@ whole = true
 locator = "Paris, 1845, cols. 275–314 (PDF pp. 138–157). Paris, 1882, cols. 291–332 (PDF pp. 146–166)."
 basis = "The opening and final sections were checked in both physical printings. The editorial notice for De Cain et Abel follows the closing paragraph on the last page of each range."
 
+[[containers.constituents]]
+author = "Ambrose of Milan"
+title = "Hexameron"
+work_id = "work.ambrose.hexameron"
+whole = true
+locator = "1845 issue, cols. 123–274A, PDF pp. 62–137. 1882 issue, cols. 133–288D, PDF pp. 67–144. The closing doxology and Amen delimit both."
+basis = "1845 issue, cols. 123–274A, PDF pp. 62–137. 1882 issue, cols. 133–288D, PDF pp. 67–144. The closing doxology and Amen delimit both. https://archive.org/download/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_14/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_14.pdf#page=137 https://archive.org/download/patrologiaecur14mign/patrologiaecur14mign.pdf#page=144"
+
 [[containers]]
 id = "work.gaudentius-of-brescia.tractatus"
 manifest_sha256 = "f7cb041e8951b415cd0624d7c5e716e6fc9b2f2a5c08bc3423d5e33c0d47c24c"
@@ -67652,12 +67676,19 @@ whole = true
 locator = "Printed pp. 337–409. First fascicle (1896), PDF pp. 346–418; bound 1897 volume, PDF pp. 428–500."
 basis = "Work title, sigla, I.1–47 and II.1–38 in each issue. The 1897 text starts on PDF p. 430, and II starts on p. 468. artifact.ambrose.opera-csel-32-1.1897-schenkl.ia-pdf-b00db374 artifact.ambrose.opera-csel-32-1.1896-schenkl-fascicle-1.ia-pdf-34f12c93 https://archive.org/download/csel-32-1/AMBROSIUS%20CSEL%2032%2C%201%20%281897%29.pdf#page=430 https://archive.org/download/corpusscriptoru00wissgoog/corpusscriptoru00wissgoog.pdf#page=348"
 
+[[containers.constituents]]
+author = "Ambrose of Milan"
+title = "Hexameron"
+work_id = "work.ambrose.hexameron"
+whole = true
+locator = "The printed Latin begins on p. 3 and ends on p. 261. In the 1896 fascicle the work title through the explicit occupies PDF pp. 10–270. The bound 1897 volume has PDF pp. 92–352. The 1897 corrigenda on PDF p. 845 amend two readings in the work."
+basis = "The printed Latin begins on p. 3 and ends on p. 261. In the 1896 fascicle the work title through the explicit occupies PDF pp. 10–270. The bound 1897 volume has PDF pp. 92–352. The 1897 corrigenda on PDF p. 845 amend two readings in the work. https://archive.org/download/csel-32-1/AMBROSIUS%20CSEL%2032%2C%201%20%281897%29.pdf#page=92 https://archive.org/download/corpusscriptoru00wissgoog/corpusscriptoru00wissgoog.pdf#page=10"
+
 [[containers]]
 id = "work.john-j-savage.fathers-of-the-church-42"
 manifest_sha256 = "d2f89c34792cdb0868a1c3e83a078ae09c861fdddfd8cff44f4a3785547d5477"
-status = "partial"
-basis = "The original volume collects Savage’s translations of Hexameron, Paradise, and Cain and Abel. Each registered row identifies the boundaries of a translation."
-unresolved = "Constituent coverage is being checked against the three titles on the printed title page."
+status = "resolved"
+basis = "The three translations named on the 1961 title page are identified individually. Their verified segments in the complete 472-page facsimile contain The Six Days of Creation (PDF pp. 19–299), Paradise (pp. 303–372), and Cain and Abel (pp. 375–453). The volume’s introduction and notes belong to the collected edition."
 
 [[containers.constituents]]
 author = "Ambrose of Milan"
@@ -67674,3 +67705,26 @@ work_id = "work.ambrose.de-cain-et-abel"
 whole = true
 locator = "Savage’s original 1961 edition, pp. 359–437; PDF pp. 375–453."
 basis = "Complete 85-section English, Book I printed pp. 359–400 and Book II pp. 401–437. artifact.john-j-savage.fathers-of-the-church-42.1961-new-york.ia-pdf-b9adc061 https://archive.org/download/fathersofthechur027571mbp/fathersofthechur027571mbp.pdf#page=375"
+
+[[containers.constituents]]
+author = "Ambrose of Milan"
+title = "Hexameron"
+work_id = "work.ambrose.hexameron"
+whole = true
+locator = "The Six Days of Creation, printed pp. 3–283, one-based PDF pp. 19–299. All six days and 334 source sections are present."
+basis = "The Six Days of Creation, printed pp. 3–283, one-based PDF pp. 19–299. All six days and 334 source sections are present. https://archive.org/download/fathersofthechur027571mbp/fathersofthechur027571mbp.pdf#page=19"
+
+[[containers]]
+id = "work.jacques-paul-migne.patrologia-latina-volume-21"
+manifest_sha256 = "32c6abc588b248ed8fae7e07bfd41cebfe168264423e4e86baad0c9e2857ab7b"
+status = "partial"
+basis = "The work title, both general title pages and the adjacent Commentary on the Creed were checked against the physical 1878 Garnier PL 21. https://archive.org/download/patrologiaecurs24goog/patrologiaecurs24goog.pdf#page=152"
+unresolved = "The remaining works named in the volume’s contents have not been reviewed as individual constituents."
+
+[[containers.constituents]]
+author = "Rufinus of Aquileia"
+title = "De benedictionibus patriarcharum"
+work_id = "work.rufinus-of-aquileia.de-benedictionibus-patriarcharum"
+whole = true
+locator = "1878 Garnier, PL 21 cols. 295–336A, PDF pp. 152–172"
+basis = "The specific title and four letters introduce the two books; the final Benjamin paragraph precedes the new Creed title. https://archive.org/download/patrologiaecurs24goog/patrologiaecurs24goog.pdf#page=172"
