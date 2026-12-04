@@ -11,6 +11,31 @@ schema: 1
 fragment_register: src/sources/commentary/fragment-loci.yaml
 harvest_register: src/sources/commentary/book-commentary-audit.yaml
 witnesses:
+  alcuin-questions-genesis-latin:
+    author: Alcuin of York
+    title: Interrogationes et responsiones in Genesim
+    edition: Migne PL 100, Paris 1851
+    work_id: work.alcuin-of-york.interrogationes-et-responsiones-in-genesim
+    edition_id: edition.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100
+    artifact_id: artifact.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.print-checked-latin-fa18aaa5
+    language: la
+    url: https://archive.org/download/bim_early-english-books-1641-1700_1851_100/bim_early-english-books-1641-1700_1851_100.pdf#page=262
+    rights: Original medieval Latin and Migne’s 1851 and 1863 Paris typesettings are public domain in the United States
+      by publication date. https://archive.org/download/bim_early-english-books-1641-1700_1851_100/bim_early-english-books-1641-1700_1851_100.pdf#page=5
+      https://archive.org/download/patrologiaecur100mign/patrologiaecur100mign.pdf#page=7
+    tradition: Question 30 translates the two qualifiers in Greek Genesis 1:2.
+  alcuin-questions-genesis-english:
+    author: Alcuin of York
+    title: Interrogationes et responsiones in Genesim
+    edition: Wroot Press, Bereshit / In Principio (2026), Claude; passage-specific review byline
+    work_id: work.alcuin-of-york.interrogationes-et-responsiones-in-genesim
+    edition_id: edition.alcuin-of-york.interrogationes-et-responsiones-in-genesim.2026-wroot-press-bereshit
+    artifact_id: artifact.alcuin-of-york.interrogationes-et-responsiones-in-genesim.2026-wroot-press-bereshit.published-english-85b2d54a
+    language: en
+    url: https://bereshit.wrootpress.com/witnesses/alcuin-int-30/
+    rights: CC BY 4.0. Wroot Press expressly licenses its own fresh English for this edition, distinguishing it from the
+      publisher’s general terms. Each Alcuin page prints cc-by. https://bereshit.wrootpress.com/colophon/ https://creativecommons.org/licenses/by/4.0/
+    tradition: Question 30 translates the two qualifiers in Greek Genesis 1:2.
   rufinus-benedictionibus-latin:
     author: Rufinus of Aquileia
     title: De benedictionibus patriarcharum
@@ -823,6 +848,16 @@ witnesses:
 books:
   Gen:
     witnesses:
+    - id: alcuin-questions-genesis-latin
+      status: text-inspected
+      locator: Question 30
+      url: https://archive.org/download/bim_early-english-books-1641-1700_1851_100/bim_early-english-books-1641-1700_1851_100.pdf#page=262
+      evidence: Alcuin explains the two adjectives in the Septuagint describing the earth, invisible and unformed.
+    - id: alcuin-questions-genesis-english
+      status: text-inspected
+      locator: Question 30
+      url: https://bereshit.wrootpress.com/witnesses/alcuin-int-30/
+      evidence: Alcuin explains the two adjectives in the Septuagint describing the earth, invisible and unformed.
     - id: rufinus-benedictionibus-latin
       status: text-inspected
       locator: Rufinus to Paulinus, first reply, §II, 1878 PL 21 col. 299
@@ -1040,6 +1075,12 @@ books:
     held_example: passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.88
   Ex:
     witnesses:
+    - id: alcuin-questions-genesis-latin
+      status: text-inspected
+      locator: Question 169
+      url: https://archive.org/download/bim_early-english-books-1641-1700_1851_100/bim_early-english-books-1641-1700_1851_100.pdf#page=271
+      evidence: Alcuin reconciles the explicit Greek fifth generation departing from Egypt with the fourth generation returning
+        to Canaan in Genesis 15:16.
     - id: gaudentius-tractatus-latin
       status: text-inspected
       locator: Tractate IV on Exodus 12:5, PL 20 col. 867
