@@ -293,3 +293,49 @@ manifest or entrypoint was changed; only this section was added.
 - **Repository source checks.** All pass except the Claude publication inventory, which does not yet
   record this leaf or the changed edition registry files; installation updates it.
 - **Print.** No export was requested. No PDF was built or inspected.
+
+## Reviews and gates recorded by the engine
+
+These are the engine's recorded results for run `6ebc2e3cd4749e63` when installation began. Each
+SHA-256 was computed again from the run's result file. The terminal publication gates had not run.
+The scope gate and every research, study, synthesis and homily preflight passed.
+
+| Stage, iteration | Result | Findings and observations | Result SHA-256 |
+| --- | --- | --- | --- |
+| research-review 0 | CHANGES_REQUIRED | 9 blocking, 4 advisory, 2 observations | `9f8b03ce7b3d9263608c6ce31b6934a30a1330e8c9019c6d2501f518ff1f263c` |
+| research-review 1 | PASS | 3 advisory, 2 observations | `035d67b1dbb988b40ec9b2b6219a913c664e77bf8b8a235a1d411a977bb4c5a1` |
+| study-review 0 | CHANGES_REQUIRED | blocking STU-01 to STU-06; advisory STU-07 to STU-15 | `d55a4c7875844c6ec5b3a3bf87b796a04b19a17ff3daa0fb5e3268933750384d` |
+| study-review 1 | CHANGES_REQUIRED | blocking STU-16, STU-17; advisory STU-18 to STU-25 | `250f59ddede9f2245c96d530bb22f9cba47ea98c4069228d1f6773a0e260e91b` |
+| study-review 2 | PASS | advisory STU-26 to STU-29 | `74f4b8b9d94a091bf8f6c051eb9d33dd820dbbffab6df72b0e0656d6a0aadfb2` |
+| synthesis-review 0 | CHANGES_REQUIRED | blocking SYN-01 to SYN-03; advisory SYN-04 to SYN-07 | `c438240898ab5b26ae85b21501bee61c692abbdea538a1e172c059017a017547` |
+| synthesis-review 1 | PASS | advisory SYN-08 to SYN-12 | `b18f8be38a24771105cecb632631dd9afa47246848b65fc0347be56c203dd49f` |
+| homily-review 0 | CHANGES_REQUIRED | blocking HOM-01 to HOM-03; advisory HOM-04 to HOM-06 | `87dbffc88df26ed45404496547f5b7293585dbc143288419da6886fda0e3e5da` |
+| homily-review 1 | PASS | advisory HOM-07 to HOM-09 | `62b97c52e5a0ae64109ee32f458faba025c906977fed142689b3acc1aa75828c` |
+| build-artifacts 0 | PASS | none | `acf6107b8985c3c6f57a0f98d6a9bd4eaf33b98df97cb4dfb8ade3a827dc610f` |
+| artifact-gates 0 | PASS | none | `97af5c9c6c70bfc4459030f6b4c4d3ef1c5d44f458a9759ff4ab5fcbb5607d3c` |
+| generate-web 0 | PASS | none | `9e8469f697941ef7fe6450284438bd587988ff1f950d45556a994ccd1de42e92` |
+| web-review 0 | PASS | advisory WEB-01, WEB-02; 1 observation | `da123b5ce703ee5826b74cc0164922a7190e58954f86891ac952a2fce8c5da71` |
+
+WEB-01 and the web review's observation concern the shared chronology generator. The advisories and
+observations of the passing reviews are in `evaluations/blocking-findings-v1.toml`.
+
+## Install-publication, iteration 0
+
+Recorded 4 December 2026 in the same run by `claude-opus-5-5` in a fresh Claude Code harness
+subagent (dispatched reasoning effort high). No finding was forwarded. No prose, evidence record,
+component manifest or entrypoint was changed.
+
+- **Review closure.** The research, study, synthesis, homily and web seals, computed again with the
+  pipeline's own commands, equal those of the accepted reviews.
+- **Web conversion.** A new conversion of the study is byte-identical to the reviewed one, SHA-256
+  `987da597e6abda4bfb74d8044de8ba0ad0c3c393adb3319f64f6c1426fff7624`.
+- **Release records.** One for each output (study, `-synthesis`, `-homily`), status `alpha`, under the
+  standing `perpetual-public-repository-2026` authorization.
+- **Catalog.** The Claude cell of the Third Sunday of Advent row in `library/novus-ordo-liturgy.md`
+  links the three Year B web readers, and the page has this provider's marker. No PDF is linked.
+- **Web inspection.** `web-edition.toml` records web-review 0 as the study reader's inspection. The
+  synthesis and homily readers are converter-verified only.
+- **Checks.** The publication-phase source check with every presentation contract, the web
+  declaration check, the conversion check of the three readers and the content schema check pass.
+- This record was closed before the source inventory, the browser products and the release bindings
+  were refreshed, because the leaf's files are inputs to them.
