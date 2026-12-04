@@ -1,5 +1,5 @@
 {
- "generation_commit": "619950984f59cf9114947a047d49dc9e46f7c56a",
+ "generation_commit": "18fa2d4d556267effe1b7d24cbe7bccb25e026c0",
  "readers": {
   "claude/articles/canon-law/clerical-celibacy-chastity-and-continence": {
    "canonical": "articles/canon-law/clerical-celibacy-chastity-and-continence",
@@ -4598,6 +4598,156 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "Second Sunday of Advent, Year B: A Concise Study of the Proper in the Roman Missal, Third Edition"
+  },
+  "claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-12-04",
+    "inspected_by": "Anthropic Claude (claude-opus-5-5): proper-study v20 run 6ebc2e3cd4749e63 independent web-review iteration 0",
+    "inspection": "Reconverted the leaf with tools/web-edition into scratch and reproduced the reviewed bytes; read the whole Markdown; a scripted comparison found the text of all ten section files present and in order, with 226 of 226 italic spans matching; rendered it with the site's own renderer and checked the one H1, 11 H2 and 43 H3 headings, the 12 proper-* appointed-text anchors, the three four-senses lists, the four tables, the absence of duplicate ids, broken internal links and stray TeX or Markdown; checked the Scripture quotations against the registered Douay-Rheims and every patristic Latin quotation of four or more words against retained text; and viewed a local preview with the site's CSS and a hand-built reader context in headless Chromium at 1280 and 390 px, looking at 7 of 22 desktop segments and 12 of 31 phone segments (conversion SHA-256 987da597e6abda4bfb74d8044de8ba0ad0c3c393adb3319f64f6c1426fff7624). The published page, the sealed browser-products reader context, the Generate PDF action, the synthesis and homily readers and all PDFs were outside this inspection.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-03",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/generation-metadata.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/main.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b",
+   "edition": "main",
+   "entrypoint": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b",
+   "kind": "proper-postconciliar",
+   "provider": "claude",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Third Sunday of Advent, Year B: A Study of the Proper in the Roman Missal, Third Edition"
+  },
+  "claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b-homily": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-12-04",
+    "inspected_by": "Anthropic Claude (claude-opus-5-5): proper-study v20 run 6ebc2e3cd4749e63 independent web-review iteration 0",
+    "inspection": "Reconverted the leaf with tools/web-edition into scratch and reproduced the reviewed bytes; read the whole Markdown; a scripted comparison found the text of all ten section files present and in order, with 226 of 226 italic spans matching; rendered it with the site's own renderer and checked the one H1, 11 H2 and 43 H3 headings, the 12 proper-* appointed-text anchors, the three four-senses lists, the four tables, the absence of duplicate ids, broken internal links and stray TeX or Markdown; checked the Scripture quotations against the registered Douay-Rheims and every patristic Latin quotation of four or more words against retained text; and viewed a local preview with the site's CSS and a hand-built reader context in headless Chromium at 1280 and 390 px, looking at 7 of 22 desktop segments and 12 of 31 phone segments (conversion SHA-256 987da597e6abda4bfb74d8044de8ba0ad0c3c393adb3319f64f6c1426fff7624). The published page, the sealed browser-products reader context, the Generate PDF action, the synthesis and homily readers and all PDFs were outside this inspection.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-03",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/generation-metadata.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/homily.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b-homily",
+   "edition": "homily",
+   "entrypoint": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b-homily",
+   "kind": "proper-postconciliar",
+   "provider": "claude",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Third Sunday of Advent, Year B: The Robe We Were Given"
+  },
+  "claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b-synthesis": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-12-04",
+    "inspected_by": "Anthropic Claude (claude-opus-5-5): proper-study v20 run 6ebc2e3cd4749e63 independent web-review iteration 0",
+    "inspection": "Reconverted the leaf with tools/web-edition into scratch and reproduced the reviewed bytes; read the whole Markdown; a scripted comparison found the text of all ten section files present and in order, with 226 of 226 italic spans matching; rendered it with the site's own renderer and checked the one H1, 11 H2 and 43 H3 headings, the 12 proper-* appointed-text anchors, the three four-senses lists, the four tables, the absence of duplicate ids, broken internal links and stray TeX or Markdown; checked the Scripture quotations against the registered Douay-Rheims and every patristic Latin quotation of four or more words against retained text; and viewed a local preview with the site's CSS and a hand-built reader context in headless Chromium at 1280 and 390 px, looking at 7 of 22 desktop segments and 12 of 31 phone segments (conversion SHA-256 987da597e6abda4bfb74d8044de8ba0ad0c3c393adb3319f64f6c1426fff7624). The published page, the sealed browser-products reader context, the Generate PDF action, the synthesis and homily readers and all PDFs were outside this inspection.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-03",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/generation-metadata.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/proper-components.toml",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b-synthesis",
+   "kind": "proper-postconciliar",
+   "provider": "claude",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Third Sunday of Advent, Year B: A Concise Study of the Proper in the Roman Missal, Third Edition"
   },
   "claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s42-sixteenth-sunday-in-ordinary-time-year-a": {
    "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s42-sixteenth-sunday-in-ordinary-time-year-a",
