@@ -12,7 +12,8 @@ Last reconciled: 2026-12-03.
 <!-- promised-deliverable: claude-showcase-publications-2026-12-03 -->
 
 On 2026-12-03 the maintainer asked for the whole recommended list of Claude
-work, carried out in parallel. **In progress; nothing here is published.**
+work, carried out in parallel. **Finished and reviewed on the local branch
+`lane/claude-angels-web`. Nothing here is pushed or published.**
 
 | Work | Kind | Leaf |
 | --- | --- | --- |
@@ -27,11 +28,21 @@ The request first named a multi-page web edition of *The Angels*. That rested on
 a stale record: the single-page reader was already live, by the maintainer's
 decision of 4 November, and only its catalog link was missing.
 
-The work is on `feature/triptych/docs`. The request did not include pushing,
-merging to `main` or deployment. A comparison of the prayers of the two Missals
-is excluded, because the repository holds the text of only 69 of about 500
-postconciliar Collects. The Claude Third Sunday of Advent is being produced
-separately and is not part of this deliverable.
+Independent reviewers passed all eight works. For *The Virtues*, each of the two
+last reviewers passed a half on condition of one more change, which was made in
+the reviewer's words. Each leaf's `research/` directory holds its reviews. All
+eight PDFs compile, with no text past a margin, and the whole site builds and
+passes `tools/public-alpha verify --deployment-target github-pages`.
+
+The branch descends from `feature/triptych/docs`, which has not been moved to it.
+The request did not include pushing, merging to `main` or deployment.
+`make check-sources` still fails on the Gemini inventory, as it does on `main`: four
+files under `src/gemini/theology/mariology/magnificat-icon/` have no owner.
+
+A comparison of the prayers of the two Missals is excluded, because the
+repository holds the text of only 69 of about 500 postconciliar Collects. The
+Claude Third Sunday of Advent is being produced separately and is not part of
+this deliverable.
 
 ## GPT U.S. Third Sunday of Advent, Year B, 13 December 2026
 

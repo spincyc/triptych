@@ -4,25 +4,37 @@ schema_version = 1
 id = "claude-showcase-publications-2026-12-03"
 owner = "PROJECT-WORK.md"
 promise = "Rewrite the Claude Creature Before God trilogy, its two companion essays and the life of Saint Thomas Aquinas; write new Claude studies of the prayers of the 1962 Missal and of the virtues; and give the Claude angelology treatise a multi-page web edition, on the workspace branch."
-state = "in_progress"
+state = "candidate"
 
   [[deliverables.requirements]]
   id = "claude-showcase-creature-trilogy"
   criterion = "The three Claude parts of The Creature Before God are rewritten from sources read at their loci, pass an independent blind cold review after remediation, and pass their schema, source and reader-edition gates."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  evidence = [
+    "PROJECT-WORK.md",
+    "src/claude/articles/faith/ontological-vertigo/research/cold-review.md",
+    "src/claude/articles/faith/the-due-return/research/cold-review.md",
+    "src/claude/articles/faith/at-the-end-of-every-why/research/cold-review.md",
+  ]
 
   [[deliverables.requirements]]
   id = "claude-showcase-creature-companions"
   criterion = "Against the Instrumentalists and In Defense of the Particular are rewritten to the same standard and pass an independent blind cold review and the same gates."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  evidence = [
+    "PROJECT-WORK.md",
+    "src/claude/articles/faith/against-the-instrumentalists/research/cold-review.md",
+    "src/claude/articles/faith/in-defense-of-the-particular/research/cold-review.md",
+  ]
 
   [[deliverables.requirements]]
   id = "claude-showcase-missal-prayers"
   criterion = "articles/faith/what-the-church-asks studies the orations of the 1962 Missal across the year from the tracked Latin text, with every count reproducible from a recorded method, and passes an independent blind cold review and the same gates."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  evidence = [
+    "PROJECT-WORK.md",
+    "src/claude/articles/faith/what-the-church-asks/research/cold-review.md",
+  ]
 
   [[deliverables.requirements]]
   id = "claude-showcase-angels-web"
@@ -44,14 +56,26 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "claude-showcase-aquinas-life"
   criterion = "biographies/saint-thomas-aquinas is rewritten under the biographies profile and passes an independent blind cold review and the same gates."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  evidence = [
+    "PROJECT-WORK.md",
+    "src/claude/biographies/saint-thomas-aquinas/research/cold-review.md",
+  ]
 
   [[deliverables.requirements]]
   id = "claude-showcase-virtues"
   criterion = "theology/virtues exists for Claude with the records its profile requires, covers the controlling inventory, and passes an independent blind cold review and the same gates."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  evidence = [
+    "PROJECT-WORK.md",
+    "src/claude/theology/virtues/research/cold-review-1.md",
+    "src/claude/theology/virtues/research/cold-review-2.md",
+    "src/claude/theology/virtues/research/cold-review-3.md",
+    "src/claude/theology/virtues/research/cold-review-4.md",
+    "src/claude/theology/virtues/research/cold-review-5.md",
+    "src/claude/theology/virtues/research/cold-review-6.md",
+    "src/claude/theology/virtues/research/cold-review-7.md",
+  ]
 
 [[deliverables]]
 id = "gpt-pc-s03-b-2026-12-13"
