@@ -1082,3 +1082,68 @@ review_sha256 = "5685284429327ffbd09d08634fae2ab15e4c8f68900af65e03191fc15efd157
 [expressions.bindings]
 "35" = ["passage.john-chrysostom.homilies-on-acts.1889-oxford-walker-sheppard-browne.35"]
 "43" = ["passage.john-chrysostom.homilies-on-acts.1889-oxford-walker-sheppard-browne.43"]
+
+[[expressions]]
+work_id = "work.theodoret-of-cyrus.interpretatio-epistolae-ad-romanos"
+edition_id = "edition.theodoret-of-cyrus.interpretatio-epistolae-ad-romanos.1839-1840-christian-remembrancer"
+artifact_id = "artifact.theodoret-of-cyrus.interpretatio-epistolae-ad-romanos.1839-1840-christian-remembrancer.complete-commentary-c6dbdc29"
+sha256 = "c6dbdc29291cb547dc326f3ffd1dc84726d28bfc4bbfbf9b293bc9b885a953d1"
+role = "english-translation"
+basis = "Complete English Argument and chapters 1–16. The five books end at chapters 3, 6, 8, 11 and 16. Full positive primary coverage includes all 433 Clementine verses; the doxology of 16:25–27 occurs in chapter 14. Additional edges identify positively interpreted passages."
+unit_basis = "Separately headed Argument plus sixteen chapter divisions of the English within books I–V."
+units = ["argument", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16"]
+reviewed = ["argument", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16"]
+segment_id = "segment.theodoret-of-cyrus.interpretatio-epistolae-ad-romanos.1839-1840-christian-remembrancer.complete-romans"
+review_sha256 = "424ccafff0f9c83b2db80974cd0296ec4bdeca3edfd41739a90465be02eb97f1"
+[expressions.bindings]
+"argument" = ["passage.theodoret-of-cyrus.interpretatio-epistolae-ad-romanos.1839-1840-christian-remembrancer.argument"]
+"1" = ["passage.theodoret-of-cyrus.interpretatio-epistolae-ad-romanos.1839-1840-christian-remembrancer.chapter-01"]
+"2" = ["passage.theodoret-of-cyrus.interpretatio-epistolae-ad-romanos.1839-1840-christian-remembrancer.chapter-02"]
+"3" = ["passage.theodoret-of-cyrus.interpretatio-epistolae-ad-romanos.1839-1840-christian-remembrancer.chapter-03"]
+"4" = ["passage.theodoret-of-cyrus.interpretatio-epistolae-ad-romanos.1839-1840-christian-remembrancer.chapter-04"]
+"5" = ["passage.theodoret-of-cyrus.interpretatio-epistolae-ad-romanos.1839-1840-christian-remembrancer.chapter-05"]
+"6" = ["passage.theodoret-of-cyrus.interpretatio-epistolae-ad-romanos.1839-1840-christian-remembrancer.chapter-06"]
+"7" = ["passage.theodoret-of-cyrus.interpretatio-epistolae-ad-romanos.1839-1840-christian-remembrancer.chapter-07"]
+"8" = ["passage.theodoret-of-cyrus.interpretatio-epistolae-ad-romanos.1839-1840-christian-remembrancer.chapter-08"]
+"9" = ["passage.theodoret-of-cyrus.interpretatio-epistolae-ad-romanos.1839-1840-christian-remembrancer.chapter-09"]
+"10" = ["passage.theodoret-of-cyrus.interpretatio-epistolae-ad-romanos.1839-1840-christian-remembrancer.chapter-10"]
+"11" = ["passage.theodoret-of-cyrus.interpretatio-epistolae-ad-romanos.1839-1840-christian-remembrancer.chapter-11"]
+"12" = ["passage.theodoret-of-cyrus.interpretatio-epistolae-ad-romanos.1839-1840-christian-remembrancer.chapter-12"]
+"13" = ["passage.theodoret-of-cyrus.interpretatio-epistolae-ad-romanos.1839-1840-christian-remembrancer.chapter-13"]
+"14" = ["passage.theodoret-of-cyrus.interpretatio-epistolae-ad-romanos.1839-1840-christian-remembrancer.chapter-14"]
+"15" = ["passage.theodoret-of-cyrus.interpretatio-epistolae-ad-romanos.1839-1840-christian-remembrancer.chapter-15"]
+"16" = ["passage.theodoret-of-cyrus.interpretatio-epistolae-ad-romanos.1839-1840-christian-remembrancer.chapter-16"]
+
+[[expressions]]
+work_id = "work.theodoret-of-cyrus.interpretatio-epistolae-ad-romanos"
+edition_id = "edition.theodoret-of-cyrus.interpretatio-epistolae-ad-romanos.1864-migne-pg82-paris"
+artifact_id = "artifact.theodoret-of-cyrus.interpretatio-epistolae-ad-romanos.1864-migne-pg82-paris.complete-romans-ocr-2fb40278"
+sha256 = "2fb40278651b678feec547d5fedf45b987e0f084a50502d1bb1977d05abeba82"
+role = "original"
+basis = "Whole Greek Romans text with the parallel Latin in the bound mixed-column PG 82 OCR. The printed commentary has an argument and five books. Original wording must be collated to the facsimile before release."
+unit_basis = "Argument plus the five books of the print."
+units = ["argument", "I", "II", "III", "IV", "V"]
+reviewed = []
+
+[[expressions]]
+work_id = "work.john-chrysostom.homilies-on-romans"
+edition_id = "edition.john-chrysostom.homilies-on-romans.ccel-web-2026-09-17"
+artifact_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-11.ccel-web-2026-09-17.ccel-text-8bdb50c6"
+sha256 = "8bdb50c6fd132a9558cbd16808ae05000ddcc7059cfd6c1d282f4f734e539c15"
+role = "english-translation"
+basis = "The English native Argument at 31182 is followed by the complete series I–XXXII and the final notes. The original translator was J. B. Morris. W. H. Simcox revised the translation against Field’s Greek text; George B. Stevens revised the NPNF edition. The previously registered individual excerpts are shorter than entire homilies."
+unit_basis = "The Greek hypothesis or English Argument and thirty-two independently numbered homilies."
+units = ["argument", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "31", "32"]
+reviewed = []
+segment_id = "segment.john-chrysostom.homilies-on-romans.ccel-web-2026-09-17.complete-homilies"
+
+[[expressions]]
+work_id = "work.john-chrysostom.homilies-on-romans"
+edition_id = "edition.john-chrysostom.homilies-on-romans.2006-aegean-digital-patrology"
+artifact_id = "artifact.john-chrysostom.homilies-on-romans.2006-aegean-digital-patrology.complete-greek-pdf-427fcd09"
+sha256 = "427fcd091637ac5994e0da4ec9b6532d40125e8cc31adabae64d0fe5bc4c37dd"
+role = "original"
+basis = "The exact registered 235-page University of the Aegean digital Greek PDF was retrieved from its source and hashed. The title, native hypothesis, thirty-two consecutive Greek homily headings and final doxology are present. This receipt records collection acquisition separately from verse-level collation."
+unit_basis = "The Greek hypothesis or English Argument and thirty-two independently numbered homilies."
+units = ["argument", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "31", "32"]
+reviewed = []
