@@ -11,7 +11,7 @@ Last reconciled: 2026-12-03.
 
 <!-- promised-deliverable: claude-pc-s03-advent-year-b-2026-12-13 -->
 
-**Accepted and archived; publication to `main` pending.** On 2026-12-03 the
+**Complete and verified live.** On 2026-12-03 the
 maintainer asked for the Claude Novus Ordo proper-study documents for the Third
 Sunday of Advent, with publication to `main` on completion.
 
@@ -39,6 +39,14 @@ The web review passed on its first try.
 | `7f6b1ca48b` | the leaf; edition stamp `2026-12-04T07:22:44Z` |
 | `89aed13557` | the web receipt |
 | `091adce111` | installation: the Third Sunday row's Claude cell, three release records, products re-recorded, 107 binding paths refreshed |
+
+`main` took the work as a fast-forward to `6fe63f898e` after every deployment
+gate passed locally, and the Pages run deployed that commit
+([47330917576](https://github.com/spincyc/triptych/actions/runs/47330917576)).
+The live study, concise study and homily readers, their three print pages, the
+Novus Ordo catalog and the GPT reader of this Sunday match the local build byte
+for byte, and the publication manifest is equal as JSON. Native print compiled
+the study at 24 pages, the concise study at 10 and the homily at 3.
 
 Advisories stand. HOM-08 comes first in a revision: the homily's closing
 encouragement could be heard as an invitation to receive Communion before
