@@ -11,7 +11,7 @@ Last reconciled: 2026-12-03.
 
 <!-- promised-deliverable: gemini-wave-4-showcase-and-cleopas-2026-12-03 -->
 
-**Reconciled with `origin/main` (`976ebf3fad`), locally verified across all deploy gates, and authorized for push to `origin/main`.**
+**Reconciled with `origin/main` (`64122a8c29`), locally verified across all deploy gates, and authorized for push to `origin/main`.**
 Gemini expanded from 41 to 56 publications with 15 new independently authored,
 blind-reader cold-reviewed, remediated, and sign-off certified (`PASS`) leaves
 across 10 parallel authoring lanes:
@@ -67,6 +67,132 @@ local deploy gates (`check-corpus-index`, `check-release-bindings`,
 `check-deployment-sources`, `public-site`, `public-alpha verify --deployment-target github-pages`,
 and `check-promised-deliverables`) passed over the merged tree before pushing
 to `origin/main`.
+
+## Whole-Bible Catena collection, from 3 December 2026
+
+<!-- promised-deliverable: whole-bible-catena-collection -->
+
+The collection covers the 73 books of the Catholic Bible in canonical order.
+Its agreed scope includes registered leads and eligible works found in a
+documented search of each book. Record catalogue, query, date and search
+limits. The opening revision `f82c8f4ce3` had 2,838 distinct fragments in
+48 books. The book and chapter harvests supply leads for the current pass.
+
+Use the [73-book collection register](docs/catena-collection.md), [collection procedure](src/sources/commentary/README.md#whole-bible-collection),
+[edition and unit reviews](src/sources/inventories/catena-whole-work-reviews-v1.toml)
+and [book coverage table](docs/septuagint-index.md). Run
+`tools/tpt commentary-work-index queue --book Gen` for the Genesis queue.
+The work-specific view reports complete source holdings, verified sections,
+areas awaiting collation and translation findings independently.
+
+| Work | Edition reviewed | Evidence and next action |
+| --- | --- | --- |
+| Bede, *Thirty Questions on Kings* | Giles, 1844, pp. 232–261 | Complete Latin letter and all 30 questions through *Amen*. The questions carry 72 discrete Scripture ranges. The English translation has its own recorded acquisition limit. |
+| Ambrose, *De patriarchis* | Schenkl, CSEL 32.2, pp. 125–160, via the Leipzig edition | All 59 sections in 12 chapters checked against the printing. Their 170 ranges reach 22 books. All 59 sections now have individually aligned Sophia Scriptura English passages. McHugh’s separate translation has a recorded reuse limit. |
+| Ambrose, *De Ioseph* | Schenkl, CSEL 32.2, pp. 73–122, via the Leipzig edition | All 85 sections in 14 chapters held. The proem has its own disposition. The remaining 84 sections have 221 Scripture ranges across 26 books, including Philemon. The print volume also holds *De patriarchis*. The complete Sophia Scriptura English has 84 paired exegetical passages and a reviewed proem. A marginal E in §9 was removed from the Latin reading text after collation. McHugh’s separate English edition is in copyright. |
+| Augustine, *De Genesi ad litteram imperfectus liber* | Isabella Image, revision 4, 2020 | All 63 printed section labels accounted for, including four prefatory units. The remaining 59 labels map to 46 reader passages. |
+| Augustine, same work in Latin | Zycha, CSEL 28.1, pp. 457–503, and Leipzig TEI | All 16 Latin chapters checked against Harvard and Getty copies. One prefatory chapter and fifteen exegetical chapters are accounted for. The [concordance](src/sources/works/augustine/de-genesi-ad-litteram-imperfectus-liber/editions/zycha-csel-28-1-leipzig-2014/artifacts/zycha-image-concordance-df1db748/concordance.toml) maps the 63 print paragraphs to the English sections. |
+| Augustine, *Locutionum in Heptateuchum libri septem* | Zycha, CSEL 28.1, pp. 505–629, and the complete 2014 Leipzig TEI | The opening notice and 735 numbered observations are accounted for. Of these 736 units, 677 expound 792 discrete Clementine ranges, 54 contain an opening notice or an unglossed lemma, and five expound an independently verified Greek reading. The [native verse links](src/sources/commentary/septuagint-native-fragments.yaml) preserve the Greek row, textual layer and print page. Lienhard’s published English translation has a recorded rights limit. |
+| John Chrysostom, *Eight Sermons on Genesis* | PG 54, cols. 581–620, checked against the Greek facsimile and Migne Reading Room | All 24 divisions of the eight-sermon series have Greek texts and a separately credited provisional English translation. The ninth sermon in the carrier has its own series boundary. |
+| Ambrose, *De mysteriis* | PL 16, cols. 405–426 and NPNF II.10, pp. 317–325 | Each language has 59 reviewed sections. In each edition 53 sections explain Scripture and six have individual dispositions. Their 115 distinct section-to-passage links reach 24 books. |
+| Ambrose, *De Noe* | Schenkl, CSEL 32.1, pp. 413–497 and Sophia Scriptura’s English | All 128 sections are accounted for in both languages, including 18 corrected section boundaries. The 123 exegetical sections in each edition have 253 distinct section-to-passage links in 26 books, including 157 in Genesis. |
+| Severian of Gabala, six creation homilies | Patristic Text Archive Greek and Sophia Scriptura English | All 49 Greek divisions and all 42 published English groups are mapped. The six Sophia links identify the omissions against Greek. Pearse’s independent English of the first homily retains its complete-work link for that homily. |
+| Ambrose, *De Tobia* | Schenkl, CSEL 32.2, pp. 519–573, and Sophia Scriptura English | Each language has 93 reviewed units. Sixty-nine expound Scripture and 24 have individual dispositions. The 151 distinct section-to-passage links reach 30 books. The English omits a sentence in §43 and the Latin printing marks a lacuna in §61. |
+| Augustine, *Quaestiones in Heptateuchum* | Zycha, CSEL 28.2 (1895), pp. 3–506, and the Leipzig TEI | The preface and all 652 numbered Latin questions across seven books were checked against the Harvard and Getty copies. Sophia Scriptura supplies four complete English questions. Lienhard’s translation of the whole work has a recorded reuse limit. The intake adds 549 Latin and four English passages with 907 canonical Scripture ranges. Seventeen additional Latin passages have checked Greek-only addresses, including an apparatus reading in Judges. |
+
+After the seven books of Augustine’s *Questions*, coverage reached 4,964 distinct canonical fragments across 62 books. The Septuagint register now also holds 22 passages with native Greek addresses.
+
+With the bilingual *De Tobia* corpus, 4,411 distinct fragments reach 62 books. The Severian and Ambrose translations at the previous checkpoint added 149 fragments. Source-level coverage reached 4,273 distinct fragments across 60 books. At the preceding checkpoint, coverage reached 4,124 distinct fragments across 60 books after these three works. The six complete language editions added 400 fragments. Before this addition, coverage stood at 3,724 distinct fragments across 54 books in the Clementine index. The five Greek-only observations are tracked separately. Before *Locutiones* was added, the count was 3,047 fragments across 53 books. All seven books of the Latin work were checked against the 1894 printing. [Perseus edition record](https://catalog.perseus.org/catalog/urn%3Acts%3AlatinLit%3Astoa0040.stoa070.opp-lat1).
+
+The [Genesis catalogue review](src/sources/commentary/acquisitions/2026-12-03-genesis-catalogues.json)
+accounts for the 92 previously queued Genesis identities and adds six leads,
+including Chrysostom’s eight early sermons. The two works of disputed
+authorship retain their own attribution review.
+The [Exodus catalogue review](src/sources/commentary/acquisitions/2026-12-03-exodus-catalogues.json) examines the 63 prior leads and locates five further works for Exodus. The catalogue evidence for Melito’s *Peri Pascha* joins the existing record.
+
+The following searches recorded each previously queued work and distinguished new book associations from corroborating evidence for existing ones.
+
+| Book and catalogue search | Previously queued works | New works for this book | Existing works corroborated |
+| --- | ---: | ---: | ---: |
+| [Leviticus](src/sources/commentary/acquisitions/2026-12-03-leviticus-catalogues.json) | 75 | 4 | 2 |
+| [Numbers](src/sources/commentary/acquisitions/2026-12-03-numbers-catalogues.json) | 67 | 5 | 1 |
+| [Deuteronomy](src/sources/commentary/acquisitions/2026-12-03-deuteronomy-catalogues.json) | 79 | 6 | 1 |
+| [Joshua](src/sources/commentary/acquisitions/2026-12-03-joshua-catalogues.json) | 63 | 6 | 3 |
+| [Judges](src/sources/commentary/acquisitions/2026-12-03-judges-catalogues.json) | 74 | 3 | 3 |
+| [Ruth](src/sources/commentary/acquisitions/2026-12-03-ruth-catalogues.json) | 60 | 7 | 2 |
+| [1 Samuel](src/sources/commentary/acquisitions/2026-12-03-1-samuel-catalogues.json) | 72 | 3 | 8 |
+| [2 Samuel](src/sources/commentary/acquisitions/2026-12-03-2-samuel-catalogues.json) | 69 | 6 | 3 |
+
+Verify accumulated changes in both readers before recording a reader release.
+
+## Joshua through 2 Samuel, 3 December 2026
+
+<!-- promised-deliverable: historical-books-catena-2026-12-03 -->
+
+All 104 chapters from Joshua through 2 Samuel were inspected for Challoner’s
+annotations. The Gutenberg witness has 153 note paragraphs, containing 165
+distinct notes. The separate American numbering and a printed edition establish
+the divisions, including the Judges 19:16 annotation embedded under 19:10.
+Augustine’s *Quaestiones in Heptateuchum* VI.1–12 and VII.1–16 supply 28
+Latin questions on Joshua and Judges. Ambrose’s *Expositio evangelii secundum
+Lucam* III.30–35 interprets all four chapters of Ruth. The English excerpt of
+III.30 in the Oxford *Catena Aurea* has a separate record identifying its translator.
+
+Bede’s *Thirty Questions on the Book of Kings* supplies eleven complete Latin
+replies from Giles’s 1844 volume VIII, pp. 233–241 and 259–261. Questions
+1–6 address 1 Samuel and 7–10 address 2 Samuel. Question 30 also addresses
+the Philistine ban on smiths in 1 Samuel 13:19 while expounding the deportation
+of craftsmen in 2 Kings 24:14. The 1999 English translation by W. Trent Foley
+is recorded in the translation register.
+
+The 211 new passages take the Catena to 2,838 fragments across 48 books.
+Joshua has 48 fragments, Judges 64, Ruth 11, 1 Samuel 67 and 2 Samuel 43.
+The new passages have 283 passage-to-chapter links. Each passage is counted
+once in each chapter it interprets.
+[Book counts and witnesses](docs/septuagint-index.md) ·
+[Verse cross-references](src/sources/commentary/fragment-loci.yaml)
+
+Source validation and all 183 Catena regression tests passed. The sealed
+release contains 33,108 files in 13 products. All 211 new passage texts and
+283 chapter memberships matched their source records, and 3,387 verse checks
+across 117 chapters confirmed the passages’ inclusion or absence. Chromium
+and Lectern each passed the same 66 verse and language checks and opened
+28 passage bodies, including the linked English excerpt of Ambrose III.30.
+The indexed reader covers 91,315 files and 62,568 source records. The work
+is committed locally on `feature/catena`.
+
+## Pentateuch commentary, 3 December 2026
+
+<!-- promised-deliverable: pentateuch-catena-2026-12-03 -->
+
+The five books gained 325 distinct commentary passages. The Latin holdings
+are 73 complete numbered questions from Augustine’s *Quaestiones in
+Heptateuchum*, collated with Joseph Zycha’s 1895 printing. The selection is
+I.1–15, II.1–17, III.4–6 and 10–19, IV.3–15, and V.1–8 and 16–22.
+Question V.20 compares the Greek and Hebrew-based renderings of the
+third-year tithe in Deuteronomy 14:28–29.
+
+The 252 English notes are Richard Challoner’s annotations to the
+Pentateuch in the registered Gutenberg witness. Each of its 246 note
+paragraphs was checked against the separately numbered American notes in
+120 chapters. Five paragraphs contain eleven separately headed annotations.
+The verse links distinguish the passage under discussion from a passing citation.
+For example, Challoner compares the bed and the staff in Genesis 47:31 and
+Hebrews 11:21. The two works have independent authorship and edition records.
+[Augustine’s editions](src/sources/works/augustine/quaestiones-in-heptateuchum/) ·
+[Challoner’s annotations](src/sources/works/richard-challoner/old-testament-annotations/) ·
+[Book counts and witnesses](docs/septuagint-index.md)
+
+The integrated Catena has 2,627 distinct fragments across 39 books.
+Genesis has 1,606, Exodus 76, Leviticus 42, Numbers 59 and Deuteronomy 54.
+A fragment is counted once in each book it interprets.
+
+The source checks passed. Independent builds agreed across 32,593 files
+in 13 products. Verification compared all 325 new bodies and all 373
+chapter memberships with the registered records. Chromium and Lectern
+each passed 53 verse and language checks, including the gaps between
+distinct verse ranges. The indexed reader covers 91,081 files and
+62,338 source records. The holdings are committed locally on `feature/catena`.
 
 ## GPT U.S. Fourth Sunday of Advent, Year B, 20 December 2026
 

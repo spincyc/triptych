@@ -1,0 +1,20 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.john-chrysostom.sermones-in-genesim-octo.2026-migne-reading-room-pg54-greek.sermons-1-8-ae098f2c"
+edition_id = "edition.john-chrysostom.sermones-in-genesim-octo.2026-migne-reading-room-pg54-greek"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "John Chrysostom’s ancient Greek and Bernard de Montfaucon’s text as printed by J.-P. Migne in 1859 are public domain in the United States. The Migne Reading Room explicitly designates its Greek and Latin texts public domain, separately licensing its 2026 English translation. https://www.mignereadingroom.org/about.html"
+source_url = "https://www.mignereadingroom.org/PG/54/mt/migne_581/"
+provenance = "The incipits and explicits were compared at all 24 boundaries in the two independent Greek deliveries and the 1859 printing. The original-language reading copy uses the Migne Reading Room Greek as its digital base. The separate English reading copy uses the English blocks published alongside that Greek. PDF page references in the passages refer to artifact.jacques-paul-migne.patrologia-graeca-volume-54.1859-paris.commons-pdf-f3aa4719; digital reference pages refer to artifact.john-chrysostom.in-genesim-nine-sermon-collection.2006-aegean.greek-pdf-5536d89a."
+retrieved = "2026-12-03"
+sha256 = "ae098f2c5009cbf8e39dc1eff3e286c761af921824fd403efb028993c2ab1a19"
+byte_size = 214022
+indexable = true
+derived_from = "artifact.john-chrysostom.sermones-in-genesim-octo.2026-migne-reading-room-pg54-greek.source-column-blocks-14186345"
+transformation = "Join the selected blocks in the publisher’s order. Include each printed sermon title with §1. Put each numbered body section on one UTF-8 line and use the passage locus for its section number. Check the Greek against the printed page and the second, separately licensed 2006 witness. Restore split column-end words, distinguish ἀρχὴν from the Web transcription’s ἀργὴν (4.1), and correct OCR in §§7.4–8.2 against the print. Preserve the print readings εὗρεν (5.2) and γεμούσης (5.4). The original delivery remains intact."
+rights_jurisdiction = "United States"
+encoding = "utf-8"
+path = "src/sources/works/john-chrysostom/sermones-in-genesim-octo/editions/2026-migne-reading-room-pg54-greek/artifacts/sermons-1-8-ae098f2c/eight-sermons-greek.txt"

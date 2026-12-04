@@ -76,6 +76,39 @@ bound: >-
   Fathers, Giles's Bede and Dods's Augustine, read volume by volume.
 
 absences:
+- work_id: work.augustine.locutiones-in-heptateuchum
+  language: en
+  finding: in-copyright
+  checked_on: '2026-12-03'
+  aliases_searched:
+  - Augustine, Expressions in the Heptateuch
+  - Locutiones in Heptateuchum
+  - Locutions on the Heptateuch
+  reason: Joseph T. Lienhard’s English translation appeared in Writings on the Old Testament, I/14 (New City
+    Press, 2016). Its publisher’s copyright statement identifies the Augustinian Heritage Institute as rightsholder.
+    An English expression with permission to redistribute the complete text has yet to be identified.
+  evidence: The printed title, copyright and contents identify Lienhard alone as translator of Expressions.
+    The joint translation credit with Sean Doyle belongs to the separate Questions. The preview and its translation
+    remain external. https://biblia.com/api/plugins/embeddedpreview?historybuttons=false&layout=minimal&navigationbox=false&resourceName=LLS%3AAGSTNWRTGSOT01&sharebutton=false
+- work_id: work.bede.in-regum-librum-xxx-quaestiones
+  language: en
+  finding: in-copyright
+  checked_on: '2026-12-03'
+  aliases_searched:
+  - Bede, Thirty Questions on the Book of Kings
+  - In Regum librum XXX quaestiones
+  - In libros Regum quaestionum XXX liber unus
+  - Quaestiones in libros Regum
+  - Questions on the Books of Kings to Nothelm
+  reason: 'W. Trent Foley translated these questions in Bede: A Biblical Miscellany (Liverpool University Press,
+    1999). No republication grant or independently verified older English text of these questions was established.'
+  evidence: The publisher’s volume identifies the two contributors, gives the 1999 copyright and includes the
+    thirty questions (https://www.jstor.org/stable/jj.38238737); the work-specific contents credit them to W.
+    Trent Foley (https://books.google.com/books?id=S8X8aeyHawkC). The inspected 1844 Giles edition prints the
+    thirty responses in Latin in vol. VIII, pp. 232 ff. (https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/1919/0990.08_Bk.pdf);
+    its English translations in the series are of the historical works.
+  overturned_by: An English witness to these questions with independently verified public-domain status or an
+    explicit licence permitting redistribution of Foley’s translation.
 - work_id: work.rabanus-maurus.expositio-in-librum-esther
   language: en
   finding: in-copyright
@@ -511,6 +544,118 @@ absences:
 # English is a real offer to a reader and not a duplicate: Healey's Jacobean
 # City of God and Dods's Victorian one are two different books.
 also_found:
+- work_id: work.ambrose.de-cain-et-abel
+  language: en
+  finding: separate-published-translation
+  checked_on: '2026-12-03'
+  note: Updated Works publishes a separate modern Migne-based translation with no public reuse grant found. https://updatedworks.com/ambrose-of-milan/de-cain-et-abel/
+    The later Catholic University of America Press printing is a separately catalogued issue. https://www.cuapress.org/9780813213835/hexameron-paradise-cain-and-abel/
+    The original 1961 New York issue has an edition-specific US nonrenewal finding. Sabbatismus’s licensed ebook and
+    pocket PDF omit I.21. The archived ChatGPT version leaves part of I.15 untranslated. https://www.sabbatismus.com/en/san-ambrosio-de-milan/de-cain-et-abel/
+    https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/4981c707c301134f9fe6a0d0e8431dea640fd731/Ambrose%20of%20Milan/On%20Cain%20and%20Abel.html
+- work_id: work.gaudentius-of-brescia.tractatus
+  language: en
+  finding: separate-published-translation
+  checked_on: '2026-12-03'
+  note: 'Stephen L. Boehrer’s Gaudentius of Brescia: Sermons and Letters (Catholic University of America dissertation,
+    1965) is documented in the bibliography, p. 68. No republication permission was found. https://www.ateneo.brescia.it/controlpanel/uploads/supplementi-ai-commentari/S-1987c%20ValettiVescovi.pdf#page=68
+    Updated Works separately publishes a modern translation under its own rights. https://updatedworks.com/gaudentius-of-brescia/tractatus-vel-sermones/
+    The Sermon Archive’s XIX is Latin, and Christ and the Early Church identifies its English item as a summary. Sophia’s
+    English of I and XIX is incomplete against the historical Latin. https://sophiascriptura.com/fathers/gaudentius-tractatus/'
+- work_id: work.ambrose.de-abraham
+  language: en
+  finding: separate-published-translation
+  checked_on: '2026-12-03'
+  note: Sister Theodosia Tomkinson’s On Abraham, Center for Traditionalist Orthodox Studies, 2000 (LCCN 99069658), is
+    a separate published English edition. The publisher offers the book for sale; no republication permission was located.
+    https://ctosonline.org/product/on-abraham/ https://lccn.loc.gov/99069658 Updated Works reserves its 2026 modern English.
+    https://updatedworks.com/ambrose-of-milan/de-abraham/ Sophia’s separately licensed page contains I.4.25 only. https://sophiascriptura.com/fathers/ambrose-abraham/1-4-25/
+- work_id: work.ambrose.de-nabuthae
+  language: en
+  finding: separate-published-translation
+  checked_on: '2026-12-03'
+  note: Boniface Ramsey translated On Naboth in Ambrose (Routledge, 1997). The publisher lists this work in the volume.
+    UpdatedWorks also publishes a translation under its own copyright. No grant to redistribute either text was found
+    on the inspected publisher pages. The four acquired English expressions have separate source records. https://www.routledge.com/Ambrose/Ramsey/p/book/9780415118415
+    https://updatedworks.com/ambrose-of-milan/de-nabuthe-jezraelita/ https://updatedworks.com/patrologia-latina/volume-14/
+- work_id: work.ambrose.de-interpellatione-iob-et-david
+  language: en
+  finding: separate-published-translation
+  checked_on: '2026-12-03'
+  note: Michael P. McHugh translated The Prayer of Job and David in Ambrose, Seven Exegetical Works, Fathers of the Church
+    65, pp. 329–420, ©1972 The Catholic University of America Press. No redistribution permission was found. Sophia’s
+    independent CC0 translation by Claude reports private checking against FOTC 65. https://www.cuapress.org/9780813211657/seven-exegetical-works/
+    https://www.jstor.org/stable/j.ctt32b0gm https://sophiascriptura.com/fathers/ambrose-interpellatione/
+- work_id: work.augustine.quaestiones-in-heptateuchum
+  language: en
+  finding: acquired-partial-public-domain
+  checked_on: '2026-12-03'
+  acquisition: Sophia Scriptura publishes four complete questions (II.71, III.61, V.33 and V.34) translated from Zycha’s
+    Latin by Claude (claude-opus-5-5). The two reading pages credit the model and mark these English texts CC0. https://sophiascriptura.com/fathers/augustine-quaestiones-heptateuchum/2-71/#p-2-71
+    https://sophiascriptura.com/fathers/augustine-quaestiones-heptateuchum/3-61/#p-3-61
+- work_id: work.augustine.quaestiones-in-heptateuchum
+  language: en
+  finding: in-copyright
+  checked_on: '2026-12-03'
+  aliases_searched:
+  - Augustine, Questions on the Heptateuch
+  - Quaestionum in Heptateuchum libri septem
+  - Augustine, Questions on Genesis and Exodus
+  - Writings on the Old Testament I/14
+  reason: Joseph T. Lienhard and Sean Doyle translated all seven books for New City Press. The 2016 edition carries
+    the Augustinian Heritage Institute’s copyright. Sophia Scriptura supplies four redistributable questions. No complete
+    redistributable English edition was located.
+  evidence: The title, copyright and contents pages of Writings on the Old Testament I/14 (https://biblia.com/api/plugins/embeddedpreview?resourceName=LLS:AGSTNWRTGSOT01)
+    distinguish the two translators of the Questions from the credits for Expressions, identify the copyright holder
+    and list Books I–VII. O’Donnell’s earlier bibliography, II.16, lists no older English version (https://faculty.georgetown.edu/jod/twayne/twaynebib.html).
+    The Patristic Bible Commentary page on Genesis has English text but records neither its translation source nor terms
+    permitting reuse (https://historicalchristianfaith.github.io/Litteral-Patristic-Bible-Commentary/home/genesis/augustine-questions-on-genesis/).
+    Sophia Scriptura’s text export contains exactly II.71, III.61, V.33 and V.34 (https://sophiascriptura.com/data/idx/text/augustine-quaestiones-heptateuchum.json).
+  overturned_by: Permission to redistribute a complete English edition, or an independently verified redistributable
+    version covering additional questions.
+- work_id: work.ambrose.de-tobia
+  language: en
+  finding: separate-published-translation
+  checked_on: '2026-12-03'
+  note: 'Lois Miles Zucker, S. Ambrosii De Tobia: a commentary, with an introduction and translation, Catholic University
+    of America Patristic Studies 35 (Washington, 1933). No separate redistribution or US renewal determination was verified.
+    This publication is separate from Sophia Scriptura’s complete CC0 English by Claude. https://ci.nii.ac.jp/ncid/BA73658862
+    https://sophiascriptura.com/fathers/ambrose-tobia/'
+- work_id: work.ambrose.de-ioseph
+  language: en
+  finding: separate-in-copyright-translation
+  checked_on: '2026-12-03'
+  note: Sophia Scriptura publishes a complete English version by Claude (Anthropic AI model, claude-opus-5-5), dedicated
+    to the public domain under CC0. Triptych holds this version in edition.ambrose.de-ioseph.2026-sophia-scriptura-claude.
+    The publisher says it checked the translation against FOTC 65 privately after translating from the Latin. Michael
+    P. McHugh’s separate translation, Joseph, appears on pp. 187–238 of Seven Exegetical Works (Fathers of the Church
+    65, Catholic University of America Press, 1972). https://www.cuapress.org/9780813211657/seven-exegetical-works/ https://www.jstor.org/stable/j.ctt32b0gm.9
+    https://sophiascriptura.com/fathers/ambrose-ioseph/1/ https://sophiascriptura.com/about/
+- work_id: work.ambrose.de-patriarchis
+  language: en
+  finding: separate-in-copyright-translation
+  checked_on: '2026-12-03'
+  note: Sophia Scriptura publishes a complete English version by Claude (Anthropic AI model, claude-opus-5-5), dedicated
+    to the public domain under CC0. Triptych holds this version in edition.ambrose.de-patriarchis.2026-sophia-scriptura-claude.
+    The publisher says it checked the translation against FOTC 65 privately after translating from the Latin. Michael
+    P. McHugh’s separate translation, The Patriarchs, appears on pp. 241–276 of Seven Exegetical Works (Fathers of the
+    Church 65, Catholic University of America Press, 1972). https://www.cuapress.org/9780813211657/seven-exegetical-works/
+    https://www.jstor.org/stable/j.ctt32b0gm.10 https://sophiascriptura.com/fathers/ambrose-patriarchis/1/ https://sophiascriptura.com/about/
+- work_id: work.ambrose.de-noe
+  language: en
+  finding: separate-in-copyright-translation
+  checked_on: '2026-12-03'
+  note: The complete English by Claude (Anthropic AI model, claude-opus-5-5) was released by Sophia Scriptura under CC0.
+    Brian P. Dunkle’s translation in Treatises on Noah and David (Catholic University of America Press, 2020) is a separately
+    published expression with no identified redistribution grant. https://sophiascriptura.com/fathers/ambrose-noe/ https://www.cuapress.org/9780813232683/treatises-on-noah-and-david/
+- work_id: work.john-chrysostom.sermones-in-genesim-octo
+  language: en
+  finding: separate-in-copyright-translation
+  checked_on: '2026-12-03'
+  note: The Migne Reading Room’s provisional English from the Greek is © 2026 Ramon Bongiovanni and contributors, CC
+    BY 4.0; it was produced with Claude (Anthropic). Robert Charles Hill’s Eight Sermons on the Book of Genesis (Holy
+    Cross Orthodox Press, 2004) is a separately published translation with no identified redistribution grant. https://www.mignereadingroom.org/PG/54/mt/migne_581/
+    https://svspress.com/eight-sermons-on-the-book-of-genesis-saint-john-chrysostom/
 
 - work_id: work.bede.in-lucae-evangelium-expositio
   language: en
@@ -686,27 +831,19 @@ also_found:
 
 - work_id: work.severian-of-gabala.in-cosmogoniam-homiliae
   language: en
-  finding: acquired-partial-public-domain
-  checked_on: 2026-11-08
-  reason: >-
-    The scholarly translation is Robert C. Hill's, in Commentaries on Genesis
-    1-3: Severian of Gabala and Bede the Venerable, Ancient Christian Texts
-    (IVP Academic, 2010), which is in copyright.
-  previous_partial_lead: >-
-    Roger Pearse published an English of the FIRST homily only at tertullian.org
-    in 2010, dedicated to the public domain in terms that permit free copying.
-    Two things about it decide against landing it without saying so: it is one
-    homily of six, and it is a translation of J. Bareille's 1865 FRENCH rather
-    than of the Greek. A translation of a translation is a third claim again,
-    and this project would have to render it as one — which is possible and has
-    not been done, rather than impossible.
-  nineteenth_century: >-
-    None. The homilies survive under Chrysostom's name as De mundi creatione
-    among the spuria of Patrologia Graeca 56, which is why Bareille printed them
-    inside the Oeuvres completes de S. Jean Chrysostome; that alias was searched.
-    The nineteenth-century English Chrysostom collections — the Oxford Library
-    of the Fathers and NPNF first series volumes 9 to 14 — translate the genuine
-    works only and carry no spuria.
+  finding: acquired-complete-english-release-with-textual-gaps
+  checked_on: '2026-12-03'
+  reason: 'The scholarly translation is Robert C. Hill''s, in Commentaries on Genesis 1-3: Severian of Gabala and Bede
+    the Venerable, Ancient Christian Texts (IVP Academic, 2010), which is in copyright.'
+  previous_partial_lead: 'Roger Pearse published an English of the FIRST homily only at tertullian.org in 2010, dedicated
+    to the public domain in terms that permit free copying. Two things about it decide against landing it without saying
+    so: it is one homily of six, and it is a translation of J. Bareille''s 1865 FRENCH rather than of the Greek. A translation
+    of a translation is a third claim again, and this project would have to render it as one — which is possible and
+    has not been done, rather than impossible.'
+  nineteenth_century: None. The homilies survive under Chrysostom's name as De mundi creatione among the spuria of Patrologia
+    Graeca 56, which is why Bareille printed them inside the Oeuvres completes de S. Jean Chrysostome; that alias was
+    searched. The nineteenth-century English Chrysostom collections — the Oxford Library of the Fathers and NPNF first
+    series volumes 9 to 14 — translate the genuine works only and carry no spuria.
   aliases_searched:
   - In cosmogoniam homiliae sex
   - De mundi creatione
@@ -716,13 +853,12 @@ also_found:
   - John Chrysostom spuria
   - Patrologia Graeca 56
   - Oeuvres completes de S. Jean Chrysostome
-  acquisition: >-
-    The complete offered page and its text derivative were acquired on 2026-11-08
-    as edition.severian-of-gabala.in-cosmogoniam-homiliae.2010-pearse-bareille-sermon-1.
-    The whole first homily is inspected and registered at Genesis 1:1-5.
-    Pearse is the English translator; Bareille supplied the French intermediary.
-    This supplies one of six homilies, not a complete English of the collection.
-    The prior partial lead above is retained as the historical research finding.
+  acquisition: Sophia Scriptura publishes all six Creation Homilies in English by Claude (Anthropic AI model, claude-opus-5-5)
+    from its own PG 56 scan OCR. Its CC0 release, edition.severian-of-gabala.in-cosmogoniam-homiliae.2026-sophia-scriptura-claude,
+    includes all 42 publisher groups. The release is held in full; lacunae affect all six homilies in comparison with
+    the Patristic Text Archive Greek. Roger Pearse’s earlier public-domain translation through Bareille’s French remains
+    a distinct whole version of the first homily only. Robert C. Hill’s complete translation published by IVP Academic
+    (2010) is a separate, in-copyright work. https://sophiascriptura.com/fathers/severian-creation/ and https://sophiascriptura.com/about/
 
 - work_id: work.augustine.de-civitate-dei
   language: en
@@ -754,7 +890,10 @@ also_found:
 
 - work_id: work.gregory-of-nyssa.de-hominis-opificio
   language: en
-  finding: no-second-public-domain-translation
-  note: >-
-    William Moore and Henry Austin Wilson's, NPNF second series volume 5 (1893),
-    appears to be the only English translation of any date.
+  finding: separate-in-copyright-translation
+  note: 'Henry Austin Wilson translated the complete 1893 NPNF text. Migne Reading Room publishes a provisional Greek-column
+    English translation under CC BY 4.0. Sophia Scriptura publishes a separate CC0 translation by Claude (Anthropic AI
+    model, claude-opus-5-5), with explicit omissions in ten of its 31 units. John Behr’s On the Human Image of God (Oxford
+    University Press, 2023), ISBN 9780192843975, gives a separately copyrighted facing-page translation and Greek edition.
+    No permission to reproduce that expression was identified. Publisher’s copyright page: https://api.pageplace.de/preview/DT0400.9780192873347_A46571987/preview-9780192873347_A46571987.pdf'
+  checked_on: '2026-12-03'

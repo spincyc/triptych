@@ -16,7 +16,7 @@ source-dispositions entry in the registration stage, whether admitted,
 deferred, rejected or non-commentary. Source possession and this research's
 interpretive use do not themselves admit a Catena fragment. Preserve actual
 commentary scope: Gregory 12 is Matthew 25, Gregory 23 is Luke 24:13–35;
-Bonaventure is Vulgate Wisdom 6; Berno is Matthew 9 and the older Collect,
+John of Varzy is Vulgate Wisdom 6; Berno is Matthew 9 and the older Collect,
 not Matthew 25. A matching incipit or editorial whole-Mass connection supplies
 no additional Scripture edge.
 

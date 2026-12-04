@@ -1,0 +1,2447 @@
+{
+  "schema": "triptych-commentary-acquisition/v1",
+  "audited_on": "2026-12-03",
+  "subject": "Obadiah (Abdias, Abd): surviving original and English, uses of the same prophet name, differing witnesses and non-surviving works",
+  "selection": "The full 80-entry queue and the documentary witnesses below, accounting for the one registered work and its one admitted passage.",
+  "catalogues": [
+    {
+      "id": "aug",
+      "title": "Nicene and Post-Nicene Fathers, English text of Augustine",
+      "edition": "City of God XVIII.31, the continuous Obadiah paragraph before Nahum and Habakkuk",
+      "url": "https://www.newadvent.org/fathers/120118.htm",
+      "query": "Compare the already-held George Wilson translation within the Marcus Dods edition. Augustine handles two separate verses, delivery on Zion and dominion over Esau.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "jer",
+      "title": "Sophia, Jerome, Latin and machine English",
+      "edition": "Migne PL 25, Obadiah: 13 digital entries",
+      "url": "https://sophiascriptura.com/fathers/jerome-commentarii-abdiam/",
+      "query": "Prologue to Pammachius, 1.1–1.20. The final unit beginning at 1.20 discusses both 20 and 21 and distinguishes Hebrew saviours from the Septuagint’s passive form.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "bibl",
+      "title": "Sources Chrétiennes BiblIndex, CPL 589",
+      "edition": "Jerome, Migne PL 25, 1097–1118",
+      "url": "https://dapytains.biblindex.org/en/work-editions/commentarius-in-abdiam/patrologia-latina-25",
+      "query": "A specific bounded, separately composed commentary even though CPL 589 and the Twelve’s collected title can be shared by related records.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "jer-crit",
+      "title": "Brepols, Roger Gryson’s 2022 critical Latin",
+      "edition": "CCSL 76–76A bis 2, Commentarii in Aggaeum, Abdiam, Malachiam",
+      "url": "https://www.brepols.net/products/IS-9782503602677-1",
+      "query": "The editor documents separate work transmission and a distinct Obadiah constituent. His Joel is in the following volume of the second edition.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "jer-en",
+      "title": "InterVarsity Press, actual English volume I",
+      "edition": "Thomas P. Scheck with contributing translators, 2016",
+      "url": "https://www.ivpress.com/commentaries-on-the-twelve-prophets-vol-1",
+      "query": "This is the first English volume, containing Obadiah and Jonah among the seven. Check the constituent translator acknowledgements before crediting one individual.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "jer-old",
+      "title": "NPNF II.6, historical English account of Jerome’s preface",
+      "edition": "Prefaces to his commentaries, Obadiah",
+      "url": "https://www.tertullian.org/fathers2/NPNF2-06/Npnf2-06-23.htm",
+      "query": "The historical English editorial notice summarizes the later preface about the earlier youthful allegorical interpretation. It does not purport to translate either complete commentary.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "jer-web",
+      "title": "Updated Works, actual independent English of Jerome",
+      "edition": "Fresh English from Migne PL 25",
+      "url": "https://updatedworks.com/jerome/commentarii-in-abdiam/",
+      "query": "The full unit headings run from preface to the joint final verses. No named historical translator is identified on this edition.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "cyr-gr",
+      "title": "First1KGreek, held-upstream original Greek collation",
+      "edition": "Cyril, P. E. Pusey, volume I, Oxford 1868, pp.545–559",
+      "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/b38228610648b5a9b7aea7757deabb3c748b108a/data/tlg4090/tlg001/tlg4090.tlg001.1st1K-grc1.xml",
+      "query": "Verified the actual XML against SHA-256 2465c823453684816937e6a445e6fd239f8d9d11f780346d7876090f4b8f2182; Obadiah has one internal book and 17 native encoding paragraphs. Separate interleaved critical notes from authored prose.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "cyr-print",
+      "title": "Princeton Theological Seminary, digitised print",
+      "edition": "Cyril, In XII prophetas, vol. I; P. E. Pusey, Clarendon 1868",
+      "url": "https://commons.ptsem.edu/id/operacyrilli01cyriuoft",
+      "query": "The digitized original Pusey printing supplies an independent page control for the Greek Obadiah text, its lemmata and the apparatus.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "cyr-human",
+      "title": "Catholic University of America Press, Project MUSE",
+      "edition": "Robert C. Hill, Commentary on the Twelve Prophets, vol. II, FOTC 116",
+      "url": "https://muse.jhu.edu/book/21355",
+      "query": "Chapter record explicitly assigns the combined preface and original commentary on Obadiah to pp.135–144. A distinct human English translation.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "cyr-dig",
+      "title": "Actual upstream English presentation of Cyril",
+      "edition": "Writings-Database, pinned digital text",
+      "url": "https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/2bcc4393bc1fe8939246e665e6b3f4d3250faa09/Cyril%20of%20Alexandria/Commentary%20on%20the%20Twelve%20Minor%20Prophets/obadiah.html",
+      "query": "Unsigned English from opening date comparison with Joel to closing praise. The repository identifies both historic English and ChatGPT sources globally. Its public-domain statement by itself supplies no item-specific human translator.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "cyr-mirror",
+      "title": "SermonIndex, redivision of Writings-Database English",
+      "edition": "Commentary on the Twelve, part 2, section 10",
+      "url": "https://www.sermonindex.net/fathers/cyril-of-alexandria-commentary-on-the-twelve-minor-prophets-part-2/",
+      "query": "Obadiah appears after Nahum in this digital packaging. The editorial footer explicitly identifies the upstream Writings-Database. Its general label for the older text does not substantiate a named historical translation.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "the",
+      "title": "Actual Greek and recent English of Theodoret",
+      "edition": "Sophia, PG 81; digital 4.0.1–4.1.19",
+      "url": "https://sophiascriptura.com/fathers/theodoret-interpretatio-prophetas-minores/3-8-1/#p-4-0-1",
+      "query": "Thirteen labels in the running table. The last unit starts at verse 19 and extends to the closing oracle. Its first native verse group follows the prologue; several digital boundaries cut a grammatical sentence.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "the-h",
+      "title": "Publisher contents table, Holy Cross Orthodox Press",
+      "edition": "Robert Charles Hill, Prophets III, 2006 pp.129–before 137",
+      "url": "https://holycrossbookstore.com/products/commentaries-on-the-prophets-vol-3",
+      "query": "Obadiah opens after Amos; Jonah follows at p.137. This is independent of the Claude English of the PG text.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "mops",
+      "title": "Catholic University of America Press",
+      "edition": "Theodore of Mopsuestia, Commentary on the Twelve Prophets, trans. Robert C. Hill, FOTC 108, 2004",
+      "url": "https://www.cuapress.org/9780813212081/commentary-on-the-twelve-prophets/",
+      "query": "Mopsuestia’s full Greek work and the modern one-volume FOTC 108 by Hill differ from his version of Cyril and his separate Holy Cross edition of Theodoret.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "hes",
+      "title": "Primary running composite with Greek and translated English",
+      "edition": "Traditional Hesychian PG 93, chapter headings and prophet lives",
+      "url": "https://sophiascriptura.com/fathers/hesychius-jerusalem-capita-prophetarum/1/",
+      "query": "After the seventeen Amos headings and that prophet’s life, item 3 gives three Obadiah headings. Item 4 gives only his life. The latter’s third captain is the man in modern 2 Kings 1, whose historical identification differs from Ahab’s steward.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "hes-sch",
+      "title": "Greek scholia and biblical lemma with separate letter markers",
+      "edition": "Interpretatio in prophetas Abdiam et Zachariam in catenis",
+      "url": "https://paterika.com/fathers/hesychius/intepretatio-in-prophetas-abdiam-et-zachariam-in-catenis",
+      "query": "The actual Obadiah material selects Greek biblical words and ties them to separate σχόλια down to the 53rd marker in the last verse. It is distinct from the three summary titles and the prose Life.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "lor",
+      "title": "Tiphaine Lorieux, critical collation and edition of Joel’s headings",
+      "edition": "Revue des Études Grecques 138.1 (2025), pp.77–109",
+      "url": "https://doi.org/10.2143/REG.138.1.3294246",
+      "query": "The editor disputes the traditionally Hesychian authorship of the Capita series by comparison with his different exegetical and biographical works. Her edited case is Joel; she does not edit the Obadiah scholia.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "hes-id",
+      "title": "Pinakes, independent manuscript authority",
+      "edition": "Traditional Hesychian Capita XII Prophetarum, work 1044",
+      "url": "https://pinakes.irht.cnrs.fr/notices/oeuvre/1044/",
+      "query": "Holy Trinity MS 132 at the Ecumenical Patriarchate, fols.17v–18 Abdias, with the following Jonah from f.18v. A physical witness to the series, independent of how web pages are grouped.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "his",
+      "title": "Charles Conroy, bibliographic collation of pre-1800 Christian sources",
+      "edition": "Commentaries on the Twelve: historical editions, modern critical texts and English translations",
+      "url": "https://www.cjconroy.net/bib/twelve-hisin-ch.htm",
+      "query": "Conroy specifies the direct historical editions across the Twelve and catalogues Ishoʿdad and seventeenth-century and earlier witnesses; an omnibus description remains a lead until Obadiah is located.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "eph",
+      "title": "Direct historical Syriac and Latin printing, Freiburg K 561–5",
+      "edition": "Rome 1740, Petrus Benedictus, II pp.269–271",
+      "url": "https://dl.ub.uni-freiburg.de/diglit/ephraem1740-5/0301",
+      "query": "A distinct three-page Explanatio in Abdiam follows Amos and precedes Micah. Check the Syriac wording and its rubric against the medieval chain; the historic Latin rendering is by Petrus Benedictus.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "syr",
+      "title": "British Library/Wright, original manuscript catalogue",
+      "edition": "Severus’s Syriac catena, Add. 12,144, 1081, minor prophets ff.14a–before 38b",
+      "url": "https://bl.syriac.uk/ms/19",
+      "query": "Severus of Edessa’s ninth-century compilation on scripture in Add.12,144, the Twelve in ff.14a–38b. Distinguish aggregate assignment to Ephrem from attribution of individual scholia.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "cp-ent",
+      "title": "Greek catena manuscript, BAV/IRHT",
+      "edition": "Ott. gr. 452, multi-author prophet commentary",
+      "url": "https://pinakes.irht.cnrs.fr/notices/cote/65695/",
+      "query": "Pinakes manuscript evidence for the prophetic catena. Verify the Obadiah extract within the Twelve and check its actual explicit and attribution before item-level use.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "grys",
+      "title": "Brepols, critical editor Roger Gryson",
+      "edition": "CCCM 135F (2021), authentic Haimo and separate older anonymous glosses",
+      "url": "https://www.brepols.net/products/IS-9782503596594-1",
+      "query": "Gryson, CCCM 135F, 2021, prints Haimo’s authentic fourth-prophet commentary AND the anonymous Epitome expositionis Hieronymi in Abdiam which replaces it in some manuscripts.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "vict",
+      "title": "Independent primary comparison of manuscripts and PL publication",
+      "edition": "Csaba Németh, Rein 55 ff.215v–226r, Paris lat.14519 ff.291–300 and Munich Clm 631 ff.3–15",
+      "url": "https://memo.imareal.sbg.ac.at/?edmc=5936#page=14",
+      "query": "The Paris witness breaks after a sixth petition; the PL175 text ends with the prayer for freedom from evil; Clm631 and Rein 55 continue to Obadiah’s close. There are competing ascriptions to Hugh, Richard and an unnamed follower.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "lat",
+      "title": "BAV and Heidelberg, original manuscript and catalogue",
+      "edition": "Nicholas of Lyra, Pal. lat.108, ff.195ra–197ra",
+      "url": "https://digi.ub.uni-heidelberg.de/de/bpd/beschreibungen/bav_pal_lat_108.html",
+      "query": "Literal postil on Obadiah, RB 5885, between Amos and Jonah.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "moral",
+      "title": "BAV and Heidelberg, original manuscript and catalogue",
+      "edition": "Nicholas of Lyra, Pal. lat.116, f.203va",
+      "url": "https://digi.ub.uni-heidelberg.de/de/bpd/beschreibungen/bav_pal_lat_116.html",
+      "query": "Moral postil on Obadiah RB 5958 occupies one column. Jonah starts on that same column; do not transfer the entire leaf.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "gil",
+      "title": "Saint-Omer, Bibliothèque de l’Agglomération",
+      "edition": "MS 220, Gilbertus Universalis, Daniel and the minor prophets",
+      "url": "https://bibliotheque-numerique.bibliotheque-agglo-stomer.fr/notices/item/18034-glose-ordinaire-sur-daniel-et-les-petits-prophetes",
+      "query": "Saint-Omer MS 220, Gilbert’s gloss on the Twelve in a composite Daniel and Twelve volume; its authorship should not be transferred automatically to the later Glossa ordinaria.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "glo",
+      "title": "IRHT/CNRS, Gloss-e editorial book register",
+      "edition": "Liber Abdiae, ordinary gloss, book number 43",
+      "url": "https://gloss-e.irht.cnrs.fr/php/editions.php?id=glo&numLivre=43",
+      "query": "Separate the ordinary Bible gloss, its prefatory text and other glosses on this book; a rubric for a Jerome preface does not credit the whole compilation to Jerome.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "hug",
+      "title": "IRHT/CNRS, book-level edited biblical postil",
+      "edition": "Hugh of Saint-Cher, 43.3706 and actual prologue and chapter",
+      "url": "https://gloss-e.irht.cnrs.fr/php/editions.php?id=hug&numLivre=43",
+      "query": "The prologue is an exposition of a prologue attributed to Jerome; Hugh’s Dominican postil is separate from both the ordinary gloss and the disputed Victorine commentary.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "and",
+      "title": "Brepols, editors Frans van Liere and Mark Zier",
+      "edition": "CCCM 53G, Andrew of Saint Victor, Opera VIII, 2007",
+      "url": "https://www.brepols.net/products/IS-9782503526188-1",
+      "query": "CCCM 53G supplies Andrew of St Victor’s Twelve Prophets original including Obadiah.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "andcmp",
+      "title": "Collation of Andrew’s Latin remarks on Obadiah",
+      "edition": "Alexander Fidora and Görge K. Hasselhoff, eds., Studies on the Latin Talmud, example on the prophet’s identity",
+      "url": "https://ddd.uab.cat/pub/llibres/2017/183770/DOC_113.pdf#page=141",
+      "query": "The author compares the exposition of Obadiah’s identity and hiding of the prophets with Jerome and Sanhedrin. A parallel does not establish a new verse edge to Kings without source-specific examination.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "rup",
+      "title": "Actual original Latin Obadiah exposition",
+      "edition": "Rupert, Commentaria in duodecim prophetas, constituent 17",
+      "url": "https://ancientlibrary.net/rupert-of-deutz-commentaria-in-duodecim-prophetas-minores/17/",
+      "query": "The index distinguishes the immediately preceding prologue, 16, from the single book on Obadiah and from the prologue of Jonah.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "al",
+      "title": "University of Waterloo, original historical volume",
+      "edition": "Albert, Opera omnia, Borgnet XIX (1892), Enarrationes in XII prophetas",
+      "url": "https://albertusmagnus.uwaterloo.ca/PDFs/Borgnet-volumen%2019.pdf",
+      "query": "Borgnet XIX contains the Latin Twelve Prophets series including Obadiah. Collate the print before treating differently phrased harvest titles as identities.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "lux",
+      "title": "Brepols, original edition account",
+      "edition": "William of Luxi, CCCM 219; a selected portion of his postil on the Twelve",
+      "url": "https://www.brepols.net/products/IS-9782503051918-1",
+      "query": "The documented larger Postilla on the Twelve includes a hunt for the Obadiah portion, although this edition prints Jonah and Baruch and other separate prologues. A full edited Obadiah is unverified.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "lap",
+      "title": "Lapide.org, published recent English of Cornelius",
+      "edition": "Antwerp 1625 source edition and web constituent 37, Obadiah",
+      "url": "https://lapide.org/37_abdias_01.html",
+      "query": "The English chapter follows a separately titled Argumentum. The publisher discloses its Claude English; hold independently of the original Latin and historical gospel translations.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "leon",
+      "title": "Granada Library and Cervantes Virtual, three exemplars",
+      "edition": "Salamanca, Guillermo Foquel, 1589, Luis de León",
+      "url": "https://www.cervantesvirtual.com/portales/jose_enrique_rodo/obra/f-luysii-legionensis-diuinorum-librorum-primi-apud-salmanticenses-interpretis-explanationum-in-eosdem-tomus-primus/",
+      "query": "The original collection gives a separate In Abdiam prophetam explanatio at p.511; Galatians starts at p.683. Independently catalogued as CCPB000001411-7.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "leon-bsb",
+      "title": "Bayerische Staatsbibliothek digitized printed original",
+      "edition": "BSB 11225166, Salamanca 1589 original Latin",
+      "url": "https://www.digitale-sammlungen.de/en/details/bsb11225166",
+      "query": "A second independently accessible complete print witness to the same expression in the composite volume.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "cast",
+      "title": "Edition and manuscript survey using the author’s testimony",
+      "edition": "Klaus Reinhardt, Bibelkommentare spanischer Autoren, Castillo item 9, p.80",
+      "url": "https://www.repositorio.sandamaso.es/bitstream/123456789/7538/1/RET-84-1%20%283%29.pdf#page=26",
+      "query": "Records the author’s report that the original Obadiah and Daniel manuscripts were intercepted on the way to press. The scholar could not locate the catalogued Antwerp 1657 (alternative 1656) Obadiah printing.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "cast-d",
+      "title": "Universidad Nacional Autónoma de México, actual different title",
+      "edition": "Martín del Castillo, Crisis Danielica, Madrid, Pablo de Val, 1658",
+      "url": "https://bibpatrimoniales.iib.unam.mx/Record/000014809",
+      "query": "The registered surviving work expounds Susanna in Daniel 13, with a Marian appendix. Although it supplies a control on the lost manuscript report, its cataloguing does not prove a physical copy of the Obadiah work.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "arias",
+      "title": "Digitized contemporary printed book",
+      "edition": "Benito Arias Montano, Commentaria in duodecim prophetas, Plantin",
+      "url": "https://books.google.com/books?id=Qe-E1bPMGjIC",
+      "query": "Plantin’s historical volume is a source for Arias Montano’s own commentary on the Twelve, separate from his polyglot edition.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "pat",
+      "title": "Digitised Naples printing of the two-volume commentary",
+      "edition": "Antonio Patrono SJ, Felix Carolus Mosca, Naples 1743",
+      "url": "https://books.google.com/books?id=YUlw7StZvfYC",
+      "query": "The actual two-volume 1743 Naples work is documented; locate the Obadiah constituent before making any content-specific claims.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "nets",
+      "title": "NETS, actual Septuagint translation and edition notes",
+      "edition": "Twelve Prophets, English by George E. Howard",
+      "url": "https://ccat.sas.upenn.edu/nets/edition/32-twelve-nets.pdf",
+      "query": "Compare the Greek text of the final verse to the Hebrew and Vulgate, and to the reading Augustine interprets. This modern English translation of Scripture is not itself an ancient commentary.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "newer",
+      "title": "Book-specific research bibliography, post-1800",
+      "edition": "Charles Conroy, Obadiah: commentaries before 1930",
+      "url": "https://www.cjconroy.net/bib/obad-comm.htm",
+      "query": "Records the Italian paraphrase at pp.5–20, independent specialist monographs and subsequent complete collection editions.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "bar",
+      "title": "Biblioteca Nazionale Braidense, original-volume catalogue",
+      "edition": "Antonino Barcellona, Parafrasi dei libri de’ Profeti, Venice 1827–28",
+      "url": "https://opac.bibliotecabraidense.org/opac_braidense/opaclib?db=solr_braidense&resultForward=opac%2Fbraidense%2Ffull.jsp&do_cmd=search_show_cmd&searchForm=opac%2Fbraidense%2Ferror.jsp&rpnquery=%40attrset+bib-1++%40attr+1%3D1003+%40attr+4%3D1+%22+Santini%2C+Andrea%22&refine=58%21%3A%21venezia%21%3A%21venezia%21%3A%21Luogo+di+pubblicazione",
+      "query": "A separate constituent in volume V, part 2, is headed by Obadiah followed by five other prophets. The commentary is an original Italian paraphrase.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "peters",
+      "title": "Original bibliographic record",
+      "edition": "Norbert Peters, Paderborn: Schöningh, 1892, 140 pp.",
+      "url": "https://books.google.com/books?id=0nRq0QEACAAJ",
+      "query": "A complete individually titled German monograph on Obadiah. The bibliographic record alone does not clear the edition for reuse or supply an English translation.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "joh",
+      "title": "Digitized historical book",
+      "edition": "A. Johannes, Würzburg 1885, independent German commentary",
+      "url": "https://books.google.com/books?id=Eo8MBnMjqEAC",
+      "query": "The title and imprint document a separate monograph specifically on Obadiah. Distinguish A. Johannes’s surname from the later Johannes Theis’s forename.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "theis",
+      "title": "German National Library, bibliographic authority",
+      "edition": "Johannes Theis, Trier, Paulinusdruckerei, 1917",
+      "url": "https://d-nb.info/361753861",
+      "query": "Independently identifiable book on Obadiah. It is distinct from Theis’s contributions to a larger prophetic commentary and from the 1885 work by A. Johannes.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "kut",
+      "title": "Original Olomouc scholarly printing, 1933",
+      "edition": "Bartoloměj Kutal, Libri prophetarum Amos et Abdiae, Commentarii in prophetas minores III",
+      "url": "https://librinostri.catholica.cz/download/KutaMalProroc3-r.pdf#page=169",
+      "query": "Obadiah has its own prolegomena, text and annotations after the conclusion on Amos 9:15. The last Obadiah note expounds the kingdom of verse 21 and cites Theodoret; the original distinguishes its Hebrew, Greek and Vulgate witnesses.",
+      "checked_on": "2026-12-03"
+    }
+  ],
+  "catalogue_leads": [
+    {
+      "token": "Abd",
+      "author": "Augustine of Hippo",
+      "title": "De civitate Dei",
+      "source_ids": [
+        "aug",
+        "nets"
+      ],
+      "bibliographic_locator": "Dods edition, George Wilson translating Book XVIII, 18.31 paragraph on Obadiah.",
+      "coverage_basis": "Shows how the Church in the nations and the apostles are understood in the words on Sion and Esau (Obadiah 1:17 and 1:21).",
+      "identity_limit": "Those two extents remain separate. Verses 18–20, and the subsequent discussion of Nahum and Habakkuk in the same chapter, do not enter this Obadiah edge.",
+      "next_action": "Locate or collate each surviving original in its native unit boundaries. Check every independent English translation and its rights, and review author standing before admission.",
+      "rights_limit": "The historical work, new critical text, digital encoding and each distinct translation have independent rights. A located edition does not establish redistribution permission.",
+      "work_id": "work.augustine.de-civitate-dei"
+    },
+    {
+      "token": "Abd",
+      "author": "Jerome",
+      "title": "Commentariorum in Abdiam prophetam liber unus",
+      "source_ids": [
+        "jer",
+        "bibl",
+        "jer-crit",
+        "jer-en",
+        "jer-web",
+        "jer-old"
+      ],
+      "bibliographic_locator": "Mature one-book interpretation to Pammachius, PL25:1097–1118, circa 396.",
+      "coverage_basis": "Complete surviving exegesis interprets Hebrew and Septuagint, compares the name of Sepharad and the active and passive readings of the closing verse; Sophia 0 through 1.20.",
+      "identity_limit": "The allegorical commentary recalled in its prologue was a different youthful work. The 13 digital labels do not equal 13 biblical verses.",
+      "next_action": "Locate or collate each surviving original in its native unit boundaries. Check every independent English translation and its rights, and review author standing before admission.",
+      "rights_limit": "The historical work, new critical text, digital encoding and each distinct translation have independent rights. A located edition does not establish redistribution permission."
+    },
+    {
+      "token": "Abd",
+      "author": "Jerome",
+      "title": "Early allegorical commentary on Obadiah",
+      "source_ids": [
+        "jer",
+        "jer-old",
+        "jer-crit"
+      ],
+      "bibliographic_locator": "The surviving mature preface records this earlier treatment, circulating from Italy even when its author regretted it.",
+      "coverage_basis": "A documented distinct early version; the author contrasts his earlier allegorical interpretation and later attention to history.",
+      "identity_limit": "No independent surviving body or complete English located; never replace it with the mature work or transform editorial summaries into text.",
+      "next_action": "Locate or collate each surviving original in its native unit boundaries. Check every independent English translation and its rights, and review author standing before admission.",
+      "rights_limit": "The historical work, new critical text, digital encoding and each distinct translation have independent rights. A located edition does not establish redistribution permission."
+    },
+    {
+      "token": "Abd",
+      "author": "Cyril of Alexandria",
+      "title": "In XII Prophetas",
+      "source_ids": [
+        "cyr-gr",
+        "cyr-print",
+        "cyr-human",
+        "cyr-dig",
+        "cyr-mirror"
+      ],
+      "bibliographic_locator": "P. E. Pusey, Oxford 1868, vol. I pp.545–559; one book and 17 encoded paragraphs.",
+      "coverage_basis": "An extant original Greek Obadiah commentary, with Robert C. Hill’s modern human English (FOTC 116, pp.135–144) as well as the separate upstream unsigned English.",
+      "identity_limit": "The mirror and its source are one English expression until collation proves otherwise. Neither demonstrates historical translator credit through a publisher’s general rights label.",
+      "next_action": "Locate or collate each surviving original in its native unit boundaries. Check every independent English translation and its rights, and review author standing before admission.",
+      "rights_limit": "The historical work, new critical text, digital encoding and each distinct translation have independent rights. A located edition does not establish redistribution permission."
+    },
+    {
+      "token": "Abd",
+      "author": "Theodoret of Cyrus",
+      "title": "Interpretatio in xii prophetas minores",
+      "source_ids": [
+        "the",
+        "the-h"
+      ],
+      "bibliographic_locator": "PG81, introduction followed by twelve digital verse groups, 4.0.1–4.1.19.",
+      "coverage_basis": "The final Greek unit beginning at verse 19 continues to the kingdom oracle. Hill’s authorized Holy Cross translation begins at p.129.",
+      "identity_limit": "Modern text grouping may divide an ancient sentence and is independent of biblical chapter numbering, the Greek edited original and Hill’s English.",
+      "next_action": "Locate or collate each surviving original in its native unit boundaries. Check every independent English translation and its rights, and review author standing before admission.",
+      "rights_limit": "The historical work, new critical text, digital encoding and each distinct translation have independent rights. A located edition does not establish redistribution permission."
+    },
+    {
+      "token": "Abd",
+      "author": "Theodore of Mopsuestia",
+      "title": "Commentary on the Twelve Prophets",
+      "source_ids": [
+        "mops",
+        "his"
+      ],
+      "bibliographic_locator": "PG66, Sprenger’s separate critical edition (1977) and FOTC108.",
+      "coverage_basis": "The complete Greek prophetic commentary includes this constituent, reaching Obadiah between Amos and Jonah.",
+      "identity_limit": "Keep independent of Cyril and Theodoret in Greek and in Hill’s translations; ecclesial standing requires a separate assessment.",
+      "next_action": "Locate or collate each surviving original in its native unit boundaries. Check every independent English translation and its rights, and review author standing before admission.",
+      "rights_limit": "The historical work, new critical text, digital encoding and each distinct translation have independent rights. A located edition does not establish redistribution permission."
+    },
+    {
+      "token": "Abd",
+      "author": "Pseudo-Hesychius of Jerusalem",
+      "title": "Capita XII Prophetarum",
+      "source_ids": [
+        "hes",
+        "hes-id",
+        "lor"
+      ],
+      "bibliographic_locator": "Three Obadiah titles at the close of the digital Amos section, item 3, PG93.",
+      "coverage_basis": "These three short Greek headings summarize the book. Pinakes documents the manuscript rubric and Lorieux challenges received authorship of the series.",
+      "identity_limit": "The following entry contains the Life, not the three headings, and the biblical lemmas with scholia are another work.",
+      "next_action": "Locate or collate each surviving original in its native unit boundaries. Check every independent English translation and its rights, and review author standing before admission.",
+      "rights_limit": "The historical work, new critical text, digital encoding and each distinct translation have independent rights. A located edition does not establish redistribution permission."
+    },
+    {
+      "token": "Abd",
+      "author": "Hesychius of Jerusalem",
+      "title": "Epitome de Prophetis",
+      "source_ids": [
+        "hes",
+        "lor"
+      ],
+      "bibliographic_locator": "Obadiah’s short biography, digital item 4, PG93:1353.",
+      "coverage_basis": "The biographical tradition calls the prophet the third captain sent to Elijah; this differs from the tradition identifying him with the steward of Ahab.",
+      "identity_limit": "It proves neither an exegetical commentary on the prophet’s book nor historical identity of these men.",
+      "next_action": "Locate or collate each surviving original in its native unit boundaries. Check every independent English translation and its rights, and review author standing before admission.",
+      "rights_limit": "The historical work, new critical text, digital encoding and each distinct translation have independent rights. A located edition does not establish redistribution permission."
+    },
+    {
+      "token": "Abd",
+      "author": "Hesychius of Jerusalem",
+      "title": "Interpretatio in prophetas Abdiam et Zachariam (in catenis)",
+      "source_ids": [
+        "hes-sch",
+        "hes-id"
+      ],
+      "bibliographic_locator": "Greek Obadiah text and 53 separately keyed interpretations through the end of verse 21.",
+      "coverage_basis": "The online Greek matches each marked word to particular scholia; the final three in verse 21 interpret progress in virtue, vindication and divine rule.",
+      "identity_limit": "The host mentions Zechariah too. Retain this specific Obadiah text apart from the three Capita titles and the prophet’s Life.",
+      "next_action": "Locate or collate each surviving original in its native unit boundaries. Check every independent English translation and its rights, and review author standing before admission.",
+      "rights_limit": "The historical work, new critical text, digital encoding and each distinct translation have independent rights. A located edition does not establish redistribution permission."
+    },
+    {
+      "token": "Abd",
+      "author": "Greek catena compilers",
+      "title": "Catena in duodecim prophetas (Philotheus tradition)",
+      "source_ids": [
+        "cp-ent",
+        "his"
+      ],
+      "bibliographic_locator": "Greek catena on the Twelve, placed by specialists around the fifth and sixth centuries.",
+      "coverage_basis": "Manuscripts provide a search for the Obadiah scholia and individual authorities.",
+      "identity_limit": "Unverified personal rubrics or the identity of a manuscript compiler cannot assign a specific passage to a Father automatically.",
+      "next_action": "Locate or collate each surviving original in its native unit boundaries. Check every independent English translation and its rights, and review author standing before admission.",
+      "rights_limit": "The historical work, new critical text, digital encoding and each distinct translation have independent rights. A located edition does not establish redistribution permission."
+    },
+    {
+      "token": "Abd",
+      "author": "Ephrem the Syrian",
+      "title": "Explanatio in Abdiam prophetam (attributed)",
+      "source_ids": [
+        "eph",
+        "syr",
+        "his"
+      ],
+      "bibliographic_locator": "Syriac and Latin, Rome 1740 II pp.269–271; excerpts derived from Severus’s catena.",
+      "coverage_basis": "An edition-native bounded print witness is locatable and has an actual Latin translator, Petrus Benedictus.",
+      "identity_limit": "Transmitting scholia under Ephrem’s name does not settle personal attribution. Keep the medieval compiler, the ancient possible sources and the eighteenth-century editor separate.",
+      "next_action": "Locate or collate each surviving original in its native unit boundaries. Check every independent English translation and its rights, and review author standing before admission.",
+      "rights_limit": "The historical work, new critical text, digital encoding and each distinct translation have independent rights. A located edition does not establish redistribution permission."
+    },
+    {
+      "token": "Abd",
+      "author": "Ishoʿdad of Merv",
+      "title": "Commentary on the Old Testament",
+      "source_ids": [
+        "his"
+      ],
+      "bibliographic_locator": "Van den Eynde, CSCO303 (Syriac original) and 304 (French); 1969, Isaiah and the Twelve.",
+      "coverage_basis": "Provides a specific Syriac collection for finding the original Obadiah work.",
+      "identity_limit": "The modern French and English translations of his other biblical books do not establish the existence of an English Obadiah; verify the constituent extent and author standing.",
+      "next_action": "Locate or collate each surviving original in its native unit boundaries. Check every independent English translation and its rights, and review author standing before admission.",
+      "rights_limit": "The historical work, new critical text, digital encoding and each distinct translation have independent rights. A located edition does not establish redistribution permission."
+    },
+    {
+      "token": "Abd",
+      "author": "Haimo of Auxerre",
+      "title": "Enarratio in duodecim prophetas minores (in Abdiam)",
+      "source_ids": [
+        "grys",
+        "his"
+      ],
+      "bibliographic_locator": "Authentic Obadiah commentary, Gryson, CCCM135F.",
+      "coverage_basis": "Haimo wrote the first four, ending at Obadiah. Modern critical work separates his text from the independently surviving epitome of Jerome that replaces it in some manuscripts.",
+      "identity_limit": "Heiric’s contribution begins with the next prophet; the Halberstadt attribution in earlier print does not identify the actual author.",
+      "next_action": "Locate or collate each surviving original in its native unit boundaries. Check every independent English translation and its rights, and review author standing before admission.",
+      "rights_limit": "The historical work, new critical text, digital encoding and each distinct translation have independent rights. A located edition does not establish redistribution permission."
+    },
+    {
+      "token": "Abd",
+      "author": "Anonymous (Auxerre transmission)",
+      "title": "Epitome expositionis Hieronymi in Abdiam",
+      "source_ids": [
+        "grys",
+        "jer-crit"
+      ],
+      "bibliographic_locator": "Anonymous epitome edited separately with Gryson’s authentic Haimo text.",
+      "coverage_basis": "An actual independent abbreviation of Jerome found in the manuscript tradition at this position.",
+      "identity_limit": "It is neither the complete mature commentary by Jerome nor a recension that can fill missing Haimo units.",
+      "next_action": "Locate or collate each surviving original in its native unit boundaries. Check every independent English translation and its rights, and review author standing before admission.",
+      "rights_limit": "The historical work, new critical text, digital encoding and each distinct translation have independent rights. A located edition does not establish redistribution permission."
+    },
+    {
+      "token": "Abd",
+      "author": "Anonymous (disputed Victorine attribution)",
+      "title": "In Abdiam",
+      "source_ids": [
+        "vict"
+      ],
+      "bibliographic_locator": "PL175 cols.372–406, presented under Hugh; Paris BnF lat.14519 ff.291–300; Munich Clm631 ff.3–15; Rein 55 ff.215v–226r.",
+      "coverage_basis": "A continuous interpretive work. The longer witnesses in Munich and Rein reach the end of Obadiah, while the shorter Paris and printed versions end at differing points in the Lord’s Prayer.",
+      "identity_limit": "Proposed as Hugh’s, Richard’s or another writer’s. Select an actual witness and its bounds instead of conflating physical endings or treating the shared carrier with Joel as one work.",
+      "next_action": "Locate or collate each surviving original in its native unit boundaries. Check every independent English translation and its rights, and review author standing before admission.",
+      "rights_limit": "The historical work, new critical text, digital encoding and each distinct translation have independent rights. A located edition does not establish redistribution permission."
+    },
+    {
+      "token": "Abd",
+      "author": "Nicholas of Lyra",
+      "title": "Postilla litteralis in Abdiam",
+      "source_ids": [
+        "lat"
+      ],
+      "bibliographic_locator": "Pal. lat.108 ff.195ra–197ra, RB5885.",
+      "coverage_basis": "Physical bounded witness to the literal postil.",
+      "identity_limit": "Distinct from the concise moral postil on a single column.",
+      "next_action": "Locate or collate each surviving original in its native unit boundaries. Check every independent English translation and its rights, and review author standing before admission.",
+      "rights_limit": "The historical work, new critical text, digital encoding and each distinct translation have independent rights. A located edition does not establish redistribution permission."
+    },
+    {
+      "token": "Abd",
+      "author": "Nicholas of Lyra",
+      "title": "Postilla moralis super Abdiam",
+      "source_ids": [
+        "moral"
+      ],
+      "bibliographic_locator": "Pal. lat.116, f.203va, RB5958.",
+      "coverage_basis": "Physical bounded record of independent moral exposition on Obadiah.",
+      "identity_limit": "Jonah starts later on the same column. Its attribution and the material on the other side do not enlarge this constituent.",
+      "next_action": "Locate or collate each surviving original in its native unit boundaries. Check every independent English translation and its rights, and review author standing before admission.",
+      "rights_limit": "The historical work, new critical text, digital encoding and each distinct translation have independent rights. A located edition does not establish redistribution permission."
+    },
+    {
+      "token": "Abd",
+      "author": "Gilbertus Universalis",
+      "title": "Glossa super Danielem et duodecim prophetas",
+      "source_ids": [
+        "gil"
+      ],
+      "bibliographic_locator": "Saint-Omer MS220, gloss on Daniel and the Twelve.",
+      "coverage_basis": "Historical manuscript and an independent identifiable Twelve gloss for the Obadiah search.",
+      "identity_limit": "Do not claim a full book or a new verse attribution before locating the actual leaves, or equate this older gloss with its subsequent adaptation.",
+      "next_action": "Locate or collate each surviving original in its native unit boundaries. Check every independent English translation and its rights, and review author standing before admission.",
+      "rights_limit": "The historical work, new critical text, digital encoding and each distinct translation have independent rights. A located edition does not establish redistribution permission."
+    },
+    {
+      "token": "Abd",
+      "author": "Medieval Latin glossators",
+      "title": "Glossa ordinaria cum Biblia latina",
+      "source_ids": [
+        "glo"
+      ],
+      "bibliographic_locator": "IRHT’s digital ordinary gloss on the book of Abdias, number 43.",
+      "coverage_basis": "A distinct medieval collective text and a route into edition-appropriate biblical lemmata.",
+      "identity_limit": "The name of Walafrid in the old catalogue is not author verification for the particular gloss.",
+      "next_action": "Locate or collate each surviving original in its native unit boundaries. Check every independent English translation and its rights, and review author standing before admission.",
+      "rights_limit": "The historical work, new critical text, digital encoding and each distinct translation have independent rights. A located edition does not establish redistribution permission."
+    },
+    {
+      "token": "Abd",
+      "author": "Hugh of Saint-Cher",
+      "title": "Postilla in Abdiam",
+      "source_ids": [
+        "hug"
+      ],
+      "bibliographic_locator": "Paris Dominican postil, book 43 and explanatory prologue.",
+      "coverage_basis": "Documentary evidence of the commentary on the prophet and a separate commentary on a Jerome prologue.",
+      "identity_limit": "Independent of the Victorine text printed as by Hugh of Saint-Victor.",
+      "next_action": "Locate or collate each surviving original in its native unit boundaries. Check every independent English translation and its rights, and review author standing before admission.",
+      "rights_limit": "The historical work, new critical text, digital encoding and each distinct translation have independent rights. A located edition does not establish redistribution permission."
+    },
+    {
+      "token": "Abd",
+      "author": "Andrew of Saint Victor",
+      "title": "Expositio super duodecim prophetas",
+      "source_ids": [
+        "and",
+        "andcmp"
+      ],
+      "bibliographic_locator": "CCCM53G, 2007; Fidora and Hasselhoff volume cites a particular section about Ahab’s steward.",
+      "coverage_basis": "The book-specific original and its relation to Jerome’s discussion can be located.",
+      "identity_limit": "Medieval comparison with Jewish exegesis does not identify these works or determine dependence without further review.",
+      "next_action": "Locate or collate each surviving original in its native unit boundaries. Check every independent English translation and its rights, and review author standing before admission.",
+      "rights_limit": "The historical work, new critical text, digital encoding and each distinct translation have independent rights. A located edition does not establish redistribution permission."
+    },
+    {
+      "token": "Abd",
+      "author": "Rupert of Deutz",
+      "title": "In Abdiam prophetam commentariorum liber unus",
+      "source_ids": [
+        "rup",
+        "his"
+      ],
+      "bibliographic_locator": "Separate prologue 16 and single book 17 in the digital edition of his Twelve Prophets commentary.",
+      "coverage_basis": "This is an actual bounded Latin Obadiah constituent.",
+      "identity_limit": "Keep the book independent of neighboring Amos and Jonah and Rupert’s separate De sancta Trinitate.",
+      "next_action": "Locate or collate each surviving original in its native unit boundaries. Check every independent English translation and its rights, and review author standing before admission.",
+      "rights_limit": "The historical work, new critical text, digital encoding and each distinct translation have independent rights. A located edition does not establish redistribution permission."
+    },
+    {
+      "token": "Abd",
+      "author": "Albert the Great",
+      "title": "Commentarii in Abdiam prophetam",
+      "source_ids": [
+        "al",
+        "his"
+      ],
+      "bibliographic_locator": "Borgnet, Opera XIX, Enarrationes on the Twelve.",
+      "coverage_basis": "Original print and older book-specific harvest names can be compared.",
+      "identity_limit": "Do not merge unregistered work identities from similar title strings alone.",
+      "next_action": "Locate or collate each surviving original in its native unit boundaries. Check every independent English translation and its rights, and review author standing before admission.",
+      "rights_limit": "The historical work, new critical text, digital encoding and each distinct translation have independent rights. A located edition does not establish redistribution permission."
+    },
+    {
+      "token": "Abd",
+      "author": "William of Luxi",
+      "title": "Postilla super duodecim prophetas",
+      "source_ids": [
+        "lux"
+      ],
+      "bibliographic_locator": "Larger Postilla on the Twelve documented by CCCM219, which prints Jonah separately.",
+      "coverage_basis": "Identified work for an Obadiah manuscript search.",
+      "identity_limit": "An edition of Jonah and Baruch does not provide the Obadiah text or its exact bounds.",
+      "next_action": "Locate or collate each surviving original in its native unit boundaries. Check every independent English translation and its rights, and review author standing before admission.",
+      "rights_limit": "The historical work, new critical text, digital encoding and each distinct translation have independent rights. A located edition does not establish redistribution permission."
+    },
+    {
+      "token": "Abd",
+      "author": "Denis the Carthusian",
+      "title": "Enarratio in Abdiam prophetam",
+      "source_ids": [
+        "his"
+      ],
+      "bibliographic_locator": "Cologne 1533 and 1568, Latin commentaries naming Abdias; Montreuil 1900, Opera X.",
+      "coverage_basis": "Identifiable historic Twelve commentary, currently represented by a book-specific title in harvest.",
+      "identity_limit": "Collate the actual original before committing to chapter boundaries or finding English from collector attributions.",
+      "next_action": "Locate or collate each surviving original in its native unit boundaries. Check every independent English translation and its rights, and review author standing before admission.",
+      "rights_limit": "The historical work, new critical text, digital encoding and each distinct translation have independent rights. A located edition does not establish redistribution permission."
+    },
+    {
+      "token": "Abd",
+      "author": "Cornelius a Lapide",
+      "title": "Commentarius in Abdiam prophetam",
+      "source_ids": [
+        "lap",
+        "his"
+      ],
+      "bibliographic_locator": "Antwerp 1625 Latin commentary, online Argumentum and chapter I of Abdias.",
+      "coverage_basis": "The recent machine English is visible for this book and creditable as a distinct expression.",
+      "identity_limit": "Historical named English on the Gospels neither identifies a human English Obadiah nor permits importing a modern translation without checking its terms.",
+      "next_action": "Locate or collate each surviving original in its native unit boundaries. Check every independent English translation and its rights, and review author standing before admission.",
+      "rights_limit": "The historical work, new critical text, digital encoding and each distinct translation have independent rights. A located edition does not establish redistribution permission."
+    },
+    {
+      "token": "Abd",
+      "author": "Luis de León",
+      "title": "In Abdiam prophetam explanatio",
+      "source_ids": [
+        "leon",
+        "leon-bsb"
+      ],
+      "bibliographic_locator": "Salamanca 1589, volume I p.511 and following, before Galatians opens on p.683.",
+      "coverage_basis": "Two independent original print witnesses identify this substantial Augustinian commentary.",
+      "identity_limit": "The earlier Canticles and Psalm 26 and the following Galatians belong to the carrier, with independent extents and translation histories.",
+      "next_action": "Locate or collate each surviving original in its native unit boundaries. Check every independent English translation and its rights, and review author standing before admission.",
+      "rights_limit": "The historical work, new critical text, digital encoding and each distinct translation have independent rights. A located edition does not establish redistribution permission."
+    },
+    {
+      "token": "Abd",
+      "author": "Martín del Castillo",
+      "title": "Expositio Abdiae prophetae",
+      "source_ids": [
+        "cast",
+        "cast-d"
+      ],
+      "bibliographic_locator": "Reinhardt, Castillo no.9, citing the author’s own preface to Crisis Danielica.",
+      "coverage_basis": "A documented Franciscan commentary, initially lost in transit with a Daniel manuscript. Bibliographies report Antwerp 1657 or 1656; the scholar could not locate a copy.",
+      "identity_limit": "Hold as documented composition with unlocated text. A surviving 1658 Susanna printing and the older inconsistent 1556 notice do not supply an Obadiah book or English.",
+      "next_action": "Locate or collate each surviving original in its native unit boundaries. Check every independent English translation and its rights, and review author standing before admission.",
+      "rights_limit": "The historical work, new critical text, digital encoding and each distinct translation have independent rights. A located edition does not establish redistribution permission."
+    },
+    {
+      "token": "Abd",
+      "author": "Benito Arias Montano",
+      "title": "Commentaria in duodecim prophetas",
+      "source_ids": [
+        "arias",
+        "his"
+      ],
+      "bibliographic_locator": "Plantin, Antwerp 1571; author-revised edition 1583.",
+      "coverage_basis": "A personally authored commentary distinct from his editorial work on polyglot Bibles.",
+      "identity_limit": "Obadiah-specific names in the harvest and the whole-book title are provisional co-references until a specific edition and textual unit are matched.",
+      "next_action": "Identify the full original and every English expression in its own edition. Collate the opening and closing units and their actual biblical text, then verify attribution, standing and rights for each admission.",
+      "rights_limit": "Printed originals, digitized images, modern critical text, digital encoding and English translations have independent reuse conditions; a catalogue lead certifies none of their releases."
+    },
+    {
+      "token": "Abd",
+      "author": "Francisco Ribera",
+      "title": "In Librum Duodecim Prophetarum Commentarii",
+      "source_ids": [
+        "his"
+      ],
+      "bibliographic_locator": "Salamanca 1587; Richard Gibbons’s revised edition, Douai 1612; shorter historical selection Salamanca 1598.",
+      "coverage_basis": "The extensive complete source and the abridged selection have separate published expressions.",
+      "identity_limit": "Do not use the 1598 selecta as proof that all questions in the full original are held or translated.",
+      "next_action": "Identify the full original and every English expression in its own edition. Collate the opening and closing units and their actual biblical text, then verify attribution, standing and rights for each admission.",
+      "rights_limit": "Printed originals, digitized images, modern critical text, digital encoding and English translations have independent reuse conditions; a catalogue lead certifies none of their releases."
+    },
+    {
+      "token": "Abd",
+      "author": "Gaspar Sanchez",
+      "title": "In duodecim prophetas minores commentarii",
+      "source_ids": [
+        "his"
+      ],
+      "bibliographic_locator": "Lyon 1621, the Twelve with a paraphrase and separate Baruch commentary.",
+      "coverage_basis": "Signed original print containing a Obadiah constituent distinct from Sánchez’s major prophets commentaries.",
+      "identity_limit": "The separate Baruch heading and separately published Daniel/Ezekiel volume do not share the Obadiah scope.",
+      "next_action": "Identify the full original and every English expression in its own edition. Collate the opening and closing units and their actual biblical text, then verify attribution, standing and rights for each admission.",
+      "rights_limit": "Printed originals, digitized images, modern critical text, digital encoding and English translations have independent reuse conditions; a catalogue lead certifies none of their releases."
+    },
+    {
+      "token": "Abd",
+      "author": "Pedro de Figueiró",
+      "title": "Commentarios in duodecim prophetas minores",
+      "source_ids": [
+        "his"
+      ],
+      "bibliographic_locator": "Opera II, Lyon 1615; different works in volume I.",
+      "coverage_basis": "A specifically identified Latin Twelve Prophets commentary; Obadiah leaves and any published English remain to be collated.",
+      "identity_limit": "Neither the Psalms nor the Jeremiah and Lamentations material in the first volume belongs to this work.",
+      "next_action": "Identify the full original and every English expression in its own edition. Collate the opening and closing units and their actual biblical text, then verify attribution, standing and rights for each admission.",
+      "rights_limit": "Printed originals, digitized images, modern critical text, digital encoding and English translations have independent reuse conditions; a catalogue lead certifies none of their releases."
+    },
+    {
+      "token": "Abd",
+      "author": "Paulo de Palacios Salazar",
+      "title": "In XII prophetas quos minores vocant commentarius",
+      "source_ids": [
+        "his"
+      ],
+      "bibliographic_locator": "Vila Verde 1581; Cologne 1583; Lyon 1584.",
+      "coverage_basis": "Three historical editions identify the Portuguese author and work on the Twelve with Obadiah included.",
+      "identity_limit": "Distinct from Miguel de Palacio’s 1593 Salamanca Explanationes, despite closely related names.",
+      "next_action": "Identify the full original and every English expression in its own edition. Collate the opening and closing units and their actual biblical text, then verify attribution, standing and rights for each admission.",
+      "rights_limit": "Printed originals, digitized images, modern critical text, digital encoding and English translations have independent reuse conditions; a catalogue lead certifies none of their releases."
+    },
+    {
+      "token": "Abd",
+      "author": "Miguel de Palacio",
+      "title": "Explanationes in duodecim prophetas minores",
+      "source_ids": [
+        "his"
+      ],
+      "bibliographic_locator": "Salamanca 1593, Juan and Andrés Renaut.",
+      "coverage_basis": "Separate author work, with four senses named in its printed title.",
+      "identity_limit": "Do not identify Miguel with Paulo de Palacios or use the latter’s publication date.",
+      "next_action": "Identify the full original and every English expression in its own edition. Collate the opening and closing units and their actual biblical text, then verify attribution, standing and rights for each admission.",
+      "rights_limit": "Printed originals, digitized images, modern critical text, digital encoding and English translations have independent reuse conditions; a catalogue lead certifies none of their releases."
+    },
+    {
+      "token": "Abd",
+      "author": "Francisco de Messina",
+      "title": "Paraphrasis in duodecim prophetas",
+      "source_ids": [
+        "his"
+      ],
+      "bibliographic_locator": "Antwerp 1597, printed after the distinct Lectura in Zachariam.",
+      "coverage_basis": "The complete Obadiah exposition to locate is a prophet paraphrase; the longer host’s specially titled lecture belongs to Zechariah.",
+      "identity_limit": "The long Zechariah lecture cannot be taken as proof of a length-equivalent running commentary on Obadiah.",
+      "next_action": "Identify the full original and every English expression in its own edition. Collate the opening and closing units and their actual biblical text, then verify attribution, standing and rights for each admission.",
+      "rights_limit": "Printed originals, digitized images, modern critical text, digital encoding and English translations have independent reuse conditions; a catalogue lead certifies none of their releases."
+    },
+    {
+      "token": "Abd",
+      "author": "Cristóbal de Castro",
+      "title": "Commentariorum in duodecim prophetas libri duodecim",
+      "source_ids": [
+        "his"
+      ],
+      "bibliographic_locator": "Lyon 1615, Horace Cardon.",
+      "coverage_basis": "A named Jesuit work arranged in twelve books with a specific historical printing.",
+      "identity_limit": "Verify the actual Obadiah pages in the print before instantiating any original or English units.",
+      "next_action": "Identify the full original and every English expression in its own edition. Collate the opening and closing units and their actual biblical text, then verify attribution, standing and rights for each admission.",
+      "rights_limit": "Printed originals, digitized images, modern critical text, digital encoding and English translations have independent reuse conditions; a catalogue lead certifies none of their releases."
+    },
+    {
+      "token": "Abd",
+      "author": "Isaac-Louis Le Maistre de Sacy and collaborators",
+      "title": "Les Douze petits prophètes avec une explication",
+      "source_ids": [
+        "his"
+      ],
+      "bibliographic_locator": "Paris 1679 (two imprints); Paris 1680 second edition.",
+      "coverage_basis": "Documented literal and spiritual French exposition accompanying the translation contains the Twelve and supplies a contemporary source.",
+      "identity_limit": "Collaborative responsibility must be established by constituent; French is independent of historical English.",
+      "next_action": "Identify the full original and every English expression in its own edition. Collate the opening and closing units and their actual biblical text, then verify attribution, standing and rights for each admission.",
+      "rights_limit": "Printed originals, digitized images, modern critical text, digital encoding and English translations have independent reuse conditions; a catalogue lead certifies none of their releases."
+    },
+    {
+      "token": "Abd",
+      "author": "Louis de Carrières",
+      "title": "Commentaire litteral sur les douze petits prophetes",
+      "source_ids": [
+        "his"
+      ],
+      "bibliographic_locator": "Paris 1714; Nancy 1740 XIV pp.1–298.",
+      "coverage_basis": "An original French commentary distinct from the Maccabees exposition printed later in the latter volume.",
+      "identity_limit": "Its identity does not transfer from its publisher or from Calmet and other Catholic Bible commentators.",
+      "next_action": "Identify the full original and every English expression in its own edition. Collate the opening and closing units and their actual biblical text, then verify attribution, standing and rights for each admission.",
+      "rights_limit": "Printed originals, digitized images, modern critical text, digital encoding and English translations have independent reuse conditions; a catalogue lead certifies none of their releases."
+    },
+    {
+      "token": "Abd",
+      "author": "Antonio Patrono",
+      "title": "In duodecim prophetas minores commentarii",
+      "source_ids": [
+        "pat",
+        "his"
+      ],
+      "bibliographic_locator": "Naples 1743, two Latin volumes, Felix Carolus Mosca.",
+      "coverage_basis": "An identified Jesuit commentator on the Twelve and a separate published Latin source for the Obadiah survey.",
+      "identity_limit": "Confirm the precise Obadiah leaves in the first volume and the presence of any independent English translation.",
+      "next_action": "Identify the full original and every English expression in its own edition. Collate the opening and closing units and their actual biblical text, then verify attribution, standing and rights for each admission.",
+      "rights_limit": "Printed originals, digitized images, modern critical text, digital encoding and English translations have independent reuse conditions; a catalogue lead certifies none of their releases."
+    },
+    {
+      "token": "Abd",
+      "author": "Augustin Calmet",
+      "title": "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: Abdias",
+      "source_ids": [
+        "his"
+      ],
+      "bibliographic_locator": "Paris, Pierre Emery, 1715, first edition; Paris, Emery, Saugrain and Martin, 1719, corrected edition, Les XII Petits Prophetes.",
+      "coverage_basis": "Existing book-specific scholarly lead and complete-work search are retained together.",
+      "identity_limit": "An excerpt attributed to Calmet in another commentator does not replace the original French. Collate the specific print and source before making a scope claim.",
+      "next_action": "Identify the full original and every English expression in its own edition. Collate the opening and closing units and their actual biblical text, then verify attribution, standing and rights for each admission.",
+      "rights_limit": "Printed originals, digitized images, modern critical text, digital encoding and English translations have independent reuse conditions; a catalogue lead certifies none of their releases."
+    },
+    {
+      "token": "Abd",
+      "author": "Antonino Barcellona",
+      "title": "Parafrasi delle profezie di Abdia, Giona, Michea, Nahum, Abacuc, e Sofonia",
+      "source_ids": [
+        "bar",
+        "newer"
+      ],
+      "bibliographic_locator": "Venice 1828, Santini, volume V, part 2, Obadiah pp.5–20.",
+      "coverage_basis": "Identified Italian exposition with an independently bounded constituent.",
+      "identity_limit": "Work in Italian; establish the author’s standing, the operative biblical source and any English before admission.",
+      "next_action": "Locate or collate each surviving original in its native unit boundaries. Check every independent English translation and its rights, and review author standing before admission.",
+      "rights_limit": "The historical work, new critical text, digital encoding and each distinct translation have independent rights. A located edition does not establish redistribution permission."
+    },
+    {
+      "token": "Abd",
+      "author": "Norbert Peters",
+      "title": "Die Prophetie Obadjah’s untersucht und erklärt",
+      "source_ids": [
+        "peters",
+        "newer"
+      ],
+      "bibliographic_locator": "Paderborn 1892, Ferdinand Schöningh, 140 pages.",
+      "coverage_basis": "A monograph on the prophecy in German; scope expressly identified by title and edition.",
+      "identity_limit": "No whole text acquired or English independently established here.",
+      "next_action": "Locate or collate each surviving original in its native unit boundaries. Check every independent English translation and its rights, and review author standing before admission.",
+      "rights_limit": "The historical work, new critical text, digital encoding and each distinct translation have independent rights. A located edition does not establish redistribution permission."
+    },
+    {
+      "token": "Abd",
+      "author": "A. Johannes",
+      "title": "Commentar zu der Weissagung des Propheten Obadja",
+      "source_ids": [
+        "joh",
+        "newer"
+      ],
+      "bibliographic_locator": "Würzburg 1885, historical German edition.",
+      "coverage_basis": "An individually catalogued Obadiah exposition.",
+      "identity_limit": "Do not confuse with Johannes Theis. Confirm author’s full identity, source and standing before releasing content.",
+      "next_action": "Locate or collate each surviving original in its native unit boundaries. Check every independent English translation and its rights, and review author standing before admission.",
+      "rights_limit": "The historical work, new critical text, digital encoding and each distinct translation have independent rights. A located edition does not establish redistribution permission."
+    },
+    {
+      "token": "Abd",
+      "author": "Johannes Theis",
+      "title": "Die Weissagung des Abdias",
+      "source_ids": [
+        "theis",
+        "newer"
+      ],
+      "bibliographic_locator": "Trier, 1917, independent book.",
+      "coverage_basis": "The German study interprets the prophecy of Obadiah; a separate older publication and a later collaborative Twelve volume have independent authorship and scope.",
+      "identity_limit": "A current monograph reprint is not evidence of a historical English translation.",
+      "next_action": "Locate or collate each surviving original in its native unit boundaries. Check every independent English translation and its rights, and review author standing before admission.",
+      "rights_limit": "The historical work, new critical text, digital encoding and each distinct translation have independent rights. A located edition does not establish redistribution permission."
+    },
+    {
+      "token": "Abd",
+      "author": "Bartoloměj Kutal",
+      "title": "Commentarii in prophetas minores",
+      "source_ids": [
+        "kut",
+        "newer"
+      ],
+      "bibliographic_locator": "Olomouc, 1933, Libri prophetarum Amos et Abdiae, separate book section after Amos.",
+      "coverage_basis": "Original Latin verse translation and critical commentary on Obadiah through verse 21. His discussion compares the Greek and other witnesses and preserves distinctions among the prophetic homonyms.",
+      "identity_limit": "Amos and Obadiah have separate prolegomena and biblical assignments. No claim of a verified whole digital acquisition, English translation or reuse clearance.",
+      "next_action": "Locate or collate each surviving original in its native unit boundaries. Check every independent English translation and its rights, and review author standing before admission.",
+      "rights_limit": "The historical work, new critical text, digital encoding and each distinct translation have independent rights. A located edition does not establish redistribution permission."
+    }
+  ],
+  "queue_review": {
+    "command": "tools/commentary-work-index queue --book Abd --json",
+    "scope": "Complete prior queue at fabcac134b97808d89ce0517c034cf3e62823985.",
+    "totals": {
+      "actions": {
+        "excluded": 3,
+        "inspect-located-witness": 1,
+        "inspect-registered-edition": 1,
+        "locate-complete-edition": 23,
+        "review-author-standing": 52
+      },
+      "book_attributions": 77,
+      "books": 1,
+      "queue_entries": 80,
+      "registered_works": 1,
+      "scope": {
+        "eligible": 25,
+        "excluded": 3,
+        "unreviewed": 52
+      },
+      "verified_expressions": 0,
+      "whole_expressions": 0
+    },
+    "discovery_class_counts": {
+      "admitted_passages": 1,
+      "book_attributions": 77,
+      "witnesses": 2
+    },
+    "rows": [
+      {
+        "key": "work.augustine.de-civitate-dei",
+        "title": "De civitate Dei",
+        "author": "Augustine of Hippo",
+        "scope": "eligible",
+        "next_action": "inspect-registered-edition",
+        "discovery_classes": [
+          "admitted_passages"
+        ],
+        "observed_names": [
+          [
+            "Augustine",
+            "De civitate Dei"
+          ],
+          [
+            "Augustine of Hippo",
+            "De civitate Dei"
+          ]
+        ],
+        "work_id": "work.augustine.de-civitate-dei"
+      },
+      {
+        "key": "lead:cyril%20of%20alexandria/in%20xii%20prophetas",
+        "title": "In XII Prophetas",
+        "author": "Cyril of Alexandria",
+        "scope": "eligible",
+        "next_action": "inspect-located-witness",
+        "discovery_classes": [
+          "witnesses"
+        ],
+        "observed_names": [
+          [
+            "Cyril of Alexandria",
+            "In XII Prophetas"
+          ]
+        ]
+      },
+      {
+        "key": "lead:albert%20the%20great/commentarii%20in%20abdiam%20prophetam",
+        "title": "Commentarii in Abdiam prophetam",
+        "author": "Albert the Great",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Albert the Great",
+            "Commentarii in Abdiam prophetam"
+          ]
+        ]
+      },
+      {
+        "key": "lead:albert%20the%20great/commentarii%20in%20duodecim%20prophetas%20minores%20%28in%20abdiam%29",
+        "title": "Commentarii in duodecim prophetas minores (in Abdiam)",
+        "author": "Albert the Great",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Albert the Great",
+            "Commentarii in duodecim prophetas minores (in Abdiam)"
+          ]
+        ]
+      },
+      {
+        "key": "lead:albert%20the%20great/commentarii%20in%20prophetas%20minores%20%28in%20abdiam%29",
+        "title": "Commentarii in prophetas minores (In Abdiam)",
+        "author": "Albert the Great",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Albert the Great",
+            "Commentarii in prophetas minores (In Abdiam)"
+          ]
+        ]
+      },
+      {
+        "key": "lead:cornelius%20a%20lapide/commentaria%20in%20duodecim%20prophetas%20minores%20%28in%20abdiam%29",
+        "title": "Commentaria in duodecim prophetas minores (In Abdiam)",
+        "author": "Cornelius a Lapide",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Cornelius a Lapide",
+            "Commentaria in duodecim prophetas minores (In Abdiam)"
+          ]
+        ]
+      },
+      {
+        "key": "lead:cornelius%20a%20lapide/commentaria%20in%20duodecim%20prophetas%20minores%3A%20in%20abdiam",
+        "title": "Commentaria in duodecim prophetas minores: in Abdiam",
+        "author": "Cornelius a Lapide",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Cornelius a Lapide",
+            "Commentaria in duodecim prophetas minores: in Abdiam"
+          ]
+        ]
+      },
+      {
+        "key": "lead:cornelius%20a%20lapide/commentarius%20in%20abdiam%20prophetam",
+        "title": "Commentarius in Abdiam prophetam",
+        "author": "Cornelius a Lapide",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Cornelius a Lapide",
+            "Commentarius in Abdiam prophetam"
+          ]
+        ]
+      },
+      {
+        "key": "lead:cyril%20of%20alexandria/commentarius%20in%20abdiam%20prophetam",
+        "title": "Commentarius in Abdiam prophetam",
+        "author": "Cyril of Alexandria",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Cyril of Alexandria",
+            "Commentarius in Abdiam prophetam"
+          ]
+        ]
+      },
+      {
+        "key": "lead:cyril%20of%20alexandria/commentarius%20in%20xii%20prophetas%20minores",
+        "title": "Commentarius in xii prophetas minores",
+        "author": "Cyril of Alexandria",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Cyril of Alexandria",
+            "Commentarius in XII prophetas minores"
+          ],
+          [
+            "Cyril of Alexandria",
+            "Commentarius in duodecim prophetas minores"
+          ],
+          [
+            "Cyril of Alexandria",
+            "Commentarius in xii prophetas minores"
+          ],
+          [
+            "Cyril of Alexandria",
+            "Commentary on the Twelve Prophets"
+          ]
+        ]
+      },
+      {
+        "key": "lead:cyril%20of%20alexandria/commentarius%20in%20xii%20prophetas%20minores%20%28in%20abdiam%29",
+        "title": "Commentarius in XII prophetas minores (in Abdiam)",
+        "author": "Cyril of Alexandria",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Cyril of Alexandria",
+            "Commentarius in XII prophetas minores (in Abdiam)"
+          ]
+        ]
+      },
+      {
+        "key": "lead:denis%20the%20carthusian/enarratio%20in%20abdiam%20prophetam",
+        "title": "Enarratio in Abdiam prophetam",
+        "author": "Denis the Carthusian",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Denis the Carthusian",
+            "Enarratio in Abdiam prophetam"
+          ]
+        ]
+      },
+      {
+        "key": "lead:hugh%20of%20saint-cher/postilla%20in%20abdiam",
+        "title": "Postilla in Abdiam",
+        "author": "Hugh of Saint-Cher",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Abdiam"
+          ]
+        ]
+      },
+      {
+        "key": "lead:hugh%20of%20saint-cher/postillae%20in%20universa%20biblia%20%28on%20obadiah%29",
+        "title": "Postillae in universa Biblia (on Obadiah)",
+        "author": "Hugh of Saint-Cher",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia (on Obadiah)"
+          ]
+        ]
+      },
+      {
+        "key": "lead:jerome/commentariorum%20in%20abdiam%20prophetam%20liber%20unus",
+        "title": "Commentariorum in Abdiam prophetam liber unus",
+        "author": "Jerome",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Jerome",
+            "Commentariorum in Abdiam prophetam liber unus"
+          ]
+        ]
+      },
+      {
+        "key": "lead:jerome/commentarius%20in%20abdiam",
+        "title": "Commentarius in Abdiam",
+        "author": "Jerome",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Jerome",
+            "Commentarius in Abdiam"
+          ]
+        ]
+      },
+      {
+        "key": "lead:nicholas%20of%20lyra/postilla%20litteralis%20in%20abdiam",
+        "title": "Postilla litteralis in Abdiam",
+        "author": "Nicholas of Lyra",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis in Abdiam"
+          ]
+        ]
+      },
+      {
+        "key": "lead:nicholas%20of%20lyra/postilla%20litteralis%20super%20abdiam",
+        "title": "Postilla litteralis super Abdiam",
+        "author": "Nicholas of Lyra",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super Abdiam"
+          ]
+        ]
+      },
+      {
+        "key": "lead:nicholas%20of%20lyra/postilla%20litteralis%20super%20totam%20bibliam%20%28on%20obadiah%29",
+        "title": "Postilla litteralis super totam Bibliam (on Obadiah)",
+        "author": "Nicholas of Lyra",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam (on Obadiah)"
+          ]
+        ]
+      },
+      {
+        "key": "lead:rupert%20of%20deutz/in%20abdiam%20prophetam%20commentariorum%20liber%20unus",
+        "title": "In Abdiam prophetam commentariorum liber unus",
+        "author": "Rupert of Deutz",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Rupert of Deutz",
+            "In Abdiam prophetam commentariorum liber unus"
+          ]
+        ]
+      },
+      {
+        "key": "lead:rupert%20of%20deutz/in%20duodecim%20prophetas%20minores%20commentarii%20%28in%20abdiam%29",
+        "title": "In duodecim prophetas minores commentarii (In Abdiam)",
+        "author": "Rupert of Deutz",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Rupert of Deutz",
+            "In duodecim prophetas minores commentarii (In Abdiam)"
+          ]
+        ]
+      },
+      {
+        "key": "lead:theodoret%20of%20cyrus/in%20abdiam%20prophetam%20interpretatio",
+        "title": "In Abdiam prophetam interpretatio",
+        "author": "Theodoret of Cyrus",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Theodoret of Cyrus",
+            "In Abdiam prophetam interpretatio"
+          ]
+        ]
+      },
+      {
+        "key": "lead:theodoret%20of%20cyrus/interpretatio%20in%20duodecim%20prophetas%20minores%20%28in%20abdiam%29",
+        "title": "Interpretatio in duodecim prophetas minores (in Abdiam)",
+        "author": "Theodoret of Cyrus",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Theodoret of Cyrus",
+            "Interpretatio in duodecim prophetas minores (in Abdiam)"
+          ]
+        ]
+      },
+      {
+        "key": "lead:theodoret%20of%20cyrus/interpretatio%20in%20xii%20prophetas%20minores",
+        "title": "Interpretatio in xii prophetas minores",
+        "author": "Theodoret of Cyrus",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Theodoret of Cyrus",
+            "Commentarius in duodecim prophetas minores"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Commentary on the Twelve Prophets"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "In duodecim prophetas minores interpretatio"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Interpretatio in XII prophetas minores"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Interpretatio in duodecim prophetas minores"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Interpretatio in xii prophetas minores"
+          ]
+        ]
+      },
+      {
+        "key": "lead:walafrid%20strabo/glossa%20ordinaria%20on%20obadiah",
+        "title": "Glossa ordinaria on Obadiah",
+        "author": "Walafrid Strabo",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria on Obadiah"
+          ]
+        ]
+      },
+      {
+        "key": "lead:adam%20clarke/the%20holy%20bible%20with%20a%20commentary%20and%20critical%20notes",
+        "title": "The Holy Bible with a Commentary and Critical Notes",
+        "author": "Adam Clarke",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Adam Clarke",
+            "The Holy Bible with a Commentary and Critical Notes"
+          ],
+          [
+            "Adam Clarke",
+            "The Holy Bible with a Commentary and Critical Notes: Jeremiah"
+          ]
+        ]
+      },
+      {
+        "key": "lead:adam%20clarke/the%20holy%20bible%20with%20a%20commentary%20and%20critical%20notes%20%28on%20obadiah%29",
+        "title": "The Holy Bible with a Commentary and Critical Notes (on Obadiah)",
+        "author": "Adam Clarke",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Adam Clarke",
+            "The Holy Bible with a Commentary and Critical Notes (on Obadiah)"
+          ]
+        ]
+      },
+      {
+        "key": "lead:adam%20clarke/the%20holy%20bible%20with%20a%20commentary%20and%20critical%20notes%3A%20obadiah",
+        "title": "The Holy Bible with a Commentary and Critical Notes: Obadiah",
+        "author": "Adam Clarke",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Adam Clarke",
+            "The Holy Bible with a Commentary and Critical Notes: Obadiah"
+          ]
+        ]
+      },
+      {
+        "key": "lead:augustin%20calmet/commentaire%20litt%C3%A9ral%20sur%20tous%20les%20livres%20de%20l%27ancien%20et%20du%20nouveau%20testament%3A%20abdias",
+        "title": "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: Abdias",
+        "author": "Augustin Calmet",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: Abdias"
+          ]
+        ]
+      },
+      {
+        "key": "lead:benito%20arias%20montano/commentaria%20in%20duodecim%20prophetas",
+        "title": "Commentaria in duodecim prophetas",
+        "author": "Benito Arias Montano",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Benito Arias Montano",
+            "Commentaria in duodecim prophetas"
+          ]
+        ]
+      },
+      {
+        "key": "lead:carl%20friedrich%20keil/biblischer%20commentar%20%C3%BCber%20die%20zw%C3%B6lf%20kleinen%20propheten",
+        "title": "Biblischer Commentar über die zwölf kleinen Propheten",
+        "author": "Carl Friedrich Keil",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Carl Friedrich Keil",
+            "Biblischer Commentar über die zwölf kleinen Propheten"
+          ]
+        ]
+      },
+      {
+        "key": "lead:carl%20friedrich%20keil/biblischer%20commentar%20%C3%BCber%20die%20zw%C3%B6lf%20kleinen%20propheten%20%28obadja%29",
+        "title": "Biblischer Commentar über die zwölf kleinen Propheten (Obadja)",
+        "author": "Carl Friedrich Keil",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Carl Friedrich Keil",
+            "Biblischer Commentar über die zwölf kleinen Propheten (Obadja)"
+          ]
+        ]
+      },
+      {
+        "key": "lead:carl%20friedrich%20keil/biblischer%20commentar%20%C3%BCber%20die%20zw%C3%B6lf%20kleinen%20propheten%3A%20obadja",
+        "title": "Biblischer Commentar über die zwölf kleinen Propheten: Obadja",
+        "author": "Carl Friedrich Keil",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Carl Friedrich Keil",
+            "Biblischer Commentar über die zwölf kleinen Propheten: Obadja"
+          ]
+        ]
+      },
+      {
+        "key": "lead:carl%20paul%20caspari/der%20prophet%20obadja%20ausgelegt",
+        "title": "Der Prophet Obadja ausgelegt",
+        "author": "Carl Paul Caspari",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Carl Paul Caspari",
+            "Der Prophet Obadja ausgelegt"
+          ]
+        ]
+      },
+      {
+        "key": "lead:ebenezer%20henderson/the%20book%20of%20the%20twelve%20minor%20prophets%2C%20translated%20and%20commented%20upon%3A%20obadiah",
+        "title": "The Book of the Twelve Minor Prophets, Translated and Commented Upon: Obadiah",
+        "author": "Ebenezer Henderson",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Ebenezer Henderson",
+            "The Book of the Twelve Minor Prophets, Translated and Commented Upon: Obadiah"
+          ]
+        ]
+      },
+      {
+        "key": "lead:edward%20bouverie%20pusey/the%20minor%20prophets%2C%20with%20a%20commentary%20explanatory%20and%20practical",
+        "title": "The Minor Prophets, with a Commentary Explanatory and Practical",
+        "author": "Edward Bouverie Pusey",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Edward Bouverie Pusey",
+            "The Minor Prophets, with a Commentary Explanatory and Practical"
+          ],
+          [
+            "Edward Bouverie Pusey",
+            "The Minor Prophets, with a Commentary Explanatory and Practical (Micah)"
+          ]
+        ]
+      },
+      {
+        "key": "lead:edward%20bouverie%20pusey/the%20minor%20prophets%2C%20with%20a%20commentary%20explanatory%20and%20practical%20%28obadiah%29",
+        "title": "The Minor Prophets, with a Commentary Explanatory and Practical (Obadiah)",
+        "author": "Edward Bouverie Pusey",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Edward Bouverie Pusey",
+            "The Minor Prophets, with a Commentary Explanatory and Practical (Obadiah)"
+          ]
+        ]
+      },
+      {
+        "key": "lead:edward%20bouverie%20pusey/the%20minor%20prophets%2C%20with%20a%20commentary%20explanatory%20and%20practical%3A%20obadiah",
+        "title": "The Minor Prophets, with a Commentary Explanatory and Practical: Obadiah",
+        "author": "Edward Bouverie Pusey",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Edward Bouverie Pusey",
+            "The Minor Prophets, with a Commentary Explanatory and Practical: Obadiah"
+          ]
+        ]
+      },
+      {
+        "key": "lead:edward%20marbury/a%20commentarie%20or%20exposition%20upon%20the%20prophecie%20of%20obadiah",
+        "title": "A Commentarie or Exposition upon the Prophecie of Obadiah",
+        "author": "Edward Marbury",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Edward Marbury",
+            "A Commentarie or Exposition upon the Prophecie of Obadiah"
+          ]
+        ]
+      },
+      {
+        "key": "lead:ernst%20friedrich%20karl%20rosenm%C3%BCller/scholia%20in%20vetus%20testamentum%3A%20prophetae%20minores",
+        "title": "Scholia in Vetus Testamentum: Prophetae minores",
+        "author": "Ernst Friedrich Karl Rosenmüller",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Ernst Friedrich Karl Rosenmüller",
+            "Scholia in Vetus Testamentum: Prophetae minores"
+          ]
+        ]
+      },
+      {
+        "key": "lead:ferdinand%20hitzig/die%20zw%C3%B6lf%20kleinen%20propheten%20erkl%C3%A4rt",
+        "title": "Die zwölf kleinen Propheten erklärt",
+        "author": "Ferdinand Hitzig",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Ferdinand Hitzig",
+            "Die zwölf kleinen Propheten erklärt"
+          ]
+        ]
+      },
+      {
+        "key": "lead:ferdinand%20hitzig/die%20zw%C3%B6lf%20kleinen%20propheten%20erkl%C3%A4rt%3A%20obadja",
+        "title": "Die zwölf kleinen Propheten erklärt: Obadja",
+        "author": "Ferdinand Hitzig",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Ferdinand Hitzig",
+            "Die zwölf kleinen Propheten erklärt: Obadja"
+          ]
+        ]
+      },
+      {
+        "key": "lead:francisco%20ribera/commentarii%20in%20librum%20duodecim%20prophetarum%20%28in%20abdiam%29",
+        "title": "Commentarii in librum duodecim prophetarum (in Abdiam)",
+        "author": "Francisco Ribera",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Francisco Ribera",
+            "Commentarii in librum duodecim prophetarum (in Abdiam)"
+          ]
+        ]
+      },
+      {
+        "key": "lead:francisco%20ribera/in%20librum%20duodecim%20prophetarum%20commentarii",
+        "title": "In Librum Duodecim Prophetarum Commentarii",
+        "author": "Francisco Ribera",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Francisco Ribera",
+            "In Librum Duodecim Prophetarum Commentarii"
+          ],
+          [
+            "Francisco Ribera",
+            "In librum duodecim prophetarum commentarii"
+          ]
+        ]
+      },
+      {
+        "key": "lead:george%20hutcheson/an%20exposition%20of%20the%20twelve%20small%20prophets",
+        "title": "An Exposition of the Twelve Small Prophets",
+        "author": "George Hutcheson",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "George Hutcheson",
+            "An Exposition of the Twelve Small Prophets"
+          ]
+        ]
+      },
+      {
+        "key": "lead:george%20hutcheson/an%20exposition%20of%20the%20twelve%20small%20prophets%3A%20obadiah",
+        "title": "An Exposition of the Twelve Small Prophets: Obadiah",
+        "author": "George Hutcheson",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "George Hutcheson",
+            "An Exposition of the Twelve Small Prophets: Obadiah"
+          ]
+        ]
+      },
+      {
+        "key": "lead:haimo%20of%20auxerre/enarratio%20in%20duodecim%20prophetas%20minores%20%28in%20abdiam%29",
+        "title": "Enarratio in duodecim prophetas minores (in Abdiam)",
+        "author": "Haimo of Auxerre",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Haimo of Auxerre",
+            "Enarratio in duodecim prophetas minores (in Abdiam)"
+          ]
+        ]
+      },
+      {
+        "key": "lead:haymo%20of%20halberstadt/enarratio%20in%20abdiam%20prophetam",
+        "title": "Enarratio in Abdiam prophetam",
+        "author": "Haymo of Halberstadt",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Haymo of Halberstadt",
+            "Enarratio in Abdiam prophetam"
+          ]
+        ]
+      },
+      {
+        "key": "lead:haymo%20of%20halberstadt/enarratio%20in%20duodecim%20prophetas%20minores",
+        "title": "Enarratio in duodecim prophetas minores",
+        "author": "Haymo of Halberstadt",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Haymo of Halberstadt",
+            "Enarratio in duodecim prophetas minores"
+          ]
+        ]
+      },
+      {
+        "key": "lead:heinrich%20ewald/die%20propheten%20des%20alten%20bundes%20%28obadja%29",
+        "title": "Die Propheten des Alten Bundes (Obadja)",
+        "author": "Heinrich Ewald",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Heinrich Ewald",
+            "Die Propheten des Alten Bundes (Obadja)"
+          ]
+        ]
+      },
+      {
+        "key": "lead:heinrich%20ewald/die%20propheten%20des%20alten%20bundes%20erkl%C3%A4rt",
+        "title": "Die Propheten des Alten Bundes erklärt",
+        "author": "Heinrich Ewald",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Heinrich Ewald",
+            "Die Propheten des Alten Bundes erklärt"
+          ]
+        ]
+      },
+      {
+        "key": "lead:hesychius%20of%20jerusalem/commentarius%20brevis%20in%20duodecim%20prophetas%20minores",
+        "title": "Commentarius brevis in duodecim prophetas minores",
+        "author": "Hesychius of Jerusalem",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Hesychius of Jerusalem",
+            "Commentarius brevis in duodecim prophetas minores"
+          ],
+          [
+            "Hesychius of Jerusalem",
+            "Commentarius brevis in prophetas minores"
+          ]
+        ]
+      },
+      {
+        "key": "lead:hesychius%20of%20jerusalem/epitome%20%28brief%20commentary%29%20on%20the%20twelve%20prophets",
+        "title": "Epitome (brief commentary) on the Twelve Prophets",
+        "author": "Hesychius of Jerusalem",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Hesychius of Jerusalem",
+            "Epitome (brief commentary) on the Twelve Prophets"
+          ]
+        ]
+      },
+      {
+        "key": "lead:hugo%20grotius/annotationes%20in%20vetus%20testamentum",
+        "title": "Annotationes in Vetus Testamentum",
+        "author": "Hugo Grotius",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Hugo Grotius",
+            "Annotationes in Vetus Testamentum"
+          ]
+        ]
+      },
+      {
+        "key": "lead:hugo%20grotius/annotationes%20in%20vetus%20testamentum%20%28on%20obadiah%29",
+        "title": "Annotationes in Vetus Testamentum (on Obadiah)",
+        "author": "Hugo Grotius",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Hugo Grotius",
+            "Annotationes in Vetus Testamentum (on Obadiah)"
+          ]
+        ]
+      },
+      {
+        "key": "lead:johannes%20marck/commentarius%20in%20duodecim%20prophetas%20minores",
+        "title": "Commentarius in duodecim prophetas minores",
+        "author": "Johannes Marck",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Johannes Marck",
+            "Commentarius in duodecim prophetas minores"
+          ]
+        ]
+      },
+      {
+        "key": "lead:johannes%20oecolampadius/in%20minores%20prophetas%20commentarii",
+        "title": "In minores prophetas commentarii",
+        "author": "Johannes Oecolampadius",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Johannes Oecolampadius",
+            "In minores prophetas commentarii"
+          ]
+        ]
+      },
+      {
+        "key": "lead:johannes%20oecolampadius/in%20minores%20quos%20vocant%20prophetas%20commentarii%20%28in%20abdiam%29",
+        "title": "In minores quos vocant prophetas commentarii (in Abdiam)",
+        "author": "Johannes Oecolampadius",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Johannes Oecolampadius",
+            "In minores quos vocant prophetas commentarii (in Abdiam)"
+          ]
+        ]
+      },
+      {
+        "key": "lead:john%20calvin/praelectiones%20in%20abdiam%20prophetam",
+        "title": "Praelectiones in Abdiam prophetam",
+        "author": "John Calvin",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "John Calvin",
+            "Praelectiones in Abdiam prophetam"
+          ]
+        ]
+      },
+      {
+        "key": "lead:john%20calvin/praelectiones%20in%20duodecim%20prophetas%20minores%20%28obadiah%29",
+        "title": "Praelectiones in duodecim prophetas minores (Obadiah)",
+        "author": "John Calvin",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "John Calvin",
+            "Praelectiones in duodecim prophetas minores (Obadiah)"
+          ]
+        ]
+      },
+      {
+        "key": "lead:john%20calvin/praelectiones%20in%20duodecim%20prophetas%20minores%3A%20abdias",
+        "title": "Praelectiones in duodecim prophetas minores: Abdias",
+        "author": "John Calvin",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "John Calvin",
+            "Praelectiones in duodecim prophetas minores: Abdias"
+          ]
+        ]
+      },
+      {
+        "key": "lead:john%20gill/an%20exposition%20of%20the%20old%20testament",
+        "title": "An Exposition of the Old Testament",
+        "author": "John Gill",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "John Gill",
+            "An Exposition of the New Testament"
+          ],
+          [
+            "John Gill",
+            "An Exposition of the Old Testament"
+          ],
+          [
+            "John Gill",
+            "An Exposition of the Old Testament (Micah)"
+          ],
+          [
+            "John Gill",
+            "An Exposition of the Old Testament: Leviticus"
+          ],
+          [
+            "John Gill",
+            "An Exposition of the Old Testament: Numbers"
+          ],
+          [
+            "John Gill",
+            "An Exposition of the Old and New Testament"
+          ],
+          [
+            "John Gill",
+            "An Exposition of the Old and New Testaments"
+          ]
+        ]
+      },
+      {
+        "key": "lead:john%20gill/an%20exposition%20of%20the%20old%20testament%20%28on%20obadiah%29",
+        "title": "An Exposition of the Old Testament (on Obadiah)",
+        "author": "John Gill",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "John Gill",
+            "An Exposition of the Old Testament (on Obadiah)"
+          ]
+        ]
+      },
+      {
+        "key": "lead:john%20gill/an%20exposition%20of%20the%20old%20testament%3A%20obadiah",
+        "title": "An Exposition of the Old Testament: Obadiah",
+        "author": "John Gill",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "John Gill",
+            "An Exposition of the Old Testament: Obadiah"
+          ]
+        ]
+      },
+      {
+        "key": "lead:john%20trapp/a%20commentary%20or%20exposition%20upon%20the%20twelve%20minor%20prophets",
+        "title": "A Commentary or Exposition upon the Twelve Minor Prophets",
+        "author": "John Trapp",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "John Trapp",
+            "A Commentary or Exposition upon the Twelve Minor Prophets"
+          ]
+        ]
+      },
+      {
+        "key": "lead:john%20trapp/a%20commentary%20or%20exposition%20upon%20the%20twelve%20minor%20prophets%3A%20obadiah",
+        "title": "A Commentary or Exposition upon the Twelve Minor Prophets: Obadiah",
+        "author": "John Trapp",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "John Trapp",
+            "A Commentary or Exposition upon the Twelve Minor Prophets: Obadiah"
+          ]
+        ]
+      },
+      {
+        "key": "lead:matthew%20henry/an%20exposition%20of%20the%20old%20and%20new%20testament",
+        "title": "An Exposition of the Old and New Testament",
+        "author": "Matthew Henry",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Matthew Henry",
+            "An Exposition of the Old and New Testament"
+          ],
+          [
+            "Matthew Henry",
+            "An Exposition of the Old and New Testament (Micah)"
+          ],
+          [
+            "Matthew Henry",
+            "An Exposition of the Old and New Testament: Numbers"
+          ],
+          [
+            "Matthew Henry",
+            "An Exposition of the Old and New Testaments"
+          ]
+        ]
+      },
+      {
+        "key": "lead:matthew%20henry/an%20exposition%20of%20the%20old%20and%20new%20testament%20%28on%20obadiah%29",
+        "title": "An Exposition of the Old and New Testament (on Obadiah)",
+        "author": "Matthew Henry",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Matthew Henry",
+            "An Exposition of the Old and New Testament (on Obadiah)"
+          ]
+        ]
+      },
+      {
+        "key": "lead:matthew%20henry/an%20exposition%20of%20the%20old%20and%20new%20testament%3A%20obadiah",
+        "title": "An Exposition of the Old and New Testament: Obadiah",
+        "author": "Matthew Henry",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Matthew Henry",
+            "An Exposition of the Old and New Testament: Obadiah"
+          ]
+        ]
+      },
+      {
+        "key": "lead:matthew%20poole/annotations%20upon%20the%20holy%20bible",
+        "title": "Annotations upon the Holy Bible",
+        "author": "Matthew Poole",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Matthew Poole",
+            "Annotations upon the Holy Bible"
+          ],
+          [
+            "Matthew Poole",
+            "Synopsis Criticorum Aliorumque Sacrae Scripturae Interpretum"
+          ],
+          [
+            "Matthew Poole",
+            "Synopsis criticorum aliorumque Sacrae Scripturae interpretum"
+          ]
+        ]
+      },
+      {
+        "key": "lead:matthew%20poole/annotations%20upon%20the%20holy%20bible%20%28on%20obadiah%29",
+        "title": "Annotations upon the Holy Bible (on Obadiah)",
+        "author": "Matthew Poole",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Matthew Poole",
+            "Annotations upon the Holy Bible (on Obadiah)"
+          ]
+        ]
+      },
+      {
+        "key": "lead:matthew%20poole/annotations%20upon%20the%20holy%20bible%3A%20obadiah",
+        "title": "Annotations upon the Holy Bible: Obadiah",
+        "author": "Matthew Poole",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Matthew Poole",
+            "Annotations upon the Holy Bible: Obadiah"
+          ]
+        ]
+      },
+      {
+        "key": "lead:medieval%20latin%20glossators/glossa%20ordinaria%20cum%20biblia%20latina",
+        "title": "Glossa ordinaria cum Biblia latina",
+        "author": "Medieval Latin glossators",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "witnesses"
+        ],
+        "observed_names": [
+          [
+            "Medieval Latin glossators",
+            "Glossa ordinaria cum Biblia latina"
+          ]
+        ]
+      },
+      {
+        "key": "lead:theodore%20of%20mopsuestia/commentarius%20in%20abdiam",
+        "title": "Commentarius in Abdiam",
+        "author": "Theodore of Mopsuestia",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Theodore of Mopsuestia",
+            "Commentarius in Abdiam"
+          ]
+        ]
+      },
+      {
+        "key": "lead:theodore%20of%20mopsuestia/commentarius%20in%20duodecim%20prophetas%20%28in%20abdiam%29",
+        "title": "Commentarius in duodecim prophetas (in Abdiam)",
+        "author": "Theodore of Mopsuestia",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Theodore of Mopsuestia",
+            "Commentarius in duodecim prophetas (in Abdiam)"
+          ]
+        ]
+      },
+      {
+        "key": "lead:theodore%20of%20mopsuestia/commentary%20on%20the%20twelve%20prophets",
+        "title": "Commentary on the Twelve Prophets",
+        "author": "Theodore of Mopsuestia",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Theodore of Mopsuestia",
+            "Commentarius in XII prophetas minores"
+          ],
+          [
+            "Theodore of Mopsuestia",
+            "Commentarius in duodecim prophetas minores"
+          ],
+          [
+            "Theodore of Mopsuestia",
+            "Commentary on the Twelve Prophets"
+          ]
+        ]
+      },
+      {
+        "key": "lead:william%20lowth/a%20commentary%20upon%20the%20larger%20and%20lesser%20prophets%3A%20obadiah",
+        "title": "A Commentary upon the Larger and Lesser Prophets: Obadiah",
+        "author": "William Lowth",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "William Lowth",
+            "A Commentary upon the Larger and Lesser Prophets: Obadiah"
+          ]
+        ]
+      },
+      {
+        "key": "lead:martin%20luther/lectures%20on%20obadiah",
+        "title": "Lectures on Obadiah",
+        "author": "Martin Luther",
+        "scope": "excluded",
+        "next_action": "excluded",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Martin Luther",
+            "Lectures on Obadiah"
+          ]
+        ]
+      },
+      {
+        "key": "lead:martin%20luther/lectures%20on%20the%20minor%20prophets%20%28obadiah%29",
+        "title": "Lectures on the Minor Prophets (Obadiah)",
+        "author": "Martin Luther",
+        "scope": "excluded",
+        "next_action": "excluded",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Martin Luther",
+            "Lectures on the Minor Prophets (Obadiah)"
+          ]
+        ]
+      },
+      {
+        "key": "lead:martin%20luther/lectures%20on%20the%20minor%20prophets%3A%20obadiah",
+        "title": "Lectures on the Minor Prophets: Obadiah",
+        "author": "Martin Luther",
+        "scope": "excluded",
+        "next_action": "excluded",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Martin Luther",
+            "Lectures on the Minor Prophets: Obadiah"
+          ]
+        ]
+      }
+    ]
+  },
+  "reconciliations": [
+    "The local Clementine has one chapter of twenty-one verses. The established Greek crosswalk checks only verse 2 to Swete tlg0527.tlg040.1st1K-grc1; Brenton’s text divides the opening call to the nations differently. The sparse 1:17 and 1:21 Augustine membership is independent of that crosswalk. The Dods-edition paragraph is translated by George Wilson; intervening verses 18–20 remain absent. The active salvatores and Greek passive reading at verse 21 are a real exegetical question for Jerome and Augustine. Neither an equal ordinal nor that verbal parallel establishes a new edition-native verse link.",
+    "Jerome describes two age-distinct compositions: the earlier allegorical exposition, attested by the later author, and the later complete work addressed to Pammachius. Haimo’s authentic Obadiah and the anonymous epitome of Jerome that sometimes substitutes for it are separate again. In the Victorine tradition the printed ending differs from those of Rein, Paris and Munich. The identities attached to unknown Victorine authors and transmitted Syriac scholia remain unresolved.",
+    "The Incipit attributed to Jerome in a Bible, the ordinary gloss, and Hugh’s postil on the prologue are separate. An alternative biographical tradition identifies Obadiah with a captain sent by Ahaziah; another with Ahab’s steward. Do not resolve either tradition by silently adding modern 1 or 2 Kings holdings, or treat the biblical epigraph as confirming historical identity.",
+    "Julian of Eclanum’s tractate on Hosea, Joel and Amos ends before Obadiah. Its English and Latin cannot stand in for a commentary on Obadiah. Preserve Theodore of Mopsuestia, the disputed authors and the original three excluded records under the actual standing controls. No reader or source coverage was changed by this bibliography."
+  ],
+  "bound": "Documentary research for named witnesses; full publication, whole-source acquisition, English completeness and Catholic eligibility are separately established per work and expression."
+}

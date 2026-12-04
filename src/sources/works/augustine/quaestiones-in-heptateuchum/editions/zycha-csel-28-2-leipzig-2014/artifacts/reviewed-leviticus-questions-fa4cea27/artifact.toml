@@ -1,0 +1,20 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.reviewed-leviticus-questions-fa4cea27"
+edition_id = "edition.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+rights_status = "licensed"
+rights_jurisdiction = "International"
+license = "CC-BY-SA-4.0"
+rights_basis = "Joseph Zycha’s 1895 edition of Augustine; Jouve corrected and encoded the TEI for the University of Leipzig (2014). The retained XML header credits contributors and licenses the digital text under Creative Commons Attribution-ShareAlike 4.0 International, https://creativecommons.org/licenses/by-sa/4.0/. This selected and corrected adaptation uses the same license."
+derived_from = "artifact.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.tei-4309fac2"
+transformation = "Extract complete numbered questions 4, 5, 6, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19 from book 3 of the registered TEI, omit notes, normalize whitespace, and put one complete question on each successive UTF-8 line. Check the text against Zycha’s printed pages and correct OCR in the selected lines. The question number, limits and scan links are recorded with each passage."
+indexable = true
+notes = "The running text includes Augustine’s Latin and his Greek quotations. Neither the printed apparatus nor the modern translation is included. The source scan is available at https://archive.org/details/corpusscriptoru31wissgoog."
+storage = "tracked"
+retrieved = "2026-12-03"
+sha256 = "fa4cea27ba7c477a7439e1f332524cd2b35daa9f20017b4bab2938f04fc5a0d7"
+byte_size = 7082
+path = "src/sources/works/augustine/quaestiones-in-heptateuchum/editions/zycha-csel-28-2-leipzig-2014/artifacts/reviewed-leviticus-questions-fa4cea27/leviticus-questions.txt"
+encoding = "utf-8"

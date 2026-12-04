@@ -1,0 +1,20 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.ambrose.de-mysteriis.1896-npnf2-10-ccel.sections-1-59-aef72a81"
+edition_id = "edition.ambrose.de-mysteriis.1896-npnf2-10-ccel"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The exact complete offered text explicitly states Rights: Public Domain. Its nineteenth-century English translations and editorial matter are public domain in the United States by publication date. The original offered bytes, source credits and apparatus are preserved unchanged; no new text is reconstructed."
+rights_jurisdiction = "United States"
+source_url = "https://ccel.org/ccel/s/schaff/npnf210/cache/npnf210.txt"
+provenance = "All nine chapters and all 59 numbered sections in their original order. Each UTF-8 line is one section. The distinct 1880 print leaf identifiers and the exact English source line bounds are given with the passages."
+retrieved = "2026-12-03"
+sha256 = "aef72a8110003cd10a6270b807aa2dfa445569f7f07b13c5869e36eb0e232518"
+byte_size = 35308
+indexable = true
+encoding = "utf-8"
+derived_from = "artifact.ambrose.de-mysteriis.1896-npnf2-10-ccel.ccel-constituent-3b44a0d6"
+transformation = "Select the entire numbered paragraphs from the exact CCEL constituent. Remove the leading section number and bracketed numeric note calls, keeping bracketed words. Join physical line wraps with spaces. Restore textual §48 at physical line 33376 where this delivery numbers two successive paragraphs 49."
+path = "src/sources/works/ambrose/de-mysteriis/editions/1896-npnf2-10-ccel/artifacts/sections-1-59-aef72a81/de-mysteriis.txt"

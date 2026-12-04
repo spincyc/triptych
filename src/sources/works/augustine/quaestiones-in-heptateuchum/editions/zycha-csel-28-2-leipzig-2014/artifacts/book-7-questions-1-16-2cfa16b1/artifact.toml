@@ -1,0 +1,21 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.book-7-questions-1-16-2cfa16b1"
+edition_id = "edition.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014"
+storage = "tracked"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+rights_status = "licensed"
+rights_jurisdiction = "International"
+license = "CC-BY-SA-4.0"
+rights_basis = "The digital edition credits Jouve with OCR, correction and encoding and the University of Leipzig as publisher in 2014. Its TEI header licenses the file under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). The original Latin is by Augustine of Hippo. Joseph Zycha edited the 1895 printing (CSEL 28.2). Triptych’s extracted and print-corrected text is shared under the same terms."
+source_url = "https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0040/stoa074/stoa0040.stoa074.opp-lat1.xml"
+derived_from = "artifact.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.tei-4309fac2"
+transformation = "One physical line per complete numbered question in printed order. Extract the complete TEI chapter paragraphs, omit the book and question headings, marginal matter, apparatus and page/line breaks, normalize spaces and compare with the digitized 1895 printing. Preserve the editor’s brackets; quotation marks and paragraph spacing are normalized. Correct misread Iudas, Iebus, Ieroboam and Iunoni, restore et dabo ei filiam meam <Axam> at VII.3 and the Greek κλαυθμός at VII.12, and read siue in both alternatives in VII.7. Correct erroneous punctuation and spacing against the printed pages."
+provenance = "Augustine, Quaestiones in Heptateuchum, book 7, questions 1–16, CSEL 28.2, pp. 449–458. Every complete body was checked in the registered 1895 Harvard/Google facsimile artifact.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-1895.harvard-google-pdf-d03c5ca0 (SHA-256 d03c5ca0ef40f5fc9a7b60c81769ac8a8e2b126c18b06d12afe5c1eaf3d1e536). For these pages the zero-based Internet Archive leaf is the printed page plus 34. The pinned Leipzig XML preserves the digital witness before corrections."
+indexable = true
+retrieved = "2026-12-03"
+sha256 = "2cfa16b19d1c86d544edde46917401660ccd6c8517e7ebb0faad45a4c54d42a8"
+byte_size = 14155
+path = "src/sources/works/augustine/quaestiones-in-heptateuchum/editions/zycha-csel-28-2-leipzig-2014/artifacts/book-7-questions-1-16-2cfa16b1/book-7-questions-1-16.txt"
+encoding = "utf-8"

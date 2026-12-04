@@ -1,0 +1,2126 @@
+{
+  "schema": "triptych-commentary-acquisition/v1",
+  "audited_on": "2026-12-03",
+  "subject": "Joshua whole-work catalogue discovery",
+  "selection": "Reviewed all 63 pre-audit Joshua queue identities, two broad catalogues, named editions and individual primary-text arguments. Catalogue evidence and inspected literary treatment are distinguished within each lead.",
+  "catalogues": [
+    {
+      "id": "sc-2025",
+      "title": "Institut des Sources Chrétiennes and Éditions du Cerf, Liste des publications",
+      "url": "https://sourceschretiennes.org/sites/default/files/documents/sc_liste_numerique_13.pdf",
+      "checked_on": "2026-12-03",
+      "query": "Search all pages and title continuations for Josué, Jésus Navé, Josue, Joshua, Heptateu and Octateu. SC 71 gives Annie Jaubert’s edition of Origen. Compare the individual BnF title and the historical GCS volume.",
+      "edition": "March 2025 numerical catalogue",
+      "sha256": "8e4ac38d96da15c9810d4a7825c837652106ba0f2f2e18507603bb5c6445b0aa"
+    },
+    {
+      "id": "leipzig-csel",
+      "title": "Open Greek and Latin, Leipzig CSEL digital work catalogue",
+      "url": "https://github.com/OpenGreekAndLatin/csel-dev/tree/2813e3a52b4206df0324299e5110e5bd0d95cee4/data",
+      "checked_on": "2026-12-03",
+      "query": "Search the 264 work-title records and 67 author groups for iosua|iosue|josua|josué|iesu na|jesu na|heptateu|octateu|mendaci|offici. Resolve Augustine’s two similarly named moral works and the separately marked Joshua constituent of the Latin Heptateuchos.",
+      "edition": "csel-dev Git tree 2813e3a52b4206df0324299e5110e5bd0d95cee4",
+      "tree_sha": "2813e3a52b4206df0324299e5110e5bd0d95cee4",
+      "matched_titles": [
+        {
+          "urn": "urn:cts:latinLit:stoa0040.stoa029",
+          "title": "Contra Mendacium",
+          "catalogue": "https://github.com/OpenGreekAndLatin/csel-dev/tree/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0040/stoa029/__cts__.xml"
+        },
+        {
+          "urn": "urn:cts:latinLit:stoa0040.stoa050",
+          "title": "De Mendacio",
+          "catalogue": "https://github.com/OpenGreekAndLatin/csel-dev/tree/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0040/stoa050/__cts__.xml"
+        },
+        {
+          "urn": "urn:cts:latinLit:stoa0040.stoa070",
+          "title": "Locutiones in Heptateuchum",
+          "catalogue": "https://github.com/OpenGreekAndLatin/csel-dev/tree/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0040/stoa070/__cts__.xml"
+        },
+        {
+          "urn": "urn:cts:latinLit:stoa0040.stoa074",
+          "title": "Quaestiones in Heptateuchum",
+          "catalogue": "https://github.com/OpenGreekAndLatin/csel-dev/tree/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0040/stoa074/__cts__.xml"
+        },
+        {
+          "urn": "urn:cts:latinLit:stoa0104c.stoa001",
+          "title": "Heptateuchos",
+          "catalogue": "https://github.com/OpenGreekAndLatin/csel-dev/tree/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0104c/stoa001/__cts__.xml"
+        }
+      ]
+    },
+    {
+      "id": "orig-1921",
+      "title": "Wielkopolska Biblioteka Cyfrowa, Origenes Werke VII",
+      "edition": "W. A. Baehrens, Homilien zum Hexateuch in Rufins Übersetzung, part 2, Leipzig, 1921, GCS 30.",
+      "url": "https://www.wbc.poznan.pl/publication/127165",
+      "query": "Inspect the edition’s three constituents on Numbers, Joshua and Judges.",
+      "checked_on": "2026-12-03",
+      "sha256": "7114d4a7c3e0453a68bb6d561704d1a478f0114262f9c47be8e6bc5008938bc1"
+    },
+    {
+      "id": "orig-bnf",
+      "title": "Bibliothèque nationale de France, FRBNF37193651",
+      "edition": "SC 71, Annie Jaubert, Homélies sur Josué, reprint of the first edition.",
+      "url": "https://catalogue.bnf.fr/ark:/12148/cb37193651n",
+      "query": "Verify Rufinus’s Latin, the critical text prepared by Baehrens and Jaubert’s French editorial/translation roles.",
+      "checked_on": "2026-12-03",
+      "sha256": "5629bde756ec2dcda42f3bfb005b33de9329b34f94d75ea9eea5cb18c9c07d0e"
+    },
+    {
+      "id": "orig-count",
+      "title": "Biblindex, work-edition of In Iesu Nave homiliae XXVI",
+      "edition": "SC 71 (1960/2000), 26 homilies known together from Rufinus’s Latin.",
+      "url": "https://monitoring.biblindex.org/fr/work-editions/homelies-sur-josue",
+      "query": "Check the explicit homily count and language; do not infer that a complete Greek witness survives.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "ser-zrh",
+      "title": "Zentralbibliothek Zürich, e-rara platform",
+      "edition": "Mainz, Johann Albin, 1609; VD17 12:121516Z; first volume, 576 numbered pages.",
+      "url": "https://doi.org/10.3931/e-rara-113438",
+      "query": "Read the catalogue and complete IIIF structure. Its 612 canvases distinguish the Joshua narrative before Joshua’s own biblical book from Liber secundus opening the book itself.",
+      "checked_on": "2026-12-03",
+      "sha256": "d858686c6cba51d94c3b7ad1b2d8de18039dd18a04bdd97fd194e79dd17a2015",
+      "manifest": "https://www.e-rara.ch/i3f/v20/29103434/manifest",
+      "manifest_sha256": "1dabb06646f15c5f04ee8067f160d22c1fd88157e4bd1d52f5f15545aaa3c529",
+      "inspected_ranges": [
+        {
+          "label": "Titelblatt",
+          "first_canvas": "https://www.e-rara.ch/i3f/v20/29103434/canvas/29103440"
+        },
+        {
+          "label": "De Iosue liber primus.",
+          "first_canvas": "https://www.e-rara.ch/i3f/v20/29103434/canvas/29103456"
+        },
+        {
+          "label": "Liber secundus, qui ipsum Iosuae librum explicat ...",
+          "first_canvas": "https://www.e-rara.ch/i3f/v20/29103434/canvas/29103666"
+        }
+      ]
+    },
+    {
+      "id": "ser-mur",
+      "title": "Universidad de Murcia, historical collection, through Biblioteca Virtual Miguel de Cervantes",
+      "edition": "Tomus posterior, 1610, S-B-1160 (2), 488 numbered pages.",
+      "url": "https://www.cervantesvirtual.com/portales/nancy_morejon/obra/nicolai-serari-societatis-iesus-theologi-et-sacrarum-literarum-in-moguntina-commentariorum-in-librum-iosue-tomus-posterior-0/",
+      "query": "Inspect this separate digitized original’s second-volume designation, date, shelfmark and extent.",
+      "checked_on": "2026-12-03",
+      "digital_original": "https://hdl.handle.net/11169/6228"
+    },
+    {
+      "id": "veneto",
+      "title": "Biblioteche in Polo, Veneto, VIA00409982",
+      "edition": "Andreas Masius, Antwerp: Christopher Plantin, 1574.",
+      "url": "https://binp.regione.veneto.it/SebinaOpac/resource/iosuae-imperatoris-historia-illustrata-atque-explicata-ab-andrea-masio-quae-hoc-opere-contineantur-p/VIA00409982",
+      "query": "Inspect title, publisher and the copy-level note identifying faults at 2G and 2H.",
+      "checked_on": "2026-12-03",
+      "sha256": "05fb8e6ccdada44019806f0586bdde5dd66fda84fe150da0c5213561318e4f75"
+    },
+    {
+      "id": "mas-museum",
+      "title": "Wosinsky Mór Museum, historical library, II/3681",
+      "edition": "Plantin’s 1574 Antwerp Iosuae imperatoris historia.",
+      "url": "https://womm.hu/reszletek/16931707150082/2019-januar---andreas-masius%3A-iosuae-imperatoris-historia-illustrata-atq-explicata",
+      "query": "Compare the museum’s own holding and collation, 154,[2],350,[30] pages, with the imperfect Veneto exemplar.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "gallus",
+      "title": "Open Greek and Latin, Peiper’s Heptateuchos",
+      "edition": "Rudolf Peiper, CSEL 23, 1891; Leipzig stoa0104c.stoa001.opp-lat1.",
+      "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0104c/stoa001/stoa0104c.stoa001.opp-lat1.xml",
+      "query": "Read the separately labelled IESV NAVE constituent, inspect line numbers and adjacent book divisions; constant edition revision is pinned in its URL.",
+      "checked_on": "2026-12-03",
+      "sha256": "669eccf78a3ece38bad11e261aedd8630ef72b1af65331d3bea7ba4d3324b2a3"
+    },
+    {
+      "id": "amb",
+      "title": "Nicene and Post-Nicene Fathers, On the Duties of the Clergy III",
+      "edition": "NPNF series 2, vol. 10 (1896), III.10 §§67–69.",
+      "url": "https://www.newadvent.org/fathers/34013.htm",
+      "query": "Read Ambrose’s explanation of the Gibeonite deception, confirmed oath and hereditary service and check the edition byline.",
+      "checked_on": "2026-12-03",
+      "sha256": "e2e2a43b6c4ac34d886fe1da430630a426fd3b8d1b465311f1f78d71c008df4f"
+    },
+    {
+      "id": "just",
+      "title": "Ante-Nicene Fathers, Dialogue with Trypho, chapters 109–124",
+      "edition": "Marcus Dods and George Reith, ANF 1 (1885), chapter CXIII.",
+      "url": "https://www.newadvent.org/fathers/01288.htm",
+      "query": "Read the full numbered unit and distinguish Moses’s naming of Joshua, allotment of the land, extended daylight and flint knives.",
+      "checked_on": "2026-12-03",
+      "sha256": "2df01a0905461fcf297875780fb3d98f64b362e8d4144f750b45683283dacc79"
+    },
+    {
+      "id": "cyr",
+      "title": "Nicene and Post-Nicene Fathers, Catechetical Lecture X",
+      "edition": "Edwin Hamilton Gifford, NPNF series 2, vol. 7, X.11.",
+      "url": "https://www.newadvent.org/fathers/310110.htm",
+      "query": "Read the unit on Jordan, the inheritance, Rahab and Jericho. Compare the transmitted lecture with the already registered work.",
+      "checked_on": "2026-12-03",
+      "sha256": "b85a6b49cb4f44ae7dc3344d66561e269ac9243a96fdd639b293496f46af7126"
+    },
+    {
+      "id": "clement",
+      "title": "Ante-Nicene Fathers, 1 Clement",
+      "edition": "John Keith, ANF 9 (1896), chapter XII.",
+      "url": "https://www.newadvent.org/fathers/1010.htm",
+      "query": "Read the whole section on Rahab’s hospitality and the meaning assigned to the scarlet thread.",
+      "checked_on": "2026-12-03",
+      "sha256": "3369de31345faddb272d08e90d8d47b8a5bc8f9005bca2f2c7bda2f9332700d6"
+    },
+    {
+      "id": "aug",
+      "title": "Nicene and Post-Nicene Fathers, To Consentius, Against Lying",
+      "edition": "H. Browne, NPNF series 1, vol. 3, numbered §§32–34.",
+      "url": "https://www.newadvent.org/fathers/1313.htm",
+      "query": "Read the moral distinction Augustine develops between Rahab’s mercy and her falsehood. Compare the two independent Leipzig Latin work titles.",
+      "checked_on": "2026-12-03",
+      "sha256": "fb162c4b6c8942c3a829911a51e60d61238c1e8fa68559b2947206c1ecdaa032"
+    }
+  ],
+  "catalogue_leads": [
+    {
+      "token": "Jos",
+      "author": "Origen",
+      "title": "Homiliae in Iesu Nave",
+      "aliases": [
+        "In Iesu Nave homiliae XXVI",
+        "Homilies on Joshua"
+      ],
+      "bibliographic_locator": "GCS 30, Origenes Werke VII, Baehrens (1921), Joshua constituent. SC 71 (1960; reprint 2000).",
+      "coverage_basis": "Twenty-six homilies expound Joshua in the extant Latin version by Rufinus.",
+      "identity_limit": "Do not merge the three homily series physically printed together in GCS 30. The complete Latin translation, Greek fragments, French edition and English translation each require distinct accounting.",
+      "rights_limit": "The old Latin printing is public domain in the US. No republication grant was established for the French edition or a modern English translation.",
+      "next_action": "Locate the first and last Joshua homilies within the historical printing, enumerate all 26 and survey the complete English version and surviving Greek fragments.",
+      "source_ids": [
+        "sc-2025",
+        "orig-1921",
+        "orig-bnf",
+        "orig-count"
+      ]
+    },
+    {
+      "token": "Jos",
+      "author": "Nicolaus Serarius",
+      "title": "Iosue, ab utero ad ipsum usque tumulum: commentarius",
+      "aliases": [
+        "Commentariorum in librum Iosue",
+        "Josue ab utero ad ipsum usque tumulum"
+      ],
+      "bibliographic_locator": "Mainz, Johann Albin, 1609–1610. Zürich first-volume DOI 10.3931/e-rara-113438, Murcia second volume S-B-1160 (2).",
+      "coverage_basis": "A five-book commentary treats Joshua before his conquest, the book of Joshua itself, the wars and his death. In the Zürich manifest, book II explicitly opens exposition of his own book.",
+      "identity_limit": "These two historical volumes represent the same work. The first volume on its own has only 576 numbered pages and cannot close the five-book roster. Earlier episodes from the Pentateuch need book-specific verification.",
+      "rights_limit": "Historical printed Latin is public domain. Check reproduction terms and attribution for both institutional carriers individually.",
+      "next_action": "Verify volume II against its title/colophon and inventory joins between all five native books and the two physical controls before assigning any scripture edges.",
+      "source_ids": [
+        "ser-zrh",
+        "ser-mur"
+      ]
+    },
+    {
+      "token": "Jos",
+      "author": "Andreas Masius",
+      "title": "Iosuae imperatoris historia illustrata atque explicata",
+      "aliases": [
+        "Iosuae imperatoris historia",
+        "Historia Iosuae"
+      ],
+      "bibliographic_locator": "Antwerp, Christopher Plantin, 1574. Veneto VIA00409982 and Wosinsky Mór Museum II/3681.",
+      "coverage_basis": "The separately titled exposition names Joshua throughout its bibliographic identity. The museum records the printed extent; the Veneto exemplar is defective.",
+      "identity_limit": "Distinguish the printed biblical text, Masius’s explanation and accompanying material. The specific losses at signatures 2G and 2H in one exemplar prevent a claim of completeness based on that copy.",
+      "rights_limit": "The 1574 printing is public domain. The institutional notices establish holdings; digital rights and a complete reusable copy still require confirmation.",
+      "next_action": "Find a complete scan, compare with the cited collations and separate biblical versions, Masius’s commentary and paratext. Check project standing and any English expression.",
+      "source_ids": [
+        "veneto",
+        "mas-museum"
+      ]
+    },
+    {
+      "token": "Jos",
+      "author": "Cyprianus Gallus",
+      "title": "Heptateuchos",
+      "aliases": [
+        "Heptateuchus",
+        "Cypriani Galli poetae Heptateuchos"
+      ],
+      "bibliographic_locator": "Peiper, CSEL 23 (1891); textpart n=ies in stoa0104c.stoa001.opp-lat1, lines 1–585.",
+      "coverage_basis": "Direct TEI inspection confirms IESV NAVE as the work’s Joshua constituent and all 585 numbered lines.",
+      "identity_limit": "This is the same seven-book poem already catalogued under preceding books. Preserve the named Latin poet separately from Cyprian of Carthage; individual units may be paraphrase.",
+      "rights_limit": "The historical print is public domain; specific digital rights must be checked before reuse.",
+      "next_action": "Check author standing and collation of the whole poem, then distinguish exegetical passages from simple verse retelling.",
+      "source_ids": [
+        "leipzig-csel",
+        "gallus"
+      ]
+    },
+    {
+      "token": "Jos",
+      "author": "Ambrose of Milan",
+      "title": "De officiis",
+      "aliases": [
+        "De officiis ministrorum",
+        "On the Duties of the Clergy"
+      ],
+      "bibliographic_locator": "Ambrose, De officiis III.10, especially §§67–69, NPNF series 2, vol. 10.",
+      "coverage_basis": "Ambrose explicitly interprets Joshua 9. He evaluates Joshua’s trust, the binding force of the oath to the Gibeonites, and the service imposed after the deceit is discovered.",
+      "identity_limit": "The three-book Ambrosian treatise is separate from Cicero’s De officiis and other works on the clergy. A heading about contracts alone would not establish this Joshua reading.",
+      "rights_limit": "The historical US printing is public domain. This web delivery separately credits a modern editor; identify and verify usable original and translation bytes before admission.",
+      "next_action": "Identify complete Latin and historical English print witnesses, distinguish book/chapter from continuous section numbers, and collate the complete argument.",
+      "source_ids": [
+        "amb"
+      ]
+    },
+    {
+      "token": "Jos",
+      "author": "Justin Martyr",
+      "title": "Dialogus cum Tryphone",
+      "aliases": [
+        "Dialogue with Trypho"
+      ],
+      "bibliographic_locator": "Justin, Dialogue CXIII, ANF 1, translated by Marcus Dods and George Reith.",
+      "coverage_basis": "Justin uses the allotment of the land, halted sun (Joshua 10) and second circumcision with stone knives (Joshua 5) to explain the relation of Joshua and Christ.",
+      "identity_limit": "The single native chapter has several separate scriptural loci. Joshua’s earlier renaming belongs to Numbers. Elsewhere in the dialogue, Jesus son of Josedec is a different person.",
+      "rights_limit": "The historical US printing is public domain. This web delivery separately credits a modern editor; identify and verify usable original and translation bytes before admission.",
+      "next_action": "Open the registered dialogue’s complete original and English expressions, check the historical print and review each of chapter CXIII’s separate biblical passages.",
+      "source_ids": [
+        "just"
+      ],
+      "work_id": "work.justin-martyr.dialogus-cum-tryphone"
+    },
+    {
+      "token": "Jos",
+      "author": "Cyril of Jerusalem and the Jerusalem catechetical tradition",
+      "title": "Catechetical Lectures",
+      "aliases": [
+        "Catecheses",
+        "Catechetical Lecture X"
+      ],
+      "bibliographic_locator": "Catechetical Lecture X.11, Edwin Hamilton Gifford, NPNF series 2, volume 7.",
+      "coverage_basis": "The unit compares Joshua’s beginning at Jordan (Joshua 3), rescue of Rahab and fall of Jericho (Joshua 6) to Christ. It names the allotment separately.",
+      "identity_limit": "The source work includes attribution distinctions within the Jerusalem catechetical tradition. This lead names the ordinary tenth lecture, separate from the later mystagogical lectures.",
+      "rights_limit": "The historical US printing is public domain. This web delivery separately credits a modern editor; identify and verify usable original and translation bytes before admission.",
+      "next_action": "Check the complete Greek and English ordinary lecture roster, expression rights and chapter X.11’s separate focused extents.",
+      "source_ids": [
+        "cyr"
+      ],
+      "work_id": "work.cyril-of-jerusalem.catechetical-lectures"
+    },
+    {
+      "token": "Jos",
+      "author": "Clement of Rome",
+      "title": "Epistula ad Corinthios",
+      "aliases": [
+        "1 Clement",
+        "First Epistle of Clement to the Corinthians"
+      ],
+      "bibliographic_locator": "1 Clement XII, John Keith, ANF 9 (1896).",
+      "coverage_basis": "The author develops Rahab’s reception and concealment of the spies in Joshua 2 and interprets the scarlet cord as a sign of redemption.",
+      "identity_limit": "The registered work is the letter of Rome to Corinth attributed to Clement. It is separate from the so-called Second Clement and from later anonymous writings under Clement’s name.",
+      "rights_limit": "The historical US printing is public domain. This web delivery separately credits a modern editor; identify and verify usable original and translation bytes before admission.",
+      "next_action": "Collate the complete independently numbered epistle and its Greek witness; establish the treatment of Rahab and the cord from the full native chapter.",
+      "source_ids": [
+        "clement"
+      ],
+      "work_id": "work.clement-of-rome.first-epistle-to-the-corinthians"
+    },
+    {
+      "token": "Jos",
+      "author": "Augustine of Hippo",
+      "title": "Contra mendacium",
+      "aliases": [
+        "Against Lying",
+        "To Consentius, Against Lying"
+      ],
+      "bibliographic_locator": "To Consentius, Against Lying §§32–34; Leipzig work CTS stoa0040.stoa029.",
+      "coverage_basis": "Augustine examines Rahab’s concealment of the spies, her counsel and her speech to the pursuers (Joshua 2). He distinguishes the mercy he commends from the falsehood.",
+      "identity_limit": "The CSEL catalogue separately identifies De mendacio (stoa0040.stoa050). A general English label On Lying cannot resolve this distinction. The discussion also separately treats the Hebrew midwives in Exodus.",
+      "rights_limit": "The historical US printing is public domain. This web delivery separately credits a modern editor; identify and verify usable original and translation bytes before admission.",
+      "next_action": "Locate the complete Latin Contra mendacium, check the historical Browne translation, and distinguish the distinct treatments within §§32–34.",
+      "source_ids": [
+        "aug",
+        "leipzig-csel"
+      ]
+    }
+  ],
+  "queue_review": {
+    "command": "tools/commentary-work-index queue --book Jos --json",
+    "scope": "Pre-audit checkout at 2cccbc6fd44b39a7f5a29171c052e8682b196caf during preparation of the next release. Rerun for current state.",
+    "totals": {
+      "actions": {
+        "enumerate-native-units": 1,
+        "inspect-located-witness": 2,
+        "inspect-registered-edition": 1,
+        "locate-complete-edition": 25,
+        "original-verified-english-gap": 3,
+        "review-author-standing": 27,
+        "review-identity": 4
+      },
+      "book_attributions": 50,
+      "books": 1,
+      "queue_entries": 63,
+      "registered_works": 5,
+      "scope": {
+        "eligible": 36,
+        "unreviewed": 27
+      },
+      "verified_expressions": 3,
+      "whole_expressions": 4
+    },
+    "discovery_class_counts": {
+      "admitted_passages": 5,
+      "book_attributions": 48,
+      "chapter_leads": 12,
+      "witnesses": 5
+    },
+    "rows": [
+      {
+        "key": "work.augustine.quaestiones-in-heptateuchum",
+        "author": "Augustine of Hippo",
+        "title": "Quaestiones in Heptateuchum",
+        "scope": "eligible",
+        "next_action": "enumerate-native-units",
+        "discovery_classes": [
+          "admitted_passages",
+          "witnesses"
+        ],
+        "observed_names": [
+          [
+            "Augustine of Hippo",
+            "Quaestiones in Heptateuchum"
+          ]
+        ],
+        "work_id": "work.augustine.quaestiones-in-heptateuchum",
+        "candidate_works": [
+          "work.augustine.locutiones-in-heptateuchum"
+        ]
+      },
+      {
+        "key": "work.richard-challoner.old-testament-annotations",
+        "author": "Richard Challoner",
+        "title": "Annotations to the Douay Old Testament",
+        "scope": "eligible",
+        "next_action": "inspect-registered-edition",
+        "discovery_classes": [
+          "admitted_passages",
+          "witnesses"
+        ],
+        "observed_names": [
+          [
+            "Richard Challoner",
+            "Annotations to the Douay Old Testament"
+          ]
+        ],
+        "work_id": "work.richard-challoner.old-testament-annotations"
+      },
+      {
+        "key": "lead:theodoret%20of%20cyrus/quaestiones%20in%20octateuchum",
+        "author": "Theodoret of Cyrus",
+        "title": "Quaestiones in Octateuchum",
+        "scope": "eligible",
+        "next_action": "inspect-located-witness",
+        "discovery_classes": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Theodoret of Cyrus",
+            "Quaestiones in Deuteronomium"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Quaestiones in Exodum"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Quaestiones in Genesim"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Quaestiones in Iosue"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Quaestiones in Leviticum"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Quaestiones in Numeros"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Quaestiones in Octateuchum"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Quaestiones in libros Paralipomenon"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Quaestiones in libros Regnorum"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Quaestiones in libros Regnorum et Paralipomenon"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Questions on Exodus"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Questions on Genesis"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Questions on Leviticus"
+          ]
+        ]
+      },
+      {
+        "key": "lead:theodoret%20of%20cyrus/the%20questions%20on%20the%20octateuch",
+        "author": "Theodoret of Cyrus",
+        "title": "The Questions on the Octateuch",
+        "scope": "eligible",
+        "next_action": "inspect-located-witness",
+        "discovery_classes": [
+          "witnesses"
+        ],
+        "observed_names": [
+          [
+            "Theodoret of Cyrus",
+            "The Questions on the Octateuch"
+          ]
+        ]
+      },
+      {
+        "key": "lead:augustine%20of%20hippo/quaestiones%20in%20heptateuchum",
+        "author": "Augustine of Hippo",
+        "title": "Quaestiones in Heptateuchum",
+        "scope": "eligible",
+        "next_action": "review-identity",
+        "discovery_classes": [
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Augustine of Hippo",
+            "Locutiones in Heptateuchum"
+          ],
+          [
+            "Augustine of Hippo",
+            "Quaestiones in Heptateuchum"
+          ],
+          [
+            "Augustine of Hippo",
+            "Quaestiones in Heptateuchum, liber IV: Quaestiones in Numeros"
+          ],
+          [
+            "Augustine of Hippo",
+            "Quaestiones in Numeros"
+          ],
+          [
+            "Augustine of Hippo",
+            "Questions on Exodus"
+          ],
+          [
+            "Augustine of Hippo",
+            "Questions on Leviticus"
+          ]
+        ],
+        "candidate_works": [
+          "work.augustine.locutiones-in-heptateuchum",
+          "work.augustine.quaestiones-in-heptateuchum"
+        ]
+      },
+      {
+        "key": "lead:cornelius%20a%20lapide/commentaria%20in%20scripturam%20sacram",
+        "author": "Cornelius a Lapide",
+        "title": "Commentaria in Scripturam Sacram",
+        "scope": "eligible",
+        "next_action": "review-identity",
+        "discovery_classes": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Acta Apostolorum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Acta Apostolorum, Epistolas Canonicas et Apocalypsin"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Acta Apostolorum, Epistolas canonicas et Apocalypsin"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Danielem prophetam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Ecclesiasticum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Epistolas Canonicas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Esdram, Nehemiam, Tobiam, Iudith, Esther et Machabaeos"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Esdram, Nehemiam, Tobiam, Judith, Esther et Machabaeos"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Ieremiam prophetam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Ieremiam, Threnos et Baruch"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Iosue, Iudicum, Ruth, IV libros Regum et II Paralipomenon"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Isaiam prophetam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Jeremiam prophetam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Numeros"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Omnes Divi Pauli Epistolas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis: In Exodum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis: In Leviticum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis: In Numeros"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis: in Genesim"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Proverbia Salomonis"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Sapientiam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Scripturam Sacram"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in duodecim prophetas minores"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in epistolas canonicas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in librum Iob"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in omnes divi Pauli epistolas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in quatuor Evangelia"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in quatuor Evangelia: in Matthaeum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in Ecclesiasten"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in Ecclesiasticum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in Evangelium secundum Matthaeum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in Librum Sapientiae"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in epistolam ad Galatas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in quatuor Evangelia"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on Isaiah"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on the Gospel of John"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on the Pentateuch: Exodus"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on the Pentateuch: Genesis"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on the Pentateuch: Leviticus"
+          ]
+        ],
+        "candidate_works": [
+          "work.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas",
+          "work.cornelius-a-lapide.commentaria-in-pentateuchum",
+          "work.cornelius-a-lapide.commentaria-in-quatuor-evangelia"
+        ]
+      },
+      {
+        "key": "lead:hugh%20of%20saint-cher/postillae%20in%20universa%20biblia",
+        "author": "Hugh of Saint-Cher",
+        "title": "Postillae in universa Biblia",
+        "scope": "eligible",
+        "next_action": "review-identity",
+        "discovery_classes": [
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Acta Apostolorum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Apocalypsim"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Danielem"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Ecclesiasticum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Epistolam ad Romanos"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Evangelium secundum Matthaeum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Ezechielem"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Ieremiam"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Psalterium"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Sophoniam"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in epistolam ad Galatas"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in epistolam ad Philippenses"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in librum Iob"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in totam Bibliam"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla on Isaiah"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla on Jeremiah"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla on the Whole Bible"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla super Actus Apostolorum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in Psalterium"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in Universa Biblia"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in totam Bibliam"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia iuxta quadruplicem sensum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In Danielem"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In Exodum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In Leviticum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In Osee"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In librum Numerorum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: in Osee"
+          ]
+        ],
+        "candidate_works": [
+          "work.hugh-of-saint-cher.postilla-in-totam-bibliam"
+        ]
+      },
+      {
+        "key": "lead:origen/homiliae%20in%20iesu%20nave",
+        "author": "Origen",
+        "title": "Homiliae in Iesu Nave",
+        "scope": "eligible",
+        "next_action": "review-identity",
+        "discovery_classes": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Origen",
+            "Homiliae in Iesu Nave"
+          ]
+        ],
+        "candidate_works": [
+          "work.origen.homiliae-in-iesu-nave"
+        ]
+      },
+      {
+        "key": "lead:augustine%20of%20hippo/locutiones%20in%20heptateuchum%2C%20liber%20vi%3A%20locutiones%20de%20iesu%20nave",
+        "author": "Augustine of Hippo",
+        "title": "Locutiones in Heptateuchum, Liber VI: Locutiones de Iesu Nave",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Augustine of Hippo",
+            "Locutiones in Heptateuchum, Liber VI: Locutiones de Iesu Nave"
+          ],
+          [
+            "Augustine of Hippo",
+            "Locutiones in Heptateuchum, liber VI: Locutiones de Iesu Nave"
+          ]
+        ]
+      },
+      {
+        "key": "lead:augustine%20of%20hippo/quaestiones%20in%20heptateuchum%2C%20liber%20vi%3A%20quaestiones%20de%20iesu%20nave",
+        "author": "Augustine of Hippo",
+        "title": "Quaestiones in Heptateuchum, Liber VI: Quaestiones de Iesu Nave",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Augustine of Hippo",
+            "Quaestiones in Heptateuchum, Liber VI: Quaestiones de Iesu Nave"
+          ],
+          [
+            "Augustine of Hippo",
+            "Quaestiones in Heptateuchum, liber VI: Quaestiones de Iesu Nave"
+          ]
+        ]
+      },
+      {
+        "key": "lead:augustine%20of%20hippo/quaestiones%20in%20heptateuchum%2C%20liber%20vi%3A%20quaestiones%20in%20iesum%20nave",
+        "author": "Augustine of Hippo",
+        "title": "Quaestiones in Heptateuchum, liber VI: Quaestiones in Iesum Nave",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Augustine of Hippo",
+            "Quaestiones in Heptateuchum, liber VI: Quaestiones in Iesum Nave"
+          ]
+        ]
+      },
+      {
+        "key": "lead:cornelius%20a%20lapide/commentaria%20in%20iosue%2C%20iudices%2C%20ruth%2C%20iv%20libros%20regum%20et%20ii%20paralipomenon",
+        "author": "Cornelius a Lapide",
+        "title": "Commentaria in Iosue, Iudices, Ruth, IV libros Regum et II Paralipomenon",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Iosue, Iudices, Ruth, IV libros Regum et II Paralipomenon"
+          ]
+        ]
+      },
+      {
+        "key": "lead:denis%20the%20carthusian/enarratio%20in%20librum%20iosue",
+        "author": "Denis the Carthusian",
+        "title": "Enarratio in librum Iosue",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Iosue"
+          ]
+        ]
+      },
+      {
+        "key": "lead:denis%20the%20carthusian/enarrationes%20in%20omnes%20libros%20sacrae%20scripturae",
+        "author": "Denis the Carthusian",
+        "title": "Enarrationes in omnes libros sacrae Scripturae",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Denis the Carthusian",
+            "Enarrationes in omnes libros sacrae Scripturae"
+          ]
+        ]
+      },
+      {
+        "key": "lead:denis%20the%20carthusian/enarrationes%20in%20universam%20bibliam",
+        "author": "Denis the Carthusian",
+        "title": "Enarrationes in universam Bibliam",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Denis the Carthusian",
+            "Commentary on Exodus"
+          ],
+          [
+            "Denis the Carthusian",
+            "Commentary on the Gospel of John"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Acta Apostolorum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Actus Apostolorum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Danielem prophetam"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Ecclesiasten"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Ecclesiasticum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Epistolam II ad Corinthios"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Epistolam ad Ephesios"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Epistolam ad Romanos"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Evangelium secundum Ioannem"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Evangelium secundum Lucam"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Evangelium secundum Marcum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Evangelium secundum Matthaeum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Exodum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Genesim"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Isaiam"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Isaiam prophetam"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Jeremiam prophetam"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Leviticum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Librum Sapientiae"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam I ad Thessalonicenses"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam I ad Timotheum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Colossenses"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Galatas"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Hebraeos"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Philemonem"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Philippenses"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Titum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ii ad Thessalonicenses"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Esther"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Iob"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Numerorum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Sapientiae"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Tobiae"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum primum Regum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarrationes in Psalmos"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarrationes in duodecim prophetas minores"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarrationes in quatuor Evangelistas"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarrationes in universam Bibliam"
+          ]
+        ]
+      },
+      {
+        "key": "lead:ephrem%20the%20syrian/explanatio%20in%20iesum%20nave",
+        "author": "Ephrem the Syrian",
+        "title": "Explanatio in Iesum Nave",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Ephrem the Syrian",
+            "Explanatio in Iesum Nave"
+          ]
+        ]
+      },
+      {
+        "key": "lead:ephrem%20the%20syrian/explanatio%20in%20librum%20iosue",
+        "author": "Ephrem the Syrian",
+        "title": "Explanatio in librum Iosue",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Ephrem the Syrian",
+            "Explanatio in librum Iosue"
+          ]
+        ]
+      },
+      {
+        "key": "lead:hugh%20of%20saint-cher/postilla%20in%20librum%20iosue",
+        "author": "Hugh of Saint-Cher",
+        "title": "Postilla in librum Iosue",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in librum Iosue"
+          ]
+        ]
+      },
+      {
+        "key": "lead:hugh%20of%20saint-cher/postillae%20in%20universa%20biblia%3A%20in%20librum%20iosue",
+        "author": "Hugh of Saint-Cher",
+        "title": "Postillae in universa Biblia: In librum Iosue",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In librum Iosue"
+          ]
+        ]
+      },
+      {
+        "key": "lead:isidore%20of%20seville/quaestiones%20in%20vetus%20testamentum",
+        "author": "Isidore of Seville",
+        "title": "Quaestiones in Vetus Testamentum",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Isidore of Seville",
+            "In Numeros"
+          ],
+          [
+            "Isidore of Seville",
+            "Mysticorum expositiones sacramentorum seu Quaestiones in Vetus Testamentum"
+          ],
+          [
+            "Isidore of Seville",
+            "Mysticorum expositiones sacramentorum seu Quaestiones in Vetus Testamentum: In Exodum"
+          ],
+          [
+            "Isidore of Seville",
+            "Mysticorum expositiones sacramentorum seu Quaestiones in Vetus Testamentum: In Genesim"
+          ],
+          [
+            "Isidore of Seville",
+            "Mysticorum expositiones sacramentorum seu Quaestiones in Vetus Testamentum: In Leviticum"
+          ],
+          [
+            "Isidore of Seville",
+            "Mysticorum expositiones sacramentorum seu Quaestiones in Vetus Testamentum: In Numeros"
+          ],
+          [
+            "Isidore of Seville",
+            "Quaestiones in Vetus Testamentum"
+          ],
+          [
+            "Isidore of Seville",
+            "Questions on the Old Testament: On Exodus"
+          ],
+          [
+            "Isidore of Seville",
+            "Questions on the Old Testament: On Genesis"
+          ],
+          [
+            "Isidore of Seville",
+            "Questions on the Old Testament: On Leviticus"
+          ]
+        ]
+      },
+      {
+        "key": "lead:isidore%20of%20seville/quaestiones%20in%20vetus%20testamentum%3A%20in%20iosue",
+        "author": "Isidore of Seville",
+        "title": "Quaestiones in Vetus Testamentum: In Iosue",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Isidore of Seville",
+            "Quaestiones in Vetus Testamentum: In Iosue"
+          ]
+        ]
+      },
+      {
+        "key": "lead:nicholas%20of%20lyra/postilla%20litteralis%20super%20librum%20iosue",
+        "author": "Nicholas of Lyra",
+        "title": "Postilla litteralis super librum Iosue",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super librum Iosue"
+          ]
+        ]
+      },
+      {
+        "key": "lead:nicholas%20of%20lyra/postilla%20litteralis%20super%20totam%20bibliam",
+        "author": "Nicholas of Lyra",
+        "title": "Postilla litteralis super totam Bibliam",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Nicholas of Lyra",
+            "Literal Postill on Leviticus"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Literal Postill on the Whole Bible"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Literal Postill on the Whole Bible: Leviticus"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla Litteralis super Totam Bibliam"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis on Jeremiah"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis on Luke"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super Evangelium Matthaei"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super Genesim"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super Isaiam"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super Psalterium"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super librum Sapientiae"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam (in Michaeam)"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: Genesis"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In Danielem"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In Exodum"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In Leviticum"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In Numeros"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In Osee"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In librum Numerorum"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: in Osee"
+          ]
+        ]
+      },
+      {
+        "key": "lead:nicholas%20of%20lyra/postilla%20litteralis%20super%20totam%20bibliam%3A%20in%20librum%20iosue",
+        "author": "Nicholas of Lyra",
+        "title": "Postilla litteralis super totam Bibliam: In librum Iosue",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In librum Iosue"
+          ]
+        ]
+      },
+      {
+        "key": "lead:origen/homiliae%20in%20iesum%20nave",
+        "author": "Origen",
+        "title": "Homiliae in Iesum Nave",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Origen",
+            "Homiliae in Iesum Nave"
+          ]
+        ]
+      },
+      {
+        "key": "lead:origen%20of%20alexandria/in%20iesu%20nave%20homiliae%20xxvi",
+        "author": "Origen of Alexandria",
+        "title": "In Iesu Nave homiliae XXVI",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Origen of Alexandria",
+            "In Iesu Nave homiliae XXVI"
+          ]
+        ]
+      },
+      {
+        "key": "lead:rabanus%20maurus/commentaria%20in%20librum%20iosue",
+        "author": "Rabanus Maurus",
+        "title": "Commentaria in librum Iosue",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Rabanus Maurus",
+            "Commentaria in librum Iosue"
+          ]
+        ]
+      },
+      {
+        "key": "lead:rupert%20of%20deutz/de%20sancta%20trinitate%20et%20operibus%20eius%3A%20in%20librum%20iosue",
+        "author": "Rupert of Deutz",
+        "title": "De sancta Trinitate et operibus eius: In librum Iosue",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Rupert of Deutz",
+            "De sancta Trinitate et operibus eius: In librum Iosue"
+          ]
+        ]
+      },
+      {
+        "key": "lead:rupert%20of%20deutz/de%20trinitate%20et%20operibus%20eius%3A%20in%20librum%20iosue",
+        "author": "Rupert of Deutz",
+        "title": "De Trinitate et operibus eius: In librum Iosue",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Rupert of Deutz",
+            "De Trinitate et operibus eius: In librum Iosue"
+          ]
+        ]
+      },
+      {
+        "key": "lead:rupert%20of%20deutz/in%20librum%20iosue%20%28de%20sancta%20trinitate%20et%20operibus%20eius%29",
+        "author": "Rupert of Deutz",
+        "title": "In librum Iosue (De sancta Trinitate et operibus eius)",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Rupert of Deutz",
+            "In librum Iosue (De sancta Trinitate et operibus eius)"
+          ]
+        ]
+      },
+      {
+        "key": "lead:theodoret%20of%20cyrus/quaestiones%20in%20iesum%20nave",
+        "author": "Theodoret of Cyrus",
+        "title": "Quaestiones in Iesum Nave",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Theodoret of Cyrus",
+            "Quaestiones in Iesum Nave"
+          ]
+        ]
+      },
+      {
+        "key": "lead:walafrid%20strabo/glossa%20ordinaria",
+        "author": "Walafrid Strabo",
+        "title": "Glossa ordinaria",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Walafrid Strabo",
+            "Glossa Ordinaria"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria in Ieremiam"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria in Leviticum"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria in Zachariam"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria in duodecim prophetas minores"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria in libros Machabaeorum"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria in librum Sapientiae"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria on Exodus"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria on Isaiah"
+          ]
+        ]
+      },
+      {
+        "key": "lead:walafrid%20strabo/glossa%20ordinaria%20in%20librum%20iosue",
+        "author": "Walafrid Strabo",
+        "title": "Glossa ordinaria in librum Iosue",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria in librum Iosue"
+          ]
+        ]
+      },
+      {
+        "key": "lead:alonso%20tostado/commentaria%20in%20librum%20iosue",
+        "author": "Alonso Tostado",
+        "title": "Commentaria in librum Iosue",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Alonso Tostado",
+            "Commentaria in librum Iosue"
+          ]
+        ]
+      },
+      {
+        "key": "lead:andreas%20masius/iosuae%20imperatoris%20historia%20illustrata%20atque%20explicata",
+        "author": "Andreas Masius",
+        "title": "Iosuae imperatoris historia illustrata atque explicata",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Andreas Masius",
+            "Iosuae imperatoris historia illustrata atque explicata"
+          ]
+        ]
+      },
+      {
+        "key": "lead:andrew%20of%20saint%20victor/expositio%20super%20heptateuchum%3A%20in%20librum%20iosue",
+        "author": "Andrew of Saint Victor",
+        "title": "Expositio super Heptateuchum: In librum Iosue",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Andrew of Saint Victor",
+            "Expositio super Heptateuchum: In librum Iosue"
+          ]
+        ]
+      },
+      {
+        "key": "lead:augustin%20calmet/commentaire%20litt%C3%A9ral%20sur%20le%20livre%20de%20josu%C3%A9",
+        "author": "Augustin Calmet",
+        "title": "Commentaire littéral sur le livre de Josué",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur le livre de Josué"
+          ]
+        ]
+      },
+      {
+        "key": "lead:augustin%20calmet/commentaire%20litt%C3%A9ral%20sur%20tous%20les%20livres%20de%20l%27ancien%20et%20du%20nouveau%20testament%3A%20josu%C3%A9",
+        "author": "Augustin Calmet",
+        "title": "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: Josué",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: Josué"
+          ]
+        ]
+      },
+      {
+        "key": "lead:augustin%20calmet/commentaire%20litt%C3%A9ral%20sur%20tous%20les%20livres%20de%20l%27ancien%20et%20du%20nouveau%20testament%3A%20le%20livre%20de%20josu%C3%A9",
+        "author": "Augustin Calmet",
+        "title": "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: Le livre de Josué",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: Le livre de Josué"
+          ]
+        ]
+      },
+      {
+        "key": "lead:caesarius%20of%20arles/sermones%20de%20iesu%20nave",
+        "author": "Caesarius of Arles",
+        "title": "Sermones de Iesu Nave",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Caesarius of Arles",
+            "Sermones de Iesu Nave"
+          ]
+        ]
+      },
+      {
+        "key": "lead:giovanni%20stefano%20menochio/brevis%20explicatio%20sensus%20litteralis%20totius%20sacrae%20scripturae%3A%20in%20librum%20iosue",
+        "author": "Giovanni Stefano Menochio",
+        "title": "Brevis explicatio sensus litteralis totius Sacrae Scripturae: In librum Iosue",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Giovanni Stefano Menochio",
+            "Brevis explicatio sensus litteralis totius Sacrae Scripturae: In librum Iosue"
+          ]
+        ]
+      },
+      {
+        "key": "lead:jacobus%20bonfrerius/commentarius%20in%20libros%20iosue%2C%20iudicum%20et%20ruth",
+        "author": "Jacobus Bonfrerius",
+        "title": "Commentarius in libros Iosue, Iudicum et Ruth",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Jacobus Bonfrerius",
+            "Commentarius in libros Iosue, Iudicum et Ruth"
+          ]
+        ]
+      },
+      {
+        "key": "lead:jacobus%20tirinus/commentarius%20in%20sacram%20scripturam%3A%20in%20librum%20iosue",
+        "author": "Jacobus Tirinus",
+        "title": "Commentarius in Sacram Scripturam: In librum Iosue",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Jacobus Tirinus",
+            "Commentarius in Sacram Scripturam: In librum Iosue"
+          ]
+        ]
+      },
+      {
+        "key": "lead:jacques%20bonfr%C3%A8re/commentarius%20in%20libros%20iosue%2C%20iudicum%20et%20ruth",
+        "author": "Jacques Bonfrère",
+        "title": "Commentarius in libros Iosue, Iudicum et Ruth",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Jacques Bonfrère",
+            "Commentarius in libros Iosue, Iudicum et Ruth"
+          ]
+        ]
+      },
+      {
+        "key": "lead:jacques%20bonfr%C3%A8re/iosue%2C%20iudices%20et%20ruth%20commentario%20illustrati",
+        "author": "Jacques Bonfrère",
+        "title": "Iosue, Iudices et Ruth commentario illustrati",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Jacques Bonfrère",
+            "Iosue, Iudices et Ruth commentario illustrati"
+          ]
+        ]
+      },
+      {
+        "key": "lead:john%20calvin/commentarii%20in%20librum%20iosue",
+        "author": "John Calvin",
+        "title": "Commentarii in librum Iosue",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "John Calvin",
+            "Commentarii in librum Iosue"
+          ]
+        ]
+      },
+      {
+        "key": "lead:medieval%20latin%20glossators/glossa%20ordinaria%20cum%20biblia%20latina",
+        "author": "Medieval Latin glossators",
+        "title": "Glossa ordinaria cum Biblia latina",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "witnesses"
+        ],
+        "observed_names": [
+          [
+            "Medieval Latin glossators",
+            "Glossa ordinaria cum Biblia latina"
+          ]
+        ]
+      },
+      {
+        "key": "lead:nicephorus%20theotokis/%CF%83%CE%B5%CE%B9%CF%81%E1%BD%B0%20%CE%B5%E1%BC%B0%CF%83%20%CF%84%E1%BD%B4%CE%BD%20%E1%BD%80%CE%BA%CF%84%CE%AC%CF%84%CE%B5%CF%85%CF%87%CE%BF%CE%BD%3A%20%CE%B5%E1%BC%B0%CF%83%20%CF%84%E1%BD%B8%CE%BD%20%E1%BC%B0%CE%B7%CF%83%CE%BF%CF%85%CD%82%CE%BD%20%CF%84%CE%BF%CF%85%CD%82%20%CE%BD%CE%B1%CF%85%CE%B7%CD%82",
+        "author": "Nicephorus Theotokis",
+        "title": "Σειρὰ εἰς τὴν Ὀκτάτευχον: Εἰς τὸν Ἰησοῦν τοῦ Ναυῆ",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Nicephorus Theotokis",
+            "Σειρὰ εἰς τὴν Ὀκτάτευχον: Εἰς τὸν Ἰησοῦν τοῦ Ναυῆ"
+          ]
+        ]
+      },
+      {
+        "key": "lead:nicolaus%20serarius/iosue%2C%20ab%20utero%20ad%20ipsum%20usque%20tumulum%3A%20commentarius",
+        "author": "Nicolaus Serarius",
+        "title": "Iosue, ab utero ad ipsum usque tumulum: commentarius",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Nicolaus Serarius",
+            "Iosue, ab utero ad ipsum usque tumulum: commentarius"
+          ]
+        ]
+      },
+      {
+        "key": "lead:nicolaus%20serarius/iosue%2C%20ab%20utero%20ad%20ipsum%20usque%20tumulum%3A%20commentarius%20in%20librum%20iosue",
+        "author": "Nicolaus Serarius",
+        "title": "Iosue, ab utero ad ipsum usque tumulum: commentarius in librum Iosue",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Nicolaus Serarius",
+            "Iosue, ab utero ad ipsum usque tumulum: commentarius in librum Iosue"
+          ]
+        ]
+      },
+      {
+        "key": "lead:nicolaus%20serarius/iosue%2C%20iudices%2C%20ruth%2C%20commentariis%20illustrati",
+        "author": "Nicolaus Serarius",
+        "title": "Iosue, Iudices, Ruth, commentariis illustrati",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Nicolaus Serarius",
+            "Iosue, Iudices, Ruth, commentariis illustrati"
+          ]
+        ]
+      },
+      {
+        "key": "lead:nikephoros%20theotokis/catena%20graecorum%20patrum%20in%20octateuchum%3A%20in%20librum%20iosue",
+        "author": "Nikephoros Theotokis",
+        "title": "Catena Graecorum patrum in Octateuchum: In librum Iosue",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Nikephoros Theotokis",
+            "Catena Graecorum patrum in Octateuchum: In librum Iosue"
+          ]
+        ]
+      },
+      {
+        "key": "lead:peter%20comestor/historia%20scholastica%3A%20historia%20libri%20iosue",
+        "author": "Peter Comestor",
+        "title": "Historia scholastica: Historia libri Iosue",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Peter Comestor",
+            "Historia scholastica: Historia libri Iosue"
+          ]
+        ]
+      },
+      {
+        "key": "lead:peter%20comestor/historia%20scholastica%3A%20liber%20iosue",
+        "author": "Peter Comestor",
+        "title": "Historia scholastica: Liber Iosue",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Peter Comestor",
+            "Historia scholastica: Liber Iosue"
+          ]
+        ]
+      },
+      {
+        "key": "lead:procopius%20of%20gaza/commentarii%20in%20iosue",
+        "author": "Procopius of Gaza",
+        "title": "Commentarii in Iosue",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Procopius of Gaza",
+            "Commentarii in Iosue"
+          ]
+        ]
+      },
+      {
+        "key": "lead:procopius%20of%20gaza/commentarii%20in%20octateuchum",
+        "author": "Procopius of Gaza",
+        "title": "Commentarii in Octateuchum",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Procopius of Gaza",
+            "Commentarii in Exodum"
+          ],
+          [
+            "Procopius of Gaza",
+            "Commentarii in Genesim"
+          ],
+          [
+            "Procopius of Gaza",
+            "Commentarii in Octateuchum"
+          ],
+          [
+            "Procopius of Gaza",
+            "Commentary on Genesis"
+          ],
+          [
+            "Procopius of Gaza",
+            "Commentary on the Octateuch"
+          ]
+        ]
+      },
+      {
+        "key": "lead:procopius%20of%20gaza/commentarii%20in%20octateuchum%3A%20in%20iosue",
+        "author": "Procopius of Gaza",
+        "title": "Commentarii in Octateuchum: In Iosue",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Procopius of Gaza",
+            "Commentarii in Octateuchum: In Iosue"
+          ]
+        ]
+      },
+      {
+        "key": "lead:procopius%20of%20gaza/commentarii%20in%20octateuchum%3A%20in%20librum%20iesu%20nave",
+        "author": "Procopius of Gaza",
+        "title": "Commentarii in Octateuchum: In librum Iesu Nave",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Procopius of Gaza",
+            "Commentarii in Octateuchum: In librum Iesu Nave"
+          ]
+        ]
+      },
+      {
+        "key": "lead:thomas%20de%20vio%20cajetan/commentarii%20in%20librum%20iosue",
+        "author": "Thomas de Vio Cajetan",
+        "title": "Commentarii in librum Iosue",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Thomas de Vio Cajetan",
+            "Commentarii in librum Iosue"
+          ]
+        ]
+      },
+      {
+        "key": "lead:thomas%20de%20vio%20cajetan/commentarii%20litterales%20in%20librum%20iosue",
+        "author": "Thomas de Vio Cajetan",
+        "title": "Commentarii litterales in librum Iosue",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Thomas de Vio Cajetan",
+            "Commentarii litterales in librum Iosue"
+          ]
+        ]
+      },
+      {
+        "key": "work.ambrose.de-patriarchis",
+        "author": "Ambrose of Milan",
+        "title": "De patriarchis",
+        "scope": "eligible",
+        "next_action": "original-verified-english-gap",
+        "discovery_classes": [
+          "admitted_passages"
+        ],
+        "observed_names": [
+          [
+            "Ambrose of Milan",
+            "De patriarchis"
+          ]
+        ],
+        "work_id": "work.ambrose.de-patriarchis"
+      },
+      {
+        "key": "work.augustine.locutiones-in-heptateuchum",
+        "author": "Augustine of Hippo",
+        "title": "Locutionum in Heptateuchum libri septem",
+        "scope": "eligible",
+        "next_action": "original-verified-english-gap",
+        "discovery_classes": [
+          "admitted_passages",
+          "witnesses"
+        ],
+        "observed_names": [
+          [
+            "Augustine of Hippo",
+            "Locutiones in Heptateuchum, Book 1 (Genesis)"
+          ],
+          [
+            "Augustine of Hippo",
+            "Locutiones in Heptateuchum, Book 2 (Exodus)"
+          ],
+          [
+            "Augustine of Hippo",
+            "Locutiones in Heptateuchum, Book 3 (Leviticus)"
+          ],
+          [
+            "Augustine of Hippo",
+            "Locutiones in Heptateuchum, Book 4 (Numbers)"
+          ],
+          [
+            "Augustine of Hippo",
+            "Locutiones in Heptateuchum, Book 5 (Deuteronomy)"
+          ],
+          [
+            "Augustine of Hippo",
+            "Locutiones in Heptateuchum, Book 6 (Joshua)"
+          ],
+          [
+            "Augustine of Hippo",
+            "Locutiones in Heptateuchum, Book 7 (Judges)"
+          ],
+          [
+            "Augustine of Hippo",
+            "Locutionum in Heptateuchum libri septem"
+          ],
+          [
+            "Augustine of Hippo",
+            "Locutionum in Heptateuchum libri septem, liber IV: Locutiones de Numeris"
+          ]
+        ],
+        "work_id": "work.augustine.locutiones-in-heptateuchum"
+      },
+      {
+        "key": "work.bede.in-regum-librum-xxx-quaestiones",
+        "author": "Bede the Venerable",
+        "title": "In Regum librum XXX quaestiones",
+        "scope": "eligible",
+        "next_action": "original-verified-english-gap",
+        "discovery_classes": [
+          "admitted_passages"
+        ],
+        "observed_names": [
+          [
+            "Bede the Venerable",
+            "In Regum librum XXX quaestiones"
+          ]
+        ],
+        "work_id": "work.bede.in-regum-librum-xxx-quaestiones"
+      }
+    ]
+  },
+  "reconciliations": [
+    "The queue has three Origen forms and two closely related Serarius titles, plus a separate Serarius collection label naming Judges and Ruth. The focused bibliographic observations attach to existing keys; the other observations remain visible pending formal identity review. The GCS printing contains three homily collections. Rufinus’s Latin Joshua sequence and Jaubert’s later French expression are separately identifiable. A complete Greek homily series is not established.",
+    "Serarius and Masius wrote independent book-specific commentaries. The 1609 Zürich digital inventory is the first of Serarius’s two physical volumes; Masius’s 1574 Veneto copy has material gaps.",
+    "Ambrose, Clement, Cyril, Justin and Augustine treat identified Joshua episodes in works with other principal genres. Joshua son of Nun, Joshua son of Josedec and Jesus Christ must be distinguished when matching historical titles.",
+    "A prose commentary and Cyprianus Gallus’s verse Joshua require different unit-level review; merely recounting a biblical story gives no automatic eligibility."
+  ],
+  "bound": "This audit does not exhaust medieval, eastern-language, early modern or modern material. Full witness acquisition, permissions, authorship and verse dispositions remain separate from these documentary leads."
+}

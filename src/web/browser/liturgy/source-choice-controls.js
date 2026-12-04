@@ -636,6 +636,49 @@
     const dateStatus = dateSurface.querySelector('.surface-note');
     const dateStepButtons = Array.from(dateSurface.querySelectorAll('.date-steps button'));
 
+    function probeDayWitnessState(state, language) {
+      if (!state || !runtime.structure || !runtime.result || !runtime.result.resolved ||
+          language === T.SOURCE_LANGUAGE || typeof input.resolvableWitnessState !== 'function') {
+        return { choices: [], report: null };
+      }
+      let probe = runtime.result;
+      if ((state.languages.translationWitness || state.languages.orations !== language) &&
+          runtime.derived && input.Adapters) {
+        const langs = Object.assign({}, state.languages, { orations: language });
+        delete langs.translationWitness;
+        const branch = runtime.branch || (runtime.derived.options || [])[0];
+        if (branch) {
+          const req = input.Adapters.dayBranchRequest(Object.assign({}, state, { languages: langs }),
+            branch, runtime.derived.options || [branch]);
+          probe = input.Adapters.adaptDayReading({ request: req, derived: runtime.derived,
+            rubrics: runtime.rubrics, structure: runtime.structure, ordinary: null });
+        }
+      }
+      const report = T.summarizeCoverage(T.selectedCoverageUnits(probe, runtime.structure));
+      const witnessState = input.resolvableWitnessState(probe, runtime.structure,
+        Object.assign({}, state, { languages: Object.assign({}, state.languages, { orations: language }) }));
+      return { choices: witnessState.choices || [], report: report, probe: probe };
+    }
+
+    function fillDayWitnessSelect(choices, activeId) {
+      if (!witnessField || !witnessSelect) return;
+      witnessSelect.replaceChildren();
+      witnessField.hidden = true;
+      if (choices.length > 1) {
+        witnessSelect.appendChild(new Option('Choose a translation witness…', ''));
+        choices.forEach(function (row) {
+          const option = new Option(compactWitnessOptionLabel(row.label, row.id), row.id);
+          option.title = row.label || row.id;
+          witnessSelect.appendChild(option);
+        });
+        const matched = activeId && choices.find(function (row) {
+          return row.id === activeId || (row.aliases || []).indexOf(activeId) >= 0;
+        });
+        witnessSelect.value = matched ? matched.id : '';
+        witnessField.hidden = false;
+      }
+    }
+
     if (witnessField && witnessSelect) {
       function syncWitnessFieldVisibility() {
         const state = runtime.normalized && runtime.normalized.state;
@@ -644,18 +687,25 @@
           ? state.selectedReadableFormulary.id
           : (resolved && resolved.formulary) || '';
         const currentForm = (resolved && resolved.form) || '';
-        const matches = Boolean(state) &&
+        const scopeMatches = Boolean(state) && runtime.mode !== 'compare' &&
           dateInput.value === state.civilDate &&
           missalSelect.value === state.edition.id &&
           orationsSelect.value !== T.SOURCE_LANGUAGE &&
-          orationsSelect.value === state.languages.orations &&
           (formularyField.hidden || formularySelect.value === currentFormulary) &&
           (!massFormField || massFormField.hidden || massFormSelect.value === currentForm);
-        if (!matches) {
+        if (!scopeMatches) {
           witnessField.hidden = true;
           witnessSelect.value = '';
-        } else if (witnessSelect.options.length > 1) {
-          witnessField.hidden = false;
+          return;
+        }
+        try {
+          const probed = probeDayWitnessState(state, orationsSelect.value);
+          const active = orationsSelect.value === state.languages.orations
+            ? (state.languages && state.languages.translationWitness) : '';
+          fillDayWitnessSelect(probed.choices, active);
+        } catch (_error) {
+          witnessField.hidden = true;
+          witnessSelect.value = '';
         }
       }
       [dateInput, missalSelect, orationsSelect, formularySelect, massFormSelect].forEach(function (control) {
@@ -764,42 +814,70 @@
           massFormSelect.replaceChildren();
         }
       }
+      let witnessInventory = null;
+      let englishWitnesses = null;
       if (witnessField && witnessSelect) {
         witnessSelect.replaceChildren();
         witnessField.hidden = true;
-        let choices = [];
-        if (runtime.mode !== 'compare' && runtime.result && runtime.result.resolved &&
-            state.languages.orations !== T.SOURCE_LANGUAGE &&
-            typeof input.resolvableWitnessState === 'function') {
-          let probe = runtime.result;
-          if (state.languages.translationWitness && runtime.derived && input.Adapters) {
-            const langs = Object.assign({}, state.languages);
-            delete langs.translationWitness;
-            const branch = runtime.branch || (runtime.derived.options || [])[0];
-            if (branch) {
-              const req = input.Adapters.dayBranchRequest(Object.assign({}, state, { languages: langs }),
-                branch, runtime.derived.options || [branch]);
-              probe = input.Adapters.adaptDayReading({ request: req, derived: runtime.derived,
-                rubrics: runtime.rubrics, structure: runtime.structure, ordinary: null });
-            }
+        if (runtime.mode !== 'compare' && runtime.result && runtime.result.resolved) {
+          if (state.languages.orations !== T.SOURCE_LANGUAGE) {
+            const probed = probeDayWitnessState(state, state.languages.orations);
+            fillDayWitnessSelect(probed.choices, state.languages && state.languages.translationWitness);
+            witnessInventory = buildWitnessInventory(T, runtime.structure, probed.report,
+              state.languages.orations, state.languages && state.languages.translationWitness, probed.choices);
+          } else {
+            try {
+              const probedEn = probeDayWitnessState(state, 'en');
+              if (probedEn.report) {
+                englishWitnesses = buildWitnessInventory(T, runtime.structure, probedEn.report,
+                  'en', null, probedEn.choices);
+              }
+            } catch (_error) { /* Ignore optional English probe when unavailable. */ }
           }
-          choices = input.resolvableWitnessState(probe, runtime.structure, state).choices || [];
-        }
-        if (choices.length > 1) {
-          witnessSelect.appendChild(new Option('Choose a translation witness…', ''));
-          choices.forEach(function (row) {
-            const option = new Option(row.label, row.id);
-            option.title = row.id;
-            witnessSelect.appendChild(option);
-          });
-          const active = state.languages && state.languages.translationWitness;
-          const matched = active && choices.find(function (row) {
-            return row.id === active || (row.aliases || []).indexOf(active) >= 0;
-          });
-          witnessSelect.value = matched ? matched.id : '';
-          witnessField.hidden = false;
         }
       }
+      if (witnessInventory && witnessInventory.active) {
+        const metaNode = root.document.getElementById('celebration-meta');
+        if (metaNode && metaNode.textContent &&
+            metaNode.textContent.indexOf(witnessInventory.active.shortTitle) < 0) {
+          metaNode.textContent = metaNode.textContent + ' · ' + witnessInventory.active.shortTitle;
+        }
+      }
+      const mass = resultMass(runtime.result);
+      const missal = (runtime.missals || []).find(function (row) { return row.id === state.edition.id; }) || null;
+      const bible = (runtime.bibles || []).find(function (row) { return row.id === state.bible.id; }) || null;
+      const branch = runtime.branch || (runtime.branches && runtime.branches[0] && runtime.branches[0].branch) || null;
+      const winner = branch && branch.winner || null;
+      const orationSeries = branch && branch.orations && (branch.orations.all || branch.orations.low_mass) || [];
+      const commemorations = orationSeries.filter(function (one) { return one && one.position > 1 && one.of_name; }).map(function (one) {
+        const commMass = one.of && (runtime.structure.masses || []).find(function (m) { return m.key === one.of; });
+        return {
+          name: one.of_name,
+          key: one.of || null,
+          kind: one.kind || 'commemoration',
+          href: commMass ? propersMassHref(runtime.structure, commMass, state) : null
+        };
+      });
+      publishWorkspaceSnapshot({
+        entrance: 'day',
+        mode: runtime.mode,
+        outcome: runtime.outcome,
+        state: state,
+        date: state.civilDate,
+        missal: missal,
+        bible: bible,
+        mass: mass ? { key: mass.key, name: mass.name, kind: mass.kind } : null,
+        form: runtime.result && runtime.result.resolved && runtime.result.resolved.form || null,
+        winner: winner,
+        season: (runtime.derived && runtime.derived.season) || (branch && branch.season) || null,
+        week: (runtime.derived && runtime.derived.week) || null,
+        witnesses: witnessInventory,
+        englishWitnesses: englishWitnesses,
+        commemorations: commemorations,
+        citations: extractMassCitations(T, mass, runtime.structure, bible),
+        missalSourceId: extractMissalSourceId(missal, runtime.structure, mass, runtime.result),
+        coverageNotice: (root.document.getElementById('coverage-notice') || {}).textContent || ''
+      });
       if (state.options.ordinary && runtime.ordinary) {
         const languages = T.orationLanguagesOf(runtime.ordinary);
         T.fillSelect(ordinaryLangSelect, languages.map(function (row) {
@@ -1038,7 +1116,16 @@
       const orations = branch && branch.orations && (branch.orations.all || branch.orations.low_mass) || [];
       const comms = orations.filter(function (one) { return one && one.position > 1 && one.of_name; });
       if (comms.length === 1) {
-        chips.push(T.el('span', 'identity-chip is-commemoration', 'Commemoration: ' + comms[0].of_name));
+        const commMass = comms[0].of && held.structure && (held.structure.masses || []).find(function (m) {
+          return m.key === comms[0].of;
+        });
+        if (commMass && held.state) {
+          const link = T.el('a', 'identity-chip is-commemoration is-commemoration-link', 'Commemoration: ' + comms[0].of_name);
+          link.href = propersMassHref(held.structure, commMass, held.state);
+          chips.push(link);
+        } else {
+          chips.push(T.el('span', 'identity-chip is-commemoration', 'Commemoration: ' + comms[0].of_name));
+        }
       } else if (comms.length > 1) {
         chips.push(T.el('span', 'identity-chip is-commemoration', comms.length + ' commemorations'));
       }
@@ -1079,8 +1166,9 @@
       if (optSelect) optSelect.disabled = !enabled;
     }
 
-    function populate(state, ordinary) {
+    function populate(state, ordinary, runtime) {
       reset();
+      if (runtime && state && runtime.structure) syncPropers(T, runtime);
       if (!langField || !langSelect || !state || state.requestedMode !== 'missal' || !ordinary) return;
       const languages = T.orationLanguagesOf(ordinary);
       if (languages.length > 1) {
@@ -1335,6 +1423,193 @@
     return { title: title, count: '', detail: rest };
   }
 
+  function shortWitnessTitle(fullTitle, id) {
+    let text = String(fullTitle || id || '').trim()
+      .replace(/^(?:Antecedent English\s*\([^)]*\)|Historical antecedent English|Historical English)\s*:\s*/i, '')
+      .trim();
+    if (/lasance/i.test(text)) {
+      const year = /1946/.test(text) ? '1946 Benziger' : (/1955/.test(text) ? '1945/55' : '1945');
+      const qual = /page-image/i.test(text) ? ' · page-image'
+        : (/1931[-–]1975|qualified-public-domain/i.test(text) ? ' · 1931–75 Latin' : '');
+      return 'Lasance & Walsh (' + year + ')' + qual;
+    }
+    if (/cummiskey/i.test(text)) {
+      const year = /1843/.test(text) ? '1843' : '1861';
+      const qual = /transcription of its temporal/i.test(text) ? ' · temporal' : '';
+      return 'Cummiskey (' + year + ')' + qual;
+    }
+    if (/lefebvre/i.test(text)) return 'Lefebvre Daily Missal (1925)';
+    if (/caswall|lyra catholica/i.test(text)) return 'Caswall, Lyra Catholica (1849)';
+    if (/w\.\s*j\.\s*irons|dies irae/i.test(text)) return 'Irons, Dies irae (Hymns A&M)';
+    if (/mazzinelli/i.test(text)) return 'Mazzinelli, Holy Week (1870)';
+    if (/little office/i.test(text)) return 'Little Office (Benziger, 1915)';
+    if (/bute.*breviary/i.test(text)) return 'Bute, Roman Breviary (1908)';
+    if (/triptych.*study/i.test(text)) return 'Triptych Study English';
+    if (/icel/i.test(text)) {
+      if (/antiphonary/i.test(text)) return 'ICEL (2010) · Antiphonary';
+      if (/2016/i.test(text)) return 'ICEL (2010) · FDLC 2016';
+      if (/2012/i.test(text)) return 'ICEL (2010) · FDLC 2012–13';
+      if (/chant sheets/i.test(text)) return 'ICEL (2010) · Chant sheets';
+      return 'ICEL (2010)';
+    }
+    if (text.length <= 54) return text;
+    const yearMatch = /\b(1[5-9]\d{2}|20\d{2})\b/.exec(text);
+    const trimmed = text.replace(/\s*\([^)]*\)/g, '').replace(/[:,].*$/, '').trim();
+    const base = trimmed.length >= 12 && trimmed.length <= 48 ? trimmed : text.slice(0, 46).trim() + '…';
+    return yearMatch && base.indexOf(yearMatch[1]) < 0 ? base + ' (' + yearMatch[1] + ')' : base;
+  }
+
+  function compactWitnessOptionLabel(label, id) {
+    const parts = parseWitnessOptionLabel(label);
+    const shortTitle = shortWitnessTitle(parts.title, id);
+    return parts.count ? shortTitle + ' — ' + parts.count : shortTitle;
+  }
+
+  function propersMassHref(structure, mass, state) {
+    const params = new URLSearchParams({
+      missal: structure.calendar,
+      type: mass.kind || 'seasonal',
+      mass: mass.key,
+      bible: (state && state.bible && state.bible.id) || 'douay-rheims',
+      orations: (state && state.languages && state.languages.orations) || 'la',
+      mode: 'read'
+    });
+    if (state && state.languages && state.languages.translationWitness) {
+      params.set('translation-witness', state.languages.translationWitness);
+    }
+    if (state && state.textDisplay) params.set('text-display', state.textDisplay);
+    if (state && state.scriptureCompanion) params.set('scripture-companion', state.scriptureCompanion.id);
+    return 'index.html' + (root.location && root.location.search || '') + '#' + params.toString();
+  }
+
+  function extractMassCitations(T, mass, structure, bible) {
+    if (!mass || !bible || !T || typeof T.editionLoci !== 'function') return [];
+    const seen = new Set();
+    const rows = [];
+    function visitCitations(properName, citations) {
+      (citations || []).forEach(function (citation) {
+        if (!citation || citation.unresolved) return;
+        // Catena addresses chapters and verses strictly in Vulgate numbering and recasts internally to `bible`.
+        const vulgateLoci = typeof T.lociFor === 'function' ? T.lociFor(citation, 'vulgate') : null;
+        const picked = T.editionLoci(citation, bible);
+        const loci = (vulgateLoci && vulgateLoci.length) ? vulgateLoci : (picked && picked.loci);
+        if (!loci || !loci.length) return;
+        const first = loci[0];
+        if (!first || !first.book || !first.chapter) return;
+        const sameChapter = loci.filter(function (loc) {
+          return loc.book === first.book && loc.chapter === first.chapter;
+        });
+        let minVerse = null;
+        let maxVerse = null;
+        sameChapter.forEach(function (loc) {
+          const lo = Number(loc.first != null ? loc.first : loc.start);
+          const hi = Number(loc.last != null ? loc.last : (loc.end != null ? loc.end : lo));
+          if (Number.isInteger(lo) && lo >= 1) {
+            minVerse = minVerse === null ? lo : Math.min(minVerse, lo);
+            const upper = Number.isInteger(hi) && hi >= lo ? hi : lo;
+            maxVerse = maxVerse === null ? upper : Math.max(maxVerse, upper);
+          }
+        });
+        const verses = minVerse === null ? '' : (maxVerse > minVerse ? (minVerse + '-' + maxVerse) : String(minVerse));
+        const displayLoci = (picked && picked.loci && picked.loci.length) ? picked.loci : loci;
+        const refText = citation.ref || (T.formatLoci ? T.formatLoci(displayLoci, { book: citation.book || first.book }) : (first.book + ' ' + first.chapter + (verses ? ':' + verses : '')));
+        const dedupeKey = [first.book, first.chapter, verses, bible.id].join('|');
+        if (seen.has(dedupeKey)) return;
+        seen.add(dedupeKey);
+        rows.push({
+          properName: properName || 'Scripture',
+          ref: refText,
+          book: first.book,
+          chapter: Number(first.chapter),
+          verses: verses,
+          bibleId: bible.id
+        });
+      });
+    }
+    (mass.propers || []).forEach(function (proper) {
+      if (!proper) return;
+      visitCitations(proper.name, proper.citations);
+      ['cycles', 'weekday_cycles'].forEach(function (family) {
+        Object.values(proper[family] || {}).forEach(function (entry) {
+          if (entry && entry.citations) visitCitations(proper.name, entry.citations);
+        });
+      });
+    });
+    return rows;
+  }
+
+  function extractMissalSourceId(missal, structure, mass, result) {
+    const candidates = [
+      missal && missal.edition_id,
+      missal && missal.source_id,
+      structure && structure.edition_id,
+      structure && structure.source_id
+    ];
+    for (const value of candidates) {
+      if (typeof value === 'string' && /^edition\.[a-z0-9_.-]+$/i.test(value)) return value;
+    }
+    if (result && Array.isArray(result.events)) {
+      for (const event of result.events) {
+        const sid = event && event.selected && event.selected.sourceId;
+        if (typeof sid === 'string' && /^edition\.[a-z0-9_.-]+$/i.test(sid)) return sid;
+      }
+    }
+    return null;
+  }
+
+  function buildWitnessInventory(T, structure, report, language, activeId, rawChoices) {
+    const langRow = report && (report.languages || []).find(function (entry) { return entry.lang === language; });
+    const totalUses = langRow && Number.isInteger(langRow.occurrences) ? langRow.occurrences : 0;
+    const baseChoices = (rawChoices && rawChoices.length ? rawChoices : (T.coverageWitnesses(report, language) || []));
+    const sources = (structure && structure.translation_sources) || [];
+    const items = baseChoices.map(function (row) {
+      const parts = parseWitnessOptionLabel(row.label);
+      const sourceRec = sources.find(function (s) {
+        return s.id === row.id || (row.aliases || []).indexOf(s.id) >= 0;
+      }) || null;
+      const available = Number.isInteger(row.available) ? row.available : null;
+      const isActive = Boolean(activeId && (row.id === activeId || (row.aliases || []).indexOf(activeId) >= 0)) ||
+        (!activeId && baseChoices.length === 1);
+      const ratioText = (available !== null && totalUses > 0) ? (available + '/' + totalUses) : '';
+      const countText = parts.count || (ratioText ? available + ' of ' + totalUses + ' uses' : '');
+      const sourceId = /^edition\.[a-z0-9_.-]+$/i.test(row.id) ? row.id
+        : (sourceRec && /^edition\.[a-z0-9_.-]+$/i.test(sourceRec.edition_id || '') ? sourceRec.edition_id : null);
+      return {
+        id: row.id,
+        aliases: row.aliases || [],
+        fullLabel: row.label,
+        title: parts.title,
+        shortTitle: shortWitnessTitle(parts.title, row.id),
+        available: available,
+        total: totalUses,
+        ratioText: ratioText,
+        countText: countText,
+        detail: parts.detail,
+        rights: (sourceRec && sourceRec.rights) || (row.publication_bases && row.publication_bases[0]) || null,
+        caution: (sourceRec && sourceRec.caution) || null,
+        sourceId: sourceId,
+        active: isActive
+      };
+    });
+    const active = items.find(function (one) { return one.active; }) || null;
+    return {
+      language: language,
+      totalUses: totalUses,
+      unresolved: !active && items.length > 1,
+      activeId: active ? active.id : (activeId || null),
+      active: active,
+      choices: items
+    };
+  }
+
+  function publishWorkspaceSnapshot(snapshot) {
+    root.__triptychWorkspaceSnapshot = snapshot;
+    if (typeof root.dispatchEvent === 'function' && typeof root.CustomEvent === 'function') {
+      try { root.dispatchEvent(new root.CustomEvent('triptych:workspace-sync', { detail: snapshot })); }
+      catch (_error) { /* Ignore event errors in non-browser hosts. */ }
+    }
+  }
+
   function renderTranslationWitnessChoice(input) {
     const { T, event, state, prefix, result, locationEvent, placement, navigate } = input;
     const doc = root.document;
@@ -1357,7 +1632,9 @@
     const options = T.el('div', 'ordinary-choice-options witness-choice-list');
     witnessState.choices.forEach(function (option) {
       const parts = parseWitnessOptionLabel(option.label);
+      const shortTitle = shortWitnessTitle(parts.title, option.id);
       const label = T.el('label', 'ordinary-choice-option witness-option');
+      label.title = parts.title;
       const radio = doc.createElement('input');
       radio.type = 'radio';
       radio.name = 'reader-' + (prefix || '').replace(/[^a-z0-9]+/gi, '-') +
@@ -1379,12 +1656,9 @@
       if (parts.count || parts.detail) {
         const meta = T.el('span', 'witness-option-meta');
         if (parts.count) {
-          body.appendChild(doc.createTextNode(' '));
           meta.appendChild(T.el('span', 'witness-option-count', parts.count));
         }
         if (parts.detail) {
-          if (parts.count) meta.appendChild(doc.createTextNode(' '));
-          else body.appendChild(doc.createTextNode(' '));
           meta.appendChild(T.el('span', 'witness-option-detail', parts.detail));
         }
         body.appendChild(meta);
@@ -1396,6 +1670,54 @@
     return fieldset;
   }
 
+  function syncPropers(T, runtime) {
+    const state = runtime && runtime.normalized && runtime.normalized.state;
+    if (!state || !runtime.structure) return;
+    const mass = runtime.mass || (state.formulary && (runtime.structure.masses || []).find(function (row) {
+      return row.key === state.formulary.id;
+    })) || null;
+    const missal = (runtime.missals || []).find(function (row) { return row.id === state.edition.id; }) || null;
+    const bible = (runtime.bibles || []).find(function (row) { return row.id === state.bible.id; }) || null;
+    let witnessInventory = null;
+    let englishWitnesses = null;
+    if (mass && state.languages) {
+      let report = mass.coverage;
+      if (runtime.result && runtime.result.events) {
+        report = T.summarizeCoverage(T.selectedCoverageUnits(runtime.result, runtime.structure));
+      }
+      if (state.languages.orations !== T.SOURCE_LANGUAGE) {
+        const rawChoices = T.coverageWitnesses(report, state.languages.orations);
+        witnessInventory = buildWitnessInventory(T, runtime.structure, report,
+          state.languages.orations, state.languages.translationWitness, rawChoices);
+      } else {
+        const rawEn = T.coverageWitnesses(report, 'en');
+        if (rawEn && rawEn.length) {
+          englishWitnesses = buildWitnessInventory(T, runtime.structure, report, 'en', null, rawEn);
+        }
+      }
+    }
+    publishWorkspaceSnapshot({
+      entrance: 'propers',
+      mode: state.requestedMode || 'read',
+      outcome: runtime.outcome || 'ready',
+      state: state,
+      date: null,
+      missal: missal,
+      bible: bible,
+      mass: mass ? { key: mass.key, name: mass.name, kind: mass.kind } : null,
+      form: (runtime.result && runtime.result.resolved && runtime.result.resolved.form) || state.form || null,
+      winner: null,
+      season: null,
+      week: null,
+      witnesses: witnessInventory,
+      englishWitnesses: englishWitnesses,
+      commemorations: [],
+      citations: extractMassCitations(T, mass, runtime.structure, bible),
+      missalSourceId: extractMissalSourceId(missal, runtime.structure, mass, runtime.result),
+      coverageNotice: (root.document.getElementById('coverage-notice') || {}).textContent || ''
+    });
+  }
+
   return Object.freeze({ adaptProperChoiceRequest: adaptProperChoiceRequest, renderProperChoice: renderProperChoice,
     attachSourcePathChoices: attachSourcePathChoices, attachMemorialPrayers: attachMemorialPrayers,
     januaryPrayerChooser: januaryPrayerChooser, votiveChantChooser: votiveChantChooser,
@@ -1403,6 +1725,8 @@
     formularyGapSection: formularyGapSection, formularyGapDocument: formularyGapDocument, dayReadingSelector: dayReadingSelector, dayFormLabel: dayFormLabel, dayFormTitle: dayFormTitle, readableLabel: readableLabel,
     properChoiceRemovals: properChoiceRemovals, createDayDateControls: createDayDateControls,
     renderTranslationWitnessChoice: renderTranslationWitnessChoice,
+    shortWitnessTitle: shortWitnessTitle, compactWitnessOptionLabel: compactWitnessOptionLabel,
+    parseWitnessOptionLabel: parseWitnessOptionLabel, syncPropers: syncPropers,
     weekdayOrationControl: weekdayOrationControl, dedicationLocationControl: dedicationLocationControl,
     createDayIdentityBar: createDayIdentityBar, createPropersOrdinaryControls: createPropersOrdinaryControls,
     formularyOptionLabel: formularyOptionLabel, projectSemanticResult: projectSemanticResult });

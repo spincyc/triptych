@@ -179,9 +179,9 @@
 .reader-instrument .mode-display-options {
   border-top: 1px solid var(--instrument-line);
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0.2rem 1rem;
-  padding-block: 0.8rem 0.9rem;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.15rem;
+  padding-block: 0.85rem 0.95rem;
 }
 .reader-instrument .mode-display-options h3,
 .reader-instrument .mode-quick-actions,
@@ -248,18 +248,24 @@
   .reader-instrument .mode-quick-actions button { min-height: 44px; }
 }
 @media (min-width: 72rem) {
-  .reader-instrument .reader-document:has(.text-pair) {
-    width: auto;
-    max-width: 68rem;
-    margin-inline: max(6.75rem, calc((100% - 68rem) / 2)) max(1.5rem, calc((100% - 68rem) / 2));
+  .reader-instrument:not([data-reader-mode="compare"]):has(.text-pair) .reader-identity,
+  .reader-instrument:not([data-reader-mode="compare"]) .reader-document:has(.text-pair) {
+    width: min(calc(100% - 2.5rem), 70rem);
+    max-width: 70rem;
+    margin-inline: auto;
   }
-  .reader-instrument:has(.text-pair) .reader-actions {
-    left: max(0.75rem, var(--reader-safe-left));
-  }
+  .reader-instrument .reader-document:has(.text-pair) .proper:not(:has(.text-pair)),
   .reader-instrument .reader-document:has(.scripture-pair) .proper:not(:has(.text-pair)),
+  .reader-instrument .reader-document:has(.text-pair) .proper > .composed,
   .reader-instrument .reader-document:has(.scripture-pair) .proper > .composed,
+  .reader-instrument .reader-document:has(.text-pair) .proper > .composed-note,
   .reader-instrument .reader-document:has(.scripture-pair) .proper > .composed-note {
     max-width: 39.75rem;
+    margin-left: 0;
+  }
+  .reader-instrument .reader-document:has(.text-pair) .proper:not(:has(.text-pair)) > .proper-name {
+    margin-left: 0;
+    padding-left: 0;
   }
   .reader-instrument .reader-document .proper:has(.scripture-pair),
   .reader-instrument .reader-document .proper:has(> .text-pair),
@@ -273,8 +279,20 @@
   }
   .reader-instrument .reader-document .ordinary-element:has(> .text-pair) > * { grid-column: 1; }
   .reader-instrument .reader-document .proper:has(> .text-pair) > .citation { max-width: 39.75rem; }
-  .reader-instrument .text-pair { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 1.75rem; }
+  .reader-instrument .text-pair {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 2.25rem;
+    align-items: start;
+  }
+  .reader-instrument .text-pair > .text-side + .text-side {
+    padding-left: 1.25rem;
+    border-left: 1px solid color-mix(in srgb, var(--instrument-line) 65%, transparent);
+  }
   .reader-instrument[data-reader-mode="compare"] .text-pair { grid-template-columns: minmax(0, 1fr); }
+  .reader-instrument[data-reader-mode="compare"] .text-pair > .text-side + .text-side {
+    padding-left: 0;
+    border-left: 0;
+  }
 }
 @media print {
   .reader-instrument .text-pair {

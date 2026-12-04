@@ -1,0 +1,20 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.gregory-of-nyssa.de-hominis-opificio.2026-migne-reading-room-pg44-greek.complete-reading-3e0fb02e"
+edition_id = "edition.gregory-of-nyssa.de-hominis-opificio.2026-migne-reading-room-pg44-greek"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "Gregory of Nyssa’s ancient Greek in the nineteenth-century French print is public domain in the United States. Migne Reading Room expressly identifies its source Greek and Latin as public domain. https://www.mignereadingroom.org/PG/44/mt/migne_123/"
+source_url = "https://www.mignereadingroom.org/PG/44/mt/migne_123/"
+provenance = "The Greek text begins at the dedication to Peter in col. 125 and ends with Amen in col. 256. Col. 124 gives the title and the opening of Nicetas’s non-authorial epigram. The book is compared with the 49-page Aegean witness and the independently dated 1858 and 1863 impressions."
+retrieved = "2026-12-03"
+sha256 = "3e0fb02ee0a5966ecc98a1e96b36f3ef2545439939622668aa13fb7d0457c143"
+byte_size = 333064
+indexable = true
+derived_from = "artifact.gregory-of-nyssa.de-hominis-opificio.2026-migne-reading-room-pg44-greek.greek-source-blocks-c1a1bfc4"
+transformation = "Retain the Greek text blocks in source order, join Greek words divided by hyphens and column/page boundaries, and apply the individually recorded print comparisons. Include each native chapter heading and title. Put the dedicatory letter and each of the thirty chapters on separate UTF-8 lines. In mixed column 167 only the first block continues the Greek. The other three blocks belong to the Latin column."
+encoding = "utf-8"
+rights_jurisdiction = "United States"
+path = "src/sources/works/gregory-of-nyssa/de-hominis-opificio/editions/2026-migne-reading-room-pg44-greek/artifacts/complete-reading-3e0fb02e/de-hominis-opificio.txt"

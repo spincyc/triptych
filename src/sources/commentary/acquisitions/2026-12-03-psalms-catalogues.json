@@ -1,0 +1,3090 @@
+{
+  "schema": "triptych-commentary-acquisition/v1",
+  "audited_on": "2026-12-03",
+  "subject": "Psalms, historical interpretation, superscriptions, Vulgate/Hebrew numbering, and the distinct Greek Psalm 151",
+  "selection": "Complete reconciliation of the prior Psalms queue, manuscript and edition-specific discovery, named human and machine-assisted English expressions, checked scope and verse controls.",
+  "catalogues": [
+    {
+      "id": "num",
+      "title": "USCCB, introduction to the Psalter",
+      "edition": "NABRE, relation to Vulgate and Greek headings",
+      "url": "https://bible.usccb.org/bible/psalms/0",
+      "query": "Compare divisions, superscriptions, authors and five internal books. Converting a Psalm number does not resolve the verse or title.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "nets",
+      "title": "Albert Pietersma, Psalms",
+      "edition": "NETS, Oxford, translator’s introduction and Psalm 151 on final page",
+      "url": "https://ccat.sas.upenn.edu/nets/edition/24-ps-nets.pdf",
+      "query": "The independent Greek psalm includes its superscription, explicitly describing it as outside the number, then the youthful David and Goliath.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "qum",
+      "title": "Israel Antiquities Authority, 11Q Psalms",
+      "edition": "11Q5 manuscript record and images",
+      "url": "https://www.deadseascrolls.org.il/explore-the-archive/manuscript/11Q5-1?locale=en_US",
+      "query": "Identify the actual Cave 11 Psalms Scroll. The registered 11Q11 exorcistic psalms have a different manuscript number.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "qum151",
+      "title": "Oxford Handbook of the Psalms, Apocryphal Psalms in the Psalms Scrolls",
+      "edition": "Hebrew 11QPsᵃ, final column and its two Psalms 151A and 151B compared with the Greek",
+      "url": "https://academic.oup.com/edited-volume/35006/chapter/298748176",
+      "query": "Two Hebrew compositions with distinct superscriptions; the fragmentary second is not a seven-verse duplicate of Greek Psalm 151.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sol",
+      "title": "Psalms of Salomon, NETS",
+      "edition": "Kenneth Atkinson, English of the separate Greek collection",
+      "url": "https://septuaginta.uni-goettingen.de/static/ioscs/pdf/nets/31-pssal-nets.pdf",
+      "query": "The book of eighteen compositions is independent of the numbered Psalter and its appendix.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "guten",
+      "title": "Douay–Rheims Bible with Challoner’s notes",
+      "edition": "Project Gutenberg 1581, tracked plain text",
+      "url": "https://www.gutenberg.org/ebooks/1581",
+      "query": "Survey the complete book between its named heading and Proverbs. Some numbers have trailing letters, some verse introductions lack a space, and Daniel/other canticles do not extend the Psalter.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "aug-npnf",
+      "title": "Augustine, Enarrationes, editor’s preface and translated exposition",
+      "edition": "NPNF I.8, A. Cleveland Coxe, comparing six Oxford volumes",
+      "url": "https://www.ccel.org/ccel/schaff/npnf108.all.html",
+      "query": "Coxe explicitly abridges the Oxford English. The work’s many individual discourses and repeated sermons on a psalm differ from a 150-row verse table.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "aug-new",
+      "title": "Augustine, Expositions of the Psalms",
+      "edition": "Maria Boulding OSB, New City Press, English series in six volumes",
+      "url": "https://verbum.com/product/197403/augustines-expositions-of-the-psalms-set-6-vols",
+      "query": "Identify the separate modern translation including volumes 1–32 through 121–150. A complete modern publication and a complete lawful deposit are separate questions.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "bel-a",
+      "title": "Bellarmine, Explanatio in Psalmos",
+      "edition": "Vivès, Supplementum ad Commentaria Cornelii a Lapide, tomus XXII, title page",
+      "url": "https://canadienfrancais.org/wp-content/uploads/editions/pdf/CorneliusALapide-CommentariaInScripturamSacram-T22-RobertiBellarminiExplanatioInPsalmos-canadienfrancais.org.pdf#page=1",
+      "query": "The supplement names Robert Bellarmine as author and distinguishes Crampon’s Hebrew-based rendering. The host series title is not an author statement for this commentary.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "bel-b",
+      "title": "Bellarmine, Explanatio in Psalmos",
+      "edition": "Vivès, supplement tomus XXIII, title page",
+      "url": "https://canadienfrancais.org/wp-content/uploads/editions/pdf/CorneliusALapide-CommentariaInScripturamSacram-T23-RobertiBellarminiExplanatioInPsalmos-canadienfrancais.org.pdf#page=1",
+      "query": "The companion volume continues the Bellarmine supplement.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "bel-en",
+      "title": "Commentary on the Book of Psalms",
+      "edition": "John O’Sullivan, translation 1866, translator’s preface",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Commentaryonbook0000bell.pdf#page=9",
+      "query": "Check omission of the individual prefaces, language discussion and alternative readings, even though the translated commentary runs across the Psalter.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "lap",
+      "title": "The Great Biblical Commentary of Cornelius a Lapide",
+      "edition": "Digital publisher index of the books actually treated",
+      "url": "https://lapide.org/",
+      "query": "The publisher excepts Job and Psalms from a Lapide’s coverage.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "bsb",
+      "title": "Bayerische Staatsbibliothek, Cod.graec. 314",
+      "edition": "Munich, Greek homiletic manuscript, Handschriftenportal",
+      "url": "https://handschriftenportal.de/?id=HSP-73a6762f-4c34-3680-8c97-36954a627f3e",
+      "query": "Identify the physical Greek manuscript of the 29 Origen homilies.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "trigg",
+      "title": "Origen, Homilies on the Psalms",
+      "edition": "Joseph W. Trigg, English from Perrone’s GCS edition of the Munich manuscript",
+      "url": "https://www.cuapress.org/9780813233192/homilies-on-the-psalms/",
+      "query": "The 29 Greek homilies were newly identified in 2012 and critically edited in 2015.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "ruf",
+      "title": "Origen, Homilies on Psalms 36–38",
+      "edition": "Michael Heintz, CUA 2023, from the Latin intermediary of Rufinus",
+      "url": "https://www.cuapress.org/9780813236506/homilies-on-psalms-36-38/",
+      "query": "Nine extant Latin homilies on Greek Psalms 36–38, Hebrew 37–39. Distinguish the Greek-based modern translation.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "ruf-toc",
+      "title": "Rufinus’s Origen collection, ordered contents",
+      "edition": "CUA modern English table of contents",
+      "url": "https://muse.jhu.edu/book/112271",
+      "query": "Five sermons on 36, two on 37, and two on 38.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "euse",
+      "title": "Eusebius of Caesarea, Kommentar zu den Psalmen",
+      "edition": "Berlin–Brandenburg Academy, critical edition of continuous text and fragments",
+      "url": "https://bibelexegese.bbaw.de/forschung-aktuell/neuerscheinungen",
+      "query": "Separate integral witness Coislin 44 from the fragments of chains and distinguish manuscript attribution from editorial reconstruction.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "euse-ed",
+      "title": "Eusebius, Kommentare und Fragmente zu Psalm 72–100",
+      "edition": "GCS, Eusebius Werke X, 2. Teil, 2. Band",
+      "url": "https://www.degruyterbrill.com/de/document/doi/10.1515/9783111662695/html",
+      "query": "The edition title expressly includes both comments and fragments.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "did",
+      "title": "British Library, Didymus the Blind",
+      "edition": "Papyrus 2921, Tura Psalms lectures",
+      "url": "https://searcharchives.bl.uk/catalog/040-003797011",
+      "query": "The physical group contains material on Greek Psalms 33, 34 and 36. These leaves do not supply a full Psalter or constitute the whole Tura find.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "diod",
+      "title": "Diodore of Tarsus, Commentary on Psalms 1–51",
+      "edition": "Robert C. Hill, SBL English translation",
+      "url": "https://cart.sbl-site.org/books/061609P",
+      "query": "The translator discusses the Antiochene work. The 1–51 title is not the same native bound as the Olivier CCSG volume I title I–L.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "greg",
+      "title": "Gregory of Nyssa, On the Inscriptions of the Psalms",
+      "edition": "Ronald E. Heine, Oxford, translation and notes",
+      "url": "https://academic.oup.com/book/49912",
+      "query": "Book I treats the form and spiritual progress of the Psalter; Book II studies its inscriptions. The native books and chapters differ from the Psalms interpreted.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "theo-a",
+      "title": "Theodoret of Cyrus, Commentary on the Psalms, 1–72",
+      "edition": "Robert C. Hill, CUA",
+      "url": "https://www.cuapress.org/9780813227672/commentary-on-the-psalms-1-72/",
+      "query": "First modern English volume, a distinct constituent of the same commentary as 73–150.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "theo-b",
+      "title": "Theodoret of Cyrus, Commentary on the Psalms, 73–150",
+      "edition": "Robert C. Hill, CUA",
+      "url": "https://www.cuapress.org/9780813228303/commentary-on-the-psalms-73-150/",
+      "query": "Verify terminal Psalm 150. The English stops before 151.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "amb12",
+      "title": "Ambrose, Explanatio Psalmorum XII",
+      "edition": "Perseus catalogue, Latin CSEL text, stoa0022.stoa048.opp-lat1",
+      "url": "https://catalog.perseus.org/catalog/urn:cts:latinLit:stoa0022.stoa048.opp-lat1",
+      "query": "Canonical work title and critical Latin text for the selected twelve works; the separate exposition of 118 has its own historical division.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "amb118",
+      "title": "Ambrose, Expositio Psalmi CXVIII",
+      "edition": "Twenty-two bilingual sermons, Wroot Press, 2026",
+      "url": "https://ambrose.wrootpress.com/",
+      "query": "Heading, sequence and online Latin/English: all twenty-two Hebrew-letter sermons are displayed.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "amb118-ed",
+      "title": "Wroot Press, About the edition",
+      "edition": "Petschenig 1913, CSEL 62 with 1999 Zelzer corrections; fresh English",
+      "url": "https://ambrose.wrootpress.com/about",
+      "query": "The anonymous/unresolved English byline and reuse rights must be confirmed independently of the Latin and of Sophia’s own English.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "basil",
+      "title": "Basil, Exegetic Homilies",
+      "edition": "Agnes Clare Way, CUA, Hexaemeron and Psalms",
+      "url": "https://www.cuapress.org/9780813211466/exegetic-homilies/",
+      "query": "The English book groups different sermon collections. Check which psalm sermon is present before matching Basil’s individually registered Psalm 33.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "athan",
+      "title": "Athanasius, The Life of Antony and the Letter to Marcellinus",
+      "edition": "Robert C. Gregg, Paulist, Classics of Western Spirituality",
+      "url": "https://www.paulistpress.com/bookproduct/2295-2-athanasius/",
+      "query": "The publisher groups two independent works. Match the letter constituent only.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "cassio",
+      "title": "Cassiodorus, Explanation of the Psalms",
+      "edition": "P. G. Walsh, Ancient Christian Writers 51, three-volume translation",
+      "url": "https://www.paulistpress.com/bookproduct/0441-5-51-cassiodorus-vol-1/",
+      "query": "The modern English publication is separate from held Latin and from each historical web excerpt.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "jer1",
+      "title": "Jerome, Homilies, first volume",
+      "edition": "Sister Marie Liguori Ewald, CUA, first collection",
+      "url": "https://www.cuapress.org/9780813211480/homilies-volume-1/",
+      "query": "Individual numbered homilies are different from the numerical order of the Psalter.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "jer2",
+      "title": "Jerome, Homilies, second volume",
+      "edition": "Sister Marie Liguori Ewald, CUA, Homilies 60–96",
+      "url": "https://www.cuapress.org/9780813211572/homilies-volume-2/",
+      "query": "Morin’s second series of fourteen additional Psalm sermons and a liturgical Psalm 28/baptism homily coexist with many non-Psalm sermons. The volume does not represent ninety-six Psalm commentaries.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "evag",
+      "title": "Evagrius Ponticus, Scholies aux Psaumes",
+      "edition": "BnF, Sources chrétiennes 614–615, Greek edition and French translation, 2021",
+      "url": "https://catalogue.bnf.fr/ark:/12148/cb46852351x",
+      "query": "Rondeau, Géhin and Cassin’s two volumes cover 1–70 and 71–150. Ancient attribution in a chain must be checked against actual scholion identity.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "eust",
+      "title": "Eustathius of Antioch, Opera omnia",
+      "edition": "José H. Declerck, CCSG 51, historical fragments",
+      "url": "https://www.brepols.net/products/IS-9782503405117-1",
+      "query": "The original generally survives in excerpting witnesses. Separate the fragment on the Psalms of Ascents from other fragments and commentary ascriptions.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "eust-study",
+      "title": "Sophie Cartwright, works of Eustathius",
+      "edition": "Authorship, quotations, audience and fragment identities",
+      "url": "https://academic.oup.com/book/9608/chapter-abstract/156650483",
+      "query": "Compare titles and attribution of the writing on the headings of the songs of ascent, distinct from Gregory of Nyssa.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "aster",
+      "title": "Wolfram Kinzig, In Search of Asterius",
+      "edition": "Authorship study of the homilies, Göttingen 1990, NLI catalogue",
+      "url": "https://www.nli.org.il/en/dissertations/NNL_ALEPH990011475240205171/NLI",
+      "query": "Critical authorship investigation of the Richard series. The displayed author name alone cannot resolve Asterius the Homilist and the Sophist.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "cassian",
+      "title": "John Cassian, tenth Conference",
+      "edition": "Gibson, NPNF, Abba Isaac on prayer, X.10",
+      "url": "https://www.newadvent.org/fathers/350810.htm",
+      "query": "The successive cases in chapter ten interpret and recommend the formula from Vulgate 69:2; Hebrew Psalm 70 with different verse numbering.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "bern",
+      "title": "Bernard of Clairvaux, Sermones super Psalmum Qui habitat",
+      "edition": "Sources chrétiennes, historical Latin and modern French",
+      "url": "https://jerihna.sourceschretiennes.org/en/work-editions/sermons-sur-le-psaume-qui-habitat",
+      "query": "Seventeen sermons specifically on Vulgate Psalm 90 (Hebrew 91), rather than Bernard’s general sermons for Advent.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "aq",
+      "title": "Thomas Aquinas, Super Psalmos",
+      "edition": "Martin Morard, editorial preface, Gloss-e",
+      "url": "https://gloss-e.irht.cnrs.fr/uploaded_fichiers_texte/super_psalmos_thomae_de_aquino_praefatio_editionis_morard_2025_01_09-677f6d0628c8b.pdf",
+      "query": "Compare reportatio transmission and variant lecture divisions to the registered Latin 1–54.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "lomb",
+      "title": "Peter Lombard, Magna glossatura",
+      "edition": "Gloss-e, Latin, Psalm 1",
+      "url": "https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?chapitre=26_1&id=magna&numLivre=26",
+      "query": "Individually distinguish the Magna on Psalm 1 from the Media and the ordinary gloss on the same biblical lemma.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "media",
+      "title": "Media glossatura, Psalm 1",
+      "edition": "Gloss-e, editorial text of the Media",
+      "url": "https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?chapitre=26_1&id=media&numLivre=26",
+      "query": "Compare the separate media layer and the named attribution to Gilbert of Poitiers against the manuscript reviewed.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "gloss",
+      "title": "Ordinary gloss on the Psalter",
+      "edition": "Gloss-e, biblical text and individual glosses on Psalm 1",
+      "url": "https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?chapitre=26_1&id=biblia&numLivre=26&sidebarCollapseOpen=true",
+      "query": "Break out biblical, marginal, and interlinear units and attribute individual sources separately from the compilation.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "hugh",
+      "title": "Hugh of Saint-Cher, Psalms postils",
+      "edition": "Gloss-e, project’s Postilles, biblical book 26",
+      "url": "https://gloss-e.irht.cnrs.fr/php/editions.php?id=hug&numLivre=26",
+      "query": "A postil can share a biblical lemma with Lombard’s or the ordinary gloss while preserving a different expository voice.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "alph",
+      "title": "Alphonsus Liguori, The Divine Office",
+      "edition": "Historical English, Centenary Edition, Explanation of the Psalms and Canticles",
+      "url": "https://obrascatolicas.com/livros/Liturgia/Explicao_dos_Salmos_e_Cnticos_do_Ofcio_Divino__ingls__-_Santo_Afonso_de_Ligrio.pdf#page=1",
+      "query": "The Roman Office order and its extra canticles are not a new biblical chapter sequence; distinguish head matter and the actual explanatory notes.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "fisher",
+      "title": "John Fisher, The English Works",
+      "edition": "Historical EETS collected edition with the seven penitential psalms",
+      "url": "https://books.google.com/books/about/The_English_Works_of_John_Fisher_Bishop.html?id=cweubMkrf9cC",
+      "query": "Original English sermons, with the Latin lemmata; the seven are Vulgate 6,31,37,50,101,129,142.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "roll",
+      "title": "Richard Rolle, English Psalter, Psalms 106–120",
+      "edition": "Critical edition based on Oxford University College MS 64, Fordham dissertation",
+      "url": "https://research.library.fordham.edu/dissertations/AAI9025021/",
+      "query": "The editor distinguishes biblical Latin, English rendering and English commentary. The critical edition’s own selected coverage is 106–120.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "pcb",
+      "title": "Pontifical Biblical Commission, De auctoribus et de tempore compositionis Psalmorum",
+      "edition": "Official Latin responsa, 1 May 1910; AAS 2, 354–355",
+      "url": "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_19100501_psalmorum_lt.html",
+      "query": "V names individual Psalms, including CIX, and VI treats division, combination and the Miserere. Retain the historical date and corporate voice.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "jp1",
+      "title": "John Paul II, General audience, 23 July 2003",
+      "edition": "Vatican, official English; first part of Hebrew 147",
+      "url": "https://www.vatican.va/content/john-paul-ii/en/audiences/2003/documents/hf_jp-ii_aud_20030723.html",
+      "query": "The treatment of verses 1–11 concerns local Psalm 146.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "jp2",
+      "title": "John Paul II, General audience, 20 August 2003",
+      "edition": "Vatican, official English; second part of Hebrew 147",
+      "url": "https://www.vatican.va/content/john-paul-ii/en/audiences/2003/documents/hf_jp-ii_aud_20030820.html",
+      "query": "The Jerusalem hymn and Hebrew 147:12–20 correspond at chapter level to local Psalm 147:1–9. Do not transfer the numbering of the related audience.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "ss-origen-selecta-psalmos",
+      "title": "Sophia Scriptura, Selected Comments on the Psalms",
+      "edition": "Digital work page and its named source edition; witness-specific scope",
+      "url": "https://sophiascriptura.com/fathers/origen-selecta-psalmos/",
+      "query": "The contents has 280 distinct linked unit anchors; this counts the publisher's sections alone. A contents entry supplies a discovery locator. Individual text and translation extents still require verification.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "ss-origen-homiliae-psalmos-36-38",
+      "title": "Sophia Scriptura, Homilies on Psalms 36–38 (LXX numbering; Psalms 37–39 in English Bibles)",
+      "edition": "Digital work page and its named source edition; witness-specific scope",
+      "url": "https://sophiascriptura.com/fathers/origen-homiliae-psalmos-36-38/",
+      "query": "The contents has 69 distinct linked unit anchors; this counts the publisher's sections alone. Actual page https://sophiascriptura.com/fathers/origen-homiliae-psalmos-36-38/read/ contains 69 displayed rows, bounded by p-1-1 and p-9-12; 69 contain original and English text.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "ss-asterius-sophista-fragmenta-psalmos",
+      "title": "Sophia Scriptura, Fragments on the Psalms",
+      "edition": "Digital work page and its named source edition; witness-specific scope",
+      "url": "https://sophiascriptura.com/fathers/asterius-sophista-fragmenta-psalmos/",
+      "query": "The contents has 27 distinct linked unit anchors; this counts the publisher's sections alone. A contents entry supplies a discovery locator. Individual text and translation extents still require verification.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "ss-asterius-sophista-homiliae-psalmos",
+      "title": "Sophia Scriptura, Homilies on the Psalms",
+      "edition": "Digital work page and its named source edition; witness-specific scope",
+      "url": "https://sophiascriptura.com/fathers/asterius-sophista-homiliae-psalmos/",
+      "query": "The contents has 480 distinct linked unit anchors; this counts the publisher's sections alone. Actual page https://sophiascriptura.com/fathers/asterius-sophista-homiliae-psalmos/2-1/ contains 86 displayed rows, bounded by p-2-1 and p-5-25; 0 contain original and English text. The publisher displays bibliographic data and summaries without the underlying passage or an English translation.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "ss-eusebius-commentaria-psalmos",
+      "title": "Sophia Scriptura, Commentary on the Psalms",
+      "edition": "Digital work page and its named source edition; witness-specific scope",
+      "url": "https://sophiascriptura.com/fathers/eusebius-commentaria-psalmos/",
+      "query": "The contents has 681 distinct linked unit anchors; this counts the publisher's sections alone. A contents entry supplies a discovery locator. Individual text and translation extents still require verification.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "ss-athanasius-expositiones-psalmos",
+      "title": "Sophia Scriptura, Expositions on the Psalms",
+      "edition": "Digital work page and its named source edition; witness-specific scope",
+      "url": "https://sophiascriptura.com/fathers/athanasius-expositiones-psalmos/",
+      "query": "The contents has 146 distinct linked unit anchors; this counts the publisher's sections alone. A contents entry supplies a discovery locator. Individual text and translation extents still require verification.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "ss-athanasius-epistula-marcellinum",
+      "title": "Sophia Scriptura, Letter to Marcellinus on the Interpretation of the Psalms",
+      "edition": "Digital work page and its named source edition; witness-specific scope",
+      "url": "https://sophiascriptura.com/fathers/athanasius-epistula-marcellinum/",
+      "query": "The contents has 31 distinct linked unit anchors; this counts the publisher's sections alone. Actual page https://sophiascriptura.com/fathers/athanasius-epistula-marcellinum/read/ contains 31 displayed rows, bounded by p-1 and p-33; 31 contain original and English text.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "ss-diodore-commentarius-psalmos",
+      "title": "Sophia Scriptura, Commentary on Psalms 1-50",
+      "edition": "Digital work page and its named source edition; witness-specific scope",
+      "url": "https://sophiascriptura.com/fathers/diodore-commentarius-psalmos/",
+      "query": "The contents has 51 distinct linked unit anchors; this counts the publisher's sections alone. Actual page https://sophiascriptura.com/fathers/diodore-commentarius-psalmos/0/ contains 51 displayed rows, bounded by p-0 and p-50; 0 contain original and English text. The publisher displays bibliographic data and summaries without the underlying passage or an English translation.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "ss-basil-homiliae-psalmos",
+      "title": "Sophia Scriptura, Homilies on the Psalms",
+      "edition": "Digital work page and its named source edition; witness-specific scope",
+      "url": "https://sophiascriptura.com/fathers/basil-homiliae-psalmos/",
+      "query": "The contents has 77 distinct linked unit anchors; this counts the publisher's sections alone. A contents entry supplies a discovery locator. Individual text and translation extents still require verification.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "ss-hilary-tractatus-psalmos",
+      "title": "Sophia Scriptura, Tractates on the Psalms",
+      "edition": "Digital work page and its named source edition; witness-specific scope",
+      "url": "https://sophiascriptura.com/fathers/hilary-tractatus-psalmos/",
+      "query": "The contents has 1199 distinct linked unit anchors; this counts the publisher's sections alone. A contents entry supplies a discovery locator. Individual text and translation extents still require verification.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "ss-gregory-nyssa-inscriptiones-psalmorum",
+      "title": "Sophia Scriptura, On the Inscriptions of the Psalms",
+      "edition": "Digital work page and its named source edition; witness-specific scope",
+      "url": "https://sophiascriptura.com/fathers/gregory-nyssa-inscriptiones-psalmorum/",
+      "query": "The contents has 26 distinct linked unit anchors; this counts the publisher's sections alone. Actual page https://sophiascriptura.com/fathers/gregory-nyssa-inscriptiones-psalmorum/read/ contains 26 displayed rows, bounded by p-0 and p-2-16; 26 contain original and English text.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "ss-nicetas-psalmodiae-bono",
+      "title": "Sophia Scriptura, On the Good of Psalmody",
+      "edition": "Digital work page and its named source edition; witness-specific scope",
+      "url": "https://sophiascriptura.com/fathers/nicetas-psalmodiae-bono/",
+      "query": "The contents has 11 distinct linked unit anchors; this counts the publisher's sections alone. Actual page https://sophiascriptura.com/fathers/nicetas-psalmodiae-bono/read/ contains 11 displayed rows, bounded by p-1 and p-11; 11 contain original and English text.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "ss-ambrose-psalmo-118",
+      "title": "Sophia Scriptura, Exposition of Psalm 118",
+      "edition": "Digital work page and its named source edition; witness-specific scope",
+      "url": "https://sophiascriptura.com/fathers/ambrose-psalmo-118/",
+      "query": "The contents has 1925 distinct linked unit anchors; this counts the publisher's sections alone. A contents entry supplies a discovery locator. Individual text and translation extents still require verification.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "ss-chrysostom-expositiones-psalmos",
+      "title": "Sophia Scriptura, Expositions of the Psalms",
+      "edition": "Digital work page and its named source edition; witness-specific scope",
+      "url": "https://sophiascriptura.com/fathers/chrysostom-expositiones-psalmos/",
+      "query": "The contents has 229 distinct linked unit anchors; this counts the publisher's sections alone. A contents entry supplies a discovery locator. Individual text and translation extents still require verification.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "ss-ambrose-psalmos-xii",
+      "title": "Sophia Scriptura, Explanation of Twelve Psalms",
+      "edition": "Digital work page and its named source edition; witness-specific scope",
+      "url": "https://sophiascriptura.com/fathers/ambrose-psalmos-xii/",
+      "query": "The contents has 1476 distinct linked unit anchors; this counts the publisher's sections alone. A contents entry supplies a discovery locator. Individual text and translation extents still require verification.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "ss-hesychius-jerusalem-fragmenta-psalmos",
+      "title": "Sophia Scriptura, Fragments on the Psalms",
+      "edition": "Digital work page and its named source edition; witness-specific scope",
+      "url": "https://sophiascriptura.com/fathers/hesychius-jerusalem-fragmenta-psalmos/",
+      "query": "The contents has 31 distinct linked unit anchors; this counts the publisher's sections alone. Actual page https://sophiascriptura.com/fathers/hesychius-jerusalem-fragmenta-psalmos/read/ contains 31 displayed rows, bounded by p-8 and p-118; 31 contain original and English text.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "ss-prosper-expositio-psalmorum",
+      "title": "Sophia Scriptura, Exposition of Psalms 100-150",
+      "edition": "Digital work page and its named source edition; witness-specific scope",
+      "url": "https://sophiascriptura.com/fathers/prosper-expositio-psalmorum/",
+      "query": "The contents has 79 distinct linked unit anchors; this counts the publisher's sections alone. Actual page https://sophiascriptura.com/fathers/prosper-expositio-psalmorum/read/ contains 79 displayed rows, bounded by p-100-1 and p-150-1; 79 contain original and English text.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "ss-theodoret-interpretatio-psalmos",
+      "title": "Sophia Scriptura, Interpretation of the Psalms",
+      "edition": "Digital work page and its named source edition; witness-specific scope",
+      "url": "https://sophiascriptura.com/fathers/theodoret-interpretatio-psalmos/",
+      "query": "The contents has 1932 distinct linked unit anchors; this counts the publisher's sections alone. A contents entry supplies a discovery locator. Individual text and translation extents still require verification.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "dr4",
+      "title": "Douay-Rheims numbered annotation control, Psalm 4",
+      "edition": "DRBO, online historical English witness",
+      "url": "https://drbo.org/chapter/21004.htm",
+      "query": "Printed lemmata: 1 Unto the end, 1 In verses, 1 For David. Compare the Gutenberg paragraph breaks to those independent lemmata.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "dr9",
+      "title": "Douay-Rheims numbered annotation control, Psalm 9",
+      "edition": "DRBO, online historical English witness",
+      "url": "https://drbo.org/chapter/21009.htm",
+      "query": "Printed lemmata: 1 The hidden things of the Son. Compare the Gutenberg paragraph breaks to those independent lemmata.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "dr21",
+      "title": "Douay-Rheims numbered annotation control, Psalm 21",
+      "edition": "DRBO, online historical English witness",
+      "url": "https://drbo.org/chapter/21021.htm",
+      "query": "Printed lemmata: 2 The words of my sins. Compare the Gutenberg paragraph breaks to those independent lemmata.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "dr147",
+      "title": "Douay-Rheims numbered annotation control, Psalm 147",
+      "edition": "DRBO, online historical English witness",
+      "url": "https://drbo.org/chapter/21147.htm",
+      "query": "Printed lemmata: 17 He sendeth his crystal. Compare the Gutenberg paragraph breaks to those independent lemmata.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "ly-lit",
+      "title": "Durham Cathedral Library MS A.I.4",
+      "edition": "Nicholas of Lyra, In Psalmos, ff. 35v–156r",
+      "url": "https://reed.dur.ac.uk/xtf/view?docId=ark%2F32150_s23n203z12n.xml",
+      "query": "Item (b) has its own Quamvis liber psalmorum incipit between the Job and Epistles constituents.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "ly-mor",
+      "title": "Bibliotheca Palatina, BAV Pal. lat. 116",
+      "edition": "Postilla moralis super Psalterium, ff. 111va–153ra, Stegmüller 5949",
+      "url": "https://digi.ub.uni-heidelberg.de/de/bpd/beschreibungen/bav_pal_lat_116.html",
+      "query": "The Psalm 1:1 incipit refers back to the literal exposition. The distinct closing rubric calls this the mystical exposition on Psalms.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "layers",
+      "title": "Gloss-e, catalogue of Glosses, titles and witnesses",
+      "edition": "IRHT, Parva, Media and Magna glossatura",
+      "url": "https://gloss-e.irht.cnrs.fr/php/page.php?id=205",
+      "query": "The catalogue explicitly distinguishes the Laon gloss, Gilbert’s Media and Lombard’s Magna, using manuscript titles and examples.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "athan-151",
+      "title": "Athanasius, Greek text of the letter to Marcellinus",
+      "edition": "PG 27 column references; §§24–25",
+      "url": "https://www.matia.gr/pisth/pdf/pg_migne/Athanasius_the_Great_of_Alexandria_PG_25-28/Epistula_ad_Marcellinum_de_interpretatione_Psalmorum.pdf",
+      "query": "Compare the Davidic 151st expressly named in the Greek with the local native running-text witness. The publisher’s OCR needs a reading check at its damaged neighboring numerals.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "eust-ai",
+      "title": "Eustathius, Oration on the Titles of the Songs of Ascents",
+      "edition": "Via Patrum, Greek from PG 18 and new AI-assisted study English, final part",
+      "url": "https://viapatrum.org/works/eustathius-oratio-psalmorum-graduum/frag-rem-close/",
+      "query": "Publisher explicitly identifies AI assistance and absence of independent scholarly certification. Verify its historical Greek source and terms independently.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "niceta-en",
+      "title": "Niceta of Remesiana, Liturgical Singing",
+      "edition": "Fathers of the Church anthology, separately listed English constituent",
+      "url": "https://muse.jhu.edu/book/20953",
+      "query": "The publisher’s contents lists Liturgical Singing, pp. 65–76, within Niceta’s Writings. This is an independent human English candidate despite Sophia’s claim about a lack of FOTC English; collate the opening and last unit before declaring edition equivalence.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "geneb",
+      "title": "Bibliothèque nationale de France, Psalmi Davidis",
+      "edition": "Paris, P. L’Huillier, 1587, third edition",
+      "url": "https://catalogue.bnf.fr/ark:/12148/cb332607369",
+      "query": "The BnF identifies Génébrard as Vulgate editor and author of the separate comment after each Psalm. It traces that commentary to his Paris lectures, 1577–1578, expanded beyond the 1582 edition.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "lorin",
+      "title": "Eton College Library B43851, Ioannis Lorini Commentariorum in librum Psalmorum",
+      "edition": "Lyon, Horace Cardon, printed 1614–1617, three volumes",
+      "url": "https://catalogue.etoncollege.com/B43851",
+      "query": "The catalogue distinguishes t.1 (1617), t.2 (1614), t.3 (1616). The Vulgate, variant editions/readings and Lorin’s exposition occupy different layers.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "cajetan",
+      "title": "Bibliographie des éditions parisiennes du 16e siècle, Cajetan, Psalmi Davidici",
+      "edition": "Paris historical printing, Hebrew-based Psalter with accompanying Vulgate and explanation",
+      "url": "https://bp16.bnf.fr/ark:/12148/cb41883024c/",
+      "query": "The title explicitly compares the Hebrew source of the corrected Psalms and the Vulgate text, beside Cajetan’s literal treatment.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "agellio",
+      "title": "ADABI, catalogue of Antonio Agelli’s Commentarii",
+      "edition": "Original Psalms commentary with a separate Divine Office canticle collection",
+      "url": "https://www.adabi.org.mx/vufind/Record/1111108",
+      "query": "The catalogue gives the Latin form Antonii Agellii and episcopal identification. No English expression follows from the original-language catalogue.",
+      "checked_on": "2026-12-03"
+    }
+  ],
+  "catalogue_leads": [
+    {
+      "token": "Ps",
+      "author": "Augustine of Hippo",
+      "title": "Enarrationes in Psalmos",
+      "bibliographic_locator": "Historical Latin; six Oxford English volumes; NPNF I.8; six volumes of Boulding.",
+      "coverage_basis": "Coxe’s preface describes abridgment; the registered 119 passages represent selected source passages across witnesses.",
+      "identity_limit": "Do not compress several discourses on one psalm into a single native unit or identify a complete series with every paragraph of the Latin.",
+      "rights_limit": "The modern human edition and translation retain their own rights. Sophia releases its own Claude-generated English under CC0 where actual text is displayed; the underlying edition has independent terms.",
+      "next_action": "Locate independent original wording and its first and last native units, align actual interpretations, identify the version and clear its reuse terms before admission.",
+      "source_ids": [
+        "aug-npnf",
+        "aug-new"
+      ],
+      "work_id": "work.augustine.enarrationes-in-psalmos"
+    },
+    {
+      "token": "Ps",
+      "author": "Robert Bellarmine",
+      "title": "Explanatio in Psalmos",
+      "bibliographic_locator": "Paris Vivès supplement vols XXII–XXIII; John O’Sullivan, 1866 English.",
+      "coverage_basis": "The printed supplement identifies Bellarmine; O’Sullivan’s own preface identifies omissions extending throughout the work.",
+      "identity_limit": "The shelf title Commentaria Cornelii a Lapide is not the voice of this supplement. Crampon’s rendering of the biblical text is another constituent.",
+      "rights_limit": "Historic original; independently clear the actual digital source, named translator, complete extent and reuse terms before depositing a body.",
+      "next_action": "Locate independent original wording and its first and last native units, align actual interpretations, identify the version and clear its reuse terms before admission.",
+      "source_ids": [
+        "bel-a",
+        "bel-b",
+        "bel-en",
+        "lap"
+      ],
+      "work_id": "work.robert-bellarmine.commentary-on-the-book-of-psalms"
+    },
+    {
+      "token": "Ps",
+      "author": "Richard Challoner",
+      "title": "Annotations to the Douay Old Testament",
+      "bibliographic_locator": "Held PG 1581, Psalm 4:1, 9:1, 21:2, and printed 147:17 (= local 147:6).",
+      "coverage_basis": "Independent numbered controls identify three separately named lemmata at the first of those places. The held source also includes title, acrostic and numbering matter.",
+      "identity_limit": "PG physical paragraphs are candidate boundaries. The joined control in Psalm 4 and unnumbered Hebrew-division explanation in 9 require individual decisions.",
+      "rights_limit": "Historic original; independently clear the actual digital source, named translator, complete extent and reuse terms before depositing a body.",
+      "next_action": "Locate independent original wording and its first and last native units, align actual interpretations, identify the version and clear its reuse terms before admission.",
+      "source_ids": [
+        "guten",
+        "dr4",
+        "dr9",
+        "dr21",
+        "dr147"
+      ],
+      "work_id": "work.richard-challoner.old-testament-annotations"
+    },
+    {
+      "token": "Ps",
+      "author": "Cassiodorus",
+      "title": "Expositio Psalmorum",
+      "bibliographic_locator": "Latin CCSL 97–98; Walsh’s Ancient Christian Writers 51–53.",
+      "coverage_basis": "The registered work supplies three Psalm-linked passages. Distinguish its original preface, individual expositions and conclusions from Walsh’s translated volumes.",
+      "identity_limit": "Prior Latin and English forms of the work title and extracts are not independent works.",
+      "rights_limit": "The modern human edition and translation retain their own rights. Sophia releases its own Claude-generated English under CC0 where actual text is displayed; the underlying edition has independent terms.",
+      "next_action": "Locate independent original wording and its first and last native units, align actual interpretations, identify the version and clear its reuse terms before admission.",
+      "source_ids": [
+        "cassio"
+      ],
+      "work_id": "work.cassiodorus.expositio-psalmorum"
+    },
+    {
+      "token": "Ps",
+      "author": "Ambrose of Milan",
+      "title": "Explanatio Psalmorum XII",
+      "bibliographic_locator": "CSEL, stoa0022.stoa048; local PL 14 and Sophia’s independent English.",
+      "coverage_basis": "Twelve selected Psalms; paired landing-page controls include the start of Psalm 1 and the closing group of Psalm 61.",
+      "identity_limit": "A count of twelve does not imply consecutive Psalm numbers or inclusion of the twenty-two-sermon Psalm 118 exposition.",
+      "rights_limit": "The modern human edition and translation retain their own rights. Sophia releases its own Claude-generated English under CC0 where actual text is displayed; the underlying edition has independent terms.",
+      "next_action": "Locate independent original wording and its first and last native units, align actual interpretations, identify the version and clear its reuse terms before admission.",
+      "source_ids": [
+        "amb12",
+        "ss-ambrose-psalmos-xii"
+      ],
+      "work_id": "work.ambrose.enarrationes-in-xii-psalmos-davidicos"
+    },
+    {
+      "token": "Ps",
+      "author": "Ambrose of Milan",
+      "title": "Expositio Psalmi CXVIII",
+      "bibliographic_locator": "CSEL 62, Petschenig 1913; Wroot bilingual edition and Sophia.",
+      "coverage_basis": "Twenty-two sermons follow the twenty-two letters of the Psalm 118 acrostic, Hebrew 119. Both publishers display a distinct English.",
+      "identity_limit": "Wroot names its critical controls and translation method. Its translator and permission require further confirmation. It is independent of Claude’s separately credited rendition.",
+      "rights_limit": "The modern human edition and translation retain their own rights. Sophia releases its own Claude-generated English under CC0 where actual text is displayed; the underlying edition has independent terms.",
+      "next_action": "Locate independent original wording and its first and last native units, align actual interpretations, identify the version and clear its reuse terms before admission.",
+      "source_ids": [
+        "amb118",
+        "amb118-ed",
+        "ss-ambrose-psalmo-118"
+      ]
+    },
+    {
+      "token": "Ps",
+      "author": "Athanasius of Alexandria",
+      "title": "Expositiones in Psalmos",
+      "bibliographic_locator": "Historical Migne PG 27 collection, registered printed attribution.",
+      "coverage_basis": "The printed expositions and the separately published Letter to Marcellinus are different source bodies.",
+      "identity_limit": "Check the ascribed author on each extracted gloss and its historical chain; the printed collection alone cannot settle contested authenticity.",
+      "rights_limit": "The modern human edition and translation retain their own rights. Sophia releases its own Claude-generated English under CC0 where actual text is displayed; the underlying edition has independent terms.",
+      "next_action": "Locate independent original wording and its first and last native units, align actual interpretations, identify the version and clear its reuse terms before admission.",
+      "source_ids": [
+        "ss-athanasius-expositiones-psalmos",
+        "athan"
+      ],
+      "work_id": "work.athanasius-of-alexandria.expositiones-in-psalmos"
+    },
+    {
+      "token": "Ps",
+      "author": "Athanasius of Alexandria",
+      "title": "Epistula ad Marcellinum de interpretatione Psalmorum",
+      "bibliographic_locator": "PG 27, 11–46, especially §§3–7,25; Gregg’s Paulist translation and Sophia’s English.",
+      "coverage_basis": "§25 interprets the young David’s Psalm 151 as an appropriate prayer for a younger person promoted over his brothers; §§3–7 read canonical Psalms.",
+      "identity_limit": "The Greek explicitly names the 151st. This part is source-native outside the canonical Psalter. Sophia’s grouped 1–16 and 17–33 have only 31 linked bodies, with absences at 19 and 31 and visible OCR problems.",
+      "rights_limit": "The modern human edition and translation retain their own rights. Sophia releases its own Claude-generated English under CC0 where actual text is displayed; the underlying edition has independent terms.",
+      "next_action": "Locate independent original wording and its first and last native units, align actual interpretations, identify the version and clear its reuse terms before admission.",
+      "source_ids": [
+        "ss-athanasius-epistula-marcellinum",
+        "athan",
+        "nets",
+        "qum",
+        "athan-151"
+      ]
+    },
+    {
+      "token": "Ps",
+      "author": "Origen",
+      "title": "Homiliae in Psalmos",
+      "bibliographic_locator": "BSB Cod.graec. 314; Perrone, GCS Origenes XIII, 2015; Trigg, English.",
+      "coverage_basis": "Twenty-nine originally Greek sermons in the single identified manuscript.",
+      "identity_limit": "Preserve the partial correspondence with Rufinus as a relationship between sermons. The nine Latin-based English sermons of Heintz and the extractions called Selecta are independent extents.",
+      "rights_limit": "The modern human edition and translation retain their own rights. Sophia releases its own Claude-generated English under CC0 where actual text is displayed; the underlying edition has independent terms.",
+      "next_action": "Locate independent original wording and its first and last native units, align actual interpretations, identify the version and clear its reuse terms before admission.",
+      "source_ids": [
+        "bsb",
+        "trigg",
+        "ruf",
+        "ruf-toc"
+      ]
+    },
+    {
+      "token": "Ps",
+      "author": "Origen",
+      "title": "Homiliae in Psalmos XXXVI–XXXVIII, Rufino interprete",
+      "bibliographic_locator": "Latin witness of nine sermons; Heintz’s 2023 English; Sophia English.",
+      "coverage_basis": "Five on Greek 36, two on 37 and two on 38; modern Hebrew-based Bible numbers are 37,38,39 respectively.",
+      "identity_limit": "Rufinus translated and arranged this distinct group. Never duplicate the whole set under Munich or label modern Latin-based English as translated directly from the Greek.",
+      "rights_limit": "The modern human edition and translation retain their own rights. Sophia releases its own Claude-generated English under CC0 where actual text is displayed; the underlying edition has independent terms.",
+      "next_action": "Locate independent original wording and its first and last native units, align actual interpretations, identify the version and clear its reuse terms before admission.",
+      "source_ids": [
+        "ruf",
+        "ruf-toc",
+        "trigg",
+        "ss-origen-homiliae-psalmos-36-38"
+      ]
+    },
+    {
+      "token": "Ps",
+      "author": "Origen",
+      "title": "Selecta in Psalmos",
+      "bibliographic_locator": "PG 12, printed Selecta; Sophia contents and source register.",
+      "coverage_basis": "A collection of individually transmitted and edited selections on the Psalter.",
+      "identity_limit": "Source attribution is local to each fragment. A PG label and a reference shared with a continuous sermon do not establish equal identities.",
+      "rights_limit": "The modern human edition and translation retain their own rights. Sophia releases its own Claude-generated English under CC0 where actual text is displayed; the underlying edition has independent terms.",
+      "next_action": "Locate independent original wording and its first and last native units, align actual interpretations, identify the version and clear its reuse terms before admission.",
+      "source_ids": [
+        "ss-origen-selecta-psalmos",
+        "bsb",
+        "evag"
+      ],
+      "work_id": "work.origen.selecta-in-psalmos"
+    },
+    {
+      "token": "Ps",
+      "author": "Basil the Great",
+      "title": "Homiliae in Psalmos",
+      "bibliographic_locator": "PG 29; Agnes Clare Way, Exegetic Homilies.",
+      "coverage_basis": "A selection of original Greek homilies; the Way anthology groups them with the separate creation homilies.",
+      "identity_limit": "The Psalm 33 sermon already has its own registered work key. Identify a constituent and one exposition before cross-indexing an individual paragraph.",
+      "rights_limit": "The modern human edition and translation retain their own rights. Sophia releases its own Claude-generated English under CC0 where actual text is displayed; the underlying edition has independent terms.",
+      "next_action": "Locate independent original wording and its first and last native units, align actual interpretations, identify the version and clear its reuse terms before admission.",
+      "source_ids": [
+        "basil",
+        "ss-basil-homiliae-psalmos"
+      ],
+      "work_id": "work.basil-of-caesarea.homiliae-in-psalmos"
+    },
+    {
+      "token": "Ps",
+      "author": "Hilary of Poitiers",
+      "title": "Tractatus super Psalmos",
+      "bibliographic_locator": "Zingerle CSEL 22, 1891; online English publication listed by individual tractates.",
+      "coverage_basis": "The surviving selected tractates reach 150. Do not infer a tractate on every psalm from the last label.",
+      "identity_limit": "Preserve introduction, tractate number, internal section and any inherited numbering.",
+      "rights_limit": "The modern human edition and translation retain their own rights. Sophia releases its own Claude-generated English under CC0 where actual text is displayed; the underlying edition has independent terms.",
+      "next_action": "Locate independent original wording and its first and last native units, align actual interpretations, identify the version and clear its reuse terms before admission.",
+      "source_ids": [
+        "ss-hilary-tractatus-psalmos"
+      ],
+      "work_id": "work.hilary-of-poitiers.tractatus-super-psalmos"
+    },
+    {
+      "token": "Ps",
+      "author": "Gregory of Nyssa",
+      "title": "In inscriptiones Psalmorum",
+      "bibliographic_locator": "Heine, Oxford; Sophia Greek and English, intro and books I–II.",
+      "coverage_basis": "Two native books examine the order and superscriptions. Source headings themselves can be interpreted independently of numbered body verses.",
+      "identity_limit": "Distinct from the fragmentarily transmitted Eustathian writing on the headings of Psalms of Ascents.",
+      "rights_limit": "The modern human edition and translation retain their own rights. Sophia releases its own Claude-generated English under CC0 where actual text is displayed; the underlying edition has independent terms.",
+      "next_action": "Locate independent original wording and its first and last native units, align actual interpretations, identify the version and clear its reuse terms before admission.",
+      "source_ids": [
+        "greg",
+        "ss-gregory-nyssa-inscriptiones-psalmorum",
+        "eust"
+      ]
+    },
+    {
+      "token": "Ps",
+      "author": "Eustathius of Antioch",
+      "title": "De inscriptionibus Psalmorum graduum",
+      "bibliographic_locator": "Fragmentary work; Declerck, Opera omnia, CCSG 51, compared with Cartwright.",
+      "coverage_basis": "Ancient excerpts and attributed titles concern the inscriptions of the songs of ascent.",
+      "identity_limit": "Preserve the transmitting author, individual fragment and degree of attribution. A reconstructed title cannot yield a complete sequential commentary.",
+      "rights_limit": "Modern CCSG edition has its own rights. Via Patrum identifies AI assistance for its English study version; check its historical source and actual license before reuse.",
+      "next_action": "Locate independent original wording and its first and last native units, align actual interpretations, identify the version and clear its reuse terms before admission.",
+      "source_ids": [
+        "eust",
+        "eust-study",
+        "greg",
+        "eust-ai"
+      ]
+    },
+    {
+      "token": "Ps",
+      "author": "Theodoret of Cyrus",
+      "title": "Interpretatio in Psalmos",
+      "bibliographic_locator": "Greek PG 80; Hill, CUA, vols 1–72 and 73–150.",
+      "coverage_basis": "Greek original and a two-volume modern English reaching 150.",
+      "identity_limit": "No Psalm 151 exposition follows merely because another Greek Psalter supplies an appended 151.",
+      "rights_limit": "The modern human edition and translation retain their own rights. Sophia releases its own Claude-generated English under CC0 where actual text is displayed; the underlying edition has independent terms.",
+      "next_action": "Locate independent original wording and its first and last native units, align actual interpretations, identify the version and clear its reuse terms before admission.",
+      "source_ids": [
+        "theo-a",
+        "theo-b",
+        "ss-theodoret-interpretatio-psalmos"
+      ],
+      "work_id": "work.theodoret-of-cyrus.interpretatio-in-psalmos"
+    },
+    {
+      "token": "Ps",
+      "author": "Diodore of Tarsus",
+      "title": "Commentarii in Psalmos",
+      "bibliographic_locator": "Olivier, CCSG 6, Psalms I–L; Robert Hill’s English 1–51.",
+      "coverage_basis": "Two independently described bounds. Sophia indexes preface and 1–50 as 51 bibliographic records, withholding original and English text.",
+      "identity_limit": "Compare the first/last lemma to resolve the reason for different endpoints before matching either. Diodore, Theodore and Theodoret are different authors.",
+      "rights_limit": "The modern human edition and translation retain their own rights. Sophia releases its own Claude-generated English under CC0 where actual text is displayed; the underlying edition has independent terms.",
+      "next_action": "Locate independent original wording and its first and last native units, align actual interpretations, identify the version and clear its reuse terms before admission.",
+      "source_ids": [
+        "diod",
+        "ss-diodore-commentarius-psalmos"
+      ]
+    },
+    {
+      "token": "Ps",
+      "author": "Didymus the Blind",
+      "title": "Commentarii in Psalmos",
+      "bibliographic_locator": "British Library Papyrus 2921 and its individual sub-items, from Tura.",
+      "coverage_basis": "Greek Psalms 33,34 and 36 appear in surviving leaves.",
+      "identity_limit": "Original teaching, student recording and physical fragments have different units. No English translation of another biblical book qualifies as this commentary.",
+      "rights_limit": "Historic original; independently clear the actual digital source, named translator, complete extent and reuse terms before depositing a body.",
+      "next_action": "Locate independent original wording and its first and last native units, align actual interpretations, identify the version and clear its reuse terms before admission.",
+      "source_ids": [
+        "did"
+      ]
+    },
+    {
+      "token": "Ps",
+      "author": "Eusebius of Caesarea",
+      "title": "Commentaria in Psalmos",
+      "bibliographic_locator": "BBAW critical series, Coislin 44, catena fragments; Sophia discovery index.",
+      "coverage_basis": "The critical series explicitly publishes both continuous comment and fragmentary material, including the 72–100 editorial volume.",
+      "identity_limit": "Determine witness status individually; an editorial Psalm range is not evidence that that range survives continuously.",
+      "rights_limit": "The modern human edition and translation retain their own rights. Sophia releases its own Claude-generated English under CC0 where actual text is displayed; the underlying edition has independent terms.",
+      "next_action": "Locate independent original wording and its first and last native units, align actual interpretations, identify the version and clear its reuse terms before admission.",
+      "source_ids": [
+        "euse",
+        "euse-ed",
+        "ss-eusebius-commentaria-psalmos"
+      ]
+    },
+    {
+      "token": "Ps",
+      "author": "John Chrysostom",
+      "title": "Expositiones in Psalmos",
+      "bibliographic_locator": "Registered PG 55 Expositio in Psalmos; publisher digital index.",
+      "coverage_basis": "A surviving collection of expositions on selected Psalms with internal divisions.",
+      "identity_limit": "Distinct from Eight sermons on Genesis whose Psalm readings are already registered. Do not count those as recovered Psalm sermons.",
+      "rights_limit": "The modern human edition and translation retain their own rights. Sophia releases its own Claude-generated English under CC0 where actual text is displayed; the underlying edition has independent terms.",
+      "next_action": "Locate independent original wording and its first and last native units, align actual interpretations, identify the version and clear its reuse terms before admission.",
+      "source_ids": [
+        "ss-chrysostom-expositiones-psalmos"
+      ],
+      "work_id": "work.john-chrysostom.expositio-in-psalmos"
+    },
+    {
+      "token": "Ps",
+      "author": "Jerome",
+      "title": "Tractatus in Psalmos",
+      "bibliographic_locator": "Morin and CCSL; Ewald’s two-volume English collection.",
+      "coverage_basis": "The first English volume has 59 homilies on selected Psalms; the second has the second series of 14 plus other biblical and liturgical homilies.",
+      "identity_limit": "Jerome’s Commentarioli, homilies, and ancient adaptations of Origen require separate passage-level provenance. Ewald’s numbering is homily order.",
+      "rights_limit": "The modern human edition and translation retain their own rights. Sophia releases its own Claude-generated English under CC0 where actual text is displayed; the underlying edition has independent terms.",
+      "next_action": "Locate independent original wording and its first and last native units, align actual interpretations, identify the version and clear its reuse terms before admission.",
+      "source_ids": [
+        "jer1",
+        "jer2"
+      ]
+    },
+    {
+      "token": "Ps",
+      "author": "Evagrius Ponticus",
+      "title": "Scholia in Psalmos",
+      "bibliographic_locator": "Greek editio princeps and French SC 614–615; Psalms 1–70 and 71–150.",
+      "coverage_basis": "A discrete scholia collection with numbered selections.",
+      "identity_limit": "Check modern critical attribution for each excerpt, especially where transmitted under different names; review author standing independently.",
+      "rights_limit": "The modern human edition and translation retain their own rights. Sophia releases its own Claude-generated English under CC0 where actual text is displayed; the underlying edition has independent terms.",
+      "next_action": "Locate independent original wording and its first and last native units, align actual interpretations, identify the version and clear its reuse terms before admission.",
+      "source_ids": [
+        "evag"
+      ]
+    },
+    {
+      "token": "Ps",
+      "author": "Asterius the Homilist (attribution disputed)",
+      "title": "Homiliae in Psalmos",
+      "bibliographic_locator": "Richard, 1956, including anonymous homilies; Kinzig, 1990.",
+      "coverage_basis": "Surviving Psalm homilies constitute a documentary lead under a disputed identity. Sampled Sophia pages supply section records and no text.",
+      "identity_limit": "The modern catalogue label Asterius the Sophist does not settle which author composed a particular piece; restrict eligibility and rights until independently resolved.",
+      "rights_limit": "The modern human edition and translation retain their own rights. Sophia releases its own Claude-generated English under CC0 where actual text is displayed; the underlying edition has independent terms.",
+      "next_action": "Locate independent original wording and its first and last native units, align actual interpretations, identify the version and clear its reuse terms before admission.",
+      "source_ids": [
+        "aster",
+        "ss-asterius-sophista-homiliae-psalmos",
+        "ss-asterius-sophista-fragmenta-psalmos"
+      ]
+    },
+    {
+      "token": "Ps",
+      "author": "Hesychius of Jerusalem",
+      "title": "Fragmenta in Psalmos",
+      "bibliographic_locator": "Printed Greek excerpts, 31 linked bilingual units on Sophia.",
+      "coverage_basis": "Selected comments have their own Psalm lemmata. Record each fragment separately.",
+      "identity_limit": "The fragmentary printed collection is not evidence for the full identity or extent of the previously suggested Commentarius magnus.",
+      "rights_limit": "The modern human edition and translation retain their own rights. Sophia releases its own Claude-generated English under CC0 where actual text is displayed; the underlying edition has independent terms.",
+      "next_action": "Locate independent original wording and its first and last native units, align actual interpretations, identify the version and clear its reuse terms before admission.",
+      "source_ids": [
+        "ss-hesychius-jerusalem-fragmenta-psalmos"
+      ]
+    },
+    {
+      "token": "Ps",
+      "author": "Prosper of Aquitaine",
+      "title": "Expositio Psalmorum C-CL",
+      "bibliographic_locator": "Latin selections commenting from Psalm 100 to 150; Sophia bilingual units.",
+      "coverage_basis": "Explicit opening 100 and closing 150 on the actual source-reading page.",
+      "identity_limit": "Compare the Augustinian exposition with Prosper’s own condensed and reworked language; authorial identity and literary dependence are separate.",
+      "rights_limit": "The modern human edition and translation retain their own rights. Sophia releases its own Claude-generated English under CC0 where actual text is displayed; the underlying edition has independent terms.",
+      "next_action": "Locate independent original wording and its first and last native units, align actual interpretations, identify the version and clear its reuse terms before admission.",
+      "source_ids": [
+        "ss-prosper-expositio-psalmorum",
+        "aug-npnf"
+      ]
+    },
+    {
+      "token": "Ps",
+      "author": "Nicetas of Remesiana",
+      "title": "De psalmodiae bono",
+      "bibliographic_locator": "Latin in PL 68, 371–375; Sophia eleven bilingual chapters.",
+      "coverage_basis": "The treatise argues for singing psalms through examples of their uses and the scriptural singers; individually distinguish exegesis from general musical instruction.",
+      "identity_limit": "A prose treatise on psalmody is not a new Psalter translation or a running commentary on all 150.",
+      "rights_limit": "Fathers of the Church lists a separately published human English under Liturgical Singing. The Sophia Claude English is CC0, while the modern human English has its own rights.",
+      "next_action": "Locate independent original wording and its first and last native units, align actual interpretations, identify the version and clear its reuse terms before admission.",
+      "source_ids": [
+        "ss-nicetas-psalmodiae-bono",
+        "niceta-en"
+      ]
+    },
+    {
+      "token": "Ps",
+      "author": "John Cassian",
+      "title": "Conlationes",
+      "bibliographic_locator": "Conference X.10, Abba Isaac, on the continual prayer formula; Gibson, NPNF.",
+      "coverage_basis": "Over a sequence of contrasting states Cassian explains the use of the prayer at Clementine 69:2; local 69:1 is its heading.",
+      "identity_limit": "Attribute the speaker within Cassian’s written work. The same chapter elsewhere enumerates types of prayers, not every verse in Psalm 69.",
+      "rights_limit": "Historic original; independently clear the actual digital source, named translator, complete extent and reuse terms before depositing a body.",
+      "next_action": "Locate independent original wording and its first and last native units, align actual interpretations, identify the version and clear its reuse terms before admission.",
+      "source_ids": [
+        "cassian",
+        "num"
+      ],
+      "work_id": "work.john-cassian.conlationes"
+    },
+    {
+      "token": "Ps",
+      "author": "Bernard of Clairvaux",
+      "title": "Sermones in psalmum XC Qui habitat",
+      "bibliographic_locator": "Seventeen sermons on Vulgate 90, Hebrew 91.",
+      "coverage_basis": "Bernard’s registered collection has sermon/section native loci and treats the Psalm specifically.",
+      "identity_limit": "Do not merge the series with Sermones de Diversis or either prior Advent spelling.",
+      "rights_limit": "The modern human edition and translation retain their own rights. Sophia releases its own Claude-generated English under CC0 where actual text is displayed; the underlying edition has independent terms.",
+      "next_action": "Locate independent original wording and its first and last native units, align actual interpretations, identify the version and clear its reuse terms before admission.",
+      "source_ids": [
+        "bern",
+        "num"
+      ],
+      "work_id": "work.bernard-of-clairvaux.sermones-in-psalmum-qui-habitat"
+    },
+    {
+      "token": "Ps",
+      "author": "Thomas Aquinas",
+      "title": "Postilla super Psalmos",
+      "bibliographic_locator": "Registered Super Psalmos, 1–54, Reginald of Piperno reportatio.",
+      "coverage_basis": "Psalm and numbered lecture subdivisions are the native addresses; establish the remark’s actual lemma.",
+      "identity_limit": "Text is substantially a reportatio; a reporter’s record is not an autograph or a complete exposition of the Psalter.",
+      "rights_limit": "The modern human edition and translation retain their own rights. Sophia releases its own Claude-generated English under CC0 where actual text is displayed; the underlying edition has independent terms.",
+      "next_action": "Locate independent original wording and its first and last native units, align actual interpretations, identify the version and clear its reuse terms before admission.",
+      "source_ids": [
+        "aq"
+      ],
+      "work_id": "work.thomas-aquinas.super-psalmos"
+    },
+    {
+      "token": "Ps",
+      "author": "Peter Lombard",
+      "title": "Commentarium in Psalmos",
+      "bibliographic_locator": "Gloss-e, Magna glossatura, book 26, Psalm 1.",
+      "coverage_basis": "Independent Latin text on the opening Psalm under the Magna edition.",
+      "identity_limit": "Separate from the Media and ordinary gloss by actual edition, source layer and locator.",
+      "rights_limit": "The modern human edition and translation retain their own rights. Sophia releases its own Claude-generated English under CC0 where actual text is displayed; the underlying edition has independent terms.",
+      "next_action": "Locate independent original wording and its first and last native units, align actual interpretations, identify the version and clear its reuse terms before admission.",
+      "source_ids": [
+        "lomb",
+        "media",
+        "gloss"
+      ],
+      "work_id": "work.peter-lombard.magna-glossatura-in-psalmos"
+    },
+    {
+      "token": "Ps",
+      "author": "Gilbert of Poitiers",
+      "title": "Media glossatura in Psalmos",
+      "bibliographic_locator": "Gloss-e, Media glossatura, book 26, Psalm 1.",
+      "coverage_basis": "The same biblical chapter can be inspected in a separate edited medieval commentary.",
+      "identity_limit": "Verify its attribution and responsible voice against the witness for each new edge; avoid conflating the Media with Lombard’s Magna or ordinary gloss.",
+      "rights_limit": "The modern human edition and translation retain their own rights. Sophia releases its own Claude-generated English under CC0 where actual text is displayed; the underlying edition has independent terms.",
+      "next_action": "Locate independent original wording and its first and last native units, align actual interpretations, identify the version and clear its reuse terms before admission.",
+      "source_ids": [
+        "media",
+        "lomb",
+        "gloss",
+        "layers"
+      ]
+    },
+    {
+      "token": "Ps",
+      "author": "Medieval Latin glossators",
+      "title": "Glossa ordinaria cum Biblia latina",
+      "bibliographic_locator": "Gloss-e, Psalter, book 26, Psalm 1.",
+      "coverage_basis": "The biblical text, ordinary marginal and interlinear materials provide separate marked constituents.",
+      "identity_limit": "Do not assign an entire gloss to Walafrid or an excerpted patristic author on the strength of a general collection label.",
+      "rights_limit": "The modern human edition and translation retain their own rights. Sophia releases its own Claude-generated English under CC0 where actual text is displayed; the underlying edition has independent terms.",
+      "next_action": "Locate independent original wording and its first and last native units, align actual interpretations, identify the version and clear its reuse terms before admission.",
+      "source_ids": [
+        "gloss",
+        "media",
+        "lomb"
+      ]
+    },
+    {
+      "token": "Ps",
+      "author": "Hugh of Saint-Cher",
+      "title": "Postillae in universa Biblia",
+      "bibliographic_locator": "Gloss-e, Psalter, selected postil edition.",
+      "coverage_basis": "An individual Psalter postil is identifiable by edition and biblical chapter.",
+      "identity_limit": "The prior St./Saint spellings do not establish two authors; distinguish these Postillae from Nicholas of Lyra.",
+      "rights_limit": "The modern human edition and translation retain their own rights. Sophia releases its own Claude-generated English under CC0 where actual text is displayed; the underlying edition has independent terms.",
+      "next_action": "Locate independent original wording and its first and last native units, align actual interpretations, identify the version and clear its reuse terms before admission.",
+      "source_ids": [
+        "hugh",
+        "gloss"
+      ]
+    },
+    {
+      "token": "Ps",
+      "author": "Alphonsus Liguori",
+      "title": "Traduzione dei Salmi e dei Cantici del Breviario Romano",
+      "bibliographic_locator": "Italian office Psalter and Centenary Edition English, The Divine Office.",
+      "coverage_basis": "The translated office volume includes actual explanatory material as well as biblical translations and canticles.",
+      "identity_limit": "Treat the English title and Italian source as work-expression leads, not two independent Bible commentaries; ascertain unit order against Italian rather than English pagination.",
+      "rights_limit": "Historic original; independently clear the actual digital source, named translator, complete extent and reuse terms before depositing a body.",
+      "next_action": "Locate independent original wording and its first and last native units, align actual interpretations, identify the version and clear its reuse terms before admission.",
+      "source_ids": [
+        "alph"
+      ]
+    },
+    {
+      "token": "Ps",
+      "author": "John Fisher",
+      "title": "Exposition of the Seven Penitential Psalms",
+      "bibliographic_locator": "Historical English in the collected English Works.",
+      "coverage_basis": "Seven sermons or expositions associated with seven numbered penitential psalms; local 50 is conventional English 51.",
+      "identity_limit": "This is original English; Latin lemmas are biblical text, not a Latin edition of Fisher’s expository prose.",
+      "rights_limit": "Historic original; independently clear the actual digital source, named translator, complete extent and reuse terms before depositing a body.",
+      "next_action": "Locate independent original wording and its first and last native units, align actual interpretations, identify the version and clear its reuse terms before admission.",
+      "source_ids": [
+        "fisher",
+        "num"
+      ]
+    },
+    {
+      "token": "Ps",
+      "author": "Richard Rolle",
+      "title": "English Psalter",
+      "bibliographic_locator": "Oxford University College 64, critical edition of Psalms 106–120.",
+      "coverage_basis": "The Gallican Latin and the English translation and its commentary occupy different layers.",
+      "identity_limit": "A critical edition of fifteen Psalms cannot establish the completeness of other witnesses or answer who composed revisions.",
+      "rights_limit": "The modern human edition and translation retain their own rights. Sophia releases its own Claude-generated English under CC0 where actual text is displayed; the underlying edition has independent terms.",
+      "next_action": "Locate independent original wording and its first and last native units, align actual interpretations, identify the version and clear its reuse terms before admission.",
+      "source_ids": [
+        "roll",
+        "num"
+      ]
+    },
+    {
+      "token": "Ps",
+      "author": "Pontifical Biblical Commission",
+      "title": "De auctoribus et de tempore compositionis Psalmorum",
+      "bibliographic_locator": "Eight responsa, AAS 2 (1910), 354–355, especially V and VI.",
+      "coverage_basis": "V discusses specific Psalm headings and authorship and VI discusses divisions and modification of the Miserere.",
+      "identity_limit": "Corporate historical responsa, approved by Pius X; do not convert an affirmative or negative answer about a theory into continuous exegesis of each verse mentioned.",
+      "rights_limit": "The modern human edition and translation retain their own rights. Sophia releases its own Claude-generated English under CC0 where actual text is displayed; the underlying edition has independent terms.",
+      "next_action": "Locate independent original wording and its first and last native units, align actual interpretations, identify the version and clear its reuse terms before admission.",
+      "source_ids": [
+        "pcb"
+      ],
+      "work_id": "work.pontifical-biblical-commission.de-auctoribus-et-de-tempore-compositionis-psalmorum"
+    },
+    {
+      "token": "Ps",
+      "author": "John Paul II",
+      "title": "General audience of 23 July 2003 on Psalm 147[146]",
+      "bibliographic_locator": "Vatican publication, four numbered paragraphs; Hebrew 147:1–11, local 146.",
+      "coverage_basis": "The Pope examines the restoration of Jerusalem and the creatures sustained by God, dividing the two movements at verses 7–11.",
+      "identity_limit": "The later audience about praising Jerusalem explains the second biblical half and has a distinct date.",
+      "rights_limit": "Modern Vatican published text and official English. Confirm reuse permission for any redistribution.",
+      "next_action": "Locate independent original wording and its first and last native units, align actual interpretations, identify the version and clear its reuse terms before admission.",
+      "source_ids": [
+        "jp1",
+        "jp2",
+        "num"
+      ]
+    },
+    {
+      "token": "Ps",
+      "author": "John Paul II",
+      "title": "General audience of 20 August 2003 on Psalm 147",
+      "bibliographic_locator": "Vatican publication, Lauda Jerusalem; Hebrew 147:12–20, Clementine 147:1–9.",
+      "coverage_basis": "A distinct treatment of the conditions of peace, God’s commands to nature, and his word to Israel.",
+      "identity_limit": "Use the chronological identifier for this audience; the local biblical verse number normally differs by eleven from the English numbering here.",
+      "rights_limit": "Modern Vatican published text and official English. Confirm reuse permission for any redistribution.",
+      "next_action": "Locate independent original wording and its first and last native units, align actual interpretations, identify the version and clear its reuse terms before admission.",
+      "source_ids": [
+        "jp2",
+        "jp1",
+        "num",
+        "dr147"
+      ]
+    },
+    {
+      "token": "Ps",
+      "author": "Nicholas of Lyra",
+      "title": "Postilla litteralis super totam Bibliam",
+      "bibliographic_locator": "Durham A.I.4, item (b), ff. 35v–156r.",
+      "coverage_basis": "Named Psalms constituent with its own incipit and closing boundaries in a collected manuscript.",
+      "identity_limit": "Distinguish literal exposition, not the separate moral/mystical Psalter postil, and not all works in the physical volume.",
+      "rights_limit": "Historic original; independently clear the actual digital source, named translator, complete extent and reuse terms before depositing a body.",
+      "next_action": "Locate independent original wording and its first and last native units, align actual interpretations, identify the version and clear its reuse terms before admission.",
+      "source_ids": [
+        "ly-lit",
+        "ly-mor"
+      ]
+    },
+    {
+      "token": "Ps",
+      "author": "Nicholas of Lyra",
+      "title": "Postilla moralis super totam Bibliam",
+      "bibliographic_locator": "BAV Pal. lat. 116, ff. 111va–153ra, RB 5949.",
+      "coverage_basis": "Prologue and bounded Psalter section: from the initial blessed man to the explicit at f. 153ra. The incipit expressly refers back to the literal commentary.",
+      "identity_limit": "A separately identified work with a different text from the literal postil; neither the shared author nor Psalm incipit merges them.",
+      "rights_limit": "Historic original; independently clear the actual digital source, named translator, complete extent and reuse terms before depositing a body.",
+      "next_action": "Locate independent original wording and its first and last native units, align actual interpretations, identify the version and clear its reuse terms before admission.",
+      "source_ids": [
+        "ly-mor",
+        "ly-lit"
+      ]
+    },
+    {
+      "token": "Ps",
+      "author": "Gilbert Génébrard",
+      "title": "Psalmi Davidis, vulgata editione, calendario Hebraeo, Syro, Graeco, Latino, argumentis et commentariis instructi",
+      "bibliographic_locator": "Paris, 1587, third edition; BnF copy.",
+      "coverage_basis": "The original print contains arguments and the author’s comments derived from his Paris lectures after the Vulgate text.",
+      "identity_limit": "Accented form, unaccented heading and truncated titles are discovery variants. Distinguish the commentary from Génébrard’s editorial work and multilingual calendar.",
+      "rights_limit": "Historic original; independently clear the actual digital source, named translator, complete extent and reuse terms before depositing a body.",
+      "next_action": "Locate independent original wording and its first and last native units, align actual interpretations, identify the version and clear its reuse terms before admission.",
+      "source_ids": [
+        "geneb"
+      ]
+    },
+    {
+      "token": "Ps",
+      "author": "Jean de Lorin",
+      "title": "Commentarii in librum Psalmorum",
+      "bibliographic_locator": "Lyon, Cardon, three volumes 1614–1617, Eton B43851.",
+      "coverage_basis": "A printed Latin work comparing readings and explaining individual Psalms.",
+      "identity_limit": "The first numbered volume is later than the second. Latin Ioannes Lorinus and French Jean de Lorin are alternate forms.",
+      "rights_limit": "Historic original; independently clear the actual digital source, named translator, complete extent and reuse terms before depositing a body.",
+      "next_action": "Locate independent original wording and its first and last native units, align actual interpretations, identify the version and clear its reuse terms before admission.",
+      "source_ids": [
+        "lorin"
+      ]
+    },
+    {
+      "token": "Ps",
+      "author": "Thomas de Vio Cajetan",
+      "title": "Psalmi Davidici ad hebraicam veritatem castigati et iuxta sensum literalem enarrati",
+      "bibliographic_locator": "Historical Paris print catalogued in BP16, Hebrew-based Latin Psalter with Vulgate.",
+      "coverage_basis": "Actual edition title secures Cajetan as exegete and identifies the presence of an additional Vulgate text.",
+      "identity_limit": "Do not infer which Psalter numbering or column a given passage uses from the catalogued Vulgate alone.",
+      "rights_limit": "Historic original; independently clear the actual digital source, named translator, complete extent and reuse terms before depositing a body.",
+      "next_action": "Locate independent original wording and its first and last native units, align actual interpretations, identify the version and clear its reuse terms before admission.",
+      "source_ids": [
+        "cajetan",
+        "num"
+      ]
+    },
+    {
+      "token": "Ps",
+      "author": "Antonio Agellio",
+      "title": "Commentarius in Psalmos et Canticis",
+      "bibliographic_locator": "Antonio Agelli, Commentarii in Psalmos et in divini officii Cantica, preserved historical edition.",
+      "coverage_basis": "Original title joins the Psalter with separate liturgical canticles.",
+      "identity_limit": "Antonio Agellio and Agellius are the same documentary author here; check exact bounds for each constituent before any work link or inferred translation.",
+      "rights_limit": "Historic original; independently clear the actual digital source, named translator, complete extent and reuse terms before depositing a body.",
+      "next_action": "Locate independent original wording and its first and last native units, align actual interpretations, identify the version and clear its reuse terms before admission.",
+      "source_ids": [
+        "agellio"
+      ]
+    }
+  ],
+  "queue_review": {
+    "command": "tools/commentary-work-index queue --book Ps --json",
+    "totals": {
+      "admitted_passages": 355,
+      "name": "Psalms",
+      "next": "work.augustine.de-civitate-dei",
+      "queue_entries": 102,
+      "registered_works": 18,
+      "scope": {
+        "eligible": 51,
+        "excluded": 1,
+        "unreviewed": 50
+      },
+      "testament": "old",
+      "token": "Ps"
+    },
+    "rows": [
+      {
+        "key": "work.augustine.de-civitate-dei",
+        "author": "Augustine of Hippo",
+        "title": "De civitate Dei",
+        "scope": "eligible",
+        "work_id": "work.augustine.de-civitate-dei",
+        "sources": [
+          "admitted_passages"
+        ],
+        "disposition": "Retain the registered Psalm expositions at the source-passage level. A locus on a Psalm need not make the complete work a Psalter commentary."
+      },
+      {
+        "key": "work.augustine.enarrationes-in-psalmos",
+        "author": "Augustine of Hippo",
+        "title": "Enarrationes in Psalmos",
+        "scope": "eligible",
+        "work_id": "work.augustine.enarrationes-in-psalmos",
+        "sources": [
+          "admitted_passages",
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "disposition": "Retain the registered Psalm expositions at the source-passage level. A locus on a Psalm need not make the complete work a Psalter commentary."
+      },
+      {
+        "key": "work.augustine.sermo-185",
+        "author": "Augustine of Hippo",
+        "title": "Sermo CLXXXV",
+        "scope": "eligible",
+        "work_id": "work.augustine.sermo-185",
+        "sources": [
+          "admitted_passages"
+        ],
+        "disposition": "Retain the registered Psalm expositions at the source-passage level. A locus on a Psalm need not make the complete work a Psalter commentary."
+      },
+      {
+        "key": "work.cassiodorus.expositio-psalmorum",
+        "author": "Cassiodorus",
+        "title": "Expositio Psalmorum",
+        "scope": "eligible",
+        "work_id": "work.cassiodorus.expositio-psalmorum",
+        "sources": [
+          "admitted_passages"
+        ],
+        "disposition": "Retain the registered Psalm expositions at the source-passage level. A locus on a Psalm need not make the complete work a Psalter commentary."
+      },
+      {
+        "key": "work.irenaeus.adversus-haereses",
+        "author": "Irenaeus of Lyons",
+        "title": "Adversus haereses",
+        "scope": "eligible",
+        "work_id": "work.irenaeus.adversus-haereses",
+        "sources": [
+          "admitted_passages"
+        ],
+        "disposition": "Retain the registered Psalm expositions at the source-passage level. A locus on a Psalm need not make the complete work a Psalter commentary."
+      },
+      {
+        "key": "work.richard-challoner.old-testament-annotations",
+        "author": "Richard Challoner",
+        "title": "Annotations to the Douay Old Testament",
+        "scope": "eligible",
+        "work_id": "work.richard-challoner.old-testament-annotations",
+        "sources": [
+          "admitted_passages"
+        ],
+        "disposition": "Retain the registered Psalm expositions at the source-passage level. A locus on a Psalm need not make the complete work a Psalter commentary."
+      },
+      {
+        "key": "work.robert-bellarmine.commentary-on-the-book-of-psalms",
+        "author": "Robert Bellarmine",
+        "title": "Explanatio in Psalmos",
+        "scope": "eligible",
+        "work_id": "work.robert-bellarmine.commentary-on-the-book-of-psalms",
+        "sources": [
+          "admitted_passages",
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "disposition": "Retain the registered Psalm expositions at the source-passage level. A locus on a Psalm need not make the complete work a Psalter commentary."
+      },
+      {
+        "key": "lead:ambrose%20of%20milan/explanatio%20psalmorum%20xii",
+        "author": "Ambrose of Milan",
+        "title": "Explanatio Psalmorum XII",
+        "scope": "eligible",
+        "work_id": null,
+        "sources": [
+          "chapter_leads"
+        ],
+        "disposition": "A count of twelve does not imply consecutive Psalm numbers or inclusion of the twenty-two-sermon Psalm 118 exposition."
+      },
+      {
+        "key": "lead:athanasius%20of%20alexandria/expositiones%20in%20psalmos",
+        "author": "Athanasius of Alexandria",
+        "title": "Expositiones in Psalmos",
+        "scope": "eligible",
+        "work_id": null,
+        "sources": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "disposition": "Check the ascribed author on each extracted gloss and its historical chain; the printed collection alone cannot settle contested authenticity."
+      },
+      {
+        "key": "lead:basil%20the%20great/homiliae%20in%20psalmos",
+        "author": "Basil the Great",
+        "title": "Homiliae in Psalmos",
+        "scope": "eligible",
+        "work_id": null,
+        "sources": [
+          "chapter_leads"
+        ],
+        "disposition": "The Psalm 33 sermon already has its own registered work key. Identify a constituent and one exposition before cross-indexing an individual paragraph."
+      },
+      {
+        "key": "lead:cassiodorus/expositio%20psalmorum",
+        "author": "Cassiodorus",
+        "title": "Expositio Psalmorum",
+        "scope": "eligible",
+        "work_id": null,
+        "sources": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "disposition": "Prior Latin and English forms of the work title and extracts are not independent works."
+      },
+      {
+        "key": "lead:cornelius%20a%20lapide/commentaria%20in%20scripturam%20sacram",
+        "author": "Cornelius a Lapide",
+        "title": "Commentaria in Scripturam Sacram",
+        "scope": "eligible",
+        "work_id": null,
+        "sources": [
+          "chapter_leads"
+        ],
+        "disposition": "No original Psalm commentary established; the identified Vivès Psalms supplement is Bellarmine, with Crampon’s separate rendering."
+      },
+      {
+        "key": "lead:hilary%20of%20poitiers/tractatus%20super%20psalmos",
+        "author": "Hilary of Poitiers",
+        "title": "Tractatus super Psalmos",
+        "scope": "eligible",
+        "work_id": null,
+        "sources": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "disposition": "Preserve introduction, tractate number, internal section and any inherited numbering."
+      },
+      {
+        "key": "lead:hugh%20of%20saint-cher/postillae%20in%20universa%20biblia",
+        "author": "Hugh of Saint-Cher",
+        "title": "Postillae in universa Biblia",
+        "scope": "eligible",
+        "work_id": null,
+        "sources": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "disposition": "The prior St./Saint spellings do not establish two authors; distinguish these Postillae from Nicholas of Lyra."
+      },
+      {
+        "key": "lead:john%20chrysostom/expositiones%20in%20psalmos",
+        "author": "John Chrysostom",
+        "title": "Expositiones in Psalmos",
+        "scope": "eligible",
+        "work_id": null,
+        "sources": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "disposition": "Distinct from Eight sermons on Genesis whose Psalm readings are already registered. Do not count those as recovered Psalm sermons."
+      },
+      {
+        "key": "lead:origen/selecta%20in%20psalmos",
+        "author": "Origen",
+        "title": "Selecta in Psalmos",
+        "scope": "eligible",
+        "work_id": null,
+        "sources": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "disposition": "Source attribution is local to each fragment. A PG label and a reference shared with a continuous sermon do not establish equal identities."
+      },
+      {
+        "key": "lead:peter%20lombard/commentarium%20in%20psalmos",
+        "author": "Peter Lombard",
+        "title": "Commentarium in Psalmos",
+        "scope": "eligible",
+        "work_id": null,
+        "sources": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "disposition": "Separate from the Media and ordinary gloss by actual edition, source layer and locator."
+      },
+      {
+        "key": "lead:theodoret%20of%20cyrus/interpretatio%20in%20psalmos",
+        "author": "Theodoret of Cyrus",
+        "title": "Interpretatio in Psalmos",
+        "scope": "eligible",
+        "work_id": null,
+        "sources": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "disposition": "No Psalm 151 exposition follows merely because another Greek Psalter supplies an appended 151."
+      },
+      {
+        "key": "lead:thomas%20aquinas/postilla%20super%20psalmos",
+        "author": "Thomas Aquinas",
+        "title": "Postilla super Psalmos",
+        "scope": "eligible",
+        "work_id": null,
+        "sources": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "disposition": "Text is substantially a reportatio; a reporter’s record is not an autograph or a complete exposition of the Psalter."
+      },
+      {
+        "key": "lead:albert%20the%20great/commentarii%20in%20psalmos",
+        "author": "Albert the Great",
+        "title": "Commentarii in Psalmos",
+        "scope": "eligible",
+        "work_id": null,
+        "sources": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "disposition": "Resolve author, original edition and authenticity of the Psalter ascription before extracting individual lemmata."
+      },
+      {
+        "key": "lead:alcuin%20of%20york/expositio%20in%20psalmos%20poenitentiales%2C%20in%20psalmum%20cxviii%20et%20in%20psalmos%20graduales",
+        "author": "Alcuin of York",
+        "title": "Expositio in psalmos poenitentiales, in psalmum CXVIII et in psalmos graduales",
+        "scope": "eligible",
+        "work_id": null,
+        "sources": [
+          "chapter_leads"
+        ],
+        "disposition": "Retain the historical discovery key and standing; no independent Psalm edition or unit identified here. Next compare the original title, expository voice and extent before making a source admission."
+      },
+      {
+        "key": "lead:ambrose%20of%20milan/apologia%20prophetae%20david",
+        "author": "Ambrose of Milan",
+        "title": "Apologia prophetae David",
+        "scope": "eligible",
+        "work_id": null,
+        "sources": [
+          "chapter_leads"
+        ],
+        "disposition": "Reconcile the prior title against this author’s explicitly identified edition or fragment above. The book occurrence alone cannot identify an independently complete expression."
+      },
+      {
+        "key": "lead:ambrose%20of%20milan/expositio%20psalmi%20cxviii",
+        "author": "Ambrose of Milan",
+        "title": "Expositio Psalmi CXVIII",
+        "scope": "eligible",
+        "work_id": null,
+        "sources": [
+          "chapter_leads"
+        ],
+        "disposition": "Wroot names its critical controls and translation method. Its translator and permission require further confirmation. It is independent of Claude’s separately credited rendition."
+      },
+      {
+        "key": "lead:bede/in%20psalmorum%20librum%20exegesis",
+        "author": "Bede",
+        "title": "In Psalmorum librum exegesis",
+        "scope": "eligible",
+        "work_id": null,
+        "sources": [
+          "chapter_leads"
+        ],
+        "disposition": "Historical ascription of the Psalm Exegesis needs a critical authorship control. Bede’s separately registered Kings work does not establish this title."
+      },
+      {
+        "key": "lead:bede%20the%20venerable/in%20psalmorum%20librum%20exegesis",
+        "author": "Bede the Venerable",
+        "title": "In Psalmorum librum exegesis",
+        "scope": "eligible",
+        "work_id": null,
+        "sources": [
+          "chapter_leads"
+        ],
+        "disposition": "For the proposed Psalter exegesis, distinguish attribution and the separately registered Kings commentary."
+      },
+      {
+        "key": "lead:cyril%20of%20alexandria/explanatio%20in%20psalmos",
+        "author": "Cyril of Alexandria",
+        "title": "Explanatio in Psalmos",
+        "scope": "eligible",
+        "work_id": null,
+        "sources": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "disposition": "Retain the historical discovery key and standing; no independent Psalm edition or unit identified here. Next compare the original title, expository voice and extent before making a source admission."
+      },
+      {
+        "key": "lead:denis%20the%20carthusian/enarrationes%20in%20omnes%20libros%20sacrae%20scripturae",
+        "author": "Denis the Carthusian",
+        "title": "Enarrationes in omnes libros sacrae Scripturae",
+        "scope": "eligible",
+        "work_id": null,
+        "sources": [
+          "chapter_leads"
+        ],
+        "disposition": "The very broad variant collection titles do not identify a native Psalm exposition without its constituent."
+      },
+      {
+        "key": "lead:denis%20the%20carthusian/enarrationes%20in%20universam%20bibliam",
+        "author": "Denis the Carthusian",
+        "title": "Enarrationes in universam Bibliam",
+        "scope": "eligible",
+        "work_id": null,
+        "sources": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "disposition": "The very broad variant collection titles do not identify a native Psalm exposition without its constituent."
+      },
+      {
+        "key": "lead:gregory%20of%20nyssa/in%20inscriptiones%20psalmorum",
+        "author": "Gregory of Nyssa",
+        "title": "In inscriptiones Psalmorum",
+        "scope": "eligible",
+        "work_id": null,
+        "sources": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "disposition": "Distinct from the fragmentarily transmitted Eustathian writing on the headings of Psalms of Ascents."
+      },
+      {
+        "key": "lead:gregory%20the%20great/expositio%20in%20septem%20psalmos%20paenitentiales",
+        "author": "Gregory the Great",
+        "title": "Expositio in septem psalmos paenitentiales",
+        "scope": "eligible",
+        "work_id": null,
+        "sources": [
+          "chapter_leads"
+        ],
+        "disposition": "Penitential Psalms ascription remains unresolved; confirm critical authorship independently of a historical title."
+      },
+      {
+        "key": "lead:hugh%20of%20st.%20cher/postillae%20in%20universa%20biblia",
+        "author": "Hugh of St. Cher",
+        "title": "Postillae in universa Biblia",
+        "scope": "eligible",
+        "work_id": null,
+        "sources": [
+          "chapter_leads"
+        ],
+        "disposition": "Retain the historical discovery key and standing; no independent Psalm edition or unit identified here. Next compare the original title, expository voice and extent before making a source admission."
+      },
+      {
+        "key": "lead:jerome/commentarioli%20in%20psalmos",
+        "author": "Jerome",
+        "title": "Commentarioli in Psalmos",
+        "scope": "eligible",
+        "work_id": null,
+        "sources": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "disposition": "Separate Commentarioli from the Tractatus and homily series; Ewald’s English anthology includes additional works."
+      },
+      {
+        "key": "lead:jerome/tractatus%20in%20psalmos",
+        "author": "Jerome",
+        "title": "Tractatus in Psalmos",
+        "scope": "eligible",
+        "work_id": null,
+        "sources": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "disposition": "Separate Commentarioli from the Tractatus and homily series; Ewald’s English anthology includes additional works."
+      },
+      {
+        "key": "lead:nicholas%20of%20lyra/postilla%20litteralis%20super%20psalmos",
+        "author": "Nicholas of Lyra",
+        "title": "Postilla litteralis super Psalmos",
+        "scope": "eligible",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "disposition": "Three generic labels require reconciliation against Durham’s literal text. Pal. lat. 116 has a different moral postil."
+      },
+      {
+        "key": "lead:nicholas%20of%20lyra/postilla%20litteralis%20super%20totam%20bibliam",
+        "author": "Nicholas of Lyra",
+        "title": "Postilla litteralis super totam Bibliam",
+        "scope": "eligible",
+        "work_id": null,
+        "sources": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "disposition": "Three generic labels require reconciliation against Durham’s literal text. Pal. lat. 116 has a different moral postil."
+      },
+      {
+        "key": "lead:nicholas%20of%20lyra/postilla%20litteralis%20super%20totam%20bibliam%20%28psalmi%29",
+        "author": "Nicholas of Lyra",
+        "title": "Postilla litteralis super totam Bibliam (Psalmi)",
+        "scope": "eligible",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "disposition": "Three generic labels require reconciliation against Durham’s literal text. Pal. lat. 116 has a different moral postil."
+      },
+      {
+        "key": "lead:origen/homiliae%20in%20psalmos",
+        "author": "Origen",
+        "title": "Homiliae in Psalmos",
+        "scope": "eligible",
+        "work_id": null,
+        "sources": [
+          "chapter_leads"
+        ],
+        "disposition": "Preserve the partial correspondence with Rufinus as a relationship between sermons. The nine Latin-based English sermons of Heintz and the extractions called Selecta are independent extents."
+      },
+      {
+        "key": "lead:origen/homilies%20on%20the%20psalms",
+        "author": "Origen",
+        "title": "Homilies on the Psalms",
+        "scope": "eligible",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "disposition": "Reconcile the prior title against this author’s explicitly identified edition or fragment above. The book occurrence alone cannot identify an independently complete expression."
+      },
+      {
+        "key": "lead:remigius%20of%20auxerre/enarrationes%20in%20psalmos",
+        "author": "Remigius of Auxerre",
+        "title": "Enarrationes in Psalmos",
+        "scope": "eligible",
+        "work_id": null,
+        "sources": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "disposition": "Individual gloss transmission and attribution require verification before admitting a native unit."
+      },
+      {
+        "key": "lead:walafrid%20strabo/glossa%20ordinaria",
+        "author": "Walafrid Strabo",
+        "title": "Glossa ordinaria",
+        "scope": "eligible",
+        "work_id": null,
+        "sources": [
+          "chapter_leads"
+        ],
+        "disposition": "Traditional blanket attribution unresolved. Locate the individual marginal or interlinear unit in the ordinary Psalms gloss."
+      },
+      {
+        "key": "lead:alphonsus%20liguori/commentary%20on%20the%20psalms%20and%20canticles%20of%20the%20divine%20office",
+        "author": "Alphonsus Liguori",
+        "title": "Commentary on the Psalms and Canticles of the Divine Office",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "chapter_leads"
+        ],
+        "disposition": "Check Italian title and original, English Office edition, and commentary versus Psalter/canticle text."
+      },
+      {
+        "key": "lead:alphonsus%20liguori/traduzione%20dei%20salmi%20e%20dei%20cantici%20del%20breviario%20romano",
+        "author": "Alphonsus Liguori",
+        "title": "Traduzione dei Salmi e dei Cantici del Breviario Romano",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "chapter_leads"
+        ],
+        "disposition": "Check Italian title and original, English Office edition, and commentary versus Psalter/canticle text."
+      },
+      {
+        "key": "lead:antonio%20agellio/commentarius%20in%20psalmos%20et%20canticis",
+        "author": "Antonio Agellio",
+        "title": "Commentarius in Psalmos et Canticis",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "chapter_leads"
+        ],
+        "disposition": "Agellio and Agellius are author-name variants; check the Psalter and additional canticles independently."
+      },
+      {
+        "key": "lead:antonio%20agellius/commentarius%20in%20psalmos%20et%20cantica",
+        "author": "Antonio Agellius",
+        "title": "Commentarius in Psalmos et Cantica",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "chapter_leads"
+        ],
+        "disposition": "Compare Latinized/vernacular name and the commentary’s native canticle divisions."
+      },
+      {
+        "key": "lead:arnobius%20the%20younger/commentarii%20in%20psalmos",
+        "author": "Arnobius the Younger",
+        "title": "Commentarii in Psalmos",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "disposition": "Retain the historical discovery key and standing; no independent Psalm edition or unit identified here. Next compare the original title, expository voice and extent before making a source admission."
+      },
+      {
+        "key": "lead:augustin%20calmet/commentaire%20litt%C3%A9ral%20sur%20tous%20les%20livres%20de%20l%27ancien%20et%20du%20nouveau%20testament",
+        "author": "Augustin Calmet",
+        "title": "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "chapter_leads"
+        ],
+        "disposition": "French original; the wide and Psalter titles are not proof of two separate works. English derivative notes need separate attribution."
+      },
+      {
+        "key": "lead:augustin%20calmet/commentaire%20litt%C3%A9ral%20sur%20tous%20les%20livres%20de%20l%27ancien%20et%20du%20nouveau%20testament%20%28psaumes%29",
+        "author": "Augustin Calmet",
+        "title": "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament (Psaumes)",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "disposition": "French original; the wide and Psalter titles are not proof of two separate works. English derivative notes need separate attribution."
+      },
+      {
+        "key": "lead:bernard%20of%20clairvaux/sermones%20de%20adventu%20domini",
+        "author": "Bernard of Clairvaux",
+        "title": "Sermones de Adventu Domini",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "chapter_leads"
+        ],
+        "disposition": "These general sermons require actual Psalm units. A separately registered Seventeen Sermons on Qui habitat was located."
+      },
+      {
+        "key": "lead:bernard%20of%20clairvaux/sermones%20de%20diversis",
+        "author": "Bernard of Clairvaux",
+        "title": "Sermones de Diversis",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "chapter_leads"
+        ],
+        "disposition": "These general sermons require actual Psalm units. A separately registered Seventeen Sermons on Qui habitat was located."
+      },
+      {
+        "key": "lead:bernard%20of%20clairvaux/sermones%20in%20adventu%20domini",
+        "author": "Bernard of Clairvaux",
+        "title": "Sermones in Adventu Domini",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "chapter_leads"
+        ],
+        "disposition": "These general sermons require actual Psalm units. A separately registered Seventeen Sermons on Qui habitat was located."
+      },
+      {
+        "key": "lead:bruno%20of%20wurzburg/expositio%20psalmorum",
+        "author": "Bruno of Wurzburg",
+        "title": "Expositio Psalmorum",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "disposition": "Normalize accents in Würzburg only after matching the historical work. Do not merge with Bruno the Carthusian."
+      },
+      {
+        "key": "lead:bruno%20of%20w%C3%BCrzburg/expositio%20psalmorum",
+        "author": "Bruno of Würzburg",
+        "title": "Expositio Psalmorum",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "disposition": "Accented spelling of Würzburg is separate from an identification with Bruno the Carthusian."
+      },
+      {
+        "key": "lead:bruno%20the%20carthusian/expositio%20in%20psalmos",
+        "author": "Bruno the Carthusian",
+        "title": "Expositio in Psalmos",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "disposition": "Distinguish this attribution from the bishop of Würzburg; no positive identification through the name Bruno alone."
+      },
+      {
+        "key": "lead:charles%20haddon%20spurgeon/the%20treasury%20of%20david",
+        "author": "Charles Haddon Spurgeon",
+        "title": "The Treasury of David",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "chapter_leads"
+        ],
+        "disposition": "Historical Protestant Treasury of David. No Catholic author standing established by its excerpts of other writers."
+      },
+      {
+        "key": "lead:didymus%20the%20blind/commentarii%20in%20psalmos",
+        "author": "Didymus the Blind",
+        "title": "Commentarii in Psalmos",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "disposition": "Original teaching, student recording and physical fragments have different units. No English translation of another biblical book qualifies as this commentary."
+      },
+      {
+        "key": "lead:didymus%20the%20blind/commentary%20on%20the%20psalms",
+        "author": "Didymus the Blind",
+        "title": "Commentary on the Psalms",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "disposition": "Reconcile the prior title against this author’s explicitly identified edition or fragment above. The book occurrence alone cannot identify an independently complete expression."
+      },
+      {
+        "key": "lead:diodore%20of%20tarsus/commentarii%20in%20psalmos",
+        "author": "Diodore of Tarsus",
+        "title": "Commentarii in Psalmos",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "disposition": "Compare the first/last lemma to resolve the reason for different endpoints before matching either. Diodore, Theodore and Theodoret are different authors."
+      },
+      {
+        "key": "lead:eusebius%20of%20caesarea/commentaria%20in%20psalmos",
+        "author": "Eusebius of Caesarea",
+        "title": "Commentaria in Psalmos",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "disposition": "Determine witness status individually; an editorial Psalm range is not evidence that that range survives continuously."
+      },
+      {
+        "key": "lead:euthymius%20zigabenus/commentarius%20in%20psalterium",
+        "author": "Euthymius Zigabenus",
+        "title": "Commentarius in Psalterium",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "disposition": "Check the Byzantine commentator and named source or older fragment separately; author standing remains independent."
+      },
+      {
+        "key": "lead:franz%20delitzsch/biblischer%20commentar%20uber%20die%20psalmen",
+        "author": "Franz Delitzsch",
+        "title": "Biblischer Commentar uber die Psalmen",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "chapter_leads"
+        ],
+        "disposition": "Keep historical Protestant commentator distinct from titles that reuse ancient Catholic quotations."
+      },
+      {
+        "key": "lead:gerhoh%20of%20reichersberg/commentarius%20aureus%20in%20psalmos",
+        "author": "Gerhoh of Reichersberg",
+        "title": "Commentarius aureus in Psalmos",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "disposition": "Distinguish a Psalter containing weekday canticles from an independent Psalter text; title variants need source verification."
+      },
+      {
+        "key": "lead:gerhoh%20of%20reichersberg/commentarius%20aureus%20in%20psalmos%20et%20cantica%20ferialia",
+        "author": "Gerhoh of Reichersberg",
+        "title": "Commentarius aureus in Psalmos et cantica ferialia",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "disposition": "Distinguish a Psalter containing weekday canticles from an independent Psalter text; title variants need source verification."
+      },
+      {
+        "key": "lead:gilbert%20genebrard/psalmi%20davidis%2C%20calendario%20hebraeo%2C%20syro%2C%20graeco%2C%20latino%2C%20argumentis%20et%20commentariis",
+        "author": "Gilbert Genebrard",
+        "title": "Psalmi Davidis, calendario Hebraeo, Syro, Graeco, Latino, argumentis et commentariis",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "chapter_leads"
+        ],
+        "disposition": "Génébrard accent variants and long/short title descriptions concern a printed multilingual Psalter; verify which layers are his exposition."
+      },
+      {
+        "key": "lead:gilbert%20genebrard/psalmi%20davidis%2C%20vulgata%20editione%2C%20calendario%20hebraeo%2C%20syro%2C%20graeco%2C%20latino%2C%20argumentis%20et%20commentariis%20instructi",
+        "author": "Gilbert Genebrard",
+        "title": "Psalmi Davidis, vulgata editione, calendario Hebraeo, Syro, Graeco, Latino, argumentis et commentariis instructi",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "disposition": "Génébrard accent variants and long/short title descriptions concern a printed multilingual Psalter; verify which layers are his exposition."
+      },
+      {
+        "key": "lead:gilbert%20g%C3%A9n%C3%A9brard/psalmi%20davidis%2C%20vulgata%20editione%2C%20calendario%20hebraeo%2C%20syro%2C%20graeco%2C%20latino%2C%20argumentis%20et%20commentariis%20instructi",
+        "author": "Gilbert Génébrard",
+        "title": "Psalmi Davidis, vulgata editione, calendario Hebraeo, Syro, Graeco, Latino, argumentis et commentariis instructi",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "disposition": "Compare the multilingual Psalter title and original print with unaccented duplicate labels."
+      },
+      {
+        "key": "lead:haymo%20of%20halberstadt/explanatio%20in%20psalmos",
+        "author": "Haymo of Halberstadt",
+        "title": "Explanatio in Psalmos",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "chapter_leads"
+        ],
+        "disposition": "The printed author label requires a critical check and identification of actual witness and individual expository unit before collection."
+      },
+      {
+        "key": "lead:hesychius%20of%20jerusalem/commentarius%20magnus%20in%20psalmos",
+        "author": "Hesychius of Jerusalem",
+        "title": "Commentarius magnus in Psalmos",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "disposition": "A bounded digital fragment series is documented. Its relation to the proposed Commentarius magnus remains unproven."
+      },
+      {
+        "key": "lead:innocent%20iii/commentarius%20in%20septem%20psalmos%20poenitentiales",
+        "author": "Innocent III",
+        "title": "Commentarius in septem psalmos poenitentiales",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "chapter_leads"
+        ],
+        "disposition": "Match the alternate Pope Innocent III attribution against the original seven-psalm commentary."
+      },
+      {
+        "key": "lead:jacques-benigne%20bossuet/libri%20psalmorum%20cum%20notis",
+        "author": "Jacques-Benigne Bossuet",
+        "title": "Libri Psalmorum cum notis",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "chapter_leads"
+        ],
+        "disposition": "The accent in Jacques-Bénigne does not establish a second work. Recover the actual edition and scope of notes."
+      },
+      {
+        "key": "lead:jacques-b%C3%A9nigne%20bossuet/libri%20psalmorum%20cum%20notis",
+        "author": "Jacques-Bénigne Bossuet",
+        "title": "Libri Psalmorum cum notis",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "disposition": "Reconcile the long/short author spelling with the same original volume before counting the work."
+      },
+      {
+        "key": "lead:jean%20de%20lorin/commentarii%20in%20librum%20psalmorum",
+        "author": "Jean de Lorin",
+        "title": "Commentarii in librum Psalmorum",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "disposition": "Lorin/Lorinus and short-title forms need material-title comparison in a printed edition."
+      },
+      {
+        "key": "lead:jean%20de%20lorin/commentarii%20in%20psalmos",
+        "author": "Jean de Lorin",
+        "title": "Commentarii in Psalmos",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "chapter_leads"
+        ],
+        "disposition": "Lorin/Lorinus and short-title forms need material-title comparison in a printed edition."
+      },
+      {
+        "key": "lead:jean%20de%20lorin%20%28lorinus%29/commentarii%20in%20librum%20psalmorum",
+        "author": "Jean de Lorin (Lorinus)",
+        "title": "Commentarii in librum Psalmorum",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "disposition": "Retain the historical discovery key and standing; no independent Psalm edition or unit identified here. Next compare the original title, expository voice and extent before making a source admission."
+      },
+      {
+        "key": "lead:john%20calvin/commentary%20on%20the%20book%20of%20psalms",
+        "author": "John Calvin",
+        "title": "Commentary on the Book of Psalms",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "chapter_leads"
+        ],
+        "disposition": "Reformation commentary, distinct from Catholic work and unchanged author-standing decision."
+      },
+      {
+        "key": "lead:john%20fisher/exposition%20of%20the%20seven%20penitential%20psalms",
+        "author": "John Fisher",
+        "title": "Exposition of the Seven Penitential Psalms",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "chapter_leads"
+        ],
+        "disposition": "This is original English; Latin lemmas are biblical text, not a Latin edition of Fisher’s expository prose."
+      },
+      {
+        "key": "lead:john%20mason%20neale/a%20commentary%20on%20the%20psalms%20from%20primitive%20and%20mediaeval%20writers",
+        "author": "John Mason Neale",
+        "title": "A Commentary on the Psalms from Primitive and Mediaeval Writers",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "chapter_leads"
+        ],
+        "disposition": "Composite Anglican publication. Recover a named earlier author’s actual source and expression if individual passages are considered."
+      },
+      {
+        "key": "lead:ludolph%20of%20saxony/expositio%20in%20psalterium",
+        "author": "Ludolph of Saxony",
+        "title": "Expositio in Psalterium",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "disposition": "Retain the historical discovery key and standing; no independent Psalm edition or unit identified here. Next compare the original title, expository voice and extent before making a source admission."
+      },
+      {
+        "key": "lead:matthew%20henry/an%20exposition%20of%20the%20old%20and%20new%20testament",
+        "author": "Matthew Henry",
+        "title": "An Exposition of the Old and New Testament",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "chapter_leads"
+        ],
+        "disposition": "Protestant commentary; book occurrence has no bearing on author standing."
+      },
+      {
+        "key": "lead:medieval%20latin%20glossators/glossa%20ordinaria%20cum%20biblia%20latina",
+        "author": "Medieval Latin glossators",
+        "title": "Glossa ordinaria cum Biblia latina",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "witnesses"
+        ],
+        "disposition": "Do not assign an entire gloss to Walafrid or an excerpted patristic author on the strength of a general collection label."
+      },
+      {
+        "key": "lead:michael%20ayguani%20of%20bologna/commentaria%20in%20psalmos",
+        "author": "Michael Ayguani of Bologna",
+        "title": "Commentaria in Psalmos",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "chapter_leads"
+        ],
+        "disposition": "Retain the historical discovery key and standing; no independent Psalm edition or unit identified here. Next compare the original title, expository voice and extent before making a source admission."
+      },
+      {
+        "key": "lead:pope%20innocent%20iii/commentarius%20in%20septem%20psalmos%20poenitentiales",
+        "author": "Pope Innocent III",
+        "title": "Commentarius in septem Psalmos poenitentiales",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "chapter_leads"
+        ],
+        "disposition": "Match the seven-psalm collection against the alternate name Innocent III; the psalm titles are not a 150-psalm series."
+      },
+      {
+        "key": "lead:prosper%20of%20aquitaine/expositio%20psalmorum%20c-cl",
+        "author": "Prosper of Aquitaine",
+        "title": "Expositio Psalmorum C-CL",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "chapter_leads"
+        ],
+        "disposition": "Compare the Augustinian exposition with Prosper’s own condensed and reworked language; authorial identity and literary dependence are separate."
+      },
+      {
+        "key": "lead:richard%20rolle/english%20psalter",
+        "author": "Richard Rolle",
+        "title": "English Psalter",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "disposition": "A critical edition of fifteen Psalms cannot establish the completeness of other witnesses or answer who composed revisions."
+      },
+      {
+        "key": "lead:theodore%20of%20mopsuestia/commentarius%20in%20psalmos",
+        "author": "Theodore of Mopsuestia",
+        "title": "Commentarius in Psalmos",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "disposition": "Keep the distinct Antiochene author, ancient attributions and author standing unresolved; this is neither Diodore nor Theodoret."
+      },
+      {
+        "key": "lead:theodore%20of%20mopsuestia/expositio%20in%20psalmos",
+        "author": "Theodore of Mopsuestia",
+        "title": "Expositio in Psalmos",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "disposition": "Keep the distinct Antiochene author, ancient attributions and author standing unresolved; this is neither Diodore nor Theodoret."
+      },
+      {
+        "key": "lead:thomas%20cajetan/commentarii%20in%20psalmos",
+        "author": "Thomas Cajetan",
+        "title": "Commentarii in Psalmos",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "chapter_leads"
+        ],
+        "disposition": "Cajetan, Thomas de Vio and spelling/short-title variants are documentary lead names; check exact original edition and its Hebrew-based Psalm numbering."
+      },
+      {
+        "key": "lead:thomas%20cajetan/in%20psalmos%20commentarii",
+        "author": "Thomas Cajetan",
+        "title": "In Psalmos commentarii",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "disposition": "Cajetan, Thomas de Vio and spelling/short-title variants are documentary lead names; check exact original edition and its Hebrew-based Psalm numbering."
+      },
+      {
+        "key": "lead:thomas%20cajetan/psalmi%20davidici%20ad%20hebraicam%20veritatem%20castigati%20et%20iuxta%20sensum%20litteralem%20enarrati",
+        "author": "Thomas Cajetan",
+        "title": "Psalmi Davidici ad hebraicam veritatem castigati et iuxta sensum litteralem enarrati",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "disposition": "Cajetan, Thomas de Vio and spelling/short-title variants are documentary lead names; check exact original edition and its Hebrew-based Psalm numbering."
+      },
+      {
+        "key": "lead:thomas%20de%20vio%20%28cajetan%29/psalmi%20davidici%20ad%20hebraicam%20veritatem%20castigati%20et%20iuxta%20sensum%20literalem%20enarrati",
+        "author": "Thomas de Vio (Cajetan)",
+        "title": "Psalmi Davidici ad hebraicam veritatem castigati et iuxta sensum literalem enarrati",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "disposition": "Compare the historical printed title with the Cajetan variants and its original chapter/verse divisions."
+      },
+      {
+        "key": "lead:thomas%20de%20vio%20cajetan/psalmi%20davidici%20ad%20hebraicam%20veritatem%20castigati%20et%20iuxta%20sensum%20literalem%20enarrati",
+        "author": "Thomas de Vio Cajetan",
+        "title": "Psalmi Davidici ad hebraicam veritatem castigati et iuxta sensum literalem enarrati",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "chapter_leads"
+        ],
+        "disposition": "Compare the historical printed title with the Cajetan variants; a Hebrew-based text can use different Psalm numbers."
+      },
+      {
+        "key": "work.augustine.locutiones-in-heptateuchum",
+        "author": "Augustine of Hippo",
+        "title": "Locutionum in Heptateuchum libri septem",
+        "scope": "eligible",
+        "work_id": "work.augustine.locutiones-in-heptateuchum",
+        "sources": [
+          "admitted_passages"
+        ],
+        "disposition": "Retain the registered Psalm expositions at the source-passage level. A locus on a Psalm need not make the complete work a Psalter commentary."
+      },
+      {
+        "key": "work.augustine.quaestiones-in-heptateuchum",
+        "author": "Augustine of Hippo",
+        "title": "Quaestiones in Heptateuchum",
+        "scope": "eligible",
+        "work_id": "work.augustine.quaestiones-in-heptateuchum",
+        "sources": [
+          "admitted_passages"
+        ],
+        "disposition": "Retain the registered Psalm expositions at the source-passage level. A locus on a Psalm need not make the complete work a Psalter commentary."
+      },
+      {
+        "key": "work.bede.in-regum-librum-xxx-quaestiones",
+        "author": "Bede the Venerable",
+        "title": "In Regum librum XXX quaestiones",
+        "scope": "eligible",
+        "work_id": "work.bede.in-regum-librum-xxx-quaestiones",
+        "sources": [
+          "admitted_passages"
+        ],
+        "disposition": "Retain the registered Psalm expositions at the source-passage level. A locus on a Psalm need not make the complete work a Psalter commentary."
+      },
+      {
+        "key": "work.ambrose.de-ioseph",
+        "author": "Ambrose of Milan",
+        "title": "De Ioseph",
+        "scope": "eligible",
+        "work_id": "work.ambrose.de-ioseph",
+        "sources": [
+          "admitted_passages"
+        ],
+        "disposition": "Retain the registered Psalm expositions at the source-passage level. A locus on a Psalm need not make the complete work a Psalter commentary."
+      },
+      {
+        "key": "work.ambrose.de-mysteriis",
+        "author": "Ambrose of Milan",
+        "title": "De mysteriis",
+        "scope": "eligible",
+        "work_id": "work.ambrose.de-mysteriis",
+        "sources": [
+          "admitted_passages"
+        ],
+        "disposition": "Retain the registered Psalm expositions at the source-passage level. A locus on a Psalm need not make the complete work a Psalter commentary."
+      },
+      {
+        "key": "work.ambrose.de-noe",
+        "author": "Ambrose of Milan",
+        "title": "De Noe",
+        "scope": "eligible",
+        "work_id": "work.ambrose.de-noe",
+        "sources": [
+          "admitted_passages"
+        ],
+        "disposition": "Retain the registered Psalm expositions at the source-passage level. A locus on a Psalm need not make the complete work a Psalter commentary."
+      },
+      {
+        "key": "work.ambrose.de-patriarchis",
+        "author": "Ambrose of Milan",
+        "title": "De patriarchis",
+        "scope": "eligible",
+        "work_id": "work.ambrose.de-patriarchis",
+        "sources": [
+          "admitted_passages"
+        ],
+        "disposition": "Retain the registered Psalm expositions at the source-passage level. A locus on a Psalm need not make the complete work a Psalter commentary."
+      },
+      {
+        "key": "work.ambrose.de-tobia",
+        "author": "Ambrose of Milan",
+        "title": "De Tobia",
+        "scope": "eligible",
+        "work_id": "work.ambrose.de-tobia",
+        "sources": [
+          "admitted_passages"
+        ],
+        "disposition": "Retain the registered Psalm expositions at the source-passage level. A locus on a Psalm need not make the complete work a Psalter commentary."
+      },
+      {
+        "key": "work.augustine.de-genesi-ad-litteram-imperfectus-liber",
+        "author": "Augustine of Hippo",
+        "title": "De Genesi ad litteram imperfectus liber",
+        "scope": "eligible",
+        "work_id": "work.augustine.de-genesi-ad-litteram-imperfectus-liber",
+        "sources": [
+          "admitted_passages"
+        ],
+        "disposition": "Retain the registered Psalm expositions at the source-passage level. A locus on a Psalm need not make the complete work a Psalter commentary."
+      },
+      {
+        "key": "work.john-chrysostom.sermones-in-genesim-octo",
+        "author": "John Chrysostom",
+        "title": "Eight sermons on Genesis",
+        "scope": "eligible",
+        "work_id": "work.john-chrysostom.sermones-in-genesim-octo",
+        "sources": [
+          "admitted_passages"
+        ],
+        "disposition": "Retain the registered Psalm expositions at the source-passage level. A locus on a Psalm need not make the complete work a Psalter commentary."
+      },
+      {
+        "key": "work.severian-of-gabala.in-cosmogoniam-homiliae",
+        "author": "Severian of Gabala",
+        "title": "In cosmogoniam homiliae sex",
+        "scope": "eligible",
+        "work_id": "work.severian-of-gabala.in-cosmogoniam-homiliae",
+        "sources": [
+          "admitted_passages"
+        ],
+        "disposition": "Retain the registered Psalm expositions at the source-passage level. A locus on a Psalm need not make the complete work a Psalter commentary."
+      },
+      {
+        "key": "lead:martin%20luther/operationes%20in%20psalmos",
+        "author": "Martin Luther",
+        "title": "Operationes in Psalmos",
+        "scope": "excluded",
+        "work_id": null,
+        "sources": [
+          "chapter_leads"
+        ],
+        "disposition": "Preserve the historical discovery entry and existing excluded author standing."
+      }
+    ],
+    "registered_passage_fingerprints": [
+      {
+        "work_id": "work.augustine.de-civitate-dei",
+        "passages": 5,
+        "ids_sha256": "e8be43518f806110c1d13de23d9fd6a70601de3da30035d734ec63b091c0cd41"
+      },
+      {
+        "work_id": "work.augustine.enarrationes-in-psalmos",
+        "passages": 119,
+        "ids_sha256": "a0b75dc8326d2e98ad88fe69add3fcf917bbadcabaec1c78ec22178201e29836"
+      },
+      {
+        "work_id": "work.augustine.sermo-185",
+        "passages": 1,
+        "ids_sha256": "49a7683c05df5d37af53de9614862f8359ab89d5388639f023e6e1ff52d7891f"
+      },
+      {
+        "work_id": "work.cassiodorus.expositio-psalmorum",
+        "passages": 3,
+        "ids_sha256": "7601e3dbdc3cb3f514bd202d711ee8b594efb41fed7913a0e67dbf24f436ab87"
+      },
+      {
+        "work_id": "work.irenaeus.adversus-haereses",
+        "passages": 1,
+        "ids_sha256": "c056140d16d21da6bb85d7292f437b56e62771d9272582664e649f647b9df11b"
+      },
+      {
+        "work_id": "work.richard-challoner.old-testament-annotations",
+        "passages": 1,
+        "ids_sha256": "d7801d670d04248620af81405f7dc04cda07c6e63b3241e5a1c11d7e80cca74b"
+      },
+      {
+        "work_id": "work.robert-bellarmine.commentary-on-the-book-of-psalms",
+        "passages": 37,
+        "ids_sha256": "727da7949dd50afbe432daed8fa801bdb3be2b643acd9829152bf4eaaae0f4d7"
+      },
+      {
+        "work_id": "work.augustine.locutiones-in-heptateuchum",
+        "passages": 16,
+        "ids_sha256": "dc74812e389f0bde8ba409fb114f1f7531deee9889684b96548757356acb859f"
+      },
+      {
+        "work_id": "work.augustine.quaestiones-in-heptateuchum",
+        "passages": 21,
+        "ids_sha256": "731bc418647c21f001e334f53288c1a14e883c6cfee967af7d666bc2be85aba4"
+      },
+      {
+        "work_id": "work.bede.in-regum-librum-xxx-quaestiones",
+        "passages": 2,
+        "ids_sha256": "a57bc363a60f02a1e4d98d7249b62af0cc3e077b88bbdf5817f90fc5bd0fe571"
+      },
+      {
+        "work_id": "work.ambrose.de-ioseph",
+        "passages": 28,
+        "ids_sha256": "d4e26c7eaa892404379b11b3c341a73a3272175471793b4a2e938d88d54e9e98"
+      },
+      {
+        "work_id": "work.ambrose.de-mysteriis",
+        "passages": 20,
+        "ids_sha256": "1bb3492f021d410284d689d39ba70e7bb35aab8a1bbe878eb9e138da253c3e96"
+      },
+      {
+        "work_id": "work.ambrose.de-noe",
+        "passages": 24,
+        "ids_sha256": "03a3d084b98a21ad12392b2a59bc254240e3036ece11660b17e53e152da08d73"
+      },
+      {
+        "work_id": "work.ambrose.de-patriarchis",
+        "passages": 30,
+        "ids_sha256": "e6965293994187e318644339148accd859db2ac03bc530dff7db655503bb9a5d"
+      },
+      {
+        "work_id": "work.ambrose.de-tobia",
+        "passages": 28,
+        "ids_sha256": "ec2c6759df7e2dc296be071c514e1e4209f9195a1e9b56fe4a20ef6d32df2582"
+      },
+      {
+        "work_id": "work.augustine.de-genesi-ad-litteram-imperfectus-liber",
+        "passages": 4,
+        "ids_sha256": "3ecf8df209269ea393b9b78d850ccf7fdb9928123249f7851694ac967743a6ae"
+      },
+      {
+        "work_id": "work.john-chrysostom.sermones-in-genesim-octo",
+        "passages": 6,
+        "ids_sha256": "df95f7c6479935dd495d83a664f3e05404c46e95c04760aac3d5e93a1ff866cb"
+      },
+      {
+        "work_id": "work.severian-of-gabala.in-cosmogoniam-homiliae",
+        "passages": 9,
+        "ids_sha256": "2ed67435ef3489d7d6e47a3a87d4371a068372e55c1865d515c19bcb0d037c41"
+      }
+    ],
+    "fingerprint_basis": "SHA-256 of the complete sorted UTF-8 passage IDs for that work, each followed by LF. One ID per previously admitted source passage, including significant secondary exegesis."
+  },
+  "versification": {
+    "swete_edition": "edition.swete.old-testament-in-greek.first1kgreek-tei-ed91552c",
+    "swete_member": "tlg0527.tlg027.1st1K-grc1",
+    "brenton_edition": "edition.lancelot-brenton.septuagint-english-translation.ebible-eng-brenton",
+    "canonical_edition": "edition.catholic-church.vulgata-clementina.ebible-latvuc",
+    "numbering_summary": [
+      "Clementine/Greek 1–8 correspond at psalm level to Hebrew 1–8. Greek 9 combines Hebrew 9–10. Local 9:22 begins Hebrew 10.",
+      "Greek 10–112 correspond to Hebrew 11–113. Greek 113 combines Hebrew 114–115; local 113:9 begins the second psalm.",
+      "Greek 114 and 115 divide Hebrew 116. Local 115 opens where Hebrew 116:10 begins. Greek 116–145 correspond to Hebrew 117–146.",
+      "Greek 146 and 147 divide Hebrew 147. Local 147:1 begins Hebrew 147:12; the held Douay retains 12–20 here. Greek and Hebrew 148–150 agree in psalm number.",
+      "English based on Hebrew can place a superscription outside verse numbering even when Hebrew and Latin count it. Clementine 50:1–2 are the David/Nathan superscription; the plea for mercy is local 50:3, Hebrew 51:3, frequently English 51:1.",
+      "Verse matching requires wording: local 115:6 is Swete 115:5, Brenton 115:6, held Douay 115:15 and Hebrew 116:15. The cup at local 115:4 matches Swete 115:4 but the held Brenton 115:4 is a vow. The word about crystal in Douay 147:17 is Clementine 147:6."
+    ],
+    "reviewed_existing_exact_ranges": [
+      {
+        "canonical": [
+          1,
+          1,
+          6
+        ],
+        "native_chapter": "1",
+        "native": [
+          1,
+          6
+        ],
+        "brenton": [
+          "Ps",
+          1,
+          1,
+          6
+        ]
+      },
+      {
+        "canonical": [
+          2,
+          1,
+          5
+        ],
+        "native_chapter": "2",
+        "native": [
+          1,
+          5
+        ],
+        "brenton": [
+          "Ps",
+          2,
+          1,
+          5
+        ]
+      },
+      {
+        "canonical": [
+          2,
+          8,
+          11
+        ],
+        "native_chapter": "2",
+        "native": [
+          8,
+          11
+        ],
+        "brenton": [
+          "Ps",
+          2,
+          8,
+          11
+        ]
+      },
+      {
+        "canonical": [
+          8,
+          2,
+          6
+        ],
+        "native_chapter": "8",
+        "native": [
+          2,
+          6
+        ],
+        "brenton": [
+          "Ps",
+          8,
+          2,
+          6
+        ]
+      },
+      {
+        "canonical": [
+          21,
+          2,
+          2
+        ],
+        "native_chapter": "21",
+        "native": [
+          2,
+          2
+        ],
+        "brenton": [
+          "Ps",
+          21,
+          2,
+          2
+        ]
+      },
+      {
+        "canonical": [
+          22,
+          2,
+          4
+        ],
+        "native_chapter": "22",
+        "native": [
+          2,
+          4
+        ],
+        "brenton": [
+          "Ps",
+          22,
+          2,
+          4
+        ]
+      },
+      {
+        "canonical": [
+          22,
+          6,
+          6
+        ],
+        "native_chapter": "22",
+        "native": [
+          6,
+          6
+        ],
+        "brenton": [
+          "Ps",
+          22,
+          6,
+          6
+        ]
+      },
+      {
+        "canonical": [
+          39,
+          7,
+          9
+        ],
+        "native_chapter": "39",
+        "native": [
+          7,
+          9
+        ],
+        "brenton": [
+          "Ps",
+          39,
+          7,
+          9
+        ]
+      },
+      {
+        "canonical": [
+          49,
+          9,
+          15
+        ],
+        "native_chapter": "49",
+        "native": [
+          9,
+          15
+        ],
+        "brenton": [
+          "Ps",
+          49,
+          9,
+          15
+        ]
+      },
+      {
+        "canonical": [
+          50,
+          3,
+          6
+        ],
+        "native_chapter": "50",
+        "native": [
+          3,
+          6
+        ],
+        "brenton": [
+          "Ps",
+          50,
+          3,
+          6
+        ]
+      },
+      {
+        "canonical": [
+          50,
+          18,
+          19
+        ],
+        "native_chapter": "50",
+        "native": [
+          18,
+          19
+        ],
+        "brenton": [
+          "Ps",
+          50,
+          18,
+          19
+        ]
+      },
+      {
+        "canonical": [
+          88,
+          4,
+          5
+        ],
+        "native_chapter": "88",
+        "native": [
+          4,
+          5
+        ],
+        "brenton": [
+          "Ps",
+          88,
+          4,
+          5
+        ]
+      },
+      {
+        "canonical": [
+          88,
+          20,
+          38
+        ],
+        "native_chapter": "88",
+        "native": [
+          20,
+          38
+        ],
+        "brenton": [
+          "Ps",
+          88,
+          20,
+          38
+        ]
+      },
+      {
+        "canonical": [
+          94,
+          2,
+          2
+        ],
+        "native_chapter": "94",
+        "native": [
+          2,
+          2
+        ],
+        "brenton": [
+          "Ps",
+          94,
+          2,
+          2
+        ]
+      },
+      {
+        "canonical": [
+          115,
+          2,
+          3
+        ],
+        "native_chapter": "115",
+        "native": [
+          2,
+          3
+        ],
+        "brenton": [
+          "Ps",
+          115,
+          2,
+          3
+        ]
+      },
+      {
+        "canonical": [
+          115,
+          7,
+          7
+        ],
+        "native_chapter": "115",
+        "native": [
+          7,
+          7
+        ],
+        "brenton": [
+          "Ps",
+          115,
+          7,
+          7
+        ]
+      },
+      {
+        "canonical": [
+          115,
+          9,
+          10
+        ],
+        "native_chapter": "115",
+        "native": [
+          9,
+          10
+        ],
+        "brenton": [
+          "Ps",
+          115,
+          9,
+          10
+        ]
+      },
+      {
+        "canonical": [
+          118,
+          2,
+          3
+        ],
+        "native_chapter": "118",
+        "native": [
+          2,
+          3
+        ],
+        "brenton": [
+          "Ps",
+          118,
+          2,
+          3
+        ]
+      },
+      {
+        "canonical": [
+          147,
+          2,
+          9
+        ],
+        "native_chapter": "147",
+        "native": [
+          2,
+          9
+        ],
+        "brenton": [
+          "Ps",
+          147,
+          2,
+          9
+        ]
+      },
+      {
+        "canonical": [
+          150,
+          2,
+          6
+        ],
+        "native_chapter": "150",
+        "native": [
+          2,
+          6
+        ],
+        "brenton": [
+          "Ps",
+          150,
+          2,
+          6
+        ]
+      },
+      {
+        "canonical": [
+          115,
+          4,
+          4
+        ],
+        "native_chapter": "115",
+        "native": [
+          4,
+          4
+        ]
+      },
+      {
+        "canonical": [
+          115,
+          6,
+          6
+        ],
+        "native_chapter": "115",
+        "native": [
+          5,
+          5
+        ],
+        "brenton": [
+          "Ps",
+          115,
+          6,
+          6
+        ]
+      },
+      {
+        "canonical": [
+          109,
+          2,
+          4
+        ],
+        "native_chapter": "109",
+        "native": [
+          2,
+          4
+        ],
+        "brenton": [
+          "Ps",
+          109,
+          2,
+          4
+        ]
+      }
+    ],
+    "source_only": {
+      "member": "tlg0527.tlg027.1st1K-grc1",
+      "native_chapter": "151",
+      "relation": "outside-canon",
+      "canonical_tokens": [],
+      "swete_heading_ordinal": 2741,
+      "swete_verse_ordinals": [
+        2742,
+        2748
+      ],
+      "brenton_data_rows": [
+        2529,
+        2535
+      ],
+      "brenton_scope": "First numbered Brenton row includes the superscription and verse 1. Last is verse 7. Rows counted from one after the file header.",
+      "hebrew": "Outside the Masoretic 150. Hebrew 11Q5 preserves two separate compositions, customarily 151A and fragmentary 151B; independent from manuscript 11Q11.",
+      "christian_exposition": "Athanasius, Epistula ad Marcellinum §25 expressly commends the 151st to a younger brother given office. Identify the leadership and humility interpretation at the Greek-native locus. No canonical Psalm 151 exists in the held Clementine.",
+      "source_ids": [
+        "nets",
+        "qum",
+        "qum151",
+        "athan-151",
+        "ss-athanasius-epistula-marcellinum"
+      ]
+    },
+    "distinct_collections": [
+      "The 18 Psalms of Solomon (Swete member tlg0527.tlg035.1st1K-grc1) have no canonical Ps token.",
+      "The Odes (tlg0527.tlg028.1st1K-grc1) include independently identified biblical canticles. Neither their shared setting nor the holding order enlarges the Psalter."
+    ]
+  },
+  "gutenberg_notes": {
+    "held_sha256": "7d10da78d8ec97db53b4e2bd8719cc01e16106b44937a673ba34aa534a04c007",
+    "physical_book_start": 57807,
+    "physical_next_book": 67202,
+    "potential_postverse_ellipsis_paragraphs": 138,
+    "numbering_note_physical_lines": [
+      58235,
+      58238
+    ],
+    "control_rows": [
+      {
+        "printed": "4:1",
+        "lines": [
+          57928,
+          57936
+        ],
+        "sha256": "be056612b14f3b2eee3b8b2f77a42443e3d1140d4e0ed2c091b53245c469e1b8",
+        "source_id": "dr4"
+      },
+      {
+        "printed": "9:1",
+        "lines": [
+          58169,
+          58172
+        ],
+        "sha256": "226e42bc01f7f1fb8e6fa5cf846f12c74cda4c6a7f1148ba1d78bb46db849849",
+        "source_id": "dr9"
+      },
+      {
+        "printed": "21:2",
+        "lines": [
+          58883,
+          58885
+        ],
+        "sha256": "65c86854159a05cbe75f716da7679ea13149e68bc83758d853db496e29f05d43",
+        "source_id": "dr21"
+      },
+      {
+        "printed": "147:17",
+        "lines": [
+          67087,
+          67088
+        ],
+        "sha256": "09f45ebe442967a9c6b87d1d821e4f9a6c844ded67c4124db646e6bae8610131",
+        "source_id": "dr147"
+      }
+    ],
+    "boundary": "Physical paragraphs containing a dotted lemma are discovery candidates. Psalm 4:1 has three named lemmata in one PG paragraph. Additional unnumbered note at 9:21 precedes the second part labelled 9a:1 = Clementine 9:22. Psalm 118’s acrostic letters are headings. Printed 147:17 (crystal) is local 147:6."
+  },
+  "reconciliations": [
+    "The psalter and its medieval ordinary, middle and great glosses have distinct expository layers; Nicholas’s literal/moral postils, Basil’s individual Psalm 33 and grouped exposition, and Ambrose’s dozen and twenty-two sermons must remain separately identified.",
+    "A Greek Psalter may carry a supernumerary composition; source readers and translations use edition-specific verse numbers. Section headings, liturgical notices and acrostic design also require independent boundaries.",
+    "The historical work, the modern physical volume, and the translation all require their own extent: NPNF Augustine and O’Sullivan Bellarmine are abridged; Munich Origen and Rufinus’s compilation overlap; Diodore and Asterius have bibliography-only online pages; Niceta also has a human English publication despite the AI publisher’s claim.",
+    "A matching title word “Psalm” does not turn Augustine’s polemical Psalm against Donatus, a verse paraphrase, or a modern musical setting into an exposition of the biblical Psalter."
+  ],
+  "bound": "Documentary discovery only. Preserve existing author standing, 355 source passages, all active verse/translation edges, the existing 23 certified Swete range records and the canonical limit of 150 Psalms."
+}

@@ -48,9 +48,14 @@ class CompactReaderTests(unittest.IsolatedAsyncioTestCase):
             self.assertGreaterEqual(chain.size.width, 70)
             self.assertGreaterEqual(chain.region.y, scripture.region.bottom)
             self.assertTrue(shown(app.query_one("#catena-instruction")))
-            # Single-author Phil 1 arrives auto-opened; leads stay collapsed behind L.
-            groups = set(owner.opened_groups)
-            self.assertEqual(groups, {0})
+            # The whole chapter has multiple authors. Open the second voice with the keyboard.
+            listing = app.query_one("#catena-chain-list")
+            self.assertEqual(owner.opened_groups, set())
+            self.assertEqual(listing.highlighted_option.id, "grp-0")
+            await pilot.press("down", "enter")
+            await self.settle(app, pilot)
+            groups = {1}
+            self.assertEqual(owner.opened_groups, groups)
             self.assertFalse(shown(app.query_one("#catena-leads")))
             await pilot.press("L")
             await self.settle(app, pilot)
@@ -86,12 +91,12 @@ class CompactReaderTests(unittest.IsolatedAsyncioTestCase):
         from lectern.app import TriptychApp
         from lectern.dialogs import Reading
         from lectern.surface import shown
-        app = TriptychApp(start="catena", intent={"ref": "Phil 1"})
+        app = TriptychApp(start="catena", intent={"ref": "Phil 1:22"})
         async with app.run_test(size=(80, 30)) as pilot:
             await self.settle(app, pilot)
             owner = app.current()
             first = owner.current["chain"]["fragments"][0]
-            # Single-author Phil 1 arrives at frag-0; Enter opens docked side-by-side reader.
+            # Single-author Phil 1:22 arrives at frag-0; Enter opens docked side-by-side reader.
             await pilot.press("enter")
             await self.settle(app, pilot)
             self.assertIs(app.screen, owner.screen)
@@ -124,7 +129,7 @@ class CompactReaderTests(unittest.IsolatedAsyncioTestCase):
         from lectern.snapshot import _text
         from lectern.surface import shown
 
-        app = TriptychApp(start="catena", intent={"ref": "Phil 1"})
+        app = TriptychApp(start="catena", intent={"ref": "Phil 1:22"})
         async with app.run_test(size=(80, 24)) as pilot:
             await self.settle(app, pilot)
             owner = app.current()

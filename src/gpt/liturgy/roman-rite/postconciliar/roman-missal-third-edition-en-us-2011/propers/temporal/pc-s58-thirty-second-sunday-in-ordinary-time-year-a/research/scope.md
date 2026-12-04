@@ -48,7 +48,7 @@ establishes a whole-formulary historical interpretation of the present Mass.
 
 The proportionate second search pursued direct medieval Wisdom exegesis,
 Aquinas on the whole Gospel and Thessalonian pericope, and Bellarmine on all
-three psalms. Bonaventure was checked against actual Quaracchi page images,
+three psalms. John of Varzy was checked against actual Quaracchi page images,
 not accepted from the OCR. This supplies direct Wisdom support rather than
 filling the gap with a modern devotional essay. The prayer-incipit and
 formulary search yielded no checked direct Father or saint exposition of the
@@ -102,7 +102,7 @@ narrate a second breaking of bread in Jerusalem.
 | Chrysostom, Matthew Homily 77.1–3 | Not knowing the hour prompts persistent virtue; stewardship serves the common good. He allows an inference that the advent is at night. | Direct Matthew 24 context read; his nocturnal inference is not harmonized into Augustine's merely unexpected hour. |
 | Gregory, Gospel Homily 12.1–7 | Works, including alms, can aim at praise; vessels signify conscience. Sellers flatter, and companions cannot supply a soul's final witness. The shut door makes delayed preparation decisive. | Complete original-language digital text read. Native St Agnes occasion is not this Sunday. Exemplum in §7 is not independently authenticated history. |
 | Gregory, Gospel Homily 23.1–2 | Emmaus guests act on the word through hospitality and come to recognize the Lord in breaking bread; doing illuminates understanding. | Complete short homily read. This establishes the hospitality argument, not a claim that Gregory here reduces the scene to one sacramental symbol. |
-| Bonaventure, Wisdom commentary 6:13–17 Vulgate, Quaracchi VI pp.147–149 | Wisdom's own light makes seeking possible; love purifies perception, seeking includes action, and Wisdom freely approaches. Intellect and will must open to her. | PDF pp.191–193 read visually after exact hash match. Quoted Bernard is not separately checked. |
+| John of Varzy, Wisdom commentary 6:13–17 Vulgate, Quaracchi VI pp.147–149 | Wisdom's own light makes seeking possible; love purifies perception, seeking includes action, and Wisdom freely approaches. Intellect and will must open to her. | PDF pp.191–193 read visually after exact hash match. Quoted Bernard is not separately checked. |
 | Aquinas, *Super I Thessalonicenses* 4 lectio 2 | Bereavement can rightly grieve for bodily loss and separation. Hope changes grief. Christ's resurrection is cause and exemplar; the dead are not disadvantaged; the meeting culminates in being with the Lord. | Complete lecture read in exact registered Latin HTML. Surrounding 4.1 and 5.1 read only in part. |
 | Aquinas, *Super Matthaeum* 25 lectio 1 | Keeps rival lamp/oil/seller readings distinct and explicitly contrasts the inward defect here with outward negligence in the talents. The shut door limits a purely present-life account. | Complete lecture read; 25.2 opening consulted as unappointed context. His collected citations do not amount to independent inspection of every cited Father. |
 | Augustine, Psalms 22.1–6, 62.1–12, 87.1–4 | Christ shepherds the Church; thirst reaches resurrection of the body; prayer and mercy join in raised hands; Christ's voluntary suffering permits suffering members to pray without thinking themselves abandoned by grace. | NPNF uses headings XXIII, LXIII, LXXXVIII. Later Psalm 87 paragraphs were consulted as context. Editor's notes are not Augustine. |
@@ -121,7 +121,7 @@ outside the actual loci below remain discovery leads, not inspected evidence.
 | Appointed passage and uses | Direct ancient reception checked | Medieval or later saintly reception checked | Negative result or scope limit |
 | --- | --- | --- | --- |
 | Psalm 87:3 Vulgate; entrance adaptation | Augustine, exposition 87.1–4, with later context | Bellarmine, Psalm 87, historical abridgment | Neither establishes an historical date for this individual lament; the Missal adaptation is not the whole poem. |
-| Wisdom 6:12–16 modern / 6:13–17 Vulgate; first reading | No separate direct ancient commentary inspected | Bonaventure, chapter 6, Quaracchi VI pp. 147–149, Latin images | The second search supplied direct medieval exegesis. Bernard quoted by Bonaventure is not an independently verified ancient witness. |
+| Wisdom 6:12–16 modern / 6:13–17 Vulgate; first reading | No separate direct ancient commentary inspected | John of Varzy, chapter 6, Quaracchi VI pp. 147–149, Latin images | The second search supplied direct medieval exegesis. Bernard quoted by John of Varzy is not an independently verified ancient witness. |
 | Psalm 63:2–8 Hebrew / 62:2–8 Vulgate; psalm and response | Augustine, exposition 62.1–12 | Bellarmine, Psalm 62:1–8, historical abridgment | Whole-psalm context does not authorize treating later pursuit verses as appointed; no identity of the isolated study half-verse and approved response is claimed. |
 | 1 Thessalonians 4:13–18 and 13–14; long and short second reading | Chrysostom, Homilies 6–8, opening pericope expositions | Aquinas, chapter 4 lectio 2, Latin, complete | No whole-homily inspection claimed. Long-only details cannot migrate into the short appointment; the native Challoner offset is recorded separately. |
 | Matthew 24:42a,44; acclamation adaptation | Chrysostom, Homily 77.1–3 | Aquinas's Matthew 25 lecture supplies adjacent watchfulness reception, not a separately checked direct chapter 24 exposition | No independent medieval direct exposition of this exact acclamation was checked. The liturgical adaptation is not an ancient commentary unit. |
@@ -218,3 +218,5 @@ repair changes an appointment, supplies a new absolute date, or alters the
 interpretations. The renewed source checks, source-owned fields, generated
 output checks and exact shared-consumer census are recorded in
 `chronology-review.md`. The previous unqualified displays are superseded.
+
+The Quaracchi Wisdom postil used here was printed under Bonaventure. Aleksander Horowski, “Opere autentiche e spurie, edite, inedite e mal edite di san Bonaventura da Bagnoregio,” Collectanea Franciscana 86 (2016), p. 467, §4, assigns this printed text to the Dominican John of Varzy. The Paris booksellers’ 1275 record of a ten-pecia Wisdom postil by Bonaventure concerns a separate, unidentified text.

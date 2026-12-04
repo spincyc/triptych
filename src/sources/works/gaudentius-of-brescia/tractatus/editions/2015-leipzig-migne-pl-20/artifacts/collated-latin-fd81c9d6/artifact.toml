@@ -1,0 +1,21 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20.collated-latin-fd81c9d6"
+edition_id = "edition.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_jurisdiction = "International"
+license = "CC-BY-SA-4.0"
+rights_basis = "University of Leipzig and Digital Divide Data, 2015. The XML expressly licenses the digital edition under CC BY-SA 4.0. Sophia Scriptura’s corrected Latin also identifies CC BY-SA 4.0. The proofread Latin adaptation retains that license. https://creativecommons.org/licenses/by-sa/4.0/"
+source_url = "https://raw.githubusercontent.com/OpenGreekAndLatin/patrologia_latina-dev/8c651f859f821f0868755596f1a513946ca25350/corrected/PL20/%5BCorrected2%5DPL20_23_UNKNOWN.xml"
+provenance = "Print-collated Latin from the licensed digital witnesses. The historic facsimile artifact.gaudentius-of-brescia.tractatus.migne-pl-20-facsimile.facsimile-afe55f65 https://www.documentacatholicaomnia.eu/02m/0370-0430%2C_Gaudentius_Brixiae_Episcopus%2C_Tractatus_Vel_Sermones_Qui_Exstant%2C_MLT.pdf verifies the complete opening of I and ending of XIX, including cols. 989–993 absent from the digital source."
+retrieved = "2026-12-03"
+sha256 = "fd81c9d60765419105adb5134f227c4d3085e972180846e5ac836bf85b16c0a7"
+byte_size = 279483
+path = "src/sources/works/gaudentius-of-brescia/tractatus/editions/2015-leipzig-migne-pl-20/artifacts/collated-latin-fd81c9d6/tractatus-latin.txt"
+encoding = "utf-8"
+indexable = true
+derived_from = "artifact.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20.sophia-latin-ea605b19"
+transformation = "Normalize paragraph whitespace; repair OCR, misplaced note sigla and broken forms against physical controls; preserve authored words and distinguish print rubrics. Retain the complete printed letter XIX."

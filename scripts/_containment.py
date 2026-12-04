@@ -549,7 +549,8 @@ def _compiled(patterns: Any, label: str, errors: list[str]) -> list[re.Pattern[s
 
 
 def container_shaped(
-    library: dict[str, Any], shapes: dict[str, Any], errors: list[str] | None = None
+    library: dict[str, Any], shapes: dict[str, Any], errors: list[str] | None = None,
+    *, reviewed_carriers: frozenset[str] = frozenset(),
 ) -> dict[str, list[str]]:
     """Every record that must carry an entry, with why.
 
@@ -576,7 +577,10 @@ def container_shaped(
         owner = owner_of_artifact(library, segment["artifact_id"])
         constituent = (library["editions"].get(segment["edition_id"]) or {}).get("work_id", "")
         if owner and constituent and owner != constituent:
-            shaped.setdefault(owner, []).append(f"segment {segment_id}")
+            # A volume scan can be filed under one of its constituent works.
+            artifact_id = segment["artifact_id"]
+            carrier = artifact_id if artifact_id in reviewed_carriers else owner
+            shaped.setdefault(carrier, []).append(f"segment {segment_id}")
     for artifact_id, artifact in library["artifacts"].items():
         owner = owner_of_artifact(library, artifact_id)
         if owner in shaped:
@@ -639,8 +643,6 @@ def validate(root: Path = ROOT) -> list[str]:
     unknown = sorted(set(shapes) - SHAPE_FIELDS)
     if unknown:
         errors.append(f"{where}: shapes has unknown fields: {', '.join(unknown)}")
-    shaped = container_shaped(library, shapes, errors)
-
     listed: dict[str, str] = {}
     dispositioned: set[str] = set()
 
@@ -722,6 +724,8 @@ def validate(root: Path = ROOT) -> list[str]:
             if part.get("work_id"):
                 held.add(str(part["work_id"]))
 
+    reviewed_carriers = frozenset(constituents_of.keys() & library["artifacts"].keys())
+    shaped = container_shaped(library, shapes, errors, reviewed_carriers=reviewed_carriers)
     for record_id, reasons in sorted(shaped.items()):
         if record_id not in listed:
             errors.append(
@@ -743,7 +747,7 @@ def validate(root: Path = ROOT) -> list[str]:
         if not owner or not constituent or owner == constituent:
             continue
         entered = constituents_of.get(owner, set()) | constituents_of.get(artifact_id, set())
-        if owner in dispositioned:
+        if owner in dispositioned and constituent not in constituents_of.get(artifact_id, set()):
             errors.append(f"{where}: {source} shows {owner} holds {constituent}, but {owner} is entered as not a container")
         elif constituent not in entered:
             errors.append(
