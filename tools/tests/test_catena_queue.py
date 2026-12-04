@@ -168,11 +168,20 @@ class TestExpression(unittest.TestCase):
                    "kind": "septuagint-native", "source_extent": {"physical_line_ranges": [[2, 2]]},
                    "addresses": [{"member": "Greek", "ordinal": 7, "evidence": "apparatus"}]}
         native = {self.passage: finding}
-        with self.assertRaisesRegex(ValueError, "conflicting dispositions"):
-            queue.expression_progress(self.root, self.row, self.library, self.edge, self.non, native)
-        self.edge = {}
         self.row["reviewed"] = ["preface", "1"]
         assignments = {"preface": [(self.preface, self.sha[self.preface])], "1": [(self.passage, self.sha[self.passage])]}
+        combined = {"canonical": self.edge[self.passage], "native": finding}
+        self.row["review_sha256"] = queue.review_digest(
+            self.row["reviewed"], assignments, {self.passage: combined, **self.non}, self.row["sha256"])
+        both = queue.expression_progress(self.root, self.row, self.library, self.edge, self.non, native)
+        self.assertEqual(both["admitted"], {"1": [self.passage]})
+        self.assertEqual(both["native_admitted"], {"1": [finding]})
+        with self.assertRaisesRegex(ValueError, "conflicting dispositions"):
+            queue.expression_progress(self.root, self.row, self.library, self.edge,
+                                      {**self.non, self.passage: self.non[self.preface]}, native)
+        with self.assertRaisesRegex(ValueError, "stale unit review"):
+            queue.expression_progress(self.root, self.row, self.library, {}, self.non, native)
+        self.edge = {}
         self.row["review_sha256"] = queue.review_digest(
             self.row["reviewed"], assignments, {**native, **self.non}, self.row["sha256"])
         def evaluate():

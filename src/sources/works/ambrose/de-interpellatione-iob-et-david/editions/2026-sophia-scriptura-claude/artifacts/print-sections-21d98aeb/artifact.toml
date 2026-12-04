@@ -1,0 +1,21 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.ambrose.de-interpellatione-iob-et-david.2026-sophia-scriptura-claude.print-sections-21d98aeb"
+edition_id = "edition.ambrose.de-interpellatione-iob-et-david.2026-sophia-scriptura-claude"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_jurisdiction = "International"
+license = "CC0-1.0"
+rights_basis = "The Sophia Scriptura reading pages identify the translator as Claude (Anthropic AI model, claude-opus-5-5) and dedicate this English text under CC0. https://sophiascriptura.com/about/ The publisher identifies a translation from Latin, checked afterwards against FOTC 65 for private error-checking. This English-only extraction preserves the publisher’s wording."
+source_url = "https://sophiascriptura.com/data/idx/text/ambrose-interpellatione.json"
+provenance = "Sophia Scriptura’s English, arranged to correspond to Schenkl’s 121 printed section boundaries. https://sophiascriptura.com/fathers/ambrose-interpellatione/"
+retrieved = "2026-12-03"
+sha256 = "21d98aeb60aa91758eac622a5550243c72eece0b8cfabcf45e79f3068b3184fe"
+byte_size = 136725
+path = "src/sources/works/ambrose/de-interpellatione-iob-et-david/editions/2026-sophia-scriptura-claude/artifacts/print-sections-21d98aeb/de-interpellatione-english.txt"
+encoding = "utf-8"
+indexable = true
+transformation = "Transfer the displaced clauses across eight section boundaries. Every English word is retained in original order, including the translator’s ellipses at lacunae in the printed Latin."
+derived_from = "artifact.ambrose.de-interpellatione-iob-et-david.2026-sophia-scriptura-claude.publisher-sections-353507ef"

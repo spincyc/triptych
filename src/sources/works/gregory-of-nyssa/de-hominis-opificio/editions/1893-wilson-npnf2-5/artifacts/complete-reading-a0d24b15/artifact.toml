@@ -1,0 +1,20 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.gregory-of-nyssa.de-hominis-opificio.1893-wilson-npnf2-5.complete-reading-a0d24b15"
+edition_id = "edition.gregory-of-nyssa.de-hominis-opificio.1893-wilson-npnf2-5"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The Rev. Henry Austin Wilson’s translation appeared in New York in 1893, as the Cornell title and contents leaves show. The printed English is public domain in the United States."
+source_url = "https://archive.org/details/cu31924096463462/page/386/mode/2up"
+provenance = "The exact previously acquired Wikisource-derived English (artifact.nicene-and-post-nicene-fathers.series-2-volume-5.new-york-1893.gregory-de-hominis-opificio-web-text-b09a66d1, SHA-256 b09a66d11d380f548cad43e6659197d8f99ff487c62404954da9b6856fbdd2cd) was checked against Cornell’s title, printed table, pp. 387–427, CCEL’s independent NPNF volume, and the New Advent rendering as a secondary line control. Cornell’s table names Wilson, and the work closes before On the Soul and the Resurrection."
+retrieved = "2026-12-03"
+sha256 = "a0d24b15bf0974513b1bfc82fca9baaeb781093bc87975196b06ddceb9753def"
+byte_size = 202063
+indexable = true
+encoding = "utf-8"
+rights_jurisdiction = "United States"
+projected_from = ["artifact.gregory-of-nyssa.de-hominis-opificio.2026-migne-reading-room-pg44-greek.complete-reading-3e0fb02e"]
+transformation = "The Greek reading supplies the otherwise absent PG chapter division within Wilson XXIX.1. Remove the Wikisource page locator prefix from original artifact lines 2–281, exclude the editors’ note on line 1, and retain all wording and internal paragraph labels. Split the existing line for XXIX.1 immediately after the two sentences ending “clay figure.” because that is the distinct Migne boundary between XXVIII and XXIX. Do not supply the unprinted “1.” at the start of XXIII."
+path = "src/sources/works/gregory-of-nyssa/de-hominis-opificio/editions/1893-wilson-npnf2-5/artifacts/complete-reading-a0d24b15/wilson-1893.txt"

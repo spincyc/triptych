@@ -1186,7 +1186,8 @@ author = "Gregory of Nyssa"
 title = "De hominis opificio"
 work_id = "work.gregory-of-nyssa.de-hominis-opificio"
 whole = true
-basis = "Description: 'On the Making of Man'; its catena fragment declares constituent_of this volume's edition."
+locator = "Printed pp. 387–427 (Cornell PDF pp. 409–449). The dedication to Peter opens the work, and chapter XXX ends before On the Soul and the Resurrection."
+basis = "The Cornell 1893 contents assign the work to Henry Austin Wilson. The checked print and the complete constituent transcription preserve the dedication, a contents list and thirty chapters."
 
 [[containers.constituents]]
 author = "Gregory of Nyssa"
@@ -66451,6 +66452,22 @@ whole = true
 locator = "Title p. 517 (leaf n587). Main text pp. 519–573 (n589–n643)."
 basis = "Schenkl identifies the separate title. Section 1 begins Lecto prophetico libro; §93 ends et usura perpetua. The colophon appears in the critical apparatus. https://archive.org/details/corpusscriptoru13wiengoog/page/n587/mode/1up https://archive.org/details/corpusscriptoru13wiengoog/page/n643/mode/1up"
 
+[[containers.constituents]]
+author = "Ambrose of Milan"
+title = "De interpellatione Iob et David"
+work_id = "work.ambrose.de-interpellatione-iob-et-david"
+whole = true
+locator = "Title p. 209 (leaf n267); sigla p. 210; books I–IV pp. 211–296 (n269–n354)."
+basis = "Schenkl prints four book titles and consecutive natural sections within each book. Text begins Multas nobis perturbationes and ends in omnia saecula saeculorum. amen. https://archive.org/details/corpusscriptoru13wiengoog/page/n267/mode/1up https://archive.org/details/corpusscriptoru13wiengoog/page/n354/mode/1up"
+
+[[containers.constituents]]
+author = "Ambrose of Milan"
+title = "De Nabuthae"
+work_id = "work.ambrose.de-nabuthae"
+whole = true
+locator = "Title p. 467 (n535). Sections 1–73 on pp. 469–516 (n537–n586). Pages 496–497 appear twice in this copy. Errata on n645."
+basis = "Schenkl prints the treatise between De Helia and De Tobia. The title leaf, final section and errata were checked in this copy. https://archive.org/details/corpusscriptoru13wiengoog/page/n535/mode/1up https://archive.org/details/corpusscriptoru13wiengoog/page/n586/mode/1up https://archive.org/details/corpusscriptoru13wiengoog/page/n645/mode/1up"
+
 [[containers]]
 id = "work.john-chrysostom.in-genesim-nine-sermon-collection"
 manifest_sha256 = "a57988fa3ffb9bebc99b975b25c222cd7e18d76d51e57d0c81801c49d710b536"
@@ -67405,3 +67422,201 @@ author = "Plenary Council of Baltimore (1852)"
 title = "Concilium Plenarium totius Americae Septentrionalis Foederatae, Baltimori habitum anno 1852"
 locator = "bound after the provincial councils from its own title page (PDF p. 313; Baltimore: John Murphy, 1853) and separately paginated: Breve apostolicum 3, Litterae indictionis 5, Acta 7, Decreta 43, Epistola Patrum ad Summum Pontificem 53, Decretum pro synodi confirmatione 56, a decree and two indults 57-59, and two letters of the Prefect of the Congregation de Propaganda Fide 61 and 63"
 basis = "The title page and the 'INDEX ET ORDO RERUM' (PDF p. 377), read on the page images."
+
+[[containers]]
+id = "work.jacques-paul-migne.patrologia-graeca-volume-44"
+manifest_sha256 = "b2e7379c0544dce0369d7dcb36cd9672a458ae3886e17ade754432a316c11e15"
+status = "partial"
+basis = "Two impressions of Migne’s Greek volume, 1858 and 1863, each with printed title and body controls."
+unresolved = "Other constituents of PG 44 remain for separate review."
+
+[[containers.constituents]]
+author = "Gregory of Nyssa"
+title = "De hominis opificio"
+work_id = "work.gregory-of-nyssa.de-hominis-opificio"
+whole = true
+locator = "Greek cols. 125–256. The heading and epigram attributed to Nicetas are on 124–125; the later Faciamus hominem begins at 257."
+basis = "Both impressions and the dedication, all thirty Greek chapters, and the final doxology were checked."
+
+[[containers]]
+id = "work.jacques-paul-migne.patrologia-latina-volume-14"
+manifest_sha256 = "fac6b3b70564b18bc8dc5b04c3f0448990d43600334c8c95e0389d621239a47b"
+status = "partial"
+basis = "The order and boundaries reported for each constituent were checked in the named print copies. The 1845 and 1882 volumes have separate pagination."
+unresolved = "The other works in this collected volume await individual identification and boundary checks."
+
+[[containers.constituents]]
+author = "Ambrose of Milan"
+title = "De Nabuthae"
+work_id = "work.ambrose.de-nabuthae"
+whole = true
+locator = "Paris, 1845, cols. 731–756 (PDF pp. 366–378). Paris, 1882, cols. 765–792 (PDF pp. 383–396)."
+basis = "Each printing opens with the heading for De Nabuthe Jezraelita and ends with accipere mereamur. Both print the Remigius doxology in a note. Each registered segment identifies its own complete-volume facsimile."
+
+[[containers.constituents]]
+author = "Ambrose of Milan"
+title = "De Abraham"
+work_id = "work.ambrose.de-abraham"
+whole = true
+locator = "1845 Paris only; 419B–500A, PDF pp. 210–250 (archive leaves n209–249)."
+basis = "artifact.jacques-paul-migne.patrologia-latina-volume-14.1845-paris.ia-pdf-b7dddf04 (SHA-256 b7dddf04dda771f1b2e56b1863341d5648dacd1785d15812fdd646ed7902260c). Both books and all 187 numbered sections are present. The following printed introduction is separately titled for De Isaac. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_14/page/n209/mode/1up https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_14/page/n249/mode/1up"
+
+[[containers]]
+id = "work.gaudentius-of-brescia.tractatus"
+manifest_sha256 = "f7cb041e8951b415cd0624d7c5e716e6fc9b2f2a5c08bc3423d5e33c0d47c24c"
+status = "resolved"
+basis = "The two Latin impressions of PL 20 and the collated Latin passage records identify the preface to Benivolus and Sermones I–XXI. Sermo XIX ends at col. 993A and XXI at 1002B. The separately headed poem following XXI falls outside this collection."
+
+[[containers.constituents]]
+author = "Gaudentius of Brescia"
+title = "Praefatio ad Benivolum"
+whole = true
+locator = "PL 20, cols. 827–844, facsimile PDF pp. 1–9."
+basis = "Printed bounds and the complete Latin text are registered at passage.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20.praefatio. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_20/page/n415/mode/1up"
+
+[[containers.constituents]]
+author = "Gaudentius of Brescia"
+title = "Sermo I"
+whole = true
+locator = "PL 20, cols. 843–852, facsimile PDF pp. 9–13."
+basis = "Printed bounds and the complete Latin text are registered at passage.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20.1. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_20/page/n423/mode/1up"
+
+[[containers.constituents]]
+author = "Gaudentius of Brescia"
+title = "Sermo II"
+whole = true
+locator = "PL 20, cols. 852–861, facsimile PDF pp. 13–18."
+basis = "Printed bounds and the complete Latin text are registered at passage.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20.2. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_20/page/n427/mode/1up"
+
+[[containers.constituents]]
+author = "Gaudentius of Brescia"
+title = "Sermo III"
+whole = true
+locator = "PL 20, cols. 861–867, facsimile PDF pp. 18–21."
+basis = "Printed bounds and the complete Latin text are registered at passage.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20.3. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_20/page/n432/mode/1up"
+
+[[containers.constituents]]
+author = "Gaudentius of Brescia"
+title = "Sermo IV"
+whole = true
+locator = "PL 20, cols. 867–871, facsimile PDF pp. 21–23."
+basis = "Printed bounds and the complete Latin text are registered at passage.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20.4. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_20/page/n435/mode/1up"
+
+[[containers.constituents]]
+author = "Gaudentius of Brescia"
+title = "Sermo V"
+whole = true
+locator = "PL 20, cols. 871–877, facsimile PDF pp. 23–26."
+basis = "Printed bounds and the complete Latin text are registered at passage.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20.5. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_20/page/n437/mode/1up"
+
+[[containers.constituents]]
+author = "Gaudentius of Brescia"
+title = "Sermo VI"
+whole = true
+locator = "PL 20, cols. 877–881, facsimile PDF pp. 26–28."
+basis = "Printed bounds and the complete Latin text are registered at passage.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20.6. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_20/page/n440/mode/1up"
+
+[[containers.constituents]]
+author = "Gaudentius of Brescia"
+title = "Sermo VII"
+whole = true
+locator = "PL 20, cols. 881–886, facsimile PDF pp. 28–30."
+basis = "Printed bounds and the complete Latin text are registered at passage.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20.7. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_20/page/n442/mode/1up"
+
+[[containers.constituents]]
+author = "Gaudentius of Brescia"
+title = "Sermo VIII"
+whole = true
+locator = "PL 20, cols. 886–898, facsimile PDF pp. 30–36."
+basis = "Printed bounds and the complete Latin text are registered at passage.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20.8. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_20/page/n444/mode/1up"
+
+[[containers.constituents]]
+author = "Gaudentius of Brescia"
+title = "Sermo IX"
+whole = true
+locator = "PL 20, cols. 898–912, facsimile PDF pp. 36–43."
+basis = "Printed bounds and the complete Latin text are registered at passage.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20.9. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_20/page/n450/mode/1up"
+
+[[containers.constituents]]
+author = "Gaudentius of Brescia"
+title = "Sermo X"
+whole = true
+locator = "PL 20, cols. 912–920, facsimile PDF pp. 43–47."
+basis = "Printed bounds and the complete Latin text are registered at passage.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20.10. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_20/page/n457/mode/1up"
+
+[[containers.constituents]]
+author = "Gaudentius of Brescia"
+title = "Sermo XI"
+whole = true
+locator = "PL 20, cols. 920–927, facsimile PDF pp. 47–51."
+basis = "Printed bounds and the complete Latin text are registered at passage.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20.11. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_20/page/n461/mode/1up"
+
+[[containers.constituents]]
+author = "Gaudentius of Brescia"
+title = "Sermo XII"
+whole = true
+locator = "PL 20, cols. 928–932, facsimile PDF pp. 51–53."
+basis = "Printed bounds and the complete Latin text are registered at passage.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20.12. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_20/page/n465/mode/1up"
+
+[[containers.constituents]]
+author = "Gaudentius of Brescia"
+title = "Sermo XIII"
+whole = true
+locator = "PL 20, cols. 933–943, facsimile PDF pp. 54–59."
+basis = "Printed bounds and the complete Latin text are registered at passage.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20.13. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_20/page/n468/mode/1up"
+
+[[containers.constituents]]
+author = "Gaudentius of Brescia"
+title = "Sermo XIV"
+whole = true
+locator = "PL 20, cols. 943–948, facsimile PDF pp. 59–61."
+basis = "Printed bounds and the complete Latin text are registered at passage.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20.14. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_20/page/n473/mode/1up"
+
+[[containers.constituents]]
+author = "Gaudentius of Brescia"
+title = "Sermo XV"
+whole = true
+locator = "PL 20, cols. 948–955, facsimile PDF pp. 61–65."
+basis = "Printed bounds and the complete Latin text are registered at passage.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20.15. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_20/page/n475/mode/1up"
+
+[[containers.constituents]]
+author = "Gaudentius of Brescia"
+title = "Sermo XVI"
+whole = true
+locator = "PL 20, cols. 955–959, facsimile PDF pp. 65–67."
+basis = "Printed bounds and the complete Latin text are registered at passage.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20.16. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_20/page/n479/mode/1up"
+
+[[containers.constituents]]
+author = "Gaudentius of Brescia"
+title = "Sermo XVII"
+whole = true
+locator = "PL 20, cols. 959–971, facsimile PDF pp. 67–73."
+basis = "Printed bounds and the complete Latin text are registered at passage.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20.17. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_20/page/n481/mode/1up"
+
+[[containers.constituents]]
+author = "Gaudentius of Brescia"
+title = "Sermo XVIII"
+whole = true
+locator = "PL 20, cols. 971–981, facsimile PDF pp. 73–78."
+basis = "Printed bounds and the complete Latin text are registered at passage.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20.18. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_20/page/n487/mode/1up"
+
+[[containers.constituents]]
+author = "Gaudentius of Brescia"
+title = "Sermo XIX"
+whole = true
+locator = "PL 20, cols. 981–993, facsimile PDF pp. 78–84."
+basis = "Printed bounds and the complete Latin text are registered at passage.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20.19. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_20/page/n492/mode/1up"
+
+[[containers.constituents]]
+author = "Gaudentius of Brescia"
+title = "Sermo XX"
+whole = true
+locator = "PL 20, cols. 993–997, facsimile PDF pp. 84–86."
+basis = "Printed bounds and the complete Latin text are registered at passage.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20.20. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_20/page/n498/mode/1up"
+
+[[containers.constituents]]
+author = "Gaudentius of Brescia"
+title = "Sermo XXI"
+whole = true
+locator = "PL 20, cols. 997–1002, facsimile PDF pp. 86–88."
+basis = "Printed bounds and the complete Latin text are registered at passage.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20.21. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_20/page/n500/mode/1up"

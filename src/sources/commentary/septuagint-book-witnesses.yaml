@@ -11,6 +11,187 @@ schema: 1
 fragment_register: src/sources/commentary/fragment-loci.yaml
 harvest_register: src/sources/commentary/book-commentary-audit.yaml
 witnesses:
+  gaudentius-tractatus-latin:
+    work_id: work.gaudentius-of-brescia.tractatus
+    edition_id: edition.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20
+    artifact_id: artifact.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20.collated-latin-fd81c9d6
+    author: Gaudentius of Brescia
+    title: Tractatus vel sermones qui exstant
+    edition: Open Greek and Latin, University of Leipzig PL 20, print-collated
+    language: la
+    url: https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_20/page/n435/mode/1up
+    rights: CC BY-SA 4.0, Leipzig, Digital Divide Data and Sophia Scriptura. https://creativecommons.org/licenses/by-sa/4.0/
+    tradition: Latin preaching with Old Latin biblical readings, including Greek Proverbs 6:8b in letter XIX.
+  gaudentius-tractatus-english:
+    work_id: work.gaudentius-of-brescia.tractatus
+    edition_id: edition.gaudentius-of-brescia.tractatus.2026-sophia-scriptura-claude
+    artifact_id: artifact.gaudentius-of-brescia.tractatus.2026-sophia-scriptura-claude.published-english-0661085a
+    author: Gaudentius of Brescia
+    title: Tractatus vel sermones qui exstant
+    edition: Sophia Scriptura, Tractates
+    language: en
+    url: https://sophiascriptura.com/fathers/gaudentius-tractatus/3/#p-4
+    rights: CC0, Sophia Scriptura. https://sophiascriptura.com/about/
+    tradition: Claude English from the Migne-derived Latin. The English has omissions in I and XIX.
+  ambrose-abraham-migne-1845:
+    work_id: work.ambrose.de-abraham
+    edition_id: edition.ambrose.de-abraham.1845-migne-pl-14
+    artifact_id: artifact.ambrose.de-abraham.1845-migne-pl-14.running-text-74df8cd1
+    author: Ambrose of Milan
+    title: De Abraham
+    edition: Migne, 1845, PL 14, cols. 419B–500A
+    language: la
+    url: https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_14/page/n213/mode/1up
+    rights: Public domain. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_14
+    tradition: Ambrose’s Old Latin and Greek-informed scriptural readings in the 1845 Migne printing.
+  ambrose-abraham-hcf-schenkl:
+    work_id: work.ambrose.de-abraham
+    edition_id: edition.ambrose.de-abraham.2026-historical-christian-faith-schenkl
+    artifact_id: artifact.ambrose.de-abraham.2026-historical-christian-faith-schenkl.running-text-e1981958
+    author: Ambrose of Milan
+    title: De Abraham
+    edition: Historical Christian Faith, 2026 Schenkl-based public-domain edition
+    language: en
+    url: https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/6b755a2d17e0a935177b4291bc69d7e9a895e334/Ambrose%20of%20Milan/On%20Abraham.html
+    rights: Public domain. https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/6b755a2d17e0a935177b4291bc69d7e9a895e334/Ambrose%20of%20Milan/On%20Abraham.html
+    tradition: The publisher describes the translation as based on Schenkl, CSEL 32.1, with its marked gaps.
+  ambrose-abraham-hcf-chatgpt:
+    work_id: work.ambrose.de-abraham
+    edition_id: edition.ambrose.de-abraham.2024-historical-christian-faith-chatgpt
+    artifact_id: artifact.ambrose.de-abraham.2024-historical-christian-faith-chatgpt.running-text-5b8cd979
+    author: Ambrose of Milan
+    title: De Abraham
+    edition: Historical Christian Faith, archived 2024 ChatGPT translation from Migne
+    language: en
+    url: https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/4981c707c301134f9fe6a0d0e8431dea640fd731/Ambrose%20of%20Milan/On%20Abraham.html
+    rights: Public domain. https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/4981c707c301134f9fe6a0d0e8431dea640fd731/Ambrose%20of%20Milan/On%20Abraham.html
+    tradition: Archived machine translation based on Migne. Several units are incomplete or partly untranslated.
+  naboth-2014-leipzig-schenkl:
+    work_id: work.ambrose.de-nabuthae
+    edition_id: edition.ambrose.de-nabuthae.2014-leipzig-schenkl
+    artifact_id: artifact.ambrose.de-nabuthae.2014-leipzig-schenkl.sections-1-73-c027b809
+    author: Ambrose of Milan
+    title: De Nabuthae
+    edition: Schenkl’s Latin in CSEL 32.2, Leipzig digital edition.
+    language: la
+    url: https://archive.org/details/corpusscriptoru13wiengoog/page/n540/mode/1up
+    rights: CC BY-SA 4.0, University of Leipzig and contributors.
+    tradition: Latin checked against the Schenkl print and errata.
+  naboth-1927-mcguire:
+    work_id: work.ambrose.de-nabuthae
+    edition_id: edition.ambrose.de-nabuthae.1927-mcguire
+    artifact_id: artifact.ambrose.de-nabuthae.1927-mcguire.sections-1-73-4bf1e0b6
+    author: Ambrose of Milan
+    title: De Nabuthae
+    edition: On Naboth, translated by Martin R. P. McGuire (1927).
+    language: en
+    url: https://archive.org/details/sambrosiidenabut00ambr/page/n74/mode/1up
+    rights: Public domain in the United States.
+    tradition: English printed opposite the Latin, with McGuire’s independent commentary in the same volume.
+  naboth-2026-sophia-scriptura-claude:
+    work_id: work.ambrose.de-nabuthae
+    edition_id: edition.ambrose.de-nabuthae.2026-sophia-scriptura-claude
+    artifact_id: artifact.ambrose.de-nabuthae.2026-sophia-scriptura-claude.sections-1-73-14edfb80
+    author: Ambrose of Milan
+    title: De Nabuthae
+    edition: On Naboth, Sophia Scriptura edition.
+    language: en
+    url: https://sophiascriptura.com/fathers/ambrose-nabuthae/1/#p-6
+    rights: CC0-1.0, Sophia Scriptura.
+    tradition: English translated by Claude (Anthropic AI model, claude-opus-5-5).
+  naboth-2026-hcf-chatgpt:
+    work_id: work.ambrose.de-nabuthae
+    edition_id: edition.ambrose.de-nabuthae.2026-hcf-chatgpt
+    artifact_id: artifact.ambrose.de-nabuthae.2026-hcf-chatgpt.sections-1-73-8736abf2
+    author: Ambrose of Milan
+    title: De Nabuthae
+    edition: On Naboth the Jezreelite, Historical Christian Faith, published in 2024.
+    language: en
+    url: https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/80008de0048b0ba643a81e88b44598e961b244d1/Ambrose%20of%20Milan/On%20Naboth%20the%20Jezreelite.html
+    rights: Historical Christian Faith declares its repository public domain.
+    tradition: English translation by ChatGPT (OpenAI AI model), from Latin following Migne.
+  naboth-2026-hcf-mcguire:
+    work_id: work.ambrose.de-nabuthae
+    edition_id: edition.ambrose.de-nabuthae.2026-hcf-mcguire
+    artifact_id: artifact.ambrose.de-nabuthae.2026-hcf-mcguire.sections-1-73-437dd2fc
+    author: Ambrose of Milan
+    title: De Nabuthae
+    edition: On Naboth the Jezreelite, Historical Christian Faith, 25 November 2026.
+    language: en
+    url: https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/4de6f430fa69d172830a343d5482e17dc740a62a/Ambrose%20of%20Milan/On%20Naboth%20the%20Jezreelite.html
+    rights: Historical Christian Faith declares its repository public domain. McGuire’s print is public domain in the United
+      States.
+    tradition: Edited English transcription of McGuire, retaining four bracketed changes.
+  interpellatione-original:
+    work_id: work.ambrose.de-interpellatione-iob-et-david
+    edition_id: edition.ambrose.de-interpellatione-iob-et-david.2014-leipzig-schenkl-csel-32-2
+    artifact_id: artifact.ambrose.de-interpellatione-iob-et-david.2014-leipzig-schenkl-csel-32-2.print-sections-2a73f947
+    author: Ambrose of Milan
+    title: De interpellatione Iob et David
+    edition: De interpellatione Iob et David. Schenkl, CSEL 32.2, University of Leipzig digital edition
+    language: la
+    url: https://archive.org/details/corpusscriptoru13wiengoog/page/n269/mode/1up
+    rights: CC BY-SA 4.0, University of Leipzig and contributors.
+    tradition: Four Latin books on Job and David in Schenkl’s order. Books III–IV directly interpret the Vulgate-numbered
+      Psalms 72 and 41–42. The author quotes Old Latin and Greek biblical readings.
+  interpellatione-english:
+    work_id: work.ambrose.de-interpellatione-iob-et-david
+    edition_id: edition.ambrose.de-interpellatione-iob-et-david.2026-sophia-scriptura-claude
+    artifact_id: artifact.ambrose.de-interpellatione-iob-et-david.2026-sophia-scriptura-claude.print-sections-21d98aeb
+    author: Ambrose of Milan
+    title: De interpellatione Iob et David
+    edition: On the Complaints of Job and David. Sophia Scriptura published English
+    language: en
+    url: https://sophiascriptura.com/fathers/ambrose-interpellatione/1-1/
+    rights: CC0-1.0, Sophia Scriptura.
+    tradition: English by Claude (Anthropic AI model, claude-opus-5-5), translated from Schenkl’s Latin.
+  gregory-making-man-pg44-greek:
+    work_id: work.gregory-of-nyssa.de-hominis-opificio
+    edition_id: edition.gregory-of-nyssa.de-hominis-opificio.2026-migne-reading-room-pg44-greek
+    artifact_id: artifact.gregory-of-nyssa.de-hominis-opificio.2026-migne-reading-room-pg44-greek.complete-reading-3e0fb02e
+    author: Gregory of Nyssa
+    title: De hominis opificio
+    edition: Gregory’s Greek in PG 44, printed at Paris in 1858 and 1863, chapter XVI.
+    language: grc
+    url: https://www.mignereadingroom.org/PG/44/mt/migne_123/177-182.html#PG44-177
+    rights: The original Greek and the Migne printing are public domain in the United States.
+    tradition: Chapter XVI reads the singular making of humanity and the distinction of male and female in the divine image.
+  gregory-making-man-pg44-english:
+    work_id: work.gregory-of-nyssa.de-hominis-opificio
+    edition_id: edition.gregory-of-nyssa.de-hominis-opificio.2026-migne-reading-room-pg44-english
+    artifact_id: artifact.gregory-of-nyssa.de-hominis-opificio.2026-migne-reading-room-pg44-english.complete-reading-bbca1f2c
+    author: Gregory of Nyssa
+    title: De hominis opificio
+    edition: Migne Reading Room’s provisional Greek-column English, chapter XVI.
+    language: en
+    url: https://www.mignereadingroom.org/PG/44/mt/migne_123/177-182.html#PG44-177
+    rights: © 2026 Ramon Bongiovanni and contributors. CC BY 4.0.
+    tradition: Separate machine-assisted English by Migne Reading Room using Claude (Anthropic), following the Migne Greek
+      columns.
+  gregory-making-man-wilson-1893:
+    work_id: work.gregory-of-nyssa.de-hominis-opificio
+    edition_id: edition.gregory-of-nyssa.de-hominis-opificio.1893-wilson-npnf2-5
+    artifact_id: artifact.gregory-of-nyssa.de-hominis-opificio.1893-wilson-npnf2-5.complete-reading-a0d24b15
+    author: Gregory of Nyssa
+    title: De hominis opificio
+    edition: Henry Austin Wilson, NPNF second series, vol. V (1893), chapter XVI, printed pp. 404–406.
+    language: en
+    url: https://archive.org/details/cu31924096463462/page/404/mode/2up
+    rights: The 1893 Wilson translation is public domain in the United States.
+    tradition: Historical translation following G. H. Forbes with manuscript readings, independently checked in the Cornell
+      copy.
+  gregory-making-man-sophia-english:
+    work_id: work.gregory-of-nyssa.de-hominis-opificio
+    edition_id: edition.gregory-of-nyssa.de-hominis-opificio.2026-sophia-scriptura-claude
+    artifact_id: artifact.gregory-of-nyssa.de-hominis-opificio.2026-sophia-scriptura-claude.english-reading-e84078e2
+    author: Gregory of Nyssa
+    title: De hominis opificio
+    edition: Sophia Scriptura English by Claude (Anthropic AI model, claude-opus-5-5), chapter XVI.
+    language: en
+    url: https://sophiascriptura.com/fathers/gregory-nyssa-hominis-opificio/14/#p-16
+    rights: The publisher dedicates its English to the public domain under CC0 1.0.
+    tradition: Separate translation from the 1863 PG. Chapter XVI is complete in this edition; ten other groups have internal
+      omissions.
   augustine-sophia-questions:
     work_id: work.augustine.quaestiones-in-heptateuchum
     edition_id: edition.augustine.quaestiones-in-heptateuchum.2026-sophia-scriptura-claude
@@ -481,6 +662,45 @@ witnesses:
 books:
   Gen:
     witnesses:
+    - id: ambrose-abraham-migne-1845
+      status: text-inspected
+      locator: I.3.16, Melchizedek and Abraham, PL 14 col. 427
+      url: https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_14/page/n213/mode/1up
+      evidence: Ambrose relates Abraham’s tithe and Melchizedek’s blessing to Psalm 109:4 and Christ’s priesthood.
+    - id: ambrose-abraham-hcf-schenkl
+      status: text-inspected
+      locator: Book I, chapter III, section 16
+      url: https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/6b755a2d17e0a935177b4291bc69d7e9a895e334/Ambrose%20of%20Milan/On%20Abraham.html
+      evidence: Ambrose relates Abraham’s tithe and Melchizedek’s blessing to Psalm 109:4 and Christ’s priesthood.
+    - id: ambrose-abraham-hcf-chatgpt
+      status: text-inspected
+      locator: Book I, chapter III, section 16
+      url: https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/4981c707c301134f9fe6a0d0e8431dea640fd731/Ambrose%20of%20Milan/On%20Abraham.html
+      evidence: Ambrose relates Abraham’s tithe and Melchizedek’s blessing to Psalm 109:4 and Christ’s priesthood.
+    - id: gregory-making-man-pg44-greek
+      status: text-inspected
+      locator: Chapter XVI, Genesis 1:26–27
+      url: https://www.mignereadingroom.org/PG/44/mt/migne_123/177-182.html#PG44-177
+      evidence: The exposition asks how the whole human race is imaged in the singular creation of man and how the distinction
+        of the sexes relates to that image.
+    - id: gregory-making-man-pg44-english
+      status: text-inspected
+      locator: Chapter XVI, Genesis 1:26–27
+      url: https://www.mignereadingroom.org/PG/44/mt/migne_123/177-182.html#PG44-177
+      evidence: The exposition asks how the whole human race is imaged in the singular creation of man and how the distinction
+        of the sexes relates to that image.
+    - id: gregory-making-man-wilson-1893
+      status: text-inspected
+      locator: Chapter XVI, Genesis 1:26–27
+      url: https://archive.org/details/cu31924096463462/page/404/mode/2up
+      evidence: The exposition asks how the whole human race is imaged in the singular creation of man and how the distinction
+        of the sexes relates to that image.
+    - id: gregory-making-man-sophia-english
+      status: text-inspected
+      locator: Chapter XVI, Genesis 1:26–27
+      url: https://sophiascriptura.com/fathers/gregory-nyssa-hominis-opificio/14/#p-16
+      evidence: The exposition asks how the whole human race is imaged in the singular creation of man and how the distinction
+        of the sexes relates to that image.
     - id: ambrose-ioseph-sophia-english
       status: text-inspected
       locator: Section 2
@@ -583,6 +803,16 @@ books:
     held_example: passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.88
   Ex:
     witnesses:
+    - id: gaudentius-tractatus-latin
+      status: text-inspected
+      locator: Tractate IV on Exodus 12:5, PL 20 col. 867
+      url: https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_20/page/n435/mode/1up
+      evidence: The lamb or kid permits Gaudentius to interpret the Lord’s assumption of human flesh from the just and sinners.
+    - id: gaudentius-tractatus-english
+      status: text-inspected
+      locator: Tractate IV on Exodus 12:5, PL 20 col. 867
+      url: https://sophiascriptura.com/fathers/gaudentius-tractatus/3/#p-4
+      evidence: The lamb or kid permits Gaudentius to interpret the Lord’s assumption of human flesh from the just and sinners.
     - id: mysteriis-original
       status: text-inspected
       locator: Chapter III, §12, PL 16 col. 409
@@ -917,6 +1147,36 @@ books:
     held_example: passage.augustine.de-civitate-dei.dods-1871.17.9
   3Kings:
     witnesses:
+    - id: naboth-2014-leipzig-schenkl
+      status: text-inspected
+      locator: Schenkl, CSEL 32.2, chapter 2, corrected §6, printed pp. 472–472
+      url: https://archive.org/details/corpusscriptoru13wiengoog/page/n540/mode/1up
+      evidence: Ambrose quotes the account of Achab seeking Naboth’s vineyard and examines the king’s offer and Naboth’s
+        refusal.
+    - id: naboth-1927-mcguire
+      status: text-inspected
+      locator: McGuire, 1927, chapter 2, §6, printed pp. 51–51 (English on odd pages), beginning on line 5
+      url: https://archive.org/details/sambrosiidenabut00ambr/page/n74/mode/1up
+      evidence: Ambrose quotes the account of Achab seeking Naboth’s vineyard and examines the king’s offer and Naboth’s
+        refusal.
+    - id: naboth-2026-sophia-scriptura-claude
+      status: text-inspected
+      locator: Sophia Scriptura, published §6
+      url: https://sophiascriptura.com/fathers/ambrose-nabuthae/1/#p-6
+      evidence: Ambrose quotes the account of Achab seeking Naboth’s vineyard and examines the king’s offer and Naboth’s
+        refusal.
+    - id: naboth-2026-hcf-chatgpt
+      status: text-inspected
+      locator: Historical Christian Faith, chapter 2, §6
+      url: https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/80008de0048b0ba643a81e88b44598e961b244d1/Ambrose%20of%20Milan/On%20Naboth%20the%20Jezreelite.html
+      evidence: Ambrose quotes the account of Achab seeking Naboth’s vineyard and examines the king’s offer and Naboth’s
+        refusal.
+    - id: naboth-2026-hcf-mcguire
+      status: text-inspected
+      locator: Historical Christian Faith, chapter 2, §6
+      url: https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/4de6f430fa69d172830a343d5482e17dc740a62a/Ambrose%20of%20Milan/On%20Naboth%20the%20Jezreelite.html
+      evidence: Ambrose quotes the account of Achab seeking Naboth’s vineyard and examines the king’s offer and Naboth’s
+        refusal.
     - id: bede-kings-giles-1844
       status: text-inspected
       locator: "Question 11, opening on p. 241, on 3 Kings 6:2 and 2 Paralipomenon 3:4"
@@ -1070,6 +1330,18 @@ books:
     held_example: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.assuerus-regnum
   Job:
     witnesses:
+    - id: interpellatione-original
+      status: text-inspected
+      locator: Book and section 2.2, Schenkl p. 233
+      url: https://archive.org/details/corpusscriptoru13wiengoog/page/n291/mode/1up
+      evidence: Ambrose names Job’s friends and explains their case that suffering indicates wrongdoing. He distinguishes
+        it from the reasoning of Job himself.
+    - id: interpellatione-english
+      status: text-inspected
+      locator: Book and section 2.2
+      url: https://sophiascriptura.com/fathers/ambrose-interpellatione/1-30/#p-2-2
+      evidence: Ambrose names Job’s friends and explains their case that suffering indicates wrongdoing. He distinguishes
+        it from the reasoning of Job himself.
     - id: glossa-irht
       status: text-inspected
       locator: Capitulum 1, interlinear gloss 25_interl1862
@@ -1086,6 +1358,18 @@ books:
         absent in Greek Job.
   Ps:
     witnesses:
+    - id: interpellatione-original
+      status: text-inspected
+      locator: Book and section 3.7, Schenkl p. 252
+      url: https://archive.org/details/corpusscriptoru13wiengoog/page/n310/mode/1up
+      evidence: Ambrose examines alternative Latin readings for reclining at death in Psalm 72:4, testing them against other
+        psalms about death and the sickbed.
+    - id: interpellatione-english
+      status: text-inspected
+      locator: Book and section 3.7
+      url: https://sophiascriptura.com/fathers/ambrose-interpellatione/3-3/#p-3-7
+      evidence: Ambrose examines alternative Latin readings for reclining at death in Psalm 72:4, testing them against other
+        psalms about death and the sickbed.
     - id: glossa-irht
       status: text-inspected
       locator: Psalmus 2, interlinear gloss 26_interl82

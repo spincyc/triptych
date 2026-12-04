@@ -167,8 +167,8 @@ def report(root: Path = _catena.ROOT) -> dict[str, Any]:
         native = {}
         errors.append(f"{_septuagint.NATIVE_FRAGMENTS}: {error}")
     for identifier in native:
-        if identifier not in kinds["passage"] or identifier in mapped or identifier in blocked or identifier in parallels or identifier in reviews:
-            errors.append(f"{identifier}: missing passage or conflicting disposition for native-only Scripture review")
+        if identifier not in kinds["passage"] or identifier in blocked or identifier in parallels or identifier in reviews:
+            errors.append(f"{identifier}: missing passage or conflicting disposition for edition-native Scripture review")
     # The ordinary gate, rather than a weaker local reconstruction, owns edge
     # admission. Report all errors and preserve the inventory on failure.
     try:
@@ -195,10 +195,12 @@ def report(root: Path = _catena.ROOT) -> dict[str, Any]:
         state = "indexed" if edge else "blocked" if identifier in blocked else (
             "parallel" if identifier in parallels else "unindexed")
         if native_review:
-            if (native_review["work_id"] != owner_id or native_review["edition_id"] != edition_id or
+            if (native_review["work_id"] != owner_id or native_review["work_id"] != work_id or
+                    native_review["edition_id"] != edition_id or
                     native_review["passage_sha256"] != by_id[identifier]["sha256"]):
                 errors.append(f"{identifier}: native Scripture review disagrees with source inventory")
-            state = "native-indexed"
+            if not edge:
+                state = "native-indexed"
         if (edge or native_review) and not decision["eligible"]:
             state = "excluded" if decision["status"] == "excluded" else "scope-unreviewed"
         review = reviews.get(identifier)

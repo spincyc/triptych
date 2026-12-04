@@ -165,13 +165,14 @@ def expression_progress(root, row, library, edges, non_exegetical, native_review
         passage_sha = hashlib.sha256(raw).hexdigest()
         if pid in native_reviews:
             finding = native_reviews[pid]
-            if pid in edges or pid in non_exegetical:
-                raise ValueError(f"{pid}: conflicting dispositions for a native-only passage")
+            if pid in non_exegetical:
+                raise ValueError(f"{pid}: conflicting dispositions for an edition-native Scripture passage")
             if (finding["passage_sha256"] != passage_sha or finding["work_id"] != wid
                     or finding["edition_id"] != eid or finding["locus"] != record["locus"]
-                    or "verified" not in record["states"] or not finding["addresses"]):
-                raise ValueError(f"{pid}: stale or foreign native-only Scripture review")
-            evidence[pid] = finding
+                    or "verified" not in record["states"] or not finding["addresses"]
+                    or (pid in edges and edges[pid]["work_id"] != wid)):
+                raise ValueError(f"{pid}: stale or foreign edition-native Scripture review")
+            evidence[pid] = {"canonical": edges[pid], "native": finding} if pid in edges else finding
         elif pid in edges and edges[pid]["work_id"] == wid and "verified" in record["states"]:
             evidence[pid] = edges[pid]
         elif pid not in edges and pid in non_exegetical:
@@ -412,11 +413,35 @@ def report(root=_catena.ROOT, *, book=None, work=None):
         return row
 
     audit = load("book-commentary-audit.yaml")
+    catalogue = list(catalogue_leads(root / BASE / "acquisitions"))
+    booked = {}
+    for lead, _ in catalogue:
+        titles = distinct_strings(lead.get("book_attribution_titles", []), "book_attribution_titles")
+        if titles:
+            record = library["works"].get(lead.get("work_id"), {})
+            registered = {record.get("title"), *record.get("alternate_titles", [])}
+            if lead["author"] != record.get("responsible") or not set(titles) <= registered:
+                raise ValueError(f"{lead['title']}: book attribution lacks a matching registered name")
+        for title in titles:
+            key = (lead["token"], lead["author"], title)
+            if booked.setdefault(key, lead["work_id"]) != lead["work_id"]:
+                raise ValueError(f"{key}: conflicting book attribution identities")
+    unused = set(booked)
     for block in audit["books"]:
         for lead in block["works"]:
+            key = (block["token"], lead["author"], lead["title"])
+            if key in booked:
+                existing, _, _ = names.resolve(lead["author"], lead["title"])
+                if (names.key(lead["author"], lead["title"]) in names.ambiguous
+                        or existing.startswith("work.") and existing != booked[key]):
+                    raise ValueError(f"{key}: attribution conflicts with the reviewed identity")
+                lead = {**lead, "work_id": booked[key]}
+                unused.discard(key)
             b = mark(lead_row(lead), block["token"])
             b["book_attributions"] = b.get("book_attributions", 0) + 1
-    for lead, evidence in catalogue_leads(root / BASE / "acquisitions"):
+    if unused:
+        raise ValueError(f"catalogue names missing from book attributions: {sorted(unused)}")
+    for lead, evidence in catalogue:
         mark(lead_row(lead), lead["token"]).setdefault("catalogue_leads", []).append(evidence)
     for chapter in chapters:
         name, number = chapter["passage"].rsplit(" ", 1)

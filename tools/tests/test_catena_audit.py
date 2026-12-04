@@ -142,6 +142,17 @@ class HeldCorpusAuditTests(unittest.TestCase):
             self.assertEqual(admitted["scripture_applicability"], "direct-commentary")
             self.assertEqual(admitted["native_review"]["addresses"][0]["evidence"], "apparatus")
             self.assertNotIn("extent", admitted)
+            edges["fragments"].append({**edges["fragments"][0], "passage_id": "unmapped",
+                                       "work_id": "container"})
+            mixed = audit.report(self.root)
+            self.assertEqual(mixed["status"], "ok", mixed["errors"])
+            self.assertEqual(mixed["totals"]["native_only_passages"], 0)
+            self.assertEqual(mixed["totals"]["verses_with_fragments"], first["totals"]["verses_with_fragments"])
+            dual = next(p for p in mixed["passages"] if p["passage_id"] == "unmapped")
+            self.assertEqual(dual["index_state"], "indexed")
+            self.assertIn("extent", dual)
+            self.assertIn("native_review", dual)
+            edges["fragments"].pop()
             self.native_reviews.return_value = {}
             edges["fragments"].append({"broken": "edge"})
             broken = audit.report(self.root)
