@@ -2,13 +2,13 @@ migration_ledger_schema = 1
 record_type = "reviewed-source-family-migration-ledger"
 audited_on = "2026-12-03"
 inventory_path = "src/sources/inventories/publications-v1.toml"
-inventory_snapshot = "sha256:161b4e767e54ac4d6285ed2cc8b3153ea59d07897557d6f1f325a564084fed25"
+inventory_snapshot = "sha256:347e2a091328ed08a8209e98ec8b52524bf2b20e046460264019207e06e297ba"
 classification_review_path = "src/sources/inventories/classification-review-v1.toml"
 classification_snapshot = "sha256:c9ab1eb2515e39523e0f2eb7119f3c0424fc2f0f164ff1b77340123133fa6a99"
-canonical_catalog_snapshot = "sha256:ad0b6e7eb30af12b6d91c6a2793a8b2868a7f55a96e2cd1a73f4e2e39bf7709e"
+canonical_catalog_snapshot = "sha256:ab120b5e829ab9bba671dec53081cb7363d0f51739be0b0d9198285968acd48a"
 coverage_granularity = "owner-record-family"
 atomic_citation_coverage = false
-snapshot = "sha256:af5cf842f0b64351410d49d0c629a36a18dba065e8fe3de41e0e434571b643e5"
+snapshot = "sha256:ca90aa3e3a4781ebfb4aafd79f866db7026ddb69df4ec1aa9bc0dd33bc4668a4"
 families = []
 
 [[review_units]]
@@ -493,12 +493,12 @@ review_state = "pending"
 
 [[review_units]]
 owner_id = "liturgy/roman-rite/1962/propers/temporal/54-fourteenth-after-pentecost"
-surface_snapshot = "sha256:267b2108d8397b854b2bfbc184fd92479686255a6ef3633176281a0d30646fcf"
+surface_snapshot = "sha256:162484219c9bf0ce33b41ee0016510dfdc80160679c9730400384a4c3314e332"
 review_state = "pending"
 
 [[review_units]]
 owner_id = "liturgy/roman-rite/1962/propers/temporal/55-fifteenth-after-pentecost"
-surface_snapshot = "sha256:cb6856950caddc1dcd7060316968c5829e058f3ef99afeb43e129a0ee6944fbd"
+surface_snapshot = "sha256:dbb34aea5d31cb630a9559b822edb342e5dc03c4ee6e4d1ec8705cdd2c62bd96"
 review_state = "pending"
 
 [[review_units]]
