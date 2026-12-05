@@ -2,22 +2,22 @@
  "editorial_approval": false,
  "inputs": {
   "families": {
-   "act-history": "5a6cd11c22b7d07563e764ca050742e3217f2e9e23ff82fb949ef16a5102fc29",
+   "act-history": "735a10bf1d606b85954a2299e25ab4be6235f0586fce0591c08c69bc37d9d7c0",
    "bibles": "829b1a21a3dd0e3f44399d926820c48a7b6ed38403f19b0e779238245296dd13",
    "calendar": "1201034fc1dd89379ff14a8963abcf00c5fa113e15a27abf8f6f94efbab0bdc0",
-   "catena": "95e293c5a78a4646a4d1306b860398113730c309af9f4f512205b378177ed1c4",
-   "documents": "8afa2ab35334ad777a542b2d05485653019c123ebcf5092ec223e4c0ef0f7e2e",
+   "catena": "c6322a69df6aaeee492f17da7ec77cb8f36c927e735eaa5f6cdf4ea3c275de7e",
+   "documents": "198d4612594e975c1cfac03ef81fd2cefb3fdba31ca162d6bc8d7aaa8aeae5b8",
    "encyclicals": "13ad862f7978365b226be62ec590168c64be066b480529e3550b03b94ef87542",
-   "ordinary": "31bfd9dceafeea2c656fad54d7d69822ed03b2cd172d256c3863d0d34f1c5d38",
-   "paragraphs": "16c02cee51246ae80e04e0d7c1a8ad485aaf19a5b23628996eb08db94bf1ad2d",
-   "propers": "15fe3f44282411e5dc1777b5fc3bae348c91a7fa53412374845e2f18f045a6a4",
-   "readings": "a8bde98b6110c9c0a6bb29fe5584022c70c1b8f78e71fb3b8416f5cd5324abb1",
+   "ordinary": "a9d59cfd1135c677ce5b00dfda7112b8a00e1eb9196dc131a2574a669e3de71a",
+   "paragraphs": "78144e03d2c24da5acdcc6bb7ed9dfa87730f90cb2a684f6da2ad21381ed12ab",
+   "propers": "4cad816b838e61a8225382b63e2e9aee650d9eafc232b8a38df0edc704da3587",
+   "readings": "687b7a4e65ad281d42b2d82b94ebca60acae74499db07788e1eb9e6dbd857225",
    "rubrics": "3b7895675254fd76c3ce7d92e710ad9548bfd383100d160f5b0fc4f2847a7a41",
-   "sources": "5dc38f19fe76b89f39b7509e15b41610071710140599ed8ca2e758253ca445d7",
-   "web-editions": "d7096458e0fb22982cb58c2a93260d1ec89326c01d5593216b24e555a7c9f072"
+   "sources": "64dcc7ef5f183f9b2c1cf8c435fd126ddafcfe6dd580f8d0866e46cd72a10728",
+   "web-editions": "0e428f19630cd5fa090bbf44333f717cc75452030df0407ab900e9fc7ae4739c"
   },
   "schema": "triptych-browser-product-aggregate-inputs/v1",
-  "sha256": "993648c16f62ef68d06083f0fb883b93d6b0f040824ec449e9a69fa3cc9ae46b"
+  "sha256": "e73424442f4b897d22d43cb76284091f29f9281c0e36aae3c2da4b138b0e5238"
  },
  "products": [
   {
@@ -67,12 +67,12 @@
    "path_set_sha256": "410846e35c045235205d43b4779485537ff1d8c54041679b06f76628bc0575b2"
   },
   {
-   "bytes": 35806877,
-   "count": 588,
+   "bytes": 48341258,
+   "count": 616,
    "files": {
     "structure/act-history/catalogue.json": {
-     "bytes": 10511323,
-     "sha256": "3bfa291186f4418253faa9c1373c4e1914ece3bdfcf6f7b44f4f556edd01a18c"
+     "bytes": 10826595,
+     "sha256": "48ee96d2fded54a1a65a2b0a5dcc364f63e36cf3c8a25b8d4046cf8edf37d47b"
     },
     "structure/act-history/code-of-canon-law.json": {
      "bytes": 64570,
@@ -1135,180 +1135,252 @@
      "sha256": "59a3710f057624d871e680abc0a2706fb24aa9ae08e385a870c1d21f10cf4225"
     },
     "structure/act-history/comparisons/armenian-1642-1823-badarak-anaphora.json": {
-     "bytes": 423690,
-     "sha256": "f31c827cbed205016733f1ba9c612e6b890c6de0edf39c3711adf085537e325c"
+     "bytes": 483365,
+     "sha256": "16735f493c9b0c2139feb9d094ebbfb5bc0ba32c56a43edf241ec44baf7ca75c"
+    },
+    "structure/act-history/comparisons/armenian-1642-to-1677-badarak.json": {
+     "bytes": 484126,
+     "sha256": "f3a7f7a3161b684e2516d06299aea22fa487887208c5922f84859af9fe2730fa"
+    },
+    "structure/act-history/comparisons/armenian-1677-to-1823-badarak.json": {
+     "bytes": 482969,
+     "sha256": "bc9df3723db47a7cec574434e563aa8a61f673690344b3d1f6edb5131644b493"
+    },
+    "structure/act-history/comparisons/bremen-1511-to-roman-1570-canon-missae.json": {
+     "bytes": 502708,
+     "sha256": "9c98be26a27e9a666708a482857635e406ced629682238bcae514543dc5c5188"
     },
     "structure/act-history/comparisons/brightman-1896-greek-basil-chrysostom-anamnesis-oblation.json": {
-     "bytes": 329764,
-     "sha256": "e0135a76ec2079b8ab515cefbfdebe13de49086b8cb4fe96df8ad41944b2ab4e"
+     "bytes": 390159,
+     "sha256": "8d5de0282c4a8d930ad27bf1141d68e8b1ba93c0eb409c8907a8d7d85c2f8018"
     },
     "structure/act-history/comparisons/brightman-1896-greek-basil-chrysostom-invocation-gifts.json": {
-     "bytes": 336834,
-     "sha256": "bf5e82665edcc2cfe58fe660d7f96f3d298f0cf2c0176251b685a171d08f6902"
+     "bytes": 397229,
+     "sha256": "dbeb97cea2bf0cc4ba9b552cd3f533d7316ac37cea87dcc585b032465f84b6d0"
     },
     "structure/act-history/comparisons/brightman-1896-greek-basil-james-anamnesis-oblation.json": {
-     "bytes": 338329,
-     "sha256": "c92d7652995773aa465b59af214cb327441778d9a49b606e81a51edf35526ab8"
+     "bytes": 397042,
+     "sha256": "a1f63b099cfd96ff197e36123a23b317046835f5606ac61780e46c4fbb86962a"
     },
     "structure/act-history/comparisons/brightman-1896-greek-basil-james-invocation-gifts.json": {
-     "bytes": 343541,
-     "sha256": "8f463e250b857c1e06200275f97d9cda25ea80ad9659dd97fc401c52b6cce3d5"
+     "bytes": 402254,
+     "sha256": "6c4c49beec32d14825ab09a75c94dcae4cf1dc783482b50c0f7e68aad9624755"
     },
     "structure/act-history/comparisons/brightman-1896-greek-chrysostom-james-anamnesis-oblation.json": {
-     "bytes": 337582,
-     "sha256": "f7781a661515f712334d279fcedc753d6664c032872cb1fdd9f07b1e18b86018"
+     "bytes": 397977,
+     "sha256": "c3bb4991b6c2a19281a6e89af04b784f7fa88de8cfc1e793bb619565e7d7ccf2"
     },
     "structure/act-history/comparisons/brightman-1896-greek-chrysostom-james-invocation-gifts.json": {
-     "bytes": 338877,
-     "sha256": "2344cad01cbd79abc06111c774a583045c374155962b4ce9f86d4425631dc042"
+     "bytes": 399272,
+     "sha256": "3887956b38ab5ee4a51161f92354b16363fc4ddc8445926877b55e4f9d5e3a5e"
+    },
+    "structure/act-history/comparisons/byzantine-1738-to-1754-chrysostom.json": {
+     "bytes": 556762,
+     "sha256": "3f34776b9c1eecf6dfe3062ef6ed69bfc66047fa1999855c023aac86687ca370"
     },
     "structure/act-history/comparisons/byzantine-1754-1873-chrysostom-anaphora.json": {
-     "bytes": 511275,
-     "sha256": "dd5fac11db092cc3aa619e5532e9eab47513ca5c0e1c7dff7e813a71ee292b62"
+     "bytes": 570950,
+     "sha256": "c3d4d0b1efdce1a62974dd34a06a4182c1a9404591c3ad510f41092d3d629e96"
+    },
+    "structure/act-history/comparisons/byzantine-barberini-to-1738-chrysostom.json": {
+     "bytes": 546373,
+     "sha256": "f2e3ac455c46e938aab89e72a6bd0733d124b81b43432dfe33df4ead121a79c1"
+    },
+    "structure/act-history/comparisons/byzantine-barberini-to-1873-chrysostom.json": {
+     "bytes": 553959,
+     "sha256": "c5cf065f15b8f74b282def14cac89ca8284ca8d61a9fd1e8f0fcc7bf3886abc4"
     },
     "structure/act-history/comparisons/carmelite-1574-1621-october-05-calendar.json": {
-     "bytes": 310353,
-     "sha256": "fe1052ddcf0818f904b972ace0e312570d7a89d71765e256cc960a943fa73585"
+     "bytes": 370028,
+     "sha256": "1677415a5c35e1fc99c4d8ee3a33d03f5ac27f34fb3c36032d755826f7f4647d"
     },
     "structure/act-history/comparisons/chaldean-1767-to-1901-addai-mari.json": {
-     "bytes": 382464,
-     "sha256": "2f2b92097fe3b622f70110eaf0baf956d9bf68af5ff7e32299cf004ed154b3ee"
+     "bytes": 442139,
+     "sha256": "388b09520df793e637008a00fb8f76125c3a15e4d9a617d9e2742b5470a226ba"
     },
     "structure/act-history/comparisons/chaldean-1767-to-syro-malabar-1906-addai-mari.json": {
-     "bytes": 383162,
-     "sha256": "7c2a5151b9671f808c432950869c4bfb365247fa4a9510e2d80467b51c7b1fed"
+     "bytes": 442837,
+     "sha256": "f37b4994a27f82b2c4578c0caa01703c3361a68a03f8e9cf7e5657da237d311a"
     },
     "structure/act-history/comparisons/chaldean-1901-to-syro-malabar-1906-addai-mari.json": {
-     "bytes": 388078,
-     "sha256": "d3f9960a556de355a9bed033888b5ae0e3562645a090230b5c4cb5cb0d6d222b"
+     "bytes": 447753,
+     "sha256": "eb8369059512d1ada8492647ed0df1bcee8777b934c21b8011c4f96bdca9910b"
     },
     "structure/act-history/comparisons/cistercian-1606-1657-canon-constituents.json": {
-     "bytes": 802328,
-     "sha256": "49c145a53286cc319338fad9c340467b136bd922a470451fd15ea3973b7801ff"
+     "bytes": 862003,
+     "sha256": "048a9706e35b0ba92075f056814aa39a371b6ab9f29dbebdf66cff68ddfcce1a"
     },
     "structure/act-history/comparisons/cistercian-1606-1657-confiteor.json": {
-     "bytes": 385203,
-     "sha256": "c3bb445af7c3f3d9f37d1fc9cc4425290b0db88d043151f119f436e40733d799"
+     "bytes": 444878,
+     "sha256": "0d5272dd79749f500932d46a4698cd0e52d70e7e4f96f5981d321e2221c9a4df"
     },
     "structure/act-history/comparisons/cistercian-1606-1657-offertory-constituents.json": {
-     "bytes": 476762,
-     "sha256": "4f56ebdd70fcdfa61021047f1c05698d0c6cb2e2adf282b7e9af2a2450090eeb"
+     "bytes": 536437,
+     "sha256": "b0c4906493330da72a9a928fd37727c7376feec89bfa37deccdcf23d70025f1e"
     },
     "structure/act-history/comparisons/cistercian-1606-1657-orate-response.json": {
-     "bytes": 386619,
-     "sha256": "56a3b6e07892f2899446cd5d4130d805ff2c78e241d821b097dac27d7b42e78b"
+     "bytes": 446294,
+     "sha256": "fd4f8d38a65c402f6691486d3dc855aeb6e6dac69a0c7a44fa98318b6eaa4f28"
     },
     "structure/act-history/comparisons/cistercian-1606-1657-pater-noster-first-chant.json": {
-     "bytes": 438867,
-     "sha256": "1f45552e1f7b09ad92dfa868a40a5eac2b0b1a7f788b47433901f82bb5c83bbe"
+     "bytes": 498542,
+     "sha256": "03ee00f18ba25cb3b79e4a27ce6747dbf43b130bbc307e6ec74e981e9654d539"
     },
     "structure/act-history/comparisons/cistercian-1606-1657-suscipe-trinitas.json": {
-     "bytes": 387644,
-     "sha256": "46d8c8ae3ba0c20f0c88788ca933e88f7bf9b1529562da93b33f151212ceaf45"
+     "bytes": 447319,
+     "sha256": "35a52e803f25e682ad92edb000def62c53d739793016f85f0dcd9ce62c0c9d14"
     },
     "structure/act-history/comparisons/dominican-1550-1604-suscepimus-collect.json": {
-     "bytes": 309971,
-     "sha256": "63edcf8c03dd38546c230aced0188c6c9a8f4509047c4aed4774b5bd3f0ba028"
+     "bytes": 371867,
+     "sha256": "4f75f07ad266585e52d282bb8aaa600f4b1fe2159b1c095a8a56ab23bd3e44d4"
+    },
+    "structure/act-history/comparisons/dominican-1550-to-1553-canon.json": {
+     "bytes": 480287,
+     "sha256": "802e8e9386770a1a6b13d5f534bd157eb20a8955e63c4e35d76248c1bce68292"
+    },
+    "structure/act-history/comparisons/dominican-1553-to-1603-canon.json": {
+     "bytes": 483763,
+     "sha256": "05d3fc5384567974f194f43a14cd9b38a13e8a768c19e494c903fa1fefa79548"
+    },
+    "structure/act-history/comparisons/dominican-1603-to-1604-canon.json": {
+     "bytes": 487403,
+     "sha256": "38c159aff8669f4c517e7b257e28ce55091f79acbcc316eb1b23c1f0ca14cbf4"
+    },
+    "structure/act-history/comparisons/gilbertine-1921-to-roman-1570-canon-missae.json": {
+     "bytes": 492603,
+     "sha256": "3c3f9fe5e732c2960bed56eab1b66b6ab507fffec4abdbe55f0eeda070d7b1eb"
+    },
+    "structure/act-history/comparisons/gilbertine-1921-to-stowe-canon-missae.json": {
+     "bytes": 499599,
+     "sha256": "a93ce3faf9a7098287aec742ffd7057c5a7349bf98bbda43b262df7aa56042bb"
     },
     "structure/act-history/comparisons/gregorian-hadrianum-to-roman-1570-canon-missae.json": {
-     "bytes": 436326,
-     "sha256": "c115f9fbcdd4584361e206c138e90e8a2b81b34dfa4f6a905eb50ac49cf6e3ae"
+     "bytes": 493450,
+     "sha256": "a43ac665df2bdae9e47138d732f64def1780765e0e4bf6b0614f76d4863c7fcf"
+    },
+    "structure/act-history/comparisons/liege-1499-to-paris-1481-canon-missae.json": {
+     "bytes": 495814,
+     "sha256": "81cd52601592c73ce3a4211875f7b6d76a2daf7488a8531364e520218bf04023"
+    },
+    "structure/act-history/comparisons/liege-1499-to-roman-1570-canon-missae.json": {
+     "bytes": 502942,
+     "sha256": "7f87edfdbe047dbf7f360337985e7b32bf10aa999a5c4e89988c4ddf6b06c253"
     },
     "structure/act-history/comparisons/maronite-1594-to-1908-twelve-apostles.json": {
-     "bytes": 330156,
-     "sha256": "22803851fed8bb0ecd9fcb31dbd8b1e67a2abc0dbb8704e21e6e84ce217954dd"
+     "bytes": 389831,
+     "sha256": "f6528cc834ea8715b4b0f7a9b9c807b6b813c3c904df1180a8ea83cf82b7d7d1"
     },
     "structure/act-history/comparisons/mozarabic-1500-1755-benedictio-panis.json": {
-     "bytes": 344147,
-     "sha256": "12b96dc40c6847f32bf8815b77132001f21e062faef79c711da83bd66e7442b3"
+     "bytes": 405863,
+     "sha256": "1e995f7f18aad5334f828e553a7c26ac2675eddaa30343b290882e102a646532"
     },
     "structure/act-history/comparisons/mozarabic-1500-1804-benedictio-panis.json": {
-     "bytes": 343153,
-     "sha256": "0e40b6304edcd76a48dba4cad8f461294b07c6d00d7b81c21f90683edfd98ad8"
+     "bytes": 406830,
+     "sha256": "b18723017cb866d5ff54a35e8adb9e8218a4a130bdf39608f65e76500e73a255"
+    },
+    "structure/act-history/comparisons/mozarabic-1500-to-1755-ordo-missae.json": {
+     "bytes": 501261,
+     "sha256": "20a1c3e958bdfa9566fea9580fadecd7884edba4af204082765fb27366a862ec"
     },
     "structure/act-history/comparisons/mozarabic-1755-1804-benedictio-panis.json": {
-     "bytes": 341783,
-     "sha256": "4e25f4cd42bc83fc85a55a0fba409891990f9e3ceab7f0c223718588249c3ffb"
+     "bytes": 403419,
+     "sha256": "0808653eb414e5be08e43e6c8aa67ae0f73fed94b60d8c1fe12b3d16c28bff43"
+    },
+    "structure/act-history/comparisons/mozarabic-1755-to-1804-ordo-missae.json": {
+     "bytes": 501174,
+     "sha256": "2cd5d1d9f30aa878f8ff3cfb51400c9bb3c45b5a40df74f566a6662819b0c150"
     },
     "structure/act-history/comparisons/paris-1481-to-roman-1570-canon-missae.json": {
-     "bytes": 445756,
-     "sha256": "2e8f08c8f41107e03ad0d8f42fb83f9a62e5491f5a66ff6b7a05f4fe162d14da"
+     "bytes": 502880,
+     "sha256": "18153cf7c24c4b0a9a64565ddeec8c2124cccef369d42faf8d82aecaf14ad5e8"
     },
     "structure/act-history/comparisons/paris-1481-to-tarazona-1500-canon-missae.json": {
-     "bytes": 427988,
-     "sha256": "713e025303a93e987b483d64bf3c3733922f4e260628ca188c55754a5509efae"
+     "bytes": 487663,
+     "sha256": "5f8152fcaff360f68f83bd8eddc9e0f4144574a22b20383e92f57d78836ba332"
+    },
+    "structure/act-history/comparisons/roman-1570-to-1604-canon-missae.json": {
+     "bytes": 516819,
+     "sha256": "fe2a8a6f405abe5e48a92bfb00d1ff4db0e67aaf66df7ae19297ce1b1614eee7"
+    },
+    "structure/act-history/comparisons/roman-1604-to-1635-canon-missae.json": {
+     "bytes": 520380,
+     "sha256": "f4e0dfd519d09bfeb16398c704dd8cddd8478eaacb93c197a0d1dc017bc8268e"
     },
     "structure/act-history/comparisons/roman-canon-memento-wilson-r-and-cummiskey-1861.json": {
-     "bytes": 344414,
-     "sha256": "2ceb7a79b38be32b10a9d0f68121881dc0fa446417c07501ee64dcd3752682b6"
+     "bytes": 404089,
+     "sha256": "5b059f9b673abf68b38bf9355adcdbc531513c915472c89e2f19ff36df73cd61"
     },
     "structure/act-history/comparisons/roman-hanc-igitur-gelasian-and-cummiskey-1861.json": {
-     "bytes": 353094,
-     "sha256": "119315115ec9b94bca6c3c17d7dd7e356bbb0786ef0c6f18b5fcfd2e0d9c323d"
+     "bytes": 412769,
+     "sha256": "6b88c5afb178359b38c652b9a5387a75cd68a40bfe1c4b841acc2ead4b68820a"
     },
     "structure/act-history/comparisons/roman-hanc-igitur-gelasian-and-stowe.json": {
-     "bytes": 329805,
-     "sha256": "bf3340e599a1f223ec0eccd39760b7bca69196ca36d5781004b8018c1c2d9796"
+     "bytes": 389480,
+     "sha256": "70c3ce5577e21f77aa02e996f6d523b51c7374a3e390bb397c7fa751a6200804"
     },
     "structure/act-history/comparisons/roman-hanc-igitur-gregorian-and-cummiskey-1861.json": {
-     "bytes": 347465,
-     "sha256": "703d4494d6d5c3915751779465d424f6fce35287c9969428b487306809dfb7de"
+     "bytes": 407140,
+     "sha256": "6d26548c29e2acf02eb459265e35b0d90b5913bfe92b781a960dd2d368f76a94"
     },
     "structure/act-history/comparisons/roman-hanc-igitur-gregorian-and-gelasian.json": {
-     "bytes": 319903,
-     "sha256": "7b4ba36373e9b791eefe08a8ba4ce789c4204d66d69a7f28205f2a6eb04cdccb"
+     "bytes": 379578,
+     "sha256": "dad1ba16eaf5d30bb653c6b32b5e4a6a0f65101c8d2f6ab49fced7de34c31a25"
     },
     "structure/act-history/comparisons/roman-hanc-igitur-gregorian-and-stowe.json": {
-     "bytes": 323986,
-     "sha256": "ea742bab0596ca8310d7eb476c1919f176d99343bc3c070b6d450db8c00a59e5"
+     "bytes": 383661,
+     "sha256": "5e90e523a51ceaf982ee661c52beffc3698e8ad19e6bd0db1746b418236cc106"
     },
     "structure/act-history/comparisons/roman-hanc-igitur-stowe-and-cummiskey-1861.json": {
-     "bytes": 357318,
-     "sha256": "cad6aa33ca68a74523c3751340faa2e5daab19fd6279a7042ca7fa8885d5dace"
+     "bytes": 416993,
+     "sha256": "7f3b148b311ec61daa82c3d62716df464a1efc0b19e7a01920242df5e0c3be6f"
     },
     "structure/act-history/comparisons/roman-quam-oblationem-gelasian-and-cummiskey-1861.json": {
-     "bytes": 352691,
-     "sha256": "d7613b2041e2e55e1dc1b8691c1fa1e78e9da426fad69f297a1af56cf7edc344"
+     "bytes": 412366,
+     "sha256": "e59aa64b549b460b19f783218b1d7e24a689627c071529e8326c3ec48e9e7f2d"
     },
     "structure/act-history/comparisons/roman-quam-oblationem-gelasian-and-stowe.json": {
-     "bytes": 325978,
-     "sha256": "387a7ab754f70b5841128fb2ca658a7824ed6e7cc3b54265623690210a94399a"
+     "bytes": 385653,
+     "sha256": "e6d4e74c6ea74834a5297987b260b4b426902a8eea6afd3b1bef7c5dd55adb4d"
     },
     "structure/act-history/comparisons/roman-quam-oblationem-gregorian-and-cummiskey-1861.json": {
-     "bytes": 347637,
-     "sha256": "5332f4ed9286d8905e19b5372729b5030f180e5ecd7154e0de804395bcb2dab9"
+     "bytes": 407312,
+     "sha256": "7d1ba78774843dbe5a3e769e5f76f2dc1c2970a831fb8aac1ecdb35a013ecfad"
     },
     "structure/act-history/comparisons/roman-quam-oblationem-gregorian-and-gelasian.json": {
-     "bytes": 320204,
-     "sha256": "f7ab3838fd6c46925708b5b16638058b23940ca46264ae16c1c9bb9f5b4e0984"
+     "bytes": 379879,
+     "sha256": "8606e5751cdbac85ccd57e2cd2d86d0d729c4e3b119935cde65b006967467a10"
     },
     "structure/act-history/comparisons/roman-quam-oblationem-gregorian-and-stowe.json": {
-     "bytes": 320766,
-     "sha256": "51a74510f8408652be18caf3acfb24f9aeefbc5b6856445c1a92c3725b183a2f"
+     "bytes": 380441,
+     "sha256": "6509c54d7d99ac7141726947460c2cd3c68dd74980f8a8c76045a6b6780e044e"
     },
     "structure/act-history/comparisons/roman-quam-oblationem-stowe-and-cummiskey-1861.json": {
-     "bytes": 353362,
-     "sha256": "6d2f09d844c03dddbc159a95069f6baef7bec91f2393f7a0dc8f22c5a994e779"
+     "bytes": 413037,
+     "sha256": "3fb0ed7d376c06b887ed2f38d212647404b2a4ebfc86f96acbe663296ef0c679"
     },
     "structure/act-history/comparisons/roman-sanctus-stowe-and-cummiskey-1861.json": {
-     "bytes": 354046,
-     "sha256": "02afcd3d959770317e81d13272760269f62ff9bd6cea432f9617ab986187e38f"
+     "bytes": 413721,
+     "sha256": "b4e064786d6e11aa29154883727fe9f30a634c00d4d2a8aa80f2c299eda31a1f"
     },
     "structure/act-history/comparisons/stowe-missal-to-roman-1570-canon-missae.json": {
-     "bytes": 459957,
-     "sha256": "612acb16646d6650fb474c90713613eeaf6fe4e45ec8465463b1a7da3d917f1e"
+     "bytes": 517081,
+     "sha256": "c323f8fc4ed5bc0a18d5dd54f0ed11cba7fb9011727e88bb88d0d0372cc06bee"
     },
     "structure/act-history/comparisons/syriac-1843-to-1922-st-james.json": {
-     "bytes": 377609,
-     "sha256": "e3ba52a4fde8acd9a0aeeb8bfce9e6e3c9dea6a2168d9b26ba385921d3b1ee53"
+     "bytes": 437365,
+     "sha256": "40c92477ade12a80d548178c3ed9c2f40b113f011d7da4d709ce4379aad032a1"
+    },
+    "structure/act-history/comparisons/syriac-1881-to-1905-diaconicon-qurbono.json": {
+     "bytes": 509349,
+     "sha256": "712a5afb8db27b9d9c741cf7e7c26059eaffe3928c6ec9235eafa1823b496483"
     },
     "structure/act-history/comparisons/tarazona-1500-to-roman-1570-canon-missae.json": {
-     "bytes": 437822,
-     "sha256": "480e4a4912abe158e2352f3233e3c53741771caef52082bf5dfc3da642342960"
+     "bytes": 494898,
+     "sha256": "f0398cf1a362a6204e195a9458a463a52f285fd780ffa4737139b51d4a62efda"
     },
     "structure/act-history/edition-cross-references.json": {
-     "bytes": 61906,
-     "sha256": "41e02c5bf98aef7332dfb1a5383f001ab96dcfb32d97f9883ce2f6c80d959583"
+     "bytes": 68205,
+     "sha256": "b6bfd881e48c10ba16654c86de4cadabc64a0ab93fcb3518d2fe09ace0fddff7"
     },
     "structure/act-history/index.json": {
      "bytes": 337,
@@ -2014,9 +2086,21 @@
      "bytes": 26912,
      "sha256": "259d4707189d7c181cac655f31dfe87a7cee449d20bd2ed4097f4ba4f80c19aa"
     },
+    "structure/act-history/native-texts/armenian-1677-badarak-anaphora.json": {
+     "bytes": 25863,
+     "sha256": "e31fed407f10ac4f9e6f2c7fd42bb0190e2d3cdf30b25b7cc6d3fd2883caee1a"
+    },
     "structure/act-history/native-texts/armenian-1823-badarak-anaphora.json": {
      "bytes": 26385,
      "sha256": "5608ac475b90394349d03ded26f479561b50f66e65425b6ae65860353e2a2ce2"
+    },
+    "structure/act-history/native-texts/bremen-1511-canon-missae.json": {
+     "bytes": 34090,
+     "sha256": "f937a29368a0b5d62e39b11f0df556f82b51f46e5ae2b29f65f8cfb68d4ece74"
+    },
+    "structure/act-history/native-texts/byzantine-1738-chrysostom-anaphora.json": {
+     "bytes": 36961,
+     "sha256": "32b9ae2e8c3ab74b93656b6f1c47bc389d2302cc2180a6e6985c4a9a0f9a2c56"
     },
     "structure/act-history/native-texts/byzantine-1754-chrysostom-anaphora.json": {
      "bytes": 36208,
@@ -2025,6 +2109,10 @@
     "structure/act-history/native-texts/byzantine-1873-chrysostom-anaphora.json": {
      "bytes": 37767,
      "sha256": "c849630c3ec5dbf0dac08a4ce87b935b7b7986c50a354b1f6e6d4eb2d9b73ab5"
+    },
+    "structure/act-history/native-texts/byzantine-barberini-336-brightman-1896-chrysostom-anaphora.json": {
+     "bytes": 35445,
+     "sha256": "c28d387e728656cb772431ffa7b6ae67eda4d03c6b83a3a52f3fc14c81f61b9d"
     },
     "structure/act-history/native-texts/chaldean-1767-addai-mari.json": {
      "bytes": 20889,
@@ -2082,9 +2170,17 @@
      "bytes": 24520,
      "sha256": "f1c030054acc23988b47962e6ca1d8721205817a51737160844541160b3d9c0d"
     },
+    "structure/act-history/native-texts/gilbertine-woolley-1921-canon-missae.json": {
+     "bytes": 32168,
+     "sha256": "a5f2652244e095bc0dc69ae319b11fbeef0c0cf4095b65aa7d3b5a4857e2abe7"
+    },
     "structure/act-history/native-texts/gregorian-wilson-1915-canon-missae.json": {
      "bytes": 29072,
      "sha256": "c150962e1e5fa13366705495347a526d2038adb6055236bf20f9d43cc01f17c4"
+    },
+    "structure/act-history/native-texts/liege-1499-canon-missae.json": {
+     "bytes": 36196,
+     "sha256": "901b64002abdbd62700825ce597d1cfbc19a2a238ae449080ec5f3d107376a79"
     },
     "structure/act-history/native-texts/maronite-1594-anaphora.json": {
      "bytes": 13087,
@@ -2123,8 +2219,8 @@
      "sha256": "2b904a7394cc54319ffd51dc06c2ca4c10ad96dc9772aad60a09f70ad4a14cd6"
     },
     "structure/act-history/native-texts/roman-1570-canon-missae.json": {
-     "bytes": 32793,
-     "sha256": "ae16975007b4058d6acdc7b852a95a47d0e236f49bab686e6b206e91572917eb"
+     "bytes": 34698,
+     "sha256": "9e39a0821541d260e259021e51cb95888277ee11999ae52dc3bee698b5d472ba"
     },
     "structure/act-history/native-texts/roman-1604-canon-missae.json": {
      "bytes": 37321,
@@ -2142,9 +2238,21 @@
      "bytes": 19601,
      "sha256": "c888da8f3853273fa7e02c412a95ad57f372fc2b1df676d4c37ff03e6feafe94"
     },
+    "structure/act-history/native-texts/syriac-1881-diaconicon-qurbono.json": {
+     "bytes": 33909,
+     "sha256": "7eb2514d4dd0fdf187673d096fbf7781f9927d4a93611f105784a83f5844f39b"
+    },
+    "structure/act-history/native-texts/syriac-1905-diaconicon-qurbono.json": {
+     "bytes": 34555,
+     "sha256": "ab96e097612b3a38ca95cd52992064af5aded682c26b06cc27beae114721de1c"
+    },
     "structure/act-history/native-texts/syriac-1922-anaphora.json": {
      "bytes": 19769,
      "sha256": "92847740c25de4345681e3b538a52218d34cc49579cec4b7121b0cc2fd070830"
+    },
+    "structure/act-history/native-texts/syro-malabar-1898-preparation-qurbana.json": {
+     "bytes": 16297,
+     "sha256": "27001df372e4c9a8b63fae64b0e0e4012e49e67defd3bee490434b2b44e8b7c6"
     },
     "structure/act-history/native-texts/syro-malabar-1906-addai-mari.json": {
      "bytes": 23621,
@@ -2157,6 +2265,10 @@
     "structure/act-history/native-texts/tuki-1736-arabic-creed.json": {
      "bytes": 11481,
      "sha256": "03730dfc820417cc3a82a38be37f67665436fd5ff113b80cc23c5bd1be308036"
+    },
+    "structure/act-history/native-texts/verona-feltoe-1896-nativity-propers.json": {
+     "bytes": 74761,
+     "sha256": "f13535cb391b1e9ac057225e5b82adb3280bab176d9bb6d1ffbf3392c22a48d2"
     },
     "structure/act-history/roman-holy-week.json": {
      "bytes": 13713,
@@ -2419,23 +2531,23 @@
      "sha256": "720be3e54c403836c56feddbd5cb4bf199d00087bdf9513dbe52efeca3032cf1"
     },
     "structure/act-history/stage-history.json": {
-     "bytes": 3010358,
-     "sha256": "c8d37656d83aad4744785bfdc2e227470a9184901719dfd5dbf509b072f0c311"
+     "bytes": 3175692,
+     "sha256": "872b0980953023057dba7a7c66a7863030b310e9a86b591f94ecf03a9ccd5c6a"
     }
    },
    "id": "act-history",
    "inputs": {
-    "content": "5d5fe00372efd9ebe86450e0e45911527d4222eb57876e91f18b3031b23873ff",
-    "count": 106717,
-    "generator": "da8c3d83a04860e90ad9479c0293bf1a5a618b36b233c7fd8322f43c26db1eec",
+    "content": "554dc70419ad77896da16f66a8fe8e68bfa8f0ba2df3d211ab161f96531e2ed0",
+    "count": 106932,
+    "generator": "2a6178af966299f1e7d004118c28be9e34c8fc98215fa2a1e94175df5d10ec44",
     "lock": "62ed728e10b17c7b6dfeb6374c13b017114a326e33d3fc30e66f4b6576f87306",
-    "membership": "fb4e13ded7220a9494b01e06125660fb6880c06e5efbdcf95be1f9d3a7ea1e26",
-    "rights": "a064c20aab5eafb106622be1b424d7fb774e5fed88186074bb72528efe3305af",
+    "membership": "fdf04a30552fd604c834cf614e7ed2f0da76fe360e22cf83eb72db407309c798",
+    "rights": "7e5140673b41beb372a729314d7b76fec8503e87183f96a1f202dc97feac9384",
     "schema": "triptych-browser-product-inputs/v1",
-    "sha256": "5a6cd11c22b7d07563e764ca050742e3217f2e9e23ff82fb949ef16a5102fc29"
+    "sha256": "735a10bf1d606b85954a2299e25ab4be6235f0586fce0591c08c69bc37d9d7c0"
    },
-   "key": "1cb3ed0ad1c095eb3b8cc0cbc09dc0c37b17cf21ba7270060f027ee5957a3d81",
-   "path_set_sha256": "bf96ba68f0f15e963a36714405e693a908618271986222bcc04818b4dbed28bf"
+   "key": "dde1a8464173adc611cf18cdb6920b29c66685237200205f99d3971349c8faa6",
+   "path_set_sha256": "563816cd08ce14dc1914d43368aed0ec2c52c31c499eed1cb02384ab1180af23"
   },
   {
    "bytes": 18762099,
@@ -78307,16 +78419,16 @@
    },
    "id": "catena",
    "inputs": {
-    "content": "6ff1d4df75c2704e4cf3c0a0bb46f22c9408d23a715ca51ff9c98ad5b1ba0db7",
-    "count": 98691,
+    "content": "56786d55fce02220d8dfcf12e90d05e518c8fd29859222fd8d25fcd6fbf7c6e8",
+    "count": 98905,
     "generator": "22180cf0a13ab6d3b0028d7aa5d673315a02919b30fda73f21581f104df523e4",
     "lock": "62ed728e10b17c7b6dfeb6374c13b017114a326e33d3fc30e66f4b6576f87306",
-    "membership": "6f569cda3fe7439ed7c807034db1ef92c9fcf934e2a84575734b629cdd1024d5",
-    "rights": "ab0f8c98178c1384b203d5e9c292cbe7992da9c32df8991d74442e465f9ab902",
+    "membership": "6815d1417277e03ae5b329bd59fac15a37a4f7d3b69f32572da0a65398ffd261",
+    "rights": "bf0ea8649052e16d327bcea484ab91586c2feffed8baeca19c7e0c390686efcd",
     "schema": "triptych-browser-product-inputs/v1",
-    "sha256": "95e293c5a78a4646a4d1306b860398113730c309af9f4f512205b378177ed1c4"
+    "sha256": "c6322a69df6aaeee492f17da7ec77cb8f36c927e735eaa5f6cdf4ea3c275de7e"
    },
-   "key": "99b71f0948709cd3e67754fae34f9efc626bcff7fd41545b5f216a9a37c8b35a",
+   "key": "2f549f4ef3ee775006d7a4be355db63a79d8011ecea77224a6639a189e83920a",
    "path_set_sha256": "97ae5edf9b8e3d0ffe55c26c0edb2a5ced636293cd395ef5a0c98eed36c530eb"
   },
   {
@@ -78334,16 +78446,16 @@
    },
    "id": "documents",
    "inputs": {
-    "content": "a5dda9b85facc25848d02aa78987200b01fb6c36912653e527a945a0c47ac319",
-    "count": 107307,
+    "content": "a6e5902111808f7782ab6a4ab2bd66cc347af8d1e994a9712af47aa711de013f",
+    "count": 107521,
     "generator": "5b6683f9d1e03369861b526894ba3335b866eee5979c3e6afacbeec18ee2549d",
     "lock": "62ed728e10b17c7b6dfeb6374c13b017114a326e33d3fc30e66f4b6576f87306",
-    "membership": "96b8e4b4b19fa586addba0ed00d2bc5da2c5671c10e00ba9125b604a222e257b",
-    "rights": "7c50edb29872bb8e2e898092ea3df25ce34c0710be28fc6cfc807784c2f7be8d",
+    "membership": "010e8d2d86af1eb83eeb29d42a29287149c8d8847e6eb2fa8538d59205ac8e61",
+    "rights": "1583de11edc451d5de7912e73f9e8fe27ce2616760a1ed8b557d4c5aa5932ea7",
     "schema": "triptych-browser-product-inputs/v1",
-    "sha256": "8afa2ab35334ad777a542b2d05485653019c123ebcf5092ec223e4c0ef0f7e2e"
+    "sha256": "198d4612594e975c1cfac03ef81fd2cefb3fdba31ca162d6bc8d7aaa8aeae5b8"
    },
-   "key": "2de70b75bb9742e56fb76997fc15c2ae8a0ff36529acaf3d4a2ba2b173aef1f0",
+   "key": "943b2c318cc33e4a1a8fab9ee8ed7e6af9ec4e6bf4d25a6428cde777990311d3",
    "path_set_sha256": "522c959d6aab45538028b331526badc4ee43e7cc4dc863d2f3996e4354ee2f31"
   },
   {
@@ -78373,16 +78485,16 @@
    },
    "id": "ordinary",
    "inputs": {
-    "content": "b2eb4c3a476fc6a4f7ab30ab339f45b170134ee915083d1f837514f480217ce2",
-    "count": 98678,
+    "content": "a2fe43e811fbdfae1368868e1f0d2511727009be7b8646330f26ed0460794668",
+    "count": 98892,
     "generator": "350f75109d41f9e01a26578011283e87ed64d799b8a665fe5840178f8a1ae3fc",
     "lock": "62ed728e10b17c7b6dfeb6374c13b017114a326e33d3fc30e66f4b6576f87306",
-    "membership": "cbc2afec9f4a1ba05626648e1529fc5676ab54a7b2b7d49f17f71b2b553370f7",
-    "rights": "ab0f8c98178c1384b203d5e9c292cbe7992da9c32df8991d74442e465f9ab902",
+    "membership": "144704d2f2b92da990bb39096463be0a4750bea2692593e4322dd282d1530a68",
+    "rights": "bf0ea8649052e16d327bcea484ab91586c2feffed8baeca19c7e0c390686efcd",
     "schema": "triptych-browser-product-inputs/v1",
-    "sha256": "31bfd9dceafeea2c656fad54d7d69822ed03b2cd172d256c3863d0d34f1c5d38"
+    "sha256": "a9d59cfd1135c677ce5b00dfda7112b8a00e1eb9196dc131a2574a669e3de71a"
    },
-   "key": "22281b9667b3a984fedbbc1add3d752914cbb038cba627241eca64321c79b693",
+   "key": "0b5619b08d5364658cd38695dad7d04c7192df26d42f943afe434415395bbafc",
    "path_set_sha256": "c7867302dc5091e3fe00ebe7e15107e58dfc90a5af1d19e9bc75a6e805816b42"
   },
   {
@@ -100584,16 +100696,16 @@
    },
    "id": "paragraphs",
    "inputs": {
-    "content": "b2eb4c3a476fc6a4f7ab30ab339f45b170134ee915083d1f837514f480217ce2",
-    "count": 98690,
+    "content": "a2fe43e811fbdfae1368868e1f0d2511727009be7b8646330f26ed0460794668",
+    "count": 98904,
     "generator": "22180cf0a13ab6d3b0028d7aa5d673315a02919b30fda73f21581f104df523e4",
     "lock": "62ed728e10b17c7b6dfeb6374c13b017114a326e33d3fc30e66f4b6576f87306",
-    "membership": "4727ad00655afbfa5fa3ac59ddd2d3a066ff3576ea1e970ae816bdac45b1097a",
-    "rights": "ab0f8c98178c1384b203d5e9c292cbe7992da9c32df8991d74442e465f9ab902",
+    "membership": "2949543906d474af710d743bcc95866c6ac8a4958ab38d34887ddc5910973a14",
+    "rights": "bf0ea8649052e16d327bcea484ab91586c2feffed8baeca19c7e0c390686efcd",
     "schema": "triptych-browser-product-inputs/v1",
-    "sha256": "16c02cee51246ae80e04e0d7c1a8ad485aaf19a5b23628996eb08db94bf1ad2d"
+    "sha256": "78144e03d2c24da5acdcc6bb7ed9dfa87730f90cb2a684f6da2ad21381ed12ab"
    },
-   "key": "f60818e663a55b7c01f2d1ad076a24332bdf5b8e020fafec5affd3d940c7c350",
+   "key": "3b0e3035fd15d439ebe3313448aff57409b0a94fc380b96e8af5b5304fcd4b08",
    "path_set_sha256": "9de3712da5253ae1811b47967cb17448685f69729faff8a58c640179f9049796"
   },
   {
@@ -107075,16 +107187,16 @@
    },
    "id": "propers",
    "inputs": {
-    "content": "0a192a7ce7a75d273d70da8485005fd8f50fc0922ac01e080381374a0a4de61d",
-    "count": 106621,
+    "content": "c0f99a547923ccd3d8904a1b98d368f5294af7a59a83dd1082af3e205b42f92d",
+    "count": 106835,
     "generator": "bc474a94c456533d285b09977a6c8847a967ec730eefe170c4c692ef6f6d8733",
     "lock": "62ed728e10b17c7b6dfeb6374c13b017114a326e33d3fc30e66f4b6576f87306",
-    "membership": "277983e859152fc8bc8cebde419f49d9d7abc31151c157e26c65d961f0863f84",
-    "rights": "0b08f32ac0d86a78687c66e96082918d4c8221964d9f2deb5176a674a98fad0e",
+    "membership": "b783c681e66ecbbcd2212157d8cba348c6294d2cb8acfc4acbb2ae43c4b125a5",
+    "rights": "322885e01a3b93521ec3a98fc160cd2ca4240cbe84b88a550f25a5becbf76c9e",
     "schema": "triptych-browser-product-inputs/v1",
-    "sha256": "15fe3f44282411e5dc1777b5fc3bae348c91a7fa53412374845e2f18f045a6a4"
+    "sha256": "4cad816b838e61a8225382b63e2e9aee650d9eafc232b8a38df0edc704da3587"
    },
-   "key": "9efd9ab24e4cbd61d79e6b0b593394877a1364e88be4e1252d854a27c03c36f6",
+   "key": "45d517c2fe2b3aa496220c0388fccb0a320443ad47c17102ecfdca8e001f9082",
    "path_set_sha256": "2929ea09ff2317f3f855e264d3c56c5105518eb2fe84cd1567578e9e5d4d5a20"
   },
   {
@@ -107098,16 +107210,16 @@
    },
    "id": "readings",
    "inputs": {
-    "content": "b2eb4c3a476fc6a4f7ab30ab339f45b170134ee915083d1f837514f480217ce2",
-    "count": 98675,
+    "content": "a2fe43e811fbdfae1368868e1f0d2511727009be7b8646330f26ed0460794668",
+    "count": 98889,
     "generator": "d64cd2133fb89f6ccdd1cdad7dd8e5f43a3ff2df585c02587e512d7fc342fc83",
     "lock": "62ed728e10b17c7b6dfeb6374c13b017114a326e33d3fc30e66f4b6576f87306",
-    "membership": "a6d0b3c6a3e8999bab50021d3feb8b0dae4cfb25ceafa54d9593109cfbb313ff",
-    "rights": "ab0f8c98178c1384b203d5e9c292cbe7992da9c32df8991d74442e465f9ab902",
+    "membership": "cc7826ba360ea0268ce49ec2662ddcbb1867dfaa3e09a6dd697b6881b250f1f2",
+    "rights": "bf0ea8649052e16d327bcea484ab91586c2feffed8baeca19c7e0c390686efcd",
     "schema": "triptych-browser-product-inputs/v1",
-    "sha256": "a8bde98b6110c9c0a6bb29fe5584022c70c1b8f78e71fb3b8416f5cd5324abb1"
+    "sha256": "687b7a4e65ad281d42b2d82b94ebca60acae74499db07788e1eb9e6dbd857225"
    },
-   "key": "79faae034a451984c3ee7dbab5b203f357db737b0d5f37e22e5654531e168848",
+   "key": "80be41763d79e0fdca287a55d614b0623ce59de9c0f02bb777832d2cdd40b3c6",
    "path_set_sha256": "508b7a8e33c837e26653f6d32011065feafebd126ee7022fefa70a2cccadeabf"
   },
   {
@@ -107146,8 +107258,8 @@
    "path_set_sha256": "b33143518fe47bc2375691f3ef5f78ffee0bc633c3fbb8507344ae056d6b7216"
   },
   {
-   "bytes": 189082802,
-   "count": 37399,
+   "bytes": 189904355,
+   "count": 37542,
    "files": {
     "structure/sources/catalogue/0000.json": {
      "bytes": 68703,
@@ -107162,12 +107274,12 @@
      "sha256": "82c2b18b32bd607e826165921732db9c3ee89f81353d3b990651858e475e04ff"
     },
     "structure/sources/catalogue/0003.json": {
-     "bytes": 69334,
-     "sha256": "7d372cb0ab5af05507daa83780f7e0fa81fb896db329d627b7f494058bd9ebe2"
+     "bytes": 69336,
+     "sha256": "066759be76b3d23302a36c24879439dfd80547cdb567d0248d2c5c8f474f9162"
     },
     "structure/sources/catalogue/0004.json": {
-     "bytes": 67934,
-     "sha256": "7ca8e78373e52703ef88d64c33f2acdf0251d6f54037913f5044781642a21941"
+     "bytes": 67935,
+     "sha256": "0cdef134c76ce8e6db0245e197328a9239645a3d55aa9903e6207a2db79a5bbc"
     },
     "structure/sources/catalogue/0005.json": {
      "bytes": 59919,
@@ -107203,7 +107315,7 @@
     },
     "structure/sources/catalogue/0013.json": {
      "bytes": 76124,
-     "sha256": "62e3553b13a9a27ec61dbe96d4d66ab9d633a1098a80e4c7d919a88bbc4a437d"
+     "sha256": "b7d2b163a22fd9781a00a83e4c99e6fe8e5241f9d6f3ee97dfb90b095758c74f"
     },
     "structure/sources/catalogue/0014.json": {
      "bytes": 84796,
@@ -107234,8 +107346,8 @@
      "sha256": "7ad0cb4069ea782654d9eab4d1838a28a04e4809fe2a1818a341d7cc31e7ee2a"
     },
     "structure/sources/catalogue/0021.json": {
-     "bytes": 84230,
-     "sha256": "d0eec8da4fc2f11daf62da9f82938a425b0e2f9731891e86c23fe9e25dee7e85"
+     "bytes": 84231,
+     "sha256": "f16c2bc40c7d839247d857ad83150086c87fdb3e75f56cf271909fa2e147810d"
     },
     "structure/sources/catalogue/0022.json": {
      "bytes": 81408,
@@ -107246,12 +107358,12 @@
      "sha256": "1541f5bf0f5e862059096995344662c9898cb02d0a028b7dba3c5734d96e6b0b"
     },
     "structure/sources/catalogue/0024.json": {
-     "bytes": 119129,
-     "sha256": "e93811b5090e8ef7050afc76e24bef6df358caf5ae7ac369549238519eebb5f0"
+     "bytes": 119132,
+     "sha256": "22dec9876c999cdae8d477fbcce5a359e457ef82aa6ec6462dca70b6e98b49f3"
     },
     "structure/sources/catalogue/0025.json": {
      "bytes": 82675,
-     "sha256": "02b417fc85620196f5f281b9e95fa1263159c16d4c83f2e6ecfe06c511c729c8"
+     "sha256": "7947c4b60fbfc9dd92ca37eb653d91cb95f776b0c097ddfe7a7f50e0eec93e24"
     },
     "structure/sources/catalogue/0026.json": {
      "bytes": 88671,
@@ -107482,8 +107594,8 @@
      "sha256": "50a2936bb2288352028e8d1b6cea138f73a193696543b0b34b5633c0d08b645b"
     },
     "structure/sources/catalogue/0083.json": {
-     "bytes": 90874,
-     "sha256": "289680d951925c474a2174e4db6fd064e5e61f80c4b70f3351459e726df0ad1f"
+     "bytes": 90878,
+     "sha256": "891fb21a979cdde7e6ddb91d124adca2b02e21ace70294753ebf3528b480291b"
     },
     "structure/sources/catalogue/0084.json": {
      "bytes": 72995,
@@ -117774,8 +117886,8 @@
      "sha256": "a99726cb758ae1f40caa6bda8429ecf64b20a3d430a6bb0071848627654dadf6"
     },
     "structure/sources/editions/archdiocese-of-bremen/missale-bremense/1511-1511-strasbourg-beck.json": {
-     "bytes": 8240,
-     "sha256": "909ea49e51d4080b8a658f518c6e8f11351225a5b9396c157e4af95a6955106a"
+     "bytes": 68235,
+     "sha256": "4860a39e7140aac3ef26ee40542b483538fe80d2eaba9e0fd9b7d1eac3add5ba"
     },
     "structure/sources/editions/archdiocese-of-louisville/season-of-advent-2023/2026-2026-11-23-diocesan-web.json": {
      "bytes": 1896,
@@ -117870,8 +117982,8 @@
      "sha256": "887612ebe25317f96f143c7013fae14d753fb2ec1d1b98d358adea7182a975c3"
     },
     "structure/sources/editions/armenian-church/lyturgia-armena/1677-1677-rome-propaganda-armenian.json": {
-     "bytes": 1150,
-     "sha256": "fca4dfed9a7193ee352f2f5aa8f16775bca102f25e32b60e46e76e33b4c4a85c"
+     "bytes": 24862,
+     "sha256": "4f16483bd3e484b669f1c5eb9ee75bf3eb074d27f56f8a3182287cc08dce8c01"
     },
     "structure/sources/editions/armenian-church/lyturgia-armena/1677-1677-rome-propaganda-latin.json": {
      "bytes": 1129,
@@ -135358,8 +135470,8 @@
      "sha256": "ed277a878265f0177e934b05fc0f52e5132a3672b57643c0f0891fb052b88860"
     },
     "structure/sources/editions/catholic-church/missale-romanum/1570-rome-faletti-varisco-1570.json": {
-     "bytes": 40134,
-     "sha256": "b37bf73abbcb25af076ba10c654fe964fe52bc825dd9d1268c1e149c4743cd88"
+     "bytes": 66208,
+     "sha256": "54ed0305db12d3aff3cc377e2688d2743ed2247fff96df0eb69c599ef672514e"
     },
     "structure/sources/editions/catholic-church/missale-romanum/1570-venice-1570.json": {
      "bytes": 21551,
@@ -135630,8 +135742,8 @@
      "sha256": "21affed0a32c950cbb8c9c512f53959ad00297bd9ebbdab7c068245d9212a3a3"
     },
     "structure/sources/editions/catholic-church/sacramentarium-veronense/1896-feltoe-1896.json": {
-     "bytes": 81861,
-     "sha256": "c2ecfa02ba17cf04a8dd18f04a7996164cb5972b73a74b662bbe2bfa5f58a37f"
+     "bytes": 222409,
+     "sha256": "776abdcb7df183d78dea632397afa8a746a40bbc7b6c3e0dfe1ce906b95024c5"
     },
     "structure/sources/editions/catholic-church/stowe-missal/1915-1915-warner-vol-2.json": {
      "bytes": 67874,
@@ -136322,8 +136434,8 @@
      "sha256": "537e9335e3c1947f81bfa0bbee38c3dabaf74d11be835b9893e699eefb89e01d"
     },
     "structure/sources/editions/diocese-of-liege/missale-leodiense/1499-1499-paris-higman-bsb00075725.json": {
-     "bytes": 18185,
-     "sha256": "aaf9de388360c330d8176bd974fdb58a439c130569641ab2016eb02b20fb2f75"
+     "bytes": 85868,
+     "sha256": "826208d3a4621b1d981eb5cd06781fe9b9c6b87b825edee0861be38db75ca0af"
     },
     "structure/sources/editions/diocese-of-paris/missale-parisiense/1481-1481-paris-dupre-huym.json": {
      "bytes": 57364,
@@ -136974,8 +137086,8 @@
      "sha256": "d433778c0b00d7302ca5eb8143ec5ad99bf861a8f50f322ac91aadca5fcd45b4"
     },
     "structure/sources/editions/frank-edward-brightman/liturgies-eastern-and-western/1896-1896-oxford-clarendon-volume-1.json": {
-     "bytes": 45615,
-     "sha256": "6a2ce0aaa923604638344f2c8d28d824818b7724cd0f99e1c7d15c4bd950cef1"
+     "bytes": 80973,
+     "sha256": "49489e72fa74be7443fd5c8e1dd80aa839655b065a1262df1360f2dd6d36f873"
     },
     "structure/sources/editions/frank-edward-brightman/the-english-rite/1915-london-rivingtons-1915-volume-1.json": {
      "bytes": 3877,
@@ -137222,8 +137334,8 @@
      "sha256": "1bace55ed41e05bb826c011f2ca47dfa65bf4c1517adde05707b9fe103e64e74"
     },
     "structure/sources/editions/gilbertine-order/gilbertine-rite/1921-woolley-1921-1922.json": {
-     "bytes": 5187,
-     "sha256": "ffc1849d78aed7b92e4dc321a5c29e4c3755aa1184d361ff70c34bba1b4d5e95"
+     "bytes": 69729,
+     "sha256": "b8e7aee0234f0f6dce6b79675ee653fd4cacfa74668e660777376674f09d3b49"
     },
     "structure/sources/editions/github/terms-of-service/2026-2026-10-20-web-state.json": {
      "bytes": 2924,
@@ -141894,8 +142006,8 @@
      "sha256": "bf1f57b2f377a753bea6ac534c599b448255b72a8a6e860552c07e87019c8b89"
     },
     "structure/sources/editions/holy-see/akolouthiai-ton-anonymon/1738-1738-rome-propaganda.json": {
-     "bytes": 44882,
-     "sha256": "14272aba2248818e62b3d689d2ce7b75c6f953e84eefb7578bd8d9764bd3bf25"
+     "bytes": 76962,
+     "sha256": "a19e4e366943b7b6c55f90407778f1a27a3f6b06c5178a558f715e7c18998b67"
     },
     "structure/sources/editions/holy-see/catechism-2267-rescript-2018/2018-english-2018.json": {
      "bytes": 2651,
@@ -166674,8 +166786,8 @@
      "sha256": "56623a0afe6e5dce0e398fe61061cb65fda87732910a1ac3ed76209f16caa36f"
     },
     "structure/sources/editions/syriac-catholic-church/kitab-khidmat-al-quddas-1905/1905-1905-sharfeh-patriarchal.json": {
-     "bytes": 2297,
-     "sha256": "46fee67df0e8eb2e06db9114a859df8f85159b5e4341b6db4fec3e1ae2342fde"
+     "bytes": 38951,
+     "sha256": "b3c46990b14e87bf8f38b2f939c5c64c71a1778f01fae7ac7c9a94d2334a92a0"
     },
     "structure/sources/editions/syriac-catholic-church/missale-syriacum/1843-1843-rome-propaganda.json": {
      "bytes": 22665,
@@ -166686,8 +166798,8 @@
      "sha256": "8f13eba4828b31650453d508e40d4ae49bbfdd8af2e94c2d375476dfd5460494"
     },
     "structure/sources/editions/syriac-catholic-church/missale/1881-1881-mosul-dominican-nouvelle-edition.json": {
-     "bytes": 3615,
-     "sha256": "2e3efb42e8403408cce42f1a93ccf4096b0020160bb8de71b5db2eb15208f8e6"
+     "bytes": 41297,
+     "sha256": "b26d270103a17777fe772b70e2dff1e6fe8295010d8c71d75d0f2658e98a5e4b"
     },
     "structure/sources/editions/syriac-catholic-church/mosul-diocesan-calendar-1877/1877-1877-mosul-dominican.json": {
      "bytes": 2112,
@@ -166702,8 +166814,8 @@
      "sha256": "9a0722e4d8636bf840fbe94aff32b84e063906b9eeff2de87273db8c2b3fad1d"
     },
     "structure/sources/editions/syro-malabar-catholic-church/preparation-for-qurbana/1898-1898-mannanam-mar-yusuf.json": {
-     "bytes": 3070,
-     "sha256": "77304a6620365e2993532e3271bb218b19db22eb893039951025f93e98029b40"
+     "bytes": 18554,
+     "sha256": "8812566559d87800f01ac10081f5f01bc8af890b0e6d76699ea17a4f7fade774"
     },
     "structure/sources/editions/targum-onkelos/targum-onkelos-torah/2026-sefaria-aramaic.json": {
      "bytes": 1182,
@@ -168203,7 +168315,7 @@
     },
     "structure/sources/index.json": {
      "bytes": 203676,
-     "sha256": "d55b363b0cfdc8fd792a452f551515093c22f8f1551ad24a07b0c405032d0277"
+     "sha256": "4d34cb3d1b1a6dd0092582433d84ae2803e12604ad0c990b2192a89be17becae"
     },
     "structure/sources/native-scripture.json": {
      "bytes": 742374,
@@ -190813,6 +190925,66 @@
      "bytes": 1730,
      "sha256": "3df30fa1f78ca62400d255903532a1adb6bf930a186edb3d8fbd9f691397e14e"
     },
+    "structure/sources/text/passage.archdiocese-of-bremen.missale-bremense.1511-strasbourg-beck.canon-missae-communicantes.json": {
+     "bytes": 1896,
+     "sha256": "671b1194b7f5449eab086b0ecee3b8e0a7cf686521ec65a5cdd4c875b6815421"
+    },
+    "structure/sources/text/passage.archdiocese-of-bremen.missale-bremense.1511-strasbourg-beck.canon-missae-concluding-response.json": {
+     "bytes": 1495,
+     "sha256": "8af9032be00869459bb2936e02bb227f0131fe6b600e90d3c3e9b2160e911952"
+    },
+    "structure/sources/text/passage.archdiocese-of-bremen.missale-bremense.1511-strasbourg-beck.canon-missae-hanc-igitur.json": {
+     "bytes": 1626,
+     "sha256": "4eef1278117adb963ceda2051685f8bb5a56fac57bd06ca3daf9f3f0c66fb0c9"
+    },
+    "structure/sources/text/passage.archdiocese-of-bremen.missale-bremense.1511-strasbourg-beck.canon-missae-memento-defunctorum.json": {
+     "bytes": 1655,
+     "sha256": "6d632247ff9e5a4632f2e42083538e8bee4f09817cdaf9142e26ca6bb72d147f"
+    },
+    "structure/sources/text/passage.archdiocese-of-bremen.missale-bremense.1511-strasbourg-beck.canon-missae-memento-vivorum.json": {
+     "bytes": 1717,
+     "sha256": "e4b3c0e28793a71cab3d3646cac31e1a829f24da9737b5a2124722ed7b5db445"
+    },
+    "structure/sources/text/passage.archdiocese-of-bremen.missale-bremense.1511-strasbourg-beck.canon-missae-nobis-quoque.json": {
+     "bytes": 1825,
+     "sha256": "e95ed267260a5efa5afbeafd33e4c285089445177b6c06cafabcf03b9d85edcb"
+    },
+    "structure/sources/text/passage.archdiocese-of-bremen.missale-bremense.1511-strasbourg-beck.canon-missae-per-ipsum.json": {
+     "bytes": 1618,
+     "sha256": "c5836a95e21db5dc1e464e337461825930a040df7874f32c363be92d0e74bebd"
+    },
+    "structure/sources/text/passage.archdiocese-of-bremen.missale-bremense.1511-strasbourg-beck.canon-missae-per-quem.json": {
+     "bytes": 1468,
+     "sha256": "cf627451c24fe67525e6912bc055f46970eb853b6485c836ad8dd9995a308449"
+    },
+    "structure/sources/text/passage.archdiocese-of-bremen.missale-bremense.1511-strasbourg-beck.canon-missae-quam-oblationem.json": {
+     "bytes": 1635,
+     "sha256": "61238e145629ba7b2aa994b9f5194b2d04e98f5b12982543ae82fe76e94352bb"
+    },
+    "structure/sources/text/passage.archdiocese-of-bremen.missale-bremense.1511-strasbourg-beck.canon-missae-qui-pridie.json": {
+     "bytes": 1725,
+     "sha256": "43448bc935349c689a8009d2c506a815b4f07f12101bf911a80a52138841fad5"
+    },
+    "structure/sources/text/passage.archdiocese-of-bremen.missale-bremense.1511-strasbourg-beck.canon-missae-simili-modo.json": {
+     "bytes": 1933,
+     "sha256": "9aaa72398375371de895fc4aa4ebe18eae42a5fe240b846f847896a80920cb30"
+    },
+    "structure/sources/text/passage.archdiocese-of-bremen.missale-bremense.1511-strasbourg-beck.canon-missae-supplices.json": {
+     "bytes": 1747,
+     "sha256": "d88c84d754d6449e38dab4fd9b026c3569eaee003ac78abc057f32d9cbbcbc18"
+    },
+    "structure/sources/text/passage.archdiocese-of-bremen.missale-bremense.1511-strasbourg-beck.canon-missae-supra-quae.json": {
+     "bytes": 1625,
+     "sha256": "a589b169596e85175a8ad195d654bc99604343b4392c2649c2144db82d21fb36"
+    },
+    "structure/sources/text/passage.archdiocese-of-bremen.missale-bremense.1511-strasbourg-beck.canon-missae-te-igitur.json": {
+     "bytes": 1835,
+     "sha256": "8a56a4d87bd4070de5ba9736237c7dbb41fc4553d2bc75259236d99534db728a"
+    },
+    "structure/sources/text/passage.archdiocese-of-bremen.missale-bremense.1511-strasbourg-beck.canon-missae-unde-et-memores.json": {
+     "bytes": 1855,
+     "sha256": "31989b8b4c5ddec57f27bd2099a5fa1ec0c4264b8c4927f85a1e40e8ee7d0085"
+    },
     "structure/sources/text/passage.archdiocese-of-mainz.missale-moguntinum.wurzburg-reyser-1482.fol-122v-perceptio.json": {
      "bytes": 1226,
      "sha256": "c936439db045d6ac4bdd3ed69946628a30b6173ff96758c754ced5ac5b5c6547"
@@ -191176,6 +191348,30 @@
     "structure/sources/text/passage.archdiocese-of-toledo.officia-propria-sanctorum.1626-madrid-typographia-regia.three-cross-antiphons-checked-20261030.json": {
      "bytes": 1700,
      "sha256": "d98680d881004bc5d38e6a51c9e183db3bd8dde84f16f8c49c6006795f5de6b1"
+    },
+    "structure/sources/text/passage.armenian-church.lyturgia-armena.1677-rome-propaganda-armenian.badarak-anaphora-01-opening-dialogue.json": {
+     "bytes": 1993,
+     "sha256": "972039a0d6e8bfdd978d22404af780e8e095186edab37e30729dffcce029aea6"
+    },
+    "structure/sources/text/passage.armenian-church.lyturgia-armena.1677-rome-propaganda-armenian.badarak-anaphora-02-preface-thanksgiving.json": {
+     "bytes": 2555,
+     "sha256": "b84025155f864f481c12af4bf84b616795a95d6e35dbd97ed215276b0285efc7"
+    },
+    "structure/sources/text/passage.armenian-church.lyturgia-armena.1677-rome-propaganda-armenian.badarak-anaphora-03-sanctus.json": {
+     "bytes": 1728,
+     "sha256": "abba9fd649a62ac2d1b0959ce93658a11e56fe17c7d68f247dba9aa2f08c2343"
+    },
+    "structure/sources/text/passage.armenian-church.lyturgia-armena.1677-rome-propaganda-armenian.badarak-anaphora-04-post-sanctus-institution.json": {
+     "bytes": 4351,
+     "sha256": "1e8b4bcbd9e44b21913efde342c48d875d0c7e10b7d9c9300823cdf6e5f0cb2d"
+    },
+    "structure/sources/text/passage.armenian-church.lyturgia-armena.1677-rome-propaganda-armenian.badarak-anaphora-05-anamnesis-oblation.json": {
+     "bytes": 3638,
+     "sha256": "d9faef989359fb253545284d96217a94265821c4f62869907d66494ed914f203"
+    },
+    "structure/sources/text/passage.armenian-church.lyturgia-armena.1677-rome-propaganda-armenian.badarak-anaphora-06-epiclesis.json": {
+     "bytes": 3482,
+     "sha256": "f5d914ef7cabc0f4ebd382c2fcbeaaa09c5624ea2a5804b66020dde49c89c33c"
     },
     "structure/sources/text/passage.armenian-church.lyturgia-armena.1823-venice-san-lazzaro.badarak-anaphora-01-opening-dialogue.json": {
      "bytes": 1836,
@@ -213110,68 +213306,68 @@
      "sha256": "a1cf04c4c7503e1391ab4a428ed6c1778ec84cfe0661085a2845546a96470ade"
     },
     "structure/sources/text/passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.canon-communicantes.json": {
-     "bytes": 1637,
-     "sha256": "c2960013ee3442f69d49a69f80e9120ee1e5cb5e71ef5767ced4a2074f398203"
+     "bytes": 1789,
+     "sha256": "6c7d63646471ed2220451d79dd66dad953fa4e4c63d5a9e5b71960cf1a2f39bd"
     },
     "structure/sources/text/passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.canon-concluding-response.json": {
-     "bytes": 1101,
-     "sha256": "bc5a7902aa4df67f562bba7cf40f02de8ca3dcbc52b27a09cda52f9a51b9902a"
+     "bytes": 1323,
+     "sha256": "c7038979aed851d7dbb44ed34461bd45903261c6978f87ea7d3cef96b9e228ca"
     },
     "structure/sources/text/passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.canon-hanc-igitur.json": {
-     "bytes": 1378,
-     "sha256": "8b9fbdd18d52855907d4aa65e4aa2fceb1fd019a2a559cb896c6c9afc21b2dd6"
+     "bytes": 1543,
+     "sha256": "825a386416398238de704adff1d76d5bdcb7fc3f8a2d5357728f5755a55aa8de"
     },
     "structure/sources/text/passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.canon-memento-defunctorum.json": {
-     "bytes": 1476,
-     "sha256": "7d0db05586a7e67653aa710a44328ee36036aaef4c2b826b09d824ec83c9cc41"
+     "bytes": 1629,
+     "sha256": "1d232d652f2ec1e40361e6507c111f26d2a589b6dbe472a800c60084a3979bb7"
     },
     "structure/sources/text/passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.canon-memento-vivorum.json": {
-     "bytes": 1511,
-     "sha256": "4bbf02f3ec66b21b337ffc04944c0a1e6f95bb88e74a5d26d9a2cb7429bb40c2"
+     "bytes": 1659,
+     "sha256": "b28428e207bfbeb26d635661ffa17657ac49ce9d2b8a37ba55e0f9fb2f2f0fd5"
     },
     "structure/sources/text/passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.canon-nobis-quoque.json": {
-     "bytes": 1560,
-     "sha256": "f3b6e668bbebba7db62818744de9056f971930bd1146418c7c3527524e533fa2"
+     "bytes": 1713,
+     "sha256": "ed73f898002db02e408d48869421b7977c032dd6b93afa2812209a87f2f5e02f"
     },
     "structure/sources/text/passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.canon-opening-rubric.json": {
-     "bytes": 1165,
-     "sha256": "c2faf232caf259c79fcaadc1a556d44de9851626f4dc2798a4271d5f6b4dde4c"
+     "bytes": 1312,
+     "sha256": "f8ab0b982da26ffd04f11566977ee8e8ed8c9829020f54b2937c069463639ae7"
     },
     "structure/sources/text/passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.canon-per-ipsum.json": {
-     "bytes": 1322,
-     "sha256": "4c25d7a26c49fead43513d27aa0ab7fc2887b7a1b57c691a51d4d05ca03cbcf5"
+     "bytes": 1479,
+     "sha256": "4ce0732c0226985809bde954c74e726ab5c368944c89d04f19b2a49f463a4788"
     },
     "structure/sources/text/passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.canon-per-quem.json": {
-     "bytes": 1347,
-     "sha256": "d4e78d05559a8f8d253bf97964c6fe17b35cf73db274e70480f5c19817161369"
+     "bytes": 1505,
+     "sha256": "f7773d96c3e107a7caec71b7541aae1f12289ebce7a7c3280f71d32080f918c6"
     },
     "structure/sources/text/passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.canon-quam-oblationem.json": {
-     "bytes": 1360,
-     "sha256": "8f9972c0054f54d8576de1e1c071e0d18c84dc8f999b002b706aa172e4b8ce89"
+     "bytes": 1510,
+     "sha256": "830ce1e542b939d1aae973b2e3919fe86d022bf7d53451c028dc140bf7dfd4ff"
     },
     "structure/sources/text/passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.canon-qui-pridie.json": {
-     "bytes": 1768,
-     "sha256": "42717f648b06ea502a69e4c5577608713df80cf5b1879951fc0773a5cf4be7be"
+     "bytes": 1923,
+     "sha256": "131a557930fd1414568ad65e194b06ddb405212c9541507345bcc1ea4ae2a959"
     },
     "structure/sources/text/passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.canon-simili-modo.json": {
-     "bytes": 1829,
-     "sha256": "e2df296273aa0c175603b8238a69ff1e1d499bd207cec200c9e3d319c1cdda68"
+     "bytes": 2005,
+     "sha256": "87e130e55132bb93690a006dd9891ef002202b57d3f7898f56eae283ac69ea78"
     },
     "structure/sources/text/passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.canon-supplices.json": {
-     "bytes": 1510,
-     "sha256": "3ada27727138538c26b4c6bcab33525905bd9095a1e8e0022eb1f61c592fe67b"
+     "bytes": 1663,
+     "sha256": "016cc865a76a43b051f72978814ce39da778c254252fd308950ac05df0b5b988"
     },
     "structure/sources/text/passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.canon-supra-quae.json": {
-     "bytes": 1325,
-     "sha256": "07766575a47c37b5dc17fb1abf64b2ab7caa06e7352fcd03cc1027cd9f7d98d4"
+     "bytes": 1473,
+     "sha256": "c98e7f7ef0f8e38ae37e42d242b32b51c03bbe3c7f1044109eb9fc7bee196618"
     },
     "structure/sources/text/passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.canon-te-igitur.json": {
-     "bytes": 1616,
-     "sha256": "410a5889fb9356187e7729b4073fbf68dd1937420b8f7d5491c4ca98a1bc2edf"
+     "bytes": 1793,
+     "sha256": "51f422c21652aba4aaf8da7d966000024bf282fab2380a7098c9b67b6739c892"
     },
     "structure/sources/text/passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.canon-unde-et-memores.json": {
-     "bytes": 1582,
-     "sha256": "2922dce9ae08889d2af66b95bd34ae4eee8f9555127dff9dbc2247470105c6f1"
+     "bytes": 1732,
+     "sha256": "9e6cbbd3bf7f5046c5a90f1573efe5f04545c71f1b88c1e961b4297d6b4208dc"
     },
     "structure/sources/text/passage.catholic-church.missale-romanum.unidentified-pre-1955-witness-ia-1947.latin-seven-20261026-philip-historical-prayer.json": {
      "bytes": 1601,
@@ -213540,6 +213736,178 @@
     "structure/sources/text/passage.catholic-church.sacramentarium-veronense.feltoe-1896.feltoe-virtute-preface-whole-20261112.json": {
      "bytes": 1179,
      "sha256": "135404a6a717213e937fc02dec724a13aeb92ffa3ac4538e369f667ae887b347"
+    },
+    "structure/sources/text/passage.catholic-church.sacramentarium-veronense.feltoe-1896.nativity-xl-00-section-heading.json": {
+     "bytes": 1503,
+     "sha256": "1ce0c9c894397a760d928b4d37f4009a6f537b3ca7040750fb2eca83424110ad"
+    },
+    "structure/sources/text/passage.catholic-church.sacramentarium-veronense.feltoe-1896.nativity-xl-m01-01-oratio.json": {
+     "bytes": 1592,
+     "sha256": "3be8cdc19757dcef330bb6964f39aaad54a2d585fd5a78ff56478f5785807c0f"
+    },
+    "structure/sources/text/passage.catholic-church.sacramentarium-veronense.feltoe-1896.nativity-xl-m01-02-oratio.json": {
+     "bytes": 1634,
+     "sha256": "0695a18e5d628745a267009683cf4897ecc61fd178d984f06d68c43bd7e2906d"
+    },
+    "structure/sources/text/passage.catholic-church.sacramentarium-veronense.feltoe-1896.nativity-xl-m01-03-preface.json": {
+     "bytes": 2169,
+     "sha256": "9419ca4db6d08adbc9697ae25ad2e5683b3262c718b69c5a384207813ab011c3"
+    },
+    "structure/sources/text/passage.catholic-church.sacramentarium-veronense.feltoe-1896.nativity-xl-m01-04-oratio.json": {
+     "bytes": 1569,
+     "sha256": "ea8c0c4d9de35faac73a3dc0571e22be0efa2e08b1eeba9b4d063699fe9e7829"
+    },
+    "structure/sources/text/passage.catholic-church.sacramentarium-veronense.feltoe-1896.nativity-xl-m01-05-oratio.json": {
+     "bytes": 1618,
+     "sha256": "c5828e684b4e83b2178030352f29e5021474595cc6a3e26e57c544c0fbc853cd"
+    },
+    "structure/sources/text/passage.catholic-church.sacramentarium-veronense.feltoe-1896.nativity-xl-m02-00-heading.json": {
+     "bytes": 1351,
+     "sha256": "c601bc666d442c89064e13f7ffb02ad0edd778ecff81a9faffa089826f579c47"
+    },
+    "structure/sources/text/passage.catholic-church.sacramentarium-veronense.feltoe-1896.nativity-xl-m02-01-oratio.json": {
+     "bytes": 1617,
+     "sha256": "4b0b8d401a606e46c4be973d69d25984df361c8b58237769b32ea00c85a2e80a"
+    },
+    "structure/sources/text/passage.catholic-church.sacramentarium-veronense.feltoe-1896.nativity-xl-m02-02-preface.json": {
+     "bytes": 2077,
+     "sha256": "a90cd2c8a6cab95c6f746fab08c06371ec7d792c81368ad3f8c394ab4c140716"
+    },
+    "structure/sources/text/passage.catholic-church.sacramentarium-veronense.feltoe-1896.nativity-xl-m03-00-heading.json": {
+     "bytes": 1352,
+     "sha256": "da257a2941398475ab740beb10e5968acd224eb926f7d0932b56c2a34c453ff2"
+    },
+    "structure/sources/text/passage.catholic-church.sacramentarium-veronense.feltoe-1896.nativity-xl-m03-01-oratio.json": {
+     "bytes": 1592,
+     "sha256": "5e0685719e2e1ff9bc9828993500a8a8d6c9fd541059939424d3e200bba2f254"
+    },
+    "structure/sources/text/passage.catholic-church.sacramentarium-veronense.feltoe-1896.nativity-xl-m03-02-preface.json": {
+     "bytes": 1933,
+     "sha256": "b63c3fadf16cd4222f2d9a99d777000ce204f3438e6151db3dbe25f357ee9ca4"
+    },
+    "structure/sources/text/passage.catholic-church.sacramentarium-veronense.feltoe-1896.nativity-xl-m03-03-oratio.json": {
+     "bytes": 1608,
+     "sha256": "de89d2da1e346c5c97be581fa548fbcefa98c29386ed4debd575801cfa094746"
+    },
+    "structure/sources/text/passage.catholic-church.sacramentarium-veronense.feltoe-1896.nativity-xl-m04-00-heading.json": {
+     "bytes": 1388,
+     "sha256": "3a0c2abf456621e50c97bb5e55d0324e96be74d9994cf3a070884a3fefb813aa"
+    },
+    "structure/sources/text/passage.catholic-church.sacramentarium-veronense.feltoe-1896.nativity-xl-m04-01-oratio.json": {
+     "bytes": 1541,
+     "sha256": "e7834fdb6e284b712be18b0636802d638cc6863f03ac86939b0e8075c0458a70"
+    },
+    "structure/sources/text/passage.catholic-church.sacramentarium-veronense.feltoe-1896.nativity-xl-m04-02-preface.json": {
+     "bytes": 1630,
+     "sha256": "201c9b1bce49b39230e739700f09b6ec7e16790fa9852153ff33d48b754dc2b3"
+    },
+    "structure/sources/text/passage.catholic-church.sacramentarium-veronense.feltoe-1896.nativity-xl-m04-03-oratio.json": {
+     "bytes": 1587,
+     "sha256": "d84043e9319d96c762c0db753f59db5dced61e4ed644a089cde4a1e7147b7c33"
+    },
+    "structure/sources/text/passage.catholic-church.sacramentarium-veronense.feltoe-1896.nativity-xl-m04-04-oratio.json": {
+     "bytes": 1645,
+     "sha256": "398b7ef5776ecadaeda08b10d1f854f08c73afee54ac7c30cd96681cd55c0df9"
+    },
+    "structure/sources/text/passage.catholic-church.sacramentarium-veronense.feltoe-1896.nativity-xl-m05-00-heading.json": {
+     "bytes": 1381,
+     "sha256": "3eae445439491a82aa96315e10de0af270c457a6403864caee20608a24a6ae6f"
+    },
+    "structure/sources/text/passage.catholic-church.sacramentarium-veronense.feltoe-1896.nativity-xl-m05-01-oratio.json": {
+     "bytes": 1483,
+     "sha256": "062252258a04c77f737202dadd18a95e9f15504d66062d64a5e1240f71844468"
+    },
+    "structure/sources/text/passage.catholic-church.sacramentarium-veronense.feltoe-1896.nativity-xl-m05-02-oratio.json": {
+     "bytes": 1519,
+     "sha256": "163d0748d4d06f9975c9f81f1646e70451eeb3c48f59beb0f8ef86cf57608bf5"
+    },
+    "structure/sources/text/passage.catholic-church.sacramentarium-veronense.feltoe-1896.nativity-xl-m05-03-preface.json": {
+     "bytes": 1697,
+     "sha256": "c6f0e10444e7c24261fd873b09a607e513e82a4449e0571b7da72dc6c42962c4"
+    },
+    "structure/sources/text/passage.catholic-church.sacramentarium-veronense.feltoe-1896.nativity-xl-m05-04-oratio.json": {
+     "bytes": 1548,
+     "sha256": "e8d417ea52b9f5974672e1181f2bf51a91761e629c17cadfd51600e6f1251da5"
+    },
+    "structure/sources/text/passage.catholic-church.sacramentarium-veronense.feltoe-1896.nativity-xl-m05-05-oratio.json": {
+     "bytes": 1534,
+     "sha256": "edcffa14eeebfdc5eff4aaf87b4c8986f5267c158031ffb9afbf237d9b2bf525"
+    },
+    "structure/sources/text/passage.catholic-church.sacramentarium-veronense.feltoe-1896.nativity-xl-m06-00-heading.json": {
+     "bytes": 1351,
+     "sha256": "3fe1d9d3da72c8998d590a99c1be0718f1520bc9c63a77cc918133c9c1cc9316"
+    },
+    "structure/sources/text/passage.catholic-church.sacramentarium-veronense.feltoe-1896.nativity-xl-m06-01-oratio.json": {
+     "bytes": 1613,
+     "sha256": "b793aebd1f1a180fa3db0e7c3fe3e3929024e53b328b733b8cb309eb913d050a"
+    },
+    "structure/sources/text/passage.catholic-church.sacramentarium-veronense.feltoe-1896.nativity-xl-m06-02-oratio.json": {
+     "bytes": 1479,
+     "sha256": "bd5909a64487a30f5136ec0fea60d29b1be74924ff50175c0a4a25ddbd62dd6a"
+    },
+    "structure/sources/text/passage.catholic-church.sacramentarium-veronense.feltoe-1896.nativity-xl-m06-03-preface.json": {
+     "bytes": 1841,
+     "sha256": "3359484e9d4cccc69b1c719de95f148b495ac2a6ff51b86f25b86f65f30f8462"
+    },
+    "structure/sources/text/passage.catholic-church.sacramentarium-veronense.feltoe-1896.nativity-xl-m07-00-heading.json": {
+     "bytes": 1352,
+     "sha256": "648ade6aea61314b1b997c59f6f6b3d98a8a5a321bf911d88a4a119774c7b737"
+    },
+    "structure/sources/text/passage.catholic-church.sacramentarium-veronense.feltoe-1896.nativity-xl-m07-01-oratio.json": {
+     "bytes": 1526,
+     "sha256": "c16420184e49e17879b2aa63851712f1844a7fe6969efaf8b89a20150b5b9542"
+    },
+    "structure/sources/text/passage.catholic-church.sacramentarium-veronense.feltoe-1896.nativity-xl-m07-02-preface.json": {
+     "bytes": 1909,
+     "sha256": "fd44c277537a49f1445178c227acd529f220fd8b4ead8f7d5114abd77aaef287"
+    },
+    "structure/sources/text/passage.catholic-church.sacramentarium-veronense.feltoe-1896.nativity-xl-m07-03-oratio.json": {
+     "bytes": 1541,
+     "sha256": "9748928f9dd6f0af3a584a8b253701e13d5ac10ca1ba7ccdcb5322d2bff157c8"
+    },
+    "structure/sources/text/passage.catholic-church.sacramentarium-veronense.feltoe-1896.nativity-xl-m08-00-heading.json": {
+     "bytes": 1355,
+     "sha256": "4339b36fbf57ff23bad7338f7af9cb190b71e15babb8749f87004aa378f05e2a"
+    },
+    "structure/sources/text/passage.catholic-church.sacramentarium-veronense.feltoe-1896.nativity-xl-m08-01-oratio.json": {
+     "bytes": 1579,
+     "sha256": "9acfcebc60dbef061e9490fe6203b4ad39430f3011170cb182ca34b3f8a79245"
+    },
+    "structure/sources/text/passage.catholic-church.sacramentarium-veronense.feltoe-1896.nativity-xl-m08-02-oratio.json": {
+     "bytes": 1583,
+     "sha256": "b790e7c5129ea6f07c4dbdd48099e1f444ff82c90fcd5517d487a1a0c4f76735"
+    },
+    "structure/sources/text/passage.catholic-church.sacramentarium-veronense.feltoe-1896.nativity-xl-m08-03-preface.json": {
+     "bytes": 1657,
+     "sha256": "09fb1b78eeac2b13f7b1f46e5834ebc836d0f147a585755dfd742126a2e8b23c"
+    },
+    "structure/sources/text/passage.catholic-church.sacramentarium-veronense.feltoe-1896.nativity-xl-m08-04-oratio.json": {
+     "bytes": 1515,
+     "sha256": "0b1b1b2db2da950063226797b2f29846541036e084465f588fa419a1eca9c33e"
+    },
+    "structure/sources/text/passage.catholic-church.sacramentarium-veronense.feltoe-1896.nativity-xl-m09-00-heading.json": {
+     "bytes": 1356,
+     "sha256": "cde101bab5bf4e17e0959263a0b0fa9886fde3eb100a0d817dcef9af623a0759"
+    },
+    "structure/sources/text/passage.catholic-church.sacramentarium-veronense.feltoe-1896.nativity-xl-m09-01-oratio.json": {
+     "bytes": 1491,
+     "sha256": "248f4406d7081bdcc0a99e4bf0954dc063e1513dc488832a2bdfe47758670beb"
+    },
+    "structure/sources/text/passage.catholic-church.sacramentarium-veronense.feltoe-1896.nativity-xl-m09-02-oratio.json": {
+     "bytes": 1529,
+     "sha256": "a41089a85482106b96293c610338f4ebe5da3e24eed6694df7590e733749cb73"
+    },
+    "structure/sources/text/passage.catholic-church.sacramentarium-veronense.feltoe-1896.nativity-xl-m09-03-preface.json": {
+     "bytes": 1662,
+     "sha256": "03231ba716c1e9302c41c6b2b2977890065ae0f9b2530cb996a6ddda774efd35"
+    },
+    "structure/sources/text/passage.catholic-church.sacramentarium-veronense.feltoe-1896.nativity-xl-m09-04-oratio.json": {
+     "bytes": 1532,
+     "sha256": "f53b17b29e8ba7935da838eb6fdb89b70eb0e612c26e278b0582683a1a7aee52"
+    },
+    "structure/sources/text/passage.catholic-church.sacramentarium-veronense.feltoe-1896.nativity-xl-m09-05-oratio.json": {
+     "bytes": 1607,
+     "sha256": "3ad2cfd7a228c99740bc0dfbed46366e78425cd411b258700746be1235989fa5"
     },
     "structure/sources/text/passage.catholic-church.sacramentarium-veronense.feltoe-1896.ordinarytime-ot-3-whole-text-20261112.json": {
      "bytes": 1159,
@@ -219945,6 +220313,70 @@
      "bytes": 2197,
      "sha256": "42ff11129fa4266089a95e9a9d9a9a51f9322249a8c42975a21a6906a46c5f67"
     },
+    "structure/sources/text/passage.diocese-of-liege.missale-leodiense.1499-paris-higman-bsb00075725.canon-missae-communicantes.json": {
+     "bytes": 1887,
+     "sha256": "32c8c2ab546db5cd902029bdc00001fabd99f98923f440825b3f42afb45c76b7"
+    },
+    "structure/sources/text/passage.diocese-of-liege.missale-leodiense.1499-paris-higman-bsb00075725.canon-missae-concluding-response.json": {
+     "bytes": 1403,
+     "sha256": "9979a52b9eec92e93e8ff02f90768b6c0047b16717508161040436de1fb348a4"
+    },
+    "structure/sources/text/passage.diocese-of-liege.missale-leodiense.1499-paris-higman-bsb00075725.canon-missae-hanc-igitur.json": {
+     "bytes": 1633,
+     "sha256": "82d6d5a32402ee50268bd2789c9ee6724785e25f49c839b2e581c817b8e1cf6b"
+    },
+    "structure/sources/text/passage.diocese-of-liege.missale-leodiense.1499-paris-higman-bsb00075725.canon-missae-memento-defunctorum.json": {
+     "bytes": 1647,
+     "sha256": "49f9f597f7dfe3a830d47d2ab61655665522ac14bbb6986d19bd7d8ccb99924b"
+    },
+    "structure/sources/text/passage.diocese-of-liege.missale-leodiense.1499-paris-higman-bsb00075725.canon-missae-memento-vivorum.json": {
+     "bytes": 1703,
+     "sha256": "4d8e317502c05425d76c5eb01a5183dd91b8b0912cdf5998e8c077c76d3d1727"
+    },
+    "structure/sources/text/passage.diocese-of-liege.missale-leodiense.1499-paris-higman-bsb00075725.canon-missae-nobis-quoque.json": {
+     "bytes": 1815,
+     "sha256": "077d4cde7376dd7b53e33d7690b53c37e7314d36cba7abaa0a3319339dba8eb7"
+    },
+    "structure/sources/text/passage.diocese-of-liege.missale-leodiense.1499-paris-higman-bsb00075725.canon-missae-opening-rubric.json": {
+     "bytes": 1391,
+     "sha256": "4ff9d257e8f7eec56d4ba9fa2c28c3cfb94b053b8632f3c2258a426a835ab6ca"
+    },
+    "structure/sources/text/passage.diocese-of-liege.missale-leodiense.1499-paris-higman-bsb00075725.canon-missae-per-ipsum.json": {
+     "bytes": 1580,
+     "sha256": "e8d76ea025cba4c8a8caeb90e1f52325e69c5d4c95beb6957097a396acd5ecec"
+    },
+    "structure/sources/text/passage.diocese-of-liege.missale-leodiense.1499-paris-higman-bsb00075725.canon-missae-per-quem.json": {
+     "bytes": 1457,
+     "sha256": "0f4cb7a01916debe505531e4acc3bae2dbc4456e43273f17dfd5b4f2f5df31fe"
+    },
+    "structure/sources/text/passage.diocese-of-liege.missale-leodiense.1499-paris-higman-bsb00075725.canon-missae-quam-oblationem.json": {
+     "bytes": 1586,
+     "sha256": "69fbfb31ef28c727829f56dd44abe65dbd4197d0e9cbcfa349675ab6830ff26a"
+    },
+    "structure/sources/text/passage.diocese-of-liege.missale-leodiense.1499-paris-higman-bsb00075725.canon-missae-qui-pridie.json": {
+     "bytes": 1713,
+     "sha256": "448a885aa38c3299794d209dc55bb2d67dd8558b85098b05fbfad86756e6e95b"
+    },
+    "structure/sources/text/passage.diocese-of-liege.missale-leodiense.1499-paris-higman-bsb00075725.canon-missae-simili-modo.json": {
+     "bytes": 1788,
+     "sha256": "f89cb88a00c6bde9133963d4ef8edec9d697b5d55cc28bc373a44240896c3a60"
+    },
+    "structure/sources/text/passage.diocese-of-liege.missale-leodiense.1499-paris-higman-bsb00075725.canon-missae-supplices.json": {
+     "bytes": 1786,
+     "sha256": "6138ba230aa80be69cdb745a9be9f3a9e4b2312586f103f24dc495156d9c32c2"
+    },
+    "structure/sources/text/passage.diocese-of-liege.missale-leodiense.1499-paris-higman-bsb00075725.canon-missae-supra-quae.json": {
+     "bytes": 1632,
+     "sha256": "1f8a354913a5e072c9afd57a3fdd646b2ddf9e35d935e5071250c22a8f705ad9"
+    },
+    "structure/sources/text/passage.diocese-of-liege.missale-leodiense.1499-paris-higman-bsb00075725.canon-missae-te-igitur.json": {
+     "bytes": 1831,
+     "sha256": "89d40660bdc67dc862e54f75d3c95389af75fa06f6d5f5bae70e51e1d36456ff"
+    },
+    "structure/sources/text/passage.diocese-of-liege.missale-leodiense.1499-paris-higman-bsb00075725.canon-missae-unde-et-memores.json": {
+     "bytes": 1772,
+     "sha256": "6f676f46e42bf2addfb48d8e4a69ff35589aab3b54f8b1667044c04c33635114"
+    },
     "structure/sources/text/passage.diocese-of-paris.missale-parisiense.1481-paris-dupre-huym.canon-missae-communicantes.json": {
      "bytes": 1850,
      "sha256": "124064a2c3527c63dec22aed189ee88f5473b07e2e39db53b316956cb0f6a24e"
@@ -220533,6 +220965,46 @@
      "bytes": 2231,
      "sha256": "87a1e3c349bdafbdaa743d4c991046703e2b477d28e3e11bcfb4b8808693842a"
     },
+    "structure/sources/text/passage.frank-edward-brightman.liturgies-eastern-and-western.1896-oxford-clarendon-volume-1.barberini-336-chrysostom-anaphora-01-opening-dialogue.json": {
+     "bytes": 2224,
+     "sha256": "14250f2ab152c488ae9949dce2c9d0eac8e33e9186d0bf1040dc1b7233f9519f"
+    },
+    "structure/sources/text/passage.frank-edward-brightman.liturgies-eastern-and-western.1896-oxford-clarendon-volume-1.barberini-336-chrysostom-anaphora-02-preface-thanksgiving.json": {
+     "bytes": 3282,
+     "sha256": "5e0d59238fb2d7f72fa57855d72f4827451cbaf65b8ce7fbe431d0e63aa81f9d"
+    },
+    "structure/sources/text/passage.frank-edward-brightman.liturgies-eastern-and-western.1896-oxford-clarendon-volume-1.barberini-336-chrysostom-anaphora-03-sanctus-and-asterisk.json": {
+     "bytes": 1658,
+     "sha256": "044eecc27e9b9e7395160592463602282c98b6ffe0280715d4c7a6c0f3972829"
+    },
+    "structure/sources/text/passage.frank-edward-brightman.liturgies-eastern-and-western.1896-oxford-clarendon-volume-1.barberini-336-chrysostom-anaphora-04-post-sanctus-institution.json": {
+     "bytes": 3271,
+     "sha256": "2ad9fc41c376a5f0306f730d28442e9c80a04cfde1889d5223eedea05391f9aa"
+    },
+    "structure/sources/text/passage.frank-edward-brightman.liturgies-eastern-and-western.1896-oxford-clarendon-volume-1.barberini-336-chrysostom-anaphora-05-anamnesis-oblation.json": {
+     "bytes": 2199,
+     "sha256": "6f4337de6be1c095a868afe1edda76e9536aab1ad32dbd5abf6ace5ac0a495b8"
+    },
+    "structure/sources/text/passage.frank-edward-brightman.liturgies-eastern-and-western.1896-oxford-clarendon-volume-1.barberini-336-chrysostom-anaphora-06-epiclesis.json": {
+     "bytes": 2434,
+     "sha256": "9f26598ead59e6b310af7bc4e6ed86e2f4a15e18a618716098c1b2df81218e39"
+    },
+    "structure/sources/text/passage.frank-edward-brightman.liturgies-eastern-and-western.1896-oxford-clarendon-volume-1.barberini-336-chrysostom-anaphora-07-commemoration-of-saints.json": {
+     "bytes": 2651,
+     "sha256": "a2f193f951e801b7026eba25a3d96141e264835d6f70711e6dd764a8e7df69ca"
+    },
+    "structure/sources/text/passage.frank-edward-brightman.liturgies-eastern-and-western.1896-oxford-clarendon-volume-1.barberini-336-chrysostom-anaphora-08-intercessions-dead-and-church.json": {
+     "bytes": 3567,
+     "sha256": "08d641ac7f1a1e4f1748ba8e8751aa0da945e83985952c10f3bbdcd44b13e4cf"
+    },
+    "structure/sources/text/passage.frank-edward-brightman.liturgies-eastern-and-western.1896-oxford-clarendon-volume-1.barberini-336-chrysostom-anaphora-09-intercessions-hierarch-and-living.json": {
+     "bytes": 2456,
+     "sha256": "4a8badc47fe9ddb804bc8646b20f70e6662bb3960ff4e8b63fd39d7d494619b4"
+    },
+    "structure/sources/text/passage.frank-edward-brightman.liturgies-eastern-and-western.1896-oxford-clarendon-volume-1.barberini-336-chrysostom-anaphora-10-concluding-doxology-and-blessing.json": {
+     "bytes": 2191,
+     "sha256": "7b1f466a3f5553e70543688c1a40003db83ba72167d831b34256d5810aee45e4"
+    },
     "structure/sources/text/passage.frank-edward-brightman.liturgies-eastern-and-western.1896-oxford-clarendon-volume-1.basil-anamnesis-oblation.json": {
      "bytes": 1988,
      "sha256": "bc79f28a6c0f416fcaf8bfc56c470809863ca2d37dde466666506fe4d558eab5"
@@ -220764,6 +221236,66 @@
     "structure/sources/text/passage.gerard-oconnor.sources-orations-missale-parisiense-1738.rome-2004-volume-2.paris1738-damasus-2130-carrier-20261112.json": {
      "bytes": 1328,
      "sha256": "2196806a462121aabf286e153389dc8eb93df6cf5c28a2ee699aab694cf3ae8a"
+    },
+    "structure/sources/text/passage.gilbertine-order.gilbertine-rite.woolley-1921-1922.canon-missae-communicantes.json": {
+     "bytes": 1910,
+     "sha256": "b62f4649c079b6acc8323bcb59700da19e8ee5c4c66f8e0b5246334b31d2b6ac"
+    },
+    "structure/sources/text/passage.gilbertine-order.gilbertine-rite.woolley-1921-1922.canon-missae-concluding-response.json": {
+     "bytes": 1411,
+     "sha256": "12deefc5606b5d25eea7980c94103d0dc92b910e068c05d05b705c44365e9b73"
+    },
+    "structure/sources/text/passage.gilbertine-order.gilbertine-rite.woolley-1921-1922.canon-missae-hanc-igitur.json": {
+     "bytes": 1623,
+     "sha256": "1c4deb29eac8c3274e39c1313e00ade845b857a4c50db0088ca02d53bea1a889"
+    },
+    "structure/sources/text/passage.gilbertine-order.gilbertine-rite.woolley-1921-1922.canon-missae-memento-defunctorum.json": {
+     "bytes": 1648,
+     "sha256": "062832984fe812458ba81fc667fa2796e22b56ae474faa3e403f3329abbd3281"
+    },
+    "structure/sources/text/passage.gilbertine-order.gilbertine-rite.woolley-1921-1922.canon-missae-memento-vivorum.json": {
+     "bytes": 1670,
+     "sha256": "d11b4c15eda3f9263e304b285dd02c8f34b5564262a89147734f9a4b40e13981"
+    },
+    "structure/sources/text/passage.gilbertine-order.gilbertine-rite.woolley-1921-1922.canon-missae-nobis-quoque.json": {
+     "bytes": 1832,
+     "sha256": "12b680d55e1adb107614135cd2503fd123e2ef50f4188b10b82832b4b8fda849"
+    },
+    "structure/sources/text/passage.gilbertine-order.gilbertine-rite.woolley-1921-1922.canon-missae-per-ipsum.json": {
+     "bytes": 1488,
+     "sha256": "c94db4badc9cfa6a4256727f9993cabe0b2b47432ac8adc9da701d224fb8113f"
+    },
+    "structure/sources/text/passage.gilbertine-order.gilbertine-rite.woolley-1921-1922.canon-missae-per-quem.json": {
+     "bytes": 1467,
+     "sha256": "dd0c08da65201fccda8bbbbc7234047cc03416a0f5366fe51af34cd170489169"
+    },
+    "structure/sources/text/passage.gilbertine-order.gilbertine-rite.woolley-1921-1922.canon-missae-quam-oblationem.json": {
+     "bytes": 1595,
+     "sha256": "e541a1fbc9c377f66369eae6894e319e0cb3a504fad0c6e62efc307471a4190b"
+    },
+    "structure/sources/text/passage.gilbertine-order.gilbertine-rite.woolley-1921-1922.canon-missae-qui-pridie.json": {
+     "bytes": 1633,
+     "sha256": "6726b5fd9c4b12d4e7234e32768aaf19b3d3a013da95bcd0ec50b59e4d8325fb"
+    },
+    "structure/sources/text/passage.gilbertine-order.gilbertine-rite.woolley-1921-1922.canon-missae-simili-modo.json": {
+     "bytes": 1770,
+     "sha256": "ec89d639475e456fce5fe956651193bcc9fe4aaf81052f249276bca4f03a6fb7"
+    },
+    "structure/sources/text/passage.gilbertine-order.gilbertine-rite.woolley-1921-1922.canon-missae-supplices.json": {
+     "bytes": 1677,
+     "sha256": "ddabc3ee9e5fc7f62adc79d744bafee87db922278ff89bcdf09b96c2c0a41218"
+    },
+    "structure/sources/text/passage.gilbertine-order.gilbertine-rite.woolley-1921-1922.canon-missae-supra-quae.json": {
+     "bytes": 1636,
+     "sha256": "d4a2b40b9f93bc965953545729611b81383f4b5c761231d49a2017655fbf06be"
+    },
+    "structure/sources/text/passage.gilbertine-order.gilbertine-rite.woolley-1921-1922.canon-missae-te-igitur.json": {
+     "bytes": 1866,
+     "sha256": "b4c0783b57ebd97cf28ee7b2302200e5df42e81b325d2e0e5856ad1f7dd29c9b"
+    },
+    "structure/sources/text/passage.gilbertine-order.gilbertine-rite.woolley-1921-1922.canon-missae-unde-et-memores.json": {
+     "bytes": 1747,
+     "sha256": "f26d155a83a4f51d77f3aeefbb3995f4bff2afeaec9327796caa9c4483d8d637"
     },
     "structure/sources/text/passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-greek-2-0-2020.scholium-001-1.json": {
      "bytes": 1545,
@@ -225680,6 +226212,46 @@
     "structure/sources/text/passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-nn-24-25.json": {
      "bytes": 2843,
      "sha256": "a7be3902598d0ba9f79a0a4fcebd22457f37f3b71672d66eb65ab08d87336551"
+    },
+    "structure/sources/text/passage.holy-see.akolouthiai-ton-anonymon.1738-rome-propaganda.chrysostom-anaphora-01-opening-dialogue.json": {
+     "bytes": 2280,
+     "sha256": "760c477e2b93ffab8276a23e6da7f02feae64959353d95c6ae8e9430aac1f193"
+    },
+    "structure/sources/text/passage.holy-see.akolouthiai-ton-anonymon.1738-rome-propaganda.chrysostom-anaphora-02-preface-thanksgiving.json": {
+     "bytes": 3112,
+     "sha256": "06d424bfffdb85a5ade5b659fab6e240d740b4c4d55c282197a5c0dd2b8e19bb"
+    },
+    "structure/sources/text/passage.holy-see.akolouthiai-ton-anonymon.1738-rome-propaganda.chrysostom-anaphora-03-sanctus-and-asterisk.json": {
+     "bytes": 1756,
+     "sha256": "961678383ed5f960bf7bb7078e405365f3ec67d92c01f4810e990f3f16e5512e"
+    },
+    "structure/sources/text/passage.holy-see.akolouthiai-ton-anonymon.1738-rome-propaganda.chrysostom-anaphora-04-post-sanctus-institution.json": {
+     "bytes": 3791,
+     "sha256": "31fe2a3a4e0307a54ef4729c863b89144ce181a24f910406c5a7d7e012e604cb"
+    },
+    "structure/sources/text/passage.holy-see.akolouthiai-ton-anonymon.1738-rome-propaganda.chrysostom-anaphora-05-anamnesis-oblation.json": {
+     "bytes": 1957,
+     "sha256": "091d3df371652afa647f9185764cfd078d211d76cc09fe8c1ef728b8d663e68d"
+    },
+    "structure/sources/text/passage.holy-see.akolouthiai-ton-anonymon.1738-rome-propaganda.chrysostom-anaphora-06-epiclesis.json": {
+     "bytes": 4023,
+     "sha256": "9b67b124abb93f646265882da56fa3693b037425d829aadc87751ab55df2defb"
+    },
+    "structure/sources/text/passage.holy-see.akolouthiai-ton-anonymon.1738-rome-propaganda.chrysostom-anaphora-07-commemoration-of-saints.json": {
+     "bytes": 2746,
+     "sha256": "cd79ea7de285196342a4879a4354ad54dc873e375695b3acbe582460b7ce4152"
+    },
+    "structure/sources/text/passage.holy-see.akolouthiai-ton-anonymon.1738-rome-propaganda.chrysostom-anaphora-08-intercessions-dead-and-church.json": {
+     "bytes": 4167,
+     "sha256": "97da2028cf771e36463dc95b9f94b429becfefac432f6bed59142dd96603cd76"
+    },
+    "structure/sources/text/passage.holy-see.akolouthiai-ton-anonymon.1738-rome-propaganda.chrysostom-anaphora-09-intercessions-hierarch-and-living.json": {
+     "bytes": 3014,
+     "sha256": "1458f4237a82fd5602f2130b8298cc3e88af5188684c263af9d22dfc32a44ad0"
+    },
+    "structure/sources/text/passage.holy-see.akolouthiai-ton-anonymon.1738-rome-propaganda.chrysostom-anaphora-10-concluding-doxology-and-blessing.json": {
+     "bytes": 2056,
+     "sha256": "b38505228b1a281fd11deb361efce999a8d85c599f7793c56c0679c2412a5797"
     },
     "structure/sources/text/passage.holy-see.akolouthiai-ton-anonymon.1738-rome-propaganda.chrysostom-anaphora-anamnesis-oblation.json": {
      "bytes": 1725,
@@ -244109,6 +244681,54 @@
      "bytes": 972,
      "sha256": "3d4e8ce58f4b792939bae893f8fdf413486b8eea198e17d74ab012e761768c61"
     },
+    "structure/sources/text/passage.syriac-catholic-church.kitab-khidmat-al-quddas-1905.1905-sharfeh-patriarchal.diaconicon-qurbono-01-nicene-creed.json": {
+     "bytes": 3002,
+     "sha256": "bfe80cf64fbf33b51df05bf5d2a9df04a61e0bc3bff6100b515dc170625e8aa2"
+    },
+    "structure/sources/text/passage.syriac-catholic-church.kitab-khidmat-al-quddas-1905.1905-sharfeh-patriarchal.diaconicon-qurbono-02-peace-and-stomen-kalos.json": {
+     "bytes": 2382,
+     "sha256": "3c30c2b3e3c561578d65a682a56f4717abb0f22a54e29b86a70d22eef182c541"
+    },
+    "structure/sources/text/passage.syriac-catholic-church.kitab-khidmat-al-quddas-1905.1905-sharfeh-patriarchal.diaconicon-qurbono-03-anaphora-opening-dialogue-and-sanctus.json": {
+     "bytes": 1813,
+     "sha256": "3d1310a54a0d2f686deb2e5cfdf1c0de8204f6ac23b67a2bb3c24250a9c2800b"
+    },
+    "structure/sources/text/passage.syriac-catholic-church.kitab-khidmat-al-quddas-1905.1905-sharfeh-patriarchal.diaconicon-qurbono-04-institution-and-anamnesis-responses.json": {
+     "bytes": 1840,
+     "sha256": "6194047db17180b9f28c02bdaf7e363f47fcb7caae81594f2e600035bee695f5"
+    },
+    "structure/sources/text/passage.syriac-catholic-church.kitab-khidmat-al-quddas-1905.1905-sharfeh-patriarchal.diaconicon-qurbono-05-epiclesis-call-and-responses.json": {
+     "bytes": 1892,
+     "sha256": "e5b232d3991fb836fe88ddc9e99ed17b2cbaa304a61b2852432b2e7d243e04ec"
+    },
+    "structure/sources/text/passage.syriac-catholic-church.kitab-khidmat-al-quddas-1905.1905-sharfeh-patriarchal.diaconicon-qurbono-06-diptych-1-living-fathers.json": {
+     "bytes": 2173,
+     "sha256": "190e8f32ed6c305b9f6a9d88b5f4c158d059099dda43d441e337242231838133"
+    },
+    "structure/sources/text/passage.syriac-catholic-church.kitab-khidmat-al-quddas-1905.1905-sharfeh-patriarchal.diaconicon-qurbono-07-diptych-2-living-brethren.json": {
+     "bytes": 2102,
+     "sha256": "a8df9e95175c401cc8b4bc2ce5133ef45479ddf4f868ee983c8a7f621dc63b0e"
+    },
+    "structure/sources/text/passage.syriac-catholic-church.kitab-khidmat-al-quddas-1905.1905-sharfeh-patriarchal.diaconicon-qurbono-08-diptych-3-kings.json": {
+     "bytes": 1863,
+     "sha256": "4e89bdc445c8028bf1ec8c8a78806edf52be38efda16421fd20cd162eb8e8a07"
+    },
+    "structure/sources/text/passage.syriac-catholic-church.kitab-khidmat-al-quddas-1905.1905-sharfeh-patriarchal.diaconicon-qurbono-09-diptych-4-mother-of-god-and-saints.json": {
+     "bytes": 2215,
+     "sha256": "458f83d72a3f94bfe5ef210f6288a30017d2e1c09b30ead9bc39ea5a967e532f"
+    },
+    "structure/sources/text/passage.syriac-catholic-church.kitab-khidmat-al-quddas-1905.1905-sharfeh-patriarchal.diaconicon-qurbono-10-diptych-5-doctors-and-councils.json": {
+     "bytes": 2802,
+     "sha256": "f0e10d9531757f979a08dd15acaa7fbeca2a6b529ea7e8cfef5d6893c2525676"
+    },
+    "structure/sources/text/passage.syriac-catholic-church.kitab-khidmat-al-quddas-1905.1905-sharfeh-patriarchal.diaconicon-qurbono-11-diptych-6-departed.json": {
+     "bytes": 2241,
+     "sha256": "b589add18a5cbe282d21277d3165c693ba1c9fb2f7d805f613469e9321bd043e"
+    },
+    "structure/sources/text/passage.syriac-catholic-church.kitab-khidmat-al-quddas-1905.1905-sharfeh-patriarchal.diaconicon-qurbono-12-post-diptych-acclamations.json": {
+     "bytes": 1748,
+     "sha256": "d473edec8d6e853c5f55b6e7c02d76059edd02862aa2dc69a27251f6bd02e3bf"
+    },
     "structure/sources/text/passage.syriac-catholic-church.missale-syriacum.1843-rome-propaganda.anaphora-01-preface.json": {
      "bytes": 2275,
      "sha256": "c2b5347f928e0b1a7c05866123d3938d7ab1aaa266363453bf1f06ca07c4c208"
@@ -244157,6 +244777,54 @@
      "bytes": 2637,
      "sha256": "945de6dc2c6db209c46adf782a745802cd2ae633f4c4b03522064059548e325a"
     },
+    "structure/sources/text/passage.syriac-catholic-church.missale.1881-mosul-dominican-nouvelle-edition.diaconicon-qurbono-01-nicene-creed.json": {
+     "bytes": 2857,
+     "sha256": "839e1b9a549585e119f43c93df3d5312a714f24cfa49115570e2c2bdb371f692"
+    },
+    "structure/sources/text/passage.syriac-catholic-church.missale.1881-mosul-dominican-nouvelle-edition.diaconicon-qurbono-02-peace-and-stomen-kalos.json": {
+     "bytes": 2406,
+     "sha256": "ff61fe8dfb86ffc63f197341c578d170b72b8278a272817d974b7a76718a9377"
+    },
+    "structure/sources/text/passage.syriac-catholic-church.missale.1881-mosul-dominican-nouvelle-edition.diaconicon-qurbono-03-anaphora-opening-dialogue-and-sanctus.json": {
+     "bytes": 1718,
+     "sha256": "401ce45bb48bf434056cc2a3b17c4b52a3646e61a87e86a790c25667a2e7fa0a"
+    },
+    "structure/sources/text/passage.syriac-catholic-church.missale.1881-mosul-dominican-nouvelle-edition.diaconicon-qurbono-04-institution-and-anamnesis-responses.json": {
+     "bytes": 1748,
+     "sha256": "218b7ed1d487bd6f15de2d52e3fb2ab665ac2f4ebe17b94c1ff833b5e57671a0"
+    },
+    "structure/sources/text/passage.syriac-catholic-church.missale.1881-mosul-dominican-nouvelle-edition.diaconicon-qurbono-05-epiclesis-call-and-responses.json": {
+     "bytes": 1864,
+     "sha256": "0f1fe44afae1ccdf75e1c42daf0fcbd57379514c84edc416b4fcd2d372316be0"
+    },
+    "structure/sources/text/passage.syriac-catholic-church.missale.1881-mosul-dominican-nouvelle-edition.diaconicon-qurbono-06-diptych-1-living-fathers.json": {
+     "bytes": 2145,
+     "sha256": "f95b7ab6c30685c489aca43881891434594513f65438c18f6cb502f0a14da482"
+    },
+    "structure/sources/text/passage.syriac-catholic-church.missale.1881-mosul-dominican-nouvelle-edition.diaconicon-qurbono-07-diptych-2-living-brethren.json": {
+     "bytes": 2087,
+     "sha256": "aa9f13c4877fd807d111050f2d02c074602e0995bd7ea6f43cd7edf5905649dd"
+    },
+    "structure/sources/text/passage.syriac-catholic-church.missale.1881-mosul-dominican-nouvelle-edition.diaconicon-qurbono-08-diptych-3-kings.json": {
+     "bytes": 1798,
+     "sha256": "b006cda9490553241af78b5f9c0d0c842d17033d992ee65034f6dc9d3d11fe04"
+    },
+    "structure/sources/text/passage.syriac-catholic-church.missale.1881-mosul-dominican-nouvelle-edition.diaconicon-qurbono-09-diptych-4-mother-of-god-and-saints.json": {
+     "bytes": 2293,
+     "sha256": "f7bbd828967f8674b400417b7db5375dbafb3bc39c3387f174c5e5ab2bd5d704"
+    },
+    "structure/sources/text/passage.syriac-catholic-church.missale.1881-mosul-dominican-nouvelle-edition.diaconicon-qurbono-10-diptych-5-doctors-and-councils.json": {
+     "bytes": 2872,
+     "sha256": "7879e9d3eaeb4dc88718d0c0bd6f63afcc41b97c4a08b45beace9c32b8e3a5cf"
+    },
+    "structure/sources/text/passage.syriac-catholic-church.missale.1881-mosul-dominican-nouvelle-edition.diaconicon-qurbono-11-diptych-6-departed.json": {
+     "bytes": 2262,
+     "sha256": "764daf89ef1053912d33f01aad54158560c0c92902c49428c4bbc7568d81588c"
+    },
+    "structure/sources/text/passage.syriac-catholic-church.missale.1881-mosul-dominican-nouvelle-edition.diaconicon-qurbono-12-post-diptych-acclamations.json": {
+     "bytes": 1714,
+     "sha256": "c4955720cd2d86eb08e16d27d4a4c2d7a738fc9c69c042aa3303d50928b56e35"
+    },
     "structure/sources/text/passage.syro-malabar-catholic-church.ordo-chaldaicus.1906-puttenpalli-mar-thoma-shliha.addai-mari-01-opening-dialogue.json": {
      "bytes": 1744,
      "sha256": "a3ce088338d63f497b306c12e709521254c0121b72639f4031180adcec6a09dd"
@@ -244188,6 +244856,22 @@
     "structure/sources/text/passage.syro-malabar-catholic-church.ordo-chaldaicus.1906-puttenpalli-mar-thoma-shliha.addai-mari-08-institution-narrative.json": {
      "bytes": 2181,
      "sha256": "41721c9c471302a5505d591d680b048c3ac7442c8ceb8a2285c41846e190d886"
+    },
+    "structure/sources/text/passage.syro-malabar-catholic-church.preparation-for-qurbana.1898-mannanam-mar-yusuf.preparation-qurbana-01-opening-pater-noster.json": {
+     "bytes": 3240,
+     "sha256": "5904a143236ca3d1d563e7b2a1a94180e3b4b535072c806249de8e10b48adc50"
+    },
+    "structure/sources/text/passage.syro-malabar-catholic-church.preparation-for-qurbana.1898-mannanam-mar-yusuf.preparation-qurbana-02-opening-slota.json": {
+     "bytes": 1795,
+     "sha256": "d49f0c26448a98d3f1f5c238c0e49b2be755edbda624f68f05e96784e7b3c958"
+    },
+    "structure/sources/text/passage.syro-malabar-catholic-church.preparation-for-qurbana.1898-mannanam-mar-yusuf.preparation-qurbana-03-laku-mara-and-slota.json": {
+     "bytes": 2209,
+     "sha256": "e9aa84bb747f46468be3c8be403259f4280c46a0a31e3f21ed8627c8f2e2dd59"
+    },
+    "structure/sources/text/passage.syro-malabar-catholic-church.preparation-for-qurbana.1898-mannanam-mar-yusuf.preparation-qurbana-04-trisagion-and-slota.json": {
+     "bytes": 2205,
+     "sha256": "4f540688c82ca7fab301a5a2be175da6245e582c4b97bc1a9c18883d73e99c89"
     },
     "structure/sources/text/passage.teresa-of-avila.libro-de-la-vida.lewis-zimmerman-1904.32.6-11.json": {
      "bytes": 8766,
@@ -256748,17 +257432,17 @@
    },
    "id": "sources",
    "inputs": {
-    "content": "0181459ca4c8998fedfe2e3fdb4f911a89bdc009b1f84e177ed4fe759128ae12",
-    "count": 106730,
+    "content": "a0a7d7ec85ca864337d85e4b5dae9505ec01ccce42d4731fa4799f5152144194",
+    "count": 106944,
     "generator": "22180cf0a13ab6d3b0028d7aa5d673315a02919b30fda73f21581f104df523e4",
     "lock": "62ed728e10b17c7b6dfeb6374c13b017114a326e33d3fc30e66f4b6576f87306",
-    "membership": "7c4718275b40fc0a9655254aee20cd1f7f5011602dbd7064d242dcd7c6893249",
-    "rights": "54423ebbdd600ff3b71aafdf70837347d7b0edc1740c92fdc8c1b892d6fadb26",
+    "membership": "422d44f544a9de9983156d9f8c941c598d6747f05d55f3921c61717a3e9831a5",
+    "rights": "46a6a14e9c63f334a3693ceb38af8dda388a71350bd42ed75672846f424ac434",
     "schema": "triptych-browser-product-inputs/v1",
-    "sha256": "5dc38f19fe76b89f39b7509e15b41610071710140599ed8ca2e758253ca445d7"
+    "sha256": "64dcc7ef5f183f9b2c1cf8c435fd126ddafcfe6dd580f8d0866e46cd72a10728"
    },
-   "key": "da034de8dc83c3eea58eab77a6321472fda0715c0f89d279a384e73234a84c6e",
-   "path_set_sha256": "7240ebb5b06c495ad0f7f14afdd3c35cce5c64b04047482cf3fc089fc7c136ee"
+   "key": "db6a0fc47cbbab7ded036e5ed2403e8992efca56a3af703f2aebc78382795ca4",
+   "path_set_sha256": "d575e69f834ecf4e957ef90508c7ddc7c8ba22bd187bf090c6e9b8ff51a0b689"
   },
   {
    "bytes": 37235900,
@@ -258367,16 +259051,16 @@
    },
    "id": "web-editions",
    "inputs": {
-    "content": "b29770927b9716269eb9e7c82ab42ec85ad77c962d5ac44f14bc906eae09af73",
-    "count": 107213,
+    "content": "9a7ceba02c8bb3cd5e72d529937da7198704ac5f518ac471a4df987f94210b1f",
+    "count": 107427,
     "generator": "4f6c8d45baee8249ef67b80c1904b0d91c9cca93dcf2f5592dc0e341b375d6e0",
     "lock": "62ed728e10b17c7b6dfeb6374c13b017114a326e33d3fc30e66f4b6576f87306",
-    "membership": "66a914eb723caa5b2c3240697fe61776b2ac61d33e6e2d5028b16bdec66d3e39",
-    "rights": "7c50edb29872bb8e2e898092ea3df25ce34c0710be28fc6cfc807784c2f7be8d",
+    "membership": "a8189592a74e1e5b1d6c23b9cc1a71ce53d73adfd3a0954b773ddf4caa20f77a",
+    "rights": "1583de11edc451d5de7912e73f9e8fe27ce2616760a1ed8b557d4c5aa5932ea7",
     "schema": "triptych-browser-product-inputs/v1",
-    "sha256": "d7096458e0fb22982cb58c2a93260d1ec89326c01d5593216b24e555a7c9f072"
+    "sha256": "0e428f19630cd5fa090bbf44333f717cc75452030df0407ab900e9fc7ae4739c"
    },
-   "key": "3bdaf1cd5cdbc8d77bd1f1ff80e03fa1bb6d834a7a3970a622f97ec642254664",
+   "key": "5aabd91f802415375fc6e65ebb8281efad162502e5694e96d1a4b704174959b4",
    "path_set_sha256": "df797bf3c5c2ff1d4892474eb5fe550f215247328dfe6c01ba36d041df8f4ff8"
   }
  ],
