@@ -1,11 +1,11 @@
 inventory_schema = 1
 record_type = "publication-source-inventory"
 provider = "claude"
-audited_on = "2026-12-04"
+audited_on = "2026-12-06"
 discovery_rule = "src/claude/**/main.tex"
-publication_count = 79
-source_surface_file_count = 3217
-snapshot = "sha256:db54d9f7ff65c6440de3b85e2fc2b864b83e6140276000387cc655875b4445f4"
+publication_count = 80
+source_surface_file_count = 3253
+snapshot = "sha256:1c7a8347cb69d2a8f7188ee4f543a7836f96550b8a7c1932f00288c958653eb3"
 
 [[owners]]
 id = "owner.articles.faith.four-last-things"
@@ -457,6 +457,17 @@ inventory_state = "sources-categorized"
 source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "patristic", "repository-internal", "scholastic", "scripture", "secondary"]
 [[documents.record_owners]]
 id = "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent"
+relationship = "local"
+
+[[documents]]
+id = "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"
+main = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "repository-internal", "scholastic", "scripture", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"
 relationship = "local"
 
 [[documents]]
@@ -6734,6 +6745,222 @@ path = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-a
 sha256 = "a43e0df9283e3ce37b1daef5e8b3560d67bea512ce34cecbfe7597f7d9073a07"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/blocking-findings-v1.toml"
+sha256 = "27d295bd8fa352a53040371a33796009ea3654f9fca57c9119f817730d6abe26"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/generated/scriptural-date-location-page.tex"
+sha256 = "5ac0d713ee71b77ef1249b27a18085f28bf1745d169e3d59d1d0df350fdda9f7"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/generated/scriptural-date-location.tex"
+sha256 = "ee2d400e8e93e389853e816feeeab23c618ee0157c419608bdeb61eaee395e2d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/homily.tex"
+sha256 = "7c9b1f7d1f704059956cdb2b8dd98b38beb695038a4e41b70f972364a3169531"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/main.tex"
+sha256 = "375a864df8b622f6f084ac347f924b7fb4529e13dd39da94389f99904263aaab"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/proper-components.toml"
+sha256 = "4de874aacee8b07d2ba8cbbdf104e420447ede76590d8cdfb50e8b34c43213e0"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/propers/retrieved.txt"
+sha256 = "9fb797a2fe6f35c0be84e6af2e42f234e417d3117dded164f25a6fac63790e8a"
+kind = "local-evidence-payload"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/propers/verified.md"
+sha256 = "50c6c7389026052737fcbf03389fd656660c0fa43eea92ea49c4602819493a20"
+kind = "proper-verification"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/publication.toml"
+sha256 = "d1a3a60750c57fb19542ef0bf32f2e1e3311604da32b0e101aff3505005c840c"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/chronology-annotations.tex"
+sha256 = "e08ac45893726d6c0587b2a59bff0f2fda1d22ffe4cc80e8001c6ab9416d80ad"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/chronology-table.tex"
+sha256 = "7633a085e96ba97a15ee4072a3be8c6b4064b3e2876f3882d91c82f25245f161"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/chronology.toml"
+sha256 = "6c22b936b88cc9030d36fcd59079d5a2776880680395e611a50241888bfb4484"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/context.md"
+sha256 = "e072567172932ec329232f1db12e1df7d2c57040d5a5bd7711f959cec606ab80"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/interpretations.md"
+sha256 = "3e66c553187565005a298ecb078e13414dfe740efb6d6d7755c805c079bc4fff"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/production-review.md"
+sha256 = "81e67d938b6cbed01ec8fbccf65ce382e366953b27ca220d66900520d5312430"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/review-dependencies.toml"
+sha256 = "e031d41367520c262b66dfebd4df4940d36ba23f0bc61082628fd0be6088b9aa"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/scope.md"
+sha256 = "9a1e1267e9a80dc911609fd8483d69b0092fe1475fbc75e10ab9e990e0bd49b4"
+kind = "research-scope"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/source-bindings.toml"
+sha256 = "ae1ca7a90ecf4e9fc7c5b969190c4f7ac9a43636f929aab706c6d0aadf5afe9a"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/source-dispositions.toml"
+sha256 = "7bbc96267e899d1b668691b737c67143ccd5000093f154cdbdc0d4b7772767d0"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/00-opening.tex"
+sha256 = "e51f314291d59795f5ec325dd804c7107f855a3fd4f70f933a58e65d70b8d3a0"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/05-appointed-texts.tex"
+sha256 = "63640fb6a21b57630576f6c593818d977c81cf99f5b8982a2fee03b1107acfba"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/10-each-element.tex"
+sha256 = "39014d06492e0aef3f008d53008d89c05c9b38e21cf899e09285890c5b852296"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/20-rain-and-earth.tex"
+sha256 = "bfdca024b99dd69f5af732b0d52cdb3cb57c903b4cc82aa493a3a88af2a7ec37"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/30-way-into-the-heart.tex"
+sha256 = "ba0efa8e75e432b3a010f487b6d93a01a8dd5255b49063444ace2ad501416163"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/40-judge-and-sight.tex"
+sha256 = "44faaee90e69e23c09720017e70778169b1adfdb9a3c60dd0c295cf363ec8793"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/60-comparison.tex"
+sha256 = "f1df176643ee52015f0065fca74098f80efc39022ae8eb95d3584f50a60da948"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/90-apparatus.tex"
+sha256 = "76a277aaff661e936a1b50e3d5d3653d2616f056a18ca39cc4d4bf62b701b1a5"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/concise/01-inventory.tex"
+sha256 = "1b24ad9449c35ae096eb3758542cd46a40a483884f9ca47511eb56b1cd25cbba"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/concise/02-overview.tex"
+sha256 = "095745d273b0fa5b22ed879d920ede74b091206996b9cd86d7a9d0ca01449ab4"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/concise/04-themes.tex"
+sha256 = "b506e0f026b2ab3265e864ed7fdf9325329ed798bbd04df1ac3c6647987e1262"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/concise/10-commentary.tex"
+sha256 = "7ad8116b858fa627083b89ac39232a1d1452ec5fbf20159df9bd43c7901156e5"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/concise/90-apparatus.tex"
+sha256 = "d74e3f5b9726cbab0779e0f47611892ec4d29bae314f971045edb11d80cf2c81"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/homily/10-homily.tex"
+sha256 = "15bf0d6c3b5d667f9886bc2b15ea0f21292390a10fe50162f347ce5c84996797"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/homily/90-note.tex"
+sha256 = "9f5a5363d6aa6720b28083e259a94cf6e0edd73a727a405d3c17c4e63da8c7cd"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/synthesis.tex"
+sha256 = "d1ec6acb67f29cf49c2227138dda6119a88a391ae237a9347b73a458a4f2bafe"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/web-edition.toml"
+sha256 = "ec6cdfc0af56a64ca1c66fb4f2efa304261855052c7af93bfcca090225d34815"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/1962/propers/temporal/48-eighth-after-pentecost/format.tex"

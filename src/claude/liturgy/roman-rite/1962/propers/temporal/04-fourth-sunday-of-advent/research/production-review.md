@@ -503,3 +503,50 @@ with the reviewed abbreviation repair.
 conversion and its review are later stages.
 
 **Upstream.** No defect in the research records, either study or the homily was found.
+
+## Install-publication, iteration 0 (6 December 2026)
+
+**Completed reviews.** The run's recorded results. The SHA-256 is that of the accepting result. Every
+recorded result file still has its recorded hash, and the five review seals, recomputed with the
+pipeline's own commands before and after this stage's edits, equal the inputs the accepting reviews
+sealed.
+
+| Review | Iterations and dispositions | Accepting result SHA-256 |
+| --- | --- | --- |
+| Research review | 0 changes required (5 blocking, 4 advisories, 1 observation); 1 changes required (1 blocking, 4 advisories, 3 observations); 2 changes required (1 blocking, 2 advisories, 4 observations); 3 changes required (1 blocking, 2 advisories, 3 observations); 4 pass, 1 advisory, 2 observations | `72f0248abe07a87fcd5028f31c5d5816257e2915aac1f990ea76f54fb54cb186` |
+| Study review | 0 changes required (6 blocking, 2 advisories, 1 observation); 1 changes required (1 blocking, 3 advisories, 1 observation); 2 pass, 2 advisories, 1 observation; 3 pass, 4 advisories, 2 observations | `49b547faa9cfc34a3f2c753aae7c64f9df387d9de7e0013f33368edbbc407298` |
+| Synthesis review | 0 pass, 3 advisories, 2 observations; 1 pass, 4 advisories, 1 observation | `d5c61120040a29e60fc01e1eaced9742973950e42c81f268938810d08a46fac2` |
+| Homily review | 0 pass, 6 advisories; 1 pass, 9 advisories | `43504486e72083a88d2b7255ad6c5c77c55f121cf5c1d77f024bfd41d7e1a68c` |
+| Artifact gates | 0 pass; 1 pass | `8d6a7c139b783c8489d67a5012f7cc8e3099b15e615f90603c523961611646cd` |
+| Web review | 0 changes required (1 blocking, 1 advisory, 1 observation); 1 pass, 2 advisories, 3 observations | `deb596cc6d54cf2f0fce2d71ca24561e5316211de96b14fc83641656fa7c0580` |
+
+Study review 3, synthesis review 1 and homily review 1 judged the WEB-001 abbreviation repair that web
+review 0 required; web review 1 passed the repaired conversion.
+
+**Web edition.** A fresh conversion of the study is byte-identical to the reviewed one (SHA-256
+`c46ab06732177d91232c50146673f338c4a38b41b030cc08118ada09706b60dd`, as in
+`research/web-artifact.json`), and the edition's derived revision stamp is still
+2026-12-06T20:21:48Z from committed sources. `web-edition.toml` records web review 1 as the study
+reader's inspection. No review of the synthesis and homily conversions ran, so those readers are
+converter-verified only.
+
+**Release records and catalog.** `make add-publication` created the three release records, each `alpha`
+under `perpetual-public-repository-2026`. In `library/traditional-latin-mass.md`, row 04's Claude cell,
+until now `Planned`, links the three readers, and the page has one `claude:` marker for the leaf. The
+GPT and Gemini cells of the row still read `Planned`; no other row or marker changed. No PDF was built
+or linked.
+
+**Checks run before the shared records were refreshed.** `tools/tpt web-edition check --leaf`: 3 readers
+convert with every fidelity audit. `scripts/_proper_study.py check`, publication phase, with the options of
+the publication gate: passed.
+
+**Shared records.** The Claude publication inventory, its classification review, the browser-product
+descriptor and the release bindings are refreshed after this entry is written, because some of them bind
+this file. The stage's result reports their outcomes. The source-family migration check still fails on
+the stale pinned `canonical_catalog_snapshot` recorded at build-artifacts; this stage does not refresh that
+shared ledger.
+
+**Standing findings.** WEB-003 (one psalm verse cited as "Heb. 57:7" where the study's own convention
+gives 57:8) and WEB-004 (U.S.C. not expanded in the rights paragraph of both studies) stand as web-review
+advisories. They, the advisories of the other reviews and the observations are in
+`evaluations/blocking-findings-v1.toml`.
