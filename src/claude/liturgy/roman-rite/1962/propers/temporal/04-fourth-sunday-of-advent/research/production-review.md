@@ -346,3 +346,160 @@ this run's source registrations, which change it again.
 conversion and its review are later stages.
 
 **Upstream.** No defect in the research records, either study or the homily was found.
+
+## Author-study, iteration 3 (6 December 2026)
+
+**Scope.** A repair of the study against the one blocking finding of web review iteration 0
+(WEB-001, unexpanded abbreviations). Changed: `sections/00-opening.tex`,
+`sections/05-appointed-texts.tex` and `sections/90-apparatus.tex`, at the places the finding
+names, and this entry. No citation, locus or quotation was changed, and no research record
+was changed.
+
+**What changed.**
+
+- The scope appendix expands *Rubricae generales* (RG) and *Rubricae generales Missalis
+  romani* (RGMR) at their first citations, and the Church Music Association of America
+  (CMAA) at the first mention of its facsimile.
+- The References expand Migne, *Patrologia Latina* (PL) at the first PL entry and *Nicene and
+  Post-Nicene Fathers* (NPNF) at the first NPNF entry.
+- The opening cites the Gradual's verse as Ps 144:18, "145:18 in the Hebrew numbering", and
+  says before the map table that its psalms carry the Missal's number with the Hebrew number
+  after "Heb.". The Alleluia note cites the Letter as "Hebrews 10:37", so that "Heb." stands
+  only for the Hebrew numbering.
+- The advisory WEB-002 was not acted on. The sentence it names is the one place where the
+  third interpretation says that it follows Gregory rather than Chrysostom and Cyril on
+  Lk 3:6, and study review iteration 0 (STU-002) asked that this marker be kept there.
+
+**Extent.** Words by `wc`, TeX included: opening 1,111; appointed texts 1,692; scope and
+References 1,369; the other sections are unchanged. The substantive exposition is about
+10,000 words. No print proof was made in this iteration.
+
+**Checks run before submission (all passed).** The study-preflight set, as in iteration 2,
+with the web-edition probe into this run's `artifacts/author-study-0003/web-probe`, whose
+Markdown was read at every changed passage and found to carry the expansions as written.
+
+**For the companions.** The concise study's References and the homily's note print PL, NPNF and
+CMAA without expansion; they are rederived and reviewed after this stage.
+
+## Derive-synthesis, iteration 1 (6 December 2026)
+
+**Scope.** The concise study rederived after author-study iteration 3 expanded the study's
+abbreviations (WEB-001). Changed: `sections/concise/04-themes.tex`,
+`sections/concise/10-commentary.tex` and `sections/concise/90-apparatus.tex`, the contribution
+record and this entry. `publication.toml`, `synthesis.tex`, the generated date page, the
+inventory, the overview, the study and the research records were not changed. Every other
+sentence of the accepted concise study stands as synthesis review iteration 0 passed it.
+
+**What changed.**
+
+- The References name the facsimile of the 1962 typical edition as published by the Church
+  Music Association of America, without the letters CMAA, which the concise study uses
+  nowhere else. They expand Migne, *Patrologia Latina* (PL) at the first PL entry and *Nicene
+  and Post-Nicene Fathers* (NPNF) at the first NPNF entry, as the study does. The scope note
+  already cites the *Rubricae generales* by name and does not use RG or RGMR.
+- The themes cite the Letter as "Hebrews 10:37", as the study now does. The concise study does
+  not use "Heb." for the Hebrew psalm numbering: page 1 gives the Hebrew number in parentheses
+  and says so.
+- The standing advisory SYN-001 is cleared: in Schuster's comparison of the kingdom to a little
+  plant, "like" now stands outside his quotation marks.
+
+**Extent.** By `wc`, TeX included: map 471 words, overview 312, themes 1,533, commentary
+4,934, scope and References 1,010. The substantive text (themes and commentary) is about 6,470
+words. An author proof exported through `tools/print-document` into the worker's scratch area
+(revision stamp marked uncommitted) has 12 pages: map and overview on page 1, the generated
+date page on 2, themes on 3 and 4, commentary from 5, References and the rights colophon
+ending on 12. It is not a print review.
+
+**Checks run (all passed).** `tools/tpt document-types refresh --check`; `scripts/_proper_study.py
+check` for the synthesis edition with the presentation, format, authority and orientation (v3)
+requirements; `tools/tpt check-proper-components` (scope and content, synthesis edition);
+`tools/document-schema check`; the twelve `check-content-preflight` checks of the synthesis
+preflight, provenance-matches-run against this run included.
+
+## Derive-homily, iteration 1 (6 December 2026)
+
+**Scope.** The homily rederived after author-study iteration 3 and derive-synthesis iteration 1
+expanded the studies' abbreviations (WEB-001). Changed: `sections/homily/90-note.tex`, the
+contribution record and this entry. The spoken body (`sections/homily/10-homily.tex`),
+`publication.toml`, `homily.tex`, both studies and the research records were not changed.
+
+**What changed.**
+
+- The References name the facsimile of the 1962 typical edition as published by the Church
+  Music Association of America, without the letters CMAA, which the homily uses nowhere else.
+  They expand Migne, *Patrologia Latina* (PL) at the first PL entry (Gregory), and the
+  Chrysostom entry gives "first series" for "1st ser.". The homily already names the *Nicene and
+  Post-Nicene Fathers* in full and does not use NPNF, RG, RGMR or "Heb.".
+- The longer Missal entry put the rights colophon alone on a fourth page of the print proof. To
+  keep it on the page of the References, the audience paragraph of the note drops the page
+  numbers of its parenthetical Missal locus (they stand in the References entry) and the word
+  "Sunday" before the date, which *Dominica quarta Adventus* already states.
+
+**Against the changed studies.** The study's changes are in its opening, its Alleluia note and its
+scope appendix and References; the concise study's in its References, one citation in its themes
+and one quotation mark in its commentary. Apart from the forms of reference repaired above, none
+touches a passage, locus or quotation the speech or the note uses: the speech quotes neither the Gradual, the Alleluia verse nor Schuster. Every
+sentence of the speech and the rest of the note stands as homily review iteration 0 passed it.
+
+**Length.** 1,421 words, counted again in this iteration with `wc -w` on the body with comment
+lines and markup removed and checked with a Pandoc plain-text conversion, which gives the same
+number. The body is unchanged from the reviewed text, so the note's length and pace estimate
+stand. Nobody has delivered or timed it.
+
+**Checks run (all passed).** The homily-preflight set: `tools/tpt document-types refresh --check`;
+`scripts/_proper_study.py check` for the homily edition with the presentation, format, authority
+and orientation (v3) requirements; the eleven `check-content-preflight` checks for the homily
+edition; and provenance-matches-run against this run. Also `tools/document-schema check` (no
+source schema error). An author proof built with `tools/print-document build --edition homily`
+into the worker's scratch area, stamped as from uncommitted sources, has 3 pages, with the
+References and the rights colophon on page 3; its log has no overfull box and no undefined
+reference. It is not a print review.
+
+**Upstream.** No defect in either study or in the research records was found.
+
+## Build-artifacts, iteration 1 (6 December 2026)
+
+**Scope.** Source validation of the three declared outputs and of the closure of the four accepted
+reviews, after the abbreviation repair (WEB-001) changed the study, the concise study and the homily
+note and their reviews passed again. No print export was requested: no PDF was built, and no page
+count, font, log or raster was checked. This entry is the stage's only edit.
+
+**Schema and owning gates.** `tools/document-schema check --phase content --run-gates`: 1 document, 3
+outputs, 0 errors. Its gates for generation metadata, proper components and content preflight pass. The
+twelve preflight checks also pass for each edition read alone (References entries: study 20, concise
+study 17, homily 7), including `provenance-matches-run` against this run. `tools/check-web-edition`
+passes.
+
+**Entrypoints, components and chronology.** The entrypoints and the date page are current with
+`proper-study-v1` (`tools/tpt document-types refresh --check`). The artifacts-phase source check for 20
+December 2026, and the content-phase check of each edition, with the presentation, format, authority,
+orientation and orientation-v3 requirements, pass, as does the research-phase check with source
+dispositions. The chronology record is current: 6 scriptural elements, 19 corpus assertions and 18
+generated rows in each study; the homily makes no chronology claim.
+
+**Repository source checks.** `make -k check-sources` fails only in `check-publication-inventories`,
+because the leaf is not yet in the Claude inventory, which install-publication owns. The source-family
+migration check, run alone, still fails on the stale pinned `canonical_catalog_snapshot`, as recorded at
+iteration 0; the staleness predates this run.
+
+**Source identities** (`tools/document-schema identities`):
+
+| Identity | Inputs | SHA-256 |
+| --- | ---: | --- |
+| content | 31 | `7e68fc92e8fe28221b6d95cd31e2f41614ed5e165b7b6084d92a40c12360763d` |
+| evidence | 244 | `b94ef3479b56e93a7d57efec661489b866b66ee57204715f4de8b118472200f5` |
+| render | 1,830 | `db77b38df450edecfc85ed853aad8f758ee1823da94f82feaa5beab7978af3cb` |
+| study output | 2,067 | `ecb73a6e27c73c409e710d04e503bae27ec9f3ca408badcf8263ef544a24579d` |
+| concise output | 2,067 | `d2a101e6c21068a90e55c99049a6ae250ee120502dc76733e4365bc47f10d52a` |
+| homily output | 2,067 | `372dadc3df3624921f2bacb44b002065f9963c4d4c1bf1fc3fd37983fc39987a` |
+
+The evidence identity is unchanged from iteration 0; the content, render and output identities moved
+with the reviewed abbreviation repair.
+
+**Review closure.** Fresh seals equal the inputs accepted by research review 4 (1,909 files), study review 3
+(21), synthesis review 1 (16) and homily review 1 (10). This record is in none of the seals or identities.
+
+**Limits.** These checks do not establish fidelity to the sources or the quality of any reader. The web
+conversion and its review are later stages.
+
+**Upstream.** No defect in the research records, either study or the homily was found.
