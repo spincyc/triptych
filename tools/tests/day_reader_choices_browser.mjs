@@ -963,13 +963,20 @@ async function testTranslationWitnesses(cdp, base) {
   assert.ok(partial.witnessChoices.every((id) => id.startsWith('mass/')));
   assert.deepEqual([...new Set(partial.witnessOptions)].sort(), Object.keys(allSoulsEnglishRoles).sort());
   assert.deepEqual(partial.witnessLimitations, []);
+  const disclosureState = await evaluate(cdp, `(() => {
+    const el = document.querySelector('.translation-witness-disclosure');
+    return el ? { open: el.open, height: Math.round(el.getBoundingClientRect().height) } : null;
+  })()`);
+  assert.ok(disclosureState && disclosureState.open === false && disclosureState.height <= 56,
+    'translation witness chooser should start collapsed as a compact bar: ' + JSON.stringify(disclosureState));
+  await click(cdp, '.translation-witness-disclosure > summary');
   const tree = await cdp.send('Accessibility.getFullAXTree');
   const witnessRadioNames = tree.nodes.filter((node) => node.role?.value === 'radio')
     .map((node) => node.name?.value).filter(Boolean);
-  for (const [name, count] of [['Lyra Catholica', 1], ['Eugene Cummiskey', 3],
-      ['The New Roman Missal', 2], ['1946 Benziger printing', 1], ['Hymns Ancient and Modern', 1], ['Triptych study English', 2]]) {
+  for (const [name, count] of [['Lyra Catholica', 1], ['Cummiskey', 3],
+      ['Lasance & Walsh (1945/55)', 2], ['1946 Benziger', 1], ['Hymns A&M', 1], ['Triptych Study English', 2]]) {
     assert.ok(witnessRadioNames.some(label => label.includes(name) && label.includes(count + ' of 9 uses')),
-      'Missing accessible witness and count: ' + name);
+      'Missing accessible witness and count: ' + name + ' in ' + JSON.stringify(witnessRadioNames));
   }
   const focusedEvent = partial.witnessAnchors[0];
   assert.ok(focusedEvent);

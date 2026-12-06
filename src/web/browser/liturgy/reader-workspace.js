@@ -1182,10 +1182,10 @@
       const layerList = doc.createElement('div');
       layerList.className = 'ws-layer-list';
       [
-        { id: 'mode-text-display', label: 'Parallel Latin beside prayers', sync: false },
-        { id: 'mode-scripture-companion', label: 'Latin Vulgate beside Scripture', sync: false },
+        { id: 'mode-text-display', label: 'Latin alongside prayers', sync: false },
+        { id: 'mode-scripture-companion', label: 'Latin Vulgate alongside Scripture', sync: false },
         { id: 'mode-rubrics', label: 'Show Ordinary rubrics', sync: true },
-        { id: 'mode-inline-sources', label: 'Inline source notes', sync: true },
+        { id: 'mode-inline-sources', label: 'Show source notes beside prayers', sync: true },
         { id: 'mode-why', label: 'Show “Why this Mass”', sync: false }
       ].forEach(function (spec) {
         const box = doc.getElementById(spec.id);
@@ -1608,7 +1608,7 @@
         } else if (w && w.active) {
           nameSpan.textContent = w.active.shortTitle;
         } else if (w && w.unresolved) {
-          nameSpan.textContent = 'Choose translation…';
+          nameSpan.textContent = 'Translation';
         } else {
           nameSpan.textContent = orations === 'en' ? 'English' : orations;
         }
@@ -1669,14 +1669,19 @@
         syncContentsWing();
         if (ui.inspectorOpen) renderInspector();
         if (ui.popoverOpen) renderWitnessPopover();
-        if (ui.pendingAnchor) {
+        if (typeof win.requestAnimationFrame === 'function') {
+          win.requestAnimationFrame(function () {
+            if (ui.inspectorOpen) renderInspector();
+            if (ui.pendingAnchor) {
+              const pending = ui.pendingAnchor;
+              ui.pendingAnchor = null;
+              restoreReadingAnchor(pending);
+            }
+          });
+        } else if (ui.pendingAnchor) {
           const pending = ui.pendingAnchor;
           ui.pendingAnchor = null;
-          if (typeof win.requestAnimationFrame === 'function') {
-            win.requestAnimationFrame(function () { restoreReadingAnchor(pending); });
-          } else {
-            restoreReadingAnchor(pending);
-          }
+          restoreReadingAnchor(pending);
         }
       }
     }

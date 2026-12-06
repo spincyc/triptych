@@ -70,8 +70,15 @@
     wrapper.appendChild(title);
     let settings = wrapper;
     if (missal && selected) {
-      settings = T.el('details', 'proper-choice-settings');
-      settings.appendChild(T.el('summary', null, 'Change source option'));
+      settings = T.el('details', 'reader-inline-control proper-choice-settings');
+      const selectedName = T.titleCase(String(selected).replace(/[-_]+/g, ' '));
+      const summary = T.el('summary');
+      summary.append(
+        T.el('span', 'inline-control-label', 'Source option'),
+        T.el('span', 'inline-control-meta', selectedName),
+        T.el('span', 'inline-control-action', 'Change')
+      );
+      settings.appendChild(summary);
       wrapper.appendChild(settings);
     }
     if (!missal) {
@@ -81,8 +88,13 @@
     }
     const basis = T.el('p', 'composed-note proper-choice-basis', event.choiceBasis);
     if (missal && !selected) {
-      const detail = T.el('details', 'proper-choice-settings');
-      detail.appendChild(T.el('summary', null, 'Source of these alternatives'));
+      const detail = T.el('details', 'reader-inline-control proper-choice-settings');
+      const detailSummary = T.el('summary');
+      detailSummary.append(
+        T.el('span', 'inline-control-label', 'Source of these alternatives'),
+        T.el('span', 'inline-control-action', 'Show')
+      );
+      detail.appendChild(detailSummary);
       detail.appendChild(basis);
       wrapper.appendChild(detail);
     } else settings.appendChild(basis);
@@ -262,9 +274,12 @@
 
   function memorialPrayerControl(input, role, sources, feria) {
     const T = input.T;
-    const control = T.el('details', 'memorial-prayer-source');
+    const control = T.el('details', 'reader-inline-control memorial-prayer-source');
     control.dataset.memorialPrayer = role;
-    const summary = T.el('summary', null, role + ' · Choose a source');
+    const summary = T.el('summary');
+    const summaryLabel = T.el('span', 'inline-control-label', role);
+    const summaryAction = T.el('span', 'inline-control-action', 'Choose');
+    summary.append(summaryLabel, summaryAction);
     control.appendChild(summary);
     const picker = T.el('select');
     const label = T.el('label', null, 'Prayer source ');
@@ -326,7 +341,8 @@
       const key = picker.value;
       const choice = options.get(key);
       content.replaceChildren();
-      summary.textContent = role + (choice ? ' · ' + choice.label : ' · Choose a source');
+      summaryLabel.textContent = choice ? role + ' · ' + choice.label : role;
+      summaryAction.textContent = choice ? 'Change' : 'Choose';
       if (!choice) return;
       try {
         await root.LiturgyReaderProperPayload.hydrate({
@@ -410,9 +426,14 @@
     const chants = input.mass.off_date_chants;
     if (!chants || !chants.length) return null;
     const T = input.T;
-    const control = T.el('details', 'memorial-prayer-source votive-chant-chooser');
+    const control = T.el('details', 'reader-inline-control memorial-prayer-source votive-chant-chooser');
     control.dataset.votiveMass = input.mass.key;
-    control.appendChild(T.el('summary', null, 'Seasonal and votive chants'));
+    const summary = T.el('summary');
+    summary.append(
+      T.el('span', 'inline-control-label', 'Seasonal and votive chants'),
+      T.el('span', 'inline-control-action', 'Choose')
+    );
+    control.appendChild(summary);
     const select = T.el('select');
     const label = T.el('label', null, 'Off-date provision ');
     label.appendChild(select);
@@ -461,8 +482,13 @@
     const source = input.mass.january_prayer_sources;
     if (!source) return null;
     const T = input.T;
-    const chooser = T.el('details', 'memorial-prayer-source january-prayer-chooser');
-    chooser.appendChild(T.el('summary', null, 'Prayers for the weekday of Christmas Time'));
+    const chooser = T.el('details', 'reader-inline-control memorial-prayer-source january-prayer-chooser');
+    const summary = T.el('summary');
+    summary.append(
+      T.el('span', 'inline-control-label', 'Prayers for the weekday of Christmas Time'),
+      T.el('span', 'inline-control-action', 'Choose')
+    );
+    chooser.appendChild(summary);
     function select(label, entries) {
       const field = T.el('label', null, label + ' ');
       const picker = T.el('select');
@@ -565,7 +591,7 @@
     const otherForms = form && forms.length > 1;
     if (!otherForms && readable.length < 2) return null;
 
-    const details = T.el('details', 'day-reading-selector');
+    const details = T.el('details', 'reader-inline-control day-reading-selector');
     const summary = T.el('summary');
     const counts = [];
     if (otherForms) counts.push(forms.length + ' Mass forms');
@@ -1427,8 +1453,8 @@
     let text = String(fullTitle || id || '').trim()
       .replace(/^(?:Antecedent English\s*\([^)]*\)|Historical antecedent English|Historical English)\s*:\s*/i, '')
       .trim();
-    if (/lasance/i.test(text)) {
-      const year = /1946/.test(text) ? '1946 Benziger' : (/1955/.test(text) ? '1945/55' : '1945');
+    if (/lasance/i.test(text) || /lasance/i.test(String(id || ''))) {
+      const year = /1946/.test(text) || /1946/.test(String(id || '')) ? '1946 Benziger' : (/1955/.test(text) ? '1945/55' : '1945');
       const qual = /page-image/i.test(text) ? ' · page-image'
         : (/1931[-–]1975|qualified-public-domain/i.test(text) ? ' · 1931–75 Latin' : '');
       return 'Lasance & Walsh (' + year + ')' + qual;
@@ -1622,13 +1648,21 @@
       explanation.dataset.translationWitnessLimitation = event.id;
       return explanation;
     }
+    const disclosure = T.el('details', 'reader-inline-control translation-witness-disclosure');
+    const summary = T.el('summary');
+    summary.append(
+      T.el('span', 'inline-control-label', 'Translation witness'),
+      T.el('span', 'inline-control-meta', witnessState.choices.length + ' available'),
+      T.el('span', 'inline-control-action', 'Choose')
+    );
+    disclosure.appendChild(summary);
     const fieldset = T.el('fieldset', 'ordinary-choice translation-witness-choice');
     fieldset.dataset.translationWitnessChoice = 'mass/' + result.request.edition.id + '/' +
       result.resolved.formulary;
     fieldset.appendChild(T.el('legend', null,
       'Choose a translation witness for this Mass'));
     fieldset.appendChild(T.el('p', 'ordinary-choice-note',
-      'Applies to every Proper in this Mass. Each witness supplies its available texts; missing portions remain marked.'));
+      'Applies to every Proper in this Mass; missing portions remain marked.'));
     const options = T.el('div', 'ordinary-choice-options witness-choice-list');
     witnessState.choices.forEach(function (option) {
       const parts = parseWitnessOptionLabel(option.label);
@@ -1652,7 +1686,7 @@
         });
       });
       const body = T.el('span', 'witness-option-body');
-      body.appendChild(T.el('span', 'witness-option-title', parts.title));
+      body.appendChild(T.el('span', 'witness-option-title', shortTitle));
       if (parts.count || parts.detail) {
         const meta = T.el('span', 'witness-option-meta');
         if (parts.count) {
@@ -1667,7 +1701,8 @@
       options.appendChild(label);
     });
     fieldset.appendChild(options);
-    return fieldset;
+    disclosure.appendChild(fieldset);
+    return disclosure;
   }
 
   function syncPropers(T, runtime) {
