@@ -1,5 +1,5 @@
 {
- "generation_commit": "ca1ae44ae755d11328e5be5b304d624a2f4c06f8",
+ "generation_commit": "0445358248c50a08af22067e2a1d1613123a8a7d",
  "readers": {
   "claude/articles/canon-law/clerical-celibacy-chastity-and-continence": {
    "canonical": "articles/canon-law/clerical-celibacy-chastity-and-continence",
@@ -1880,6 +1880,156 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "The Third Sunday of Advent: A Concise Study of the Proper in the 1962 Roman Missal"
+  },
+  "claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent",
+    "eligibility": "eligible",
+    "inspected": "2026-12-06",
+    "inspected_by": "Anthropic Claude (claude-opus-5-5): proper-study v20 run 525a632191b82a44 independent web-review iteration 1",
+    "inspection": "Iteration 1 reconverted current sources with tools/tpt web-edition and every converter fidelity audit, reproducing the reviewed bytes, and read the whole conversion against the nine study files it converts (sections 00, 05, 10, 20, 30, 40, 60 and 90 and the generated date appendix). An independent word-stream comparison found no dropped, added or reordered text apart from the converter's title and description lines, the map-table header, the lane keys and the colophon, and the 18 date-table rows match the leaf's chronology table. It checked the title and the ten H2 sections with their H3 subsections, the three interpretations each ending in its literal, allegorical, moral and anagogical senses, the ten proper-element anchors, 21 quotations, both tables, every internal link, the revision stamp and the rights colophon, and found no TeX debris or production metadata; psalm numbering was checked against the tracked Clementine Vulgate and World English Bible (Catholic). Presentation was judged in headless Chromium at 1280 px and 500 px, on a page assembled with the site's pinned Markdown renderer, table filters, reader-markup expansion, reader shell, layout, site.css and publication-reader.css; the site's own page renderer could not run because browser products were not recorded for that checkout, so previous/next navigation, keyboard focus and the print action were not exercised (conversion SHA-256 c46ab06732177d91232c50146673f338c4a38b41b030cc08118ada09706b60dd). The synthesis and homily readers, the generated date page as prose, a full site build and all PDFs were outside this inspection.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-06",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/generation-metadata.tex",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/main.tex",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent",
+   "edition": "main",
+   "entrypoint": "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent",
+   "kind": "proper-1962",
+   "provider": "claude",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The Fourth Sunday of Advent: A Study of the Proper in the 1962 Roman Missal"
+  },
+  "claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent-homily": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent",
+    "eligibility": "eligible",
+    "inspected": "2026-12-06",
+    "inspected_by": "Anthropic Claude (claude-opus-5-5): proper-study v20 run 525a632191b82a44 independent web-review iteration 1",
+    "inspection": "Iteration 1 reconverted current sources with tools/tpt web-edition and every converter fidelity audit, reproducing the reviewed bytes, and read the whole conversion against the nine study files it converts (sections 00, 05, 10, 20, 30, 40, 60 and 90 and the generated date appendix). An independent word-stream comparison found no dropped, added or reordered text apart from the converter's title and description lines, the map-table header, the lane keys and the colophon, and the 18 date-table rows match the leaf's chronology table. It checked the title and the ten H2 sections with their H3 subsections, the three interpretations each ending in its literal, allegorical, moral and anagogical senses, the ten proper-element anchors, 21 quotations, both tables, every internal link, the revision stamp and the rights colophon, and found no TeX debris or production metadata; psalm numbering was checked against the tracked Clementine Vulgate and World English Bible (Catholic). Presentation was judged in headless Chromium at 1280 px and 500 px, on a page assembled with the site's pinned Markdown renderer, table filters, reader-markup expansion, reader shell, layout, site.css and publication-reader.css; the site's own page renderer could not run because browser products were not recorded for that checkout, so previous/next navigation, keyboard focus and the print action were not exercised (conversion SHA-256 c46ab06732177d91232c50146673f338c4a38b41b030cc08118ada09706b60dd). The synthesis and homily readers, the generated date page as prose, a full site build and all PDFs were outside this inspection.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-06",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/generation-metadata.tex",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/homily.tex",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent-homily",
+   "edition": "homily",
+   "entrypoint": "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent-homily",
+   "kind": "proper-1962",
+   "provider": "claude",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The Fourth Sunday of Advent: Every Valley Shall Be Filled"
+  },
+  "claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent-synthesis": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent",
+    "eligibility": "eligible",
+    "inspected": "2026-12-06",
+    "inspected_by": "Anthropic Claude (claude-opus-5-5): proper-study v20 run 525a632191b82a44 independent web-review iteration 1",
+    "inspection": "Iteration 1 reconverted current sources with tools/tpt web-edition and every converter fidelity audit, reproducing the reviewed bytes, and read the whole conversion against the nine study files it converts (sections 00, 05, 10, 20, 30, 40, 60 and 90 and the generated date appendix). An independent word-stream comparison found no dropped, added or reordered text apart from the converter's title and description lines, the map-table header, the lane keys and the colophon, and the 18 date-table rows match the leaf's chronology table. It checked the title and the ten H2 sections with their H3 subsections, the three interpretations each ending in its literal, allegorical, moral and anagogical senses, the ten proper-element anchors, 21 quotations, both tables, every internal link, the revision stamp and the rights colophon, and found no TeX debris or production metadata; psalm numbering was checked against the tracked Clementine Vulgate and World English Bible (Catholic). Presentation was judged in headless Chromium at 1280 px and 500 px, on a page assembled with the site's pinned Markdown renderer, table filters, reader-markup expansion, reader shell, layout, site.css and publication-reader.css; the site's own page renderer could not run because browser products were not recorded for that checkout, so previous/next navigation, keyboard focus and the print action were not exercised (conversion SHA-256 c46ab06732177d91232c50146673f338c4a38b41b030cc08118ada09706b60dd). The synthesis and homily readers, the generated date page as prose, a full site build and all PDFs were outside this inspection.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-06",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/generation-metadata.tex",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/proper-components.toml",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent-synthesis",
+   "kind": "proper-1962",
+   "provider": "claude",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The Fourth Sunday of Advent: A Concise Study of the Proper in the 1962 Roman Missal"
   },
   "claude/liturgy/roman-rite/1962/propers/temporal/48-eighth-after-pentecost": {
    "canonical": "liturgy/roman-rite/1962/propers/temporal/48-eighth-after-pentecost",
