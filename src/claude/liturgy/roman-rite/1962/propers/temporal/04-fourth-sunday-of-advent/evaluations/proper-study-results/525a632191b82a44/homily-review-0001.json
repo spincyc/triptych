@@ -1,0 +1,315 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-001",
+      "location": "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/homily/10-homily.tex lines 83-85 (Collect quotation)",
+      "problem": "The Collect is quoted as what 'we prayed', in two fragments either side of those words, and a clause is silently missing between them. Lasance (1945, p. 130; propers/verified.md, English; propers/retrieved.txt line 460; sections/05-appointed-texts.tex lines 54-56) reads 'Bestir, O Lord, Thy might, we beseech thee, and come; and with great power come to our aid, that, by the help of Thy grace, ...'. The speech drops 'and with great power come to our aid' with no mark, though it later asks the Lord 'to come with his power' (lines 86 and 112), which is the clause it dropped. Re-checked in this iteration; the body is unchanged since homily review iteration 0 raised it.",
+      "required_result": "Restore the clause inside the quotation: \"``Bestir, O Lord, Thy might, we beseech thee, and come; and with great power come to our aid,'' we prayed, ``that, by the help of Thy grace, that which is hindered by our sins may be hastened by Thy merciful forgiveness.''\" (8 words more), and update the word count in the note and the production audit. Alternatively close the quotation at 'and come' and give the rest outside quotation marks.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-002",
+      "location": "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/homily/10-homily.tex lines 92-94 (second paragraph on the Collect)",
+      "problem": "'What the mountain can do is what the Collect does: tell God that its sins are in the way, and ask him to come. A man who prays that prayer has begun to come down.' Heard on its own this puts the first step of conversion, the asking, in the proud man's own power. The speech has just given the right order with Anthony, grace 'comes first to the sinner' (lines 87-89; Dominica IV de Adventu 6, 'gratiae infusione, quae primo praevenit peccatorem'), and the Collect itself asks 'by the help of Thy grace'; the Church teaches that grace moves even the prayer for grace (Council of Orange, 529, canons 3-5). The sentence states the order loosely at the homily's hinge. Single instance; re-confirmed from homily review iteration 0.",
+      "required_result": "Make the asking depend on the grace already named, for example: \"What grace moves the mountain to do is what the Collect does: tell God that its sins are in the way, and ask him to come.\" Or: \"Once grace has reached it, the mountain can do what the Collect does: ...\". Keep Anthony's order: grace first, then sorrow, confession and penance.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-003",
+      "location": "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/homily/10-homily.tex lines 34-37 (Introit and Jerome)",
+      "problem": "'St Jerome tells us that some read these words as a prophecy of the Lord's coming. Read in that way, ...' is accurate as far as it goes: Jerome reports both explanations of Isa 45:8 as others' (Quidam ... Cyro rege; Alii ... de adventu Domini prophetari; PL 24, cols. 459-460, verified passage record). But he gives the Cyrus explanation one sentence and develops the second in his own voice: the clouds are those of Isa 5:6 'to which the truth of God reaches', he adds Ps 84:12 'Truth is sprung out of the earth', and he answers 'I the Lord have created him' from the one who is 'a worm and a servant, sprung from the earth' (non scandalizabitur ... qui ... legerit). 'Some read ... Read in that way' holds at arm's length the reading the Church sings in this Introit and on which the speech then builds (lines 37-39, 108), the grammar named in guidance/editorial.md, 'Speaking from within the tradition'. Single instance; re-confirmed from homily review iteration 0.",
+      "required_result": "Give the reading as Jerome develops it, without claiming it is his only one, for example: \"St Jerome sets out the reading that takes these words of the Lord's coming, and he develops it: the clouds are told to rain upon the world the Just One, and the earth to open and bring forth the Saviour.\" Keep the Cyrus explanation in the note as it stands.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-004",
+      "location": "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/homily/10-homily.tex lines 89-90 (last sentence of the Collect paragraph)",
+      "problem": "\"And Gregory says that harsh and angry minds are made gentle 'by the pouring in of grace from above.'\" Gregory is explaining the Gospel's 'the rough ways plain' (Hom. in Ev. 20.6: aspera in vias planas immutantur cum immites atque iracundae mentes per infusionem supernae gratiae ad lenitatem mansuetudinis redeunt). The listener last heard those words in the first paragraph, and in a paragraph about mountains the sentence can be heard as Gregory's word on the mountains. On one hearing it is an authority's sentence tied to no words of the text. Single instance; re-confirmed from homily review iteration 0.",
+      "required_result": "Tie it to the Gospel in the same sentence, for example: \"Gregory reads the Gospel's 'rough ways plain' of harsh and angry minds, which are made gentle 'by the pouring in of grace from above.'\" Or cut the sentence and its entry in the note's quotation list.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-005",
+      "location": "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/homily/10-homily.tex lines 92-93, against lines 82-86",
+      "problem": "\"So it is the Lord who brings the mountain down, by coming to it\" restates what lines 82-86 have just said: 'a mountain cannot level itself. The Collect of this Mass asks the Lord to do it ... we ask him to come with his power all the same.' This breaks 'Say it once' (guidance/editorial.md, 'Say what the texts say, plainly'). Single instance; re-confirmed from homily review iteration 0. HOM-008 concerns the same hinge from the other side.",
+      "required_result": "Cut the sentence and open the paragraph on its next step, for example with the HOM-002 rewrite: \"What grace moves the mountain to do is what the Collect does: ...\".",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-006",
+      "location": "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/homily/10-homily.tex lines 37-39 (rain kept in the low ground); src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/homily/90-note.tex lines 37-39 (the preacher's own connections)",
+      "problem": "The speech's own image, that the rain asked for falls on mountains and valleys alike and is kept in the low ground, has a saintly source the homily already cites and does not use. In the same section 9 where Anthony calls Mary a valley he goes on: 'Soli humiles implebuntur illa ubertate', with Lev 26:4 'Dabo vobis pluvias temporibus suis', and 'Dat Dominus pluvias, cum gratiam compunctionis infundit': only the humble will be filled, and the Lord gives rain when he pours in the grace of compunction. Checked again in this iteration in the Basilica Latin, retrieved by this reviewer on 6 December 2026. A moment the sources offered and the speech passed by (guidance/editorial.md, blind-review axis 4).",
+      "required_result": "Optional. Ground the rain-and-valley link in Anthony, section 9, keeping his rain (the grace of compunction) distinct from Jerome's (the Just One), record it under 'Beyond the study' with the locus, and remove the matching item from 'The preacher's own connections'. Leaving the link as the preacher's own, as the note records it now, also resolves this.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-007",
+      "location": "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/homily/10-homily.tex lines 49-50 (the Offertory)",
+      "problem": "\"At the Offertory we hear of someone else who was filled. The angel says to Mary, ``Hail, Mary, full of grace,''\" puts the antiphon's words into the angel's mouth. Gabriel's greeting carries no name: Douay Lk 1:28 'Hail, full of grace, the Lord is with thee' (tracked Challoner verse text), Vulgate 'Ave gratia plena'. The name is the Offertory antiphon's addition (Ave, Maria; propers/verified.md, comparison table, and Lasance's Offertory, which the note says is quoted here). The present tense 'we hear' also speaks of a chant still to come, where line 109 says of the Communion 'we will hear'. Single instance; it misleads no one about the faith, and the repair is a clause.",
+      "required_result": "Attribute the words to the antiphon, or quote Luke. For example: \"At the Offertory we will greet Mary as the angel did, ``Hail, Mary, full of grace,'' and as Elizabeth did, ``blessed is the fruit of thy womb.''\" Or: \"The angel says to her, ``Hail, full of grace,'' and Elizabeth adds ...\" (Douay), with the note's Translations paragraph adjusted to match.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-008",
+      "location": "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/homily/10-homily.tex lines 55-56 and 64, against lines 82-83 and 92",
+      "problem": "The speech twice says that Paul brought the Corinthians' mountains down: 'the Epistle shows how St Paul brought them down' (lines 55-56) and 'Paul brings the Corinthians down by going down himself' (line 64). The turn to the Collect then says that 'Telling a proud man to come down does not bring him down, and a mountain cannot level itself' (lines 82-83), and 'it is the Lord who brings the mountain down' (line 92). A listener is told first that the apostle did it and then that no one but the Lord can, and the speech never says how the two fit. Gregory, whom the speech has already quoted, supplies the relation: the preacher of right faith and good works prepares the way for the Lord who comes to the hearts (Hom. in Ev. 20.3, lines 21-22 of the speech). The note lists 'that Paul brought them down by going down himself' among the preacher's own connections (lines 40-41). Single hinge; the movement stays intelligible, but the agency is stated two ways.",
+      "required_result": "Make Paul's part the preacher's preparing of the way, so that the turn at line 82 does not contradict it. For example, lines 55-56: \"There were mountains in the church at Corinth, and in the Epistle St Paul prepares the Lord's way among them.\" Line 64: \"Paul begins by going down himself.\" Lines 82-83: \"Paul's words could prepare the way, but telling a proud man to come down does not bring him down, and a mountain cannot level itself.\" Adjust the matching item in the note's 'The preacher's own connections'.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-009",
+      "location": "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/homily/10-homily.tex lines 64-75 (the Epistle paragraph), with lines 57, 60 and 77 either side",
+      "problem": "In the paragraph that walks through 1 Cor 4:2-4 the explanation alternates sentence by sentence between Paul's words and a tag for Chrysostom: 'By ``man's day'' Chrysostom understands' (67), 'Chrysostom points out' (68), 'Chrysostom asks' (71), 'He answers' (72), 'Chrysostom says' (73); with 'Chrysostom describes' (57), 'Chrysostom says' (60) and 'Chrysostom also says' (77) on either side, that is eight tags in some twenty lines. Every point is accurate to Hom. in 1 Cor. XI.1-3 (NPNF, checked), the paraphrase is plain, and the preacher draws the conclusion, so this is not a lecture assembled from quotations. But a listener has to track three voices in one paragraph, which goes beyond naming a Father 'naturally when useful' (guidance/liturgy/propers-three-documents.md, 'The homily': 'give the Fathers' arguments in the preacher's own plain speech'). Confined to this passage: the Gregory paragraphs name him as they introduce his reasoning, which a listener follows.",
+      "required_result": "Name Chrysostom once or twice where his reasoning is the point, as in the question about a clear conscience at lines 71-73, and give the rest of his explanation in the preacher's own voice; the note already credits each point to XI.1-3. Plain rewrites: line 67-68 \"By ``man's day'' Chrysostom understands the judgment of anyone at all.\" becomes \"``Man's day'' is the judgment of anyone at all.\" Lines 68-70 \"Chrysostom points out that with these words Paul takes away from himself, too, the right to pass that kind of sentence.\" becomes \"With these words Paul takes from himself, too, the right to pass that kind of sentence.\" Line 77 \"Chrysostom also says that we must indeed judge our own misdeeds ...\" becomes \"We must still judge our own misdeeds when we sin, and teachers may rebuke open and acknowledged sins, at the right time and with sorrow.\"",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 1,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homily/10-homily.tex",
+          "references": [
+            "propers/verified.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "homily-body"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "homily-note",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-note.tex",
+          "references": [
+            "propers/verified.md",
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Jerome",
+            "Ambrose of Milan",
+            "Bernard of Clairvaux",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Gregory the Great",
+            "Rabanus Maurus",
+            "Rupert of Deutz",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Jerome",
+            "Ambrose of Milan",
+            "Bernard of Clairvaux"
+          ],
+          "component_keys": [
+            "rain-and-earth"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "rain-and-earth",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Gregory the Great",
+            "Ambrose of Milan",
+            "Anthony of Padua",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Rupert of Deutz",
+            "Prosper Gu\u00e9ranger",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Gregory the Great",
+            "Ambrose of Milan",
+            "Anthony of Padua",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "way-into-the-heart"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "way-into-the-heart",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Gregory the Great",
+            "Anthony of Padua",
+            "Augustine of Hippo",
+            "Cyril of Alexandria",
+            "Jerome",
+            "Bernard of Clairvaux",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Gregory the Great",
+            "Anthony of Padua",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "judge-and-sight"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "judge-and-sight",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-date-location",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent",
+    "files": {
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/homily.tex": "7c9b1f7d1f704059956cdb2b8dd98b38beb695038a4e41b70f972364a3169531",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/propers/verified.md": "50c6c7389026052737fcbf03389fd656660c0fa43eea92ea49c4602819493a20",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/interpretations.md": "3e66c553187565005a298ecb078e13414dfe740efb6d6d7755c805c079bc4fff",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/scope.md": "9a1e1267e9a80dc911609fd8483d69b0092fe1475fbc75e10ab9e990e0bd49b4",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/homily/10-homily.tex": "15bf0d6c3b5d667f9886bc2b15ea0f21292390a10fe50162f347ce5c84996797",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/homily/90-note.tex": "9f5a5363d6aa6720b28083e259a94cf6e0edd73a727a405d3c17c4e63da8c7cd",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec",
+      "src/common/propers-homily.tex": "bd8098dbbd899d7942bad73ffbe7f7dba30d63d59df363a81745a8f68125499b"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "20",
+            "81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64",
+            "525a632191b82a44",
+            "9d63435674eead99cc6e943d68085df4c3aca22a",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "claude",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Homily review, iteration 1, of the Claude 1962 Fourth Sunday of Advent homily (homily.tex; spoken body sections/homily/10-homily.tex, unchanged since homily review iteration 0; terminal note sections/homily/90-note.tex, changed for the WEB-001 abbreviation repair), by a Claude Code harness subagent, model claude-opus-5-5, provider claude. All ten sealed input hashes matched. The note's changes are accurate: the Missal facsimile is named as the Church Music Association of America's, the first PL is expanded at Gregory's entry before Jerome's, NPNF appears only in full, CMAA is gone, and the audience paragraph's Missal locus (nos. 88-97) and date are correct; the changes to both studies touch no passage, title, locus or quotation the speech or note uses, and the derive-homily iteration 1 audit entry and contribution line are true. Read continuously, the speech makes one argument from the texts: Gregory's valleys and mountains of Lk 3:5 as the humble and the proud, John and Mary as valleys, the Corinthians' ranking of their teachers as the mountain, the Collect as the prayer of sins in the Lord's way, and one response from 1 Cor 4:5; it fails the text-substitution test as it should, and uses no maxim closer, tag, inventory or slogan. Every quotation and attribution was checked at its locus: Gregory, Hom. in Ev. 20.3-20.6, in the registered wikisource Latin (hash matched); Chrysostom, Hom. in 1 Cor. XI.1-3, in the registered NPNF text (hash matched); Anthony, Dominica IV de Adventu 6 and 9, in the Basilica Latin retrieved by this reviewer on 6 December 2026; Jerome on Isa 45:8 in the verified PL 24 passage record; every Douay verse quoted, in the tracked Challoner verse texts; Lasance's Collect and Offertory in propers/verified.md and retrieved.txt. The spoken body is 1,421 words by wc and by a Pandoc 3.11 plain-text count, 10.9 to 11.8 minutes at 130 to 120 words a minute; it has not been delivered or timed, as the note says. Verdict PASS. The six standing advisories HOM-001 to HOM-006 were re-checked against the unchanged body and are carried at advisory; three new advisories (HOM-007 Offertory words given to the angel, HOM-008 Paul and the Lord both said to bring the mountain down, HOM-009 Chrysostom tagged sentence by sentence) concern settled prose and do not block. Limits: no timed delivery, print export or homily web reader was inspected; Jerome's PL 24 page image was not reopened; the Anthony page fetched today is 9 bytes larger than the registered artifact, and only its text was compared; the dispatched effort recorded in the contribution lines cannot be confirmed from the leaf."
+}

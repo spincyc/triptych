@@ -1,0 +1,191 @@
+{
+  "admitted_passage_ids_already_held_and_recorded": [
+    "passage.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.luke-3-6",
+    "passage.thomas-aquinas.catena-aurea-in-lucam.1843-1865-english-oxford-composite-ia.chrysostom-on-luke-3-6",
+    "passage.thomas-aquinas.catena-aurea-in-lucam.1843-1865-english-oxford-composite-ia.cyril-on-luke-3-6",
+    "passage.thomas-aquinas.catena-aurea-in-lucam.1843-1865-english-oxford-composite-ia.gregory-on-luke-3-6",
+    "passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-greek-2-0-2020.scholium-105-1",
+    "passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-greek-2-0-2020.scholium-105-2",
+    "passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-greek-2-0-2020.scholium-105-3",
+    "passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-greek-2-0-2020.scholium-104-1",
+    "passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-greek-2-0-2020.scholium-104-2"
+  ],
+  "admitted_passage_ids_new_this_iteration": [],
+  "advisory_findings": "RES-019 and RES-020 were cleared by research iteration 4. This stage made no further edit for them.",
+  "artifact_path": "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/source-dispositions.toml",
+  "byte_checks": [
+    {
+      "sha256_matches_record": true,
+      "source": "the six tracked files in research-0004/tracked-hashes.txt (Payne Smith Sermons 1-11 text 3081e336, Catena aurea OCR 1455eb5f, Catena Cyril checked text 093919f5, NPNF 1/10 CCEL text adb8f1c9, Zacynthius Greek 4ed1bb7e and English b137d244 scholia files)"
+    },
+    {
+      "bytes": 1023888,
+      "sha256": "c64ffbb758bb945457571d6ae64dff60e6f55526544e70a0ac44dd22f6017610",
+      "sha256_matches_record": true,
+      "source": "artifact.cyril-of-alexandria.commentary-on-luke.english-payne-smith-oxford-1859.ia-djvu-ocr-commentaryupongo01cyri (research-0004 receipt)"
+    }
+  ],
+  "changed_files": {
+    "leaf": [
+      "research/scope.md (new section 13.9 recording this stage)"
+    ],
+    "not_changed": [
+      "research/source-bindings.toml",
+      "research/source-dispositions.toml",
+      "research/interpretations.md",
+      "any tracked source-library record",
+      "tools/, scripts/, workflows/, src/sources/calendars/",
+      "any other leaf"
+    ],
+    "run_owned_untracked": [
+      "src/sources/works/cyril-of-alexandria/commentary-on-luke/editions/2026-09-05-english-payne-smith-pearse-web-2026-09-05/passages/luke-3-6.toml (notes only)",
+      "src/sources/works/thomas-aquinas/catena-aurea-in-lucam/editions/1843-1865-english-oxford-composite-ia/passages/cyril-on-luke-3-6.toml (notes only)"
+    ],
+    "shared_modified": [
+      "src/sources/commentary/fragment-loci.yaml (basis of the two edges this run appended in iteration 3; no pre-existing line touched)"
+    ]
+  },
+  "checks": [
+    {
+      "command": "sha256sum packet",
+      "result": "e9d27275...0b5081, matches"
+    },
+    {
+      "command": "python3 scripts/_proper_study.py binding-digests --provider claude --document liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent",
+      "result": "rc 0; 88 bindings; byte-identical before and after the edits"
+    },
+    {
+      "command": "python3 scripts/_proper_study.py source-dispositions --mode source --provider claude --document liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent",
+      "result": "pass (rc 0), before and after"
+    },
+    {
+      "command": "python3 scripts/_proper_study.py check --phase research --mode source --provider claude --document liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent",
+      "result": "pass, no errors"
+    },
+    {
+      "command": "tools/source-library validate",
+      "result": "pass (artifact=13607 passage=29969 bindings=10607)"
+    },
+    {
+      "command": "python3 scripts/_catena.py check",
+      "result": "pass (fragments=17550 books=73 canon=73)"
+    },
+    {
+      "command": "tools/tpt source-reader structure --strict",
+      "result": "pass; 37560 files in the default .scratch/browser-data-work"
+    },
+    {
+      "command": "tools/tpt source-reader structure --strict --check",
+      "result": "current"
+    },
+    {
+      "command": "make -k check-sources",
+      "result": "only check-publication-inventories fails, because claude-publications-v1.toml does not yet list this leaf (the known gap); every other target passes, including the catena-accounting and septuagint checks"
+    }
+  ],
+  "disposition": "PASS",
+  "driver_notes": [
+    "check-publication-inventories fails only on the known inventory gap. No placeholder was added.",
+    "The Chrysostom Homiliae in Matthaeum CCEL edition record still names no translator, so rows 77 and 87 stay deferred (edition-translator-credit). Adding the credit is a cross-provider repin and is not this stage's to make.",
+    "Observation, not acted on: Cyril on Luke 3:6 now hangs on Luke 3:6 in three overlapping witnesses: Zacynthius 105-3, the Payne Smith extract (whose second part is 105-3's text) and the Catena aurea Cyril (the substance of the Payne Smith first part). All three are under the same attribution, so catena.md Rule 15 (disputed attributions) does not apply as written. A future reviewer may still want a declared parallel.",
+    "No git state was changed. No background job is left running. Scratch is only under the assigned source-registration-0004 directory."
+  ],
+  "handoff_from_research_iteration_4": [
+    {
+      "item": "notes of passage.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.luke-3-6",
+      "outcome": "corrected: Zacynthius 105-3 carries only the second part ('no longer Israel only' to Moses). The Catena aurea gives the substance of the two opening sentences under a margin referring back to Cyril in Esai. 40 lib. 3. Whether those sentences come from Cyril on Luke or on Isaiah is unresolved, and either way they expound Isa 40:5 as Luke 3:6 quotes it. Text, extent and verified_on are unchanged."
+    },
+    {
+      "item": "notes of passage.thomas-aquinas.catena-aurea-in-lucam.1843-1865-english-oxford-composite-ia.cyril-on-luke-3-6",
+      "outcome": "corrected: the comment is the substance of the two sentences that open Payne Smith's Sermon VI extract (Mai's catena). 105-3 does not carry them, and the Luke-or-Isaiah locus is unresolved. Text unchanged."
+    },
+    {
+      "item": "basis of the two matching Scripture edges in src/sources/commentary/fragment-loci.yaml (both appended by this run in source-registration iteration 3)",
+      "outcome": "the same correction, beyond the handoff's wording, because each basis repeated the claim. Both extents stay Luke 3:6."
+    },
+    {
+      "item": "digests and fingerprints",
+      "outcome": "the binding-digests output is byte-identical before and after. Bindings 79 and 86 pin the artifacts, not these passages, and no other leaf binds either passage. No row was resealed."
+    },
+    {
+      "item": "reason of row cyril-luke-3-6",
+      "outcome": "confirmed as research iteration 4 restated it. It agrees with the corrected records and was not edited."
+    },
+    {
+      "item": "bindings 87 and 88 and their rows",
+      "outcome": "checked: the source-dispositions check passes with their digests and fingerprints. Binding 88's 1859 OCR receipt is c64ffbb7...7610, 1,023,888 bytes, matching the record, and p. 33 reads as stated. Nothing was registered, because both sources were already registered."
+    }
+  ],
+  "iteration": 4,
+  "registered_source_ids": [],
+  "retained_deferred_and_rejected": [
+    {
+      "binding": 87,
+      "disposition": "deferred",
+      "key": "chrysostom-matthew-10-2-npnf",
+      "missing_criteria": [
+        "edition-translator-credit",
+        "passage-record"
+      ],
+      "scripture_extents": "Luke 3:3"
+    },
+    {
+      "binding": 88,
+      "disposition": "deferred",
+      "key": "cyril-luke-payne-smith-1859-ocr",
+      "missing_criteria": [
+        "reproduction-rights",
+        "page-image-collation",
+        "passage-record"
+      ],
+      "scripture_extents": "Luke 3:6"
+    },
+    {
+      "binding": 77,
+      "disposition": "deferred",
+      "key": "chrysostom-matthew-10-3-npnf",
+      "missing_criteria": [
+        "edition-translator-credit",
+        "passage-record"
+      ]
+    },
+    {
+      "binding": 78,
+      "disposition": "deferred",
+      "key": "chrysostom-matthew-10-3-pg57-greek",
+      "missing_criteria": [
+        "page-image-collation",
+        "passage-record"
+      ]
+    },
+    {
+      "binding": 79,
+      "disposition": "deferred",
+      "key": "cyril-luke-sermon-6",
+      "missing_criteria": [
+        "author-identity",
+        "passage-record"
+      ]
+    },
+    {
+      "binding": 80,
+      "disposition": "deferred",
+      "key": "catena-aurea-luke-3-3-6",
+      "missing_criteria": [
+        "page-image-collation",
+        "passage-record"
+      ]
+    },
+    {
+      "disposition": "unchanged from source-registration iteration 3 and research iteration 4",
+      "key": "all other rows"
+    }
+  ],
+  "stage": "source-registration",
+  "summary": "Checked the hashes of every file research iteration 4 handed off, all matching, and confirmed what each witness carries. Scholium 105-3 (Greek and Houghton, line 118) begins at 'no longer Israel only'. Payne Smith line 223 and the 1859 OCR p. 33 open with the two sentences 105-3 lacks. The Catena aurea's Cyril on Luke 3:6 gives the substance of those two sentences under 'Cyril. ubi sup.'. Corrected the 'same sentences' claim in the notes of the two passage records this run created, and in the basis of their two Scripture edges, which carried the same claim. No binding digest or fingerprint moved. Recorded the stage in scope.md 13.9. Every check passes except check-publication-inventories, which fails only on the known inventory gap.",
+  "worker": {
+    "harness": "Claude Code harness subagent",
+    "model": "claude-opus-5-5",
+    "provider": "claude"
+  }
+}

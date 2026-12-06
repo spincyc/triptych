@@ -1,0 +1,7 @@
+{
+  "artifact_path": "build/web/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent.md",
+  "disposition": "PASS",
+  "iteration": 1,
+  "stage": "generate-web",
+  "summary": "Confirmed all three edition revisions report uncommitted: false at commit 55672f9fab (stamp 2026-12-06T20:21:48Z), converted only the canonical study with tools/tpt web-edition (build-time fidelity checks passed; sha256 c46ab06732177d91232c50146673f338c4a38b41b030cc08118ada09706b60dd, replacing the pre-repair b0b0a65e...), spot-checked the output (WEB-001 abbreviation repairs present, three lanes each with literal/allegorical/moral/anagogical, the one internal link, references, revision stamp and rights colophon, no raw TeX or model metadata), and rewrote research/web-artifact.json with snapshot-web. No conversion or declaration defect found; no source changed. tools/web-edition check --leaf refuses before conversion because the publication has no alpha or hold disposition yet, which is an installation-stage matter this stage may not set."
+}

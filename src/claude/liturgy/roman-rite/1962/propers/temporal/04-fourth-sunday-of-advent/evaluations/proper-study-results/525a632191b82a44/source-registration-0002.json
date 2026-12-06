@@ -1,0 +1,111 @@
+{
+  "admitted_passage_ids_new_this_iteration": [],
+  "advisory_findings": "RES-011 to RES-014 were cleared by research iteration 2. I confirmed each in the files and made no further edits: verified.md 'Unresolved discrepancies' now reports only Gali\u00e6\u00e6; interpretations.md has 'in the last week before Christmas (five days before it in 2026)'; Jerome's hedge appears in interpretations.md reading 1 and in scope.md sections 4 and 7.2; and the Ecce ancilla clause is credited to Rupert III.6 alone in interpretations.md and scope.md section 4, which I checked against the OCR lines.",
+  "artifact_path": "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/source-dispositions.toml",
+  "binding_and_disposition_reconciliation": [
+    "binding-digests output is byte-identical to research iteration 2's: 76 bindings. Only binding 28 differs from source-registration iteration 1 (role direct-witness to context, context rewritten).",
+    "origen-homily-6, -7, -21 and -22 carry binding_sha256 6fdd2b21...e017. relationship stays direct-exegesis: it says what the homilies address, and the binding's role (context) carries the weight this leaf gives Origen. Disposition deferred, extents and missing_criteria ['passage-record'] unchanged.",
+    "The Amalarius bindings already have roles context (51) and negative-search (67). Their rows are liturgical-commentary/deferred and not-commentary, and nothing about them needed a change.",
+    "The Rupert, Sicard, Durandus and Anthony binding contexts do not repeat the Ecce ancilla over-credit. scope.md sections 3.1, 4, 5, 6 and 13.4 agree with the bindings."
+  ],
+  "byte_checks": [
+    {
+      "bytes": 4217071,
+      "reread": "OCR lines 4220-4234 (III.6): Ecce ancilla clause present",
+      "sha256_matches_record": true,
+      "source": "artifact.rupert-of-deutz.de-divinis-officiis.latin-migne-pl-170.ia-djvu-ocr-2e2ca850"
+    },
+    {
+      "bytes": 3018404,
+      "reread": "OCR lines 15329-15333 (V.3): rain on the fleece, angels and prophets; no Ecce ancilla",
+      "sha256_matches_record": true,
+      "source": "artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.ia-djvu-ocr-ea9fd813"
+    },
+    {
+      "bytes": 1901920,
+      "reread": "OCR lines 1870-1874 (VI.8): same as Sicard",
+      "sha256_matches_record": true,
+      "source": "artifact.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.ia-djvu-ocr-b9b266dd"
+    },
+    {
+      "bytes": 629050,
+      "reread": "20.3 'venienti Domino ad corda audientium' present",
+      "sha256_matches_record": true,
+      "source": "artifact.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.complete-extracted-text-dc25dd69"
+    },
+    {
+      "bytes": 220721,
+      "reread": "line 91, Hom. 22 on Lk 3:6, as quoted in scope 8.1",
+      "sha256_matches_record": true,
+      "source": "artifact.origen.homiliae-in-lucam.2026-12-03-latin-migne-wikisource.wikisource-latin-text-6818be31"
+    },
+    {
+      "bytes": 13442,
+      "reread": "'quantum cum mea pugno memoria' present",
+      "sha256_matches_record": true,
+      "source": "artifact.jerome.commentarii-in-isaiam.2025-03-14-wikisource-migne-book-3.isaiah-7-10-16-latin-20a269c0"
+    },
+    {
+      "reread": "the extracted text research 2 quoted (SHA-256 ed7ddd1c..., as research recorded) and the raw response both contain section 9's 'Beata Maria, quia vallis'",
+      "sha256_matches_record": true,
+      "source": "artifact.anthony-of-padua.sermons-for-sundays-and-festivals.2026-12-06-basilica-latin.advent-4-5aee1bd5 (restricted; held response in research-0000 scratch)"
+    }
+  ],
+  "changed_files": {
+    "leaf": [
+      "research/scope.md (new section 13.5 recording this stage)"
+    ],
+    "not_changed": [
+      "research/source-bindings.toml",
+      "research/source-dispositions.toml",
+      "src/sources/works/**",
+      "src/sources/commentary/fragment-loci.yaml"
+    ],
+    "shared": []
+  },
+  "checks": [
+    {
+      "command": "sha256sum packet",
+      "result": "d6ada4e3...e5a, matches"
+    },
+    {
+      "command": "python3 scripts/_proper_study.py binding-digests --provider claude --document liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent",
+      "result": "rc 0; identical to research iteration 2's output"
+    },
+    {
+      "command": "python3 scripts/_proper_study.py source-dispositions --mode source --provider claude --document liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent",
+      "result": "pass (rc 0)"
+    },
+    {
+      "command": "tools/source-library validate",
+      "result": "pass (rc 0)"
+    },
+    {
+      "command": "tools/tpt source-reader structure --strict",
+      "result": "pass (rc 0); 37556 files in the default .scratch/browser-data-work"
+    },
+    {
+      "command": "tools/tpt source-reader structure --strict --check",
+      "result": "current (rc 0)"
+    },
+    {
+      "command": "make -k check-sources",
+      "result": "Only check-publication-inventories fails, and only because claude-publications-v1.toml does not yet list this leaf (the known gap); no placeholder was added. Every other target passes."
+    }
+  ],
+  "disposition": "PASS",
+  "driver_notes": [
+    "The only repository change is research/scope.md section 13.5. No git state was changed. Nothing in tools/, scripts/, workflows/, src/sources/calendars/ or other leaves was touched. No scratch files are in the repository and no background jobs are running.",
+    "The Gregory EPUB record did not block the source-mode checks and was not edited."
+  ],
+  "iteration": 2,
+  "registered_source_ids": [],
+  "retained_deferred_and_rejected": "Unchanged from source-registration iteration 1. 87 rows. Origen VI/VII/XXI/XXII are deferred for passage-record. jerome-isaiah-45-8-english is deferred for translator-identity and passage-record. maximus-dubious-christmas-sermon, vitis-mystica-1-1, bernard-cantica-70-6, aquinas-psalm-17-12 and aquinas-super-matthaeum-16 are deferred for page-image-collation and passage-record, with author-identity added where named. The liturgical commentators are deferred for scripture-extent. The Breviary seventh lesson is rejected.",
+  "stage": "source-registration",
+  "summary": "Research iteration 2 fetched nothing and read only sources already registered and bound, so nothing new was registered. I checked the bytes of every source that iteration reread, recomputed the binding digests (only binding 28, Origen, changed, and its four rows carry the new digest), recorded this stage in research/scope.md 13.5, and ran the checks. All pass except check-publication-inventories, which fails only because the leaf is not yet in the inventory.",
+  "worker": {
+    "harness": "Claude Code harness subagent",
+    "model": "claude-opus-5-5",
+    "provider": "claude"
+  }
+}

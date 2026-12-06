@@ -1,0 +1,16 @@
+WORKFLOW: proper-study v20
+WORKFLOW_DIGEST: 81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64
+RUN_ID: 525a632191b82a44
+COMMIT: 9d63435674eead99cc6e943d68085df4c3aca22a
+STAGE: artifact-gates
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-20","proper":"liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent","provider":"claude","research_handoff":"none"}
+DOCUMENT_ROOT: src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent
+REPAIR_TARGETS: ["research","study","synthesis","homily"]
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"WEB-002","location":"src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/40-judge-and-sight.tex lines 98-101, subsection 'Every man at the judgment, or every nation now'; web Markdown line 399","problem":"'This interpretation follows Gregory, for two reasons.' makes the interpretation the subject of its own editorial choice. guidance/editorial.md, 'State the finding, not the process that produced it', names 'the reason one emphasis was preferred to another' as process narration that does not belong in reader prose. The two reasons that follow are claims about the sources and stand without the announcement. This is the only such sentence in the study's body.","required_result":"Delete the announcing sentence and let the reasons stand as claims about Gregory and Anthony, for example: 'Gregory's explanation makes the Gospel's last line speak of the same time as the Epistle's \u201cuntil the Lord come,\u201d and Anthony, preaching on these two lessons, set them side by side in that sense.' Keep every attribution and keep the preceding account of Chrysostom's and Cyril's position.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

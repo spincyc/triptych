@@ -1,0 +1,6 @@
+{
+  "encoded": false,
+  "stage": "install-publication",
+  "text": "Installer brief correction: the brief forbade ADOPT=1, which was tighter than the repository's scoped release-refresh rule (make refresh-release-bindings ADOPT=1 ONLY= restricted to the production's own paths). The driver verified the installer's 84 pending paths: 35 leaf files, 3 release records, 11 source records added in ce214d2da4, and 35 unchanged committed source records reached through the leaf's research/source-bindings.toml, none changed on origin/main since the base. The installer is authorized to run exactly that scoped adoption, re-run the publication gates and resubmit. No content conclusion.",
+  "timestamp": "2026-12-06T21:30:37Z"
+}

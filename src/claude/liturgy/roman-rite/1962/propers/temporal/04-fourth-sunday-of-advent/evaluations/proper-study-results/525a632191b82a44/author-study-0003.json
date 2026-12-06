@@ -1,0 +1,14 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/main.tex",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "WEB-001",
+      "note": "Each abbreviation is expanded once at its first use in the study edition: RG, RGMR and CMAA in the scope appendix, PL and NPNF in the References. The first psalm citation in prose uses the words 'in the Hebrew numbering', and a key to 'Heb.' stands before the map table. 'Heb 10:37' is now 'Hebrews 10:37'.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 3,
+  "stage": "author-study",
+  "summary": "Repaired WEB-001 in the study source only. The scope appendix expands Rubricae generales (RG) and Rubricae generales Missalis romani (RGMR) at their first citations and the Church Music Association of America (CMAA) at the first mention of its facsimile. The References expand Migne, Patrologia Latina (PL) at the first PL entry and Nicene and Post-Nicene Fathers (NPNF) at the first NPNF entry. The opening cites Ps 144:18 as '145:18 in the Hebrew numbering' and, before the map table, says that a psalm carries the Missal's number with the Hebrew number after 'Heb.'. The Alleluia note cites 'Hebrews 10:37', so 'Heb.' now means only the Hebrew numbering. No citation, locus, quotation or research record changed. The advisory WEB-002 was left alone: the sentence it names is the one marker that study review 0 (STU-002) asked to keep, where the third interpretation follows Gregory rather than Chrysostom and Cyril on Lk 3:6. research/production-review.md has an iteration 3 entry. All study-preflight checks pass (document-types refresh --check, _proper_study.py content check, check-proper-components scope and content, the eleven content-preflight checks, provenance-matches-run, check-web-edition). The web probe in artifacts/author-study-0003/web-probe converts, and its Markdown shows every expansion. For the companions: the concise study's References and the homily's note still print PL, NPNF and CMAA unexpanded. Those editions are rederived and reviewed after this stage."
+}

@@ -1,0 +1,497 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "STU-001",
+      "location": "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/30-way-into-the-heart.tex, whole interpretation (lines 1-156); compare src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/interpretations.md lines 214-218",
+      "problem": "The second interpretation never treats the Introit. Neither the antiphon (Isa 45:8, Rorate) nor its verse (Ps 18:2) appears anywhere in the section, and the word 'Introit' does not occur in it. The contract requires each interpretation to engage the entire appointed formulary. The Introit is the Mass's opening chant, and the other two interpretations each give it a role (20-rain-and-earth.tex 4-37; 40-judge-and-sight.tex 132-140). Reviewed research planned a role for it in this interpretation and bound the evidence (interpretations.md 214-218). Rupert, De div. off. III.6, says that the clouds, Isaiah and the other prophets, rain Christ and his faithful 'in terra cordis nostri coelesti doctrina', 'in the earth of our heart by heavenly teaching' (PL 170 OCR, read at the bound artifact's lines 4223-4227). Augustine, En. in Ps. 18 [I].2, takes the heavens that tell God's glory to be the Evangelists. The study dropped both, so an interpretation about the Lord's way into the heart omits the chant that research found speaks of the heart as the earth that receives him.",
+      "repair_target": "study",
+      "required_result": "Give the Introit antiphon and its verse a developed place in the second interpretation, shown where the argument uses them and drawn from reviewed evidence. For example, set Rupert's clouds, which rain the Just One and his faithful into the earth of our heart by heavenly teaching (III.6), beside Gregory's preacher, who prepares the Lord's way into the hearts of his hearers (20.3). Where no author makes the step between them, state it once as the study's own, and translate the Latin. A sentence that only mentions the Introit, or a closing list, does not satisfy this.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-002",
+      "location": "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/20-rain-and-earth.tex lines 9-10, 29-30, 125-126, 160; src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/30-way-into-the-heart.tex lines 12-13, 123, 135; src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/40-judge-and-sight.tex lines 7-8, 98-99, 114-115, 127, 156",
+      "problem": "The study marks its inferences with one fixed formula, 'In this interpretation' or 'This interpretation follows', twelve times across the three interpretations, at the lines listed. editorial.md ('Say what the texts say, plainly', under 'Plain is not flat') names exactly this as a defect: 'a fixed formula such as \"Taken this way\" repeated from paragraph to paragraph is a new tic.' Several instances also stand in place of the reason for a link. Two examples: 'In this interpretation the heart that has been made ready gives itself to God in that sense' (30:135-136), and 'in this interpretation it grows toward the day when it is seen' (40:156). Each asserts a connection between a prayer and the interpretation without saying why it holds.",
+      "repair_target": "study",
+      "required_result": "Keep an explicit marker only where the study actually chooses between positions, as at 40:98-99, where it follows Gregory rather than Chrysostom. Elsewhere, mark the inference in ordinary words where it is drawn and give its reason. Plain rewrites for example: 30:123-124 'In this interpretation the sins the Collect confesses are Gregory's mountains and crooked ways.' becomes 'The sins the Collect confesses are of the kinds Gregory finds in the verse: the pride he calls mountains, and the hearts bent by injustice he calls crooked ways (20.3, 6).' 20:9-12 'In this interpretation the Mass is about who comes and through whom.' becomes 'The first interpretation asks who comes and through whom: the Just One is sent from heaven and born of the earth, and the earth that opens is the Virgin who receives him.' 40:154-156 '...in this interpretation it grows toward the day when it is seen.' becomes 'Gregory says that the salvation all flesh will see is Christ; the Postcommunion asks that the effect of that salvation grow in those who receive the mystery now, before the day he is seen.' After the repair, check every rewritten sentence to make sure the study's own link has not moved into a Father's mouth.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-003",
+      "location": "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/20-rain-and-earth.tex lines 128, 132-133, 142-143; src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/30-way-into-the-heart.tex lines 86-87, 90-92, 95-96, 128, 136; src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/40-judge-and-sight.tex lines 7-8, 139-140; src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/60-comparison.tex lines 25-26",
+      "problem": "Throughout the three interpretations, texts are credited with the study's inferences, and sections close on asserted significance. These are the defects editorial.md lists under 'Say what the texts say, plainly' ('A text does what texts do'; 'Deny only what someone holds'). Texts made to 'name' what the study supplies: 'the Communion names its work' (20:128); 'The Gradual names the condition on the people's side' (30:128); 'The Communion names who comes along the road' (30:136); 'the second names the time of the first' (40:7-8); 'which makes it name the time of the Epistle's \"until the Lord come\"' (60:25-26). editorial.md says that a Gospel 'does not \"name\" what it narrates'. The Church's greeting credited with Anthony's reading: 'At the Offertory the Church greets the same Mary as gratia plena, \"full of grace,\" the valley that was filled because it was low' (30:86-87). A question and a disagreement that no source raises, then settled: 'the question it raises is who does the filling' (30:90-92), and 'The two differ in emphasis and agree in substance' (30:95-96). Neither Gregory nor Anthony nor any reader is shown to oppose the other. Closers that assert rather than show: 'The Lord with Mary, of whom Bernard speaks, is that nearness at its fullest' (20:132-133); 'In both the fruit is given to the earth from above' (20:142-143); 'The Gospel of this Mass is part of that telling, and its last line promises the sight' (40:139-140).",
+      "repair_target": "study",
+      "required_result": "Let each text do what it does (say, ask, sing, quote), and state each link the study draws once, as its own, with the reason it holds. Cut closers that only restate significance, or replace them with the plain connection they gesture at. Rewrites for example: 30:128-131 becomes 'The Gradual says that the Lord is near to all who call upon him in truth, and St Augustine says that to call upon him in truth is to want God himself and not something else from him (144.16).' 30:89-97 becomes 'Gregory and Anthony, like Chrysostom, comment on Luke's \"shall be filled.\" Gregory says that the valleys were filled at the coming of the Redeemer, and that the hearts of the humble are filled with the grace of the virtues through the preaching of sacred teaching; Anthony says that they are filled with the grain of wheat, which is Christ.' This drops the invented question and the reconciliation. 30:86-87 becomes 'The Offertory greets Mary as \"full of grace\"; Anthony's sentence gives the reason he sees for her fullness: she was low.' 40:7-8 becomes 'The Epistle's \"until the Lord come\" looks to a time; this interpretation takes the Gospel's \"all flesh shall see\" to speak of the same time.'",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-004",
+      "location": "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/20-rain-and-earth.tex lines 93-96, 110-116, 120-128, 130-133; src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/30-way-into-the-heart.tex lines 128-142; src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/40-judge-and-sight.tex lines 103-130, 154-156",
+      "problem": "In each interpretation, several texts get their roles from a shared word, from a verse the Mass does not read, or from a closing sweep, not from reasoning shown. The contract forbids quotations grouped only because they share a word, and requires each element's treatment to be shown where the argument uses it. (a) 20:93-96. Bernard's 'rejoiced as a giant to run the way' (III.2) is tied to the Introit as Ps 18:6, 'the psalm whose opening the Introit sings, a few verses further on'. The Introit sings only Ps 18:2, as the apparatus concedes (90-apparatus.tex 62-63). The Alleluia's noli tardare is then attached to 'the haste that Bernard sees at Nazareth'. These are the only roles the Introit verse and the Alleluia have in this interpretation. (b) 20:110-116. The Epistle's role rests on 1 Cor 4:7, 'what hast thou that thou hast not received?', which is outside the lesson (1 Cor 4:1-5). Ambrose's consecuta est is set beside it as support. The study itself renders that word 'obtained', and in II.9 it stands in 'obtained the grace that no other had merited'. (c) 20:120-128. Bernard II.13, on God showing 'non tantum potentiam suam, sed et prudentiam' in the Virgin's betrothal to Joseph, is joined to the Collect's potentiam by the shared word. The Collect's power is then identified with Lk 1:35, which the Mass does not read. (d) 40:103-115. The Epistle's laus and the Gradual's laudem are joined as 'the same word turned the other way', and the two 'all flesh' are 'the same words' and so 'describe the same day'. Augustine's reasoning on Ps 144:20-21, the separation at the end and then the psalm concluding in praise, which the section quotes, would carry this, but the prose rests the join on the shared words. (e) 40:124-130. 'Three texts of the Mass use the same verb' groups the Collect's veni, the Alleluia's veni and the Epistle's veniat by the verb. (f) The Gradual's respond gets the same Augustine gloss (En. 144.16) in all three interpretations (20:130-133, 30:128-131, 40:117-120), each time with a closing sentence to fit it, which makes it a repeated application rather than a distinct one. (g) Closing sweeps. 30:133-142 gives the Secret, Communion and Postcommunion a sentence each: Schuster's definition of devotio, 'the Communion names who comes along the road', Gueranger's 'has this instant visited', and Schuster's 'the way that leads to everlasting life', which appears chosen for its word 'way'. 40:154-156 passes the Secret and Postcommunion in one clause.",
+      "repair_target": "study",
+      "required_result": "For each instance, ground the element's role in what an author actually says about that text, with his reasoning, or state the study's link once with the reason it holds, using verses the Mass reads. Drop links made only by a shared word or a neighbouring verse. Give each of the three prayers, in each interpretation, a treatment that says what the prayer asks and why it bears on the interpretation. Rewrites for example: 40:124-130 becomes 'The Collect asks the Lord to stir up his power and come, and the Alleluia asks him not to delay. Schuster reads the Collect as asking that mercy hasten a coming our unworthiness would delay (p. 353). The Epistle says what that coming will be: the Lord will bring to light the hidden things of darkness. Asked of the one who will judge, the Collect's plea for mercy and the Alleluia's for the loosing of \"the crimes of thy people\" are made before he comes.' 40:105-115 becomes 'St Augustine reads the last verses of the Gradual's psalm of the end: \"The time will come for all these to be separated,\" the just to the kingdom and the wicked to the fire, and then the psalm \"concludeth in His praise\" (144.18). On his reading, \"let all flesh bless his holy name\" is sung of the day on which, in the Gospel, all flesh shall see the salvation of God.' 20:110-116 becomes a treatment built on 1 Cor 4:1-2, the dispensers of the mysteries of God of whom faithfulness is required, with Chrysostom's faithful steward who does not claim his master's goods (X.5). Any application to Mary is then stated as the study's own, and Ambrose's 'obtained' is not presented as 'received'.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-005",
+      "location": "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/05-appointed-texts.tex lines 173-178; src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/40-judge-and-sight.tex line 43",
+      "problem": "05:173-174 says that 'Luke quotes Isa 40:3--5 in a form of his own'. Its examples are implebitur where the Vulgate Isaiah has exaltabitur, and 'all flesh shall see the salvation of God' where the Vulgate has 'all flesh together shall see, that the mouth of the Lord hath spoken'. 40:43 calls the Gospel's last line 'Luke's own form of Isaiah'. Both readings are the Septuagint's. Swete's Greek Old Testament in the source library reads at Isa 40:4 '\u03c0\u1fb6\u03c3\u03b1 \u03c6\u03ac\u03c1\u03b1\u03b3\u03be \u03c0\u03bb\u03b7\u03c1\u03c9\u03b8\u03ae\u03c3\u03b5\u03c4\u03b1\u03b9', 'every valley shall be filled', and at 40:5 '\u03ba\u03b1\u1f76 \u1f44\u03c8\u03b5\u03c4\u03b1\u03b9 \u03c0\u1fb6\u03c3\u03b1 \u03c3\u1f70\u03c1\u03be \u03c4\u1f78 \u03c3\u03c9\u03c4\u03ae\u03c1\u03b9\u03bf\u03bd \u03c4\u03bf\u1fe6 \u03b8\u03b5\u03bf\u1fe6', 'and all flesh shall see the salvation of God'. Brenton's English of the Septuagint renders them so. The Vulgate Isaiah differs because it was translated from the Hebrew. The reviewed record does not say what the study says: propers/verified.md (lines 226-229) has 'in a form not the Clementine Isaiah's', and research/scope.md 7.3 only contrasts Luke's words with the Vulgate Isaiah's. The reader is taught that Luke altered Isaiah where he quoted the Greek Bible.",
+      "repair_target": "study",
+      "required_result": "Describe Luke's quotation as the reviewed record does: his wording differs from the Vulgate Isaiah's (implebitur for exaltabitur; salutare Dei where the Vulgate has quod os Domini locutum est). Do not call the form Luke's own. For example, 05:173-174 becomes 'Luke quotes Isa 40:3--5 in words that differ from the Vulgate Isaiah. Where the Vulgate says...'. 40:43 becomes 'The Gospel's last line is Luke's quotation of Isaiah, et videbit omnis caro salutare Dei.' If the study wants to say that Luke's wording is the Greek Septuagint's, a Septuagint witness for Isa 40:4-5 must be bound first. Swete's Greek text and Brenton's English are in the source library but are not bound to this leaf.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-006",
+      "location": "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/30-way-into-the-heart.tex lines 153-155; src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/40-judge-and-sight.tex lines 161-162, 165-166; src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/20-rain-and-earth.tex lines 171-173",
+      "problem": "The interpretations do not each carry their own four senses. (1) The second interpretation's anagogical sense (30:153-155) is Anthony's sentence 'then, when all flesh shall see the salvation of God, every just man shall have praise from God' (14). That is the sentence on which the third interpretation rests, and the third interpretation's anagogical sense repeats it (40:165-166). Nothing in the second interpretation's body reaches the end of the road or the last day; its body ends with the Postcommunion. So the sense is borrowed from the neighbouring interpretation, not developed, and the two interpretations end on the same sentence. (2) The third interpretation's allegorical sense (40:161-162) is the last judgment: Christ 'whom every man, elect and reprobate, will see when he appears in majesty'. That is anagogical matter, so this interpretation has two senses of the last things and none of Christ and the Church now. Its body already has material for one: Jerome on Emmanuel and the name Jesus, 'because he is to save the whole human race' (40:147-153), and Bernard on the fruit blessed as God (40:144-147). (3) The first interpretation's moral sense says 'The soul receives the Saviour as she did, by faith' (20:172), a step its body never takes. The body tells what Mary believed (20:73-76) but nowhere draws from it what the soul does. The contract requires each interpretation to carry its own four senses, and says that repeated general applications cannot supply development the reader has not been given.",
+      "repair_target": "study",
+      "required_result": "Give each interpretation four senses grounded in its own body. The second needs an anagogical sense drawn from what it has developed, not the third interpretation's sentence from Anthony 14. Alternatively, develop the end of the road in its body from its own authors and then state the sense. The third needs an allegorical sense about Christ and the Church, for example from Jerome's Emmanuel and Jesus, Saviour of the whole human race, which it already quotes, with the last judgment left to the anagogical sense. The first needs a moral sense that states only what its body has shown, or a body that shows it. Translate the Latin in the four-senses item at 40:165 where it stands.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-007",
+      "location": "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/10-each-element.tex lines 22-23; src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/20-rain-and-earth.tex lines 30-31",
+      "problem": "Both passages say that Jerome gives or prints 'the Greek' beside the Latin of Isa 45:8. Jerome's commentary gives the Septuagint in a Latin rendering, 'LXX: Laetetur coelum desuper, et nubes spargant justitiam' (PL 24 passage record isaiah-45-8). He does not give it in Greek. research/scope.md 7.1 says this correctly: 'Jerome's Latin of the Septuagint'.",
+      "required_result": "Say that the Septuagint reading, which Jerome gives in Latin beside the Vulgate's, has the clouds sprinkle 'justice'. For example, 10:22-23 becomes 'the Septuagint, which Jerome gives in Latin beside it, has the clouds sprinkle \"justice.\"'",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-008",
+      "location": "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/proper-components.toml, lane way-into-the-heart, carrying_authors; src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/30-way-into-the-heart.tex lines 128-131",
+      "problem": "The component manifest lists Augustine among the carrying authors of the second interpretation. The section gives him one sentence, the En. 144.16 gloss on 'in truth', which the other two interpretations also use. The interpretation still has two developed contributors, Gregory and Anthony, so the contract's minimum is met. But the declaration overstates Augustine's contribution, and the contract says that a second name without contributing reasoning does not count.",
+      "required_result": "Either develop Augustine's reasoning in the second interpretation, or remove him from that lane's carrying_authors and list him only among its authors.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "observations": [
+    {
+      "location": "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/40-judge-and-sight.tex lines 90-92; src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/source-bindings.toml (Catena aurea binding)",
+      "note": "The Catena aurea order the study reports, Chrysostom, then Cyril, then Gregory introduced with 'Or else', was confirmed in the OCR of the Oxford English (lines 5818-5840). It is accurate, though the sentence gives the reader a compilation's arrangement rather than an argument."
+    }
+  ],
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/00-opening.tex",
+          "references": [
+            "propers/verified.md",
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "appointed-texts",
+          "kind": "appointed-text",
+          "path": "sections/05-appointed-texts.tex",
+          "references": [
+            "propers/verified.md",
+            "research/context.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "appointed-texts"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "each-element",
+          "kind": "proper-treatment",
+          "path": "sections/10-each-element.tex",
+          "references": [
+            "propers/verified.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "each-element"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "rain-and-earth",
+          "kind": "interpretive-lane",
+          "path": "sections/20-rain-and-earth.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "each-element"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "way-into-the-heart",
+          "kind": "interpretive-lane",
+          "path": "sections/30-way-into-the-heart.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "each-element"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "judge-and-sight",
+          "kind": "interpretive-lane",
+          "path": "sections/40-judge-and-sight.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "rain-and-earth",
+            "way-into-the-heart",
+            "judge-and-sight"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "comparison",
+          "kind": "front-matter",
+          "path": "sections/60-comparison.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "epistle",
+            "gradual",
+            "gospel",
+            "offertory",
+            "communion"
+          ],
+          "key": "scriptural-date-location",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex",
+            "research/chronology.toml",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "study-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/90-apparatus.tex",
+          "references": [
+            "propers/verified.md",
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Jerome",
+            "Ambrose of Milan",
+            "Bernard of Clairvaux",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Gregory the Great",
+            "Rabanus Maurus",
+            "Rupert of Deutz",
+            "Prosper Gu\u00e9ranger",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Jerome",
+            "Ambrose of Milan",
+            "Bernard of Clairvaux"
+          ],
+          "component_keys": [
+            "rain-and-earth"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "rain-and-earth",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Gregory the Great",
+            "Ambrose of Milan",
+            "Anthony of Padua",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Prosper Gu\u00e9ranger",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Gregory the Great",
+            "Ambrose of Milan",
+            "Anthony of Padua",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "way-into-the-heart"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "way-into-the-heart",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Gregory the Great",
+            "Anthony of Padua",
+            "Augustine of Hippo",
+            "Cyril of Alexandria",
+            "Jerome",
+            "Bernard of Clairvaux",
+            "Prosper Gu\u00e9ranger",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Gregory the Great",
+            "Anthony of Padua",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "judge-and-sight"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "judge-and-sight",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-date-location",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent",
+    "files": {
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/generated/scriptural-date-location.tex": "ee2d400e8e93e389853e816feeeab23c618ee0157c419608bdeb61eaee395e2d",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/main.tex": "375a864df8b622f6f084ac347f924b7fb4529e13dd39da94389f99904263aaab",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/propers/verified.md": "50c6c7389026052737fcbf03389fd656660c0fa43eea92ea49c4602819493a20",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/chronology-annotations.tex": "e08ac45893726d6c0587b2a59bff0f2fda1d22ffe4cc80e8001c6ab9416d80ad",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/chronology-table.tex": "7633a085e96ba97a15ee4072a3be8c6b4064b3e2876f3882d91c82f25245f161",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/chronology.toml": "6c22b936b88cc9030d36fcd59079d5a2776880680395e611a50241888bfb4484",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/context.md": "e072567172932ec329232f1db12e1df7d2c57040d5a5bd7711f959cec606ab80",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/interpretations.md": "3e66c553187565005a298ecb078e13414dfe740efb6d6d7755c805c079bc4fff",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/scope.md": "9a1e1267e9a80dc911609fd8483d69b0092fe1475fbc75e10ab9e990e0bd49b4",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/source-bindings.toml": "ae1ca7a90ecf4e9fc7c5b969190c4f7ac9a43636f929aab706c6d0aadf5afe9a",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/00-opening.tex": "efc83446d1bb4ffcf4b59dc5b885585827b9fb1889f8b59ebc29429599fbda4c",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/05-appointed-texts.tex": "dea1ada28ecca3b8f8eb3bd2a54a6a0d3797ad9d0a1d12e9ff90361d13bc52b2",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/10-each-element.tex": "832ae6d60280fffb4f6c25907622c5f31bb40de3fa0280765e590037067697cb",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/20-rain-and-earth.tex": "3402a05bf4dfef37bf066bca0bbf370061b6932b752ce2621b9015d7f425bd27",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/30-way-into-the-heart.tex": "5a7636fb6b3032929c632a34cb86fa42c9682a2567cae7d439c794e26fdfc71d",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/40-judge-and-sight.tex": "233b2ca1a6dd05e68105c7a68b5ef814ed97fd61fed1927f7d8d858107db0861",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/60-comparison.tex": "bb059a76e2f3f9fd310fe365d50bb65b45e6c53eeb382f11e7c4ff0d3addd5f8",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/90-apparatus.tex": "d6c1fcd45d6575cc90501023bff69fe5d254bc8cad45ba3f28e09691b05f88fd",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "20",
+            "81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64",
+            "525a632191b82a44",
+            "9d63435674eead99cc6e943d68085df4c3aca22a",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "claude",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "Reviewed the complete expansive study of the Fourth Sunday of Advent (claude, 1962), src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/main.tex and sections 00-90, against the packet's study-review contract and guidance/editorial.md. Mode is complete, and the manifest, reviewed research and the production-plan authorization agree. Checked evidence: every REVIEW_INPUTS hash. The quoted loci, read in the source library: Gregory, Hom. in Ev. 20.1-7; Jerome, In Is. III on 7:14 and XIII on 45:8 (PL 24); Ambrose, Expos. in Luc. II.9, 15, 17, 18, 24, 67 and 73; Bernard, Super Missus est II.11, II.13, III.2, III.4 and III.5; Chrysostom, Hom. in 1 Cor. X.5 and XI.1-3, and Hom. in Matt. X.3 (NPNF 10, CCEL text lines 6281-6317); Augustine, En. in Ps. 5.13, 18 [I].2, 144.16 and 144.18; Cyril on Lk 3:6 (Payne Smith); Rabanus, In Gen. I.11, in the passage record and in PL 107 OCR around line 67534; Rupert, De div. off. III.6 (PL 170 OCR); Schuster, pp. 352-355; Gueranger, pp. 247-251; the Catena aurea on Lk 3:6; and the Septuagint of Isa 40:4-5 in Swete's Greek text and Brenton's English. Anthony's Sermones (Fourth Sunday of Advent, sections 2-14) were read in a fresh fetch of the Basilica's web page, kept in this reviewer's scratch area. Every quotation the study makes from Anthony was found there. Consequential-difficulty test, three loci. (1) Jerome, In Is. III on 7:14: alma 'verbum ambiguum', both adolescentula and abscondita, taken with full force as virgo abscondita, and 'numquam me arbitror alma in muliere nupta legisse'. 20-rain-and-earth.tex 57-66 gives the inference accurately and teaches the question of the sign. Outcome: pass. (2) Gregory 20.7 ('omnis caro accipitur omnis homo ... in hac vita omnis homo videre non potuit') against Chrysostom, Hom. in Matt. X.3 ('no longer Jews and proselytes only'). 40-judge-and-sight.tex 76-101 presents both accurately, keeps the disagreement and gives reasons for following Gregory. Outcome: pass, apart from STU-005. (3) Gregory 20.3 and Anthony 9 on the valleys filled. Both are quoted accurately, but 30-way-into-the-heart.tex 89-97 frames them with a question and a reconciliation that neither author raises (STU-003). Limits: no page images were read. Rupert, Rabanus and the Catena were read only in uncorrected OCR. Anthony's web text differs by a few bytes from the registered artifact, which was not cached. The print export was not built, so its page count is unchecked; the body runs to about 12,000 words. The generated date appendix was not reviewed as prose, and no authored sentence restates or contradicts its dates. Verdict: CHANGES_REQUIRED. Six blocking findings, all for study: the second interpretation omits the Introit; the register falls into a fixed 'In this interpretation' formula, credits texts with the study's inferences and joins texts by shared words or by verses the Mass does not read; Luke's Septuagint wording is called his own; and the four senses are not each interpretation's own."
+}

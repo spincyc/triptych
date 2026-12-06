@@ -11,14 +11,39 @@ Last reconciled: 2026-12-04.
 
 <!-- promised-deliverable: claude-1962-04-advent-2026-12-20 -->
 
-**In progress: authorized; seeding.** On 2026-12-06 the maintainer asked for
-the Claude 1962 proper-study documents for the Fourth Sunday of Advent, with
-publication to `main` on completion. Sunday, 20 December 2026 is the Fourth
-Sunday of Advent, permanent identity `04`,
-`liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent`. The
-production plan records the one-provider authorization. This is an independent
-Claude production; no other provider's leaf for this identity exists or is an
-input to it.
+**Accepted and archived; publication to `main` pending.** On 2026-12-06 the
+maintainer asked for the Claude 1962 proper-study documents for the Fourth
+Sunday of Advent, with publication to `main` on completion.
+
+Sunday, 20 December 2026 is the Fourth Sunday of Advent, permanent identity
+`04`, `liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent`; no
+saint falls on the day and nothing is commemorated. The production plan records
+the one-provider authorization. This is an independent Claude production; no
+other provider's leaf for this identity exists, and row 04's ChatGPT and Gemini
+cells still read "Planned".
+
+Run `525a632191b82a44` (`proper-study` v20) was seeded at the authorization
+commit `9d63435674`. It reached ACCEPTED with 56 packets, 56 results and 40
+interventions, with no escalations. It went through seven cycles, all defects
+found by cold reviews:
+- research four times: the Offertory's Luke 1:42 clause missing from the shared calendar, an undated Introit verse, a Gospel printed twice and Jerome deferred without need; censured writers carrying interpretations; Chrysostom's reading of Luke 3:6 left out; a misdescribed Greek catena scholium;
+- the study twice: an interpretation that never treated the Introit, a fixed formula, texts credited with the study's inferences, roles given by shared words, Luke's Isaiah called his own and a shared anagogical sense, then the last of those roles;
+- the web review once: abbreviations never expanded, after which the study, concise study and homily were all re-reviewed.
+
+| Commit | What it holds |
+| --- | --- |
+| `ce214d2da4` | source registrations, the advent-4 Offertory's Luke 1:42 clause and two chronology corrections |
+| `58b29ccf9a` | the leaf; edition stamp `2026-12-06T18:36:52Z` |
+| `55672f9fab` | the WEB-001 repairs; edition stamp `2026-12-06T20:21:48Z` |
+| `66dad8d1ff` | the web receipt |
+| `1541610edf` | installation: row 04's Claude cell, three release records, products re-recorded, 91 binding paths refreshed or adopted |
+
+Advisories stand. WEB-003, SYN-004, HOM-007, HOM-008, STU-014 and WEB-002 are
+worth a first revision. The David binding for Ps 18 adds a generated date row
+that leaves the GPT `pc-s04-year-b` leaf's chronology snapshot stale; its
+sources are unchanged. The run is archived in the leaf; the driver's account,
+with the defects left for other owners, is
+[CYCLES.md](workflows/reviews/claude-1962-04-production-2026-12-06/CYCLES.md).
 
 ## Claude rewrites and new studies, 2026-12-03
 

@@ -1,0 +1,46 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-001",
+      "note": "advent-4 Offertory in src/sources/calendars/roman-1962/propers.yaml gains a refless Luke 1:42 passage with a note (printed heading stays Luc. 1, 28). proper-chronology loci now lists Luke.1.28 Luke.1.42; the table adds the Visitation row; check-calendar-masses and citations check pass; verified.md, context.md and scope.md 9/11 updated.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-002",
+      "note": "traditional-attribution binding to israel.monarchy.david-traditional-era for Ps 18:2-7 in src/sources/chronology/bindings.yaml, citing the tracked Douay and Clementine titles; bounded to 2-7 to avoid changing other leaves' Ps 18:9-12. coverage.tsv rebuilt; the Introit verse now has distinct attribution, setting and composition rows.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-003",
+      "note": "whole_passage: true added to the Lk 3:4-6 orientation context in src/sources/chronology/orientation.yaml; the table now prints one Lk 3:1-6 group with one event and one composition row.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-004",
+      "note": "Research work done: Jerome's Latin on Isa 45:8 collated on PL 24 page images (cols. 459-460, Vallarsi p. 535, PDF p. 234) with the bytes re-fetched and hash-matched; PL 24 segment bound as direct-witness; scope.md lines 89, 340-341 and 408 corrected (sections 3.1, 12, 13.1 and new 13.2); interpretations.md reading 1 quotes Jerome in Latin. Not done here: registering and admitting the passage, retaining the excerpt, and rewriting the two disposition rows. Those belong to the following source-registration stage, because the bytes may not enter the repository in research; the handoff is in the result notes.",
+      "outcome": "not-repaired"
+    },
+    {
+      "id": "RES-005",
+      "note": "interpretations.md lines 75-76 and 128-129 now say that Jerome, the only Father read on Isa 45:8, does not make the earth the Virgin, and name the positives found: Rabanus In Gen. I.11, the Vitis mystica (PL 184), and Rupert, Sicard and Durandus. The dated search (discover, fragment-loci, six rg patterns over src/sources/works) is recorded in scope.md section 10 with its bound: it does not reach the unheld Greek Fathers.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": [
+    "Source-registration handoff (Jerome PL 24 on Isa 45:8; transcription, locus, Scripture edges, requested acts): <worker-scratch>/research-0001/handoff-jerome-pl24-isa-45-8.md",
+    "PL 24 bytes and receipt: <worker-scratch>/research-0001/dl/pl24/pl24.pdf (67,109,688 bytes, SHA-256 e55e8bd27f2609985fe45f25ffe65333378fb55f24e7bb3bd804701c2a437c44, matching artifact.jacques-paul-migne.patrologia-latina-volume-24.paris-1865.internet-archive-pdf-e55e8bd2), headers.txt, retrieved-at.txt, page renders p200-233.png, p200-234.png, p400-234.png, crops c459-*.png, c460-*.png, z600-234.png, z600b-234.png in the same directory.",
+    "Registration acts needed: cut and admit a passage for Jerome XIII on Isa 45:8 (PL 24 cols. 459-460, PDF p. 234) with an Isa 45:8 edge and the Ps 84:12 join, retaining a lawful excerpt; rewrite the false reason in disposition rows jerome-isaiah-45-8-english and lead-jerome-dco-latin; add disposition rows for new bindings 67 (PL 24 segment, direct-witness), 68 (Rabanus In Gen. I.11 passage, analogue) and 69-75 (seven search-hit artifacts, context); re-seal rows whose binding text changed: binding 7 (Mame 1922 Collect, role textual-control -> context, set aside) and the DCO Jerome lead (context reworded).",
+    "Isa 45:8 search receipts: <worker-scratch>/research-0001/discover-isa-45-8.txt, <worker-scratch>/research-0001/fragment-loci-isa45.txt, <worker-scratch>/research-0001/isa45-8-search-patterns.txt (patterns, per-pattern counts, union by author, run 2026-12-06T11:04:08Z), <worker-scratch>/research-0001/held-isa45-8-search.txt, <worker-scratch>/research-0001/held-isa45-8-search-2.txt; fingerprints in <worker-scratch>/research-0001/fingerprints.txt.",
+    "Formulary rerun after the Offertory repair: unchanged (40 loci compared; 0 listed, 2 structural); <worker-scratch>/research-0001/formulary.txt, formulary.json, formulary-elements.txt.",
+    "Stale leaf caused by a shared change: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b changes under the Ps 18 binding (its Ps 18:2 and Ps 18:2-7 groups gain an attribution row); it was already stale at the seed commit and was not edited. Before/after comparison in <worker-scratch>/research-0001/cmp, baseline checks in <worker-scratch>/research-0001/leaf-checks-baseline.txt and <worker-scratch>/research-0001/leaf-checks.txt. All other leaves appointing Ps 18, Lk 1:28/1:42 or Lk 3 render identically before and after; several were already stale at the seed commit. make check-proper-chronology-current passes (18 tests).",
+    "Final checks: <worker-scratch>/research-0001/final-checks.txt (record --check 0, annotations --check 0, freshness OK, scripture-chronology valid and coverage current at 1921 rows, check-calendar-masses 0, citations check 0); tools/source-library validate passes.",
+    "Pre-existing, not caused here: scripts/_proper_study.py --phase research check fails on 'missing tracked source payload' for the Gregory wsexport epub (artifact.toml tracked, payload absent from the checkout); output in <worker-scratch>/research-0001/proper-study-check.txt.",
+    "Clementine 'Galiææ' at Luke 3:1 left untouched, still reported in scope.md section 11. The modifications to docs/catena-collection.md, docs/septuagint-index.md and src/sources/commentary/fragment-loci.yaml predate this stage.",
+    "Previous versions of the leaf's regenerated chronology files are kept in the scratch before/ directory."
+  ],
+  "stage": "research",
+  "summary": "Repaired RES-001 (advent-4 Offertory now carries Luke 1:42 as a refless second passage), RES-002 (Ps 18:2-7 traditional-attribution binding), RES-003 (whole_passage on the Lk 3:4-6 orientation context; Gospel prints as one Lk 3:1-6 group) and RES-005 (universal negatives bounded and backed by a dated search of the held corpus that found Rabanus Maurus and the Vitis mystica as positives). For RES-004, Jerome's Latin on Isa 45:8 was collated on PL 24 page images (cols. 459-460, artifact PDF p. 234), the false DCO-only claims were corrected in scope.md (lines 89, 340-341 and 408, now sections 3.1, 12 and 13.1/13.2), and reading 1 quotes Jerome in Latin. The passage registration and admission are left to source-registration because the bytes may not enter the repository. Advisories RES-006 through RES-009 were also cleared; RES-008 is cleared by setting the Mame 1922 binding aside, since that passage holds Gratiam tuam, not the 1962 Collect. Chronology record and annotations regenerated and current; corpus, calendar, freshness and source-library checks pass."
+}

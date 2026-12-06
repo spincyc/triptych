@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v20
+WORKFLOW_DIGEST: 81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64
+RUN_ID: 525a632191b82a44
+COMMIT: 9d63435674eead99cc6e943d68085df4c3aca22a
+STAGE: study-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-20","proper":"liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent","provider":"claude","research_handoff":"none"}
+DOCUMENT_ROOT: src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-007","location":"src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/10-each-element.tex lines 22-23; src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/20-rain-and-earth.tex lines 30-31","problem":"Both passages say that Jerome gives or prints 'the Greek' beside the Latin of Isa 45:8. Jerome's commentary gives the Septuagint in a Latin rendering, 'LXX: Laetetur coelum desuper, et nubes spargant justitiam' (PL 24 passage record isaiah-45-8). He does not give it in Greek. research/scope.md 7.1 says this correctly: 'Jerome's Latin of the Septuagint'.","required_result":"Say that the Septuagint reading, which Jerome gives in Latin beside the Vulgate's, has the clouds sprinkle 'justice'. For example, 10:22-23 becomes 'the Septuagint, which Jerome gives in Latin beside it, has the clouds sprinkle \"justice.\"'","severity":"advisory"},{"id":"STU-008","location":"src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/proper-components.toml, lane way-into-the-heart, carrying_authors; src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/30-way-into-the-heart.tex lines 128-131","problem":"The component manifest lists Augustine among the carrying authors of the second interpretation. The section gives him one sentence, the En. 144.16 gloss on 'in truth', which the other two interpretations also use. The interpretation still has two developed contributors, Gregory and Anthony, so the contract's minimum is met. But the declaration overstates Augustine's contribution, and the contract says that a second name without contributing reasoning does not count.","required_result":"Either develop Augustine's reasoning in the second interpretation, or remove him from that lane's carrying_authors and list him only among its authors.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)
