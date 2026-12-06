@@ -1,0 +1,40 @@
+%% server-postconciliar-sung-guide-v1: a sung or solemn postconciliar server guide.
+\input{common/preamble}
+\input{liturgy/roman-rite/postconciliar/@{edition-locale}/reference/altar-server-guides/shared/server-guide-format}
+\input{liturgy/roman-rite/postconciliar/@{edition-locale}/reference/altar-server-guides/shared/pictograms}
+%@ option form
+%@ region preamble
+
+\newcommand{\GuideRoot}{@{document}}
+\hypersetup{
+  pdftitle={@{pdftitle}},
+  pdfsubject={@{pdfsubject}}
+}
+
+\begin{document}
+\input{liturgy/roman-rite/postconciliar/@{edition-locale}/reference/altar-server-guides/shared/@{form}-diagrams}
+%@ region title-overlay
+\serverguidetitle
+  {@{title}}
+  {@{subtitle}}
+  {@{audience-line}}
+
+\begin{deepstudy}
+%@ region opening
+\input{liturgy/roman-rite/postconciliar/@{edition-locale}/reference/altar-server-guides/shared/@{form}-role-sheets}
+
+\appendix
+\input{liturgy/roman-rite/postconciliar/@{edition-locale}/reference/altar-server-guides/shared/@{form}-ceremony}
+\input{liturgy/roman-rite/postconciliar/@{edition-locale}/reference/altar-server-guides/shared/cue-reference}
+
+\newcommand{\GuideFormStatement}{@{form-statement}}
+\newcommand{\GuideBoundaryStatement}{@{boundary-statement}}
+\newcommand{\GuideRosterStatement}{@{roster-statement}}
+\newcommand{\GuideSafetyStatement}{@{safety-statement}}
+\newcommand{\GuideCeremonialReferences}{@{ceremonial-references}}
+\let\appendix\relax
+%@ region before-apparatus
+\input{liturgy/roman-rite/postconciliar/@{edition-locale}/reference/altar-server-guides/shared/terminal-apparatus}
+{\scriptsize\input{@{document}/generation-metadata}}
+\end{deepstudy}
+\end{document}

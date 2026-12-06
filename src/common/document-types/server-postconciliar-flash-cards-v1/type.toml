@@ -1,0 +1,20 @@
+schema = 1
+record_type = "document-type"
+id = "server-postconciliar-flash-cards-v1"
+description = """
+The Simple Mass eight-up cue, gesture, and action flash cards of the
+postconciliar altar-server guides
+(guidance/liturgy/postconciliar-server-training.md): eight faces on each
+zero-margin portrait letter sheet with row-mirrored backs for long-edge duplex
+printing. The type owns the preamble, shared server-guide format, pictograms,
+Simple Mass and cue-data-only flags, zero-margin geometry, PDF metadata,
+inherited generation metadata, shared cue bank, and leaf card sheets.
+"""
+kinds = ["server-postconciliar-cards"]
+
+[editions.main]
+role = "canonical"
+template = "main.template.tex"
+entrypoint = "main.tex"
+fields = ["pdftitle", "pdfsubject", "edition-locale"]
+regions = ["sheets"]

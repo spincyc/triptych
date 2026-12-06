@@ -225,6 +225,38 @@ required_roles = ["scope", "guide-map", "response-inventory", "ceremonial-invent
 requirements = ["Declared roster, role sheets, team rehearsal and full chronology; exact actor/mode, branches and object handoffs."]
 
 [[types]]
+kind = "server-postconciliar-cards"
+patterns = ["liturgy/roman-rite/postconciliar/*/reference/altar-server-guides/*-flash-cards", "liturgy/roman-rite/postconciliar/*/reference/altar-server-guides/*-cue-cards"]
+profile = "guidance/liturgy/postconciliar-server-training.md"
+catalog = "library/novus-ordo-liturgy.md"
+required_roles = ["guide-map", "response-inventory", "flash-card-manifest"]
+requirements = ["Mechanical exact selected paired faces; own revision/inherited generation, no cover or terminal apparatus; zero ICEL verbatim text.", "Simple Mass eight-up/fixed 11.5pt; sung and solemn six-up; mirrored duplex backs and odd front-page parity."]
+
+[[types]]
+kind = "server-postconciliar-trainer"
+patterns = ["liturgy/roman-rite/postconciliar/*/reference/altar-server-guides/01-simple-mass-trainer-manual"]
+profile = "guidance/liturgy/postconciliar-server-training.md"
+catalog = "library/novus-ordo-liturgy.md"
+required_roles = ["scope", "guide-map", "response-inventory", "ceremonial-inventory", "pronunciation-audit", "artwork-manifest"]
+requirements = ["Child/trainer page and action correspondence, distinct trainer rail, GIRM/USCCB citations, single-server fallback, and ministerial boundaries."]
+
+[[types]]
+kind = "server-postconciliar-simple"
+patterns = ["liturgy/roman-rite/postconciliar/*/reference/altar-server-guides/01-simple-mass"]
+profile = "guidance/liturgy/postconciliar-server-training.md"
+catalog = "library/novus-ordo-liturgy.md"
+required_roles = ["scope", "guide-map", "response-inventory", "ceremonial-inventory", "pronunciation-audit", "artwork-manifest"]
+requirements = ["Continuous two-server sacristy-to-sacristy Simple Mass route with pictographic gestures, floor plans, monochrome graphite scenes, and zero ICEL verbatim text."]
+
+[[types]]
+kind = "server-postconciliar-sung"
+patterns = ["liturgy/roman-rite/postconciliar/*/reference/altar-server-guides/02-sung-parish-mass", "liturgy/roman-rite/postconciliar/*/reference/altar-server-guides/03-solemn-mass-with-deacon"]
+profile = "guidance/liturgy/postconciliar-server-training.md"
+catalog = "library/novus-ordo-liturgy.md"
+required_roles = ["scope", "guide-map", "response-inventory", "ceremonial-inventory", "pronunciation-audit", "artwork-manifest"]
+requirements = ["Declared roster, progressive Level 1-3 role sheets, deacon/incense/concelebration boundaries, team rehearsal, and full chronology derived from one inventory."]
+
+[[types]]
 kind = "pictorial-dictionary"
 patterns = ["liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/*"]
 profile = "guidance/liturgy/roman-1962-pictorial-dictionaries.md"

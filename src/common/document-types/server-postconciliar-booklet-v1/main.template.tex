@@ -1,0 +1,25 @@
+%% server-postconciliar-booklet-v1: a Simple Mass booklet drawn whole from the
+%% shared postconciliar route. The shared simple-mass-book-format calls
+%% \SMRenderGenerationMetadata on the final page.
+\input{common/preamble}
+\input{liturgy/roman-rite/postconciliar/@{edition-locale}/reference/altar-server-guides/shared/server-guide-format}
+\SimpleMassGuidetrue
+%@ option audience
+\CueDataOnlyGuidetrue
+
+\newcommand{\SMRenderGenerationMetadata}{%
+  \input{@{document}/generation-metadata}}
+
+\input{liturgy/roman-rite/postconciliar/@{edition-locale}/reference/altar-server-guides/shared/pictograms}
+\input{liturgy/roman-rite/postconciliar/@{edition-locale}/reference/altar-server-guides/shared/simple-mass-book-format}
+\input{liturgy/roman-rite/postconciliar/@{edition-locale}/reference/altar-server-guides/shared/simple-mass-diagrams}
+
+\hypersetup{
+  pdftitle={@{pdftitle}},
+  pdfsubject={@{pdfsubject}}
+}
+
+\begin{document}
+\input{liturgy/roman-rite/postconciliar/@{edition-locale}/reference/altar-server-guides/shared/cue-reference}
+\input{liturgy/roman-rite/postconciliar/@{edition-locale}/reference/altar-server-guides/shared/simple-mass-ceremony}
+\end{document}
