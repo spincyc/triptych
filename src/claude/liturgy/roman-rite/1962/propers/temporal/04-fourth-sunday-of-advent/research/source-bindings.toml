@@ -1,0 +1,717 @@
+schema = 2
+record_type = "bindings"
+document = "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"
+
+# How this leaf's research used the source library. Written on 2026-12-06 by the research stage
+# (iteration 0) of run 525a632191b82a44. 'inspected' means that the bound locus was read in the bytes
+# named; 'verified' means that it was read on a page image. Fingerprints are from
+# tools/source-library fingerprint. 'reception' is the role of a commentator on this Mass;
+# 'direct-witness' is exegesis of an appointed passage. Sources fetched in this stage and not yet
+# registered (the 2026-12-06 Ordo responses and Anthony of Padua's sermon) are listed in
+# research/scope.md 13 for the source-registration stage and are not bound here.
+# The source-registration stage (iteration 0) of the same run registered them and bound them below,
+# with the held English of Anthony's sermon; it made the held but unread leads catalog-only, since
+# this leaf read none of them, and changed nothing else.
+# Research iteration 2 changed one binding: Origen's homilies on Luke are role 'context', since he
+# is a censured writer and supplies contextual evidence only (research/scope.md 5 and 13.4).
+# Research iteration 3 changed the context of the same binding (reading 3's other position on
+# Luke 3:6 is now Chrysostom's) and appended bindings 77-85 for Luke 3:4-6 (research/scope.md 13.6).
+# Source registration iteration 3 appended binding 86: the Catena aurea facsimile, read on its page
+# image for Luke 3:6 (research/scope.md 13.7).
+# Research iteration 4 corrected the context of binding 83 (what scholium 105-3 carries) and
+# appended bindings 87 (Chrysostom, Hom. in Matt. X.2, on Luke 3:3) and 88 (the 1859 printing of
+# Payne Smith's Cyril on Luke, read in its registered remote OCR) (research/scope.md 13.8).
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
+loci = ["Dominica IV Adventus, printed pp. 14-15 = artifact PDF pp. 95-96, marginal nos. 88-97", "Rubricae generales nos. 11, 21, 91, 109-111 and 128 a = artifact PDF pp. 10, 11, 15, 16 and 18", "Rubricae generales Missalis nos. 341, 432 and 494 = artifact PDF pp. 23, 29 and 32", "Calendarium, December = artifact PDF p. 55", "Sabbato Quatuor Temporum Adventus, nos. 83 and 85 (the Gospel and the Secret shared with this Mass) = artifact PDF p. 94"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-06"
+source_fingerprint = "sha256:489586789f24da05ee18ba23686f134dd71e18c7a91bd4b22190fa922d10dd76"
+context = "The 1962 formulary, all ten elements, read on page images and 400-dpi crops (propers/verified.md); the rubrics and calendar for the occurrence on 20 December 2026 inspected on the text layer."
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.temporal-advent-4-orations"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:84657cc381dcc41fa132794a504160bdfa5177eab34e8fc4d8f950cba3cd7005"
+context = "Library passage for the three prayers; compared word for word with the page images."
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.ia-facsimile-pdf-363d6fc3"
+loci = ["Dominica IV Adventus"]
+role = "rights-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-06"
+source_fingerprint = "sha256:53cf8c027d0647a872a62d51ef6884807380f4b5050ae98f65506b3578ce4fd8"
+context = "Public-domain antecedent of all ten elements, word for word, with the station Ad Ss. duodecim Apostolos. See propers/verified.md."
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missale-romanum-1862-text-f34bc7cf"
+loci = ["Dominica IV Adventus"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:efd4426beabe5385be4e5df4542255c488fe460dee069ab999231255702d5b0f"
+context = "Text layer of the 1862 Pustet (lines 14604-14744), pulled into propers/retrieved.txt; the page images control."
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.pustet-ratisbon-1862.advent-4-orations"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:2f8366701a0be5336b49e816e380980cbd8db6083d10be91ab0672125530c09e"
+context = "Library passage for the 1862 prayers; agrees with the 1962 words."
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"
+loci = ["Dominica IV Adventus = artifact PDF pp. 130-131"]
+role = "rights-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-06"
+source_fingerprint = "sha256:11fde86ecd5f8addfdc68c4cb278118f703a47704b35a8e5b415b311400fc070"
+context = "Public-domain antecedent of all ten elements in the 1962 words, read on page images; it carries the rights of the Latin."
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.gap-campaign-20261114-advent-christmas-advent-4-main-collect"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:933c2469a25497735db711cf117acba594e5011c160a5c586b47007daa5cdf42"
+context = "Checked and set aside in iteration 1. Iteration 0 recorded this passage as the 1922 Collect agreeing with the 1962 words; it holds the Mame 1922 Gratiam tuam (artifact line 2), the antecedent of the postconciliar Collect, not the 1962 Excita, quaesumus. It is not evidence for this record (research/context.md). The binding is kept in place, not deleted, so that the later bindings keep their positions."
+
+[[bindings]]
+source_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.internet-archive-facsimile-pdf-6cf3c3d0"
+loci = ["Fourth Sunday of Advent = artifact PDF pp. 131-133"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-06"
+source_fingerprint = "sha256:376ca4e5db5bd3291c6c11b085c73dafdd1a09a8a7af523652257183cc25d645"
+context = "Historical English for the chants and the three prayers, read on page images."
+
+[[bindings]]
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.publish-phase1-advent-4--main--collect--all--1"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b3e0dbcecfc95b8e89fae2c31cd57f23ba0fe8e9787a74714314f33114e47d9b"
+context = "Library passage for Lasance's Collect; agrees with the page image."
+
+[[bindings]]
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.publish-phase1-advent-4--main--secret--all--1"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:479c59945f209be5b091d4d20d05853c28bcc8ff34ebdc3c3dbc3af237f42d52"
+context = "Library passage for Lasance's Secret; agrees with the page image."
+
+[[bindings]]
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.publish-phase1-advent-4--main--postcommunion--all--1"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:48d80088068570f58ccd68fba346302adc8d863ad8aa8dd8907978188ca6321a"
+context = "Library passage for Lasance's Postcommunion; agrees with the page image."
+
+[[bindings]]
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-orations-core39-2026-10-23-publish-advent-4--main--alleluia--all--1"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a6277f8d80b779cf2be8cbec4acd2d05647a8001d20d5b3a83252adf862f9c34"
+context = "Library passage for Lasance's Alleluia; agrees with the page image."
+
+[[bindings]]
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-09-03.advent-4-collect"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3c7f6e687d4ba3455d9b7be83ec250040d21e3e89e73564a98bb0ba3b1ea8447"
+context = "Editorial projection of the Collect; compared with the page images and found to agree."
+
+[[bindings]]
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-09-03.advent-4-alleluia"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5cb16e09b710d721a6e5d7cb716a65fd33c0884afed0b85553b3765ab3319821"
+context = "Editorial projection of the Alleluia; compared with the page images and found to agree."
+
+[[bindings]]
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-09-03.advent-4-postcommunion"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5fa0b4d8cdd87e499cfb93ffe47a0aca956a05310bebb4c33932ef1d8085b59a"
+context = "Editorial projection of the Postcommunion; compared with the page images and found to agree."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+loci = ["Ps.18.2", "Ps.79.3", "Ps.144.18", "Ps.144.21"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+context = "Clementine Psalms 18, 79 and 144, compared with the Introit verse, the Collect's opening words and the Gradual; and the Alleluia's echoes (Ps 39:18, 69:6)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-27-isaias-0eb1c68d"
+loci = ["Isa.45.8", "Isa.7.14", "Isa.40.3-5"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c8ebe298666fd689c0132d046e7f8fa2dfd6c20878929f328179eceec44e8ef5"
+context = "Clementine Isaias, compared with the Introit and the Communion, and with Luke's quotation of Isa 40:3-5."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-49-luke-28ae5d9a"
+loci = ["Luke.3.1-6", "Luke.1.28", "Luke.1.42"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c5eb7131bf4e265eeb034ea4bcbceb09f8cddff2c696746f2b4545321b823993"
+context = "Clementine Luke, compared with the Gospel and the Offertory. It reads Galiææ at 3:1, a defect of the tracked file (research/scope.md 11)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-53-1-corinthians-82f86d50"
+loci = ["1Cor.4.1-5"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c82beb331c7ee02b49e217eb826eb024d8c87614af17bbb662f8374cd5880b74"
+context = "Clementine 1 Corinthians, compared with the Epistle."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-21-psalms-578f023d"
+loci = ["Ps.18.2", "Ps.144.18", "Ps.144.21"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:04b581584ed78f861cef34251b2da71ddc94429cd7228ea8cc6585a2aa4a5a41"
+context = "Douay English for Ps 18:2 and the Gradual's verses."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-27-isaias-7c9a1228"
+loci = ["Isa.45.8", "Isa.7.14"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:41639d5457be3a0a6446fe59d3c59c7561aacfef7bc43089f650a7353452bbf8"
+context = "Douay English for Isa 45:8 and Isa 7:14."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-47-matthew-dd0ba183"
+loci = ["Matt.1.18-25", "Matt.3.1-12"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ed47ecb092ecb6256fb84450e8ad39d0debf2efe6c65442199a76a7fb1a8b98b"
+context = "Mt 1:18-25 and 3:1-12, read as the context of the Communion and of John's preaching."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-48-mark-69b4cb75"
+loci = ["Mark.1.1-8"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:2b4848908df9163a705b6532d1b80e55d35bc75bf2826f2ba03cb69b9f7ff025"
+context = "Mk 1:1-8, read as the parallel of the Gospel."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-49-luke-d8269c33"
+loci = ["Luke.3.1-6", "Luke.1.28", "Luke.1.42"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b6acab91674d3bbe04726da30c835175a133104d3db53fcf3f8e45b1d5b4ba6e"
+context = "Douay English for the Gospel and the Offertory's verses."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-53-1-corinthians-ffc4f260"
+loci = ["1Cor.4.1-5"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:86aa4aafa5cb1a66218d81b3f7735715d33eac0a1b62c9c471499728c0838a11"
+context = "Douay English for the Epistle."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.psalm-numbering-ee3c7757"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c3702f219d6641eb66186bd7d3d557375aec2843467d0d54aabe3397ec7e8fb7"
+context = "Psalm numbering for the Douay, confirming Vulgate Pss 18, 79 and 144."
+
+[[bindings]]
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.complete-extracted-text-dc25dd69"
+loci = ["20.1-7"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:dd03fd6ff09944af5ba01e741418ae3278e9bc68a08acb4d0cd4538129984eea"
+context = "Gregory, Hom. in Ev. 20.1-7, on Luke 3:1-6: the rulers named, the baptism he could not give, the way prepared in hearts, the valleys and mountains, and the seeing at the last judgment (research/scope.md 4, 8.1). Readings 2 and 3."
+
+[[bindings]]
+source_id = "artifact.origen.homiliae-in-lucam.2026-12-03-latin-migne-wikisource.wikisource-latin-text-6818be31"
+loci = ["Hom. 6", "Hom. 7", "Hom. 21", "Hom. 22"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1e9c770ac99f56b6d9f21991ff71d0e5436d83c65e79d3182db0cec93b21c587"
+context = "Origen in Jerome's Latin, Hom. in Lc. 6-7 on Luke 1:28 and 1:42, and 21-22 on Luke 3:1-6, read whole. A censured ecclesiastical writer (research/scope.md 5, with the censures of 231-232, 400 and 543): structural and contextual evidence only. No reading rests on him. His view of Luke 3:6, that the soul sees God's salvation now, is mentioned only as context beside reading 3's disagreement, whose other position is Chrysostom's (research/scope.md 8.1; research iteration 3)."
+
+[[bindings]]
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.wikisource-liber-ii-4084596e"
+loci = ["2.8", "2.9", "2.15", "2.16", "2.17", "2.18", "2.24", "2.67", "2.73"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3847ea12c5eedcafb3dc33024c78f997d518de28e1a0f88b547de5e54777886e"
+context = "Ambrose, Exp. in Lc. II.8-9, 15-18, 24 (gratia plena, the virgin who believed Isa 7:14, the flower of the root) and II.67, 73 (the word in the desert; the voice before the Word). Book II has no exposition of Luke 3:5-6. Readings 1 and 2."
+
+[[bindings]]
+source_id = "artifact.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.wikisource-in-lucam-116db0ca"
+loci = ["Lc.1.28", "Lc.1.42", "Lc.3.1", "Lc.3.2", "Lc.3.3", "Lc.3.4", "Lc.3.5", "Lc.3.6"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a8214a57556d9412ed34e019cedb24cfaeaa8a7160276453c7b23875c0214805"
+context = "Bede, In Lc. I on Luke 1:28, 1:42 and 3:1-6, read in the wikisource text, whose bytes were fetched again on 2026-12-06 and matched. He repeats Ambrose on gratia plena and Gregory on Luke 3; on 1:42 he cites the fruit promised to David."
+
+[[bindings]]
+source_id = "artifact.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.ia-djvu-text-2681d6ae"
+role = "lead"
+states = ["cataloged"]
+context = "The PL 92 OCR of Bede on Luke; too poor to search, so the wikisource text was read instead."
+
+[[bindings]]
+source_id = "segment.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.checked-reading"
+loci = ["II.11-13", "II.17", "III.1-8"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b646b71b9987eeb32f2cf43318bbb84821b90abbdc0ccd48a7bdb39fc39bcfd9"
+context = "Bernard, Super Missus est, homilies II-III in the checked PL 183 reading: II.11-13 and 17, III.1-8. Reading 1."
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.3.2"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:2084d26afa443d7deb9d8526958126611e5491cbc2d597dd1de4de971d0c3daf"
+context = "Bernard, Super Missus est III.2: the Lord found with the Virgin before the angel; Ps 18:6-7 (not the Introit's verse) for the King who outran his messenger."
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.3.4"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a166c18377b3774e31fd87aa65b422ca3ea3d013584e9dde460338507c825ddf"
+context = "Bernard, Super Missus est III.4: Dominus tecum, the Father, the Son and the Spirit with her."
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.3.5"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ca24157cb36925d5a9713959cd161c460016a164176304cfa8b61933b8075d19"
+context = "Bernard, Super Missus est III.5: Benedicta tu in mulieribus joined to Elizabeth's Et benedictus fructus ventris tui, as in the Offertory; she is blessed because he first blessed her."
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.2.11"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c4b0a2423a49aca73615d5d4a9bc64a660db543216accd333ebb2e455ca18e77"
+context = "Bernard, Super Missus est II.11: the concord of the prophets, from the bush to Isaiah's virgin and Emmanuel (Isa 7:14)."
+
+[[bindings]]
+source_id = "artifact.jerome.commentarii-in-isaiam.2026-12-02-historical-christian-faith-english.english-translation-13410d6b"
+loci = ["Book III, on Isa 7:14", "Book XIII, on Isa 45:8"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c4dea6f47f56222a9023b78d66cf1e8b08a566c7c1e38c01c3d3cb7352f14dc7"
+context = "Jerome, In Is. XIII on 45:8 (Cyrus, or the Lord's coming; the righteous one or righteousness; the Saviour from the earth; \"I the Lord have created him\") and III on 7:14 (the sign, alma, Emmanuel, against Hezekiah), in the public-domain English. He does not make the earth of 45:8 the Virgin. Reading 1."
+
+[[bindings]]
+source_id = "passage.jerome.commentarii-in-isaiam.2025-03-14-wikisource-migne-book-3.isaiah-7-14"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:bedb2b8e72a1fb7f26dec4649bcaf4d9da794ec22dd229b0acf9c5adc414f557"
+context = "Latin of Jerome on Isa 7:14 (alma, the sign, carathi), compared with the English."
+
+[[bindings]]
+source_id = "artifact.jerome.commentarii-in-isaiam.dco-latin-pars-3-2026-10-13.jerome-isaiah3-269d035c"
+role = "lead"
+states = ["cataloged"]
+context = "A restricted typesetting of In Is. XIII (on 45:8); not opened. It is not the only held Latin of that book: Jerome's Latin on 45:8 was read on the page image of the public-domain PL 24 (binding 68, the checked passage of that page)."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-12.ccel-web-2026-09-28.ccel-text-10a3454d"
+loci = ["Hom. X.5", "Hom. XI.1-3"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c72d9f88324042269c8b3ece8011d4a9732317bb6ce9105acd5d3690f1794509"
+context = "Chrysostom, Hom. in 1 Cor. X.5 (on 4:1-2: ministers, stewards, 'what hast thou which thou didst not receive') and XI.1-3 (on 4:3-5: against judging; 'not hereby justified'; the strictness of the future judgment; 'Judgment is His'). Readings 2 and 3."
+
+[[bindings]]
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+loci = ["18.2", "144.16-18", "79.2", "5.13"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+context = "Augustine, En. in Ps. 18 (I).2 on the Introit verse (the heavens are the Evangelists); 144.16-18 on the Gradual (calling on God in truth; the praise after the separation); 79.2 and 5.13 on the words of the Collect (context only). Locus 18.2 is the first exposition of Ps 18. NPNF numbers the psalms in the Hebrew way."
+
+[[bindings]]
+source_id = "artifact.rupert-of-deutz.de-divinis-officiis.latin-migne-pl-170.ia-djvu-ocr-2e2ca850"
+loci = ["III.4", "III.6", "III.11"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7ec56124e31762f147f8aed197516894e92dc2d5ec7de99bcc91a9f11d1a98d3"
+context = "Rupert, De div. off. III.4 (1 Cor 4 on his Third Sunday), III.6 (Ember Wednesday: Rorate of the Virgin and the prophets) and III.11 (Cur Dominica quarta vacat: no station; Introit Memento nostri; the Offertory salutes the temple of the Lord). Support."
+
+[[bindings]]
+source_id = "artifact.honorius-augustodunensis.gemma-animae.1895-garnier-migne-pl-172.ia-djvu-ocr-2ebfcb5f"
+loci = ["IV.102"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:665511bc1fd8296ba8431c2e3e3717b6e29df4fa145e1b6706a78bf81dafd667"
+context = "Honorius, Gemma animae IV.102: the Sunday vacant for the ordinations; the moderns sing Memento nostri; Gradual, Alleluia, Gospel, Offertory and Communion expounded. The Collect line is broken in the OCR. Support."
+
+[[bindings]]
+source_id = "artifact.honorius-augustodunensis.gemma-animae.1854-migne-pl-172.migne-facsimile-pdf-906be8c5"
+role = "lead"
+states = ["cataloged"]
+context = "Page images of PL 172; not read. They would mend the broken Collect line of Gemma IV.102."
+
+[[bindings]]
+source_id = "artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.ia-djvu-ocr-ea9fd813"
+loci = ["V.3", "V.4"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:f7ef227833c6454f7bea588021ba7c000d14f6dc1220746e710f6f3d8a19f761"
+context = "Sicard, Mitrale V.3 (Ember Wednesday: Rorate, Prope est after Isa 7, Ave Maria secundum quosdam, Ecce virgo) and V.4 (Dominica vacans and its reasons). Support."
+
+[[bindings]]
+source_id = "artifact.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.ia-djvu-ocr-b9b266dd"
+loci = ["VI.8", "VI.11"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5be12620687e1829e19de144d3c79009d8b9dce221c126174799a60e3facbb4a"
+context = "Durandus, Rationale VI.8 (Ember Wednesday, after Sicard) and VI.11 (four reasons for Dominica vacans; the Epistle Sic nos existimet in some churches). Support."
+
+[[bindings]]
+source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1870-volume-1.ia-djvu-text-45b59caa"
+loci = ["vol-i-p-243", "vol-i-p-244", "vol-i-p-245", "vol-i-p-246", "vol-i-p-247", "vol-i-p-248", "vol-i-p-249", "vol-i-p-250", "vol-i-p-251", "vol-i-p-252"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1d8034d8c49335cfa0b95c6473da3bab76378c97bf83cf22648ab1410635864c"
+context = "Guéranger, The Liturgical Year I (1870), Fourth Sunday of Advent, all ten elements. Support."
+
+[[bindings]]
+source_id = "artifact.ildefonso-schuster.the-sacramentary.1924-burns-oates-washbourne-volume-1-english.isidore-machine-text-e78f3515"
+loci = ["pp. 352-356"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ba1999084cfbd51b025743c26d07fc6b441d12c5bdd506f9d5ce07c875628280"
+context = "Schuster, The Sacramentary I, Fourth Sunday of Advent: the station, the borrowed chants, all ten elements. Support."
+
+[[bindings]]
+source_id = "artifact.bernold-of-constance.micrologus-de-ecclesiasticis-observationibus.latin-migne-pl-151.ia-djvu-ocr-f7de4b32"
+loci = ["XXIX"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d18f2adf9a8a4257e4b9826ccbdb1d910b32559fefc9cadede2219c903d8a9bf"
+context = "Bernold, Micrologus XXIX: the Sundays after the Ember fasts are supplied from the Ember Wednesdays, Romano more. Names no element. Support."
+
+[[bindings]]
+source_id = "artifact.john-beleth.summa-de-ecclesiasticis-officiis.latin-migne-pl-202.ia-djvu-ocr-22b781bf"
+loci = ["L"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:8364cabda52e3c0490a6ba2aced518d8ebe2c2b59f25ad29727ddb7cd4156904"
+context = "Beleth, Summa L: the Ember Saturday Mass said late for the ordinations, which also concerns the following Sunday. Names no element. Support."
+
+[[bindings]]
+source_id = "artifact.amalarius-of-metz.liber-de-ordine-antiphonarii.latin-migne-pl-105.ia-djvu-ocr-f6438466"
+loci = ["VIII", "XI"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:fee49e6e75127cc9264d6a1d1194669c283f53418d51dcb74c97df395e0e8481"
+context = "Amalarius, De ordine antiphonarii VIII and XI: Rorate as the Vespers versicle of Advent and the responsory Canite tuba. The Office only; no Mass of this Sunday."
+
+[[bindings]]
+source_id = "passage.catholic-church.breviarium-romanum.blackwood-bute-winter-1908.advent-primer-advent-4-mattins-lesson-4"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d120704a7eadad5b82a3395157d890e539bd21b76820b8b1d0aad2cf3828bbaa"
+context = "Bute's Breviary, Matins lesson 4: Leo's first sermon on the December fast."
+
+[[bindings]]
+source_id = "passage.catholic-church.breviarium-romanum.blackwood-bute-winter-1908.advent-primer-advent-4-mattins-lesson-7"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:acddafd2b681e77f622521a411cf8fdfaa51590f8a620eb9e3511d548a01b458"
+context = "Bute's Breviary, Matins lesson 7: Gregory's homily 20, from his exposition of Luke 3:7, not of the appointed 3:1-6. Not reception of the appointed verses."
+
+[[bindings]]
+source_id = "passage.catholic-church.breviarium-romanum.blackwood-bute-winter-1908.advent-primer-advent-4-collect"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:44b8cc16c39766537904594317f0f1806a1bce5840ffd3b274f3a642522f514a"
+context = "Bute's Breviary, the Sunday's collect in his own English; the same prayer as the Mass."
+
+[[bindings]]
+source_id = "artifact.cornelius-a-lapide.commentaria-in-quatuor-evangelia.1908-grant-mossman.volume-4-ocr-4597e03c"
+role = "lead"
+states = ["cataloged"]
+context = "Cornelius on Luke 1 and 3; held, not read within the bound."
+
+[[bindings]]
+source_id = "artifact.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.1908-grant-cobb.volume-7-ocr-c9d11cbf"
+role = "lead"
+states = ["cataloged"]
+context = "Cornelius on 1 Cor 4; held, not read within the bound."
+
+[[bindings]]
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-79-verses-2-4"
+role = "lead"
+states = ["cataloged"]
+context = "Bellarmine on Ps 79:2-4, the words of the Collect; read for the Third Sunday, not again here."
+
+[[bindings]]
+source_id = "work.cassiodorus.expositio-psalmorum"
+role = "lead"
+states = ["cataloged"]
+context = "Cassiodorus on Pss 18 and 144; not read within the bound."
+
+[[bindings]]
+source_id = "work.hilary-of-poitiers.tractatus-super-psalmos"
+role = "lead"
+states = ["cataloged"]
+context = "Hilary on Ps 144; not read within the bound."
+
+[[bindings]]
+source_id = "passage.fssp-france.ordo-du-mois.2026-12-06-web.2026-12-20"
+role = "currentness-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:80789aa302f5ab14ec13b645d99cdcba61f3de55b9274868a8d1fe5c3c9d2544"
+context = "Dated FSSP Ordo for 20 December 2026: the Fourth Sunday of Advent, I class, violet, between the Ember Saturday and St Thomas (research/scope.md 1). Its text is not retained."
+
+[[bindings]]
+source_id = "passage.icrsp-france.ordo.2026-12-06-web.2026-12-20"
+role = "currentness-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:552c1e0254df2819c2aabc66c11804b24151c625a7b89c4177710dc151047976"
+context = "Dated ICRSP Ordo for 20 December 2026: the Fourth Sunday of Advent, I class, violet, no Gloria, Credo, Preface of the Trinity, Messe propre (Rorate cæli). The institute's Oratio pro Papa is not imported (research/scope.md 1). Its text is not retained."
+
+[[bindings]]
+source_id = "artifact.anthony-of-padua.sermons-for-sundays-and-festivals.2026-12-06-basilica-latin.advent-4-5aee1bd5"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d8f8960f7bf81dc27f9e9dc3d6219881859da14998153eddbe9563c69d763bbe"
+context = "Anthony of Padua, Dominica IV de Adventu, the whole Latin sermon (themata, exordium and sections 1-14): the Gospel Luke 3:1-6 in two clauses (the excellence of preaching, 3:2-4; the valley of humility, 3:5-6), each joined to a part of the Epistle (1 Cor 4:1 at section 8, 4:5 at section 14); section 2 names the Introit Memento nostri, Domine, not the 1962 Rorate (research/scope.md 4, 6). Read in the restricted santantonio.org Latin; its bytes stay out of Git. Carries readings 2 and 3."
+
+[[bindings]]
+source_id = "artifact.anthony-of-padua.sermons-for-sundays-and-festivals.2026-09-05-spilsbury-hosted-compilation.compilation-pdf-3699ff43"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:533c8a3b3ee1941ebfb0aeb49fce670f1f4920f455bfe2326f6fdb23ba7471e2"
+context = "Spilsbury's English of the same sermon (Fourth Sunday in Advent, artifact PDF p. 59, prologue and sections 1-14), sought by the source-registration stage under the English acquisition rule. The compilation was fetched again on 2026-12-06 with the registered hash; its Fourth Sunday in Advent sermon divides the Gospel into the same two clauses and numbers the same sections 1-14 as the Latin. Only the division was checked against the Latin; the translation's wording was not read for any claim. Restricted: the translator reserves copyright."
+
+[[bindings]]
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.wikisource-liber-ii-4084596e"
+role = "negative-search"
+states = ["cataloged", "acquired", "searched"]
+source_fingerprint = "sha256:3847ea12c5eedcafb3dc33024c78f997d518de28e1a0f88b547de5e54777886e"
+context = "Ambrose, Exp. in Lc. II, searched for an exposition of Luke 3:5-6: no line has \"vallis\". Bounded: literal, within physical lines."
+search_scope = "The complete tracked wikisource text of Book II."
+searched_on = "2026-12-06"
+search_mode = "raw-line-literal-casefold-v1"
+query = "vallis"
+method = "tools/source-library search, casefolded physical-line literal search, replayed by validation."
+matching_line_count = 0
+
+[[bindings]]
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.wikisource-liber-ii-4084596e"
+role = "negative-search"
+states = ["cataloged", "acquired", "searched"]
+source_fingerprint = "sha256:3847ea12c5eedcafb3dc33024c78f997d518de28e1a0f88b547de5e54777886e"
+context = "Ambrose, Exp. in Lc. II, searched for an exposition of Luke 3:5-6: no line has \"salutare Dei\". Bounded: literal, within physical lines."
+search_scope = "The complete tracked wikisource text of Book II."
+searched_on = "2026-12-06"
+search_mode = "raw-line-literal-casefold-v1"
+query = "salutare Dei"
+method = "tools/source-library search, casefolded physical-line literal search, replayed by validation."
+matching_line_count = 0
+
+[[bindings]]
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.wikisource-liber-ii-4084596e"
+role = "negative-search"
+states = ["cataloged", "acquired", "searched"]
+source_fingerprint = "sha256:3847ea12c5eedcafb3dc33024c78f997d518de28e1a0f88b547de5e54777886e"
+context = "Ambrose, Exp. in Lc. II, searched for an exposition of Luke 3:5-6: no line has \"videbit omnis\". Bounded: literal, within physical lines."
+search_scope = "The complete tracked wikisource text of Book II."
+searched_on = "2026-12-06"
+search_mode = "raw-line-literal-casefold-v1"
+query = "videbit omnis"
+method = "tools/source-library search, casefolded physical-line literal search, replayed by validation."
+matching_line_count = 0
+
+[[bindings]]
+source_id = "artifact.amalarius-of-metz.liber-de-ordine-antiphonarii.latin-migne-pl-105.ia-djvu-ocr-f6438466"
+role = "negative-search"
+states = ["cataloged", "acquired", "searched"]
+source_fingerprint = "sha256:fee49e6e75127cc9264d6a1d1194669c283f53418d51dcb74c97df395e0e8481"
+context = "Amalarius searched for the Introit Memento nostri of the medieval Fourth Sunday: no line of the PL 105 OCR has \"Memento nostri\". Bounded: literal, within physical lines of uncorrected OCR; a broken or misread phrase is not found."
+search_scope = "The complete tracked OCR of Migne PL 105."
+searched_on = "2026-12-06"
+search_mode = "raw-line-literal-casefold-v1"
+query = "Memento nostri"
+method = "tools/source-library search, casefolded physical-line literal search, replayed by validation."
+matching_line_count = 0
+
+# Added on 2026-12-06 by the research stage (iteration 1) of the same run. They are appended so
+# that the earlier bindings keep their positions. The first binds Jerome's Latin on Isa 45:8,
+# read on the page image of the held PL 24. The second is a verified passage of Rabanus Maurus.
+# The rest are the passages found by the dated search of the held corpus for comment on
+# Isa 45:8 (research/scope.md 10), each read at the lines named. The source-registration stage
+# (iteration 1) rebound the first from the PL 24 segment to the checked passage it cut from the same
+# page, and changed nothing else.
+
+[[bindings]]
+source_id = "passage.jerome.commentarii-in-isaiam.1865-vallarsi-migne-pl24.isaiah-45-8"
+loci = ["Book XIII, Isaiah 45:8", "Book XIII, on Isa 45:8: lemma at the foot of col. 459 (Vallarsi p. 535), comment ending at the head of col. 460 = artifact PDF p. 234"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-06"
+source_fingerprint = "sha256:d871eadab88b4f1a635bd9a790a320cca4113f8bb1b566c90efc0d6ab22debd0"
+context = "Jerome, In Is. XIII on 45:8, in Vallarsi's Latin as reprinted in PL 24 (1865). Read on page images rendered at 200 and 400 dpi from the complete registered PDF, fetched again on 2026-12-06 and matching its registered SHA-256; the registered OCR (pl-24-1865-djvu.txt, lines 31335-31370) served only to find the page. Duplex hujus loci interpretatio: either heaven and earth rejoice when Cyrus frees the captives, or the verse is the proper beginning of the chapter and prophesies the Lord's coming, the clouds of Isa 5:6, to which the truth of God reaches, being bidden ut pluant mundo justum sive justitiam, terraque aperiatur et germinet Salvatorem. He joins Ps 84:12, Veritas de terra orta est, and the Septuagint's reading of it. Ego Dominus creavi eum scandalizes no one who has read that he is a worm and a servant, germinatum esse de terra. He does not make the earth the Virgin. Reading 1. Research bound this reading to the PL 24 segment of the whole commentary (segment.jerome.commentarii-in-isaiam.1865-vallarsi-migne-pl24.pl24-columns-17-704), having found the start of book XIII at the foot of col. 458 and read the close of its preface on col. 459; source registration (iteration 1) read PDF p. 234 again in the same bytes, cut this checked passage of the unit from it and rebound the reading here, so that the passage the Catena admits is the one this binding names."
+
+[[bindings]]
+source_id = "passage.rabanus-maurus.commentaria-in-genesim.1864-paris-migne-pl107.1-11"
+role = "analogue"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:372c9a9cc5b7a7d894030fc530e91df212337d3f238e81987291b17a8d5cb621"
+context = "Rabanus Maurus (saint), Commentaria in Genesim I.11, on Gen 2:5-7, read in the verified passage and in the print-page optical lines of PL 107 around it: the earth not yet rained on is the Virgin, in whom no man worked; Terra mater virgo Domini Maria rectissime accipitur, de qua scriptum est: Aperiatur terra et germinet Salvatorem (Isa 45:8), and the spring that watered it is the Holy Spirit. He expounds Genesis and applies Isa 45:8b to Mary in passing. The only held text found by the search in which the earth of Isa 45:8 is the Virgin outside the liturgical commentators. Reading 1, support."
+
+[[bindings]]
+source_id = "artifact.maximus-of-turin.homiliae.1862-migne-pl-57.ia-djvu-ocr-acb74efb"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4cd7edb567c931394e3993576de080a3bbaae91fade2ff4e9de64060945f8719"
+context = "Appendix, Sermones dubii et supposititii, Sermones de tempore IV, De natali Domini I, OCR line 57382. Found by the Isa 45:8 search. A Christmas sermon in the PL 57 appendix of doubtful and spurious sermons under Maximus of Turin's name: Hodie impleta est illa prophetia quae dicit: Rorate ... germinet Salvatorem. The prophecy is fulfilled in the Nativity; the earth is not named as the Virgin. Read in uncorrected OCR only; not a secure work of a Father."
+
+[[bindings]]
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.ia-djvu-text-44995734"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ba80b44158f6808dfcaec11a477f2f009d5ed4c9442d5e82a226c07ce7e2f33d"
+context = "Sermones in Cantica LXX.6, OCR lines 99660-99673. Found by the Isa 45:8 search. Bernard, In Cantica LXX.6: truth, meekness and justice are lilies sprung from the earth; Isa 45:8 is quoted for justice springing up with the Saviour. The earth is not named as the Virgin. Read in uncorrected OCR."
+
+[[bindings]]
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-184.1879-paris-garnier.ia-djvu-text-cd6cbb65"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:78907e6586fd1d32bfd03ed2b9d5f9a1c5a4f8ed05afd8629b8a5ac0c6c6c601"
+context = "In feria II Paschatis sermo, OCR lines 70642-70650. Found by the Isa 45:8 search. A prayer in an Easter Monday sermon printed in PL 184 asks God to rain down the Just One (Rorate ... pluant justum illum). It is not exegesis of the verse, and its authorship was not examined. Also, OCR lines 46520-46600 (Vitis mystica, ch. I, among the dubious works printed with Bernard, PL 184 near cols. 637-638 by the OCR's running heads; not read on the page image): the vine planted in the earth, id est in Virgine Maria conceptus; that earth is the earth of Gen 2:5-6 watered by the Holy Spirit; Rursum de hac terra scriptum est: Aperiatur terra, et germinabit Salvatorem (Isai. xlv, 8). Aperta quippe fuit per fidem, credens et obediens angelo. A medieval witness that makes the earth of Isa 45:8 the Virgin; not a Father, and the attribution was not examined."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.opera-omnia-volume-14.1863-parma.ia-complete-ocr-02c6dc25"
+loci = ["In Psalmos Davidis expositio, Ps 17, on v. 12 (Tenebrosa aqua in nubibus aeris): OCR lines 31503-31514"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:31b59669c8b760c4cdad3cd9e682a73e60b6f9f94fda17edb12e01095c3ae5cc"
+context = "Found by the Isa 45:8 search. Aquinas reads the clouds of Ps 17:12 as prophets and preachers who rain the word of God, and cites Isa 45:8 (and Isa 5:6) for clouds that rain the Just. The earth is not discussed. Read in uncorrected OCR."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.opera-editio-altera-veneta-tomus-3.venice-bettinelli-1745.ia-djvu-ocr-10aa155e"
+loci = ["Super Matthaeum XVI, on Matt 16:3: OCR lines 27765-27778"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:9fcd48561f23ea12b2a7271b5cbcdeaee88f85652a5194fe6756bfb2b4aa558f"
+context = "Found by the Isa 45:8 search. Signs preceded the first coming, and Isa 45:8 is cited as one; at the second coming God will come openly. The earth is not discussed. Read in uncorrected OCR."
+
+[[bindings]]
+source_id = "artifact.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.ia-djvu-text-571b32b3"
+loci = ["The Eternal Word became a Servant (printed p. 55): OCR lines 2495-2525", "Darts of Fire X: OCR lines 16791-16795"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d2f5ccc31fcef24345024de7e8cfaa8c5e256a4ce96461c4a14e2b044b996118"
+context = "Found by the Isa 45:8 search. Alphonsus gives Rorate as the cry of the prophets and patriarchs longing for the Redeemer, and uses it as an ejaculation. The earth is not discussed. Read in the OCR of Grimm's English."
+
+[[bindings]]
+source_id = "artifact.john-of-the-cross.llama-de-amor-viva.lewis-zimmerman-1919.ia-ocr-1ed85511"
+loci = ["Poems, The Desires of the Holy Fathers, footnote to the heading: OCR lines 11636-11642"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d50ff1d17bdad68cf67b9ec55563b53237bcc070c7bfa4237e87532652b28fb1"
+context = "Found by the Isa 45:8 search. The English edition notes Isa 45:8 under the heading of John of the Cross's romance on the longing of the ancient saints. Only the heading and opening stanza were read; the earth of the verse is not discussed there."
+
+# Added on 2026-12-06 by the research stage (iteration 3) of the same run, for Luke 3:4-6: the
+# Fathers whom the catenae on Luke report on Luke 3:6, read at their own places, and the two
+# catenae themselves. Appended so that the earlier bindings keep their positions (research/scope.md 13.6).
+
+[[bindings]]
+source_id = "segment.john-chrysostom.homiliae-in-matthaeum.ccel-web-2026-09-17.complete-homilies"
+loci = ["10.3"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3256f7ab4e49f1dc14e2a0ccbd11d96e3081e94da59d9301d628ce87055c3e88"
+context = "Chrysostom, Hom. in Matt. X.3 (on Matt 3:3, with Luke's fuller quotation of Isa 40:3-5 in Luke 3:4-6), in the NPNF English (Prevost, revised by Riddle) of the CCEL text: lines 6244-6317 of the volume, read whole; Luke 3:5-6 at lines 6281-6317. Luke 'sets down likewise all the prophecy'. The valleys filled and the mountains brought low signify the exaltation of the lowly, the humiliation of the self-willed, and the hardness of the law changed into easiness of faith; the crooked are publicans, harlots, robbers and magicians who afterwards walked the right way (Matt 21:31). 'All flesh shall see the salvation of God' is the cause of these things: 'no longer Jews and proselytes only, but also all earth and sea, and the whole race of men', the power and knowledge of the Gospels poured out to the ends of the world (with Isa 11:6 and 11:10). The other position to Gregory's on Luke 3:6 in reading 3 (research/scope.md 8.1)."
+
+[[bindings]]
+source_id = "artifact.john-chrysostom.homiliae-in-matthaeum.migne-pg-57-paris.ia-djvu-ocr-1b95176e"
+loci = ["10.3"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:98085e579ece722431cd99f1dad0d43504d6cef79678ba8ee7a449bdce742a18"
+context = "The Greek of Hom. in Matt. X.3 on Luke 3:4-6 in uncorrected OCR of Migne PG 57, OCR lines 14066-14141 (the OCR's running column figures read 187-188; not read on the page image), compared with the NPNF English for the sentences on Luke 3:5-6 (no longer Jews and proselytes only, but all earth and sea and the whole nature of men; the Gospels' power and knowledge poured out to the ends of the inhabited earth). It agrees in substance. The artifact's own note forbids quoting Greek from this OCR, and nothing is quoted from it; the Latin column is unreadable in the OCR."
+
+[[bindings]]
+source_id = "artifact.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.cyril-on-luke-01-sermons-01-11-text-3081e336"
+loci = ["Sermon VI, on Luke 3:1-6: lines 209-223", "Payne Smith's notes 36, 38 and 39 to it: lines 369, 373 and 375"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d26d00b8b270644187dee196147a6e5c2091ae67b36ef4f6b32e7fd1364a3ad3"
+context = "Cyril of Alexandria, Commentary on Luke, Payne Smith's Sermon VI in the host's modernized text, read whole with its notes. On 3:4, prepare the way means make ready for whatever Christ may wish to enact and withdraw your hearts from the shadow of the law (note 38 cautions on the attribution of the latter part of that extract). On 3:6: 'all flesh did see the salvation of God, even of the Father: for He sent the Son to be our Saviour'; flesh is the whole human race, 'no longer Israel only'; the Lord did not save one nation but embraced the whole world in his net, with the remnant of Israel. Note 39: the catena extract that follows the comment on 3:4 is from Cyril's commentary on Isaiah and is omitted. Beside Chrysostom on Luke 3:6 (research/scope.md 8.1)."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.catena-aurea-in-lucam.1843-1865-english-oxford-composite-ia.ocr-1455eb5f"
+loci = ["Luke 3:3-6, printed pp. 110-112: OCR lines 5650-5843; Luke 3:6 at lines 5818-5840"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7dcbae2b900619de9e61e3d836d7b2312ceab9d8753c79904921f8352c94040e"
+context = "Aquinas, Catena aurea on Luke 3:3-6, in uncorrected OCR of the Oxford English; not read on the page image. It reports Chrysostom, Gregory, Ambrose, Origen, Cyril, Basil, Gregory of Nyssa and Gregory Nazianzen on these verses. On 3:6 it sets Chrysostom first ('Not only Jewish converts but all mankind shall see the salvation of God'), then Cyril ('of the Father, who sent His Son as our Saviour'; flesh the whole man), and introduces Gregory's last-judgment reading with 'Or else'. Used for the order in which the compiler gives the readings (research/scope.md 8.1)."
+
+[[bindings]]
+source_id = "passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-greek-2-0-2020.scholium-105-1"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:acfee3c1fa6c6b8d77b59646526c63d3c4ce6bbee368f23cb7a21964da3489a4"
+context = "Codex Zacynthius, scholium 105-1, under Chrysostom's name (Hom. in Matt. X), read in the verified Greek passage and in Houghton's English (passage ...birmingham-houghton-2-0-2020.scholium-105-1, the English version of this passage's Scripture edge): no longer Jews or proselytes only, but the whole nature of men; the crooked are publicans, harlots, robbers and magicians who later walked straight. It lacks the homily's 'all earth and sea'. Luke 3:5-6."
+
+[[bindings]]
+source_id = "passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-greek-2-0-2020.scholium-105-2"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1f5181a9f4c6b1a0d7ccd9837e37329abf25841641f6ec5afada38e711cc5bd8"
+context = "Codex Zacynthius, scholium 105-2, which the editors identify as Chrysostom, Hom. in Matt. X, read in the verified Greek passage and in Houghton's English (passage ...birmingham-houghton-2-0-2020.scholium-105-2): 'All flesh will see the salvation of God' shows that the power and knowledge of the Gospels will be poured out to the ends of the world, changing the human race to gentleness. Luke 3:6."
+
+[[bindings]]
+source_id = "passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-greek-2-0-2020.scholium-105-3"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:153074126f621eab7330921bae49235191d4d71c8443407305ff33bc23660dab"
+context = "Codex Zacynthius, scholium 105-3, under Cyril of Alexandria's name, read in the verified Greek passage and in Houghton's English (passage ...birmingham-houghton-2-0-2020.scholium-105-3): 'No longer just Israel, but all flesh'; the Saviour did not save one nation but caught everything under heaven in his net, with the remnant of Israel. It carries only the second part of Payne Smith's Sermon VI on 3:6, from 'no longer Israel only' to the remnant of Israel and Moses; it lacks the two sentences that open Payne Smith's extract ('all flesh did see the salvation of God, even of the Father: for He sent the Son'; flesh the whole human race), which the Catena aurea refers to Cyril on Isaiah 40 (research/scope.md 13.8). Luke 3:6."
+
+[[bindings]]
+source_id = "passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-greek-2-0-2020.scholium-104-1"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:e2b6d75514bc6c4183f2b5db646e065ddf19418e4f815a05846092499e6020f8"
+context = "Codex Zacynthius, scholium 104-1, under Origen's name (Hom. in Lc. 22), read in Houghton's English (passage ...birmingham-houghton-2-0-2020.scholium-104-1) beside the verified Greek: the mountains and hills are the opposing powers brought low by the indwelling of Christ; the valleys are people filled with good deeds; whatever is crooked in us is made straight. Origen is a censured writer (research/scope.md 5): context only. Luke 3:5."
+
+[[bindings]]
+source_id = "passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-greek-2-0-2020.scholium-104-2"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5c4fbce9dcacbcb6172d59dbc58adcb144ed174c6d3b1a6f4340f80aa98504f7"
+context = "Codex Zacynthius, scholium 104-2, under Origen's name (Hom. in Lc. 22), read in Houghton's English (passage ...birmingham-houghton-2-0-2020.scholium-104-2) beside the verified Greek: our rough life was made smooth when the Lord came, for the Gentiles; his other people, once a mountain and hill, were brought low. Context only (research/scope.md 5). Luke 3:5."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.catena-aurea-in-lucam.1843-1865-english-oxford-composite-ia.pdf-a63aa18e"
+loci = ["printed pp. 111-112, PDF pp. 133-134: Luke 3:3-6", "Luke 3:6 at the foot of printed p. 112"]
+role = "context"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-06"
+source_fingerprint = "sha256:ead4f5cd10d6089e4ee9b918e8ab32831d42e0c12f99198c07928b67af713bdb"
+context = "Aquinas, Catena aurea on Luke 3:3-6, Oxford English, read on page images of the registered facsimile (fetched again whole on 2026-12-06; its SHA-256 matched the record), PDF pp. 133-134 at 150 dpi and the foot of p. 134 at 300 dpi, in source registration iteration 3. On 3:6 the page sets Chrysostom first (margin Chrys. ubi sup., Hom. in Matt. 10: 'Not only Jewish converts but all mankind shall see the salvation of God'), then Cyril (margin Cyril. ubi sup., which refers back to 'Cyril. in Esai. 40. lib. 3.' on p. 111: 'of the Father, who sent His Son as our Saviour'; flesh the whole man), then Gregory (margin Greg. ubi sup., Hom. in Ev. 20) introduced by 'Or else'. This confirms on the page the order binding 80 read in OCR. The three extracts on 3:6 were transcribed and verified as passages (research/scope.md 13.7)."
+
+[[bindings]]
+source_id = "segment.john-chrysostom.homiliae-in-matthaeum.ccel-web-2026-09-17.complete-homilies"
+loci = ["10.2"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3256f7ab4e49f1dc14e2a0ccbd11d96e3081e94da59d9301d628ce87055c3e88"
+context = "Chrysostom, Hom. in Matt. X.2, in the NPNF English (Prevost, revised by Riddle) of the CCEL text: lines 6145-6213 of the volume, read whole in research iteration 4; Luke 3:3 at lines 6158-6213 (note 414, line 6540: 'Luke iii. 3'). He cites Luke 3:2 for the word of the Lord that sent John, then asks how Luke can say that John came 'preaching the baptism of repentance for the remission of sins', since that baptism 'had not remission': the sacrifice was not yet offered nor the Spirit come down. 'For the remission of sins' means that John brought the Jews, who had no feeling of their own sins, to repentance, 'that they might more easily receive the subsequent remission'; 'that baptism led the way for this'. The Catena aurea gives this on Luke 3:3 under his name (binding 80). It agrees with Gregory, Hom. in Ev. 20.2; no reading depends on it (research/scope.md 4)."
+
+[[bindings]]
+source_id = "artifact.cyril-of-alexandria.commentary-on-luke.english-payne-smith-oxford-1859.ia-djvu-ocr-commentaryupongo01cyri"
+loci = ["Sermon VI on Luke 3:4-6, printed p. 33, with its footnotes p and q"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:91e77b7d3c2e2495ac5c04348f75efc51f10570e1390dde7dff3f7d3a04ebe31"
+context = "Payne Smith's 1859 printing of Cyril on Luke, Part I, in the registered remote Internet Archive OCR, fetched whole again in research iteration 4 (SHA-256 matching the record) and read in uncorrected OCR, not on the page image, to control the host's modernized text (binding 79). At printed p. 33 the extract on Luke 3:6 reads as the host's does: 'And all flesh did see the salvation of God, even of the Father: for He sent the Son to be our Saviour', then flesh as the whole human race, 'no longer Israel only', the net, the Psalm and the remnant. Footnote q, the host's note 39, sets aside the extract that follows the objection on 3:4 as from the Commentary on Isaiah. Rights unresolved; no bytes retained; nothing quoted beyond the locus (research/scope.md 13.8)."

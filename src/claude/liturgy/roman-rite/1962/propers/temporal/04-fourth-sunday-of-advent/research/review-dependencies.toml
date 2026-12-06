@@ -1,0 +1,36 @@
+# Records outside this leaf that the research relies on and that
+# research/source-bindings.toml does not already seal. Declared on 2026-12-06 in the
+# research stage (iteration 0) of run 525a632191b82a44 and revised in iteration 1. All are
+# in the roman-1962 family or the provider-neutral source library.
+#
+# - The rights records and Latin and English ledgers behind propers/verified.md.
+# - The expected-target rows. The pre-1955 override for this formulary is another
+#   edition's record, which research/context.md does not import, and is not listed.
+# - The Advent ferial chant appointments behind the borrowed chants (research/scope.md 6).
+# - Author standing (research/scope.md 5), and the joins behind `commentary-work-index`
+#   (research/scope.md 3).
+# - The calendar and rubric inputs for the occurrence; propers.yaml also carries the
+#   Offertory's Luke 1:42 entry added in iteration 1 (research/scope.md 11).
+# - The 1962 Ordinary and Preface records cited for appointment in research/context.md.
+#
+# The chronology engine seals the corpus files it reads, so they are not listed.
+paths = [
+  "src/sources/inventories/missale-romanum-1962-facsimile-rights-v1.toml",
+  "src/sources/inventories/lasance-new-roman-missal-rights-v1.toml",
+  "src/sources/inventories/roman-1962-proper-latin-provenance-v1.toml",
+  "src/sources/inventories/roman-1962-proper-translations-v1.toml",
+  "src/sources/inventories/missal-expected-targets-v1.toml",
+  "src/sources/inventories/roman-1962-advent-ferial-chant-appointments-v1.toml",
+  "src/sources/inventories/author-standing-v1.toml",
+  "src/sources/inventories/source-containment-v1.toml",
+  "src/sources/commentary/formulary-loci.yaml",
+  "src/sources/commentary/passage-commentary-index.yaml",
+  "src/sources/calendars/roman-1962/propers.yaml",
+  "src/sources/calendars/roman-1962/rubrics.yaml",
+  "src/sources/works/catholic-church/missale-romanum/editions/vatican-typica-1962/passages/ordo-missae-ad-gradum.toml",
+  "src/sources/works/catholic-church/missale-romanum/editions/vatican-typica-1962/passages/ordo-missae-kyrie-gloria.toml",
+  "src/sources/works/catholic-church/missale-romanum/editions/vatican-typica-1962/passages/ordo-missae-credo.toml",
+  "src/sources/works/catholic-church/missale-romanum/editions/vatican-typica-1962/passages/ordo-missae-conclusio.toml",
+  "src/sources/works/catholic-church/missale-romanum/editions/vatican-typica-1962/passages/praefationes.toml",
+  "src/sources/works/catholic-church/missale-romanum/editions/vatican-typica-1962/passages/praefationes-sine-cantu.toml",
+]
