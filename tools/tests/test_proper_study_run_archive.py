@@ -452,6 +452,21 @@ class PublicDerivativeTests(Fixture):
         dest = self.archived(redact_repository_paths=True)
         self.assertEqual((dest / "packets/scope-gate-0000.txt").read_bytes(), packet.read_bytes())
 
+    def test_a_tex_line_break_before_closing_punctuation_is_not_a_unc_path(self) -> None:
+        for sample in ("Share \\\\fixture-host\\evidence.txt", "Device \\\\.\\pipe\\x",
+                       "Long \\\\?\\C:\\x", "Host (\\\\fixture-host)"):
+            with self.subTest(sample=sample):
+                self.retained_result(summary=sample)
+                self.assertIn("private absolute filesystem path", self.refusal())
+        self.build()
+        path, _ = self.retained_result(observations=[{
+            "location": "web Markdown line 3",
+            "note": "The print line break (\\\\) becomes <br> in the reader; [\\\\] too.",
+        }])
+        expected = path.read_bytes()
+        dest = self.archived()
+        self.assertEqual((dest / path.name).read_bytes(), expected)
+
     def test_a_unc_path_inside_a_packet_json_line_still_refuses(self) -> None:
         packet = self.run_dir / "packets/scope-gate-0000.txt"
         finding = {"location": "\\\\fixture-host\\evidence.txt"}
@@ -1037,6 +1052,59 @@ class UserHomeTests(Fixture):
         self.state["packet_hashes"][0]["hash"] = sha(packet.read_bytes())
         self.write_json("state.json", self.state)
         self.assertIn("private absolute filesystem path", self.refusal(redact_user_home=True))
+
+
+class HomeRelativePathTests(Fixture):
+    """Whole home-relative path tokens (~/...) in retained result strings."""
+
+    NOTE = ("Limitation: guidance asks that ~/.agent-config/guidance/* be read; "
+            "the envelope closes ~/.agent-config/, so it was not read.")
+
+    def test_existing_options_refuse_home_relative_paths(self) -> None:
+        self.retained_result(notes=[self.NOTE])
+        for options in ({}, {"redact_repository_paths": True}, {"redact_user_home": True}):
+            with self.subTest(options=options):
+                self.assertIn("private absolute filesystem path", self.refusal(**options))
+
+    def test_home_relative_paths_become_whole_placeholders_with_schema_7_receipt(self) -> None:
+        path, original = self.retained_result(
+            notes=[self.NOTE, "Source https://example.test/~/doc.html stays."])
+        native, original_bytes = tree(self.run_dir), path.read_bytes()
+        dest = self.archived(redact_home_relative_paths=True)
+        self.assertEqual(json.loads((dest / path.name).read_text()), {
+            **original,
+            "notes": ["Limitation: guidance asks that <home-relative-path> be read; "
+                      "the envelope closes <home-relative-path>, so it was not read.",
+                      "Source https://example.test/~/doc.html stays."]})
+        self.assertEqual(tree(self.run_dir), native)
+        receipt = json.loads((dest / ARCHIVER.REDACTION_RECEIPT).read_text())
+        self.assertEqual((receipt["schema"], receipt["run_id"]), (7, RUN))
+        self.assertEqual(receipt["operations"], [
+            {"policy": ARCHIVER.HOME_RELATIVE_POLICY, "operation": ARCHIVER.HOME_RELATIVE_OPERATION}])
+        row = next(item for item in receipt["files"] if item["path"] == path.name)
+        self.assertEqual(row["native_sha256"], sha(original_bytes))
+        self.assertEqual(row["archived_sha256"], sha((dest / path.name).read_bytes()))
+        self.assertEqual(row["changes"], [
+            {"json_pointer": "/notes/0", "replacements": 2, "policy": ARCHIVER.HOME_RELATIVE_POLICY}])
+        record = (dest / "record.md").read_text()
+        self.assertIn("`<home-relative-path>`", record)
+        for text in (record, (dest / ARCHIVER.REDACTION_RECEIPT).read_text(),
+                     (dest / path.name).read_text()):
+            self.assertNotIn(".agent-config", text)
+
+    def test_absolute_paths_and_packets_still_refuse(self) -> None:
+        for sample in ("Read ~/notes and /srv/private/notes.txt.", "Read ~/notes and C:\\x."):
+            with self.subTest(sample=sample):
+                self.retained_result(summary=sample)
+                self.assertIn("private absolute filesystem path",
+                              self.refusal(redact_home_relative_paths=True))
+        self.build()
+        packet = self.run_dir / "packets/scope-gate-0000.txt"
+        packet.write_text("Check ~/.agent-config/guidance\n")
+        self.state["packet_hashes"][0]["hash"] = sha(packet.read_bytes())
+        self.write_json("state.json", self.state)
+        self.assertIn("private absolute filesystem path",
+                      self.refusal(redact_home_relative_paths=True))
 
 
 class QuotedSlashSuffixTests(Fixture):

@@ -577,6 +577,19 @@ path. Both were added after run `47b456bf260fd153` reached ACCEPTED, for the
 quoted `'/grace'` finding phrase and the elided workspace ancestor prefix in
 `research-review-0005.json`.
 
+A UNC root needs a host name, or the `.` and `?` device prefixes, after its
+backslashes. A TeX line break quoted before closing punctuation, as in `(\\)`,
+is therefore read as prose; `\\host`, `\\host\share`, `\\.\pipe` and `\\?\C:`
+still refuse. `--redact-home-relative-paths` is a seventh, independent opt-in
+(receipt schema 7): each whole home-relative path token in a retained result
+string, a tilde and slash with everything up to the next delimiter, becomes
+`<home-relative-path>` outside source URLs, so no part of the subpath survives.
+Absolute paths, and home-relative paths in packets, still refuse. The receipt
+records every changed JSON pointer and original/archived hashes without the
+replaced paths. Both were added after run `525a632191b82a44` reached ACCEPTED:
+web review 1 quoted a TeX line break, and research 0 named the location of the
+operator's global guidance in a limitation note.
+
 Archive tooling changes belong after terminal acceptance, not inside a live
 sealed run. The worker-scratch option was added after run `77c1ca91ef2d5e93`
 reached ACCEPTED, for the paths its workers left in `validation.worker_logs`.

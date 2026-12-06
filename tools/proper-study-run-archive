@@ -100,7 +100,15 @@ REPO_ANCESTOR_OPERATION = (
     "replace elided strict ancestor prefixes of the current repository (<ancestor>/...) "
     "with <repository-ancestor>/... in any retained result string"
 )
-OPERATION_HANDLE = re.compile(r"\baggregate\s+session\s*[0-9]+\b", re.I)
+HOME_RELATIVE_POLICY = "home-relative-path-in-result-strings-v1"
+HOME_RELATIVE_PLACEHOLDER = "<home-relative-path>"
+HOME_RELATIVE_OPERATION = (
+    "replace each whole home-relative path token (a tilde, a slash and what follows) with "
+    "<home-relative-path> in any retained result string, keeping no part of the subpath"
+)
+# A home-relative token: ~/ and everything up to the next delimiter.
+HOME_RELATIVE_PATH = re.compile(r"(?<![\w./\\~])~/[^\s\"'`<>()[\]{},;|\\]*")
+OPERATION_HANDLE =re.compile(r"\baggregate\s+session\s*[0-9]+\b", re.I)
 HTTP_URL = re.compile(r"https?://[^\s<>\"'`]+", re.I)
 # A template root such as <repo>/ or <worker scratch>/ is prose, not a machine
 # path; single spaces between name words are allowed, nothing else.
@@ -124,10 +132,13 @@ QUOTED_SLASH_SUFFIX = re.compile(r"'/[a-z]{2,}'")
 # A relative glob segment such as gpt-*/CYCLES.md or pustet-*/p400 is not a
 # root path, so `*` joins the word characters, dots and separators that a root
 # slash may not follow; /tmp/*/x and a slash after a space still refuse.
+# A UNC root needs a host name (or the `.` and `?` device prefixes) after its
+# backslashes, so a TeX line break quoted before closing punctuation, as in
+# "(\\)", is prose; \\host, \\host\share, \\.\pipe and \\?\C: still refuse.
 FILESYSTEM_PATH = re.compile(
     r"(?<![\w./\\*])/+[^/\s\"'`<>()[\]{},;|\\][^\s\"'`<>()[\]{},;|\\]*"
     r"|(?<!\w)[A-Za-z]:[\\/]"
-    r"|(?<![\w./\\])\\{2,}[^\s\\/]+"
+    r"|(?<![\w./\\])\\{2,}(?=[\w.?])[^\s\\/]+"
     r"|\bfile://", re.I)
 # A packet header line whose value is JSON: REVIEW_INPUTS, PRIOR_FINDINGS, ...
 PACKET_JSON_LINE = re.compile(r"([A-Z][A-Z0-9_]*): ([\[{].*)")
@@ -658,13 +669,45 @@ def redact_repository_ancestor_tree(value, pointer: str, ancestors: list[str],
     return value
 
 
+def redact_home_relative(value: str) -> tuple[str, int]:
+    """Replace each whole home-relative path token (~/...) outside source URLs."""
+    pieces, count, start = [], 0, 0
+    for match in HTTP_URL.finditer(value):
+        text, changed = HOME_RELATIVE_PATH.subn(HOME_RELATIVE_PLACEHOLDER,
+                                                value[start:match.start()])
+        pieces.extend((text, match.group()))
+        count += changed
+        start = match.end()
+    text, changed = HOME_RELATIVE_PATH.subn(HOME_RELATIVE_PLACEHOLDER, value[start:])
+    return "".join([*pieces, text]), count + changed
+
+
+def redact_home_relative_tree(value, pointer: str, changed: list) -> object:
+    """Apply the home-relative path policy to every string of a result."""
+    if isinstance(value, str):
+        redacted, count = redact_home_relative(value)
+        if count:
+            changed.append({"json_pointer": pointer, "replacements": count,
+                            "policy": HOME_RELATIVE_POLICY})
+        return redacted
+    if isinstance(value, list):
+        return [redact_home_relative_tree(item, f"{pointer}/{index}", changed)
+                for index, item in enumerate(value)]
+    if isinstance(value, dict):
+        return {key: redact_home_relative_tree(
+                    item, pointer + "/" + key.replace("~", "~0").replace("/", "~1"), changed)
+                for key, item in value.items()}
+    return value
+
+
 def derivative(root: Path, archive: Archive, files: dict[str, bytes], *,
                redact_repository_paths: bool = True,
                redact_operation_handles: bool = False,
                relativize_artifact_paths: bool = False,
                worker_scratch: str | None = None,
                user_home: str | None = None,
-               redact_repository_ancestors: bool = False) -> tuple[dict[str, bytes], dict]:
+               redact_repository_ancestors: bool = False,
+               redact_home_relative_paths: bool = False) -> tuple[dict[str, bytes], dict]:
     """An explicit public derivative of verified native bytes, never a new verdict."""
     output = dict(files)
     changes = {}
@@ -672,7 +715,7 @@ def derivative(root: Path, archive: Archive, files: dict[str, bytes], *,
     ancestors = repository_ancestors(root) if redact_repository_ancestors else []
     per_policy = (redact_operation_handles or relativize_artifact_paths
                   or worker_scratch is not None or user_home is not None
-                  or redact_repository_ancestors)
+                  or redact_repository_ancestors or redact_home_relative_paths)
     operations = []
     if redact_repository_paths:
         operations.append((REDACTION_POLICY, PATH_OPERATION,
@@ -717,6 +760,8 @@ def derivative(root: Path, archive: Archive, files: dict[str, bytes], *,
             data = redact_user_home_tree(data, "", user_home, changed)
         if redact_repository_ancestors:
             data = redact_repository_ancestor_tree(data, "", ancestors, changed)
+        if redact_home_relative_paths:
+            data = redact_home_relative_tree(data, "", changed)
         if changed:
             output[row.result_file] = (json.dumps(data, ensure_ascii=False, sort_keys=True,
                                                  indent=2) + "\n").encode("utf-8")
@@ -731,7 +776,8 @@ def derivative(root: Path, archive: Archive, files: dict[str, bytes], *,
                   for name in sorted(files)],
     }
     if per_policy:
-        receipt["schema"] = (6 if redact_repository_ancestors
+        receipt["schema"] = (7 if redact_home_relative_paths
+                             else 6 if redact_repository_ancestors
                              else 5 if user_home is not None
                              else 4 if worker_scratch is not None
                              else 3 if relativize_artifact_paths else 2)
@@ -750,6 +796,9 @@ def derivative(root: Path, archive: Archive, files: dict[str, bytes], *,
         if redact_repository_ancestors:
             receipt["operations"].append(
                 {"policy": REPO_ANCESTOR_POLICY, "operation": REPO_ANCESTOR_OPERATION})
+        if redact_home_relative_paths:
+            receipt["operations"].append(
+                {"policy": HOME_RELATIVE_POLICY, "operation": HOME_RELATIVE_OPERATION})
     return output, receipt
 
 
@@ -780,7 +829,7 @@ def record_text(archive: Archive, cycles: str, receipt: dict | None = None) -> s
         scopes.append("removal of current-repository-root prefixes in canonical "
                       "top-level `artifact_path` strings")
         redaction_note = "The only permitted changes are " + "; ".join(scopes) + ". "
-    elif receipt is not None and receipt["schema"] in (4, 5, 6):
+    elif receipt is not None and receipt["schema"] in (4, 5, 6, 7):
         policies = {operation["policy"] for operation in receipt["operations"]}
         scopes = []
         if REDACTION_POLICY in policies:
@@ -801,7 +850,10 @@ def record_text(archive: Archive, cycles: str, receipt: dict | None = None) -> s
         if REPO_ANCESTOR_POLICY in policies:
             scopes.append("replacement of elided strict ancestor prefixes of the current repository "
                           "(`<ancestor>/...`) in result strings with `<repository-ancestor>/...`")
-        redaction_note = "The only permitted changes are " + "; ".join(scopes) + ". "
+        if HOME_RELATIVE_POLICY in policies:
+            scopes.append("replacement of each whole home-relative path token (a tilde, a "
+                          "slash and what follows) in result strings with `<home-relative-path>`")
+        redaction_note ="The only permitted changes are " + "; ".join(scopes) + ". "
     lines = [
         "# Actual engine results",
         "",
@@ -924,7 +976,8 @@ def archive_run(root: Path, run_id: str, cycles: str, output: str | None,
                 relativize_artifact_paths: bool = False,
                 redact_worker_scratch: str | None = None,
                 redact_user_home: bool = False,
-                redact_repository_ancestors: bool = False) -> tuple[Path, Archive]:
+                redact_repository_ancestors: bool = False,
+                redact_home_relative_paths: bool = False) -> tuple[Path, Archive]:
     if Path(cycles).is_absolute() or ".." in PurePosixPath(cycles).parts or not cycles:
         raise ArchiveError(
             "--cycles must be a repository-relative path, because record.md is "
@@ -944,14 +997,16 @@ def archive_run(root: Path, run_id: str, cycles: str, output: str | None,
         )
     receipt = None
     if (redact_repository_paths or redact_operation_handles or relativize_artifact_paths
-            or scratch is not None or home is not None or redact_repository_ancestors):
+            or scratch is not None or home is not None or redact_repository_ancestors
+            or redact_home_relative_paths):
         files, receipt = derivative(root, archive, files,
                                     redact_repository_paths=redact_repository_paths,
                                     redact_operation_handles=redact_operation_handles,
                                     relativize_artifact_paths=relativize_artifact_paths,
                                     worker_scratch=scratch,
                                     user_home=home,
-                                    redact_repository_ancestors=redact_repository_ancestors)
+                                    redact_repository_ancestors=redact_repository_ancestors,
+                                    redact_home_relative_paths=redact_home_relative_paths)
         files[REDACTION_RECEIPT] = (json.dumps(receipt, ensure_ascii=False, sort_keys=True,
                                             indent=2) + "\n").encode("utf-8")
     else:
@@ -1006,6 +1061,10 @@ def main(argv: list[str] | None = None) -> int:
             "become <repository-ancestor>/...; non-ancestors and non-elided subpaths still\n"
             "refuse. Receipt schema 6 records every changed JSON pointer without recording\n"
             "the private ancestor path.\n\n"
+            "--redact-home-relative-paths is a seventh opt-in: each whole home-relative\n"
+            "path token (~/...) in retained result strings becomes <home-relative-path>,\n"
+            "keeping no part of the subpath; absolute paths still refuse. Receipt schema 7\n"
+            "records every changed JSON pointer without recording the replaced paths.\n\n"
             "--output DIR writes the same archive to DIR instead of the leaf, which\n"
             "is how an archive is checked: archive an already-archived run to a\n"
             "scratch directory and `diff -r` it against the committed copy."
@@ -1058,6 +1117,11 @@ def main(argv: list[str] | None = None) -> int:
         "pointers and hashes",
     )
     parser.add_argument(
+        "--redact-home-relative-paths", action="store_true",
+        help="replace each whole home-relative path token (~/...) with <home-relative-path> "
+        "in retained result strings; record per-policy JSON pointers and hashes",
+    )
+    parser.add_argument(
         "--root",
         metavar="DIR",
         default=str(ROOT),
@@ -1074,7 +1138,8 @@ def main(argv: list[str] | None = None) -> int:
                                     relativize_artifact_paths=args.relativize_artifact_paths,
                                     redact_worker_scratch=args.redact_worker_scratch,
                                     redact_user_home=args.redact_user_home,
-                                    redact_repository_ancestors=args.redact_repository_ancestors)
+                                    redact_repository_ancestors=args.redact_repository_ancestors,
+                                    redact_home_relative_paths=args.redact_home_relative_paths)
     except ArchiveError as error:
         print(f"{ERROR}{error}", file=sys.stderr)
         return 1
