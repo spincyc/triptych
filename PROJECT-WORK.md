@@ -73,11 +73,25 @@ Condition 2 (`written-replaceability-authority`) of
 - **Strict scope boundary.** No other repository, and **no branch of `spincyc/triptych`**,
   may be force-pushed or history-rewritten under this authority.
 - **Bidirectional Git-level isolation & publishing runbook.** The operational procedure,
-  fail-closed rights/zero-leak gates, `synthetic-chronological-epoch-v1` timestamp and
-  `gc`/commit-graph contract, and mandatory bidirectional no-Git-level-movement rule
-  between `spincyc/triptych`, `~/git/lt-hist/build/roman-liturgy-history`, and
-  `spincyc/acta-missalis` are documented in
-  [docs/acta-missalis-publication.md](docs/acta-missalis-publication.md).
+  fail-closed rights/zero-leak gates, timestamp and `gc`/commit-graph contract, and
+  mandatory bidirectional no-Git-level-movement rule between `spincyc/triptych`,
+  `~/git/lt-hist/build/roman-liturgy-history`, and `spincyc/acta-missalis` are documented
+  in [docs/acta-missalis-publication.md](docs/acta-missalis-publication.md).
+- **Default branch history & `+10,000`-year timestamp ruling (2026-12-06).** On 2026-12-06
+  the maintainer directed that `spincyc/acta-missalis` expose individual promulgated missal
+  change commits directly on `main` (replacing the prior single-commit orphan `Atlas:` tip
+  by pointing `main` at the 20-commit Roman Missal `typica` DAG, 1562–2008, while moving
+  `atlas/` and browseable `editions/` to `refs/heads/atlas` and keeping parallel traditions
+  on parallel branches per `guidance/time-machine.md` Rule 2) and explicitly selected the
+  `+10,000`-year timestamp shift (`year-shift-10000-v1`, matching `guidance/time-machine.md`
+  Rule 8 and local `tools/act-history emit`: exact promulgation month, day, leap day, and
+  weekday with true year = displayed year − 10,000) over `synthetic-chronological-epoch-v1`
+  (2000–2006) and over a hybrid post-1970 scheme. The maintainer accepted the stated
+  consequential trade-off that raw pre-1970 Unix timestamps are impossible in Git/GitHub
+  (`badDate`) and that `+10,000`-year timestamps exceed Git's 34-bit commit-graph date
+  ceiling (year `2514`), requiring `gc.writeCommitGraph=false` on the emitted repository
+  and on local clones (documented on every emitted `README.md` and in
+  [docs/acta-missalis-publication.md](docs/acta-missalis-publication.md)).
 
 ## Claude postconciliar Third Sunday of Advent, Year B, 2026-12-13
 

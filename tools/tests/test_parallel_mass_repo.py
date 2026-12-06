@@ -138,22 +138,28 @@ at = "quo-primum-1570"
 
 
 class ChronologicalEpochTests(unittest.TestCase):
-    def test_chronological_epoch_is_strictly_monotone_and_commit_graph_safe(self):
+    def test_chronological_epoch_shifts_by_10000_years_and_is_strictly_monotone(self):
         dates = [
             (400, 1, 1),
             (800, 1, 1),
             (1481, 9, 22),
             (1570, 7, 14),
+            (1600, 2, 29),
             (1604, 7, 7),
             (1962, 6, 23),
+            (1970, 3, 26),
             (2023, 2, 20),
         ]
         stamps = [parallel.chronological_epoch(*d) for d in dates]
         for earlier, later in zip(stamps, stamps[1:]):
             self.assertLess(earlier, later)
         for ts in stamps:
-            self.assertGreaterEqual(ts, parallel.EPOCH_BASE)
-            self.assertLess(ts, 1 << 31)
+            self.assertGreater(ts, 0)
+        # Verify exact parity with tools/act-history:stamp() (+10,000 years, noon UTC).
+        act_tool = load_act_tool()
+        for y, m, d in dates:
+            expected_raw = int(act_tool.stamp(f"{y:04d}-{m:02d}-{d:02d}").split()[0])
+            self.assertEqual(expected_raw, parallel.chronological_epoch(y, m, d))
 
     def test_same_day_parent_tiebreak_stays_monotonic(self):
         parent_ts = parallel.chronological_epoch(1570, 7, 14)
@@ -215,6 +221,43 @@ class GitRepositoryMetadataTests(unittest.TestCase):
         del payload["git_repository"]
         thin_without = history.stage_history_projection(payload)
         self.assertNotIn("git_repository", thin_without)
+
+    def test_build_git_repository_metadata_uses_main_and_atlas_branches(self):
+        data = {
+            "text_sets": [
+                {"id": "mozarabic-1500-benedictio-panis", "adapter": "native-book:mozarabic-1500-benedictio-panis"},
+            ],
+            "text_versions": [
+                {"id": "mozarabic-1500-benedictio-panis", "text_set": "mozarabic-1500-benedictio-panis", "parents": []},
+            ],
+        }
+        stage_history = {
+            "stages": [
+                {
+                    "id": "mozarabic-stage-1500",
+                    "tradition_id": "mozarabic",
+                    "text_binding": "native-book:mozarabic-1500-benedictio-panis",
+                }
+            ]
+        }
+        taxonomy = {"traditions": {"mozarabic": {"rite_family": "western-non-roman"}}}
+        meta = history.build_git_repository_metadata(data, stage_history, taxonomy, [])
+        self.assertEqual("main", meta["default_branch"])
+        self.assertEqual("atlas", meta["atlas_branch"])
+        self.assertEqual("main", meta["act_branches"]["latin-missal"])
+        self.assertEqual("acts/roman-holy-week/typica", meta["act_branches"]["roman-holy-week"])
+        self.assertEqual(
+            "https://github.com/spincyc/acta-missalis/tree/atlas/editions/western-non-roman/mozarabic-1500-benedictio-panis",
+            meta["version_branches"]["mozarabic-1500-benedictio-panis"]["browse_url"],
+        )
+
+    def test_reconstruction_year_prefers_historical_date_over_non_gregorian_target_text(self):
+        payload = {
+            "target_date": "Ethiopian year 1907 (1914/15)",
+            "historical_date": {"start_year": 1914, "end_year": 1915, "kind": "publication", "label": "1914-1915"},
+        }
+        self.assertEqual(1914, parallel._reconstruction_year(payload))
+        self.assertEqual("1914-1915", parallel._reconstruction_date_prefix(payload))
 
 
 class ParallelMassRepoFixtureTests(unittest.TestCase):
@@ -413,16 +456,23 @@ parents = [{{version_id = "mozarabic-1500-benedictio-panis", evidence_path = "{p
         repo = self.root / "acta.git"
         self.assertEqual("ok", result["status"])
         self.assertEqual("refs/heads/main", result["head"])
+        self.assertEqual("refs/heads/atlas", result["atlas_branch"])
+        self.assertEqual("year-shift-10000-v1", result["timestamp_policy"])
+        self.assertEqual(3, result["main_commits"])
         self.assertEqual("clean", result["leak_scan"]["status"])
         self.assertEqual(1, result["leak_scan"]["withheld_banners_verified"])
         self.assertTrue(result["determinism_verification"]["deterministic"])
-        self.assertTrue(result["gc_verification"]["commit_graph_present"])
-        self.assertEqual("clean", result["gc_verification"]["fsck_after_commit_graph"])
+        self.assertFalse(result["gc_verification"]["gc_write_commit_graph"])
+        self.assertFalse(result["gc_verification"]["commit_graph_present"])
+        self.assertEqual("clean", result["gc_verification"]["fsck_after_gc"])
+        self.assertIn("1970-03-26", result["gc_verification"]["main_date_order_check"])
+        self.assertIn("1570-07-14", result["gc_verification"]["main_date_order_check"])
         self.assertIn("1962", result["gc_verification"]["date_order_check"])
 
         refs = set(parallel._git(repo, "for-each-ref", "--format=%(refname)").decode().splitlines())
         for expected in (
             "refs/heads/main",
+            "refs/heads/atlas",
             "refs/heads/acts/roman-holy-week/typica",
             "refs/heads/acts/roman-holy-week/exempt-uses",
             "refs/heads/typica",
@@ -439,6 +489,48 @@ parents = [{{version_id = "mozarabic-1500-benedictio-panis", evidence_path = "{p
             "refs/tags/witness/mozarabic-1755-benedictio-panis",
         ):
             self.assertIn(expected, refs, expected)
+
+        # Default branch `main` points directly to the promulgated Roman Missal `typica` DAG
+        # with individual commits carrying +10,000-year shifted promulgation dates.
+        self.assertEqual(
+            parallel._git(repo, "rev-parse", "refs/heads/main"),
+            parallel._git(repo, "rev-parse", "refs/heads/acts/latin-missal/typica"),
+        )
+        main_log = parallel._git(
+            repo, "log", "--format=%ad|%s", "--date=short", "refs/heads/main"
+        ).decode().splitlines()
+        self.assertEqual(
+            [
+                "11970-03-26|1970-03-26  The 1970 typical edition",
+                "11962-06-23|1962-06-23  The 1962 typical edition",
+                "11570-07-14|1570-07-14  Quo primum promulgates the Roman Missal",
+            ],
+            main_log,
+        )
+        # README, LICENSE, and THIRD_PARTY.md stay byte-identical across ALL commits on `main`.
+        main_oids = parallel._git(repo, "rev-list", "refs/heads/main").decode().splitlines()
+        self.assertEqual(3, len(main_oids))
+        for required in ("README.md", "LICENSE", "THIRD_PARTY.md"):
+            blob_oids = {
+                parallel._git(repo, "rev-parse", f"{cid}:{required}").decode().strip()
+                for cid in main_oids
+            }
+            self.assertEqual(1, len(blob_oids), f"{required} changed across commits on main")
+
+        # Every emitted branch README states year-shift-10000-v1 and the commit-graph warning + repair steps.
+        for sample_ref in (
+            "main",
+            "atlas",
+            "acts/roman-holy-week/typica",
+            "version/mozarabic-1500-benedictio-panis",
+            "reconstruction/cummiskey-1861-fixture",
+            "reconstruction/mozarabic-1500-benedictio-panis",
+        ):
+            ref_readme = parallel._git(repo, "show", f"{sample_ref}:README.md").decode()
+            self.assertIn("year-shift-10000-v1", ref_readme, sample_ref)
+            self.assertIn("git config gc.writeCommitGraph false", ref_readme, sample_ref)
+            self.assertIn("objects/info/commit-graph", ref_readme, sample_ref)
+            self.assertNotIn("fixed synthetic value", ref_readme, sample_ref)
 
         # Compatibility branch matches acts/roman-holy-week/typica exactly.
         self.assertEqual(
@@ -459,12 +551,14 @@ parents = [{{version_id = "mozarabic-1500-benedictio-panis", evidence_path = "{p
             self.assertIn("LICENSE", top, ref)
             self.assertIn("THIRD_PARTY.md", top, ref)
 
-        # Check main branch atlas, editions, LICENSE, THIRD_PARTY, and README content.
+        # Check main branch README/LICENSE/THIRD_PARTY and atlas branch manifest/editions.
         main_readme = parallel._git(repo, "show", "main:README.md").decode()
         self.assertIn("spincyc/acta-missalis", main_readme)
-        self.assertIn("synthetic-chronological-epoch-v1", main_readme)
+        self.assertIn("year-shift-10000-v1", main_readme)
+        self.assertIn("git config gc.writeCommitGraph false", main_readme)
         self.assertIn("NOTHING MOVES BETWEEN THIS REPOSITORY AND ANOTHER", main_readme)
         self.assertIn("lineage/mozarabic-benedictio-panis", main_readme)
+        self.assertIn("/tree/atlas/editions/western-non-roman/mozarabic-1500-benedictio-panis/README.md", main_readme)
         self.assertIn("https://spincyc.github.io/triptych/history/", main_readme)
 
         license_text = parallel._git(repo, "show", "main:LICENSE").decode()
@@ -477,13 +571,19 @@ parents = [{{version_id = "mozarabic-1500-benedictio-panis", evidence_path = "{p
         self.assertIn("holy-see-post-1929", third_party_text)
         self.assertIn("edition.fixture.1861", third_party_text)
 
-        manifest = json.loads(parallel._git(repo, "show", "main:atlas/manifest.json").decode())
+        manifest = json.loads(parallel._git(repo, "show", "atlas:atlas/manifest.json").decode())
         self.assertEqual(parallel.SCHEMA, manifest["schema"])
+        self.assertEqual(10000, manifest["repository"]["year_shift"])
+        self.assertEqual("atlas", manifest["repository"]["atlas_branch"])
+        self.assertEqual(
+            parallel._git(repo, "rev-parse", "refs/heads/main").decode().strip(),
+            manifest["refs"]["refs/heads/main"],
+        )
         self.assertEqual(v2_oid, manifest["refs"]["refs/heads/lineage/mozarabic-benedictio-panis"])
 
-        # Browseable native edition lives on main.
+        # Browseable native edition lives on `atlas`.
         browse_readme = parallel._git(
-            repo, "show", "main:editions/western-non-roman/mozarabic-1500-benedictio-panis/README.md"
+            repo, "show", "atlas:editions/western-non-roman/mozarabic-1500-benedictio-panis/README.md"
         ).decode()
         self.assertIn("Visual Git Diffing", browse_readme)
 
@@ -565,7 +665,7 @@ effect_established = true
             parallel._git(repo, "for-each-ref", "--format=%(refname)").decode("utf-8").splitlines()
         )
         self.assertNotIn("refs/heads/reconstruction/cummiskey-1861-fixture", refs)
-        manifest = json.loads(parallel._git(repo, "show", "main:atlas/manifest.json").decode("utf-8"))
+        manifest = json.loads(parallel._git(repo, "show", "atlas:atlas/manifest.json").decode("utf-8"))
         self.assertEqual(1, len(manifest["skipped_text_sets"]))
         self.assertNotIn("cummiskey-1861-fixture", manifest["git_repository"]["reconstruction_branches"])
         readme = parallel._git(repo, "show", "main:README.md").decode("utf-8")
@@ -684,6 +784,8 @@ class EmitFixesAndGovernanceTests(unittest.TestCase):
         for phrase in (
             "spincyc/acta-missalis",
             "2026-12-03",
+            "2026-12-06",
+            "year-shift-10000-v1",
             "build output",
             "replaced in full on every publication by force-push",
             "no branch of `spincyc/triptych`",
@@ -701,7 +803,8 @@ class EmitFixesAndGovernanceTests(unittest.TestCase):
             "Bidirectional No-Git-Level-Movement Rule",
             "~/git/lt-hist/build/roman-liturgy-history",
             "The generated repository must not be fetched, merged, cherry-picked, submoduled, or subtree-merged.",
-            "synthetic-chronological-epoch-v1",
+            "year-shift-10000-v1",
+            "gc.writeCommitGraph",
             "CC BY 4.0",
             "--confirm-replace-derived-repo",
         ):
@@ -716,11 +819,18 @@ class EmitFixesAndGovernanceTests(unittest.TestCase):
         self.assertIn("PROJECT-WORK.md", conds["written-replaceability-authority"]["met_how"])
         self.assertIn("docs/acta-missalis-publication.md", conds["the-parallel-repo-workflow-restates-the-lt-hist-ruling"]["what_is_still_not_covered"])
 
-        # GitHub Actions workflow parses cleanly as YAML and is strictly manual workflow_dispatch.
-        wf = yaml.safe_load((ROOT / ".github/workflows/publish-acta-missalis.yml").read_text(encoding="utf-8"))
+        # GitHub Actions workflow parses cleanly as YAML, is strictly manual workflow_dispatch,
+        # disables commit-graph writes for +10,000-year dates, and verifies atlas:atlas/manifest.json.
+        wf_text = (ROOT / ".github/workflows/publish-acta-missalis.yml").read_text(encoding="utf-8")
+        wf = yaml.safe_load(wf_text)
         triggers = wf.get("on") if "on" in wf else wf.get(True)
         self.assertEqual(["workflow_dispatch"], list(triggers.keys()))
         self.assertFalse(triggers["workflow_dispatch"]["inputs"]["publish"]["default"])
+        self.assertIn("gc.writeCommitGraph=false", wf_text)
+        self.assertIn("fetch.writeCommitGraph=false", wf_text)
+        self.assertIn("atlas:atlas/manifest.json", wf_text)
+        self.assertNotIn("commit-graph write", wf_text)
+        self.assertNotIn("gc.writeCommitGraph=true", wf_text)
 
 
 if __name__ == "__main__":

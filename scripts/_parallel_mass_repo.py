@@ -1,8 +1,13 @@
 """Unified, deterministic, publication-safe parallel Git repository emitter.
 
 Builds `spincyc/acta-missalis` as a single bare Git repository combining:
-  - `main`: scholar's README, LICENSE, derived THIRD_PARTY.md, chronological
-    stage atlas (`atlas/`), and browseable checked native editions (`editions/`).
+  - `main` (`HEAD`): promulgated Roman Missal act-history DAG (`latin-missal`
+    `typica`, 1562-2008, with `acts/latin-missal/typica` as an exact alias),
+    carrying the unified scholar's README, LICENSE, and derived THIRD_PARTY.md
+    identically on each commit so per-act diffs stay purely liturgical.
+  - `atlas`: chronological stage atlas (`atlas/`) and browseable checked native
+    editions (`editions/<rite-family>/<id>/`), plus README, LICENSE, and
+    THIRD_PARTY.md.
   - `acts/latin-missal/*` & `acts/roman-holy-week/*` (+ compatibility aliases
     `typica`, `exempt-uses`) and `act/<slice>/<act-id>` tags.
   - `version/<id>` & `witness/<id>` tags for checked native-book constituents,
@@ -10,10 +15,12 @@ Builds `spincyc/acta-missalis` as a single bare Git repository combining:
   - `lineage/<chain-id>` tips for every verified multi-commit lineage chain.
   - `reconstruction/<id>` isolated-root branches for all bounded text sets.
 
-Every emitted commit uses `synthetic-chronological-epoch-v1` timestamps anchored
-inside 2000-2006 UTC so `git gc`, `git commit-graph write --reachable`,
-`git fsck --strict`, and `git log --date-order` all succeed cleanly while the
-exact historical date leads every commit subject and rides in trailers.
+Every emitted commit uses `year-shift-10000-v1` timestamps (promulgation/event
+year + 10,000, i.e., 25 Gregorian 400-year cycles preserving exact month, day,
+leap day, and weekday while clearing Git's 1970-01-01 floor; true year =
+displayed year - 10,000). Local `gc.writeCommitGraph` is set to `false` because
+Git's 34-bit commit-graph date field caps at year 2514, and every README states
+that hazard and mitigation explicitly.
 """
 from __future__ import annotations
 
@@ -37,18 +44,19 @@ import _eucharistic_texts as eucharistic_texts
 SCHEMA = "triptych-parallel-mass-repo/v1"
 MARKER = ".triptych-parallel-mass-repo.json"
 OWNER = "tools/act-history publish-repo"
-TIMESTAMP_POLICY = "synthetic-chronological-epoch-v1"
+TIMESTAMP_POLICY = "year-shift-10000-v1"
+YEAR_SHIFT = 10000
 
 REPO_SLUG = eucharistic_history.PUBLISHED_REPO_SLUG
 REPO_URL = eucharistic_history.PUBLISHED_REPO_URL
 DEFAULT_BRANCH = eucharistic_history.PUBLISHED_REPO_DEFAULT_BRANCH
+ATLAS_BRANCH = eucharistic_history.PUBLISHED_REPO_ATLAS_BRANCH
 INTERACTIVE_WEB_URL = "https://spincyc.github.io/triptych/history/"
 CANONICAL_SITE_URL = "https://mystago.gy/history/"
 
-# Safe synthetic epoch inside 32-bit signed and 34-bit commit-graph limits:
-# 2000-01-01T00:00:00Z + 60 seconds per historical day since 0001-01-01.
-EPOCH_BASE = 946684800
-EPOCH_STEP_SECONDS = 60
+# +10,000 years = 25 Gregorian 400-year cycles: preserves exact month, day,
+# leap day, and weekday while clearing Git's 1970-01-01 unsigned epoch floor.
+NOON_UTC_SECONDS = 12 * 3600
 
 PUBLISHED_ACT_SLICES: tuple[tuple[str, str], ...] = (
     ("roman-holy-week", "src/sources/inventories/roman-holy-week-acts-v1.toml"),
@@ -96,19 +104,21 @@ def _days_from_civil(year: int, month: int, day: int) -> int:
     return era * 146097 + day_of_era - 719468
 
 
-DAY_ORIGIN = _days_from_civil(1, 1, 1)
-
-
 def chronological_epoch(year: int, month: int = 1, day: int = 1, *, min_ts: int | None = None) -> int:
-    """Map a true historical date injectively into a safe 32/34-bit Unix timestamp."""
+    """Shift a historical date by +10,000 years (25 Gregorian 400-year cycles).
+
+    Preserves exact month, day, leap day, and weekday while clearing Git's
+    1970-01-01 floor; true year = displayed year - 10,000. Same-day parent
+    edges step monotonically by +1 second.
+    """
     y = max(1, min(9999, int(year)))
     m = max(1, min(12, int(month)))
     d = max(1, min(31, int(day)))
-    ts = EPOCH_BASE + (_days_from_civil(y, m, d) - DAY_ORIGIN) * EPOCH_STEP_SECONDS
+    ts = _days_from_civil(y + YEAR_SHIFT, m, d) * 86400 + NOON_UTC_SECONDS
     if min_ts is not None and ts <= min_ts:
         ts = min_ts + 1
-    if ts < EPOCH_BASE or ts >= (1 << 31):
-        raise PublishRepoError(f"synthetic timestamp out of safe range: {ts}")
+    if ts <= 0:
+        raise PublishRepoError(f"shifted timestamp must be positive: {ts}")
     return ts
 
 
@@ -256,7 +266,7 @@ def _render_third_party(
         "## 1. Checked Original-Language Text-Set and Native-Book Witnesses",
         "",
         "Every text unit emitted under `version/*`, `lineage/*`, `reconstruction/*`, and",
-        "`main:editions/` passed `verify_adapter()` (`public-git` surface clearance, United",
+        "`atlas:editions/` passed `verify_adapter()` (`public-git` surface clearance, United",
         "States public-domain basis).",
         "",
     ]
@@ -350,18 +360,19 @@ def _render_published_act_readme(data: dict, line: dict, act_tool) -> str:
         "THE ONE EXCEPTION DECLARES ITSELF. Where no act has been located for a missal\n"
         "that survives, the printing stands as a station and its commit subject begins\n"
         "`[printed]`. That is a WEAKER claim than every other commit here.\n\n"
-        "READ THE TRUE HISTORICAL DATES FROM THE SUBJECT LINE AND TRAILERS.\n"
+        "READ THE TRUE HISTORICAL DATES FROM THE SUBJECT LINE, TRAILERS, OR STAMP − 10,000.\n"
         "Every commit subject begins with the act's true date (e.g. `1570-07-14`), which\n"
         "also rides in the `Act-date:` trailer and in `acts/`.\n\n"
         f"TIMESTAMP POLICY (`{TIMESTAMP_POLICY}`):\n"
-        "Git rejects pre-1970 commit timestamps (`fsck --strict` reports `badDate`), and\n"
-        "raw +10,000-year shifted timestamps overflow Git's 34-bit commit-graph date field\n"
-        "(ceiling near year 2514), breaking `git gc` and `git rev-list --date-order`.\n"
-        "To stay 100% clean under `git gc`, `git commit-graph write --reachable`, and\n"
-        "`git fsck --strict`, this published repository encodes each commit timestamp as\n"
-        "`2000-01-01T00:00:00Z + 60s * (historical_day_since_0001-01-01)` (monotonic on\n"
-        "same-day parent edges). `git log --date-order` therefore preserves true historical\n"
-        "chronology without overflowing any Git data structure.\n\n"
+        "Git rejects pre-1970 commit timestamps (`fsck --strict` reports `badDate`, and\n"
+        "GitHub refuses negative Unix epochs on push). Every commit timestamp here is\n"
+        f"therefore the true promulgation/event date shifted forward by +{YEAR_SHIFT:,} years\n"
+        "(exactly 25 Gregorian 400-year cycles, preserving exact month, day, leap day,\n"
+        "and weekday: `1570-07-14` -> `11570-07-14`, `1962-06-23` -> `11962-06-23`,\n"
+        "`1970-03-26` -> `11970-03-26`), with monotonic `+1s` tie-breaking along same-day\n"
+        "parent edges.\n\n"
+        + act_tool.readme_commit_graph()
+        + "\n"
         + act_tool.readme_withholding(data, vocab)
         + "\n"
         + act_tool.readme_rights(data)
@@ -373,14 +384,11 @@ def _render_published_act_readme(data: dict, line: dict, act_tool) -> str:
 
 def _published_act_commit_message(act: dict, kinds: list[str], acts: dict[str, dict], slice_id: str, act_tool) -> str:
     raw = act_tool.commit_message(act, kinds, acts)
-    lines = [
-        line for line in raw.splitlines()
-        if not line.startswith("Timestamp-shift:")
-    ]
+    lines = raw.splitlines()
     lines.extend([
         f"Slice: {slice_id}",
         f"Timestamp-policy: {TIMESTAMP_POLICY}",
-        "Git-date-role: synthetic-chronological-epoch-not-historical-date",
+        "Git-date-role: historical-date-plus-10000-years",
     ])
     return "\n".join(lines) + "\n"
 
@@ -394,6 +402,9 @@ def _year_prefix_from_text(value: object) -> str:
 
 
 def _reconstruction_year(payload: dict) -> int:
+    hist = payload.get("historical_date")
+    if isinstance(hist, dict) and isinstance(hist.get("start_year"), int):
+        return hist["start_year"]
     for key in ("target_date", "witness_date"):
         val = payload.get(key)
         if isinstance(val, str):
@@ -401,6 +412,17 @@ def _reconstruction_year(payload: dict) -> int:
             if found:
                 return int(found.group(1))
     return 1
+
+
+def _reconstruction_date_prefix(payload: dict) -> str:
+    hist = payload.get("historical_date")
+    if isinstance(hist, dict) and isinstance(hist.get("start_year"), int):
+        start_y = hist["start_year"]
+        end_y = hist.get("end_year")
+        if isinstance(end_y, int) and end_y != start_y:
+            return f"{start_y}-{end_y}"
+        return str(start_y)
+    return _year_prefix_from_text(payload.get("target_date") or payload.get("witness_date"))
 
 
 def _render_main_readme(
@@ -472,13 +494,13 @@ def _render_main_readme(
         "## At a Glance",
         "",
         f"- **Mapped Liturgical Traditions:** {len(traditions)} across {len(taxonomy.get('rite_families', []))} rite families and {len(taxonomy.get('regions', []))} geographic regions",
-        f"- **Chronological Book Stages:** {len(stages)} stages in {len(stage_history.get('dossiers', []))} dossiers (`atlas/stages/`)",
-        f"- **Checked Original-Language Native Editions:** {len(versions_info)} (`version/*`, `witness/*`, and `main:editions/`)",
+        f"- **Chronological Book Stages:** {len(stages)} stages in {len(stage_history.get('dossiers', []))} dossiers (`{ATLAS_BRANCH}:atlas/stages/`)",
+        f"- **Checked Original-Language Native Editions:** {len(versions_info)} (`version/*`, `witness/*`, and `{ATLAS_BRANCH}:editions/`)",
         f"- **Evidence-Backed Multi-Commit Lineage Chains:** {len(lineage_branches)} (`lineage/*`)",
         f"- **Bounded Reconstructions & Text Sets:** {len(reconstructions_info)} (`reconstruction/*`)",
-        f"- **Normative & Printed Act Stations:** {sum(len(d.get('acts', [])) for _, d, _, _ in act_slices)} across {len(act_slices)} liturgical slices (`acts/latin-missal/*`, `acts/roman-holy-week/*`)",
-        f"- **Bounded Witness Comparisons:** {len(catalogue_payload.get('comparisons', []))} (`atlas/comparisons.json`)",
-        f"- **Cross-Tradition Research Relationships:** {len(catalogue_payload.get('relationships', []))} (`atlas/relationships.json`)",
+        f"- **Normative & Printed Act Stations:** {sum(len(d.get('acts', [])) for _, d, _, _ in act_slices)} across {len(act_slices)} liturgical slices (`main`, `acts/latin-missal/*`, `acts/roman-holy-week/*`)",
+        f"- **Bounded Witness Comparisons:** {len(catalogue_payload.get('comparisons', []))} (`{ATLAS_BRANCH}:atlas/comparisons.json`)",
+        f"- **Cross-Tradition Research Relationships:** {len(catalogue_payload.get('relationships', []))} (`{ATLAS_BRANCH}:atlas/relationships.json`)",
         "",
         "## Rite Families (10)",
         "",
@@ -504,15 +526,51 @@ def _render_main_readme(
             f"| {reg['label']} | `{gid}` | {trad_by_region[gid]} | {stages_by_region[gid]} |"
         )
 
+    # Derive `main` and slice counts/spans dynamically from `act_slices` so fixtures and future acts never drift.
+    slice_by_id = {sid: (sdata, btips) for sid, sdata, btips, _ in act_slices}
+    main_act_summary = "promulgated Roman Missal act-history DAG"
+    if "latin-missal" in slice_by_id:
+        lm_data, _ = slice_by_id["latin-missal"]
+        lm_typica = [a for a in lm_data.get("acts", []) if a.get("line") == "typica"]
+        if lm_typica:
+            lm_dates = sorted(str(a["date"]) for a in lm_typica)
+            main_act_summary = (
+                f"Promulgated Roman Missal act-history DAG ({len(lm_typica)} individual promulgation commits, "
+                f"{lm_dates[0][:4]}–{lm_dates[-1][:4]}; exact alias `acts/latin-missal/typica`)"
+            )
+    lm_slice_desc = "Latin Missal act-history DAG (parallel uses and post-1970 `usus-antiquior` remain parallel per Rule 2)"
+    if "latin-missal" in slice_by_id:
+        lm_data, _ = slice_by_id["latin-missal"]
+        lm_acts = lm_data.get("acts", [])
+        lm_lines = lm_data.get("lines", [])
+        if lm_acts:
+            lm_all_dates = sorted(str(a["date"]) for a in lm_acts)
+            lm_slice_desc = (
+                f"Latin Missal act-history DAG ({len(lm_acts)} stations across {len(lm_lines)} lines, "
+                f"{lm_all_dates[0][:4]}–{lm_all_dates[-1][:4]}; parallel uses and post-1970 `usus-antiquior` remain parallel per Rule 2)"
+            )
+    hw_slice_desc = "Roman Holy Week act-history tracer"
+    if "roman-holy-week" in slice_by_id:
+        hw_data, _ = slice_by_id["roman-holy-week"]
+        hw_acts = hw_data.get("acts", [])
+        hw_lines = hw_data.get("lines", [])
+        if hw_acts:
+            hw_all_dates = sorted(str(a["date"]) for a in hw_acts)
+            hw_slice_desc = (
+                f"Roman Holy Week act-history tracer ({len(hw_acts)} stations across {len(hw_lines)} lines, "
+                f"{hw_all_dates[0][:4]}–{hw_all_dates[-1][:4]})"
+            )
+
     lines.extend([
         "",
         "## Repository Layout & Branch Guide",
         "",
         "| Ref / Path | Contents |",
         "| --- | --- |",
-        "| `main` (default `HEAD`) | This guide (`README.md`), `LICENSE`, `THIRD_PARTY.md`, chronological atlas (`atlas/`), and browseable checked texts (`editions/<rite-family>/<id>/`) |",
-        "| `acts/latin-missal/<line>` | Latin Missal act-history DAG (59 stations across 17 lines, 1484–2023) |",
-        "| `acts/roman-holy-week/<line>` | Roman Holy Week act-history tracer (12 stations across 2 lines, 1570–1962) |",
+        f"| `main` (default `HEAD`) | {main_act_summary}, carrying this guide (`README.md`), `LICENSE`, and `THIRD_PARTY.md` identically on every commit so diffs stay purely liturgical |",
+        f"| [`{ATLAS_BRANCH}`]({REPO_URL}/tree/{ATLAS_BRANCH}) | Chronological stage atlas (`atlas/`) and browseable checked original-language texts (`editions/<rite-family>/<id>/`) |",
+        f"| `acts/latin-missal/<line>` | {lm_slice_desc} |",
+        f"| `acts/roman-holy-week/<line>` | {hw_slice_desc} |",
         "| `typica`, `exempt-uses` | Compatibility aliases pointing to `acts/roman-holy-week/{typica,exempt-uses}` |",
         "| `act/<slice>/<act-id>` (tags) | Per-act tags across `latin-missal` and `roman-holy-week` |",
         "| `lineage/<chain-id>` | Evidence-backed multi-commit lineage chain tips (`git log --stat -p lineage/<chain-id>`) |",
@@ -552,6 +610,7 @@ def _render_main_readme(
         "```bash",
         f"git clone {REPO_URL}.git",
         "cd acta-missalis",
+        "git config gc.writeCommitGraph false  # required before git gc (+10,000-year dates)",
         "```",
         "",
     ])
@@ -600,19 +659,19 @@ def _render_main_readme(
         "# Walk verified multi-commit lineage chains:",
         *(f"git log --stat -p lineage/{cid}" for cid in sorted(lineage_branches)),
         "",
-        "# Inspect normative act-history reforms and automatic rename detection (1955 Holy Week):",
-        "git log --oneline --graph acts/latin-missal/typica acts/latin-missal/usus-antiquior",
-        "git show -M act/roman-holy-week/maxima-redemptionis-1955",
-        "git merge-base acts/latin-missal/typica acts/latin-missal/usus-antiquior",
+        "# Inspect promulgated Roman Missal history on `main`, divergence with `usus-antiquior`, and 1955 Holy Week rename detection:",
+        "git log --oneline --graph main acts/latin-missal/usus-antiquior",
+        "git show -M act/latin-missal/maxima-redemptionis-1955",
+        "git merge-base main acts/latin-missal/usus-antiquior",
         "```",
         "",
     ])
 
     # Checked native text editions directory
     lines.extend([
-        "## Checked Original-Language Native Editions (`version/*` & `editions/`)",
+        f"## Checked Original-Language Native Editions (`version/*` & `{ATLAS_BRANCH}:editions/`)",
         "",
-        "| Version ID | Rite Family | Historical Date | Languages | Units | Verified Parents | Browse on `main` |",
+        f"| Version ID | Rite Family | Historical Date | Languages | Units | Verified Parents | Browse on `{ATLAS_BRANCH}` |",
         "| --- | --- | --- | --- | ---: | --- | --- |",
     ])
     for v in sorted(versions_info, key=lambda item: (item["rite_family"], item["start_year"], item["id"])):
@@ -621,7 +680,7 @@ def _render_main_readme(
         lines.append(
             f"| [`{v['id']}`]({REPO_URL}/tree/version/{v['id']}) | `{v['rite_family']}` | "
             f"{v['date_label']} | `{langs}` | {v['unit_count']} | {parents_str} | "
-            f"[`{v['browse_path']}`]({v['browse_path']}/README.md) |"
+            f"[`{v['browse_path']}`]({REPO_URL}/tree/{ATLAS_BRANCH}/{v['browse_path']}/README.md) |"
         )
     lines.append("")
 
@@ -681,29 +740,31 @@ def _render_main_readme(
 
     # Timestamp policy section
     lines.extend([
-        "## Timestamp Policy (`synthetic-chronological-epoch-v1`)",
+        f"## Timestamp Policy (`{TIMESTAMP_POLICY}` — +10,000-Year Shift)",
         "",
-        "True historical dates lead every commit subject (`1570-07-14  ...`, `1481  [witness] ...`)",
-        "and are recorded verbatim in commit trailers (`Act-date:`, `Historical-date-label:`,",
-        "`Historical-date-start:`, `Historical-date-end:`, `Historical-date-role:`) and inside",
-        "the tree (`acts/`, `reconstruction.json`).",
+        "True historical promulgation and event dates lead every commit subject (`1570-07-14  ...`,",
+        "`1481  [witness] ...`) and are recorded verbatim in commit trailers (`Act-date:`,",
+        "`Historical-date-label:`, `Historical-date-start:`, `Historical-date-end:`,",
+        "`Historical-date-role:`) and inside the tree (`acts/`, `reconstruction.json`).",
         "",
-        "Raw pre-1970 Unix timestamps are rejected by `git fsck --strict` (`badDate`) and GitHub's",
-        "receive check. Meanwhile, shifting raw timestamps by +10,000 years (as local `tools/act-history emit`",
-        "does) exceeds Git's 34-bit `commit-graph` timestamp ceiling (year 2514), causing `git gc`",
-        "to produce commit-graph overflow errors and corrupted `--date-order` traversals.",
-        "",
-        "To guarantee that this published repository passes `git gc`, `git commit-graph write --reachable`,",
-        "and `git fsck --strict` cleanly on every clone and hosting service, every commit timestamp",
-        "is computed deterministically as:",
+        "Git stores commit timestamps as unsigned Unix seconds since `1970-01-01T00:00:00Z`;",
+        "negative pre-1970 timestamps fail `git fsck --strict` (`badDate`), print empty under every",
+        "`git log` date format, and are rejected by GitHub on push. Every commit timestamp here is",
+        f"therefore shifted forward by **+{YEAR_SHIFT:,} years** (exactly 25 Gregorian 400-year",
+        "cycles), preserving exact month, day, leap day, and weekday so the true year is always",
+        "the displayed year minus 10,000:",
         "",
         "```text",
-        "unix_seconds = 946684800 (2000-01-01T00:00:00Z) + 60 * (days_since_0001_01_01)",
+        "1570-07-14 -> 11570-07-14 12:00:00 +0000",
+        "1962-06-23 -> 11962-06-23 12:00:00 +0000",
+        "1970-03-26 -> 11970-03-26 12:00:00 +0000",
         "```",
         "",
-        "(with monotonic `+1s` tie-breaking along same-day parent edges). Every timestamp lands in",
-        "2000–2006 UTC — safely inside both 32-bit Unix time and 34-bit commit-graph bounds — while",
-        "`git log --date-order` preserves exact historical chronology.",
+        "(with monotonic `+1s` tie-breaking along same-day parent edges).",
+        "",
+        "### Commit-Graph & `git gc` Warning",
+        "",
+        act_tool.readme_commit_graph().strip(),
         "",
     ])
 
@@ -797,6 +858,8 @@ def _scan_staged_repository(
     branch_refs = sorted(ref for ref in ref_map if ref.startswith("refs/heads/"))
     if "refs/heads/main" not in ref_map:
         raise PublishRepoError("staged repository is missing default branch refs/heads/main")
+    if f"refs/heads/{ATLAS_BRANCH}" not in ref_map:
+        raise PublishRepoError(f"staged repository is missing atlas branch refs/heads/{ATLAS_BRANCH}")
 
     # 1. Verify LICENSE and THIRD_PARTY.md exist at root of EVERY branch tip.
     for ref in branch_refs:
@@ -845,7 +908,7 @@ def _scan_staged_repository(
                         f"zero-leak scan refused {commit_oid[:12]}:{path} (matched {pattern_name})"
                     )
 
-            # Text payload blobs under version/*, reconstruction/*, or main:editions/*/text/*
+            # Text payload blobs under version/*, reconstruction/*, or atlas:editions/*/text/*
             if path.startswith("text/") or (path.startswith("editions/") and "/text/" in path):
                 text_blobs_checked += 1
                 sha = hashlib.sha256(body).hexdigest()
@@ -888,22 +951,43 @@ def _scan_staged_repository(
 
 
 def verify_gc_and_commit_graph(repo: Path) -> dict:
-    """Prove `git fsck --strict`, `git gc`, `commit-graph write --reachable`, and `--date-order`."""
+    """Prove `git fsck --strict`, `gc.writeCommitGraph=false` GC, and chronological `--date-order`."""
     _git(repo, "fsck", "--strict")
-    _git(repo, "-c", "gc.writeCommitGraph=true", "gc", "--prune=now")
-    _git(repo, "commit-graph", "write", "--reachable", "--changed-paths")
+    cfg_val = _git(repo, "config", "--get", "gc.writeCommitGraph").decode("utf-8").strip().lower()
+    if cfg_val != "false":
+        raise PublishRepoError(f"expected gc.writeCommitGraph=false on emitted repo, got {cfg_val!r}")
+    _git(repo, "-c", "gc.writeCommitGraph=false", "gc", "--prune=now")
     _git(repo, "fsck", "--strict")
 
-    # Confirm commit-graph actually exists on disk (proving it was really written and checked!).
+    # Confirm no 34-bit commit-graph file was written (which would wrap +10,000-year dates).
     cg_file = repo / "objects" / "info" / "commit-graph"
     cg_dir = repo / "objects" / "info" / "commit-graphs"
     commit_graph_present = cg_file.is_file() or (cg_dir.is_dir() and any(cg_dir.iterdir()))
-    if not commit_graph_present:
-        raise PublishRepoError("commit-graph verification failed: no commit-graph file was written")
+    if commit_graph_present:
+        raise PublishRepoError("gc verification failed: commit-graph was written despite gc.writeCommitGraph=false")
 
-    # Verify date-order traversal is strictly non-corrupted on Roman Holy Week (if present).
-    date_order_check = "skipped"
+    def _check_date_order(refname: str) -> str:
+        raw = _git(repo, "rev-list", "--date-order", "--format=%ct %s", refname).decode("utf-8").splitlines()
+        rows = [line for idx, line in enumerate(raw) if idx % 2 == 1]
+        if not rows:
+            raise PublishRepoError(f"date-order traversal returned zero commits for {refname}")
+        parsed: list[tuple[int, str]] = []
+        for row in rows:
+            ts_str, subj = row.split(" ", 1)
+            parsed.append((int(ts_str), subj))
+        for (earlier_ts, earlier_subj), (later_ts, later_subj) in zip(parsed, parsed[1:]):
+            if earlier_ts < later_ts:
+                raise PublishRepoError(
+                    f"date-order traversal out of chronological order on {refname}: "
+                    f"{earlier_subj!r} ({earlier_ts}) precedes {later_subj!r} ({later_ts})"
+                )
+        first_date = parsed[0][1].split("  ", 1)[0]
+        last_date = parsed[-1][1].split("  ", 1)[0]
+        return f"verified ({first_date} .. {last_date}, {len(parsed)} commits)"
+
     refs = _git(repo, "for-each-ref", "--format=%(refname)").decode("utf-8").splitlines()
+    main_date_order_check = _check_date_order("refs/heads/main")
+    date_order_check = "skipped"
     if "refs/heads/acts/roman-holy-week/typica" in refs:
         subjects = _git(
             repo, "rev-list", "--date-order", "--format=%s", "refs/heads/acts/roman-holy-week/typica"
@@ -911,7 +995,7 @@ def verify_gc_and_commit_graph(repo: Path) -> dict:
         commit_subjects = [line for idx, line in enumerate(subjects) if idx % 2 == 1]
         if not commit_subjects or not commit_subjects[0].startswith("1962") or not commit_subjects[-1].startswith("1570"):
             raise PublishRepoError(
-                f"date-order traversal broken after commit-graph write: first={commit_subjects[:1]} last={commit_subjects[-1:]}"
+                f"date-order traversal broken after gc: first={commit_subjects[:1]} last={commit_subjects[-1:]}"
             )
         date_order_check = f"verified ({commit_subjects[0][:10]} .. {commit_subjects[-1][:10]})"
 
@@ -920,9 +1004,11 @@ def verify_gc_and_commit_graph(repo: Path) -> dict:
     total_bytes = sum(p.stat().st_size for p in repo.rglob("*") if p.is_file())
     return {
         "fsck_before_gc": "clean",
-        "gc_with_commit_graph": "clean",
+        "gc_write_commit_graph": False,
+        "gc_without_commit_graph": "clean",
         "commit_graph_present": commit_graph_present,
-        "fsck_after_commit_graph": "clean",
+        "fsck_after_gc": "clean",
+        "main_date_order_check": main_date_order_check,
         "date_order_check": date_order_check,
         "pack_bytes": pack_bytes,
         "total_bytes": total_bytes,
@@ -1055,14 +1141,88 @@ def _build_into_stage(
             if path.startswith("text/"):
                 allowed_text_hashes.add(hashlib.sha256(body).hexdigest())
 
-    # 3. Initialize bare repo and run Pass 1 fast-import (all branches/tags except `main`).
+    # 3. Precompute unified README metadata and initialize bare repo.
+    version_branch_meta = git_repo.get("version_branches", {})
+    pre_act_slice_summaries: list[tuple[str, dict, dict[str, str], dict[str, str]]] = []
+    main_slice_id: str | None = None
+    main_line_id: str = "typica"
+    for slice_id, slice_data, order, _, _ in loaded_slices:
+        acts = act_tool.indexed(slice_data.get("acts", []), "id", "acts")
+        branch_tips: dict[str, str] = {}
+        for line_id, heads in sorted(act_tool.line_heads(acts, order).items()):
+            for idx, head_act_id in enumerate(heads):
+                ref_suffix = line_id if idx == 0 else f"{line_id}--{head_act_id}"
+                branch_tips[ref_suffix] = head_act_id
+        pre_act_slice_summaries.append((slice_id, slice_data, branch_tips, {}))
+        if slice_id == "latin-missal" and "typica" in branch_tips:
+            main_slice_id = slice_id
+            main_line_id = "typica"
+    if main_slice_id is None:
+        for slice_id, _, branch_tips, _ in pre_act_slice_summaries:
+            if "typica" in branch_tips:
+                main_slice_id = slice_id
+                main_line_id = "typica"
+                break
+    if main_slice_id is None and pre_act_slice_summaries:
+        main_slice_id, _, first_tips, _ = pre_act_slice_summaries[0]
+        main_line_id = sorted(first_tips)[0]
+    if main_slice_id is None:
+        raise PublishRepoError("no liturgical act slice available to populate refs/heads/main")
+
+    reconstructions_info: list[dict] = []
+    for row, payload, _ in accepted:
+        reconstructions_info.append({
+            "id": row["id"],
+            "title": payload.get("title") or row["id"],
+            "unit_count": len(payload.get("units", [])),
+            "scope_status": (payload.get("scope") or {}).get("status", "bounded"),
+        })
+
+    versions_info: list[dict] = []
+    for row, payload, _, _ in versions:
+        identifier = row["id"]
+        event = payload["historical_date"]
+        parent_ids = [parent["version_id"] for parent in row["parents"]]
+        vmeta = version_branch_meta.get(identifier) or {}
+        rite_family = vmeta.get("rite_family") or eucharistic_history._classify_tradition(
+            {"id": identifier, "label": payload.get("title", identifier), "family": ""}
+        )["rite_family"]
+        browse_path = vmeta.get("browse_path") or f"editions/{rite_family}/{identifier}"
+        versions_info.append({
+            "id": identifier,
+            "title": payload.get("title") or identifier,
+            "rite_family": rite_family,
+            "browse_path": browse_path,
+            "start_year": event["start_year"],
+            "end_year": event["end_year"],
+            "date_label": event["label"],
+            "languages": sorted({unit.get("language", "und") for unit in payload.get("units", [])}),
+            "unit_count": len(payload.get("units", [])),
+            "parents": parent_ids,
+        })
+
+    unified_readme_bytes = _render_main_readme(
+        catalogue_payload=catalogue_payload,
+        git_repo=git_repo,
+        act_slices=pre_act_slice_summaries,
+        versions_info=versions_info,
+        reconstructions_info=reconstructions_info,
+        diff_pairs=[],
+        act_tool=act_tool,
+        skipped_text_sets=skipped_text_sets,
+    )
+
+    # Pass 1 fast-import: emit `main` (promulgated Roman Missal DAG), all act slices,
+    # reconstructions, version branches, lineage chains, and tags.
     _git(stage, "init", "--bare", "--template=", "--object-format=sha1", "--initial-branch=main")
+    # Disable local commit-graph writes because +10,000-year timestamps exceed Git's
+    # 34-bit commit-graph date ceiling (year 2514); matches `tools/act-history emit`.
+    _git(stage, "config", "gc.writeCommitGraph", "false")
     stream = bytearray()
     next_mark = 1
-    max_ts = EPOCH_BASE
+    max_ts = chronological_epoch(1, 1, 1)
 
     # --- 3a. Act-history slices ---
-    act_slice_summaries: list[tuple[str, dict, dict[str, str], dict[str, str]]] = []
     act_tags_created: list[str] = []
     act_branches_created: list[str] = []
     compat_branches_created: list[str] = []
@@ -1089,10 +1249,14 @@ def _build_into_stage(
             max_ts = max(max_ts, ts)
 
             raw_tree = states[act_id].tree()
-            # Replace root README.md with the honest published-repo README for this slice.
+            # Keep unified scholar's README byte-identical on every commit of `main`
+            # so individual missal promulgations show zero README diff noise.
             if "README.md" in raw_tree:
-                root_line = lines_map[act["line"]]
-                raw_tree["README.md"] = _render_published_act_readme(slice_data, root_line, act_tool)
+                if slice_id == main_slice_id and act["line"] == main_line_id:
+                    raw_tree["README.md"] = unified_readme_bytes.decode("utf-8")
+                else:
+                    root_line = lines_map[act["line"]]
+                    raw_tree["README.md"] = _render_published_act_readme(slice_data, root_line, act_tool)
             tree_bytes: dict[str, bytes] = {
                 path: body.encode("utf-8") for path, body in raw_tree.items()
             }
@@ -1103,7 +1267,6 @@ def _build_into_stage(
             next_mark += 1
             act_marks[act_id] = mark
             msg = _published_act_commit_message(act, kinds_used[act_id], acts, slice_id, act_tool).encode("utf-8")
-            # Commit to a temporary scratch ref or directly via per-act ref then reset heads below.
             _stream_commit(
                 stream,
                 ref=f"refs/tags/act/{slice_id}/{act_id}",
@@ -1125,6 +1288,11 @@ def _build_into_stage(
                 stream.extend(f"reset refs/heads/acts/{slice_id}/{ref_suffix}\nfrom :{act_marks[head_act_id]}\n\n".encode("utf-8"))
                 act_branches_created.append(f"acts/{slice_id}/{ref_suffix}")
 
+        # Point default branch `refs/heads/main` directly at the promulgated Roman Missal DAG tip.
+        if slice_id == main_slice_id and main_line_id in branch_tips:
+            main_tip_act_id = branch_tips[main_line_id]
+            stream.extend(f"reset refs/heads/main\nfrom :{act_marks[main_tip_act_id]}\n\n".encode("utf-8"))
+
         # Legacy compatibility aliases for `roman-holy-week`.
         if slice_id == "roman-holy-week":
             for compat_name in ("typica", "exempt-uses"):
@@ -1133,10 +1301,8 @@ def _build_into_stage(
                     stream.extend(f"reset refs/heads/{compat_name}\nfrom :{act_marks[head_act_id]}\n\n".encode("utf-8"))
                     compat_branches_created.append(compat_name)
 
-        act_slice_summaries.append((slice_id, slice_data, branch_tips, {k: str(v) for k, v in act_marks.items()}))
-
     # --- 3b. Bounded reconstruction branches (isolated roots for all text_sets) ---
-    reconstructions_info: list[dict] = []
+    commit_graph_warning_md = "\n## Commit-Graph & `git gc` Warning\n\n" + act_tool.readme_commit_graph().strip() + "\n"
     for row, payload, files in accepted:
         identifier = row["id"]
         recon_year = _reconstruction_year(payload)
@@ -1146,14 +1312,25 @@ def _build_into_stage(
         tree_bytes = dict(files)
         meta = json.loads(tree_bytes["reconstruction.json"])
         meta["git_timestamp"] = (
-            f"{TIMESTAMP_POLICY}: 2000-01-01 + 60s/historical-day (safe for git gc/commit-graph); "
-            "not a historical or review date"
+            f"{TIMESTAMP_POLICY}: historical year + {YEAR_SHIFT} (25 Gregorian 400-year cycles; "
+            "true year = displayed year - 10,000; set gc.writeCommitGraph=false before git gc)"
         )
         tree_bytes["reconstruction.json"] = eucharistic_history.json_bytes(meta)
+        recon_readme = tree_bytes["README.md"].decode("utf-8")
+        recon_readme = recon_readme.replace(
+            "The Git timestamp is a fixed synthetic value, not the target or extraction date.",
+            f"The Git timestamp follows `{TIMESTAMP_POLICY}` (historical year + {YEAR_SHIFT:,}; true year = displayed year - 10,000).",
+        ).replace(
+            "The Git timestamp is synthetic 2000-01-01, never the historical event date.",
+            f"The Git timestamp follows `{TIMESTAMP_POLICY}` (historical year + {YEAR_SHIFT:,}; true year = displayed year - 10,000).",
+        )
+        if "git config gc.writeCommitGraph false" not in recon_readme:
+            recon_readme = recon_readme.rstrip() + "\n" + commit_graph_warning_md
+        tree_bytes["README.md"] = recon_readme.encode("utf-8")
         tree_bytes["LICENSE"] = license_bytes
         tree_bytes["THIRD_PARTY.md"] = third_party_bytes
 
-        date_prefix = _year_prefix_from_text(payload.get("target_date") or payload.get("witness_date"))
+        date_prefix = _reconstruction_date_prefix(payload)
         title = payload.get("title") or identifier
         msg = (
             f"{date_prefix}  [reconstruction] {title}\n\n"
@@ -1163,7 +1340,8 @@ def _build_into_stage(
             f"Witness-date: {payload.get('witness_date') or 'not-a-single-witness'}\n"
             f"Reconstruction-review-date: {payload.get('reviewed_on') or 'unestablished'}\n"
             f"Timestamp-policy: {TIMESTAMP_POLICY}\n"
-            "Git-date-role: synthetic-chronological-epoch-not-historical-date\n"
+            f"Timestamp-shift: +{YEAR_SHIFT} years; git refuses a pre-1970 date\n"
+            "Git-date-role: historical-date-plus-10000-years\n"
             "Historical-act-claimed: no\n"
         ).encode("utf-8")
 
@@ -1179,19 +1357,12 @@ def _build_into_stage(
             parents=[],
             files=tree_bytes,
         )
-        reconstructions_info.append({
-            "id": identifier,
-            "title": title,
-            "unit_count": len(payload.get("units", [])),
-            "scope_status": (payload.get("scope") or {}).get("status", "bounded"),
-        })
 
     # --- 3c. Native-text version branches, witness tags, and lineage chains ---
     version_marks: dict[str, int] = {}
     version_ts: dict[str, int] = {}
-    versions_info: list[dict] = []
     editions_trees: dict[str, dict[str, bytes]] = {}
-    version_branch_meta = git_repo.get("version_branches", {})
+    versions_info_by_id = {v["id"]: v for v in versions_info}
 
     for row, payload, files, receipts in versions:
         identifier = row["id"]
@@ -1203,17 +1374,15 @@ def _build_into_stage(
         version_ts[identifier] = ts
         max_ts = max(max_ts, ts)
 
-        vmeta = version_branch_meta.get(identifier) or {}
-        rite_family = vmeta.get("rite_family") or eucharistic_history._classify_tradition(
-            {"id": identifier, "label": payload.get("title", identifier), "family": ""}
-        )["rite_family"]
-        browse_path = vmeta.get("browse_path") or f"editions/{rite_family}/{identifier}"
+        vinfo = versions_info_by_id[identifier]
+        rite_family = vinfo["rite_family"]
+        browse_path = vinfo["browse_path"]
 
         tree_bytes = dict(files)
         meta = json.loads(tree_bytes["reconstruction.json"])
         meta["git_timestamp"] = (
-            f"{TIMESTAMP_POLICY}: 2000-01-01 + 60s/historical-day (safe for git gc/commit-graph); "
-            "not the historical event date"
+            f"{TIMESTAMP_POLICY}: historical year + {YEAR_SHIFT} (25 Gregorian 400-year cycles; "
+            "true year = displayed year - 10,000; set gc.writeCommitGraph=false before git gc)"
         )
         meta["rite_family"] = rite_family
         tree_bytes["reconstruction.json"] = eucharistic_history.json_bytes(meta)
@@ -1221,10 +1390,12 @@ def _build_into_stage(
         readme_text = tree_bytes["README.md"].decode("utf-8")
         readme_text = readme_text.replace(
             "The Git timestamp is synthetic 2000-01-01, never the historical event date.",
-            f"The Git timestamp follows `{TIMESTAMP_POLICY}` (safe for `git gc`/commit-graph), never the raw historical event date.",
+            f"The Git timestamp follows `{TIMESTAMP_POLICY}` (historical year + {YEAR_SHIFT:,}; true year = displayed year - 10,000).",
         )
+        if "git config gc.writeCommitGraph false" not in readme_text:
+            readme_text = readme_text.rstrip() + "\n" + commit_graph_warning_md
         tree_bytes["README.md"] = readme_text.encode("utf-8")
-        # Save edition copy for `main:editions/<rite-family>/<id>/` BEFORE adding root LICENSE/THIRD_PARTY.md
+        # Save edition copy for `atlas:editions/<rite-family>/<id>/` BEFORE adding root LICENSE/THIRD_PARTY.md
         editions_trees[browse_path] = dict(tree_bytes)
 
         tree_bytes["LICENSE"] = license_bytes
@@ -1251,7 +1422,8 @@ def _build_into_stage(
             f"Historical-date-label: {event['label']}\n"
             f"{parent_trailers}"
             f"Timestamp-policy: {TIMESTAMP_POLICY}\n"
-            "Git-date-role: synthetic-chronological-epoch-not-historical-date\n"
+            f"Timestamp-shift: +{YEAR_SHIFT} years; git refuses a pre-1970 date\n"
+            "Git-date-role: historical-date-plus-10000-years\n"
             "Historical-act-claimed: no\n"
             "Text-inheritance: no\n"
         ).encode("utf-8")
@@ -1270,19 +1442,6 @@ def _build_into_stage(
             files=tree_bytes,
         )
         stream.extend(f"reset refs/tags/witness/{identifier}\nfrom :{mark}\n\n".encode("utf-8"))
-
-        versions_info.append({
-            "id": identifier,
-            "title": title,
-            "rite_family": rite_family,
-            "browse_path": browse_path,
-            "start_year": event["start_year"],
-            "end_year": event["end_year"],
-            "date_label": event["label"],
-            "languages": sorted({unit.get("language", "und") for unit in payload.get("units", [])}),
-            "unit_count": len(payload.get("units", [])),
-            "parents": parent_ids,
-        })
 
     # Emit `lineage/<chain-id>` branch tips for every verified multi-commit chain.
     lineage_branches = git_repo.get("lineage_branches", {})
@@ -1315,27 +1474,21 @@ def _build_into_stage(
                 "command": f"git diff --word-diff=color version/{a} version/{b} -- text/",
             })
 
-    # Read exact commit SHAs of every branch/tag emitted in Pass 1 so `atlas/manifest.json` pins them.
+    # Read exact commit SHAs of every branch/tag emitted in Pass 1 (including `main`)
+    # so `atlas:atlas/manifest.json` pins them deterministically.
     pass1_refs: dict[str, str] = {}
     for line in _git(stage, "for-each-ref", "--format=%(refname) %(objectname)").decode("utf-8").splitlines():
         if line.strip():
             refname, oid = line.split(" ", 1)
             pass1_refs[refname] = oid
 
-    # 4. Build `main` branch tree (README, LICENSE, THIRD_PARTY.md, atlas/*, editions/*).
-    main_files: dict[str, bytes] = {
+    main_commit_count = len([line for line in _git(stage, "rev-list", "refs/heads/main").decode("utf-8").splitlines() if line.strip()])
+
+    # 4. Build dedicated `atlas` branch tree (README, LICENSE, THIRD_PARTY.md, atlas/*, editions/*).
+    atlas_files: dict[str, bytes] = {
         "LICENSE": license_bytes,
         "THIRD_PARTY.md": third_party_bytes,
-        "README.md": _render_main_readme(
-            catalogue_payload=catalogue_payload,
-            git_repo=git_repo,
-            act_slices=act_slice_summaries,
-            versions_info=versions_info,
-            reconstructions_info=reconstructions_info,
-            diff_pairs=diff_pairs,
-            act_tool=act_tool,
-            skipped_text_sets=skipped_text_sets,
-        ),
+        "README.md": unified_readme_bytes,
     }
 
     # `atlas/stages/<dossier>.json`
@@ -1346,7 +1499,7 @@ def _build_into_stage(
             if dossier_path.is_file() and not dossier_path.is_symlink():
                 doc = json.loads(dossier_path.read_text(encoding="utf-8"))
                 rel_dest = f"atlas/stages/{dossier_path.name}"
-                main_files[rel_dest] = eucharistic_history.json_bytes(doc)
+                atlas_files[rel_dest] = eucharistic_history.json_bytes(doc)
                 stage_dossier_files.append(rel_dest)
 
     # `atlas/taxonomy.json`
@@ -1354,7 +1507,7 @@ def _build_into_stage(
         "schema": "triptych-acta-missalis-taxonomy/v1",
         **(catalogue_payload.get("tradition_taxonomy") or {}),
     }
-    main_files["atlas/taxonomy.json"] = eucharistic_history.json_bytes(taxonomy_payload)
+    atlas_files["atlas/taxonomy.json"] = eucharistic_history.json_bytes(taxonomy_payload)
 
     # `atlas/relationships.json`
     relationships_payload = {
@@ -1364,7 +1517,7 @@ def _build_into_stage(
         "relationships": catalogue_payload.get("relationships", []),
         "entities": catalogue_payload.get("relationship_entities", []),
     }
-    main_files["atlas/relationships.json"] = eucharistic_history.json_bytes(relationships_payload)
+    atlas_files["atlas/relationships.json"] = eucharistic_history.json_bytes(relationships_payload)
 
     # `atlas/comparisons.json`
     comparisons_payload = {
@@ -1373,7 +1526,7 @@ def _build_into_stage(
         "comparisons": catalogue_payload.get("comparisons", []),
         "git_comparisons": git_repo.get("stage_comparisons", {}),
     }
-    main_files["atlas/comparisons.json"] = eucharistic_history.json_bytes(comparisons_payload)
+    atlas_files["atlas/comparisons.json"] = eucharistic_history.json_bytes(comparisons_payload)
 
     # `atlas/manifest.json`
     stage_history = catalogue_payload.get("stage_history") or {}
@@ -1383,11 +1536,14 @@ def _build_into_stage(
             "slug": REPO_SLUG,
             "url": REPO_URL,
             "default_branch": DEFAULT_BRANCH,
+            "atlas_branch": ATLAS_BRANCH,
             "interactive_web_url": INTERACTIVE_WEB_URL,
             "canonical_site_url": CANONICAL_SITE_URL,
             "timestamp_policy": TIMESTAMP_POLICY,
+            "year_shift": YEAR_SHIFT,
         },
         "counts": {
+            "main_commits": main_commit_count,
             "traditions": len(stage_history.get("traditions", [])),
             "stages": len(stage_history.get("stages", [])),
             "stage_dossiers": len(stage_dossier_files),
@@ -1414,40 +1570,41 @@ def _build_into_stage(
         "refs": dict(sorted(pass1_refs.items())),
         "inputs": catalogue_payload.get("inputs", []),
     }
-    main_files["atlas/manifest.json"] = eucharistic_history.json_bytes(manifest_payload)
+    atlas_files["atlas/manifest.json"] = eucharistic_history.json_bytes(manifest_payload)
 
     # `editions/<rite-family>/<version-id>/...`
     for browse_prefix, tree_files in sorted(editions_trees.items()):
         for rel_path, body in sorted(tree_files.items()):
             full_path = f"{browse_prefix}/{rel_path}"
-            if full_path in main_files:
-                raise PublishRepoError(f"path collision on main branch: {full_path}")
-            main_files[full_path] = body
+            if full_path in atlas_files:
+                raise PublishRepoError(f"path collision on {ATLAS_BRANCH} branch: {full_path}")
+            atlas_files[full_path] = body
 
-    # Pass 2 fast-import: commit `refs/heads/main` and point `HEAD` to it.
-    main_ts = max_ts + EPOCH_STEP_SECONDS
-    main_msg = (
+    # Pass 2 fast-import: commit `refs/heads/atlas` and keep `HEAD` pointed at `refs/heads/main`.
+    atlas_ts = max_ts + 60
+    atlas_msg = (
         f"Atlas: unified Eucharistic history ({len(versions_info)} native editions, "
         f"{len(stage_history.get('stages', []))} stages, "
         f"{sum(len(sdata.get('acts', [])) for _, sdata, _, _, _ in loaded_slices)} act stations)\n\n"
         f"Record-kind: atlas-index\n"
         f"Repository: {REPO_SLUG}\n"
         f"Timestamp-policy: {TIMESTAMP_POLICY}\n"
-        "Git-date-role: synthetic-chronological-epoch-not-historical-date\n"
+        f"Timestamp-shift: +{YEAR_SHIFT} years; git refuses a pre-1970 date\n"
+        "Git-date-role: atlas-snapshot-after-latest-station\n"
     ).encode("utf-8")
-    main_stream = bytearray()
+    atlas_stream = bytearray()
     _stream_commit(
-        main_stream,
-        ref="refs/heads/main",
+        atlas_stream,
+        ref=f"refs/heads/{ATLAS_BRANCH}",
         mark=None,
         identity=ATLAS_IDENTITY,
-        timestamp=main_ts,
-        message=main_msg,
+        timestamp=atlas_ts,
+        message=atlas_msg,
         parents=[],
-        files=main_files,
+        files=atlas_files,
     )
-    main_stream.extend(b"done\n")
-    _git(stage, "fast-import", "--quiet", "--date-format=raw", input=bytes(main_stream))
+    atlas_stream.extend(b"done\n")
+    _git(stage, "fast-import", "--quiet", "--date-format=raw", input=bytes(atlas_stream))
     _git(stage, "symbolic-ref", "HEAD", "refs/heads/main")
 
     # 5. Mandatory integrity and zero-leak verification BEFORE installing.
@@ -1470,6 +1627,9 @@ def _build_into_stage(
         "schema": SCHEMA,
         "repository": REPO_SLUG,
         "head": final_head,
+        "atlas_branch": f"refs/heads/{ATLAS_BRANCH}",
+        "timestamp_policy": TIMESTAMP_POLICY,
+        "main_commits": main_commit_count,
         "ref_map_sha256": hashlib.sha256(final_refs_text.encode("utf-8")).hexdigest(),
         "branches": branch_count,
         "tags": tag_count,
@@ -1482,8 +1642,8 @@ def _build_into_stage(
         "lineage_branches": sorted(lineage_branches.keys()),
         "reconstruction_branches": len(reconstructions_info),
         "skipped_text_sets": skipped_text_sets,
-        "editions_on_main": len(editions_trees),
-        "stage_dossiers_on_main": len(stage_dossier_files),
+        "editions_on_atlas": len(editions_trees),
+        "stage_dossiers_on_atlas": len(stage_dossier_files),
         "leak_scan": leak_scan,
         "refs_text": final_refs_text,
     }

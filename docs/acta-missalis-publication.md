@@ -82,7 +82,7 @@ before touching the target output directory or pushing:
 4. **Post-Import Emitted-Blob Zero-Leak Scan:** Before staging is installed:
    - `LICENSE` and `THIRD_PARTY.md` must exist at the root of **every** branch tip.
    - Every emitted `text/` blob (across `version/*`, `reconstruction/*`, `lineage/*`, and
-     `main:editions/`) must match the exact SHA-256 of a `verify_adapter()`-cleared
+     `atlas:editions/`) must match the exact SHA-256 of a `verify_adapter()`-cleared
      public-domain unit and contain zero restricted publisher/ICEL/USCCB/CCD markers.
    - Every act-history liturgical unit carrying `[incipit withheld:` or `[text withheld:`
      must contain zero body text beneath the banner.
@@ -105,43 +105,59 @@ before touching the target output directory or pushing:
 
 Git and GitHub impose two constraints on historical commit timestamps:
 
-1. Raw pre-1970 timestamps fail `git fsck --strict` (`badDate`) and GitHub receive checks.
-2. Raw `+10,000`-year shifted timestamps (retained by single-slice local
-   `tools/act-history emit`, which sets local `gc.writeCommitGraph=false`) exceed Git's
-   34-bit commit-graph date ceiling (year 2514), causing `git gc` to write a wrapping
-   commit-graph that fails `git fsck --strict` and reverses `git rev-list --date-order`.
+1. Raw pre-1970 timestamps fail `git fsck --strict` (`badDate`), print empty in every
+   `git log` date format, and are rejected by GitHub's `receive.fsckObjects` checks.
+2. Shifted `+10,000`-year timestamps exceed Git's 34-bit commit-graph date ceiling
+   (year `2514`), causing a default `git gc` (which writes a commit-graph unless
+   `gc.writeCommitGraph=false`) to wrap timestamps in the commit-graph cache, fail
+   `git fsck --strict` with exit 16, and corrupt `git rev-list --date-order`.
 
-For `spincyc/acta-missalis`, `tools/act-history publish-repo` resolves both halves cleanly
-via **`synthetic-chronological-epoch-v1`**:
+Per the maintainer's dated decision recorded in `PROJECT-WORK.md` (2026-12-06),
+`spincyc/acta-missalis` uses **`year-shift-10000-v1`** (matching `guidance/time-machine.md`
+Rule 8 and local `tools/act-history emit`) rather than compressing dates into 2000–2006:
 
 ```text
-unix_seconds = 946684800 (2000-01-01T00:00:00Z) + 60 * (days_since_0001_01_01)
+unix_seconds = days_from_civil(year + 10000, month, day) * 86400 + 43200
 ```
 
-with monotonic `+1s` tie-breaking along same-day parent edges, and `main` stamped at
+with monotonic `+1s` tie-breaking along same-day parent edges, and `atlas` stamped at
 `max_commit_ts + 60`.
 
-- Every timestamp lands in `2000–2006 UTC` — well inside both 32-bit Unix time and Git's
-  34-bit commit-graph range.
-- Every commit subject begins with the **exact true historical date** (`1570-07-14  ...`,
-  `1481  [witness] ...`), backed by structured trailers (`Act-date:` / `Historical-date-*:`
-  / `Timestamp-policy: synthetic-chronological-epoch-v1`).
-- `--verify-gc` proves on every build that `git fsck --strict`,
-  `git -c gc.writeCommitGraph=true gc --prune=now`,
-  `git commit-graph write --reachable --changed-paths`, a second `git fsck --strict`, and
-  chronological `git rev-list --date-order` all succeed with exit 0.
+- Because `10,000 = 25 × 400` Gregorian cycles, every commit timestamp preserves exact
+  **month, day, leap day, and weekday**, and the true year is always `displayed_year - 10000`
+  (`1570-07-14` → `11570-07-14`, `1962-06-23` → `11962-06-23`, `1970-03-26` → `11970-03-26`).
+- Every commit subject also begins with the **exact true historical date**
+  (`1570-07-14  ...`, `1481  [witness] ...`), backed by structured trailers (`Act-date:` /
+  `Historical-date-*:` / `Timestamp-policy: year-shift-10000-v1` /
+  `Timestamp-shift: +10000 years; git refuses a pre-1970 date`).
+- Because `+10,000`-year timestamps exceed the 34-bit commit-graph ceiling (year `2514`),
+  `tools/act-history publish-repo` writes `gc.writeCommitGraph = false` into the emitted
+  bare repository config and embeds the full commit-graph warning and repair instructions
+  (`git config gc.writeCommitGraph false`; delete `objects/info/commit-graph*` if written)
+  in every emitted `README.md`.
+- `--verify-gc` proves on every build that `gc.writeCommitGraph` is `false`,
+  `git fsck --strict`, `git -c gc.writeCommitGraph=false gc --prune=now`, a second
+  `git fsck --strict` (confirming no commit-graph was written), and strict descending
+  chronological `git rev-list --date-order` on `main` and `acts/roman-holy-week/typica`
+  all succeed with exit 0.
 
 ---
 
 ## 5. Ref & Tree Architecture
 
-- **`refs/heads/main`** (`HEAD`): `README.md` (rite/region tables, branch index, verified
-  lineage chains, ready-to-run `git diff --word-diff=color` commands, interactive web
-  reader links), `LICENSE`, `THIRD_PARTY.md`, `atlas/` (`manifest.json`, `taxonomy.json`,
-  `relationships.json`, `comparisons.json`, `stages/*.json`), and browseable
+- **`refs/heads/main`** (`HEAD`): Promulgated Roman Missal act-history DAG (`latin-missal`
+  `typica` — 20 individual promulgated commits from `1562-09-17` Trent Session XXII through
+  `2008`, including the documented 1962 merge; exact alias `acts/latin-missal/typica`).
+  Carries the unified scholar's `README.md`, `LICENSE`, and `THIRD_PARTY.md` byte-identically
+  on every commit so per-act diffs stay purely liturgical.
+- **`refs/heads/atlas`**: Unified `README.md`, `LICENSE`, `THIRD_PARTY.md`, chronological
+  stage atlas (`atlas/manifest.json`, `atlas/taxonomy.json`, `atlas/relationships.json`,
+  `atlas/comparisons.json`, `atlas/stages/*.json`), and browseable
   `editions/<rite-family>/<version-id>/` copies of every checked native edition.
 - **`refs/heads/acts/latin-missal/*`** & **`refs/heads/acts/roman-holy-week/*`**: full
-  normative/printed act DAGs plus `refs/tags/act/<slice>/<act-id>`.
+  normative/printed act DAGs plus `refs/tags/act/<slice>/<act-id>`. Parallel traditions
+  (`usus-antiquior`, `exempt-uses`, `romana-curia`, local uses, order rites) stay on
+  parallel branches per `guidance/time-machine.md` Rule 2.
 - **`refs/heads/typica`** & **`refs/heads/exempt-uses`**: compatibility aliases pointing to
   `acts/roman-holy-week/{typica,exempt-uses}` so pre-existing links remain valid.
 - **`refs/heads/version/<id>`** & **`refs/tags/witness/<id>`**: independently collated
@@ -208,12 +224,12 @@ Fetch the published repository back into a fresh temporary bare clone (never int
 
 ```bash
 tmp="$(mktemp -d)"
-git clone --bare https://github.com/spincyc/acta-missalis.git "$tmp/verify.git"
+git -c fetch.writeCommitGraph=false clone --bare https://github.com/spincyc/acta-missalis.git "$tmp/verify.git"
+git -C "$tmp/verify.git" config gc.writeCommitGraph false
 git -C "$tmp/verify.git" fsck --strict
-git -C "$tmp/verify.git" -c gc.writeCommitGraph=true gc --prune=now
-git -C "$tmp/verify.git" commit-graph write --reachable
+git -C "$tmp/verify.git" -c gc.writeCommitGraph=false gc --prune=now
 git -C "$tmp/verify.git" fsck --strict
-git -C "$tmp/verify.git" rev-list --date-order --format=%s acts/roman-holy-week/typica | head -n 4
+git -C "$tmp/verify.git" rev-list --date-order --max-count=6 --format="%ai %s" main
 rm -rf "$tmp"
 ```
 
@@ -221,7 +237,8 @@ rm -rf "$tmp"
 
 `.github/workflows/publish-acta-missalis.yml` runs on manual `workflow_dispatch` only.
 With `publish=false` (the default), it performs the complete build, double-build
-determinism check, `git gc` + `commit-graph` + `fsck --strict` verification, and uploads
-the summary artifact without touching GitHub. Setting `publish=true` on `main` (with
-repository secret `ACTA_MISSALIS_PUSH_TOKEN` scoped strictly to `spincyc/acta-missalis`)
-force-replaces `spincyc/acta-missalis` and immediately verifies a fresh fetch-back clone.
+determinism check, `git gc` (`gc.writeCommitGraph=false`) + `fsck --strict` verification,
+and uploads the summary artifact without touching GitHub. Setting `publish=true` on `main`
+(with repository secret `ACTA_MISSALIS_PUSH_TOKEN` scoped strictly to
+`spincyc/acta-missalis`) force-replaces `spincyc/acta-missalis` and immediately verifies a
+fresh fetch-back clone.

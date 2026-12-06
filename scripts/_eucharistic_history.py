@@ -30,8 +30,9 @@ TAXONOMY_PATH = "src/sources/inventories/eucharistic-tradition-taxonomy-v1.toml"
 PUBLISHED_REPO_SLUG = "spincyc/acta-missalis"
 PUBLISHED_REPO_URL = "https://github.com/spincyc/acta-missalis"
 PUBLISHED_REPO_DEFAULT_BRANCH = "main"
+PUBLISHED_REPO_ATLAS_BRANCH = "atlas"
 PUBLISHED_ACT_BRANCHES = {
-    "latin-missal": "acts/latin-missal/typica",
+    "latin-missal": "main",
     "roman-holy-week": "acts/roman-holy-week/typica",
 }
 
@@ -293,7 +294,7 @@ def build_git_repository_metadata(
             "rite_family": rite_family,
             "browse_path": browse_path,
             "branch_url": f"{PUBLISHED_REPO_URL}/tree/version/{vid}",
-            "browse_url": f"{PUBLISHED_REPO_URL}/tree/{PUBLISHED_REPO_DEFAULT_BRANCH}/{browse_path}",
+            "browse_url": f"{PUBLISHED_REPO_URL}/tree/{PUBLISHED_REPO_ATLAS_BRANCH}/{browse_path}",
             "tag_url": f"{PUBLISHED_REPO_URL}/tree/witness/{vid}",
             "compare_from_parents": {
                 pid: f"{PUBLISHED_REPO_URL}/compare/version/{pid}...version/{vid}"
@@ -362,6 +363,7 @@ def build_git_repository_metadata(
         "slug": PUBLISHED_REPO_SLUG,
         "url": PUBLISHED_REPO_URL,
         "default_branch": PUBLISHED_REPO_DEFAULT_BRANCH,
+        "atlas_branch": PUBLISHED_REPO_ATLAS_BRANCH,
         "version_branches": version_branches,
         "reconstruction_branches": reconstruction_branches,
         "lineage_branches": lineage_branches,

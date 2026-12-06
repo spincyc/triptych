@@ -71,7 +71,7 @@ jobs:
       - name: Install source dependencies
         run: python -m pip install --disable-pip-version-check -r requirements-public-alpha.txt -r requirements-tools.txt
 
-      - name: Build, double-build determinism verify, GC/commit-graph & fsck verify
+      - name: Build, double-build determinism verify, GC (gc.writeCommitGraph=false) & fsck verify
         run: |
           set -euo pipefail
           mkdir -p build
@@ -86,11 +86,12 @@ jobs:
         run: |
           set -euo pipefail
           test "$(git -C "$OUT_REPO" symbolic-ref HEAD)" = "refs/heads/main"
+          test "$(git -C "$OUT_REPO" rev-list --count refs/heads/main)" -ge 20
           git -C "$OUT_REPO" fsck --strict
           git -C "$OUT_REPO" cat-file -e main:README.md
           git -C "$OUT_REPO" cat-file -e main:LICENSE
           git -C "$OUT_REPO" cat-file -e main:THIRD_PARTY.md
-          git -C "$OUT_REPO" cat-file -e main:atlas/manifest.json
+          git -C "$OUT_REPO" cat-file -e atlas:atlas/manifest.json
 
       - name: Upload build and verification summary
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
@@ -136,10 +137,24 @@ jobs:
           set -euo pipefail
           verify_dir="$RUNNER_TEMP/acta-missalis-fetchback.git"
           rm -rf "$verify_dir"
-          git clone --bare "https://github.com/${TARGET_REPO}.git" "$verify_dir"
+          git -c fetch.writeCommitGraph=false clone --bare "https://github.com/${TARGET_REPO}.git" "$verify_dir"
+          git -C "$verify_dir" config gc.writeCommitGraph false
           git -C "$verify_dir" fsck --strict
-          git -C "$verify_dir" -c gc.writeCommitGraph=true gc --prune=now
-          git -C "$verify_dir" commit-graph write --reachable
+          git -C "$verify_dir" -c gc.writeCommitGraph=false gc --prune=now
+          test ! -e "$verify_dir/objects/info/commit-graph"
+          test ! -e "$verify_dir/objects/info/commit-graphs"
           git -C "$verify_dir" fsck --strict
           test "$(git -C "$verify_dir" symbolic-ref HEAD)" = "refs/heads/main"
+          test "$(git -C "$verify_dir" rev-list --count refs/heads/main)" -ge 20
+          git -C "$verify_dir" cat-file -e atlas:atlas/manifest.json
+          git -C "$verify_dir" rev-list --date-order --max-count=6 --format="%ai %s" refs/heads/main
+          python - "$verify_dir" <<'PY'
+          import subprocess, sys
+          raw = subprocess.check_output(
+              ["git", "-C", sys.argv[1], "rev-list", "--date-order", "--format=%ct", "refs/heads/main"],
+              text=True,
+          ).splitlines()
+          stamps = [int(line) for idx, line in enumerate(raw) if idx % 2 == 1]
+          assert len(stamps) >= 20 and stamps == sorted(stamps, reverse=True), f"bad main date order: {stamps[:5]}"
+          PY
           rm -rf "$verify_dir"
