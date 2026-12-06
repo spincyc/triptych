@@ -234,8 +234,6 @@
     const fieldset = T.el('fieldset', 'ordinary-choice');
     fieldset.dataset.optionGroup = group.group;
     fieldset.appendChild(T.el('legend', null, group.name));
-    fieldset.appendChild(T.el('p', 'ordinary-choice-note',
-      'This source-defined choice belongs here in the liturgical sequence.'));
     const options = T.el('div', 'ordinary-choice-options');
     (group.options || []).forEach(function (option) {
       const label = T.el('label', 'ordinary-choice-option');

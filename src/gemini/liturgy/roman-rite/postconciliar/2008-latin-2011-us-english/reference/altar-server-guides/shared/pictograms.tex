@@ -1,0 +1,277 @@
+% Monochrome pure-TikZ liturgical pictogram system for the Postconciliar Roman Rite.
+% Encodes GIRM 274-275 accurately: TWO bow grades only (head bow & profound bow),
+% single genuflection, no solita oscula, plus dedicated Deacon handoff glyph.
+
+\tikzset{
+  pc picto/.style={line cap=round, line join=round, draw=black, line width=0.68pt},
+  pc picto thin/.style={line cap=round, line join=round, draw=black, line width=0.45pt},
+  pc picto box/.style={draw=black!55, rounded corners=1.6pt, fill=white, line width=0.4pt},
+}
+
+\newcommand{\PCPictoGlyph}[2][1.0]{%
+  \raisebox{-0.22\height}{\begin{tikzpicture}[scale=#1, baseline=(current bounding box.center)]
+    \path[use as bounding box] (-0.12,-0.08) rectangle (0.72,0.78);
+    #2
+  \end{tikzpicture}}%
+}
+
+% --- 1. POSTURES ---
+
+\newcommand{\PictoStand}[1][0.44]{%
+  \PCPictoGlyph[#1]{%
+    \fill[black] (0.30,0.66) circle (0.085);
+    \draw[pc picto] (0.30,0.56) -- (0.30,0.28);
+    \draw[pc picto] (0.30,0.48) -- (0.42,0.42) -- (0.48,0.49);
+    \draw[pc picto] (0.25,0.28) -- (0.25,0.02);
+    \draw[pc picto] (0.35,0.28) -- (0.35,0.02);
+    \draw[pc picto thin] (0.14,0.00) -- (0.46,0.00);
+  }%
+}
+
+\newcommand{\PictoKneel}[1][0.44]{%
+  \PCPictoGlyph[#1]{%
+    \fill[black] (0.24,0.58) circle (0.085);
+    \draw[pc picto] (0.24,0.48) -- (0.24,0.20) -- (0.44,0.04) -- (0.14,0.04);
+    \draw[pc picto] (0.24,0.41) -- (0.38,0.36) -- (0.44,0.42);
+    \draw[pc picto thin] (0.06,0.00) -- (0.56,0.00);
+  }%
+}
+
+\newcommand{\PictoSit}[1][0.44]{%
+  \PCPictoGlyph[#1]{%
+    \fill[black] (0.22,0.64) circle (0.085);
+    \draw[pc picto] (0.22,0.54) -- (0.22,0.28) -- (0.44,0.28) -- (0.44,0.03);
+    \draw[pc picto] (0.22,0.46) -- (0.37,0.34);
+    \draw[pc picto thin] (0.10,0.23) -- (0.36,0.23);
+    \draw[pc picto thin] (0.14,0.23) -- (0.14,0.02);
+    \draw[pc picto thin] (0.06,0.00) -- (0.56,0.00);
+  }%
+}
+
+\newcommand{\PictoWalk}[1][0.44]{%
+  \PCPictoGlyph[#1]{%
+    \fill[black] (0.30,0.66) circle (0.085);
+    \draw[pc picto] (0.30,0.56) -- (0.28,0.29);
+    \draw[pc picto] (0.29,0.48) -- (0.42,0.42) -- (0.47,0.48);
+    \draw[pc picto] (0.28,0.29) -- (0.17,0.03);
+    \draw[pc picto] (0.28,0.29) -- (0.43,0.03);
+    \draw[pc picto thin,-{Stealth[length=2.4pt]}] (0.47,0.16) -- (0.66,0.16);
+  }%
+}
+
+% --- 2. REVERENCES (GIRM 274-275: TWO BOW GRADES + SINGLE GENUFLECTION) ---
+
+% Bow of the head (GIRM 275a)
+\newcommand{\PictoBowHead}[1][0.44]{%
+  \PCPictoGlyph[#1]{%
+    \fill[black] (0.34,0.63) circle (0.085);
+    \draw[pc picto] (0.26,0.55) -- (0.26,0.03);
+    \draw[pc picto] (0.26,0.47) -- (0.38,0.42);
+    \draw[pc picto thin,-{Stealth[length=2.2pt]}] (0.44,0.72) arc (65:-10:0.17);
+    \draw[pc picto thin] (0.10,0.00) -- (0.48,0.00);
+  }%
+}
+
+% Profound bow of the body (GIRM 275b)
+\newcommand{\PictoBowDeep}[1][0.44]{%
+  \PCPictoGlyph[#1]{%
+    \fill[black] (0.54,0.44) circle (0.085);
+    \draw[pc picto] (0.20,0.03) -- (0.20,0.34) -- (0.45,0.41);
+    \draw[pc picto] (0.35,0.38) -- (0.42,0.23);
+    \draw[pc picto thin,-{Stealth[length=2.2pt]}] (0.44,0.72) arc (85:-15:0.26);
+    \draw[pc picto thin] (0.06,0.00) -- (0.58,0.00);
+  }%
+}
+
+% Single genuflection (GIRM 274)
+\newcommand{\PictoGenuflect}[1][0.44]{%
+  \PCPictoGlyph[#1]{%
+    \fill[black] (0.26,0.61) circle (0.085);
+    \draw[pc picto] (0.26,0.51) -- (0.26,0.24);
+    \draw[pc picto] (0.26,0.44) -- (0.39,0.39) -- (0.44,0.45);
+    \draw[pc picto] (0.26,0.24) -- (0.43,0.24) -- (0.43,0.03);
+    \draw[pc picto] (0.26,0.24) -- (0.21,0.04) -- (0.09,0.04);
+    \fill[black] (0.21,0.04) circle (0.035);
+    \draw[pc picto thin] (0.04,0.00) -- (0.58,0.00);
+  }%
+}
+
+% --- 3. MANUAL GESTURES ---
+
+\newcommand{\PictoHandsJoined}[1][0.44]{%
+  \PCPictoGlyph[#1]{%
+    \draw[pc picto] (0.22,0.08) -- (0.30,0.68) -- (0.38,0.08);
+    \draw[pc picto thin] (0.30,0.68) -- (0.30,0.18);
+    \draw[pc picto] (0.16,0.08) -- (0.44,0.08);
+  }%
+}
+
+\newcommand{\PictoCross}[1][0.44]{%
+  \PCPictoGlyph[#1]{%
+    \draw[pc picto, line width=1.1pt] (0.30,0.72) -- (0.30,0.05);
+    \draw[pc picto, line width=1.1pt] (0.08,0.50) -- (0.52,0.50);
+  }%
+}
+
+\newcommand{\PictoTripleCross}[1][0.44]{%
+  \PCPictoGlyph[#1]{%
+    \foreach \y in {0.64,0.38,0.12}{%
+      \draw[pc picto, line width=0.8pt] (0.30,\y+0.09) -- (0.30,\y-0.09);
+      \draw[pc picto, line width=0.8pt] (0.20,\y) -- (0.40,\y);
+    }%
+  }%
+}
+
+\newcommand{\PictoBreast}[1][0.44]{%
+  \PCPictoGlyph[#1]{%
+    \draw[pc picto] (0.12,0.66) -- (0.12,0.08);
+    \draw[pc picto] (0.56,0.37) -- (0.26,0.37);
+    \fill[black] (0.24,0.37) circle (0.065);
+    \draw[pc picto thin] (0.19,0.50) -- (0.15,0.56);
+    \draw[pc picto thin] (0.19,0.24) -- (0.15,0.18);
+    \draw[pc picto thin] (0.25,0.54) -- (0.25,0.62);
+    \draw[pc picto thin] (0.25,0.20) -- (0.25,0.12);
+  }%
+}
+
+% --- 4. OBJECTS, MINISTERS & CUES ---
+
+\newcommand{\PictoBell}[1][0.44]{%
+  \PCPictoGlyph[#1]{%
+    \draw[pc picto] (0.30,0.68) -- (0.30,0.58);
+    \draw[pc picto] (0.14,0.18) .. controls (0.16,0.50) and (0.22,0.58) .. (0.30,0.58)
+      .. controls (0.38,0.58) and (0.44,0.50) .. (0.46,0.18) -- cycle;
+    \fill[black] (0.30,0.12) circle (0.045);
+    \draw[pc picto thin] (0.06,0.42) arc (160:200:0.20);
+    \draw[pc picto thin] (0.54,0.42) arc (20:-20:0.20);
+  }%
+}
+
+\newcommand{\PictoBook}[1][0.44]{%
+  \PCPictoGlyph[#1]{%
+    \draw[pc picto] (0.06,0.16) -- (0.30,0.22) -- (0.54,0.16) -- (0.54,0.60) -- (0.30,0.66) -- (0.06,0.60) -- cycle;
+    \draw[pc picto thin] (0.30,0.22) -- (0.30,0.66);
+    \draw[pc picto thin,-{Stealth[length=2.2pt]}] (0.12,0.04) -- (0.50,0.04);
+  }%
+}
+
+\newcommand{\PictoCruets}[1][0.44]{%
+  \PCPictoGlyph[#1]{%
+    \draw[pc picto] (0.14,0.10) rectangle (0.26,0.44);
+    \draw[pc picto] (0.17,0.44) -- (0.17,0.60) -- (0.23,0.60) -- (0.23,0.44);
+    \draw[pc picto] (0.36,0.10) rectangle (0.48,0.44);
+    \draw[pc picto] (0.39,0.44) -- (0.39,0.60) -- (0.45,0.60) -- (0.45,0.44);
+    \draw[pc picto thin] (0.06,0.07) -- (0.56,0.07);
+  }%
+}
+
+\newcommand{\PictoLavabo}[1][0.44]{%
+  \PCPictoGlyph[#1]{%
+    \draw[pc picto] (0.08,0.28) .. controls (0.14,0.08) and (0.46,0.08) .. (0.52,0.28) -- cycle;
+    \fill[black] (0.30,0.58) circle (0.04);
+    \fill[black] (0.30,0.42) circle (0.04);
+    \draw[pc picto thin] (0.16,0.70) -- (0.44,0.70);
+  }%
+}
+
+\newcommand{\PictoPaten}[1][0.44]{%
+  \PCPictoGlyph[#1]{%
+    \draw[pc picto] (0.30,0.42) ellipse (0.22 and 0.08);
+    \draw[pc picto, line width=1.0pt] (0.52,0.42) -- (0.66,0.42);
+    \draw[pc picto thin] (0.10,0.22) -- (0.50,0.22);
+  }%
+}
+
+\newcommand{\PictoCrossCarry}[1][0.44]{%
+  \PCPictoGlyph[#1]{%
+    \draw[pc picto, line width=0.95pt] (0.30,0.74) -- (0.30,0.02);
+    \draw[pc picto, line width=0.95pt] (0.14,0.58) -- (0.46,0.58);
+  }%
+}
+
+\newcommand{\PictoCandle}[1][0.44]{%
+  \PCPictoGlyph[#1]{%
+    \draw[pc picto] (0.24,0.10) rectangle (0.36,0.54);
+    \draw[pc picto] (0.14,0.10) -- (0.46,0.10);
+    \fill[black] (0.30,0.68) .. controls (0.25,0.62) and (0.26,0.56) .. (0.30,0.56)
+      .. controls (0.34,0.56) and (0.35,0.62) .. (0.30,0.68);
+  }%
+}
+
+\newcommand{\PictoThurible}[1][0.44]{%
+  \PCPictoGlyph[#1]{%
+    \draw[pc picto thin] (0.30,0.72) -- (0.20,0.34);
+    \draw[pc picto thin] (0.30,0.72) -- (0.40,0.34);
+    \draw[pc picto thin] (0.30,0.72) -- (0.30,0.34);
+    \draw[pc picto] (0.17,0.34) .. controls (0.19,0.14) and (0.41,0.14) .. (0.43,0.34) -- cycle;
+    \draw[pc picto] (0.22,0.14) -- (0.38,0.14);
+    \draw[pc picto thin] (0.46,0.48) .. controls (0.52,0.54) and (0.46,0.60) .. (0.52,0.66);
+  }%
+}
+
+\newcommand{\PictoBoat}[1][0.44]{%
+  \PCPictoGlyph[#1]{%
+    \draw[pc picto] (0.08,0.44) .. controls (0.16,0.22) and (0.44,0.22) .. (0.52,0.44) -- cycle;
+    \draw[pc picto] (0.30,0.26) -- (0.30,0.12);
+    \draw[pc picto] (0.18,0.12) -- (0.42,0.12);
+    \draw[pc picto thin] (0.40,0.56) -- (0.56,0.68);
+  }%
+}
+
+\newcommand{\PictoHandoff}[1][0.44]{%
+  \PCPictoGlyph[#1]{%
+    \draw[pc picto,-{Stealth[length=2.4pt]}] (0.06,0.50) -- (0.54,0.50);
+    \draw[pc picto,-{Stealth[length=2.4pt]}] (0.54,0.24) -- (0.06,0.24);
+  }%
+}
+
+\newcommand{\PictoDeacon}[1][0.44]{%
+  \PCPictoGlyph[#1]{%
+    \draw[pc picto] (0.14,0.08) rectangle (0.46,0.66);
+    \draw[pc picto, line width=1.15pt] (0.16,0.64) -- (0.44,0.10);
+  }%
+}
+
+\newcommand{\PictoListen}[1][0.44]{%
+  \PCPictoGlyph[#1]{%
+    \fill[black] (0.16,0.38) circle (0.065);
+    \draw[pc picto thin] (0.27,0.52) arc (45:-45:0.20);
+    \draw[pc picto thin] (0.39,0.60) arc (48:-48:0.30);
+  }%
+}
+
+\newcommand{\PictoBadge}[2]{%
+  \mbox{\tikz[baseline=(b.base)]{\node[pc picto box, inner xsep=3.2pt, inner ysep=1.6pt] (b)
+    {\ensuremath{}#1\hspace{2.2pt}{\sffamily\bfseries\fontsize{7.2}{8}\selectfont #2}};}}%
+}
+
+\newcommand{\PictoStrip}[1]{%
+  \par\nopagebreak\vspace{0.18em}\noindent #1\par\vspace{0.16em}%
+}
+
+\newcommand{\TierBadge}[2]{%
+  \mbox{\tikz[baseline=(t.base)]{\node[draw=black, fill=black, text=white, rounded corners=1.4pt,
+    inner xsep=4pt, inner ysep=1.5pt, font=\sffamily\bfseries\fontsize{7.2}{8}\selectfont] (t)
+    {LEVEL #1\enspace\textperiodcentered\enspace #2};}}%
+}
+
+\newcommand{\RenderPCIconKey}{%
+  \begingroup
+  \renewcommand{\arraystretch}{1.24}%
+  \footnotesize
+  \begin{tabularx}{\linewidth}{@{}c>{\raggedright\arraybackslash}X c>{\raggedright\arraybackslash}X@{}}
+    \toprule
+    \textbf{Sign} & \textbf{Posture or Reverence (GIRM 274--275)} & \textbf{Sign} & \textbf{Gesture, Object, or Duty} \\
+    \midrule
+    \PictoStand[0.52] & \textbf{Stand:} upright, hands joined at chest. & \PictoHandsJoined[0.52] & \textbf{Hands joined:} palms flat together at chest. \\
+    \PictoKneel[0.52] & \textbf{Kneel:} upright (U.S. GIRM 43 Eucharistic Prayer). & \PictoCross[0.52] / \PictoTripleCross[0.52] & \textbf{Crosses:} Sign of the Cross; Gospel triple cross. \\
+    \PictoSit[0.52] & \textbf{Sit:} attentive on server bench, hands still. & \PictoBreast[0.52] & \textbf{Strike breast:} Confiteor (\emph{mea culpa}). \\
+    \PictoWalk[0.52] & \textbf{Process / move:} steady, reverent pace. & \PictoBook[0.52] & \textbf{Book service:} hold Missal steady at chair/altar. \\
+    \PictoBowHead[0.52] & \textbf{Head bow (275a):} Trinity, Jesus, Mary, Saint; or carrying cross/candles. & \PictoCruets[0.52] / \PictoLavabo[0.52] & \textbf{Gifts \& Lavabo:} cruets to altar; pitcher, bowl, towel. \\
+    \PictoBowDeep[0.52] & \textbf{Profound bow (275b):} deep waist bow to altar, Creed, incense. & \PictoBell[0.52] / \PictoPaten[0.52] & \textbf{Bell \& Paten:} optional custom bell (150); flat paten (RS 93). \\
+    \PictoGenuflect[0.52] & \textbf{Genuflect (274):} right knee to tabernacle at entry \& exit only. & \PictoCrossCarry[0.52] / \PictoCandle[0.52] & \textbf{Cross \& Candles:} level height; head bow only. \\
+    \PictoDeacon[0.52] & \textbf{Deacon duty (171--186):} server yields to Deacon. & \PictoThurible[0.52] / \PictoBoat[0.52] & \textbf{Incense (276--277):} $3\times 2$ major, $2\times 2$ saints, single around altar. \\
+    \bottomrule
+  \end{tabularx}%
+  \endgroup
+}

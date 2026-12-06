@@ -1,0 +1,19 @@
+schema = 1
+record_type = "document-type"
+id = "server-postconciliar-cue-cards-v1"
+description = """
+The printable six-up cue-card companions of the postconciliar sung and solemn
+altar-server guides (guidance/liturgy/postconciliar-server-training.md):
+Deck 1 ritual cue and gesture cards followed by Deck 2 form- and role-specific
+action cards, both drawn from the family's shared card sources with row-mirrored
+duplex backs and compact revision and rights notice below the final back grid.
+"""
+kinds = ["server-postconciliar-cards"]
+
+[editions.main]
+role = "canonical"
+template = "main.template.tex"
+entrypoint = "main.tex"
+fields = ["pdftitle", "pdfsubject", "edition-locale"]
+optional_regions = ["front"]
+options = { form = "sung-parish" }

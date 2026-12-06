@@ -607,8 +607,8 @@ EXAMPLES = {
         Example(
             "tools/act-history publish-repo --out .scratch/history-engine-expansion/example-acta-missalis",
             (
-                "wrote 160 commits on 112 branches and 108 tags to <repo>/.scratch/history-engine-expansion/example-acta-missalis",
-                "  lineages: mozarabic-benedictio-panis",
+                "wrote 180 commits on 137 branches and 118 tags to <repo>/.scratch/history-engine-expansion/example-acta-missalis",
+                "  lineages: armenian-badarak-anaphora, mozarabic-benedictio-panis, mozarabic-ordo-missae, roman-canon-missae, syriac-anaphora",
             ),
             note=(
                 "writes the unified bare repository for spincyc/acta-missalis under .scratch/;"
@@ -620,8 +620,8 @@ EXAMPLES = {
             " --source src/sources/inventories/catholic-eucharistic-history-v1.toml"
             " --out .scratch/history-engine-expansion/example-acta-missalis-explicit",
             (
-                "wrote 160 commits on 112 branches and 108 tags to <repo>/.scratch/history-engine-expansion/example-acta-missalis-explicit",
-                "  lineages: mozarabic-benedictio-panis",
+                "wrote 180 commits on 137 branches and 118 tags to <repo>/.scratch/history-engine-expansion/example-acta-missalis-explicit",
+                "  lineages: armenian-badarak-anaphora, mozarabic-benedictio-panis, mozarabic-ordo-missae, roman-canon-missae, syriac-anaphora",
             ),
             note="names the routing inventory explicitly and writes a separate disposable bare copy",
         ),
@@ -5108,7 +5108,7 @@ def render(payload: object, arguments: argparse.Namespace) -> int:
             print("  lineages: " + ", ".join(payload["lineage_branches"]))
         if payload.get("gc_verification"):
             gc = payload["gc_verification"]
-            print(f"  gc+commit-graph+fsck: {gc['fsck_after_commit_graph']} (pack {gc['pack_bytes']} bytes)")
+            print(f"  gc+fsck (gc.writeCommitGraph=false): {gc['fsck_after_gc']} (pack {gc['pack_bytes']} bytes)")
         if payload.get("determinism_verification"):
             det = payload["determinism_verification"]
             print(f"  determinism: verified across {det['builds_compared']} builds ({det['ref_map_sha256'][:16]})")
@@ -5252,7 +5252,7 @@ def main(argv: list[str] | None = None) -> int:
         if verb == "publish-repo":
             sub.add_argument("--out", type=Path, required=True, help="disposable bare repository; replace only this tool's marked output")
             sub.add_argument("--verify-determinism", action="store_true", help="run independent multi-environment builds and verify byte-identical ref-maps")
-            sub.add_argument("--verify-gc", action="store_true", help="verify fsck --strict, git gc, commit-graph write --reachable, and chronological --date-order")
+            sub.add_argument("--verify-gc", action="store_true", help="verify fsck --strict, git gc with gc.writeCommitGraph=false, and chronological --date-order")
             sub.add_argument("--push-url", type=str, help="derived remote URL or bare repo path to replace in full (requires --confirm-replace-derived-repo)")
             sub.add_argument("--confirm-replace-derived-repo", action="store_true", help="explicitly confirm full force-replacement of the derived target repository")
             sub.add_argument("--dry-run", action="store_true", help="with --push-url, preview the mirror push without mutating the target")

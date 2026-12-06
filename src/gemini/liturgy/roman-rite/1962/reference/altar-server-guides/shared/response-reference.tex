@@ -1,0 +1,549 @@
+% Single-owner canonical 1962 Roman Rite altar-server response bank,
+% six-lesson pronunciation & memorization course, voice map, broad IPA table,
+% and 24-card six-up duplex response deck (R01-R07, R08A-R08C, R09-R22).
+%
+% Every Latin wording is collated against tracked pre-1931 public-domain
+% witnesses (Cummiskey 1861, Mame 1922, Pustet 1862) and checked against the
+% 1962 Missale Romanum Ordo Missae passage records; 1962 orthographic i/ae
+% expansion is declared in research/response-inventory.md.
+
+\makeatletter
+\newcommand{\RegisterServerData}[6]{%
+  \expandafter\gdef\csname TLM@Latin@#1\endcsname{#2}%
+  \expandafter\gdef\csname TLM@Learner@#1\endcsname{#3}%
+  \expandafter\gdef\csname TLM@Sound@#1\endcsname{#4}%
+  \expandafter\gdef\csname TLM@IPA@#1\endcsname{#5}%
+  \expandafter\gdef\csname TLM@Meaning@#1\endcsname{#6}%
+}
+\newcommand{\serveranswer}[6]{%
+  \def\TLM@split##1 --- ##2\@nil{%
+    \expandafter\gdef\csname TLM@Title@##1\endcsname{##2}%
+    \RegisterServerData{##1}{#2}{#3}{#4}{#5}{#6}%
+  }%
+  \TLM@split #1\@nil
+}
+\newcommand{\DefineResponseVoice}[4]{%
+  \expandafter\gdef\csname TLM@VoiceLow@#1\endcsname{#2}%
+  \expandafter\gdef\csname TLM@VoiceMC@#1\endcsname{#3}%
+  \expandafter\gdef\csname TLM@VoiceSO@#1\endcsname{#4}%
+}
+\newcommand{\DefineResponseJob}[4]{%
+  \expandafter\gdef\csname TLM@JobLow@#1\endcsname{#2}%
+  \expandafter\gdef\csname TLM@JobMC@#1\endcsname{#3}%
+  \expandafter\gdef\csname TLM@JobSO@#1\endcsname{#4}%
+}
+\newcommand{\DefineResponseCue}[2]{%
+  \expandafter\gdef\csname TLM@Cue@#1\endcsname{#2}%
+}
+
+\newcommand{\ServerLatinData}[1]{\csname TLM@Latin@#1\endcsname}
+\newcommand{\ServerLearnerData}[1]{\csname TLM@Learner@#1\endcsname}
+\newcommand{\ServerSoundData}[1]{\csname TLM@Sound@#1\endcsname}
+\newcommand{\ServerIPAData}[1]{\csname TLM@IPA@#1\endcsname}
+\newcommand{\ServerMeaningData}[1]{\csname TLM@Meaning@#1\endcsname}
+\newcommand{\ServerTitleData}[1]{\csname TLM@Title@#1\endcsname}
+\newcommand{\ServerCueData}[1]{\csname TLM@Cue@#1\endcsname}
+\newcommand{\ServerFormJob}[1]{%
+  \ifLowMassGuide\csname TLM@JobLow@#1\endcsname
+  \else\ifMissaCantataGuide\csname TLM@JobMC@#1\endcsname
+  \else\csname TLM@JobSO@#1\endcsname\fi\fi
+}
+\newcommand{\ServerFormVoice}[1]{%
+  \ifLowMassGuide\csname TLM@VoiceLow@#1\endcsname
+  \else\ifMissaCantataGuide\csname TLM@VoiceMC@#1\endcsname
+  \else\csname TLM@VoiceSO@#1\endcsname\fi\fi
+}
+\makeatother
+
+% ==============================================================================
+% 1. CANONICAL 22-RESPONSE DATA BANK (A1-A22) + CONFITEOR STUDY CHUNKS (A8A-C)
+% ==============================================================================
+
+\serveranswer{A1 --- Ad Deum}
+  {Ad Deum, qui laetificat iuventutem meam.}
+  {Ad \ServerStress{De}-um, qui lae-\ServerStress{ti}-fi-cat iu-ven-\ServerStress{tu}-tem \ServerStress{me}-am.}
+  {ahd DEH-oom, kwee leh-TEE-fee-kaht yoo-vehn-TOO-tehm MEH-ahm.}
+  {/ad \textprimstress de.um kwi l\textepsilon \textprimstress ti.fi.kat ju.ven\textprimstress tu.tem \textprimstress me.am/}
+  {To God, who gives joy to my youth.}
+
+\serveranswer{A2 --- Quia tu es}
+  {Quia tu es, Deus, fortitudo mea: quare me repulisti, et quare tristis incedo, dum affligit me inimicus?}
+  {\ServerStress{Qui}-a tu es, \ServerStress{De}-us, for-ti-\ServerStress{tu}-do \ServerStress{me}-a: \ServerStress{qua}-re me re-pu-\ServerStress{li}-sti, et \ServerStress{qua}-re \ServerStress{tri}-stis in-\ServerStress{ce}-do, dum af-\ServerStress{fli}-git me i-ni-\ServerStress{mi}-cus?}
+  {KWEE-ah too ehs, DEH-oos, fohr-tee-TOO-doh MEH-ah: KWAH-reh meh reh-poo-LEE-stee, eht KWAH-reh TREE-stees een-CHEH-doh, doom ahf-FLEE-jeet meh ee-nee-MEE-koos?}
+  {/\textprimstress kwi.a tu es \textprimstress de.us for.ti\textprimstress tu.do \textprimstress me.a \textprimstress kwa.re me re.pu\textprimstress li.sti et \textprimstress kwa.re \textprimstress tri.stis in\textprimstress t\textesh e.do dum af\textprimstress fli.d\textyogh it me i.ni\textprimstress mi.kus/}
+  {For thou art God my strength: why hast thou cast me off, and why do I go sorrowful while the enemy afflicts me?}
+
+\serveranswer{A3 --- Et introibo}
+  {Et introibo ad altare Dei: ad Deum, qui laetificat iuventutem meam.}
+  {Et in-tro-\ServerStress{i}-bo ad al-\ServerStress{ta}-re \ServerStress{De}-i: ad \ServerStress{De}-um, qui lae-\ServerStress{ti}-fi-cat iu-ven-\ServerStress{tu}-tem \ServerStress{me}-am.}
+  {eht een-troh-EE-boh ahd ahl-TAH-reh DEH-ee: ahd DEH-oom, kwee leh-TEE-fee-kaht yoo-vehn-TOO-tehm MEH-ahm.}
+  {/et in.tro\textprimstress i.bo ad al\textprimstress ta.re \textprimstress de.i ad \textprimstress de.um kwi l\textepsilon \textprimstress ti.fi.kat ju.ven\textprimstress tu.tem \textprimstress me.am/}
+  {And I will go in to the altar of God: to God, who gives joy to my youth.}
+
+\serveranswer{A4 --- Spera in Deo}
+  {Spera in Deo, quoniam adhuc confitebor illi: salutare vultus mei, et Deus meus.}
+  {\ServerStress{Spe}-ra in \ServerStress{De}-o, \ServerStress{quo}-ni-am \ServerStress{ad}-huc con-fi-\ServerStress{te}-bor \ServerStress{il}-li: sa-lu-\ServerStress{ta}-re \ServerStress{vul}-tus \ServerStress{me}-i, et \ServerStress{De}-us \ServerStress{me}-us.}
+  {SPEH-rah een DEH-oh, KWOH-nee-ahm AHD-ook kohn-fee-TEH-bohr EEL-lee: sah-loo-TAH-reh VOOL-toos MEH-ee, eht DEH-oos MEH-oos.}
+  {/\textprimstress spe.ra in \textprimstress de.o \textprimstress kwo.ni.am \textprimstress a.duk kon.fi\textprimstress te.bor \textprimstress il.li sa.lu\textprimstress ta.re \textprimstress vul.tus \textprimstress me.i et \textprimstress de.us \textprimstress me.us/}
+  {Hope in God, for I will still give praise to him: the salvation of my countenance, and my God.}
+
+\serveranswer{A5 --- Sicut erat}
+  {Sicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.}
+  {\ServerStress{Si}-cut \ServerStress{e}-rat in prin-\ServerStress{ci}-pi-o, et nunc, et \ServerStress{sem}-per, et in \ServerStress{sae}-cu-la sae-cu-\ServerStress{lo}-rum. \ServerStress{A}-men.}
+  {SEE-koot EH-raht een preen-CHEE-pee-oh, eht noonk, eht SEHM-pehr, eht een SEH-koo-lah seh-koo-LOH-room. AH-mehn.}
+  {/\textprimstress si.kut \textprimstress e.rat in prin\textprimstress t\textesh i.pi.o et nunk et \textprimstress sem.per et in \textprimstress s\textepsilon .ku.la s\textepsilon .ku\textprimstress lo.rum \textprimstress a.men/}
+  {As it was in the beginning, is now, and ever shall be, world without end. Amen.}
+
+\serveranswer{A6 --- Qui fecit}
+  {Qui fecit caelum et terram.}
+  {Qui \ServerStress{fe}-cit \ServerStress{cae}-lum et \ServerStress{ter}-ram.}
+  {kwee FEH-cheet CHEH-loom eht TEHR-rahm.}
+  {/kwi \textprimstress fe.t\textesh it \textprimstress t\textesh \textepsilon .lum et \textprimstress ter.ram/}
+  {Who made heaven and earth.}
+
+\serveranswer{A7 --- Misereatur tui}
+  {Misereatur tui omnipotens Deus, et, dimissis peccatis tuis, perducat te ad vitam aeternam.}
+  {Mi-se-re-\ServerStress{a}-tur \ServerStress{tu}-i om-\ServerStress{ni}-po-tens \ServerStress{De}-us, et, di-\ServerStress{mis}-sis pec-\ServerStress{ca}-tis \ServerStress{tu}-is, per-\ServerStress{du}-cat te ad \ServerStress{vi}-tam ae-\ServerStress{ter}-nam.}
+  {mee-seh-reh-AH-toor TOO-ee ohm-NEE-poh-tehns DEH-oos, eht, dee-MEES-sees pehk-KAH-tees TOO-ees, pehr-DOO-kaht teh ahd VEE-tahm eh-TEHR-nahm.}
+  {/mi.se.re\textprimstress a.tur \textprimstress tu.i om\textprimstress ni.po.tens \textprimstress de.us et di\textprimstress mis.sis pek\textprimstress ka.tis \textprimstress tu.is per\textprimstress du.kat te ad \textprimstress vi.tam \textepsilon \textprimstress ter.nam/}
+  {May almighty God have mercy on thee, forgive thee thy sins, and bring thee to everlasting life.}
+
+\serveranswer{A8 --- Confiteor}
+  {Confiteor Deo omnipotenti, beatae Mariae semper Virgini, beato Michaeli Archangelo, beato Ioanni Baptistae, sanctis Apostolis Petro et Paulo, omnibus Sanctis, et tibi, Pater: quia peccavi nimis cogitatione, verbo et opere: mea culpa, mea culpa, mea maxima culpa. Ideo precor beatam Mariam semper Virginem, beatum Michaelem Archangelum, beatum Ioannem Baptistam, sanctos Apostolos Petrum et Paulum, omnes Sanctos, et te, Pater, orare pro me ad Dominum Deum nostrum.}
+  {Con-\ServerStress{fi}-te-or \ServerStress{De}-o om-ni-po-\ServerStress{ten}-ti, be-\ServerStress{a}-tae Ma-\ServerStress{ri}-ae \ServerStress{sem}-per \ServerStress{Vir}-gi-ni, be-\ServerStress{a}-to Mi-cha-\ServerStress{e}-li Ar-\ServerStress{chan}-ge-lo, be-\ServerStress{a}-to Io-\ServerStress{an}-ni Bap-\ServerStress{ti}-stae, \ServerStress{sanc}-tis A-\ServerStress{po}-sto-lis \ServerStress{Pe}-tro et \ServerStress{Pau}-lo, \ServerStress{om}-ni-bus \ServerStress{Sanc}-tis, et \ServerStress{ti}-bi, \ServerStress{Pa}-ter: \ServerStress{qui}-a pec-\ServerStress{ca}-vi \ServerStress{ni}-mis co-gi-ta-ti-\ServerStress{o}-ne, \ServerStress{ver}-bo et \ServerStress{o}-pe-re: \ServerStress{me}-a \ServerStress{cul}-pa, \ServerStress{me}-a \ServerStress{cul}-pa, \ServerStress{me}-a \ServerStress{ma}-xi-ma \ServerStress{cul}-pa. \ServerStress{I}-de-o \ServerStress{pre}-cor be-\ServerStress{a}-tam Ma-\ServerStress{ri}-am \ServerStress{sem}-per \ServerStress{Vir}-gi-nem, be-\ServerStress{a}-tum Mi-cha-\ServerStress{e}-lem Ar-\ServerStress{chan}-ge-lum, be-\ServerStress{a}-tum Io-\ServerStress{an}-nem Bap-\ServerStress{ti}-stam, \ServerStress{sanc}-tos A-\ServerStress{po}-sto-los \ServerStress{Pe}-trum et \ServerStress{Pau}-lum, \ServerStress{om}-nes \ServerStress{Sanc}-tos, et te, \ServerStress{Pa}-ter, o-\ServerStress{ra}-re pro me ad \ServerStress{Do}-mi-num \ServerStress{De}-um \ServerStress{no}-strum.}
+  {kohn-FEE-teh-ohr DEH-oh ohm-nee-poh-TEHN-tee, beh-AH-teh mah-REE-eh SEHM-pehr VEER-jee-nee, beh-AH-toh mee-kah-EH-lee ahr-KAHN-jeh-loh, beh-AH-toh yoh-AHN-nee bahp-TEE-steh, SAHNK-tees ah-POH-stoh-lees PEH-troh eht POW-loh, OHM-nee-boos SAHNK-tees, eht TEE-bee, PAH-tehr: KWEE-ah pehk-KAH-vee NEE-mees koh-jee-tah-tsee-OH-neh, VEHR-boh eht OH-peh-reh: MEH-ah KOOL-pah, MEH-ah KOOL-pah, MEH-ah MAHK-see-mah KOOL-pah. EE-deh-oh PREH-kohr beh-AH-tahm mah-REE-ahm SEHM-pehr VEER-jee-nehm, beh-AH-toom mee-kah-EH-lehm ahr-KAHN-jeh-loom, beh-AH-toom yoh-AHN-nehm bahp-TEE-stahm, SAHNK-tohs ah-POH-stoh-lohs PEH-troom eht POW-loom, OHM-nehs SAHNK-tohs, eht teh, PAH-tehr, oh-RAH-reh proh meh ahd DOH-mee-noom DEH-oom NOH-stroom.}
+  {/kon\textprimstress fi.te.or \textprimstress de.o om.ni.po\textprimstress ten.ti be\textprimstress a.t\textepsilon\ ma\textprimstress ri.\textepsilon\ \textprimstress sem.per \textprimstress vir.d\textyogh i.ni be\textprimstress a.to mi.ka\textprimstress e.li ar\textprimstress kan.d\textyogh e.lo be\textprimstress a.to jo\textprimstress an.ni bap\textprimstress ti.st\textepsilon\ \textprimstress sank.tis a\textprimstress po.sto.lis \textprimstress pe.tro et \textprimstress paw.lo \textprimstress om.ni.bus \textprimstress sank.tis et \textprimstress ti.bi \textprimstress pa.ter \textprimstress kwi.a pek\textprimstress ka.vi \textprimstress ni.mis ko.d\textyogh i.ta.tsi\textprimstress o.ne \textprimstress ver.bo et \textprimstress o.pe.re \textprimstress me.a \textprimstress kul.pa \textprimstress me.a \textprimstress kul.pa \textprimstress me.a \textprimstress mak.si.ma \textprimstress kul.pa \textprimstress i.de.o \textprimstress pre.kor be\textprimstress a.tam ma\textprimstress ri.am \textprimstress sem.per \textprimstress vir.d\textyogh i.nem be\textprimstress a.tum mi.ka\textprimstress e.lem ar\textprimstress kan.d\textyogh e.lum be\textprimstress a.tum jo\textprimstress an.nem bap\textprimstress ti.stam \textprimstress sank.tos a\textprimstress po.sto.los \textprimstress pe.trum et \textprimstress paw.lum \textprimstress om.nes \textprimstress sank.tos et te \textprimstress pa.ter o\textprimstress ra.re pro me ad \textprimstress do.mi.num \textprimstress de.um \textprimstress no.strum/}
+  {I confess to almighty God, to blessed Mary ever Virgin, to blessed Michael the Archangel, to blessed John the Baptist, to the holy Apostles Peter and Paul, to all the Saints, and to thee, Father, that I have sinned exceedingly in thought, word, and deed: through my fault, through my fault, through my most grievous fault. Therefore I beseech blessed Mary ever Virgin, blessed Michael the Archangel, blessed John the Baptist, the holy Apostles Peter and Paul, all the Saints, and thee, Father, to pray to the Lord our God for me.}
+
+% Confiteor three balanced pedagogical chunks (derived from A8 above)
+\newcommand{\AightOneLatin}{Confiteor Deo omnipotenti, beatae Mariae semper Virgini, beato Michaeli Archangelo, beato Ioanni Baptistae, sanctis Apostolis Petro et Paulo, omnibus Sanctis, et tibi, Pater:}
+\newcommand{\AightOneLearner}{Con-\ServerStress{fi}-te-or \ServerStress{De}-o om-ni-po-\ServerStress{ten}-ti, be-\ServerStress{a}-tae Ma-\ServerStress{ri}-ae \ServerStress{sem}-per \ServerStress{Vir}-gi-ni, be-\ServerStress{a}-to Mi-cha-\ServerStress{e}-li Ar-\ServerStress{chan}-ge-lo, be-\ServerStress{a}-to Io-\ServerStress{an}-ni Bap-\ServerStress{ti}-stae, \ServerStress{sanc}-tis A-\ServerStress{po}-sto-lis \ServerStress{Pe}-tro et \ServerStress{Pau}-lo, \ServerStress{om}-ni-bus \ServerStress{Sanc}-tis, et \ServerStress{ti}-bi, \ServerStress{Pa}-ter:}
+\newcommand{\AightOneSound}{kohn-FEE-teh-ohr DEH-oh ohm-nee-poh-TEHN-tee, beh-AH-teh mah-REE-eh SEHM-pehr VEER-jee-nee, beh-AH-toh mee-kah-EH-lee ahr-KAHN-jeh-loh, beh-AH-toh yoh-AHN-nee bahp-TEE-steh, SAHNK-tees ah-POH-stoh-lees PEH-troh eht POW-loh, OHM-nee-boos SAHNK-tees, eht TEE-bee, PAH-tehr.}
+\newcommand{\AightOneMeaning}{I confess to almighty God, to blessed Mary ever Virgin, to blessed Michael the Archangel, to blessed John the Baptist, to the holy Apostles Peter and Paul, to all the Saints, and to thee, Father:}
+
+\newcommand{\AightTwoLatin}{quia peccavi nimis cogitatione, verbo et opere: mea culpa, mea culpa, mea maxima culpa.}
+\newcommand{\AightTwoLearner}{\ServerStress{qui}-a pec-\ServerStress{ca}-vi \ServerStress{ni}-mis co-gi-ta-ti-\ServerStress{o}-ne, \ServerStress{ver}-bo et \ServerStress{o}-pe-re: \ServerStress{me}-a \ServerStress{cul}-pa, \ServerStress{me}-a \ServerStress{cul}-pa, \ServerStress{me}-a \ServerStress{ma}-xi-ma \ServerStress{cul}-pa.}
+\newcommand{\AightTwoSound}{KWEE-ah pehk-KAH-vee NEE-mees koh-jee-tah-tsee-OH-neh, VEHR-boh eht OH-peh-reh: MEH-ah KOOL-pah, MEH-ah KOOL-pah, MEH-ah MAHK-see-mah KOOL-pah.}
+\newcommand{\AightTwoMeaning}{that I have sinned exceedingly in thought, word, and deed: through my fault, through my fault, through my most grievous fault.}
+
+\newcommand{\AightThreeLatin}{Ideo precor beatam Mariam semper Virginem, beatum Michaelem Archangelum, beatum Ioannem Baptistam, sanctos Apostolos Petrum et Paulum, omnes Sanctos, et te, Pater, orare pro me ad Dominum Deum nostrum.}
+\newcommand{\AightThreeLearner}{\ServerStress{I}-de-o \ServerStress{pre}-cor be-\ServerStress{a}-tam Ma-\ServerStress{ri}-am \ServerStress{sem}-per \ServerStress{Vir}-gi-nem, be-\ServerStress{a}-tum Mi-cha-\ServerStress{e}-lem Ar-\ServerStress{chan}-ge-lum, be-\ServerStress{a}-tum Io-\ServerStress{an}-nem Bap-\ServerStress{ti}-stam, \ServerStress{sanc}-tos A-\ServerStress{po}-sto-los \ServerStress{Pe}-trum et \ServerStress{Pau}-lum, \ServerStress{om}-nes \ServerStress{Sanc}-tos, et te, \ServerStress{Pa}-ter, o-\ServerStress{ra}-re pro me ad \ServerStress{Do}-mi-num \ServerStress{De}-um \ServerStress{no}-strum.}
+\newcommand{\AightThreeSound}{EE-deh-oh PREH-kohr beh-AH-tahm mah-REE-ahm SEHM-pehr VEER-jee-nehm, beh-AH-toom mee-kah-EH-lehm ahr-KAHN-jeh-loom, beh-AH-toom yoh-AHN-nehm bahp-TEE-stahm, SAHNK-tohs ah-POH-stoh-lohs PEH-troom eht POW-loom, OHM-nehs SAHNK-tohs, eht teh, PAH-tehr, oh-RAH-reh proh meh ahd DOH-mee-noom DEH-oom NOH-stroom.}
+\newcommand{\AightThreeMeaning}{Therefore I beseech blessed Mary ever Virgin, blessed Michael the Archangel, blessed John the Baptist, the holy Apostles Peter and Paul, all the Saints, and thee, Father, to pray to the Lord our God for me.}
+
+\serveranswer{A9 --- Amen}
+  {Amen.}
+  {\ServerStress{A}-men.}
+  {AH-mehn.}
+  {/\textprimstress a.men/}
+  {So be it (truly).}
+
+\serveranswer{A10 --- Et plebs tua}
+  {Et plebs tua laetabitur in te.}
+  {Et plebs \ServerStress{tu}-a lae-\ServerStress{ta}-bi-tur in te.}
+  {eht plehbs TOO-ah leh-TAH-bee-toor een teh.}
+  {/et plebs \textprimstress tu.a l\textepsilon \textprimstress ta.bi.tur in te/}
+  {And thy people shall rejoice in thee.}
+
+\serveranswer{A11 --- Et salutare tuum}
+  {Et salutare tuum da nobis.}
+  {Et sa-lu-\ServerStress{ta}-re \ServerStress{tu}-um da \ServerStress{no}-bis.}
+  {eht sah-loo-TAH-reh TOO-oom dah NOH-bees.}
+  {/et sa.lu\textprimstress ta.re \textprimstress tu.um da \textprimstress no.bis/}
+  {And grant us thy salvation.}
+
+\serveranswer{A12 --- Et clamor meus}
+  {Et clamor meus ad te veniat.}
+  {Et \ServerStress{cla}-mor \ServerStress{me}-us ad te \ServerStress{ve}-ni-at.}
+  {eht KLAH-mohr MEH-oos ahd teh VEH-nee-aht.}
+  {/et \textprimstress kla.mor \textprimstress me.us ad te \textprimstress ve.ni.at/}
+  {And let my cry come unto thee.}
+
+\serveranswer{A13 --- Et cum spiritu tuo}
+  {Et cum spiritu tuo.}
+  {Et cum \ServerStress{spi}-ri-tu \ServerStress{tu}-o.}
+  {eht koom SPEE-ree-too TOO-oh.}
+  {/et kum \textprimstress spi.ri.tu \textprimstress tu.o/}
+  {And with thy spirit.}
+
+\serveranswer{A14 --- Kyrie and Christe}
+  {Kyrie, eleison. / Christe, eleison.}
+  {\ServerStress{Ky}-ri-e, e-\ServerStress{le}-i-son. / \ServerStress{Chri}-ste, e-\ServerStress{le}-i-son.}
+  {KEE-ree-eh eh-LEH-ee-sohn. / KREE-steh eh-LEH-ee-sohn.}
+  {/\textprimstress ki.ri.e e\textprimstress le.i.son \quad \textprimstress kri.ste e\textprimstress le.i.son/}
+  {Lord, have mercy. / Christ, have mercy.}
+
+\serveranswer{A15 --- Deo gratias (Epistle)}
+  {Deo gratias.}
+  {\ServerStress{De}-o \ServerStress{gra}-ti-as.}
+  {DEH-oh GRAH-tsee-ahs.}
+  {/\textprimstress de.o \textprimstress gra.tsi.as/}
+  {Thanks be to God.}
+
+\serveranswer{A16 --- Gloria tibi, Domine}
+  {Gloria tibi, Domine.}
+  {\ServerStress{Glo}-ri-a \ServerStress{ti}-bi, \ServerStress{Do}-mi-ne.}
+  {GLOH-ree-ah TEE-bee, DOH-mee-neh.}
+  {/\textprimstress glo.ri.a \textprimstress ti.bi \textprimstress do.mi.ne/}
+  {Glory be to thee, O Lord.}
+
+\serveranswer{A17 --- Laus tibi, Christe}
+  {Laus tibi, Christe.}
+  {Laus \ServerStress{ti}-bi, \ServerStress{Chri}-ste.}
+  {lows TEE-bee, KREE-steh.}
+  {/laws \textprimstress ti.bi \textprimstress kri.ste/}
+  {Praise be to thee, O Christ.}
+
+\serveranswer{A18 --- Suscipiat}
+  {Suscipiat Dominus sacrificium de manibus tuis ad laudem et gloriam nominis sui, ad utilitatem quoque nostram, totiusque Ecclesiae suae sanctae.}
+  {Su-\ServerStress{sci}-pi-at \ServerStress{Do}-mi-nus sa-cri-\ServerStress{fi}-ci-um de \ServerStress{ma}-ni-bus \ServerStress{tu}-is ad \ServerStress{lau}-dem et \ServerStress{glo}-ri-am \ServerStress{no}-mi-nis \ServerStress{su}-i, ad u-ti-li-\ServerStress{ta}-tem \ServerStress{quo}-que \ServerStress{no}-stram, to-ti-\ServerStress{us}-que Ec-\ServerStress{cle}-si-ae \ServerStress{su}-ae \ServerStress{sanc}-tae.}
+  {soo-SHEE-pee-aht DOH-mee-noos sah-kree-FEE-chee-oom deh MAH-nee-boos TOO-ees ahd LOW-dehm eht GLOH-ree-ahm NOH-mee-nees SOO-ee, ahd oo-tee-lee-TAH-tehm KWOH-kweh NOH-strahm, toh-tee-OOS-kweh ehk-KLEH-zee-eh SOO-eh SAHNK-teh.}
+  {/su\textprimstress \textesh i.pi.at \textprimstress do.mi.nus sa.kri\textprimstress fi.t\textesh i.um de \textprimstress ma.ni.bus \textprimstress tu.is ad \textprimstress law.dem et \textprimstress glo.ri.am \textprimstress no.mi.nis \textprimstress su.i ad u.ti.li\textprimstress ta.tem \textprimstress kwo.kwe \textprimstress no.stram to.ti\textprimstress us.kwe ek\textprimstress kle.zi.\textepsilon\ \textprimstress su.\textepsilon\ \textprimstress sank.t\textepsilon/}
+  {May the Lord receive the sacrifice from thy hands, to the praise and glory of his name, to our benefit also, and to that of all his holy Church.}
+
+\serveranswer{A19 --- Habemus ad Dominum}
+  {Habemus ad Dominum.}
+  {Ha-\ServerStress{be}-mus ad \ServerStress{Do}-mi-num.}
+  {ah-BEH-moos ahd DOH-mee-noom.}
+  {/a\textprimstress be.mus ad \textprimstress do.mi.num/}
+  {We have lifted them up to the Lord.}
+
+\serveranswer{A20 --- Dignum et iustum est}
+  {Dignum et iustum est.}
+  {\ServerStress{Di}-gnum et \ServerStress{iu}-stum est.}
+  {DEE-nyoom eht YOO-stoom ehst.}
+  {/\textprimstress di.\textltailn um et \textprimstress ju.stum est/}
+  {It is meet and just.}
+
+\serveranswer{A21 --- Sed libera nos a malo}
+  {Sed libera nos a malo.}
+  {Sed \ServerStress{li}-be-ra nos a \ServerStress{ma}-lo.}
+  {sehd LEE-beh-rah nohs ah MAH-loh.}
+  {/sed \textprimstress li.be.ra nos a \textprimstress ma.lo/}
+  {But deliver us from evil.}
+
+\serveranswer{A22 --- Deo gratias (Dismissal \& Last Gospel)}
+  {Deo gratias.}
+  {\ServerStress{De}-o \ServerStress{gra}-ti-as.}
+  {DEH-oh GRAH-tsee-ahs.}
+  {/\textprimstress de.o \textprimstress gra.tsi.as/}
+  {Thanks be to God.}
+
+% ==============================================================================
+% 2. VOICE, JOB, AND CUE TABLES (A1-A22) ACROSS ALL THREE 1962 MASS FORMS
+% ==============================================================================
+
+\DefineResponseCue{A1}{Introibo ad altare Dei.}
+\DefineResponseCue{A2}{Iudica me, Deus, et discerne causam meam de gente non sancta: ab homine iniquo et doloso erue me.}
+\DefineResponseCue{A3}{Emitte lucem tuam et veritatem tuam: ipsa me deduxerunt et adduxerunt in montem sanctum tuum, et in tabernacula tua.}
+\DefineResponseCue{A4}{Confitebor tibi in cithara, Deus, Deus meus: quare tristis es, anima mea, et quare conturbas me?}
+\DefineResponseCue{A5}{Gloria Patri, et Filio, et Spiritui Sancto.}
+\DefineResponseCue{A6}{Adiutorium nostrum in nomine Domini.}
+\DefineResponseCue{A7}{Confiteor Deo omnipotenti... orare pro me ad Dominum Deum nostrum.}
+\DefineResponseCue{A8}{Amen. (Priest's reply after servers' Misereatur tui)}
+\DefineResponseCue{A9}{Misereatur vestri... / Indulgentiam... / Per omnia saecula saeculorum. / Benedicat vos omnipotens Deus...}
+\DefineResponseCue{A10}{Deus, tu conversus vivificabis nos.}
+\DefineResponseCue{A11}{Ostende nobis, Domine, misericordiam tuam.}
+\DefineResponseCue{A12}{Domine, exaudi orationem meam.}
+\DefineResponseCue{A13}{Dominus vobiscum. / Pax Domini sit semper vobiscum.}
+\DefineResponseCue{A14}{Kyrie, eleison. (turns 1, 3, 7) / Christe, eleison. (turn 5)}
+\DefineResponseCue{A15}{End of Epistle (e.g., in Christo Iesu Domino nostro).}
+\DefineResponseCue{A16}{Sequentia sancti Evangelii secundum N. / Initium sancti Evangelii secundum Ioannem.}
+\DefineResponseCue{A17}{End of the Mass Gospel (e.g., in vitam aeternam).}
+\DefineResponseCue{A18}{Orate, fratres: ut meum ac vestrum sacrificium acceptabile fiat apud Deum Patrem omnipotentem.}
+\DefineResponseCue{A19}{Sursum corda.}
+\DefineResponseCue{A20}{Gratias agamus Domino Deo nostro.}
+\DefineResponseCue{A21}{Et ne nos inducas in tentationem.}
+\DefineResponseCue{A22}{Ite, Missa est. (or Benedicamus Domino.) / End of Last Gospel (plenum gratiae et veritatis).}
+
+\DefineResponseVoice{A1}{S (spoken)}{S (quiet spoken)}{SM (Deacon/Subdeacon quiet)}
+\DefineResponseVoice{A2}{S (spoken)}{S (quiet spoken)}{SM (Deacon/Subdeacon quiet)}
+\DefineResponseVoice{A3}{S (spoken)}{S (quiet spoken)}{SM (Deacon/Subdeacon quiet)}
+\DefineResponseVoice{A4}{S (spoken)}{S (quiet spoken)}{SM (Deacon/Subdeacon quiet)}
+\DefineResponseVoice{A5}{S (spoken)}{S (quiet spoken)}{SM (Deacon/Subdeacon quiet)}
+\DefineResponseVoice{A6}{S (spoken)}{S (quiet spoken)}{SM (Deacon/Subdeacon quiet)}
+\DefineResponseVoice{A7}{S (spoken)}{S (quiet spoken)}{SM (Deacon/Subdeacon quiet)}
+\DefineResponseVoice{A8}{S (spoken)}{S (quiet spoken)}{SM (Deacon/Subdeacon quiet)}
+\DefineResponseVoice{A9}{S (spoken)}{CH (sung) / S (quiet at foot; aloud at blessing)}{CH (sung) / SM (foot) / S (blessing)}
+\DefineResponseVoice{A10}{S (spoken)}{S (quiet spoken)}{SM (Deacon/Subdeacon quiet)}
+\DefineResponseVoice{A11}{S (spoken)}{S (quiet spoken)}{SM (Deacon/Subdeacon quiet)}
+\DefineResponseVoice{A12}{S (spoken)}{S (quiet spoken)}{SM (Deacon/Subdeacon quiet)}
+\DefineResponseVoice{A13}{S (spoken)}{CH (sung) / S (quiet at foot; aloud at Last Gospel)}{CH (sung) / SM (foot) / S (Last Gospel)}
+\DefineResponseVoice{A14}{S (spoken)}{CH (sung) / S (quiet spoken with priest)}{CH (sung) / SM (quiet spoken with priest)}
+\DefineResponseVoice{A15}{S (spoken)}{NR (none after chanted Epistle)}{NR (none after chanted Epistle)}
+\DefineResponseVoice{A16}{S (spoken)}{CH (sung at Gospel) / S (spoken at Last Gospel)}{CH (sung at Gospel) / S (spoken at Last Gospel)}
+\DefineResponseVoice{A17}{S (spoken)}{NR (none after chanted Gospel)}{NR (none after chanted Gospel)}
+\DefineResponseVoice{A18}{S (spoken)}{S (quiet spoken)}{SM (Deacon/Subdeacon quiet)}
+\DefineResponseVoice{A19}{S (spoken)}{CH (sung)}{CH (sung)}
+\DefineResponseVoice{A20}{S (spoken)}{CH (sung)}{CH (sung)}
+\DefineResponseVoice{A21}{S (spoken)}{CH (sung)}{CH (sung)}
+\DefineResponseVoice{A22}{S (spoken)}{CH (sung Dismissal) / S (spoken Last Gospel)}{CH (sung Dismissal) / S (spoken Last Gospel)}
+
+\DefineResponseJob{A1}{SAY ALOUD}{MC/Ac1/Ac2: SAY QUIETLY (while choir sings Introit)}{LISTEN — Deacon \& Subdeacon answer}
+\DefineResponseJob{A2}{SAY ALOUD (omit in Passiontide/Requiem)}{MC/Ac1/Ac2: SAY QUIETLY (omit in Passiontide/Requiem)}{LISTEN — Deacon \& Subdeacon answer}
+\DefineResponseJob{A3}{SAY ALOUD (omit in Passiontide/Requiem)}{MC/Ac1/Ac2: SAY QUIETLY}{LISTEN — Deacon \& Subdeacon answer}
+\DefineResponseJob{A4}{SAY ALOUD (omit in Passiontide/Requiem)}{MC/Ac1/Ac2: SAY QUIETLY}{LISTEN — Deacon \& Subdeacon answer}
+\DefineResponseJob{A5}{SAY ALOUD (omit in Passiontide/Requiem)}{MC/Ac1/Ac2: SAY QUIETLY}{LISTEN — Deacon \& Subdeacon answer}
+\DefineResponseJob{A6}{SAY ALOUD}{MC/Ac1/Ac2: SAY QUIETLY}{LISTEN — Deacon \& Subdeacon answer}
+\DefineResponseJob{A7}{SAY ALOUD}{MC/Ac1/Ac2: SAY QUIETLY}{LISTEN — Deacon \& Subdeacon answer}
+\DefineResponseJob{A8}{SAY ALOUD (bowed deeply)}{MC/Ac1/Ac2: SAY QUIETLY (bowed deeply)}{LISTEN — Deacon \& Subdeacon answer}
+\DefineResponseJob{A9}{SAY ALOUD (all 7 places)}{SAY QUIETLY at foot; SAY ALOUD at Final Blessing; CHOIR SINGS sung endings}{CHOIR SINGS sung endings; SAY ALOUD at Final Blessing}
+\DefineResponseJob{A10}{SAY ALOUD (moderate bow)}{MC/Ac1/Ac2: SAY QUIETLY (moderate bow)}{LISTEN — Deacon \& Subdeacon answer}
+\DefineResponseJob{A11}{SAY ALOUD (moderate bow)}{MC/Ac1/Ac2: SAY QUIETLY (moderate bow)}{LISTEN — Deacon \& Subdeacon answer}
+\DefineResponseJob{A12}{SAY ALOUD (moderate bow)}{MC/Ac1/Ac2: SAY QUIETLY (moderate bow)}{LISTEN — Deacon \& Subdeacon answer}
+\DefineResponseJob{A13}{SAY ALOUD (all 9 places)}{CHOIR SINGS sung greetings; SAY QUIETLY at foot; SAY ALOUD at Last Gospel}{CHOIR SINGS sung greetings; SAY ALOUD at Last Gospel}
+\DefineResponseJob{A14}{SAY ALOUD (turns 2, 4, 6, 8)}{SAY QUIETLY with priest at altar while choir sings}{LISTEN — Deacon/Subdeacon answer priest; choir sings}
+\DefineResponseJob{A15}{SAY ALOUD}{DO NOT SAY after chanted Epistle}{DO NOT SAY after chanted Epistle}
+\DefineResponseJob{A16}{SAY ALOUD (Mass \& Last Gospel)}{CHOIR SINGS Mass Gospel; SAY ALOUD at Last Gospel}{CHOIR SINGS Mass Gospel; SAY ALOUD at Last Gospel}
+\DefineResponseJob{A17}{SAY ALOUD}{DO NOT SAY after chanted Gospel}{DO NOT SAY after chanted Gospel}
+\DefineResponseJob{A18}{SAY ALOUD (de manibus tuis — no Amen)}{MC/Ac1/Ac2: SAY QUIETLY (de manibus tuis — no Amen)}{LISTEN — Deacon \& Subdeacon answer}
+\DefineResponseJob{A19}{SAY ALOUD}{CHOIR SINGS (sing only if choir/people join)}{CHOIR SINGS (sing only if choir/people join)}
+\DefineResponseJob{A20}{SAY ALOUD}{CHOIR SINGS (sing only if choir/people join)}{CHOIR SINGS (sing only if choir/people join)}
+\DefineResponseJob{A21}{SAY ALOUD (priest says Amen secretly)}{CHOIR SINGS (do not add Amen)}{CHOIR SINGS (do not add Amen)}
+\DefineResponseJob{A22}{SAY ALOUD (Dismissal \& Last Gospel)}{CHOIR SINGS Dismissal; SAY ALOUD at Last Gospel}{CHOIR SINGS Dismissal; SAY ALOUD at Last Gospel}
+
+% ==============================================================================
+% 3. RENDERED CONTENT FOR SUNG GUIDES (NON-CARDS-ONLY, NON-DATA-ONLY)
+% ==============================================================================
+\ifResponseDataOnlyGuide\else
+\ifCardsOnlyGuide\else
+
+\section{Response Bank, Pronunciation Course, and Voice Map}
+
+This appendix gathers every Latin response of the 1962 \emph{Ordo Missae} into
+one six-lesson study course, a Roman pronunciation guide, a form-specific voice
+map, and a trainer International Phonetic Alphabet (IPA) table. Every Latin
+response follows the 1962 typical edition of the \emph{Missale Romanum}
+(checked against pre-1931 public-domain editions).
+
+\subsection{Ecclesiastical Roman Pronunciation Key (1961 Liber Usualis Standard)}
+
+Use clean, pure vowels and crisp doubled consonants. Capital letters in the
+\textbf{Say it} line mark the stressed syllable.
+
+\begin{center}
+\footnotesize
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X l>{\raggedright\arraybackslash}X@{}}
+\toprule
+\textbf{Spelling} & \textbf{Roman Sound} & \textbf{Spelling} & \textbf{Roman Sound} \\
+\midrule
+\textbf{a / e / i / o / u} & \emph{ah / eh / ee / oh / oo} (never English glides) & \textbf{c, sc} before \emph{e, i, ae, oe} & \emph{ch} (\emph{caelum} = CHEH-loom), \emph{sh} (\emph{suscipiat} = soo-SHEE) \\
+\textbf{ae, oe} & pure \emph{eh} (\emph{sae-cu-la} = SEH-koo-lah) & \textbf{g, gn} & soft \emph{j} before \emph{e, i}; \emph{gn} = \emph{ny} (\emph{dignum} = DEE-nyoom) \\
+\textbf{au} & single glide \emph{ow} (\emph{laus} = lows) & \textbf{ti} + vowel & \emph{tsee} (\emph{gratias} = GRAH-tsee-ahs), except after \emph{s, t, x} \\
+\textbf{i} before vowel & consonant \emph{y} (\emph{iuventutem} = yoo-vehn-TOO-tehm) & \textbf{h / ch / doubled} & \emph{h} silent (\emph{Habemus} = ah-BEH-moos), except \emph{k} in \emph{mihi/nihil}; \emph{ch} = \emph{k}; hold doubled letters \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\newcommand{\PrintLessonRow}[1]{%
+  \textbf{#1} & \emph{\ServerCueData{#1}} & \textbf{\ServerLatinData{#1}}\newline
+  {\scriptsize\textbf{Syllables:} \ServerLearnerData{#1}}\newline
+  {\scriptsize\textbf{Say:} \SoundLine{\ServerSoundData{#1}}}\newline
+  {\scriptsize\textbf{Meaning:} \ServerMeaningData{#1}} &
+  {\scriptsize\sffamily \ServerFormJob{#1}} \\
+}
+
+\subsection{Six Ordered Response Lessons}
+\begingroup\footnotesize
+\renewcommand{\arraystretch}{1.22}
+\begin{longtable}{@{}p{0.055\linewidth}>{\raggedright\arraybackslash}p{0.21\linewidth}>{\raggedright\arraybackslash}p{0.51\linewidth}>{\raggedright\arraybackslash}p{0.185\linewidth}@{}}
+\toprule
+\textbf{ID} & \textbf{Cue} & \textbf{Canonical Latin, Syllables, Sound \& Meaning} & \textbf{This Form's Job} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{ID} & \textbf{Cue} & \textbf{Canonical Latin, Syllables, Sound \& Meaning} & \textbf{This Form's Job} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+\multicolumn{4}{@{}l}{\textbf{Lesson 1 --- Essential Short Replies (A9, A13, A15, A22)}} \\
+\PrintLessonRow{A9}
+\PrintLessonRow{A13}
+\PrintLessonRow{A15}
+\PrintLessonRow{A22}
+\midrule
+\multicolumn{4}{@{}l}{\textbf{Lesson 2 --- Gospel, Kyrie, and Versicles (A14, A16, A17, A6)}} \\
+\PrintLessonRow{A14}
+\PrintLessonRow{A16}
+\PrintLessonRow{A17}
+\PrintLessonRow{A6}
+\midrule
+\multicolumn{4}{@{}l}{\textbf{Lesson 3 --- Preface Dialogue and Lord's Prayer (A19, A20, A21, A5)}} \\
+\PrintLessonRow{A19}
+\PrintLessonRow{A20}
+\PrintLessonRow{A21}
+\PrintLessonRow{A5}
+\midrule
+\multicolumn{4}{@{}l}{\textbf{Lesson 4 --- Foot of the Altar Versicles and Psalm 42 (A1, A10, A11, A12)}} \\
+\PrintLessonRow{A1}
+\PrintLessonRow{A10}
+\PrintLessonRow{A11}
+\PrintLessonRow{A12}
+\midrule
+\multicolumn{4}{@{}l}{\textbf{Lesson 5 --- Psalm 42 Longer Verses and Misereatur (A2, A3, A4, A7)}} \\
+\PrintLessonRow{A2}
+\PrintLessonRow{A3}
+\PrintLessonRow{A4}
+\PrintLessonRow{A7}
+\midrule
+\multicolumn{4}{@{}l}{\textbf{Lesson 6 --- Confiteor and Suscipiat (A8, A18)}} \\
+\PrintLessonRow{A8}
+\PrintLessonRow{A18}
+\end{longtable}
+\endgroup
+
+\subsection{Mass-Order Voice Map (Low Mass, Missa Cantata, and Solemn Mass)}
+Do not turn a choir chant or a deacon's quiet reply into a lay server's automatic speech.
+\textbf{Voice key:} S = Servers \textperiodcentered\ CH = Choir/Schola \textperiodcentered\ SM = Sacred Ministers \textperiodcentered\ NR = No Response.
+
+\begingroup\footnotesize
+\renewcommand{\arraystretch}{1.15}
+\newcommand{\VoiceRow}[1]{#1 & \ServerTitleData{#1} & \csname TLM@VoiceLow@#1\endcsname & \csname TLM@VoiceMC@#1\endcsname & \csname TLM@VoiceSO@#1\endcsname \\}
+\begin{longtable}{@{}p{0.06\linewidth}>{\raggedright\arraybackslash}p{0.22\linewidth}>{\raggedright\arraybackslash}p{0.20\linewidth}>{\raggedright\arraybackslash}p{0.23\linewidth}>{\raggedright\arraybackslash}p{0.22\linewidth}@{}}
+\toprule
+\textbf{ID} & \textbf{Response} & \textbf{Low Mass} & \textbf{Missa Cantata} & \textbf{Solemn Mass} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{ID} & \textbf{Response} & \textbf{Low Mass} & \textbf{Missa Cantata} & \textbf{Solemn Mass} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+\VoiceRow{A1}\VoiceRow{A2}\VoiceRow{A3}\VoiceRow{A4}\VoiceRow{A5}\VoiceRow{A6}\VoiceRow{A7}\VoiceRow{A8}\VoiceRow{A9}\VoiceRow{A10}\VoiceRow{A11}
+\VoiceRow{A12}\VoiceRow{A13}\VoiceRow{A14}\VoiceRow{A15}\VoiceRow{A16}\VoiceRow{A17}\VoiceRow{A18}\VoiceRow{A19}\VoiceRow{A20}\VoiceRow{A21}\VoiceRow{A22}
+\end{longtable}
+\endgroup
+
+\subsection{Trainer Reference: Broad IPA Table and Printing Key for Cue Cards}
+\begingroup\footnotesize
+\renewcommand{\arraystretch}{1.15}
+\newcommand{\IPARow}[1]{#1 & \ServerTitleData{#1} & \BroadIPA{\ServerIPAData{#1}} \\}
+\begin{longtable}{@{}p{0.06\linewidth}>{\raggedright\arraybackslash}p{0.20\linewidth}>{\raggedright\arraybackslash}p{0.69\linewidth}@{}}
+\toprule
+\textbf{ID} & \textbf{Response} & \textbf{Broad Roman IPA (Study Aid)} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{ID} & \textbf{Response} & \textbf{Broad Roman IPA (Study Aid)} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+\IPARow{A1}\IPARow{A2}\IPARow{A3}\IPARow{A4}\IPARow{A5}\IPARow{A6}\IPARow{A7}\IPARow{A8}\IPARow{A9}\IPARow{A10}\IPARow{A11}
+\IPARow{A12}\IPARow{A13}\IPARow{A14}\IPARow{A15}\IPARow{A16}\IPARow{A17}\IPARow{A18}\IPARow{A19}\IPARow{A20}\IPARow{A21}\IPARow{A22}
+\end{longtable}
+\endgroup
+
+\textbf{Cue-card companion printing key.} The paired cards-only companion prints on
+US Letter portrait stock at \textbf{100\% actual size} (no fit-to-page scaling)
+with \textbf{two-sided, flip-on-long-edge} duplexing. Odd physical pages carry
+six fronts (two columns by three rows); even physical pages carry their
+row-mirrored backs. Deck~1 (pp.~1--8) holds the 24 integrated response cards in
+Lesson~1--6 study order (\texttt{R01}--\texttt{R07}, \texttt{R09}--\texttt{R21},
+with the three \emph{Confiteor} cards \texttt{R08A}--\texttt{R08C} and
+\texttt{R22} grouped together on Sheet~4 for Lesson~6); Deck~2
+(pp.~9--12) holds the 12 form action cards. Cut cleanly along the outer card
+borders. Rehearse under an adult trainer; never carry cards into the sanctuary
+during Mass.
+
+\fi
+\fi
+
+% ==============================================================================
+% 4. RENDERED 24-CARD SIX-UP DUPLEX RESPONSE DECK (CARDS-ONLY SUNG COMPANIONS)
+% ==============================================================================
+\ifResponseDataOnlyGuide\else
+\ifCardsOnlyGuide
+
+% Sheet 1 Front (Page 1, Odd) — Lesson 1 (R01-R04) + Lesson 2 start (R05-R06)
+\begin{flashgrid}
+\integratedresponsefront{R01}{Lesson 1 \textperiodcentered\ Essential Replies}{\SpokenCue{Per omnia saecula saeculorum. / Benedicat vos omnipotens Deus...}} &
+\integratedresponsefront{R02}{Lesson 1 \textperiodcentered\ Essential Replies}{\SpokenCue{Dominus vobiscum. / Pax Domini sit semper vobiscum.}} \\
+\integratedresponsefront{R03}{Lesson 1 \textperiodcentered\ Chanted Epistle Rule}{\SpokenCue{End of the Epistle (Low vs.\ Sung Mass).}} &
+\integratedresponsefront{R04}{Lesson 1 \textperiodcentered\ Dismissal \& Last Gospel}{\SpokenCue{Ite, Missa est. / End of Last Gospel (plenum gratiae et veritatis).}} \\
+\integratedresponsefront{R05}{Lesson 2 \textperiodcentered\ Kyrie \& Christe}{\SpokenCue{Kyrie, eleison. (turns 1, 3, 7) / Christe, eleison. (turn 5)}} &
+\integratedresponsefront{R06}{Lesson 2 \textperiodcentered\ Gospel Announcement}{\SpokenCue{Sequentia sancti Evangelii secundum N. / Initium sancti Evangelii...}} \\
+\end{flashgrid}
+\clearpage
+
+% Sheet 1 Back (Page 2, Even, Row-Mirrored: R02|R01, R04|R03, R06|R05)
+\begin{flashgrid}
+\integratedresponseback{R02}{\ServerLatinData{A13}}{\ServerLearnerData{A13}}{\ServerSoundData{A13}}{\ServerMeaningData{A13}}{\ServerFormJob{A13}} &
+\integratedresponseback{R01}{\ServerLatinData{A9}}{\ServerLearnerData{A9}}{\ServerSoundData{A9}}{\ServerMeaningData{A9}}{\ServerFormJob{A9}} \\
+\integratedresponseback{R04}{\ServerLatinData{A22}}{\ServerLearnerData{A22}}{\ServerSoundData{A22}}{\ServerMeaningData{A22}}{\ServerFormJob{A22}} &
+\integratedresponseback{R03}{\ServerLatinData{A15}}{\ServerLearnerData{A15}}{\ServerSoundData{A15}}{\ServerMeaningData{A15}}{\ServerFormJob{A15}} \\
+\integratedresponseback{R06}{\ServerLatinData{A16}}{\ServerLearnerData{A16}}{\ServerSoundData{A16}}{\ServerMeaningData{A16}}{\ServerFormJob{A16}} &
+\integratedresponseback{R05}{\ServerLatinData{A14}}{\ServerLearnerData{A14}}{\ServerSoundData{A14}}{\ServerMeaningData{A14}}{\ServerFormJob{A14}} \\
+\end{flashgrid}
+\clearpage
+
+% Sheet 2 Front (Page 3, Odd) — Lesson 2 end (R07, R09) + Lesson 3 (R10-R13)
+\begin{flashgrid}
+\integratedresponsefront{R07}{Lesson 2 \textperiodcentered\ Chanted Gospel Rule}{\SpokenCue{End of the Mass Gospel (Low vs.\ Sung Mass).}} &
+\integratedresponsefront{R09}{Lesson 2 \textperiodcentered\ Foot of the Altar}{\SpokenCue{Adiutorium nostrum in nomine Domini.}} \\
+\integratedresponsefront{R10}{Lesson 3 \textperiodcentered\ Preface Dialogue}{\SpokenCue{Sursum corda.}} &
+\integratedresponsefront{R11}{Lesson 3 \textperiodcentered\ Preface Dialogue}{\SpokenCue{Gratias agamus Domino Deo nostro.}} \\
+\integratedresponsefront{R12}{Lesson 3 \textperiodcentered\ Pater Noster}{\SpokenCue{Et ne nos inducas in tentationem.}} &
+\integratedresponsefront{R13}{Lesson 3 \textperiodcentered\ Psalm 42 Doxology}{\SpokenCue{Gloria Patri, et Filio, et Spiritui Sancto. (Omit Passiontide/Requiem.)}} \\
+\end{flashgrid}
+\clearpage
+
+% Sheet 2 Back (Page 4, Even, Row-Mirrored: R09|R07, R11|R10, R13|R12)
+\begin{flashgrid}
+\integratedresponseback{R09}{\ServerLatinData{A6}}{\ServerLearnerData{A6}}{\ServerSoundData{A6}}{\ServerMeaningData{A6}}{\ServerFormJob{A6}} &
+\integratedresponseback{R07}{\ServerLatinData{A17}}{\ServerLearnerData{A17}}{\ServerSoundData{A17}}{\ServerMeaningData{A17}}{\ServerFormJob{A17}} \\
+\integratedresponseback{R11}{\ServerLatinData{A20}}{\ServerLearnerData{A20}}{\ServerSoundData{A20}}{\ServerMeaningData{A20}}{\ServerFormJob{A20}} &
+\integratedresponseback{R10}{\ServerLatinData{A19}}{\ServerLearnerData{A19}}{\ServerSoundData{A19}}{\ServerMeaningData{A19}}{\ServerFormJob{A19}} \\
+\integratedresponseback{R13}{\ServerLatinData{A5}}{\ServerLearnerData{A5}}{\ServerSoundData{A5}}{\ServerMeaningData{A5}}{\ServerFormJob{A5}} &
+\integratedresponseback{R12}{\ServerLatinData{A21}}{\ServerLearnerData{A21}}{\ServerSoundData{A21}}{\ServerMeaningData{A21}}{\ServerFormJob{A21}} \\
+\end{flashgrid}
+\clearpage
+
+% Sheet 3 Front (Page 5, Odd) — Lesson 4 (R14-R17) + Lesson 5 start (R18-R19)
+\begin{flashgrid}
+\integratedresponsefront{R14}{Lesson 4 \textperiodcentered\ Foot of the Altar}{\SpokenCue{Introibo ad altare Dei.}} &
+\integratedresponsefront{R15}{Lesson 4 \textperiodcentered\ Foot Versicles (Bowed)}{\SpokenCue{Deus, tu conversus vivificabis nos.}} \\
+\integratedresponsefront{R16}{Lesson 4 \textperiodcentered\ Foot Versicles (Bowed)}{\SpokenCue{Ostende nobis, Domine, misericordiam tuam.}} &
+\integratedresponsefront{R17}{Lesson 4 \textperiodcentered\ Foot Versicles (Bowed)}{\SpokenCue{Domine, exaudi orationem meam.}} \\
+\integratedresponsefront{R18}{Lesson 5 \textperiodcentered\ Psalm 42 (Omit Passiontide/Requiem)}{\SpokenCue{Iudica me, Deus, et discerne causam meam de gente non sancta: ab homine iniquo et doloso erue me.}} &
+\integratedresponsefront{R19}{Lesson 5 \textperiodcentered\ Psalm 42 (Omit Passiontide/Requiem)}{\SpokenCue{Emitte lucem tuam et veritatem tuam: ipsa me deduxerunt et adduxerunt in montem sanctum tuum, et in tabernacula tua.}} \\
+\end{flashgrid}
+\clearpage
+
+% Sheet 3 Back (Page 6, Even, Row-Mirrored: R15|R14, R17|R16, R19|R18)
+\begin{flashgrid}
+\integratedresponseback{R15}{\ServerLatinData{A10}}{\ServerLearnerData{A10}}{\ServerSoundData{A10}}{\ServerMeaningData{A10}}{\ServerFormJob{A10}} &
+\integratedresponseback{R14}{\ServerLatinData{A1}}{\ServerLearnerData{A1}}{\ServerSoundData{A1}}{\ServerMeaningData{A1}}{\ServerFormJob{A1}} \\
+\integratedresponseback{R17}{\ServerLatinData{A12}}{\ServerLearnerData{A12}}{\ServerSoundData{A12}}{\ServerMeaningData{A12}}{\ServerFormJob{A12}} &
+\integratedresponseback{R16}{\ServerLatinData{A11}}{\ServerLearnerData{A11}}{\ServerSoundData{A11}}{\ServerMeaningData{A11}}{\ServerFormJob{A11}} \\
+\denseintegratedresponseback{R19}{\ServerLatinData{A3}}{\ServerLearnerData{A3}}{\ServerSoundData{A3}}{\ServerMeaningData{A3}}{\ServerFormJob{A3}} &
+\denseintegratedresponseback{R18}{\ServerLatinData{A2}}{\ServerLearnerData{A2}}{\ServerSoundData{A2}}{\ServerMeaningData{A2}}{\ServerFormJob{A2}} \\
+\end{flashgrid}
+\clearpage
+
+% Sheet 4 Front (Page 7, Odd) — Lesson 5 end (R20-R21) + Lesson 6 (R08A-C, R22)
+\begin{flashgrid}
+\integratedresponsefront{R20}{Lesson 5 \textperiodcentered\ Psalm 42 (Omit Passiontide/Requiem)}{\SpokenCue{Confitebor tibi in cithara, Deus, Deus meus: quare tristis es, anima mea, et quare conturbas me?}} &
+\integratedresponsefront{R21}{Lesson 5 \textperiodcentered\ After Priest's Confiteor}{\SpokenCue{...orare pro me ad Dominum Deum nostrum.}} \\
+\integratedresponsefront{R08A}{Lesson 6 \textperiodcentered\ Confiteor Part 1 (Bowed)}{\SpokenCue{Priest says Amen after servers' Misereatur tui.}} &
+\integratedresponsefront{R08B}{Lesson 6 \textperiodcentered\ Confiteor Part 2 (Strike Breast 3x)}{\SpokenCue{...omnibus Sanctis, et tibi, Pater:}} \\
+\integratedresponsefront{R08C}{Lesson 6 \textperiodcentered\ Confiteor Part 3 (Bowed)}{\SpokenCue{...mea culpa, mea culpa, mea maxima culpa.}} &
+\integratedresponsefront{R22}{Lesson 6 \textperiodcentered\ Offertory (De manibus tuis)}{\SpokenCue{Orate, fratres: ut meum ac vestrum sacrificium acceptabile fiat apud Deum Patrem omnipotentem.}} \\
+\end{flashgrid}
+\clearpage
+
+% Sheet 4 Back (Page 8, Even, Row-Mirrored: R21|R20, R08B|R08A, R22|R08C)
+\begin{flashgrid}
+\denseintegratedresponseback{R21}{\ServerLatinData{A7}}{\ServerLearnerData{A7}}{\ServerSoundData{A7}}{\ServerMeaningData{A7}}{\ServerFormJob{A7}} &
+\denseintegratedresponseback{R20}{\ServerLatinData{A4}}{\ServerLearnerData{A4}}{\ServerSoundData{A4}}{\ServerMeaningData{A4}}{\ServerFormJob{A4}} \\
+\denseintegratedresponseback{R08B}{\AightTwoLatin}{\AightTwoLearner}{\AightTwoSound}{\AightTwoMeaning}{Strike breast 3x. \ServerFormJob{A8}} &
+\denseintegratedresponseback{R08A}{\AightOneLatin}{\AightOneLearner}{\AightOneSound}{\AightOneMeaning}{Profound bow. \ServerFormJob{A8}} \\
+\denseintegratedresponseback{R22}{\ServerLatinData{A18}}{\ServerLearnerData{A18}}{\ServerSoundData{A18}}{\ServerMeaningData{A18}}{\ServerFormJob{A18}} &
+\denseintegratedresponseback{R08C}{\AightThreeLatin}{\AightThreeLearner}{\AightThreeSound}{\AightThreeMeaning}{Stay bowed through Misereatur vestri. \ServerFormJob{A8}} \\
+\end{flashgrid}
+\clearpage
+
+\fi
+\fi

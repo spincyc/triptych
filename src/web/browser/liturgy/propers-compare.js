@@ -372,9 +372,15 @@
       let witnesses = [];
       try { witnesses = heldWitnesses(input.runtime.structure, state, root.LiturgyReaderStateAdapters, input.T); } catch (_error) {}
       dimension.querySelector('[value="translation-witness"]').disabled = witnesses.length < 2;
+      const compactWitness = root.TriptychSourceChoiceControls && root.TriptychSourceChoiceControls.compactWitnessOptionLabel;
       [witness, peerWitness].forEach(function (control) {
         control.replaceChildren(new Option('Choose a translation witness', ''));
-        witnesses.forEach(function (row) { control.appendChild(new Option(row.label, row.id)); });
+        witnesses.forEach(function (row) {
+          const text = compactWitness ? compactWitness(row.label, row.id) : row.label;
+          const opt = new Option(text, row.id);
+          opt.title = row.label;
+          control.appendChild(opt);
+        });
       });
       const primaryWitness = witnesses.find(function (row) { return row.id === state.languages.translationWitness || (row.aliases || []).includes(state.languages.translationWitness); });
       witness.value = primaryWitness && primaryWitness.id || '';

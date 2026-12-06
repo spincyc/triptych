@@ -1,0 +1,23 @@
+schema = 1
+record_type = "document-type"
+id = "server-postconciliar-sung-guide-v1"
+description = """
+The sung and solemn altar-server guides of the postconciliar family
+(guidance/liturgy/postconciliar-server-training.md): Sung Parish Mass without a
+Deacon and Solemn Mass with a Deacon. The type owns the preamble, pictograms,
+form flag, PDF metadata, form diagrams, title block, opening orientation,
+standalone role sheets, appendices (chronological ceremony, cue bank, scope and
+references), and derived revision stamp.
+"""
+kinds = ["server-postconciliar-sung"]
+
+[editions.main]
+role = "canonical"
+template = "main.template.tex"
+entrypoint = "main.tex"
+fields = ["pdftitle", "pdfsubject", "edition-locale", "title", "subtitle",
+          "audience-line", "form-statement", "boundary-statement",
+          "roster-statement", "safety-statement", "ceremonial-references"]
+regions = ["opening"]
+optional_regions = ["preamble", "title-overlay", "before-apparatus"]
+options = { form = "sung-parish" }

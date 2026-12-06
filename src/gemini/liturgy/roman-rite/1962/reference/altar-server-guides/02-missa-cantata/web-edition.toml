@@ -1,0 +1,9 @@
+schema = 1
+record_type = "web-edition"
+document = "liturgy/roman-rite/1962/reference/altar-server-guides/02-missa-cantata"
+
+eligibility = "ineligible"
+basis = "pagination-dependent"
+blocking_constructs = ["tikzpicture", "multicols"]
+rationale = "This sung training guide depends on print-fitted standalone role sheets, TikZ sanctuary floor plans, graphite scene plates with vector callouts, and synchronized rehearsal tables whose pagination governs sanctuary practice."
+reviewed = "2026-12-06"

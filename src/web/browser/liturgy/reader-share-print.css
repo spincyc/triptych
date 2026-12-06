@@ -147,14 +147,29 @@
   width: min(calc(100% - 2.5rem), 39.75rem);
   margin: 0 auto 0.6rem;
 }
+.reader-instrument .reader-coverage .reader-text-display-context {
+  width: auto;
+  margin: 0.45rem 0 0;
+  font-size: 0.78rem;
+}
 .reader-instrument .reader-text-display-control {
   display: flex;
   align-items: center;
-  gap: 0.6rem;
-  min-height: 44px;
-  font: 500 0.9rem/1.45 var(--instrument-sans);
+  gap: 0.5rem;
+  min-height: 2.25rem;
+  font: 500 0.84rem/1.4 var(--instrument-sans);
+  cursor: pointer;
 }
-.reader-instrument .reader-text-display-control input { flex: none; }
+.reader-instrument .reader-text-display-control input {
+  flex: none;
+  width: 1rem;
+  height: 1rem;
+  margin: 0;
+  accent-color: var(--instrument-accent);
+}
+@media (pointer: coarse) {
+  .reader-instrument .reader-text-display-control { min-height: 44px; }
+}
 .reader-instrument .text-side-body { margin: 0; padding: 0; border: 0; }
 .reader-instrument .reader-document .text-side .composed:has(> .speaker-tag.is-opening-cue) {
   padding-inline-start: 2.25rem;
@@ -341,14 +356,22 @@
 
 .reader-instrument .source-local-actor-controls { margin: 0 0 0.75rem; }
 .reader-instrument .source-local-actor-controls button {
-  min-height: 44px;
-  padding: 0.45rem 0.7rem;
+  min-height: 2.25rem;
+  padding: 0.35rem 0.7rem;
   border: 1px solid var(--instrument-control-line);
-  border-radius: 0.35rem;
+  border-radius: 0.25rem;
   background: var(--instrument-paper);
   color: var(--instrument-ink);
-  font: 500 0.82rem/1.4 var(--instrument-sans);
+  font: 500 0.8rem/1.35 var(--instrument-sans);
   cursor: pointer;
+}
+.reader-instrument .source-local-actor-controls button:hover {
+  border-color: var(--instrument-accent);
+  background: var(--instrument-accent-soft);
+  color: var(--instrument-accent);
+}
+@media (pointer: coarse) {
+  .reader-instrument .source-local-actor-controls button { min-height: 44px; }
 }
 /* These source-owned turns use the existing cue vocabulary within a Proper. */
 .reader-instrument .reader-document .source-local-actor-turn {

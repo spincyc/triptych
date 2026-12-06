@@ -1710,7 +1710,7 @@
       if (proper && proper.dataset.semanticEventId) {
         choice.dataset.witnessFirstEvent = proper.dataset.semanticEventId;
       }
-      documentFragment.prepend(choice);
+      documentFragment.prepend(choice.closest('.translation-witness-disclosure') || choice);
     }
 
     window.TriptychSourceChoiceControls.attachPartialReading(T, documentFragment, contents, result, mass,
@@ -2389,8 +2389,6 @@
     fieldset.dataset.optionGroup = group.group;
     fieldset.dataset.optionBranch = prefix || '';
     fieldset.appendChild(T.el('legend', null, group.name));
-    fieldset.appendChild(T.el('p', 'ordinary-choice-note',
-      'This source-defined choice belongs here in the liturgical sequence.'));
     const options = T.el('div', 'ordinary-choice-options');
     let selectedApplicability = null;
     (group.options || []).forEach(function (option) {

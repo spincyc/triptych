@@ -1110,11 +1110,15 @@ liturgy-history`, and `spincyc/acta-missalis`, the extraction-of-named-files
 sole admissible transfer rule, and the verbatim quotation from
 `src/sources/inventories/lt-hist-rights-audit-v1.toml`. In addition, the
 unified publisher (`scripts/_parallel_mass_repo.py`) emits `HEAD -> main`
-with a full scholar's README and uses `synthetic-chronological-epoch-v1`
-timestamps (`2000-01-01 + 60s/historical-day`), resolving both the 34-bit
-commit-graph `gc` overflow hazard and the default-branch landing question for
-`spincyc/acta-missalis` while preserving single-slice `tools/act-history emit`
-unchanged for local tracer work.
+directly on the promulgated Roman Missal `typica` act-history DAG (20 individual
+promulgation commits, 1562-2008, carrying the unified scholar's README
+identically on every commit so diffs stay purely liturgical), places the
+chronological stage atlas and browseable editions on `refs/heads/atlas`, and —
+per the maintainer's dated 2026-12-06 ruling recorded in `PROJECT-WORK.md` —
+uses `+10,000`-year shifted timestamps (`year-shift-10000-v1`, matching
+`guidance/time-machine.md` Rule 8 and single-slice `tools/act-history emit`)
+with `gc.writeCommitGraph=false` set locally and the 34-bit commit-graph hazard
+(year 2514 ceiling) stated explicitly on every emitted README.
 """
 
 # --- Open questions -----------------------------------------------------------

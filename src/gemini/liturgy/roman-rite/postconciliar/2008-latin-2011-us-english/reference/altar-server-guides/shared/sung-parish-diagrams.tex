@@ -1,0 +1,113 @@
+% Postconciliar Sung Parish Mass (without a Deacon) monochrome graphite plates
+% + architectural bird's-eye sanctuary floor plan.
+
+\newcommand{\SPKeyNum}[1]{%
+  \tikz[baseline=(n.base)]\node[draw=black,fill=black,text=white,rounded corners=1pt,
+    inner xsep=2.2pt,inner ysep=0.8pt,font=\sffamily\bfseries\fontsize{6.6}{7.4}\selectfont] (n) {#1};%
+}
+
+\tikzset{
+  sp pin/.style={draw=black, fill=black, text=white, rounded corners=1.2pt,
+    inner xsep=2.4pt, inner ysep=1.0pt, font=\sffamily\bfseries\fontsize{6.8}{7.4}\selectfont},
+  sp caption/.style={anchor=north, text width=0.96\linewidth, align=center,
+    font=\sffamily\fontsize{7.4}{9.4}\selectfont, inner sep=1pt,
+    execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000\relax}},
+  sp plan wall/.style={draw=black, line width=1.05pt},
+  sp plan line/.style={draw=black!75, line width=0.55pt},
+  sp plan route/.style={draw=black, line width=0.9pt, -{Stealth[length=2.1mm]}},
+  sp plan dash/.style={draw=black!80, line width=0.75pt, densely dashed, -{Stealth[length=1.9mm]}},
+  sp actor/.style={draw=black, fill=black, text=white, rounded corners=1.4pt, inner xsep=2.6pt,
+    inner ysep=1.1pt, font=\sffamily\bfseries\fontsize{6.6}{7.2}\selectfont},
+  sp clergy/.style={draw=black, fill=white, rounded corners=1.4pt, line width=0.8pt,
+    inner xsep=2.8pt, inner ysep=1.1pt, font=\sffamily\bfseries\fontsize{6.6}{7.2}\selectfont},
+}
+
+\newcommand{\SPSanctuaryDiagram}{%
+  \begin{center}
+  \begin{tikzpicture}
+    \node[inner sep=0pt] (art) {\includegraphics[height=4.8cm]{liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/shared/artwork/graphite/pc-01-sanctuary-elevation.png}};
+    \node[sp pin] at ($(art.south west)!0.13!(art.south east)+(0,1.2mm)$) {1};
+    \node[sp pin] at ($(art.south west)!0.48!(art.south east)+(0,1.2mm)$) {2};
+    \node[sp pin] at ($(art.south west)!0.76!(art.south east)+(0,1.2mm)$) {3};
+    \node[sp pin] at ($(art.south west)!0.91!(art.south east)+(0,1.2mm)$) {4};
+    \node[sp caption] at ($(art.south)+(0,-1.8mm)$) {%
+      \SPKeyNum{1}\ Ambo (Word) \enspace\textperiodcentered\enspace
+      \SPKeyNum{2}\ Freestanding Altar \enspace\textperiodcentered\enspace
+      \SPKeyNum{3}\ Presidential Chair \enspace\textperiodcentered\enspace
+      \SPKeyNum{4}\ Credence Table};
+  \end{tikzpicture}
+  \end{center}
+}
+
+\newcommand{\SPGospelAmboDiagram}{%
+  \begin{center}
+  \begin{tikzpicture}
+    \node[inner sep=0pt] (art) {\includegraphics[height=4.8cm]{liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/shared/artwork/graphite/pc-05-gospel-ambo.png}};
+    \node[sp pin] at ($(art.south west)!0.27!(art.south east)+(0,1.2mm)$) {1};
+    \node[sp pin] at ($(art.south west)!0.52!(art.south east)+(0,1.2mm)$) {2};
+    \node[sp pin] at ($(art.south west)!0.77!(art.south east)+(0,1.2mm)$) {3};
+    \node[sp caption] at ($(art.south)+(0,-1.8mm)$) {%
+      \SPKeyNum{1}\ \textbf{Ac1} (Candle) \enspace\textperiodcentered\enspace
+      \SPKeyNum{2}\ Priest Proclaims Gospel at Ambo \enspace\textperiodcentered\enspace
+      \SPKeyNum{3}\ \textbf{Ac2} (Candle)};
+  \end{tikzpicture}
+  \end{center}
+}
+
+\newcommand{\SPIncenseAltarDiagram}{%
+  \begin{center}
+  \begin{tikzpicture}
+    \node[inner sep=0pt] (art) {\includegraphics[height=4.8cm]{liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/shared/artwork/graphite/pc-10-incense-freestanding-altar.png}};
+    \node[sp pin] at ($(art.south west)!0.45!(art.south east)+(0,1.2mm)$) {1};
+    \node[sp pin] at ($(art.south west)!0.79!(art.south east)+(0,1.2mm)$) {2};
+    \node[sp pin] at ($(art.south west)!0.93!(art.south east)+(0,1.2mm)$) {3};
+    \node[sp caption] at ($(art.south)+(0,-1.8mm)$) {%
+      \SPKeyNum{1}\ Priest Walks $360^\circ$ Around Freestanding Altar \enspace\textperiodcentered\enspace
+      \SPKeyNum{2}\ \textbf{TH} Waits \enspace\textperiodcentered\enspace
+      \SPKeyNum{3}\ \textbf{BB} (Boat)};
+  \end{tikzpicture}
+  \end{center}
+}
+
+\newcommand{\SPProcessionDiagram}{%
+  \begin{center}
+  \begin{tikzpicture}
+    \node[inner sep=0pt] (art) {\includegraphics[height=4.8cm]{liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/shared/artwork/graphite/pc-03-recessional-procession.png}};
+    \node[sp pin] at ($(art.south west)!0.26!(art.south east)+(0,1.2mm)$) {1};
+    \node[sp pin] at ($(art.south west)!0.55!(art.south east)+(0,1.2mm)$) {2};
+    \node[sp pin] at ($(art.south west)!0.80!(art.south east)+(0,1.2mm)$) {3};
+    \node[sp caption] at ($(art.south)+(0,-1.8mm)$) {%
+      \SPKeyNum{1}\ \textbf{Ac1} (Candle) \enspace\textperiodcentered\enspace
+      \SPKeyNum{2}\ \textbf{CB}: Processional Cross (Corpus Forward) \enspace\textperiodcentered\enspace
+      \SPKeyNum{3}\ \textbf{Ac2} (Candle)};
+  \end{tikzpicture}
+  \end{center}
+}
+
+\newcommand{\SPFloorPlanDiagram}{%
+  \begin{center}
+  \begin{tikzpicture}[scale=0.95]
+    \draw[sp plan line] (4.0,3.55) rectangle (6.0,3.95);
+    \node[font=\sffamily\fontsize{6.0}{6.8}\selectfont] at (5.0,3.75) {TABERNACLE};
+    \draw[sp plan wall] (3.1,1.95) rectangle (6.9,2.75);
+    \node[font=\sffamily\bfseries\fontsize{7.0}{7.8}\selectfont] at (5.0,2.35) {FREESTANDING ALTAR};
+    \draw[sp plan line] (0.5,1.80) rectangle (1.6,2.60);
+    \node[font=\sffamily\bfseries\fontsize{6.6}{7.4}\selectfont] at (1.05,2.20) {AMBO};
+    \draw[sp plan line] (7.6,2.95) rectangle (8.7,3.60);
+    \node[font=\sffamily\bfseries\fontsize{6.4}{7.2}\selectfont] at (8.15,3.28) {CHAIR};
+    \draw[sp plan line] (8.3,1.20) rectangle (9.5,2.05);
+    \node[font=\sffamily\bfseries\fontsize{6.4}{7.2}\selectfont] at (8.90,1.62) {CRED.};
+    \draw[sp plan line] (0.2,0.85) -- (9.8,0.85);
+    \node[sp clergy] at (5.0,3.05) {P};
+    \node[sp actor] at (7.4,2.35) {MC};
+    \node[sp actor] at (7.7,2.85) {BK};
+    \node[sp actor] at (8.5,2.45) {CB};
+    \node[sp actor] at (2.1,2.20) {Ac1};
+    \node[sp actor] at (0.3,2.20) {Ac2};
+    \node[sp actor] at (8.9,0.55) {TH / BB};
+    \draw[sp plan route, rounded corners=5pt] (4.7,3.05) -- (2.82,3.05) -- (2.82,1.68) -- (7.02,1.68) -- (7.02,2.92);
+    \draw[sp plan dash] (7.7,1.35) -- (1.9,1.35) -- (1.9,1.95);
+    \node[font=\sffamily\fontsize{6.4}{7.2}\selectfont] at (5.0,0.22) {Solid loop: $360^\circ$ altar incensation \quad\textperiodcentered\quad Dashed path: Gospel candle escort to Ambo \quad\textperiodcentered\quad Chair \& Credence right};
+  \end{tikzpicture}
+  \end{center}
+}

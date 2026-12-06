@@ -38,6 +38,10 @@ SERVER_GUIDE_KINDS = frozenset({
     "server-trainer",
     "server-sung",
     "server-cards",
+    "server-postconciliar-simple",
+    "server-postconciliar-trainer",
+    "server-postconciliar-sung",
+    "server-postconciliar-cards",
 })
 SERVER_GUIDE_ORDER = (
     "01-low-mass",
@@ -47,6 +51,13 @@ SERVER_GUIDE_ORDER = (
     "02-missa-cantata-cue-cards",
     "03-solemn-mass",
     "03-solemn-mass-cue-cards",
+    "01-simple-mass",
+    "01-simple-mass-trainer-manual",
+    "01-simple-mass-flash-cards",
+    "02-sung-parish-mass",
+    "02-sung-parish-mass-cue-cards",
+    "03-solemn-mass-with-deacon",
+    "03-solemn-mass-with-deacon-cue-cards",
 )
 PICTORIAL_DICTIONARY_KINDS = frozenset({
     "pictorial-dictionary",

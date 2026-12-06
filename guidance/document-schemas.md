@@ -105,6 +105,7 @@ families preserve the material differences between genres:
 | `curriculum-guide`, `curriculum-reference`, `curriculum-memory` | Course dependencies, reference selection, memory recurrence, shared vocabulary and answer ownership. |
 | `curriculum-packet`, `curriculum-poetry`, `curriculum-assessment` | Stable lessons, passage/worksheet selections and coupled answers; qualitative readiness and profile-specific teaching order. |
 | `server-low-mass`, `server-trainer`, `server-sung`, `server-cards` | Actor/cue/action sequence, shared responses, child/trainer correspondence, team routes, and exact selected duplex faces. |
+| `server-postconciliar-simple`, `server-postconciliar-trainer`, `server-postconciliar-sung`, `server-postconciliar-cards` | Edition- and territory-scoped GIRM/USCCB choreography, pictographic gesture notation, child/trainer correspondence, deacon handoffs, rights-clean cues, and exact duplex faces. |
 | `pictorial-dictionary`, `pictorial-dictionary-postconciliar` | Canonical typed objects, claims, variants, artwork and plate selections; postconciliar editions add controlled dispositions and 1962 counterpart relations; audience editions are curated projections. |
 | `sacraments`, `sacraments-summary` | Shared sacrament matrix, lexicon, summaries and initiation table, with the profile's distinct treatise/companion order. |
 | `virtues`, `angelology`, `heresies` | Subject-specific census, terminology and authority/source inventories rather than a generic monograph outline. |

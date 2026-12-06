@@ -1,0 +1,269 @@
+\usepackage{ragged2e}
+\usepackage{titlesec}
+\usepackage{tipa}
+\usepackage{libertinus}
+\usepackage{accsupp}
+\usepackage{etoolbox}
+
+\makeatletter
+\ifdef{\LT@output}{%
+  \patchcmd{\LT@output}{\vss}{\vfil}{}{}%
+}{}
+\makeatother
+
+% --- Editorial typography & versicle/response signs ---
+\newcommand{\MissalDisplay}[1]{{\rmfamily\mdseries\scshape #1}}
+\newcommand{\MissalSeparator}{{\normalfont\textperiodcentered}}
+\newcommand{\VersicleMark}{%
+  \leavevmode\BeginAccSupp{method=hex,unicode,ActualText=2123}%
+  \hbox{{\normalfont\rmfamily\mdseries\upshape
+    \rlap{\kern0.16em\raisebox{0.12ex}{\scalebox{0.85}[1.0]{/}}}V}}%
+  \EndAccSupp{}}
+\newcommand{\ResponseMark}{%
+  \leavevmode\BeginAccSupp{method=hex,unicode,ActualText=211F}%
+  \hbox{{\normalfont\rmfamily\mdseries\upshape
+    \rlap{\kern0.16em\raisebox{0.12ex}{\scalebox{0.85}[1.0]{/}}}R}}%
+  \EndAccSupp{}}
+\newcommand{\SpokenCue}[1]{\VersicleMark.\nobreak\enspace #1}
+\newcommand{\SpokenResponse}[1]{\ResponseMark.\nobreak\enspace #1}
+\DeclareUnicodeCharacter{2123}{\VersicleMark}
+\DeclareUnicodeCharacter{211F}{\ResponseMark}
+
+% --- Form and edition switches ---
+\newif\ifSimpleMassGuide
+\newif\ifSungParishMassGuide
+\newif\ifSolemnDeaconMassGuide
+\newif\ifCardsOnlyGuide
+\newif\ifCueDataOnlyGuide
+\newif\ifChildBookletGuide
+\newif\ifTrainerManualGuide
+
+% --- Section heading craft ---
+\titleformat{\section}
+  {\Needspace{6\baselineskip}\large\bfseries\scshape}
+  {\thesection.}{0.55em}{}[\vspace{0.18em}\hrule height 0.6pt]
+\titlespacing*{\section}{0pt}{1.15em}{0.55em}
+
+\titleformat{\subsection}
+  {\Needspace{4\baselineskip}\normalsize\bfseries}
+  {\thesubsection}{0.5em}{}
+\titlespacing*{\subsection}{0pt}{0.85em}{0.32em}
+
+\titleformat{\subsubsection}
+  {\Needspace{3\baselineskip}\small\bfseries\sffamily}
+  {}{0pt}{}
+\titlespacing*{\subsubsection}{0pt}{0.55em}{0.20em}
+
+% --- Pronunciation & badge typography ---
+\newcommand{\ServerStress}[1]{\textbf{\MakeUppercase{#1}}}
+\newcommand{\SoundLine}[1]{{\sffamily\fontsize{9.2}{11}\selectfont #1}}
+\newcommand{\BroadIPA}[1]{{\fontfamily{cmr}\selectfont\textipa{#1}}}
+
+\newcommand{\RoleTag}[1]{%
+  \mbox{\tikz[baseline=(r.base)]{\node[draw=black, fill=black, text=white, rounded corners=1.2pt,
+    inner xsep=3.2pt, inner ysep=1.2pt, font=\sffamily\bfseries\fontsize{7.4}{8.2}\selectfont] (r) {#1};}}%
+}
+\newcommand{\RoleTagOutline}[1]{%
+  \mbox{\tikz[baseline=(r.base)]{\node[draw=black, fill=white, text=black, rounded corners=1.2pt, line width=0.6pt,
+    inner xsep=3.2pt, inner ysep=1.2pt, font=\sffamily\bfseries\fontsize{7.4}{8.2}\selectfont] (r) {#1};}}%
+}
+\newcommand{\SourceTag}[1]{%
+  \mbox{\tikz[baseline=(s.base)]{\node[draw=black!65, fill=white, text=black, rounded corners=1pt, line width=0.45pt,
+    inner xsep=2.6pt, inner ysep=1pt, font=\sffamily\bfseries\fontsize{6.6}{7.4}\selectfont] (s) {#1};}}%
+}
+
+% --- Title block for sung/solemn postconciliar guides ---
+\newcommand{\serverguidetitle}[3]{%
+  \begingroup
+  \thispagestyle{empty}%
+  \begin{center}
+    \rule{\linewidth}{1.3pt}\par\vspace{0.35em}
+    {\sffamily\bfseries\fontsize{8}{9}\selectfont POSTCONCILIAR ROMAN RITE (2008 LATIN / 2011 U.S. ENGLISH) \textperiodcentered\ ALTAR-SERVER SERIES}\par
+    \vspace{0.45em}
+    {\LARGE\bfseries\MissalDisplay{#1}}\par\vspace{0.3em}
+    {\large\itshape #2}\par\vspace{0.35em}
+    {\small\sffamily #3}\par\vspace{0.4em}
+    \rule{\linewidth}{0.55pt}\par
+  \end{center}
+  \vspace{0.35em}
+  \endgroup
+}
+
+\newtcolorbox{rolecard}[2]{
+  enhanced,
+  breakable,
+  colback=white,
+  colframe=black,
+  colbacktitle=black,
+  coltitle=white,
+  boxrule=0.65pt,
+  sharp corners,
+  left=6pt, right=6pt, top=5pt, bottom=5pt,
+  toptitle=3.5pt, bottomtitle=3.5pt,
+  before skip=7pt, after skip=7pt,
+  title={{\sffamily\bfseries #1}\hfill{\sffamily\fontsize{7.8}{8.8}\selectfont #2}}
+}
+
+\newtcolorbox{branchbox}[1]{
+  enhanced,
+  breakable,
+  colback=white,
+  colframe=black,
+  frame hidden,
+  borderline west={1.6pt}{0pt}{black},
+  borderline north={0.35pt}{0pt}{black!40},
+  borderline south={0.35pt}{0pt}{black!40},
+  sharp corners,
+  left=7pt, right=4pt, top=3.5pt, bottom=3.5pt,
+  before skip=5pt, after skip=5pt,
+  title={{\sffamily\bfseries\fontsize{8}{9}\selectfont #1}},
+  coltitle=black, colbacktitle=white, toptitle=1pt, bottomtitle=1pt
+}
+
+\newenvironment{ceremonytable}{%
+  \begingroup
+  \footnotesize
+  \renewcommand{\arraystretch}{1.16}%
+  \begin{longtable}{@{}%
+    >{\sffamily\bfseries\raggedright\arraybackslash}p{0.105\linewidth}%
+    >{\raggedright\arraybackslash}p{0.150\linewidth}%
+    >{\raggedright\arraybackslash}p{0.160\linewidth}%
+    >{\raggedright\arraybackslash}p{0.370\linewidth}%
+    >{\raggedright\arraybackslash}p{0.135\linewidth}@{}}
+  \toprule
+  \textbf{ID} & \textbf{Stage / Role} & \textbf{Cue} & \textbf{Action, Posture \& Handoff} & \textbf{GIRM / Branch} \\
+  \midrule
+  \endfirsthead
+  \toprule
+  \textbf{ID} & \textbf{Stage / Role} & \textbf{Cue} & \textbf{Action, Posture \& Handoff} & \textbf{GIRM / Branch} \\
+  \midrule
+  \endhead
+  \bottomrule
+  \endlastfoot
+}{%
+  \end{longtable}%
+  \endgroup
+}
+\newcommand{\actionrowid}[5]{#1 & #2 & #3 & #4 & #5 \\}
+
+\newenvironment{rolesheettable}{%
+  \begingroup
+  \small
+  \renewcommand{\arraystretch}{1.18}%
+  \begin{longtable}{@{}%
+    >{\sffamily\bfseries\raggedright\arraybackslash}p{0.15\linewidth}%
+    >{\raggedright\arraybackslash}p{0.23\linewidth}%
+    >{\raggedright\arraybackslash}p{0.57\linewidth}@{}}
+  \toprule
+  \textbf{Stage} & \textbf{Cue to Watch / Hear} & \textbf{Posture, Gestures \& Exact Action} \\
+  \midrule
+  \endfirsthead
+  \toprule
+  \textbf{Stage} & \textbf{Cue to Watch / Hear} & \textbf{Posture, Gestures \& Exact Action} \\
+  \midrule
+  \endhead
+  \bottomrule
+  \endlastfoot
+}{%
+  \end{longtable}%
+  \endgroup
+}
+\newcommand{\rolestep}[3]{#1 & #2 & #3 \\}
+
+% --- Card companion end hooks & 6-up duplex grid ---
+\newcommand{\CardCompanionEndHook}{}
+\newcommand{\CardCompanionRightsNotice}{%
+  \begingroup
+  \hbadness=10000
+  \renewcommand{\AIDisplayDocumentRevisionTimestamp}{%
+    \ifAIDocumentRevisionRendered\else
+      \noindent\hbox to \linewidth{\textbf{Last revised (UTC):}
+        \AIDocumentRevisionTimestampValue\hfil}\par
+      \global\AIDocumentRevisionRenderedtrue
+    \fi}%
+  \TriptychRightsNotice
+  \par\endgroup}
+
+\newcommand{\carddeckoddpage}{%
+  \clearpage
+  \ifodd\value{page}\else
+    \thispagestyle{empty}\null\clearpage
+  \fi
+}
+
+\newenvironment{flashgrid}{%
+  \begingroup
+  \thispagestyle{empty}%
+  \setlength{\tabcolsep}{4pt}%
+  \renewcommand{\arraystretch}{1.0}%
+  \noindent\begin{tabular}{@{}p{0.488\linewidth}p{0.488\linewidth}@{}}
+}{%
+  \end{tabular}\par
+  \endgroup
+}
+
+\newcommand{\PCCardFormBadge}{%
+  \ifSungParishMassGuide SUNG PARISH\else\ifSolemnDeaconMassGuide SOLEMN + DEACON\else SIMPLE\fi\fi
+}
+
+% Deck 1 postconciliar cue card front (3 args: Card ID, Stage/Topic, Prompt)
+\newcommand{\pccuefront}[3]{%
+  \begin{tcolorbox}[enhanced, sharp corners, colback=white, colframe=black,
+    boxrule=0.6pt, height=2.92in, left=6pt, right=6pt, top=5pt, bottom=5pt,
+    valign=top]
+    {\sffamily\bfseries\fontsize{8}{9}\selectfont #1 \textperiodcentered\ \PCCardFormBadge \hfill Cue}\par
+    \vspace{2pt}\hrule height 0.4pt\vspace{6pt}
+    {\sffamily\fontsize{7.8}{9}\selectfont #2}\par
+    \vspace{9pt}
+    {\fontsize{10.8}{13.2}\selectfont\RaggedRight #3\par}
+    \vfill
+    {\sffamily\fontsize{7.2}{8.4}\selectfont\itshape Name the posture, gesture, and immediate action aloud.}
+  \end{tcolorbox}%
+}
+
+% Deck 1 postconciliar cue card back (5 args: Card ID, Pictogram strip, Immediate Action, PD Latin cue if any, GIRM locus)
+\newcommand{\pccueback}[5]{%
+  \begin{tcolorbox}[enhanced, sharp corners, colback=white, colframe=black,
+    boxrule=0.6pt, height=2.92in, left=6pt, right=6pt, top=5pt, bottom=5pt,
+    valign=top]
+    {\sffamily\bfseries\fontsize{8}{9}\selectfont #1 \textperiodcentered\ \PCCardFormBadge \hfill Answer}\par
+    \vspace{2pt}\hrule height 0.4pt\vspace{5pt}
+    \noindent #2\par\vspace{4.5pt}
+    {\fontsize{9.6}{11.6}\selectfont\RaggedRight #3\par}
+    \vspace{4pt}
+    {\fontsize{8.5}{10.2}\selectfont\RaggedRight #4\par}
+    \vfill
+    \hrule height 0.3pt\vspace{2.5pt}
+    {\sffamily\fontsize{7.3}{8.5}\selectfont\RaggedRight #5\par}
+  \end{tcolorbox}%
+}
+
+\newcommand{\flashfront}[2]{%
+  \begin{tcolorbox}[enhanced, sharp corners, colback=white, colframe=black,
+    boxrule=0.6pt, height=2.92in, left=6pt, right=6pt, top=5pt, bottom=5pt,
+    valign=top]
+    {\sffamily\bfseries\fontsize{8}{9}\selectfont #1 \textperiodcentered\ \PCCardFormBadge \hfill Cue}\par
+    \vspace{2pt}\hrule height 0.4pt\vspace{6pt}
+    {\fontsize{10.2}{12.4}\selectfont\RaggedRight #2\par}
+  \end{tcolorbox}%
+}
+
+\newcommand{\actionflashback}[4]{%
+  \begin{tcolorbox}[enhanced, sharp corners, colback=white, colframe=black,
+    boxrule=0.6pt, height=2.92in, left=6pt, right=6pt, top=5pt, bottom=5pt,
+    valign=top]
+    {\sffamily\bfseries\fontsize{8}{9}\selectfont #1 \textperiodcentered\ \PCCardFormBadge \hfill Answer}\par
+    \vspace{2pt}\hrule height 0.4pt\vspace{4pt}
+    {\sffamily\bfseries\fontsize{8.2}{9.4}\selectfont #2}\par\vspace{3.5pt}
+    {\fontsize{9.3}{11.2}\selectfont\RaggedRight #3\par}
+    \vfill
+    \hrule height 0.3pt\vspace{2.5pt}
+    {\sffamily\fontsize{7.3}{8.5}\selectfont\RaggedRight #4\par}
+  \end{tcolorbox}%
+}
+
+\newcommand{\emptycard}{%
+  \begin{tcolorbox}[enhanced, sharp corners, colback=white, colframe=white,
+    boxrule=0pt, height=2.92in]
+  \end{tcolorbox}%
+}

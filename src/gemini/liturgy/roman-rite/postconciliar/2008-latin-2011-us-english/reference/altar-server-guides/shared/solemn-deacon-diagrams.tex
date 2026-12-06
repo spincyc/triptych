@@ -1,0 +1,103 @@
+% Postconciliar Solemn Mass with a Deacon monochrome graphite plates +
+% architectural bird's-eye floor plan showing Deacon handoff zones.
+
+\newcommand{\SDKeyNum}[1]{%
+  \tikz[baseline=(n.base)]\node[draw=black,fill=black,text=white,rounded corners=1pt,
+    inner xsep=2.2pt,inner ysep=0.8pt,font=\sffamily\bfseries\fontsize{6.6}{7.4}\selectfont] (n) {#1};%
+}
+
+\tikzset{
+  sd pin/.style={draw=black, fill=black, text=white, rounded corners=1.2pt,
+    inner xsep=2.4pt, inner ysep=1.0pt, font=\sffamily\bfseries\fontsize{6.8}{7.4}\selectfont},
+  sd caption/.style={anchor=north, text width=0.96\linewidth, align=center,
+    font=\sffamily\fontsize{7.4}{9.4}\selectfont, inner sep=1pt,
+    execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000\relax}},
+  sd plan wall/.style={draw=black, line width=1.05pt},
+  sd plan line/.style={draw=black!75, line width=0.55pt},
+  sd plan route/.style={draw=black, line width=0.9pt, -{Stealth[length=2.1mm]}},
+  sd plan dash/.style={draw=black!80, line width=0.75pt, densely dashed, -{Stealth[length=1.9mm]}},
+  sd actor/.style={draw=black, fill=black, text=white, rounded corners=1.4pt, inner xsep=2.6pt,
+    inner ysep=1.1pt, font=\sffamily\bfseries\fontsize{6.6}{7.2}\selectfont},
+  sd clergy/.style={draw=black, fill=white, rounded corners=1.4pt, line width=0.8pt,
+    inner xsep=2.8pt, inner ysep=1.1pt, font=\sffamily\bfseries\fontsize{6.6}{7.2}\selectfont},
+}
+
+\newcommand{\SDDeaconGospelDiagram}{%
+  \begin{center}
+  \begin{tikzpicture}
+    \node[inner sep=0pt] (art) {\includegraphics[height=5.0cm]{liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/shared/artwork/graphite/pc-11-solemn-deacon-gospel.png}};
+    \node[sd pin] at ($(art.south west)!0.28!(art.south east)+(0,1.2mm)$) {1};
+    \node[sd pin] at ($(art.south west)!0.43!(art.south east)+(0,1.2mm)$) {2};
+    \node[sd pin] at ($(art.south west)!0.57!(art.south east)+(0,1.2mm)$) {3};
+    \node[sd pin] at ($(art.south west)!0.71!(art.south east)+(0,1.2mm)$) {4};
+    \node[sd caption] at ($(art.south)+(0,-1.8mm)$) {%
+      \SDKeyNum{1}\ \textbf{TH} Leads with Censer \enspace\textperiodcentered\enspace
+      \SDKeyNum{2}\ \textbf{Ac1} (Candle) \enspace\textperiodcentered\enspace
+      \SDKeyNum{3}\ Deacon Carries Book of the Gospels \enspace\textperiodcentered\enspace
+      \SDKeyNum{4}\ \textbf{Ac2} (Candle)};
+  \end{tikzpicture}
+  \end{center}
+}
+
+\newcommand{\SDDeaconAltarDiagram}{%
+  \begin{center}
+  \begin{tikzpicture}
+    \node[inner sep=0pt] (art) {\includegraphics[height=5.0cm]{liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/shared/artwork/graphite/pc-12-solemn-deacon-altar.png}};
+    \node[sd pin] at ($(art.north west)!0.38!(art.north east)+(0,-2.0mm)$) {1};
+    \node[sd pin] at ($(art.north west)!0.64!(art.north east)+(0,-2.0mm)$) {2};
+    \node[sd pin] at ($(art.south west)!0.48!(art.south east)+(0,1.2mm)$) {3};
+    \node[sd pin] at ($(art.south west)!0.88!(art.south east)+(0,1.2mm)$) {4};
+    \node[sd caption] at ($(art.south)+(0,-1.8mm)$) {%
+      \SDKeyNum{1}\ Deacon (Chalice, at Priest's Right) \enspace\textperiodcentered\enspace
+      \SDKeyNum{2}\ Priest (Host) \enspace\textperiodcentered\enspace
+      \SDKeyNum{3}\ \textbf{Tb1}--\textbf{Tb4} Kneeling in Line \enspace\textperiodcentered\enspace
+      \SDKeyNum{4}\ \textbf{TH} (Incense)};
+  \end{tikzpicture}
+  \end{center}
+}
+
+\newcommand{\SDIncenseDiagram}{%
+  \begin{center}
+  \begin{tikzpicture}
+    \node[inner sep=0pt] (art) {\includegraphics[height=4.8cm]{liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/shared/artwork/graphite/pc-10-incense-freestanding-altar.png}};
+    \node[sd pin] at ($(art.south west)!0.45!(art.south east)+(0,1.2mm)$) {1};
+    \node[sd pin] at ($(art.south west)!0.79!(art.south east)+(0,1.2mm)$) {2};
+    \node[sd pin] at ($(art.south west)!0.93!(art.south east)+(0,1.2mm)$) {3};
+    \node[sd caption] at ($(art.south)+(0,-1.8mm)$) {%
+      \SDKeyNum{1}\ Priest Incenses Freestanding Altar \enspace\textperiodcentered\enspace
+      \SDKeyNum{2}\ \textbf{TH}: Hands Censer to Deacon Next \enspace\textperiodcentered\enspace
+      \SDKeyNum{3}\ \textbf{BB} (Boat)};
+  \end{tikzpicture}
+  \end{center}
+}
+
+\newcommand{\SDFloorPlanDiagram}{%
+  \begin{center}
+  \begin{tikzpicture}[scale=0.95]
+    \draw[sd plan line] (4.0,3.55) rectangle (6.0,3.95);
+    \node[font=\sffamily\fontsize{6.0}{6.8}\selectfont] at (5.0,3.75) {TABERNACLE};
+    \draw[sd plan wall] (3.1,1.95) rectangle (6.9,2.75);
+    \node[font=\sffamily\bfseries\fontsize{6.6}{7.4}\selectfont, align=center] at (5.0,2.35) {FREESTANDING ALTAR\\[-1pt]{\fontsize{5.8}{6.4}\selectfont (6 CANDLES)}};
+    \draw[sd plan line] (0.5,1.80) rectangle (1.6,2.60);
+    \node[font=\sffamily\bfseries\fontsize{6.6}{7.4}\selectfont] at (1.05,2.20) {AMBO};
+    \draw[sd plan line] (7.7,2.95) rectangle (8.8,3.60);
+    \node[font=\sffamily\bfseries\fontsize{6.4}{7.2}\selectfont] at (8.25,3.28) {CHAIR};
+    \draw[sd plan line] (8.5,1.20) rectangle (9.65,2.05);
+    \node[font=\sffamily\bfseries\fontsize{6.4}{7.2}\selectfont] at (9.08,1.62) {CRED.};
+    \draw[sd plan line] (0.2,0.85) -- (9.8,0.85);
+    \node[sd clergy] at (5.0,3.12) {P};
+    \node[sd clergy] at (3.9,3.12) {D};
+    \node[sd actor] at (7.45,2.35) {MC};
+    \node[sd actor] at (7.95,2.78) {BK};
+    \node[sd actor] at (7.65,1.62) {Ac1/Ac2};
+    \node[sd actor] at (8.9,0.55) {TH / BB};
+    \node[sd actor] at (2.8,1.18) {Tb1};
+    \node[sd actor] at (4.2,1.18) {Tb2};
+    \node[sd actor] at (5.8,1.18) {Tb3};
+    \node[sd actor] at (7.2,1.18) {Tb4};
+    \draw[sd plan route, rounded corners=5pt] (3.65,3.12) -- (2.35,3.12) -- (2.35,2.20) -- (1.68,2.20);
+    \draw[sd plan dash] (7.08,1.72) -- (6.94,2.15);
+    \node[font=\sffamily\fontsize{6.4}{7.2}\selectfont] at (5.0,0.22) {Deacon at Priest's right (viewer left) \quad\textperiodcentered\quad Ac1/Ac2 bring vessels from credence to altar \quad\textperiodcentered\quad Tb1--Tb4 kneel before altar};
+  \end{tikzpicture}
+  \end{center}
+}

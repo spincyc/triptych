@@ -346,7 +346,7 @@
     function currentState() {
       const debug = entrance === 'day' ? win.dayReaderDebug : win.propersReaderDebug;
       const reading = doc.getElementById('reader-document');
-      return debug && debug.ready && debug.state &&
+      return debug && debug.state &&
         reading && reading.getAttribute('aria-busy') === 'false' ? debug.state : null;
     }
 
@@ -588,14 +588,17 @@
     const observer = new win.MutationObserver(attach);
     observer.observe(body, { childList: true });
     const displayObserver = new win.MutationObserver(function () {
+      syncPresentation();
       if (typeof win.requestAnimationFrame === 'function') win.requestAnimationFrame(syncPresentation);
-      else syncPresentation();
     });
     if (reading) displayObserver.observe(reading, { attributes: true, attributeFilter: ['aria-busy'] });
+    if (typeof win.addEventListener === 'function') win.addEventListener('triptych:workspace-sync', syncPresentation);
     syncPresentation();
     const disconnectComposition = installPrintComposition(doc, win);
     return { section: section, disconnect: function () {
-      observer.disconnect(); displayObserver.disconnect(); disconnectComposition();
+      observer.disconnect(); displayObserver.disconnect();
+      if (typeof win.removeEventListener === 'function') win.removeEventListener('triptych:workspace-sync', syncPresentation);
+      disconnectComposition();
     } };
   }
 

@@ -269,9 +269,10 @@ def _dictionary_files(root: Path, recipe: dict, work: Path) -> dict[str, bytes]:
     return {f"{prefix}/{path.name}": path.read_bytes() for path in sorted(target.glob("*.tex"))}
 
 
-def _binary_selection(root: Path, recipe: dict, kind: str, dependencies: set[str], assembly=None):
+def _binary_selection(root: Path, recipe: dict, kind: str, dependencies: set[str], assembly=None,
+                      *, literal_names: set[str] | None = None):
     """Positive selected artwork only; a Make shared-directory glob is not admission."""
-    if kind == "pictorial-dictionary" or kind.startswith("server-"):
+    if kind == "pictorial-dictionary" or kind in {"server-low-mass", "server-trainer", "server-sung", "server-cards"}:
         from _native_print_artwork import dictionary_artwork, server_artwork
         select = dictionary_artwork if kind == "pictorial-dictionary" else server_artwork
         selected, inputs = select(root, recipe["provider"], recipe["canonical"])
@@ -288,7 +289,8 @@ def _binary_selection(root: Path, recipe: dict, kind: str, dependencies: set[str
     prefix = f"src/{recipe['provider']}/"
     selected = set()
     calls = re.compile(r"\\(includegraphics|pgfimage|arkgraphiteplate)\s*(?:\[[^\]]*\]\s*)?\{([^{}]*)\}")
-    for value in sorted(dependencies):
+    scan_sources = literal_names if (kind.startswith("server-postconciliar-") and literal_names is not None) else dependencies
+    for value in sorted(scan_sources):
         if PurePosixPath(value).suffix.lower() not in _TEXT_SUFFIXES:
             continue
         text = active_tex(assembly.read_text(root / value) if assembly is not None
@@ -343,7 +345,8 @@ def _publication_inputs(root: Path, recipe: dict, assembly=None, *, leaves=None)
                             for path in (root / base / "shared").rglob("*.toml"))
     # Only per-edition Make/literal inputs participate in artwork selection.
     # Projection dependencies may include evidence which should never mount.
-    allowed_binary = _binary_selection(root, recipe, kind, dependencies, assembly)
+    allowed_binary = _binary_selection(root, recipe, kind, dependencies, assembly,
+                                       literal_names=literal_names)
     dependencies.update(allowed_binary)
     dependencies.update(projection_inputs)
     dependencies.difference_update(virtual)

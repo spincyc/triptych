@@ -305,6 +305,10 @@ CATEGORY_BY_KIND: dict[str, tuple[str, str]] = {
     "server-trainer": ("altar-server-guide", "Altar server guide"),
     "server-sung": ("altar-server-guide", "Altar server guide"),
     "server-cards": ("altar-server-guide", "Altar server guide"),
+    "server-postconciliar-simple": ("altar-server-guide", "Altar server guide"),
+    "server-postconciliar-trainer": ("altar-server-guide", "Altar server guide"),
+    "server-postconciliar-sung": ("altar-server-guide", "Altar server guide"),
+    "server-postconciliar-cards": ("altar-server-guide", "Altar server guide"),
     "pictorial-dictionary": ("sanctuary-dictionary", "Sanctuary dictionary"),
     "pictorial-dictionary-postconciliar": ("sanctuary-dictionary", "Sanctuary dictionary"),
     "proper-1962": ("mass-propers", "Mass propers"),
@@ -365,7 +369,16 @@ def catalog_page_href(catalog: str | None, kind: str | None, leaf: str) -> str |
         return base + "#seasonal-handbooks"
     if kind in {"mass-ordinary", "assembly-reference", "calendar-reference"}:
         return base + "#core-and-reference-works"
-    if kind in {"server-low-mass", "server-trainer", "server-sung", "server-cards"}:
+    if kind in {
+        "server-low-mass",
+        "server-trainer",
+        "server-sung",
+        "server-cards",
+        "server-postconciliar-simple",
+        "server-postconciliar-trainer",
+        "server-postconciliar-sung",
+        "server-postconciliar-cards",
+    }:
         return base + "#altar-server-guides"
     if kind in {"pictorial-dictionary", "pictorial-dictionary-postconciliar"}:
         return base + "#sanctuary-pictorial-dictionaries"

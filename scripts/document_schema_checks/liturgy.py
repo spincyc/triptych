@@ -267,22 +267,25 @@ def _conditional(text: str, states: dict[str, bool]) -> str:
     return "".join(chunks)
 
 
-def _duplex(text: str, *, low_mass: bool = False) -> list[str]:
+def _duplex(text: str, *, low_mass: bool = False, front_cmd: str = "LowMassFrontCard",
+            back_cmd: str = "LowMassBackCard") -> list[str]:
     """Check source sheet descriptors, not rendered alignment or PDF parity."""
     environment = "tikzpicture" if low_mass else "flashgrid"
     pattern = re.compile(r"\\begin\{" + environment + r"\}(.*?)\\end\{" + environment + r"\}", re.S)
     grids = []
     for grid in pattern.findall(text):
         if low_mass:
-            fronts = [args for args, _, _ in _calls(grid, "LowMassFrontCard", 5)]
-            backs = [args for args, _, _ in _calls(grid, "LowMassBackCard", 5)]
+            fronts = [args for args, _, _ in _calls(grid, front_cmd, 5)]
+            backs = [args for args, _, _ in _calls(grid, back_cmd, 5)]
         else:
-            fronts = [args for command, count in (("integratedresponsefront", 3), ("flashfront", 2))
+            fronts = [args for command, count in (("integratedresponsefront", 3), ("flashfront", 2),
+                                                  ("pccuefront", 3))
                       for args, _, _ in _calls(grid, command, count)]
             # Different back renderers share one grid; keep source order.
             backs = [args for _, args in sorted((start, args)
                      for command, count in (("storedresponseback", 2), ("integratedresponseback", 6),
-                                             ("denseintegratedresponseback", 6), ("actionflashback", 4))
+                                             ("denseintegratedresponseback", 6), ("actionflashback", 4),
+                                             ("pccueback", 5))
                      for args, start, _ in _calls(grid, command, count))]
         if fronts or backs:
             grids.append((fronts, backs))
@@ -454,6 +457,114 @@ def _server(root: Path, record: dict) -> list[str]:
     return errors
 
 
+_POSTCONCILIAR_ICEL_TRIGGERS = (
+    "and with your spirit",
+    "may the lord accept the sacrifice at your hands",
+    "i confess to almighty god and to you, my brothers and sisters",
+    "lord, i am not worthy that you should enter under my roof",
+    "go in peace, glorifying the lord by your life",
+    "we proclaim your death, o lord",
+    "when we eat this bread and drink this cup",
+    "save us, savior of the world",
+)
+
+
+def _server_postconciliar(root: Path, record: dict) -> list[str]:
+    from _document_schema import _literal_closure
+    leaf = root / record["source_dir"]
+    owner = leaf.parent
+    bank_path = owner / "shared/cue-reference.tex"
+    bank = _text(bank_path)
+    errors = _bound(root, record, "response-inventory", {owner / "research/response-inventory.md"})
+    inventory = (owner / "research/response-inventory.md").read_text(encoding="utf-8")
+    card_manifest = (owner / "research/flash-card-manifest.md").read_text(encoding="utf-8")
+    inventory_rows = _rows(inventory, r"PC\d{2}", 6)
+    inventory_ids = [row[0] for row in inventory_rows]
+    errors.extend(_unique(inventory_ids, "postconciliar cue inventory"))
+    definitions = []
+    for args, _, _ in _calls(bank, "RegisterPCCue", 6):
+        identity = args[0]
+        if re.fullmatch(r"PC\d{2}", identity):
+            definitions.append(identity)
+            if any(not value for value in args[1:]):
+                errors.append(f"cue {identity} has an empty teaching field")
+    errors.extend(_unique(definitions, "postconciliar cue data"))
+    if not inventory_ids or set(definitions) != set(inventory_ids):
+        errors.append("postconciliar cue data must match the complete canonical inventory IDs")
+    reached, _ = _literal_closure(root, record)
+    reached = {path.resolve() for path in reached}
+    if bank_path.resolve() not in reached:
+        errors.append("postconciliar server entrypoint is detached from the canonical cue bank")
+    for path in reached:
+        if not path.is_relative_to(owner.resolve()) or path.suffix != ".tex":
+            continue
+        lowered = _text(path).lower()
+        for phrase in _POSTCONCILIAR_ICEL_TRIGGERS:
+            if phrase in lowered:
+                errors.append(f"{path.name}: prohibited verbatim ICEL text detected ({phrase!r})")
+    name = leaf.name
+    sung = name.startswith(("02-", "03-"))
+    if sung:
+        prefix, stem = ("SP", "sung-parish") if name.startswith("02-") else ("SD", "solemn-deacon")
+        action_path = owner / f"shared/{stem}-ceremony.tex"
+        action_rows = _rows((owner / "research/ceremonial-inventory.md").read_text(encoding="utf-8"),
+                            prefix + r"-\d{3}", 11)
+        inventory_actions = [row[0] for row in action_rows]
+        action_data = [args for args, _, _ in _calls(_text(action_path), "actionrowid", 5)]
+        actions = [args[0] for args in action_data]
+        errors.extend(_unique(inventory_actions, "postconciliar ceremonial inventory"))
+        errors.extend(_unique(actions, "postconciliar ceremonial actions"))
+        if not inventory_actions or actions != inventory_actions:
+            errors.append(f"{prefix} chronological actions must match their ordered canonical inventory")
+        if any(not value for args in action_data for value in args):
+            errors.append(f"{prefix} canonical actions require all five source fields")
+        if record["kind"] == "server-postconciliar-sung" and action_path.resolve() not in reached:
+            errors.append("postconciliar sung guide is detached from its canonical ceremonial route")
+        if record["kind"] == "server-postconciliar-sung" and (owner / f"shared/{stem}-role-sheets.tex").resolve() not in reached:
+            errors.append("postconciliar sung guide is detached from its canonical role sheets")
+        if record["kind"] == "server-postconciliar-cards":
+            cards_path = owner / f"shared/{stem}-action-cards.tex"
+            if cards_path.resolve() not in reached:
+                errors.append("postconciliar cue cards are detached from their canonical action selection")
+            card_text = _text(cards_path)
+            errors.extend(_duplex(card_text))
+            selected = set(_card_ids(card_text, (("flashfront", 2),)))
+            if selected != _manifest_card_ids(card_manifest, prefix + "-A"):
+                errors.append(f"{prefix} action cards must retain every physical-card manifest ID")
+            for args, _, _ in _calls(card_text, "actionflashback", 4):
+                if not all(args):
+                    errors.append(f"action card {args[0]} has an empty paired field")
+            for first, last in re.findall(prefix + r"-(\d{3})(?:--(?:" + prefix + r"-)?(\d{3}))?", card_text):
+                for number in range(int(first), int(last or first) + 1):
+                    if f"{prefix}-{number:03d}" not in inventory_actions:
+                        errors.append(f"action card references unknown canonical action {prefix}-{number:03d}")
+            states = {r"\ifSungParishMassGuide": prefix == "SP", r"\ifSimpleMassGuide": False,
+                      r"\ifSolemnDeaconMassGuide": prefix == "SD", r"\ifCardsOnlyGuide": True,
+                      r"\ifCueDataOnlyGuide": False}
+            cue_deck = _conditional(bank, states)
+            errors.extend(_duplex(cue_deck))
+            if set(_card_ids(cue_deck, (("pccuefront", 3),))) != _manifest_card_ids(card_manifest, "PC-Q"):
+                errors.append("postconciliar cue cards must retain every physical-card manifest ID")
+    elif record["kind"] == "server-postconciliar-cards":
+        deck = _leaf_reading(root, record, leaf)
+        errors.extend(_duplex(deck, low_mass=True, front_cmd="SimpleMassFrontCard",
+                              back_cmd="SimpleMassBackCard"))
+        selected = _rows(card_manifest, r"SM-F\d{2} / \d{2}", 4)
+        expected = {row[0].split(" / ")[1]: row for row in selected}
+        front_ids = _card_ids(deck, (("SimpleMassFrontCard", 5),), 2)
+        if not expected or set(front_ids) != set(expected):
+            errors.append("Simple Mass cards must retain every physical-card manifest ID")
+        for args, _, _ in _calls(deck, "SimpleMassBackCard", 5):
+            row = expected.get(args[2])
+            if row is not None and args[3] != row[1].strip("`"):
+                errors.append(f"Simple Mass card {args[2]} changes its canonical stage")
+    else:
+        route = owner / "shared/simple-mass-ceremony.tex"
+        if route.resolve() not in reached:
+            errors.append("Simple Mass publication is detached from the shared child/trainer route")
+    return errors
+
+
 def _calendar(root: Path, record: dict) -> list[str]:
     """Reconcile counts only where the historical inventory declares them."""
     from _document_schema import _literal_closure
@@ -512,7 +623,9 @@ def check(root: Path, record: dict) -> list[str]:
     kind = record.get("kind", "")
     selected = (_proper if kind in {"proper-1962", "proper-postconciliar"} else
                 _dictionary if kind == "pictorial-dictionary" else
-                _server if kind.startswith("server-") else
+                _server if kind in {"server-low-mass", "server-trainer", "server-sung", "server-cards"} else
+                _server_postconciliar if kind in {"server-postconciliar-simple", "server-postconciliar-trainer",
+                                                  "server-postconciliar-sung", "server-postconciliar-cards"} else
                 _calendar if kind == "calendar-reference" else None)
     if selected is None:
         return []

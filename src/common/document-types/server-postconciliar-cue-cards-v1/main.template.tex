@@ -1,0 +1,24 @@
+%% server-postconciliar-cue-cards-v1: six-up duplex cue and action cards.
+\input{common/preamble}
+\input{liturgy/roman-rite/postconciliar/@{edition-locale}/reference/altar-server-guides/shared/server-guide-format}
+\input{liturgy/roman-rite/postconciliar/@{edition-locale}/reference/altar-server-guides/shared/pictograms}
+%@ option form
+\CardsOnlyGuidetrue
+
+\hypersetup{
+  pdftitle={@{pdftitle}},
+  pdfsubject={@{pdfsubject}}
+}
+
+\renewcommand{\CardCompanionEndHook}{%
+  \input{@{document}/generation-metadata}%
+  \CardCompanionRightsNotice
+}
+
+\begin{document}
+%@ region front
+\begin{deepstudy}
+\input{liturgy/roman-rite/postconciliar/@{edition-locale}/reference/altar-server-guides/shared/cue-reference}
+\input{liturgy/roman-rite/postconciliar/@{edition-locale}/reference/altar-server-guides/shared/@{form}-action-cards}
+\end{deepstudy}
+\end{document}

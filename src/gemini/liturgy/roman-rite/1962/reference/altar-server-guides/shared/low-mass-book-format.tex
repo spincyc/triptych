@@ -1,0 +1,184 @@
+% Page-matched Low Mass booklet and trainer manual layout (1962 Roman Rite).
+% Guarantees strict 1-to-1 physical page correspondence between 01-low-mass
+% and 01-low-mass-trainer-manual from one shared low-mass-ceremony.tex.
+
+\geometry{letterpaper, margin=0.50in}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.32em}
+
+% Trainer rail note formatting
+\newcommand{\LMTrainerNote}[2]{%
+  \par\noindent{\sffamily\bfseries\fontsize{7.6}{8.8}\selectfont #1}\par
+  \vspace{0.12em}
+  {\fontsize{8.6}{10.1}\selectfont\RaggedRight #2\par}
+  \vspace{0.48em}
+}
+
+% Top stage header bar
+\newcommand{\LMStageBand}[2]{%
+  \noindent\begin{tikzpicture}[trim left=0pt, trim right=\linewidth]
+    \node[fill=black, text=white, anchor=west, inner xsep=5pt, inner ysep=2.6pt,
+      font=\sffamily\bfseries\fontsize{8.2}{9.2}\selectfont] (st) {#1};
+    \node[anchor=west, xshift=6pt, font=\bfseries\fontsize{12.5}{14}\selectfont] at (st.east) {#2};
+    \node[anchor=east, font=\sffamily\bfseries\fontsize{8.2}{9.2}\selectfont] at (\linewidth,0) {Page \thepage};
+    \draw[line width=0.9pt] (0.45pt,-0.30) -- (\linewidth-0.45pt,-0.30);
+  \end{tikzpicture}\par\vspace{0.28em}
+}
+
+% Opening of each matched physical page (3 args: Stage, Heading, Trainer Rail)
+\newcommand{\BeginLMPage}[3]{%
+  \clearpage
+  \thispagestyle{empty}%
+  \ifTrainerManualGuide
+    \noindent\begin{minipage}[t]{0.215\textwidth}%
+      \vspace{0pt}\RaggedRight
+      {\sffamily\bfseries\fontsize{7.2}{8.2}\selectfont
+        \fbox{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{\centering MATCHES CHILD PAGE \thepage}}}\par
+      \vspace{0.38em}
+      {\sffamily\bfseries\fontsize{8.0}{9.0}\selectfont TRAINER RAIL}\par
+      \vspace{0.18em}\hrule height 0.6pt\vspace{0.42em}
+      #3
+    \end{minipage}%
+    \hspace{0.015\textwidth}%
+    \vrule width 0.65pt%
+    \hspace{0.018\textwidth}%
+    \begin{minipage}[t]{0.745\textwidth}%
+      \vspace{0pt}\RaggedRight
+      \LMStageBand{#1}{#2}%
+  \else
+    \noindent\begin{minipage}[t]{\textwidth}%
+      \vspace{0pt}\RaggedRight
+      \LMStageBand{#1}{#2}%
+  \fi
+}
+
+% Alias retained for _native_print_artwork.py compatibility
+\newcommand{\BeginLMSingleScenePage}[3]{\BeginLMPage{#1}{#2}{#3}}
+
+% Paired sub-scene sharing the same physical page (no page break)
+\newcommand{\ContinueLMPairedScene}[3]{%
+  \par\vspace{0.35em}\hrule height 0.5pt\vspace{0.32em}%
+  \noindent{\sffamily\bfseries\fontsize{8.0}{9.0}\selectfont #1}\hspace{0.55em}%
+  {\bfseries\fontsize{11.0}{12.5}\selectfont #2}\par
+  \ifTrainerManualGuide
+    \if\relax\detokenize{#3}\relax\else
+      \vspace{0.12em}{\sffamily\fontsize{7.8}{9.0}\selectfont\textbf{Trainer:} #3\par}%
+    \fi
+  \fi
+  \vspace{0.18em}%
+}
+
+\newcommand{\EndLMPage}{%
+    \end{minipage}\par
+}
+
+% Dialogue lane — first occurrence (prints cue, bold Latin, syllable-marked Latin, sound line, meaning)
+\newcommand{\LMDialogueFirst}[6]{%
+  \begin{tcolorbox}[enhanced, sharp corners, colback=white, colframe=black,
+    boxrule=0.55pt, left=6pt, right=6pt, top=4pt, bottom=4pt,
+    before skip=3.5pt, after skip=3.5pt, halign=flush left]
+    \RaggedRight
+    \ifTrainerManualGuide
+      {\fontsize{9.4}{11.0}\selectfont\textbf{#1:}\enspace \SpokenCue{#2}\par}%
+      \vspace{2pt}%
+      {\fontsize{10.6}{12.2}\selectfont\textbf{Servers:}\enspace \SpokenResponse{\textbf{#3}}\par}%
+      \vspace{2pt}%
+      {\fontsize{8.5}{9.8}\selectfont\textbf{Syllables:}\enspace #4 \quad\textperiodcentered\quad \textbf{Say:}\enspace \SoundLine{#5}\par}%
+      {\fontsize{8.5}{9.8}\selectfont\textbf{Meaning:}\enspace #6\par}%
+    \else
+      {\fontsize{10.4}{12.2}\selectfont\textbf{#1:}\enspace \SpokenCue{#2}\par}%
+      \vspace{2.5pt}%
+      {\fontsize{11.8}{13.6}\selectfont\textbf{Servers:}\enspace \SpokenResponse{\textbf{#3}}\par}%
+      \vspace{2.5pt}%
+      {\fontsize{9.2}{10.8}\selectfont\textbf{Syllables:}\enspace #4 \quad\textperiodcentered\quad \textbf{Say:}\enspace \SoundLine{#5}\par}%
+      {\fontsize{9.2}{10.8}\selectfont\textbf{Meaning:}\enspace #6\par}%
+    \fi
+  \end{tcolorbox}%
+}
+
+% Dialogue lane — repeat occurrence (cue + bold response only per profile)
+\newcommand{\LMDialogueRepeat}[3]{%
+  \begin{tcolorbox}[enhanced, sharp corners, colback=white, colframe=black!75,
+    boxrule=0.45pt, left=6pt, right=6pt, top=3.5pt, bottom=3.5pt,
+    before skip=3pt, after skip=3pt, halign=flush left]
+    \RaggedRight
+    \ifTrainerManualGuide
+      {\fontsize{9.4}{11.0}\selectfont\textbf{#1:}\enspace \SpokenCue{#2}\par}%
+      {\fontsize{10.6}{12.2}\selectfont\textbf{Servers:}\enspace \SpokenResponse{\textbf{#3}}\par}%
+    \else
+      {\fontsize{10.4}{12.2}\selectfont\textbf{#1:}\enspace \SpokenCue{#2}\par}%
+      {\fontsize{11.8}{13.6}\selectfont\textbf{Servers:}\enspace \SpokenResponse{\textbf{#3}}\par}%
+    \fi
+  \end{tcolorbox}%
+}
+
+% Full-width phrase ladder (for Confiteor & Suscipiat — prints Latin, sound line, AND meaning!)
+\newcommand{\LMPhraseLadder}[5]{%
+  \begin{tcolorbox}[enhanced, sharp corners, colback=white, colframe=black,
+    boxrule=0.55pt, left=6pt, right=6pt, top=3.5pt, bottom=3.5pt,
+    before skip=3pt, after skip=3pt, halign=flush left]
+    \RaggedRight
+    {\sffamily\bfseries\fontsize{7.8}{8.8}\selectfont #1\par}\vspace{1.5pt}%
+    \ifTrainerManualGuide
+      {\bfseries\fontsize{10.2}{11.8}\selectfont #2\par}%
+      {\fontsize{8.4}{9.8}\selectfont\textbf{Syllables:}\enspace #3\par}%
+      {\fontsize{8.4}{9.8}\selectfont\textbf{Say:}\enspace \SoundLine{#4}\par}%
+      {\fontsize{8.4}{9.8}\selectfont\textbf{Meaning:}\enspace #5\par}%
+    \else
+      {\bfseries\fontsize{11.4}{13.2}\selectfont #2\par}%
+      {\fontsize{9.0}{10.5}\selectfont\textbf{Syllables:}\enspace #3\par}%
+      {\fontsize{9.0}{10.5}\selectfont\textbf{Say:}\enspace \SoundLine{#4}\par}%
+      {\fontsize{9.0}{10.5}\selectfont\textbf{Meaning:}\enspace #5\par}%
+    \fi
+  \end{tcolorbox}%
+}
+
+% Action block with actor badge, pictogram strip, and clear observable action
+\newcommand{\LMAction}[3]{%
+  \par\vspace{0.20em}%
+  \noindent\RoleTag{#1}\hspace{0.45em}#2\par\nopagebreak\vspace{0.12em}%
+  \ifTrainerManualGuide
+    {\fontsize{9.8}{11.4}\selectfont #3\par}
+  \else
+    {\fontsize{11.4}{13.2}\selectfont #3\par}
+  \fi
+}
+
+% Local branch or immediate safety warning
+\newcommand{\LMWarning}[2]{%
+  \begin{tcolorbox}[enhanced, sharp corners, colback=white, frame hidden,
+    borderline west={1.6pt}{0pt}{black}, left=6pt, right=2pt, top=2.2pt, bottom=2.2pt,
+    before skip=3pt, after skip=3pt, halign=flush left]
+    \RaggedRight
+    \ifTrainerManualGuide
+      {\fontsize{8.8}{10.2}\selectfont\textbf{#1:}\enspace #2\par}%
+    \else
+      {\fontsize{9.8}{11.4}\selectfont\textbf{#1:}\enspace #2\par}%
+    \fi
+  \end{tcolorbox}%
+}
+
+% Bottom finish-state & oral-rehearsal bar
+\newcommand{\LMFinishBar}[2]{%
+  \vfill
+  \hrule height 0.45pt\vspace{0.22em}
+  \ifTrainerManualGuide
+    {\fontsize{8.6}{9.9}\selectfont\textbf{Where you should be:}\enspace #1\par
+     \textbf{Check aloud:}\enspace #2\par}
+  \else
+    {\fontsize{9.5}{11.0}\selectfont\textbf{Where you should be:}\enspace #1\par
+     \textbf{Check aloud:}\enspace #2\par}
+  \fi
+}
+
+% Altar step key line — matches the literal 1 / 2 / 3 overlays drawn on our plates!
+\newcommand{\LMModelKeyLine}{%
+  \par\vspace{0.12em}\noindent{\sffamily\bfseries\fontsize{7.4}{8.4}\selectfont
+    ALTAR STEPS:\enspace
+    \fbox{1}\ FIRST STEP \textperiodcentered\
+    \fbox{2}\ SECOND STEP \textperiodcentered\
+    \fbox{3}\ PREDELLA (TOP) \textperiodcentered\
+    S1 = EPISTLE (RIGHT) \textperiodcentered\
+    S2 = GOSPEL (LEFT)}\par\vspace{0.15em}
+}

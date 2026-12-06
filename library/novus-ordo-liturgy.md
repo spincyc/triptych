@@ -6,6 +6,7 @@ The Mass commonly called the *Novus Ordo*, studied in the 2008 Latin Roman Missa
 
 [Core and reference works](#core-and-reference-works) ·
 [Seasonal handbooks](#seasonal-handbooks) ·
+[Altar server guides](#altar-server-guides) ·
 [Sanctuary pictorial dictionaries](#sanctuary-pictorial-dictionaries) ·
 [Sunday propers calendar](#sunday-propers-calendar)
 
@@ -28,6 +29,14 @@ The Mass commonly called the *Novus Ordo*, studied in the 2008 Latin Roman Missa
 | **Easter Time**<br>Easter Sunday of the Resurrection | Planned | Planned | Planned | The fifty days from the Resurrection through Pentecost. |
 
 Season boundaries follow [The liturgical year in the United States](https://www.usccb.org/prayer-worship/liturgical-year).
+
+## Altar Server Guides
+
+| Form | ChatGPT | Claude | Gemini | Best for |
+| --- | --- | --- | --- | --- |
+| **Simple Mass Child Booklet** | — | — | [Booklet](../pdf/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/01-simple-mass.pdf) · [Trainer manual](../pdf/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/01-simple-mass-trainer-manual.pdf) · [Flash cards](../pdf/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/01-simple-mass-flash-cards.pdf) | Ages 8–10; a two-server route, GIRM trainer notes, and cue cards. |
+| **Serving Sung Parish Mass** | — | — | [Booklet](../pdf/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/02-sung-parish-mass.pdf) · [Cue cards](../pdf/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/02-sung-parish-mass-cue-cards.pdf) | Ages 8–14; progressive Level 1–3 roles, incense branch, and chronology. |
+| **Serving Solemn Mass with a Deacon** | — | — | [Booklet](../pdf/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/03-solemn-mass-with-deacon.pdf) · [Cue cards](../pdf/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/03-solemn-mass-with-deacon-cue-cards.pdf) | Ages 8–14; progressive Level 1–3 roles, Deacon handoffs, and chronology. |
 
 ## Sanctuary Pictorial Dictionaries
 
