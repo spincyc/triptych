@@ -7,6 +7,19 @@ handoff, and before reporting completion. “Published,” “built,” “commi
 
 Last reconciled: 2026-12-04.
 
+## Claude 1962 Fourth Sunday of Advent, 2026-12-20
+
+<!-- promised-deliverable: claude-1962-04-advent-2026-12-20 -->
+
+**In progress: authorized; seeding.** On 2026-12-06 the maintainer asked for
+the Claude 1962 proper-study documents for the Fourth Sunday of Advent, with
+publication to `main` on completion. Sunday, 20 December 2026 is the Fourth
+Sunday of Advent, permanent identity `04`,
+`liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent`. The
+production plan records the one-provider authorization. This is an independent
+Claude production; no other provider's leaf for this identity exists or is an
+input to it.
+
 ## Claude rewrites and new studies, 2026-12-03
 
 <!-- promised-deliverable: claude-showcase-publications-2026-12-03 -->
