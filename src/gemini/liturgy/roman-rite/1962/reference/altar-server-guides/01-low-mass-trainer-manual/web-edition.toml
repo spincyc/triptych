@@ -1,0 +1,9 @@
+schema = 1
+record_type = "web-edition"
+document = "liturgy/roman-rite/1962/reference/altar-server-guides/01-low-mass-trainer-manual"
+
+eligibility = "ineligible"
+basis = "pagination-dependent"
+blocking_constructs = ["tikzpicture", "multicols"]
+rationale = "This trainer manual shares exact physical page correspondence with the Child Booklet while placing a fixed-width coaching rail beside every illustrated page; reflowing the text would break page alignment with the child edition."
+reviewed = "2026-12-06"

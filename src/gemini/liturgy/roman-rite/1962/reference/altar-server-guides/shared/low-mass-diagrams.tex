@@ -1,0 +1,249 @@
+% 1962 Low Mass monochrome graphite elevation overlays (with numbered step pins
+% 1/2/3 and clean centered legend bars so callouts never collide) + pure-TikZ
+% bird's-eye sanctuary traffic plans. Compatible with scripts/_native_print_artwork.py.
+
+\ifTrainerManualGuide
+  \newcommand{\LMPencilSceneHeight}{4.10cm}
+  \newcommand{\LMPencilPairHeight}{3.35cm}
+  \newcommand{\LMLavaboHeight}{4.10cm}
+\else
+  \newcommand{\LMPencilSceneHeight}{5.10cm}
+  \newcommand{\LMPencilPairHeight}{4.10cm}
+  \newcommand{\LMLavaboHeight}{5.00cm}
+\fi
+
+\newcommand{\LMKeyNum}[1]{%
+  \tikz[baseline=(n.base)]\node[draw=black,fill=black,text=white,rounded corners=1pt,
+    inner xsep=2.2pt,inner ysep=0.8pt,font=\sffamily\bfseries\fontsize{6.6}{7.4}\selectfont] (n) {#1};%
+}
+
+\tikzset{
+  lm pin/.style={draw=black, fill=black, text=white, rounded corners=1.2pt,
+    inner xsep=2.4pt, inner ysep=1.0pt, font=\sffamily\bfseries\fontsize{6.8}{7.4}\selectfont},
+  lm step tag/.style={draw=black, fill=white, text=black, rounded corners=1pt, line width=0.65pt,
+    inner xsep=2.2pt, inner ysep=0.9pt, font=\sffamily\bfseries\fontsize{6.6}{7.2}\selectfont},
+  lm caption/.style={anchor=north, text width=0.96\linewidth, align=center,
+    font=\sffamily\fontsize{7.4}{9.4}\selectfont, inner sep=1pt,
+    execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000\relax}},
+  lm plan wall/.style={draw=black, line width=1.1pt},
+  lm plan line/.style={draw=black!75, line width=0.55pt},
+  lm plan route/.style={draw=black, line width=0.95pt, -{Stealth[length=2.2mm]}},
+  lm plan dash/.style={draw=black!80, line width=0.8pt, densely dashed, -{Stealth[length=2.0mm]}},
+  lm ghost/.style={draw=black!70, fill=white, circle, densely dashed, inner sep=1.2pt,
+    font=\sffamily\fontsize{6.4}{7}\selectfont},
+  lm actor/.style={draw=black, fill=black, text=white, rounded corners=1.5pt, inner xsep=2.8pt,
+    inner ysep=1.2pt, font=\sffamily\bfseries\fontsize{6.8}{7.4}\selectfont},
+  lm priest/.style={draw=black, fill=white, rounded corners=1.5pt, line width=0.85pt,
+    inner xsep=3pt, inner ysep=1.2pt, font=\sffamily\bfseries\fontsize{6.8}{7.4}\selectfont},
+}
+
+% --- 1. MONOCHROME GRAPHITE ELEVATION & CLOSE-UP PLATES ---
+
+\newcommand{\LMSceneSanctuary}{%
+  \begin{center}
+  \begin{tikzpicture}
+    \node[inner sep=0pt] (art) {\includegraphics[height=\LMPencilSceneHeight]{liturgy/roman-rite/1962/reference/altar-server-guides/shared/artwork/pencil/tlm-01-low-sanctuary.png}};
+    \node[lm pin] at ($(art.north west)!0.18!(art.north east)+(0,-2.0mm)$) {1};
+    \node[lm pin] at ($(art.north west)!0.82!(art.north east)+(0,-2.0mm)$) {2};
+    \node[lm step tag] at ($(art.south west)!0.22!(art.south east)+(0,8.2mm)$) {1};
+    \node[lm step tag] at ($(art.south west)!0.25!(art.south east)+(0,11.8mm)$) {2};
+    \node[lm step tag] at ($(art.south west)!0.28!(art.south east)+(0,15.4mm)$) {3};
+    \node[lm pin] at ($(art.south west)!0.50!(art.south east)+(0,1.2mm)$) {3};
+    \node[lm pin] at ($(art.south west)!0.88!(art.south east)+(0,1.2mm)$) {4};
+    \node[lm caption] at ($(art.south)+(0,-1.8mm)$) {%
+      \LMKeyNum{1}\ Gospel Side (Left) \enspace\textperiodcentered\enspace
+      \LMKeyNum{2}\ Epistle Side (Right) \enspace\textperiodcentered\enspace
+      \LMKeyNum{3}\ Communion Rail \enspace\textperiodcentered\enspace
+      \LMKeyNum{4}\ Credence Table \enspace\textperiodcentered\enspace
+      White boxes: Altar Steps 1--3};
+  \end{tikzpicture}
+  \end{center}
+}
+
+\newcommand{\LMScenePostures}{%
+  \begin{center}
+  \begin{tikzpicture}
+    \node[inner sep=0pt] (art) {\includegraphics[height=\LMPencilPairHeight]{liturgy/roman-rite/1962/reference/altar-server-guides/shared/artwork/pencil/tlm-02-vesting-postures.png}};
+    \node[lm pin] at ($(art.south west)!0.10!(art.south east)+(0,1.0mm)$) {1};
+    \node[lm pin] at ($(art.south west)!0.29!(art.south east)+(0,1.0mm)$) {2};
+    \node[lm pin] at ($(art.south west)!0.50!(art.south east)+(0,1.0mm)$) {3};
+    \node[lm pin] at ($(art.south west)!0.70!(art.south east)+(0,1.0mm)$) {4};
+    \node[lm pin] at ($(art.south west)!0.90!(art.south east)+(0,1.0mm)$) {5};
+    \node[lm caption] at ($(art.south)+(0,-1.8mm)$) {%
+      \LMKeyNum{1}\ Stand \enspace\textperiodcentered\enspace
+      \LMKeyNum{2}\ Kneel \enspace\textperiodcentered\enspace
+      \LMKeyNum{3}\ Moderate Bow \enspace\textperiodcentered\enspace
+      \LMKeyNum{4}\ Profound Bow \enspace\textperiodcentered\enspace
+      \LMKeyNum{5}\ Genuflect};
+  \end{tikzpicture}
+  \end{center}
+}
+
+\newcommand{\LMSceneFootOfAltar}{%
+  \begin{center}
+  \begin{tikzpicture}
+    \node[inner sep=0pt] (art) {\includegraphics[height=\LMPencilSceneHeight]{liturgy/roman-rite/1962/reference/altar-server-guides/shared/artwork/pencil/tlm-03-foot-of-altar.png}};
+    \node[lm step tag] at ($(art.south west)!0.17!(art.south east)+(0,9.0mm)$) {1};
+    \node[lm step tag] at ($(art.south west)!0.20!(art.south east)+(0,12.4mm)$) {2};
+    \node[lm step tag] at ($(art.south west)!0.23!(art.south east)+(0,15.8mm)$) {3};
+    \node[lm pin] at ($(art.south west)!0.33!(art.south east)+(0,1.2mm)$) {1};
+    \node[lm pin] at ($(art.south west)!0.50!(art.south east)+(0,1.2mm)$) {2};
+    \node[lm pin] at ($(art.south west)!0.69!(art.south east)+(0,1.2mm)$) {3};
+    \node[lm caption] at ($(art.south)+(0,-1.8mm)$) {%
+      \LMKeyNum{1}\ \textbf{S2} (Left / Gospel Side) \enspace\textperiodcentered\enspace
+      \LMKeyNum{2}\ Priest at Foot of Altar \enspace\textperiodcentered\enspace
+      \LMKeyNum{3}\ \textbf{S1} (Right / Epistle Side)};
+  \end{tikzpicture}
+  \end{center}
+}
+
+\newcommand{\LMSceneMissalTransfer}{%
+  \begin{center}
+  \begin{tikzpicture}
+    \node[inner sep=0pt] (art) {\includegraphics[height=\LMPencilSceneHeight]{liturgy/roman-rite/1962/reference/altar-server-guides/shared/artwork/pencil/tlm-04-epistle-missal-transfer.png}};
+    \node[lm step tag] at ($(art.south west)!0.78!(art.south east)+(0,7.5mm)$) {1};
+    \node[lm step tag] at ($(art.south west)!0.75!(art.south east)+(0,11.0mm)$) {2};
+    \node[lm step tag] at ($(art.south west)!0.72!(art.south east)+(0,14.5mm)$) {3};
+    \node[lm pin] at ($(art.south west)!0.24!(art.south east)+(0,1.2mm)$) {1};
+    \node[lm pin] at ($(art.south west)!0.56!(art.south east)+(0,1.2mm)$) {2};
+    \node[lm pin] at ($(art.south west)!0.88!(art.south east)+(0,1.2mm)$) {3};
+    \node[lm caption] at ($(art.south)+(0,-1.8mm)$) {%
+      \LMKeyNum{1}\ \textbf{S1}: Angled Missal to Gospel \enspace\textperiodcentered\enspace
+      \LMKeyNum{2}\ Priest Bowed at Center \enspace\textperiodcentered\enspace
+      \LMKeyNum{3}\ \textbf{S2}: Waits at Epistle Side};
+  \end{tikzpicture}
+  \end{center}
+}
+
+\newcommand{\LMSceneCruets}{%
+  \begin{center}
+  \begin{tikzpicture}
+    \node[inner sep=0pt] (art) {\includegraphics[height=\LMLavaboHeight]{liturgy/roman-rite/1962/reference/altar-server-guides/shared/artwork/pencil/tlm-05-offertory-cruets.png}};
+    \node[lm pin] at ($(art.south west)!0.38!(art.south east)+(0,1.2mm)$) {1};
+    \node[lm pin] at ($(art.south west)!0.72!(art.south east)+(0,1.2mm)$) {2};
+    \node[lm caption] at ($(art.south)+(0,-1.8mm)$) {%
+      \LMKeyNum{1}\ \textbf{S1}: Wine First, Then Water (Kiss Base/Handle) \enspace\textperiodcentered\enspace
+      \LMKeyNum{2}\ Priest at Epistle Corner};
+  \end{tikzpicture}
+  \end{center}
+}
+
+\newcommand{\LMSceneLavabo}{%
+  \begin{center}
+  \begin{tikzpicture}
+    \node[inner sep=0pt] (art) {\includegraphics[height=\LMLavaboHeight]{liturgy/roman-rite/1962/reference/altar-server-guides/shared/artwork/pencil/tlm-06-lavabo.png}};
+    \node[lm pin] at ($(art.south west)!0.30!(art.south east)+(0,1.2mm)$) {1};
+    \node[lm pin] at ($(art.south west)!0.72!(art.south east)+(0,1.2mm)$) {2};
+    \node[lm caption] at ($(art.south)+(0,-1.8mm)$) {%
+      \LMKeyNum{1}\ Priest's Fingertips \enspace\textperiodcentered\enspace
+      \LMKeyNum{2}\ \textbf{S1}: Water in Right Hand, Dish in Left, Towel on Left Arm};
+  \end{tikzpicture}
+  \end{center}
+}
+
+\newcommand{\LMSceneElevation}{%
+  \begin{center}
+  \begin{tikzpicture}
+    \node[inner sep=0pt] (art) {\includegraphics[height=\LMPencilSceneHeight]{liturgy/roman-rite/1962/reference/altar-server-guides/shared/artwork/pencil/tlm-07-elevation-bell.png}};
+    \node[lm step tag] at ($(art.south west)!0.17!(art.south east)+(0,8.0mm)$) {1};
+    \node[lm step tag] at ($(art.south west)!0.20!(art.south east)+(0,11.4mm)$) {2};
+    \node[lm step tag] at ($(art.south west)!0.23!(art.south east)+(0,14.8mm)$) {3};
+    \node[lm pin] at ($(art.south west)!0.29!(art.south east)+(0,1.2mm)$) {1};
+    \node[lm pin] at ($(art.south west)!0.50!(art.south east)+(0,1.2mm)$) {2};
+    \node[lm pin] at ($(art.south west)!0.72!(art.south east)+(0,1.2mm)$) {3};
+    \node[lm caption] at ($(art.south)+(0,-1.8mm)$) {%
+      \LMKeyNum{1}\ \textbf{S2}: Kneeling Upright \enspace\textperiodcentered\enspace
+      \LMKeyNum{2}\ Priest Elevates Host / Chalice \enspace\textperiodcentered\enspace
+      \LMKeyNum{3}\ \textbf{S1}: Bell \& Chasuble Hem};
+  \end{tikzpicture}
+  \end{center}
+}
+
+\newcommand{\LMSceneCommunionPaten}{%
+  \begin{center}
+  \begin{tikzpicture}
+    \node[inner sep=0pt] (art) {\includegraphics[height=\LMPencilPairHeight]{liturgy/roman-rite/1962/reference/altar-server-guides/shared/artwork/pencil/tlm-08-communion-paten.png}};
+    \node[lm pin] at ($(art.south west)!0.28!(art.south east)+(0,1.2mm)$) {1};
+    \node[lm pin] at ($(art.south west)!0.74!(art.south east)+(0,1.2mm)$) {2};
+    \node[lm caption] at ($(art.south)+(0,-1.8mm)$) {%
+      \LMKeyNum{1}\ Hold Paten Level Under Chin \enspace\textperiodcentered\enspace
+      \LMKeyNum{2}\ Steady Flat Grip Without Tipping};
+  \end{tikzpicture}
+  \end{center}
+}
+
+\newcommand{\LMSceneAblutions}{%
+  \begin{center}
+  \begin{tikzpicture}
+    \node[inner sep=0pt] (art) {\includegraphics[height=\LMPencilSceneHeight]{liturgy/roman-rite/1962/reference/altar-server-guides/shared/artwork/pencil/tlm-09-ablutions-closing.png}};
+    \node[lm pin] at ($(art.south west)!0.25!(art.south east)+(0,1.2mm)$) {1};
+    \node[lm pin] at ($(art.south west)!0.73!(art.south east)+(0,1.2mm)$) {2};
+    \node[lm caption] at ($(art.south)+(0,-1.8mm)$) {%
+      \LMKeyNum{1}\ \textbf{S2}: Return Open Missal to Epistle \enspace\textperiodcentered\enspace
+      \LMKeyNum{2}\ \textbf{S1}: Pour Wine \& Water into Chalice};
+  \end{tikzpicture}
+  \end{center}
+}
+
+% --- 2. ARCHITECTURAL BIRD'S-EYE SANCTUARY FLOOR PLANS (PURE TIKZ) ---
+\newcommand{\LMFloorPlanBase}{%
+  \draw[lm plan wall] (0.9,2.85) rectangle (6.7,3.35);
+  \node[font=\sffamily\bfseries\fontsize{6.8}{7.6}\selectfont] at (3.8,3.10) {HIGH ALTAR (2 CANDLES)};
+  \draw[lm plan line] (3.25,3.38) rectangle (4.35,3.66);
+  \node[font=\sffamily\fontsize{5.6}{6.2}\selectfont] at (3.8,3.52) {TAB.};
+  \draw[lm plan line] (0.55,2.40) rectangle (7.05,2.85);
+  \draw[lm plan line] (0.35,2.05) rectangle (7.25,2.40);
+  \draw[lm plan line] (0.15,1.70) rectangle (7.45,2.05);
+  \node[lm step tag] at (0.72,2.62) {3};
+  \node[lm step tag] at (0.52,2.22) {2};
+  \node[lm step tag] at (0.32,1.87) {1};
+  \draw[lm plan line] (6.85,0.65) rectangle (7.75,1.35);
+  \node[font=\sffamily\bfseries\fontsize{6}{7}\selectfont, align=center] at (7.30,1.00) {CRED.};
+  \draw[lm plan wall] (0.15,0.12) -- (3.15,0.12);
+  \draw[lm plan wall] (4.45,0.12) -- (7.45,0.12);
+  \node[font=\sffamily\fontsize{6.2}{7}\selectfont] at (3.8,0.12) {RAIL};
+  \node[font=\sffamily\fontsize{6.0}{6.8}\selectfont] at (1.35,3.56) {GOSPEL (LEFT)};
+  \node[font=\sffamily\fontsize{6.0}{6.8}\selectfont] at (6.25,3.56) {EPISTLE (RIGHT)};
+}
+
+\newcommand{\LMScenePlanMissal}{%
+  \begin{center}
+  \begin{tikzpicture}[scale=\ifTrainerManualGuide 0.84\else 0.98\fi]
+    \LMFloorPlanBase
+    \node[lm priest] at (3.8,2.62) {P};
+    \node[lm ghost] (s1a) at (5.8,2.62) {S1};
+    \node[lm actor] (s1b) at (1.85,2.62) {S1};
+    \node[lm actor] (s2) at (6.0,1.15) {S2};
+    \draw[lm plan route] (s1a) -- (5.8,1.38) -- (3.8,1.38) node[below,yshift=-1pt,font=\sffamily\fontsize{6}{7}\selectfont]{Genuflect at center} -- (1.85,1.38) -- (s1b);
+    \node[font=\sffamily\bfseries\fontsize{6.4}{7}\selectfont, fill=white, inner sep=1pt] at (3.8,1.62) {1 $\rightarrow$ 2 $\rightarrow$ 3};
+  \end{tikzpicture}
+  \end{center}
+}
+
+\newcommand{\LMScenePlanOffertory}{%
+  \begin{center}
+  \begin{tikzpicture}[scale=\ifTrainerManualGuide 0.84\else 0.98\fi]
+    \LMFloorPlanBase
+    \node[lm priest] at (5.45,2.62) {P};
+    \node[lm ghost] (s1g) at (6.45,1.05) {S1};
+    \node[lm actor] (s1f) at (6.10,2.22) {S1};
+    \node[lm actor] (s2f) at (1.55,1.20) {S2};
+    \draw[lm plan route] (s1g) -- (6.10,1.60) -- (s1f);
+    \node[font=\sffamily\fontsize{6}{7}\selectfont, fill=white, inner sep=1pt] at (4.85,1.10) {Cruets $\rightarrow$ Lavabo};
+  \end{tikzpicture}
+  \end{center}
+}
+
+\newcommand{\LMScenePlanClosing}{%
+  \begin{center}
+  \begin{tikzpicture}[scale=\ifTrainerManualGuide 0.84\else 0.98\fi]
+    \LMFloorPlanBase
+    \node[lm priest] at (5.55,2.62) {P};
+    \node[lm actor] (s1) at (6.20,2.22) {S1};
+    \node[lm ghost] (s2g) at (1.85,2.62) {S2};
+    \node[lm actor] (s2f) at (5.45,1.12) {S2};
+    \draw[lm plan dash] (s2g) -- (1.85,1.35) -- (3.8,1.35) -- (s2f);
+    \node[font=\sffamily\fontsize{6}{7}\selectfont, fill=white, inner sep=1pt] at (3.55,0.68) {S2 crosses behind S1 on floor};
+  \end{tikzpicture}
+  \end{center}
+}

@@ -1,0 +1,185 @@
+% 1962 Sung Mass (Missa Cantata & Solemn Mass) monochrome graphite elevation
+% overlays + architectural bird's-eye sanctuary floor plans.
+% Every public diagram macro ends with *Diagram per scripts/_native_print_artwork.py.
+
+\newcommand{\SungKeyNum}[1]{%
+  \tikz[baseline=(n.base)]\node[draw=black,fill=black,text=white,rounded corners=1pt,
+    inner xsep=2.2pt,inner ysep=0.8pt,font=\sffamily\bfseries\fontsize{6.6}{7.4}\selectfont] (n) {#1};%
+}
+
+\tikzset{
+  sung pin/.style={draw=black, fill=black, text=white, rounded corners=1.2pt,
+    inner xsep=2.4pt, inner ysep=1.0pt, font=\sffamily\bfseries\fontsize{6.8}{7.4}\selectfont},
+  sung step tag/.style={draw=black, fill=white, text=black, rounded corners=1pt, line width=0.65pt,
+    inner xsep=2.2pt, inner ysep=0.9pt, font=\sffamily\bfseries\fontsize{6.6}{7.2}\selectfont},
+  sung caption/.style={anchor=north, text width=0.96\linewidth, align=center,
+    font=\sffamily\fontsize{7.4}{9.4}\selectfont, inner sep=1pt,
+    execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000\relax}},
+  sung plan wall/.style={draw=black, line width=1.05pt},
+  sung plan line/.style={draw=black!75, line width=0.55pt},
+  sung plan route/.style={draw=black, line width=0.9pt, -{Stealth[length=2.1mm]}},
+  sung plan dash/.style={draw=black!80, line width=0.75pt, densely dashed, -{Stealth[length=1.9mm]}},
+  sung actor/.style={draw=black, fill=black, text=white, rounded corners=1.4pt, inner xsep=2.6pt,
+    inner ysep=1.1pt, font=\sffamily\bfseries\fontsize{6.6}{7.2}\selectfont},
+  sung clergy/.style={draw=black, fill=white, rounded corners=1.4pt, line width=0.8pt,
+    inner xsep=2.8pt, inner ysep=1.1pt, font=\sffamily\bfseries\fontsize{6.6}{7.2}\selectfont},
+}
+
+% --- 1. MONOCHROME GRAPHITE ELEVATION & CLOSE-UP PLATES ---
+
+\newcommand{\CantataEntranceDiagram}{%
+  \begin{center}
+  \begin{tikzpicture}
+    \node[inner sep=0pt] (art) {\includegraphics[height=5.2cm]{liturgy/roman-rite/1962/reference/altar-server-guides/shared/artwork/pencil/tlm-10-sung-sanctuary-entrance.png}};
+    \node[sung pin] at ($(art.south west)!0.18!(art.south east)+(0,1.2mm)$) {1};
+    \node[sung pin] at ($(art.south west)!0.50!(art.south east)+(0,1.2mm)$) {2};
+    \node[sung pin] at ($(art.south west)!0.82!(art.south east)+(0,1.2mm)$) {3};
+    \node[sung caption] at ($(art.south)+(0,-1.8mm)$) {%
+      \textbf{1962 Missa Cantata (6 Candles):}\enspace
+      \SungKeyNum{1}\ Left Acolyte \& Thurifer \enspace\textperiodcentered\enspace
+      \SungKeyNum{2}\ Celebrant \& MC (Center) \enspace\textperiodcentered\enspace
+      \SungKeyNum{3}\ Right Acolyte};
+  \end{tikzpicture}
+  \end{center}
+}
+
+\newcommand{\CantataIncenseDiagram}{%
+  \begin{center}
+  \begin{tikzpicture}
+    \node[inner sep=0pt] (art) {\includegraphics[height=4.8cm]{liturgy/roman-rite/1962/reference/altar-server-guides/shared/artwork/pencil/tlm-11-thurible-incensation.png}};
+    \node[sung pin] at ($(art.south west)!0.33!(art.south east)+(0,1.2mm)$) {1};
+    \node[sung pin] at ($(art.south west)!0.65!(art.south east)+(0,1.2mm)$) {2};
+    \node[sung pin] at ($(art.south west)!0.87!(art.south east)+(0,1.2mm)$) {3};
+    \node[sung caption] at ($(art.south)+(0,-1.8mm)$) {%
+      \SungKeyNum{1}\ Celebrant Imposes Incense \enspace\textperiodcentered\enspace
+      \SungKeyNum{2}\ \textbf{TH}: Open Thurible \enspace\textperiodcentered\enspace
+      \SungKeyNum{3}\ \textbf{BB}: Incense Boat};
+  \end{tikzpicture}
+  \end{center}
+}
+
+\newcommand{\CantataTorchesDiagram}{%
+  \begin{center}
+  \begin{tikzpicture}
+    \node[inner sep=0pt] (art) {\includegraphics[height=5.0cm]{liturgy/roman-rite/1962/reference/altar-server-guides/shared/artwork/pencil/tlm-12-cantata-gospel-torches.png}};
+    \node[sung pin] at ($(art.south west)!0.17!(art.south east)+(0,1.2mm)$) {1};
+    \node[sung pin] at ($(art.south west)!0.34!(art.south east)+(0,1.2mm)$) {2};
+    \node[sung pin] at ($(art.south west)!0.57!(art.south east)+(0,1.2mm)$) {3};
+    \node[sung pin] at ($(art.south west)!0.71!(art.south east)+(0,1.2mm)$) {4};
+    \node[sung pin] at ($(art.south west)!0.88!(art.south east)+(0,1.2mm)$) {5};
+    \node[sung caption] at ($(art.south)+(0,-1.8mm)$) {%
+      \SungKeyNum{1}--\SungKeyNum{4}\ Torchbearers T1--T4 Kneeling in Line \enspace\textperiodcentered\enspace
+      \SungKeyNum{5}\ \textbf{TH}: Incense at Elevation (With-Incense Branch)};
+  \end{tikzpicture}
+  \end{center}
+}
+
+\newcommand{\CommunionPatenDiagram}{%
+  \begin{center}
+  \begin{tikzpicture}
+    \node[inner sep=0pt] (art) {\includegraphics[height=4.2cm]{liturgy/roman-rite/1962/reference/altar-server-guides/shared/artwork/pencil/tlm-08-communion-paten.png}};
+    \node[sung pin] at ($(art.south west)!0.28!(art.south east)+(0,1.2mm)$) {1};
+    \node[sung pin] at ($(art.south west)!0.74!(art.south east)+(0,1.2mm)$) {2};
+    \node[sung caption] at ($(art.south)+(0,-1.8mm)$) {%
+      \SungKeyNum{1}\ Hold Paten Level Under Chin \enspace\textperiodcentered\enspace
+      \SungKeyNum{2}\ Steady Flat Handle Grip};
+  \end{tikzpicture}
+  \end{center}
+}
+
+\newcommand{\SolemnGospelDiagram}{%
+  \begin{center}
+  \begin{tikzpicture}
+    \node[inner sep=0pt] (art) {\includegraphics[height=5.1cm]{liturgy/roman-rite/1962/reference/altar-server-guides/shared/artwork/pencil/tlm-13-solemn-entrance-gospel.png}};
+    \node[sung pin] at ($(art.south west)!0.13!(art.south east)+(0,1.2mm)$) {1};
+    \node[sung pin] at ($(art.south west)!0.31!(art.south east)+(0,1.2mm)$) {2};
+    \node[sung pin] at ($(art.south west)!0.50!(art.south east)+(0,1.2mm)$) {3};
+    \node[sung pin] at ($(art.south west)!0.84!(art.south east)+(0,1.2mm)$) {4};
+    \node[sung caption] at ($(art.south)+(0,-1.8mm)$) {%
+      \SungKeyNum{1}\ Ac1/Ac2 Candles \& Th \enspace\textperiodcentered\enspace
+      \SungKeyNum{2}\ Subdeacon Holds Gospel Book \enspace\textperiodcentered\enspace
+      \SungKeyNum{3}\ Deacon Proclaims \enspace\textperiodcentered\enspace
+      \SungKeyNum{4}\ Celebrant at Altar};
+  \end{tikzpicture}
+  \end{center}
+}
+
+\newcommand{\SolemnOffertoryDiagram}{%
+  \begin{center}
+  \begin{tikzpicture}
+    \node[inner sep=0pt] (art) {\includegraphics[height=5.0cm]{liturgy/roman-rite/1962/reference/altar-server-guides/shared/artwork/pencil/tlm-14-solemn-offertory-pax.png}};
+    \node[sung pin] at ($(art.south west)!0.36!(art.south east)+(0,1.2mm)$) {1};
+    \node[sung pin] at ($(art.south west)!0.60!(art.south east)+(0,1.2mm)$) {2};
+    \node[sung pin] at ($(art.south west)!0.85!(art.south east)+(0,1.2mm)$) {3};
+    \node[sung caption] at ($(art.south)+(0,-1.8mm)$) {%
+      \SungKeyNum{1}\ Subdeacon (Humeral Veil \& Paten) \enspace\textperiodcentered\enspace
+      \SungKeyNum{2}\ Deacon Assists Celebrant \enspace\textperiodcentered\enspace
+      \SungKeyNum{3}\ \textbf{MC} + \textbf{Ac1}/\textbf{Ac2} at Credence};
+  \end{tikzpicture}
+  \end{center}
+}
+
+% --- 2. ARCHITECTURAL BIRD'S-EYE SANCTUARY FLOOR PLANS ---
+
+\newcommand{\CantataFloorPlanDiagram}{%
+  \begin{center}
+  \begin{tikzpicture}[scale=0.95]
+    \draw[sung plan wall] (1.6,3.4) rectangle (8.4,4.0);
+    \node[font=\sffamily\bfseries\fontsize{7.4}{8.2}\selectfont] at (5.0,3.70) {HIGH ALTAR (6 CANDLES)};
+    \draw[sung plan line] (1.1,2.9) rectangle (8.9,3.4);
+    \draw[sung plan line] (0.8,2.5) rectangle (9.2,2.9);
+    \draw[sung plan line] (0.5,2.1) rectangle (9.5,2.5);
+    \node[sung step tag] at (1.30,3.15) {3};
+    \node[sung step tag] at (1.00,2.70) {2};
+    \node[sung step tag] at (0.70,2.30) {1};
+    \draw[sung plan line] (8.8,0.8) rectangle (9.9,1.7);
+    \node[font=\sffamily\bfseries\fontsize{6.2}{7}\selectfont] at (9.35,1.25) {CRED.};
+    \draw[sung plan line] (0.1,0.8) rectangle (1.2,1.7);
+    \node[font=\sffamily\bfseries\fontsize{6.2}{7}\selectfont] at (0.65,1.25) {SEDILIA};
+    \node[sung clergy] at (5.0,3.15) {P};
+    \node[sung actor] at (8.85,2.30) {MC};
+    \node[sung actor] at (7.50,1.55) {Ac1};
+    \node[sung actor] at (2.2,1.55) {Ac2};
+    \node[sung actor] at (8.15,0.55) {TH / BB};
+    \node[sung actor] at (2.8,0.95) {T1};
+    \node[sung actor] at (4.2,0.95) {T2};
+    \node[sung actor] at (5.8,0.95) {T3};
+    \node[sung actor] at (7.2,0.95) {T4};
+    \draw[sung plan route] (7.50,1.78) -- (7.50,2.30) -- (6.20,2.30);
+    \draw[sung plan dash] (8.15,0.78) -- (8.15,2.70) -- (6.80,2.70);
+    \node[font=\sffamily\fontsize{6.4}{7.2}\selectfont] at (5.0,0.22) {Inner path: Ac1/Ac2 cruets \& Lavabo \quad\textperiodcentered\quad Outer path: TH/BB incense \quad\textperiodcentered\quad Floor line: T1--T4 torches};
+  \end{tikzpicture}
+  \end{center}
+}
+
+\newcommand{\SolemnFloorPlanDiagram}{%
+  \begin{center}
+  \begin{tikzpicture}[scale=0.95]
+    \draw[sung plan wall] (1.6,3.4) rectangle (8.4,4.0);
+    \node[font=\sffamily\bfseries\fontsize{7.4}{8.2}\selectfont] at (5.0,3.70) {HIGH ALTAR (6 CANDLES \textperiodcentered\ SOLEMN MASS)};
+    \draw[sung plan line] (1.1,2.9) rectangle (8.9,3.4);
+    \draw[sung plan line] (0.8,2.5) rectangle (9.2,2.9);
+    \draw[sung plan line] (0.5,2.1) rectangle (9.5,2.5);
+    \node[sung step tag] at (1.30,3.15) {3};
+    \node[sung step tag] at (1.00,2.70) {2};
+    \node[sung step tag] at (0.70,2.30) {1};
+    \draw[sung plan line] (8.8,0.8) rectangle (9.9,1.7);
+    \node[font=\sffamily\bfseries\fontsize{6.2}{7}\selectfont] at (9.35,1.25) {CRED.};
+    \draw[sung plan line] (0.1,0.8) rectangle (1.2,1.7);
+    \node[font=\sffamily\bfseries\fontsize{6.2}{7}\selectfont] at (0.65,1.25) {GOSPEL};
+    \node[sung clergy] at (5.0,3.15) {P};
+    \node[sung clergy] at (5.0,2.70) {D};
+    \node[sung clergy] at (5.0,2.30) {SD};
+    \node[sung actor] at (7.3,2.30) {MC};
+    \node[sung actor] at (7.9,1.55) {Ac1};
+    \node[sung actor] at (6.7,1.55) {Ac2};
+    \node[sung actor] at (8.3,0.55) {Th / Bb};
+    \node[sung actor] at (2.8,0.95) {Tb1};
+    \node[sung actor] at (4.2,0.95) {Tb2};
+    \node[sung actor] at (5.8,0.95) {Tb3};
+    \node[sung actor] at (7.2,0.95) {Tb4};
+    \draw[sung plan route] (5.0,2.05) -- (1.8,2.05) -- (1.8,1.30);
+    \node[font=\sffamily\fontsize{6.4}{7.2}\selectfont] at (5.0,0.22) {Sacred Ministers in file (P--D--SD) on steps 3--2--1 \quad\textperiodcentered\quad Gospel procession moves left \quad\textperiodcentered\quad Credence team right};
+  \end{tikzpicture}
+  \end{center}
+}

@@ -1,0 +1,9 @@
+schema = 1
+record_type = "web-edition"
+document = "liturgy/roman-rite/1962/reference/altar-server-guides/01-low-mass-flash-cards"
+
+eligibility = "ineligible"
+basis = "duplex-cards"
+blocking_constructs = ["overlay-picture", "zero-margin-geometry", "tikzpicture"]
+rationale = "This deck is a zero-margin, eight-up cut-out card sheet drawn with absolute TikZ overlay coordinates and row-mirrored backs for long-edge duplex printing; the physical page geometry is the artifact."
+reviewed = "2026-12-06"

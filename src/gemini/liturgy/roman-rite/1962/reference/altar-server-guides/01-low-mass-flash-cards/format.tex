@@ -1,0 +1,44 @@
+% Exact 8-up portrait US Letter zero-margin card grid for 1962 Low Mass Flash Cards.
+% Card size: 3.95in x 2.45in; x in {0.25, 4.30}; y in {8.28, 5.76, 3.24, 0.72}.
+% Fixed 11.5pt / 13.5pt body text — never shrinks to fit per profile contract.
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+\newcommand{\LowMassQualifiedCue}[2]{%
+  #1\par\vspace{6pt}%
+  {\sffamily\bfseries\fontsize{7.4}{8.6}\selectfont #2}%
+}
+
+% 5 args: x-inch, y-inch, card-number (01..22), stage, cue body
+\newcommand{\LowMassFrontCard}[5]{%
+  \draw[line width=0.55pt, draw=black] (#1,#2) rectangle ++(3.95,2.45);
+  \fill[black] (#1,#2+2.06) rectangle ++(3.95,0.39);
+  \node[anchor=west, text=white, font=\sffamily\bfseries\fontsize{7.8}{8.6}\selectfont]
+    at (#1+0.12,#2+2.255) {#3 \textperiodcentered\ PRIEST / LOW MASS / #4};
+  \node[anchor=north west, text width=3.65in, align=left, inner sep=0pt]
+    at (#1+0.15,#2+1.92) {%
+      {\fontsize{11.5}{13.5}\selectfont\RaggedRight \SpokenCue{#5}\par}};
+}
+
+% 5 args: x-inch, y-inch, card-number (01..22), stage, canonical bold Latin answer ONLY
+\newcommand{\LowMassBackCard}[5]{%
+  \draw[line width=0.55pt, draw=black] (#1,#2) rectangle ++(3.95,2.45);
+  \draw[line width=0.55pt, draw=black] (#1,#2+2.06) -- ++(3.95,0);
+  \node[anchor=west, text=black, font=\sffamily\bfseries\fontsize{7.8}{8.6}\selectfont]
+    at (#1+0.12,#2+2.255) {#3 \textperiodcentered\ BOTH / LOW MASS / #4};
+  \node[anchor=north west, text width=3.65in, align=left, inner sep=0pt]
+    at (#1+0.15,#2+1.92) {%
+      {\fontsize{11.5}{13.5}\selectfont\bfseries\RaggedRight \SpokenResponse{#5}\par}};
+}
+
+% Compact revision and rights notice in the bottom margin below the final back grid.
+\newcommand{\LowMassFinalNotice}{%
+  \node[anchor=south, text width=7.9in, align=center, inner sep=0pt]
+    at (4.25,0.12) {%
+      \fontsize{6.8}{7.8}\selectfont
+      Last revised (UTC): \AIDocumentRevisionTimestampValue\quad\textperiodcentered\quad
+      Altar-server flash cards: CC BY 4.0; received Latin dialogues retain pre-1931 public-domain status (checked against the 1962 \emph{Missale Romanum}). Print key and safety notes live in \emph{Serving Low Mass: Trainer Manual}. See \texttt{LICENSE} and \texttt{THIRD\_PARTY.md}.%
+    };
+}
