@@ -1,0 +1,9 @@
+schema = 1
+record_type = "web-edition"
+document = "liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/01-simple-mass-trainer-manual"
+
+eligibility = "ineligible"
+basis = "pagination-dependent"
+blocking_constructs = ["tikzpicture", "multicols"]
+rationale = "This trainer manual shares exact physical page correspondence with the Simple Mass Child Booklet while placing a fixed-width GIRM coaching rail beside each illustrated scene; reflow breaks child/trainer synchronization."
+reviewed = "2026-12-06"

@@ -1,0 +1,136 @@
+% Page-matched Simple Mass booklet and trainer manual layout (Postconciliar Roman Rite).
+% Guarantees strict 1-to-1 physical page correspondence between 01-simple-mass
+% and 01-simple-mass-trainer-manual from one shared simple-mass-ceremony.tex.
+
+\geometry{letterpaper, margin=0.50in}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.32em}
+
+\newcommand{\SMTrainerNote}[2]{%
+  \par\noindent{\sffamily\bfseries\fontsize{7.6}{8.8}\selectfont #1}\par
+  \vspace{0.12em}
+  {\fontsize{8.6}{10.1}\selectfont\RaggedRight #2\par}
+  \vspace{0.48em}
+}
+
+\newcommand{\SMStageBand}[2]{%
+  \noindent\begin{tikzpicture}[trim left=0pt, trim right=\linewidth]
+    \node[fill=black, text=white, anchor=west, inner xsep=5pt, inner ysep=2.6pt,
+      font=\sffamily\bfseries\fontsize{8.2}{9.2}\selectfont] (st) {#1};
+    \node[anchor=west, xshift=6pt, font=\bfseries\fontsize{12.5}{14}\selectfont] at (st.east) {#2};
+    \node[anchor=east, font=\sffamily\bfseries\fontsize{8.2}{9.2}\selectfont] at (\linewidth,0) {Page \thepage};
+    \draw[line width=0.9pt] (0.45pt,-0.30) -- (\linewidth-0.45pt,-0.30);
+  \end{tikzpicture}\par\vspace{0.28em}
+}
+
+\newcommand{\BeginSMPage}[3]{%
+  \clearpage
+  \thispagestyle{empty}%
+  \ifTrainerManualGuide
+    \noindent\begin{minipage}[t]{0.215\textwidth}%
+      \vspace{0pt}\RaggedRight
+      {\sffamily\bfseries\fontsize{7.2}{8.2}\selectfont
+        \fbox{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{\centering MATCHES CHILD PAGE \thepage}}}\par
+      \vspace{0.38em}
+      {\sffamily\bfseries\fontsize{8.0}{9.0}\selectfont TRAINER RAIL}\par
+      \vspace{0.18em}\hrule height 0.6pt\vspace{0.42em}
+      #3
+    \end{minipage}%
+    \hspace{0.015\textwidth}%
+    \vrule width 0.65pt%
+    \hspace{0.018\textwidth}%
+    \begin{minipage}[t]{0.745\textwidth}%
+      \vspace{0pt}\RaggedRight
+      \SMStageBand{#1}{#2}%
+  \else
+    \noindent\begin{minipage}[t]{\textwidth}%
+      \vspace{0pt}\RaggedRight
+      \SMStageBand{#1}{#2}%
+  \fi
+}
+
+\newcommand{\ContinueSMPairedScene}[3]{%
+  \par\vspace{0.35em}\hrule height 0.5pt\vspace{0.32em}%
+  \noindent{\sffamily\bfseries\fontsize{8.0}{9.0}\selectfont #1}\hspace{0.55em}%
+  {\bfseries\fontsize{11.0}{12.5}\selectfont #2}\par
+  \ifTrainerManualGuide
+    \if\relax\detokenize{#3}\relax\else
+      \vspace{0.12em}{\sffamily\fontsize{7.8}{9.0}\selectfont\textbf{Trainer:} #3\par}%
+    \fi
+  \fi
+  \vspace{0.18em}%
+}
+
+\newcommand{\EndSMPage}{%
+    \end{minipage}\par
+}
+
+% Rights-clean cue block (liturgical cue, assembly response reminder, optional PD ancient Latin)
+\newcommand{\SMCueBlock}[3]{%
+  \begin{tcolorbox}[enhanced, sharp corners, colback=white, colframe=black,
+    boxrule=0.55pt, left=6pt, right=6pt, top=4pt, bottom=4pt,
+    before skip=3.5pt, after skip=3.5pt, halign=flush left]
+    \RaggedRight
+    \ifTrainerManualGuide
+      {\fontsize{9.4}{11.0}\selectfont\textbf{Listen \& Watch:}\enspace #1\par}%
+      \vspace{1.8pt}%
+      {\fontsize{9.6}{11.2}\selectfont\textbf{Voice:}\enspace #2\par}%
+      \if\relax\detokenize{#3}\relax\else
+        \vspace{1.5pt}{\fontsize{8.5}{9.8}\selectfont\textbf{Latin form (optional):}\enspace #3\par}%
+      \fi
+    \else
+      {\fontsize{10.5}{12.3}\selectfont\textbf{Listen \& Watch:}\enspace #1\par}%
+      \vspace{2pt}%
+      {\fontsize{10.8}{12.6}\selectfont\textbf{Voice:}\enspace #2\par}%
+      \if\relax\detokenize{#3}\relax\else
+        \vspace{2pt}{\fontsize{9.2}{10.8}\selectfont\textbf{Latin form (optional):}\enspace #3\par}%
+      \fi
+    \fi
+  \end{tcolorbox}%
+}
+
+\newcommand{\SMAction}[3]{%
+  \par\vspace{0.20em}%
+  \noindent\RoleTag{#1}\hspace{0.45em}#2\par\nopagebreak\vspace{0.12em}%
+  \ifTrainerManualGuide
+    {\fontsize{9.8}{11.4}\selectfont #3\par}
+  \else
+    {\fontsize{11.4}{13.2}\selectfont #3\par}
+  \fi
+}
+
+\newcommand{\SMWarning}[2]{%
+  \begin{tcolorbox}[enhanced, sharp corners, colback=white, frame hidden,
+    borderline west={1.6pt}{0pt}{black}, left=6pt, right=2pt, top=2.2pt, bottom=2.2pt,
+    before skip=3pt, after skip=3pt, halign=flush left]
+    \RaggedRight
+    \ifTrainerManualGuide
+      {\fontsize{8.8}{10.2}\selectfont\textbf{#1:}\enspace #2\par}%
+    \else
+      {\fontsize{9.8}{11.4}\selectfont\textbf{#1:}\enspace #2\par}%
+    \fi
+  \end{tcolorbox}%
+}
+
+\newcommand{\SMFinishBar}[2]{%
+  \vfill
+  \hrule height 0.45pt\vspace{0.22em}
+  \ifTrainerManualGuide
+    {\fontsize{8.6}{9.9}\selectfont\textbf{End position:}\enspace #1\par
+     \textbf{Check aloud:}\enspace #2\par}
+  \else
+    {\fontsize{9.5}{11.0}\selectfont\textbf{End position:}\enspace #1\par
+     \textbf{Check aloud:}\enspace #2\par}
+  \fi
+}
+
+\newcommand{\SMModelKeyLine}{%
+  \par\vspace{0.12em}\noindent{\sffamily\bfseries\fontsize{7.4}{8.4}\selectfont
+    MODEL SANCTUARY:\enspace
+    ALTAR (FREESTANDING) \textperiodcentered\
+    AMBO (LEFT) \textperiodcentered\
+    CHAIR \& CREDENCE (RIGHT) \textperiodcentered\
+    S1 = BOOK \& BELL \textperiodcentered\
+    S2 = CRUETS \& LAVABO}\par\vspace{0.15em}
+}

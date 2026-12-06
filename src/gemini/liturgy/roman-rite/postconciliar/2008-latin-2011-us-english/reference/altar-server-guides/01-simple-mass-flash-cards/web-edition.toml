@@ -1,0 +1,9 @@
+schema = 1
+record_type = "web-edition"
+document = "liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/01-simple-mass-flash-cards"
+
+eligibility = "ineligible"
+basis = "duplex-cards"
+blocking_constructs = ["overlay-picture", "zero-margin-geometry", "tikzpicture"]
+rationale = "This flash-card deck uses zero-margin eight-up absolute TikZ positioning with row-mirrored backs for long-edge duplex printing; the cut-card sheet geometry cannot survive HTML reflow."
+reviewed = "2026-12-06"

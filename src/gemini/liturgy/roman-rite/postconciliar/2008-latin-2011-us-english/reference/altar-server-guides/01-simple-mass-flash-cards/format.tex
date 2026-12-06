@@ -1,0 +1,38 @@
+% Exact 8-up portrait US Letter zero-margin card grid for Postconciliar Simple Mass Flash Cards.
+% Card size: 3.95in x 2.45in; x in {0.25, 4.30}; y in {8.28, 5.76, 3.24, 0.72}.
+% Fixed 11.5pt / 13.5pt prompt & action text — strictly zero verbatim ICEL English.
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+% 5 args: x-inch, y-inch, card-number (01..24), stage, cue prompt
+\newcommand{\SimpleMassFrontCard}[5]{%
+  \draw[line width=0.55pt, draw=black] (#1,#2) rectangle ++(3.95,2.45);
+  \fill[black] (#1,#2+2.06) rectangle ++(3.95,0.39);
+  \node[anchor=west, text=white, font=\sffamily\bfseries\fontsize{7.6}{8.4}\selectfont]
+    at (#1+0.12,#2+2.255) {#3 \textperiodcentered\ CUE / SIMPLE MASS / #4};
+  \node[anchor=north west, text width=3.65in, align=left, inner sep=0pt]
+    at (#1+0.15,#2+1.92) {%
+      {\fontsize{11.5}{13.5}\selectfont\RaggedRight #5\par}};
+}
+
+% 5 args: x-inch, y-inch, card-number (01..24), stage, pictogram + immediate bold action
+\newcommand{\SimpleMassBackCard}[5]{%
+  \draw[line width=0.55pt, draw=black] (#1,#2) rectangle ++(3.95,2.45);
+  \draw[line width=0.55pt, draw=black] (#1,#2+2.06) -- ++(3.95,0);
+  \node[anchor=west, text=black, font=\sffamily\bfseries\fontsize{7.6}{8.4}\selectfont]
+    at (#1+0.12,#2+2.255) {#3 \textperiodcentered\ ACTION / SIMPLE MASS / #4};
+  \node[anchor=north west, text width=3.65in, align=left, inner sep=0pt]
+    at (#1+0.15,#2+1.92) {%
+      {\fontsize{10.8}{12.8}\selectfont\RaggedRight #5\par}};
+}
+
+\newcommand{\SimpleMassFinalNotice}{%
+  \node[anchor=south, text width=7.9in, align=center, inner sep=0pt]
+    at (4.25,0.12) {%
+      \fontsize{6.6}{7.6}\selectfont
+      Last revised (UTC): \AIDocumentRevisionTimestampValue\quad\textperiodcentered\quad
+      Altar-server training cards (2008 Latin / 2011 U.S.\ General Instruction of the Roman Missal [GIRM]; RS = \emph{Redemptionis Sacramentum}); CC BY 4.0. Spoken English prayers belong to the parish's approved \emph{Roman Missal}. Print key and safety notes live in \emph{Serving Simple Mass: Trainer Manual}. See \texttt{LICENSE} and \texttt{THIRD\_PARTY.md}.%
+    };
+}

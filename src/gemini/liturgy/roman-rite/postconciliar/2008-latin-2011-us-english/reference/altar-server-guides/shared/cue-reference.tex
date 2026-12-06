@@ -1,0 +1,305 @@
+% Single-owner rights-clean Postconciliar Roman Rite ritual cue bank (PC01-PC20),
+% public-domain ancient Latin dialogue reference (pre-1931 witnesses),
+% GIRM voice/posture summary, and 18-card six-up duplex Deck 1 (PC-Q01 to PC-Q18).
+%
+% RIGHTS BOUNDARY: Zero copyrighted ICEL 2010 English Order of Mass wording and
+% zero withheld post-1929 Latin new matter appear anywhere in this file.
+
+\makeatletter
+\newcommand{\RegisterPCCue}[6]{%
+  \expandafter\gdef\csname PC@Title@#1\endcsname{#2}%
+  \expandafter\gdef\csname PC@Stage@#1\endcsname{#3}%
+  \expandafter\gdef\csname PC@Trigger@#1\endcsname{#4}%
+  \expandafter\gdef\csname PC@Action@#1\endcsname{#5}%
+  \expandafter\gdef\csname PC@Locus@#1\endcsname{#6}%
+}
+\newcommand{\RegisterPCLatin}[4]{%
+  \expandafter\gdef\csname PC@Latin@#1\endcsname{#2}%
+  \expandafter\gdef\csname PC@Sound@#1\endcsname{#3}%
+  \expandafter\gdef\csname PC@Meaning@#1\endcsname{#4}%
+}
+\newcommand{\PCCueTitle}[1]{\csname PC@Title@#1\endcsname}
+\newcommand{\PCCueStage}[1]{\csname PC@Stage@#1\endcsname}
+\newcommand{\PCCueTrigger}[1]{\csname PC@Trigger@#1\endcsname}
+\newcommand{\PCCueAction}[1]{\csname PC@Action@#1\endcsname}
+\newcommand{\PCCueLocus}[1]{\csname PC@Locus@#1\endcsname}
+\newcommand{\PCLatin}[1]{\csname PC@Latin@#1\endcsname}
+\newcommand{\PCSound}[1]{\csname PC@Sound@#1\endcsname}
+\newcommand{\PCMeaning}[1]{\csname PC@Meaning@#1\endcsname}
+\makeatother
+
+% ==============================================================================
+% 1. CANONICAL 20-CUE POSTCONCILIAR INVENTORY (PC01-PC20)
+% ==============================================================================
+
+\RegisterPCCue{PC01}{Entrance Reverence at the Altar}{Introductory Rites}
+  {Procession arrives before the sanctuary steps and altar.}
+  {Cross and candle bearers make a head bow only (never genuflect while carrying); free-handed servers genuflect once if the tabernacle stands in the sanctuary, otherwise make a profound bow to the altar.}
+  {GIRM 122, 188, 274--275}
+\RegisterPCLatin{PC01}{---}{---}{Silent reverence before the altar and tabernacle.}
+
+\RegisterPCCue{PC02}{Sign of the Cross and Greeting}{Introductory Rites}
+  {Priest begins Mass at the presidential chair with the Trinitarian invocation and liturgical greeting.}
+  {Stand upright with hands joined; trace the Sign of the Cross cleanly and join the assembly's response from the approved Missal.}
+  {GIRM 50, 124}
+\RegisterPCLatin{PC02}{\SpokenCue{In nomine Patris, et Filii, et Spiritus Sancti.} \SpokenResponse{Amen.} / \SpokenCue{Dominus vobiscum.} \SpokenResponse{Et cum spiritu tuo.}}{een NOH-mee-neh PAH-trees... AH-mehn / DOH-mee-noos voh-BEE-skoom — eht koom SPEE-ree-too TOO-oh.}{In the name of the Father... Amen; The Lord be with you — And with thy spirit.}
+
+\RegisterPCCue{PC03}{Penitential Act and Kyrie}{Introductory Rites}
+  {Priest invites the assembly to acknowledge their sins and leads the Penitential Act and sixfold Kyrie.}
+  {Stand upright; during the Confiteor strike the breast lightly at the fault phrase; join the sixfold Kyrie responses with the assembly.}
+  {GIRM 51--52, 125}
+\RegisterPCLatin{PC03}{\SpokenCue{Kyrie, eleison.} \SpokenResponse{Kyrie, eleison.} / \SpokenCue{Christe, eleison.} \SpokenResponse{Christe, eleison.}}{KEE-ree-eh eh-LEH-ee-sohn / KREE-steh eh-LEH-ee-sohn.}{Lord, have mercy / Christ, have mercy (sixfold arrangement).}
+
+\RegisterPCCue{PC04}{Gloria in Excelsis}{Introductory Rites}
+  {Priest intones the Gloria on Sundays outside Advent and Lent, solemnities, and feasts.}
+  {Stand upright with hands joined; bow the head at the name of Jesus Christ (GIRM 275a) and, where parish custom directs, at the prayer to receive our petition.}
+  {GIRM 53, 275a}
+\RegisterPCLatin{PC04}{Gloria in excelsis Deo...}{GLOH-ree-ah een ehk-SHEHL-sees DEH-oh...}{Glory to God in the highest.}
+
+\RegisterPCCue{PC05}{Collect (Opening Prayer) at the Chair}{Introductory Rites}
+  {Priest says the invitation to pray after the Gloria (or Penitential Act).}
+  {Book server steps cleanly before the priest at the chair, holds the open Roman Missal steady against chest and forearms, waits through the pause and prayer, responds Amen with the assembly, then closes or returns the book.}
+  {GIRM 54, 127, 189}
+\RegisterPCLatin{PC05}{\SpokenCue{Oremus.} ... \SpokenResponse{Amen.}}{oh-REH-moos ... AH-mehn.}{Let us pray ... So be it.}
+
+\RegisterPCCue{PC06}{Readings, Psalm, and Homily}{Liturgy of the Word}
+  {Collect concludes and the lector approaches the ambo.}
+  {Sit attentively on the server bench with hands still; bow the head whenever the Holy Name of Jesus is spoken; join the assembly's acclamations and Responsorial Psalm.}
+  {GIRM 43, 55--66, 275a}
+\RegisterPCLatin{PC06}{---}{---}{Scriptural readings and Lectionary responses belong to the approved parish Lectionary and worship aid.}
+
+\RegisterPCCue{PC07}{Gospel Acclamation and Procession}{Liturgy of the Word}
+  {Choir or cantor begins the Alleluia (or Lenten verse before the Gospel).}
+  {All stand; in sung/solemn Mass, candle bearers (and thurifer if incense is used) assemble cleanly to escort the Gospel proclamation at the ambo. In Solemn Mass with a Deacon, the Deacon receives the priest's blessing and carries the Book of the Gospels.}
+  {GIRM 62, 131--133, 175}
+\RegisterPCLatin{PC07}{\SpokenCue{Dominus vobiscum.} \SpokenResponse{Et cum spiritu tuo.}}{DOH-mee-noos voh-BEE-skoom — eht koom SPEE-ree-too TOO-oh.}{The Lord be with you — And with thy spirit (Gospel greeting).}
+
+\RegisterPCCue{PC08}{Gospel Announcement and Proclamation}{Liturgy of the Word}
+  {Priest or Deacon announces the Gospel reading at the ambo.}
+  {Free-handed servers trace three small crosses with the right thumb on forehead, lips, and breast (candle bearers hold candles steady without making the cross); face the ambo and listen attentively; return candles after the Gospel ends.}
+  {GIRM 134, 175}
+\RegisterPCLatin{PC08}{---}{---}{The postconciliar Gospel announcement and conclusion responses are read from the parish Missal or worship aid.}
+
+\RegisterPCCue{PC09}{Profession of Faith (Creed)}{Liturgy of the Word}
+  {Homily ends on Sundays and solemnities.}
+  {Stand upright with hands joined; make a profound bow from the waist at the Incarnation clause (kneeling on the Annunciation and Christmas per GIRM 137).}
+  {GIRM 67--68, 137, 275b}
+\RegisterPCLatin{PC09}{Credo in unum Deum... Et incarnatus est...}{KREH-doh een OO-noom DEH-oom ... eht een-kahr-NAH-toos ehst...}{I believe in one God ... And was incarnate (profound bow).}
+
+\RegisterPCCue{PC10}{Universal Prayer (Prayer of the Faithful)}{Liturgy of the Word}
+  {Creed ends (or Homily ends on weekdays without Creed).}
+  {Stand attentively at your station, join the assembly's petition response, and prepare mentally to move cleanly to the credence table as soon as the closing Amen is spoken.}
+  {GIRM 69--71, 138}
+\RegisterPCLatin{PC10}{---}{---}{General Intercessions announced by deacon, cantor, or lector; servers join the assembly's reply.}
+
+\RegisterPCCue{PC11}{Preparation of the Altar and Presentation of Gifts}{Liturgy of the Eucharist}
+  {Closing Amen of the Universal Prayer is completed.}
+  {Without a deacon, servers place corporal, purificator, chalice, and Roman Missal on the freestanding altar (with a deacon, servers hand vessels to the deacon). Servers bring wine and water cruets (handles turned toward priest/deacon) and assist the priest at the gifts reception.}
+  {GIRM 73--75, 139--140, 178, 190--191}
+\RegisterPCLatin{PC11}{---}{---}{Silent or spoken preparation prayers are in the approved Roman Missal; servers never kiss the cruets or priest's hand.}
+
+\RegisterPCCue{PC12}{Incensation of Gifts, Cross, Altar, Priest, and People}{Liturgy of the Eucharist}
+  {Bread and chalice are placed on the altar (when incense is used).}
+  {Thurifer and boat bearer present open censer and boat; priest blesses incense silently, incenses gifts (three swings or cross), altar cross (three swings), and walks around freestanding altar with single swings. Deacon (or thurifer without deacon) bows profoundly before and after incensing the priest (three swings) and the people (three swings).}
+  {GIRM 75, 276--277; CE 1984 nn. 91--92}
+\RegisterPCLatin{PC12}{---}{---}{Profound bow before and after incensing priest and people; no bow to altar/offerings during the incensation itself (GIRM 277).}
+
+\RegisterPCCue{PC13}{Lavabo (Washing of Hands)}{Liturgy of the Eucharist}
+  {Priest steps to the side of the altar after offering the gifts (or after being incensed).}
+  {Servers bow their heads together to the priest, pour clean water gently from the pitcher over his fingers into the basin, offer the unfolded linen hand towel, bow the head again, and return articles to the credence table.}
+  {GIRM 76, 145, 191}
+\RegisterPCLatin{PC13}{---}{---}{Silent prayer by the priest while washing hands; no spoken response from servers.}
+
+\RegisterPCCue{PC14}{Invitation to Prayer and Prayer over the Offerings}{Liturgy of the Eucharist}
+  {Priest extends hands and invites the assembly to pray that the sacrifice be acceptable.}
+  {Stand upright with the assembly (U.S. GIRM 43), join the assembly's reply and the closing Amen of the Prayer over the Offerings.}
+  {GIRM 43, 77, 146}
+\RegisterPCLatin{PC14}{\SpokenCue{Orate, fratres...} \SpokenResponse{Suscipiat Dominus sacrificium de manibus tuis...}}{oh-RAH-teh FRAH-trehs — soo-SHEE-pee-aht DOH-mee-noos...}{Brethren, pray... / May the Lord receive the sacrifice from thy hands (Cummiskey 1861).}
+
+\RegisterPCCue{PC15}{Preface Dialogue and Sanctus}{Liturgy of the Eucharist}
+  {Priest opens the Eucharistic Prayer with the threefold Preface dialogue.}
+  {Stand upright and join the Preface dialogue and Sanctus; in Solemn Mass, torchbearers enter cleanly and take their floor stations before the Sanctus concludes.}
+  {GIRM 79, 148}
+\RegisterPCLatin{PC15}{\SpokenCue{Sursum corda.} \SpokenResponse{Habemus ad Dominum.} / \SpokenCue{Gratias agamus...} \SpokenResponse{Dignum et iustum est.} / Sanctus...}{SOOR-soom KOHR-dah — ah-BEH-moos ahd DOH-mee-noom / DEE-nyoom eht YOO-stoom ehst.}{Lift up your hearts / We have lifted them up to the Lord / It is meet and just / Holy, Holy, Holy (Cummiskey 1861).}
+
+\RegisterPCCue{PC16}{Epiclesis, Consecration, Elevations, and Great Amen}{Liturgy of the Eucharist}
+  {Sanctus ends; priest extends hands over the offerings (Epiclesis), speaks the words of institution, elevates Host and Chalice, and concludes with the Doxology.}
+  {In the United States, kneel upright from after the Sanctus through the Great Amen (GIRM 43). Where local parish custom uses bells (GIRM 150), ring once briefly at the Epiclesis and three clear rings at each elevation. If incense is used, kneeling thurifer incenses Host and Chalice with three double swings each. Stand after the Great Amen.}
+  {GIRM 43 (U.S.), 150, 151, 276e}
+\RegisterPCLatin{PC16}{\SpokenCue{Per ipsum... per omnia saecula saeculorum.} \SpokenResponse{Amen.}}{pehr EEP-soom ... pehr OHM-nee-ah SEH-koo-lah seh-koo-LOH-room — AH-mehn.}{Through him ... world without end / Amen. Memorial acclamations are read from the parish Missal.}
+
+\RegisterPCCue{PC17}{Lord's Prayer, Sign of Peace, and Agnus Dei}{Communion Rite}
+  {Great Amen concludes; priest invites the assembly to pray the Lord's Prayer, extends the peace of the Lord, and breaks the Host during the Agnus Dei.}
+  {Stand through the Lord's Prayer and Sign of Peace; offer a quiet reverent Sign of Peace to nearby servers only (never cross the sanctuary or approach the altar without direction); join the Agnus Dei, then kneel upright (U.S. GIRM 43).}
+  {GIRM 43 (U.S.), 81--83, 152--155}
+\RegisterPCLatin{PC17}{Pater noster... / \SpokenCue{Pax Domini sit semper vobiscum.} \SpokenResponse{Et cum spiritu tuo.} / Agnus Dei...}{PAH-tehr NOH-stehr / pahks DOH-mee-nee / AH-nyoos DEH-ee...}{Our Father / The peace of the Lord be always with you / Lamb of God.}
+
+\RegisterPCCue{PC18}{Holy Communion, Paten Service, and Purification Boundary}{Communion Rite}
+  {Priest elevates the Host at Ecce Agnus Dei, communicates, and distributes Holy Communion.}
+  {Join the response before Communion; make a clear bow of the head before receiving standing (GIRM 160). Hold a Communion paten horizontally beneath communicants' chins/hands if assigned (RS 93). After Communion, bring water cruet as directed, then remove purified vessels to the credence table—lay servers never purify vessels (reserved to priest, deacon, or instituted acolyte, GIRM 192--193, RS 119).}
+  {GIRM 84--86, 118, 160, 163, 192--193; RS 93, 119}
+\RegisterPCLatin{PC18}{\SpokenCue{Ecce Agnus Dei...} \SpokenResponse{Domine, non sum dignus...}}{EHK-cheh AH-nyoos DEH-ee — DOH-mee-neh nohn soom DEE-nyoos...}{Behold the Lamb of God / Lord, I am not worthy (said once in the postconciliar rite).}
+
+\RegisterPCCue{PC19}{Prayer after Communion at the Chair}{Communion Rite}
+  {Sacred silence concludes after Communion and the priest stands at the chair.}
+  {Book server carries the Roman Missal cleanly before the priest at the chair, holds it steady during the Prayer after Communion, joins the assembly's Amen, and returns the book to the credence table.}
+  {GIRM 89, 165, 189}
+\RegisterPCLatin{PC19}{\SpokenCue{Oremus.} ... \SpokenResponse{Amen.}}{oh-REH-moos ... AH-mehn.}{Let us pray ... Amen.}
+
+\RegisterPCCue{PC20}{Final Blessing, Dismissal, and Recessional}{Concluding Rites}
+  {Brief announcements finish (if any); priest greets the assembly, gives the Final Blessing, and priest or deacon gives the Dismissal.}
+  {Stand upright and trace the Sign of the Cross at the Blessing; join the Dismissal response; retrieve cross and candles; line up before the altar; free-handed servers genuflect if tabernacle is in sanctuary (otherwise profound bow), while cross and candle bearers bow the head only; process out in exact order.}
+  {GIRM 90, 166--170, 186, 274--275}
+\RegisterPCLatin{PC20}{\SpokenCue{Ite, missa est.} \SpokenResponse{Deo gratias.}}{EE-teh MEES-sah ehst — DEH-oh GRAH-tsee-ahs.}{Go, the Mass is ended / Thanks be to God (double alleluia in Easter Octave). Alternative dismissals are read from the parish Missal.}
+
+% ==============================================================================
+% 2. RENDERED APPENDIX FOR SUNG & SOLEMN POSTCONCILIAR GUIDES
+% ==============================================================================
+\ifCueDataOnlyGuide\else
+\ifCardsOnlyGuide\else
+
+\section{Ritual Cues, Public-Domain Latin Forms, and Ministerial Boundaries}
+
+This reference summarizes every liturgical cue in continuous Mass order
+(\texttt{PC01}--\texttt{PC20}), pairing each moment with its GIRM authority and
+its pre-1931 public-domain Latin dialogue where that ancient wording stands
+unchanged. Because the 2011 United States English translation of the \emph{Roman Missal}
+(International Commission on English in the Liturgy, ICEL \copyright{} 2010) and
+the 2002/2008 newly composed Latin texts remain under copyright, servers
+celebrating in English learn exact spoken wording from their parish's approved
+\emph{Roman Missal} or worship aid.
+
+\subsection{Complete Cue and Posture Reference (PC01--PC20)}
+\begingroup\footnotesize
+\renewcommand{\arraystretch}{1.18}
+\newcommand{\PCCueRow}[1]{\textbf{#1} & \textbf{\PCCueTitle{#1}}\newline{\scriptsize\sffamily \PCCueStage{#1}} & \PCCueTrigger{#1} & \PCCueAction{#1} & {\scriptsize\sffamily \PCCueLocus{#1}} \\}
+\begin{longtable}{@{}p{0.065\linewidth}>{\raggedright\arraybackslash}p{0.175\linewidth}>{\raggedright\arraybackslash}p{0.205\linewidth}>{\raggedright\arraybackslash}p{0.365\linewidth}>{\raggedright\arraybackslash}p{0.115\linewidth}@{}}
+\toprule
+\textbf{ID} & \textbf{Moment \& Stage} & \textbf{Cue to Watch / Hear} & \textbf{Posture, Gesture \& Server Duty} & \textbf{Authority} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{ID} & \textbf{Moment \& Stage} & \textbf{Cue to Watch / Hear} & \textbf{Posture, Gesture \& Server Duty} & \textbf{Authority} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+\PCCueRow{PC01}\PCCueRow{PC02}\PCCueRow{PC03}\PCCueRow{PC04}\PCCueRow{PC05}
+\PCCueRow{PC06}\PCCueRow{PC07}\PCCueRow{PC08}\PCCueRow{PC09}\PCCueRow{PC10}
+\PCCueRow{PC11}\PCCueRow{PC12}\PCCueRow{PC13}\PCCueRow{PC14}\PCCueRow{PC15}
+\PCCueRow{PC16}\PCCueRow{PC17}\PCCueRow{PC18}\PCCueRow{PC19}\PCCueRow{PC20}
+\end{longtable}
+\endgroup
+
+\subsection{Unchanged Ancient Latin Dialogues (Optional Latin Celebration)}
+For parishes celebrating sung or spoken Mass in Latin, the following ancient
+dialogues stand unchanged from classical pre-1931 printings of the \emph{Missale
+Romanum} (1861 Cummiskey, 1862 Pustet, 1922 Mame) through the 2002/2008 third
+typical edition. Pronunciation follows the Roman ecclesiastical standard (pure
+vowels \emph{ah/eh/ee/oh/oo}, soft \emph{c}/\emph{g} before \emph{e/i},
+\emph{gn} = \emph{ny}, \emph{ti}+vowel = \emph{tsee}).
+
+\begingroup\footnotesize
+\renewcommand{\arraystretch}{1.16}
+\newcommand{\PCLatinRow}[1]{\textbf{#1} & \PCLatin{#1} & \SoundLine{\PCSound{#1}} & {\scriptsize \PCMeaning{#1}} \\}
+\begin{longtable}{@{}p{0.065\linewidth}>{\raggedright\arraybackslash}p{0.33\linewidth}>{\raggedright\arraybackslash}p{0.29\linewidth}>{\raggedright\arraybackslash}p{0.255\linewidth}@{}}
+\toprule
+\textbf{ID} & \textbf{Ancient Latin Dialogue} & \textbf{Roman Sound Aid} & \textbf{Plain Meaning} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{ID} & \textbf{Ancient Latin Dialogue} & \textbf{Roman Sound Aid} & \textbf{Plain Meaning} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+\PCLatinRow{PC02}\PCLatinRow{PC03}\PCLatinRow{PC04}\PCLatinRow{PC05}\PCLatinRow{PC07}
+\PCLatinRow{PC09}\PCLatinRow{PC14}\PCLatinRow{PC15}\PCLatinRow{PC16}\PCLatinRow{PC17}
+\PCLatinRow{PC18}\PCLatinRow{PC19}\PCLatinRow{PC20}
+\end{longtable}
+\endgroup
+
+\subsection{Ministerial Boundaries and Cue-Card Printing Key}
+\begin{itemize}
+  \item \textbf{Lay altar server vs.\ instituted acolyte (GIRM 98--100, 187--193; RS 119):} Lay servers assist with cross, candles, book, gifts, Lavabo, incense, bells, and Communion paten; they do \emph{not} purify sacred vessels and do \emph{not} distribute Holy Communion unless separately deputed under diocesan law.
+  \item \textbf{Lay altar server vs.\ Deacon (GIRM 171--186):} When a Deacon serves, servers never step ahead of him to prepare the chalice, incense the priest or assembly, elevate the chalice at the Doxology, or purify vessels.
+  \item \textbf{Cue-card printing key:} Print the paired cards-only companion on US Letter portrait stock at \textbf{100\% actual size} with \textbf{two-sided, flip-on-long-edge} duplexing. Deck~1 (pp.~1--6) holds 18 posture, gesture, and cue cards (\texttt{PC-Q01}--\texttt{PC-Q18}); Deck~2 (pp.~7--10) holds 12 role-action cards. Rehearse under a responsible adult; leave cards in the sacristy during Mass.
+\end{itemize}
+
+\fi
+\fi
+
+% ==============================================================================
+% 3. RENDERED 18-CARD SIX-UP DUPLEX DECK 1 (POSTCONCILIAR CUE CARDS)
+% ==============================================================================
+\ifCueDataOnlyGuide\else
+\ifCardsOnlyGuide
+
+% Sheet 1 Front (Page 1, Odd) — PC-Q01 to PC-Q06
+\begin{flashgrid}
+\pccuefront{PC-Q01}{Reverence \textperiodcentered\ Entrance \& Exit}{The procession reaches the sanctuary steps where the tabernacle stands in the sanctuary. What do free-handed servers vs.\ cross and candle bearers do?} &
+\pccuefront{PC-Q02}{Reverence \textperiodcentered\ Mid-Mass Crossing}{During Mass, you must walk across the center of the sanctuary in front of the freestanding altar (even though the tabernacle is behind it). What reverence do you make?} \\
+\pccuefront{PC-Q03}{Bows \textperiodcentered\ Two GIRM Grades}{Name the ONLY two bow degrees in the postconciliar Roman Rite and give one moment for each.} &
+\pccuefront{PC-Q04}{Chair Service \textperiodcentered\ Collect}{The priest finishes the Gloria (or Penitential Act) and gives the invitation to pray at the presidential chair. What does the Book Bearer do?} \\
+\pccuefront{PC-Q05}{Liturgy of the Word \textperiodcentered\ Readings}{The Collect ends and the lector walks to the ambo. What is the servers' posture, and what single gesture do you make when the name of Jesus is spoken?} &
+\pccuefront{PC-Q06}{Gospel \textperiodcentered\ Procession \& Triple Cross}{The Alleluia begins and then the Gospel is announced at the ambo. What do candle bearers do vs.\ free-handed servers?} \\
+\end{flashgrid}
+\clearpage
+
+% Sheet 1 Back (Page 2, Even, Row-Mirrored: Q02|Q01, Q04|Q03, Q06|Q05)
+\begin{flashgrid}
+\pccueback{PC-Q02}{\PictoBadge{\PictoBowDeep}{PROFOUND BOW TO ALTAR}}{Make a profound bow from the waist to the altar. Do \emph{not} genuflect to the tabernacle when crossing mid-Mass.}{No Latin cue; silent reverence.}{GIRM 274--275b} &
+\pccueback{PC-Q01}{\PictoBadge{\PictoGenuflect}{FREE HANDS} \PictoBadge{\PictoBowHead}{CROSS/CANDLES}}{Free-handed servers genuflect once on the right knee to the tabernacle (profound bow if tabernacle is outside sanctuary). Cross and candle bearers make a \textbf{head bow only}.}{Silent reverence.}{GIRM 122, 188, 274} \\
+\pccueback{PC-Q04}{\PictoBadge{\PictoStand}{STAND} \PictoBadge{\PictoBook}{HOLD STEADY}}{Approach calmly, hold the open Missal steady against chest and forearms at reading height, pause through the prayer and Amen, then return smoothly.}{\textbf{Latin:} \emph{Oremus} \textperiodcentered\ \emph{Amen.}}{GIRM 54, 127, 189} &
+\pccueback{PC-Q03}{\PictoBadge{\PictoBowHead}{HEAD BOW} \PictoBadge{\PictoBowDeep}{PROFOUND BOW}}{\textbf{1.\ Head bow:} Trinity, Jesus, Mary, Saint of the day; or carrying cross/candles. \textbf{2.\ Profound waist bow:} to altar, Creed Incarnation, before/after incensing. (No middle bow.)}{Two grades only.}{GIRM 275a--b} \\
+\pccueback{PC-Q06}{\PictoBadge{\PictoCandle}{LEVEL} \PictoBadge{\PictoTripleCross}{FREE HANDS}}{Candle bearers flank the ambo facing inward and keep candles still (no triple cross). Free-handed servers face the ambo and trace three small thumb crosses on brow, lips, breast.}{\textbf{Latin greeting:} \emph{Dominus vobiscum} / \emph{Et cum spiritu tuo.}}{GIRM 131--134, 175} &
+\pccueback{PC-Q05}{\PictoBadge{\PictoSit}{SIT ATTENTIVE} \PictoBadge{\PictoBowHead}{HOLY NAME}}{Sit upright on the server bench with hands still, listen attentively, join the psalm and acclamations, and bow the head cleanly at the name of Jesus.}{Use approved parish worship aid for English replies.}{GIRM 43, 55--66, 275a} \\
+\end{flashgrid}
+\clearpage
+
+% Sheet 2 Front (Page 3, Odd) — PC-Q07 to PC-Q12
+\begin{flashgrid}
+\pccuefront{PC-Q07}{Creed \textperiodcentered\ Incarnation}{During the Profession of Faith, the assembly reaches the words recalling that Christ became incarnate and was made man. What gesture do servers make?} &
+\pccuefront{PC-Q08}{Preparation of Gifts \textperiodcentered\ Altar Setup}{The Universal Prayer closes with Amen. What four items are set on the freestanding altar (and who sets them when a Deacon serves)?} \\
+\pccuefront{PC-Q09}{Cruets \textperiodcentered\ Postconciliar Handling}{You bring the wine and water cruets to the altar. How do you present them, and do you kiss the cruets or priest's hand?} &
+\pccuefront{PC-Q10}{Lavabo \textperiodcentered\ Hand Washing}{The priest steps to the side of the altar after presenting the gifts (or after being incensed). State the exact Lavabo sequence.} \\
+\pccuefront{PC-Q11}{Incense \textperiodcentered\ GIRM 277 Swings}{How many swings are used for (a) Blessed Sacrament, cross, gifts, priest, and people; (b) images of saints; and (c) walking around a freestanding altar?} &
+\pccuefront{PC-Q12}{Incense \textperiodcentered\ Bows Around Incensation}{When do you bow profoundly during incensation—and to which two things do you omit that bow?} \\
+\end{flashgrid}
+\clearpage
+
+% Sheet 2 Back (Page 4, Even, Row-Mirrored: Q08|Q07, Q10|Q09, Q12|Q11)
+\begin{flashgrid}
+\pccueback{PC-Q08}{\PictoBadge{\PictoBook}{MISSAL} \PictoBadge{\PictoHandoff}{VESSELS} \PictoBadge{\PictoDeacon}{OR DEACON}}{Place corporal, purificator, chalice, and Roman Missal on the altar. \textbf{With a Deacon:} bring vessels to the altar edge and let the Deacon arrange the altar.}{Check parish credence layout before Mass.}{GIRM 73, 139, 178, 190} &
+\pccueback{PC-Q07}{\PictoBadge{\PictoStand}{STAND} \PictoBadge{\PictoBowDeep}{PROFOUND BOW}}{Make a \textbf{profound bow} from the waist (kneel on the Annunciation and on Christmas Day per GIRM 137).}{\textbf{Latin:} \emph{Et incarnatus est... et homo factus est.}}{GIRM 137, 275b} \\
+\pccueback{PC-Q10}{\PictoBadge{\PictoBowHead}{HEAD BOW} \PictoBadge{\PictoLavabo}{POUR \& TOWEL}}{1.\ Bow head together to priest. 2.\ Pour clean water gently over priest's fingertips into basin. 3.\ Offer unfolded linen towel. 4.\ Bow head again and return to credence.}{Silent rite; watch for drips.}{GIRM 76, 145, 191} &
+\pccueback{PC-Q09}{\PictoBadge{\PictoCruets}{HANDLES TO PRIEST}}{Present wine first, then water, stoppers removed and handles turned toward the priest or deacon. \textbf{Never kiss} the cruets or the priest's hand.}{Silent handoff.}{GIRM 140, 191} \\
+\pccueback{PC-Q12}{\PictoBadge{\PictoBowDeep}{BEFORE \& AFTER}}{Make a profound bow \textbf{before and after} incensing any person or object—\textbf{except} the altar and the offerings for the Sacrifice of the Mass.}{Applies to Deacon, Thurifer, and Priest.}{GIRM 277} &
+\pccueback{PC-Q11}{\PictoBadge{\PictoThurible}{3x2 / 2x2 / 1x}}{(a) \textbf{Three} double swings for Blessed Sacrament, cross, gifts, Gospel, priest, people; (b) \textbf{Two} double swings for saints' relics/images; (c) \textbf{Single} strokes walking around freestanding altar.}{No blessing spoken aloud when priest imposes incense.}{GIRM 277; CE 1984 nn. 91--92} \\
+\end{flashgrid}
+\clearpage
+
+% Sheet 3 Front (Page 5, Odd) — PC-Q13 to PC-Q18
+\begin{flashgrid}
+\pccuefront{PC-Q13}{Eucharistic Prayer \textperiodcentered\ U.S.\ Kneeling}{The Sanctus finishes and the Eucharistic Prayer begins. When do servers kneel and when do they rise in the United States?} &
+\pccuefront{PC-Q14}{Bells \textperiodcentered\ GIRM 150 Rule}{Are bells required at every postconciliar Mass? Where parish custom uses them, when does the Bell Server ring?} \\
+\pccuefront{PC-Q15}{Sign of Peace \& Agnus Dei}{After the Lord's Prayer comes the Sign of Peace and then the Agnus Dei. How should servers exchange peace and what posture follows Agnus Dei?} &
+\pccuefront{PC-Q16}{Communion \textperiodcentered\ Bow \& Paten}{What reverence does a server make before receiving Communion standing, and how is a Communion paten held if assigned?} \\
+\pccuefront{PC-Q17}{Purification \textperiodcentered\ Ministerial Boundary}{Holy Communion finishes and sacred vessels return to the altar or credence table. Who may purify chalices and ciboria, and what is the server's role?} &
+\pccuefront{PC-Q18}{Concluding Rites \textperiodcentered\ Dismissal \& Exit}{After the Prayer after Communion, the Final Blessing and Dismissal are given. Trace the exact closing steps to the sacristy.} \\
+\end{flashgrid}
+\clearpage
+
+% Sheet 3 Back (Page 6, Even, Row-Mirrored: Q14|Q13, Q16|Q15, Q18|Q17)
+\begin{flashgrid}
+\pccueback{PC-Q14}{\PictoBadge{\PictoBell}{LOCAL CUSTOM}}{Bells are \textbf{permitted by local custom}, not universally mandated. Where used: one brief ring at the Epiclesis (hands over gifts) and three clear rings at Host and Chalice elevations.}{Confirm custom with priest/MC before Mass.}{GIRM 150} &
+\pccueback{PC-Q13}{\PictoBadge{\PictoKneel}{KNEEL UPRIGHT}}{Kneel upright from after the \emph{Sanctus} until \textbf{after the Great Amen} (U.S.\ adaptation). Keep hands joined and back straight; never slouch.}{\textbf{Latin:} \emph{Per ipsum... Amen.}}{GIRM 43 (U.S.)} \\
+\pccueback{PC-Q16}{\PictoBadge{\PictoBowHead}{HEAD BOW} \PictoBadge{\PictoPaten}{FLAT PATEN}}{Make a clear bow of the head before receiving standing (GIRM 160). If holding a paten (RS 93), keep it strictly flat and horizontal under the communicant's hands/chin and never wipe it.}{\textbf{Latin:} \emph{Domine, non sum dignus...} (once).}{GIRM 118, 160; RS 93} &
+\pccueback{PC-Q15}{\PictoBadge{\PictoStand}{PEACE} \PictoBadge{\PictoKneel}{AFTER AGNUS DEI}}{Offer a calm, sober Sign of Peace only to nearby servers (do not roam the sanctuary). Join the \emph{Agnus Dei}, then kneel upright (U.S.\ GIRM 43).}{\textbf{Latin:} \emph{Pax Domini...} / \emph{Agnus Dei...}}{GIRM 43 (U.S.), 82--83, 154} \\
+\pccueback{PC-Q18}{\PictoBadge{\PictoCross}{BLESSING} \PictoBadge{\PictoWalk}{PROCESS OUT}}{Trace Sign of the Cross at Blessing; join Dismissal reply; fetch cross/candles; line up before altar; bow head (if carrying) or genuflect/profound bow (free hands); process out smoothly.}{\textbf{Latin:} \emph{Ite, missa est.} / \emph{Deo gratias.}}{GIRM 90, 166--170, 186, 274} &
+\pccueback{PC-Q17}{\PictoBadge{\PictoCruets}{WATER ONLY} \PictoBadge{\PictoDeacon}{PRIEST/DEACON}}{Only a \textbf{priest, deacon, or instituted acolyte} purifies sacred vessels. A lay server brings the water cruet when signaled and clears vessels only after purification is finished.}{Strict ministerial boundary.}{GIRM 163, 192--193; RS 119} \\
+\end{flashgrid}
+\clearpage
+
+\fi
+\fi
