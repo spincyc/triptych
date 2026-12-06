@@ -30,13 +30,13 @@ Use `tools/tpt commentary-work-index queue --book Gen` with the token shown in t
 | Judith (`Jdt`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-judith-catalogues.json) | 42 | 17 | 25 | 0 | 1 | 1 | 2 |
 | Esther (`Esth`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-esther-catalogues.json) | 71 | 21 | 50 | 0 | 2 | 1 | 5 |
 | Job (`Job`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-job-catalogues.json) | 75 | 41 | 34 | 0 | 19 | 14 | 213 |
-| Psalms (`Ps`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-psalms-catalogues.json) | 177 | 118 | 58 | 1 | 40 | 33 | 1299 |
+| Psalms (`Ps`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-psalms-catalogues.json) | 178 | 119 | 58 | 1 | 40 | 33 | 1304 |
 | Proverbs (`Prov`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-proverbs-catalogues.json) | 106 | 64 | 42 | 0 | 26 | 22 | 241 |
 | Ecclesiastes (`Eccles`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-ecclesiastes-catalogues.json) | 58 | 33 | 25 | 0 | 15 | 14 | 72 |
 | Song of Songs (`Cant`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-canticles-catalogues.json) | 102 | 53 | 49 | 0 | 13 | 10 | 82 |
 | Wisdom (`Wis`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-wisdom-catalogues.json) | 69 | 39 | 30 | 0 | 15 | 12 | 82 |
 | Sirach (`Ecclus`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-sirach-catalogues.json) | 81 | 41 | 40 | 0 | 15 | 10 | 112 |
-| Isaiah (`Is`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-isaiah-catalogues.json) | 122 | 82 | 39 | 1 | 31 | 27 | 448 |
+| Isaiah (`Is`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-isaiah-catalogues.json) | 122 | 82 | 39 | 1 | 31 | 27 | 450 |
 | Jeremiah (`Jer`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-jeremiah-catalogues.json) | 115 | 49 | 66 | 0 | 17 | 15 | 122 |
 | Lamentations (`Lam`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-lamentations-catalogues.json) | 72 | 31 | 41 | 0 | 2 | 2 | 8 |
 | Baruch (`Bar`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-baruch-catalogues.json) | 78 | 31 | 47 | 0 | 1 | 1 | 2 |
@@ -63,11 +63,11 @@ Use `tools/tpt commentary-work-index queue --book Gen` with the token shown in t
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Matthew (`Matt`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-matthew-catalogues.json) | 154 | 121 | 33 | 0 | 45 | 38 | 1375 |
 | Mark (`Mark`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-mark-catalogues.json) | 83 | 47 | 36 | 0 | 18 | 15 | 454 |
-| Luke (`Luke`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-luke-catalogues.json) | 144 | 109 | 35 | 0 | 36 | 31 | 1419 |
+| Luke (`Luke`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-luke-catalogues.json) | 144 | 109 | 35 | 0 | 36 | 31 | 1427 |
 | John (`John`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-john-catalogues.json) | 139 | 108 | 31 | 0 | 47 | 38 | 814 |
 | Acts (`Acts`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-acts-catalogues.json) | 99 | 71 | 28 | 0 | 36 | 31 | 253 |
 | Romans (`Rom`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-romans-catalogues.json) | 130 | 88 | 42 | 0 | 31 | 26 | 552 |
-| 1 Corinthians (`1Cor`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-1corinthians-catalogues.json) | 158 | 104 | 54 | 0 | 38 | 33 | 612 |
+| 1 Corinthians (`1Cor`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-1corinthians-catalogues.json) | 158 | 104 | 54 | 0 | 38 | 33 | 614 |
 | 2 Corinthians (`2Cor`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-2corinthians-catalogues.json) | 122 | 72 | 50 | 0 | 27 | 23 | 345 |
 | Galatians (`Gal`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-galatians-catalogues.json) | 112 | 61 | 49 | 2 | 23 | 19 | 271 |
 | Ephesians (`Eph`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-ephesians-catalogues.json) | 126 | 70 | 56 | 0 | 22 | 20 | 542 |

@@ -302,6 +302,26 @@ bindings:
 
   - relation: traditional-attribution
     event: israel.monarchy.david-traditional-era
+    scope: [{book: Ps, chapter: 18, first: 2, last: 7}]
+    note: >-
+      Inspected 2026-12-06 for the 1962 Fourth Sunday of Advent, whose
+      Introit verse is Ps.18.2. The tracked Douay-Rheims opens Ps.18.1
+      "Unto the end. A Psalm for David", and the tracked Clementine Vulgate
+      "In finem. Psalmus David". Both identify David without naming an
+      occasion. This received attribution reaches the shared regnal
+      reference era; it neither dates the psalm's composition to his reign
+      nor supplies a historical setting, and the separate composition bound
+      remains unchanged. The title heads the whole psalm, but this scope is
+      bounded to verses 2-7, the hymn of the heavens and the sun that the
+      shared orientation context describes as one unit. Widening it to
+      verses 8-15 is a separate reviewed act, since it changes the generated
+      chronology of other appointed passages (Ps.18.9-12).
+    sources:
+      - bible:douay-rheims:Ps.18.1
+      - bible:clementine-vulgate:Ps.18.1
+
+  - relation: traditional-attribution
+    event: israel.monarchy.david-traditional-era
     scope: [{book: Ps, chapter: 118}]
     note: >-
       The Haydock commentary at Psalm 118:1, continued on printed p. 781,

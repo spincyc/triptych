@@ -1,0 +1,21 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.jacques-paul-migne.patrologia-latina-volume-24.paris-1865.jerome-in-isaiam-13-isaiah-45-8-checked-text-b0e292b4"
+edition_id = "edition.jacques-paul-migne.patrologia-latina-volume-24.paris-1865"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This focused transcription reproduces one comment of Jerome's fifth-century Latin, with its printed lemma, as printed in the 1865 Paris volume of the Patrologia Latina, which is in the United States public domain by date of publication (the parent scan's rights_basis gives the reasoning). It is transcribed from page images rendered from the hashed Internet Archive scan and contains no Internet Archive markup, no optical-text bytes and none of the editors' notes."
+rights_jurisdiction = "United States"
+source_url = "https://archive.org/download/sanctieusebiihie04jero/sanctieusebiihie04jero.pdf"
+provenance = "Triptych manual transcription made on 2026-12-06 from page images of the hashed Internet Archive scan internet-archive-pdf-e55e8bd2 (SHA-256 e55e8bd2...7c44, 67,109,688 bytes), which was fetched whole again on 2026-12-06 and matched its registered hash before any page was read. Artifact PDF page 234 (cols. 459-460) was read at 300, 600 and 1200 dots per inch, column by column. The tracked optical text ia-djvu-ocr-7be28ebd (physical lines 31335-31368) served only to find the page; source bytes were not routed through a model."
+retrieved = "2026-12-06"
+sha256 = "b0e292b4d12493c31bd5b2b07525f79cfe8a279c7ed6431002fa91458af7e0ec"
+byte_size = 1342
+path = "src/sources/works/jacques-paul-migne/patrologia-latina-volume-24/editions/1865-paris/artifacts/jerome-in-isaiam-13-isaiah-45-8-checked-text-b0e292b4/isaiah-45-8.txt"
+derived_from = "artifact.jacques-paul-migne.patrologia-latina-volume-24.paris-1865.internet-archive-pdf-e55e8bd2"
+transformation = "Read the comment on Isaiah 45:8 in Commentariorum in Isaiam book XIII, from its lemma at the foot of col. 459 to its last word at the head of col. 460 (artifact PDF page 234), and transcribe it as one LF-terminated UTF-8 line; keep the printed lemma heading, the guillemets, the inline Scripture references in parentheses, the printed wording, spelling (including j and the ae and oe ligatures as printed), capitalization and punctuation, writing small-capital numerals as capitals; close the printer's spaces before colons and join line-end hyphenation, including the Greek adverb divided across a line; omit italics, the bold Vallarsi page number 535 printed before the lemma, the column letters and the footnote marker 4."
+indexable = true
+encoding = "utf-8"
+notes = "One reading is not certain on the scan. In 'vermem ac servum' (col. 460, fourth line) the letter after 'a' is closed by ink spread and reads like an 'e' even at 600 and 1200 dpi; the raw optical text also has 'ae'. The transcription gives 'ac', the only reading that makes Latin, against the open 'c' of 'principium, ac' in col. 459 on the same page. The Greek adverb is printed 'μετω-|νυμικῶ' across the line with no final sigma visible at 600 dpi; it is transcribed as printed. Vallarsi's footnote 4 at col. 460 ('Mavult Victor. justitia in recto ...') is not transcribed."
