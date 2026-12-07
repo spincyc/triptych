@@ -1,0 +1,1004 @@
+schema = 2
+record_type = "bindings"
+document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"
+
+# Publication-local record of how this leaf's research used the reusable source
+# library. Written on 2026-12-07 by the research stage (iteration 0) of
+# proper-study run 4ff8210409c9cb67. It supplements propers/verified.md, the
+# shared owner's verified.md (findings 4-6) and research/scope.md.
+#
+# `inspected` means this run's research or context-resolution stage read the
+# stated loci itself, or searched the stated text layer. Nothing here is
+# `verified`: no reception witness was collated with a modern critical edition.
+# A `["cataloged"]` binding records a source that was not read.
+#
+# Revised by the research stage, iteration 1 of the same run, after the
+# research review: contexts of the Bede, Guéranger, Schuster, Jerome (Isaiah
+# 45:8), Theodoret and Origen bindings, and the Schuster loci. No binding was
+# added or removed and no source_id changed.
+#
+# The four states research and context resolution read and the library did not
+# then hold (the Nova Vulgata states of 2 Samuel and Romans, the Catholic
+# Culture Advent-wreath page and Cassiodorus on Psalm 88 from monumenta.ch)
+# were registered by the source-registration stage and are bound at the end of
+# this file.
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-10-2-kings-43e91e43"
+loci = ["2Kings.7.1-17"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:061272147044e3f69c09a97f95c580308b2ef47bfbb3f353a01b1cbbb345e106"
+context = "First reading in context. Public-domain study translation, not the proclaimed English. V. 16 'before thy face' differs from the proclaimed sense (propers/verified.md finding 1)."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-21-psalms-578f023d"
+loci = ["Ps.88.2", "Ps.88.4", "Ps.88.27"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:04b581584ed78f861cef34251b2da71ddc94429cd7228ea8cc6585a2aa4a5a41"
+context = "Responsorial psalm; v. 4 'my elect' (finding 2)."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-27-isaias-7c9a1228"
+loci = ["Isa.7.14", "Isa.45.8"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:41639d5457be3a0a6446fe59d3c59c7561aacfef7bc43089f650a7353452bbf8"
+context = "Identified sources of the two antiphons."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-49-luke-d8269c33"
+loci = ["Luke.1.28", "Luke.1.34-35"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b6acab91674d3bbe04726da30c835175a133104d3db53fcf3f8e45b1d5b4ba6e"
+context = "Gospel and Alleluia verse; vv. 28 and 35 carry Clementine words the proclaimed text lacks."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-52-romans-4d45c497"
+loci = ["Rom.16.25-27"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1b6036a02c7bcc743d143f4f4e17bb6927cb1f4d8dfff9115aeb3250cf287c64"
+context = "Second reading."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-10-2-kings-b6d70f82"
+loci = ["2Kings.7.1-29"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:198f875f125d2f22c1f8331c58e3f2f9d3460e06357fdf189bc1ede5d798eb55"
+context = "Whole chapter read: the omitted vv. 6-8a, 13, 14b-15 and David's prayer (vv. 18-29)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+loci = ["Ps.88.1-53"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+context = "Read at vv. 1-30, 31-38 and 39-53: the unsung firstborn, chastisement, oath and lament. V. 2 reads Misericordias Domini, not the response's tuas, Domine."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-27-isaias-0eb1c68d"
+loci = ["Isa.7.1-17", "Isa.45.1-8"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c8ebe298666fd689c0132d046e7f8fa2dfd6c20878929f328179eceec44e8ef5"
+context = "Contexts of both antiphons: the sign to Ahaz and the oracle to Cyrus."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-49-luke-28ae5d9a"
+loci = ["Luke.1.5-56"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c5eb7131bf4e265eeb034ea4bcbceb09f8cddff2c696746f2b4545321b823993"
+context = "Gospel in context: Zechariah's question (v. 18), Elizabeth's sixth month, the Visitation and Magnificat."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-52-romans-b5092f0e"
+loci = ["Rom.1.1-5", "Rom.14.23", "Rom.15.33", "Rom.16.17-27"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ea1ee4fa64e6aba7f80af9f1c6ef053bdfaaed70f99b318dbe7d10ed2db4b697"
+context = "Doxology in context; the letter's opening repeats the prophets, David's seed and the obedience of faith (finding 3)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.nova-vulgata.vatican-official-web.liber-isaiae-9c9c78c4"
+loci = ["Isa.7.14", "Isa.45.8"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7474801b08df997852f5b4e259bb9bde5ca768542176bebac839ced9b61c78bc"
+context = "Read by context resolution in this run: iustitiam, salvationem and vocabit against the antiphons (owner findings 1-2)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.nova-vulgata.vatican-official-web.liber-psalmorum-e508ed1c"
+loci = ["Ps.88.2-5", "Ps.88.27-29"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d7b77bb9bb036a5e365322b04439dbc2bd2d4f737ac7ed0a2e892a0533a3f8e9"
+context = "Read by context resolution in this run: electo meo, refugium."
+
+[[bindings]]
+source_id = "artifact.catholic-church.nova-vulgata.vatican-official-web.evangelium-secundum-lucam-e87c89af"
+loci = ["Luke.1.26-38"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:858c73da6f5bf5955bd4d37b71ee5f833d56bec82a5542eca489c4e6fe65fd96"
+context = "Read by context resolution in this run: no benedicta tu in mulieribus, no ex te."
+
+[[bindings]]
+source_id = "artifact.church-of-england.king-james-version.ebible-engkjv.verse-text-10-2-samuel-65d46f4d"
+loci = ["2Sam.7.14-16"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a8389bd870bdb9eb4b968f5d40fe4255cf7f54f5b835c79b7914c6f91c07fe5d"
+context = "Read by context resolution in this run for numbering only."
+
+[[bindings]]
+source_id = "artifact.church-of-england.king-james-version.ebible-engkjv.verse-text-19-psalms-3b3e8ba7"
+loci = ["Ps.89.1-4", "Ps.89.26-29"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:37b4aaf4c0e3abdeda3ef5e8af1097cdc8e75be8220b7687ebcb214aa5eab1ed"
+context = "Read by context resolution for numbering: the title is not a verse, so appointed 2-3 are its 1-2."
+
+[[bindings]]
+source_id = "artifact.church-of-england.king-james-version.ebible-engkjv.verse-text-23-isaiah-1cfe2701"
+loci = ["Isa.45.8"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:56e9f08dd844a44e6c892ef09c7a8fd5eb6c1413983dc2703cf0bed6739ba024"
+context = "Read by context resolution in this run for numbering only."
+
+[[bindings]]
+source_id = "artifact.church-of-england.king-james-version.ebible-engkjv.verse-text-56-luke-d197600a"
+loci = ["Luke.1.28"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:8f0e09a24d36b520478242622fbea2720b59a5894ed160039dce9eb871095a0f"
+context = "Read by context resolution in this run for numbering only."
+
+[[bindings]]
+source_id = "artifact.church-of-england.king-james-version.ebible-engkjv.verse-text-59-romans-8f530d59"
+loci = ["Rom.16.24-25"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a24074d025bf42f7c93cf921acf5e8937282d088915896984dfe23507df74df6"
+context = "Read by context resolution in this run for numbering only."
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.secondary-digital-pdf-0b458944"
+loci = ["physical pp. 96-97", "311-312", "370", "435-436", "505", "546-547"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1cb25c1744f5977f70958c52c1b0cd3ee4aa100bdf216e36ae0da42b092fbce4"
+context = "The formulary, Preface II, the blessing and the texts' other uses; read by context resolution for the owner."
+
+[[bindings]]
+source_id = "artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e"
+loci = ["no. 11, artifact p. 62", "Praenotanda 67-68, 92-94, 123", "nos. 173-174, 200, 707.3"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:2296f2ff27bc0f11a41b7dcd2fdc09291f317bb57991d7e0dad0c08f7e7d206e"
+context = "Boundaries, tituli and relationship classes; read by context resolution."
+
+[[bindings]]
+source_id = "artifact.holy-see.notitiae.volume-44-numbers-503-504-2008.official-pdf-74c8d174"
+loci = ["journal p. 369 (physical p. 51)"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7aef8dc5b395801039529b65229dbc9b4cbe2dbf48ebf23452814b18af135031"
+context = "2008 emendations; none for this formulary."
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.2010-english-icel-antiphonary.antiphonary-pdf"
+loci = ["printed pp. 8-9"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3a0fc506c0d80243812d8c3fb34c5702b522cfe41a7cd70d4ab88948f44a4df5"
+context = "Antiphon locators; no wording retained."
+
+[[bindings]]
+source_id = "artifact.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2027.usccb-pdf-d7997b57"
+loci = ["printed p. 13", "printed p. 5"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5968dc15a47039738f00ffdf0b412a94d165d0de22650fbe8bbf4327f4490fdc"
+context = "20 December 2026 and Year B; read by context resolution."
+
+[[bindings]]
+source_id = "artifact.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2026.usccb-pdf-4bd9add0"
+loci = ["printed p. 47"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:6b03a6d576295053daafb5d76c438d24b48393994e5795a1b2aad2a8dd0340c0"
+context = "The same entry; read by context resolution."
+
+[[bindings]]
+source_id = "artifact.united-states-conference-of-catholic-bishops.daily-readings.2026-12-03-page-for-2026-12-20.lectionary-11-743c0ba1"
+loci = ["whole page"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a43488b8047267f312dc1ffab756afc40068d11e8e175a3fe08477f922d5fcfc"
+context = "Lectionary 11 citations and response locator; read by context resolution; no wording retained."
+
+[[bindings]]
+source_id = "artifact.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021.usccb-chapter-ii-wayback-2026-10-15-b6bc5b79"
+loci = ["48", "51", "53", "61", "62", "66", "68", "74", "87"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:eb396fc25dcbf8037b0c03a666f014687759ad37558268f963a4e9b567a50d11"
+context = "Branch rubrics; read by context resolution."
+
+[[bindings]]
+source_id = "artifact.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021.usccb-chapter-vii-wayback-2026-06-13-e973bb8f"
+loci = ["365"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d11e83592cd09bff2a5201e07275bfc8c7c6f983c6d0ed7525ac9d15659a9ab6"
+context = "Eucharistic Prayer choice; read by context resolution."
+
+[[bindings]]
+source_id = "artifact.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021.usccb-chapter-viii-wayback-2026-06-18-dbdf98d9"
+loci = ["372", "374"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:6a1dbfe7a21b7cc79cf19d3847735f71b56961fbcdb866daf707244a835b8a0b"
+context = "Ritual and various-needs Masses excluded; read by context resolution."
+
+[[bindings]]
+source_id = "artifact.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.pdf-text-layout-6ca97fd7"
+loci = ["CVIII Adnuntiatio sanctae Mariae, Ad complendum, printed p. 25 (PDF p. 83)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:0da5f3259e645fa4908aa632beef47483824fccf4e5b83ddc7e60b0f313fe9bb"
+context = "Earliest held seat of the Collect: the Annunciation's concluding prayer, without quaesumus (owner finding 4). Uncorrected OCR read at the locus; the whole text layer was also searched literally for the other orations and Preface II, with no hit (owner finding 6)."
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.pustet-ratisbon-1862.postconciliar-advent4-antecedent-latin-20261023"
+loci = ["missae-votivae/de-sancta-maria-in-adventu/postcommunio"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:01e9632a769516270d9aa93afb23d15268536c37978779891abe2a5a7dfd22c4"
+context = "The Collect as Postcommunion of the votive Mass of Mary in Advent (owner finding 4); checked passage record."
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.gap-campaign-20261114-advent-christmas-advent-4-main-collect"
+loci = ["Mame 1922 printed p. 4 (artifact page 118)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:933c2469a25497735db711cf117acba594e5011c160a5c586b47007daa5cdf42"
+context = "Public-domain Latin route of the Collect and its 1922 seat (owner finding 4)."
+notes = "Cited in this leaf as: Dominica I Adventus, commemoration of Mary, Postcommunio, p. 4."
+
+[[bindings]]
+source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1870-volume-1.ia-djvu-text-45b59caa"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1d8034d8c49335cfa0b95c6473da3bab76378c97bf83cf22648ab1410635864c"
+context = "The older Fourth Sunday (pp. 243-251) shares only the Introit Rorate and the Communion Ecce Virgo concipiet with this formulary; Ember Wednesday (pp. 227-230) shares the Gospel Missus est, with Bernard's homilies. Cited only for the Communion (pp. 250-251: of the Virgin Mother and of the Church visited) and, for owner finding 5, the chants' older seat. The older Sunday's Matins lesson (Isaiah 35, pp. 244-246) and its other elements are not this formulary's and are not cited (scope.md 3.8)."
+notes = "Loci: printed pp. 227-230 (Ember Wednesday); printed pp. 243-251 (Fourth Sunday of Advent)."
+
+[[bindings]]
+source_id = "artifact.ildefonso-schuster.the-sacramentary.1924-burns-oates-washbourne-volume-1-english.isidore-machine-text-e78f3515"
+loci = ["printed pp. 329-333 (Ember Wednesday)", "printed pp. 352-353 (Fourth Sunday)", "printed pp. 354-355 (Fourth Sunday, element comparison only)"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ba1999084cfbd51b025743c26d07fc6b441d12c5bdd506f9d5ce07c875628280"
+context = "Ember Wednesday Mass (Isa 7:10-15, Luke 1:26-38, Communion Isa 7:14 with two natures) and the Sunday's borrowed chants; the dew on Gideon's fleece and the gentle first coming. Cited only for the shared Introit and Communion (scope.md 3.8). Owner finding 5."
+
+[[bindings]]
+source_id = "artifact.rupert-of-deutz.de-divinis-officiis.latin-migne-pl-170.ia-djvu-ocr-2e2ca850"
+loci = ["III.6, PL 170 cols. 63-64"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7ec56124e31762f147f8aed197516894e92dc2d5ec7de99bcc91a9f11d1a98d3"
+context = "Ember Wednesday Mass: Rorate as the angel's word descending into the believing Virgin like rain on the fleece; the clouds the prophets; the earth opened by Ecce ancilla Domini. Also searched for Ecce virgo concipiet: one other hit (genealogy), not on this Mass."
+
+[[bindings]]
+source_id = "artifact.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.ia-djvu-ocr-b9b266dd"
+loci = ["VI, Wednesday of the Advent Ember days (OCR lines 1845-1890)", "VII.9 De annuntiatione"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5be12620687e1829e19de144d3c79009d8b9dce221c126174799a60e3facbb4a"
+context = "Follows Rupert on Rorate at the Ember Wednesday; names Ecce virgo concipiet as its Communion. At VII.9 Rorate is the Annunciation Introit: the clouds preachers, the earth the Virgin opened by consent."
+
+[[bindings]]
+source_id = "passage.augustine.de-civitate-dei.dods-1871.17.8"
+loci = ["17.8"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:879f29ac265ca01b721b601ae6b4d1b39d842e2a6932fcc3cf4e5a26a9d457ec"
+context = "The promise of 2 Sam 7 not kept in Solomon, whose house fell to idolatry; kept in Christ alone; Solomon a shadow; the house built of men (Reading 1)."
+
+[[bindings]]
+source_id = "passage.augustine.de-civitate-dei.dods-1871.17.9"
+loci = ["17.9"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:0eb7097f7c7371ea43220996634f5a065bad1bcac77832bd1086391af3855410"
+context = "Psalm 89 of Christ under David's name; the iniquity clause of 2 Sam 7:14b and Ps 89:31-34 belongs to his body (Reading 1, difficulty)."
+
+[[bindings]]
+source_id = "artifact.augustine.de-civitate-dei.dods-1871.pg45305-body-lf"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:6bd16ca34656e4a17b7967a6b8ce070ebb4fdffa9b8c855088ab3e08e30bf996"
+context = "The cast-off and deferred Christ (Ps 89:39), Solomon's overthrown kingdom, the temple made of men. English of Dods's translator."
+notes = "Loci: 17.10-17.12."
+
+[[bindings]]
+source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-9-latin-text"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4ec924c6b55bfe5458a51ad4efa23e437507b846582d1d62cca86f8d68cc730d"
+context = "Latin read: Misericordias tuas, Domine; mercy built; the seed is Christ and his members; Christ sits in us, and in the generation to come, at the resurrection of the dead, in aeternum Christus regnabit in sanctis suis (s. I.5); distulisti, non abstulisti (Reading 1). Anti-Jewish polemic in s. II.7 set aside."
+notes = "Loci: 88 s. I.2-6; 88 s. I.27-29; 88 s. II.2-3; 88 s. II.6-7."
+
+[[bindings]]
+source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.88-sermo-i-3"
+loci = ["88.3"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:194189247ad3d94ff0eb0b26e8e23ee88be9cfe77c33d78594de61e5760309e9"
+context = "Mercy built for ever, mercy before truth (Reading 1)."
+notes = "Cited in this leaf as: 88 s. I.3."
+
+[[bindings]]
+source_id = "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-88-sermo-i-3"
+loci = ["89.3"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:965ab860fb5f1de4903ee25281cf5f9e3663b36ad519e78d22abc9a329cd35b2"
+context = "English of the same section; translator's wording not quoted as Augustine's."
+notes = "Cited in this leaf as: 88 s. I.3."
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.2.7"
+loci = ["2.7"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:34902dc671fa1855f22931a695ab2b61bf7c295a6578f03ffb85c5a08be1c8e0"
+context = "Gideon's fleece; distilling heavens; Ps 71:6 rain on the fleece (Reading 3)."
+notes = "Cited in this leaf as: Missus est 2.7."
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.2.11"
+loci = ["2.11"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c4b0a2423a49aca73615d5d4a9bc64a660db543216accd333ebb2e455ca18e77"
+context = "Isaiah 7:14 the plainest prophecy; one Spirit of the prophets; Gabriel shows her at last (Readings 2 and 3)."
+notes = "Cited in this leaf as: Missus est 2.11."
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.2.13"
+loci = ["2.13"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:dfe12a0abe6e9d6194d7aab82f2905d0b429aadf00852083175510992c72c1c0"
+context = "The counsel hidden from the prince of this world; why she was betrothed (Reading 2, distinguished)."
+notes = "Cited in this leaf as: Missus est 2.13."
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.4.1"
+loci = ["4.1"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:91a5efd83ebf82fb30e8b8288575fdc73671ee7157403e74795dad38d30711fe"
+context = "The throne of David true, not typical; eternal, not temporal (Reading 1)."
+notes = "Cited in this leaf as: Missus est 4.1."
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.4.2"
+loci = ["4.2"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4087c7f59b2d238b223711f82aebe7cdd798d7ade038a12c3ecfb0309cb40fb2"
+context = "The house of Jacob the spiritual Israel; he reigns in the soul, now by grace and for ever by glory, and those in whom he reigns will reign with him (Reading 1)."
+notes = "Cited in this leaf as: Missus est 4.2."
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.4.3"
+loci = ["4.3"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:8b49f35ba88723d5a5e8fc24ffc2435505cbefd58c84925199cb9b117b8f08bf"
+context = "Mary asks the mode, not the fact; her purpose of virginity (Reading 2)."
+notes = "Cited in this leaf as: Missus est 4.3."
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.4.4"
+loci = ["4.4"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4c3cb353bda7bc7c57718e2c2522ba98e89449f676899e3f2d88192153a5076b"
+context = "Obumbrabit: the mode hidden in God's counsel (Reading 2)."
+notes = "Cited in this leaf as: Missus est 4.4."
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.4.8"
+loci = ["4.8"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b4b499eacad26d523f5ce53a34348b58b970005de1b553d1e3e9206b6f727c8f"
+context = "The world waits on her answer; Responde verbum et suscipe Verbum (Reading 2)."
+notes = "Cited in this leaf as: Missus est 4.8."
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.4.9"
+loci = ["4.9"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:0275578c7fd0245ec256264c724b1fa8286b22247281a2aef2733df503d6c9ab"
+context = "Ecce ancilla: humility honoured (Alleluia verse)."
+notes = "Cited in this leaf as: Missus est 4.9."
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.4.11"
+loci = ["4.11"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:76bd1cf3a94db5af3d58cdc6828bd9cdca2a2bf287b2a8a1771e2121dce0198f"
+context = "Fiat a sign of desire, not doubt; let the Word be made flesh of my flesh (Alleluia verse, Reading 2)."
+notes = "Cited in this leaf as: Missus est 4.11."
+
+[[bindings]]
+source_id = "passage.john-chrysostom.homilies-on-romans.ccel-web-2026-09-17.27.doxology"
+loci = ["27"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:49b79f7b8447e8fe9ae5738492e96fadda297771ba847dc1991eca89e40e47b6"
+context = "Mystery determined long ago, manifested now; the Law foretold it; addressed to the weak who fear leaving the Law (Reading 2, difficulty)."
+notes = "Cited in this leaf as: Hom. 27, on the doxology."
+
+[[bindings]]
+source_id = "passage.theodoret-of-cyrus.interpretatio-epistolae-ad-romanos.1839-1840-christian-remembrancer.chapter-14"
+loci = ["Chapter 14"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:8aa78923cf2ba1c63f8faba1d7e27db982a888a23d28e13f3b1a64708f873a50"
+context = "Censured (Constantinople II, 553, for his writings against Cyril and Ephesus): structural evidence only. Used for his placing of the doxology after 14:23. His interpretive point (the mystery not framed now but made known now, darkly foreshown in the prophets) is not used."
+notes = "Cited in this leaf as: after 14:23 (PG 82, 208A-B)."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.super-romanos.2026-11-22-corpus-thomisticum.chapters-12-16-1c3db878"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:45760102c36687e07084712fb8d9f29daf6e5f10f078af15c4bc4f123374a57d"
+context = "Fetched 2026-12-07, hash matched; restricted, bytes not retained. Mystery: preferably the conversion of the nations, alternatively the incarnation, foretold by the prophets; soli sapienti does not exclude the Son (Reading 2, difficulty)."
+notes = "Loci: cap. 16 l. 2."
+
+[[bindings]]
+source_id = "artifact.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.ia-djvu-text-197365b2"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:aa41c60535fe74b07ae88130bf2c70aba39ae301cac11cc10b42d19bc717db58"
+context = "Mystery: all nations justified by faith, freely; hidden in God's counsel from eternity; declared by the prophets; gloria to the Trinity (Reading 2)."
+notes = "Loci: Romans 16:25-27 (OCR lines 39530-39680)."
+
+[[bindings]]
+source_id = "passage.jerome.commentarii-in-isaiam.2025-03-14-wikisource-migne-book-3.isaiah-7-14"
+loci = ["Book III, Isaiah 7:14"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:bedb2b8e72a1fb7f26dec4649bcaf4d9da794ec22dd229b0acf9c5adc414f557"
+context = "Alma a hidden virgin; no sign if a young woman; the house of David addressed; vocabit; not Hezekiah (Reading 3)."
+notes = "Cited in this leaf as: In Isaiam III, on 7:14."
+
+[[bindings]]
+source_id = "passage.jerome.commentarii-in-isaiam.1865-vallarsi-migne-pl24.isaiah-45-8"
+loci = ["Book XIII, Isaiah 45:8"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d871eadab88b4f1a635bd9a790a320cca4113f8bb1b566c90efc0d6ab22debd0"
+context = "Two interpretations reported, not ranked: some (quidam) join the verse to the Cyrus oracle; others (alii) read the Lord's advent. He expounds only the second: the clouds rain the Just One; Ps 84:12; creavi eum (Reading 3)."
+notes = "Cited in this leaf as: In Isaiam XIII, on 45:8, PL 24 cols. 459-460."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.opera-omnia-volume-14.1863-parma.ia-complete-ocr-02c6dc25"
+loci = ["In Isaiam 7 (OCR lines 73125-73560)", "In Isaiam 45 (OCR lines 85987-86275, before printed p. 541)"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:31b59669c8b760c4cdad3cd9e682a73e60b6f9f94fda17edb12e01095c3ae5cc"
+context = "Isa 7:14: no sign if a young woman; Hezekiah excluded; a sign from below and above (Ps 84). Isa 45:8: literally Cyrus; then heaven the Trinity, cloud the angel, prophets (Rom 1:2) and the just, earth the Virgin opened in affection, mind and womb, said of her alone; the fruit is justice, which he fulfilled in work, taught in word and gave as a gift (1 Cor 1:30) (Reading 3; Reading 2)."
+
+[[bindings]]
+source_id = "passage.irenaeus.adversus-haereses.2026-10-13-anf-ccel.3.21.4"
+loci = ["3.21.4"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:bf6701f0fa73959a7a07d6956c4001145043936ac7d50eac25a07265a29f4690"
+context = "One Spirit in prophets and apostles; Emmanuel God and man (Readings 2 and 3)."
+notes = "Cited in this leaf as: III.21.4."
+
+[[bindings]]
+source_id = "passage.irenaeus.adversus-haereses.2026-10-13-anf-ccel.3.22.4"
+loci = ["3.22.4"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5b77e064c61aedeb6180c1bde38ca9d74f04f25e2bb3fa5617206c9267037d92"
+context = "Mary's obedience looses Eve's knot (Reading 2)."
+notes = "Cited in this leaf as: III.22.4."
+
+[[bindings]]
+source_id = "artifact.ante-nicene-fathers.volume-1.ccel-web-2026-10-13.ccel-text-ee9c7f0a"
+loci = ["Adv. haer. III.21.1, III.21.5-10"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:55185d261b4711561d2908f7ad9d4398cd02feb77eac70722120ef8090518990"
+context = "Against 'young woman'; fruit of David's belly; God gives the sign, man does not work it; stone cut without hands; Jechoniah's line; Adam from untilled virgin earth (Readings 1 and 3). English of the ANF translators."
+
+[[bindings]]
+source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-14"
+loci = ["2.14"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:9b5b9c16001d579f60226c7b811057a654a21d99594d0ce608087f358de94575"
+context = "Mary did not disbelieve; the mystery hidden from ages; she asked the manner (Reading 2)."
+notes = "Cited in this leaf as: II.14."
+
+[[bindings]]
+source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-15"
+loci = ["2.15"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1e83a3484d0a0d675f5dc4807e14a2b7738d23746d8f484e97ac11655b8de496"
+context = "Against Zechariah; she had read Isa 7:14 but not how; hodie primum auditur (Reading 2)."
+notes = "Cited in this leaf as: II.15."
+
+[[bindings]]
+source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-16"
+loci = ["2.16"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:0eecae8b282a123de675c40b451bcfc0a15646ebe24c61f59b7d49167d94bd0a"
+context = "Ecce ancilla: humility and wish (Alleluia verse). The text marks it 'Vers. 36'."
+notes = "Cited in this leaf as: II.16."
+
+[[bindings]]
+source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-17"
+loci = ["2.17"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:82798494e2b5fded94949b633e7ab73848dc34a8f139ccbbd0325e93f16df204"
+context = "Belief in an unequal conception; Beata quae credidisti (Reading 2)."
+notes = "Cited in this leaf as: II.17."
+
+[[bindings]]
+source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-18"
+loci = ["2.18"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:bc0a73dfa80384faa56373cb99a6c70a98b956a0954db71ed52aaf2b7b212749"
+context = "She had read that a virgin would conceive, not how (Reading 2)."
+notes = "Cited in this leaf as: II.18."
+
+[[bindings]]
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.wikisource-liber-ii-4084596e"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3847ea12c5eedcafb3dc33024c78f997d518de28e1a0f88b547de5e54777886e"
+context = "Betrothal and the prince of this world (II.3); Mary a type of the Church; magnus; regni non erit finis."
+notes = "Loci: II.1-13."
+
+[[bindings]]
+source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.1908-bute-winter.ember-wednesday-lesson-1"
+loci = ["2.1"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:48346e3c1504c28965ecc1ffb94ad619613f509a892324067ac702514a42f93d"
+context = "Breviary lesson of the Ember Wednesday: why she was betrothed. Liturgical use of Ambrose on this Gospel."
+notes = "Cited in this leaf as: II.1."
+
+[[bindings]]
+source_id = "passage.thomas-aquinas.catena-aurea-in-lucam.1843-1865-english-oxford-composite-ia.ambrose-on-luke-1-38"
+loci = ["Luke 1:38, Ambrose (Expositio in Lucam II, on Ecce ancilla Domini); Catena printed page 36 (Part I, 1843), facsimile PDF page 58"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7b72d80ec09b09bce5e624f32f02abf240c175e5d47a54794c3bd75c46289978"
+context = "Ambrose on Ecce ancilla as the Catena gives him (Alleluia verse)."
+notes = "Cited in this leaf as: Luke 1:38, Ambrose."
+
+[[bindings]]
+source_id = "artifact.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.wikisource-in-lucam-116db0ca"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a8214a57556d9412ed34e019cedb24cfaeaa8a7160276453c7b23875c0214805"
+context = "Fetched whole 2026-12-07, hash matched. On 1:27 the betrothal hid the birth from the devil; on 1:32-33 the house of Jacob is the whole Church, the kingdom in judgment and justice; on 1:34 (PL 92, 318B-C) Mary sets out her resolve to lead a virginal life, then, following Ambrose closely, asks the order of obedience, not a sign. His marginal source letters are not in this transcription (Readings 1 and 2)."
+notes = "Loci: on Luke 1:26-38 (raw wikitext lines 75-98)."
+
+[[bindings]]
+source_id = "artifact.origen.homiliae-in-lucam.2026-12-03-latin-migne-wikisource.wikisource-latin-text-6818be31"
+loci = ["Hom. 6-7"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1e9c770ac99f56b6d9f21991ff71d0e5436d83c65e79d3182db0cec93b21c587"
+context = "Jerome's Latin: betrothal hid the virginity from the prince of this world (Ignatius; 1 Cor 2:7-8); Ave gratia plena a greeting found nowhere else; magnus. No homily expounds 1:33-38. Origen is censured (231-232, 400, 543): read for context only and not used for any interpretive claim."
+
+[[bindings]]
+source_id = "passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-houghton-2-0-2020.scholium-030-1"
+loci = ["030-1"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a7a0ba021f4b8169dc75a74c3745773f7a1f5f47c75801b79db2de80cd91c949"
+context = "Origen fragment: you will conceive, a personal message; the Saviour's indwelling removes fear. Censured writer: context only, not used."
+notes = "Cited in this leaf as: scholium 030-1."
+
+[[bindings]]
+source_id = "passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-houghton-2-0-2020.scholium-032-1"
+loci = ["032-1"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:108bfcb5cdd6410f30d2aac348bec54eb7563a460b82e3af2aad2e50dfefb2c6"
+context = "From Origen Hom. 6: magnus as the Lord who fills all. Censured writer: context only, not used."
+notes = "Cited in this leaf as: scholium 032-1."
+
+[[bindings]]
+source_id = "passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-houghton-2-0-2020.scholium-033-2"
+loci = ["033-2"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:39040ba0035cc382fba4b01658f7e0fc23c3cc2438c11296a2c75faa4d10d075"
+context = "Eusebius on Luke 1:32: the throne announced to David but not given; cites Ps 88:4-5 and 36-38 (Reading 1)."
+notes = "Cited in this leaf as: scholium 033-2."
+
+[[bindings]]
+source_id = "passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-houghton-2-0-2020.scholium-038-1"
+loci = ["038-1"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c6f8baf5f7e8cf0d01ead9f1b77adef6975df015da88ebb3bd763f8c74e2c8c1"
+context = "Eusebius: God renews aged nature (1:36-37)."
+notes = "Cited in this leaf as: scholium 038-1."
+
+[[bindings]]
+source_id = "passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-houghton-2-0-2020.scholium-039-1"
+loci = ["039-1"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b673cebdc93a18323da2208928c20f4a932dd1192cc580c28770a2082068ce91"
+context = "Eusebius on 1:38: the handmaid as the writer's tablet (Alleluia verse)."
+notes = "Cited in this leaf as: scholium 039-1."
+
+[[bindings]]
+source_id = "passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-houghton-2-0-2020.scholium-040-1"
+loci = ["040-1"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c646acc2a23b8817f1157bb6f88b59eb64b15e0f3ce269d288a1971d33161a7a"
+context = "Origen fragment on 1:38: the Virgin's confession of faith. Censured writer: context only, not used."
+notes = "Cited in this leaf as: scholium 040-1."
+
+[[bindings]]
+source_id = "artifact.cornelius-a-lapide.commentaria-in-quatuor-evangelia.1908-grant-mossman.volume-4-ocr-4597e03c"
+loci = ["Luke 1:31-35 (OCR lines 1740-1990)"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b3e8ee8ed7e1edb5a0cb785f6824c0b79d5feacb24a37aba3eab32416b22bd9e"
+context = "Luke 1:33 the house of Jacob the Church, the kingdom spiritual and eternal; 1:34 the manner, not doubt, and the vow; 1:35 overshadowing. Mossman's English."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-epistolam-ad-hebraeos.lapide-org-claude-hebrews.chapter-1-verse-5"
+loci = ["Hebrews 1, Verse 5: For to Which of the Angels Hath He Said at Any Time: Thou Art My Son, This Day Have I Begotten Thee? And Again: I Will Be to Him a Father, and He Shall Be to Me a Son"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3826094176ec340b602245d8995de709e7f6f3719874ebd1ea9ffce2bf9f19e6"
+context = "2 Sam 7:14 literally of Solomon (1 Kings 5:3; 1 Chron 22:10), allegorically of Christ, against Lactantius and Rupert (literal of Christ) and Lyra (both); the allegory intended by the Spirit (Reading 1 dispute). A modern English rendering of the Latin."
+notes = "Cited in this leaf as: Hebrews 1:5."
+
+[[bindings]]
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-88-explanation-1"
+loci = ["Psalm 88, explanation 1"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:9d277879b2d91bae2511601d14a5b9aa8d25486d506d19d10e5a4c1bbb2b82b5"
+context = "Mercies that endure for ever; Isa 55:3 faithful mercies of David."
+
+[[bindings]]
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-88-explanation-2"
+loci = ["Psalm 88, explanation 2"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:38de51bfcec4999cfaf7d7264a19da07b1727af91df6faf4518f2f80ea0d612a"
+context = "Mercy built as an immovable edifice in heaven: the promise has its foundations in heaven, not in mortal counsels, and so cannot fail."
+
+[[bindings]]
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-88-explanation-3"
+loci = ["Psalm 88, explanation 3"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:70815b96002b9a9f4b4a5a535c0e413681b5eb8339a8ed5d5b7edb826702da80"
+context = "The covenant of 2 Kings 7; applies to Christ alone; Luke 1:32-33 (Reading 1)."
+
+[[bindings]]
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-88-explanation-26"
+loci = ["Psalm 88, explanation 26"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:bb732378fcb737ad3c5fa9635ebbe85b845bd431a19f7b8c970f029a3aea2607"
+context = "David never calls God Father; the verse fits Christ (v. 27)."
+
+[[bindings]]
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-88-explanation-28"
+loci = ["Psalm 88, explanation 28"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:6afd8fff5b56de015023f1ed0a511d38d0b2850c69160ff7af1470094cff69b0"
+context = "The kingdom ended under Jechonias; hypostatic union; Luke 1:33 (Reading 1)."
+
+[[bindings]]
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-24.paris-1865.ia-djvu-ocr-7be28ebd"
+loci = ["column-943", "column-944"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:80a89a5452671287575c7cc8f44008906ff16cbcc370048c23fe2db70bff2284"
+context = "Origen, Hom. in Isaiam 2, in Jerome's Latin (OCR lines 65180-65360). Badly damaged OCR, read with care. The sign in the depth or the height is Christ who descended and ascended, and profits nothing unless that mystery happens in me; if David is Christ, the house of David is the Church, and only the Church calls him God with us; he discusses the prophet's vocabis against the form cited in the Gospel. Origen is censured (231-232, 400, 543): context only; none of these points supports a reading."
+
+[[bindings]]
+source_id = "artifact.catholic-church.sacramentarium-gelasianum-vetus.wilson-1894.historical-book-ocr-e4500b54"
+role = "negative-search"
+states = ["searched"]
+source_fingerprint = "sha256:2d64972c72d09c7bfef6a319f05023a9752ba6eb5a5da0a57c90829339f3f5b2"
+context = "Gelasianum vetus (Wilson 1894): no line has 'superposita munera', from the Prayer over the Offerings, Altari tuo ... superposita munera (owner finding 6). Bounded: literal, casefolded, within physical lines; OCR damage, line breaks and variant wording can hide a match."
+search_scope = "The complete tracked OCR text of Wilson 1894."
+searched_on = "2026-12-07"
+search_mode = "raw-line-literal-casefold-v1"
+query = "superposita munera"
+method = "tools/source-library search, casefolded physical-line literal search, replayed by validation."
+matching_line_count = 0
+
+[[bindings]]
+source_id = "artifact.catholic-church.sacramentarium-gelasianum-vetus.wilson-1894.historical-book-ocr-e4500b54"
+role = "negative-search"
+states = ["searched"]
+source_fingerprint = "sha256:2d64972c72d09c7bfef6a319f05023a9752ba6eb5a5da0a57c90829339f3f5b2"
+context = "Gelasianum vetus (Wilson 1894): no line has 'sumpto pignore', from the Prayer after Communion, Sumpto pignore (owner finding 6). Bounded: literal, casefolded, within physical lines; OCR damage, line breaks and variant wording can hide a match."
+search_scope = "The complete tracked OCR text of Wilson 1894."
+searched_on = "2026-12-07"
+search_mode = "raw-line-literal-casefold-v1"
+query = "sumpto pignore"
+method = "tools/source-library search, casefolded physical-line literal search, replayed by validation."
+matching_line_count = 0
+
+[[bindings]]
+source_id = "artifact.catholic-church.sacramentarium-gelasianum-vetus.wilson-1894.historical-book-ocr-e4500b54"
+role = "negative-search"
+states = ["searched"]
+source_fingerprint = "sha256:2d64972c72d09c7bfef6a319f05023a9752ba6eb5a5da0a57c90829339f3f5b2"
+context = "Gelasianum vetus (Wilson 1894): no line has 'praedixerunt', from Preface II, Quem praedixerunt (owner finding 6). Bounded: literal, casefolded, within physical lines; OCR damage, line breaks and variant wording can hide a match."
+search_scope = "The complete tracked OCR text of Wilson 1894."
+searched_on = "2026-12-07"
+search_mode = "raw-line-literal-casefold-v1"
+query = "praedixerunt"
+method = "tools/source-library search, casefolded physical-line literal search, replayed by validation."
+matching_line_count = 0
+
+[[bindings]]
+source_id = "artifact.catholic-church.sacramentarium-gelasianum-vetus.wilson-1894.historical-book-ocr-e4500b54"
+role = "negative-search"
+states = ["searched"]
+source_fingerprint = "sha256:2d64972c72d09c7bfef6a319f05023a9752ba6eb5a5da0a57c90829339f3f5b2"
+context = "Gelasianum vetus (Wilson 1894): no line has 'cunctorum praeconia', from Preface II, cunctorum praeconia prophetarum (owner finding 6). Bounded: literal, casefolded, within physical lines; OCR damage, line breaks and variant wording can hide a match."
+search_scope = "The complete tracked OCR text of Wilson 1894."
+searched_on = "2026-12-07"
+search_mode = "raw-line-literal-casefold-v1"
+query = "cunctorum praeconia"
+method = "tools/source-library search, casefolded physical-line literal search, replayed by validation."
+matching_line_count = 0
+
+[[bindings]]
+source_id = "artifact.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.pdf-text-layout-6ca97fd7"
+role = "negative-search"
+states = ["searched"]
+source_fingerprint = "sha256:0da5f3259e645fa4908aa632beef47483824fccf4e5b83ddc7e60b0f313fe9bb"
+context = "Hadrianum (Wilson 1915): no line has 'superposita munera', from the Prayer over the Offerings, Altari tuo ... superposita munera (owner finding 6). Bounded: literal, casefolded, within physical lines; OCR damage, line breaks and variant wording can hide a match."
+search_scope = "The complete tracked text layer of Wilson 1915."
+searched_on = "2026-12-07"
+search_mode = "raw-line-literal-casefold-v1"
+query = "superposita munera"
+method = "tools/source-library search, casefolded physical-line literal search, replayed by validation."
+matching_line_count = 0
+
+[[bindings]]
+source_id = "artifact.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.pdf-text-layout-6ca97fd7"
+role = "negative-search"
+states = ["searched"]
+source_fingerprint = "sha256:0da5f3259e645fa4908aa632beef47483824fccf4e5b83ddc7e60b0f313fe9bb"
+context = "Hadrianum (Wilson 1915): no line has 'sumpto pignore', from the Prayer after Communion, Sumpto pignore (owner finding 6). Bounded: literal, casefolded, within physical lines; OCR damage, line breaks and variant wording can hide a match."
+search_scope = "The complete tracked text layer of Wilson 1915."
+searched_on = "2026-12-07"
+search_mode = "raw-line-literal-casefold-v1"
+query = "sumpto pignore"
+method = "tools/source-library search, casefolded physical-line literal search, replayed by validation."
+matching_line_count = 0
+
+[[bindings]]
+source_id = "artifact.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.pdf-text-layout-6ca97fd7"
+role = "negative-search"
+states = ["searched"]
+source_fingerprint = "sha256:0da5f3259e645fa4908aa632beef47483824fccf4e5b83ddc7e60b0f313fe9bb"
+context = "Hadrianum (Wilson 1915): no line has 'praedixerunt', from Preface II, Quem praedixerunt (owner finding 6). Bounded: literal, casefolded, within physical lines; OCR damage, line breaks and variant wording can hide a match."
+search_scope = "The complete tracked text layer of Wilson 1915."
+searched_on = "2026-12-07"
+search_mode = "raw-line-literal-casefold-v1"
+query = "praedixerunt"
+method = "tools/source-library search, casefolded physical-line literal search, replayed by validation."
+matching_line_count = 0
+
+[[bindings]]
+source_id = "artifact.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.pdf-text-layout-6ca97fd7"
+role = "negative-search"
+states = ["searched"]
+source_fingerprint = "sha256:0da5f3259e645fa4908aa632beef47483824fccf4e5b83ddc7e60b0f313fe9bb"
+context = "Hadrianum (Wilson 1915): no line has 'cunctorum praeconia', from Preface II, cunctorum praeconia prophetarum (owner finding 6). Bounded: literal, casefolded, within physical lines; OCR damage, line breaks and variant wording can hide a match."
+search_scope = "The complete tracked text layer of Wilson 1915."
+searched_on = "2026-12-07"
+search_mode = "raw-line-literal-casefold-v1"
+query = "cunctorum praeconia"
+method = "tools/source-library search, casefolded physical-line literal search, replayed by validation."
+matching_line_count = 0
+
+[[bindings]]
+source_id = "artifact.catholic-church.liber-mozarabicus-sacramentorum.ferotin-1912.ia-djvu-ocr-lelibermozarabic06cath"
+role = "negative-search"
+states = ["searched"]
+source_fingerprint = "sha256:40b2ff92d2d27454d995322060ea0db49bc3059da68428e98ee4e7da47c7feb0"
+context = "Liber Mozarabicus (Ferotin 1912): no line has 'superposita munera', from the Prayer over the Offerings, Altari tuo ... superposita munera (owner finding 6). Its two lines with superposita alone are other prayers. Bounded: literal, casefolded, within physical lines; OCR damage, line breaks and variant wording can hide a match."
+search_scope = "The complete tracked OCR text of Ferotin 1912."
+searched_on = "2026-12-07"
+search_mode = "raw-line-literal-casefold-v1"
+query = "superposita munera"
+method = "tools/source-library search, casefolded physical-line literal search, replayed by validation."
+matching_line_count = 0
+
+[[bindings]]
+source_id = "artifact.catholic-church.liber-mozarabicus-sacramentorum.ferotin-1912.ia-djvu-ocr-lelibermozarabic06cath"
+role = "negative-search"
+states = ["searched"]
+source_fingerprint = "sha256:40b2ff92d2d27454d995322060ea0db49bc3059da68428e98ee4e7da47c7feb0"
+context = "Liber Mozarabicus (Ferotin 1912): no line has 'sumpto pignore', from the Prayer after Communion, Sumpto pignore (owner finding 6). Bounded: literal, casefolded, within physical lines; OCR damage, line breaks and variant wording can hide a match."
+search_scope = "The complete tracked OCR text of Ferotin 1912."
+searched_on = "2026-12-07"
+search_mode = "raw-line-literal-casefold-v1"
+query = "sumpto pignore"
+method = "tools/source-library search, casefolded physical-line literal search, replayed by validation."
+matching_line_count = 0
+
+[[bindings]]
+source_id = "artifact.catholic-church.liber-mozarabicus-sacramentorum.ferotin-1912.ia-djvu-ocr-lelibermozarabic06cath"
+role = "negative-search"
+states = ["searched"]
+source_fingerprint = "sha256:40b2ff92d2d27454d995322060ea0db49bc3059da68428e98ee4e7da47c7feb0"
+context = "Liber Mozarabicus (Ferotin 1912): no line has 'praedixerunt', from Preface II, Quem praedixerunt (owner finding 6). Bounded: literal, casefolded, within physical lines; OCR damage, line breaks and variant wording can hide a match."
+search_scope = "The complete tracked OCR text of Ferotin 1912."
+searched_on = "2026-12-07"
+search_mode = "raw-line-literal-casefold-v1"
+query = "praedixerunt"
+method = "tools/source-library search, casefolded physical-line literal search, replayed by validation."
+matching_line_count = 0
+
+[[bindings]]
+source_id = "artifact.catholic-church.liber-mozarabicus-sacramentorum.ferotin-1912.ia-djvu-ocr-lelibermozarabic06cath"
+role = "negative-search"
+states = ["searched"]
+source_fingerprint = "sha256:40b2ff92d2d27454d995322060ea0db49bc3059da68428e98ee4e7da47c7feb0"
+context = "Liber Mozarabicus (Ferotin 1912): no line has 'cunctorum praeconia', from Preface II, cunctorum praeconia prophetarum (owner finding 6). Bounded: literal, casefolded, within physical lines; OCR damage, line breaks and variant wording can hide a match."
+search_scope = "The complete tracked OCR text of Ferotin 1912."
+searched_on = "2026-12-07"
+search_mode = "raw-line-literal-casefold-v1"
+query = "cunctorum praeconia"
+method = "tools/source-library search, casefolded physical-line literal search, replayed by validation."
+matching_line_count = 0
+
+[[bindings]]
+source_id = "artifact.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.cyril-on-luke-01-sermons-01-11-text-3081e336"
+role = "negative-search"
+states = ["searched"]
+source_fingerprint = "sha256:d26d00b8b270644187dee196147a6e5c2091ae67b36ef4f6b32e7fd1364a3ad3"
+context = "Cyril on Luke, Payne Smith's English: no line names Gabriel; the text passes from Luke 1:2 to 1:51, so no fragment on 1:26-38 survives here (read as well as searched). Bounded to this host's text of Sermons 1-11 and fragments."
+search_scope = "The whole tracked text of the host page for Sermons 1-11 (Luke 1-3)."
+searched_on = "2026-12-07"
+search_mode = "raw-line-literal-casefold-v1"
+query = "Gabriel"
+method = "tools/source-library search, casefolded physical-line literal search, replayed by validation."
+matching_line_count = 0
+
+[[bindings]]
+source_id = "artifact.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.cyril-on-luke-01-sermons-01-11-text-3081e336"
+role = "negative-search"
+states = ["searched"]
+source_fingerprint = "sha256:d26d00b8b270644187dee196147a6e5c2091ae67b36ef4f6b32e7fd1364a3ad3"
+context = "The same text: no line has 'overshadow' (Luke 1:35). Bounded as above."
+search_scope = "The whole tracked text of the host page for Sermons 1-11 (Luke 1-3)."
+searched_on = "2026-12-07"
+search_mode = "raw-line-literal-casefold-v1"
+query = "overshadow"
+method = "tools/source-library search, casefolded physical-line literal search, replayed by validation."
+matching_line_count = 0
+
+[[bindings]]
+source_id = "segment.bede.in-regum-librum-xxx-quaestiones.1844-giles-volume-8.samuel-questions"
+role = "negative-search"
+states = ["searched"]
+source_fingerprint = "sha256:4ee750bc03306283817bf9950f4d7a993147e94915bb97b2fbae8719dae31fb8"
+context = "Bede, In Regum librum XXX quaestiones, Samuel questions (Giles VIII): no line has 'semen tuum' (2 Samuel 7:12), and the question headings, read, treat no verse of 2 Samuel 7. Bounded: literal search plus a reading of the headings."
+search_scope = "The tracked Samuel questions (physical lines 1-11)."
+searched_on = "2026-12-07"
+search_mode = "raw-line-literal-casefold-v1"
+query = "semen tuum"
+method = "tools/source-library search, casefolded physical-line literal search, replayed by validation."
+matching_line_count = 0
+
+[[bindings]]
+source_id = "artifact.theodoret-of-cyrus.interpretatio-in-psalmos.migne-pg80-paris-1860.wikimedia-pdf-72ee8714"
+loci = ["Psalm 88"]
+role = "lead"
+states = ["cataloged"]
+context = "Remote PDF; Theodoret on Psalm 88 not read."
+
+[[bindings]]
+source_id = "artifact.peter-lombard.magna-glossatura-in-psalmos.2026-11-30-morard-sacra-pagina.lombard-c63e4734"
+loci = ["Psalm 88"]
+role = "lead"
+states = ["cataloged"]
+context = "Restricted; not fetched or read."
+
+[[bindings]]
+source_id = "artifact.athanasius-of-alexandria.expositiones-in-psalmos.migne-pg-27-paris.ia-djvu-ocr-969a381f"
+loci = ["Psalm 88"]
+role = "lead"
+states = ["cataloged"]
+context = "OCR not present in this checkout; not read."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.expositio-super-isaiam-ad-litteram.latin-corpusthomisticum-chapters-40-49-2026-10-13.aquinas-isaiah40-e257c197"
+loci = ["Isaiah 45"]
+role = "lead"
+states = ["cataloged"]
+context = "Restricted modern text; the public-domain Parma text bound above was read instead."
+
+[[bindings]]
+source_id = "artifact.anthony-of-padua.sermons-for-sundays-and-festivals.2026-12-06-basilica-latin.advent-4-5aee1bd5"
+role = "lead"
+states = ["cataloged"]
+context = "Anthony's Sunday sermon for his own Fourth Sunday of Advent, whose Introit is Memento nostri, not this formulary. Restricted; not read; not applicable to this Mass's texts."
+notes = "Loci: whole sermon."
+
+# Added on 2026-12-07 by the source-registration stage (iteration 0) of the same
+# run, for the four states read and not then held. Each was registered from its
+# receipt, whose SHA-256 and size were recomputed; the three that a URL still
+# serves unchanged were fetched again and matched.
+
+[[bindings]]
+source_id = "artifact.catholic-church.nova-vulgata.vatican-official-web.liber-ii-samuelis-3cf68c1d"
+loci = ["2Sam.7.1-17"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:f9ec67c7808ec9460f96d5df2ffd05ad9b3fc23530e840089c24dfdadd685c8a"
+context = "Read by context resolution in this run: v. 1 cum sedisset rex, without David's name; v. 16 ante faciem meam, the first person of the proclaimed text, where the Clementine has tuam (propers/verified.md finding 1)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.nova-vulgata.vatican-official-web.epistula-ad-romanos-15b774bf"
+loci = ["Rom.16.24-27"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4625fc12a57bb8da1a06797da154463a72ab650cf4ef762dfe03644663d2690c"
+context = "Read by context resolution in this run: (24) printed with no text; the appointed vv. 25-27 numbered as in the Clementine."
+
+[[bindings]]
+source_id = "artifact.catholic-church.de-benedictionibus.2026-12-07-catholic-culture-1989-us-transcription.advent-wreath-html-18896240"
+loci = ["1509", "1510", "1511", "1512", "1513", "1514", "1515", "1516", "1517", "1518"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:18854bdc054028b4e6607ca783c7de6fc9fb2e56382ae2cf6dcd27142d1347a9"
+context = "Book of Blessings, order for an Advent wreath, in a third-party transcription in its state of 2026-12-07, read by context resolution at nos. 1509-1518 for the advent-wreath branch of research/context.md: the candles lit match the week of Advent (no. 1511), and on the Second and later Sundays they are lit before Mass or before the opening prayer with no added rite (no. 1513). The printed ritual book was not read. Restricted; described, not reproduced."
+
+[[bindings]]
+source_id = "artifact.cassiodorus.expositio-psalmorum.latin-corpus-corporum-monumenta-web-2026-12-07.monumenta-ps88-apparatus-latin-text"
+loci = ["88.1-10", "88.30-34", "88.43-45"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:32e5e4876942cd7f169a46be0f9e40b1dbaa8c9ff23cf9a57fb745401500fed3"
+context = "Cassiodorus on Psalm 88 in Latin. Research read the host's apparatus delivery, fetched 2026-12-07; this tracked derivative carries its Latin sectio for sectio, and source registration reread sectiones 6-10, 31-34 and 43-45 in it. His psalter reads Misericordias tuas, Domine (88.6); electis are those who believe (88.8); the promise of the seat pertains wholly to the Saviour, the seat made in the saints' hearts (88.9); on the lament (88.43) two readings, preferring (sive magis) the one he credits to Augustine, the praise the Saviour's and the lament David's own (Reading 1)."
