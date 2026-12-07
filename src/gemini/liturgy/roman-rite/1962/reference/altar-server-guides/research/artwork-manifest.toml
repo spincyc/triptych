@@ -3,8 +3,8 @@ manifest_id = "gemini-1962-altar-server-artwork-manifest"
 owner = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides"
 asset_root = "shared/artwork/pencil"
 status = "alpha-verified"
-as_of = "2026-12-06"
-visual_contract = "Monochrome 8-bit grayscale graphite pencil drawings on seamless pure white (#FFFFFF) ground; zero embedded text, letters, numbers, arrows, borders, or color washes; TeX owns all role capsules, step markers, and callouts."
+as_of = "2026-12-07"
+visual_contract = "Monochrome 8-bit grayscale graphite pencil drawings on seamless pure white (#FFFFFF) ground; zero embedded text, letters, numbers, arrows, borders, or color washes; fixed straight-on Nave POV scenes paired with equipment/vestment/vessel/book/linen studies; TeX owns all role capsules, step markers, directional floor plans, and callouts."
 
 [[asset_files]]
 id = "tlm-asg-01"
@@ -14,7 +14,7 @@ boundary_treatment = "page-ground"
 purpose = "Low Mass high altar elevation: 2 lit candles, crucifix, 3 blank altar cards, 3 distinct steps, credence table, and Communion rail."
 generator = "gemini-3.1-flash-image via Antigravity image-generator subagent"
 generated_on = "2026-12-06"
-baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames"
+baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames; fixed straight-on Nave POV verified"
 rights = "Project-owned generated monochrome illustration (CC BY 4.0)."
 [asset_files.received]
 width_px = 1200
@@ -40,7 +40,7 @@ boundary_treatment = "page-ground"
 purpose = "Five 1962 postures in black cassock and white surplice: stand, kneel, moderate bow, profound bow, and simple right-knee genuflection."
 generator = "gemini-3.1-flash-image via Antigravity image-generator subagent"
 generated_on = "2026-12-06"
-baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames"
+baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames; uniform profile orientation verified"
 rights = "Project-owned generated monochrome illustration (CC BY 4.0)."
 [asset_files.received]
 width_px = 1200
@@ -66,7 +66,7 @@ boundary_treatment = "page-ground"
 purpose = "Prayers at the Foot of the Altar: priest centered on floor before step 1 with S1 (right) and S2 (left) kneeling behind."
 generator = "gemini-3.1-flash-image via Antigravity image-generator subagent"
 generated_on = "2026-12-06"
-baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames"
+baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames; fixed straight-on Nave POV verified"
 rights = "Project-owned generated monochrome illustration (CC BY 4.0)."
 [asset_files.received]
 width_px = 1200
@@ -92,7 +92,7 @@ boundary_treatment = "page-ground"
 purpose = "Epistle-to-Gospel Missal transfer: priest bowed at center, S1 ascending left steps with angled Missal stand, S2 kneeling right."
 generator = "gemini-3.1-flash-image via Antigravity image-generator subagent"
 generated_on = "2026-12-06"
-baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames"
+baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames; fixed straight-on Nave POV verified"
 rights = "Project-owned generated monochrome illustration (CC BY 4.0)."
 [asset_files.received]
 width_px = 1200
@@ -111,58 +111,6 @@ border_min = 255
 border_mean = 255.0
 
 [[asset_files]]
-id = "tlm-asg-05"
-path = "shared/artwork/pencil/tlm-05-offertory-cruets.png"
-state = "approved"
-boundary_treatment = "page-ground"
-purpose = "Offertory cruet approach at Epistle corner: priest holding chalice while S1 presents wine and water cruets on tray."
-generator = "gemini-3.1-flash-image via Antigravity image-generator subagent"
-generated_on = "2026-12-06"
-baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames"
-rights = "Project-owned generated monochrome illustration (CC BY 4.0)."
-[asset_files.received]
-width_px = 1200
-height_px = 896
-color_mode = "RGB"
-bytes = 586753
-sha256 = "796eff17ad3b29c6bae63456f29603c0ca200d2e7e55107171d28dde34a275ef"
-[asset_files.technical]
-width_px = 1050
-height_px = 784
-bit_depth = 8
-color_mode = "grayscale"
-bytes = 277870
-sha256 = "56eb966ba5b12eb7b15b9495890eef5260588231e853a85ddadebeaf6f57e9cd"
-border_min = 255
-border_mean = 255.0
-
-[[asset_files]]
-id = "tlm-asg-06"
-path = "shared/artwork/pencil/tlm-06-lavabo.png"
-state = "approved"
-boundary_treatment = "page-ground"
-purpose = "Low Mass Lavabo at Epistle corner: S1 pouring water over priest fingertips into basin with folded linen towel on left forearm."
-generator = "gemini-3.1-flash-image via Antigravity image-generator subagent"
-generated_on = "2026-12-06"
-baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames"
-rights = "Project-owned generated monochrome illustration (CC BY 4.0)."
-[asset_files.received]
-width_px = 1200
-height_px = 896
-color_mode = "RGB"
-bytes = 578008
-sha256 = "603197100f84be58c5d59e2cf1741a64c29bb3b5d5eea9512ee915c0806f1bd1"
-[asset_files.technical]
-width_px = 1050
-height_px = 784
-bit_depth = 8
-color_mode = "grayscale"
-bytes = 207930
-sha256 = "179859df0a83ad3535cdcd8436b0720fc785200eb0db90e01c89f6a4ecca7024"
-border_min = 255
-border_mean = 255.0
-
-[[asset_files]]
 id = "tlm-asg-07"
 path = "shared/artwork/pencil/tlm-07-elevation-bell.png"
 state = "approved"
@@ -170,7 +118,7 @@ boundary_treatment = "page-ground"
 purpose = "Consecration Elevation: priest elevating Sacred Host before 2-candle high altar while S1 rings bell and lifts chasuble hem, S2 kneeling."
 generator = "gemini-3.1-flash-image via Antigravity image-generator subagent"
 generated_on = "2026-12-06"
-baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames"
+baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames; fixed straight-on Nave POV verified"
 rights = "Project-owned generated monochrome illustration (CC BY 4.0)."
 [asset_files.received]
 width_px = 1200
@@ -196,7 +144,7 @@ boundary_treatment = "page-ground"
 purpose = "Communion paten study: flat metal paten held horizontally beneath communicant chin (left) and level profile grip (right)."
 generator = "gemini-3.1-flash-image via Antigravity image-generator subagent"
 generated_on = "2026-12-06"
-baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames"
+baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames; natural facing verified"
 rights = "Project-owned generated monochrome illustration (CC BY 4.0)."
 [asset_files.received]
 width_px = 1200
@@ -215,58 +163,6 @@ border_min = 255
 border_mean = 255.0
 
 [[asset_files]]
-id = "tlm-asg-09"
-path = "shared/artwork/pencil/tlm-09-ablutions-closing.png"
-state = "approved"
-boundary_treatment = "page-ground"
-purpose = "Ablutions and Missal return: priest holding chalice at Epistle side as S1 pours wine; S2 returning closed Missal from Gospel side."
-generator = "gemini-3.1-flash-image via Antigravity image-generator subagent"
-generated_on = "2026-12-06"
-baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames"
-rights = "Project-owned generated monochrome illustration (CC BY 4.0)."
-[asset_files.received]
-width_px = 1200
-height_px = 896
-color_mode = "RGB"
-bytes = 565781
-sha256 = "93a2b7da330bc560f64abd398fea364d6bac8b917ed5216a13f262505f0590fc"
-[asset_files.technical]
-width_px = 1050
-height_px = 784
-bit_depth = 8
-color_mode = "grayscale"
-bytes = 238198
-sha256 = "ef034b49646ba7d19650e155e775cccd323a395757345cd2a87bc1a4b9d251db"
-border_min = 255
-border_mean = 255.0
-
-[[asset_files]]
-id = "tlm-asg-10"
-path = "shared/artwork/pencil/tlm-10-sung-sanctuary-entrance.png"
-state = "approved"
-boundary_treatment = "page-ground"
-purpose = "Missa Cantata entering procession toward 6-candle high altar: Thurifer, Cross Bearer flanked by two Acolytes with candlesticks, and Celebrant."
-generator = "gemini-3.1-flash-image via Antigravity image-generator subagent"
-generated_on = "2026-12-06"
-baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames"
-rights = "Project-owned generated monochrome illustration (CC BY 4.0)."
-[asset_files.received]
-width_px = 1200
-height_px = 896
-color_mode = "RGB"
-bytes = 481196
-sha256 = "a9746ce38c2703b718d853fc8c0e35ab1ef36d016d5829fa000f9503674858b7"
-[asset_files.technical]
-width_px = 1050
-height_px = 784
-bit_depth = 8
-color_mode = "grayscale"
-bytes = 214957
-sha256 = "422bc77540ab8a9b37898095e849ebcc3403ddfb79d6c562d721d05974859d81"
-border_min = 255
-border_mean = 255.0
-
-[[asset_files]]
 id = "tlm-asg-11"
 path = "shared/artwork/pencil/tlm-11-thurible-incensation.png"
 state = "approved"
@@ -274,7 +170,7 @@ boundary_treatment = "page-ground"
 purpose = "Imposition of incense: priest with spoon over open thurible held by Thurifer beside Boat Bearer holding open incense boat."
 generator = "gemini-3.1-flash-image via Antigravity image-generator subagent"
 generated_on = "2026-12-06"
-baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames"
+baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames; natural eye-to-eye facing verified"
 rights = "Project-owned generated monochrome illustration (CC BY 4.0)."
 [asset_files.received]
 width_px = 1200
@@ -300,7 +196,7 @@ boundary_treatment = "page-ground"
 purpose = "Missa Cantata Canon and Elevation: 6-candle altar, priest elevating chalice, four kneeling Torchbearers in line, kneeling Thurifer right."
 generator = "gemini-3.1-flash-image via Antigravity image-generator subagent"
 generated_on = "2026-12-06"
-baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames"
+baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames; fixed straight-on Nave POV verified"
 rights = "Project-owned generated monochrome illustration (CC BY 4.0)."
 [asset_files.received]
 width_px = 1200
@@ -319,53 +215,209 @@ border_min = 255
 border_mean = 255.0
 
 [[asset_files]]
-id = "tlm-asg-13"
-path = "shared/artwork/pencil/tlm-13-solemn-entrance-gospel.png"
+id = "tlm-asg-15"
+path = "shared/artwork/pencil/tlm-15-vestments-study.png"
 state = "approved"
 boundary_treatment = "page-ground"
-purpose = "Solemn Mass Gospel proclamation: Subdeacon holding open Missal, Deacon proclaiming, two flanking Acolytes, Thurifer, Celebrant at right."
-generator = "gemini-3.1-flash-image via Antigravity image-generator subagent"
-generated_on = "2026-12-06"
-baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames"
+purpose = "1962 sacred minister and server vestment study: Deacon's dalmatic, Subdeacon's tunicle, server's black cassock, and white surplice."
+generator = "Project-owned Gemini Sanctuary Dictionary graphite study (rsd-art-11-sacred-ministers-vesture.png), normalized via tools/artwork-library"
+generated_on = "2026-12-07"
+baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames; clean orthographic object study"
 rights = "Project-owned generated monochrome illustration (CC BY 4.0)."
 [asset_files.received]
 width_px = 1200
 height_px = 896
-color_mode = "RGB"
-bytes = 696890
-sha256 = "36bbbc4a3cce7d92c81037b68771c5f488a7fe8b8327804562690f2a4f6674c7"
+color_mode = "grayscale"
+bytes = 187464
+sha256 = "1c517af66612e9192f85e36cf6343f3f1653445ab25e63b64a227c585d80a4f0"
 [asset_files.technical]
 width_px = 1050
 height_px = 784
 bit_depth = 8
 color_mode = "grayscale"
-bytes = 321686
-sha256 = "8a0ff18fadd1175375fa75e3c9f7ca0c77038e4a1a45e3eb8e94c9df81291fd2"
+bytes = 143684
+sha256 = "733112a2726680a1e9b105d551ae58adc6c63f7c419cf2aa18bcd215f69ca0f2"
 border_min = 255
 border_mean = 255.0
 
 [[asset_files]]
-id = "tlm-asg-14"
-path = "shared/artwork/pencil/tlm-14-solemn-offertory-pax.png"
+id = "tlm-asg-16"
+path = "shared/artwork/pencil/tlm-16-sanctuary-furnishings.png"
 state = "approved"
 boundary_treatment = "page-ground"
-purpose = "Solemn Mass Offertory incensation: priest incensing 6-candle altar, Deacon holding chasuble edge, Subdeacon in humeral veil, MC and Acolytes right."
-generator = "gemini-3.1-flash-image via Antigravity image-generator subagent"
-generated_on = "2026-12-06"
-baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames"
+purpose = "1962 sanctuary furnishings study: credence table (Epistle side), sedilia bench (Epistle side), and Communion rail."
+generator = "Project-owned Gemini Sanctuary Dictionary graphite study (rsd-art-03-sanctuary-furnishings.png), normalized via tools/artwork-library"
+generated_on = "2026-12-07"
+baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames; clean object study"
 rights = "Project-owned generated monochrome illustration (CC BY 4.0)."
 [asset_files.received]
 width_px = 1200
 height_px = 896
-color_mode = "RGB"
-bytes = 472380
-sha256 = "dfecda74f73dc3fd74a69ebfd35b0299684c7608bd098be7a5dcf1afad2c14b5"
+color_mode = "grayscale"
+bytes = 204022
+sha256 = "6cfa24360e075d783a28d6acdadd801fc90b179c2a52bf07bcf604a0c512859d"
 [asset_files.technical]
 width_px = 1050
 height_px = 784
 bit_depth = 8
 color_mode = "grayscale"
-bytes = 212193
-sha256 = "2213625b403df3fa22003657802a0f41cfcfe8f65078815e0b58fd93e4284a30"
+bytes = 157479
+sha256 = "439f993231fc689259cc2c6ad4ebcf5ffc6bcfde4630422a2a6fb68f8a1e00f9"
+border_min = 255
+border_mean = 255.0
+
+[[asset_files]]
+id = "tlm-asg-17"
+path = "shared/artwork/pencil/tlm-17-altar-appointments.png"
+state = "approved"
+boundary_treatment = "page-ground"
+purpose = "1962 altar appointments study: altar crucifix, candlesticks, three altar cards, and Missal stand and cushion."
+generator = "Project-owned Gemini Sanctuary Dictionary graphite study (rsd-art-04-altar-appointments.png), normalized via tools/artwork-library"
+generated_on = "2026-12-07"
+baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames; clean object study"
+rights = "Project-owned generated monochrome illustration (CC BY 4.0)."
+[asset_files.received]
+width_px = 1200
+height_px = 896
+color_mode = "grayscale"
+bytes = 209793
+sha256 = "dd2684ea2c842351ee5e222f9414f58873d34c540a7bca56536015b8c17843da"
+[asset_files.technical]
+width_px = 1050
+height_px = 784
+bit_depth = 8
+color_mode = "grayscale"
+bytes = 162750
+sha256 = "2c93011f31bad374f91e3fafb5c5447e96460da0686ee465243897f8ae0d34f7"
+border_min = 255
+border_mean = 255.0
+
+[[asset_files]]
+id = "tlm-asg-18"
+path = "shared/artwork/pencil/tlm-18-altar-linens.png"
+state = "approved"
+boundary_treatment = "page-ground"
+purpose = "1962 altar linens study: corporal, purificator, pall, burse, veiled chalice, and Lavabo finger towel."
+generator = "Project-owned Gemini Sanctuary Dictionary graphite study (rsd-art-06-altar-linens.png), normalized via tools/artwork-library"
+generated_on = "2026-12-07"
+baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames; clean object study"
+rights = "Project-owned generated monochrome illustration (CC BY 4.0)."
+[asset_files.received]
+width_px = 1200
+height_px = 896
+color_mode = "grayscale"
+bytes = 134699
+sha256 = "0b9ed5c6fc594ee2311f8978580436ae257804c756cf05c8f5c86523967482f4"
+[asset_files.technical]
+width_px = 1050
+height_px = 784
+bit_depth = 8
+color_mode = "grayscale"
+bytes = 99475
+sha256 = "8298c38d2c5a8b598d4cb5e02e34deddab969cbfd101fa7b5aa18077ad5edb01"
+border_min = 255
+border_mean = 255.0
+
+[[asset_files]]
+id = "tlm-asg-19"
+path = "shared/artwork/pencil/tlm-19-sacred-vessels.png"
+state = "approved"
+boundary_treatment = "page-ground"
+purpose = "1962 sacred vessels study: chalice, paten, ciborium, pyx, and Communion paten with flat handle grip."
+generator = "Project-owned Gemini Sanctuary Dictionary graphite study (rsd-art-05-sacred-vessels.png), normalized via tools/artwork-library"
+generated_on = "2026-12-07"
+baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames; clean object study"
+rights = "Project-owned generated monochrome illustration (CC BY 4.0)."
+[asset_files.received]
+width_px = 1200
+height_px = 896
+color_mode = "grayscale"
+bytes = 139761
+sha256 = "2dde51d02b2408b7e10d82297e5f9c8a1d0f8889a98fccb0d4335136055368e2"
+[asset_files.technical]
+width_px = 1050
+height_px = 784
+bit_depth = 8
+color_mode = "grayscale"
+bytes = 106604
+sha256 = "884bdcea1e61f8d69ceaa70d19cc3266c304d4414f4969973086e50eb01f8119"
+border_min = 255
+border_mean = 255.0
+
+[[asset_files]]
+id = "tlm-asg-20"
+path = "shared/artwork/pencil/tlm-20-liturgical-books.png"
+state = "approved"
+boundary_treatment = "page-ground"
+purpose = "1962 liturgical books study: open Roman Missal with ribbons and index tabs, chant book, closed Missal, and Canon crucifixion plate."
+generator = "Project-owned Gemini Sanctuary Dictionary graphite study (rsd-art-07-liturgical-books.png), normalized via tools/artwork-library"
+generated_on = "2026-12-07"
+baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames; clean object study"
+rights = "Project-owned generated monochrome illustration (CC BY 4.0)."
+[asset_files.received]
+width_px = 1200
+height_px = 896
+color_mode = "grayscale"
+bytes = 293791
+sha256 = "d9c16472064341e1d7f78564a66d78887c0e0c3acfff90dc03dfbc13bfb9fe68"
+[asset_files.technical]
+width_px = 1050
+height_px = 784
+bit_depth = 8
+color_mode = "grayscale"
+bytes = 231071
+sha256 = "ca27979b7c632bd845babcec3845d838abb8c064dd9f1008d7e22156ef9fa3d3"
+border_min = 255
+border_mean = 255.0
+
+[[asset_files]]
+id = "tlm-asg-21"
+path = "shared/artwork/pencil/tlm-21-service-incense-gear.png"
+state = "approved"
+boundary_treatment = "page-ground"
+purpose = "1962 service and incense equipment study: wine/water cruets and Lavabo dish, Sanctus bell, thurible, incense boat and spoon, and Subdeacon's humeral veil."
+generator = "Project-owned Gemini Sanctuary Dictionary graphite study (rsd-art-08-service-and-incense.png), normalized via tools/artwork-library"
+generated_on = "2026-12-07"
+baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames; clean object study"
+rights = "Project-owned generated monochrome illustration (CC BY 4.0)."
+[asset_files.received]
+width_px = 1200
+height_px = 896
+color_mode = "grayscale"
+bytes = 183439
+sha256 = "a93530cf2861f34bf64a522051a331810dfdc320040c05256c1f6cc3343b7e26"
+[asset_files.technical]
+width_px = 1050
+height_px = 784
+bit_depth = 8
+color_mode = "grayscale"
+bytes = 141253
+sha256 = "9df16157d26ac11085f1dec725ca4022b555625189a4cea760426f0134de7580"
+border_min = 255
+border_mean = 255.0
+
+[[asset_files]]
+id = "tlm-asg-22"
+path = "shared/artwork/pencil/tlm-22-processional-gear.png"
+state = "approved"
+boundary_treatment = "page-ground"
+purpose = "1962 processional equipment study: processional cross, acolyte candlestick, and elevation torch."
+generator = "Project-owned Gemini Sanctuary Dictionary graphite study (clean left crop of rsd-art-14-processional-and-pontifical.png), normalized via tools/artwork-library"
+generated_on = "2026-12-07"
+baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames; clean isolated object crop visually verified"
+rights = "Project-owned generated monochrome illustration (CC BY 4.0)."
+[asset_files.received]
+width_px = 561
+height_px = 861
+color_mode = "grayscale"
+bytes = 58086
+sha256 = "4aa43d361b4f7d74f2b45e84ec0223f97cc10d0a556cde8066ddb9e85248c68d"
+[asset_files.technical]
+width_px = 561
+height_px = 861
+bit_depth = 8
+color_mode = "grayscale"
+bytes = 58043
+sha256 = "20ea15cf07f989c4df622ccd05f061127bf97847a2743035e708d6dfd388d3ff"
 border_min = 255
 border_mean = 255.0

@@ -1,18 +1,14 @@
 % Postconciliar Simple Mass (2008 Latin / 2011 U.S. English) monochrome graphite
-% plates (literal \includegraphics paths for native-print discovery) + pure-TikZ
-% bird's-eye freestanding sanctuary traffic plans.
-% Uses compact numbered pins on the plate + clean centered caption legends so
-% callouts never collide horizontally at either Child or Trainer widths.
+% plates (fixed straight-on Nave POV scenes + equipment/vessel/linen/book studies)
+% and pure-TikZ fixed-POV freestanding sanctuary floor plans & handoff schematics
+% with explicit directional facing wedges on every minister token.
+% All TikZ diagrams render at canonical 1:1 coordinates wrapped in \resizebox
+% so boxes and typography scale proportionally in Child and Trainer editions.
 
-\ifTrainerManualGuide
-  \newcommand{\SMSceneHeight}{4.05cm}
-  \newcommand{\SMPairHeight}{3.25cm}
-  \newcommand{\SMCloseHeight}{4.05cm}
-\else
-  \newcommand{\SMSceneHeight}{5.05cm}
-  \newcommand{\SMPairHeight}{3.95cm}
-  \newcommand{\SMCloseHeight}{4.95cm}
-\fi
+\newcommand{\SMSceneHeight}{\ifTrainerManualGuide 3.95cm\else 4.85cm\fi}
+\newcommand{\SMPairHeight}{\ifTrainerManualGuide 3.15cm\else 3.85cm\fi}
+\newcommand{\SMStudyHeight}{\ifTrainerManualGuide 3.15cm\else 3.90cm\fi}
+\newcommand{\SMDiagramWidth}{\ifTrainerManualGuide 0.98\linewidth\else 0.86\linewidth\fi}
 
 \newcommand{\SMKeyNum}[1]{%
   \tikz[baseline=(n.base)]\node[draw=black,fill=black,text=white,rounded corners=1pt,
@@ -27,15 +23,45 @@
     execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000\relax}},
   sm plan wall/.style={draw=black, line width=1.05pt},
   sm plan line/.style={draw=black!75, line width=0.55pt},
+  sm plan faint/.style={draw=black!35, line width=0.45pt},
   sm plan route/.style={draw=black, line width=0.95pt, -{Stealth[length=2.2mm]}},
   sm plan dash/.style={draw=black!80, line width=0.8pt, densely dashed, -{Stealth[length=2.0mm]}},
-  sm ghost/.style={draw=black!70, fill=white, circle, densely dashed, inner sep=1.2pt,
-    font=\sffamily\fontsize{6.4}{7}\selectfont},
-  sm actor/.style={draw=black, fill=black, text=white, rounded corners=1.5pt, inner xsep=2.8pt,
-    inner ysep=1.2pt, font=\sffamily\bfseries\fontsize{6.8}{7.4}\selectfont},
-  sm priest/.style={draw=black, fill=white, rounded corners=1.5pt, line width=0.85pt,
-    inner xsep=3pt, inner ysep=1.2pt, font=\sffamily\bfseries\fontsize{6.8}{7.4}\selectfont},
+  sm cue pill/.style={draw=black, fill=white, rounded corners=1.2pt, line width=0.55pt,
+    inner xsep=2.2pt, inner ysep=0.9pt, font=\sffamily\bfseries\fontsize{5.6}{6.2}\selectfont},
+  sm note/.style={fill=white, inner xsep=2pt, inner ysep=0.8pt,
+    font=\sffamily\fontsize{6.0}{6.8}\selectfont,
+    execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000\relax}},
 }
+
+% --- DIRECTIONAL ARCHITECTURAL MINISTER TOKENS (FIXED NAVE POV) ---
+% Angles: 90=UP (Altar/Tabernacle), 270=DOWN (Nave/People), 180=LEFT (Ambo), 0=RIGHT (Chair/Credence)
+\newcommand{\SMClergy}[5]{%
+  \begin{scope}[shift={(#2,#3)}]
+    \fill[black] (#4:0.41) -- (#4+27:0.23) -- (#4-27:0.23) -- cycle;
+    \fill[white] (0,0) circle[radius=0.24];
+    \draw[black, line width=0.95pt] (0,0) circle[radius=0.24];
+    \draw[black, line width=0.42pt] (0,0) circle[radius=0.185];
+    \node[inner sep=0pt, font=\sffamily\bfseries\fontsize{6.2}{6.6}\selectfont] (#1) at (0,0) {#5};
+  \end{scope}%
+}
+
+\newcommand{\SMServer}[5]{%
+  \begin{scope}[shift={(#2,#3)}]
+    \fill[black] (#4:0.41) -- (#4+26:0.22) -- (#4-26:0.22) -- cycle;
+    \fill[black] (0,0) circle[radius=0.23];
+    \node[inner sep=0pt, text=white, font=\sffamily\bfseries\fontsize{5.8}{6.2}\selectfont] (#1) at (0,0) {#5};
+  \end{scope}%
+}
+
+\newcommand{\SMGhost}[5]{%
+  \begin{scope}[shift={(#2,#3)}]
+    \draw[black!65, fill=white, line width=0.55pt] (#4:0.35) -- (#4+25:0.19) -- (#4-25:0.19) -- cycle;
+    \draw[black!65, fill=white, densely dashed, line width=0.65pt] (0,0) circle[radius=0.20];
+    \node[inner sep=0pt, text=black!75, font=\sffamily\fontsize{5.4}{5.8}\selectfont] (#1) at (0,0) {#5};
+  \end{scope}%
+}
+
+% --- 1. MONOCHROME GRAPHITE FIXED-POV SCENE & OBJECT STUDY PLATES ---
 
 \newcommand{\SMSceneSanctuary}{%
   \begin{center}
@@ -78,40 +104,12 @@
 \newcommand{\SMSceneChairBook}{%
   \begin{center}
   \begin{tikzpicture}
-    \node[inner sep=0pt] (art) {\includegraphics[height=\SMCloseHeight]{liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/shared/artwork/graphite/pc-04-chair-book-service.png}};
+    \node[inner sep=0pt] (art) {\includegraphics[height=\SMStudyHeight]{liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/shared/artwork/graphite/pc-04-chair-book-service.png}};
     \node[sm pin] at ($(art.south west)!0.33!(art.south east)+(0,1.2mm)$) {1};
     \node[sm pin] at ($(art.south west)!0.72!(art.south east)+(0,1.2mm)$) {2};
     \node[sm caption] at ($(art.south)+(0,-1.8mm)$) {%
       \SMKeyNum{1}\ Priest at the Presidential Chair \enspace\textperiodcentered\enspace
       \SMKeyNum{2}\ \textbf{S1}: Missal Held Steady at Chest Height};
-  \end{tikzpicture}
-  \end{center}
-}
-
-\newcommand{\SMSceneGifts}{%
-  \begin{center}
-  \begin{tikzpicture}
-    \node[inner sep=0pt] (art) {\includegraphics[height=\SMSceneHeight]{liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/shared/artwork/graphite/pc-06-preparation-gifts.png}};
-    \node[sm pin] at ($(art.south west)!0.34!(art.south east)+(0,1.2mm)$) {1};
-    \node[sm pin] at ($(art.south west)!0.75!(art.south east)+(0,1.2mm)$) {2};
-    \node[sm caption] at ($(art.south)+(0,-1.8mm)$) {%
-      \SMKeyNum{1}\ Priest at Freestanding Altar \enspace\textperiodcentered\enspace
-      \SMKeyNum{2}\ \textbf{S1} \& \textbf{S2}: Paten, Chalice, and Wine/Water Cruets};
-  \end{tikzpicture}
-  \end{center}
-}
-
-\newcommand{\SMSceneLavabo}{%
-  \begin{center}
-  \begin{tikzpicture}
-    \node[inner sep=0pt] (art) {\includegraphics[height=\SMCloseHeight]{liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/shared/artwork/graphite/pc-07-lavabo-postconciliar.png}};
-    \node[sm pin] at ($(art.south west)!0.26!(art.south east)+(0,1.2mm)$) {1};
-    \node[sm pin] at ($(art.south west)!0.58!(art.south east)+(0,1.2mm)$) {2};
-    \node[sm pin] at ($(art.south west)!0.84!(art.south east)+(0,1.2mm)$) {3};
-    \node[sm caption] at ($(art.south)+(0,-1.8mm)$) {%
-      \SMKeyNum{1}\ Priest's Fingertips \enspace\textperiodcentered\enspace
-      \SMKeyNum{2}\ \textbf{S2}: Pitcher \& Basin \enspace\textperiodcentered\enspace
-      \SMKeyNum{3}\ \textbf{S1}: Unfolded Finger Towel};
   \end{tikzpicture}
   \end{center}
 }
@@ -131,75 +129,333 @@
   \end{center}
 }
 
-\newcommand{\SMSceneCommunionPaten}{%
+\newcommand{\SMSceneAltarAmboChair}{%
   \begin{center}
   \begin{tikzpicture}
-    \node[inner sep=0pt] (art) {\includegraphics[height=\SMCloseHeight]{liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/shared/artwork/graphite/pc-09-communion-paten-postconciliar.png}};
-    \node[sm pin] at ($(art.south west)!0.27!(art.south east)+(0,1.2mm)$) {1};
-    \node[sm pin] at ($(art.south west)!0.64!(art.south east)+(0,1.2mm)$) {2};
+    \node[inner sep=0pt] (art) {\includegraphics[height=\SMStudyHeight]{liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/shared/artwork/graphite/pc-13-altar-ambo-chair.png}};
+    \node[sm pin] at ($(art.north west)!0.25!(art.north east)+(0,-1.8mm)$) {1};
+    \node[sm pin] at ($(art.north west)!0.75!(art.north east)+(0,-1.8mm)$) {2};
+    \node[sm pin] at ($(art.south west)!0.25!(art.south east)+(0,1.2mm)$) {3};
+    \node[sm pin] at ($(art.south west)!0.75!(art.south east)+(0,1.2mm)$) {4};
     \node[sm caption] at ($(art.south)+(0,-1.8mm)$) {%
-      \SMKeyNum{1}\ Priest Distributes Communion \enspace\textperiodcentered\enspace
-      \SMKeyNum{2}\ Server Holds Paten Level Under Chin (RS 93)};
+      \SMKeyNum{1}\ Freestanding Altar \enspace\textperiodcentered\enspace
+      \SMKeyNum{2}\ Ambo \enspace\textperiodcentered\enspace
+      \SMKeyNum{3}\ Presidential Chair \enspace\textperiodcentered\enspace
+      \SMKeyNum{4}\ Tabernacle \& Sanctuary Lamp};
   \end{tikzpicture}
+  \end{center}
+}
+
+\newcommand{\SMSceneVessels}{%
+  \begin{center}
+  \begin{tikzpicture}
+    \node[inner sep=0pt] (art) {\includegraphics[height=\SMStudyHeight]{liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/shared/artwork/graphite/pc-14-sacred-vessels.png}};
+    \node[sm pin] at ($(art.north west)!0.18!(art.north east)+(0,-1.8mm)$) {1};
+    \node[sm pin] at ($(art.north west)!0.50!(art.north east)+(0,-1.8mm)$) {2};
+    \node[sm pin] at ($(art.north west)!0.82!(art.north east)+(0,-1.8mm)$) {3};
+    \node[sm pin] at ($(art.south west)!0.18!(art.south east)+(0,1.2mm)$) {4};
+    \node[sm pin] at ($(art.south west)!0.50!(art.south east)+(0,1.2mm)$) {5};
+    \node[sm pin] at ($(art.south west)!0.82!(art.south east)+(0,1.2mm)$) {6};
+    \node[sm caption] at ($(art.south)+(0,-1.8mm)$) {%
+      \SMKeyNum{1}\ Chalice \enspace\textperiodcentered\enspace
+      \SMKeyNum{2}\ Paten \enspace\textperiodcentered\enspace
+      \SMKeyNum{3}\ Ciborium \enspace\textperiodcentered\enspace
+      \SMKeyNum{4}\ Flagon \enspace\textperiodcentered\enspace
+      \SMKeyNum{5}\ Communion Cup \enspace\textperiodcentered\enspace
+      \SMKeyNum{6}\ Pyx};
+  \end{tikzpicture}
+  \end{center}
+}
+
+\newcommand{\SMSceneLinens}{%
+  \begin{center}
+  \begin{tikzpicture}
+    \node[inner sep=0pt] (art) {\includegraphics[height=\SMStudyHeight]{liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/shared/artwork/graphite/pc-15-white-linens.png}};
+    \node[sm pin] at ($(art.north west)!0.26!(art.north east)+(0,-1.8mm)$) {1};
+    \node[sm pin] at ($(art.north west)!0.78!(art.north east)+(0,-1.8mm)$) {2};
+    \node[sm pin] at ($(art.south west)!0.20!(art.south east)+(0,1.2mm)$) {3};
+    \node[sm pin] at ($(art.south west)!0.52!(art.south east)+(0,1.2mm)$) {4};
+    \node[sm pin] at ($(art.south west)!0.84!(art.south east)+(0,1.2mm)$) {5};
+    \node[sm caption] at ($(art.south)+(0,-1.8mm)$) {%
+      \SMKeyNum{1}\ Corporal \enspace\textperiodcentered\enspace
+      \SMKeyNum{2}\ Purificator \enspace\textperiodcentered\enspace
+      \SMKeyNum{3}\ Pall \enspace\textperiodcentered\enspace
+      \SMKeyNum{4}\ Lavabo Finger Towel \enspace\textperiodcentered\enspace
+      \SMKeyNum{5}\ Altar Cloth};
+  \end{tikzpicture}
+  \end{center}
+}
+
+\newcommand{\SMSceneBooks}{%
+  \begin{center}
+  \begin{tikzpicture}
+    \node[inner sep=0pt] (art) {\includegraphics[height=\SMStudyHeight]{liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/shared/artwork/graphite/pc-16-liturgical-books.png}};
+    \node[sm pin] at ($(art.north west)!0.28!(art.north east)+(0,-1.8mm)$) {1};
+    \node[sm pin] at ($(art.north west)!0.80!(art.north east)+(0,-1.8mm)$) {2};
+    \node[sm pin] at ($(art.south west)!0.28!(art.south east)+(0,1.2mm)$) {3};
+    \node[sm pin] at ($(art.south west)!0.76!(art.south east)+(0,1.2mm)$) {4};
+    \node[sm caption] at ($(art.south)+(0,-1.8mm)$) {%
+      \SMKeyNum{1}\ Roman Missal on Stand \enspace\textperiodcentered\enspace
+      \SMKeyNum{2}\ Lectionary \enspace\textperiodcentered\enspace
+      \SMKeyNum{3}\ Book of the Gospels \enspace\textperiodcentered\enspace
+      \SMKeyNum{4}\ Intercessions Binder};
+  \end{tikzpicture}
+  \end{center}
+}
+
+\newcommand{\SMSceneServiceGear}{%
+  \begin{center}
+  \begin{tikzpicture}
+    \node[inner sep=0pt] (art) {\includegraphics[height=\SMStudyHeight]{liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/shared/artwork/graphite/pc-17-service-cruets-bells.png}};
+    \node[sm pin] at ($(art.north west)!0.18!(art.north east)+(0,-1.8mm)$) {1};
+    \node[sm pin] at ($(art.north west)!0.52!(art.north east)+(0,-1.8mm)$) {2};
+    \node[sm pin] at ($(art.north west)!0.86!(art.north east)+(0,-1.8mm)$) {3};
+    \node[sm pin] at ($(art.south west)!0.26!(art.south east)+(0,1.2mm)$) {4};
+    \node[sm caption] at ($(art.south)+(0,-1.8mm)$) {%
+      \SMKeyNum{1}\ Wine \& Water Cruets \enspace\textperiodcentered\enspace
+      \SMKeyNum{2}\ Lavabo Pitcher \& Basin \enspace\textperiodcentered\enspace
+      \SMKeyNum{3}\ Processional Cross \enspace\textperiodcentered\enspace
+      \SMKeyNum{4}\ Sanctuary Bell};
+  \end{tikzpicture}
+  \end{center}
+}
+
+\newcommand{\SMScenePreparedCorporal}{%
+  \begin{center}
+  \begin{tikzpicture}
+    \node[inner sep=0pt] (art) {\includegraphics[height=\SMStudyHeight]{liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/shared/artwork/graphite/pc-20-prepared-corporal.png}};
+    \node[sm pin] at ($(art.south west)!0.17!(art.south east)+(0,1.2mm)$) {1};
+    \node[sm pin] at ($(art.south west)!0.48!(art.south east)+(0,1.2mm)$) {2};
+    \node[sm pin] at ($(art.south west)!0.66!(art.south east)+(0,1.2mm)$) {3};
+    \node[sm pin] at ($(art.south west)!0.84!(art.south east)+(0,1.2mm)$) {4};
+    \node[sm caption] at ($(art.south)+(0,-1.8mm)$) {%
+      \SMKeyNum{1}\ Purificator \& Spread Corporal \enspace\textperiodcentered\enspace
+      \SMKeyNum{2}\ Chalice \& Paten \enspace\textperiodcentered\enspace
+      \SMKeyNum{3}\ Veiled Ciborium \enspace\textperiodcentered\enspace
+      \SMKeyNum{4}\ Communion Cups (When Used)};
+  \end{tikzpicture}
+  \end{center}
+}
+
+% --- 2. FIXED-POV DIRECTIONAL HANDOFF & PROCESSION SCHEMATICS (PURE TIKZ) ---
+
+\newcommand{\SMSceneGifts}{%
+  \SMScenePreparedCorporal
+}
+
+\newcommand{\SMSceneLavabo}{%
+  \begin{center}
+  \resizebox{\SMDiagramWidth}{!}{%
+  \begin{tikzpicture}
+    \draw[sm plan faint] (-0.15,-0.25) rectangle (10.55,3.75);
+    \node[font=\sffamily\bfseries\fontsize{6.0}{6.6}\selectfont, text=black!75] at (5.20,3.52) {FIXED ALTAR-CORNER VIEW (ALTAR LEFT \textperiodcentered\ CREDENCE RIGHT \textperiodcentered\ HAND-HELD BASIN)};
+    \draw[sm plan wall, fill=black!3] (0.20,1.45) rectangle (2.65,2.78);
+    \node[font=\sffamily\bfseries\fontsize{6.4}{7.2}\selectfont, align=center] at (1.425,2.115) {FREESTANDING\\[-1pt]ALTAR (RIGHT END)};
+    \SMClergy{p}{3.15}{2.12}{0}{P}
+    \SMServer{s2}{4.65}{2.52}{180}{S2}
+    \SMServer{s1}{4.65}{1.65}{180}{S1}
+    \draw[sm plan route] (4.30,2.42) -- (3.55,2.22);
+    \draw[sm plan dash] (4.30,1.76) -- (3.55,2.00);
+    \draw[sm plan line, fill=white, rounded corners=1.5pt] (5.35,0.48) rectangle (10.30,3.22);
+    \node[anchor=north west, text width=4.42cm, font=\sffamily\fontsize{6.3}{7.8}\selectfont,
+      execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000\relax}] at (5.48,3.12) {%
+      \textbf{Postconciliar Lavabo (Two Servers):}\\[2.5pt]
+      \SMKeyNum{1}\ Both bow heads to P together.\\[2pt]
+      \SMKeyNum{2}\ \textbf{S2:} holds \textbf{basin in L hand} (no pedestal!) \& pours \textbf{pitcher with R hand}.\\[2pt]
+      \SMKeyNum{3}\ \textbf{S1:} presents \textbf{unfolded linen towel} across both hands.\\[2pt]
+      \SMKeyNum{4}\ Both bow heads \& return neatly to credence.};
+    \node[sm note] at (5.20,0.12) {P turns RIGHT at altar corner \enspace\textperiodcentered\enspace S2 \& S1 face LEFT squarely toward P};
+  \end{tikzpicture}}
+  \end{center}
+}
+
+\newcommand{\SMSceneCommunionPaten}{%
+  \begin{center}
+  \resizebox{\SMDiagramWidth}{!}{%
+  \begin{tikzpicture}
+    \draw[sm plan faint] (-0.15,-0.25) rectangle (10.55,3.25);
+    \node[font=\sffamily\bfseries\fontsize{6.0}{6.6}\selectfont, text=black!75] at (5.20,3.02) {COMMUNION PATEN ALIGNMENT (FIXED NAVE POV + RS 93 LEVEL GRIP)};
+    \draw[sm plan wall] (0.25,1.38) -- (4.30,1.38);
+    \node[font=\sffamily\bfseries\fontsize{5.4}{6.0}\selectfont, fill=white, inner xsep=3pt] at (2.28,1.38) {COMMUNION LINE};
+    \SMClergy{p}{1.75}{2.12}{270}{P}
+    \SMServer{s1}{2.75}{2.12}{270}{S1}
+    \draw[sm plan dash] (1.75,0.68) circle[radius=0.20];
+    \node[font=\sffamily\bfseries\fontsize{5.6}{6.2}\selectfont] at (1.75,0.68) {C};
+    \draw[sm plan route] (1.75,0.92) -- (1.75,1.15);
+    \node[sm note] at (2.28,0.12) {P \& S1 face faithful (DOWN) \textperiodcentered\ S1 eyes on Host};
+    \draw[sm plan line, fill=white, rounded corners=1.5pt] (4.70,0.38) rectangle (10.30,2.78);
+    \node[anchor=north west, text width=5.05cm, font=\sffamily\fontsize{6.3}{7.8}\selectfont,
+      execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000\relax}] at (4.84,2.68) {%
+      \textbf{Communion Paten Rules (RS 93):}\\[2.5pt]
+      \SMKeyNum{1}\ Hold handle steadily in \textbf{one hand}, plate strictly \textbf{flat and level} (never tilted).\\[2pt]
+      \SMKeyNum{2}\ Track smoothly beneath communicant's chin or open hands without touching.\\[2pt]
+      \SMKeyNum{3}\ Carry strictly horizontal back to altar corporal for priest's purification.};
+  \end{tikzpicture}}
   \end{center}
 }
 
 \newcommand{\SMSceneRecessional}{%
   \begin{center}
+  \resizebox{\SMDiagramWidth}{!}{%
   \begin{tikzpicture}
-    \node[inner sep=0pt] (art) {\includegraphics[height=\SMSceneHeight]{liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/shared/artwork/graphite/pc-03-recessional-procession.png}};
-    \node[sm pin] at ($(art.south west)!0.25!(art.south east)+(0,1.2mm)$) {1};
-    \node[sm pin] at ($(art.south west)!0.55!(art.south east)+(0,1.2mm)$) {2};
-    \node[sm pin] at ($(art.south west)!0.80!(art.south east)+(0,1.2mm)$) {3};
-    \node[sm caption] at ($(art.south)+(0,-1.8mm)$) {%
-      \SMKeyNum{1}\ Optional Left Candle \enspace\textperiodcentered\enspace
-      \SMKeyNum{2}\ Processional Cross (\textbf{S1}, Corpus Forward) \enspace\textperiodcentered\enspace
-      \SMKeyNum{3}\ Optional Right Candle (at Simple Mass \textbf{S2} walks with hands joined)};
-  \end{tikzpicture}
+    \draw[sm plan faint] (-0.15,-0.18) rectangle (9.85,2.50);
+    \node[font=\sffamily\bfseries\fontsize{6.0}{6.6}\selectfont, text=black!75] at (4.85,2.28) {SIMPLE MASS PROCESSION ORDER (ENTRANCE $\rightarrow$ ALTAR \textperiodcentered\ RECESSIONAL $\rightarrow$ NAVE)};
+    \draw[sm plan route] (0.45,1.25) -- (9.25,1.25);
+    \node[sm cue pill] at (8.45,1.76) {DIRECTION OF WALK};
+    \SMClergy{p}{1.95}{1.25}{0}{P}
+    \SMServer{s2}{4.45}{1.25}{0}{S2}
+    \SMServer{s1}{6.95}{1.25}{0}{S1}
+    \node[sm note] at (1.95,0.62) {Priest centered last};
+    \node[sm note] at (4.45,0.62) {S2 hands joined};
+    \node[sm note] at (6.95,0.62) {S1 Cross (Corpus forward)};
+    \node[font=\sffamily\fontsize{5.7}{6.4}\selectfont, text=black!75] at (4.85,0.12) {All walk dead-center single file facing straight ahead (when optional candles serve, Ac1 \& Ac2 flank S1 evenly)};
+  \end{tikzpicture}}
   \end{center}
 }
 
-% --- BIRD'S-EYE FREESTANDING SANCTUARY FLOOR PLANS ---
+\newcommand{\SMSceneGospelAmbo}{%
+  \SMPlanWordGospel
+}
+
+% --- 3. FIXED-POV BIRD'S-EYE FREESTANDING SANCTUARY FLOOR PLANS (8 DIAGRAMS) ---
 \newcommand{\SMFloorPlanBase}{%
-  \draw[sm plan line] (2.95,3.20) rectangle (4.85,3.58);
-  \node[font=\sffamily\fontsize{5.6}{6.2}\selectfont] at (3.9,3.39) {TABERNACLE};
-  \draw[sm plan wall] (2.15,1.75) rectangle (5.65,2.45);
-  \node[font=\sffamily\bfseries\fontsize{6.4}{7.2}\selectfont] at (3.9,2.10) {FREESTANDING ALTAR};
-  \draw[sm plan line] (0.45,1.65) rectangle (1.40,2.30);
-  \node[font=\sffamily\bfseries\fontsize{6.0}{6.8}\selectfont] at (0.92,1.98) {AMBO};
-  \draw[sm plan line] (6.05,2.65) rectangle (7.05,3.25);
-  \node[font=\sffamily\bfseries\fontsize{5.8}{6.6}\selectfont] at (6.55,2.95) {CHAIR};
-  \draw[sm plan line] (6.50,1.25) rectangle (7.55,1.95);
-  \node[font=\sffamily\bfseries\fontsize{5.8}{6.6}\selectfont] at (7.02,1.60) {CRED.};
-  \draw[sm plan line] (0.2,0.75) -- (7.6,0.75);
-  \node[font=\sffamily\fontsize{5.8}{6.6}\selectfont] at (3.9,0.55) {SANCTUARY STEP (TO NAVE)};
+  \draw[sm plan faint] (-0.15,-0.25) rectangle (9.25,4.25);
+  \node[font=\sffamily\bfseries\fontsize{5.6}{6.2}\selectfont, text=black!70] at (4.55,4.04) {FIXED VIEW FROM NAVE LOOKING INTO SANCTUARY};
+  \draw[sm plan line, fill=white] (3.55,3.48) rectangle (5.55,3.82);
+  \node[font=\sffamily\bfseries\fontsize{5.5}{6.1}\selectfont] at (4.55,3.65) {TABERNACLE};
+  \draw[sm plan wall, fill=black!3] (2.65,1.92) rectangle (6.45,2.64);
+  \node[font=\sffamily\bfseries\fontsize{6.3}{7.1}\selectfont] at (4.55,2.20) {FREESTANDING ALTAR};
+  \draw[black, fill=white, line width=0.55pt] (2.92,2.50) circle[radius=0.068];
+  \fill[black] (2.92,2.50) circle[radius=0.022];
+  \draw[black, fill=white, line width=0.55pt] (6.18,2.50) circle[radius=0.068];
+  \fill[black] (6.18,2.50) circle[radius=0.022];
+  \draw[sm plan line, fill=black!4] (0.35,1.80) rectangle (1.42,2.52);
+  \node[font=\sffamily\bfseries\fontsize{5.8}{6.6}\selectfont] at (0.885,2.16) {AMBO};
+  \draw[sm plan line, fill=black!4] (7.25,3.02) rectangle (8.35,3.60);
+  \node[font=\sffamily\bfseries\fontsize{5.6}{6.4}\selectfont] at (7.80,3.31) {CHAIR};
+  \draw[sm plan line, fill=black!4] (7.95,1.20) rectangle (9.00,1.96);
+  \node[font=\sffamily\bfseries\fontsize{5.5}{6.2}\selectfont] at (8.475,1.58) {CRED.};
+  \draw[sm plan wall] (0.15,0.70) -- (3.45,0.70);
+  \draw[sm plan wall] (5.65,0.70) -- (8.95,0.70);
+  \node[font=\sffamily\bfseries\fontsize{5.4}{6.0}\selectfont, text=black!75] at (4.55,0.70) {SANCTUARY STEP};
+  \node[font=\sffamily\fontsize{5.4}{6.0}\selectfont, text=black!75] at (4.55,-0.04) {Badge arrow = facing direction \enspace\textperiodcentered\enspace Dashed = start \enspace\textperiodcentered\enspace Solid = route \enspace\textperiodcentered\enspace \textbf{B} = profound bow \enspace\textperiodcentered\enspace \textbf{G} = genuflect};
+}
+
+\newcommand{\SMPlanCredenceCheck}{%
+  \begin{center}
+  \resizebox{\SMDiagramWidth}{!}{%
+  \begin{tikzpicture}
+    \SMFloorPlanBase
+    \SMServer{s1}{7.28}{1.82}{0}{S1}
+    \SMServer{s2}{7.28}{1.24}{0}{S2}
+    \node[sm cue pill] at (4.55,3.06) {P STANDS BEHIND ALTAR FACING DOWN};
+    \node[sm note] at (3.65,1.26) {Check vessels at Credence (right), Missal by Chair, Cross in stand};
+  \end{tikzpicture}}
+  \end{center}
+}
+
+\newcommand{\SMPlanEntrance}{%
+  \begin{center}
+  \resizebox{\SMDiagramWidth}{!}{%
+  \begin{tikzpicture}
+    \SMFloorPlanBase
+    \SMGhost{s1g}{4.55}{0.26}{90}{S1}
+    \SMClergy{p}{4.55}{1.24}{90}{P}
+    \SMServer{s2}{3.45}{1.24}{90}{S2}
+    \SMServer{s1}{5.65}{1.24}{90}{S1}
+    \draw[sm plan dash, rounded corners=4pt] (4.55,1.52) -- (6.85,1.52) -- (6.85,2.98) -- (7.30,2.98);
+    \node[sm cue pill] at (1.75,1.24) {B / G AT STEPS};
+    \node[sm note] at (7.35,0.34) {S1 Cross: head bow only};
+  \end{tikzpicture}}
+  \end{center}
+}
+
+\newcommand{\SMPlanChairBook}{%
+  \begin{center}
+  \resizebox{\SMDiagramWidth}{!}{%
+  \begin{tikzpicture}
+    \SMFloorPlanBase
+    \SMClergy{p}{7.80}{2.74}{235}{P}
+    \SMServer{s1}{6.88}{2.14}{55}{S1}
+    \SMServer{s2}{7.15}{1.14}{215}{S2}
+    \node[sm note] at (3.50,1.26) {P faces assembly at Chair \textperiodcentered\ S1 steps squarely in front facing P with Missal};
+  \end{tikzpicture}}
+  \end{center}
+}
+
+\newcommand{\SMPlanWordGospel}{%
+  \begin{center}
+  \resizebox{\SMDiagramWidth}{!}{%
+  \begin{tikzpicture}
+    \SMFloorPlanBase
+    \SMClergy{p}{0.885}{2.84}{285}{P}
+    \SMServer{s1}{7.15}{2.24}{180}{S1}
+    \SMServer{s2}{7.15}{1.52}{180}{S2}
+    \draw[sm plan dash, rounded corners=4pt] (7.22,3.24) -- (2.05,3.24) -- (2.05,2.84) -- (1.22,2.84);
+    \node[sm note] at (3.90,1.25) {P proclaims at Ambo (left) facing assembly \textperiodcentered\ S1 \& S2 turn LEFT facing Ambo};
+  \end{tikzpicture}}
+  \end{center}
 }
 
 \newcommand{\SMPlanChairAndGifts}{%
   \begin{center}
-  \begin{tikzpicture}[scale=\ifTrainerManualGuide 0.84\else 0.98\fi]
+  \resizebox{\SMDiagramWidth}{!}{%
+  \begin{tikzpicture}
     \SMFloorPlanBase
-    \node[sm priest] at (3.9,2.75) {P};
-    \node[sm ghost] (s1g) at (6.8,2.22) {S1};
-    \node[sm actor] (s1f) at (6.0,2.10) {S1};
-    \node[sm ghost] (s2g) at (7.02,1.00) {S2};
-    \node[sm actor] (s2f) at (6.0,1.52) {S2};
-    \draw[sm plan route] (s1g) -- (s1f);
-    \draw[sm plan dash] (s2g) -- (6.45,1.52) -- (s2f);
-    \node[font=\sffamily\fontsize{6.0}{6.8}\selectfont] at (2.2,1.15) {Bow profoundly when crossing altar};
-  \end{tikzpicture}
+    \SMClergy{p}{4.55}{2.98}{270}{P}
+    \SMGhost{s1g}{7.55}{1.80}{180}{S1}
+    \SMServer{s1f}{6.92}{2.26}{180}{S1}
+    \SMGhost{s2g}{7.55}{1.18}{180}{S2}
+    \SMServer{s2f}{6.92}{1.58}{180}{S2}
+    \draw[sm plan route] (7.30,1.94) -- (7.16,2.10);
+    \draw[sm plan dash] (7.30,1.30) -- (7.16,1.44);
+    \node[sm cue pill] at (2.55,1.26) {PROFOUND BOW (B) IF CROSSING};
+    \node[sm note] at (4.55,0.32) {P stands behind Altar facing assembly \textperiodcentered\ S1 \& S2 serve from right edge facing LEFT};
+  \end{tikzpicture}}
+  \end{center}
+}
+
+\newcommand{\SMPlanEucharisticPrayer}{%
+  \begin{center}
+  \resizebox{\SMDiagramWidth}{!}{%
+  \begin{tikzpicture}
+    \SMFloorPlanBase
+    \SMClergy{p}{4.55}{2.98}{270}{P}
+    \SMServer{s2}{2.85}{1.24}{90}{S2}
+    \SMServer{s1}{6.25}{1.24}{90}{S1}
+    \node[sm cue pill] at (7.05,1.24) {BELL};
+    \node[sm note] at (4.55,0.32) {P prays behind Altar facing assembly \textperiodcentered\ S1 \& S2 kneel upright facing Altar};
+  \end{tikzpicture}}
+  \end{center}
+}
+
+\newcommand{\SMPlanCommunionClear}{%
+  \begin{center}
+  \resizebox{\SMDiagramWidth}{!}{%
+  \begin{tikzpicture}
+    \SMFloorPlanBase
+    \SMGhost{pg}{4.55}{2.98}{270}{P}
+    \SMClergy{p}{4.55}{1.24}{270}{P}
+    \SMServer{s1}{5.45}{1.24}{270}{S1}
+    \SMServer{s2}{3.65}{1.24}{270}{S2}
+    \draw[sm plan dash, rounded corners=4pt] (6.48,2.28) -- (7.88,1.65);
+    \node[sm note] at (2.25,0.34) {P \& S1 face faithful at step};
+    \node[sm note] at (7.05,0.34) {Clear to Credence after purification};
+  \end{tikzpicture}}
   \end{center}
 }
 
 \newcommand{\SMPlanCommunionExit}{%
   \begin{center}
-  \begin{tikzpicture}[scale=\ifTrainerManualGuide 0.84\else 0.98\fi]
+  \resizebox{\SMDiagramWidth}{!}{%
+  \begin{tikzpicture}
     \SMFloorPlanBase
-    \node[sm priest] at (3.9,1.25) {P};
-    \node[sm actor] at (4.85,1.25) {S1};
-    \node[sm actor] at (2.95,1.25) {S2};
-    \draw[sm plan route] (3.9,1.02) -- (3.9,0.18);
-    \node[font=\sffamily\fontsize{6.0}{6.8}\selectfont] at (5.9,0.22) {Genuflect at exit if tabernacle is here};
-  \end{tikzpicture}
+    \SMClergy{p}{4.55}{1.30}{270}{P}
+    \SMServer{s1}{5.55}{1.18}{270}{S1}
+    \SMServer{s2}{3.55}{1.18}{270}{S2}
+    \draw[sm plan route] (4.55,0.96) -- (4.55,0.22);
+    \node[sm cue pill] at (1.75,1.26) {B / G UP FIRST};
+    \node[sm note] at (7.15,0.34) {Turn DOWN to Nave (S1 Cross leads)};
+  \end{tikzpicture}}
   \end{center}
 }
