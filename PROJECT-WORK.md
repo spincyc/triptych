@@ -11,7 +11,7 @@ Last reconciled: 2026-12-04.
 
 <!-- promised-deliverable: claude-1962-04-advent-2026-12-20 -->
 
-**Accepted and archived; publication to `main` pending.** On 2026-12-06 the
+**Complete and verified live.** On 2026-12-06 the
 maintainer asked for the Claude 1962 proper-study documents for the Fourth
 Sunday of Advent, with publication to `main` on completion.
 
@@ -44,6 +44,19 @@ that leaves the GPT `pc-s04-year-b` leaf's chronology snapshot stale; its
 sources are unchanged. The run is archived in the leaf; the driver's account,
 with the defects left for other owners, is
 [CYCLES.md](workflows/reviews/claude-1962-04-production-2026-12-06/CYCLES.md).
+
+`main` took the work as a fast-forward to `be716563bd` after every deployment
+gate passed locally, and the Pages run deployed that commit
+([47718324677](https://github.com/spincyc/triptych/actions/runs/47718324677)).
+The live study, concise study and homily readers, their three print pages, the
+Traditional Latin Mass catalog and the GPT `pc-s04-year-b` readers and print
+pages match the local build byte for byte, and the publication manifest is
+equal as JSON. Native print compiled the study at 25 pages, the concise study
+at 12 and the homily at 3.
+
+Merging `main` brought 12 commits and conflicted only in the three derived
+release files, which were regenerated. The source-family ledger, stale on
+`main` before the run, was reconciled to the merged catalog.
 
 ## Claude rewrites and new studies, 2026-12-03
 
