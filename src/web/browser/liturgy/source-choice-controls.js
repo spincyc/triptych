@@ -555,6 +555,18 @@
     ['Ad tertiam Missam in die', 'Third Mass in the day']
   ]);
 
+  function formDisplayParts(form) {
+    if (!form) return { label: '', shortLabel: '', original: null };
+    const name = form.name || form.id;
+    if (formGlosses.has(name)) {
+      const gloss = formGlosses.get(name);
+      return { label: gloss, shortLabel: gloss, original: name };
+    }
+    const full = dayFormLabel(form);
+    const shortLabel = name.replace(/\s*\([^)]*\)\s*$/, '').trim() || name;
+    return { label: full, shortLabel: shortLabel, original: null };
+  }
+
   function dayFormLabel(form) {
     const name = form.name || form.id;
     if (formGlosses.has(name)) return formGlosses.get(name) + ' · ' + name;
@@ -884,6 +896,60 @@
           href: commMass ? propersMassHref(runtime.structure, commMass, state) : null
         };
       });
+      const readingOptions = runtime.mode === 'compare' ? null : (function () {
+        const rows = (runtime.branches && runtime.branches.length)
+          ? runtime.branches
+          : (runtime.branch && runtime.result ? [{ branch: runtime.branch, result: runtime.result }] : []);
+        const multiple = rows.length > 1;
+        const items = [];
+        rows.forEach(function (row) {
+          if (!row || !row.branch || !row.result || !row.result.resolved) return;
+          const bMass = resultMass(row.result);
+          const forms = (bMass && bMass.forms) || [];
+          const selectedForm = forms.find(function (one) { return one.id === row.result.resolved.form; }) || null;
+          const otherForms = Boolean(selectedForm && forms.length > 1);
+          const bReadable = row.branch.readable || [];
+          const canReturn = Boolean(state.selectedReadableFormulary &&
+            row.result.resolved.standing !== 'said' &&
+            !bReadable.some(function (entry) { return entry.state === 'said'; }));
+          if (!otherForms && bReadable.length < 2 && !canReturn) return;
+          const selectedParts = formDisplayParts(selectedForm);
+          items.push({
+            territory: multiple ? (row.branch.option || 'universal') : null,
+            territoryLabel: multiple ? T.titleCase(String(row.branch.option || 'universal').replace(/-/g, ' ')) : null,
+            massKey: bMass ? bMass.key : row.result.resolved.formulary,
+            massName: bMass ? (bMass.name || bMass.key) : row.result.resolved.formulary,
+            formId: selectedForm ? selectedForm.id : null,
+            formLabel: selectedForm ? selectedParts.shortLabel : null,
+            formOriginal: selectedParts.original,
+            forms: otherForms ? forms.map(function (one) {
+              const parts = formDisplayParts(one);
+              return {
+                id: one.id,
+                label: parts.label,
+                original: parts.original,
+                active: one.id === selectedForm.id
+              };
+            }) : [],
+            readable: bReadable.length > 1 ? bReadable.map(function (entry) {
+              return {
+                key: entry.key,
+                label: entry.label || entry.name || entry.key,
+                standing: entry.state ? (dayStanding[entry.state] || entry.state) : '',
+                active: Boolean(bMass && entry.key === bMass.key)
+              };
+            }) : [],
+            canReturnToDay: canReturn,
+            select: typeof input.selectReading === 'function'
+              ? function (key, form) { input.selectReading(row.branch, key, form); }
+              : null
+          });
+        });
+        return { multiple: multiple, hasOptions: items.length > 0, branches: items };
+      }());
+      const activeFormRow = mass && (mass.forms || []).length > 1 && runtime.result && runtime.result.resolved
+        ? mass.forms.find(function (one) { return one.id === runtime.result.resolved.form; }) || null : null;
+      const activeFormParts = formDisplayParts(activeFormRow);
       publishWorkspaceSnapshot({
         entrance: 'day',
         mode: runtime.mode,
@@ -894,6 +960,8 @@
         bible: bible,
         mass: mass ? { key: mass.key, name: mass.name, kind: mass.kind } : null,
         form: runtime.result && runtime.result.resolved && runtime.result.resolved.form || null,
+        formLabel: activeFormRow ? activeFormParts.label : null,
+        readingOptions: readingOptions,
         winner: winner,
         season: (runtime.derived && runtime.derived.season) || (branch && branch.season) || null,
         week: (runtime.derived && runtime.derived.week) || null,
@@ -1157,6 +1225,19 @@
       }
       if (held.multiple) {
         chips.push(T.el('span', 'identity-chip', held.branchCount + ' regional observances'));
+      } else if (result && result.resolved && held.structure) {
+        const resolvedMass = (held.structure.masses || []).find(function (m) {
+          return m.key === result.resolved.formulary;
+        });
+        const forms = resolvedMass && resolvedMass.forms || [];
+        const selectedForm = forms.length > 1 && forms.find(function (one) {
+          return one.id === result.resolved.form;
+        });
+        if (selectedForm) {
+          const formChip = T.el('span', 'identity-chip reader-form-subtitle');
+          formChip.appendChild(dayFormTitle(T, selectedForm));
+          chips.push(formChip);
+        }
       }
       chips.forEach(function (chip) { bar.appendChild(chip); });
       bar.hidden = !chips.length;
@@ -1364,9 +1445,6 @@
       section.appendChild(control);
     }
     if (mass && result.resolved) {
-      const selector = dayReadingSelector(T, branch, mass, result.resolved,
-        (key, form) => choose(branch, key, form));
-      if (selector) fragment.appendChild(selector);
       if (result.request.selectedReadableFormulary && result.resolved.standing !== 'said') {
         button('Return to the calendar day', null);
       }
@@ -1637,8 +1715,7 @@
   }
 
   function renderTranslationWitnessChoice(input) {
-    const { T, event, state, prefix, result, locationEvent, placement, navigate } = input;
-    const doc = root.document;
+    const { T, event, state, placement } = input;
     if (state.languages.translationWitness || state.languages.orations === T.SOURCE_LANGUAGE) return null;
     if (!placement || placement.event !== event) return null;
     const witnessState = placement.witnesses;
@@ -1648,61 +1725,7 @@
       explanation.dataset.translationWitnessLimitation = event.id;
       return explanation;
     }
-    const disclosure = T.el('details', 'reader-inline-control translation-witness-disclosure');
-    const summary = T.el('summary');
-    summary.append(
-      T.el('span', 'inline-control-label', 'Translation witness'),
-      T.el('span', 'inline-control-meta', witnessState.choices.length + ' available'),
-      T.el('span', 'inline-control-action', 'Choose')
-    );
-    disclosure.appendChild(summary);
-    const fieldset = T.el('fieldset', 'ordinary-choice translation-witness-choice');
-    fieldset.dataset.translationWitnessChoice = 'mass/' + result.request.edition.id + '/' +
-      result.resolved.formulary;
-    fieldset.appendChild(T.el('legend', null,
-      'Choose a translation witness for this Mass'));
-    fieldset.appendChild(T.el('p', 'ordinary-choice-note',
-      'Applies to every Proper in this Mass; missing portions remain marked.'));
-    const options = T.el('div', 'ordinary-choice-options witness-choice-list');
-    witnessState.choices.forEach(function (option) {
-      const parts = parseWitnessOptionLabel(option.label);
-      const shortTitle = shortWitnessTitle(parts.title, option.id);
-      const label = T.el('label', 'ordinary-choice-option witness-option');
-      label.title = parts.title;
-      const radio = doc.createElement('input');
-      radio.type = 'radio';
-      radio.name = 'reader-' + (prefix || '').replace(/[^a-z0-9]+/gi, '-') +
-        event.id.replace(/[^a-z0-9]+/gi, '-') + '-translation-witness';
-      radio.value = option.id;
-      radio.dataset.translationWitness = option.id;
-      radio.addEventListener('change', function () {
-        if (!radio.checked) return;
-        const target = locationEvent || event;
-        const location = { kind: 'event', id: (prefix || '') + event.id };
-        if (target !== event) location.id = (prefix || '') + target.id;
-        navigate({ 'translation-witness': option.id }, [], {
-          location: location,
-          focus: { kind: 'translation-witness-result', event: location.id }
-        });
-      });
-      const body = T.el('span', 'witness-option-body');
-      body.appendChild(T.el('span', 'witness-option-title', shortTitle));
-      if (parts.count || parts.detail) {
-        const meta = T.el('span', 'witness-option-meta');
-        if (parts.count) {
-          meta.appendChild(T.el('span', 'witness-option-count', parts.count));
-        }
-        if (parts.detail) {
-          meta.appendChild(T.el('span', 'witness-option-detail', parts.detail));
-        }
-        body.appendChild(meta);
-      }
-      label.append(radio, body);
-      options.appendChild(label);
-    });
-    fieldset.appendChild(options);
-    disclosure.appendChild(fieldset);
-    return disclosure;
+    return null;
   }
 
   function syncPropers(T, runtime) {
@@ -1731,6 +1754,35 @@
         }
       }
     }
+    const propersFormId = (runtime.result && runtime.result.resolved && runtime.result.resolved.form) || state.form || null;
+    const propersForms = mass && mass.forms || [];
+    const propersFormRow = propersForms.length > 1 && propersForms.find(function (one) { return one.id === propersFormId; }) || null;
+    const propersFormParts = formDisplayParts(propersFormRow);
+    const propersReadingOptions = propersFormRow && state.requestedMode !== 'compare' ? {
+      multiple: false,
+      hasOptions: true,
+      branches: [{
+        territory: null,
+        territoryLabel: null,
+        massKey: mass.key,
+        massName: mass.name || mass.key,
+        formId: propersFormRow.id,
+        formLabel: propersFormParts.shortLabel,
+        formOriginal: propersFormParts.original,
+        forms: propersForms.map(function (one) {
+          const parts = formDisplayParts(one);
+          return {
+            id: one.id,
+            label: parts.label,
+            original: parts.original,
+            active: one.id === propersFormRow.id
+          };
+        }),
+        readable: [],
+        canReturnToDay: false,
+        select: null
+      }]
+    } : null;
     publishWorkspaceSnapshot({
       entrance: 'propers',
       mode: state.requestedMode || 'read',
@@ -1740,7 +1792,9 @@
       missal: missal,
       bible: bible,
       mass: mass ? { key: mass.key, name: mass.name, kind: mass.kind } : null,
-      form: (runtime.result && runtime.result.resolved && runtime.result.resolved.form) || state.form || null,
+      form: propersFormId,
+      formLabel: propersFormRow ? propersFormParts.label : null,
+      readingOptions: propersReadingOptions,
       winner: null,
       season: null,
       week: null,

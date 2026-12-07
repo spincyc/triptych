@@ -2314,11 +2314,13 @@ async function runAssertions(cdp, base) {
     ];
     for (const [state, outcome, expected] of cases) {
       await navigateCandidate(cdp, base, state);
+      await click(cdp, '.ws-formulary-chip');
       const value = await evaluate(cdp, `(() => ({
         hash: location.hash,
         outcome: dayReaderDebug.outcome,
         stateTerritory: dayReaderDebug.state.calendar.territory || null,
         publicTerritory: new URLSearchParams(location.hash.slice(1)).has('territory'),
+        inlineSelectors: document.querySelectorAll('#reader-document .day-reading-selector').length,
         semantic: dayReaderDebug.semantic.map(row => ({
           territory: row.territory,
           prefix: row.prefix,
@@ -2329,8 +2331,10 @@ async function runAssertions(cdp, base) {
             option: row.dataset.territorialBranch,
             label: row.querySelector('.territorial-branch-label').textContent.trim(),
             title: row.querySelector('h2').textContent.trim(),
-            formChoice: Boolean(row.querySelector('.day-reading-selector [data-form="vigil"]')),
-            formOptions: [...row.querySelectorAll('.day-reading-selector [data-form]')]
+            formChoice: Boolean(document.querySelector(
+              '#workspace-formulary-popover [data-territorial-branch="' + row.dataset.territorialBranch + '"][data-form="vigil"]')),
+            formOptions: [...document.querySelectorAll(
+              '#workspace-formulary-popover [data-territorial-branch="' + row.dataset.territorialBranch + '"][data-form]')]
               .map(option => option.dataset.form),
             locations: [...row.querySelectorAll('[data-semantic-location]')]
               .map(event => event.dataset.semanticLocation),
@@ -2339,6 +2343,8 @@ async function runAssertions(cdp, base) {
           })),
         overflow: document.documentElement.scrollWidth - document.documentElement.clientWidth
       }))()`);
+      await click(cdp, '.ws-formulary-chip');
+      assert.equal(value.inlineSelectors, 0);
       assert.equal(value.hash, canonicalDayHash(state));
       assert.equal(value.outcome, outcome);
       assert.equal(value.stateTerritory, null);
@@ -3029,9 +3035,8 @@ async function runAssertions(cdp, base) {
       `document.querySelector('[data-semantic-location="${semanticLocation}"]').scrollIntoView({block:'start'})`);
     await waitForVisualSettlement(cdp);
     const before = await evaluate(cdp, 'dayReaderDebug.renders');
-    const branch = 'section[data-territorial-branch="epiphany-transferred-to-sunday"]';
-    await click(cdp, branch + ' .day-reading-selector summary');
-    await click(cdp, branch + ' [data-form="vigil"]');
+    await click(cdp, '.ws-formulary-chip');
+    await click(cdp, '#workspace-formulary-popover [data-territorial-branch="epiphany-transferred-to-sunday"][data-form="vigil"]');
     let selectedHash = updatedHash(STATES.territorialEpiphany, 'mass', 'epiphany');
     selectedHash = updatedHash(selectedHash, 'form', 'vigil');
     await waitForCommittedRender(cdp, before, selectedHash, 'territorial Epiphany vigil selection');

@@ -602,7 +602,8 @@
   const dateControls = window.TriptychSourceChoiceControls.createDayDateControls({
     T: T, runtime: runtime, resultMass: resultMass, Adapters: Adapters,
     resolvableWitnessState: resolvableTranslationWitnessState,
-    ordinaryVariantGroups: ordinaryVariantGroups, ordinarySelectionMap: ordinarySelectionMap
+    ordinaryVariantGroups: ordinaryVariantGroups, ordinarySelectionMap: ordinarySelectionMap,
+    selectReading: readDaySelection
   });
   function stepDate(delta) {
     if (!runtime.normalized) return;
@@ -1703,30 +1704,8 @@
       }
     });
 
-    // Place the Mass-wide witness choice at the top of the reading so it never interrupts mid-Mass prose.
-    for (const choice of documentFragment.querySelectorAll('.translation-witness-choice')) {
-      if (choice.closest('.proper-choice')) continue;
-      const proper = choice.closest('[data-semantic-event-id]');
-      if (proper && proper.dataset.semanticEventId) {
-        choice.dataset.witnessFirstEvent = proper.dataset.semanticEventId;
-      }
-      documentFragment.prepend(choice.closest('.translation-witness-disclosure') || choice);
-    }
-
     window.TriptychSourceChoiceControls.attachPartialReading(T, documentFragment, contents, result, mass,
       id => T.missalLabel(missalRow(id)), prefix);
-    const selector = window.TriptychSourceChoiceControls.dayReadingSelector(
-      T, branch, mass, result.resolved,
-      (key, form) => readDaySelection(branch, key, form)
-    );
-    if (state.selectedReadableFormulary && result.resolved.standing !== 'said' &&
-        !(branch.readable || []).some(entry => entry.state === 'said')) {
-      const back = T.el('button', 'candidate-choice-apply', 'Return to the calendar day');
-      back.type = 'button';
-      back.addEventListener('click', () => readDaySelection(branch, null, null));
-      if (selector) selector.appendChild(back);
-      else documentFragment.prepend(back);
-    }
     if (result.precedingService) {
       const service = result.precedingService;
       const link = T.el('a', null, 'Open the preceding ' + service.label);
@@ -1737,7 +1716,6 @@
       line.appendChild(link);
       documentFragment.prepend(line);
     }
-    if (selector) documentFragment.prepend(selector);
 
     const notice = result.partialReading ? null : coverageMessage(result);
     return {
@@ -1807,6 +1785,14 @@
         if (row.result && row.result.resolved) {
           heading.node.querySelector('h2').textContent = resultHeading(row, assembled.structure);
           const resolved = row.result.resolved;
+          const bMass = resultMass(row.result);
+          const bForm = bMass && (bMass.forms || []).length > 1 &&
+            bMass.forms.find(function (one) { return one.id === resolved.form; });
+          if (bForm) {
+            const formMeta = T.el('p', 'entry-meta reader-form-subtitle');
+            formMeta.appendChild(window.TriptychSourceChoiceControls.dayFormTitle(T, bForm));
+            heading.node.appendChild(formMeta);
+          }
           if (row.result.request.selectedReadableFormulary && resolved.standing && resolved.standing !== 'said') {
             heading.node.appendChild(T.el('p', 'entry-meta', T.titleCase(resolved.standing)));
           }

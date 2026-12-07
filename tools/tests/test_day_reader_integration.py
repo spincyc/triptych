@@ -364,12 +364,13 @@ class DayReaderIntegrationTests(unittest.TestCase):
             "TriptychSourceChoiceControls.renderTranslationWitnessChoice",
         ):
             self.assertIn(token, source)
-        controls_source = text(DATE_CONTROLS_JS)
+        workspace_source = text(LITURGY / "reader-workspace.js")
         for token in (
             "dataset.translationWitness",
-            "translation-witness-result",
+            "workspace-formulary-popover",
+            "workspace-witness-popover",
         ):
-            self.assertIn(token, controls_source)
+            self.assertIn(token, workspace_source)
 
     def test_authorized_day_and_proper_form_choices_have_one_accessible_control(self) -> None:
         source = text(DAY_JS)

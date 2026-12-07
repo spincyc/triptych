@@ -279,6 +279,17 @@ html[data-reader-text-size]:not([data-reader-text-size="100"]) .reader-instrumen
   .reader-instrument .reader-identity-bar { gap: 0.25rem 0.9rem; }
   .reader-instrument .identity-chip::after { display: none; }
 }
+.reader-instrument .identity-chip.reader-form-subtitle {
+  color: var(--instrument-ink);
+  font-weight: 600;
+}
+.reader-instrument .identity-chip.reader-form-subtitle .reader-form-title,
+.reader-instrument .territorial-branch-heading .reader-form-subtitle .reader-form-title {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.1rem 0.45rem;
+}
 .reader-instrument .identity-chip.is-commemoration {
   color: var(--instrument-accent);
 }
