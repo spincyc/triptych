@@ -490,3 +490,222 @@ or generation record was changed; only this section was added.
   study, not its revisions at iterations 1 and 2. The study, synthesis and
   homily reviews all seal that file, so this stage left it unchanged.
 - **Print.** No export was requested. No PDF was built or inspected.
+
+## Author-study, iteration 3
+
+Revised 7 December 2026 in the same run, by `claude-opus-5-5` in a fresh Claude
+Code harness subagent (dispatched reasoning effort high), after the web review.
+One blocking finding (WEB-001) and one advisory (WEB-002, on the converter) were
+forwarded. No research evidence record was changed.
+
+### What changed
+
+- **WEB-001.** The proper format sets no section numbers, so a `\ref` to a
+  section prints an empty number in print and, on the web page, either the
+  label's name or a number that pandoc supplies. The study had four such
+  references. In the opening, the sentence that introduces the three
+  interpretations now names them in words only: the house God builds for David,
+  the mystery spoken at last to Mary, and the dew from above that the opened
+  earth receives. In "Each Text in Its Setting", the sentence on the chronology
+  now names the Scriptural Date and Location appendix without a number. The
+  contents list and the headings lead the reader to each. No `\ref` or
+  `\pageref` remains in any section file of the leaf, and the concise study and
+  the homily had none.
+- **Provenance.** `generation-metadata.tex` now declares the study revisions at
+  iterations 1, 2 and 3 beside the iteration-0 declaration, each naming the
+  findings it repaired. This also answers the homily-review advisory HOM-009.
+- **Not acted on.** WEB-002 asks for a change to the converter, which this stage
+  does not edit. The study-review advisories STU-013 (the Preface's
+  *sustinuit*) and STU-014 (the Prayer after Communion's conclusion) were not
+  forwarded at this iteration and are left as they stand.
+
+### Extent
+
+As at iteration 2: about 10,300 words of exposition. Only the four
+parenthetical references were removed.
+
+### Source limits
+
+As at iteration 2. No source was read again for this revision.
+
+### Checks
+
+- `tools/tpt document-types refresh --check`: current.
+- `scripts/_proper_study.py check` in source mode, content phase with the run
+  date and artifacts phase, for each of the three editions with every
+  presentation contract and source dispositions: pass.
+- Every `check-content-preflight` check for each edition, including
+  `provenance-matches-run`: pass. `check-generation-metadata`,
+  `check-proper-components`, `check-web-editions` and `document-schema check
+  --phase content --run-gates`: pass.
+- Web probe: converted. The study's Markdown has no bracketed label, no link
+  named by a number and no empty link. The two repaired sentences read as
+  above.
+- A print compile of the study (`tools/print-document`, research edition) built
+  28 pages. Its text contains no "(section )" and no unresolved reference. The
+  section labels still carry an empty number in the auxiliary file, but nothing
+  refers to them. This was a check of the references, not a print review.
+
+## Derive-synthesis, iteration 1
+
+Revised 7 December 2026 in the same run, by `claude-opus-5-5` in a fresh Claude
+Code harness subagent (dispatched reasoning effort high), from the expansive
+study as its fourth cold review accepted it after the web-review repair. No
+prior, carried or advisory finding was forwarded. The study's repair changed
+only the four section references; nothing the concise study draws on moved. No
+study section, research evidence record, shared formulary record,
+`publication.toml` or component manifest was changed, and `synthesis.tex` and
+the generated page 2 are current without a refresh.
+
+### What changed
+
+- **Section references.** The concise sources contain no `\ref`, `\pageref`
+  or "section N"; the full study and its Scriptural Date and Location appendix
+  are named in words.
+- **Errors of the standing advisories.** The anagogical cell of the four-senses
+  table credits Irenaeus only with what *Against Heresies* III.21.6 says, that
+  the one who came down is the one who went up (SYN-003, STU-015). The concise
+  study already gave *sustinuit* as "awaited" (STU-013), describes the Prayer
+  after Communion as asked of God (STU-014) and does not report the Ordo's
+  *praesertim* (STU-016).
+- **The concise study's own advisories.** The literal overview row gains the
+  Gospel (SYN-001). Chrysostom's application of the mystery to the nations,
+  and Aquinas's construal of Romans 16:25–26 both ways, nations first, are
+  restored in the commentary and the literal cell (SYN-002). Ambrose's
+  *discamus et mysterium* and *Concepit nos virgo de Spiritu* (II.7) now give
+  the reason his betrothal mystery belongs beside Paul's (SYN-004). The
+  sentences that narrated the study's restraint are cut or restated, and
+  Ambrose's silence on Mary's resolve is said once (SYN-005). The scope note
+  uses ordinary verbs for the authors' connections and states the Aquinas
+  transcription's rights once (SYN-006). Bernard's reading of Jacob's name as
+  the one who supplants is given (SYN-007).
+- **Others.** The References credit George Wilson with *City of God* XVII, in
+  the edition of Marcus Dods, as the registered edition and the homily do
+  (HOM-006, concise half). Psalm 88:39 is given as a rendering of its Latin,
+  beside the Douay–Rheims "thou hast been angry with thy anointed" (homily-review
+  observation).
+- **To keep twelve pages.** The opening of the first comparison, Mary's
+  question and the four-senses table no longer restate what the themes pages
+  and the commentary's first paragraph already say; Aquinas's Trinity is
+  given once, at Isaiah 45:8; the one-line introduction to the Communion
+  section is cut.
+
+### Extent and checks
+
+- Substantive words, counted on the author proof's text with running heads:
+  page 1, about 620; Themes and Movement, about 1,580; commentary with its
+  table, about 4,700; about 6,900 in all, with about 930 more in the scope note
+  and References.
+- New quotations were matched against the tracked passage records: Ambrose
+  *In Lucam* II.7 (Migne, Corpus Corporum record for Luke 1:26–27) and Bernard
+  *Super Missus est* 4.2. Aquinas on Romans is reported from the research
+  record, as the study reports it.
+- `tools/tpt document-types refresh --check`; `scripts/_proper_study.py check`
+  in source mode, content phase (date 2026-12-20, with source dispositions) and
+  artifacts phase, for the synthesis, research and homily editions with every
+  presentation, format, authority and orientation-v3 contract; every
+  `check-content-preflight` check of the synthesis edition and
+  `provenance-matches-run`; `check-generation-metadata`;
+  `check-proper-components` for each edition and against the proof's auxiliary
+  file; `document-schema check --phase content --run-gates` for this leaf:
+  pass.
+- Author proof, built with `tools/print-document` into scratch with an
+  uncommitted revision stamp (not a print review): 12 pages, no overfull or
+  underfull boxes and no undefined references; inventory and overview on
+  page 1, dates on 2, themes on 3–4, commentary from 5, the four-senses table
+  from the foot of page 10, and the colophon on page 12.
+
+## Derive-homily, iteration 2
+
+Rechecked and revised 7 December 2026 in the same run, by `claude-opus-5-5` in a
+fresh Claude Code harness subagent (dispatched reasoning effort high), from the
+expansive study and the concise study as their fresh reviews accepted them after
+the web-review repair. No prior, carried or advisory finding was forwarded. Only
+`sections/homily/10-homily.tex`, `sections/homily/90-note.tex`, one contribution
+line in `generation-metadata.tex` and this section were changed; `homily.tex` is
+current without a refresh. No study or concise section, research evidence
+record, `publication.toml` or component manifest was changed.
+
+- **What the study repair changed for the homily.** Nothing it draws on. The
+  study's repair named three interpretations and the date appendix in words
+  where it had referred to them by section number; the concise study's
+  revision restored arguments the homily does not use and corrected the
+  translator of *The City of God* XVII, which the homily's References already
+  gave as George Wilson in Dods's edition. Lane 1 (`house-for-ever`) and Ambrose
+  in lane 2 (`mystery-made-known`) report Augustine, Bede, Ambrose, Jerome and
+  Bernard as the speech uses them, so the argument and the response stand.
+- **Standing homily advisories.** HOM-007: Augustine's *distulisti* is now
+  "delayed" where the speech first gives it and again in his conclusion ("He had
+  delayed his coming"), so it cannot be heard as "repelled". One sentence gives
+  his *manet omnino, Deus, quod promisisti* (*En. in Ps.* 88 s. II.7, read again
+  in the tracked passage record), what God promised still stands. HOM-008:
+  Bernard is introduced "in his homilies on this Gospel", as the study does,
+  not as preaching them. HOM-009 concerns the generation record, and the study
+  revision at iteration 3 answered it. HOM-006 concerns the studies'
+  References: the concise study now credits George Wilson, and the expansive
+  study's References (`sections/90-apparatus.tex`) still give "trans. Marcus
+  Dods". That file is the study's, not this stage's, and is reported for the
+  homily review to route.
+- **Not inherited.** The homily refers to no section by number and has no
+  `\ref`. It does not use the Preface (STU-013), names no addressee of the
+  Prayer after Communion (STU-014), does not cite Irenaeus (STU-015, SYN-003),
+  does not report the Ordo (STU-016), and quotes no English for Psalm 88:39
+  (SYN-008).
+- **What changes for the listener.** Unchanged from iteration 0. The decisive
+  details are "Shalt thou build me a house?" (2 Sam 7:5) and "the Lord will make
+  thee a house" (7:11), with Mary's question answered by the Spirit (Lk 1:34–35).
+- **Length.** 1,400 spoken words: an estimated 10.8 to 11.7 minutes at 130 to
+  120 words a minute. The text was read through silently for sense and for one
+  hearing. It was not spoken aloud or timed. This revision has not been
+  reviewed.
+- **Checks.** `tools/tpt document-types refresh` (current, nothing written);
+  `scripts/_proper_study.py check` in source mode for the homily edition,
+  content phase (date 2026-12-20) and artifacts phase, with every
+  presentation, format, authority and orientation-v3 contract and source
+  dispositions; every `check-content-preflight` check of the homily edition and
+  `provenance-matches-run`; `document-schema check --phase content --run-gates`
+  (no errors, three outputs); `check-generation-metadata`;
+  `check-proper-components`: pass. No print proof was made for this revision.
+
+## Build-artifacts, iteration 1
+
+Validated 7 December 2026 in the same run by `claude-opus-5-5` in a fresh Claude
+Code harness subagent (dispatched reasoning effort high), after the web-review
+repair of the study and the fresh reviews of all three editions. No prior,
+carried or advisory finding was forwarded. No prose, evidence record, manifest,
+entrypoint or generation record was changed; only this section was added.
+
+- **Schema and owning gates.** `document-schema check --phase content
+  --run-gates`: one document, three outputs, no errors. The
+  generation-metadata, proper-components and content-preflight gates pass.
+- **Source outputs.** The artifact-gates source-output check (artifacts phase,
+  source mode, every presentation, format, authority and orientation-v3
+  contract) passes. So do the content and artifacts phases of each edition
+  (research, synthesis, homily) in source mode with source dispositions
+  required. `tools/tpt document-types refresh --check` reports the leaf
+  current. No section file contains `\ref` or `\pageref`.
+- **Review closure.** The research (contract proper-study-v5), study, synthesis
+  and homily seals, computed again in source mode, equal those of the accepted
+  reviews (research-review 2, study-review 3, synthesis-review 1, homily-review
+  2).
+- **Source identities** (`document-schema identities`, SHA-256):
+  - content `654245b9c7aa5c8bf83a1126e81f8ce6b8912ff0537a600560163bd80b333a6e`
+    (34 inputs)
+  - evidence `c1ffcb9c7a56ef3ec47a46674f09c74aee904cefbe55843669809689c924a41c`
+    (1,918 inputs), unchanged since iteration 0
+  - render `673f244bd5284339f6c9c384a58d175c973db0f94e6569522e984c5e6be4a826`
+  - study output `90573714d5ba45e6358b4de1023565492029b8f2ac3907f093f5c3e1fc8b4b36`
+  - synthesis output `a19970ed74aae4e51406cc367e60cacc371658f1c110f2f1f69266c66990845a`
+  - homily output `5f73de54b190228e63ce4a4ab14df341e8f0612951cdbc8fe5b14d1a9c8fa0b3`
+- **Repository source checks** (provider claude). `check-metadata`,
+  `check-web-editions`, `check-proper-components` and `check-web-edition` for
+  this leaf pass. In `check-sources` every target passes except
+  `check-publication-inventories`: the Claude publication inventory does not yet
+  record this leaf, and its hashes for the three edition-registry files this run
+  changed are stale. Installation updates it.
+- **Standing advisories.** HOM-006 still stands: the study's References
+  (`sections/90-apparatus.tex`) credit Marcus Dods with translating *The City of
+  God* XVII, where the concise study credits George Wilson in Dods's edition.
+  That file is the study's and is sealed by its review, so this stage left it
+  unchanged.
+- **Print.** No export was requested. No PDF was built or inspected.
