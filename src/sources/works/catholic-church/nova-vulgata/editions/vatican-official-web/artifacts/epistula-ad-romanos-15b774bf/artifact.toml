@@ -1,0 +1,17 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.catholic-church.nova-vulgata.vatican-official-web.epistula-ad-romanos-15b774bf"
+edition_id = "edition.catholic-church.nova-vulgata.vatican-official-web"
+artifact_type = "web-page"
+media_type = "text/html"
+storage = "restricted"
+rights_status = "restricted"
+rights_basis = "Official Vatican text, publicly accessible for comparison. No redistribution grant is asserted."
+rights_jurisdiction = "United States"
+source_url = "https://www.vatican.va/archive/bible/nova_vulgata/documents/nova-vulgata_nt_epist-romanos_lt.html"
+retrieved = "2026-12-07"
+sha256 = "15b774bf498d861bbecf9df1083e90a82f3eb545a5cab2fad448205218970d07"
+byte_size = 54236
+indexable = false
+provenance = "Complete HTTPS response for the Vatican Epistula ad Romanos page, fetched whole on 2026-12-07 by the context-resolution stage of the Claude PC-S04-B proper-study run and hashed before it was read. The source-registration stage of the same run recomputed the SHA-256 and size from that receipt, and fetched the URL again the same day: HTTP 200, the same 54,236 bytes and the same SHA-256. The page carries the whole letter, chapters 1-16, ending at 16:27; it prints (24) with no text."
+notes = "Read at Romans 16:24-27 for the second reading of the Fourth Sunday of Advent, Year B. Restricted: the exact bytes are identified, not retained."
