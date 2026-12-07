@@ -709,3 +709,55 @@ entrypoint or generation record was changed; only this section was added.
   That file is the study's and is sealed by its review, so this stage left it
   unchanged.
 - **Print.** No export was requested. No PDF was built or inspected.
+
+## Install-publication, iteration 0 (7 December 2026)
+
+Recorded in the same run by `claude-opus-5-5` in a fresh Claude Code harness subagent (dispatched
+reasoning effort high). No prior, carried or advisory finding was forwarded. No prose, evidence
+record, component manifest, entrypoint or generation record was changed.
+
+**Completed reviews.** The run's recorded results. The SHA-256 is that of the accepting result. Every
+recorded result file still has its recorded hash, and the five review seals, recomputed in source mode
+with the pipeline's own commands before this stage's edits, equal the inputs the accepting reviews
+sealed.
+
+| Review | Iterations and dispositions | Accepting result SHA-256 |
+| --- | --- | --- |
+| Research review | 0 changes required (6 blocking, 2 advisories, 6 observations); 1 changes required (1 blocking, 2 advisories, 2 observations); 2 pass, 3 advisories, 4 observations | `b053aea3288dede26380dda86295cf152481647c41bad004a7ab10230f389a1e` |
+| Study review | 0 changes required (4 blocking, 4 advisories, 8 observations); 1 changes required (1 blocking, 3 advisories, 3 observations); 2 pass, 2 advisories, 7 observations; 3 pass, 4 advisories, 7 observations | `d447fa8b68be7d2324c47f2580abaa01bde7c23a208a0d0ef50c1c82e24c578a` |
+| Synthesis review | 0 pass, 7 advisories, 3 observations; 1 pass, 1 advisory, 4 observations | `2ee0bb24e5662730229e471a3891a8e0cd3407b91140dc65b7f982412af849da` |
+| Homily review | 0 changes required (2 blocking, 4 advisories, 2 observations); 1 pass, 4 advisories, 4 observations; 2 pass, 3 advisories, 4 observations | `9f9adcdfd04102b8f431349166958d8bfaefd476342fcc1aac3f2a1253bbe059` |
+| Artifact gates | 0 pass; 1 pass | `8d6a7c139b783c8489d67a5012f7cc8e3099b15e615f90603c523961611646cd` |
+| Web review | 0 changes required (1 blocking, 1 advisory, 2 observations); 1 pass, 1 advisory, 2 observations | `040859383149e2bcf809facf04f336db18d203cb9ee413ad2c49f76b06db1a12` |
+
+Study review 3 judged the WEB-001 repair that web review 0 required, and synthesis review 1 and homily
+review 2 judged the companions re-derived after it; web review 1 passed the repaired conversion.
+
+**Web edition.** A fresh conversion of the study is byte-identical to the reviewed one (SHA-256
+`ce6eefee6c9fe4a5cfb41e872b5ac29b31666392c901c2861943b1ec59de2453`, as in
+`research/web-artifact.json`), and each edition's derived revision stamp is still
+2026-12-07T22:08:26Z from committed sources. `web-edition.toml` records web review 1 as the study
+reader's inspection. No review of the synthesis and homily conversions ran, so those readers are
+converter-verified only.
+
+**Release records and catalog.** `make add-publication` created the three release records (study,
+`-synthesis`, `-homily`), each `alpha` under `perpetual-public-repository-2026`. In
+`library/novus-ordo-liturgy.md`, the Claude cell of the Fourth Sunday of Advent row, until now
+`Planned`, links the three Year B readers, and the page has one `claude:` marker for the leaf, GPT
+being the primary provider. The row's other cells are unchanged; no other row or marker changed. No
+PDF was built or linked.
+
+**Checks run before the shared records were refreshed.** `tools/tpt web-edition check --leaf`: three
+readers convert with every fidelity audit. `scripts/_proper_study.py check`, publication phase, with
+the options of the publication gate: passed. `make check-web-editions`: passed.
+
+**Shared records.** The Claude publication inventory, its classification review, the browser-product
+descriptor and the release bindings are refreshed after this entry is written, because some of them
+bind this file. The stage's result reports their outcomes.
+
+**Standing findings.** HOM-006 (the study's References credit Marcus Dods with translating *The City
+of God* XVII, where the concise study credits George Wilson in Dods's edition) and the converter
+advisory WEB-002 stand. They, the other advisories of the passing reviews and the observations are in
+`evaluations/blocking-findings-v1.toml`.
+
+**Print.** No export was requested. No PDF was built or inspected.
