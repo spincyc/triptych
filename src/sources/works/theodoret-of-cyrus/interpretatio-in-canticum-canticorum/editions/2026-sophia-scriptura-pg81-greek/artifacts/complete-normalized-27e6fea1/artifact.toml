@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.theodoret-of-cyrus.interpretatio-in-canticum-canticorum.2026-sophia-scriptura-pg81-greek.complete-normalized-27e6fea1"
+edition_id = "edition.theodoret-of-cyrus.interpretatio-in-canticum-canticorum.2026-sophia-scriptura-pg81-greek"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The historical Greek text is in the public domain in the United States. Sophia Scriptura identifies its Greek as OCR of the public-domain printed edition of J.-P. Migne, Patrologia Graeca 81 (Paris, 1864), cols. 27–214, and states that original-language texts retain the public-domain status of their edition (while dedicating its own data and notes under CC0 1.0). https://sophiascriptura.com/fathers/theodoret-interpretatio-canticum/"
+rights_jurisdiction = "United States"
+source_url = "https://sophiascriptura.com/fathers/theodoret-interpretatio-canticum/read/"
+provenance = "Complete 45-unit published Greek expression of Theodoret's Interpretatio in Canticum Canticorum (PG 81 cols. 27–214) from Sophia Scriptura text.json. One physical UTF-8 line per unit without added modern headings or editorial notes; preserves Migne OCR readings and lacunae verbatim."
+retrieved = "2026-12-06"
+sha256 = "27e6fea13a08da412c7cb034dae0434995ce26a1b16e924a309add0bdd0efd52"
+byte_size = 354639
+path = "src/sources/works/theodoret-of-cyrus/interpretatio-in-canticum-canticorum/editions/2026-sophia-scriptura-pg81-greek/artifacts/complete-normalized-27e6fea1/source.txt"
+derived_from = "artifact.theodoret-of-cyrus.interpretatio-in-canticum-canticorum.2026-sophia-scriptura-pg81-greek.complete-greek-json-7e907d49"
+transformation = "Extract the Greek 'o' field for all 45 units in canonical order (0.1, 1.1–8.14) from the tracked raw Greek JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated line per unit without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

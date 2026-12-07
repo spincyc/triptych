@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.jerome.commentaria-in-danielem.2026-sophia-scriptura-pl25-latin.complete-normalized-071bd6df"
+edition_id = "edition.jerome.commentaria-in-danielem.2026-sophia-scriptura-pl25-latin"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Printed edition J.-P. Migne, Patrologiae cursus completus, series Latina, vol. 25 (Paris, 1844–1864; digital witness citing PL 25:513a–610b) is in the public domain; the digital Latin text presented by Sophia Scriptura is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). https://sophiascriptura.com/fathers/jerome-commentarii-danielem/"
+rights_jurisdiction = "International"
+license = "CC-BY-SA-4.0"
+source_url = "https://sophiascriptura.com/fathers/jerome-commentarii-danielem/read/"
+provenance = "Complete 225-unit Latin expression of Jerome's Commentaria in Danielem (prologue 0 and 1.1–14.1, PL 25:513a–610b) extracted from Sophia Scriptura text.json in canonical index.html order, one UTF-8 LF line per paragraph without added editorial headings."
+retrieved = "2026-12-06"
+sha256 = "071bd6dfcea11c0673e6ea2a1727eef467cdd2893fe9ecd2455a9718dfd4d033"
+byte_size = 225841
+path = "src/sources/works/jerome/commentaria-in-danielem/editions/2026-sophia-scriptura-pl25-latin/artifacts/complete-normalized-071bd6df/source.txt"
+derived_from = "artifact.jerome.commentaria-in-danielem.2026-sophia-scriptura-pl25-latin.complete-latin-json-08289d82"
+transformation = "Extract the Latin 'o' field for all 225 units in canonical order (0, 1.1–14.1) from the tracked raw Latin JSON artifact and normalize internal whitespace within each paragraph to one UTF-8 LF-terminated physical line without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

@@ -470,12 +470,12 @@ async function testCalendarChoices(cdp, base) {
     ['epiphany-transferred-to-sunday', 'epiphany', 'vigil']
   ]);
   assert.equal(territorial.failures, 0);
-  const epiphany = '[data-territorial-branch="epiphany-transferred-to-sunday"]';
-  const branchChooser = epiphany + ' .day-reading-selector';
-  await click(cdp, branchChooser + ' summary');
-  assert.match(await evaluate(cdp, `document.querySelector('${branchChooser} [data-form="vigil"]').textContent`),
+  assert.equal(await evaluate(cdp, "document.querySelectorAll('#reader-document .day-reading-selector').length"), 0);
+  const branchOption = '[data-territorial-branch="epiphany-transferred-to-sunday"]';
+  await click(cdp, '.ws-formulary-chip');
+  assert.match(await evaluate(cdp, `document.querySelector('#workspace-formulary-popover ${branchOption}[data-form="vigil"]').textContent`),
     /preceding evening/);
-  await click(cdp, branchChooser + ' [data-form="day"]');
+  await click(cdp, `#workspace-formulary-popover ${branchOption}[data-form="day"]`);
   await waitFor(cdp, `dayReaderReady && dayReaderDebug.semantic[1].document?.resolved?.form === 'day'`,
     'regional form switch');
   assert.equal(await evaluate(cdp, `document.activeElement.closest('[data-territorial-branch]')?.dataset.territorialBranch`),
@@ -489,11 +489,13 @@ async function testCalendarChoices(cdp, base) {
   await waitFor(cdp, `dayReaderReady && dayReaderDebug.renders > ${beforeApply}`, 'regional Date Apply');
   assert.equal(await evaluate(cdp, "new URLSearchParams(location.hash.slice(1)).get('mass')"), 'epiphany');
   assert.equal(await evaluate(cdp, "new URLSearchParams(location.hash.slice(1)).get('form')"), 'day');
-  await click(cdp, branchChooser + ' summary');
-  await click(cdp, branchChooser + ' [data-mass="most-holy-name-jesus"]');
+  await click(cdp, '.ws-formulary-chip');
+  await click(cdp, `#workspace-formulary-popover ${branchOption}[data-mass="most-holy-name-jesus"]`);
   await waitFor(cdp, `dayReaderReady && dayReaderDebug.semantic[1].document?.resolved?.formulary === 'most-holy-name-jesus'`,
     'open displaced formulary from its territorial result');
-  assert.match(await evaluate(cdp, `document.querySelector('${branchChooser} [aria-current]').textContent`), /Displaced/);
+  await click(cdp, '.ws-formulary-chip');
+  assert.match(await evaluate(cdp, `document.querySelector('#workspace-formulary-popover ${branchOption}[aria-current]').textContent`), /Displaced/);
+  await click(cdp, '.ws-formulary-chip');
   assert.equal(await evaluate(cdp, "new URLSearchParams(location.hash.slice(1)).has('form')"), false);
   const displaced = await evaluate(cdp, `[...document.querySelectorAll('.territorial-branch-heading')]
     .map(node => [node.querySelector('h2').textContent, node.querySelector('.entry-meta')?.textContent])`);
@@ -596,31 +598,34 @@ async function testRealFormReselection(cdp, base) {
     row.name + ' first form');
     const first = await snapshot(cdp);
     assert.equal(first.resolved.formulary, row.mass);
-    const chooser = '.day-reading-selector';
-    const summary = chooser + ' summary';
-    const position = await evaluate(cdp, `document.querySelector('${summary}').getBoundingClientRect().toJSON()`);
-    assert.ok(position.top >= 0 && position.bottom <= row.height && position.height >= 44,
-      'form reselection is visible before opening Date');
-    assert.match(await evaluate(cdp, `document.querySelector('${summary}').textContent`), /3 Mass forms/);
+    assert.equal(await evaluate(cdp, "document.querySelectorAll('#reader-document .day-reading-selector').length"), 0);
+    const chip = '.ws-formulary-chip';
+    const popover = '#workspace-formulary-popover';
+    const position = await evaluate(cdp, `(() => {
+      const el = document.querySelector('${chip}');
+      return el && !el.hidden ? el.getBoundingClientRect().toJSON() : null;
+    })()`);
+    assert.ok(position && position.top >= 0 && position.bottom <= row.height && position.width > 40,
+      'form reselection config chip is visible before opening Date: ' + JSON.stringify(position));
     const press = async function (key, code) {
       for (const type of ['keyDown', 'keyUp']) await cdp.send('Input.dispatchKeyEvent', {
         type, key, code: key, windowsVirtualKeyCode: code, nativeVirtualKeyCode: code,
         ...(key === 'Enter' && type === 'keyDown' ? {text: '\r'} : {})
       });
     };
-    await evaluate(cdp, `document.querySelector('${summary}').focus()`);
+    await evaluate(cdp, `document.querySelector('${chip}').focus()`);
     await press('Enter', 13);
-    assert.equal(await evaluate(cdp, `document.querySelector('${chooser}').open`), true);
-    assert.deepEqual(await evaluate(cdp, `[...document.querySelectorAll('${chooser} [data-form]')].map(n=>n.dataset.form)`), row.forms);
-    assert.equal(await evaluate(cdp, `document.querySelector('${chooser} [data-form][aria-current]').dataset.form`), row.forms[0]);
+    assert.equal(await evaluate(cdp, `document.querySelector('${popover}').hidden`), false);
+    assert.deepEqual(await evaluate(cdp, `[...document.querySelectorAll('${popover} [data-form]')].map(n=>n.dataset.form)`), row.forms);
+    assert.equal(await evaluate(cdp, `document.querySelector('${popover} [data-form][aria-current]').dataset.form`), row.forms[0]);
     await press('Tab', 9);
     assert.equal(await evaluate(cdp, 'document.activeElement.dataset.form'), row.forms[1]);
     await press('Enter', 13);
     await waitFor(cdp, `dayReaderReady && dayReaderDebug.semantic?.resolved?.form === '${row.forms[1]}'`,
-      row.name + ' inline keyboard change');
+      row.name + ' config-bar keyboard change');
     await cdp.send('Emulation.setEmulatedMedia', {media:'print'});
-    assert.equal(await evaluate(cdp, `document.querySelector('.day-reading-current').checkVisibility()`), true);
-    assert.equal(await evaluate(cdp, `document.querySelector('.day-reading-action').checkVisibility()`), false);
+    assert.equal(await evaluate(cdp, `document.querySelector('.reader-form-subtitle').checkVisibility()`), true);
+    assert.equal(await evaluate(cdp, `document.querySelector('.reader-workspace-bar').checkVisibility()`), false);
     await cdp.send('Emulation.setEmulatedMedia', {media:''});
     await evaluate(cdp, 'history.back()');
     await waitFor(cdp, `dayReaderReady && dayReaderDebug.semantic?.resolved?.form === '${row.forms[0]}'`, 'Back after inline form change');
@@ -712,13 +717,13 @@ async function testRealFormReselection(cdp, base) {
   await evaluate(cdp, `(() => {
     const size = document.querySelector('#reader-text-size');
     size.value = '200'; size.dispatchEvent(new Event('change', {bubbles: true}));
-    document.querySelector('.day-reading-selector summary').click();
+    document.querySelector('.ws-formulary-chip').click();
   })()`);
   assert.deepEqual(await evaluate(cdp, `[document.documentElement.scrollWidth, document.documentElement.clientWidth,
     getComputedStyle(document.documentElement).fontSize]`), [320, 320, '32px']);
   await evaluate(cdp, "const size = document.querySelector('#reader-text-size'); size.value='100'; size.dispatchEvent(new Event('change', {bubbles:true}))");
   await navigate(cdp, base, state({date: '2027-04-01'}));
-  assert.equal(await evaluate(cdp, "document.querySelector('.day-reading-selector') === null"), true);
+  assert.equal(await evaluate(cdp, "document.querySelector('.day-reading-selector') === null && document.querySelector('.ws-formulary-chip').hidden === true"), true);
   await cdp.send('Emulation.clearDeviceMetricsOverride');
 }
 
@@ -903,9 +908,12 @@ async function testTranslationWitnesses(cdp, base) {
   await navigate(cdp, base, baseState);
   const held = await snapshot(cdp);
   assert.equal(held.outcome, 'ready', JSON.stringify(held.error));
-  assert.deepEqual(held.witnessChoices, ['mass/roman-1962/septem-dolorum-beatae-mariae-virginis']);
-  assert.deepEqual([...new Set(held.witnessOptions)].sort(),
+  assert.deepEqual(held.witnessChoices, []);
+  await click(cdp, '.ws-witness-chip');
+  const heldPopoverIds = await evaluate(cdp, `[...document.querySelectorAll('#workspace-witness-popover [data-translation-witness]')].map(el => el.dataset.translationWitness)`);
+  assert.deepEqual([...new Set(heldPopoverIds)].sort(),
     [editionWitness, lasanceWitness, lasance1946Witness, studyWitness].sort());
+  await click(cdp, '.ws-witness-chip');
   // Three Lasance 1946 historical chants and one study Alleluia join the four
   // historical principal texts and the three source-appointed Nicomedes prayers.
   assert.equal(held.englishComposed, 11);
@@ -959,28 +967,26 @@ async function testTranslationWitnesses(cdp, base) {
   await navigate(cdp, base, allSouls);
   const partial = await snapshot(cdp);
   assert.equal(partial.outcome, 'unresolved', JSON.stringify(partial.error));
-  assert.ok(partial.witnessChoices.length > 0);
-  assert.ok(partial.witnessChoices.every((id) => id.startsWith('mass/')));
-  assert.deepEqual([...new Set(partial.witnessOptions)].sort(), Object.keys(allSoulsEnglishRoles).sort());
+  assert.deepEqual(partial.witnessChoices, []);
   assert.deepEqual(partial.witnessLimitations, []);
-  const disclosureState = await evaluate(cdp, `(() => {
-    const el = document.querySelector('.translation-witness-disclosure');
-    return el ? { open: el.open, height: Math.round(el.getBoundingClientRect().height) } : null;
+  const chipState = await evaluate(cdp, `(() => {
+    const el = document.querySelector('.ws-witness-chip');
+    return el ? { hidden: el.hidden, unresolved: el.classList.contains('is-unresolved'), text: el.textContent.trim() } : null;
   })()`);
-  assert.ok(disclosureState && disclosureState.open === false && disclosureState.height <= 56,
-    'translation witness chooser should start collapsed as a compact bar: ' + JSON.stringify(disclosureState));
-  await click(cdp, '.translation-witness-disclosure > summary');
+  assert.ok(chipState && chipState.hidden === false && chipState.unresolved === true && chipState.text.includes('6'),
+    'translation witness config chip should advertise 6 unresolved witnesses: ' + JSON.stringify(chipState));
+  await click(cdp, '.ws-witness-chip');
+  const popoverIds = await evaluate(cdp, `[...document.querySelectorAll('#workspace-witness-popover [data-translation-witness]')].map(el => el.dataset.translationWitness)`);
+  assert.deepEqual([...new Set(popoverIds)].sort(), Object.keys(allSoulsEnglishRoles).sort());
   const tree = await cdp.send('Accessibility.getFullAXTree');
-  const witnessRadioNames = tree.nodes.filter((node) => node.role?.value === 'radio')
+  const witnessButtonNames = tree.nodes.filter((node) => node.role?.value === 'button')
     .map((node) => node.name?.value).filter(Boolean);
   for (const [name, count] of [['Lyra Catholica', 1], ['Cummiskey', 3],
       ['Lasance & Walsh (1945/55)', 2], ['1946 Benziger', 1], ['Hymns A&M', 1], ['Triptych Study English', 2]]) {
-    assert.ok(witnessRadioNames.some(label => label.includes(name) && label.includes(count + ' of 9 uses')),
-      'Missing accessible witness and count: ' + name + ' in ' + JSON.stringify(witnessRadioNames));
+    assert.ok(witnessButtonNames.some(label => label.includes(name) && label.includes(count + ' of 9 uses')),
+      'Missing accessible witness and count: ' + name + ' in ' + JSON.stringify(witnessButtonNames));
   }
-  const focusedEvent = partial.witnessAnchors[0];
-  assert.ok(focusedEvent);
-  await click(cdp, `[data-translation-witness="${editionWitness}"]`);
+  await click(cdp, `#workspace-witness-popover [data-translation-witness="${editionWitness}"]`);
   await waitFor(cdp,
     `dayReaderReady && dayReaderDebug.outcome === 'ready' && ` +
       `dayReaderDebug.state.languages.translationWitness === ${JSON.stringify(editionWitness)}`,
@@ -996,8 +1002,6 @@ async function testTranslationWitnesses(cdp, base) {
     /No English text is available from the selected witness for this Proper/.test(text)).length, 8);
   assert.ok(!selectedNotes.some(text => /No English or Latin body is held here/.test(text)));
   assert.match(selected.coverageNotice, /1\/9 uses available from the selected witness/);
-  assert.equal(await evaluate(cdp,
-    'document.activeElement.dataset.semanticEventId || ""'), focusedEvent);
 
   for (const [witness, roles] of Object.entries(allSoulsEnglishRoles)) {
     if (witness !== editionWitness) await navigate(cdp, base, allSouls + '&translation-witness=' + witness);

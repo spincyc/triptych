@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.jerome.commentaria-in-danielem.2026-sophia-scriptura-claude.complete-normalized-5061efba"
+edition_id = "edition.jerome.commentaria-in-danielem.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura credits the English translation to Claude (Anthropic) and dedicates its translations, notes, and data to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/jerome-commentarii-danielem/"
+rights_jurisdiction = "International"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/jerome-commentarii-danielem/read/"
+provenance = "Complete 225-unit English translation of Jerome's Commentary on Daniel (prologue 0 and 1.1–14.1) by Claude (Anthropic), extracted from Sophia Scriptura text.json in canonical index.html order, one UTF-8 LF physical line per paragraph."
+retrieved = "2026-12-06"
+sha256 = "5061efba78e99ecb5427c0c1db30da4e3bef6c20879f5b780463e9e4bb687309"
+byte_size = 250455
+path = "src/sources/works/jerome/commentaria-in-danielem/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-5061efba/source.txt"
+derived_from = "artifact.jerome.commentaria-in-danielem.2026-sophia-scriptura-claude.complete-english-json-43ec628f"
+transformation = "Extract the English 't' field for all 225 units in canonical order (0, 1.1–14.1) from the tracked raw English JSON artifact, split blank-line-separated paragraphs onto distinct physical UTF-8 LF lines, and normalize internal whitespace within each paragraph."
+encoding = "utf-8"
+indexable = true

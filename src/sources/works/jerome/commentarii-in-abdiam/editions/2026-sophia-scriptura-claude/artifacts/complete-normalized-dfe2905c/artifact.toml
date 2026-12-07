@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.jerome.commentarii-in-abdiam.2026-sophia-scriptura-claude.complete-normalized-dfe2905c"
+edition_id = "edition.jerome.commentarii-in-abdiam.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its English translation by Claude (Anthropic), notes, and structured data to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Translated from the published Latin of Migne, Patrologia Latina 25 (PL 25:1151b–1170c). https://sophiascriptura.com/fathers/jerome-commentarii-abdiam/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/jerome-commentarii-abdiam/read/"
+provenance = "Complete 13-unit published expression of Commentariorum in Abdiam prophetam liber unus (PL 25:1151b–1170c) extracted from the tracked raw language-specific JSON artifact, one paragraph per UTF-8 physical line without added modern headings or notes."
+retrieved = "2026-12-06"
+sha256 = "dfe2905c6dc2692cc34759a7fb688466b6ee45d72fe6f8c7943f7523c593fd38"
+byte_size = 56784
+path = "src/sources/works/jerome/commentarii-in-abdiam/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-dfe2905c/source.txt"
+derived_from = "artifact.jerome.commentarii-in-abdiam.2026-sophia-scriptura-claude.complete-english-json-ea678c09"
+transformation = "Extract the English 't' field for all 13 units in canonical work order (0–1.20) from the tracked raw English JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated physical line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

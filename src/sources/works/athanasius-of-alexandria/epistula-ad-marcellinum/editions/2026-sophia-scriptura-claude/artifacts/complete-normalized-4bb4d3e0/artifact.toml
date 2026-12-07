@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.athanasius-of-alexandria.epistula-ad-marcellinum.2026-sophia-scriptura-claude.complete-normalized-4bb4d3e0"
+edition_id = "edition.athanasius-of-alexandria.epistula-ad-marcellinum.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its English translation by Claude (Anthropic), notes, and data to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/athanasius-epistula-marcellinum/"
+rights_jurisdiction = "International"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/athanasius-epistula-marcellinum/read/"
+provenance = "Complete 31-unit English expression of Athanasius of Alexandria's Letter to Marcellinus (PG 27 cols. 11–46) in exact numerical order, preserving published paragraph breaks as individual UTF-8 lines."
+retrieved = "2026-12-06"
+sha256 = "4bb4d3e088e8daae4be0f50b7848e21e1e8ed2bf26a03d1babbf36490da6eba2"
+byte_size = 46440
+path = "src/sources/works/athanasius-of-alexandria/epistula-ad-marcellinum/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-4bb4d3e0/source.txt"
+derived_from = "artifact.athanasius-of-alexandria.epistula-ad-marcellinum.2026-sophia-scriptura-claude.complete-english-json-b8d5dd51"
+transformation = "Extract the English 't' field for all 31 units in exact numerical order (1–18, 20–30, 32, 33) from the tracked raw English JSON artifact, split on blank-line paragraph boundaries, and normalize internal whitespace to one UTF-8 LF-terminated line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.theodoret-of-cyrus.interpretatio-in-canticum-canticorum.2026-sophia-scriptura-claude.complete-normalized-7e21f583"
+edition_id = "edition.theodoret-of-cyrus.interpretatio-in-canticum-canticorum.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its English translations by Claude (Anthropic), notes, and data to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/theodoret-interpretatio-canticum/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/theodoret-interpretatio-canticum/read/"
+provenance = "Complete 45-unit published English expression of Theodoret's Commentary on the Song of Songs from Sophia Scriptura text.json. Preserves published paragraph breaks as one UTF-8 LF-terminated line per paragraph without altering words or punctuation."
+retrieved = "2026-12-06"
+sha256 = "7e21f583c0abf7bb7c17b74b59ae03fd76b711e3c08104fc057bc173078346c9"
+byte_size = 188807
+path = "src/sources/works/theodoret-of-cyrus/interpretatio-in-canticum-canticorum/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-7e21f583/source.txt"
+derived_from = "artifact.theodoret-of-cyrus.interpretatio-in-canticum-canticorum.2026-sophia-scriptura-claude.complete-english-json-7a696bcc"
+transformation = "Extract the English 't' field for all 45 units in canonical order (0.1, 1.1–8.14) from the tracked raw English JSON artifact, split on blank-line paragraph breaks, and normalize internal whitespace within each paragraph to one UTF-8 LF-terminated line without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

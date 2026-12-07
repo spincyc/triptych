@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.gregory-of-nyssa.homiliae-in-canticum-canticorum.2026-sophia-scriptura-pg44-greek.complete-normalized-7c8f6d22"
+edition_id = "edition.gregory-of-nyssa.homiliae-in-canticum-canticorum.2026-sophia-scriptura-pg44-greek"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The historical Greek text is in the public domain in the United States. Sophia Scriptura identifies its Greek as OCR of the public-domain printed edition of J.-P. Migne, Patrologia Graeca 44 (Paris, 1863), cols. 756–1120, and states that original-language texts retain the public-domain status of their edition (while dedicating its own data and notes under CC0 1.0). https://sophiascriptura.com/fathers/gregory-nyssa-canticum/"
+rights_jurisdiction = "United States"
+source_url = "https://sophiascriptura.com/fathers/gregory-nyssa-canticum/read/"
+provenance = "Complete 16-unit published Greek expression of Gregory of Nyssa's Homiliae in Canticum Canticorum (PG 44 cols. 756–1120) from Sophia Scriptura text.json. One physical UTF-8 line per unit without added modern headings or notes; preserves Migne OCR readings verbatim."
+retrieved = "2026-12-06"
+sha256 = "7c8f6d224d96dfc77b5f977cd709f8666fd96b1c9d5ec75741b128a770899cf1"
+byte_size = 938192
+path = "src/sources/works/gregory-of-nyssa/homiliae-in-canticum-canticorum/editions/2026-sophia-scriptura-pg44-greek/artifacts/complete-normalized-7c8f6d22/source.txt"
+derived_from = "artifact.gregory-of-nyssa.homiliae-in-canticum-canticorum.2026-sophia-scriptura-pg44-greek.complete-greek-json-c9fd5010"
+transformation = "Extract the Greek 'o' field for all 16 units (0–15) in canonical order from the tracked raw Greek JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated line per unit without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

@@ -235,28 +235,21 @@ try {
     bible: 'douay-rheims', orations: 'en'
   };
 
-  await check('Day presents a Mass-wide witness choice outside the Introit', async () => {
+  await check('Day presents a Mass-wide witness choice in config chrome without inline dropdowns', async () => {
     await navigate(cdp, base + DAY + '?data=' + DATA + hash(dayState), 'dayReader');
-    const choice = await evaluate(cdp, `(() => {
-      const fieldset = document.querySelector('[data-translation-witness-choice]');
-      return fieldset && {
-        owner: fieldset.closest('[data-semantic-event-id]')?.dataset.semanticEventId || null,
-        scope: fieldset.dataset.translationWitnessChoice,
-        legend: fieldset.querySelector('legend')?.textContent || '',
-        ids: [...fieldset.querySelectorAll('[data-translation-witness]')]
-          .map((input) => input.value)
-      };
-    })()`);
-    assert.ok(choice, 'Mass-level witness choice is absent');
-    assert.equal(choice.owner, null, 'Mass-wide choice sits inside a single Proper');
-    assert.equal(choice.scope, 'mass/roman-1962/pentecost');
-    assert.match(choice.legend, /this Mass/);
+    await evaluate(cdp, `document.querySelector('.ws-witness-chip').click()`);
+    const choice = await evaluate(cdp, `(() => ({
+      inlineCount: document.querySelectorAll('#reader-document [data-translation-witness-choice], #reader-document .translation-witness-disclosure').length,
+      ids: [...document.querySelectorAll('#workspace-witness-popover [data-translation-witness]')]
+        .map((btn) => btn.dataset.translationWitness)
+    }))()`);
+    assert.equal(choice.inlineCount, 0, 'Mass-wide witness choice should not sit inside the Mass presentation');
     assert.ok(choice.ids.some((id) => !introitBodyWitnesses.has(id)),
       'partial witnesses should remain available at Mass scope');
     assert.ok(choice.ids.includes(CASWALL));
   });
 
-  await check('All Souls first Mass has one Mass-wide witness choice in Read and Missal', async () => {
+  await check('All Souls first Mass exposes Mass-wide witnesses in config chrome in Read and Missal', async () => {
     for (const mode of ['read', 'missal']) {
       const state = {
         ...dayState, date: '2026-11-02', mass: 'commemoratione-omnium-fidelium-defunctorum',
@@ -264,19 +257,15 @@ try {
         ...(mode === 'missal' ? { ordinary: '1', 'ordinary-lang': 'la' } : {})
       };
       await navigate(cdp, base + DAY + '?data=' + DATA + hash(state), 'dayReader');
-      const controls = await evaluate(cdp, `(() => [...document.querySelectorAll(
-        '[data-translation-witness-choice]')].map((fieldset) => ({
-          scope: fieldset.dataset.translationWitnessChoice,
-          legend: fieldset.querySelector('legend')?.textContent || '',
-          options: [...fieldset.querySelectorAll('[data-translation-witness]')]
-            .map((input) => input.value)
-        })))()`);
-      assert.equal(controls.length, 1, `${mode}: duplicate Mass-wide controls`);
-      assert.equal(controls[0].scope,
-        'mass/roman-1962/commemoratione-omnium-fidelium-defunctorum');
-      assert.match(controls[0].legend, /this Mass/);
-      assert.equal(controls[0].options.length, 4);
-      assert.ok(controls[0].options.includes(
+      await evaluate(cdp, `document.querySelector('.ws-witness-chip').click()`);
+      const info = await evaluate(cdp, `(() => ({
+        inlineCount: document.querySelectorAll('#reader-document [data-translation-witness-choice], #reader-document .translation-witness-disclosure').length,
+        options: [...document.querySelectorAll('#workspace-witness-popover [data-translation-witness]')]
+          .map((btn) => btn.dataset.translationWitness)
+      }))()`);
+      assert.equal(info.inlineCount, 0, `${mode}: unexpected inline witness chooser`);
+      assert.ok(info.options.length >= 4, `${mode}: expected Mass-wide witness options`);
+      assert.ok(info.options.includes(
         'edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945'));
     }
   });

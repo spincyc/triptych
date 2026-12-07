@@ -265,6 +265,7 @@
       inspectorOpen: Boolean(wideDesktopQuery.matches && saved.inspectorOpen === true),
       inspectorTab: TABS.some(function (t) { return t.id === saved.inspectorTab; }) ? saved.inspectorTab : 'edition',
       popoverOpen: false,
+      formularyPopoverOpen: false,
       pendingAnchor: null,
       activeOutlineId: null
     };
@@ -447,6 +448,37 @@
     }
     leftAxis.appendChild(locusCluster);
 
+    // Axis 1b: Formularies & Mass Forms Config Chip + Non-Blocking Popover
+    const formularyWrap = doc.createElement('div');
+    formularyWrap.className = 'ws-formulary-wrap';
+
+    const formularyChip = doc.createElement('button');
+    formularyChip.type = 'button';
+    formularyChip.className = 'ws-formulary-chip';
+    formularyChip.setAttribute('aria-expanded', 'false');
+    formularyChip.setAttribute('aria-haspopup', 'true');
+    formularyChip.setAttribute('aria-controls', 'workspace-formulary-popover');
+    formularyChip.hidden = true;
+
+    const formularyPopover = doc.createElement('div');
+    formularyPopover.id = 'workspace-formulary-popover';
+    formularyPopover.className = 'workspace-popover';
+    formularyPopover.setAttribute('role', 'region');
+    formularyPopover.setAttribute('aria-label', 'Formularies and Mass forms');
+    formularyPopover.tabIndex = -1;
+    formularyPopover.hidden = true;
+
+    formularyChip.addEventListener('click', function (event) {
+      event.stopPropagation();
+      toggleFormularyPopover();
+    });
+    formularyPopover.addEventListener('click', function (event) {
+      event.stopPropagation();
+    });
+
+    formularyWrap.appendChild(formularyChip);
+    leftAxis.appendChild(formularyWrap);
+
     // Axis 2: Persistent Active Edition & Witness Chip + Non-Blocking Popover
     const witnessWrap = doc.createElement('div');
     witnessWrap.className = 'ws-witness-wrap';
@@ -464,6 +496,7 @@
     popover.className = 'workspace-popover';
     popover.setAttribute('role', 'region');
     popover.setAttribute('aria-label', 'Translation witness selector');
+    popover.tabIndex = -1;
     popover.hidden = true;
 
     witnessChip.addEventListener('click', function (event) {
@@ -645,7 +678,7 @@
     rightAxis.appendChild(wingsGroup);
 
     inner.append(leftAxis, rightAxis);
-    bar.append(inner, popover);
+    bar.append(inner, formularyPopover, popover);
     masthead.after(bar);
 
     /* ------------------------------------------------------------------
@@ -794,6 +827,20 @@
       if (ui.inspectorOpen) renderInspector();
     }
 
+    function positionPopover(popEl, chipEl) {
+      if (typeof win.matchMedia === 'function' && win.matchMedia('(min-width: 56rem)').matches &&
+          typeof chipEl.getBoundingClientRect === 'function' && typeof bar.getBoundingClientRect === 'function') {
+        const chipRect = chipEl.getBoundingClientRect();
+        const barRect = bar.getBoundingClientRect();
+        const popW = popEl.offsetWidth || 360;
+        const rawLeft = chipRect.left - barRect.left;
+        const maxLeft = Math.max(12, barRect.width - popW - 12);
+        popEl.style.left = Math.max(12, Math.min(rawLeft, maxLeft)) + 'px';
+      } else {
+        popEl.style.left = '';
+      }
+    }
+
     function closePopover() {
       if (!ui.popoverOpen) return;
       ui.popoverOpen = false;
@@ -801,30 +848,44 @@
       witnessChip.setAttribute('aria-expanded', 'false');
     }
 
+    function closeFormularyPopover() {
+      if (!ui.formularyPopoverOpen) return;
+      ui.formularyPopoverOpen = false;
+      formularyPopover.hidden = true;
+      formularyChip.setAttribute('aria-expanded', 'false');
+    }
+
     function togglePopover() {
       if (ui.popoverOpen) {
         closePopover();
         return;
       }
+      closeFormularyPopover();
       renderWitnessPopover();
       ui.popoverOpen = true;
       popover.hidden = false;
-      if (typeof win.matchMedia === 'function' && win.matchMedia('(min-width: 56rem)').matches &&
-          typeof witnessChip.getBoundingClientRect === 'function' && typeof bar.getBoundingClientRect === 'function') {
-        const chipRect = witnessChip.getBoundingClientRect();
-        const barRect = bar.getBoundingClientRect();
-        const popW = popover.offsetWidth || 360;
-        const rawLeft = chipRect.left - barRect.left;
-        const maxLeft = Math.max(12, barRect.width - popW - 12);
-        popover.style.left = Math.max(12, Math.min(rawLeft, maxLeft)) + 'px';
-      } else {
-        popover.style.left = '';
-      }
+      positionPopover(popover, witnessChip);
       witnessChip.setAttribute('aria-expanded', 'true');
+      popover.focus({ preventScroll: true });
+    }
+
+    function toggleFormularyPopover() {
+      if (ui.formularyPopoverOpen) {
+        closeFormularyPopover();
+        return;
+      }
+      closePopover();
+      renderFormularyPopover();
+      ui.formularyPopoverOpen = true;
+      formularyPopover.hidden = false;
+      positionPopover(formularyPopover, formularyChip);
+      formularyChip.setAttribute('aria-expanded', 'true');
+      formularyPopover.focus({ preventScroll: true });
     }
 
     doc.addEventListener('click', function () {
       if (ui.popoverOpen) closePopover();
+      if (ui.formularyPopoverOpen) closeFormularyPopover();
     });
 
     doc.addEventListener('keydown', function (event) {
@@ -834,8 +895,201 @@
         event.preventDefault();
         closePopover();
         witnessChip.focus({ preventScroll: true });
+      } else if (ui.formularyPopoverOpen) {
+        event.preventDefault();
+        closeFormularyPopover();
+        formularyChip.focus({ preventScroll: true });
       }
     });
+
+    /* ------------------------------------------------------------------
+     * Render Formulary & Mass Form Cards (shared by Popover & Inspector)
+     * ------------------------------------------------------------------ */
+    function buildFormularyGroups(readingOptions, closeOnPick) {
+      const wrap = doc.createElement('div');
+      wrap.className = 'ws-formulary-groups';
+      const branches = (readingOptions && readingOptions.branches) || [];
+      branches.forEach(function (branch) {
+        const group = doc.createElement('div');
+        group.className = 'ws-formulary-group';
+        if (branch.territory) group.dataset.territorialBranch = branch.territory;
+        if (branch.territoryLabel) {
+          const head = doc.createElement('p');
+          head.className = 'ws-pop-group-label';
+          head.textContent = branch.territoryLabel;
+          group.appendChild(head);
+        }
+        const both = branch.forms.length > 1 && branch.readable.length > 1;
+        function activateReading(massKey, formId) {
+          if (closeOnPick) closeFormularyPopover();
+          if (typeof branch.select === 'function') {
+            branch.select(massKey, formId);
+          } else if (formId) {
+            navigateWithHash({ form: formId }, ['location', 'translation-witness', '_candidate-translation-witness']);
+          }
+        }
+        if (branch.forms.length > 1) {
+          if (both || readingOptions.multiple) {
+            const sub = doc.createElement('p');
+            sub.className = 'ws-pop-sublabel';
+            sub.textContent = 'Forms of this Mass';
+            group.appendChild(sub);
+          }
+          const list = doc.createElement('div');
+          list.className = 'ws-witness-cards';
+          list.setAttribute('role', 'group');
+          list.setAttribute('aria-label', branch.territoryLabel ? branch.territoryLabel + ' · Forms of this Mass' : 'Forms of this Mass');
+          branch.forms.forEach(function (form) {
+            const card = doc.createElement(form.active ? 'div' : 'button');
+            card.className = 'ws-witness-card' + (form.active ? ' is-current' : '');
+            card.dataset.form = form.id;
+            card.dataset.mass = branch.massKey;
+            if (branch.territory) card.dataset.territorialBranch = branch.territory;
+            if (form.active) {
+              card.setAttribute('aria-current', 'true');
+            } else {
+              card.type = 'button';
+              card.addEventListener('click', function () {
+                activateReading(branch.massKey, form.id);
+              });
+            }
+            const top = doc.createElement('span');
+            top.className = 'ws-wc-top';
+            const titleNode = doc.createElement('span');
+            titleNode.className = 'ws-wc-title';
+            titleNode.textContent = form.label;
+            top.appendChild(titleNode);
+            if (form.active) {
+              const check = doc.createElement('span');
+              check.className = 'ws-wc-check';
+              check.setAttribute('aria-hidden', 'true');
+              check.textContent = '✓';
+              top.appendChild(check);
+            }
+            card.appendChild(top);
+            if (form.original || form.active) {
+              const meta = doc.createElement('span');
+              meta.className = 'ws-wc-meta';
+              if (form.original) {
+                const orig = doc.createElement('span');
+                orig.className = 'ws-wc-original';
+                orig.lang = 'la';
+                orig.textContent = form.original;
+                meta.appendChild(orig);
+              }
+              if (form.active) {
+                const badge = doc.createElement('span');
+                badge.textContent = form.original ? '· Reading' : 'Reading';
+                meta.appendChild(badge);
+              }
+              card.appendChild(meta);
+            }
+            list.appendChild(card);
+          });
+          group.appendChild(list);
+        }
+        if (branch.readable.length > 1) {
+          if (both || readingOptions.multiple) {
+            const sub = doc.createElement('p');
+            sub.className = 'ws-pop-sublabel';
+            sub.textContent = 'Formularies for this date';
+            group.appendChild(sub);
+          }
+          const list = doc.createElement('div');
+          list.className = 'ws-witness-cards';
+          list.setAttribute('role', 'group');
+          list.setAttribute('aria-label', branch.territoryLabel ? branch.territoryLabel + ' · Formularies for this date' : 'Formularies for this date');
+          branch.readable.forEach(function (entry) {
+            const card = doc.createElement(entry.active ? 'div' : 'button');
+            card.className = 'ws-witness-card' + (entry.active ? ' is-current' : '');
+            card.dataset.mass = entry.key;
+            if (branch.territory) card.dataset.territorialBranch = branch.territory;
+            if (entry.active) {
+              card.setAttribute('aria-current', 'true');
+            } else {
+              card.type = 'button';
+              card.addEventListener('click', function () {
+                activateReading(entry.key, null);
+              });
+            }
+            const top = doc.createElement('span');
+            top.className = 'ws-wc-top';
+            const titleNode = doc.createElement('span');
+            titleNode.className = 'ws-wc-title';
+            titleNode.textContent = entry.label;
+            top.appendChild(titleNode);
+            if (entry.active) {
+              const check = doc.createElement('span');
+              check.className = 'ws-wc-check';
+              check.setAttribute('aria-hidden', 'true');
+              check.textContent = '✓';
+              top.appendChild(check);
+            }
+            card.appendChild(top);
+            const bits = [entry.standing, entry.active ? 'Reading' : ''].filter(Boolean);
+            if (bits.length) {
+              const meta = doc.createElement('span');
+              meta.className = 'ws-wc-meta';
+              meta.textContent = bits.join(' · ');
+              card.appendChild(meta);
+            }
+            list.appendChild(card);
+          });
+          group.appendChild(list);
+        }
+        if (branch.canReturnToDay) {
+          const backBtn = doc.createElement('button');
+          backBtn.type = 'button';
+          backBtn.className = 'ws-pop-action';
+          backBtn.style.marginTop = '0.45rem';
+          backBtn.textContent = 'Return to the calendar day';
+          backBtn.addEventListener('click', function () {
+            activateReading(null, null);
+          });
+          group.appendChild(backBtn);
+        }
+        wrap.appendChild(group);
+      });
+      return wrap;
+    }
+
+    function renderFormularyPopover() {
+      const snap = currentSnapshot();
+      formularyPopover.replaceChildren();
+      if (!snap || !snap.readingOptions || !snap.readingOptions.hasOptions) return;
+      const opts = snap.readingOptions;
+      const onlyForms = !opts.multiple && opts.branches.length === 1 &&
+        opts.branches[0].forms.length > 1 && opts.branches[0].readable.length < 2;
+      const onlyReadable = !opts.multiple && opts.branches.length === 1 &&
+        opts.branches[0].readable.length > 1 && opts.branches[0].forms.length < 2;
+      const head = doc.createElement('div');
+      head.className = 'ws-pop-head';
+      const h = doc.createElement('h3');
+      h.className = 'ws-pop-title';
+      h.textContent = onlyForms ? 'Forms of this Mass'
+        : (onlyReadable ? 'Formularies for this date' : 'Formularies & Mass forms');
+      const sub = doc.createElement('p');
+      sub.className = 'ws-pop-sub';
+      sub.textContent = snap.date ? compactDateLabel(snap.date) : (snap.mass && snap.mass.name || '');
+      head.append(h, sub);
+      formularyPopover.appendChild(head);
+
+      formularyPopover.appendChild(buildFormularyGroups(opts, true));
+
+      const actions = doc.createElement('div');
+      actions.className = 'ws-pop-actions';
+      const moreBtn = doc.createElement('button');
+      moreBtn.type = 'button';
+      moreBtn.className = 'ws-pop-action';
+      moreBtn.textContent = entrance === 'day' ? 'All date & edition settings…' : 'Browse & edition settings…';
+      moreBtn.addEventListener('click', function () {
+        closeFormularyPopover();
+        const trigger = shell.querySelector('[data-reader-action="' + (entrance === 'day' ? 'date' : 'browse') + '"]');
+        if (trigger) trigger.click();
+      });
+      actions.appendChild(moreBtn);
+      formularyPopover.appendChild(actions);
+    }
 
     /* ------------------------------------------------------------------
      * Render Witness Cards (shared by Popover & Inspector Edition tab)
@@ -848,6 +1102,7 @@
         const card = doc.createElement('button');
         card.type = 'button';
         card.className = 'ws-witness-card';
+        card.dataset.translationWitness = item.id;
         card.setAttribute('aria-pressed', String(Boolean(item.active)));
         card.title = item.title || item.fullLabel || item.id;
 
@@ -1157,6 +1412,7 @@
       const langCode = state.languages && state.languages.orations || 'la';
       addKv(dl, 'Orations', langCode === 'la' ? 'Latin (original)' : (langCode === 'en' ? 'English' : langCode));
       if (snap.mass && snap.mass.name) addKv(dl, 'Formulary', snap.mass.name);
+      if (snap.formLabel) addKv(dl, 'Mass form', snap.formLabel);
       sec1.appendChild(dl);
 
       const openBtn = doc.createElement('button');
@@ -1170,6 +1426,18 @@
       });
       sec1.appendChild(openBtn);
       inspectorBody.appendChild(sec1);
+
+      if (snap.readingOptions && snap.readingOptions.hasOptions) {
+        const opts = snap.readingOptions;
+        const onlyForms = !opts.multiple && opts.branches.length === 1 &&
+          opts.branches[0].forms.length > 1 && opts.branches[0].readable.length < 2;
+        const onlyReadable = !opts.multiple && opts.branches.length === 1 &&
+          opts.branches[0].readable.length > 1 && opts.branches[0].forms.length < 2;
+        const secForms = makeSection(onlyForms ? 'Mass form'
+          : (onlyReadable ? 'Formularies for this date' : 'Formularies & Mass forms'));
+        secForms.appendChild(buildFormularyGroups(opts, false));
+        inspectorBody.appendChild(secForms);
+      }
 
       const witnessSet = langCode !== 'la' ? snap.witnesses : snap.englishWitnesses;
       if (witnessSet && witnessSet.choices && witnessSet.choices.length) {
@@ -1580,6 +1848,50 @@
           : 'Browse formularies';
       }
 
+      // Sync Formularies & Mass Forms Config Chip
+      const ro = snap && snap.readingOptions;
+      if (ro && ro.hasOptions && snap.outcome !== 'loading' && snap.outcome !== 'invalid' && snap.outcome !== 'browse') {
+        formularyChip.replaceChildren();
+        const nameSpan = doc.createElement('span');
+        nameSpan.className = 'ws-formulary-name';
+        let countText = '';
+        if (ro.multiple) {
+          nameSpan.textContent = 'Formularies & forms';
+          const total = ro.branches.reduce(function (sum, b) {
+            return sum + (b.forms.length > 1 ? b.forms.length : 0) + (b.readable.length > 1 ? b.readable.length : 0);
+          }, 0);
+          if (total) countText = String(total);
+        } else {
+          const only = ro.branches[0];
+          if (only.forms.length > 1 && only.formLabel) {
+            nameSpan.textContent = only.formLabel;
+            countText = only.readable.length > 1
+              ? (only.forms.length + '·' + only.readable.length)
+              : String(only.forms.length);
+          } else {
+            nameSpan.textContent = 'Formulary';
+            countText = String(only.readable.length);
+          }
+        }
+        formularyChip.appendChild(nameSpan);
+        if (countText) {
+          const badge = doc.createElement('span');
+          badge.className = 'ws-witness-ratio';
+          badge.textContent = countText;
+          formularyChip.appendChild(badge);
+        }
+        const caret = doc.createElement('span');
+        caret.className = 'ws-caret';
+        caret.setAttribute('aria-hidden', 'true');
+        caret.textContent = '▾';
+        formularyChip.appendChild(caret);
+        formularyChip.title = 'Choose formulary or Mass form';
+        formularyChip.hidden = false;
+      } else {
+        formularyChip.hidden = true;
+        closeFormularyPopover();
+      }
+
       // Sync Persistent Active Witness Chip (NEVER disappears after picking a witness!)
       if (snap && snap.state && snap.outcome !== 'loading' && snap.outcome !== 'invalid' && snap.outcome !== 'browse') {
         const edId = snap.state.edition && snap.state.edition.id;
@@ -1669,6 +1981,7 @@
         syncContentsWing();
         if (ui.inspectorOpen) renderInspector();
         if (ui.popoverOpen) renderWitnessPopover();
+        if (ui.formularyPopoverOpen) renderFormularyPopover();
         if (typeof win.requestAnimationFrame === 'function') {
           win.requestAnimationFrame(function () {
             if (ui.inspectorOpen) renderInspector();
@@ -1690,6 +2003,7 @@
     win.addEventListener('triptych:workspace-sync', syncWorkspace);
     win.addEventListener('hashchange', function () {
       closePopover();
+      closeFormularyPopover();
       if (typeof win.requestAnimationFrame === 'function') win.requestAnimationFrame(syncWorkspace);
       else syncWorkspace();
     });

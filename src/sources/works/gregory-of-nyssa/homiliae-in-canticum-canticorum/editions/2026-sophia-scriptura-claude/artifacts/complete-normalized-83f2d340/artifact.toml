@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.gregory-of-nyssa.homiliae-in-canticum-canticorum.2026-sophia-scriptura-claude.complete-normalized-83f2d340"
+edition_id = "edition.gregory-of-nyssa.homiliae-in-canticum-canticorum.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its English translations by Claude (Anthropic), notes, and data to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/gregory-nyssa-canticum/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/gregory-nyssa-canticum/read/"
+provenance = "Complete 16-unit published English expression of Gregory of Nyssa's Homilies on the Song of Songs from Sophia Scriptura text.json. Preserves published paragraph breaks as one UTF-8 LF-terminated line per paragraph without altering words or punctuation."
+retrieved = "2026-12-06"
+sha256 = "83f2d340a8fff9b4e0081088dc4586c7bf8edba048f2916873d14204dda3f590"
+byte_size = 507499
+path = "src/sources/works/gregory-of-nyssa/homiliae-in-canticum-canticorum/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-83f2d340/source.txt"
+derived_from = "artifact.gregory-of-nyssa.homiliae-in-canticum-canticorum.2026-sophia-scriptura-claude.complete-english-json-2b9d5020"
+transformation = "Extract the English 't' field for all 16 units (0–15) in canonical order from the tracked raw English JSON artifact, split on blank-line paragraph breaks, and normalize internal whitespace within each paragraph to one UTF-8 LF-terminated line without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

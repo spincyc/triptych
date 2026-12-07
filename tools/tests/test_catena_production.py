@@ -495,14 +495,24 @@ GEN36_LEADS = len(GEN36_SPINE["leads"])
 GEN42_SPINE = _catena_spine("structure/catena/01-gen/042.json")
 GEN42_TOTAL = len(GEN42_SPINE["fragments"])
 
-VOICE_EMPTY_PATH = "structure/catena/05-deut/018.json"
-VOICE_EMPTY_HASH = "#book=Deut&chapter=18&bible=douay-rheims&voice=translation:en"
+VOICE_EMPTY_PATH = "structure/catena/22-prov/023.json"
+VOICE_EMPTY_LABEL = "Proverbs 23"
+VOICE_EMPTY_HASH = "#book=Prov&chapter=23&bible=douay-rheims&voice=translation:en"
 VOICE_EMPTY_SPINE = _catena_spine(VOICE_EMPTY_PATH)
 VOICE_EMPTY_TOTAL = len(VOICE_EMPTY_SPINE["fragments"])
 VOICE_EMPTY_LEADS = len(VOICE_EMPTY_SPINE["leads"])
+VOICE_EMPTY_HELD = (
+    f"{VOICE_EMPTY_TOTAL} fragment held"
+    if VOICE_EMPTY_TOTAL == 1 else f"{VOICE_EMPTY_TOTAL} fragments held"
+)
+VOICE_EMPTY_HERE = (
+    f"{VOICE_EMPTY_TOTAL} fragment is held here"
+    if VOICE_EMPTY_TOTAL == 1 else f"{VOICE_EMPTY_TOTAL} fragments are held here"
+)
+VOICE_EMPTY_PRONOUN = "it" if VOICE_EMPTY_TOTAL == 1 else "them"
 
-ACQUISITION_ONLY_PATH = "structure/catena/09-kings-1/026.json"
-ACQUISITION_ONLY_HASH = "#book=1Kings&chapter=26&bible=douay-rheims"
+ACQUISITION_ONLY_PATH = "structure/catena/26-ecclus/035.json"
+ACQUISITION_ONLY_HASH = "#book=Ecclus&chapter=35&bible=douay-rheims"
 ACQUISITION_ONLY_LEADS = len(_catena_spine(ACQUISITION_ONLY_PATH)["leads"])
 
 # THE TWO TERMINAL SENTENCES, AND THEY ARE DIFFERENT CLAIMS. V10, the V9
@@ -1635,7 +1645,7 @@ SCENARIOS = [
                 "label": "unsupported"},
                {"do": "hash", "value": GEN1 + "&voice=translation:en",
                 "label": "supported-again"}]},
-    # Deuteronomy 18 holds original-Latin fragments only, with no English
+    # Proverbs 23 holds original-Latin commentary only, with no English
     # translation: the selected-empty-voice chapter finding 8 demands be told truthfully.
     {"name": "voice-empty-chapter", "hash": VOICE_EMPTY_HASH},
     {"name": "numbering-refusal", "hash": "#book=Ps&chapter=13&bible=king-james-version"},
@@ -3769,13 +3779,13 @@ class VoiceCountTruthTest(ReplayTest):
         page = self.page("voice-empty-chapter")
         self.assertEqual(
             page["tallyText"],
-            f"{VOICE_EMPTY_TOTAL} fragments held · none in English translation"
+            f"{VOICE_EMPTY_HELD} · none in English translation"
             f" · {VOICE_EMPTY_LEADS} lead entries on the acquisition list")
         self.assertNotIn("Nothing", page["tallyText"])
-        self.assertIn(f"{VOICE_EMPTY_TOTAL} fragments held, none in English translation",
+        self.assertIn(f"{VOICE_EMPTY_HELD}, none in English translation",
                       page["statusText"])
         self.assertTrue(any(
-            f"{VOICE_EMPTY_TOTAL} fragments are held here, in the author’s own language" in one
+            f"{VOICE_EMPTY_HERE}, in the author’s own language" in one
             for one in page["asideNotes"]))
 
     def test_a_voice_showing_a_subset_is_a_second_clause(self):
@@ -5273,14 +5283,14 @@ class BlockedVoiceClaimTest(ReplayTest):
                           "English translation"])
         self.assertEqual(page["asideNotes"][0],
                          f"No renderable commentary on this chapter is held in English "
-                         f"translation. {VOICE_EMPTY_TOTAL} fragments are held here, in the author’s own "
-                         "language; choose “Everything held” to see them.")
+                         f"translation. {VOICE_EMPTY_HERE}, in the author’s own "
+                         f"language; choose “Everything held” to see {VOICE_EMPTY_PRONOUN}.")
         self.assertEqual(page["tallyText"],
-                         f"{VOICE_EMPTY_TOTAL} fragments held · 1 work held, not renderable yet"
+                         f"{VOICE_EMPTY_HELD} · 1 work held, not renderable yet"
                          f" · {VOICE_EMPTY_LEADS} lead entries on the acquisition list")
         self.assertNotIn("none in", page["tallyText"])
         self.assertEqual(page["statusText"],
-                         f"Deuteronomy 18, Douay-Rheims (Challoner), {VOICE_EMPTY_TOTAL} fragments held, "
+                         f"{VOICE_EMPTY_LABEL}, Douay-Rheims (Challoner), {VOICE_EMPTY_HELD}, "
                          f"1 work held, not renderable yet, {VOICE_EMPTY_LEADS} lead entries on the "
                          "acquisition list.")
 
@@ -5293,8 +5303,8 @@ class BlockedVoiceClaimTest(ReplayTest):
         self.assertIn("none in English translation", page["tallyText"])
         self.assertEqual(page["asideNotes"][0],
                          f"No commentary on this chapter is held in English "
-                         f"translation. {VOICE_EMPTY_TOTAL} fragments are held here, in the author’s own "
-                         "language; choose “Everything held” to see them.")
+                         f"translation. {VOICE_EMPTY_HERE}, in the author’s own "
+                         f"language; choose “Everything held” to see {VOICE_EMPTY_PRONOUN}.")
 
 
 class MalformedRecordRenderingTest(ReplayTest):

@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.jerome.commentarii-in-sophoniam.2026-sophia-scriptura-pl25-latin.complete-normalized-aa4d4bd1"
+edition_id = "edition.jerome.commentarii-in-sophoniam.2026-sophia-scriptura-pl25-latin"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Printed Latin edition in J.-P. Migne, ed., Patrologiae cursus completus, series Latina, vol. 25 (Paris, 1844–1864), PL 25:1399–1454b, is in the public domain in the United States. The digitized Latin text (University of Leipzig / Open Greek and Latin PL digital corpus, delivered through Sophia Scriptura) is licensed under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0). https://creativecommons.org/licenses/by-sa/4.0/ https://sophiascriptura.com/fathers/jerome-commentarii-sophoniam/"
+rights_jurisdiction = "United States"
+license = "CC-BY-SA-4.0"
+source_url = "https://sophiascriptura.com/fathers/jerome-commentarii-sophoniam/read/"
+provenance = "Complete 22-unit published expression of Commentariorum in Sophoniam prophetam liber unus (PL 25:1399–1454b) extracted from the tracked raw language-specific JSON artifact, one paragraph per UTF-8 physical line without added modern headings or notes."
+retrieved = "2026-12-06"
+sha256 = "aa4d4bd1601d59aeb132cbdb00470ca05ef88de60bc3c0a5f3ae979cc4ff1310"
+byte_size = 128749
+path = "src/sources/works/jerome/commentarii-in-sophoniam/editions/2026-sophia-scriptura-pl25-latin/artifacts/complete-normalized-aa4d4bd1/source.txt"
+derived_from = "artifact.jerome.commentarii-in-sophoniam.2026-sophia-scriptura-pl25-latin.complete-latin-json-16f1a160"
+transformation = "Extract the Latin 'o' field for all 22 units in canonical work order (0–3.19) from the tracked raw Latin JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated physical line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

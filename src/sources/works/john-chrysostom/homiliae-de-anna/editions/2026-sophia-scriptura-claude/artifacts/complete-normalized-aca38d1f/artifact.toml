@@ -1,0 +1,21 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.john-chrysostom.homiliae-de-anna.2026-sophia-scriptura-claude.complete-normalized-aca38d1f"
+edition_id = "edition.john-chrysostom.homiliae-de-anna.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+source_url = "https://sophiascriptura.com/fathers/chrysostom-hom-anna/read/"
+retrieved = "2026-12-06"
+sha256 = "aca38d1f9e37d5bde2b989699b039e9405b0007a8abc6dd0ce65ae469ee4ea23"
+byte_size = 125413
+path = "src/sources/works/john-chrysostom/homiliae-de-anna/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-aca38d1f/source.txt"
+encoding = "utf-8"
+indexable = true
+derived_from = "artifact.john-chrysostom.homiliae-de-anna.2026-sophia-scriptura-claude.bilingual-read-html-43176c05"
+transformation = "Extract div.row English text strictly from div.text.english, normalize internal whitespace to one UTF-8 LF-delimited line per unit, and verify 100% parity against text.json."
+rights_status = "licensed"
+rights_jurisdiction = "International"
+rights_basis = "Sophia Scriptura credits Claude (claude-opus-5-5, 2026-09-27) and dedicates the English translation to the public domain under CC0 1.0. https://sophiascriptura.com/fathers/chrysostom-hom-anna/ https://creativecommons.org/publicdomain/zero/1.0/"
+license = "CC0-1.0"
+provenance = "Complete 27-unit English translation of Homiliae de Anna by Claude (Anthropic), published by Sophia Scriptura under CC0 1.0."

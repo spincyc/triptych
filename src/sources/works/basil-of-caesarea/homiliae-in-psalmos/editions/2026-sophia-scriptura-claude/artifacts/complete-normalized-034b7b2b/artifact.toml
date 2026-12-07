@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.basil-of-caesarea.homiliae-in-psalmos.2026-sophia-scriptura-claude.complete-normalized-034b7b2b"
+edition_id = "edition.basil-of-caesarea.homiliae-in-psalmos.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its English translation by Claude (Anthropic), notes, and data to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/basil-homiliae-psalmos/"
+rights_jurisdiction = "International"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/basil-homiliae-psalmos/read/"
+provenance = "Complete 77-unit English expression of Basil of Caesarea's Homilies on the Psalms (PG 29 cols. 209–494) in exact numerical order, preserving published paragraph breaks as individual UTF-8 lines."
+retrieved = "2026-12-06"
+sha256 = "034b7b2b0782cddad7a923bf1f2791322031ec41e8e1304b3271fd9e62e03303"
+byte_size = 339499
+path = "src/sources/works/basil-of-caesarea/homiliae-in-psalmos/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-034b7b2b/source.txt"
+derived_from = "artifact.basil-of-caesarea.homiliae-in-psalmos.2026-sophia-scriptura-claude.complete-english-json-9c3b8010"
+transformation = "Extract the English 't' field for all 77 units in exact numerical (psalm, section) order from the tracked raw English JSON artifact, split on blank-line paragraph boundaries, and normalize internal whitespace to one UTF-8 LF-terminated line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

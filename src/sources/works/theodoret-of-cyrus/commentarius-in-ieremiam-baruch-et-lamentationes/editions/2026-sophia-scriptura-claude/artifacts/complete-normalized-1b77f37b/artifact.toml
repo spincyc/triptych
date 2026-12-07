@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.theodoret-of-cyrus.commentarius-in-ieremiam-baruch-et-lamentationes.2026-sophia-scriptura-claude.complete-normalized-1b77f37b"
+edition_id = "edition.theodoret-of-cyrus.commentarius-in-ieremiam-baruch-et-lamentationes.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its data, notes, Greek transcription presentation, and Claude English translation to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). The underlying Greek text and J.-P. Migne, Patrologia Graeca 81 (Paris, 1864), are in the public domain in the United States. https://sophiascriptura.com/fathers/theodoret-interpretatio-ieremiam/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/theodoret-interpretatio-ieremiam/read/"
+provenance = "Complete 406-unit published expression covering the Hypothesis (0.1), Jeremiah 1–52 (1.1–52.1, 327 units), Baruch 1–5 (101.1–105.3, 38 units), and Lamentations 1–4 (201.1–204.21, 40 units), extracted from the downloaded Sophia Scriptura text.json and verified in key inventory and order against index.html. One physical UTF-8 line per unit without added modern headings or notes."
+retrieved = "2026-12-06"
+sha256 = "1b77f37b7b8ab2b0e42efb773511d38d483112faf5439b7c6ad52196733dd950"
+byte_size = 323451
+path = "src/sources/works/theodoret-of-cyrus/commentarius-in-ieremiam-baruch-et-lamentationes/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-1b77f37b/source.txt"
+derived_from = "artifact.theodoret-of-cyrus.commentarius-in-ieremiam-baruch-et-lamentationes.2026-sophia-scriptura-claude.complete-english-json-c942ad83"
+transformation = "Extract the English 't' field for all 406 units in canonical order (0.1; 1.1–52.1; 101.1–105.3; 201.1–204.21) from the tracked raw English JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated line per unit without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

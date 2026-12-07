@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.origen.homiliae-in-numeros.2026-sophia-scriptura-claude.complete-normalized-548814b9"
+edition_id = "edition.origen.homiliae-in-numeros.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its Claude English translation, notes, and data to the public domain under CC0 1.0. The underlying Latin of Rufinus in Migne PG 12 (1862) is public domain in the United States. https://sophiascriptura.com/fathers/origen-homiliae-numeros/ https://creativecommons.org/publicdomain/zero/1.0/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+provenance = "Complete normalized English text of all 146 sections (Rufinus's prologue 0.1 and Homilies 1–28, sections 1.1–28.4), one physical line per section paragraph in canonical Baehrens order, preserving Sophia Scriptura's published wording."
+retrieved = "2026-12-06"
+sha256 = "548814b9d0527dd72bcb73da9aa6d655f5d4cf4c5db2deda228b9ff527caaee9"
+byte_size = 628670
+path = "src/sources/works/origen/homiliae-in-numeros/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-548814b9/source.txt"
+indexable = true
+encoding = "utf-8"
+source_url = "https://sophiascriptura.com/fathers/origen-homiliae-numeros/read/"
+derived_from = "artifact.origen.homiliae-in-numeros.2026-sophia-scriptura-claude.source-json-e76cfdd1"
+transformation = "Extract the English text of each of the 146 units from source.json in canonical homily.section order (0.1, 1.1–28.4), normalize internal whitespace to single ASCII spaces without altering words, and emit one LF-terminated physical line per paragraph."

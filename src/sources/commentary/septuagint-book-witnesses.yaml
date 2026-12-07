@@ -1,12 +1,3 @@
-# Book- and edition-specific guides to Catholic and ancient Christian exegesis.
-# Each link describes the text or edition actually checked. A witness is a
-# bibliographic reference. Admission of a commentary body to the Catena is
-# recorded only in fragment-loci.yaml. The book-level harvest is a register
-# of leads. Both registers join on the canonical token. A held_example points
-# to one admitted passage; the complete list includes additional_extents.
-# Native keys identify members of edition.swete.old-testament-in-greek.first1kgreek-tei-ed91552c.
-# A native_chapter limits a witness to the named constituent of that member.
-# A reception parallel alone establishes neither Swete's readings nor a verse map.
 schema: 1
 fragment_register: src/sources/commentary/fragment-loci.yaml
 harvest_register: src/sources/commentary/book-commentary-audit.yaml
@@ -89,12 +80,11 @@ witnesses:
       transcription.
     tradition: Haimo explains Gad by a Greek word for fortune. The lexical comparison is documented from the Paris printing
       and Swete’s Greek running text. A second gloss on Genesis 33:10 contrasts the Greek noun with and without the article.
-      Swete I, p. 63 reads πρόσωπον θεοῦ. The opening chapters also compare Eden, Cain and Abel, Noah, the ark and the
-      descendants of Noah with the Greek tradition, and identify the land of Job. Glosses in Genesis 13–28 compare twelve
-      passages in Greek Genesis and one each in Exodus, Deuteronomy and Habakkuk. The concordance records the readings
-      of the running text and variant apparatus separately. The ending compares Jacob, Joseph and their families with the
-      Greek text at ten edition-native Genesis addresses. The source concordance records four other versional comparisons
-      separately.
+      Swete I, p. 63 reads πρόσωπον θεοῦ. The opening chapters also compare Eden, Cain and Abel, Noah, the ark and the descendants
+      of Noah with the Greek tradition, and identify the land of Job. Glosses in Genesis 13–28 compare twelve passages in
+      Greek Genesis and one each in Exodus, Deuteronomy and Habakkuk. The concordance records the readings of the running
+      text and variant apparatus separately. The ending compares Jacob, Joseph and their families with the Greek text at
+      ten edition-native Genesis addresses. The source concordance records four other versional comparisons separately.
   gregory-apologia-migne-greek:
     author: Gregory of Nyssa
     title: Apologia in Hexaemeron
@@ -106,8 +96,7 @@ witnesses:
     url: https://www.mignereadingroom.org/PG/44/mt/migne_62/
     rights: Historical Greek of PG 44, 1858, public domain in the United States.
     tradition: The main Greek wording in Genesis 1:2 and the added plural fulfilment in 1:9 are directly interpreted, as
-      are the names of the priestly vestment in Exodus 28:26. Aquila, Symmachus and Theodotion are treated as distinct
-      translators.
+      are the names of the priestly vestment in Exodus 28:26. Aquila, Symmachus and Theodotion are treated as distinct translators.
   theodoret-octateuch-sophia-greek:
     author: Theodoret of Cyrus
     title: Quaestiones in Octateuchum
@@ -169,8 +158,8 @@ witnesses:
     artifact_id: artifact.bede.in-principium-genesis.2024-historical-christian-faith-chatgpt.lemma-text-ea70b18c
     language: en
     url: https://github.com/HistoricalChristianFaith/Writings-Database/blob/d02d8dd426aaa9cee31fb4db113c0900a4986575/Bede/Commentary%20on%20Genesis.html
-    rights: Historical Christian Faith declares all works in its Writings-Database public domain. This is its own 2024
-      ChatGPT translation of Bede, identified by the first published byline. https://github.com/HistoricalChristianFaith/Writings-Database/blob/6b755a2d17e0a935177b4291bc69d7e9a895e334/README.md
+    rights: Historical Christian Faith declares all works in its Writings-Database public domain. This is its own 2024 ChatGPT
+      translation of Bede, identified by the first published byline. https://github.com/HistoricalChristianFaith/Writings-Database/blob/6b755a2d17e0a935177b4291bc69d7e9a895e334/README.md
     tradition: Bede’s Latin commentary compares Hebrew, older Latin and the Seventy. The Greek links identify particular
       readings checked in Swete.
   basil-hexaemeron-greek:
@@ -258,8 +247,8 @@ witnesses:
     artifact_id: artifact.augustine.de-genesi-ad-litteram.zycha-csel-28-1-leipzig-2014.print-checked-chapters-3a3c339a
     language: la
     url: https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0040/stoa042a/stoa0040.stoa042a.opp-lat1.xml
-    rights: University of Leipzig, with OCR, correction and encoding by Jouve, 2014. Based on Joseph Zycha’s 1894 CSEL
-      28.1. The TEI license is CC BY-SA 4.0. https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0040/stoa042a/stoa0040.stoa042a.opp-lat1.xml
+    rights: University of Leipzig, with OCR, correction and encoding by Jouve, 2014. Based on Joseph Zycha’s 1894 CSEL 28.1.
+      The TEI license is CC BY-SA 4.0. https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0040/stoa042a/stoa0040.stoa042a.opp-lat1.xml
       https://creativecommons.org/licenses/by-sa/4.0/
     tradition: Augustine expressly compares Greek and Latin readings or explains a distinctive Greek clause preserved in
       the Old Latin.
@@ -285,8 +274,8 @@ witnesses:
     artifact_id: artifact.augustine.de-genesi-ad-litteram.2026-wroot-press-bereshit.chapter-excerpts-4b85c8da
     language: en
     url: https://bereshit.wrootpress.com/persons/augustine/
-    rights: Wroot Press licenses these Claude English cards under CC BY 4.0. Each printed approval status is retained.
-      https://bereshit.wrootpress.com/colophon/ https://creativecommons.org/licenses/by/4.0/
+    rights: Wroot Press licenses these Claude English cards under CC BY 4.0. Each printed approval status is retained. https://bereshit.wrootpress.com/colophon/
+      https://creativecommons.org/licenses/by/4.0/
     tradition: Augustine expressly compares Greek and Latin readings or explains a distinctive Greek clause preserved in
       the Old Latin.
   angelomus-genesis-latin:
@@ -298,10 +287,10 @@ witnesses:
     artifact_id: artifact.angelomus-of-luxeuil.commentarius-in-genesim.latin-migne-pl-115.print-checked-latin-851b6154
     language: la
     url: https://archive.org/download/patrologiaecur115mign/patrologiaecur115mign.pdf#page=78
-    rights: Medieval Latin and historical Paris typesettings from 1852 and 1881 are public domain in the United States
-      by publication date. The Toronto facsimile independently supplies the same historical words. https://archive.org/download/patrologiaecur115mign/patrologiaecur115mign.pdf#page=58
-    tradition: Angelomus compares the Latin lemma and named Greek versions, including readings of Cain’s offering, the
-      land of Job and the iron rod.
+    rights: Medieval Latin and historical Paris typesettings from 1852 and 1881 are public domain in the United States by
+      publication date. The Toronto facsimile independently supplies the same historical words. https://archive.org/download/patrologiaecur115mign/patrologiaecur115mign.pdf#page=58
+    tradition: Angelomus compares the Latin lemma and named Greek versions, including readings of Cain’s offering, the land
+      of Job and the iron rod.
   angelomus-genesis-english:
     author: Angelomus of Luxeuil
     title: Commentarius in Genesim
@@ -338,13 +327,13 @@ witnesses:
     artifact_id: artifact.ambrose.de-paradiso.1961-savage.running-text-71ec353c
     language: en
     url: https://archive.org/download/fathersofthechur027571mbp/fathersofthechur027571mbp.pdf
-    rights: This 1961 New York printing is in the public domain in the United States for lack of renewal. The volume’s
-      rights-search-d6a91236 artifact records the independent Stanford and US Copyright Office searches and their controls.
-      https://publicrecords.copyright.gov/detailed-record/voyager_13313939 https://exhibits.stanford.edu/copyrightrenewals
-    tradition: Ambrose interprets the wording of Greek Genesis and Isaiah. Retain the 77 numbered sections of the 1961
-      translation, the ornamental opening and the print readings checked on the page images. Normalize quotation typography,
-      including the electronic comparator’s marked quotations, whitespace, and running section labels. The registered volume
-      preserves the original typography and the translator’s footnotes.
+    rights: This 1961 New York printing is in the public domain in the United States for lack of renewal. The volume’s rights-search-d6a91236
+      artifact records the independent Stanford and US Copyright Office searches and their controls. https://publicrecords.copyright.gov/detailed-record/voyager_13313939
+      https://exhibits.stanford.edu/copyrightrenewals
+    tradition: Ambrose interprets the wording of Greek Genesis and Isaiah. Retain the 77 numbered sections of the 1961 translation,
+      the ornamental opening and the print readings checked on the page images. Normalize quotation typography, including
+      the electronic comparator’s marked quotations, whitespace, and running section labels. The registered volume preserves
+      the original typography and the translator’s footnotes.
   ambrose-paradiso-hcf-chatgpt:
     author: Ambrose of Milan
     title: De paradiso
@@ -405,8 +394,8 @@ witnesses:
       and alignment under CC BY-SA 4.0. The title leaf and the EPUB package both identify the publisher. https://www.sabbatismus.com/en/san-ambrosio-de-milan/de-paradiso/
       https://creativecommons.org/licenses/by-sa/4.0/
     tradition: Ambrose interprets the wording of Greek Genesis and Isaiah. Bilingual publisher EPUB, 16 contents entries.
-      Each line follows one publisher paragraph. Four paragraphs of editorial notice and fifteen chapter arguments are
-      preserved with their own locators.
+      Each line follows one publisher paragraph. Four paragraphs of editorial notice and fifteen chapter arguments are preserved
+      with their own locators.
   ambrose-paradiso-sabbatismus-la:
     author: Ambrose of Milan
     title: De paradiso
@@ -421,8 +410,8 @@ witnesses:
       and alignment under CC BY-SA 4.0. The title leaf and the EPUB package both identify the publisher. https://www.sabbatismus.com/en/san-ambrosio-de-milan/de-paradiso/
       https://creativecommons.org/licenses/by-sa/4.0/
     tradition: Ambrose interprets the wording of Greek Genesis and Isaiah. Bilingual publisher EPUB, 16 contents entries.
-      Each line follows one publisher paragraph. Four paragraphs of editorial notice and fifteen chapter arguments are
-      preserved with their own locators.
+      Each line follows one publisher paragraph. Four paragraphs of editorial notice and fifteen chapter arguments are preserved
+      with their own locators.
   ambrose-paradiso-sophia:
     author: Ambrose of Milan
     title: De paradiso
@@ -484,8 +473,8 @@ witnesses:
     artifact_id: artifact.rufinus-of-aquileia.de-benedictionibus-patriarcharum.2026-sophia-scriptura-claude.numbered-text-8084061a
     language: en
     url: https://sophiascriptura.com/fathers/rufinus-benedictiones-patriarcharum/
-    rights: All three bilingual pages credit Claude (claude-opus-5-5), an Anthropic model, and dedicate the English to
-      the public domain under CC0. The Latin has its separate license. https://sophiascriptura.com/fathers/rufinus-benedictiones-patriarcharum/
+    rights: All three bilingual pages credit Claude (claude-opus-5-5), an Anthropic model, and dedicate the English to the
+      public domain under CC0. The Latin has its separate license. https://sophiascriptura.com/fathers/rufinus-benedictiones-patriarcharum/
       https://sophiascriptura.com/about/
     tradition: English of the Latin treatment of Genesis 49:11, distinguishing the tendril from haircloth.
   rufinus-benedictionibus-fremantle:
@@ -810,8 +799,8 @@ witnesses:
     artifact_id: artifact.augustine.quaestiones-in-heptateuchum.2026-sophia-scriptura-claude.four-english-questions-2ad11448
     author: Augustine of Hippo
     title: Questions on the Heptateuch (four questions)
-    edition: Sophia Scriptura (2026 site snapshot), English translated from Zycha, CSEL 28.2, by Claude (Anthropic AI
-      model, claude-opus-5-5).
+    edition: Sophia Scriptura (2026 site snapshot), English translated from Zycha, CSEL 28.2, by Claude (Anthropic AI model,
+      claude-opus-5-5).
     language: en
     url: https://sophiascriptura.com/fathers/augustine-quaestiones-heptateuchum/
     rights: The publisher dedicates this English translation to the public domain under CC0 1.0.
@@ -958,8 +947,7 @@ witnesses:
     edition: Joseph Zycha, CSEL 28.1 (1894); University of Leipzig digital edition, 2014.
     language: la
     url: https://archive.org/details/corpusscriptoru10wiengoog/page/n533/mode/1up
-    rights: The 1894 printing is in the US public domain. The Leipzig TEI and the collated reading carry CC BY-SA
-      4.0.
+    rights: The 1894 printing is in the US public domain. The Leipzig TEI and the collated reading carry CC BY-SA 4.0.
     tradition: Augustine compares the diction of Genesis in Greek and Latin biblical witnesses.
   augustine-locutiones-ex:
     work_id: work.augustine.locutiones-in-heptateuchum
@@ -970,8 +958,7 @@ witnesses:
     edition: Joseph Zycha, CSEL 28.1 (1894); University of Leipzig digital edition, 2014.
     language: la
     url: https://archive.org/details/corpusscriptoru10wiengoog/page/n567/mode/1up
-    rights: The 1894 printing is in the US public domain. The Leipzig TEI and the collated reading carry CC BY-SA
-      4.0.
+    rights: The 1894 printing is in the US public domain. The Leipzig TEI and the collated reading carry CC BY-SA 4.0.
     tradition: Augustine compares the diction of Exodus in Greek and Latin biblical witnesses.
   augustine-locutiones-lev:
     work_id: work.augustine.locutiones-in-heptateuchum
@@ -982,8 +969,7 @@ witnesses:
     edition: Joseph Zycha, CSEL 28.1 (1894); University of Leipzig digital edition, 2014.
     language: la
     url: https://archive.org/details/corpusscriptoru10wiengoog/page/n596/mode/1up
-    rights: The 1894 printing is in the US public domain. The Leipzig TEI and the collated reading carry CC BY-SA
-      4.0.
+    rights: The 1894 printing is in the US public domain. The Leipzig TEI and the collated reading carry CC BY-SA 4.0.
     tradition: Augustine compares the diction of Leviticus in Greek and Latin biblical witnesses.
   augustine-locutiones-num:
     work_id: work.augustine.locutiones-in-heptateuchum
@@ -994,8 +980,7 @@ witnesses:
     edition: Joseph Zycha, CSEL 28.1 (1894); University of Leipzig digital edition, 2014.
     language: la
     url: https://archive.org/details/corpusscriptoru10wiengoog/page/n608/mode/1up
-    rights: The 1894 printing is in the US public domain. The Leipzig TEI and the collated reading carry CC BY-SA
-      4.0.
+    rights: The 1894 printing is in the US public domain. The Leipzig TEI and the collated reading carry CC BY-SA 4.0.
     tradition: Augustine compares the diction of Numbers in Greek and Latin biblical witnesses.
   augustine-locutiones-deut:
     work_id: work.augustine.locutiones-in-heptateuchum
@@ -1006,8 +991,7 @@ witnesses:
     edition: Joseph Zycha, CSEL 28.1 (1894); University of Leipzig digital edition, 2014.
     language: la
     url: https://archive.org/details/corpusscriptoru10wiengoog/page/n627/mode/1up
-    rights: The 1894 printing is in the US public domain. The Leipzig TEI and the collated reading carry CC BY-SA
-      4.0.
+    rights: The 1894 printing is in the US public domain. The Leipzig TEI and the collated reading carry CC BY-SA 4.0.
     tradition: Augustine compares the diction of Deuteronomy in Greek and Latin biblical witnesses.
   augustine-locutiones-jos:
     work_id: work.augustine.locutiones-in-heptateuchum
@@ -1018,8 +1002,7 @@ witnesses:
     edition: Joseph Zycha, CSEL 28.1 (1894); University of Leipzig digital edition, 2014.
     language: la
     url: https://archive.org/details/corpusscriptoru10wiengoog/page/n639/mode/1up
-    rights: The 1894 printing is in the US public domain. The Leipzig TEI and the collated reading carry CC BY-SA
-      4.0.
+    rights: The 1894 printing is in the US public domain. The Leipzig TEI and the collated reading carry CC BY-SA 4.0.
     tradition: Augustine compares the diction of Joshua in Greek and Latin biblical witnesses.
   augustine-locutiones-judg:
     work_id: work.augustine.locutiones-in-heptateuchum
@@ -1030,8 +1013,7 @@ witnesses:
     edition: Joseph Zycha, CSEL 28.1 (1894); University of Leipzig digital edition, 2014.
     language: la
     url: https://archive.org/details/corpusscriptoru10wiengoog/page/n646/mode/1up
-    rights: The 1894 printing is in the US public domain. The Leipzig TEI and the collated reading carry CC BY-SA
-      4.0.
+    rights: The 1894 printing is in the US public domain. The Leipzig TEI and the collated reading carry CC BY-SA 4.0.
     tradition: Augustine compares the diction of Judges in Greek and Latin biblical witnesses.
   ambrose-ioseph-schenkl:
     work_id: work.ambrose.de-ioseph
@@ -1075,8 +1057,8 @@ witnesses:
     edition: J. A. Giles, ed., The Complete Works of Venerable Bede, vol. VIII (London, 1844), pp. 232–261.
     language: la
     url: https://archive.org/details/CompleteWorksOfVenerableBedeV08/page/n246/mode/1up
-    rights: The original Latin and its 1844 printing are public domain in the United States. The text was checked
-      against the printed pages.
+    rights: The original Latin and its 1844 printing are public domain in the United States. The text was checked against
+      the printed pages.
     tradition: Answers to Nothhelm on the four Vulgate books of Kings, which include both books of Samuel.
   ambrose-ruth-in-luke:
     work_id: work.ambrose.expositio-evangelii-secundum-lucam
@@ -1096,7 +1078,8 @@ witnesses:
     edition: Joseph Zycha, ed., CSEL 28.2 (1895). Leipzig TEI (2014) and the Harvard copy of the print edition.
     language: la
     url: https://archive.org/details/corpusscriptoru31wissgoog
-    rights: The print is public domain in the United States. The Leipzig digital edition and its adaptations carry CC BY-SA 4.0.
+    rights: The print is public domain in the United States. The Leipzig digital edition and its adaptations carry CC BY-SA
+      4.0.
     tradition: Questions on difficult readings of the Heptateuch, often comparing Latin and Greek wording.
   challoner-old-testament-notes:
     work_id: work.richard-challoner.old-testament-annotations
@@ -1104,7 +1087,8 @@ witnesses:
     artifact_id: artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.gutenberg-text-7d10da78
     author: Richard Challoner
     title: Annotations to the Douay Old Testament
-    edition: The Challoner revision in Project Gutenberg eBook 1581, checked against the numbered notes of the American edition.
+    edition: The Challoner revision in Project Gutenberg eBook 1581, checked against the numbered notes of the American
+      edition.
     language: en
     url: https://www.gutenberg.org/ebooks/1581
     rights: Historical English annotations are public domain in the United States.
@@ -1116,13 +1100,12 @@ witnesses:
     language: la
     url: https://gloss-e.irht.cnrs.fr/php/editions.php?id=glo
     rights: Modern electronic edition. References only.
-    tradition: Latin biblical text with marginal and interlinear exegesis. Attribution labels refer
-      to the gloss as printed.
+    tradition: Latin biblical text with marginal and interlinear exegesis. Attribution labels refer to the gloss as printed.
   theodoret-octateuch-cua:
     author: Theodoret of Cyrus
     title: The Questions on the Octateuch
-    edition: John F. Petruccione, Greek text; Robert C. Hill, English translation. The Catholic University
-      of America Press, 2007, 2 vols.
+    edition: John F. Petruccione, Greek text; Robert C. Hill, English translation. The Catholic University of America Press,
+      2007, 2 vols.
     language: grc / en
     url: https://toc.library.ethz.ch/objects/pdf/z01_978-0-8132-1498-6_01.pdf
     rights: Modern edition. Title and contents consulted for bibliographic scope.
@@ -1130,71 +1113,63 @@ witnesses:
   theodoret-kingdoms-pg80:
     author: Theodoret of Cyrus
     title: Quaestiones in libros Regnorum et Paralipomenon
-    edition: J.-P. Migne, Patrologia Graeca 80; Greek electronic text with embedded PG columns, University
-      of the Aegean project
+    edition: J.-P. Migne, Patrologia Graeca 80; Greek electronic text with embedded PG columns, University of the Aegean
+      project
     language: grc
     url: https://www.matia.gr/pisth/pdf/pg_migne/Theodoretus_of_Cyrrhus_PG_80-84/Quaestiones_in_libros_Regnorum_et_Paralipomenon.pdf
-    rights: Historical PG print is public domain in the United States. Digital transcription referenced
-      only.
-    tradition: Greek questions following four Kingdoms and two Paralipomena. The prologue discusses
-      difficulties arising from translation.
+    rights: Historical PG print is public domain in the United States. Digital transcription referenced only.
+    tradition: Greek questions following four Kingdoms and two Paralipomena. The prologue discusses difficulties arising
+      from translation.
   cyril-twelve-pusey:
     author: Cyril of Alexandria
     title: In XII Prophetas
-    edition: Philip Edward Pusey, ed., Clarendon Press, Oxford, 1868, vols. I–II. Leipzig First1KGreek
-      EpiDoc edition (2016), CTS tlg4090.tlg001.1st1K-grc1.
+    edition: Philip Edward Pusey, ed., Clarendon Press, Oxford, 1868, vols. I–II. Leipzig First1KGreek EpiDoc edition (2016),
+      CTS tlg4090.tlg001.1st1K-grc1.
     language: grc
     url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg4090/tlg001/tlg4090.tlg001.1st1K-grc1.xml
-    rights: The TEI edition declares CC BY-SA 4.0. The 1868 printing is public domain in the United
-      States. References only.
-    tradition: Greek scriptural lemmata with continuous interpretation. A book heading places the
-      reader in Cyril’s text; fine-grained comparison with Swete requires a separate reading.
+    rights: The TEI edition declares CC BY-SA 4.0. The 1868 printing is public domain in the United States. References only.
+    tradition: Greek scriptural lemmata with continuous interpretation. A book heading places the reader in Cyril’s text;
+      fine-grained comparison with Swete requires a separate reading.
   irenaeus-heresies-v35:
     author: Irenaeus of Lyons
     title: Against Heresies
-    edition: Book V, English version after Alexander Roberts and William Rambaut, edited for New Advent
-      by Kevin Knight.
+    edition: Book V, English version after Alexander Roberts and William Rambaut, edited for New Advent by Kevin Knight.
     language: en
     url: https://www.newadvent.org/fathers/0103535.htm
     rights: The retained New Advent delivery has unresolved redistribution rights. Reference only.
-    tradition: Reception of a passage identified by its wording. Irenaeus introduces it in the name
-      of Jeremiah.
+    tradition: Reception of a passage identified by its wording. Irenaeus introduces it in the name of Jeremiah.
     work_id: work.irenaeus.adversus-haereses
     edition_id: edition.irenaeus.adversus-haereses.2026-11-29-new-advent
     artifact_id: artifact.irenaeus.adversus-haereses.2026-11-29-new-advent.book-5-chapter-35-4dda7923
   rabanus-stockholm-a138:
     author: Rabanus Maurus (catalogue attribution)
     title: Commentaries on Maccabees, Ezra and Nehemiah, and Judith
-    edition: National Library of Sweden, A 138, thirteenth-century Latin manuscript; Manuscripta catalogue,
-      item 101126
+    edition: National Library of Sweden, A 138, thirteenth-century Latin manuscript; Manuscripta catalogue, item 101126
     language: la
     url: https://manuscripta.se/ms/101126
     rights: Manuscript described by its holding institution. Reference only.
-    tradition: Carolingian Latin exegesis in a later manuscript. The catalogue distinguishes the sections
-      and their incipits.
+    tradition: Carolingian Latin exegesis in a later manuscript. The catalogue distinguishes the sections and their incipits.
   rabanus-esther-pl109:
     author: Rabanus Maurus
     title: Expositio in librum Esther
     edition: J.-P. Migne, Patrologia Latina 109; text-only historical Latin retained from Wikisource.
     language: la
     url: https://la.wikisource.org/wiki/Expositio_in_librum_Esther_(Rabanus_Maurus)
-    rights: The retained text-only derivative is public domain in the United States; the delivery
-      wrapper is restricted.
-    tradition: The preface at 635C–636C expressly excludes the appended Greek additions from Rabanus’s
-      exposition.
+    rights: The retained text-only derivative is public domain in the United States; the delivery wrapper is restricted.
+    tradition: The preface at 635C–636C expressly excludes the appended Greek additions from Rabanus’s exposition.
     work_id: work.rabanus-maurus.expositio-in-librum-esther
     edition_id: edition.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource
     artifact_id: artifact.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.esther-text-6ee8f395
   augustine-city-xviii:
     author: Augustine of Hippo
     title: De civitate Dei
-    edition: Marcus Dods, ed., The Works of Aurelius Augustine, Edinburgh, T. & T. Clark, 1871, vol.
-      II. Book XVIII translated by George Wilson.
+    edition: Marcus Dods, ed., The Works of Aurelius Augustine, Edinburgh, T. & T. Clark, 1871, vol. II. Book XVIII translated
+      by George Wilson.
     language: en
     url: https://www.gutenberg.org/ebooks/45305
     rights: Public-domain Edinburgh text in the United States. The normalized historical text is held.
-    tradition: Latin Christian interpretation in an English edition. The three youths’ contest identifies
-      Greek Esdras A independently of its Latin title.
+    tradition: Latin Christian interpretation in an English edition. The three youths’ contest identifies Greek Esdras A
+      independently of its Latin title.
     work_id: work.augustine.de-civitate-dei
     edition_id: edition.augustine.de-civitate-dei.dods-1871
     artifact_id: artifact.augustine.de-civitate-dei.dods-1871.pg45305-body-lf
@@ -1204,8 +1179,7 @@ witnesses:
     edition: J.-P. Migne, Patrologia Graeca 27, col. 37, Greek and Latin; Migne Reading Room transcription.
     language: grc / la
     url: https://www.mignereadingroom.org/PG/27/mt/epistola_ad_marcellinum/35-40.html#PG27-37
-    rights: Historical print public domain in the United States; modern translation and markup referenced
-      only.
+    rights: Historical print public domain in the United States; modern translation and markup referenced only.
     tradition: An explicit use of the supernumerary Davidic Psalm in the Greek Psalter.
   apostolic-constitutions:
     author: Anonymous late-antique compiler
@@ -1214,8 +1188,8 @@ witnesses:
     language: en
     url: https://www.newadvent.org/fathers/07152.htm
     rights: Historical translation distinct from modern web revision. Reference only.
-    tradition: An early Christian church order which quotes and interprets a prayer. The apostolic
-      framing does not establish apostolic authorship.
+    tradition: An early Christian church order which quotes and interprets a prayer. The apostolic framing does not establish
+      apostolic authorship.
   origen-africanus:
     author: Origen of Alexandria
     title: Letter to Africanus
@@ -1223,8 +1197,8 @@ witnesses:
     language: en
     url: https://www.newadvent.org/fathers/0414.htm
     rights: Historical translation distinct from modern web revision. Reference only.
-    tradition: Origen expressly distinguishes his copies of the Seventy and Theodotion. His own comparison
-      predates Swete’s edition.
+    tradition: Origen expressly distinguishes his copies of the Seventy and Theodotion. His own comparison predates Swete’s
+      edition.
   tertullian-apparel:
     author: Tertullian
     title: De cultu feminarum
@@ -1240,52 +1214,448 @@ witnesses:
     language: en
     url: https://www.newadvent.org/fathers/0318.htm
     rights: Historical translation distinct from modern web revision. Reference only.
-    tradition: Early Latin reception of the letter to the exiles. Its verse divisions vary across
-      editions.
+    tradition: Early Latin reception of the letter to the exiles. Its verse divisions vary across editions.
   gregory-maccabees:
     author: Gregory of Nazianzus
     title: Oration XV, In praise of the Maccabees
     edition: Greek text of Oration 15, also printed in J.-P. Migne, Patrologia Graeca 35, cols. 912–933.
     language: grc
     url: https://deltoi.com/grc/gregory-nazianzus/gregory-orations/chapter-15
-    rights: Historical Greek in public domain in the United States. Digital presentations referenced
-      only.
-    tradition: Greek Christian festival oration. The governing power of reason distinguishes the book
-      invoked from a generic reference to the martyrs.
+    rights: Historical Greek in public domain in the United States. Digital presentations referenced only.
+    tradition: Greek Christian festival oration. The governing power of reason distinguishes the book invoked from a generic
+      reference to the martyrs.
   swete-introduction:
     author: Henry Barclay Swete
     title: An Introduction to the Old Testament in Greek
-    edition: Cambridge University Press, historical introduction; Part II, chapter III, third book
-      of Maccabees, pp. 278–280. CCEL electronic edition.
+    edition: Cambridge University Press, historical introduction; Part II, chapter III, third book of Maccabees, pp. 278–280.
+      CCEL electronic edition.
     language: en
     url: https://www.ccel.org/ccel/swete/greekot.iv.iii.html#iv.iii-p46
     rights: Historical printed edition, public domain in the United States. Reference only.
-    tradition: Modern scholarly notes on Greek manuscripts, lists and historical setting. Swete is
-      a modern Anglican scholar.
+    tradition: Modern scholarly notes on Greek manuscripts, lists and historical setting. Swete is a modern Anglican scholar.
   ryle-james-psalms-solomon:
     author: Herbert Edward Ryle and Montague Rhodes James
     title: Psalms of the Pharisees, commonly called the Psalms of Solomon
-    edition: Ryle and James, eds. and translators, Cambridge University Press, 1891. Revised Greek
-      text, English translation and notes.
+    edition: Ryle and James, eds. and translators, Cambridge University Press, 1891. Revised Greek text, English translation
+      and notes.
     language: grc / en
     url: https://archive.org/details/psalmspharisees00jamegoog/page/4/mode/2up
     rights: The 1891 printing is public domain in the United States. Reference only.
     tradition: Modern scholarly edition of the distinct collection attributed to Solomon.
+  origen-leviticus-sophia-pg12:
+    author: Origen of Alexandria
+    title: Homiliae in Leviticum
+    edition: Sophia Scriptura, Rufinus's Latin from Migne PG 12 (cols. 405–573) in Baehrens GCS 29 divisions
+    language: la
+    url: https://sophiascriptura.com/fathers/origen-homiliae-leviticum/read/
+    rights: Sophia Scriptura dedicates its data, notes, and Claude English translation to the public domain under CC0 1.0.
+      The underlying Latin of Migne PG 12 (1862) and Baehrens GCS 29 (1920) is public domain in the United States.
+    tradition: 'Rufinus''s Latin preserves Origen''s Septuagint-based Caesarean preaching on Leviticus, including explicit
+      Greek-versus-Hebrew and Greek-lexical notes: consulting all Greek translators on Lev 4:27 (2.5), Greek epipempton
+      (''over-fifths'') in Lev 5:16 (3.6), Greek holocarpomata in Lev 7:30 (5.2, 5.12), LXX ''of his own race'' absent from
+      Hebrew in Lev 21:13–14 (12.5), and the LXX distinction between cursing God and naming the Name in Lev 24:15–16 (14.4).'
+    work_id: work.origen.homiliae-in-leviticum
+    edition_id: edition.origen.homiliae-in-leviticum.2026-sophia-scriptura-pg12-latin
+    artifact_id: artifact.origen.homiliae-in-leviticum.2026-sophia-scriptura-pg12-latin.complete-normalized-175f9ebc
+  origen-homiliae-numeros-sophia-latin:
+    author: Origen
+    title: Homiliae in Numeros
+    edition: Sophia Scriptura (2026), Rufinus's Latin from Migne PG 12 (1862), cols. 583–804, with Baehrens (GCS 30, 1921)
+      section numbering
+    work_id: work.origen.homiliae-in-numeros
+    edition_id: edition.origen.homiliae-in-numeros.2026-sophia-scriptura-pg12-latin
+    artifact_id: artifact.origen.homiliae-in-numeros.2026-sophia-scriptura-pg12-latin.complete-normalized-b3f2323d
+    language: la
+    url: https://sophiascriptura.com/fathers/origen-homiliae-numeros/read/
+    rights: Rufinus's Latin text and Migne PG 12 (1862) are public domain in the United States; Sophia Scriptura dedicates
+      its structured data and publication under CC0 1.0. https://sophiascriptura.com/fathers/origen-homiliae-numeros/ https://creativecommons.org/publicdomain/zero/1.0/
+    tradition: Twenty-eight Caesarean homilies surviving in Rufinus's Latin; Origen repeatedly expounds Septuagint readings
+      of Numbers that diverge from the Hebrew and Vulgate (including Levitical service ages 25–50 in Num 4:3, 47; Gog rather
+      than Agag in Num 24:7; the Greek verb prefix in Num 23:7–8; and seventy-two palms at Elim in Num 33:9).
+  origen-homiliae-numeros-sophia-claude:
+    author: Origen
+    title: Homiliae in Numeros
+    edition: Sophia Scriptura (2026), Claude English translation from Rufinus's Latin in Migne PG 12
+    work_id: work.origen.homiliae-in-numeros
+    edition_id: edition.origen.homiliae-in-numeros.2026-sophia-scriptura-claude
+    artifact_id: artifact.origen.homiliae-in-numeros.2026-sophia-scriptura-claude.complete-normalized-548814b9
+    language: en
+    url: https://sophiascriptura.com/fathers/origen-homiliae-numeros/read/
+    rights: Sophia Scriptura dedicates its Claude English translation to the public domain under CC0 1.0. https://sophiascriptura.com/fathers/origen-homiliae-numeros/
+      https://creativecommons.org/publicdomain/zero/1.0/
+    tradition: Complete CC0 English translation paired section-by-section with Rufinus's PG 12 Latin witness of Origen's
+      Homilies on Numbers, reflecting Origen's Septuagint lemmata.
+  origen-homiliae-iudices-pg12-latin:
+    author: Origen of Alexandria
+    title: Homiliae in Iudices
+    edition: Rufinus's Latin translation from J.-P. Migne, PG 12 (Paris, 1862), cols. 951–990, with scan-loss lines supplied
+      from W. A. Baehrens, GCS 30 (1921), published by Sophia Scriptura.
+    language: la
+    url: https://sophiascriptura.com/fathers/origen-homiliae-iudices/
+    rights: Underlying PG 12 (1862) and Baehrens GCS 30 (1921) Latin printings are public domain in the United States; Sophia
+      Scriptura dedicates its structured data to the public domain under CC0 1.0.
+    tradition: Third-century Alexandrian/Caesarean exegesis preserved in Rufinus's Latin, repeatedly expounding Septuagint-specific
+      Judges readings absent from the Masoretic/Vulgate text.
+    work_id: work.origen.homiliae-in-iudices
+    edition_id: edition.origen.homiliae-in-iudices.2026-sophia-scriptura-pg12-latin
+    artifact_id: artifact.origen.homiliae-in-iudices.2026-sophia-scriptura-pg12-latin.homilies-1-9-cb413339
+  origen-homiliae-iudices-claude-english:
+    author: Origen of Alexandria
+    title: Homilies on Judges
+    edition: Sophia Scriptura English translation by Claude (Anthropic), 2026, from Rufinus's Latin in PG 12:951–990 / Baehrens
+      GCS 30.
+    language: en
+    url: https://sophiascriptura.com/fathers/origen-homiliae-iudices/read/
+    rights: Sophia Scriptura dedicates its English translation to the public domain under CC0 1.0.
+    tradition: English counterpart to Rufinus's Latin witness of Origen's Judges homilies, preserving his exposition of
+      Septuagint readings in Judg 4:8, 5:2, and 5:13.
+    work_id: work.origen.homiliae-in-iudices
+    edition_id: edition.origen.homiliae-in-iudices.2026-sophia-scriptura-claude
+    artifact_id: artifact.origen.homiliae-in-iudices.2026-sophia-scriptura-claude.homilies-1-9-4f1bd102
+  rabanus-esther-pl109-ch1-14:
+    author: Rabanus Maurus
+    title: Expositio in librum Esther
+    edition: J.-P. Migne, Patrologia Latina 109, cols. 635C–670D; retained text-only Latin.
+    language: la
+    url: https://la.wikisource.org/wiki/Expositio_in_librum_Esther_(Rabanus_Maurus)
+    rights: Retained historical Latin text-only derivative is public domain in the United States.
+    tradition: Carolingian Latin exposition covering Hebrew Esther 1:1–10:3 across Capita I–XIV, quoting Greek Esth 13:9
+      in Caput XI while excluding continuous commentary on the obelized Greek additions (10:4–16:24).
+    work_id: work.rabanus-maurus.expositio-in-librum-esther
+    edition_id: edition.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource
+    artifact_id: artifact.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.esther-text-6ee8f395
+  theodoret-regnorum-sophia-greek:
+    author: Theodoret of Cyrus
+    title: Quaestiones in libros Regnorum et Paralipomenon
+    edition: Sophia Scriptura, published Greek based on PG 80 cols. 528–858
+    work_id: work.theodoret-of-cyrus.quaestiones-in-libros-regnorum-et-paralipomenon
+    edition_id: edition.theodoret-of-cyrus.quaestiones-in-libros-regnorum-et-paralipomenon.2026-sophia-scriptura-pg80-greek
+    artifact_id: artifact.theodoret-of-cyrus.quaestiones-in-libros-regnorum-et-paralipomenon.2026-sophia-scriptura-pg80-greek.complete-normalized-51ebc7c8
+    language: grc
+    url: https://sophiascriptura.com/fathers/theodoret-quaestiones-regnorum/read/
+    rights: Sophia Scriptura dedicates its Greek transcription presentation under CC0 1.0. J.-P. Migne, PG 80 (Paris, 1864),
+      is public domain in the United States.
+    tradition: Theodoret comments directly on the Septuagint text of 1–4 Kingdoms and 1–2 Chronicles (preserving LXX transliterations
+      and chapter order, including 3 Kingdoms 20/21 and the LXX miscellanies) while frequently comparing Aquila, Symmachus,
+      other Greek versions, Josephus, and Hebrew onomastica.
+  chrysostom-hom-anna-sophia-pg54:
+    author: John Chrysostom
+    title: Homiliae de Anna (CPG 4411)
+    edition: J.-P. Migne, ed., Patrologia Graeca 54 (Paris, 1862), cols. 631–676; bilingual Greek/English digital publication
+      by Sophia Scriptura (2026-09-27).
+    language: grc / en
+    url: https://sophiascriptura.com/fathers/chrysostom-hom-anna/read/
+    rights: PG 54 (1862) is public domain; Sophia Scriptura Greek transcription and Claude English translation dedicated
+      under CC0 1.0.
+    tradition: Antiochene Greek homilies expounding Septuagint 1 Kingdoms 1–2, witnessing characteristic LXX readings such
+      as ‘according to her affliction’ (1:6), ‘no wine or strong drink’ (1:11), ‘the servant of Eli’ (1:14), ‘a three-year-old
+      calf’ (1:24), and ‘the barren woman has borne seven’ (2:5).
+  chrysostom-hom-david-saul-sophia-pg54:
+    author: John Chrysostom
+    title: De Davide et Saule homiliae tres (CPG 4412)
+    edition: J.-P. Migne, ed., Patrologia Graeca 54 (Paris, 1862), cols. 675–708; bilingual Greek/English digital publication
+      by Sophia Scriptura (2026-09-27).
+    language: grc / en
+    url: https://sophiascriptura.com/fathers/chrysostom-hom-david-saul/read/
+    rights: PG 54 (1862) is public domain; Sophia Scriptura Greek transcription and Claude English translation dedicated
+      under CC0 1.0.
+    tradition: Antiochene Greek homilies expounding Septuagint 1 Kingdoms 17–24 (especially the cave at Engaddi) and 2 Kingdoms
+      1 and 9.
+  ambrose-apologia-david-sophia-csel32:
+    author: Ambrose of Milan
+    title: Apologia prophetae David
+    edition: Karl Schenkl, ed., CSEL 32.2 (Vienna, 1897), pp. 299–355; digitized by OpenGreekAndLatin/csel-dev (CC BY-SA
+      4.0) with Sophia Scriptura Claude English translation (CC0 1.0, 2026-10-22).
+    language: la / en
+    url: https://sophiascriptura.com/fathers/ambrose-apologia-david/read/
+    rights: Schenkl CSEL 32.2 (1897) is public domain; OpenGreekAndLatin/csel-dev Latin is CC BY-SA 4.0; Sophia Scriptura
+      English translation is CC0 1.0.
+    tradition: Fourth-century Milanese Latin treatise expounding 2 Kingdoms 11–12 and Old Latin / Septuagint-aligned Psalm
+      50:1–21 (Miserere).
+  jerome-ecclesiastes-sophia-pl23:
+    author: Jerome
+    title: Commentarius in Ecclesiasten
+    edition: J.-P. Migne, ed., Patrologia Latina 23 (Paris, 1844–1864), cols. 1063b–1174a; digital Latin (CC BY-SA 4.0)
+      with Sophia Scriptura Claude English translation (CC0 1.0, 2026-11-28).
+    work_id: work.jerome.commentarius-in-ecclesiasten
+    edition_id: edition.jerome.commentarius-in-ecclesiasten.2026-sophia-scriptura-pl23-latin
+    artifact_id: artifact.jerome.commentarius-in-ecclesiasten.2026-sophia-scriptura-pl23-latin.complete-normalized-19f1ebfe
+    language: la / en
+    url: https://sophiascriptura.com/fathers/jerome-commentarii-ecclesiasten/read/
+    rights: Migne PL 23 (1844–1864) is public domain; Sophia Scriptura digital Latin text is CC BY-SA 4.0; Sophia Scriptura
+      Claude English translation is CC0 1.0.
+    tradition: Bethlehem Latin commentary systematically collating the Hebrew text against the Septuagint, Aquila, Symmachus,
+      and Theodotion across all twelve chapters of Ecclesiastes, explicitly noting LXX readings and divergences.
+  gregory-nyssa-ecclesiastes-sophia-pg44:
+    author: Gregory of Nyssa
+    title: Homiliae in Ecclesiasten
+    edition: J.-P. Migne, ed., Patrologia Graeca 44 (Paris, 1863), cols. 616–753; Internet Archive OCR Greek text with Sophia
+      Scriptura Claude English translation (CC0 1.0, 2026-10-22).
+    work_id: work.gregory-of-nyssa.homiliae-in-ecclesiasten
+    edition_id: edition.gregory-of-nyssa.homiliae-in-ecclesiasten.2026-sophia-scriptura-pg44-greek
+    artifact_id: artifact.gregory-of-nyssa.homiliae-in-ecclesiasten.2026-sophia-scriptura-pg44-greek.complete-normalized-43fb738c
+    language: grc / en
+    url: https://sophiascriptura.com/fathers/gregory-nyssa-ecclesiasten/read/
+    rights: Migne PG 44 (1863) is public domain in the United States; Sophia Scriptura Greek presentation and Claude English
+      translation are dedicated under CC0 1.0.
+    tradition: Cappadocian Greek homily series directly expounding Septuagint Ecclesiastes 1:1–3:13 verbatim, witnessing
+      characteristic LXX vocabulary such as proairesis pneumatos, perispasmos, periphora, boule (2:12), kairos tou balein
+      lithous (3:5), and ton aiona edoken en kardia auton (3:11).
+  theodoret-canticum-sophia-greek:
+    author: Theodoret of Cyrus
+    title: Interpretatio in Canticum Canticorum
+    edition: Sophia Scriptura, published Greek based on PG 81 cols. 27–214
+    language: grc
+    url: https://sophiascriptura.com/fathers/theodoret-interpretatio-canticum/read/
+    rights: Printed edition J.-P. Migne, PG 81 (Paris, 1864), is public domain in the United States; Sophia Scriptura dedicates
+      its data and notes under CC0 1.0.
+    tradition: Theodoret expounds the Septuagint Greek text of Song of Songs continuously while systematically comparing
+      Aquila, Symmachus, Theodotion, and the Fifth Edition (Quinta) on obscure Septuagint transliterations and renderings.
+    work_id: work.theodoret-of-cyrus.interpretatio-in-canticum-canticorum
+    edition_id: edition.theodoret-of-cyrus.interpretatio-in-canticum-canticorum.2026-sophia-scriptura-pg81-greek
+    artifact_id: artifact.theodoret-of-cyrus.interpretatio-in-canticum-canticorum.2026-sophia-scriptura-pg81-greek.complete-normalized-27e6fea1
+  gregory-nyssa-canticum-sophia-greek:
+    author: Gregory of Nyssa
+    title: Homiliae in Canticum Canticorum
+    edition: Sophia Scriptura, published Greek based on PG 44 cols. 756–1120
+    language: grc
+    url: https://sophiascriptura.com/fathers/gregory-nyssa-canticum/read/
+    rights: Printed edition J.-P. Migne, PG 44 (Paris, 1863), is public domain in the United States; Sophia Scriptura dedicates
+      its data and notes under CC0 1.0.
+    tradition: Gregory of Nyssa expounds the Septuagint Greek text of Song of Songs continuously from 1:1 through Vulgate
+      6:8 (LXX 6:9), occasionally commenting on the Greek translators' rendering of Hebrew idiom (Homilies 2, 9, 13, 14)
+      and consulting alternate Greek versions/copies (Homilies 2 and 13).
+    work_id: work.gregory-of-nyssa.homiliae-in-canticum-canticorum
+    edition_id: edition.gregory-of-nyssa.homiliae-in-canticum-canticorum.2026-sophia-scriptura-pg44-greek
+    artifact_id: artifact.gregory-of-nyssa.homiliae-in-canticum-canticorum.2026-sophia-scriptura-pg44-greek.complete-normalized-7c8f6d22
+  theodoret-jeremiah-sophia-greek:
+    author: Theodoret of Cyrus
+    title: Commentarius in Ieremiam, Baruch et Lamentationes
+    edition: Sophia Scriptura, published Greek based on PG 81 (Paris, 1864)
+    work_id: work.theodoret-of-cyrus.commentarius-in-ieremiam-baruch-et-lamentationes
+    edition_id: edition.theodoret-of-cyrus.commentarius-in-ieremiam-baruch-et-lamentationes.2026-sophia-scriptura-pg81-greek
+    artifact_id: artifact.theodoret-of-cyrus.commentarius-in-ieremiam-baruch-et-lamentationes.2026-sophia-scriptura-pg81-greek.complete-normalized-0f30328f
+    language: grc
+    url: https://sophiascriptura.com/fathers/theodoret-interpretatio-ieremiam/read/
+    rights: Sophia Scriptura dedicates its Greek transcription presentation under CC0 1.0. J.-P. Migne, PG 81 (Paris, 1864),
+      is public domain in the United States.
+    tradition: 'Theodoret comments on an Antiochene/Hexaplaric Septuagint text of Jeremiah, Baruch 1–5, and Lamentations
+      1–4: PG 81 arranges Jeremiah in Hebrew/Vulgate chapter order (1–52, placing the Oracles Against the Nations in chs.
+      46–51) while retaining Septuagint lemmata, transliterations, and internal transpositions (Jer 10:9 in 10.2; Jer 23:7–8
+      at chapter end in 23.39), and frequently compares the Syriac (''the Syrian'') and Hebrew.'
+  jerome-daniel-sophia-pl25:
+    author: Jerome
+    title: Commentaria in Danielem
+    edition: Sophia Scriptura, digital Latin text of Migne PL 25 (cols. 513a–610b)
+    work_id: work.jerome.commentaria-in-danielem
+    edition_id: edition.jerome.commentaria-in-danielem.2026-sophia-scriptura-pl25-latin
+    artifact_id: artifact.jerome.commentaria-in-danielem.2026-sophia-scriptura-pl25-latin.complete-normalized-071bd6df
+    language: la
+    url: https://sophiascriptura.com/fathers/jerome-commentarii-danielem/read/
+    rights: Migne PL 25 (Paris, 1844–1864) is public domain; Sophia Scriptura's digital Latin text is licensed under CC
+      BY-SA 4.0 and its Claude English translation under CC0 1.0.
+    tradition: Jerome translates from the Hebrew/Aramaic while systematically comparing Old Greek (LXX), Theodotion (adopted
+      by the Church), Aquila, and Symmachus, and commenting selectively on the Theodotionic Greek additions (Dan 3:24–90,
+      Susanna 13, Bel 14:17).
+  theodoret-daniel-sophia-pg81:
+    author: Theodoret of Cyrus
+    title: Commentarius in Danielem
+    edition: Sophia Scriptura, published Greek from PG 81 cols. 1256–1545 (CPG 6205)
+    work_id: work.theodoret-of-cyrus.commentarius-in-danielem
+    edition_id: edition.theodoret-of-cyrus.commentarius-in-danielem.2026-sophia-scriptura-pg81-greek
+    artifact_id: artifact.theodoret-of-cyrus.commentarius-in-danielem.2026-sophia-scriptura-pg81-greek.complete-normalized-b3e77d5f
+    language: grc
+    url: https://sophiascriptura.com/fathers/theodoret-interpretatio-danielem/read/
+    rights: Migne PG 81 (Paris, 1864) is public domain in the United States; Sophia Scriptura dedicates its OCR data, notes,
+      and Claude English translation under CC0 1.0.
+    tradition: Theodoret comments continuously on the Church's Greek text of Daniel (Theodotion), expounding the Prayer
+      of Azariah and Song of the Three (Dan 3:24–90) and closing with the Bel transition (Vulgate 13:65–14:1), while regularly
+      comparing Aquila, Symmachus, and Old Greek readings.
+  theodoret-minor-prophets-sophia-greek:
+    author: Theodoret of Cyrus
+    title: Interpretatio in XII Prophetas Minores
+    edition: Sophia Scriptura, published Greek based on Migne PG 81 (Paris, 1864)
+    work_id: work.theodoret-of-cyrus.interpretatio-in-xii-prophetas-minores
+    edition_id: edition.theodoret-of-cyrus.interpretatio-in-xii-prophetas-minores.2026-sophia-scriptura-pg81-greek
+    artifact_id: artifact.theodoret-of-cyrus.interpretatio-in-xii-prophetas-minores.2026-sophia-scriptura-pg81-greek.complete-normalized-90ccc799
+    language: grc
+    url: https://sophiascriptura.com/fathers/theodoret-interpretatio-prophetas-minores/
+    rights: Sophia Scriptura dedicates its structured data and Greek transcription presentation under CC0 1.0. J.-P. Migne,
+      PG 81 (Paris, 1864), is public domain in the United States.
+    tradition: Theodoret comments continuously on the Septuagint (Antiochene/Lucianic) text of all Twelve Minor Prophets,
+      preserving distinctive LXX pluses and renderings while routinely comparing Aquila, Symmachus, Theodotion, the Hebrew,
+      and the Syriac.
+  jerome-abdiam-sophia-pl25-latin:
+    author: Jerome
+    title: Commentariorum in Abdiam prophetam liber unus
+    edition: Sophia Scriptura, published Latin based on Migne PL 25:1151b–1170c
+    work_id: work.jerome.commentarii-in-abdiam
+    edition_id: edition.jerome.commentarii-in-abdiam.2026-sophia-scriptura-pl25-latin
+    artifact_id: artifact.jerome.commentarii-in-abdiam.2026-sophia-scriptura-pl25-latin.complete-normalized-b1a0cf33
+    language: la
+    url: https://sophiascriptura.com/fathers/jerome-commentarii-abdiam/read/
+    rights: Migne, Patrologia Latina 25 (Paris, 1844–1864), PL 25:1151b–1170c, is public domain in the United States; the
+      digitized Latin text delivered by Sophia Scriptura is licensed under CC BY-SA 4.0.
+    tradition: Jerome systematically pairs his Latin translation from the Hebrew with his Latin rendering of the Septuagint
+      in double lemmata across all twelve exegetical units, weighing Septuagint variants against Hebrew, Aquila, and Symmachus.
+  jerome-aggaeum-sophia-pl25-latin:
+    author: Jerome
+    title: Commentariorum in Aggaeum prophetam ad Paulam et Eustochium liber unus
+    edition: Sophia Scriptura, published Latin based on Migne PL 25:1455c–1484c
+    work_id: work.jerome.commentarii-in-aggaeum
+    edition_id: edition.jerome.commentarii-in-aggaeum.2026-sophia-scriptura-pl25-latin
+    artifact_id: artifact.jerome.commentarii-in-aggaeum.2026-sophia-scriptura-pl25-latin.complete-normalized-82a0e9fd
+    language: la
+    url: https://sophiascriptura.com/fathers/jerome-commentarii-aggaeum/read/
+    rights: Migne, Patrologia Latina 25 (Paris, 1844–1864), PL 25:1455c–1484c, is public domain in the United States; the
+      digitized Latin text delivered by Sophia Scriptura is licensed under CC BY-SA 4.0.
+    tradition: Jerome regularly sets his Latin translation from the Hebrew beside the Septuagint rendering and Greek vocabulary,
+      explicitly evaluating Septuagint pluses and lexical divergences.
+  jerome-naum-sophia-pl25-latin:
+    author: Jerome
+    title: Commentariorum in Naum prophetam liber unus
+    edition: Sophia Scriptura, published Latin based on Migne PL 25:1291c–1334c
+    work_id: work.jerome.commentarii-in-naum
+    edition_id: edition.jerome.commentarii-in-naum.2026-sophia-scriptura-pl25-latin
+    artifact_id: artifact.jerome.commentarii-in-naum.2026-sophia-scriptura-pl25-latin.complete-normalized-135b5d56
+    language: la
+    url: https://sophiascriptura.com/fathers/jerome-commentarii-naum/read/
+    rights: Migne, Patrologia Latina 25 (Paris, 1844–1864), PL 25:1291c–1334c, is public domain in the United States; the
+      digitized Latin text delivered by Sophia Scriptura is licensed under CC BY-SA 4.0.
+    tradition: Jerome systematically pairs his Latin translation from the Hebrew with the Septuagint edition across Nahum,
+      comparing Aquila, Symmachus, Theodotion, and the Quinta, and explicitly reconciling Septuagint section divisions at
+      1:14–2:1 and 3:7–8.
+  jerome-sophoniam-sophia-pl25-latin:
+    author: Jerome
+    title: Commentariorum in Sophoniam prophetam liber unus
+    edition: Sophia Scriptura, published Latin based on Migne PL 25:1399–1454b
+    work_id: work.jerome.commentarii-in-sophoniam
+    edition_id: edition.jerome.commentarii-in-sophoniam.2026-sophia-scriptura-pl25-latin
+    artifact_id: artifact.jerome.commentarii-in-sophoniam.2026-sophia-scriptura-pl25-latin.complete-normalized-aa4d4bd1
+    language: la
+    url: https://sophiascriptura.com/fathers/jerome-commentarii-sophoniam/read/
+    rights: Migne, Patrologia Latina 25 (Paris, 1844–1864), PL 25:1399–1454b, is public domain in the United States; the
+      digitized Latin text delivered by Sophia Scriptura is licensed under CC BY-SA 4.0.
+    tradition: Jerome systematically prints both his Hebrew translation and the Septuagint across Zephaniah, explaining
+      Hebrew orthographic bases for Septuagint divergences and evaluating Septuagint pluses against Aquila and the Hebrew
+      truth.
+  jerome-ioel-sophia-pl25-latin:
+    author: Jerome
+    title: Commentariorum in Joelem prophetam liber unus ad Pammachium
+    edition: Sophia Scriptura, published Latin based on Migne PL 25:993a–1036d
+    work_id: work.jerome.commentarii-in-ioel
+    edition_id: edition.jerome.commentarii-in-ioel.2026-sophia-scriptura-pl25-latin
+    artifact_id: artifact.jerome.commentarii-in-ioel.2026-sophia-scriptura-pl25-latin.complete-normalized-2113e226
+    language: la
+    url: https://sophiascriptura.com/fathers/jerome-commentarii-ioel/read/
+    rights: Migne, Patrologia Latina 25 (Paris, 1844–1864), PL 25:993a–1036d, is public domain in the United States; the
+      digitized Latin text delivered by Sophia Scriptura is licensed under CC BY-SA 4.0.
+    tradition: Jerome systematically pairs his Latin translation from the Hebrew with the Septuagint across Joel, documenting
+      the Septuagint order of the Twelve (unit 0) and weighing Septuagint divergences against Hebrew, Aquila, and Symmachus.
+  jerome-ionam-sophia-pl25-latin:
+    author: Jerome
+    title: Commentariorum in Jonam prophetam liber unus
+    edition: Sophia Scriptura, published Latin based on Migne PL 25:1171a–1208a
+    work_id: work.jerome.commentarii-in-ionam
+    edition_id: edition.jerome.commentarii-in-ionam.2026-sophia-scriptura-pl25-latin
+    artifact_id: artifact.jerome.commentarii-in-ionam.2026-sophia-scriptura-pl25-latin.complete-normalized-3d0f2c40
+    language: la
+    url: https://sophiascriptura.com/fathers/jerome-commentarii-ionam/read/
+    rights: Migne, Patrologia Latina 25 (Paris, 1844–1864), PL 25:1171a–1208a, is public domain in the United States; the
+      digitized Latin text delivered by Sophia Scriptura is licensed under CC BY-SA 4.0.
+    tradition: Jerome systematically prints both his Hebrew translation and the Septuagint verse by verse throughout Jonah,
+      famously defending Hebrew 'forty days' (3:4) and 'ivy' / qiqayon (4:6) against Septuagint 'three days' and 'gourd'
+      (cucurbita).
+  jerome-michaeam-sophia-pl25-latin:
+    author: Jerome
+    title: Commentariorum in Michaeam prophetam libri duo
+    edition: Sophia Scriptura, published Latin based on Migne PL 25:1207–1290b
+    work_id: work.jerome.commentarii-in-michaeam
+    edition_id: edition.jerome.commentarii-in-michaeam.2026-sophia-scriptura-pl25-latin
+    artifact_id: artifact.jerome.commentarii-in-michaeam.2026-sophia-scriptura-pl25-latin.complete-normalized-9474f2f3
+    language: la
+    url: https://sophiascriptura.com/fathers/jerome-commentarii-michaeam/read/
+    rights: Migne, Patrologia Latina 25 (Paris, 1844–1864), PL 25:1207–1290b, is public domain in the United States; the
+      digitized Latin text delivered by Sophia Scriptura is licensed under CC BY-SA 4.0.
+    tradition: Jerome systematically pairs his Latin translation from the Hebrew with the Septuagint across both books of
+      Micah, noting Josephus's tradition that the Seventy translated only the Pentateuch (1.2.9) and comparing Aquila, Symmachus,
+      Theodotion, and the Quinta.
+  jerome-malachiam-sophia-pl25-latin:
+    author: Jerome
+    title: Commentariorum in Malachiam prophetam ad Minervium et Alexandrum liber unus
+    edition: Sophia Scriptura, published Latin based on Migne PL 25:1617a–1654c
+    work_id: work.jerome.commentarii-in-malachiam
+    edition_id: edition.jerome.commentarii-in-malachiam.2026-sophia-scriptura-pl25-latin
+    artifact_id: artifact.jerome.commentarii-in-malachiam.2026-sophia-scriptura-pl25-latin.complete-normalized-11d8501a
+    language: la
+    url: https://sophiascriptura.com/fathers/jerome-commentarii-malachiam/read/
+    rights: Migne, Patrologia Latina 25 (Paris, 1844–1864), PL 25:1617a–1654c, is public domain in the United States; the
+      digitized Latin text delivered by Sophia Scriptura is licensed under CC BY-SA 4.0.
+    tradition: Jerome systematically prints both his Hebrew translation and the Septuagint across Malachi, critiquing Septuagint
+      pluses and divergences (including 1:1, 1:11, 2:3, 3:1, 3:8, and 4:5) and comparing how the Gospels quote Malachi 3:1
+      from the Hebrew.
+  theodoret-ezekiel-sophia-greek:
+    author: Theodoret of Cyrus
+    title: Interpretatio in Ezechielem
+    edition: Sophia Scriptura, published Greek based on PG 81 (Paris, 1864), cols. 807–1256
+    work_id: work.theodoret-of-cyrus.interpretatio-in-ezechielem
+    edition_id: edition.theodoret-of-cyrus.interpretatio-in-ezechielem.2026-sophia-scriptura-pg81-greek
+    artifact_id: artifact.theodoret-of-cyrus.interpretatio-in-ezechielem.2026-sophia-scriptura-pg81-greek.complete-normalized-b801add3
+    language: grc
+    url: https://sophiascriptura.com/fathers/theodoret-interpretatio-ezechielem/read/
+    rights: Sophia Scriptura dedicates its Greek transcription presentation under CC0 1.0. J.-P. Migne, PG 81 (Paris, 1864),
+      cols. 807–1256, is public domain in the United States.
+    tradition: Theodoret comments continuously on an Antiochene/Lucianic Septuagint text of Ezekiel 1–48, frequently citing
+      and comparing the Seventy against the Hebrew, the Syriac ('the Syrian'), Aquila, Symmachus, and Theodotion across
+      all 48 chapters.
+  basil-homiliae-psalmos-sophia-pg29:
+    author: Basil of Caesarea
+    title: Homiliae in Psalmos
+    edition: 'J.-P. Migne, ed., Patrologia Graeca 29 (Paris: Migne, 1857), cols. 209–494 (reprinting J. Garnier and P. Maran,
+      Paris, 1721–1730); OCR Greek text with Sophia Scriptura Claude English translation (CC0 1.0, 2026-10-16).'
+    work_id: work.basil-of-caesarea.homiliae-in-psalmos
+    edition_id: edition.basil-of-caesarea.homiliae-in-psalmos.2026-sophia-scriptura-pg29-greek
+    artifact_id: artifact.basil-of-caesarea.homiliae-in-psalmos.2026-sophia-scriptura-pg29-greek.complete-normalized-354bf4d2
+    language: grc / en
+    url: https://sophiascriptura.com/fathers/basil-homiliae-psalmos/read/
+    rights: Migne PG 29 (1857) is public domain in the United States; Sophia Scriptura Greek presentation and Claude English
+      translation are dedicated under CC0 1.0.
+    tradition: Cappadocian Greek homilies expounding thirteen Septuagint Psalms directly (Ps 1, 7, 14, 28, 29, 32, 33, 44,
+      45, 48, 59, 61, 114), preserving characteristic LXX titles and readings such as 'at the going out of the tabernacle'
+      (Ps 28:1), 'as a wineskin' (hos askon, Ps 32:7), 'for those who will be changed' (Ps 44:1; 59:1), 'for the hidden
+      things' (Ps 45:1), and explicit hexaplaric citations of Aquila, Symmachus, and alternate Greek translators (44.4,
+      59.4).
+  athanasius-epistula-marcellinum-sophia-pg27:
+    author: Athanasius of Alexandria
+    title: Epistula ad Marcellinum de interpretatione Psalmorum
+    edition: 'J.-P. Migne, ed., Patrologia Graeca 27 (Paris: Migne, 1857), cols. 11–46 (reprinting B. de Montfaucon, Paris,
+      1698); Internet Archive OCR Greek text with Sophia Scriptura Claude English translation (CC0 1.0, 2026-10-22).'
+    work_id: work.athanasius-of-alexandria.epistula-ad-marcellinum
+    edition_id: edition.athanasius-of-alexandria.epistula-ad-marcellinum.2026-sophia-scriptura-pg27-greek
+    artifact_id: artifact.athanasius-of-alexandria.epistula-ad-marcellinum.2026-sophia-scriptura-pg27-greek.complete-normalized-0982a018
+    language: grc / en
+    url: https://sophiascriptura.com/fathers/athanasius-epistula-marcellinum/read/
+    rights: Migne PG 27 (1857) is public domain in the United States; Sophia Scriptura Greek presentation and Claude English
+      translation are dedicated under CC0 1.0.
+    tradition: Alexandrian Greek epistolary treatise surveying the Septuagint Psalter throughout under Greek Psalm numbering
+      (identical to Vulgate Ps 1–150), quoting LXX readings such as 'at the going out of the tabernacle' (Ps 28:1), 'Mother
+      Zion' (Ps 86:5), 'they dug my hands and my feet' (Ps 21:17), liturgical weekday superscriptions for Ps 23, 47, 91,
+      92, and 93 (§§22–23), and directing use of supernumerary Septuagint Psalm 151 (§25).
 books:
   Gen:
     witnesses:
     - id: haimo-auxerre-genesis-garnier-1884
       status: text-inspected
-      locator: PL 131, cols. 107D–108A, Genesis 30:11. Swete I, p. 54. PL 131, col. 110, Genesis 33:10. Swete I, p. 63. The
-        opening glosses on Genesis 2–10 occupy cols. 60–81. Glosses on Genesis 13–28, PL 131, cols. 83–106. PL 131, cols.
-        110–134. Swete I, Genesis 36:24, 37:28, 37:35, 40:16–17, 43:11, 46:27, 46:34, 47:31 and 50:10 (pp. 69, 72–73, 78,
-        85, 93–94, 96, 102).
+      locator: PL 131, cols. 107D–108A, Genesis 30:11. Swete I, p. 54. PL 131, col. 110, Genesis 33:10. Swete I, p. 63.
+        The opening glosses on Genesis 2–10 occupy cols. 60–81. Glosses on Genesis 13–28, PL 131, cols. 83–106. PL 131,
+        cols. 110–134. Swete I, Genesis 36:24, 37:28, 37:35, 40:16–17, 43:11, 46:27, 46:34, 47:31 and 50:10 (pp. 69, 72–73,
+        78, 85, 93–94, 96, 102).
       url: https://archive.org/download/theoldtestamenti00unknuoft/page/n85.jpg?scale=2
       evidence: Haimo gives the Greek term tychis for felicitas or fortuna. Swete reads Ἐν τύχῃ immediately before the naming
-        of Gad. The word for God has no article in the Greek phrase at Genesis 33:10, as Haimo observes in his separate gloss
-        on Jacob and Esau. The edition-specific source concordance distinguishes fourteen matched native addresses from four
-        comparisons that the running Greek cannot substantiate. Twelve further Genesis passages have an identified Greek
-        correspondence. Seven further Genesis comparisons differ in their wording and remain recorded in the concordance.
+        of Gad. The word for God has no article in the Greek phrase at Genesis 33:10, as Haimo observes in his separate
+        gloss on Jacob and Esau. The edition-specific source concordance distinguishes fourteen matched native addresses
+        from four comparisons that the running Greek cannot substantiate. Twelve further Genesis passages have an identified
+        Greek correspondence. Seven further Genesis comparisons differ in their wording and remain recorded in the concordance.
         The individually checked Greek readings include the gold price for Joseph, his buyer’s office, the baker’s loaves,
         the seventy-five persons and the staff. The printed running text and its physical locations are preserved in the
         ending concordance.
@@ -1293,8 +1663,8 @@ books:
       status: text-inspected
       locator: PG 44, opening objections and the interpretation of invisible and unwrought earth, cols. 61–80
       url: https://www.mignereadingroom.org/PG/44/mt/migne_62/
-      evidence: Swete Genesis 1:2, ordinal 3, and 1:9, ordinal 10 (printed p.1). Gregory interprets the unwrought earth and
-        the plural gatherings named in the Greek fulfilment clause.
+      evidence: Swete Genesis 1:2, ordinal 3, and 1:9, ordinal 10 (printed p.1). Gregory interprets the unwrought earth
+        and the plural gatherings named in the Greek fulfilment clause.
     - id: theodoret-octateuch-sophia-greek
       status: text-inspected
       locator: Book and question 1.102
@@ -1359,8 +1729,9 @@ books:
       locator: Homily and section 2.1
       url: https://sophiascriptura.com/fathers/eustathius-hexaemeron-metaphrasis/
       evidence: 'Explanation of invisible and unformed, the two adjectives in Swete. Translation: Translated by Claude from
-        the Latin of the staged edition (digital text; corrections logged). No public-domain English translation exists and
-        no FOTC volume covers this work, so each batch was re-read against the Latin. Publisher locator PL 53:880a. https://sophiascriptura.com/fathers/eustathius-hexaemeron-metaphrasis/2-1/#p-2-1'
+        the Latin of the staged edition (digital text; corrections logged). No public-domain English translation exists
+        and no FOTC volume covers this work, so each batch was re-read against the Latin. Publisher locator PL 53:880a.
+        https://sophiascriptura.com/fathers/eustathius-hexaemeron-metaphrasis/2-1/#p-2-1'
     - id: basil-hexaemeron-wroot
       status: text-inspected
       locator: Homily and section 2.2
@@ -1389,14 +1760,14 @@ books:
       status: text-inspected
       locator: Printed unit 4.4
       url: https://archive.org/download/patrologiaecur115mign/patrologiaecur115mign.pdf#page=78
-      evidence: Angelomus reads the Greek question about offering rightly and dividing wrongly in contrast to the Latin and
-        Hebrew.
+      evidence: Angelomus reads the Greek question about offering rightly and dividing wrongly in contrast to the Latin
+        and Hebrew.
     - id: angelomus-genesis-english
       status: text-inspected
       locator: Printed unit 1.2
       url: https://bereshit.wrootpress.com/witnesses/angelom-gen-1-2-tohu/
-      evidence: The anonymous alternate reading is glossed word by word as invisible and unformed, corresponding to the two
-        adjectives here.
+      evidence: The anonymous alternate reading is glossed word by word as invisible and unformed, corresponding to the
+        two adjectives here.
     - id: ambrose-paradiso-schenkl
       status: text-inspected
       locator: Section 26, Genesis 2:16–17
@@ -1606,24 +1977,24 @@ books:
       status: text-inspected
       locator: PG 54, cols. 582–584, sermon I, §2
       url: https://www.mignereadingroom.org/PG/54/mt/migne_581/581-584bis.html
-      evidence: Moses begins with visible heaven and earth. Chrysostom compares the teaching on creation in the Psalms, Acts,
-        Colossians and John.
+      evidence: Moses begins with visible heaven and earth. Chrysostom compares the teaching on creation in the Psalms,
+        Acts, Colossians and John.
     - id: chrysostom-english
       status: text-inspected
       locator: Sermon I, §2, corresponding to Greek cols. 582–584
       url: https://www.mignereadingroom.org/PG/54/mt/migne_581/581-584bis.html
-      evidence: Moses begins with visible heaven and earth. Chrysostom compares the teaching on creation in the Psalms, Acts,
-        Colossians and John.
+      evidence: Moses begins with visible heaven and earth. Chrysostom compares the teaching on creation in the Psalms,
+        Acts, Colossians and John.
     - id: augustine-locutiones-gen
       status: text-inspected
       locator: Book 1, §2, printed p. 507
       url: https://archive.org/details/corpusscriptoru10wiengoog/page/n533/mode/1up
       evidence: Zycha, CSEL 28.1, Genesis, §2, printed p. 507. Augustine compares the repeated preposition in the birds’
-        relation to the firmament and humanity’s relation to the divine image. He records the rendering ad imaginem
-        in Latin copies.
+        relation to the firmament and humanity’s relation to the divine image. He records the rendering ad imaginem in Latin
+        copies.
     - id: ambrose-ioseph-schenkl
       status: text-inspected
-      locator: "Chapter 1, §2, printed p. 74"
+      locator: Chapter 1, §2, printed p. 74
       url: https://archive.org/details/corpusscriptoru13wiengoog/page/n132/mode/1up
       evidence: Ambrose asks readers to see Joseph’s chastity in Jacob’s preference and the resentment it provoked.
     - id: augustine-inperfectus-image
@@ -1633,9 +2004,10 @@ books:
       evidence: The later addition compares the plural command with the singular account of what God did.
     - id: ambrose-patriarchis-schenkl
       status: text-inspected
-      locator: "Section 16, printed p. 133"
+      locator: Section 16, printed p. 133
       url: https://archive.org/details/corpusscriptoru13wiengoog/page/n191/mode/1up
-      evidence: The connection of Judah and Levi in Matthew’s genealogy and the full Judah oracle introduces the conjunction of priestly and royal descent. Hebrews’ declaration of the Lord’s descent from Judah is expressly adduced and explained.
+      evidence: The connection of Judah and Levi in Matthew’s genealogy and the full Judah oracle introduces the conjunction
+        of priestly and royal descent. Hebrews’ declaration of the Lord’s descent from Judah is expressly adduced and explained.
     - id: augustine-zycha-heptateuch
       edition_id: edition.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014
       artifact_id: artifact.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.book-1-complete-questions-1ff0e22c
@@ -1653,14 +2025,12 @@ books:
       status: text-inspected
       locator: Capitulum 1, interlinear gloss 03_interl1
       url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=03&chapitre=03_1#03_interl1
-      evidence: The interlinear gloss gives three readings of the beginning, including creation in
-        the Son.
+      evidence: The interlinear gloss gives three readings of the beginning, including creation in the Son.
     - id: theodoret-octateuch-cua
       status: edition-contents-inspected
       locator: Vol. 1, Questions on Genesis, p. 1
       url: https://toc.library.ethz.ch/objects/pdf/z01_978-0-8132-1498-6_01.pdf#page=2
-      evidence: The volume’s contents separately identify the questions on Genesis and give their
-        opening page.
+      evidence: The volume’s contents separately identify the questions on Genesis and give their opening page.
     held_example: passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.88
   Ex:
     witnesses:
@@ -1748,8 +2118,8 @@ books:
       status: text-inspected
       locator: Book 2, §2, printed p. 541
       url: https://archive.org/details/corpusscriptoru10wiengoog/page/n567/mode/1up
-      evidence: Book 2, entry 2, on Exodus, Zycha, CSEL 28.1 (1894), p. 541. Augustine reads the midwives’ houses as
-        household means, comparing them to Jacob’s own house and the growth of Laban’s wealth.
+      evidence: Book 2, entry 2, on Exodus, Zycha, CSEL 28.1 (1894), p. 541. Augustine reads the midwives’ houses as household
+        means, comparing them to Jacob’s own house and the growth of Laban’s wealth.
     - id: augustine-zycha-heptateuch
       edition_id: edition.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014
       artifact_id: artifact.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.book-2-complete-questions-5c1be04f
@@ -1773,14 +2143,12 @@ books:
       status: text-inspected
       locator: Capitulum 1, interlinear gloss 04_interl2150
       url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=04&chapitre=04_1#04_interl2150
-      evidence: The interlinear gloss reads the entry into Egypt beside the psalmist’s language of
-        innocence.
+      evidence: The interlinear gloss reads the entry into Egypt beside the psalmist’s language of innocence.
     - id: theodoret-octateuch-cua
       status: edition-contents-inspected
       locator: Vol. 1, Questions on Exodus, p. 222
       url: https://toc.library.ethz.ch/objects/pdf/z01_978-0-8132-1498-6_01.pdf#page=2
-      evidence: The volume’s contents separately identify the questions on Exodus and give their opening
-        page.
+      evidence: The volume’s contents separately identify the questions on Exodus and give their opening page.
     held_example: passage.irenaeus.adversus-haereses.roberts-rambaut-coxe-anf1-1887.4.14.3.checked
   Lev:
     witnesses:
@@ -1793,8 +2161,8 @@ books:
       status: text-inspected
       locator: Book 3, §1, printed p. 570
       url: https://archive.org/details/corpusscriptoru10wiengoog/page/n596/mode/1up
-      evidence: Book 3, entry 1, on Leviticus, Zycha, CSEL 28.1 (1894), p. 570. Augustine studies the wording “Homo
-        ex uobis si obtulerit dona domino a pecoribus…” in the biblical passage.
+      evidence: Book 3, entry 1, on Leviticus, Zycha, CSEL 28.1 (1894), p. 570. Augustine studies the wording “Homo ex uobis
+        si obtulerit dona domino a pecoribus…” in the biblical passage.
     - id: augustine-zycha-heptateuch
       edition_id: edition.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014
       artifact_id: artifact.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.book-3-complete-questions-e51819ee
@@ -1818,14 +2186,21 @@ books:
       status: text-inspected
       locator: Capitulum 1, marginal gloss 05_marg1832
       url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=05&chapitre=05_1#05_marg1832
-      evidence: The marginal gloss attributed to Hesychius explicitly compares the Septuagint verb
-        for calling Moses with the calling of Bezalel.
+      evidence: The marginal gloss attributed to Hesychius explicitly compares the Septuagint verb for calling Moses with
+        the calling of Bezalel.
     - id: theodoret-octateuch-cua
       status: edition-contents-inspected
       locator: Vol. 2, Questions on Leviticus, p. 2
       url: https://toc.library.ethz.ch/objects/pdf/z01_978-0-8132-1498-6_01.pdf#page=4
-      evidence: The volume’s contents separately identify the questions on Leviticus and give their
-        opening page.
+      evidence: The volume’s contents separately identify the questions on Leviticus and give their opening page.
+    - id: origen-leviticus-sophia-pg12
+      status: text-inspected
+      locator: Homilies 1–16 (1.1–16.7), PG 12 cols. 405–573; explicit LXX/Hebrew notes at 2.5, 3.6, 5.12, 12.5, 14.4
+      url: https://sophiascriptura.com/fathers/origen-homiliae-leviticum/
+      evidence: All 107 sections inspected. In 12.5 (Lev 21:13–14) Origen explicitly notes that the Hebrews lack the Septuagint
+        reading 'of his own race'; in 2.5 (Lev 4:27) he checks all Greek translators; in 3.6 (Lev 5:16) and 5.12 (Lev 7:30)
+        he expounds underlying Greek sacrificial terms; and in 14.4 (Lev 24:15–16) he expounds the distinctive Septuagint
+        penalty clause.
     held_example: passage.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.3.4
   Num:
     witnesses:
@@ -1838,8 +2213,8 @@ books:
       status: text-inspected
       locator: Book 4, §2, printed p. 582
       url: https://archive.org/details/corpusscriptoru10wiengoog/page/n608/mode/1up
-      evidence: Book 4, entry 2, on Numbers, Zycha, CSEL 28.1 (1894), p. 582. Augustine studies the wording “Filiis
-        Symeon secundum propinquitates eorum. secundum populos eorum, secundum…” in the biblical passage.
+      evidence: Book 4, entry 2, on Numbers, Zycha, CSEL 28.1 (1894), p. 582. Augustine studies the wording “Filiis Symeon
+        secundum propinquitates eorum. secundum populos eorum, secundum…” in the biblical passage.
     - id: augustine-zycha-heptateuch
       edition_id: edition.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014
       artifact_id: artifact.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.book-4-complete-questions-f2ddbccb
@@ -1857,14 +2232,25 @@ books:
       status: text-inspected
       locator: Capitulum 1, interlinear gloss 06_interl6
       url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=06&chapitre=06_1#06_interl6
-      evidence: The interlinear gloss on eligibility for the census reads maturity as a matter of
-        virtue as well as years.
+      evidence: The interlinear gloss on eligibility for the census reads maturity as a matter of virtue as well as years.
     - id: theodoret-octateuch-cua
       status: edition-contents-inspected
       locator: Vol. 2, Questions on Numbers, p. 86
       url: https://toc.library.ethz.ch/objects/pdf/z01_978-0-8132-1498-6_01.pdf#page=4
-      evidence: The volume’s contents separately identify the questions on Numbers and give their
-        opening page.
+      evidence: The volume’s contents separately identify the questions on Numbers and give their opening page.
+    - id: origen-homiliae-numeros-sophia-latin
+      status: text-inspected
+      locator: Prologue 0.1 and Homilies 1–28 (sections 1.1–28.4), PG 12:583b–804a
+      url: https://sophiascriptura.com/fathers/origen-homiliae-numeros/read/
+      evidence: Complete Latin text inspected across all 146 Baehrens sections. Directly expounds Septuagint Numbers readings
+        including Levitical service ages 25–50 (Hom. 4.2, 5.2 on Num 4:3, 47), the compound curse verb (Hom. 15.2–3 on Num
+        23:7–8), Gog for Agag (Hom. 17.5 on Num 24:7), and seventy-two palms at Elim (Hom. 27.11 on Num 33:9).
+    - id: origen-homiliae-numeros-sophia-claude
+      status: text-inspected
+      locator: Prologue 0.1 and Homilies 1–28 (sections 1.1–28.4), PG 12:583b–804a
+      url: https://sophiascriptura.com/fathers/origen-homiliae-numeros/read/
+      evidence: Complete CC0 Claude English translation inspected across all 146 Baehrens sections, aligned 1:1 with Rufinus's
+        PG 12 Latin witness.
     held_example: passage.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.4.3
   Deut:
     witnesses:
@@ -1872,10 +2258,10 @@ books:
       status: text-inspected
       locator: Garnier 1884, gloss 23.2, PL 131, col. 96. Swete, Deut 6:13, p. 355.
       url: https://archive.org/download/theoldtestamenti00unknuoft/page/n386.jpg?scale=2
-      evidence: Haimo distinguishes the adoration and service owed to God. Swete’s Deuteronomy 6:13 prints φοβηθήσῃ and αὐτῷ
-        λατρεύσεις. Its apparatus records προσκυνήσεις for φοβηθήσῃ, the addition of μόνῳ after αὐτῷ and a form of λατρεύω
-        in witness A. Haimo’s quotation also corresponds to the Gospel forms of the command. No particular Greek witness
-        is identified by him.
+      evidence: Haimo distinguishes the adoration and service owed to God. Swete’s Deuteronomy 6:13 prints φοβηθήσῃ and
+        αὐτῷ λατρεύσεις. Its apparatus records προσκυνήσεις for φοβηθήσῃ, the addition of μόνῳ after αὐτῷ and a form of
+        λατρεύω in witness A. Haimo’s quotation also corresponds to the Gospel forms of the command. No particular Greek
+        witness is identified by him.
     - id: theodoret-octateuch-sophia-greek
       status: text-inspected
       locator: Book and question 5.13, 5.28, 5.42
@@ -1908,9 +2294,10 @@ books:
         ad flumen magnum, flumen Euphraten. non dixit: usque…” in the biblical passage.'
     - id: ambrose-patriarchis-schenkl
       status: text-inspected
-      locator: "Section 59, printed p. 160"
+      locator: Section 59, printed p. 160
       url: https://archive.org/details/corpusscriptoru13wiengoog/page/n218/mode/1up
-      evidence: Rest between the shoulders is read as good works. Issachar’s shoulder and Paul’s planting supply Ambrose’s closing comparison.
+      evidence: Rest between the shoulders is read as good works. Issachar’s shoulder and Paul’s planting supply Ambrose’s
+        closing comparison.
     - id: augustine-zycha-heptateuch
       edition_id: edition.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-1895
       artifact_id: artifact.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-1895.deuteronomy-questions-3fa9c200
@@ -1941,14 +2328,12 @@ books:
       status: text-inspected
       locator: Capitulum 1, marginal gloss 07_marg770
       url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=07&chapitre=07_1#07_marg770
-      evidence: The marginal gloss attributed to Jerome explains how the opening names the speaker
-        of Deuteronomy.
+      evidence: The marginal gloss attributed to Jerome explains how the opening names the speaker of Deuteronomy.
     - id: theodoret-octateuch-cua
       status: edition-contents-inspected
       locator: Vol. 2, Questions on Deuteronomy, p. 170
       url: https://toc.library.ethz.ch/objects/pdf/z01_978-0-8132-1498-6_01.pdf#page=4
-      evidence: The volume’s contents separately identify the questions on Deuteronomy and give their
-        opening page.
+      evidence: The volume’s contents separately identify the questions on Deuteronomy and give their opening page.
     held_example: passage.irenaeus.adversus-haereses.roberts-rambaut-coxe-anf1-1887.4.18.1.checked
   Jos:
     witnesses:
@@ -1961,8 +2346,8 @@ books:
       status: text-inspected
       locator: Book 6, §1, printed p. 613
       url: https://archive.org/details/corpusscriptoru10wiengoog/page/n639/mode/1up
-      evidence: Book 6, entry 1, on Joshua, Zycha, CSEL 28.1 (1894), p. 613. Augustine studies the wording “Uos autem
-        transibitis expediti priores fratribus uestris, omnis fortis…” in the biblical passage.
+      evidence: Book 6, entry 1, on Joshua, Zycha, CSEL 28.1 (1894), p. 613. Augustine studies the wording “Uos autem transibitis
+        expediti priores fratribus uestris, omnis fortis…” in the biblical passage.
     - id: challoner-old-testament-notes
       status: text-inspected
       locator: Josue 8:12, verse annotation
@@ -1980,14 +2365,12 @@ books:
       status: text-inspected
       locator: Capitulum 1, interlinear gloss 08_interl3
       url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=08&chapitre=08_1#08_interl3
-      evidence: An interlinear gloss alongside Joshua’s opening invokes Christ’s fulfillment of the
-        law.
+      evidence: An interlinear gloss alongside Joshua’s opening invokes Christ’s fulfillment of the law.
     - id: theodoret-octateuch-cua
       status: edition-contents-inspected
       locator: Vol. 2, Questions on Joshua, p. 260
       url: https://toc.library.ethz.ch/objects/pdf/z01_978-0-8132-1498-6_01.pdf#page=4
-      evidence: The volume’s contents separately identify the questions on Joshua and give their opening
-        page.
+      evidence: The volume’s contents separately identify the questions on Joshua and give their opening page.
     held_example: passage.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.6.1
   Judg:
     witnesses:
@@ -2000,8 +2383,8 @@ books:
       status: text-inspected
       locator: Book 7, §1, printed p. 620
       url: https://archive.org/details/corpusscriptoru10wiengoog/page/n646/mode/1up
-      evidence: Book 7, entry 1, on Judges, Zycha, CSEL 28.1 (1894), p. 620. Augustine studies the wording “Et factum
-        est, postquam defunctus est Iesus, interrogabant filii…” in the biblical passage.
+      evidence: Book 7, entry 1, on Judges, Zycha, CSEL 28.1 (1894), p. 620. Augustine studies the wording “Et factum est,
+        postquam defunctus est Iesus, interrogabant filii…” in the biblical passage.
     - id: challoner-old-testament-notes
       status: text-inspected
       locator: Judges 13:13, verse annotation
@@ -2024,8 +2407,20 @@ books:
       status: edition-contents-inspected
       locator: Vol. 2, Questions on Judges, p. 308
       url: https://toc.library.ethz.ch/objects/pdf/z01_978-0-8132-1498-6_01.pdf#page=4
-      evidence: The volume’s contents separately identify the questions on Judges and give their opening
-        page.
+      evidence: The volume’s contents separately identify the questions on Judges and give their opening page.
+    - id: origen-homiliae-iudices-pg12-latin
+      status: text-inspected
+      locator: Hom. Judg. 1.1–9.2 (PG 12:951a–990b), esp. 5.4, 6.2, 6.6
+      url: https://sophiascriptura.com/fathers/origen-homiliae-iudices/read/
+      evidence: All 41 Latin sections inspected. Hom. 5.4 quotes and expounds the Septuagint addition in Judg 4:8 ('quia
+        nescio diem in qua mittet Dominus angelum suum mecum', Swete Judg 4:8); Hom. 6.2 expounds 'inchoantibus ducibus
+        in Israel' (Judg 5:2) and Hom. 6.6 expounds 'Domine, humilia mihi fortiores me' (Judg 5:13).
+    - id: origen-homiliae-iudices-claude-english
+      status: text-inspected
+      locator: Hom. Judg. 1.1–9.2, parallel CC0 English, esp. 5.4, 6.2, 6.6
+      url: https://sophiascriptura.com/fathers/origen-homiliae-iudices/read/
+      evidence: All 41 English sections verified side by side against the Latin text, rendering Origen's exposition of Septuagint
+        Judg 4:8, 5:2, and 5:13.
     held_example: passage.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.7.2
   Ruth:
     witnesses:
@@ -2043,14 +2438,12 @@ books:
       status: text-inspected
       locator: Capitulum 1, marginal gloss 10_marg325
       url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=10&chapitre=10_1#10_marg325
-      evidence: The opening famine is read as a scarcity of spiritual teachers and of the word of
-        God.
+      evidence: The opening famine is read as a scarcity of spiritual teachers and of the word of God.
     - id: theodoret-octateuch-cua
       status: edition-contents-inspected
       locator: Vol. 2, Questions on Ruth, p. 362
       url: https://toc.library.ethz.ch/objects/pdf/z01_978-0-8132-1498-6_01.pdf#page=4
-      evidence: The volume’s contents separately identify the questions on Ruth and give their opening
-        page.
+      evidence: The volume’s contents separately identify the questions on Ruth and give their opening page.
     held_example: passage.ambrose.expositio-evangelii-secundum-lucam.csel-32-4-schenkl-1902.3.33
   1Kings:
     witnesses:
@@ -2068,13 +2461,32 @@ books:
       status: text-inspected
       locator: Capitulum 1, marginal gloss 12_marg449
       url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=12&chapitre=12_1#12_marg449
-      evidence: The opening margin discusses authorship of the first book of Kings up to Samuel’s
-        death and its continuation.
+      evidence: The opening margin discusses authorship of the first book of Kings up to Samuel’s death and its continuation.
     - id: theodoret-kingdoms-pg80
       status: text-inspected
       locator: I Kingdoms, opening; PG 80, col. 529–532
       url: https://www.matia.gr/pisth/pdf/pg_migne/Theodoretus_of_Cyrrhus_PG_80-84/Quaestiones_in_libros_Regnorum_et_Paralipomenon.pdf#page=1
       evidence: The first question asks whether Samuel was a priest or a Levite.
+    - id: theodoret-regnorum-sophia-greek
+      status: text-inspected
+      locator: 1 Kingdoms Questions 1.1–1.65 (e.g., 1.10, 1.51, 1.54, 1.60), PG 80 cols. 529–596
+      url: https://sophiascriptura.com/fathers/theodoret-quaestiones-regnorum/read/
+      evidence: Expounds distinctive Septuagint readings and transliterations of 1 Kingdoms, including bergaz (1.10 on 1
+        Kgdms 6:8), amattara and Argoun (1.51 on 20:20, 41), neessar (1.54 on 21:7), and lampene (1.60 on 26:5), alongside
+        Aquila and Symmachus.
+    - id: chrysostom-hom-anna-sophia-pg54
+      status: text-inspected
+      locator: Homilies 1.4–5.3 (PG 54, cols. 631–676)
+      url: https://sophiascriptura.com/fathers/chrysostom-hom-anna/read/
+      evidence: Chrysostom expounds Septuagint 1 Kingdoms 1–2 in detail, commenting directly on LXX readings including Hannah’s
+        vow against wine and strong drink (1:11), Eli’s servant rebuking her (1:14), the three-year-old calf (1:24), and
+        the opening verses of Hannah’s canticle (2:1–5).
+    - id: chrysostom-hom-david-saul-sophia-pg54
+      status: text-inspected
+      locator: Homilies 1.2–3.9 (PG 54, cols. 675–708)
+      url: https://sophiascriptura.com/fathers/chrysostom-hom-david-saul/read/
+      evidence: Chrysostom expounds Septuagint 1 Kingdoms 17–19 and continuously expounds the cave at Engaddi across 1 Kingdoms
+        24:4–23.
     held_example: passage.augustine.de-civitate-dei.dods-1871.17.5
   2Kings:
     witnesses:
@@ -2092,13 +2504,30 @@ books:
       status: text-inspected
       locator: Capitulum 1, marginal gloss 13_marg733
       url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=13&chapitre=13_1#13_marg733
-      evidence: The gloss on the Amalekite reports an identification with the son of Doeg, under Rabanus’s
-        name.
+      evidence: The gloss on the Amalekite reports an identification with the son of Doeg, under Rabanus’s name.
     - id: theodoret-kingdoms-pg80
       status: text-inspected
       locator: II Kingdoms, opening; PG 80, col. 597
       url: https://www.matia.gr/pisth/pdf/pg_migne/Theodoretus_of_Cyrrhus_PG_80-84/Quaestiones_in_libros_Regnorum_et_Paralipomenon.pdf#page=18
       evidence: The first question defends David’s response to the man who reported Saul’s death.
+    - id: theodoret-regnorum-sophia-greek
+      status: text-inspected
+      locator: 2 Kingdoms Questions 2.1–2.45 (e.g., 2.2, 2.17, 2.40), PG 80 cols. 597–666
+      url: https://sophiascriptura.com/fathers/theodoret-quaestiones-regnorum/read/
+      evidence: Expounds Septuagint vocabulary in 2 Kingdoms including chlidon (2.2 on 2 Kgdms 1:10), the valley of the
+        Titans/Rephaim (2.17 on 5:18), and plinthion (2.40 on 20:23), citing Aquila and Symmachus.
+    - id: chrysostom-hom-david-saul-sophia-pg54
+      status: text-inspected
+      locator: Homilies 2.5 and 3.9 (PG 54, cols. 675–708)
+      url: https://sophiascriptura.com/fathers/chrysostom-hom-david-saul/read/
+      evidence: Chrysostom quotes and expounds David’s lament over Saul and Jonathan on the mountains of Gilboa (2 Kingdoms
+        1:21–23) and his kindness to Mephibosheth (2 Kingdoms 9).
+    - id: ambrose-apologia-david-sophia-csel32
+      status: text-inspected
+      locator: Sections 2–40 (CSEL 32.2:299–324)
+      url: https://sophiascriptura.com/fathers/ambrose-apologia-david/read/
+      evidence: Ambrose expounds 2 Kingdoms 11–12 both literally and figuratively (Bathsheba, Uriah, Nathan’s parable) and
+        surveys David’s deeds across 2 Kingdoms 3, 6, 15–18, 21, 23, and 24.
     held_example: passage.augustine.de-civitate-dei.dods-1871.17.9
   3Kings:
     witnesses:
@@ -2134,28 +2563,42 @@ books:
         refusal.
     - id: bede-kings-giles-1844
       status: text-inspected
-      locator: "Question 11, opening on p. 241, on 3 Kings 6:2 and 2 Paralipomenon 3:4"
+      locator: Question 11, opening on p. 241, on 3 Kings 6:2 and 2 Paralipomenon 3:4
       url: https://archive.org/details/CompleteWorksOfVenerableBedeV08/page/n254/mode/1up
-      evidence: The explanation compares the height of Solomon’s temple with the height of the porch. Two incorrect parenthetical addresses in Giles are preserved in the source text.
+      evidence: The explanation compares the height of Solomon’s temple with the height of the porch. Two incorrect parenthetical
+        addresses in Giles are preserved in the source text.
     - id: glossa-irht
       status: text-inspected
       locator: Capitulum 1, marginal gloss 14_marg901
       url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=14&chapitre=14_1#14_marg901
-      evidence: The margin addresses the aged David and the problem posed by taking the account only
-        at the literal level.
+      evidence: The margin addresses the aged David and the problem posed by taking the account only at the literal level.
     - id: theodoret-kingdoms-pg80
       status: text-inspected
       locator: III Kingdoms, opening; PG 80, col. 668
       url: https://www.matia.gr/pisth/pdf/pg_migne/Theodoretus_of_Cyrrhus_PG_80-84/Quaestiones_in_libros_Regnorum_et_Paralipomenon.pdf#page=36
       evidence: The opening asks what prompted Nathan to enlist Bathsheba after the feast.
+    - id: theodoret-regnorum-sophia-greek
+      status: text-inspected
+      locator: 3 Kingdoms Questions 3.1–3.68 (e.g., 3.21, 3.28–3.29, 3.41–3.42, 3.61–3.66), PG 80 cols. 667–744
+      url: https://sophiascriptura.com/fathers/theodoret-quaestiones-regnorum/read/
+      evidence: Follows Septuagint 3 Kingdoms structure and wording, including the LXX miscellanies (3.10–3.11, 3.19, 3.41–3.42,
+        3.48–3.49), the LXX dedication stanza and 'book of the song' (3.28–3.29 on LXX 8:53a), and the LXX 20/21 order placing
+        Naboth before Ben-hadad (3.61–3.66).
+    - id: challoner-old-testament-notes
+      status: text-inspected
+      locator: 3 Kings (1 Kings) 7:26, verse annotation
+      url: https://www.gutenberg.org/ebooks/1581
+      evidence: Challoner reconciles the laver’s two thousand bates (usually put in) with the three thousand measures in
+        2 Paralipomenon 4:5 (Gutenberg eBook 1581, lines 35535–35537).
     held_example: passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.177
   4Kings:
     witnesses:
     - id: bede-kings-giles-1844
       status: text-inspected
-      locator: "Question 18, opening on p. 249, on 4 Kings 11:6"
+      locator: Question 18, opening on p. 249, on 4 Kings 11:6
       url: https://archive.org/details/CompleteWorksOfVenerableBedeV08/page/n262/mode/1up
-      evidence: Bede explains the sabbath rotations of the guards protecting Joas and identifies the corresponding groups in Chronicles.
+      evidence: Bede explains the sabbath rotations of the guards protecting Joas and identifies the corresponding groups
+        in Chronicles.
     - id: glossa-irht
       status: text-inspected
       locator: Capitulum 1, marginal gloss 15_marg1219
@@ -2170,8 +2613,21 @@ books:
       status: text-inspected
       locator: Book II, ch. XXII; Manasses’ reign (4 Kings 21)
       url: https://www.newadvent.org/fathers/07152.htm
-      evidence: The compiler names Fourth Kings and combines the account of the king’s acts with the
-        account of his repentance in Chronicles.
+      evidence: The compiler names Fourth Kings and combines the account of the king’s acts with the account of his repentance
+        in Chronicles.
+    - id: theodoret-regnorum-sophia-greek
+      status: text-inspected
+      locator: 4 Kingdoms Questions 4.1–4.57 (e.g., 4.9, 4.11, 4.18, 4.20, 4.37, 4.55), PG 80 cols. 745–800
+      url: https://sophiascriptura.com/fathers/theodoret-quaestiones-regnorum/read/
+      evidence: Expounds Septuagint transliterations and readings of 4 Kingdoms including aphpho (4.9 on 2:14), nokedei
+        (4.11 on 3:4), Elaad (4.18 on 4:34), Phelmouni (4.20 on 6:8), messae and saderoth (4.37 on 11:6–8), and Kadeseim
+        (4.55 on 23:7).
+    - id: challoner-old-testament-notes
+      status: text-inspected
+      locator: 4 Kings (2 Kings) 4:31, verse annotation
+      url: https://www.gutenberg.org/ebooks/1581
+      evidence: Challoner summarizes St. Augustine’s typological reading of Eliseus’s staff and raising of the Sunamitess’s
+        son (Gutenberg eBook 1581, lines 38423–38431).
   1Par:
     witnesses:
     - id: glossa-irht
@@ -2184,6 +2640,18 @@ books:
       locator: I Paralipomena, opening; PG 80, col. 801
       url: https://www.matia.gr/pisth/pdf/pg_migne/Theodoretus_of_Cyrrhus_PG_80-84/Quaestiones_in_libros_Regnorum_et_Paralipomenon.pdf#page=71
       evidence: The introduction reads the title as supplying matters omitted by the narrator of Kingdoms.
+    - id: theodoret-regnorum-sophia-greek
+      status: text-inspected
+      locator: 1 Chronicles Expositions 5.1–5.2, PG 80 cols. 801–818
+      url: https://sophiascriptura.com/fathers/theodoret-quaestiones-regnorum/read/
+      evidence: Comments on Septuagint 1 Paralipomena including the LXX plus 'and Samuel the prophet answered him' in 10:13
+        (5.1; cf. 1.63), the Nethinim (5.1), cherchal cake, and kaphphore temple vessels (5.2).
+    - id: challoner-old-testament-notes
+      status: text-inspected
+      locator: 1 Paralipomenon (1 Chronicles) 21:12, verse annotation
+      url: https://www.gutenberg.org/ebooks/1581
+      evidence: Challoner reconciles the three years of famine with the three prior years in 2 Kings 21:1 and the seven
+        years in 2 Kings 24:13 (Gutenberg eBook 1581, lines 43468–43471).
     held_example: passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.177
   2Par:
     witnesses:
@@ -2196,28 +2664,45 @@ books:
       status: text-inspected
       locator: II Paralipomena, opening; PG 80, col. 820
       url: https://www.matia.gr/pisth/pdf/pg_migne/Theodoretus_of_Cyrrhus_PG_80-84/Quaestiones_in_libros_Regnorum_et_Paralipomenon.pdf#page=76
-      evidence: The opening distinguishes the location of Moses’ tabernacle at Gibeon from that of
-        the ark.
+      evidence: The opening distinguishes the location of Moses’ tabernacle at Gibeon from that of the ark.
     - id: apostolic-constitutions
       status: text-inspected
       locator: Book II, ch. XXII; the captivity and restoration of Manasses (2 Chronicles 33)
       url: https://www.newadvent.org/fathers/07152.htm
-      evidence: The compiler explicitly names the second book of Chronicles alongside the fourth book
-        of Kings. The account of repentance grounds his instruction to bishops.
+      evidence: The compiler explicitly names the second book of Chronicles alongside the fourth book of Kings. The account
+        of repentance grounds his instruction to bishops.
+    - id: theodoret-regnorum-sophia-greek
+      status: text-inspected
+      locator: 2 Chronicles Expositions 5.3–5.4, PG 80 cols. 819–858
+      url: https://sophiascriptura.com/fathers/theodoret-quaestiones-regnorum/read/
+      evidence: Comments on Septuagint 2 Paralipomena including 'Joel the seer' (5.3 on LXX 2 Par 9:29), the Amazoneim (5.4
+        on LXX 14:15 and 22:1), and keresim divination (5.4 on LXX 35:19a).
+    - id: challoner-old-testament-notes
+      status: text-inspected
+      locator: 2 Paralipomenon (2 Chronicles) 22:2, verse annotation
+      url: https://www.gutenberg.org/ebooks/1581
+      evidence: Challoner notes the Greek Bible variant for Ochozias’s accession age against the Vulgate forty-two (Gutenberg
+        eBook 1581, lines 46266–46267).
   1Esd:
     witnesses:
     - id: glossa-irht
       status: text-inspected
       locator: Capitulum 1, interlinear gloss 18_interl2
       url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=18&chapitre=18_1#18_interl2
-      evidence: An interlinear gloss places fulfillment of the word of the Lord alongside Christ’s
-        teaching about fulfilling Scripture.
+      evidence: An interlinear gloss places fulfillment of the word of the Lord alongside Christ’s teaching about fulfilling
+        Scripture.
     - id: rabanus-stockholm-a138
       status: catalogue-only
       locator: A 138, ff. 43r–79r
       url: https://manuscripta.se/ms/101126
-      evidence: The holding library identifies a distinct section treating Ezra and Nehemiah. The
-        folios delimit the catalogue section.
+      evidence: The holding library identifies a distinct section treating Ezra and Nehemiah. The folios delimit the catalogue
+        section.
+    - id: challoner-old-testament-notes
+      status: text-inspected
+      locator: 1 Esdras (Ezra) 2:64, verse annotation
+      url: https://www.gutenberg.org/ebooks/1581
+      evidence: Challoner accounts for the total of forty-two thousand three hundred and sixty returning exiles by including
+        Israelites from the other tribes (Gutenberg eBook 1581, lines 48099–48102).
   2Esd:
     witnesses:
     - id: glossa-irht
@@ -2229,8 +2714,14 @@ books:
       status: catalogue-only
       locator: A 138, ff. 43r–79r
       url: https://manuscripta.se/ms/101126
-      evidence: The holding library identifies a distinct section treating Ezra and Nehemiah. The
-        folios delimit the catalogue section.
+      evidence: The holding library identifies a distinct section treating Ezra and Nehemiah. The folios delimit the catalogue
+        section.
+    - id: challoner-old-testament-notes
+      status: text-inspected
+      locator: 2 Esdras (Nehemiah) 9:7, verse annotation
+      url: https://www.gutenberg.org/ebooks/1581
+      evidence: Challoner explains the fire of the Chaldeans as Ur in Chaldea, spiritual tribulations, or the rabbinical
+        literal tradition (Gutenberg eBook 1581, lines 49836–49840).
   Tob:
     witnesses:
     - id: tobia-original
@@ -2247,8 +2738,14 @@ books:
       status: text-inspected
       locator: Capitulum 1, marginal gloss 22_marg367
       url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=22&chapitre=22_1#22_marg367
-      evidence: The first marginal note attributed to Bede distinguishes the narrative’s moral teaching
-        from a further level of interpretation.
+      evidence: The first marginal note attributed to Bede distinguishes the narrative’s moral teaching from a further level
+        of interpretation.
+    - id: challoner-old-testament-notes
+      status: text-inspected
+      locator: Tobias (Tobit) 3:7, verse annotation
+      url: https://www.gutenberg.org/ebooks/1581
+      evidence: Challoner compares the Vulgate Rages with the Greek Ecbatana and distinguishes the two Median cities named
+        Rages (Gutenberg eBook 1581, lines 50722–50724).
   Jdt:
     witnesses:
     - id: glossa-irht
@@ -2260,8 +2757,13 @@ books:
       status: catalogue-only
       locator: A 138, ff. 79v–90v
       url: https://manuscripta.se/ms/101126
-      evidence: The holding library identifies a distinct section treating Judith. The folios delimit
-        the catalogue section.
+      evidence: The holding library identifies a distinct section treating Judith. The folios delimit the catalogue section.
+    - id: challoner-old-testament-notes
+      status: text-inspected
+      locator: Judith 8:1, verse annotation
+      url: https://www.gutenberg.org/ebooks/1581
+      evidence: Challoner notes the Greek reading son of Israel for Simeon the son of Ruben and compares Judith’s genealogy
+        with 1 Kings 1:1 and 9:1 (Gutenberg eBook 1581, lines 52213–52220).
   Esth:
     witnesses:
     - id: glossa-irht
@@ -2273,15 +2775,28 @@ books:
       status: text-inspected
       locator: Caput I, first lemma and exposition, PL 109, 636C–637A; Esth 1:1–2
       url: https://la.wikisource.org/wiki/Expositio_in_librum_Esther_(Rabanus_Maurus)
-      evidence: The paragraph compares the identification of Ahasuerus against Josephus, Ezra and
-        Eusebius. It closes before the following lemma on Susa.
+      evidence: The paragraph compares the identification of Ahasuerus against Josephus, Ezra and Eusebius. It closes before
+        the following lemma on Susa.
     - id: origen-africanus
       status: text-inspected
       locator: Letter to Africanus §3, the prayers of Mordecai and Esther and the two royal letters
       url: https://www.newadvent.org/fathers/0414.htm
-      evidence: Origen distinguishes both prayers and the two royal letters in Greek Esther from the
-        Hebrew copies, and describes the prayers as edifying. His comparison addresses precisely the
-        additions Rabanus excluded.
+      evidence: Origen distinguishes both prayers and the two royal letters in Greek Esther from the Hebrew copies, and
+        describes the prayers as edifying. His comparison addresses precisely the additions Rabanus excluded.
+    - id: rabanus-esther-pl109-ch1-14
+      status: text-inspected
+      locator: Praefatio and Capita I–XIV, PL 109, 635C–670D; Esth 1:1–10:3
+      url: https://la.wikisource.org/wiki/Expositio_in_librum_Esther_(Rabanus_Maurus)
+      evidence: All fourteen chapters and the dedicatory preface inspected in esther-text-6ee8f395. Caput XI (PL 109, 664B)
+        cites Greek Esth 13:9 in support of God's universal dominion, while Caput XIV explicitly terminates the commentary
+        at Esth 10:3 ('ubi historia Esther apud Hebraeos finem habet'), matching the preface's exclusion of the obelized
+        Greek additions.
+    - id: challoner-old-testament-notes
+      status: text-inspected
+      locator: Esther 10:4, verse annotation
+      url: https://www.gutenberg.org/ebooks/1581
+      evidence: Challoner transmits St. Jerome’s notice that the subsequent Greek additions stand in the Septuagint rather
+        than the Hebrew (Gutenberg eBook 1581, lines 53812–53815).
     held_example: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.assuerus-regnum
   Job:
     witnesses:
@@ -2331,16 +2846,13 @@ books:
       status: text-inspected
       locator: Capitulum 1, interlinear gloss 25_interl1862
       url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=25&chapitre=25_1#25_interl1862
-      evidence: The interlinear gloss makes Job’s goodness among Gentiles part of his praise and compares
-        Lot in Sodom.
+      evidence: The interlinear gloss makes Job’s goodness among Gentiles part of his praise and compares Lot in Sodom.
     - id: origen-africanus
       status: text-inspected
-      locator: Letter to Africanus §§3–4, the expanded speech of Job’s wife, the book’s close, and
-        omissions in the Greek
+      locator: Letter to Africanus §§3–4, the expanded speech of Job’s wife, the book’s close, and omissions in the Greek
       url: https://www.newadvent.org/fathers/0414.htm
-      evidence: Origen compares readings in Job with the Hebrew, Aquila and the copies used in the
-        churches. He discusses the longer speech by Job’s wife and distinguishes it from material
-        absent in Greek Job.
+      evidence: Origen compares readings in Job with the Hebrew, Aquila and the copies used in the churches. He discusses
+        the longer speech by Job’s wife and distinguishes it from material absent in Greek Job.
   Ps:
     witnesses:
     - id: augustine-literal-genesis-latin
@@ -2378,6 +2890,29 @@ books:
       locator: Psalmus 2, interlinear gloss 26_interl82
       url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=26&chapitre=26_2#26_interl82
       evidence: The interlinear gloss treats the king in the second psalm as Christ.
+    - id: ambrose-apologia-david-sophia-csel32
+      status: text-inspected
+      locator: Sections 41–85 (CSEL 32.2:324–355)
+      url: https://sophiascriptura.com/fathers/ambrose-apologia-david/read/
+      evidence: Ambrose delivers a continuous verse-by-verse commentary on Old Latin / Septuagint Psalm 50:1–21 (Miserere),
+        including extended notes on the jubilee number fifty, hyssop and baptism, the three spirit-clauses, and the sacrifice
+        of righteousness.
+    - id: basil-homiliae-psalmos-sophia-pg29
+      status: text-inspected
+      locator: 77 units across Psalms 1, 7, 14, 28, 29, 32, 33, 44, 45, 48, 59, 61, and 114 (PG 29 cols. 209–494)
+      url: https://sophiascriptura.com/fathers/basil-homiliae-psalmos/read/
+      evidence: All 77 units inspected in Greek and English. Basil expounds the Greek Septuagint text directly throughout,
+        commenting on LXX superscriptions ('exodion skenes' at Ps 28:1, 'hyper ton alloioothesomenon' at Ps 44:1 and 59:1,
+        'hyper ton kryphion' at Ps 45:1, 'Idithun' on Ps 38 and 61), lexical nuances ('hos askon' at Ps 32:7), and Aquila
+        and Symmachus comparisons (Ps 44:3; Ps 59:10).
+    - id: athanasius-epistula-marcellinum-sophia-pg27
+      status: text-inspected
+      locator: Sections 1–33 (31 units; §§19 and 31 merged into units 18 and 30; PG 27 cols. 11–46)
+      url: https://sophiascriptura.com/fathers/athanasius-epistula-marcellinum/read/
+      evidence: All 31 units inspected in Greek and English. Athanasius systematically follows the Septuagint Psalter numbering
+        across Psalms 1–150, cites distinctive LXX readings (Ps 28:1 exodion skenes in §3; Ps 86:5 'Meter Sion' in §6; Ps
+        21:17 'oryxan' in §7; LXX weekday titles for Ps 23, 47, 91, 92, 93 in §§22–23), and explicitly recommends Septuagint
+        Psalm 151 in §25.
     held_example: passage.augustine.de-civitate-dei.dods-1871.17.9
   Prov:
     witnesses:
@@ -2418,8 +2953,24 @@ books:
       status: text-inspected
       locator: Capitulum 2, interlinear gloss 29_interl1777
       url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=29&chapitre=29_2#29_interl1777
-      evidence: The interlinear note interprets the speaker as adopting a popular opinion to expose
-        its error.
+      evidence: The interlinear note interprets the speaker as adopting a popular opinion to expose its error.
+    - id: jerome-ecclesiastes-sophia-pl23
+      status: text-inspected
+      locator: Prologue and Chapters 1–12 (PL 23:1063b–1174a; explicit LXX collations at 1:1, 1:11, 1:13–14, 2:2, 2:15–16,
+        3:5, 3:15, 7:7, 8:1–3, 8:6, 8:12–13, 10:3, 10:5, 10:9, 12:5–6, 12:14)
+      url: https://sophiascriptura.com/fathers/jerome-commentarii-ecclesiasten/read/
+      evidence: All 13 units inspected. In the prologue Jerome states he adapts his Hebrew translation to the Seventy where
+        they do not greatly diverge, and across chapters 1–12 he explicitly collates LXX against Hebrew, Aquila, Symmachus,
+        and Theodotion—including the LXX 'Israel' plus at 1:1, proairesis (1:14), periphora (2:2), 'throw stones' (3:5),
+        ton diokomenon (3:15), DAATH vs. RAATH (8:6), and LXX 'from then' vs. MAATH (8:12).
+    - id: gregory-nyssa-ecclesiastes-sophia-pg44
+      status: text-inspected
+      locator: Homilies 1–8 (PG 44 cols. 616–753), Ecclesiastes 1:1–3:13
+      url: https://sophiascriptura.com/fathers/gregory-nyssa-ecclesiasten/read/
+      evidence: All 8 homilies inspected. Gregory expounds the Greek Septuagint text of Ecclesiastes 1:1–3:13 directly,
+        quoting and analyzing LXX readings including 'parables and knowledge' (1:17), periphora for laughter (2:2), boule/counsel
+        (2:12), 'for the fool speaks out of abundance' (2:15), 'a season to throw stones' (3:5), and 'he gave the age in
+        their heart' (3:11).
   Cant:
     witnesses:
     - id: glossa-irht
@@ -2427,14 +2978,33 @@ books:
       locator: Capitulum 1, interlinear gloss 30_interl2524
       url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=30&chapitre=30_1#30_interl2524
       evidence: The interlinear note reads the opening voice as that of the synagogue seeking Christ.
+    - id: theodoret-canticum-sophia-greek
+      status: text-inspected
+      locator: Prologue 0.1 and Sections 1.1–8.14 (e.g., 1.9, 2.6, 2.8, 3.6, 4.1, 5.2, 5.9, 6.9, 7.1, 8.8), PG 81 cols.
+        27–214
+      url: https://sophiascriptura.com/fathers/theodoret-interpretatio-canticum/read/
+      evidence: Comments directly on distinctive Septuagint Song of Songs readings—including adelphidos (1.9), 'powers and
+        strengths of the field' (2.6, 3.5, 8.4), 'mountains of Bethel' and 'nets' (2.8), 'apart from your silence' and Thalpioth
+        (4.1), kephaz (5.9), chariots of Aminadab (6.9), daughter of Nadab and Heshbon (7.1), and Beelhamon (8.8)—while
+        explicitly citing Aquila, Symmachus, Theodotion, and the Fifth Edition.
+    - id: gregory-nyssa-canticum-sophia-greek
+      status: text-inspected
+      locator: Homilies 1–15 (e.g., Hom. 2, 4, 5, 7, 8, 9, 13, 14, 15), PG 44 cols. 764–1120
+      url: https://sophiascriptura.com/fathers/gregory-nyssa-canticum/read/
+      evidence: Expounds distinctive Septuagint readings across Cant 1:1–6:8 (Vulgate), including 'powers and strengths
+        of the field' alongside an alternate Greek version ('gazelles and deer', Hom. 4, 13), an alternate Greek copy at
+        Cant 1:7 (Hom. 2), 'mountains of Bethel' and 'mountains of the hollows' (Hom. 5), 'apart from your silence' and
+        Thalpioth (Hom. 7, 15), 'from the beginning of faith' for Amana (Hom. 8), apostolai (Hom. 9), eklelochismenos and
+        untranslated kephaz (Hom. 13), Tharsis (Hom. 14), and 'good pleasure' (eudokia) and 'they have given me wings' (Hom.
+        15).
   Wis:
     witnesses:
     - id: glossa-irht
       status: text-inspected
       locator: Capitulum 1, marginal gloss 31_marg1309
       url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=31&chapitre=31_1#31_marg1309
-      evidence: The opening gloss labelled Rabanus discusses the historical attribution of Wisdom.
-        Its report is evidence for medieval interpretation.
+      evidence: The opening gloss labelled Rabanus discusses the historical attribution of Wisdom. Its report is evidence
+        for medieval interpretation.
   Ecclus:
     witnesses:
     - id: glossa-irht
@@ -2497,8 +3067,16 @@ books:
       status: text-inspected
       locator: Capitulum 1, marginal gloss 34_marg1630
       url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=34&chapitre=34_1#34_marg1630
-      evidence: The Origen-labelled margin contrasts divine readiness to confer blessings with restraint
-        in punishment.
+      evidence: The Origen-labelled margin contrasts divine readiness to confer blessings with restraint in punishment.
+    - id: theodoret-jeremiah-sophia-greek
+      status: text-inspected
+      locator: Jeremiah sections 1.1–52.1 (e.g., 10.2, 12.9, 23.39, 29.9, 31.8, 31.21, 46.10, 46.15–46.16, 50.7), PG 81
+      url: https://sophiascriptura.com/fathers/theodoret-interpretatio-ieremiam/read/
+      evidence: Preserves distinctive Septuagint readings and internal transpositions within PG 81's Antiochene/Hexaplaric
+        chapter order, including Tarshish silver (Jer 10:9) inside 10.2, the return eclipsing the Exodus (Jer 23:7–8) at
+        the end of chapter 23 in 23.39, 'hyena's cave' (12.9), sonareim (29.9), 'feast of Phasek' (31.8), sioneim (31.21),
+        smilax (46.10 on 46:14), Apis the choice calf (46.15), and 'Greek sword' (46.16; 50.7 on 50:16), alongside regular
+        comparisons with the Syriac ('the Syrian').
   Lam:
     witnesses:
     - id: glossa-irht
@@ -2506,21 +3084,34 @@ books:
       locator: Capitulum 1, interlinear gloss 35_interl11171
       url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=35&chapitre=35_1#35_interl11171
       evidence: The interlinear gloss reads the city’s solitude as loss of divine and angelic aid.
+    - id: theodoret-jeremiah-sophia-greek
+      status: text-inspected
+      locator: Lamentations sections 201.1–204.21 (e.g., 201.1, 201.11, 203.8, 204.20–204.21), PG 81
+      url: https://sophiascriptura.com/fathers/theodoret-interpretatio-ieremiam/read/
+      evidence: Expounds the four alphabetic Septuagint Lamentations (Lam 1:1–4:22, explicitly enumerating four poems in
+        201.1 and closing at 4:22 in 204.21), including the LXX Christological reading 'Christ the Lord' (Χριστὸς Κύριος,
+        204.20 on Lam 4:20) and comparisons with the Syriac (201.11).
   Bar:
     witnesses:
     - id: irenaeus-heresies-v35
       status: text-inspected
       locator: V.35.1, second half; Baruch 4:36–5:9
       url: https://www.newadvent.org/fathers/0103535.htm
-      evidence: Irenaeus quotes Jerusalem’s turn toward the east through the closing image of divine
-        mercy and righteousness. He applies the passage to restored Jerusalem and the resurrection.
+      evidence: Irenaeus quotes Jerusalem’s turn toward the east through the closing image of divine mercy and righteousness.
+        He applies the passage to restored Jerusalem and the resurrection.
     - id: tertullian-scorpiace
       status: text-inspected
       locator: Ch. VIII, Jeremiah’s warning to the exiles about idols carried on shoulders
       url: https://www.newadvent.org/fathers/0318.htm
-      evidence: Tertullian invokes the letter to explain the three young men’s refusal to worship
-        the golden image. He quotes the warning against the Babylonian procession and its instruction
-        to worship God inwardly.
+      evidence: Tertullian invokes the letter to explain the three young men’s refusal to worship the golden image. He quotes
+        the warning against the Babylonian procession and its instruction to worship God inwardly.
+    - id: theodoret-jeremiah-sophia-greek
+      status: text-inspected
+      locator: Baruch sections 101.1–105.3 (e.g., 101.1, 103.36, 104.12, 105.3), PG 81
+      url: https://sophiascriptura.com/fathers/theodoret-interpretatio-ieremiam/read/
+      evidence: Comments directly on Septuagint Baruch 1:1–5:9 (without Baruch 6 / Letter of Jeremiah), including the LXX
+        'manna' offering (101.1 on Bar 1:10), the Christological exegesis of Bar 3:36–38 ('afterwards he was seen upon earth
+        and conversed with men', 103.36), and Syriac comparison (104.12).
   Ezech:
     witnesses:
     - id: glossa-irht
@@ -2528,6 +3119,17 @@ books:
       locator: Capitulum 1, interlinear gloss 37_interl12138
       url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=37&chapitre=37_1#37_interl12138
       evidence: An interlinear gloss expressly discusses a word supplied by the Septuagint for clarity.
+    - id: theodoret-ezekiel-sophia-greek
+      status: text-inspected
+      locator: Ezekiel sections 1.1–48.1 (e.g., 1.4, 4.11, 10.4, 27.8, 38.1, 40.1, 43.1, 44.1), PG 81 cols. 807–1256
+      url: https://sophiascriptura.com/fathers/theodoret-interpretatio-ezechielem/read/
+      evidence: 'Comments directly on Septuagint Ezekiel 1:1–48:35 while explicitly contrasting LXX readings with Hebrew,
+        Syriac, Aquila, Symmachus, and Theodotion across 46 sections: e.g., the Septuagint''s 40-cubit Holy of Holies height
+        vs. Hebrew/Syriac 20 cubits (40.1 on Ezech 41:4), LXX ''sound of a camp'' and ''to anoint the city'' vs. Hebrew/Syriac
+        ''many waters'' and ''to destroy the city'' (43.1 on Ezech 43:2–3, explicitly defending ''the Seventy''), LXX ''not
+        make their hair bare'' and ''soul of a man'' vs. Hebrew/Syriac ''not let it grow long'' and ''corpse'' (44.1 on
+        Ezech 44:20, 25), LXX ''Ros, Mosoch and Thobel'' with Aquila''s ''head'' (38.1 on 38:2), and transliterated architectural
+        terms explained from Syriac (40.1).'
     held_example: passage.origen.homiliae-in-ezechielem.2014-hooker.homily-1-section-6
   Dan:
     witnesses:
@@ -2535,14 +3137,27 @@ books:
       status: text-inspected
       locator: Capitulum 1, interlinear gloss 38_interl16175
       url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=38&chapitre=38_1#38_interl16175
-      evidence: The interlinear note distinguishes the beginning of tribute from the later capture
-        in the account of Jehoiakim.
+      evidence: The interlinear note distinguishes the beginning of tribute from the later capture in the account of Jehoiakim.
     - id: origen-africanus
       status: text-inspected
       locator: Letter §§2–3, comparison of Greek Daniel
       url: https://www.newadvent.org/fathers/0414.htm
-      evidence: Origen compares his two Greek copies with the Hebrew and discusses Susanna, the end
-        of Daniel, and the furnace narrative.
+      evidence: Origen compares his two Greek copies with the Hebrew and discusses Susanna, the end of Daniel, and the furnace
+        narrative.
+    - id: jerome-daniel-sophia-pl25
+      status: text-inspected
+      locator: Prologue 0 and units 1.1–14.1 (esp. 0, 3.23–3.87, 4.6, 13.1–14.1), PL 25:513a–610b
+      url: https://sophiascriptura.com/fathers/jerome-commentarii-danielem/read/
+      evidence: Explains why the churches read Theodotion's Greek Daniel instead of the Old Greek (0, 4.6), compares LXX,
+        Aquila, Symmachus, and Theodotion across Dan 1–12, and comments selectively on the Greek additions (Prayer of Azariah
+        and Song of the Three 3:24–90, Susanna 13:1–63, and Bel 14:17).
+    - id: theodoret-daniel-sophia-pg81
+      status: text-inspected
+      locator: Protheoria 0.1–0.5 and sections 1.1–14.1 (esp. 3.23–3.88, 14.1), PG 81 cols. 1256–1545
+      url: https://sophiascriptura.com/fathers/theodoret-interpretatio-danielem/read/
+      evidence: Comments continuously on Theodotion's Greek Daniel across Dan 1–12, including full exposition of the Prayer
+        of Azariah and Song of the Three (3.23–3.88 on Vulgate Dan 3:24–99) and the Astyages/Cyrus Bel transition (14.1
+        on Vulgate Dan 13:65–14:1), citing Symmachus, Aquila, and Old Greek variants.
     held_example: passage.augustine.de-civitate-dei.dods-1871.18.34-daniel
   Os:
     witnesses:
@@ -2555,22 +3170,44 @@ books:
       status: text-inspected
       locator: Vol. I, p. 1; native commentary division hosea
       url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg4090/tlg001/tlg4090.tlg001.1st1K-grc1.xml#L107
-      evidence: The Greek edition has a separate commentary on Hosea with its own heading, introductory
-        exposition and running scriptural lemmata.
+      evidence: The Greek edition has a separate commentary on Hosea with its own heading, introductory exposition and running
+        scriptural lemmata.
+    - id: theodoret-minor-prophets-sophia-greek
+      status: text-inspected
+      locator: Hosea 1.1.1–1.13.15 (notably 1.2.17, 1.4.15, 1.12.1, 1.12.15), PG 81
+      url: https://sophiascriptura.com/fathers/theodoret-interpretatio-prophetas-minores/
+      evidence: 'Expounds Septuagint Hosea throughout: compares Syriac ''Achar'' against LXX ''Achor'' (1.2.17), contrasts
+        LXX ''house of On'' with Aquila/Theodotion ''uselessness'' and Symmachus ''injustice'' (1.4.15), notes LXX plural
+        ''they wept'' versus the Three singular on 12:4 (1.12.1), and expounds the distinctive LXX Creator plus in Os 13:4
+        alongside 13:14 (1.12.15).'
   Joel:
     witnesses:
     - id: glossa-irht
       status: text-inspected
       locator: Capitulum 1, marginal gloss 41_marg2535
       url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=41&chapitre=41_1#41_marg2535
-      evidence: The Jerome-labelled gloss explicitly compares the Septuagint form of the name of Joel’s
-        father.
+      evidence: The Jerome-labelled gloss explicitly compares the Septuagint form of the name of Joel’s father.
     - id: cyril-twelve-pusey
       status: text-inspected
       locator: Vol. I, p. 287; native commentary division joel
       url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg4090/tlg001/tlg4090.tlg001.1st1K-grc1.xml#L10602
-      evidence: The Greek edition has a separate commentary on Joel with its own heading, introductory
-        exposition and running scriptural lemmata.
+      evidence: The Greek edition has a separate commentary on Joel with its own heading, introductory exposition and running
+        scriptural lemmata.
+    - id: theodoret-minor-prophets-sophia-greek
+      status: text-inspected
+      locator: Joel 2.1.1–2.4.20 (notably 2.1.2, 2.2.6, 2.2.23, 2.4.16), PG 81
+      url: https://sophiascriptura.com/fathers/theodoret-interpretatio-prophetas-minores/
+      evidence: Expounds Septuagint Joel readings including the fourfold LXX plague terms (2.1.2, 2.2.23), faces blackened
+        like a 'scorching pot' (2.2.6 on 2:6), 'evangelists' (εὐαγγελιζόμενοι) and 'Galilee of the foreigners' (2.2.23 on
+        2:32 and 3:4), and 'torrent of rushes' (2.4.16 on 3:18).
+    - id: jerome-ioel-sophia-pl25-latin
+      status: text-inspected
+      locator: Joel 0–3.20 (e.g., 0, 1.1, 1.15, 2.22, 2.32, 3.4, 3.14), PL 25:993a–1036d
+      url: https://sophiascriptura.com/fathers/jerome-commentarii-ioel/read/
+      evidence: Records the Septuagint sequence of the Twelve Prophets (0) and analyzes distinctive Septuagint readings
+        in Joel including 'Bathuel' for 'Phatuel' (1.1), 'miseria de miseria' for Hebrew Shaddai (1.15), 'escas justitiae'
+        vs 'doctorem justitiae' (2.22), 'annuntians' vs 'residuis' (2.32), 'Galilaea alienigenarum' for Hebrew geliloth
+        (3.4), and 'valle judicii' vs 'valle concisionis' (3.14).
     held_example: passage.augustine.de-civitate-dei.dods-1871.18.30-joel
   Amos:
     witnesses:
@@ -2578,28 +3215,48 @@ books:
       status: text-inspected
       locator: Capitulum 1, marginal gloss 42_marg2664
       url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=42&chapitre=42_1#42_marg2664
-      evidence: The Jerome-labelled gloss distinguishes the address to Israel in Samaria from a prophecy
-        to Jerusalem.
+      evidence: The Jerome-labelled gloss distinguishes the address to Israel in Samaria from a prophecy to Jerusalem.
     - id: cyril-twelve-pusey
       status: text-inspected
       locator: Vol. I, p. 367; native commentary division amos
       url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg4090/tlg001/tlg4090.tlg001.1st1K-grc1.xml#L13621
-      evidence: The Greek edition has a separate commentary on Amos with its own heading, introductory
-        exposition and running scriptural lemmata.
+      evidence: The Greek edition has a separate commentary on Amos with its own heading, introductory exposition and running
+        scriptural lemmata.
+    - id: theodoret-minor-prophets-sophia-greek
+      status: text-inspected
+      locator: Amos 3.1.1–3.9.15 (notably 3.1.3, 3.3.11, 3.4.3, 3.4.11, 3.6.12, 3.9.11), PG 81
+      url: https://sophiascriptura.com/fathers/theodoret-interpretatio-prophetas-minores/
+      evidence: 'Comments directly on Septuagint Amos: contrasts LXX ''iron saws'' with the Three ''iron wheels'' (3.1.3),
+        expounds LXX ''winged house'' versus winter house (3.3.11), ''Armana''/''Armenia'' (3.4.3), LXX ''declaring his
+        Christ (χριστὸν αὐτοῦ)'' in 4:13 (3.4.11), LXX ''one locust, Gog the king'' in 7:1 (3.6.12), and LXX ''remnant of
+        men'' in 9:12 (3.9.11).'
   Abd:
     witnesses:
     - id: glossa-irht
       status: text-inspected
       locator: Capitulum 1, interlinear gloss 43_interl5262
       url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=43&chapitre=43_1#43_interl5262
-      evidence: The interlinear note reads the prophet’s vision as an understanding of words from
-        God.
+      evidence: The interlinear note reads the prophet’s vision as an understanding of words from God.
     - id: cyril-twelve-pusey
       status: text-inspected
       locator: Vol. I, p. 546; native commentary division obadiah
       url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg4090/tlg001/tlg4090.tlg001.1st1K-grc1.xml#L20542
-      evidence: The Greek edition has a separate commentary on Obadiah with its own heading, introductory
-        exposition and running scriptural lemmata.
+      evidence: The Greek edition has a separate commentary on Obadiah with its own heading, introductory exposition and
+        running scriptural lemmata.
+    - id: theodoret-minor-prophets-sophia-greek
+      status: text-inspected
+      locator: Obadiah 4.1.1–4.1.19 (notably 4.1.1, 4.1.18, 4.1.19), PG 81
+      url: https://sophiascriptura.com/fathers/theodoret-interpretatio-prophetas-minores/
+      evidence: Expounds Septuagint Obadiah while citing Symmachus on 1:1 (4.1.1), contrasting LXX 'fire-bearer' with the
+        Three in 1:18 (4.1.18), and glossing LXX transliterations 'Negeb' and 'Sephela' via the Three ('south') in 1:19
+        (4.1.19).
+    - id: jerome-abdiam-sophia-pl25-latin
+      status: text-inspected
+      locator: Obadiah 1.1–1.20 (e.g., 1.1, 1.4, 1.17, 1.19, 1.20), PL 25:1152b–1170c
+      url: https://sophiascriptura.com/fathers/jerome-commentarii-abdiam/read/
+      evidence: Quotes and expounds distinctive Septuagint readings alongside the Hebrew throughout Obadiah, including 'munitionem'
+        vs 'legatum' (1.1), 'ubi projectus esses' (1.4), 'frumentarius' / grain-carrier for Hebrew sarid (1.17), 'Nageb'
+        and 'Sephela' (1.19), and 'usque Euphratem' against Hebrew Sepharad/Bosporus (1.20).
     held_example: passage.augustine.de-civitate-dei.dods-1871.18.31-obadiah
   Jon:
     witnesses:
@@ -2612,8 +3269,23 @@ books:
       status: text-inspected
       locator: Vol. I, p. 560; native commentary division jonah
       url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg4090/tlg001/tlg4090.tlg001.1st1K-grc1.xml#L21035
-      evidence: The Greek edition has a separate commentary on Jonah with its own heading, introductory
-        exposition and running scriptural lemmata.
+      evidence: The Greek edition has a separate commentary on Jonah with its own heading, introductory exposition and running
+        scriptural lemmata.
+    - id: theodoret-minor-prophets-sophia-greek
+      status: text-inspected
+      locator: Jonah 5.0.2–5.4.11 (notably 5.0.3, 5.1.9, 5.3.4), PG 81
+      url: https://sophiascriptura.com/fathers/theodoret-interpretatio-prophetas-minores/
+      evidence: 'Follows Septuagint Jonah throughout: notes LXX ''Carthage'' against Hebrew/Syriac/Three ''Tharsis'' (5.0.3),
+        expounds LXX ''I am a servant of the Lord'' (1:9, 5.1.9), and explicitly defends LXX ''yet three days'' in 3:4 against
+        the Hebrew, Syriac, and Three reading ''forty days'' while citing Symmachus on 4:4 (5.3.4).'
+    - id: jerome-ionam-sophia-pl25-latin
+      status: text-inspected
+      locator: Jonah 1.1–4.10 (e.g., 1.6, 1.9, 2.1, 2.5, 3.4, 4.6), PL 25:1174d–1208a
+      url: https://sophiascriptura.com/fathers/jerome-commentarii-ionam/read/
+      evidence: Quotes and analyzes Septuagint divergences across Jonah including 'ascendit in Joppen' (1.3), 'proreta'
+        / 'stertis' (1.6), 'Servus Domini' vs 'Hebraeus' (1.9), 'ceto magno' vs 'piscem grandem' (2.1), interrogative 'putasne
+        addam' (2.5), 'Adhuc tres dies' vs Hebrew 'quadraginta dies' comparing SALOS and ARBAIM (3.4), and 'cucurbita' vs
+        'hedera' / Hebrew qiqayon (4.6).
   Mich:
     witnesses:
     - id: glossa-irht
@@ -2625,22 +3297,51 @@ books:
       status: text-inspected
       locator: Vol. I, p. 599; native commentary division micah
       url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg4090/tlg001/tlg4090.tlg001.1st1K-grc1.xml#L22488
-      evidence: The Greek edition has a separate commentary on Micah with its own heading, introductory
-        exposition and running scriptural lemmata.
+      evidence: The Greek edition has a separate commentary on Micah with its own heading, introductory exposition and running
+        scriptural lemmata.
+    - id: theodoret-minor-prophets-sophia-greek
+      status: text-inspected
+      locator: Micah 6.1.2–6.7.20 (notably 6.1.9, 6.1.14, 6.4.6, 6.5.6, 6.7.8), PG 81
+      url: https://sophiascriptura.com/fathers/theodoret-interpretatio-prophetas-minores/
+      evidence: Expounds distinctive Septuagint Micah wording including 'daughters of Sirens' and 'Enakim' (6.1.9 on 1:8–10),
+        LXX plural 'heirs' contrasted with Aquila's singular 'heir' (6.1.14 on 1:15), 'parched tower' (6.4.6 on 4:8), 'lambs
+        on grass' (6.5.6 on 5:7), and 'plastering of brick' (6.7.8 on 7:11).
+    - id: jerome-michaeam-sophia-pl25-latin
+      status: text-inspected
+      locator: Micah 0–2.7.18 (e.g., 0, 1.1.16, 1.2.6, 1.2.9, 2.5.1, 2.5.6, 2.6.10, 2.7.8), PL 25:1207–1290b
+      url: https://sophiascriptura.com/fathers/jerome-commentarii-michaeam/read/
+      evidence: Quotes and analyzes Septuagint readings across Micah including Micah's third place in LXX vs sixth in Hebrew
+        (0), 'Gloria filiae Israel' attached to 1:16 (1.1.16), 'In Ecclesia Domini nolite flere' (1.2.6), 'Duces populi
+        mei' with note on the LXX Pentateuch (1.2.9), 'tribus Israel' vs 'judicis Israel' (2.5.1), 'octo morsus hominum'
+        (2.5.6), 'legitima populi mei' misreading Hebrew Omri (2.6.10), and 'a Tyro' for Hebrew masor (2.7.8).
   Nah:
     witnesses:
     - id: glossa-irht
       status: text-inspected
       locator: Capitulum 1, marginal gloss 46_marg3130
       url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=46&chapitre=46_1#46_marg3130
-      evidence: The marginal gloss explicitly gives the Septuagint reading of the opening burden or
-        oracle.
+      evidence: The marginal gloss explicitly gives the Septuagint reading of the opening burden or oracle.
     - id: cyril-twelve-pusey
       status: text-inspected
       locator: Vol. II, p. 1; native commentary division nahum
       url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg4090/tlg001/tlg4090.tlg001.1st1K-grc1.xml#L27975
-      evidence: The Greek edition has a separate commentary on Nahum with its own heading, introductory
-        exposition and running scriptural lemmata.
+      evidence: The Greek edition has a separate commentary on Nahum with its own heading, introductory exposition and running
+        scriptural lemmata.
+    - id: theodoret-minor-prophets-sophia-greek
+      status: text-inspected
+      locator: Nahum 7.1.1–7.2.14 (notably 7.1.5, 7.2.2, 7.2.14), PG 81
+      url: https://sophiascriptura.com/fathers/theodoret-interpretatio-prophetas-minores/
+      evidence: Comments on Septuagint Nahum alongside Aquila and Symmachus (7.1.5), expounds the famous LXX reading 'one
+        who breathes into your face' in 2:1 linking it to John 20:22 (7.2.2), and expounds LXX 'portion of Ammon' in 3:8
+        (7.2.14).
+    - id: jerome-naum-sophia-pl25-latin
+      status: text-inspected
+      locator: Nahum 0–3.18 (e.g., 0, 1.2, 1.9, 1.12, 1.14–1.15, 3.7–3.8), PL 25:1291c–1334c
+      url: https://sophiascriptura.com/fathers/jerome-commentarii-naum/read/
+      evidence: Quotes and expounds distinctive Septuagint readings across Nahum, including λῆμμα for Hebrew massa (0),
+        καὶ ἀθῷον οὐκ ἀθῳώσει (1.2), 'non vindicavit bis in idipsum' against Marcion (1.9), 'regnans aquis multis' (1.12),
+        LXX 'quia veloces' joined to 1:15a and 'ascendit insufflans' joined to 1:15 (1.14–1.15), and ἅρμοσαι χορδήν / 'apta
+        chordam' for Hebrew No-Amon (3.7–3.8).
   Hab:
     witnesses:
     - id: haimo-auxerre-genesis-garnier-1884
@@ -2666,8 +3367,16 @@ books:
       status: text-inspected
       locator: Vol. II, p. 68; native commentary division habakkuk
       url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg4090/tlg001/tlg4090.tlg001.1st1K-grc1.xml#L30583
-      evidence: The Greek edition has a separate commentary on Habakkuk with its own heading, introductory
-        exposition and running scriptural lemmata.
+      evidence: The Greek edition has a separate commentary on Habakkuk with its own heading, introductory exposition and
+        running scriptural lemmata.
+    - id: theodoret-minor-prophets-sophia-greek
+      status: text-inspected
+      locator: Habakkuk 8.1.2–8.2.20 (notably 8.1.7, 8.2.11, 8.2.20), PG 81
+      url: https://sophiascriptura.com/fathers/theodoret-interpretatio-prophetas-minores/
+      evidence: Expounds Septuagint Habakkuk comparing Aquila and Symmachus (8.1.7, 8.1.9, 8.1.13), contrasts LXX 'beetle'
+        with Symmachus 'wooden joint' (8.2.11 on 2:11), and expounds the LXX canticle of Hab 3 including 'in the midst of
+        two living creatures/lives' (3:2), 'shady mountain' (3:3), Greek manuscript variant 'εἰς παιδείαν' vs 'εἰς πεδία'
+        (3:5), and 'your anointed ones' (3:13) in 8.2.20.
     held_example: passage.augustine.de-civitate-dei.dods-1871.18.32
   Soph:
     witnesses:
@@ -2680,8 +3389,23 @@ books:
       status: text-inspected
       locator: Vol. II, p. 167; native commentary division zephaniah
       url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg4090/tlg001/tlg4090.tlg001.1st1K-grc1.xml#L34478
-      evidence: The Greek edition has a separate commentary on Zephaniah with its own heading, introductory
-        exposition and running scriptural lemmata.
+      evidence: The Greek edition has a separate commentary on Zephaniah with its own heading, introductory exposition and
+        running scriptural lemmata.
+    - id: theodoret-minor-prophets-sophia-greek
+      status: text-inspected
+      locator: Zephaniah 9.0.1–9.3.19 (notably 9.2.1, 9.2.5, 9.2.7, 9.3.1, 9.3.9–9.3.10), PG 81
+      url: https://sophiascriptura.com/fathers/theodoret-interpretatio-prophetas-minores/
+      evidence: Expounds Septuagint Zephaniah including Greek manuscript variation in 2:1 ('be bound up' vs 'pray', 9.2.1),
+        'sojourners of the Cretans' (9.2.5 on 2:5), 'Damascus' in 2:9 (9.2.7), 'dove' for Jerusalem in 3:1 (9.3.1), and
+        contrasts LXX 'tongue' in 3:9 with Aquila/Theodotion 'chosen lip' and Symmachus 'pure lip' (9.3.9–9.3.10).
+    - id: jerome-sophoniam-sophia-pl25-latin
+      status: text-inspected
+      locator: Zephaniah 1.1–3.19 (e.g., 1.2, 1.7, 1.10, 2.5, 2.8, 3.4, 3.8), PL 25:1403b–1454b
+      url: https://sophiascriptura.com/fathers/jerome-commentarii-sophoniam/read/
+      evidence: Quotes and analyzes Septuagint readings in Zephaniah including 'defectione deficiat' (1.2), 'timete' vs
+        'silete' (1.7), 'porta compungentium' vs Fish Gate (1.10), 'advenae Cretensium' for Cherethites (2.5), the Septuagint
+        addition 'Damascus derelicta' (2.8), 'lupi Arabiae' (3.4), and 'in testimonium' vs 'in futurum' for Hebrew laed
+        (3.8).
   Agg:
     witnesses:
     - id: glossa-irht
@@ -2693,8 +3417,23 @@ books:
       status: text-inspected
       locator: Vol. II, p. 241; native commentary division haggai
       url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg4090/tlg001/tlg4090.tlg001.1st1K-grc1.xml#L37314
-      evidence: The Greek edition has a separate commentary on Haggai with its own heading, introductory
-        exposition and running scriptural lemmata.
+      evidence: The Greek edition has a separate commentary on Haggai with its own heading, introductory exposition and
+        running scriptural lemmata.
+    - id: theodoret-minor-prophets-sophia-greek
+      status: text-inspected
+      locator: Haggai 10.1.1–10.2.8 (notably 10.1.9, 10.2.4, 10.2.8), PG 81
+      url: https://sophiascriptura.com/fathers/theodoret-interpretatio-prophetas-minores/
+      evidence: 'Expounds Septuagint Haggai including LXX ''sword'' in 1:11 (10.1.9), ''the choice things of all the nations''
+        in 2:8 Vulgate (10.2.4), and both major LXX pluses in chapter 2: ''peace of soul for possession'' (2:10) and ''early-morning
+        gains / hating those who reprove in the gates'' (2:15) in 10.2.8.'
+    - id: jerome-aggaeum-sophia-pl25-latin
+      status: text-inspected
+      locator: Haggai 1.1–2.21 (e.g., 1.1, 1.3, 1.11, 2.1, 2.11, 2.19), PL 25:1456a–1484c
+      url: https://sophiascriptura.com/fathers/jerome-commentarii-aggaeum/read/
+      evidence: Quotes and analyzes Septuagint readings in Haggai including κοιλοστάθμοις ('hollow houses', 1.1 and 1.3),
+        μάχαιραν ('sword' vs Hebrew horeb 'drought', 1.11), the Septuagint plus at 2:10 ('et pacem animae...', omitted as
+        absent from Hebrew, 2.1), the Septuagint plus at 2:15 ('propter munera eorum matutina...', 2.11), and 'area' at
+        2:20 (2.19).
     held_example: passage.augustine.de-civitate-dei.dods-1871.18.35-haggai
   Zach:
     witnesses:
@@ -2707,8 +3446,16 @@ books:
       status: text-inspected
       locator: Vol. II, p. 283; native commentary division zechariah
       url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg4090/tlg001/tlg4090.tlg001.1st1K-grc1.xml#L38912
-      evidence: The Greek edition has a separate commentary on Zechariah with its own heading, introductory
-        exposition and running scriptural lemmata.
+      evidence: The Greek edition has a separate commentary on Zechariah with its own heading, introductory exposition and
+        running scriptural lemmata.
+    - id: theodoret-minor-prophets-sophia-greek
+      status: text-inspected
+      locator: Zechariah 11.1.1–11.14.20 (notably 11.1.7, 11.2.17, 11.4.7, 11.11.12, 11.13.1, 11.14.7), PG 81
+      url: https://sophiascriptura.com/fathers/theodoret-interpretatio-prophetas-minores/
+      evidence: 'Expounds Septuagint Zechariah throughout: contrasts LXX ''shady mountains'' with Aquila and Symmachus ''myrtle
+        groves'' (11.1.7 on 1:8), expounds LXX ''holy clouds'' (11.2.17 on 2:13), ''flying sickle'' and ''hoopoe wings''
+        (11.4.7 on 5:1–9), ''furnace'' (11.11.12 on 11:13), ''pomegranate grove'' (11.12.8 on 12:11), Symmachus on 13:1
+        (11.13.1), Aquila on 13:7 (11.13.7), and LXX ''summer and spring'' (11.14.7 on 14:8).'
   Mal:
     witnesses:
     - id: glossa-irht
@@ -2720,8 +3467,24 @@ books:
       status: text-inspected
       locator: Vol. II, p. 545; native commentary division malachi
       url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg4090/tlg001/tlg4090.tlg001.1st1K-grc1.xml#L49124
-      evidence: The Greek edition has a separate commentary on Malachi with its own heading, introductory
-        exposition and running scriptural lemmata.
+      evidence: The Greek edition has a separate commentary on Malachi with its own heading, introductory exposition and
+        running scriptural lemmata.
+    - id: theodoret-minor-prophets-sophia-greek
+      status: text-inspected
+      locator: Malachi 12.1.1–12.3.23 (notably 12.1.1, 12.2.3, 12.3.6, 12.3.16, 12.3.19), PG 81
+      url: https://sophiascriptura.com/fathers/theodoret-interpretatio-prophetas-minores/
+      evidence: Expounds Septuagint Malachi including the LXX plus 'Set it upon your hearts' in 1:1 (12.1.1), contrasts
+        LXX 'shoulder and maw' with Aquila 'arm and dung' in 2:3 (12.2.3), compares LXX 'trip up' / 'return' vs alternative
+        readings in 3:8–10 (12.3.6), 'choose' vs 'spare' in 3:17 (12.3.16), and LXX 'foreigners' vs Aquila 'arrogant' in
+        4:1 Vulgate (12.3.19).
+    - id: jerome-malachiam-sophia-pl25-latin
+      status: text-inspected
+      locator: Malachi 0–4.5 (e.g., 0, 1.1, 1.10, 2.3, 3.1, 3.7, 4.5), PL 25:1617a–1654c
+      url: https://sophiascriptura.com/fathers/jerome-commentarii-malachiam/read/
+      evidence: Quotes and analyzes Septuagint readings across Malachi including 'in manu angeli ejus' (0, 1.1) and the
+        LXX addition 'Ponite super corda vestra' (1.1), 'incensum' in 1:11 (1.10), 'humerum' and 'ventriculum' in 2:3 (2.3),
+        'angelus justitiae' vs 'angelus testamenti' in 3:1 (3.1), 'supplantastis' vs 'configitis' in 3:8 (3.7), and 'Eliam
+        Thesbiten' with 'cor hominis ad proximum suum' in 4:5–6 (4.5).
     held_example: passage.augustine.de-civitate-dei.dods-1871.20.29
   1Mach:
     witnesses:
@@ -2734,22 +3497,27 @@ books:
       status: catalogue-only
       locator: A 138, ff. 1r–42v
       url: https://manuscripta.se/ms/101126
-      evidence: The holding library identifies a distinct section treating both books of Maccabees.
-        The folios delimit the catalogue section.
+      evidence: The holding library identifies a distinct section treating both books of Maccabees. The folios delimit the
+        catalogue section.
   2Mach:
     witnesses:
     - id: glossa-irht
       status: text-inspected
       locator: Capitulum 1, marginal gloss 53_marg3902
       url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=53&chapitre=53_1#53_marg3902
-      evidence: The opening margin compares the second book with the first in length and historical
-        narration.
+      evidence: The opening margin compares the second book with the first in length and historical narration.
     - id: rabanus-stockholm-a138
       status: catalogue-only
       locator: A 138, ff. 1r–42v
       url: https://manuscripta.se/ms/101126
-      evidence: The holding library identifies a distinct section treating both books of Maccabees.
-        The folios delimit the catalogue section.
+      evidence: The holding library identifies a distinct section treating both books of Maccabees. The folios delimit the
+        catalogue section.
+    - id: challoner-old-testament-notes
+      status: text-inspected
+      locator: 2 Machabees 12:46, verse annotation
+      url: https://www.gutenberg.org/ebooks/1581
+      evidence: Challoner cites Judas Machabeus’s offering as proof of the established Jewish practice of praying for the
+        dead under the old law (Gutenberg eBook 1581, lines 109833–109837).
 native_extras:
   tlg0527.tlg017.1st1K-grc1:
     witnesses:
@@ -2757,16 +3525,15 @@ native_extras:
       status: text-inspected
       locator: Book XVIII, ch. 36, first paragraph and n. 572; Esdras A 3–4
       url: https://www.gutenberg.org/ebooks/45305
-      evidence: Augustine interprets the third youth’s conclusion that truth prevails in the light
-        of Christ’s words in John. The cited narrative is absent from canonical Ezra and Nehemiah.
+      evidence: Augustine interprets the third youth’s conclusion that truth prevails in the light of Christ’s words in
+        John. The cited narrative is absent from canonical Ezra and Nehemiah.
   tlg0527.tlg027.1st1K-grc1:
     witnesses:
     - id: athanasius-marcellinus
       status: text-inspected
       locator: Letter to Marcellinus §25; PG 27, col. 37; Psalm 151
       url: https://www.mignereadingroom.org/PG/27/mt/epistola_ad_marcellinum/35-40.html#PG27-37
-      evidence: Athanasius directs the person chosen to serve over brethren to sing David’s own psalm
-        in humility and thanksgiving.
+      evidence: Athanasius directs the person chosen to serve over brethren to sing David’s own psalm in humility and thanksgiving.
       native_chapter: '151'
   tlg0527.tlg028.1st1K-grc1:
     witnesses:
@@ -2774,22 +3541,22 @@ native_extras:
       status: text-inspected
       locator: Book II, section III, ch. XXII; Prayer of Manasses
       url: https://www.newadvent.org/fathers/07152.htm
-      evidence: The compiler quotes the prayer in the retelling of Manasses’ repentance and directs
-        bishops to receive penitents as God restored the king.
+      evidence: The compiler quotes the prayer in the retelling of Manasses’ repentance and directs bishops to receive penitents
+        as God restored the king.
       native_chapter: '8'
     - id: origen-africanus
       status: text-inspected
       locator: Letter to Africanus §2; the prayer in the furnace
       url: https://www.newadvent.org/fathers/0414.htm
-      evidence: Origen describes the prayer as part of the additional material in the Greek Daniel
-        narrative. This is reception of the shared composition in Daniel.
+      evidence: Origen describes the prayer as part of the additional material in the Greek Daniel narrative. This is reception
+        of the shared composition in Daniel.
       native_chapter: '9'
     - id: origen-africanus
       status: text-inspected
       locator: Letter to Africanus §2; the hymn in the furnace
       url: https://www.newadvent.org/fathers/0414.htm
-      evidence: Origen describes the hymn as part of the additional material in the Greek Daniel narrative.
-        This is reception of the shared composition in Daniel.
+      evidence: Origen describes the hymn as part of the additional material in the Greek Daniel narrative. This is reception
+        of the shared composition in Daniel.
       native_chapter: '10'
   tlg0527.tlg054.1st1K-grc1:
     witnesses:
@@ -2804,8 +3571,7 @@ native_extras:
       status: text-inspected
       locator: Letter to Africanus §§2–3
       url: https://www.newadvent.org/fathers/0414.htm
-      evidence: Origen also expressly identifies a copy following Theodotion and says it contains
-        Susanna.
+      evidence: Origen also expressly identifies a copy following Theodotion and says it contains Susanna.
   tlg0527.tlg058.1st1K-grc1:
     witnesses:
     - id: origen-africanus
@@ -2826,8 +3592,7 @@ native_extras:
       status: text-inspected
       locator: Letter to Africanus §2
       url: https://www.newadvent.org/fathers/0414.htm
-      evidence: Origen sets out wording from his Greek copies for the furnace and notes the extent
-        omitted in the Hebrew.
+      evidence: Origen sets out wording from his Greek copies for the furnace and notes the extent omitted in the Hebrew.
   tlg0527.tlg057.1st1K-grc1:
     witnesses:
     - id: origen-africanus
@@ -2841,42 +3606,41 @@ native_extras:
       status: text-inspected
       locator: Books I.2–3 and II.10; compare Enoch 8:1
       url: https://www.newadvent.org/fathers/0402.htm
-      evidence: Tertullian appeals to Enoch for the angels’ instruction in metalwork, ornaments and
-        eye paint. These arts occur together in chapter 8 of the retained Greek fragments.
+      evidence: Tertullian appeals to Enoch for the angels’ instruction in metalwork, ornaments and eye paint. These arts
+        occur together in chapter 8 of the retained Greek fragments.
   tlg0527.tlg052.1st1K-grc1:
     witnesses:
     - id: tertullian-scorpiace
       status: text-inspected
       locator: Ch. VIII, Jeremiah’s warning to the exiles about idols carried on shoulders
       url: https://www.newadvent.org/fathers/0318.htm
-      evidence: Tertullian invokes the letter to explain the three young men’s refusal to worship
-        the golden image. He quotes the warning against the Babylonian procession and its instruction
-        to worship God inwardly.
+      evidence: Tertullian invokes the letter to explain the three young men’s refusal to worship the golden image. He quotes
+        the warning against the Babylonian procession and its instruction to worship God inwardly.
   tlg0527.tlg026.1st1K-grc1:
     witnesses:
     - id: gregory-maccabees
       status: text-inspected
       locator: Oration XV, opening, PG 35, cols. 912–913; compare 4 Maccabees 1:1
       url: https://deltoi.com/grc/gregory-nazianzus/gregory-orations/chapter-15
-      evidence: Gregory directs hearers to the book about the martyrs which argues that reason governs
-        the passions, then praises Eleazar, the seven brothers and their mother.
+      evidence: Gregory directs hearers to the book about the martyrs which argues that reason governs the passions, then
+        praises Eleazar, the seven brothers and their mother.
   tlg0527.tlg025.1st1K-grc1:
     witnesses:
     - id: swete-introduction
       status: text-inspected
       locator: Part II, ch. III, 3 Maccabees, pp. 278–280
       url: https://www.ccel.org/ccel/swete/greekot.iv.iii.html#iv.iii-p46
-      evidence: Swete distinguishes the title Ptolemaica, discusses the Alexandrian setting, and considers
-        the festival in 7:11 as historical evidence.
-    review_note: Modern scholarly treatment identified. An ancient Christian commentary on the Ptolemaic
-      persecution in this book has yet to be verified here.
+      evidence: Swete distinguishes the title Ptolemaica, discusses the Alexandrian setting, and considers the festival
+        in 7:11 as historical evidence.
+    review_note: Modern scholarly treatment identified. An ancient Christian commentary on the Ptolemaic persecution in
+      this book has yet to be verified here.
   tlg0527.tlg035.1st1K-grc1:
     witnesses:
     - id: ryle-james-psalms-solomon
       status: text-inspected
       locator: Psalm I, p. 4, note on the cry of war in v. 2
       url: https://archive.org/details/psalmspharisees00jamegoog/page/4/mode/2up
-      evidence: The editors compare the sudden alarm of war with Jeremiah and Psalm of Solomon 8,
-        then consider the historical occasion of the alarm.
-    review_note: Modern critical notes identified. An ancient Christian commentary on the eighteen
-      Psalms of Solomon has yet to be verified here.
+      evidence: The editors compare the sudden alarm of war with Jeremiah and Psalm of Solomon 8, then consider the historical
+        occasion of the alarm.
+    review_note: Modern critical notes identified. An ancient Christian commentary on the eighteen Psalms of Solomon has
+      yet to be verified here.
