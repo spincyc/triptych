@@ -1,0 +1,56 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/source-dispositions.toml",
+  "disposition": "PASS",
+  "iteration": 2,
+  "notes": {
+    "admitted_passage_ids_new": [],
+    "advisories": "RES-010 and RES-011 had been cleared by research 2 in interpretations.md and scope.md, and both were confirmed there. The same wording was then cleared from the records this stage owns. Bellarmine's binding 81 context and row reason now say that the promise is founded in heaven and so cannot fail, and that explanation 2 is no longer cited for the anagogical sense; the scope.md 3.2 Bellarmine row matches. Cassiodorus's binding 109 context and row reason now report the sive magis preference.",
+    "bindings_changed": {
+      "109": "6d2cfb6b36c33dbb...",
+      "39": "49db2d7a8fc6b517...",
+      "46": "947895063b6a5b6c...",
+      "58": "457635dd12149817...",
+      "81": "3ba1d54ce5c57438..."
+    },
+    "bindings_changed_note": "Only the context field of each binding changed. Its source_id, loci, role, states and source_fingerprint are unchanged.",
+    "checks": {
+      "_proper_study.py --phase research --mode source --require-source-dispositions check": "exit 0",
+      "_proper_study.py --phase scope --mode source check": "exit 0",
+      "_proper_study.py binding-digests": "exit 0 (5 digests moved: 39, 46, 58, 81, 109)",
+      "_proper_study.py source-dispositions --mode source": "exit 0. Before the re-pin it failed: sources[40] binding_sha256 disagrees with bindings[39].",
+      "make -k check-sources": "exit 2. The only failure is check-publication-inventories: claude-publications-v1.toml is stale for the three propers/registry/*.md files, and the pc-s04 leaf is missing from it. This failure set is identical to registration 1's. No inventory was edited.",
+      "tools/source-library validate": "exit 0 (passage=29989, bindings=10716)",
+      "tools/tpt source-reader structure --strict": "exit 0 (.scratch/browser-data-work, 37582 files)",
+      "tools/tpt source-reader structure --strict --check": "exit 0, current"
+    },
+    "deferred_and_rejected": "Unchanged in kind from iteration 1: 114 rows over 109 bindings. The deferred keys and their missing criteria are as registration 1 listed them, and aquinas-in-isaiam-45-8 still lacks verified-transcription, natural-excerpt-boundary and passage-record. No row is rejected.",
+    "driver_notes": "Nothing needs a driver-reserved change. The binding digests for 39, 46, 58, 81 and 109 have moved, so any research seal computed before this stage is stale. The Claude publication inventory still needs refreshing when the leaf is installed.",
+    "not_changed": "interpretations.md, context.md, the chronology records, src/sources/ (fragment-loci.yaml included), docs/, tools/, scripts/, workflows/ and calendars.",
+    "provenance": "Claude Code harness subagent, model claude-opus-5-5, provider claude.",
+    "registered_source_ids": "None new at this iteration. The registrations from iteration 0 stand.",
+    "repinned_rows": [
+      "augustine-en-ps-88-latin (39)",
+      "bernard-missus-est-4-2 (46)",
+      "aquinas-in-isaiam-7 (58; reason unchanged)",
+      "aquinas-in-isaiam-45-8 (58)",
+      "bellarmine-psalm-88-2 (81)",
+      "cassiodorus-psalm-88 (109)",
+      "cassiodorus-psalm-88-context (109; reason unchanged)"
+    ],
+    "repository_files_changed": [
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/source-bindings.toml",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/source-dispositions.toml",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/scope.md"
+    ],
+    "rereads_before_repin": {
+      "109": "Passage ps88-43: 'Quod duplici modo intelligendum est ... sive magis, quod Pater Augustinus invenit, illud pertinere dicamus ad Dominum Salvatorem; hoc autem ad David servum eius'. The Catena edge on this passage describes only the lemma and extent and needed no change.",
+      "39": "Passage 88-sermo-i-5: 'erit generatio futura in resurrectione mortuorum ... In aeternum Christus regnabit in sanctis suis'.",
+      "46": "Passage text, PL 183 cols. 79-80: 'regnet in eo Jesus, et nunc quidem per gratiam et in aeternum per gloriam? Beati in quibus Jesus regnabit in aeternum, quia et ipsi cum eo regnabunt'.",
+      "58": "Tracked Parma XIV OCR, artifact sha256 02c6dc25... re-hashed and matching, lines 86225-86275: 'Tertium principium est terra germinans ... Beata Virgo' opened in affectus, intellectus and uterus, said of her only; 'Fructus est justitia ... quam opere implevit ... quam sermone docuit ... quam pro munere dedit. 1 Cor. 1'.",
+      "81": "Passage explanation 2: the promised favours 'will be as firm and stable as an immoveable edifice ... will have its foundations in heaven'. This is a statement of firmness, as RES-010 says."
+    },
+    "verification_of_research_2": "cmp of source-bindings.toml against registration 1's start copy: identical. binding-digests output identical to registration 1's. Only interpretations.md, scope.md and evaluations/blocking-findings-v1.toml were newer than registration 1's last check; no file under src/sources or docs had changed. The newly cited loci all fall inside existing bindings: Parma XIV OCR lines 86239-86263 are within binding 58's 85987-86275; Bernard 4.2 is binding 46; s. I.5 is within binding 39's s. I.2-6 and is the already admitted passage 88-sermo-i-5."
+  },
+  "stage": "source-registration",
+  "summary": "Source-registration re-entry for PC-S04-B, by a Claude Code harness subagent (model claude-opus-5-5, provider claude). Research 2's report was confirmed: source-bindings.toml was byte-identical to its state at registration 1, all 109 binding digests were unchanged, and only interpretations.md and scope.md had moved. Research 2 changed how five bindings are used: 39 (Augustine, En. in Ps. 88 s. I.5), 46 (Bernard, Missus est 4.2), 58 (Aquinas, In Isaiam 45:8, the justice sentence), 81 (Bellarmine on Ps 88, explanation 2) and 109 (Cassiodorus, sectio 43, the sive magis preference). Each was reread at its locus. Their binding contexts were then corrected to state the new uses, and their seven disposition rows were re-pinned to the new digests with reconciled reasons. The scope.md reception rows for Augustine, Bellarmine and Bernard were brought into line, and an iteration-2 outcome was recorded in scope.md section 11. No source, binding, passage or Catena edge was added."
+}

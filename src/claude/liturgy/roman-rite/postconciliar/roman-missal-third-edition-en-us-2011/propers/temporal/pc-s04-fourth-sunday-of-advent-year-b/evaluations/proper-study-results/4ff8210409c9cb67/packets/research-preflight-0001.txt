@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v20
+WORKFLOW_DIGEST: 81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64
+RUN_ID: 4ff8210409c9cb67
+COMMIT: c8455fc486d626fae5b10eca6f1fadcd91cf2da6
+STAGE: research-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-20","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b","provider":"claude","research_handoff":"none"}
+DOCUMENT_ROOT: src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-007","location":"research/interpretations.md lines 217-218 (Reading 2, anagogical sense: 'the glory given to God through Christ is non ad tempus, sed in saecula saeculorum (Aquinas on v. 27)')","problem":"In Super Rom. 16 l. 2 (the bound cro12 page, fetched and hash-matched), Aquinas first construes the doxology as glory to Jesus Christ ('Cui, Iesu Christo, est honor et gloria ... Et hoc non ad tempus, sed in saecula saeculorum'). Only afterwards does he offer the alternative 'cui per Iesum Christum est gloria'. The research attaches the phrase to the glory given to God through Christ, which is the alternative construal.","required_result":"Attach 'non ad tempus, sed in saecula saeculorum' to Aquinas's first construal, glory to Jesus Christ, or say that Aquinas allows both construals and gives the phrase under the first.","severity":"advisory"},{"id":"RES-008","location":"research/interpretations.md lines 58-59 (Reading 1: 'Christ is mediator, surety and heir of the covenant (s. I.28)')","problem":"Augustine, En. in Ps. 88 s. I.28, says 'ipse mediator testamenti, ipse signator ... fidejussor ... testis ... ipse haereditas testamenti, ipse cohaeres testamenti'. That makes Christ the inheritance and the co-heir of the testament, not simply its 'heir'.","required_result":"Render the clause as Augustine has it: mediator, signatory, surety, witness, the inheritance and the co-heir of the testament. Or quote the Latin.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

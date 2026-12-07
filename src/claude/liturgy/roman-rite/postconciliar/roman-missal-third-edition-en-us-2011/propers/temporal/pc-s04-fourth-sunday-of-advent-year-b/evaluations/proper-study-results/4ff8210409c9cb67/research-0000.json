@@ -1,0 +1,15 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/interpretations.md",
+  "disposition": "PASS",
+  "iteration": 0,
+  "notes": [
+    "Receipts for source registration, under <worker-scratch>/research-0000/fetch/: cassiodorus-ps88/page.html (with url.txt and the extracted text.txt; monumenta.ch Cassiodorus Expositio in Psalterium Ps 88, HTTP 200, 154563 bytes, retrieved 2026-12-07T13:20:41Z, sha256 396b63c5ea59437801a4f2ec5bbc5cf518789a86b9d6543a22ccccf1189288fa; UNREGISTERED, public domain, needs registering and binding).",
+    "<worker-scratch>/research-0000/fetch/bede-lucam/raw.wiki: 973336 bytes, retrieved 2026-12-07T13:14:14Z, sha256 116db0ca16f41a0388e3dd3ba08624dc14da88cdb079d3d2efaa73b604247d8a; matches the registered remote artifact (no new record needed).",
+    "<worker-scratch>/research-0000/fetch/aquinas-cro12/cro12.html: corpus thomisticum Super Rom. 12-16, 220864 bytes, retrieved 2026-12-07T13:21:34Z, sha256 1c3db878f9713643f8ebe55ab17a183463f9768fba6d242dcebd2ff8dc45d6a5; matches the registered restricted artifact; do not retain bytes.",
+    "Also unregistered and read at context resolution (hashes in research/context.md): Nova Vulgata 2 Samuel (sha256 3cf68c1d448e722964ae6314c64f44f354ca1966e72bfad7a560228af52fd89d, 112276 bytes), Nova Vulgata Romans (15b774bf498d861bbecf9df1083e90a82f3eb545a5cab2fad448205218970d07, 54236 bytes), Catholic Culture Advent-wreath page (18896240910d66f16c9ff92e52810d51a853ed0ead4daca93f8e523fbd87bcaf, 58093 bytes). research/scope.md section 11 lists the registration work.",
+    "Check: tools/source-library validate passes. scripts/_proper_study.py --phase research check stops with 'missing tracked source payload' for two gitignored payloads in the evidence ancestry (Hadrianum wilson-1915 ia-pdf-96fd93c7/source.pdf and Pustet 1862 ia-bookreader-leaf-721 page-721.jpg): it tests the checkout path and never the artifact cache. I hydrated both into .scratch/artifact-cache with tools/artifact-store hydrate --fetch. With a scratch wrapper that maps those two paths to the cache, the research check passes. Nothing under tools/, scripts/, workflows/ or src/sources/ was changed.",
+    "The registry files (README.md, formula-dispositions.md, occurrences-2026.md) show uncommitted PC-S04-B edits that this stage did not make; they predate it. src/sources/calendars was not edited."
+  ],
+  "stage": "research",
+  "summary": "Research for PC-S04-B by a Claude Code harness subagent (claude-opus-5-5, provider claude). It wrote the leaf's instance/manifest.md, propers/verified.md, research/scope.md, research/interpretations.md (three readings: house-for-ever, mystery-made-known, dew-and-the-opened-earth), source-bindings.toml (105 bindings, source-library validate clean, with search receipts replayed), review-dependencies.toml and the chronology inputs and generated files (record and annotations current). It added findings 4-6 to the shared owner's verified.md: the Collect's Hadrianum seat, the antiphons' history, and negative sacramentary searches."
+}

@@ -1,0 +1,59 @@
+{
+  "advisory_handling": "STU-005: the paragraph of hypothetical misreadings is cut. STU-006: the unsupported sentence on the two prayers is removed; the scope appendix keeps the negative sacramentary search. STU-007: the 'Interpretations set aside' paragraph, including the Origen sentence, is removed, and 'uncorrected text layers' becomes 'a word search of the printed editions'. The body still quotes only the 'distulisti' sentence of En. in Ps. 88 s. II.7, so the polemic that follows it is not discussed there. STU-008: the Ambrose and Bede phrases are identified as Eph 3:9-10 (cf. Col 1:26), and the lane notes that Aquinas quotes Eph 3:5 and 3:8-9 on Rom 16:25 under his preferred, nations construal.",
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/main.tex",
+  "changed_files": [
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/00-opening.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/10-texts-in-setting.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/20-house-for-ever.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/30-mystery-made-known.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/40-dew-and-the-opened-earth.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/50-comparison.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/90-apparatus.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/production-review.md"
+  ],
+  "checks": [
+    "tools/tpt document-types refresh --check: current",
+    "scripts/_proper_study.py check --phase content --edition research --require-presentation --require-format --require-authority --require-orientation --require-orientation-v3 --mode source: pass",
+    "tools/tpt check-content-preflight --edition research, every study-preflight check including house-voice and provenance-matches-run: pass",
+    "tools/tpt check-proper-components --phase content --edition research: pass",
+    "tools/tpt check-generation-metadata --document: pass",
+    "tools/tpt web-edition probe at build/tpt-runs/4ff8210409c9cb67/artifacts/author-study-0001/web-probe: converted, 12 proper-<key> anchors",
+    "No print proof was made."
+  ],
+  "disposition": "PASS",
+  "extent": "About 10,100 words of exposition (opening, setting, interpretations, comparison), about 7,280 of them in the three interpretations; iteration 0 had about 10,300 and 7,390.",
+  "finding_dispositions": [
+    {
+      "id": "STU-001",
+      "note": "Removed the claim that Bernard places David's throne before Pilate. Bernard's paragraphs now follow Super Missus est 4.1-4.2, checked against PL 183: the Pilate scene is his objection, the throne is given 'super Sion' (Ps 2:6, the 'super' argument), and 'Non habemus regem nisi Caesarem' is the earthly house of Jacob refusing him. The Collect enters as an observation on its own words: it uses the same two words, grace and glory, as Bernard's 'per gratiam ... per gloriam'. The study makes that observation; it is not credited to Bernard.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "STU-002",
+      "note": "(1) Replaced the either/or with 'find the promise kept in Christ'. Also removed the 'Augustine does not deny' sentence that answered it. (2) Lk 1:27 now reports Bede's 'de utroque potest intelligi', checked in the research Bede text, together with Irenaeus. (3) Lane 3 now says that Jerome and Aquinas take up both difficulties and that Irenaeus answers the second. (4) Jerome's 'justum sive justitiam' (PL 24) is quoted where his comment is reported. The summary contrasting both authors with the newer Latin is cut; the Nova Vulgata reading is already in the Entrance Antiphon note. (5) In Schuster p. 353 the little plant is the Messianic kingdom. The research limit on iustum is left for research, as the finding allows.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "STU-003",
+      "note": "Deleted all three 'through the rest of the Mass' subsections and revised the opening sentence that promised that pass. Material kept: Jerome on Prov 9:1, Aquinas's 'manente domo David' and Jerome's 'vocabis' now form a lane 1 subsection on the sign spoken to David's house. Augustine on the two generations (s. I.5) is in the s. I.5 paragraph, and the Aquinas and Chrysostom glory material is a short closing subsection in lane 2. Lane 2 also gains Augustine s. I.2, and lane 3 Augustine s. I.3 and I.6 beside Bernard's preachers. Each remaining element gets a clause where the argument uses it. An element with nothing in a lane's argument is left out of that lane's prose rather than given a role. The lanes now end differently: lane 1 on David's house, lane 2 on the doxology's glory, lane 3 on the opened earth.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "STU-004",
+      "note": "Rewrote every listed instance to say what the text says and to name who draws each connection. The response is now Ps 88:2a only; v. 3 and v. 2b are placed in the first stanza, using the response's Latin without supplying English for it. The same pattern was also repaired in 10-texts-in-setting.tex ('names the event', the Alleluia verse, the antiphons 'frame' the Mass) and in the comparison's Mary's-consent row and paragraph.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "provenance": {
+    "harness": "Claude Code harness subagent",
+    "model": "claude-opus-5-5",
+    "provider": "claude"
+  },
+  "stage": "author-study",
+  "summary": "Revised the expansive study for the four blocking study-review findings and cleared all four advisories. The false Bernard attribution is removed. Summary sentences now credit authors only with what their cited places say. The three closing roll-call subsections are gone and their material stands where the argument uses it. Every listed instance of a liturgical text credited with the study's inference is rewritten, including the two misstatements of the response. Source-mode preflight, house-voice, component, metadata and provenance checks pass, and the web probe converts with all twelve proper anchors. Work by claude-opus-5-5, provider claude, in a Claude Code harness subagent.",
+  "upstream_notes": [
+    "research/interpretations.md, Reading 3 Limits, 'Iustum and Salvatorem', says that Jerome's and Aquinas's readings rest on the older words. This overstates Jerome, who writes 'justum sive justitiam', and the Parma machine text of Aquinas on 45:8 has 'justum, neutraliter vel masculine'. Left unedited as a research record (STU-002 required result).",
+    "Aquinas In Isaiam 45 (corpus thomisticum, restricted) is not held in this checkout; this revision checked Aquinas on 45:8 against the Parma 1863 machine text only."
+  ]
+}

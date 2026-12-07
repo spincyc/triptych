@@ -1,0 +1,6 @@
+{
+  "encoded": false,
+  "stage": "install-publication",
+  "text": "Host notes before publication-gates: the driver committed exactly the installer's eleven files (f3894f6380), then ran corpus-index refresh --readers over committed inputs and committed the index (73fc142ad8); check-corpus-index and check-release-bindings pass. check-publication-inventories fails only on the Gemini inventory, inherited from origin/main; source-family-migration check fails only on the stale canonical_catalog_snapshot, also inherited. No content conclusion.",
+  "timestamp": "2026-12-07T23:30:49Z"
+}

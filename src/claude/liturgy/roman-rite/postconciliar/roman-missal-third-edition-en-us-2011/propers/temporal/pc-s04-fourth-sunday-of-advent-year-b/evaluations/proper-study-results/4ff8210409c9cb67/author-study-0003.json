@@ -1,0 +1,37 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/main.tex",
+  "changed_files": [
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/00-opening.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/10-texts-in-setting.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/generation-metadata.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/production-review.md"
+  ],
+  "checks": [
+    "tools/tpt document-types refresh --check: current",
+    "scripts/_proper_study.py check --mode source: research phase with source dispositions; content phase (date 2026-12-20) and artifacts phase for research, synthesis and homily editions with every presentation/format/authority/orientation-v3 contract: pass",
+    "tools/tpt check-content-preflight, all eleven checks plus provenance-matches-run, for each of the three editions: pass",
+    "tools/tpt check-generation-metadata, check-proper-components, make check-web-editions (provider claude), document-schema check --phase content --run-gates: pass",
+    "tools/tpt web-edition probe to build/tpt-runs/4ff8210409c9cb67/artifacts/author-study-0003/web-probe: converted",
+    "tools/print-document build --edition research --output-format pdf into stage scratch: built, 28 pages; reference check only, not a print review"
+  ],
+  "disposition": "PASS",
+  "driver_notes": [
+    "The author-study packet fragment ('where the study needs the chronology it names the appendix (\\ref{sec:date-location})') and guidance/liturgy/propers-three-documents.md line 433 both prescribe the \\ref form that WEB-001 shows is broken under secnumdepth 0; they should name the appendix in words or use \\pageref. Not edited here (guidance/workflows reserved).",
+    "tools/print-document writes its work directory under the checkout's .scratch/print-document/<hash>/ even with --out; this stage's directory (7ffe3582b2e8ee11) was copied to scratch and removed. Older directories there are not this stage's and were left.",
+    "generation-metadata.tex is sealed by the synthesis and homily reviews, so their seals move with this repair, as they do with the study."
+  ],
+  "finding_dispositions": [
+    {
+      "id": "WEB-001",
+      "note": "sections/00-opening.tex: 'Each difficulty has its own interpretation below: the house God builds for David, the mystery spoken at last to Mary, and the dew from above that the opened earth receives.'; sections/10-texts-in-setting.tex: 'The Scriptural Date and Location appendix gives what can be said of when and where each passage was written and set.' No \\ref/\\pageref/\\nameref remains in the leaf's TeX (concise and homily sources had none). Web probe at build/tpt-runs/4ff8210409c9cb67/artifacts/author-study-0003/web-probe: Markdown lines 25 and 188 read as above; no bracketed label, no numeric link text, no empty link. tools/print-document research-edition compile (28 pages) into the stage scratch: no '(section )' and no unresolved reference in the text; the aux still records empty numbers for sec:* labels but nothing refers to them.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 3,
+  "not_acted_on": [
+    "WEB-002 (advisory): converter change in tools/web-edition and its tests; outside this stage's owner. The converter should refuse, or name by heading, a \\ref that renders as a pandoc number or bracketed label in a secnumdepth-0 document.",
+    "STU-013 and STU-014 (standing study-review advisories): not forwarded in this packet; left unchanged."
+  ],
+  "stage": "author-study",
+  "summary": "Repaired WEB-001: the four section references by number (three in the opening's sentence introducing the interpretations, one to the Scriptural Date and Location appendix in Each Text in Its Setting) now name their sections in words, with no \\ref or \\pageref left in any section file; a scratch web conversion and a scratch print compile show no bracketed label, no section number and no empty reference. Provenance declarations for the study revisions at iterations 1-3 were added to generation-metadata.tex (also answering advisory HOM-009), and research/production-review.md records the iteration. Work by a Claude Code harness subagent, model claude-opus-5-5, provider claude."
+}

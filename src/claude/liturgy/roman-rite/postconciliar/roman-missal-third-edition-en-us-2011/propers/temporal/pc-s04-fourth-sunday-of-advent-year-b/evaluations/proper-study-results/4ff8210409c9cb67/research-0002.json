@@ -1,0 +1,23 @@
+{
+  "advisory_handling": "RES-010 cleared: Reading 1's anagogical sense now cites Bernard 4.2 on Luke 1:33 ('nunc quidem per gratiam et in aeternum per gloriam ... et ipsi cum eo regnabunt') and Augustine s. I.5 ('in aeternum Christus regnabit in sanctis suis'), both checked in their tracked texts. RES-011 cleared: sectio 43's 'sive magis' preference is reported, with both readings kept, in scope.md section 7, the scope.md 3.2 row and interpretations.md's Psalm 89 difficulty test.",
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/interpretations.md",
+  "checks": "Run in source mode on the final text: 'scripts/_proper_study.py check --phase research --require-source-dispositions --mode source' exits 0, and so does 'check --phase scope --mode source'. 'seal --review research --review-contract proper-study-v5 --mode source' also exited 0 (that run overlapped the edits, and the seal was not recorded).",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-009",
+      "note": "Option (a), plus Aquinas's own justice sentence from option (b). Rechecked against the tracked Parma XIV OCR (artifact sha256 02c6dc25..., lines 86239-86250 for the Virgin's opening and 86256-86263 for the justice sentence), both inside binding 58's loci. Durandus, Rationale VI.2, was not read or used. Reading 3 is still carried by Jerome, Aquinas and Irenaeus.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 2,
+  "notes": "No new retrievals this iteration. The receipts from earlier iterations stay where the earlier results recorded them, under the run-pc04 work/research-0000/fetch scratch directory. Durandus's moral reading of the Office versicle Rorate (Rationale VI.2) remains an unread lead; it was not used, so scope.md section 3.8 needs no row for it. The publication-inventory failure the driver noted is outside research.",
+  "provenance": "Claude Code harness subagent, model claude-opus-5-5, provider claude.",
+  "records_written": [
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/interpretations.md",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/scope.md"
+  ],
+  "source_registration_handoff": "Nothing to re-pin. No source was fetched, registered or re-hashed, and source-bindings.toml and source-dispositions.toml are unchanged: no binding, source ID, context, locus or digest moved. Newly cited loci are inside existing bindings: Aquinas's justice sentence (binding 58, Parma XIV OCR), Bernard 4.2 (passage binding) and Augustine s. I.5 (the Enarrationes part-9 artifact binding, whose notes list s. I.2-6). Bellarmine's explanation 2 stays bound and read, but is no longer cited for Reading 1's anagogy. Optional, not required: the Cassiodorus binding 109's context still says 'two readings, one he credits to Augustine' without the preference. It is not false, and research did not edit it, to avoid a digest move.",
+  "stage": "research",
+  "summary": "Repaired RES-009: Reading 3's moral sense now credits Aquinas (In Isaiam 45:8, Parma XIV) only with the Virgin's opening in affection, mind and womb, marks the application to the hearer as [synthesis], drops 'in body, as she did', and cites Aquinas's own later sentence at the same bound locus (the fruit is justice fulfilled in work, taught in word and given as a gift, 1 Cor 1:30), with its join to the hearer also marked [synthesis]; the Inference paragraph, the Aquinas author-evidence entry, the Comparison row and scope.md 3.6 now agree. Also cleared advisories RES-010 (Reading 1's anagogy now rests on Bernard 4.2 and Augustine En. in Ps. 88 s. I.5) and RES-011 (Cassiodorus's 'sive magis' preference reported in scope.md section 7, scope.md 3.2 and interpretations.md's difficulty test)."
+}

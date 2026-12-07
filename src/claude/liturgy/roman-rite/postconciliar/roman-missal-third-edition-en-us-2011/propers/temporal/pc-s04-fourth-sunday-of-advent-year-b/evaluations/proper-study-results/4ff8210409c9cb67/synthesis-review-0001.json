@@ -1,0 +1,393 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "SYN-008",
+      "location": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/concise/04-themes.tex lines 56-57 ('where the Douay--Rheims has ``thou hast been angry with thy anointed'' (88:39)'); the same wording in src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/production-review.md line 585",
+      "problem": "This iteration adds a Douay-Rheims quotation at Psalm 88:39: 'thou hast been angry with thy anointed'. The leaf's bound study-translation witness, the Challoner Gutenberg text (artifact verse-text-21-psalms-578f023d, SHA-256 matched), reads 'But thou hast rejected and despised: thou hast been angry with my anointed.' The expansive study quotes only the verb ('The Douay--Rheims renders the last verb \"thou hast been angry with\"', sections/10-texts-in-setting.tex line 92), and the homily-review observation that prompted the change gave the tracked wording as 'my anointed'. 'Thy anointed' is the reading of the 1899 American Douay-Rheims that the repository also tracks, so a reader holding a common printing is not misled, but the quotation is not the bound witness's and no witness for it is bound to this leaf. It is an isolated instance: every other Douay-Rheims quotation checked in the concise study matches the bound text.",
+      "required_result": "Quote the bound witness exactly, or quote only the verb as the expansive study does, for example: 'Its Latin says distulisti christum tuum, \"thou hast put off thy anointed\", where the Douay--Rheims has \"thou hast been angry with\" (88:39).' Make the derive-synthesis iteration-1 entry in research/production-review.md say the same.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 1,
+  "observations": [
+    {
+      "location": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/generated/scriptural-date-location-page.tex with research/chronology-table.tex (page 2 of the reviewer's scratch proof)",
+      "note": "Lookups on the actual table: Gospel Lk 1:26-38 -> 'Gabriel visits Mary at Nazareth' -> 'In Elizabeth's sixth month', composition 'Disputed: c. A.D. 70; Before Acts and the end of Paul's Roman imprisonment'; Communion Antiphon Is 7:14b -> 'Isaiah gives the house of David a sign', Judah and Jerusalem -> Syro-Ephraimite war, B.C. 735-732, traditional era B.C. 740-701; Second Reading Rom 16:25-27 -> 'Doxology of the revealed mystery; author and date uncertain' -> 'Proposals span A.D. 57-58'. The page is usable. Shared-projection points, not this synthesis's: the Romans row names no place of writing and does not say that the place is unknown, and the stray period in '2 Kings.' and the corpus wording already observed remain."
+    },
+    {
+      "location": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/concise/10-commentary.tex, the seven question subsections (lines 19-311), read with the interpretation names covered",
+      "note": "At Is 7:14 the three answers stay distinct without their names: a word spoken to David's house, which Jerome has call the child Emmanuel; the prophecy Mary had read without the manner; a sign beyond nature argued from the word (Jerome, Aquinas) and from the giver (Irenaeus). At Lk 1:38 they are David waiting, obedience set against Eve's, and the earth's opening. Two subsections ('Of his kingdom there shall be no end' and 'Let the earth be opened') develop one interpretation only; the authors within them are set against one another, and the alternatives meet in the other five."
+    },
+    {
+      "location": "src/sources/bibles/douay-rheims and the challoner-gutenberg-1581 Psalms artifact (verse-text-21-psalms-578f023d), Ps 88:39, against src/sources/bibles/douay-rheims-american-1899",
+      "note": "The two tracked public-domain Challoner witnesses differ at Ps 88:39: the Gutenberg text reads 'thou hast been angry with my anointed' and the eBible 1899 American edition 'thou hast been angry with thy anointed' (the Clementine has christum tuum). No criterion of this stage reaches the source library; whoever owns the Douay-Rheims artifacts may want to collate the verse against a printed Challoner edition."
+    },
+    {
+      "location": "Reviewer's scratch proof of synthesis.tex built with tools/print-document --edition synthesis (not a print review; the run reused the pre-existing work directory .scratch/print-document/6b77188d92572af6)",
+      "note": "The proof's page texts match the production record's extent: about 620 words on page 1, 1,590 on the themes pages and 4,700 in the commentary with its table; the four-senses table breaks after the Allegorical row between pages 10 and 11, and the colophon ends on page 12. Supporting evidence only."
+    }
+  ],
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "concise-inventory",
+          "kind": "front-matter",
+          "path": "sections/concise/01-inventory.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "concise-inventory"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "concise-overview",
+          "kind": "front-matter",
+          "path": "sections/concise/02-overview.tex",
+          "references": [
+            "format.tex",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "communion-antiphon"
+          ],
+          "key": "concise-date-location",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "format.tex",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex",
+            "research/chronology.toml"
+          ]
+        },
+        {
+          "depends_on": [
+            "concise-overview"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "concise-themes",
+          "kind": "front-matter",
+          "path": "sections/concise/04-themes.tex",
+          "references": [
+            "format.tex",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "concise-themes"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "concise-commentary",
+          "kind": "integrated-commentary",
+          "path": "sections/concise/10-commentary.tex",
+          "references": [
+            "format.tex",
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "concise-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/concise/90-apparatus.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b",
+      "element_keys": [
+        "entrance-antiphon",
+        "collect",
+        "first-reading",
+        "responsorial-psalm",
+        "second-reading",
+        "acclamation",
+        "gospel",
+        "prayer-over-offerings",
+        "preface",
+        "communion-antiphon",
+        "prayer-after-communion",
+        "solemn-blessing"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Bernard of Clairvaux",
+            "Bede",
+            "Irenaeus of Lyons",
+            "Robert Bellarmine",
+            "Thomas Aquinas",
+            "Jerome"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Bernard of Clairvaux",
+            "Bede",
+            "Irenaeus of Lyons"
+          ],
+          "component_keys": [
+            "house-for-ever"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "house-for-ever",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Bede",
+            "Bernard of Clairvaux",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Irenaeus of Lyons",
+            "Augustine of Hippo"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Bede",
+            "Bernard of Clairvaux",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Irenaeus of Lyons"
+          ],
+          "component_keys": [
+            "mystery-made-known"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "mystery-made-known",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Jerome",
+            "Thomas Aquinas",
+            "Irenaeus of Lyons",
+            "Bernard of Clairvaux",
+            "Augustine of Hippo"
+          ],
+          "carrying_authors": [
+            "Jerome",
+            "Thomas Aquinas",
+            "Irenaeus of Lyons",
+            "Bernard of Clairvaux",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "dew-and-the-opened-earth"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "dew-and-the-opened-earth",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-date-location",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b",
+    "files": {
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/format.tex": "e29ce9c10fe9dd7902ded65a8ebc4260c4578d5c00fc84bfc325debb0d301d05",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/generated/scriptural-date-location-page.tex": "3514fba638242be4fd08f36b386225cc25ba11b00526a57d2a88b9d388dcb089",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/propers/verified.md": "c913fdd52a5e4c9d6a029cf027c4c12a17ca99677b55b762031d68dcea4f4834",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/chronology-annotations.tex": "76c8189fbacf3bf1c2aef2a2f28f189ac89a79945492e117f64859ca3c4c29ac",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/chronology-table.tex": "07c5abcdedd89cf631318fec53fe4064a5406ceb0e00b8ea1c4a00081e54338e",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/chronology.toml": "76b989798b300e9d40683ba9858665a29b6ddc87cad9c9cec8376e48a93b65b2",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/interpretations.md": "313d30c0be1a88063b6f680bbe626012451a0eea5e59862baca45ff89e22a1bb",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/scope.md": "abe51a1d69de34b5281468660e1b4f40015f3c7eeb379d99006054576ec65940",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/concise/01-inventory.tex": "ce863aa64cc5fd3fc4efce9f5addc25aa37ec3a7232a93a9d5925f3fe26efbcb",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/concise/02-overview.tex": "55177646807d548c65ae30ff10ec4440044b25b52b14d8a4e5219180d367f052",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/concise/04-themes.tex": "1ff587a7e4f341db2b62f598a5e44150e5030a4cc2aee16b065d9e00e395827b",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/concise/10-commentary.tex": "47615a5338e84cfd5702c881530ca0e4859db31890523039b97238a499419608",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/concise/90-apparatus.tex": "a8b29110c924bc8f96618d6d56ea17dd90c2e1ad1f31027dbc58d272e225d7c4",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/synthesis.tex": "457a1420fc81959b12cf6bd09ab55697e7b90334b2448fbc92b40235144d4a49",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "20",
+            "81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64",
+            "4ff8210409c9cb67",
+            "c8455fc486d626fae5b10eca6f1fadcd91cf2da6",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "claude",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "Cold review of the concise study (synthesis.tex, sections/concise/01-90 and the generated page 2) as re-derived at iteration 1, by a Claude Code harness subagent, model claude-opus-5-5, provider claude. From the concise prose alone the three answers are recoverable and distinct: the promise to David is kept in Christ, whose house is the Church built of people; what the prophets wrote was foretold but not yet disclosed, so Mary knew that a virgin would conceive and asked only how; the virgin's conception is a sign given from above and received below, the earth that opens being the Virgin by her consent. The interpretations meet at 2 Sam 7, Rom 16:25-26, Lk 1:34, Is 7:14 and Lk 1:38, and the expansive study's disagreements survive compression (Lapide and Augustine on Solomon; Aquinas's two construals beside Chrysostom; Jerome and Aquinas on Is 45:8; vocabis). Checked: every changed passage against the accepted study and at its locus (Ambrose In Lucam II.7, Bernard Super Missus est 4.2, Chrysostom Hom. 27 on Romans, Irenaeus III.21.6, Bede on Lk 1:27, 1:32-33 and 1:34 from the hash-matched remote wikitext, and Aquinas Super Rom. c.16 l.2 and the Nova Vulgata Is 45:8 from hash-matched fetches of the restricted artifacts, deleted after reading); about 65 Douay-Rheims phrases against the bound Challoner text and the Latin against the Clementine; content preflight (synthesis edition) and check-proper-components (content) pass; a scratch tools/print-document proof gives 12 pages with inventory and overview on page 1, dates alone on page 2, themes filling pages 3-4 and the commentary from page 5 (supporting evidence only; no print edition was requested and no pagination is claimed). Page-2 lookup on the actual table: Gospel Lk 1:26-38 -> Gabriel visits Mary at Nazareth -> in Elizabeth's sixth month, composition disputed (c. A.D. 70; before Acts); Communion Antiphon Is 7:14b -> Isaiah gives the house of David a sign, Judah and Jerusalem -> Syro-Ephraimite war, B.C. 735-732; usable. One advisory (SYN-008, the Douay-Rheims possessive at Ps 88:39); no blocking defect. Verdict: PASS."
+}

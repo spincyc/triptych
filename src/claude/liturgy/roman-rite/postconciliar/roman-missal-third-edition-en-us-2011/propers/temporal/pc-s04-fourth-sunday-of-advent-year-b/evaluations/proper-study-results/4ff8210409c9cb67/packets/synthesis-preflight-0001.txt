@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v20
+WORKFLOW_DIGEST: 81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64
+RUN_ID: 4ff8210409c9cb67
+COMMIT: c8455fc486d626fae5b10eca6f1fadcd91cf2da6
+STAGE: synthesis-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-20","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b","provider":"claude","research_handoff":"none"}
+DOCUMENT_ROOT: src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"WEB-002","location":"tools/web-edition, the rendered link-target audit (rendered_markdown_targets, audit_schema_two_targets) and the \\ref path through pandoc; tools/tests/test_web_edition_conversion.py, test_labelled_heading_keeps_the_anchor_its_references_use","problem":"This conversion passed every fidelity audit while publishing three links whose text is a raw TeX label and one whose text is a section number the source edition never prints. The audits check that each fragment target exists, not what the link says. Pandoc numbers sections that the proper format leaves unnumbered, so any \\ref in a proper study puts content on the page that the print edition does not have (guidance/web-editions.md, Fidelity), and a \\ref to a label pandoc did not attach to a heading prints the label's name. tools/tests/test_web_edition_conversion.py (test_labelled_heading_keeps_the_anchor_its_references_use) fixes numbered output for numbered documents only.","required_result":"If the converter is next changed, it refuses, in a document whose format sets secnumdepth to 0 (every schema-2 proper study), a \\ref that renders as a pandoc-supplied number or as a bracketed label, naming the source line, or names such a link by its target heading as it already does for \\pageref; with a converter test for each shape, as guidance/web-editions.md asks ('add the audit that catches it, not just the fix').","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

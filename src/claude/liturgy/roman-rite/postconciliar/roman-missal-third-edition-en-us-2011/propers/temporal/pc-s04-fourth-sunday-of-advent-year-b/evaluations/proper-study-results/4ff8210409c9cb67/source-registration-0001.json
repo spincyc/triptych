@@ -1,0 +1,47 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/source-dispositions.toml",
+  "disposition": "PASS",
+  "iteration": 1,
+  "notes": {
+    "admitted_passage_ids_new": [],
+    "advisories": "RES-008 also cleared in scope.md 3.2, where Augustine s. I.28 had read 'mediator and heir'. RES-007 also cleared in scope.md 3.3: Aquinas's 'non ad tempus, sed in saecula saeculorum' is now given under his first construal, glory to Jesus Christ, with the alternative named.",
+    "checks": {
+      "_proper_study.py --phase research --mode source --require-source-dispositions check": "exit 0",
+      "_proper_study.py binding-digests": "exit 0",
+      "_proper_study.py source-dispositions --mode source": "exit 0 (failed before the re-pin: sources[32] binding_sha256 disagrees)",
+      "make -k check-sources": "exit 2. The only failure is check-publication-inventories: claude-publications-v1.toml is stale for the three propers/registry/*.md files, and the uncommitted pc-s04 leaf is not in it. This is the known pre-existing condition, and no inventory was edited. Every other sub-target passed.",
+      "tools/source-library validate": "exit 0 (passage=29989, bindings=10716)",
+      "tools/tpt source-reader structure --strict": "exit 0 (.scratch/browser-data-work, 37582 files)",
+      "tools/tpt source-reader structure --strict --check": "exit 0, current"
+    },
+    "deferred_added": {
+      "bede-in-lucam-1-27": "Luke 1:27; missing tracked-text-controller, passage-record, quoted-text-attribution",
+      "bede-in-lucam-1-35": "Luke 1:35; missing tracked-text-controller, passage-record, quoted-text-attribution"
+    },
+    "deferred_retained": "Unchanged in kind from iteration 0: 32-35 liturgical commentators (scripture_extents [], scripture-extent and others); 38 City of God 17.12; 54 Aquinas Super Rom.; 55 Lapide Romans; 58 Aquinas In Isaiam (two rows); 61 Irenaeus ANF; 67 Ambrose II.1-13; 70 Bede 1:32-34; 71 Origen Hom. in Luc. 6; 78 Lapide Luke; 85 Origen Hom. in Is. 2; 109 Cassiodorus context sectiones. Rejected: none.",
+    "driver_notes": "Nothing needs a driver-reserved change. The Claude publication inventory still needs refreshing when the leaf is recorded. The Gueranger binding's notes give pp. 227-230 for Ember Wednesday, while scope.md 3.8 also mentions p. 231 (the Cluny prose, not cited). This was left as research recorded it. Scratch: the run-pc04 work directory source-registration-0001.",
+    "not_changed": "research/source-bindings.toml (byte-identical to its state at stage start), src/sources/, fragment-loci.yaml, docs/, tools/, scripts/, workflows/ and calendars.",
+    "reasons_changed": "32 and 33: pages, and cited only for the shared elements. 53: censured, structural evidence only (the doxology's placement). 57: two interpretations, unranked, only the second expounded. 70: Bede's 1:34 as he writes it. 71, 72, 73, 77 and 85: Origen censured, context only, no interpretive claim. 47 (Bernard 4.3, digest unchanged): names the votum.",
+    "registered_source_ids": "None new at this iteration. The four registrations from iteration 0 stand: Nova Vulgata 2 Samuel and Romans artifacts, the Catholic Culture De Benedictionibus edition and artifact, and the Cassiodorus monumenta edition with two artifacts.",
+    "repinned_rows": {
+      "32": "gueranger-advent-ember-wednesday-and-sunday",
+      "33": "schuster-sacramentary-advent",
+      "53": "theodoret-romans-chapter-14",
+      "57": "jerome-isaiah-45-8",
+      "70": "bede-in-lucam-1-27 (new), bede-in-lucam-1-32-34, bede-in-lucam-1-35 (new)",
+      "71": "origen-in-lucam-homily-6",
+      "72": "catena-in-lucam-030-1",
+      "73": "catena-in-lucam-032-1",
+      "77": "catena-in-lucam-040-1",
+      "85": "origen-in-isaiam-homily-2"
+    },
+    "repository_files_changed": [
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/source-dispositions.toml",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/scope.md"
+    ],
+    "rereads_before_repin": "Gueranger, tracked OCR, pp. 227-230 and 243-251 (Communion pp. 250-251). Schuster, tracked machine text, pp. 352-355 (Sunday elements; p. 355 Communion identical with the Wednesday's). Theodoret, chapter-14 passage: the doxology after 14:23, and the mystery 'not now framed'. Jerome, 45:8 passage: 'Duplex hujus loci interpretatio', quidam (Cyrus) and alii (the Lord's advent). Bede, receipt raw.wiki: re-hashed 116db0ca..., matches the registered artifact; read at PL 92 316C-319B (1:27 'ne partus ejus diabolo pateret'; 1:34 'propositum ... virginalem se ducere decrevisse' and 'ordinem obsequii', not a sign; 1:35 the overshadowing and both natures). Origen and Theodoret censure rows in src/sources/inventories/author-standing-v1.toml. Bernard 4.3 passage: 'votum'. Aquinas receipt cro12 re-hashed 1c3db878... and read at the doxology construal.",
+    "row_count": "source-dispositions.toml: 114 rows (was 112) covering all 109 bindings."
+  },
+  "stage": "source-registration",
+  "summary": "Source-registration re-entry for PC-S04-B, by a Claude Code harness subagent (model claude-opus-5-5, provider claude). Research iteration 1 changed the contexts of ten bindings: 32, 33, 53, 57, 70, 71, 72, 73, 77 and 85. Each changed local use was reread against its source, and then every row of research/source-dispositions.toml for those bindings was re-pinned to its new digest. The rows' loci and reasons were reconciled: Gueranger and Schuster now give their pages, with Schuster pp. 354-355 marked comparison only, and Theodoret and Origen are marked structural or context only. Two deferred rows were added for Bede on Luke 1:27 and 1:35, which interpretations.md now cites. scope.md sections 3.2, 3.3 and 11 were updated. No source, binding, passage or Catena edge was added."
+}

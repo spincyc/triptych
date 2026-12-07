@@ -1,0 +1,24 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/context.md",
+  "disposition": "PASS",
+  "files_written": [
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/main.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/context.md",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s04-fourth-sunday-of-advent/propers/verified.md",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry/README.md",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry/formula-dispositions.md",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry/occurrences-2026.md"
+  ],
+  "inventory_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/context.md",
+  "iteration": 0,
+  "notes": [
+    "No shared calendar record, tools/, scripts/ or workflows/ file needed a change; the Makefile edge for pc-s04 already resolves to the Claude owner.",
+    "The live USCCB GIRM chapter pages returned HTTP 403, once each. The registered Wayback captures for chapters II, VII and VIII were read instead, and their decompressed bytes matched the registered hashes.",
+    "Three states read here are not yet registered and are listed in context.md for the source-registration stage: Nova Vulgata 2 Samuel (3cf68c1d...) and Romans (15b774bf...), and the Catholic Culture Advent-wreath transcription (18896240...).",
+    "Discrepancies recorded rather than resolved: the 2002 Latin prints the Entrance antiphon 'Is 45, 8' without Cf., while the ICEL Antiphonary and the Missal's Advent Common of the BVM print 'Cf.'. The Ordo marks the psalm response 'cf. 2a', and the USCCB page cites it as '2a'. The Clementine and Douay read 2 Sam 7:16 'thy face', where the Nova Vulgata and the US text have the first person.",
+    "No GPT, Gemini or 1962 leaf, owner, release record or review record was opened."
+  ],
+  "source_plan_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/context.md",
+  "stage": "resolve-context",
+  "summary": "Resolved PC-S04-B (Fourth Sunday of Advent, Year B, Lectionary no. 11) for Sunday 20 December 2026 under the US 2011 Missal and national calendar. The calendar computation, both USCCB calendars (2026 p. 47 and 2027 p. 13), the registered readings page (hash matched) and the Ordo lectionum Missae no. 11 (artifact p. 62, page image) all agree. Requested and appointed cycle are both Year B, and nothing is inscribed on 20 December. The complete ordered inventory of 12 elements (11 required, 1 optional solemn blessing) is in research/context.md, with boundaries, Clementine/Douay/Nova Vulgata/KJV variant checks, tituli, controlled-status branches, GIRM states, lawful study-text routes and the source plan. The registry-fixed Missal owner (2002 Latin pp. 96\u201397, Preface II, Advent blessing, Notitiae 2008, ICEL Antiphonary) was opened. The PC-S04-B disposition, the occurrence row and the Fourth Week ferial note were added to the Claude edition registry, and main.tex was reserved as a scaffold. The Makefile build edge already resolves to the owner. Work done by a Claude Code harness subagent, model claude-opus-5-5, provider claude."
+}

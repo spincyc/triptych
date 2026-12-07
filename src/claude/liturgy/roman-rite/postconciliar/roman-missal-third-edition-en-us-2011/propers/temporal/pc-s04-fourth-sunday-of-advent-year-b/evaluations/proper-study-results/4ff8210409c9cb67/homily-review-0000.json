@@ -1,0 +1,319 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "HOM-001",
+      "location": "sections/homily/10-homily.tex lines 103-105 ('Name it to the Lord. Say to him what Bernard said, ``I have no king but the Lord Jesus,'' and ask him to come and scatter it by his power.'); sections/homily/90-note.tex lines 41-42 ('The response: the homily's own, from Bernard 4.2') and lines 50-51 ('The words of Augustine's sermons on Psalm 88 and of Bernard are translated from the Latin for this homily.'); References line 68",
+      "problem": "The response hands the assembly a text to say to the Lord, which makes it a text offered for vocal prayer. By the note's own account its English is a translation made for this homily. guidance/editorial.md ('Rights, quotation, and received prayer') forbids an AI contributor to translate such a text and requires 'an exact identified human translation with recorded status and rights; otherwise omit it'. The three-document profile says the same of any recited prayer in a homily. A received witness exists and is tracked in the library: Ailbe J. Luddy's public-domain translation (St. Bernard's Sermons for the Seasons and Principal Festivals of the Year, vol. I, Dublin: Browne and Nolan, 1921), passage record homiliae-super-missus-est/editions/1921-dublin-luddy/passages/4.2.toml. It renders 'Non habeo regem nisi Dominum Jesum' as 'I declare that I have no king but the Lord Jesus', so the speech's words are already exactly Luddy's. The record, though, presents them as the AI's own translation, and the References do not name Luddy.",
+      "repair_target": "homily",
+      "required_result": "Either (a) keep the line and source it: the note's 'Texts quoted' says that the words the listener is asked to say are given in Luddy's translation (vol. I, 'On the Glories of the Virgin Mother', homily 4.2, printed pp. 114-116), and the References add that edition with its public-domain basis. The statement 'translated from the Latin for this homily' then covers only the Bernard words it still covers (for example 'I shall reign', which differs from Luddy's 'I will reign'). Or (b) stop offering Bernard's sentence for recitation and give the response in the preacher's own words, for example: 'Name it to the Lord, and ask him, as Bernard did, to come and scatter it by his power and to reign in you.' The note's 'The response' item must then describe what the speech actually asks.",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-002",
+      "location": "sections/homily/10-homily.tex lines 17-18 ('David offered to do something for God. God answered with a promise that only God could keep.'); lines 64-65 with 69-70 ('No man builds this house, not David with his cedar and not Joseph either. ...' and, closing the same paragraph, 'David was not allowed to build the Lord a house. The Lord built one for himself, from Mary's flesh.'); lines 75-76 ('he names David, the king who wanted to build God a house'); line 111 ('We bring bread and wine, as David wanted to bring cedar')",
+      "problem": "The reversal in 2 Samuel 7:5 and 7:11 (David offers to build the Lord a house, and the Lord promises to build David one) is the text's own device and the homily's rightful governing image. It is stated well at lines 9-15. The speech then returns to it again and again as a closer or a tag. Lines 17-18 restate the paragraph just ended as an antithesis; the next section's 'The hard words in that promise are \"for ever\"' already makes the step. Lines 69-70 restate lines 64-65 inside the same paragraph and close it on the same antithesis. Line 76 attaches 'the king who wanted to build God a house' to Bernard's list of those who beg Mary to answer. It adds nothing to Bernard's point, and it ends the consent paragraph in place of a conclusion. Line 111 brings the cedar back a third time (lines 7, 64, 111) as a return to the opening image. guidance/editorial.md ('Each sentence adds something'; 'Say it once') cuts closers that restate a paragraph as an antithesis, and refrains carried from section to section. The three-document profile excludes a recurring tag or motif and allows a device the text supplies to be used once. The pattern runs through the document from the first section to the last, so it blocks.",
+      "repair_target": "homily",
+      "required_result": "State the reversal where 2 Samuel 7 supplies it. State the homily's own link from Jerome's 'Wisdom hath built herself a house' to Nathan's oracle once, in plain words. No other paragraph should close on that antithesis or use David's wish to build as an appositive tag; keep at most one later return to it, where it adds a step. Plain rewrites: (1) Lines 13-18: end the paragraph at '``thy throne shall be firm for ever.''' (2) Lines 64-70: 'So this is how the Lord keeps his word to David. No man builds this house, not even Joseph. The Lord builds it himself, by the Holy Spirit, in a virgin of David's family. Saint Jerome explains the verse of Isaiah that is given for Communion today, \"Behold a virgin shall conceive.\" He says that the Lord himself would come down into the virgin's womb, and he recalls the Book of Proverbs: \"Wisdom hath built herself a house.\" The house that David wanted to build for the Lord, the Lord built for himself, from Mary's flesh.' Here the link is made once, after Jerome, and not also at line 64. (3) Lines 75-76: '... and among those who beg her for it he names David.' (4) Line 111: either keep the cedar comparison as the one return the ending makes, which the note already records as the homily's own, or write 'We bring bread and wine, and what they become is God's work.'",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-003",
+      "location": "sections/homily/10-homily.tex lines 103-104 ('So before Christmas, ask yourself which rival is claiming the throne in you. Name it to the Lord. Say to him what Bernard said, ...')",
+      "problem": "The profile asks that the invitation be compared with recent homilies in the series. This response reuses the series' frame. The First Sunday of Advent homily (pc-s01-first-sunday-of-advent-year-b/sections/homily/10-homily.tex lines 133-134) has 'So before Christmas, do what Isaiah's people did. In the sacrament of confession, name to God the place where you have been asleep'. The Third Sunday homily (pc-s03 lines 97-99) has 'Between now and Christmas, ... Say what the Church says in her song: \"...\" Say it to God'. Here 'So before Christmas', 'Name it to the Lord' and 'Say to him what [someone] said' recur, and the confession clause recurs too. The content is earned, since Bernard 4.2 names the rivals and prays to be rid of them. What repeats is the frame, the kind of formula the profile records from the Christ the King homilies. The production audit's series comparison lists what each response asks but not the shared frame. It is one instance in this document, so it is advisory.",
+      "required_result": "Introduce the response from Bernard's own words rather than the series' 'So before Christmas ... name it to God' opener. For example: 'Bernard named the rivals that claimed a seat in him. Name to the Lord the one that claims a seat in you, and ask him to come and scatter it by his power.' Keep the grave-sin and confession sentence if it is still wanted. Record the frame comparison in the production audit.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-004",
+      "location": "sections/homily/10-homily.tex lines 14-16 (the two meanings of 'house' taught), lines 64-70 (the hinge), line 66-68 (the 46-word Jerome sentence), line 80 ('There is a second house.')",
+      "problem": "Lines 14-16 teach the listener that 'house' has two meanings: David meant a building, the Lord means a family. At the hinge (lines 64-70), 'this house' first means the promised line ('not Joseph either'). It then means a dwelling the Lord builds for himself out of Mary's flesh (Jerome's 'Wisdom hath built herself a house'). The speech never says that in Mary's son both of Nathan's meanings are kept, so a listener who heard the gloss once may lose which house is meant. Line 80's 'second house' counts from a first house that was never named as such. The key words also arrive at the end of the longest sentence in the speech (lines 66-68, 46 words). Its subject, 'Saint Jerome', is held apart from its verb by a participial clause and a quotation, which is hard to follow at one hearing.",
+      "required_result": "Split the Jerome sentence, for example: 'Saint Jerome explains the verse of Isaiah that is given for Communion today, \"Behold a virgin shall conceive.\" He says that the Lord himself would come down into the virgin's womb, and he recalls the Book of Proverbs: \"Wisdom hath built herself a house.\"' Then say once, plainly and as the homily's own inference, which house is meant. For example: 'So in Mary's son both meanings of Nathan's word come true. He is the son of David's line whose throne will last, and his body is the house the Lord builds for himself.' Line 80 then follows naturally: 'There is a second house.'",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-005",
+      "location": "sections/homily/10-homily.tex line 65 ('in a virgin of David's family'), with lines 43-44, where the Gospel's 'of the house of David' is attached to Joseph; sections/homily/90-note.tex lines 29-32 ('The house the Lord builds') and line 38 ('Bernard, Homilies on Missus est 4.2, on Lk 1:32--33')",
+      "problem": "The hinge depends on Mary herself being of David's family: 'No man builds this house ... not Joseph either' still keeps a promise made to David's own offspring (2 Sam 7:12). The speech's own quotation of Luke 1:27 attaches 'of the house of David' to Joseph, and the note gives no locus for Mary's descent. The study rests it on Bede (In Lucam I, on 1:27: 'Nam et de utroque potest intelligi quod dicitur de domo David', checked in the re-fetched wikitext) and on Irenaeus, Against Heresies III.21.5 and 9. Separately, the note places Bernard 4.2 'on Lk 1:32-33'. Section 4.2 expounds 1:33, the house of Jacob and the kingdom without end, and 4.1 is on 1:32.",
+      "required_result": "Under 'The house the Lord builds', add the basis for Mary's descent from David, for example 'Bede, On Luke I, on 1:27 (\"of the house of David\" understood of Mary as well as Joseph)'. Extend the Bede entry in the References to 'on 1:27 and 1:32'. Correct the Bernard item to '4.2, on Lk 1:33'.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-006",
+      "location": "sections/90-apparatus.tex line 102 ('St Augustine, The City of God XVII.8--10, trans. Marcus Dods (Edinburgh, 1871).') and sections/concise/90-apparatus.tex line 72 ('... XVII.8, XVII.9 and XVII.10, trans. Marcus Dods (Edinburgh, 1871).')",
+      "problem": "Both studies credit Marcus Dods with translating City of God XVII. The registered edition (src/sources/works/augustine/de-civitate-dei/editions/dods-1871/edition.toml) and the 17.8 passage record say that George Wilson translated Books IV, XVII and XVIII, and that Dods edited. The homily's References state this correctly; the two studies do not. The edition and loci are right and the studies quote no Wilson English under the credit, so no quoted text is misattributed. The homily author raised this for the homily review to route, and no earlier review recorded it.",
+      "required_result": "In both References entries, write 'trans. George Wilson, in the edition of Marcus Dods (Edinburgh, 1871)', as the homily's References do.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "observations": [
+    {
+      "location": "sections/concise/04-themes.tex line 56 and sections/20-house-for-ever.tex line 14 (Ps 88:39)",
+      "note": "Both print the Latin 'distulisti christum tuum' with the English 'thou hast put off thy anointed' in quotation marks, under apparatus notices that Scripture is quoted in the Douay-Rheims. The tracked Challoner text at 88:39 reads 'thou hast been angry with my anointed'. The expansive study says so at sections/10-texts-in-setting.tex lines 90-92; the concise study does not. Read as a gloss of the Latin printed beside it, this is not a misquotation, so it is recorded here and not raised. The homily rightly gives no English for the verse."
+    },
+    {
+      "location": "sections/homily/10-homily.tex as a whole: one-hearing check",
+      "note": "The speech has 93 sentences with a mean of 15.3 words; only lines 43-46 (the Gospel quotation, 44 words) and 66-68 (46 words, HOM-004) run past 40. It uses no Latin aloud, gives no dates or credentials for its authorities, and ends on a conclusion. Its pedagogy is concrete: the two senses of 'house', Zechariah beside Mary, and 'pledge' explained."
+    }
+  ],
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homily/10-homily.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "homily-body"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "homily-note",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-note.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b",
+      "element_keys": [
+        "entrance-antiphon",
+        "collect",
+        "first-reading",
+        "responsorial-psalm",
+        "second-reading",
+        "acclamation",
+        "gospel",
+        "prayer-over-offerings",
+        "preface",
+        "communion-antiphon",
+        "prayer-after-communion",
+        "solemn-blessing"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Bernard of Clairvaux",
+            "Bede",
+            "Irenaeus of Lyons",
+            "Robert Bellarmine",
+            "Thomas Aquinas",
+            "Jerome"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Bernard of Clairvaux",
+            "Bede",
+            "Irenaeus of Lyons"
+          ],
+          "component_keys": [
+            "house-for-ever"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "house-for-ever",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Bede",
+            "Bernard of Clairvaux",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Irenaeus of Lyons",
+            "Augustine of Hippo"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Bede",
+            "Bernard of Clairvaux",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Irenaeus of Lyons"
+          ],
+          "component_keys": [
+            "mystery-made-known"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "mystery-made-known",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Jerome",
+            "Thomas Aquinas",
+            "Irenaeus of Lyons",
+            "Bernard of Clairvaux",
+            "Augustine of Hippo"
+          ],
+          "carrying_authors": [
+            "Jerome",
+            "Thomas Aquinas",
+            "Irenaeus of Lyons",
+            "Bernard of Clairvaux",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "dew-and-the-opened-earth"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "dew-and-the-opened-earth",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-date-location",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b",
+    "files": {
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/format.tex": "e29ce9c10fe9dd7902ded65a8ebc4260c4578d5c00fc84bfc325debb0d301d05",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/homily.tex": "e3e00f494d154711220d34449fb8bbe9533ad7e56eccd2b2faedcd8a04336665",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/propers/verified.md": "c913fdd52a5e4c9d6a029cf027c4c12a17ca99677b55b762031d68dcea4f4834",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/interpretations.md": "313d30c0be1a88063b6f680bbe626012451a0eea5e59862baca45ff89e22a1bb",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/scope.md": "abe51a1d69de34b5281468660e1b4f40015f3c7eeb379d99006054576ec65940",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/homily/10-homily.tex": "a0f096658dfb6c3540f7deadb1ab5a727d9aeb41ede71d5fcf92474313ea8f8e",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/homily/90-note.tex": "172ae6e874698972e12b05aeac7c72d2f7f955d64da460f9bc033204114881fa",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec",
+      "src/common/propers-homily.tex": "bd8098dbbd899d7942bad73ffbe7f7dba30d63d59df363a81745a8f68125499b"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "20",
+            "81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64",
+            "4ff8210409c9cb67",
+            "c8455fc486d626fae5b10eca6f1fadcd91cf2da6",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "claude",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Cold review of the homily edition of PC-S04-B (homily.tex; sections/homily/10-homily.tex and 90-note.tex, sealed hashes matched), by a Claude Code harness subagent (model claude-opus-5-5, provider claude). Read the spoken body continuously, then checked every quotation and report against its locus: all 14 Douay-Rheims quotations verbatim against the tracked Challoner text; Augustine En. in Ps. 88 s. I.5, s. II.6-7 (PL 37 passage records); City of God XVII.8 (Wilson, Dods ed.); Bede In Lucam on 1:27 and 1:32 (Wikisource wikitext re-fetched, SHA-256 116db0ca... matches the registered artifact); Ambrose In Luc. II.14-16; Jerome In Isaiam III on 7:14; Bernard Super Missus est 4.2 and 4.8 (PL 183) and Luddy's 1921 English; the Collect, Prayer over the Offerings and Prayer after Communion against the owner's summaries. Every Father is reported faithfully at the cited place, no approved English is reproduced, and the speech passes the text-substitution test: its claim (David offers to build the Lord a house; the Lord builds David one, kept in Mary's son by the Spirit, and in the Church by mercy) cannot survive other readings. Spoken words recounted at 1,427 (11.0-11.9 min at 130-120 wpm), as the note states; no delivery was timed or claimed. The source-mode homily check and every homily content-preflight check pass. Limits: no PDF or web output was inspected; the Missal Latin was checked against the owner's descriptions, not a page image. Verdict: CHANGES_REQUIRED for two homily-owned defects: the listener is asked to pray a line of Bernard that the note calls the homily's own translation (HOM-001), and the David-wanted-to-build reversal recurs as a restating closer and tag through the speech (HOM-002)."
+}

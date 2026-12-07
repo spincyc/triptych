@@ -1,0 +1,58 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/source-dispositions.toml",
+  "disposition": "PASS",
+  "iteration": 0,
+  "notes": {
+    "admitted_existing_passages": "Bindings 36, 37, 40-53, 56, 57, 59, 60, 62-66, 68, 69, 72-77 and 79-84 are admitted on their existing verified passages and edges. Binding 38 is admitted on City of God 17.10-17.11. Relationships are analogue for Bernard 2.7 (Judges 6) and Lapide on Hebrews 1:5; every other admitted row is direct-exegesis.",
+    "admitted_passage_ids_new": [
+      "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.{88-sermo-i-2, 88-sermo-i-4, 88-sermo-i-5, 88-sermo-i-6, 88-sermo-i-27, 88-sermo-i-28, 88-sermo-i-29, 88-sermo-ii-2, 88-sermo-ii-3, 88-sermo-ii-6, 88-sermo-ii-7}",
+      "passage.cassiodorus.expositio-psalmorum.latin-corpus-corporum-monumenta-web-2026-12-07.{ps88-6, ps88-7, ps88-8, ps88-9, ps88-10, ps88-31-32, ps88-33, ps88-34, ps88-43}"
+    ],
+    "checks": {
+      "_proper_study.py binding-digests": "exit 0",
+      "_proper_study.py source-dispositions --mode source": "exit 0",
+      "make -k check-sources": "Every sub-target passes except check-publication-inventories. That target fails because claude-publications-v1.toml is stale for the three propers/registry/*.md files (modified before this stage) and lacks the new, uncommitted pc-s04 leaf. No inventory was edited. The first run's check-septuagint and check-catena-accounting failures came from this stage's 20 new fragments; they were cleared by regenerating docs/septuagint-index.md (index-bible septuagint --format markdown) and docs/catena-collection.md (commentary-work-index queue --register).",
+      "scripts/_catena.py check": "catena valid: fragments=17570 (was 17550)",
+      "tools/source-library validate": "exit 0 (passage=29989, bindings=10716)",
+      "tools/tpt source-reader structure --strict": "exit 0, projection in .scratch/browser-data-work",
+      "tools/tpt source-reader structure --strict --check": "exit 0, current"
+    },
+    "deferred": {
+      "109 Cassiodorus context sectiones 1-5, 30, 44-45 (Ps 88:1, 26, 40-41)": "passage-record",
+      "32-35 Gueranger, Schuster, Rupert, Durandus": "liturgical-commentary with scripture_extents []: scripture-extent, canonical-scripture-edge, verified-transcription, passage-record (Gueranger also quoted-text-attribution)",
+      "38 City of God 17.12 (Ps 88:50-52)": "passage-record",
+      "54 Aquinas Super Rom. (Rom 16:25-27)": "tracked-text-controller, natural-excerpt-boundary, passage-record",
+      "55 Lapide Romans 1614 (Rom 16:25-27)": "verified-transcription, natural-excerpt-boundary, passage-record",
+      "58 Aquinas In Isaiam, Parma (Is 7:10-16; Is 45:8)": "verified-transcription, natural-excerpt-boundary, passage-record",
+      "61 Irenaeus III.21 in ANF (Is 7:10-16, Ps 131:11, Dan 2:34, Jer 22:28-30)": "passage-record",
+      "67 Ambrose In Lucam II.1-13 (Luke 1:26-33)": "passage-record",
+      "70 Bede In Lucam (Luke 1:32-34)": "tracked-text-controller, natural-excerpt-boundary, passage-record, quoted-text-attribution",
+      "71 Origen Hom. in Luc. 6 (Luke 1:24-32)": "passage-record",
+      "78 Lapide on Luke, Mossman OCR (Luke 1:31-35)": "verified-transcription, natural-excerpt-boundary, passage-record",
+      "85 Origen Hom. in Is. 2, PL 24 OCR (Is 7:10-14)": "verified-transcription, natural-excerpt-boundary, passage-record"
+    },
+    "driver_notes": "The modified propers/registry/*.md files predate this stage. The Claude publication inventory needs refreshing when the leaf is recorded. Scratch is the run-pc04 work directory source-registration-0000; nothing was left in the repository except the ignored .scratch/browser-data-work projection.",
+    "hash_rechecks": "Re-fetched Ps 88 (Cassiodorus), 2 Samuel and Romans (Nova Vulgata) on 2026-12-07; all three match the receipts. Bede and Aquinas Super Rom. matched their registered artifacts.",
+    "not_commentary_and_lead": "Bindings 1-31 and 106-108 are not-commentary (Bible, official and liturgical texts), as are the negative searches 86-100. Bindings 101-105 are leads.",
+    "registered_source_ids": [
+      "artifact.catholic-church.nova-vulgata.vatican-official-web.liber-ii-samuelis-3cf68c1d (restricted)",
+      "artifact.catholic-church.nova-vulgata.vatican-official-web.epistula-ad-romanos-15b774bf (restricted)",
+      "edition.catholic-church.de-benedictionibus.2026-12-07-catholic-culture-1989-us-transcription",
+      "artifact.catholic-church.de-benedictionibus.2026-12-07-catholic-culture-1989-us-transcription.advent-wreath-html-18896240 (restricted)",
+      "edition.cassiodorus.expositio-psalmorum.latin-corpus-corporum-monumenta-web-2026-12-07",
+      "artifact.cassiodorus.expositio-psalmorum.latin-corpus-corporum-monumenta-web-2026-12-07.monumenta-ps88-396b63c5 (remote, rights unresolved)",
+      "artifact.cassiodorus.expositio-psalmorum.latin-corpus-corporum-monumenta-web-2026-12-07.monumenta-ps88-apparatus-latin-text (tracked public-domain derivative, sha256 76875ea9...; derive script reproduced the registered Ps 121 derivative byte for byte)"
+    ],
+    "rejected": "none",
+    "repository_files_changed": [
+      "src/sources/commentary/fragment-loci.yaml (20 edges appended; updated bumped to 2026-12-07)",
+      "docs/septuagint-index.md, docs/catena-collection.md (regenerated fragment counts)",
+      "leaf research/source-bindings.toml (header comment; bindings 106-109 appended, earlier indexes unchanged)",
+      "leaf research/source-dispositions.toml (new)",
+      "leaf research/scope.md (sections 3.2, 5 and 11)",
+      "new: nova-vulgata artifacts liber-ii-samuelis-3cf68c1d and epistula-ad-romanos-15b774bf; de-benedictionibus edition 2026-12-07-catholic-culture-1989-us-transcription; cassiodorus edition latin-corpus-corporum-monumenta-web-2026-12-07 with 2 artifacts and 9 passages; 11 Augustine passages under latin-migne-corpus-corporum-wikisource-web-2026-09-05/passages/"
+    ]
+  },
+  "stage": "source-registration",
+  "summary": "Registered the four states that research and context resolution read but the library did not hold, and bound them as bindings 106-109. Wrote research/source-dispositions.toml: 112 rows covering all 109 bindings. 20 new verified passages are admitted to the Catena with edges appended to fragment-loci.yaml: 11 from Augustine's Enarrationes on Psalm 88 and 9 from Cassiodorus on Psalm 88. Updated scope.md (sections 3.2, 5 and 11) and the source-bindings header. Refreshed the two generated registers that count Catena fragments."
+}

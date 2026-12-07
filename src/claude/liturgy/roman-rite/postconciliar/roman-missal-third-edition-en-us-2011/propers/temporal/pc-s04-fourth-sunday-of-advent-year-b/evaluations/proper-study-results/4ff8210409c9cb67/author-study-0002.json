@@ -1,0 +1,28 @@
+{
+  "advisories_cleared": "STU-010: the opening and the three lanes now name the Alleluia verse by its words; its place before the Gospel is stated once in 10's subsection; the repeated sentence on the two antiphons is deleted. The note at the appointed text (05) also says where the verse stands; the finding did not name it, and it was left. STU-011: the References entry now reads 'on 1:27 and 1:32--34 ... cols. 316--318', checked at PL 92 col. 316C-D. STU-012: Bernard 4.11 is now introduced as the word the prophets received against the Word made flesh in her. Ambrose II.7 (discamus et mysterium; the betrothed virgin as a type of the Church) now has a body paragraph in the Ambrose section, checked in the Migne text. The allegorical item cites it without repeating the Latin.",
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/main.tex",
+  "changed_files": [
+    "sections/00-opening.tex",
+    "sections/10-texts-in-setting.tex",
+    "sections/20-house-for-ever.tex",
+    "sections/30-mystery-made-known.tex",
+    "sections/40-dew-and-the-opened-earth.tex",
+    "sections/90-apparatus.tex",
+    "research/production-review.md"
+  ],
+  "checks": "document-types refresh --check: current. _proper_study.py check, content phase, research edition, source mode, all require flags: pass. Research phase with --require-source-dispositions: pass. check-content-preflight (every check) and provenance-matches-run: pass. check-proper-components and web-edition check fail only because synthesis.tex does not exist yet, as at iterations 0 and 1. The web probe at build/tpt-runs/4ff8210409c9cb67/artifacts/author-study-0002/web-probe converted, with all twelve proper-<key> anchors.",
+  "disposition": "PASS",
+  "driver_notes": "No research record, tool, script, workflow or shared calendar record was changed. No print proof was made.",
+  "finding_dispositions": [
+    {
+      "id": "STU-009",
+      "note": "Six clauses added at the lanes' points of use. Lane 1: the Preface after Irenaeus on Luke 1:27, noting that the Preface does not name David, so the link is the study's; the solemn blessing in the anagogical sense beside Bernard 4.2; the Prayer after Communion's pledge, compared by the study with the promise to David. Lane 2: the Entrance Antiphon in the opening difficulty, as a prophet's words still sung. Lane 3: Rom 16:26 beside Aquinas's own citation of Rom 1:2 (checked in the Parma text); the Prayer after Communion beside Schuster's two comings in the anagogical sense. The suggested 'Isaiah's prayer' was not used, because Is 45:8 is the Lord's command. production-review.md was updated to match: only lane 2's solemn blessing has no clause.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 2,
+  "provenance": "Claude Code harness subagent, model claude-opus-5-5, provider claude.",
+  "stage": "author-study",
+  "summary": "Revised the expansive study for STU-009. Each of the six texts that a lane had left out now has a clause where that lane's argument uses it: lane 1 the Preface, solemn blessing and Prayer after Communion; lane 2 the Entrance Antiphon; lane 3 the second reading and Prayer after Communion. Each clause says what the text says, and any connection is stated in the study's own voice. No subsection or closing list was added, and production-review.md was updated. Advisories STU-010, STU-011 and STU-012 were also cleared. All source-mode content, research and preflight checks pass, and the web probe converts with all twelve anchors.",
+  "word_count": "About 10,300 words of exposition, about 7,500 of them in the three interpretations."
+}

@@ -1,0 +1,26 @@
+{
+  "advisories_cleared": {
+    "HOM-007": "Speech: 'the psalm says that God has delayed his anointed king ... What God promised still stands, he says. God had not taken his anointed away. He had delayed his coming.' Checked at En. in Ps. 88 s. II.7 in the tracked passage record ('manet omnino, Deus, quod promisisti; nam Christum tuum non abstulisti, sed distulisti'). The note glosses distulisti as 'delayed' or 'put off' and gives manet omnino.",
+    "HOM-008": "Speech: 'Saint Bernard, in his homilies on this Gospel, turned Gabriel's words about the house of Jacob on himself', matching the expansive study's wording."
+  },
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/homily.tex",
+  "checks": "tpt document-types refresh --leaf: current; scripts/_proper_study.py check --mode source --edition homily, content phase (--date 2026-12-20) and artifacts phase, with --require-presentation --require-format --require-authority --require-orientation-v3 --require-source-dispositions: pass; tpt check-content-preflight --edition homily (all checks) and provenance-matches-run with the packet's run header: pass; document-schema check --phase content --run-gates: 0 errors, 3 outputs; check-generation-metadata (provider and leaf): pass; check-proper-components: pass. No print proof or web conversion was made.",
+  "decisive_textual_detail": "Unchanged from iteration 0: 'Shalt thou build me a house?' (2 Sam 7:5) against 'the Lord will make thee a house' (7:11), with Mary's 'How shall this be done?' answered by the Spirit (Lk 1:34-35). No man builds this house; the listener's part is consent to the house the Lord builds, and Bernard's struggle against the rivals 'as far as I am helped'. Recorded in research/production-review.md.",
+  "disposition": "PASS",
+  "files_written": [
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/homily/10-homily.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/homily/90-note.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/generation-metadata.tex (derive-homily iteration 2 contribution appended)",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/production-review.md ('Derive-homily, iteration 2' appended)"
+  ],
+  "independence": "No other provider's leaf, release record, catalog cell, built page or production record was opened or searched, and the web-review result was not read. Claude's own pc-s01, pc-s02 and pc-s03 homilies were read only for the closing invitations in the series (house form), to compare this homily's response; the Second Sunday also names the sacrament of penance, and this homily's confession clause is kept, limited to grave sin before Communion, as the iteration-1 review accepted it.",
+  "iteration": 2,
+  "provenance": "Claude Code harness subagent, model claude-opus-5-5, provider claude, dispatched reasoning effort high.",
+  "stage": "derive-homily",
+  "standing_errors_not_inherited": "The homily has no \\ref and no section number. It does not use the Preface (STU-013), names no addressee of the Prayer after Communion (STU-014), does not cite Irenaeus (STU-015, SYN-003), does not report the Ordo (STU-016), and quotes no English for Ps 88:39 (SYN-008).",
+  "summary": "Rechecked the accepted homily against both studies as their fresh reviews accepted them after the web-review repair. Nothing the homily draws on had moved, so its argument (the first interpretation, the house the Lord builds for David, with Ambrose on Mary's question from the second) and its single response are kept. Cleared the standing homily advisories HOM-007 (Augustine's distulisti now heard as 'delayed', with his 'what God promised still stands') and HOM-008 (Bernard 'in his homilies on this Gospel', not 'preaching'). The note, word count (1,400 spoken words, an estimated 10.8 to 11.7 minutes; not timed), the generation record and the production record are updated. Work by Claude Code harness subagent, model claude-opus-5-5, provider claude.",
+  "unchanged": "homily.tex (tpt document-types refresh: current, nothing written), publication.toml [document.homily], proper-components.toml, every study and concise section, every research evidence record, evaluations/blocking-findings-v1.toml, research/web-artifact.json.",
+  "upstream_observations": [
+    "HOM-006 still stands in the expansive study only: sections/90-apparatus.tex line 102 reads 'St Augustine, \\work{The City of God} XVII.8--10, trans. Marcus Dods (Edinburgh, 1871).' The registered edition names George Wilson as translator of Book XVII in Dods's edition; the concise study and the homily now say so. The owner is the study, not the homily."
+  ]
+}

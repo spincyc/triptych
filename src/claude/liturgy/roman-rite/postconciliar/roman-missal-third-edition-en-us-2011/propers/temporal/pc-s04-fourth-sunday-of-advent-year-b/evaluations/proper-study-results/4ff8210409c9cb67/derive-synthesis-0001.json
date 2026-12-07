@@ -1,0 +1,30 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/synthesis.tex",
+  "changed_files": [
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/concise/02-overview.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/concise/04-themes.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/concise/10-commentary.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/concise/90-apparatus.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/generation-metadata.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/production-review.md"
+  ],
+  "checks": [
+    "tools/tpt document-types refresh --check --leaf claude/<leaf>: current",
+    "scripts/_proper_study.py --provider claude check --mode source, content phase (--date 2026-12-20 --require-source-dispositions) and artifacts phase, for synthesis, research and homily editions with --require-presentation --require-format --require-authority --require-orientation-v3: pass",
+    "tools/tpt check-content-preflight --provider claude --edition synthesis (all checks) and --check provenance-matches-run with this run's header: pass",
+    "tools/tpt check-generation-metadata --provider claude --document <leaf>: pass",
+    "tools/tpt check-proper-components --provider claude --document <leaf> --phase content for each edition, and --phase artifacts --edition synthesis against the proof's .aux: pass",
+    "tools/tpt document-schema check --provider claude --document <leaf> --phase content --run-gates: 1 document, 3 outputs, 0 errors",
+    "tools/print-document build --edition synthesis --out <stage scratch>: built, 12 pages, zref markers on pages 1/1/2/3-4/5; author proof only, not a print review"
+  ],
+  "disposition": "PASS",
+  "iteration": 1,
+  "notes_for_driver": [
+    "tools/print-document reused an existing work directory, .scratch/print-document/6b77188d92572af6 (it existed before this stage began, from an earlier build of this leaf's synthesis edition); it was not created by this stage and was left in place.",
+    "research/production-review.md was appended (packet: record the substantive word count in the production audit); no research evidence record (scope, interpretations, context, bindings, dispositions) was edited.",
+    "Upstream, not changed here (study owner): STU-013, STU-014, STU-015, STU-016 and the Dods/Wilson credit (HOM-006) still stand in the expansive study's sections.",
+    "The concise study's own advisories SYN-001 to SYN-007 were addressed in its sources; the synthesis reviewer should confirm before the standing record is cleared."
+  ],
+  "stage": "derive-synthesis",
+  "summary": "Re-derived the concise study against the expansive study as repaired after the web review (whose change, the four section references, touches nothing the concise study draws on). No prior, carried or advisory finding was forwarded. The concise sources contain no \\ref, \\pageref or 'section N'. Errors from the standing advisories are not carried: the four-senses table's anagogical cell now credits Irenaeus only with 'the one who came down is the one who went up' (SYN-003/STU-015); sustinuit stays 'awaited' (STU-013), the Prayer after Communion is described as asked of God (STU-014), and the Ordo's praesertim is not reported (STU-016). Also cleared, all within the accepted study's evidence: the Gospel added to the Literal overview row (SYN-001); Chrysostom's application of the mystery to the nations and Aquinas's construal of Romans 16:25-26 both ways restored in the commentary and the Literal cell (SYN-002); Ambrose's 'discamus et mysterium' and 'Concepit nos virgo de Spiritu' (II.7) given (SYN-004); restraint-narrating sentences cut and Ambrose's silence on Mary's resolve said once (SYN-005); scope note in ordinary verbs, Aquinas transcription rights stated once (SYN-006); Bernard's reading of Jacob's name (SYN-007); City of God XVII credited to George Wilson in the edition of Marcus Dods (HOM-006, concise half); Ps 88:39 given as a rendering of its Latin beside the Douay-Rheims 'thou hast been angry with thy anointed'. To hold twelve pages, three restatements of the themes pages were compressed and Aquinas's Trinity is given once. generation-metadata.tex gained the derive-synthesis iteration-1 contribution; research/production-review.md gained a 'Derive-synthesis, iteration 1' section with word counts (about 6,900 substantive words; about 930 in scope note and References). publication.toml, proper-components.toml, synthesis.tex and the generated page 2 are unchanged and current. All source-mode checks pass. Author proof (tools/print-document, scratch output, not a print review): 12 pages, no overfull/underfull boxes or undefined references; inventory and overview p.1, dates p.2, themes pp.3-4, commentary from p.5. Work by a Claude Code harness subagent, model claude-opus-5-5, provider claude."
+}

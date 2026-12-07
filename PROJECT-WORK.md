@@ -11,15 +11,40 @@ Last reconciled: 2026-12-04.
 
 <!-- promised-deliverable: claude-pc-s04-advent-year-b-2026-12-20 -->
 
-**In progress: authorized; seeding.** On 2026-12-07 the maintainer asked for
-the Claude Novus Ordo proper-study documents for the Fourth Sunday of Advent,
-with publication to `main` on completion. Sunday, 20 December 2026 is the
-Fourth Sunday of Advent in Lectionary Year B, permanent identity `pc-s04`,
-`liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b`.
-The production plan records the one-provider authorization. This is an
-independent Claude production; the published GPT leaf for the same identity
-and the 1962 leaves, Claude's own Fourth Sunday of Advent among them, are not
-inputs to it.
+**Accepted and archived; publication to `main` pending.** On 2026-12-07 the
+maintainer asked for the Claude Novus Ordo proper-study documents for the
+Fourth Sunday of Advent, with publication to `main` on completion.
+
+Sunday, 20 December 2026 is the Fourth Sunday of Advent in Lectionary Year B
+(no. 11), permanent identity `pc-s04`,
+`liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b`;
+nothing is inscribed on the day. The production plan records the one-provider
+authorization. This is an independent Claude production; the published GPT
+leaf for the same identity and the 1962 leaves, Claude's own Fourth Sunday of
+Advent among them, were not inputs to it. The row's ChatGPT cell is unchanged
+and its Gemini cell still reads "Planned".
+
+Run `4ff8210409c9cb67` (`proper-study` v20) was seeded at the authorization
+commit `c8455fc486`. It reached ACCEPTED with 51 packets, 51 results and 36
+interventions, with no escalations. It went through six cycles, all defects
+found by cold reviews:
+- research twice: Bede and Jerome misreported, a moral sense resting on the older rite's Matins lesson, censured writers carrying interpretations, a prophecy's date conflated with its referent and commentators' elements uncompared; then Aquinas credited with an application to the hearer;
+- the study twice: a false Bernard attribution, summaries crediting authors with more than their texts, closing roll calls and texts made subjects of the study's inferences; then texts the roll-call repair had left out;
+- the homily once: a response translated for vocal prayer and a governing image used as a tag;
+- the web review once: sections referred to by number in an unnumbered format, after which the study, concise study and homily were all re-reviewed.
+
+| Commit | What it holds |
+| --- | --- |
+| `e3483ae583` | source registrations: Augustine and Cassiodorus on Psalm 88, restricted Nova Vulgata and *Book of Blessings* states, Catena edges, the formulary owner and registry rows |
+| `2bb80f5561` | the leaf |
+| `1461dfcecd` | the WEB-001 repair and re-derived companions; edition stamp `2026-12-07T22:08:26Z` |
+| `9786b96896` | the web receipt |
+| `f3894f6380` | installation: the row's Claude cell, three release records, products re-recorded, 118 binding paths refreshed or adopted |
+
+Advisories stand. STU-014, STU-015, HOM-006, STU-016, SYN-008 and STU-013 are
+worth a first revision. The run is archived in the leaf; the driver's account,
+with the defects left for other owners, is
+[CYCLES.md](workflows/reviews/claude-pc-s04-production-2026-12-07/CYCLES.md).
 
 ## Claude 1962 Fourth Sunday of Advent, 2026-12-20
 

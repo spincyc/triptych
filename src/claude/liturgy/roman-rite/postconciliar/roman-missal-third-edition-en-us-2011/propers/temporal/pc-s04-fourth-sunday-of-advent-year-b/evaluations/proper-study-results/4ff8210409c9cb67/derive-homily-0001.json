@@ -1,0 +1,37 @@
+{
+  "advisories_cleared": {
+    "HOM-003": "The response now grows from Bernard's 'claims a seat' and no longer uses 'So before Christmas ... Name it ... Say to him what X said'. The frame comparison with the First and Third Sundays is recorded in the production audit. The grave-sin and confession sentence is kept.",
+    "HOM-004": "Split the Jerome sentence, and added a short paragraph that says, as the homily's own conclusion, that both meanings of 'house' come true in Mary's son. 'There is a second house' now follows from it.",
+    "HOM-005": "The note gives Bede, On Luke I, on 1:27, for Mary's descent from David. This was checked in research 0's retained Bede wikitext: 'Nam et de utroque potest intelligi quod dicitur de domo David'. The Bede References entry now reads 'on 1:27 and 1:32', and Bernard 4.2 is now 'on Lk 1:33'.",
+    "HOM-006": "Not this stage's to repair. It concerns the References of the study and the concise study, which are accepted and were not edited. The homily's own References already credit George Wilson in Dods's edition."
+  },
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/homily.tex",
+  "checks": "tpt document-types refresh --check current; _proper_study.py check --phase content --edition homily --mode source with all presentation contracts: pass; check-content-preflight --edition homily (all checks) and provenance-matches-run: pass; check-generation-metadata: pass; document-schema check: 0 errors, 3 outputs. No PDF proof was made.",
+  "disposition": "PASS",
+  "files_written": [
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/homily/10-homily.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/homily/90-note.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/generation-metadata.tex (derive-homily iteration 1 contribution appended)",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/production-review.md (Derive-homily, iteration 1 appended)",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/homily.tex (refresh run; already current, unchanged)"
+  ],
+  "finding_dispositions": [
+    {
+      "id": "HOM-001",
+      "note": "Option (b): Bernard's sentence is no longer given to the assembly to say. The response asks the listener to find the rival that claims a seat in him and to ask the Lord, as Bernard did, to scatter it and reign; the note's 'The response' item now says this and that no text is given to be said. 'I have no king but the Lord Jesus' and 'I shall reign' remain only as Bernard's words reported in narration, translated from the Latin of 4.2.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "HOM-002",
+      "note": "Cut the antithesis closer after 'thy throne shall be firm for ever', the cedar at the hinge, the 'king who wanted to build God a house' tag in the consent paragraph, and the offertory cedar sentence (cut, not reworded, since the sentence before it already says that the Spirit makes the gifts holy). The one later return to David's wish is after Jerome, where it adds a step: the body of Mary's son is the house built for the Lord to dwell in. The note no longer claims a cedar comparison.",
+      "outcome": "repaired"
+    }
+  ],
+  "independence": "No other provider's leaf, release record, catalog cell, built page or production record was opened or searched, and the homily-review result was not read. Claude's own pc-s01, pc-s02 and pc-s03 homilies were read only for the series' response frame, which HOM-003 names.",
+  "iteration": 1,
+  "stage": "derive-homily",
+  "summary": "Repaired the homily against HOM-001 and HOM-002 and cleared advisories HOM-003 to HOM-005. The closing response is now in the preacher's own words ('Find the rival that claims a seat in you, and ask the Lord, as Bernard did, to come and scatter it by his power and to reign in you'), and no text is offered for recitation. The David-and-cedar reversal is stated once where 2 Samuel 7 supplies it, with one later return after Jerome that adds the step that both meanings of 'house' come true in Mary's son. Spoken text 1,392 words, an estimated 10.7 to 11.6 minutes; not timed. Work by Claude Code harness subagent, model claude-opus-5-5, provider claude.",
+  "upstream_observations": [
+    "HOM-006 still stands upstream: sections/90-apparatus.tex and sections/concise/90-apparatus.tex credit Marcus Dods as translator of City of God XVII. The registered edition names George Wilson. The owner is the study and concise study, not the homily."
+  ]
+}
