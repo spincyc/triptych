@@ -7,6 +7,20 @@ handoff, and before reporting completion. “Published,” “built,” “commi
 
 Last reconciled: 2026-12-04.
 
+## Claude postconciliar Fourth Sunday of Advent, Year B, 2026-12-20
+
+<!-- promised-deliverable: claude-pc-s04-advent-year-b-2026-12-20 -->
+
+**In progress: authorized; seeding.** On 2026-12-07 the maintainer asked for
+the Claude Novus Ordo proper-study documents for the Fourth Sunday of Advent,
+with publication to `main` on completion. Sunday, 20 December 2026 is the
+Fourth Sunday of Advent in Lectionary Year B, permanent identity `pc-s04`,
+`liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b`.
+The production plan records the one-provider authorization. This is an
+independent Claude production; the published GPT leaf for the same identity
+and the 1962 leaves, Claude's own Fourth Sunday of Advent among them, are not
+inputs to it.
+
 ## Claude 1962 Fourth Sunday of Advent, 2026-12-20
 
 <!-- promised-deliverable: claude-1962-04-advent-2026-12-20 -->

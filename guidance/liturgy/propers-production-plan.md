@@ -422,6 +422,17 @@ identity for that one provider and nothing else.
 
 - Authorized 2026-12-06: provider `claude`, identity `liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent`.
 
+The maintainer's 7 December 2026 request opens the Claude U.S. postconciliar
+Fourth Sunday of Advent, Year B, identity `pc-s04`, for Sunday, 20 December
+2026, under the current three-document contract. It is an independent Claude
+production, not a companion to or a derivative of the published GPT leaf for
+the same identity or of any other leaf. It authorizes publication of the
+accepted three-document set to main, once the branch is reconciled with main
+and the deploy gates pass locally before the push. It opens that one identity
+for that one provider and nothing else.
+
+- Authorized 2026-12-07: provider `claude`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b`.
+
 ### Reference-only publication scope
 
 An additional authorization here replaces full appointed-text reproduction
