@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.theodoret-of-cyrus.commentarius-in-danielem.2026-sophia-scriptura-pg81-greek.complete-normalized-b3e77d5f"
+edition_id = "edition.theodoret-of-cyrus.commentarius-in-danielem.2026-sophia-scriptura-pg81-greek"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Printed edition J.-P. Migne, Patrologiae cursus completus, Series Graeca, vol. 81 (Paris, 1864), cols. 1256–1545, is in the public domain in the United States; Sophia Scriptura publishes the Greek text from the archive.org OCR of a library copy and dedicates its data and notes to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/theodoret-interpretatio-danielem/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/theodoret-interpretatio-danielem/read/"
+provenance = "Complete 193-unit Greek expression of Theodoret of Cyrus's Commentarius in Danielem (Protheoria 0.1–0.5 and 1.1–14.1, PG 81 cols. 1256–1545) extracted verbatim from Sophia Scriptura text.json in canonical index.html order, one UTF-8 LF line per paragraph."
+retrieved = "2026-12-06"
+sha256 = "b3e77d5f79cdc7777433e647058ae63fc4bb0a0dc89dc50e8a682ec152126bd0"
+byte_size = 643642
+path = "src/sources/works/theodoret-of-cyrus/commentarius-in-danielem/editions/2026-sophia-scriptura-pg81-greek/artifacts/complete-normalized-b3e77d5f/source.txt"
+derived_from = "artifact.theodoret-of-cyrus.commentarius-in-danielem.2026-sophia-scriptura-pg81-greek.complete-greek-json-c6fe9118"
+transformation = "Extract the Greek 'o' field for all 193 units in canonical order (0.1–0.5, 1.1–14.1) from the tracked raw Greek JSON artifact and normalize internal whitespace within each paragraph to one UTF-8 LF-terminated physical line without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

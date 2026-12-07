@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.origen.homiliae-in-iudices.2026-sophia-scriptura-pg12-latin.homilies-1-9-cb413339"
+edition_id = "edition.origen.homiliae-in-iudices.2026-sophia-scriptura-pg12-latin"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+license = "CC0-1.0"
+rights_jurisdiction = "United States"
+rights_basis = "Sophia Scriptura dedicates its structured data to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). The underlying Latin text of Rufinus from J.-P. Migne, PG 12 (Paris, 1862, cols. 951–990) and lines supplied from W. A. Baehrens, GCS 30 (Leipzig, 1921) are public domain in the United States. https://sophiascriptura.com/fathers/origen-homiliae-iudices/"
+source_url = "https://sophiascriptura.com/data/idx/text/origen-homiliae-iudices.json"
+provenance = "All 41 Latin sections (Homilies 1–9, sections 1.1–9.2, PG 12:951a–990b) extracted from the complete Sophia Scriptura publisher JSON without altering words or residual OCR characters."
+retrieved = "2026-12-06"
+path = "src/sources/works/origen/homiliae-in-iudices/editions/2026-sophia-scriptura-pg12-latin/artifacts/homilies-1-9-cb413339/source.txt"
+sha256 = "cb4133399675146a84731ddd4c07fb8350b2cf3e6e42ceb2dd25e6c7c790ee06"
+byte_size = 101072
+encoding = "utf-8"
+indexable = true
+derived_from = "artifact.origen.homiliae-in-iudices.2026-sophia-scriptura-pg12-latin.publisher-json-c9ea6a05"
+transformation = "Extract all 41 Latin o fields in canonical section order (1.1–9.2), one section per physical UTF-8 LF line, normalizing whitespace without emending wording or residual scan-OCR characters."

@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.theodoret-of-cyrus.interpretatio-in-xii-prophetas-minores.2026-sophia-scriptura-claude.complete-normalized-d183e2c5"
+edition_id = "edition.theodoret-of-cyrus.interpretatio-in-xii-prophetas-minores.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its Claude (Anthropic) English translation, notes, and structured data to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). The underlying Greek text of J.-P. Migne, Patrologia Graeca 81 (Paris, 1864), is in the public domain in the United States. https://sophiascriptura.com/fathers/theodoret-interpretatio-prophetas-minores/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/theodoret-interpretatio-prophetas-minores/"
+provenance = "Complete 386-unit CC0 1.0 English translation covering the General Preface and all Twelve Minor Prophets from Sophia Scriptura text.json. One physical UTF-8 LF line per paragraph (404 lines total, preserving paragraph breaks in 0.0.1, 5.0.3, 7.1.3, and 8.2.20) without added modern headings or notes."
+retrieved = "2026-12-06"
+sha256 = "d183e2c5f7ada0fd96cef6abae91657bebe7be47749d8eb258b6d5fbfd6c2f73"
+byte_size = 528122
+path = "src/sources/works/theodoret-of-cyrus/interpretatio-in-xii-prophetas-minores/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-d183e2c5/source.txt"
+derived_from = "artifact.theodoret-of-cyrus.interpretatio-in-xii-prophetas-minores.2026-sophia-scriptura-claude.complete-english-json-b22a3663"
+transformation = "Extract the English 't' field for all 386 units in canonical order (0.0.1 and 1.0.1–12.3.24) from the tracked raw English JSON artifact, split on blank lines into paragraphs, and normalize internal whitespace within each paragraph to one UTF-8 LF-terminated line without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

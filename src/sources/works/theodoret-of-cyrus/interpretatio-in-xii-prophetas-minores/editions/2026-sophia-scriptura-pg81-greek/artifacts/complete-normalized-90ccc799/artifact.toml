@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.theodoret-of-cyrus.interpretatio-in-xii-prophetas-minores.2026-sophia-scriptura-pg81-greek.complete-normalized-90ccc799"
+edition_id = "edition.theodoret-of-cyrus.interpretatio-in-xii-prophetas-minores.2026-sophia-scriptura-pg81-greek"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its structured data, notes, and Greek transcription presentation to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). The underlying Greek text is transcribed via archive.org OCR of a library copy of J.-P. Migne, Patrologia Graeca 81 (Paris, 1864), which is in the public domain in the United States. https://sophiascriptura.com/fathers/theodoret-interpretatio-prophetas-minores/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/theodoret-interpretatio-prophetas-minores/"
+provenance = "Complete 386-unit Greek published expression covering the General Preface and all Twelve Minor Prophets from Sophia Scriptura text.json (PG 81). One physical UTF-8 LF line per paragraph (386 lines total) without added modern headings or notes."
+retrieved = "2026-12-06"
+sha256 = "90ccc7991c7311d263da6c8cd01239e5c4d70db50ef30bcec2ae5b275ad11c7f"
+byte_size = 982171
+path = "src/sources/works/theodoret-of-cyrus/interpretatio-in-xii-prophetas-minores/editions/2026-sophia-scriptura-pg81-greek/artifacts/complete-normalized-90ccc799/source.txt"
+derived_from = "artifact.theodoret-of-cyrus.interpretatio-in-xii-prophetas-minores.2026-sophia-scriptura-pg81-greek.complete-greek-json-8eeb4690"
+transformation = "Extract the Greek 'o' field for all 386 units in canonical order (0.0.1 and 1.0.1–12.3.24) from the tracked raw Greek JSON artifact, split on blank lines, and normalize internal whitespace to one UTF-8 LF-terminated line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

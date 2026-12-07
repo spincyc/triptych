@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.jerome.commentarii-in-michaeam.2026-sophia-scriptura-pl25-latin.complete-normalized-9474f2f3"
+edition_id = "edition.jerome.commentarii-in-michaeam.2026-sophia-scriptura-pl25-latin"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Printed Latin edition in J.-P. Migne, ed., Patrologiae cursus completus, series Latina, vol. 25 (Paris, 1844–1864), PL 25:1207–1290b, is in the public domain in the United States. The digitized Latin text (University of Leipzig / Open Greek and Latin PL digital corpus, delivered through Sophia Scriptura) is licensed under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0). https://creativecommons.org/licenses/by-sa/4.0/ https://sophiascriptura.com/fathers/jerome-commentarii-michaeam/"
+rights_jurisdiction = "United States"
+license = "CC-BY-SA-4.0"
+source_url = "https://sophiascriptura.com/fathers/jerome-commentarii-michaeam/read/"
+provenance = "Complete 35-unit published expression of Commentariorum in Michaeam prophetam libri duo (PL 25:1207–1290b) extracted from the tracked raw language-specific JSON artifact, one paragraph per UTF-8 physical line without added modern headings or notes."
+retrieved = "2026-12-06"
+sha256 = "9474f2f33e61b71382dcda45f4d627468aa6bcf8a7dc674eb8f8190329d42833"
+byte_size = 208314
+path = "src/sources/works/jerome/commentarii-in-michaeam/editions/2026-sophia-scriptura-pl25-latin/artifacts/complete-normalized-9474f2f3/source.txt"
+derived_from = "artifact.jerome.commentarii-in-michaeam.2026-sophia-scriptura-pl25-latin.complete-latin-json-813085be"
+transformation = "Extract the Latin 'o' field for all 35 units in canonical work order (0–2.7.18) from the tracked raw Latin JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated physical line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

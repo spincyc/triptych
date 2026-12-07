@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.basil-of-caesarea.homiliae-in-psalmos.2026-sophia-scriptura-pg29-greek.complete-normalized-354bf4d2"
+edition_id = "edition.basil-of-caesarea.homiliae-in-psalmos.2026-sophia-scriptura-pg29-greek"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "J.-P. Migne, Patrologiae cursus completus, Series Graeca 29 (Paris: Migne, 1857), cols. 209–494 (reprinting J. Garnier and P. Maran, Paris, 1721–1730), printed edition is in the public domain in the United States; Sophia Scriptura presents an OCR Greek transcription (Greek column only) and dedicates its data, notes, and presentation under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/basil-homiliae-psalmos/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/basil-homiliae-psalmos/read/"
+provenance = "Complete 77-unit Greek expression of Basil of Caesarea's Homiliae in Psalmos (PG 29 cols. 209–494) in numerical Psalm and section order, extracted verbatim from the tracked raw Greek JSON artifact."
+retrieved = "2026-12-06"
+sha256 = "354bf4d2c241f48726239c7d16a93324cd558c6d3c630b4b970d4ed708e8d318"
+byte_size = 612580
+path = "src/sources/works/basil-of-caesarea/homiliae-in-psalmos/editions/2026-sophia-scriptura-pg29-greek/artifacts/complete-normalized-354bf4d2/source.txt"
+derived_from = "artifact.basil-of-caesarea.homiliae-in-psalmos.2026-sophia-scriptura-pg29-greek.complete-greek-json-ffce1a0d"
+transformation = "Extract the Greek 'o' field for all 77 units in exact numerical (psalm, section) order from the tracked raw Greek JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

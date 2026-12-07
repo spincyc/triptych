@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.jerome.commentarius-in-ecclesiasten.2026-sophia-scriptura-claude.complete-normalized-e59c5419"
+edition_id = "edition.jerome.commentarius-in-ecclesiasten.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its English translation by Claude (Anthropic), notes, and data to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/jerome-commentarii-ecclesiasten/"
+rights_jurisdiction = "International"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/jerome-commentarii-ecclesiasten/read/"
+provenance = "Complete 13-unit English expression of Jerome's Commentary on Ecclesiastes (prologue 0 and chapters 1–12, PL 23:1063b–1174a), preserving published paragraph breaks as individual UTF-8 lines."
+retrieved = "2026-12-06"
+sha256 = "e59c5419058ad33ad3829a66c9d759820b032808712cbdcd279d81b2ce23a6f8"
+byte_size = 245829
+path = "src/sources/works/jerome/commentarius-in-ecclesiasten/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-e59c5419/source.txt"
+derived_from = "artifact.jerome.commentarius-in-ecclesiasten.2026-sophia-scriptura-claude.complete-english-json-7818087e"
+transformation = "Extract the English 't' field for all 13 units in canonical order (0–12) from the tracked raw English JSON artifact, split on blank-line paragraph boundaries, and normalize internal whitespace to one UTF-8 LF-terminated line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

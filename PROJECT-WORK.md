@@ -5,7 +5,7 @@ This is Triptych's provider-neutral operational memory. Read it together with
 handoff, and before reporting completion. “Published,” “built,” “committed,”
 “pushed,” “review copy,” and “complete” are different states.
 
-Last reconciled: 2026-12-04.
+Last reconciled: 2026-12-07.
 
 ## Claude 1962 Fourth Sunday of Advent, 2026-12-20
 
@@ -286,6 +286,12 @@ areas awaiting collation and translation findings independently.
 | Augustine, *Quaestiones in Heptateuchum* | Zycha, CSEL 28.2 (1895), pp. 3–506, and the Leipzig TEI | The preface and all 652 numbered Latin questions across seven books were checked against the Harvard and Getty copies. Sophia Scriptura supplies four complete English questions. Lienhard’s translation of the whole work has a recorded reuse limit. The intake adds 549 Latin and four English passages with 907 canonical Scripture ranges. Seventeen additional Latin passages have checked Greek-only addresses, including an apparatus reading in Judges. |
 
 After the seven books of Augustine’s *Questions*, coverage reached 4,964 distinct canonical fragments across 62 books. The Septuagint register now also holds 22 passages with native Greek addresses.
+
+On 2026-12-06–2026-12-07 (rebased onto `origin/main` `7cca3eebda`), four iterative post-Exodus expansion waves added `+12,270` distinct canonical fragments across all 73 canonical books (`1,282` chapters, `25,857` verses; `0` invalid manifests):
+- **Wave 1 (`+1,477`):** Origen (*Homiliae in Leviticum*, *Homiliae in Numeros*, *Homiliae in Iudices*), Rabanus Maurus (remaining 14 chapters of *Expositio in librum Esther*), Theodoret of Cyrus (*Quaestiones in libros Regnorum et Paralipomenon*), John Chrysostom (*Homiliae de Anna*, *De Davide et Saule*), Ambrose (*Apologia prophetae David*), and Richard Challoner's Douay annotations across 10 historical/deuterocanonical books (`3Kings`, `4Kings`, `1Par`, `2Par`, `1Esd`, `2Esd`, `Tob`, `Jdt`, `Esth`, `2Mach`).
+- **Wave 2 (`+2,926`):** 16 bilingual patristic commentaries across 18 post-Exodus books — Jerome & Gregory of Nyssa on Ecclesiastes, Theodoret & Gregory of Nyssa on Song of Songs, Theodoret on Jeremiah/Baruch 1–5/Lamentations 1–4, Jerome & Theodoret on Daniel, Theodoret on all Twelve Minor Prophets, and Jerome on 8 Minor Prophets (Obadiah, Haggai, Nahum, Zephaniah, Joel, Jonah, Micah, Malachi).
+- **Wave 3 (`+6,201`):** 23 complete bilingual Latin (`lapide-org-latin`) and English (`lapide-org-claude`) Cornelius a Lapide commentaries from `farant/lapide @ acc0fb6bf5cf9710b00255d3c22c38eb54ae3b45` (CC0-1.0) on Ruth, 1–2 Esdras (Ezra, Nehemiah), Tobit, Judith, Esther (all 16 Vulgate chapters), 1–2 Maccabees, Wisdom, Lamentations (all 5 chapters), Baruch (all 6 chapters), and all Twelve Minor Prophets.
+- **Wave 4 (`+1,666`):** Theodoret of Cyrus (*Interpretatio in Ezechielem*, raising Ezekiel from `64` to `892` fragments), Basil of Caesarea (*Homiliae in Psalmos*, bilingual editions added alongside the untouched existing work), Athanasius of Alexandria (*Epistula ad Marcellinum*), and the remaining 20 Old Testament books of Richard Challoner's Douay annotations (`Job`, `Ps`, `Prov`, `Eccles`, `Cant`, `Wis`, `Ecclus`, `Is`, `Jer`, `Lam`, `Bar`, `Ezech`, `Dan`, `Os`, `Joel`, `Abd`, `Mich`, `Hab`, `Agg`, `Mal`), completing all 46 Old Testament books for Challoner.
 
 With the bilingual *De Tobia* corpus, 4,411 distinct fragments reach 62 books. The Severian and Ambrose translations at the previous checkpoint added 149 fragments. Source-level coverage reached 4,273 distinct fragments across 60 books. At the preceding checkpoint, coverage reached 4,124 distinct fragments across 60 books after these three works. The six complete language editions added 400 fragments. Before this addition, coverage stood at 3,724 distinct fragments across 54 books in the Clementine index. The five Greek-only observations are tracked separately. Before *Locutiones* was added, the count was 3,047 fragments across 53 books. All seven books of the Latin work were checked against the 1894 printing. [Perseus edition record](https://catalog.perseus.org/catalog/urn%3Acts%3AlatinLit%3Astoa0040.stoa070.opp-lat1).
 

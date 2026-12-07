@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.theodoret-of-cyrus.interpretatio-in-ezechielem.2026-sophia-scriptura-pg81-greek.complete-normalized-b801add3"
+edition_id = "edition.theodoret-of-cyrus.interpretatio-in-ezechielem.2026-sophia-scriptura-pg81-greek"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its data, notes, Greek transcription presentation, and Claude English translation to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). The underlying Greek text and J.-P. Migne, Patrologia Graeca 81 (Paris, 1864), cols. 807–1256, are in the public domain in the United States. https://sophiascriptura.com/fathers/theodoret-interpretatio-ezechielem/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/theodoret-interpretatio-ezechielem/read/"
+provenance = "Complete 382-unit published expression covering the four-part Protheoria (0.1–0.4) and all 48 chapters of Ezekiel (378 body units, 1.1–48.1, with chapters 41–42 inside 40.1 and single-section chapters 44, 45, 46, and 48), extracted from the downloaded Sophia Scriptura text.json and verified in key inventory and order against index.html. One physical UTF-8 line per unit without added modern headings or notes."
+retrieved = "2026-12-06"
+sha256 = "b801add387cd5d812ec1c0da3f9faa6d66362a36b4e4c6d21f0e4f989b356de0"
+byte_size = 957384
+path = "src/sources/works/theodoret-of-cyrus/interpretatio-in-ezechielem/editions/2026-sophia-scriptura-pg81-greek/artifacts/complete-normalized-b801add3/source.txt"
+derived_from = "artifact.theodoret-of-cyrus.interpretatio-in-ezechielem.2026-sophia-scriptura-pg81-greek.complete-greek-json-1baa53bf"
+transformation = "Extract the Greek 'o' field for all 382 units in canonical numeric order (0.1–0.4; 1.1–48.1) from the tracked raw Greek JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated line per unit without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

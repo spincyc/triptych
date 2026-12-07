@@ -1,0 +1,21 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.ambrose.apologia-prophetae-david.2026-sophia-scriptura-csel-32-2.complete-normalized-43c79366"
+edition_id = "edition.ambrose.apologia-prophetae-david.2026-sophia-scriptura-csel-32-2"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+source_url = "https://sophiascriptura.com/fathers/ambrose-apologia-david/read/"
+retrieved = "2026-12-06"
+sha256 = "43c793664e20ca9a2a986a51c4a7367fb7d2fd530b342f6cc8203c69e85b9286"
+byte_size = 69980
+path = "src/sources/works/ambrose/apologia-prophetae-david/editions/2026-sophia-scriptura-csel-32-2/artifacts/complete-normalized-43c79366/source.txt"
+encoding = "utf-8"
+indexable = true
+derived_from = "artifact.ambrose.apologia-prophetae-david.2026-sophia-scriptura-csel-32-2.bilingual-read-html-d455ab14"
+transformation = "Extract div.row Latin text strictly from div.text.original, normalize internal whitespace to one UTF-8 LF-delimited line per Schenkl section (1–85), and verify 100% parity against text.json."
+rights_status = "licensed"
+rights_jurisdiction = "International"
+rights_basis = "Karl Schenkl, CSEL 32.2 (1897) printed text is public domain; the digital Latin text from OpenGreekAndLatin/csel-dev (University of Leipzig), presented on Sophia Scriptura, is licensed under CC BY-SA 4.0. https://sophiascriptura.com/fathers/ambrose-apologia-david/ https://creativecommons.org/licenses/by-sa/4.0/"
+license = "CC-BY-SA-4.0"
+provenance = "Complete 85-section Latin text of Ambrose’s Apologia prophetae David (Schenkl, CSEL 32.2:299–355, digitized by OpenGreekAndLatin/csel-dev, CC BY-SA 4.0) as delivered by Sophia Scriptura."

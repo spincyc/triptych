@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.theodoret-of-cyrus.commentarius-in-danielem.2026-sophia-scriptura-claude.complete-normalized-28b96862"
+edition_id = "edition.theodoret-of-cyrus.commentarius-in-danielem.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura credits the English translation to Claude (Anthropic) and dedicates its translations, notes, and data to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/theodoret-interpretatio-danielem/"
+rights_jurisdiction = "International"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/theodoret-interpretatio-danielem/read/"
+provenance = "Complete 193-unit English translation of Theodoret of Cyrus's Commentary on Daniel (Protheoria 0.1–0.5 and 1.1–14.1) by Claude (Anthropic), extracted from Sophia Scriptura text.json in canonical index.html order, one UTF-8 LF physical line per paragraph."
+retrieved = "2026-12-06"
+sha256 = "28b96862ab3fcb2baa057ce25348a52128cb8f5891a8a673a539c76234491161"
+byte_size = 334951
+path = "src/sources/works/theodoret-of-cyrus/commentarius-in-danielem/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-28b96862/source.txt"
+derived_from = "artifact.theodoret-of-cyrus.commentarius-in-danielem.2026-sophia-scriptura-claude.complete-english-json-8a3eda14"
+transformation = "Extract the English 't' field for all 193 units in canonical order (0.1–0.5, 1.1–14.1) from the tracked raw English JSON artifact, split blank-line-separated paragraphs onto distinct physical UTF-8 LF lines, and normalize internal whitespace within each paragraph."
+encoding = "utf-8"
+indexable = true

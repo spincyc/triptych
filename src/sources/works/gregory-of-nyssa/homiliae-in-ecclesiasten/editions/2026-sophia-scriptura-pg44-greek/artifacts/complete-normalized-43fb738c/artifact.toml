@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.gregory-of-nyssa.homiliae-in-ecclesiasten.2026-sophia-scriptura-pg44-greek.complete-normalized-43fb738c"
+edition_id = "edition.gregory-of-nyssa.homiliae-in-ecclesiasten.2026-sophia-scriptura-pg44-greek"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "J.-P. Migne, Patrologiae cursus completus, Series Graeca 44 (Paris: Migne, 1863), cols. 616–753, printed edition is in the public domain in the United States; Sophia Scriptura presents the Internet Archive OCR Greek text (Greek lines only) and dedicates its data, notes, and presentation under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/gregory-nyssa-ecclesiasten/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/gregory-nyssa-ecclesiasten/read/"
+provenance = "Complete 8-homily Greek expression of Gregory of Nyssa's Homiliae in Ecclesiasten (PG 44 cols. 616–753, Ecclesiastes 1:1–3:13), extracted verbatim from the tracked raw Greek JSON artifact."
+retrieved = "2026-12-06"
+sha256 = "43fb738ca51c2a56ffad760fc60cf46051e8edb6930e68121f8721bc3463e598"
+byte_size = 354831
+path = "src/sources/works/gregory-of-nyssa/homiliae-in-ecclesiasten/editions/2026-sophia-scriptura-pg44-greek/artifacts/complete-normalized-43fb738c/source.txt"
+derived_from = "artifact.gregory-of-nyssa.homiliae-in-ecclesiasten.2026-sophia-scriptura-pg44-greek.complete-greek-json-fb2f9960"
+transformation = "Extract the Greek 'o' field for all 8 homilies in canonical order (1–8) from the tracked raw Greek JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

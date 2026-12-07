@@ -1,0 +1,21 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.john-chrysostom.homiliae-de-anna.2026-sophia-scriptura-pg54-greek.complete-normalized-258adfd1"
+edition_id = "edition.john-chrysostom.homiliae-de-anna.2026-sophia-scriptura-pg54-greek"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+source_url = "https://sophiascriptura.com/fathers/chrysostom-hom-anna/read/"
+retrieved = "2026-12-06"
+sha256 = "258adfd1bea9592517e2d346fe8f1654156b36e9fad7d7bdca1862dbeab478bb"
+byte_size = 231472
+path = "src/sources/works/john-chrysostom/homiliae-de-anna/editions/2026-sophia-scriptura-pg54-greek/artifacts/complete-normalized-258adfd1/source.txt"
+encoding = "utf-8"
+indexable = true
+derived_from = "artifact.john-chrysostom.homiliae-de-anna.2026-sophia-scriptura-pg54-greek.bilingual-read-html-43176c05"
+transformation = "Extract div.row Greek text strictly from div.text.original.src-grc (excluding div.translit), normalize internal whitespace to one UTF-8 LF-delimited line per unit, and verify 100% parity against text.json."
+rights_status = "licensed"
+rights_jurisdiction = "International"
+rights_basis = "Underlying J.-P. Migne, Patrologia Graeca 54 (Paris, 1862) is in the public domain; Sophia Scriptura dedicates its Greek transcription and presentation under CC0 1.0. https://sophiascriptura.com/fathers/chrysostom-hom-anna/ https://creativecommons.org/publicdomain/zero/1.0/"
+license = "CC0-1.0"
+provenance = "Complete 27-unit Greek expression of Homiliae de Anna (PG 54, cols. 631–676) as delivered by Sophia Scriptura, without transliterations or editorial commentary."

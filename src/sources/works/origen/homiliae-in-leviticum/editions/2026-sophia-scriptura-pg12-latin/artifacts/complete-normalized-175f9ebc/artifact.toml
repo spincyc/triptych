@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.origen.homiliae-in-leviticum.2026-sophia-scriptura-pg12-latin.complete-normalized-175f9ebc"
+edition_id = "edition.origen.homiliae-in-leviticum.2026-sophia-scriptura-pg12-latin"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its translations, notes, and structured data to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). The underlying Latin text of Rufinus's translation is transcribed from J.-P. Migne, PG 12 (Paris, 1862), cols. 405–573 (after Charles de la Rue's edition, with lines lost in the scan supplied from W. A. Baehrens, GCS 29, 1920), both public domain in the United States. https://sophiascriptura.com/fathers/origen-homiliae-leviticum/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/origen-homiliae-leviticum/read/"
+provenance = "Complete 16-homily Latin witness (107 sections, 1.1–16.7), one physical line per section paragraph, preserving the published Latin OCR wording verbatim."
+retrieved = "2026-12-06"
+sha256 = "175f9ebcf8e8fd2929b693b9b1a5c0303789f11d34f7ffbf90681eec586438a1"
+byte_size = 416235
+path = "src/sources/works/origen/homiliae-in-leviticum/editions/2026-sophia-scriptura-pg12-latin/artifacts/complete-normalized-175f9ebc/source.txt"
+derived_from = "artifact.origen.homiliae-in-leviticum.2026-sophia-scriptura-pg12-latin.complete-bilingual-html-42ea5262"
+transformation = "Extract the Latin div.text.original paragraph from each of the 107 div.row elements (1.1–16.7) in document order, collapsing internal whitespace to single spaces while preserving all words and OCR spellings verbatim. In row 8.11 (line 64), stop after the closing doxology 'Amen.' to exclude the displaced Migne heading for Homily 9 ('De sacrificiis repropitiaiionis...') preserved in the raw HTML witness."
+encoding = "utf-8"
+indexable = true

@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.jerome.commentarius-in-ecclesiasten.2026-sophia-scriptura-pl23-latin.complete-normalized-19f1ebfe"
+edition_id = "edition.jerome.commentarius-in-ecclesiasten.2026-sophia-scriptura-pl23-latin"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "J.-P. Migne, Patrologiae cursus completus, series Latina, vol. 23 (Paris, 1844–1864), cols. 1063b–1174a, printed edition is in the public domain; the digital Latin text presented on Sophia Scriptura (from the OpenGreekAndLatin / University of Leipzig Patrologia Latina corpus) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). https://sophiascriptura.com/fathers/jerome-commentarii-ecclesiasten/"
+rights_jurisdiction = "International"
+license = "CC-BY-SA-4.0"
+source_url = "https://sophiascriptura.com/fathers/jerome-commentarii-ecclesiasten/read/"
+provenance = "Complete 13-unit Latin expression of Jerome's Commentarius in Ecclesiasten (prologue 0 and chapters 1–12, PL 23:1063b–1174a), extracted verbatim from the tracked raw Latin JSON artifact."
+retrieved = "2026-12-06"
+sha256 = "19f1ebfef13683459e1be0cde5a8688850ab2659ae880f15ac9e2c9474356c0d"
+byte_size = 221417
+path = "src/sources/works/jerome/commentarius-in-ecclesiasten/editions/2026-sophia-scriptura-pl23-latin/artifacts/complete-normalized-19f1ebfe/source.txt"
+derived_from = "artifact.jerome.commentarius-in-ecclesiasten.2026-sophia-scriptura-pl23-latin.complete-latin-json-05cdaa0d"
+transformation = "Extract the Latin 'o' field for all 13 units in canonical order (0–12) from the tracked raw Latin JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

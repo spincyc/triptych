@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.origen.homiliae-in-leviticum.2026-sophia-scriptura-claude.complete-normalized-9661a3e1"
+edition_id = "edition.origen.homiliae-in-leviticum.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its translations, notes, and structured data to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). The underlying Latin text of Rufinus's translation is transcribed from J.-P. Migne, PG 12 (Paris, 1862), cols. 405–573 (after Charles de la Rue's edition, with lines lost in the scan supplied from W. A. Baehrens, GCS 29, 1920), both public domain in the United States. https://sophiascriptura.com/fathers/origen-homiliae-leviticum/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/data/idx/text/origen-homiliae-leviticum.json"
+provenance = "Complete 16-homily Claude English translation (107 sections, 1.1–16.7), one physical line per section paragraph, preserving the published English wording verbatim."
+retrieved = "2026-12-06"
+sha256 = "9661a3e1c50cda1ded26444f86bde944378c973afa7e960d3475ee06c477d91d"
+byte_size = 465152
+path = "src/sources/works/origen/homiliae-in-leviticum/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-9661a3e1/source.txt"
+derived_from = "artifact.origen.homiliae-in-leviticum.2026-sophia-scriptura-claude.complete-bilingual-json-531878ed"
+transformation = "Extract the English 't' field from each of the 107 section objects (1.1–16.7) in natural homily.section order, collapsing internal whitespace to single spaces while preserving all words verbatim. In section 8.11 (line 64), stop after the closing doxology 'Amen.' to exclude the displaced heading for Homily 9 ('[Heading of the next homily:] On the sacrifices of propitiation...') preserved in the raw JSON witness."
+encoding = "utf-8"
+indexable = true

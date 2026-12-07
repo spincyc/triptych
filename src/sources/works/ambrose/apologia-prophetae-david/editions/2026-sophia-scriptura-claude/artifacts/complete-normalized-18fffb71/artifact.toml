@@ -1,0 +1,21 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.ambrose.apologia-prophetae-david.2026-sophia-scriptura-claude.complete-normalized-18fffb71"
+edition_id = "edition.ambrose.apologia-prophetae-david.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+source_url = "https://sophiascriptura.com/fathers/ambrose-apologia-david/read/"
+retrieved = "2026-12-06"
+sha256 = "18fffb71ec6ecc2ae8af61c264e9f3987b376e2c78b95e1e6769529de4466d88"
+byte_size = 81333
+path = "src/sources/works/ambrose/apologia-prophetae-david/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-18fffb71/source.txt"
+encoding = "utf-8"
+indexable = true
+derived_from = "artifact.ambrose.apologia-prophetae-david.2026-sophia-scriptura-claude.bilingual-read-html-d455ab14"
+transformation = "Extract div.row English text strictly from div.text.english, normalize internal whitespace to one UTF-8 LF-delimited line per Schenkl section (1–85), and verify 100% parity against text.json."
+rights_status = "licensed"
+rights_jurisdiction = "International"
+rights_basis = "Sophia Scriptura credits Claude (claude-opus-5-5, 2026-10-22) and dedicates its English translation of Apologia prophetae David to the public domain under CC0 1.0. https://sophiascriptura.com/fathers/ambrose-apologia-david/ https://creativecommons.org/publicdomain/zero/1.0/"
+license = "CC0-1.0"
+provenance = "Complete 85-section English translation of Ambrose’s Apologia prophetae David by Claude (Anthropic), published by Sophia Scriptura under CC0 1.0."
