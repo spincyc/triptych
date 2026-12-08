@@ -445,6 +445,26 @@ reference or a combined heading. Label placement remains a source-review
 judgment. A missing or misplaced source label belongs to the study author;
 loss of a correctly placed label in conversion belongs to the converter.
 
+The shared proper format sets `secnumdepth` to 0, so no section of a schema-2
+study has a number in print, and a `\ref` to one prints none. Pandoc numbers
+sections regardless, and names a label it left as a bare span by its key in
+brackets, so until 2026-12-08 such references read "Appendix 8" or "section
+[sec:house-for-ever]", which neither output shows, and the target audit passed
+them because their targets existed (a cold web review found it on
+2026-12-07). In a document whose format numbers no section, the converter now
+names each `\ref` by its target's heading, as it names a `\pageref`: the
+heading that carries the label, or the heading that a bare label directly
+follows, as a label written after `\properlane` does, since that macro labels
+its own heading `lane-<key>`. A section sign before the reference belonged to
+the number and goes with it. A reference with no such heading (a missing or
+repeated label, or one set within text or a list) is refused with the source
+lines that write it, as is any other reference command pandoc would number,
+and the audit refuses any internal link still named by a bare number or a
+bracketed label. Refusing every such `\ref` instead would have stopped the
+site build on published studies that name the date appendix this way. A
+numbered document keeps pandoc's numbers. An author still does better to name
+a section in words.
+
 ## Publication reading interface
 
 Provider publication readers and their print pages share a

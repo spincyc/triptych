@@ -913,6 +913,98 @@ class WebEditionConversionTests(unittest.TestCase):
         # A reference no heading anchors keeps its text and loses its link.
         self.assertNotIn("(#sec:missing)", markdown)
 
+    def convert_unnumbered(self, body: str, *, numbered: bool = False) -> str:
+        """A schema-2 study under the shared format, which numbers no section.
+
+        Pandoc numbers sections whatever secnumdepth says: the fixture's
+        "Body" is its section 1, so a numbered reference here would read 2.
+        """
+        if not numbered:
+            return self.convert_shared_dossier(
+                r"\subsection{Prayer}\label{proper-collect} Prayer." "\n\n" + body)
+        return self.convert(
+            r"\subsection{Prayer}\label{proper-collect} Prayer." "\n\n" + body,
+            preamble=r"\input{studies/subject/propers-format}" "\n"
+                     r"\setcounter{secnumdepth}{3}",
+            files=shared_format_files(), proper=True, proper_schema=2,
+            element_keys=("collect",),
+        )
+
+    @unittest.skipUnless(importlib.util.find_spec("markdown"), "Python Markdown is not installed")
+    def test_unnumbered_reference_to_a_labelled_heading_is_named_by_it(self) -> None:
+        markdown = self.convert_unnumbered(
+            r"See Appendix~\ref{sec:date-location} and the appendix "
+            r"(\S\ref{sec:date-location})." "\n\n"
+            r"\section{Scriptural Date and Location}\label{sec:date-location}" "\n"
+            "Dates.\n"
+        )
+        link = '<a href="#sec:date-location">Scriptural Date and Location</a>'
+        # The section sign belonged to the number the print never sets.
+        self.assertIn(f"See Appendix\N{NO-BREAK SPACE}{link} and the appendix ({link}).", markdown)
+        self.assertNotIn("](#sec:date-location)", markdown)
+        self.assertNotIn("§", markdown)
+        self.assertIn("sec:date-location", DRIVER.rendered_markdown_anchors(markdown))
+
+    @unittest.skipUnless(importlib.util.find_spec("markdown"), "Python Markdown is not installed")
+    def test_unnumbered_reference_to_a_label_after_a_heading_macro_names_that_heading(self) -> None:
+        # \properlane labels its heading lane-<key>; the second label stays a
+        # bare span, which pandoc named by its key in brackets (WEB-002).
+        markdown = self.convert_unnumbered(
+            r"Each difficulty has its interpretation (section~\ref{sec:house})." "\n\n"
+            r"\properlane{house}{The House God Builds}" "\n"
+            r"\label{sec:house}" "\n"
+            "The interpretation.\n"
+        )
+        self.assertIn(
+            '(section\N{NO-BREAK SPACE}<a href="#sec:house">The House God Builds</a>).', markdown)
+        self.assertNotIn(r"\[sec:house\]", markdown)
+        anchors = DRIVER.rendered_markdown_anchors(markdown)
+        self.assertIn("sec:house", anchors)
+        self.assertIn("lane-house", anchors)
+
+    @unittest.skipUnless(importlib.util.find_spec("markdown"), "Python Markdown is not installed")
+    def test_unnumbered_reference_with_no_heading_to_name_it_is_refused_at_its_line(self) -> None:
+        # main.tex sets the fixture's body from line 9: the Prayer heading,
+        # a blank line, then each case's first line at 11.
+        for case, body, message in (
+            ("label within text", r"See \ref{mid}. Text \label{mid} more.",
+             "section reference 'mid' at src/test/studies/subject/main.tex:11 has no heading"),
+            ("list item", "See \\ref{one}.\n\\begin{enumerate}\\item\\label{one} One\\end{enumerate}",
+             "section reference 'one' at src/test/studies/subject/main.tex:11 has no heading"),
+            ("missing label", r"See \ref{nowhere}.",
+             "section reference 'nowhere' at src/test/studies/subject/main.tex:11 has no heading"),
+            ("label after text after a heading",
+             "\\subsection{Heading}\nText first.\\label{late}\n\nSee \\ref{late}.",
+             "section reference 'late' at src/test/studies/subject/main.tex:14 has no heading"),
+        ):
+            with self.subTest(case=case), self.assertRaisesRegex(
+                DRIVER.ConversionError, re.escape(message)
+            ):
+                self.convert_unnumbered(body)
+
+    @unittest.skipUnless(importlib.util.find_spec("markdown"), "Python Markdown is not installed")
+    def test_numbered_document_keeps_pandocs_reference_numbers(self) -> None:
+        body = (
+            r"See section~\ref{sec:date-location}." "\n\n"
+            r"\section{Scriptural Date and Location}\label{sec:date-location}" "\n"
+            "Dates.\n"
+        )
+        # The last secnumdepth setting governs: here the leaf numbers again
+        # after the shared format, so the reader keeps the number pandoc counts.
+        with mock.patch.object(
+            DRIVER, "prepare_section_references", side_effect=AssertionError("numbered changed")
+        ):
+            numbered = self.convert_unnumbered(body, numbered=True)
+            legacy = self.convert(body)
+        for markdown in (numbered, legacy):
+            self.assertIn("See section\N{NO-BREAK SPACE}[2](#sec:date-location).", markdown)
+        self.assertFalse(DRIVER.unnumbered_sections(
+            r"\setcounter{secnumdepth}{0}" "\n" r"\setcounter{secnumdepth}{3}"))
+        self.assertTrue(DRIVER.unnumbered_sections(
+            r"\setcounter{secnumdepth}{3}" "\n" r"\setcounter{secnumdepth}{0}"
+            "\n% \\setcounter{secnumdepth}{3}"))
+        self.assertFalse(DRIVER.unnumbered_sections(""))
+
     def test_starred_heading_drops_pandoc_only_attributes(self) -> None:
         markdown = self.convert("\\subsection*{Pastoral reply}\nProse.\n")
         self.assertIn("### Pastoral reply\n", markdown)

@@ -94,6 +94,88 @@ class PageReferenceTests(unittest.TestCase):
         self.assertNotIn("<em>", rendered)
 
 
+class SectionReferenceTests(unittest.TestCase):
+    """A \\ref in a format that numbers no section is named by its heading."""
+
+    @staticmethod
+    def locate(target: str) -> list[str]:
+        return [f"sections/a.tex:{len(target)}"]
+
+    def test_section_sign_goes_and_other_reference_kinds_are_refused(self) -> None:
+        markdown = (
+            'Appendix\N{NO-BREAK SPACE}[8](#sec:d){reference-type="ref" reference="sec:d"}, '
+            '(§\N{SIX-PER-EM SPACE}[\\[sec:h\\]](#sec:h){reference-type="ref" reference="sec:h"}), '
+            "[Named](#sec:d)."
+        )
+        prepared, references = DRIVER.prepare_section_references(markdown, self.locate)
+        self.assertEqual([target for _, target in references], ["sec:d", "sec:h"])
+        marks = [marker for marker, _ in references]
+        self.assertEqual(prepared, f"Appendix\N{NO-BREAK SPACE}{marks[0]}, ({marks[1]}), [Named](#sec:d).")
+        with self.assertRaisesRegex(
+            DRIVER.ConversionError, r"ref\+label reference to 'sec:d' at sections/a.tex:5 would show"
+        ):
+            DRIVER.prepare_section_references(
+                '[2](#sec:d){reference-type="ref+label" reference="sec:d"}', self.locate)
+        with self.assertRaisesRegex(DRIVER.ConversionError, "reserved web section-reference marker"):
+            DRIVER.prepare_section_references(DRIVER.WEB_SECTION_REFERENCE_MARK, self.locate)
+
+    def test_heading_and_label_directly_after_a_heading_name_the_link(self) -> None:
+        markdown = (
+            "See MARK0 and MARK1 and MARK2.\n\n"
+            "## Scriptural Date and Location {#sec:d}\n\nDates.\n\n"
+            "## The House God Builds {#lane-house}\n\n"
+            '<span id="sec:alias" data-label="sec:alias"></span>'
+            '<span id="sec:house" data-label="sec:house"></span> Body.\n'
+        )
+        result = DRIVER.resolve_section_references(
+            markdown, [("MARK0", "sec:d"), ("MARK1", "sec:house"), ("MARK2", "sec:alias")],
+            "# T", self.locate,
+        )
+        self.assertIn(
+            'See <a href="#sec:d">Scriptural Date and Location</a> and '
+            '<a href="#sec:house">The House God Builds</a> and '
+            '<a href="#sec:alias">The House God Builds</a>.', result)
+
+    def test_target_without_a_heading_is_refused_with_its_source_lines(self) -> None:
+        for case, destination in (
+            ("missing", "No target."),
+            ("within text", 'Text <span id="x" data-label="x"></span> more.'),
+            ("after text", '## H {#h}\n\nText.\n\n<span id="x" data-label="x"></span>'),
+            ("in a list", '## H {#h}\n\n1.  <span id="x" data-label="x"></span> One'),
+            ("repeated", "## First {#x}\n\n## Second {#x}"),
+        ):
+            with self.subTest(case=case), self.assertRaisesRegex(
+                DRIVER.ConversionError,
+                r"section reference 'x' at sections/a.tex:1 has no heading to name it",
+            ):
+                DRIVER.resolve_section_references(
+                    "MARK\n\n" + destination, [("MARK", "x")], "# T", self.locate)
+
+    def test_rendered_link_loss_fails(self) -> None:
+        render = DRIVER.render_markdown
+
+        def drop_link(text: str, root: Path) -> str:
+            return render(text, root).replace('href="#x"', 'href="#wrong"')
+
+        with mock.patch.object(DRIVER, "render_markdown", side_effect=drop_link):
+            with self.assertRaisesRegex(DRIVER.ConversionError, "lost in site rendering"):
+                DRIVER.resolve_section_references(
+                    "## Target {#x}\n\nMARK", [("MARK", "x")], "# T", self.locate)
+
+    def test_numbered_reference_links_are_found(self) -> None:
+        self.assertEqual(
+            DRIVER.numbered_reference_links(
+                "[8](#a) [1.2](#b) [\\[c\\]](#c) [Named](#d) [8](https://example.invalid)"),
+            ["[1.2](#b)", "[8](#a)", "[\\[c\\]](#c)"],
+        )
+
+    def test_reference_locations_name_active_lines_only(self) -> None:
+        sources = {Path("/nowhere/a.tex"): "x\n% \\ref{t}\nsee \\ref{t} and \\ref*{t}\n\\ref{u}"}
+        self.assertEqual(
+            DRIVER.reference_locations(sources, "t"), ["/nowhere/a.tex:3", "/nowhere/a.tex:3"])
+        self.assertIn("a macro writes it", DRIVER.reference_locations(sources, "v")[0])
+
+
 @unittest.skipUnless(shutil.which("pandoc"), "pandoc is not installed")
 class PageReferenceConversionTests(unittest.TestCase):
     def convert(
