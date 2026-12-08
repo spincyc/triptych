@@ -49,13 +49,13 @@ provider = "claude"
 run_id = "03c1de71eac2736a"
 workflow = "proper-study"
 workflow_version = 21
-stage = "homily-review"
+stage = "web-review"
 iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 9
-observation_count = 9
+advisory_count = 8
+observation_count = 7
 
 [[stages]]
 stage = "homily-review"
@@ -107,15 +107,15 @@ observation_count = 5
 
 [[stages]]
 stage = "web-review"
-iteration = 1
+iteration = 0
 disposition = "PASS"
-run_id = "4ff8210409c9cb67"
+run_id = "03c1de71eac2736a"
 workflow = "proper-study"
-workflow_version = 20
+workflow_version = 21
 standing = 0
 accepted_count = 0
-advisory_count = 1
-observation_count = 2
+advisory_count = 0
+observation_count = 0
 
 [[advisories]]
 stage = "homily-review"
@@ -181,14 +181,6 @@ location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-editi
 problem = "Compression removed two bounds that the expansive study and the research record keep. (1) Lines 207-208 say without limit that Ambrose does not name Mary's resolve. The expansive study bounds it to the place read: 'Ambrose, in In Lucam II.14--18, does not mention it' (sections/50-comparison.tex lines 49-51). research/interpretations.md says 'Ambrose at the places read neither names nor opposes it' (line 565) and 'Ambrose, at the places read, is silent' (line 206). Unbounded, the concise sentence reads as a claim about Ambrose's teaching as a whole, which the leaf has not examined. (2) At lines 159-160 Augustine's words on Zechariah 'show how' a mystery written in the prophets could still be kept silent. The expansive study says they show 'one way in which' it could be, and names that way: 'it was not understood until it was fulfilled' (sections/30-mystery-made-known.tex lines 73-75). The research record classes Augustine here as an analogue (research/interpretations.md line 254). The concise sentence keeps 'He says it of Zechariah, not of the doxology', so nothing is put in Augustine's mouth, but 'show how' turns one analogue into the explanation. Neither sentence carries a controlling claim. Every other bounded claim checked survived compression, for example 'Neither says that the doxology is about the Annunciation' (lines 150-151), 'He says it of Isaiah's sign, not of Nathan's oracle' (lines 281-282) and 'Jerome reports the two senses without ranking them' (line 244). So the finding is advisory."
 required_result = "Restore both bounds in the concise study's own words. For example, lines 207-208: 'Bede and Bernard name her resolve; Ambrose, in the passage read here, does not.' Lines 159-160: 'He says it of Zechariah, not of the doxology; set beside it, his words show one way in which a mystery written in the prophets could still be kept silent: it was not understood until it was fulfilled.' Leave the rest of each paragraph as it is."
 
-[[advisories]]
-stage = "web-review"
-id = "WEB-002"
-severity = "advisory"
-location = "tools/web-edition, the rendered link-target audit (rendered_markdown_targets, audit_schema_two_targets) and the \\ref path through pandoc; tools/tests/test_web_edition_conversion.py, test_labelled_heading_keeps_the_anchor_its_references_use"
-problem = "Carried from iteration 0. The converter has not changed since c8455fc486. This conversion no longer shows the defect, because the study removed its four \\ref commands, but the audit gap remains. The audits that passed the iteration-0 conversion check only that each fragment target exists, not what the link says. Under common/propers-format.tex's secnumdepth 0, which covers every schema-2 proper study, a \\ref to a label that pandoc attaches to a heading converts to a pandoc-supplied section number that the print edition never prints. A \\ref to a label that pandoc leaves as a bare span, such as the sec:* labels after each \\properlane, prints the label's name. Neither tools/web-edition nor the web shim reads secnumdepth, and test_labelled_heading_keeps_the_anchor_its_references_use fixes numbered output for numbered documents only."
-required_result = "If the converter is next changed, then in a document whose format sets secnumdepth to 0 (every schema-2 proper study) it either refuses a \\ref that renders as a pandoc-supplied number or as a bracketed label, naming the source line, or names such a link by its target heading, as it already does for \\pageref. Add a converter test for each shape, as guidance/web-editions.md asks ('add the audit that catches it, not just the fix')."
-
 [[observations]]
 stage = "research-review"
 location = "research/source-bindings.toml, provenance header comment (lines 5-41)"
@@ -223,13 +215,3 @@ note = "Both prayers are described clause by clause in indirect speech from the 
 stage = "synthesis-review"
 location = "Reviewer's scratch proof of synthesis.tex built with tools/print-document --edition synthesis into the reviewer's own scratch (not a print review; PDF SHA-256 8c775bdee1abf2b945edb84405a4c9b2b1cfea6818be22dd4cf073008346a173)"
 note = "12 pages. Page 1 has 633 words: the map and four overview rows. Page 2 holds the date sheet alone. Pages 3-4 have 858 and 760 words of themes, and page 4 is full to its last two lines. The commentary begins on page 5. Page 11 opens with the four-senses table, but its running head already reads 'Appendix: Scope and Qualifications', because the shared format takes the last mark on the page. That is cosmetic and belongs to the shared print format, not to this synthesis. Supporting evidence only."
-
-[[observations]]
-stage = "web-review"
-location = "guidance/liturgy/propers-three-documents.md line 433 ('a study may name the appendix (`\\ref{sec:date-location}`)')"
-note = "Carried from iteration 0 and still true. The profile's own example is the form behind WEB-001's fourth instance. Under common/propers-format.tex's secnumdepth 0 it prints an empty reference in print and converts to a pandoc-supplied number on the web page. The study now names the appendix in words; the example should do the same or use \\pageref."
-
-[[observations]]
-stage = "web-review"
-location = "research/chronology-annotations.tex line 79 and generated/scriptural-date-location.tex lines 19-48 (both generated), rendered at build/web/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b.md lines 402-416 and 424-466"
-note = "Carried from iteration 0 and still true. The generated page, which no stage of this run writes or repairs, prints 'First Reading: 2 Kings. 7:1–5' with a stray period. It also carries corpus wording on a reader surface: 'transcription only' in a Date cell, and 'Catholic critical chronology', 'USCCB web state (2026)', 'Project Gutenberg eBook 1581' and a hyphen in 'Isaiah 40-55' in the evidence list. No review criterion in this workflow reaches the generated page's wording."
