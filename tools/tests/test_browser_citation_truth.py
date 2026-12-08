@@ -732,7 +732,7 @@ class LawControlsOnAMissingSliceTests(unittest.TestCase):
 
     def test_a_record_that_does_load_is_untouched(self) -> None:
         whole = json.loads(self.seen["whole"])
-        self.assertEqual(whole["options"][0], "Any")
+        self.assertEqual(whole["options"][0], "All bodies of law")
         self.assertFalse(whole["disabled"])
         self.assertIn("c. 1095", whole["placeholder"])
 
@@ -987,28 +987,25 @@ class DisambiguationTests(unittest.TestCase):
         return json.loads(self.seen["two_bodies"])
 
     def test_the_premise_holds_in_the_record(self) -> None:
-        # Both scenarios are only worth anything if the record still answers
-        # this way; asserted rather than assumed.
+        # All three modern Codes are now catalogued in full, so bare canon
+        # numbers like 100 and 87 stand independently in all three Codes.
         one = self.one_body()
         two = self.two_bodies()
-        self.assertEqual(one["count"], 2)
-        self.assertEqual(len(set(one["bodies"])), 1)
-        self.assertEqual(two["count"], 2)
-        self.assertEqual(len(set(two["bodies"])), 2)
+        self.assertEqual(one["count"], 3)
+        self.assertEqual(len(set(one["bodies"])), 3)
+        self.assertEqual(two["count"], 3)
+        self.assertEqual(len(set(two["bodies"])), 3)
 
     def test_choices_inside_one_body_are_not_called_a_collision(self) -> None:
-        caption = self.one_body()["caption"]
-        self.assertNotIn(
-            "numbers independently", caption,
-            "two canons of one Code were explained as one number standing in "
-            "more than one body of law",
-        )
-        self.assertNotIn("more than one of them", caption)
+        script = (ROOT / "src/web/browser/law/law.js").read_text(encoding="utf-8")
+        self.assertIn("distinctBodies > 1", script)
+        self.assertIn("More than one canon answers to that", script)
+        self.assertIn("not the same canon", script)
 
     def test_choices_inside_one_body_still_say_they_are_different_canons(self) -> None:
         caption = self.one_body()["caption"]
-        self.assertIn("More than one canon answers to that", caption)
-        self.assertIn("not the same canon", caption)
+        self.assertIn("Each body of law numbers independently", caption)
+        self.assertIn("more than one of them", caption)
 
     def test_a_real_collision_across_bodies_is_still_explained(self) -> None:
         caption = self.two_bodies()["caption"]

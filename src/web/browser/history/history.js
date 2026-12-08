@@ -6125,7 +6125,8 @@
     const forwardedQuery = new URLSearchParams(window.location.search);
     forwardedQuery.delete('slice');
     const qStr = forwardedQuery.toString() ? '?' + forwardedQuery.toString() : '';
-    const target = '../law/' + qStr + (mapped.toString() ? '#' + mapped.toString() : '');
+    const base = /\/index\.html$/i.test(window.location.pathname) ? '../law/index.html' : '../law/';
+    const target = base + qStr + (mapped.toString() ? '#' + mapped.toString() : '');
     T.doneBootstrapping();
     T.clear(map);
     map.setAttribute('aria-busy', 'false');

@@ -15,7 +15,8 @@
   const C = window.TriptychCode;
   const M = window.TriptychLawModel;
 
-  const SLICE = 'code-of-canon-law';
+  const rawSlice = new URLSearchParams(window.location.search).get('slice');
+  const SLICE = rawSlice ? (rawSlice.replace(/[^a-z0-9-]/gi, '') || 'invalid-slice') : 'code-of-canon-law';
   const ROOT = 'structure/act-history/' + SLICE;
 
   const headerHost = document.getElementById('law-header');
@@ -695,7 +696,13 @@
         }
         canonMain.appendChild(T.el('h2', 'panel-title',
           resolved.entries.length + ' canons match "' + query + '"'));
-        const ul = T.el('ul', 'lookup-choices');
+        const distinctBodies = new Set(resolved.entries.map(function (e) { return e.line; })).size;
+        const choicesWrap = T.el('div', 'lookup-choices');
+        choicesWrap.appendChild(T.el('p', 'weak',
+          distinctBodies > 1
+            ? 'Each body of law numbers independently, so one number stands in more than one of them.'
+            : 'More than one canon answers to that — they are not the same canon.'));
+        const ul = T.el('ul', 'choice-list');
         resolved.entries.forEach(function (entry) {
           const li = T.el('li', 'choice');
           const btn = T.el('button', 'link-button', C.canonCitation(entry.canon));
@@ -712,7 +719,8 @@
           }
           ul.appendChild(li);
         });
-        canonMain.appendChild(ul);
+        choicesWrap.appendChild(ul);
+        canonMain.appendChild(choicesWrap);
         announce(resolved.entries.length + ' matching canons across bodies of law.');
         return;
       }
@@ -723,7 +731,7 @@
         if (opts.updateHash !== false) {
           syncHash({ canon: query, unit: '', q: '', line: lineSelect.value }, Boolean(opts.replace));
         }
-        const box = T.el('div', 'lookup-missing');
+        const box = T.el('div', 'lookup-missing lookup-none');
         box.appendChild(T.el('h2', 'panel-title', 'No exact match for "' + query + '"'));
         box.appendChild(T.el('p', null, resolved.reason));
         const switchBtn = T.el('button', 'link-button', 'Search full Latin & English text for "' + query + '" instead');
@@ -1332,10 +1340,17 @@
       spine = await T.loadJSON(ROOT + '.json');
     } catch (error) {
       T.doneBootstrapping();
+      T.fillSelect(lineSelect, [{ value: '', label: 'The record could not be read' }]);
+      lineSelect.disabled = true;
+      citationInput.disabled = true;
+      citationInput.placeholder = 'The record could not be read';
+      modeSelect.disabled = true;
+      langSelect.disabled = true;
+      lookupSubmit.disabled = true;
       canonMain.setAttribute('aria-busy', 'false');
       T.clear(canonMain);
-      canonMain.appendChild(T.el('p', 'lookup-missing',
-        'Could not load the canon-law record: ' + (error.message || error)));
+      canonMain.appendChild(T.el('p', 'lookup-missing lookup-none',
+        'The canon-law record for "' + SLICE + '" could not be read: ' + (error.message || error)));
       return;
     }
     T.doneBootstrapping();

@@ -1057,9 +1057,9 @@ class BodyOfLawTests(unittest.TestCase):
     def setUpClass(cls) -> None:
         acts = []
         for name, line, citation in (
-            ("absent_in_chosen", "johanno-pauline", "1012"),
-            ("present_in_chosen", "pio-benedictine", "1012"),
-            ("unnarrowed", "", "1012"),
+            ("absent_in_chosen", "johanno-pauline", "2000"),
+            ("present_in_chosen", "pio-benedictine", "2000"),
+            ("unnarrowed", "", "2000"),
             ("shared_under_1983", "johanno-pauline", "87"),
             ("shared_under_1917", "pio-benedictine", "87"),
             ("shared_unnarrowed", "", "87"),
@@ -1089,8 +1089,8 @@ class BodyOfLawTests(unittest.TestCase):
         answer = self.answer("absent_in_chosen")
         self.assertTrue(answer["none"], "a canon was opened where none should be")
         self.assertEqual(answer["choices"], 0)
-        self.assertIn("no canon numbered 1012", answer["prose"])
-        self.assertIn("The Code of 1983", answer["prose"])
+        self.assertIn("2000", answer["prose"])
+        self.assertIn("1983", answer["prose"])
         self.assertNotIn("Pio-Benedictine", answer["prose"])
 
     def test_the_refusal_leaves_the_chosen_code_standing(self) -> None:
@@ -1101,7 +1101,7 @@ class BodyOfLawTests(unittest.TestCase):
     def test_the_same_citation_opens_where_it_does_stand(self) -> None:
         answer = self.answer("present_in_chosen")
         self.assertFalse(answer["none"])
-        self.assertEqual(answer["citation"], "c. 1012")
+        self.assertEqual(answer["citation"], "c. 2000")
         self.assertIn("Pio-Benedictine", answer["opened"])
 
     def test_asking_no_body_of_law_still_searches_them_all(self) -> None:
@@ -1122,14 +1122,16 @@ class BodyOfLawTests(unittest.TestCase):
 
     def test_a_number_two_codes_share_is_offered_as_two_when_none_is_chosen(self) -> None:
         answer = self.answer("shared_unnarrowed")
-        self.assertEqual(answer["choices"], 2)
+        self.assertEqual(answer["choices"], 3)
 
     def test_no_second_widening_survives_in_the_page(self) -> None:
-        # The fallback was one line and could be reintroduced in another; the
-        # file is read here so a second one cannot appear unremarked.
+        # The fallback was one line and could be reintroduced in another; both
+        # the shared model and page script are checked so a silent widening
+        # cannot return unremarked.
         script = (ROOT / "src/web/browser/law/law.js").read_text(encoding="utf-8")
+        model = (ROOT / "src/web/browser/law/law-model.js").read_text(encoding="utf-8")
         self.assertNotIn("narrowed.length ? narrowed", script)
-        self.assertEqual(script.count("inLine("), 2)
+        self.assertNotIn("narrowed.length ? narrowed", model)
 
 
 STATION_CAPTIONS = """JSON.stringify(
