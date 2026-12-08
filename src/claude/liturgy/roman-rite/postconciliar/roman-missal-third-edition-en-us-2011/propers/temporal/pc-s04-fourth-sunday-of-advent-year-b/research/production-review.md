@@ -1059,3 +1059,44 @@ manifest was changed.
   `check-proper-components`: pass. Author proof built with
   `tools/print-document` into scratch (not a print review): 4 pages, the speech
   in two columns, no overfull boxes or undefined references.
+
+## Build-artifacts, revision run `03c1de71eac2736a`, iteration 0 (8 December 2026)
+
+Validated by `claude-opus-5-5` in a fresh Claude Code harness subagent
+(dispatched reasoning effort high), in source mode, after the reviews of this
+run accepted the revised research, study, concise study and homily. No prior,
+carried or advisory finding was forwarded. No prose, evidence record, manifest,
+entrypoint or generation record was changed; only this section was added.
+
+- **Schema and owning gates.** `document-schema check --phase content
+  --run-gates`: one document, three outputs, no errors. The
+  generation-metadata, proper-components and content-preflight gates pass.
+- **Source outputs.** The artifact-gates source-output check (artifacts phase,
+  source mode, date 2026-12-20, every presentation, format, authority and
+  orientation-v4 contract) passes. So do the content and artifacts phases of
+  each edition (research, synthesis, homily) in source mode with source
+  dispositions required. `tools/tpt document-types refresh --check` reports the
+  leaf current. No section file contains `\ref` or `\pageref`.
+- **Review closure.** The research (contract proper-study-v5), study, synthesis
+  and homily seals, computed again in source mode, equal those of the accepted
+  reviews of this run (research-review 1, study-review 0, synthesis-review 0,
+  homily-review 0).
+- **Source identities** (`document-schema identities`, SHA-256):
+  - content `45d71f63bf6cff70710cdd4fa7466e27540beea2af7174fb87ff59107903fa9d`
+    (34 inputs)
+  - evidence `2d060c3da233d1cbb74f4b624ccf4f610d313ac8c834c5ee73670e471b2a0626`
+    (1,948 inputs)
+  - render `2e56c0f795c08fe7f3f35460716422b9fdbe23475aa6d2cafb03611967fb888a`
+  - study output `48866768ad91f17ef18abda68af5f9b09dafd44b7d5a8cf9f1ebe037233a16a1`
+  - synthesis output `47facce6ec20611d2a16427a1db805222fd7de2a8f752e413d369111b67cba5f`
+  - homily output `a469f2410def453429d47819f74b6a909fc01a1e75afcb246d22148418322291`
+- **Repository source checks** (provider claude). `check-metadata`,
+  `check-web-editions` and `check-proper-components` pass.
+  In `check-sources` (run with `make -k`) every target passes except
+  `check-publication-inventories`: the Claude publication inventory still holds
+  the hashes of this leaf as published before this revision, and 27 of its
+  files have changed. Installation refreshes it. The source-family migration
+  check, run on its own, reports the ledger's pinned catalog snapshot stale
+  after this run's new source records; that is settled when the run is
+  reconciled.
+- **Print.** No export was requested. No PDF was built or inspected.
