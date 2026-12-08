@@ -1,6 +1,42 @@
 schema_version = 1
 
 [[deliverables]]
+id = "calendar-ics-feeds-2026-12-08"
+owner = "PROJECT-WORK.md"
+promise = "Create yearly 12-month subscribable iCalendar (.ics) calendar entries and generator tooling for the 1962 Roman Missal and Postconciliar Roman Missal calendars covering the next 10 years (2026-2036), with each day's primary feast and every secondary feast, source-grounded biographical blurbs on the saints, and byte-verified public-domain meditations from Church Fathers, saints, and renowned spiritual authors, reviewed by independent cold review and reconciled/pushed to main."
+state = "in_progress"
+
+  [[deliverables.requirements]]
+  id = "calendar-ics-companions"
+  criterion = "Canonical companion data under src/sources/calendar-ics/ covers every non-seasonal feast subject (biographical blurb and English display title) and every calendar day across both roman-1962 and postconciliar with byte-verified public-domain meditations from Church Fathers, saints, or renowned spiritual authors tracked under src/sources/works/."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "calendar-ics-tool-and-tests"
+  criterion = "Registered tool tools/calendar-ics (with scripts/_calendar_ics.py, tmt.json, scripts/_tooling.py, tests/tools/calendar-ics.test, and tools/tests/test_calendar_ics.py) derives primary and secondary celebrations through calendar-days and assembly-model.js, emits RFC 5545 CRLF yearly 12-month .ics feeds (<1 MB with live refresh headers) for 2026-2036 across roman-1962 and explicit postconciliar territorial profiles, and passes its tests and examples."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "calendar-ics-site-and-gates"
+  criterion = "tools/public-alpha deterministically emits and byte-verifies the 33 yearly 12-month .ics feeds under liturgy/calendars/ with a reader-facing calendar subscription/download page (including webcal:// and Google Calendar live subscribe links) linked from README.md, library/liturgy.md, library/traditional-latin-mass.md, and library/novus-ordo-liturgy.md, and all local deployment gates pass."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "calendar-ics-cold-review"
+  criterion = "An independent blind-reader cold review inspects the biographical blurbs, meditations, generated .ics outputs, web copy, and code across all four editorial axes, and every defect is remediated and recorded."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "calendar-ics-main-and-pages"
+  criterion = "The validated work is cleanly rebased onto origin/main, passes all deployment gates locally, is pushed fast-forward to origin/main, and the GitHub Pages deployment succeeds."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+[[deliverables]]
 id = "claude-pc-s04-followups-2026-12-08"
 owner = "PROJECT-WORK.md"
 promise = "Fix every known issue that arose from the Claude Fourth Sunday of Advent productions, as the maintainer asked on 2026-12-08: the shared-tool defects they exposed and the standing findings of the Claude pc-s04 Year B run, through a reviewed revision run, then reconcile with main and publish."

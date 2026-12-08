@@ -7,6 +7,39 @@ handoff, and before reporting completion. “Published,” “built,” “commi
 
 Last reconciled: 2026-12-08.
 
+## Yearly and 10-year liturgical iCalendar (.ics) feeds, 2026-12-08
+
+<!-- promised-deliverable: calendar-ics-feeds-2026-12-08 -->
+
+**In progress.** On 2026-12-08 the maintainer requested yearly `.ics` calendar
+entries for the 1962 Roman Missal (commonly called the Traditional Latin Mass)
+and Postconciliar Roman Missal (commonly called the Novus Ordo) calendars over
+the next 10 years, carrying each day's primary feast and every secondary feast,
+a biographical blurb on the saint, and a short meditation from a Church Father,
+saint, or renowned spiritual author, followed by a full cold review and
+rebase/reconcile/push to `main`.
+
+Planned implementation:
+- Canonical companion data under `src/sources/calendar-ics/` mapping every
+  `roman-1962` and `postconciliar` celebration to a single canonical subject
+  (source-grounded biographical/feast blurb and neutral English display title)
+  and byte-verified public-domain meditations extracted verbatim from tracked
+  texts under `src/sources/works/`.
+- Shared generator `scripts/_calendar_ics.py` and registered CLI
+  `tools/calendar-ics` composing `tools/calendar-days` and
+  `src/web/browser/liturgy/assembly-model.js` without duplicating calendar
+  arithmetic or rubrical precedence, emitting RFC 5545 CRLF yearly (`2026`–`2036`)
+  and combined multi-year (`2026`–`2036`, covering the current year plus the next
+  ten full years) `.ics` feeds for `roman-1962` and explicit `postconciliar`
+  territorial profiles (`universal` and `sunday-transfers`).
+- Deterministic site integration in `tools/public-alpha` serving `.ics` feeds
+  under `liturgy/calendars/` and a reader-facing calendar download page linked
+  from `README.md`, `library/liturgy.md`, `library/traditional-latin-mass.md`,
+  and `library/novus-ordo-liturgy.md`.
+- Independent blind-reader cold review recorded under
+  `workflows/reviews/calendar-ics-2026-12-08/cold-review.md`, full local deploy
+  gates, rebase/fast-forward push to `origin/main`, and GitHub Pages verification.
+
 ## Claude Fourth Sunday of Advent follow-ups, 2026-12-08
 
 <!-- promised-deliverable: claude-pc-s04-followups-2026-12-08 -->
