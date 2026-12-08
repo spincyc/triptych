@@ -228,10 +228,10 @@ def _plan_records(root: Path) -> list[dict]:
     return records
 
 
-def _papal_plan(root: Path) -> dict:
+def _papal_plan(root: Path, out: Path | None = None) -> dict:
     # Make owns the ordered component set, including optional new withdrawals.
     # Resolving metadata writes only a disposable plan, never a reader PDF.
-    scratch = _scratch_root(root)
+    scratch = _scratch_root(root, out)
     scratch.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(prefix="source-plan-", dir=scratch) as folder:
         target = Path(folder) / "current.json"
@@ -286,7 +286,7 @@ def recipes(root: Path = ROOT, *, family: str | None = None, provider: str | Non
     return sorted(records, key=lambda row: row["id"])
 
 
-def select(identity: str, edition: str = "main", *, root: Path = ROOT) -> dict:
+def select(identity: str, edition: str = "main", *, root: Path = ROOT, out: Path | None = None) -> dict:
     root = Path(root).resolve()
     family, separator, identifier = identity.partition(":")
     if not separator or family not in FAMILIES:
@@ -309,19 +309,34 @@ def select(identity: str, edition: str = "main", *, root: Path = ROOT) -> dict:
     if family == "reading-plan":
         candidates = _plan_records(root)
     else:
-        candidates = _papal_records(root, _papal_plan(root))
+        candidates = _papal_records(root, _papal_plan(root, out))
     matches = [row for row in candidates if row["id"] == identity]
     if len(matches) != 1:
         raise PrintError("no unique current print recipe: " + identity)
     return matches[0]
 
 
-def _scratch_root(root: Path) -> Path:
-    """Allow a service to isolate every request without moving canonical sources."""
+def _scratch_root(root: Path, out: Path | None = None) -> Path:
+    """Allow a service to isolate every request without moving canonical sources.
+
+    TRIPTYCH_PRINT_WORK_ROOT wins when set. Otherwise an explicit output
+    directory keeps its work beside itself, in the sibling ``<out>.print-work``,
+    so a caller building outside the checkout leaves no work or lock in the
+    checkout. The sibling, not a child, keeps a failed build from creating the
+    output directory.
+    """
     configured = os.environ.get("TRIPTYCH_PRINT_WORK_ROOT")
-    scratch = root / ".scratch/print-document" if configured is None else Path(configured)
-    if configured is not None and (not configured or not scratch.is_absolute()):
-        raise PrintError("TRIPTYCH_PRINT_WORK_ROOT must be a nonempty absolute path")
+    if configured is not None:
+        scratch = Path(configured)
+        if not configured or not scratch.is_absolute():
+            raise PrintError("TRIPTYCH_PRINT_WORK_ROOT must be a nonempty absolute path")
+    elif out is not None:
+        target = _destination(Path(out), root)
+        if not target.name:
+            raise PrintError("print destination must not be the filesystem root")
+        scratch = target.with_name(target.name + ".print-work")
+    else:
+        scratch = root / ".scratch/print-document"
     if scratch == Path(scratch.anchor):
         raise PrintError("print scratch must not be the filesystem root")
     if any(path.is_symlink() for path in (scratch, *scratch.parents)):
@@ -329,9 +344,9 @@ def _scratch_root(root: Path) -> Path:
     return _destination(scratch, root)
 
 
-def _work_root(root: Path, recipe: dict) -> Path:
+def _work_root(root: Path, recipe: dict, out: Path | None = None) -> Path:
     digest = hashlib.sha256(recipe["id"].encode()).hexdigest()[:16]
-    work = _scratch_root(root) / digest
+    work = _scratch_root(root, out) / digest
     if work.is_symlink():
         raise PrintError("print scratch directories must not be symlinks")
     return work
@@ -350,9 +365,9 @@ def _make_arguments(recipe: dict, work: Path) -> tuple[list[str], Path]:
     return ["make", "--no-print-directory", str(pdf), f"{variable}={build}", f"PYTHON={sys.executable}", "PDFLATEX=pdflatex"], pdf
 
 
-def _declared_dependencies(root: Path, recipe: dict) -> list[str]:
+def _declared_dependencies(root: Path, recipe: dict, out: Path | None = None) -> list[str]:
     """Ask Make for the selected PDF's graph without executing any recipe."""
-    command, target = _make_arguments(recipe, _work_root(root, recipe))
+    command, target = _make_arguments(recipe, _work_root(root, recipe, out))
     command = ["make", "--no-print-directory", "-qp", str(target), *command[3:]]
     run = subprocess.run(command, cwd=root, env=_environment(), capture_output=True, text=True)
     if run.returncode not in (0, 1):
@@ -416,13 +431,13 @@ def public_recipe(recipe: dict) -> dict:
     return {key: value for key, value in recipe.items() if not key.startswith("_")}
 
 
-def check(recipe: dict, *, root: Path = ROOT) -> dict:
+def check(recipe: dict, *, root: Path = ROOT, out: Path | None = None) -> dict:
     root = Path(root).resolve()
     recipe = dict(recipe)
     if recipe["family"] == "publication":
         _run(_tool(root, "check-generation-metadata", "--provider", recipe["provider"],
                    "--document", recipe["document"]), root)
-        recipe["dependencies"] = _declared_dependencies(root, recipe)
+        recipe["dependencies"] = _declared_dependencies(root, recipe, out)
         validation = {"source_metadata": "pass", "declared_build_graph": "pass"}
     elif recipe["family"] in {"bible", "reading-plan"}:
         flag = "--bible" if recipe["family"] == "bible" else "--volume"
@@ -567,8 +582,10 @@ and warning-based track recipes without weakening any of their source gates.
 
 def _portable_receipt(result: dict, root: Path, work: Path, destination: Path) -> dict:
     """Keep physical paths in the runtime result, not in shareable metadata."""
-    replacements = ((str(destination), "<output>"), (str(work), "<print-work>"),
-                    (str(root), "<repository>"))
+    # Longest first, so a path is redacted by its most specific prefix: the
+    # default output nests in its work, an explicit one sits beside its work.
+    replacements = sorted(((str(destination), "<output>"), (str(work), "<print-work>"),
+                           (str(root), "<repository>")), key=lambda pair: -len(pair[0]))
 
     def clean(value):
         if isinstance(value, str):
@@ -594,10 +611,10 @@ def _portable_receipt(result: dict, root: Path, work: Path, destination: Path) -
     return saved
 
 
-def _assert_papal_current(recipe: dict, root: Path) -> None:
+def _assert_papal_current(recipe: dict, root: Path, out: Path | None = None) -> None:
     # An optional withdrawal manifest can be added without modifying any file
     # already in the first plan's input set. Re-resolve before exporting bytes.
-    plan = _papal_plan(root)
+    plan = _papal_plan(root, out)
     selected = [row for row in plan["documents"]
                 if (row.get("id"), row.get("language")) == (recipe["document"], recipe["language"])]
     if len(selected) != 1 or selected[0] != recipe["_source_row"]:
@@ -608,9 +625,9 @@ def _build(recipe: dict, *, output_format: str = "pdf", out: Path | None = None,
     root = Path(root).resolve()
     if output_format not in recipe["formats"]:
         raise PrintError("selected recipe supports only: " + ", ".join(recipe["formats"]))
-    work = _work_root(root, recipe)
+    work = _work_root(root, recipe, out)
     destination = _destination(out if out is not None else work / "output", root)
-    recipe = check(recipe, root=root)
+    recipe = check(recipe, root=root, out=out)
     if recipe["family"] == "publication":
         from _document_types import Assembly
         assembly = Assembly(root)
@@ -669,7 +686,7 @@ def _build(recipe: dict, *, output_format: str = "pdf", out: Path | None = None,
     if generated_source is not None:
         render_environment["generated_tex_sha256"] = hashlib.sha256(generated_source.read_bytes()).hexdigest()
     if family == "papal":
-        _assert_papal_current(recipe, root)
+        _assert_papal_current(recipe, root, out)
         validation["current_selection_rechecked"] = True
     if inputs != _fingerprints(root, recipe["dependencies"]):
         raise PrintError("canonical inputs changed during printing; no output was exported")
@@ -702,7 +719,7 @@ def build(recipe: dict, *, output_format: str = "pdf", out: Path | None = None, 
     root = Path(root).resolve()
     if output_format not in recipe["formats"]:
         raise PrintError("selected recipe supports only: " + ", ".join(recipe["formats"]))
-    work = _work_root(root, recipe)
+    work = _work_root(root, recipe, out)
     _destination(out if out is not None else work / "output", root)
     work.mkdir(parents=True, exist_ok=True)
     lock = work / "print.lock"
@@ -731,14 +748,16 @@ def main(argv: list[str] | None = None, *, examples: dict | None = None) -> int:
             sub.add_argument("--edition", choices=("main", "research", "full", "synthesis", "homily"), default="main")
         if name == "build":
             sub.add_argument("--output-format", choices=("pdf", "tex"), default="pdf")
-            sub.add_argument("--out", type=Path, help="output directory; default: .scratch/print-document/<selection>/output")
+            sub.add_argument("--out", type=Path, help="output directory; default: .scratch/print-document/<selection>/output. "
+                                "With --out, work files and the lock go in the sibling <out>.print-work/<selection>/ "
+                                "(TRIPTYCH_PRINT_WORK_ROOT overrides either work location)")
     arguments = parser.parse_args(argv)
     try:
         if arguments.verb == "list":
             rows = recipes(family=arguments.family, provider=arguments.provider)
             result = {"schema": SCHEMA, "status": "ok", "documents": [public_recipe(row) for row in rows]}
         else:
-            selected = select(arguments.document, arguments.edition)
+            selected = select(arguments.document, arguments.edition, out=getattr(arguments, "out", None))
             if arguments.verb == "check":
                 result = {"schema": SCHEMA, "status": "valid", "document": public_recipe(check(selected))}
             else:

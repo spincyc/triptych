@@ -88,8 +88,12 @@ tools/print-document build --document publication:gpt/theology/angelology --out 
 
 `--out` is an output directory. The command reports the selected recipe,
 dependencies, generated files and receipt. The default destination is under
-`.scratch/print-document/`. It does not install files into a tracked tree,
-publish a download, or build other documents.
+`.scratch/print-document/`, beside that selection's work files and lock. With
+`--out`, the work files and lock go in the sibling directory
+`<out>.print-work/` instead, so a build into a directory outside the
+repository leaves nothing in the checkout; `TRIPTYCH_PRINT_WORK_ROOT`, when
+set, overrides either work location. It does not install files into a tracked
+tree, publish a download, or build other documents.
 
 For a proper with declared companions, select its canonical leaf and edition:
 

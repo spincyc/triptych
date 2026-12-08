@@ -82,6 +82,65 @@ class RecipeTests(unittest.TestCase):
         self.assertFalse(second_pdf.with_suffix(".aux").exists())
         self.assertIn("BUILD_ROOT=" + str(second_work / "build/gpt"), command)
 
+    def test_default_work_root_is_unchanged_without_out(self):
+        recipe = self.recipe()
+        digest = printing.hashlib.sha256(recipe["id"].encode()).hexdigest()[:16]
+        with patch.dict(printing.os.environ, {}, clear=True):
+            self.assertEqual(printing._work_root(self.root, recipe),
+                             self.root / ".scratch/print-document" / digest)
+            self.assertEqual(printing._work_root(self.root, recipe, None),
+                             self.root / ".scratch/print-document" / digest)
+
+    def test_explicit_out_keeps_work_and_lock_beside_it_outside_the_checkout(self):
+        recipe = self.recipe()
+        with tempfile.TemporaryDirectory() as outside:
+            destination = Path(outside).resolve() / "out"
+            work = destination.with_name("out.print-work") / printing._work_root(self.root, recipe).name
+            with patch.dict(printing.os.environ, {}, clear=True):
+                self.assertEqual(printing._work_root(self.root, recipe, destination), work)
+                _, product = printing._make_arguments(recipe, work)
+
+                def compile_selected(*args, **kwargs):
+                    product.parent.mkdir(parents=True, exist_ok=True)
+                    product.write_bytes(b"%PDF-1.4\nselected test bytes\n")
+                    return ""
+
+                with patch.object(printing, "check", return_value=recipe) as gate, \
+                        patch.object(printing, "_run", side_effect=compile_selected), \
+                        patch.object(printing, "_render_environment", return_value={}):
+                    result = printing.build(recipe, out=destination, root=self.root)
+            self.assertEqual(gate.call_args.kwargs["out"], destination)
+            self.assertFalse((self.root / ".scratch").exists())
+            self.assertTrue((work / "print.lock").is_file())
+            self.assertEqual(Path(result["output"]).parent, destination)
+            self.assertEqual(sorted(path.name for path in destination.iterdir()),
+                             sorted([Path(result["output"]).name, Path(result["receipt"]).name]))
+            receipt = Path(result["receipt"]).read_text()
+            self.assertIn("BUILD_ROOT=<print-work>/build/gpt", receipt)
+            self.assertNotIn(outside, receipt)
+
+    def test_explicit_out_inside_checkout_keeps_the_output_rule(self):
+        recipe = self.recipe()
+        with patch.dict(printing.os.environ, {}, clear=True):
+            work = printing._work_root(self.root, recipe, self.root / ".scratch/print/job")
+            self.assertEqual(work.parent, self.root / ".scratch/print/job.print-work")
+            for name in ("src/overwrite", ".scratch", "build"):
+                with self.subTest(name=name), self.assertRaises(printing.PrintError):
+                    printing._work_root(self.root, recipe, self.root / name)
+            link = self.root / ".scratch/print/link.print-work"
+            link.parent.mkdir(parents=True)
+            link.symlink_to(self.leaf, target_is_directory=True)
+            with self.assertRaises(printing.PrintError):
+                printing._work_root(self.root, recipe, self.root / ".scratch/print/link")
+
+    def test_work_root_environment_override_wins_over_out(self):
+        recipe = self.recipe()
+        configured = self.root / ".scratch/service-work"
+        with tempfile.TemporaryDirectory() as outside, \
+                patch.dict(printing.os.environ, {"TRIPTYCH_PRINT_WORK_ROOT": str(configured)}):
+            work = printing._work_root(self.root, recipe, Path(outside) / "out")
+        self.assertEqual(work.parent, configured)
+
     def test_request_scratch_refuses_ambiguous_protected_or_symlink_paths(self):
         protected = self.root / "src/reused-work"
         link = self.root / ".scratch/request-link"
@@ -244,7 +303,7 @@ class RecipeTests(unittest.TestCase):
     def test_selected_success_exports_one_pdf_and_hash_bound_receipt(self):
         recipe = self.recipe()
         destination = self.root / ".scratch/result"
-        _, product = printing._make_arguments(recipe, printing._work_root(self.root, recipe))
+        _, product = printing._make_arguments(recipe, printing._work_root(self.root, recipe, destination))
 
         def compile_selected(*args, **kwargs):
             product.parent.mkdir(parents=True, exist_ok=True)
@@ -266,8 +325,8 @@ class RecipeTests(unittest.TestCase):
 
     def test_source_changed_during_build_is_not_exported(self):
         recipe = self.recipe()
-        _, product = printing._make_arguments(recipe, printing._work_root(self.root, recipe))
         destination = self.root / ".scratch/result"
+        _, product = printing._make_arguments(recipe, printing._work_root(self.root, recipe, destination))
 
         def changing_build(*args, **kwargs):
             product.parent.mkdir(parents=True, exist_ok=True)
