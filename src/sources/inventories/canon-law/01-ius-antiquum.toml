@@ -1,0 +1,586 @@
+# Classical Corpus Iuris Canonici: acts, witnesses, and collection structure.
+
+[[acts]]
+id = "gratianus-decretum-1150"
+line = "ius-antiquum"
+station_kind = "printed"
+kind = "compilation"
+act_class = "codification"
+date = "1150"
+title = "Gratian gathers the discordant canons into a concordance"
+printing = "friedberg-1879-decretum"
+act_citation = "none-claimed"
+read_from = "ocr-only"
+effect_established = false
+citation = "Gratianus, Concordia discordantium canonum, in Corpus Iuris Canonici, ed. Aemilius Friedberg, pars prior, Lipsiae 1879."
+root_basis = """
+The record starts here because nothing was found that this collection follows,
+and because the Decretum is where the classical law begins to be one book.
+"""
+distinct_edition_basis = """
+It is the Decretum and nothing else: Friedberg gives it a volume of its own,
+whose title page reads PARS PRIOR / DECRETUM MAGISTRI GRATIANI / LIPSIAE
+MDCCCLXXIX. The four papal collections are the second volume and are separate
+stations here.
+"""
+effect_note = """
+NO INSTRUMENT EXISTS TO FIND, AND FRIEDBERG NEVER CLAIMS ONE. His prolegomena to
+the volume are divided into five sections -- on the book's character and plan,
+on its distinctions and paleae, on its sources, on the collections it drew on,
+and on its editions -- and not one of them concerns authority, approbation or
+promulgation. Normalised whole-file searches of the volume for `auctoritate
+apostolica confirmamus`, `ad perpetuam rei memoriam`, `Bulla Gratiani`,
+`Decretum promulgatum`, `publicam auctoritatem` and `auctoritate publica` return
+0 each. `Eugenius III` returns one hit and it is a note of the Correctores about
+a canon that Pope repeated at the Lateran, not an approbation. `approbatio`
+returns seven and every one stands inside a canon.
+
+So the Decretum is a private compilation that acquired authority by use and by
+being taught, and this record says that by giving it a station of the weaker
+kind rather than by asserting an approval nobody has produced.
+"""
+date_note = "THE YEAR IS AN APPROXIMATION AND IS NOT A READING. Friedberg writes `Confectum esse hunc librum circa annum MCL` from internal evidence (Lateran II of 1139 and letters of Innocent II). Modern scholarship following Anders Winroth (The Making of Gratian's Decretum, 2000) distinguishes a shorter First Recension (c. 1140) from the expanded Second Recension / Vulgate (c. 1145-1150). `1150` retains Friedberg's vulgate year precision without inventing a month or day."
+
+[[acts]]
+id = "rex-pacificus-1234"
+line = "ius-antiquum"
+station_kind = "promulgated"
+kind = "promulgation"
+act_class = "codification"
+date = "1234-09-05"
+title = "Rex pacificus sends the Decretals of Gregory IX to Bologna"
+instrument = "Bulla Rex pacificus"
+authority = "Gregory IX"
+act_citation = "cited-in-corpus"
+read_from = "ocr-only"
+effect_established = true
+citation = "Gregorius IX, litt. ap. Rex pacificus, Spoleti, Non. Sept. 1234 (Potthast 9694), in Corpus Iuris Canonici, ed. Friedberg, pars secunda, Lipsiae 1881, col. 1-4."
+root_basis = """
+NO EDGE IS DRAWN TO GRATIAN, and the omission is the finding rather than a gap.
+The bull addresses the doctors and scholars of Bologna and orders that no other
+collection be made without special authority of the Apostolic See; it does not
+say what it follows. That the Liber Extra stands on the Decretum is true and is
+a scholarly claim, and this record carries scholarly claims with their sources
+or not at all.
+"""
+quotation = """
+GREGORIUS, Episcopus servus servorum Dei, dilectis filiis doctoribus et
+scholaribus universis Bononiae commorantibus salutem et apostolicam
+benedictionem. Rex pacificus pia miseratione disposuit sibi subditos fore
+pudicos, pacificos et honestos.
+"""
+effect_note = """
+The Internet Archive text layer of the same volume garbles the dating footnote
+to `Kott Septanh ... (5. Sc^t. I234.)`. The reading above is from the Bavarian
+State Library's page transcription of the Munich copy, which is clean, and the
+two were compared. This is the ordinary condition of every reading on this line.
+"""
+date_note = """
+THE BULL AS PRINTED CARRIES NO DATING CLAUSE. The date is Friedberg's footnote
+to it -- `Potthast no. 9694. dat. Spoleti. Non Septemb. ao. VIII. (5. Sept.
+1234.)` -- and it is independently stated in his own prolegomena prose, which
+records that the completed book was sent to the universities of Bologna and
+Paris `Non. Sept. ao. 1234.` Two statements by the same editor are not two
+sources; what makes the day citable is that both are printed and neither is
+inferred here.
+"""
+
+[[acts]]
+id = "sacrosanctae-romanae-ecclesiae-1298"
+line = "ius-antiquum"
+station_kind = "promulgated"
+kind = "promulgation"
+act_class = "codification"
+date = "1298-03-03"
+title = "Boniface VIII promulgates the Liber Sextus"
+instrument = "Bulla Sacrosanctae Romanae ecclesiae"
+authority = "Boniface VIII"
+act_citation = "cited-in-corpus"
+read_from = "ocr-only"
+effect_established = true
+citation = "Bonifacius VIII, litt. ap. Sacrosanctae Romanae ecclesiae, Romae ap. S. Petrum, V Non. Mart. 1298 (Potthast 24632), in Corpus Iuris Canonici, ed. Friedberg, pars secunda, Lipsiae 1881."
+parents = ["rex-pacificus-1234"]
+parent_kind = "line-order"
+parent_basis = """
+The weakest edge there is, and it is the right one. Both are acts of the Roman
+Pontiff adding a collection to the classical law, and they stand in this order.
+NEITHER NAMES THE OTHER in the bytes read here: the bull is addressed to the
+doctors and scholars of Bologna in the same terms as Rex pacificus and closes by
+forbidding the reception of any further decretals, without reciting what came
+before. That the sixth book is sixth after Gregory IX's five is in its name and
+not in its text, and a name is not a citation.
+"""
+quotation = """
+BONIFACIUS, Episcopus servus servorum Dei, dilectis filiis doctoribus et
+scholaribus universis Bononiae commorantibus salutem et apostolicam
+benedictionem. Sacrosanctae Romanae ecclesiae, quam imperscrutabilis divinae
+providentiae altitudo.
+"""
+date_note = """
+No dating clause in the bull. Friedberg's footnote gives `Dat. Romae ap. S.
+Petrum V. Non. Mart. Pont. N. A. IV. 3. die Mart. 1298. - Potthast no. 24632`,
+and his prolegomena repeat `V. Non. Mart. ao. 1298.` The same footnote records a
+parallel letter to Salamanca, dated at Rieti, which this record does not carry.
+"""
+
+[[acts]]
+id = "quoniam-nulla-1317"
+line = "ius-antiquum"
+station_kind = "promulgated"
+kind = "promulgation"
+act_class = "codification"
+date = "1317-10-25"
+title = "Quoniam nulla sends the Clementines out from Avignon"
+instrument = "Bulla Quoniam nulla iuris sanctio"
+authority = "John XXII"
+act_citation = "cited-in-corpus"
+read_from = "ocr-only"
+effect_established = true
+citation = "Ioannes XXII, litt. ap. Quoniam nulla iuris sanctio, Avinione, VIII Kal. Nov. Pont. anno secundo, in Corpus Iuris Canonici, ed. Friedberg, pars secunda, Lipsiae 1881."
+parents = ["sacrosanctae-romanae-ecclesiae-1298"]
+parent_kind = "line-order"
+parent_basis = """
+Two acts on one line in this order, and nothing in either names the other. The
+address is again to the doctors and scholars of Bologna, and the closing clause
+directs that the constitutions be used henceforth in the courts and in the
+schools without reciting the collections that precede them.
+"""
+quotation = """
+Ioannes Episcopus servus servorum Dei, dilectis filiis doctoribus et scholaribus
+universis Bononiae commorantibus, salutem et apostolicam benedictionem. Quoniam
+nulla iuris sanctio, quantumcunque perpenso digesta consilio, ad humanae.
+"""
+effect_note = """
+A SECOND AND EARLIER INSTRUMENT EXISTS FOR THE SAME COLLECTION AND IS NOT DRAWN
+AS A STATION. Friedberg prints, from a Kassel manuscript, a letter of Clement V
+himself to the university of Orleans -- `Cum nuper in generali concilio
+Viennensi et ante et post quasdam constitutiones super certis articulis duximus
+promulgandas` -- directing that the constitutions sent under his bull be used in
+the courts and in the schools, and he says he found another of the same tenor
+sent to Paris. The footnote to John XXII's bull records that in two witnesses
+John's bull is absent and Clement's stands in its place.
+
+It has no station because IT CARRIES NO DATE ANYWHERE IN THESE BYTES: no year,
+no place, no Potthast number. A station needs a date and this record will not
+invent one. It is written down here so that whoever can date it knows where to
+put it.
+"""
+date_note = """
+THE DAY IS READ AND THE YEAR IS DERIVED, and this record says which is which
+because the two are not equally strong.
+
+The bull's own dating clause, printed at its foot, reads `Data Avinione VIII.
+Kal. Novembris Pontificatus nostri anno secundo` -- Avignon, the eighth kalends
+of November, the second year of the pontificate. That is the 25th of October,
+read. Friedberg's apparatus at that place records that one manuscript witness
+omits the `VIII.`
+
+The Anno Domini year is NOT in the bull. It comes from Friedberg's surrounding
+prose, which argues that the constitutions were used in the schools and the
+courts before 1317 and that the compilation was sent to the universities in the
+third year after Clement V's death, with that death dated `die XX. mensis
+Aprilis A. 1314`.
+
+DO NOT CORROBORATE IT FROM FRIEDBERG'S OWN CHRONOLOGICAL TABLE. The table on
+p. LXV carries a row reading `VIII. Kal. Nov. II. 1317`, which looks like exactly
+this bull and belongs to a different document, and Friedberg's Addenda et
+Corrigenda then revoke both its year and its pontifical year: `LXV. no. 5. lin.
+1.: 1316. = 1317.` and `12.: VIII. Kal. Nov. II. : = III.` A reference that
+resolves successfully and wrongly, printed inside the source it would be checked
+against.
+"""
+
+[[acts]]
+id = "chappuis-corpus-1500"
+line = "ius-antiquum"
+station_kind = "printed"
+kind = "edition"
+act_class = "edition"
+date = "1500"
+title = "Jean Chappuis assembles the six-part Corpus Iuris Canonici in Paris (1500/1503)"
+printing = "chappuis-1500-paris"
+act_citation = "none-claimed"
+read_from = "not-read"
+effect_established = true
+citation = "Jean Chappuis (ed.), Corpus Iuris Canonici (Paris: Ulrich Gering & Berthold Rembolt, 1500; 2nd rev. ed. 1503); see Friedberg, Corpus Iuris Canonici, pars secunda, prolegomena."
+parents = ["quoniam-nulla-1317"]
+parent_kind = "attributed"
+parent_basis = "Friedberg's prolegomena to Pars Secunda establish that Jean Chappuis's Paris editions of 1500 and 1503 assembled the three papal decretal collections (Liber Extra, Liber Sextus, Clementinae) together with Gratian's Decretum and the two Extravagantes collections into the unified six-part Corpus Iuris Canonici later used by the 1582 Editio Romana."
+distinct_edition_basis = "Distinct foundational printed compilation (Paris 1500, expanded 1503) that systematized the Extravagantes Ioannis XXII into 14 titles and assembled the Extravagantes Communes into 5 books, fixing the canonical table of contents for the Editio Romana of 1582."
+effect = "Fixes the six-collection scope and internal title organization of the Corpus Iuris Canonici (including the 1500/1503 arrangement of the Extravagantes Ioannis XXII and Extravagantes Communes) without papal promulgation of the private additions."
+
+[[acts]]
+id = "cum-pro-munere-1580"
+line = "ius-antiquum"
+station_kind = "promulgated"
+kind = "commission"
+act_class = "commission"
+date = "1580-07-01"
+title = "Gregory XIII commits the whole corpus to the press of the Roman people"
+instrument = "Breve Cum pro munere pastorali"
+authority = "Gregory XIII"
+act_citation = "cited-in-corpus"
+read_from = "ocr-only"
+effect_established = true
+citation = "Gregorius XIII, breve Cum pro munere pastorali, Romae ap. S. Petrum sub annulo Piscatoris, 1 Iulii 1580, subscr. Cae. Glorierius; reprinted in Corpus Iuris Canonici, ed. Friedberg, pars prior, Lipsiae 1879, prolegomena."
+parents = ["quoniam-nulla-1317"]
+parent_kind = "act-states-it"
+parent_basis = """
+This brief recites the collections it is gathering, and the Clementines are
+among them by name: it names the Decretum of Gratian together with the Decretals
+of Gregory IX, the Sext, the Clementines and the Extravagants, commits their
+printing to the officina populi Romani, and forbids anyone else to reprint them
+for ten years under pain of excommunication. An act that names what it gathers
+has drawn its own edge.
+"""
+quotation = """
+GREGORIUS PAPA XIII. AD FUTURUM REI MEMORIAM. Cum pro munere pastorali humeris
+nostris iniuncto id precipue nobis propositum habemus, ut omni ... Datum Romae
+apud S. Petrum sub annulo Piscatoris, die 1. Iulii, M. D. LXXX. Pontificatus
+nostri anno nono. CAE. GLORIERIUS.
+"""
+effect_note = """
+Read in Friedberg's 1879 reprint and NOT in a copy of the 1582 edition itself.
+The text layers of the Internet Archive's three scans of the 1582 Decretum are
+noise -- normalised whole-file searches of one of them for `Emendationem
+decretorum`, `Cum pro munere`, `annulo Piscatoris`, `Buccapadulius`,
+`Glorierius` and `MDLXXXII` return 0 each, and so do searches for the Decretum's
+own opening words. It is a Google scan of heavily glossed folio. Verifying these
+two briefs against the Roman printing needs page images, not text layers.
+"""
+
+[[acts]]
+id = "emendationem-decretorum-1582"
+line = "ius-antiquum"
+station_kind = "promulgated"
+kind = "correction"
+act_class = "edition"
+date = "1582-06-02"
+title = "The corrected Decretum is ordered kept as it stands"
+instrument = "Breve Emendationem decretorum"
+authority = "Gregory XIII"
+act_citation = "cited-in-corpus"
+read_from = "ocr-only"
+effect_established = true
+citation = "Gregorius XIII, breve Emendationem decretorum, Romae ap. S. Petrum sub annulo Piscatoris, 2 Iunii 1582, subscr. Ant. Buccapadulius; reprinted in Corpus Iuris Canonici, ed. Friedberg, pars prior, Lipsiae 1879, prolegomena."
+parents = ["cum-pro-munere-1580"]
+parent_kind = "line-order"
+parent_basis = """
+Two briefs of one Pope about one edition, in this order, and NEITHER NAMES THE
+OTHER in the text Friedberg prints. The 1580 brief commits the corpus to the
+press; this one certifies the corrected Decretum and orders that what has been
+emended and restored be kept most diligently, so that nothing be added, changed
+or diminished.
+"""
+quotation = """
+GREGORIUS PAPA XIII. UNIVERSIS CHRISTIFIDELIBUS PRAESENTES LITERAS INSPECTURIS
+SALUTEM ET APOSTOLICAM BENEDICTIONEM. Emendationem decretorum locorumque a
+Gratiano collectorum ... Iubemus igitur, ut que emendata et reposita sunt, omnia
+quam diligentissime retineantur, ita ut nihil addatur, mutetur aut imminuatur
+... Datum Romae apud sanctum Petrum sub annulo Piscatoris, die secunda Iunii,
+M. D. LXXXII. Pontificatus nostri anno undecimo. ANT. BUCCAPADULIUS.
+"""
+effect = """
+The correctores Romani did not restore the Decretum as Gratian composed it.
+Friedberg says as much of them in terms: their aim was not to restore the text
+as Gratian had made it but as Gratian ought to have made it.
+"""
+effect_note = """
+A DISCREPANCY INSIDE THE SOURCE, and it is Friedberg's and not a scanner's. The
+sentence introducing these two briefs reads `Duobus quae secuntur brevibus a.
+1570 et 1572 constitutum est`, and the two briefs he then prints are subscribed
+1582 and 1580. Three independent transcriptions agree on the sentence -- the
+Munich page transcription and both Internet Archive text layers -- so it is what
+the 1879 volume prints. The dates carried here are the ones in the briefs' own
+subscriptions.
+"""
+
+[[acts]]
+id = "extravagantes-ioannis-xxii-1582"
+line = "ius-antiquum"
+station_kind = "printed"
+kind = "compilation"
+act_class = "edition"
+date = "1582"
+title = "The twenty constitutions of John XXII stand in the corpus on no act of their own"
+printing = "editio-romana-1582-sextus"
+act_citation = "none-claimed"
+read_from = "ocr-only"
+effect_established = false
+citation = "Extravagantes Ioannis XXII, in Corpus Iuris Canonici, ed. Friedberg, pars secunda, Lipsiae 1881; and in the Editio Romana of 1582."
+root_basis = """
+Nothing was found that this collection follows and nothing that promulgates it.
+It is a root because the record starts here for it.
+"""
+distinct_edition_basis = """
+It is a distinct collection and not a rescan of one already carried: it opens
+`CONSTITUTIONES XX. IOANNIS PAPAE XXII.` and runs straight into its own Titulus
+I, with no address and no prooemium, and it is set apart from the Clementines
+above it and from the Extravagantes communes below it in every edition here.
+"""
+effect_note = """
+Friedberg's own account of how these entered the corpus is that Jean Chappuis
+put them in order and that his arrangement was received into the Roman edition
+of the corpus. That is an editor's act and a printer's, not a legislator's, and
+it is why the station claims no instrument.
+"""
+date_note = """
+THE DATE IS THE PRINTING'S AND NOT THE COLLECTION'S, and the difference matters
+enough to say twice. 1582 is the year of the Editio Romana this station stands
+on. It is NOT the year the twenty constitutions were gathered, which these bytes
+do not give. A `printed` station is dated by the book it rests on because that
+is the only date it can honestly carry.
+"""
+
+[[acts]]
+id = "extravagantes-communes-1582"
+line = "ius-antiquum"
+station_kind = "printed"
+kind = "compilation"
+act_class = "edition"
+date = "1582"
+title = "The Extravagants issued after the Sext stand in the corpus on no act of their own"
+printing = "editio-romana-1582-sextus"
+act_citation = "none-claimed"
+read_from = "ocr-only"
+effect_established = false
+citation = "Extravagantes communes, in Corpus Iuris Canonici, ed. Friedberg, pars secunda, Lipsiae 1881; and in the Editio Romana of 1582."
+root_basis = """
+Nothing was found that this collection follows and nothing that promulgates it.
+"""
+distinct_edition_basis = """
+A separate collection with its own heading -- `EXTRAVAGANTES DECRETALES, QUAE A
+DIVERSIS ROMANIS PONTIFICIBUS POST SEXTUM EMANAVERUNT` -- and its own five
+books, standing after the Extravagants of John XXII and gathering decretals of
+several Popes rather than of one.
+"""
+date_note = """
+As above: 1582 is the date of the printing this station stands on, not of the
+collection, which these bytes do not date.
+"""
+
+[[witnesses]]
+id = "friedberg-1879-decretum"
+label = "Corpus Iuris Canonici, ed. Aemilius Friedberg, pars prior: Decretum magistri Gratiani, Lipsiae 1879"
+language = "la"
+printed = "1879"
+attests = "gratianus-decretum-1150"
+attests_kind = "book-states-it"
+attests_basis = "Its title page reads PARS PRIOR / DECRETUM MAGISTRI GRATIANI / LIPSIAE MDCCCLXXIX, and the Decretum begins in it at CONCORDIA DISCORDANTIUM CANONUM, Distinctio Prima."
+read_from = "ocr-only"
+rights = "public-domain"
+rights_basis = "A German publication of 1879, long out of copyright everywhere in view; read through the Internet Archive text layer of item corpusjuriscanon01rich and the Bavarian State Library's digitisation bsb00009126, shelfmark Hbh/Nj 6300-1."
+units_read_note = """
+Gratian's Decretum canons (3,644 numbered chapters across Part I Distinctiones
+1-101, Part II Causae 1-36 including De poenitentia, and Part III De
+consecratione) are ingested in `41-corpus-decretum.toml` from the SCTA TEI-XML
+encoding of Friedberg 1879 Vol. I (CC-BY 4.0, sha256 799d4576df0a), with
+Gratian's opening dicta preserved on their structural divisions.
+"""
+
+[[witnesses]]
+id = "friedberg-1881-decretales"
+label = "Corpus Iuris Canonici, ed. Aemilius Friedberg, pars secunda: Decretalium collectiones, Lipsiae 1881"
+language = "la"
+printed = "1881"
+attests = "rex-pacificus-1234"
+attests_kind = "book-states-it"
+attests_basis = "It prints Rex pacificus at the head of the Decretals of Gregory IX, with Friedberg's dating footnote naming Spoleto and Potthast 9694, and it prints the promulgating bulls of the Sext and of the Clementines in the same way at the head of each."
+read_from = "ocr-only"
+rights = "public-domain"
+rights_basis = "A German publication of 1881. Read in two transcriptions: the Internet Archive text layer of item corpusjuriscanon00richuoft and the Bavarian State Library's page transcriptions of bsb11501303, shelfmark 4 J.can.f. 116 i-2."
+units_read_note = """
+The three promulgating bulls were read in both transcriptions and the Munich one
+is the one quoted, because the Internet Archive layer is measurably worse on
+exactly the sentences that matter: `Quoniam nulla` is unfindable in it, since it
+renders the initial as `Ouoniam` with a letter O, and the dating footnote to Rex
+pacificus comes out as `Kott Septanh ... (5. Sc^t. I234.)`.
+"""
+related_record = """
+THE INTERNET ARCHIVE ITEM NUMBERS ARE INVERTED and a reader will be caught by
+it: `corpusjuriscanon00richuoft` is volume TWO of 1881 and
+`corpusjuriscanon01rich` is volume ONE of 1879. Both were opened at their title
+pages before either was cited.
+"""
+
+[[witnesses]]
+id = "editio-romana-1582-decretum"
+label = "Decretum Gratiani emendatum et notationibus illustratum, una cum glossis, Gregorii XIII Pont. Max. iussu editum, Romae, in Aedibus Populi Romani, MDLXXXII"
+language = "la"
+printed = "1582"
+attests = "emendationem-decretorum-1582"
+attests_kind = "book-states-it"
+attests_basis = "Its title page says the edition was published by order of Gregory XIII at the press of the Roman people in 1582, which is the act this station stands on. The title page is read in Friedberg's transcription of it rather than from the book."
+read_from = "ocr-only"
+rights = "public-domain"
+rights_basis = "A 1582 printing. Digitised copies on the Internet Archive from the Biblioteca Nazionale Centrale di Roma, items bub_gb_9y96LgFXWv8C, bub_gb_x0KFK3xeuXUC and bub_gb_F3wgAkM6cZ8C."
+units_read_note = """
+THE TEXT LAYER OF THIS BOOK IS UNUSABLE AND THAT IS A MEASUREMENT. Normalised
+whole-file searches of one of the three scans for `Humanum genus duobus`,
+`Concordia discordantium`, `Emendationem decretorum`, `Cum pro munere`, `annulo
+Piscatoris`, `Buccapadulius`, `Glorierius` and `MDLXXXII` return 0 each. It is a
+scan of heavily glossed folio and the scanner made noise of it. Everything this
+record says about the 1582 edition is therefore read in Friedberg's 1879
+reprint.
+
+The three Internet Archive items are almost certainly three scans of one
+printing and are counted as ONE witness. They were not collated.
+"""
+
+[[witnesses]]
+id = "editio-romana-1582-sextus"
+label = "Liber sextus Decretalium ... una cum Clementinis et Extravagantibus, Romae, in Aedibus Populi Romani, MDLXXXII"
+language = "la"
+printed = "1582"
+attests = "extravagantes-ioannis-xxii-1582"
+attests_kind = "book-states-it"
+attests_basis = "The volume's own title names the Sext together with the Clementines and the Extravagants, which is what puts the two Extravagantes collections into the corpus and is the only public act either of them stands on."
+read_from = "not-read"
+rights = "public-domain"
+rights_basis = "A 1582 printing. Digitised copies on the Internet Archive from the Biblioteca Nazionale Centrale di Roma, items bub_gb_g0hbC62cFRkC, bub_gb_nxhplkMKD8gC and bub_gb_OcwyfrGHY8UC."
+units_read_note = """
+`read_from = "not-read"` and it means it: the volume's title was read in an
+Internet Archive catalogue record and no page of it was opened. The two printed
+stations that stand on it are the weakest claims in this file, which is what
+their kind is for.
+
+Also of the 1584 reprints from the same press, items bub_gb_ZRefrYl1A-YC,
+bub_gb_APCVsAZPHRwC and bub_gb_Zh9aWFpHgjAC, which are not stations: a reprint
+is not a distinct edition.
+"""
+
+[[witnesses]]
+id = "chappuis-1500-paris"
+label = "Jean Chappuis, Corpus Iuris Canonici (Paris, Ulrich Gering & Berthold Rembolt, 1500; rev. 1503)"
+language = "la"
+printed = "1500"
+attests = "chappuis-corpus-1500"
+attests_kind = "edition"
+attests_basis = "The first printed edition uniting Gratian's Decretum, the Liber Extra, the Liber Sextus, the Clementinae, the Extravagantes Ioannis XXII, and the Extravagantes Communes under Jean Chappuis's editorial arrangement (Paris 1500, revised 1503), establishing the six-part canon later corrected by the Correctores Romani in 1582."
+read_from = "not-read"
+rights = "public-domain"
+rights_basis = "Printed in Paris in 1500/1503; public domain worldwide."
+
+[[witnesses]]
+id = "scta-gratian-tei"
+label = "Scholastic Commentaries and Texts Archive (SCTA), TEI-XML encoding of Gratian's Decretum from Friedberg (1879)"
+language = "la"
+printed = "2017"
+attests = "gratianus-decretum-1150"
+attests_kind = "edition"
+attests_basis = "Structured TEI-XML encoding (321 files covering Part I D. 1-101, Part II C. 1-36 + De poenitentia, and Part III De consecratione) derived from Friedberg 1879 Vol. I, sha256 799d4576df0a."
+read_from = "ocr-only"
+rights = "public-domain"
+rights_basis = "Underlying Latin text is public domain (Friedberg 1879); SCTA TEI-XML encoding published under CC-BY 4.0 (Jeffrey C. Witt / SCTA)."
+
+[[witnesses]]
+id = "bibliotheca-augustana-liber-extra"
+label = "Bibliotheca Augustana digital transcription of Decretalium D. Gregorii Papae IX compilatio (Liber Extra, Friedberg 1881)"
+language = "la"
+printed = "1881"
+attests = "rex-pacificus-1234"
+attests_kind = "edition"
+attests_basis = "Complete five-book Latin transcription of Gregory IX's Decretals (185 titles, 1,970 chapters) derived from Friedberg 1881 Vol. II (sha256 ecfabd7d037f)."
+read_from = "ocr-only"
+rights = "public-domain"
+rights_basis = "Underlying Latin text is public domain (Friedberg 1881); open plain-text edition."
+
+[[divisions]]
+id = "cic-decretum"
+book = "corpus-iuris"
+designation = "Decretum Gratiani"
+title = "Concordia discordantium canonum (Gratian's Decretum)"
+latin_title = "Decretum Magistri Gratiani"
+order = 1
+at = "gratianus-decretum-1150"
+note = "Part I (101 Distinctiones), Part II (36 Causae, incl. De poenitentia at C. 33 q. 3), Part III (De consecratione, 5 Distinctiones)."
+
+[[divisions]]
+id = "cic-decretum-p1"
+within = "cic-decretum"
+book = "corpus-iuris"
+designation = "Pars Prima"
+title = "First Part: 101 Distinctions (sources of law, hierarchy, clergy)"
+latin_title = "Prima Pars: Distinctiones I-CI"
+order = 2
+at = "gratianus-decretum-1150"
+
+[[divisions]]
+id = "cic-decretum-p2"
+within = "cic-decretum"
+book = "corpus-iuris"
+designation = "Pars Secunda"
+title = "Second Part: 36 Cases (C. 1-36, including De poenitentia)"
+latin_title = "Secunda Pars: Causae I-XXXVI"
+order = 3
+at = "gratianus-decretum-1150"
+
+[[divisions]]
+id = "cic-decretum-de-pen"
+within = "cic-decretum-p2"
+book = "corpus-iuris"
+designation = "De poenitentia"
+title = "Treatise on Penance (Causa 33, Question 3, Distinctions 1-7)"
+latin_title = "Tractatus de poenitentia (C. XXXIII, q. III, D. I-VII)"
+order = 33
+at = "gratianus-decretum-1150"
+
+[[divisions]]
+id = "cic-decretum-p3"
+within = "cic-decretum"
+book = "corpus-iuris"
+designation = "Pars Tertia"
+title = "Third Part: De consecratione (5 Distinctions on sacraments and liturgy)"
+latin_title = "Tertia Pars: De consecratione, Distinctiones I-V"
+order = 4
+at = "gratianus-decretum-1150"
+
+[[divisions]]
+id = "cic-extra"
+book = "corpus-iuris"
+designation = "Liber Extra (X)"
+title = "Decretals of Gregory IX (five books)"
+latin_title = "Decretales Gregorii IX (Liber Extra)"
+order = 10
+at = "rex-pacificus-1234"
+note = "Promulgated by Rex pacificus (5 September 1234); cited as X book.title.chapter."
+
+[[divisions]]
+id = "cic-sextus"
+book = "corpus-iuris"
+designation = "Liber Sextus (VI)"
+title = "Sixth Book of Decretals of Boniface VIII"
+latin_title = "Liber Sextus Decretalium Bonifacii VIII"
+order = 20
+at = "sacrosanctae-romanae-ecclesiae-1298"
+note = "Promulgated by Sacrosanctae Romanae Ecclesiae (3 March 1298); cited as VI book.title.chapter."
+
+[[divisions]]
+id = "cic-clementinae"
+book = "corpus-iuris"
+designation = "Clementinae (Clem.)"
+title = "Constitutions of Clement V, promulgated by John XXII"
+latin_title = "Constitutiones Clementis V (Clementinae)"
+order = 30
+at = "quoniam-nulla-1317"
+note = "Promulgated by Quoniam nulla (25 October 1317); cited as Clem. book.title.chapter."
+
+[[divisions]]
+id = "cic-extrav-ioann-xxii"
+book = "corpus-iuris"
+designation = "Extrav. Ioann. XXII"
+title = "Extravagantes of Pope John XXII (14 titles, 20 decretals)"
+latin_title = "Extravagantes Ioannis XXII"
+order = 40
+at = "extravagantes-ioannis-xxii-1582"
+note = "Arranged in 14 titles by Jean Chappuis (1500); printed in the 1582 Editio Romana without formal promulgation."
+
+[[divisions]]
+id = "cic-extrav-comm"
+book = "corpus-iuris"
+designation = "Extrav. comm."
+title = "Extravagantes Communes (five books, 74 decretals)"
+latin_title = "Extravagantes Communes"
+order = 50
+at = "extravagantes-communes-1582"
+note = "Assembled by Jean Chappuis (1500/1503); printed in the 1582 Editio Romana without formal promulgation."
