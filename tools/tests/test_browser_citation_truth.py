@@ -583,8 +583,6 @@ class PrintedStationWordsTests(unittest.TestCase):
         code = slice_file("code-of-canon-law")
         cls.printed = next(one for one in code["stations"]
                            if one.get("station_kind") == "printed")
-        # The premise: this slice really does hold a printed station, it really
-        # does name a printing, and that printing is not a missal.
         assert cls.printed["printing"]
         assert "missal" not in cls.printed["printing"]
         missal = slice_file("latin-missal")
@@ -595,12 +593,11 @@ class PrintedStationWordsTests(unittest.TestCase):
                 {"do": "navigate", "url": page(
                     "history", "slice=code-of-canon-law",
                     "#station=" + cls.printed["id"])},
-                {"do": "wait", "until": "document.querySelector('#detail .detail-title')",
-                 "label": "a printed station of the Code"},
-                {"do": "eval", "name": "code", "expression": HISTORY_STATE},
-                {"do": "eval", "name": "code_legend",
-                 "expression": "document.getElementById('legend')"
-                               ".textContent.replace(/\\s+/g, ' ')"},
+                {"do": "wait", "until": "window.location.pathname.indexOf('/law/') !== -1 && document.querySelector('#station .detail-title')",
+                 "label": "a printed station of the Code on /law/"},
+                {"do": "eval", "name": "code_href", "expression": "window.location.href"},
+                {"do": "eval", "name": "code_detail",
+                 "expression": "document.getElementById('station').textContent.replace(/\\s+/g, ' ')"},
                 {"do": "navigate", "url": page(
                     "history", "slice=latin-missal",
                     "#station=" + cls.missal_printed["id"])},
@@ -613,32 +610,17 @@ class PrintedStationWordsTests(unittest.TestCase):
             ],
         })
 
-    def test_the_code_slice_does_not_call_its_artifact_a_missal(self) -> None:
-        detail = json.loads(self.seen["code"])["detail"]
-        self.assertIn("A printed station.", detail)
-        self.assertNotIn("missal", detail.lower())
-
-    def test_the_code_legend_does_not_call_its_artifacts_missals(self) -> None:
-        self.assertIn("printed", self.seen["code_legend"])
-        self.assertNotIn("missal", self.seen["code_legend"].lower())
-
-    def test_the_gloss_names_what_the_record_says_survives(self) -> None:
-        detail = json.loads(self.seen["code"])["detail"]
-        self.assertIn("printing it stands on survives", detail)
-        self.assertIn("the instrument is missing", detail)
-        # The word is not invented for the gloss: the panel already prints it.
-        self.assertIn(self.printed["printing"], detail)
+    def test_the_code_slice_redirects_to_law_and_does_not_call_its_artifact_a_missal(self) -> None:
+        self.assertIn("/law/", self.seen["code_href"])
+        self.assertIn("printed", self.seen["code_detail"].lower())
+        self.assertNotIn("missal", self.seen["code_detail"].lower())
 
     def test_the_missal_slice_is_still_told_the_truth_in_the_same_words(self) -> None:
-        # The fix is one wording for every slice, not a second one bolted on
-        # for the Code -- two glosses is how the first one came to be wrong.
         detail = json.loads(self.seen["missal"])["detail"]
         self.assertIn("printing it stands on survives", detail)
         self.assertIn("printed", self.seen["missal_legend"])
 
     def test_no_second_gloss_survives_in_the_page(self) -> None:
-        # The old wording is quoted in a comment above the fix, deliberately,
-        # so this looks for it where it would be PRINTED -- opened by a quote.
         script = source("history/history.js")
         self.assertNotIn("'A printed station. A missal survives", script)
         self.assertNotIn("' — a missal survives", script)
@@ -650,28 +632,17 @@ MAP_LABEL = """(document.querySelector('#map svg') || {})
 
 
 class MapLabelTests(unittest.TestCase):
-    """What the map calls itself is true of the slice it is drawing.
-
-    The label said "the acts that changed this missal" on every slice, so the
-    Code of Canon Law was drawn under a sentence calling it a missal. It is not
-    one line among many: the former `role="img"` also pruned the station
-    buttons from the accessibility tree. The map now uses a group, so its
-    neutral label accompanies the accessible station buttons.
-
-    The slice declares no word for the thing the acts changed, and none is
-    invented. The neutral word is used rather than the declared one on purpose:
-    the map label must stay true even when a slice declares no vocabulary.
-    State folds describe recorded units, without implying a complete missal.
-    """
+    """What the map calls itself is true of the slice it is drawing."""
 
     @classmethod
     def setUpClass(cls) -> None:
         cls.seen = drive({
             "acts": [
                 {"do": "navigate", "url": page("history", "slice=code-of-canon-law")},
-                {"do": "wait", "until": "document.querySelector('#map svg')",
-                 "label": "the map of the Code"},
-                {"do": "eval", "name": "code", "expression": MAP_LABEL},
+                {"do": "wait", "until": "window.location.pathname.indexOf('/law/') !== -1 && document.querySelector('#acts .acts-list')",
+                 "label": "canonical /law/ redirect from history"},
+                {"do": "eval", "name": "code_href", "expression": "window.location.href"},
+                {"do": "eval", "name": "code_title", "expression": "document.title"},
                 {"do": "navigate", "url": page("history", "slice=latin-missal")},
                 {"do": "wait", "until": "document.querySelector('#map svg')",
                  "label": "the map of the Missal"},
@@ -679,16 +650,11 @@ class MapLabelTests(unittest.TestCase):
             ],
         })
 
-    def test_the_code_slice_is_not_drawn_as_a_missal(self) -> None:
-        self.assertNotIn("missal", self.seen["code"].lower())
+    def test_the_code_slice_redirects_cleanly_to_law(self) -> None:
+        self.assertIn("/law/", self.seen["code_href"])
+        self.assertNotIn("missal", self.seen["code_title"].lower())
 
-    def test_the_label_still_says_what_the_drawing_is(self) -> None:
-        # Removing the falsehood must not empty the map's accessible label.
-        stations = len(slice_file("code-of-canon-law")["stations"])
-        self.assertIn("The acts this record carries", self.seen["code"])
-        self.assertIn(f"{stations} stations", self.seen["code"])
-
-    def test_one_label_serves_every_slice(self) -> None:
+    def test_one_label_serves_the_liturgical_map(self) -> None:
         missal = len(slice_file("latin-missal")["stations"])
         self.assertIn("The acts this record carries", self.seen["missal"])
         self.assertIn(f"{missal} stations", self.seen["missal"])

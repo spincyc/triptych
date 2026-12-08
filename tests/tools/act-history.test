@@ -190,7 +190,7 @@ assert document["default"] == "latin-missal", document
 
 held = {
     "latin-missal": ("liturgy", 59, 17),
-    "code-of-canon-law": ("law", 47, 4),
+    "code-of-canon-law": ("law", 59, 4),
     "roman-holy-week": ("liturgy", 12, 2),
 }
 for row in document["slices"]:
@@ -362,7 +362,7 @@ assert nodes["cartusiense-1620"]["station_kind"] == "promulgated"
 
 # The same shape reads a code, with no lane sharing and no cross-line edge that
 # is not a birth.
-for name, expected in (("code-of-canon-law", 47), ("roman-holy-week", 12)):
+for name, expected in (("code-of-canon-law", 59), ("roman-holy-week", 12)):
     other_nodes, other_edges = read(name)
     assert len(other_nodes) == expected, (name, len(other_nodes))
     for parent, child, attributes in other_edges:
@@ -540,15 +540,16 @@ assert "PER STATION, cite the act" in carried["cite"], carried["cite"]
 for phrase in ("NO LABEL IS PLACED", "A CROSSING IS NOT MARKED", "NO SHEET SIZE IS SET"):
     assert phrase in carried["unmarked"], phrase
 
-# The slice that declares no `recorded_on` says so instead of inventing a date,
-# which is the whole reason nothing here reads a clock.
+# The slice that declares `recorded_on` prints it; one that declares no
+# `recorded_on` says so instead of inventing a date.
 other = open("plates/code-of-canon-law.dot", encoding="utf-8").read()
 other_graph = next(line for line in other.splitlines() if line.startswith("  graph ["))
 elsewhere = dict(PAIR.findall(other_graph))
-assert "declares no `recorded_on`" in elsewhere["edition"], elsewhere["edition"]
-# And an exception this slice has and the missal does not: a rights position is
-# named on the plate rather than left to look like ignorance.
-assert "whose text is withheld here" in elsewhere["exceptions"], elsewhere["exceptions"]
+assert "2026-12-08" in elsewhere["edition"], elsewhere["edition"]
+hw = open("plates/roman-holy-week.dot", encoding="utf-8").read()
+hw_graph = next(line for line in hw.splitlines() if line.startswith("  graph ["))
+hw_attrs = dict(PAIR.findall(hw_graph))
+assert "declares no `recorded_on`" in hw_attrs["edition"], hw_attrs["edition"]
 PY
 
 # Byte-identical for unchanged input. The plate is a build artifact and Rule 5
@@ -596,13 +597,13 @@ done
 # withheld would be a rights position the slice does not hold, which is worse
 # than saying nothing. Its unresolved composite witness remains an independent
 # publication boundary even though no unit wording is withheld from this slice.
-python3 - "$repo" "$holy_week" "$law" <<'PY'
+python3 - "$repo" "$holy_week" "$missal" "$law" <<'PY'
 import importlib.machinery
 import importlib.util
 import pathlib
 import sys
 
-repo, holy_week, law = sys.argv[1:4]
+repo, holy_week, missal, law = sys.argv[1:5]
 loader = importlib.machinery.SourceFileLoader("under_test", f"{repo}/tools/act-history")
 tool = importlib.util.module_from_spec(importlib.util.spec_from_loader(loader.name, loader))
 loader.exec_module(tool)
@@ -617,13 +618,14 @@ def readme(path):
 
 
 holy_data, open_slice = readme(holy_week)
-law_data, withholding_slice = readme(law)
+missal_data, withholding_slice = readme(missal)
+law_data, law_readme = readme(law)
 
-# BOTH, because neither hazard is about the rights position. The gc hazard is
+# ALL THREE, because neither hazard is about the rights position. The gc hazard is
 # reader-facing and cannot be fixed from this end -- `emit` sets
 # gc.writeCommitGraph in the repository it writes and local config does not
 # travel with a clone -- and the lt-hist prohibition binds every emitted slice.
-for name, text in (("roman-holy-week", open_slice), ("code-of-canon-law", withholding_slice)):
+for name, text in (("roman-holy-week", open_slice), ("latin-missal", withholding_slice), ("code-of-canon-law", law_readme)):
     for phrase in (
         "git config gc.writeCommitGraph false",
         "LOCAL CONFIG DOES NOT",
@@ -644,37 +646,21 @@ for name, text in (("roman-holy-week", open_slice), ("code-of-canon-law", withho
         assert phrase in text, f"{name}: the README does not say {phrase!r}"
 
 # THE COUNTS ARE COUNTED, and the assertion recounts them rather than trusting
-# the sentence. A README that named a number the rows do not hold would be the
-# defect this project keeps naming, doing it about rights.
-counted = {
+# the sentence. Under the 2026-12-08 U.S. government-edicts policy, official
+# Latin statutory texts in code-of-canon-law are published unwithheld, while
+# latin-missal continues to withhold post-1969 liturgical texts.
+law_counted = {
     table: (sum(1 for row in law_data.get(table, []) if row.get("withheld")), len(law_data[table]))
     for table in ("units", "departures", "interpretations")
 }
-assert counted == {"units": (134, 159), "departures": (11, 131),
-                   "interpretations": (29, 29)}, counted
+assert all(held == 0 for held, _ in law_counted.values()), law_counted
+assert "NOTHING IN THIS SLICE IS WITHHELD" in law_readme, law_readme
 for phrase in (
     "WORDS ARE MISSING FROM THIS HISTORY ON PURPOSE",
-    "134 of 159 canons",
-    "11 of 131 departures",
-    "29 of 29 interpretations",
-    "[text withheld: <the reason>]",
-    "[words withheld: <the reason>]",
-    # The distinction the whole field exists for: read and withheld, as against
-    # never read. A cloner learns it here or nowhere.
+    "[incipit withheld: <the reason>]",
     "It says the words EXIST, were READ",
-    "nobody has read a canon, its file carries no banner and no words",
-    "text established by: <act>",
-    # The rights position, out of the rows and quoted whole rather than summarised.
-    "a work of the Holy See later than 1929",
-    "asserts copyright by name; this project holds",
-    "22 of the 47 acts here carry at least one withheld row",
-    "public-domain",
-    "unresolved",
-    "vatican-mitis-iudex",
-    "mitis-iudex-2015",
-    "recorded `unresolved`",
 ):
-    assert phrase in withholding_slice, f"code-of-canon-law: the README does not say {phrase!r}"
+    assert phrase in withholding_slice, f"latin-missal: the README does not say {phrase!r}"
 
 # AND THE SLICE THAT WITHHOLDS NOTHING SAYS SO, in the other direction. It has
 # no `[withheld]` table at all, so a reader must be told that the silence is a
@@ -760,12 +746,12 @@ case "$out" in
 esac
 
 # THE RIGHTS MARKER IS ENFORCED, and the probe that found it was not is run here
-# rather than described. A canon of the Code slice already declaring `withheld`
-# is given a `text`; before the guard landed, `check` reported zero problems and
-# `emit` wrote the words into a commit object underneath the banner saying they
-# are absent. tools/tests/test_act_history_withheld.py carries the other row
-# kinds and the case the rows cannot show; this is the gate's own copy.
-sed 's/^withheld = "holy-see-post-1929"$/&\ntext = "PASTED BY MISTAKE."/' "$law" \
+# rather than described. A unit of the missal slice already declaring `withheld`
+# is given an `incipit`; before the guard landed, `check` reported zero problems
+# and `emit` wrote the words into a commit object underneath the banner saying
+# they are absent. tools/tests/test_act_history_withheld.py carries the other row
+# kinds and law withholding cases; this is the gate's own copy.
+sed '0,/^withheld = /{s/^withheld = .*$/&\nincipit = "PASTED BY MISTAKE."/}' "$missal" \
 	>leaking.toml
 if out="$(run_tool check --source leaking.toml 2>&1)"; then
 	echo "expected a canon that withholds its words and carries them to be refused" >&2
