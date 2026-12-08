@@ -4130,6 +4130,9 @@ SHARED_CACHES = frozenset((
     "_missal_designators._parsed",
     "_proper_chronology._calendar_document", "_proper_chronology._short_book_names",
     "_proper_chronology._tokens",
+    # orientation-v4's book names, derived from the canon alone; the page's own
+    # `_book_short_names` reads them, so warming that fills this too.
+    "_proper_chronology.reader_book_names",
     "_proper_chronology_page._bible_titles", "_proper_chronology_page._book_short_names",
     "_proper_chronology_page._source_records",
     "_psalms._concordance", "_psalms.witness_merges",
@@ -4184,6 +4187,7 @@ def share_parent_state() -> None:
         lambda: _proper_chronology._calendar_document(ROOT),
         _proper_chronology._tokens,
         _proper_chronology._short_book_names,
+        _proper_chronology.reader_book_names,
         _psalms._concordance,
         _psalms.witness_merges,
         _deuterocanon._rows,
