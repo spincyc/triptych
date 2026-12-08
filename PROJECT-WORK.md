@@ -28,10 +28,11 @@ Planned implementation:
 - Shared generator `scripts/_calendar_ics.py` and registered CLI
   `tools/calendar-ics` composing `tools/calendar-days` and
   `src/web/browser/liturgy/assembly-model.js` without duplicating calendar
-  arithmetic or rubrical precedence, emitting RFC 5545 CRLF yearly (`2026`–`2036`)
-  and combined multi-year (`2026`–`2036`, covering the current year plus the next
-  ten full years) `.ics` feeds for `roman-1962` and explicit `postconciliar`
-  territorial profiles (`universal` and `sunday-transfers`).
+  arithmetic or rubrical precedence, emitting RFC 5545 CRLF yearly 12-month
+  (`2026`–`2036`, covering the current year plus the next ten full years, each
+  under 1 MB with live-subscription refresh headers) `.ics` feeds for
+  `roman-1962` and explicit `postconciliar` territorial profiles (`universal`
+  and `sunday-transfers`).
 - Deterministic site integration in `tools/public-alpha` serving `.ics` feeds
   under `liturgy/calendars/` and a reader-facing calendar download page linked
   from `README.md`, `library/liturgy.md`, `library/traditional-latin-mass.md`,

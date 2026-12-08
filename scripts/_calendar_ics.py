@@ -1548,6 +1548,7 @@ def render_ics_bytes(
     profile: CalendarProfile,
     span_label: str,
     events: list[dict[str, Any]],
+    source_url: str | None = None,
 ) -> bytes:
     """Serialize events into strict RFC 5545 UTF-8 bytes with CRLF line endings."""
     calname = f"{meta['edition']} — {profile.calname_suffix} ({span_label})"
@@ -1558,9 +1559,13 @@ def render_ics_bytes(
         f"PRODID:-//{SITE_NAME}//Liturgical Calendar//EN",
         "CALSCALE:GREGORIAN",
         "METHOD:PUBLISH",
+        "REFRESH-INTERVAL;VALUE=DURATION:P1D",
+        "X-PUBLISHED-TTL:PT24H",
         f"X-WR-CALNAME:{escape_ical_text(calname)}",
         f"X-WR-CALDESC:{escape_ical_text(caldesc)}",
     ]
+    if source_url:
+        lines.append(f"URL:{source_url}")
 
     for ev in events:
         start_d = date.fromisoformat(ev["date"])
@@ -1588,10 +1593,9 @@ def site_calendar_routes(
     first_year: int = DEFAULT_FIRST_YEAR,
     last_year: int = DEFAULT_LAST_YEAR,
 ) -> list[str]:
-    """Return every .ics relative route published under liturgy/calendars/."""
+    """Return every yearly 12-month .ics relative route published under liturgy/calendars/."""
     routes: list[str] = []
     for prof in PUBLISHED_PROFILES:
-        routes.append(f"liturgy/calendars/{prof.id}-{first_year}-{last_year}.ics")
         for y in range(first_year, last_year + 1):
             routes.append(f"liturgy/calendars/{prof.id}-{y}.ics")
     return routes
@@ -1603,31 +1607,10 @@ def build_site_calendar_payloads(
     first_year: int = DEFAULT_FIRST_YEAR,
     last_year: int = DEFAULT_LAST_YEAR,
 ) -> dict[str, dict[str, Any]]:
-    """Build every published .ics payload (bytes + summary metadata) deterministically."""
+    """Build every published yearly 12-month .ics payload deterministically."""
     payloads: dict[str, dict[str, Any]] = {}
     for prof in PUBLISHED_PROFILES:
         meta, by_year = resolve_span_events(prof, first_year, last_year, repo_root=repo_root)
-        combined_events: list[dict[str, Any]] = []
-        for y in range(first_year, last_year + 1):
-            combined_events.extend(by_year[y])
-        combined_route = f"liturgy/calendars/{prof.id}-{first_year}-{last_year}.ics"
-        combined_bytes = render_ics_bytes(
-            meta=meta,
-            profile=prof,
-            span_label=f"{first_year}–{last_year}",
-            events=combined_events,
-        )
-        payloads[combined_route] = {
-            "profile": prof.id,
-            "calendar": prof.calendar,
-            "edition": meta["edition"],
-            "span": f"{first_year}–{last_year}",
-            "kind": "multi-year",
-            "events": len(combined_events),
-            "bytes": combined_bytes,
-            "sha256": hashlib.sha256(combined_bytes).hexdigest(),
-        }
-
         for y in range(first_year, last_year + 1):
             y_events = by_year[y]
             y_route = f"liturgy/calendars/{prof.id}-{y}.ics"
@@ -1636,6 +1619,7 @@ def build_site_calendar_payloads(
                 profile=prof,
                 span_label=str(y),
                 events=y_events,
+                source_url=f"{SITE_ORIGIN}/{y_route}",
             )
             payloads[y_route] = {
                 "profile": prof.id,

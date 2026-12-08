@@ -72,14 +72,14 @@ EXAMPLES = {
             "tools/calendar-ics generate --profile roman-1962 --first 2027 --last 2027 --out .scratch/example-ics --plain",
             (
                 "wrote 1 .ics files (2027-2027):",
-                "  roman-1962-2027.ics\t494 events\t974040 bytes",
+                "  roman-1962-2027.ics\t494 events\t974162 bytes",
             ),
             "writes RFC 5545 CRLF .ics files into an untracked directory",
         ),
         Example(
             "tools/calendar-ics generate --profile postconciliar-universal --first 2027 --last 2027 --out .scratch/example-ics --json",
             (
-                "{\"files\":[{\"bytes\":845253,\"events\":462,\"file\":\"postconciliar-universal-2027.ics\",\"profile\":\"postconciliar-universal\",\"span\":\"2027\"}],\"files_written\":1,\"first\":2027,\"last\":2027,\"status\":\"ok\",\"v\":1}",
+                "{\"files\":[{\"bytes\":845388,\"events\":462,\"file\":\"postconciliar-universal-2027.ics\",\"profile\":\"postconciliar-universal\",\"span\":\"2027\"}],\"files_written\":1,\"first\":2027,\"last\":2027,\"status\":\"ok\",\"v\":1}",
             ),
         ),
     ),
@@ -231,7 +231,14 @@ def handle_generate(arguments: argparse.Namespace) -> dict:
         meta, by_year = ics.resolve_span_events(prof, first, last, repo_root=ROOT)
         for y in range(first, last + 1):
             y_events = by_year[y]
-            data = ics.render_ics_bytes(meta=meta, profile=prof, span_label=str(y), events=y_events)
+            y_url = (
+                f"{ics.SITE_ORIGIN}/liturgy/calendars/{prof.id}-{y}.ics"
+                if prof.id in ics.PROFILES_BY_ID
+                else None
+            )
+            data = ics.render_ics_bytes(
+                meta=meta, profile=prof, span_label=str(y), events=y_events, source_url=y_url
+            )
             dest = out_dir / f"{prof.id}-{y}.ics"
             _refuse_symlink_tree(out_dir, dest)
             dest.write_bytes(data)

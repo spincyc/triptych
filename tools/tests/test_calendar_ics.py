@@ -265,7 +265,11 @@ class CalendarDerivationAndIcsTests(unittest.TestCase):
         self.assertIn("Sacred Heart", self._events_on(self.pc_univ_years, "2033-06-24")[0]["summary"])
 
     def test_rfc5545_serialization_determinism_and_yearly_size_under_1mb(self) -> None:
-        # S12: verify every single-year .ics file stays under Google Calendar's 1 MB import limit
+        # Verify published site routes are strictly 33 individual 12-month calendars (11 years x 3 profiles)
+        routes = ics.site_calendar_routes()
+        self.assertEqual(len(routes), 33)
+        self.assertTrue(all(r.endswith(".ics") and "-2026-2036" not in r for r in routes))
+        # S12: verify every single-year .ics file stays under Google Calendar's 1 MB limit and carries live refresh headers
         for prof_id, meta, years in (
             ("roman-1962", self.r62_meta, self.r62_years),
             ("postconciliar-universal", self.pc_univ_meta, self.pc_univ_years),
@@ -273,14 +277,22 @@ class CalendarDerivationAndIcsTests(unittest.TestCase):
         ):
             prof = ics.PROFILES_BY_ID[prof_id]
             for y in range(2026, 2037):
-                raw = ics.render_ics_bytes(meta=meta, profile=prof, span_label=str(y), events=years[y])
+                src_url = f"{ics.SITE_ORIGIN}/liturgy/calendars/{prof_id}-{y}.ics"
+                raw = ics.render_ics_bytes(
+                    meta=meta, profile=prof, span_label=str(y), events=years[y], source_url=src_url
+                )
                 self.assertLess(len(raw), 1_000_000, f"{prof_id}-{y}.ics exceeds 1 MB ({len(raw)} bytes)")
                 if y == 2027 and prof_id == "roman-1962":
-                    raw2 = ics.render_ics_bytes(meta=meta, profile=prof, span_label=str(y), events=years[y])
+                    raw2 = ics.render_ics_bytes(
+                        meta=meta, profile=prof, span_label=str(y), events=years[y], source_url=src_url
+                    )
                     self.assertEqual(raw, raw2)
                     unfolded = _unfold_ics(raw)
                     self.assertEqual(unfolded[0], "BEGIN:VCALENDAR")
                     self.assertEqual(unfolded[-1], "END:VCALENDAR")
+                    self.assertIn("REFRESH-INTERVAL;VALUE=DURATION:P1D", unfolded)
+                    self.assertIn("X-PUBLISHED-TTL:PT24H", unfolded)
+                    self.assertIn(f"URL:{src_url}", unfolded)
                     uids = [line[4:] for line in unfolded if line.startswith("UID:")]
                     self.assertEqual(len(uids), len(years[y]))
                     self.assertEqual(len(uids), len(set(uids)), "duplicate UIDs in ICS")
