@@ -6576,6 +6576,7 @@ BROWSER_PAGE_PRELOADS: dict[str, tuple[str, ...]] = {
     ),
     "law/index.html": (
         "browse/structure/act-history/code-of-canon-law.json",
+        "browse/structure/act-history/code-of-canon-law/units.json",
     ),
     "scripture/index.html": (
         "browse/bibles.json",
