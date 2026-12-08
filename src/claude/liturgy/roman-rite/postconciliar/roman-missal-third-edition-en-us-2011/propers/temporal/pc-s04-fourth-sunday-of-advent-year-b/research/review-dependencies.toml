@@ -24,6 +24,20 @@
 # - The remaining paths are the Clementine canon data and the verse texts the
 #   chronology computation opens. The Douay directory is also where research
 #   read its study-text boundaries.
+#
+# Checked on 2026-12-08 by the research stage (iteration 0) of the revision run
+# 03c1de71eac2736a: no path added or removed. The sources that stage read are
+# reached through their bindings in research/source-bindings.toml; Bede's
+# homilies in PL 94, read and not yet held, await source registration.
+#
+# Source registration of the same run (2026-12-08) registered Bede's homilies
+# in PL 94 and bound them (binding 123), so they too are reached through their
+# binding. No path added or removed.
+#
+# Checked on 2026-12-08 by the research stage (iteration 1) of the same run:
+# no path added or removed. It read the author-standing registry and the
+# chronology orientation corpus, both listed, and reread Rupert, Chrysostom on
+# Romans and Aquinas on Romans through their bindings.
 paths = [
   "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s04-fourth-sunday-of-advent",
   "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry",

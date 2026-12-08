@@ -17,6 +17,25 @@ document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-20
 # 45:8), Theodoret and Origen bindings, and the Schuster loci. No binding was
 # added or removed and no source_id changed.
 #
+# Revised on 2026-12-08 by the research stage (iteration 0) of the revision run
+# 03c1de71eac2736a (proper-study v21). Changed contexts: Thomas Aquinas, Parma
+# XIV (no longer tagged to Reading 2, RES-014); Jerome on Isaiah 7:14 (his two
+# readings of vocabis in his order, RES-013); Rupert, De div. off. III.6, and
+# Bernard, Missus est 4.8 (what each says of the hearer). Loci keys were added,
+# in each work's locus form, to the Gueranger, De civitate Dei, Super Romanos,
+# Lapide on Romans, Ambrose II.1-13 and Bede on Luke bindings, whose loci had
+# been carried only in notes; the Enarrationes binding keeps its loci in notes
+# because its sermon divisions have no form in that work's locus pattern. New
+# bindings for the sources this stage read are added at the end of the file.
+# Every changed binding has a new digest for source registration to re-pin.
+#
+# Revised on 2026-12-08 by the source-registration stage (iteration 0) of the
+# same revision run. It registered Bede's homilies in Migne's Patrologia Latina
+# 94, which the research stage read and the library did not hold, and the
+# Advent-wreath state of 2026-12-08 that context resolution read, and bound
+# both at the end of the file. The context of the catalog-only Athanasius lead
+# now says that the revision read that source and bound it as reception.
+#
 # The four states research and context resolution read and the library did not
 # then hold (the Nova Vulgata states of 2 Samuel and Romans, the Catholic
 # Culture Advent-wreath page and Cassiodorus on Psalm 88 from monumenta.ch)
@@ -274,6 +293,7 @@ notes = "Cited in this leaf as: Dominica I Adventus, commemoration of Mary, Post
 
 [[bindings]]
 source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1870-volume-1.ia-djvu-text-45b59caa"
+loci = ["vol-i-p-227", "vol-i-p-228", "vol-i-p-229", "vol-i-p-230", "vol-i-p-243", "vol-i-p-244", "vol-i-p-245", "vol-i-p-246", "vol-i-p-247", "vol-i-p-248", "vol-i-p-249", "vol-i-p-250", "vol-i-p-251"]
 role = "reception"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:1d8034d8c49335cfa0b95c6473da3bab76378c97bf83cf22648ab1410635864c"
@@ -294,7 +314,7 @@ loci = ["III.6, PL 170 cols. 63-64"]
 role = "reception"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:7ec56124e31762f147f8aed197516894e92dc2d5ec7de99bcc91a9f11d1a98d3"
-context = "Ember Wednesday Mass: Rorate as the angel's word descending into the believing Virgin like rain on the fleece; the clouds the prophets; the earth opened by Ecce ancilla Domini. Also searched for Ecce virgo concipiet: one other hit (genealogy), not on this Mass."
+context = "Ember Wednesday Mass: Rorate as the angel's word descending into the believing Virgin like rain on the fleece; the clouds the prophets; the earth opened by Ecce ancilla Domini; the prophets as clouds rain Christ and his faithful in terra cordis nostri, which supports, without carrying, Reading 3's moral sense. Also searched for Ecce virgo concipiet: one other hit (genealogy), not on this Mass."
 
 [[bindings]]
 source_id = "artifact.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.ia-djvu-ocr-b9b266dd"
@@ -322,6 +342,7 @@ context = "Psalm 89 of Christ under David's name; the iniquity clause of 2 Sam 7
 
 [[bindings]]
 source_id = "artifact.augustine.de-civitate-dei.dods-1871.pg45305-body-lf"
+loci = ["17.10-12"]
 role = "reception"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:6bd16ca34656e4a17b7967a6b8ce070ebb4fdffa9b8c855088ab3e08e30bf996"
@@ -423,7 +444,7 @@ loci = ["4.8"]
 role = "reception"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:b4b499eacad26d523f5ce53a34348b58b970005de1b553d1e3e9206b6f727c8f"
-context = "The world waits on her answer; Responde verbum et suscipe Verbum (Reading 2)."
+context = "The world waits on her answer; Responde verbum et suscipe Verbum (Reading 2). Addressed to Mary (O Domina; Aperi, Virgo beata, cor fidei, labia confessioni, viscera Creatori); Exspectamus et nos places the hearers among those who wait. He does not apply her answer or her opening to them here."
 notes = "Cited in this leaf as: Missus est 4.8."
 
 [[bindings]]
@@ -464,6 +485,7 @@ notes = "Cited in this leaf as: after 14:23 (PG 82, 208A-B)."
 
 [[bindings]]
 source_id = "artifact.thomas-aquinas.super-romanos.2026-11-22-corpus-thomisticum.chapters-12-16-1c3db878"
+loci = ["16.l2"]
 role = "reception"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:45760102c36687e07084712fb8d9f29daf6e5f10f078af15c4bc4f123374a57d"
@@ -472,6 +494,7 @@ notes = "Loci: cap. 16 l. 2."
 
 [[bindings]]
 source_id = "artifact.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.ia-djvu-text-197365b2"
+loci = ["Rom.16.25-27"]
 role = "reception"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:aa41c60535fe74b07ae88130bf2c70aba39ae301cac11cc10b42d19bc717db58"
@@ -484,7 +507,7 @@ loci = ["Book III, Isaiah 7:14"]
 role = "reception"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:bedb2b8e72a1fb7f26dec4649bcaf4d9da794ec22dd229b0acf9c5adc414f557"
-context = "Alma a hidden virgin; no sign if a young woman; the house of David addressed; vocabit; not Hezekiah (Reading 3)."
+context = "Alma a hidden virgin; no sign if a young woman; on vocabis, first the house of David names him (o domus David, nunc a te appelletur Emmanuel), then the Hebrew verb may also be read vocabit, the Virgin naming him; not Hezekiah (Reading 3)."
 notes = "Cited in this leaf as: In Isaiam III, on 7:14."
 
 [[bindings]]
@@ -502,7 +525,7 @@ loci = ["In Isaiam 7 (OCR lines 73125-73560)", "In Isaiam 45 (OCR lines 85987-86
 role = "reception"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:31b59669c8b760c4cdad3cd9e682a73e60b6f9f94fda17edb12e01095c3ae5cc"
-context = "Isa 7:14: no sign if a young woman; Hezekiah excluded; a sign from below and above (Ps 84). Isa 45:8: literally Cyrus; then heaven the Trinity, cloud the angel, prophets (Rom 1:2) and the just, earth the Virgin opened in affection, mind and womb, said of her alone; the fruit is justice, which he fulfilled in work, taught in word and gave as a gift (1 Cor 1:30) (Reading 3; Reading 2)."
+context = "Isa 7:14: no sign if a young woman; Hezekiah excluded; a sign from below and above (Ps 84). Isa 45:8: literally Cyrus; then heaven the Trinity, cloud the angel, prophets (Rom 1:2) and the just, earth the Virgin opened in affection, mind and womb, said of her alone; the fruit is justice, which he fulfilled in work, taught in word and gave as a gift (1 Cor 1:30) (Reading 3)."
 
 [[bindings]]
 source_id = "passage.irenaeus.adversus-haereses.2026-10-13-anf-ccel.3.21.4"
@@ -577,6 +600,7 @@ notes = "Cited in this leaf as: II.18."
 
 [[bindings]]
 source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.wikisource-liber-ii-4084596e"
+loci = ["2.1", "2.2", "2.3", "2.4", "2.5", "2.6", "2.7", "2.8", "2.9", "2.10", "2.11", "2.12", "2.13"]
 role = "reception"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:3847ea12c5eedcafb3dc33024c78f997d518de28e1a0f88b547de5e54777886e"
@@ -603,6 +627,7 @@ notes = "Cited in this leaf as: Luke 1:38, Ambrose."
 
 [[bindings]]
 source_id = "artifact.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.wikisource-in-lucam-116db0ca"
+loci = ["Lc.1.26", "Lc.1.27", "Lc.1.28", "Lc.1.29", "Lc.1.30", "Lc.1.31", "Lc.1.32", "Lc.1.33", "Lc.1.34", "Lc.1.35", "Lc.1.36", "Lc.1.37", "Lc.1.38"]
 role = "reception"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:a8214a57556d9412ed34e019cedb24cfaeaa8a7160276453c7b23875c0214805"
@@ -950,7 +975,7 @@ source_id = "artifact.athanasius-of-alexandria.expositiones-in-psalmos.migne-pg-
 loci = ["Psalm 88"]
 role = "lead"
 states = ["cataloged"]
-context = "OCR not present in this checkout; not read."
+context = "Catalog-only lead of the first run (2026-12-07): the OCR was not present in this checkout and was not read then. The revision of 2026-12-08 fetched it, matched its hash and read it; that use is bound as reception below, and this lead row binds no reading."
 
 [[bindings]]
 source_id = "artifact.thomas-aquinas.expositio-super-isaiam-ad-litteram.latin-corpusthomisticum-chapters-40-49-2026-10-13.aquinas-isaiah40-e257c197"
@@ -1002,3 +1027,142 @@ role = "reception"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:32e5e4876942cd7f169a46be0f9e40b1dbaa8c9ff23cf9a57fb745401500fed3"
 context = "Cassiodorus on Psalm 88 in Latin. Research read the host's apparatus delivery, fetched 2026-12-07; this tracked derivative carries its Latin sectio for sectio, and source registration reread sectiones 6-10, 31-34 and 43-45 in it. His psalter reads Misericordias tuas, Domine (88.6); electis are those who believe (88.8); the promise of the seat pertains wholly to the Saviour, the seat made in the saints' hearts (88.9); on the lament (88.43) two readings, preferring (sive magis) the one he credits to Augustine, the praise the Saviour's and the lament David's own (Reading 1)."
+
+# Added on 2026-12-08 by the research stage (iteration 0) of the revision run
+# 03c1de71eac2736a, for held sources this stage read. Bede's homily on Luke
+# 1:26-38 (Migne PL 94) is not held and is not bound here; research/scope.md
+# section 11 hands it to source registration. (Source registration has since
+# registered it and bound it at the end of this file.)
+
+[[bindings]]
+source_id = "artifact.peter-chrysologus.sermones.1894-garnier-migne-pl-52.ia-djvu-ocr-098e5136"
+loci = ["140", "141", "142", "143", "144"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:cf3fe93db1088721e4a0f1b975f3eb4e23db8d5a474062927077878c1fdab2f3"
+context = "Sermons on Luke 1:26-38, PL 52 cols. 575-588 (OCR lines 44588-45630). Sermo 142 on v. 34: Mary and Zechariah both asked, and God judged the hearts, not the words; she believed against nature and asked the order of the whole; on v. 38, quae credit verbo, merito concipit Verbum. Sermones 141 and 143 to the hearer: conceptum Virginis noli discutere, sed crede; curiositas humana torpescat; the gentle obey, the ungentle sift what is commanded. Sermo 143: the heavenly rain on the virginal fleece (Ps 71:6). Sermo 144 on vv. 32-33: he reigns for us. Carrier with Bede's homily of Reading 2's application to the hearer; analogue for Reading 3's fleece."
+
+[[bindings]]
+source_id = "artifact.athanasius-of-alexandria.expositiones-in-psalmos.migne-pg-27-paris.ia-djvu-ocr-969a381f"
+loci = ["Psalm 88, hypothesis and vv. 2-5 (OCR lines 29747-29800)", "Psalm 88:27 (OCR lines 30183-30190)"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:9279ccbfb0fa0acf382af6fa5ac592e89a63317cf9f7c0ba7221b5f2982d2c31"
+context = "Fetched 2026-12-08 from the registered source_url; SHA-256 and size match the registered remote artifact. Greek read. The psalm foretells Christ's birth from David's seed, his kingdom and his saving passion; titled of understanding because a spiritual mind is needed for his mysteries; the oath to David (v. 4) is the oracle of 2 Sam 7:12-14, which he quotes; on v. 27 the incarnate Son calls the Father his God (John 20:17). Carrier, Reading 1."
+
+[[bindings]]
+source_id = "artifact.augustine.quaestiones-euangeliorum.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-latin-text"
+loci = ["II.1"]
+role = "analogue"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:09a10c393684ed493bbf5201cc5e886d0b259ae88f5aa8ea6343618f43ce6a8b"
+context = "Book II, q. 1, on Luke 1:13 and 20: Zechariah's silence signified that prophecy was as if silent until John, because it was not understood until it was fulfilled in the Lord. Said of Zechariah, not of Romans 16 or of Mary; its join to Romans 16:25-26 is the editor's (Reading 2). No question in either book treats Luke 1:26-38."
+
+[[bindings]]
+source_id = "artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.ia-djvu-ocr-ea9fd813"
+loci = ["V.1 (OCR lines 14250-14270, 14674-14740)", "V.3 (PL 213 cols. 209-210, OCR lines 15310-15360)", "V.4 (OCR lines 15688-15770)"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:f7ef227833c6454f7bea588021ba7c000d14f6dc1220746e710f6f3d8a19f761"
+context = "V.3, the Advent Ember Wednesday: Gospel Missus est; Introit Rorate, the Word descending into the hall of the believing Virgin as rain on the fleece, the heavens and clouds the angels and prophets; lessons Isa 2 and Isa 7; Graduals Tollite and Prope est; Offertory Confortamini or Ave Maria; Communion Ecce virgo. V.4, his Fourth Sunday: a vacant Sunday with its own Gospel (John 1:19) and chants; not this formulary. V.1 on the Advent Office: Rorate as the Vespers versicle (the heavens the doctors); the Missus est responsories, after Ambrose: she had read Ecce virgo concipiet, not how. Supporting witness for Reading 3's Introit only (scope.md 3.8)."
+
+[[bindings]]
+source_id = "artifact.amalarius-of-metz.liber-de-ordine-antiphonarii.latin-migne-pl-105.ia-djvu-ocr-f6438466"
+loci = ["Liber officialis IV.30 (OCR lines 131939-132110)"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:fee49e6e75127cc9264d6a1d1194669c283f53418d51dcb74c97df395e0e8481"
+context = "The whole PL 105 volume OCR, held under this work. Liber officialis IV.30, De adventu Domini, on Rorate as the Advent Vespers versicle, not as an Introit: the heavens and clouds are the perfect who preach the incarnation; aperta est terra, uterus scilicet sanctae Mariae virginis sine damno virginitatis; nunc multa corda fidelium ad vocem praedicatorum calefiunt, et germinant fidem rectam. Amalarius is censured (a synod held at Kiersy (Quierzy), 838, for his opinion concerning the signification of the parts of the divided Host at Mass). Context only: cited for Rorate sung as the Advent Vespers versicle, and for no interpretive claim; his reading of the versicle supports no reading or sense (scope.md 3 and 3.8)."
+
+[[bindings]]
+source_id = "artifact.honorius-augustodunensis.gemma-animae.1895-garnier-migne-pl-172.ia-djvu-ocr-2ebfcb5f"
+role = "negative-search"
+states = ["searched"]
+source_fingerprint = "sha256:665511bc1fd8296ba8431c2e3e3717b6e29df4fa145e1b6706a78bf81dafd667"
+context = "Honorius, PL 172 (Gemma animae and the Speculum ecclesiae in one volume): no line has 'rorate', so he nowhere comments on this Mass's Entrance antiphon in this volume. Read besides: Gemma animae III.4, De quarta Dominica (OCR line 50600), the calling of the nations, an Office not shared with this formulary; the Speculum ecclesiae sermon In Annuntiatione (OCR line 114837 and following), a narrative of Luke 1:28-33 with Eve and Mary, not used. Bounded: literal, casefolded, within physical lines; OCR damage, line breaks and variant wording can hide a match."
+search_scope = "The complete tracked OCR text of Migne PL 172 (Garnier 1895)."
+searched_on = "2026-12-08"
+search_mode = "raw-line-literal-casefold-v1"
+query = "rorate"
+method = "tools/source-library search, casefolded physical-line literal search, replayed by validation."
+matching_line_count = 0
+
+[[bindings]]
+source_id = "artifact.john-beleth.summa-de-ecclesiasticis-officiis.latin-migne-pl-202.ia-djvu-ocr-22b781bf"
+role = "negative-search"
+states = ["searched"]
+source_fingerprint = "sha256:8364cabda52e3c0490a6ba2aced518d8ebe2c2b59f25ad29727ddb7cd4156904"
+context = "Beleth's Summa and the rest of PL 202: no line has 'rorate'. Read besides: the Summa's note that Missus est is read in Advent and at the Annunciation (OCR line 10446), with no comment on its elements; and, in the same volume, Peter of Celle's Sermo VI In tempore Adventus on Isa 7:14 (OCR lines 47025-47100), on the Virgin's singular privilege of conceiving God. Peter of Celle has no standing record in the registry and is not used. Bounded: literal, casefolded, within physical lines; OCR damage, line breaks and variant wording can hide a match."
+search_scope = "The complete tracked OCR text of Migne PL 202."
+searched_on = "2026-12-08"
+search_mode = "raw-line-literal-casefold-v1"
+query = "rorate"
+method = "tools/source-library search, casefolded physical-line literal search, replayed by validation."
+matching_line_count = 0
+
+[[bindings]]
+source_id = "artifact.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.ia-djvu-text-571b32b3"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d2f5ccc31fcef24345024de7e8cfaa8c5e256a4ce96461c4a14e2b044b996118"
+context = "Novena of Christmas, Discourse III, printed pp. 54-55 (text lines 2499-2525), Grimm's English: the prophets and patriarchs cried incessantly 'Drop down dew, ye heavens' (Isa 45:8) in their longing for the Redeemer; we have had this happiness, but what are we doing? Supports the Entrance antiphon as a prayer of longing (Reading 2's Entrance antiphon row); the translator's words are not quoted as the author's."
+
+[[bindings]]
+source_id = "artifact.maximus-of-turin.homiliae.1862-migne-pl-57.ia-djvu-ocr-acb74efb"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4cd7edb567c931394e3993576de080a3bbaae91fade2ff4e9de64060945f8719"
+context = "Appendix of sermons the editor heads as doubtful and spurious (OCR line 56771), Sermo IV, De natali Domini (OCR lines 57250-57395): hodie impleta est illa prophetia, Rorate caeli (Isa 45:8). Not cited as Maximus's and not used: its attribution is the editor's doubt."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-27-isaias-0eb1c68d"
+loci = ["Isa.1.14", "Isa.25.9", "Isa.26.8", "Isa.64.3"]
+role = "analogue"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c8ebe298666fd689c0132d046e7f8fa2dfd6c20878929f328179eceec44e8ef5"
+context = "Vulgate usage of sustinere, for Preface II's Virgo Mater ... sustinuit (STU-013): to wait for (25:9 exspectavimus eum ... sustinuimus eum; 26:8 sustinuimus te) and to bear (1:14 laboravi sustinens; 64:3 non sustinebimus). The choice of sense is the editor's lexical judgment."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+loci = ["Ps.24.3", "Ps.26.14", "Ps.32.20"]
+role = "analogue"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+context = "Vulgate usage of sustinere as waiting for the Lord (24:3 qui sustinent te; 26:14 Expecta Dominum ... et sustine Dominum; 32:20 Anima nostra sustinet Dominum), for Preface II's sustinuit (STU-013)."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-27-isaias-7c9a1228"
+loci = ["Isa.1.14", "Isa.25.9", "Isa.26.8", "Isa.64.3"]
+role = "analogue"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:41639d5457be3a0a6446fe59d3c59c7561aacfef7bc43089f650a7353452bbf8"
+context = "Challoner's renderings of sustinere at the same verses: 'we have patiently waited for him' (25:9), 'we have patiently waited for thee' (26:8), 'I am weary of bearing them' (1:14), 'we shall not bear them' (64:3) (STU-013)."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-21-psalms-578f023d"
+loci = ["Ps.24.3", "Ps.26.14", "Ps.32.20"]
+role = "analogue"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:04b581584ed78f861cef34251b2da71ddc94429cd7228ea8cc6585a2aa4a5a41"
+context = "Challoner's renderings of sustinere as waiting: 'them that wait on thee' (24:3), 'wait thou for the Lord' (26:14), 'Our soul waiteth for the Lord' (32:20) (STU-013)."
+
+# Added on 2026-12-08 by the source-registration stage (iteration 0) of the
+# revision run 03c1de71eac2736a, for the two states this run read that the
+# library did not hold: Bede's homilies in Patrologia Latina 94 (research) and
+# the Advent-wreath page as delivered on 2026-12-08 (context resolution).
+
+[[bindings]]
+source_id = "artifact.bede.homiliae-evangelii.1862-migne-pl-94.ia-djvu-ocr-518df376"
+loci = ["I.1"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ffd979aaa46dc2d00315daafa817d338b6ffb289d155850171ea00ca10c906d7"
+context = "Homilia prima of Liber primus in Migne's order, In festo Annuntiationis, on Luke 1:26-38, PL 94 from col. 9 (OCR lines 540-913), read whole in Latin OCR by research and again by source registration. On 1:27, de domo David is said of Mary as well as of Joseph; on 1:32-33, the house of Jacob is the universal Church, in which he reigns now, ruling the hearts of the elect by faith and love, and hereafter in the heavenly homeland; on 1:34, not as one who disbelieved, but certain that it must be fulfilled, she asks quo id ordine, since the prophet quomodo fieri posset non dixit, sed angelo dicendum reservavit; on 1:35, the Spirit cleansed her mind and formed the body, and the overshadowing tempers the sun of the divinity; on 1:36, the example is given bene jam credenti; on 1:38, her humility, the fiat asking that the Spirit come and the Son take flesh in her, then to his hearers: following her voice and mind, to give every member to Christ's service (ejus semper obsequiis omnia corporis nostri membra mancipemus) and to pray with her ut fiat nobis secundum verbum ejus. Carrier, with Chrysologus, of Reading 2's application to the hearer; reception for Readings 1 and 2."
+
+[[bindings]]
+source_id = "artifact.catholic-church.de-benedictionibus.2026-12-08-catholic-culture-1989-us-transcription.advent-wreath-html-f6567b09"
+loci = ["1511", "1513"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c430eb5ee2c5d0d5ca83eda0d86b1044b0256649ecbc6aac86af78564ca655ce"
+context = "Book of Blessings, order for an Advent wreath, in a third-party transcription in its state of 2026-12-08, read by context resolution at nos. 1511 and 1513 for the advent-wreath branch of research/context.md, which say what the state of 2026-12-07 says. Hash and size are context resolution's; the bytes were not retained. The 2026-12-07 state above remains the evidence for that row. Restricted; described, not reproduced."

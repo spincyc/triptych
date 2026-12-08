@@ -69133,3 +69133,17 @@ work_id = "work.rabanus-maurus.commentaria-in-exodum"
 whole = false
 locator = "Vol. II, chapter XXVII, p.47, PDF p.59."
 basis = "Taylor’s historical discussion quotes the dedication on printed p.47, PDF p.59, note 2. https://archive.org/download/mediaevalmindhis02tayliala/mediaevalmindhis02tayliala.pdf#page=59"
+
+[[containers]]
+id = "artifact.bede.homiliae-evangelii.1862-migne-pl-94.ia-djvu-ocr-518df376"
+manifest_sha256 = "bc34a23cfd6fa2906c96147b6398d17daa674195bf462f13009c87f323cf534f"
+status = "partial"
+basis = "The volume's own 'ELENCHUS OPERUM QUAE IN HOC TOMO XCIV CONTINENTUR', read in the text layer at lines 441-489, where some column figures are damaged, and its closing 'ORDO RERUM QUAE IN HOC TOMO CONTINENTUR' from line 99726; the volume title page, read in the layer at lines 383-435, names Bede alone ('VENERABILIS BEDAE OPERA OMNIA ... TOMUS QUINTUS'). No page image of the volume was read. The Index Rerum (col. 1191) is apparatus and is not entered."
+unresolved = "Only the genuine homilies are entered. The Elenchus also lists, under Bede's name: Liber tertius, Homiliae subdititiae (col. 261), which the volume itself heads as spurious; under Ascetica, the Libellus precum (515), De officiis libellus ex quorumdam Patrum dictis excerptus (531), Excerptiones Patrum, Collectanea, Flores ex diversis, Quaestiones et Parabolae (539), De meditatione passionis Christi per septem diei horas (561) and De remediis peccatorum; under Carmina, the Vita metrica S. Cuthberti, the Passio S. Justini martyris (595), the Martyrologium poeticum (603), Hymni tredecim (605) and an Appendix ad carmina (631); Epistolae sexdecim (655); the Vitae of the abbots of Wearmouth and Jarrow, the prose Vita S. Cuthberti and the Vita B. Felicis; the Martyrologia with four appendices (a Kalendarium, a Necrologium and two chronicles); and De locis sanctis (1179). Their attributions, authors and exact bounds were not checked at this registration, several column figures are damaged in the layer, and the library has no work record for any of them, so none is entered as a constituent."
+
+[[containers.constituents]]
+author = "Bede"
+title = "Homilies on the Gospels"
+work_id = "work.bede.homiliae-evangelii"
+locator = "'Homiliae genuinae', Liber primus from col. 9 and Liber secundus, before the Homiliae subdititiae at col. 261, as the Elenchus and the Ordo rerum list them; physical lines 537-19237. Homilia prima of Liber primus, In festo Annuntiationis, on Luke 1:26-38, at lines 540-913"
+basis = "The owning edition, edition.bede.homiliae-evangelii.1862-migne-pl-94; the Elenchus ('Homiliae genuinae, col. 9; Homiliae subdititiae, 261') and the Ordo rerum, which list Liber primus and Liber secundus of the genuine homilies by title. Whether Migne's two books print the whole of the collection the work record names, and how his numbering corresponds to the CCSL's, were not established at this registration, so no whole-work claim is made. The commentary index names the work 'Homilies on the Gospels' under 'Bede'."

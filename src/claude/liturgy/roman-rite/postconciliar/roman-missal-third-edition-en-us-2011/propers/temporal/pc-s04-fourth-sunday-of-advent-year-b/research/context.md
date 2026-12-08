@@ -1,9 +1,27 @@
 # Celebration context and complete appointed inventory
 
-Resolved on 7 December 2026 for the `proper-study` v20 production of this new
-Claude postconciliar leaf, run `4ff8210409c9cb67`, seeded at commit
-`c8455fc486d626fae5b10eca6f1fadcd91cf2da6`. This is the leaf's first
-resolution. No research handoff was supplied.
+First resolved on 7 December 2026 for the `proper-study` v20 production of
+this Claude postconciliar leaf, run `4ff8210409c9cb67`, seeded at commit
+`c8455fc486d626fae5b10eca6f1fadcd91cf2da6`, with no research handoff.
+
+Resolved again on 8 December 2026 for the revision run `03c1de71eac2736a` of
+`proper-study` v21, seeded at commit
+`ccfabe4f94ae94f9ace963447914c885be952d7e`, by `claude-opus-5-5` in a fresh
+Claude Code harness subagent. The revision carries the maintainer's request of
+8 December 2026 that every issue the first accepted run left standing be fixed.
+Its research handoff,
+`workflows/reviews/claude-pc-s04-revision-2026-12-08/HANDOFF.md`, was read as a
+set of leads, not as verification or a verdict; what this stage checked from it
+is recorded under *Research handoff* below. At this resolution the dated
+witnesses and the registered book states this record relies on were fetched
+again and matched their registered hashes before they were read (the
+*Notitiae* issue and the ICEL excerpt, which bear only on the owner's
+findings, were not), and the calendar computation was run again. Nothing in
+the celebration, cycle, inventory or branches changed. Three statements were
+corrected: the General Calendar's December stands on pp. 80–81 of the 2002
+Missal, with 20 December on p. 81; the *Ordo*'s word for Isaiah's share of the
+Advent prophecies is *praesertim*, "especially"; and the *Ordo*'s index lists
+no. 200 under both weekday cycles.
 
 The form of this record and its branch IDs follow the Claude record for the
 Third Sunday of Advent in this same edition. Every authority was read again for
@@ -19,15 +37,15 @@ studied. Research collates the sources and may correct it from evidence.
 | Canonical identity | `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b`; calendar family `postconciliar`, path family `temporal` |
 | Stable registry | `guidance/liturgy/postconciliar-propers-registry.md`: parent `PC-S04`, Fourth Sunday of Advent; keys `PC-S04-A`, `PC-S04-B`, `PC-S04-C` for Lectionary nos. 10, 11, 12 |
 | Formula key and slug | `PC-S04-B`; the slug is the stem plus `-year-b`. Every reading of no. 11 has one form, so the target has no reading branch |
-| Edition disposition | [Formula dispositions](../../../registry/formula-dispositions.md), row `PC-S04-B`, and [2026 occurrences](../../../registry/occurrences-2026.md), row `PC-S04-B` with the Fourth Week's ferial note, both added at this resolution and noted in the registry [README](../../../registry/README.md). Adopted as the stable registry lists it |
-| Canonical Missal owner | [Fourth Sunday of Advent](../../shared/formularies/pc-s04-fourth-sunday-of-advent/propers/verified.md), at the registry-fixed path, opened at this resolution and shared with Years A and C. It alone carries the formulary's witnesses, locators, variation check and rights disposition; this record cites it |
-| Build edge | Already declared in the collection Makefile against `$(POSTCONCILIAR_US_ROOT)` for this identity's study, `-synthesis` and `-homily` PDFs. `make -n -p PROVIDER=claude` resolves it to the owner above. No Makefile change was needed |
+| Edition disposition | [Formula dispositions](../../../registry/formula-dispositions.md), row `PC-S04-B`, and [2026 occurrences](../../../registry/occurrences-2026.md), row `PC-S04-B` with the Fourth Week's ferial note, both added at the first resolution and noted in the registry [README](../../../registry/README.md); read again on 8 December 2026 and unchanged. Adopted as the stable registry lists it |
+| Canonical Missal owner | [Fourth Sunday of Advent](../../shared/formularies/pc-s04-fourth-sunday-of-advent/propers/verified.md), at the registry-fixed path, opened at the first resolution and shared with Years A and C. It alone carries the formulary's witnesses, locators, variation check and rights disposition; this record cites it |
+| Build edge | Declared in the collection Makefile against `$(POSTCONCILIAR_US_ROOT)` for this identity's study, `-synthesis` and `-homily` PDFs. On 8 December 2026 `make -n -p PROVIDER=claude` again resolved it to the owner above. No Makefile change is needed |
 | Missal | *Roman Missal, Third Edition, for Use in the Dioceses of the United States of America*, English, implemented 27 November 2011; Latin base *Missale Romanum*, editio typica tertia (2002), in its *reimpressio emendata* (2008) |
 | Lectionary | *Lectionary for Mass for Use in the Dioceses of the United States of America*, second typical edition, Volume I, no. 11; based on the *Ordo lectionum Missae*, editio typica altera (1981) |
 | Other controlling books | *General Instruction of the Roman Missal*, United States English edition, in the states listed below; *Normae universales* and *Calendarium Romanum generale* in the Latin printed in the 2002 Missal; the USCCB *Liturgical Calendar for the Dioceses of the United States of America* for 2026 and for 2027 |
 | Territory | Dioceses of the United States of America, national calendar only. No diocesan, religious, parish, titular, dedication or patronal calendar was supplied, and none is applied |
 | Language | The approved United States English governs the celebration. This production prints none of it: Scripture appears in the public-domain Douay–Rheims (Challoner) as a study translation; orations, Preface and blessing by Latin incipit and description |
-| Publication mode | Full three-document study under the postconciliar rights position, authorized for provider `claude` on 7 December 2026 by `guidance/liturgy/propers-production-plan.md`. No reference-only scope is authorized for any target, so this leaf is not reference-only |
+| Publication mode | Full three-document study under the postconciliar rights position, authorized for provider `claude` on 7 December 2026 by `guidance/liturgy/propers-production-plan.md`; that authorization line still stands and covers this revision of the published leaf. The plan's reference-only scope still authorizes no target, so this leaf is not reference-only |
 | Requested study cycle | Year B, stated by the identity |
 | Cycle appointed on the date | Year B. 20 December 2026 falls in the liturgical year that began on 29 November 2026 and ends in 2027; `2027 mod 3 = 2`. The requested and appointed cycles coincide |
 | Homily audience | Adult parish assembly |
@@ -40,7 +58,8 @@ lead; this record controls.
 
 ## Occurrence on 20 December 2026
 
-**Computation (finding aid only).** `tools/tpt calendar-days day --calendar
+**Computation (finding aid only).** Run again on 8 December 2026 with the same
+result as on 7 December. `tools/tpt calendar-days day --calendar
 postconciliar --date 2026-12-20 --json` returns `advent-4` (First Sunday of
 Advent + 21) as the only candidate; Sunday cycle B, weekday cycle I, liturgical
 year 2027, nothing unresolved. `tools/tpt calendar-rubrics day` for the same
@@ -52,20 +71,22 @@ of Advent take precedence over every feast of the Lord and every solemnity;
 no. 42 (p. 68), which orders the weekdays of 17 to 24 December more directly to
 preparing the Nativity; and no. 59 (pp. 70–71), where the Sundays of Advent stand
 at place 2 and those weekdays at place 9. The *Calendarium Romanum generale*
-(p. 80) inscribes nothing on 20 December; its nearest entries are 21 December,
-Saint Peter Canisius, and 23 December, Saint John of Kanty, both without a
-rank. The Missal's rubric before the Masses of 17–24 December says they are
+begins December at the foot of p. 80 and continues on p. 81 (the first
+resolution cited p. 80 alone). It inscribes nothing on 20 December; its nearest
+entries are 21 December, Saint Peter Canisius, and 23 December, Saint John of
+Kanty, both without a rank. The formulary stands on pp. 96–97. The Missal's
+rubric before the Masses of 17–24 December, which follows it, says they are
 used on their days *excepta dominica, quae suam Missam retinet* (p. 97). The
 Mass of 20 December is therefore not said on this Sunday, and nothing is
 commemorated.
 
 **Dated official witnesses.**
 
-| Witness | Identity and check on 7 December 2026 | What it states |
+| Witness | Identity and check (7 December 2026, and again 8 December 2026) | What it states |
 | --- | --- | --- |
-| USCCB *Liturgical Calendar* 2027 | `artifact.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2027.usccb-pdf-d7997b57`; fresh copy matched SHA-256 `d7997b57…` and 662,348 bytes before reading. Restricted; not retained | Printed p. 13 (PDF p. 15), text layer: 20 December, Sunday, Fourth Sunday of Advent, violet; 2 Sm 7:1-5, 8b-12, 14a, 16 / Rom 16:25-27 / Lk 1:26-38; (11); Psalter Week IV. No other celebration. Its table on printed p. 5 gives Year B from 29 November 2026 to 21 November 2027 |
-| USCCB *Liturgical Calendar* 2026 | `…2026.usccb-pdf-4bd9add0`; fresh copy matched SHA-256 `4bd9add0…` and 839,777 bytes. Restricted; not retained | Printed p. 47 (PDF p. 49), text layer: the same entry |
-| USCCB readings page for 20 December 2026, `https://bible.usccb.org/bible/readings/122026.cfm` | Direct request, HTTP 200, 56,605 bytes, SHA-256 `743c0ba1c031d800c822289a6496faab89ecb3e8eae47d2e13fe50b817f52518`, hashed before reading. It is the state already registered as `artifact.united-states-conference-of-catholic-bishops.daily-readings.2026-12-03-page-for-2026-12-20.lectionary-11-743c0ba1`, byte for byte. Restricted; no wording retained | Fourth Sunday of Advent; Lectionary 11; 2 Samuel 7:1-5, 8b-12, 14a, 16; Psalm 89:2-3, 4-5, 27, 29 with response (2a); Romans 16:25-27; Alleluia Luke 1:38; Luke 1:26-38. One form of every unit |
+| USCCB *Liturgical Calendar* 2027 | `artifact.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2027.usccb-pdf-d7997b57`; on both days a fresh copy matched SHA-256 `d7997b57…` and 662,348 bytes before reading. Restricted; not retained | Printed p. 13 (PDF p. 15), text layer: 20 December, Sunday, Fourth Sunday of Advent, violet; 2 Sm 7:1-5, 8b-12, 14a, 16 / Rom 16:25-27 / Lk 1:26-38; (11); Psalter Week IV. No other celebration. Its table on printed p. 5 gives Year B from 29 November 2026 to 21 November 2027 |
+| USCCB *Liturgical Calendar* 2026 | `…2026.usccb-pdf-4bd9add0`; on both days a fresh copy matched SHA-256 `4bd9add0…` and 839,777 bytes. Restricted; not retained | Printed p. 47 (PDF p. 49), text layer: the same entry |
+| USCCB readings page for 20 December 2026, `https://bible.usccb.org/bible/readings/122026.cfm` | Direct request on each day, HTTP 200, 56,605 bytes, SHA-256 `743c0ba1c031d800c822289a6496faab89ecb3e8eae47d2e13fe50b817f52518`, hashed before reading. It is the state registered as `artifact.united-states-conference-of-catholic-bishops.daily-readings.2026-12-03-page-for-2026-12-20.lectionary-11-743c0ba1`, byte for byte. Restricted; no wording retained | Fourth Sunday of Advent; Lectionary 11; 2 Samuel 7:1-5, 8b-12, 14a, 16; Psalm 89:2-3, 4-5, 27, 29 with response (2a); Romans 16:25-27; Alleluia Luke 1:38; Luke 1:26-38. One form of every unit, and no "Or" alternative |
 
 Computation and the dated witnesses agree on celebration, cycle, number and
 boundaries. Nothing fails closed. Neither calendar prints the psalm or the
@@ -85,7 +106,9 @@ optional. Missal elements are cited to the owner. Lectionary boundaries were
 read in the witnesses above and in the *Ordo lectionum Missae* (1981), no. 11,
 printed p. 8, artifact p. 62, in the page image at 150 dpi, of
 `artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e`
-(fresh copy, SHA-256 `ed4bc14e…`, 21,487,058 bytes, matched before reading).
+(fresh copy, SHA-256 `ed4bc14e…`, 21,487,058 bytes, matched before reading on
+7 December and again on 8 December 2026, when no. 11 and no. 93 were read again
+in the page images).
 The *Ordo* prints the psalm in Vulgate numbering, Ps 88; the United States
 witnesses cite it as Psalm 89. The verse numbers are the same in both.
 
@@ -99,9 +122,9 @@ witnesses cite it as Psalm 89. The verse numbers are the same in both.
 | 6 | `acclamation` | Alleluia with Luke 1:38; no. 11 | Before the Gospel. *Ecce ancilla Domini: fiat mihi secundum verbum tuum.* Mary's answer without its narrative frame (*Dixit autem Maria*; *Et discessit ab illa angelus*). The same verse ends the Gospel | required |
 | 7 | `gospel` | Luke 1:26–38; no. 11 | Gospel, one form. From Gabriel's being sent in the sixth month to Nazareth, to a virgin betrothed to Joseph of the house of David, through the greeting, the promise of a son to be named Jesus who will receive the throne of David and reign over the house of Jacob for ever, Mary's question, the answer about the Holy Spirit and the power of the Most High, and the sign of Elizabeth, to Mary's consent and the angel's departure. Not read: the annunciation to Zechariah and Elizabeth's conception (vv. 5–25), to which "the sixth month" refers; the Visitation (vv. 39–45), Year C's Gospel | required |
 | 8 | `prayer-over-offerings` | *Altari tuo, Domine, superposita munera*; owner | Liturgy of the Eucharist; short conclusion | required |
-| 9 | `preface` | Preface II of Advent, *De duplici exspectatione Christi*; owner | Opens the Eucharistic Prayer. The formulary names Preface II alone, and its rubric (Order of Mass no. 34) assigns it to 17–24 December | required |
+| 9 | `preface` | Preface II of Advent, *De duplici exspectatione Christi*; owner | Opens the Eucharistic Prayer. The formulary names Preface II alone, and its rubric (Order of Mass no. 34, 2002 artifact p. 311) assigns it to 17–24 December. Its clause on the Virgin Mother, *ineffabili dilectione sustinuit*, can mean that she awaited him or that she carried him; the owner's summary gives "bore". Which sense the study adopts is for research to settle (see *Research handoff*) | required |
 | 10 | `communion-antiphon` | *Ecce Virgo concipiet*, Isaiah 7:14; owner | At Communion. The verse from *Ecce*, printed without *Cf.*; one antiphon only | required |
-| 11 | `prayer-after-communion` | *Sumpto pignore redemptionis aeternae*; owner | Concludes the Communion Rite; conclusion *Qui vivit et regnat* | required |
+| 11 | `prayer-after-communion` | *Sumpto pignore redemptionis aeternae*; owner | Concludes the Communion Rite. Addressed to the Father (*quaesumus, omnipotens Deus*); its printed conclusion, *Qui vivit et regnat in saecula saeculorum*, is said of the Son, whose birth its last words name | required |
 | 12 | `solemn-blessing` | *In Adventu*, *Omnipotens et misericors Deus, cuius Unigeniti adventum*; owner | Concluding Rites, in place of the simple blessing | optional |
 
 The formulary prints no Offertory antiphon, Sequence, proper Eucharistic Prayer
@@ -150,10 +173,12 @@ does not count the psalm's title as a verse, so the appointed Psalm 89:2–3,
 (nos. 67–68, artifact p. 33; nos. 92–94, p. 40). No. 67 sets the Sundays of
 Advent apart from the semi-continuous Sundays *per annum*. No. 93 assigns the
 Gospel of the Fourth Sunday to the events that immediately prepared the Lord's
-birth, the Old Testament readings to prophecies of the Messiah and the messianic
-time, chiefly from Isaiah, and the apostolic readings to exhortations and
-proclamations suited to the season. This year's Old Testament reading is not
-from Isaiah, as *praesertim* allows. The three readings are therefore
+birth; it says that the Old Testament readings are prophecies of the Messiah and
+the messianic time, *praesertim ex libro Isaiae*, "especially from the book of
+Isaiah"; and the apostolic readings offer exhortations and proclamations suited
+to the season. This year's Old Testament reading is from Second Samuel. The
+first resolution rendered *praesertim* "chiefly"; "especially" is the word, and
+the record now uses it. The three readings are therefore
 `seasonal or ritual`, and none is `semi-continuous`. The psalm is `responsorial`
 and the verse `acclamatory` (GIRM 61–62). These are `textual observation`s: the
 first reading's promise of an offspring and a kingdom firm for ever, and the
@@ -178,9 +203,11 @@ marks and the third in guillemets:
 
 The morning Mass of 24 December (no. 200, artifact p. 166) prints the same first
 reading with the same titulus in guillemets. The *Ordo*'s index (artifact
-p. 515) lists 2 Samuel 7:1–5, 8b–12, 14a, 16 under Sunday Year B and
-no. 200 only. The Common of the Blessed Virgin Mary (no. 707.3, artifact p. 379)
-offers a shorter 2 Samuel 7:1–5, 8b–11, 16; it is not appointed here.
+p. 515, printed p. 461) lists 2 Samuel 7:1–5, 8b–12, 14a, 16 as no. 11 under
+Sunday Year B and as no. 200 under both weekday cycles (the first resolution
+named no. 200 without the two weekday columns). The Common of the Blessed
+Virgin Mary (no. 707.3, artifact p. 379) offers a shorter 2 Samuel 7:1–5,
+8b–11, 16; it is not appointed here.
 
 ## Branches and other text-bearing parts of this Mass
 
@@ -218,7 +245,9 @@ Direct requests to the publisher's chapter pages on 7 December 2026 were
 answered HTTP 403, once each, and not repeated. The loci were read in the
 registered Internet Archive captures, fetched again the same day; each response
 was gzip-encoded, and its decompressed bytes matched the registered hash and
-length.
+length. On 8 December 2026 the three captures were fetched again, their
+decompressed bytes matched the same hashes and lengths, and every locus in the
+table was read again with the same result.
 
 | Chapter | Registered capture read | Loci |
 | --- | --- | --- |
@@ -237,7 +266,13 @@ No. 346 d and f were read in the Latin of the 2002 Missal (p. 52).
   in 2 Samuel, the psalm, Romans and Luke as omissions. Where it differs from the
   proclaimed sense (2 Samuel 7:16 "before thy face"; Psalm 88:4 "my elect";
   Luke 1:28 "blessed art thou among women"; Luke 1:35 "of thee"), say so at the
-  verse.
+  verse. Quote only the bound Challoner text. Where it and the 1899 American
+  Douay–Rheims (`src/sources/bibles/douay-rheims-american-1899`, not bound to
+  this leaf) differ, the American wording is not to be quoted as the
+  Douay–Rheims: at Psalm 88:39, outside the appointed verses, the Challoner
+  text reads "thou hast been angry with my anointed" and the 1899 text "with
+  thy anointed" (both checked 8 December 2026; the Clementine has *distulisti
+  christum tuum*).
 - **Adapted texts.** The Entrance antiphon and the psalm response alter their
   sources, and the Alleluia verse and Communion antiphon cut theirs.
   Douay–Rheims verses may stand beside them as identified sources, with the
@@ -253,43 +288,100 @@ No. 346 d and f were read in the Latin of the 2002 Missal (p. 52).
 
 ## Sources read for this resolution
 
-The library's records were read before anything was fetched. Nine registered
-artifacts were fetched whole into ignored scratch space and matched to their
-hashes: both national calendars, the 2002 Missal, the 1981 *Ordo*, the
-*Notitiae* issue, the ICEL excerpt and the three General Instruction captures.
-Four registered states also matched: the readings page above and the *Nova
-Vulgata* books of Isaiah
+The library's records were read before anything was fetched.
+
+**7 December 2026.** Nine registered artifacts were fetched whole into ignored
+scratch space and matched to their hashes: both national calendars, the 2002
+Missal, the 1981 *Ordo*, the *Notitiae* issue, the ICEL excerpt and the three
+General Instruction captures. Four registered states also matched: the readings
+page above and the *Nova Vulgata* books of Isaiah
 (`artifact.catholic-church.nova-vulgata.vatican-official-web.liber-isaiae-9c9c78c4`),
 the Psalms (`…liber-psalmorum-e508ed1c`) and Luke
-(`…evangelium-secundum-lucam-e87c89af`).
+(`…evangelium-secundum-lucam-e87c89af`). Three states the library did not then
+hold were read and have since been registered: the *Nova Vulgata* 2 Samuel
+(`…liber-ii-samuelis-3cf68c1d`) and Romans (`…epistula-ad-romanos-15b774bf`),
+and the Catholic Culture transcription of the *Book of Blessings* order for an
+Advent wreath, nos. 1509–1518
+(`artifact.catholic-church.de-benedictionibus.2026-12-07-catholic-culture-1989-us-transcription.advent-wreath-html-18896240`).
 
-Read in states the library does not hold. Each is for registration at the
-source-registration stage:
+**8 December 2026.** Fetched again into ignored scratch space, and matched to
+their registered hashes and lengths before reading: both national calendars,
+the readings page, the 2002 Missal
+(`artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.secondary-digital-pdf-0b458944`,
+3,333,382 bytes; read at pp. 52, 64–65, 68, 70–71, 80–81, 96–97 and 311), the
+1981 *Ordo* (read in page images at artifact pp. 40, 62 and 515, and in its
+optical text layer, a discovery aid only, at pp. 33, 49, 151, 166 and 379), the
+three General Instruction captures and all five *Nova Vulgata* states above.
+In the *Nova Vulgata* the readings this record cites were found again:
+2 Samuel 7:1 *cum sedisset rex* and 7:16 *ante faciem meam*; Romans "(24)"
+with no text; Psalm 88 (89):4 *electo meo* and v. 27 *refugium salutis meae*;
+Luke 1:28 without *benedicta tu in mulieribus* and 1:35 without *ex te*; Isaiah
+45:8 *pluant iustitiam* and 7:14 *vocabit*. The tracked Clementine and
+Douay–Rheims were read again in the repository at 2 Samuel 7:1 and 16, Psalm
+88:2, 4, 27 and 39, Isaiah 7:14 and 45:8, Luke 1:28, 35 and 38 and Romans
+16:24–25, with the readings this record reports; the King James Version was not
+read again. The *Notitiae* issue and the ICEL excerpt, which bear only on the
+owner's findings, were not fetched again.
 
-| Source | State of 7 December 2026 |
+One state read on 8 December 2026 is not held by the library and is for
+registration at the source-registration stage:
+
+| Source | State of 8 December 2026 |
 | --- | --- |
-| *Nova Vulgata*, 2 Samuel, `https://www.vatican.va/archive/bible/nova_vulgata/documents/nova-vulgata_vt_ii-samuelis_lt.html` | 112,276 bytes, SHA-256 `3cf68c1d448e722964ae6314c64f44f354ca1966e72bfad7a560228af52fd89d` |
-| *Nova Vulgata*, Romans, same directory, `nova-vulgata_nt_epist-romanos_lt.html` | 54,236 bytes, SHA-256 `15b774bf498d861bbecf9df1083e90a82f3eb545a5cab2fad448205218970d07` |
-| *Book of Blessings* (1989 United States edition), order for an Advent wreath, Catholic Culture transcription, `https://www.catholicculture.org/culture/liturgicalyear/prayers/view.cfm?id=729`; nos. 1509–1518 read | 58,093 bytes, SHA-256 `18896240910d66f16c9ff92e52810d51a853ed0ead4daca93f8e523fbd87bcaf`; four earlier states are registered, and none has these bytes |
+| *Book of Blessings* (1989 United States edition), order for an Advent wreath, Catholic Culture transcription, `https://www.catholicculture.org/culture/liturgicalyear/prayers/view.cfm?id=729`; nos. 1511 and 1513 read | 58,170 bytes, SHA-256 `f6567b0909ac2264319712d2eb25e2a9c9a12a82bf28981caa04194983aaf155`. Five earlier states are registered (23, 26 and 30 November and 3 and 7 December 2026), and none has these bytes. Nos. 1511 and 1513 say what the 7 December state says; the page's bytes change from day to day around the same text. The 7 December state remains sufficient evidence for the `advent-wreath` row |
 
 Nothing fetched is retained in the repository. No printing of the United States
 English altar book was read.
+
+## Research handoff
+
+The handoff for this revision lists the standing findings of run
+`4ff8210409c9cb67` and the shared-tool changes made before this run. None of it
+changes the celebration, the cycle, the inventory or the branches. This stage
+checked the leads that touch this record against the sources:
+
+| Lead | Checked here | Result |
+| --- | --- | --- |
+| STU-016: the *Ordo*'s word is *praesertim* | *Ordo* no. 93, artifact p. 40, page image | Confirmed: *praesertim ex libro Isaiae*. This record's "chiefly" is now "especially". The study's sentence is the author's repair |
+| STU-014: the Prayer after Communion is addressed to the Father, and *Qui vivit et regnat* is said of the Son | 2002 Missal p. 97 | Confirmed; inventory row 11 now says so. The study's clause is the author's repair |
+| STU-013: Preface II's *sustinuit* | 2002 Missal p. 311 (title *De duplici exspectatione Christi*; *Virgo Mater ineffabili dilectione sustinuit*) | The word and the title are as reported. Inventory row 9 records both senses; the choice of rendering is for research and the study. The shared owner's summary ("bore") is the owner's own wording and is not changed here |
+| SYN-008: Psalm 88:39 in the bound Douay–Rheims | Tracked Challoner and 1899 American texts | Confirmed: Challoner "my anointed", 1899 "thy anointed". Recorded under *Lawful study-text routes*. The concise study and its production entry are the synthesis author's repair |
+| `orientation-v4` | `proper-components.toml` | The leaf declares it. No chronology input changes at this stage |
+
+The other leads are not this record's and were not verified here. Each is
+listed under *What remains for research* or belongs to its author stage:
+STU-015 (Irenaeus III.21.6), HOM-006 (George Wilson as translator of *The City
+of God* XVII), HOM-010 and HOM-011 (the homily and its note), the Haydock
+locator for Psalm 88 (89), and the observations on the Eusebius scholium, the
+bindings' `loci` keys, the provenance headers of the two binding records and
+the Romans row of the chronology table.
 
 ## What remains for research
 
 - **Missal texts.** The early sources of the Collect, the two other prayers,
   both antiphons, Preface II and the blessing (owner, *Outstanding*). The
   Collect's other use on 7 October and the Communion antiphon's on the
-  Annunciation are uses in this Missal, not evidence of origin.
+  Annunciation are uses in this Missal, not evidence of origin. Which sense of
+  Preface II's *sustinuit* the study gives, and on what evidence (STU-013).
 - **Texts that carry weight.** The omitted 2 Samuel 7:13 and 14b–15 against the
   promise read; Psalm 89's omitted v. 28 and its lament; the Romans doxology's
   place in the letter and its manuscript history; Luke 1:28, 34–35 and 38 with
   their variants; Isaiah 7:14 and 45:8 in their chapters and in the older Latin
   the antiphons keep.
-- **Chronology.** Inputs for the generated Scriptural Date and Location page
-  from the edition's verified appointments.
-- **Instance, audit and dependencies.** `instance/manifest.md`,
-  `propers/verified.md` and `research/review-dependencies.toml`, which must
-  declare the owner above and the registry records as source dependencies.
-- **Registration.** The three unregistered states above, and any read in
-  research, as metadata only, with their bindings.
+- **Standing research findings.** RES-012 (Reading 2's moral sense, the
+  application to the hearer to be marked as synthesis), RES-013 (Jerome's two
+  readings of Isaiah 7:14, *vocabis* first, then *vocabit*) and RES-014
+  (Aquinas's *In Isaiam* 45 tagged as a carrier of Reading 2 in `scope.md` and
+  binding 58), each to be checked at its bound locus before repair; and the
+  research-review observations on Rupert and Bernard 4.8 for Reading 3's moral
+  sense, the bindings without a `loci` key, and the provenance headers of
+  `source-bindings.toml` and `source-dispositions.toml`.
+- **Chronology.** The leaf's inputs stand. If research changes the chronology
+  record, regenerate with `--presentation orientation-v4`. The Haydock locator
+  (notes on Ps 70:1 and 88:1) is a lead to verify before any reliance on it.
+- **Instance, audit and dependencies.** `research/review-dependencies.toml`
+  already declares the owner above and the registry records as source
+  dependencies, and `instance/manifest.md` and `propers/verified.md` name the
+  owner. Research confirms them against this record.
+- **Registration.** The one unregistered state above, and any read in research,
+  as metadata only, with their bindings.

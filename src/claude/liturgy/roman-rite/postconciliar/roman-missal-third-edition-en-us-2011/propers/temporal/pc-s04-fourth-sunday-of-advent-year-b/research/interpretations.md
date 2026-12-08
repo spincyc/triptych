@@ -1,20 +1,28 @@
 # Proposed interpretations — `PC-S04-B`
 
 Research stage of `proper-study` v20, run `4ff8210409c9cb67`, 7 December 2026,
-iteration 0; revised at iterations 1 and 2 after the research reviews. Evidence, loci and forms read are in [`scope.md`](scope.md); text
+iteration 0; revised at iterations 1 and 2 after the research reviews. Revised
+again on 8 December 2026 by the research stage (iteration 0) of the revision
+run `03c1de71eac2736a` (`proper-study` v21), by `claude-opus-5-5` in a Claude
+Code harness subagent: the standing research findings RES-012, RES-013 and
+RES-014, Preface II's *sustinuit* (STU-013), and Peter Chrysologus's sermons on
+the Annunciation, which the first run had not searched (see *Revision of
+8 December 2026* at the end). Evidence, loci and forms read are in [`scope.md`](scope.md); text
 control is in [`../propers/verified.md`](../propers/verified.md) and the
 [owner](../../shared/formularies/pc-s04-fourth-sunday-of-advent/propers/verified.md)
-(findings 4–6 added at this stage).
+(findings 4–6 added by the first run's research stage).
 
 ## How to read this record
 
 Three readings are proposed. Each covers the whole Mass and each is **editorial
 synthesis over a compilation**. The Lectionary chose the three readings for the
 season (*Praenotanda* nos. 67 and 93); the Missal's texts serve all three years.
-Two medieval liturgical commentators read here, Rupert of Deutz and Durandus,
-comment on the older Ember Wednesday Mass that already joined *Rorate* to the
-Annunciation Gospel; Durandus names *Ecce virgo concipiet* as its Communion
-(owner finding 5). No author read comments on this Mass as a whole. Each
+Three medieval liturgical commentators read here, Rupert of Deutz, Sicard of
+Cremona and Durandus, comment on the older Ember Wednesday Mass that already
+joined *Rorate* to the Annunciation Gospel; Durandus names *Ecce virgo
+concipiet* as its Communion (owner finding 5). Amalarius, who is censured,
+is used only as context: he treats *Rorate* as an Advent Office versicle, and
+his reading of it supports no claim here. No author read comments on this Mass as a whole. Each
 liturgical commentator is cited only for the elements his Mass shares with this
 one, as recorded in `scope.md` section 3.8. Each author is credited only with what he says of his own passage at
 the place named. Joins between elements are the editor's and are marked
@@ -31,15 +39,25 @@ disclosed and received**, Reading 3 about **the act itself and its two sides**.
 They are complementary at most points, and they differ on three disputed
 passages (see *Comparison*).
 
-Standing (`src/sources/inventories/author-standing-v1.toml`): Irenaeus, Ambrose,
-Augustine, Jerome, John Chrysostom and Bede are Fathers. Bernard of Clairvaux,
+Standing (`src/sources/inventories/author-standing-v1.toml`): Irenaeus,
+Athanasius, Ambrose, Augustine, Jerome, John Chrysostom, Peter Chrysologus and
+Bede are Fathers
+(Chrysologus is also a Doctor). Bernard of Clairvaux,
 Thomas Aquinas and Robert Bellarmine are Doctors. Cassiodorus, Eusebius,
-Lapide, Rupert of Deutz and Durandus are ecclesiastical writers; Schuster is
-Blessed and Guéranger a Servant of God. Only Fathers and Doctors carry a
-reading; the others support it.
+Lapide, Rupert of Deutz, Durandus, Amalarius and Sicard of Cremona are
+ecclesiastical writers; Schuster is
+Blessed and Guéranger a Servant of God. Alphonsus Liguori has no record in the
+standing registry and is used only in support. Only Fathers and Doctors carry a
+reading; the others support it, except the censured writers below, who support
+nothing.
 
-Two writers read here are censured, and supply structural or contextual
-evidence only. **Theodoret of Cyrus** (ecclesiastical writer) was censured by
+Three writers read here are censured, and supply structural or contextual
+evidence only. **Amalarius of Metz** (ecclesiastical writer) was censured by
+a synod held at Kiersy (Quierzy), 838, for his opinion concerning the
+signification of the parts of the divided Host at Mass. His reading of the
+*Rorate* versicle is not that point, but under the profile a censured writer
+supplies context only: he is used for the fact that *Rorate* was sung as the
+Advent Vespers versicle, and for no interpretive claim. **Theodoret of Cyrus** (ecclesiastical writer) was censured by
 the Second Council of Constantinople, 553, for his writings against St Cyril
 and the Council of Ephesus (one of the Three Chapters). He is used only for
 where he places the Romans doxology, after 14:23. **Origen** (ecclesiastical
@@ -83,7 +101,16 @@ kingdom has no end, and its house is the Church in which he reigns.
 - **Bede** (*In Lucam* on 1:32–33). He received David's throne so as to call
   David's people to an everlasting kingdom; the house of Jacob is the whole
   Church; the kingdom is set up in judgment and justice (Isaiah 9), not by
-  conquest.
+  conquest. His homily on this Gospel (*Hom.* I.1, PL 94) adds that the house
+  of Jacob is the universal Church, of Jews and Gentiles reborn in Christ, and
+  that he reigns in it now, ruling the hearts of the elect by faith and love,
+  and hereafter in the heavenly homeland.
+- **Athanasius** (*Expositiones in Psalmos*, Ps 88, PG 27, Greek). The
+  psalm's argument is Christ's birth from David's seed, his kingdom and his
+  saving passion; it is titled *of understanding* because a spiritual mind is
+  needed for the depth of his mysteries. The oath to David (v. 4) is the oracle
+  of 2 Samuel 7:12–14, which he quotes. On v. 27 the incarnate Son calls the
+  Father his God *oikonomikōs*, as in John 20:17.
 - **Bernard** (*Super Missus est* 4.1–2). The throne is *non typicam sed
   veram; non temporalem sed aeternam*; the house of Jacob is the spiritual
   Israel, and Jesus reigns in the soul against the vices.
@@ -108,12 +135,12 @@ throne: it is real, and it is a reign over the Church and in the soul.
 | Entrance antiphon | The Just One rained from above and the Saviour budding from the earth is the promised son's coming; touched lightly | [synthesis] |
 | Collect | Those who learned the incarnation by the angel's message ask to be brought through the cross to the resurrection: the son's reign comes through the passion | The prayer's own words; join [synthesis] |
 | First reading | The Lord promises David a house, an offspring, a father–son bond and a throne for ever | Augustine 17.8; Lapide disputes the literal referent (see *Limits*) |
-| Responsorial psalm | The singers bless the mercy sworn to David and kept for ever | Augustine s. I.3–5, 28; Cassiodorus; Bellarmine 1–3, 26, 28 |
+| Responsorial psalm | The singers bless the mercy sworn to David and kept for ever | Augustine s. I.3–5, 28; Athanasius (the oath is 2 Samuel 7:12–14); Cassiodorus; Bellarmine 1–3, 26, 28 |
 | Second reading | The prophets' writings now made manifest include this promise; touched lightly | Romans 1:2–3 (not read) names the Son of David's seed; join [synthesis] |
 | Alleluia verse | The handmaid's consent is the door by which the promised son enters David's house | [synthesis] |
-| Gospel | The throne of David his father, the house of Jacob, a kingdom without end; Joseph of the house of David | Bede; Bernard 4.1–2; Eusebius; Irenaeus III.21.9 |
+| Gospel | The throne of David his father, the house of Jacob, a kingdom without end; Joseph of the house of David | Bede, *In Lucam* and Hom. I.1; Bernard 4.1–2; Eusebius; Irenaeus III.21.9 |
 | Prayer over the Offerings | The Spirit who filled Mary's womb sanctifies the gifts: the house the Lord builds is first the flesh he takes; touched lightly | [synthesis] |
-| Preface II | The prophets foretold him; the Virgin Mother bore him | The Preface's own words; join [synthesis] |
+| Preface II | The prophets foretold him; the Virgin Mother awaited him (*sustinuit*), and John pointed him out: the promise is kept in persons who waited for it | The Preface's own words; the sense of *sustinuit* is the editor's lexical judgment (see *Preface II's sustinuit*); join [synthesis] |
 | Communion antiphon | Isaiah's sign is spoken to the house of David (Isaiah 7:13, not sung); the house the promise builds is the Church | Jerome on 7:14 notes the address *o domus David*; the house as the Church is Augustine's (17.8, 17.12) and Bede's (on 1:33), said of 2 Samuel 7 and Luke 1:33, not of Isaiah 7:13; join [synthesis] |
 | Prayer after Communion | Having received the pledge of eternal redemption, the people press on to the feast: the kingdom is pledged, not yet complete | [synthesis] |
 | Solemn blessing (optional) | The one who came in the flesh comes in majesty | [synthesis] |
@@ -183,6 +210,33 @@ Church receives the same mystery as she did, *ad obeditionem fidei*.
   mode (4.3). The mode is hidden in God's most secret counsel (4.4). The world
   waits on her answer: *Responde verbum, et suscipe Verbum* (4.8). *Fiat* is
   the sign of desire, not of doubt: let the Word be made flesh of my flesh (4.11).
+  Bernard speaks these words to Mary (*O Domina, responde verbum*; *Aperi,
+  Virgo beata, cor fidei*); he does not turn them to his hearers at 4.8.
+- **Bede** (*Homiliae* I.1 in Migne's order, *In festo Annuntiationis*, on
+  Luke 1:26–38, PL 94, Latin). On 1:34: she asks not as one who disbelieved
+  but, certain that what she heard from the angel and had read in the prophet
+  must be fulfilled, *quo id ordine implendum sit*: *propheta qui hoc futurum
+  praedixit, quomodo fieri posset non dixit, sed angelo dicendum reservavit*.
+  On 1:36, the angel does not urge Elizabeth's example on one who disbelieves
+  but on one *bene jam credenti*. On 1:38 he turns to his hearers: *Cujus vocem
+  mentemque nos, fratres charissimi, pro modulo nostro sequentes, famulos esse
+  nos Christi … recolamus*; *precemur … cum beata Dei genitrice ut fiat nobis
+  secundum verbum ejus*.
+- **Peter Chrysologus** (*Sermones* 140–144, on Luke 1:26–38, PL 52 cols.
+  575–588, Latin). On v. 34 (Sermo 142): *Ecce Maria interrogat: et si qui
+  interrogat, dubitat, cur solus Zacharias … incurrit? Quia pectorum cognitor
+  non verba, sed corda pervidit*. She *contra naturam credidit*, he *dubitat
+  pro natura*; she asks *integrae rei ordinem*, he says that what God commands
+  cannot be done; she *sine exemplo percurrit ad fidem*. On v. 38: she whom the
+  angel calls lady knows and confesses herself a handmaid; *quae credit verbo,
+  merito concipit Verbum*. He turns to his hearer himself: *conceptum Virginis
+  noli discutere, sed crede … Sed tu hic totum vis de ratione constare, ubi
+  totum consistit ex fide*, which yet stands *ratione Dei, non tua, homo*
+  (Sermo 141). The evangelist closes the mystery *divino arcano … ut homo, quod
+  credere jussus est, discutere non praesumat*; *Curiositas humana torpescat,
+  ubi supernus habetur interpres*; the gentle man obeys what is commanded, and
+  the ungentle sifts it (*qui jussa discutit*) (Sermo 143). On vv. 32–33 the
+  reign is for us: *qui sibi regnavit regnaturus est nobis* (Sermo 144).
 - **Irenaeus** (*Adv. haer.* III.21.4; III.22.4, ANF English). One Spirit spoke
   through the prophets and the apostles; Mary's obedience loosed the knot of
   Eve's disobedience.
@@ -197,6 +251,11 @@ Church receives the same mystery as she did, *ad obeditionem fidei*.
   non erat ita manifestum*), and is now made
   manifest *per Scripturas prophetarum, qui hoc praedixerunt*, for the
   obedience of faith in all nations.
+- *Analogue.* **Augustine** (*Quaestiones evangeliorum* II.1, on Luke 1:13
+  and 20, Latin). Zechariah's silence signified *quod prophetia usque ad
+  Joannem, tanquam a sono sileret intelligibili; quia non est intellecta, donec
+  in Domino compleretur*. He says this of Zechariah and of prophecy, not of
+  Romans 16 or of Mary; setting it beside Romans 16:25–26 is [synthesis].
 - *Supporting.* **Lapide** (on Romans 16:25–27): the gospel is no new
   invention but was in God's secret counsel from eternity, foretold by the
   prophets; *soli sapienti* is said of the Trinity. **Eusebius** (scholium 039-1, on Luke 1:38): "I am the
@@ -211,34 +270,57 @@ itself foretold it. Aquinas: it was silent *quia antea non erat ita
 manifestum*, and is now made manifest *per Scripturas prophetarum, qui hoc
 praedixerunt*. Ambrose, on another text, gives the same distinction its
 narrative form: Mary had read
-the prophecy and still had to hear the manner from the angel. [synthesis: the
+the prophecy and still had to hear the manner from the angel. Bede's homily
+says it outright: the prophet who foretold it *quomodo fieri posset non dixit,
+sed angelo dicendum reservavit* (Hom. I.1). [synthesis: the
 join of Romans 16 to Luke 1:34 is the editor's; Aquinas's second construal
 supplies its doctrinal ground, since he allows the mystery to be the
-incarnation.] The response asked of the hearer is the same in both: obedience
-of faith (Chrysostom; Aquinas) and *obsequium* (Ambrose).
+incarnation.] Augustine, on Zechariah's silence, says prophecy was as if silent
+until it was fulfilled in the Lord (*Quaest. ev.* II.1); its join to the doxology's
+*taciti … nunc patefactum* is likewise [synthesis]. Romans names the response the nations owe, *ad obeditionem
+fidei*, and Chrysostom says faith requires obedience and not curiosity. Ambrose's
+*obsequium* (II.16) and Bede's *ordinem … obsequii* (on 1:34) are said of Mary,
+not of the hearer. Two Fathers turn this Gospel to the hearer themselves. Bede,
+in his homily, asks his hearers to follow her voice and mind and to pray with
+her *ut fiat nobis secundum verbum ejus* (Hom. I.1). Chrysologus tells the
+hearer to believe the virginal conception and not sift it (Sermones 141, 143);
+he does not make Mary's question the hearer's model in so many words. Setting
+the doxology's obedience of faith beside her consent is [synthesis].
 
 | Element | Contribution | Class |
 | --- | --- | --- |
-| Entrance antiphon | A prayer for what is still to come down; touched lightly | [synthesis] |
+| Entrance antiphon | A prayer for what is still to come down; touched lightly | Alphonsus Liguori (Novena of Christmas, Discourse III, Grimm's English) hears in the verse the prophets' and patriarchs' longing, and asks what we who have received it are doing (support; the registry has no standing record for him); join to Romans [synthesis] |
 | Collect | *Angelo nuntiante … cognovimus*: the Church knows the incarnation by the same message Mary heard | The prayer's own words; join [synthesis] |
 | First reading | A word of the Lord comes by night to a prophet (v. 4) and promises more than David asked; touched lightly | [synthesis] |
 | Responsorial psalm | *Annuntiabo veritatem tuam in ore meo*: the singer makes known what was promised | Augustine s. I.2, *loquor, sed tua loquor*; join [synthesis] |
 | Second reading | The mystery kept silent, made manifest through the prophets, made known to all nations for the obedience of faith | Chrysostom; Aquinas; Lapide |
-| Alleluia verse | *Ecce ancilla … fiat*: the obedience of faith in one person, sung before the Gospel | Ambrose II.16; Bernard 4.9, 4.11; Eusebius 039-1 |
-| Gospel | The announcement, the question of manner, the answer of the Spirit, the consent | Ambrose II.14–18; Bede; Bernard 4.3–4, 4.8 |
+| Alleluia verse | *Ecce ancilla … fiat*: the obedience of faith in one person, sung before the Gospel | Ambrose II.16; Bernard 4.9, 4.11; Chrysologus 142 (*quae credit verbo, merito concipit Verbum*); Bede, Hom. I.1, who turns her *fiat* to his hearers; Eusebius 039-1; the name "obedience of faith" for her consent is [synthesis] |
+| Gospel | The announcement, the question of manner, the answer of the Spirit, the consent | Ambrose II.14–18; Bede, *In Lucam* and Hom. I.1; Bernard 4.3–4, 4.8; Chrysologus 142–143 |
 | Prayer over the Offerings | The Spirit who overshadowed Mary is asked to sanctify the gifts; touched lightly | [synthesis] |
 | Preface II | The prophets foretold him; the people go to meet the mystery of his birth watchful and rejoicing | The Preface's own words; join [synthesis] |
 | Communion antiphon | The prophecy Mary had read | Ambrose II.15, 18; Bernard 2.11 |
 | Prayer after Communion | The people ask to celebrate *the mystery* of the Son's birth worthily | The prayer's own words; join [synthesis] |
 | Solemn blessing (optional) | Faith, hope and charity asked for those who believe and await; touched lightly | [synthesis] |
 
-**Four senses.** *Literal:* Paul's closing praise of God for the gospel that
-discloses to the nations what was silent (Romans 16:25–26; Aquinas, first
-construal; Chrysostom). Gabriel announces and Mary asks the manner (Luke 1:34).
+**Four senses.** *Literal:* the letter's closing praise of God for the gospel
+that discloses to the nations what was silent (Romans 16:25–26; Aquinas, first
+construal; Chrysostom), which Chrysostom and Aquinas read as Paul's (see
+*Paul's doxology* below). Gabriel announces and Mary asks the manner (Luke 1:34).
 *Allegorical:* the mystery is the incarnation itself, foretold and now
 disclosed (Aquinas, second construal); Mary is a type of the Church (Ambrose
-II.7). *Moral:* ask the manner, do not demand a sign; answer the word
-(Ambrose II.15; Bernard 4.8). *Anagogical:* the honour and glory are Jesus
+II.7). *Moral:* Mary believed first and then asked the manner, and did not
+demand a sign (Ambrose II.15; Chrysologus 142); she was urged to answer the word
+and receive the Word (Bernard 4.8). Each of the three says this of Mary. Two
+Fathers draw the hearer's lesson themselves. Bede, in his homily on this
+Gospel, turns her *fiat* to his hearers: following her voice and mind, we are
+to remember that we are Christ's servants, give every member to his service
+(*ejus semper obsequiis omnia corporis nostri membra mancipemus*), and pray with
+the Mother of God *ut fiat nobis secundum verbum ejus* (Hom. I.1, PL 94).
+Chrysologus tells his hearer to believe the conception and not sift it, since
+it stands by God's reason and not by ours (Sermones 141, 143); Chrysostom says
+the like of the mystery in Romans (faith requires obedience, not curiosity).
+That the hearer, like Mary, may still ask *how* in order to obey is the
+editor's join [synthesis]. *Anagogical:* the honour and glory are Jesus
 Christ's, *non ad tempus, sed in saecula saeculorum* (Aquinas on v. 27, under
 his first construal, *Cui, Iesu Christo, est honor et gloria*; he then allows
 the construal "to whom, through Jesus Christ, be glory").
@@ -248,13 +330,35 @@ the construal "to whom, through Jesus Christ, be glory").
 - *Which mystery.* Aquinas prefers the call of the nations, and Chrysostom
   addresses the doxology to Jewish believers anxious about the Law; Lapide's
   mystery is the justification of all nations by faith. Only Aquinas's second
-  construal names the incarnation. The reading must not say that Paul's
+  construal names the incarnation. The reading must not say that the
   doxology is about the Annunciation; it may say the Lectionary sets them side
   by side, and that one Doctor allows the incarnation as the mystery.
+- *Paul's doxology.* The generated chronology row for Romans 16:25–27 prints
+  the doxology's author and date as uncertain. Its basis
+  (`src/sources/chronology/orientation.yaml`) is the sealed NABRE note on
+  Romans 16:25–27, which reports the prayer after chapter 14, 15 or 16, notes
+  that some manuscripts lack it, and leaves Pauline authorship open.
+  Chrysostom (*Hom. in Rom.* 27: "It is always a custom with Paul to conclude
+  his exhortation with prayers and doxologies … And this he does here also")
+  and Aquinas (*Super Rom.* 16, l. 2: the apostle *finit epistolam cum
+  gratiarum actione*, and *Evangelium meum* is *quod ego praedico*) read the
+  doxology as Paul's. The reading may name Paul as the attribution those two
+  witnesses read, but not as settled authorship.
 - *Another hiddenness.* Ambrose (II.3), Bede (on 1:27, *ne partus ejus
   diabolo pateret*) and Bernard (2.13) say that the betrothal hid the virginal
   birth from the devil. That is concealment from the devil, not the silence of
   Romans 16:25. Do not merge them.
+- *Asking and prying.* Ambrose and Chrysologus praise Mary's question;
+  Chrysologus and Chrysostom forbid the hearer to sift what God commands. The
+  two are not in conflict at the places read. Chrysologus gives the ground
+  himself: the judge of hearts saw that she believed against nature and asked
+  the order of a thing already granted, while Zechariah doubted on account of
+  nature (Sermo 142). Bede says the same of the angel's answer: Elizabeth's
+  example is given not to one who disbelieves but *bene jam credenti* (Hom.
+  I.1). A question asked from faith is Mary's; a question that
+  makes belief wait on reason is what he forbids (*ubi totum consistit ex
+  fide*, Sermo 141). The reading may not say that any of them commends
+  curiosity about the manner, or that Bernard addresses his hearers at 4.8.
 - *Mary's purpose of virginity.* Bede (on 1:34, *propositum … virginalem se
   ducere decrevisse*), Bernard (4.3, *votum*) and Lapide (on 1:34, the vow)
   say that her question sets out a resolve of virginity. Ambrose, at II.14–18,
@@ -281,9 +385,12 @@ opens is a person, who opens by her consent.
   eum* need not scandalize, for he is called worm and servant and is sprung
   from the earth.
 - **Jerome** (*In Isaiam* III on 7:14). If *alma* were only a young woman,
-  *quale signum*? The word means a virgin hidden away; the sign is addressed to
-  the house of David; the Virgin herself names him; the reference to Hezekiah
-  is rejected. He who spoke through others now says, "Here I am"; Wisdom builds
+  *quale signum*? The word means a virgin hidden away. On *vocabis* he first
+  reads the address to the house of David: *o domus David, nunc a te
+  appelletur Emmanuel*, since it would prove by events that God was present
+  with it. He then allows a second reading of the Hebrew verb: *potest
+  intelligi et vocabit*, that the Virgin herself will give him the name. The
+  reference to Hezekiah is rejected. He who spoke through others now says, "Here I am"; Wisdom builds
   herself a house (Proverbs 9:1).
 - **Irenaeus** (*Adv. haer.* III.21.6–7, 10, ANF English). The sign is God's,
   "God giving this sign, but man not working it out"; the stone cut without
@@ -304,7 +411,10 @@ opens is a person, who opens by her consent.
 - **Bernard** (*Super Missus est* 2.7). Gideon's fleece is the flesh taken from
   the Virgin without loss to her; the rain falls on the fleece (Psalm 71:6),
   first quietly into the virginal womb, then by the preachers over all the
-  earth. He does not cite Isaiah 45:8 at that place.
+  earth. He does not cite Isaiah 45:8 at that place. **Peter Chrysologus**
+  (Sermo 143) gives the same figure from Psalm 71:6: *caelestis ergo imber
+  virgineum in vellus placido se fudit illapsu*. He too does not cite Isaiah
+  45:8 there.
 - *Liturgical commentators, supporting.* **Rupert of Deutz** (*De div. off.*
   III.6), on the Advent Ember Wednesday: in *Rorate* the prophet expressed the
   angel's address, by which the Word came down into the believing Virgin's
@@ -313,13 +423,23 @@ opens is a person, who opens by her consent.
   secundum verbum tuum*, and buds forth the Saviour, God and man. **Durandus**
   (*Rationale* VI) repeats this for the same Mass, and at VII.9, for the
   Annunciation, makes the clouds preachers and the earth the Virgin *aperta per
-  consensum*. **Schuster** (*Sacramentary* I, pp. 352–353): the dew of Gideon,
+  consensum*. **Sicard of Cremona** (*Mitrale* V.3, PL 213) gives the same
+  reading for the same Ember Wednesday: the Word came down into the hall of
+  the believing Virgin as rain on the fleece. Rupert, at the Ember Wednesday
+  place, also has the prophets, as clouds, rain the Just One, Christ, and his
+  faithful *in terra cordis nostri coelesti doctrina* (PL 170 OCR, line 4229).
+  **Schuster** (*Sacramentary* I, pp. 352–353): the dew of Gideon,
   taken up by the Psalmist and Isaiah, shows the gentle first coming, against
   the sudden second. **Guéranger** (*Liturgical Year* I, pp. 250–251): the
   Communion antiphon praises the Virgin Mother, and applies to the Church,
   which the same God has just visited. Each commentator is cited only for an
   element his Mass shares with this one (the Introit, the Gospel or the
   Communion), as `scope.md` section 3.8 records.
+- *Context only; censured.* **Amalarius** (*Liber officialis* IV.30, PL 105)
+  witnesses that *Rorate* was sung as the Advent Vespers versicle, in the
+  Office and not as an Introit. That is all he is used for. He was censured by
+  a synod at Kiersy (Quierzy) in 838 (see *Standing*), and his reading of the
+  versicle supports no sense or contribution in this reading.
 
 **The inference.** Jerome and Aquinas argue from the word *signum*: what God
 offers as a sign, from the depth or the height, must be beyond nature, so the
@@ -328,13 +448,15 @@ God's work, without human seed. Aquinas and the liturgical commentators then
 read Isaiah 45:8 the same way, as does the interpretation Jerome expounds: what
 comes down is from heaven; what rises springs from earth. The second step is the consent: Rupert and Durandus make
 the earth's opening Mary's *Ecce ancilla*, and Aquinas makes it the opening of
-her affection, mind and womb. Each says this of the Virgin; the moral sense
-below applies her opening to the hearer as [synthesis]. So the sign has two
+her affection, mind and womb. Each says this of the Virgin. One
+ecclesiastical writer, Rupert, goes on to the hearts of the faithful (*in
+terra cordis nostri*); no Father or Doctor read makes that application on
+Isaiah 45:8. So the sign has two
 sides, God's initiative and her free reception, and neither replaces the other.
 
 | Element | Contribution | Class |
 | --- | --- | --- |
-| Entrance antiphon | Heaven rains the Just One; earth opens and buds the Saviour | Jerome; Aquinas; Rupert; Durandus; Schuster |
+| Entrance antiphon | Heaven rains the Just One; earth opens and buds the Saviour | Jerome; Aquinas; Rupert; Sicard; Durandus; Schuster |
 | Collect | The incarnation was made known *Angelo nuntiante*: the cloud's work in Aquinas's figure | Aquinas on 45:8 makes the cloud the angel; join to the Collect [synthesis] |
 | First reading | The Lord asks *Numquid tu aedificabis mihi domum?* (v. 5): the house is God's to build | [synthesis]; Jerome's Proverbs 9:1 is said of Isaiah 7:14, not of 2 Samuel 7 |
 | Responsorial psalm | *Misericordia aedificabitur*: what is built comes from God's mercy | Augustine s. I.3; join [synthesis] |
@@ -342,7 +464,7 @@ sides, God's initiative and her free reception, and neither replaces the other.
 | Alleluia verse | The earth opens: *Ecce ancilla … fiat* | Rupert; Durandus VII.9 (*per consensum*), on the Introit; the verse's words are Luke 1:38, within the Gospel their Masses share. Neither Mass had this Alleluia verse |
 | Gospel | The Spirit comes upon her and the power of the Most High overshadows her (1:35); nothing is impossible with God (1:37) | Aquinas on 45:8 (the Spirit causes the conception); Irenaeus III.21.6–7; Bernard 4.4 |
 | Prayer over the Offerings | The Spirit who by his power filled Mary's womb is asked to sanctify the gifts on the altar | The prayer's own words; join of the gifts to the conception [synthesis] |
-| Preface II | The Virgin Mother bore him with love beyond telling | The Preface's own words; join [synthesis] |
+| Preface II | The Virgin Mother awaited him with love beyond telling; the second sense of *sustinuit*, that she carried him, fits the earth that buds | The Preface's own words; both senses and the choice between them are the editor's lexical judgment (see *Preface II's sustinuit*); join [synthesis] |
 | Communion antiphon | The sign itself: a virgin shall conceive and bear a son, Emmanuel | Jerome; Aquinas; Irenaeus; Guéranger (support) |
 | Prayer after Communion | Those who have received the pledge go forward to the feast of the birth: the sign is near its fulfilment | [synthesis] |
 | Solemn blessing (optional) | The coming in the flesh and the coming in majesty | Schuster's contrast of the two comings, said of the Introit; join [synthesis] |
@@ -353,8 +475,14 @@ interpretation Jerome reports from *quidam*); in Isaiah 7 a sign is offered to t
 Syro-Ephraimite crisis. *Allegorical:* the rain is the Word coming down, the
 earth the Virgin, the bud Christ (Aquinas; Rupert; Durandus). *Moral:* as the
 Virgin opened in affection and in mind before she conceived (Aquinas on 45:8,
-who says this of her alone), the hearer is to open his affection to grace and
-his mind to the word [synthesis]. The fruit that springs up with Christ, Aquinas
+who says this of her alone; Bernard 4.8 likewise bids the Virgin herself
+*Aperi … cor fidei, labia confessioni, viscera Creatori*, and his *Exspectamus
+et nos* puts his hearers only among those who wait on her answer), the hearer
+is to open his affection to grace and his mind to the word. Rupert, an
+ecclesiastical writer, supports the application: the prophets, as clouds, rain
+Christ and his faithful *in terra cordis nostri coelesti doctrina* (*De div.
+off.* III.6). He supports it and does not carry it; with no Father or Doctor
+making it at the places read, the moral sense stays [synthesis]. The fruit that springs up with Christ, Aquinas
 goes on at the same place, is justice, which Christ fulfilled in work, taught
 in word and gave as a gift:
 *Factus est nobis … justitia* (1 Corinthians 1:30). That this gift is the
@@ -378,11 +506,39 @@ in power (Schuster).
 - *Almah.* Jerome and Aquinas defend *virgo* from *alma*; Irenaeus argues
   against Theodotion's and Aquila's "young woman" from the Greek. The
   conclusion is shared; the arguments differ.
-- *Vocabitur and vocabit.* The antiphon has *vocabitur*; Jerome reads that the
-  Virgin herself will name him; Aquinas gives both *vocabit* (the virgin) and
-  *vocabis* (Judah). The reading rests on none of them.
+- *Vocabitur and vocabit.* The antiphon has *vocabitur*. Jerome reads
+  *vocabis* first, of the house of David, and then allows *vocabit*, that the
+  Virgin names him; Aquinas gives both *vocabit* (the virgin) and *vocabis*
+  (Judah). The study must give Jerome's two readings in his order and may not
+  call *vocabit* his only reading. The reading rests on none of them.
 - *Bernard's fleece* is Judges 6 and Psalm 71:6, not Isaiah 45:8. The join of
   his fleece to the antiphon is Rupert's, not Bernard's.
+
+## Preface II's *sustinuit*
+
+The Preface (2002 *Missale Romanum*, Order of Mass no. 34, p. 311) is titled *De
+duplici exspectatione Christi* and says: *Quem praedixerunt cunctorum praeconia
+prophetarum, Virgo Mater ineffabili dilectione sustinuit, Ioannes cecinit
+affuturum et adesse monstravit*. The verb can mean that she awaited him or that
+she carried him. No author read comments on this Preface, so the choice is the
+editor's lexical judgment, made from the Vulgate's use of the verb:
+
+- *To wait for.* Isaiah 25:9, *exspectavimus eum … sustinuimus eum* (Douay:
+  "we have waited for him … we have patiently waited for him"), where the verb
+  stands parallel to *exspectare*; Isaiah 26:8; Psalm 24:3; Psalm 26:14,
+  *Expecta Dominum … et sustine Dominum* ("wait thou for the Lord"); Psalm
+  32:20, *Anima nostra sustinet Dominum* ("waiteth for the Lord").
+- *To bear or carry.* Isaiah 1:14, *laboravi sustinens* ("I am weary of
+  bearing them"); Isaiah 64:3, *non sustinebimus* ("we shall not bear them").
+
+The Preface's title names a waiting, and its sentence is a list of those who
+looked for him: the prophets foretold him, John sang that he would come and
+showed him present. Set in that list, *sustinuit* most naturally says that the
+Virgin Mother awaited him, with love beyond telling. The study gives
+"awaited" as the first sense and "carried" as a sense the word also bears, and
+names the choice as the editor's. It should not present "bore" as the
+Preface's only meaning. The shared owner's summary of the Preface, which gives
+"bore", is noted in `scope.md` for its owner.
 
 ## Comparison
 
@@ -414,8 +570,8 @@ in power (Schuster).
 | To whom is 2 Samuel 7:14 spoken? | Christ, Solomon a shadow (Augustine) | Not needed | Not needed |
 | What does the psalm's lament mean? | God deferred, not removed, his Christ (Augustine) | Not needed | Not needed |
 | What is the mystery of Romans 16:25? | Includes the Son of David (Romans 1:3, synthesis) | The incarnation, by Aquinas's second construal; the nations, by his first | Not needed |
-| Why does Mary ask "how"? | Not needed | She knew *that* from Isaiah, not *how* (Ambrose, Bede, Bernard) | She asks how a virgin will conceive; the answer is the Spirit (Bernard 4.4) |
-| What does *aperiatur terra* mean? | Not needed | Not needed | The Virgin opened by consent (Rupert, Durandus) and in affection, mind and womb (Aquinas); the hearer's like opening of affection and mind is [synthesis] |
+| Why does Mary ask "how"? | Not needed | She knew *that* from Isaiah, not *how* (Ambrose, Bede, Bernard); she believed first, and God judged her heart (Chrysologus) | She asks how a virgin will conceive; the answer is the Spirit (Bernard 4.4) |
+| What does *aperiatur terra* mean? | Not needed | Not needed | The Virgin opened by consent (Rupert, Durandus) and in affection, mind and womb (Aquinas); the faithful's hearts (Rupert, supporting); the hearer's opening of affection and mind is [synthesis] |
 | Why is Isaiah 7:14 a sign? | Spoken to David's house | It was written before | It exceeds nature and is God's act (Jerome, Aquinas, Irenaeus) |
 
 ## The consequential-difficulty test
@@ -452,7 +608,11 @@ in power (Schuster).
   the incarnation, Romans 16 states in doctrine what Luke 1 narrates.
 - **Luke 1:34.** Words: *Quomodo fiet istud, quoniam virum non cognosco?*
   Ambrose: she believed, and asked the manner, unlike Zechariah who asked a
-  sign; she had read Isaiah 7:14. Bede: she set out her resolve to lead a
+  sign; she had read Isaiah 7:14. Chrysologus: both asked, and only Zechariah
+  was rebuked, because God judged their hearts and not their words; she
+  believed against nature and asked the order of the whole (Sermo 142). Bede's
+  homily: she was certain it would be fulfilled and asked in what order, since
+  the prophet had not said how (Hom. I.1). Bede, *In Lucam*: she set out her resolve to lead a
   virginal life (*propositum … virginalem se ducere decrevisse*), and, as in
   Ambrose, she asked the order of the obedience asked of her, not a sign; she
   had read Isaiah 7:14 but not how. Bernard: she does not doubt the fact; her
@@ -487,6 +647,67 @@ synthesis** is the three controlling claims and every join marked above.
 *Rorate* to the Annunciation and to Mary's *Ecce ancilla*, in the older Mass
 whose Gospel this is; Durandus names *Ecce virgo concipiet* as that Mass's
 Communion. Ambrose joins Isaiah 7:14 to Luke 1:34. Eusebius, Bellarmine and
-Bede join Psalm 88 or 2 Samuel 7 to Luke 1:32–33. Aquinas, on Isaiah 45:8,
+Bede join Psalm 88 or 2 Samuel 7 to Luke 1:32–33. Sicard joins *Rorate* to
+the Annunciation in the same Ember Wednesday Mass as Rupert, and Rupert at
+that place carries the verse on to the hearts of the faithful (*in terra cordis
+nostri*). Amalarius, who is censured, is cited for no join: he is context only,
+for *Rorate* as the Advent Vespers versicle. Chrysologus joins Psalm 71:6 to the Annunciation and
+tells his hearer to believe the conception and not sift it. Aquinas, on Isaiah 45:8,
 joins the antiphon's verse to Luke 1:31, 1:45 and Romans 1:2. No author read
 joins Romans 16:25–27 to the Annunciation, or any Missal oration to a reading.
+
+## Revision of 8 December 2026
+
+The research stage of the revision run changed this document as follows. The
+three readings and their controlling claims are unchanged.
+
+- **Reading 2, moral sense and inference (RES-012).** Ambrose (II.15–16) and
+  Bernard (4.8) speak of Mary and to Mary; neither applies her question or her
+  answer to the hearer at those places, and Ambrose's *obsequium* is hers. The
+  application to the hearer now rests on two Fathers who make it themselves,
+  Bede in his homily on this Gospel (Hom. I.1) and Peter Chrysologus, also a
+  Doctor (Sermones 141 and 143), with Chrysostom on Romans; what remains of
+  the join is marked [synthesis]. A new limit,
+  *Asking and prying*, works through the apparent conflict between praising
+  Mary's question and forbidding the hearer's curiosity, on Chrysologus's own
+  ground (Sermo 142).
+- **Bede's homily, Athanasius and Augustine's *Quaestiones* added.** Bede's homily on this Gospel (PL 94)
+  turns Mary's *fiat* to his hearers and states that the prophet foretold the
+  conception and left its manner to the angel; it now carries the hearer's
+  application in Reading 2 with Chrysologus. Athanasius on Psalm 88 (PG 27)
+  joins the oath of v. 4 to 2 Samuel 7 and is added to Reading 1. Augustine's
+  *Quaestiones evangeliorum* II.1, on Zechariah's silence as the silence of
+  prophecy until its fulfilment, is added to Reading 2 as an analogue. None of
+  the three had been read by the first run.
+- **Peter Chrysologus added.** His *Sermones* 140–144 on Luke 1:26–38 (PL 52,
+  public domain, held) are direct exegesis of this Gospel by a Doctor and had
+  not been searched. He is added to Reading 2's author evidence, its Gospel
+  and Alleluia rows and the Luke 1:34 difficulty, and to Reading 3's fleece
+  figure as an analogue.
+- **Jerome on Isaiah 7:14 (RES-013).** Jerome reads *vocabis*, of the house of
+  David, first, and then allows *vocabit*, of the Virgin. Both places now give
+  his two readings in his order.
+- **Preface II (STU-013).** The rows that said the Virgin Mother "bore" him
+  now give "awaited" first and "carried" as the second sense, and a new section
+  sets out the Vulgate usage behind that judgment.
+- **Liturgical commentators.** Sicard of Cremona and Amalarius, held and not
+  searched before, were read. Sicard is added to Reading 3's supporting
+  witnesses for the Introit, an element his Mass shares with this one. Rupert
+  now supports (without carrying) the moral sense of Reading 3.
+- **Amalarius withdrawn as support (RES-015; research iteration 1).** The
+  author-standing registry records his censure by a synod held at Kiersy
+  (Quierzy) in 838, for his opinion concerning the signification of the parts
+  of the divided Host at Mass. The standing paragraph now records it and counts
+  three censured writers. Under the profile a censured writer supplies
+  structural and contextual evidence only, so Amalarius no longer supports
+  Reading 3's inference, its Entrance antiphon row, its moral sense, the
+  *aperiatur terra* comparison or the editor-synthesis paragraph. He stays only
+  as context, for *Rorate* sung as the Advent Vespers versicle. The application
+  to the faithful's hearts rests on Rupert alone, as support that does not
+  carry it, and the moral sense stays [synthesis].
+- **The Romans doxology's attribution (RES-016, advisory; research
+  iteration 1).** Reading 2 has a new limit, *Paul's doxology*: the
+  chronology row prints the author and date as uncertain, on the NABRE note
+  that leaves Pauline authorship open, and Chrysostom and Aquinas read the
+  doxology as Paul's. The literal sense now names Paul as their
+  attribution.
