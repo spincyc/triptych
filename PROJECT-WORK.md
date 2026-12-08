@@ -11,7 +11,7 @@ Last reconciled: 2026-12-07.
 
 <!-- promised-deliverable: claude-pc-s04-advent-year-b-2026-12-20 -->
 
-**Accepted and archived; publication to `main` pending.** On 2026-12-07 the
+**Complete and verified live.** On 2026-12-07 the
 maintainer asked for the Claude Novus Ordo proper-study documents for the
 Fourth Sunday of Advent, with publication to `main` on completion.
 
@@ -45,6 +45,22 @@ Advisories stand. STU-014, STU-015, HOM-006, STU-016, SYN-008 and STU-013 are
 worth a first revision. The run is archived in the leaf; the driver's account,
 with the defects left for other owners, is
 [CYCLES.md](workflows/reviews/claude-pc-s04-production-2026-12-07/CYCLES.md).
+
+`main` took the work as a fast-forward to `5ca89a3c28` after every deployment
+gate passed locally, and the Pages run deployed that commit
+([47960605956](https://github.com/spincyc/triptych/actions/runs/47960605956)).
+The live study, concise study and homily readers, their three print pages, the
+Novus Ordo catalog and the GPT `pc-s04` readers and print pages match the local
+build byte for byte, and the publication manifest is equal as JSON. Native
+print compiled the study at 28 pages, the concise study at 12 and the homily
+at 4.
+
+Merging `main` brought 5 commits, among them a Catena expansion over the
+post-Exodus Old Testament books. It conflicted in `fragment-loci.yaml`, where
+this run's twenty Psalm 88 edges were appended to main's text, in the
+generated Catena and Septuagint registers, which were regenerated, and in the
+derived release and index files, which were refreshed. The source-family
+ledger was reconciled to the merged catalog.
 
 ## Claude 1962 Fourth Sunday of Advent, 2026-12-20
 
