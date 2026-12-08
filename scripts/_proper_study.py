@@ -965,7 +965,7 @@ def check(root: Path, provider: str, document: str, phase: str,
           edition: str | None, *, require_presentation: bool = False,
           require_format: bool = False, require_authority: bool = False,
           require_orientation: bool = False, require_orientation_v2: bool = False,
-          require_orientation_v3: bool = False,
+          require_orientation_v3: bool = False, require_orientation_v4: bool = False,
           require_source_dispositions: bool = False, mode: str = "print") -> None:
     if mode not in {"source", "print"}:
         raise ValueError("publication mode must be source or print")
@@ -995,10 +995,13 @@ def check(root: Path, provider: str, document: str, phase: str,
     # authors wherever the manifest declares the contract.
     authority_contract(manifest(leaf), required=require_authority)
     from _proper_chronology import presentation_contract as chronology_presentation
-    declared = chronology_presentation(leaf, required=require_orientation or require_orientation_v2,
-                                       current=require_orientation_v3)
+    declared = chronology_presentation(
+        leaf, required=require_orientation or require_orientation_v2 or require_orientation_v3,
+        current=require_orientation_v4)
     if require_orientation_v2 and declared == "orientation-v1":
         raise ValueError("orientation-v2 or later is required")
+    if require_orientation_v3 and declared in ("orientation-v1", "orientation-v2"):
+        raise ValueError("orientation-v3 or later is required")
     if phase == "content":
         components(root, provider, document, "content", edition)
     elif phase == "artifacts":
@@ -1032,7 +1035,10 @@ def main() -> int:
     parser.add_argument("--require-orientation-v2", action="store_true",
                         help="require orientation-v2 or later (historical proper-study v12 gate)")
     parser.add_argument("--require-orientation-v3", action="store_true",
-                        help="require the complete provider-neutral chronology table")
+                        help="require orientation-v3 or later, the complete provider-neutral "
+                             "chronology table (historical gate before proper-study v21)")
+    parser.add_argument("--require-orientation-v4", action="store_true",
+                        help="require the current chronology presentation, orientation-v4 (proper-study v21)")
     parser.add_argument("--require-source-dispositions", action="store_true",
                         help="require exact source registration and explicit fragment admission dispositions (proper-study v15)")
     parser.add_argument("--date", default="undated")
@@ -1078,6 +1084,7 @@ def main() -> int:
                   require_orientation=args.require_orientation,
                   require_orientation_v2=args.require_orientation_v2,
                   require_orientation_v3=args.require_orientation_v3,
+                  require_orientation_v4=args.require_orientation_v4,
                   require_source_dispositions=args.require_source_dispositions, mode=args.mode)
     except (OSError, ValueError, KeyError, subprocess.TimeoutExpired) as error:
         print(f"proper-study: {error}", file=sys.stderr)

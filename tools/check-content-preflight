@@ -46,6 +46,7 @@ EXAMPLES = {
                 "references-used: 29 entries, every one used in the body",
                 "relation-coverage: 4 relations, every element key claimed by the unit that carries its evidence",
                 "restricted-not-reproduced: 98 bound sources, 45 of them restricted, none reproduced",
+                "section-references: not in scope: only a schema-2 proper study is set on the unnumbered propers format",
                 "structural-meta-labels: not in scope: the leaf does not state proper v24 or later or proper-finish v2 or later",
                 "unquoted-not-quoted: 0 sources declared unquoted, none attributed a quotation",
             ),
@@ -160,6 +161,7 @@ EXAMPLES = {
                 "references-used",
                 "relation-coverage",
                 "restricted-not-reproduced",
+                "section-references",
                 "structural-meta-labels",
                 "unquoted-not-quoted",
             ),
@@ -2783,7 +2785,7 @@ def check_chronology_annotations_current(
     found = _corpus_answer(leaf, root, assembly)
     projection = wiring.annotations(found)
     rendered = wiring.render_annotations_tex(projection)
-    if found.presentation == wiring.ORIENTATION_V3:
+    if wiring.shared_table(found.presentation):
         table_path = leaf / wiring.ORIENTATION_TABLE_RECORD
         if (not _source_exists(table_path, assembly)
                 or _source_text(table_path, assembly) != wiring.render_orientation_table(projection)):
@@ -2815,7 +2817,7 @@ def _orientation_tables(printed, found, leaf, *, required):
     """A row's passage, subject and dates are generated as one indivisible unit."""
     wiring = _wiring()
     projection = wiring.annotations(found)
-    shared = found.presentation == wiring.ORIENTATION_V3
+    shared = wiring.shared_table(found.presentation)
     expected = {row.key: row for row in (wiring.compact_orientation_rows(projection)
                                         if shared else projection.orientation_rows)}
     problems, cleaned, seen = [], {}, 0
@@ -2967,7 +2969,7 @@ def check_chronology_claims_supported(leaf: Path, root: Path,
     if orientation:
         orientation_problems, printed, orientation_seen = _orientation_tables(
             printed, found, leaf, required=macros or (
-                found.presentation == _wiring().ORIENTATION_V3
+                _wiring().shared_table(found.presentation)
                 and edition in {RESEARCH_EDITION, SYNTHESIS_EDITION}
                 and (assembly is None or leaf / _wiring().ORIENTATION_TABLE_RECORD
                      in assembly.files(leaf))))
@@ -2975,7 +2977,7 @@ def check_chronology_claims_supported(leaf: Path, root: Path,
             orientation_problems.append("orientation page two uses generated rows, not element-wide date cells")
     elif any(r"\chronologyorientationrow" in text for text in printed.values()):
         orientation_problems.append("orientation rows require chronology_presentation = "
-                                    "'orientation-v1', 'orientation-v2' or 'orientation-v3'")
+                                    "'orientation-v1', 'orientation-v2', 'orientation-v3' or 'orientation-v4'")
     # `claims` is the complete per-locus audit union. Only
     # `publication_claims` is the exact assertion-identity intersection across
     # every locus an element appoints, and therefore safe to print once as the
@@ -3946,9 +3948,56 @@ def check_structural_meta_labels(
     )
 
 
+# A cross-reference by counter. `src/common/propers-format.tex` sets
+# `secnumdepth` to 0, so no section or appendix of a schema-2 proper study has
+# a number in either output. `\ref` to one prints an empty number in print --
+# "(section )" -- and the web converter, which numbers what pandoc numbers,
+# gave it pandoc's own count of the headings or the bare label: a 2026-12-07
+# cold web review found "section [sec:house-for-ever]" and "Appendix 8" in a
+# study that had passed every other check, and the repair reopened the study,
+# both companions and every review after them. Every `\ref` in the liturgy
+# corpus names a `sec:` or `app:` label, so the whole family is refused here
+# rather than guessed at; `\nameref`, `\pageref` and `\hyperref[...]{...}`
+# print words or a page and stay.
+#
+# Version-bound like the structural labels below: leaves published before
+# `proper-study` v21 remain valid until a substantive revision binds them to
+# it, and `provenance-matches-run` holds the stated version to the live run.
+SECTION_REFERENCE = re.compile(r"\\(?:auto|c|C|v)?ref\*?\{([^{}]*)\}")
+SECTION_REFERENCES_FROM = ("proper-study", 21)
+
+
+def check_section_references(leaf: Path, root: Path,
+                             edition: str = LEAF_EDITION
+                             ) -> tuple[list[str], str]:
+    """No reader-facing reference prints a section number the study lacks."""
+    if not three_document_study(leaf):
+        return [], ("not in scope: only a schema-2 proper study is set on the "
+                    "unnumbered propers format")
+    production = _stated_production(leaf)
+    workflow, version = SECTION_REFERENCES_FROM
+    if production is None or production[0] != workflow or production[1] < version:
+        return [], (f"not in scope: the leaf does not state {workflow} "
+                    f"v{version} or later")
+    files = reader_facing(leaf, edition)
+    problems = []
+    for path in files:
+        where = path.relative_to(leaf).as_posix()
+        text = uncommented(edition_text(leaf, path, edition))
+        for hit in SECTION_REFERENCE.finditer(text):
+            line = text.count("\n", 0, hit.start()) + 1
+            problems.append(
+                f"{where}:{line}: {hit.group(0)} refers to a section by its "
+                f"number, but this study's sections are unnumbered: print "
+                f"sets an empty number and the web page a heading count or "
+                f"the bare label. Name the section in words")
+    return problems, (f"{len(files)} reader-facing files, no section referred "
+                      f"to by number")
+
+
 # Every check takes `(leaf, root, edition)` whether or not the edition changes
 # what it reads, so that `main` dispatches one way and a check cannot be added
-# that quietly ignores the flag it was handed. Six of the twelve do narrow --
+# that quietly ignores the flag it was handed. Seven of the thirteen narrow --
 # they read the leaf's prose through `leaf_tex` or `reader_facing` -- and the
 # rest read one record for the whole leaf, where an edition is not a thing a
 # TOML file has. `synthesis-preflight` runs only the narrowing ones, for the
@@ -3964,6 +4013,7 @@ CHECKS = {
     "references-used": check_references_used,
     "relation-coverage": check_relation_coverage,
     "restricted-not-reproduced": check_restricted_not_reproduced,
+    "section-references": check_section_references,
     "structural-meta-labels": check_structural_meta_labels,
     "unquoted-not-quoted": check_unquoted_not_quoted,
 }

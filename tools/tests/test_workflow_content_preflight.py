@@ -107,6 +107,11 @@ PROBE_CHECKS = tuple(check for check in TREE_CHECKS
                      if check not in PROBE_ONLY_ABSENT)
 CHECKS = (LEAF_CHECKS + STRUCTURAL_CHECKS + (RUN_CHECK,)
           + CHRONOLOGY_CHECKS + PROSE_CHECKS)
+# Written after this pipeline was retired, so its frozen gate cannot declare
+# it. It binds only leaves that state `proper-study` v21 or later, and that
+# workflow's study, synthesis and homily preflights run it.
+LATER_CHECKS = ("section-references",)
+LATER_STAGES = ("study-preflight", "synthesis-preflight", "homily-preflight")
 # The five names a gate command may substitute from the run itself, and the
 # option each is handed to the tool as.
 RUN_PLACEHOLDERS = {
@@ -212,14 +217,22 @@ class TopologyTests(unittest.TestCase):
         listed = subprocess.run(
             [str(ROOT / "tools" / TOOL), "--list"],
             capture_output=True, text=True, cwd=ROOT).stdout.split()
-        self.assertEqual(sorted(listed), sorted(CHECKS),
+        self.assertEqual(sorted(listed), sorted(CHECKS + LATER_CHECKS),
                          "the tool's own listing and this suite disagree "
                          "about which checks exist")
         self.assertEqual(
-            sorted(check_commands()), sorted(listed),
+            sorted(check_commands()),
+            sorted(check for check in listed if check not in LATER_CHECKS),
             "the content-preflight gate and the tool disagree about which "
             "checks run; a check the tool implements and the pipeline does "
             "not declare never runs at all")
+        study = json.loads((ROOT / "workflows/pipelines/proper-study.json")
+                           .read_text(encoding="utf-8"))
+        declared = {stage["id"]: {check["id"] for check in stage.get("checks", [])}
+                    for stage in study["stages"]}
+        for name in LATER_STAGES:
+            with self.subTest(stage=name):
+                self.assertLessEqual(set(LATER_CHECKS), declared[name])
 
     def test_every_check_is_one_command_over_the_run_s_own_arguments(self):
         commands = check_commands()
@@ -1449,7 +1462,7 @@ class ProvenanceCheckTests(unittest.TestCase):
         listed = subprocess.run(
             [str(ROOT / "tools" / TOOL), "--list"],
             capture_output=True, text=True, cwd=ROOT)
-        self.assertEqual(listed.stdout.split(), sorted(CHECKS))
+        self.assertEqual(listed.stdout.split(), sorted(CHECKS + LATER_CHECKS))
 
 
 class DrivenRunTests(RoutingCase):

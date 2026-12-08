@@ -16,7 +16,7 @@ preserves the established first four pages for the concise companion when
 printed, while its remaining argument and the expansive study follow their
 distinct roles. Read
 `guidance/liturgy/propers-three-documents.md` for the owning standard. The
-`proper-study` workflow is at version 20. Its current path publishes source
+`proper-study` workflow is at version 21. Its current path publishes source
 and reader editions; optional print rendering is separate. The version
 paragraphs below retain the contracts of earlier runs.
 
@@ -47,7 +47,7 @@ complete adopted expansion; mixed or partial shapes fail closed. Other
 postconciliar families require an explicit registry resolver rather than a
 grammar-only pass.
 
-### Current source and reader path: version 20
+### Current source and reader path: version 21
 
 The sequence is context, research, reusable source registration, cold research
 review, expansive study and cold review, concise study and cold review, homily
@@ -70,6 +70,25 @@ new worker with no authoring conversation history, exactly the compiled packet
 and its result destination. Never prefill a PASS from preparatory work or use
 an author as the cold reviewer of that work. Follow each packet's repair route;
 the linear diagram shows the passing path, not permission to bypass a loop.
+
+Version 21 adds `section-references` to the study, synthesis and homily
+preflights. The propers format leaves every section unnumbered, so a `\ref`
+prints an empty number in print and a heading count or a bare label on the
+web page; a study names a section in words. The check binds leaves that state
+`proper-study` v21 or later, so earlier publications stay valid until their
+next revision. A cold web review of the Claude postconciliar Fourth Sunday of
+Advent found four such references after every other check had passed, and its
+repair reopened the study, both companions and every later review
+([production record](reviews/claude-pc-s04-production-2026-12-07/CYCLES.md)).
+
+Version 21 also makes `orientation-v4` the presentation new runs declare and
+the preflights and research gate require (`--require-orientation-v4`). It keeps
+v3's rows, order and sealed evidence and changes only what the reader sees on
+the Scriptural Date and Location page: book names without a stray period, plain
+locators, written-out source names, and no production vocabulary
+([Scripture chronology §14.1](../guidance/scripture-chronology.md#141-the-propers-wired)). Published
+v1, v2 and v3 leaves keep regenerating their own bytes until a revision moves
+them; moving another provider's leaf needs that provider's authority.
 
 Version 20 directs authors and cold reviewers to the revision guidance tried
 on the First Sunday of Advent. The shared packet also directs research to the

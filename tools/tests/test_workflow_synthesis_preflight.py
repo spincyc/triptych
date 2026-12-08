@@ -111,6 +111,12 @@ NOT_IN_THE_GATE = (
     "chronology-annotations-current",
     "chronology-claims-supported",
 )
+# Added after both pipelines were retired, so their frozen gates never run it.
+# It binds only leaves that state proper-study v21 or later, whose own
+# synthesis-preflight runs it.
+AFTER_THE_GATE = (
+    "section-references",
+)
 
 LOADER = importlib.machinery.SourceFileLoader(
     "triptych_synthesis_preflight_tool", str(PREFLIGHT))
@@ -287,7 +293,7 @@ class CheckListTests(unittest.TestCase):
             [str(PREFLIGHT), "--list"],
             capture_output=True, text=True, cwd=ROOT).stdout.split()
         self.assertEqual(sorted(listed),
-                         sorted(GATE_CHECKS + NOT_IN_THE_GATE),
+                         sorted(GATE_CHECKS + NOT_IN_THE_GATE + AFTER_THE_GATE),
                          "the tool's own listing and this file disagree "
                          "about which checks exist")
         for name in PIPELINE_NAMES:

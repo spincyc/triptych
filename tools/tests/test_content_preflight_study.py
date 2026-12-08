@@ -245,6 +245,46 @@ class StudyPreflightTests(StudyLeaf, unittest.TestCase):
         self.assertTrue(self.check("structural-meta-labels", "homily")[0])
         self.assertEqual(self.check("structural-meta-labels", "research")[0], [])
 
+    def test_a_section_referred_to_by_number_is_refused_in_its_own_edition(self):
+        # Sections are unnumbered (`src/common/propers-format.tex`), so a
+        # counter reference prints "(section )" and converts to a heading
+        # count or the bare label; words, a page or a named link stay.
+        self.write_provenance(version="21")
+        self.write("homily", "\\section*{Mercy}\nSee section~\\ref{sec:mercy} and "
+                             "Appendix~\\autoref{app:scope}.\n")
+        problems = self.check("section-references", "homily")[0]
+        self.assertEqual(len(problems), 2)
+        self.assertTrue(problems[0].startswith("sections/homily.tex:2: \\ref{sec:mercy}"))
+        self.assertIn("\\autoref{app:scope}", problems[1])
+        self.assertEqual(self.check("section-references", "research")[0], [])
+        self.write("homily", "\\section*{Mercy}\nSee the section on mercy "
+                             "(p.~\\pageref{sec:mercy}), \\nameref{sec:mercy}, "
+                             "\\hyperref[sec:date-location]{Scriptural Date and Location}.\n"
+                             "% section~\\ref{sec:mercy} in a comment prints nothing\n")
+        self.assertEqual(self.check("section-references", "homily")[0], [])
+
+    def test_section_references_leave_a_schema_one_leaf_alone(self):
+        self.write_provenance(version="21")
+        (self.leaf / "proper-components.toml").write_text("schema = 1\n")
+        self.write("research", "See section~\\ref{sec:mercy}.\n")
+        problems, summary = self.check("section-references", "research")
+        self.assertEqual(problems, [])
+        self.assertTrue(summary.startswith("not in scope"))
+
+    def test_section_references_bind_from_proper_study_v21(self):
+        # Published before the rule, a leaf stays valid until revised.
+        self.write("research", "See section~\\ref{sec:mercy}.\n")
+        for version in ("1", "20"):
+            self.write_provenance(version=version)
+            problems, summary = self.check("section-references", "research")
+            self.assertEqual(problems, [])
+            self.assertEqual(summary, "not in scope: the leaf does not state "
+                                      "proper-study v21 or later")
+        self.write_provenance(workflow="proper", version="29")
+        self.assertEqual(self.check("section-references", "research")[0], [])
+        self.write_provenance(version="21")
+        self.assertTrue(self.check("section-references", "research")[0])
+
     def test_no_date_table_record_or_annotation_is_required_when_no_date_prints(self):
         for edition in ("research", "synthesis", "homily"):
             for check in ("chronology-record-current", "chronology-annotations-current",

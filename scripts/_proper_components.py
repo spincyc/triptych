@@ -392,11 +392,11 @@ def presentation_sources(data: dict, leaf: Path, provider_root: Path,
                          records: dict, *, check_files: bool) -> None:
     """Check declared membership and source-owned markers, not prose quality."""
     from _proper_chronology import (presentation_contract as chronology_presentation,
-                                   ORIENTATION_V3, ORIENTATION_TABLE_RECORD)
+                                   shared_table, ORIENTATION_TABLE_RECORD)
 
     presentation = chronology_presentation(leaf)
     orientation = bool(presentation)
-    shared = presentation == ORIENTATION_V3
+    shared = shared_table(presentation)
     table_path = (leaf / ORIENTATION_TABLE_RECORD).resolve()
     mapping = data.get("presentation")
     if not isinstance(mapping, dict) or set(mapping) != set(PRESENTATION_ROLES):

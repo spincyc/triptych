@@ -97,7 +97,7 @@ class DefinitionTests(unittest.TestCase):
         self.assertTrue(all("proper-study/contract.md" in stage.get("fragments", [])
                             for stage in self.stages.values() if stage["type"] != "gate"))
 
-    def test_current_gates_and_research_require_orientation_v3(self):
+    def test_current_gates_and_research_require_orientation_v4(self):
         self.assertGreaterEqual(self.workflow["version"], 12)
         gates = [check["command"] for stage in self.workflow["stages"]
                  for check in stage.get("checks", [])
@@ -105,19 +105,28 @@ class DefinitionTests(unittest.TestCase):
                  and any("--phase " + name in check["command"]
                          for name in ("content", "artifacts", "publication"))]
         self.assertEqual(len(gates), 5)
-        self.assertTrue(all("--require-orientation-v3" in command for command in gates))
+        self.assertTrue(all("--require-orientation-v4" in command for command in gates))
         fragments = ROOT / "workflows/fragments/proper-study"
-        self.assertIn("--presentation orientation-v3 --write", (fragments / "research.md").read_text())
+        self.assertIn("--presentation orientation-v4 --write", (fragments / "research.md").read_text())
         for path in fragments.glob("*.md"):
-            self.assertNotIn("orientation-v1", path.read_text(), path.name)
-            self.assertNotIn("orientation-v2", path.read_text(), path.name)
+            for retired in ("orientation-v1", "orientation-v2", "orientation-v3"):
+                self.assertNotIn(retired, path.read_text(), path.name)
         with tempfile.TemporaryDirectory(dir=SCRATCH) as directory:
             leaf = Path(directory)
+            for value in ("orientation-v1", "orientation-v3"):
+                (leaf / "proper-components.toml").write_text(
+                    f'schema = 2\nchronology_presentation = "{value}"\n')
+                with patch.object(study, "scope"), patch.object(study, "leaf_path", return_value=leaf), \
+                        patch.object(study, "manifest", return_value={"schema": 2}), \
+                        self.assertRaisesRegex(ValueError, "orientation-v4"):
+                    study.check(ROOT, "gpt", TLM, "content", "research", require_orientation=True,
+                                require_orientation_v4=True)
+            # The historical v3 gate still admits v3 and refuses older declarations.
             (leaf / "proper-components.toml").write_text(
-                'schema = 2\nchronology_presentation = "orientation-v1"\n')
+                'schema = 2\nchronology_presentation = "orientation-v2"\n')
             with patch.object(study, "scope"), patch.object(study, "leaf_path", return_value=leaf), \
                     patch.object(study, "manifest", return_value={"schema": 2}), \
-                    self.assertRaisesRegex(ValueError, "orientation-v3"):
+                    self.assertRaisesRegex(ValueError, "orientation-v3 or later"):
                 study.check(ROOT, "gpt", TLM, "content", "research", require_orientation=True,
                             require_orientation_v3=True)
 

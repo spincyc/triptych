@@ -430,7 +430,12 @@ every distinct directly appointed passage once, in canonical then verse order,
 with composition, attributed setting, narrated event and their alternatives,
 relation labels and unresolved states kept apart, from the leaf's own record.
 Authors write no date prose, setting notes or date footnotes on either page or
-about it elsewhere; a study may name the appendix (`\ref{sec:date-location}`).
+about it elsewhere. A study may name the appendix in words, as Scriptural Date
+and Location, or link it with `\hyperref[sec:date-location]{Scriptural Date
+and Location}`. The propers format leaves every section unnumbered, so no
+section is named by `\ref` or by a number: print sets an empty number and the
+web page a heading count or the bare label. The `section-references` preflight
+refuses it from `proper-study` v21.
 The owning family's evidence rules -- the
 [1962 page-2 rules](roman-1962-propers.md#page-2-scriptural-date-and-location) and
 the [postconciliar reader sequence](postconciliar-propers.md#reader-facing-order)
@@ -450,7 +455,7 @@ a formerly date-free study's approval does not cover newly added dates.
 
 The page answers three connected questions: which appointed passage is this,
 what happens or is written and where, and when does that particular thing
-belong? Declare `chronology_presentation = "orientation-v3"` and import the
+belong? Declare `chronology_presentation = "orientation-v4"` and import the
 complete generated table defined in [Scripture chronology
 §14.1](../scripture-chronology.md#141-the-propers-wired), in the shared
 `chronologysharedtable`. Its columns are **Passage**, **Context**, and **Date**.

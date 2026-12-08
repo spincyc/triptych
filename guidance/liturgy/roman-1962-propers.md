@@ -438,7 +438,8 @@ leaf on a [document type](../document-schemas.md#document-types) receives this
 page from the `scriptural-date-location` projection, placed where its type puts
 page 2, with the content model of
 [Scripture chronology §14.1](../scripture-chronology.md#141-the-propers-wired):
-the shared orientation-v3 table, generated whole from the leaf's chronology
+the shared orientation-v3 table (or its orientation-v4 reader form, which new
+runs declare), generated whole from the leaf's chronology
 record, with generated evidence notes in the expansive study. The evidence
 requirements below -- the inventory, the distinctions between attribution,
 setting, event and composition, the traditional answer foregrounded and the

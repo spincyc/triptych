@@ -1,7 +1,7 @@
 """The Scriptural Date and Location page of a proper study.
 
 Owns, for one proper leaf: the chronology record, its sealed annotations and
-the shared orientation-v3 table under ``research/``, and the two generated
+the shared orientation-v3 or -v4 table under ``research/``, and the two generated
 page variants under ``generated/``. The record and the page are therefore
 refreshed by one command and held current by one check; the page's content
 model is ``scripts/_proper_chronology_page.py``.

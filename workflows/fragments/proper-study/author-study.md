@@ -60,12 +60,14 @@ the future concise opening roles. Declare
 qualifies them to support the interpretation. Follow the checker and owning profile for exact
 fields. Each interpretive lane
 is a separate component. Keep shared source ownership and references explicit.
-Declare `chronology_presentation = "orientation-v3"` for the shared table.
+Declare `chronology_presentation = "orientation-v4"` for the shared table.
 Declare the study's chronology component at the generated appendix,
 `generated/scriptural-date-location.tex`, with
 `research/chronology-annotations.tex` and `research/chronology-table.tex` as
 its references. Write no date prose, setting notes or date footnotes; where the
-study needs the chronology it names the appendix (`\ref{sec:date-location}`).
+study needs the chronology it names the appendix in words, Scriptural Date and
+Location. Sections are unnumbered: name every section in words, never by
+`\ref` or a number.
 
 Follow `guidance/web-editions.md` for appointed-text anchors: author exactly
 one explicit `\label{proper-<element-key>}` for every declared element key,

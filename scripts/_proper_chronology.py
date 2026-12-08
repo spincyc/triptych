@@ -89,11 +89,72 @@ ANNOTATIONS_GENERATOR = "tools/tpt proper-chronology annotations"
 # artifact; its `% presentation:` header says which one generated it.
 # `orientation-v3` (2026-11-03) owns the complete table and compact, sourced
 # descriptions, so providers cannot vary presentation for the same inputs.
+# `orientation-v4` (2026-12-08) is v3's table and rows in reader form: a Douay
+# book name that is a whole word takes no abbreviation period ("2 Kings 7:1",
+# not "2 Kings. 7:1"), and corpus and library wording printed on the page
+# loses its production vocabulary (`reader_text`, and the page's source
+# labels). Row identity, order and every sealed audit argument are v3's.
 ORIENTATION_V1 = "orientation-v1"
 ORIENTATION_V2 = "orientation-v2"
 ORIENTATION_V3 = "orientation-v3"
-ORIENTATION_PRESENTATIONS = (ORIENTATION_V1, ORIENTATION_V2, ORIENTATION_V3)
-ORIENTATION_PRESENTATION = ORIENTATION_V3
+ORIENTATION_V4 = "orientation-v4"
+ORIENTATION_PRESENTATIONS = (ORIENTATION_V1, ORIENTATION_V2, ORIENTATION_V3, ORIENTATION_V4)
+ORIENTATION_PRESENTATION = ORIENTATION_V4
+# The presentations that own the complete provider-neutral shared table.
+SHARED_TABLE_PRESENTATIONS = (ORIENTATION_V3, ORIENTATION_V4)
+
+
+def shared_table(presentation: str) -> bool:
+    """Whether a presentation generates the complete shared table (v3 and later)."""
+    return presentation in SHARED_TABLE_PRESENTATIONS
+
+
+# Reader forms of corpus wording, applied by `orientation-v4` alone to the
+# visible strings the corpus supplies to a row (subject titles, short labels,
+# descriptions, settings, concise dates and their qualifications, calendar
+# estimates). The source's raw label and every sealed macro argument keep the
+# corpus's words. Each entry replaces production vocabulary with an ordinary
+# form and keeps the substance: who reported a date, and from what. A new
+# corpus string that needs another entry fails
+# `ReaderFormV4Tests.test_every_current_leaf_prints_no_production_vocabulary`.
+READER_FORMS = (
+    # "Petavius via Sloet; transcription only": the date is Petavius's, reported
+    # by Sloet. Whether the repository has checked its copy against a printed
+    # page is an audit state, kept in the corpus's context qualification.
+    (re.compile(r"[;,] (?:retained )?transcription only\b"), ""),
+    (re.compile(r"\b([A-Z][a-z]+) via ([A-Z][a-z]+)\b"), r"\1 as reported by \2"),
+    # The New American Bible, Revised Edition, named in full.
+    (re.compile(r"\bthe NABRE introduction\b"),
+     "the introduction to the New American Bible, Revised Edition"),
+    (re.compile(r"\bthe NABRE's tentative modern dating proposal\b"),
+     "the tentative modern dating proposal of the New American Bible, Revised Edition"),
+    # A calendar estimate's qualification, printed in parentheses after it.
+    (re.compile(r"^NABRE period\b"), "period given by the New American Bible, Revised Edition"),
+    (re.compile(r"\bNABRE\b"), "New American Bible, Revised Edition"),
+    (re.compile(r"\bUSCCB\b"), "United States Conference of Catholic Bishops"),
+    # Number ranges take the en dash ("Isaiah 40–55").
+    (re.compile(r"(?<=[0-9])-(?=[0-9])"), "\N{EN DASH}"),
+)
+
+# How `orientation-v4` names an evidence profile where a page must name one.
+# The corpus's `display.reader_name` is the evidence policy's own name
+# ("Catholic critical chronology"); a reader is told where the answer comes
+# from instead. A profile absent here keeps its corpus reader name.
+READER_PROFILE_NAMES = {
+    "catholic-critical-v1": "modern Catholic scholarship",
+}
+
+
+def reader_text(text: str) -> str:
+    """Corpus wording in `orientation-v4`'s reader form (see `READER_FORMS`)."""
+    for pattern, replacement in READER_FORMS:
+        text = pattern.sub(replacement, text)
+    return text
+
+
+def reader_profile_name(profile: str, name: str = "") -> str:
+    """The name `orientation-v4` prints for an evidence profile."""
+    return READER_PROFILE_NAMES.get(profile, name or profile)
 ORIENTATION_SCHEMA = 5
 ORIENTATION_TABLE_RECORD = "research/chronology-table.tex"
 
@@ -1112,8 +1173,8 @@ def presentation_contract(leaf: Path, *, required: bool = False,
                           current: bool = False) -> str:
     """Presentation opts in without changing the corpus answer or old artifacts.
 
-    Either orientation presentation validates, so a published v1 leaf keeps
-    regenerating its own bytes. `current` is the new-run gate: it requires the
+    Every orientation presentation validates, so a published v1, v2 or v3
+    leaf keeps regenerating its own bytes. `current` is the new-run gate: it requires the
     declaration and requires it to be `ORIENTATION_PRESENTATION`.
     """
     required = required or current
@@ -1141,7 +1202,8 @@ def presentation_contract(leaf: Path, *, required: bool = False,
     if value not in ORIENTATION_PRESENTATIONS or data.get("schema") != 2:
         raise ChronologyWiringError(
             f"chronology_presentation must be {ORIENTATION_PRESENTATION!r} "
-            f"(or published {ORIENTATION_V1!r}/{ORIENTATION_V2!r}) in a schema-2 proper-components.toml")
+            f"(or published {ORIENTATION_V1!r}/{ORIENTATION_V2!r}/{ORIENTATION_V3!r}) "
+            "in a schema-2 proper-components.toml")
     if current and value != ORIENTATION_PRESENTATION:
         raise ChronologyWiringError(
             f"new proper-study runs require chronology_presentation = "
@@ -1652,9 +1714,11 @@ def orientation_rows(found: Dossier, presentation: str | None = None) -> tuple[O
     selected = presentation or found.presentation or ORIENTATION_V1
     if selected not in ORIENTATION_PRESENTATIONS:
         raise ChronologyWiringError(f"unknown chronology presentation: {selected!r}")
+    # v4 computes v3's rows and then puts their corpus wording in reader form.
+    shared = shared_table(selected)
     held: dict[str, tuple[AnnotationGroup, dict[str, set[str]]]] = {}
-    contexts, passage_keys = _orientation_contexts_by_locus(found) if selected == ORIENTATION_V3 else ({}, {})
-    book_scoped = found.book_scoped_elements() if selected == ORIENTATION_V3 else set()
+    contexts, passage_keys = _orientation_contexts_by_locus(found) if shared else ({}, {})
+    book_scoped = found.book_scoped_elements() if shared else set()
 
     def passage_signature(element: Element, locus: str) -> tuple:
         """Keep a passage's complete answer together, not one matching date.
@@ -1682,7 +1746,7 @@ def orientation_rows(found: Dossier, presentation: str | None = None) -> tuple[O
     # each component's appointed loci in order, retaining deliberate gaps in
     # its citation but opening a new group whenever its complete answer changes.
     partitions = {}
-    if selected == ORIENTATION_V3:
+    if shared:
         for element in found.elements:
             previous = None
             run = 0
@@ -1694,7 +1758,7 @@ def orientation_rows(found: Dossier, presentation: str | None = None) -> tuple[O
                 previous = signature
 
     def add(element: Element, loci: tuple[str, ...], group: AnnotationGroup) -> None:
-        if selected == ORIENTATION_V3:
+        if shared:
             group = group._replace(claims=tuple(claim._replace(
                 display_label=re.sub(r"(?<=\d)-(?=\d)", "\N{EN DASH}", claim.display_label))
                 for claim in group.claims))
@@ -1702,9 +1766,9 @@ def orientation_rows(found: Dossier, presentation: str | None = None) -> tuple[O
                     tuple(claim._replace(reaches=()) for claim in group.claims),
                     group.anchor_context._replace(element_key="")
                     if group.anchor_context else None)
-        if selected == ORIENTATION_V3:
+        if shared:
             semantic += (partitions[element.key, loci[0]],)
-        if selected == ORIENTATION_V3 and group.relation == "narrated-event" and not group.claims:
+        if shared and group.relation == "narrated-event" and not group.claims:
             context = contexts.get((element.key, loci[0]))
             # Different known episodes must never consolidate merely because
             # neither has a date. Distinct appointed forms retain their owner.
@@ -1771,7 +1835,7 @@ def orientation_rows(found: Dossier, presentation: str | None = None) -> tuple[O
             if not loci:
                 continue
             group = AnnotationGroup("anchor-context", "context", "", claims, anchor_context=context)
-            if selected == ORIENTATION_V3:
+            if shared:
                 for locus in loci:
                     add(element, (locus,), group)
             else:
@@ -1794,32 +1858,33 @@ def orientation_rows(found: Dossier, presentation: str | None = None) -> tuple[O
                     if printed:
                         citations = printed
                         refs = tuple(citation.ref for citation in printed)
-                display = _passage_display_v3 if selected == ORIENTATION_V3 else _passage_display_v2
+                display = (_passage_display_v4 if selected == ORIENTATION_V4 else
+                           _passage_display_v3 if shared else _passage_display_v2)
                 displays.append(display(element.name, citations))
             passages.append(OrientationPassage(element.key, element.name, refs, loci))
         coverage = tuple((p.element_key, p.refs, p.loci) for p in passages)
         row_key = "row-" + hashlib.sha256(json.dumps((key, coverage)).encode()).hexdigest()[:16]
         setting = (found.orientation_settings.get(group.claims[0].subject)
-                   if selected == ORIENTATION_V3 and group.claims else None)
+                   if shared and group.claims else None)
         if setting and setting.relation != group.relation:
             setting = None
         estimate = (found.orientation_calendar_estimates.get((
             group.claims[0].subject, group.relation, group.claims[0].profile))
-            if selected == ORIENTATION_V3 and group.claims and not group.anchor_context else None)
+            if shared and group.claims and not group.anchor_context else None)
         rows.append(OrientationRow(row_key, tuple(passages), group,
                                    "; ".join(dict.fromkeys(displays)),
                                    "", setting.sources if setting else (),
                                    found.orientation_subject_labels.get(group.claims[0].subject, "")
-                                   if selected == ORIENTATION_V3 and group.claims else "",
+                                   if shared and group.claims else "",
                                    setting_label=setting.label if setting else "",
                                    calendar_estimate=estimate))
     ordered = sorted(rows, key=lambda row: (
         min(_locus_order(locus) for passage in row.passages for locus in passage.loci),
-        tuple(p.element_key for p in row.passages) if selected == ORIENTATION_V3 else (),
+        tuple(p.element_key for p in row.passages) if shared else (),
         ANNOTATION_RELATION_ORDER.get(row.group.relation, 999),
         row.group.requested_profile,
         row.group.claims[0].subject if row.group.claims else "", row.key))
-    if selected == ORIENTATION_V3:
+    if shared:
         undated_occasions = {row.passages for row in ordered if not row.group.claims
                              and row.group.relation in {"historical-setting", "narrated-event"}}
         for index, row in enumerate(ordered):
@@ -1838,6 +1903,8 @@ def orientation_rows(found: Dossier, presentation: str | None = None) -> tuple[O
                     row = row._replace(context_label=context.label, context_sources=tuple(
                         dict.fromkeys(context.sources + row.context_sources)))
             ordered[index] = row
+    if selected == ORIENTATION_V4:
+        ordered = [_reader_row(row) for row in ordered]
     return tuple(ordered)
 
 
@@ -1850,7 +1917,7 @@ def _orientation_anchor_value(candidate: AnchorCandidate) -> str:
 
 def passage_block_table(found: AnnotationProjection) -> bool:
     """Give long orientation tables a spanning cell for each appointed passage."""
-    return found.presentation == ORIENTATION_V3 and len(found.orientation_rows) > 24
+    return shared_table(found.presentation) and len(found.orientation_rows) > 24
 
 
 def orientation_subject(row: OrientationRow, presentation: str = "", *, brief: bool = False) -> str:
@@ -1860,14 +1927,19 @@ def orientation_subject(row: OrientationRow, presentation: str = "", *, brief: b
                 f"setting {group.anchor_context.direction} this event, "
                 "possibly in the same year")
     heading = _group_heading(group)
-    if presentation == ORIENTATION_V3 and group.relation == "narrated-event":
+    if shared_table(presentation) and group.relation == "narrated-event":
         heading = "Narrated event"
     if presentation == ORIENTATION_V3 and group.requested_profile == "catholic-critical-v1":
         heading = f"{_relation_label(group.relation)}, Catholic critical comparison"
+    if presentation == ORIENTATION_V4 and group.requested_profile:
+        heading = (f"{_relation_label(group.relation)} "
+                   f"({reader_profile_name(group.requested_profile, group.requested_profile_name)}, for comparison)")
     if brief:
         heading = {"Narrated event": "Event", "Historical setting": "Setting",
                    "Traditional attribution": "Attribution", "Composition": "Writing",
-                   "Composition, Catholic critical comparison": "Catholic critical dating"}.get(heading, heading)
+                   "Composition, Catholic critical comparison": "Catholic critical dating",
+                   "Composition (modern Catholic scholarship, for comparison)":
+                       "Writing (modern scholarship)"}.get(heading, heading)
     if brief and orientation_date(row, compact=True).startswith("Disputed: "):
         heading += " (disputed)"
     if not group.claims:
@@ -2095,6 +2167,58 @@ def _passage_display_v3(name: str, citations: tuple[Citation, ...]) -> str:
     return f"{name}: {', '.join(items)}"
 
 
+@lru_cache(maxsize=1)
+def reader_book_names() -> dict[str, str]:
+    """Canonical book name -> the short name `orientation-v4` prints.
+
+    v3's short names add an abbreviation period to every token that differs
+    from the book's name. "Kings" in "2 Kings" (the Douay name of 2 Samuel)
+    is a whole word of the book's own title, not an abbreviation, so it takes
+    none: "2 Kings 7:1", never "2 Kings. 7:1".
+    """
+    names = {}
+    for book in _canon.books():
+        short = _short_book_names()[book["name"]]
+        word = re.sub(r"^[0-9]", "", book["token"])
+        if short.endswith(".") and re.search(rf"\b{re.escape(word)}\b", book.get("title", "")):
+            short = short[:-1]
+        names[book["name"]] = short
+    return names
+
+
+def _passage_display_v4(name: str, citations: tuple[Citation, ...]) -> str:
+    """v3's Passage cell, with a whole-word book name left unpunctuated."""
+    display = _passage_display_v3(name, citations)
+    for citation in citations:
+        short = _short_book_names().get(citation.book, citation.book)
+        reader = reader_book_names().get(citation.book, short)
+        if reader != short:
+            display = re.sub(rf"(?<![\w.]){re.escape(short)}(?= [0-9])", reader, display)
+    return display
+
+
+def _reader_row(row: OrientationRow) -> OrientationRow:
+    """An `orientation-v4` row: v3's row with its corpus wording in reader form.
+
+    Only visible wording changes. Raw source labels, sources, reaches, row keys
+    and order are v3's, so the sealed audit arguments are unchanged.
+    """
+    group = row.group
+    claims = tuple(claim._replace(title=reader_text(claim.title),
+                                  display_label=reader_text(claim.display_label))
+                   for claim in group.claims)
+    estimate = row.calendar_estimate
+    if estimate is not None:
+        estimate = estimate._replace(date=estimate.date._replace(label=reader_text(estimate.date.label)),
+                                     qualification=reader_text(estimate.qualification))
+    return row._replace(
+        group=group._replace(claims=claims),
+        context_label=reader_text(row.context_label),
+        subject_label=reader_text(row.subject_label),
+        setting_label=reader_text(row.setting_label),
+        calendar_estimate=estimate)
+
+
 def annotation_payload(found: AnnotationProjection) -> dict[str, object]:
     """The JSON-ready annotation contract, with source and display labels."""
     visible = {row.key for row in compact_orientation_rows(found)}
@@ -2136,8 +2260,8 @@ def annotation_payload(found: AnnotationProjection) -> dict[str, object]:
                      "sources": list(row.calendar_estimate.sources),
                      "inputs": list(row.calendar_estimate.inputs),
                  }} if row.calendar_estimate else {}),
-                 **({"displayed": row.key in visible} if found.presentation == ORIENTATION_V3 else {}),
-                 "date_display": orientation_date(row, compact=found.presentation == ORIENTATION_V3, dispute_in_subject=passage_block_table(found))}
+                 **({"displayed": row.key in visible} if shared_table(found.presentation) else {}),
+                 "date_display": orientation_date(row, compact=shared_table(found.presentation), dispute_in_subject=passage_block_table(found))}
                 for row in found.orientation_rows]}
            if found.presentation else {}),
         "elements": [
@@ -2290,7 +2414,7 @@ def render_annotations_text(found: AnnotationProjection) -> str:
     """A compact human-readable view of the annotation projection."""
     if found.presentation:
         return "\n".join(
-            f"{row.key}\n  {orientation_passage(row)}\n  {orientation_subject(row, found.presentation, brief=passage_block_table(found))}\n  {orientation_date(row, compact=found.presentation == ORIENTATION_V3, dispute_in_subject=passage_block_table(found))}"
+            f"{row.key}\n  {orientation_passage(row)}\n  {orientation_subject(row, found.presentation, brief=passage_block_table(found))}\n  {orientation_date(row, compact=shared_table(found.presentation), dispute_in_subject=passage_block_table(found))}"
             for row in compact_orientation_rows(found)) + "\n"
     if not found.elements:
         return (found.reason or "No scriptural element resolved for this formulary") + "\n"
@@ -2643,7 +2767,7 @@ def render_annotations_tex(found: AnnotationProjection) -> str:
         for row in found.orientation_rows:
             row = visible_rows.get(row.key, row)
             group = row.group
-            shared = found.presentation == ORIENTATION_V3
+            shared = shared_table(found.presentation)
             if group.anchor_context:
                 context = group.anchor_context
                 def render_claim(claim, *, repeated=False):
@@ -2706,8 +2830,8 @@ def render_orientation_table(found: AnnotationProjection) -> str:
     exact locus reach. This companion owns selection and order too. Existing
     v1/v2 artifacts remain unchanged until explicitly migrated.
     """
-    if found.presentation != ORIENTATION_V3:
-        raise ChronologyWiringError("a shared chronology table requires orientation-v3")
+    if not shared_table(found.presentation):
+        raise ChronologyWiringError("a shared chronology table requires orientation-v3 or later")
     table = "chronologysharedtable"
     layout = ""
     if passage_block_table(found):
@@ -2716,7 +2840,7 @@ def render_orientation_table(found: AnnotationProjection) -> str:
         table, layout = "chronologycomparisontable", "chronology-comparison-table"
     return "\n".join([
         "% Generated. Do not edit.",
-        "% Complete orientation-v3 table; wording, dates and order belong to the corpus.",
+        f"% Complete {found.presentation} table; wording, dates and order belong to the corpus.",
         *([r"\input{common/" + layout + "}"] if layout else []),
         rf"\begin{{{table}}}",
         *(line for index, row in enumerate(compact_orientation_rows(found))
@@ -3122,7 +3246,7 @@ def _traced(
     render(found)
     projection = annotations(found)
     render_annotations_tex(projection)
-    if found.presentation == ORIENTATION_V3:
+    if shared_table(found.presentation):
         render_orientation_table(projection)
     claims = [claim for element in found.elements for claim in element.claims]
     claims += [claim for item in found.profile_comparisons for claim in item.claims]

@@ -85,7 +85,7 @@ class SharedTableTests(unittest.TestCase):
             document = str(path.parent.relative_to(ROOT / "src" / provider))
             with self.subTest(provider=provider, document=document):
                 found = chronology.dossier(document, provider=provider)
-                self.assertEqual(found.presentation, chronology.ORIENTATION_V3)
+                self.assertIn(found.presentation, chronology.SHARED_TABLE_PRESENTATIONS)
                 projection = chronology.annotations(found)
                 rows = projection.orientation_rows
                 # Derive the expected content from the appointments and queried

@@ -1,6 +1,6 @@
 {
   "id": "proper-study",
-  "version": 20,
+  "version": 21,
   "description": "Source-first proper study, concise study and standalone homily, with independent reviews",
   "default_effort": "high",
   "document_argument": "proper",
@@ -199,7 +199,7 @@
         },
         {
           "id": "component-contract",
-          "command": "python3 scripts/_proper_study.py check --provider {provider} --document {proper} --date {date} --phase content --edition research --require-presentation --require-format --require-authority --require-orientation --require-orientation-v3 --mode source",
+          "command": "python3 scripts/_proper_study.py check --provider {provider} --document {proper} --date {date} --phase content --edition research --require-presentation --require-format --require-authority --require-orientation --require-orientation-v4 --mode source",
           "required_result": "The schema-2 component graph must faithfully describe this edition and its complete interpretive lanes."
         },
         {
@@ -246,6 +246,11 @@
           "id": "house-voice",
           "command": "tools/tpt check-content-preflight --provider {provider} --document {proper} --edition research --check house-voice",
           "required_result": "This edition must pass the owning house-voice check."
+        },
+        {
+          "id": "section-references",
+          "command": "tools/tpt check-content-preflight --provider {provider} --document {proper} --edition research --check section-references",
+          "required_result": "This edition must pass the owning section-references check: its sections are unnumbered, so name a section in words and never by \\ref."
         },
         {
           "id": "chronology-record-current",
@@ -340,7 +345,7 @@
         },
         {
           "id": "component-contract",
-          "command": "python3 scripts/_proper_study.py check --provider {provider} --document {proper} --date {date} --phase content --edition synthesis --require-presentation --require-format --require-authority --require-orientation --require-orientation-v3 --mode source",
+          "command": "python3 scripts/_proper_study.py check --provider {provider} --document {proper} --date {date} --phase content --edition synthesis --require-presentation --require-format --require-authority --require-orientation --require-orientation-v4 --mode source",
           "required_result": "The schema-2 component graph must faithfully describe this edition and its complete interpretive lanes."
         },
         {
@@ -382,6 +387,11 @@
           "id": "house-voice",
           "command": "tools/tpt check-content-preflight --provider {provider} --document {proper} --edition synthesis --check house-voice",
           "required_result": "This edition must pass the owning house-voice check."
+        },
+        {
+          "id": "section-references",
+          "command": "tools/tpt check-content-preflight --provider {provider} --document {proper} --edition synthesis --check section-references",
+          "required_result": "This edition must pass the owning section-references check: its sections are unnumbered, so name a section in words and never by \\ref."
         },
         {
           "id": "chronology-record-current",
@@ -480,7 +490,7 @@
         },
         {
           "id": "component-contract",
-          "command": "python3 scripts/_proper_study.py check --provider {provider} --document {proper} --date {date} --phase content --edition homily --require-presentation --require-format --require-authority --require-orientation --require-orientation-v3 --mode source",
+          "command": "python3 scripts/_proper_study.py check --provider {provider} --document {proper} --date {date} --phase content --edition homily --require-presentation --require-format --require-authority --require-orientation --require-orientation-v4 --mode source",
           "required_result": "The schema-2 component graph must faithfully describe this edition and its complete interpretive lanes."
         },
         {
@@ -522,6 +532,11 @@
           "id": "house-voice",
           "command": "tools/tpt check-content-preflight --provider {provider} --document {proper} --edition homily --check house-voice",
           "required_result": "This edition must pass the owning house-voice check."
+        },
+        {
+          "id": "section-references",
+          "command": "tools/tpt check-content-preflight --provider {provider} --document {proper} --edition homily --check section-references",
+          "required_result": "This edition must pass the owning section-references check: its sections are unnumbered, so name a section in words and never by \\ref."
         },
         {
           "id": "chronology-record-current",
@@ -619,7 +634,7 @@
       "checks": [
         {
           "id": "source-output-contract",
-          "command": "python3 scripts/_proper_study.py check --provider {provider} --document {proper} --date {date} --phase artifacts --require-presentation --require-format --require-authority --require-orientation --require-orientation-v3 --mode source",
+          "command": "python3 scripts/_proper_study.py check --provider {provider} --document {proper} --date {date} --phase artifacts --require-presentation --require-format --require-authority --require-orientation --require-orientation-v4 --mode source",
           "required_result": "The typed publication manifest, all three source outputs, metadata, content and evidence contracts must validate without print artifacts.",
           "repair_target": "study"
         },
@@ -746,7 +761,7 @@
       "checks": [
         {
           "id": "three-document-publication",
-          "command": "python3 scripts/_proper_study.py check --provider {provider} --document {proper} --date {date} --phase publication --require-presentation --require-format --require-authority --require-orientation --require-orientation-v3 --mode source",
+          "command": "python3 scripts/_proper_study.py check --provider {provider} --document {proper} --date {date} --phase publication --require-presentation --require-format --require-authority --require-orientation --require-orientation-v4 --mode source",
           "required_result": "Current source identities, canonical reviewed web bytes, exact release IDs and the owning catalog must match this provider and family; no PDF is required.",
           "repair_target": "study"
         },

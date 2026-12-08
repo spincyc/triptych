@@ -91,9 +91,10 @@ page 2; and The Propers: Themes and Movement on pages 3–4. Developed commentar
 begins on page 5 and interleaves alternatives at their points of comparison.
 Follow the presentation contract and canonical chronology requirements in the
 owning profile; a print export counts terminal apparatus within the page limits. The new
-chronology presentation is `orientation-v3`: a complete provider-neutral
+chronology presentation is `orientation-v4`: a complete provider-neutral
 Passage/Context/Date table generated from the shared typed corpus, including
-sourced episode descriptions, explicit Psalm numbering and every date alternative.
+sourced episode descriptions, explicit Psalm numbering and every date alternative,
+in reader form with no production vocabulary.
 The document type generates the complete Scriptural Date and Location page in
 both studies from the leaf's own record, with its evidence notes in the
 expansive study; no stage writes or reviews it as prose, and preflight holds

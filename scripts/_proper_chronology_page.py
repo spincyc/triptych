@@ -6,7 +6,8 @@ module is that page. It projects, and only projects:
 
 - the leaf's chronology record (the dossier `tools/tpt proper-chronology
   record` writes as `research/chronology.toml`) through the orientation-v3
-  rows and table that `_proper_chronology` already generates;
+  rows and table that `_proper_chronology` already generates, or their
+  orientation-v4 reader form where the leaf declares it;
 - the corpus's own orientation metadata (episode descriptions, settings and
   their sources) carried on those rows; and
 - the source library's bibliographic labels for every cited source id.
@@ -117,6 +118,32 @@ GAP_SENTENCES = {
     "textually-distinct": "The corpus holds this passage's text as distinct from the dated text.",
 }
 DISPOSITION_WORDS = {"preferred": "preferred", "alternate": "alternative", "disputed": "disputed"}
+
+# orientation-v4 states the same things without production vocabulary ("the
+# corpus", "research pending"): a reader is told what the sources give.
+EVIDENCE_INTRO_V4 = (
+    "For each passage, as the Scriptural Date and Location table names it: what "
+    "is dated, how each answer is weighed, the source's own words, and the "
+    "sources cited. Where no date is given, the page says so and supplies none."
+)
+GAP_SENTENCES_V4 = {
+    wiring.QUALIFICATION_PENDING: ("A date for this is reported from another edition, and it is not "
+                                   "printed until that source's own qualification of it is given."),
+    "research-pending": "No date for this has yet been drawn from the sources.",
+    "undated-in-tradition": "The traditional chronology gives this no date.",
+    wiring.NONUNIFORM: GAP_SENTENCES[wiring.NONUNIFORM],
+    "not-alignable": "This passage cannot be aligned with a dated subject.",
+    "textually-distinct": "This passage's text is distinct from the dated text.",
+}
+ABSENT_V4 = {
+    wiring.NO_CALENDAR_FORMULARY: (
+        "No passage is dated here. This proper is appointed by a rite rather "
+        "than by a day, and the calendar sources used here carry no formulary "
+        "for it. That is a limit of those sources, not a statement that the "
+        "rite appoints no Scripture, and no date is supplied from anywhere else."
+    ),
+    "no-scripture": "No passage is dated here: no appointed Scripture was found for this proper.",
+}
 
 
 # --- Source labels -------------------------------------------------------------
@@ -305,18 +332,13 @@ def _bible_titles(root: str) -> dict[str, str]:
 
 @lru_cache(maxsize=1)
 def _book_short_names() -> dict[str, str]:
-    """Corpus locus token -> the table's own short book name ("Matt.", "Ps.")."""
-    by_name = wiring._short_book_names()
-    shorts = {}
-    for book in wiring._canon.books():
-        short = by_name.get(book["name"], book["token"])
-        # The period marks an abbreviation. "Kings" in "2 Kings." is a whole
-        # word of the book's own title, so it takes none.
-        word = re.sub(r"^[0-9]", "", book["token"])
-        if short.endswith(".") and re.search(rf"\b{re.escape(word)}\b", book.get("title", "")):
-            short = short[:-1]
-        shorts[book["token"]] = short
-    return shorts
+    """Corpus locus token -> the table's own short book name ("Matt.", "Ps.").
+
+    The period marks an abbreviation. "Kings" in "2 Kings." is a whole word of
+    the book's own title, so it takes none (`wiring.reader_book_names`).
+    """
+    names = wiring.reader_book_names()
+    return {book["token"]: names[book["name"]] for book in wiring._canon.books()}
 
 
 def _locus(token_locus: str) -> str:
@@ -330,6 +352,72 @@ def _locus(token_locus: str) -> str:
     return f"{book} {match.group(2)}" + (f":{match.group(3)}" if match.group(3) else "")
 
 
+# orientation-v4's reader forms of library labels. An edition record's title
+# names the exact delivery the repository holds (a Project Gutenberg file, an
+# eBible.org module, a dated USCCB web state); a reader is given the book and
+# its publisher's website in ordinary bibliographic form. Each entry is held to
+# the labels every current leaf prints by
+# `ReaderFormV4Tests.test_every_current_leaf_prints_no_production_vocabulary`.
+READER_SOURCE_FORMS = (
+    (re.compile(r",? Project Gutenberg eBook [0-9]+"), ""),
+    (re.compile(r" \(eBible\.org [A-Za-z0-9-]+\)"), ""),
+    (re.compile(r",? eBible\.org [A-Za-z0-9-]+"), ""),
+    (re.compile(r"(?: —|:|,) USCCB (?:web state|online presentation)"),
+     ", United States Conference of Catholic Bishops website"),
+    (re.compile(r", English NPNF text as delivered by New Advent"),
+     ", Nicene and Post-Nicene Fathers translation, New Advent website"),
+    (re.compile(r"(?: —|,) New Advent (?:English )?web (?:presentation|delivery)"),
+     ", New Advent website"),
+    (re.compile(r" — eCatholic2000 full-text presentation"), ", eCatholic2000 website"),
+    (re.compile(r",? physical HTML lines? [0-9]+(?:(?:,| and) [0-9]+)*"), ""),
+    (re.compile(r"source-internal chronological calibration"), "the article's own chronology"),
+    (re.compile(r"(?<=[0-9])-(?=[0-9])"), "–"),
+)
+_DOTTED_LOCUS_RE = re.compile(r"([0-9]?[A-Za-z]+)\.([0-9]+)(?:\.([0-9]+))?(?:-([0-9]+))?")
+_SLUG_LOCUS_RE = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)+")
+_ROMAN_RANGE_RE = re.compile(r"\b([ivxlc]+)-([ivxlc]+)\b")
+
+
+def reader_source_text(text: str) -> str:
+    """A library label in `orientation-v4`'s reader form."""
+    for pattern, replacement in READER_SOURCE_FORMS:
+        text = pattern.sub(replacement, text)
+    return text
+
+
+def _reader_token(token: str) -> str | None:
+    """A locus's book token, or the one canon token it uniquely abbreviates ("1K")."""
+    tokens = [book["token"] for book in wiring._canon.books()]
+    if token in tokens:
+        return token
+    matches = [candidate for candidate in tokens if candidate.startswith(token)]
+    return matches[0] if len(matches) == 1 else None
+
+
+def reader_locus(locus: str) -> str:
+    """A passage record's locus as a reader cites it.
+
+    A dotted corpus address ("Ps.70.1", "1K.21.1-15") is spelled as the page
+    spells a citation ("Ps. 70:1", "1 Kings 21:1–15"); a file-name slug
+    ("responsa-i-ix") is given as words ("responsa I–IX").
+    """
+    match = _DOTTED_LOCUS_RE.fullmatch(locus)
+    token = _reader_token(match.group(1)) if match else None
+    if match and token:
+        book = _book_short_names().get(token, token)
+        book = "Ps." if book == "Psalms" else book
+        spelled = f"{book} {match.group(2)}"
+        if match.group(3):
+            spelled += f":{match.group(3)}"
+        if match.group(4):
+            spelled += "\N{EN DASH}" + match.group(4)
+        return spelled
+    if _SLUG_LOCUS_RE.fullmatch(locus):
+        locus = _ROMAN_RANGE_RE.sub(lambda roman: f"{roman[1].upper()}\N{EN DASH}{roman[2].upper()}", locus)
+        return locus.replace("-", " ")
+    return reader_source_text(locus)
+
+
 def _year(record: dict) -> str:
     for value in (record.get("date"), record.get("publication")):
         found = re.search(r"\b(1[0-9]{3}|20[0-9]{2})\b", str(value or ""))
@@ -338,17 +426,21 @@ def _year(record: dict) -> str:
     return ""
 
 
-def source_label(source: str, root: Path = wiring.ROOT) -> str:
+def source_label(source: str, root: Path = wiring.ROOT, *, reader: bool = False) -> str:
     """The library's bibliographic label for one cited source id.
 
     The edition's own title (with its year when the title does not carry it),
     and a verified passage's own locus where the citation is to a passage. An
     id the library does not hold is printed as the id, because a label
-    invented here would be a citation nobody checked.
+    invented here would be a citation nobody checked. ``reader`` gives
+    `orientation-v4`'s reader form of the same label (`READER_SOURCE_FORMS`,
+    `reader_locus`).
     """
     if source.startswith("bible:"):
         _, edition, locus = (source.split(":", 2) + ["", ""])[:3]
         title = _bible_titles(str(root)).get(edition)
+        if title and reader:
+            title = reader_source_text(title)
         return f"{title}, {_locus(locus)}" if title and locus else source
     root_str = str(root)
     record = _direct_source_record(root_str, source)
@@ -369,21 +461,25 @@ def source_label(source: str, root: Path = wiring.ROOT) -> str:
             if edition is None and isinstance(edition_id, str) and edition_id:
                 edition = _source_records(root_str).get(edition_id)
     if edition is None:
-        return str(record.get("title") or source)
+        title = str(record.get("title") or source)
+        return reader_source_text(title) if reader else title
     title = str(edition.get("title") or source)
     year = _year(edition)
     label = f"{title} ({year})" if year and year not in title else title
     locus = record.get("locus") if kind == "passage" else None
+    if reader:
+        label = reader_source_text(label)
+        locus = reader_locus(locus) if locus else locus
     return f"{label}, {locus}" if locus else label
 
 
-def _source_labels(sources: tuple[str, ...], root: Path) -> list[str]:
+def _source_labels(sources: tuple[str, ...], root: Path, reader: bool = False) -> list[str]:
     """Labels in citation order, a bare edition dropped beside its own passage,
     and one Bible's loci gathered after its title."""
     labels: list[str] = []
     bible: dict[str, list[str]] = {}
     for source in sources:
-        label = source_label(source, root)
+        label = source_label(source, root, reader=reader)
         if source.startswith("bible:") and ", " in label and label != source:
             title, _, locus = label.rpartition(", ")
             if title not in bible:
@@ -409,8 +505,8 @@ def _loci(spelled: list[str]) -> str:
     return ", ".join(parts)
 
 
-def _sources_tex(sources: tuple[str, ...], root: Path) -> str:
-    return "; ".join(wiring.tex_escape(label) for label in _source_labels(sources, root))
+def _sources_tex(sources: tuple[str, ...], root: Path, reader: bool = False) -> str:
+    return "; ".join(wiring.tex_escape(label) for label in _source_labels(sources, root, reader))
 
 
 # --- The notes -----------------------------------------------------------------
@@ -430,20 +526,23 @@ def _primary_profile(corpus_root: Path | None, requested: str) -> str:
     return cascade.fallback_profiles[0] if cascade else requested
 
 
-def _heading(row: wiring.OrientationRow) -> str:
+def _heading(row: wiring.OrientationRow, reader: bool = False) -> str:
     """The row's relation, as the table's Context cell opens it."""
     group = row.group
     if group.anchor_context is not None:
         return "Historical background"
     if group.relation == "narrated-event":
         return "Narrated event"
+    if reader and group.requested_profile:
+        name = wiring.reader_profile_name(group.requested_profile, group.requested_profile_name)
+        return f"{wiring._relation_label(group.relation)} ({name}, for comparison)"
     if group.requested_profile == "catholic-critical-v1":
         return f"{wiring._relation_label(group.relation)}, Catholic critical comparison"
     return wiring._group_heading(group)
 
 
 def _candidate(claim: wiring.AnnotationClaim, *, mixed: bool, primary: str,
-               names: dict[str, str], root: Path) -> str:
+               names: dict[str, str], root: Path, reader: bool = False) -> str:
     value = wiring._date_tex(claim.display_label)
     if mixed:
         value = f"{DISPOSITION_WORDS.get(claim.disposition, claim.disposition)}: {value}"
@@ -453,22 +552,24 @@ def _candidate(claim: wiring.AnnotationClaim, *, mixed: bool, primary: str,
     if raw and raw.rstrip(".").casefold() not in claim.display_label.casefold():
         details.append("``" + wiring.tex_escape(claim.label.strip()) + "''")
     if claim.profile != primary:
-        details.append(wiring.tex_escape(names.get(claim.profile) or claim.profile))
-    sources = _sources_tex(claim.sources, root)
+        name = names.get(claim.profile) or claim.profile
+        details.append(wiring.tex_escape(wiring.reader_profile_name(claim.profile, name) if reader else name))
+    sources = _sources_tex(claim.sources, root, reader)
     if sources:
         details.append(sources)
     return value + (f" ({'; '.join(details)})" if details else "")
 
 
 def _row_note(row: wiring.OrientationRow, *, primary: str, names: dict[str, str],
-              root: Path) -> str:
+              root: Path, reader: bool = False) -> str:
     group = row.group
-    heading = "\\item \\textbf{" + wiring.tex_escape(_heading(row)) + "}"
+    heading = "\\item \\textbf{" + wiring.tex_escape(_heading(row, reader)) + "}"
     if not group.claims:
-        sentence = GAP_SENTENCES.get(group.status, wiring.GAP_DISPLAY.get(group.status, group.status) + ".")
+        sentences = GAP_SENTENCES_V4 if reader else GAP_SENTENCES
+        sentence = sentences.get(group.status, wiring.GAP_DISPLAY.get(group.status, group.status) + ".")
         described = ""
         if row.context_label:
-            sources = _sources_tex(row.context_sources, root)
+            sources = _sources_tex(row.context_sources, root, reader)
             described = " " + wiring.tex_escape(row.context_label) + (f" ({sources})" if sources else "") + "."
         return f"{heading}.{described} No date: {sentence[:1].lower() + sentence[1:]}"
     statuses = {claim.disposition for claim in group.claims}
@@ -482,11 +583,11 @@ def _row_note(row: wiring.OrientationRow, *, primary: str, names: dict[str, str]
             continue
         seen.add(key)
         candidates.append(_candidate(claim, mixed=len(statuses) > 1, primary=primary,
-                                     names=names, root=root))
+                                     names=names, root=root, reader=reader))
     title = wiring.tex_escape(group.claims[0].title)
     note = f"{heading} ({word if len(statuses) == 1 else 'answers differ'}). {title}: " + "; ".join(candidates) + "."
     if row.calendar_estimate:
-        sources = _sources_tex(row.calendar_estimate.sources, root)
+        sources = _sources_tex(row.calendar_estimate.sources, root, reader)
         note += (" Calendar orientation: " + wiring._date_tex(wiring.orientation_calendar_date(row))
                  + (f" ({sources})" if sources else "") + ".")
     if group.anchor_context is not None:
@@ -494,7 +595,7 @@ def _row_note(row: wiring.OrientationRow, *, primary: str, names: dict[str, str]
                  "and the two could fall in the same year.")
     details = [wiring.tex_escape(label) for label in (row.context_label, row.setting_label) if label]
     if details:
-        sources = _sources_tex(row.context_sources, root)
+        sources = _sources_tex(row.context_sources, root, reader)
         prefix = " Passage: " if row.context_label else " Place: "
         note += prefix + "; ".join(details) + (f" ({sources})" if sources else "") + "."
     return note
@@ -518,6 +619,7 @@ def _notes(found: wiring.AnnotationProjection, root: Path, corpus_root: Path | N
     """
     names = _profile_names(corpus_root)
     primary = _primary_profile(corpus_root, found.profile)
+    reader = found.presentation == wiring.ORIENTATION_V4
     given: dict[str, str] = {}
     lines = []
     for rows in _passages(found.orientation_rows):
@@ -525,9 +627,9 @@ def _notes(found: wiring.AnnotationProjection, root: Path, corpus_root: Path | N
         lines.append("\\par\\smallskip\\noindent\\textit{" + wiring._date_tex(passage) + "}\\par\\nobreak")
         lines.append("\\begin{itemize}[leftmargin=1.2em,itemsep=1pt,topsep=1pt,parsep=0pt]")
         for row in rows:
-            note = _row_note(row, primary=primary, names=names, root=root)
+            note = _row_note(row, primary=primary, names=names, root=root, reader=reader)
             if note in given:
-                lines.append("\\item \\textbf{" + wiring.tex_escape(_heading(row)) + "}. As under "
+                lines.append("\\item \\textbf{" + wiring.tex_escape(_heading(row, reader)) + "}. As under "
                              + wiring._date_tex(given[note]) + ".")
                 continue
             given[note] = passage
@@ -565,17 +667,21 @@ def render(found: wiring.AnnotationProjection | None, *, document: str, variant:
            absent: str = "") -> str:
     """One variant of the page, as complete TeX.
 
-    ``found`` is the orientation-v3 projection of the leaf's dossier, or None
+    ``found`` is the orientation-v3 or -v4 projection of the leaf's dossier, or None
     when no dossier could be formed (``absent`` then names why).
     """
     if variant not in VARIANTS:
         raise wiring.ChronologyWiringError(f"unknown page variant {variant!r}")
-    if found is not None and found.presentation != wiring.ORIENTATION_V3:
-        raise wiring.ChronologyWiringError("the generated page reads orientation-v3 rows")
+    if found is not None and not wiring.shared_table(found.presentation):
+        raise wiring.ChronologyWiringError("the generated page reads orientation-v3 or orientation-v4 rows")
     why = absent_reason(found, absent)
+    reader = found is not None and found.presentation == wiring.ORIENTATION_V4
+    absent_text = {**ABSENT, **ABSENT_V4} if reader else ABSENT
+    evidence_intro = EVIDENCE_INTRO_V4 if reader else EVIDENCE_INTRO
     lines = _header(document, variant)
     if variant in (SHEET, EVIDENCE):
-        return "\n".join(lines + _guide_variant(found, why, document, variant, root, corpus_root)) + "\n"
+        return "\n".join(lines + _guide_variant(found, why, document, variant, root, corpus_root,
+                                                absent_text, evidence_intro)) + "\n"
     lines += ["\\runninghead{" + HEADING + "}", "\\section{" + HEADING + "}"]
     if variant == SECTION:
         lines += ["\\label{" + SECTION_LABEL + "}", "", "{\\small " + SECTION_INTRO + "\\par}",
@@ -583,14 +689,14 @@ def render(found: wiring.AnnotationProjection | None, *, document: str, variant:
     else:
         lines.append("\\zlabel{triptych:concise:chronology:start}")
     if why:
-        lines.append("{\\small\\noindent " + ABSENT.get(why, ABSENT["appointment-input-pending"]) + "\\par}")
+        lines.append("{\\small\\noindent " + absent_text.get(why, ABSENT["appointment-input-pending"]) + "\\par}")
     else:
         lines += ["\\input{" + document + "/" + ANNOTATIONS + "}",
                   "\\input{" + document + "/" + TABLE + "}"]
     if variant == SECTION:
         if not why:
             lines += ["", "\\subsection{Evidence for each date}", "\\label{" + EVIDENCE_LABEL + "}",
-                      "{\\small " + EVIDENCE_INTRO + "\\par}", "{\\small"]
+                      "{\\small " + evidence_intro + "\\par}", "{\\small"]
             lines += _notes(found, root, corpus_root)  # type: ignore[arg-type]
             lines.append("\\par}")
     else:
@@ -615,18 +721,19 @@ def render(found: wiring.AnnotationProjection | None, *, document: str, variant:
 
 
 def _guide_variant(found, why: str, document: str, variant: str, root: Path,
-                   corpus_root: Path | None) -> list[str]:
+                   corpus_root: Path | None, absent_text: dict[str, str] = ABSENT,
+                   evidence_intro: str = EVIDENCE_INTRO) -> list[str]:
     """The two variants of a one- or two-document guide (unnumbered headings,
     no page-two markers or running head, which those guides do not load)."""
     if variant == EVIDENCE:
         if why:
             return ["% No passage is dated, so there is no evidence appendix."]
         return (["\\section*{" + EVIDENCE_HEADING + "}", "\\label{" + EVIDENCE_LABEL + "}",
-                 "{\\small " + EVIDENCE_INTRO + "\\par}", "{\\small"]
+                 "{\\small " + evidence_intro + "\\par}", "{\\small"]
                 + _notes(found, root, corpus_root) + ["\\par}"])
     lines = ["\\section*{" + HEADING + "}", "\\label{" + SECTION_LABEL + "}"]
     if why:
-        return lines + ["{\\small\\noindent " + ABSENT.get(why, ABSENT["appointment-input-pending"]) + "\\par}"]
+        return lines + ["{\\small\\noindent " + absent_text.get(why, ABSENT["appointment-input-pending"]) + "\\par}"]
     return lines + ["\\input{" + document + "/" + ANNOTATIONS + "}",
                     "\\input{" + document + "/" + TABLE + "}",
                     "\\smallskip",
@@ -636,7 +743,11 @@ def _guide_variant(found, why: str, document: str, variant: str, root: Path,
 def projection(document: str, *, root: Path = wiring.ROOT, provider: str = "claude",
                corpus_root: Path | None = None) -> tuple[wiring.Dossier | None,
                                                           wiring.AnnotationProjection | None, str]:
-    """The leaf's dossier and its orientation-v3 projection, or why neither exists."""
+    """The leaf's dossier and its orientation-v3 or -v4 projection, or why neither exists.
+
+    A leaf that declares no presentation, or v3, is projected as v3; one that
+    declares v4 (the value new runs declare) as v4.
+    """
     try:
         found = wiring.dossier(document, root=root, provider=provider, corpus_root=corpus_root)
     except wiring.ChronologyWiringError as exc:
@@ -646,10 +757,11 @@ def projection(document: str, *, root: Path = wiring.ROOT, provider: str = "clau
                         "research/chronology-inputs.toml"):
             return None, None, "appointment-input-pending"
         raise
-    if found.presentation not in ("", wiring.ORIENTATION_V3):
+    if found.presentation not in ("", *wiring.SHARED_TABLE_PRESENTATIONS):
         raise wiring.ChronologyWiringError(
             f"{document} declares chronology_presentation = {found.presentation!r}; the generated "
-            f"Scriptural Date and Location page reads {wiring.ORIENTATION_V3!r} rows, so migrate the "
-            "declaration first")
-    held = found._replace(presentation=wiring.ORIENTATION_V3)
-    return held, wiring.annotations(held, presentation=wiring.ORIENTATION_V3), ""
+            f"Scriptural Date and Location page reads {wiring.ORIENTATION_V3!r} or "
+            f"{wiring.ORIENTATION_V4!r} rows, so migrate the declaration first")
+    presentation = found.presentation or wiring.ORIENTATION_V3
+    held = found._replace(presentation=presentation)
+    return held, wiring.annotations(held, presentation=presentation), ""

@@ -1390,16 +1390,17 @@ The rule above binds the 1962 production workflow from `proper` v17. The
 postconciliar adapter uses the owning edition's reviewed appointment input;
 it does not import the 1962 calendar, source owner, or research judgments.
 
-**Compact orientation rows (2026-10-12; v2 2026-10-16; v3 2026-11-03).** A schema-2 study
+**Compact orientation rows (2026-10-12; v2 2026-10-16; v3 2026-11-03; v4 2026-12-08).** A schema-2 study
 opts into a compact presentation in `proper-components.toml`. New runs declare
-`chronology_presentation = "orientation-v3"`; the current `proper-study` requires
-that value from study preflight onward (`--require-orientation-v3`).
-Published `orientation-v1` and `orientation-v2` leaves remain valid and regenerate
+`chronology_presentation = "orientation-v4"`; `proper-study` v21 requires
+that value from study preflight onward (`--require-orientation-v4`; the older
+`--require-orientation-v3` now means v3 or later and belongs to earlier versions).
+Published `orientation-v1`, `orientation-v2` and `orientation-v3` leaves remain valid and regenerate
 their own bytes until explicitly migrated. During research,
 before that manifest exists, generate with:
 
 ```sh
-tools/tpt proper-chronology annotations --document <document> --provider <provider> --presentation orientation-v3 --write
+tools/tpt proper-chronology annotations --document <document> --provider <provider> --presentation orientation-v4 --write
 ```
 
 The explicit option must agree with a declaration once present. The same
@@ -1412,7 +1413,7 @@ presentation header and recomputes the entire orientation artifact from the
 corpus. That header grants no authority to its carried dates. Once the manifest
 exists its declaration governs; study preflight requires the schema-2 opt-in.
 
-**The complete shared table (v3).** The same command writes and checks
+**The complete shared table (v3 and v4).** The same command writes and checks
 `research/chronology-table.tex` as well as the sealed annotations. Import that
 complete file once in each research and concise chronology component; declare
 both generated files among the component's references. On a document type the
@@ -1599,6 +1600,48 @@ computed exactly as in v1; the generated header names the presentation.
    Consecutive citations with one note carry it once, after the last. The
    note is only as true as the declaration beneath it, so research review
    checks that declaration against the controlling witness.
+
+**What v4 corrects (2026-12-08).** Cold review of the Claude postconciliar
+Fourth Sunday of Advent, Year B (2026-12-07) found the generated page printing
+what no author wrote and no reader should read. v4 fixes it; v3 keeps it,
+because the leaves published under v3 must regenerate byte for byte. v4 is
+v3's rows in reader form: row keys, grouping, order, the record, the detailed
+annotations and every sealed macro argument (raw labels, profiles, sources)
+are computed exactly as in v3; only visible wording changes, and the
+generated header and table comment name the presentation. The Claude Fourth
+Sunday of Advent, Year B is its first leaf.
+
+1. **A whole-word book name takes no period.** 2 Samuel declared with
+   `system = "vulgate"` prints its Douay name, and v3 abbreviated every
+   token that differs from the book's name: "2 Kings. 7:1–5". "Kings" is a
+   word of the book's own title, so v4 prints "2 Kings 7:1–5", the rule the
+   evidence notes already used (`reader_book_names` in the wiring, read by
+   both).
+2. **Corpus wording in reader form.** Subject titles, short labels,
+   descriptions, settings, concise dates, qualifications and calendar
+   estimates pass through `READER_FORMS`: "Petavius via Sloet; transcription
+   only" prints "Petavius as reported by Sloet" (the second-hand report stays;
+   whether the repository's copy was checked against a printed page is an
+   audit state the corpus keeps), NABRE and USCCB are written out, and number
+   ranges take the en dash ("Isaiah 40–55"). Where a page must name an
+   evidence profile it says where the answer comes from ("modern Catholic
+   scholarship", `READER_PROFILE_NAMES`) rather than the profile's own name.
+3. **Library labels in bibliographic form.** The evidence notes cite an
+   edition by its book and its publisher's website, not the delivery the
+   repository holds (`READER_SOURCE_FORMS` in the page module): "The Holy
+   Bible, Douay-Rheims (Challoner revision)", not "…, Project Gutenberg eBook
+   1581"; "New American Bible, Revised Edition, United States Conference of
+   Catholic Bishops website (2026)", not "… USCCB web state (2026)". A passage
+   record's dotted locus prints as the page cites Scripture ("Ps. 70:1",
+   "1 Kings 21:1–15"), and a file-name slug as words ("responsa I–IX").
+4. **Fixed sentences without production vocabulary.** The evidence
+   introduction and the absent-date sentences no longer speak of "the corpus"
+   or "research pending".
+
+`ReaderFormV4Tests` in `tools/tests/test_proper_chronology_page.py` renders
+every current leaf as v4 and refuses any of that vocabulary, so a new corpus
+title or library label that needs a reader form fails there before it reaches
+a page; extend the table that owns the string rather than editing the corpus.
 
 Background dates of a named anchor have their own **Historical background**
 row. Its subject, relationship to the passage, and same-year possibility remain

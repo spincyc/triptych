@@ -296,5 +296,152 @@ class CompactOrientationTests(unittest.TestCase):
                          ["calendar_estimate"]["anchor"], "event.deportation")
 
 
+ADVENT_IV_B = ("liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/"
+               "propers/temporal/pc-s04-fourth-sunday-of-advent-year-b")
+# Production vocabulary a cold reader reported on the 2026-12-07 page: digitized
+# delivery states, the corpus's own names for itself and its profiles, audit
+# states, internal dotted addresses, and ASCII hyphens in number ranges.
+PRODUCTION_VOCABULARY = re.compile(
+    r"transcription|Gutenberg|eBook|eBible|latVUC|web state|online presentation"
+    r"|web presentation|web delivery|as delivered|full-text presentation|USCCB|NABRE"
+    r"|\bcorpus\b|research pending|Catholic critical|HTML|source-internal"
+    r"|\b[0-9]?[A-Z][A-Za-z]*\.[0-9]+\.[0-9]|(?<=[0-9])-(?=[0-9])")
+# Sealed macros: name, argument count, the visible argument (None: invisible).
+SEALED = (("chronologyannotationreach", 3, None), ("chronologyannotationclaim", 6, 5),
+          ("chronologyannotationgroup", 3, 2), ("chronologyannotationcomparisonclaim", 8, 7),
+          ("chronologyannotationcomparisongroup", 4, 3), ("chronologyannotationanchorclaim", 9, 8),
+          ("chronologyannotationanchorgroup", 8, 7))
+
+
+def visible_text(tex: str) -> str:
+    """What a reader sees of generated TeX: no comments, no sealed audit arguments,
+    and a source's own quoted words (which may spell a range "80-90") elided."""
+    tex = "\n".join(line for line in tex.splitlines()
+                    if not line.lstrip().startswith("%") and not line.startswith("\\newcommand"))
+    out, index = [], 0
+    while index < len(tex):
+        for name, count, keep in SEALED:
+            if tex.startswith("\\" + name + "{", index):
+                index += len(name) + 1
+                arguments = []
+                for _ in range(count):
+                    depth, start = 0, index
+                    while True:
+                        depth += {"{": 1, "}": -1}.get(tex[index], 0)
+                        index += 1
+                        if depth == 0:
+                            break
+                    arguments.append(tex[start + 1:index - 1])
+                if keep is not None:
+                    out.append(visible_text(arguments[keep]))
+                break
+        else:
+            out.append(tex[index])
+            index += 1
+    return re.sub(r"``.*?''", "``''", "".join(out), flags=re.S)
+
+
+def as_presentation(document: str, provider: str, presentation: str):
+    found = page.projection(document, provider=provider)[0]
+    held = found._replace(presentation=presentation)
+    return wiring.annotations(held, presentation=presentation)
+
+
+class ReaderFormV4Tests(unittest.TestCase):
+    """orientation-v4: v3's rows in reader form, gated to the leaves that declare it."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.v3 = as_presentation(ADVENT_IV_B, "claude", wiring.ORIENTATION_V3)
+        cls.v4 = as_presentation(ADVENT_IV_B, "claude", wiring.ORIENTATION_V4)
+        cls.section = page.render(cls.v4, document=ADVENT_IV_B, variant=page.SECTION)
+        cls.annotations = wiring.render_annotations_tex(cls.v4)
+        cls.rows = visible_text(cls.annotations[cls.annotations.index("% presentation:"):])
+
+    def test_the_declared_leaf_is_projected_as_v4(self):
+        self.assertEqual(page.projection(ADVENT_IV_B, provider="claude")[1].presentation,
+                         wiring.ORIENTATION_V4)
+        self.assertEqual(wiring.ORIENTATION_PRESENTATION, wiring.ORIENTATION_V4)
+
+    def test_a_whole_word_douay_book_name_takes_no_period(self):
+        # 2 Samuel, declared with Vulgate numbering, is the Douay "2 Kings".
+        cells = [wiring.orientation_passage(row) for row in self.v4.orientation_rows if row.passage_start]
+        self.assertIn("First Reading: 2 Kings 7:1\N{EN DASH}5, 8b\N{EN DASH}12, 14a, 16", cells)
+        self.assertIn(r"\textit{First Reading: 2 Kings 7:1--5, 8b--12, 14a, 16}", self.section)
+        self.assertNotIn("Kings.", self.rows + self.section)
+        # True abbreviations keep their period.
+        self.assertIn("Is. 7:14b", self.rows)
+        self.assertIn("Rom. 16:25--27", self.rows)
+        self.assertEqual(wiring.reader_book_names()["2 Samuel"], "2 Kings")
+        self.assertEqual(wiring.reader_book_names()["Isaiah"], "Is.")
+
+    def test_no_production_vocabulary_reaches_the_reader(self):
+        for name, text in (("rows", self.rows), ("section", visible_text(self.section))):
+            self.assertIsNone(PRODUCTION_VOCABULARY.search(text), name)
+
+    def test_substance_survives_the_reader_form(self):
+        # The date, its authority, the alternatives and the second-hand report.
+        for kept in ("A.M.~3416 (Haydock reporting Ussher)", "B.C.~586 (Reid and Meistermann)",
+                     "B.C.~587 (Schets)", "B.C.~588 (Petavius as reported by Sloet)",
+                     "Isaiah 40--55 in the introduction to the New American Bible, Revised Edition",
+                     "modern Catholic scholarship"):
+            self.assertIn(kept, self.section)
+        self.assertIn("(period given by the New American Bible, Revised Edition; "
+                      "prophecy precedes the return)", self.rows)
+        self.assertIn("The Holy Bible, Douay-Rheims (Challoner revision): 2 Kings 5:4", self.section)
+        self.assertIn("New American Bible, Revised Edition, United States Conference of Catholic "
+                      "Bishops website (2026), Psalms introduction", self.section)
+        # The source's raw label is sealed unchanged beside the reader display.
+        self.assertIn("{alternate}{B.C. 588}{B.C.~588 (Petavius as reported by Sloet)}", self.annotations)
+
+    def test_evidence_locators_are_in_reader_form(self):
+        self.assertIn("Memorial Edition, Ps. 70:1);", self.section)
+        self.assertIn("Memorial Edition, Ps. 88:1--51;", self.section)
+        self.assertEqual(page.reader_locus("1K.21.1-15"), "1 Kings 21:1\N{EN DASH}15")
+        self.assertEqual(page.reader_locus("responsa-i-ix"), "responsa I\N{EN DASH}IX")
+        self.assertEqual(page.reader_locus("Psalms introduction"), "Psalms introduction")
+
+    def test_v4_changes_wording_only(self):
+        # Same rows, keys, order, claims, sources and raw labels as v3.
+        self.assertEqual([row.key for row in self.v3.orientation_rows],
+                         [row.key for row in self.v4.orientation_rows])
+        for old, new in zip(self.v3.orientation_rows, self.v4.orientation_rows):
+            self.assertEqual([(claim.subject, claim.label, claim.sources, claim.disposition)
+                              for claim in old.group.claims],
+                             [(claim.subject, claim.label, claim.sources, claim.disposition)
+                              for claim in new.group.claims])
+
+    def test_v3_is_unchanged_for_the_leaves_that_keep_it(self):
+        # Published v3 leaves regenerate their own bytes, defects included; the
+        # freshness gates hold every one of them byte for byte.
+        v3_section = page.render(self.v3, document=ADVENT_IV_B, variant=page.SECTION)
+        self.assertIn(r"\textit{First Reading: 2 Kings. 7:1--5", v3_section)
+        self.assertIn("Petavius via Sloet; transcription only", v3_section)
+        self.assertIn("Project Gutenberg eBook 1581", v3_section)
+        self.assertIn("Catholic critical chronology", v3_section)
+        self.assertIn(page.EVIDENCE_INTRO, v3_section)
+        self.assertIn("% Complete orientation-v3 table;", wiring.render_orientation_table(self.v3))
+
+    def test_every_current_leaf_prints_no_production_vocabulary(self):
+        # Every proper leaf with a chronology record, rendered as v4: a corpus
+        # or library string that needs a new reader form fails here first.
+        leaves = sorted({(path.parts[1], "/".join(path.parts[2:-2]))
+                         for provider in ("claude", "gemini", "gpt")
+                         for path in (p.relative_to(ROOT) for p in
+                                      (ROOT / "src" / provider / "liturgy").rglob("research/chronology.toml"))})
+        self.assertGreater(len(leaves), 50)
+        for provider, document in leaves:
+            found, projected, why = page.projection(document, provider=provider)
+            if found is None or page.absent_reason(projected, why):
+                continue
+            projected = as_presentation(document, provider, wiring.ORIENTATION_V4)
+            tex = wiring.render_annotations_tex(projected)
+            text = (visible_text(tex[tex.index("% presentation:"):])
+                    + visible_text(page.render(projected, document=document, variant=page.SECTION)))
+            match = PRODUCTION_VOCABULARY.search(text)
+            with self.subTest(provider=provider, document=document):
+                self.assertIsNone(match, match and text[max(0, match.start() - 80):match.end() + 40])
+
+
 if __name__ == "__main__":
     unittest.main()

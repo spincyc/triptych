@@ -331,7 +331,7 @@ def annotations(arguments: argparse.Namespace) -> dict[str, object]:
     root = Path(arguments.root).resolve() if arguments.root else ROOT
     shown = path.relative_to(root)
     table_changed = False
-    if found.presentation == _wiring.ORIENTATION_V3:
+    if _wiring.shared_table(found.presentation):
         table_path = _leaf(arguments) / _wiring.ORIENTATION_TABLE_RECORD
         table = _wiring.render_orientation_table(found)
         if arguments.check:
