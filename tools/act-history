@@ -6142,7 +6142,11 @@ def main(argv: list[str] | None = None) -> int:
             if arguments.check and arguments.out is None:
                 with verified_products(ROOT, product_ids=["act-history"]) as products:
                     return structure_all(products.data_root, check_only=True)
-            output = arguments.out or working_data_root(ROOT)
+            output = (
+                (Path.cwd() / arguments.out)
+                if (arguments.out is not None and not arguments.out.is_absolute())
+                else (arguments.out or working_data_root(ROOT))
+            )
             if not arguments.check:
                 output = assert_working_output(ROOT, output)
             return structure_all(output, check_only=arguments.check)
@@ -6158,7 +6162,12 @@ def main(argv: list[str] | None = None) -> int:
             return graph(data)
         check(data)
         if arguments.command == "structure":
-            return structure(data, assert_working_output(ROOT, arguments.out or working_data_root(ROOT)))
+            raw_out = (
+                (Path.cwd() / arguments.out)
+                if (arguments.out is not None and not arguments.out.is_absolute())
+                else (arguments.out or working_data_root(ROOT))
+            )
+            return structure(data, assert_working_output(ROOT, raw_out))
         if arguments.command == "plate":
             payload = plate(data, arguments.out)
             if arguments.preview:

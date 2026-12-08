@@ -76,7 +76,7 @@ expect_json '"use-continuity"' "$missal"
 expect_json '"extends_chain":["roman-holy-week-acts-v1.toml","latin-missal-acts-v1.toml"]' "$missal"
 
 # The same shape reads a code, in the code's own words.
-expect_json '"acts":47' "$law"
+expect_json '"acts":59' "$law"
 expect_json '"lines":4' "$law"
 expect_json '"unit_word":"canon"' "$law"
 
@@ -540,13 +540,19 @@ assert "PER STATION, cite the act" in carried["cite"], carried["cite"]
 for phrase in ("NO LABEL IS PLACED", "A CROSSING IS NOT MARKED", "NO SHEET SIZE IS SET"):
     assert phrase in carried["unmarked"], phrase
 
-# The slice that declares `recorded_on` prints it; one that declares no
-# `recorded_on` says so instead of inventing a date.
+# Every committed slice that declares `recorded_on` prints it; one that declares
+# no `recorded_on` says so instead of inventing a date.
 other = open("plates/code-of-canon-law.dot", encoding="utf-8").read()
 other_graph = next(line for line in other.splitlines() if line.startswith("  graph ["))
 elsewhere = dict(PAIR.findall(other_graph))
 assert "2026-12-08" in elsewhere["edition"], elsewhere["edition"]
-hw = open("plates/roman-holy-week.dot", encoding="utf-8").read()
+PY
+sed '/^recorded_on = /d' "$holy_week" > no-recorded.toml
+run_tool plate --source no-recorded.toml --out plates-no-recorded >/dev/null
+python3 - <<'PY'
+import re
+PAIR = re.compile(r'(\w+)="((?:[^"\\]|\\.)*)"')
+hw = open("plates-no-recorded/roman-holy-week.dot", encoding="utf-8").read()
 hw_graph = next(line for line in hw.splitlines() if line.startswith("  graph ["))
 hw_attrs = dict(PAIR.findall(hw_graph))
 assert "declares no `recorded_on`" in hw_attrs["edition"], hw_attrs["edition"]
@@ -751,7 +757,8 @@ esac
 # and `emit` wrote the words into a commit object underneath the banner saying
 # they are absent. tools/tests/test_act_history_withheld.py carries the other row
 # kinds and law withholding cases; this is the gate's own copy.
-sed '0,/^withheld = /{s/^withheld = .*$/&\nincipit = "PASTED BY MISTAKE."/}' "$missal" \
+sed -e "s|^extends = .*|extends = \"$holy_week\"|" \
+	-e '0,/^incipit = ""$/{s/^incipit = ""$/incipit = "PASTED BY MISTAKE."/}' "$missal" \
 	>leaking.toml
 if out="$(run_tool check --source leaking.toml 2>&1)"; then
 	echo "expected a canon that withholds its words and carries them to be refused" >&2

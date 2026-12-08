@@ -307,8 +307,8 @@ class PortedPageLogicTests(unittest.TestCase):
     def test_a_missing_citation_never_falls_back_to_substring_and_search_works(self) -> None:
         view = bridge.call("law", "lookup", "9999", "")
         self.assertEqual(view["view"], "none")
-        self.assertIn("9999", view["note"])
-        self.assertIn("2414", view["note"])
+        self.assertIn("9999", view["message"])
+        self.assertIn("2414", view["message"])
         found = bridge.call("law", "search", "matrimonium", "johanno-pauline", "all")
         self.assertEqual(found["view"], "search")
         self.assertGreater(found["total_canons"], 0)
@@ -1733,14 +1733,29 @@ class LawThemeContrastTests(unittest.TestCase):
         return (max(l1, l2) + 0.05) / (min(l1, l2) + 0.05)
 
     def test_law_accent_and_vellum_tokens_meet_wcag_aa(self) -> None:
-        from lectern.theme import SURFACE_ACCENTS, TRIPTYCH_THEMES
-        from lectern.snapshot import LEGENDS
-        self.assertIn("law", LEGENDS)
-        self.assertEqual(len(LEGENDS["law"]), len(set(LEGENDS["law"])))
-        dark_acc, light_acc = SURFACE_ACCENTS["law"]
-        for theme in TRIPTYCH_THEMES:
+        import ast
+        import types
+
+        snapshot_tree = ast.parse((ROOT / "scripts/lectern/snapshot.py").read_text(encoding="utf-8"))
+        legends = None
+        for node in snapshot_tree.body:
+            if isinstance(node, ast.Assign) and any(isinstance(t, ast.Name) and t.id == "LEGENDS" for t in node.targets):
+                legends = ast.literal_eval(node.value)
+        self.assertIsNotNone(legends)
+        self.assertIn("law", legends)
+        self.assertEqual(len(legends["law"]), len(set(legends["law"])))
+
+        theme_src = (ROOT / "scripts/lectern/theme.py").read_text(encoding="utf-8")
+        theme_src = theme_src.replace("from textual.theme import Theme", "")
+        ns: dict = {"Theme": lambda **kw: types.SimpleNamespace(**kw)}
+        exec(compile(theme_src, "scripts/lectern/theme.py", "exec"), ns)
+        surface_accents = ns["SURFACE_ACCENTS"]
+        themes = ns["THEMES"]
+
+        dark_acc, light_acc = surface_accents["law"]
+        for theme in themes:
             bg = theme.background
-            acc = dark_acc if theme.dark else light_acc
+            acc = theme.variables.get("law-color") or (dark_acc if theme.dark else light_acc)
             self.assertGreaterEqual(self._contrast(acc, bg), 4.5, f"{theme.name} law accent {acc} on {bg}")
             self.assertGreaterEqual(self._contrast(theme.warning, bg), 4.5, f"{theme.name} warning {theme.warning} on {bg}")
             muted = theme.variables.get("muted")
