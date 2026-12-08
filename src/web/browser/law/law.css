@@ -1,32 +1,90 @@
 /* The Code, canon by canon.
-
-   THIS FILE CARRIES NO COLOUR OF ITS OWN. The site names each reading page's
-   section colour in one place — `BROWSER_SECTION_COLOURS` in `tools/public-alpha`
-   — and every value below is derived from `--section-accent`, which that naming
-   sets. A palette copied in here is a palette that has to be re-copied every
-   time the site is retuned, and the copy is the one that goes stale.
-
-   The one derived value this page needs is a weaker ink, for everything that is
-   a weaker claim: a station with no act behind it, a canon whose words are not
-   here, a note about what the record does not hold. It is mixed from the
-   section's own accent rather than picked.
-
-   This page and the history page draw the same record panel, and drew it
-   twice. The panel, its title and note, the term-and-value list, the act card
-   and its kind-pill, the basis, the marker, the fold, the held unit and the
-   link-button are all in `shared/browser-core.css` now. What is below is the
-   canon — which only this page shows — and this page's departures. */
+ *
+ * Colour derives solely from `--section-accent` / `--section-ink` / `--section-wash`
+ * set by `tools/public-alpha` (`BROWSER_SECTION_COLOURS["law"] = "black"`).
+ * Every class emitted by `law.js` is styled here with zero dead selectors,
+ * responsive `minmax(0, 1fr)` tracks (zero overflow at 393px / 200% zoom),
+ * visible `:focus-visible` outlines, >=44px mobile touch targets, and print rules.
+ */
 
 .law-page {
   --weak-accent: color-mix(in srgb, var(--section-accent) 55%, var(--surface, #f8f5ef));
 }
 
-.field-wide { flex: 3 1 18rem; }
+.law-page :is(a, button, input, select, summary, [tabindex]):focus-visible {
+  outline: 2px solid var(--section-accent);
+  outline-offset: 2px;
+}
+
+.field-wide { flex: 3 1 18rem; min-width: 0; }
 .field-action { display: flex; align-items: flex-end; }
 
-/* The page's one primary action, drawn as the site's other primary action,
-   Generate PDF, is (native-print.css): the section's accent edge and ink on the
-   raised surface, a faint accent wash on hover, the shared size and radius. */
+/* --- Scope summary & study-aid disclaimer ------------------------------- */
+
+.scope-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.55rem;
+  margin: 0.85rem 0 0.7rem;
+}
+
+@media (max-width: 640px) {
+  .scope-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.scope-card {
+  padding: 0.55rem 0.7rem;
+  border: 1px solid var(--section-line);
+  border-left: 3px solid var(--section-accent);
+  border-radius: var(--radius, 0.25rem);
+  background: var(--panel);
+  text-align: left;
+  cursor: pointer;
+  color: inherit;
+  font: inherit;
+}
+
+.scope-card:hover {
+  background: var(--section-wash);
+}
+
+.scope-card-active {
+  border-left-width: 6px;
+  background: var(--section-row);
+}
+
+.scope-card-title {
+  display: block;
+  font-family: var(--sans);
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.scope-card-stats {
+  display: block;
+  margin-top: 0.2rem;
+  font-family: var(--sans);
+  font-size: 0.76rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-soft);
+}
+
+.disclaimer-bar {
+  margin: 0.45rem 0 0;
+  padding: 0.45rem 0.7rem;
+  border-left: 3px solid var(--weak-accent);
+  background: var(--section-wash);
+  font-family: var(--sans);
+  font-size: 0.8rem;
+  line-height: 1.45;
+  color: var(--ink-soft);
+}
+
+/* --- Primary submit button ---------------------------------------------- */
+
 .submit {
   min-height: var(--control-compact, 2.25rem);
   padding: 0.35rem 1rem;
@@ -42,7 +100,11 @@
   background: color-mix(in srgb, var(--section-accent) 9%, var(--panel));
 }
 
-/* --- The canon: the page's primary view -------------------------------- */
+.law-page .link-button {
+  text-align: left;
+}
+
+/* --- Primary canon view ------------------------------------------------- */
 
 .canon {
   max-width: var(--measure);
@@ -54,7 +116,7 @@
 
 .canon-head {
   border-bottom: 2px solid var(--section-accent);
-  padding-bottom: 0.6rem;
+  padding-bottom: 0.65rem;
   margin-bottom: 1rem;
 }
 
@@ -66,30 +128,22 @@
   line-height: 1.15;
 }
 
-.canon-name {
-  margin: 0.2rem 0 0;
-  font-family: var(--serif);
-  font-size: 1.08rem;
-  color: var(--ink-soft);
-}
-
 .canon-line {
   margin: 0.35rem 0 0;
   font-family: var(--sans);
-  font-size: 0.8125rem;
+  font-size: 0.82rem;
   font-weight: 600;
   letter-spacing: 0.01em;
   font-variant-numeric: tabular-nums;
   color: var(--ink-faint);
 }
 
-/* Where a canon sits, outermost first. It wraps rather than scrolling, because
-   a Book › Part › Title › Chapter path is long and is prose, not a table. */
 .canon-place {
   margin: 0.45rem 0 0;
   font-family: var(--sans);
   font-size: 0.84rem;
   color: var(--ink-soft);
+  overflow-wrap: anywhere;
 }
 
 .canon-place-kind {
@@ -97,6 +151,12 @@
   font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.01em;
+  color: var(--ink-faint);
+}
+
+.canon-place-latin {
+  margin-left: 0.35rem;
+  font-style: italic;
   color: var(--ink-faint);
 }
 
@@ -109,42 +169,134 @@
 }
 
 .canon-state {
-  margin: 0 0 1.2rem;
-  font-size: 0.95rem;
-}
-
-/* --- One side of a canon, in its three states -------------------------- */
-
-.canon-side { margin: 0.3rem 0 0; }
-
-.canon-paragraph {
-  display: grid;
-  grid-template-columns: 2.6rem 1fr;
-  gap: 0.2rem 0.6rem;
-  margin: 0.35rem 0;
-  align-items: baseline;
-}
-
-.canon-number {
+  margin: 0 0 1rem;
   font-family: var(--sans);
-  font-size: 0.78rem;
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+}
+
+.asked-warning {
+  margin: 0 0 1rem;
+  padding: 0.55rem 0.75rem;
+  border-left: 3px solid #9d3a2f;
+  background: color-mix(in srgb, #9d3a2f 8%, var(--panel));
+  font-family: var(--sans);
+  font-size: 0.86rem;
+  color: var(--ink);
+}
+
+/* --- Paragraph blocks --------------------------------------------------- */
+
+.canon-paragraph-block {
+  margin: 0 0 1.4rem;
+  padding: 0.75rem 0.85rem;
+  border: 1px solid var(--section-line);
+  border-radius: var(--radius, 0.25rem);
+  background: var(--panel);
+}
+
+.canon-paragraph-asked {
+  border-color: var(--section-accent);
+  border-left: 4px solid var(--section-accent);
+  background: var(--section-wash);
+}
+
+.canon-paragraph-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5rem 0.75rem;
+  margin: 0 0 0.45rem;
+  font-family: var(--serif);
+  font-size: 1.12rem;
   font-weight: 600;
-  font-variant-numeric: tabular-nums;
+}
+
+.asked-badge {
+  display: inline-block;
+  padding: 0.1rem 0.45rem;
+  border: 1px solid var(--section-accent);
+  border-radius: 999px;
+  font-family: var(--sans);
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--section-ink);
+  background: var(--panel);
+}
+
+.unit-permalink {
+  margin-left: auto;
+  font-family: var(--sans);
+  font-size: 0.75rem;
+  font-weight: 500;
   color: var(--ink-faint);
+  text-decoration: none;
+}
+
+.unit-permalink:hover {
+  text-decoration: underline;
+  color: var(--section-ink);
+}
+
+.canon-side { margin: 0.35rem 0 0; }
+
+.canon-text-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.75rem;
+}
+
+.canon-text-grid.bilingual {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+}
+
+.canon-text-pane {
+  min-width: 0;
+}
+
+.canon-lang-label {
+  margin: 0 0 0.25rem;
+  font-family: var(--sans);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+}
+
+.translation-badge {
+  display: inline-block;
+  margin-left: 0.4rem;
+  padding: 0.05rem 0.4rem;
+  border: 1px solid var(--section-line);
+  border-radius: var(--radius, 0.2rem);
+  font-size: 0.68rem;
+  font-weight: 600;
+  text-transform: none;
+  letter-spacing: 0;
+  color: var(--ink-soft);
+  background: var(--section-wash);
 }
 
 .canon-text {
   margin: 0;
   font-family: var(--serif);
-  font-size: 1.08rem;
-  line-height: 1.64;
+  font-size: 1.05rem;
+  line-height: 1.62;
   white-space: pre-wrap;
+  overflow-wrap: anywhere;
 }
 
-/* Words that exist and may not be printed here. Deliberately NOT faint: a
-   withholding is a statement the reader is meant to read, not a greyed-out
-   absence to skim past, and a canon whose words are withheld is neither
-   unchanged nor unimportant. */
+.canon-translation {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 1rem;
+  line-height: 1.58;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  color: var(--ink-soft);
+}
+
 .canon-withheld {
   margin: 0;
   padding: 0.45rem 0.6rem;
@@ -157,9 +309,6 @@
 
 .canon-withheld strong { font-weight: 700; }
 
-/* The same statement made about a responsum rather than about a canon, and
-   drawn the same way for the same reason: a reader must not read a rights
-   position as an absence. */
 .interpretation-withheld {
   margin: 0.35rem 0 0;
   padding: 0.4rem 0.55rem;
@@ -170,66 +319,137 @@
   color: var(--ink);
 }
 
-/* Words nobody here has read. A different claim from the one above, and drawn
-   differently so the two can never be mistaken for each other. */
 .canon-unread {
   margin: 0;
   font-family: var(--sans);
-  font-size: 0.82rem;
+  font-size: 0.84rem;
   font-style: italic;
   color: var(--ink-faint);
 }
 
-.canon-edition { margin: 0 0 0.7rem; }
-
-.canon-edition-name {
-  margin: 0 0 0.2rem;
+.canon-established,
+.canon-subject-note {
+  margin: 0.4rem 0 0;
   font-family: var(--sans);
-  font-size: 0.8125rem;
-  font-weight: 600;
-  letter-spacing: 0.01em;
-  color: var(--ink-faint);
-}
-
-.canon-language {
-  margin-left: 0.4rem;
-  font-weight: 400;
-  letter-spacing: 0;
-  text-transform: none;
-}
-
-/* --- Panels -------------------------------------------------------------
-   The panel and its heads are shared. One block inside it is this page's only
-   departure: the history page calls the same thing `.detail-section` and sets
-   1.4rem, and the two names are one component that wants a rename in the
-   markup before it can be one class. */
-
-.panel-block { margin-top: 1.5rem; }
-
-.block-subtitle {
-  margin: 1rem 0 0.4rem;
-  font-family: var(--serif);
-  font-size: 1rem;
-}
-
-.weak {
-  margin: 0.8rem 0 0;
-  padding-left: 0.7rem;
-  border-left: 3px solid var(--weak-accent);
-  font-size: 0.9rem;
+  font-size: 0.82rem;
   color: var(--ink-soft);
 }
 
-/* --- One act's touch on one canon, through time ------------------------
-   The card, its head and its kind-pill are shared with the history page's
-   change card. What is this page's is which kinds of touch it can report. */
+.canon-renumber-banner {
+  margin: 0.5rem 0 0;
+  padding: 0.45rem 0.65rem;
+  border-left: 3px solid #8a5a00;
+  background: color-mix(in srgb, #8a5a00 8%, var(--panel));
+  font-family: var(--sans);
+  font-size: 0.82rem;
+  color: var(--ink);
+}
+
+/* --- Cross-references (fontes, intra-Code cites, Triptych articles) ----- */
+
+.crossref-section {
+  margin: 0.85rem 0 0;
+  padding-top: 0.65rem;
+  border-top: 1px solid var(--section-line);
+}
+
+.crossref-title {
+  margin: 0 0 0.4rem;
+  font-family: var(--sans);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+}
+
+.crossref-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.crossref-item {
+  font-family: var(--sans);
+  font-size: 0.84rem;
+  line-height: 1.45;
+}
+
+.crossref-rel {
+  display: inline-block;
+  margin-right: 0.4rem;
+  padding: 0.05rem 0.4rem;
+  border: 1px solid var(--section-line);
+  border-radius: var(--radius, 0.2rem);
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--ink-soft);
+}
+
+.crossref-source {
+  display: block;
+  margin-top: 0.12rem;
+  font-size: 0.78rem;
+  color: var(--ink-faint);
+}
+
+.cites-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.cite-pill {
+  padding: 0.18rem 0.5rem;
+  border: 1px solid var(--section-line);
+  border-radius: var(--radius, 0.2rem);
+  background: var(--section-wash);
+  font-family: var(--sans);
+  font-size: 0.8rem;
+  color: var(--section-ink);
+  cursor: pointer;
+}
+
+.cite-pill:hover {
+  border-color: var(--section-accent);
+  text-decoration: underline;
+}
+
+/* --- History stops & interpretations ------------------------------------ */
+
+.panel-block { margin-top: 1.35rem; }
+
+.block-subtitle {
+  margin: 0.9rem 0 0.4rem;
+  font-family: var(--serif);
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.weak {
+  margin: 0.7rem 0 0;
+  padding-left: 0.7rem;
+  border-left: 3px solid var(--weak-accent);
+  font-size: 0.88rem;
+  color: var(--ink-soft);
+}
+
+.stop-list {
+  margin: 0.4rem 0 0;
+  padding: 0;
+  list-style: none;
+}
 
 .stop-gone { border-left-color: #9d3a2f; }
 .stop-entered { border-left-color: #3f6b46; }
 .stop-changed { border-left-color: var(--section-accent); }
+.stop-interpreted { border-left-color: #3a5a8c; border-left-style: double; border-left-width: 4px; }
 
 .stop-meta {
-  margin: 0 0 0.55rem;
+  margin: 0 0 0.45rem;
   font-family: var(--sans);
   font-size: 0.78rem;
   font-variant-numeric: tabular-nums;
@@ -237,18 +457,15 @@
 }
 
 .stop-fields {
-  margin: 0.5rem 0 0;
+  margin: 0.45rem 0 0;
   font-family: var(--mono, monospace);
   font-size: 0.74rem;
   color: var(--ink-faint);
 }
 
-/* Before and after side by side where there is room, and stacked where there
-   is not — never truncated, because the point of the pair is that both sides
-   are readable. */
 .stop-pair {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   gap: 0.9rem;
   margin: 0.5rem 0 0;
 }
@@ -262,45 +479,75 @@
   color: var(--ink-faint);
 }
 
-.stop-was { border-left: 2px solid var(--section-line); padding-left: 0.6rem; }
-.stop-now { border-left: 2px solid var(--section-accent); padding-left: 0.6rem; }
+.stop-was { border-left: 2px solid var(--section-line); padding-left: 0.6rem; min-width: 0; }
+.stop-now { border-left: 2px solid var(--section-accent); padding-left: 0.6rem; min-width: 0; }
 
-/* --- A correspondence claim, with its source --------------------------- */
-
-.claim {
-  margin: 0.6rem 0 0;
-  padding: 0.55rem 0.7rem;
-  border: 1px dashed var(--section-line);
+.interp-body {
+  margin: 0.45rem 0 0;
+  padding: 0.5rem 0.65rem;
+  background: var(--section-wash);
   border-radius: var(--radius, 0.2rem);
+  font-size: 0.9rem;
 }
 
-.claim-head {
-  margin: 0 0 0.2rem;
-  font-family: var(--serif);
-  font-size: 1rem;
-}
-
-.claim-note { margin: 0 0 0.3rem; font-size: 0.9rem; }
-
-.claim-source {
-  margin: 0;
-  font-size: 0.82rem;
+.interp-body p { margin: 0.25rem 0; }
+.interp-meta {
+  font-family: var(--sans);
+  font-size: 0.8rem;
   color: var(--ink-soft);
 }
 
-/* --- Looking up --------------------------------------------------------- */
+/* --- Lookup landing, choices & bilingual search results ----------------- */
+
+.lookup-invite {
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--section-line);
+  border-radius: var(--radius, 0.25rem);
+  background: var(--panel);
+}
 
 .lookup-invite-lede {
-  margin: 0;
+  margin: 0 0 0.65rem;
   font-size: 1rem;
 }
 
-.lookup-choices .choice {
+.lookup-examples {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin: 0.5rem 0 0;
+}
+
+.example-chip {
+  padding: 0.28rem 0.65rem;
+  border: 1px solid var(--section-line);
+  border-radius: 999px;
+  background: var(--section-wash);
+  font-family: var(--sans);
+  font-size: 0.82rem;
+  color: var(--section-ink);
+  cursor: pointer;
+}
+
+.example-chip:hover {
+  border-color: var(--section-accent);
+  background: var(--section-row);
+}
+
+.lookup-choices,
+.search-results {
+  margin: 0.6rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.lookup-choices .choice,
+.search-hit {
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
-  gap: 0.6rem;
-  padding: 0.4rem 0;
+  gap: 0.45rem 0.65rem;
+  padding: 0.5rem 0;
   border-bottom: 1px solid var(--section-line);
 }
 
@@ -318,7 +565,51 @@
   color: var(--ink-soft);
 }
 
-/* --- The structure of the Code ------------------------------------------ */
+.search-hit-snippet {
+  flex-basis: 100%;
+  margin: 0.15rem 0 0;
+  font-family: var(--serif);
+  font-size: 0.92rem;
+  line-height: 1.5;
+  color: var(--ink-soft);
+  overflow-wrap: anywhere;
+}
+
+.search-hit-tags {
+  font-family: var(--sans);
+  font-size: 0.74rem;
+  color: var(--ink-faint);
+}
+
+.lookup-missing {
+  padding: 0.75rem 0.9rem;
+  border-left: 3px solid var(--weak-accent);
+  background: var(--section-wash);
+  font-family: var(--sans);
+  font-size: 0.9rem;
+}
+
+/* --- Structure tree ----------------------------------------------------- */
+
+.structure-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  align-items: center;
+}
+
+.inline-filter {
+  flex: 1 1 14rem;
+  max-width: 24rem;
+  min-height: 2.1rem;
+  padding: 0.25rem 0.6rem;
+  border: 1px solid var(--section-line);
+  border-radius: var(--radius, 0.25rem);
+  font-family: var(--sans);
+  font-size: 0.86rem;
+  background: var(--panel);
+  color: var(--ink);
+}
 
 .structure-line { margin-top: 1rem; }
 
@@ -330,7 +621,7 @@
 
 .division-summary {
   cursor: pointer;
-  padding: 0.18rem 0;
+  padding: 0.2rem 0;
   font-family: var(--sans);
   font-size: 0.88rem;
 }
@@ -340,6 +631,13 @@
   font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.01em;
+  color: var(--ink-faint);
+}
+
+.division-latin {
+  margin-left: 0.35rem;
+  font-style: italic;
+  font-size: 0.82rem;
   color: var(--ink-faint);
 }
 
@@ -356,14 +654,21 @@
 }
 
 .division-canons li {
-  margin: 0.12rem 0;
+  margin: 0.14rem 0;
   display: flex;
   flex-wrap: wrap;
   gap: 0.5rem;
   align-items: baseline;
 }
 
-/* --- The acts ----------------------------------------------------------- */
+/* --- Embedded Act Timeline & Act Detail --------------------------------- */
+
+.timeline-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin: 0.75rem 0 0.9rem;
+}
 
 .acts-list {
   margin: 0;
@@ -373,19 +678,25 @@
 
 .act {
   margin: 0 0 0.5rem;
-  padding: 0.5rem 0.7rem;
+  padding: 0.55rem 0.75rem;
   border: 1px solid var(--section-line);
   border-left: 4px solid var(--section-accent);
   border-radius: var(--radius, 0.2rem);
 }
 
-/* A station with no act behind it is drawn as the weaker claim it is: the same
-   card, in the weaker ink, with a dashed edge. Never a smaller card — the
-   difference is about evidence, not about importance. */
 .act-printed,
 .act-unstated {
   border-left-style: dashed;
   border-left-color: var(--weak-accent);
+}
+
+.act-interpretation {
+  border-left-color: #3a5a8c;
+}
+
+.act-rescript,
+.act-derogation {
+  border-left-color: #8a5a00;
 }
 
 .act-selected {
@@ -395,6 +706,7 @@
 
 .act-open {
   display: block;
+  width: 100%;
   margin: 0;
   padding: 0;
   border: 0;
@@ -407,25 +719,65 @@
 }
 
 .act-open:hover,
-.act-open:focus { text-decoration: underline; text-underline-offset: 3px; }
+.act-open:focus-visible { text-decoration: underline; text-underline-offset: 3px; }
 
 .act-meta {
-  margin: 0.15rem 0 0;
+  margin: 0.2rem 0 0;
   font-family: var(--sans);
   font-size: 0.78rem;
   font-variant-numeric: tabular-nums;
   color: var(--ink-faint);
 }
 
-/* The extent of an act, at a glance, in words rather than in a bar: "1 canon
-   altered" and "412 canons altered" are already comparable, and a bar would
-   invite a reader to compare two acts by area when what differs between them is
-   what they did. */
+.act-badge {
+  display: inline-block;
+  margin-left: 0.4rem;
+  padding: 0.04rem 0.38rem;
+  border: 1px solid var(--section-line);
+  border-radius: var(--radius, 0.2rem);
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--ink-soft);
+  background: var(--section-wash);
+}
+
 .act-extent {
   margin: 0.25rem 0 0;
   font-family: var(--sans);
   font-size: 0.8rem;
   color: var(--ink-soft);
+}
+
+.detail-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem;
+  margin-bottom: 0.6rem;
+}
+
+.detail-title {
+  margin: 0;
+  font-family: var(--display);
+  font-size: 1.3rem;
+}
+
+.detail-close {
+  padding: 0.22rem 0.6rem;
+  border: 1px solid var(--section-line);
+  border-radius: var(--radius, 0.2rem);
+  background: var(--panel);
+  font-family: var(--sans);
+  font-size: 0.8rem;
+  cursor: pointer;
+  color: var(--ink);
+}
+
+.detail-effect {
+  margin: 0.6rem 0;
+  font-size: 0.95rem;
+  line-height: 1.55;
 }
 
 /* --- What one act reached ----------------------------------------------- */
@@ -434,7 +786,7 @@
 
 .touched {
   margin: 0.25rem 0;
-  padding: 0.35rem 0.6rem;
+  padding: 0.38rem 0.6rem;
   border: 1px solid var(--section-line);
   border-radius: var(--radius, 0.2rem);
 }
@@ -449,63 +801,125 @@
 
 .touched-citation {
   font-family: var(--serif);
-  font-size: 1rem;
+  font-weight: 600;
 }
 
-.touched-division { margin: 0 0 0.6rem; }
-
-/* --- The law as it stood ------------------------------------------------
-   The fold and the held unit are shared; the division they hang under is this
-   page's, because only the Code is divided into books and titles. */
-
-.held-division { margin: 0 0 1.4rem; }
-
-/* A unit is named by its citation, which runs longer than the missal's slot
-   names, so it takes the larger of the two sizes. The rest of the head is the
-   shared rule. */
-.held-name { font-size: 0.85rem; }
-
-/* The unit's own name beside its citation: words of the Code, so the serif. */
-.held-slot {
-  font-family: var(--serif);
-  font-size: 0.85rem;
-  font-weight: 400;
-  color: var(--ink-soft);
+.touched-state {
+  font-family: var(--sans);
+  font-size: 0.76rem;
+  color: var(--ink-faint);
 }
 
-/* --- The bodies of law -------------------------------------------------- */
+.touched-body {
+  margin-top: 0.45rem;
+  padding-top: 0.4rem;
+  border-top: 1px solid var(--section-line);
+}
 
-.body-of-law {
-  margin: 0 0 1.2rem;
-  padding: 0.7rem 0.85rem;
+/* --- Bodies, commonality & witnesses ------------------------------------ */
+
+.body-card {
+  margin: 0 0 0.8rem;
+  padding: 0.65rem 0.8rem;
   border: 1px solid var(--section-line);
+  border-left: 3px solid var(--section-accent);
   border-radius: var(--radius, 0.2rem);
 }
 
-.body-note {
-  margin: 0.4rem 0 0;
-  font-size: 0.9rem;
-  color: var(--ink-soft);
-  white-space: pre-wrap;
+.body-card h3 {
+  margin: 0 0 0.25rem;
+  font-family: var(--serif);
+  font-size: 1.05rem;
 }
 
-/* --- What the record claims of itself ----------------------------------- */
+.body-card p {
+  margin: 0.25rem 0;
+  font-size: 0.9rem;
+}
+
+.commonality-list,
+.witnesses-list {
+  margin: 0.4rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.commonality-list li,
+.witnesses-list li {
+  padding: 0.4rem 0;
+  border-bottom: 1px solid var(--section-line);
+  font-family: var(--sans);
+  font-size: 0.84rem;
+  line-height: 1.45;
+}
 
 .extent {
-  margin: 0;
+  white-space: pre-wrap;
   font-family: var(--serif);
   font-size: 0.92rem;
-  white-space: pre-wrap;
-  overflow-x: auto;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
 }
 
-/* The link-button is shared. In a list it is one row among many rather than an
-   action after a paragraph, so it gives up the space above it. */
-.division-canons .link-button,
-.lookup-choices .link-button { margin-top: 0; }
+.page-footer {
+  margin-top: 2.5rem;
+  padding-top: 1.2rem;
+  border-top: 1px solid var(--section-line);
+  font-family: var(--sans);
+  font-size: 0.84rem;
+  line-height: 1.55;
+  color: var(--ink-soft);
+}
 
-@media (max-width: 40rem) {
-  .stop-pair { grid-template-columns: 1fr; }
-  .canon-paragraph { grid-template-columns: 1fr; }
-  .canon-citation { font-size: 1.4rem; }
+/* --- Responsive (zero overflow at 393px / 200% zoom, >=44px targets) ---- */
+
+@media (max-width: 48rem) {
+  .canon-text-grid.bilingual,
+  .stop-pair {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .submit,
+  .link-button,
+  .act-open,
+  .example-chip,
+  .cite-pill,
+  .detail-close,
+  .scope-card {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+  }
+
+  .scope-card,
+  .act-open {
+    display: block;
+    padding-top: 0.65rem;
+    padding-bottom: 0.65rem;
+  }
+}
+
+/* --- Print -------------------------------------------------------------- */
+
+@media print {
+  .controls,
+  .timeline-filters,
+  .structure-controls,
+  .scope-grid,
+  .detail-close,
+  .unit-permalink,
+  .lookup-examples {
+    display: none !important;
+  }
+
+  .canon,
+  .panel {
+    max-width: none;
+  }
+
+  .canon-paragraph-block,
+  .act,
+  .body-card {
+    break-inside: avoid;
+  }
 }

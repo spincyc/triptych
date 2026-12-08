@@ -60,14 +60,13 @@ or asks the producer or browser code that already owns its derivation:
 | a selected data record | `data.py` verifies dependencies; the existing producer supplies the logical browser payload through `bridge.js` |
 
 Where a page keeps its logic or its sentences inside its own closure — the
-Day page's "Why this Mass", the history model, the law page's glossaries —
+Day page's "Why this Mass" and the history model —
 `adapters/page-slice.js` slices them out of the page source and runs them
 here, as `scripts/_act_history_preview.py` already does; a slice whose marker
-moves throws rather than falls back. What even a slice cannot reach is
-repeated with its source line: a sentence as `// page: catena.js:571`, a few
-lines of page logic as `// PORT: law.js:581-608`. A `PORT:` is the last resort,
-and `tools/tests/test_lectern.py` pins what each one yields, so that a page
-that changes fails a test rather than drifting from its reader.
+moves throws rather than falls back. Law (`src/web/browser/law/`) exports its
+shared DOM-free `code-model.js` and `law-model.js` directly, so `adapters/law.js`
+loads them without source slicing or `PORT:` duplication. What even a slice
+cannot reach is repeated with its source line: a sentence as `// page: catena.js:571`.
 
 A choice the data leaves open — a Mass the rubrics permit either way, a form,
 a territorial branch, a lectionary cycle, a translation witness — is shown as
@@ -241,6 +240,27 @@ loads the metadata needed to search the complete catalogue. A partial load is
 never reported as a complete search. Edition details and passage text remain
 separate selected reads. The browser and terminal share the finder model,
 rights dispositions, exact edition identities and passage links.
+
+## Law
+
+Law (`8`) is the sole canonical workspace for Catholic canon law (the
+*Corpus Iuris Canonici*, the 1917 Pio-Benedictine Code, the 1983 Code of Canon
+Law, and the 1990 Eastern Code). It runs directly on the shared DOM-free
+`src/web/browser/law/code-model.js` and `law-model.js` modules without source
+slicing. History's legacy `code-of-canon-law` slice routes directly to Law.
+
+| Key | Law action |
+| --- | --- |
+| `g` | Exact citation lookup (`c. 1095`, `CIC 1983 c. 750 §2`, `CIC 1917 c. 1081`, `CCEO c. 1`, `D. 1 c. 1`, `X 1.2.1`); never falls back to substring search |
+| `/` | Bilingual full-text search across official Latin texts, working English translations, division rubrics, and acts |
+| `j` | Jump to any linked canon, act, sourced *fontes* parallel, intra-Code citation, Source Library witness, or Triptych publication |
+| `L` | Cycle text display: Bilingual (Latin + working English), Official Latin, or Working English |
+| `b` | Filter lookup, search, and acts list to one body of law |
+| `a`, `enter`, `x` | Focus legislative acts; read the open act whole; inspect the law as it stood after that act |
+| `s`, `o`, `e` | Browse canonical division structure; bodies/commonality/witnesses; scope & extent |
+| `u`, `G` | Show shareable `/law/#…` URL; open a pasted `/law/#…` URL or hash |
+
+CLI flags: `--surface law [--canon CITE] [--line CODE] [--act ID] [--unit ID]`.
 
 ## Layout
 

@@ -148,6 +148,9 @@ def _common(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("--passage", help="a passage id for the sources surface, as Catena Omnia cites it")
     parser.add_argument("--edition", help="an edition id for the sources surface")
     parser.add_argument("--canon", help="a citation for the law surface, e.g. '1983 c. 1008'")
+    parser.add_argument("--line", help="a body of law for the law surface, e.g. 'johanno-pauline', '1917', '1983', '1990'")
+    parser.add_argument("--act", help="an act id for the law surface, e.g. 'pascite-gregem-dei-2021'")
+    parser.add_argument("--unit", help="a unit id for the law surface, e.g. 'cic83-c-750-2'")
     parser.add_argument("--view", choices=("timeline", "map", "catalogue"), help="the history view to open")
     parser.add_argument("--tradition", help="a tradition id for the history timeline")
     parser.add_argument("--theme", choices=THEMES, default="triptych", help="palette (default: triptych)")
@@ -156,7 +159,7 @@ def _common(parser: argparse.ArgumentParser) -> None:
 def _intent(arguments: argparse.Namespace) -> dict[str, str]:
     found = {}
     for name in ("date", "calendar", "mass", "ref", "leaf", "provider", "passage", "edition",
-                 "canon", "view", "tradition"):
+                 "canon", "line", "act", "unit", "view", "tradition"):
         value = getattr(arguments, name, None)
         if value:
             found[name] = value

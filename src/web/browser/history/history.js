@@ -6114,6 +6114,30 @@
     return;
   }
 
+  if (ASKED === 'code-of-canon-law') {
+    const incoming = T.readHash();
+    const mapped = new URLSearchParams();
+    const actId = incoming.get('act') || incoming.get('station') || '';
+    if (incoming.get('canon')) mapped.set('canon', incoming.get('canon'));
+    if (incoming.get('unit')) mapped.set('unit', incoming.get('unit'));
+    if (incoming.get('line')) mapped.set('line', incoming.get('line'));
+    if (actId) mapped.set('act', actId);
+    const forwardedQuery = new URLSearchParams(window.location.search);
+    forwardedQuery.delete('slice');
+    const qStr = forwardedQuery.toString() ? '?' + forwardedQuery.toString() : '';
+    const target = '../law/' + qStr + (mapped.toString() ? '#' + mapped.toString() : '');
+    T.doneBootstrapping();
+    T.clear(map);
+    map.setAttribute('aria-busy', 'false');
+    const notice = T.el('p', 'placeholder', 'Canon law has moved to its dedicated workspace: ');
+    const link = T.el('a', null, 'Open The Code, Canon by Canon');
+    link.href = target;
+    notice.appendChild(link);
+    map.appendChild(notice);
+    window.location.replace(target);
+    return;
+  }
+
   document.getElementById('history-act-note').hidden=false;
   T.setInlineNotice(
     'The act history could not be reached, so this page has nothing to show. ' +
