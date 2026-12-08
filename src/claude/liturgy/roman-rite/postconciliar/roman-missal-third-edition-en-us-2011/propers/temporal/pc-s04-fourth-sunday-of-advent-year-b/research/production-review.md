@@ -761,3 +761,301 @@ advisory WEB-002 stand. They, the other advisories of the passing reviews and th
 `evaluations/blocking-findings-v1.toml`.
 
 **Print.** No export was requested. No PDF was built or inspected.
+
+## Author-study, revision run `03c1de71eac2736a`, iteration 0 (8 December 2026)
+
+Revised 8 December 2026 in `proper-study` v21, run `03c1de71eac2736a`, seeded at
+commit `ccfabe4f94ae94f9ace963447914c885be952d7e`, by `claude-opus-5-5` in a
+fresh Claude Code harness subagent (dispatched reasoning effort high). The run
+repairs what the first run left standing. No prior, carried or advisory finding
+was forwarded in the packet; the study-owned items below come from the
+revision's research handoff and from the research revised and reviewed in this
+run. No research evidence record was changed by this stage.
+
+### What changed
+
+- **STU-014.** The Prayer after Communion's note now says that the prayer ends
+  not with "through Christ our Lord" but with "who lives and reigns", said of
+  the Son, whose birth its last words name. The prayer is addressed to the
+  Father; the study no longer says the conclusion is addressed to the Son.
+- **STU-015.** The third interpretation's anagogical sense credits Irenaeus
+  only with what *Against Heresies* III.21.6 says ("He who descended was the
+  same also who ascended"); "into the Virgin's womb" is gone from the
+  attribution. Checked in the ANF text bound to the leaf.
+- **HOM-006.** The References give *The City of God* XVII.8–10 as translated by
+  George Wilson, in the edition of Marcus Dods (Edinburgh, 1871).
+- **STU-016.** "How the texts were chosen" gives the *Ordo*'s *praesertim* as
+  "especially from Isaiah" and states that this year's first reading is from
+  Second Samuel; the sentence about "most" is gone.
+- **STU-013.** Preface II's *sustinuit*: the appointed-text note says once that
+  the verb can mean that the Virgin Mother awaited him or carried him, gives the
+  Vulgate usage (Is 25:9, Ps 26:14, 32:20 for waiting; Is 1:14 for bearing,
+  each checked in the tracked Clementine and Douay–Rheims), and says the title
+  and the list of those who looked for him favour "awaited". The map and the
+  first interpretation say "awaited". The third interpretation gives "awaited"
+  and adds that the verb can also mean that she carried him.
+- **The Romans doxology (research limit *Paul's doxology*, RES-016).** The
+  appointed-text note says that the manuscripts place the doxology after
+  chapter 14, 15 or 16 and some lack it, that the *New American Bible, Revised
+  Edition* leaves its authorship open, and that Chrysostom and Aquinas read it
+  as Paul's. The opening, the setting section, the second interpretation, its
+  literal sense and the comparison no longer speak of it as Paul's in the
+  study's own voice. This agrees with the Scriptural Date and Location row,
+  which prints "author and date uncertain".
+- **First interpretation.** A paragraph on Athanasius, *Expositiones in
+  Psalmos*, Ps 88 (argument; v. 4 answered with 2 Sam 7:12–14; v. 27 with
+  John 20:17), read in the Greek of PG 27. Bede's homily I.1 on when Christ
+  reigns in the house of Jacob. The catena comment on Luke 1:32 attributed to
+  Eusebius (scholium 033-2), which the scope appendix already named, is now
+  reported in the body and listed in the References, which answers the
+  study-review observation on it.
+- **Second interpretation.** Augustine, *Quaestiones evangeliorum* II.1, on
+  Zechariah's dumbness as the silence of prophecy until it was fulfilled, set
+  beside the doxology as the study's own inference. A new subsection on Peter
+  Chrysologus, Sermons 141–143: why Mary's question drew no rebuke (Sermon 142,
+  *pectorum cognitor non verba, sed corda pervidit*), and the sifting he forbids
+  his hearers (141, 143), with Bede's *bene jam credenti* (Hom. I.1). This works
+  through the research limit *Asking and prying* in the witnesses' own terms.
+  Bede's homily sentence that the prophet left the manner to the angel. The
+  moral sense now rests on Chrysostom, Chrysologus and Bede's homily, which turn
+  the point to their hearers themselves; Ambrose and Bernard are cited only for
+  what they say of Mary (RES-012). Bernard 2.11's *Gabriel tandem exhibuit
+  ipsam* is rendered "showed the Virgin herself" (RES-017, advisory).
+- **Third interpretation.** Chrysologus, Sermon 143, on the rain poured into the
+  fleece and wrung out on the cross, beside Bernard 2.7; neither quotes Isaiah
+  45:8 there. Amalarius is not named anywhere in the study.
+- **Apparatus and manifest.** The scope appendix reports Athanasius as read in
+  Greek and not quoted, adds the joins of Athanasius and Chrysologus, and gives
+  the New American Bible note as a witness to the doxology's place. The
+  References add Athanasius, Augustine's *Quaestiones evangeliorum* II.1, Bede's
+  homily I.1, Chrysologus's Sermons 141–143 and scholium 033-2.
+  `proper-components.toml` adds Athanasius of Alexandria to the first lane's
+  authors and carrying authors, Peter Chrysologus to the second lane's authors
+  and carrying authors and to the third lane's authors, and corrects the lane
+  comment on Eusebius.
+- **Provenance.** `generation-metadata.tex` now states run `03c1de71eac2736a` of
+  `proper-study` v21, and a contribution for this stage is added after the
+  first run's.
+- **Not acted on.** SYN-008, HOM-010 and HOM-011 belong to the concise study and
+  the homily, which this stage does not edit; their files are unchanged and are
+  rederived later in the run. The shared owner's `propers/verified.md` still
+  summarises Preface II with "bore"; that record is not this leaf's to change.
+
+### Extent
+
+About 11,650 words of exposition (opening, setting, interpretations,
+comparison), about 8,760 of them in the three interpretations, counted by the
+same method as the published leaf, which gives it about 10,500 and 7,610. The
+first run's print compile was 28 pages; no print compile was made at this
+iteration.
+
+### Source limits
+
+Witnesses newly reported in the study were read at their loci for this stage:
+Chrysologus, Sermons 141–143, in the tracked PL 52 OCR (lines 44588–45630);
+Bede, Hom. I.1, in the tracked PL 94 OCR (lines 537–915); Augustine,
+*Quaestiones evangeliorum* II.1, in the tracked transcription of PL 35;
+scholium 033-2 in Houghton's tracked English; Irenaeus III.21.6 in the tracked
+ANF text. Athanasius on Ps 88 was fetched again from the registered remote
+artifact for this stage (SHA-256 `969a381f…`, 6,205,972 bytes, matching the
+registration), read in uncorrected Greek OCR at lines 29747–29800 and
+30183–30190, and kept outside the repository. All the Latin and Greek above is
+uncorrected Migne OCR, not a critical edition. Nothing else was read again;
+the limits of the first run's author-study entries stand.
+
+### Checks
+
+- `tools/tpt document-types refresh --check`: current.
+- `scripts/_proper_study.py check --phase content --edition research
+  --require-presentation --require-format --require-authority
+  --require-orientation --require-orientation-v4 --mode source`: pass.
+- Every `check-content-preflight` check of the study-preflight gate, including
+  `references-used`, `house-voice`, `section-references` and
+  `provenance-matches-run`: pass. `check-generation-metadata` and
+  `check-proper-components --phase content --edition research`: pass.
+- Web probe (`tools/tpt web-edition`, run artifacts `author-study-0000/web-probe`):
+  converted, with the twelve `proper-<key>` anchors.
+- No print proof was requested or made.
+
+## Derive-synthesis, revision run `03c1de71eac2736a`, iteration 0 (8 December 2026)
+
+Revised by `claude-opus-5-5` in a fresh Claude Code harness subagent
+(dispatched reasoning effort high), from the expansive study as the author-study
+stage of this run revised it and its review accepted it. The standing advisories
+STU-017 to STU-020 and the first run's SYN-008 were forwarded as errors not to
+carry into the concise study. No study section, research evidence record,
+shared formulary record, `publication.toml` or component manifest was changed;
+`synthesis.tex` and the generated page 2 are current after
+`tools/tpt document-types refresh`.
+
+### What changed
+
+- **The doxology.** The concise study no longer calls Romans 16:25–27 Paul's in
+  its own voice. The themes pages say that it closes the letter in the Latin
+  Bibles, that the manuscripts place it after chapter 14, 15 or 16 and that
+  some lack it; the literal overview row, the commentary and the four-senses
+  table say "the doxology". It is read as Paul's only where Chrysostom and
+  Aquinas so read it.
+- **Preface II.** The inventory row and the themes pages render the Latin:
+  *sustinuit* as "awaited", *ineffabili amore* as "with inexpressible love",
+  and the hearers kept "keeping watch in prayer and rejoicing as they praise
+  him". The approved English clauses named in STU-017 are not quoted, and the
+  Preface clause of the study-review observation on the themes pages is not
+  reintroduced.
+- **Psalm 88:39 (SYN-008).** Only the verb of the Douay–Rheims is quoted,
+  "thou hast been angry with"; "thy anointed" no longer appears.
+- **New witnesses from the revised study.** Athanasius on Psalm 88 (Nathan's
+  oath, and the Son in verse 27); Augustine, *Questions on the Gospels* II.1, on
+  Zechariah's silence, said of Zechariah and not of the doxology; Peter
+  Chrysologus, Sermon 142 on why Zechariah alone was punished and on her
+  believing the word, Sermons 141 and 143 on not sifting the conception; Bede's
+  homily on the Annunciation, on the prophet who left the manner for the angel
+  to say and on his hearers' prayer with the Mother of God. The homily is cited
+  as the homily on the Annunciation, and the References give it as the first of
+  Book I in Migne's numbering, PL 94 (STU-019). Chrysologus on the fleece is not
+  given, so the third interpretation does not lean on him (STU-020). No sentence
+  about the last homily on Romans appears (STU-018).
+- **Removed to keep twelve pages.** Irenaeus on Adam and the virgin ground
+  (III.21.10), Ambrose II.17, Aquinas's justice and 1 Corinthians 1:30, Bede's
+  reign of Christ, a repeated Chrysostom sentence and some Latin. In the
+  four-senses table, the moral cell for *The Mystery Spoken to Mary* names
+  Chrysostom, Chrysologus and Bede, and the anagogical cell for *The House God
+  Builds for David* names Bernard and Augustine.
+- **Apparatus.** The References add Athanasius (PG 27), Peter Chrysologus
+  (PL 52) and Augustine's *Quaestiones evangeliorum* (PL 35), merge Bede's two
+  works into one entry, and cite PL in full once. The scope note names the
+  Saturday evening Mass, and its account of the authors' connections adds
+  Athanasius.
+
+### Extent and checks
+
+- Substantive words, counted on the author proof's text with running heads:
+  page 1, about 610; Themes and Movement, about 1,570; commentary with its
+  table, about 4,940; about 7,120 in all, with about 960 more in the scope note
+  and References.
+- New quotations were matched against the tracked sources: Chrysologus,
+  Sermons 141–143, in the PL 52 OCR; Bede's homily in the PL 94 OCR; Augustine,
+  *Quaestiones evangeliorum* II.1, in the tracked transcription; Athanasius in
+  the registered PG 27 artifact, fetched again outside the repository with a
+  matching hash. All of it is uncorrected Migne OCR, not a critical edition.
+- `tools/tpt document-types refresh --check`; `scripts/_proper_study.py check`
+  in source mode, content phase, synthesis edition (date 2026-12-20) with every
+  presentation, format, authority and orientation-v4 contract; every
+  `check-content-preflight` check of the synthesis edition and
+  `provenance-matches-run`; `check-generation-metadata`;
+  `check-proper-components` for the synthesis edition and against the proof's
+  auxiliary file, with the leaf in the synthesis selection: pass.
+- Author proof, built with `tools/print-document` into scratch with an
+  uncommitted revision stamp (not a print review): 12 pages, no overfull or
+  underfull boxes and no undefined references; inventory and overview on
+  page 1, dates on 2, themes on 3–4, commentary from 5, the four-senses table
+  on page 11, and the colophon on page 12.
+
+## Derive-homily, revision run `03c1de71eac2736a`, iteration 0 (8 December 2026)
+
+Revised by `claude-opus-5-5` in a fresh Claude Code harness subagent
+(dispatched reasoning effort high), from the published homily and the two
+studies as this run revised them and their reviews accepted them. No prior,
+carried or advisory finding was forwarded in the packet; the research handoff's
+homily advisories HOM-010 and HOM-011 were taken up as leads. Only
+`sections/homily/10-homily.tex`, `sections/homily/90-note.tex`, one
+contribution line in `generation-metadata.tex` and this section were changed;
+`homily.tex` is current after `tools/tpt document-types refresh`. No study or
+concise section, research evidence record, `publication.toml` or component
+manifest was changed.
+
+- **Argument.** Unchanged from the first run: the first interpretation, *The
+  House God Builds for David*, with Ambrose on Mary's question and on her answer
+  (*In Lucam* II.14–16) from the second, *The Mystery Spoken to Mary*. David
+  offers to build the Lord a house and the Lord promises to make David one, for
+  ever; the psalm's unsung lament and Augustine's *distulisti* face the fall of
+  David's line; Gabriel gives Nathan's promise to the Son of the Most High
+  (Bede); the Lord builds the house himself by the Spirit in a virgin of
+  David's family (Ambrose; Bede on 1:27; Is 7:13–14 with Jerome and Prov 9:1);
+  the second house is made of people, firm by mercy (Augustine), in which Christ
+  reigns against the vices by grace (Bernard 4.2).
+- **What changes for the listener, and the textual detail that changes it.**
+  "Shalt thou build me a house to dwell in?" (2 Sam 7:5) against "the Lord will
+  make thee a house" (7:11), with Mary's "How shall this be done, because I know
+  not man?" answered by the Spirit (Lk 1:34–35): no man builds this house. So
+  Advent's preparation is consent to the house the Lord builds, and the fight
+  against vice is Bernard's "as far as I am helped" (*renitor quantum juvor*),
+  done by one who already belongs to Christ.
+- **HOM-010 (handoff lead).** Bernard's reason is now given in his order: a
+  house of Jacob that passes away cannot be reigned over for ever, so he looks
+  for the house of Jacob in those who share Jacob's faith, and by the meaning
+  of Jacob's name, the one who supplants, he finds it in whoever trips up the
+  devil in his heart and wrestles with his vices (4.2, *juxta interpretationem
+  nominis Jacob, supplantet diabolum de corde suo, luctetur cum vitiis*). The
+  note gives Gen 27:36 for the meaning of the name.
+- **HOM-011 (handoff lead).** The note now credits "Ambrose on Mary's question
+  and on her answer" to the second interpretation.
+- **Grace and the fight.** The first run's speech set Augustine's promise made
+  firm by mercy, not merit (*En. in Ps.* 88 s. I.5), beside Bernard's
+  "whoever fights the vices … is the house of Jacob" without relating them. The
+  speech now names the two side by side and says that the fight is not the
+  price of the house, from Bernard's own words in 4.2: he calls on the Lord
+  Jesus *quia ipsius me juris agnosco*, he resists *quantum valeo* and pushes
+  back *quantum juvor*, and he prays *Veni ergo, Domine, disperge illos in
+  virtute tua*. The conclusion that the fight is the Lord's work done by his
+  grace is the homily's own, and the note says so.
+- **Other repairs on a fresh reading.** (1) Augustine's *in hoc tamen verbo
+  reficit nos* (s. II.7) is now said of the psalm comforting us, not of
+  Augustine taking comfort. (2) Jerome's sign is introduced from Isaiah, given
+  to David's house (Is 7:13–14), not as "the verse given for Communion today",
+  and the Prayer over the Offerings and the Prayer after Communion are spoken
+  as the assembly's prayer, not as what the Church's book does. (3) The
+  Collect's *Angelo nuntiante* is now described, which joins it to the Gospel.
+  (4) Bernard's use of John 19:15 is given once, as the chief priests' words
+  turned round, and the house of Jacob that cannot be reigned over for ever is
+  given by his first reason, its passing away. (5) The sentence on grave sin
+  now says not to come to Communion until one has confessed. (6) Bernard 4.8
+  (David among those who beg Mary's answer) and the one-sentence paragraph on
+  Advent's waiting were cut for length; the note and References no longer
+  cite 4.8. (7) Mary's descent from David is again stated in the speech
+  without naming Bede, whose locus stays in the note.
+- **Not inherited.** The homily does not use Preface II (STU-013, STU-017),
+  the Romans doxology (STU-018), Bede's homily (STU-019), Chrysologus (STU-020),
+  or the concise study's sentences on Ambrose's silence and Augustine on
+  Zechariah (SYN-009). It quotes no English for Psalm 88:39 (SYN-008), names
+  no section by number, and has no `\ref`.
+- **Upstream observation.** The expansive study's Preface note
+  (`sections/05-appointed-texts.tex`, the last sentence of the Preface
+  subsection) still ends "watchful in prayer and exultant in his praise",
+  the approved-English clause of STU-017, which stands as an advisory; the
+  concise study has been repaired. Nothing in the homily depends on it.
+- **The response beside recent ones in the series.** The First Sunday asks for
+  confession, naming "the place where you have been asleep"; the Second asks
+  for a word of comfort to someone who grieves over his sins; the Third asks for
+  a morning thanksgiving for baptism. This one asks the listener to find the
+  rival that claims a seat in him and to ask the Lord, as Bernard did, to
+  scatter it and reign; confession is named only for grave sin, before
+  Communion. All four end at the altar, each on its own Mass's prayers.
+- **Sources read again.** Bernard, *Super Missus est* 4.2 and 4.8 (tracked PL
+  183 passage records); Augustine, *En. in Ps.* 88 s. I.5 and s. II.6–7 (tracked
+  Latin passage records) and *City of God* XVII.8 (Wilson's English, tracked
+  record); Ambrose, *In Lucam* II.14–16 and Jerome, *In Isaiam* III on 7:14
+  (tracked passage records); Bede, *In Lucam* I on 1:27 and 1:32, in the
+  registered Wikisource text fetched again outside the repository (SHA-256
+  matched the registered `116db0ca…`); Bede's homily I.1 in the tracked PL 94
+  OCR, read for consistency and not used; the shared owner's descriptions of
+  the Collect, Prayer over the Offerings and Prayer after Communion. Every
+  Douay–Rheims quotation was compared mechanically with the tracked Challoner
+  text (2 Kgs 7:5, 14, 16; Ps 88:5; Lk 1:27, 32–35, 38; Is 7:14; Prov 9:1;
+  1 Cor 3:17; Jn 19:15), and the told verses (Is 7:13, 3 Kgs 11:4 and 12:16–20, 4 Kgs 25:7,
+  Ps 88:40, 45, Gen 27:36, Rom 6:9) were read there.
+- **Length.** 1,441 spoken words: an estimated 11.1 to 12.0 minutes at 130 to
+  120 words a minute; 94 sentences, averaging 15 words, the longest the
+  44-word Gospel quotation. The text was read through silently for sense and
+  for one hearing. It was not spoken aloud or timed. This revision has not
+  been reviewed.
+- **Checks.** Every check of the homily preflight in source mode:
+  `tools/tpt document-types refresh --check`; `scripts/_proper_study.py check`,
+  content phase, homily edition (date 2026-12-20) with every presentation,
+  format, authority and orientation-v4 contract; every `check-content-preflight`
+  check of the homily edition, including `section-references` and
+  `provenance-matches-run`; `document-schema check --phase content
+  --run-gates` (no errors, three outputs); `check-generation-metadata`;
+  `check-proper-components`: pass. Author proof built with
+  `tools/print-document` into scratch (not a print review): 4 pages, the speech
+  in two columns, no overfull boxes or undefined references.

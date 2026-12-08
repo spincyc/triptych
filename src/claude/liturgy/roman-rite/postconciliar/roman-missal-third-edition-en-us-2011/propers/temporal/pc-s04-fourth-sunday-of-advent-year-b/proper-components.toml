@@ -198,17 +198,18 @@ references = ["format.tex", "propers/verified.md", "research/interpretations.md"
 # Lane keys are those of research/interpretations.md. `authors` names every
 # Father, Doctor or saint whose own exegesis the lane's section develops, as
 # src/sources/inventories/author-standing-v1.toml names them; `carrying_authors`
-# names those whose checked reasoning carries the reading. Cassiodorus,
-# Eusebius of Caesarea and Cornelius a Lapide (first lane), Rupert of Deutz,
-# William Durandus, Blessed Ildefonso Schuster and Prosper Gueranger (third
-# lane) support without carrying any lane and are not listed as authors.
-# Theodoret is used only for the place of the Romans doxology, and Origen not
-# at all.
+# names those whose checked reasoning carries the reading. Cassiodorus and
+# Cornelius a Lapide (first lane), the catena comments attributed to Eusebius
+# of Caesarea (first and second lanes), and Rupert of Deutz, William Durandus,
+# Blessed Ildefonso Schuster and Prosper Gueranger (third lane) support without
+# carrying any lane and are not listed as authors. Peter Chrysologus carries the
+# second lane and supports the third with an analogue. Theodoret is used only
+# for the place of the Romans doxology, and Origen and Amalarius not at all.
 
 [[lanes]]
 key = "house-for-ever"
-authors = ["Augustine of Hippo", "Bernard of Clairvaux", "Bede", "Irenaeus of Lyons", "Robert Bellarmine", "Thomas Aquinas", "Jerome"]
-carrying_authors = ["Augustine of Hippo", "Bernard of Clairvaux", "Bede", "Irenaeus of Lyons"]
+authors = ["Augustine of Hippo", "Athanasius of Alexandria", "Bernard of Clairvaux", "Bede", "Irenaeus of Lyons", "Robert Bellarmine", "Thomas Aquinas", "Jerome"]
+carrying_authors = ["Augustine of Hippo", "Athanasius of Alexandria", "Bernard of Clairvaux", "Bede", "Irenaeus of Lyons"]
 sources = ["research/interpretations.md", "research/scope.md", "research/source-bindings.toml"]
 senses = ["literal", "allegorical", "moral", "anagogical"]
 element_keys = ["entrance-antiphon", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
@@ -216,8 +217,8 @@ component_keys = ["house-for-ever"]
 
 [[lanes]]
 key = "mystery-made-known"
-authors = ["Ambrose of Milan", "Bede", "Bernard of Clairvaux", "John Chrysostom", "Thomas Aquinas", "Irenaeus of Lyons", "Augustine of Hippo"]
-carrying_authors = ["Ambrose of Milan", "Bede", "Bernard of Clairvaux", "John Chrysostom", "Thomas Aquinas", "Irenaeus of Lyons"]
+authors = ["Ambrose of Milan", "Bede", "Peter Chrysologus", "Bernard of Clairvaux", "John Chrysostom", "Thomas Aquinas", "Irenaeus of Lyons", "Augustine of Hippo"]
+carrying_authors = ["Ambrose of Milan", "Bede", "Peter Chrysologus", "Bernard of Clairvaux", "John Chrysostom", "Thomas Aquinas", "Irenaeus of Lyons"]
 sources = ["research/interpretations.md", "research/scope.md", "research/source-bindings.toml"]
 senses = ["literal", "allegorical", "moral", "anagogical"]
 element_keys = ["entrance-antiphon", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
@@ -225,8 +226,8 @@ component_keys = ["mystery-made-known"]
 
 [[lanes]]
 key = "dew-and-the-opened-earth"
-authors = ["Jerome", "Thomas Aquinas", "Irenaeus of Lyons", "Bernard of Clairvaux", "Augustine of Hippo"]
-carrying_authors = ["Jerome", "Thomas Aquinas", "Irenaeus of Lyons", "Bernard of Clairvaux", "Augustine of Hippo"]
+authors = ["Jerome", "Thomas Aquinas", "Irenaeus of Lyons", "Bernard of Clairvaux", "Augustine of Hippo", "Peter Chrysologus"]
+carrying_authors = ["Jerome", "Thomas Aquinas", "Irenaeus of Lyons", "Bernard of Clairvaux", "Augustine of Hippo", "Peter Chrysologus"]
 sources = ["research/interpretations.md", "research/scope.md", "research/source-bindings.toml"]
 senses = ["literal", "allegorical", "moral", "anagogical"]
 element_keys = ["entrance-antiphon", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
