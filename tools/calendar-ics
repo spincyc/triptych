@@ -1,0 +1,379 @@
+#!/usr/bin/env python3
+"""Generate and verify yearly and multi-year liturgical iCalendar (.ics) feeds.
+
+Usage: calendar-ics {check,day,generate} [OPTIONS]
+
+Composes `calendar-days` and `calendar-rubrics` (`assembly-model.js`) with the
+canonical saint biographical notes and verbatim public-domain meditations under
+`src/sources/calendar-ics/` to emit RFC 5545 CRLF `.ics` calendars for the 1962
+and postconciliar Roman Missals (2026-2036, covering the current year and the
+next ten full civil years).
+"""
+from __future__ import annotations
+
+import argparse
+from datetime import date
+from pathlib import Path
+import sys
+import unicodedata
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+
+import _calendar_ics as ics  # noqa: E402
+from _tooling import (  # noqa: E402
+    Example,
+    add_style_flags,
+    examples_live_on_the_verbs,
+    print_json,
+    resolve_style,
+    run_verb_cli,
+    with_examples,
+)
+
+# Captured transcripts, never composed; see scripts/_tooling.py.
+EXAMPLES = {
+    "check": (
+        Example(
+            "tools/calendar-ics check --first 2027 --last 2027",
+            (
+                "calendar-ics ok: 385 subjects, 406 verified public-domain meditations, 28 groups (2027-2027)",
+                "  roman-1962: 1y, 365 primary, 129 secondary (494 total)",
+                "  postconciliar-universal: 1y, 365 primary, 97 secondary (462 total)",
+                "  postconciliar-sunday-transfers: 1y, 365 primary, 98 secondary (463 total)",
+            ),
+            "verifies all saint biographical blurbs, verbatim public-domain meditations, and rubrical derivation",
+        ),
+        Example(
+            "tools/calendar-ics check --first 2027 --last 2027 --json",
+            (
+                "{\"counts\":{\"groups_covered\":28,\"meditations\":406,\"postconciliar_links\":242,\"roman_1962_links\":366,\"subjects\":385},\"first\":2027,\"last\":2027,\"profiles\":[{\"calendar\":\"roman-1962\",\"edition\":\"Roman Missal, 1962 typical edition\",\"primary_events\":365,\"profile\":\"roman-1962\",\"secondary_events\":129,\"total_events\":494,\"years\":1},{\"calendar\":\"postconciliar\",\"edition\":\"Roman Missal, 2002 third typical edition, 2008 emended reprint\",\"primary_events\":365,\"profile\":\"postconciliar-universal\",\"secondary_events\":97,\"total_events\":462,\"years\":1},{\"calendar\":\"postconciliar\",\"edition\":\"Roman Missal, 2002 third typical edition, 2008 emended reprint\",\"primary_events\":365,\"profile\":\"postconciliar-sunday-transfers\",\"secondary_events\":98,\"total_events\":463,\"years\":1}],\"status\":\"ok\",\"v\":1}",
+            ),
+        ),
+    ),
+    "day": (
+        Example(
+            "tools/calendar-ics day --date 2026-12-08 --profile roman-1962 --plain",
+            (
+                "Roman Missal, 1962 typical edition (roman-1962) -- 2026-12-08",
+                "  PRIMARY    The Immaculate Conception of the Blessed Virgin Mary",
+                "  SECONDARY  Commemoration: Feria of Advent",
+            ),
+        ),
+        Example(
+            "tools/calendar-ics day --date 2027-01-20 --profile postconciliar-universal --json",
+            (
+                "{\"calendars\":[{\"calendar\":\"postconciliar\",\"edition\":\"Roman Missal, 2002 third typical edition, 2008 emended reprint\",\"events\":[{\"categories\":\"PRIMARY,LITURGICAL-DAY\",\"date\":\"2027-01-20\",\"description\":\"Rank: Weekday (Primary) | Season: Ordinary Time | Lectionary: Year B, Weekday Cycle I\\nAlso observed today: Optional Memorial: Saint Fabian, Pope and Martyr; Optional Memorial: Saint Sebastian, Martyr\\nOrdinary Time weekday: if no optional memorial is kept, Mass prayers may be taken from any Ordinary Time Sunday (General Instruction of the Roman Missal, no. 363).\\n\\nMeditation:\\nThy possession is thy mind, thy gold thy heart, thy silver thy speech: \\\"The words of the Lord are pure words, as silver tried in the fire.\\\" A good mind is also a good possession. And, further, a pure inner life is a valuable possession. Hedge in, then, this possession of thine, enclose it with thought, guard it with thorns, that is, with pious care, lest the fierce passions of the flesh should rush upon it and lead it captive, lest strong emotions should assault it, and, overstepping their bounds, carry off its vintage. Guard thy inner self.\\n— Saint Ambrose of Milan, On the Duties of the Clergy, Book I, Chapter III, Section 11 (Nicene and Post-Nicene Fathers, Second Series, Volume X, translated by H. de Romestin, edited by Philip Schaff and Henry Wace, New York: Christian Literature Company, 1896; public domain)\\n\\nToday's Mass: https://mystago.gy/liturgy/day.html#date=2027-01-20&missal=postconciliar\\nFinding aid for the General Roman Calendar; verify local feasts against an annual Ordo.\",\"key\":\"ot-2-wednesday\",\"meditation_id\":\"ord-ambrose-guarding-the-inner-self\",\"role\":\"primary\",\"subjects\":[],\"summary\":\"Wednesday of the Second Week in Ordinary Time\",\"uid\":\"postconciliar-universal-20270120-primary-ot-2-wednesday@mystago.gy\",\"url\":\"https://mystago.gy/liturgy/day.html#date=2027-01-20&missal=postconciliar\"},{\"categories\":\"SECONDARY,OPTIONAL-MEMORIAL\",\"date\":\"2027-01-20\",\"description\":\"Rank: Optional Memorial (Secondary) | Season: Ordinary Time | Lectionary: Year B, Weekday Cycle I\\nPrimary celebration today: Wednesday of the Second Week in Ordinary Time.\\nMay be celebrated instead of the weekday Mass.\\n\\nAbout the Saint:\\nSaint Fabian, Pope and Martyr (d. 250): A layman visiting Rome in 236 when the clergy and people assembled to elect a new bishop, Fabian was chosen unanimously after a dove descended and rested upon his head, as Eusebius recounts. During his fourteen-year pontificate he organized Rome into seven diaconal districts, cared for the poor, and sent missionary bishops into Gaul. Arrested at the outset of the Decian persecution on 20 January 250, he died a martyr and was laid in the Papal Crypt of Saint Callixtus.\\n\\nMeditation:\\nThe Lord's fold must have as overseers, both those who are children and those who are hirelings. But the overseers, who are sons, are the shepherds. If they are shepherds, how is there but one Shepherd, save that all of them are members of the one Shepherd, to whom the sheep belong? For they are also members of Himself as the one sheep; because \\\"as a sheep he was led to the slaughter.\\\"\\n— Saint Augustine of Hippo, Homilies on the Gospel of John, Tractate 46, Section 5 (Nicene and Post-Nicene Fathers, First Series, Volume VII, edited by Philip Schaff, New York: Christian Literature Company, 1888; public domain)\\n\\nToday's Mass: https://mystago.gy/liturgy/day.html#date=2027-01-20&missal=postconciliar\\nFinding aid for the General Roman Calendar; verify local feasts against an annual Ordo.\",\"key\":\"saint-fabian-pope-martyr\",\"meditation_id\":\"augustine-good-shepherd-sons-overseers\",\"role\":\"secondary\",\"subjects\":[\"fabian-pope-martyr\"],\"summary\":\"Optional Memorial: Saint Fabian, Pope and Martyr\",\"uid\":\"postconciliar-universal-20270120-secondary-1-saint-fabian-pope-martyr@mystago.gy\",\"url\":\"https://mystago.gy/liturgy/day.html#date=2027-01-20&missal=postconciliar\"},{\"categories\":\"SECONDARY,OPTIONAL-MEMORIAL\",\"date\":\"2027-01-20\",\"description\":\"Rank: Optional Memorial (Secondary) | Season: Ordinary Time | Lectionary: Year B, Weekday Cycle I\\nPrimary celebration today: Wednesday of the Second Week in Ordinary Time.\\nMay be celebrated instead of the weekday Mass.\\n\\nAbout the Saint:\\nSaint Sebastian, Martyr (d. c. 288): One of the most celebrated Roman martyrs, buried on the Via Appia at the cemetery \\\"by the hollows\\\" (ad Catacumbas), where a great basilica rises over his tomb, Saint Sebastian was already praised by Saint Ambrose in the fourth century. Tradition relates that he served as an officer of the Praetorian Guard who secretly strengthened imprisoned Christians, survived being shot with arrows under Emperor Diocletian, and was finally beaten to death when he openly confronted the emperor for his cruelty.\\n\\nMeditation:\\nTo what do these miracles witness, but to this faith which preaches Christ risen in the flesh, and ascended with the same into heaven? For the martyrs themselves were martyrs, that is to say, witnesses of this faith, drawing upon themselves by their testimony the hatred of the world, and conquering the world not by resisting it, but by dying. For this faith they died, and can now ask these benefits from the Lord in whose name they were slain. For this faith their marvellous constancy was exercised, so that in these miracles great power was manifested as the result.\\n— Saint Augustine of Hippo, The City of God, Book 22, Chapter 9 (Nicene and Post-Nicene Fathers, First Series, Volume II, edited by Philip Schaff, Buffalo: Christian Literature Company, 1887; public domain)\\n\\nToday's Mass: https://mystago.gy/liturgy/day.html#date=2027-01-20&missal=postconciliar\\nFinding aid for the General Roman Calendar; verify local feasts against an annual Ordo.\",\"key\":\"saint-sebastian-martyr\",\"meditation_id\":\"augustine-martyrs-conquering-by-dying\",\"role\":\"secondary\",\"subjects\":[\"sebastian-martyr\"],\"summary\":\"Optional Memorial: Saint Sebastian, Martyr\",\"uid\":\"postconciliar-universal-20270120-secondary-2-saint-sebastian-martyr@mystago.gy\",\"url\":\"https://mystago.gy/liturgy/day.html#date=2027-01-20&missal=postconciliar\"}],\"profile\":\"postconciliar-universal\"}],\"date\":\"2027-01-20\",\"status\":\"ok\",\"v\":1}",
+            ),
+        ),
+    ),
+    "generate": (
+        Example(
+            "tools/calendar-ics generate --profile roman-1962 --first 2027 --last 2027 --out .scratch/example-ics --plain",
+            (
+                "wrote 1 .ics files (2027-2027):",
+                "  roman-1962-2027.ics\t494 events\t974040 bytes",
+            ),
+            "writes RFC 5545 CRLF .ics files into an untracked directory",
+        ),
+        Example(
+            "tools/calendar-ics generate --profile postconciliar-universal --first 2027 --last 2027 --out .scratch/example-ics --json",
+            (
+                "{\"files\":[{\"bytes\":845253,\"events\":462,\"file\":\"postconciliar-universal-2027.ics\",\"profile\":\"postconciliar-universal\",\"span\":\"2027\"}],\"files_written\":1,\"first\":2027,\"last\":2027,\"status\":\"ok\",\"v\":1}",
+            ),
+        ),
+    ),
+}
+
+
+def _to_ascii_plain(text: str) -> str:
+    s = text.replace("\u2014", "--").replace("\u2013", "-").replace("\u2019", "'").replace("\u2018", "'")
+    s = s.replace("\u201c", '"').replace("\u201d", '"').replace("\u00d0", "D").replace("\u0110", "D").replace("\u0111", "d")
+    return unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode("ascii")
+
+
+def _refuse_symlink_ancestors(path: Path) -> None:
+    """Refuse if path or any of its existing ancestors is a symlink (checked before mkdir)."""
+    check_parts = list(path.parts)
+    if not check_parts:
+        return
+    cur = Path(check_parts[0])
+    if cur.is_symlink():
+        raise ics.CalendarIcsError(f"output path crosses a symlink: {cur}")
+    for part in check_parts[1:]:
+        cur = cur / part
+        if cur.is_symlink():
+            raise ics.CalendarIcsError(f"output path crosses a symlink: {cur}")
+
+
+def _refuse_symlink_tree(out_dir: Path, target: Path) -> None:
+    _refuse_symlink_ancestors(out_dir)
+    current = out_dir
+    for part in target.relative_to(out_dir).parts:
+        current = current / part
+        if current.is_symlink():
+            raise ics.CalendarIcsError(f"output path crosses a symlink: {current}")
+
+
+def _selected_profiles(arguments: argparse.Namespace) -> list[ics.CalendarProfile]:
+    profile_id = getattr(arguments, "profile", None)
+    calendar = getattr(arguments, "calendar", None)
+    territories = tuple(getattr(arguments, "territory", None) or ())
+    if profile_id:
+        return [ics.resolve_territorial_profile(calendar or "", profile_id=profile_id, territories=territories)]
+    if calendar:
+        return [ics.resolve_territorial_profile(calendar, territories=territories)]
+    if territories:
+        return [ics.resolve_territorial_profile("postconciliar", territories=territories)]
+    return list(ics.PUBLISHED_PROFILES)
+
+
+def handle_check(arguments: argparse.Namespace) -> dict:
+    first = int(arguments.first)
+    last = int(arguments.last)
+    if first > last:
+        raise ValueError(f"--first ({first}) must be <= --last ({last})")
+    report = ics.validate_companions(ROOT, verify_verbatim=True)
+    if not report["ok"]:
+        errs = report["errors"]
+        shown = "; ".join(errs[:5])
+        if len(errs) > 5:
+            shown += f" (+{len(errs) - 5} more)"
+        raise ics.CalendarIcsError(shown)
+
+    profiles = _selected_profiles(arguments)
+    profile_summaries = []
+    for prof in profiles:
+        meta, by_year = ics.resolve_span_events(prof, first, last, repo_root=ROOT)
+        seen_uids: set[str] = set()
+        for y in range(first, last + 1):
+            y_evs = by_year[y]
+            meds_by_date: dict[str, set[str]] = {}
+            for ev in y_evs:
+                uid = ev["uid"]
+                if uid in seen_uids:
+                    raise ics.CalendarIcsError(f"{prof.id} {y}: duplicate UID '{uid}'")
+                seen_uids.add(uid)
+                dt_meds = meds_by_date.setdefault(ev["date"], set())
+                if ev["meditation_id"] in dt_meds:
+                    raise ics.CalendarIcsError(
+                        f"{prof.id} {ev['date']}: duplicate same-day meditation '{ev['meditation_id']}'"
+                    )
+                dt_meds.add(ev["meditation_id"])
+            # Validate strict RFC 5545 CRLF serialization and 75-octet folding on every year
+            raw = ics.render_ics_bytes(meta=meta, profile=prof, span_label=str(y), events=y_evs)
+            if not raw.endswith(b"\r\n") or b"\n" in raw.replace(b"\r\n", b""):
+                raise ics.CalendarIcsError(f"{prof.id} {y}: invalid CRLF line endings")
+            for line_no, line in enumerate(raw.split(b"\r\n")[:-1], start=1):
+                if len(line) > 75:
+                    raise ics.CalendarIcsError(
+                        f"{prof.id} {y}: line {line_no} exceeds 75 UTF-8 octets ({len(line)})"
+                    )
+
+        total_events = sum(len(evs) for evs in by_year.values())
+        primary_events = sum(1 for evs in by_year.values() for e in evs if e["role"] == "primary")
+        secondary_events = total_events - primary_events
+        profile_summaries.append({
+            "profile": prof.id,
+            "calendar": prof.calendar,
+            "edition": meta["edition"],
+            "years": last - first + 1,
+            "primary_events": primary_events,
+            "secondary_events": secondary_events,
+            "total_events": total_events,
+        })
+    return {
+        "status": "ok",
+        "first": first,
+        "last": last,
+        "counts": report["counts"],
+        "profiles": profile_summaries,
+    }
+
+
+def handle_day(arguments: argparse.Namespace) -> dict:
+    date_iso = arguments.date
+    parsed = date.fromisoformat(date_iso)
+    profiles = _selected_profiles(arguments)
+    results = []
+    for prof in profiles:
+        meta, by_year = ics.resolve_span_events(prof, parsed.year, parsed.year, repo_root=ROOT)
+        day_events = [ev for ev in by_year[parsed.year] if ev["date"] == date_iso]
+        results.append({
+            "profile": prof.id,
+            "calendar": prof.calendar,
+            "edition": meta["edition"],
+            "events": day_events,
+        })
+    return {
+        "status": "ok",
+        "date": date_iso,
+        "calendars": results,
+    }
+
+
+def handle_generate(arguments: argparse.Namespace) -> dict:
+    first = int(arguments.first)
+    last = int(arguments.last)
+    if first > last:
+        raise ValueError(f"--first ({first}) must be <= --last ({last})")
+    out_dir = Path(arguments.out)
+    if not out_dir.is_absolute():
+        out_dir = ROOT / out_dir
+    _refuse_symlink_ancestors(out_dir)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    _refuse_symlink_ancestors(out_dir)
+
+    profiles = _selected_profiles(arguments)
+    emit_combined = (last > first) and not bool(getattr(arguments, "no_combined", False))
+    written = []
+    for prof in profiles:
+        meta, by_year = ics.resolve_span_events(prof, first, last, repo_root=ROOT)
+        for y in range(first, last + 1):
+            y_events = by_year[y]
+            data = ics.render_ics_bytes(meta=meta, profile=prof, span_label=str(y), events=y_events)
+            dest = out_dir / f"{prof.id}-{y}.ics"
+            _refuse_symlink_tree(out_dir, dest)
+            dest.write_bytes(data)
+            written.append({
+                "file": dest.name,
+                "profile": prof.id,
+                "span": str(y),
+                "events": len(y_events),
+                "bytes": len(data),
+            })
+        if emit_combined:
+            all_events = [ev for y in range(first, last + 1) for ev in by_year[y]]
+            span_str = f"{first}-{last}"
+            span_label = f"{first}–{last}"
+            data = ics.render_ics_bytes(meta=meta, profile=prof, span_label=span_label, events=all_events)
+            dest = out_dir / f"{prof.id}-{span_str}.ics"
+            _refuse_symlink_tree(out_dir, dest)
+            dest.write_bytes(data)
+            written.append({
+                "file": dest.name,
+                "profile": prof.id,
+                "span": span_str,
+                "events": len(all_events),
+                "bytes": len(data),
+            })
+    return {
+        "status": "ok",
+        "first": first,
+        "last": last,
+        "files_written": len(written),
+        "files": written,
+    }
+
+
+def render_output(payload: object, arguments: argparse.Namespace) -> int:
+    if bool(getattr(arguments, "json", False)):
+        print_json(payload if isinstance(payload, dict) else {})
+        return 0
+    if not isinstance(payload, dict):
+        print("calendar-ics error: invalid payload", file=sys.stderr)
+        return 70
+    style = resolve_style(arguments)
+    dash = "--" if style == "plain" else "\u2014"
+    cmd = arguments.command or "check"
+
+    if cmd == "check":
+        c = payload["counts"]
+        print(
+            f"calendar-ics ok: {c['subjects']} subjects, {c['meditations']} verified public-domain meditations, "
+            f"{c['groups_covered']} groups ({payload['first']}-{payload['last']})"
+        )
+        for p in payload["profiles"]:
+            print(
+                f"  {p['profile']}: {p['years']}y, {p['primary_events']} primary, "
+                f"{p['secondary_events']} secondary ({p['total_events']} total)"
+            )
+        return 0
+
+    if cmd == "day":
+        for cal in payload["calendars"]:
+            hdr = f"{cal['edition']} ({cal['profile']}) {dash} {payload['date']}"
+            print(_to_ascii_plain(hdr) if style == "plain" else hdr)
+            for ev in cal["events"]:
+                tag = "PRIMARY  " if ev["role"] == "primary" else "SECONDARY"
+                summary = _to_ascii_plain(ev["summary"]) if style == "plain" else ev["summary"]
+                print(f"  {tag}  {summary}")
+        return 0
+
+    if cmd == "generate":
+        print(f"wrote {payload['files_written']} .ics files ({payload['first']}-{payload['last']}):")
+        for row in payload["files"]:
+            print(f"  {row['file']}\t{row['events']} events\t{row['bytes']} bytes")
+        return 0
+
+    return 0
+
+
+def main(argv: list[str] | None = None) -> int:
+    shared = argparse.ArgumentParser(add_help=False)
+    shared.add_argument(
+        "--profile",
+        choices=sorted(ics.PROFILES_BY_ID),
+        help="named calendar profile",
+    )
+    shared.add_argument(
+        "--calendar",
+        choices=("roman-1962", "postconciliar"),
+        help="calendar key",
+    )
+    shared.add_argument(
+        "--territory",
+        action="append",
+        help="explicit postconciliar territorial transfer option (repeatable)",
+    )
+    shared.add_argument(
+        "--json",
+        action="store_true",
+        help="emit one compact key-sorted JSON object (cli-v1)",
+    )
+    add_style_flags(shared)
+
+    parser = argparse.ArgumentParser(
+        prog="calendar-ics",
+        description="Generate and verify yearly and multi-year liturgical iCalendar (.ics) feeds.",
+        parents=[shared],
+    )
+    examples_live_on_the_verbs(parser, "calendar-ics")
+    sub = parser.add_subparsers(dest="command")
+
+    p_check = sub.add_parser("check", help="validate companion data, verbatim meditations, and calendar derivation", parents=[shared])
+    p_check.add_argument("--first", type=int, default=ics.DEFAULT_FIRST_YEAR, help="first civil year to check")
+    p_check.add_argument("--last", type=int, default=ics.DEFAULT_LAST_YEAR, help="last civil year to check")
+    with_examples(p_check, EXAMPLES["check"])
+
+    p_day = sub.add_parser("day", help="inspect primary and secondary events for one date", parents=[shared])
+    p_day.add_argument("--date", required=True, help="ISO civil date YYYY-MM-DD")
+    with_examples(p_day, EXAMPLES["day"])
+
+    p_gen = sub.add_parser("generate", help="write RFC 5545 yearly and combined multi-year .ics files", parents=[shared])
+    p_gen.add_argument("--first", type=int, default=ics.DEFAULT_FIRST_YEAR, help="first civil year")
+    p_gen.add_argument("--last", type=int, default=ics.DEFAULT_LAST_YEAR, help="last civil year")
+    p_gen.add_argument("--out", default="build/calendar-ics", help="output directory for generated .ics files")
+    p_gen.add_argument("--no-combined", action="store_true", help="skip emitting the combined multi-year .ics file")
+    with_examples(p_gen, EXAMPLES["generate"])
+
+    return run_verb_cli(
+        parser=parser,
+        handlers={
+            "check": handle_check,
+            "day": handle_day,
+            "generate": handle_generate,
+        },
+        renderer=render_output,
+        prefix="calendar-ics",
+        argv=argv,
+        default_verb="check",
+        mapped_errors={
+            ValueError: ("input", 2),
+            ics.CalendarIcsError: ("input", 2),
+        },
+    )
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
