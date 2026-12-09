@@ -1094,3 +1094,52 @@ record is in none of the seals or identities.
 conversion and its review are later stages.
 
 **Upstream.** No defect in the research records, either study or the homily was found.
+
+## Revision run `307e03ee211a6724`, install-publication, iteration 0 (9 December 2026)
+
+**Scope.** Installation of the revised study, concise study and homily as source and HTML, `proper-study`
+v21. No print export was requested: no PDF was built, installed or linked. Done by a Claude Code harness
+subagent, model `claude-opus-5-5`, provider `claude`.
+
+**Completed reviews.** The run's recorded results. The SHA-256 is that of the accepting result. Every
+recorded result file still has its recorded hash, and the five review seals, recomputed with the
+pipeline's own commands before this stage's edits, equal the inputs the accepting reviews sealed
+(research 1,918 files, study 21, synthesis 16, homily 10, web: the conversion and the source identities).
+
+| Review | Iterations and dispositions | Accepting result SHA-256 |
+| --- | --- | --- |
+| Research review | 0 pass, 3 observations | `81f4d20f77e7d1958fc0d9fba82f8382e3036a8f65007e8435285d0a51ab14cd` |
+| Study review | 0 pass, 3 observations; 1 changes required (1 blocking, 1 advisory, 2 observations); 2 pass, 1 advisory, 1 observation | `3391d737bdc90f155fbc6094a6043316587bf3c098938a83bd7e7fe9045e25a7` |
+| Synthesis review | 0 pass, 1 advisory, 1 observation; 1 pass, 1 advisory, 1 observation | `382e2ad986470ee93f2481fada58db820c12738a78ef6a110bcfc44f6c1c07b4` |
+| Homily review | 0 pass, 1 advisory; 1 pass | `f5ce58277bf0893b78ae75ae37079f19536e1267c83ab7b7a784e041fd292d5e` |
+| Artifact gates | 0 pass; 1 pass | `8d6a7c139b783c8489d67a5012f7cc8e3099b15e615f90603c523961611646cd` |
+| Web review | 0 changes required (1 blocking, 1 advisory, 3 observations); 1 pass, 1 advisory | `532efe3c37e1067363dc3cc4c3221f0401fc8a278e5762b3b30f3d75e2fcede0` |
+
+Web review 0's blocking finding returned the run to author-study; study review 1 then required one further
+repair, which study review 2 passed, and synthesis review 1 and homily review 1 judged the derived
+editions after it. Web review 1 passed the repaired conversion.
+
+**Web edition.** A fresh conversion of the study is byte-identical to the reviewed one (SHA-256
+`d2828100a5e5773b0781804c0b032317acf221aee124a10490468962df6858ad`, as in
+`research/web-artifact.json`). All three editions derive the revision stamp 2026-12-09T17:47:26Z from
+commit `d706df0597` with no uncommitted input. `web-edition.toml` now records web review 1 of this run as
+the study reader's inspection, replacing the record of the earlier run's review; its eligibility and
+`reviewed` date are unchanged. No review of the synthesis and homily conversions ran, so those readers are
+converter-verified only.
+
+**Release records and catalog.** The three release records made at the first installation exist and are
+unchanged, each `alpha` under `perpetual-public-repository-2026`. Row 04 of
+`library/traditional-latin-mass.md` already links the three Claude readers and the page carries one
+`claude:` marker for the leaf; neither changed.
+
+**Checks run before the shared records were refreshed.** `tools/tpt web-edition check --leaf`: 3 readers
+convert with every fidelity audit. `scripts/_proper_study.py check`, publication phase, with the options of
+the publication gate: passed.
+
+**Shared records.** The Claude publication inventory, the browser-product descriptor and the release
+bindings are refreshed after this entry is written, because some of them bind this file. The stage's
+result reports their outcomes.
+
+**Standing findings.** The advisories STU-018, SYN-007 and WEB-006 and the reviews' observations are in
+`evaluations/blocking-findings-v1.toml`. WEB-006 (a straight apostrophe in a shared passage record's
+locus set as a closing quotation mark in the generated evidence notes) needs an owner outside this leaf.
