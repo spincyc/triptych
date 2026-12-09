@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-csel32-latin.complete-normalized-de3e03d6"
+edition_id = "edition.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-csel32-latin"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_jurisdiction = "International"
+rights_basis = "Karl Schenkl, ed., Sancti Ambrosii opera, pars IV: Expositio evangelii secundum Lucam, CSEL 32.4 (Vienna: F. Tempsky, 1902) printed edition (1902) is in the public domain in the United States; the digitized Latin text delivered on Sophia Scriptura is licensed under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0), which Triptych retains on tracked Latin artifacts and passages. https://sophiascriptura.com/fathers/ambrose-expositio-lucam/ https://creativecommons.org/licenses/by-sa/4.0/"
+license = "CC-BY-SA-4.0"
+source_url = "https://sophiascriptura.com/fathers/ambrose-expositio-lucam/read/"
+provenance = "Complete 1071-section Latin expression (0.1–10.184, CSEL 32.4:3–529) derived verbatim from the tracked raw Latin JSON artifact (1071 UTF-8 LF-delimited lines, one physical line per numbered section, without added headings or notes)."
+retrieved = "2026-12-09"
+sha256 = "de3e03d6ea323de87478352a8fe68dfdfa2dd128f494b92ee03fe7c6b3c10811"
+byte_size = 734445
+path = "src/sources/works/ambrose/expositio-evangelii-secundum-lucam/editions/2026-sophia-scriptura-csel32-latin/artifacts/complete-normalized-de3e03d6/source.txt"
+derived_from = "artifact.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-csel32-latin.complete-latin-json-690bb131"
+transformation = "Extract the Latin 'o' field for all 1071 sections in ascending numerical order verified against Sophia Scriptura index HTML and normalize internal whitespace to one UTF-8 LF-terminated physical line per section without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

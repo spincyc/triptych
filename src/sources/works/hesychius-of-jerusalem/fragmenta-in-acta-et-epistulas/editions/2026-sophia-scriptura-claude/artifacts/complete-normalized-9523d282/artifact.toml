@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.hesychius-of-jerusalem.fragmenta-in-acta-et-epistulas.2026-sophia-scriptura-claude.complete-normalized-9523d282"
+edition_id = "edition.hesychius-of-jerusalem.fragmenta-in-acta-et-epistulas.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its English translation by Claude (Anthropic), notes, and structured data to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/hesychius-jerusalem-fragmenta-acta-epistulas/"
+rights_jurisdiction = "International"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/hesychius-jerusalem-fragmenta-acta-epistulas/read/"
+provenance = "Complete 12-unit English expression (PG 93 cols. 1387–1391) derived verbatim from the tracked raw English JSON artifact (12 published sections)."
+retrieved = "2026-12-09"
+sha256 = "9523d282c7d03abfe628fecb1505fcc6018116349caced079f972356cafdad7e"
+byte_size = 3413
+path = "src/sources/works/hesychius-of-jerusalem/fragmenta-in-acta-et-epistulas/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-9523d282/source.txt"
+derived_from = "artifact.hesychius-of-jerusalem.fragmenta-in-acta-et-epistulas.2026-sophia-scriptura-claude.complete-english-json-ffcface6"
+transformation = "Extract the English 't' field for all 12 sections in exact natural numerical order from the tracked raw English JSON artifact, split on blank-line paragraph boundaries, and normalize internal whitespace to one UTF-8 LF-terminated line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

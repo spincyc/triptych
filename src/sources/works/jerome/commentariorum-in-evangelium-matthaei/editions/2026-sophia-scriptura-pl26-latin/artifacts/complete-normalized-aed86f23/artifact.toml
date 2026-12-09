@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.jerome.commentariorum-in-evangelium-matthaei.2026-sophia-scriptura-pl26-latin.complete-normalized-aed86f23"
+edition_id = "edition.jerome.commentariorum-in-evangelium-matthaei.2026-sophia-scriptura-pl26-latin"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "J.-P. Migne, ed., Patrologiae cursus completus, series Latina, vol. 26 (Paris, 1844–1864), PL 26:18a–218d, is in the public domain in the United States by publication date. Sophia Scriptura delivers the digitized Latin text under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0; https://creativecommons.org/licenses/by-sa/4.0/), which Triptych retains on the tracked Latin artifacts and passages. https://sophiascriptura.com/fathers/jerome-commentarii-matthaeum/"
+rights_jurisdiction = "United States"
+license = "CC-BY-SA-4.0"
+source_url = "https://sophiascriptura.com/fathers/jerome-commentarii-matthaeum/read/"
+provenance = "Complete 635-section published expression of Commentariorum in Evangelium Matthaei ad Eusebium libri quattuor (PL 26:18a–218d) extracted from the tracked raw language-specific JSON artifact in exact canonical reading order, one paragraph per UTF-8 physical line (635 lines) without added modern headings or notes."
+retrieved = "2026-12-09"
+sha256 = "aed86f23199cf2538d88dc59e18155cfd555b9fa1202c13baac8e6310c111401"
+byte_size = 454311
+path = "src/sources/works/jerome/commentariorum-in-evangelium-matthaei/editions/2026-sophia-scriptura-pl26-latin/artifacts/complete-normalized-aed86f23/source.txt"
+derived_from = "artifact.jerome.commentariorum-in-evangelium-matthaei.2026-sophia-scriptura-pl26-latin.complete-latin-json-f576fcfc"
+transformation = "Extract the Latin 'o' field for all 635 sections in canonical reading order from the tracked raw Latin JSON artifact, splitting on line breaks into one UTF-8 LF-terminated physical line per paragraph and normalizing internal horizontal whitespace without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

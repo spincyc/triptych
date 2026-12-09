@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.gregory-of-nyssa.de-oratione-dominica.2026-sophia-scriptura-pg44-greek.complete-normalized-ae1f92cb"
+edition_id = "edition.gregory-of-nyssa.de-oratione-dominica.2026-sophia-scriptura-pg44-greek"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "J.-P. Migne, Patrologiae cursus completus, Series Graeca 44 (Paris: Migne, 1863), cols. 1119–1194, printed edition is in the public domain in the United States; Sophia Scriptura's OCR Greek transcription of public-domain page images and structured data are dedicated under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/gregory-nyssa-oratio-dominica/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/gregory-nyssa-oratio-dominica/read/"
+provenance = "Complete 5-unit Greek expression (PG 44 cols. 1119–1194) derived verbatim from the tracked raw Greek JSON artifact (38 published sections)."
+retrieved = "2026-12-09"
+sha256 = "ae1f92cb010388efe0c89da82cea869c225642ad3d14dbba76af1a4724c250bd"
+byte_size = 176579
+path = "src/sources/works/gregory-of-nyssa/de-oratione-dominica/editions/2026-sophia-scriptura-pg44-greek/artifacts/complete-normalized-ae1f92cb/source.txt"
+derived_from = "artifact.gregory-of-nyssa.de-oratione-dominica.2026-sophia-scriptura-pg44-greek.complete-greek-json-1a85438d"
+transformation = "Extract the Greek 'o' field for all 38 Migne-page entries in numerical order (1119–1193) from the tracked raw Greek JSON artifact, split the 4 bridge pages (1135, 1147, 1161, 1177) at their exact printed ΛΟΓΟΣ headings, and join each homily's contiguous pages into one UTF-8 LF-terminated physical line (5 lines total, one per homily) without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

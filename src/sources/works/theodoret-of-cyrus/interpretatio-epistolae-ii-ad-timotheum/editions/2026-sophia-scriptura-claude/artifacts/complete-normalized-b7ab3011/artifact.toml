@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.theodoret-of-cyrus.interpretatio-epistolae-ii-ad-timotheum.2026-sophia-scriptura-claude.complete-normalized-b7ab3011"
+edition_id = "edition.theodoret-of-cyrus.interpretatio-epistolae-ii-ad-timotheum.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its English translation by Claude (Anthropic), data, and notes to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/theodoret-interpretatio-2-timotheum/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/theodoret-interpretatio-2-timotheum/read/"
+provenance = "Complete 34-section published English expression of Theodoret of Cyrus, Interpretatio Epistolae II ad Timotheum (J.-P. Migne, ed., Patrologia Graeca 82 (Paris, 1864), cols. 831–858), extracted from the downloaded Sophia Scriptura JSON in exact natural reading order verified against index.html. One UTF-8 LF-terminated physical line per paragraph (34 lines across 34 sections) without added modern headings or notes."
+retrieved = "2026-12-09"
+sha256 = "b7ab3011c37b0aa42d76cfc4a10ca5e332297060afd24bf5e689305bae9e05c9"
+byte_size = 32227
+path = "src/sources/works/theodoret-of-cyrus/interpretatio-epistolae-ii-ad-timotheum/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-b7ab3011/source.txt"
+derived_from = "artifact.theodoret-of-cyrus.interpretatio-epistolae-ii-ad-timotheum.2026-sophia-scriptura-claude.complete-english-json-7bbfd743"
+transformation = "Extract the English 't' field for all 34 sections in exact natural reading order from the tracked raw English JSON artifact and normalize internal whitespace within each paragraph to one UTF-8 LF-terminated physical line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.john-chrysostom.in-principium-actorum.2026-sophia-scriptura-pg51-greek.complete-normalized-9367b723"
+edition_id = "edition.john-chrysostom.in-principium-actorum.2026-sophia-scriptura-pg51-greek"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Underlying J.-P. Migne, Patrologia Graeca 51 (Paris, 1862), is in the public domain in the United States; Sophia Scriptura dedicates its data, notes, and Greek transcription presentation under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/chrysostom-principium-actorum/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/chrysostom-principium-actorum/read/"
+provenance = "Complete 24-unit published Greek expression of John Chrysostom, In principium Actorum (Homilies 1–4, PG 51), extracted from the downloaded Sophia Scriptura text.json and verified in key inventory and natural numerical order against index.html. One physical UTF-8 line per unit (24 lines) without added headings or notes."
+retrieved = "2026-12-09"
+sha256 = "9367b7233716b6c4230616583690933e13064268168ee23c8ff64eb93174f5b6"
+byte_size = 239214
+path = "src/sources/works/john-chrysostom/in-principium-actorum/editions/2026-sophia-scriptura-pg51-greek/artifacts/complete-normalized-9367b723/source.txt"
+derived_from = "artifact.john-chrysostom.in-principium-actorum.2026-sophia-scriptura-pg51-greek.complete-greek-json-86e411b7"
+transformation = "Extract the Greek 'o' field for all 24 units in natural numerical reading order from the tracked raw Greek JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated physical line per unit without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

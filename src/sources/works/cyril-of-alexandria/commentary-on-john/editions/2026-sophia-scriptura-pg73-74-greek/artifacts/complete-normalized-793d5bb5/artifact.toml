@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.cyril-of-alexandria.commentary-on-john.2026-sophia-scriptura-pg73-74-greek.complete-normalized-793d5bb5"
+edition_id = "edition.cyril-of-alexandria.commentary-on-john.2026-sophia-scriptura-pg73-74-greek"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its structured data, notes, and Greek transcription presentation to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). The underlying Greek text is transcribed from Bayerische Staatsbibliothek OCR of a library copy of J.-P. Migne, ed., Patrologiae cursus completus, Series Graeca, vols. 73–74 (Paris, 1864; reprinting J. Aubert, Paris, 1638), which is in the public domain in the United States. https://sophiascriptura.com/fathers/cyril-alexandria-ioannem/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/cyril-alexandria-ioannem/read/"
+provenance = "Complete 398-section published Greek expression (0.0.0–12.21.25, J.-P. Migne, Patrologia Graeca 73–74 (Paris, 1864)), extracted from Sophia Scriptura text.json in exact HTML reading order. One UTF-8 physical line per paragraph (398 lines total) without added modern headings or notes."
+retrieved = "2026-12-09"
+sha256 = "793d5bb53fa3fc7d36fd2a77173a7bcd81a0e12f8c55152edf48bc41b1dd4eb8"
+byte_size = 4530043
+path = "src/sources/works/cyril-of-alexandria/commentary-on-john/editions/2026-sophia-scriptura-pg73-74-greek/artifacts/complete-normalized-793d5bb5/source.txt"
+derived_from = "artifact.cyril-of-alexandria.commentary-on-john.2026-sophia-scriptura-pg73-74-greek.complete-greek-json-17c4666c"
+transformation = "Extract the Greek 'o' field for all 398 units in reading order from the tracked raw JSON artifact, split on blank lines, and normalize internal whitespace within each paragraph to one UTF-8 LF-terminated physical line without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.theodoret-of-cyrus.interpretatio-epistolae-ii-ad-timotheum.2026-sophia-scriptura-pg82-greek.complete-normalized-18ffa901"
+edition_id = "edition.theodoret-of-cyrus.interpretatio-epistolae-ii-ad-timotheum.2026-sophia-scriptura-pg82-greek"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "J.-P. Migne, ed., Patrologia Graeca 82 (Paris, 1864), cols. 831–858 is in the public domain in the United States. Sophia Scriptura publishes an archive.org OCR Greek transcription of public-domain page images (Greek column only) and dedicates its data, notes, and presentation to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/theodoret-interpretatio-2-timotheum/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/theodoret-interpretatio-2-timotheum/read/"
+provenance = "Complete 34-section published Greek expression of Theodoret of Cyrus, Interpretatio Epistolae II ad Timotheum (J.-P. Migne, ed., Patrologia Graeca 82 (Paris, 1864), cols. 831–858), extracted from the downloaded Sophia Scriptura JSON in exact natural reading order verified against index.html. One UTF-8 LF-terminated physical line per paragraph (34 lines across 34 sections) without added modern headings or notes."
+retrieved = "2026-12-09"
+sha256 = "18ffa901e4665cae6d8ecae63e29c8c27cf08a0e059448b5194bf6536dba6ec4"
+byte_size = 57284
+path = "src/sources/works/theodoret-of-cyrus/interpretatio-epistolae-ii-ad-timotheum/editions/2026-sophia-scriptura-pg82-greek/artifacts/complete-normalized-18ffa901/source.txt"
+derived_from = "artifact.theodoret-of-cyrus.interpretatio-epistolae-ii-ad-timotheum.2026-sophia-scriptura-pg82-greek.complete-greek-json-debdeeae"
+transformation = "Extract the Greek 'o' field for all 34 sections in exact natural reading order from the tracked raw Greek JSON artifact and normalize internal whitespace within each paragraph to one UTF-8 LF-terminated physical line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

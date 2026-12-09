@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.origen.fragmenta-in-evangelium-ioannis.2026-sophia-scriptura-gcs10-greek.complete-normalized-ae48b258"
+edition_id = "edition.origen.fragmenta-in-evangelium-ioannis.2026-sophia-scriptura-gcs10-greek"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Erwin Preuschen, ed., Origenes Werke 4: Der Johanneskommentar, GCS 10 (Leipzig: Hinrichs, 1903), pp. 483–574, is in the public domain in the United States; Sophia Scriptura's Internet Archive OCR Greek presentation and data are dedicated under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/origen-fragmenta-ioannem/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/origen-fragmenta-ioannem/read/"
+provenance = "Complete 104-unit Greek expression (GCS 10 pp. 483–574 (Preuschen 1903)) in exact natural numerical order, extracted verbatim from the tracked raw Greek JSON artifact."
+retrieved = "2026-12-09"
+sha256 = "ae48b25873564050dca907e9d84878f738128db6565217376415059572bab833"
+byte_size = 230872
+path = "src/sources/works/origen/fragmenta-in-evangelium-ioannis/editions/2026-sophia-scriptura-gcs10-greek/artifacts/complete-normalized-ae48b258/source.txt"
+derived_from = "artifact.origen.fragmenta-in-evangelium-ioannis.2026-sophia-scriptura-gcs10-greek.complete-greek-json-7df6871a"
+transformation = "Extract the Greek 'o' field for all 104 units in exact natural numerical order from the tracked raw Greek JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

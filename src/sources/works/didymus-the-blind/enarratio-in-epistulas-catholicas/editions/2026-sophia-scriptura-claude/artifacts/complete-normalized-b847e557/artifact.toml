@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.didymus-the-blind.enarratio-in-epistulas-catholicas.2026-sophia-scriptura-claude.complete-normalized-b847e557"
+edition_id = "edition.didymus-the-blind.enarratio-in-epistulas-catholicas.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its English translation by Claude (Anthropic), notes, and structured data to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/didymus-epistulas-catholicas/"
+rights_jurisdiction = "International"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/didymus-epistulas-catholicas/read/"
+provenance = "Complete 70-unit English expression (PG 39 cols. 1749–1818) derived verbatim from the tracked raw English JSON artifact (70 published sections)."
+retrieved = "2026-12-09"
+sha256 = "b847e557b0f2d1f94fb4931d3b5ed33f35ceabb365c54985c6104cf427da3e8a"
+byte_size = 152690
+path = "src/sources/works/didymus-the-blind/enarratio-in-epistulas-catholicas/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-b847e557/source.txt"
+derived_from = "artifact.didymus-the-blind.enarratio-in-epistulas-catholicas.2026-sophia-scriptura-claude.complete-english-json-a795feee"
+transformation = "Extract the English 't' field for all 70 sections in exact natural numerical order from the tracked raw English JSON artifact, split on blank-line paragraph boundaries, and normalize internal whitespace to one UTF-8 LF-terminated line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

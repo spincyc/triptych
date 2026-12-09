@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.jerome.commentariorum-in-epistolam-ad-galatas.2026-sophia-scriptura-pl26-latin.complete-normalized-c8d89916"
+edition_id = "edition.jerome.commentariorum-in-epistolam-ad-galatas.2026-sophia-scriptura-pl26-latin"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "J.-P. Migne, ed., Patrologiae cursus completus, series Latina, vol. 26 (Paris, 1844–1864), PL 26:307a–438d, is in the public domain in the United States by publication date. Sophia Scriptura delivers the digitized Latin text under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0; https://creativecommons.org/licenses/by-sa/4.0/), which Triptych retains on the tracked Latin artifacts and passages. https://sophiascriptura.com/fathers/jerome-commentarii-galatas/"
+rights_jurisdiction = "United States"
+license = "CC-BY-SA-4.0"
+source_url = "https://sophiascriptura.com/fathers/jerome-commentarii-galatas/read/"
+provenance = "Complete 110-section published expression of Commentariorum in Epistolam beati Pauli ad Galatas libri tres (PL 26:307a–438d) extracted from the tracked raw language-specific JSON artifact in exact canonical reading order, one paragraph per UTF-8 physical line (110 lines) without added modern headings or notes."
+retrieved = "2026-12-09"
+sha256 = "c8d89916031b7b7448853cf6e08bb7cd35b39543c78cb7a73609cf9a7de74dd9"
+byte_size = 321689
+path = "src/sources/works/jerome/commentariorum-in-epistolam-ad-galatas/editions/2026-sophia-scriptura-pl26-latin/artifacts/complete-normalized-c8d89916/source.txt"
+derived_from = "artifact.jerome.commentariorum-in-epistolam-ad-galatas.2026-sophia-scriptura-pl26-latin.complete-latin-json-801528ec"
+transformation = "Extract the Latin 'o' field for all 110 sections in canonical reading order from the tracked raw Latin JSON artifact, splitting on line breaks into one UTF-8 LF-terminated physical line per paragraph and normalizing internal horizontal whitespace without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

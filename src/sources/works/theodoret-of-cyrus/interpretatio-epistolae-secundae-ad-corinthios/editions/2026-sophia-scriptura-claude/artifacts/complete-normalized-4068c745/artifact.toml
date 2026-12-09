@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.theodoret-of-cyrus.interpretatio-epistolae-secundae-ad-corinthios.2026-sophia-scriptura-claude.complete-normalized-4068c745"
+edition_id = "edition.theodoret-of-cyrus.interpretatio-epistolae-secundae-ad-corinthios.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its English translation by Claude (Anthropic), data, and notes to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/theodoret-interpretatio-2-corinthios/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/theodoret-interpretatio-2-corinthios/read/"
+provenance = "Complete 89-section published English expression of Theodoret of Cyrus's Interpretatio Epistolae Secundae ad Corinthios (Argument 0 through 13.12; PG 82), extracted from the downloaded Sophia Scriptura JSON in exact natural reading order verified against index HTML. One UTF-8 LF-terminated physical line per paragraph (90 lines across 89 sections) without added modern headings or notes."
+retrieved = "2026-12-09"
+sha256 = "4068c745a4f528dc6fd838cf4df102e5fd88370be22d4fb518665eedf1974684"
+byte_size = 104426
+path = "src/sources/works/theodoret-of-cyrus/interpretatio-epistolae-secundae-ad-corinthios/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-4068c745/source.txt"
+derived_from = "artifact.theodoret-of-cyrus.interpretatio-epistolae-secundae-ad-corinthios.2026-sophia-scriptura-claude.complete-english-json-26934a4f"
+transformation = "Extract the English 't' field for all 89 sections in natural reading order (0 through 13.12) from the tracked raw English JSON artifact and normalize internal whitespace within each paragraph to one UTF-8 LF-terminated physical line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

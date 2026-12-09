@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.jerome.commentariorum-in-evangelium-matthaei.2026-sophia-scriptura-claude.complete-normalized-d833cc5f"
+edition_id = "edition.jerome.commentariorum-in-evangelium-matthaei.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its English translation by Claude (Anthropic), notes, and structured data to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Translated from the published Latin text of Migne, Patrologia Latina 26 (PL 26:18a–218d). https://sophiascriptura.com/fathers/jerome-commentarii-matthaeum/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/jerome-commentarii-matthaeum/read/"
+provenance = "Complete 635-section published expression of Commentariorum in Evangelium Matthaei ad Eusebium libri quattuor (PL 26:18a–218d) extracted from the tracked raw language-specific JSON artifact in exact canonical reading order, one paragraph per UTF-8 physical line (635 lines) without added modern headings or notes."
+retrieved = "2026-12-09"
+sha256 = "d833cc5f39fde06881c68881fd423f56e45f235061ad0cf012bac34707cea16d"
+byte_size = 514221
+path = "src/sources/works/jerome/commentariorum-in-evangelium-matthaei/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-d833cc5f/source.txt"
+derived_from = "artifact.jerome.commentariorum-in-evangelium-matthaei.2026-sophia-scriptura-claude.complete-english-json-a1fdfaf1"
+transformation = "Extract the English 't' field for all 635 sections in canonical reading order from the tracked raw English JSON artifact, splitting on line breaks into one UTF-8 LF-terminated physical line per paragraph and normalizing internal horizontal whitespace without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

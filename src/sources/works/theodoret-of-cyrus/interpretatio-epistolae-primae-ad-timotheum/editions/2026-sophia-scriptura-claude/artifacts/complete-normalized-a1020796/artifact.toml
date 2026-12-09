@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.theodoret-of-cyrus.interpretatio-epistolae-primae-ad-timotheum.2026-sophia-scriptura-claude.complete-normalized-a1020796"
+edition_id = "edition.theodoret-of-cyrus.interpretatio-epistolae-primae-ad-timotheum.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its English translation by Claude (Anthropic), data, and notes to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/theodoret-interpretatio-1-timotheum/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/theodoret-interpretatio-1-timotheum/read/"
+provenance = "Complete 54-section published English expression of Theodoret of Cyrus, Interpretatio Epistolae Primae ad Timotheum (J.-P. Migne, ed., Patrologia Graeca 82 (Paris, 1864)), extracted from the downloaded Sophia Scriptura JSON in exact natural reading order verified against index.html. One UTF-8 LF-terminated physical line per paragraph (56 lines across 54 sections) without added modern headings or notes."
+retrieved = "2026-12-09"
+sha256 = "a1020796381dcebd5586d15e4c1e1da7c145fd04bab203287bea683af2ba9524"
+byte_size = 54417
+path = "src/sources/works/theodoret-of-cyrus/interpretatio-epistolae-primae-ad-timotheum/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-a1020796/source.txt"
+derived_from = "artifact.theodoret-of-cyrus.interpretatio-epistolae-primae-ad-timotheum.2026-sophia-scriptura-claude.complete-english-json-9452c22d"
+transformation = "Extract the English 't' field for all 54 sections in exact natural reading order from the tracked raw English JSON artifact and normalize internal whitespace within each paragraph to one UTF-8 LF-terminated physical line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

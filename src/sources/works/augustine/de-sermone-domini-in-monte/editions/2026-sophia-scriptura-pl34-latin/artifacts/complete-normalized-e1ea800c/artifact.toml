@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.augustine.de-sermone-domini-in-monte.2026-sophia-scriptura-pl34-latin.complete-normalized-e1ea800c"
+edition_id = "edition.augustine.de-sermone-domini-in-monte.2026-sophia-scriptura-pl34-latin"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "J.-P. Migne, ed., Patrologiae cursus completus, series Latina, vol. 34 (Paris, 1841), cols. 1229–1308 (Maurist Benedictine edition), is in the public domain in the United States by publication date. Sophia Scriptura delivers the digitized Latin text under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0; https://creativecommons.org/licenses/by-sa/4.0/), which Triptych retains on the tracked Latin artifacts and passages. https://sophiascriptura.com/fathers/augustine-sermone-domini/"
+rights_jurisdiction = "International"
+license = "CC-BY-SA-4.0"
+source_url = "https://sophiascriptura.com/fathers/augustine-sermone-domini/read/"
+provenance = "Complete 48-chapter Latin expression of Augustine's De sermone Domini in monte (PL 34 cols. 1230–1307) extracted verbatim from the tracked raw Latin JSON artifact, one paragraph per UTF-8 physical line."
+retrieved = "2026-12-09"
+sha256 = "e1ea800c79700a19c167f087e9d8329d94e53082f448dd1e78f886cc3bfc7a33"
+byte_size = 227762
+path = "src/sources/works/augustine/de-sermone-domini-in-monte/editions/2026-sophia-scriptura-pl34-latin/artifacts/complete-normalized-e1ea800c/source.txt"
+derived_from = "artifact.augustine.de-sermone-domini-in-monte.2026-sophia-scriptura-pl34-latin.complete-latin-json-26e9e92d"
+transformation = "Extract the Latin 'o' field for all 48 chapters (1.1–2.25) in canonical reading order from the tracked raw JSON artifact, splitting on line breaks into one UTF-8 LF-terminated physical line per paragraph and normalizing internal horizontal whitespace without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

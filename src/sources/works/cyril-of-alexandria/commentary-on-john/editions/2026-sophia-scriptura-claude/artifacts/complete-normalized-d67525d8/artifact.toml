@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.cyril-of-alexandria.commentary-on-john.2026-sophia-scriptura-claude.complete-normalized-d67525d8"
+edition_id = "edition.cyril-of-alexandria.commentary-on-john.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its Claude (Anthropic) English translation, notes, and structured data to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). The underlying Greek text of J.-P. Migne, Patrologia Graeca 73–74 (Paris, 1864) is in the public domain in the United States. https://sophiascriptura.com/fathers/cyril-alexandria-ioannem/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/cyril-alexandria-ioannem/read/"
+provenance = "Complete 398-section published English expression (0.0.0–12.21.25, J.-P. Migne, Patrologia Graeca 73–74 (Paris, 1864)), extracted from Sophia Scriptura text.json in exact HTML reading order. One UTF-8 physical line per paragraph (1646 lines total) without added modern headings or notes."
+retrieved = "2026-12-09"
+sha256 = "d67525d87486a111465d365279fba5e7ad1ae57656a2351c51662760eb7b7c48"
+byte_size = 2533211
+path = "src/sources/works/cyril-of-alexandria/commentary-on-john/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-d67525d8/source.txt"
+derived_from = "artifact.cyril-of-alexandria.commentary-on-john.2026-sophia-scriptura-claude.complete-english-json-851448d4"
+transformation = "Extract the English 't' field for all 398 units in reading order from the tracked raw JSON artifact, split on blank lines, and normalize internal whitespace within each paragraph to one UTF-8 LF-terminated physical line without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

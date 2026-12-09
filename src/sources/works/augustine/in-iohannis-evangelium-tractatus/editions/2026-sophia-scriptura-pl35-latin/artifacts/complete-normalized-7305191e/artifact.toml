@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.complete-normalized-7305191e"
+edition_id = "edition.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "J.-P. Migne, ed., Patrologiae cursus completus, series Latina, vol. 35 (Paris, 1841–1842), cols. 1379–1976 (Benedictine text of the Maurists), is in the public domain in the United States by publication date. Sophia Scriptura delivers the digitized Latin text under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0; https://creativecommons.org/licenses/by-sa/4.0/), which Triptych retains on the tracked Latin artifacts and passages. https://sophiascriptura.com/fathers/augustine-tractatus-ioannem/"
+rights_jurisdiction = "United States"
+license = "CC-BY-SA-4.0"
+source_url = "https://sophiascriptura.com/fathers/augustine-tractatus-ioannem/read/"
+provenance = "Complete 124-tractate, 1,122-section Latin expression of Augustine's In Iohannis evangelium tractatus CXXIV (PL 35 cols. 1380–1975, sections 1.1–124.8) extracted verbatim from the tracked raw Latin JSON artifact, one section per UTF-8 physical line."
+retrieved = "2026-12-09"
+sha256 = "7305191e5860db6a240205d0ec54c105d23e13d0f287067693f783a8a383259f"
+byte_size = 1720686
+path = "src/sources/works/augustine/in-iohannis-evangelium-tractatus/editions/2026-sophia-scriptura-pl35-latin/artifacts/complete-normalized-7305191e/source.txt"
+derived_from = "artifact.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.complete-latin-json-d40a0446"
+transformation = "Extract the Latin 'o' field for all 1,122 sections across Tractates 1–124 (1.1–124.8) in exact ascending (tractate, section) order from the tracked raw JSON artifact and normalize internal horizontal whitespace to one UTF-8 LF-terminated physical line per section without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

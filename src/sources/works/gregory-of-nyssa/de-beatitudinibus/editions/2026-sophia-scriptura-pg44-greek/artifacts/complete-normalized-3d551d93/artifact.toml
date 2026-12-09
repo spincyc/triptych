@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.gregory-of-nyssa.de-beatitudinibus.2026-sophia-scriptura-pg44-greek.complete-normalized-3d551d93"
+edition_id = "edition.gregory-of-nyssa.de-beatitudinibus.2026-sophia-scriptura-pg44-greek"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "J.-P. Migne, Patrologiae cursus completus, Series Graeca 44 (Paris: Migne, 1863), cols. 1193–1302, printed edition is in the public domain in the United States; Sophia Scriptura's OCR Greek transcription of public-domain page images and structured data are dedicated under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/gregory-nyssa-beatitudines/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/gregory-nyssa-beatitudines/read/"
+provenance = "Complete 8-unit Greek expression (PG 44 cols. 1193–1302) derived verbatim from the tracked raw Greek JSON artifact (55 published sections)."
+retrieved = "2026-12-09"
+sha256 = "3d551d937cedc958ce6cfe3848de3ce99666cd7565f9bcf830e97062c8450a49"
+byte_size = 258148
+path = "src/sources/works/gregory-of-nyssa/de-beatitudinibus/editions/2026-sophia-scriptura-pg44-greek/artifacts/complete-normalized-3d551d93/source.txt"
+derived_from = "artifact.gregory-of-nyssa.de-beatitudinibus.2026-sophia-scriptura-pg44-greek.complete-greek-json-fce007d5"
+transformation = "Extract the Greek 'o' field for all 55 Migne-page entries in numerical order (1193–1301) from the tracked raw Greek JSON artifact, split the 6 bridge pages (1207, 1231, 1247, 1263, 1277, 1291) at their exact printed ΛΟΓΟΣ headings, and join each homily's contiguous pages into one UTF-8 LF-terminated physical line (8 lines total, one per homily) without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

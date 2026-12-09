@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.hesychius-of-jerusalem.fragmenta-in-acta-et-epistulas.2026-sophia-scriptura-pg93-greek.complete-normalized-038a42bf"
+edition_id = "edition.hesychius-of-jerusalem.fragmenta-in-acta-et-epistulas.2026-sophia-scriptura-pg93-greek"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "J.-P. Migne, Patrologiae cursus completus, Series Graeca 93 (Paris: Migne, 1860), cols. 1387–1391, printed edition is in the public domain in the United States; Sophia Scriptura's Internet Archive OCR Greek transcription and data are dedicated under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/hesychius-jerusalem-fragmenta-acta-epistulas/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/hesychius-jerusalem-fragmenta-acta-epistulas/read/"
+provenance = "Complete 12-unit Greek expression (PG 93 cols. 1387–1391) derived verbatim from the tracked raw Greek JSON artifact (12 published sections)."
+retrieved = "2026-12-09"
+sha256 = "038a42bf2ffc049f85e058b0a09949f9f22e988909fafcf7c5ad7788758c59f2"
+byte_size = 5944
+path = "src/sources/works/hesychius-of-jerusalem/fragmenta-in-acta-et-epistulas/editions/2026-sophia-scriptura-pg93-greek/artifacts/complete-normalized-038a42bf/source.txt"
+derived_from = "artifact.hesychius-of-jerusalem.fragmenta-in-acta-et-epistulas.2026-sophia-scriptura-pg93-greek.complete-greek-json-9842886c"
+transformation = "Extract the Greek 'o' field for all 12 sections in exact natural numerical order from the tracked raw Greek JSON artifact, split on blank-line paragraph boundaries, and normalize internal whitespace to one UTF-8 LF-terminated line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

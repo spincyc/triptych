@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.john-chrysostom.homilies-on-ephesians.2026-sophia-scriptura-pg62-greek.complete-normalized-3f0e1c66"
+edition_id = "edition.john-chrysostom.homilies-on-ephesians.2026-sophia-scriptura-pg62-greek"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Underlying J.-P. Migne, Patrologia Graeca 62 (Paris, 1860), cols. 9–176, is in the public domain in the United States; Sophia Scriptura dedicates its data, notes, and Greek transcription presentation under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/chrysostom-hom-ephesios/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/chrysostom-hom-ephesios/read/"
+provenance = "Complete 73-section published Greek expression of John Chrysostom, Homiliae in epistulam ad Ephesios (PG 62, cols. 9–176), extracted from the downloaded Sophia Scriptura text.json and verified in key inventory and natural numerical order against index.html (73 UTF-8 LF-terminated physical lines across 73 sections grouped into 24 cohesive native passages, preserving published paragraph breaks without added headings or notes)."
+retrieved = "2026-12-09"
+sha256 = "3f0e1c665fb1c9aa9668d38b0be49c399fc1c13f046ab4f3296f19dfd1cc383e"
+byte_size = 884570
+path = "src/sources/works/john-chrysostom/homilies-on-ephesians/editions/2026-sophia-scriptura-pg62-greek/artifacts/complete-normalized-3f0e1c66/source.txt"
+derived_from = "artifact.john-chrysostom.homilies-on-ephesians.2026-sophia-scriptura-pg62-greek.complete-greek-json-52166e1d"
+transformation = "Extract the Greek 'o' field for all 73 sections in natural numerical reading order from the tracked raw Greek JSON artifact and normalize internal whitespace within each paragraph to one UTF-8 LF-terminated physical line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

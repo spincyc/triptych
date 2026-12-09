@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.origen.fragmenta-in-lucam.2026-sophia-scriptura-claude.complete-normalized-86dfd7d8"
+edition_id = "edition.origen.fragmenta-in-lucam.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its English translation by Claude (Anthropic), notes, and data to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/origen-fragmenta-lucam/"
+rights_jurisdiction = "International"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/origen-fragmenta-lucam/read/"
+provenance = "Complete 30-unit English expression (PG 17 cols. 311–371) in exact natural numerical order, preserving published paragraph breaks as individual UTF-8 lines."
+retrieved = "2026-12-09"
+sha256 = "86dfd7d8964ad37a67b823575d421586adf31d47dd7ac4692d1e1fe7aeebf330"
+byte_size = 73554
+path = "src/sources/works/origen/fragmenta-in-lucam/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-86dfd7d8/source.txt"
+derived_from = "artifact.origen.fragmenta-in-lucam.2026-sophia-scriptura-claude.complete-english-json-65f81db1"
+transformation = "Extract the English 't' field for all 30 units in exact natural numerical order from the tracked raw English JSON artifact, split on blank-line paragraph boundaries, and normalize internal whitespace to one UTF-8 LF-terminated line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true
