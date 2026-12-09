@@ -62,6 +62,59 @@ approved apparitions" claim is made; no registry is asserted.
   any act; the "pour out" sentence is read in section 80 within LG
   60-62 and Mater Populi Fidelis as theological synthesis, marked as
   such.
+- **Authority / act / date / language / locus / source:** competent
+  ordinary: the Archbishop of Paris. Diocesan acts: Quélen's oral
+  permission to strike the medal (early 1832; French; reported in
+  Aladel 1835 pp. 17-18 and 1878 pp. 20, 85, 94); the inquiry opened
+  16 February 1836 (French; 1878 pp. 94-97); the mandement of 15
+  December 1836 (French; as quoted in Aladel 1842 pp. 34-35). Roman
+  acts touching the event or its medal are listed with their loci in
+  the table below (1842, 1847, 1877, 1884, 1893-1895, 1904,
+  1933-1948, 1967, 1980, 1999).
+- **Procedural regime and operative formula:** pre-1978 practice. No
+  diocesan or Roman formula of judgment on the visions exists among
+  the acts read. The 1836 inquiry produced a promoter's report and no
+  sentence. The only Roman formula on the class of event is the
+  general answer of 12 May 1877 ("neque approbatas neque damnatas
+  ... sed tantum permissas tamquam pie credendas fide solum
+  humana"). The cause uses "ut fertur" (1933), "ut ferunt" (1946),
+  "ut traditur" (1947). The 2024 norms are not applied retroactively.
+- **Exact object judged:** none for the visions of 1830. The objects
+  of the acts read are the striking of the medal (1832, permission);
+  the origin of the medal and graces (1836, no sentence); the
+  instantaneous and complete conversion of Alphonse Ratisbonne (1842);
+  the exposure of images showing rays from the Virgin's hands and the
+  standing of such apparitions (1877, general); a feast, a blessing
+  and indulgences for named communities, places and objects
+  (1847-1904); Catherine Labouré's virtues, two miracles, and her
+  beatification and canonization (1931-1947).
+- **Later acts and their objects:** Indulgentiarum doctrina (1967)
+  and the Enchiridion indulgentiarum (4th ed., 1999), which replace the
+  1884 and 1904 grants with the general concessions for blessed
+  objects of piety and pious invocations; John Paul II's prayer in
+  the chapel (31 May 1980), not a juridical act; the DDF norms of 17
+  May 2024, which govern new discernments.
+- **Inclusions and exclusions:** included: the three visions of 1830
+  with their reported words, the 1856 and 1876 accounts, the 1876
+  confidences on the stars, serpent and statue, and the 1836
+  deposition. Excluded: the Eucharistic and St Vincent visions of
+  1830 beyond a summary; later private confidences not in the 1878
+  printing; the history of the Children of Mary after 1847; other
+  apparitions except where an act joins them.
+- **Current controlling status:** no sentence on the visions; legacy
+  formulas kept as written; no DDF act; no Archdiocese of Paris act
+  located; the 1894 feast decree not read (see below).
+- **Source / translation / rights / disagreement / gap / review
+  status:** witnesses and rights in `source-audit.md` and the
+  publication's References; translations are the edition's own and
+  marked; the invocation in the received English of the Raccolta
+  (1910). Disagreements preserved: "je répands" (27 November) against
+  "obtient" (December, 1835, 1836); the globe in the hands; the blue
+  mantle; the number and dating of the visions. Gaps: the autographs,
+  the 1836 procès-verbal, the 1894 and 1847 acts, the current calendar
+  rank and Martyrology wording, the 1933 recognition of the remains.
+  Review: drafted for cold review; no independent or ecclesiastical
+  review.
 
 ## Acts (authority, act, date, language, locus, object, standing)
 
@@ -110,3 +163,8 @@ A sentence of supernatural origin; the wording of any reported
 sentence; any power of the medal apart from prayer and disposition;
 any doctrine beyond the deposit of faith; the incorruption of
 Catherine's body; the exact date of the December vision.
+
+## Change log
+
+- 2026-12-09 — record created with the draft publication; status as
+  above.
