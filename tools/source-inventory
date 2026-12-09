@@ -473,14 +473,15 @@ def _document_shape(document: str, provider: str = DEFAULT_PROVIDER) -> tuple[st
         "liturgy/roman-rite/postconciliar/"
         "roman-missal-third-edition-en-us-2011/propers/temporal/pc-"
     )
-    replacement_prefix = (
+    general_calendar_prefix = (
         "liturgy/roman-rite/postconciliar/"
         "roman-missal-third-edition-en-us-2011/propers/general-calendar/"
     )
+    # PC-R replacements and PC-G solemnities share the general-calendar layout.
     if document.startswith(postconciliar_prefix) or (
-        document.startswith(replacement_prefix)
-        and re.fullmatch(r"pc-r[0-9]{2}-[a-z0-9]+(?:-[a-z0-9]+)*",
-                         document[len(replacement_prefix):]) is not None
+        document.startswith(general_calendar_prefix)
+        and re.fullmatch(r"pc-[rg][0-9]{2}-[a-z0-9]+(?:-[a-z0-9]+)*",
+                         document[len(general_calendar_prefix):]) is not None
     ):
         return (
             "mixed",
@@ -740,8 +741,9 @@ def _inventory_classification_errors(
 
 
 def _active_owners(root: Path, provider: str) -> list[dict[str, Any]]:
-    # Replacement owners are created only when that provider first consumes
-    # one. Do not require an empty general-calendar tree in other providers.
+    # General-calendar (PC-R or PC-G) owners are created only when that provider
+    # first consumes one. Do not require an empty general-calendar tree in other
+    # providers.
     replacement_root = f"src/{provider}/{POSTCONCILIAR_GENERAL_SHARED}"
     return [
         {"id": owner["id"], "kind": owner["kind"],

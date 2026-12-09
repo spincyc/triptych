@@ -402,6 +402,43 @@ class CalendarComputationGuidanceTest(unittest.TestCase):
       landing,
     )
 
+  def test_postconciliar_solemnity_family_and_fixed_queue_counts(self):
+    registry = (
+      ROOT / "guidance/liturgy/postconciliar-propers-registry.md"
+    ).read_text()
+    rows = re.findall(
+      r"^\| (PC-G\d{2}) \| `([^`]+)` \| ([^|]+) \| [^|]+ \| `([^`]+)` \|$",
+      registry, re.MULTILINE,
+    )
+    self.assertEqual(rows, [
+      ("PC-G01", "pc-g01-saint-joseph-spouse-of-the-blessed-virgin-mary", "March 19", "PC-G01-ABC"),
+      ("PC-G02", "pc-g02-annunciation-of-the-lord", "March 25", "PC-G02-ABC"),
+      ("PC-G03", "pc-g03-immaculate-conception-of-the-blessed-virgin-mary", "December 8", "PC-G03-ABC"),
+    ])
+    # The resolver admits every backticked key the registry names, so prose
+    # must never mention an unregistered PC-G key such as a cycle variant.
+    self.assertEqual(
+      sorted(set(re.findall(r"`(PC-G\d\d-[A-Z0-9-]+)`", registry))),
+      ["PC-G01-ABC", "PC-G02-ABC", "PC-G03-ABC"],
+    )
+    sunday = sum(int(value) for value in re.findall(
+      r"^\| PC-S\d{2} \| `[^`]+`(?:, `[^`]+`)* \| [^|]+ \| (\d+) \|$", registry, re.MULTILINE))
+    scrutinies = len(re.findall(r"^\| PC-S\d{2} \| `PC-S\d{2}-ABC-\w+-SCRUTINY` \|", registry, re.MULTILINE))
+    triduum = len(re.findall(r"^\| PC-T\d{2} \| `[^`]+` \| [^|]+ \| `PC-T\d{2}-ABC` \|$", registry, re.MULTILINE))
+    replacements = sum(int(value) for value in re.findall(
+      r"^\| PC-R\d{2} \| `PC-R[^|]+ \| (\d+) \|", registry, re.MULTILINE))
+    self.assertEqual((sunday, scrutinies, triduum, len(rows), replacements), (184, 3, 2, 3, 13))
+    # PC-R08 contributes 3 or 9 targets; the queue states both totals.
+    fixed = [sunday + scrutinies + triduum + len(rows) + replacements + all_souls
+             for all_souls in (3, 9)]
+    self.assertEqual(fixed, [208, 214])
+    self.assertIn(
+      f"**{fixed[0]} targets** in an edition with the 16-target replacement shape, "
+      f"or **{fixed[1]} targets** in an edition with the 22-target replacement shape",
+      registry,
+    )
+    self.assertIn(f"total working inventory to {fixed[0] + 6} or {fixed[1] + 6}", registry)
+
   def test_sunday_catalog_links_only_installed_publications(self):
     # Keep the installed full-guide families aligned with the publication source
     # inventories and accepted catalogue installations. The inventories own the

@@ -173,3 +173,13 @@ Fixed General Calendar celebrations that may replace a Sunday in any cycle (Year
 | PC-R07 | **All Saints** | [Full Study Guide](../pdf/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-r07-all-saints-abc.pdf) · [Synthesis](../pdf/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-r07-all-saints-abc-synthesis.pdf) · [Homily](../pdf/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-r07-all-saints-abc-homily.pdf) · [Read](../web/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-r07-all-saints-abc.html) | Planned | Planned |
 | PC-R08 | **Commemoration of All the Faithful Departed** | Unresolved | Unresolved | Unresolved |
 | PC-R09 | **Dedication of the Lateran Basilica** | Planned | Planned | Planned |
+
+### Solemnities never celebrated on a Sunday
+
+Fixed-date solemnities of the General Calendar, the same in every cycle (Years A, B, and C). When the date falls on a Sunday, the Sunday is kept and the solemnity is transferred.
+
+| ID | Celebration | ChatGPT | Claude | Gemini |
+| --- | --- | --- | --- | --- |
+| PC-G01 | **Saint Joseph, Spouse of the Blessed Virgin Mary** | Planned | Planned | Planned |
+| PC-G02 | **Annunciation of the Lord** | Planned | Planned | Planned |
+| PC-G03 | **Immaculate Conception of the Blessed Virgin Mary** | Planned | Planned | Planned |

@@ -40,7 +40,7 @@ Under a provider branch, a publishable leaf lives at:
 
 `src/<provider>/liturgy/roman-rite/postconciliar/<edition-locale>/propers/<calendar-family>/<full-publication-slug>/`
 
-Use `temporal` for `PC-S` and `PC-T` leaves and `general-calendar` for `PC-R` leaves. The stable registry controls the fixed source-owner paths, the `PC-T03` Easter Vigil alias, and reserved `PC-W` namespace. Each edition-locale owns a non-publishable `propers/registry/` directory containing:
+Use `temporal` for `PC-S` and `PC-T` leaves and `general-calendar` for `PC-R` and `PC-G` leaves. The stable registry controls the fixed source-owner paths, the `PC-T03` Easter Vigil alias, and reserved `PC-W` namespace. Each edition-locale owns a non-publishable `propers/registry/` directory containing:
 
 - an index naming the governing editions, territory, records, and currentness;
 - formula dispositions that adopt, qualify, or leave unresolved the stable registry targets; and

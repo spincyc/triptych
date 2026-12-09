@@ -471,6 +471,58 @@ class PostconciliarChronologyTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "different canonical shared owner"):
             chronology.dossier(document, root=self.root, provider="gpt")
 
+    SOLEMNITY = ("PC-G03-ABC", "pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc",
+                 "pc-g03-immaculate-conception-of-the-blessed-virgin-mary")
+
+    def test_solemnity_chronology_uses_only_general_calendar_edition_inputs(self):
+        document, leaf, owner = self.replacement_fixture(*self.SOLEMNITY)
+        with patch.object(chronology, "_calendar_document", side_effect=AssertionError("calendar import")):
+            found = chronology.dossier(document, root=self.root, provider="gpt")
+        self.assertEqual((found.calendar, found.mass), ("postconciliar", "PC-G03-ABC"))
+        self.assertEqual([element.key for element in found.elements], self.keys)
+        paths = dict(found.appointment_dependencies)
+        self.assertIn(owner.relative_to(self.root).as_posix(), paths)
+        self.assertIn((leaf / inputs.INPUT).relative_to(self.root).as_posix(), paths)
+        self.assertNotIn(self.owner.relative_to(self.root).as_posix(), paths)
+        self.assertFalse(any("/1962/" in name for name in paths))
+
+    def test_solemnity_wrong_formula_owner_and_disposition_refuse(self):
+        document, leaf, owner = self.replacement_fixture(*self.SOLEMNITY)
+        self.assertEqual(chronology.dossier(document, root=self.root, provider="gpt").mass, "PC-G03-ABC")
+        source = leaf / inputs.INPUT
+        original = source.read_text()
+        for before, after in (
+            ("PC-G03-ABC", "PC-G03-A"),
+            ("PC-G03-ABC", "PC-G04-ABC"),
+            ("PC-G03-ABC", "PC-R07-ABC"),
+            (owner.relative_to(self.root).as_posix(), self.owner.relative_to(self.root).as_posix()),
+        ):
+            with self.subTest(after=after):
+                source.write_text(original.replace(before, after))
+                with self.assertRaises(ValueError):
+                    chronology.dossier(document, root=self.root, provider="gpt")
+        source.write_text(original)
+        disposition = self.registry / "formula-dispositions.md"
+        adopted = disposition.read_text()
+        for content, message in (
+            (adopted.replace("Adopted synthetic", "Unresolved synthetic"),
+             "exact adopted edition registry disposition"),
+            (adopted.replace("`PC-G03-ABC`", "`PC-G03-A`"), "exact edition registry disposition"),
+            (adopted.replace("formularies/pc-g03-immaculate-conception-of-the-blessed-virgin-mary/",
+                             "formularies/pc-g02-annunciation-of-the-lord/"),
+             "different canonical shared owner"),
+            (adopted.replace("../general-calendar/", "../temporal/"), "different canonical shared owner"),
+        ):
+            with self.subTest(disposition=content):
+                disposition.write_text(content)
+                with self.assertRaisesRegex(ValueError, message):
+                    chronology.dossier(document, root=self.root, provider="gpt")
+        disposition.write_text(adopted)
+        temporal = document.replace("/general-calendar/", "/temporal/")
+        shutil.copytree(leaf, self.root / "src/gpt" / temporal)
+        with self.assertRaises(ValueError):
+            chronology.dossier(temporal, root=self.root, provider="gpt")
+
     def test_legacy_record_schema_and_projection_are_unchanged(self):
         # The production 1962 leaf now opts into an explicit comparison, so
         # isolate the no-comparison path this compatibility assertion owns.

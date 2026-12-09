@@ -25,7 +25,7 @@ INPUT = "research/chronology-inputs.toml"
 REGISTRY = "guidance/liturgy/postconciliar-propers-registry.md"
 DOCUMENT = re.compile(
     r"liturgy/roman-rite/postconciliar/([a-z0-9]+(?:-[a-z0-9]+)*)/"
-    r"propers/(temporal|general-calendar)/(pc-[sr][0-9]{2}-.+)"
+    r"propers/(temporal|general-calendar)/(pc-[srg][0-9]{2}-.+)"
 )
 
 
@@ -75,7 +75,7 @@ def _fields(record: dict, allowed: set[str], where: str) -> None:
 
 
 def registered_target(document: str, root: Path, formula: str | None = None) -> RegisteredTarget:
-    """Resolve only the stable PC-S temporal and PC-R replacement namespaces.
+    """Resolve only the stable PC-S temporal and PC-R and PC-G general-calendar namespaces.
 
     A matching slug is insufficient in the other calendar family. Edition
     adoption is a separate check: in particular the stable registry lists both
@@ -84,12 +84,12 @@ def registered_target(document: str, root: Path, formula: str | None = None) -> 
     match = DOCUMENT.fullmatch(document)
     if match is None or any(part in {"", ".", ".."} for part in document.split("/")):
         raise ValueError("postconciliar identity requires a registered PC-S temporal "
-                         "or PC-R general-calendar leaf")
+                         "or PC-R or PC-G general-calendar leaf")
     registry = _file(root, REGISTRY).read_text(encoding="utf-8")
-    stems = dict(re.findall(r"^\| (PC-[SR]\d\d) \| `(pc-[sr][^`]+)` \|", registry, re.M))
-    keys = set(re.findall(r"`(PC-[SR]\d\d-(?:ABC|[ABC])(?:-[A-Z0-9]+)*)`", registry))
+    stems = dict(re.findall(r"^\| (PC-[SRG]\d\d) \| `(pc-[srg][^`]+)` \|", registry, re.M))
+    keys = set(re.findall(r"`(PC-[SRG]\d\d-(?:ABC|[ABC])(?:-[A-Z0-9]+)*)`", registry))
     if formula is not None and (not isinstance(formula, str) or formula not in keys):
-        raise ValueError("appointment formula is not an exact registered PC-S or PC-R key")
+        raise ValueError("appointment formula is not an exact registered PC-S, PC-R or PC-G key")
     targets = []
     for key in ([formula] if formula is not None else sorted(keys)):
         parts = key.split("-")
@@ -116,7 +116,7 @@ def registered_target(document: str, root: Path, formula: str | None = None) -> 
 
 
 def replacement_disposition(root: Path, proper_root: Path, target: RegisteredTarget) -> None:
-    """Require one exact edition-adopted PC-R row and its stable source owner.
+    """Require one exact edition-adopted PC-R or PC-G row and its stable source owner.
 
     Read the named columns, so a key or slug mentioned in another target's
     qualifications cannot adopt it. The existing edition tables distinguish
@@ -153,10 +153,10 @@ def replacement_disposition(root: Path, proper_root: Path, target: RegisteredTar
     if (len(matches) != 1 or matches[0]["formula key"] != f"`{target.formula}`"
             or matches[0]["full publication slug"] != f"`{target.slug}`"
             or re.match(r"(?:Adopted|Published)\b", matches[0]["disposition"]) is None):
-        raise ValueError("replacement formula requires one exact adopted edition registry disposition")
+        raise ValueError("general-calendar formula requires one exact adopted edition registry disposition")
     links = re.findall(r"\[[^]]+\]\(([^)]+)\)", matches[0]["canonical owner"])
     if links != [f"../{target.owner}"]:
-        raise ValueError("replacement edition disposition names a different canonical shared owner")
+        raise ValueError("general-calendar edition disposition names a different canonical shared owner")
     if target.formula.startswith("PC-R08-"):
         # The stable registry offers alternatives, not a union of targets.
         # An edition must adopt one complete expansion before any leaf can

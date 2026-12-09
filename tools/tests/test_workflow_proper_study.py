@@ -26,6 +26,8 @@ SCRATCH.mkdir(parents=True, exist_ok=True)
 TLM = "liturgy/roman-rite/1962/propers/temporal/57-seventeenth-after-pentecost"
 PC = ("liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/"
       "propers/temporal/pc-s51-twenty-fifth-sunday-in-ordinary-time-year-a")
+PC_G = ("liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/"
+        "propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc")
 
 loader = importlib.machinery.SourceFileLoader("study_launcher", str(ROOT / "tools/tpt"))
 spec = importlib.util.spec_from_loader(loader.name, loader)
@@ -166,6 +168,23 @@ class RegistryTests(unittest.TestCase):
                                        ("gpt", PC.replace("en-us-2011", "en-gb-2011"))):
                 with self.subTest(provider=provider, document=document), self.assertRaises(ValueError):
                     study.scope(root, provider, document)
+
+    def test_general_calendar_solemnity_is_a_registered_postconciliar_identity(self):
+        self.assertEqual(study.identity(ROOT, PC_G), "library/novus-ordo-liturgy.md")
+        with tempfile.TemporaryDirectory(dir=SCRATCH) as directory:
+            root = Path(directory)
+            path = root / "guidance/liturgy"
+            path.mkdir(parents=True)
+            shutil.copy(ROOT / "guidance/liturgy/postconciliar-propers-registry.md", path)
+            (path / "propers-production-plan.md").write_text(
+                f"- Authorized 2026-12-09: provider `claude`, identity `{PC_G}`.\n")
+            (root / "src/claude" / PC_G.split("/propers/")[0] / "propers/registry").mkdir(parents=True)
+            self.assertEqual(study.scope(root, "claude", PC_G), "library/novus-ordo-liturgy.md")
+        for invalid in (PC_G.replace("/general-calendar/", "/temporal/"),
+                        PC_G.replace("-abc", "-year-a"), PC_G.replace("pc-g03", "pc-g04"),
+                        PC_G + "-vigil"):
+            with self.subTest(invalid=invalid), self.assertRaises(ValueError):
+                study.identity(ROOT, invalid)
 
 
 class ReferenceOnlyTests(unittest.TestCase):
@@ -575,6 +594,8 @@ class PostconciliarOwnerTests(unittest.TestCase):
              "temporal/shared/ordinary-time/weeks/25"),
             ("general-calendar", "pc-r07-all-saints-abc",
              "general-calendar/shared/formularies/pc-r07-all-saints"),
+            ("general-calendar", "pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc",
+             "general-calendar/shared/formularies/pc-g03-immaculate-conception-of-the-blessed-virgin-mary"),
         )
         for family, slug, owner in cases:
             with self.subTest(family=family):

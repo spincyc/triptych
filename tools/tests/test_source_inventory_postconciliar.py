@@ -165,6 +165,34 @@ class PostconciliarSourceInventoryTests(unittest.TestCase):
         self.assertIn({"id": "theology/sacraments", "relationship": "render-import"},
                       self.tool["_document_shape"](ritual, "gpt")[1])
 
+    def test_general_calendar_solemnity_leaves_receive_the_edition_owner_edge(self):
+        stem = "pc-g03-immaculate-conception-of-the-blessed-virgin-mary"
+        solemnity = f"{EDITION_ROOT}/general-calendar/{stem}-abc"
+        shared = f"{EDITION_ROOT}/general-calendar/shared/formularies/{stem}/propers/verified.md"
+        mode, edges, kind = self.tool["_document_shape"](solemnity, "claude")
+        self.assertEqual((mode, kind), ("mixed", "proper-instance"))
+        self.assertEqual(edges, [{"id": solemnity, "relationship": "local"},
+                                 {"id": OWNER, "relationship": "source-owner"}])
+        for document in (solemnity.replace("pc-g03", "pc-g3"), solemnity + "/nested",
+                         solemnity.replace("general-calendar/", "unknown-calendar/"),
+                         solemnity.replace("en-us-2011", "en-gb-2011")):
+            with self.subTest(document=document):
+                self.assertEqual(self.tool["_document_shape"](document, "claude"),
+                                 ("local", [{"id": document, "relationship": "local"}], "canonical"))
+        self.edition("claude")
+        self.write(f"src/claude/{solemnity}/main.tex", "Solemnity study.\n")
+        self.write(f"src/claude/{solemnity}/instance/manifest.md", "Instance audit.\n")
+        self.write(f"src/claude/{shared}", "Canonical solemnity formulary audit.\n")
+        self.run_tool("bootstrap", "inventories/claude.toml", "--provider", "claude",
+                      "--audited-on", "2026-12-09")
+        data = tomllib.loads((self.root / "inventories/claude.toml").read_text())
+        row = next(row for row in data["documents"] if row["id"] == solemnity)
+        self.assertEqual((row["source_mode"], row["publication_kind"], row["record_owners"]),
+                         ("mixed", "proper-instance", edges))
+        source = next(row for row in data["files"] if row["path"] == f"src/claude/{shared}")
+        self.assertEqual((source["owners"], source["kind"]), ([OWNER], "proper-verification"))
+        self.run_tool("check", "inventories/claude.toml")
+
 
 if __name__ == "__main__":
     unittest.main()

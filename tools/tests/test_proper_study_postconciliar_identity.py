@@ -131,5 +131,118 @@ class ReplacementIdentityTests(unittest.TestCase):
             self.disposition(document)
 
 
+SOLEMNITY_STEM = "pc-g03-immaculate-conception-of-the-blessed-virgin-mary"
+SOLEMNITY = f"{PREFIX}/general-calendar/{SOLEMNITY_STEM}-abc"
+
+
+class SolemnityIdentityTests(unittest.TestCase):
+    """PC-G solemnities file under general-calendar exactly as PC-R replacements do."""
+
+    def setUp(self):
+        scratch = ROOT / ".scratch/pc-r-workflow-support/identity-tests"
+        scratch.mkdir(parents=True, exist_ok=True)
+        temporary = tempfile.TemporaryDirectory(dir=scratch)
+        self.addCleanup(temporary.cleanup)
+        self.root = Path(temporary.name)
+        path = self.root / inputs.REGISTRY
+        path.parent.mkdir(parents=True)
+        shutil.copyfile(ROOT / inputs.REGISTRY, path)
+        self.proper_root = self.root / "src/claude" / PREFIX
+        self.registry = self.proper_root / "registry"
+        self.registry.mkdir(parents=True)
+        self.owner = (self.proper_root / "general-calendar/shared/formularies"
+                      / SOLEMNITY_STEM / "propers/verified.md")
+        self.owner.parent.mkdir(parents=True)
+        self.owner.write_text("Same-edition solemnity formulary audit.\n")
+        self.plan = self.root / "guidance/liturgy/propers-production-plan.md"
+        self.plan.write_text(f"- Authorized 2026-12-09: provider `claude`, identity `{SOLEMNITY}`.\n")
+        self.dispositions = self.registry / "formula-dispositions.md"
+        self.row = (f"| `PC-G03` | `PC-G03-ABC` | `{SOLEMNITY_STEM}-abc` | 689 | "
+                    f"[Owner](../general-calendar/shared/formularies/{SOLEMNITY_STEM}/propers/verified.md) | "
+                    "Adopted for the authorized study; edition limits remain in the owner. |\n")
+        self.header = ("| Parent | Formula key | Full publication slug | Lectionary | Canonical owner | Disposition |\n"
+                       "| --- | --- | --- | --- | --- | --- |\n")
+        self.dispositions.write_text(self.header + self.row)
+
+    def disposition(self, document=SOLEMNITY):
+        target = inputs.registered_target(document, self.root)
+        inputs.replacement_disposition(self.root, self.proper_root, target)
+
+    def test_solemnity_registry_controls_formula_slug_family_and_owner(self):
+        for stem, formula in (
+            ("pc-g01-saint-joseph-spouse-of-the-blessed-virgin-mary", "PC-G01-ABC"),
+            ("pc-g02-annunciation-of-the-lord", "PC-G02-ABC"),
+            (SOLEMNITY_STEM, "PC-G03-ABC"),
+        ):
+            document = f"{PREFIX}/general-calendar/{stem}-abc"
+            with self.subTest(formula=formula):
+                target = inputs.registered_target(document, self.root)
+                self.assertEqual(target, inputs.RegisteredTarget(
+                    formula, "general-calendar", f"{stem}-abc",
+                    f"general-calendar/shared/formularies/{stem}/propers/verified.md"))
+                self.assertEqual(inputs.registered_target(document, self.root, formula), target)
+                self.assertEqual(study.identity(self.root, document), "library/novus-ordo-liturgy.md")
+
+    def test_solemnity_wrong_family_cycle_form_and_unregistered_identity_refuse(self):
+        # The registered identity resolves, so each refusal below is specific.
+        self.assertEqual(study.identity(self.root, SOLEMNITY), "library/novus-ordo-liturgy.md")
+        for invalid in (
+            SOLEMNITY.replace("general-calendar", "temporal"),
+            SOLEMNITY.replace("general-calendar", "ritual"),
+            SOLEMNITY.replace("-abc", "-year-a"),
+            SOLEMNITY + "-vigil", SOLEMNITY + "-sunday", SOLEMNITY + "-monday",
+            SOLEMNITY.replace("pc-g03", "pc-g04"),
+            SOLEMNITY.replace("pc-g03", "pc-r03"),
+            SOLEMNITY.replace("pc-g03-immaculate-conception", "pc-g02-immaculate-conception"),
+            f"{PREFIX}/general-calendar/pc-g04-invented-solemnity-abc",
+            f"{PREFIX}/temporal/pc-g02-annunciation-of-the-lord-abc",
+        ):
+            with self.subTest(document=invalid), self.assertRaises(ValueError):
+                study.identity(self.root, invalid)
+        for formula in ("PC-G03-A", "PC-G03-ABC-VIGIL", "PC-G04-ABC", "PC-R07-ABC"):
+            with self.subTest(formula=formula), self.assertRaises(ValueError):
+                inputs.registered_target(SOLEMNITY, self.root, formula)
+
+    def test_solemnity_scope_bootstraps_authorized_identity_before_context_creates_owner(self):
+        self.dispositions.unlink()
+        self.owner.unlink()
+        self.assertEqual(study.scope(self.root, "claude", SOLEMNITY), "library/novus-ordo-liturgy.md")
+        for provider, document in (("gpt", SOLEMNITY),
+                                   ("claude", SOLEMNITY.replace("pc-g03-immaculate-conception-of-the-blessed-virgin-mary",
+                                                                "pc-g02-annunciation-of-the-lord")),
+                                   ("claude", SOLEMNITY.replace(EDITION, "another-edition"))):
+            with self.subTest(provider=provider, document=document), self.assertRaises(ValueError):
+                study.scope(self.root, provider, document)
+
+    def test_solemnity_chronology_adoption_requires_exact_edition_row_and_owner(self):
+        self.disposition()
+        for before, after in (
+            ("`PC-G03-ABC`", "`PC-G03-A`"),
+            (f"`{SOLEMNITY_STEM}-abc`", f"`{SOLEMNITY_STEM}-year-a`"),
+            ("Adopted for", "Unresolved for"),
+            ("../general-calendar/shared/", "../temporal/shared/"),
+            (f"formularies/{SOLEMNITY_STEM}/", "formularies/pc-g02-annunciation-of-the-lord/"),
+            ("../general-calendar/", "../../../../other-edition/propers/general-calendar/"),
+            ("../general-calendar/", "../general-calendar/./"),
+        ):
+            with self.subTest(after=after):
+                self.dispositions.write_text(self.header + self.row.replace(before, after))
+                with self.assertRaises(ValueError):
+                    self.disposition()
+        for content in ("PC-G03: unresolved; no edition adoption.\n", self.header + self.row + self.row):
+            with self.subTest(content=content):
+                self.dispositions.write_text(content)
+                with self.assertRaisesRegex(ValueError, "exact adopted edition registry disposition"):
+                    self.disposition()
+        self.dispositions.write_text(self.header + self.row.replace(
+            f"formularies/{SOLEMNITY_STEM}/", "formularies/pc-g02-annunciation-of-the-lord/"))
+        with self.assertRaisesRegex(ValueError, "different canonical shared owner"):
+            self.disposition()
+        self.dispositions.write_text(self.header + self.row)
+        self.owner.unlink()
+        with self.assertRaisesRegex(ValueError, "missing appointment dependency"):
+            self.disposition()
+
+
 if __name__ == "__main__":
     unittest.main()
