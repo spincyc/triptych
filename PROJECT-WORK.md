@@ -173,6 +173,32 @@ refresh refuses because GPT's `src/sources/inventories/publications-v1.toml`
 is stale on `main` for four GPT `source-bindings.toml` files (from
 `51f00a103b`), and that inventory is GPT's to refresh. It is not a deploy gate.
 
+## Claude Christmas seasonal handbooks, 1962 and postconciliar, 2026-12-09
+
+<!-- promised-deliverable: claude-christmas-handbooks-2026-12-09 -->
+
+**In progress.** On 2026-12-09 the maintainer asked for Claude seasonal
+handbooks for Christmas for the 1962 Roman Rite and the postconciliar Roman
+Rite, with sub-agents allowed. Two leaves:
+
+- `src/claude/liturgy/roman-rite/1962/seasons/christmas`: First Vespers of
+  the Nativity to the threshold of First Vespers of the Epiphany (5 January).
+  The Traditional Latin Mass catalog keeps Epiphany as its own volume.
+- `src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas`:
+  Evening Prayer I of the Nativity through the Baptism of the Lord, United
+  States calendar.
+
+The work is phased on the Claude Advent handbook's model: parallel research
+lanes by source family (1962 books, rubrics, history and law; postconciliar
+books, Lectionary, rights and law; Fathers through about 1300; later writers,
+prayers and hymns) register new witnesses in the shared library. A cold
+writer for each volume works from the plan and the research packs. A
+collation lane builds the source audit and bindings. Two independent cold
+reviews follow for each volume, then the fixes, the checks, the print
+inspection and the catalog installation. Work is on the workspace branch
+`feature/triptych/seasonal`. Nothing is pushed without the maintainer's
+authority.
+
 ## Yearly 12-month liturgical iCalendar (.ics) feeds, 2026-12-08
 
 <!-- promised-deliverable: calendar-ics-feeds-2026-12-08 -->
