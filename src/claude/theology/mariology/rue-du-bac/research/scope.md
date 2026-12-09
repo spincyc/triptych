@@ -112,6 +112,6 @@ about the state of Catherine's body beyond the acts read.
 
 ## Review state
 
-Seven cold reviews, each remediated (see `cold-review.md`). No
+Nine cold reviews, each remediated (see `cold-review.md`). No
 independent historical, canonical, liturgical or theological review
 has occurred; no ecclesiastical review or approval is claimed.

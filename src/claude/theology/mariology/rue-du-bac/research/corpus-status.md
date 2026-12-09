@@ -142,7 +142,7 @@ approved apparitions" claim is made; no registry is asserted.
   Missionis, Paris 1876, pp. 253-254, per AAS 39 p. 415 n. 2; not
   obtained), the ranks in the Vincentian proper calendars and the
   current Martyrology wording, the 1933 recognition of the remains.
-  Review: seven cold reviews, each remediated (`cold-review.md`); no
+  Review: nine cold reviews, each remediated (`cold-review.md`); no
   independent or ecclesiastical review.
 
 ## Acts (authority, act, date, language, locus, object, standing)
@@ -237,3 +237,13 @@ undecided; the publication's dossier gives them their own field.
   visionibus non semel dignata esset"); the 1842 decree graded as an
   act of the Vicariate of Rome, not of the Holy See; the review state
   updated to seven; no change of status.
+- 2026-12-09 — eighth cold-review remediation: wording repairs only;
+  the gaps in present rank, use and Martyrology wording stated in
+  place in the publication's table and dossier; no change of status.
+- 2026-12-09 — ninth cold-review remediation: the 1835 preface's
+  reading of the rays ("à pleines mains", "dispensatrice", every grace
+  "par les mains de Marie") and its rule that devotion to Mary is
+  referred to God added to section 80; the first printing dated from
+  the 1835 avis (August 1834) beside the 1842 avis (end of 1834); the
+  rights list completed; the review state updated to nine; no change
+  of status.

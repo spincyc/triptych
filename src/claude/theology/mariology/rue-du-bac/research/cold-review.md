@@ -964,3 +964,10 @@ neither restates nor contradicts the *Immaculate Conception* or *Lourdes*
 studies; the former's short account of the medal agrees with 30, 70 and 85.
 
 ## Remediation 9
+
+| ID | Disposition | What was done | Where |
+| --- | --- | --- | --- |
+| CR9-001 | Repaired | <ul><li>80: after the 1835 and 1836 "obtains", two sentences give the 1835 preface in its own words, with translation: Mary's favours poured out "à pleines mains, sous le symbole de rayons lumineux et vivifians"; God made Mary "the dispenser of the price of this redemption"; and no grace comes down "qu'elle ne passe par les mains de Marie", which the preface says Liguori called the common opinion. A short sentence adds that the 2025 note sets this image aside, and the note cites pp. vii, ix.</li><li>The paragraph on *Mater Populi Fidelis* now adds, after n. 45, the preface's own "first fundamental rule": devotion to Mary "must be referred to God, from whom she holds all that she is" (pp. ix-x).</li><li>Two follow-on wording changes keep the paragraphs clear: "The difference between Catherine's two sentences" and "The note finds that the title".</li><li>20: the fourth edition's narrative now "begins at p. 15 with 'Origin of the Medal'", after its notice to the reader and a preface on devotion to Mary.</li></ul> | sections/80-grace-and-medal.tex; sections/20-witnesses.tex; research/source-bindings.toml |
+| CR9-002 | Repaired | 20 now gives both witnesses. The 1835 avis says the *Notice* was first printed in August 1834 (5,000), then in October (10,000) and November (35,000), all exhausted. The 1842 avis dates the first publication to the end of 1834. The new note cites the 1835 edition, p. v, and the 1842 avis. | sections/20-witnesses.tex |
+| CR9-003 | Repaired | Both records now read nine cold reviews, each remediated, and the change log has entries for remediations 8 and 9. | research/scope.md; research/corpus-status.md |
+| CR9-004 | Repaired | "The French, Latin and English books and acts printed from 1835 to 1911 (…; The Raccolta of 1910; the Catholic Encyclopedia of 1911) are in the public domain." | sections/90-scope-status-qualifications.tex |
