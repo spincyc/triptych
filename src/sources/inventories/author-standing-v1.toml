@@ -1056,3 +1056,48 @@ standing = "saint"
 standing_basis = "The French bishops’ liturgical saints register identifies Saint Avit of Vienne and the Roman Martyrology commemoration. The national register gives 5 February and reports the 4 February celebration in the province of Lyon. Sources Chrétiennes identifies him as the Catholic bishop who defended Nicene teaching in Burgundian Gaul."
 basis_sources = ["https://nominis.cef.fr/contenus/saints/573/Saint-Avit-de-Vienne.html", "https://sourceschretiennes.org/collection/SC-444"]
 confession = "Catholic"
+
+# ---------------------------------------------------------------------------
+# A lane author `standing` reported, added 2026-12-09
+#
+# Alphonsus Liguori is named as a lane author by the Claude 1962 Twenty-first
+# Sunday after Pentecost manifest and in support by the Claude postconciliar
+# Fourth Sunday of Advent, Year B study; Hippolytus and Pius XI by the Claude
+# 1962 Christ the King manifest. The Catholic Encyclopedia articles and the Holy
+# See's Italian biography of Pius XI were fetched whole with curl on 2026-12-09
+# and read locally, each confirmed by its own title and, for the encyclopedia,
+# its citation line. The biography records no cause opened for Pius XI.
+# ---------------------------------------------------------------------------
+
+[[persons]]
+id = "alphonsus-liguori"
+namespaces = ["alphonsus-liguori"]
+name = "Alphonsus Liguori"
+names = ["Alphonsus Liguori", "Alphonsus Maria de Liguori", "Alphonsus de Liguori", "Saint Alphonsus Liguori", "St Alphonsus Liguori"]
+died = "1 August 1787"
+standing = "doctor"
+standing_basis = "Bishop and founder of the Redemptorists, 'Born at Marianella, near Naples, 27 September, 1696; died at Nocera de' Pagani, 1 August, 1787'; he 'was declared \"Venerable\", 4 May, 1796; was beatified in 1816, and canonized in 1839. In 1871, he was declared a Doctor of the Church' (Catholic Encyclopedia, 'St. Alphonsus Liguori', vol. 1, 1907). The Catholic Encyclopedia's 'Doctors of the Church' records the same act: 'Pius IX gave the honour to St. Hilary (1851) and to two more modern saints, St. Alphonsus Liguori (1871) and St. Francis de Sales (1877).'"
+basis_sources = ["https://www.newadvent.org/cathen/01334a.htm", "https://www.newadvent.org/cathen/05075a.htm"]
+confession = "Catholic"
+
+[[persons]]
+id = "hippolytus-of-rome"
+name = "Hippolytus of Rome"
+names = ["Hippolytus", "Hippolytus of Rome", "Saint Hippolytus", "St Hippolytus of Rome"]
+died = "about 236"
+standing = "saint"
+standing_basis = "'Martyr, presbyter and antipope; date of birth unknown; d. about 236.' The Chronography of 354 records 'under 13 August the feast of Hippolytus on the Via Tiburtina', and after his exile with Pontianus both 'were equally revered as martyrs by the Roman Church: certain proof that Hippolytus had made his peace with that Church before his death' (Catholic Encyclopedia, 'St. Hippolytus of Rome', vol. 7, 1910). A saint by the ancient cultus. Not a Father by this file's set: the Catholic Encyclopedia's 'Fathers of the Church' says the third-century priest-teachers, Hippolytus among them, 'are not yet called Fathers' and 'happen to be tinged with heresy'."
+basis_sources = ["https://www.newadvent.org/cathen/07360c.htm", "https://www.newadvent.org/cathen/06001a.htm"]
+confession = "Catholic"
+notes = "Antipope against Callistus and reconciled before his martyrdom. The 'Fathers of the Church' article says his theology 'makes the Word proceed from God by His Will', and that he 'taught the same division of the Son from the Father as traditional'; a study does not cite him for the procession of the Word."
+
+[[persons]]
+id = "pius-xi"
+namespaces = ["pius-xi"]
+name = "Pius XI"
+names = ["Pius XI", "Pope Pius XI", "Achille Ratti", "Pio XI"]
+died = "10 February 1939"
+standing = "ecclesiastical-writer"
+standing_basis = "Achille Ratti, born at Desio on 31 May 1857, elected Pope on 6 February 1922 as Pius XI, died on 10 February 1939 (the Holy See's biography, 'Pio XI (1857-1939)'). The biography records no beatification, decree of heroic virtue or cause, so none of the higher standings applies; his teaching as Pope is cited for what it is, not for a personal standing."
+basis_sources = ["https://www.vatican.va/content/pius-xi/it/biography/documents/hf_p-xi_bio_20070330_biography.html"]
+confession = "Catholic"
