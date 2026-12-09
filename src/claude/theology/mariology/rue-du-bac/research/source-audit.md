@@ -6,9 +6,12 @@ library text, or a fetched web page). "Read" means the passage was
 retrieved and read at the stated locus; "image" means the page image
 was viewed as well. No check is recorded here that did not occur.
 Negative results are bounded by the searches described and can be
-corrected by better evidence. All translations in the publication are
-the edition's own; the invocation's English is the received text of
-*The Raccolta* (1910).
+corrected by better evidence. Translations from French and Latin in
+the publication are the edition's own; the English of *Lumen
+gentium*, the CCC, the 2024 norms and *Mater Populi Fidelis* is the
+Holy See's; the *Catholic Encyclopedia* is quoted in its own English;
+the invocation's English is the received text of *The Raccolta*
+(1910).
 
 ## Repository library first
 
@@ -60,7 +63,7 @@ mandements.
 
 | Source and locus | Claim served | Limit |
 |---|---|---|
-| *Decreta authentica* vol. 3 (Rome, 1900), no. 3419, pp. 78-79 | 1877 dubia and answers, quoted in Latin | image of p. 79 |
+| *Decreta authentica* vol. 3 (Rome, 1900), no. 3419, p. 79 | 1877 dubia and answers, quoted in Latin | image of p. 79; p. 78 ends inside no. 3418 |
 | ASS 11 (1878), pp. 512-514 (tracked text) | Port-Louis version; "neque reprobatas vel damnatas"; attestation 11 Dec. 1878 | OCR text |
 | *Decreta authentica* vol. 3, no. 3810, pp. 253-254 | 1893 catalogue: "Manifestationis B. M. V. Immaculatae, a sacro numismate" among secondary feasts "pro aliquibus locis" | OCR and image |
 | ASS 28, pp. 442-443 | 1895 rite of blessing and imposition | OCR |
@@ -73,7 +76,7 @@ mandements.
 
 ## Doctrine and current law — read
 
-LG 60-62 (Holy See English); CCC 67, 970, 1667-1676, 2111 (Holy See
+LG 60, 62 (Holy See English); CCC 67, 969-970, 1667-1676, 2111 (Holy See
 English pages); *Mater Populi Fidelis* nn. 53-55, 67-69 (no mention of
 the medal, apparitions or Labouré in a literal search of the page
 text); DDF norms of 17 May 2024, nn. 11-13, 17-23, art. 27 (two fetches
@@ -181,3 +184,19 @@ OCR text layers.
 | CR3-007 | 1878, pp. 70, 43-44 | "Il y aura des victimes dans d'autres communautés"; "Il n'y aura pas besoin de corbillard pour mon enterrement. — Oh! par exemple ... — Mais comment fera-t-on? — On me mettra dans la chapelle de Reuilly." |
 | CR3-008 | DDF norms (2024), n. 13 | "Even when a Nihil obstat is granted for canonization processes, this does not imply a declaration of authenticity regarding any supernatural phenomena present in a person's life", with the decree on St Gemma Galgani. |
 | CR3-013 | 1878, p. 49 | Sister Dufès: "au son de la cloche de quatre heures du matin, je crus entendre résonner à mon oreille ces mots : « Le caveau est sous la chapelle de Reuilly. »" |
+
+## Fourth cold-review remediation checks (2026-12-09)
+
+Each repaired claim was read again at its witness on 2026-12-09, in the
+text layers.
+
+| Finding | Witness and locus | Result |
+|---|---|---|
+| CR4-001 | John Paul II, 31 May 1980, French (Holy See website, titled "Discours") | Opens "Je vous salue, Marie, pleine de grâce ... Amen.", then "O Marie, conçue sans péché, priez pour nous qui avons recours à vous.", then "Telle est la prière que tu as inspirée, ô Marie, à sainte Catherine Labouré, en ce lieu même". |
+| CR4-002 | *Catholic Encyclopedia*, "Miraculous Medal" (1911) | "On 23 July, 1894, Pope Leo XIII, after a careful examination of all the facts by the Sacred Congregation of Rites, instituted a feast". The article's only "approval" is Quélen's of 1832; it says the conversion "has received ecclesiastical sanction". |
+| CR4-003 | 1878, p. 77 | "figurent les grâces que l'on oublie de demander à Marie". |
+| CR4-004 | 1878, p. 40, note 1 | Four ways of error: "se tromper en comprenant mal ... être dupes des illusions du démon ... mêler, sans le vouloir, leurs propres idées ... rendre d'une manière inexacte". |
+| CR4-005 | 1878, declaration; p. 101; *Decreta* no. 3419 | "n'ont dans notre intention qu'une valeur purement historique"; "le mouvement qui portait les cœurs vers le culte de la Vierge Immaculée"; "iuxta traditionem quam ferunt" (rendered "the tradition they bear"). |
+| CR4-008 | 1878, pp. 97-98 | "une statue de l'Immaculée-Conception, selon le modèle montré à la sœur. La statue fut coulée en bronze sous ses yeux, et lui-même voulut mettre la main à l'opération"; at the first solemn octave in the diocese, 1839, "exposée à Notre-Dame, sur un trône entouré de fleurs, à la vénération des fidèles". |
+| CR4-009 | 1878, pp. 12, 68, 74; *Decreta* vol. 3, pp. 78-79 | "blanc, couleur de chair"; "l'intérieur de la chapelle tout illuminé"; "O Marie, conçue sans péché" (no circumflex); no. 3419 stands wholly on p. 79. |
+| CR4-011 | 1878, pp. 103, 109 | the 1838 request "d'ajouter à la préface Et te in Immaculata Conceptione"; the litany invocation "Regina sine labe concepta, ora pro nobis". |

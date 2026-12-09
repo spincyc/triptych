@@ -14,8 +14,9 @@ Provider: Anthropic Claude
   critical edition, or a survey of apparitions.
 - **Language:** English. French and Latin are quoted where wording is
   operative; translations from French and Latin are this edition's
-  own, and the English of *Lumen gentium*, the *Catechism*, the 2024
-  norms and *Mater Populi Fidelis* is the Holy See's, as the scope
+  own, the English of *Lumen gentium*, the *Catechism*, the 2024
+  norms and *Mater Populi Fidelis* is the Holy See's, and the
+  *Catholic Encyclopedia* is quoted in its own English, as the scope
   appendix says. The one prayer offered for use (the
   invocation) reproduces the received English of *The Raccolta*
   (1910), no. 249.
@@ -42,13 +43,20 @@ The archbishop of Paris permitted the medal (1832, orally), exhorted
 the faithful to wear it (1836), and opened an inquiry that ended
 without a sentence. Rome answered a general question in 1877
 (permitted, neither approved nor condemned, human faith), judged a
-conversion in 1842, granted a feast, a blessing and indulgences to
-particular communities and places (1847-1904), and in the cause of
-Catherine Labouré (1933-1948) spoke of the visions with qualifiers in
-the papal acts and without them in two decrees of the Congregation of
-Rites. The 1894 feast decree, which a secondary source says followed
-an examination of the facts, was not found; it is the one possible
-exception and is reported as unread. Current standing: legacy
+conversion in 1842, granted the Children of Mary their indulgences
+(1847), general indulgences for the invocation (1884) and for wearers
+of the blessed medal (1904), a feast for particular communities and
+places (1893-1894), and permitted a rite of blessing (1895). In the
+cause of Catherine Labouré (1933-1948) its acts tell the visions with
+qualifiers in the brief of 1933, the decree of 1946 and the homily of
+1947, and without them in the decree of 1933 and the Martyrology of
+1948. The 1894 feast decree, which the Catholic Encyclopedia says
+followed "a careful examination of all the facts", was not found; it
+is the one possible exception and is reported as unread. Current
+standing, as the dossier states it: no sentence on the supernatural
+character in any act read; images with rays permitted under the 1877
+answer; feast and rite as particular grant and permission; the
+Enchiridion's general grants in force; canonized 1947; legacy
 formulas kept; no DDF act; nothing relabelled under the 2024 norms.
 
 ## Included
@@ -67,8 +75,10 @@ formulas kept; no DDF act; nothing relabelled under the 2024 norms.
   1894 feast (via the Catholic Encyclopedia); 1895 blessing; 1904
   transfer rescript; the cause 1907-1948; 1967 and 1999 indulgence law;
   1980 papal prayer; the 2024 norms.
-- Doctrine: LG 60-62; CCC 67, 970, 1667-1676, 2111; Mater Populi
-  Fidelis nn. 53-55, 67-69; Ineffabilis Deus (absence of the medal).
+- Doctrine: LG 60, 62; CCC 67, 969-970, 1667-1676, 2111; Mater
+  Populi Fidelis nn. 53-55, 67-69; Ineffabilis Deus (absence of the
+  medal) and CIC can. 750 § 1; the 1933 decree's and Pius XII's 1947
+  language of outpouring, interpreted within the one mediation.
 - Catherine's life at Enghien and Reuilly, death, burial; the body
   only as far as the 1933 brief and the chapel's pages go.
 
@@ -100,6 +110,6 @@ about the state of Catherine's body beyond the acts read.
 
 ## Review state
 
-Drafted for cold review. No independent historical, canonical,
-liturgical or theological review has occurred; no ecclesiastical
-review or approval is claimed.
+Four cold reviews, each remediated (see `cold-review.md`). No
+independent historical, canonical, liturgical or theological review
+has occurred; no ecclesiastical review or approval is claimed.
