@@ -49,13 +49,13 @@ provider = "claude"
 run_id = "307e03ee211a6724"
 workflow = "proper-study"
 workflow_version = 21
-stage = "homily-review"
+stage = "web-review"
 iteration = 1
 disposition = "PASS"
-standing = 1
+standing = 0
 accepted_count = 0
 advisory_count = 3
-observation_count = 8
+observation_count = 5
 
 [[stages]]
 stage = "homily-review"
@@ -107,24 +107,15 @@ observation_count = 1
 
 [[stages]]
 stage = "web-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
+iteration = 1
+disposition = "PASS"
 run_id = "307e03ee211a6724"
 workflow = "proper-study"
 workflow_version = 21
-standing = 1
+standing = 0
 accepted_count = 0
 advisory_count = 1
-observation_count = 3
-
-[[findings]]
-stage = "web-review"
-id = "WEB-005"
-severity = "blocking"
-location = "build/web/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent.md lines 63/201/319, 65/199/259, 199/255-257, 205/349, 211/383, 213/385, 227/329, 231/271, 241/265; src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/10-each-element.tex lines 10-13, 15-25, 27-28, 44-46, 65-67, 73-75, 110-114, 126-128, 149-151; src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/05-appointed-texts.tex lines 33, 37-38; src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/20-rain-and-earth.tex lines 14-30, 33, 60-62, 79-84; src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/30-way-into-the-heart.tex lines 26, 60-63, 135-139; src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/40-judge-and-sight.tex lines 24-31, 36-39"
-problem = "Restatement recurs through the document. 'Each Text in Its Setting' quotes passages that the Appointed Texts or an interpretation quotes again, nearly word for word, and does not point back. (1) The Introit's omitted clause, 'I the Lord have created him', is said three times: 65 (05:37-38), 199 (10:23-25) and 259 (20:33). (2) Ps 18:2, 'The heavens shew forth the glory of God …', is given in the Douay block at 63 and quoted in full again at 201 (10:27-28) and 319 (30:26). (3) Jerome on Isa 45:8 appears twice, at 199 (10:15-23) and 255-257 (20:14-30): his two explanations, the same Latin 'ut pluant mundo justum sive justitiam' and the iustum/Septuagint contrast, which is almost the same sentence both times ('The Latin Bible has iustum, \"the just one,\" a person; the Septuagint, which Jerome gives in Latin beside it, has … \"justice\"'). (4) Guéranger, 'fears lest her sins might keep her Spouse from visiting her' (p. 247), verbatim at 205 (10:44-46) and 349 (30:135-139). (5) Chrysostom, 'it was possible for him to have committed certain sins, not however, knowing that they were sins' (XI.3), at 211 (10:65-67) and 383 (40:24-28). (6) Schuster, 'How fitting, therefore, it is that we should be slow to judge, not only our neighbour, but also ourselves!' (p. 353), at 213 (10:73-75) and 385 (40:36-39). (7) Gregory 20.2, John preached a remission he could not give, at 227 (10:110-114) and 329 (30:60-63). (8) Ambrose II.9, 'read nowhere, nowhere known before' and the greeting kept for her alone, at 231 (10:126-128) and 271 (20:79-84). (9) Jerome on bethula and alma, at 241 (10:149-151) and 265 (20:60-62). guidance/editorial.md 'Say it once', and its rule to give each major quotation one canonical home, apply here, as does propers-three-documents.md, 'Give each substantial argument one fullest home'. The study already does this right in places: 351, 'St Augustine's explanation of the verse, given with the Gradual above', points back instead of quoting again. These instances are new, not the ones STU-009 cleared in the first run (Chrysostom X.5, Augustine 18 [I].2)."
-required_result = "Quote each passage once and give each Father's argument one home. Elsewhere, point back in a clause, or use the passage to draw that section's own inference without quoting it again. Either the settings keep the setting and leave the argued reading to the interpretation, or the interpretation points back to the settings. Examples: (a) 30:135-139 becomes 'The Collect admits what lies across the road: quod nostra peccáta præpédiunt, \"that which is hindered by our sins.\" The sins it confesses are of the kinds Gregory finds in the verse: …'. Guéranger stays once, with the Collect at 10:44-46. (b) 40:36-39 becomes 'Schuster's counsel, given with the Epistle above, to be slow to judge even ourselves rests on this: \"We are in reality that which we are before God, and nothing more\" (The Sacramentary, vol. 1, p. 353).' (c) 10:15-25 becomes 'St Jerome knew two explanations of the verse, one tied to Cyrus's release of the captives and one a prophecy of the Lord's coming (Commentarii in Isaiam XIII, on 45:8).' The Latin, the iustum/justice contrast and the omitted-clause sentence are left to 05 and 20, which already carry them. (d) 10:65-67 becomes 'His conscience reproaches him with nothing, yet that does not justify him.' Chrysostom's reason stays in the third interpretation, which draws its inference from it. (e) 10:126-128 becomes 'Ambrose notes that Mary wondered at a greeting never given before (Expositio Evangelii secundum Lucam II.9).' The quotation stays in the first interpretation. Treat 10:27-28, 10:110-114 and 10:149-151 the same way. Afterwards, read every sentence of 10, 20, 30 and 40 against the others for any remaining repeated quotation. Keep every citation's attribution as it is, and refresh the production-review counts."
-repair_target = "study"
+observation_count = 0
 
 [[advisories]]
 stage = "study-review"
@@ -147,7 +138,7 @@ stage = "web-review"
 id = "WEB-006"
 severity = "advisory"
 location = "build/web/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent.md line 478 (twice); src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/generated/scriptural-date-location.tex line 21; src/sources/works/catholic-encyclopedia/volume-4/editions/new-york-1908/passages/corbett-david-usual-chronology.toml line 7 (locus); scripts/_proper_chronology_page.py source_label"
-problem = "In the generated evidence notes, the Catholic Encyclopedia article is printed with two closing quotation marks, ’David, King,’, in web and print alike. The shared passage record gives the locus with straight apostrophes, \"article 'David, King,' printed p. 642\". source_label passes it into TeX unchanged, and TeX sets a straight apostrophe as a closing quote. This is an isolated notation slip in generated text. The leaf's authors cannot repair it, because the generator is in scripts/ and the record is a shared source record whose edit moves other providers' pins."
+problem = "Unchanged since iteration 0. In the generated evidence notes the Catholic Encyclopedia article is printed with two closing quotation marks, ’David, King,’, in web and print alike. The shared passage record gives the locus with straight apostrophes, \"article 'David, King,' printed p. 642\"; source_label passes it into TeX unchanged, and TeX sets a straight apostrophe as a closing quote. It is an isolated notation slip in generated text, and the leaf's authors cannot repair it: the generator is in scripts/ and the record is a shared source record whose edit moves other providers' pins."
 required_result = "The article title prints with an opening and a closing mark, ‘David, King,’ or “David, King,”, in both editions. Either the generator converts quotation marks in a locus to TeX quotes, or the shared record's locus is rewritten. The driver decides which, with the authority each needs."
 
 [[observations]]
@@ -174,18 +165,3 @@ note = "The pointers' removal leaves the Introit setting's Jerome sentence as a 
 stage = "synthesis-review"
 location = "sections/concise/04-themes.tex lines 32, 34, 56; sections/concise/10-commentary.tex lines 23, 129, 193"
 note = "The page-1 map gives psalms in Vulgate numbering with the Hebrew in parentheses (01-inventory.tex lines 10, 19, 42-43), but the body cites Psalm 18, Psalm 79, Psalm 144 and Ps 84:12 by Vulgate number alone. That is consistent with the Douay-Rheims the guide quotes, so it is not a defect here. Whether the page-1 convention should extend to citations in the prose is a house-form question no current criterion settles."
-
-[[observations]]
-stage = "web-review"
-location = "build/web/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent.md line 11; src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/publication.toml line 21 (occasion-line); src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/main.tex line 15"
-note = "The print occasion line's \\\\ becomes a hard <br> on the web. At 1280 px 'the heart,' then stands alone on its own line, and at 500 px the subtitle breaks mid-sentence. Claude's 01 and 02 leaves use the same form, and the converter carries the break, so this is house or converter behaviour, not a defect of this leaf. A web-only fix would be a tools/ change, outside this run's write scope."
-
-[[observations]]
-stage = "web-review"
-location = "build/web/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent.md lines 28-39 (map table) at 500 px"
-note = "At 500 px the 'What it says' column of the map table lies behind a sideways scroll, because the shared reader CSS gives table cells minimum widths on narrow screens ('Intrinsically wide tables scroll at every viewport'). This is site design, not this conversion. The date table reflows into two-cell rows, as designed."
-
-[[observations]]
-stage = "web-review"
-location = "build/web/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent.md date table and evidence notes (generated)"
-note = "The generated date page puts the era both ways: 'B.C. 740–701' and 'B.C. 735–732', but 'c. 1055–1015 B.C.' and 'Before c. 165 B.C.'. It comes from the chronology corpus and generator, and no stage of this run owns it."
