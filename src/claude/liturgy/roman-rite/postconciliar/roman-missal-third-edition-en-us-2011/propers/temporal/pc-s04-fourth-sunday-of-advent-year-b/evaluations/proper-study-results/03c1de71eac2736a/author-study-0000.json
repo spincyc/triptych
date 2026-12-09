@@ -1,0 +1,52 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/main.tex",
+  "changed_files": [
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/00-opening.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/05-appointed-texts.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/10-texts-in-setting.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/20-house-for-ever.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/30-mystery-made-known.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/40-dew-and-the-opened-earth.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/50-comparison.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/90-apparatus.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/proper-components.toml",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/generation-metadata.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/production-review.md"
+  ],
+  "checks": [
+    "tools/tpt document-types refresh --check: current",
+    "scripts/_proper_study.py check --phase content --edition research --require-presentation --require-format --require-authority --require-orientation --require-orientation-v4 --mode source: pass",
+    "tools/tpt check-content-preflight --edition research: references-used (36 entries), identifiers-resolve, bindings-valid, restricted-not-reproduced, relation-coverage, unquoted-not-quoted, structural-meta-labels, house-voice, section-references, chronology-record-current, chronology-annotations-current, chronology-claims-supported, provenance-matches-run (run 03c1de71eac2736a, v21): all pass",
+    "tools/check-generation-metadata --document: pass; tools/check-proper-components --phase content --edition research: pass",
+    "tools/tpt web-edition probe at build/tpt-runs/03c1de71eac2736a/artifacts/author-study-0000/web-probe: converted, twelve proper-<key> anchors",
+    "No print proof was requested or made."
+  ],
+  "disposition": "PASS",
+  "extent": "About 11,650 words of exposition (opening, setting, interpretations, comparison), about 8,760 in the three interpretations; the published leaf has about 10,500 and 7,610 by the same count. The first run's print compile was 28 pages.",
+  "handoff_items": [
+    "STU-014: Prayer after Communion note now says the prayer ends with 'who lives and reigns', said of the Son, whose birth its last words name (05-appointed-texts).",
+    "STU-015: lane 3 anagogical sense credits Irenaeus only with III.21.6 ('He who descended was the same also who ascended'); checked in the bound ANF text.",
+    "HOM-006: References give The City of God XVII.8-10 as trans. George Wilson, in the edition of Marcus Dods (Edinburgh, 1871).",
+    "STU-016: Ordo no. 93 reported as 'especially from Isaiah'; 'This year's first reading is from Second Samuel.'",
+    "STU-013: 05 note explains sustinuit (awaited / carried) with Is 25:9, Ps 26:14, 32:20 and Is 1:14, checked in the tracked Clementine and Douay-Rheims; map and lane 1 say 'awaited'; lane 3 gives 'awaited' and adds that the verb can also mean she carried him.",
+    "Study-review observation on Eusebius: scholium 033-2 is now reported in lane 1 and listed in References; the manifest's lane comment is corrected.",
+    "RES-012 (research, carried into prose): lane 2 moral sense rests on Chrysostom, Chrysologus 141/143 and Bede Hom. I.1, who apply it to hearers; Ambrose and Bernard only for what they say of Mary.",
+    "RES-016 research limit 'Paul's doxology': authorship and placement stated once in 05; 'Paul's doxology' removed from the study's own voice in 00, 10, 30 and 50.",
+    "RES-017 (advisory): Bernard 2.11 'exhibuit ipsam' now 'showed the Virgin herself'; no study prose credits Bernard with Mary's having read Isaiah, and Rupert's 'in terra cordis nostri' stays with the clouds clause.",
+    "SYN-008, HOM-010 and HOM-011 belong to the concise study and homily stages; not touched."
+  ],
+  "iteration": 0,
+  "provenance": {
+    "harness": "Claude Code harness subagent",
+    "model": "claude-opus-5-5",
+    "provider": "claude"
+  },
+  "sources_read": "Chrysologus Sermons 141-143 (tracked PL 52 OCR), Bede Hom. I.1 (tracked PL 94 OCR), Augustine Quaestiones evangeliorum II.1 (tracked PL 35 transcription), scholium 033-2 (tracked Houghton English), Irenaeus III.21.6 (tracked ANF), Clementine and Douay-Rheims for the sustinere verses; Athanasius PG 27 OCR re-fetched from the registered remote artifact, SHA-256 969a381f6a2f8264066d00988532dbd6bfe4227999fc60a3a8c9d8f5a65f4269 matched, read at OCR lines 29747-29800 and 30183-30190, kept in scratch only.",
+  "stage": "author-study",
+  "summary": "Revised the published expansive study from the research revised and reviewed in this run. The handoff's study-owned items are cleared: STU-013 (sustinuit given as awaited, with carried as the second sense and the Vulgate usage), STU-014, STU-015, STU-016, HOM-006, and the scope appendix's uncited Eusebius scholium. The Romans doxology's uncertain placement and authorship are now stated, and the doxology is read as Paul's only with Chrysostom and Aquinas. New checked witnesses are developed where the arguments use them: Athanasius on Psalm 88 and Bede's homily in the first interpretation; Chrysologus, Sermons 141-143, on why Mary's question drew no rebuke and what sifting he forbids, Bede's homily and Augustine on Zechariah's silence in the second; Chrysologus's fleece in the third. The second interpretation's moral sense now rests on Fathers who apply it to their hearers. Every study-preflight check passes in source mode and the web probe converts with all twelve anchors. Work by claude-opus-5-5, provider claude, in a Claude Code harness subagent.",
+  "upstream_notes": [
+    "Shared owner record needing its owner: shared/formularies/pc-s04-fourth-sunday-of-advent/propers/verified.md still summarises Preface II with 'bore' only; the study now gives 'awaited' first. Not edited (not this stage's owner).",
+    "RES-018 (advisory, research) is untouched: the Peter of Celle and Honorius sermons are not used by the study.",
+    "No research evidence record, tool, script, workflow or shared calendar record was changed."
+  ]
+}

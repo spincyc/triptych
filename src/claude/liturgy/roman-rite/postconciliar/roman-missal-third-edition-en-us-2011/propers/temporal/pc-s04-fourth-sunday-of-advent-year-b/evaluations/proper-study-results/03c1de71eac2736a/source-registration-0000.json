@@ -1,0 +1,162 @@
+{
+  "admitted_passage_ids": [],
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/source-dispositions.toml",
+  "checks": [
+    "python3 scripts/_proper_study.py binding-digests --provider claude --document <leaf>: 124 bindings",
+    "python3 scripts/_proper_study.py source-dispositions --mode source --provider claude --document <leaf>: pass",
+    "python3 scripts/_proper_study.py check --phase research --mode source --require-source-dispositions: pass",
+    "tools/tpt source-library validate: valid",
+    "tools/tpt commentary-work-index containment: valid (319 containers)",
+    "tools/tpt source-reader structure --strict: wrote .scratch/browser-data-work/structure/sources (50,639 files)",
+    "tools/tpt source-reader structure --strict --check: current",
+    "make check-sources: FAILS at check-publication-inventories: src/sources/inventories/claude-publications-v1.toml has stale sha256 for 10 files of this leaf (generated/scriptural-date-location.tex, proper-components.toml, research/chronology-annotations.tex, chronology-table.tex, context.md, interpretations.md, review-dependencies.toml, scope.md, source-bindings.toml, source-dispositions.toml); several of these were already stale at the seed commit. The inventory was not refreshed here (the first run's registration did not refresh it either; installation did). The known Gemini inventory failure would follow it.",
+    "remaining check-sources members run separately with make -k (check-source-containment, check-commentator-inventories, check-commentary-corpus, check-catena-accounting, check-proper-chronology-current, check-generated-documents-current): all pass (make -k exit 0)",
+    "source-family-migration check: FAILS: 'pinned canonical_catalog_snapshot is stale' in src/sources/inventories/source-family-migration-v1.toml, expected once new source records enter the catalog; not refreshed or accepted here (accepting the canonical catalog is a review act; the first run's registration also left it to a later reconcile commit)",
+    "chronology loader: loads"
+  ],
+  "deferred": [
+    {
+      "binding": 110,
+      "extent": "Luke 1:26-38",
+      "id": "chrysologus-sermones-140-144",
+      "missing_criteria": [
+        "verified-transcription",
+        "natural-excerpt-boundary",
+        "passage-record"
+      ]
+    },
+    {
+      "binding": 111,
+      "extent": "Ps 88:1-5; 88:27",
+      "id": "athanasius-psalm-88",
+      "missing_criteria": [
+        "tracked-text-controller",
+        "verified-transcription",
+        "passage-record"
+      ]
+    },
+    {
+      "binding": 112,
+      "extent": "Luke 1:13-20",
+      "id": "augustine-quaestiones-evangeliorum-ii-1",
+      "missing_criteria": [
+        "passage-record"
+      ]
+    },
+    {
+      "binding": 113,
+      "extent": "unresolved",
+      "id": "sicard-mitrale-v-3",
+      "missing_criteria": [
+        "scripture-extent",
+        "canonical-scripture-edge",
+        "verified-transcription",
+        "passage-record"
+      ]
+    },
+    {
+      "binding": 113,
+      "extent": "unresolved",
+      "id": "sicard-mitrale-v-1-v-4",
+      "missing_criteria": [
+        "scripture-extent",
+        "canonical-scripture-edge",
+        "verified-transcription",
+        "passage-record"
+      ]
+    },
+    {
+      "binding": 114,
+      "extent": "unresolved",
+      "id": "amalarius-liber-officialis-iv-30",
+      "missing_criteria": [
+        "scripture-extent",
+        "canonical-scripture-edge",
+        "verified-transcription",
+        "passage-record"
+      ]
+    },
+    {
+      "binding": 117,
+      "extent": "Isa 45:8",
+      "id": "alphonsus-novena-of-christmas-iii",
+      "missing_criteria": [
+        "author-standing",
+        "verified-transcription",
+        "natural-excerpt-boundary",
+        "passage-record"
+      ]
+    },
+    {
+      "binding": 123,
+      "extent": "Luke 1:26-38",
+      "id": "bede-homiliae-i-1-annunciation",
+      "missing_criteria": [
+        "verified-transcription",
+        "passage-record"
+      ]
+    }
+  ],
+  "disposition": "PASS",
+  "done_by": "Claude Code harness subagent, model claude-opus-5-5, provider claude",
+  "files_changed": [
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/source-bindings.toml (binding 103 context; bindings 123-124 added; header comments)",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/source-dispositions.toml (re-pins, new rows 110-124, header provenance and criteria legend)",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/scope.md (Bede holding statements; section 5 status; section 11 outcome)",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/review-dependencies.toml (comment only)",
+    "src/sources/inventories/source-containment-v1.toml (appended PL 94 container, partial)",
+    "src/sources/works/bede/homiliae-evangelii/editions/1862-migne-pl-94/ (new edition, artifact and payload)",
+    "src/sources/works/catholic-church/de-benedictionibus/editions/2026-12-08-catholic-culture-1989-us-transcription/ (new edition and artifact, metadata only)"
+  ],
+  "iteration": 0,
+  "not_commentary_rows_added": [
+    "honorius-pl-172-rorate-negative (115)",
+    "beleth-pl-202-rorate-negative (116)",
+    "vulgate-isaias-sustinere (119)",
+    "vulgate-psalms-sustinere (120)",
+    "douay-isaias-sustinere (121)",
+    "douay-psalms-sustinere (122)",
+    "book-of-blessings-advent-wreath-2026-12-08 (124)"
+  ],
+  "notes": [
+    "Advent-wreath state of 2026-12-08: its bytes were not handed to this stage and cannot be refetched (the page differs per request: three fetches at 19:05Z gave 58,161, 58,156 and 58,175 bytes, read at nos. 1509-1540, hashed and deleted). It is registered with context resolution's hash and size, stated as theirs; this stage did not recompute them. If the driver judges that insufficient, the alternative is to drop binding 124 and its records; the 2026-12-07 state remains the leaf's evidence.",
+    "English for Bede's homily: the library holds English only for homily I.4 (restricted). An Internet Archive search on 2026-12-08 returned nothing and one query timed out; no public-domain English of Hom. I.1 was identified or acquired. Recorded in scope.md section 11.",
+    "No passage admitted and no fragment-loci edge added: all new commentary is uncorrected or remote OCR without a checked transcription.",
+    "Shared records needing an owner: author-standing-v1.toml has no row for Alphonsus Liguori (support only) or Peter of Celle (not used); the shared owner's verified.md renders Preface II's sustinuit as 'bore' only, while the study gives 'awaited' first.",
+    "The Claude publication inventory (claude-publications-v1.toml) needs a refresh once the leaf's revision settles, normally at installation.",
+    "No tools/, scripts/, workflows/ or src/sources/calendars/ file was edited. No state-changing git command was run. Restricted downloads were deleted after reading and hashing."
+  ],
+  "registered_sources": [
+    "edition.bede.homiliae-evangelii.1862-migne-pl-94",
+    "artifact.bede.homiliae-evangelii.1862-migne-pl-94.ia-djvu-ocr-518df376 (tracked, public domain, 3,881,238 bytes, SHA-256 518df376c05c189fe5f4a21aefb580a3567d1f9e677f4cae4b92b1d65d101246; re-hashed here and matched to the Internet Archive's size, SHA-1 and MD5; title pages print 1862, not the item metadata's 1844)",
+    "edition.catholic-church.de-benedictionibus.2026-12-08-catholic-culture-1989-us-transcription",
+    "artifact.catholic-church.de-benedictionibus.2026-12-08-catholic-culture-1989-us-transcription.advent-wreath-html-f6567b09 (restricted; SHA-256 f6567b09... and 58,170 bytes are context resolution's measurement, stated as theirs)"
+  ],
+  "rejected": [
+    {
+      "binding": 118,
+      "extent": "Isa 45:8",
+      "id": "pseudo-maximus-pl-57-appendix-sermo-4",
+      "missing_criteria": [
+        "attribution",
+        "verified-transcription",
+        "passage-record"
+      ]
+    }
+  ],
+  "repinned_rows": [
+    "gueranger-advent-ember-wednesday-and-sunday (32)",
+    "rupert-de-divinis-officiis-iii-6 (34, reason now states terra cordis nostri)",
+    "augustine-civ-17-10-11 and augustine-civ-17-12 (38)",
+    "bernard-missus-est-4-8 (49, reason: addressed to Mary; Exspectamus et nos)",
+    "aquinas-super-romanos-16-25-27 (54, locus c. 16 l. 2)",
+    "lapide-romans-16-25-27 (55)",
+    "jerome-isaiah-7-14 (56, vocabis then vocabit)",
+    "aquinas-in-isaiam-7 and aquinas-in-isaiam-45-8 (58, Reading 3 only)",
+    "ambrose-in-lucam-2-1-13 (67)",
+    "bede-in-lucam-1-27, -1-32-34, -1-35 (70)",
+    "athanasius-psalms-lead (103)"
+  ],
+  "stage": "source-registration",
+  "summary": "Registered Bede's homilies in Migne PL 94 (new 1862 edition of work.bede.homiliae-evangelii, tracked public-domain OCR, containment entry) and the Advent-wreath state of 2026-12-08 (restricted, hash from context resolution's receipt), bound both (bindings 123-124), re-pinned the 15 disposition rows whose bindings changed after rereading the changed uses, wrote rows for bindings 110-124, and reconciled scope.md; the dispositions handoff check, the research check with required dispositions, source-library validate and the strict source projection pass, while make check-sources fails on two ledgers this stage did not refresh: the Claude publication inventory's stale hashes for this in-progress leaf and the source-family ledger's canonical-catalog pin, which the new records move."
+}

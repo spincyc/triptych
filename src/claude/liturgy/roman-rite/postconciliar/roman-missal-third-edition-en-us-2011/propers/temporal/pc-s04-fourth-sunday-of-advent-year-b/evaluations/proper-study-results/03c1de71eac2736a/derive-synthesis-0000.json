@@ -1,0 +1,57 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/synthesis.tex",
+  "changed_files": [
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/concise/01-inventory.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/concise/02-overview.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/concise/04-themes.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/concise/10-commentary.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/concise/90-apparatus.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/generation-metadata.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/production-review.md"
+  ],
+  "checks": [
+    {
+      "command": "tools/tpt document-types refresh --leaf claude/<leaf> --check",
+      "result": "pass (current)"
+    },
+    {
+      "command": "scripts/_proper_study.py --provider claude check --mode source --phase content --edition synthesis --require-presentation --require-format --require-authority --require-orientation --require-orientation-v4 --date 2026-12-20",
+      "result": "pass"
+    },
+    {
+      "command": "tools/tpt check-content-preflight --provider claude --document <leaf> --edition synthesis (all checks)",
+      "result": "pass (references-used: 20 entries and 3 loci, all used)"
+    },
+    {
+      "command": "tools/tpt check-content-preflight ... --check provenance-matches-run (proper-study v21, run 03c1de71eac2736a, digest e49c29fd..., seed ccfabe4f...)",
+      "result": "pass"
+    },
+    {
+      "command": "tools/tpt check-proper-components --phase content --edition synthesis, also with --aux on the proof's auxiliary file; --list-synthesis includes the leaf",
+      "result": "pass"
+    },
+    {
+      "command": "tools/tpt check-generation-metadata",
+      "result": "pass"
+    },
+    {
+      "command": "tools/print-document build --edition synthesis (author proof in scratch)",
+      "result": "12 pages; no overfull/underfull boxes; no undefined references; zref concise markers inventory/overview/senses p1, chronology p2, themes p3-4, commentary start p5"
+    }
+  ],
+  "disposition": "PASS",
+  "iteration": 0,
+  "provenance": {
+    "harness": "Claude Code harness subagent",
+    "model": "claude-opus-5-5",
+    "provider": "claude"
+  },
+  "stage": "derive-synthesis",
+  "summary": "Concise study revised from the accepted revised expansive study. The Romans doxology is no longer Paul's in the concise study's own voice; the themes pages state its uncertain placement, and it is read as Paul's only with Chrysostom and Aquinas. Preface II is rendered from its Latin (sustinuit = awaited, ineffabili amore = with inexpressible love, keeping watch in prayer and rejoicing as they praise him), so STU-017's English clauses are not carried. For SYN-008, Ps 88:39 quotes only the Douay-Rheims verb ('thou hast been angry with'), and 'thy anointed' no longer appears. New witnesses are interleaved in the three interpretations: Athanasius on Ps 88; Augustine, Quaestiones evangeliorum II.1, said of Zechariah, not of the doxology; Chrysologus, Sermons 141-143, on Mary's question, not sifting, and believing the word; Bede's homily on the Annunciation, cited by title, with Migne numbering only in References (STU-019). Chrysologus on the fleece is left out (STU-020). No last-homily-on-Romans claim appears (STU-018). The four-senses table, scope note and References were updated. The proof is 12 pages: inventory and overview p1, dates p2, themes p3-4, commentary from p5, table p11, colophon p12. Substantive words: about 7,120, plus about 960 of apparatus.",
+  "unchanged_notes": "publication.toml already declared [document.synthesis]. document-types refresh reports synthesis.tex and the generated page 2 current, with no regeneration diff. No study section, research evidence record, component manifest or shared record was edited.",
+  "upstream_notes": [
+    "Shared formulary record src/claude/.../temporal/shared/formularies/pc-s04-fourth-sunday-of-advent/propers/verified.md (line 36) still quotes the approved English Preface II clause named in STU-017 and summarises sustinuit as 'bore'. This worker did not edit it because it is outside this worker's scope.",
+    "The expansive study's own sections still carry the STU-017 to STU-019 advisory wording, as accepted. They were reported, not edited.",
+    "make check-publication-inventories was not run or repaired, as instructed."
+  ]
+}

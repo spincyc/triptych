@@ -1,0 +1,58 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/web-edition.toml",
+  "changed_files": [
+    "release/browser-products.json",
+    "release/public-alpha.json",
+    "release/rights/public-alpha-2026-07-15.md",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/production-review.md",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/web-edition.toml",
+    "src/sources/inventories/claude-publications-v1.toml"
+  ],
+  "confirmed_unchanged": [
+    "release/publications/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b.json",
+    "release/publications/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b-synthesis.json",
+    "release/publications/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b-homily.json",
+    "library/novus-ordo-liturgy.md",
+    "src/sources/inventories/claude-classification-review-v1.toml"
+  ],
+  "disposition": "PASS",
+  "driver_notes": [
+    "After committing, run tools/corpus-index refresh --readers: make check-corpus-index reports a stale corpus index. It was not run here.",
+    "tools/tpt source-family-migration check fails only on the stale pinned canonical_catalog_snapshot of the shared ledger; this stage did not refresh it.",
+    "make check-publication-inventories fails only on the Gemini inventory (missing Gemini altar-server guides), inherited from origin/main; not repaired here.",
+    "The release records, the catalog and the Claude classification review needed no change and were left byte-identical.",
+    "browser-products record and check ran to completion; no background job is left running."
+  ],
+  "gate_commands": {
+    "make check-corpus-index": "fail: stale corpus index; needs tools/corpus-index refresh --readers after commit (not run)",
+    "make check-publication-inventories": "fail, inherited: only the Gemini inventory fails (Gemini altar-server guides missing); Claude (81 publications, 3,402 files) and GPT (167) inventories valid when checked individually",
+    "make check-release-bindings": "pass (exact: 0 stale bindings)",
+    "make check-web-editions": "pass",
+    "python3 scripts/_proper_study.py check --provider claude --document liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b --date 2026-12-20 --phase publication --require-presentation --require-format --require-authority --require-orientation --require-orientation-v4 --mode source": "pass",
+    "python3 tools/tpt web-edition check --leaf claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b": "pass (3 readers)",
+    "tools/browser-products check": "pass (13 products, 90,347 files)",
+    "tools/tpt document-library check --provider claude --document liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b && tools/tpt document-library structure --check": "pass (document catalogue current)",
+    "tools/tpt public-alpha check --provider claude --document liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b": "pass (443 publications)",
+    "tools/tpt source-family-migration check": "fail, only the stale pinned canonical_catalog_snapshot after this run's new source records; ledger not refreshed here"
+  },
+  "iteration": 0,
+  "release_binding_refreshes": [
+    {
+      "command": "make refresh-release-bindings ONLY=\"<the 26 stale paths>\"",
+      "paths": "release/browser-products.json; src/sources/inventories/source-containment-v1.toml (changed by 7c4968b624); 24 files of this leaf (generation-metadata.tex, proper-components.toml, research/context.md, interpretations.md, review-dependencies.toml, scope.md, source-bindings.toml, source-dispositions.toml, the 11 study sections, the 5 concise sections, the 2 homily sections, web-edition.toml)",
+      "result": "28 changes: 26 re-recorded plus the rights table and rights_record_sha256."
+    },
+    {
+      "command": "make refresh-release-bindings ADOPT=1 ONLY=\"<the 4 unrecorded paths>\"",
+      "paths": [
+        "src/sources/works/bede/homiliae-evangelii/editions/1862-migne-pl-94/artifacts/ia-djvu-ocr-518df376/artifact.toml",
+        "src/sources/works/bede/homiliae-evangelii/editions/1862-migne-pl-94/edition.toml",
+        "src/sources/works/catholic-church/de-benedictionibus/editions/2026-12-08-catholic-culture-1989-us-transcription/artifacts/advent-wreath-html-f6567b09/artifact.toml",
+        "src/sources/works/catholic-church/de-benedictionibus/editions/2026-12-08-catholic-culture-1989-us-transcription/edition.toml"
+      ],
+      "result": "6 changes: 4 adopted (all from 7c4968b624), 0 retired, plus the rights table and rights_record_sha256. public-alpha.json differs from its pre-refresh state in exactly 31 entries: these 30 site sources and rights_record_sha256."
+    }
+  ],
+  "stage": "install-publication",
+  "summary": "Installed the revision of the reviewed Claude postconciliar Fourth Sunday of Advent (Year B) study and its synthesis and homily companions as source and HTML. A fresh conversion of the study reproduces the reviewed bytes (SHA-256 4079d0cede2aa9a340722036dc493e0a7b803206421f02dd1693d1444a39e6b5); all three edition revisions report uncommitted: false at dd81817b91, stamp 2026-12-08T22:40:35Z, before and after this stage's edits. The five review seals (research-review 1 with proper-study-v5, study-review 0, synthesis-review 0, homily-review 0, web-review 0), recomputed in source mode before the edits and again after the binding refresh, equal the inputs those reviews sealed, and all 23 recorded result files still have their recorded hashes. The three existing release records (alpha, perpetual-public-repository-2026) are correct for the revision and were confirmed unchanged; the release tooling only creates records and refuses an existing one. library/novus-ordo-liturgy.md already carried the Claude cell and the claude: marker for this leaf and was not changed. web-edition.toml records web review 0 of this run as the study reader's inspection (inspected 2026-12-08); reviewed stays 2026-12-07 since no review of the declaration itself ran; the synthesis and homily readers are converter-verified only. research/production-review.md has an install entry for this run. The Claude publication inventory was refreshed (81 publications, 3,402 files; only this leaf's 28 file rows, the snapshot and audited_on changed); the classification review needed no change (classify silent, check valid). Browser products recorded (13 products, 90,347 files) and check passes. Release bindings refreshed in two serial scoped runs: ONLY over the 26 stale paths, then ADOPT=1 ONLY over this run's 4 new source records; nothing from another provider or leaf was pending. All five publication-gate commands pass. No PDF was built or linked."
+}

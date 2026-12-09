@@ -1,0 +1,129 @@
+{
+  "admitted_passage_ids": [],
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/source-dispositions.toml",
+  "checks": [
+    "python3 scripts/_proper_study.py binding-digests --provider claude --document <leaf>: 124 bindings; a comparison of all 130 disposition rows against the digests, source IDs and binding fingerprints found only row 120 (binding 114) stale before the re-pin and none after",
+    "Amalarius artifact re-hashed: SHA-256 f6438466a9a202b979d8d34ca69487ceabc5a4d21e6f9d2ceeb3cf770e81205a, 4,071,455 bytes, matching artifact.toml; IV.30 reread at OCR lines 131939-132110 (Rorate as the versicle qui canitur in vespertinali officio; ipsi perfecti sunt coeli; aperta est terra, uterus scilicet sanctae Mariae virginis sine damno virginitatis; nunc multa corda fidelium ... germinant fidem rectam)",
+    "Censure checked against src/sources/inventories/author-standing-v1.toml (a synod held at Kiersy (Quierzy), 838, on the signification of the parts of the divided Host); binding 114 context, the row reason and scope.md sections 3, 3.6 and 3.8 agree with it",
+    "python3 scripts/_proper_study.py source-dispositions --mode source --provider claude --document <leaf>: pass (failed before the re-pin with 'sources[120] binding_sha256 disagrees with bindings[114]')",
+    "python3 scripts/_proper_study.py check --provider claude --document <leaf> --date 2026-12-20 --phase research --mode source --require-source-dispositions: pass",
+    "tools/tpt source-library validate: valid",
+    "tools/tpt source-reader structure --strict: wrote .scratch/browser-data-work/structure/sources (50,639 files)",
+    "tools/tpt source-reader structure --strict --check: current",
+    "make -k check-sources: fails only at check-publication-inventories: src/sources/inventories/claude-publications-v1.toml has stale sha256 for 11 files of this leaf (evaluations/blocking-findings-v1.toml, generated/scriptural-date-location.tex, proper-components.toml, research/chronology-annotations.tex, chronology-table.tex, context.md, interpretations.md, review-dependencies.toml, scope.md, source-bindings.toml, source-dispositions.toml). Not repaired: installation refreshes this inventory. No other target reported an error."
+  ],
+  "deferred": [
+    {
+      "binding": 110,
+      "extent": "Luke 1:26-38",
+      "id": "chrysologus-sermones-140-144",
+      "missing_criteria": [
+        "verified-transcription",
+        "natural-excerpt-boundary",
+        "passage-record"
+      ]
+    },
+    {
+      "binding": 111,
+      "extent": "Ps 88:1-5; 88:27",
+      "id": "athanasius-psalm-88",
+      "missing_criteria": [
+        "tracked-text-controller",
+        "verified-transcription",
+        "passage-record"
+      ]
+    },
+    {
+      "binding": 112,
+      "extent": "Luke 1:13-20",
+      "id": "augustine-quaestiones-evangeliorum-ii-1",
+      "missing_criteria": [
+        "passage-record"
+      ]
+    },
+    {
+      "binding": 113,
+      "extent": "unresolved",
+      "id": "sicard-mitrale-v-3",
+      "missing_criteria": [
+        "scripture-extent",
+        "canonical-scripture-edge",
+        "verified-transcription",
+        "passage-record"
+      ]
+    },
+    {
+      "binding": 113,
+      "extent": "unresolved",
+      "id": "sicard-mitrale-v-1-v-4",
+      "missing_criteria": [
+        "scripture-extent",
+        "canonical-scripture-edge",
+        "verified-transcription",
+        "passage-record"
+      ]
+    },
+    {
+      "binding": 114,
+      "extent": "unresolved",
+      "id": "amalarius-liber-officialis-iv-30",
+      "missing_criteria": [
+        "scripture-extent",
+        "canonical-scripture-edge",
+        "verified-transcription",
+        "passage-record"
+      ]
+    },
+    {
+      "binding": 117,
+      "extent": "Isa 45:8",
+      "id": "alphonsus-novena-of-christmas-iii",
+      "missing_criteria": [
+        "author-standing",
+        "verified-transcription",
+        "natural-excerpt-boundary",
+        "passage-record"
+      ]
+    },
+    {
+      "binding": 123,
+      "extent": "Luke 1:26-38",
+      "id": "bede-homiliae-i-1-annunciation",
+      "missing_criteria": [
+        "verified-transcription",
+        "passage-record"
+      ]
+    }
+  ],
+  "disposition": "PASS",
+  "done_by": "Claude Code harness subagent, model claude-opus-5-5, provider claude",
+  "files_changed": [
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/source-dispositions.toml (Amalarius row re-pinned; provenance header names this stage)",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/scope.md (section 11: outcome of this stage)"
+  ],
+  "iteration": 1,
+  "notes": [
+    "Research iteration 1 handed over no new retrieval receipts. Its re-fetch of the Corpus Thomisticum Super Romanos page matched the registered restricted artifact (1c3db878..., 220,864 bytes), so nothing needed registering. This stage made no download.",
+    "Advisory RES-016: research already corrected scope.md section 8. This stage confirmed that the orientation.yaml row prints 'Doxology of the revealed mystery; author and date uncertain' with the NABRE basis that scope.md now cites. No change was needed here.",
+    "Still for owners outside this stage, carried from iteration 0: author-standing-v1.toml has no row for Alphonsus Liguori or Peter of Celle; the shared owner's verified.md renders Preface II's sustinuit as 'bore' only.",
+    "No tools/, scripts/, workflows/ or src/sources/calendars/ file was edited, no shared src/sources/ record was changed, and no state-changing git command was run. Scratch logs are in the assigned work directory only."
+  ],
+  "registered_sources": [],
+  "rejected": [
+    {
+      "binding": 118,
+      "extent": "Isa 45:8",
+      "id": "pseudo-maximus-pl-57-appendix-sermo-4",
+      "missing_criteria": [
+        "attribution",
+        "verified-transcription",
+        "passage-record"
+      ]
+    }
+  ],
+  "repinned_rows": [
+    "amalarius-liber-officialis-iv-30 (binding 114): binding_sha256 0c59d2f3... -> e006e0e129a433badfdc62b8534e028fac9deb1483e80831c89f3bd78e82b5e3; source_id, fingerprint (sha256:fee49e6e...), locus, disposition (deferred), scripture_extents ([]) and missing_criteria unchanged"
+  ],
+  "stage": "source-registration",
+  "summary": "Re-pinned the one stale disposition row, amalarius-liber-officialis-iv-30, to binding 114's current digest after rereading Liber officialis IV.30 in the tracked PL 105 OCR and checking the new context and reason against it and against the author-standing censure. All 130 rows were compared with the current binding digests, source IDs and fingerprints, and only that row differed. No source needed registering. The dispositions handoff check, the research check with required dispositions, source-library validate and the strict source projection pass. make check-sources fails only at check-publication-inventories (the Claude publication inventory's stale hashes for this in-progress leaf, which installation refreshes)."
+}

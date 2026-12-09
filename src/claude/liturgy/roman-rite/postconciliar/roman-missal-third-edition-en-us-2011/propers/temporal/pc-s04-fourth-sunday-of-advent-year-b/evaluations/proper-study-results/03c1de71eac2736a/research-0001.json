@@ -1,0 +1,26 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/interpretations.md",
+  "checks": [
+    "python3 scripts/_proper_study.py check --provider claude --document <proper> --date 2026-12-20 --phase research --mode source: passes.",
+    "The same with --require-source-dispositions: fails only with 'sources[120] binding_sha256 disagrees with bindings[114]', the expected stale pin that source registration must move."
+  ],
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-015",
+      "note": "Censure recorded in both places with body, year and point from author-standing-v1.toml; Amalarius removed from all interpretive claims and kept as context only; Rupert alone supports the faithful's-hearts application; binding 114 context and its disposition reason rewritten. The disposition row's binding_sha256 is now stale and must be re-pinned by source registration (new digest e006e0e129a433badfdc62b8534e028fac9deb1483e80831c89f3bd78e82b5e3).",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": "Re-pin for source registration: binding 114 (artifact.amalarius-of-metz.liber-de-ordine-antiphonarii.latin-migne-pl-105.ia-djvu-ocr-f6438466) changed context; its row amalarius-liber-officialis-iv-30 needs binding_sha256 e006e0e129a433badfdc62b8534e028fac9deb1483e80831c89f3bd78e82b5e3 (from binding-digests). No other binding changed. No source was added or needs registration; no new receipts are handed over. The Corpus Thomisticum page cro12.html was re-fetched on 2026-12-08 only to reread Super Rom. 16 l. 2; its SHA-256 1c3db878f9713643f8ebe55ab17a183463f9768fba6d242dcebd2ff8dc45d6a5 and size 220864 matched the registered restricted artifact, and the bytes were deleted after reading. No chronology record, annotation or orientation context changed. Downstream: the study prose under sections/ does not name Amalarius, but authoring should check that any reader-facing 'Paul's doxology' wording follows the new Reading 2 limit (attribution read by Chrysostom and Aquinas, not settled authorship). No shared record under src/sources/ was changed, and none needs an owner.",
+  "records_written": [
+    "research/interpretations.md",
+    "research/scope.md",
+    "research/source-bindings.toml (binding 114 context only)",
+    "research/source-dispositions.toml (reason on amalarius-liber-officialis-iv-30 only; binding_sha256 left for re-pin)",
+    "research/review-dependencies.toml (comment only; no path added or removed)"
+  ],
+  "stage": "research",
+  "summary": "Repaired RES-015: recorded Amalarius of Metz's censure (synod of Kiersy/Quierzy, 838, on the signification of the parts of the divided Host) in the standing paragraph of interpretations.md and the censure paragraph of scope.md, now counting three censured writers, and withdrew him from every interpretive use (Reading 3's inference, Entrance antiphon row, moral sense, the aperiatur terra comparison and the editor-synthesis paragraph). He stays as context only, for Rorate sung as the Advent Vespers versicle, with role 'context only; censured' in scope.md 3.6 and 3.8. The application to the faithful's hearts now rests on Rupert alone as non-carrying support (reread at PL 170 OCR line 4229), and the moral sense stays [synthesis]. Binding 114's context and the amalarius-liber-officialis-iv-30 reason were rewritten to match. Also cleared advisory RES-016: corrected scope.md section 8's second-reading note to state that the generated row prints 'author and date uncertain' on the NABRE basis in orientation.yaml, and added the Reading 2 limit 'Paul's doxology' (Chrysostom Hom. 27 reread in its verified passage; Aquinas Super Rom. 16 l. 2 reread in a hash-matched re-fetch, deleted after reading), with the literal sense naming Paul only as their attribution. Done by a Claude Code harness subagent, model claude-opus-5-5, provider claude."
+}

@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v21
+WORKFLOW_DIGEST: e49c29fd1786b5d6288c0497d85ac0abe0afb96d9508dca1824c68def1bd8eef
+RUN_ID: 03c1de71eac2736a
+COMMIT: ccfabe4f94ae94f9ace963447914c885be952d7e
+STAGE: research-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-20","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b","provider":"claude","research_handoff":"workflows/reviews/claude-pc-s04-revision-2026-12-08/HANDOFF.md"}
+DOCUMENT_ROOT: src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-016","location":"research/scope.md section 8, the second-reading paragraph (lines 386-391); research/interpretations.md Reading 2, the literal sense (line 298) and Reading 2's limits","problem":"The revision note in section 8 says the doxology's author and date are no longer marked uncertain: 'the current record has no such note'. The generated orientation-v4 row says otherwise. Row row-537282cbb9766c5e prints 'Doxology of the revealed mystery; author and date uncertain. Composition: Romans' with 'Proposals span A.D. 57-58'. Its source is src/sources/chronology/orientation.yaml. Its basis cites the NABRE note on Romans 16:25-27, which places the prayer after chapter 14, 15 or 16 and notes that some manuscripts lack it. The basis also says the note leaves Pauline authorship open. Reading 2's literal sense calls the doxology 'Paul's closing praise'. No limit says this is a traditional attribution, although the page's own row prints the author as uncertain. The profile requires traditional attribution and composition to be kept visibly distinct.","required_result":"Correct the section 8 sentence: the generated row prints 'author and date uncertain', on the NABRE basis given in orientation.yaml. Add a limit to Reading 2. It should state that the chronology row prints the author and date as uncertain and that the sealed NABRE note leaves Pauline authorship open, and that Chrysostom (Hom. 27) and Aquinas (Super Rom. 16, l. 2) read the doxology as Paul's. A study may then name Paul as the attribution those witnesses read, but not as settled authorship.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

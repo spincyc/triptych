@@ -5,7 +5,44 @@ This is Triptych's provider-neutral operational memory. Read it together with
 handoff, and before reporting completion. “Published,” “built,” “committed,”
 “pushed,” “review copy,” and “complete” are different states.
 
-Last reconciled: 2026-12-07.
+Last reconciled: 2026-12-08.
+
+## Claude Fourth Sunday of Advent follow-ups, 2026-12-08
+
+<!-- promised-deliverable: claude-pc-s04-followups-2026-12-08 -->
+
+**In progress: accepted and archived; reconciliation with `main` and
+publication remain.** On 2026-12-08 the maintainer asked for every known issue
+that arose from the Claude Fourth Sunday of Advent productions to be fixed and
+the result pushed to `main`.
+
+The shared tools were fixed first, each with tests:
+- `9aeb304f9e`: `print-document` keeps its work directory beside an explicit
+  `--out`, never in the checkout.
+- `85b7e0e0cb`: the web converter names a section reference in an unnumbered
+  study by its heading; eight links in seven GPT web conversions improve with
+  it, and no GPT file was edited.
+- `56053a5d48`: `proper-study` v21, whose `section-references` preflight
+  refuses `\ref` in a v21 study, synthesis or homily, and `orientation-v4`, the
+  reader-form Scriptural Date and Location page, current for new runs.
+- `2a7652675f`: the web-editions producer shares `orientation-v4`'s book-name
+  cache with its forked conversions.
+
+Revision run `03c1de71eac2736a` (`proper-study` v21) of the Claude pc-s04
+Year B leaf was seeded at `ccfabe4f94` with
+[HANDOFF.md](workflows/reviews/claude-pc-s04-revision-2026-12-08/HANDOFF.md).
+It reached ACCEPTED with 25 packets, 25 results and 17 interventions. Research
+went round once, on Amalarius of Metz used as interpretive support despite his
+censure; every other review passed at its first round. The first run's eleven
+standing findings are repaired. Eight new advisories stand (RES-017, RES-018,
+STU-017 to STU-020, SYN-009, HOM-001), with two shared records left to their
+owner. The driver's account is
+[CYCLES.md](workflows/reviews/claude-pc-s04-revision-2026-12-08/CYCLES.md).
+
+Not addressed here, and left to their owners: the Claude 1962 Fourth Sunday
+run's standing advisories; the Gemini publication inventory, stale on `main`;
+and other providers' leaves that still use the old date-page wording or
+`\ref`.
 
 ## Claude postconciliar Fourth Sunday of Advent, Year B, 2026-12-20
 

@@ -1,6 +1,30 @@
 schema_version = 1
 
 [[deliverables]]
+id = "claude-pc-s04-followups-2026-12-08"
+owner = "PROJECT-WORK.md"
+promise = "Fix every known issue that arose from the Claude Fourth Sunday of Advent productions, as the maintainer asked on 2026-12-08: the shared-tool defects they exposed and the standing findings of the Claude pc-s04 Year B run, through a reviewed revision run, then reconcile with main and publish."
+state = "in_progress"
+
+  [[deliverables.requirements]]
+  id = "claude-pc-s04-followups-tools"
+  criterion = "The shared-tool defects are fixed with tests: section references in unnumbered studies (converter and a version-bound preflight), the orientation-v4 reader-form date page, print-document's work directory, and the web-editions fork guard."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md", "workflows/OPERATOR.md", "guidance/scripture-chronology.md", "docs/printing.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-pc-s04-followups-revision"
+  criterion = "A real proper-study version-21 revision run of the Claude pc-s04 Year B leaf reaches ACCEPTED with every required fresh cold review, repairs the first run's standing findings, and is archived in the leaf with a cycles record."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md", "workflows/reviews/claude-pc-s04-revision-2026-12-08/CYCLES.md", "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/evaluations/proper-study-results/03c1de71eac2736a/record.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-pc-s04-followups-live"
+  criterion = "The work reaches origin/main as a fast-forward after the deploy gates pass locally, the Pages run succeeds, and the live readers and print pages it changed match the local site build."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+[[deliverables]]
 id = "claude-pc-s04-advent-year-b-2026-12-20"
 owner = "PROJECT-WORK.md"
 promise = "Complete the Claude postconciliar Fourth Sunday of Advent, Year B (pc-s04) proper-study workflow for Sunday 20 December 2026: produce the expansive study, concise study and homily with independent cold reviews and their web readers, publish to main and verify the deployment."
