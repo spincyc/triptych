@@ -1,0 +1,49 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "liturgy-reference-v1"
+
+[document.main]
+pdftitle = "Christmas Time: A Primer for the Season from the Lord's Birth to His Baptism"
+pdfsubject = "A primer for keeping Christmas Time in the dioceses of the United States, from Evening Prayer I of the Nativity to the Baptism of the Lord, under the third edition of the Roman Missal and the Lectionary for Mass: the birthday of the Head and the Lord's manifestations; how the Church came to keep the season; keeping the feast, prayer, a rule for the season, the crib and the household, Christmas in sorrow, and the law of holy days, Fridays and the eucharistic fast; the Holy Night and the three Masses, St Stephen, St John, the Holy Innocents, the Holy Family, the last days of the year, Mary the Holy Mother of God, the January days, the Epiphany and the Baptism of the Lord, with the Fathers on each; with daily readings for every year, the prayers and hymns of the season, and the calendar in all its cases."
+pdfkeywords = 'Christmas Time, Nativity, Roman Missal, Lectionary for Mass, United States, Holy Family, Mary Mother of God, Epiphany, Baptism of the Lord, Church Fathers, Elizabeth Ann Seton'
+title-style = "series-detail"
+series-line = 'A Triptych Seasonal Handbook'
+title = 'Christmas Time'
+subtitle = "A Primer for the Season from the Lord's Birth to His Baptism"
+title-detail = '''\textit{The Roman Missal}, third edition, and the \textit{Lectionary for Mass},\\[0.35em]
+as used in the dioceses of the United States'''
+title-notice = '''For the Church's law and the services of your own church, follow your
+parish and its calendar; \textit{About This Book} says what this book draws on.'''
+body = [
+  'sections/05-to-the-reader',
+  'sections/10-the-birthday-of-the-head',
+  'sections/12-made-known',
+  'sections/14-history',
+  'sections/20-keeping-the-feast',
+  'sections/22-prayer',
+  'sections/24-rule',
+  'sections/26-crib-and-household',
+  'sections/28-sorrow',
+  'sections/29-law',
+  'sections/30-holy-night',
+  'sections/31-dawn-and-day',
+  'sections/32-stephen',
+  'sections/33-john',
+  'sections/34-innocents',
+  'sections/35-holy-family',
+  'sections/36-end-of-the-year',
+  'sections/37-mother-of-god',
+  'sections/38-january-days',
+  'sections/40-epiphany',
+  'sections/42-after-the-epiphany',
+  'sections/44-baptism',
+]
+apparatus = [
+  'sections/90-daily-readings',
+  'sections/92-prayers',
+  { source = 'sections/95-scope', roles = ['scope-appendix'] },
+  { source = 'sections/99-references', roles = ['references'] },
+]
