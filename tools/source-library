@@ -712,7 +712,7 @@ def _scan_source_tree(library: Library) -> tuple[bool, _SourceTreeScan | None]:
             return
         if top == "inventories" and suffix in (".md", ".toml"):
             return
-        if top in ("bibles", "calendars", "chronology", "commentary", "reading-plans") and (
+        if top in ("bibles", "calendar-ics", "calendars", "chronology", "commentary", "reading-plans") and (
             suffix in (".json", ".md", ".yaml")
             or (top in ("bibles", "chronology") and suffix == ".tsv")
         ):
@@ -3115,7 +3115,7 @@ def _validate_source_tree(library: Library, *, scan: _SourceTreeScan | None = No
                         continue
                     if top == "inventories" and suffix in (".md", ".toml"):
                         continue
-                    if top in ("bibles", "calendars", "chronology", "commentary", "reading-plans") and (
+                    if top in ("bibles", "calendar-ics", "calendars", "chronology", "commentary", "reading-plans") and (
                         suffix in (".json", ".md", ".yaml")
                         or (top in ("bibles", "chronology") and suffix == ".tsv")
                     ):

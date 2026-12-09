@@ -94,6 +94,20 @@
       "stage": "draft",
       "usage": "calendar-days {check,structure,coverage,day} [--calendar NAME] [--first Y] [--last Y] [--date D] [--root DIR] [--out DIR]"
     },
+    "calendar-ics": {
+      "idempotent": true,
+      "json": true,
+      "lang": "python",
+      "mutates": true,
+      "origin": "local",
+      "purpose": "Generate and verify yearly and 10-year liturgical iCalendar (.ics) feeds.",
+      "requires": [
+        "calendar-days",
+        "calendar-rubrics"
+      ],
+      "stage": "draft",
+      "usage": "calendar-ics {check,day,generate} [--profile ID] [--calendar NAME] [--territory OPT] [--first Y] [--last Y] [--date D] [--out DIR] [--combined] [--json]"
+    },
     "calendar-rubrics": {
       "idempotent": true,
       "json": true,
@@ -640,6 +654,9 @@
       "origin": "local",
       "purpose": "Inventory, validate, build, and verify Triptych's public-alpha artifact.",
       "requires": [
+        "calendar-days",
+        "calendar-ics",
+        "calendar-rubrics",
         "citations",
         "index-bible",
         "mass-propers",

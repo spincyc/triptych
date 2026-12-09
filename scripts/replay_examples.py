@@ -73,6 +73,7 @@ SCRATCH: dict[str, tuple[str, ...]] = {
     "act-history": (".scratch/history-engine-expansion/example-browser-data",),
     "artwork-library": ("build/example-art.png",),
     "calendar-days": (".scratch/example-days",),
+    "calendar-ics": (".scratch/example-ics",),
     "calendar-rubrics": (".scratch/example-web",),
     "citations": ("build/example-cal",),
     "commentary-work-index": ("build/example-corpus.yaml",),

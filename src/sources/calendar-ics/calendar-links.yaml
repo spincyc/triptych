@@ -1,0 +1,2817 @@
+# Canonical mapping from roman-1962 and postconciliar calendar keys to shared
+# saint/mystery subjects, neutral English titles (for 1962 Latin entries), and
+# meditation categories. Validated against src/sources/calendars/*/propers.yaml
+# by tools/calendar-ics check.
+schema: triptych-calendar-ics-links/v1
+roman-1962:
+  comm-s-telesphori-papae-martyris:
+    english_title: Saint Telesphorus, Pope and Martyr
+    subjects:
+    - telesphorus-pope-martyr
+    meditation_group: martyrs-popes
+  comm-s-hygini-papae-martyris:
+    english_title: Saint Hyginus, Pope and Martyr
+    subjects:
+    - hyginus-pope-martyr
+    meditation_group: martyrs-popes
+  s-hilarii-episcopi-confessoris-ecclesiae-doctoris:
+    english_title: Saint Hilary of Poitiers, Bishop, Confessor, and Doctor of the Church
+    subjects:
+    - hilary-of-poitiers
+    meditation_group: doctors
+  comm-s-felicis-presbyteri-martyris:
+    english_title: Saint Felix of Nola, Priest and Martyr
+    subjects:
+    - felix-of-nola
+    meditation_group: martyrs
+  s-pauli-primi-eremitae-confessoris:
+    english_title: Saint Paul the First Hermit, Confessor
+    subjects:
+    - paul-the-first-hermit
+    meditation_group: monks-abbots
+  comm-s-mauri-abbatis:
+    english_title: Saint Maurus, Abbot
+    subjects:
+    - maurus-abbot
+    meditation_group: monks-abbots
+  s-marcelli-i-papae-martyris:
+    english_title: Saint Marcellus I, Pope and Martyr
+    subjects:
+    - marcellus-i-pope-martyr
+    meditation_group: martyrs-popes
+  s-antonii-abbatis:
+    english_title: Saint Anthony, Abbot
+    subjects:
+    - anthony-abbot
+    meditation_group: monks-abbots
+  comm-s-priscae-virginis-martyris:
+    english_title: Saint Prisca, Virgin and Martyr
+    subjects:
+    - prisca-virgin-martyr
+    meditation_group: virgins-martyrs
+  comm-ss-marii-marthae-audifacis-abachum:
+    english_title: Saints Marius, Martha, Audifax, and Abachum, Martyrs
+    subjects:
+    - marius-martha-audifax-abachum
+    meditation_group: martyrs
+  comm-s-canuti-regis-martyris:
+    english_title: Saint Canute, King and Martyr
+    subjects:
+    - canute-king-martyr
+    meditation_group: martyrs
+  ss-fabiani-papae-sebastiani-martyrum:
+    english_title: Saints Fabian, Pope, and Sebastian, Martyrs
+    subjects:
+    - fabian-pope-martyr
+    - sebastian-martyr
+    meditation_group: martyrs
+  s-agnetis-virginis-martyris:
+    english_title: Saint Agnes, Virgin and Martyr
+    subjects:
+    - agnes-virgin-martyr
+    meditation_group: virgins-martyrs
+  ss-vincentii-anastasii-martyrum:
+    english_title: Saints Vincent and Anastasius, Martyrs
+    subjects:
+    - vincent-deacon-martyr
+    - anastasius-the-persian
+    meditation_group: martyrs
+  s-raymundi-penafort-confessoris:
+    english_title: Saint Raymond of Penyafort, Confessor
+    subjects:
+    - raymond-of-penyafort
+    meditation_group: pastors-confessors
+  comm-s-emerentianae-virginis-martyris:
+    english_title: Saint Emerentiana, Virgin and Martyr
+    subjects:
+    - emerentiana-virgin-martyr
+    meditation_group: virgins-martyrs
+  s-timothei-episcopi-martyris:
+    english_title: Saint Timothy, Bishop and Martyr
+    subjects:
+    - timothy-bishop-martyr
+    meditation_group: apostles-evangelists
+  conversione-s-pauli-apostoli:
+    english_title: The Conversion of Saint Paul the Apostle
+    subjects:
+    - paul-apostle
+    meditation_group: apostles-evangelists
+  comm-s-petri-apostoli:
+    english_title: Commemoration of Saint Peter the Apostle
+    subjects:
+    - peter-apostle
+    meditation_group: apostles-evangelists
+  s-polycarpi-episcopi-martyris:
+    english_title: Saint Polycarp, Bishop and Martyr
+    subjects:
+    - polycarp-of-smyrna
+    meditation_group: martyrs
+  s-ioannis-chrysostomi-episcopi-confessoris-ecclesiae:
+    english_title: Saint John Chrysostom, Bishop, Confessor, and Doctor of the Church
+    subjects:
+    - john-chrysostom
+    meditation_group: doctors
+  s-petri-nolasci-confessoris:
+    english_title: Saint Peter Nolasco, Confessor
+    subjects:
+    - peter-nolasco
+    meditation_group: pastors-confessors
+  comm-s-agnetis-virginis-martyris-secundo:
+    english_title: Saint Agnes, Virgin and Martyr, Second Commemoration
+    subjects:
+    - agnes-virgin-martyr
+    meditation_group: virgins-martyrs
+  s-francisci-salesii-episcopi-confessoris-ecclesiae:
+    english_title: Saint Francis de Sales, Bishop, Confessor, and Doctor of the Church
+    subjects:
+    - francis-de-sales
+    meditation_group: doctors
+  s-martinae-virginis-martyris:
+    english_title: Saint Martina, Virgin and Martyr
+    subjects:
+    - martina-virgin-martyr
+    meditation_group: virgins-martyrs
+  s-ioannis-bosco-confessoris:
+    english_title: Saint John Bosco, Confessor
+    subjects:
+    - john-bosco
+    meditation_group: pastors-confessors
+  s-ignatii-episcopi-martyris:
+    english_title: Saint Ignatius of Antioch, Bishop and Martyr
+    subjects:
+    - ignatius-of-antioch
+    meditation_group: martyrs
+  comm-s-blasii-episcopi-martyris:
+    english_title: Saint Blaise, Bishop and Martyr
+    subjects:
+    - blaise-bishop-martyr
+    meditation_group: martyrs
+  s-andreae-corsini-episcopi-confessoris:
+    english_title: Saint Andrew Corsini, Bishop and Confessor
+    subjects:
+    - andrew-corsini
+    meditation_group: pastors-confessors
+  s-agathae-virginis-martyris:
+    english_title: Saint Agatha, Virgin and Martyr
+    subjects:
+    - agatha-virgin-martyr
+    meditation_group: virgins-martyrs
+  s-titi-episcopi-confessoris:
+    english_title: Saint Titus, Bishop and Confessor
+    subjects:
+    - titus-bishop
+    meditation_group: apostles-evangelists
+  comm-s-dorotheae-virginis-martyris:
+    english_title: Saint Dorothy, Virgin and Martyr
+    subjects:
+    - dorothy-virgin-martyr
+    meditation_group: virgins-martyrs
+  s-romualdi-abbatis:
+    english_title: Saint Romuald, Abbot
+    subjects:
+    - romuald-abbot
+    meditation_group: monks-abbots
+  s-ioannis-matha-confessoris:
+    english_title: Saint John of Matha, Confessor
+    subjects:
+    - john-of-matha
+    meditation_group: pastors-confessors
+  s-cyrilli-episcopi-alexandrini-confessoris-ecclesiae:
+    english_title: Saint Cyril of Alexandria, Bishop, Confessor, and Doctor of the Church
+    subjects:
+    - cyril-of-alexandria
+    meditation_group: doctors
+  comm-s-apolloniae-virginis-martyris:
+    english_title: Saint Apollonia, Virgin and Martyr
+    subjects:
+    - apollonia-virgin-martyr
+    meditation_group: virgins-martyrs
+  s-scholasticae-virginis:
+    english_title: Saint Scholastica, Virgin
+    subjects:
+    - scholastica-virgin
+    meditation_group: virgins-religious
+  ss-septem-fundatorum-ordinis-servorum-beatae:
+    english_title: The Seven Holy Founders of the Order of Servants of the Blessed Virgin Mary, Confessors
+    subjects:
+    - seven-holy-founders-servites
+    meditation_group: monks-abbots
+  comm-s-valentini-presbyteri-martyris:
+    english_title: Saint Valentine, Priest and Martyr
+    subjects:
+    - valentine-priest-martyr
+    meditation_group: martyrs
+  comm-ss-faustini-iovitae-martyrum:
+    english_title: Saints Faustinus and Jovita, Martyrs
+    subjects:
+    - faustinus-and-jovita
+    meditation_group: martyrs
+  comm-s-simeonis-episcopi-martyris:
+    english_title: Saint Simeon of Jerusalem, Bishop and Martyr
+    subjects:
+    - simeon-of-jerusalem
+    meditation_group: martyrs
+  cathedrae-s-petri-apostoli:
+    english_title: The Chair of Saint Peter the Apostle
+    subjects:
+    - chair-of-saint-peter
+    meditation_group: apostles-evangelists
+  comm-s-pauli-apostoli:
+    english_title: Commemoration of Saint Paul the Apostle
+    subjects:
+    - paul-apostle
+    meditation_group: apostles-evangelists
+  s-petri-damiani-episcopi-confessoris-ecclesiae:
+    english_title: Saint Peter Damian, Bishop, Confessor, and Doctor of the Church
+    subjects:
+    - peter-damian
+    meditation_group: doctors
+  s-matthiae-apostoli:
+    english_title: Saint Matthias, Apostle
+    subjects:
+    - matthias-apostle
+    meditation_group: apostles-evangelists
+  s-gabrielis-a-virgine-perdolente-confessoris:
+    english_title: Saint Gabriel of Our Lady of Sorrows, Confessor
+    subjects:
+    - gabriel-of-our-lady-of-sorrows
+    meditation_group: pastors-confessors
+  s-casimiri-confessoris:
+    english_title: Saint Casimir, Confessor
+    subjects:
+    - casimir-of-poland
+    meditation_group: pastors-confessors
+  comm-s-lucii-i-papae-martyris:
+    english_title: Saint Lucius I, Pope and Martyr
+    subjects:
+    - lucius-i-pope-martyr
+    meditation_group: martyrs-popes
+  ss-perpetuae-felicitatis-martyrum:
+    english_title: Saints Perpetua and Felicity, Martyrs
+    subjects:
+    - perpetua-and-felicity
+    meditation_group: martyrs
+  s-thomae-aquino-confessoris-ecclesiae-doctoris:
+    english_title: Saint Thomas Aquinas, Confessor and Doctor of the Church
+    subjects:
+    - thomas-aquinas
+    meditation_group: doctors
+  s-ioannis-a-deo-confessoris:
+    english_title: Saint John of God, Confessor
+    subjects:
+    - john-of-god
+    meditation_group: pastors-confessors
+  s-franciscae-romanae-viduae:
+    english_title: Saint Frances of Rome, Widow
+    subjects:
+    - frances-of-rome
+    meditation_group: holy-women
+  ss-quadraginta-martyrum:
+    english_title: The Forty Holy Martyrs of Sebaste
+    subjects:
+    - forty-martyrs-of-sebaste
+    meditation_group: martyrs
+  s-gregorii-i-papae-confessoris-ecclesiae:
+    english_title: Saint Gregory the Great, Pope, Confessor, and Doctor of the Church
+    subjects:
+    - gregory-the-great
+    meditation_group: doctors
+  s-patricii-episcopi-confessoris:
+    english_title: Saint Patrick, Bishop and Confessor
+    subjects:
+    - patrick-bishop
+    meditation_group: pastors-confessors
+  s-cyrilli-episcopi-hierosolymitani-confessoris-ecclesiae:
+    english_title: Saint Cyril of Jerusalem, Bishop, Confessor, and Doctor of the Church
+    subjects:
+    - cyril-of-jerusalem
+    meditation_group: doctors
+  s-ioseph-sponsi-beatae-mariae-virginis:
+    english_title: Saint Joseph, Spouse of the Blessed Virgin Mary, Confessor and Patron of the Universal
+      Church
+    subjects:
+    - joseph-spouse-of-mary
+    meditation_group: marian-joseph
+  s-benedicti-abbatis:
+    english_title: Saint Benedict, Abbot
+    subjects:
+    - benedict-of-nursia
+    meditation_group: monks-abbots
+  s-gabrielis-archangeli:
+    english_title: Saint Gabriel the Archangel
+    subjects:
+    - gabriel-archangel
+    meditation_group: angels
+  s-ioannis-damasceni-confessoris-ecclesiae-doctoris:
+    english_title: Saint John of Damascus, Confessor and Doctor of the Church
+    subjects:
+    - john-damascene
+    meditation_group: doctors
+  s-ioannis-capistrano-confessoris:
+    english_title: Saint John of Capistrano, Confessor
+    subjects:
+    - john-of-capistrano
+    meditation_group: pastors-confessors
+  s-francisci-paula-confessoris:
+    english_title: Saint Francis of Paola, Confessor
+    subjects:
+    - francis-of-paola
+    meditation_group: monks-abbots
+  s-isidori-episcopi-confessoris-ecclesiae-doctoris:
+    english_title: Saint Isidore of Seville, Bishop, Confessor, and Doctor of the Church
+    subjects:
+    - isidore-of-seville
+    meditation_group: doctors
+  s-vincentii-ferrerii-confessoris:
+    english_title: Saint Vincent Ferrer, Confessor
+    subjects:
+    - vincent-ferrer
+    meditation_group: pastors-confessors
+  s-leonis-i-papae-confessoris-ecclesiae:
+    english_title: Saint Leo the Great, Pope, Confessor, and Doctor of the Church
+    subjects:
+    - leo-the-great
+    meditation_group: doctors
+  s-hermenegildi-martyris:
+    english_title: Saint Hermenegild, Martyr
+    subjects:
+    - hermenegild-martyr
+    meditation_group: martyrs
+  s-iustini-martyris:
+    english_title: Saint Justin, Martyr
+    subjects:
+    - justin-martyr
+    meditation_group: martyrs
+  comm-ss-tiburtii-valeriani-maximi-martyrum:
+    english_title: Saints Tiburtius, Valerian, and Maximus, Martyrs
+    subjects:
+    - tiburtius-valerian-maximus
+    meditation_group: martyrs
+  comm-s-aniceti-papae-martyris:
+    english_title: Saint Anicetus, Pope and Martyr
+    subjects:
+    - anicetus-pope-martyr
+    meditation_group: martyrs-popes
+  s-anselmi-episcopi-confessoris-ecclesiae-doctoris:
+    english_title: Saint Anselm, Bishop, Confessor, and Doctor of the Church
+    subjects:
+    - anselm-of-canterbury
+    meditation_group: doctors
+  ss-soteris-caii-paparum-martyrum:
+    english_title: Saints Soter and Caius, Popes and Martyrs
+    subjects:
+    - soter-and-caius
+    meditation_group: martyrs-popes
+  comm-s-georgii-martyris:
+    english_title: Saint George, Martyr
+    subjects:
+    - george-martyr
+    meditation_group: martyrs
+  s-fidelis-sigmaringa-martyris:
+    english_title: Saint Fidelis of Sigmaringen, Martyr
+    subjects:
+    - fidelis-of-sigmaringen
+    meditation_group: martyrs
+  litania-maior:
+    english_title: Saint Mark, Evangelist
+    subjects:
+    - mark-evangelist
+    meditation_group: apostles-evangelists
+  ss-cleti-marcellini-paparum-martyrum:
+    english_title: Saints Cletus and Marcellinus, Popes and Martyrs
+    subjects:
+    - cletus-and-marcellinus
+    meditation_group: martyrs-popes
+  s-petri-canisii-confessoris-ecclesiae-doctoris:
+    english_title: Saint Peter Canisius, Confessor and Doctor of the Church
+    subjects:
+    - peter-canisius
+    meditation_group: doctors
+  s-pauli-a-cruce-confessoris:
+    english_title: Saint Paul of the Cross, Confessor
+    subjects:
+    - paul-of-the-cross
+    meditation_group: pastors-confessors
+  s-petri-martyris:
+    english_title: Saint Peter of Verona, Martyr
+    subjects:
+    - peter-of-verona
+    meditation_group: martyrs
+  s-catharinae-senensis-virginis:
+    english_title: Saint Catherine of Siena, Virgin
+    subjects:
+    - catherine-of-siena
+    meditation_group: doctors
+  s-ioseph-opificis-sponsi-beatae-mariae:
+    english_title: Saint Joseph the Worker, Spouse of the Blessed Virgin Mary, Confessor
+    subjects:
+    - joseph-the-worker
+    meditation_group: marian-joseph
+  s-athanasii-episcopi-confessoris-ecclesiae-doctoris:
+    english_title: Saint Athanasius, Bishop, Confessor, and Doctor of the Church
+    subjects:
+    - athanasius-of-alexandria
+    meditation_group: doctors
+  comm-ss-alexandri-eventii-theoduli-martyrum:
+    english_title: Saints Alexander, Eventius, and Theodulus, Martyrs, and Saint Juvenal, Bishop and Confessor
+    subjects:
+    - alexander-eventius-theodulus-juvenal
+    meditation_group: martyrs
+  s-monicae-viduae:
+    english_title: Saint Monica, Widow
+    subjects:
+    - monica-widow
+    meditation_group: holy-women
+  s-pii-v-papae-confessoris:
+    english_title: Saint Pius V, Pope and Confessor
+    subjects:
+    - pius-v-pope
+    meditation_group: pastors-confessors
+  s-stanislai-episcopi-martyris:
+    english_title: Saint Stanislaus, Bishop and Martyr
+    subjects:
+    - stanislaus-bishop-martyr
+    meditation_group: martyrs
+  s-gregorii-nazianzeni-episcopi-confessoris-ecclesiae:
+    english_title: Saint Gregory of Nazianzus, Bishop, Confessor, and Doctor of the Church
+    subjects:
+    - gregory-of-nazianzus
+    meditation_group: doctors
+  s-antonini-episcopi-confessoris:
+    english_title: Saint Antoninus of Florence, Bishop and Confessor
+    subjects:
+    - antoninus-of-florence
+    meditation_group: pastors-confessors
+  comm-ss-gordiani-epimachi-martyrum:
+    english_title: Saints Gordian and Epimachus, Martyrs
+    subjects:
+    - gordian-and-epimachus
+    meditation_group: martyrs
+  ss-philippi-iacobi-apostolorum:
+    english_title: Saints Philip and James, Apostles
+    subjects:
+    - philip-and-james-apostles
+    meditation_group: apostles-evangelists
+  ss-nerei-achillei-domitillae-virginis-atque:
+    english_title: Saints Nereus, Achilleus, Domitilla, Virgin, and Pancras, Martyrs
+    subjects:
+    - nereus-and-achilleus
+    - flavia-domitilla
+    - pancras-martyr
+    meditation_group: martyrs
+  s-roberti-bellarmino-episcopi-confessoris-ecclesiae:
+    english_title: Saint Robert Bellarmine, Bishop, Confessor, and Doctor of the Church
+    subjects:
+    - robert-bellarmine
+    meditation_group: doctors
+  comm-s-bonifatii-martyris:
+    english_title: Saint Boniface of Tarsus, Martyr
+    subjects:
+    - boniface-of-tarsus
+    meditation_group: martyrs
+  s-ioannis-baptistae-la-salle-confessoris:
+    english_title: Saint John Baptist de la Salle, Confessor
+    subjects:
+    - john-baptist-de-la-salle
+    meditation_group: pastors-confessors
+  s-ubaldi-episcopi-confessoris:
+    english_title: Saint Ubald of Gubbio, Bishop and Confessor
+    subjects:
+    - ubald-of-gubbio
+    meditation_group: pastors-confessors
+  s-paschalis-baylon-confessoris:
+    english_title: Saint Paschal Baylon, Confessor
+    subjects:
+    - paschal-baylon
+    meditation_group: monks-abbots
+  s-venantii-martyris:
+    english_title: Saint Venantius of Camerino, Martyr
+    subjects:
+    - venantius-of-camerino
+    meditation_group: martyrs
+  s-petri-caelestini-papae-confessoris:
+    english_title: Saint Peter Celestine (Celestine V), Pope and Confessor
+    subjects:
+    - peter-celestine-pope
+    meditation_group: monks-abbots
+  comm-s-pudentianae-virginis:
+    english_title: Saint Pudentiana, Virgin
+    subjects:
+    - pudentiana-virgin
+    meditation_group: virgins-religious
+  s-bernardini-senensis-confessoris:
+    english_title: Saint Bernardine of Siena, Confessor
+    subjects:
+    - bernardine-of-siena
+    meditation_group: pastors-confessors
+  s-gregorii-vii-papae-confessoris:
+    english_title: Saint Gregory VII, Pope and Confessor
+    subjects:
+    - gregory-vii-pope
+    meditation_group: pastors-confessors
+  comm-s-urbani-i-papae-martyris:
+    english_title: Saint Urban I, Pope and Martyr
+    subjects:
+    - urban-i-pope-martyr
+    meditation_group: martyrs-popes
+  s-philippi-nerii-confessoris:
+    english_title: Saint Philip Neri, Confessor
+    subjects:
+    - philip-neri
+    meditation_group: pastors-confessors
+  comm-s-eleutherii-papae-martyris:
+    english_title: Saint Eleutherius, Pope and Martyr
+    subjects:
+    - eleutherius-pope-martyr
+    meditation_group: martyrs-popes
+  s-bedae-venerabilis-confessoris-ecclesiae-doctoris:
+    english_title: Saint Bede the Venerable, Confessor and Doctor of the Church
+    subjects:
+    - bede-the-venerable
+    meditation_group: doctors
+  comm-s-ioannis-i-papae-martyris:
+    english_title: Saint John I, Pope and Martyr
+    subjects:
+    - john-i-pope-martyr
+    meditation_group: martyrs-popes
+  s-augustini-episcopi-confessoris:
+    english_title: Saint Augustine of Canterbury, Bishop and Confessor
+    subjects:
+    - augustine-of-canterbury
+    meditation_group: pastors-confessors
+  s-mariae-magdalenae-pazzis-virginis:
+    english_title: Saint Mary Magdalene de' Pazzi, Virgin
+    subjects:
+    - mary-magdalene-de-pazzi
+    meditation_group: virgins-religious
+  comm-s-felicis-i-papae-martyris:
+    english_title: Saint Felix I, Pope and Martyr
+    subjects:
+    - felix-i-pope-martyr
+    meditation_group: martyrs-popes
+  comm-s-petronillae-virginis:
+    english_title: Saint Petronilla, Virgin
+    subjects:
+    - petronilla-virgin
+    meditation_group: virgins-religious
+  s-angelae-mericiae-virginis:
+    english_title: Saint Angela Merici, Virgin
+    subjects:
+    - angela-merici
+    meditation_group: virgins-religious
+  comm-ss-marcellini-petri-atque-erasmi:
+    english_title: Saints Marcellinus and Peter, and Erasmus, Bishop, Martyrs
+    subjects:
+    - marcellinus-and-peter
+    - erasmus-bishop-martyr
+    meditation_group: martyrs
+  s-francisci-caracciolo-confessoris:
+    english_title: Saint Francis Caracciolo, Confessor
+    subjects:
+    - francis-caracciolo
+    meditation_group: pastors-confessors
+  s-bonifatii-episcopi-martyris:
+    english_title: Saint Boniface, Bishop and Martyr
+    subjects:
+    - boniface-of-mainz
+    meditation_group: martyrs
+  s-norberti-episcopi-confessoris:
+    english_title: Saint Norbert, Bishop and Confessor
+    subjects:
+    - norbert-bishop
+    meditation_group: pastors-confessors
+  comm-ss-primi-feliciani-martyrum:
+    english_title: Saints Primus and Felician, Martyrs
+    subjects:
+    - primus-and-felician
+    meditation_group: martyrs
+  s-margaritae-reginae-viduae:
+    english_title: Saint Margaret of Scotland, Queen and Widow
+    subjects:
+    - margaret-of-scotland
+    meditation_group: holy-women
+  s-barnabae-apostoli:
+    english_title: Saint Barnabas, Apostle
+    subjects:
+    - barnabas-apostle
+    meditation_group: apostles-evangelists
+  s-ioannis-s-facundo-confessoris:
+    english_title: Saint John of Sahagún, Confessor
+    subjects:
+    - john-of-sahagun
+    meditation_group: pastors-confessors
+  comm-ss-basilidis-cyrini-naboris-nazarii:
+    english_title: Saints Basilides, Cyrinus, Nabor, and Nazarius, Martyrs
+    subjects:
+    - basilides-cyrinus-nabor-nazarius
+    meditation_group: martyrs
+  s-antonii-padua-confessoris-ecclesiae-doctoris:
+    english_title: Saint Anthony of Padua, Confessor and Doctor of the Church
+    subjects:
+    - anthony-of-padua
+    meditation_group: doctors
+  s-basilii-magni-episcopi-confessoris-ecclesiae:
+    english_title: Saint Basil the Great, Bishop, Confessor, and Doctor of the Church
+    subjects:
+    - basil-the-great
+    meditation_group: doctors
+  comm-ss-viti-modesti-atque-crescentiae:
+    english_title: Saints Vitus, Modestus, and Crescentia, Martyrs
+    subjects:
+    - vitus-modestus-crescentia
+    meditation_group: martyrs
+  s-gregorii-barbadici-episcopi-confessoris:
+    english_title: Saint Gregory Barbarigo, Bishop and Confessor
+    subjects:
+    - gregory-barbarigo
+    meditation_group: pastors-confessors
+  s-ephraem-syri-diaconi-confessoris-ecclesiae:
+    english_title: Saint Ephrem the Syrian, Deacon, Confessor, and Doctor of the Church
+    subjects:
+    - ephrem-the-syrian
+    meditation_group: doctors
+  comm-ss-marci-marcelliani-martyrum:
+    english_title: Saints Mark and Marcellian, Martyrs
+    subjects:
+    - mark-and-marcellian
+    meditation_group: martyrs
+  s-iulianae-falconeriis-virginis:
+    english_title: Saint Juliana Falconieri, Virgin
+    subjects:
+    - juliana-falconieri
+    meditation_group: virgins-religious
+  comm-ss-gervasii-protasii-martyrum:
+    english_title: Saints Gervasius and Protasius, Martyrs
+    subjects:
+    - gervasius-and-protasius
+    meditation_group: martyrs
+  comm-s-silverii-papae-martyris:
+    english_title: Saint Silverius, Pope and Martyr
+    subjects:
+    - silverius-pope-martyr
+    meditation_group: martyrs-popes
+  s-aloisii-gonzagae-confessoris:
+    english_title: Saint Aloysius Gonzaga, Confessor
+    subjects:
+    - aloysius-gonzaga
+    meditation_group: pastors-confessors
+  s-paulini-episcopi-confessoris:
+    english_title: Saint Paulinus of Nola, Bishop and Confessor
+    subjects:
+    - paulinus-of-nola
+    meditation_group: pastors-confessors
+  vigil-nativity-saint-john-baptist:
+    english_title: Vigil of the Nativity of Saint John the Baptist
+    subjects:
+    - john-the-baptist
+    meditation_group: saints-john-baptist
+  nativitate-s-ioannis-baptistae:
+    english_title: The Nativity of Saint John the Baptist
+    subjects:
+    - john-the-baptist
+    meditation_group: saints-john-baptist
+  s-gulielmi-abbatis:
+    english_title: Saint William of Vercelli, Abbot
+    subjects:
+    - william-of-vercelli
+    meditation_group: monks-abbots
+  ss-ioannis-pauli-martyrum:
+    english_title: Saints John and Paul, Martyrs
+    subjects:
+    - john-and-paul-martyrs
+    meditation_group: martyrs
+  vigil-saints-peter-paul:
+    english_title: Vigil of Saints Peter and Paul, Apostles
+    subjects:
+    - peter-apostle
+    - paul-apostle
+    meditation_group: apostles-evangelists
+  ss-petri-pauli-apostolorum:
+    english_title: Saints Peter and Paul, Apostles
+    subjects:
+    - peter-apostle
+    - paul-apostle
+    meditation_group: apostles-evangelists
+  commemoratione-s-pauli-apostoli:
+    english_title: Commemoration of Saint Paul the Apostle
+    subjects:
+    - paul-apostle
+    meditation_group: apostles-evangelists
+  comm-s-petri-apostoli-2:
+    english_title: Commemoration of Saint Peter the Apostle
+    subjects:
+    - peter-apostle
+    meditation_group: apostles-evangelists
+  comm-ss-processi-martiniani-martyrum:
+    english_title: Saints Processus and Martinian, Martyrs
+    subjects:
+    - processus-and-martinian
+    meditation_group: martyrs
+  s-irenaei-episcopi-martyris:
+    english_title: Saint Irenaeus, Bishop and Martyr
+    subjects:
+    - irenaeus-of-lyons
+    meditation_group: doctors
+  s-antonii-mariae-zaccaria-confessoris:
+    english_title: Saint Anthony Mary Zaccaria, Confessor
+    subjects:
+    - anthony-mary-zaccaria
+    meditation_group: pastors-confessors
+  ss-cyrilli-methodii-episcoporum-confessorum:
+    english_title: Saints Cyril and Methodius, Bishops and Confessors
+    subjects:
+    - cyril-and-methodius
+    meditation_group: pastors-confessors
+  s-elisabeth-reginae-viduae:
+    english_title: Saint Elizabeth of Portugal, Queen and Widow
+    subjects:
+    - elizabeth-of-portugal
+    meditation_group: holy-women
+  ss-septem-fratrum-martyrum-ac-ss:
+    english_title: The Seven Holy Brothers, Martyrs, and Saints Rufina and Secunda, Virgins and Martyrs
+    subjects:
+    - seven-holy-brothers-rufina-secunda
+    meditation_group: martyrs
+  comm-s-pii-i-papae-martyris:
+    english_title: Saint Pius I, Pope and Martyr
+    subjects:
+    - pius-i-pope-martyr
+    meditation_group: martyrs-popes
+  s-ioannis-gualberti-abbatis:
+    english_title: Saint John Gualbert, Abbot
+    subjects:
+    - john-gualbert
+    meditation_group: monks-abbots
+  comm-ss-naboris-felicis-martyrum:
+    english_title: Saints Nabor and Felix, Martyrs
+    subjects:
+    - nabor-and-felix
+    meditation_group: martyrs
+  s-bonaventurae-episcopi-confessoris-ecclesiae-doctoris:
+    english_title: Saint Bonaventure, Bishop, Confessor, and Doctor of the Church
+    subjects:
+    - bonaventure
+    meditation_group: doctors
+  s-henrici-imperatoris-confessoris:
+    english_title: Saint Henry II, Emperor and Confessor
+    subjects:
+    - henry-emperor
+    meditation_group: pastors-confessors
+  comm-s-alexii-confessoris:
+    english_title: Saint Alexius, Confessor
+    subjects:
+    - alexius-of-rome
+    meditation_group: monks-abbots
+  s-camilli-lellis-confessoris:
+    english_title: Saint Camillus de Lellis, Confessor
+    subjects:
+    - camillus-de-lellis
+    meditation_group: pastors-confessors
+  comm-ss-symphorosae-septem-eius-filiorum:
+    english_title: Saint Symphorosa and Her Seven Sons, Martyrs
+    subjects:
+    - symphorosa-and-seven-sons
+    meditation_group: martyrs
+  s-vincentii-a-paulo-confessoris:
+    english_title: Saint Vincent de Paul, Confessor
+    subjects:
+    - vincent-de-paul
+    meditation_group: pastors-confessors
+  s-hieronymi-aemiliani-confessoris:
+    english_title: Saint Jerome Emiliani, Confessor
+    subjects:
+    - jerome-emiliani
+    meditation_group: pastors-confessors
+  comm-s-margaritae-virginis-martyris:
+    english_title: Saint Margaret of Antioch, Virgin and Martyr
+    subjects:
+    - margaret-of-antioch
+    meditation_group: virgins-martyrs
+  s-laurentii-brundusio-confessoris-ecclesiae-doctoris:
+    english_title: Saint Lawrence of Brindisi, Confessor and Doctor of the Church
+    subjects:
+    - lawrence-of-brindisi
+    meditation_group: doctors
+  comm-s-praxedis-virginis:
+    english_title: Saint Praxedes, Virgin
+    subjects:
+    - praxedes-virgin
+    meditation_group: virgins-religious
+  s-mariae-magdalenae-paenitentis:
+    english_title: Saint Mary Magdalene, Penitent
+    subjects:
+    - mary-magdalene
+    meditation_group: holy-women
+  s-apollinaris-episcopi-martyris:
+    english_title: Saint Apollinaris, Bishop and Martyr
+    subjects:
+    - apollinaris-of-ravenna
+    meditation_group: martyrs
+  comm-s-liborii-episcopi-confessoris:
+    english_title: Saint Liborius of Le Mans, Bishop and Confessor
+    subjects:
+    - liborius-bishop
+    meditation_group: pastors-confessors
+  comm-s-christinae-virginis-martyris:
+    english_title: Saint Christina of Bolsena, Virgin and Martyr
+    subjects:
+    - christina-of-bolsena
+    meditation_group: virgins-martyrs
+  s-iacobi-apostoli:
+    english_title: Saint James the Greater, Apostle
+    subjects:
+    - james-the-greater-apostle
+    meditation_group: apostles-evangelists
+  comm-s-christophori-martyris:
+    english_title: Saint Christopher, Martyr
+    subjects:
+    - christopher-martyr
+    meditation_group: martyrs
+  s-annae-matris-beatae-mariae-virginis:
+    english_title: Saint Anne, Mother of the Blessed Virgin Mary
+    subjects:
+    - anne-mother-of-mary
+    meditation_group: marian
+  comm-s-pantaleonis-martyris:
+    english_title: Saint Pantaleon, Martyr
+    subjects:
+    - pantaleon-martyr
+    meditation_group: martyrs
+  ss-nazarii-celsi-martyrum-victoris-i:
+    english_title: Saints Nazarius and Celsus, Martyrs, Victor I, Pope and Martyr, and Innocent I, Pope
+      and Confessor
+    subjects:
+    - nazarius-celsus-victor-innocent
+    meditation_group: martyrs
+  s-marthae-virginis:
+    english_title: Saint Martha, Virgin
+    subjects:
+    - martha-of-bethany
+    meditation_group: holy-women
+  comm-ss-felicis-simplicii-faustini-beatricis:
+    english_title: Saints Felix, Simplicius, Faustinus, and Beatrice, Martyrs
+    subjects:
+    - felix-simplicius-faustinus-beatrice
+    meditation_group: martyrs
+  comm-ss-abdon-sennen-martyrum:
+    english_title: Saints Abdon and Sennen, Martyrs
+    subjects:
+    - abdon-and-sennen
+    meditation_group: martyrs
+  s-ignatii-confessoris:
+    english_title: Saint Ignatius of Loyola, Confessor
+    subjects:
+    - ignatius-of-loyola
+    meditation_group: pastors-confessors
+  comm-ss-machabaeorum-martyrum:
+    english_title: The Seven Holy Maccabees, Martyrs
+    subjects:
+    - holy-maccabees
+    meditation_group: martyrs
+  s-alfonsi-mariae-ligorio-episcopi-confessoris:
+    english_title: Saint Alphonsus Mary de' Liguori, Bishop, Confessor, and Doctor of the Church
+    subjects:
+    - alphonsus-liguori
+    meditation_group: doctors
+  comm-s-stephani-i-papae-martyris:
+    english_title: Saint Stephen I, Pope and Martyr
+    subjects:
+    - stephen-i-pope-martyr
+    meditation_group: martyrs-popes
+  s-dominici-confessoris:
+    english_title: Saint Dominic, Confessor
+    subjects:
+    - dominic-de-guzman
+    meditation_group: pastors-confessors
+  dedicatione-s-mariae-ad-nives:
+    english_title: Dedication of the Basilica of Saint Mary of the Snows (Saint Mary Major)
+    subjects:
+    - dedication-saint-mary-major
+    meditation_group: marian
+  comm-ss-xysti-ii-papae-felicissimi:
+    english_title: Saints Sixtus II, Pope, Felicissimus, and Agapitus, Martyrs
+    subjects:
+    - sixtus-ii-and-companions
+    meditation_group: martyrs-popes
+  s-caietani-confessoris:
+    english_title: Saint Cajetan, Confessor
+    subjects:
+    - cajetan-of-thiene
+    meditation_group: pastors-confessors
+  comm-s-donati-episcopi-martyris:
+    english_title: Saint Donatus of Arezzo, Bishop and Martyr
+    subjects:
+    - donatus-of-arezzo
+    meditation_group: martyrs
+  s-ioannis-mariae-vianney-confessoris:
+    english_title: Saint John Mary Vianney, Confessor
+    subjects:
+    - john-vianney
+    meditation_group: pastors-confessors
+  comm-ss-cyriaci-largi-smaragdi-martyrum:
+    english_title: Saints Cyriacus, Largus, and Smaragdus, Martyrs
+    subjects:
+    - cyriacus-largus-smaragdus
+    meditation_group: martyrs
+  vigil-saint-lawrence:
+    english_title: Vigil of Saint Lawrence, Martyr
+    subjects:
+    - lawrence-deacon-martyr
+    meditation_group: martyrs
+  comm-s-romani-martyris:
+    english_title: Saint Romanus of Rome, Martyr
+    subjects:
+    - romanus-of-rome
+    meditation_group: martyrs
+  s-laurentii-martyris:
+    english_title: Saint Lawrence, Martyr
+    subjects:
+    - lawrence-deacon-martyr
+    meditation_group: martyrs
+  comm-ss-tiburtii-susannae-virginis-martyrum:
+    english_title: Saints Tiburtius, and Susanna, Virgin, Martyrs
+    subjects:
+    - tiburtius-and-susanna
+    meditation_group: martyrs
+  s-clarae-virginis:
+    english_title: Saint Clare of Assisi, Virgin
+    subjects:
+    - clare-of-assisi
+    meditation_group: virgins-religious
+  comm-ss-hippolyti-cassiani-martyrum:
+    english_title: Saints Hippolytus and Cassian, Martyrs
+    subjects:
+    - hippolytus-of-rome
+    - cassian-of-imola
+    meditation_group: martyrs
+  comm-s-eusebii-confessoris:
+    english_title: Saint Eusebius of Rome, Confessor
+    subjects:
+    - eusebius-of-rome
+    meditation_group: pastors-confessors
+  s-ioachim-patris-beatae-mariae-virginis:
+    english_title: Saint Joachim, Father of the Blessed Virgin Mary, Confessor
+    subjects:
+    - joachim-father-of-mary
+    meditation_group: marian
+  s-hyacinthi-confessoris:
+    english_title: Saint Hyacinth of Poland, Confessor
+    subjects:
+    - hyacinth-of-poland
+    meditation_group: pastors-confessors
+  comm-s-agapiti-martyris:
+    english_title: Saint Agapitus of Palestrina, Martyr
+    subjects:
+    - agapitus-of-palestrina
+    meditation_group: martyrs
+  s-ioannis-eudes-confessoris:
+    english_title: Saint John Eudes, Confessor
+    subjects:
+    - john-eudes
+    meditation_group: pastors-confessors
+  s-bernardi-abbatis-ecclesiae-doctoris:
+    english_title: Saint Bernard of Clairvaux, Abbot and Doctor of the Church
+    subjects:
+    - bernard-of-clairvaux
+    meditation_group: doctors
+  s-ioannae-franciscae-fremiot-chantal-viduae:
+    english_title: Saint Jane Frances de Chantal, Widow
+    subjects:
+    - jane-frances-de-chantal
+    meditation_group: holy-women
+  comm-ss-timothei-sociorum-martyrum:
+    english_title: Saints Timothy, Hippolytus, and Symphorian, Martyrs
+    subjects:
+    - timothy-hippolytus-symphorian
+    meditation_group: martyrs
+  s-philippi-benitii-confessoris:
+    english_title: Saint Philip Benizi, Confessor
+    subjects:
+    - philip-benizi
+    meditation_group: monks-abbots
+  s-bartholomaei-apostoli:
+    english_title: Saint Bartholomew, Apostle
+    subjects:
+    - bartholomew-apostle
+    meditation_group: apostles-evangelists
+  s-ludovici-regis-confessoris:
+    english_title: Saint Louis IX, King and Confessor
+    subjects:
+    - louis-ix-of-france
+    meditation_group: pastors-confessors
+  comm-s-zephyrini-papae-martyris:
+    english_title: Saint Zephyrinus, Pope and Martyr
+    subjects:
+    - zephyrinus-pope-martyr
+    meditation_group: martyrs-popes
+  s-iosephi-calasanctii-confessoris:
+    english_title: Saint Joseph Calasanz, Confessor
+    subjects:
+    - joseph-calasanz
+    meditation_group: pastors-confessors
+  s-augustini-episcopi-confessoris-ecclesiae-doctoris:
+    english_title: Saint Augustine of Hippo, Bishop, Confessor, and Doctor of the Church
+    subjects:
+    - augustine-of-hippo
+    meditation_group: doctors
+  comm-s-hermetis-martyris:
+    english_title: Saint Hermes, Martyr
+    subjects:
+    - hermes-of-rome
+    meditation_group: martyrs
+  decollatione-s-ioannis-baptistae:
+    english_title: The Beheading of Saint John the Baptist
+    subjects:
+    - john-the-baptist
+    meditation_group: saints-john-baptist
+  comm-s-sabinae-martyris:
+    english_title: Saint Sabina, Martyr
+    subjects:
+    - sabina-martyr
+    meditation_group: martyrs
+  s-rosae-limanae-virginis:
+    english_title: Saint Rose of Lima, Virgin
+    subjects:
+    - rose-of-lima
+    meditation_group: virgins-religious
+  comm-ss-felicis-adaucti-martyrum:
+    english_title: Saints Felix and Adauctus, Martyrs
+    subjects:
+    - felix-and-adauctus
+    meditation_group: martyrs
+  s-raymundi-nonnati-confessoris:
+    english_title: Saint Raymond Nonnatus, Confessor
+    subjects:
+    - raymond-nonnatus
+    meditation_group: pastors-confessors
+  comm-s-aegidii-abbatis:
+    english_title: Saint Giles, Abbot
+    subjects:
+    - giles-abbot
+    meditation_group: monks-abbots
+  comm-ss-duodecim-fratrum-martyrum:
+    english_title: The Twelve Holy Brothers, Martyrs
+    subjects:
+    - twelve-holy-brothers
+    meditation_group: martyrs
+  s-stephani-regis-confessoris:
+    english_title: Saint Stephen of Hungary, King and Confessor
+    subjects:
+    - stephen-of-hungary
+    meditation_group: pastors-confessors
+  s-pii-x-papae-confessoris:
+    english_title: Saint Pius X, Pope and Confessor
+    subjects:
+    - pius-x-pope
+    meditation_group: pastors-confessors
+  s-laurentii-iustiniani-episcopi-confessoris:
+    english_title: Saint Lawrence Justinian, Bishop and Confessor
+    subjects:
+    - lawrence-justinian
+    meditation_group: pastors-confessors
+  comm-s-hadriani-martyris:
+    english_title: Saint Hadrian of Nicomedia, Martyr
+    subjects:
+    - hadrian-of-nicomedia
+    meditation_group: martyrs
+  comm-s-gorgonii-martyris:
+    english_title: Saint Gorgonius, Martyr
+    subjects:
+    - gorgonius-martyr
+    meditation_group: martyrs
+  s-nicolai-tolentino-confessoris:
+    english_title: Saint Nicholas of Tolentino, Confessor
+    subjects:
+    - nicholas-of-tolentino
+    meditation_group: monks-abbots
+  comm-ss-proti-hyacinthi-martyrum:
+    english_title: Saints Protus and Hyacinth, Martyrs
+    subjects:
+    - protus-and-hyacinth
+    meditation_group: martyrs
+  comm-s-nicomedis-martyris:
+    english_title: Saint Nicomedes, Martyr
+    subjects:
+    - nicomedes-martyr
+    meditation_group: martyrs
+  ss-cornelii-papae-cypriani-episcopi-martyrum:
+    english_title: Saints Cornelius, Pope, and Cyprian, Bishop, Martyrs
+    subjects:
+    - cornelius-and-cyprian
+    meditation_group: martyrs
+  comm-ss-euphemiae-virginis-luciae-geminiani:
+    english_title: Saints Euphemia, Virgin, Lucy, and Geminianus, Martyrs
+    subjects:
+    - euphemia-lucy-geminianus
+    meditation_group: martyrs
+  comm-impressionis-sacrorum-stigmatum-s-francisci:
+    english_title: Impression of the Sacred Stigmata of Saint Francis of Assisi, Confessor
+    subjects:
+    - francis-of-assisi
+    meditation_group: monks-abbots
+  s-iosephi-cupertino-confessoris:
+    english_title: Saint Joseph of Cupertino, Confessor
+    subjects:
+    - joseph-of-cupertino
+    meditation_group: monks-abbots
+  ss-ianuarii-episcopi-sociorum-martyrum:
+    english_title: Saint Januarius, Bishop, and Companions, Martyrs
+    subjects:
+    - januarius-and-companions
+    meditation_group: martyrs
+  comm-ss-eustachii-sociorum-martyrum:
+    english_title: Saint Eustace and Companions, Martyrs
+    subjects:
+    - eustace-and-companions
+    meditation_group: martyrs
+  s-matthaei-apostoli-evangelistae:
+    english_title: Saint Matthew, Apostle and Evangelist
+    subjects:
+    - matthew-apostle-evangelist
+    meditation_group: apostles-evangelists
+  s-thomae-villanova-episcopi-confessoris:
+    english_title: Saint Thomas of Villanova, Bishop and Confessor
+    subjects:
+    - thomas-of-villanova
+    meditation_group: pastors-confessors
+  comm-ss-mauritii-sociorum-martyrum:
+    english_title: Saint Maurice and Companions, Martyrs
+    subjects:
+    - maurice-and-companions
+    meditation_group: martyrs
+  s-lini-papae-martyris:
+    english_title: Saint Linus, Pope and Martyr
+    subjects:
+    - linus-pope-martyr
+    meditation_group: martyrs-popes
+  comm-s-theclae-virginis-martyris:
+    english_title: Saint Thecla, Virgin and Martyr
+    subjects:
+    - thecla-virgin-martyr
+    meditation_group: virgins-martyrs
+  comm-ss-cypriani-iustinae-virginis-martyrum:
+    english_title: Saints Cyprian and Justina, Virgin, Martyrs
+    subjects:
+    - cyprian-and-justina
+    meditation_group: martyrs
+  ss-cosmae-damiani-martyrum:
+    english_title: Saints Cosmas and Damian, Martyrs
+    subjects:
+    - cosmas-and-damian
+    meditation_group: martyrs
+  s-wenceslai-ducis-martyris:
+    english_title: Saint Wenceslaus, Duke and Martyr
+    subjects:
+    - wenceslaus-martyr
+    meditation_group: martyrs
+  dedicatione-s-michaelis-archangeli:
+    english_title: Dedication of Saint Michael the Archangel
+    subjects:
+    - michael-archangel
+    meditation_group: angels
+  s-hieronymi-presbyteri-confessoris-ecclesiae-doctoris:
+    english_title: Saint Jerome, Priest, Confessor, and Doctor of the Church
+    subjects:
+    - jerome-doctor
+    meditation_group: doctors
+  comm-s-remigii-episcopi-confessoris:
+    english_title: Saint Remigius of Reims, Bishop and Confessor
+    subjects:
+    - remigius-of-reims
+    meditation_group: pastors-confessors
+  ss-angelorum-custodum:
+    english_title: The Holy Guardian Angels
+    subjects:
+    - guardian-angels
+    meditation_group: angels
+  s-teresiae-a-iesu-infante-virginis:
+    english_title: Saint Thérèse of the Child Jesus, Virgin
+    subjects:
+    - therese-of-lisieux
+    meditation_group: doctors
+  s-francisci-confessoris:
+    english_title: Saint Francis of Assisi, Confessor
+    subjects:
+    - francis-of-assisi
+    meditation_group: monks-abbots
+  comm-ss-placidi-sociorum-martyrum:
+    english_title: Saint Placid and Companions, Martyrs
+    subjects:
+    - placid-and-companions
+    meditation_group: monks-abbots
+  s-brunonis-confessoris:
+    english_title: Saint Bruno, Confessor
+    subjects:
+    - bruno-of-cologne
+    meditation_group: monks-abbots
+  comm-s-marci-papae-confessoris:
+    english_title: Saint Mark, Pope and Confessor
+    subjects:
+    - mark-pope
+    meditation_group: pastors-confessors
+  s-birgittae-viduae:
+    english_title: Saint Bridget of Sweden, Widow
+    subjects:
+    - bridget-of-sweden
+    meditation_group: holy-women
+  comm-ss-sergii-bacchi-marcelli-apuleii:
+    english_title: Saints Sergius, Bacchus, Marcellus, and Apuleius, Martyrs
+    subjects:
+    - sergius-bacchus-marcellus-apuleius
+    meditation_group: martyrs
+  s-ioannis-leonardi-confessoris:
+    english_title: Saint John Leonardi, Confessor
+    subjects:
+    - john-leonardi
+    meditation_group: pastors-confessors
+  comm-ss-dionysii-episcopi-rustici-eleutherii:
+    english_title: Saints Denis, Bishop, Rusticus, and Eleutherius, Martyrs
+    subjects:
+    - denis-and-companions
+    meditation_group: martyrs
+  s-francisci-borgiae-confessoris:
+    english_title: Saint Francis Borgia, Confessor
+    subjects:
+    - francis-borgia
+    meditation_group: pastors-confessors
+  s-eduardi-regis-confessoris:
+    english_title: Saint Edward the Confessor, King
+    subjects:
+    - edward-the-confessor
+    meditation_group: pastors-confessors
+  s-callisti-i-papae-martyris:
+    english_title: Saint Callistus I, Pope and Martyr
+    subjects:
+    - callistus-i-pope-martyr
+    meditation_group: martyrs-popes
+  s-teresiae-virginis:
+    english_title: Saint Teresa of Jesus (of Ávila), Virgin
+    subjects:
+    - teresa-of-avila
+    meditation_group: doctors
+  s-hedwigis-viduae:
+    english_title: Saint Hedwig, Widow
+    subjects:
+    - hedwig-of-silesia
+    meditation_group: holy-women
+  s-margaritae-mariae-alacoque-virginis:
+    english_title: Saint Margaret Mary Alacoque, Virgin
+    subjects:
+    - margaret-mary-alacoque
+    meditation_group: virgins-religious
+  s-lucae-evangelistae:
+    english_title: Saint Luke, Evangelist
+    subjects:
+    - luke-evangelist
+    meditation_group: apostles-evangelists
+  s-petri-alcantara-confessoris:
+    english_title: Saint Peter of Alcántara, Confessor
+    subjects:
+    - peter-of-alcantara
+    meditation_group: monks-abbots
+  s-ioannis-cantii-confessoris:
+    english_title: Saint John of Kanty, Confessor
+    subjects:
+    - john-of-kanty
+    meditation_group: pastors-confessors
+  comm-s-hilarionis-abbatis:
+    english_title: Saint Hilarion, Abbot
+    subjects:
+    - hilarion-abbot
+    meditation_group: monks-abbots
+  comm-ss-ursulae-ac-sociarum-virginum:
+    english_title: Saint Ursula and Companions, Virgins and Martyrs
+    subjects:
+    - ursula-and-companions
+    meditation_group: virgins-martyrs
+  s-antonii-mariae-claret-episcopi-confessoris:
+    english_title: Saint Anthony Mary Claret, Bishop and Confessor
+    subjects:
+    - anthony-mary-claret
+    meditation_group: pastors-confessors
+  s-raphaelis-archangeli:
+    english_title: Saint Raphael the Archangel
+    subjects:
+    - raphael-archangel
+    meditation_group: angels
+  comm-ss-chrysanthi-dariae-martyrum:
+    english_title: Saints Chrysanthus and Daria, Martyrs
+    subjects:
+    - chrysanthus-and-daria
+    meditation_group: martyrs
+  comm-s-evaristi-papae-martyris:
+    english_title: Saint Evaristus, Pope and Martyr
+    subjects:
+    - evaristus-pope-martyr
+    meditation_group: martyrs-popes
+  ss-simonis-iudae-apostolorum:
+    english_title: Saints Simon and Jude, Apostles
+    subjects:
+    - simon-and-jude-apostles
+    meditation_group: apostles-evangelists
+  omnium-sanctorum:
+    english_title: All Saints
+    subjects:
+    - all-saints
+    meditation_group: all-saints
+  commemoratione-omnium-fidelium-defunctorum:
+    english_title: Commemoration of All the Faithful Departed (All Souls)
+    subjects:
+    - all-souls
+    meditation_group: all-souls
+  s-caroli-episcopi-confessoris:
+    english_title: Saint Charles Borromeo, Bishop and Confessor
+    subjects:
+    - charles-borromeo
+    meditation_group: pastors-confessors
+  comm-ss-vitalis-agricolae-martyrum:
+    english_title: Saints Vitalis and Agricola, Martyrs
+    subjects:
+    - vitalis-and-agricola
+    meditation_group: martyrs
+  comm-ss-quatuor-coronatorum-martyrum:
+    english_title: The Four Crowned Martyrs
+    subjects:
+    - four-crowned-martyrs
+    meditation_group: martyrs
+  dedicatione-archibasilicae-mi-salvatoris:
+    english_title: Dedication of the Archbasilica of the Most Holy Savior (Lateran Basilica)
+    subjects:
+    - dedication-lateran-basilica
+    meditation_group: dedication
+  comm-s-theodori-martyris:
+    english_title: Saint Theodore of Amasea, Martyr
+    subjects:
+    - theodore-of-amasea
+    meditation_group: martyrs
+  s-andreae-avellini-confessoris:
+    english_title: Saint Andrew Avellino, Confessor
+    subjects:
+    - andrew-avellino
+    meditation_group: pastors-confessors
+  comm-ss-tryphonis-respicii-nymphae-virginis:
+    english_title: Saints Tryphon, Respicius, and Nympha, Virgin, Martyrs
+    subjects:
+    - tryphon-respicius-nympha
+    meditation_group: martyrs
+  s-martini-episcopi-confessoris:
+    english_title: Saint Martin of Tours, Bishop and Confessor
+    subjects:
+    - martin-of-tours
+    meditation_group: pastors-confessors
+  comm-s-mennae-martyris:
+    english_title: Saint Menas, Martyr
+    subjects:
+    - menas-martyr
+    meditation_group: martyrs
+  s-martini-i-papae-martyris:
+    english_title: Saint Martin I, Pope and Martyr
+    subjects:
+    - martin-i-pope-martyr
+    meditation_group: martyrs-popes
+  s-didaci-confessoris:
+    english_title: Saint Didacus of Alcalá, Confessor
+    subjects:
+    - didacus-of-alcala
+    meditation_group: monks-abbots
+  s-iosaphat-episcopi-martyris:
+    english_title: Saint Josaphat, Bishop and Martyr
+    subjects:
+    - josaphat-kuntsevych
+    meditation_group: martyrs
+  s-alberti-magni-episcopi-confessoris-ecclesiae:
+    english_title: Saint Albert the Great, Bishop, Confessor, and Doctor of the Church
+    subjects:
+    - albert-the-great
+    meditation_group: doctors
+  s-gertrudis-virginis:
+    english_title: Saint Gertrude the Great, Virgin
+    subjects:
+    - gertrude-the-great
+    meditation_group: virgins-religious
+  s-gregorii-thaumaturgi-episcopi-confessoris:
+    english_title: Saint Gregory Thaumaturgus, Bishop and Confessor
+    subjects:
+    - gregory-thaumaturgus
+    meditation_group: pastors-confessors
+  dedicatione-basilicarum-ss-petri-pauli-apostolorum:
+    english_title: Dedication of the Basilicas of Saints Peter and Paul, Apostles
+    subjects:
+    - dedication-basilicas-peter-paul
+    meditation_group: dedication
+  s-elisabeth-viduae:
+    english_title: Saint Elizabeth of Hungary, Widow
+    subjects:
+    - elizabeth-of-hungary
+    meditation_group: holy-women
+  comm-s-pontiani-papae-martyris:
+    english_title: Saint Pontian, Pope and Martyr
+    subjects:
+    - pontian-pope-martyr
+    meditation_group: martyrs-popes
+  s-felicis-valois-confessoris:
+    english_title: Saint Felix of Valois, Confessor
+    subjects:
+    - felix-of-valois
+    meditation_group: monks-abbots
+  s-caeciliae-virginis-martyris:
+    english_title: Saint Cecilia, Virgin and Martyr
+    subjects:
+    - cecilia-virgin-martyr
+    meditation_group: virgins-martyrs
+  s-clementis-i-papae-martyris:
+    english_title: Saint Clement I, Pope and Martyr
+    subjects:
+    - clement-i-pope-martyr
+    meditation_group: martyrs-popes
+  comm-s-felicitatis-martyris:
+    english_title: Saint Felicity of Rome, Martyr
+    subjects:
+    - felicity-of-rome
+    meditation_group: martyrs
+  s-ioannis-a-cruce-confessoris-ecclesiae:
+    english_title: Saint John of the Cross, Confessor and Doctor of the Church
+    subjects:
+    - john-of-the-cross
+    meditation_group: doctors
+  comm-s-chrysogoni-martyris:
+    english_title: Saint Chrysogonus, Martyr
+    subjects:
+    - chrysogonus-martyr
+    meditation_group: martyrs
+  s-catharinae-virginis-martyris:
+    english_title: Saint Catherine of Alexandria, Virgin and Martyr
+    subjects:
+    - catherine-of-alexandria
+    meditation_group: virgins-martyrs
+  s-silvestri-abbatis:
+    english_title: Saint Sylvester Gozzolini, Abbot
+    subjects:
+    - sylvester-gozzolini
+    meditation_group: monks-abbots
+  comm-s-petri-alexandrini-episcopi-martyris:
+    english_title: Saint Peter of Alexandria, Bishop and Martyr
+    subjects:
+    - peter-of-alexandria
+    meditation_group: martyrs
+  comm-s-saturnini-martyris:
+    english_title: Saint Saturninus of Rome, Martyr
+    subjects:
+    - saturninus-of-rome
+    meditation_group: martyrs
+  s-andreae-apostoli:
+    english_title: Saint Andrew, Apostle
+    subjects:
+    - andrew-apostle
+    meditation_group: apostles-evangelists
+  s-bibianae-virginis-martyris:
+    english_title: Saint Bibiana, Virgin and Martyr
+    subjects:
+    - bibiana-virgin-martyr
+    meditation_group: virgins-martyrs
+  s-francisci-xaverii-confessoris:
+    english_title: Saint Francis Xavier, Confessor
+    subjects:
+    - francis-xavier
+    meditation_group: pastors-confessors
+  s-petri-chrysologi-episcopi-confessoris-ecclesiae:
+    english_title: Saint Peter Chrysologus, Bishop, Confessor, and Doctor of the Church
+    subjects:
+    - peter-chrysologus
+    meditation_group: doctors
+  comm-s-barbarae-virginis-martyris:
+    english_title: Saint Barbara, Virgin and Martyr
+    subjects:
+    - barbara-virgin-martyr
+    meditation_group: virgins-martyrs
+  comm-s-sabbae-abbatis:
+    english_title: Saint Sabbas, Abbot
+    subjects:
+    - sabbas-abbot
+    meditation_group: monks-abbots
+  s-nicolai-episcopi-confessoris:
+    english_title: Saint Nicholas, Bishop and Confessor
+    subjects:
+    - nicholas-of-myra
+    meditation_group: pastors-confessors
+  s-ambrosii-episcopi-confessoris-ecclesiae-doctoris:
+    english_title: Saint Ambrose, Bishop, Confessor, and Doctor of the Church
+    subjects:
+    - ambrose-of-milan
+    meditation_group: doctors
+  comm-s-melchiadis-papae-martyris:
+    english_title: Saint Miltiades (Melchiades), Pope and Martyr
+    subjects:
+    - miltiades-pope-martyr
+    meditation_group: martyrs-popes
+  s-damasi-i-papae-confessoris:
+    english_title: Saint Damasus I, Pope and Confessor
+    subjects:
+    - damasus-i-pope
+    meditation_group: pastors-confessors
+  s-luciae-virginis-martyris:
+    english_title: Saint Lucy, Virgin and Martyr
+    subjects:
+    - lucy-virgin-martyr
+    meditation_group: virgins-martyrs
+  s-eusebii-episcopi-martyris:
+    english_title: Saint Eusebius of Vercelli, Bishop and Martyr
+    subjects:
+    - eusebius-of-vercelli
+    meditation_group: pastors-confessors
+  s-thomae-apostoli:
+    english_title: Saint Thomas, Apostle
+    subjects:
+    - thomas-apostle
+    meditation_group: apostles-evangelists
+  second-day-within-octave-s-stephani:
+    english_title: Saint Stephen, the First Martyr
+    subjects:
+    - stephen-protomartyr
+    meditation_group: martyrs
+  third-day-within-octave-s-ioannis:
+    english_title: Saint John, Apostle and Evangelist
+    subjects:
+    - john-apostle-evangelist
+    meditation_group: apostles-evangelists
+  fourth-day-within-octave-ss-innocentium:
+    english_title: The Holy Innocents, Martyrs
+    subjects:
+    - holy-innocents
+    meditation_group: martyrs
+  comm-s-thomae-episcopi-martyris:
+    english_title: Saint Thomas Becket, Bishop and Martyr
+    subjects:
+    - thomas-becket
+    meditation_group: martyrs
+  comm-s-silvestri-i-papae-confessoris:
+    english_title: Saint Sylvester I, Pope and Confessor
+    subjects:
+    - sylvester-i-pope
+    meditation_group: pastors-confessors
+  purificatione-beatae-mariae-virginis:
+    english_title: The Purification of the Blessed Virgin Mary
+    subjects:
+    - presentation-purification
+    meditation_group: marian
+  apparitione-beatae-mariae-virginis-immaculatae:
+    english_title: The Apparition of the Immaculate Blessed Virgin Mary (Our Lady of Lourdes)
+    subjects:
+    - our-lady-of-lourdes
+    meditation_group: marian
+  annuntiatio-beatae-mariae-virginis:
+    english_title: The Annunciation of the Blessed Virgin Mary
+    subjects:
+    - annunciation
+    meditation_group: marian
+  comm-septem-dolorum-beatae-mariae-virginis:
+    english_title: Commemoration of the Seven Sorrows of the Blessed Virgin Mary
+    subjects:
+    - our-lady-of-sorrows
+    meditation_group: marian
+  beatae-mariae-virginis-reginae:
+    english_title: Queenship of the Blessed Virgin Mary
+    subjects:
+    - queenship-of-mary
+    meditation_group: marian
+  visitatione-beatae-mariae-virginis:
+    english_title: The Visitation of the Blessed Virgin Mary
+    subjects:
+    - visitation-of-mary
+    meditation_group: marian
+  comm-beatae-mariae-virginis-monte-carmelo:
+    english_title: Our Lady of Mount Carmel
+    subjects:
+    - our-lady-of-mount-carmel
+    meditation_group: marian
+  vigil-assumption:
+    english_title: Vigil of the Assumption of the Blessed Virgin Mary
+    subjects:
+    - assumption-of-mary
+    meditation_group: marian
+  assumptione-beatae-mariae-virginis:
+    english_title: The Assumption of the Blessed Virgin Mary
+    subjects:
+    - assumption-of-mary
+    meditation_group: marian
+  immaculati-cordis-beatae-mariae-virginis:
+    english_title: The Immaculate Heart of the Blessed Virgin Mary
+    subjects:
+    - immaculate-heart-of-mary
+    meditation_group: marian
+  nativitate-beatae-mariae-virginis:
+    english_title: The Nativity of the Blessed Virgin Mary
+    subjects:
+    - nativity-of-mary
+    meditation_group: marian
+  sanctissimi-nominis-beatae-mariae-virginis:
+    english_title: The Most Holy Name of the Blessed Virgin Mary
+    subjects:
+    - most-holy-name-of-mary
+    meditation_group: marian
+  septem-dolorum-beatae-mariae-virginis:
+    english_title: The Seven Sorrows of the Blessed Virgin Mary
+    subjects:
+    - our-lady-of-sorrows
+    meditation_group: marian
+  comm-beatae-mariae-virginis-a-mercede:
+    english_title: Our Lady of Ransom (Mercy)
+    subjects:
+    - our-lady-of-ransom
+    meditation_group: marian
+  beatae-mariae-virginis-a-rosario:
+    english_title: Our Lady of the Rosary
+    subjects:
+    - our-lady-of-the-rosary
+    meditation_group: marian
+  maternitatis-beatae-mariae-virginis:
+    english_title: The Divine Maternity of the Blessed Virgin Mary
+    subjects:
+    - divine-maternity-of-mary
+    meditation_group: marian
+  praesentatione-beatae-mariae-virginis:
+    english_title: The Presentation of the Blessed Virgin Mary
+    subjects:
+    - presentation-of-mary
+    meditation_group: marian
+  conceptione-immaculata-beatae-mariae-virginis:
+    english_title: The Immaculate Conception of the Blessed Virgin Mary
+    subjects:
+    - immaculate-conception
+    meditation_group: marian
+  octava-nativitatis-domini:
+    english_title: Octave Day of the Nativity of the Lord
+    subjects:
+    - octave-of-the-nativity
+    meditation_group: christmas
+  epiphania-domini:
+    english_title: The Epiphany of the Lord
+    subjects:
+    - epiphany-of-the-lord
+    meditation_group: epiphany
+  commemoratione-baptismatis-domini-nostri-iesu-christi:
+    english_title: Commemoration of the Baptism of Our Lord Jesus Christ
+    subjects:
+    - baptism-of-the-lord
+    meditation_group: epiphany
+  pretiosissimi-sanguinis-domini-nostri-iesu-christi:
+    english_title: The Most Precious Blood of Our Lord Jesus Christ
+    subjects:
+    - precious-blood
+    meditation_group: christological
+  transfiguratione-domini-nostri-iesu-christi:
+    english_title: The Transfiguration of Our Lord Jesus Christ
+    subjects:
+    - transfiguration-of-the-lord
+    meditation_group: christological
+  exaltatione-s-crucis:
+    english_title: The Exaltation of the Holy Cross
+    subjects:
+    - exaltation-of-the-holy-cross
+    meditation_group: christological
+  vigil-nativity-lord:
+    english_title: Vigil of the Nativity of the Lord
+    subjects:
+    - nativity-of-the-lord
+    meditation_group: christmas
+  nativitate-domini-octave:
+    english_title: The Nativity of the Lord (Christmas)
+    subjects:
+    - nativity-of-the-lord
+    meditation_group: christmas
+  most-holy-name-of-jesus:
+    english_title: The Most Holy Name of Jesus
+    subjects:
+    - most-holy-name-of-jesus
+    meditation_group: christological
+  holy-family:
+    english_title: The Holy Family of Jesus, Mary, and Joseph
+    subjects:
+    - holy-family
+    meditation_group: christmas
+  ash-wednesday:
+    english_title: Ash Wednesday
+    subjects:
+    - ash-wednesday
+    meditation_group: lent
+  palm-sunday:
+    english_title: Second Sunday of the Passion (Palm Sunday)
+    subjects:
+    - palm-sunday
+    meditation_group: passiontide
+  chrism-mass:
+    english_title: Chrism Mass
+    subjects:
+    - chrism-mass
+    meditation_group: triduum
+  mass-of-the-lords-supper:
+    english_title: Mass of the Lord's Supper (Holy Thursday)
+    subjects:
+    - holy-thursday
+    meditation_group: triduum
+  good-friday:
+    english_title: Good Friday — Solemn Liturgical Action of the Passion and Death of the Lord
+    subjects:
+    - good-friday
+    meditation_group: triduum
+  easter-vigil:
+    english_title: The Easter Vigil
+    subjects:
+    - easter-vigil
+    meditation_group: easter
+  easter-sunday:
+    english_title: Easter Sunday of the Resurrection of the Lord
+    subjects:
+    - easter-sunday
+    meditation_group: easter
+  rogation-mass:
+    english_title: Rogation Days (Greater and Lesser Litanies)
+    subjects:
+    - rogation-days
+    meditation_group: easter
+  ascension:
+    english_title: The Ascension of the Lord
+    subjects:
+    - ascension-of-the-lord
+    meditation_group: ascension
+  pentecost:
+    english_title: Pentecost Sunday
+    subjects:
+    - pentecost-sunday
+    meditation_group: pentecost
+  trinity:
+    english_title: Trinity Sunday (The Most Holy Trinity)
+    subjects:
+    - most-holy-trinity
+    meditation_group: pentecost
+  corpus-christi:
+    english_title: Corpus Christi (The Most Holy Body of Christ)
+    subjects:
+    - corpus-christi
+    meditation_group: christological
+  sacred-heart:
+    english_title: The Most Sacred Heart of Jesus
+    subjects:
+    - most-sacred-heart-of-jesus
+    meditation_group: christological
+  christ-the-king:
+    english_title: Our Lord Jesus Christ the King
+    subjects:
+    - christ-the-king
+    meditation_group: christological
+  missa-de-s-maria-in-sabbato-1:
+    english_title: Mass of Our Lady on Saturday (Advent)
+    subjects:
+    - saturday-office-of-our-lady
+    meditation_group: marian
+  missa-de-s-maria-in-sabbato-2:
+    english_title: Mass of Our Lady on Saturday (Christmas to Purification)
+    subjects:
+    - saturday-office-of-our-lady
+    meditation_group: marian
+  missa-de-s-maria-in-sabbato-3:
+    english_title: Mass of Our Lady on Saturday (After the Purification)
+    subjects:
+    - saturday-office-of-our-lady
+    meditation_group: marian
+  missa-de-s-maria-in-sabbato-4:
+    english_title: Mass of Our Lady on Saturday (Paschaltide)
+    subjects:
+    - saturday-office-of-our-lady
+    meditation_group: marian
+  missa-de-s-maria-in-sabbato-5:
+    english_title: Mass of Our Lady on Saturday (Time after Pentecost)
+    subjects:
+    - saturday-office-of-our-lady
+    meditation_group: marian
+  fifth-day-within-octave:
+    english_title: Fifth Day within the Octave of the Nativity of the Lord
+    subjects:
+    - nativity-of-the-lord
+    meditation_group: christmas
+  sixth-day-within-octave:
+    english_title: Sixth Day within the Octave of the Nativity of the Lord
+    subjects:
+    - nativity-of-the-lord
+    meditation_group: christmas
+  seventh-day-within-octave:
+    english_title: Seventh Day within the Octave of the Nativity of the Lord
+    subjects:
+    - nativity-of-the-lord
+    meditation_group: christmas
+  vigil-of-the-ascension:
+    english_title: Vigil of the Ascension
+    subjects:
+    - ascension-of-the-lord
+    meditation_group: ascension
+  sunday-after-ascension:
+    english_title: Sunday after the Ascension
+    subjects:
+    - ascension-of-the-lord
+    meditation_group: ascension
+  vigil-of-pentecost:
+    english_title: Vigil of Pentecost
+    subjects:
+    - pentecost-sunday
+    meditation_group: pentecost
+  pentecost-monday:
+    english_title: Monday within the Octave of Pentecost
+    subjects: []
+    meditation_group: pentecost
+  pentecost-tuesday:
+    english_title: Tuesday within the Octave of Pentecost
+    subjects: []
+    meditation_group: pentecost
+  pentecost-ember-wednesday:
+    english_title: Ember Wednesday of Pentecost
+    subjects: []
+    meditation_group: pentecost
+  pentecost-thursday:
+    english_title: Thursday within the Octave of Pentecost
+    subjects: []
+    meditation_group: pentecost
+  pentecost-ember-friday:
+    english_title: Ember Friday of Pentecost
+    subjects: []
+    meditation_group: pentecost
+  pentecost-ember-saturday:
+    english_title: Ember Saturday of Pentecost
+    subjects: []
+    meditation_group: pentecost
+postconciliar:
+  saints-basil-great-gregory-nazianzen-bishops:
+    subjects:
+    - basil-the-great
+    - gregory-of-nazianzus
+    meditation_group: doctors
+  saint-raymond-penyafort-priest:
+    subjects:
+    - raymond-of-penyafort
+    meditation_group: pastors-confessors
+  saint-hilary-bishop-doctor-church:
+    subjects:
+    - hilary-of-poitiers
+    meditation_group: doctors
+  saint-anthony-abbot:
+    subjects:
+    - anthony-abbot
+    meditation_group: monks-abbots
+  saint-fabian-pope-martyr:
+    subjects:
+    - fabian-pope-martyr
+    meditation_group: martyrs-popes
+  saint-sebastian-martyr:
+    subjects:
+    - sebastian-martyr
+    meditation_group: martyrs
+  saint-agnes-virgin-martyr:
+    subjects:
+    - agnes-virgin-martyr
+    meditation_group: virgins-martyrs
+  saint-vincent-deacon-martyr:
+    subjects:
+    - vincent-deacon-martyr
+    meditation_group: martyrs
+  saint-francis-sales-bishop-doctor-church:
+    subjects:
+    - francis-de-sales
+    meditation_group: doctors
+  conversion-saint-paul-apostle:
+    subjects:
+    - paul-apostle
+    meditation_group: apostles-evangelists
+  saints-timothy-titus-bishops:
+    subjects:
+    - timothy-bishop-martyr
+    - titus-bishop
+    meditation_group: apostles-evangelists
+  saint-angela-merici-virgin:
+    subjects:
+    - angela-merici
+    meditation_group: virgins-religious
+  saint-thomas-aquinas-priest-doctor-church:
+    subjects:
+    - thomas-aquinas
+    meditation_group: doctors
+  saint-john-bosco-priest:
+    subjects:
+    - john-bosco
+    meditation_group: pastors-confessors
+  saint-blaise-bishop-martyr:
+    subjects:
+    - blaise-bishop-martyr
+    meditation_group: martyrs
+  saint-ansgar-bishop:
+    subjects:
+    - ansgar-bishop
+    meditation_group: pastors-confessors
+  saint-agatha-virgin-martyr:
+    subjects:
+    - agatha-virgin-martyr
+    meditation_group: virgins-martyrs
+  saints-paul-miki-companions-martyrs:
+    subjects:
+    - paul-miki-and-companions
+    meditation_group: martyrs
+  saint-jerome-emiliani:
+    subjects:
+    - jerome-emiliani
+    meditation_group: pastors-confessors
+  saint-josephine-bakhita-virgin:
+    subjects:
+    - josephine-bakhita
+    meditation_group: virgins-religious
+  saint-scholastica-virgin:
+    subjects:
+    - scholastica-virgin
+    meditation_group: virgins-religious
+  saints-cyril-monk-methodius-bishop:
+    subjects:
+    - cyril-and-methodius
+    meditation_group: pastors-confessors
+  seven-holy-founders-servite-order:
+    subjects:
+    - seven-holy-founders-servites
+    meditation_group: monks-abbots
+  saint-peter-damian-bishop-doctor-church:
+    subjects:
+    - peter-damian
+    meditation_group: doctors
+  chair-saint-peter-apostle:
+    subjects:
+    - chair-of-saint-peter
+    meditation_group: apostles-evangelists
+  saint-polycarp-bishop-martyr:
+    subjects:
+    - polycarp-of-smyrna
+    meditation_group: martyrs
+  saint-gregory-narek-abbot-doctor-church:
+    subjects:
+    - gregory-of-narek
+    meditation_group: doctors
+  saint-casimir:
+    subjects:
+    - casimir-of-poland
+    meditation_group: pastors-confessors
+  saints-perpetua-felicity-martyrs:
+    subjects:
+    - perpetua-and-felicity
+    meditation_group: martyrs
+  saint-john-god-religious:
+    subjects:
+    - john-of-god
+    meditation_group: pastors-confessors
+  saint-frances-rome-religious:
+    subjects:
+    - frances-of-rome
+    meditation_group: holy-women
+  saint-patrick-bishop:
+    subjects:
+    - patrick-bishop
+    meditation_group: pastors-confessors
+  saint-cyril-jerusalem-bishop-doctor-church:
+    subjects:
+    - cyril-of-jerusalem
+    meditation_group: doctors
+  saint-joseph-spouse-blessed-virgin-mary:
+    subjects:
+    - joseph-spouse-of-mary
+    meditation_group: marian-joseph
+  saint-turibius-mogrovejo-bishop:
+    subjects:
+    - turibius-of-mogrovejo
+    meditation_group: pastors-confessors
+  saint-francis-paola-hermit:
+    subjects:
+    - francis-of-paola
+    meditation_group: monks-abbots
+  saint-isidore-bishop-doctor-church:
+    subjects:
+    - isidore-of-seville
+    meditation_group: doctors
+  saint-vincent-ferrer-priest:
+    subjects:
+    - vincent-ferrer
+    meditation_group: pastors-confessors
+  saint-john-baptist-la-salle-priest:
+    subjects:
+    - john-baptist-de-la-salle
+    meditation_group: pastors-confessors
+  saint-stanislaus-bishop-martyr:
+    subjects:
+    - stanislaus-bishop-martyr
+    meditation_group: martyrs
+  saint-martin-i-pope-martyr:
+    subjects:
+    - martin-i-pope-martyr
+    meditation_group: martyrs-popes
+  saint-anselm-bishop-doctor-church:
+    subjects:
+    - anselm-of-canterbury
+    meditation_group: doctors
+  saint-george-martyr:
+    subjects:
+    - george-martyr
+    meditation_group: martyrs
+  saint-adalbert-bishop-martyr:
+    subjects:
+    - adalbert-of-prague
+    meditation_group: martyrs
+  saint-fidelis-sigmaringen-priest-martyr:
+    subjects:
+    - fidelis-of-sigmaringen
+    meditation_group: martyrs
+  saint-mark-evangelist:
+    subjects:
+    - mark-evangelist
+    meditation_group: apostles-evangelists
+  saint-peter-chanel-priest-martyr:
+    subjects:
+    - peter-chanel
+    meditation_group: martyrs
+  saint-louis-grignion-montfort-priest:
+    subjects:
+    - louis-de-montfort
+    meditation_group: marian
+  saint-catherine-siena-virgin-doctor-church:
+    subjects:
+    - catherine-of-siena
+    meditation_group: doctors
+  saint-pius-v-pope:
+    subjects:
+    - pius-v-pope
+    meditation_group: pastors-confessors
+  saint-joseph-worker:
+    subjects:
+    - joseph-the-worker
+    meditation_group: marian-joseph
+  saint-athanasius-bishop-doctor-church:
+    subjects:
+    - athanasius-of-alexandria
+    meditation_group: doctors
+  saints-philip-james-apostles:
+    subjects:
+    - philip-and-james-apostles
+    meditation_group: apostles-evangelists
+  saint-john-avila-priest-doctor-church:
+    subjects:
+    - john-of-avila
+    meditation_group: doctors
+  saints-nereus-achilleus-martyrs:
+    subjects:
+    - nereus-and-achilleus
+    meditation_group: martyrs
+  saint-pancras-martyr:
+    subjects:
+    - pancras-martyr
+    meditation_group: martyrs
+  saint-matthias-apostle:
+    subjects:
+    - matthias-apostle
+    meditation_group: apostles-evangelists
+  saint-john-i-pope-martyr:
+    subjects:
+    - john-i-pope-martyr
+    meditation_group: martyrs-popes
+  saint-bernardine-siena-priest:
+    subjects:
+    - bernardine-of-siena
+    meditation_group: pastors-confessors
+  saints-christopher-magallanes-priest-companions-martyrs:
+    subjects:
+    - christopher-magallanes-and-companions
+    meditation_group: martyrs
+  saint-rita-cascia-religious:
+    subjects:
+    - rita-of-cascia
+    meditation_group: holy-women
+  saint-bede-venerable-priest-doctor-church:
+    subjects:
+    - bede-the-venerable
+    meditation_group: doctors
+  saint-gregory-vii-pope:
+    subjects:
+    - gregory-vii-pope
+    meditation_group: pastors-confessors
+  saint-mary-magdalene-pazzi-virgin:
+    subjects:
+    - mary-magdalene-de-pazzi
+    meditation_group: virgins-religious
+  saint-philip-neri-priest:
+    subjects:
+    - philip-neri
+    meditation_group: pastors-confessors
+  saint-augustine-canterbury-bishop:
+    subjects:
+    - augustine-of-canterbury
+    meditation_group: pastors-confessors
+  saint-paul-vi-pope:
+    subjects:
+    - paul-vi-pope
+    meditation_group: pastors-confessors
+  saint-justin-martyr:
+    subjects:
+    - justin-martyr
+    meditation_group: martyrs
+  saints-marcellinus-peter-martyrs:
+    subjects:
+    - marcellinus-and-peter
+    meditation_group: martyrs
+  saints-charles-lwanga-companions-martyrs:
+    subjects:
+    - charles-lwanga-and-companions
+    meditation_group: martyrs
+  saint-boniface-bishop-martyr:
+    subjects:
+    - boniface-of-mainz
+    meditation_group: martyrs
+  saint-norbert-bishop:
+    subjects:
+    - norbert-bishop
+    meditation_group: pastors-confessors
+  saint-ephrem-deacon-doctor-church:
+    subjects:
+    - ephrem-the-syrian
+    meditation_group: doctors
+  saint-barnabas-apostle:
+    subjects:
+    - barnabas-apostle
+    meditation_group: apostles-evangelists
+  saint-anthony-padua-priest-doctor-church:
+    subjects:
+    - anthony-of-padua
+    meditation_group: doctors
+  saint-romuald-abbot:
+    subjects:
+    - romuald-abbot
+    meditation_group: monks-abbots
+  saint-aloysius-gonzaga-religious:
+    subjects:
+    - aloysius-gonzaga
+    meditation_group: pastors-confessors
+  saint-paulinus-nola-bishop:
+    subjects:
+    - paulinus-of-nola
+    meditation_group: pastors-confessors
+  saints-john-fisher-bishop-thomas-more:
+    subjects:
+    - john-fisher-and-thomas-more
+    meditation_group: martyrs
+  nativity-saint-john-baptist:
+    subjects:
+    - john-the-baptist
+    meditation_group: saints-john-baptist
+  saint-cyril-alexandria-bishop-doctor-church:
+    subjects:
+    - cyril-of-alexandria
+    meditation_group: doctors
+  saint-irenaeus-bishop-martyr-doctor-church:
+    subjects:
+    - irenaeus-of-lyons
+    meditation_group: doctors
+  saints-peter-paul-apostles:
+    subjects:
+    - peter-apostle
+    - paul-apostle
+    meditation_group: apostles-evangelists
+  first-martyrs-holy-roman-church:
+    subjects:
+    - first-martyrs-of-rome
+    meditation_group: martyrs
+  saint-thomas-apostle:
+    subjects:
+    - thomas-apostle
+    meditation_group: apostles-evangelists
+  saint-elizabeth-portugal:
+    subjects:
+    - elizabeth-of-portugal
+    meditation_group: holy-women
+  saint-anthony-zaccaria-priest:
+    subjects:
+    - anthony-mary-zaccaria
+    meditation_group: pastors-confessors
+  saint-maria-goretti-virgin-martyr:
+    subjects:
+    - maria-goretti
+    meditation_group: virgins-martyrs
+  saints-augustine-zhao-rong-priest-companions:
+    subjects:
+    - augustine-zhao-rong-and-companions
+    meditation_group: martyrs
+  saint-benedict-abbot:
+    subjects:
+    - benedict-of-nursia
+    meditation_group: monks-abbots
+  saint-henry:
+    subjects:
+    - henry-emperor
+    meditation_group: pastors-confessors
+  saint-camillus-lellis-priest:
+    subjects:
+    - camillus-de-lellis
+    meditation_group: pastors-confessors
+  saint-bonaventure-bishop-doctor-church:
+    subjects:
+    - bonaventure
+    meditation_group: doctors
+  saint-apollinaris-bishop-martyr:
+    subjects:
+    - apollinaris-of-ravenna
+    meditation_group: martyrs
+  saint-lawrence-brindisi-priest-doctor-church:
+    subjects:
+    - lawrence-of-brindisi
+    meditation_group: doctors
+  saint-mary-magdalene:
+    subjects:
+    - mary-magdalene
+    meditation_group: holy-women
+  saint-bridget-religious:
+    subjects:
+    - bridget-of-sweden
+    meditation_group: holy-women
+  saint-sharbel-makhluf-priest:
+    subjects:
+    - sharbel-makhluf
+    meditation_group: monks-abbots
+  saint-james-apostle:
+    subjects:
+    - james-the-greater-apostle
+    meditation_group: apostles-evangelists
+  saints-joachim-anne-parents-blessed-virgin:
+    subjects:
+    - joachim-father-of-mary
+    - anne-mother-of-mary
+    meditation_group: marian
+  saints-martha-mary-lazarus:
+    subjects:
+    - martha-of-bethany
+    - mary-and-lazarus-of-bethany
+    meditation_group: holy-women
+  saint-peter-chrysologus-bishop-doctor-church:
+    subjects:
+    - peter-chrysologus
+    meditation_group: doctors
+  saint-ignatius-loyola-priest:
+    subjects:
+    - ignatius-of-loyola
+    meditation_group: pastors-confessors
+  saint-alphonsus-liguori-bishop-doctor-church:
+    subjects:
+    - alphonsus-liguori
+    meditation_group: doctors
+  saint-eusebius-vercelli-bishop:
+    subjects:
+    - eusebius-of-vercelli
+    meditation_group: pastors-confessors
+  saint-peter-julian-eymard-priest:
+    subjects:
+    - peter-julian-eymard
+    meditation_group: pastors-confessors
+  saint-john-vianney-priest:
+    subjects:
+    - john-vianney
+    meditation_group: pastors-confessors
+  dedication-basilica-saint-mary-major:
+    subjects:
+    - dedication-saint-mary-major
+    meditation_group: marian
+  saints-sixtus-ii-pope-companions-martyrs:
+    subjects:
+    - sixtus-ii-and-companions
+    meditation_group: martyrs-popes
+  saint-cajetan-priest:
+    subjects:
+    - cajetan-of-thiene
+    meditation_group: pastors-confessors
+  saint-dominic-priest:
+    subjects:
+    - dominic-de-guzman
+    meditation_group: pastors-confessors
+  saint-teresa-benedicta-cross-virgin-martyr:
+    subjects:
+    - teresa-benedicta-of-the-cross
+    meditation_group: virgins-martyrs
+  saint-lawrence-deacon-martyr:
+    subjects:
+    - lawrence-deacon-martyr
+    meditation_group: martyrs
+  saint-clare-virgin:
+    subjects:
+    - clare-of-assisi
+    meditation_group: virgins-religious
+  saint-jane-frances-chantal-religious:
+    subjects:
+    - jane-frances-de-chantal
+    meditation_group: holy-women
+  saints-pontian-pope-hippolytus-priest-martyrs:
+    subjects:
+    - pontian-pope-martyr
+    - hippolytus-of-rome
+    meditation_group: martyrs-popes
+  saint-maximilian-mary-kolbe-priest-martyr:
+    subjects:
+    - maximilian-kolbe
+    meditation_group: martyrs
+  saint-stephen-hungary:
+    subjects:
+    - stephen-of-hungary
+    meditation_group: pastors-confessors
+  saint-john-eudes-priest:
+    subjects:
+    - john-eudes
+    meditation_group: pastors-confessors
+  saint-bernard-abbot-doctor-church:
+    subjects:
+    - bernard-of-clairvaux
+    meditation_group: doctors
+  saint-pius-x-pope:
+    subjects:
+    - pius-x-pope
+    meditation_group: pastors-confessors
+  saint-rose-lima-virgin:
+    subjects:
+    - rose-of-lima
+    meditation_group: virgins-religious
+  saint-bartholomew-apostle:
+    subjects:
+    - bartholomew-apostle
+    meditation_group: apostles-evangelists
+  saint-louis:
+    subjects:
+    - louis-ix-of-france
+    meditation_group: pastors-confessors
+  saint-joseph-calasanz-priest:
+    subjects:
+    - joseph-calasanz
+    meditation_group: pastors-confessors
+  saint-monica:
+    subjects:
+    - monica-widow
+    meditation_group: holy-women
+  saint-augustine-bishop-doctor-church:
+    subjects:
+    - augustine-of-hippo
+    meditation_group: doctors
+  passion-saint-john-baptist:
+    subjects:
+    - john-the-baptist
+    meditation_group: saints-john-baptist
+  saint-gregory-great-pope-doctor-church:
+    subjects:
+    - gregory-the-great
+    meditation_group: doctors
+  saint-teresa-calcutta-virgin:
+    subjects:
+    - teresa-of-calcutta
+    meditation_group: virgins-religious
+  saint-peter-claver-priest:
+    subjects:
+    - peter-claver
+    meditation_group: pastors-confessors
+  most-holy-name-mary:
+    subjects:
+    - most-holy-name-of-mary
+    meditation_group: marian
+  saint-john-chrysostom-bishop-doctor-church:
+    subjects:
+    - john-chrysostom
+    meditation_group: doctors
+  saints-cornelius-pope-cyprian-bishop-martyrs:
+    subjects:
+    - cornelius-and-cyprian
+    meditation_group: martyrs
+  saint-robert-bellarmine-bishop-doctor-church:
+    subjects:
+    - robert-bellarmine
+    meditation_group: doctors
+  saint-hildegard-bingen-virgin-doctor-church:
+    subjects:
+    - hildegard-of-bingen
+    meditation_group: doctors
+  saint-januarius-bishop-martyr:
+    subjects:
+    - januarius-and-companions
+    meditation_group: martyrs
+  saints-andrew-kim-tae-gon-priest:
+    subjects:
+    - andrew-kim-tae-gon-and-companions
+    meditation_group: martyrs
+  saint-matthew-apostle-evangelist:
+    subjects:
+    - matthew-apostle-evangelist
+    meditation_group: apostles-evangelists
+  saint-pius-pietrelcina-priest:
+    subjects:
+    - pius-of-pietrelcina
+    meditation_group: monks-abbots
+  saints-cosmas-damian-martyrs:
+    subjects:
+    - cosmas-and-damian
+    meditation_group: martyrs
+  saint-vincent-paul-priest:
+    subjects:
+    - vincent-de-paul
+    meditation_group: pastors-confessors
+  saint-wenceslaus-martyr:
+    subjects:
+    - wenceslaus-martyr
+    meditation_group: martyrs
+  saints-lawrence-ruiz-companions-martyrs:
+    subjects:
+    - lawrence-ruiz-and-companions
+    meditation_group: martyrs
+  saints-michael-gabriel-raphael-archangels:
+    subjects:
+    - michael-archangel
+    - gabriel-archangel
+    - raphael-archangel
+    meditation_group: angels
+  saint-jerome-priest-doctor-church:
+    subjects:
+    - jerome-doctor
+    meditation_group: doctors
+  saint-therese-child-jesus-virgin-doctor:
+    subjects:
+    - therese-of-lisieux
+    meditation_group: doctors
+  holy-guardian-angels:
+    subjects:
+    - guardian-angels
+    meditation_group: angels
+  saint-francis-assisi:
+    subjects:
+    - francis-of-assisi
+    meditation_group: monks-abbots
+  saint-faustina-kowalska-virgin:
+    subjects:
+    - faustina-kowalska
+    meditation_group: virgins-religious
+  saint-bruno-priest:
+    subjects:
+    - bruno-of-cologne
+    meditation_group: monks-abbots
+  saints-denis-bishop-companions-martyrs:
+    subjects:
+    - denis-and-companions
+    meditation_group: martyrs
+  saint-john-leonardi-priest:
+    subjects:
+    - john-leonardi
+    meditation_group: pastors-confessors
+  saint-john-henry-newman-priest-doctor:
+    subjects:
+    - john-henry-newman
+    meditation_group: doctors
+  saint-john-xxiii-pope:
+    subjects:
+    - john-xxiii-pope
+    meditation_group: pastors-confessors
+  saint-callistus-i-pope-martyr:
+    subjects:
+    - callistus-i-pope-martyr
+    meditation_group: martyrs-popes
+  saint-teresa-jesus-virgin-doctor-church:
+    subjects:
+    - teresa-of-avila
+    meditation_group: doctors
+  saint-hedwig-religious:
+    subjects:
+    - hedwig-of-silesia
+    meditation_group: holy-women
+  saint-margaret-mary-alacoque-virgin:
+    subjects:
+    - margaret-mary-alacoque
+    meditation_group: virgins-religious
+  saint-ignatius-antioch-bishop-martyr:
+    subjects:
+    - ignatius-of-antioch
+    meditation_group: martyrs
+  saint-luke-evangelist:
+    subjects:
+    - luke-evangelist
+    meditation_group: apostles-evangelists
+  saints-john-brebeuf-isaac-jogues-priests:
+    subjects:
+    - north-american-martyrs
+    meditation_group: martyrs
+  saint-paul-cross-priest:
+    subjects:
+    - paul-of-the-cross
+    meditation_group: pastors-confessors
+  saint-john-paul-ii-pope:
+    subjects:
+    - john-paul-ii-pope
+    meditation_group: pastors-confessors
+  saint-john-capistrano-priest:
+    subjects:
+    - john-of-capistrano
+    meditation_group: pastors-confessors
+  saint-anthony-mary-claret-bishop:
+    subjects:
+    - anthony-mary-claret
+    meditation_group: pastors-confessors
+  saints-simon-jude-apostles:
+    subjects:
+    - simon-and-jude-apostles
+    meditation_group: apostles-evangelists
+  all-saints:
+    subjects:
+    - all-saints
+    meditation_group: all-saints
+  commemoration-all-faithful-departed-all-souls:
+    subjects:
+    - all-souls
+    meditation_group: all-souls
+  saint-martin-porres-religious:
+    subjects:
+    - martin-de-porres
+    meditation_group: monks-abbots
+  saint-charles-borromeo-bishop:
+    subjects:
+    - charles-borromeo
+    meditation_group: pastors-confessors
+  dedication-lateran-basilica:
+    subjects:
+    - dedication-lateran-basilica
+    meditation_group: dedication
+  saint-leo-great-pope-doctor-church:
+    subjects:
+    - leo-the-great
+    meditation_group: doctors
+  saint-martin-tours-bishop:
+    subjects:
+    - martin-of-tours
+    meditation_group: pastors-confessors
+  saint-josaphat-bishop-martyr:
+    subjects:
+    - josaphat-kuntsevych
+    meditation_group: martyrs
+  saint-albert-great-bishop-doctor-church:
+    subjects:
+    - albert-the-great
+    meditation_group: doctors
+  saint-margaret-scotland:
+    subjects:
+    - margaret-of-scotland
+    meditation_group: holy-women
+  saint-gertrude-virgin:
+    subjects:
+    - gertrude-the-great
+    meditation_group: virgins-religious
+  saint-elizabeth-hungary-religious:
+    subjects:
+    - elizabeth-of-hungary
+    meditation_group: holy-women
+  dedication-basilicas-saints-peter-paul-apostles:
+    subjects:
+    - dedication-basilicas-peter-paul
+    meditation_group: dedication
+  saint-cecilia-virgin-martyr:
+    subjects:
+    - cecilia-virgin-martyr
+    meditation_group: virgins-martyrs
+  saint-clement-i-pope-martyr:
+    subjects:
+    - clement-i-pope-martyr
+    meditation_group: martyrs-popes
+  saint-columban-abbot:
+    subjects:
+    - columban-abbot
+    meditation_group: monks-abbots
+  saints-andrew-dung-lac-priest-companions:
+    subjects:
+    - vietnamese-martyrs
+    meditation_group: martyrs
+  saint-catherine-alexandria-virgin-martyr:
+    subjects:
+    - catherine-of-alexandria
+    meditation_group: virgins-martyrs
+  saint-andrew-apostle:
+    subjects:
+    - andrew-apostle
+    meditation_group: apostles-evangelists
+  saint-francis-xavier-priest:
+    subjects:
+    - francis-xavier
+    meditation_group: pastors-confessors
+  saint-john-damascene-priest-doctor-church:
+    subjects:
+    - john-damascene
+    meditation_group: doctors
+  saint-nicholas-bishop:
+    subjects:
+    - nicholas-of-myra
+    meditation_group: pastors-confessors
+  saint-ambrose-bishop-doctor-church:
+    subjects:
+    - ambrose-of-milan
+    meditation_group: doctors
+  saint-juan-diego-cuauhtlatoatzin:
+    subjects:
+    - juan-diego
+    meditation_group: marian
+  saint-damasus-i-pope:
+    subjects:
+    - damasus-i-pope
+    meditation_group: pastors-confessors
+  saint-lucy-virgin-martyr:
+    subjects:
+    - lucy-virgin-martyr
+    meditation_group: virgins-martyrs
+  saint-john-cross-priest-doctor-church:
+    subjects:
+    - john-of-the-cross
+    meditation_group: doctors
+  saint-peter-canisius-priest-doctor-church:
+    subjects:
+    - peter-canisius
+    meditation_group: doctors
+  saint-john-kanty-priest:
+    subjects:
+    - john-of-kanty
+    meditation_group: pastors-confessors
+  saint-stephen-first-martyr:
+    subjects:
+    - stephen-protomartyr
+    meditation_group: martyrs
+  saint-john-apostle-evangelist:
+    subjects:
+    - john-apostle-evangelist
+    meditation_group: apostles-evangelists
+  holy-innocents-martyrs:
+    subjects:
+    - holy-innocents
+    meditation_group: martyrs
+  saint-thomas-becket-bishop-martyr:
+    subjects:
+    - thomas-becket
+    meditation_group: martyrs
+  saint-sylvester-i-pope:
+    subjects:
+    - sylvester-i-pope
+    meditation_group: pastors-confessors
+  mary-holy-mother-god:
+    subjects:
+    - mary-mother-of-god
+    meditation_group: marian
+  our-lady-lourdes:
+    subjects:
+    - our-lady-of-lourdes
+    meditation_group: marian
+  our-lady-fatima:
+    subjects:
+    - our-lady-of-fatima
+    meditation_group: marian
+  visitation-blessed-virgin-mary:
+    subjects:
+    - visitation-of-mary
+    meditation_group: marian
+  our-lady-mount-carmel:
+    subjects:
+    - our-lady-of-mount-carmel
+    meditation_group: marian
+  assumption-blessed-virgin-mary:
+    subjects:
+    - assumption-of-mary
+    meditation_group: marian
+  queenship-blessed-virgin-mary:
+    subjects:
+    - queenship-of-mary
+    meditation_group: marian
+  nativity-blessed-virgin-mary:
+    subjects:
+    - nativity-of-mary
+    meditation_group: marian
+  our-lady-sorrows:
+    subjects:
+    - our-lady-of-sorrows
+    meditation_group: marian
+  our-lady-rosary:
+    subjects:
+    - our-lady-of-the-rosary
+    meditation_group: marian
+  presentation-blessed-virgin-mary:
+    subjects:
+    - presentation-of-mary
+    meditation_group: marian
+  immaculate-conception-blessed-virgin-mary:
+    subjects:
+    - immaculate-conception
+    meditation_group: marian
+  our-lady-loreto:
+    subjects:
+    - our-lady-of-loreto
+    meditation_group: marian
+  our-lady-guadalupe:
+    subjects:
+    - our-lady-of-guadalupe
+    meditation_group: marian
+  most-holy-name-jesus:
+    subjects:
+    - most-holy-name-of-jesus
+    meditation_group: christological
+  epiphany-lord:
+    subjects:
+    - epiphany-of-the-lord
+    meditation_group: epiphany
+  presentation-lord:
+    subjects:
+    - presentation-purification
+    meditation_group: christological
+  annunciation-lord:
+    subjects:
+    - annunciation
+    meditation_group: christological
+  transfiguration-lord:
+    subjects:
+    - transfiguration-of-the-lord
+    meditation_group: christological
+  exaltation-holy-cross:
+    subjects:
+    - exaltation-of-the-holy-cross
+    meditation_group: christological
+  nativity-lord:
+    subjects:
+    - nativity-of-the-lord
+    meditation_group: christmas
+  nativity:
+    subjects:
+    - nativity-of-the-lord
+    meditation_group: christmas
+  holy-family:
+    subjects:
+    - holy-family
+    meditation_group: christmas
+  mary-mother-of-god:
+    subjects:
+    - mary-mother-of-god
+    meditation_group: marian
+  epiphany:
+    subjects:
+    - epiphany-of-the-lord
+    meditation_group: epiphany
+  baptism-of-the-lord:
+    subjects:
+    - baptism-of-the-lord
+    meditation_group: epiphany
+  ash-wednesday:
+    subjects:
+    - ash-wednesday
+    meditation_group: lent
+  palm-sunday:
+    subjects:
+    - palm-sunday
+    meditation_group: passiontide
+  chrism-mass:
+    subjects:
+    - chrism-mass
+    meditation_group: triduum
+  mass-of-the-lords-supper:
+    subjects:
+    - holy-thursday
+    meditation_group: triduum
+  good-friday:
+    subjects:
+    - good-friday
+    meditation_group: triduum
+  easter-vigil:
+    subjects:
+    - easter-vigil
+    meditation_group: easter
+  easter-sunday:
+    subjects:
+    - easter-sunday
+    meditation_group: easter
+  ascension:
+    subjects:
+    - ascension-of-the-lord
+    meditation_group: ascension
+  pentecost:
+    subjects:
+    - pentecost-sunday
+    meditation_group: pentecost
+  blessed-virgin-mary-mother-church:
+    subjects:
+    - mary-mother-of-the-church
+    meditation_group: marian
+  most-holy-trinity:
+    subjects:
+    - most-holy-trinity
+    meditation_group: pentecost
+  corpus-christi:
+    subjects:
+    - corpus-christi
+    meditation_group: christological
+  most-sacred-heart-jesus:
+    subjects:
+    - most-sacred-heart-of-jesus
+    meditation_group: christological
+  immaculate-heart-blessed-virgin-mary:
+    subjects:
+    - immaculate-heart-of-mary
+    meditation_group: marian
+  christ-the-king:
+    subjects:
+    - christ-the-king
+    meditation_group: christological

@@ -280,7 +280,7 @@ override _TRIPTYCH_BOUNDED_PDF_JOB_OPTION = $(if $(strip $(_TRIPTYCH_MAKE_PARALL
 	check-snapshot-delivery check-papal-inputs \
 	prepare-browser-data check-browser-products check-corpus-index deployment-source-gates \
 	pages-site pages-site-members pages-source-checks pages-protected-writer public-site-artifact pages-native-reference \
-	deployment-calendar-days deployment-calendar-masses deployment-calendar-rubrics deployment-propers \
+	deployment-calendar-days deployment-calendar-ics deployment-calendar-masses deployment-calendar-rubrics deployment-propers \
 	check-source-evidence print-document \
 	check-source-inventory check-source-inventory-tool \
 	check-source-family-migration check-source-family-migration-tool \
@@ -537,7 +537,7 @@ DEPLOYMENT_SOURCE_MEMBERS := check-document-catalogue check-curriculum-source-ri
 	check-proper-chronology-current check-source-graph check-document-schemas \
 	deployment-calendar-masses check-generated-documents-current \
 	check-artifact-delivery check-snapshot-delivery check-papal-inputs \
-	deployment-calendar-days deployment-propers deployment-calendar-rubrics check-mass-ordinary
+	deployment-calendar-days deployment-propers deployment-calendar-rubrics deployment-calendar-ics check-mass-ordinary
 
 # The print partitions and corpus runner own the canonical checks; the site
 # writer runs its rights prerequisite. Every other deployment gate belongs to
@@ -619,6 +619,9 @@ deployment-propers: | prepare-browser-data
 
 deployment-calendar-rubrics: | prepare-browser-data
 	@$(PYTHON) tools/tpt calendar-rubrics check
+
+deployment-calendar-ics:
+	@$(PYTHON) tools/tpt calendar-ics check
 
 # Research replay is explicit and may require already hydrated evidence. It
 # never downloads it automatically. The publication gate above remains useful
