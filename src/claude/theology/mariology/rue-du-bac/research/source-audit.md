@@ -1,0 +1,120 @@
+# Rue du Bac 1830 — source audit
+
+Provider: Anthropic Claude. Every check below was made on 2026-12-09
+against the named witness (a downloaded scan or OCR text, a tracked
+library text, or a fetched web page). "Read" means the passage was
+retrieved and read at the stated locus; "image" means the page image
+was viewed as well. No check is recorded here that did not occur.
+Negative results are bounded by the searches described and can be
+corrected by better evidence. All translations in the publication are
+the edition's own; the invocation's English is the received text of
+*The Raccolta* (1910).
+
+## Repository library first
+
+The source library under `src/sources/` was searched before any
+external search. Record searches for Aladel, miraculeuse, Ratisbonne,
+Quélen and "rue du Bac" found no existing record; the official
+volumes and doctrinal texts were then located by volume and title.
+Found and reused: AAS 25, 39, 40 (Holy See OCR scans); ASS 11, 26,
+27, 28, 37 (scans and tracked historical texts); *Decreta authentica*
+vol. 3; *The Raccolta* (1910); *Catholic Encyclopedia* vol. 10 (New
+Advent); *Lumen gentium*; the CCC pages for nn. 67, 970, 2111; *Mater
+Populi Fidelis*; *Ineffabilis Deus* (Italian); *Indulgentiarum
+doctrina* (work record); the 1877 Port-Louis rescript edition; the
+2024 norms (2026-07-25 edition). Not found, and registered for this
+study: Aladel's *Notice* (1835, 1842) and *La Médaille miraculeuse*
+(1878); Bussierre's *Conversion* (1859); John Paul II's 1980 text; the
+chapel's website (four pages); new 2026-12-09 deliveries of the 2024
+norms, the *Enchiridion indulgentiarum* and CCC page P58. The
+registered hashes of the reused AAS, ASS, *Decreta*, *Raccolta*, CE,
+MPF, LG and CCC artifacts match the bytes read on 2026-12-09. The
+*Ineffabilis Deus* page re-fetched on 2026-12-09 differs in bytes from
+the registered 2026-10-26 artifact; its binding claims no inspection.
+
+## The visions and the first witnesses — read
+
+| Witness and locus | Claim served | Limit |
+|---|---|---|
+| Aladel, *Notice historique*, 4th ed., 20 March 1835 (Internet Archive `bub_gb_My9b_0jvs_MC`), title page, pp. 15-18 | title "généralement connue sous le nom de Médaille miraculeuse"; "Vers la fin de l'année 1830, la sœur *"; rays "symbole des grâces que Marie obtient aux hommes ... c'est la France"; promise formula; Aladel's dismissal; "six ou sept mois"; "Plusieurs semaines" then the archbishop's "aucun inconvénient ... rien d'opposé à la foi"; Vachette, end of June 1832; "en disaient assez"; cholera child | text layer; PDF page = printed + 2 |
+| Montreal reprint of the 3rd ed. (Fabre, catalogued 1834; Internet Archive `cihm_32807`) | agrees on "Vers la fin de l'année 1830" | comparison only; not registered |
+| Aladel, *Notice historique*, 8th ed. (Le Clere, 1842; `noticehistorique00unse_1`), avis; pp. 32-37 | 130,000 copies and seven translations; "c'est à l'Église seule ... de prononcer"; nine graces "Constaté", "sans qu'il y ait encore eu ... aucun jugement"; six first graces, "la Médaille qui guérit"; Quélen's 1836 mandement quoted; Naples; the Pope's crucifix ("On nous écrivit" applies to the gifts); Vachette 2 million / 18 million | OCR; the mandement date garbled in OCR, read from 1878 |
+| *La Médaille miraculeuse* (Pillet et Dumoulin, 1878; `lamedaillemiracu00alad`), declaration and avertissement | Urban VIII declaration; "Un Prêtre de la Mission"; Aladel's reasons for brevity; the vision "prépara la définition" | OCR; offsets: biography printed = PDF - 16 |
+| same, pp. 3-52 | birth, Châtillon, seminary 21 April 1830; St Vincent's heart; Eucharistic visions; Aladel's reserve (procès-verbal ms. p. 10); habit January 1831, Enghien; early 1832 visit with Étienne; 30 June, 2,000 medals; "Maintenant il faut la propager"; confraternity words (p. 24); Sister Dufès on the rosary, the dovecote, Sister Angélique, the Commune; the editors' note on error in private revelation (p. 40); 1876 confidences; Lourdes remark; death 31 December 1876; Reuilly vault; 3 January 1877 | OCR |
+| same, pp. 61, 65-84 | "hâta, on peut le dire sans témérité"; three autographs "concordent parfaitement pour le fond"; corrections of style and spelling only; Aladel's notes destroyed; July narrative pp. 67-72; deposition of 16 Feb. 1836 p. 73; 27 November pp. 74-77; reconciliations pp. 77-79; December p. 80; caption and "L'M et les deux cœurs" p. 81; stars p. 76; serpent and statue p. 82; Letaille p. 83 | OCR; images for pp. 69, 76 |
+| same, pp. 85-111 | "autorisation formelle"; design choice; "approbation verbale"; inquiry 16 Feb. 1836, Quentin, 19 sessions; the two customs; five proofs; "ne peut venir que d'une source divine"; "ne prononça point de jugement ... 1839 ... croyances privées"; promoter on the IC movement (p. 101); 1838 rescript, 1839 mandement, litany invocation, other bishops | OCR; image for p. 97 |
+| English translation of 1878 (Philadelphia: Kilner, 1880; `themiraculousmed00aladuoft`; Project Gutenberg 44231); Crapez, *Venerable Sister Catherine Laboure* (1920; `venerablesisterc00crapuoft`); "The Manifestation of the Miraculous Medal" (Project Gutenberg 38966); English Bussierre (`theconversionofm00bussuoft`) | orientation only | not cited; not registered |
+| Bussierre, *Conversion* (Bray, 1859; `conversiondemma00bussgoog`), pp. [v]-ix, 16-18, 25-29, 75-76 | decree of 3 June 1842 (Patrizi, Anivitti, nine witnesses, Trent sess. 25, operative sentence, Tobit 12:7, "Concordat cum originali"); medal and Memorare; 20 January; "JE L'AI VUE" at the Gesù; Ratisbonne's words; abjuration 31 January | title page PDF 9; printed = PDF - 6 in the narrative |
+
+Not obtained: Catherine's autographs; the Laurentin-Roche critical
+edition (1976); the manuscript procès-verbal of 1836 and the
+promoter's report; independent printings of Quélen's 1836 and 1839
+mandements.
+
+## Acts of the Holy See — read
+
+| Source and locus | Claim served | Limit |
+|---|---|---|
+| *Decreta authentica* vol. 3 (Rome, 1900), no. 3419, pp. 78-79 | 1877 dubia and answers, quoted in Latin | image of p. 79 |
+| ASS 11 (1878), pp. 512-514 (tracked text) | Port-Louis version; "neque reprobatas vel damnatas"; attestation 11 Dec. 1878 | OCR text |
+| *Decreta authentica* vol. 3, no. 3810, pp. 253-254 | 1893 catalogue: "Manifestationis B. M. V. Immaculatae, a sacro numismate" among secondary feasts "pro aliquibus locis" | OCR and image |
+| ASS 28, pp. 442-443 | 1895 rite of blessing and imposition | OCR |
+| ASS 37, pp. 11-12, 468 | 1904 brief; 1904 transfer rescript and note (double II class for the C.M.) | OCR |
+| *The Raccolta* (1910), nos. 249 (p. 230), 255 (p. 234) | invocation English; Leo XIII 15 March 1884; Pius X 6 June 1904 | PDF text |
+| AAS 25, pp. 161-163, 217-219, 367-371 | miracles decree; de tuto 1933 (unqualified narration; preparation of the definition "inter cetera"); brief of 28 May 1933 ("ut fertur"; burial; relics; Office and Mass grantees; Children of Mary badge) | OCR |
+| AAS 39, pp. 37-38, 112-113, 377-380, 414-418 | de tuto 1946 ("ut ferunt"; "vel ante dogmaticam definitionem"); consistory of 1947 (pp. 112-113, not used); formula and homily ("ut traditur"; trembling hands); address of 28 July | OCR |
+| AAS 40, pp. 124, 130 | 1948 elogium | OCR |
+| John Paul II, 31 May 1980, French (Holy See website) | prayer text; rays passage | two fetches byte-identical |
+
+## Doctrine and current law — read
+
+LG 60-62 (Holy See English); CCC 67, 970, 1667-1676, 2111 (Holy See
+English pages); *Mater Populi Fidelis* nn. 53-55, 67-69 (no mention of
+the medal, apparitions or Labouré in a literal search of the page
+text); DDF norms of 17 May 2024, nn. 11-13, 17-23, art. 27 (two fetches
+byte-identical); *Enchiridion indulgentiarum*, 4th ed., norms 15-16,
+concessions 1 and 14, invocations appendix and note 3, and the
+*Indulgentiarum doctrina* appendix (norms 4, 14, 17, final
+dispositions) (two fetches byte-identical); *Ineffabilis Deus*,
+Italian, Holy See website: literal search for "medaglia",
+"apparizion", "Labouré", "1830" returned nothing; the passages on the
+petitions to Gregory XVI and Pius IX and on the encyclical of 2
+February 1849 were read.
+
+## Searches with negative or partial results
+
+- **The 1894 feast decrees (23 July, 7 September):** literal searches
+  for "numismat", "Manifestationis" and "Medaglia" in the tracked
+  historical texts of ASS 26 (1893-1894), 27 (1894-1895) and 28
+  (1895-1896) found only the 1895 blessing; *Decreta authentica* vol.
+  3 has only the 1893 catalogue entry. OCR and line-bound limits apply.
+  Reported from the *Catholic Encyclopedia*.
+- **The 1847 rescript:** not located as a document; known from AAS 39
+  p. 415 and the *Catholic Encyclopedia*.
+- **DDF:** the Dicastery's documents index (English, French and
+  Italian lists at doctrinafidei.va) contains no entry for the rue du
+  Bac, the medal or Catherine Labouré.
+- **Archdiocese of Paris:** the diocesan site's search URL returned its
+  home page; the site lists the chapel among places of worship. A web
+  search for an archdiocesan judgment on the visions found none; it
+  surfaced a diocesan article ("La médaille miraculeuse, « un concentré
+  de l'Évangile »") that is not an act and was not used, and a
+  secondary statement (Aleteia, 2020) that Leo XIII "recognized" the
+  apparitions in 1894, recorded in the publication as a later writers'
+  description of the unread decree.
+- **The body:** no record of the 1933 recognition of the remains was
+  located; the 1933 brief and the chapel's pages make no statement
+  about incorruption.
+- **Current calendar and Martyrology:** the current rank of the 27
+  November feast in the Vincentian proper calendars, of St Catherine's
+  memory, and her current Martyrology entry were not verified.
+
+## Chapel website (Chapelle Notre-Dame de la Médaille Miraculeuse)
+
+Pages read: "Les manifestations de la Vierge Marie", "La Médaille
+Miraculeuse", "La Chapelle", "Sainte Catherine Labouré", home page, and
+"Visite du pape Léon XIV en France" (26 September 2026: the chapel
+team took part in the papal visit to France; no visit to the chapel
+and no act are reported). A second fetch the same day differed only in
+the opening-hours widget on two pages. Used at the level of the
+community's own account.

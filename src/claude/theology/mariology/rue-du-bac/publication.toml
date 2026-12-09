@@ -1,0 +1,42 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = 'theology-reference-v1'
+
+[document.main]
+pdftitle = "Rue du Bac 1830: Catherine Labouré, the Miraculous Medal, and the Church's Judgment"
+pdfsubject = '''A source-audited apparition study of the rue du Bac: the reported visions of 1830 to Catherine Labouré in their earliest witnesses, the striking and naming of the medal, the Paris inquiry of 1836, the Roman decree of 1842 on the conversion of Alphonse Ratisbonne, the feast, blessing and indulgences of the medal, Catherine's beatification and canonization, the medal's doctrine within Christ's unique mediation, and the standing of the events today'''
+title = 'Rue du Bac 1830'
+subtitle = "Catherine Labouré, the Miraculous Medal, and the Church's Judgment"
+kind-line = 'A source-audited apparition study'
+description = 'What Catherine Labouré reported in 1830, how the medal was struck and received, and what the Church has judged, granted and taught about it'
+tocdepth = '2'
+emergencystretch = '2.2em'
+contents-style = '\footnotesize'
+headings = 'standard'
+titlepage = 'series-described'
+closing = 'rights'
+body = [
+  'sections/00-july-night',
+  'sections/10-medal-visions',
+  'sections/20-witnesses',
+  'sections/30-medal-struck',
+  'sections/40-inquiry-1836',
+  'sections/50-ratisbonne',
+  'sections/60-catherine',
+  'sections/70-feast-and-favours',
+  'sections/80-grace-and-medal',
+  'sections/85-standing',
+  '''
+\begingroup
+\parindent 0pt
+\theendnotes
+\endgroup''',
+]
+appendix = [
+  { source = 'sections/90-scope-status-qualifications', roles = ['scope-appendix'] },
+  { source = 'sections/99-references', roles = ['references'] },
+  '\sectionguard',
+]

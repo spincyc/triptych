@@ -1,0 +1,39 @@
+% Claude rue du Bac apparition study: leaf-local typesetting primitives. This
+% file owns presentation only; every historical, doctrinal and evidentiary
+% judgment stays in the section files and the research records.
+
+\usepackage{endnotes}
+% Long archival URLs in the references break freely rather than overflow.
+\usepackage{xurl}
+
+% Work titles and untranslated technical terms go through semantic commands
+% so a later style change never requires editing the prose.
+\newcommand{\work}[1]{\textit{#1}}
+\newcommand{\term}[1]{\textit{#1}}
+
+% Operative text: the exact wording of a competent ecclesiastical act, with
+% its authority, date and witness in the frame title. The frame marks quoted
+% source text that is not project-owned expression.
+\newenvironment{operativetext}[1]{%
+  \begin{massbox}{#1}}{\end{massbox}}
+
+% Endnotes carry citations; their heading joins the contents as a section.
+\renewcommand{\enoteheading}{\section{Notes}}
+\renewcommand{\enoteformat}{%
+  \noindent\footnotesize\makebox[2.2em][l]{\theenmark.}\hangindent=2.2em}
+
+% Status card: the controlling-status summary in a titled, breakable frame.
+\newenvironment{statusdossier}[1]{%
+  \begin{massbox}{#1}\small}{\end{massbox}}
+\newcommand{\dosfield}[2]{\par\textbf{#1:} #2}
+
+% Table of acts: date, authority and act, object and formula, standing.
+\newenvironment{actstable}
+{\footnotesize\begin{longtable}{>{\raggedright\arraybackslash}p{0.11\linewidth}>{\raggedright\arraybackslash}p{0.25\linewidth}>{\raggedright\arraybackslash}p{0.38\linewidth}>{\raggedright\arraybackslash}p{0.17\linewidth}}
+\toprule
+\textbf{Date} & \textbf{Authority and act} & \textbf{Object and words} & \textbf{Standing}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot}
+{\end{longtable}}
