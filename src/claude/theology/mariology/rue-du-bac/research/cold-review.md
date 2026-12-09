@@ -86,3 +86,97 @@ Lourdes.
 | CR-024 | Repaired | AAS is expanded in note 1. "(MPF)" dropped. | sections/00-july-night.tex; sections/80-grace-and-medal.tex |
 | CR-025 | Repaired | The translation note was removed from 50; the appendix statement remains. | sections/50-ratisbonne.tex |
 | CR-026 | Repaired | The uncited chapel page was dropped from the References, and its binding removed. | sections/99-references.tex; research/source-bindings.toml |
+
+## Cold review 2
+
+2026-12-09, independent blind reader. Reviewed commit ce33434f92.
+
+The whole work was read in manifest order as its Catholic reader meets it,
+endnotes, appendix and References included. The web edition was then generated
+to an unsealed destination and compared with the source: 83 notes on both sides,
+and the acts table, the status dossier, the four operative frames and the Latin
+italics all survive. `\term` prints bold on the web and the frames gain the
+web's "Operative text" label, both by design. Only then were the research
+records, the review above and the witnesses opened. Paths are relative to the
+leaf. Disposition: CHANGES_REQUIRED.
+
+### First-review findings
+
+| ID | Status | Note |
+| --- | --- | --- |
+| CR-001 | cleared | 10:57-59: Aladel "reported it to the promoter of the diocese"; "sworn" is gone from 80. Agrees with 1878 p. 73. |
+| CR-002 | cleared | 50:17-19 gives the label to Bussierre, who has "la pieuse invocation de saint Bernard" (p. 18). |
+| CR-003 | cleared | 80:142 "names medals once". |
+| CR-004 | cleared | The body no longer narrates searches. The remaining "does not give the decrees' words" (70:79) is a claim-local qualification. |
+| CR-005 | cleared | 85:111-117 states the dogma. The wording of the definition is a new finding (CR2-002). |
+| CR-006 | cleared | Dossier and table labels are reader labels. "known here only" survives only in appendix item (1). |
+| CR-007 | cleared | The rumour is gone from 60 and 85. The closing clause of item (7) is a new finding (CR2-011). |
+| CR-008 | partly | Now said once at 85:5-9, but 30:121-123 keeps the form "The words Aladel quotes do not speak of the visions". Becomes CR2-001. |
+| CR-009 | cleared | Each of the four points now stands once. The cross-reference left in 20 and a new repetition between 70 and 85 are CR2-008 and CR2-007. |
+| CR-010 | cleared | Operative frames now hold only the 1836, 1842, 1877 and 1895 acts. |
+| CR-011 | cleared | The box prints the 1842 text with "etc.", as in the 1842 *Notice* p. 35. |
+| CR-012 | cleared | 80:55-57 "nn. 60, 62; compare ... nn. 969-970". |
+| CR-013 | cleared | 70:157. |
+| CR-014 | cleared | 70:73-86 gives the rank to the editors' note "N. R.". |
+| CR-015 | cleared | 10:99-103 restores the locution (1878 p. 81). Its lead-in is a new finding (CR2-005). |
+| CR-016 | cleared | 60:110-111. Checked against AAS 25 pp. 218, 369 and AAS 39 p. 37. |
+| CR-017 | cleared | 70:20-27 cites Pius XII's note 2 (AAS 39 p. 415, checked); appendix item (5). |
+| CR-018 | cleared | 50:90-93. |
+| CR-019 | cleared | 80:75-88 grounds the reading in the vision's order. See CR2-005 for the stronger ground the source offers. |
+| CR-020 | cleared | The clause is gone from 85 and 90. |
+| CR-021 | cleared | 70:88-91 and the 85 table state the 2002 calendar. |
+| CR-022 | cleared | 10:85. |
+| CR-023 | cleared | `\latin` in the note and References. |
+| CR-024 | cleared | AAS expanded at 00:17; "(MPF)" gone. |
+| CR-025 | cleared | No translation note in 50. The appendix statement's accuracy is CR2-010. |
+| CR-026 | cleared | The three chapel pages listed are all cited (00, 60). |
+
+### New findings
+
+| ID | File:line | Axis | Grade | Defect | Repair direction |
+| --- | --- | --- | --- | --- | --- |
+| CR2-001 | sections/30-medal-struck.tex:121-123 | 2 hedging (and 4 cadence) | blocking (CR-008 partly cleared) | "The words Aladel quotes do not speak of the visions, into which the archbishop's inquiry had sat that spring and summer." The refrain survives as a sentence about what the act is not, after 85:5-9 now says it once. It is also ungrammatical: an inquiry sits, or inquires into. | Cut the sentence. If the timing matters, say it positively ("The archbishop's inquiry into the visions had sat that spring and summer"), or leave it to 40. |
+| CR2-002 | sections/85-standing.tex:111-117 | 5 and 6 | revise | The definition is given as "firmly and inviolably believed", translated from the Holy See's Italian ("fermamente e inviolabilmente"). The bull's Latin reads *firmiter constanterque credendam* (DS 2803). The *Immaculate Conception* monograph (its sections/00-what-the-feast-keeps.tex:26) has "firmly and constantly", so the two works disagree on the words of the dogma the medal confesses. The research bindings record *Ineffabilis Deus* only as cataloged, yet the definition is quoted from it. | Translate the definition from the Latin and cite the Latin text. Match the monograph's wording, and record an inspected witness. |
+| CR2-003 | sections/80-grace-and-medal.tex:160-162 | 5 and 6 | revise | "The promise as Catherine wrote it is attached to dispositions" is stronger than the source. In 1878 p. 76 the great graces are tied to wearing: those who wear it indulgenced "recevront de grandes grâces, surtout en la portant au cou". Only abundance goes with "ceux qui auront confiance". 10:38-40 quotes this correctly, and 80 drops the wearing condition to suit its argument. | Say that the promise ties great graces to wearing the indulgenced medal and abundance to confidence. Let the Catechism on dispositions and superstition, already quoted, carry the doctrine in the study's voice. |
+| CR2-004 | sections/10-medal-visions.tex:82-85 | 5 | revise | "Catherine answered that only the rays remained, and that when the Virgin spoke of the globe she meant the one beneath her feet." In 1878 p. 78 her answer is reported in the past ("répondit qu'il ne restait plus que des rayons"). The clause after the semicolon is in the present ("quand la sainte Vierge parle du globe elle désigne celui qui est sous ses pieds") and reads as the editors' harmonizing gloss, which their next paragraph continues ("Ainsi l'on peut penser et dire"). The study gives the gloss to Catherine. | Give Catherine only the answer about the rays. Attribute the reading of the globe beneath her feet to the 1878 editors. |
+| CR2-005 | sections/10-medal-visions.tex:99-103; sections/80-grace-and-medal.tex:75-88 | 4 missed moment (and 5) | revise | Catherine introduces the "obtains" locution herself (1878 p. 81): "Vous dire ce que j'ai appris au moment où la sainte Vierge offrait le globe à Notre-Seigneur, cela est impossible à rendre ... Une voix se fit entendre". She ties the locution to the offering of the globe. The study omits her lead-in, and 80 rests its reading of the two sentences on the vision's order and the editors' gloss (pp. 75, 77) when her own words supply it. | Quote her lead-in in 10. In 80, rest the reading first on her words and then on the editors'. |
+| CR2-006 | sections/80-grace-and-medal.tex:13-15 | 6 | revise | "Where the Church's own texts touch the point, they speak in the second way" (obtaining, not giving). Papal texts did use the language of giving. Pius X's *Ad diem illum* (1904) calls Mary the dispenser of all the gifts Christ won, and *Mater Populi Fidelis* cites that encyclical and Leo XIII's among the texts whose language it qualifies. As stated, the sentence is broader than true. | Restrict it to the texts on the medal (the 1895 blessing and the 1980 prayer). Alternatively, say that older papal texts spoke of Mary as dispenser and that the 2025 note sets that language within her intercession. |
+| CR2-007 | sections/70-feast-and-favours.tex:3-6; sections/85-standing.tex:13-14 | 1 self-narration (and 4) | revise | The same plan-pointing sentence appears twice: "each is dated below, in its own terms, with what has become of it" and "The table gives each act in order, in its own words, with what has become of it". Both describe the study rather than the acts, and together they make a new refrain. | Cut both. Open 70 with the first act, and let the table's column heads speak. |
+| CR2-008 | sections/20-witnesses.tex:95-98 | 8 structure (and 4) | revise | "... taken up below under 'The Rays, the Invocation and the One Mediator.'" points the reader to a section title. The sentence also presents "which I pour out" against "which she obtains" as a difference between Catherine and Aladel, though Catherine's own accounts carry both (1878 pp. 76, 81). | State the difference in one clause with its sources (Catherine's November and December sentences, Aladel's "obtains") and drop the cross-reference. |
+| CR2-009 | sections/85-standing.tex:136-142 | 6 | revise | "The papal acts ... speak of her visions as reported. The Congregation's decree of 1933 and the Martyrology of 1948 state the manifestation plainly." The Congregation's decree *de tuto* of 8 December 1946 also qualifies ("apparitiones, ut ferunt", AAS 39 p. 37), as the table above shows, so the contrast between papal acts and the Congregation does not hold. "said as much" (142) then ties the editors' note on visionaries' errors to a point it does not make. | Give each act its qualifier (1933 decree plain; 1933 brief *ut fertur*; 1946 decree *ut ferunt*; 1947 homily *ut traditur*; 1948 elogium plain), or cut the paragraph and let the table carry it. Open the next paragraph without "said as much". |
+| CR2-010 | sections/90-scope-status-qualifications.tex:77-78 | 7 rights (provenance) | revise | "All translations from French, Italian and Latin are this edition's own." The English of *Lumen gentium* and the *Catechism* (both from Latin), of *Mater Populi Fidelis* and of the 2024 norms is the Holy See's, as the References' "English text" entries show. The statement misdescribes their source. The Rights paragraph covers their use. | Name the Holy See's English texts and say that the remaining translations are the edition's own. |
+| CR2-011 | sections/90-scope-status-qualifications.tex:44-46, 113-116 | 2 | revise | The appendix names the discipline instead of practising it. "A statement that no act was found reports the searches made and can be corrected by better evidence." Item (7) ends "and the study says nothing of it either", a claim disclaimed rather than left unmade. | Cut the sentence at 44-46. End item (7) at "say nothing of the state of her body." |
+| CR2-012 | sections/00-july-night.tex:3-12; sections/50-ratisbonne.tex:22-27; sections/60-catherine.tex:5-21 | 4 missed moments | revise | The sources offer moments the study passes over. At nine, after her mother's death, Catherine gave herself to the Virgin as a daughter (AAS 25 p. 368, "Beatissimae Deiparae uti filiam sese commisit"). In a dream an old priest told her "vous me fuyez ... un jour vous serez heureuse de venir à moi; Dieu a des desseins sur vous", and she recognised him in St Vincent's portrait at Châtillon (1878 pp. 7-8). La Ferronnays, the evening before his sudden death, told Bussierre "s'il dit le Memorare, vous le tenez", and Ratisbonne's first words on his knees were "Oh! comme ce Monsieur a prié pour moi!" (Bussierre pp. 21-23, 27). The study names La Ferronnays only as the occasion of the funeral. With a wrist broken on 8 December she said "je tiens mon bouquet; tous les ans la sainte Vierge m'en envoie un de cette façon" (1878 p. 35). Section 00 opens with a register-entry biography instead. | Use two or three where they do work: the dream in 00, since it explains Châtillon; La Ferronnays's prayer in 50; the bouquet in 60. |
+
+### Verification
+
+About 150 quotations and attributed claims were checked at the cited locus. The
+witnesses were these. The 1835 *Notice* (about 12). The 1842 *Notice*, 8th ed.
+(about 6). *La Médaille miraculeuse* (1878), pp. 3-52 and 65-97 (about 70).
+Bussierre (1859), pp. [v]-ix, 16-29 and 75-76, including the Latin of the 1842
+decree (about 18). *Decreta authentica* vol. 3, nos. 3419 and 3810. *Acta
+Sanctae Sedis* 11, pp. 512-514. *Acta Apostolicae Sedis* 25 (pp. 161-163,
+217-219, 367-371), 39 (pp. 37-38, 377-380, 414-418) and 40 (pp. 124, 130). The
+1910 *Raccolta*, nos. 249 and 255. *Lumen gentium* 60-62 and the *Catechism*
+passages cited. The 2024 norms, nn. 11-13, art. 27 and the date of effect.
+*Mater Populi Fidelis* nn. 53-55 and 67-69. John Paul II's prayer of 31 May
+1980. Four checks produced findings (CR2-002, CR2-003, CR2-004 and CR2-009).
+The rest agree.
+
+Not reached, as declared: Catherine's autographs and the critical edition; the
+1836 procès-verbal, which is known only through the 1878 printing; the 1894
+decrees and their Office; the 1847 printing in *Acta apostolica*; and the proper
+calendars and the current Martyrology. The 1999 *Enchiridion*, the 2002
+calendar, the *Catholic Encyclopedia* article and the chapel's pages were not
+reopened.
+
+The text handles the declared gaps honestly. The 1878 printing is named as the
+witness for the procès-verbal and the autographs. The 1894 decrees stand as the
+Encyclopedia's report. The current ranks and the Martyrology wording are left to
+the appendix. Incorruption is not asserted: 60:140-145 gives only the brief's
+grant and the shrine.
+
+The study does not restate the *Immaculate Conception* or *Lourdes* studies. It
+contradicts the former once, on the wording of the definition (CR2-002).
+
+## Remediation 2
