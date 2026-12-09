@@ -9,7 +9,8 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "claude-pc-ic-registry-family"
   criterion = "The stable postconciliar registry adds the PC-G family of fixed-date General Calendar solemnities that never replace a Sunday, with keys, slugs, layout and counts, and the proper-study resolver admits PC-G general-calendar leaves, with focused negative tests and an independent code review."
-  status = "open"
+  status = "pass"
+  evidence = ["guidance/liturgy/postconciliar-propers-registry.md", "scripts/_proper_chronology_inputs.py", "tools/tests/test_proper_study_postconciliar_identity.py", "workflows/reviews/claude-pc-g03-production-2026-12-09/pc-g-code-review.md"]
 
   [[deliverables.requirements]]
   id = "claude-pc-ic-authorized"
