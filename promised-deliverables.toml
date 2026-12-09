@@ -16,18 +16,18 @@ state = "in_progress"
   id = "claude-advent4-major-fixes-tlm"
   criterion = "A proper-study version-21 revision run of the Claude 1962 Fourth Sunday of Advent leaf reaches ACCEPTED with every required fresh cold review, repairs the thirteen major advisories its handoff names or records why one stands, and is archived in the leaf with a cycles record."
   status = "open"
-  evidence = ["PROJECT-WORK.md", "workflows/reviews/claude-1962-04-revision-2026-12-09/HANDOFF.md"]
+  evidence = ["PROJECT-WORK.md", "workflows/reviews/claude-1962-04-revision-2026-12-09/HANDOFF.md", "workflows/reviews/claude-1962-04-revision-2026-12-09/CYCLES.md"]
 
   [[deliverables.requirements]]
   id = "claude-advent4-major-fixes-pc-s04"
   criterion = "A proper-study version-21 revision run of the Claude postconciliar Fourth Sunday of Advent, Year B leaf reaches ACCEPTED with every required fresh cold review, repairs the six major advisories its handoff names or records why one stands, and is archived in the leaf with a cycles record."
   status = "open"
-  evidence = ["PROJECT-WORK.md", "workflows/reviews/claude-pc-s04-second-revision-2026-12-09/HANDOFF.md"]
+  evidence = ["PROJECT-WORK.md", "workflows/reviews/claude-pc-s04-second-revision-2026-12-09/HANDOFF.md", "workflows/reviews/claude-pc-s04-second-revision-2026-12-09/CYCLES.md"]
 
   [[deliverables.requirements]]
   id = "claude-advent4-major-fixes-tests"
   criterion = "Each inherited failing test in the proper-components, synthesis-preflight and chronology suites is diagnosed with its introducing commit, and fixed where the fix is a test correction or a shared Claude record; the rest are recorded with the authority they need."
-  status = "open"
+  status = "pass"
   evidence = ["PROJECT-WORK.md"]
 
   [[deliverables.requirements]]

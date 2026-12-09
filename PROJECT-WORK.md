@@ -28,13 +28,73 @@ Done before seeding:
 - `d631329666`: the 1962 leaf moves to `orientation-v4`; handoff
   `workflows/reviews/claude-1962-04-revision-2026-12-09/HANDOFF.md`.
 
-Next: two concurrent `proper-study` v21 revision runs, a test-failure triage,
-reconciliation with main, the deploy gates and publication.
+Two `proper-study` v21 revision runs, seeded at `d631329666`, ran side by side
+in one checkout, each worker closed to the other leaf:
+- **pc-s04 Year B**, run `de812c4c88951050`: ACCEPTED, 34 results. The six
+  major advisories (STU-018 Chrysostom's "last" homily, STU-017 and RES-019 the
+  approved English in the Preface and Prayer after Communion, RES-017 Bernard and
+  Rupert credited beyond their words, SYN-009 two dropped limits, STU-019
+  Bede's numbering, HOM-001 the feast five days away) and the lesser STU-020
+  and RES-018 are repaired. Web review 0 sent the study back once (WEB-001: the
+  close-of-letter reading of the Romans doxology belongs to Aquinas, not
+  Chrysostom). Account:
+  [CYCLES.md](workflows/reviews/claude-pc-s04-second-revision-2026-12-09/CYCLES.md).
+- **1962**, run `307e03ee211a6724`: ACCEPTED, 37 results. The
+  thirteen major advisories (WEB-003 the psalm verse, STU-012 three
+  attributions, STU-014 Schuster's words, WEB-004, SYN-002, SYN-004, HOM-001 the
+  Collect's missing clause, HOM-002, HOM-003, HOM-004, HOM-007 "Hail, Mary" in
+  the angel's mouth, HOM-008 who brings the proud down, RES-021) and the
+  lesser ones are repaired. Web review 0 sent the study back for repeated
+  quotations (WEB-005), and study review 1 for the pointers that replaced them
+  (STU-016). Account:
+  [CYCLES.md](workflows/reviews/claude-1962-04-revision-2026-12-09/CYCLES.md).
+
+Neither run's engine record is archived in its leaf: the driver recorded each
+worker's whole dispatch envelope as an intervention, the envelopes name host
+paths, and `tools/proper-study-run-archive` refuses absolute paths and never
+rewrites an intervention. The records stay in the driver's local run
+directories; the CYCLES accounts and each leaf's
+`evaluations/blocking-findings-v1.toml` carry the findings.
+
+Still standing after the runs (advisories; none gated a run):
+- 1962 STU-018 and SYN-007: the study and concise study say every phrase of
+  the Alleluia verse is found in Scripture; the research records only echoes,
+  and no Clementine verse reads *relaxa facinora*. A one-clause overclaim of
+  fact in each edition, raised after the last author stage; for the next
+  revision.
+- 1962 WEB-006: a straight apostrophe in a shared Catholic Encyclopedia
+  passage record prints as a closing quotation mark in the generated date
+  notes; the fix is in `scripts/` or in that shared record, both needing
+  cross-provider authority.
+- pc-s04 STU-021 to STU-023, SYN-010, WEB-004, and RES-019 and RES-020 in the
+  research records only; see the CYCLES account.
+
+Inherited tests: `c89ac12a45` corrected eighteen stale propers and chronology
+tests to the code and data their introducing commits intended. Six failures
+need a change to a shared record or script that moves other providers' pins or
+every leaf's "Last revised" stamp, and are left for that authority (proposed
+patches were prepared but not applied):
+- `test_workflow_chronology.BoundLeafTests` (3): `src/sources/chronology/composition.yaml`
+  relabels the Galatians date "the Caesarea hypothesis, A.D. 57 or 58" though
+  its own basis quotes the North-Galatian theory (from `2ba0a526bb`); restoring
+  "A.D. 57 or 58" moves every leaf whose closure includes that file.
+- `test_chronology.QuotedBasisTests` (1): `events.yaml`'s Lucan-account claim
+  quotes Maas through passage records with prose loci (from `6284b8727e`); the
+  fix adds the article-text source and rewords the basis, moving the Claude and
+  Gemini 1962 Advent I chronology records.
+- `test_chronology.RemediationTests` (2): `scripts/chronology_review_diff.py`
+  replays the pinned base loader against today's `src/sources/works`, which
+  holds a second deuterocanon-numbering artifact (from `88e92d6d08`), and
+  `profile-contract-rereview-manifest.tsv` is about 30 rows stale.
 
 Not in scope, needing another owner's authority: shared source records that
 GPT leaves also bind (Ambrose `luke-1-28-29`, Augustine's Ps 79 passage, the
 Clementine "Galiææ", the Chrysostom CCEL translator credit, the Gregory EPUB
 storage), the Gemini publication inventory, and other providers' leaves.
+`check-commentary-corpus` and `check-catena-accounting` fail on `main`'s
+Alphonsus Liguori records, which are not this work's.
+
+Next: reconciliation with `main`, the deploy gates and publication.
 
 ## Yearly 12-month liturgical iCalendar (.ics) feeds, 2026-12-08
 
