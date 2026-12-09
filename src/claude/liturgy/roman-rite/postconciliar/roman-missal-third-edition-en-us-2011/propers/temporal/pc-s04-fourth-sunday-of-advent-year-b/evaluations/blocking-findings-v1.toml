@@ -49,13 +49,13 @@ provider = "claude"
 run_id = "de812c4c88951050"
 workflow = "proper-study"
 workflow_version = 21
-stage = "homily-review"
+stage = "web-review"
 iteration = 1
 disposition = "PASS"
-standing = 1
+standing = 0
 accepted_count = 0
-advisory_count = 8
-observation_count = 19
+advisory_count = 7
+observation_count = 13
 
 [[stages]]
 stage = "homily-review"
@@ -107,24 +107,15 @@ observation_count = 2
 
 [[stages]]
 stage = "web-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
+iteration = 1
+disposition = "PASS"
 run_id = "de812c4c88951050"
 workflow = "proper-study"
 workflow_version = 21
-standing = 1
+standing = 0
 accepted_count = 0
-advisory_count = 2
-observation_count = 6
-
-[[findings]]
-stage = "web-review"
-id = "WEB-001"
-severity = "blocking"
-location = "Web line 98 (The Appointed Texts > Second Reading, note after the witness); source sections/05-appointed-texts.tex lines 159-161"
-problem = "The note says: \"John Chrysostom and Theodoret of Cyrus, explaining the letter in Greek, read it after 14:23. Chrysostom, and Thomas Aquinas after him, read it as Paul's own close to the letter.\" The bound passage passage.john-chrysostom.homilies-on-romans.ccel-web-2026-09-17.27.doxology (Hom. 27, lines 48202-48286) does not support the second sentence for Chrysostom. He reads the doxology after 14:23 as the prayer with which Paul ends an exhortation: \"It is always a custom with Paul to conclude his exhortation with prayers and doxologies ... And this he does here also.\" He then says the letter goes on: \"After giving the doxology then, he again goes from prayer to exhortation, directing his discourse against the stronger\", and his homily continues with Romans 15:1. So the page credits Chrysostom with a reading he does not hold, and it contradicts its own sentence before. Only Aquinas (Super Rom. c. 16, l. 2, finit epistolam) reads it as the letter's close. The research records (scope.md section 8, second-reading note; interpretations.md Reading 2, 'Paul's doxology') credit both men only with reading the doxology as Paul's. The clause 'close to the letter' is the study's own addition, made in the 8 December revision for RES-016. This is the same kind of misstatement about this homily as STU-018, and the last review did not name it. The second interpretation (web line 262) states Chrysostom's position correctly."
-required_result = "Section 05 credits Chrysostom only with what Homily 27 says, and keeps 'close of the letter' for Aquinas. For example: \"John Chrysostom and Theodoret of Cyrus, explaining the letter in Greek, read it after 14:23. Chrysostom takes it as Paul's own prayer closing his exhortation to the weak, before he turns to the strong; Thomas Aquinas reads it as Paul's thanksgiving at the end of the letter.\" A shorter alternative: \"Chrysostom and Thomas Aquinas both read it as Paul's own.\" No other surface of the study, concise study or homily may credit Chrysostom with reading it as the letter's close. The web conversion is then regenerated and reviewed again."
-repair_target = "study"
+advisory_count = 1
+observation_count = 0
 
 [[advisories]]
 stage = "research-review"
@@ -176,19 +167,11 @@ required_result = "Aquinas is credited only with what he says of the verb. For e
 
 [[advisories]]
 stage = "web-review"
-id = "WEB-002"
+id = "WEB-004"
 severity = "advisory"
-location = "Web lines 206, 248, 300, 356, 378 (citations of Augustine's Enarrationes); sources sections/20-house-for-ever.tex lines 70 and 250, 30-mystery-made-known.tex line 235, 40-dew-and-the-opened-earth.tex lines 147 and 205"
-problem = "Augustine on Psalm 88 is cited five times in the body as '(En. in Ps. 88, s. I.3)' and similar. Neither the abbreviation nor 's.' for sermon is expanded at first use. The full title appears only in the References (web line 559). Every other work in the body is cited by a full Latin or English title (In Isaiam, In Lucam, Super Missus est, Homilies on the Gospels, Expositions on the Psalms for Athanasius). A reader of the parish-assembly audience meets a bare scholarly abbreviation."
-required_result = "The first body citation names the work in full and spells out the sermon, for example '(Enarrationes in Psalmos 88, sermon I.3)' at web line 206. Later citations either keep that form or use an abbreviation the first one has introduced, for example '(Enarrationes 88, sermon I.6)' at web line 378."
-
-[[advisories]]
-stage = "web-review"
-id = "WEB-003"
-severity = "advisory"
-location = "Web line 300 (The Mystery Spoken to Mary > The obedience of faith); source sections/30-mystery-made-known.tex line 233"
-problem = "The Latin given as Augustine's words, 'Obsequantur membra mea Domino meo: loquor, sed tua loquor', silently drops a word. The bound text (Enarrationes in Psalmos 88, sermo I.2, Wikisource Migne artifact line 150, also passage 88-sermo-i-2) reads 'Obsequantur membra, inquit, mea Domino meo: loquor, sed tua loquor'. The omission is unmarked, and this was the only such omission among the quotations collated."
-required_result = "The quotation either keeps 'inquit' ('Obsequantur membra, inquit, mea Domino meo: loquor, sed tua loquor') or marks the omission ('Obsequantur membra … mea Domino meo: loquor, sed tua loquor')."
+location = "Web line 264 (The Mystery Spoken to Mary > Chrysostom and Aquinas: foretold, and now disclosed); source sections/30-mystery-made-known.tex line 49"
+problem = "The body cites Aquinas's lecture on Romans as '(Super Romanos c. 16, l. 2)'. 'c.' and 'l.' (caput, lectio) are scholarly abbreviations that are never expanded, and this is the only such locator left in the body after the WEB-002 repair. A reader in the parish-assembly audience meets 'l. 2' without being told that it means the second lecture. This is an isolated instance. The References entry uses the same form, which is acceptable in apparatus."
+required_result = "The body citation spells out the locator, for example '(Super Romanos, chapter 16, lecture 2)'. The References entry may keep 'c. 16, l. 2'."
 
 [[observations]]
 stage = "research-review"
@@ -254,33 +237,3 @@ note = "Passage-to-occurrence/place/date lookup on the generated table: Is 7:14b
 stage = "synthesis-review"
 location = "sections/05-appointed-texts.tex lines 300-303 (Solemn Blessing note); the shared owner formulary propers/verified.md, solemn-blessing row; downstream sections/concise/01-inventory.tex lines 34-35 and sections/concise/04-themes.tex lines 106-107"
 note = "The study and the owner row describe the second invocation (in fide stabiles, spe gaudentes, et in caritate sollicitos) as 'steady in faith, joyful in hope and active in charity'. A secondary web transcription of the 2011 approved English reads 'firm in faith, joyful in hope and active in charity': one word apart, and 'active' is that translation's choice for 'sollicitos'. This is the STU-017 pattern applied to a different prayer; research scope.md section 9 records that the approved English was not read. The concise study does not reproduce it: the inventory compresses it to 'steady faith, joyful hope and active charity', and the themes' 'eternal life when he comes again in majesty' coincides with the approved English but renders each Latin word (in secundo, cum in maiestate sua venerit, aeternae vitae). Any repair belongs to the owner record and the study first; the concise study should then follow its description."
-
-[[observations]]
-stage = "web-review"
-location = "build/web/.../pc-s04-fourth-sunday-of-advent-year-b.md (whole)"
-note = "Conversion fidelity: - tools/web-edition --provider claude into scratch reproduced SHA-256 740f3f4b... byte for byte, and tools/web-edition check --leaf passed (3 reader outputs, 0 figures). - A word and punctuation diff of the de-TeXed study against the de-marked Markdown differed only in format-supplied table header rows, witness labels and markup. - The 52 headings form one H1, 11 H2s and nested H3s. The 12 {#proper-*} anchors match proper-components.toml. - The date-table rows match the generated orientation rows in canonical order. - No backslashes other than escaped brackets, no stray braces or tildes, no labels, no model or workflow names. - The USCCB readings URL returns HTTP 200. - No approved-English Missal phrases were found."
-
-[[observations]]
-stage = "web-review"
-location = "Rendered page (presentation)"
-note = "At 1280 px the title block, table of contents, map, comparison and branch tables, four-senses definition lists, references and colophon render cleanly. At 390 px (emulated in an iframe; headless Chromium's minimum window is 500 px) the wide tables scroll sideways inside their own boxes, the date table uses the two-line dossier layout, and the page has no horizontal overflow. The page was the content rendered with render_markdown, drop_empty_table_heads, add_table_header_scopes and the reader-markup expansion, with its table of contents, spliced into the 8 December built page. A full site build was refused until browser products are recorded, which is reserved to the driver."
-
-[[observations]]
-stage = "web-review"
-location = "Handoff repairs"
-note = "STU-018: web line 262 matches the verified Hom. 27 passage. It is the twenty-seventh homily, read after 14:23; the weak are anxious about leaving the Law; the Law foretold it; prying calls God to account; faith asks obedience, not curiosity; 'only wise' is set against every creature, not against the Son. STU-017: the Preface note (web line 130) and map row (web line 39) are described from the Latin. STU-019: Bede's homily is Homilia prima of Liber primus, In festo Annuntiationis, PL 94 OCR lines 540-913. 'sed ut bene jam credenti' is at line 822 and 'prius a prophetia dictum legerat ... angelo dicendum reservavit' at lines 754-758. The authors declined to print CCSL I.3 because only unidentified secondary pages report it (scope.md section 10). I accept that reason."
-
-[[observations]]
-stage = "web-review"
-location = "Latin quotations"
-note = "These quotations matched their bound texts, allowing for normalisation and OCR noise: - Bernard, Missus est 2.7, 2.11, 4.1-4.4, 4.8, 4.11. - Ambrose, In Lucam II.14-18 and II.1-13. - Augustine, Enarrationes 88 and Quaestiones evangeliorum II.1. - Jerome on Isaiah 7:14 and 45:8. - Aquinas on Isaiah 7 and 45 (Parma XIV OCR, e.g. lines 73413 and 73543). - Chrysologus, Sermons 141-143. - Rupert, De div. off. III.6. - Durandus VII.9: 'Apcriatur,inquam,per confcnfum', OCR line 19014. - Cassiodorus on Psalm 88. Not collated, because the bytes are restricted or remote: Aquinas Super Romanos, Bede In Lucam, Athanasius PG 27, the Nova Vulgata, Missale Romanum 2002 and the Ordo lectionum titles."
-
-[[observations]]
-stage = "web-review"
-location = "Web line 535 (References, GIRM entry)"
-note = "GIRM nos. 53, 68 and 346 are listed in the References. The statements they support (Gloria omitted, Creed said, violet; web lines 44 and 480) carry no number in the text. This is minor and not a finding."
-
-[[observations]]
-stage = "web-review"
-location = "Register, voice and pedagogy"
-note = "The body, appendix and references were read whole against the editorial categories in the packet. No recurring register pattern was found. Each lane closes on its literal, allegorical, moral and anagogical senses, and those senses mark the study's own inferences as distinct from the authorities."
