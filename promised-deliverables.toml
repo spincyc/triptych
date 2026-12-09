@@ -1,6 +1,42 @@
 schema_version = 1
 
 [[deliverables]]
+id = "claude-advent4-major-fixes-2026-12-09"
+owner = "PROJECT-WORK.md"
+promise = "Fix the major issues left standing by the Claude Fourth Sunday of Advent work, as the maintainer asked on 2026-12-09: the errors of fact, quotation, attribution, doctrine and rights in the published Claude 1962 and postconciliar Year B leaves, through reviewed revision runs, with the shared Claude records and the inherited test failures that are ours to fix, then reconcile with main and publish."
+state = "in_progress"
+
+  [[deliverables.requirements]]
+  id = "claude-advent4-major-fixes-records"
+  criterion = "The shared Claude formulary record no longer summarises Preface II with 'bore' or the approved English clause, and every published lane author resolves in author-standing-v1.toml, each row's basis read from sources fetched whole."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md", "src/sources/inventories/author-standing-v1.toml"]
+
+  [[deliverables.requirements]]
+  id = "claude-advent4-major-fixes-tlm"
+  criterion = "A proper-study version-21 revision run of the Claude 1962 Fourth Sunday of Advent leaf reaches ACCEPTED with every required fresh cold review, repairs the thirteen major advisories its handoff names or records why one stands, and is archived in the leaf with a cycles record."
+  status = "open"
+  evidence = ["PROJECT-WORK.md", "workflows/reviews/claude-1962-04-revision-2026-12-09/HANDOFF.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-advent4-major-fixes-pc-s04"
+  criterion = "A proper-study version-21 revision run of the Claude postconciliar Fourth Sunday of Advent, Year B leaf reaches ACCEPTED with every required fresh cold review, repairs the six major advisories its handoff names or records why one stands, and is archived in the leaf with a cycles record."
+  status = "open"
+  evidence = ["PROJECT-WORK.md", "workflows/reviews/claude-pc-s04-second-revision-2026-12-09/HANDOFF.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-advent4-major-fixes-tests"
+  criterion = "Each inherited failing test in the proper-components, synthesis-preflight and chronology suites is diagnosed with its introducing commit, and fixed where the fix is a test correction or a shared Claude record; the rest are recorded with the authority they need."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-advent4-major-fixes-live"
+  criterion = "The work reaches origin/main as a fast-forward after the deploy gates pass locally, the Pages run succeeds, and the live readers and print pages it changed match the local site build."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+[[deliverables]]
 id = "calendar-ics-feeds-2026-12-08"
 owner = "PROJECT-WORK.md"
 promise = "Create yearly 12-month subscribable iCalendar (.ics) calendar entries and generator tooling for the 1962 Roman Missal and Postconciliar Roman Missal calendars covering the next 10 years (2026-2036), with each day's primary feast and every secondary feast, source-grounded biographical blurbs on the saints, and byte-verified public-domain meditations from Church Fathers, saints, and renowned spiritual authors, reviewed by independent cold review and reconciled/pushed to main."

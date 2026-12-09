@@ -5,7 +5,36 @@ This is Triptych's provider-neutral operational memory. Read it together with
 handoff, and before reporting completion. “Published,” “built,” “committed,”
 “pushed,” “review copy,” and “complete” are different states.
 
-Last reconciled: 2026-12-08.
+Last reconciled: 2026-12-09.
+
+## Claude Fourth Sunday of Advent major fixes, 2026-12-09
+
+<!-- promised-deliverable: claude-advent4-major-fixes-2026-12-09 -->
+
+**In progress.** On 2026-12-09 the maintainer asked for the major issues left
+standing by the Claude Fourth Sunday of Advent work to be fixed. "Major" is
+taken as the advisories that put an error of fact, quotation, attribution,
+doctrine or rights in front of a reader of the published editions; wording and
+record details are repaired only where the change is local.
+
+Done before seeding:
+- `a8661ded34`: `author-standing-v1.toml` rows for Alphonsus Liguori, Hippolytus
+  and Pius XI, so every published lane author resolves (the registry test had
+  failed on Claude 1962 leaves 61 and f01).
+- `3beaaa53cf`: the shared Claude formulary record for pc-s04 summarises
+  Preface II from the Latin ("awaited", not "bore"; no approved English), and
+  the Year B leaf's chronology record is repinned; handoff
+  `workflows/reviews/claude-pc-s04-second-revision-2026-12-09/HANDOFF.md`.
+- `d631329666`: the 1962 leaf moves to `orientation-v4`; handoff
+  `workflows/reviews/claude-1962-04-revision-2026-12-09/HANDOFF.md`.
+
+Next: two concurrent `proper-study` v21 revision runs, a test-failure triage,
+reconciliation with main, the deploy gates and publication.
+
+Not in scope, needing another owner's authority: shared source records that
+GPT leaves also bind (Ambrose `luke-1-28-29`, Augustine's Ps 79 passage, the
+Clementine "Galiææ", the Chrysostom CCEL translator credit, the Gregory EPUB
+storage), the Gemini publication inventory, and other providers' leaves.
 
 ## Yearly 12-month liturgical iCalendar (.ics) feeds, 2026-12-08
 
