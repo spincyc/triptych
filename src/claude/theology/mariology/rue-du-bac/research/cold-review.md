@@ -732,3 +732,122 @@ pipeline vocabulary was found.
 | CR7-008 | Repaired | "and the holiness of St Catherine Labouré". | sections/85-standing.tex |
 | CR7-009 | Repaired | "…; the sentence that closes her account, and Aladel's deposition, speak of graces she obtains." | sections/20-witnesses.tex |
 | CR7-010 | Repaired | "Current status" now begins with the standing itself: the images under the 1877 answer, the particular grants, the indulgences, the canonization and the 2024 norms not applied. The negative and its 1894 pointer stay in "Not decided by any act" only, besides the section's opening. | sections/85-standing.tex |
+
+## Cold review 8
+
+2026-12-09, independent blind reader. Reviewed commit 4a0a24e00e.
+
+The whole work was read in order, as a Catholic reader would read it, from
+the July night to the References, before any research record was opened.
+The web edition was then generated outside the leaf and compared with the
+source. The 96 notes, the acts table, the status dossier, the operative
+frames, the block quotations and the italic qualifiers ("as it is
+reported", "as they say") all survive. The web's bold terms and "Operative
+text" label come from the converter. The research records were read after
+that. Quotations and attributed claims were then checked at the cited
+pages: in the Internet Archive scans of the 1835, 1842 and 1878 books and
+of Bussierre; in the Vatican's volumes of *Acta Apostolicae Sedis* 25, 39
+and 40 and the *Decreta authentica* scan, whose bytes match the registered
+fingerprints; in the tracked texts of *Acta Sanctae Sedis* 11, 28 and 37,
+the *Raccolta* and the *Pii IX Acta*; and in the Holy See's and the
+chapel's web pages. The *Immaculate Conception* and *Lourdes* studies were
+opened only to check for restatement or contradiction. Paths are relative
+to the leaf.
+
+### Seventh-review findings
+
+| ID | Status | Note |
+| --- | --- | --- |
+| CR7-001 | cleared | 60:150-156 gives both of the homily's statements: the Mother of God showed herself "as tradition holds", and later Catherine was "more than once favoured with heavenly visions" (AAS 39 p. 379, checked). The table cell (85:57-60) carries both. `scope.md` and `corpus-status.md` no longer count the homily as simply qualified. The new sentence at 85:160-162 grades the homily correctly; its cadence is CR8-001. |
+| CR7-002 | cleared | 10:22-26 reads "Then the Virgin added: 'Voilà le symbole …'", as in 1878 p. 76. 80:5-10 agrees. |
+| CR7-003 | cleared | 50:5-6 reads "in his twenty-eighth year", which agrees with the decree's "anno viginti octo" and with the birth date of 1 May 1814. |
+| CR7-004 | cleared | The dossier puts the 1842 decree under "Diocesan acts" as the Cardinal Vicar's, given as ordinary judge (85:89-93). The other field is now "Acts of the Holy See" (85:94). 90:23-24 and 90:70, `publication.toml` and `main.tex` read "the decree of the Vicariate of Rome". |
+| CR7-005 | cleared | 85:164-177 gives the four ways of error, the conditional predictions and what the Church's approval declares, all as in the 1878 note on p. 40. The body now ends on that. |
+| CR7-006 | cleared | 60:49-56 gives her words from her last superior's account (1878 pp. 29-30, checked) and the decree's *instrumentum* (AAS 25 p. 161, checked). The wording that links the two is CR8-004. |
+| CR7-007 | cleared | 60:125-131 gives the brief's description of the medal. The Latin in the note agrees with AAS 25 pp. 368-369. |
+| CR7-008 | cleared | 85:9-10 reads "the holiness of St Catherine Labouré". |
+| CR7-009 | cleared | 20:104-107 reads "…; the sentence that closes her account, and Aladel's deposition, speak of graces she obtains." |
+| CR7-010 | cleared | "Current status" (85:100-109) begins with the standing itself. The negative and its 1894 pointer stand only in "Not decided by any act" (85:110-111) and in the opening (85:5-12). |
+
+No seventh-review finding is left uncleared.
+
+### New findings
+
+| ID | File:line | Axis | Grade | Defect | Repair direction |
+| --- | --- | --- | --- | --- | --- |
+| CR8-001 | sections/85-standing.tex:160-162 | 4 read-aloud cadence | revise | "Whether they tell the visions plainly or with a qualifier, and the homily of 1947 does both, the acts of Catherine's cause concern …". The pronoun comes before its noun, straight after a sentence whose subjects are the norms and St Gemma's charisms, so heard aloud "they" first attaches to the norms. A full clause ("and the homily of 1947 does both") is then wedged inside the subordinate one. This is the sentence that grades the acts of the cause, and it is the hardest in the section to follow. | Name the subject first and set the homily apart: "The acts of Catherine's cause, whether they tell the visions plainly or with a qualifier (the homily of 1947 does both), concern her beatification, her canonization and her place in the Martyrology." |
+| CR8-002 | sections/85-standing.tex:45, 48, 65, 102-104 | 8 profile conformance (and 6) | revise | Three table cells read "current rank: see appendix", "current use: see appendix" and "Current wording: see appendix". The dossier's "Current status" says "(for their present rank and use, see the appendix, item 6)". Item 6 (90:113-118) says that none of these was verified. The profile has the dossier record gaps with the status, and editorial guidance keeps a qualification that changes a claim beside that claim. As written, a reader of the table or the dossier cannot tell that the answer is "not verified", and may expect the appendix to give the rank. | Write the gap in place, keeping the pointer: "current rank not verified (appendix, item 6)", "current use not verified", "current wording not verified". In the dossier, write "their present rank and use were not verified (appendix, item 6)". |
+| CR8-003 | sections/80-grace-and-medal.tex:102-112 | 6 doctrinal precision (and 4) | revise | The paragraph settles how "which I pour out" may be understood, then ends: "Read on its own and literally, the sentence of 27 November would picture the outpouring by stages that the 2025 note warns against." This raises two problems. (1) Read literally, a Virgin who pours out graces is the image *Mater Populi Fidelis* n. 45 names: Mary as "a fountain from which all grace flows", as if grace depended on "a 'passage' through Mary's hands". The section quotes it at 77-81 and sets it aside at 108-110 ("from a store of her own"). The "outpouring by stages" of n. 55 is grace "descending through various intermediaries (such as Mary) while its ultimate source (God) remained disconnected", which fits less exactly. (2) Placed after the settled reading, the sentence gives the warning the paragraph's last word. | Put the literal reading first and name the image n. 45 sets aside. For example: "Read on its own and literally, the sentence of 27 November would picture Mary as the fountain from which grace flows. In the order of the vision …". End the paragraph on its agreement with the closing sentence, the Church's prayers and John Paul II. |
+| CR8-004 | sections/60-catherine.tex:54-56 | 5 source fidelity | revise | "The Congregation of Rites used her word in 1933" says that the decree took the word "instrument" from Catherine. Nothing in the decree on miracles (AAS 25 p. 161) refers to her remark, which is known from her last superior's account as printed in 1878. The link is the study's own, but the sentence credits it to the decree. | "The decree on miracles of 1933 uses the same word: …". |
+| CR8-005 | sections/80-grace-and-medal.tex:201-203 | 4 pedagogy (show significance, do not assert it) | revise | "The prayer is the heart of it, in the form the Church's books of indulgenced prayers received it:" tells the reader the prayer is central instead of showing it. Its "it" has no clear antecedent: the medal, the promise or the devotion. The section has already shown the prayer's place (80:126-160). | Introduce the prayer plainly, for example: "Its prayer, in the form the Church's books of indulgenced prayers received it:". |
+
+### Regressions
+
+None was found. Earlier repairs were checked at their places:
+
+- The *Memorare* label is Bussierre's (50:15-20).
+- Medals are named once in the *Catechism* (80:182-183).
+- The dogma is stated in the bull's words, and the Latin in the note agrees with the *Pii IX Acta*, p. 616 (85:123-140).
+- No incorruption is asserted (60:172-180; item 7).
+- Operative frames hold only acts (40, 50, 70).
+- The four ways of error are kept (85:166-168).
+- The "taken" formula is gone, and "stand for" is kept (80:102-108).
+- No oath is ascribed to Aladel.
+- No working vocabulary appears in the body, the dossier or the appendix.
+
+### Verification
+
+About 250 quotations and attributed claims were checked at the cited locus.
+By witness:
+
+- *La Médaille miraculeuse* (1878), the declaration, the avertissement, pp. 3-52 and pp. 60-111: about 90.
+- The 1835 *Notice*, title page and pp. 15-19: about 14.
+- The 1842 *Notice*, avis and pp. 33-37: about 14.
+- Bussierre (1859), pp. [v]-ix, 15-29, 75-76 and 118-120: about 28.
+- *Acta Apostolicae Sedis* 25 (pp. 161-163, 217-219, 367-371), 39 (pp. 37-38, 377-380, 414-416) and 40 (p. 130): about 40.
+- *Acta Sanctae Sedis* 11 (pp. 512-514), 28 (pp. 442-443) and 37 (pp. 11-12, 468): about 16.
+- *Decreta authentica* vol. 3, nos. 3419 (p. 79) and 3810 (pp. 253-254): about 5.
+- About 45 together:
+  - *Ineffabilis Deus* in the *Pii IX Acta*: the definition, and the requests made to Gregory XVI and Pius IX.
+  - The 1910 *Raccolta*, nos. 249 and 255.
+  - The *Catholic Encyclopedia* article.
+  - John Paul II's prayer of 1980.
+  - *Mater Populi Fidelis* nn. 45, 53-55 and 67-69, including that it does not mention the medal.
+  - The 2024 norms, nn. 11-13 and art. 27.
+  - The 1999 *Enchiridion*: norms 15-16, general concession I, concession 14, and the invocations with note 3. With it, *Indulgentiarum doctrina* norms 4 and 17 and the final dispositions.
+  - The chapel's pages.
+
+Every quotation agrees with its witness. Several small variances were seen
+and judged not to be defects:
+
+- 85:148-150 compresses the norms' "as a general rule, it is not foreseen in these Norms" that authority would positively recognize divine origin into "As a rule, they say, ecclesiastical authority does not positively recognize". The compression is fair.
+- The 1904 brief names the petitioner as deputy procurator general, and the rescript of the same year names him as procurator general. 70 follows each.
+
+Not reopened (about 15 claims):
+
+- *Lumen gentium* 60 and 62.
+- CCC 67, 969-970, 1667-1676 and 2111.
+- CIC can. 750.
+- The 2002 calendar.
+- The Dicastery and Paris lists.
+
+Not reached, as declared:
+
+- Catherine's autographs and the Laurentin-Roche edition.
+- The 1836 procès-verbal and the promoter's report.
+- The 1894 decrees and their Office.
+- The 1876 *Acta apostolica*.
+- The proper calendars, the present use of the 1895 rite and the current Martyrology.
+- Any record of the 1933 recognition of the remains.
+
+These gaps are handled honestly. The appendix states each of them once and
+plainly (items 1 and 3-7). At each use, the body attributes Catherine's
+accounts and the procès-verbal to the 1878 printing. The 1894 decrees are
+given as the Encyclopedia's report (70:57-75; 85:10-12, 41-45).
+Incorruption is not asserted. The current rank, use and Martyrology wording
+are left open, but in the table and the dossier only by pointer (CR8-002).
+The study neither restates nor contradicts the *Immaculate Conception* or
+*Lourdes* studies. The former's short account of the medal agrees with 30,
+70 and 85. No rights defect and no pipeline vocabulary was found.
+
+## Remediation 8
