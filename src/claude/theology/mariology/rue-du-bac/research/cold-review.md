@@ -1096,3 +1096,62 @@ studies; the former's short account of the medal agrees with 30 and 70.
 | CR10-003 | Repaired | The first locution is given, translated, in the editors' report: "The heart of St Vincent is deeply afflicted at the great misfortunes that are about to fall upon France" (1878 p. 12). The vermilion heart and "a little consoled" follow as before. | sections/00-july-night.tex |
 | CR10-004 | Repaired | <ul><li>60:8-10: "She stayed there for the rest of her life; the Daughters' house of Reuilly lay beside it, across a large garden", with a new note to 1878 p. 43.</li><li>The companion's answer is restored: "But you will never have the heart … you love your Enghien so much that you have never left it!"</li></ul> | sections/60-catherine.tex |
 | Noted points | Repaired | <ul><li>"repeated without end by every mouth" is now cited to pp. 60-61.</li><li>"140 rue du Bac" is sourced in the note (1878 avertissement, p. v).</li><li>On her mother's death, both witnesses are given: "barely nine" (the brief's *vix novennis*) and the 1878 biography's "before she had completed her eighth year" (p. 3).</li><li>The review count in `scope.md` and `corpus-status.md` is updated to ten, with a change-log line.</li></ul> | sections/80-grace-and-medal.tex; sections/00-july-night.tex; research/scope.md; research/corpus-status.md; research/source-audit.md |
+
+## Final verification
+
+2026-12-09, independent verifier. Verified commit f29723e173 against the
+tenth review, scoped to the changes since 038a6cf863.
+
+The three changed sections, 00, 60 and 80, were read whole and in order for
+continuity around the edits. Every new or changed sentence was checked at its
+cited place. Fresh copies of *La Médaille miraculeuse* (1878), the 1835
+*Notice historique*, *Acta Apostolicae Sedis* 25 and the Holy See page of
+*Mater Populi Fidelis* were fetched from their recorded source addresses, and
+each matched its registered fingerprint. The 1835 folios ix and x were read on
+the page images. The web edition was generated outside the leaf. It has 101
+notes on both sides, and the changed passages and notes render as in the
+source.
+
+### Items verified
+
+| Item | Place | Result | Reason |
+| --- | --- | --- | --- |
+| CR10-001 | sections/80-grace-and-medal.tex:14-23, 121-123 | cleared | "In its preface the same book of 1835 speaks of the rays the other way: …" lets the preface speak. "The Dicastery's note of 2025 sets this image aside" is gone, and its note (avant-propos, pp. vii, ix) now closes the sentence. The DDF is first met at 80:79-81, and the judgment on the image stands once, at 80:122-123. Each quotation agrees with pp. vii and ix: "à pleines mains, sous le symbole de rayons lumineux et vivifians"; "il établit Marie dispensatrice du prix de cette rédemption"; "qu'elle ne passe par les mains de Marie"; "le sentiment commun des théologiens et des docteurs". |
+| CR10-002 | sections/80-grace-and-medal.tex:91-105 | cleared | The link comes straight after the n. 45 quotation: "That is the picture the preface of 1835 drew; yet the same preface gives …". The rule agrees with pp. ix-x: "la première règle fondamentale de la dévotion à Marie, c'est qu'elle doit se rapporter à Dieu, de qui elle tient tout ce qu'elle est". "The note finds …" begins a new paragraph. The split notes are right. "Universal dispenser" (n. 53), "not in the communication of grace but in her maternal intercession" (n. 54), the "Neoplatonic-like outpouring" (n. 55), and the fountain and the "passage" (n. 45) stand before the note to nn. 45, 53-55. The limits of the title (n. 67), the acceptable sense of "graces" (n. 68) and the actual graces (n. 69) stand before the note to nn. 67-69. |
+| CR10-003 | sections/00-july-night.tex:53-60 | cleared | On p. 12 of the 1878 book, Catherine's quoted words end on "le changement de gouvernement". The editors go on in the third person: "Une voix intérieure lui dit : « Le cœur de saint Vincent est profondément affligé des grands malheurs qui vont fondre sur la France »". Then comes "la voix intérieure" of the last day of the octave. The study gives the first locution as the editors' report ("The editors add"), not in Catherine's voice, and "these misfortunes" now has its antecedent. |
+| CR10-004 | sections/60-catherine.tex:8-11, 73-78 | cleared | On p. 43 of the 1878 book, Reuilly is "la maison de Providence, séparée de l'hospice d'Enghien par un vaste jardin, et où sont réunies nos diverses œuvres". The companion answers: "mais vous n'en aurez pas le courage, et vous aimez tant votre Enghien, que vous n'avez jamais quitté!" The clause, with its new note, and the restored answer both agree; "never have the heart" is a fair idiom for "n'en aurez pas le courage". The hearse follows as in the source ("Peu après elle lui dit encore"). The chapel of Reuilly now reads as the house across the garden (60:98). |
+| Noted point: "repeated without end" | sections/80-grace-and-medal.tex:164-168 | cleared | "Répétée à l'infini par toutes les bouches" is on p. 60, and "hâta, on peut le dire sans témérité" on p. 61. The note cites pp. 60-61. |
+| Noted point: "140 rue du Bac" | sections/00-july-night.tex:36, 43 | cleared | The avertissement, p. v, sends reports "à la supérieure générale des Filles de la Charité, rue du Bac, 140". The note now cites p. v. |
+| Noted point: her mother's death | sections/00-july-night.tex:6-13 | cleared | AAS 25, p. 368, has "post genetricis mortem vix novennis"; the 1878 book, p. 3, has "Dieu la lui enleva avant qu'elle eût accompli sa huitième année". Both are given and attributed, and the note cites both. The avertissement (p. iii) calls the book's opening part "une biographie de la sœur", so "the biography of 1878" is apt. |
+| Review-state records | research/scope.md; research/corpus-status.md; research/source-audit.md | cleared | They read "Ten cold reviews, each remediated" and carry the change-log line. The final-repair rows quote pp. 3, 12, 43 and 60-61, and p. v, as they stand. |
+
+The diff adds no research narration to the body. No words of the 1878 editors
+are given to Catherine: the first locution, the parenthesis on her mother's
+death and the address are each attributed to the editors or their book. "That
+is the picture the preface of 1835 drew" places the preface's image under the
+note's judgment, and Christ's unique mediation is untouched. Read aloud, the
+three sections run on without a break in sense around the edits. Noted without
+a finding: "yet" (80:93) and "Yet" (80:100) stand three sentences apart across
+the paragraph break, a mild echo.
+
+### New findings
+
+| ID | File:line | Axis | Grade | Defect | Repair direction |
+| --- | --- | --- | --- | --- | --- |
+| FV-001 | research/source-bindings.toml:23 | records | minor | The locus in the 1878 binding reads "printed p. 61 and p. iv (the editors on the definition of 1854)". 80:167 now cites pp. 60-61, and p. 60 is in no locus of that binding, so the publication and its binding disagree on the locus. Reader surfaces are unaffected. | Change the locus to "printed pp. 60-61 and p. iv (the editors on the definition of 1854)". |
+
+### Checks
+
+- `tools/tpt document-types refresh --check --leaf claude/theology/mariology/rue-du-bac`: current.
+- `make check-web-editions`: passed (94 eligible, 58 conditional, 15 ineligible).
+
+Disposition: CHANGES_REQUIRED. All eight items are cleared; FV-001, a one-locus
+binding update, is the only defect.
+
+## Final verification: remediation
+
+| Finding | Repair | Where |
+| --- | --- | --- |
+| FV-001 | The 1878 binding's locus now reads "printed pp. 60-61 and p. iv", matching the citation at 80:167. | `research/source-bindings.toml` |
+
+With FV-001 repaired, every item of the tenth review and the final verification is cleared; the study stands at PASS.
