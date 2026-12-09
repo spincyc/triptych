@@ -2,7 +2,7 @@
 
 The Greek edition contains 57 texts and the English edition contains 53 books. The cross-index identifies all 46 Catholic Old Testament books and records checked verse correspondences for 449 distinct Clementine verses. Greek texts include recensions and appendix works.
 
-The Catena holds **60,575 distinct fragments** across **73 of 73 biblical books**. A fragment counts once in each book its reviewed Scripture extents reach. Zero means that the Catena has yet to admit a fragment for that book. The witness links lead to inspected texts or edition records. Each witness’s locator, scope and rights appear in the [commentary register](../src/sources/commentary/septuagint-book-witnesses.yaml).
+The Catena holds **71,715 distinct fragments** across **73 of 73 biblical books**. A fragment counts once in each book its reviewed Scripture extents reach. Zero means that the Catena has yet to admit a fragment for that book. The witness links lead to inspected texts or edition records. Each witness’s locator, scope and rights appear in the [commentary register](../src/sources/commentary/septuagint-book-witnesses.yaml).
 
 [Old Testament](#old-testament) · [Swete Greek texts](#swete-greek-texts) · [New Testament](#new-testament) · [Lookup examples](bibles.md#find-a-septuagint-book-or-passage)
 
@@ -144,24 +144,24 @@ The locators identify the passage a witness cites or discusses.
 
 | Book | Held Catena fragments |
 | --- | ---: |
-| Matthew (`Matt`) | 1,454 |
-| Mark (`Mark`) | 460 |
-| Luke (`Luke`) | 1,468 |
-| John (`John`) | 852 |
-| Acts (`Acts`) | 263 |
-| Romans (`Rom`) | 572 |
-| 1 Corinthians (`1Cor`) | 644 |
-| 2 Corinthians (`2Cor`) | 364 |
-| Galatians (`Gal`) | 279 |
-| Ephesians (`Eph`) | 552 |
-| Philippians (`Phil`) | 174 |
-| Colossians (`Col`) | 241 |
-| 1 Thessalonians (`1Thess`) | 104 |
-| 2 Thessalonians (`2Thess`) | 95 |
-| 1 Timothy (`1Tim`) | 229 |
-| 2 Timothy (`2Tim`) | 109 |
-| Titus (`Tit`) | 99 |
-| Philemon (`Philem`) | 86 |
+| Matthew (`Matt`) | 3,379 |
+| Mark (`Mark`) | 844 |
+| Luke (`Luke`) | 2,600 |
+| John (`John`) | 2,452 |
+| Acts (`Acts`) | 1,971 |
+| Romans (`Rom`) | 1,232 |
+| 1 Corinthians (`1Cor`) | 1,360 |
+| 2 Corinthians (`2Cor`) | 862 |
+| Galatians (`Gal`) | 571 |
+| Ephesians (`Eph`) | 859 |
+| Philippians (`Phil`) | 378 |
+| Colossians (`Col`) | 409 |
+| 1 Thessalonians (`1Thess`) | 261 |
+| 2 Thessalonians (`2Thess`) | 192 |
+| 1 Timothy (`1Tim`) | 449 |
+| 2 Timothy (`2Tim`) | 261 |
+| Titus (`Tit`) | 181 |
+| Philemon (`Philem`) | 122 |
 | Hebrews (`Heb`) | 1,001 |
 | James (`James`) | 322 |
 | 1 Peter (`1Pet`) | 254 |
@@ -170,6 +170,6 @@ The locators identify the passage a witness cites or discusses.
 | 2 John (`2John`) | 70 |
 | 3 John (`3John`) | 82 |
 | Jude (`Jude`) | 132 |
-| Revelation (`Apoc`) | 256 |
+| Revelation (`Apoc`) | 1,060 |
 
 Regenerate this index with `tools/tpt index-bible septuagint --format markdown > docs/septuagint-index.md`.
