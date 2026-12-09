@@ -76,32 +76,37 @@ state = "in_progress"
 id = "claude-christmas-handbooks-2026-12-09"
 owner = "PROJECT-WORK.md"
 promise = "Author and publish two Claude seasonal handbooks for Christmas: one for the 1962 Roman Rite (First Vespers of the Nativity to the threshold of the Epiphany on 5 January) and one for the postconciliar Roman Rite in the United States (Evening Prayer I of the Nativity through the Baptism of the Lord), each meeting its seasonal handbook profile: history, the Mass and Office or Hours of each day, the Fathers, popes and spiritual writers, a daily course of Scripture, located reading and received prayer, law then and now, with research records, source bindings and independent cold reviews, installed in the catalogs at alpha."
-state = "in_progress"
+state = "complete"
 
   [[deliverables.requirements]]
   id = "tlm-christmas-handbook-content"
   criterion = "The leaf liturgy/roman-rite/1962/seasons/christmas holds a body of about 16,000 to 20,000 words with daily readings, prayers, scope and references appendices; every quotation agrees with a registered witness; law then and now are kept apart; no proper guide is duplicated."
-  status = "open"
+  status = "pass"
+  evidence = ["src/claude/liturgy/roman-rite/1962/seasons/christmas/main.tex", "src/claude/liturgy/roman-rite/1962/seasons/christmas/research/scope.md", "src/claude/liturgy/roman-rite/1962/seasons/christmas/research/source-audit.md"]
 
   [[deliverables.requirements]]
   id = "pc-christmas-handbook-content"
   criterion = "The leaf liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas holds a body of about 16,000 to 22,000 words covering Christmas Time through the Baptism of the Lord on the United States calendar, with daily readings, prayers, scope and references appendices; restricted liturgical texts are cited, not reproduced; every quotation agrees with a registered witness."
-  status = "open"
+  status = "pass"
+  evidence = ["src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/main.tex", "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/research/scope.md", "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/research/source-audit.md"]
 
   [[deliverables.requirements]]
   id = "christmas-handbooks-sources-and-bindings"
   criterion = "Each leaf's research/source-audit.md maps its claims to keyed source rows and its research/source-bindings.toml binds every relied-on record with current fingerprints; tools/source-library validate and the bindings-valid and restricted-not-reproduced preflight checks pass."
-  status = "open"
+  status = "pass"
+  evidence = ["src/claude/liturgy/roman-rite/1962/seasons/christmas/research/source-bindings.toml", "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/research/source-bindings.toml", "src/sources/inventories/claude-publications-v1.toml"]
 
   [[deliverables.requirements]]
   id = "christmas-handbooks-cold-review"
   criterion = "For each leaf, two independent cold reviews (quotations, attributions, claims, calendar and law; voice, boundary, structure and usefulness by a blind reader) are dispositioned in research/cold-review.md and every accepted finding is fixed."
-  status = "open"
+  status = "pass"
+  evidence = ["src/claude/liturgy/roman-rite/1962/seasons/christmas/research/cold-review.md", "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/research/cold-review.md"]
 
   [[deliverables.requirements]]
   id = "christmas-handbooks-build-and-install"
   criterion = "Both leaves pass document-schema, generation-metadata and web-edition checks, build clean PDFs that are inspected, carry alpha release records, and replace the Claude Planned cells in library/traditional-latin-mass.md and library/novus-ordo-liturgy.md."
-  status = "open"
+  status = "pass"
+  evidence = ["library/traditional-latin-mass.md", "library/novus-ordo-liturgy.md", "release/publications/claude/liturgy/roman-rite/1962/seasons/christmas.json", "release/publications/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas.json", "release/browser-products.json"]
 
 [[deliverables]]
 id = "calendar-ics-feeds-2026-12-08"

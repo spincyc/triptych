@@ -177,27 +177,67 @@ is stale on `main` for four GPT `source-bindings.toml` files (from
 
 <!-- promised-deliverable: claude-christmas-handbooks-2026-12-09 -->
 
-**In progress.** On 2026-12-09 the maintainer asked for Claude seasonal
-handbooks for Christmas for the 1962 Roman Rite and the postconciliar Roman
-Rite, with sub-agents allowed. Two leaves:
+**Complete on the workspace branch; not pushed.** On 2026-12-09 the
+maintainer asked for Claude seasonal handbooks for Christmas for the 1962
+Roman Rite and the postconciliar Roman Rite, with sub-agents allowed. Both
+are committed on `feature/triptych/seasonal`. Nothing is pushed without the
+maintainer's authority.
 
-- `src/claude/liturgy/roman-rite/1962/seasons/christmas`: First Vespers of
-  the Nativity to the threshold of First Vespers of the Epiphany (5 January).
-  The Traditional Latin Mass catalog keeps Epiphany as its own volume.
-- `src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas`:
-  Evening Prayer I of the Nativity through the Baptism of the Lord, United
-  States calendar.
+Delivered:
+- `src/claude/liturgy/roman-rite/1962/seasons/christmas` (`0830fc616a`),
+  *Christmas: A Primer for the Twelve Days of the Lord's Birth*.
+  - It covers the time of the Nativity, the first part of 1960 Christmastide
+    (RG 72 a), from First Vespers of the Nativity to None on 5 January. The
+    catalog keeps the Epiphany as its own volume.
+  - Body 18,798 words; 48-page PDF.
+  - Source audit of 638 rows; 229 bindings.
+  - Daily readings from St Alphonsus's twelve Octave meditations.
+- `src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas`
+  (`1cb42291ed`), *Christmas Time: A Primer for the Season from the Lord's
+  Birth to His Baptism*, on the United States calendar.
+  - Body 21,209 words; 57-page PDF.
+  - Source audit of 525 rows; 253 bindings.
+  - Rights: no English of the 2011 Missal, the U.S. Lectionary or the
+    Liturgy of the Hours is printed. Collects appear as Latin incipits with
+    a description, or in an older public-domain translation where the Latin
+    is the same. The *Directory on Popular Piety*, the *Book of Blessings*
+    and the papal texts are paraphrased and cited.
+- Witness registration (`a52e72d423`): 669 new source records, chiefly
+  printed public-domain editions verified on page images. One later record
+  each: the 2026 USCCB calendar's note 4 (Hawaii), and Lasance 1945's St
+  Stephen Collect.
+- Cold reviews: each volume had a quotations-and-claims review and a
+  blind-reader review, dispositioned in `research/cold-review.md` and
+  applied in one fix pass. The postconciliar volume also had a rights pass
+  before review.
+- Installation:
+  - catalog rows and the 1962 Christmas cue, with tests;
+  - alpha release records;
+  - the Claude publication inventory and classification review
+    (`69fc7915e2`);
+  - browser products recorded;
+  - release bindings and the corpus index.
 
-The work is phased on the Claude Advent handbook's model: parallel research
-lanes by source family (1962 books, rubrics, history and law; postconciliar
-books, Lectionary, rights and law; Fathers through about 1300; later writers,
-prayers and hymns) register new witnesses in the shared library. A cold
-writer for each volume works from the plan and the research packs. A
-collation lane builds the source audit and bindings. Two independent cold
-reviews follow for each volume, then the fixes, the checks, the print
-inspection and the catalog installation. Work is on the workspace branch
-`feature/triptych/seasonal`. Nothing is pushed without the maintainer's
-authority.
+Found during the work and left for their owners (not changed here):
+- `propers.yaml` stores the Holy Family Year B and C responsorial psalms as
+  104 and 83; the Lectionary has 105 and 84.
+- `tools/calendar-days`:
+  - On the postconciliar calendar, it omits the U.S. memorials and labels
+    Monday 9 January 2023 as Ordinary Time.
+  - On the 1962 calendar, it gives a feria with the 1 January Mass on a
+    Saturday from 2 to 5 January (2027-01-02, 2030-01-05), where the 1960
+    rubrics (RG 78) appoint Our Lady on Saturday and `calendar-rubrics`
+    agrees with them.
+  - On a weekday 24 December (1962), it prints the Vigil together with "a
+    feria here takes advent-4"; under RG 30 the I-class Vigil admits no
+    feria.
+- `tools/calendar-rubrics` cites some norms differently from their records.
+- The GPT and Gemini publication inventories and the source-family ledger
+  were already stale before this work. The canon-law fingerprint refresh
+  changed binding files and canonical records after their last audit.
+  `make check-sources` therefore fails at `check-publication-inventories`
+  until their owners reconcile them.
+- The Claude Advent volume's pre-existing `references-used` failure.
 
 ## Yearly 12-month liturgical iCalendar (.ics) feeds, 2026-12-08
 
