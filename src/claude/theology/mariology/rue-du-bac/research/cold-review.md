@@ -426,3 +426,81 @@ the Holy See's English texts and the modern acts are quoted briefly.
 | CR4-009 | Repaired | "white, the colour of flesh" (p. 12); "the chapel was all lit up" (p. 68); "O Marie" (p. 74); no. 3419 at "p. 79" in the note, the References, the binding locus, `corpus-status.md` and `source-audit.md`. | sections/00-july-night.tex; sections/10-medal-visions.tex; sections/40-inquiry-1836.tex; sections/99-references.tex; research/source-bindings.toml |
 | CR4-010 | Repaired | The three records now agree with every repair so far: <ul><li>translations as in 90's scope appendix, including the Encyclopedia's own English;</li><li>"general concession I, concession 14";</li><li>CCC 67, 969-970;</li><li>the December vision placed by the editors, and "the sentence that closes her account";</li><li>the status stated positively, with the taught points separated;</li><li>the 1895 rite as a permission, and the 1884 and 1904 indulgences as general;</li><li>the cause's qualifiers act by act;</li><li>the Encyclopedia's 1894 words;</li><li>the review state;</li><li>a change log for remediations 2-4.</li></ul> | research/source-audit.md; research/corpus-status.md; research/scope.md |
 | CR4-011 | Repaired | Each phrase is rendered where it stands: <ul><li>*Et te in Immaculata Conceptione*: "which thus praises God 'in the Immaculate Conception' of the Virgin";</li><li>"Regina sine labe concepta, ora pro nobis": "(Queen conceived without sin, pray for us)";</li><li>"Regina sine labe originali concepta, ora pro nobis": "(Queen conceived without original sin, pray for us)".</li></ul> | sections/80-grace-and-medal.tex; sections/70-feast-and-favours.tex |
+
+## Cold review 5
+
+2026-12-09, independent blind reader. Reviewed commit 1075b9b3e8.
+
+The whole work was read in manifest order, endnotes, appendix and References
+included, before the research records, the reviews above or the witnesses were
+opened. The web edition was then generated to an unsealed destination and
+compared with the source. It has 94 notes on both sides, and the acts table,
+the status dossier, the four operative frames, the Latin italics and the
+italic qualifiers ("as it is reported", "as they say") all survive. The web's
+bold terms and "Operative text" label are unchanged by design. Paths are
+relative to the leaf. Disposition: CHANGES_REQUIRED.
+
+### Fourth-review findings
+
+| ID | Status | Note |
+| --- | --- | --- |
+| CR4-001 | cleared | 80:42-44 "He began with the Hail Mary and the invocation of the medal". The Holy See's French text of 31 May 1980 opens with the Hail Mary, then the invocation, then "Telle est la prière que tu as inspirée". |
+| CR4-002 | cleared | 70:60-61 quotes the Encyclopedia exactly ("after a careful examination of all the facts by the Sacred Congregation of Rites"), and item 4 keeps the open question. The knock-on change made in 85 regresses CR-006 (CR5-001). |
+| CR4-003 | cleared | 10:52-54 "stand for the graces people forget to ask of Mary" (1878 p. 77, "figurent"). |
+| CR4-004 | cleared | 85:155-158 gives all four ways of error, "be deceived by illusions of the devil" included (1878 p. 40 n.). |
+| CR4-005 | cleared | The listed loci in 20, 50 and 90 are repaired, and no "join", "carry", "govern" or "witness" as a term of art remains in the body. One agentless "are read" survives at 80:107 (CR5-002). |
+| CR4-006 | cleared | 80:190-193 states the promise once; the second quotation is gone. |
+| CR4-007 | cleared | The repeated "taken" formula is gone from 80:98-104. "Against" at 80:99 is a separate point (CR5-003). |
+| CR4-008 | cleared | 40:85-92 adds Quélen's bronze statue and its place in Notre-Dame in 1839, in the editors' words (1878 pp. 97-98, checked). |
+| CR4-009 | cleared | 00:48-49 "white, the colour of flesh"; 00:80 "the chapel was all lit up"; 10:35 "O Marie"; no. 3419 at "p. 79" in 40:139 and 99:48. All four agree with the witnesses. |
+| CR4-010 | cleared | The audit's translation sentence, "general concession I, concession 14" and "CCC 67, 969-970" now agree with the text. The same rewrite left a stray date in `corpus-status.md` (CR5-006). |
+| CR4-011 | cleared | 80:125-128 and 70:147-148 render each Latin phrase where it stands. |
+
+### New findings
+
+| ID | File:line | Axis | Grade | Defect | Repair direction |
+| --- | --- | --- | --- | --- | --- |
+| CR5-001 | sections/85-standing.tex:5, 96, 107 | 1 internal-audit leakage | blocking | The repair of CR4-002 put the source audit's term of art into the body and the controlling dossier: "None of the acts in the table below whose text was read", "No diocesan or Roman act read gives a sentence", and the label "Not decided by any act read". `source-audit.md` defines "Read" as the state of a check. The reader is told what was read, not where the Church's judgment stands. CR-006 removed the same label ("Not established by any act read") as workbench vocabulary, so this is a regression. Graded blocking because it is audit leakage in the leaf's controlling statement. | State the limit in the reader's terms and leave the gap to item 4. For example: "None of the acts in the table below gives a sentence on the visions of 1830; what the feast decree of 1894 said of them is not known (see the appendix, item 4)." Current status: "No diocesan or Roman act gives a sentence on the supernatural character of the visions; on the decree of 1894, see the appendix, item 4." Label: "Not decided by any act", with the same pointer in the field. |
+| CR5-002 | sections/80-grace-and-medal.tex:106-113; sections/90-scope-status-qualifications.tex:53-57 | 6 authority grading (and 1) | revise | "Their words are read within the same teaching" has no agent, the working-vocabulary use CR4-005 removed elsewhere. The next sentence then says what the graces and mercies of the 1933 decree and of Pius XII "are": "the aids God grants when he heeds his Mother's intercession". That is the sentence of *Mater Populi Fidelis* n. 68, applied to acts that do not say it. The application is sound, but the paragraph gives it as the acts' content, and the Terms paragraph claims as the edition's own only "the interpretation of the two sentences on the rays". | Give the paragraph its subject and its source. For example: "The Church's teaching gives the measure of that language too. By *Lumen gentium* 62 and *Mater Populi Fidelis* 68, the graces and mercies the decree and Pius XII ascribe to the medal are the aids God grants ...". Or extend the Terms sentence to this paragraph. |
+| CR5-003 | sections/80-grace-and-medal.tex:99, 104 (with 75-76) | 4 cadence (and 6) | revise | "In that order, and against the texts just cited" means "in the light of" them, but heard aloud "against" says "contrary to", the opposite of what is meant. "The outpouring by stages that the 2025 note excludes" is stronger than n. 55 ("one should avoid any description that would suggest ...") and than the section's own "It warns against" at 75-76. | "In that order, and in the light of the texts just cited"; "the outpouring by stages that the 2025 note warns against". |
+| CR5-004 | sections/80-grace-and-medal.tex:69-84, 106-113 | 6 doctrinal precision | revise | The section cites *Mater Populi Fidelis* nn. 53-55 and 67-69 and says "The note does not mention the medal." It leaves out n. 45, the note's paragraph on symbols: some expressions "can easily become laden with concepts and symbolism that convey less acceptable notions"; Mary "is also frequently portrayed or imagined as a fountain from which all grace flows"; and "we cannot think that this mystery depends on a 'passage' through Mary's hands." The medal shows rays streaming from her hands. The section's conclusion agrees with n. 45, but the reader is not shown the one paragraph of the note that bears most directly on this image. | Cite n. 45 beside nn. 53-55 and say in a sentence that the rays from her hands are to be understood as John Paul II prays them in 1980: graces she obtains from God, not grace passing to us through her hands from a store of her own. |
+| CR5-005 | sections/00-july-night.tex:116-122, 138-143 | 4 missed moment | revise | The July words leave out the promise that stands, in her account, between "great and small" and the victims "in other communities" (1878 p. 70): "you will recognize my visit, the protection of God and of St Vincent upon the two communities." Without it, "other" at 116-117 has nothing to stand against, and her assurance to Aladel at 141-142 that neither company would come to harm reads as her own surmise, not trust in what she reported she had heard. On the pages the note cites (pp. 14-15) the editors also tell how she said a bishop seeking refuge at Saint-Lazare could safely be received, and how Aladel came home to find Mgr Frayssinous asking for shelter. | Add the promise to the July words, in her words, and let 141-142 recall it. The Frayssinous episode may follow in one sentence. |
+| CR5-006 | research/corpus-status.md:95-97 | 8 records | revise | The "Exact object judged" entry of the controlling inventory has a stray "(1847-1904)" on its own line after "a rite of blessing permitted (1895)", a residue of the fourth remediation's rewrite. | Delete the residue. |
+
+### Verification
+
+About 230 quotations and attributed claims were checked at the cited locus, in
+the witnesses' text layers: *La Médaille miraculeuse* (1878), the declaration
+and pp. 3-24, 35-52, 61 and 66-111 (about 80); the 1835 *Notice*, pp. 15-19
+(about 12); the 1842 *Notice*, avis and pp. 33-35 (about 12); Bussierre
+(1859), pp. [v]-ix, 16-29, 75-76 and 118-119 (about 23); *Acta Apostolicae
+Sedis* 25 (pp. 161-163, 217-219, 367-371), 39 (pp. 37-38, 377-380, 414-418)
+and 40 (pp. 124, 130) (about 32); *Acta Sanctae Sedis* 11 (pp. 512-514), 28
+(pp. 442-443) and 37 (pp. 11-12, 468) (about 19); *Decreta authentica* vol. 3,
+nos. 3419 and 3810, in another scan of the same volume (about 5); and, about 45
+together, the 1910 *Raccolta* nos. 249 and 255, the *Catholic Encyclopedia*
+article, John Paul II's text of 1980, *Mater Populi Fidelis* nn. 45, 53-55 and
+67-69, the 2024 norms nn. 11-13 and art. 27, *Lumen gentium* 60 and 62, CCC 67,
+1670 and 2111, and the 1999 *Enchiridion* with *Indulgentiarum doctrina* norms
+4, 14 and 17 and its final dispositions. The *Acta* volumes used match the
+registered witnesses' fingerprints. Every quotation agrees with its witness.
+Three checks produced findings that are not misquotations (CR5-003, CR5-004,
+CR5-005). One doubt was cleared at source: "Within the year" (80:134) is borne
+out by the editors' "dans la même année 1839" (p. 111).
+
+Not reopened (about 10 claims): the definition in the *Pii IX Acta*; CIC can.
+750; the 2002 calendar; the chapel's pages; the Dicastery and Paris lists; CCC
+1667 and 1674-1676; and the column layout of the 1893 catalogue on the page
+image, for which the text layer gives the entry but not the "pro aliquibus
+locis" heading. Not reached, as declared: Catherine's autographs and the
+critical edition; the 1836 procès-verbal; the 1894 decrees and their Office;
+the 1876 *Acta apostolica in gratiam Congregationis Missionis*; the proper
+calendars and the current Martyrology. The appendix states each of these gaps
+once and plainly (items 1, 3-7 and 9), the body quotes the 1878 printing as
+such, and incorruption is not asserted (60:155-161; item 7). Only the
+wording of the 1894 gap in 85 falls short (CR5-001). The study neither restates
+nor contradicts the *Immaculate Conception* or *Lourdes* studies; the former's
+short account of the medal and of nos. 249 and 255 agrees with 30, 70 and 85.
+No rights defect was found.
+
+## Remediation 5
