@@ -101,9 +101,18 @@ approved apparitions" claim is made; no registry is asserted.
   1830 beyond a summary; later private confidences not in the 1878
   printing; the history of the Children of Mary after 1847; other
   apparitions except where an act joins them.
-- **Current controlling status:** no sentence on the visions; legacy
-  formulas kept as written; no DDF act; no Archdiocese of Paris act
-  located; the 1894 feast decree not read (see below).
+- **Current controlling status:** no competent authority has given a
+  sentence on the supernatural character of the visions; images of the
+  Immaculate with rays may be exposed under the general answer of
+  1877; the feast of 27 November is a particular grant and the 1895
+  rite a permission (present rank and use not verified); the 1884 and
+  1904 indulgences have lapsed and the general grants of the
+  Enchiridion (1999) are in force; Catherine canonized in 1947; the
+  2024 norms not applied to this case; legacy formulas kept as
+  written; no DDF act; no Archdiocese of Paris act located; the 1894
+  feast decree not read (see below). The publication's dossier gives
+  this standing positively and puts the Church's teaching (CCC 67,
+  1670, 2111) in its own field, not among undecided points.
 - **Source / translation / rights / disagreement / gap / review
   status:** witnesses and rights in `source-audit.md` and the
   publication's References; translations from French and Latin are
