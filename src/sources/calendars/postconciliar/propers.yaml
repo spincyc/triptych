@@ -5152,10 +5152,13 @@ sections:
       notes: 'The Lectionary citations were read at 200 dpi in the page images of the
         Ordo lectionum Missae, editio typica altera 1981, artifact
         internet-archive-scan-pdf-ed4bc14e, at artifact pages 67-68, printed pages
-        13-14, n. 17. The Ordo prints its responsorial psalms in Vulgate numbering; they
-        are converted here by scripts/_psalms from the tracked verse concordance,
-        because this file declares psalm_numbering hebrew. The Communion Antiphon and
-        the Entrance Antiphon of this Mass were NOT read: the Missal prints them, the
+        13-14, n. 17. The Ordo prints its responsorial psalms in Vulgate numbering. The
+        common psalm is converted here by scripts/_psalms from the tracked verse
+        concordance, because this file declares psalm_numbering hebrew; the optional
+        Year B and Year C psalms keep the Ordo''s Vulgate 104 and 83 and declare
+        psalm_numbering vulgate on their propers, so the tools resolve them as Hebrew
+        105 and 84. The Communion Antiphon and the Entrance Antiphon of this Mass
+        were NOT read: the Missal prints them, the
         Ordo does not, and they are still model-generated leads. See
         src/sources/inventories/postconciliar-seasonal-collation-v1.toml.'
       proper_source_paths:

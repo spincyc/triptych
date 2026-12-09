@@ -1888,12 +1888,15 @@ worked_cases:
     orations_sung_non_conventual: 1
     settled: true
 - id: vigil-of-nativity-on-sunday-2028
-  source: Missale Romanum 1962, p. 15; RG 91 row 5; RG 112 c
+  source: Missale Romanum 1962, p. 15; RG 30 a; RG 91 row 5; RG 112 c
   date: '2028-12-24'
   why: >-
     When 24 December falls on a Sunday, the Vigil of the Nativity (row 5,
     de Tempore) takes the day without commemorating the Fourth Sunday of Advent
-    (row 6, de Tempore), excluded by RG 112 c and the Missal's own rubric.
+    (row 6, de Tempore). RG 30 a says so directly: the Vigil "locum tenet
+    dominicae IV Adventus, de qua, proinde, nulla fit commemoratio". RG 112 c,
+    by which one de Tempore day excludes another, and the Missal's own rubric
+    agree.
   expect:
     winner: vigil-nativity-lord
     winner_row: 5
