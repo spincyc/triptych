@@ -3,8 +3,8 @@ manifest_id = "gemini-postconciliar-altar-server-artwork-manifest"
 owner = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides"
 asset_root = "shared/artwork/graphite"
 status = "alpha-verified"
-as_of = "2026-12-06"
-visual_contract = "Monochrome 8-bit grayscale graphite pencil drawings on seamless pure white (#FFFFFF) ground; zero embedded text, letters, numbers, arrows, borders, or color washes; TeX owns all role capsules, step markers, and callouts."
+as_of = "2026-12-07"
+visual_contract = "Monochrome 8-bit grayscale graphite pencil drawings on seamless pure white (#FFFFFF) ground; zero embedded text, letters, numbers, arrows, borders, or color washes; fixed straight-on Nave POV scenes paired with equipment/vessel/linen/book/incense/vesture studies; TeX owns all role capsules, step markers, directional floor plans, and callouts."
 
 [[asset_files]]
 id = "pc-asg-01"
@@ -14,7 +14,7 @@ boundary_treatment = "page-ground"
 purpose = "Postconciliar sanctuary elevation: freestanding stone altar with 2 candles and crucifix, left stone ambo, right chair and credence, rear tabernacle niche with lamp."
 generator = "gemini-3.1-flash-image via Antigravity image-generator subagent"
 generated_on = "2026-12-06"
-baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames"
+baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames; fixed straight-on Nave POV verified"
 rights = "Project-owned generated monochrome illustration (CC BY 4.0)."
 [asset_files.received]
 width_px = 1200
@@ -40,7 +40,7 @@ boundary_treatment = "page-ground"
 purpose = "Five postconciliar postures in white alb with rope cincture: stand, head bow, profound waist bow, single right-knee genuflection, and upright kneel."
 generator = "gemini-3.1-flash-image via Antigravity image-generator subagent"
 generated_on = "2026-12-06"
-baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames"
+baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames; uniform profile orientation verified"
 rights = "Project-owned generated monochrome illustration (CC BY 4.0)."
 [asset_files.received]
 width_px = 1200
@@ -59,32 +59,6 @@ border_min = 255
 border_mean = 255.0
 
 [[asset_files]]
-id = "pc-asg-03"
-path = "shared/artwork/graphite/pc-03-recessional-procession.png"
-state = "approved"
-boundary_treatment = "page-ground"
-purpose = "Postconciliar recessional procession leaving freestanding altar: Cross Bearer flanked by two Candle Bearers, followed by Priest Celebrant."
-generator = "gemini-3.1-flash-image via Antigravity image-generator subagent"
-generated_on = "2026-12-06"
-baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames"
-rights = "Project-owned generated monochrome illustration (CC BY 4.0)."
-[asset_files.received]
-width_px = 1200
-height_px = 896
-color_mode = "RGB"
-bytes = 473635
-sha256 = "bd2234af9824a883a0dbcce19b923e211fc0834f4b0275b034a76cb162e24f63"
-[asset_files.technical]
-width_px = 1050
-height_px = 784
-bit_depth = 8
-color_mode = "grayscale"
-bytes = 216999
-sha256 = "9fbf5c39ffa55ca2082e01fb55b6ebcd1a5c75bc7f261de18d3149d500fc6075"
-border_min = 255
-border_mean = 255.0
-
-[[asset_files]]
 id = "pc-asg-04"
 path = "shared/artwork/graphite/pc-04-chair-book-service.png"
 state = "approved"
@@ -92,7 +66,7 @@ boundary_treatment = "page-ground"
 purpose = "Presidential chair book service: priest standing in orans before chair while server holds open Roman Missal steadily at reading height."
 generator = "gemini-3.1-flash-image via Antigravity image-generator subagent"
 generated_on = "2026-12-06"
-baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames"
+baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames; natural eye-to-eye facing verified"
 rights = "Project-owned generated monochrome illustration (CC BY 4.0)."
 [asset_files.received]
 width_px = 1200
@@ -111,84 +85,6 @@ border_min = 255
 border_mean = 255.0
 
 [[asset_files]]
-id = "pc-asg-05"
-path = "shared/artwork/graphite/pc-05-gospel-ambo.png"
-state = "approved"
-boundary_treatment = "page-ground"
-purpose = "Gospel proclamation at stone ambo: priest proclaiming from Book of the Gospels flanked by two Candle Bearers holding candles level."
-generator = "gemini-3.1-flash-image via Antigravity image-generator subagent"
-generated_on = "2026-12-06"
-baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames"
-rights = "Project-owned generated monochrome illustration (CC BY 4.0)."
-[asset_files.received]
-width_px = 1200
-height_px = 896
-color_mode = "RGB"
-bytes = 609861
-sha256 = "674800e2171426a03de5bc2423d12557c3073fa12ea21e5650441dfeaa5e7ad3"
-[asset_files.technical]
-width_px = 1050
-height_px = 784
-bit_depth = 8
-color_mode = "grayscale"
-bytes = 209457
-sha256 = "7a18a8f4c384327c263b971eb2c66bbf3c90a269a8531776bf82c6c8f9b9fdbf"
-border_min = 255
-border_mean = 255.0
-
-[[asset_files]]
-id = "pc-asg-06"
-path = "shared/artwork/graphite/pc-06-preparation-gifts.png"
-state = "approved"
-boundary_treatment = "page-ground"
-purpose = "Preparation of the Gifts at freestanding altar: priest behind corporal and chalice as two servers bring wine and water cruets and paten."
-generator = "gemini-3.1-flash-image via Antigravity image-generator subagent"
-generated_on = "2026-12-06"
-baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames"
-rights = "Project-owned generated monochrome illustration (CC BY 4.0)."
-[asset_files.received]
-width_px = 1200
-height_px = 896
-color_mode = "RGB"
-bytes = 403178
-sha256 = "011c8ab6285fa570b1649cde674253b0b9b46857e816698d11ff47d355803d51"
-[asset_files.technical]
-width_px = 1050
-height_px = 784
-bit_depth = 8
-color_mode = "grayscale"
-bytes = 160673
-sha256 = "7be4da33aec2fdfacaa0f2bf5a9593458ad47a1d2b20a4e93606d2fcb7721ce6"
-border_min = 255
-border_mean = 255.0
-
-[[asset_files]]
-id = "pc-asg-07"
-path = "shared/artwork/graphite/pc-07-lavabo-postconciliar.png"
-state = "approved"
-boundary_treatment = "page-ground"
-purpose = "Postconciliar Lavabo: one server pouring water from pitcher over priest hands into bowl while second server presents unfolded hand towel."
-generator = "gemini-3.1-flash-image via Antigravity image-generator subagent"
-generated_on = "2026-12-06"
-baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames"
-rights = "Project-owned generated monochrome illustration (CC BY 4.0)."
-[asset_files.received]
-width_px = 1200
-height_px = 896
-color_mode = "RGB"
-bytes = 562303
-sha256 = "da619d8c602c698fa53ed30dfd0ade076c875115489cc3b53809774b572a18f5"
-[asset_files.technical]
-width_px = 1050
-height_px = 784
-bit_depth = 8
-color_mode = "grayscale"
-bytes = 226433
-sha256 = "dcc06f9ccee2f5ffaa1454cd6a4a4e10fbdd9973631575d1a8e2475809351b3b"
-border_min = 255
-border_mean = 255.0
-
-[[asset_files]]
 id = "pc-asg-08"
 path = "shared/artwork/graphite/pc-08-eucharistic-elevation.png"
 state = "approved"
@@ -196,7 +92,7 @@ boundary_treatment = "page-ground"
 purpose = "Consecration Elevation at freestanding altar: priest elevating Host facing assembly while two servers kneel upright with hand bell beside right server."
 generator = "gemini-3.1-flash-image via Antigravity image-generator subagent"
 generated_on = "2026-12-06"
-baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames"
+baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames; fixed straight-on Nave POV verified"
 rights = "Project-owned generated monochrome illustration (CC BY 4.0)."
 [asset_files.received]
 width_px = 1200
@@ -215,92 +111,14 @@ border_min = 255
 border_mean = 255.0
 
 [[asset_files]]
-id = "pc-asg-09"
-path = "shared/artwork/graphite/pc-09-communion-paten-postconciliar.png"
-state = "approved"
-boundary_treatment = "page-ground"
-purpose = "Holy Communion paten assistance: priest holding Host before standing communicant as server holds flat paten horizontally beneath hands (RS 93)."
-generator = "gemini-3.1-flash-image via Antigravity image-generator subagent"
-generated_on = "2026-12-06"
-baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames"
-rights = "Project-owned generated monochrome illustration (CC BY 4.0)."
-[asset_files.received]
-width_px = 1200
-height_px = 896
-color_mode = "RGB"
-bytes = 644031
-sha256 = "882ac2cef993ae1c565b3b8c3f4f0d0f498d588182b72880936f8a1f4cdbcac0"
-[asset_files.technical]
-width_px = 1050
-height_px = 784
-bit_depth = 8
-color_mode = "grayscale"
-bytes = 289220
-sha256 = "a6743f7cf0de12386e41e9348fa48f752fef90e0f24ece6554b32439ca147217"
-border_min = 255
-border_mean = 255.0
-
-[[asset_files]]
-id = "pc-asg-10"
-path = "shared/artwork/graphite/pc-10-incense-freestanding-altar.png"
-state = "approved"
-boundary_treatment = "page-ground"
-purpose = "Incensation of freestanding altar: priest walking around 4-candle altar with single swings while Thurifer and Boat Bearer wait at right."
-generator = "gemini-3.1-flash-image via Antigravity image-generator subagent"
-generated_on = "2026-12-06"
-baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames"
-rights = "Project-owned generated monochrome illustration (CC BY 4.0)."
-[asset_files.received]
-width_px = 1200
-height_px = 896
-color_mode = "RGB"
-bytes = 348941
-sha256 = "aa39015bf1fe93aafda9df056d63052b8c80e7ecee39870343a656b4346c8958"
-[asset_files.technical]
-width_px = 1050
-height_px = 784
-bit_depth = 8
-color_mode = "grayscale"
-bytes = 130678
-sha256 = "975f3c90819965bd95bd5a027833d3644013ed9902b63ddcb4b4b0177d19d3a4"
-border_min = 255
-border_mean = 255.0
-
-[[asset_files]]
-id = "pc-asg-11"
-path = "shared/artwork/graphite/pc-11-solemn-deacon-gospel.png"
-state = "approved"
-boundary_treatment = "page-ground"
-purpose = "Solemn Mass Gospel procession with Deacon: Thurifer leading, two Candle Bearers flanking Deacon in dalmatic carrying elevated Book of the Gospels."
-generator = "gemini-3.1-flash-image via Antigravity image-generator subagent"
-generated_on = "2026-12-06"
-baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames"
-rights = "Project-owned generated monochrome illustration (CC BY 4.0)."
-[asset_files.received]
-width_px = 1200
-height_px = 896
-color_mode = "RGB"
-bytes = 777711
-sha256 = "c696c86ef524d6a6b139c2e739402d8d5d8ad63344376b6045e61e8936070b88"
-[asset_files.technical]
-width_px = 1050
-height_px = 784
-bit_depth = 8
-color_mode = "grayscale"
-bytes = 373184
-sha256 = "3f383a87a5bd0ded780c314ae296eef63a64e708425ac2d997bb4257ce366069"
-border_min = 255
-border_mean = 255.0
-
-[[asset_files]]
 id = "pc-asg-12"
 path = "shared/artwork/graphite/pc-12-solemn-deacon-altar.png"
 state = "approved"
 boundary_treatment = "page-ground"
-purpose = "Solemn Mass Doxology with Deacon at 6-candle freestanding altar: Priest elevating Host, Deacon at priest right elevating chalice, four Torchbearers and Thurifer kneeling."
+purpose = "Solemn Mass Concluding Doxology (GIRM 180) at 6-candle freestanding altar: Priest elevating Host, Deacon at priest right elevating chalice, four Torchbearers and Thurifer kneeling."
 generator = "gemini-3.1-flash-image via Antigravity image-generator subagent"
 generated_on = "2026-12-06"
-baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames"
+baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames; fixed straight-on Nave POV verified"
 rights = "Project-owned generated monochrome illustration (CC BY 4.0)."
 [asset_files.received]
 width_px = 1200
@@ -315,5 +133,213 @@ bit_depth = 8
 color_mode = "grayscale"
 bytes = 155685
 sha256 = "a286234fd6700a8538efa879e8120955947b417bb689d031250d2d57327e4942"
+border_min = 255
+border_mean = 255.0
+
+[[asset_files]]
+id = "pc-asg-13"
+path = "shared/artwork/graphite/pc-13-altar-ambo-chair.png"
+state = "approved"
+boundary_treatment = "page-ground"
+purpose = "Postconciliar sanctuary furnishings study: freestanding altar, ambo, presidential chair, and tabernacle with sanctuary lamp."
+generator = "Project-owned Gemini Sanctuary Dictionary graphite study (pc-art-02-altar-ambo-chair.png), normalized via tools/artwork-library"
+generated_on = "2026-12-07"
+baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames; clean object study"
+rights = "Project-owned generated monochrome illustration (CC BY 4.0)."
+[asset_files.received]
+width_px = 1200
+height_px = 896
+color_mode = "grayscale"
+bytes = 124088
+sha256 = "84e53bfbfd70a546640adde5e2ea5d5edf13678a57783bcbeeb18b72d81420cc"
+[asset_files.technical]
+width_px = 1050
+height_px = 784
+bit_depth = 8
+color_mode = "grayscale"
+bytes = 90438
+sha256 = "0828976e90f7eaa50c042779f79da2af54218c2ed3d799c7392b98685de6d64f"
+border_min = 255
+border_mean = 255.0
+
+[[asset_files]]
+id = "pc-asg-14"
+path = "shared/artwork/graphite/pc-14-sacred-vessels.png"
+state = "approved"
+boundary_treatment = "page-ground"
+purpose = "Postconciliar sacred vessels study: chalice, paten, ciborium, flagon, Communion cup, and pyx."
+generator = "Project-owned Gemini Sanctuary Dictionary graphite study (pc-art-03-sacred-vessels.png), normalized via tools/artwork-library"
+generated_on = "2026-12-07"
+baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames; clean object study"
+rights = "Project-owned generated monochrome illustration (CC BY 4.0)."
+[asset_files.received]
+width_px = 1200
+height_px = 896
+color_mode = "grayscale"
+bytes = 185917
+sha256 = "cdbba37ba00e6660aafa4f25e25e335d45911171707cae0e97bbeafd4ef3a3a9"
+[asset_files.technical]
+width_px = 1050
+height_px = 784
+bit_depth = 8
+color_mode = "grayscale"
+bytes = 136108
+sha256 = "8dc02077ab8bd26473de287bd5676575999d457dc02c58ccc04f9f6dd108d4f6"
+border_min = 255
+border_mean = 255.0
+
+[[asset_files]]
+id = "pc-asg-15"
+path = "shared/artwork/graphite/pc-15-white-linens.png"
+state = "approved"
+boundary_treatment = "page-ground"
+purpose = "Postconciliar white linens study: corporal, purificator, pall, Lavabo finger towel, and altar cloth."
+generator = "Project-owned Gemini Sanctuary Dictionary graphite study (pc-art-04-white-linens.png), normalized via tools/artwork-library"
+generated_on = "2026-12-07"
+baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames; clean object study"
+rights = "Project-owned generated monochrome illustration (CC BY 4.0)."
+[asset_files.received]
+width_px = 1200
+height_px = 896
+color_mode = "grayscale"
+bytes = 271907
+sha256 = "ff6750e0e6169acf6cc92594a83e865fb1f9dc0ff4180c402b4b733325952b9b"
+[asset_files.technical]
+width_px = 1050
+height_px = 784
+bit_depth = 8
+color_mode = "grayscale"
+bytes = 168993
+sha256 = "c0327c402d21f5f3a3cebc1dbbe7fdb4b607152643b6ae4a01d63492ce9fd436"
+border_min = 255
+border_mean = 255.0
+
+[[asset_files]]
+id = "pc-asg-16"
+path = "shared/artwork/graphite/pc-16-liturgical-books.png"
+state = "approved"
+boundary_treatment = "page-ground"
+purpose = "Postconciliar liturgical books study: open Roman Missal on stand, Lectionary, Book of the Gospels, and Universal Prayer binder."
+generator = "Project-owned Gemini Sanctuary Dictionary graphite study (pc-art-05-liturgical-books.png), normalized via tools/artwork-library"
+generated_on = "2026-12-07"
+baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames; clean object study"
+rights = "Project-owned generated monochrome illustration (CC BY 4.0)."
+[asset_files.received]
+width_px = 1200
+height_px = 896
+color_mode = "grayscale"
+bytes = 422821
+sha256 = "e43520dd5ba863fa46a1ef8d2c4ceee5326eb499c15eb8179054cd5204489974"
+[asset_files.technical]
+width_px = 1050
+height_px = 784
+bit_depth = 8
+color_mode = "grayscale"
+bytes = 328219
+sha256 = "8878689aba559ab8b23129a191f7e03e0a42f45a2910d9efa7124659d7ea7566"
+border_min = 255
+border_mean = 255.0
+
+[[asset_files]]
+id = "pc-asg-17"
+path = "shared/artwork/graphite/pc-17-service-cruets-bells.png"
+state = "approved"
+boundary_treatment = "page-ground"
+purpose = "Postconciliar service equipment study: wine and water cruets, Lavabo pitcher and basin, processional cross, and sanctuary bell."
+generator = "Project-owned Gemini Sanctuary Dictionary graphite study (pc-art-06-service-cruets-bells.png), normalized via tools/artwork-library"
+generated_on = "2026-12-07"
+baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames; clean object study"
+rights = "Project-owned generated monochrome illustration (CC BY 4.0)."
+[asset_files.received]
+width_px = 1200
+height_px = 896
+color_mode = "grayscale"
+bytes = 213409
+sha256 = "8a8d95838336fe810f5aa304072ffd45889b07cc1b8ff7c229adeb08603e4f27"
+[asset_files.technical]
+width_px = 1050
+height_px = 784
+bit_depth = 8
+color_mode = "grayscale"
+bytes = 162471
+sha256 = "5fa8e62dc9a8f2e598bc5b685fc4552c0eba992381f86bbd364689624a09f57d"
+border_min = 255
+border_mean = 255.0
+
+[[asset_files]]
+id = "pc-asg-18"
+path = "shared/artwork/graphite/pc-18-incense-set.png"
+state = "approved"
+boundary_treatment = "page-ground"
+purpose = "Postconciliar incense equipment study: closed thurible, open charcoal bowl cutaway, and open incense boat and spoon."
+generator = "Project-owned Gemini Sanctuary Dictionary graphite study (pc-art-07-incense-set.png), normalized via tools/artwork-library"
+generated_on = "2026-12-07"
+baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames; clean object study"
+rights = "Project-owned generated monochrome illustration (CC BY 4.0)."
+[asset_files.received]
+width_px = 1200
+height_px = 896
+color_mode = "grayscale"
+bytes = 203218
+sha256 = "a323e592191c7a47cf5343e3e951d0d828e7cceeea4b5c029469cb1c3832b75b"
+[asset_files.technical]
+width_px = 1050
+height_px = 784
+bit_depth = 8
+color_mode = "grayscale"
+bytes = 158958
+sha256 = "99aed97481b634faa10857bbb94444009f7bbc3a4f06a3a8dd988838063d0106"
+border_min = 255
+border_mean = 255.0
+
+[[asset_files]]
+id = "pc-asg-19"
+path = "shared/artwork/graphite/pc-19-priest-deacon-vesture.png"
+state = "approved"
+boundary_treatment = "page-ground"
+purpose = "Postconciliar clergy vesture study: priest chasuble, deacon alb with diagonal stole, deacon dalmatic, and amice and cincture."
+generator = "Project-owned Gemini Sanctuary Dictionary graphite study (pc-art-08-priest-deacon-vesture.png), normalized via tools/artwork-library"
+generated_on = "2026-12-07"
+baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames; clean orthographic vesture study"
+rights = "Project-owned generated monochrome illustration (CC BY 4.0)."
+[asset_files.received]
+width_px = 1200
+height_px = 896
+color_mode = "grayscale"
+bytes = 240266
+sha256 = "591ef299af54f90738064c71a864df8916f87137c3090d7cb708ed49f49d6562"
+[asset_files.technical]
+width_px = 1050
+height_px = 784
+bit_depth = 8
+color_mode = "grayscale"
+bytes = 175109
+sha256 = "7945dcab89d2516a4ec918552d758b5db46d0fab094b821c77a7f485f55458d8"
+border_min = 255
+border_mean = 255.0
+
+[[asset_files]]
+id = "pc-asg-20"
+path = "shared/artwork/graphite/pc-20-prepared-corporal.png"
+state = "approved"
+boundary_treatment = "page-ground"
+purpose = "Prepared freestanding altar corporal study: spread corporal, purificators, chalice, paten, veiled ciborium, and extra Communion cups."
+generator = "Project-owned Gemini Sanctuary Dictionary graphite study (clean top crop of pc-art-10-baptismal-and-altar-setup.png), normalized via tools/artwork-library"
+generated_on = "2026-12-07"
+baked_content_audit = "passed: zero text, letters, numerals, arrows, color, or frames; clean isolated corporal crop visually verified"
+rights = "Project-owned generated monochrome illustration (CC BY 4.0)."
+[asset_files.received]
+width_px = 963
+height_px = 472
+color_mode = "grayscale"
+bytes = 79788
+sha256 = "c84c697c29eafc6bd90e20e6c0ded2c98bdf81ed6656b4bdf8146505cf4266ba"
+[asset_files.technical]
+width_px = 963
+height_px = 472
+bit_depth = 8
+color_mode = "grayscale"
+bytes = 79717
+sha256 = "82eac68e57ac6656be5d7e6b735ef5180cccf8e48f4aaf72380c9f6f67c0f995"
 border_min = 255
 border_mean = 255.0

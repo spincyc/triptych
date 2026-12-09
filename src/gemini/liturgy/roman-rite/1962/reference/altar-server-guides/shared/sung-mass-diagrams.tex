@@ -1,5 +1,9 @@
-% 1962 Sung Mass (Missa Cantata & Solemn Mass) monochrome graphite elevation
-% overlays + architectural bird's-eye sanctuary floor plans.
+% 1962 Sung Mass (Missa Cantata & Solemn Mass) monochrome graphite plates
+% (fixed straight-on Nave POV scenes + equipment/vestment/vessel/book studies)
+% and fixed-POV architectural bird's-eye sanctuary floor plans with explicit
+% directional facing wedges on every minister token.
+% NOTE: Sedilia and Credence are strictly on the EPISTLE (RIGHT) side per 1962
+% Roman liturgical architecture (CE I.12.22; Fortescue--O'Connell).
 % Every public diagram macro ends with *Diagram per scripts/_native_print_artwork.py.
 
 \newcommand{\SungKeyNum}[1]{%
@@ -17,36 +21,50 @@
     execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000\relax}},
   sung plan wall/.style={draw=black, line width=1.05pt},
   sung plan line/.style={draw=black!75, line width=0.55pt},
-  sung plan route/.style={draw=black, line width=0.9pt, -{Stealth[length=2.1mm]}},
-  sung plan dash/.style={draw=black!80, line width=0.75pt, densely dashed, -{Stealth[length=1.9mm]}},
-  sung actor/.style={draw=black, fill=black, text=white, rounded corners=1.4pt, inner xsep=2.6pt,
-    inner ysep=1.1pt, font=\sffamily\bfseries\fontsize{6.6}{7.2}\selectfont},
-  sung clergy/.style={draw=black, fill=white, rounded corners=1.4pt, line width=0.8pt,
-    inner xsep=2.8pt, inner ysep=1.1pt, font=\sffamily\bfseries\fontsize{6.6}{7.2}\selectfont},
+  sung plan faint/.style={draw=black!35, line width=0.45pt},
+  sung plan route/.style={draw=black, line width=0.92pt, -{Stealth[length=2.1mm]}},
+  sung plan dash/.style={draw=black!80, line width=0.78pt, densely dashed, -{Stealth[length=1.9mm]}},
+  sung cue pill/.style={draw=black, fill=white, rounded corners=1.2pt, line width=0.55pt,
+    inner xsep=2.2pt, inner ysep=0.9pt, font=\sffamily\bfseries\fontsize{5.6}{6.2}\selectfont},
+  sung note/.style={fill=white, inner xsep=2pt, inner ysep=0.8pt,
+    font=\sffamily\fontsize{6.0}{6.8}\selectfont,
+    execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000\relax}},
 }
 
-% --- 1. MONOCHROME GRAPHITE ELEVATION & CLOSE-UP PLATES ---
-
-\newcommand{\CantataEntranceDiagram}{%
-  \begin{center}
-  \begin{tikzpicture}
-    \node[inner sep=0pt] (art) {\includegraphics[height=5.2cm]{liturgy/roman-rite/1962/reference/altar-server-guides/shared/artwork/pencil/tlm-10-sung-sanctuary-entrance.png}};
-    \node[sung pin] at ($(art.south west)!0.18!(art.south east)+(0,1.2mm)$) {1};
-    \node[sung pin] at ($(art.south west)!0.50!(art.south east)+(0,1.2mm)$) {2};
-    \node[sung pin] at ($(art.south west)!0.82!(art.south east)+(0,1.2mm)$) {3};
-    \node[sung caption] at ($(art.south)+(0,-1.8mm)$) {%
-      \textbf{1962 Missa Cantata (6 Candles):}\enspace
-      \SungKeyNum{1}\ Left Acolyte \& Thurifer \enspace\textperiodcentered\enspace
-      \SungKeyNum{2}\ Celebrant \& MC (Center) \enspace\textperiodcentered\enspace
-      \SungKeyNum{3}\ Right Acolyte};
-  \end{tikzpicture}
-  \end{center}
+% --- DIRECTIONAL ARCHITECTURAL MINISTER TOKENS (FIXED NAVE POV) ---
+% Angles: 90=UP (Altar/East), 270=DOWN (Nave/West), 180=LEFT (Gospel/North), 0=RIGHT (Epistle/South)
+\newcommand{\SungClergy}[5]{%
+  \begin{scope}[shift={(#2,#3)}]
+    \fill[black] (#4:0.42) -- (#4+27:0.24) -- (#4-27:0.24) -- cycle;
+    \fill[white] (0,0) circle[radius=0.25];
+    \draw[black, line width=0.95pt] (0,0) circle[radius=0.25];
+    \draw[black, line width=0.42pt] (0,0) circle[radius=0.195];
+    \node[inner sep=0pt, font=\sffamily\bfseries\fontsize{5.8}{6.2}\selectfont] (#1) at (0,0) {#5};
+  \end{scope}%
 }
+
+\newcommand{\SungServer}[5]{%
+  \begin{scope}[shift={(#2,#3)}]
+    \fill[black] (#4:0.42) -- (#4+26:0.23) -- (#4-26:0.23) -- cycle;
+    \fill[black] (0,0) circle[radius=0.24];
+    \node[inner sep=0pt, text=white, font=\sffamily\bfseries\fontsize{5.2}{5.6}\selectfont] (#1) at (0,0) {#5};
+  \end{scope}%
+}
+
+\newcommand{\SungGhost}[5]{%
+  \begin{scope}[shift={(#2,#3)}]
+    \draw[black!65, fill=white, line width=0.55pt] (#4:0.36) -- (#4+25:0.20) -- (#4-25:0.20) -- cycle;
+    \draw[black!65, fill=white, densely dashed, line width=0.65pt] (0,0) circle[radius=0.21];
+    \node[inner sep=0pt, text=black!75, font=\sffamily\fontsize{5.0}{5.4}\selectfont] (#1) at (0,0) {#5};
+  \end{scope}%
+}
+
+% --- 1. MONOCHROME GRAPHITE FIXED-POV PLATES & OBJECT STUDIES ---
 
 \newcommand{\CantataIncenseDiagram}{%
   \begin{center}
   \begin{tikzpicture}
-    \node[inner sep=0pt] (art) {\includegraphics[height=4.8cm]{liturgy/roman-rite/1962/reference/altar-server-guides/shared/artwork/pencil/tlm-11-thurible-incensation.png}};
+    \node[inner sep=0pt] (art) {\includegraphics[height=4.7cm]{liturgy/roman-rite/1962/reference/altar-server-guides/shared/artwork/pencil/tlm-11-thurible-incensation.png}};
     \node[sung pin] at ($(art.south west)!0.33!(art.south east)+(0,1.2mm)$) {1};
     \node[sung pin] at ($(art.south west)!0.65!(art.south east)+(0,1.2mm)$) {2};
     \node[sung pin] at ($(art.south west)!0.87!(art.south east)+(0,1.2mm)$) {3};
@@ -61,15 +79,15 @@
 \newcommand{\CantataTorchesDiagram}{%
   \begin{center}
   \begin{tikzpicture}
-    \node[inner sep=0pt] (art) {\includegraphics[height=5.0cm]{liturgy/roman-rite/1962/reference/altar-server-guides/shared/artwork/pencil/tlm-12-cantata-gospel-torches.png}};
+    \node[inner sep=0pt] (art) {\includegraphics[height=4.9cm]{liturgy/roman-rite/1962/reference/altar-server-guides/shared/artwork/pencil/tlm-12-cantata-gospel-torches.png}};
     \node[sung pin] at ($(art.south west)!0.17!(art.south east)+(0,1.2mm)$) {1};
     \node[sung pin] at ($(art.south west)!0.34!(art.south east)+(0,1.2mm)$) {2};
     \node[sung pin] at ($(art.south west)!0.57!(art.south east)+(0,1.2mm)$) {3};
     \node[sung pin] at ($(art.south west)!0.71!(art.south east)+(0,1.2mm)$) {4};
     \node[sung pin] at ($(art.south west)!0.88!(art.south east)+(0,1.2mm)$) {5};
     \node[sung caption] at ($(art.south)+(0,-1.8mm)$) {%
-      \SungKeyNum{1}--\SungKeyNum{4}\ Torchbearers T1--T4 Kneeling in Line \enspace\textperiodcentered\enspace
-      \SungKeyNum{5}\ \textbf{TH}: Incense at Elevation (With-Incense Branch)};
+      \SungKeyNum{1}--\SungKeyNum{4}\ Torchbearers Kneeling Straight Facing High Altar \enspace\textperiodcentered\enspace
+      \SungKeyNum{5}\ \textbf{TH}: Elevation Incense Facing Altar};
   \end{tikzpicture}
   \end{center}
 }
@@ -77,7 +95,7 @@
 \newcommand{\CommunionPatenDiagram}{%
   \begin{center}
   \begin{tikzpicture}
-    \node[inner sep=0pt] (art) {\includegraphics[height=4.2cm]{liturgy/roman-rite/1962/reference/altar-server-guides/shared/artwork/pencil/tlm-08-communion-paten.png}};
+    \node[inner sep=0pt] (art) {\includegraphics[height=4.1cm]{liturgy/roman-rite/1962/reference/altar-server-guides/shared/artwork/pencil/tlm-08-communion-paten.png}};
     \node[sung pin] at ($(art.south west)!0.28!(art.south east)+(0,1.2mm)$) {1};
     \node[sung pin] at ($(art.south west)!0.74!(art.south east)+(0,1.2mm)$) {2};
     \node[sung caption] at ($(art.south)+(0,-1.8mm)$) {%
@@ -87,99 +105,433 @@
   \end{center}
 }
 
-\newcommand{\SolemnGospelDiagram}{%
+\newcommand{\SungProcessionalGearDiagram}{%
   \begin{center}
   \begin{tikzpicture}
-    \node[inner sep=0pt] (art) {\includegraphics[height=5.1cm]{liturgy/roman-rite/1962/reference/altar-server-guides/shared/artwork/pencil/tlm-13-solemn-entrance-gospel.png}};
-    \node[sung pin] at ($(art.south west)!0.13!(art.south east)+(0,1.2mm)$) {1};
-    \node[sung pin] at ($(art.south west)!0.31!(art.south east)+(0,1.2mm)$) {2};
-    \node[sung pin] at ($(art.south west)!0.50!(art.south east)+(0,1.2mm)$) {3};
-    \node[sung pin] at ($(art.south west)!0.84!(art.south east)+(0,1.2mm)$) {4};
+    \node[inner sep=0pt] (art) {\includegraphics[height=4.5cm]{liturgy/roman-rite/1962/reference/altar-server-guides/shared/artwork/pencil/tlm-22-processional-gear.png}};
+    \node[sung pin] at ($(art.south west)!0.26!(art.south east)+(0,1.2mm)$) {1};
+    \node[sung pin] at ($(art.south west)!0.64!(art.south east)+(0,1.2mm)$) {2};
+    \node[sung pin] at ($(art.south west)!0.88!(art.south east)+(0,1.2mm)$) {3};
     \node[sung caption] at ($(art.south)+(0,-1.8mm)$) {%
-      \SungKeyNum{1}\ Ac1/Ac2 Candles \& Th \enspace\textperiodcentered\enspace
-      \SungKeyNum{2}\ Subdeacon Holds Gospel Book \enspace\textperiodcentered\enspace
-      \SungKeyNum{3}\ Deacon Proclaims \enspace\textperiodcentered\enspace
-      \SungKeyNum{4}\ Celebrant at Altar};
+      \SungKeyNum{1}\ Processional Cross (Corpus Forward) \enspace\textperiodcentered\enspace
+      \SungKeyNum{2}\ Acolyte Candlestick \enspace\textperiodcentered\enspace
+      \SungKeyNum{3}\ Elevation Torch (Vertical Grip Below Shield)};
   \end{tikzpicture}
   \end{center}
+}
+
+\newcommand{\SungVestmentsDiagram}{%
+  \begin{center}
+  \begin{tikzpicture}
+    \node[inner sep=0pt] (art) {\includegraphics[height=4.3cm]{liturgy/roman-rite/1962/reference/altar-server-guides/shared/artwork/pencil/tlm-15-vestments-study.png}};
+    \node[sung pin] at ($(art.north west)!0.24!(art.north east)+(0,-1.8mm)$) {1};
+    \node[sung pin] at ($(art.north west)!0.76!(art.north east)+(0,-1.8mm)$) {2};
+    \node[sung pin] at ($(art.south west)!0.25!(art.south east)+(0,1.2mm)$) {3};
+    \node[sung pin] at ($(art.south west)!0.76!(art.south east)+(0,1.2mm)$) {4};
+    \node[sung caption] at ($(art.south)+(0,-1.8mm)$) {%
+      \SungKeyNum{1}\ Deacon's Dalmatic \enspace\textperiodcentered\enspace
+      \SungKeyNum{2}\ Subdeacon's Tunicle \enspace\textperiodcentered\enspace
+      \SungKeyNum{3}\ Server's Black Cassock \enspace\textperiodcentered\enspace
+      \SungKeyNum{4}\ Server's White Surplice};
+  \end{tikzpicture}
+  \end{center}
+}
+
+\newcommand{\SungServiceGearDiagram}{%
+  \begin{center}
+  \begin{tikzpicture}
+    \node[inner sep=0pt] (art) {\includegraphics[height=4.4cm]{liturgy/roman-rite/1962/reference/altar-server-guides/shared/artwork/pencil/tlm-21-service-incense-gear.png}};
+    \node[sung pin] at ($(art.north west)!0.18!(art.north east)+(0,-1.8mm)$) {1};
+    \node[sung pin] at ($(art.north west)!0.50!(art.north east)+(0,-1.8mm)$) {2};
+    \node[sung pin] at ($(art.south west)!0.18!(art.south east)+(0,1.2mm)$) {3};
+    \node[sung pin] at ($(art.south west)!0.50!(art.south east)+(0,1.2mm)$) {4};
+    \node[sung pin] at ($(art.south west)!0.83!(art.south east)+(0,1.2mm)$) {5};
+    \node[sung caption] at ($(art.south)+(0,-1.8mm)$) {%
+      \SungKeyNum{1}\ Cruets \& Lavabo Dish \enspace\textperiodcentered\enspace
+      \SungKeyNum{2}\ Sanctus Bell \enspace\textperiodcentered\enspace
+      \SungKeyNum{3}\ Thurible \enspace\textperiodcentered\enspace
+      \SungKeyNum{4}\ Incense Boat \& Spoon \enspace\textperiodcentered\enspace
+      \SungKeyNum{5}\ Subdeacon's Humeral Veil};
+  \end{tikzpicture}
+  \end{center}
+}
+
+\newcommand{\SungBooksDiagram}{%
+  \begin{center}
+  \begin{tikzpicture}
+    \node[inner sep=0pt] (art) {\includegraphics[height=4.2cm]{liturgy/roman-rite/1962/reference/altar-server-guides/shared/artwork/pencil/tlm-20-liturgical-books.png}};
+    \node[sung pin] at ($(art.north west)!0.24!(art.north east)+(0,-1.8mm)$) {1};
+    \node[sung pin] at ($(art.north west)!0.75!(art.north east)+(0,-1.8mm)$) {2};
+    \node[sung pin] at ($(art.south west)!0.24!(art.south east)+(0,1.2mm)$) {3};
+    \node[sung pin] at ($(art.south west)!0.75!(art.south east)+(0,1.2mm)$) {4};
+    \node[sung caption] at ($(art.south)+(0,-1.8mm)$) {%
+      \SungKeyNum{1}\ Open Roman Missal (Ribbons \& Tabs) \enspace\textperiodcentered\enspace
+      \SungKeyNum{2}\ Chant Book \enspace\textperiodcentered\enspace
+      \SungKeyNum{3}\ Closed Missal \enspace\textperiodcentered\enspace
+      \SungKeyNum{4}\ Canon Crucifixion Plate};
+  \end{tikzpicture}
+  \end{center}
+}
+
+\newcommand{\SungFurnishingsDiagram}{%
+  \begin{center}
+  \begin{tikzpicture}
+    \node[inner sep=0pt] (art) {\includegraphics[height=4.1cm]{liturgy/roman-rite/1962/reference/altar-server-guides/shared/artwork/pencil/tlm-16-sanctuary-furnishings.png}};
+    \node[sung pin] at ($(art.north west)!0.26!(art.north east)+(0,-1.8mm)$) {1};
+    \node[sung pin] at ($(art.north west)!0.76!(art.north east)+(0,-1.8mm)$) {2};
+    \node[sung pin] at ($(art.south west)!0.50!(art.south east)+(0,1.2mm)$) {3};
+    \node[sung caption] at ($(art.south)+(0,-1.8mm)$) {%
+      \SungKeyNum{1}\ Credence Table (Epistle Side) \enspace\textperiodcentered\enspace
+      \SungKeyNum{2}\ Sedilia Bench (Epistle Side) \enspace\textperiodcentered\enspace
+      \SungKeyNum{3}\ Communion Rail};
+  \end{tikzpicture}
+  \end{center}
+}
+
+% --- 2. FIXED-POV PROCESSION ORDER STRIPS (PURE TIKZ) ---
+
+\newcommand{\CantataEntranceDiagram}{%
+  \begin{center}
+  \resizebox{0.92\linewidth}{!}{%
+  \begin{tikzpicture}
+    \draw[sung plan faint] (-0.20,-0.18) rectangle (11.20,2.60);
+    \node[font=\sffamily\bfseries\fontsize{5.8}{6.4}\selectfont, text=black!75] at (5.50,2.38) {MISSA CANTATA ENTRANCE PROCESSION ORDER (MOVING RIGHT $\rightarrow$ HIGH ALTAR)};
+    \draw[sung plan route] (0.40,1.24) -- (10.55,1.24);
+    \node[sung cue pill] at (10.20,1.76) {HIGH ALTAR};
+    \SungClergy{p}{1.15}{1.24}{0}{P}
+    \SungServer{mc}{2.45}{1.24}{0}{MC}
+    \SungServer{t3}{3.80}{1.60}{0}{T3}
+    \SungServer{t4}{3.80}{0.88}{0}{T4}
+    \SungServer{t1}{5.05}{1.60}{0}{T1}
+    \SungServer{t2}{5.05}{0.88}{0}{T2}
+    \SungServer{ac2}{6.65}{1.68}{0}{Ac2}
+    \SungServer{cb}{6.65}{1.24}{0}{CB}
+    \SungServer{ac1}{6.65}{0.80}{0}{Ac1}
+    \SungServer{bb}{8.15}{1.24}{0}{BB}
+    \SungServer{th}{9.25}{1.24}{0}{TH}
+    \node[font=\sffamily\fontsize{5.6}{6.2}\selectfont, text=black!75] at (5.50,0.14) {Lead (\texttt{INC+}): TH \& BB \textperiodcentered\ Cross/Candles: Ac2--CB--Ac1 \textperiodcentered\ Torches: T1--T4 (empty hands) \textperiodcentered\ MC \textperiodcentered\ Celebrant last};
+  \end{tikzpicture}}
+  \end{center}
+}
+
+\newcommand{\SolemnProcessionDiagram}{%
+  \begin{center}
+  \resizebox{0.92\linewidth}{!}{%
+  \begin{tikzpicture}
+    \draw[sung plan faint] (-0.20,-0.18) rectangle (11.20,2.60);
+    \node[font=\sffamily\bfseries\fontsize{5.8}{6.4}\selectfont, text=black!75] at (5.50,2.38) {1962 SOLEMN MASS ENTRANCE ORDER (MOVING RIGHT $\rightarrow$ HIGH ALTAR)};
+    \draw[sung plan route] (0.40,1.24) -- (10.55,1.24);
+    \node[sung cue pill] at (10.20,1.76) {HIGH ALTAR};
+    \SungClergy{p}{0.95}{1.24}{0}{P}
+    \SungClergy{d}{2.05}{1.24}{0}{D}
+    \SungClergy{sd}{3.15}{1.24}{0}{SD}
+    \SungServer{mc}{4.28}{1.24}{0}{MC}
+    \SungServer{tb1}{5.45}{1.60}{0}{Tb1}
+    \SungServer{tb2}{5.45}{0.88}{0}{Tb2}
+    \SungServer{ac2}{6.95}{1.68}{0}{Ac2}
+    \SungServer{cb}{6.95}{1.24}{0}{Cb}
+    \SungServer{ac1}{6.95}{0.80}{0}{Ac1}
+    \SungServer{bb}{8.35}{1.24}{0}{Bb}
+    \SungServer{th}{9.40}{1.24}{0}{Th}
+    \node[font=\sffamily\fontsize{5.6}{6.2}\selectfont, text=black!75] at (5.50,0.14) {Lead: Th \& Bb \textperiodcentered\ Cross/Candles: Ac2--Cb--Ac1 \textperiodcentered\ Torches (empty hands) \textperiodcentered\ MC \textperiodcentered\ Sacred Ministers: SD $\rightarrow$ D $\rightarrow$ P};
+  \end{tikzpicture}}
+  \end{center}
+}
+
+\newcommand{\SolemnGospelDiagram}{%
+  \SolemnGospelPlanDiagram
 }
 
 \newcommand{\SolemnOffertoryDiagram}{%
-  \begin{center}
-  \begin{tikzpicture}
-    \node[inner sep=0pt] (art) {\includegraphics[height=5.0cm]{liturgy/roman-rite/1962/reference/altar-server-guides/shared/artwork/pencil/tlm-14-solemn-offertory-pax.png}};
-    \node[sung pin] at ($(art.south west)!0.36!(art.south east)+(0,1.2mm)$) {1};
-    \node[sung pin] at ($(art.south west)!0.60!(art.south east)+(0,1.2mm)$) {2};
-    \node[sung pin] at ($(art.south west)!0.85!(art.south east)+(0,1.2mm)$) {3};
-    \node[sung caption] at ($(art.south)+(0,-1.8mm)$) {%
-      \SungKeyNum{1}\ Subdeacon (Humeral Veil \& Paten) \enspace\textperiodcentered\enspace
-      \SungKeyNum{2}\ Deacon Assists Celebrant \enspace\textperiodcentered\enspace
-      \SungKeyNum{3}\ \textbf{MC} + \textbf{Ac1}/\textbf{Ac2} at Credence};
-  \end{tikzpicture}
-  \end{center}
+  \SolemnOffertoryPlanDiagram
 }
 
-% --- 2. ARCHITECTURAL BIRD'S-EYE SANCTUARY FLOOR PLANS ---
+% --- 3. FIXED-POV ARCHITECTURAL 6-CANDLE SANCTUARY FLOOR PLAN BASE ---
+% TOP = 6-Candle High Altar (East) · BOTTOM = Nave (Viewer POV)
+% LEFT = Gospel Side (North) · RIGHT = Epistle Side (South: Credence & Sedilia)
+\newcommand{\SungFloorPlanBase}[2][E]{%
+  \draw[sung plan faint] (-0.20,-0.26) rectangle (10.80,4.72);
+  \node[font=\sffamily\bfseries\fontsize{5.7}{6.3}\selectfont, text=black!75] at (5.30,4.50) {NAVE VIEW (TOWARD HIGH ALTAR) \enspace\textperiodcentered\enspace #2};
+  \draw[sung plan wall, fill=black!3] (1.65,3.56) rectangle (8.95,4.12);
+  \node[font=\sffamily\bfseries\fontsize{6.8}{7.6}\selectfont] at (5.30,3.76) {HIGH ALTAR};
+  \draw[sung plan line, fill=white] (4.72,4.12) rectangle (5.88,4.36);
+  \node[font=\sffamily\bfseries\fontsize{5.2}{5.8}\selectfont] at (5.30,4.24) {TAB.};
+  \foreach \cx in {1.95, 2.38, 2.81, 7.79, 8.22, 8.65} {
+    \draw[black, fill=white, line width=0.55pt] (\cx,3.99) circle[radius=0.068];
+    \fill[black] (\cx,3.99) circle[radius=0.022];
+  }
+  \if#1E
+    \draw[black, fill=white, line width=0.65pt] (7.05,3.60) rectangle (7.55,3.81);
+    \draw[black, line width=0.4pt] (7.30,3.60) -- (7.30,3.81);
+  \fi
+  \if#1G
+    \begin{scope}[shift={(3.15,3.72)}, rotate=-22]
+      \draw[black, fill=white, line width=0.65pt] (-0.25,-0.10) rectangle (0.25,0.10);
+      \draw[black, line width=0.4pt] (0,-0.10) -- (0,0.10);
+    \end{scope}
+  \fi
+  \node[font=\sffamily\bfseries\fontsize{5.6}{6.2}\selectfont, text=black!80] at (1.45,4.26) {GOSPEL (LEFT)};
+  \node[font=\sffamily\bfseries\fontsize{5.6}{6.2}\selectfont, text=black!80] at (9.15,4.26) {EPISTLE (RIGHT)};
+  \draw[sung plan line] (1.15,3.02) rectangle (9.45,3.56);
+  \draw[sung plan line] (0.85,2.54) rectangle (9.75,3.02);
+  \draw[sung plan line] (0.55,2.06) rectangle (10.05,2.54);
+  \node[sung step tag] at (1.36,3.29) {3};
+  \node[sung step tag] at (1.06,2.78) {2};
+  \node[sung step tag] at (0.76,2.30) {1};
+  % Credence & Sedilia strictly on EPISTLE (RIGHT) side
+  \draw[sung plan line, fill=black!4] (9.60,1.24) rectangle (10.58,1.94);
+  \node[font=\sffamily\bfseries\fontsize{5.4}{6.0}\selectfont] at (10.09,1.59) {CRED.};
+  \draw[sung plan line, fill=black!4] (9.60,0.46) rectangle (10.58,1.10);
+  \node[font=\sffamily\bfseries\fontsize{5.3}{6.0}\selectfont] at (10.09,0.78) {SEDILIA};
+  \draw[sung plan wall] (0.15,0.18) -- (4.35,0.18);
+  \draw[sung plan wall] (6.25,0.18) -- (10.45,0.18);
+  \node[font=\sffamily\bfseries\fontsize{5.6}{6.2}\selectfont, text=black!75] at (5.30,0.18) {NAVE / RAIL};
+  \node[font=\sffamily\fontsize{5.4}{6.0}\selectfont, text=black!75] at (5.30,-0.07) {Badge arrow = facing direction \enspace\textperiodcentered\enspace Dashed = start \enspace\textperiodcentered\enspace Solid = route \enspace\textperiodcentered\enspace \textbf{G} = genuflect};
+}
+
+% --- 4. MISSA CANTATA ARCHITECTURAL FLOOR PLANS (6 DIAGRAMS) ---
 
 \newcommand{\CantataFloorPlanDiagram}{%
   \begin{center}
-  \begin{tikzpicture}[scale=0.95]
-    \draw[sung plan wall] (1.6,3.4) rectangle (8.4,4.0);
-    \node[font=\sffamily\bfseries\fontsize{7.4}{8.2}\selectfont] at (5.0,3.70) {HIGH ALTAR (6 CANDLES)};
-    \draw[sung plan line] (1.1,2.9) rectangle (8.9,3.4);
-    \draw[sung plan line] (0.8,2.5) rectangle (9.2,2.9);
-    \draw[sung plan line] (0.5,2.1) rectangle (9.5,2.5);
-    \node[sung step tag] at (1.30,3.15) {3};
-    \node[sung step tag] at (1.00,2.70) {2};
-    \node[sung step tag] at (0.70,2.30) {1};
-    \draw[sung plan line] (8.8,0.8) rectangle (9.9,1.7);
-    \node[font=\sffamily\bfseries\fontsize{6.2}{7}\selectfont] at (9.35,1.25) {CRED.};
-    \draw[sung plan line] (0.1,0.8) rectangle (1.2,1.7);
-    \node[font=\sffamily\bfseries\fontsize{6.2}{7}\selectfont] at (0.65,1.25) {SEDILIA};
-    \node[sung clergy] at (5.0,3.15) {P};
-    \node[sung actor] at (8.85,2.30) {MC};
-    \node[sung actor] at (7.50,1.55) {Ac1};
-    \node[sung actor] at (2.2,1.55) {Ac2};
-    \node[sung actor] at (8.15,0.55) {TH / BB};
-    \node[sung actor] at (2.8,0.95) {T1};
-    \node[sung actor] at (4.2,0.95) {T2};
-    \node[sung actor] at (5.8,0.95) {T3};
-    \node[sung actor] at (7.2,0.95) {T4};
-    \draw[sung plan route] (7.50,1.78) -- (7.50,2.30) -- (6.20,2.30);
-    \draw[sung plan dash] (8.15,0.78) -- (8.15,2.70) -- (6.80,2.70);
-    \node[font=\sffamily\fontsize{6.4}{7.2}\selectfont] at (5.0,0.22) {Inner path: Ac1/Ac2 cruets \& Lavabo \quad\textperiodcentered\quad Outer path: TH/BB incense \quad\textperiodcentered\quad Floor line: T1--T4 torches};
-  \end{tikzpicture}
+  \resizebox{0.92\linewidth}{!}{%
+  \begin{tikzpicture}
+    \SungFloorPlanBase[E]{MISSA CANTATA MASTER STATIONS}
+    \SungClergy{p}{5.30}{3.29}{90}{P}
+    \SungServer{mc}{7.20}{2.30}{115}{MC}
+    \SungServer{ac1}{8.10}{1.52}{90}{Ac1}
+    \SungServer{ac2}{2.30}{1.52}{90}{Ac2}
+    \SungServer{th}{8.95}{0.88}{90}{TH}
+    \SungServer{bb}{8.00}{0.88}{90}{BB}
+    \SungServer{t1}{3.15}{0.88}{90}{T1}
+    \SungServer{t2}{4.45}{0.88}{90}{T2}
+    \SungServer{t3}{5.75}{0.88}{90}{T3}
+    \SungServer{t4}{6.95}{0.88}{90}{T4}
+    \draw[sung plan route, rounded corners=4pt] (8.10,1.82) -- (8.10,2.30) -- (7.55,2.30);
+    \draw[sung plan dash, rounded corners=4pt] (8.95,1.22) -- (8.95,2.78) -- (7.10,2.78);
+    \node[sung note] at (5.20,1.58) {Inner lane: Ac1/Ac2 cruets \& Lavabo \textperiodcentered\ Outer lane: TH/BB};
+  \end{tikzpicture}}
   \end{center}
 }
 
+\newcommand{\CantataEntrancePlanDiagram}{%
+  \begin{center}
+  \resizebox{0.92\linewidth}{!}{%
+  \begin{tikzpicture}
+    \SungFloorPlanBase[E]{ENTRANCE ARRIVAL \& BIRETTA HANDOFF}
+    \SungClergy{p}{5.30}{1.48}{90}{P}
+    \SungServer{mc}{6.35}{1.48}{180}{MC}
+    \SungServer{ac2}{2.55}{1.48}{90}{Ac2}
+    \SungServer{ac1}{7.85}{1.48}{90}{Ac1}
+    \SungServer{th}{1.55}{1.15}{90}{TH}
+    \SungServer{bb}{1.55}{0.58}{90}{BB}
+    \SungServer{cb}{5.30}{0.68}{90}{CB}
+    \SungServer{t1}{2.95}{0.75}{90}{T1}
+    \SungServer{t2}{3.85}{0.75}{90}{T2}
+    \SungServer{t3}{6.75}{0.75}{90}{T3}
+    \SungServer{t4}{7.65}{0.75}{90}{T4}
+    \draw[sung plan dash, rounded corners=4pt] (6.35,1.18) -- (6.35,0.34) -- (9.20,0.34) -- (9.20,0.78) -- (9.55,0.78);
+    \node[sung cue pill] at (5.30,2.04) {G TOGETHER (CB UPRIGHT)};
+    \node[sung note] at (8.55,2.28) {MC: biretta $\rightarrow$ Sedilia};
+  \end{tikzpicture}}
+  \end{center}
+}
+
+\newcommand{\CantataGospelPlanDiagram}{%
+  \begin{center}
+  \resizebox{0.92\linewidth}{!}{%
+  \begin{tikzpicture}
+    \SungFloorPlanBase[G]{MISSA CANTATA GOSPEL FORMATION}
+    \SungClergy{p}{3.45}{3.29}{118}{P}
+    \SungServer{ac2}{1.95}{1.62}{45}{Ac2}
+    \SungServer{ac1}{4.15}{1.62}{135}{Ac1}
+    \SungServer{th}{1.00}{1.62}{55}{TH}
+    \SungServer{mc}{5.45}{1.88}{145}{MC}
+    \SungServer{bb}{8.80}{1.48}{155}{BB}
+    \draw[sung plan dash, rounded corners=4pt] (8.45,1.48) -- (5.30,1.02) -- (4.15,1.02) -- (4.15,1.32);
+    \node[sung cue pill] at (5.30,1.02) {G};
+    \node[sung note] at (4.95,0.58) {Ac1 \& Ac2 flank Gospel floor facing Missal (never on predella) \textperiodcentered\ TH outward left (\texttt{INC+})};
+  \end{tikzpicture}}
+  \end{center}
+}
+
+\newcommand{\CantataOffertoryPlanDiagram}{%
+  \begin{center}
+  \resizebox{0.92\linewidth}{!}{%
+  \begin{tikzpicture}
+    \SungFloorPlanBase[G]{OFFERTORY CRUETS, INCENSATION \& LAVABO}
+    \SungClergy{p}{7.00}{3.29}{0}{P}
+    \SungServer{ac1}{8.05}{2.78}{180}{Ac1}
+    \SungServer{ac2}{8.05}{2.22}{180}{Ac2}
+    \SungServer{mc}{5.30}{2.30}{90}{MC}
+    \SungServer{th}{8.95}{2.78}{180}{TH}
+    \SungServer{bb}{8.95}{1.62}{120}{BB}
+    \draw[sung plan route, rounded corners=4pt] (9.35,1.55) -- (8.05,1.55) -- (8.05,1.94);
+    \draw[sung plan dash, rounded corners=5pt] (6.65,3.29) -- (2.75,3.29) -- (2.75,2.78) -- (6.75,2.78);
+    \node[sung note] at (3.55,1.42) {Dashed: Altar incensation (\texttt{INC+})};
+    \node[sung note] at (4.95,0.68) {P turns right for cruets \& Lavabo \textperiodcentered\ Ac1/Ac2 inner lane facing P \textperiodcentered\ TH/BB outer lane};
+  \end{tikzpicture}}
+  \end{center}
+}
+
+\newcommand{\CantataElevationPlanDiagram}{%
+  \begin{center}
+  \resizebox{0.92\linewidth}{!}{%
+  \begin{tikzpicture}
+    \SungFloorPlanBase[G]{SANCTUS TORCHES \& ELEVATION LINE}
+    \SungClergy{p}{5.30}{3.29}{90}{P}
+    \SungServer{mc}{6.35}{2.30}{90}{MC}
+    \SungServer{ac1}{7.55}{2.30}{90}{Ac1}
+    \SungServer{ac2}{3.05}{2.30}{90}{Ac2}
+    \SungServer{t1}{2.35}{1.15}{90}{T1}
+    \SungServer{t2}{3.90}{1.15}{90}{T2}
+    \SungServer{t3}{5.45}{1.15}{90}{T3}
+    \SungServer{t4}{7.00}{1.15}{90}{T4}
+    \SungServer{th}{8.55}{1.15}{90}{TH}
+    \node[sung cue pill] at (8.35,2.30) {BELL};
+    \node[sung note] at (5.05,0.58) {All kneel upright facing High Altar \textperiodcentered\ T1--T4 torches vertical \textperiodcentered\ TH kneels right (\texttt{INC+})};
+  \end{tikzpicture}}
+  \end{center}
+}
+
+\newcommand{\CantataAblutionsExitPlanDiagram}{%
+  \begin{center}
+  \resizebox{0.92\linewidth}{!}{%
+  \begin{tikzpicture}
+    \SungFloorPlanBase[E]{ABLUTIONS, MISSAL RETURN \& RECESSIONAL}
+    \SungClergy{p}{5.30}{1.48}{270}{P}
+    \SungServer{ac2}{3.75}{1.20}{270}{Ac2}
+    \SungServer{ac1}{6.85}{1.20}{270}{Ac1}
+    \SungServer{cb}{5.30}{0.75}{270}{CB}
+    \SungServer{th}{2.25}{0.75}{270}{TH}
+    \SungServer{bb}{1.35}{0.75}{270}{BB}
+    \SungServer{mc}{8.35}{1.20}{270}{MC}
+    \draw[sung plan route] (5.30,0.48) -- (5.30,0.22);
+    \node[sung cue pill] at (5.30,2.04) {G UP FIRST, THEN TURN DOWN};
+  \end{tikzpicture}}
+  \end{center}
+}
+
+% --- 5. SOLEMN MASS ARCHITECTURAL FLOOR PLANS (6 DIAGRAMS) ---
+
 \newcommand{\SolemnFloorPlanDiagram}{%
   \begin{center}
-  \begin{tikzpicture}[scale=0.95]
-    \draw[sung plan wall] (1.6,3.4) rectangle (8.4,4.0);
-    \node[font=\sffamily\bfseries\fontsize{7.4}{8.2}\selectfont] at (5.0,3.70) {HIGH ALTAR (6 CANDLES \textperiodcentered\ SOLEMN MASS)};
-    \draw[sung plan line] (1.1,2.9) rectangle (8.9,3.4);
-    \draw[sung plan line] (0.8,2.5) rectangle (9.2,2.9);
-    \draw[sung plan line] (0.5,2.1) rectangle (9.5,2.5);
-    \node[sung step tag] at (1.30,3.15) {3};
-    \node[sung step tag] at (1.00,2.70) {2};
-    \node[sung step tag] at (0.70,2.30) {1};
-    \draw[sung plan line] (8.8,0.8) rectangle (9.9,1.7);
-    \node[font=\sffamily\bfseries\fontsize{6.2}{7}\selectfont] at (9.35,1.25) {CRED.};
-    \draw[sung plan line] (0.1,0.8) rectangle (1.2,1.7);
-    \node[font=\sffamily\bfseries\fontsize{6.2}{7}\selectfont] at (0.65,1.25) {GOSPEL};
-    \node[sung clergy] at (5.0,3.15) {P};
-    \node[sung clergy] at (5.0,2.70) {D};
-    \node[sung clergy] at (5.0,2.30) {SD};
-    \node[sung actor] at (7.3,2.30) {MC};
-    \node[sung actor] at (7.9,1.55) {Ac1};
-    \node[sung actor] at (6.7,1.55) {Ac2};
-    \node[sung actor] at (8.3,0.55) {Th / Bb};
-    \node[sung actor] at (2.8,0.95) {Tb1};
-    \node[sung actor] at (4.2,0.95) {Tb2};
-    \node[sung actor] at (5.8,0.95) {Tb3};
-    \node[sung actor] at (7.2,0.95) {Tb4};
-    \draw[sung plan route] (5.0,2.05) -- (1.8,2.05) -- (1.8,1.30);
-    \node[font=\sffamily\fontsize{6.4}{7.2}\selectfont] at (5.0,0.22) {Sacred Ministers in file (P--D--SD) on steps 3--2--1 \quad\textperiodcentered\quad Gospel procession moves left \quad\textperiodcentered\quad Credence team right};
-  \end{tikzpicture}
+  \resizebox{0.92\linewidth}{!}{%
+  \begin{tikzpicture}
+    \SungFloorPlanBase[E]{SOLEMN MASS MASTER STATIONS}
+    \SungClergy{p}{5.30}{3.29}{90}{P}
+    \SungClergy{d}{5.30}{2.78}{90}{D}
+    \SungClergy{sd}{5.30}{2.30}{90}{SD}
+    \SungServer{mc}{7.85}{2.30}{115}{MC}
+    \SungServer{ac1}{8.55}{1.52}{90}{Ac1}
+    \SungServer{ac2}{7.30}{1.52}{90}{Ac2}
+    \SungServer{th}{8.85}{0.85}{90}{Th}
+    \SungServer{bb}{8.00}{0.85}{90}{Bb}
+    \SungServer{tb1}{2.35}{0.88}{90}{Tb1}
+    \SungServer{tb2}{3.65}{0.88}{90}{Tb2}
+    \SungServer{tb3}{4.95}{0.88}{90}{Tb3}
+    \SungServer{tb4}{6.25}{0.88}{90}{Tb4}
+    \node[sung note] at (3.10,1.58) {Sacred Ministers in file (P--D--SD) facing Altar};
+  \end{tikzpicture}}
+  \end{center}
+}
+
+\newcommand{\SolemnEntrancePlanDiagram}{%
+  \begin{center}
+  \resizebox{0.92\linewidth}{!}{%
+  \begin{tikzpicture}
+    \SungFloorPlanBase[E]{SOLEMN ENTRANCE \& FOOT-OF-ALTAR TRIO}
+    \SungClergy{sd}{4.05}{1.48}{90}{SD}
+    \SungClergy{p}{5.30}{1.48}{90}{P}
+    \SungClergy{d}{6.55}{1.48}{90}{D}
+    \SungServer{mc}{7.60}{1.48}{180}{MC}
+    \SungServer{ac2}{2.55}{1.48}{90}{Ac2}
+    \SungServer{ac1}{8.65}{1.48}{90}{Ac1}
+    \SungServer{cb}{5.30}{0.72}{90}{Cb}
+    \SungServer{th}{1.50}{1.15}{90}{Th}
+    \SungServer{bb}{1.50}{0.58}{90}{Bb}
+    \draw[sung plan dash, rounded corners=4pt] (7.60,1.18) -- (7.60,0.78) -- (9.55,0.78);
+    \node[sung cue pill] at (5.30,2.04) {SD LEFT \textperiodcentered\ P CENTER \textperiodcentered\ D RIGHT (ALL FACE ALTAR)};
+  \end{tikzpicture}}
+  \end{center}
+}
+
+\newcommand{\SolemnGospelPlanDiagram}{%
+  \begin{center}
+  \resizebox{0.92\linewidth}{!}{%
+  \begin{tikzpicture}
+    \SungFloorPlanBase[E]{SOLEMN GOSPEL STATION (LITURGICAL NORTH)}
+    \SungClergy{p}{7.65}{3.29}{180}{P}
+    \SungClergy{sd}{1.20}{1.35}{0}{SD}
+    \SungServer{ac2}{1.20}{1.95}{0}{Ac2}
+    \SungServer{ac1}{1.20}{0.75}{0}{Ac1}
+    \SungClergy{d}{2.65}{1.35}{180}{D}
+    \SungServer{mc}{3.60}{1.85}{180}{MC}
+    \SungServer{th}{3.60}{0.85}{180}{Th}
+    \draw[sung plan route, rounded corners=4pt] (5.30,2.28) -- (4.55,2.28) -- (4.55,1.35) -- (3.02,1.35);
+    \node[sung note] at (6.95,1.48) {D faces North (LEFT) toward SD's Book};
+    \node[sung note] at (6.95,0.92) {Ac1/Ac2 flank SD \textperiodcentered\ P listens facing LEFT};
+  \end{tikzpicture}}
+  \end{center}
+}
+
+\newcommand{\SolemnOffertoryPlanDiagram}{%
+  \begin{center}
+  \resizebox{0.92\linewidth}{!}{%
+  \begin{tikzpicture}
+    \SungFloorPlanBase[G]{SOLEMN OFFERTORY, HUMERAL VEIL \& INCENSE}
+    \SungClergy{p}{6.05}{3.29}{90}{P}
+    \SungClergy{d}{7.15}{2.78}{115}{D}
+    \SungClergy{sd}{5.30}{1.52}{90}{SD}
+    \SungServer{mc}{8.25}{2.30}{125}{MC}
+    \SungServer{ac1}{8.75}{1.52}{135}{Ac1}
+    \SungServer{ac2}{7.70}{1.52}{135}{Ac2}
+    \SungServer{th}{8.85}{0.85}{120}{Th}
+    \SungServer{bb}{7.90}{0.85}{120}{Bb}
+    \draw[sung plan dash, rounded corners=5pt] (5.75,3.29) -- (2.70,3.29) -- (2.70,2.78) -- (6.65,2.78);
+    \node[sung cue pill] at (5.30,1.02) {SD: HUMERAL VEIL \& PATEN};
+    \node[sung note] at (2.55,1.52) {D supports chasuble facing Altar};
+  \end{tikzpicture}}
+  \end{center}
+}
+
+\newcommand{\SolemnElevationPaxPlanDiagram}{%
+  \begin{center}
+  \resizebox{0.92\linewidth}{!}{%
+  \begin{tikzpicture}
+    \SungFloorPlanBase[G]{SOLEMN ELEVATION \& KISS OF PEACE (PAX)}
+    \SungClergy{p}{5.30}{3.29}{90}{P}
+    \SungClergy{d}{6.45}{2.78}{90}{D}
+    \SungClergy{sd}{5.30}{1.92}{90}{SD}
+    \SungServer{mc}{7.75}{2.30}{90}{MC}
+    \SungServer{tb1}{2.30}{1.05}{90}{Tb1}
+    \SungServer{tb2}{3.85}{1.05}{90}{Tb2}
+    \SungServer{tb3}{5.45}{1.05}{90}{Tb3}
+    \SungServer{tb4}{7.00}{1.05}{90}{Tb4}
+    \SungServer{th}{8.55}{1.05}{90}{Th}
+    \draw[sung plan dash] (5.58,3.15) -- (6.18,2.92);
+    \draw[sung plan dash] (6.18,2.58) -- (5.56,2.10);
+    \node[sung note] at (2.65,2.30) {Elevation: All face Altar};
+    \node[sung note] at (4.95,0.52) {After Agnus Dei: \emph{Pax} relay P $\rightarrow$ D $\rightarrow$ SD (lay servers remain kneeling quietly)};
+  \end{tikzpicture}}
+  \end{center}
+}
+
+\newcommand{\SolemnAblutionsExitPlanDiagram}{%
+  \begin{center}
+  \resizebox{0.92\linewidth}{!}{%
+  \begin{tikzpicture}
+    \SungFloorPlanBase[E]{ABLUTIONS, VEILING CHALICE \& RECESSIONAL}
+    \SungClergy{sd}{4.05}{1.48}{270}{SD}
+    \SungClergy{p}{5.30}{1.48}{270}{P}
+    \SungClergy{d}{6.55}{1.48}{270}{D}
+    \SungServer{ac2}{2.65}{1.15}{270}{Ac2}
+    \SungServer{ac1}{7.95}{1.15}{270}{Ac1}
+    \SungServer{cb}{5.30}{0.72}{270}{Cb}
+    \SungServer{th}{1.60}{0.72}{270}{Th}
+    \SungServer{bb}{0.75}{0.72}{270}{Bb}
+    \SungServer{mc}{8.90}{1.15}{270}{MC}
+    \draw[sung plan route] (5.30,0.44) -- (5.30,0.22);
+    \node[sung cue pill] at (5.30,2.04) {G UP AT STEPS, THEN TURN DOWN TO NAVE};
+  \end{tikzpicture}}
   \end{center}
 }
