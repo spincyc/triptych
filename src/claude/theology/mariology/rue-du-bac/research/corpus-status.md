@@ -111,8 +111,11 @@ approved apparitions" claim is made; no registry is asserted.
   (1910). Disagreements preserved: "je répands" (27 November) against
   "obtient" (December, 1835, 1836); the globe in the hands; the blue
   mantle; the number and dating of the visions. Gaps: the autographs,
-  the 1836 procès-verbal, the 1894 and 1847 acts, the current calendar
-  rank and Martyrology wording, the 1933 recognition of the remains.
+  the 1836 procès-verbal, the 1894 acts and the Office of the feast, the
+  1847 rescript (printed in Acta apostolica in gratiam Congregationis
+  Missionis, Paris 1876, pp. 253-254, per AAS 39 p. 415 n. 2; not
+  obtained), the ranks in the Vincentian proper calendars and the
+  current Martyrology wording, the 1933 recognition of the remains.
   Review: drafted for cold review; no independent or ecclesiastical
   review.
 
@@ -124,21 +127,21 @@ approved apparitions" claim is made; no registry is asserted.
 | 16 Feb.-July 1836 | Quélen; inquiry with Quentin, promoter of the diocese; 19 sessions | French; 1878 pp. 94-97; Aladel 1842 avis | origin of the medal and graces in Paris; promoter: "ne peut venir que d'une source divine" | no sentence; abandoned at Quélen's death, 31 Dec. 1839 |
 | 15 Dec. 1836 | Quélen, mandement (Notre-Dame-de-Lorette) | French; Aladel 1842 pp. 34-35; 1878 pp. 88-89 | exhortation to wear the medal and repeat its prayer | historical; not a judgment on the visions |
 | 3 June 1842 | Card. Costantino Patrizi, Vicar General of Rome, definitive decree | Latin; Bussierre 1859 pp. [v]-ix | "plene constare de vero insignique miraculo ... intercedente B. Maria virgine ... instantaneae perfectaeque conversionis Alphonsi-Mariae Ratisbonne ab hebraismo" | completed; object: the conversion only |
-| 20 June 1847 | Pius IX, rescript | not read; via AAS 39 p. 415 and CE 1911 | canonical erection of the Children of Mary; indulgences of the Marian congregations | indulgences subject to 1967 reform |
+| 20 June 1847 | Pius IX, rescript | not read; via AAS 39 p. 415 and n. 2 (printing in Acta apostolica in gratiam C.M., Paris 1876, pp. 253-254) and CE 1911 | canonical erection of the Children of Mary; indulgences of the Marian congregations | indulgences subject to 1967 reform |
 | 12 May 1877 | S.R.C., Capuana, Portus Aloisii et SS. Conceptionis de Chile | Latin; Decreta 3419 pp. 78-79; ASS 11 pp. 512-514 | images of the Immaculate "lucis radios e manibus emittentis" may be exposed with Trent's cautions; such apparitions "neque approbatas neque damnatas ... sed tantum permissas tamquam pie credendas fide solum humana" | general legacy formula; not specific to 1830 (inference recorded) |
 | 15 Mar. 1884 | Leo XIII | via Raccolta 1910 no. 249 | 100 days once a day for the invocation | superseded 1967 |
 | 22/27 Aug. 1893 | S.R.C. general decree, catalogue of feasts | Latin; Decreta 3810 p. 254 | secondary feast "pro aliquibus locis": "Manifestationis B. M. V. Immaculatae, a sacro numismate" | historical rubrical classification |
 | 23 July and 7 Sept. 1894 | Leo XIII / S.R.C. | not found; via CE 1911 | feast of 27 November with Office and Mass for the C.M. (double II class) and those who ask (double major); Mass in chapels of the Daughters of Charity | particular grant; content on the visions unknown; present rank not verified |
 | 19 Apr. 1895 | S.R.C., rite of blessing and imposition | Latin; ASS 28 pp. 442-443 | "per multiplices ... apparitiones"; "impetret" | historical rite; present use not established |
 | 6 June 1904 | Pius X, brief | Latin; ASS 37 pp. 11-12 | 100 days toties for wearers of the duly blessed medal saying "O Maria sine labe concepta pro nobis ad te recurrentibus ora" in any faithful translation | superseded 1967 |
-| 2 Dec. 1904 | S.R.C. rescript for the C.M. | Latin; ASS 37 p. 468 and note | transfer to 28 November when impeded; note: double II class for the C.M. | historical |
+| 2 Dec. 1904 | S.R.C. rescript for the C.M. | Latin; ASS 37 p. 468 and editors' note (N. R.) | transfer to 28 November when impeded; the double II class rank is in the editors' note, not the rescript | historical |
 | 12 Dec. 1907 | Pius X, commission of introduction of the cause | via AAS 25 p. 369 | cause introduced | completed |
 | 19 July 1931 | decree on heroic virtues | via AAS 25 pp. 161, 370 | virtues | completed |
 | 13 Feb. 1933 | S.R.C. decree on miracles | Latin; AAS 25 pp. 161-163 | cures of Mario Zeme and Jean Bibet; "prodigiosi, quod dicitur, numismatis" | completed |
 | 12 Mar. 1933 | S.R.C. decree de tuto | Latin; AAS 25 pp. 217-219 | narrates the 1830 apparitions without qualifier; the medal "ad adventantem dogmaticam Immaculatae Conceptionis definitionem opportune inter cetera comparavit" | completed; object: the cause |
 | 28 May 1933 | Pius XI, brief of beatification | Latin; AAS 25 pp. 367-371 | "ut fertur ... apparuit"; burial by civil leave; body and relics to public veneration (not in solemn processions); Office and Mass for Dijon, Paris, DC and CM churches | completed |
 | 8 Dec. 1946 | S.R.C. decree de tuto (canonization) | Latin; AAS 39 pp. 37-38 | "apparitiones, ut ferunt"; "vel ante dogmaticam definitionem" | completed |
-| 27-28 July 1947 | Pius XII, canonization, homily, address | Latin/French; AAS 39 pp. 377-380, 414-418 | memory 31 December; "ut traditur"; triple mission; "médaille miraculeuse" | completed; current calendar rank not verified |
+| 27-28 July 1947 | Pius XII, canonization, homily, address | Latin/French; AAS 39 pp. 377-380, 414-418 | memory 31 December; "ut traditur"; triple mission; "médaille miraculeuse" | completed; not in the General Roman Calendar of the Missale Romanum 2002 (31 December: S. Silvester I); proper calendars not verified |
 | 27 Feb. 1948 | S.R.C., Martyrology elogia | Latin; AAS 40 pp. 124, 130 | "a Deipara Immaculata singulari manifestatione Sacri Numismatis donata" | current Martyrology wording not verified |
 | 1 Jan. 1967 | Paul VI, Indulgentiarum doctrina | Latin; EI 1999 appendix | no days/years; unlisted object-indulgences cease; association lists to be revised | in force as consolidated |
 | 16 July 1999 | Apostolic Penitentiary, Enchiridion, 4th ed. | Latin; norms 15-16, conc. 1 and 14, invocations appendix | blessed medal among objects of piety; pious invocations | in force |
@@ -156,6 +159,10 @@ approved apparitions" claim is made; no registry is asserted.
   audit).
 - The legacy formulas stand as written; none is relabelled under the
   2024 norms.
+- The General Roman Calendar (Missale Romanum 2002) has no celebration
+  on 27 November and none of St Catherine Labouré (31 December: S.
+  Silvestri I). Universal additions 2011-2025 held in the library
+  concern other celebrations.
 
 ## Not established by any act read
 
@@ -168,3 +175,6 @@ Catherine's body; the exact date of the December vision.
 
 - 2026-12-09 — record created with the draft publication; status as
   above.
+- 2026-12-09 — cold-review remediation: 1847 printing lead recorded;
+  General Roman Calendar (2002) checked; the 1904 rank attributed to
+  the ASS editors' note; status otherwise unchanged.

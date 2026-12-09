@@ -86,12 +86,15 @@ about the state of Catherine's body beyond the acts read.
 - The 1894 decrees (23 July, 7 September): reported from the Catholic
   Encyclopedia, with the 1893 catalogue and 1904 rescript as support;
   their content on the visions is stated as unknown.
-- The 1847 rescript: from Pius XII (1947) and the Catholic
-  Encyclopedia.
-- The current rank of the 27 November feast, of St Catherine's memory,
-  and her current Martyrology entry: stated as not verified.
-- Any record of the 1933 recognition of the remains: incorruption
-  stated as not asserted by the acts or the chapel's pages.
+- The 1847 rescript: from Pius XII (1947), who cites its printing in
+  Acta apostolica in gratiam Congregationis Missionis (Paris, 1876),
+  pp. 253-254 (not obtained), and the Catholic Encyclopedia.
+- The rank of the 27 November feast and of St Catherine's memory in the
+  Vincentian proper calendars, and her current Martyrology entry:
+  stated in the appendix as not verified. The General Roman Calendar
+  (Missale Romanum 2002) was read: neither is in it.
+- Any record of the 1933 recognition of the remains: the text says
+  nothing about the state of the body.
 
 ## Review state
 

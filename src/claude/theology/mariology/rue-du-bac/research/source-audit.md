@@ -100,8 +100,9 @@ February 1849 were read.
   surfaced a diocesan article ("La médaille miraculeuse, « un concentré
   de l'Évangile »") that is not an act and was not used, and a
   secondary statement (Aleteia, 2020) that Leo XIII "recognized" the
-  apparitions in 1894, recorded in the publication as a later writers'
-  description of the unread decree.
+  apparitions in 1894. That statement cites no act; after the cold
+  review (CR-020) it is not used in the publication and stays here as
+  an unverified lead.
 - **The body:** no record of the 1933 recognition of the remains was
   located; the 1933 brief and the chapel's pages make no statement
   about incorruption.
@@ -118,3 +119,25 @@ team took part in the papal visit to France; no visit to the chapel
 and no act are reported). A second fetch the same day differed only in
 the opening-hours widget on two pages. Used at the level of the
 community's own account.
+
+## Cold-review remediation checks (2026-12-09)
+
+Each repaired claim was read again at its witness on 2026-12-09.
+
+| Finding | Witness and locus | Result |
+|---|---|---|
+| CR-001 | *La Médaille miraculeuse* (1878), p. 73; p. 16 | "M. Aladel rapporta ce fait au promoteur du diocèse : nous le trouvons inséré au procès-verbal d'enquête sous la date du 16 février 1836". No oath is recorded; "sworn" and "under oath" removed. |
+| CR-002 | Bussierre (1859), p. 18 | "la pieuse invocation de saint Bernard : Memorare"; the label is now Bussierre's. Ratisbonne is asked to copy it out (p. 18). |
+| CR-003 | CCC nn. 1667-1676 (page P58) | "medals" occurs once, in n. 1674; n. 1671 puts blessings of objects first among sacramentals. |
+| CR-011 | Aladel, *Notice* (1842), pp. 34-35; 1878, pp. 88-89 | 1842 ends the quotation "O Marie, conçue sans péché, etc." and prints "Médaille"; 1878 gives the invocation in full. The box now prints the 1842 text. |
+| CR-012 | LG 60-62 (Holy See English); CCC 968-970 (page P2C) | LG quotations verified; CCC 969 carries the intercession and titles, 970 the "in no way obscures" and "superabundance" sentences; the note now reads "compare CCC nn. 969-970". |
+| CR-013 | *Enchiridion indulgentiarum* (1999), Latin | Concession 1 in the alphabetical list is *Actus consecrationis familiarum*; the grant for a pious invocation is general concession I; concession 14 is *Obiectorum pietatis usus*. |
+| CR-014 | ASS 37, p. 468 | The rescript records the petition ("a Sacerdotibus ipsiusmet Congregationis ac Puellis a Caritate recolendum") and grants the transfer; the double of the second class is in the editors' note marked "(N. R.)". |
+| CR-015 | 1878, pp. 80-81 | "Une voix se fit entendre au fond de mon cœur, qui me dit : « Ces rayons sont le symbole des grâces que la sainte Vierge obtient aux personnes qui les lui demandent. »" The caption request is the editors' report ("selon sa recommandation"). |
+| CR-016 | AAS 25, pp. 218 and 369; AAS 39, p. 38 | 1933 decree de tuto and brief: "quadraginta sex"; 1946 decree: "septem supra quadraginta". |
+| CR-017 | AAS 39, p. 415 and note 2 | Note 2 cites *Acta Apostolica in gratiam Congregationis Missionis*, Parisiis 1876, pp. 253-254. Searches: Internet Archive advanced search (title and full-text queries for "acta apostolica" with "missionis" or "lazaristes") returned nothing; web searches found a catalogue entry "Acta Apostolica CM" (1876) in DePaul University's Vincentian repository (via.library.depaul.edu, cm_construles/33), whose PDF link returned an automated browser challenge and then HTTP 403, so it was not obtained; no HathiTrust, Google Books or Gallica copy was found. Not registered. |
+| CR-018 | *Catholic Encyclopedia* (1911), "Miraculous Medal" | "This fact has received ecclesiastical sanction, and is recorded in the office of the feast of the Miraculous Medal." The Office was not obtained. |
+| CR-019 | 1878, pp. 75, 77-78 | Globe offered to Our Lord before the rings (p. 75); editors: "en qualité d'avocate et de mère", "Après ce premier acte sublime d'intercession ... ses mains se trouvent tout à coup chargées de grâces" (p. 77). |
+| CR-021 | *Calendarium Romanum generale*, *Missale Romanum* 2002 (registered restricted artifact sha256 0b458944...; re-acquired from its recorded source URL on 2026-12-09, bytes identical), artifact pp. 80-81 | 27 November: no celebration; 31 December: "S. Silvestri I, papae"; no entry for St Catherine Labouré. Universal additions in the library (2011, 2014, 2018, 2019, 2020, 2021, 2025) name other celebrations. The Vincentian proper calendars and the current Martyrology were not obtained. |
+| CR-005 | *Ineffabilis Deus*, Italian (re-fetch of 2026-12-09); *Codex Iuris Canonici*, can. 750 (Liber III page re-fetched 2026-12-09, bytes identical to the registered artifact sha256 9184880a...) | Definition: "è stata rivelata da Dio e perciò si deve credere fermamente e inviolabilmente da tutti i fedeli"; can. 750 § 1: "Fide divina et catholica ea omnia credenda sunt ... quae ... ut divinitus revelata proponuntur sive ab Ecclesiae magisterio sollemni". |
+| CR-007 | AAS 25, p. 371; chapel pages | The incorruption report had no named witness; it is removed from the body and the status dossier. |
