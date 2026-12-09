@@ -1443,3 +1443,185 @@ entrypoint or generation record was changed; only this section was added.
   nor an applicability disposition. This run changed no shared source record,
   so both need an owner outside it.
 - **Print.** No export was requested. No PDF was built or inspected.
+
+## Author-study, revision run `de812c4c88951050`, iteration 1 (9 December 2026)
+
+Revised by `claude-opus-5-5` in a fresh Claude Code harness subagent
+(dispatched reasoning effort high), answering web review 0 of this run. One
+blocking finding (WEB-001) and two advisories (WEB-002, WEB-003) were
+forwarded. Each repair stays in the sentence it concerns. No research record,
+manifest, entrypoint or shared source record was changed; the concise study
+and the homily were not edited.
+
+### What changed
+
+- **WEB-001.** The appointed-text note on the second reading no longer says
+  that Chrysostom read the doxology as Paul's close to the letter. It now says
+  that Chrysostom takes it as Paul's own prayer for the weak, the believers
+  still anxious about the Law, closing an exhortation before Paul turns to the
+  strong, and that Aquinas reads it as Paul's thanksgiving at the end of the
+  letter. Checked against the bound passage of Homily 27 (lines 48202–48286:
+  "It is always a custom with Paul to conclude his exhortation with prayers and
+  doxologies"; "he again clings to those weak brethren"; "he again goes from
+  prayer to exhortation, directing his discourse against the stronger") and
+  against Aquinas as `interpretations.md` reports him (*Super Rom.* 16, l. 2,
+  *finit epistolam cum gratiarum actione*). No other sentence of the study, the
+  concise study or the homily credits Chrysostom with reading the doxology as
+  the close of the letter: the concise study and the homily were searched for
+  it. Where the concise study says that the doxology closes the letter
+  (overview and themes), it describes the reading's place in the Latin Bible
+  and the Lectionary, not Chrysostom's view.
+- **WEB-002.** The first body citation of Augustine on Psalm 88 (first
+  interpretation) reads *Enarrationes in Psalmos* 88, sermon I.3; the later
+  ones read *Enarrationes* 88 and spell out "sermon", and the bare "s." in the
+  short citations that follow is spelled out as well.
+- **WEB-003.** Augustine's Latin in the second interpretation keeps
+  *inquit*, as the bound Migne text has it (*Enarrationes* 88, sermon I.2):
+  *Obsequantur membra, inquit, mea Domino meo: loquor, sed tua loquor*; the
+  English gives "he says" in the same place.
+- **Provenance.** A contribution for this iteration is added to
+  `generation-metadata.tex`.
+
+### Extent
+
+The repairs added about 20 words; the extent of the previous entry otherwise
+stands. No print proof was requested or made.
+
+### Source limits
+
+Read again for this stage: Chrysostom's Homily 27 passage and the Migne text
+of Augustine's first sermon on Psalm 88, section 2, both in their tracked
+passage records. Aquinas on Romans 16 was not read again; his reading is
+taken from `interpretations.md` and `scope.md`.
+
+### Checks
+
+- `tools/tpt document-types refresh --check`: current.
+- `scripts/_proper_study.py check --phase content --edition research
+  --require-presentation --require-format --require-authority
+  --require-orientation --require-orientation-v4 --mode source`: pass.
+- Every `check-content-preflight` check of the study-preflight gate, including
+  `restricted-not-reproduced`, `house-voice`, `section-references` and
+  `provenance-matches-run`: pass.
+- Web probe (`tools/tpt web-edition`, run artifacts `author-study-0001/web-probe`):
+  converted, with the twelve `proper-<key>` anchors.
+
+## Derive-synthesis, revision run `de812c4c88951050`, iteration 1 (9 December 2026)
+
+Revised by `claude-opus-5-5` in a fresh Claude Code harness subagent
+(dispatched reasoning effort high), from the expansive study as author-study
+iteration 1 repaired it for web review 0 and study review 1 accepted it. No
+prior, carried or advisory finding was forwarded in the packet; the run's
+driver asked for the web-review repairs to be carried over where the concise
+study shares them, and allowed the synthesis-review advisory SYN-001 to be
+cleared locally. No study section, research record, shared source record,
+`publication.toml` or component manifest was changed; `synthesis.tex` and the
+generated page 2 are current after `tools/tpt document-types refresh`.
+
+### What changed
+
+- **WEB-001 (confirmed, no change).** The concise study makes no claim about
+  where Chrysostom reads the doxology as falling in the letter. Its commentary
+  says only that he reads the doxology as Paul's and hears him speaking to
+  believers in Rome still anxious about the Law. Where the overview and the
+  themes pages say that the doxology closes the letter, they give its place
+  in the Latin Bibles and the Lectionary in the work's own voice. The scope
+  note and References cite *Homilies on Romans* 27 alone.
+- **WEB-002 (no change needed).** The concise study cites Augustine on
+  Psalm 88 by its English title, *Expositions of the Psalms*, with the psalm
+  and the sermon spelled out ("Psalm 88, second sermon, 6–7"), and its
+  References give the Latin title beside it. It has no "En. in Ps." and no bare
+  "s.", so the study's new citation form has nothing to replace here.
+- **WEB-003 (not shared).** The concise study does not quote *Obsequantur
+  membra, inquit, mea Domino meo*. The Augustine quotations it does share
+  with the study (sermon II.6 and II.7, *sed cecidit Salomon* and *Christum
+  tuum non abstulisti, sed distulisti*; sermon I.5, *Sedet ergo in nobis* and
+  *In aeternum Christus regnabit in sanctis suis*; sermon I.6, *Excipiat
+  Ecclesia rorem coelorum*) are unchanged in the study.
+- **SYN-001.** In the commentary on what the prophets wrote, Bernard's sentence
+  now makes the prophets the ones who foresaw and foretold: "There was one
+  spirit of the prophets, *unus nimirum fuit spiritus prophetarum*, and
+  different men, in different ways, foresaw and foretold the same thing by no
+  different spirit (*Super Missus est* 2.11)". Checked against the bound
+  passage record for 2.11 (PL 183): *eamdem rem diversi, non diverso spiritu et
+  praeviderunt et praedixerunt*. The expansive study's sentence in the second
+  interpretation still attaches "who foresaw and foretold" to the spirit
+  (study-review advisory STU-023) and was not edited here; the two now differ
+  in this clause until the study is next revised.
+- **Provenance.** A contribution for this iteration is added to
+  `generation-metadata.tex`.
+
+### Extent and checks
+
+- The revision added about 8 words; the extent of the previous entry
+  otherwise stands (about 7,140 substantive words from page 1 to the end of the
+  commentary, and about 970 in the scope note and References). No print proof
+  was requested or made; the changed sentence gains one line in the
+  commentary, which begins on page 5.
+
+## Derive-homily, revision run `de812c4c88951050`, iteration 1 (9 December 2026)
+
+Revised by `claude-opus-5-5` in a fresh Claude Code harness subagent
+(dispatched reasoning effort high), after the expansive study's web-review
+repairs (author-study iteration 1, accepted by study review 1) and the concise
+study's SYN-001 repair (derive-synthesis iteration 1, accepted by synthesis
+review 1). No prior, carried or advisory finding was forwarded in the packet;
+the run's driver asked for any shared change to be carried over and allowed
+the homily-review advisories HOM-002 and HOM-003 to be cleared where local.
+The argument, quotations, attributions and response are unchanged. No study
+or concise section, research or source record, `publication.toml` or
+component manifest was changed; `homily.tex` is current after
+`tools/tpt document-types refresh`.
+
+### What changed
+
+- **Upstream repairs (not shared, no change).** The homily does not use the
+  Romans doxology, so WEB-001's correction of Chrysostom does not reach it. It
+  cites Augustine on Psalm 88 as *Expositions of the Psalms*, with the psalm
+  and the sermon spelled out, and its References give *Enarrationes in
+  Psalmos* beside it, so WEB-002's citation form has nothing to replace. It
+  does not quote *Obsequantur membra, inquit* (WEB-003), or Bernard's
+  *Super Missus est* 2.11 on the one spirit of the prophets (SYN-001).
+- **HOM-002.** The passage on the Church built of people now opens "The Lord
+  builds one more house." in place of "There is a second house.", so it no
+  longer collides with the speech's earlier count of the two meanings of
+  "house", both fulfilled in Mary's son. The note's item for that passage is
+  headed "The house of people".
+- **HOM-003.** The note's "For ever" item now gives the psalm's verse 39 with
+  verses 40 and 45 among those not sung. It says that at verse 39 the Latin
+  Augustine read has *distulisti Christum tuum*, you have put off your
+  anointed, where the Douay–Rheims has "thou hast been angry with my
+  anointed". Checked against the Migne passage record for the second sermon,
+  section 7 (*«Distulisti Christum tuum.» ... Christum tuum non abstulisti,
+  sed «distulisti.»*), and the tracked Challoner text of Psalm 88:39 ("But
+  thou hast rejected and despised: thou hast been angry with my anointed").
+  The Clementine Vulgate has *distulisti christum tuum* at the same verse.
+- **Names of the books.** The note now names each book of Scripture in full
+  at its first citation (2 Samuel, 1 and 2 Kings, Psalm, Luke, Romans,
+  Isaiah, Proverbs, 1 Corinthians, John, Genesis). Its paragraph on the texts
+  quoted says that the Douay–Rheims follows the Latin Bible's names and psalm
+  numbers (Second Samuel is Second Kings, First and Second Kings are Third and
+  Fourth Kings, the psalm of this Mass is Psalm 88), and that the note gives
+  the modern names with the Latin psalm number in brackets. The bibliographic
+  "St", "vol." and "trans." of the References are kept, as in both studies.
+- **Provenance.** A contribution for this iteration is added to
+  `generation-metadata.tex`.
+
+### Length
+
+1,442 spoken words (one more than before): an estimated 11.1 to 12.0 minutes
+at 130 to 120 words a minute; 93 sentences, averaging 15.5 words, the longest
+the 44-word Gospel quotation. The changed sentence was read through silently
+with the paragraphs on either side for sense and for one hearing. Nothing was
+spoken aloud or timed. This revision has not been reviewed.
+
+### Checks
+
+Every check of the homily preflight, in source mode, with this run's
+provenance values: `tools/tpt document-types refresh --check`;
+`scripts/_proper_study.py check`, content phase, homily edition (date
+2026-12-20) with every presentation, format, authority and orientation-v4
+contract; every `check-content-preflight` check of the homily edition,
+including `restricted-not-reproduced`, `house-voice`, `section-references` and
+`provenance-matches-run`; `check-generation-metadata`;
+`check-proper-components` for the homily edition. No print proof was built.
