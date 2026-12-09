@@ -200,3 +200,10 @@ text layers.
 | CR4-008 | 1878, pp. 97-98 | "une statue de l'Immaculée-Conception, selon le modèle montré à la sœur. La statue fut coulée en bronze sous ses yeux, et lui-même voulut mettre la main à l'opération"; at the first solemn octave in the diocese, 1839, "exposée à Notre-Dame, sur un trône entouré de fleurs, à la vénération des fidèles". |
 | CR4-009 | 1878, pp. 12, 68, 74; *Decreta* vol. 3, pp. 78-79 | "blanc, couleur de chair"; "l'intérieur de la chapelle tout illuminé"; "O Marie, conçue sans péché" (no circumflex); no. 3419 stands wholly on p. 79. |
 | CR4-011 | 1878, pp. 103, 109 | the 1838 request "d'ajouter à la préface Et te in Immaculata Conceptione"; the litany invocation "Regina sine labe concepta, ora pro nobis". |
+
+## Fifth cold-review remediation checks (2026-12-09)
+
+| Finding | Witness and locus | Result |
+|---|---|---|
+| CR5-003, CR5-004 | *Mater Populi Fidelis*, nn. 45, 55, 68 (Holy See English) | n. 45: "She is also frequently portrayed or imagined as a fountain from which all grace flows", "we cannot think that this mystery depends on a “passage” through Mary’s hands"; n. 55: "one should avoid any description that would suggest a Neoplatonic-like outpouring of grace by stages"; n. 68: "all the aids — even material — that the Lord may grant us when he heeds his Mother’s intercession". |
+| CR5-005 | *La Médaille miraculeuse* (1878), pp. 14-15, 70 | p. 70: "Un moment viendra où le danger sera grand; on croira tout perdu; là je serai avec vous, ayez confiance; vous reconnaîtrez ma visite, la protection de Dieu et celle de saint Vincent sur les deux communautés", between "les grands et les petits" and "des victimes dans d'autres communautés"; pp. 14-15: "les deux Compagnies n'avaient rien à redouter de cette tourmente, qu'elles ne périraient pas"; the bishop's refuge at Saint-Lazare; Salhorgne's news of Mgr Frayssinous, "évêque d'Hermopolis et ministre des cultes sous Charles X". |

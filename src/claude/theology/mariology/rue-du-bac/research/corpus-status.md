@@ -93,8 +93,7 @@ approved apparitions" claim is made; no registry is asserted.
   (1847); indulgences for the invocation (1884) and for wearers of the
   blessed medal (1904), both general; a feast for particular
   communities and places (1893-1894); a rite of blessing permitted
-  (1895)
-  (1847-1904); Catherine Labouré's virtues, two miracles, and her
+  (1895); Catherine Labouré's virtues, two miracles, and her
   beatification and canonization (1931-1947).
 - **Later acts and their objects:** Indulgentiarum doctrina (1967)
   and the Enchiridion indulgentiarum (4th ed., 1999), which replace the
@@ -219,3 +218,6 @@ undecided; the publication's dossier gives them their own field.
   read; no. 3419 located on p. 79; Enchiridion concessions named as
   the publication cites them; this record, `scope.md` and
   `source-audit.md` brought into line with all repairs.
+- 2026-12-09 — fifth cold-review remediation: the stray "(1847-1904)"
+  removed from the exact-object entry; the publication's statement of
+  the 1894 gap reworded for the reader, with no change of status.
