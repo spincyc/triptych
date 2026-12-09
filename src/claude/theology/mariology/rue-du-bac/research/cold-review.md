@@ -851,3 +851,11 @@ The study neither restates nor contradicts the *Immaculate Conception* or
 70 and 85. No rights defect and no pipeline vocabulary was found.
 
 ## Remediation 8
+
+| ID | Disposition | What was done | Where |
+| --- | --- | --- | --- |
+| CR8-001 | Repaired | "The acts of Catherine's cause, whether they tell the visions plainly or with a qualifier (the homily of 1947 does both), concern her beatification, her canonization and her place in the Martyrology." | sections/85-standing.tex |
+| CR8-002 | Repaired | The gap now stands in place, with the pointer kept: in the table, "current rank not known (appendix, item 6)", "current use not known (appendix, item 6)" and "Current wording not known (appendix, item 6)"; in the dossier, "(their present rank and use are not known; see the appendix, item 6)". "not known" is used, not "not verified", so that no audit wording enters the table or the dossier (CR5-001). | sections/85-standing.tex |
+| CR8-003 | Repaired | The literal reading now comes first and names n. 45's image: "Read on its own and literally, the sentence of 27 November would picture Mary as the fountain from which all grace flows, with grace passing to us through her hands from a store of her own: the image the 2025 note sets aside." The paragraph ends on the agreement with the sentence that closes her account, with the Church's prayers, and with John Paul II, for whom the rays stand for the graces she obtains from God. The n. 55 sentence ("outpouring by stages") still stands earlier, in the summary of the note. | sections/80-grace-and-medal.tex |
+| CR8-004 | Repaired | "The decree on miracles of 1933 uses the same word: …". The decree is no longer credited with taking the word from Catherine. | sections/60-catherine.tex |
+| CR8-005 | Repaired | "The medal's prayer, in the form the Church's books of indulgenced prayers received it:". | sections/80-grace-and-medal.tex |
