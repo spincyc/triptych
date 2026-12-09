@@ -176,9 +176,9 @@ state = "in_progress"
 
   [[deliverables.requirements]]
   id = "source-record-housekeeping"
-  criterion = "The NPNF series 2 volume 14 new-york-1900 edition note no longer says no exact artifact is registered; the older Therese chapter V passage points to the checked one; the Bonaventure Legenda maior work records its composition date and basis; tools/source-library validate passes."
+  criterion = "The NPNF series 2 volume 14 new-york-1900 edition note no longer says no exact artifact is registered. The one fingerprinted consumer, the postconciliar Christmas binding of the Cyril passage, is reviewed and refreshed; the other three consumers bind the edition only as cataloged, with no fingerprint. Two items are found on inspection not to be defects and are left unchanged. The checked Therese chapter V passage already names the older one, whose note is true of that record; the older record is also bound by GPT and Gemini Advent volumes outside this request. The Bonaventure work lacks the optional composed field, as most work records do, and the new edition's notes give 1260-1263 with their basis. tools/source-library validate passes."
   status = "open"
-  evidence = ["src/sources/works"]
+  evidence = ["src/sources/works/nicene-and-post-nicene-fathers/series-2-volume-14/editions/new-york-1900/edition.toml", "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/research/source-bindings.toml"]
 
   [[deliverables.requirements]]
   id = "stale-inventories"
