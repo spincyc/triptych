@@ -92,7 +92,7 @@ class HistoryReceptionBrowserTests(unittest.TestCase):
               rings: [...document.querySelectorAll('.station-interchange')].map(p => p.dataset.station),
               legend: document.getElementById('legend').textContent,
               evidence: document.querySelector('.detail-receptions').textContent,
-              coverage: document.querySelector('header').textContent
+              coverage: document.querySelector('.page-header').textContent
             })"""},
             {"do": "cdp", "method": "Accessibility.getFullAXTree", "name": "ax"},
             {"do": "eval", "expression": "document.querySelector('.station[data-station=\"editio-typica-1962\"]').dispatchEvent(new Event('click')); document.querySelector('.station-interchange').focus()"},

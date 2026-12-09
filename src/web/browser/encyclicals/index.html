@@ -12,14 +12,14 @@
 <body class="encyclicals-page">
 <a class="skip-link" href="#reading">Skip to the list</a>
 
-<header class="page-header">
+<div class="page-header">
   <h1><span class="page-mark" aria-hidden="true">✠</span>Papal Encyclicals</h1>
   <p class="lede">
     Find historical reading editions and links to English translations by pope, year or title.
   </p>
   <p class="tally" id="tally"></p>
   <p class="tally enc-english-tally" id="enc-english-tally"></p>
-</header>
+</div>
 
 <!-- Both notices are in the markup, not written by the script: they must be
      true of the page before anything loads, and with no script at all. -->
@@ -93,7 +93,7 @@
   </div>
 </main>
 
-<footer class="page-footer">
+<div class="page-footer" role="region" aria-label="Editorial notes and navigation">
   <p>
     Each reading edition names its Latin or English printing, published by 1930.
     <strong>Fragment</strong> means only part of the act is present in that edition.
@@ -105,14 +105,17 @@
     The project licence excludes their text. Vatican and English online links open
     external sites. <a href="../third-party.html">Third-party material</a>.
   </p>
-  <p>
-    <a href="../liturgy/day.html">Today’s Missal</a> ·
-    <a href="../liturgy/">The propers of the Mass</a> ·
-    <a href="../law/">The Code, Canon by Canon</a> ·
-    <a href="../sources/">The Source Library</a> ·
+  <nav class="page-footer-nav" aria-label="Other readers">
+    <a href="../liturgy/day.html">Today’s Missal</a>
+    <a href="../liturgy/">The Propers of the Mass</a>
+    <a href="../scripture/">The Story of Salvation</a>
+    <a href="../catena/">Catena Omnia</a>
+    <a href="../history/?view=timeline">Eucharistic Books Through History</a>
+    <a href="../law/">The Code, Canon by Canon</a>
     <a href="../texts/">Every Document</a>
-  </p>
-</footer>
+    <a href="../sources/">The Source Library</a>
+  </nav>
+</div>
 
 <script src="../shared/browser-core.js"></script>
 <script src="encyclicals-model.js"></script>

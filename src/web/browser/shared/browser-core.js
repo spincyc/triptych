@@ -300,10 +300,6 @@ window.Triptych = (function () {
     return pending;
   }
 
-  function cachedChapterCount() {
-    return chapterCache.size;
-  }
-
   /* ------------------------------------------------------------------------
    * Small DOM helpers — everything goes through textContent.
    * --------------------------------------------------------------------- */
@@ -4152,7 +4148,6 @@ window.Triptych = (function () {
     loadReaderJSON: loadReaderJSON,
     exists: exists,
     loadChapter: loadChapter,
-    cachedChapterCount: cachedChapterCount,
     addInlineFiles: addInlineFiles,
     setInlineNotice: setInlineNotice,
     isInline: function () { return inlineMode; },
@@ -4238,7 +4233,6 @@ window.Triptych = (function () {
     showBanner: showBanner,
     statusLine: statusLine,
     fail: fail,
-    documentLandmarks: DOCUMENT_LANDMARKS.slice(),
     documentRegion: documentRegion,
     titleCase: titleCase,
     fillSelect: fillSelect,

@@ -71,7 +71,8 @@
   const railList = document.getElementById('rail-list');
   const trackName = document.getElementById('track-name');
   const trackLede = document.getElementById('track-lede');
-  const planLink = document.getElementById('plan-link');
+  const planLink = document.getElementById('plan-link') ||
+    document.querySelector('.breadcrumb a:last-of-type');
   let printReady = false;
   const printing = T.bindPrint({
     root: content,
@@ -623,7 +624,7 @@
     trackLede.textContent = view.description
       ? P.firstSentence(view.description)
       : P.plural(view.count, 'reading') + ' in ' + view.periods.length + ' periods.';
-    planLink.href = './' + window.location.search;
+    if (planLink) planLink.href = './' + window.location.search;
   }
 
   /** A view that names something the track does not hold falls back, quietly. */

@@ -562,22 +562,26 @@ edition accurately. A companion without an HTML conversion links its print
 page, with its available format stated plainly. Do not label that page as a
 PDF download.
 
-**Catalog links name documents, not formats (2026-11-16).** At the
-maintainer's request a catalog table no longer carries **Generate PDF**. A
-provider cell links each declared output's own page exactly once: its web
-reader, or its print page where it has no reader, which the cell marks
-`print edition`. A proper names its outputs by declared role (**Full Study
-Guide**, **Synthesis**, **Homily**); any other output keeps a descriptive
-label (a title, `Booklet`, `Treatise`), and a bare format label such as `PDF`
-or `Read` renders as **Read**. The **Generate PDF** action lives at the top of
-each document's page under [web editions](web-editions.md#browser-printing).
-This supersedes the 2026-11-06 rule that rewrote catalog PDF links into
-in-place Generate PDF actions, and the earlier rule that a provider cell links
-"the available reader edition and declared print editions". The publisher
-derives each rendered cell from the catalog source
-(`catalogue_document_link` in `tools/public-alpha`), so a legacy
-`[PDF](../pdf/…)` link and the `[Read](../web/…)` link beside it render as one
-link; new rows may name the reader routes directly, as in
+**Catalog links open web readers, or generate PDFs directly for PDF-only outputs (2026-12-09).**
+A provider cell links each declared output exactly once. Where an output has a
+web reader, the catalog links its web reader page (never a separate PDF link
+beside it), and **Generate PDF** lives at the top of that reader's toolbar under
+[web editions](web-editions.md#browser-printing). Where an output has no web
+reader (ineligible fixed-layout leaves such as altar server guides, 1962
+sanctuary pictorial dictionaries, quick-reference matrices, and workbooks), the
+catalog link itself carries `?print=1` so a plain primary click triggers
+in-place native PDF generation directly instead of landing on a stub page whose
+only action is **Generate PDF**; modified/new-tab clicks and non-JavaScript
+browsers still fall back to the edition's thin `print/` page. A proper names
+its outputs by declared role (**Full Study Guide**, **Synthesis**, **Homily**);
+any other output keeps a descriptive label (a title, `Booklet`, `Treatise`,
+`At a Glance`), with PDF-only descriptive links marked `PDF` and bare format
+labels such as `PDF` rendering as **Generate PDF** (or **Read** when a web
+reader exists). This refines the 2026-11-16 rule, which routed even PDF-only
+catalog rows to stub `print/` pages. The publisher derives each rendered cell
+from the catalog source (`catalogue_document_link` in `tools/public-alpha`), so
+a legacy `[PDF](../pdf/…)` link and the `[Read](../web/…)` link beside it
+render as one link; new rows may name the reader routes directly, as in
 `[Full Study Guide](../web/…) · [Synthesis](../web/…-synthesis.html)`. Table
 presentation is owned by
 [corpus-browser-vision.md](corpus-browser-vision.md#tables).

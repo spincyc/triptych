@@ -74,7 +74,6 @@ NODE = shutil.which("node")
 TUNED_SHARED_COMPONENTS = {
   "catena/catena.css": {"tally"},
   "history/history.css": {"held-name"},
-  "law/law.css": {"held-name"},
   "liturgy/day-missal.css": {"page-browser"},
   "liturgy/liturgy.css": {"proper-name"},
 }
@@ -364,14 +363,21 @@ def without_where(selector: str) -> str:
 def page_scoped(selector: str) -> bool:
   """Does the selector reach the chrome only from inside a named page?
 
-  It must carry a `:has()` whose argument names a class some page owns — not
-  a class the build stamps on every wrapper, and not the chrome itself.
+  It must either carry a `:has()` whose argument names a class some page owns,
+  or be anchored under a leading page-owned class (e.g. `.catena-page > .breadcrumb`),
+  never a class the build stamps on every wrapper or the chrome itself.
   """
+  excluded = BUILD_WRAPPER_CLASSES | layout_chrome_classes()
   for argument in re.findall(r":has\(([^()]*)\)", selector):
-    named = set(re.findall(r"\.([A-Za-z0-9_-]+)", argument))
-    named -= BUILD_WRAPPER_CLASSES | layout_chrome_classes()
+    named = set(re.findall(r"\.([A-Za-z0-9_-]+)", argument)) - excluded
     named = {one for one in named if not one.startswith("section-")}
     if named:
+      return True
+  parts = re.split(r"[\s>+~]+", without_where(selector))
+  if len(parts) >= 2:
+    lead = set(re.findall(r"\.([A-Za-z0-9_-]+)", parts[0])) - excluded
+    lead = {one for one in lead if not one.startswith("section-")}
+    if lead:
       return True
   return False
 
@@ -410,17 +416,13 @@ class LayoutChromeScopeTest(unittest.TestCase):
         self.assertTrue(one.startswith("body:where(:has("), one)
         self.assertTrue(without_where(one).startswith("body > .site-header"), one)
 
-  def test_the_sources_chrome_rules_keep_their_cascade_weight(self):
-    """The same for Sources: its two chrome rules were bare `.brand a` and
-    `.site-footer a`, and with the `:where()` scope removed they still are."""
+  def test_sources_leaves_layout_chrome_to_site_css(self):
+    """Handset touch targets for `.brand a` and `.site-footer a` now live in
+    `site.css`, so `sources.css` no longer styles layout chrome at all."""
     sheet = BROWSER / "sources/sources.css"
     chrome = [one for one in selectors(sheet)
-              if re.search(r"\.(brand|site-footer)\b", one)]
-    self.assertEqual(sorted(without_where(one) for one in chrome),
-                     [".brand a", ".site-footer a"])
-    for one in chrome:
-      with self.subTest(selector=one):
-        self.assertTrue(one.startswith(":where(body:has(> .sources-page))"), one)
+              if re.search(r"\.(brand|site-footer|site-header)\b", one)]
+    self.assertEqual(chrome, [])
 
   def test_the_day_missal_scope_names_exactly_the_pages_that_load_it(self):
     """A page that starts loading day-missal.css is a decision, not a drift.

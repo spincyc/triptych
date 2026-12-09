@@ -69,7 +69,6 @@
   color: var(--ink, #302d29);
   font: .875rem/1.45 var(--font-ui, sans-serif);
 }
-.native-print-actions > [data-native-print-status]:not(:empty) { margin-top: .75rem; }
 /* An empty status leaves no gap; the live region stays in place for later messages. */
 .native-print-actions [data-native-print-status]:empty { min-height: 0; margin: 0; }
 .native-print-actions .native-print-progress {
