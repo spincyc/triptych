@@ -137,10 +137,10 @@ source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa
 
 [[bindings]]
 source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-21-psalms-578f023d"
-loci = ["Ps.86.3", "Ps.97.1-4"]
+loci = ["Ps.86.2-4", "Ps.97.1-4"]
 role = "translation-control"
 states = ["inspected", "verified"]
-context = "Douay-Rheims (Challoner) Psalms, the lawful study text; divergences from the proclaimed sense are stated at the verse."
+context = "Douay-Rheims (Challoner) Psalms, the lawful study text; divergences from the proclaimed sense are stated at the verse. Ps 86:2 ('The Lord loveth the gates of Sion above all the tabernacles of Jacob') and 86:4 ('I will be mindful of Rahab and of Babylon knowing me') stand outside the antiphon's verse; they were read in this text at research iteration 3 because the study quotes them."
 verified_on = "2026-12-09"
 source_fingerprint = "sha256:04b581584ed78f861cef34251b2da71ddc94429cd7228ea8cc6585a2aa4a5a41"
 
@@ -155,10 +155,10 @@ source_fingerprint = "sha256:c8ebe298666fd689c0132d046e7f8fa2dfd6c20878929f32817
 
 [[bindings]]
 source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-27-isaias-7c9a1228"
-loci = ["Isa.61.10"]
+loci = ["Isa.61.1", "Isa.61.10"]
 role = "translation-control"
 states = ["inspected", "verified"]
-context = "Douay-Rheims (Challoner) Isaiah, the lawful study text; divergences from the proclaimed sense are stated at the verse."
+context = "Douay-Rheims (Challoner) Isaiah, the lawful study text; divergences from the proclaimed sense are stated at the verse. Is 61:1 ('he hath sent me to preach to the meek, to heal the contrite of heart, and to preach a release to the captives') stands outside the antiphon's verse; it was read in this text at research iteration 3 because the study quotes it."
 verified_on = "2026-12-09"
 source_fingerprint = "sha256:41639d5457be3a0a6446fe59d3c59c7561aacfef7bc43089f650a7353452bbf8"
 
@@ -209,10 +209,10 @@ source_fingerprint = "sha256:4d2596708ce220f89b008d96cdf3fc6367d6f4698b2abe56751
 
 [[bindings]]
 source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-56-ephesians-10c79be0"
-loci = ["Eph.1.3-14"]
+loci = ["Eph.1.3-14", "Eph.5.27"]
 role = "translation-control"
 states = ["inspected", "verified"]
-context = "Douay-Rheims (Challoner) Ephesians, the lawful study text; divergences from the proclaimed sense are stated at the verse."
+context = "Douay-Rheims (Challoner) Ephesians, the lawful study text; divergences from the proclaimed sense are stated at the verse. Eph 5:27 ('a glorious church, not having spot or wrinkle or any such thing; but that it should be holy and without blemish'), not read at this Mass and echoed by the Preface, was read in this text at research iteration 3 because the study quotes it."
 verified_on = "2026-12-09"
 source_fingerprint = "sha256:faac3fc52bb177cb8aeb9f5f56ceb440558a3cd57823293335446f8ae7c4dbf6"
 
@@ -518,7 +518,7 @@ source_id = "segment.augustine.de-praedestinatione-sanctorum.ccel-web-2026-09-17
 loci = ["De praedestinatione sanctorum 35-37"]
 role = "reception"
 states = ["inspected", "verified"]
-context = "Augustine on Eph 1:4: chosen not because we would be holy and immaculate but that we might be (Reading 2)."
+context = "Augustine on Eph 1:4: chosen not because we would be holy and immaculate but that we might be (Reading 2). Reread at research iteration 4 (NPNF I.5, CCEL, SHA-256 matched) for two further sentences used in Reading 2's senses: on Eph 1:6, 'He hath shown us favour in His beloved Son ... He hath shown us grace by grace' (chapter 36); on Eph 1:12, God works 'that we may be to the praise of His glory, and, of course, holy and immaculate, for which purpose He called us' (chapter 37)."
 verified_on = "2026-12-09"
 source_fingerprint = "sha256:d7f7703e9aa45d7ebf655d26f13f6fc88971663cec6c6ce5c33f249573bf3c9d"
 
@@ -536,7 +536,7 @@ source_id = "segment.john-chrysostom.homilies-on-ephesians.english-npnf13-ccel-w
 loci = ["1"]
 role = "direct-witness"
 states = ["inspected", "verified"]
-context = "Chrysostom, Homily 1: on Eph 1:4 holiness given and to be kept; on 1:6 echaritosen, made us lovely, not only released from sins."
+context = "Chrysostom, Homily 1 (NPNF I.13, physical lines 5166-5235 on Eph 1:4-5 and 5272-5296 on 1:6, reread whole at research iteration 3 and again at lines 5199-5235 and 5272-5296 at research iteration 4 from the registered artifact, SHA-256 matched; the Greek of PG 62 Homily 1 compared at the same sentences). On 1:4 he does not hold that grace alone makes the elect holy. Election is 'at once a token of the loving kindness of God, and of their moral goodness. For by all means would he have chosen those who were approved' (Greek: kai tes auton aretes ... pantos gar autous dokimous exelexato). 'He hath Himself rendered us holy, but then we must continue holy.' On 'in love having predestinated us', the whole sentence (lines 5214-5216): 'Because this comes not of any pains, nor of any good works of ours, but of love; and yet not of love alone, but of our virtue also.' Then: 'it is the result neither of His love alone, nor yet of our virtue, but of both' (ex amphoteron); virtue would have saved no one without love; our becoming virtuous and believing 'was the work of Him that called us ... and yet ... it is ours also'; the privileges of adoption are 'the effect of His love, not of our virtue'. His is a third answer on 1:4, distinct from Augustine's (grace makes holy) and from Jerome's (not for prior merit; holiness by will and effort after election). He shares their denial that predestination comes of our pains or good works, but he does not deny that election answers to the chosen's virtue: he makes virtue a co-cause with love and calls election a token of their approval. He is not a witness for the principle that grace precedes and makes holiness. On 1:6 echaritosen: 'He hath not only released us from our sins, but hath also made us meet objects of His love' (eperastous epoiese), the leper turned into a graceful youth; this reading of 1:6 is the use carried in Reading 2. On 1:6, 'to the praise of the glory of His grace' (lines 5272-5285): God would have the glory of his grace displayed and praised, not from any want but that our love may be kindled; 'let us abide therein' (Reading 2, anagogical sense). The NPNF American editor's note 176 objects that the 1:4 exposition makes moral goodness a condition antecedent to election; that note is the editor's judgement, recorded and not relied on."
 verified_on = "2026-12-09"
 source_fingerprint = "sha256:185d104d2923cf3d552b5a772297a3e30e367eeec02f952fa642cf8ca46b35bf"
 
@@ -759,3 +759,66 @@ states = ["acquired", "inspected", "verified"]
 context = "Page image of PL 52 cols. 575-576 (the left column figure misprinted 675): the heading 'SERMO CXL. De Annuntiatione D. Mariae Virginis.' and, in col. 576, the sentences relied on in the Chrysologus Sermo 140 binding. At research iteration 2, col. 576 lines 6-11 (on Luke 1:27) were read on this image and collated against OCR lines 44648-44653: 'Pervolat ad sponsam festinus interpres, ut a Dei sponsa humanae desponsationis arceat et suspendat affectum, neque auferat a Joseph virginem, sed reddat Christo, cui est in utero pignorata cum fieret. Christus ergo suam sponsam recipit, non praeripit alienam' (the image prints humanæ and præripit, with the note marker f before pignorata; the OCR differs only in word division and ligatures). Footnote f at the foot of col. 576, an unsigned note of the edition reporting Dominicus Mita's inference, was read on the image in the same pass: 'Ex hoc loco eruit Mita testimonium pro Dei genitricis immaculata conceptione: et vult sensu Chrysologi Mariam dici Christo pignoratam statim ac caepit fieri, ne ullo tempore diabolo pignorata diceretur.' It is Mita's inference, not Chrysologus's claim. Collated against the OCR at research iteration 1: 'Gratia plena. Quia in aliis gratia, in te tota gratiae pariter veniet plenitudo'; 'Benedicta tu in mulieribus. Quia in quibus Eva maledicta puniebat viscera, tunc in illis gaudet, honoratur, suspicitur Maria benedicta. Et facta est vere nunc mater viventium per gratiam, quae mater exstitit morientium per naturam.' The leaf breaks off in Luke 1:29. Registered at source-registration, where a re-fetch returned identical bytes and both columns were read again on the image. At source-registration iteration 2, col. 576 lines 6-11 and footnote f were read again on a copy whose SHA-256 matched, and the artifact record's notes were corrected to name the Luke 1:27 sentence and the wording of footnote f; that correction moved this pin."
 verified_on = "2026-12-09"
 source_fingerprint = "sha256:930f10e96334ea81b0e310c49a4676e8e0d028b086bf571debc53e11a877342d"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-28-jeremias-85cef8bb"
+loci = ["Jer.1.5"]
+role = "translation-control"
+states = ["inspected", "verified"]
+context = "Douay-Rheims (Challoner) Jeremias 1:5, outside the appointed passages: 'Before I formed thee in the bowels of thy mother, I knew thee: and before thou camest forth out of the womb, I sanctified thee, and made thee a prophet unto the nations.' The precedent on which Bernard (Letter 174 section 2) and Aquinas (III q. 27 a. 1 and a. 2 ad 1) build sanctification in the womb, and which Jerome cites on Eph 1:4. Read at research iteration 3 because the study quotes it."
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:aa0acf8fc81c44623550f83716eee76a3204969b5ad52d80d9304596862d1d07"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-50-john-27b8f3ed"
+loci = ["John.1.29"]
+role = "translation-control"
+states = ["inspected", "verified"]
+context = "Douay-Rheims (Challoner) John 1:29, outside the appointed passages: 'Behold the Lamb of God. Behold him who taketh away the sin of the world.' The Baptist's words that the Preface's innocent Lamb recalls; a textual observation, not a witness. Read at research iteration 3 because the study quotes it."
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:4498ea55e49e3577649969ed0bcf456423b8aec2f9edda55586c37190dfe77a4"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-51-acts-73f7a420"
+loci = ["Acts.3.15"]
+role = "translation-control"
+states = ["inspected", "verified"]
+context = "Douay-Rheims (Challoner) Acts 3:15, outside the appointed passages: 'But the author of life you killed, whom God hath raised from the dead'. Peter's title for Christ, which the solemn blessing's 'author of life' shares; a textual observation. Read at research iteration 3 because the study cites it."
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:dd87be0f13bd98112feedd55e3532a9a4dcbbfe28dee45371197dbc842acd2da"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-52-romans-4d45c497"
+loci = ["Rom.16.20"]
+role = "translation-control"
+states = ["inspected", "verified"]
+context = "Douay-Rheims (Challoner) Romans 16:20, outside the appointed passages: 'And the God of peace crush Satan under your feet speedily.' The verse Jerome applies at Gn 3:15 (Hebrew Questions) and at Mal 4:3. Read at research iteration 3 because the study quotes it."
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:1b6036a02c7bcc743d143f4f4e17bb6927cb1f4d8dfff9115aeb3250cf287c64"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-55-galatians-e95d4a59"
+loci = ["Gal.3.27"]
+role = "translation-control"
+states = ["inspected", "verified"]
+context = "Douay-Rheims (Challoner) Galatians 3:27, outside the appointed passages: 'For as many of you as have been baptized in Christ have put on Christ.' Quoted beside Jerome's reading of Is 61:10, the robe of justice as Christ put on in baptism. Read at research iteration 3 because the study quotes it."
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:d1becf65404d8b685106f60ada2ee449c6fc70f69fdb1e90b6eb4712794c0a17"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-73-apocalypse-9ae5c352"
+loci = ["Apoc.21.2"]
+role = "translation-control"
+states = ["inspected", "verified"]
+context = "Douay-Rheims (Challoner) Apocalypse 21:2, outside the appointed passages: 'I, John, saw the holy city, the new Jerusalem, coming down out of heaven from God, prepared as a bride adorned for her husband.' The anagogical image of city and bride in Reading 3; an editorial use, not a witness. Read at research iteration 3 because the study quotes it."
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:b28bde358a8ffc3aa2486baeeeda9bb23021b0bab1a8dccd447d33b2f7225cdb"
+
+[[bindings]]
+source_id = "passage.john-chrysostom.homilies-on-ephesians.1860-migne-pg62.homily-01"
+loci = ["1"]
+role = "textual-control"
+states = ["inspected", "verified"]
+context = "Greek of Chrysostom, Homily 1 on Ephesians (PG 62), read at research iteration 3 only to check the wording behind the English of binding 60 at Eph 1:4-6: 'kai to eklegenai de, kai tes tou Theou philanthropias tekmerion kai tes auton aretes; pantos gar autous dokimous exelexato; epoiesen hemas autos hagious, alla dei meinai hagious'; on 'in love having predestinated us', the whole sentence, 'ou gar apo ponon oude katorthomaton touto ginetai, all' apo agapes; oute apo agapes monon, alla kai apo tes hemeteras aretes', then 'all' ex amphoteron'; on 1:6, 'Ouk eipen, Hes echarisato, all', Echaritosen hemas; toutestin ou monon hamartematon apellaxen, alla kai eperastous epoiese'. The NPNF English renders these sentences faithfully. The exegetical use is carried by binding 60."
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:fcf8203bf40e56740f65828d58bc96a584772fdf85ea7d02d13e959dedd950ef"

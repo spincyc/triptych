@@ -171,10 +171,10 @@ reason = "Latin comparison text; a textual control, not commentary."
 [[sources]]
 id = "douay-psalmi-86-97"
 binding_index = 16
-binding_sha256 = "509bde0785aa4614a49c9cf6bc325f77037540c30e502a3ad32bcaaca8b5691b"
+binding_sha256 = "e19d761e9e317b36deac2ab8bb0a33dce9cac8fce7cffd72b572804b42fd1d2e"
 source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-21-psalms-578f023d"
 source_fingerprint = "sha256:04b581584ed78f861cef34251b2da71ddc94429cd7228ea8cc6585a2aa4a5a41"
-locus = "Douay-Rheims (Challoner), Psalms 86:3 and 97:1-4"
+locus = "Douay-Rheims (Challoner), Psalms 86:2-4 and 97:1-4"
 relationship = "not-commentary"
 disposition = "not-commentary"
 reason = "Lawful English study text; a translation control, not commentary."
@@ -193,10 +193,10 @@ reason = "Latin comparison text; a textual control, not commentary."
 [[sources]]
 id = "douay-isaias-61-10"
 binding_index = 18
-binding_sha256 = "e4199343c237f86ceb8cc9a1b4d7afea517ecf5d27cf892af36f94341a70719c"
+binding_sha256 = "75565c9bbd2ff7902a0499ff120394b0659ca7cad0847d7f0a379b78b63ece5b"
 source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-27-isaias-7c9a1228"
 source_fingerprint = "sha256:41639d5457be3a0a6446fe59d3c59c7561aacfef7bc43089f650a7353452bbf8"
-locus = "Douay-Rheims (Challoner), Isaiah 61:10"
+locus = "Douay-Rheims (Challoner), Isaiah 61:1 and 61:10"
 relationship = "not-commentary"
 disposition = "not-commentary"
 reason = "Lawful English study text; a translation control, not commentary."
@@ -259,10 +259,10 @@ reason = "Latin comparison text including the omitted verses; a textual control,
 [[sources]]
 id = "douay-ephesians-1"
 binding_index = 24
-binding_sha256 = "e94da045887ff2b6418d1db4930ce8b24860a8b300a1765414975433ac471308"
+binding_sha256 = "86d39505752dc357c9938821d60ef18951232da5ca26957787c1da2fd066da6d"
 source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-56-ephesians-10c79be0"
 source_fingerprint = "sha256:faac3fc52bb177cb8aeb9f5f56ceb440558a3cd57823293335446f8ae7c4dbf6"
-locus = "Douay-Rheims (Challoner), Ephesians 1:3-14"
+locus = "Douay-Rheims (Challoner), Ephesians 1:3-14 and 5:27"
 relationship = "not-commentary"
 disposition = "not-commentary"
 reason = "Lawful English study text; a translation control, not commentary."
@@ -666,13 +666,13 @@ reason = "Augustine excepts Mary 'out of honour to the Lord' when actual sins ar
 [[sources]]
 id = "augustine-de-praedestinatione-35-37"
 binding_index = 58
-binding_sha256 = "5556d9da245ed19594fcf7e5434299e9edae413c1d110b963199b53e2cfdb6a1"
+binding_sha256 = "703f0fadca6612b231ab0c6573dff4406cdf939938ff19477d5b855bf8a01601"
 source_id = "segment.augustine.de-praedestinatione-sanctorum.ccel-web-2026-09-17.book-1"
 source_fingerprint = "sha256:d7f7703e9aa45d7ebf655d26f13f6fc88971663cec6c6ce5c33f249573bf3c9d"
 locus = "Augustine, De praedestinatione sanctorum 35-37 (NPNF I.5, CCEL lines 50156-50270)"
 relationship = "direct-exegesis"
 disposition = "deferred"
-reason = "Read and used: chapters 35-37 quote and expound Eph 1:3-12, chosen not because we would be holy and immaculate but that we might be. No verified passage exists for these chapters, the work record states its composition date as unknown, and the Latin original was not read."
+reason = "Read and used: chapters 35-37 quote and expound Eph 1:3-12, chosen not because we would be holy and immaculate but that we might be; on 1:6, grace given by grace in the beloved Son; on 1:12, that we may be to the praise of his glory, holy and immaculate. No verified passage exists for these chapters, the work record states its composition date as unknown, and the Latin original was not read."
 missing_criteria = ["passage-record: a verified passage for chapters 35-37 controlled by this segment", "text-date: establish the composition date or record it as unestablished for the fragment", "original-link: the Latin original is not held or checked against this English"]
 scripture_extents = [{ token = "Eph", first_chapter = 1, first_verse = 3, last_chapter = 1, last_verse = 12 }]
 
@@ -691,13 +691,13 @@ passage_ids = ["passage.jerome.commentariorum-in-epistolam-ad-ephesios.2026-soph
 [[sources]]
 id = "chrysostom-homily-1-on-ephesians"
 binding_index = 60
-binding_sha256 = "dfecc31eaa8ad874c136509b039b3a8f3d8ba2666a963eeeb1e09dd9fb5a54b5"
+binding_sha256 = "f5f813b1494f4fc3f4e8647d15447c985280641a519cda23a592927df97ab9ed"
 source_id = "segment.john-chrysostom.homilies-on-ephesians.english-npnf13-ccel-web-2026-09-05.complete-commentary"
 source_fingerprint = "sha256:185d104d2923cf3d552b5a772297a3e30e367eeec02f952fa642cf8ca46b35bf"
 locus = "John Chrysostom, Homilies on Ephesians, Homily 1 (NPNF I.13, CCEL)"
 relationship = "direct-exegesis"
 disposition = "admitted"
-reason = "The verified passage of Homily 1, controlled by the bound segment, has a validated canonical edge at Eph 1:1-10; Catena accepts it. On 1:6, echaritosen."
+reason = "The verified passage of Homily 1, controlled by the bound segment, has a validated canonical edge at Eph 1:1-10; Catena accepts it. Used for two things, each as he states it. On 1:6, echaritosen: God not only released us from sins but made us objects of his love (the use carried in Reading 2). On 1:4, his own answer, quoted whole: predestination comes 'not of any pains, nor of any good works of ours, but of love; and yet not of love alone, but of our virtue also', 'neither of His love alone, nor yet of our virtue, but of both'; election is a token of God's loving kindness and of the chosen's virtue, for he chose 'those who were approved'; God made us holy and we must continue holy. He shares the denial that predestination comes of our works, makes virtue a co-cause, and is not cited as holding that grace alone makes the elect holy. On 1:6 also, the praise of the glory of his grace: 'let us abide therein'."
 passage_ids = ["passage.john-chrysostom.homilies-on-ephesians.english-npnf13-ccel-web-2026-09-05.homily-01"]
 
 [[sources]]
@@ -992,3 +992,81 @@ disposition = "deferred"
 reason = "Page image used to collate the OCR sentences relied on in binding 79: at Luke 1:27 (col. 576, lines 6-11, read at research iteration 2), 'reddat Christo, cui est in utero pignorata cum fieret', with footnote f, the edition's report of Mita's inference, read at the foot of the column; at Luke 1:28, the fullness of grace that comes whole to Mary, and 'Benedicta tu in mulieribus ... mater viventium per gratiam, quae mater exstitit morientium per naturam'. The candidate is Sermo 140, deferred at binding 79; this leaf carries its opening and breaks off in Luke 1:29. Registered as a remote artifact."
 missing_criteria = ["clean-text: a checked transcription of the whole of Sermo 140 collated against this leaf and the following leaf", "passage-record", "natural-extent: read the sermon to its close on the following leaf"]
 scripture_extents = [{ token = "Luke", first_chapter = 1, first_verse = 26, last_chapter = 1, last_verse = 29 }]
+
+[[sources]]
+id = "douay-jeremias-1-5"
+binding_index = 86
+binding_sha256 = "9146b9eac3e711252784e6cde55b6e596a3f387746626e2dcfaee4c2694c5431"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-28-jeremias-85cef8bb"
+source_fingerprint = "sha256:aa0acf8fc81c44623550f83716eee76a3204969b5ad52d80d9304596862d1d07"
+locus = "Douay-Rheims (Challoner), Jeremias 1:5"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Lawful English study text of a verse quoted outside the appointed passages (the Jeremiah precedent); a translation control, not commentary."
+
+[[sources]]
+id = "douay-john-1-29"
+binding_index = 87
+binding_sha256 = "7ac9f0c8d9e6bbb2d4a097afdbb71f88b77ad2fce1cfbfa7525fb72254774280"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-50-john-27b8f3ed"
+source_fingerprint = "sha256:4498ea55e49e3577649969ed0bcf456423b8aec2f9edda55586c37190dfe77a4"
+locus = "Douay-Rheims (Challoner), John 1:29"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Lawful English study text of a verse quoted outside the appointed passages; a translation control, not commentary."
+
+[[sources]]
+id = "douay-acts-3-15"
+binding_index = 88
+binding_sha256 = "bf18dc727d9e20d3d46b5ad7e04d30d5152b448defe5ad3d7e32f0a5043dacbd"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-51-acts-73f7a420"
+source_fingerprint = "sha256:dd87be0f13bd98112feedd55e3532a9a4dcbbfe28dee45371197dbc842acd2da"
+locus = "Douay-Rheims (Challoner), Acts 3:15"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Lawful English study text of a verse cited outside the appointed passages; a translation control, not commentary."
+
+[[sources]]
+id = "douay-romans-16-20"
+binding_index = 89
+binding_sha256 = "b03f4c9177bc164faaefc605e65e58c660de2de11c75264e4c01783fb7b1635a"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-52-romans-4d45c497"
+source_fingerprint = "sha256:1b6036a02c7bcc743d143f4f4e17bb6927cb1f4d8dfff9115aeb3250cf287c64"
+locus = "Douay-Rheims (Challoner), Romans 16:20"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Lawful English study text of a verse quoted outside the appointed passages (the verse Jerome applies at Gn 3:15 and Mal 4:3); a translation control, not commentary."
+
+[[sources]]
+id = "douay-galatians-3-27"
+binding_index = 90
+binding_sha256 = "d4d8b5baa831b352ab30abfd54cde2d650092a6febb88902b7e2ed7104a86c3b"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-55-galatians-e95d4a59"
+source_fingerprint = "sha256:d1becf65404d8b685106f60ada2ee449c6fc70f69fdb1e90b6eb4712794c0a17"
+locus = "Douay-Rheims (Challoner), Galatians 3:27"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Lawful English study text of a verse quoted outside the appointed passages; a translation control, not commentary."
+
+[[sources]]
+id = "douay-apocalypse-21-2"
+binding_index = 91
+binding_sha256 = "424d6ea83ea05df78e8b9ad50eb31b7f8689ea4e8a02847de69e1c30a50c164d"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-73-apocalypse-9ae5c352"
+source_fingerprint = "sha256:b28bde358a8ffc3aa2486baeeeda9bb23021b0bab1a8dccd447d33b2f7225cdb"
+locus = "Douay-Rheims (Challoner), Apocalypse 21:2"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Lawful English study text of a verse quoted outside the appointed passages; a translation control, not commentary."
+
+[[sources]]
+id = "chrysostom-homily-1-on-ephesians-pg62-greek"
+binding_index = 92
+binding_sha256 = "bd4915efd2d2214ebf8955e1ff43b8d5e4932532a2abf8684fa0d02439accf99"
+source_id = "passage.john-chrysostom.homilies-on-ephesians.1860-migne-pg62.homily-01"
+source_fingerprint = "sha256:fcf8203bf40e56740f65828d58bc96a584772fdf85ea7d02d13e959dedd950ef"
+locus = "John Chrysostom, In epistulam ad Ephesios homilia 1 (PG 62), Greek, at Eph 1:4-6"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The bound record is itself the verified Greek passage of Homily 1 (PG 62), Chrysostom's own exposition of Eph 1, and the Catena already holds it with a validated canonical edge at Eph 1:1-10, the NPNF English of binding 60 recorded as its whole English version. The study uses it only as a textual control of the Greek behind the English sentences relied on at binding 60 at Eph 1:4-6 (tekmerion kai tes auton aretes; dokimous exelexato; dei meinai hagious; ou gar apo ponon oude katorthomaton touto ginetai, all' apo agapes; ex amphoteron; eperastous epoiese), each found in the passage text at source registration. It is commentary, not a Scripture text, so it is admitted rather than classed not-commentary."
+passage_ids = ["passage.john-chrysostom.homilies-on-ephesians.1860-migne-pg62.homily-01"]
