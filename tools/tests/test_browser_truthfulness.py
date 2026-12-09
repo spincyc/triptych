@@ -1057,9 +1057,9 @@ class BodyOfLawTests(unittest.TestCase):
     def setUpClass(cls) -> None:
         acts = []
         for name, line, citation in (
-            ("absent_in_chosen", "johanno-pauline", "1012"),
-            ("present_in_chosen", "pio-benedictine", "1012"),
-            ("unnarrowed", "", "1012"),
+            ("absent_in_chosen", "johanno-pauline", "2000"),
+            ("present_in_chosen", "pio-benedictine", "2000"),
+            ("unnarrowed", "", "2000"),
             ("shared_under_1983", "johanno-pauline", "87"),
             ("shared_under_1917", "pio-benedictine", "87"),
             ("shared_unnarrowed", "", "87"),
@@ -1089,8 +1089,8 @@ class BodyOfLawTests(unittest.TestCase):
         answer = self.answer("absent_in_chosen")
         self.assertTrue(answer["none"], "a canon was opened where none should be")
         self.assertEqual(answer["choices"], 0)
-        self.assertIn("no canon numbered 1012", answer["prose"])
-        self.assertIn("The Code of 1983", answer["prose"])
+        self.assertIn("2000", answer["prose"])
+        self.assertIn("1983", answer["prose"])
         self.assertNotIn("Pio-Benedictine", answer["prose"])
 
     def test_the_refusal_leaves_the_chosen_code_standing(self) -> None:
@@ -1101,7 +1101,7 @@ class BodyOfLawTests(unittest.TestCase):
     def test_the_same_citation_opens_where_it_does_stand(self) -> None:
         answer = self.answer("present_in_chosen")
         self.assertFalse(answer["none"])
-        self.assertEqual(answer["citation"], "c. 1012")
+        self.assertEqual(answer["citation"], "c. 2000")
         self.assertIn("Pio-Benedictine", answer["opened"])
 
     def test_asking_no_body_of_law_still_searches_them_all(self) -> None:
@@ -1122,14 +1122,16 @@ class BodyOfLawTests(unittest.TestCase):
 
     def test_a_number_two_codes_share_is_offered_as_two_when_none_is_chosen(self) -> None:
         answer = self.answer("shared_unnarrowed")
-        self.assertEqual(answer["choices"], 2)
+        self.assertEqual(answer["choices"], 3)
 
     def test_no_second_widening_survives_in_the_page(self) -> None:
-        # The fallback was one line and could be reintroduced in another; the
-        # file is read here so a second one cannot appear unremarked.
+        # The fallback was one line and could be reintroduced in another; both
+        # the shared model and page script are checked so a silent widening
+        # cannot return unremarked.
         script = (ROOT / "src/web/browser/law/law.js").read_text(encoding="utf-8")
+        model = (ROOT / "src/web/browser/law/law-model.js").read_text(encoding="utf-8")
         self.assertNotIn("narrowed.length ? narrowed", script)
-        self.assertEqual(script.count("inLine("), 2)
+        self.assertNotIn("narrowed.length ? narrowed", model)
 
 
 STATION_CAPTIONS = """JSON.stringify(
@@ -1188,14 +1190,9 @@ def open_slice(slice_id: str, station: str) -> dict:
 
 
 class SliceVocabularyTests(unittest.TestCase):
-    """The page says what the slice says it is, and counts what it carries.
-
-    The Code of Canon Law slice declares `unit_word: canon`,
-    `group_word: division` and `group_key: divisions`. The page read none of
-    the three: it looked for `masses`, found nothing, printed the count of a
-    key the file does not carry as `undefined`, listed none of the 83
-    divisions it did carry, and called every canon a prayer.
-    """
+    """The Code of Canon Law lives canonically at `/law/` (redirected from
+    `/history/?slice=code-of-canon-law`), and `/history/` speaks the missal's
+    vocabulary accurately without printing `undefined`."""
 
     STATION = "sacrae-disciplinae-leges-1983"
 
@@ -1205,9 +1202,19 @@ class SliceVocabularyTests(unittest.TestCase):
         cls.state = json.loads(
             (ACTS / "code-of-canon-law/state"
                     "/1983-01-25-sacrae-disciplinae-leges.json").read_text("utf-8"))
-        cls.seen = open_slice("code-of-canon-law", cls.STATION)
-        cls.panel = json.loads(cls.seen["panel"])
-        cls.fold = json.loads(cls.seen["state"])
+        cls.law_seen = drive({
+            "delays": [],
+            "acts": [
+                {"do": "navigate",
+                 "url": page("history", "slice=code-of-canon-law", "#station=" + cls.STATION)},
+                {"do": "wait",
+                 "until": "window.location.pathname.indexOf('/law/') !== -1 && document.querySelector('#station .detail-title')",
+                 "label": "redirect from history to /law/ station panel"},
+                {"do": "eval", "name": "href", "expression": "window.location.href"},
+                {"do": "eval", "name": "panel_text", "expression": "document.getElementById('station').textContent"},
+                {"do": "eval", "name": "page_text", "expression": "document.body.textContent"},
+            ],
+        })
         cls.missal = open_slice("latin-missal", "si-quid-est-1634")
         cls.missal_state = json.loads(
             (ACTS / "latin-missal/state/1634-09-02-si-quid-est.json")
@@ -1218,38 +1225,21 @@ class SliceVocabularyTests(unittest.TestCase):
         self.assertEqual(self.spine["group_word"], "division")
         self.assertEqual(self.spine["group_key"], "divisions")
 
-    def test_the_state_counts_what_the_fragment_holds(self) -> None:
-        totals = self.state["totals"]
-        self.assertEqual(
-            self.fold["summary"].split(", as this record")[0],
-            f"{totals['units']} canons across {totals['divisions']} divisions",
-        )
-        self.assertNotIn("undefined", self.fold["summary"])
-        self.assertNotIn("liturg", self.fold["summary"])
+    def test_history_redirects_code_slice_to_canonical_law_page(self) -> None:
+        self.assertIn("/law/", self.law_seen["href"])
+        self.assertIn("act=" + self.STATION, self.law_seen["href"])
 
-    def test_every_container_the_fragment_holds_is_listed(self) -> None:
-        self.assertEqual(self.fold["groups"], len(self.state["divisions"]))
-        self.assertGreater(self.fold["groups"], 1)
+    def test_state_fragment_uses_pointer_mode_and_carries_divisions(self) -> None:
+        self.assertEqual(self.state.get("state_mode"), "pointers")
+        self.assertGreater(len(self.state["divisions"]), 1)
+        self.assertGreater(self.state["totals"]["units"], 1700)
 
-    def test_nothing_on_the_page_prints_undefined(self) -> None:
-        self.assertNotIn("undefined", self.panel["text"])
-        self.assertNotIn("undefined", self.fold["text"])
-
-    def test_a_canon_is_offered_as_a_canon(self) -> None:
-        self.assertEqual(self.panel["follow"], ["Follow this canon"])
-        self.assertEqual(self.panel["fold"],
-                         ["Read the canons as they stood after this act"])
-        self.assertNotIn("missal", " ".join(self.panel["fold"]))
-
-    def test_the_sections_are_named_for_what_they_hold(self) -> None:
-        self.assertIn("The divisions", self.panel["sections"])
-        self.assertIn("The canons", self.panel["sections"])
-        self.assertNotIn("The liturgies", self.panel["sections"])
+    def test_nothing_on_the_law_page_prints_undefined_or_liturgy(self) -> None:
+        self.assertNotIn("undefined", self.law_seen["panel_text"])
+        self.assertNotIn("undefined", self.law_seen["page_text"])
+        self.assertNotIn("missal", self.law_seen["panel_text"].lower())
 
     def test_the_missal_counts_its_containers_by_their_own_name(self) -> None:
-        # The same reading, on the slice whose vocabulary is the fallback. Its
-        # containers ARE masses and it says so, so "liturgies" gives way to the
-        # word the record uses -- the one deliberate change on this slice.
         missal = spine("latin-missal")
         self.assertEqual(missal["group_key"], "masses")
         self.assertEqual(missal["group_word"], "mass")
@@ -1265,17 +1255,6 @@ class SliceVocabularyTests(unittest.TestCase):
         )
 
     def test_a_slice_declaring_the_generic_noun_has_declared_nothing(self) -> None:
-        # `unit` is the word this page uses when it has NOT been told what a
-        # thing is, so a slice that declares it has said nothing, and reading it
-        # back as a declaration would spend the page's better word on a
-        # placeholder. guidance/corpus-browser-master-plan.md section 6.7 calls
-        # this "follow-one-prayer mode" and says it should feel like tracing a
-        # lineage; "follow this unit" traces nothing a reader can name.
-        #
-        # THIS PINS A CONSEQUENCE OF A GENERATED FILE. The durable fix is for
-        # the generator to declare `prayer` for the Missal, which is somebody
-        # else's change; until then the page must not lose the word, and a
-        # future generator writing `unit` again must not take it away silently.
         missal = spine("latin-missal")
         self.assertEqual(missal["unit_word"], "unit")
         panel = json.loads(self.missal["panel"])
@@ -1286,14 +1265,7 @@ class SliceVocabularyTests(unittest.TestCase):
 
 
 class StationMagnitudeTests(unittest.TestCase):
-    """The number under a station is a number about that station.
-
-    The caption added the containers an act touched to the units it moved, so
-    a station whose own aria-label read "38 entered, 4 liturgies touched" was
-    captioned "42 changed" -- a number answering to nothing, and larger than
-    either quantity the record holds. Nothing here matches a string: every
-    caption on both slices is checked against the counts the spine carries.
-    """
+    """The number under a station is a number about that station."""
 
     UNIT_KEYS = ("units_entered", "units_gone", "units_changed", "unestablished")
 
@@ -1317,15 +1289,10 @@ class StationMagnitudeTests(unittest.TestCase):
                 self.assertNotIn("changeds", caption)
                 self.assertNotIn("differss", caption)
 
-    def test_every_caption_on_the_code_counts_only_units(self) -> None:
-        self.check("code-of-canon-law", "sacrae-disciplinae-leges-1983")
-
     def test_every_caption_on_the_missal_counts_only_units(self) -> None:
         self.check("latin-missal", "si-quid-est-1634")
 
     def test_a_caption_and_the_station_it_labels_do_not_disagree(self) -> None:
-        # si-quid-est-1634 is the station the disagreement was found on: 38
-        # units entered and 4 masses were touched, and the caption said 42.
         rows = self.captions("latin-missal", "si-quid-est-1634")
         row = rows["si-quid-est-1634"]
         self.assertEqual(row["caption"], "38 changed")
@@ -1337,13 +1304,6 @@ class StationMagnitudeTests(unittest.TestCase):
         row = rows["editio-typica-1962"]
         self.assertIn("1 mass touched", row["label"])
         self.assertNotIn("1 masses", row["label"])
-
-    def test_a_station_that_moved_nothing_says_so_in_english(self) -> None:
-        rows = self.captions("code-of-canon-law", "sacrae-disciplinae-leges-1983")
-        quiet = [row["caption"] for row in rows.values()
-                 if row["caption"].startswith("nothing")]
-        self.assertTrue(quiet)
-        self.assertEqual(set(quiet) - {"nothing changed", "nothing differs"}, set())
 
 
 

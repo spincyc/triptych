@@ -553,9 +553,30 @@
       if (!entry) return;
       const hasAny = (entry.stages && entry.stages.length) ||
         (entry.catalogue_records && entry.catalogue_records.length) ||
-        (entry.native_texts && entry.native_texts.length);
+        (entry.native_texts && entry.native_texts.length) ||
+        (entry.law_links && entry.law_links.length);
       if (!hasAny) return;
       T.clear(host);
+      const hasLaw = entry.law_links && entry.law_links.length;
+      const hasHist = (entry.stages && entry.stages.length) ||
+        (entry.catalogue_records && entry.catalogue_records.length) ||
+        (entry.native_texts && entry.native_texts.length);
+      if (hasLaw) {
+        const lawBox = T.el('section', 'source-history-links');
+        lawBox.setAttribute('aria-label', 'In The Code, Canon by Canon');
+        lawBox.appendChild(T.el('h3', 'source-history-title', 'In The Code, Canon by Canon'));
+        const lawList = T.el('ul', 'source-history-list');
+        entry.law_links.forEach(function (lk) {
+          const item = T.el('li', null);
+          const a = T.el('a', null, lk.label);
+          a.href = lk.url;
+          item.appendChild(a);
+          lawList.appendChild(item);
+        });
+        lawBox.appendChild(lawList);
+        host.appendChild(lawBox);
+      }
+      if (!hasHist) return;
       const box = T.el('section', 'source-history-links');
       box.setAttribute('aria-label', 'In the Missal Timeline');
       box.appendChild(T.el('h3', 'source-history-title', 'In the Missal Timeline'));

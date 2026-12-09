@@ -300,16 +300,24 @@ class PortedPageLogicTests(unittest.TestCase):
     def test_one_number_in_two_bodies_of_law_is_two_canons(self) -> None:
         view = bridge.call("law", "lookup", "87", "")
         self.assertEqual(view["view"], "choices")
-        self.assertEqual(sorted(choice["line"] for choice in view["choices"]), ["johanno-pauline", "pio-benedictine"])
+        lines = sorted(choice["line"] for choice in view["choices"])
+        self.assertIn("johanno-pauline", lines)
+        self.assertIn("pio-benedictine", lines)
 
-    def test_a_number_the_record_lacks_is_searched_as_text_and_says_so(self) -> None:
-        view = bridge.call("law", "lookup", "100", "")
-        self.assertIn("carries no canon numbered 100", view["fell_through"])
-        self.assertEqual([choice["citation"] for choice in view["choices"]], ["c. 1008", "c. 1009"])
+    def test_a_missing_citation_never_falls_back_to_substring_and_search_works(self) -> None:
+        view = bridge.call("law", "lookup", "9999", "")
+        self.assertEqual(view["view"], "none")
+        self.assertIn("9999", view["message"])
+        self.assertIn("2414", view["message"])
+        found = bridge.call("law", "search", "matrimonium", "johanno-pauline", "all")
+        self.assertEqual(found["view"], "search")
+        self.assertGreater(found["total_canons"], 0)
 
     def test_an_exact_canon_is_one_canon(self) -> None:
-        view = bridge.call("law", "lookup", "1008", "")
+        view = bridge.call("law", "lookup", "CIC 1983 c. 1008", "")
         self.assertEqual((view["view"], view["line"]), ("canon", "johanno-pauline"))
+        classical = bridge.call("law", "lookup", "D. 1 c. 1", "")
+        self.assertEqual((classical["view"], classical["line"]), ("canon", "ius-antiquum"))
 
     def test_the_timeline_opens_on_the_pages_window(self) -> None:
         state = bridge.call("history", "timeline", {})["state"]
@@ -1689,7 +1697,7 @@ class AdapterContextTrimTests(unittest.TestCase):
     def test_slice_exports_only_the_consumed_contract(self) -> None:
         script = (
             "const assert=require('assert'); const s=require(process.argv[1]);"
-            "assert.deepStrictEqual(Object.keys(s).sort(), ['FN','LINE','history','law','slicePage']);"
+            "assert.deepStrictEqual(Object.keys(s).sort(), ['FN','LINE','history','slicePage']);"
             "assert.deepStrictEqual(s(), {});"
         )
         done = subprocess.run(
@@ -1700,13 +1708,59 @@ class AdapterContextTrimTests(unittest.TestCase):
 
     def test_real_history_law_liturgy_and_refusal_protocol_still_work(self) -> None:
         self.assertEqual(bridge.call("history", "timeline", {})["state"]["start"], 1550)
-        self.assertEqual(bridge.call("law", "lookup", "1008", "")["view"], "canon")
+        self.assertEqual(bridge.call("law", "lookup", "CIC 1983 c. 1008", "")["view"], "canon")
         self.assertTrue(bridge.call("liturgy", "propers", "roman-1962", "advent-1",
                                     {"orations": "la"})["notice"])
         for adapter, function in (("../bridge", "view"), ("law", "constructor"),
                                   ("page-slice", "section"), ("page-slice", "TABLE")):
             with self.subTest(adapter=adapter, function=function), self.assertRaises(Refused):
                 bridge.call(adapter, function)
+
+
+class LawThemeContrastTests(unittest.TestCase):
+    """Lectern Law accent and semantic tokens meet WCAG AA (>= 4.5:1) across all themes."""
+
+    @staticmethod
+    def _rel_lum(hex_color: str) -> float:
+        h = hex_color.lstrip("#")
+        rgb = [int(h[i:i + 2], 16) / 255.0 for i in (0, 2, 4)]
+        lin = [c / 12.92 if c <= 0.03928 else ((c + 0.055) / 1.055) ** 2.4 for c in rgb]
+        return 0.2126 * lin[0] + 0.7152 * lin[1] + 0.0722 * lin[2]
+
+    @classmethod
+    def _contrast(cls, fg: str, bg: str) -> float:
+        l1, l2 = cls._rel_lum(fg), cls._rel_lum(bg)
+        return (max(l1, l2) + 0.05) / (min(l1, l2) + 0.05)
+
+    def test_law_accent_and_vellum_tokens_meet_wcag_aa(self) -> None:
+        import ast
+        import types
+
+        snapshot_tree = ast.parse((ROOT / "scripts/lectern/snapshot.py").read_text(encoding="utf-8"))
+        legends = None
+        for node in snapshot_tree.body:
+            if isinstance(node, ast.Assign) and any(isinstance(t, ast.Name) and t.id == "LEGENDS" for t in node.targets):
+                legends = ast.literal_eval(node.value)
+        self.assertIsNotNone(legends)
+        self.assertIn("law", legends)
+        self.assertEqual(len(legends["law"]), len(set(legends["law"])))
+
+        theme_src = (ROOT / "scripts/lectern/theme.py").read_text(encoding="utf-8")
+        theme_src = theme_src.replace("from textual.theme import Theme", "")
+        ns: dict = {"Theme": lambda **kw: types.SimpleNamespace(**kw)}
+        exec(compile(theme_src, "scripts/lectern/theme.py", "exec"), ns)
+        surface_accents = ns["SURFACE_ACCENTS"]
+        themes = ns["THEMES"]
+
+        dark_acc, light_acc = surface_accents["law"]
+        for theme in themes:
+            bg = theme.background
+            acc = theme.variables.get("law-color") or (dark_acc if theme.dark else light_acc)
+            self.assertGreaterEqual(self._contrast(acc, bg), 4.5, f"{theme.name} law accent {acc} on {bg}")
+            self.assertGreaterEqual(self._contrast(theme.warning, bg), 4.5, f"{theme.name} warning {theme.warning} on {bg}")
+            muted = theme.variables.get("muted")
+            if muted:
+                self.assertGreaterEqual(self._contrast(muted, bg), 4.5, f"{theme.name} muted {muted} on {bg}")
 
 if __name__ == "__main__":
     unittest.main()

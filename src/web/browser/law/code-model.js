@@ -2,57 +2,46 @@
  * The Code, canon by canon — the model
  * ===========================================================================
  *
- * Arithmetic and lookup only. It knows nothing about the DOM, and it decides
- * nothing about canon law.
+ * Arithmetic, citation parsing, structure assembly, and bilingual search.
+ * Zero DOM dependencies; shared directly by Web `/law/` and Lectern TUI.
  *
  * THE RECORD DECLARES ITS OWN VOCABULARY, AND THIS READS IT. `act-history`
  * emits one shape for two kinds of slice: a missal's units are prayers standing
- * in a Mass, a code's are canons standing in a division. The slice says which
- * it is — `vocabulary`, `group_key`, `group_word`, `unit_word` on the spine —
- * and everything below asks the record rather than assuming a Code. A page that
- * guessed would be the same defect as a page that called a title of the Code a
- * `mass`: a reference that resolves successfully and wrongly.
+ * in a Mass, a code's are canons standing in a division.
  *
- * A CANON'S NUMBER IS READ FROM THE FORMS THE GENERATOR WRITES, and from
- * nothing else. `act-history` derives a canon unit's identity from one typed
- * number, and writes it in three places whose shapes are fixed:
- *
- *     name  "can. 1012 §1"      the citation, as a lawyer says it
- *     slot  "can-0012-01"       zero-padded, so a listing sorts as the Code reads
- *     unit  "cic17-c-1012-1"    the id, unpadded, because ids are read by people
- *
- * Those three are matched exactly. Anything else is NOT a canon as far as this
- * page is concerned, and is findable by its words rather than by a number.
- * There is deliberately no "last run of digits" fallback: it would read
- * `cic17-c-1012-1` as canon 1, which is a citation to the wrong law, and a
- * wrong citation is worse than no citation.
- *
- * PARAGRAPHS ARE BASE UNITS, SO A CANON IS A GROUP OF THEM. `c. 1095 §2` is one
- * row in the record; `c. 1095` is the three rows that share a number and a
- * division. Assembling them is grouping the record's own rows and is not a
- * claim about the law; nothing here invents a paragraph that has no row.
- *
- * IT DERIVES NO CHANGE, AND NO CORRESPONDENCE. What an act did to a canon is
- * `act-history structure`'s answer, written into the fragments. Whether a canon
- * of one Code answers to a canon of another is a scholarly claim carried with
- * its source, or it is nothing.
+ * STRICT CITATION LOOKUP: a parsed citation resolves ONLY by exact identity
+ * (or exact numeric range) within the specified Code(s). Never falls back to
+ * substring matching on parsed citations — a wrong citation is worse than no
+ * citation.
  * ======================================================================== */
 
-window.TriptychCode = (function () {
+(function (root, factory) {
+  'use strict';
+  const api = factory(root);
+  if (typeof module === 'object' && module.exports) {
+    module.exports = api;
+  }
+  if (root) {
+    root.TriptychCode = api;
+  }
+}(typeof window !== 'undefined' ? window : globalThis, function (root) {
   'use strict';
 
-  /* Two kinds of station — `promulgated` against `printed` — is a statement
-   * about evidence, is read and never inferred, and the rule lives in the
-   * shared machinery because more than one page reads it. */
-  const KIND = window.Triptych.stationKind;
+  const DEFAULT_KIND = {
+    PROMULGATED: 'promulgated',
+    PRINTED: 'printed',
+    UNSTATED: 'unstated',
+    stated: function (rows) {
+      return (rows || []).some(function (row) { return Boolean(row && row.station_kind); });
+    },
+    of: function (row, stated) {
+      return (row && row.station_kind) || (stated ? 'unstated' : 'promulgated');
+    }
+  };
+  const KIND = (root && root.Triptych && root.Triptych.stationKind) || DEFAULT_KIND;
 
   /* ------------------------------------------------------------------------
-   * What this slice calls things
-   *
-   * Read from the spine, with the missal's words as the fallback because that
-   * is what a slice written before the vocabulary existed holds. Both names are
-   * accepted everywhere a container is looked for, so a page never has to know
-   * which kind of slice it was handed.
+   * Vocabulary
    * --------------------------------------------------------------------- */
 
   const DEFAULT_VOCABULARY = {
@@ -78,7 +67,6 @@ window.TriptychCode = (function () {
     return vocabulary;
   }
 
-  /** The containers a fragment carries, under whichever key it keeps them. */
   function groupsIn(payload) {
     if (!payload) return [];
     const stated = payload[vocabulary.group_key];
@@ -88,7 +76,6 @@ window.TriptychCode = (function () {
     return [];
   }
 
-  /** The container one row stands in, under whichever key it keeps it. */
   function groupOf(row) {
     if (!row) return '';
     const stated = row[vocabulary.group_word];
@@ -97,44 +84,220 @@ window.TriptychCode = (function () {
   }
 
   /* ------------------------------------------------------------------------
-   * A citation is how this material is referenced
-   *
-   * A canon lawyer arrives with `c. 1095 §2`, `can. 1095, § 2`, `1095.2` or
-   * plain `1095`. All of them mean the same place. What comes back is the
-   * number and, where one was given, the paragraph — never a canon, because
-   * whether that canon exists is the record's answer and not this function's.
+   * Code canon bounds & aliases
    * --------------------------------------------------------------------- */
 
-  const TYPED = new RegExp(
-    '^\\s*(?:canons|canon|cann|can|cc|c)?\\.?\\s*' +      // c. / can. / canon, or nothing
-    '(\\d{1,4})' +                                        // the number
-    '(?:\\s*,?\\s*(?:§+|par\\.|n\\.|\\.)\\s*(\\d{1,2}))?' +  // § 2 / , § 2 / .2 / par. 2
-    '\\s*$',
+  const CODE_BOUNDS = {
+    'pio-benedictine': { code: 'cic17', label: '1917 Code (CIC)', min: 1, max: 2414 },
+    'johanno-pauline': { code: 'cic83', label: '1983 Code (CIC)', min: 1, max: 1752 },
+    orientale: { code: 'cceo', label: '1990 Eastern Code (CCEO)', min: 1, max: 1546 },
+    'ius-antiquum': { code: 'corpus-iuris', label: 'Corpus Iuris Canonici', min: null, max: null }
+  };
+
+  const CODE_PREFIX_MAP = {
+    cic83: { line: 'johanno-pauline', code: 'cic83' },
+    'cic/83': { line: 'johanno-pauline', code: 'cic83' },
+    'cic-83': { line: 'johanno-pauline', code: 'cic83' },
+    'cic 1983': { line: 'johanno-pauline', code: 'cic83' },
+    'cic/1983': { line: 'johanno-pauline', code: 'cic83' },
+    '1983 cic': { line: 'johanno-pauline', code: 'cic83' },
+    '1983': { line: 'johanno-pauline', code: 'cic83' },
+    cic: { line: 'johanno-pauline', code: 'cic83' },
+    cic17: { line: 'pio-benedictine', code: 'cic17' },
+    'cic/17': { line: 'pio-benedictine', code: 'cic17' },
+    'cic-17': { line: 'pio-benedictine', code: 'cic17' },
+    'cic 1917': { line: 'pio-benedictine', code: 'cic17' },
+    'cic/1917': { line: 'pio-benedictine', code: 'cic17' },
+    '1917 cic': { line: 'pio-benedictine', code: 'cic17' },
+    '1917': { line: 'pio-benedictine', code: 'cic17' },
+    cceo: { line: 'orientale', code: 'cceo' },
+    'cceo 1990': { line: 'orientale', code: 'cceo' },
+    'cceo/90': { line: 'orientale', code: 'cceo' },
+    '1990 cceo': { line: 'orientale', code: 'cceo' },
+    '1990': { line: 'orientale', code: 'cceo' }
+  };
+
+  function stripLeadingZeros(numStr) {
+    if (numStr === null || numStr === undefined || numStr === '') return null;
+    const n = Number(numStr);
+    return Number.isFinite(n) ? String(n) : String(numStr);
+  }
+
+  /* ------------------------------------------------------------------------
+   * Multi-grammar strict citation parser
+   *
+   * Handles:
+   *  - Modern Codes: `1095`, `c. 1095`, `can. 1095 §2`, `1095.2`, `1095 par. 2`,
+   *    `1095 §1, 2°`, `c. 2319 §1 n. 1`, `cc. 1671-1691`,
+   *    `CIC 1983 c. 1095`, `CIC 1917 c. 1081 §1`, `CCEO c. 1`, `c. 1095 CIC`
+   *  - Classical Corpus Iuris Canonici:
+   *    `D. 1 c. 1`, `Dist. 1 c. 1`, `C. 27 q. 2 c. 1`,
+   *    `De pen. D. 1 c. 1`, `De cons. D. 2 c. 1`,
+   *    `X 1.2.1`, `VI 5.12.3`, `Clem. 1.1.1`,
+   *    `Extrav. Ioann. XXII 14.3`, `Extrav. comm. 1.8.1`
+   * --------------------------------------------------------------------- */
+
+  const DECRETUM_DIST = /^(?:(?:decretum\s+)?(?:d(?:ist)?\.?))\s*(\d{1,3})\s*,?\s*c\.?\s*(\d{1,3})$/i;
+  const DECRETUM_CAUSA = /^(?:(?:decretum\s+)?)c\.?\s*(\d{1,2})\s*,?\s*q\.?\s*(\d{1,2})\s*,?\s*c\.?\s*(\d{1,3})$/i;
+  const DECRETUM_DEPEN = /^de\s+p(?:o)?en\.?\s*(?:d(?:ist)?\.?)\s*(\d{1,2})\s*,?\s*c\.?\s*(\d{1,3})$/i;
+  const DECRETUM_DECONS = /^de\s+cons\.?\s*(?:d(?:ist)?\.?)\s*(\d{1,2})\s*,?\s*c\.?\s*(\d{1,3})$/i;
+  const DECRETALES_3 = /^(X|VI|Clem\.?|Extrav\.?\s*comm\.?)\s+(\d{1,2})\s*\.\s*(\d{1,2})\s*\.\s*(\d{1,3})$/i;
+  const EXTRAV_J22 = /^Extrav\.?\s*(?:Ioann\.?|Ioh\.?|Joann\.?)\s*XXII\s+(\d{1,2})\s*\.\s*(\d{1,3})$/i;
+
+  const CODE_TOKEN = '(?:1983\\s+cic|1917\\s+cic|1990\\s+cceo|cic\\s*(?:1983|1917|83|17)|cic[/-](?:1983|1917|83|17)|cceo\\s*(?:1990|/90)?|cic|1983|1917|1990)';
+  const MODERN_PREFIXED = new RegExp(
+    '^(' + CODE_TOKEN + ')\\s*,?\\s+(?:canons|canon|cann|can|cc|c)\\.?\\s*(.+)$',
+    'i'
+  );
+  const MODERN_CODE_NUM = new RegExp(
+    '^(' + CODE_TOKEN + ')\\s+(\\d{1,4}(?:.*)$)',
+    'i'
+  );
+  const MODERN_SUFFIXED = new RegExp(
+    '^(.+?)\\s*,?\\s+(' + CODE_TOKEN + ')$',
     'i'
   );
 
-  function parseCitation(text) {
-    const found = TYPED.exec(String(text || ''));
-    if (!found) return null;
-    return { canon: found[1], paragraph: found[2] || null };
+  const MODERN_CORE = new RegExp(
+    '^(?:canons|canon|cann|can|cc|c)?\\.?\\s*' +
+    '(\\d{1,4})' +
+    '(?:\\s*[–—-]\\s*(\\d{1,4}))?' +
+    '(?:\\s*,?\\s*(?:§+|para?\\.?|sect\\.?|\\.)\\s*(\\d{1,2}))?' +
+    '(?:\\s*,?\\s*(?:(?:n\\.|no\\.|nn\\.)\\s*(\\d{1,2})|(\\d{1,2})\\s*[°º]))?' +
+    '$',
+    'i'
+  );
+
+  function normalizeCodeSpec(rawToken) {
+    const key = String(rawToken || '').trim().toLowerCase().replace(/\s+/g, ' ');
+    return CODE_PREFIX_MAP[key] || null;
   }
 
-  /* The three forms the generator writes, matched whole. Order is by how
-   * directly each states the number, not by how likely it is to be there. */
-  const FROM_NAME = /^\s*cann?\.\s*(\d{1,4})(?:\s*§\s*(\d{1,3}))?\s*$/i;
-  const FROM_SLOT = /^can-0*(\d{1,4})(?:-0*(\d{1,3}))?$/;
-  const FROM_ID = /-c-(\d{1,4})(?:-(\d{1,3}))?$/;
+  function parseCitation(text) {
+    let raw = String(text || '').trim();
+    if (!raw) return null;
+    // Strip wrapping parentheses and trailing sentence punctuation (preserving °/º)
+    raw = raw.replace(/^\(\s*/, '').replace(/\s*\)$/, '').replace(/[.;:,\s]+$/, '').trim();
+    if (!raw) return null;
 
-  /** The canon and paragraph a row stands at, or nulls where it is not a canon. */
+    // 1) Classical Corpus Iuris Canonici grammars
+    let m = DECRETUM_DEPEN.exec(raw);
+    if (m) {
+      return {
+        grammar: 'decretum-depen', line: 'ius-antiquum', code: 'decretum',
+        dist: stripLeadingZeros(m[1]), canon: stripLeadingZeros(m[2]), paragraph: null
+      };
+    }
+    m = DECRETUM_DECONS.exec(raw);
+    if (m) {
+      return {
+        grammar: 'decretum-decons', line: 'ius-antiquum', code: 'decretum',
+        dist: stripLeadingZeros(m[1]), canon: stripLeadingZeros(m[2]), paragraph: null
+      };
+    }
+    m = DECRETUM_CAUSA.exec(raw);
+    if (m) {
+      return {
+        grammar: 'decretum-causa', line: 'ius-antiquum', code: 'decretum',
+        causa: stripLeadingZeros(m[1]), quaestio: stripLeadingZeros(m[2]),
+        canon: stripLeadingZeros(m[3]), paragraph: null
+      };
+    }
+    m = DECRETUM_DIST.exec(raw);
+    if (m) {
+      return {
+        grammar: 'decretum-dist', line: 'ius-antiquum', code: 'decretum',
+        dist: stripLeadingZeros(m[1]), canon: stripLeadingZeros(m[2]), paragraph: null
+      };
+    }
+    m = EXTRAV_J22.exec(raw);
+    if (m) {
+      return {
+        grammar: 'decretales', line: 'ius-antiquum', code: 'extrav-ioann-xxii',
+        title: stripLeadingZeros(m[1]), chapter: stripLeadingZeros(m[2]),
+        canon: stripLeadingZeros(m[2]), paragraph: null
+      };
+    }
+    m = DECRETALES_3.exec(raw);
+    if (m) {
+      const colRaw = m[1].toLowerCase().replace(/[^a-z]/g, '');
+      const colCode = colRaw === 'x' ? 'extra'
+        : colRaw === 'vi' ? 'sextus'
+          : colRaw === 'clem' ? 'clementinae'
+            : 'extrav-comm';
+      return {
+        grammar: 'decretales', line: 'ius-antiquum', code: colCode,
+        book: stripLeadingZeros(m[2]), title: stripLeadingZeros(m[3]),
+        chapter: stripLeadingZeros(m[4]), canon: stripLeadingZeros(m[4]), paragraph: null
+      };
+    }
+
+    // 2) Modern Code citations (with optional Code prefix or suffix)
+    let codeSpec = null;
+    let core = raw;
+    m = MODERN_PREFIXED.exec(raw);
+    if (m) {
+      codeSpec = normalizeCodeSpec(m[1]);
+      core = 'c. ' + m[2].trim();
+    } else {
+      m = MODERN_CODE_NUM.exec(raw);
+      if (m && !/^\d{4}$/.test(m[1].trim())) {
+        codeSpec = normalizeCodeSpec(m[1]);
+        core = m[2].trim();
+      } else {
+        m = MODERN_SUFFIXED.exec(raw);
+        if (m) {
+          const maybeSpec = normalizeCodeSpec(m[2]);
+          // Only treat trailing 1917/1983/1990 as code when core starts with canon keyword
+          const isBareYear = /^(?:1917|1983|1990)$/.test(m[2].trim());
+          if (maybeSpec && (!isBareYear || /^(?:canons|canon|cann|can|cc|c)\.?\s*\d/i.test(m[1]))) {
+            codeSpec = maybeSpec;
+            core = m[1].trim();
+          }
+        }
+      }
+    }
+
+    const found = MODERN_CORE.exec(core);
+    if (!found) return null;
+
+    const canon = stripLeadingZeros(found[1]);
+    const endCanon = found[2] ? stripLeadingZeros(found[2]) : null;
+    const paragraph = found[3] ? stripLeadingZeros(found[3]) : null;
+    const itemRaw = found[4] || found[5] || null;
+    const item = itemRaw ? stripLeadingZeros(itemRaw) : null;
+
+    // Reject zero canon number (`c. 0`)
+    if (canon === '0') return null;
+
+    const result = { canon: canon, paragraph: paragraph };
+    if (endCanon) result.endCanon = endCanon;
+    if (item) result.item = item;
+    if (codeSpec) {
+      result.line = codeSpec.line;
+      result.code = codeSpec.code;
+    }
+    return result;
+  }
+
+  /* The three forms the generator writes, matched whole. */
+  const FROM_NAME = /^\s*cann?\.\s*(\d{1,4})(?:\s*§\s*(\d{1,3}))?(?:\s*,?\s*(\d{1,2})[°º])?\s*$/i;
+  const FROM_SLOT = /^can-0*(\d{1,4})(?:-0*(\d{1,3}))?(?:-i0*(\d{1,2}))?$/;
+  const FROM_ID = /-c-(\d{1,4})(?:-(\d{1,3}))?(?:-i(\d{1,2}))?$/;
+
   function numberOf(row) {
     if (!row) return { canon: null, paragraph: null };
     if (row.canon !== undefined && row.canon !== null && row.canon !== '') {
       const paragraph = row.paragraph;
-      return {
+      const out = {
         canon: String(row.canon),
         paragraph: paragraph === undefined || paragraph === null || paragraph === ''
           ? null : String(paragraph)
       };
+      if (row.item !== undefined && row.item !== null && row.item !== '') {
+        out.item = String(row.item);
+      }
+      return out;
     }
     const tries = [
       [FROM_NAME, row.name],
@@ -144,16 +307,21 @@ window.TriptychCode = (function () {
     for (let index = 0; index < tries.length; index += 1) {
       const found = tries[index][0].exec(String(tries[index][1] || ''));
       if (found) {
-        return {
+        const out = {
           canon: String(Number(found[1])),
           paragraph: found[2] === undefined ? null : String(Number(found[2]))
         };
+        if (found[3] !== undefined) out.item = String(Number(found[3]));
+        return out;
       }
     }
     return { canon: null, paragraph: null };
   }
 
   function canonOf(row) {
+    if (row && row.grammar && row.grammar !== 'modern-code') {
+      return String(row.citation_label || row.name || row.unit || '');
+    }
     return numberOf(row).canon || '';
   }
 
@@ -161,26 +329,34 @@ window.TriptychCode = (function () {
     return numberOf(row).paragraph;
   }
 
-  /** How one row is cited. The record's own form wins; `c. n §p` is composed
-   *  only where the record writes none. */
+  function itemOf(row) {
+    return numberOf(row).item || null;
+  }
+
   function citationOf(row) {
     if (!row) return '';
+    if (row.citation_label) return String(row.citation_label);
     if (row.name) return String(row.name);
     const at = numberOf(row);
-    if (at.canon) return 'c. ' + at.canon + (at.paragraph ? ' §' + at.paragraph : '');
+    if (at.canon) {
+      let s = 'c. ' + at.canon;
+      if (at.paragraph) s += ' §' + at.paragraph;
+      if (at.item) s += (at.paragraph ? ', ' : ' ') + at.item + '°';
+      return s;
+    }
     return String(row.slot || row.unit || '');
   }
 
-  /** How a whole canon is cited, paragraphs left off. */
   function canonCitation(canon) {
-    return canon ? 'c. ' + canon : '';
+    if (!canon) return '';
+    return /^\d+$/.test(String(canon)) ? 'c. ' + canon : String(canon);
   }
 
   function orderOf(row) {
     if (row && typeof row.order === 'number') return row.order;
     const at = numberOf(row);
     if (!at.canon) return Number.MAX_SAFE_INTEGER;
-    return Number(at.canon) * 100 + Number(at.paragraph || 0);
+    return Number(at.canon) * 10000 + Number(at.paragraph || 0) * 100 + Number(at.item || 0);
   }
 
   function byOrder(a, b) {
@@ -191,13 +367,7 @@ window.TriptychCode = (function () {
   }
 
   /* ------------------------------------------------------------------------
-   * A canon is the rows that share its number within one division
-   *
-   * The division, not the whole record: two Codes number independently, so
-   * c. 1012 of one and c. 1012 of the other are different canons and must never
-   * fall into one group. Which body of law each belongs to is the record's to
-   * say — `line` on the row where the record carries it, and the division
-   * otherwise.
+   * Grouping rows into canons
    * --------------------------------------------------------------------- */
 
   function canonKey(row) {
@@ -222,12 +392,14 @@ window.TriptychCode = (function () {
           canon: canon,
           line: row.line || '',
           group: groupOf(row),
+          grammar: row.grammar || 'modern-code',
           rows: []
         });
       }
       found.get(key).rows.push(row);
     });
     const byCanon = new Map();
+    const byClassicalKey = new Map();
     found.forEach(function (entry) {
       entry.rows.sort(byOrder);
       let bucket = byCanon.get(entry.canon);
@@ -236,74 +408,359 @@ window.TriptychCode = (function () {
         byCanon.set(entry.canon, bucket);
       }
       bucket.push(entry);
+      if (entry.grammar && entry.grammar !== 'modern-code') {
+        const normKey = normalizeSearchText(entry.canon);
+        if (normKey) {
+          let cb = byClassicalKey.get(normKey);
+          if (!cb) {
+            cb = [];
+            byClassicalKey.set(normKey, cb);
+          }
+          cb.push(entry);
+        }
+      }
+    });
+    const list = Array.from(found.values()).sort(function (a, b) {
+      if (a.line !== b.line) return String(a.line).localeCompare(String(b.line));
+      return byOrder(a.rows[0], b.rows[0]);
     });
     const indexed = {
       length: Array.isArray(rows) ? rows.length : 0,
-      list: Array.from(found.values()),
-      byCanon: byCanon
+      list: list,
+      byCanon: byCanon,
+      byClassicalKey: byClassicalKey
     };
     if (Array.isArray(rows)) canonIndexCache.set(rows, indexed);
     return indexed;
   }
 
-  /** Group index rows into canons, each with its paragraph rows in order. */
   function canons(rows) {
     return canonIndex(rows).list.slice();
   }
 
-  /**
-   * The canons a citation names.
-   *
-   * Exact, never nearest. A citation that matches nothing is a citation this
-   * record does not carry, and saying so is the answer; offering a neighbouring
-   * canon instead would put a reader on the wrong law. A citation that names a
-   * paragraph MARKS that paragraph and drops none of the others: a canon is
-   * read whole even when §2 is the one being argued about.
-   */
+  function classicalCitationKey(cited) {
+    if (!cited || !cited.grammar) return '';
+    if (cited.grammar === 'decretum-dist') return normalizeSearchText('D. ' + cited.dist + ' c. ' + cited.canon);
+    if (cited.grammar === 'decretum-causa') return normalizeSearchText('C. ' + cited.causa + ' q. ' + cited.quaestio + ' c. ' + cited.canon);
+    if (cited.grammar === 'decretum-depen') return normalizeSearchText('De pen. D. ' + cited.dist + ' c. ' + cited.canon);
+    if (cited.grammar === 'decretum-decons') return normalizeSearchText('De cons. D. ' + cited.dist + ' c. ' + cited.canon);
+    if (cited.grammar === 'decretales') {
+      const prefix = cited.code === 'extra' ? 'X'
+        : cited.code === 'sextus' ? 'VI'
+          : cited.code === 'clementinae' ? 'Clem.'
+            : cited.code === 'extrav-ioann-xxii' ? 'Extrav. Ioann. XXII'
+              : 'Extrav. comm.';
+      if (cited.code === 'extrav-ioann-xxii') {
+        return normalizeSearchText(prefix + ' ' + cited.title + '.' + cited.chapter);
+      }
+      return normalizeSearchText(prefix + ' ' + cited.book + '.' + cited.title + '.' + cited.chapter);
+    }
+    return '';
+  }
+
   function find(rows, cited) {
     if (!cited) return [];
-    const matched = canonIndex(rows).byCanon.get(cited.canon) || [];
+    const idx = canonIndex(rows);
+
+    if (cited.grammar && cited.grammar !== 'modern-code') {
+      const key = classicalCitationKey(cited);
+      return (idx.byClassicalKey.get(key) || []).slice();
+    }
+
+    let matched = [];
+    if (cited.endCanon) {
+      const start = Number(cited.canon);
+      const end = Number(cited.endCanon);
+      const lo = Math.min(start, end);
+      const hi = Math.max(start, end);
+      const cap = Math.min(hi, lo + 250);
+      for (let num = lo; num <= cap; num += 1) {
+        const bucket = idx.byCanon.get(String(num)) || [];
+        for (let i = 0; i < bucket.length; i += 1) {
+          matched.push(bucket[i]);
+        }
+      }
+    } else {
+      matched = (idx.byCanon.get(cited.canon) || []).slice();
+    }
+
+    if (cited.line) {
+      matched = matched.filter(function (entry) { return entry.line === cited.line; });
+    }
+
     return matched.map(function (entry) {
-      return cited.paragraph
-        ? Object.assign({}, entry, { asked: cited.paragraph })
-        : entry;
+      if (!cited.paragraph && !cited.item) return entry;
+      const out = Object.assign({}, entry);
+      if (cited.paragraph) out.asked = cited.paragraph;
+      if (cited.item) out.asked_item = cited.item;
+      const hasParagraph = !cited.paragraph || entry.rows.some(function (row) {
+        if (paragraphOf(row) === cited.paragraph) return true;
+        if (Array.isArray(row.paragraphs) && row.paragraphs.indexOf(Number(cited.paragraph)) !== -1) {
+          return true;
+        }
+        return false;
+      });
+      const hasItem = !cited.item || entry.rows.some(function (row) {
+        if (itemOf(row) === cited.item) return true;
+        if (!paragraphOf(row) && Array.isArray(row.paragraphs)) {
+          // Whole-canon row; do not falsely assert missing item without full text check
+          return false;
+        }
+        return false;
+      });
+      if (!hasParagraph || !hasItem) out.asked_missing = true;
+      return out;
     });
   }
 
-  /** Free-text search, for the reader who is not citing but looking. */
-  function matches(row, query) {
-    const needle = String(query || '').trim().toLowerCase();
-    if (!needle) return true;
-    return [row.unit, row.slot, row.name, groupOf(row), row.line]
-      .join(' ').toLowerCase().indexOf(needle) !== -1;
+  /** Explain why a parsed citation returned no rows (out of bounds vs not yet carried). */
+  function explainMissingCitation(cited, activeLine) {
+    if (!cited) return '';
+    const lineId = cited.line || activeLine || '';
+    if (cited.grammar && cited.grammar !== 'modern-code') {
+      return 'That classical Corpus Iuris Canonici citation is not carried in the loaded catalog.';
+    }
+    const num = Number(cited.canon);
+    if (lineId && CODE_BOUNDS[lineId] && CODE_BOUNDS[lineId].max) {
+      const b = CODE_BOUNDS[lineId];
+      if (num < b.min || num > b.max) {
+        return 'Canon ' + num + ' does not exist in the ' + b.label + ' (canons ' + b.min + '–' + b.max + ').';
+      }
+      return 'Canon ' + num + ' falls within the ' + b.label + ' (canons ' + b.min + '–' + b.max + '), but is not carried in this slice.';
+    }
+    if (num > 2414) {
+      return 'Canon ' + num + ' exceeds the highest canon number in any modern Code (1917 CIC: 1–2414; 1983 CIC: 1–1752; 1990 CCEO: 1–1546).';
+    }
+    return 'Canon ' + num + ' is not carried in the selected body of law.';
   }
 
   /* ------------------------------------------------------------------------
-   * The Code's own structure, as navigation
-   *
-   * Built from what each row states about where it stands and from nothing
-   * else. Where the record states a chain of ancestors — Book, Part, Title,
-   * Chapter — the tree is that deep. Where it names one container, the tree is
-   * one level deep, and that flatness is the honest picture of a record that
-   * names no hierarchy. An identifier is never split to guess a hierarchy: that
-   * would be this page modelling the Code, which is the one thing it must not
-   * do.
+   * Bilingual Latin + English normalized text search
    * --------------------------------------------------------------------- */
 
-  /** Titles for containers, wherever the record has told us any. */
+  function normalizeSearchText(text) {
+    if (!text) return '';
+    let s = String(text);
+    if (typeof s.normalize === 'function') {
+      s = s.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    }
+    return s
+      .toLowerCase()
+      .replace(/æ/g, 'ae')
+      .replace(/œ/g, 'oe')
+      .replace(/[^a-z0-9§°]+/g, ' ')
+      .trim();
+  }
+
+  function makeSnippet(raw, terms, maxLen) {
+    const clean = String(raw || '').replace(/\s+/g, ' ').trim();
+    if (!clean) return '';
+    const cap = maxLen || 160;
+    if (clean.length <= cap) return clean;
+    const lower = normalizeSearchText(clean);
+    let pos = -1;
+    for (let i = 0; i < terms.length; i += 1) {
+      const at = lower.indexOf(terms[i]);
+      if (at !== -1 && (pos === -1 || at < pos)) pos = at;
+    }
+    const start = pos > 40 ? Math.max(0, pos - 40) : 0;
+    const slice = clean.slice(start, start + cap).trim();
+    return (start > 0 ? '…' : '') + slice + (start + cap < clean.length ? '…' : '');
+  }
+
+  /**
+   * Search bilingual law shards, acts, and divisions.
+   * Returns { canons: [...], acts: [...], divisions: [...] } ranked by relevance.
+   */
+  function searchLaw(query, options) {
+    const opts = options || {};
+    const normQuery = normalizeSearchText(query);
+    if (!normQuery) return { canons: [], acts: [], divisions: [] };
+    const terms = normQuery.split(' ').filter(Boolean);
+    const lineFilter = opts.line || '';
+    const langFilter = opts.lang || 'all'; // 'all' | 'la' | 'en'
+    const limit = opts.limit || 60;
+
+    function matchesAll(haystack) {
+      for (let i = 0; i < terms.length; i += 1) {
+        if (haystack.indexOf(terms[i]) === -1) return false;
+      }
+      return true;
+    }
+
+    const canonHits = [];
+    const shards = opts.shards || [];
+    for (let s = 0; s < shards.length; s += 1) {
+      const shard = shards[s];
+      if (!shard || !Array.isArray(shard.units)) continue;
+      if (lineFilter && shard.line !== lineFilter) continue;
+      for (let i = 0; i < shard.units.length; i += 1) {
+        const entry = shard.units[i];
+        const la = langFilter === 'en' ? '' : (entry.la || '');
+        const en = langFilter === 'la' ? '' : (entry.en || '');
+        const rub = entry.r || '';
+        const inter = entry.i || '';
+        const sn = entry.sn || '';
+        const normName = normalizeSearchText(entry.n || entry.u);
+        const normLa = normalizeSearchText(la);
+        const normEn = normalizeSearchText(en);
+        const normRub = normalizeSearchText(rub);
+        const normInter = normalizeSearchText(inter);
+        const normSn = normalizeSearchText(sn);
+        const combined = [normName, normLa, normEn, normRub, normInter, normSn].join(' ');
+        if (!matchesAll(combined)) continue;
+
+        let score = 0;
+        let matchedIn = [];
+        let snippet = '';
+        if (normName.indexOf(normQuery) !== -1) { score += 50; matchedIn.push('citation'); }
+        if (normLa && matchesAll(normLa)) {
+          score += normLa.indexOf(normQuery) !== -1 ? 40 : 25;
+          matchedIn.push('Latin text');
+          if (!snippet) snippet = makeSnippet(la, terms);
+        }
+        if (normEn && matchesAll(normEn)) {
+          score += normEn.indexOf(normQuery) !== -1 ? 35 : 22;
+          matchedIn.push('English working translation');
+          if (!snippet) snippet = makeSnippet(en, terms);
+        }
+        if (normInter && matchesAll(normInter)) {
+          score += 20;
+          matchedIn.push('authentic interpretation');
+          if (!snippet) snippet = makeSnippet(inter, terms);
+        }
+        if (normSn && matchesAll(normSn)) {
+          score += 18;
+          matchedIn.push('note');
+          if (!snippet) snippet = makeSnippet(sn, terms);
+        }
+        if (normRub && matchesAll(normRub)) {
+          score += 12;
+          matchedIn.push('division rubric');
+          if (!snippet) snippet = makeSnippet(rub, terms);
+        }
+        if (!matchedIn.length) {
+          score += 10;
+          matchedIn.push('combined fields');
+          snippet = makeSnippet(la || en || inter || rub, terms);
+        }
+        canonHits.push({
+          unit: entry.u,
+          name: entry.n,
+          line: shard.line,
+          division: entry.d,
+          order: entry.o || 0,
+          standing: Boolean(entry.s),
+          score: score,
+          matchedIn: matchedIn,
+          snippet: snippet,
+          translationStatus: entry.ts || ''
+        });
+      }
+    }
+    canonHits.sort(function (a, b) {
+      if (b.score !== a.score) return b.score - a.score;
+      if (a.line !== b.line) return a.line.localeCompare(b.line);
+      return (a.order || 0) - (b.order || 0);
+    });
+
+    const actHits = [];
+    const stations = opts.stations || [];
+    for (let i = 0; i < stations.length; i += 1) {
+      const st = stations[i];
+      if (lineFilter && st.line !== lineFilter) continue;
+      const hay = normalizeSearchText([
+        st.id, st.title, st.instrument, st.authority, st.date, st.effective_date,
+        st.kind, st.act_class, st.citation, st.effect
+      ].filter(Boolean).join(' '));
+      if (!matchesAll(hay)) continue;
+      let score = 15;
+      if (normalizeSearchText(st.title || '').indexOf(normQuery) !== -1) score += 30;
+      if (normalizeSearchText(st.instrument || '').indexOf(normQuery) !== -1) score += 25;
+      if (normalizeSearchText(st.authority || '').indexOf(normQuery) !== -1) score += 20;
+      actHits.push({
+        id: st.id,
+        title: st.title,
+        date: st.date,
+        effective_date: st.effective_date || '',
+        line: st.line,
+        authority: st.authority || '',
+        act_class: st.act_class || '',
+        score: score,
+        snippet: makeSnippet(st.effect || st.citation || st.instrument || '', terms)
+      });
+    }
+    actHits.sort(function (a, b) {
+      if (b.score !== a.score) return b.score - a.score;
+      return String(b.date || '').localeCompare(String(a.date || ''));
+    });
+
+    const divisionHits = [];
+    const divisions = opts.divisions || [];
+    for (let i = 0; i < divisions.length; i += 1) {
+      const dv = divisions[i];
+      const dvId = groupOf(dv) || dv.id || '';
+      const hay = normalizeSearchText([dvId, dv.designation, dv.title, dv.latin_title, dv.note].filter(Boolean).join(' '));
+      if (!matchesAll(hay)) continue;
+      divisionHits.push({
+        id: dvId,
+        designation: dv.designation || '',
+        title: dv.title || '',
+        latin_title: dv.latin_title || '',
+        note: dv.note || ''
+      });
+    }
+
+    return {
+      canons: canonHits.slice(0, limit),
+      totalCanons: canonHits.length,
+      acts: actHits.slice(0, 30),
+      totalActs: actHits.length,
+      divisions: divisionHits.slice(0, 30),
+      totalDivisions: divisionHits.length
+    };
+  }
+
+  function matches(row, query) {
+    const needle = normalizeSearchText(query);
+    if (!needle) return true;
+    const hay = normalizeSearchText([
+      row.unit, row.slot, row.name, row.citation_label, groupOf(row), row.line,
+      (row.divisions || []).map(function (d) { return [d.designation, d.title, d.latin_title].join(' '); }).join(' ')
+    ].join(' '));
+    return hay.indexOf(needle) !== -1;
+  }
+
+  /* ------------------------------------------------------------------------
+   * Structure tree (single unplaced node + preserved canonical division order)
+   * --------------------------------------------------------------------- */
+
   const titles = new Map();
+  const latinTitles = new Map();
+  const groupOrder = new Map();
+  const groupParent = new Map();
+  const groupDesignation = new Map();
 
   function learnGroups(payload) {
-    groupsIn(payload).forEach(function (group) {
+    groupsIn(payload).forEach(function (group, idx) {
       const id = groupOf(group) || group.id;
       if (!id) return;
+      const key = String(id);
       const label = group.title || group.designation || '';
-      if (label) titles.set(String(id), label);
+      if (label) titles.set(key, label);
+      if (group.latin_title) latinTitles.set(key, String(group.latin_title));
+      if (group.designation) groupDesignation.set(key, String(group.designation));
+      if (group.within) groupParent.set(key, String(group.within));
+      groupOrder.set(key, typeof group.order === 'number' ? group.order : idx);
     });
   }
 
   function groupLabel(id) {
     return titles.get(String(id)) || String(id || '');
+  }
+
+  function groupLatinTitle(id) {
+    return latinTitles.get(String(id)) || '';
   }
 
   function chainOf(row) {
@@ -314,27 +771,47 @@ window.TriptychCode = (function () {
         return {
           kind: step.kind || step.designation || '',
           id: String(id),
-          label: step.label || step.title || groupLabel(id)
+          label: step.label || step.title || groupLabel(id),
+          latin_title: step.latin_title || groupLatinTitle(id)
         };
       });
     }
     const only = groupOf(row);
     if (!only) return [];
-    return [{ kind: '', id: only, label: groupLabel(only) }];
+    const chain = [];
+    const seen = new Set();
+    let cur = only;
+    while (cur && !seen.has(cur)) {
+      seen.add(cur);
+      chain.push({
+        kind: groupDesignation.get(cur) || '',
+        id: cur,
+        label: groupLabel(cur),
+        latin_title: groupLatinTitle(cur)
+      });
+      cur = groupParent.get(cur) || '';
+    }
+    chain.reverse();
+    return chain;
   }
 
   function tree(rows) {
     const roots = [];
     const at = new Map();
+    let unplacedNode = null;
 
     canons(rows).sort(function (a, b) { return byOrder(a.rows[0], b.rows[0]); })
       .forEach(function (entry) {
         const chain = chainOf(entry.rows[0]);
         if (!chain.length) {
-          roots.push({
-            id: 'unplaced', key: 'unplaced', kind: '', label: '',
-            children: [], canons: [entry], unplaced: true
-          });
+          if (!unplacedNode) {
+            unplacedNode = {
+              id: 'unplaced', key: 'unplaced', kind: '', label: 'Unplaced canons',
+              latin_title: '', children: [], canons: [], unplaced: true
+            };
+            roots.push(unplacedNode);
+          }
+          unplacedNode.canons.push(entry);
           return;
         }
         let siblings = roots;
@@ -346,7 +823,7 @@ window.TriptychCode = (function () {
           if (!node) {
             node = {
               id: step.id, key: key, kind: step.kind, label: step.label,
-              children: [], canons: []
+              latin_title: step.latin_title || '', children: [], canons: []
             };
             at.set(key, node);
             siblings.push(node);
@@ -355,10 +832,24 @@ window.TriptychCode = (function () {
         });
         node.canons.push(entry);
       });
+
+    function sortNodes(list) {
+      list.sort(function (a, b) {
+        if (a.unplaced !== b.unplaced) return a.unplaced ? 1 : -1;
+        const ao = groupOrder.has(a.id) ? groupOrder.get(a.id) : Number.MAX_SAFE_INTEGER;
+        const bo = groupOrder.has(b.id) ? groupOrder.get(b.id) : Number.MAX_SAFE_INTEGER;
+        if (ao !== bo) return ao - bo;
+        return String(a.id).localeCompare(String(b.id));
+      });
+      list.forEach(function (n) {
+        n.canons.sort(function (x, y) { return byOrder(x.rows[0], y.rows[0]); });
+        sortNodes(n.children);
+      });
+    }
+    sortNodes(roots);
     return roots;
   }
 
-  /** How many canons stand at or below a node. */
   function countIn(node) {
     return node.canons.length + node.children.reduce(function (total, child) {
       return total + countIn(child);
@@ -366,14 +857,9 @@ window.TriptychCode = (function () {
   }
 
   /* ------------------------------------------------------------------------
-   * The other axis: the acts
+   * Acts
    * --------------------------------------------------------------------- */
 
-  /**
-   * The extent of one act, as a single number, read off the counts the
-   * generator wrote. The container count arrives under the slice's own name, so
-   * both are looked for: a page that knew one name would silently undercount.
-   */
   function magnitude(station) {
     const changed = (station && station.changed) || {};
     const containers = changed[vocabulary.group_key + '_touched'];
@@ -389,7 +875,6 @@ window.TriptychCode = (function () {
       changed.divisions_touched || changed.masses_touched || 0;
   }
 
-  /** Stations by date, earliest first, ties broken by the graph's own order. */
   function byDate(stations) {
     return (stations || []).map(function (station, position) {
       return { station: station, position: position };
@@ -402,13 +887,7 @@ window.TriptychCode = (function () {
   }
 
   /* ------------------------------------------------------------------------
-   * One side of a canon
-   *
-   * Three states, never two: words present; words this record never carried;
-   * and words that exist and may not be published here. The last two look
-   * identical in the data — both are an empty string — and are told apart only
-   * by whether a reason is carried. A page that collapsed them would report a
-   * rights position as ignorance, or an absence as a blank canon.
+   * Canon body states (present / withheld / unread) + working translation
    * --------------------------------------------------------------------- */
 
   const PRESENT = 'present';
@@ -416,17 +895,34 @@ window.TriptychCode = (function () {
   const UNREAD = 'unread';
 
   function bodyOf(side) {
-    if (!side) return { state: UNREAD, text: '', reason: '', established: '' };
+    if (!side) {
+      return {
+        state: UNREAD, text: '', reason: '', established: '',
+        translation: '', translation_status: ''
+      };
+    }
     const text = side.text || side.incipit || '';
     const established = side.established_at || '';
-    if (text) return { state: PRESENT, text: String(text), reason: '', established: established };
-    if (side.withheld) {
-      return { state: WITHHELD, text: '', reason: String(side.withheld), established: established };
+    const translation = side.translation ? String(side.translation) : '';
+    const translationStatus = side.translation_status ? String(side.translation_status) : '';
+    if (text) {
+      return {
+        state: PRESENT, text: String(text), reason: '', established: established,
+        translation: translation, translation_status: translationStatus
+      };
     }
-    return { state: UNREAD, text: '', reason: '', established: established };
+    if (side.withheld) {
+      return {
+        state: WITHHELD, text: '', reason: String(side.withheld), established: established,
+        translation: translation, translation_status: translationStatus
+      };
+    }
+    return {
+      state: UNREAD, text: '', reason: '', established: established,
+      translation: translation, translation_status: translationStatus
+    };
   }
 
-  /** Where a canon is carried in more than one edition, each of them. */
   function editionsOf(side) {
     const held = side && side.editions;
     if (!Array.isArray(held) || !held.length) return [];
@@ -441,24 +937,18 @@ window.TriptychCode = (function () {
   }
 
   /* ------------------------------------------------------------------------
-   * An interpretation is not a change
-   *
-   * An authentic interpretation settles what a canon MEANS without altering a
-   * syllable of what it says, so the generator gives it its own stop in a
-   * canon's history with no before, no after and no departure kind. Drawing it
-   * as a change would say the legislator rewrote a canon nobody rewrote. Its
-   * FORCE decides whether it binds retroactively, so it is carried and shown
-   * rather than averaged into "an interpretation was given".
+   * Authentic interpretations (accurately distinguishing 1917 c. 17 §2 & 1983 c. 16 §2)
    * --------------------------------------------------------------------- */
 
   const INTERPRETED = 'interpreted';
 
   const FORCE_WORDS = {
-    declarative: 'declarative — it declares words certain in themselves, and is ' +
-      'retroactive; it needed no promulgation',
-    restrictive: 'restrictive — it narrows the law, and is not retroactive',
-    extensive: 'extensive — it widens the law, and is not retroactive',
-    'explaining-a-doubt': 'explaining a doubtful law — it is not retroactive',
+    declarative: 'declarative — it declares words certain in themselves and has ' +
+      'retroactive force (under 1983 c. 16 §2 it must still be promulgated; ' +
+      '1917 c. 17 §2 exempted it from promulgation)',
+    restrictive: 'restrictive — it narrows the law, is not retroactive, and must be promulgated',
+    extensive: 'extensive — it widens the law, is not retroactive, and must be promulgated',
+    'explaining-a-doubt': 'explaining a doubtful law — it is not retroactive and must be promulgated',
     unstated: 'the record does not state which force this interpretation has'
   };
 
@@ -466,19 +956,11 @@ window.TriptychCode = (function () {
     return FORCE_WORDS[force] || FORCE_WORDS.unstated;
   }
 
-  /* How the Pope disposed of the decision, which is NOT its force and must
-   * never be shown as one. Under c. 16 §2 an interpretation that merely
-   * declares needs no promulgation and one that restricts, extends or explains
-   * a doubt does — so an order to PROMULGATE bears on the question and an order
-   * to PUBLISH does not settle it. The record carries the formula because it is
-   * the only evidence its sources hold, and neither the record nor this page
-   * turns it into a species. */
-
   const PAPAL_ACT_WORDS = {
     'publicari-iussit':
-      'The Pope, informed of the decision, ordered it published.',
+      'The Pope, informed of the decision, ordered it published (curial formula; does not by itself declare retroactive force).',
     'confirmavit-et-promulgari-iussit':
-      'The Pope confirmed the decision and ordered it promulgated.',
+      'The Pope confirmed the decision and ordered it promulgated (under 1983 c. 16 §2 all authentic interpretations per modum legis require promulgation).',
     'publici-iuris-fieri-iussit':
       'The Pope ordered the decision made public, with no audience recorded.',
     unstated:
@@ -490,9 +972,6 @@ window.TriptychCode = (function () {
   }
 
   function isInterpretation(stop) {
-    // Boolean, not the field itself: a stop that is a change carries no
-    // `interpretation`, so the bare `||` returned `undefined` and a caller
-    // asking "is this an interpretation" got neither yes nor no.
     return Boolean(stop && (stop.state === INTERPRETED || stop.interpretation));
   }
 
@@ -502,6 +981,7 @@ window.TriptychCode = (function () {
     WITHHELD: WITHHELD,
     UNREAD: UNREAD,
     INTERPRETED: INTERPRETED,
+    CODE_BOUNDS: CODE_BOUNDS,
 
     readVocabulary: readVocabulary,
     words: words,
@@ -509,11 +989,16 @@ window.TriptychCode = (function () {
     groupOf: groupOf,
     learnGroups: learnGroups,
     groupLabel: groupLabel,
+    groupLatinTitle: groupLatinTitle,
 
     parseCitation: parseCitation,
+    explainMissingCitation: explainMissingCitation,
+    normalizeSearchText: normalizeSearchText,
+    searchLaw: searchLaw,
     numberOf: numberOf,
     canonOf: canonOf,
     paragraphOf: paragraphOf,
+    itemOf: itemOf,
     citationOf: citationOf,
     canonCitation: canonCitation,
     orderOf: orderOf,
@@ -537,4 +1022,4 @@ window.TriptychCode = (function () {
     papalActWords: papalActWords,
     isInterpretation: isInterpretation
   };
-}());
+}));

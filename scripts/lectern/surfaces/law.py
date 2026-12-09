@@ -1,22 +1,12 @@
-"""The Code, Canon by Canon: a citation in, the canon's history out.
+"""The Code, Canon by Canon: citation lookup, bilingual search, legislative history, and fontes.
 
-A canon lawyer arrives with a citation, so the citation is the entrance: look
-one up and read where the canon stands, every act that touched it, and each
-paragraph before and after. The acts are the second axis. Everything is asked
-of the law page's own model (`code-model.js`) through `adapters/law.js`.
-
-A canon's words are in one of three states and the three never look alike:
-present (only the 1917 Latin, which is public domain), withheld with the
-reason (the 1983 Code and the Eastern Code, with the act that established the
-text now in force beside the reason), or unread. An authentic interpretation
-is its own kind of stop: it settles meaning and changes no word.
-
-This is a study aid, not legal advice, and the record declares no as-of date;
-the caption says both.
+Powered directly by the shared DOM-free `code-model.js` and `law-model.js`
+through `adapters/law.js`.
 """
 from __future__ import annotations
 
 import re
+from urllib.parse import parse_qs
 
 from textual import on, work
 from textual.binding import Binding
@@ -32,16 +22,18 @@ from ..timeline import Doc
 from ..widgets import Ink, Panel, ScrollPanel
 
 ADAPTER = "law"
-TIGHT = 90  # columns under which the side column is swapped in by `f` rather than shown beside
+TIGHT = 90
 TONE = "$law-color"
 KIND_MARKS = {"promulgated": "●", "printed": "○", "unstated": "◌"}
+LANG_MODES = ("bilingual", "latin", "english")
 
 
 def body_text(ink: Doc, body: dict, indent: str) -> None:
     """Present, withheld (with its reason and the establishing act), or unread."""
     state = body["state"]
     if state == "present":
-        ink(indent)("┃ ", TONE)(body["text"]).line()
+        for line in str(body["text"]).splitlines():
+            ink(indent)("┃ ", TONE)(line).line()
         return
     if state == "withheld":
         ink(indent)("⊘ ", "bold $warning")(body["lead"], "bold $warning")(" ".join(body["reason"].split()), "$warning").line()
@@ -63,7 +55,6 @@ def side_text(ink: Doc, side: dict, indent: str) -> None:
 
 
 def interpretation_text(ink: Doc, card: dict, indent: str) -> None:
-    # The force and the Pope's disposition are different things and are said apart.
     ink(indent)("Force  ", f"bold {TONE}").line(card["force"])
     if card.get("papal"):
         ink(indent)("How the Pope disposed of it  ", f"bold {TONE}").line(card["papal"])
@@ -102,9 +93,12 @@ def stop_text(ink: Doc, stop: dict) -> None:
 
 
 def canon_text(view: dict) -> Doc:
-    """The page's canon view (law.js openCanon and paragraphSection)."""
+    """Render a canon, its paragraphs, bilingual text, fontes, intra-Code links, and history."""
     ink = Doc()
-    ink(view["citation"], f"bold {TONE}")("   " + view["line_label"], "bold").line()
+    ink(view["citation"], f"bold {TONE}")("   " + view["line_label"], "bold")
+    if view.get("lang_mode"):
+        ink(f"   [{view['lang_mode']}]", "$text-muted")
+    ink.line()
     if view["place"]:
         for position, step in enumerate(view["place"]):
             if position:
@@ -116,17 +110,16 @@ def canon_text(view: dict) -> Doc:
     else:
         ink.line(view["place_none"], "italic $text-muted")
     ink.line(view["count"], "$text-muted")
-    if view.get("fell_through"):
-        ink.line(view["fell_through"], "italic $warning")
-    ink.line()
-    correspondence = view["correspondence"]
-    ink.line(correspondence["heading"], "bold underline")
-    ink.line(correspondence["note"], "italic $text-muted")
-    for claim in correspondence["claims"]:
-        ink.line(claim["heading"], "bold")
-        if claim["note"]:
-            ink.line(claim["note"])
-        ink.line(claim["source"], "$text-muted")
+    if view.get("standing_summary"):
+        ink.line(view["standing_summary"], "$text-muted")
+    if view.get("asked_missing"):
+        asked_desc = (f"§{view['asked']}" if view.get("asked") else "") + (
+            f" {view['asked_item']}°" if view.get("asked_item") else ""
+        )
+        ink.line(
+            f"Notice: {view['citation']} {asked_desc.strip()} is not carried as a distinct paragraph/item; showing all carried paragraphs.",
+            "bold $warning",
+        )
     for paragraph in view["paragraphs"]:
         ink.line()
         ink(paragraph["citation"], f"bold {TONE}")
@@ -136,10 +129,36 @@ def canon_text(view: dict) -> Doc:
         if paragraph.get("error"):
             ink.line(paragraph["error"], "bold $error")
             continue
-        ink.line("  " + paragraph["state"])
+        ink.line("  " + paragraph["state"], "$text-muted")
         ink.line("  " + paragraph["now_heading"], "bold")
         side_text(ink, paragraph["now"], "    ")
-        ink.line("  Through time", "bold")
+        if paragraph.get("subject_note") or paragraph.get("moved_from") or paragraph.get("replaced_by"):
+            if paragraph.get("subject_note"):
+                ink.line("  Note: " + paragraph["subject_note"], "italic $warning")
+            if paragraph.get("moved_from"):
+                ink.line("  Prior numbering: " + paragraph["moved_from"], "$text-muted")
+            if paragraph.get("replaced_by"):
+                ink.line("  Relocated / succeeded by: " + paragraph["replaced_by"], "$text-muted")
+        if paragraph.get("fontes") or paragraph.get("cited_in_fontes"):
+            ink.line("  Sourced cross-Code fontes & parallels (press j to jump)", "bold underline")
+            for f in paragraph.get("fontes") or []:
+                tgt = f.get("target_name") or f.get("target_unit") or f.get("target_citation") or ""
+                ink("    [" + f["relation"] + "] ", f"bold {TONE}")(tgt, "bold").line()
+                ink.line("      Source: " + f["source"], "$text-muted")
+                if f.get("note"):
+                    ink.line("      " + f["note"], "italic $text-muted")
+            for f in paragraph.get("cited_in_fontes") or []:
+                ink("    [referenced as " + f["relation"] + " by] ", f"bold {TONE}")(f.get("name") or f.get("unit") or "", "bold").line()
+                ink.line("      Source: " + f["source"], "$text-muted")
+        if paragraph.get("cites"):
+            ink("  Cites in this Code: ", "bold").line(", ".join(c["name"] for c in paragraph["cites"]), TONE)
+        if paragraph.get("cited_by"):
+            ink("  Cited by: ", "bold").line(", ".join(c["name"] for c in paragraph["cited_by"]), TONE)
+        if paragraph.get("triptych_articles"):
+            ink.line("  Discussed in Triptych publications (press j to open)", "bold")
+            for art in paragraph["triptych_articles"]:
+                ink.line(f"    {art['document']} ({art['provider']})", "$text-muted")
+        ink.line("  Through time (press j to open any act)", "bold")
         if paragraph["through_none"]:
             ink.line("    " + paragraph["through_none"], "italic $text-muted")
         for stop in paragraph["through"]:
@@ -148,22 +167,27 @@ def canon_text(view: dict) -> Doc:
 
 
 def act_text(view: dict, *, full: bool) -> Doc:
-    """The page's act panel (law.js openStation and renderStationChanges)."""
+    """Render an act detail card; avoids empty orphan division headers when truncated."""
     ink = Doc()
     if view.get("missing"):
         return ink.line(view["missing"], "bold $warning")
     ink.line(view["title"], f"bold {TONE}")
     for name, value in view["facts"]:
         ink(f"{name}: ", "bold").line(" ".join(value.split()))
-    for name in ("kind_note", "gap_note", "departures"):
-        if view.get(name):
-            ink.line(view[name], "italic $text-muted")
+    if view.get("twin"):
+        ink("Same instrument on another Code: ", "bold")(
+            f"{view['twin']['title']} ({view['twin']['lineLabel']})", TONE
+        ).line()
+    for comp in view.get("companions") or []:
+        ink("Companion parallel act: ", "bold")(f"{comp['title']}", TONE).line()
+    if view.get("witnesses"):
+        ink.line().line("Attesting witnesses", "bold underline")
+        for w in view["witnesses"]:
+            ink.line(f"  {w['label']} [{w['rights']}; {w['read_from']}]", "$text-muted")
     if view.get("change_error"):
         ink.line(view["change_error"], "italic $warning")
         return ink
     ink.line().line(view["extent"], "bold")
-    if view.get("printed_caveat"):
-        ink.line(view["printed_caveat"], "italic $warning")
     if view.get("rests_on"):
         ink.line().line("On what this station rests", "bold underline")
         for title, said in view["rests_on"]:
@@ -177,13 +201,18 @@ def act_text(view: dict, *, full: bool) -> Doc:
                 ink.line(f"    {' '.join(row['note'].split())}", "$text-muted")
     if view.get("groups"):
         ink.line().line(view["units_heading"], "bold underline")
-        shown = 0
+        total = 0
+        rendered = 0
         for group in view["groups"]:
+            canons_list = group["canons"]
+            total += len(canons_list)
+            if not full and rendered >= 6:
+                continue
             ink.line(f"  {group['heading']}", f"bold {TONE}")
-            for canon in group["canons"]:
-                shown += 1
-                if not full and shown > 6:
-                    continue
+            for canon in canons_list:
+                if not full and rendered >= 6:
+                    break
+                rendered += 1
                 ink(f"    {canon['citation']}", "bold")(f"  {canon['what']}", f"italic {TONE}").line()
                 if canon.get("before") is not None:
                     ink.line("      Before", "$text-muted")
@@ -197,8 +226,8 @@ def act_text(view: dict, *, full: bool) -> Doc:
                 if full:
                     for row in canon["basis"]:
                         ink(f"      {row['kind']} ", f"bold {TONE}").line(" ".join(row["text"].split()), "$text-muted")
-        if not full and shown > 6:
-            ink.line(f"  … {shown - 6} more; enter on the act reads it whole", "italic $text-muted")
+        if not full and total > rendered:
+            ink.line(f"  … {total - rendered} more; press enter to read whole or j to jump to a canon", "italic $text-muted")
     if view.get("interpretations"):
         ink.line().line(view["interpretations_heading"], "bold underline")
         ink.line(view["interpretations_note"], "italic $text-muted")
@@ -221,29 +250,40 @@ class Law(Surface):
     key = "8"
     label = "Law"
     HELP = (
-        ("g or /", "look up a canon: c. 1095, can. 1095 §2, or the number alone"),
-        ("b", "choose the body of law the lookup keeps to (Any, 1917, 1983, CCEO, …)"),
-        ("a", "the acts, oldest first; enter opens one"),
+        ("g", "exact citation lookup: c. 1095, CIC 1983 c. 750 §2, CIC 1917 c. 1081, CCEO c. 1, D. 1 c. 1, X 1.2.1"),
+        ("/", "bilingual full-text search across Latin texts, working English translations, rubrics, and acts"),
+        ("j", "jump to any linked canon, act, fontes source, intra-Code citation, Source Library witness, or article"),
+        ("L", "cycle text display: Bilingual (Latin + working English) · Official Latin · Working English"),
+        ("b", "filter by body of law (Any, Corpus Iuris, 1917, 1983, CCEO)"),
+        ("a", "focus the legislative acts list; enter opens one"),
         ("enter", "read the open act whole, or open the highlighted act"),
-        ("x", "the law as it stood after the open act"),
-        ("s", "the structure of the Code, and a canon from it"),
-        ("o", "the bodies of law, and no map between them"),
+        ("x", "read the law as it stood after the open act"),
+        ("s", "the structure of the Code; s again picks a canon"),
+        ("o", "the bodies of law, commonality, and witnesses"),
+        ("u", "show shareable /law/#… URL for the open canon or act"),
+        ("G", "open a /law/#… URL or hash fragment"),
         ("e", "what this record claims, in its own words"),
         ("backspace", "back to what was open before"),
-        ("f", "focus: the canon alone, full width; again to restore (under 90 columns: swap in lookup and acts)"),
+        ("f", "focus: full width (under 90 columns: swap between lookup/acts and canon)"),
     )
     BINDINGS = [
-        Binding("g,slash", "lookup", "look up a canon"),
+        Binding("g", "lookup", "exact citation"),
+        Binding("slash", "search", "bilingual search"),
+        Binding("j", "jump", "jump link"),
+        Binding("L", "language", "Latin/English"),
         Binding("b", "body", "body of law"),
         Binding("a", "acts", "acts list"),
-        Binding("s", "structure", "structure of the Code"),
-        Binding("x", "state", "the law as it stood after the open act", show=False),
-        Binding("o", "bodies", "the bodies of law, and no map between them", show=False),
-        Binding("e", "extent", "what this record claims", show=False),
-        Binding("backspace", "back", "back to what was open before", show=False),
+        Binding("enter", "open_whole", "read whole", show=False),
+        Binding("s", "structure", "structure"),
+        Binding("x", "state", "law after act", show=False),
+        Binding("o", "bodies", "bodies of law", show=False),
+        Binding("u", "share_url", "share URL", show=False),
+        Binding("G", "open_url", "open URL", show=False),
+        Binding("e", "extent", "extent", show=False),
+        Binding("backspace", "back", "back", show=False),
     ]
     DEFAULT_CSS = """
-    Law #law-caption { height: auto; max-height: 3; padding: 0 1; }
+    Law #law-caption { height: auto; padding: 0 1; }
     Law .law-side { width: 52; }
     Law #law-lookup { height: auto; }
     Law #law-acts { height: 1fr; }
@@ -254,7 +294,6 @@ class Law(Surface):
         scrollbar-color-active: $law-color; scrollbar-background: $surface; }
     .law.focus .law-side { display: none; }
     .law.narrow .law-side { width: 38; }
-    .law.narrow #law-caption { max-height: 2; }
     .law.tight .law-side { display: none; }
     .law.tight.focus .law-side { display: block; width: 1fr; }
     .law.tight.focus #law-canon { display: none; }
@@ -262,11 +301,9 @@ class Law(Surface):
 
     def on_resize(self, event) -> None:
         super().on_resize(event)
-        # Under 90 columns the lookup and the acts give way to the canon; f swaps them in.
         self.set_class(event.size.width < TIGHT, "tight")
 
     def refocus(self) -> None:
-        """The canon is the reading: it takes the focus when it shows, so the keys scroll it."""
         focused = self.app.focused
         if focused is not None and self in focused.ancestors and focused.region.area:
             return
@@ -275,17 +312,20 @@ class Law(Surface):
         else:
             self.query_one("#law-canon", ScrollPanel).focus()
 
+    def _reveal_canon(self) -> None:
+        if self.has_class("tight") and self.has_class("focus"):
+            self.remove_class("focus")
+
     def __init__(self, **options) -> None:
         super().__init__(**options)
         self.opening: dict = {}
         self.asked = ""
         self.line = ""
+        self.lang_mode = "bilingual"
         self.shown: dict = {}
         self.act: dict = {}
         self.trail: list[tuple[str, dict]] = []
         self.pending: dict = {}
-
-    # --- building --------------------------------------------------------
 
     def build(self) -> None:
         self.mount(
@@ -293,7 +333,7 @@ class Law(Surface):
             Horizontal(
                 Vertical(
                     Panel(Static("", id="law-lookup-text"), title="lookup", id="law-lookup"),
-                    Panel(OptionList(id="law-act-list"), title="acts, oldest first", id="law-acts"),
+                    Panel(OptionList(id="law-act-list"), title="legislative acts", id="law-acts"),
                     classes="law-side",
                 ),
                 ScrollPanel(Static("", id="law-canon-text"), title="canon", id="law-canon"),
@@ -316,33 +356,38 @@ class Law(Surface):
     def opened_with(self, opening: dict) -> None:
         self.opening = opening
         caption = Ink()
-        # The reader's own caption: AGENTS.md asks canon-law work to say both, and neither the
-        # page nor the record does. The as-of date is the record's own, and it declares none.
-        caption("A study aid, not legal advice. ", "bold $warning")
+        caption("Study aid only — not legal advice. ", "bold $warning")
         if opening.get("recorded_on"):
-            caption(f"The record is as of {opening['recorded_on']}, as it declares.", "$warning")
+            caption(f"Record as of {opening['recorded_on']}.", "$warning")
         else:
-            caption("This record declares no as-of date; none is supplied here.", "$warning")
+            caption("No as-of date declared.", "$warning")
         caption.line()
         if opening.get("banner"):
             caption.line(opening["banner"], "bold $error")
         caption(opening["heading"], f"bold {TONE}")("  " + opening["tally"], "$text-muted")
         self.query_one("#law-caption", Static).update(caption.content())
-        listing = self.query_one("#law-act-list", OptionList)
-        options = []
-        for act in opening["acts"]:
-            ink = Doc()
-            ink(KIND_MARKS.get(act["kind"], "●") + " ", f"bold {TONE}").line(act["title"], "bold")
-            ink.line(f"  {act['meta']}", "$text-muted")
-            ink(f"  {act['extent']}", f"italic {TONE}")
-            options.append(Option(ink, id=f"act-{act['id']}"))
-        listing.add_options(options)
+        self._populate_acts()
         self.show_lookup()
         pending, self.pending = self.pending, {}
         if pending:
             self.follow(**pending)
         elif not self.shown:
             self.show_invite()
+
+    def _populate_acts(self) -> None:
+        listing = self.query_one("#law-act-list", OptionList)
+        listing.clear_options()
+        options = []
+        for act in self.opening.get("acts", []):
+            if self.line and act.get("line") != self.line:
+                continue
+            ink = Doc()
+            mark = "◆" if act.get("act_class") == "interpretation" else KIND_MARKS.get(act["kind"], "●")
+            ink(mark + " ", f"bold {TONE}").line(act["title"], "bold")
+            ink.line(f"  {act['meta']}", "$text-muted")
+            ink(f"  {act['extent']}", f"italic {TONE}")
+            options.append(Option(ink, id=f"act-{act['id']}"))
+        listing.add_options(options)
 
     def show_invite(self) -> None:
         ink = Doc()
@@ -351,56 +396,56 @@ class Law(Surface):
         ink.line(self.opening["rights_heading"], "bold")
         ink.line(self.opening["rights"], "$text-muted")
         ink.line()
-        ink.line("How the three states of a canon's words are drawn", "bold")
-        ink("  ┃ ", TONE).line("present: the words, printed here (only the 1917 Code's Latin)")
-        ink("  ⊘ ", "bold $warning").line("withheld here, with the reason and the act that established the text")
-        ink("  ◌ ", "$text-muted").line("unread: the record carries the canon's identity, not its words")
-        ink("  ◆ ", f"bold {TONE}").line("an authentic interpretation: it settles meaning and changes no word")
+        ink.line("Legend", "bold")
+        ink("  ┃ ", TONE).line("official Latin statutory text (and project working English translation when toggled)")
+        ink("  ⊘ ", "bold $warning").line("withheld third-party text, with stated reason")
+        ink("  ◌ ", "$text-muted").line("unread: canon identity carried, Latin text pending ingestion")
+        ink("  ◆ ", f"bold {TONE}").line("authentic interpretation (settles meaning without altering wording)")
+        ink("  ● ", f"bold {TONE}").line("promulgated act   ○ historical compilation / printed edition")
         self.query_one("#law-canon-text", Static).update(ink.content())
         self.query_one("#law-canon", ScrollPanel).retitle("canon")
 
     def show_lookup(self) -> None:
         ink = Ink()
-        ink("Canon  ", "bold")(self.asked or "—", f"bold {TONE}").line()
+        ink("Query   ", "bold")(self.asked or "—", f"bold {TONE}").line()
         label = next((row["label"] for row in self.opening.get("lines", []) if row["id"] == self.line), "Any")
-        ink("Body of law  ", "bold")(label, TONE).line()
-        ink("g look up · b body of law · a acts · s structure", "$text-muted")
+        ink("Body    ", "bold")(label, TONE).line()
+        ink("Display ", "bold")(self.lang_mode, "$text-muted").line()
+        ink("g cite · / search · j jump · L lang · b body · a acts · s structure", "$text-muted")
         self.query_one("#law-lookup-text", Static).update(ink.content())
-
-    # --- intent ----------------------------------------------------------
 
     def follow(self, canon: str | None = None, line: str | None = None, act: str | None = None,
                unit: str | None = None, **_) -> None:
         if not self.opening:
-            self.pending = {key: value for key, value in dict(canon=canon, line=line, act=act, unit=unit).items() if value}
+            self.pending = {k: v for k, v in dict(canon=canon, line=line, act=act, unit=unit).items() if v}
             return
         if line is not None:
             self.line = self.line_of(line) or ""
+            self._populate_acts()
+            self.show_lookup()
         if canon:
             self.look_up(canon)
         elif unit:
-            self.fetch("unit", unit)
+            self.fetch("unit", unit, self.lang_mode)
         if act:
             self.fetch_act(act, False)
 
     def look_up(self, text: str) -> None:
-        """A typed citation, from the command line or the lookup box alike.
-
-        "1983 c. 1008": a leading word naming a body of law, then a citation,
-        keeps the lookup to that body. It is never a mapping from one body's
-        numbering to another's."""
         text = text.strip()
-        match = re.match(r"^\s*(\S+)\s+((?:c|can|cann|canon|cc)\.?\s*\d.*|\d.*)$", text, re.I)
-        if match:
-            found = self.line_of(match.group(1))
-            if found:
-                self.line, text = found, match.group(2)
-        self.run_lookup(text)
+        self.asked = text
+        self.show_lookup()
+        self.fetch("lookup", text, self.line, self.lang_mode)
 
     def line_of(self, word: str) -> str | None:
-        """The body of law a word names: its id, or a year its own label carries
-        ("1917", "1983", "1990"). Never a guess from anything else."""
         word = word.strip().lower()
+        aliases = {
+            "1917": "pio-benedictine", "cic17": "pio-benedictine", "pio-benedictine": "pio-benedictine",
+            "1983": "johanno-pauline", "cic83": "johanno-pauline", "cic": "johanno-pauline", "johanno-pauline": "johanno-pauline",
+            "1990": "orientale", "cceo": "orientale", "orientale": "orientale",
+            "ius-antiquum": "ius-antiquum", "corpus": "ius-antiquum",
+        }
+        if word in aliases:
+            return aliases[word]
         for row in self.opening.get("lines", []):
             if word == row["id"].lower():
                 return row["id"]
@@ -409,46 +454,152 @@ class Law(Surface):
         return None
 
     def where(self) -> str:
-        if self.shown.get("view") == "canon":
-            return f"{self.shown['citation']} · {self.shown['line_label']} · a study aid, not legal advice"
-        if self.act:
-            return f"{self.act.get('title', '')}"
-        return "a study aid, not legal advice"
+        kind = self.shown.get("view")
+        if kind == "canon":
+            return f"{self.shown['citation']} · {self.shown['line_label']} · {self.lang_mode}"
+        if kind == "act":
+            return f"act · {self.act.get('title', '')}"
+        if kind == "search":
+            return f"search · {self.shown.get('query', '')}"
+        if kind in ("structure", "bodies", "extent"):
+            return f"law · {kind}"
+        return "study aid only — not legal advice"
 
-    # --- looking up ------------------------------------------------------
+    # --- Actions ---------------------------------------------------------
 
     def action_lookup(self) -> None:
         if not self.opening:
             return
+        self.app.push_screen(
+            Ask(
+                "exact citation lookup",
+                "e.g. c. 1095, CIC 1983 c. 750 §2, CIC 1917 c. 1081 §1, CCEO c. 1, cc. 1671-1691, D. 1 c. 1, X 1.2.1",
+                self.asked,
+            ),
+            lambda value: value and self.look_up(value),
+        )
 
-        def answered(value: str | None) -> None:
-            if value:
-                self.look_up(value)
+    def action_search(self) -> None:
+        if not self.opening:
+            return
 
-        self.app.push_screen(Ask("look up a canon", "c. 1095, can. 1095 §2, 1095, or 1983 c. 1095 to keep to one "
-                                 "body of law — or any word in a canon's identity or division. Each body of law "
-                                 "numbers on its own.", self.asked), answered)
+        def run_search(value: str | None) -> None:
+            if not value or not value.strip():
+                return
+            self.asked = value.strip()
+            self.show_lookup()
+            lang_arg = "la" if self.lang_mode == "latin" else ("en" if self.lang_mode == "english" else "all")
+            self.fetch("search", value.strip(), self.line, lang_arg)
 
-    def run_lookup(self, text: str) -> None:
-        self.asked = text
+        self.app.push_screen(
+            Ask(
+                "bilingual full-text search",
+                "Search official Latin texts, working English translations, division rubrics, and acts (diacritics/ligatures folded).",
+                self.asked,
+            ),
+            run_search,
+        )
+
+    def action_language(self) -> None:
+        idx = LANG_MODES.index(self.lang_mode)
+        self.lang_mode = LANG_MODES[(idx + 1) % len(LANG_MODES)]
         self.show_lookup()
-        self.fetch("lookup", text, self.line)
+        kind = self.shown.get("view")
+        if kind == "canon" and self.shown.get("key"):
+            self.fetch("canon", self.shown["key"], self.shown.get("asked"), self.lang_mode)
+        elif kind == "act" and self.act.get("id"):
+            self.fetch_act(self.act["id"], False)
+        self.app.refresh_where()
 
     def action_body(self) -> None:
         if not self.opening:
             return
-        offers = [("", "Any")] + [(row["id"], f"{row['label']}  ·  {row['acts']} acts") for row in self.opening["lines"]]
+        offers = [("", "Any body of law")] + [
+            (row["id"], f"{row['label']}  ·  {row['acts']} acts · {row.get('canons', 0)} canons")
+            for row in self.opening["lines"]
+        ]
 
         def picked(value) -> None:
             if value is None:
                 return
             self.line = value
+            self._populate_acts()
             self.show_lookup()
             if self.asked:
-                self.run_lookup(self.asked)  # page: law.js:1376-1378 — a change of body re-runs the lookup
+                if self.shown.get("view") == "search":
+                    lang_arg = "la" if self.lang_mode == "latin" else ("en" if self.lang_mode == "english" else "all")
+                    self.fetch("search", self.asked, self.line, lang_arg)
+                else:
+                    self.look_up(self.asked)
 
-        self.app.push_screen(Pick("body of law", offers, "A lookup keeps to the body chosen; it never widens to "
-                                  "another, whose canon of that number is a different law."), picked)
+        self.app.push_screen(Pick("body of law", offers, "Filter lookup, search, and acts list to one Code."), picked)
+
+    def action_jump(self) -> None:
+        links = self.shown.get("links") or (self.act.get("links") if self.shown.get("view") == "act" else None) or []
+        if not links:
+            self.app.notify("No linked canons, acts, fontes, or publications on the current view.")
+            return
+        offers = [((lk["kind"], lk["id"]), f"[{lk['kind']}] {lk['label']}" + (f"  ·  {lk['meta']}" if lk.get("meta") else "")) for lk in links]
+
+        def picked(choice) -> None:
+            if not choice:
+                return
+            kind, ident = choice
+            if kind == "unit":
+                self.fetch("unit", ident, self.lang_mode)
+            elif kind == "act":
+                self.fetch_act(ident, False)
+            elif kind == "source":
+                m = re.search(r"edition=([^&]+)", ident)
+                if m:
+                    self.app.action_surface("sources", edition=m.group(1))
+            elif kind == "article":
+                m = re.search(r"find=([^&]+)", ident)
+                if m:
+                    self.app.action_surface("texts", leaf=m.group(1))
+
+        self.app.push_screen(Pick("jump to linked record", offers, "Follow a cross-Code fonte, intra-Code citation, act, witness, or article."), picked)
+
+    def action_share_url(self) -> None:
+        kind = self.shown.get("view")
+        parts = []
+        if kind == "canon":
+            if self.shown.get("canon"):
+                parts.append(f"canon={self.shown['canon']}")
+            if self.shown.get("line"):
+                parts.append(f"line={self.shown['line']}")
+        elif kind == "act" and self.act.get("id"):
+            parts.append(f"act={self.act['id']}")
+            if self.act.get("line"):
+                parts.append(f"line={self.act['line']}")
+        elif kind == "search" and self.shown.get("query"):
+            parts.append(f"q={self.shown['query']}")
+        if self.lang_mode != "bilingual":
+            parts.append(f"lang={self.lang_mode}")
+        url = "/law/" + ("#" + "&".join(parts) if parts else "")
+        self.app.notify(f"Share URL: {url}")
+
+    def action_open_url(self) -> None:
+        def parse_target(raw: str | None) -> None:
+            if not raw:
+                return
+            frag = raw.split("#", 1)[1] if "#" in raw else raw
+            qs = parse_qs(frag.lstrip("?#"))
+            self.follow(
+                canon=(qs.get("canon") or [None])[0],
+                line=(qs.get("line") or [None])[0],
+                act=(qs.get("act") or qs.get("station") or [None])[0],
+                unit=(qs.get("unit") or [None])[0],
+            )
+
+        self.app.push_screen(Ask("open /law/#… URL", "Paste a /law/#canon=…&line=… or #act=… URL or hash fragment.", ""), parse_target)
+
+    def action_open_whole(self) -> None:
+        if self.shown.get("view") == "act" and self.act:
+            self.app.push_screen(
+                Reading(f"{self.act.get('title', '')}", act_text(self.act, full=True).content(),
+                        "esc close · study aid only — not legal advice", walks=False)
+            )
 
     @work(thread=True, exclusive=True, group="law-canon")
     def fetch(self, fn: str, *args) -> None:
@@ -459,7 +610,7 @@ class Law(Surface):
         self.deliver(self.show, view)
 
     def remember(self) -> None:
-        if self.shown:
+        if self.shown and self.shown.get("view") != "choices":
             self.trail.append(("shown", self.shown))
             del self.trail[:-12]
 
@@ -467,53 +618,74 @@ class Law(Surface):
         if not back:
             self.remember()
         self.shown = view
+        self._reveal_canon()
         box = self.query_one("#law-canon", ScrollPanel)
         text = self.query_one("#law-canon-text", Static)
         kind = view.get("view")
         if kind == "canon":
             text.update(canon_text(view).content())
             box.retitle(f"{view['citation']} · {view['line_label']}")
-            box.border_subtitle = "a study aid, not legal advice · backspace back"
+            box.border_subtitle = f"{self.lang_mode} · j jump · L lang · u URL · backspace back"
         elif kind == "choices":
             ink = Doc()
             ink.line(view["heading"], f"bold {TONE}")
-            if view.get("fell_through"):
-                ink.line(view["fell_through"], "italic $warning")
             ink.line(view["note"]).line()
             for row in view["choices"]:
                 ink(f"  {row['citation']}", "bold")(f"  {row['line_label']}", TONE)
                 ink(f"  {row['place']}  ·  {row['size']}", "$text-muted").line()
             text.update(ink.content())
-            box.retitle(f"{len(view['choices'])} canons answer to {view['heading']}")
+            box.retitle(f"{len(view['choices'])} canons match {view['heading']}")
             box.border_subtitle = "choose one in the list"
-            offers = [(row["key"], f"{row['citation']}  ·  {row['line_label']}  ·  {row['place']}  ·  {row['size']}")
-                      for row in view["choices"]]
-            hint = (view["fell_through"] + " " if view.get("fell_through") else "") + view["note"]
-            self.app.push_screen(Pick(f"canons answering to {view['heading']}", offers, hint),
-                                 lambda value: value and self.fetch("canon", value, None))
+            offers = [
+                ((row["key"], row.get("asked")), f"{row['citation']}  ·  {row['line_label']}  ·  {row['place']}  ·  {row['size']}")
+                for row in view["choices"]
+            ]
+            self.app.push_screen(
+                Pick(f"canons matching {view['heading']}", offers, view["note"]),
+                lambda pair: pair and self.fetch("canon", pair[0], pair[1], self.lang_mode),
+            )
+        elif kind == "search":
+            ink = Doc()
+            total = view["total_canons"] + view["total_acts"] + view["total_divisions"]
+            ink.line(f'Search: "{view["query"]}"  ({total} results)', f"bold {TONE}")
+            if view["canons"]:
+                ink.line().line(f"Canons ({len(view['canons'])} of {view['total_canons']})", "bold underline")
+                for h in view["canons"]:
+                    ink(f"  {h['name']}", "bold")(f"  {h['line_label']}", TONE)(f"  [{', '.join(h['matchedIn'])}]", "$text-muted").line()
+                    if h.get("snippet"):
+                        ink.line(f"    {h['snippet']}", "$text-muted")
+            if view["acts"]:
+                ink.line().line(f"Acts ({len(view['acts'])} of {view['total_acts']})", "bold underline")
+                for a in view["acts"]:
+                    ink(f"  {a['date']}  {a['title']}", "bold")(f"  {a['line_label']}", TONE).line()
+            if view["divisions"]:
+                ink.line().line(f"Divisions ({len(view['divisions'])})", "bold underline")
+                for dv in view["divisions"]:
+                    ink.line(f"  {dv.get('designation', '')} {dv.get('title', '')}".strip(), "bold")
+            if not total:
+                ink.line().line("No canons, rubrics, or acts matched this search.", "italic $text-muted")
+            text.update(ink.content())
+            box.retitle(f"search · {view['query']}")
+            box.border_subtitle = "j jump to any hit · / new search · backspace back"
         elif kind == "structure":
             text.update(self.structure_text(view).content())
             box.retitle("the structure of the Code")
             box.border_subtitle = "s again: open a canon from it"
         elif kind == "bodies":
             text.update(self.bodies_text(view).content())
-            box.retitle("the bodies of law, and no map between them")
-            box.border_subtitle = ""
+            box.retitle("bodies of law, commonality, and witnesses")
+            box.border_subtitle = "j jump to shared act or witness · backspace back"
         elif kind == "extent":
             ink = Doc()
-            # page: law/index.html, "What this record claims"
-            ink.line("Written by the record itself, not by this page. Silence in it is silence because nothing was "
-                     "established, never because a canon was checked and found unchanged.", "italic $text-muted")
-            ink.line()
             ink.line(view["text"])
             text.update(ink.content())
             box.retitle("what this record claims")
-            box.border_subtitle = ""
+            box.border_subtitle = "backspace back"
         elif kind == "act":
             self.act = view["act"]
             text.update(act_text(view["act"], full=False).content())
-            box.retitle(f"act · {view['act'].get('kind', '')}")
-            box.border_subtitle = "enter read whole · x the law after it · backspace back"
+            box.retitle(f"act · {view['act'].get('act_class') or view['act'].get('kind', '')}")
+            box.border_subtitle = "enter read whole · j jump · x law after act · backspace back"
         else:
             ink = Doc()
             if view.get("heading"):
@@ -526,13 +698,15 @@ class Law(Surface):
         self.app.refresh_where()
 
     def action_back(self) -> None:
-        if self.trail:
+        while self.trail:
             _, view = self.trail.pop()
-            self.show(view, back=True)
-
-    # --- the acts --------------------------------------------------------
+            if view.get("view") != "choices":
+                self.show(view, back=True)
+                return
 
     def action_acts(self) -> None:
+        if self.has_class("tight") and not self.has_class("focus"):
+            self.add_class("focus")
         self.query_one("#law-act-list", OptionList).focus()
 
     @on(OptionList.OptionSelected, "#law-act-list")
@@ -544,7 +718,7 @@ class Law(Surface):
     @work(thread=True, exclusive=True, group="law-act")
     def fetch_act(self, ident: str, read: bool) -> None:
         try:
-            view = bridge.call(ADAPTER, "act", ident)
+            view = bridge.call(ADAPTER, "act", ident, self.lang_mode)
         except Refused as refusal:
             view = {"missing": str(refusal)}
         self.deliver(self.show_act, view, read)
@@ -552,14 +726,16 @@ class Law(Surface):
     def show_act(self, view: dict, read: bool) -> None:
         self.act = view
         if read:
-            self.app.push_screen(Reading(f"{view.get('title', '')}", act_text(view, full=True).content(),
-                                         "esc close · a study aid, not legal advice", walks=False))
+            self.app.push_screen(
+                Reading(f"{view.get('title', '')}", act_text(view, full=True).content(),
+                        "esc close · study aid only — not legal advice", walks=False)
+            )
             return
         self.show({"view": "act", "act": view})
 
     def action_state(self) -> None:
-        if not self.act.get("state_label"):
-            self.app.notify("Open an act that names a recorded state first (a, then enter).")
+        if self.shown.get("view") != "act" or not self.act.get("state_label"):
+            self.app.notify("Open an act first (a, then enter) to inspect the law as it stood after it.")
             return
         self.fetch_state(self.act["id"])
 
@@ -581,8 +757,6 @@ class Law(Surface):
                 ink.line().line(division["title"], f"bold {TONE}")
                 if division["designation"]:
                     ink.line(division["designation"], "$text-muted")
-                if division["empty"]:
-                    ink.line(division["empty"], "italic $text-muted")
                 for unit in division["units"]:
                     ink.line(f"  {unit['citation']}", "bold")
                     side_text(ink, unit["side"], "    ")
@@ -594,10 +768,7 @@ class Law(Surface):
                 ink.line().line("Interpretations standing at this point", "bold underline")
                 for row in view["interpretations"]:
                     ink.line(f"  {row['citation']}", "bold").line(f"    {row['record']}", "$text-muted")
-        self.app.push_screen(Reading("Read the law as it stood after this act", ink.content(),
-                                     view.get("title", ""), walks=False))
-
-    # --- structure, bodies, extent --------------------------------------
+        self.app.push_screen(Reading("Law as it stood after this act", ink.content(), view.get("title", ""), walks=False))
 
     def action_structure(self) -> None:
         if not self.opening:
@@ -609,10 +780,7 @@ class Law(Surface):
 
     def structure_text(self, view: dict) -> Doc:
         ink = Doc()
-        # page: law/index.html, "The structure of the Code"
-        ink.line("Books, Parts, Titles and Chapters, as the record places each canon. Nothing here is worked out from "
-                 "the shape of an identifier; where the record places a canon nowhere, it stands apart and says so.",
-                 "italic $text-muted")
+        ink.line("Books, Parts, Titles, and Chapters in canonical order, with official Latin rubrics.", "italic $text-muted")
 
         def walk(node: dict, depth: int) -> None:
             pad = "  " * depth
@@ -650,7 +818,7 @@ class Law(Surface):
         def walk(node: dict, trail: list[str], body: str) -> None:
             if node.get("unplaced"):
                 for canon in node["canons"]:
-                    offers.append((canon["key"], f"{canon['citation']}  ·  {body}  ·  placed nowhere by this record"))
+                    offers.append((canon["key"], f"{canon['citation']}  ·  {body}  ·  unplaced"))
                 return
             here = trail + [f"{node['kind']} {node['label']}".strip()]
             for canon in node["canons"]:
@@ -661,9 +829,10 @@ class Law(Surface):
         for body in view["bodies"]:
             for node in body["tree"]:
                 walk(node, [], body["label"])
-        self.app.push_screen(Pick("a canon from the structure", offers,
-                                  "As the record places each canon; numbers are never carried across bodies of law."),
-                             lambda value: value and self.fetch("canon", value, None))
+        self.app.push_screen(
+            Pick("open a canon from structure", offers, "Canonical division tree."),
+            lambda value: value and self.fetch("canon", value, None, self.lang_mode),
+        )
 
     def action_bodies(self) -> None:
         if self.opening:
@@ -671,10 +840,10 @@ class Law(Surface):
 
     def bodies_text(self, view: dict) -> Doc:
         ink = Doc()
-        # page: law/index.html, "The bodies of law, and no map between them"
-        ink.line("Where this record carries more than one Code, they are separate lines and they number independently. "
-                 "This page joins no canon of one to a canon of another: any such correspondence is a scholarly claim, "
-                 "and it is shown with its source or it is not shown.", "italic $text-muted")
+        ink.line(
+            "Each Code numbers independently. Sourced cross-Code parallels appear in each canon's fontes panel; press j to jump to a shared base act or witness.",
+            "italic $text-muted",
+        )
         for line in view["lines"]:
             ink.line().line(line["heading"], f"bold {TONE}")
             ink.line(line["meta"], "$text-muted")
@@ -684,6 +853,10 @@ class Law(Surface):
         for pair in view["pairs"]:
             ink.line(pair["heading"], "bold")
             ink.line(pair["text"], "$text-muted")
+        if view.get("witnesses"):
+            ink.line().line(f"Registered witnesses ({len(view['witnesses'])})", "bold underline")
+            for w in view["witnesses"]:
+                ink.line(f"  {w['label']} ({w['printed']}, {w['language']}, {w['rights']})", "$text-muted")
         return ink
 
     def action_extent(self) -> None:

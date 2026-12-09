@@ -26,6 +26,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 PAGE = ROOT / "src/web/browser/law"
 MODEL = PAGE / "code-model.js"
+LAW_MODEL = PAGE / "law-model.js"
 SCRIPT = PAGE / "law.js"
 MARKUP = PAGE / "index.html"
 FIXTURE = ROOT / "src/web/browser/fixture/structure/act-history/code-of-canon-law"
@@ -41,7 +42,9 @@ global.window = { Triptych: { stationKind: {
   of: (row, stated) => (row && row.station_kind) || (stated ? 'unstated' : 'promulgated')
 } } };
 new Function('window', fs.readFileSync(process.argv[1], 'utf8'))(global.window);
+new Function('window', fs.readFileSync(process.argv[2], 'utf8'))(global.window);
 const C = global.window.TriptychCode;
+const M = global.window.TriptychLawModel;
 const answer = (%s);
 process.stdout.write(JSON.stringify(answer));
 """
@@ -51,7 +54,7 @@ def ask(expression: str) -> object:
     """Evaluate one expression against the browser's own model."""
     try:
         result = subprocess.run(
-            ["node", "-e", HARNESS % expression, str(MODEL)],
+            ["node", "-e", HARNESS % expression, str(MODEL), str(LAW_MODEL)],
             capture_output=True,
             text=True,
             check=False,
@@ -221,10 +224,18 @@ class PageTests(unittest.TestCase):
         self.assertEqual(sorted(wanted - held), [])
 
     def test_the_page_makes_no_request_outside_the_data_root(self) -> None:
-        for name in ("index.html", "law.js", "code-model.js", "law.css"):
+        for name in ("index.html", "law.js", "code-model.js", "law-model.js", "law.css"):
             text = (PAGE / name).read_text(encoding="utf-8")
             self.assertNotIn("http://", text, name)
             self.assertNotIn("https://", text, name)
+
+    def test_page_has_single_banner_and_contentinfo_and_noscript(self) -> None:
+        markup = MARKUP.read_text(encoding="utf-8")
+        # Shell injects <header role="banner"> and <footer role="contentinfo">;
+        # main content uses <div class="page-head"> rather than a duplicate top-level banner.
+        self.assertNotIn("<header class=", markup)
+        self.assertIn("<noscript>", markup)
+        self.assertIn('src="law-model.js"', markup)
 
     def test_the_development_fixture_is_not_a_record_of_canon_law(self) -> None:
         # It is read by the page during development and must never be mistaken
@@ -233,6 +244,103 @@ class PageTests(unittest.TestCase):
         spine = json.loads((FIXTURE.parent / "code-of-canon-law.json").read_text("utf-8"))
         self.assertIn("DEVELOPMENT FIXTURE", spine["extent"])
         self.assertEqual(spine["vocabulary"], "law")
+
+
+class MultiGrammarCitationTests(unittest.TestCase):
+    """Multi-grammar strict citations for modern Codes and Corpus Iuris Canonici."""
+
+    def test_code_prefixes_suffixes_items_ranges_and_zero_stripping(self) -> None:
+        cases = ask(
+            "['CIC 1983 c. 750 §2', 'CIC 1917 c. 1081 §1', 'CCEO c. 1', "
+            "'c. 1095 CIC', 'c. 2319 §1, 1°', 'c. 2319 §1 n. 1', 'cc. 1671-1691', "
+            "'c. 0087.', 'c. 0'].map((q) => C.parseCitation(q))"
+        )
+        self.assertEqual(cases[0], {"canon": "750", "paragraph": "2", "line": "johanno-pauline", "code": "cic83"})
+        self.assertEqual(cases[1], {"canon": "1081", "paragraph": "1", "line": "pio-benedictine", "code": "cic17"})
+        self.assertEqual(cases[2], {"canon": "1", "paragraph": None, "line": "orientale", "code": "cceo"})
+        self.assertEqual(cases[3], {"canon": "1095", "paragraph": None, "line": "johanno-pauline", "code": "cic83"})
+        self.assertEqual(cases[4], {"canon": "2319", "paragraph": "1", "item": "1"})
+        self.assertEqual(cases[5], {"canon": "2319", "paragraph": "1", "item": "1"})
+        self.assertEqual(cases[6], {"canon": "1671", "paragraph": None, "endCanon": "1691"})
+        self.assertEqual(cases[7], {"canon": "87", "paragraph": None})
+        self.assertIsNone(cases[8])
+
+    def test_classical_corpus_iuris_canonici_grammars(self) -> None:
+        cases = ask(
+            "['D. 1 c. 1', 'Dist. 1, c. 1', 'C. 27 q. 2 c. 1', "
+            "'De pen. D. 1 c. 1', 'De cons. D. 2 c. 1', 'X 1.2.1', "
+            "'VI 5.12.3', 'Clem. 1.1.1', 'Extrav. Ioann. XXII 14.3', 'Extrav. comm. 1.8.1']"
+            ".map((q) => C.parseCitation(q))"
+        )
+        self.assertEqual(cases[0]["grammar"], "decretum-dist")
+        self.assertEqual((cases[0]["dist"], cases[0]["canon"]), ("1", "1"))
+        self.assertEqual(cases[1]["grammar"], "decretum-dist")
+        self.assertEqual(cases[2]["grammar"], "decretum-causa")
+        self.assertEqual((cases[2]["causa"], cases[2]["quaestio"], cases[2]["canon"]), ("27", "2", "1"))
+        self.assertEqual(cases[3]["grammar"], "decretum-depen")
+        self.assertEqual(cases[4]["grammar"], "decretum-decons")
+        self.assertEqual((cases[5]["grammar"], cases[5]["code"], cases[5]["book"], cases[5]["title"], cases[5]["chapter"]),
+                         ("decretales", "extra", "1", "2", "1"))
+        self.assertEqual(cases[6]["code"], "sextus")
+        self.assertEqual(cases[7]["code"], "clementinae")
+        self.assertEqual((cases[8]["code"], cases[8]["title"], cases[8]["chapter"]), ("extrav-ioann-xxii", "14", "3"))
+        self.assertEqual((cases[9]["code"], cases[9]["book"], cases[9]["title"], cases[9]["chapter"]),
+                         ("extrav-comm", "1", "8", "1"))
+
+    def test_strict_lookup_never_falls_back_to_substring_on_parsed_citations(self) -> None:
+        units = [
+            {"unit": "cic83-c-1008", "name": "can. 1008", "line": "johanno-pauline", "division": "cic83-lib-iv", "standing": True},
+            {"unit": "cic83-c-1009", "name": "can. 1009", "line": "johanno-pauline", "division": "cic83-lib-iv", "standing": True},
+        ]
+        res = ask(f"M.resolveLookup('100', {{units: {json.dumps(units)}, shards: [], stations: [], divisions: []}})")
+        self.assertEqual(res["kind"], "citation-missing")
+        self.assertIn("100", res["reason"])
+        res_oob = ask(f"M.resolveLookup('CIC 1983 c. 9999', {{units: {json.dumps(units)}, shards: [], stations: [], divisions: []}})")
+        self.assertEqual(res_oob["kind"], "citation-missing")
+        self.assertIn("does not exist", res_oob["reason"])
+
+    def test_asked_missing_respects_paragraphs_array_on_whole_canon(self) -> None:
+        units = [
+            {"unit": "cic83-c-87", "name": "can. 87", "line": "johanno-pauline", "division": "cic83-lib-i", "paragraphs": [1, 2]},
+        ]
+        ok = ask(f"C.find({json.dumps(units)}, C.parseCitation('c. 87 §1'))[0]")
+        bad = ask(f"C.find({json.dumps(units)}, C.parseCitation('c. 87 §9'))[0]")
+        self.assertFalse(bool(ok.get("asked_missing")))
+        self.assertTrue(bool(bad.get("asked_missing")))
+
+
+class LegalAccuracyAndSearchTests(unittest.TestCase):
+    """1983 CIC c. 16 §2 accuracy and bilingual Latin + English search."""
+
+    def test_1983_c16_par2_never_claims_promulgation_exemption(self) -> None:
+        txt = ask("C.forceWords('declarative')")
+        self.assertIn("1983", txt)
+        self.assertIn("must still be promulgated", txt)
+        self.assertNotIn("needs no promulgation", txt)
+
+    def test_bilingual_search_folds_diacritics_and_ligatures(self) -> None:
+        shards = [{
+            "line": "johanno-pauline",
+            "units": [
+                {"u": "cic83-c-1398", "n": "can. 1398", "la": "Qui abortum procurat, effectu secuto, in excommunicationem latae sententiae incurrit.", "en": "One who procures a completed abortion incurs automatic excommunication.", "r": "De delictis contra vitam"},
+                {"u": "cic83-c-295", "n": "can. 295", "la": "Praelatura personalis regitur statutis.", "en": "A personal prelature is governed by statutes.", "r": "De praelaturis personalibus"},
+            ],
+        }]
+        hit_lig = ask(f"C.searchLaw('prælaturis', {{shards: {json.dumps(shards)}}}).canons.map(c => c.unit)")
+        hit_en = ask(f"C.searchLaw('abortion', {{shards: {json.dumps(shards)}, lang: 'en'}}).canons.map(c => c.unit)")
+        hit_la_only = ask(f"C.searchLaw('abortion', {{shards: {json.dumps(shards)}, lang: 'la'}}).canons.map(c => c.unit)")
+        self.assertEqual(hit_lig, ["cic83-c-295"])
+        self.assertEqual(hit_en, ["cic83-c-1398"])
+        self.assertEqual(hit_la_only, [])
+
+    def test_chain_reconstructs_from_learned_within_groups(self) -> None:
+        out = ask(
+            "(C.learnGroups({divisions: ["
+            "{division: 'cic83-lib-i', designation: 'Liber I', title: 'General norms', latin_title: 'De normis generalibus', order: 1},"
+            "{division: 'cic83-lib-i-tit-iv', within: 'cic83-lib-i', designation: 'Titulus IV', title: 'Administrative acts', order: 4}"
+            "]}), C.chainOf({division: 'cic83-lib-i-tit-iv'}).map(s => s.id))"
+        )
+        self.assertEqual(out, ["cic83-lib-i", "cic83-lib-i-tit-iv"])
 
 
 if __name__ == "__main__":  # pragma: no cover
