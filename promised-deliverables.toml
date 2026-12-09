@@ -115,6 +115,84 @@ state = "in_progress"
   evidence = ["scripts/_corpus_index.py", "src/index/corpus/index.json", "PROJECT-WORK.md"]
 
 [[deliverables]]
+id = "claude-christmas-known-issues-2026-12-09"
+owner = "PROJECT-WORK.md"
+promise = "Fix the known issues reported at the close of the Claude Christmas handbooks work: the corpus-index budget, the 1962 Advent volume's unused reference, the Holy Family psalm-numbering note, the calendar-days and mass-today defects, the calendar-rubrics citations, the 1969 Latin in the postconciliar volume, the Hadrianum Stephen Collect record, three source-record notes, and the stale GPT and Gemini inventories; reported items found on inspection not to be defects are recorded as such in PROJECT-WORK.md."
+state = "in_progress"
+
+  [[deliverables.requirements]]
+  id = "corpus-index-budget"
+  criterion = "scripts/_corpus_index.py raises TOTAL_LIMIT to 128 MiB with the line identical to main's a059f366cd, so a later merge of main is conflict-free there; tools/corpus-index refresh --readers succeeds and make check-corpus-index passes."
+  status = "open"
+  evidence = ["scripts/_corpus_index.py", "src/index/corpus/index.json"]
+
+  [[deliverables.requirements]]
+  id = "advent-references-used"
+  criterion = "The 1962 Advent volume names, in the history sentence that relies on them, the Gelasian and Gregorian sacramentaries its References list; check-content-preflight references-used passes for liturgy/roman-rite/1962/seasons/advent, its audit rows match, and its print and web builds succeed."
+  status = "open"
+  evidence = ["src/claude/liturgy/roman-rite/1962/seasons/advent/sections/14-history.tex"]
+
+  [[deliverables.requirements]]
+  id = "holy-family-numbering-note"
+  criterion = "The postconciliar holy-family note no longer says every Ordo psalm was converted to Hebrew numbering: Year A's was, and Years B and C keep the Ordo's Vulgate 104 and 83 under psalm_numbering: vulgate on the proper, which the tools read as Hebrew 105 and 84. No citation data changes; check-calendar-masses passes."
+  status = "open"
+  evidence = ["src/sources/calendars/postconciliar/propers.yaml"]
+
+  [[deliverables.requirements]]
+  id = "calendar-days-1962-christmas-eve"
+  criterion = "tools/calendar-days gives 24 December in the 1962 calendar no ferial formulary, because RG 30 a makes the day the first-class Vigil of the Nativity (passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-n-30); calendar-days check and the affected tests pass."
+  status = "open"
+  evidence = ["tools/calendar-days"]
+
+  [[deliverables.requirements]]
+  id = "calendar-days-transferred-baptism-season"
+  criterion = "On a Monday kept as the Baptism of the Lord only where the Epiphany is transferred to 7 or 8 January (2023-01-09), tools/calendar-days states the season under each territorial option instead of labelling the date Ordinary Time for both; a test holds it."
+  status = "open"
+  evidence = ["tools/calendar-days"]
+
+  [[deliverables.requirements]]
+  id = "mass-today-option-order"
+  criterion = "tools/mass-today honors --date, --calendar and its output options whether they are given before or after the show subcommand; a test holds it."
+  status = "open"
+  evidence = ["tools/mass-today"]
+
+  [[deliverables.requirements]]
+  id = "rubrics-citations"
+  criterion = "The calendar-rubrics citations reported as differing are checked against the 1960 text: RGMR 434 b (AAS 52 p. 671) is the Mass rule for the second-class Sunday and stays; the Sunday Nativity Vigil case adds its direct locus, RG 30 a, beside RG 112 c."
+  status = "open"
+  evidence = ["src/sources/calendars/roman-1962/rubrics.yaml"]
+
+  [[deliverables.requirements]]
+  id = "pc-1969-latin"
+  criterion = "The postconciliar Christmas volume no longer prints Latin or close translation of the 1969 Calendarium Romanum (Universal Norms n. 33 and the Commentarius) without the qualified-basis notice the publication policy requires beside it: those passages are paraphrased and cited; the 1969 artifact records the 2026-12-09 page check; the leaf's content gates and builds pass."
+  status = "open"
+  evidence = ["src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/sections/14-history.tex"]
+
+  [[deliverables.requirements]]
+  id = "stephen-collect-hadrianum"
+  criterion = "A verified passage record holds the Hadrianum's St Stephen Collect, Da nobis quaesumus domine imitari quod colimus (Wilson 1915 p. 13), read on the page image; the postconciliar volume's audit rows and binding cite it instead of the uncorrected text layer."
+  status = "open"
+  evidence = ["src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/research/source-audit.md"]
+
+  [[deliverables.requirements]]
+  id = "source-record-housekeeping"
+  criterion = "The NPNF series 2 volume 14 new-york-1900 edition note no longer says no exact artifact is registered; the older Therese chapter V passage points to the checked one; the Bonaventure Legenda maior work records its composition date and basis; tools/source-library validate passes."
+  status = "open"
+  evidence = ["src/sources/works"]
+
+  [[deliverables.requirements]]
+  id = "stale-inventories"
+  criterion = "The GPT and Gemini publication inventories and the source-family-migration catalog snapshot are refreshed by their own tools, changing no publication, and make check-sources passes."
+  status = "open"
+  evidence = ["src/sources/inventories"]
+
+  [[deliverables.requirements]]
+  id = "install"
+  criterion = "Browser products are recorded, release bindings report 0 stale after a refresh scoped to this work's paths, and the corpus index is refreshed from committed inputs."
+  status = "open"
+  evidence = ["release/browser-products.json", "release/public-alpha.json"]
+
+[[deliverables]]
 id = "calendar-ics-feeds-2026-12-08"
 owner = "PROJECT-WORK.md"
 promise = "Create yearly 12-month subscribable iCalendar (.ics) calendar entries and generator tooling for the 1962 Roman Missal and Postconciliar Roman Missal calendars covering the next 10 years (2026-2036), with each day's primary feast and every secondary feast, source-grounded biographical blurbs on the saints, and byte-verified public-domain meditations from Church Fathers, saints, and renowned spiritual authors, reviewed by independent cold review and reconciled/pushed to main."

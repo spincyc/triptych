@@ -247,6 +247,49 @@ Found during the work and left for their owners (not changed here):
   until their owners reconcile them.
 - The Claude Advent volume's pre-existing `references-used` failure.
 
+The next section supersedes this list: each item is fixed there or found on
+inspection not to be a defect.
+
+## Known issues from the Christmas handbooks, 2026-12-09
+
+<!-- promised-deliverable: claude-christmas-known-issues-2026-12-09 -->
+
+**In progress on the workspace branch; not pushed.** On 2026-12-09 the
+maintainer asked for every known issue reported at the close of the
+Christmas handbooks to be fixed. The ledger entry lists the fixes and what
+proves each one.
+
+Upstream `main` already carries the corpus-index decision: `a059f366cd`
+raised `TOTAL_LIMIT` to 128 MiB after Catena Wave 5. This branch applies that
+line unchanged rather than merging all of `main`.
+
+Reported, then found on inspection not to be defects (no change made):
+- Holy Family psalms. The Year B and C psalms are stored as the Ordo's
+  Vulgate 104 and 83 and declared `psalm_numbering: vulgate` on the proper,
+  so every tool reads them as Hebrew 105 and 84. That is the documented
+  mechanism (`guidance/propers-for-agents.md`, "The psalm-numbering
+  situation"). Only the Mass's note misdescribed them, and that is fixed.
+- `calendar-rubrics` and RGMR 434 b. On a second-class Sunday it cites "RG
+  111; RGMR 434 b" for omitting Thomas, Silvester or Telesphorus. RGMR 434 b
+  (AAS 52 p. 671) is the Mass rule itself: "in dominicis II classis, nulla
+  alia admittitur oratio, praeter commemorationem festi II classis". The
+  citation is right.
+- `calendar-days` and Our Lady on Saturday. The tool places no Saturday
+  Office of Our Lady on any Saturday, and its `coverage` says why: no rule in
+  `guidance/liturgy/calendar-computation.md` dates that Mass. The 2–5 January
+  Saturdays are one case of that documented gap, not a separate error.
+  `calendar-rubrics` applies RG 78 and answers those days correctly.
+- `calendar-days`, unranked candidates. Listing a date's candidates without
+  ranking them is the tool's stated design ("Precedence is emitted only where
+  the guidance states it").
+- `calendar-days` and U.S. memorials. The postconciliar calendar files hold
+  the General Roman Calendar and no U.S. proper calendar, so no tool can show
+  U.S. memorials. Adding them would be a new data layer collated from the
+  U.S. proper calendar, not a fix.
+- `calendar-rubrics` modelling gaps the research noted: the dawn-Mass
+  commemoration of St Anastasia, and the Creed, Preface, Communicantes and
+  Te Deum. They are missing features, not wrong answers.
+
 ## Yearly 12-month liturgical iCalendar (.ics) feeds, 2026-12-08
 
 <!-- promised-deliverable: calendar-ics-feeds-2026-12-08 -->
