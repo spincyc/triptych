@@ -34,6 +34,19 @@ the Office of Readings author with a public-domain reading, and a prayer.
   project rendering. Benedict XVI, Francis, the *Directory on Popular Piety*,
   the *Book of Blessings*, *Marialis cultus*, *Sacrosanctum Concilium* and the
   English Code are described and cited only.
+- The 1969 *Calendarium Romanum* (the *Universal Norms* and the Consilium's
+  commentary) is described and cited only. Its first publication, Typis
+  Polyglottis Vaticanis 1969, falls within the Holy See twenty-year holding
+  (`src/sources/inventories/holy-see-twenty-year-term-rights-v1.toml`). On
+  2026-12-09 the registered scan (`ia-pdf-745b2e78`, sha256 verified) was read on
+  the page images: neither the title page nor its verso (scan pages 3–4) carries a
+  copyright notice. The scan's text layer has none anywhere, and its last pages are
+  the index and a blank cover. A text published on that holding must carry the
+  holding's notice beside the words (`guidance/liturgical-text-publication-policy.md`
+  §1, priority 6). The book therefore paraphrases the Norms and the commentary
+  rather than quoting them; an earlier draft had quoted them unmarked. The
+  artifact's `rights_status` stays `unresolved`: nothing is published on it, and
+  editing the record would move the fingerprints of every record that names it.
 - Scripture in English: Douay–Rheims (Challoner), Gutenberg 1581
   transcription, Vulgate psalm numbers and book names; standing notice in 05
   and in Appendix C that it is a study text and that the US *Lectionary for

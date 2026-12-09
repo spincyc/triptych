@@ -50,8 +50,8 @@ role = "official-control"
 states = ["cataloged", "acquired", "inspected", "verified"]
 verified_on = "2026-07-23"
 source_fingerprint = "sha256:1948ec8437574493ad66c9a7245df102242a2e05442f3d192dbc3a3fe316a7e0"
-claim_keys = ["c05-3-season-runs-evening-prayer-christmas", "c10-44-universal-norms-n-32-after", "c10-q51-christmas-time-runs-first-vespers", "c10-60-nativity-has-vigil-mass-three", "c10-61-octave-runs-christmas-day-1", "c10-67-holy-family-sunday-within-octave", "c10-69-1-january-solemnity-mary-mother", "c10-76-baptism-following-sunday-monday-when", "c14-111-1969-commentary-1-january-maternity", "c14-q122-also-commemorates-giving-most-holy", "c14-154-later-revisions-added-two-rules", "c29-76-apart-proper-solemnities-only-christmas", "c29-120-universal-norms-34-three-masses", "c35-10-holy-family-date-rule-30", "c90-36-when-epiphany-falls-2-january", "c90-203-seton-4-january-neumann-5"]
-context = "complete-text. Relied on in 05-to-the-reader, 10-the-birthday-of-the-head, 14-history, 29-law, 35-holy-family, 90-daily-readings (16 audit rows); first: The season runs from Evening Prayer on Christmas Eve to the Baptism of the Lord"
+claim_keys = ["c05-3-season-runs-evening-prayer-christmas", "c10-44-universal-norms-n-32-after", "c10-49-universal-norms-n-33-season-bounds", "c10-60-nativity-has-vigil-mass-three", "c10-61-octave-runs-christmas-day-1", "c10-67-holy-family-sunday-within-octave", "c10-69-1-january-solemnity-mary-mother", "c10-76-baptism-following-sunday-monday-when", "c14-111-1969-commentary-1-january-maternity", "c14-154-later-revisions-added-two-rules", "c29-76-apart-proper-solemnities-only-christmas", "c29-120-universal-norms-34-three-masses", "c35-10-holy-family-date-rule-30", "c90-36-when-epiphany-falls-2-january", "c90-203-seton-4-january-neumann-5"]
+context = "complete-text. Relied on in 05-to-the-reader, 10-the-birthday-of-the-head, 14-history, 29-law, 35-holy-family, 90-daily-readings (15 audit rows); first: The season runs from Evening Prayer on Christmas Eve to the Baptism of the Lord"
 
 [[bindings]]
 source_id = "passage.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2027.christmas-handbook-pc-proper-calendar-usa"
@@ -107,7 +107,7 @@ loci = ["nn. 32-38 (printed pp. 15-16)"]
 role = "official-control"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:3fe3e7d4ea2e972f6b023bacec0369e2b7576e426981060f816eb1269cdaa172"
-claim_keys = ["c10-44-universal-norms-n-32-after", "c10-q49-tempus-nativitatis-decurrit-i-vesperis", "c14-136-holy-family-sunday-within-octave"]
+claim_keys = ["c10-44-universal-norms-n-32-after", "c10-49-universal-norms-n-33-season-bounds", "c14-136-holy-family-sunday-within-octave"]
 context = "nn. 32-38 (printed pp. 15-16). Relied on in 10-the-birthday-of-the-head, 14-history (3 audit rows); first: Universal Norms n. 32: after the Paschal Mystery the Church holds nothing more venerable than the memory of th"
 
 [[bindings]]
@@ -293,8 +293,8 @@ loci = ["Caput II, 1. Festorum devotionis imminutio (printed pp. 66-67)"]
 role = "official-control"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:75b199b364d3ed638546aa9710af148895be2401b5e35525ef158fe6c14566c0"
-claim_keys = ["c14-68-holy-name-kept-whole-church", "c14-74-holy-family-whole-church-1921", "c14-111-1969-commentary-1-january-maternity", "c14-q119-festum-maternitatis-b-m-v", "c14-q120-feast-motherhood-blessed-virgin-mary", "c14-136-holy-family-sunday-within-octave"]
-context = "Caput II, 1. Festorum devotionis imminutio (printed pp. 66-67). Relied on in 14-history (6 audit rows); first: Holy Name kept by the whole Church from 1721"
+claim_keys = ["c14-68-holy-name-kept-whole-church", "c14-74-holy-family-whole-church-1921", "c14-111-1969-commentary-1-january-maternity", "c14-136-holy-family-sunday-within-octave"]
+context = "Caput II, 1. Festorum devotionis imminutio (printed pp. 66-67). Relied on in 14-history (4 audit rows); first: Holy Name kept by the whole Church from 1721"
 
 [[bindings]]
 source_id = "passage.catholic-church.commentarius-in-annum-liturgicum-instauratum.1969-calendarium-romanum-editio-typica.christmas-handbook-pc-tempus-nativitatis"
@@ -303,8 +303,8 @@ role = "official-control"
 states = ["cataloged", "acquired", "inspected", "verified"]
 verified_on = "2026-12-09"
 source_fingerprint = "sha256:2afad7622e6938dc269267ffbb2e7e317109ae552633895a32beb83d0769782b"
-claim_keys = ["c14-68-holy-name-kept-whole-church", "c14-91-1969-commentary-penitential-vigil-omnino", "c14-q93-instauratione-liturgica-omnino-abolita-est", "c14-q94-has-been-entirely-done-away", "c14-111-1969-commentary-1-january-maternity", "c14-q112-die-octava-nativitatis-1-ianuarii", "c14-q115-octave-day-nativity-1-january", "c14-129-holy-name-feast-suppressed-1969", "c14-q129-festum-ss-nominis-iesu-1721", "c14-q131-feast-most-holy-name-jesus", "c14-136-holy-family-sunday-within-octave", "c14-141-1969-commentary-explained-baptism-omitted", "c14-q142-festum-baptismatis-domini-illis-locis", "c14-q143-feast-baptism-lord-omitted-year"]
-context = "Caput I, II. Manifestationis Domini celebratio, 1. Tempus Nativitatis (printed pp. 60-61). Relied on in 14-history (14 audit rows); first: Holy Name kept by the whole Church from 1721"
+claim_keys = ["c14-68-holy-name-kept-whole-church", "c14-91-1969-commentary-penitential-vigil-omnino", "c14-111-1969-commentary-1-january-maternity", "c14-129-holy-name-feast-suppressed-1969", "c14-136-holy-family-sunday-within-octave", "c14-141-1969-commentary-explained-baptism-omitted"]
+context = "Caput I, II. Manifestationis Domini celebratio, 1. Tempus Nativitatis (printed pp. 60-61). Relied on in 14-history (6 audit rows); first: Holy Name kept by the whole Church from 1721"
 
 [[bindings]]
 source_id = "passage.catholic-church.missale-romanum.pustet-ratisbon-1862.gap-campaign-20261114-advent-christmas-mary-mother-of-god-main-collect"
@@ -1220,13 +1220,14 @@ claim_keys = ["c31-14-ephrem-hymn-5", "c31-q17-they-put-difference-gave-joseph"]
 context = "Ephraim Syrus, Hymns on the Nativity, Hymn V. Relied on in 31-dawn-and-day (2 audit rows); first: Ephrem, Hymn 5"
 
 [[bindings]]
-source_id = "artifact.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.pdf-text-layout-6ca97fd7"
-loci = ["VII Kal. Ian. Natale sancti Stephani, artifact lines 2859-2864 (Wilson p. 13)"]
+source_id = "passage.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.whole-missal-20261124-saint-stephen-first-martyr-collect"
+loci = ["Wilson, The Gregorian Sacramentary under Charles the Great (1915), printed p. 13, facsimile PDF p. 71; 26 December, Natale sancti Stephani, opening prayer, main text of H. A. Wilson’s 1915 edition."]
 role = "direct-witness"
-states = ["cataloged", "acquired", "inspected"]
-source_fingerprint = "sha256:0da5f3259e645fa4908aa632beef47483824fccf4e5b83ddc7e60b0f313fe9bb"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-24"
+source_fingerprint = "sha256:59bed5281cd4b690fef73d7ae85e6f51dd367852f177ee82d89928ee9a8f5457"
 claim_keys = ["c32-56-st-stephen-collect-da-nobis"]
-context = "VII Kal. Ian. Natale sancti Stephani, artifact lines 2859-2864 (Wilson p. 13). Relied on in 32-stephen (1 audit rows); first: St Stephen Collect Da nobis: a very old prayer, the same word for word in the Gregorian Sacramentary; Lasance'"
+context = "VII Kal. Ian. Natale sancti Stephani, opening prayer (Wilson p. 13; facsimile PDF p. 71). Relied on in 32-stephen (1 audit rows); first: St Stephen Collect Da nobis: a very old prayer, the same word for word in the Gregorian Sacramentary; Lasance'"
 
 [[bindings]]
 source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-51-acts-73f7a420"

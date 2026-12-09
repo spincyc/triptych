@@ -100,3 +100,15 @@ brought into line with the revised text.
 | V28, V29 | Prayer conclusions and V./R. marks; an orphaned line of grace. | Accepted. |
 | V30 | The precept sentence in a reflective passage. | Accepted: cut, the law appendix already stating it. |
 | V31 | A Seton passage framed as about Christmas Communion. | Accepted: framed by its date and occasion. |
+
+## Revision after review
+
+On 2026-12-09 the known-issues work changed two passages after both reviews.
+Each had quoted a Holy See text first published in 1931-1975 in Latin with the
+book's English. Rule 214 of the 1960 Breviary rubrics, in "About This Book",
+and the 1957 exhortation of *Sacram Communionem* to keep the old fast, in
+"Communion at Christmas", are now paraphrased and cited by number. Their only
+publication basis was the Holy See twenty-year holding, whose notice must stand
+beside any text published on it. The quotation rows `c95-q33`, `c95-q34`,
+`c26-q22` and `c26-q24` went with the quotations; `c95-31` and `c26-22` still
+bind the two texts. No other text changed.

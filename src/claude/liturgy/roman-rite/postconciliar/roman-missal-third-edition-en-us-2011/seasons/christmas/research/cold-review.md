@@ -115,3 +115,18 @@ revised text.
 | V29 | An act of spiritual communion urged without a received text. | Accepted: the instruction removed. |
 | V30 | Only one cycle's Gospel expounded. | Accepted: a short note for each cycle. |
 | V33 | The Advent holy-night gesture echoed. | Accepted: varied. |
+
+## Revision after review
+
+On 2026-12-09 the known-issues work changed seven passages after both reviews.
+Each had quoted the 1969 *Calendarium Romanum* in Latin with the book's English,
+or in the book's English alone: *Universal Norms* n. 33 in "The Birthday of the
+Head", and in "How the Church Came to Keep Christmas Time" the commentary on the
+vigil, on 1 January, on the Holy Name and on the Baptism, with the Norms on the
+Holy Name. They are now paraphrased and cited, and "About This Book" lists the
+Norms and the commentary among the documents described, not quoted. Their only
+publication basis was the Holy See twenty-year holding, whose notice must stand
+beside any text published on it; the page check behind that holding is recorded
+in `scope.md`. Thirteen quotation rows went with the quotations;
+`c10-49-universal-norms-n-33-season-bounds` takes the place of the n. 33 pair. The paraphrase rows that already bound each passage remain. No
+other text changed.
