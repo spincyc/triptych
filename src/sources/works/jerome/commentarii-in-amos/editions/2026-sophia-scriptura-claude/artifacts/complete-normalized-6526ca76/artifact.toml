@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.jerome.commentarii-in-amos.2026-sophia-scriptura-claude.complete-normalized-6526ca76"
+edition_id = "edition.jerome.commentarii-in-amos.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its English translation by Claude (Anthropic), notes, and structured data to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Translated from the published Latin of Migne, Patrologia Latina 25 (PL 25:1037a–1150a). https://sophiascriptura.com/fathers/jerome-commentarii-amos/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/jerome-commentarii-amos/read/"
+provenance = "Complete 66-unit published expression of Commentariorum in Amos prophetam libri tres (PL 25:1037a–1150a) extracted from the tracked raw language-specific JSON artifact, one paragraph per UTF-8 physical line without added modern headings or notes."
+retrieved = "2026-12-07"
+sha256 = "6526ca76e06e6938baafc85caedee046887256c195a4e64f0f3a25fcbc1b1ed4"
+byte_size = 316712
+path = "src/sources/works/jerome/commentarii-in-amos/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-6526ca76/source.txt"
+derived_from = "artifact.jerome.commentarii-in-amos.2026-sophia-scriptura-claude.complete-english-json-37e599d4"
+transformation = "Extract the English 't' field for all 66 units in canonical work order (0–3.9.14) from the tracked raw English JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated physical line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

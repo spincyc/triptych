@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.didymus-the-blind.fragmenta-in-psalmos.2026-sophia-scriptura-pg39-greek.complete-normalized-21571a8f"
+edition_id = "edition.didymus-the-blind.fragmenta-in-psalmos.2026-sophia-scriptura-pg39-greek"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "J.-P. Migne, ed., Patrologia Graeca 39 (Paris: Migne, 1858), cols. 1155–1616 and 1625 (Didymus, 'Expositio in Psalmos', from Balthasar Cordier's 1646 catena), printed edition is in the public domain in the United States. Sophia Scriptura presents an Internet Archive OCR transcription of public-domain page images (Greek column only) retaining the printed edition's public-domain status, while dedicating its own notes and structured data under CC0 1.0. https://sophiascriptura.com/fathers/didymus-fragmenta-psalmos/"
+rights_jurisdiction = "United States"
+source_url = "https://sophiascriptura.com/fathers/didymus-fragmenta-psalmos/read/"
+provenance = "Complete 391-section Greek expression of Didymus the Blind's Fragmenta in Psalmos (PG 39 cols. 1155–1616 and 1625, across 121 Psalms) extracted verbatim from the tracked raw Greek JSON artifact, one paragraph per UTF-8 physical line."
+retrieved = "2026-12-08"
+sha256 = "21571a8ffe622dc5ab424886bc53a6f01204a1c5a9f15ee55cfc00202f380302"
+byte_size = 774910
+path = "src/sources/works/didymus-the-blind/fragmenta-in-psalmos/editions/2026-sophia-scriptura-pg39-greek/artifacts/complete-normalized-21571a8f/source.txt"
+derived_from = "artifact.didymus-the-blind.fragmenta-in-psalmos.2026-sophia-scriptura-pg39-greek.complete-greek-json-627929a7"
+transformation = "Extract the Greek 'o' field for all 391 catena sections across 121 Psalms in ascending (psalm, verse) order from the tracked raw JSON artifact (removing 11 non-printing ASCII 0x01 DjVu control bytes inside unit 9.7 while preserving all Greek words and punctuation verbatim), split on line breaks into one UTF-8 LF-terminated physical line per paragraph, and normalize internal whitespace without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

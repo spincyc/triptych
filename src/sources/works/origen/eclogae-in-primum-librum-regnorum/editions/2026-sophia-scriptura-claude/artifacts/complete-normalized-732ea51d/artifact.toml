@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.origen.eclogae-in-primum-librum-regnorum.2026-sophia-scriptura-claude.complete-normalized-732ea51d"
+edition_id = "edition.origen.eclogae-in-primum-librum-regnorum.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its English translation by Claude (Anthropic), notes, and data to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/origen-eclogae-regnorum/"
+rights_jurisdiction = "International"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/origen-eclogae-regnorum/read/"
+provenance = "Complete 3-unit English expression (PG 12 cols. 991–995) in exact natural numerical order, preserving published paragraph breaks as individual UTF-8 lines."
+retrieved = "2026-12-08"
+sha256 = "732ea51d2aab4f7a932a25ce83e1c54d47ebc4877cf3a24a943ff7b55be8af3b"
+byte_size = 4564
+path = "src/sources/works/origen/eclogae-in-primum-librum-regnorum/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-732ea51d/source.txt"
+derived_from = "artifact.origen.eclogae-in-primum-librum-regnorum.2026-sophia-scriptura-claude.complete-english-json-56e869b0"
+transformation = "Extract the English 't' field for all 3 units in exact natural numerical order from the tracked raw English JSON artifact, split on blank-line paragraph boundaries, and normalize internal whitespace to one UTF-8 LF-terminated line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

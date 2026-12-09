@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.gregory-thaumaturgus.metaphrasis-in-ecclesiastem.2026-sophia-scriptura-claude.complete-normalized-c04e82f0"
+edition_id = "edition.gregory-thaumaturgus.metaphrasis-in-ecclesiastem.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its English translation by Claude (Anthropic), notes, and data to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/gregory-thaum-metaphrase-ecclesiastes/"
+rights_jurisdiction = "International"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/gregory-thaum-metaphrase-ecclesiastes/read/"
+provenance = "Complete 12-unit English expression (PG 10 cols. 985–1018) in exact natural numerical order, preserving published paragraph breaks as individual UTF-8 lines."
+retrieved = "2026-12-08"
+sha256 = "c04e82f02d6f6c9098b26fe17e0cf15d8b3217ec2192379109a0e8ac5f925f8f"
+byte_size = 35060
+path = "src/sources/works/gregory-thaumaturgus/metaphrasis-in-ecclesiastem/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-c04e82f0/source.txt"
+derived_from = "artifact.gregory-thaumaturgus.metaphrasis-in-ecclesiastem.2026-sophia-scriptura-claude.complete-english-json-117ecc2b"
+transformation = "Extract the English 't' field for all 12 units in exact natural numerical order from the tracked raw English JSON artifact, split on blank-line paragraph boundaries, and normalize internal whitespace to one UTF-8 LF-terminated line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

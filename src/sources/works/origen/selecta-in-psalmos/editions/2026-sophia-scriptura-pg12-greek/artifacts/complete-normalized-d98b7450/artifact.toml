@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.origen.selecta-in-psalmos.2026-sophia-scriptura-pg12-greek.complete-normalized-d98b7450"
+edition_id = "edition.origen.selecta-in-psalmos.2026-sophia-scriptura-pg12-greek"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "J.-P. Migne, Patrologiae cursus completus, Series Graeca 12 (Paris, 1862), cols. 1053–1686, is in the public domain in the United States; Sophia Scriptura's archive.org OCR Greek presentation and data are dedicated under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/origen-selecta-psalmos/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/origen-selecta-psalmos/read/"
+provenance = "Complete 280-unit Greek expression (PG 12 cols. 1053–1686) in exact natural numerical order, extracted verbatim from the tracked raw Greek JSON artifact."
+retrieved = "2026-12-08"
+sha256 = "d98b74506695ca7ffeb91866d3e8dcd64c7e9c485de584c44b882b15ec14fd43"
+byte_size = 1214995
+path = "src/sources/works/origen/selecta-in-psalmos/editions/2026-sophia-scriptura-pg12-greek/artifacts/complete-normalized-d98b7450/source.txt"
+derived_from = "artifact.origen.selecta-in-psalmos.2026-sophia-scriptura-pg12-greek.complete-greek-json-7dcc4d1d"
+transformation = "Extract the Greek 'o' field for all 280 units in exact natural numerical order from the tracked raw Greek JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

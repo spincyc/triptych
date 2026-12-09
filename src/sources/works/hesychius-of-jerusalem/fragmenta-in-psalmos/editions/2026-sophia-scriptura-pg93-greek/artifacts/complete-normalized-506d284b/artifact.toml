@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.hesychius-of-jerusalem.fragmenta-in-psalmos.2026-sophia-scriptura-pg93-greek.complete-normalized-506d284b"
+edition_id = "edition.hesychius-of-jerusalem.fragmenta-in-psalmos.2026-sophia-scriptura-pg93-greek"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "J.-P. Migne, Patrologia Graeca 93 (Paris, 1860), cols. 1179–1340, printed edition is in the public domain in the United States; Sophia Scriptura's Internet Archive OCR Greek transcription and data are dedicated under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/hesychius-jerusalem-fragmenta-psalmos/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/hesychius-jerusalem-fragmenta-psalmos/read/"
+provenance = "Complete 31-unit Greek expression (PG 93 cols. 1179–1340) in exact natural numerical order, extracted verbatim from the tracked raw Greek JSON artifact."
+retrieved = "2026-12-08"
+sha256 = "506d284bddb023fb46810d9701c683ad3730beb4ec559f0102e976413431da80"
+byte_size = 348867
+path = "src/sources/works/hesychius-of-jerusalem/fragmenta-in-psalmos/editions/2026-sophia-scriptura-pg93-greek/artifacts/complete-normalized-506d284b/source.txt"
+derived_from = "artifact.hesychius-of-jerusalem.fragmenta-in-psalmos.2026-sophia-scriptura-pg93-greek.complete-greek-json-b2ba242b"
+transformation = "Extract the Greek 'o' field for all 31 units in exact natural numerical order from the tracked raw Greek JSON artifact, split on blank-line paragraph boundaries, and normalize internal whitespace to one UTF-8 LF-terminated line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

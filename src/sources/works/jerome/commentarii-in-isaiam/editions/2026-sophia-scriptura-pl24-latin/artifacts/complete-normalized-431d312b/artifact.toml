@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.complete-normalized-431d312b"
+edition_id = "edition.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "J.-P. Migne, ed., Patrologiae cursus completus, series Latina, vol. 24 (Paris, 1845), PL 24:19a–678c, is in the public domain in the United States by publication date. Sophia Scriptura delivers the digitized Latin text under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0; https://creativecommons.org/licenses/by-sa/4.0/), which Triptych retains on the tracked Latin artifacts and passages. https://sophiascriptura.com/fathers/jerome-commentarii-isaiam/"
+rights_jurisdiction = "United States"
+license = "CC-BY-SA-4.0"
+source_url = "https://sophiascriptura.com/fathers/jerome-commentarii-isaiam/read/"
+provenance = "Complete 564-unit published expression of Commentariorum in Isaiam prophetam libri duodeviginti ad Eustochium (PL 24:19a–678c) extracted from the tracked raw language-specific JSON artifact, one paragraph per UTF-8 physical line without added modern headings or notes."
+retrieved = "2026-12-08"
+sha256 = "431d312bddcc4884a2aba7bc8ab622318f1e350aa5b60441960247a34485e21c"
+byte_size = 1737253
+path = "src/sources/works/jerome/commentarii-in-isaiam/editions/2026-sophia-scriptura-pl24-latin/artifacts/complete-normalized-431d312b/source.txt"
+derived_from = "artifact.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.complete-latin-json-0f87a3ce"
+transformation = "Extract the Latin 'o' field for all 564 units in canonical reading order from the tracked raw Latin JSON artifact, splitting on line breaks into one UTF-8 LF-terminated physical line per paragraph and normalizing internal horizontal whitespace without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

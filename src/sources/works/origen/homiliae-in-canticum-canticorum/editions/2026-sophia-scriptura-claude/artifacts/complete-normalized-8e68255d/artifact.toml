@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.origen.homiliae-in-canticum-canticorum.2026-sophia-scriptura-claude.complete-normalized-8e68255d"
+edition_id = "edition.origen.homiliae-in-canticum-canticorum.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its Claude English translation, notes, and structured data to the public domain under CC0 1.0. The underlying printed Latin of Jerome in Migne PL 23 is in the public domain. https://sophiascriptura.com/fathers/origen-homiliae-canticum/ https://creativecommons.org/publicdomain/zero/1.0/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+provenance = "Complete normalized English text of all 3 units (Jerome's preface 0 and Homilies 1–2), one physical line per unit in natural numerical reading order, preserving Sophia Scriptura's published wording."
+retrieved = "2026-12-07"
+sha256 = "8e68255dd055258099f10fe73894d451d4b5adcbcc73763bbb9e539807bf3c35"
+byte_size = 66057
+path = "src/sources/works/origen/homiliae-in-canticum-canticorum/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-8e68255d/source.txt"
+indexable = true
+encoding = "utf-8"
+source_url = "https://sophiascriptura.com/fathers/origen-homiliae-canticum/read/"
+derived_from = "artifact.origen.homiliae-in-canticum-canticorum.2026-sophia-scriptura-claude.source-json-0f0a5b81"
+transformation = "Extract the English text of each of the 3 units (0, 1, 2) from source.json in natural numerical order, normalize internal whitespace to single ASCII spaces without altering words, and emit one LF-terminated physical line per unit."

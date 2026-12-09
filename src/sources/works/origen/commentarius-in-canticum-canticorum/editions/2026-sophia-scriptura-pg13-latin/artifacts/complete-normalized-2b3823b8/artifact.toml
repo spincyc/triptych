@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.origen.commentarius-in-canticum-canticorum.2026-sophia-scriptura-pg13-latin.complete-normalized-2b3823b8"
+edition_id = "edition.origen.commentarius-in-canticum-canticorum.2026-sophia-scriptura-pg13-latin"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Rufinus's ancient Latin translation and the 1862 Paris printing of Migne PG 13 (cols. 61–198) are in the United States public domain; W. A. Baehrens, GCS 33 (1925), from which book.page numbering and scan-lost lines are drawn, is also public domain in the United States. Sophia Scriptura dedicates its structured data, notes, and publication to the public domain under CC0 1.0. https://sophiascriptura.com/fathers/origen-commentarius-canticum/ https://creativecommons.org/publicdomain/zero/1.0/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+provenance = "Complete normalized Latin text of all 183 Baehrens book.page units (0.61–3.241), one physical line per unit in natural numerical reading order, preserving Sophia Scriptura's published wording."
+retrieved = "2026-12-07"
+sha256 = "2b3823b81ca991f19c2e33a7c38f7d5598369530e3755cf720cff60f3c110178"
+byte_size = 340669
+path = "src/sources/works/origen/commentarius-in-canticum-canticorum/editions/2026-sophia-scriptura-pg13-latin/artifacts/complete-normalized-2b3823b8/source.txt"
+indexable = true
+encoding = "utf-8"
+source_url = "https://sophiascriptura.com/fathers/origen-commentarius-canticum/read/"
+derived_from = "artifact.origen.commentarius-in-canticum-canticorum.2026-sophia-scriptura-pg13-latin.source-json-093d5160"
+transformation = "Extract the Latin text of each of the 183 units from source.json in natural numerical book.page order (0.61–3.241), normalize internal whitespace to single ASCII spaces without altering words, and emit one LF-terminated physical line per unit."

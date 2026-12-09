@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.origen.fragmenta-in-canticum-canticorum.2026-sophia-scriptura-pg17-greek.complete-normalized-675ca719"
+edition_id = "edition.origen.fragmenta-in-canticum-canticorum.2026-sophia-scriptura-pg17-greek"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "J.-P. Migne, Patrologiae cursus completus, Series Graeca 17 (Paris, 1857), is in the public domain in the United States; Sophia Scriptura's Internet Archive OCR Greek presentation and data are dedicated under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/origen-fragmenta-canticum/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/origen-fragmenta-canticum/read/"
+provenance = "Complete 7-unit Greek expression (PG 17 (Migne 1857)) in exact natural numerical order, extracted verbatim from the tracked raw Greek JSON artifact."
+retrieved = "2026-12-08"
+sha256 = "675ca719a8739cd3c1cc1223fe191e0e8a000798d0f464a7b79ccc06796b7866"
+byte_size = 79977
+path = "src/sources/works/origen/fragmenta-in-canticum-canticorum/editions/2026-sophia-scriptura-pg17-greek/artifacts/complete-normalized-675ca719/source.txt"
+derived_from = "artifact.origen.fragmenta-in-canticum-canticorum.2026-sophia-scriptura-pg17-greek.complete-greek-json-33f73361"
+transformation = "Extract the Greek 'o' field for all 7 units in exact natural numerical order from the tracked raw Greek JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.hilary-of-poitiers.tractatus-super-psalmos.2026-sophia-scriptura-csel22-latin.complete-normalized-fd522d1d"
+edition_id = "edition.hilary-of-poitiers.tractatus-super-psalmos.2026-sophia-scriptura-csel22-latin"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "A. Zingerle, ed., S. Hilarii episcopi Pictaviensis Tractatus super psalmos, CSEL 22 (Vienna: Tempsky, 1891), printed edition is in the public domain; the digital Latin text presented by Sophia Scriptura is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). https://sophiascriptura.com/fathers/hilary-tractatus-psalmos/"
+rights_jurisdiction = "International"
+license = "CC-BY-SA-4.0"
+source_url = "https://sophiascriptura.com/fathers/hilary-tractatus-psalmos/read/"
+provenance = "Complete 1,199-section published expression of Hilary of Poitiers's Tractatus super Psalmos (Instructio 0.1–0.24 and surviving tractates on Pss 1–2, 9, 13–14, 51–69, 91, and 118–150; Zingerle CSEL 22) extracted from the tracked raw language-specific JSON artifact, one section per UTF-8 physical line without added editorial headings or notes."
+retrieved = "2026-12-08"
+sha256 = "fd522d1d248dd77086a6f559f1d44167cb11cd47cced6a93db33479fc4c0e892"
+byte_size = 1263957
+path = "src/sources/works/hilary-of-poitiers/tractatus-super-psalmos/editions/2026-sophia-scriptura-csel22-latin/artifacts/complete-normalized-fd522d1d/source.txt"
+derived_from = "artifact.hilary-of-poitiers.tractatus-super-psalmos.2026-sophia-scriptura-csel22-latin.complete-latin-json-228b780d"
+transformation = "Extract the Latin 'o' field for all 1,199 sections in exact numerical order (0.1–150.2) from the tracked raw Latin JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated physical line per section without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

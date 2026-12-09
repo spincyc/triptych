@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.ambrose.expositio-psalmi-cxviii.2026-sophia-scriptura-claude.complete-normalized-70f5ef4e"
+edition_id = "edition.ambrose.expositio-psalmi-cxviii.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_jurisdiction = "International"
+rights_basis = "Sophia Scriptura credits Claude (Anthropic, 2026-10-22) and dedicates its English translation, notes, and structured data to the public domain under CC0 1.0. https://sophiascriptura.com/fathers/ambrose-psalmo-118/ https://creativecommons.org/publicdomain/zero/1.0/"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/ambrose-psalmo-118/read/"
+provenance = "Complete 1925-section English expression (0.1.1–22.45.1) derived verbatim from the tracked raw English JSON artifact (1925 UTF-8 LF-delimited lines, one physical line per numbered section, without added headings or notes)."
+retrieved = "2026-12-08"
+sha256 = "70f5ef4ea0fde3528b73e01ebb40ea48a0c35a740453309f7f21f5db8e68ccdc"
+byte_size = 920541
+path = "src/sources/works/ambrose/expositio-psalmi-cxviii/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-70f5ef4e/source.txt"
+derived_from = "artifact.ambrose.expositio-psalmi-cxviii.2026-sophia-scriptura-claude.complete-english-json-b0294dbd"
+transformation = "Extract the English 't' field for all 1925 sections in ascending numerical order verified against Sophia Scriptura index HTML and normalize internal whitespace to one UTF-8 LF-terminated physical line per section without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

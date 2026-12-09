@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.methodius-of-olympus.fragmenta-in-iob.2026-sophia-scriptura-gcs27-greek.complete-normalized-4d034d73"
+edition_id = "edition.methodius-of-olympus.fragmenta-in-iob.2026-sophia-scriptura-gcs27-greek"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "G. Nathanael Bonwetsch, ed., Methodius, GCS 27 (Leipzig: Hinrichs, 1917), pp. 511–520, printed edition is in the public domain in the United States; Sophia Scriptura's Tesseract OCR Greek transcription from Internet Archive scans and data are dedicated under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/methodius-fragmenta/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/methodius-fragmenta/read/"
+provenance = "Complete 25-unit Greek expression (Bonwetsch, GCS 27 pp. 511–520) in exact natural numerical order, extracted verbatim from the tracked raw Greek JSON artifact."
+retrieved = "2026-12-08"
+sha256 = "4d034d737f5b99884a2e253a7f6864c6cc0007ccb98daacf137db6e08edc6003"
+byte_size = 17858
+path = "src/sources/works/methodius-of-olympus/fragmenta-in-iob/editions/2026-sophia-scriptura-gcs27-greek/artifacts/complete-normalized-4d034d73/source.txt"
+derived_from = "artifact.methodius-of-olympus.fragmenta-in-iob.2026-sophia-scriptura-gcs27-greek.complete-greek-json-f200d12b"
+transformation = "Extract the Greek 'o' field for all 25 units in exact natural numerical order from the tracked raw Greek JSON artifact, split on blank-line paragraph boundaries, and normalize internal whitespace to one UTF-8 LF-terminated line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-claude.complete-normalized-1aa6d664"
+edition_id = "edition.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its English translation by Claude (Anthropic), notes, and structured data to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Translated from the Bavarian State Library OCR Greek text of J.-P. Migne, ed., Patrologia Graeca 27 (Paris: Migne, 1857), cols. 55–546 (reprinting B. de Montfaucon, Paris, 1698). https://sophiascriptura.com/fathers/athanasius-expositiones-psalmos/"
+rights_jurisdiction = "International"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/athanasius-expositiones-psalmos/read/"
+provenance = "Complete 146-unit English expression of Expositiones in Psalmos (PG 27 cols. 59–546; Psalms 1–146, breaking off at Ps 146:8) extracted verbatim from the tracked raw English JSON artifact, one paragraph per UTF-8 physical line."
+retrieved = "2026-12-08"
+sha256 = "1aa6d664c732d8ff3575d995c852f4ae5b7627cccfc12084e808432c54c6f328"
+byte_size = 660311
+path = "src/sources/works/athanasius-of-alexandria/expositiones-in-psalmos/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-1aa6d664/source.txt"
+derived_from = "artifact.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-claude.complete-english-json-035ede3f"
+transformation = "Extract the English 't' field for all 146 Psalm units (1–146) in exact numerical order from the tracked raw JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated physical line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true
