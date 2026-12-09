@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Read a track of The Story of Salvation — twelve periods of Catholic salvation history in order, across seven Bible editions.">
 <title>A track of The Story of Salvation</title>
 <!-- The shared machinery first, then this section's colour. Both are local;
      the page makes no external request of any kind. -->
@@ -10,77 +11,112 @@
 <link rel="stylesheet" href="scripture.css">
 </head>
 <body class="track-page">
-<a class="skip-link" href="#reading">Skip to the content</a>
+<a class="skip-link" href="#reading">Skip to the reading</a>
 
 <div class="page-header">
-  <h1><span class="page-mark" aria-hidden="true">α</span><span id="track-name">Loading…</span></h1>
+  <h1><span id="track-name">The Story of Salvation</span></h1>
   <p class="lede" id="track-lede">
-    A track is one of the plan's three depths, read as a course: an orientation,
+    A track is one of the plan’s three depths, read as a course: an orientation,
     twelve periods, and the readings in order.
   </p>
 </div>
 
 <div id="banner" class="banner" role="status" hidden></div>
 
-<form id="controls" class="controls" aria-labelledby="controls-heading">
-  <h2 id="controls-heading" class="visually-hidden">Choose a track, a place in it, and a translation</h2>
+<details id="track-chrome" class="track-chrome" open>
+  <summary class="track-chrome-summary">Track, reading, translation &amp; periods</summary>
 
-  <!-- The track comes first: it decides which readings exist at all. -->
-  <div class="field field-narrow">
-    <label for="track-select">Track</label>
-    <select id="track-select" name="tier" disabled>
-      <option>Loading…</option>
-    </select>
-  </div>
+  <form id="controls" class="controls" aria-labelledby="controls-heading">
+    <h2 id="controls-heading" class="visually-hidden">Choose a track, a place in it, and a translation</h2>
 
-  <div class="field">
-    <label for="reading-select">Go to reading</label>
-    <select id="reading-select" name="reading" disabled>
-      <option>Loading…</option>
-    </select>
-  </div>
-
-  <div class="field">
-    <label for="bible-select">Translation</label>
-    <select id="bible-select" name="bible" disabled>
-      <option>Loading…</option>
-    </select>
-  </div>
-
-  <div class="field field-steps">
-    <span class="field-legend" id="step-legend">Step</span>
-    <div class="steps" role="group" aria-labelledby="step-legend">
-      <button type="button" id="prev-button" disabled>
-        <span aria-hidden="true">←</span> Previous
-      </button>
-      <button type="button" id="next-button" disabled>
-        Next <span aria-hidden="true">→</span>
-      </button>
+    <!-- The track comes first: it decides which readings exist at all. -->
+    <div class="field field-narrow">
+      <label for="track-select">Track</label>
+      <select id="track-select" name="tier" disabled>
+        <option value="">Needs JavaScript</option>
+      </select>
     </div>
-  </div>
-</form>
 
-<!-- The twelve periods are the spine of the story, so they are on screen
-     whatever the reader is looking at: the map does not disappear when you
-     walk into one of its regions. -->
-<nav id="rail" class="rail" aria-labelledby="rail-heading" hidden>
-  <h2 id="rail-heading" class="rail-heading">The periods</h2>
-  <ol id="rail-list" class="rail-list"></ol>
-</nav>
+    <div class="field">
+      <label for="reading-select">Go to reading</label>
+      <select id="reading-select" name="reading" disabled>
+        <option value="">Needs JavaScript</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label for="bible-select">Translation</label>
+      <select id="bible-select" name="bible" disabled>
+        <option value="">Needs JavaScript</option>
+      </select>
+    </div>
+
+    <div class="field field-steps">
+      <span class="field-legend" id="step-legend">Step</span>
+      <div class="steps" role="group" aria-labelledby="step-legend">
+        <button type="button" id="prev-button" disabled>
+          <span aria-hidden="true">←</span> Previous
+        </button>
+        <button type="button" id="next-button" disabled>
+          Next <span aria-hidden="true">→</span>
+        </button>
+      </div>
+    </div>
+  </form>
+
+  <!-- The twelve periods are the spine of the story, so they are on screen
+       whatever the reader is looking at: the map does not disappear when you
+       walk into one of its regions. -->
+  <nav id="rail" class="rail" aria-labelledby="rail-heading" hidden>
+    <h2 id="rail-heading" class="rail-heading">The periods</h2>
+    <ol id="rail-list" class="rail-list"></ol>
+  </nav>
+</details>
+
+<div id="mobile-bar" class="mobile-reading-bar" hidden>
+  <button type="button" id="mobile-prev" class="mobile-step" disabled aria-label="Previous reading">
+    <span aria-hidden="true">←</span> Prev
+  </button>
+  <span id="mobile-position" class="mobile-position"></span>
+  <button type="button" id="mobile-next" class="mobile-step" disabled aria-label="Next reading">
+    Next <span aria-hidden="true">→</span>
+  </button>
+  <button type="button" id="mobile-options-toggle" class="mobile-options-toggle" aria-expanded="false" aria-controls="track-chrome">
+    Track &amp; options
+  </button>
+</div>
 
 <!-- The content is not itself a live region: replacing it would read a whole
      passage aloud on every change. The shared script announces a one-line
      summary through #reading-status instead. -->
 <main id="reading" class="reading" tabindex="-1" aria-busy="false">
-  <p class="placeholder">Loading the track…</p>
+  <p class="placeholder">Choose a track and reading above when JavaScript is enabled.</p>
+  <noscript>
+    <section class="noscript-note" aria-label="Static track editions">
+      <p>
+        This interactive track reader needs JavaScript to assemble each reading
+        from the Bible chapter archive. Without JavaScript, you can read the
+        complete static HTML tracks directly:
+      </p>
+      <ul>
+        <li><a href="../reading-plans/narrative-spine-landmarks-douay-rheims.html">Landmarks — Douay-Rheims</a> · <a href="../reading-plans/narrative-spine-landmarks-king-james-version.html">King James</a></li>
+        <li><a href="../reading-plans/narrative-spine-story-douay-rheims.html">The Story — Douay-Rheims</a> · <a href="../reading-plans/narrative-spine-story-king-james-version.html">King James</a></li>
+        <li><a href="../reading-plans/narrative-spine-full-account-douay-rheims.html">The Full Account — Douay-Rheims</a> · <a href="../reading-plans/narrative-spine-full-account-king-james-version.html">King James</a></li>
+      </ul>
+      <p><a href="./">Return to The Story of Salvation overview</a></p>
+    </section>
+  </noscript>
 </main>
 
 <div class="page-footer" role="region" aria-label="Editorial notes and navigation">
   <nav class="page-footer-nav" aria-label="Other readers">
+    <a href="./">The Story of Salvation</a>
+    <a href="../library/scripture.html">Scripture Library</a>
+    <a href="calendars/index.html">Reading Plan Calendars (.ics)</a>
+    <a href="../catena/">Catena Omnia</a>
     <a href="../liturgy/day.html">Today’s Missal</a>
     <a href="../liturgy/">The Propers of the Mass</a>
-    <a href="./">The Story of Salvation</a>
-    <a href="../catena/">Catena Omnia</a>
+    <a href="../liturgy/calendars/index.html">Liturgical Calendars (.ics)</a>
     <a href="../history/?view=timeline">Eucharistic Books Through History</a>
     <a href="../law/">The Code, Canon by Canon</a>
     <a href="../texts/">Every Document</a>

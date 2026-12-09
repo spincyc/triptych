@@ -15,14 +15,14 @@
  * renderings are the shared machinery's and are used, never re-implemented.
  *
  * TIERS ARE CUMULATIVE, AND THE DIRECTION MATTERS. `landmarks` is the smallest
- * set and `year` is everything; each reading is marked with the tier at which
+ * set and `full-account` is everything; each reading is marked with the tier at which
  * it FIRST appears, and appears in no other. So a track means every reading
  * marked at its tier AND at every tier above it — landmarks at the story
  * track, landmarks and story at the full-account track — in `order` sequence.
  *
  * Getting this backwards inverts the plan without erroring: the reader asks for
- * the 36-reading landmarks track and is handed the 357-reading full account, or asks for the
- * year and is handed the skeleton. Both look like a working plan. Hence the
+ * the 48-reading landmarks track and is handed the 365-reading full account, or asks for the
+ * full account and is handed the skeleton. Both look like a working plan. Hence the
  * explicit sequence below, ranked smallest-first, and the check that the count
  * computed here matches the count the plan's own `tiers` block declares.
  * ======================================================================== */
@@ -36,6 +36,54 @@ window.ScripturePlan = (function () {
   const PLAN_PATH = 'structure/readings/' + PLAN + '.json';
 
   const TIER_SEQUENCE = ['landmarks', 'story', 'full-account'];
+
+  const STORAGE_KEY = 'triptych.scripture.v1';
+
+  // Exact 73-book Catholic canon order matching `scripts/_canon.py`, used to
+  // resolve `structure/paragraphs/<edition>/<NN-book>/<NNN>.json` paths
+  // deterministically without fetching `structure/catena/index.json`.
+  const CANON_TOKENS = [
+    'Gen', 'Ex', 'Lev', 'Num', 'Deut', 'Jos', 'Judg', 'Ruth',
+    '1Kings', '2Kings', '3Kings', '4Kings', '1Par', '2Par', '1Esd', '2Esd',
+    'Tob', 'Jdt', 'Esth', 'Job', 'Ps', 'Prov', 'Eccles', 'Cant', 'Wis', 'Ecclus',
+    'Is', 'Jer', 'Lam', 'Bar', 'Ezech', 'Dan', 'Os', 'Joel', 'Amos', 'Abd',
+    'Jon', 'Mich', 'Nah', 'Hab', 'Soph', 'Agg', 'Zach', 'Mal', '1Mach', '2Mach',
+    'Matt', 'Mark', 'Luke', 'John', 'Acts', 'Rom', '1Cor', '2Cor', 'Gal', 'Eph',
+    'Phil', 'Col', '1Thess', '2Thess', '1Tim', '2Tim', 'Tit', 'Philem', 'Heb',
+    'James', '1Pet', '2Pet', '1John', '2John', '3John', 'Jude', 'Apoc'
+  ];
+
+  function canonBookPath(token) {
+    const pos = CANON_TOKENS.indexOf(token);
+    if (pos < 0) return null;
+    const num = String(pos + 1).padStart(2, '0');
+    const match = /^(\d+)(.+)$/.exec(token);
+    const stem = match ? match[2].toLowerCase() + '-' + match[1] : token.toLowerCase();
+    return num + '-' + stem;
+  }
+
+  /**
+   * Resolve a chapter's paragraph-breaks JSON path from `structure/paragraphs/index.json`,
+   * or return `null` when the index lists no breaks for that edition/book/chapter.
+   */
+  function paragraphFilePath(index, bibleId, token, chapter) {
+    if (!index || typeof index !== 'object' || !index.editions) return null;
+    if (!bibleId || !Object.prototype.hasOwnProperty.call(index.editions, bibleId)) return null;
+    const edition = index.editions[bibleId];
+    if (!edition || typeof edition !== 'object' || typeof edition.path !== 'string') return null;
+    const bookPath = canonBookPath(token);
+    const chapterNum = Number(chapter);
+    if (!bookPath || !Number.isInteger(chapterNum) || chapterNum < 1) return null;
+    if (edition.chapters && typeof edition.chapters === 'object') {
+      if (!Object.prototype.hasOwnProperty.call(edition.chapters, token)) return null;
+      const present = edition.chapters[token];
+      if (!Array.isArray(present) || present.indexOf(chapterNum) < 0) return null;
+    }
+    const width = Number.isInteger(index.chapter_digits) && index.chapter_digits > 0
+      ? index.chapter_digits
+      : 3;
+    return edition.path + bookPath + '/' + String(chapterNum).padStart(width, '0') + '.json';
+  }
 
   /**
    * Where a tier sits in the nesting, smallest first.
@@ -60,6 +108,8 @@ window.ScripturePlan = (function () {
       book: reading.book || null,
       token: reading.token || null,
       loci: reading.loci || {},
+      edition_loci: reading.edition_loci || null,
+      refused: reading.refused || null,
       unresolved: reading.unresolved || null
     };
   }
@@ -75,7 +125,10 @@ window.ScripturePlan = (function () {
     const numbering = (plan && plan.numbering) || 'vulgate';
     const picked = T.lociFor(readingCitation(reading), numbering);
     if (!picked.loci) return reading.book || reading.token || '';
-    return T.formatLoci(picked.loci, { book: reading.book || reading.token });
+    return T.formatLoci(picked.loci, {
+      book: reading.book || reading.token,
+      ownerToken: reading.token || null
+    });
   }
 
   /** Distinct chapters a set of readings touches, in the plan's numbering. */
@@ -90,7 +143,7 @@ window.ScripturePlan = (function () {
    * A track is a tier read as a course: its readings in plan order, cut into
    * the twelve periods, with every position a page needs to state already
    * computed. Building one walks the whole plan, so tracks are built once and
-   * held; a reader stepping through 357 readings must not pay for that on
+   * held; a reader stepping through 365 readings must not pay for that on
    * every step.
    * --------------------------------------------------------------------- */
 
@@ -109,6 +162,25 @@ window.ScripturePlan = (function () {
     const declared = tierBlock(plan, tier).label;
     if (declared) return String(declared);
     return tier ? T.titleCase(tier) : 'All';
+  }
+
+  /**
+   * Grammatically sound track name with article: "the Landmarks track" /
+   * "The Landmarks track", "The Story track", "The Full Account track".
+   * Prevents doubled articles ("the The Story track" / "The The Full Account track").
+   */
+  function trackPhrase(viewOrLabel, options) {
+    const raw = typeof viewOrLabel === 'string'
+      ? viewOrLabel
+      : (viewOrLabel && viewOrLabel.label) || '';
+    const label = String(raw).trim();
+    const cap = Boolean(options && options.capitalize);
+    if (!label) return cap ? 'The track' : 'the track';
+    if (/^the\s+/i.test(label)) {
+      const normalized = cap ? 'The ' + label.slice(4) : label;
+      return normalized + ' track';
+    }
+    return (cap ? 'The ' : 'the ') + label + ' track';
   }
 
   /** The tiers this plan offers, smallest first. */
@@ -204,6 +276,141 @@ window.ScripturePlan = (function () {
     return view.periods.find((period) => period.key === String(key)) || null;
   }
 
+  /** Find the narrowest track that holds a reading key, or null if absent from the plan. */
+  function findReadingAcrossTiers(plan, key) {
+    const wanted = String(key);
+    for (const tier of tiers(plan)) {
+      const view = track(plan, tier);
+      const entry = entryAt(view, wanted);
+      if (entry) return { track: view, entry: entry };
+    }
+    return null;
+  }
+
+  function printVolumeHref(tier, editionId) {
+    return '../reading-plans/' + encodeURIComponent(PLAN) + '-' +
+      encodeURIComponent(tier) + '-' +
+      encodeURIComponent(editionId || 'douay-rheims') + '.html';
+  }
+
+  function catenaChapterHref(token, chapter, bibleId) {
+    const parts = [
+      'book=' + encodeURIComponent(String(token)),
+      'chapter=' + encodeURIComponent(String(chapter))
+    ];
+    if (bibleId) parts.push('bible=' + encodeURIComponent(String(bibleId)));
+    return '../catena/#' + parts.join('&');
+  }
+
+  /* ------------------------------------------------------------------------
+   * Optional browser-local persistence (always yields to explicit URL hash)
+   * --------------------------------------------------------------------- */
+
+  function readStore() {
+    try {
+      if (typeof window === 'undefined' || !window.localStorage) return {};
+      const raw = window.localStorage.getItem(STORAGE_KEY);
+      if (!raw) return {};
+      const parsed = JSON.parse(raw);
+      return parsed && typeof parsed === 'object' && !Array.isArray(parsed) ? parsed : {};
+    } catch (_error) {
+      return {};
+    }
+  }
+
+  function writeStore(data) {
+    try {
+      if (typeof window === 'undefined' || !window.localStorage) return;
+      window.localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+    } catch (_error) {
+      // Private browsing / quota errors degrade silently to session-only memory.
+    }
+  }
+
+  function planBucket(store) {
+    const plans = store.plans && typeof store.plans === 'object' ? store.plans : {};
+    const bucket = plans[PLAN] && typeof plans[PLAN] === 'object' ? plans[PLAN] : {};
+    return bucket;
+  }
+
+  function savedBible() {
+    const store = readStore();
+    return typeof store.bible === 'string' && store.bible ? store.bible : null;
+  }
+
+  function saveBible(bibleId) {
+    if (!bibleId) return;
+    const store = readStore();
+    store.bible = String(bibleId);
+    writeStore(store);
+  }
+
+  function lastPlace() {
+    const bucket = planBucket(readStore());
+    const last = bucket.last;
+    if (!last || typeof last !== 'object') return null;
+    if (typeof last.tier !== 'string' || typeof last.readingKey !== 'string') return null;
+    return last;
+  }
+
+  function saveLastPlace(info) {
+    if (!info || !info.tier || !info.readingKey) return;
+    const store = readStore();
+    if (!store.plans || typeof store.plans !== 'object') store.plans = {};
+    if (!store.plans[PLAN] || typeof store.plans[PLAN] !== 'object') store.plans[PLAN] = {};
+    store.plans[PLAN].last = {
+      tier: String(info.tier),
+      readingKey: String(info.readingKey),
+      index: Number(info.index) || 1,
+      total: Number(info.total) || 0,
+      title: String(info.title || ''),
+      reference: String(info.reference || ''),
+      periodLabel: String(info.periodLabel || '')
+    };
+    writeStore(store);
+  }
+
+  function isRead(readingKey) {
+    const bucket = planBucket(readStore());
+    const read = bucket.read && typeof bucket.read === 'object' ? bucket.read : {};
+    return read[String(readingKey)] === true;
+  }
+
+  function toggleRead(readingKey) {
+    const key = String(readingKey);
+    const store = readStore();
+    if (!store.plans || typeof store.plans !== 'object') store.plans = {};
+    if (!store.plans[PLAN] || typeof store.plans[PLAN] !== 'object') store.plans[PLAN] = {};
+    if (!store.plans[PLAN].read || typeof store.plans[PLAN].read !== 'object') {
+      store.plans[PLAN].read = {};
+    }
+    const next = store.plans[PLAN].read[key] !== true;
+    if (next) store.plans[PLAN].read[key] = true;
+    else delete store.plans[PLAN].read[key];
+    writeStore(store);
+    return next;
+  }
+
+  function readCount(view) {
+    const bucket = planBucket(readStore());
+    const read = bucket.read && typeof bucket.read === 'object' ? bucket.read : {};
+    let count = 0;
+    for (const entry of (view && view.readings) || []) {
+      if (read[entry.key] === true) count += 1;
+    }
+    return count;
+  }
+
+  function periodReadCount(period) {
+    const bucket = planBucket(readStore());
+    const read = bucket.read && typeof bucket.read === 'object' ? bucket.read : {};
+    let count = 0;
+    for (const entry of (period && period.readings) || []) {
+      if (read[entry.key] === true) count += 1;
+    }
+    return count;
+  }
+
   /**
    * Check the file against itself: the cumulative count at each tier, computed
    * from the readings, against the count the `tiers` block declares. A plan
@@ -254,8 +461,8 @@ window.ScripturePlan = (function () {
     if (days < 14) return plural(days, 'day');
     if (days < 70) return plural(days, 'day') + ' — about ' +
       plural(Math.round(days / 7), 'week');
-    // 357 days is a year with eight days to spare, and calling it twelve
-    // months makes the fullest track sound longer than the plan says it is.
+    // 365 days is a full year; calling a near-year count "12 months" makes
+    // the fullest track sound slightly off from its annual framing.
     if (days < 330) return plural(days, 'day') + ' — about ' +
       plural(Math.round(days / 30.4), 'month');
     const years = days / 365;
@@ -420,7 +627,7 @@ window.ScripturePlan = (function () {
           key: 'fallback-diagnostics',
           label: 'Fallback diagnostics (not part of any plan)',
           summary:
-            'Synthetic entries, marked at the overview tier so that they appear ' +
+            'Synthetic entries, marked at the Landmarks tier so that they appear ' +
             'at every tier. Each exercises a failure the pages must explain ' +
             'rather than swallow.',
           readings: [
@@ -486,14 +693,29 @@ window.ScripturePlan = (function () {
     id: PLAN,
     path: PLAN_PATH,
     TIER_SEQUENCE: TIER_SEQUENCE,
+    CANON_TOKENS: CANON_TOKENS,
     tierRank: tierRank,
     load: load,
     tiers: tiers,
     tierLabel: tierLabel,
+    trackPhrase: trackPhrase,
     tierBlock: tierBlock,
     track: track,
     entryAt: entryAt,
     periodAt: periodAt,
+    findReadingAcrossTiers: findReadingAcrossTiers,
+    printVolumeHref: printVolumeHref,
+    catenaChapterHref: catenaChapterHref,
+    canonBookPath: canonBookPath,
+    paragraphFilePath: paragraphFilePath,
+    savedBible: savedBible,
+    saveBible: saveBible,
+    lastPlace: lastPlace,
+    saveLastPlace: saveLastPlace,
+    isRead: isRead,
+    toggleRead: toggleRead,
+    readCount: readCount,
+    periodReadCount: periodReadCount,
     warnings: warnings,
     readingCitation: readingCitation,
     readingReference: readingReference,

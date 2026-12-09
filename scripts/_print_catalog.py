@@ -318,8 +318,16 @@ def _verse_html(edition, verses, paragraphs):
         elif (token, chapter, verse) in paragraphs:
             flush()
         mark = '¶ ' if paragraphs.get((token, chapter, verse)) == printed else ''
-        paragraph.append('<span class="verse"><sup class="verse-number">' + str(verse) +
-                         '</sup> ' + mark + html.escape(text) + '</span>')
+        paragraph.append(
+            '<span class="verse"><sup class="verse-number" aria-hidden="true">'
+            + str(verse)
+            + '</sup><span class="visually-hidden">Verse '
+            + str(verse)
+            + '. </span> '
+            + mark
+            + html.escape(text)
+            + '</span>'
+        )
     flush()
     return "\n".join(lines)
 
@@ -352,15 +360,16 @@ def _bible_sources(root, module, edition, records=None):
     return paths
 
 
-def _period_html(volume, period, readings):
+def _period_html(volume, period, readings, start_index=1):
     key = str(period["key"])
     _require(re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", key), "unsafe canonical period key")
     lines = ['<section data-volume-id="' + html.escape(volume.id, quote=True) +
              '" data-volume-period="' + key + '" data-volume-digest="' + volume.digest() + '"><h2>' +
              html.escape(str(period.get("label") or key)) + '</h2>', _paragraphs(period.get("summary", ""))]
-    for reading in readings:
+    for offset, reading in enumerate(readings):
+        track_num = start_index + offset
         lines += [f'<section id="reading-{reading["order"]}"><h3>' +
-                  html.escape(f'{reading["order"]}. {reading["title"]}') + '</h3>',
+                  html.escape(f'{track_num}. {reading["title"]}') + '</h3>',
                   '<p class="scripture-reference">' + html.escape(reading["cited"]) +
                   (' — here ' + html.escape(reading["here"]) if reading["here"] else '') + '</p>',
                   _paragraphs(reading["note"])]
@@ -378,7 +387,11 @@ def _volume_intro(volume):
     plan = volume.plan
     lines = [_paragraphs(plan.description(volume.tier))]
     if plan.omissions:
-        lines += ['<section><h2>What this plan does not read</h2>', _paragraphs(plan.omissions), '</section>']
+        lines += [
+            '<details class="scope-details"><summary>Scope and omissions</summary>',
+            _paragraphs(plan.omissions),
+            '</details>',
+        ]
     return "\n".join(lines)
 
 
@@ -389,8 +402,8 @@ def _volume_rights(volume):
         html.escape(str(volume.edition.record.get("publication", ""))) + '</p>',
         '<p>' + html.escape(rights["status"] + ' · ' + rights["jurisdiction"]) + '</p>',
         _paragraphs(rights["basis"]),
-        '<p>Unmarked paragraph divisions follow the tracked witness projection; ¶ reproduces this edition’s own printed paragraph mark.</p>',
-        '<p>The plan, periods, titles and notes are project-created content, CC BY 4.0. Source text retains its own rights.</p>',
+        '<p>Unmarked paragraph divisions follow shared reference-edition paragraphing; ¶ reproduces this edition’s own printed paragraph mark.</p>',
+        '<p>The reading sequence, periods, titles, and notes are project-created content, CC BY 4.0. Source text retains its own rights.</p>',
         '</footer>'])
 
 
@@ -408,7 +421,11 @@ def _reading_plan_pages(root):
             paths.add(plan.path.relative_to(root).as_posix())
             header = '<header><h1>' + html.escape(title) + '</h1></header>'
             intro, rights = _volume_intro(volume), _volume_rights(volume)
-            periods = [_period_html(volume, period, readings) for period, readings in volume.periods]
+            periods = []
+            running_index = 1
+            for period, readings in volume.periods:
+                periods.append(_period_html(volume, period, readings, start_index=running_index))
+                running_index += len(readings)
             article = '<article class="source-reader reading-plan" lang="' + html.escape(volume.edition.language) + '">'
             body = "\n".join([article, header, intro, *periods, rights, '</article>'])
             root_route = f"reading-plans/{volume.id}.html"
@@ -419,14 +436,51 @@ def _reading_plan_pages(root):
                 # A volume over the page budget reads as one page per period,
                 # each with the volume's rights; its root keeps the contents.
                 links, part_routes = [], []
-                for (period, _), content in zip(volume.periods, periods):
+                period_entries = list(volume.periods)
+                for idx, ((period, _), content) in enumerate(zip(period_entries, periods)):
                     key = period["key"]
                     part_route = f"reading-plans/{volume.id}/period-{key}.html"
                     part_routes.append(part_route)
                     part_title = f'{period["label"]} — {title}'
-                    part_body = "\n".join([article, '<header><h1>' + html.escape(part_title) + '</h1>',
-                        '<p><a href="../' + volume.id + '.html">Complete volume contents</a></p></header>',
-                        content, rights, '</article>'])
+                    nav_links = [
+                        '<a href="../' + volume.id + '.html">All periods</a>',
+                        '<a href="../../scripture/track.html#tier='
+                        + html.escape(tier, quote=True)
+                        + '&amp;period='
+                        + html.escape(key, quote=True)
+                        + '&amp;bible='
+                        + html.escape(name, quote=True)
+                        + '">Read interactively</a>',
+                    ]
+                    if idx > 0:
+                        prev_p = period_entries[idx - 1][0]
+                        nav_links.append(
+                            '<a href="period-'
+                            + html.escape(prev_p["key"], quote=True)
+                            + '.html">← '
+                            + html.escape(str(prev_p["label"]))
+                            + '</a>'
+                        )
+                    if idx + 1 < len(period_entries):
+                        next_p = period_entries[idx + 1][0]
+                        nav_links.append(
+                            '<a href="period-'
+                            + html.escape(next_p["key"], quote=True)
+                            + '.html">'
+                            + html.escape(str(next_p["label"]))
+                            + ' →</a>'
+                        )
+                    period_nav = '<nav class="period-nav" aria-label="Period navigation">' + " · ".join(nav_links) + '</nav>'
+                    part_body = "\n".join([
+                        article,
+                        '<header><h1>' + html.escape(part_title) + '</h1>',
+                        period_nav,
+                        '</header>',
+                        content,
+                        period_nav,
+                        rights,
+                        '</article>',
+                    ])
                     _require(len(part_body.encode("utf-8")) < 800_000,
                              f"canonical period exceeds the bounded HTML budget: {part_route}")
                     pages[part_route] = {"title": part_title, "html": part_body, "source_paths": sorted(paths)}

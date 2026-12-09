@@ -23,6 +23,7 @@
   const P = window.ScripturePlan;
 
   const content = document.getElementById('reading');
+  const planBody = document.getElementById('plan-body') || content;
   const lede = document.getElementById('plan-lede');
   let printReady = false;
   T.bindPrint({
@@ -61,6 +62,40 @@
     const anchor = T.el('a', className || null, text);
     anchor.href = href;
     return anchor;
+  }
+
+  function wrapTable(table) {
+    const box = T.el('div', 'table-scroll');
+    box.appendChild(table);
+    return box;
+  }
+
+  function resumeCard(plan) {
+    const saved = P.lastPlace();
+    if (!saved) return null;
+    const offered = P.tiers(plan);
+    if (offered.indexOf(saved.tier) < 0) return null;
+    const view = P.track(plan, saved.tier);
+    const entry = P.entryAt(view, saved.readingKey);
+    if (!entry) return null;
+
+    const card = T.el('section', 'resume-card');
+    card.setAttribute('aria-label', 'Continue where you left off');
+    card.appendChild(T.el('p', 'resume-label', 'Continue where you left off'));
+
+    const line = T.el('p', 'resume-title');
+    line.appendChild(link(
+      'Reading ' + entry.index + ' of ' + view.count + ' — ' + entry.title,
+      trackHref('#tier=' + encodeURIComponent(view.tier) + '&reading=' + encodeURIComponent(entry.key)),
+      'resume-link'
+    ));
+    card.appendChild(line);
+
+    const bits = [entry.reference, P.trackPhrase(view, { capitalize: true })];
+    const done = P.readCount(view);
+    if (done > 0) bits.push(done + ' of ' + view.count + ' marked read');
+    card.appendChild(T.el('p', 'resume-meta', bits.filter(Boolean).join(' · ')));
+    return card;
   }
 
   // One table rather than three cards and a table beside them. The figures
@@ -104,7 +139,7 @@
       previous = view.count;
     }
     table.appendChild(body);
-    return table;
+    return wrapTable(table);
   }
 
   function periodTable(plan, views) {
@@ -149,7 +184,7 @@
     body.appendChild(totals);
 
     table.appendChild(body);
-    return table;
+    return wrapTable(table);
   }
 
   function section(id, title) {
@@ -163,24 +198,29 @@
 
   function render(plan) {
     const views = P.tiers(plan).map((tier) => P.track(plan, tier));
-    T.clear(content);
+    T.clear(planBody);
 
-    lede.textContent = plan.plan
-      ? String(plan.plan)
+    const rawLede = plan.plan ? String(plan.plan).trim() : '';
+    const strippedLede = rawLede.replace(/^The Story of Salvation\s*[:—–-]\s*/i, '');
+    lede.textContent = strippedLede
+      ? strippedLede.charAt(0).toUpperCase() + strippedLede.slice(1)
       : 'An abridged reading of the story of salvation, at three depths.';
+
+    const resume = resumeCard(plan);
+    if (resume) planBody.appendChild(resume);
 
     const tracks = section('tracks', 'Three tracks, one story');
     tracks.appendChild(T.el('p', 'plan-lead',
       'The shorter tracks are not summaries of the longer ones: they are the ' +
       'same story told with fewer sittings.'));
     tracks.appendChild(trackTable(views));
-    content.appendChild(tracks);
+    planBody.appendChild(tracks);
 
     const periods = section('periods', 'The twelve periods');
     periods.appendChild(T.el('p', 'plan-lead',
       'Every track walks all twelve.'));
     periods.appendChild(periodTable(plan, views));
-    content.appendChild(periods);
+    planBody.appendChild(periods);
 
     if (plan.omissions) {
       const cost = section('omissions', 'What this plan does not read');
@@ -188,14 +228,14 @@
         'This account belongs at the front and not in a footnote. An ' +
         'abridgement is defined by what it drops, and a reader owed the story ' +
         'in order is also owed the bill for it.'));
-      cost.appendChild(P.prose(plan.omissions));
-      content.appendChild(cost);
-    }
-
-    if (plan.precedents) {
-      const from = section('precedents', 'Where the selection comes from');
-      from.appendChild(P.prose(plan.precedents));
-      content.appendChild(from);
+      const fold = T.el('details', 'omissions-fold');
+      fold.appendChild(T.el('summary', 'fold-summary',
+        'Read the full account of what this plan omits'));
+      const foldBody = T.el('div', 'fold-body');
+      foldBody.appendChild(P.prose(plan.omissions));
+      fold.appendChild(foldBody);
+      cost.appendChild(fold);
+      planBody.appendChild(cost);
     }
 
     const text = section('text', 'Text and numbering');
@@ -217,10 +257,10 @@
       'differ — the psalter is numbered one way in the Vulgate tradition and ' +
       'another in the Hebrew, and a reader who notices the disagreement is ' +
       'owed the reason rather than left to doubt one of them.'));
-    content.appendChild(text);
+    planBody.appendChild(text);
 
     content.setAttribute('aria-busy', 'false');
-    document.title = 'The Story of Salvation — Triptych';
+    document.title = 'The Story of Salvation · Triptych';
     T.statusLine(
       'The Story of Salvation, in ' + views.length + ' tracks: ' +
       views.map((view) => view.label + ', ' + view.count).join('; ') + '.'
@@ -228,11 +268,13 @@
   }
 
   async function start() {
-    // Load the Bible manifest and reading plan in parallel; both share the
-    // bootstrap inline fallback when opened off disk.
-    const [, loaded] = await Promise.all([T.loadBibles(), P.load()]);
+    content.setAttribute('aria-busy', 'true');
+    const loaded = await P.load();
+    T.doneBootstrapping();
     if (!loaded.ok) {
-      T.fail(loaded.message);
+      lede.textContent = 'The reading plan could not be loaded.';
+      T.fail(loaded.message, planBody);
+      content.setAttribute('aria-busy', 'false');
       return;
     }
 

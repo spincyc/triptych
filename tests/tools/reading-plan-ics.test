@@ -1,0 +1,14 @@
+#!/bin/sh
+set -eu
+
+ROOT="$(cd "$(dirname "$0")/../.." && pwd)"
+TMP="$(mktemp -d)"
+trap 'rm -rf "$TMP"' EXIT
+
+"$ROOT/tools/reading-plan-ics" --help >/dev/null
+"$ROOT/tools/reading-plan-ics" check --first 2027 --last 2027 --json >/dev/null
+"$ROOT/tools/reading-plan-ics" day --date 2027-01-01 --feed landmarks --plain >/dev/null
+"$ROOT/tools/reading-plan-ics" generate --feed landmarks --first 2027 --last 2027 --out "$TMP" --plain >/dev/null
+test -s "$TMP/landmarks-2027.ics"
+grep -q "BEGIN:VCALENDAR" "$TMP/landmarks-2027.ics"
+grep -q "END:VCALENDAR" "$TMP/landmarks-2027.ics"

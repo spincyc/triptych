@@ -7,6 +7,56 @@ handoff, and before reporting completion. “Published,” “built,” “commi
 
 Last reconciled: 2026-12-09.
 
+## The Story of Salvation cold review, full remediation, and yearly embedded `.ics` calendars, 2026-12-09
+
+<!-- promised-deliverable: story-of-salvation-calendars-2026-12-09 -->
+
+**Committed and locally verified on `feature/calendar-ics` (reconciled onto `origin/main` for publication).** On 2026-12-09 the
+maintainer requested (1) an independent full cold review of *The Story of
+Salvation* (appropriateness of readings, pace, structure, and UI quality),
+(2) an investigation into embedding the readings directly inside calendar
+entries so users can do their daily readings straight from their calendar app,
+and (3) yearly 12-month `.ics` calendars for reading the Bible in a year at
+each level — then approved full remediation of all cold-review findings ahead
+of publishing the calendars across 2026–2036.
+
+Delivered and locally verified on `feature/calendar-ics`:
+- Independent blind-reader cold review and post-remediation second-pass review
+  recorded in [cold-review.md](workflows/reviews/story-of-salvation-2026-12-09/cold-review.md)
+  covering content, appropriateness, pace, structure, editorial register, web/print
+  UI, and all 88 generated `.ics` feeds (initial 9 blocking, 20 substantive, and
+  12 minor findings plus 4 substantive and 5 minor second-pass findings — all fixed).
+- Remediated canonical reading plan `src/sources/reading-plans/narrative-spine.yaml`
+  and tooling (`tools/reading-plan`, `tools/typeset-bible`, `scripts/_print_catalog.py`,
+  `docs/reading-and-commentary.md`, `library/scripture.md`): exact **48 / 120 / 365**
+  cumulative nesting (`Landmarks`, `The Story`, `The Full Account`), 43 books,
+  14,247 verses (39.8% of the 73-book Challoner Douay-Rheims canon), balanced
+  pace (219–1,897w, CV 0.39), strictly chronological Period 11, Solomon moved
+  into `The United Monarchy`, true exilic hinges and `Revelation 21:1–22:5`
+  across all three tracks, open whole-chapter/whole-psalm bounds (0 refusals
+  on Douay-Rheims, American Douay, Clementine Vulgate, and KJV `Landmarks`/`The Story`),
+  restored KJV `"— here Psalms ..."` recast headers, zero `TRAP:`/Ascension/repo
+  leaks, and fixed `carried_reference()` disjoint-range handling.
+- Remediated Story of Salvation browser reader and print styles
+  (`src/web/browser/scripture/*`, `src/web/browser/shared/browser-core.{js,css}`,
+  `release/public-alpha/assets/site.css`, `tools/tests/test_scripture_browser_fixes.py`):
+  fixed `edition_loci`/`refused` stripping, Back-button history loop, doubled
+  `"The The ..."` headings, fail-closed invalid deep links and refusal-state recovery,
+  `#reading-select` deadlock, real biblical paragraph breaks, collapsible mobile
+  chrome, CSS Grid period rail, `localStorage` translation/resume/completion state,
+  per-chapter Catena Omnia links, WCAG AA contrast, and `@media print`.
+- Embedded full-text Story of Salvation `.ics` engine (`scripts/_reading_plan_ics.py`,
+  `tools/reading-plan-ics`, `tmt.json`, `tools/tests/test_reading_plan_ics.py`,
+  `tests/tools/reading-plan-ics.test`) and site integration in `tools/public-alpha`
+  (`scripture/calendars/index.html` + 88 deterministic yearly `.ics` feeds for
+  2026–2036, year-paced across all 12 months with automatic chapter/verse-boundary
+  Part 1/Part 2 splitting under 7,600 chars, `< 1 MB` Google-Calendar-safe feeds
+  including Q1–Q4 quarters + full-year Apple/Outlook and lightweight links options,
+  fail-closed `scripture/track.html` fragment validation, `deployment-reading-plan-ics`
+  wired into `Makefile`, refreshed `release/browser-products.json` and
+  `release/public-alpha.json`, and `tools/public-alpha verify --deployment-target github-pages`
+  passing cleanly).
+
 ## Claude Fourth Sunday of Advent major fixes, 2026-12-09
 
 <!-- promised-deliverable: claude-advent4-major-fixes-2026-12-09 -->

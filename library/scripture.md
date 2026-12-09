@@ -2,7 +2,7 @@
 
 [Return to the library](../README.md)
 
-[The Story of Salvation](../scripture/) offers three reading plans and a choice of translation; [Catena Omnia](../catena/) pairs each chapter of Scripture with patristic and theological commentary, oldest first.
+[The Story of Salvation](../scripture/) offers one chronological reading plan at three cumulative depths (48, 120, or 365 readings) across seven Bible translations, with [yearly subscribable `.ics` reading calendars](../scripture/calendars/index.html) carrying the full Douay-Rheims text inside each day's entry; [Catena Omnia](../catena/) pairs each chapter of Scripture with patristic and theological commentary, oldest first.
 For the history of complete versions, see [Biblical translation histories](historical-accounts.md#biblical-translation-histories).
 
 | Publication | ChatGPT | Claude | Gemini | Focus |

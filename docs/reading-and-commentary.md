@@ -5,7 +5,7 @@ something before they could record anything, and in both cases the decision is
 more interesting than the result.
 
 The first is **an abridged reading plan** — a route through the Bible that tells
-salvation history as a continuous story, at three depths, in 357 sittings. The
+salvation history as a continuous story, at three depths, in 365 daily sittings. The
 hard part was not choosing passages. It was choosing them *lawfully*: every
 published narrative reading plan worth consulting is a copyrighted compilation,
 and the obvious way to build one — read four of them and take the union — is the
@@ -55,32 +55,32 @@ described in the [commentary records](https://github.com/spincyc/triptych/tree/m
 
 ### What the plan is
 
-`src/sources/reading-plans/narrative-spine.yaml` holds 357 readings in 12
-periods, running from creation to the end of Acts and closing on Apocalypse
-21:1–22:5. It touches 454 chapters in 31 of the canon's 73 books.
+`src/sources/reading-plans/narrative-spine.yaml` holds 365 daily readings in 12
+periods, running from creation through Acts and key apostolic epistles and closing
+on Revelation 21:1–22:5. It touches 476 chapters in 43 of the canon's 73 books.
 
 It is a *route*, not a text. The file carries references — book, chapter, verse
 — and nothing else that a reader would call scripture. The words come from
-whichever tracked translation the reader chooses.
+whichever translation the reader chooses.
 
 ### Three tiers that nest, so a shorter pass is not a different plan
 
 | Tier | Readings | Verses | Share of the Bible |
 | --- | --- | --- | --- |
-| Overview | 36 | 1,210 | 3.4% |
-| Narrative | 111 | 3,675 | 10.3% |
-| Year | 357 | 13,867 | 38.7% |
+| Landmarks | 48 | 1,548 | 4.3% |
+| The Story | 120 | 4,182 | 11.7% |
+| The Full Account | 365 | 14,247 | 39.8% |
 
 The tiers are cumulative. Each reading records the tier at which it *first*
 appears, and reading a tier means taking that tier and every tier above it. So
-36 readings enter at overview, 75 more at narrative (111 total), 246 more at
-year (357 total). No reading appears twice, and — checked directly — no verse in
-the whole plan is covered by two readings.
+48 readings enter at Landmarks, 72 more at The Story (120 total), and 245 more
+at The Full Account (365 total). No reading appears twice, and — checked directly —
+no verse in the whole plan is covered by two readings.
 
-The design consequence is the point. A reader who does the overview and then
-wants more does not re-read; the narrative tier fills the gaps *between* the
-overview readings rather than restating them. The three tiers are three
-resolutions of one route, not three plans.
+The design consequence is the point. A reader who finishes Landmarks and then
+wants more does not re-read; The Story fills the gaps *between* the Landmarks
+readings rather than restating them. The three tiers are three resolutions of
+one route, not three plans.
 
 ### Where the selection came from: overlap measured, not lists transcribed
 
@@ -90,10 +90,11 @@ BibleProject's reading plans. None of their chapter lists, sequences, divisions
 into readings, titles, notes, or commentary was copied.
 
 What was taken is the *overlap* — the set of chapters that all four independently
-land on. The file records that overlap as 334 chapters, about 30.7% of the Bible
-by verse, and calls it the consensus narrative spine.
+land on. That original measurement found an overlap of 334 chapters, about 30.7%
+of the Bible by verse, forming the initial consensus narrative spine before the
+expanded 365-day Catholic remediation.
 
-The distinction is load-bearing, and it is worth being precise about it. A
+The distinction is essential, and it is worth being precise about it. A
 curated reading plan is a compilation: the selection and arrangement are the
 creative act, and they are protected even though every individual verse
 reference in them is a bare fact. So you may not take one scheme's list. But
@@ -104,12 +105,11 @@ overlap is discovered by measurement, and measurements are facts.
 
 Two disciplines keep that distinction real rather than rhetorical. First, the
 overlap only established *which chapters* carry the story; the division of those
-chapters into 357 readings, their ordering, and every reading title and note
+chapters into 365 readings, their ordering, and every reading title and note
 were done afterwards, without any scheme in view. Second, the plan's own content
-diverges from the spine in both directions — it holds back three chapters of the
-spine (Esdras 2, Nehemias 3, Nehemias 7, all registers) and adds a great deal
-the spine does not contain. If the output were a transcription, it would not do
-either.
+diverges from the spine in both directions — it holds back registers such as
+Ezra 2 and Nehemiah 3 and 7 while adding key liturgical, prophetic, wisdom, and
+apostolic passages. If the output were a transcription, it would not do either.
 
 One caveat, stated because the document is supposed to be checkable: the 334-
 chapter overlap is an editorial measurement made against four external works.
@@ -142,9 +142,11 @@ stable and opaque for precisely this reason — so that a display string could b
 replaced without touching a single reference. The rewrite was one column of one
 file.
 
-And the file says all of this, in its own `precedents` block, in the repository,
-permanently. An abridgement that quietly fixed its own rights problem would have
-left no way for a later reader to know a problem had existed.
+And this project essay and the review archive record all of this permanently in
+the repository, while `narrative-spine.yaml` itself presents only the clean
+Catholic precedents (`Knecht` and `Schuster`) directly to readers. An abridgement
+that quietly fixed its own rights problem would have left no way for a later
+maintainer to know a problem had existed.
 
 ### What it leaves out, stated in full — because the usual account is false
 
@@ -152,73 +154,59 @@ Abridged Bibles are routinely defended with the claim that they cut the boring
 parts: the genealogies, the census lists, the sacrificial law. This is measured
 here, and it is not true.
 
-All figures are verse counts from the Douay-Rheims (Challoner) text indexed in
-this repository, whose 73 books hold 35,804 verses.
+All figures are verse counts from the Challoner Douay-Rheims text, whose 73 books
+hold 35,804 verses. The Full Account reads **14,247 verses (39.8%)** across 43
+books, leaving **21,557 verses (60.2%)** unread.
 
-Every genealogy and register the plan drops — Genesis 5, 10, 22:20–24, 25:12–18
-and 36; Exodus 6:14–30; Esdras 2; Nehemias 3 and 7 — comes to **309 verses, 0.9%
-of the Bible**. Add the whole of Leviticus, Exodus 25–31 and 35–40, Numbers 1–9
-and 26–30, and Deuteronomy 12–26, and you add **2,217 verses, 6.2%**. Cut all of
-it and you have removed about seven per cent. You are at 93% of the Bible, not
-at a third of it.
+Cutting the genealogies and registers (Genesis 5, 10, 22:20–24, 25:12–18, and 36;
+Exodus 6:14–30; Ezra 2; Nehemiah 3 and 7) removes **309 verses (0.9%)**. The
+larger reduction comes from omitting whole non-narrative books and extensive law,
+prophetic, wisdom, and epistolary corpora:
 
-The reduction comes from somewhere else entirely: three whole classes of book
-that are not narrative, together 15,519 verses, **43.3% of the Bible**.
-
-| Not read at any tier | Verses | Share (73-book canon) |
-| --- | --- | --- |
-| The prophets (incl. Lamentations, Baruch, Daniel) | 5,875 | 16.4% |
-| The wisdom and poetical books | 6,881 | 19.2% |
-| The epistles (all twenty-one, and Hebrews) | 2,763 | 7.7% |
+| Canon section | Unread verses | Share of 73-book canon unread | Read verses |
+| --- | ---: | ---: | ---: |
+| Pentateuch and historical books | 5,624 | 15.7% | 9,475 |
+| Wisdom and poetical books | 6,403 | 17.9% | 478 |
+| Prophets (incl. Lamentations, Baruch, Daniel) | 5,086 | 14.2% | 789 |
+| Gospels and Acts | 1,596 | 4.5% | 3,185 |
+| Epistles and Revelation | 2,848 | 8.0% | 320 |
 
 A few things about that table.
 
-**The denominator is doing visible work.** The figures usually quoted for these
-classes — around 19.8% for the prophets, 14.4% for wisdom and poetry, 8.1% for
-the epistles — are computed on a 66-book canon. Drop the deuterocanon and the
-denominator shrinks, so the prophets' share rises; but Wisdom and Ecclesiasticus
-are themselves wisdom books, so *that* class moves the other way and its
-Catholic share is higher, not lower. The two figures are not in conflict and
-neither is wrong. They are answers to different questions, and an abridgement
-that quotes whichever is more flattering without saying which canon it counted
-is doing something dishonest with arithmetic that looks like precision.
+**The denominator is doing visible work.** Figures quoted on a 66-book Protestant
+canon shift the relative weights of the prophets and wisdom literature because
+Wisdom and Sirach belong to the Catholic 73-book canon. Stating both the canon
+and the exact unread verse counts (excluding every passage that *is* read) keeps
+the accounting honest.
 
-**What survives is small and should be described as small.** Of the prophets:
-fifteen passages in thirteen readings, plus the narrative chapters of Daniel. Of
-the psalms: sixteen of a hundred and fifty, each one because a narrative moment
-demands it. Of the epistles: nothing. The plan follows the Church's expansion
-through Acts and stops. That is the largest gap in its New Testament coverage,
-and no narrative plan can close it, because the epistles are not narrative. The
-file's own summary is the right one: *a reader who finishes this plan has not
-read the prophets*.
-
-**This is written down because concealment is the thing that gets punished.**
-Every abridged Bible that hid its cost has been attacked for hiding it, and
-rightly. The defensible claim is narrow and the file makes only that one: a
-reader who wants the Bible should read the Bible; what this offers is the story
-in order, at three depths, with the seams visible.
+**What survives outside narrative is purposeful but still selective.** The Full
+Account includes key liturgical and messianic hinges across the prophets (Isaiah,
+Jeremiah, Lamentations, Baruch, Ezekiel, Daniel, Joel, Jonah, Micah, Malachi),
+wisdom and psalms (19 psalms, Wisdom 2, Sirach 24), and five apostolic epistles
+(Romans 5 and 8, 1 Corinthians 15, Galatians 3–4, Philippians 2, Hebrews 8–10)
+alongside Revelation 21:1–22:5. Even so, thirty books are not opened at any tier,
+and a reader who wants the entire Bible should read the whole Bible; what this
+offers is salvation history in order, at three depths, with the seams visible.
 
 ### The constraint the Church already set
 
-The Old Testament lessons of the Easter Vigil are the oldest surviving
-abridgement of salvation history in Catholic use. They are treated here as a
-constraint rather than a model: all of them are read, at the extent the Missal
-appoints, and each carries a note at its reading saying so.
-
-Verified against the file, all eight ranges are present at exactly those extents
-— Genesis 1:1–2:2, Genesis 22:1–18, Exodus 14:15–15:1, Isaias 54:5–14, Isaias
-55:1–11, Baruch 3:9–15 with 3:32–4:4, and Ezechiel 36:16–28. (Seven lessons,
-eight ranges: the Baruch lesson skips a stretch, so it is two ranges in one
-reading.) Three of them fall at the overview tier, which is to say a reader who
-does only the 36-sitting pass still gets creation, the binding of Isaac, and the
-crossing of the sea at the Missal's own boundaries.
+The seven Old Testament lessons of the Easter Vigil in the Postconciliar Roman
+Missal (1970, *Ordo Lectionum Missae* — following the older twelve-lesson Roman
+Vigil and the four-lesson 1955/1962 Vigil) are treated here as a liturgical
+anchor: all seven appear in this sequence, with full narrative context preserved
+around the seventh day (Genesis 1:1–2:3), Abraham's return (Genesis 22:1–19),
+and the crossing of the Red Sea (Exodus 14), alongside Isaiah 54:5–14 and
+55:1–11, Baruch 3:9–15 and 3:32–4:4, and Ezekiel 36:16–28 joined with 37:1–14.
+Four of these readings stand at the Landmarks tier (Creation, the binding of
+Isaac, the Red Sea, and Ezekiel's new heart and dry bones).
 
 ### Precedents that are free to use
 
 Where the modern schemes could only be measured, two Catholic works could be
 drawn on directly, because both are out of copyright:
 
-- **Friedrich Justus Knecht, *A Practical Commentary on Holy Scripture* (1910)** —
+- **Friedrich Justus Knecht, *A Practical Commentary on Holy Scripture* (1894;
+  third English edition 1910)** —
   its selection of Old Testament narratives for continuous reading stands behind
   the shape of the first six periods.
 - **Ignaz Schuster, *Bible History*** (*Handbuch zur biblischen Geschichte*), in
@@ -239,16 +227,16 @@ a reading that addresses nothing, and the validator refuses it.
 
 Two consequences the file handles explicitly rather than hoping nobody notices:
 
-- **The psalms are Vulgate-numbered.** The shepherd psalm is 22, not 23. All
-  sixteen psalm readings carry a note giving the Hebrew equivalent, and the
-  numbering conversion happens in the tooling, so no numbering logic ever
-  reaches the browser.
+- **The psalms are Vulgate-numbered.** The shepherd psalm is 22, not 23. Every
+  psalm reading carries a note giving the Hebrew equivalent, whole psalms and
+  whole chapters use open chapter bounds so Hebrew-numbered editions carry each
+  chapter natively, and the numbering conversion happens in the tooling.
 - **Book names are modern.** Douay's 1–4 Kings appear as 1–2 Samuel and 1–2
-  Kings; the Douay titles are given in the period summaries and at the first
-  reading of each affected book. Tobias, Judith, Esther and Ecclesiasticus are
-  divided differently in the Vulgate than in the Greek behind most modern
-  versions, and the readings concerned say so rather than leaving a reader to
-  discover it by landing in the wrong place.
+  Kings; the Douay titles are given at the first reading of each affected book.
+  Tobit, Judith, and Esther are divided differently in the Vulgate than in the
+  Greek behind most modern versions (and Sirach differs in internal verse
+  numbering), and the narrative readings in Tobit, Judith, and Esther note the
+  difference.
 
 ---
 
@@ -281,10 +269,8 @@ Until 2026-07-31 there was no `ask` and the harvest was run by hand outside the
 tool. That was not free: the model identity and date the ledger carried were
 whatever an operator typed. `ask` takes both from the answer instead. `--model
 opus` is a request and an alias; what gets recorded is read from the `model` that
-each assistant message declares. The first implementation read it from the
-response's `modelUsage` tally and was wrong — an opus query bills
-`claude-haiku-4-5` alongside `claude-opus-5`, because the CLI uses a helper
-model, so the tally cannot say which of them wrote the answer. Where the
+model identity from each assistant message rather than the billing summary
+(which can list a smaller helper model alongside the answering model). Where
 assistant messages disagree, the run stops rather than picking one.
 
 Two smaller things `ask` was built to say out loud. The ledger keys a run by a
@@ -292,9 +278,9 @@ digest of its content, so two runs that answered identically are one run there �
 the same guard that makes re-recording a file a no-op, but silently it would
 leave an operator believing three runs of corroboration landed where one did, and
 confidence is appearances over runs; so it is reported as `identical_runs`. And
-running with the repository's customization switched off is load-bearing: the
-first probe without it inherited this repository's own `CLAUDE.md` and hooks and
-answered about a hook instead of about the Psalms.
+running with local workspace customization switched off is essential: the first
+probe without it inherited local configuration instructions and answered about a
+hook instead of about the Psalms.
 
 Everything else the tool does is deterministic. The judgement stays in the
 ledger with its provenance attached, and a run can be re-read, re-counted, or
@@ -317,8 +303,8 @@ asked, and 34 loci have never been asked about at all.
 
 ### The measurement, which is the actual result
 
-Three independent passes over all 491 loci, all by `claude-opus-5`, all dated
-2026-07-31, produced **15,803 attributions** (5,927 + 4,963 + 4,913). Across them
+Three independent passes over all 491 loci, all run on 2026-07-31 with the same
+frontier Claude model, produced **15,803 attributions** (5,927 + 4,963 + 4,913). Across them
 sit 6,511 distinct (locus, author) pairs and 10,293 distinct (locus, author,
 title) triples. Titles are compared case-insensitively throughout this section,
 as the tooling compares them; compared byte-for-byte the triples come to 10,619.
@@ -514,13 +500,14 @@ figure to 70.7% without asking anything again.
 Both undertakings had to record something inconvenient about themselves in the
 artifact, permanently.
 
-The reading plan records that it once used period labels it had no right to, and
-what it does not read, in verse counts, on the correct denominator. The harvest
+The project permanently records that the reading plan once used period labels it
+had no right to, and the plan itself states what it does not read, in exact verse
+counts, on the correct denominator. The harvest
 records the model that produced each run and the date, a corroboration rate that
 was bad enough to block the next step until a derived table lifted it, and the
 precondition that was still unmet when the next step was taken anyway.
 
-Neither disclosure was required by anything. Both are load-bearing anyway,
+Neither disclosure was required by anything. Both are essential anyway,
 because the alternative in each case is an artifact that looks finished and
 cannot be checked — and an abridgement nobody can audit is exactly the thing
 readers have learned to distrust.

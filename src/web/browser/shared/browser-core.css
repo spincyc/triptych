@@ -416,7 +416,7 @@ body:not(:has(> .site-header)) .skip-link:focus { left: 0; }
 
 .field-steps { flex: 0 0 auto; }
 
-.steps { display: flex; gap: 0.5rem; }
+.steps { display: flex; flex-wrap: wrap; gap: 0.5rem; }
 
 /* A button beside the selects is drawn as they are; its hover is the page
    actions' (site.css, "Page actions"), a faint wash of the section's accent.
@@ -586,6 +586,17 @@ body:not(:has(> .site-header)) .skip-link:focus { left: 0; }
   margin-right: 0.22em;
   color: var(--section-ink);
   user-select: none;
+}
+
+.psalm-superscription {
+  font-style: italic;
+  color: var(--ink-soft);
+}
+
+.passage .elision {
+  color: var(--ink-faint);
+  letter-spacing: 0.08em;
+  padding: 0 0.15em;
 }
 
 .composed {
@@ -868,7 +879,7 @@ body:not(:has(> .site-header)) .skip-link:focus { left: 0; }
   padding: 0;
   border: 0;
   background: none;
-  color: var(--section-accent);
+  color: var(--section-ink);
   font: inherit;
   font-size: 0.84rem;
   text-decoration: underline;
@@ -1052,7 +1063,17 @@ body:not(:has(> .site-header)) .skip-link:focus { left: 0; }
   .browser-print-enabled .back,
   .browser-print-enabled .rail,
   .browser-print-enabled .reading-foot,
-  .browser-print-enabled .page-footer-nav { display: none !important; }
+  .browser-print-enabled .page-footer-nav,
+  .browser-print-enabled .progress,
+  .browser-print-enabled .crumbs,
+  .browser-print-enabled .continuity,
+  .browser-print-enabled .period-steps,
+  .browser-print-enabled .reading-actions,
+  .browser-print-enabled .catena-links,
+  .browser-print-enabled .mobile-reading-bar,
+  .browser-print-enabled .track-chrome,
+  .browser-print-enabled .calendar-subscribe,
+  .browser-print-enabled .resume-card { display: none !important; }
   .browser-print-enabled .downloads { display: none !important; }
   .browser-print-enabled.sources-page #finder { display: none !important; }
 

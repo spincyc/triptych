@@ -23,7 +23,8 @@
 | **[Today’s Missal](liturgy/day.html)** | The Mass appointed for today, in both missals, with the rubric behind each choice. |
 | [The Propers of the Mass](liturgy/) | Any Mass, either missal. |
 | [Liturgical Calendars (.ics)](liturgy/calendars/index.html) | Subscribable yearly 12-month iCalendar feeds (2026–2036) for both missals, with primary and secondary feasts, saint biographies, and daily meditations. |
-| [The Story of Salvation](scripture/) | The abridged reading plan, at three depths. |
+| [The Story of Salvation](scripture/) | One chronological reading plan at three cumulative depths (48, 120, or 365 readings), across seven translations. |
+| [Story of Salvation Calendars (.ics)](scripture/calendars/index.html) | Yearly 12-month Bible-in-a-year `.ics` feeds (2026–2036) at every level, with the complete Douay-Rheims readings embedded inside each calendar entry. |
 | [Catena Omnia](catena/) | A chapter, and the commentary held on it, oldest first. |
 | [How the Missal Changed](history/?view=timeline) | Dated book states and specific changes within named traditions, with witnesses, evidence gaps and text comparisons. |
 | [Eucharistic Book Catalogue](history/?view=catalogue) | Historical book candidates across Catholic traditions, their sources, and gaps in coverage. |

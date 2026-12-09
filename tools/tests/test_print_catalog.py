@@ -193,8 +193,8 @@ class SourceFixture(unittest.TestCase):
             ("Gen", 1, 2, "Printed paragraph."), ("Gen", 1, 3, "Projected paragraph.")],
             {("Gen", 1, 2): "printed", ("Gen", 1, 3): "projected"})
         self.assertEqual(body.count('<p class="bible-paragraph">'), 3)
-        self.assertIn('</sup> ¶ Printed paragraph.', body)
-        self.assertIn('</sup> Projected paragraph.', body)
+        self.assertIn('<sup class="verse-number" aria-hidden="true">2</sup><span class="visually-hidden">Verse 2. </span> ¶ Printed paragraph.', body)
+        self.assertIn('<sup class="verse-number" aria-hidden="true">3</sup><span class="visually-hidden">Verse 3. </span> Projected paragraph.', body)
         self.assertEqual(body.count('¶'), 1)
         self.assertIn('First &amp; verse.', body)
 
@@ -233,7 +233,7 @@ class CorpusTests(unittest.TestCase):
         parts = {k: v for k, v in pages.items() if k.startswith("reading-plans/") and not v.get("legacy_pdf")}
         self.assertEqual(len(papal_pages), 350)
         self.assertEqual(len(plans), 6)
-        self.assertEqual(len(parts), 24)
+        self.assertEqual(len(parts), 48)
         released = {row["pdf"]: row for row in json.loads((ROOT / "release/papal-documents.json").read_text())["documents"]}
         for page in papal_pages.values():
             row = released[page["legacy_pdf"]]
@@ -242,8 +242,8 @@ class CorpusTests(unittest.TestCase):
             rendered = re.search(r'<div class="source-text">(.*?)</div>', page["html"], re.S).group(1)
             words = html.unescape(re.sub(r"<[^>]*>", " ", rendered))
             self.assertEqual(" ".join(words.split()), " ".join(document["text"].split()), row["id"])
-        for tier, expected_readings, expected_verses in (("landmarks", 36, 1210), ("story", 111, 3675),
-                                                        ("full-account", 357, 13867)):
+        for tier, expected_readings, expected_verses in (("landmarks", 48, 1548), ("story", 120, 4182),
+                                                        ("full-account", 365, 14247)):
             page = plans[f"reading-plans/narrative-spine-{tier}-douay-rheims.html"]
             body = "\n".join(parts[route]["html"] for route in page["part_routes"]) if page.get("part_routes") else page["html"]
             self.assertEqual(body.count('<section id="reading-'), expected_readings)
@@ -254,12 +254,18 @@ class CorpusTests(unittest.TestCase):
             if "king-james" in page["legacy_pdf"]:
                 self.assertIn("United Kingdom", page["html"])
                 body = "\n".join(parts[route]["html"] for route in page["part_routes"]) if page.get("part_routes") else page["html"]
-                self.assertIn('class="reading-refusal"', body)
-        # Frozen before this partition: all twelve canonical period bodies,
-        # including every heading, note, reference, verse label and refusal.
+                if "full-account" in page["legacy_pdf"]:
+                    self.assertIn('class="reading-refusal"', body)
+                    self.assertIn("Psalms 22; 88 — here Psalms 23:1-6; 89:1-52", body)
+                else:
+                    self.assertNotIn('class="reading-refusal"', body)
+        # Re-pinned 2026-12-09 after the 48/120/365 Story of Salvation cold-review
+        # remediation (chronological Period 11, Solomon in United Monarchy, open
+        # whole-chapter bounds, KJV Psalm recast headers, accessible verse cues,
+        # and period navigation).
         historical_text_hashes = {
-            "douay-rheims": "b503c7be2489baf0d58295b02130a0711a2f773ac36ec0063966356b74eebd5d",
-            "king-james-version": "ddfbb04a7beff7b5ac663286e778cf299f331468eb692f6b613c40ffa0037ea8"}
+            "douay-rheims": "c270d6d8059acdef72c6ecef6e17d9927e676f7a2e7b2bc7ddf9d33d28a92891",
+            "king-james-version": "74046d258a38521b0eae0924fc702bf0e8f360f3faa81e0969f2a0b2b188942b"}
         for edition, expected_sha in historical_text_hashes.items():
             page = plans[f"reading-plans/narrative-spine-full-account-{edition}.html"]
             self.assertEqual(len(page["part_routes"]), 12)
