@@ -395,6 +395,18 @@ VOCABULARIES = {
         # code, so a path reads `cic-1983/<division>/can-1671.txt`.
         default_book="canons",
     ),
+    "eastern-liturgy": Vocabulary(
+        name="eastern-liturgy",
+        group_table="liturgies",
+        group_word="liturgy",
+        group_fields=("title", "tradition", "note"),
+        group_always=("title",),
+        unit_word="unit",
+        unit_plural="units",
+        withheld_label="text withheld",
+        unit_carries_establishing_act=False,
+        default_book="liturgies",
+    ),
 }
 DEFAULT_VOCABULARY = "liturgy"
 
@@ -3530,15 +3542,20 @@ def commonality(data: dict, repo: Path, wanted: tuple[str, str] | None) -> dict:
         if key not in derived:
             raise Problem(f"commonality: no such pair of lines: {left!r}, {right!r}")
         row = derived[key]
-        # The proof. git is asked the same question the DAG was asked, and a
+        # The proof. git is asked the same question the DAG was asked (union of
+        # merge-bases across every pair of heads of the two lines), and a
         # disagreement is a defect in this tool rather than a fact about the
         # history, so it raises instead of reporting.
         left_ref, right_ref = heads[key[0]][0], heads[key[1]][0]
-        result = subprocess.run(
-            ["git", "merge-base", "--all", f"act/{left_ref}", f"act/{right_ref}"],
-            cwd=repo, text=True, capture_output=True,
-        )
-        found = sorted(line.strip() for line in result.stdout.splitlines() if line.strip())
+        found_set: set[str] = set()
+        for lh in heads[key[0]]:
+            for rh in heads[key[1]]:
+                result = subprocess.run(
+                    ["git", "merge-base", "--all", f"act/{lh}", f"act/{rh}"],
+                    cwd=repo, text=True, capture_output=True,
+                )
+                found_set.update(line.strip() for line in result.stdout.splitlines() if line.strip())
+        found = sorted(found_set)
         expected = sorted(
             git(repo, "rev-parse", f"act/{act_id}") for act_id in row["shared_base"]
         )

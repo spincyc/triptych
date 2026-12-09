@@ -12,42 +12,42 @@ stage_history_default_tradition = "roman-stages-pian"
 [[presentation_groups]]
 id = "alexandrian"
 label = "Alexandrian: Coptic and Ethiopian books"
-families = ["Alexandrian", "Alexandrian/Coptic", "Alexandrian/Ge'ez"]
+families = ["Alexandrian", "Alexandrian/Coptic", "Alexandrian/Ge'ez", "alexandrian-coptic", "alexandrian-ethiopian-eritrean"]
 
 [[presentation_groups]]
 id = "armenian"
 label = "Armenian liturgy"
-families = ["Armenian"]
+families = ["Armenian", "armenian-catholic", "armenian-lviv"]
 
 [[presentation_groups]]
 id = "byzantine"
 label = "Byzantine: Greek and Slavonic books"
-families = ["Byzantine"]
+families = ["Byzantine", "byzantine-roman-greek", "byzantine-ruthenian-ukrainian", "byzantine-ruthenian-pittsburgh", "byzantine-melkite", "byzantine-romanian-blaj", "byzantine-hungarian-hajdudorog", "byzantine-italo-albanian", "byzantine-slovak", "byzantine-belarusian", "byzantine-bulgarian", "byzantine-croatia-serbia", "byzantine-macedonian", "byzantine-russian", "byzantine-albanian"]
 
 [[presentation_groups]]
 id = "east-syriac"
 label = "East Syriac and Chaldean books"
-families = ["East Syriac", "East Syriac/Chaldean"]
+families = ["East Syriac", "East Syriac/Chaldean", "east-syriac-chaldean"]
 
 [[presentation_groups]]
 id = "syro-malabar"
 label = "Syro-Malabar liturgy"
-families = ["East Syriac/Syro-Malabar"]
+families = ["East Syriac/Syro-Malabar", "east-syriac-malabar"]
 
 [[presentation_groups]]
 id = "west-syriac"
 label = "West Syriac liturgy"
-families = ["West Syriac", "West Syriac/Syriac"]
+families = ["West Syriac", "West Syriac/Syriac", "west-syriac-catholic"]
 
 [[presentation_groups]]
 id = "maronite"
 label = "Maronite liturgy"
-families = ["West Syriac/Maronite"]
+families = ["West Syriac/Maronite", "west-syriac-maronite"]
 
 [[presentation_groups]]
 id = "syro-malankara"
 label = "Syro-Malankara liturgy"
-families = ["West Syriac/Syro-Malankara"]
+families = ["West Syriac/Syro-Malankara", "west-syriac-malankara"]
 
 [[presentation_groups]]
 id = "syriac-unresolved"
@@ -140,12 +140,12 @@ families = ["historic-york-use", "eboracensis"]
 [[presentation_groups]]
 id = "hereford"
 label = "Use of Hereford"
-families = ["historic-hereford-use"]
+families = ["historic-hereford-use", "herefordense"]
 
 [[presentation_groups]]
 id = "paris"
 label = "Use of Paris"
-families = ["historic-paris-use"]
+families = ["historic-paris-use", "parisiense"]
 
 [[presentation_groups]]
 id = "rouen"
@@ -218,7 +218,7 @@ families = ["premonstratensian", "praemonstratense"]
 [[presentation_groups]]
 id = "cistercian"
 label = "Cistercian books"
-families = ["cistercian"]
+families = ["cistercian", "cisterciense"]
 
 [[presentation_groups]]
 id = "cluniac"
@@ -562,6 +562,11 @@ table = "candidates"
 [[act_slices]]
 id = "latin-missal"
 path = "src/sources/inventories/latin-missal-acts-v1.toml"
+
+[[act_slices]]
+id = "eastern-liturgies"
+path = "src/sources/inventories/eastern-liturgies-acts-v1.toml"
+label = "Eastern Catholic liturgical act history"
 
 [[text_sets]]
 id = "roman-1962-proper-projection"

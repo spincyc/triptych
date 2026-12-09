@@ -34,6 +34,7 @@ PUBLISHED_REPO_ATLAS_BRANCH = "atlas"
 PUBLISHED_ACT_BRANCHES = {
     "latin-missal": "main",
     "roman-holy-week": "acts/roman-holy-week/typica",
+    "eastern-liturgies": "acts/eastern-liturgies/byzantine-roman-greek",
 }
 
 RITE_FAMILIES = (

@@ -1,10 +1,11 @@
 schema_version = 1
 record_type = "eucharistic-tradition-taxonomy"
-generated_on = "2026-11-25"
+generated_on = "2026-12-08"
 scope = "Reader-facing rite-family and geographic-region navigation index for all canonical timeline traditions; navigation metadata only, not canonical jurisdiction or lineage."
 
 [traditions]
 "aarhus-missal-leaves" = {rite_family = "western-local-uses", region = "central-northern-europe", subregion = "Denmark (Aarhus)"}
+"alexandrian-greek-patristic" = {rite_family = "alexandrian", region = "egypt-horn-of-africa", subregion = "Egypt & Alexandria (Patristic / Greek Mark)"}
 "ambrosian-milan" = {rite_family = "western-non-roman", region = "rome-italy", subregion = "Milan & Lombardy"}
 "arbuthnott-local-missal" = {rite_family = "western-local-uses", region = "british-isles", subregion = "Scotland (St Andrews / Arbuthnott)"}
 "armenian-eucharistic-stages:ancestral" = {rite_family = "armenian", region = "mesopotamia-caucasus", subregion = "Historic Armenia & Cilicia"}
@@ -16,6 +17,8 @@ scope = "Reader-facing rite-family and geographic-region navigation index for al
 "bergen-nordfjord-fragment" = {rite_family = "western-local-uses", region = "central-northern-europe", subregion = "Norway (Bergen / Nordfjord)"}
 "braga" = {rite_family = "western-non-roman", region = "iberian-peninsula", subregion = "Braga, Portugal"}
 "bursfelde-observance" = {rite_family = "western-religious-orders", region = "central-northern-europe", subregion = "Germany (Bursfelde Benedictine Union)"}
+"byzantine-depth-2026-12:patristic-byzantine" = {rite_family = "byzantine", region = "levant-near-east", subregion = "Antioch, Cappadocia & Constantinople (Patristic)"}
+"byzantine-depth-2026-12:slovak-presov" = {rite_family = "byzantine", region = "central-northern-europe", subregion = "Slovakia (Prešov Metropolitan Church)"}
 "byzantine-early-slavonic-mixed" = {rite_family = "byzantine", region = "levant-near-east", subregion = "Sinai (Early Slavonic–Greek)"}
 "byzantine-greek-manuscript-witnesses" = {rite_family = "byzantine", region = "eastern-europe-balkans", subregion = "Constantinople & Greek East"}
 "byzantine-roman-greek" = {rite_family = "byzantine", region = "rome-italy", subregion = "Rome (Roman Greek Editions)"}
@@ -42,6 +45,8 @@ scope = "Reader-facing rite-family and geographic-region navigation index for al
 "copenhagen-missal-print" = {rite_family = "western-local-uses", region = "central-northern-europe", subregion = "Denmark (Copenhagen)"}
 "coptic-bohairic-manuscripts" = {rite_family = "alexandrian", region = "egypt-horn-of-africa", subregion = "Egypt"}
 "coptic-catholic" = {rite_family = "alexandrian", region = "egypt-horn-of-africa", subregion = "Egypt"}
+"coptic-orthodox-comparison" = {rite_family = "alexandrian", region = "egypt-horn-of-africa", subregion = "Egypt (Coptic Orthodox Comparison)"}
+"coptic-sahidic-manuscripts" = {rite_family = "alexandrian", region = "egypt-horn-of-africa", subregion = "Upper Egypt (Sahidic Coptic)"}
 "danish-unassigned-notated-fragment" = {rite_family = "western-local-uses", region = "central-northern-europe", subregion = "Denmark"}
 "dominican" = {rite_family = "western-religious-orders", region = "rome-italy", subregion = "Universal Order (Dominicans)"}
 "dublin-add24198-missal" = {rite_family = "western-local-uses", region = "british-isles", subregion = "Ireland (Dublin)"}
@@ -49,6 +54,7 @@ scope = "Reader-facing rite-family and geographic-region navigation index for al
 "early-western-frankish-gelasian" = {rite_family = "roman-curial", region = "france-low-countries", subregion = "Francia (Gellone)"}
 "early-western-gallicanum" = {rite_family = "western-non-roman", region = "france-low-countries", subregion = "Gaul / Francia"}
 "early-western-gregorian" = {rite_family = "roman-curial", region = "france-low-countries", subregion = "Rome & Carolingian Empire"}
+"early-western-insular-controls" = {rite_family = "western-non-roman", region = "british-isles", subregion = "Ireland & Scotland (Insular Medieval Controls)"}
 "early-western-old-gelasian" = {rite_family = "roman-curial", region = "france-low-countries", subregion = "Rome & Francia (Chelles)"}
 "early-western-roman-libelli" = {rite_family = "roman-curial", region = "rome-italy", subregion = "Rome & Verona"}
 "early-western-stowe" = {rite_family = "western-non-roman", region = "british-isles", subregion = "Ireland (Insular)"}
@@ -117,6 +123,7 @@ scope = "Reader-facing rite-family and geographic-region navigation index for al
 "french-local-round2-vendome" = {rite_family = "western-local-uses", region = "france-low-countries"}
 "geez-aksumite-euchologion" = {rite_family = "alexandrian", region = "egypt-horn-of-africa", subregion = "Ethiopia & Eritrea"}
 "geez-catholic" = {rite_family = "alexandrian", region = "egypt-horn-of-africa", subregion = "Ethiopia & Eritrea"}
+"geez-orthodox-manuscripts" = {rite_family = "alexandrian", region = "egypt-horn-of-africa", subregion = "Ethiopia (Ge'ez Orthodox Comparison)"}
 "geez-rome-1548-print" = {rite_family = "alexandrian", region = "egypt-horn-of-africa"}
 "german-regional:aachen-propers" = {rite_family = "roman-curial", region = "central-northern-europe"}
 "german-regional:augsburg-propers" = {rite_family = "roman-curial", region = "central-northern-europe"}
@@ -221,9 +228,6 @@ scope = "Reader-facing rite-family and geographic-region navigation index for al
 "italian-local-round2:aquileia" = {rite_family = "western-non-roman", region = "rome-italy", subregion = "Aquileia & Northeast Italy"}
 "italian-local-round2:benevento" = {rite_family = "western-local-uses", region = "rome-italy", subregion = "Benevento & Southern Italy"}
 "italian-local-round2:messina" = {rite_family = "western-local-uses", region = "rome-italy", subregion = "Messina, Sicily"}
-"italian-local-round2:monza" = {rite_family = "western-local-uses", region = "rome-italy", subregion = "Monza, Lombardy"}
-"italian-local-round2:padua" = {rite_family = "western-local-uses", region = "rome-italy", subregion = "Padua, Veneto"}
-"italian-local-round2:ravenna" = {rite_family = "western-local-uses", region = "rome-italy", subregion = "Ravenna & Emilia-Romagna"}
 "linkoping-a97-missal" = {rite_family = "western-local-uses", region = "central-northern-europe", subregion = "Sweden (Linköping)"}
 "lubeck-use" = {rite_family = "western-local-uses", region = "central-northern-europe", subregion = "Schleswig-Holstein (Lübeck)"}
 "lund-print" = {rite_family = "western-local-uses", region = "central-northern-europe", subregion = "Lund (Scania, Historic Denmark / Sweden)"}
@@ -235,8 +239,7 @@ scope = "Reader-facing rite-family and geographic-region navigation index for al
 "monza-local-next:monza-local-roman-order" = {rite_family = "western-local-uses", region = "rome-italy", subregion = "Monza, Lombardy"}
 "nidaros-provincial-missal" = {rite_family = "western-local-uses", region = "central-northern-europe", subregion = "Norway (Nidaros Province)"}
 "northern-central-regional:halberstadt" = {rite_family = "western-local-uses", region = "central-northern-europe"}
-"northern-central-regional:lubeck" = {rite_family = "western-local-uses", region = "central-northern-europe"}
-"northern-central-regional:merseburg" = {rite_family = "western-local-uses", region = "central-northern-europe"}
+"northwest-round2:aberdeen-blairs-sarum" = {rite_family = "western-local-uses", region = "british-isles", subregion = "Scotland (Aberdeen / Blairs Sarum Adaptation)"}
 "ocd-round3" = {rite_family = "western-religious-orders", region = "rome-italy", subregion = "Universal Order (Discalced Carmelites)"}
 "ocso-round2" = {rite_family = "western-religious-orders", region = "france-low-countries", subregion = "Universal Order (Trappists / OCSO)"}
 "odense-missal-prints" = {rite_family = "western-local-uses", region = "central-northern-europe", subregion = "Denmark (Odense)"}
@@ -246,6 +249,12 @@ scope = "Reader-facing rite-family and geographic-region navigation index for al
 "pauline" = {rite_family = "western-religious-orders", region = "central-northern-europe", subregion = "Hungary & Central Europe (Paulines)"}
 "pittsburgh-divine-liturgies" = {rite_family = "byzantine", region = "americas-global", subregion = "United States (Metropolia of Pittsburgh)"}
 "polish-diocesan-roman" = {rite_family = "roman-curial", region = "central-northern-europe", subregion = "Poland (Postconciliar Diocesan Missal)"}
+"polish-historic-uses:gniezno" = {rite_family = "western-local-uses", region = "central-northern-europe", subregion = "Gniezno, Poland"}
+"polish-historic-uses:krakow" = {rite_family = "western-local-uses", region = "central-northern-europe", subregion = "Kraków, Poland"}
+"polish-historic-uses:plock" = {rite_family = "western-local-uses", region = "central-northern-europe", subregion = "Płock, Poland"}
+"polish-historic-uses:poznan" = {rite_family = "western-local-uses", region = "central-northern-europe", subregion = "Poznań, Poland"}
+"polish-historic-uses:warmia" = {rite_family = "western-local-uses", region = "central-northern-europe", subregion = "Warmia (Ermland), Poland"}
+"polish-historic-uses:wroclaw" = {rite_family = "western-local-uses", region = "central-northern-europe", subregion = "Wrocław (Breslau), Silesia / Poland"}
 "prague-romano-bohemian-missal" = {rite_family = "western-local-uses", region = "central-northern-europe", subregion = "Prague, Bohemia (Czechia)"}
 "premonstratensian" = {rite_family = "western-religious-orders", region = "france-low-countries", subregion = "Europe (Premonstratensians, Origin: France)"}
 "ravenna-fragments:associated-fragments" = {rite_family = "western-local-uses", region = "rome-italy", subregion = "Ravenna & Northern Italy"}
@@ -267,6 +276,7 @@ scope = "Reader-facing rite-family and geographic-region navigation index for al
 "servite-round2" = {rite_family = "western-religious-orders", region = "france-low-countries", subregion = "Italy & Universal Order (Servites)"}
 "skara-cathedral-missal" = {rite_family = "western-local-uses", region = "central-northern-europe", subregion = "Sweden (Skara)"}
 "slavonic-roman" = {rite_family = "roman-curial", region = "eastern-europe-balkans", subregion = "Croatia & Dalmatia (Glagolitic Slavonic)"}
+"stages-malabar-pre-diamper" = {rite_family = "east-syriac", region = "south-east-asia", subregion = "Kerala, India (Pre-Diamper St. Thomas Christians)"}
 "stages-malabar-tradition" = {rite_family = "east-syriac", region = "south-east-asia", subregion = "Kerala, India"}
 "strangnas-print" = {rite_family = "western-local-uses", region = "central-northern-europe", subregion = "Sweden (Strängnäs)"}
 "syriac-catholic-auxiliary" = {rite_family = "west-syriac", region = "levant-near-east", subregion = "Mosul, Iraq & Levant"}
@@ -277,6 +287,7 @@ scope = "Reader-facing rite-family and geographic-region navigation index for al
 "turku-aboense-missal" = {rite_family = "western-local-uses", region = "central-northern-europe", subregion = "Finland (Turku / Åbo)"}
 "uppsala-1513-print" = {rite_family = "western-local-uses", region = "central-northern-europe", subregion = "Sweden (Uppsala)"}
 "viborg-missal-print" = {rite_family = "western-local-uses", region = "central-northern-europe", subregion = "Denmark (Viborg)"}
+"west-syriac-ancestral" = {rite_family = "west-syriac", region = "levant-near-east", subregion = "Jerusalem, Antioch & Syriac East (Ancestral)"}
 "westminster-local-missal" = {rite_family = "western-religious-orders", region = "british-isles", subregion = "England (Westminster Abbey OSB)"}
 "windesheim" = {rite_family = "western-religious-orders", region = "france-low-countries", subregion = "Low Countries & Rhineland (Windesheim)"}
 "york" = {rite_family = "western-local-uses", region = "british-isles", subregion = "York, England"}

@@ -38,6 +38,34 @@
       "family": "Alexandrian",
       "scope": "Catholic printings of 1890, 1913, 1945 and the joint 2024 edition presented in 2025.",
       "coverage_note": "Original earlier books remain unacquired. The 2024 editorial note expressly names 1945 as the replaced edition; presentation and local implementation are separate dates."
+    },
+    {
+      "id": "alexandrian-greek-patristic",
+      "label": "Patristic and Greek Alexandrian Liturgy of St. Mark",
+      "family": "Alexandrian",
+      "scope": "Fourth- to thirteenth-century Greek Egyptian Eucharistic papyri and medieval manuscripts of the Liturgy of St. Mark.",
+      "coverage_note": "Shared ancestral Alexandrian tradition kept distinct from Bohairic Coptic manuscripts and modern Catholic printed editions."
+    },
+    {
+      "id": "coptic-sahidic-manuscripts",
+      "label": "Sahidic Coptic Upper Egyptian Euchologia",
+      "family": "Alexandrian",
+      "scope": "Sixth- to eleventh-century Sahidic anaphora fragments and White Monastery Euchologia predating Gabriel II ibn Turaik's twelve-century standardization.",
+      "coverage_note": "Extinct regional Upper Egyptian tradition; shared historical ancestry without asserted modern Catholic reception."
+    },
+    {
+      "id": "coptic-orthodox-comparison",
+      "label": "Coptic Orthodox printed control witnesses",
+      "family": "Alexandrian",
+      "scope": "Standard printed Coptic Orthodox Euchologia used strictly as textual controls beside Coptic Catholic editions.",
+      "coverage_note": "Comparative control tradition; Catholic reception is not asserted."
+    },
+    {
+      "id": "geez-orthodox-manuscripts",
+      "label": "Ethiopian Orthodox Ge’ez Mäṣḥafä Qəddase manuscripts",
+      "family": "Alexandrian",
+      "scope": "Dated post-sixteenth-century Ethiopian Orthodox Ge’ez missal manuscripts used as comparative controls beside Rome 1548 and modern Catholic printings.",
+      "coverage_note": "Shared Ge’ez manuscript heritage kept separate from Catholic normative printings."
     }
   ],
   "sources": [
@@ -290,6 +318,186 @@
       "checked_on": "2026-10-22",
       "status": "inspected",
       "limitations": "A 1915 scholarly characterization; Mercer does not give folio loci in the 1548 book for the changes he lists, and his statements were not checked on the 1548 pages because Google Books refused page images to scripted access on 2026-10-22."
+    },
+    {
+      "id": "alexandrian-stages-strasbourg254-dclp",
+      "title": "Digital Corpus of Literary Papyri (Papyri.info), DCLP 64606 / TM 64606: P. Strasb. inv. Gr. 254 (Strasbourg Papyrus)",
+      "url": "https://papyri.info/dclp/64606",
+      "kind": "institutional-catalogue",
+      "inspection": "Verified catalogue identification of P. Strasb. inv. Gr. 254 (TM/DCLP 64606, six fragments of a single 4th–5th century Greek papyrus leaf in the Bibliothèque nationale et universitaire de Strasbourg), first edited by M. Andrieu and P. Collomp, 'Fragments sur papyrus de l'anaphore de saint Marc', Revue des sciences religieuses 8 (1928), 489–515, and re-edited by J. Hammerstaedt (1999). Preserves Creator praise, offering with Mal 1:11, pre-Sanctus intercessions, and doxology matching the opening structure of the Alexandrian Anaphora of St. Mark.",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Catalogue and scholarly summary verified; direct Greek diplomatic collation against later Mark codices not executed in this pass. Scholars debate whether the fragment ended at the doxology or lost a subsequent Sanctus/Institution/Epiclesis leaf."
+    },
+    {
+      "id": "alexandrian-stages-sarapion-wordsworth1899",
+      "title": "John Wordsworth, Bishop Sarapion's Prayer-Book: An Egyptian Pontifical dated probably about A.D. 350–356 (London: SPCK, 1899; translating G. Wobbermin's 1899 Greek edition of Athos Great Lavra MS 149)",
+      "url": "https://archive.org/details/bishopsarapionsp06sera",
+      "kind": "critical-edition",
+      "inspection": "Verified Internet Archive copy of Wordsworth (1899) translating Georg Wobbermin's 1899 Texte und Untersuchungen critical edition of the 30-prayer Egyptian euchologion attributed to Bishop Sarapion of Thmuis (fl. c. 339–360), preserved uniquely in the 11th-century codex Mount Athos Great Lavra MS 149 (also cited as B 29 / B 37), and cross-checked with Maxwell E. Johnson's OCA 249 (1995) literary-theological analysis.",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Attribution to Sarapion and 4th-century composition date are distinct from the 11th-century copying date of the single surviving Athos codex; modern scholarship (Johnson 1995) notes ongoing debate over strict single authorship and the Logos-epiclesis stratum."
+    },
+    {
+      "id": "alexandrian-stages-deir-balyzeh-dclp",
+      "title": "Digital Corpus of Literary Papyri (Papyri.info), DCLP 65239 / TM 65239: Oxford, Bodleian Library, MS. Gr. liturg. d. 2–4 (P) (Deir Balyzeh Papyrus)",
+      "url": "https://papyri.info/dclp/65239",
+      "kind": "institutional-catalogue",
+      "inspection": "Verified catalogue entry for Bodleian MS. Gr. liturg. d. 2–4 (P) (TM/DCLP 65239), discovered in 1907 by Flinders Petrie and W. Crum at Deir el-Bala'izah (Upper Egypt) and edited by P. de Puniet (1909) and C. H. Roberts & B. Capelle, An Early Euchologium (1949). Confirms 6th–7th century Greek uncial papyrus preserving prayers, a short creed, and an Egyptian-type anaphora whose Spirit epiclesis precedes the Words of Institution.",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Fragmentary papyrus witness; palaeographic copy date (6th–7th c.) is distinct from earlier underlying prayer strata. Direct folio transcription not imported here."
+    },
+    {
+      "id": "alexandrian-stages-mihalyko2024",
+      "title": "Ágnes T. Mihálykó, Two Liturgical Papyri from the Bodleian Library, Archiv für Papyrusforschung 70/2 (2024), 317–370",
+      "url": "https://doi.org/10.1515/apf-2024-0020",
+      "kind": "critical-edition",
+      "inspection": "Repository-inspected primary edition (eastern-eucharistic-books-timeline-v1.toml source mihalyko-panegyres-papyri-2024; inspected 2026-10-16 via ResearchGate display, pp. 317–325 and epiclesis commentary p. 345). Establishes Bodl. MS. Gr. th. e. 5 (P) + P.Gen. IV 153 (5th–6th c.) as a distinct early recension of the Anaphora of St. Mark with precommunion prayers, alongside Bodl. MS. Gr. th. e. 11 (P) (intercession for peace).",
+      "checked_on": "2026-10-16",
+      "status": "inspected",
+      "limitations": "Copying date does not date original composition; reconstruction uses multiple recensions and no single later book descends directly from this papyrus."
+    },
+    {
+      "id": "alexandrian-stages-vatgr1970",
+      "title": "Biblioteca Apostolica Vaticana, Vat.gr.1970 (Codex Rossanensis, Greek Liturgy of St. Mark)",
+      "url": "https://digi.vatlib.it/mss/detail/Vat.gr.1970",
+      "kind": "institutional-catalogue",
+      "inspection": "Verified DigiVatLib digital manuscript catalogue entry for Vat. gr. 1970 (12th–13th c. Rossano parchment codex containing the liturgies of Chrysostom, Peter, Mark, and James), principal textual base for F. E. Brightman, Liturgies Eastern and Western I (1896), pp. 113–143, and G. J. Cuming, The Liturgy of St Mark (OCA 234, 1990).",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Catalogue entry and critical-edition alignment verified; individual Vatican folios not transcribed in this pass."
+    },
+    {
+      "id": "alexandrian-stages-vatgr2281",
+      "title": "Biblioteca Apostolica Vaticana, Vat.gr.2281 (Liturgical scroll of St. Mark, 1207/1209)",
+      "url": "https://digi.vatlib.it/mss/detail/Vat.gr.2281",
+      "kind": "institutional-catalogue",
+      "inspection": "Verified DigiVatLib digital manuscript catalogue entry for Vat. gr. 2281, companion early-13th-century Greek witness to the Liturgy of St. Mark alongside Vat. gr. 1970 and Messina gr. 177.",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Catalogue confirmation only; no folio collation performed."
+    },
+    {
+      "id": "alexandrian-stages-or6877-2025",
+      "title": "Primary edition of London British Library Or. 6877 (fragmentary Sahidic anaphora), Eastern Theological Journal 11/2 (2025), 271–303",
+      "url": "https://ojs.mtak.hu/index.php/etj/article/download/21535/17798",
+      "kind": "critical-edition",
+      "inspection": "Repository-inspected critical edition (eastern-eucharistic-books-timeline-v1.toml source coptic-or6877-edition; introduction pp. 273–274, dating pp. 275–276, edition and translation pp. 275–281 inspected 2026-10-16). Establishes two parchment bifolia of a Sahidic Eucharistic formulary palaeographically dated to the second half of the 6th or first half of the 7th century.",
+      "checked_on": "2026-10-16",
+      "status": "inspected",
+      "limitations": "Fragmentary Upper Egyptian formulary; no lineal descent to later Bohairic or Catholic books is established."
+    },
+    {
+      "id": "alexandrian-stages-sahidic-vmr",
+      "title": "Sahidic Euchologia Project, Göttingen Coptic Old Testament Virtual Manuscript Room (MONB.VD, MONB.VE, MONB.VF, MONB.VG)",
+      "url": "https://coptot.manuscriptroom.com/web/sahidic-euchologia/home",
+      "kind": "critical-edition",
+      "inspection": "Repository-inspected project metadata, 75 images, and 109 diplomatic transcriptions (eastern-eucharistic-books-timeline-v1.toml source coptic-src-sahidic-euchologia; checked 2026-10-19). Confirms MONB.VE (Lanne's Grand Euchologe, late 10th c., hand matched to colophon of 25 January 990, fragments of 13 anaphoras including St. Thomas), MONB.VG (7th–8th c. VMR / 10th c. Atanassova), MONB.VF (10th–11th c.), and MONB.VD (11th c.), all predating Gabriel II ibn Turaik's 1131–1145 reform.",
+      "checked_on": "2026-10-19",
+      "status": "inspected",
+      "limitations": "Fragmentary White Monastery codices with 87 non-extant or restricted slots; mixed holding-library image rights prevent payload redistribution."
+    },
+    {
+      "id": "alexandrian-stages-atanassova2014",
+      "title": "Diliana Atanassova, The Primary Sources of Southern Egyptian Liturgy: Retrospect and Prospect, Eastern Christian Studies 22 (Peeters, 2014), 47–96",
+      "url": "https://copt-ot.adw-goe.de/documents/16029/0/Atanassova%2C%2BPrimary%2BSources.pdf/ab513d70-ca67-4297-819a-b23f6bb3eef3?version=1.0",
+      "kind": "scholarship",
+      "inspection": "Repository-inspected scholarly offprint (eastern-eucharistic-books-timeline-v1.toml source coptic-src-atanassova-2014; section 3.5 and euchologia table pp. 67–73 read 2026-10-19). Documents Upper Egyptian Sahidic Eucharistic pluralism and the White Monastery euchologia codices.",
+      "checked_on": "2026-10-19",
+      "status": "inspected",
+      "limitations": "Datings of MONB.VF and MONB.VG diverge slightly from VMR metadata; research-only offprint."
+    },
+    {
+      "id": "alexandrian-stages-cody1991",
+      "title": "Aelred Cody, Anaphora of Saint Cyril, The Coptic Encyclopedia (1991), 123b–124a (Claremont Colleges Digital Library)",
+      "url": "https://ccdl.claremont.edu/digital/api/collection/cce/id/126/download",
+      "kind": "scholarship",
+      "inspection": "Repository-inspected specialist entry (eastern-eucharistic-books-timeline-v1.toml source cody-cyril-1991; checked 2026-10-16) corroborated via live search of Claremont Coptic Encyclopedia entries on Gabriel II ibn Turayk (1131–1145), his Copto-Arabic nomocanon/Canon 26 restricting Eucharistic usage to Basil, Gregory, and Cyril/Mark, and Arabic liturgical readings.",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Encyclopedia synthesis rather than direct manuscript collation of Gabriel II's Cairo Patriarchal Library nomocanon."
+    },
+    {
+      "id": "alexandrian-stages-demartinis-vol3",
+      "title": "Raffaele De Martinis, Iuris Pontificii de Propaganda Fide, Pars prima, Tomus III (Rome: Typographia Polyglotta S.C. de Propaganda Fide, 1890)",
+      "url": "https://archive.org/details/iurispontificii03martgoog",
+      "kind": "primary-act",
+      "inspection": "Verified Internet Archive copy of Tomus III covering papal bulls and briefs of Benedict XIV (1741–1742) for Propaganda Fide territories, providing the archival compilation route for the bull Quemadmodum ingenti (4 August 1741) entrusting Coptic Catholics in Egypt to Bishop Athanasius of Jerusalem.",
+      "checked_on": "2026-12-08",
+      "status": "lead",
+      "limitations": "Volume confirmed on Internet Archive, but the exact Latin page text of Quemadmodum ingenti inside Tomus III has not yet been visually page-checked; exact date and substance currently rest on secondary historical citations."
+    },
+    {
+      "id": "alexandrian-stages-christi-domini-1895",
+      "title": "Pope Leo XIII, Litterae Apostolicae Christi Domini (26 November 1895), Acta Sanctae Sedis 28 (1895–1896), pp. 256–260",
+      "url": "https://www.vatican.va/content/leo-xiii/la/apost_letters/documents/hf_lxiii_apl_18951126_christi-domini.html",
+      "kind": "primary-act",
+      "inspection": "Verified official Vatican.va Latin text URL and Acta Sanctae Sedis vol. 28 (1895–1896), pp. 256–260 citation. Formally re-establishes the Catholic Patriarchate of Alexandria of the Copts (De Patriarchatu Alexandrino Coptorum) and names Cyril Makarios (Bishop of Caesarea Paneadis and Vicar Apostolic) within the restored patriarchal hierarchy.",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Jurisdictional/patriarchal erection act rather than a missal text revision; does not itself promulgate a revised Euchologion."
+    },
+    {
+      "id": "alexandrian-stages-coptic1902-bonn",
+      "title": "Pi-ǧōm nte pieukhologion ethouab / Kitāb al-Khūlājī al-muqaddas (Cairo: ʿAyn Shams press, pub. Claudius Labib, ed. Hegumen ʿAbd al-Masīḥ Ṣalīb al-Masʿūdī al-Baramūsī, 1618 AM / 1902 AD); ULB Bonn digital copy 1703331",
+      "url": "https://digitale-sammlungen.ulb.uni-bonn.de/content/titleinfo/1703331",
+      "kind": "primary-book",
+      "inspection": "Repository-inspected complete 793-page Bonn PDF (eastern-eucharistic-books-timeline-v1.toml record alex-coptic1902-comparison; title page PDF p. 8 visually read 2026-10-19) and corroborated 2026-12-08 via Brill/scholarly bibliographic records confirming that ʿAbd al-Masīḥ Ṣalīb was the editor/corrector and Claudius Labib (Iqladiyus Labib) was the publisher/printer of this single landmark 1902 Cairo Orthodox Euchologion (778 pp., Kammerer 1414).",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Coptic Orthodox comparative control witness, not a Catholic edition (also resolves the Google/HathiTrust misdating of Oxford barcode 308011427Q as 1898). Full prayer collation against Tuki 1736 and Cairo 1898 remains open."
+    },
+    {
+      "id": "alexandrian-stages-coptic-basil1990-article",
+      "title": "Antonios Maqar Ibrahim, Comparison of the Liturgy of St. Basil before and after the Coptic Catholic liturgical renewal, part 2 (coptcatholic.net, 12 April 2013)",
+      "url": "https://coptcatholic.net/1329/",
+      "kind": "official-retrospective",
+      "inspection": "Repository-inspected official church-hosted comparative study (eastern-eucharistic-books-timeline-v1.toml source coptic-src-basil-reform-article; whole HTML read 2026-10-19). Records Bishop Youhanna Nouier's 27 April 1975 proposal, the 18 May 1976 synodal commission, provisional text consultation, and final issuance on 25 February 1990 under Patriarch Stephanos II, quoting the patriarchal preface and presenting a before/after textual comparison table.",
+      "checked_on": "2026-10-19",
+      "status": "inspected",
+      "limitations": "Official church retrospective quoting the preface and sample prayers rather than an acquired scan of the 1990 book itself; modern copyrighted HTML (no full-text reproduction)."
+    },
+    {
+      "id": "alexandrian-stages-geez-omahoney-nce",
+      "title": "K. O'Mahoney, Ethiopian (Ge'ez) Catholic Church, New Catholic Encyclopedia",
+      "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/ethiopian-geez-catholic-church",
+      "kind": "scholarship",
+      "inspection": "Repository-inspected full HTML (eastern-eucharistic-books-timeline-v1.toml source geez-nce-omahoney-ethiopian-catholic; checked 2026-10-19) corroborated 2026-12-08 via live web search on Pedro Páez (1603–1622), Afonso Mendes (1625–1632), Emperor Fasilides's 1632 restoration, St. Justin de Jacobis (1839 Prefecture, 6 July 1847 & 21 April 1850 Ge'ez permissions), Pius IX's 4 May 1870 audience for Touvier, and Touvier's pre-1888 revised anaphoras.",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Reference synthesis without inline archival shelfmarks; contains a minor typo naming Paul III as Pius III for 1548 (overridden by the inspected 1548 title page)."
+    },
+    {
+      "id": "alexandrian-stages-geez-bl-or545",
+      "title": "British Library Archives and Manuscripts, Or. 545: መጽሐፈ ቅዳሴ (Mäṣḥafä qəddase), ff. 3r–138r (1670–1675)",
+      "url": "https://searcharchives.bl.uk/catalog/032-003430108",
+      "kind": "institutional-catalogue",
+      "inspection": "Repository-inspected British Library catalogue record 032-003430108 (eastern-eucharistic-books-timeline-v1.toml record geez-bl-or545-missal-cold), corroborated by Bausi's Encyclopaedia Aethiopica article noting Or. 545 (1670–1675) among the oldest dated Mäṣḥafä qəddase codices with later-added musical notation.",
+      "checked_on": "2026-10-20",
+      "status": "inspected",
+      "limitations": "Catalogue record inspected; manuscript images not collated against Catholic printings. Ethiopian Orthodox comparative witness only."
+    },
+    {
+      "id": "alexandrian-stages-aas-index-vatican",
+      "title": "Vatican Digital Archive of the Acta Apostolicae Sedis (AAS) — indexing Pius XII Paterna semper benevolentia (31 October 1951, AAS 44 [1952], pp. 253–255) and John XXIII Quod venerabiles (20 February 1961, AAS 53 [1961], pp. 648–650)",
+      "url": "https://www.vatican.va/archive/aas/index.htm",
+      "kind": "institutional-catalogue",
+      "inspection": "Verified official Vatican AAS index and corroborated exact dates, Latin incipits, and AAS volume/page references via live search: Pius XII, Apostolic Constitution Paterna semper benevolentia (31 October 1951, AAS 44 [1952], pp. 253–255, erecting the Apostolic Exarchates of Addis Ababa and Asmara) and John XXIII, Apostolic Constitution Quod venerabiles (20 February 1961, AAS 53 [1961], pp. 648–650, elevating Addis Ababa to Metropolitan Archeparchy with Asmara and Adigrat as suffragan eparchies).",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Exact AAS volume/page citations and operative jurisdictional provisions verified; full Latin PDF pages inside AAS 44 and AAS 53 were not individually raster-inspected in this pass. Jurisdictional erections, not missal text decrees. Cold-review narrowing (2026-12-08): URL points to the Vatican AAS index page rather than individual volume PDFs; classified as institutional-catalogue until AAS 44 (1952) pp. 253–255 and AAS 53 (1961) pp. 648–650 PDFs are directly opened."
+    },
+    {
+      "id": "alexandrian-stages-multum-fructum-2015",
+      "title": "Pope Francis, Apostolic Constitution Multum fructum (Ecclesia Metropolitana Asmarensis, 19 January 2015), AAS 107 (2015), p. 246",
+      "url": "https://www.vatican.va/content/francesco/la/apost_constitutions/documents/papa-francesco_costituzione-ap_20150119_ecclesia-metropolitana-asmarensis.html",
+      "kind": "primary-act",
+      "inspection": "Repository-inspected complete official Latin HTML (eastern-eucharistic-books-timeline-v1.toml source eritrea-2015-act; checked 2026-10-20, SHA-256 7a82675002b066462528ecc98adf8e9a46ecca151259cd29b8fda4472d0da71d) and corroborated 2026-12-08 confirming the incipit Multum fructum, erection of the Metropolitan Church sui iuris of Asmara (Eritrean Catholic Church) separated from Addis Ababa with suffragans Barentu, Keren, and Segheneity, closing date 19 January 2015, and AAS 107 (2015), p. 246.",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Church sui iuris erection act rather than a liturgical book promulgation; web page header carries a '2105' typo overridden by body text and AAS 107 (2015), p. 246."
     }
   ],
   "stages": [
@@ -404,7 +612,8 @@
       "scope": "Coptic-Arabic Euchologion and placement of the intercession relative to its anaphoras.",
       "components": [
         "ordinary",
-        "anaphoras"
+        "anaphoras",
+        "rubrics"
       ],
       "witness_ids": [
         "eastern:alex-coptic-1898"
@@ -764,6 +973,532 @@
       ],
       "limitations": "Official retrospective descriptions, not original-book collation. Exact changes to preceding rubrics and the authorizing instrument remain uninspected. The 1934 two-anaphora title does not prove that Cyril was suppressed in Catholic use.",
       "reception": "Described as a Coptic Catholic patriarchal book. Publication and reported synodal reception do not establish adoption dates in individual parishes."
+    },
+    {
+      "id": "alexandrian-stages-sarapion-4th",
+      "tradition_id": "alexandrian-greek-patristic",
+      "label": "Euchologion of Sarapion of Thmuis (4th-century Egyptian stratum)",
+      "date_label": "c. 339–360 (composition attribution); preserved in 11th-century Athos Lavra MS 149",
+      "start_year": 339,
+      "end_year": 360,
+      "date_kind": "reconstruction",
+      "status": "documented",
+      "scope": "Thirty-prayer Egyptian bishop's euchologion attributed to Sarapion of Thmuis, including an early anaphora featuring a Logos-epiclesis.",
+      "components": [
+        "ordinary",
+        "anaphoras"
+      ],
+      "witness_ids": [],
+      "witness_label": "Mount Athos, Great Lavra MS 149 (11th c. codex unicus); ed. G. Wobbermin (1899), trans. J. Wordsworth (1899)",
+      "summary": "Earliest extensive Egyptian liturgical prayer collection attributed to Bishop Sarapion of Thmuis (friend of St. Athanasius), containing a distinct Eucharistic anaphora with Sanctus, Institution Narrative, and a Logos-epiclesis.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "alexandrian-stages-sarapion-wordsworth1899",
+          "locus": "Introduction and Prayer 1 (Anaphora), translating Wobbermin (1899)",
+          "claim": "Documents the Egyptian euchologion attributed to Sarapion of Thmuis (c. 350–356) preserved uniquely in 11th-century Athos Great Lavra MS 149."
+        }
+      ],
+      "limitations": "Dating reflects the reconstructed 4th-century episcopate/stratum; the unique surviving Greek manuscript is 11th century, and modern scholarship (Johnson 1995) cautions against assuming uniform authorship across all 30 prayers.",
+      "reception": "Patristic Egyptian witness; represents an archaic local Alexandrian-sphere tradition rather than the later standardized St. Mark/Coptic rite."
+    },
+    {
+      "id": "alexandrian-stages-strasbourg254",
+      "tradition_id": "alexandrian-greek-patristic",
+      "label": "Strasbourg Papyrus Gr. 254 (earliest St. Mark anaphora witness)",
+      "date_label": "4th–5th century (c. 350–450): papyrus attestation",
+      "start_year": 350,
+      "end_year": 450,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Six papyrus fragments preserving Creator praise, offering (Mal 1:11), pre-Sanctus intercessions, and doxology matching the opening of the Alexandrian Anaphora of St. Mark.",
+      "components": [
+        "anaphoras"
+      ],
+      "witness_ids": [],
+      "witness_label": "Strasbourg, BNU, P. Strasb. inv. Gr. 254 (DCLP/TM 64606)",
+      "summary": "Earliest extant papyrus witness closely matching the opening structure and pre-Sanctus intercessions of the Alexandrian Liturgy of St. Mark/St. Cyril.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "alexandrian-stages-strasbourg254-dclp",
+          "locus": "DCLP/TM 64606 catalogue record (citing Andrieu & Collomp 1928; Hammerstaedt 1999)",
+          "claim": "Identifies P. Strasb. inv. Gr. 254 as a 4th–5th century Greek papyrus leaf preserving an early Alexandrian St. Mark anaphora fragment."
+        }
+      ],
+      "limitations": "Palaeographic copy date range (4th–5th c.); fragmentary preservation leaves debated whether the complete prayer originally ended at the doxology or continued onto a lost leaf with Sanctus, Institution, and Epiclesis.",
+      "reception": "Shared Patristic Alexandrian ancestor; not a Catholic printed edition."
+    },
+    {
+      "id": "alexandrian-stages-bodleian-e5-gen153",
+      "tradition_id": "alexandrian-greek-patristic",
+      "label": "Bodleian MS. Gr. th. e. 5 (P) + P.Gen. IV 153 early Mark recension",
+      "date_label": "5th–6th century: papyrus attestation",
+      "start_year": 401,
+      "end_year": 600,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Distinct early Greek recension of the Anaphora of St. Mark followed by fraction and precommunion prayers.",
+      "components": [
+        "anaphoras",
+        "ordinary"
+      ],
+      "witness_ids": [
+        "eastern:alex-mark-bodleian-e5-gen153",
+        "eastern:alex-mark-bodleian-e11"
+      ],
+      "witness_label": "Bodl. MS. Gr. th. e. 5 (P) + P.Gen. IV 153 (with companion Bodl. MS. Gr. th. e. 11 (P))",
+      "summary": "Critical papyrological edition identifies a distinct 5th–6th century Greek recension of the St. Mark anaphora and accompanying precommunion prayers.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "alexandrian-stages-mihalyko2024",
+          "locus": "Archiv für Papyrusforschung 70/2 (2024), pp. 317–325, 345",
+          "claim": "Edits Bodl. MS. Gr. th. e. 5 (P) + P.Gen. IV 153 and establishes its textual distinctiveness within the early St. Mark anaphora tradition."
+        }
+      ],
+      "limitations": "Fragmentary papyrus witnesses; copying date does not establish composition date or direct linear parentage for medieval codices.",
+      "reception": "Shared early Egyptian liturgical ancestry."
+    },
+    {
+      "id": "alexandrian-stages-deir-balyzeh",
+      "tradition_id": "alexandrian-greek-patristic",
+      "label": "Deir Balyzeh Papyrus Euchologion (pre-Institution epiclesis)",
+      "date_label": "6th–7th century: papyrus attestation",
+      "start_year": 501,
+      "end_year": 650,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Upper Egyptian Greek papyrus fragments preserving liturgical prayers, a short creed, and an Egyptian anaphora with its Spirit epiclesis before the Words of Institution.",
+      "components": [
+        "ordinary",
+        "anaphoras"
+      ],
+      "witness_ids": [],
+      "witness_label": "Oxford, Bodleian Library, MS. Gr. liturg. d. 2–4 (P) (DCLP/TM 65239)",
+      "summary": "Upper Egyptian monastery papyrus documenting an early Alexandrian-sphere anaphoral structure in which the invocation of the Holy Spirit stands before the Institution Narrative.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "alexandrian-stages-deir-balyzeh-dclp",
+          "locus": "DCLP/TM 65239 (citing Roberts & Capelle 1949)",
+          "claim": "Confirms shelfmarks, 6th–7th century Upper Egyptian provenance, and pre-Institution epiclesis structure."
+        }
+      ],
+      "limitations": "Fragmentary witness; palaeographic copy range (6th–7th c.) does not date the original composition of its prayers.",
+      "reception": "Historical Egyptian monastic witness; distinct from later medieval post-Institution epiclesis forms."
+    },
+    {
+      "id": "alexandrian-stages-sahidic-or6877",
+      "tradition_id": "coptic-sahidic-manuscripts",
+      "label": "British Library Or. 6877 Sahidic anaphora fragment",
+      "date_label": "Late 6th to early 7th century: manuscript attestation",
+      "start_year": 551,
+      "end_year": 650,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Two parchment bifolia preserving a fragmentary early Sahidic Coptic Eucharistic anaphora.",
+      "components": [
+        "anaphoras"
+      ],
+      "witness_ids": [
+        "eastern:alex-sahidic-or6877"
+      ],
+      "witness_label": "London, British Library, Or. 6877",
+      "summary": "Early Sahidic Coptic parchment witness attesting local Upper Egyptian Eucharistic prayer composition in Coptic prior to medieval standardization.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "alexandrian-stages-or6877-2025",
+          "locus": "Eastern Theological Journal 11/2 (2025), pp. 273–281",
+          "claim": "Dates the two parchment bifolia palaeographically to 551–650 and edits the surviving Sahidic anaphora text."
+        }
+      ],
+      "limitations": "Fragmentary local formulary; cannot reconstruct a complete liturgy or establish lineal descent into the later Bohairic triad.",
+      "reception": "Extinct early Sahidic local formulary."
+    },
+    {
+      "id": "alexandrian-stages-white-monastery-monbve",
+      "tradition_id": "coptic-sahidic-manuscripts",
+      "label": "White Monastery Great Euchologion (MONB.VE and Sahidic companions)",
+      "date_label": "c. 975–1000 (scribal hand matched to 25 January 990 colophon)",
+      "start_year": 975,
+      "end_year": 1000,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Sahidic Upper Egyptian monastic euchologion preserving fragments of thirteen anaphoras (including St. Thomas), accompanied by White Monastery codices MONB.VG (7th–8th/10th c.), MONB.VF (9th–11th c.), and MONB.VD (11th c.).",
+      "components": [
+        "ordinary",
+        "anaphoras",
+        "rubrics"
+      ],
+      "witness_ids": [
+        "eastern:coptic-ms-monb-ve",
+        "eastern:coptic-ms-monb-vd",
+        "eastern:coptic-ms-monb-vf",
+        "eastern:coptic-ms-monb-vg"
+      ],
+      "witness_label": "White Monastery Codex MONB.VE (Lanne's Grand Euchologe, c. 990) with MONB.VG, MONB.VF, MONB.VD",
+      "summary": "Documents rich pre-reform Upper Egyptian Sahidic Eucharistic pluralism with at least thirteen anaphoras in active monastic use at the end of the tenth century.",
+      "text_coverage": "partial",
+      "evidence": [
+        {
+          "source_id": "alexandrian-stages-sahidic-vmr",
+          "locus": "Codex pages monb.ve, monb.vd, monb.vf, monb.vg",
+          "claim": "Dates MONB.VE via scribal match to 25 January 990 and inventories fragments of thirteen Sahidic anaphoras predating Gabriel II ibn Turaik."
+        },
+        {
+          "source_id": "alexandrian-stages-atanassova2014",
+          "locus": "Section 3.5 and euchologia table, pp. 67–73",
+          "claim": "Establishes the codicological extent and Upper Egyptian liturgical role of the White Monastery euchologia."
+        }
+      ],
+      "limitations": "Fragmentary codices dispersed across European and Egyptian collections; diplomatic transcriptions in VMR carry mixed holding-library restrictions and are not republished.",
+      "reception": "Extinct Southern Egyptian Sahidic monastic use superseded after the 12th-century Bohairic standardization."
+    },
+    {
+      "id": "alexandrian-stages-greek-mark-rossano",
+      "tradition_id": "alexandrian-greek-patristic",
+      "label": "Medieval Greek Liturgy of St. Mark (Vat. gr. 1970, Vat. gr. 2281, Messina gr. 177)",
+      "date_label": "12th–13th century (Vat. gr. 2281 dated 1207/1209): manuscript attestation",
+      "start_year": 1101,
+      "end_year": 1250,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Complete medieval Greek Alexandrian Eucharistic liturgy of St. Mark (ordinary, proskomide, pre-Sanctus intercessions, Sanctus, Institution Narrative, anamnesis, and post-Institution epiclesis).",
+      "components": [
+        "ordinary",
+        "anaphoras",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Vat. gr. 1970 (Codex Rossanensis), Vat. gr. 2281 (1207/1209), Messina gr. 177; ed. Brightman (1896), pp. 113–143",
+      "summary": "Principal medieval Greek witnesses to the full Liturgy of St. Mark before its gradual displacement by Byzantine liturgies within Greek-speaking Melkite Alexandria.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "alexandrian-stages-vatgr1970",
+          "locus": "DigiVatLib Vat.gr.1970 record",
+          "claim": "Confirms Rossano parchment codex holding the Greek Liturgy of St. Mark."
+        },
+        {
+          "source_id": "alexandrian-stages-vatgr2281",
+          "locus": "DigiVatLib Vat.gr.2281 record",
+          "claim": "Confirms companion early-13th-century Greek scroll witness of St. Mark."
+        },
+        {
+          "source_id": "alexandrian-stages-brightman1896",
+          "locus": "Printed pp. 113–143 (Greek Liturgy of St. Mark)",
+          "claim": "Publishes the standard critical text of the medieval Greek Liturgy of St. Mark based primarily on Vat. gr. 1970."
+        }
+      ],
+      "limitations": "Individual Vatican and Messina folios not newly collated here; represents the Greek Alexandrian line parallel to Coptic Cyril rather than a direct ancestor of Tuki 1736.",
+      "reception": "Medieval Greek Patriarchate of Alexandria and Italo-Greek monastic witnesses."
+    },
+    {
+      "id": "alexandrian-stages-gabriel-ii-1131-1145",
+      "tradition_id": "coptic-bohairic-manuscripts",
+      "label": "Patriarch Gabriel II ibn Turaik canonical three-anaphora standardization",
+      "date_label": "1131–1145: patriarchal canonical legislation",
+      "start_year": 1131,
+      "end_year": 1145,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "Canonical legislation (Canon 26 of Gabriel II's nomocanon) restricting Coptic Eucharistic celebrations to the three anaphoras of Basil, Gregory, and Cyril/Mark and introducing Arabic readings alongside Coptic.",
+      "components": [
+        "anaphoras",
+        "lectionary",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Patriarch Gabriel II ibn Turaik (70th Patriarch of Alexandria, 1131–1145), Collection of Canons (Canon 26)",
+      "summary": "Curtailed Upper Egyptian liturgical pluralism by forbidding unauthorized regional anaphoras, standardizing the Bohairic-Scetis triad of Basil, Gregory, and Cyril/Mark, and authorizing Arabic scriptural readings and liturgical explanations.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "alexandrian-stages-cody1991",
+          "locus": "Claremont Coptic Encyclopedia entries on Cyril anaphora and Gabriel II ibn Turayk",
+          "claim": "Documents Gabriel II's 1131–1145 canonical nomocanon restricting authorized anaphoras to Basil, Gregory, and Cyril/Mark and introducing Arabic liturgical readings."
+        },
+        {
+          "source_id": "alexandrian-stages-sahidic-vmr",
+          "locus": "MONB.VD / project introduction",
+          "claim": "Identifies Gabriel II ibn Turaik's 1131–1145 reform as the terminus separating the multi-anaphora Sahidic euchologia from the later three-anaphora repertoire."
+        }
+      ],
+      "limitations": "Original Arabic manuscript of Gabriel II's nomocanon in Cairo not directly inspected here; exact year of Canon 26 within his 1131–1145 patriarchate is not narrowed beyond his reign.",
+      "reception": "Foundational normative standardization for the medieval and modern Bohairic Coptic tradition; precedes Vat.copt.17 (1288)."
+    },
+    {
+      "id": "alexandrian-stages-coptic1741-vicariate",
+      "tradition_id": "coptic-catholic",
+      "label": "Benedict XIV erection of Coptic Catholic episcopal jurisdiction (Quemadmodum ingenti)",
+      "date_label": "4 August 1741: papal jurisdictional act (provisional primary-text lead)",
+      "start_year": 1741,
+      "end_year": 1741,
+      "date_kind": "effective",
+      "status": "provisional",
+      "scope": "Papal bull Quemadmodum ingenti entrusting Coptic Catholics in Egypt to Bishop Athanasius of Jerusalem as Apostolic Vicar.",
+      "components": [
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Pope Benedict XIV, Quemadmodum ingenti (4 August 1741), Propaganda Fide acts",
+      "summary": "Established permanent Catholic episcopal oversight for the growing Coptic Catholic community in Egypt five years after Raphael Tuki's 1736 Roman Euchologion.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "alexandrian-stages-demartinis-vol3",
+          "locus": "Iuris Pontificii de Propaganda Fide, Pars prima, Tomus III (compilation lead)",
+          "claim": "Identifies Benedict XIV's 4 August 1741 bull Quemadmodum ingenti granting jurisdiction over Coptic Catholics in Egypt to Bishop Athanasius of Jerusalem."
+        }
+      ],
+      "limitations": "Provisional status because the Latin text inside De Martinis Tomus III has not yet been page-inspected. This is a jurisdictional organization act, not a liturgical book revision.",
+      "reception": "Institutional foundation of the Coptic Catholic Apostolic Vicariate in Egypt."
+    },
+    {
+      "id": "alexandrian-stages-coptic1895-christi-domini",
+      "tradition_id": "coptic-catholic",
+      "label": "Leo XIII restoration of the Coptic Catholic Patriarchate (Christi Domini)",
+      "date_label": "26 November 1895: apostolic letter",
+      "start_year": 1895,
+      "end_year": 1895,
+      "date_kind": "effective",
+      "status": "documented",
+      "scope": "Apostolic Letter Christi Domini formally re-establishing the Catholic Patriarchate of Alexandria of the Copts and naming Cyril Makarios within its episcopal leadership.",
+      "components": [
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Pope Leo XIII, Litterae Apostolicae Christi Domini (26 November 1895), ASS 28 (1895–1896), pp. 256–260",
+      "summary": "Re-established the Coptic Catholic Patriarchate of Alexandria, directly creating the canonical hierarchy that convened the 1898 Alexandrian Synod and issued the 1898 Cairo Catholic Euchologion.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "alexandrian-stages-christi-domini-1895",
+          "locus": "Vatican.va Latin text; ASS 28 (1895–1896), pp. 256–260",
+          "claim": "Establishes the exact date (26 November 1895), title (Christi Domini), and patriarchal restoration under Leo XIII."
+        }
+      ],
+      "limitations": "Jurisdictional constitution rather than a direct liturgical book revision; liturgical norms followed at the 1898 Synod of Alexandria.",
+      "reception": "Canonical charter of the modern Coptic Catholic Patriarchate of Alexandria."
+    },
+    {
+      "id": "alexandrian-stages-coptic1902-orthodox-control",
+      "tradition_id": "coptic-orthodox-comparison",
+      "label": "Cairo 1902 Coptic Orthodox Euchologion control (ʿAbd al-Masīḥ Ṣalīb / Claudius Labib)",
+      "date_label": "1902 (1618 of the Martyrs): publication",
+      "start_year": 1902,
+      "end_year": 1902,
+      "date_kind": "publication",
+      "status": "documented",
+      "scope": "Coptic-Arabic Euchologion containing the three anaphoras of Basil, Gregory, and Cyril with auxiliary prayers (778 pp.), edited by Hegumen ʿAbd al-Masīḥ Ṣalīb al-Masʿūdī al-Baramūsī and published by Claudius Labib at the ʿAyn Shams press.",
+      "components": [
+        "ordinary",
+        "anaphoras",
+        "rubrics"
+      ],
+      "witness_ids": [
+        "eastern:alex-coptic1902-comparison"
+      ],
+      "witness_label": "Pi-ǧōm nte pieukhologion ethouab / Kitāb al-Khūlājī al-muqaddas (Cairo: ʿAyn Shams press, 1618 AM / 1902 AD); ULB Bonn 1703331",
+      "summary": "Landmark critical practical edition of the Coptic Orthodox three-anaphora Euchologion serving as the principal non-Catholic textual control alongside Cairo 1898 and Tuki 1736; clarifies that the 1902 ʿAbd al-Masīḥ Ṣalīb and Claudius Labib citations refer to editor and publisher of the same volume.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "alexandrian-stages-coptic1902-bonn",
+          "locus": "Title page (Bonn PDF p. 8); Kammerer 1414",
+          "claim": "Confirms Coptic/Arabic title, three-anaphora contents, editor ʿAbd al-Masīḥ Ṣalīb, publisher Claudius Labib / ʿAyn Shams press, and dual date 1618 AM / 1902 AD."
+        }
+      ],
+      "limitations": "Orthodox comparison control only; not a Catholic liturgical book. Whole-book collation against Tuki 1736 and Cairo 1898 remains open.",
+      "reception": "Widely received benchmark text in the Coptic Orthodox Church; no Catholic normative reception."
+    },
+    {
+      "id": "alexandrian-stages-coptic1990-basil-revision",
+      "tradition_id": "coptic-catholic",
+      "label": "Patriarchal liturgical commission revision of the Liturgy of St. Basil",
+      "date_label": "25 February 1990: issuance of final revised text (commission begun 1975/1976)",
+      "start_year": 1990,
+      "end_year": 1990,
+      "date_kind": "publication",
+      "status": "documented",
+      "scope": "Revised Coptic Catholic Arabic/Coptic Liturgy of St. Basil issued under Patriarch Stephanos II following a 1975 proposal and 1976 synodal commission, modifying preparation, Thanksgiving, anaphora opening, and epiclesis wording while preserving ritual actions.",
+      "components": [
+        "ordinary",
+        "anaphoras",
+        "rubrics"
+      ],
+      "witness_ids": [
+        "eastern:coptic-basil-revision-1990",
+        "eastern:coptic-basil-printings-1987"
+      ],
+      "witness_label": "قداس القديس باسيليوس الكبير (Liturgy of St. Basil the Great), final text issued 25 February 1990 under Patriarch Stephanos II",
+      "summary": "Official Coptic Catholic liturgical renewal of the Basil liturgy: linguistic revision, harmonization of parts, removal of repetition, single-paragraph Thanksgiving Prayer, shortened anaphora opening, and reworded epiclesis, with ritual actions reported unchanged.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "alexandrian-stages-coptic-basil1990-article",
+          "locus": "Reform chronology, quoted 1990 patriarchal preface, and before/after textual table",
+          "claim": "Documents 27 April 1975 proposal, 18 May 1976 commission, 25 February 1990 final text, and bounded textual changes in preparation, Thanksgiving, anaphora opening, and epiclesis."
+        },
+        {
+          "source_id": "alexandrian-stages-coptic-books",
+          "locus": "Entry 52",
+          "claim": "Records Cairo Basil printings beginning 1987 under Stephanos II through the ninth printing in 2009 under Antonios Naguib."
+        }
+      ],
+      "limitations": "Original 1990 printed volume not yet acquired; exact textual relation between the 1987 Cairo printing series and the 25 February 1990 final text requires physical comparison.",
+      "reception": "Issued by the Coptic Catholic Patriarchate of Alexandria; widespread parish use attested by nine printings through 2009."
+    },
+    {
+      "id": "alexandrian-stages-geez1603-1632-jesuit",
+      "tradition_id": "geez-catholic",
+      "label": "Jesuit-era Ethiopian Catholic revisions (Páez / Mendes) and 1632 restoration",
+      "date_label": "1603–1632 (Páez two-anaphora Ge’ez missal; Mendes Latinization 1625–1632; Fasilides restoration 1632)",
+      "start_year": 1603,
+      "end_year": 1632,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Reported two-anaphora purged Ge’ez missal under Pedro Páez (1603–1622), followed by Patriarch Afonso Mendes's imposition of Roman-rite Latinizations (1625–1632) and complete reversal under Emperor Fasilides (1632).",
+      "components": [
+        "anaphoras",
+        "calendar",
+        "rubrics"
+      ],
+      "witness_ids": [
+        "eastern:geez-paez-era-two-anaphora-missal-lead"
+      ],
+      "witness_label": "Reported Jesuit-era Ge’ez two-anaphora missal and Mendes Latinization decrees (no surviving Ge’ez liturgical exemplar identified)",
+      "summary": "Documents the 17th-century Ethiopian Catholic liturgical experiment: Páez's reported two-anaphora Ge’ez missal substituting Leo for Dioscorus, Mendes's 1625–1632 Roman calendar/rubric Latinizations under Emperor Susenyos (1626 oath), and Emperor Fasilides's 1632 expulsion of the Jesuits and restoration of the traditional Ethiopian Orthodox liturgy.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "alexandrian-stages-geez-omahoney-nce",
+          "locus": "Sixteenth- and seventeenth-century mission section",
+          "claim": "Reports Páez's purged two-anaphora Ge’ez missal (Leo replacing Dioscorus), Mendes's 1625–1632 Latinization policy, and the 1632 restoration."
+        }
+      ],
+      "limitations": "No surviving manuscript or printed copy of the Páez-era two-anaphora missal has been located; represents a historically terminated episode with no continuous textual descent to the 19th-century Keren/Asmara books.",
+      "reception": "Temporary royal/missionary phase ended completely in 1632."
+    },
+    {
+      "id": "alexandrian-stages-geez1670-bl-or545",
+      "tradition_id": "geez-orthodox-manuscripts",
+      "label": "British Library Or. 545 dated Mäṣḥafä Qəddase control",
+      "date_label": "1670–1675: manuscript attestation",
+      "start_year": 1670,
+      "end_year": 1675,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Dated post-Gondarine Ethiopian Orthodox Ge’ez missal manuscript (ff. 3r–138r) with musical notation added by a later hand.",
+      "components": [
+        "ordinary",
+        "anaphoras",
+        "chant"
+      ],
+      "witness_ids": [
+        "eastern:geez-bl-or545-missal-cold",
+        "eastern:alex-geez-eap385"
+      ],
+      "witness_label": "British Library Or. 545 (1670–1675), with later 1779–1796 control EAP286/1/1/385",
+      "summary": "Provides a dated seventeenth-century Ethiopian Orthodox Ge’ez missal control between Rome 1548 and the nineteenth-century Catholic printings.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "alexandrian-stages-geez-bl-or545",
+          "locus": "British Library catalogue 032-003430108",
+          "claim": "Confirms shelfmark, 1670–1675 date range, ff. 3r–138r extent, and later-added musical notation."
+        }
+      ],
+      "limitations": "Catalogue attestation only; manuscript text not yet collated against 1548 or 1914/15.",
+      "reception": "Ethiopian Orthodox Tewahedo comparative witness; no Catholic reception asserted."
+    },
+    {
+      "id": "alexandrian-stages-geez1847-1870-dejacobis",
+      "tradition_id": "geez-catholic",
+      "label": "St. Justin de Jacobis Ge’ez-rite reception and 1870 Touvier faculties",
+      "date_label": "1847–1870 (Vicariate 6 July 1847; Ge’ez permissions 1847/1850; Touvier faculties 4 May 1870)",
+      "start_year": 1847,
+      "end_year": 1870,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "Foundational Catholic reception of traditional Ge’ez manuscript liturgical books under St. Justin de Jacobis (Prefect Apostolic 1839, Vicar Apostolic 6 July 1847; Ge’ez permissions 1847 and 21 April 1850), followed by Pius IX's 4 May 1870 faculties for Vicar Apostolic Touvier permitting Low Mass, unleavened bread, and Communion under one kind.",
+      "components": [
+        "ordinary",
+        "anaphoras",
+        "rubrics"
+      ],
+      "witness_ids": [
+        "eastern:geez-1870-touvier-faculties-lead-cold",
+        "eastern:geez-touvier-revised-anaphoras-lead"
+      ],
+      "witness_label": "Propaganda Fide / papal faculties (6 July 1847, 21 April 1850, 4 May 1870) and pre-1888 revised anaphoras",
+      "summary": "Established permanent Catholic celebration in the Ge’ez rite using traditional Ethiopian books rather than Latin-rite substitution, while 1870 faculties introduced bounded Latinizations (Low Mass, unleavened bread, Communion under one kind) debated prior to the 1890 Keren missal.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "alexandrian-stages-geez-omahoney-nce",
+          "locus": "Sections on St. Justin de Jacobis and Vicar Apostolic Touvier",
+          "claim": "Records the 1839 mission, 6 July 1847 and 21 April 1850 Ge’ez-rite permissions, 4 May 1870 Pius IX audience faculties, and Touvier's pre-August 1888 revision of thirteen anaphoras."
+        }
+      ],
+      "limitations": "Original Propaganda Fide rescript texts and pre-1888 revised manuscript anaphoras have not been inspected directly; 1870 Latin practices were not immediately implemented everywhere (Communion under both kinds attested at Maibrazio in 1877).",
+      "reception": "Vicariate Apostolic of Abyssinia (encompassing northern Ethiopia and present-day Eritrea)."
+    },
+    {
+      "id": "alexandrian-stages-geez1961-quod-venerabiles",
+      "tradition_id": "geez-catholic",
+      "label": "Erection of the Ethiopian Catholic Metropolitan See of Addis Ababa (Quod venerabiles)",
+      "date_label": "20 February 1961: apostolic constitution (following 1930 Ordinariate and 31 October 1951 Exarchates)",
+      "start_year": 1961,
+      "end_year": 1961,
+      "date_kind": "effective",
+      "status": "documented",
+      "scope": "Pope John XXIII's Apostolic Constitution Quod venerabiles elevating the Apostolic Exarchate of Addis Ababa to a Metropolitan Archeparchy with suffragan eparchies of Asmara and Adigrat (building on Pius XI's 4 July 1930 Eritrean Ordinariate and Pius XII's 31 October 1951 Paterna semper benevolentia).",
+      "components": [
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Pope John XXIII, Apostolic Constitution Quod venerabiles (20 February 1961), AAS 53 (1961), pp. 648–650",
+      "summary": "Established the metropolitan sui iuris hierarchy of the Ethiopian Catholic Church governing Ge’ez-rite liturgical administration across Ethiopia and Eritrea from 1961 until 2015.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "alexandrian-stages-aas-index-vatican",
+          "locus": "AAS 53 (1961), pp. 648–650 (and AAS 44 [1952], pp. 253–255 for 1951 predecessor)",
+          "claim": "Confirms exact date, incipit Quod venerabiles, and elevation of Addis Ababa to Metropolitan Archeparchy with Asmara and Adigrat."
+        }
+      ],
+      "limitations": "Hierarchical/jurisdictional erection act; does not promulgate a new Ge’ez missal edition.",
+      "reception": "Canonical charter of the Ethiopian Catholic Metropolitan Church sui iuris."
+    },
+    {
+      "id": "alexandrian-stages-geez2015-multum-fructum",
+      "tradition_id": "geez-catholic",
+      "label": "Erection of the Eritrean Catholic Metropolitan Church sui iuris (Multum fructum)",
+      "date_label": "19 January 2015: apostolic constitution",
+      "start_year": 2015,
+      "end_year": 2015,
+      "date_kind": "effective",
+      "status": "documented",
+      "scope": "Pope Francis's Apostolic Constitution Multum fructum separating the Eritrean eparchies (Asmara, Barentu, Keren, Segheneity) from Addis Ababa to erect the autonomous Eritrean Catholic Metropolitan Church sui iuris.",
+      "components": [
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Pope Francis, Apostolic Constitution Multum fructum (19 January 2015), AAS 107 (2015), p. 246",
+      "summary": "Created the distinct Eritrean Catholic Church sui iuris sharing the Ge’ez liturgical heritage with the Ethiopian Catholic Church, directly explaining the bi-church commission structure behind the joint 2024 Ge’ez Missal.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "alexandrian-stages-multum-fructum-2015",
+          "locus": "Operative Latin text and closing date 19 January 2015; AAS 107 (2015), p. 246",
+          "claim": "Establishes the Metropolitan Church sui iuris of Asmara from the named Eritrean eparchies."
+        }
+      ],
+      "limitations": "Church sui iuris erection act rather than a liturgical book revision; web heading typo '2105' is corrected by the body text and AAS 107 (2015), p. 246.",
+      "reception": "Governing canonical framework for Eritrean Catholic participation in the 2024 joint Ge’ez Missal."
     }
   ],
   "transitions": [
@@ -961,6 +1696,292 @@
         }
       ],
       "limitations": "Source-described comparison only; original/normalized/translated status of table text is unstated. No original-book page collation, exhaustive revision inventory or demonstrated manuscript stemma. Addendum 2026-10-21: the before-state of the invocation change is now checked on the original Asmara page and the anaphora identified as the Apostles; the 1945 after-state, its page and the repertoire counts remain source-described, so the transition stays at scholarly-description level.",
+      "comparison_ids": [],
+      "historical_parentage": "attributed"
+    },
+    {
+      "id": "alexandrian-stages-strasbourg-to-greek-mark",
+      "from_stage": "alexandrian-stages-strasbourg254",
+      "to_stage": "alexandrian-stages-greek-mark-rossano",
+      "kind": "revision",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "Between the 4th–5th century Strasbourg papyrus and the 12th–13th century medieval Greek St. Mark manuscripts, the Alexandrian anaphora expands from an opening praise, offering, and pre-Sanctus intercession block ending at a doxology into the full classical Greek formulary with Sanctus, Institution Narrative, anamnesis, and post-Institution Spirit epiclesis.",
+      "components": [
+        "anaphoras"
+      ],
+      "changes": [
+        {
+          "component": "anaphoras",
+          "before": "Strasbourg Papyrus Gr. 254 preserves Creator praise, offering (Mal 1:11), pre-Sanctus intercessions, and a doxology, without surviving Sanctus, Institution Narrative, or post-Institution epiclesis.",
+          "after": "Medieval Greek St. Mark (Vat. gr. 1970, Vat. gr. 2281, Messina gr. 177) carries the full developed Alexandrian anaphora: Creator praise, pre-Sanctus intercessions, Sanctus, epiclesis/Institution transition, Institution Narrative, anamnesis, and full post-Institution Spirit epiclesis.",
+          "locus_before": "P. Strasb. inv. Gr. 254 (DCLP/TM 64606; Andrieu & Collomp 1928, pp. 489–515)",
+          "locus_after": "Vat. gr. 1970; Brightman, Liturgies Eastern and Western I (1896), pp. 113–143",
+          "evidence": [
+            {
+              "source_id": "alexandrian-stages-strasbourg254-dclp",
+              "locus": "DCLP 64606 summary",
+              "claim": "Describes the extant structural sequence terminating at the doxology."
+            },
+            {
+              "source_id": "alexandrian-stages-brightman1896",
+              "locus": "Printed pp. 113–143",
+              "claim": "Prints the complete medieval Greek Liturgy of St. Mark from Vat. gr. 1970."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "alexandrian-stages-strasbourg254-dclp",
+          "locus": "DCLP 64606",
+          "claim": "Establishes the early papyrus witness to the Mark opening."
+        },
+        {
+          "source_id": "alexandrian-stages-brightman1896",
+          "locus": "Printed pp. 113–143",
+          "claim": "Establishes the full medieval Greek Liturgy of St. Mark."
+        }
+      ],
+      "limitations": "Whether Strasbourg Gr. 254 originally lacked Sanctus/Institution/Epiclesis or lost a following leaf remains debated; no single uninterrupted manuscript stemma connects the 4th–5th century papyrus to Vat. gr. 1970.",
+      "comparison_ids": [],
+      "historical_parentage": "attributed"
+    },
+    {
+      "id": "alexandrian-stages-monbve-to-gabriel-ii",
+      "from_stage": "alexandrian-stages-white-monastery-monbve",
+      "to_stage": "alexandrian-stages-gabriel-ii-1131-1145",
+      "kind": "revision",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "Patriarch Gabriel II ibn Turaik's canonical legislation (Canon 26, 1131–1145) restricted the wide multi-anaphora Upper Egyptian Sahidic repertoire attested in the late-10th-century White Monastery euchologia to the three standardized anaphoras of Basil, Gregory, and Cyril/Mark.",
+      "components": [
+        "anaphoras",
+        "lectionary"
+      ],
+      "changes": [
+        {
+          "component": "anaphoras",
+          "before": "White Monastery codex MONB.VE (c. 990) and companions preserve fragments of at least thirteen Sahidic anaphoras (including St. Thomas) in Upper Egyptian monastic use.",
+          "after": "Gabriel II ibn Turaik (Canon 26, 1131–1145) prohibits unauthorized local Upper Egyptian anaphoras and restricts Eucharistic celebration to Basil, Gregory, and Cyril/Mark, while authorizing Arabic readings alongside Coptic.",
+          "locus_before": "MONB.VE (Göttingen VMR codex page; Atanassova 2014, pp. 67–73)",
+          "locus_after": "Gabriel II ibn Turaik, Collection of Canons, Canon 26 (Claremont Coptic Encyclopedia; VMR project note)",
+          "evidence": [
+            {
+              "source_id": "alexandrian-stages-sahidic-vmr",
+              "locus": "MONB.VE and MONB.VD codex descriptions",
+              "claim": "Attests thirteen Sahidic anaphoras in MONB.VE and explicitly notes all four codices predate Gabriel II's 1131–1145 reform."
+            },
+            {
+              "source_id": "alexandrian-stages-cody1991",
+              "locus": "Claremont Coptic Encyclopedia entries on Cyril and Gabriel II",
+              "claim": "Documents Gabriel II's canonical restriction to Basil, Gregory, and Cyril/Mark and introduction of Arabic readings."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "alexandrian-stages-sahidic-vmr",
+          "locus": "Codex pages monb.ve and monb.vd",
+          "claim": "Fixes the pre-reform Sahidic repertoire."
+        },
+        {
+          "source_id": "alexandrian-stages-cody1991",
+          "locus": "Claremont Coptic Encyclopedia",
+          "claim": "Documents Gabriel II's 1131–1145 standardization."
+        }
+      ],
+      "limitations": "Based on critical manuscript inventories and scholarly synthesis; direct manuscript collation of Gabriel II's Cairo nomocanon was not performed.",
+      "comparison_ids": [],
+      "historical_parentage": "attributed"
+    },
+    {
+      "id": "alexandrian-stages-gabriel-ii-to-vat17",
+      "from_stage": "alexandrian-stages-gabriel-ii-1131-1145",
+      "to_stage": "alexandrian-stages-coptic1288",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "The dated Bohairic codex Vat.copt.17 (1288) attests the stabilized three-anaphora repertoire (Basil, Gregory, and Cyril) prescribed by Gabriel II ibn Turaik's twelfth-century reform.",
+      "components": [
+        "anaphoras"
+      ],
+      "changes": [],
+      "evidence": [
+        {
+          "source_id": "alexandrian-stages-cody1991",
+          "locus": "Claremont Coptic Encyclopedia",
+          "claim": "Identifies the three-anaphora standardization under Gabriel II."
+        },
+        {
+          "source_id": "alexandrian-stages-brightman1896",
+          "locus": "Printed lxx, ii. Manuscripts (1)",
+          "claim": "Lists Vat.copt.17 (1288) as containing Basil, Gregory, and Cyril."
+        }
+      ],
+      "limitations": "Attests repertoire conformity rather than a direct scribal citation of Gabriel II's canon inside Vat.copt.17.",
+      "comparison_ids": [],
+      "historical_parentage": "attributed"
+    },
+    {
+      "id": "alexandrian-stages-coptic1895-to-1898",
+      "from_stage": "alexandrian-stages-coptic1895-christi-domini",
+      "to_stage": "alexandrian-stages-coptic1898",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "Leo XIII's restoration of the Coptic Catholic Patriarchate of Alexandria (Christi Domini, 26 November 1895) established the patriarchal authority that convened the 1898 Synod of Alexandria and issued the 1898 Cairo Catholic Euchologion.",
+      "components": [
+        "ordinary",
+        "anaphoras",
+        "rubrics"
+      ],
+      "changes": [],
+      "evidence": [
+        {
+          "source_id": "alexandrian-stages-christi-domini-1895",
+          "locus": "ASS 28 (1895–1896), pp. 256–260",
+          "claim": "Restores the Coptic Catholic Patriarchate and names Cyril Makarios."
+        },
+        {
+          "source_id": "alexandrian-stages-synod1898",
+          "locus": "Sectio II, pp. 51–53, 90–92, 105–108; recognitio p. 266",
+          "claim": "Normative acts of the 1898 Synod of Alexandria establishing Euchologion obligations and Mass rubrics."
+        }
+      ],
+      "limitations": "Institutional and normative continuity; the 1898 synod acts do not explicitly cite the 1898 Cairo printing or its relocated intercession.",
+      "comparison_ids": [],
+      "historical_parentage": "attributed"
+    },
+    {
+      "id": "alexandrian-stages-coptic1898-to-1971",
+      "from_stage": "alexandrian-stages-coptic1898",
+      "to_stage": "alexandrian-stages-coptic1971",
+      "kind": "revision",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "Between the 1898 Cairo edition and the 1971 Rome Khulagi issued under Patriarch Stephanos I, the Coptic Catholic Church incorporated unified common ritual directions for the three anaphoras prepared in connection with the Second Alexandrian Synod (opened 12 March 1957).",
+      "components": [
+        "ordinary",
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "rubrics",
+          "before": "Cairo 1898 Euchologion operated under the 1898 synodal rubrics without the later unified 1957 synodal common ritual directions.",
+          "after": "Rome 1971 Khulagi of the Church of Alexandria incorporates the common portion and unified ritual directions for the three anaphoras prepared in connection with the 12 March 1957 Second Alexandrian Synod.",
+          "locus_before": "Synodus Alexandrina Coptorum (1898/1899), Sectio II cap. III, pp. 105–108",
+          "locus_after": "Istifanus Daniel Girgis, coptcatholic.net/30600/ (final work list item 2) and coptcatholic.net/11243/ (entry 44)",
+          "evidence": [
+            {
+              "source_id": "alexandrian-stages-coptic-synod1957",
+              "locus": "Final numbered work-list item 2",
+              "claim": "Explicitly links the 1957 synodal common ritual directions for the three anaphoras to the Rome 1971 Euchologion."
+            },
+            {
+              "source_id": "alexandrian-stages-coptic-books",
+              "locus": "Entries 9 and 44",
+              "claim": "Identifies the 1898 Cairo and 1971 Rome patriarchal Euchologia."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "alexandrian-stages-coptic-synod1957",
+          "locus": "Work list item 2",
+          "claim": "Official retrospective attesting incorporation of 1957 common directions into 1971."
+        },
+        {
+          "source_id": "alexandrian-stages-coptic-books",
+          "locus": "Entries 9 and 44",
+          "claim": "Confirms patriarchal publication sequence."
+        }
+      ],
+      "limitations": "Official church retrospective evidence only; original 1898 and 1971 printed rubric pages remain unacquired and uncollated.",
+      "comparison_ids": [],
+      "historical_parentage": "attributed"
+    },
+    {
+      "id": "alexandrian-stages-coptic1971-to-1990",
+      "from_stage": "alexandrian-stages-coptic1971",
+      "to_stage": "alexandrian-stages-coptic1990-basil-revision",
+      "kind": "revision",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "Following the 1975 proposal and 1976 synodal commission, the 25 February 1990 Coptic Catholic Liturgy of St. Basil condensed and linguistically revised key prayers (preparation, Thanksgiving, anaphora opening, and epiclesis) relative to the preceding traditional text while leaving ritual actions unchanged.",
+      "components": [
+        "ordinary",
+        "anaphoras"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "Pre-renewal Basil order carried the longer preparation prayer and a three-section Thanksgiving Prayer interspersed with deacon/people responses.",
+          "after": "Final text issued 25 February 1990 rewords the preparation prayer and condenses the Thanksgiving Prayer into a single continuous paragraph.",
+          "locus_before": "Antonios Maqar Ibrahim, coptcatholic.net/1329/, before-renewal column",
+          "locus_after": "Antonios Maqar Ibrahim, coptcatholic.net/1329/, after-renewal column and quoted 1990 patriarchal preface",
+          "evidence": [
+            {
+              "source_id": "alexandrian-stages-coptic-basil1990-article",
+              "locus": "Quoted 1990 preface and comparative before/after table",
+              "claim": "Explicitly documents reworded preparation prayer and single-paragraph condensation of the Thanksgiving Prayer."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "Pre-renewal Basil anaphora printed the full traditional anaphora opening and older Arabic epiclesis phrasing.",
+          "after": "Final text issued 25 February 1990 shortens the anaphora opening and rewords the epiclesis while keeping ritual actions unchanged.",
+          "locus_before": "Antonios Maqar Ibrahim, coptcatholic.net/1329/, before-renewal column",
+          "locus_after": "Antonios Maqar Ibrahim, coptcatholic.net/1329/, after-renewal column",
+          "evidence": [
+            {
+              "source_id": "alexandrian-stages-coptic-basil1990-article",
+              "locus": "Comparative before/after table",
+              "claim": "Documents shortened anaphora opening and reworded epiclesis in the 1990 renewal."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "alexandrian-stages-coptic-basil1990-article",
+          "locus": "Full reform chronology, quoted preface, and comparison table",
+          "claim": "Official church-hosted documentation of the 1975–1990 Basil liturgy renewal."
+        }
+      ],
+      "limitations": "Original 1971 and 1990 printed books remain unacquired; comparison rests on the church-hosted retrospective table and quoted patriarchal preface, and the relation to the 1987 printing series remains uncollated.",
+      "comparison_ids": [],
+      "historical_parentage": "attributed"
+    },
+    {
+      "id": "alexandrian-stages-geez1847-to-1890",
+      "from_stage": "alexandrian-stages-geez1847-1870-dejacobis",
+      "to_stage": "alexandrian-stages-geez1890",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "The Ge’ez-rite pastoral framework authorized for St. Justin de Jacobis (1847/1850) and Vicar Apostolic Touvier's pre-1888 revised anaphoras fed into the July 1889 commission that printed the first Catholic Ge’ez missal at Keren in 1890 (fourteen anaphoras).",
+      "components": [
+        "anaphoras",
+        "rubrics"
+      ],
+      "changes": [],
+      "evidence": [
+        {
+          "source_id": "alexandrian-stages-geez-omahoney-nce",
+          "locus": "Sections on de Jacobis, Touvier, and Crouzet",
+          "claim": "Traces the institutional sequence from 1847/1850 Ge’ez permissions through Touvier's pre-1888 revised anaphoras to the July 1889 commission and 1890 Keren print."
+        },
+        {
+          "source_id": "alexandrian-stages-keren2009",
+          "locus": "PDF p. 4",
+          "claim": "Identifies the 1890 Keren fourteen-anaphora missal."
+        }
+      ],
+      "limitations": "Original 1890 Keren missal and pre-1888 manuscript revisions remain unacquired; no direct textual collation.",
       "comparison_ids": [],
       "historical_parentage": "attributed"
     }
