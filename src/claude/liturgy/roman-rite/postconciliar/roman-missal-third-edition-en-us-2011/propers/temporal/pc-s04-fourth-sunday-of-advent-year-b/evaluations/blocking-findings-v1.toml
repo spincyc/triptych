@@ -46,64 +46,64 @@ standing_findings_schema = 4
 record_type = "standing-blocking-findings"
 document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"
 provider = "claude"
-run_id = "03c1de71eac2736a"
+run_id = "de812c4c88951050"
 workflow = "proper-study"
 workflow_version = 21
-stage = "web-review"
+stage = "homily-review"
 iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 8
-observation_count = 7
+advisory_count = 7
+observation_count = 10
 
 [[stages]]
 stage = "homily-review"
 iteration = 0
 disposition = "PASS"
-run_id = "03c1de71eac2736a"
-workflow = "proper-study"
-workflow_version = 21
-standing = 0
-accepted_count = 0
-advisory_count = 1
-observation_count = 0
-
-[[stages]]
-stage = "research-review"
-iteration = 1
-disposition = "PASS"
-run_id = "03c1de71eac2736a"
+run_id = "de812c4c88951050"
 workflow = "proper-study"
 workflow_version = 21
 standing = 0
 accepted_count = 0
 advisory_count = 2
-observation_count = 1
+observation_count = 0
+
+[[stages]]
+stage = "research-review"
+iteration = 0
+disposition = "PASS"
+run_id = "de812c4c88951050"
+workflow = "proper-study"
+workflow_version = 21
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 4
 
 [[stages]]
 stage = "study-review"
 iteration = 0
 disposition = "PASS"
-run_id = "03c1de71eac2736a"
+run_id = "de812c4c88951050"
 workflow = "proper-study"
 workflow_version = 21
 standing = 0
 accepted_count = 0
-advisory_count = 4
-observation_count = 1
+advisory_count = 2
+observation_count = 5
 
 [[stages]]
 stage = "synthesis-review"
 iteration = 0
 disposition = "PASS"
-run_id = "03c1de71eac2736a"
+run_id = "de812c4c88951050"
 workflow = "proper-study"
 workflow_version = 21
 standing = 0
 accepted_count = 0
 advisory_count = 1
-observation_count = 5
+observation_count = 1
 
 [[stages]]
 stage = "web-review"
@@ -119,99 +119,106 @@ observation_count = 0
 
 [[advisories]]
 stage = "homily-review"
-id = "HOM-001"
+id = "HOM-002"
 severity = "advisory"
-location = "sections/homily/10-homily.tex lines 35-38 (Augustine's 'delayed') and lines 120-124 (the Prayer after Communion)"
-problem = "On 20 December the speech never names Advent, Christmas or the birth now five days away, though its own material carries the connection. Augustine's 'distulisti' becomes 'He has delayed his coming' (line 38). The Prayer after Communion asks that the nearer the saving feast comes, the more devoutly the people may advance to celebrate the mystery of the Son's birth worthily (Sumpto pignore ... quanto magis dies salutiferae festivitatis accedit, tanto devotius proficiamus ad Filii tui digne nativitatis mysterium celebrandum). The speech takes only its first word, 'pledge' (lines 121-122). The research records the link in research/interpretations.md, consequential-difficulty test, Psalm 89: 'the oath is kept through a delay, and Advent is that delay'. The published speech said it in one sentence: 'in these weeks of Advent the Church remembers that waiting'. This revision cut that sentence for length. A listener therefore hears an Annunciation homily that never says the feast it announces is at hand. This is the only such gap; the argument stands without the sentence."
-required_result = "Restore one plain sentence that ties the delay or the prayer to the feast now near, and trim an equal number of words elsewhere so that the speech stays within 10-12 minutes. Option 1, after line 38: 'Israel lived with that delay for centuries, and in these last days of Advent the Church makes that waiting her own.' This sentence would be the homily's own link, so record it in the note as such. Option 2, at lines 121-122: 'After Communion we will call what we have received a pledge, a thing given in advance of what is promised, and we will ask to keep the feast of his birth, now so near, more devoutly.' Option 2 describes the prayer from the Latin and does not reproduce the approved English."
+location = "sections/homily/10-homily.tex line 80 ('There is a second house.'), heard after lines 12-14 (the two meanings of 'house') and line 69 ('Both meanings of the word house come true in Mary's son.')"
+problem = "The speech teaches two meanings of 'house', a building and a line of kings (lines 13-14). At line 69 it says that both come true in Mary's son: he is of David's line, and his body is the house the Lord built from Mary's flesh (lines 69-71). After the paragraph on Mary's consent, the next section opens 'There is a second house' (line 80) and turns to the Church built of people (Augustine, City of God XVII.8). Heard once, 'second' collides with the count the listener has just been given. The house of the line and the house of his body are already two, and the Church is the third use of the word. The study counts only buildings ('two houses that the Lord builds: the flesh he took from Mary, and the Church', sections/20-house-for-ever.tex), but the speech's earlier lesson on two meanings counts differently. The listener recovers the sense from the next sentences, so the slip does not block."
+required_result = "The opening sentence of that section names the new house without a number that conflicts with 'both meanings'. For example: 'The Lord builds one more house.' or 'The Lord builds another house as well.' No other sentence needs to change."
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-003"
+severity = "advisory"
+location = "sections/homily/90-note.tex lines 19-25 (the 'For ever' item), for sections/homily/10-homily.tex line 33"
+problem = "The speech says that 'in the Latin Bible that Augustine read, the psalm says that God has delayed his anointed king' (line 33). That is verse 39 of Psalm 88 in the Vulgate numbering, 'distulisti christum tuum', which Augustine quotes and expounds in the second sermon, 6-7. The note gives the psalm's verses 5, 40 and 45 but not 39. The note names the Douay-Rheims as the homily's Scripture, and at 88:39 it reads 'thou hast been angry with my anointed'. A reader who checks the psalm in that version cannot find 'delayed' and is not told which verse to look at. The Augustine locus the note gives is correct, so the claim can still be verified through it."
+required_result = "The 'For ever' item names the verse. For example: 'Ps 89 (88):39, where Augustine's Latin reads distulisti christum tuum, \"thou hast put off thy anointed\" (the Douay-Rheims has \"thou hast been angry with my anointed\")', placed beside the existing loci."
 
 [[advisories]]
 stage = "research-review"
-id = "RES-017"
+id = "RES-019"
 severity = "advisory"
-location = "research/interpretations.md line 209 (Reading 2, Author evidence, Bernard: '\"Gabriel at last showed her\" (2.11)'); line 301 (Reading 2, Communion antiphon row: 'The prophecy Mary had read | Ambrose II.15, 18; Bernard 2.11'); line 573 (Comparison table, 'Why does Mary ask \"how\"?': 'She knew *that* from Isaiah, not *how* (Ambrose, Bede, Bernard)'); line 574 (Comparison table, 'What does *aperiatur terra* mean?': 'the faithful's hearts (Rupert, supporting)')"
-problem = "Two summary cells credit an author with a clause he does not state at the cited place. (1) Bernard. At Super Missus est 2.11 (binding 43, verified passage) he says that Isaiah declared the Virgin and God most plainly and that 'Gabriel tandem exhibuit ipsam, Virginem salutando': Gabriel at last showed the Virgin herself, by greeting her. Neither there nor at 4.3 ('Non dubitat de facto, sed modum requirit et ordinem') does he say that Mary had read or knew Isaiah 7:14, and no bound Missus est passage says it. Yet the Communion row cites Bernard 2.11 for 'the prophecy Mary had read', and the comparison row names him with Ambrose and Bede for 'She knew that from Isaiah, not how'. The English 'Gabriel at last showed her', set in a reading about what was disclosed to Mary, invites the same misreading. Ambrose (II.15, 'Legerat hoc Maria') and Bede (In Lucam on 1:34; Hom. I.1, 'prius a prophetia dictum legerat') do say it. (2) Rupert. At De div. off. III.6 (binding 34, PL 170 OCR) he reads 'Aperiatur terra' of Mary alone ('suscipiendo Verbum, et dicendo, ecce ancilla Domini'). His 'in terra cordis nostri' belongs to the clause on 'et nubes pluant justum', where the prophets as clouds rain the Just One. The cell that answers 'What does aperiatur terra mean?' lists 'the faithful's hearts (Rupert, supporting)', and so credits him with reading the opened earth as the faithful's hearts. Reading 3's inference and moral sense state him correctly. Neither instance carries a controlling claim, and the current study prose repeats neither, so the finding is advisory. These are, however, the cells the next study author will use for the interleaved comparison."
-required_result = "Credit each author only with his own clause. For example: line 573, 'She knew that from Isaiah, not how (Ambrose, Bede); she does not doubt the fact and asks the manner (Bernard 4.3); she believed first, and God judged her heart (Chrysologus)'. Line 301, 'The prophecy Mary had read | Ambrose II.15, 18; Bede, In Lucam on 1:34 and Hom. I.1; Bernard 2.11 calls it the plainest prophecy of the Virgin'. Line 209, 'Gabriel at last showed the Virgin herself, greeting her (Gabriel tandem exhibuit ipsam, 2.11)'. Line 574, 'The Virgin opened by consent (Rupert, Durandus) and in affection, mind and womb (Aquinas); Rupert has the clouds rain Christ in terra cordis nostri, the earth of our heart (supporting); the hearer's opening of affection and mind is [synthesis]'."
+location = "research/interpretations.md, Reading 1 map, Prayer after Communion row (line 151; also Reading 3 row, line 480); research/scope.md section 9, 'Approved English' (lines 524-530)"
+problem = "Reading 1's row describes the Prayer after Communion as 'Having received the pledge of eternal redemption, the people press on to the feast'. The opening clause is an English rendering of Sumpto pignore redemptionis aeternae. As the reviewer recalls the approved English (no copy held), it differs from that text's opening clause by one word, and 'press on' echoes its 'press forward'. This is the same class of near-reproduction the revision withdrew for the Preface (STU-017). Section 9 nonetheless states that 'The research records do not reproduce it' while saying that no comparison was made. That statement claims more than was checked. The postconciliar profile gives orations a Latin incipit and a description of what they ask, with no rendering of the project's own."
+required_result = "Describe what the Prayer after Communion asks in the editor's own words, keyed to the Latin (for example, cite pignus redemptionis aeternae in Latin and say what is asked: more devout progress as the feast approaches), rather than with an English rendering of its opening clause. Restate section 9 so that it claims only what was checked (for example, that the records give Latin incipits and descriptions and were not compared with the approved English)."
 
 [[advisories]]
 stage = "research-review"
-id = "RES-018"
+id = "RES-020"
 severity = "advisory"
-location = "research/source-bindings.toml bindings 115 (Honorius, PL 172) and 116 (Beleth, PL 202), their contexts; research/source-dispositions.toml rows honorius-pl-172-rorate-negative and beleth-pl-202-rorate-negative; research/scope.md section 3.7 (Peter of Celle row) and section 3.8 (Honorius row)"
-problem = "Two sermons that research read have no disposition of their own. They sit inside negative-search rows. Peter of Celle's Sermo VI 'In eodem tempore' (PL 202 OCR, lines 47025 ff.) takes Isaiah 7:14 as its theme ('Ecce virgo concipiet et pariet filium (Isa. vii, 14). O singulare, o speciale Virginis privilegium ...'). Honorius's Speculum ecclesiae sermon In Annuntiatione is a homily on Luke 1:28-33. Both are recorded as read and not used. They appear only in the context of a 'rorate' negative-search binding and in a not-commentary row. The file's own header defines that class as 'Bible text, liturgical text or law, calendar, sacramentary, or a search that found nothing'. So a checked homiletic witness on an appointed verse has no deferral or rejection row, no Scripture extent and no missing criteria, and it is absent from the admission queue the dispositions keep. Binding 115 also gives the Honorius sermon's locus as 'OCR line 114837 and following'. Line 114837 is the volume's index of the Speculum sermons, which lists 'In Annuntiatione Beatae Mariae' between 'Dominica in media Quadragesima' and 'Dominica in Passione Domini'. The sermon itself begins at OCR line 71256 ('IN ANNUNCIATIONE SANCTAE MARIAE') and runs to the heading 'DOMINICA DE PASSIONE DOMINI' at line 71677. Neither sermon supports any claim in the readings, so the finding is advisory."
-required_result = "Give each read sermon a disposition of its own, separate from the 'rorate' searches. For example, bind Peter of Celle's Sermo VI at its locus (PL 202, OCR lines 47025-47100). Its row is deferred or rejected, with relationship doctrinal-illumination or direct-exegesis, scripture_extents Isaiah 7:14, and missing criteria such as author-standing, verified-transcription and passage-record. Do the same for the Honorius sermon (PL 172, OCR lines 71256-71676; Luke 1:26-33), and correct its locator from the index line to those lines. Keep rows 115 and 116 for the searches alone. A new or changed binding changes its digest, so source registration must re-pin the affected rows."
+location = "research/interpretations.md, Reading 2 map, Entrance antiphon row (line 303); research/source-dispositions.toml, row alphonsus-novena-of-christmas-iii (reason and missing_criteria)"
+problem = "Both places still say that the author-standing registry has no row for Alphonsus Liguori: '(support; the registry has no standing record for him)'; 'the author-standing registry has no row for him'; missing_criteria 'author-standing'. The registry now has the row alphonsus-liguori with standing 'doctor', added 2026-12-09. interpretations.md (line 54 and the note at line 781) and the scope note at lines 763-768 already record him as a Doctor (1871). The leaf's own records therefore contradict one another."
+required_result = "Remove the stale no-standing clause from the Entrance antiphon row. In the Alphonsus disposition, drop the no-row sentence and the 'author-standing' criterion, and keep the grounds that still hold: devotional application rather than exposition, uncorrected OCR of a translation, and no checked transcription, excerpt boundary or passage record."
 
 [[advisories]]
 stage = "study-review"
-id = "STU-017"
+id = "STU-021"
 severity = "advisory"
-location = "sections/05-appointed-texts.tex lines 250-252 (Preface note, last sentence); also sections/00-opening.tex lines 84-87 (map row, Preface)"
-problem = "The Preface note ends 'so that he may find them watchful in prayer and exultant in his praise'. Apart from 'them' for 'us', that is word for word the closing clause of the approved 2011 English of Preface II of Advent, which reads 'so that he may find us watchful in prayer and exultant in his praise'. The singular 'praise' for the Latin plural 'laudibus' and the adjective 'exultant' are that translation's choices, not the Latin's. It stands unmarked in the study's own description of the prayer, and the map row's 'with love beyond telling' sits close to that translation's 'with love beyond all telling'. The postconciliar profile gives an oration its Latin incipit and a description of what it asks, and forbids paraphrasing the approved English closely enough to reconstruct it. The prayer as a whole cannot be reconstructed from the study, so the harm is small, but this one clause is reproduced. The same clause, in part, recurs in the concise study's themes (sections/concise/04-themes.tex line 91)."
-required_result = "The Preface note and the map row describe the closing petition from the Latin, 'ut et in oratione pervigiles et in suis inveniat laudibus exsultantes', in wording that does not reproduce the approved English clause, for example by saying that Christ is to find his people keeping watch in prayer and rejoicing as they praise him. Or the Latin is given with a short description. No unmarked run of the approved translation remains."
+location = "sections/90-apparatus.tex lines 39-50 ('Relations among the texts', closing sentence 'Every other connection drawn between one text of this Mass and another is the study's own.')"
+problem = "The list of joins made by the authors leaves out several joins that the study itself presents as theirs, so the closing sentence wrongly credits them to the study. Augustine sets Psalm 88's 'if his children forsake my law' beside Nathan's 7:14b. His chapter heading in City of God XVII.9 states the comparison of the psalm with Nathan's prophecy, and the first lane reports it (sections/20-house-for-ever.tex lines 48-56). Irenaeus joins the promise to David of 'the fruit of his belly' to Isaiah 7:13-14 ('Hear, O house of David') and to Elizabeth's greeting (III.21.5; 20-house-for-ever.tex lines 134-146). Jerome, on Isaiah 7:14, quotes Gabriel's words to the Virgin (Lk 1:35). Bernard 2.11 has Isaiah declare it most openly and Gabriel show the Virgin herself by greeting her (30-mystery-made-known.tex lines 194-202). Bede's homily has the prophet foretell and leave the manner for the angel to tell. The paragraph exists to separate the tradition's joins from editorial synthesis, and here it gives the reader a false account of which is which. The error runs toward modesty, not overclaiming."
+required_result = "The relations paragraph names the joins that the body attributes to authors: at least Augustine's of Psalm 88 with 2 Samuel 7:14 (City of God XVII.9), Irenaeus's of the promise to David with Isaiah 7:13-14 (III.21.5), and the joins of Isaiah 7:14 to the Annunciation made by Jerome and Bernard (2.11). Alternatively, the closing sentence is narrowed so that it no longer says every unlisted connection is the study's own."
 
 [[advisories]]
 stage = "study-review"
-id = "STU-018"
+id = "STU-022"
 severity = "advisory"
-location = "sections/30-mystery-made-known.tex line 23 ('Chrysostom explains the doxology in the last of his homilies on Romans')"
-problem = "Homily 27 is not the last of Chrysostom's homilies on Romans. In the edition bound to the leaf, Homily 27 goes on to Romans 15:1-7, Homily 28 takes up 15:8-13, and the series continues through chapter 16. He reads the doxology after 14:23, which the appointed-text note correctly reports, so it falls in the middle of the series, not at its end. The citation 'Homilies on Romans 27' is right; the descriptive clause is false."
-required_result = "The sentence says where Chrysostom actually treats the doxology, for example in Homily 27, where he reads it after 14:23, or it drops 'the last of'. The citation stays as it is."
-
-[[advisories]]
-stage = "study-review"
-id = "STU-019"
-severity = "advisory"
-location = "sections/20-house-for-ever.tex line 171, sections/30-mystery-made-known.tex lines 177 and 276 ('Homilies on the Gospels I.1'); sections/90-apparatus.tex line 110"
-problem = "The body cites Bede's Annunciation homily under its English title as 'Homilies on the Gospels I.1', and the reference entry gives 'PL 94' with no column. I.1 is Migne's numbering; the binding records it as 'Homilia prima ... in Migne's order', from col. 9. In Hurst's critical edition (CCSL 122) and in the English translation by Martin and Hurst, which is what the English title points a reader to, the homily on Luke 1:26-38 is I.3, and I.1 there is a homily on Mark 1:4-8. A reader who follows the English title to the translation lands on the wrong homily. Every other Migne reference in the list gives columns."
-required_result = "The reference gives the Migne column (PL 94, col. 9 onward) and the Hurst/CCSL number (I.3) under which the critical edition and the English translation print the homily. Alternatively the in-text citations make clear that the numbering is Migne's. Either way, a reader holding either edition can find the passage."
-
-[[advisories]]
-stage = "study-review"
-id = "STU-020"
-severity = "advisory"
-location = "proper-components.toml, lane 'dew-and-the-opened-earth', carrying_authors at line 230, against the lane comment at lines 198-206"
-problem = "The manifest comment says that Peter Chrysologus 'carries the second lane and supports the third with an analogue'. research/interpretations.md and the Chrysologus binding call Sermon 143's fleece an analogue for the third reading, and the run's own revision note says Chrysologus was added to the third lane's authors. The third lane's carrying_authors nevertheless lists Peter Chrysologus. The study's prose is accurate: sections/40-dew-and-the-opened-earth.tex lines 135-142 set Sermon 143 beside Bernard 2.7 and say that neither quotes Isaiah 45:8. So this is a record inconsistency, not a reader-facing error. The lane is carried without him by Jerome, Aquinas, Irenaeus, Bernard and Augustine."
-required_result = "In the third lane, Peter Chrysologus appears in authors but not in carrying_authors, so that the list agrees with the manifest comment, the interpretations record and the study. Or, if he is meant to carry the lane, the comment and the interpretations record say so and the study develops his reasoning on Isaiah 45:8 itself."
+location = "sections/30-mystery-made-known.tex lines 202-204 ('Irenaeus had said the same: the one Spirit of God who proclaimed through the prophets what the Lord's coming would be announced through the apostles that the time had come')"
+problem = "The sentence is a garden path. 'what the Lord's coming would be announced through the apostles' reads at first as one clause, and the main verb 'announced' arrives without punctuation or a resuming subject, so a reader has to parse it twice. The report itself is accurate to Against Heresies III.21.4. This is an isolated instance of unplain prose, not a pattern."
+required_result = "The sentence makes the two clauses plain, for example: 'Irenaeus had said the same: the one Spirit of God, who proclaimed through the prophets what the Lord's coming would be, announced through the apostles that the time had come (Against Heresies III.21.4).'"
 
 [[advisories]]
 stage = "synthesis-review"
-id = "SYN-009"
+id = "SYN-001"
 severity = "advisory"
-location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/concise/10-commentary.tex lines 207-208 ('Bede and Bernard name her resolve; Ambrose does not.') and lines 159-160 ('set beside it, his words show how a mystery written in the prophets could still be kept silent.')"
-problem = "Compression removed two bounds that the expansive study and the research record keep. (1) Lines 207-208 say without limit that Ambrose does not name Mary's resolve. The expansive study bounds it to the place read: 'Ambrose, in In Lucam II.14--18, does not mention it' (sections/50-comparison.tex lines 49-51). research/interpretations.md says 'Ambrose at the places read neither names nor opposes it' (line 565) and 'Ambrose, at the places read, is silent' (line 206). Unbounded, the concise sentence reads as a claim about Ambrose's teaching as a whole, which the leaf has not examined. (2) At lines 159-160 Augustine's words on Zechariah 'show how' a mystery written in the prophets could still be kept silent. The expansive study says they show 'one way in which' it could be, and names that way: 'it was not understood until it was fulfilled' (sections/30-mystery-made-known.tex lines 73-75). The research record classes Augustine here as an analogue (research/interpretations.md line 254). The concise sentence keeps 'He says it of Zechariah, not of the doxology', so nothing is put in Augustine's mouth, but 'show how' turns one analogue into the explanation. Neither sentence carries a controlling claim. Every other bounded claim checked survived compression, for example 'Neither says that the doxology is about the Annunciation' (lines 150-151), 'He says it of Isaiah's sign, not of Nathan's oracle' (lines 281-282) and 'Jerome reports the two senses without ranking them' (line 244). So the finding is advisory."
-required_result = "Restore both bounds in the concise study's own words. For example, lines 207-208: 'Bede and Bernard name her resolve; Ambrose, in the passage read here, does not.' Lines 159-160: 'He says it of Zechariah, not of the doxology; set beside it, his words show one way in which a mystery written in the prophets could still be kept silent: it was not understood until it was fulfilled.' Leave the rest of each paragraph as it is."
+location = "sections/concise/10-commentary.tex lines 172-173 ('There was one spirit of the prophets, \\latin{unus nimirum fuit spiritus prophetarum}, who foretold the same thing in different ways (Super Missus est 2.11)')"
+problem = "The relative clause makes the one spirit the subject of 'foretold'. In the bound passage (Bernard, Super Missus est 2.11, Migne PL 183), the ones who foretold are the prophets: 'Unus nimirum fuit spiritus prophetarum, et licet diversis modis, signis et temporibus; eamdem rem diversi, non diverso spiritu et praeviderunt et praedixerunt'. Different men, by no different spirit, foresaw and foretold the same thing. The sense is close and no controlling claim rests on the clause, but the English set beside Bernard's Latin is not his sentence. The expansive study has the same rendering ('who foresaw and foretold', sections/30-mystery-made-known.tex lines 200-201), so compression did not introduce it. The instance is isolated."
+required_result = "The English makes the prophets the ones who foretold. For example: 'There was one spirit of the prophets, \\latin{unus nimirum fuit spiritus prophetarum}: different men, in different ways and at different times, foretold the same thing by no different spirit (Super Missus est 2.11).' If the expansive study's sentence is touched, it is corrected the same way."
 
 [[observations]]
 stage = "research-review"
-location = "research/source-bindings.toml, provenance header comment (lines 5-41)"
-note = "The header records this run's research iteration 0 and source-registration iteration 0, but not research iteration 1. That iteration rewrote binding 114's context for RES-015, and scope.md section 11 and the source-dispositions.toml header record it. The first run's research review made the same observation about its own iterations. A kind of thing that recurs as an observation suggests a missing criterion: nothing ties the binding record's provenance header to changes in binding digests."
+location = "propers/temporal/shared/formularies/pc-s04-fourth-sunday-of-advent/propers/verified.md row 38; study sections/concise/01-inventory.tex line 32, sections/00-opening.tex line 92, sections/05-appointed-texts.tex line 279, sections/concise/04-themes.tex line 103"
+note = "The phrase in RES-019 comes from the shared owner's description of Sumpto pignore, which renders nearly the whole prayer. It has reached the study. The concise inventory prints ``Having received the pledge'' in quotation marks, as though it were quoted text. These belong to the owner and to the author-study and production stages. They are recorded here so that whoever repairs RES-019 can reconcile them."
+
+[[observations]]
+stage = "research-review"
+location = "research/scope.md section 10, row 'Bede's homily on Luke 1:26-38 in the critical numbering (STU-019)'"
+note = "The CCSL number I.3 is correctly marked 'reported, not checked', but the secondary pages that report it are not named or registered, so a reader cannot trace the report. Name the reporting page as an unverified lead. Otherwise the study should give only Migne's I.1 and its column."
+
+[[observations]]
+stage = "research-review"
+location = "research/chronology-table.tex and chronology-annotations.tex, First Reading group"
+note = "The generated passage cell prints 'First Reading: 2 Kings 7:1-5, 8b-12, 14a, 16', the Douay name, while the reader hears 2 Samuel. Only the composition row glosses it as '2 Samuel (2 Kings)'. This comes from scripts/_proper_chronology.py reader_book_names(), because the inputs declare Vulgate numbering for 2 Samuel, and tools/tests/test_proper_chronology_page.py asserts it. Research cannot change it. If a gloss on the passage cell is wanted, that decision belongs to the owner of the script and its test. It is not a research defect."
+
+[[observations]]
+stage = "research-review"
+location = "research/source-bindings.toml binding 125 (Honorius, In Annuntiatione)"
+note = "The binding's context lists the sermon's figures but omits the furnace and Daniel's den, which the disposition and the OCR both have. This is minor and does not affect the negative finding: the sermon has no Rorate and no Isaiah 45:8."
 
 [[observations]]
 stage = "study-review"
-location = "sections/concise/04-themes.tex line 91"
-note = "The concise study's themes page repeats part of the Preface clause in STU-017 ('so that he may find them watchful in prayer'). It belongs to the synthesis stage, which rederives the concise study later in this run, and is noted here only so the repair is not reintroduced there."
+location = "sections/30-mystery-made-known.tex (whole lane); research/interpretations.md, second-lane map, solemn-blessing row"
+note = "The research map says the second lane touches the optional solemn blessing lightly, but the lane never mentions it; the first and third lanes do. Since the interpretations need not cover every element, this is not a defect in the study. The research map and the study simply disagree."
+
+[[observations]]
+stage = "study-review"
+location = "sections/50-comparison.tex lines 44-46"
+note = "'Aquinas gives both, the virgin and Judah' is accurate: In Isaiam 7 has 'Vocabit, scilicet virgo, vel vocabis tu, Juda'. The body never presents Aquinas's reading of the verb, though, so a reader may not see that 'Judah' is the one addressed as 'thou'. A phrase such as 'Judah, addressed as thou' would make it plain."
+
+[[observations]]
+stage = "study-review"
+location = "sections/30-mystery-made-known.tex lines 159-160, 178, 277"
+note = "These three in-text citations still read 'Homilies on the Gospels I.1' without the words 'in Migne's numbering' that lane 1 now carries. The reference entry covers them, so I accept STU-019 as repaired. Adding the phrase at the first lane-2 citation would make the citations uniform."
+
+[[observations]]
+stage = "study-review"
+location = "sections/05-appointed-texts.tex lines 281-287; sections/20-house-for-ever.tex line 257; sections/40-dew-and-the-opened-earth.tex line 213"
+note = "'pledge of eternal redemption' renders the three-word Latin phrase 'pignore redemptionis aeternae' literally. The rest of the description of the Prayer after Communion is in the editor's own words, so this is not a close paraphrase of the approved English sentence. RES-019, which concerns the research map's longer clause, does not reach the study."
+
+[[observations]]
+stage = "study-review"
+location = "sections/20-house-for-ever.tex lines 205-207; sections/30-mystery-made-known.tex lines 240-244"
+note = "The Collect's 'glory of his Resurrection' was checked and accepted by an earlier review, as the leaf's evaluations record shows. I did not raise it again."
 
 [[observations]]
 stage = "synthesis-review"
-location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/generated/scriptural-date-location-page.tex with research/chronology-table.tex (page 2 of the reviewer's scratch proof)"
-note = "Lookups on the actual table. Gospel Lk 1:26-38 -> 'Narrated event: Gabriel visits Mary at Nazareth' -> 'In Elizabeth's sixth month'; composition Luke -> 'Disputed: c. A.D. 70; Before Acts and the end of Paul's Roman imprisonment'. Communion Antiphon Is 7:14b -> 'Isaiah gives the house of David a sign', Judah and Jerusalem, B.C. 740-701; historical setting, the Syro-Ephraimite war, B.C. 735-732; prophetic referent, the Nativity, proposals c. B.C. 7-3. Entrance Antiphon Is 45:8ab -> B.C. 740-701 by traditional attribution, with the exile prophecy c. 538 B.C. The page is usable. Shared-projection points, not this synthesis's: the first reading's 'The reign of David' row gives a quoted duration rather than a date; Nathan's oracle is dated only 'After the ark enters Jerusalem'; the psalm row dates the fall under Sedecias, which is the occasion of the unsung lament, though its note says so."
-
-[[observations]]
-stage = "synthesis-review"
-location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/concise/10-commentary.tex, the seven question subsections (lines 19-336), read with the interpretation names covered"
-note = "The interleaving matches what the previous run's synthesis review recorded. Five subsections set at least two interpretations within the question: the first and the 'kept secret' and 'how' subsections close with a paragraph giving the other readings' use of the same text (lines 78-83, 174-179, 224-226), and the Isaiah 7:14 and Luke 1:38 subsections set all three side by side. 'Of his kingdom there shall be no end' (lines 85-124) and 'Let the earth be opened' (lines 228-267) develop one interpretation only, with its authors set against one another (Augustine with Bernard; Jerome with Aquinas, Rupert, Durandus and Bernard). research/interpretations.md marks the other readings as not needed at those questions. Compression works by selecting the expansive study's sentences rather than rewording them: about half of the themes and three-fifths of the commentary fall in eight-word runs shared with the expansive study. That is why so few bounds were lost (SYN-009)."
-
-[[observations]]
-stage = "synthesis-review"
-location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/concise/04-themes.tex lines 56-57 and 86-93; src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/concise/90-apparatus.tex line 72"
-note = "Repair checks. SYN-008 is cleared: the themes quote only the Douay--Rheims verb at Ps 88:39 ('thou hast been angry with'), which agrees with the bound Challoner witness. The concise echo of STU-017 is cleared: Preface II's closing petition is now 'keeping watch in prayer and rejoicing as they praise him', not the approved English clause. The Bede homily reference now gives Migne's numbering and PL 94, col. 9 onward, which meets STU-019's alternative for this edition."
-
-[[observations]]
-stage = "synthesis-review"
-location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/concise/04-themes.tex lines 32-36 (Collect, Gratiam tuam) and lines 86-93 (Preface II of Advent)"
-note = "Both prayers are described clause by clause in indirect speech from the Latin. The postconciliar profile asks for an incipit and a description and forbids a rendering of the project's own. These descriptions are close to renderings, but none is offered for recitation, and neither follows the approved English closely enough to reconstruct it. The Collect's 'minds' follows mentibus, the Preface's 'inexpressible love' does not follow the approved wording, and 'be brought to the glory of his resurrection' is the plain sense of ad resurrectionis gloriam perducamur in this ancient prayer, which the policy's project-created route allows. The expansive study does the same, and the study review accepted it. Recorded so that a later reader of the rights line sees that it was checked."
-
-[[observations]]
-stage = "synthesis-review"
-location = "Reviewer's scratch proof of synthesis.tex built with tools/print-document --edition synthesis into the reviewer's own scratch (not a print review; PDF SHA-256 8c775bdee1abf2b945edb84405a4c9b2b1cfea6818be22dd4cf073008346a173)"
-note = "12 pages. Page 1 has 633 words: the map and four overview rows. Page 2 holds the date sheet alone. Pages 3-4 have 858 and 760 words of themes, and page 4 is full to its last two lines. The commentary begins on page 5. Page 11 opens with the four-senses table, but its running head already reads 'Appendix: Scope and Qualifications', because the shared format takes the last mark on the page. That is cosmetic and belongs to the shared print format, not to this synthesis. Supporting evidence only."
+location = "research/chronology-annotations.tex, orientation row row-45ae921c730dd4db (First Reading), as rendered by generated/scriptural-date-location-page.tex"
+note = "The shared table labels the first reading '2 Kings 7:1--5, 8b--12, 14a, 16', the Douay name, while the concise map on the first page cites '2 Sam 7:1--5, 8b--12, 14a, 16'. The row's composition line ('2 Samuel (2 Kings)') and the apparatus note reconcile the two names, so the lookup succeeds, but a reader matching the map's citation to the table has to make that translation; this belongs to the shared projection, not to this synthesis."

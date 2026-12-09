@@ -203,7 +203,8 @@ references = ["format.tex", "propers/verified.md", "research/interpretations.md"
 # of Caesarea (first and second lanes), and Rupert of Deutz, William Durandus,
 # Blessed Ildefonso Schuster and Prosper Gueranger (third lane) support without
 # carrying any lane and are not listed as authors. Peter Chrysologus carries the
-# second lane and supports the third with an analogue. Theodoret is used only
+# second lane and supports the third with an analogue, so he is among the third
+# lane's authors but not its carrying_authors. Theodoret is used only
 # for the place of the Romans doxology, and Origen and Amalarius not at all.
 
 [[lanes]]
@@ -227,7 +228,7 @@ component_keys = ["mystery-made-known"]
 [[lanes]]
 key = "dew-and-the-opened-earth"
 authors = ["Jerome", "Thomas Aquinas", "Irenaeus of Lyons", "Bernard of Clairvaux", "Augustine of Hippo", "Peter Chrysologus"]
-carrying_authors = ["Jerome", "Thomas Aquinas", "Irenaeus of Lyons", "Bernard of Clairvaux", "Augustine of Hippo", "Peter Chrysologus"]
+carrying_authors = ["Jerome", "Thomas Aquinas", "Irenaeus of Lyons", "Bernard of Clairvaux", "Augustine of Hippo"]
 sources = ["research/interpretations.md", "research/scope.md", "research/source-bindings.toml"]
 senses = ["literal", "allegorical", "moral", "anagogical"]
 element_keys = ["entrance-antiphon", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]

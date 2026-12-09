@@ -1162,3 +1162,239 @@ result reports their outcomes.
 observations are in `evaluations/blocking-findings-v1.toml`.
 
 **Print.** No export was requested. No PDF was built or inspected.
+
+## Author-study, revision run `de812c4c88951050`, iteration 0 (9 December 2026)
+
+Revised 9 December 2026 in `proper-study` v21, run `de812c4c88951050`, seeded at
+commit `d631329666eda8a665bb50e7212a59ff03623c11`, by `claude-opus-5-5` in a
+fresh Claude Code harness subagent (dispatched reasoning effort high). The run
+carries the maintainer's request of 9 December 2026 to fix the advisories the
+first revision left standing. No prior, carried or advisory finding was
+forwarded in the packet; the study-owned items below come from the run's
+research handoff and from the research-review advisory RES-019. Each repair
+stays in the sentence or record it concerns. No research evidence record was
+changed by this stage.
+
+### What changed
+
+- **STU-017.** Preface II is described from its Latin, read again for this
+  stage in the 2002 Missal at p. 312 (registered artifact, SHA-256
+  `0b458944…`, matched before reading). The appointed-text note says that
+  Christ grants his people to go out with joy to meet the mystery of his birth
+  (*tribuit nos praevenire gaudentes*), and that he is to find them keeping
+  vigil in prayer and rejoicing as they praise him, with the Latin *in oratione
+  pervigiles et in suis … laudibus exsultantes*. The map row in the opening
+  says the same. *Ineffabili dilectione* is "with ineffable love" in the map
+  row, the appointed-text note, the first interpretation and the third, in
+  place of the phrase the research record withdrew. The concise study's themes
+  page, which STU-017's observation names, belongs to the synthesis stage and
+  was not edited here.
+- **RES-019 (study side).** The Prayer after Communion is described from its
+  Latin (read again at p. 97), not by an English rendering of its opening
+  clause. The map row and the appointed-text note say that the prayer calls
+  what the people have received a pledge, *pignus*, of eternal redemption, and
+  asks that the nearer the day of the saving feast comes, the more devoutly
+  they may make their way toward keeping the mystery of the Son's birth
+  worthily (*quanto magis … tanto devotius*). The second interpretation's
+  sentence on the Missal's word *mysterium* uses the same description and drops
+  "watchful in prayer". "Press on" is gone from the study. The concise
+  inventory, which prints the old opening in quotation marks, belongs to the
+  synthesis stage. The approved English was not read; these descriptions were
+  made from the Latin and were not compared with it.
+- **STU-018.** The second interpretation now says that Chrysostom explains the
+  doxology in the twenty-seventh of his homilies on Romans, where he reads it
+  after 14:23, in place of "the last of his homilies". The citation is
+  unchanged.
+- **STU-019.** The first in-text citation of Bede's homily on this Gospel (first
+  interpretation) reads "*Homilies on the Gospels* I.1, in Migne's numbering".
+  The References give PL 94, cols. 9 ff., and say that the critical edition
+  (*Corpus Christianorum, Series Latina* 122) numbers the homilies
+  differently. The critical edition's own number for the homily is not given,
+  because research reports it only from secondary pages that were not
+  identified or checked (`scope.md` section 10).
+- **STU-020.** In `proper-components.toml`, Peter Chrysologus stays among the
+  third lane's `authors` and is removed from its `carrying_authors`, and the
+  lane comment says so. This agrees with `interpretations.md`, which treats him
+  as an analogue for the third reading, and with the study, which sets Sermon
+  143 beside Bernard 2.7 and says that neither quotes Isaiah 45:8.
+- **RES-017.** Checked, not changed: the study credits Bernard 2.11 only with
+  *Gabriel tandem exhibuit ipsam* ("showed the Virgin herself"), credits
+  Mary's having read Isaiah 7:14 to Ambrose and Bede, and gives Rupert's
+  *in terra cordis nostri* as the earth of our heart in the clause on the
+  clouds.
+- **Provenance.** `generation-metadata.tex` now states run `de812c4c88951050`
+  of `proper-study` v21 and its seed commit, and a contribution for this stage
+  is added.
+- **Not acted on.** SYN-009 (concise commentary) and HOM-001 (homily) belong to
+  the concise study and the homily, which this stage does not edit; they are
+  rederived later in the run. RES-020 concerns research records only.
+
+### Extent
+
+About 11,700 words of exposition (opening, setting, interpretations,
+comparison), about 8,770 of them in the three interpretations, by the method of
+the previous entry; the repairs added some 30 words. No print compile was made
+at this iteration.
+
+### Source limits
+
+Read again for this stage: the 2002 *Missale Romanum*, pp. 97 (*Sumpto
+pignore*) and 312 (Preface II), in the text layer of the registered artifact,
+fetched from its recorded location and matched to its SHA-256 and length; the
+fetched copy was kept outside the repository. Chrysostom's Homily 27 and Bede's
+homily were not read again for this stage: the placement after 14:23 is the
+appointed-text note's, and the PL column and the numbering statement come from
+the registered edition record of Bede's homilies and `scope.md` section 10. The
+limits of the earlier author-study entries stand.
+
+### Checks
+
+- `tools/tpt document-types refresh --check`: current.
+- `scripts/_proper_study.py check --phase content --edition research
+  --require-presentation --require-format --require-authority
+  --require-orientation --require-orientation-v4 --mode source`: pass.
+- Every `check-content-preflight` check of the study-preflight gate, including
+  `restricted-not-reproduced`, `house-voice`, `section-references` and
+  `provenance-matches-run`: pass.
+- Web probe (`tools/tpt web-edition`, run artifacts `author-study-0000/web-probe`):
+  converted, with the twelve `proper-<key>` anchors.
+- No print proof was requested or made.
+
+## Derive-synthesis, revision run `de812c4c88951050`, iteration 0 (9 December 2026)
+
+Revised by `claude-opus-5-5` in a fresh Claude Code harness subagent
+(dispatched reasoning effort high), from the expansive study as the
+author-study stage of this run revised it and its review accepted it. No prior,
+carried or advisory finding was forwarded in the packet; the items below come
+from the run's research handoff (SYN-009 and the concise side of STU-017) and
+from the author-study stage's note on the Prayer after Communion. No study
+section, research record, shared formulary record, `publication.toml` or
+component manifest was changed; `synthesis.tex` and the generated page 2 are
+current after `tools/tpt document-types refresh`.
+
+### What changed
+
+- **Preface II.** The inventory row and the themes pages now follow the study's
+  description from the Latin: the Virgin Mother awaited him "with ineffable
+  love" (*ineffabili dilectione*; the previous entry's *ineffabili amore*
+  misnames the Latin word), and Christ grants his people to go out with joy to
+  meet the mystery of his birth and is to find them "keeping vigil in prayer and
+  rejoicing as they praise him". "Inexpressible" and "keeping watch in prayer"
+  are gone. The commentary's sentence on the Missal's word *mysterium* says
+  "going out with joy to meet". No approved English was read or quoted.
+- **Prayer after Communion.** The inventory no longer prints an English opening
+  in quotation marks beside *Sumpto pignore*; its row says that the people call
+  what they have received a pledge of eternal redemption and ask to keep the
+  feast of the Son's birth more devoutly as it nears. The themes pages follow
+  the study: the prayer calls what the people have received a pledge of eternal
+  redemption and asks that, the nearer the feast comes, the more devoutly they
+  may make their way toward keeping the mystery of the Son's birth worthily.
+  "Press on" and "celebrate" are gone; the commentary says the prayer "asks to
+  keep it worthily".
+- **SYN-009.** Both limits are restored in the commentary. Ambrose's silence on
+  Mary's resolve is bounded to "the passage read here", as in the study's
+  comparison. Augustine's words on Zechariah "show one way in which" a mystery
+  written in the prophets could still be kept silent, "it was not understood
+  until it was fulfilled", as in the second interpretation.
+- **Scope note.** Its account of the links the authors themselves make now
+  adds Augustine's, who sets the psalm's clause on the children who forsake the
+  law beside Nathan's words on the son's sins (*City of God* XVII.9), and
+  Bernard's, who brings Isaiah's prophecy of the Virgin to the Annunciation
+  (*Super Missus est* 2.11). Both are already reported in the commentary, and
+  without them the closing sentence credited them to the study. The study's own
+  relations paragraph has the same gap (study-review advisory STU-021) and was
+  not edited here.
+- **Not changed.** RES-017 was checked in the concise prose: Bernard 2.11 is
+  credited only with Gabriel showing the Virgin herself, Mary's having read
+  Isaiah 7:14 is credited to Ambrose and Bede, and Rupert is credited with the
+  Virgin's opening by receiving the Word. Bede's homily keeps its title and its
+  References entry in Migne's numbering, PL 94, col. 9 onward (STU-019).
+  Chrysostom's homily is cited as *Homilies on Romans* 27 with no "last of"
+  (STU-018). The map row and the themes sentence on the Prayer over the
+  Offerings, accepted in earlier reviews, were not compared with the approved
+  English.
+
+### Extent and checks
+
+- Substantive words, counted on the sources without markup: page 1, about 590;
+  Themes and Movement, about 1,590; commentary with its table, about 4,950;
+  about 7,130 in all, with about 970 more in the scope note and References. The
+  revision added about 50 words.
+- `tools/tpt document-types refresh --check`; `scripts/_proper_study.py check`
+  in source mode, content phase, synthesis edition (date 2026-12-20) with every
+  presentation, format, authority and orientation-v4 contract; every
+  `check-content-preflight` check of the synthesis preflight gate, including
+  `restricted-not-reproduced`, `house-voice`, `section-references` and
+  `provenance-matches-run`; `check-generation-metadata`;
+  `check-proper-components` for the synthesis edition and against the proof's
+  auxiliary file: pass.
+- Author proof, built with `tools/print-document` outside the repository with an
+  uncommitted revision stamp (not a print review): 12 pages, no overfull or
+  underfull boxes and no undefined references; inventory and all four overview
+  rows on page 1, dates on 2, themes on 3–4, commentary from 5, and the
+  colophon on page 12. A first proof with a longer Prayer after Communion row
+  pushed the anagogical row to page 2; the row was shortened to two lines.
+
+## Derive-homily, revision run `de812c4c88951050`, iteration 0 (9 December 2026)
+
+Revised by `claude-opus-5-5` in a fresh Claude Code harness subagent
+(dispatched reasoning effort high), from the published homily and the two
+studies as this run revised them and their reviews accepted them. No prior,
+carried or advisory finding was forwarded in the packet; the homily-review
+advisory HOM-001 came from the run's research handoff. Only
+`sections/homily/10-homily.tex`, `sections/homily/90-note.tex`, one
+contribution line in `generation-metadata.tex` and this section were changed;
+`homily.tex` is current after `tools/tpt document-types refresh`. No study or
+concise section, research record, `publication.toml` or component manifest was
+changed.
+
+- **Argument.** Unchanged: the first interpretation, *The House God Builds for
+  David*, with Ambrose on Mary's question and on her answer (*In Lucam*
+  II.14–16) from the second, *The Mystery Spoken to Mary*.
+- **What changes for the listener, and the textual detail that changes it.**
+  Unchanged: "Shalt thou build me a house to dwell in?" (2 Sam 7:5) against
+  "the Lord will make thee a house" (7:11), with Mary's "How shall this be
+  done, because I know not man?" answered by the Spirit (Lk 1:34–35): no man
+  builds this house, and the fight against vice is Bernard's "as far as I am
+  helped" (*renitor quantum juvor*), done by one who already belongs to Christ.
+- **HOM-001 (handoff lead).** The speech again names the feast now near. After
+  the pledge of the Prayer after Communion it says: "We will also ask to keep
+  the feast of Christ's birth, five days away, more devoutly the nearer it
+  comes." That describes the prayer's *quanto magis dies salutiferae
+  festivitatis accedit, tanto devotius proficiamus ad Filii tui digne
+  nativitatis mysterium celebrandum* from the Latin, in the words the study
+  and the concise study use for it; no approved English was read or quoted.
+  The sentence stands before "David received a promise and died before he saw
+  it kept", so the feast near at hand is heard beside the promise David did not
+  live to see kept. The note gives the Latin and the date. The 22 words it adds
+  were taken out elsewhere, so the length is unchanged: Nathan's return is told
+  in one sentence ("but that night the Lord sends Nathan back with a
+  question"), Solomon's heart is turned "to other gods", the psalm's accusation
+  is one sentence, and two connecting words are cut. No quotation, attribution
+  or citation moved.
+- **SYN-001 and the Preface.** The homily does not use *Super Missus est* 2.11
+  or the prophets' one spirit, so the synthesis-review advisory does not reach
+  it. It does not use Preface II, and describes the Collect, the Prayer over the
+  Offerings and the Prayer after Communion from their Latin, as before.
+- **Not inherited.** The homily does not use the Romans doxology (STU-018),
+  Bede's homily (STU-019), Chrysologus (STU-020), the concise sentences of
+  SYN-009, or the relations paragraph of STU-021. It names no section by number
+  and has no `\ref`.
+- **Sources read again.** The shared owner's description of the Prayer after
+  Communion, the study's appointed-text note on it and the concise inventory
+  row. The edited retellings were read against the tracked Challoner text
+  (2 Kgs 7:4–5; 3 Kgs 11:4; Ps 88:40, 45). The quotations and attributions are
+  those the previous homily review checked; none was changed.
+- **Length.** 1,441 spoken words, as before: an estimated 11.1 to 12.0 minutes
+  at 130 to 120 words a minute; 93 sentences, averaging 15.5 words, the longest
+  the 44-word Gospel quotation. The text was read through silently for sense
+  and for one hearing. It was not spoken aloud or timed. This revision has not
+  been reviewed.
+- **Checks.** Every check of the homily preflight in source mode:
+  `tools/tpt document-types refresh --check`; `scripts/_proper_study.py check`,
+  content phase, homily edition (date 2026-12-20) with every presentation,
+  format, authority and orientation-v4 contract; every `check-content-preflight`
+  check of the homily edition, including `restricted-not-reproduced`,
+  `house-voice`, `section-references` and `provenance-matches-run`;
+  `check-generation-metadata`; `check-proper-components` for the homily
+  edition: pass. No print proof was built.
