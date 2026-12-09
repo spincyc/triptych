@@ -303,6 +303,37 @@ class PublicationTargetTests(unittest.TestCase):
         ]})["labels"]
         self.assertEqual(seen, ["Export instructions"])
 
+    def test_pdf_only_native_publication_uses_direct_generate_pdf_link(self):
+        fixture = json.loads((DATA / "structure/documents/corpus.json").read_text())
+        fixture["works"] = fixture["works"][:1]
+        edition = fixture["works"][0]["editions"][0]
+        fixture["works"][0]["editions"] = [edition]
+        edition.update(
+            available={"reader": False, "print": True},
+            targets={"print": "print/gemini/liturgy/server-guide.html?print=1"},
+            print_mode="native-pdf",
+            pages=None,
+            also=[{
+                "id": "gemini/liturgy/server-guide-cards",
+                "kind": "cue cards",
+                "available": {"reader": False, "print": True},
+                "targets": {"print": "print/gemini/liturgy/server-guide-cards.html?print=1"},
+                "print_mode": "native-pdf",
+            }],
+        )
+        seen = drive({"responses": {"src/web/data/structure/documents/corpus.json": json.dumps(fixture)}, "acts": [
+            {"do": "navigate", "url": route("texts")},
+            wait("document.querySelector('.edition-links a')"),
+            eval_js("[...document.querySelectorAll('.edition-links a')].map(a => ({label: a.textContent, href: a.getAttribute('href')}))", "links")
+        ]})["links"]
+        self.assertEqual(
+            seen,
+            [
+                {"label": "Generate PDF", "href": "../print/gemini/liturgy/server-guide.html?print=1"},
+                {"label": "Cue Cards · PDF", "href": "../print/gemini/liturgy/server-guide-cards.html?print=1"},
+            ],
+        )
+
     def test_papal_reader_html_retains_extent_and_witness_without_pdf_claims(self):
         fixture = json.loads((DATA / "encyclicals/index.json").read_text())
         row = next(one for one in fixture["encyclicals"] if one["readers"])

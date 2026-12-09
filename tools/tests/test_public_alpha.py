@@ -353,7 +353,7 @@ class PublicAlphaTest(unittest.TestCase):
     def test_page_classes_are_semantic_and_stable(self) -> None:
         self.assertEqual(
             self.tool.page_classes("README.md", "index.html"),
-            "page-shell page-home page-library-root page-spectrum",
+            "page-shell page-home",
         )
         self.assertEqual(
             self.tool.page_classes("ABOUT.md", "about.html"),
@@ -389,7 +389,37 @@ class PublicAlphaTest(unittest.TestCase):
         self.assertIn("section-white", self.tool.page_classes(printed_papal, printed_papal))
         self.assertIn('href="../../encyclicals/index.html"', self.tool.breadcrumb(printed_papal, printed_papal))
         printed_bible = "print/bibles/douay-rheims.html"
-        self.assertEqual(self.tool.breadcrumb(printed_bible, printed_bible), "")
+        self.assertEqual(
+            self.tool.page_classes(printed_bible, printed_bible),
+            "page-shell page-reader reading section-toned section-white",
+        )
+        self.assertIn('href="../../index.html"', self.tool.breadcrumb(printed_bible, printed_bible))
+        calendar_src = self.tool.CALENDAR_ICS_SOURCE_RELATIVE.as_posix()
+        self.assertEqual(
+            self.tool.page_classes(calendar_src, self.tool.CALENDAR_ICS_PAGE_OUTPUT),
+            "page-shell page-catalog section-toned section-red",
+        )
+        self.assertIn(
+            'href="../index.html"',
+            self.tool.breadcrumb("library/faith.md", "library/faith.html"),
+        )
+        latin_crumb = self.tool.breadcrumb(
+            "library/ecclesiastical-latin.md", "library/ecclesiastical-latin.html"
+        )
+        self.assertIn(">Formation</a>", latin_crumb)
+        self.assertIn(">Curriculums</a>", latin_crumb)
+        self.assertIn(
+            'href="../index.html"',
+            self.tool.breadcrumb("docs/printing.md", "docs/printing.html"),
+        )
+        self.assertIn(
+            'href="index.html"',
+            self.tool.breadcrumb("src/web/browser/scripture/track.html", "scripture/track.html"),
+        )
+        self.assertEqual(
+            self.tool.breadcrumb("src/web/browser/liturgy/day.html", "liturgy/day.html"),
+            "",
+        )
         plan = "reading-plans/narrative-spine-story-douay-rheims.html"
         self.assertEqual(
             self.tool.page_classes(plan, plan),
@@ -628,6 +658,15 @@ class PublicAlphaTest(unittest.TestCase):
             self.tool.page_body_markdown("library/test.md", source),
             source,
         )
+        library_with_return = (
+            "# Faith\n\n"
+            "<!-- triptych-publication-id: articles/faith/example -->\n\n"
+            "[Return to the library](../README.md)\n\n"
+            "Opening prose.\n"
+        )
+        stripped = self.tool.page_body_markdown("library/faith.md", library_with_return)
+        self.assertNotIn("Return to the library", stripped)
+        self.assertIn("Opening prose.", stripped)
 
     def test_primary_navigation_marks_the_contextual_destination(self) -> None:
         self.assertEqual(
@@ -650,6 +689,14 @@ class PublicAlphaTest(unittest.TestCase):
         )
         self.assertEqual(
             self.tool.navigation_state("print/gpt/work.html"),
+            (' aria-current="page"', "", ""),
+        )
+        self.assertEqual(
+            self.tool.navigation_state("papal-documents/1751-02-20--example--en.html"),
+            (' aria-current="page"', "", ""),
+        )
+        self.assertEqual(
+            self.tool.navigation_state("reading-plans/narrative-spine-story-douay-rheims.html"),
             (' aria-current="page"', "", ""),
         )
 

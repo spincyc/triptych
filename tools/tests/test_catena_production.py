@@ -5499,8 +5499,8 @@ class StaticDocumentTruthTest(unittest.TestCase):
         self.assertNotIn("every commentator and fragment is closed", footer)
 
     def test_the_footer_keeps_its_six_entrances(self):
-        for entrance in ("../scripture/", "../liturgy/", "../history/",
-                         "../law/", "../sources/", "../texts/"):
+        for entrance in ("../scripture/", "../liturgy/", "../history/?view=timeline",
+                         "../law/", "../sources/", "../texts/", "../encyclicals/"):
             self.assertIn(f'href="{entrance}"', self.page)
 
 
@@ -5548,20 +5548,20 @@ class PrintStylesTest(unittest.TestCase):
         # footer entrances, the interaction paragraph and the error-recovery
         # link were all on paper; none belongs there.
         for interactive in (".catena-page .fragment-whole",
-                            ".catena-page .footer-entrances",
+                            ".catena-page .page-footer-nav",
                             ".catena-page .footer-interaction",
                             ".catena-page .error-recovery"):
             self.assertIn(interactive, self.hidden)
 
     def test_the_footer_split_matches_the_page(self):
-        # The classes the print rules hide are the footer paragraphs that
-        # speak of opening and of the other entrances; the paragraph that
-        # states what the page holds carries neither class and prints.
+        # The print rules hide the interaction prose and sibling navigation
+        # while keeping the opening statement of what the page holds.
         self.assertIn('<p class="footer-interaction">', self.page)
-        self.assertIn('<p class="footer-entrances">', self.page)
-        footer = self.page[self.page.index("<footer"):]
-        self.assertEqual(footer.count("<p"), 3)
-        self.assertEqual(footer.count('<p class="footer-'), 2)
+        self.assertIn('<nav class="page-footer-nav"', self.page)
+        footer = self.page[self.page.index('<div class="page-footer"'):]
+        self.assertEqual(footer.count("<p"), 2)
+        self.assertEqual(footer.count('<p class="footer-interaction">'), 1)
+        self.assertEqual(footer.count('<nav class="page-footer-nav"'), 1)
 
     def test_the_scripture_edition_prints(self):
         # The mandated identity: the selected edition (and the commentary

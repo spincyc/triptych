@@ -5,11 +5,6 @@
    library). Every class this page owns starts `enc-`; a shared component it
    retunes is reached from inside `.encyclicals-page`, never by its bare name. */
 
-/* The site frames reading browsers at 72rem. A row here carries a year, a pope,
-   a title, a summary, a column per language and a Vatican link, so it takes the
-   88rem shell measure shared with the publication reader. */
-#main-content.encyclicals-page { max-width: 88rem; }
-
 .enc-catalogue {
   max-width: none;
 }

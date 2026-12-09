@@ -15,13 +15,13 @@
 <body class="sources-page">
 <a class="skip-link" href="#reading">Skip to the corpus</a>
 
-<header class="page-header">
+<div class="page-header">
   <h1><span class="page-mark" aria-hidden="true">☧</span>The Source Library</h1>
   <p class="lede">
     Search by work or edition to read a passage. Records for unavailable texts explain why.
   </p>
   <p class="tally" id="tally"></p>
-</header>
+</div>
 
 <div id="banner" class="banner" role="status" hidden></div>
 
@@ -91,7 +91,7 @@
   <div id="reader" class="reader" hidden></div>
 </div>
 
-<footer class="page-footer">
+<div class="page-footer" role="region" aria-label="Editorial notes and navigation">
   <p>
     A <strong>work</strong> can have several <strong>editions</strong>, including
     translations. An <strong>artifact</strong> is a particular file with recorded
@@ -108,16 +108,17 @@
        consumer of the file gets it; a second copy in this markup would be free
        to disagree with the one the data carries. -->
   <p class="advisory" id="advisory"></p>
-  <p>
-    <a href="../liturgy/day.html">Today’s Missal</a> ·
-    <a href="../liturgy/">The propers of the Mass</a> ·
-    <a href="../scripture/">The Story of Salvation</a> ·
-    <a href="../catena/">Catena Omnia</a> ·
-    <a href="../history/">How the Missal Changed</a> ·
-    <a href="../law/">The Code, Canon by Canon</a> ·
+  <nav class="page-footer-nav" aria-label="Other readers">
+    <a href="../liturgy/day.html">Today’s Missal</a>
+    <a href="../liturgy/">The Propers of the Mass</a>
+    <a href="../scripture/">The Story of Salvation</a>
+    <a href="../catena/">Catena Omnia</a>
+    <a href="../history/?view=timeline">Eucharistic Books Through History</a>
+    <a href="../law/">The Code, Canon by Canon</a>
     <a href="../texts/">Every Document</a>
-  </p>
-</footer>
+    <a href="../encyclicals/">Papal Encyclicals</a>
+  </nav>
+</div>
 
 <script src="../shared/browser-core.js"></script>
 <script src="../shared/native-print.js"></script>

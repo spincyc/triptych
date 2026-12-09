@@ -14,13 +14,13 @@
 <body class="texts-page">
 <a class="skip-link" href="#reading">Skip to the list</a>
 
-<header class="page-header">
+<div class="page-header">
   <h1><span class="page-mark" aria-hidden="true">¶</span>Every Document</h1>
   <p class="lede">
     Find each edition’s author, revision date, length, reader and print options.
   </p>
   <p class="tally" id="tally"></p>
-</header>
+</div>
 
 <div id="banner" class="banner" role="status" hidden></div>
 
@@ -87,7 +87,7 @@
   <p class="placeholder">Loading the catalogue…</p>
 </main>
 
-<footer class="page-footer">
+<div class="page-footer" role="region" aria-label="Editorial notes and navigation">
   <p>
     Editions by different models have their own titles. A <strong>synthesis</strong>
     is a shorter issue of the same document, omitting the appointed texts and
@@ -98,18 +98,17 @@
        every consumer of the file gets it; a second copy in this markup would
        be free to disagree with the one the data carries. -->
   <p class="advisory" id="advisory"></p>
-  <p>
-    <a href="../liturgy/day.html">Today’s Missal</a> ·
-    <a href="../liturgy/">The propers of the Mass</a> ·
-    <a href="../library/liturgy.html">Liturgy</a> ·
-    <a href="../scripture/">The Story of Salvation</a> ·
-    <a href="../catena/">Catena Omnia</a> ·
-    <a href="../history/">How the Missal Changed</a> ·
-    <a href="../law/">The Code, Canon by Canon</a> ·
-    <a href="../encyclicals/">Papal Encyclicals</a> ·
+  <nav class="page-footer-nav" aria-label="Other readers">
+    <a href="../liturgy/day.html">Today’s Missal</a>
+    <a href="../liturgy/">The Propers of the Mass</a>
+    <a href="../scripture/">The Story of Salvation</a>
+    <a href="../catena/">Catena Omnia</a>
+    <a href="../history/?view=timeline">Eucharistic Books Through History</a>
+    <a href="../law/">The Code, Canon by Canon</a>
     <a href="../sources/">The Source Library</a>
-  </p>
-</footer>
+    <a href="../encyclicals/">Papal Encyclicals</a>
+  </nav>
+</div>
 
 <script src="../shared/browser-core.js"></script>
 <script src="../shared/native-print.js"></script>

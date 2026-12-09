@@ -32,7 +32,6 @@
 @media (min-width: 1100px) {
   body > .page-shell.page-browser.history-page,
   html > body.history-page {
-    max-width: min(92rem, calc(100vw - 2rem));
     margin-top: 0.45rem;
     padding: 0.75rem 1.5rem 2.2rem;
   }
@@ -652,7 +651,7 @@
 .comparison-witness h4 { margin-top: 0.5rem; }
 .comparison-text { font-size: 1.1rem; line-height: 1.65; }
 .native-text-unit { margin-block: 1.5rem; }
-.native-text-unit h5 { margin-bottom: 0.3rem; font: inherit; color: var(--muted, #555); }
+.native-text-unit h5 { margin-bottom: 0.3rem; font: inherit; color: var(--muted, #665f56); }
 .native-text-body { max-width: 65ch; font-size: 1.2rem; line-height: 1.8; text-align: start; overflow-wrap: anywhere; }
 .native-text-body[dir="rtl"] { margin-inline-end: auto; }
 .native-text-source, .native-text-rights, .native-text-normalization { overflow-wrap: anywhere; }
@@ -1331,8 +1330,8 @@
   font-family: var(--sans);
   font-size: 0.73rem;
   font-weight: 600;
-  color: var(--ink, #302d29);
-  background: var(--panel, #fff);
+  color: var(--ink, #26221e);
+  background: var(--panel, #faf8f2);
   border: 1px solid var(--hairline-strong, var(--timeline-border));
   border-radius: var(--radius, 0.2rem);
   cursor: pointer;
@@ -1357,7 +1356,7 @@
 .minimap-track {
   position: relative;
   height: 1.65rem;
-  border: 1px solid var(--section-pale, #d7d0c4);
+  border: 1px solid var(--section-pale, #ddd7cc);
   border-radius: var(--radius, 0.2rem);
   background: var(--timeline-surface);
   overflow: hidden;
@@ -1474,9 +1473,9 @@
 }
 .timeline-key-badge,
 .stage-badge-text {
-  background: #e3f3ea;
-  color: #165434;
-  border: 1px solid #96c7ac;
+  background: var(--diff-add-bg);
+  color: var(--diff-add-ink);
+  border: 1px solid var(--diff-add-mark);
 }
 .stage-badge-diff {
   background: #eaf1f8;
@@ -1685,7 +1684,7 @@
 .matrix-cell-text {
   font-size: 0.66rem;
   font-weight: 700;
-  color: #165434;
+  color: var(--diff-add-ink);
   line-height: 1.1;
 }
 .matrix-subregions {
@@ -1860,12 +1859,6 @@
   background: #fbf4e4;
   border: 1px solid #dec792;
   border-radius: var(--radius, 0.2rem);
-}
-.dossier-git-row {
-  margin: 0.35rem 0 0.7rem;
-  font-family: var(--sans);
-  font-size: 0.8rem;
-  color: var(--ink-soft);
 }
 .dossier-git-chips {
   display: flex;
@@ -2059,7 +2052,7 @@
   display: flex;
   flex-wrap: wrap;
   gap: 0.25rem;
-  border-bottom: 2px solid var(--section-pale, #d7d0c4);
+  border-bottom: 2px solid var(--section-pale, #ddd7cc);
   margin-bottom: 0.75rem;
 }
 .diff-mode-tab {
@@ -2186,7 +2179,7 @@
 .diff-ortho-note {
   margin: 0;
   padding: 0.42rem 0.85rem;
-  background: #f5f7f5;
+  background: var(--timeline-surface);
   border-bottom: 1px solid var(--section-pale);
   font-family: var(--sans);
   font-size: 0.75rem;
@@ -2198,7 +2191,7 @@
   flex-direction: column;
 }
 .diff-unit-card {
-  border-bottom: 1px solid var(--section-pale, #e2dbd0);
+  border-bottom: 1px solid var(--section-pale, #ddd7cc);
 }
 .diff-unit-card:last-child { border-bottom: 0; }
 .diff-unit-head {
@@ -2208,8 +2201,8 @@
   justify-content: space-between;
   gap: 0.3rem 0.75rem;
   padding: 0.45rem 0.9rem;
-  background: color-mix(in srgb, var(--timeline-surface) 75%, var(--panel, #fff));
-  border-bottom: 1px solid var(--hairline, #ece6dc);
+  background: color-mix(in srgb, var(--timeline-surface) 75%, var(--panel, #faf8f2));
+  border-bottom: 1px solid var(--hairline, rgba(38, 34, 30, 0.13));
 }
 .diff-unit-title {
   margin: 0;
@@ -2227,7 +2220,7 @@
   font-weight: 700;
   font-variant-numeric: tabular-nums;
 }
-.diff-unit-badge-eq { background: #eff3f0; color: #476050; border: 1px solid #cbd9d0; }
+.diff-unit-badge-eq { background: var(--timeline-surface); color: var(--ink-soft); border: 1px solid var(--timeline-border); }
 .diff-unit-badge-mod { background: #fbf4e4; color: #694c11; border: 1px solid #dfd0a8; }
 .diff-unit-badge-del { background: var(--diff-del-bg); color: var(--diff-del-ink); border: 1px solid var(--diff-del-mark); }
 .diff-unit-badge-add { background: var(--diff-add-bg); color: var(--diff-add-ink); border: 1px solid var(--diff-add-mark); }
@@ -2332,7 +2325,7 @@
   padding: 0 0.1rem;
 }
 .diff-substantive-focus .diff-word-add.diff-word-ortho {
-  background: rgba(48, 45, 41, 0.045);
+  background: color-mix(in srgb, var(--ink) 5%, transparent);
   color: var(--ink);
   border-bottom: 1px dotted var(--ink-faint);
   font-weight: 400;

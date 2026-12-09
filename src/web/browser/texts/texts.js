@@ -90,21 +90,28 @@
     return 'print page-action';
   }
 
-  /* The page a listing opens for one edition or companion: its reader, or
-     its print page without the `print=1` request that would start a PDF. */
+  /* The target a listing opens for one edition or companion: web-readable
+     works link their reader page; PDF-only works with native PDF support keep
+     their `print=1` request so native-print.js generates the PDF in place;
+     other print-only works strip `print=1` and link their print page. */
   function documentPage(issue) {
     const reader = M.readerTarget(issue);
     if (reader) return { href: reader, reader: true };
     const printed = M.printTarget(issue);
     if (!printed) return null;
+    if (issue.print_mode === 'native-pdf') {
+      return { href: printed, reader: false, nativePdf: true };
+    }
     return { href: printed.replace(/([?&])print=1(&|$)/, function (match, lead, tail) {
       return tail ? lead : '';
     }), reader: false };
   }
 
-  /* What a print-only page is: a fixed-layout recipe's page gives export
-     instructions; every other one offers Generate PDF. */
+  /* What a print-only listing link says: native PDF issues trigger in-place
+     PDF generation directly, fixed-layout recipes link export instructions,
+     and every other print-only edition links its print page. */
   function pageLabel(issue) {
+    if (issue.print_mode === 'native-pdf') return 'Generate PDF';
     return issue.print_mode === 'manual' ? 'Export instructions' : 'Print edition';
   }
 
@@ -218,10 +225,10 @@
     }
     row.appendChild(meta);
 
-    /* A listing links each document's own page, never a PDF action: the
-       reader where there is one, otherwise the edition's print page, where
-       Generate PDF lives (guidance/repository.md, "Public navigation and
-       catalog", 2026-11-16). The full record below keeps its print links. */
+    /* Web-readable works link their reader page, where Generate PDF lives in
+       the reader toolbar. PDF-only works with native PDF support trigger
+       in-place PDF generation directly via `print=1`; other print-only works
+       link their print page. The full record below keeps all print links. */
     const where = T.el('p', 'edition-links');
     const page = documentPage(edition);
     if (page) {
@@ -233,8 +240,13 @@
     for (const issue of edition.also || []) {
       const companion = documentPage(issue);
       if (!companion) continue;
+      const companionLabel = companion.reader
+        ? T.titleCase(issue.kind)
+        : (companion.nativePdf
+          ? T.titleCase(issue.kind) + ' · PDF'
+          : T.titleCase(issue.kind) + ' · ' + pageLabel(issue).toLowerCase());
       where.appendChild(link(companion.reader ? 'read' : 'print', SITE + '/' + companion.href,
-        T.titleCase(issue.kind) + (companion.reader ? '' : ' · ' + pageLabel(issue).toLowerCase())));
+        companionLabel));
     }
     row.appendChild(where);
     return row;

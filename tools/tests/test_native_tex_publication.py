@@ -583,15 +583,32 @@ class PublicAlphaNativeTeXTest(unittest.TestCase):
         self.assertEqual(rewritten,
             "[Generate PDF](../print/gpt/work.html?print=1&view=print#edition)\n")
 
-    def test_reader_link_without_a_reviewed_reader_leads_to_its_print_page(self):
+    def test_reader_link_without_a_reviewed_reader_requests_native_pdf_directly(self):
         rewritten = self.tool.rewrite_links(
             "library/test.md", "library/test.html",
             "[Read](../web/gpt/work.html) · [Synthesis](../web/gpt/work-synthesis.html#top)\n",
             {("gpt", "work"), ("gpt", "work-synthesis")},
         )
         self.assertEqual(rewritten,
-            "[Read](../web/gpt/work.html) · [Synthesis<span class=\"catalogue-format\"> print edition</span>]"
-            "(../print/gpt/work-synthesis.html#top)\n")
+            "[Read](../web/gpt/work.html) · [Synthesis<span class=\"catalogue-format\"> PDF</span>]"
+            "(../print/gpt/work-synthesis.html?print=1#top)\n")
+        # A PDF-only server-guide / booklet link from a library catalogue triggers
+        # native PDF generation in place (`?print=1`) instead of opening a stub page.
+        pdf_only = self.tool.rewrite_links(
+            "library/test.md", "library/test.html",
+            "[Booklet](../pdf/gpt/work-synthesis.pdf) · [PDF](../pdf/gpt/work-synthesis.pdf)\n",
+            {("gpt", "work"), ("gpt", "work-synthesis")},
+        )
+        self.assertEqual(
+            pdf_only,
+            "[Booklet<span class=\"catalogue-format\"> PDF</span>](../print/gpt/work-synthesis.html?print=1)\n",
+        )
+        bare_pdf = self.tool.rewrite_links(
+            "library/test.md", "library/test.html",
+            "[PDF](../pdf/gpt/work-synthesis.pdf)\n",
+            {("gpt", "work"), ("gpt", "work-synthesis")},
+        )
+        self.assertEqual(bare_pdf, "[Generate PDF](../print/gpt/work-synthesis.html?print=1)\n")
 
     def install_reviewed_loader(self, extra=""):
         route = "native-tex/wasmtex-2026-47ff73bab1a2e548/wasmtex-pdftex.js"
