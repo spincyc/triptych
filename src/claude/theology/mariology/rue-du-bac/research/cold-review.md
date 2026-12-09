@@ -859,3 +859,108 @@ The study neither restates nor contradicts the *Immaculate Conception* or
 | CR8-003 | Repaired | The literal reading now comes first and names n. 45's image: "Read on its own and literally, the sentence of 27 November would picture Mary as the fountain from which all grace flows, with grace passing to us through her hands from a store of her own: the image the 2025 note sets aside." The paragraph ends on the agreement with the sentence that closes her account, with the Church's prayers, and with John Paul II, for whom the rays stand for the graces she obtains from God. The n. 55 sentence ("outpouring by stages") still stands earlier, in the summary of the note. | sections/80-grace-and-medal.tex |
 | CR8-004 | Repaired | "The decree on miracles of 1933 uses the same word: …". The decree is no longer credited with taking the word from Catherine. | sections/60-catherine.tex |
 | CR8-005 | Repaired | "The medal's prayer, in the form the Church's books of indulgenced prayers received it:". | sections/80-grace-and-medal.tex |
+
+## Cold review 9
+
+2026-12-09, independent blind reader. Reviewed commit d42c6f3871.
+
+The whole work was read in manifest order, from the July night through the
+endnotes, the scope appendix and the References, before the research records
+or the reviews above were opened. The web edition was then generated to an
+unsealed destination outside the leaf and compared with the source. It has 96
+notes on both sides. The acts table, the status dossier, the operative frames,
+the block quotations, the Latin italics and the italic qualifiers all survive.
+The bold terms, the "Operative text" label and the subject-line lede come from
+the converter. No working vocabulary was found on any reader surface.
+Quotations and attributed claims were then checked at their cited places in the
+registered witnesses (see Verification). The *Immaculate Conception* and
+*Lourdes* studies were opened only to check for restatement or contradiction.
+Paths are relative to the leaf. Disposition: CHANGES_REQUIRED.
+
+### Eighth-review findings
+
+| ID | Status | Note |
+| --- | --- | --- |
+| CR8-001 | cleared | 85:160-162 now reads "The acts of Catherine's cause, whether they tell the visions plainly or with a qualifier (the homily of 1947 does both), concern …". The noun comes first, the aside is in brackets, and the sentence reads aloud cleanly. |
+| CR8-002 | cleared | The table cells read "current rank not known (appendix, item~6)" (85:45), "current use not known (appendix, item~6)" (85:48) and "Current wording not known (appendix, item~6)" (85:65). The dossier reads "(their present rank and use are not known; see the appendix, item~6)" (85:102-104). The gap is stated in place, in the reader's words. |
+| CR8-003 | cleared | 80:102-112 puts the literal reading first and names the image of n. 45 ("the fountain from which all grace flows, with grace passing to us through her hands"), which agrees with the Holy See's text. It ends on the agreement with the closing sentence, the Church's prayers and John Paul II. |
+| CR8-004 | cleared | 60:54-56 reads "The decree on miracles of 1933 uses the same word". The decree is no longer credited with taking the word from Catherine. |
+| CR8-005 | cleared | 80:201-203 reads "The medal's prayer, in the form the Church's books of indulgenced prayers received it:". |
+
+No eighth-review finding is left uncleared.
+
+### Regressions
+
+None was found. These earlier repairs were checked at their places:
+
+- The gap wording in 85 agrees with item 6 of the appendix.
+- No incorruption is asserted (60:172-180; item 7).
+- The 1904 petitioner is "deputy procurator general" for the brief and "procurator general" for the rescript, as in ASS 37 pp. 11 and 468.
+- The note's Latin of the definition agrees with the *Pii IX Acta*, p. 616.
+- Operative frames hold only acts.
+
+### New findings
+
+| ID | File:line | Axis | Grade | Defect | Repair direction |
+| --- | --- | --- | --- | --- | --- |
+| CR9-001 | sections/80-grace-and-medal.tex:11-14 (and sections/20-witnesses.tex:26-28) | 5 source fidelity (and 4, 6) | revise | The 1835 edition is cited only for "which Mary obtains" (p. 16). 20:26-28 says its fourth edition "opens with 'Origin of the Medal'". Before p. 15, the same edition prints an avis and an avant-propos on devotion to Mary (pp. [v]-xiv) that read the rays the other way. Mary pours out favours "à pleines mains, sous le symbole de rayons lumineux et vivifians". After St Bernard, God "établit Marie dispensatrice du prix de cette rédemption". "Il ne descend pas du Ciel sur la terre une seule grâce, qu'elle ne passe par les mains de Marie", which Liguori is said to call the common opinion (pp. vii, ix). This is the earliest printed gloss on the rays, and it is the image *Mater Populi Fidelis* n. 45 sets aside. The section turns on exactly this disagreement, yet it places the 1835 book only on the "obtains" side. The same avant-propos also offers the corrective the section reaches for: the "première règle fondamentale" of devotion to Mary is that it "doit se rapporter à Dieu, de qui elle tient tout ce qu'elle est" (pp. ix-x). | In 80, after the 1835 and 1836 "obtains", add a sentence or two. The book that prints Aladel's account opens with a preface that reads the rays as favours Mary pours out "à pleines mains", with every grace passing "par les mains de Marie". Let the paragraph on n. 45 answer it, and give the preface's own rule that devotion to Mary is referred to God. In 20, say that the narrative begins at p. 15, after an avis and a preface on devotion to Mary. |
+| CR9-002 | sections/20-witnesses.tex:24 | 5 source fidelity | revise | "At the end of 1834 he published" follows the 1842 avis ("depuis la fin de 1834, époque où nous publiâmes pour la première fois la Notice"). The 1835 edition, which the paragraph goes on to cite, says in its avis on the fourth edition that the *Notice* was printed "pour la première fois, au mois d'août 1834, à cinq mille exemplaires", again in October (10,000) and again in November (35,000), and that all were already exhausted. The nearer witness is not given, and the disagreement is not carried. | Date the first printing to August 1834 from the 1835 avis, for example: "In August 1834 he published, anonymously, …; three printings, fifty thousand copies, were exhausted by March 1835". If the 1842 dating is kept, carry it as the later avis's. Cite the avis in the note. |
+| CR9-003 | research/scope.md:115; research/corpus-status.md:145, 211-239 | 8 records | revise | Both records read "Seven cold reviews, each remediated". Eight have been remediated (Remediation 8 above), and the change log has no entry for the eighth remediation. CR6-012 was the same lapse. | Update both records to the count when this review is remediated, and enter remediations 8 and 9 in the change log. |
+| CR9-004 | sections/90-scope-status-qualifications.tex:133-137 | 7 rights | revise | The rights paragraph calls its list "the nineteenth-century French and Latin books and acts". The list includes *Acta Sanctae Sedis* 37 (1904-1905) and the English *Raccolta* of 1910, from which the invocation is given for recitation. The *Catholic Encyclopedia* (1911), quoted in its own English at 70:58-60, appears in no rights sentence; only its References entry calls it public domain. The rights themselves are correct. | Describe the list by what it holds, and add the Encyclopedia. For example: "The French, Latin and English books and acts printed from 1835 to 1911 (…; *The Raccolta* of 1910; the *Catholic Encyclopedia* of 1911) are in the public domain." |
+
+### Verification
+
+About 170 quotations and attributed claims were checked at the cited place.
+The fetched scans and the *Decreta authentica* PDF match their registered
+fingerprints. By witness:
+
+- *La Médaille miraculeuse* (1878): about 40, including the rescript of 1838 and the mandement of 1839.
+- The 1835 *Notice*, the avis, the avant-propos and pp. 15-18: about 20.
+- The 1842 *Notice*, the avis and pp. 17 and 33-37: about 8.
+- Bussierre (1859): about 8.
+- *Acta Apostolicae Sedis* 25, 39 (pp. 37-38 included) and 40 (p. 130): about 26.
+- *Acta Sanctae Sedis* 11 (pp. 512-514), 28 (pp. 442-443) and 37 (pp. 11-12, 468, with the editors' note): about 15.
+- *Decreta authentica* vol. 3, nos. 3419 (p. 79) and 3810 (pp. 253-254): about 9.
+- About 43 together:
+  - *Ineffabilis Deus*: the requests on p. 613, the encyclical of 1849 on p. 614 and the definition on p. 616. It names neither the medal nor the apparitions.
+  - The 1910 *Raccolta*, nos. 249 and 255, with their grant notes.
+  - The *Catholic Encyclopedia* article.
+  - John Paul II's prayer of 1980.
+  - *Mater Populi Fidelis* nn. 45, 53-55 and 67-69. It does not mention the medal.
+  - The 2024 norms, nn. 11-13 and art. 27.
+  - The 1999 *Enchiridion* and *Indulgentiarum doctrina*, norms 4, 14 and 17 and the final dispositions.
+  - The chapel's pages.
+
+Every quotation agrees with its witness except at the two points in CR9-001
+and CR9-002.
+
+Not reopened (about 15 claims):
+
+- *Lumen gentium* 60 and 62.
+- CCC 67, 969-970, 1667-1671 and 2111.
+- CIC can. 750.
+- The 2002 calendar.
+- The Dicastery and Paris lists.
+
+Not reached, as declared:
+
+- Catherine's autographs and the Laurentin-Roche edition.
+- The 1836 procès-verbal and the promoter's report.
+- The 1894 decrees and their Office.
+- The 1876 *Acta apostolica*.
+- The proper calendars, the present use of the 1895 rite and the current Martyrology.
+- Any record of the 1933 recognition of the remains.
+
+These gaps are handled honestly. Appendix items 1 and 4-7 state each of them
+once. At each use, the body attributes Catherine's accounts and the
+procès-verbal to the 1878 printing. The 1894 decrees are given as the
+Encyclopedia's report. Incorruption is not asserted. The current rank, use and
+Martyrology wording are "not known" in place.
+
+Each judgment carries its competent act, object, formula and regime. Words
+attributed to the Virgin are reported. No legacy act is relabeled under the
+2024 norms. The rays are read within Christ's unique mediation. The study
+neither restates nor contradicts the *Immaculate Conception* or *Lourdes*
+studies; the former's short account of the medal agrees with 30, 70 and 85.
+
+## Remediation 9
