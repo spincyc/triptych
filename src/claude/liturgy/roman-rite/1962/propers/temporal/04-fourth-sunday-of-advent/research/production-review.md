@@ -1037,3 +1037,60 @@ the note, the References and the rights colophon on page 3, and its log has no o
 not a print review.
 
 **Upstream.** No defect in either study or the research records was found.
+
+## Revision run `307e03ee211a6724`, build-artifacts, iteration 1 (9 December 2026)
+
+**Scope.** Source validation of the three declared outputs after the web-review repair (author-study
+iterations 1 and 2, derive-synthesis and derive-homily iteration 1), and of the closure of the four
+reviews now accepted: research review iteration 0, study review iteration 2, synthesis review iteration 1
+and homily review iteration 1. No print export was requested: no PDF was built, and no page count, font,
+log or raster was checked. This entry is the stage's only edit. Done by a Claude Code harness subagent,
+model `claude-opus-5-5`, provider `claude`.
+
+**Schema and owning gates.** `tools/document-schema check --phase content --run-gates`: 1 document, 3
+outputs, 0 errors. The thirteen preflight checks pass for each edition read alone (References entries:
+study 20, concise study 17, homily 7; 93 bindings, 8 of them restricted and none reproduced), and
+`provenance-matches-run` passes for each against this run. The content-phase component check passes for
+each edition. `tools/check-web-edition` passes.
+
+**Entrypoints, components and chronology.** The entrypoints and the date page are current with
+`proper-study-v1` (`tools/tpt document-types refresh --check`). The artifacts-phase source check for 20
+December 2026, and the content-phase check of each edition, with the presentation, format, authority,
+orientation and orientation-v4 requirements, pass, as do the scope-phase check and the research-phase
+check with source dispositions. `publication.toml`, `proper-components.toml`, `web-edition.toml`, the
+three entrypoints and the chronology record are unchanged since iteration 0. The chronology record is
+current: 6 scriptural elements and 19 corpus assertions, with 13 projected candidates in the annotations;
+the homily makes no chronology claim.
+
+**Repository source checks.** `make -k check-sources` fails in the same three targets as at iteration 0,
+none of them owned by this stage: `check-publication-inventories` (stale hashes in the Claude publication
+inventory for this leaf's changed files, which install-publication owns, and for files of the concurrent
+postconciliar revision), `check-commentary-corpus` (the tracked mass-commentary corpus is stale) and
+`check-catena-accounting` (seven Alphonsus Liguori passages, Grimm 1886, with neither a fragment edge nor
+an applicability disposition). The research-preflight projection check, `tools/tpt source-reader
+structure --strict --check`, which passed at research preflight, now reports the working projection drifted
+from 96 source editions outside this leaf; no file under `src/sources/` differs from the commit, and this
+stage did not regenerate the projection.
+
+**Source identities** (`tools/document-schema identities`):
+
+| Identity | Inputs | SHA-256 |
+| --- | ---: | --- |
+| content | 31 | `2ed31749fb7b2468d91c84f2d3f136eee169f0dd56dbb977ad712ebbb963cbeb` |
+| evidence | 252 | `861b7db5ce7258d76887fca8355a1ccd1a935e8d6ed2f82d126592e8fd735e52` |
+| render | 1,831 | `7dd3dedb360dcb7d75507b8f1cb511ec76b1575a7c59bf16ec84cbb069f08131` |
+| study output | 2,076 | `516d5e07593f0b4cf76017f37d5113a35751673a91bf014369e63afc7f2acdb5` |
+| concise output | 2,076 | `724ed483a080533aa0db264639325fa736762ab4efd6513ce316a8f9d019fa4c` |
+| homily output | 2,076 | `7672333df3ac045167d9d192e17de57a5e37f3f24f4fac3f27db56386170ee2a` |
+
+The evidence identity is unchanged from iteration 0; content, render and the three outputs changed with
+the repaired sections.
+
+**Review closure.** Fresh seals equal the inputs accepted by research review iteration 0 (1,918 files),
+study review iteration 2 (21), synthesis review iteration 1 (16) and homily review iteration 1 (10). This
+record is in none of the seals or identities.
+
+**Limits.** These checks do not establish fidelity to the sources or the quality of any reader. The web
+conversion and its review are later stages.
+
+**Upstream.** No defect in the research records, either study or the homily was found.
