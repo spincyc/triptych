@@ -76,7 +76,7 @@ state = "in_progress"
 id = "claude-christmas-handbooks-2026-12-09"
 owner = "PROJECT-WORK.md"
 promise = "Author and publish two Claude seasonal handbooks for Christmas: one for the 1962 Roman Rite (First Vespers of the Nativity to the threshold of the Epiphany on 5 January) and one for the postconciliar Roman Rite in the United States (Evening Prayer I of the Nativity through the Baptism of the Lord), each meeting its seasonal handbook profile: history, the Mass and Office or Hours of each day, the Fathers, popes and spiritual writers, a daily course of Scripture, located reading and received prayer, law then and now, with research records, source bindings and independent cold reviews, installed in the catalogs at alpha."
-state = "complete"
+state = "in_progress"
 
   [[deliverables.requirements]]
   id = "tlm-christmas-handbook-content"
@@ -107,6 +107,12 @@ state = "complete"
   criterion = "Both leaves pass document-schema, generation-metadata and web-edition checks, build clean PDFs that are inspected, carry alpha release records, and replace the Claude Planned cells in library/traditional-latin-mass.md and library/novus-ordo-liturgy.md."
   status = "pass"
   evidence = ["library/traditional-latin-mass.md", "library/novus-ordo-liturgy.md", "release/publications/claude/liturgy/roman-rite/1962/seasons/christmas.json", "release/publications/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas.json", "release/browser-products.json"]
+
+  [[deliverables.requirements]]
+  id = "christmas-handbooks-corpus-index"
+  criterion = "src/index is regenerated from the committed inputs with tools/corpus-index refresh --readers and make check-corpus-index passes. Blocked on 2026-12-09: the regenerated index would be 67,331,399 bytes against the 64 MiB TOTAL_LIMIT in scripts/_corpus_index.py (the committed index had 257,451 bytes of headroom); raising the limit or compacting the index awaits the maintainer's decision."
+  status = "open"
+  evidence = ["scripts/_corpus_index.py", "src/index/corpus/index.json", "PROJECT-WORK.md"]
 
 [[deliverables]]
 id = "calendar-ics-feeds-2026-12-08"

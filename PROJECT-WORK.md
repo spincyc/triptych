@@ -177,11 +177,19 @@ is stale on `main` for four GPT `source-bindings.toml` files (from
 
 <!-- promised-deliverable: claude-christmas-handbooks-2026-12-09 -->
 
-**Complete on the workspace branch; not pushed.** On 2026-12-09 the
-maintainer asked for Claude seasonal handbooks for Christmas for the 1962
-Roman Rite and the postconciliar Roman Rite, with sub-agents allowed. Both
-are committed on `feature/triptych/seasonal`. Nothing is pushed without the
-maintainer's authority.
+**Committed on the workspace branch; corpus index blocked; not pushed.** On
+2026-12-09 the maintainer asked for Claude seasonal handbooks for Christmas
+for the 1962 Roman Rite and the postconciliar Roman Rite, with sub-agents
+allowed. Both are committed on `feature/triptych/seasonal` and installed in
+the catalogs, the browser products and the release bindings. Nothing is
+pushed without the maintainer's authority.
+
+One step remains: `tools/corpus-index refresh --readers` refuses, because the
+regenerated index would be 67,331,399 bytes against the 64 MiB `TOTAL_LIMIT`
+in `scripts/_corpus_index.py`. The committed index had 257,451 bytes of
+headroom, and this work adds about 700 files. Raising the limit or compacting
+the index (as `6cdce1e79f` did) is the maintainer's decision. Until then
+`make check-corpus-index`, a Pages deployment gate, reports the index stale.
 
 Delivered:
 - `src/claude/liturgy/roman-rite/1962/seasons/christmas` (`0830fc616a`),
@@ -216,7 +224,7 @@ Delivered:
   - the Claude publication inventory and classification review
     (`69fc7915e2`);
   - browser products recorded;
-  - release bindings and the corpus index.
+  - release bindings refreshed for these paths only (0 stale).
 
 Found during the work and left for their owners (not changed here):
 - `propers.yaml` stores the Holy Family Year B and C responsorial psalms as
