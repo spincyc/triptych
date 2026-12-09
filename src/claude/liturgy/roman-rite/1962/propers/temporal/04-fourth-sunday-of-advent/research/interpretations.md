@@ -8,7 +8,11 @@ supporting role; Jerome's hedge on *alma*; Sicard and Durandus credited only wit
 and again in iteration 3 (Chrysostom and Cyril on Luke 3:6 read and named as the alternative to
 Gregory in reading 3; the account of the compilation corrected), and again in iteration 4
 (Cyril's position on Luke 3:6 rested only on the sentences two witnesses give as his comment on
-Luke; Chrysostom's two roles in reading 3 stated). Every locus cited here is in
+Luke; Chrysostom's two roles in reading 3 stated). Revision run `307e03ee211a6724`, research stage
+iteration 0 (9 December 2026), corrected Ambrose's loci for Mary's believing (reading 1), stated
+Jerome's bound on Isa 45:8 (reading 1, Difficulty), and recorded the order of grace and asking
+(reading 2) and the agency at Lk 3:5 (reading 2), after re-reading the sources (scope section 15).
+Every locus cited here is in
 research/scope.md (sections 4-10) with its state.
 
 The Mass is a compilation. Bernold (*Micrologus* XXIX) says that this Sunday, left vacant after
@@ -73,8 +77,10 @@ gift and is received by faith.
   of David, freed from two kings, proves that it has God present.
 - **Ambrose** (Father). *Exp. in Lc.* II.9: the greeting is *benedictionis novam formulam … quae
   nusquam lecta est*; she alone is called full of grace *quae sola gratiam quam nulla alia
-  meruerat, consecuta est, ut gratiae repleretur auctore*. II.18: Mary had read *Ecce virgo in utero
-  accipiet* and believed it; she did not know how, and asked. II.17: the Lord began the redemption
+  meruerat, consecuta est, ut gratiae repleretur auctore*. II.15: Mary had read *Ecce virgo in utero
+  accipiet* and believed it would happen (*Legerat hoc Maria, ideo credidit futurum*); she had not
+  read how, and asked (II.15, 18); II.17, *faciendum esse crediderat*. II.18 itself says only that
+  she had read that a virgin would bear and not how. II.17: the Lord began the redemption
   with Mary, *ut per quam salus omnibus parabatur, eadem prima fructum salutis hauriret*. II.24: the
   fruit of the womb is the flower of Isa 11:1, *virga Maria, flos Mariae Christus*, who *nunc floret,
   nunc fructificat in nobis*.
@@ -132,13 +138,17 @@ name the earth; Schuster (the dew of Gideon); Guéranger on the Offertory.
 
 ### Difficulty and disagreement
 
-*Iustum*, "the just one", is a person; Jerome's Septuagint has *justitiam*, and he keeps both:
-*justum sive justitiam*.
-The Christological reading rests on the person. The Introit ends before *ego Dominus creavi eum*,
+*Iustum*, read as "the just one", is a person; Jerome's Septuagint has *justitiam*, and he keeps
+both: *justum sive justitiam*. **Editorial:** the Christological reading rests on the person. Jerome
+does not say so: he rests neither explanation on *justum*, which can be masculine or neuter, and
+does not say whether it names a person; his answer to *creavi eum* takes the one created as Christ
+(scope 7.1, 15). The Introit ends before *ego Dominus creavi eum*,
 which Jerome had to defend; the Missal's cut removes that difficulty from the chant but not from the
 verse. On Isa 7:14 the reading rests on Jerome's argument from *alma* and from the sign (scope 7.1,
 7.2). Jerome gives the Cyrus reading of 45:8 as the first of two and does not reject it in that
-place (scope 8.4); the reading uses his second.
+place (scope 8.4); the reading uses his second. He reports both as others' views, but gives the
+first one sentence and develops the second in his own voice (Ps 84:12; the answer to *creavi eum*),
+so a text may say that he sets out and develops it, not that it is his only reading.
 
 ### Four senses
 
@@ -149,7 +159,10 @@ place (scope 8.4); the reading uses his second.
   orta est* (Jerome on 45:8, joining Ps 84:12); the Virgin is the earth that opened (Rabanus as
   analogue; Rupert: support).
 - **Moral.** The Word works within before the voice speaks (Ambrose II.67, *verbum prius intus
-  operatur*); the soul receives him by faith, as Mary believed what she had read (II.18).
+  operatur*); the soul receives him by faith, as Mary believed what she had read (II.15, 17).
+  **Editorial:** that this belief is the agreement of will by which, in Bernard, God is with her
+  (III.4, *concordia voluntatis*, with Mary *tanta … consensio*) is the reading's link; neither
+  author makes it.
 - **Anagogical.** The flower of Mary *nunc floret, nunc fructificat in nobis, nunc rediviva corporis
   resurrectione reparatur* (Ambrose II.24).
 
@@ -247,7 +260,26 @@ They differ in emphasis (scope 8.2). The reading keeps the preacher's work apart
 Gregory 20.3 (the preacher prepares the way for the Lord who comes to the hearts, that grace may
 enter; the valleys are filled at the Redeemer's coming) and Anthony (§5 the voice is the preacher
 and the one who cries is Christ; §6 grace comes first; §9 the valley is filled with the grain of
-wheat). Chrysostom (*Hom. in Matt.* X.3) reads 3:5 as Gregory does in substance: the lowly exalted,
+wheat).
+
+Who brings the mountains low. Gregory gives the preacher the preparing (20.3, *viam parat, ut haec
+vis gratiae penetret*) and the filling and levelling to the Redeemer's coming (20.3, *in adventu
+ergo Redemptoris*); the humble receive the gift that the proud repel (20.5). Anthony (§8) joins the
+Epistle's *ministros Christi et dispensatores* to the preachers of the Gospel's first clause.
+Chrysostom (*Hom. in 1 Cor.* XI.2) says Paul spoke "to humble others". So Paul's part, in this
+reading, is the preacher's preparing of the way, which aims at humbling; the bringing low is the
+Lord's. A text that says Paul brought the Corinthians down and then that only the Lord can has
+stated the agency two ways (scope 15).
+
+The order of grace and asking. Anthony §6 puts grace first: *gratiae infusione, quae primo praevenit
+peccatorem*, then contrition, confession and satisfaction. The Collect asks *per auxilium gratiae
+tuae*. The Second Council of Orange (529, can. 3, DH 373) teaches that grace itself makes us call
+upon God. The reading's Collect row may say that the asking is what grace moves the sinner to do;
+it may not make the asking the proud man's own first step (scope 15). Anthony's rain in §9 (*Dat
+Dominus pluvias, cum gratiam compunctionis infundit*; only the humble are filled) is the grace of
+compunction and is not Jerome's Just One.
+
+Chrysostom (*Hom. in Matt.* X.3) reads 3:5 as Gregory does in substance: the lowly exalted,
 the self-willed humbled, and "the hardness of the law changed into easiness of faith". He differs
 on 3:6, which he makes the cause of 3:5 (reading 3, Difficulty and disagreement).
 

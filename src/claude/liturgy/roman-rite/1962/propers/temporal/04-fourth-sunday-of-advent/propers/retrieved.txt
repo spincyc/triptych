@@ -26,9 +26,13 @@ Method              : poppler pdftotext in -layout mode over artifact PDF pp. 95
                       (printed pp. 14-15). The two-column layout is flattened line by line,
                       so the columns interleave; drop capitals are detached or lost.
 Boundaries shown    : PDF p. 95 (printed p. 14, which prints no folio) opens with DOMINICA
-                      QUARTA ADVENTUS, I classis, Statio ad Ss. duodecim Apostolos, nos. 88-93;
-                      printed p. 15 has nos. 94-97, the rubric on the Vigil falling on Sunday,
-                      and then In vigilia Nativitatis Domini, which is not this formulary.
+                      QUARTA ADVENTUS, I classis, Statio ad Ss. duodecim Apostolos, and
+                      carries nos. 88-94, the Offertory (no. 94) at the foot of its right
+                      column; the form feed below follows it. PDF p. 96 (printed p. 15, under
+                      the running head In vigilia Nativitatis Domini) carries nos. 95-97,
+                      then the rubric on the Vigil falling on Sunday and the heading Die 24
+                      decembris, which begins the Vigil and is not this formulary. (Corrected
+                      on 2026-12-09 in run 307e03ee211a6724; the pull bytes are unchanged.)
 Known misreadings   : "orate, caeli" (drop capital R detached), "ratres" (F detached), "pet hebdo-"
                       for "per hebdo-", "Hie" for "Hic", "fQium" for "filium", "nee", "quern", "2J".
                       The text layer has no accents; the page images do (propers/verified.md).

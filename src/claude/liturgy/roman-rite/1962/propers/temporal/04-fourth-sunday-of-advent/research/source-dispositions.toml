@@ -13,6 +13,11 @@
 # The research stage (iteration 4) of the same run restated the reason of row cyril-luke-3-6,
 # resealed and corrected the row of binding 83, whose context it changed, and added the rows for
 # bindings 87 and 88 (research/scope.md 13.8).
+# The research stage (iteration 0) of revision run 307e03ee211a6724 added the row for binding 89,
+# the Council of Orange in Denzinger (research/scope.md 15); no other row changed.
+# The source-registration stage (iteration 0) of the same revision run resealed the row of binding
+# 26, whose context it extended to Psalm 56, and added the rows for bindings 90-93
+# (research/scope.md 15.1).
 
 schema = 1
 contract = "proper-study-source-dispositions-v1"
@@ -297,9 +302,9 @@ reason = "Bible text in English."
 [[sources]]
 id = "douay-psalm-numbering"
 binding_index = 26
-binding_sha256 = "a92f84daf70560d4f85673d868afc1860c2b19de7c62ef983023b2a541629b54"
+binding_sha256 = "6ee322ae2b1faebf859e1701d751022696bd206da91ee46d009d6d997af869f9"
 source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.psalm-numbering-ee3c7757"
-locus = "Pss 18, 79, 144"
+locus = "Pss 18, 56, 79, 144"
 relationship = "not-commentary"
 disposition = "not-commentary"
 source_fingerprint = "sha256:c3702f219d6641eb66186bd7d3d557375aec2843467d0d54aabe3397ec7e8fb7"
@@ -1191,3 +1196,61 @@ source_fingerprint = "sha256:91e77b7d3c2e2495ac5c04348f75efc51f10570e1390dde7dff
 scripture_extents = [{ token = "Luke", first_chapter = 3, first_verse = 6, last_chapter = 3, last_verse = 6 }]
 missing_criteria = ["reproduction-rights", "page-image-collation", "passage-record"]
 reason = "Fetched whole from its registered URL in research iteration 4 (SHA-256 matching the record) and read in uncorrected OCR to control the host's modernized text: at printed p. 33 the extract on Luke 3:6 reads as the host's does, 'all flesh did see the salvation of God, even of the Father'. It is the same extract that row cyril-luke-3-6 admits from the host's text, so no second fragment is wanted from it. The OCR derivative's rights are unresolved and its bytes are not retained; any passage would need the page image and a lawful controller."
+
+[[sources]]
+id = "denzinger-orange-canons-3-5"
+binding_index = 89
+binding_sha256 = "f5f51d3e16300cd9f881da47869c16ffeb907cd41309331a3f1c814103e0a3e7"
+source_id = "artifact.denzinger.enchiridion-symbolorum.latin-patristica-web-2026-07-25.patristica-latin-html"
+locus = "DH 373-375 (Second Council of Orange, 529, canons 3-5)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:70351ed8e6b7458a344ac0eceffddee8df593f6de328dbbefb124fed20143289"
+reason = "Conciliar canons on grace, read in the revision run's research stage as the doctrinal bound for how the homily orders grace and the Collect's asking (canon 3: grace itself makes us call upon it). They expound no appointed text and are not reception of this Mass."
+
+[[sources]]
+id = "anthony-advent-4-latin-2026-12-09"
+binding_index = 90
+binding_sha256 = "33e55f80dd7cd650d5f1ff4fed8c405afd35309fbfd5669c1713cdde1b3acb3b"
+source_id = "artifact.anthony-of-padua.sermons-for-sundays-and-festivals.2026-12-09-basilica-latin.advent-4-8b8c33d1"
+locus = "Sermones dominicales, Dominica IV de Adventu, sections 6, 8 and 9"
+relationship = "direct-exegesis"
+disposition = "deferred"
+source_fingerprint = "sha256:cdd6086fc031c61c3c9e3d4b065d4f60a263617ae1095027e32798756ed815ab"
+scripture_extents = [{ token = "Luke", first_chapter = 3, first_verse = 4, last_chapter = 3, last_verse = 5 }, { token = "1Cor", first_chapter = 4, first_verse = 1, last_chapter = 4, last_verse = 1 }]
+missing_criteria = ["retained-text", "passage-record"]
+reason = "The 9 December state of the page row anthony-advent-4-latin defers, read at sections 6 (Luke 3:4), 8 (1 Cor 4:1 joined to Luke 3:2-4) and 9 (Luke 3:5). The page's modern text and apparatus carry no reproduction grant, so it is restricted and no passage can be cut; a public-domain Latin witness of the sermon is still needed."
+
+[[sources]]
+id = "augustine-psalm-79-latin"
+binding_index = 91
+binding_sha256 = "4a405d53c6c081d588c42e61a5b2475963df5ef3ce79b7bd3ea211cf5acb3697"
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.wikisource-part-8-latin-text"
+locus = "Enarrationes in Psalmos 79.3 (Latin), with 79.2 before it"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:16b6bd931cc8d47c8c4027712cd065055300b817e371a88ac4d44029bc704d4e"
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.79.3"]
+reason = "Already admitted from this exact text at Ps 79:3, with Coxe's section 2 as its English excerpt. Read in the revision run to place the Collect's opening words in the Latin's section 3; the study uses it only as context."
+
+[[sources]]
+id = "vulgate-psalm-56"
+binding_index = 92
+binding_sha256 = "adede56413ad8961895a8d23bc01ac17ed8a079f662960337eefdb18b5883661"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+locus = "Ps 56:7-8"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+reason = "Bible text in Latin, read for the verse Anthony quotes."
+
+[[sources]]
+id = "douay-psalm-56"
+binding_index = 93
+binding_sha256 = "30535fb94ed057283a098ed8cf29b9126fc15a9dabf8a28ca03fb38d2ec49079"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-21-psalms-578f023d"
+locus = "Ps 56:7-8"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:04b581584ed78f861cef34251b2da71ddc94429cd7228ea8cc6585a2aa4a5a41"
+reason = "Bible text in English, read for the verse Anthony quotes."
