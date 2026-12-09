@@ -20,7 +20,10 @@ approved apparitions" claim is made; no registry is asserted.
   humana* — the 1877 Roman answer's own formula (general, not specific
   to 1830); legacy; not relabelled.
 - *ut fertur* (1933 brief), *ut ferunt* (1946 decree), *ut traditur*
-  (1947 homily) — the cause's qualifiers, kept verbatim.
+  (1947 homily) — the cause's qualifiers, kept verbatim. The same
+  homily also says without qualifier "supernis visionibus non semel
+  dignata esset" (AAS 39 p. 379); a homily at a canonization is not a
+  judgment on the supernatural character of the visions.
 - *dignata est apparitione* (1933 decree de tuto) and *singulari
   manifestatione Sacri Numismatis donata* (1948 Martyrology) —
   unqualified narrative wording in acts whose object was the cause,
@@ -69,9 +72,12 @@ approved apparitions" claim is made; no registry is asserted.
   permission to strike the medal (early 1832; French; reported in
   Aladel 1835 pp. 17-18 and 1878 pp. 20, 85, 94); the inquiry opened
   16 February 1836 (French; 1878 pp. 94-97); the mandement of 15
-  December 1836 (French; as quoted in Aladel 1842 pp. 34-35). Roman
-  acts touching the event or its medal are listed with their loci in
-  the table below (1842, 1847, 1877, 1884, 1893-1895, 1904,
+  December 1836 (French; as quoted in Aladel 1842 pp. 34-35). In
+  Rome, the Cardinal Vicar's definitive decree of 3 June 1842 on the
+  conversion of Ratisbonne is a diocesan act of the Vicariate (ordinary
+  judge of the curia and its district, Bussierre p. v), not an act of
+  the Holy See. Acts of the Holy See touching the event or its medal
+  are listed with their loci in the table below (1847, 1877, 1884, 1893-1895, 1904,
   1933-1948, 1967, 1980, 1999).
 - **Procedural regime and operative formula:** pre-1978 practice. No
   diocesan or Roman formula of judgment on the visions exists among
@@ -80,7 +86,8 @@ approved apparitions" claim is made; no registry is asserted.
   general answer of 12 May 1877 ("neque approbatas neque damnatas
   ... sed tantum permissas tamquam pie credendas fide solum
   humana"). The cause uses "ut fertur" (1933), "ut ferunt" (1946),
-  "ut traditur" (1947). The 2024 norms are not applied retroactively.
+  "ut traditur" (1947, beside the unqualified "supernis visionibus non
+  semel dignata esset" in the same homily). The 2024 norms are not applied retroactively.
 - **Exact object judged:** none for the visions of 1830 among the acts
   read (the 1894 feast decree, which the Catholic Encyclopedia says
   followed "a careful examination of all the facts", was not found).
@@ -135,7 +142,7 @@ approved apparitions" claim is made; no registry is asserted.
   Missionis, Paris 1876, pp. 253-254, per AAS 39 p. 415 n. 2; not
   obtained), the ranks in the Vincentian proper calendars and the
   current Martyrology wording, the 1933 recognition of the remains.
-  Review: six cold reviews, each remediated (`cold-review.md`); no
+  Review: seven cold reviews, each remediated (`cold-review.md`); no
   independent or ecclesiastical review.
 
 ## Acts (authority, act, date, language, locus, object, standing)
@@ -160,7 +167,7 @@ approved apparitions" claim is made; no registry is asserted.
 | 12 Mar. 1933 | S.R.C. decree de tuto | Latin; AAS 25 pp. 217-219 | narrates the 1830 apparitions without qualifier; the medal "ad adventantem dogmaticam Immaculatae Conceptionis definitionem opportune inter cetera comparavit" | completed; object: the cause |
 | 28 May 1933 | Pius XI, brief of beatification | Latin; AAS 25 pp. 367-371 | "ut fertur ... apparuit"; burial by civil leave; body and relics to public veneration (not in solemn processions); Office and Mass for Dijon, Paris, DC and CM churches | completed |
 | 8 Dec. 1946 | S.R.C. decree de tuto (canonization) | Latin; AAS 39 pp. 37-38 | "apparitiones, ut ferunt"; "vel ante dogmaticam definitionem" | completed |
-| 27-28 July 1947 | Pius XII, canonization, homily, address | Latin/French; AAS 39 pp. 377-380, 414-418 | memory 31 December; "ut traditur"; triple mission; "médaille miraculeuse" | completed; not in the General Roman Calendar of the Missale Romanum 2002 (31 December: S. Silvester I); proper calendars not verified |
+| 27-28 July 1947 | Pius XII, canonization, homily, address | Latin/French; AAS 39 pp. 377-380, 414-418 | memory 31 December; "ut traditur" and, p. 379, "supernis visionibus non semel dignata esset"; triple mission; "médaille miraculeuse" | completed; not in the General Roman Calendar of the Missale Romanum 2002 (31 December: S. Silvester I); proper calendars not verified |
 | 27 Feb. 1948 | S.R.C., Martyrology elogia | Latin; AAS 40 pp. 124, 130 | "a Deipara Immaculata singulari manifestatione Sacri Numismatis donata" | current Martyrology wording not verified |
 | 1 Jan. 1967 | Paul VI, Indulgentiarum doctrina | Latin; EI 1999 appendix | no days/years; unlisted object-indulgences cease; association lists to be revised | in force as consolidated |
 | 16 July 1999 | Apostolic Penitentiary, Enchiridion, 4th ed. | Latin; norms 15-16, general concession I, concession 14, invocations appendix and its note 3 | blessed medal among objects of piety; pious invocations | in force |
@@ -225,3 +232,8 @@ undecided; the publication's dossier gives them their own field.
   sentence now makes the Encyclopedia's report its subject; the 1904
   rescript is credited only with what it records; the review state
   updated to six; no change of status.
+- 2026-12-09 — seventh cold-review remediation: the 1947 homily
+  recorded as both qualified ("ut traditur") and plain ("supernis
+  visionibus non semel dignata esset"); the 1842 decree graded as an
+  act of the Vicariate of Rome, not of the Holy See; the review state
+  updated to seven; no change of status.

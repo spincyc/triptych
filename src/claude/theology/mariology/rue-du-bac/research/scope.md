@@ -41,16 +41,18 @@ private revelation.
 No act read for this study gives a sentence on the visions of 1830.
 The archbishop of Paris permitted the medal (1832, orally), exhorted
 the faithful to wear it (1836), and opened an inquiry that ended
-without a sentence. Rome answered a general question in 1877
-(permitted, neither approved nor condemned, human faith), judged a
-conversion in 1842, granted the Children of Mary their indulgences
+without a sentence. The Cardinal Vicar of Rome, as ordinary of the
+Pope's diocese, judged a conversion in 1842. The Holy See answered a
+general question in 1877
+(permitted, neither approved nor condemned, human faith), granted the Children of Mary their indulgences
 (1847), general indulgences for the invocation (1884) and for wearers
 of the blessed medal (1904), a feast for particular communities and
 places (1893-1894), and permitted a rite of blessing (1895). In the
 cause of Catherine Labouré (1933-1948) its acts tell the visions with
-qualifiers in the brief of 1933, the decree of 1946 and the homily of
-1947, and without them in the decree of 1933 and the Martyrology of
-1948. The 1894 feast decree, which the Catholic Encyclopedia says
+qualifiers in the brief of 1933 and the decree of 1946, without them
+in the decree of 1933 and the Martyrology of 1948, and both ways in
+the homily of 1947 ("ut traditur"; "supernis visionibus non semel
+dignata esset", AAS 39 p. 379). The 1894 feast decree, which the Catholic Encyclopedia says
 followed "a careful examination of all the facts", was not found; it
 is the one possible exception and is reported as unread. Current
 standing, as the dossier states it: no sentence on the supernatural
@@ -110,6 +112,6 @@ about the state of Catherine's body beyond the acts read.
 
 ## Review state
 
-Six cold reviews, each remediated (see `cold-review.md`). No
+Seven cold reviews, each remediated (see `cold-review.md`). No
 independent historical, canonical, liturgical or theological review
 has occurred; no ecclesiastical review or approval is claimed.
