@@ -613,3 +613,109 @@ beyond CR6-011.
 | CR6-010 | Repaired | One clause of the definition, translated: preserved free from all stain of original sin in the first instant of her conception, "by a singular grace and privilege of almighty God, in view of the merits of Christ Jesus, the Saviour of the human race". The note gives the Latin from p. 616, with the OCR slips "istanti" and "lesu" normalized. | sections/85-standing.tex |
 | CR6-011 | Repaired | The clause "and online availability is not treated as permission to reuse" is deleted. | sections/90-scope-status-qualifications.tex |
 | CR6-012 | Repaired | Both records now give six cold reviews, each remediated, and the change log records this one. | research/scope.md; research/corpus-status.md |
+
+## Cold review 7
+
+2026-12-09, independent blind reader. Reviewed commit a3589da411.
+
+The whole work was read in manifest order, endnotes, appendix and References
+included, before the research records, the reviews above or the witnesses were
+opened. The web edition was then generated to an unsealed destination and
+compared with the source. It has 95 notes on both sides, and the acts table,
+the status dossier, the four operative frames, the Latin italics and the
+italic qualifiers all survive. Paths are relative to the leaf. Disposition:
+CHANGES_REQUIRED.
+
+### Sixth-review findings
+
+| ID | Status | Note |
+| --- | --- | --- |
+| CR6-001 | cleared | 85:10-12 makes the report the subject: "The Catholic Encyclopedia reports a feast decree of 1894 but does not give its words; what it said of the visions is not known". |
+| CR6-002 | cleared | 80:78-81 gives the premise of n. 45 ("because the indwelling of the Trinity and our share in the divine life are inseparable") before the quotation, which agrees with the Holy See's text. |
+| CR6-003 | cleared | 70:66-72 says the rescript "records the petition" and allows the transfer to 28 November, and credits it with nothing more (ASS 37 p. 468). |
+| CR6-004 | cleared | 70:32-34 has "deputy procurator general" ("altero a Procuratore Generali", ASS 37 p. 11). 70:67 keeps "procurator general" for the December petition (p. 468). |
+| CR6-005 | cleared | 00:89-93 gives the likeness to the St Anne picture and the different face before the hesitation (1878 pp. 68-69). |
+| CR6-006 | cleared | 00:51-56 gives the vermilion heart and the inner voice, "through the mediation of Mary", as the editors' report (pp. 12-13). The words are cast as obtaining from God. |
+| CR6-007 | cleared | 20:9-11 "made a show of paying her little attention"; 20:42-48 the reported answer "he is my servant, he would fear to displease me" (pp. 19-20); 40:43-45 "for fear of displeasing the Blessed Virgin, and on the advice of his superiors" (p. 96). |
+| CR6-008 | cleared | "evening meditation" at 10:100 and 20:99. No "evening prayer" remains. |
+| CR6-009 | cleared | The 1967 statement (70:121-122) and the closing sentence (70:153-155) remain; the earlier clause is gone. |
+| CR6-010 | cleared | 85:124-130 gives the defined clause in translation. The Latin in the note agrees with the *Pii IX Acta*, p. 616. |
+| CR6-011 | cleared | 90:136-140 ends at "with citation; no complete document is reproduced." |
+| CR6-012 | cleared | `scope.md` and `corpus-status.md` give six cold reviews, each remediated, and the change log records the sixth. |
+
+No sixth-review finding is left uncleared.
+
+### New findings
+
+| ID | File:line | Axis | Grade | Defect | Repair direction |
+| --- | --- | --- | --- | --- | --- |
+| CR7-001 | sections/60-catherine.tex:134-138; sections/85-standing.tex:57-59 | 5 source fidelity (and 6) | revise | The canonization homily is cited only for its qualifier: the Mother of God showed herself "ut traditur". Further on, the same homily says without qualifier that Catherine "was more than once favoured with heavenly visions" ("supernis visionibus non semel dignata esset", AAS 39 p. 379). The table cell gives the homily only as "as tradition holds". 85:160 sorts the acts of the cause into those that tell the visions "plainly or with a qualifier". The reader therefore takes the homily as consistently qualified, which it is not. `corpus-status.md` and `scope.md` also count it among the qualified acts. | In 60, give the plain sentence beside "ut traditur" in one clause, and add it to the table cell ("homily: 'as tradition holds' (*ut traditur*), and 'more than once favoured with heavenly visions'"). Bring the two research records into line. |
+| CR7-002 | sections/10-medal-visions.tex:23-27 | 5 source fidelity | revise | "a voice said in Catherine's heart: 'This globe ...' Then: 'Voilà le symbole ...'" also makes the inner voice the speaker of the rays sentence. In her account (1878 p. 76) only the globe sentence comes from the voice "au fond du cœur". The rays sentence is introduced by "Et la sainte Vierge ajouta". 80:5-10 turns on that distinction, the Virgin's own "which I pour out" against the inner voice's "which the Blessed Virgin obtains", and states it correctly. Section 10 blurs it where the reader first meets the sentence. | "Then the Virgin added: 'Voilà le symbole ...'". |
+| CR7-003 | sections/50-ratisbonne.tex:5-6 | 5 source fidelity | revise | The study says Ratisbonne was "twenty-eight years old" in January 1842. The decree ("anno viginti octo", rendered "âgé de vingt-huit ans") and Bussierre's narrative both say twenty-eight. But Bussierre also gives his birth as 1 May 1814 (p. 31, note), which makes him twenty-seven. | Write "in his twenty-eighth year", which agrees with both, or attribute the age to the decree. |
+| CR7-004 | sections/85-standing.tex:91-97; sections/90-scope-status-qualifications.tex:23, 69 | 6 authority grading | revise | The dossier field "Roman acts" lists the decree of 3 June 1842 beside the Congregation of Rites, the papal briefs and the Martyrology. The decree is the sentence of Cardinal Patrizi as the Pope's vicar general for the city and ordinary judge of its curia and district ("judice ordinario", Bussierre p. v). It is therefore an act of the ordinary jurisdiction of the diocese of Rome, as 50:64-67 says exactly. Set beside acts of the Apostolic See under that label, it reads as one of them. The appendix twice calls it "the Roman decree". | In the dossier, name the authority ("the definitive decree of the Cardinal Vicar of Rome, 1842, on the conversion of Ratisbonne"), or give the decree a field of its own. In 90, write "the decree of the Vicariate of Rome". |
+| CR7-005 | sections/85-standing.tex:164-171 | 4 pedagogy, ending (and 2) | revise | The body ends on the 1878 editors' note that visionaries may err, closing with the sole infallibility of the sacred writers. The note (1878 p. 40, n. 1) is attached to Catherine's "I was mistaken" (60:39-41), but here it stands apart from that. It does not connect to the paragraph before it, so the work stops on a caution and does not conclude. It also leaves out two sentences of the same note that bear on 60 and on this section. Predictions are often conditional, and their fulfilment depends on how the conditions are met. When the Church approves private revelations, it declares only that after mature examination they may be published for the edification of the faithful and that they rest on proofs solid enough to be piously believed. | Either set the note beside 60:39-41 with its sentence on conditional predictions, and end 85 on CCC 67 ("to help live more fully by it in a certain period of history"), with the 1877 and 2024 sentences moved before it. Or keep the note in 85 and end on its sentence about what the Church's approval declares, which agrees with the 1877 "pie credendas". |
+| CR7-006 | sections/60-catherine.tex:44-49 | 4 missed moment | revise | The section tells of her silence but never gives her own words on why she was chosen. Sister Dufès records them from her last months: "Moi, favorisée, ma sœur, mais je n'ai été qu'un instrument; ce n'est pas pour moi que la sainte Vierge m'a apparu; je ne savais rien, pas même écrire; ... c'est pour cela que la sainte Vierge m'a choisie, afin qu'on ne puisse pas douter" (1878 pp. 29-30). The Congregation's decree on miracles uses the same word: the Immaculate Virgin deigned to use Catherine as the *instrumentum* of the devotion (AAS 25 p. 161). 00:19-20 has already told the reader that she could barely write. A second, optional moment is at 10:28-30, where her account goes on: "Dans ce moment, j'étais ou je n'étais pas ... je ne sais ... je jouissais!" (p. 76). | Add the remark in translation, from Sister Dufès's account, where 60 tells of her silence. The decree's word may stand beside it in a clause. |
+| CR7-007 | sections/60-catherine.tex:114-117 | 4 missed moment (and 6) | revise | "The papal brief of beatification describes the medal in detail" withholds the description, which is the Church's own reading of the image. The brief shows the Mother of God crushing the serpent's head with her virginal foot and, with hands outstretched, lighting the globe of the earth beneath her with rays. The invocation runs around her. On the reverse are the name of Mary under the cross and two hearts, one ringed with thorns and one pierced by a sword (AAS 25 pp. 368-369). 10:148-163 gives the serpent and the stars without a word on what they signify, while the brief gives the serpent in the image of Genesis 3:15. | Give the brief's description in one translated sentence, with "virgineo pede serpentis caput protereret" in the note. |
+| CR7-008 | sections/85-standing.tex:9-10 | 3 Catholic voice | revise | "the holiness of the woman who said she had seen" refers to a canonized saint by a phrase that keeps her at arm's length, and "seen" has no object. Heard aloud, the reserve that belongs to the visions falls on her person. Outside quotations the body calls her "St Catherine" only once (70:82-83). | "and the holiness of Catherine herself", or "of St Catherine Labouré". |
+| CR7-009 | sections/20-witnesses.tex:104-107 | 4 read-aloud cadence | revise | "On the rays, Catherine's account of 27 November speaks of graces the Virgin pours out, and the sentence that closes her account and Aladel's deposition of graces she obtains." The second clause drops its verb. Heard aloud, "Aladel's deposition of graces she obtains" parses as one noun phrase. | "...; the sentence that closes her account, and Aladel's deposition, speak of graces she obtains." |
+| CR7-010 | sections/85-standing.tex:98-100, 110-111 | 8 say it once | revise | Within one section, the absence of a sentence on the visions is stated three times, each time with the pointer to the 1894 decree: at the opening (5-12), in the dossier's "Current status" (98-100) and in its "Not decided by any act" (110-111). The two dossier fields say the same thing. | Let "Current status" begin with the standing itself: the images under the 1877 answer, the particular grants, the indulgences, the canonization and the 2024 norms not applied. Keep the negative and its 1894 pointer in "Not decided by any act" only. |
+
+### Regressions
+
+None was found. Earlier repairs were checked at their places:
+
+- No oath is ascribed to Aladel (CR-001).
+- The *Memorare* label is Bussierre's (CR-002).
+- Medals are named once in the *Catechism* (CR-003).
+- No search narration or audit vocabulary appears in the body or the dossier (CR-004, CR-006, CR5-001).
+- The dogma is stated in the bull's words (CR-005, CR2-002, CR6-010).
+- No incorruption is asserted (CR-007).
+- Operative frames hold only acts (CR-010).
+- The editors' and Catherine's persons are kept apart (CR3-001).
+- "stand for" is kept (CR4-003).
+- The four ways of error are kept (CR4-004).
+- The "taken" formula is gone (CR4-007).
+- No working vocabulary remains in the appendix (CR4-005).
+
+### Verification
+
+About 255 quotations and attributed claims were checked at the cited locus in
+the witnesses' text layers. By witness:
+
+- *La Médaille miraculeuse* (1878), the declaration, the avertissement and pp. 3-52, 60-61 and 65-111: about 105.
+- The 1835 *Notice*, title page and pp. 15-19: about 12.
+- The 1842 *Notice*, avis and pp. 33-37: about 10.
+- Bussierre (1859), pp. [v]-ix, 16-31, 75-76 and 118-119: about 24.
+- *Acta Apostolicae Sedis* 25 (pp. 161-163, 217-219, 367-371), 39 (pp. 37-38, 377-380, 414-415) and 40 (pp. 124, 130): about 35.
+- *Acta Sanctae Sedis* 11 (pp. 512-514), 28 (pp. 442-443) and 37 (pp. 11-12, 468): about 17.
+- *Decreta authentica* vol. 3, nos. 3419 (p. 79) and 3810 (p. 254): about 8. The scan is not present in this checkout. It was fetched again from its recorded source, and its bytes match the registered fingerprint.
+- About 44 together: the 1910 *Raccolta* nos. 249 and 255; the *Catholic Encyclopedia* article; John Paul II's text of 1980; *Mater Populi Fidelis* nn. 45, 53-55 and 67-69; the 2024 norms nn. 11-13 and art. 27; the 1999 *Enchiridion* with *Indulgentiarum doctrina*; *Ineffabilis Deus* in the *Pii IX Acta*, pp. 613-616; and the chapel's three pages.
+
+Every quotation agrees with its witness. The checks behind CR7-001 to CR7-003
+and CR7-007 produced findings that are not misquotations. CR7-005 and CR7-006
+rest on passages of the 1878 book that the study does not use.
+
+Not reopened (about 15 claims): *Lumen gentium* 60 and 62, CCC 67, 969-970,
+1667-1676 and 2111, CIC can. 750 and the 2002 calendar were compared with
+their standard texts only. The Dicastery and Paris lists were not reopened
+either.
+
+Not reached, as declared:
+
+- Catherine's autographs and the Laurentin-Roche edition.
+- The 1836 procès-verbal and the promoter's report.
+- The 1894 decrees and their Office.
+- The 1876 *Acta apostolica*.
+- The proper calendars, the present use of the 1895 rite and the current Martyrology.
+- Any record of the 1933 recognition of the remains.
+
+The appendix states each of these gaps once and plainly (items 1 and 3-7). At
+each use, the body attributes Catherine's accounts and the procès-verbal to
+the 1878 printing. It gives the 1894 decrees as the Encyclopedia's report and
+leaves the calendar rank and the Martyrology wording to the appendix.
+Incorruption is not asserted (60:153-161; item 7). The study neither restates
+nor contradicts the *Immaculate Conception* or *Lourdes* studies; the former's
+short account of the medal agrees with 30, 70 and 85. No rights defect and no
+pipeline vocabulary was found.
+
+## Remediation 7
