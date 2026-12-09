@@ -76,7 +76,7 @@ state = "in_progress"
 id = "claude-christmas-handbooks-2026-12-09"
 owner = "PROJECT-WORK.md"
 promise = "Author and publish two Claude seasonal handbooks for Christmas: one for the 1962 Roman Rite (First Vespers of the Nativity to the threshold of the Epiphany on 5 January) and one for the postconciliar Roman Rite in the United States (Evening Prayer I of the Nativity through the Baptism of the Lord), each meeting its seasonal handbook profile: history, the Mass and Office or Hours of each day, the Fathers, popes and spiritual writers, a daily course of Scripture, located reading and received prayer, law then and now, with research records, source bindings and independent cold reviews, installed in the catalogs at alpha."
-state = "in_progress"
+state = "complete"
 
   [[deliverables.requirements]]
   id = "tlm-christmas-handbook-content"
@@ -110,93 +110,93 @@ state = "in_progress"
 
   [[deliverables.requirements]]
   id = "christmas-handbooks-corpus-index"
-  criterion = "src/index is regenerated from the committed inputs with tools/corpus-index refresh --readers and make check-corpus-index passes. Blocked on 2026-12-09: the regenerated index would be 67,331,399 bytes against the 64 MiB TOTAL_LIMIT in scripts/_corpus_index.py (the committed index had 257,451 bytes of headroom); raising the limit or compacting the index awaits the maintainer's decision."
-  status = "open"
+  criterion = "src/index is regenerated from the committed inputs with tools/corpus-index refresh --readers and make check-corpus-index passes. Blocked on 2026-12-09 at first: the regenerated index would be 67,331,399 bytes against the 64 MiB TOTAL_LIMIT in scripts/_corpus_index.py. Resolved the same day by the known-issues deliverable, which took main's 128 MiB line (a059f366cd) and refreshed the index (895b924494)."
+  status = "pass"
   evidence = ["scripts/_corpus_index.py", "src/index/corpus/index.json", "PROJECT-WORK.md"]
 
 [[deliverables]]
 id = "claude-christmas-known-issues-2026-12-09"
 owner = "PROJECT-WORK.md"
 promise = "Fix the known issues reported at the close of the Claude Christmas handbooks work: the corpus-index budget, the 1962 Advent volume's unused reference, the Holy Family psalm-numbering note, the calendar-days and mass-today defects, the calendar-rubrics citations, the 1969 Latin in the postconciliar volume, the Hadrianum Stephen Collect record, three source-record notes, and the stale GPT and Gemini inventories; reported items found on inspection not to be defects are recorded as such in PROJECT-WORK.md."
-state = "in_progress"
+state = "complete"
 
   [[deliverables.requirements]]
   id = "corpus-index-budget"
   criterion = "scripts/_corpus_index.py raises TOTAL_LIMIT to 128 MiB with the line identical to main's a059f366cd, so a later merge of main is conflict-free there; tools/corpus-index refresh --readers succeeds and make check-corpus-index passes."
-  status = "open"
+  status = "pass"
   evidence = ["scripts/_corpus_index.py", "src/index/corpus/index.json"]
 
   [[deliverables.requirements]]
   id = "advent-references-used"
   criterion = "The 1962 Advent volume names, in the history sentence that relies on them, the Gelasian and Gregorian sacramentaries its References list; check-content-preflight references-used passes for liturgy/roman-rite/1962/seasons/advent, its audit rows match, and its print and web builds succeed."
-  status = "open"
+  status = "pass"
   evidence = ["src/claude/liturgy/roman-rite/1962/seasons/advent/sections/14-history.tex"]
 
   [[deliverables.requirements]]
   id = "holy-family-numbering-note"
   criterion = "The postconciliar holy-family note no longer says every Ordo psalm was converted to Hebrew numbering: Year A's was, and Years B and C keep the Ordo's Vulgate 104 and 83 under psalm_numbering: vulgate on the proper, which the tools read as Hebrew 105 and 84. No citation data changes; check-calendar-masses passes."
-  status = "open"
+  status = "pass"
   evidence = ["src/sources/calendars/postconciliar/propers.yaml"]
 
   [[deliverables.requirements]]
   id = "calendar-days-1962-christmas-eve"
   criterion = "tools/calendar-days gives 24 December in the 1962 calendar no ferial formulary, because RG 30 a makes the day the first-class Vigil of the Nativity (passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-n-30); calendar-days check and the affected tests pass."
-  status = "open"
+  status = "pass"
   evidence = ["tools/calendar-days"]
 
   [[deliverables.requirements]]
   id = "calendar-days-transferred-baptism-season"
   criterion = "On a Monday kept as the Baptism of the Lord only where the Epiphany is transferred to 7 or 8 January (2023-01-09), tools/calendar-days states the season under each territorial option instead of labelling the date Ordinary Time for both; a test holds it."
-  status = "open"
+  status = "pass"
   evidence = ["tools/calendar-days"]
 
   [[deliverables.requirements]]
   id = "mass-today-option-order"
   criterion = "tools/mass-today honors --date, --calendar and its output options whether they are given before or after the show subcommand; a test holds it."
-  status = "open"
+  status = "pass"
   evidence = ["tools/mass-today"]
 
   [[deliverables.requirements]]
   id = "rubrics-citations"
   criterion = "The calendar-rubrics citations reported as differing are checked against the 1960 text: RGMR 434 b (AAS 52 p. 671) is the Mass rule for the second-class Sunday and stays; the Sunday Nativity Vigil case adds its direct locus, RG 30 a, beside RG 112 c."
-  status = "open"
+  status = "pass"
   evidence = ["src/sources/calendars/roman-1962/rubrics.yaml"]
 
   [[deliverables.requirements]]
   id = "pc-1969-latin"
   criterion = "Neither Christmas volume prints Latin or close translation of a Holy See text first published in 1931-1975 without the qualified-basis notice the publication policy requires beside it. In the postconciliar volume the 1969 Calendarium Romanum (Universal Norms n. 33 and the Commentarius) is paraphrased and cited. In the 1962 volume rule 214 of the 1960 Breviary rubrics and the 1957 exhortation of Sacram Communionem are paraphrased and cited. A sweep of both volumes' quotation rows leaves only titles, introit incipits, a feast name and a station from such texts. The postconciliar research scope records the 2026-12-09 page check of the 1969 scan; the artifact record is left unchanged, because editing it would move the fingerprints of every record that names it and so give the Immaculate Conception study a review obligation under guidance/sources.md. Both leaves' content gates and builds pass."
-  status = "open"
+  status = "pass"
   evidence = ["src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/sections/14-history.tex", "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/research/scope.md", "src/claude/liturgy/roman-rite/1962/seasons/christmas/sections/26-communion.tex", "src/claude/liturgy/roman-rite/1962/seasons/christmas/sections/95-scope.tex"]
 
   [[deliverables.requirements]]
   id = "stephen-collect-hadrianum"
   criterion = "A verified passage record holds the Hadrianum's St Stephen Collect, Da nobis quaesumus domine imitari quod colimus (Wilson 1915 p. 13), read on the page image; the postconciliar volume's audit rows and binding cite it instead of the uncorrected text layer."
-  status = "open"
+  status = "pass"
   evidence = ["src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/research/source-audit.md"]
 
   [[deliverables.requirements]]
   id = "source-record-housekeeping"
   criterion = "The NPNF series 2 volume 14 new-york-1900 edition note no longer says no exact artifact is registered. The one fingerprinted consumer, the postconciliar Christmas binding of the Cyril passage, is reviewed and refreshed; the other three consumers bind the edition only as cataloged, with no fingerprint. Two items are found on inspection not to be defects and are left unchanged. The checked Therese chapter V passage already names the older one, whose note is true of that record; the older record is also bound by GPT and Gemini Advent volumes outside this request. The Bonaventure work lacks the optional composed field, as most work records do, and the new edition's notes give 1260-1263 with their basis. tools/source-library validate passes."
-  status = "open"
+  status = "pass"
   evidence = ["src/sources/works/nicene-and-post-nicene-fathers/series-2-volume-14/editions/new-york-1900/edition.toml", "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/research/source-bindings.toml"]
 
   [[deliverables.requirements]]
   id = "stale-inventories"
   criterion = "The Claude and GPT publication inventories are refreshed by their own tool, changing only file hashes, snapshots and the audit date; no classification and no publication changes. The source-family-migration ledger accepts the canonical catalog under its bootstrap rule (families = [], all 179 review units pending before and after). The Gemini inventory is left for its provider. Its refresh would add 14 altar-server guide publications, added on 2026-12-06 and unclassified on main too, whose source categories are a review of Gemini's own publications in Gemini's classification review. make check-sources then fails only in that inventory."
-  status = "open"
+  status = "pass"
   evidence = ["src/sources/inventories/claude-publications-v1.toml", "src/sources/inventories/publications-v1.toml", "src/sources/inventories/source-family-migration-v1.toml"]
 
   [[deliverables.requirements]]
   id = "christmas-records-source-checks"
   criterion = "The source checks that the earlier failure had hidden pass for the Christmas handbooks' new records. The containment inventory enters the Universal Norms work, whose 1969 edition is the Calendarium Romanum volume holding the calendar and the Commentarius, and Howell's Lives of S. Francis, holding Celano's two Lives, on the evidence of their segments. The held-passage review gives three Beleth chapters and Summa III q. 36 a. 3 the disposition incidental-citation. commentary-work-index containment and make check-catena-accounting pass."
-  status = "open"
+  status = "pass"
   evidence = ["src/sources/inventories/source-containment-v1.toml", "src/sources/commentary/held-passage-review.yaml"]
 
   [[deliverables.requirements]]
   id = "install"
   criterion = "Browser products are recorded, release bindings report 0 stale after a refresh scoped to this work's paths, and the corpus index is refreshed from committed inputs."
-  status = "open"
-  evidence = ["release/browser-products.json", "release/public-alpha.json"]
+  status = "pass"
+  evidence = ["release/browser-products.json", "release/public-alpha.json", "src/index/corpus/index.json"]
 
 [[deliverables]]
 id = "calendar-ics-feeds-2026-12-08"
