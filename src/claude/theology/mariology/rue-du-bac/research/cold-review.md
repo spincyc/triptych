@@ -598,3 +598,18 @@ of nos. 249 and 255 agrees with 30, 70 and 85. No rights defect was found
 beyond CR6-011.
 
 ## Remediation 6
+
+| ID | Disposition | What was done | Where |
+| --- | --- | --- | --- |
+| CR6-001 | Repaired | The report is now the subject: "The Catholic Encyclopedia reports a feast decree of 1894 but does not give its words; what it said of the visions is not known (see the appendix, item 4)." | sections/85-standing.tex |
+| CR6-002 | Repaired | N. 45's premise is given: "and that, because the indwelling of the Trinity and our share in the divine life are inseparable, 'we cannot think that this mystery depends on a "passage" through Mary's hands.'" | sections/80-grace-and-medal.tex |
+| CR6-003 | Repaired | "confirms the substance" is cut. The sentence now reads "A rescript of 2 December 1904 records the petition …, which speaks of the feast 'to be kept on 27 November by the priests of the same Congregation and by the Daughters of Charity', and … allowed the feast to be moved to 28 November". It credits the rescript with nothing more. | sections/70-feast-and-favours.tex |
+| CR6-004 | Repaired | "at the request of the deputy procurator general of the Congregation of the Mission" (ASS 37 p. 11, "altero a Procuratore Generali"). The petition of 2 December keeps "procurator general" (p. 468). | sections/70-feast-and-favours.tex |
+| CR6-005 | Repaired | One clause is added before the hesitation: the seat, the posture and the dress, a white robe a little yellow with a blue veil, recalled the St Anne in the picture above it, but the face was not the same (1878 pp. 68-69). | sections/00-july-night.tex |
+| CR6-006 | Repaired | Added in the editors' report: on the last day of the octave the heart was vermilion, and an inner voice said it was "a little consoled, because he has obtained from God, through the mediation of Mary, that his two families shall not perish …" (pp. 12-13). Section 80 does not point back to it, to keep that section unchanged in length. | sections/00-july-night.tex |
+| CR6-007 | Repaired | <ul><li>20: "he made a show of paying her little attention" (p. 16).</li><li>20, where Aladel's 1835 account tells the delay: one sentence giving the editors' report of Catherine's "you see that he does not believe me" and the answer "he is my servant, he would fear to displease me" (pp. 19-20), with a new note.</li><li>40, the second proof: the director "had yielded to her repeated requests only 'for fear of displeasing the Blessed Virgin, and on the advice of his superiors'" (p. 96).</li></ul> | sections/20-witnesses.tex; sections/40-inquiry-1836.tex |
+| CR6-008 | Repaired | "evening meditation" at 10 (within the editors' quotation, "pendant l'oraison du soir") and at 20, in agreement with 10's earlier uses and 85. | sections/10-medal-visions.tex; sections/20-witnesses.tex |
+| CR6-009 | Repaired | "Both indulgences were reckoned in days, a measure the Church has since abandoned" is deleted. The 1967 statement and the closing sentence remain. | sections/70-feast-and-favours.tex |
+| CR6-010 | Repaired | One clause of the definition, translated: preserved free from all stain of original sin in the first instant of her conception, "by a singular grace and privilege of almighty God, in view of the merits of Christ Jesus, the Saviour of the human race". The note gives the Latin from p. 616, with the OCR slips "istanti" and "lesu" normalized. | sections/85-standing.tex |
+| CR6-011 | Repaired | The clause "and online availability is not treated as permission to reuse" is deleted. | sections/90-scope-status-qualifications.tex |
+| CR6-012 | Repaired | Both records now give six cold reviews, each remediated, and the change log records this one. | research/scope.md; research/corpus-status.md |

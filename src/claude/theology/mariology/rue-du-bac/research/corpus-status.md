@@ -135,7 +135,7 @@ approved apparitions" claim is made; no registry is asserted.
   Missionis, Paris 1876, pp. 253-254, per AAS 39 p. 415 n. 2; not
   obtained), the ranks in the Vincentian proper calendars and the
   current Martyrology wording, the 1933 recognition of the remains.
-  Review: four cold reviews, each remediated (`cold-review.md`); no
+  Review: six cold reviews, each remediated (`cold-review.md`); no
   independent or ecclesiastical review.
 
 ## Acts (authority, act, date, language, locus, object, standing)
@@ -221,3 +221,7 @@ undecided; the publication's dossier gives them their own field.
 - 2026-12-09 — fifth cold-review remediation: the stray "(1847-1904)"
   removed from the exact-object entry; the publication's statement of
   the 1894 gap reworded for the reader, with no change of status.
+- 2026-12-09 — sixth cold-review remediation: the publication's 1894
+  sentence now makes the Encyclopedia's report its subject; the 1904
+  rescript is credited only with what it records; the review state
+  updated to six; no change of status.
