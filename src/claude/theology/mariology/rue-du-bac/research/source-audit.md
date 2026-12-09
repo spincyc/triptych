@@ -234,3 +234,11 @@ text layers.
 |---|---|---|
 | CR9-001 | Aladel, *Notice historique*, 4th ed. (1835), avant-propos, pp. vii-x (PDF pp. 9-12; roman pages located by the arabic offset, PDF = printed + 2) | "il établit Marie dispensatrice du prix de cette rédemption"; "cette surabondance de faveurs qu'elle y répand à pleines mains, sous le symbole de rayons lumineux et vivifians"; "il ne descend pas du Ciel sur la terre une seule grâce, qu'elle ne passe par les mains de Marie; conséquence, dit le B. Liguori, devenue le sentiment commun des théologiens et des docteurs"; "la première règle fondamentale de la dévotion à Marie, c'est qu'elle doit se rapporter à Dieu, de qui elle tient tout ce qu'elle est". The narrative "Origine de la Médaille" begins at p. 15. |
 | CR9-002 | Same, avis on the fourth edition, p. v; 8th ed. (1842), avis | 1835: "imprimée, pour la première fois, au mois d'août 1834, à cinq mille exemplaires; pour la seconde fois, au mois d'octobre, à dix mille ...; et pour la troisième fois, au mois de novembre, à trente-cinq mille ..., est déjà épuisée". 1842: "depuis la fin de 1834, époque où nous publiâmes pour la première fois la Notice". |
+
+## Final repair checks (2026-12-09)
+
+| Finding | Witness and locus | Result |
+|---|---|---|
+| CR10-003 | *La Médaille miraculeuse* (1878), p. 12 | "Une voix intérieure lui dit : « Le cœur de saint Vincent est profondément affligé des grands malheurs qui vont fondre sur la France. »" |
+| CR10-004 | Same, p. 43 | "(Nous appelons de ce nom la maison de Providence, séparée de l'hospice d'Enghien par un vaste jardin ...) « Comment, dit la compagne, à Reuilly? mais vous n'en aurez pas le courage, et vous aimez tant votre Enghien, que vous n'avez jamais quitté! »" |
+| Noted points | Same, pp. 3, 11 note, 60-61; avertissement, p. v; AAS 25, p. 368 | "avant qu'elle eût accompli sa huitième année" (p. 3) beside the brief's "vix novennis"; the address "rue du Bac, 140" (avertissement and p. 11 note); "cette prière répétée à l'infini par toutes les bouches" begins on p. 60, "hâta ... sans témérité" on p. 61. |

@@ -142,7 +142,7 @@ approved apparitions" claim is made; no registry is asserted.
   Missionis, Paris 1876, pp. 253-254, per AAS 39 p. 415 n. 2; not
   obtained), the ranks in the Vincentian proper calendars and the
   current Martyrology wording, the 1933 recognition of the remains.
-  Review: nine cold reviews, each remediated (`cold-review.md`); no
+  Review: ten cold reviews, each remediated (`cold-review.md`); no
   independent or ecclesiastical review.
 
 ## Acts (authority, act, date, language, locus, object, standing)
@@ -246,4 +246,7 @@ undecided; the publication's dossier gives them their own field.
   referred to God added to section 80; the first printing dated from
   the 1835 avis (August 1834) beside the 1842 avis (end of 1834); the
   rights list completed; the review state updated to nine; no change
+  of status.
+- 2026-12-09 — tenth cold review (PASS) and final repairs: wording
+  and locus repairs only; the review state updated to ten; no change
   of status.
