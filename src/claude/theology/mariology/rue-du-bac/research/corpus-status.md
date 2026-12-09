@@ -106,8 +106,9 @@ approved apparitions" claim is made; no registry is asserted.
   located; the 1894 feast decree not read (see below).
 - **Source / translation / rights / disagreement / gap / review
   status:** witnesses and rights in `source-audit.md` and the
-  publication's References; translations are the edition's own and
-  marked; the invocation in the received English of the Raccolta
+  publication's References; translations from French and Latin are
+  the edition's own, and the English of LG, the CCC, the 2024 norms and
+  MPF is the Holy See's, as the scope appendix states; the invocation in the received English of the Raccolta
   (1910). Disagreements preserved: "je répands" (27 November) against
   "obtient" (December, 1835, 1836); the globe in the hands; the blue
   mantle; the number and dating of the visions. Gaps: the autographs,

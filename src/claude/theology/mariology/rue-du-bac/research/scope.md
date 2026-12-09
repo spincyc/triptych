@@ -13,8 +13,10 @@ Provider: Anthropic Claude
   `guidance/editorial.md`; not a devotional life, a prayer reference, a
   critical edition, or a survey of apparitions.
 - **Language:** English. French and Latin are quoted where wording is
-  operative; every translation is this edition's own and is said to
-  be so in the scope appendix. The one prayer offered for use (the
+  operative; translations from French and Latin are this edition's
+  own, and the English of *Lumen gentium*, the *Catechism*, the 2024
+  norms and *Mater Populi Fidelis* is the Holy See's, as the scope
+  appendix says. The one prayer offered for use (the
   invocation) reproduces the received English of *The Raccolta*
   (1910), no. 249.
 - **Independence:** the Claude Lourdes study was read for structure and

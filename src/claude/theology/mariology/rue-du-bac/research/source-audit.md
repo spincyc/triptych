@@ -30,7 +30,12 @@ norms, the *Enchiridion indulgentiarum* and CCC page P58. The
 registered hashes of the reused AAS, ASS, *Decreta*, *Raccolta*, CE,
 MPF, LG and CCC artifacts match the bytes read on 2026-12-09. The
 *Ineffabilis Deus* page re-fetched on 2026-12-09 differs in bytes from
-the registered 2026-10-26 artifact; its binding claims no inspection.
+the registered 2026-10-26 artifact; it is no longer cited or bound.
+The bull is cited from its Latin in the library's tracked OCR of *Pii
+IX Pontificis Maximi Acta*, pars prima, vol. 1 (Rome, 1854), segment
+`segment.pius-ix-acta.volume-01.line-00021682.1854-pius-ix-acta-volume-01-la.source-ocr`
+(artifact sha256 898bc939...), found by a library search for
+"Ineffabilis" and bound at the inspected state.
 
 ## The visions and the first witnesses — read
 
@@ -79,7 +84,13 @@ dispositions) (two fetches byte-identical); *Ineffabilis Deus*,
 Italian, Holy See website: literal search for "medaglia",
 "apparizion", "Labouré", "1830" returned nothing; the passages on the
 petitions to Gregory XVI and Pius IX and on the encyclical of 2
-February 1849 were read.
+February 1849 were read. *Ineffabilis Deus*, Latin, *Pii IX Pontificis
+Maximi Acta* vol. 1 (1854), pp. 597-618 in the uncorrected OCR: the
+requests (p. 613), the encyclical of 1849 (p. 614) and the definition
+(p. 616, "esse a Deo revelatam, atque idcirco ab omnibus fidelibus
+firmiter constanterque eredendam" in the OCR, read as *credendam*)
+were read; searches of the segment for "numism", "Catharin",
+"apparit" and "Parisi" returned nothing.
 
 ## Searches with negative or partial results
 
@@ -141,3 +152,17 @@ Each repaired claim was read again at its witness on 2026-12-09.
 | CR-021 | *Calendarium Romanum generale*, *Missale Romanum* 2002 (registered restricted artifact sha256 0b458944...; re-acquired from its recorded source URL on 2026-12-09, bytes identical), artifact pp. 80-81 | 27 November: no celebration; 31 December: "S. Silvestri I, papae"; no entry for St Catherine Labouré. Universal additions in the library (2011, 2014, 2018, 2019, 2020, 2021, 2025) name other celebrations. The Vincentian proper calendars and the current Martyrology were not obtained. |
 | CR-005 | *Ineffabilis Deus*, Italian (re-fetch of 2026-12-09); *Codex Iuris Canonici*, can. 750 (Liber III page re-fetched 2026-12-09, bytes identical to the registered artifact sha256 9184880a...) | Definition: "è stata rivelata da Dio e perciò si deve credere fermamente e inviolabilmente da tutti i fedeli"; can. 750 § 1: "Fide divina et catholica ea omnia credenda sunt ... quae ... ut divinitus revelata proponuntur sive ab Ecclesiae magisterio sollemni". |
 | CR-007 | AAS 25, p. 371; chapel pages | The incorruption report had no named witness; it is removed from the body and the status dossier. |
+
+## Second cold-review remediation checks (2026-12-09)
+
+Each repaired or added claim was read again at its witness on
+2026-12-09.
+
+| Finding | Witness and locus | Result |
+|---|---|---|
+| CR2-002 | *Pii IX Pontificis Maximi Acta*, pars prima, vol. 1 (Rome, 1854), library OCR, pp. 613-614, 616 | Definition: "declaramus, pronunciamus et definimus, doctrinam ... esse a Deo revelatam, atque idcirco ab omnibus fidelibus firmiter constanterque [OCR "eredendam"] credendam", translated "has been revealed by God and is therefore to be firmly and constantly believed by all the faithful". The requests "ab antiquis temporibus", renewed to Gregory XVI and Pius IX "tum ab Episcopis, tum a Clero saeculari, tum a Religiosis Familiis, ac summis Principibus et fidelibus populis" (p. 613), and the encyclical "die 2 Februarii anno 1849 Caietae datas" (p. 614) agree with section 80. The Claude *Immaculate Conception* monograph's rendering of this one sentence ("should firmly and constantly be believed by all the faithful") was compared and is not contradicted. |
+| CR2-003 | *La Médaille miraculeuse* (1878), p. 76; Aladel, *Notice* (1835), p. 16 | "les personnes qui la porteront indulgenciée recevront de grandes grâces, surtout en la portant au cou ; les grâces seront abondantes pour les personnes qui auront confiance". 1835: "les personnes qui la porteront indulgenciée et qui feront avec piété cette courte prière, jouiront d'une protection toute spéciale de la Mère de Dieu"; the earlier "blessed" was not in the witness and is replaced by "indulgenced". |
+| CR2-004 | 1878, p. 78 | "répondit qu'il ne restait plus que des rayons; et quand la sainte Vierge parle du globe elle désigne celui qui est sous ses pieds ... Ainsi l'on peut penser et dire que l'apparition décrite par sœur Catherine et celle rapportée par M. Aladel concordent parfaitement ensemble." Only the answer on the rays is given to Catherine. |
+| CR2-005 | 1878, pp. 80-81 | The December vision is the editors' narrative ("En effet, dans le courant de décembre, elle eut une nouvelle apparition, exactement semblable à celle du 27 novembre, et au même moment pendant l'oraison du soir"; "précisément à la place que sa statue occupe aujourd'hui"; "au jugement de la sœur"). "Elle termine son récit par ces mots : « Vous dire ce que j'ai appris au moment où la sainte Vierge offrait le globe à Notre-Seigneur, cela est impossible à rendre... comme aussi ce que j'ai éprouvé pendant que j'étais occupée à la contempler! Une voix se fit entendre ..." "Puis, contre son habitude, il lui échappe une exclamation de joie". |
+| CR2-009 | AAS 25, pp. 218, 368; AAS 39, pp. 37, 378 (homily) | 1933 decree: "mira eiusdem B. M. V. Immaculatae dignata est apparitione" (Catherine is the subject; rendered "was favoured with a wondrous apparition", correcting "the Virgin deigned to appear" in 60 and the 85 table); 1933 brief "ut fertur"; 1946 decree "apparitiones, ut ferunt"; 1947 homily "ut traditur". |
+| CR2-012 | 1878, pp. 6-8 and 35; AAS 25, p. 368; Bussierre (1859), pp. 21-22, 27, 117-119 | Dream at Fain, "dont le récit resta toujours gravé dans la mémoire de sa chère sœur, qui l'a raconté"; "Ma fille, c'est bien de soigner les malades; vous me fuyez maintenant, mais un jour vous serez heureuse de venir à moi. Dieu a des desseins sur vous, ne l'oubliez pas"; the curé of Châtillon, "ce vieillard est saint Vincent"; the portrait in the parlour. The bouquet: "La supérieure d'Enghien raconte ... se cassa le poignet ... « Ah ! ma sœur, répondit-elle tranquillement, je tiens mon bouquet; tous les ans la sainte Vierge m'en envoie un de cette façon. »" Brief: "post genetricis mortem vix novennis Beatissimae Deiparae uti filiam sese commisit"; two years "apud amitam". Bussierre: dinner at the Palazzo Borghese on Sunday 16 January, "Ayez confiance ... s'il dit le Memorare, vous le tenez, lui et bien d'autres encore"; death "presque subitement le soir à onze heures" on 17 January; "Oh ! comme ce Monsieur a prié pour moi !" (p. 27); Ratisbonne: "Je savais d'une manière certaine que M. de Laferronnays avait prié pour moi, mais je ne saurais dire comment je l'ai su" (pp. 118-119). |
