@@ -7,6 +7,59 @@ handoff, and before reporting completion. “Published,” “built,” “commi
 
 Last reconciled: 2026-12-08.
 
+## Yearly 12-month liturgical iCalendar (.ics) feeds, 2026-12-08
+
+<!-- promised-deliverable: calendar-ics-feeds-2026-12-08 -->
+
+**Complete and verified live.** On 2026-12-08 the maintainer requested yearly
+`.ics` calendar entries for the 1962 Roman Missal (commonly called the
+Traditional Latin Mass) and Postconciliar Roman Missal (commonly called the
+Novus Ordo) calendars over the next 10 years, carrying each day's primary feast
+and every secondary feast, a biographical blurb on the saint, and a short
+meditation from a Church Father, saint, or renowned spiritual author, followed
+by a full cold review and rebase/reconcile/push to `main` — and confirmed
+publishing individual 12-month live-subscribable yearly calendars so each file
+stays under 1 MB for Google Calendar while preserving past dates permanently.
+
+Delivered and verified:
+- Canonical companion data under `src/sources/calendar-ics/` (`7d6dc1f4f4`):
+  385 source-grounded saint and feast biographies (`subjects/00-movable-mysteries.yaml`
+  through `12-december.yaml`), 406 byte-verified verbatim public-domain English
+  meditations from tracked historical works under `src/sources/works/` across
+  28 seasonal and sanctoral groups (`meditations/01-advent.yaml` through
+  `10-saints-doctors-monks-virgins.yaml`), and 100% canonical feast mappings in
+  `calendar-links.yaml` (`366` 1962 + `242` postconciliar entries), with
+  `calendar-ics` registered in `tools/source-library`.
+- Shared generator `scripts/_calendar_ics.py` and registered CLI
+  `tools/calendar-ics` (`47c9a60ad3`, `b9712a64fa`) composing
+  `tools/calendar-days` and `src/web/browser/liturgy/assembly-model.js`,
+  emitting strict RFC 5545 CRLF yearly 12-month `.ics` feeds (`2026`–`2036`,
+  33 files across `roman-1962`, `postconciliar-universal`, and
+  `postconciliar-sunday-transfers`, each 798 KB–960 KB, with RFC 7986
+  `REFRESH-INTERVAL;VALUE=DURATION:P1D`, `X-PUBLISHED-TTL:PT24H`, and
+  `VCALENDAR` `URL:` live-subscription headers), verified by
+  `tools/tests/test_calendar_ics.py` (9/9), `tests/tools/calendar-ics.test`,
+  and replayed `EXAMPLES` (6/6).
+- Deterministic site integration in `tools/public-alpha` (`8d76c79d9d`,
+  `b9712a64fa`) publishing `liturgy/calendars/index.html` (with direct
+  `Calendar app` `webcal://` and `Google Calendar` live subscribe links) and
+  all 33 yearly `.ics` feeds, linked from `README.md`, `library/liturgy.md`,
+  `library/traditional-latin-mass.md`, and `library/novus-ordo-liturgy.md`,
+  with `deployment-calendar-ics` wired into `Makefile` deployment gates.
+- Three-lane independent blind-reader cold review recorded in
+  [cold-review.md](workflows/reviews/calendar-ics-2026-12-08/cold-review.md)
+  (biographies: 78 findings; meditations/ICS content: 30 findings; code/rubrics/
+  RFC 5545/site: 25 findings) — every blocking, substantive, and minor finding
+  remediated before reconciliation.
+- Reconciled browser products (`34cb81e67d`), release bindings, and corpus index
+  (`f86adcff2f`, `939cc7e87f`) on top of `origin/main`; all local deployment
+  gates and `public-alpha verify --deployment-target github-pages` passed.
+  GitHub Pages workflow run `48236411638` succeeded across all jobs
+  (`canonical-check`, `build`, `Deployment source checks`, `print-compile` 1–8,
+  `print-verify`, `deploy`), and live `https://mystago.gy/liturgy/calendars/index.html`
+  and live `.ics` feeds (`Content-Type: text/calendar`) match the local site
+  build byte for byte.
+
 ## Claude Fourth Sunday of Advent follow-ups, 2026-12-08
 
 <!-- promised-deliverable: claude-pc-s04-followups-2026-12-08 -->

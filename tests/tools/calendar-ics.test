@@ -1,0 +1,14 @@
+#!/bin/sh
+set -eu
+
+ROOT="$(cd "$(dirname "$0")/../.." && pwd)"
+TMP="$(mktemp -d)"
+trap 'rm -rf "$TMP"' EXIT
+
+"$ROOT/tools/calendar-ics" --help >/dev/null
+"$ROOT/tools/calendar-ics" check --first 2027 --last 2027 --json >/dev/null
+"$ROOT/tools/calendar-ics" day --date 2026-12-08 --profile roman-1962 --plain >/dev/null
+"$ROOT/tools/calendar-ics" generate --profile roman-1962 --first 2027 --last 2027 --out "$TMP" --plain >/dev/null
+test -s "$TMP/roman-1962-2027.ics"
+grep -q "BEGIN:VCALENDAR" "$TMP/roman-1962-2027.ics"
+grep -q "END:VCALENDAR" "$TMP/roman-1962-2027.ics"

@@ -32,6 +32,7 @@ from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 # requires every file in tools/ to be a registered tool, stays clean.
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
+import _calendar_ics  # noqa: E402
 from _corpus import (  # noqa: E402
     CorpusError,
     eligible_document_ids as corpus_eligible_document_ids,
@@ -172,6 +173,8 @@ POSTCONCILIAR_PICTORIAL_GALLERY_OUTPUT = (
 POSTCONCILIAR_PICTORIAL_GALLERY_ASSET_ROOT = PurePosixPath(
     "assets/postconciliar-pictorial-gallery"
 )
+CALENDAR_ICS_SOURCE_RELATIVE = PurePosixPath("src/sources/calendar-ics/calendar-links.yaml")
+CALENDAR_ICS_PAGE_OUTPUT = "liturgy/calendars/index.html"
 
 # The browser resolves bibles.json, structure/<kind>/<id>.json and
 # <edition>/chapters/<BookToken>/<n>.json against one configurable root, so the
@@ -448,6 +451,10 @@ FIXED_ARTIFACT_INPUT_PATHS = {
     POSTCONCILIAR_TRANSLATIONS_RELATIVE.as_posix(),
     "tools/public-alpha",
     "tools/mass-propers",
+    "tools/calendar-days",
+    "tools/calendar-ics",
+    "tools/calendar-rubrics",
+    "scripts/_calendar_ics.py",
     "scripts/_calendars.py",
     # `_calendars` names each calendar's book from the designator registry,
     # and the shelf labels below read the same registry.
@@ -511,7 +518,7 @@ MARKDOWN_LINK_RE = re.compile(r"(?<!!)\[([^\]]+)\]\(([^)\n]+)\)")
 EXTERNAL_RE = re.compile(r"^[A-Za-z][A-Za-z0-9+.-]*:")
 SHA256_RE = re.compile(r"^[0-9a-f]{64}$")
 SAFE_ID_RE = re.compile(r"^[a-z0-9][a-z0-9./-]*[a-z0-9]$")
-TEXT_SUFFIXES = {".html", ".css", ".txt", ".json", ".js"}
+TEXT_SUFFIXES = {".html", ".css", ".txt", ".json", ".js", ".ics"}
 SUPPORTED_CONDITIONS = {
     "no-project-initiated-promotion",
     "unadvertised-public-hosting",
@@ -4288,6 +4295,7 @@ def site_source_paths(manifest: dict | None = None) -> set[str]:
         | reader_markdown
         | pictorial_gallery_source_paths()
         | postconciliar_pictorial_gallery_source_paths()
+        | calendar_ics_source_paths()
         | browser
         | publication_inputs
         | source_inputs
@@ -5305,6 +5313,9 @@ def expected_artifact_files(
         expected.update(card["destination"] for card in postconciliar_pictorial_gallery_data())
     if has_1962_pictorial or has_postconciliar_pictorial:
         expected.add(PICTORIAL_SCRIPT_ASSET)
+    if calendar_ics_declared():
+        expected.add(CALENDAR_ICS_PAGE_OUTPUT)
+        expected.update(_calendar_ics.site_calendar_routes())
     expected.update(included_document_pages(set(included)).values())
     expected.update(web_figure_route(figure) for figure in included_web_figures(set(included)))
     expected.update(source_print_pages())
@@ -5562,6 +5573,14 @@ def source_to_output(
         and resolved_text == POSTCONCILIAR_PICTORIAL_GALLERY_OUTPUT
     ):
         destination = POSTCONCILIAR_PICTORIAL_GALLERY_OUTPUT
+    if destination is None and calendar_ics_declared():
+        if resolved_text in {
+            "liturgy/calendars",
+            CALENDAR_ICS_PAGE_OUTPUT,
+        }:
+            destination = CALENDAR_ICS_PAGE_OUTPUT
+        elif resolved_text in set(_calendar_ics.site_calendar_routes()):
+            destination = resolved_text
     if destination is None and resolved_text in artifact_license_source_paths():
         license_path = ROOT.joinpath(*resolved.parts)
         if license_path.is_file():
@@ -5874,6 +5893,7 @@ def liturgical_section(source_relative: str) -> str | None:
         "library/novus-ordo-liturgy.md": "red",
         PICTORIAL_MANIFEST_RELATIVE.as_posix(): "red",
         POSTCONCILIAR_PICTORIAL_MANIFEST_RELATIVE.as_posix(): "red",
+        CALENDAR_ICS_SOURCE_RELATIVE.as_posix(): "red",
         "library/history.md": "green",
         "library/biographies.md": "green",
         "library/historical-accounts.md": "green",
@@ -6025,6 +6045,7 @@ def navigation_state(source_relative: str) -> tuple[str, str, str]:
     if source_relative.startswith(("library/", "web/", "print/")) or source_relative in (
         PICTORIAL_MANIFEST_RELATIVE.as_posix(),
         POSTCONCILIAR_PICTORIAL_MANIFEST_RELATIVE.as_posix(),
+        CALENDAR_ICS_SOURCE_RELATIVE.as_posix(),
     ):
         # A shelf, gallery, or reading/print page is reached from the landing
         # page, which is where the library lives.
@@ -6051,6 +6072,8 @@ def reader_shelf(source_relative: str) -> tuple[str, str] | None:
         return missal_designator("roman-1962"), "library/traditional-latin-mass.html"
     if source_relative == POSTCONCILIAR_PICTORIAL_MANIFEST_RELATIVE.as_posix():
         return missal_designator("postconciliar"), "library/novus-ordo-liturgy.html"
+    if source_relative == CALENDAR_ICS_SOURCE_RELATIVE.as_posix():
+        return "Liturgy", "library/liturgy.html"
     if not source_relative.startswith(("web/", "print/")):
         return None
     # A missal's shelf is named by the book's designator, resolved only for
@@ -7296,6 +7319,121 @@ def pictorial_definition_notes(definition: dict) -> str:
         paragraphs.append('</ul>')
     paragraphs.append('</details>')
     return "".join(paragraphs)
+
+
+def calendar_ics_declared() -> bool:
+    return (ROOT / CALENDAR_ICS_SOURCE_RELATIVE).is_file()
+
+
+def calendar_ics_source_paths() -> set[str]:
+    if not calendar_ics_declared():
+        return set()
+    return set(_calendar_ics.companion_source_paths(ROOT))
+
+
+def calendar_ics_payloads() -> dict[str, dict]:
+    if not calendar_ics_declared():
+        return {}
+    return _calendar_ics.build_site_calendar_payloads(ROOT)
+
+
+def _format_ics_size(byte_count: int) -> str:
+    kb = max(1, round(byte_count / 1024))
+    if kb >= 1024:
+        return f"{byte_count / (1024 * 1024):.1f} MB"
+    return f"{kb:,} KB"
+
+
+def render_calendar_ics_page(
+    preview: bool,
+    authorization: dict,
+    payloads: dict[str, dict] | None = None,
+) -> str:
+    if payloads is None:
+        payloads = calendar_ics_payloads()
+    escape = html.escape
+    first_y = _calendar_ics.DEFAULT_FIRST_YEAR
+    last_y = _calendar_ics.DEFAULT_LAST_YEAR
+    webcal_origin = SITE_ORIGIN.replace("https://", "webcal://", 1).replace("http://", "webcal://", 1)
+    blocks = [
+        "# Liturgical Calendars (.ics)",
+        "",
+        "Subscribe to or download yearly 12-month iCalendar (`.ics`) feeds for the "
+        "1962 Roman Missal (widely called the *Traditional Latin Mass*) and the "
+        "Postconciliar Roman Missal (commonly called the *Novus Ordo*), covering "
+        f"{first_y} through {last_y} (the current year and the next ten full years).",
+        "",
+        "Each yearly calendar stays under 1 MB so Google Calendar, Apple Calendar, "
+        "Outlook, and Thunderbird can subscribe live by URL and pick up updates "
+        "automatically without rolling off past dates. Every day carries the primary "
+        "celebration and every secondary feast, commemoration, optional memorial, "
+        "Lenten commemoration, or additional Mass appointed by the rubrics, together "
+        "with saint biographical notes and a short public-domain meditation. "
+        'To read today’s appointed texts and rubrics in full, open <a href="../day.html">Today’s Missal</a>.',
+        "",
+    ]
+
+    for prof in _calendar_ics.PUBLISHED_PROFILES:
+        blocks.extend([
+            f"## {prof.label}",
+            "",
+            prof.description,
+            "",
+            '<table aria-label="' + escape(prof.label) + ' yearly calendars">',
+            "<thead><tr><th scope=\"col\">Year</th><th scope=\"col\">Calendar file (.ics)</th>"
+            + ("<th scope=\"col\">Live subscribe</th>" if not preview else "")
+            + "<th scope=\"col\">Entries</th><th scope=\"col\">Size</th></tr></thead><tbody>",
+        ])
+        for year in range(first_y, last_y + 1):
+            y_route = f"liturgy/calendars/{prof.id}-{year}.ics"
+            y_item = payloads[y_route]
+            y_name = PurePosixPath(y_route).name
+            y_size = _format_ics_size(len(y_item["bytes"]))
+            sub_cell = ""
+            if not preview:
+                webcal_url = f"{webcal_origin}/{y_route}"
+                gcal_url = "https://calendar.google.com/calendar/r?" + urlencode({"cid": webcal_url})
+                lbl = f"{prof.label}, {year}"
+                sub_cell = (
+                    f'<td><a href="{escape(webcal_url, quote=True)}" '
+                    f'aria-label="Subscribe in calendar app to {escape(lbl, quote=True)}">Calendar app</a>'
+                    f' · <a href="{escape(gcal_url, quote=True)}" '
+                    f'aria-label="Subscribe in Google Calendar to {escape(lbl, quote=True)}">Google Calendar</a></td>'
+                )
+            blocks.append(
+                f"<tr><td>{year}</td>"
+                f'<td><a href="{escape(y_name, quote=True)}">{escape(y_name)}</a></td>'
+                f"{sub_cell}"
+                f"<td>{y_item['events']:,}</td><td>{y_size}</td></tr>"
+            )
+        blocks.extend(["</tbody></table>", ""])
+
+    blocks.extend([
+        "<details><summary>How to subscribe, scope, and rights</summary>",
+        "<p>Select <strong>Google Calendar</strong> to subscribe directly in Google Calendar, "
+        "select <strong>Calendar app</strong> (<code>webcal://</code>) for Apple Calendar, "
+        "Outlook, or Thunderbird, or copy any yearly <code>.ics</code> link into your calendar "
+        "service’s <em>Subscribe by URL</em> option. Subscribed calendars refresh automatically "
+        "when entries are updated (Google Calendar typically polls remote feeds every 12 to 24 hours). "
+        "Because each file covers one full civil year under 1 MB, subscribe to the next year each "
+        "December while keeping previous years intact in your calendar history. All entries are "
+        "transparent all-day events and do not block free/busy availability.</p>",
+        "<p>These calendars are computed finding aids for the General Roman Calendar. Local "
+        "diocesan, religious, and parish feasts, or other territorial transfers (such as Thursday "
+        "Ascension with Sunday Epiphany and Corpus Christi), should be verified against a "
+        "competent annual <em>Ordo</em>.</p>",
+        '<p>Biographical notes are licensed under the <a href="../../license.html">Triptych '
+        "licensing statement</a> (CC BY 4.0). Historical quotations from the Church Fathers, "
+        "saints, and spiritual authors remain in the public domain; see the "
+        '<a href="../../third-party.html">third-party material notice</a>.</p></details>',
+    ])
+    return render_page(
+        CALENDAR_ICS_SOURCE_RELATIVE.as_posix(),
+        "\n".join(blocks) + "\n",
+        CALENDAR_ICS_PAGE_OUTPUT,
+        preview,
+        authorization,
+    )
 
 
 def render_pictorial_gallery(preview: bool, authorization: dict) -> str:
@@ -8678,6 +8816,20 @@ def _verify_snapshot_contents(
             artifact_path = output / card["destination"]
             if artifact_path.is_file() and sha256(artifact_path) != card["sha256"]:
                 errors.append(f"{card['destination']}: gallery PNG does not match canonical bytes")
+    if calendar_ics_declared():
+        expected_ics = calendar_ics_payloads()
+        for route, item in expected_ics.items():
+            artifact_path = output / route
+            if artifact_path.is_file() and sha256(artifact_path) != item["sha256"]:
+                errors.append(f"{route}: generated .ics feed does not match canonical inputs")
+        ics_page_path = output / CALENDAR_ICS_PAGE_OUTPUT
+        expected_ics_page = render_calendar_ics_page(preview, expected_authorization, expected_ics)
+        if ics_page_path.is_file() and ics_page_path.read_text(
+            encoding="utf-8", errors="replace"
+        ) != expected_ics_page:
+            errors.append(
+                f"{CALENDAR_ICS_PAGE_OUTPUT}: generated calendar page does not match canonical inputs"
+            )
 
     static_sources = [
         *[
@@ -9347,6 +9499,14 @@ def _build_site_contents(
         writer.text(
             POSTCONCILIAR_PICTORIAL_GALLERY_OUTPUT,
             render_postconciliar_pictorial_gallery(preview, authorization),
+        )
+    if calendar_ics_declared():
+        ics_payloads = calendar_ics_payloads()
+        for route, item in ics_payloads.items():
+            writer.bytes(route, item["bytes"])
+        writer.text(
+            CALENDAR_ICS_PAGE_OUTPUT,
+            render_calendar_ics_page(preview, authorization, ics_payloads),
         )
 
     artifact_manifest = artifact_manifest_data(manifest, included, preview)
