@@ -26,7 +26,7 @@ The 1962 Missal and Breviary are the books studied here. The Mass is also known 
 | Season and opening | ChatGPT | Claude | Gemini | Focus |
 | --- | --- | --- | --- | --- |
 | **Advent**<br>First Vespers of the First Sunday of Advent | [Advent: Keeping Watch for Christ](../web/gpt/liturgy/roman-rite/1962/seasons/advent.html) | [Advent: A Primer for the Season of the Lord's Coming](../web/claude/liturgy/roman-rite/1962/seasons/advent.html) | [Keeping Advent: A Companion to the 1962 Roman Rite](../web/gemini/liturgy/roman-rite/1962/seasons/advent.html) | Mass, the Hours and daily prayer through Christmas Eve. |
-| **Christmas**<br>First Vespers of the Nativity | Planned | Planned | [Keeping Christmas: A Companion to the 1962 Roman Rite](../web/gemini/liturgy/roman-rite/1962/seasons/christmas.html) | The three Christmas Masses and the saints of the octave. |
+| **Christmas**<br>First Vespers of the Nativity | Planned | [Christmas: A Primer for the Twelve Days of the Lord's Birth](../web/claude/liturgy/roman-rite/1962/seasons/christmas.html) | [Keeping Christmas: A Companion to the 1962 Roman Rite](../web/gemini/liturgy/roman-rite/1962/seasons/christmas.html) | The three Christmas Masses and the saints of the octave. |
 | **Epiphany**<br>First Vespers of Epiphany | Planned | Planned | Planned | The Magi, Christ’s baptism and the wedding at Cana. |
 | **Time after Epiphany**<br>January 14 | Planned | Planned | Planned | The Sunday Gospels before Septuagesima. |
 | **Septuagesima**<br>First Vespers of Septuagesima Sunday | Planned | Planned | Planned | Three Sundays of preparation for Lent. |
@@ -123,7 +123,7 @@ Pentecost. The winter guide is planned. [1962 Missal, RGMR 298](https://www.cler
 <!-- triptych-publication-id: liturgy/roman-rite/1962/propers/temporal/68-twenty-fourth-and-last-after-pentecost -->
 <!-- triptych-publication-id: claude:liturgy/roman-rite/1962/propers/temporal/68-twenty-fourth-after-pentecost -->
 
-*Advent handbook* · [ChatGPT](../web/gpt/liturgy/roman-rite/1962/seasons/advent.html) · [Claude](../web/claude/liturgy/roman-rite/1962/seasons/advent.html) · [Gemini](../web/gemini/liturgy/roman-rite/1962/seasons/advent.html)<br>*Christmas handbook* · [Gemini](../web/gemini/liturgy/roman-rite/1962/seasons/christmas.html) <!-- triptych-publication-reference: liturgy/roman-rite/1962/seasons/advent --> <!-- triptych-publication-reference: claude:liturgy/roman-rite/1962/seasons/advent --> <!-- triptych-publication-reference: gemini:liturgy/roman-rite/1962/seasons/advent --> <!-- triptych-publication-reference: gemini:liturgy/roman-rite/1962/seasons/christmas -->
+*Advent handbook* · [ChatGPT](../web/gpt/liturgy/roman-rite/1962/seasons/advent.html) · [Claude](../web/claude/liturgy/roman-rite/1962/seasons/advent.html) · [Gemini](../web/gemini/liturgy/roman-rite/1962/seasons/advent.html)<br>*Christmas handbook* · [Claude](../web/claude/liturgy/roman-rite/1962/seasons/christmas.html) · [Gemini](../web/gemini/liturgy/roman-rite/1962/seasons/christmas.html) <!-- triptych-publication-reference: liturgy/roman-rite/1962/seasons/advent --> <!-- triptych-publication-reference: claude:liturgy/roman-rite/1962/seasons/advent --> <!-- triptych-publication-reference: gemini:liturgy/roman-rite/1962/seasons/advent --> <!-- triptych-publication-reference: claude:liturgy/roman-rite/1962/seasons/christmas --> <!-- triptych-publication-reference: gemini:liturgy/roman-rite/1962/seasons/christmas -->
 
 | ID | Sunday | ChatGPT | Claude | Gemini |
 | ---: | --- | --- | --- | --- |
