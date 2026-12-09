@@ -11,8 +11,7 @@ Last reconciled: 2026-12-08.
 
 <!-- promised-deliverable: claude-pc-s04-followups-2026-12-08 -->
 
-**In progress: accepted and archived; reconciliation with `main` and
-publication remain.** On 2026-12-08 the maintainer asked for every known issue
+**Complete and verified live.** On 2026-12-08 the maintainer asked for every known issue
 that arose from the Claude Fourth Sunday of Advent productions to be fixed and
 the result pushed to `main`.
 
@@ -38,6 +37,19 @@ standing findings are repaired. Eight new advisories stand (RES-017, RES-018,
 STU-017 to STU-020, SYN-009, HOM-001), with two shared records left to their
 owner. The driver's account is
 [CYCLES.md](workflows/reviews/claude-pc-s04-revision-2026-12-08/CYCLES.md).
+
+Merging `main` brought three Gemini altar-server-guide commits; only derived
+records conflicted, and they were regenerated. The source-family ledger was
+reconciled to the merged catalog. Native print compiled the study at 29 pages,
+the concise study at 12 and the homily at 4. `main` took the work as a
+fast-forward to `a8851336e1` after every deployment gate passed locally, and
+the Pages run deployed that commit
+([48213657765](https://github.com/spincyc/triptych/actions/runs/48213657765)).
+The live Claude pc-s04 study, concise study and homily readers and their three
+print pages, the Novus Ordo catalog, and the readers of the seven GPT propers
+whose section links the converter now names by heading (1962 `67` and `68`;
+postconciliar `pc-s01` to `pc-s04` and `pc-s58`) match the local build byte
+for byte, and the publication manifest is equal as JSON.
 
 Not addressed here, and left to their owners: the Claude 1962 Fourth Sunday
 run's standing advisories; the Gemini publication inventory, stale on `main`;
