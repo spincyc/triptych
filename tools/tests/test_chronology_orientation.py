@@ -1,8 +1,12 @@
 """Orientation rows retain exact subjects, locus reach, and every alternative."""
 from __future__ import annotations
 
+import io
+import shutil
+import subprocess
 import sys
 import hashlib
+import tarfile
 import tempfile
 import unittest
 from pathlib import Path
@@ -28,6 +32,43 @@ PUBLISHED_V1 = (
     ("gpt", NEXT, "33b9163ad02af527ee07041eaec7cbfdd9aa46782c0ce8e75ad9c13140542f6a"),
     ("gpt", PC55, "f203f79a253e494a3356b38b056ab1163b545c67bddcc114f805f1e7975260b6"),
 )
+# Those bytes are a function of the renderer AND of its inputs: the shared
+# corpus and, for a postconciliar leaf, the edition registry it records by
+# hash. Both have since moved on purpose (a4e07b4396 separated Matthew's
+# composition subjects; 8db7c9e4fc qualified David's reign; every new
+# postconciliar leaf edits the GPT registry). So the renderer is held to the
+# published bytes over its inputs as published, read from history rather
+# than copied into a fixture, exactly as tools/tests/_audited_corpus.py does.
+PUBLISHED_V1_COMMIT = "40bea725b1"
+PUBLISHED_V1_INPUTS = (
+    "src/sources/chronology",
+    "src/sources/calendars/roman-1962",
+    "guidance/liturgy/postconciliar-propers-registry.md",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/"
+    "shared/ordinary-time/weeks/29",
+    *(f"src/{provider}/{document}" for provider, document, _ in PUBLISHED_V1),
+)
+
+
+def published_v1_tree(case: type[unittest.TestCase]) -> Path:
+    """A root holding the v1 leaves' inputs as published, removed with `case`."""
+    git = ["git", "-C", str(ROOT)]
+    if shutil.which("git") is None or subprocess.run(
+            [*git, "rev-parse", "--git-dir"], capture_output=True).returncode:
+        raise unittest.SkipTest("the published v1 inputs are read from git history")
+    archive = subprocess.run(
+        [*git, "archive", "--format=tar", PUBLISHED_V1_COMMIT, "--", *PUBLISHED_V1_INPUTS],
+        capture_output=True)
+    if archive.returncode:
+        raise AssertionError(
+            f"the published v1 inputs are not at {PUBLISHED_V1_COMMIT}: "
+            f"{archive.stderr.decode(errors='replace').strip()}")
+    root = Path(tempfile.mkdtemp(prefix="published-v1-"))
+    case.addClassCleanup(shutil.rmtree, root, ignore_errors=True)
+    with tarfile.open(fileobj=io.BytesIO(archive.stdout)) as tar:
+        tar.extractall(root, filter="data")
+    return root
 
 
 class OrientationProjectionTests(unittest.TestCase):
@@ -45,8 +86,16 @@ class OrientationProjectionTests(unittest.TestCase):
         # independent of the selected display, and the frozen v1 hashes below
         # still prove legacy rendering compatibility.
         self.assertEqual(chronology.render(self.found), chronology.render(self.leaf_found))
+        # The record the leaf publishes is the one its typed assembly
+        # generates (bed31a0498); the tracked file under src/ is a carried
+        # snapshot that the shared corpus may since have moved past, which
+        # `chronology-record-current` likewise reads through the assembly.
+        from _document_types import Assembly
+        leaf = ROOT / "src/gpt" / TWENTIETH
+        assembly = Assembly(ROOT)
+        self.assertIn(leaf / chronology.RECORD, assembly.files(leaf))
         self.assertEqual(chronology.render(self.found),
-                         (ROOT / "src/gpt" / TWENTIETH / chronology.RECORD).read_text())
+                         assembly.read_text(leaf / chronology.RECORD))
 
     def test_every_assertion_keeps_exact_locus_reach_and_alternatives(self):
         expected = {(element.key, reach.locus, claim.subject, claim.relation, claim.profile, claim.label)
@@ -199,9 +248,11 @@ class OrientationV2Tests(unittest.TestCase):
         return chronology.annotations(found._replace(presentation=presentation)).orientation_rows
 
     def test_published_v1_leaves_regenerate_byte_identical(self):
+        root = published_v1_tree(type(self))
         for provider, document, digest in PUBLISHED_V1:
             with self.subTest(provider=provider, document=document):
-                found = chronology.dossier(document, provider=provider)
+                found = chronology.dossier(document, root=root, provider=provider,
+                                           corpus_root=root / "src/sources/chronology")
                 legacy = chronology.annotations(found._replace(presentation=chronology.ORIENTATION_V1))
                 self.assertEqual(hashlib.sha256(chronology.render_annotations_tex(legacy).encode()).hexdigest(), digest)
 

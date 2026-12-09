@@ -379,9 +379,27 @@ class WiringTests(unittest.TestCase):
         self.assertEqual(assignments["path"], "leaf / 'proper-components.toml'")
         self.assertEqual(assignments["generated"], "leaf / ANNOTATIONS_RECORD")
         self.assertEqual(_proper_chronology.ANNOTATIONS_RECORD, "research/chronology-annotations.tex")
+        # The forked trace workers hand their results back through files in a
+        # temporary directory this helper creates. Exactly that one read, of
+        # exactly those files, is exempt; it reads no corpus file.
+        forks = next(node for node in tree.body
+                     if isinstance(node, ast.FunctionDef)
+                     and node.name == "_fork_traces")
+        reads = [node for node in ast.walk(forks)
+                 if isinstance(node, ast.Call) and isinstance(node.func, ast.Attribute)
+                 and node.func.attr in {"read_text", "read_bytes", "open", "glob", "rglob"}]
+        self.assertEqual([ast.unparse(node.func) for node in reads], ["path.read_text"])
+        handoff = {ast.unparse(node.value) for node in ast.walk(forks)
+                   if isinstance(node, ast.Assign) and len(node.targets) == 1
+                   and isinstance(node.targets[0], ast.Name) and node.targets[0].id == "paths"}
+        self.assertEqual(handoff, {"[Path(temporary) / str(i) for i in range(start, "
+                                   "min(start + jobs, len(requests)))]"})
+        self.assertIn("with tempfile.TemporaryDirectory() as temporary:", ast.unparse(forks))
+        exempt = ((presentation.lineno, presentation.end_lineno),
+                  (forks.lineno, forks.end_lineno))
         lines = source.splitlines()
         code = "\n".join(line for number, line in enumerate(lines, 1)
-                         if not presentation.lineno <= number <= presentation.end_lineno
+                         if not any(first <= number <= last for first, last in exempt)
                          and not line.lstrip().startswith("#"))
         self.assertIn("import _chronology", code)
         for forbidden in ("import yaml", "CORPUS_ROOT", "open(",

@@ -760,14 +760,20 @@ class CorpusTests(unittest.TestCase):
                        for job, result in zip(jobs, results)
                        if result.returncode})
 
-    def test_the_gate_refuses_none_of_the_twenty_eight_manifest_leaves(self):
+    def test_the_gate_refuses_none_of_the_forty_two_manifest_leaves(self):
         """Keep the explicit manifest census and full synthesis gate together.
 
         A new manifest must update the census deliberately and still pass
         every check applied to the existing leaves. The twenty-eighth is the
-        Claude All Saints (f02-all-saints), published 2026-10-27.
+        Claude All Saints (f02-all-saints), published 2026-10-27. The
+        twenty-ninth to forty-second, recorded together on 2026-12-09, are
+        the resumed Fifth and Sixth Sundays after the Epiphany (66, 67), the
+        Last Sunday after Pentecost (68) and the First to Third Sundays of
+        Advent (01-03) in both providers, the Claude Immaculate Conception
+        (f03-immaculate-conception, 2026-12-01) and the Claude Fourth Sunday
+        of Advent (04, 2026-12-06).
         """
-        self.assertEqual(len(manifest_leaves()), 28)
+        self.assertEqual(len(manifest_leaves()), 42)
         self.assertEqual(self.refused(GATE_CHECKS, "synthesis"), [])
 
     def test_the_gate_refuses_no_leaf_the_canonical_gate_accepts(self):

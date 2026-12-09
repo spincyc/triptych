@@ -214,10 +214,15 @@ class AnchorProjectionTests(unittest.TestCase):
                             for claim in comparison.claims for s in claim.sources}
         # An orientation-v3 row also cites the setting and narrative context
         # it prints (the generated date page reads every leaf as v3).
-        row_sources = {s for row in proper.orientation_rows(self.found) for s in row.context_sources}
+        rows = proper.orientation_rows(self.found)
+        row_sources = {s for row in rows for s in row.context_sources}
+        # A compact row that prints a reviewed calendar estimate cites the
+        # estimate's own sources (since bed31a0498, 2026-11-05).
+        estimate_sources = {s for row in rows if row.calendar_estimate
+                            for s in row.calendar_estimate.sources}
         self.assertEqual(set(traced["sources"]), {
             s for s in context_sources | ordinary_sources | compared_sources | row_sources
-            | resolved_binding_sources(self.found)
+            | estimate_sources | resolved_binding_sources(self.found)
             if not s.startswith("bible")})
         self.assertTrue(context_sources - ordinary_sources)
 
