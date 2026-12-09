@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.christmas-handbooks-bernard-in-nativitate-1-goodness-appeared-checked-text-7397339c"
+edition_id = "edition.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This focused transcription reproduces a few sentences of the Mount Melleray English translation of Bernard of Clairvaux published at Dublin in 1921, which is in the United States public domain by date of publication (the parent facsimile's rights_basis gives the evidence and the reasoning). It is transcribed from page images rendered from the hashed Internet Archive facsimile and contains no Internet Archive markup or text-layer bytes."
+rights_jurisdiction = "United States"
+provenance = "Triptych manual transcription collated against the printed page images of the hashed Internet Archive facsimile ia-pdf-a943f64a (SHA-256 a943f64ae6ce8ab8181911c9a0b926cd57e25436caa934ab1a38b861b623e6d0), on 2026-12-09, read from a local copy of the same file whose SHA-256 was recomputed and found equal before any page was rendered; the tracked optical text layer ia-djvu-text-a66ad9a3 was used only to locate the pages. Printed pages 382-383, PDF pages 404-405."
+retrieved = "2026-12-09"
+sha256 = "7397339c99d15de4cf9a5b6cb1e586f256af0343946e607cfcb69d0c71cb2d30"
+byte_size = 2272
+path = "src/sources/works/bernard-of-clairvaux/st-bernards-sermons-for-the-seasons-volume-1/editions/1921-dublin-browne-and-nolan/artifacts/christmas-handbooks-bernard-in-nativitate-1-goodness-appeared-checked-text-7397339c/christmas-handbooks-bernard-in-nativitate-1-goodness-appeared.txt"
+derived_from = "artifact.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.ia-pdf-a943f64a"
+transformation = "Read the named printed pages as images rendered from the hashed facsimile with pdftoppm at 140 dots per inch, cropped to the text block and contrast-stretched, and transcribe the quoted sentences with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator naming the sermon; preserve the printed wording, capitalization, spelling, punctuation and typographic quotation marks and apostrophes; join line-end hyphenation and close the printer's spaces before punctuation; omit running heads, page numbers, footnote markers and italics."
+indexable = true
+encoding = "utf-8"

@@ -1,0 +1,20 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.christmas-handbook-1962-hist-nativity-octave-checked-text-cac181bc"
+edition_id = "edition.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "Literal readings and apparatus of the London 1915 Henry Bradshaw Society printing, public domain in the United States by date of publication."
+rights_jurisdiction = "United States"
+provenance = "Transcribed on 2026-12-09 by the HISTORY sub-lane of research lane R-TLM of the Christmas handbooks from the page images of the whole PDF, re-fetched over HTTPS with curl because the tracked payload was not present in this worktree; its SHA-256 96fd93c73f8c9df47b6911981155b8b02cf2f2183ca6e87baad15128682d8681 equals the registered artifact. Pages rendered with pdftoppm at 110 and 200 dpi (PDF page = printed page + 58); the text layer artifact.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.pdf-text-layout-6ca97fd7 was a finding aid only. No source text passed through a language model between the page image and these bytes."
+retrieved = "2026-12-09"
+sha256 = "cac181bc3e521d7f97b302c3883e8f68157d81d4d3d9ded3a0742ca03dac1ada"
+byte_size = 2954
+path = "src/sources/works/catholic-church/sacramentarium-gregorianum-hadrianum/editions/wilson-1915/artifacts/christmas-handbook-1962-hist-nativity-octave-checked-text-cac181bc/hadrianum-nativity-octave.txt"
+derived_from = "artifact.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.ia-pdf-96fd93c7"
+transformation = "Read the named printed pages as images of the parent artifact and transcribe the quoted extent with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator naming the printed page, and for apparatus or chant notes the note; preserve the printing's wording, spelling, capitalization, accents and punctuation; join line-end hyphenation; expand nothing. Small capitals are given as capitals. Folio markers ('/' and '[fo. ...'), superscript footnote numbers and letters, the editor's half-brackets and the rubric captions Super oblata are omitted; spacing around the edition's medial points is normalised to ' . ' where the edition prints it. The edition's e-caudata (ę) is kept. Italic in the chant notes is not marked. The extent is selected units, not continuous text: headings, the prayers named in the passage records, one apparatus note and two chant notes."
+notes = "Wilson prints R (Vat. Reg. 337) with variants of C (Cambrai 164) and O (Ottob. 313); the chant notes lettered a, b are O's marginal antiphoner cues, which Wilson prints as a separate series. Line 9 is apparatus note 5 on p. 10: O reads Mane prima natalem domini where R has De nocte. Lines 14-15 are the third Alia after the Christmas day Mass, the prayer which opens the Veronense's Nativity section. Text-free locus records already registered on this PDF: passage.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.english-completion-20261029-postconciliar-phase3-temporal-nativity-night-collect-all-1-source and ...english-completion-20261029-postconciliar-phase3-remaining-mary-collect-source."
+indexable = true
+encoding = "utf-8"

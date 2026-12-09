@@ -1,0 +1,20 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.john-beleth.summa-de-ecclesiasticis-officiis.latin-migne-pl-202.christmas-handbook-1962-hist-lxx-lxxi-cols-77-78-checked-text-f79e6e73"
+edition_id = "edition.john-beleth.summa-de-ecclesiasticis-officiis.latin-migne-pl-202"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This focused transcription reproduces a few sentences of John Beleth's Latin as printed in Migne's Patrologia Latina volume 202 (Paris: J.-P. Migne), a printing published long before 1931 and in the public domain in the United States (guidance/missals.md section 5, Cornell's chart as current on 1 January 2026); the underlying medieval text is likewise public domain. A faithful transcription adds no original authorship, and nothing of the Internet Archive's delivery is reproduced."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-09 by the HISTORY sub-lane of research lane R-TLM of the Christmas handbooks from the page image artifact.john-beleth.summa-de-ecclesiasticis-officiis.latin-migne-pl-202.christmas-handbook-1962-hist-ia-leaf-n44-6e0347ab (sha256 6e0347ab28247dc9e526a4804c86f9c8e3a3a223b16908c631b07c67460a340d), read on the image itself. The retained optical text layer artifact.john-beleth.summa-de-ecclesiasticis-officiis.latin-migne-pl-202.ia-djvu-ocr-22b781bf was used only to find the locus; where it differs, the page governs. No source text passed through a language model between the page image and these bytes."
+retrieved = "2026-12-09"
+sha256 = "f79e6e734cda34e1238e3fc71b090b76b46fe4c5ed367a8fcbc29cbe2c0cb620"
+byte_size = 1015
+path = "src/sources/works/john-beleth/summa-de-ecclesiasticis-officiis/editions/latin-migne-pl-202/artifacts/christmas-handbook-1962-hist-lxx-lxxi-cols-77-78-checked-text-f79e6e73/beleth-summa-lxx-lxxi.txt"
+derived_from = "artifact.john-beleth.summa-de-ecclesiasticis-officiis.latin-migne-pl-202.christmas-handbook-1962-hist-ia-leaf-n44-6e0347ab"
+transformation = "Read the named column on the parent page image (local crops of the unmodified fetched bytes, enlarged for small type) and transcribe the quoted extent with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator naming the volume column; preserve the printing's wording, spelling (including j and the ae/oe ligatures as printed), capitalization and punctuation; join line-end hyphenation; the printer's space before a colon, semicolon or comma is not reproduced; italics are not marked; expand nothing. The extent is selected sentences, not continuous text: each line is a whole printed sentence, and the sentences between non-adjacent lines are omitted."
+notes = "Lines 1-2 are consecutive sentences of cap. LXX on St Stephen and St John (line 2 runs from the foot of col. 77 to the head of col. 78); lines 3-6 are the heading and opening of cap. LXXI on col. 78 and are continuous. The ligature in coelis (line 1) is read as oe on an enlarged crop. The end of cap. LXIX at the head of col. 77 quotes the same Stephen saying in another order: Heri natus est Christus in terris, ut hodie Stephanus nasceretur in cœlis."
+indexable = true
+encoding = "utf-8"
