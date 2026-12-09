@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.augustine.adnotationes-in-iob.2026-sophia-scriptura-csel28-2-latin.complete-normalized-f7a5d562"
+edition_id = "edition.augustine.adnotationes-in-iob.2026-sophia-scriptura-csel28-2-latin"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Joseph Zycha, ed., Sancti Aureli Augustini opera, sect. III, pars 3, CSEL 28.2 (Vienna: Tempsky; Prague: Tempsky; Leipzig: Freytag, 1895), pp. 509–628, printed edition is in the public domain; Sophia Scriptura presents the digital Latin text under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). https://sophiascriptura.com/fathers/augustine-adnotationes-iob/"
+rights_jurisdiction = "International"
+license = "CC-BY-SA-4.0"
+source_url = "https://sophiascriptura.com/fathers/augustine-adnotationes-iob/read/"
+provenance = "Complete 39-chapter Latin expression of Augustine's Adnotationes in Iob (Zycha CSEL 28.2, pp. 509–628) extracted verbatim from the tracked raw Latin JSON artifact, one paragraph per UTF-8 physical line."
+retrieved = "2026-12-08"
+sha256 = "f7a5d562481f6143a8308db5f7305245329e8e3049278c5b5283b28473baa329"
+byte_size = 175079
+path = "src/sources/works/augustine/adnotationes-in-iob/editions/2026-sophia-scriptura-csel28-2-latin/artifacts/complete-normalized-f7a5d562/source.txt"
+derived_from = "artifact.augustine.adnotationes-in-iob.2026-sophia-scriptura-csel28-2-latin.complete-latin-json-365ced7c"
+transformation = "Extract the Latin 'o' field for all 39 divisions (1–39) in exact numerical order from the tracked raw JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated physical line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

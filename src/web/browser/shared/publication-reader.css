@@ -4,25 +4,11 @@
 @media screen {
   html:has(.publication-reader) { scroll-behavior: auto; }
 
-  body:has(.publication-reader) {
-    background: var(--paper, #ece7de);
-  }
-
-  body:has(.publication-reader) > .site-header {
-    max-width: 88rem;
-    padding-inline: clamp(1rem, 3vw, 2rem);
-  }
-
+  /* Shell width (88rem), body background, header, and section frame come from
+     site.css (`--shell-max`, `.page-shell.section-toned`); this sheet adjusts
+     only the publication reader's inner spacing and breadcrumb rhythm. */
   :where(body) .page-shell.reading:has(.publication-reader) {
-    width: calc(100% - 3rem);
-    max-width: 88rem;
-    margin: .75rem auto 2.5rem;
     padding: 1.25rem clamp(1.25rem, 2.5vw, 2rem) 3.5rem;
-    border: 1px solid var(--line, #d2c8ba);
-    border-top: 3px solid var(--section-accent, var(--rubric, #8f3540));
-    border-radius: var(--radius, .25rem);
-    background: var(--surface, #f8f5ef);
-    box-shadow: var(--shadow, 0 1px 2px rgba(38, 34, 30, 0.045));
   }
 
   .page-shell:has(.publication-reader) > .breadcrumb {
@@ -103,8 +89,7 @@
     min-width: 0;
   }
 
-  .publication-reader__browse > a,
-  .publication-reader__browse > span[aria-disabled] {
+  .publication-reader__browse > a {
     display: inline-flex;
     flex: 0 0 auto;
     align-items: center;
@@ -117,11 +102,6 @@
     color: var(--reader-ink);
     text-decoration: none;
     white-space: nowrap;
-  }
-
-  .publication-reader__browse > span[aria-disabled] {
-    color: var(--reader-muted);
-    border-style: dashed;
   }
 
   /* Drawn arrows, outside the accessible name the link's aria-label gives. */
@@ -629,18 +609,8 @@
   }
 
   @media (max-width: 40rem) {
-    body:has(.publication-reader) > .site-header {
-      padding-block: .75rem .35rem;
-    }
-
-    body:has(.publication-reader) > .site-header .brand span { display: none; }
-
     :where(body) .page-shell.reading:has(.publication-reader) {
-      width: 100%;
-      margin-top: .5rem;
       padding: 1rem 1rem 2.5rem;
-      border-inline: 0;
-      border-radius: 0;
     }
 
     /* Two lines: Previous and Next become arrows either side of the
@@ -652,7 +622,7 @@
 
     .publication-reader__browse { flex-basis: 100%; }
 
-    .publication-reader__browse > :is(a, span[aria-disabled]) {
+    .publication-reader__browse > a {
       width: var(--control-compact, 2.25rem);
       padding: 0;
     }

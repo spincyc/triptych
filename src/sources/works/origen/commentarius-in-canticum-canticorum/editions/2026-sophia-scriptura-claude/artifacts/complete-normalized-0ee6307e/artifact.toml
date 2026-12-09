@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.origen.commentarius-in-canticum-canticorum.2026-sophia-scriptura-claude.complete-normalized-0ee6307e"
+edition_id = "edition.origen.commentarius-in-canticum-canticorum.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its Claude English translation, notes, and structured data to the public domain under CC0 1.0. The underlying Latin of Rufinus in Migne PG 13 (1862) is public domain in the United States. https://sophiascriptura.com/fathers/origen-commentarius-canticum/ https://creativecommons.org/publicdomain/zero/1.0/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+provenance = "Complete normalized English text of all 183 Baehrens book.page units (0.61–3.241), one physical line per unit in natural numerical reading order, preserving Sophia Scriptura's published wording."
+retrieved = "2026-12-07"
+sha256 = "0ee6307ef47910d7f0ec8039b6f7cbde2a9d22d9186d500388a768ebc15021cc"
+byte_size = 378278
+path = "src/sources/works/origen/commentarius-in-canticum-canticorum/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-0ee6307e/source.txt"
+indexable = true
+encoding = "utf-8"
+source_url = "https://sophiascriptura.com/fathers/origen-commentarius-canticum/read/"
+derived_from = "artifact.origen.commentarius-in-canticum-canticorum.2026-sophia-scriptura-claude.source-json-f790e057"
+transformation = "Extract the English text of each of the 183 units from source.json in natural numerical book.page order (0.61–3.241), normalize internal whitespace to single ASCII spaces without altering words, and emit one LF-terminated physical line per unit."

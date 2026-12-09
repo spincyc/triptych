@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.origen.eclogae-in-exodum-et-iudices.2026-sophia-scriptura-pg12-greek.complete-normalized-9e6a15da"
+edition_id = "edition.origen.eclogae-in-exodum-et-iudices.2026-sophia-scriptura-pg12-greek"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "J.-P. Migne, Patrologiae cursus completus, Series Graeca 12 (Paris, 1862), cols. 281–989, is in the public domain in the United States; Sophia Scriptura's library-scan OCR Greek presentation and data are dedicated under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/origen-eclogae-exodum-iudices/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/origen-eclogae-exodum-iudices/read/"
+provenance = "Complete 33-unit Greek expression (PG 12 cols. 281–989) in exact natural numerical order, extracted verbatim from the tracked raw Greek JSON artifact."
+retrieved = "2026-12-08"
+sha256 = "9e6a15da36b0e78f29fc512a35a654ca487bfb0f40194764c64b5a6ff7cc1417"
+byte_size = 129709
+path = "src/sources/works/origen/eclogae-in-exodum-et-iudices/editions/2026-sophia-scriptura-pg12-greek/artifacts/complete-normalized-9e6a15da/source.txt"
+derived_from = "artifact.origen.eclogae-in-exodum-et-iudices.2026-sophia-scriptura-pg12-greek.complete-greek-json-82d82cca"
+transformation = "Extract the Greek 'o' field for all 33 units in exact natural numerical order from the tracked raw Greek JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

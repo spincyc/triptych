@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.hesychius-of-jerusalem.commentarius-in-leviticum.2026-sophia-scriptura-claude.complete-normalized-f36d9af2"
+edition_id = "edition.hesychius-of-jerusalem.commentarius-in-leviticum.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its English translation by Claude (Anthropic), notes, and data to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/hesychius-jerusalem-commentarius-leviticum/"
+rights_jurisdiction = "International"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/hesychius-jerusalem-commentarius-leviticum/read/"
+provenance = "Complete 33-unit English expression (PG 93 cols. 787–1180) in exact natural numerical order, preserving published paragraph breaks as individual UTF-8 lines."
+retrieved = "2026-12-08"
+sha256 = "f36d9af2f588b61882d27c51c103de6faaca157d5c4668cf87cb05d7d5b359b0"
+byte_size = 1156758
+path = "src/sources/works/hesychius-of-jerusalem/commentarius-in-leviticum/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-f36d9af2/source.txt"
+derived_from = "artifact.hesychius-of-jerusalem.commentarius-in-leviticum.2026-sophia-scriptura-claude.complete-english-json-45123051"
+transformation = "Extract the English 't' field for all 33 units in exact natural numerical order from the tracked raw English JSON artifact, split on blank-line paragraph boundaries, and normalize internal whitespace to one UTF-8 LF-terminated line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

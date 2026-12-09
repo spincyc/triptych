@@ -175,7 +175,8 @@
   font-size: 0.84rem;
 }
 
-.edition-links .read {
+.edition-links .read,
+.edition-links .print[href*="print=1"] {
   font-weight: 600;
 }
 

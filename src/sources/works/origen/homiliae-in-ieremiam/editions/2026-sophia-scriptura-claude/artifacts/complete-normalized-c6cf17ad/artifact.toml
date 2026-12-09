@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.origen.homiliae-in-ieremiam.2026-sophia-scriptura-claude.complete-normalized-c6cf17ad"
+edition_id = "edition.origen.homiliae-in-ieremiam.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its English translation by Claude (Anthropic), notes, and data to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/origen-ieremiam/"
+rights_jurisdiction = "International"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/origen-ieremiam/read/"
+provenance = "Complete 175-unit English expression (GCS 6 (Klostermann 1901)) in exact natural numerical order, preserving published paragraph breaks as individual UTF-8 lines."
+retrieved = "2026-12-07"
+sha256 = "c6cf17adfe37b4a7207b9e1ea0e62ca475858690aefed7e1c94b4c692408e5cd"
+byte_size = 376596
+path = "src/sources/works/origen/homiliae-in-ieremiam/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-c6cf17ad/source.txt"
+derived_from = "artifact.origen.homiliae-in-ieremiam.2026-sophia-scriptura-claude.complete-english-json-ed8894a5"
+transformation = "Extract the English 't' field for all 175 units in exact natural numerical order from the tracked raw English JSON artifact, split on blank-line paragraph boundaries, and normalize internal whitespace to one UTF-8 LF-terminated line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

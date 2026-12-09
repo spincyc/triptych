@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.origen.eclogae-in-exodum-et-iudices.2026-sophia-scriptura-claude.complete-normalized-f2e3da5e"
+edition_id = "edition.origen.eclogae-in-exodum-et-iudices.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its English translation by Claude (Anthropic), notes, and data to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/origen-eclogae-exodum-iudices/"
+rights_jurisdiction = "International"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/origen-eclogae-exodum-iudices/read/"
+provenance = "Complete 33-unit English expression (PG 12 cols. 281–989) in exact natural numerical order, preserving published paragraph breaks as individual UTF-8 lines."
+retrieved = "2026-12-08"
+sha256 = "f2e3da5eedd5326b6cdf7f749fc6ddeaa94527f92133ae57266af8413c66ddc8"
+byte_size = 74547
+path = "src/sources/works/origen/eclogae-in-exodum-et-iudices/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-f2e3da5e/source.txt"
+derived_from = "artifact.origen.eclogae-in-exodum-et-iudices.2026-sophia-scriptura-claude.complete-english-json-d696c498"
+transformation = "Extract the English 't' field for all 33 units in exact natural numerical order from the tracked raw English JSON artifact, split on blank-line paragraph boundaries, and normalize internal whitespace to one UTF-8 LF-terminated line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

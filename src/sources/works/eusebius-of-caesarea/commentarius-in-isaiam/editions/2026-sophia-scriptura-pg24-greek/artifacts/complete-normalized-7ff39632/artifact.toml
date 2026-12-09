@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.eusebius-of-caesarea.commentarius-in-isaiam.2026-sophia-scriptura-pg24-greek.complete-normalized-7ff39632"
+edition_id = "edition.eusebius-of-caesarea.commentarius-in-isaiam.2026-sophia-scriptura-pg24-greek"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its data, notes, and Claude English translation to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). The underlying Greek text and J.-P. Migne, Patrologia Graeca 24 (Paris, 1857), cols. 77–524 (after B. de Montfaucon, Collectio nova Patrum 2, Paris, 1706; Bayerische Staatsbibliothek OCR of a library copy), are in the public domain in the United States. https://sophiascriptura.com/fathers/eusebius-commentarius-isaiam/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/eusebius-commentarius-isaiam/read/"
+provenance = "Complete 209-unit published Greek expression of Eusebius of Caesarea, Commentarius in Isaiam (1.1–66.4, PG 24 cols. 77–524), extracted from the downloaded Sophia Scriptura JSON and verified in key inventory and natural numerical order against the work index HTML. One physical UTF-8 line per unit (209 lines) without added modern headings or notes."
+retrieved = "2026-12-08"
+sha256 = "7ff39632e1a49c9f16b71349bf26c4562e44bf2ae7e56b1f367b1f61b5f1c81c"
+byte_size = 1122235
+path = "src/sources/works/eusebius-of-caesarea/commentarius-in-isaiam/editions/2026-sophia-scriptura-pg24-greek/artifacts/complete-normalized-7ff39632/source.txt"
+derived_from = "artifact.eusebius-of-caesarea.commentarius-in-isaiam.2026-sophia-scriptura-pg24-greek.complete-greek-json-4eeef0eb"
+transformation = "Extract the Greek 'o' field for all 209 units (1.1–66.4) in natural numerical reading order from the tracked raw Greek JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated physical line per unit without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

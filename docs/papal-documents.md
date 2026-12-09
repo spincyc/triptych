@@ -12,7 +12,7 @@ editions, artifact hashes, rights, and evidence states. Generated two-column
 readers use the retained source artifacts; the project does not author a new
 translation to fill a language gap.
 
-The [encyclicals browser](../src/web/browser/encyclicals/index.html) distinguishes
+The [encyclicals browser](../encyclicals/) distinguishes
 historical source PDFs held here from existing English translations on external
 sites. **Complete English** selects acts with at least one explicitly complete
 English text in either location. **English PDF, any extent** selects local human

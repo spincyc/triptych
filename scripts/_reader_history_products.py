@@ -188,13 +188,78 @@ def _sources(root: Path, index):
         yield act, history
 
 
+_SLICE_CACHE: dict[tuple[str, str], tuple[str, list[str], dict[str, bytes], bytes]] = {}
+
+
+def _slice_paths(index) -> list[str]:
+    return [
+        relative
+        for relative in index.paths("src/sources/inventories/", ".toml")
+        if PurePosixPath(relative).parent.as_posix() == "src/sources/inventories"
+        and PurePosixPath(relative).name.endswith("-acts-v1.toml")
+    ]
+
+
 def _slices(root: Path, index, act):
-    for relative in index.paths("src/sources/inventories/", ".toml"):
-        path = PurePosixPath(relative)
-        if path.parent.as_posix() != "src/sources/inventories" or not path.name.endswith("-acts-v1.toml"):
-            continue
+    for relative in _slice_paths(index):
         data = act.load(root / relative)
         yield data
+
+
+def _source_stamp_digest(root: Path, index, source_files: list[str]) -> str:
+    stamps = []
+    for raw_path in sorted(set(source_files)):
+        path = Path(raw_path).resolve()
+        try:
+            rel = path.relative_to(root).as_posix()
+        except ValueError:
+            body = path.read_bytes()
+            stamps.append({"path": str(path), "sha256": hashlib.sha256(body).hexdigest(), "byte_size": len(body)})
+            continue
+        try:
+            digest, size = index.metadata(rel)
+            stamps.append({"path": rel, "sha256": digest, "byte_size": size})
+        except KeyError:
+            body = path.read_bytes()
+            stamps.append({"path": rel, "sha256": hashlib.sha256(body).hexdigest(), "byte_size": len(body)})
+    return _digest(stamps)
+
+
+def _cached_slice(root: Path, index, act, slice_id: str) -> tuple[dict[str, bytes], bytes]:
+    cache_key = (str(root), slice_id)
+    cached = _SLICE_CACHE.get(cache_key)
+    if cached is not None:
+        cached_digest, cached_sources, cached_fragments, cached_map = cached
+        if _source_stamp_digest(root, index, cached_sources) == cached_digest:
+            return cached_fragments, cached_map
+    data = next((item for item in _slices(root, index, act) if str(item.get("slice")) == slice_id), None)
+    if data is None:
+        raise ValueError(f"unknown History slice: {slice_id}")
+    source_files = list(data.get("source_files") or [])
+    for raw_path in source_files:
+        path = Path(raw_path).resolve()
+        try:
+            rel = path.relative_to(root).as_posix()
+        except ValueError:
+            continue
+        try:
+            index.read(rel)
+        except KeyError:
+            pass
+    stamp_digest = _source_stamp_digest(root, index, source_files)
+    act.check(data)
+    fragments_map: dict[str, bytes] = {}
+    totals = act.fragments(
+        data,
+        root,
+        slice_id,
+        emit=lambda path, payload: fragments_map.__setitem__(
+            path.relative_to(root).as_posix(), _json(payload)
+        ),
+    )
+    map_bytes = _json(act.map_payload(data, totals))
+    _SLICE_CACHE[cache_key] = (stamp_digest, source_files, fragments_map, map_bytes)
+    return fragments_map, map_bytes
 
 
 def _catalogue(root, index, act, history):
@@ -249,18 +314,12 @@ def _resolve(relative: str, root: Path, index) -> bytes | None:
             listed.sort(key=lambda row: (row["id"] != act.LANDING_SLICE, row["id"]))
             return _json({"default": act.landing_of(listed), "slices": listed}, indent=1)
         slice_id = parts[0].removesuffix(".json")
-        data = next((data for data in _slices(root, index, act) if str(data.get("slice")) == slice_id), None)
-        if data is None:
-            raise ValueError(f"unknown History slice: {slice_id}")
-        act.check(data)
-        found = {}
-        totals = act.fragments(data, root, slice_id, selected=selected,
-                               emit=lambda path, payload: found.update(payload=payload))
+        fragments_map, map_bytes = _cached_slice(root, index, act, slice_id)
         if len(parts) == 1:
-            return _json(act.map_payload(data, totals))
-        if "payload" not in found:
+            return map_bytes
+        if selected not in fragments_map:
             raise ValueError(f"unknown History product: {relative}")
-        return _json(found["payload"])
+        return fragments_map[selected]
 
 
 def main(argv=None) -> int:

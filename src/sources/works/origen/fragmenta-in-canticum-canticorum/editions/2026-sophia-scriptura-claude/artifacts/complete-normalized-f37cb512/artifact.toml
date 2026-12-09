@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.origen.fragmenta-in-canticum-canticorum.2026-sophia-scriptura-claude.complete-normalized-f37cb512"
+edition_id = "edition.origen.fragmenta-in-canticum-canticorum.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its English translation by Claude (Anthropic), notes, and data to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/origen-fragmenta-canticum/"
+rights_jurisdiction = "International"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/origen-fragmenta-canticum/read/"
+provenance = "Complete 7-unit English expression (PG 17 (Migne 1857)) in exact natural numerical order, preserving published paragraph breaks as individual UTF-8 lines."
+retrieved = "2026-12-08"
+sha256 = "f37cb5122217f6743949ce0cebd55e117f2be419d0ccd24585c6a6b9d7837bb0"
+byte_size = 47869
+path = "src/sources/works/origen/fragmenta-in-canticum-canticorum/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-f37cb512/source.txt"
+derived_from = "artifact.origen.fragmenta-in-canticum-canticorum.2026-sophia-scriptura-claude.complete-english-json-5a695df6"
+transformation = "Extract the English 't' field for all 7 units in exact natural numerical order from the tracked raw English JSON artifact, split on blank-line paragraph boundaries, and normalize internal whitespace to one UTF-8 LF-terminated line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

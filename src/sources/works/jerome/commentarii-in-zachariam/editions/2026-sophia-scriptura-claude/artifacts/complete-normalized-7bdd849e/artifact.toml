@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.jerome.commentarii-in-zachariam.2026-sophia-scriptura-claude.complete-normalized-7bdd849e"
+edition_id = "edition.jerome.commentarii-in-zachariam.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its English translation by Claude (Anthropic), notes, and structured data to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Translated from the published Latin of Migne, Patrologia Latina 25 (PL 25:1485a–1616c). https://sophiascriptura.com/fathers/jerome-commentarii-zachariam/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/jerome-commentarii-zachariam/read/"
+provenance = "Complete 91-unit published expression of Commentariorum in Zachariam prophetam ad Exsuperium Tolosanum episcopum libri tres (PL 25:1485a–1616c) extracted from the tracked raw language-specific JSON artifact, one paragraph per UTF-8 physical line without added modern headings or notes."
+retrieved = "2026-12-07"
+sha256 = "7bdd849e59ee86c8a49e3207e9216eb10de59ab3e9d3c364db87bdaafe35373e"
+byte_size = 381110
+path = "src/sources/works/jerome/commentarii-in-zachariam/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-7bdd849e/source.txt"
+derived_from = "artifact.jerome.commentarii-in-zachariam.2026-sophia-scriptura-claude.complete-english-json-d0f7fb63"
+transformation = "Extract the English 't' field for all 91 units in canonical work order (0–3.14.21) from the tracked raw English JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated physical line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

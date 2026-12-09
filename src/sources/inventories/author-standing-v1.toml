@@ -799,7 +799,7 @@ confession = "Catholic"
 id = "athanasius-of-alexandria"
 namespaces = ["athanasius-of-alexandria"]
 name = "Athanasius of Alexandria"
-names = ["Athanasius of Alexandria", "Athanasius"]
+names = ["Athanasius of Alexandria", "Athanasius", "Athanasius of Alexandria, under whose name the expositions are printed"]
 died = "2 May 373"
 standing = "father"
 standing_basis = "Benedict XVI, audience of 20 June 2007, explicitly receives Athanasius as an early Church Father, saint, Doctor and defender of Nicene orthodoxy. Father has precedence here."
@@ -871,7 +871,7 @@ confession = "Church of England"
 id = "origen"
 namespaces = ["origen"]
 name = "Origen of Alexandria"
-names = ["Origen", "Origen of Alexandria", "Origenes"]
+names = ["Origen", "Origen of Alexandria", "Origenes", "Origen of Alexandria, under whose name the fragments are printed"]
 died = "253 or 254, according to the Catholic Encyclopedia; exact year uncertain"
 standing = "ecclesiastical-writer"
 standing_basis = "Ferdinand Prat's Catholic Encyclopedia article, Origen and Origenism (1911), explicitly judges Origen's ecclesial disposition Catholic and distinguishes it from his doctrinal errors. It identifies his episcopally commissioned teaching, ordination and continuing reception at Caesarea after the Alexandrian dispute. Benedict XVI's audience of 25 April 2007 receives him as a teacher of faith, discusses his scriptural exposition and cites Homilies on Ezekiel 4.8. These affirmative judgments support Catholic ecclesiastical-writer standing, not a designation as Father, Doctor or saint, and not an inference from antiquity alone."
@@ -1063,10 +1063,12 @@ confession = "Catholic"
 # Alphonsus Liguori is named as a lane author by the Claude 1962 Twenty-first
 # Sunday after Pentecost manifest and in support by the Claude postconciliar
 # Fourth Sunday of Advent, Year B study; Hippolytus and Pius XI by the Claude
-# 1962 Christ the King manifest. The Catholic Encyclopedia articles and the Holy
-# See's Italian biography of Pius XI were fetched whole with curl on 2026-12-09
-# and read locally, each confirmed by its own title and, for the encyclopedia,
-# its citation line. The biography records no cause opened for Pius XI.
+# 1962 Christ the King manifest. Hippolytus's row was added the same day in
+# the Wave 6 block below; it carries this block's note on his Logos theology.
+# The Catholic Encyclopedia articles and the Holy See's Italian biography of
+# Pius XI were fetched whole with curl on 2026-12-09 and read locally, each
+# confirmed by its own title and, for the encyclopedia, its citation line. The
+# biography records no cause opened for Pius XI.
 # ---------------------------------------------------------------------------
 
 [[persons]]
@@ -1081,17 +1083,6 @@ basis_sources = ["https://www.newadvent.org/cathen/01334a.htm", "https://www.new
 confession = "Catholic"
 
 [[persons]]
-id = "hippolytus-of-rome"
-name = "Hippolytus of Rome"
-names = ["Hippolytus", "Hippolytus of Rome", "Saint Hippolytus", "St Hippolytus of Rome"]
-died = "about 236"
-standing = "saint"
-standing_basis = "'Martyr, presbyter and antipope; date of birth unknown; d. about 236.' The Chronography of 354 records 'under 13 August the feast of Hippolytus on the Via Tiburtina', and after his exile with Pontianus both 'were equally revered as martyrs by the Roman Church: certain proof that Hippolytus had made his peace with that Church before his death' (Catholic Encyclopedia, 'St. Hippolytus of Rome', vol. 7, 1910). A saint by the ancient cultus. Not a Father by this file's set: the Catholic Encyclopedia's 'Fathers of the Church' says the third-century priest-teachers, Hippolytus among them, 'are not yet called Fathers' and 'happen to be tinged with heresy'."
-basis_sources = ["https://www.newadvent.org/cathen/07360c.htm", "https://www.newadvent.org/cathen/06001a.htm"]
-confession = "Catholic"
-notes = "Antipope against Callistus and reconciled before his martyrdom. The 'Fathers of the Church' article says his theology 'makes the Word proceed from God by His Will', and that he 'taught the same division of the Son from the Father as traditional'; a study does not cite him for the procession of the Word."
-
-[[persons]]
 id = "pius-xi"
 namespaces = ["pius-xi"]
 name = "Pius XI"
@@ -1100,4 +1091,84 @@ died = "10 February 1939"
 standing = "ecclesiastical-writer"
 standing_basis = "Achille Ratti, born at Desio on 31 May 1857, elected Pope on 6 February 1922 as Pius XI, died on 10 February 1939 (the Holy See's biography, 'Pio XI (1857-1939)'). The biography records no beatification, decree of heroic virtue or cause, so none of the higher standings applies; his teaching as Pope is cited for what it is, not for a personal standing."
 basis_sources = ["https://www.vatican.va/content/pius-xi/it/biography/documents/hf_p-xi_bio_20070330_biography.html"]
+confession = "Catholic"
+
+# ---------------------------------------------------------------------------
+# Patristic Old Testament commentators added 2026-12-08 (Wave 6).
+# Each cited Catholic Encyclopedia page was fetched whole with curl on
+# 2026-12-08 and read locally before recording the entry.
+# ---------------------------------------------------------------------------
+
+[[persons]]
+id = "didymus-the-blind"
+namespaces = ["didymus-the-blind"]
+name = "Didymus the Blind"
+names = ["Didymus the Blind", "Didymus of Alexandria"]
+died = "about 395 or 398, at the age of eighty-five"
+standing = "ecclesiastical-writer"
+standing_basis = "The Catholic Encyclopedia ('Didymus the Blind', 1908) identifies Didymus of Alexandria (b. about 310 or 313; d. about 395 or 398) as head of the catechetical school of Alexandria for about half a century, highly esteemed by St. Athanasius and teacher of Rufinus and St. Jerome, whose Trinitarian and Christological doctrine is orthodox while noting his posthumous Origenist censure applies to his doctrine and not his person."
+basis_sources = ["https://www.newadvent.org/cathen/04784a.htm"]
+confession = "Catholic"
+
+[[persons.censures]]
+body = "Patriarch Eutychius of Constantinople's edict implementing Constantinople II (553), followed by the Sixth and Seventh Ecumenical Councils"
+year = "553 (and 680–681, 787)"
+point = "Anathematized with Evagrius Ponticus among Origenists for adopting Origenist errors; the Catholic Encyclopedia notes the censure applies to his Origenist doctrine and not to his person, while affirming his Trinitarian and Christological orthodoxy."
+source = "https://www.newadvent.org/cathen/04784a.htm"
+
+[[persons]]
+id = "gregory-thaumaturgus"
+namespaces = ["gregory-thaumaturgus"]
+name = "Gregory Thaumaturgus"
+names = ["Gregory Thaumaturgus", "Gregory of Neocaesarea", "St Gregory Thaumaturgus", "Saint Gregory Thaumaturgus"]
+died = "270–275 at Neocaesarea in Pontus"
+standing = "father"
+standing_basis = "The Catholic Encyclopedia ('St. Gregory of Neocaesarea', 1909) identifies St. Gregory Thaumaturgus (born at Neocaesarea in Pontus about 213; died there 270–275) as a third-century Catholic bishop of Asia Minor, disciple of Origen, and prominent early Church Father commemorated under his ancient title of saint and wonder-worker."
+basis_sources = ["https://www.newadvent.org/cathen/07015a.htm", "https://www.newadvent.org/cathen/06001a.htm"]
+confession = "Catholic"
+
+[[persons]]
+id = "hesychius-of-jerusalem"
+namespaces = ["hesychius-of-jerusalem"]
+name = "Hesychius of Jerusalem"
+names = ["Hesychius of Jerusalem", "Hesychius, Presbyter of Jerusalem"]
+died = "fifth century (433?); exact dates of birth and death unknown"
+standing = "ecclesiastical-writer"
+standing_basis = "The Catholic Encyclopedia ('Hesychius of Jerusalem', 1910) identifies Hesychius as a fifth-century presbyter and biblical exegete of Jerusalem whose authentic Greek fragments preserve orthodox patristic exegesis, while noting critical doubts regarding the authorship of the Latin commentary on Leviticus transmitted under his name in PG 93."
+basis_sources = ["https://www.newadvent.org/cathen/07303b.htm"]
+confession = "Catholic"
+notes = "The Latin Commentarius in Leviticum transmitted in PG 93 under Hesychius's name carries the attribution note documented by the Catholic Encyclopedia (sometimes assigned to a later Latin Isychius)."
+
+[[persons]]
+id = "hippolytus-of-rome"
+namespaces = ["hippolytus-of-rome"]
+name = "Hippolytus of Rome"
+names = ["Hippolytus", "Hippolytus of Rome", "St Hippolytus", "St Hippolytus of Rome", "Saint Hippolytus of Rome"]
+died = "about 236 (banished to Sardinia with Pope Pontian in 235)"
+standing = "saint"
+standing_basis = "The Catholic Encyclopedia ('St. Hippolytus of Rome', 1910) records from the Chronography of 354 and Pope Damasus's epitaph that presbyter Hippolytus was banished to Sardinia with Bishop Pontian in 235, reconciled with the Catholic Church before his death (c. 236), and is commemorated as a martyr on 13 August in the Roman Calendar."
+basis_sources = ["https://www.newadvent.org/cathen/07360c.htm"]
+confession = "Catholic"
+notes = "Antipope against Callistus and reconciled before his martyrdom. The 'Fathers of the Church' article says his theology 'makes the Word proceed from God by His Will', and that he 'taught the same division of the Son from the Father as traditional'; a study does not cite him for the procession of the Word."
+
+[[persons]]
+id = "methodius-of-olympus"
+namespaces = ["methodius-of-olympus"]
+name = "Methodius of Olympus"
+names = ["Methodius of Olympus", "Methodius", "St Methodius of Olympus", "Saint Methodius of Olympus"]
+died = "probably in 311, a martyr under Maximinus Daja"
+standing = "saint"
+standing_basis = "The Catholic Encyclopedia ('St. Methodius of Olympus', 1911), citing St. Jerome (De viris illustribus 83), identifies Methodius as Bishop of Olympus in Lycia, orthodox ecclesiastical author who combated Origenist errors on the resurrection and creation, and martyr under Maximinus Daja (probably 311)."
+basis_sources = ["https://www.newadvent.org/cathen/10243a.htm"]
+confession = "Catholic"
+
+[[persons]]
+id = "prosper-of-aquitaine"
+namespaces = ["prosper-of-aquitaine"]
+name = "Prosper of Aquitaine"
+names = ["Prosper of Aquitaine", "Tiro Prosper of Aquitaine", "St Prosper of Aquitaine", "Saint Prosper of Aquitaine"]
+died = "not stated by the cited article (Chronicle continues to 455)"
+standing = "ecclesiastical-writer"
+standing_basis = "The Catholic Encyclopedia ('Tiro Prosper of Aquitaine', 1911) identifies Tiro Prosper of Aquitaine as a fifth-century Catholic layman, correspondent and defender of St. Augustine against Semi-Pelagianism, collaborator with Pope St. Celestine and St. Leo the Great, and author of the Expositio Psalmorum (substantially an abridgment of Augustine's Enarrationes)."
+basis_sources = ["https://www.newadvent.org/cathen/12487a.htm"]
 confession = "Catholic"

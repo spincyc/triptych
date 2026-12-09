@@ -468,10 +468,14 @@ a section in words.
 ## Publication reading interface
 
 Provider publication readers and their print pages share a
-scoped reading interface. Proper-study actions are named **Full Study Guide**,
+scoped reading interface (singleton `print/` pages with no sibling documents or
+companion treatments omit the empty reader wrapper and stand directly in the
+shared reading shell). Proper-study actions are named **Full Study Guide**,
 **Synthesis** and **Homily** according to their declared output roles, and each
 leads to that output's own reader; an output without a reader (an ineligible
-leaf's) leads to its print page. **Generate PDF** remains the separate native
+leaf's) links directly to native PDF generation (`?print=1`) from catalogues
+and `/texts/`, keeping its `print/` page as the manifest source and
+new-tab/no-JS fallback. **Generate PDF** remains the separate native
 printing action, first among the page actions at the end of the reader's
 one-line toolbar, before **Copy section link**; the toolbar's composition and
 the actions' look are owned by
@@ -527,14 +531,19 @@ PDF** control, the print page's own button included, is a page action with the
 one shared look in [`site.css`](../release/public-alpha/assets/site.css)
 ([Page actions](corpus-browser-vision.md#page-actions)); since 2026-11-17
 [`native-print.css`](../src/web/browser/shared/native-print.css) keeps only
-the print page's layout and states. Catalogue tables do not carry it: since the
-maintainer's 2026-11-16 request they link each document's page
-([repository](repository.md#public-navigation-and-catalog)), superseding the
-2026-11-06 rewriting of catalogue PDF links into this action. The same holds
-for an instrument's table: Encyclicals links each source reader as `Read
-source`, and the reader carries the action (2026-11-16). The Texts record
-view and the Sources reader's complete-Bible print still request an edition's
-PDF from their own pages. Since the maintainer's 2026-11-06 request such a link
+the print page's layout and states. Catalogue tables do not carry **Generate PDF** beside a web reader: since
+2026-11-16 web-readable documents link their reader page, where **Generate PDF**
+lives in the toolbar. Since the maintainer's 2026-12-09 refinement, PDF-only
+outputs with no web reader (such as altar server guides, 1962 sanctuary
+pictorial dictionaries, quick-reference matrices, and workbooks) carry `?print=1`
+directly on their main catalogue and `/texts/` links so a plain click generates
+the PDF in place instead of landing on a stub page with only a **Generate PDF**
+button ([repository](repository.md#public-navigation-and-catalog)). The same
+distinction holds for an instrument's table: Encyclicals links each source
+reader as `Read source` (carrying **Generate PDF** on the reader page), while
+the Texts listing links PDF-only publications directly as **Generate PDF** and
+the Sources reader's complete-Bible print requests the PDF directly from its
+page. Since the maintainer's 2026-11-06 request such a link
 does not leave the page. On a plain click
 [`native-print.js`](../src/web/browser/shared/native-print.js) reads the
 edition's selection from its print page and generates the PDF in place, under

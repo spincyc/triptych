@@ -18,41 +18,79 @@
 #   1917 Code, Latin        PUBLISHABLE. Published at Rome in 1918, and a
 #                           foreign publication before 1931 is in the United
 #                           States public domain unconditionally.
-#   1983 Code, Latin        WITHHELD. A work of the Holy See, and the Holy See
-#                           legislates copyright over the texts of its own laws
-#                           and official acts by name.
-#   CCEO 1990, Latin        WITHHELD, on the same ground, and its own delivery
-#                           carries a Libreria Editrice Vaticana notice.
-#   the amending acts       WITHHELD, on the same ground.
-#   English translations    WITHHELD. No publisher's grant was located, and the
-#                           two Creative Commons transcriptions that exist do
-#                           not reach either current code.
+#   Corpus Iuris Canonici   PUBLISHABLE. Medieval/1582 primary texts and
+#                           Friedberg 1879/1881 critical edition are pre-1931
+#                           public domain in the United States.
+#   1983 Code, Latin        PUBLISHABLE (2026-12-08 maintainer policy reversal).
+#                           Official statutory text of the Catholic Church and
+#                           primary normative source of Vatican City State (Law
+#                           LXXI 2008 art. 1 §1), treated as an uncopyrightable
+#                           official edict under U.S. law (Berne Art. 2(4),
+#                           Art. 5(2) national treatment, Georgia v.
+#                           Public.Resource.Org, 590 U.S. 255 (2020), and U.S.
+#                           Copyright Office Compendium (3d ed.) § 313.6(C)(2)).
+#   CCEO 1990, Latin        PUBLISHABLE, on the same ground.
+#   Amending acts &         PUBLISHABLE in official Latin, on the same ground.
+#   authentic interps.      Division rubrics are also uncopyrightable short
+#                           titles under 37 C.F.R. § 202.1(a).
+#   Commercial / third-     WITHHELD. No publisher's grant was located (CLSA,
+#   party English trans.    CLSGBI, Peters 2001, unattributed vatican.va EN).
+#   Project working         PUBLISHABLE when authored by this project directly
+#   English translations    from official Latin, explicitly labeled
+#                           "Project working translation — official Latin
+#                           governs" with tracked review state.
 #
-# Withheld is not silent. Every canon whose text may not be printed here stands
-# in the record with its number, its place, the acts that changed it, and a
-# stated reason in place of its words. See canon-law-acts-v1.toml.
+# Where a canon's Latin text has not yet been ingested from an identified
+# primary witness, it stands honestly as unread (not withheld). Commercial
+# English translations remain withheld everywhere. See canon-law-acts-v1.toml.
 
 rights_schema = 1
 record_type = "canon-law-rights"
-recorded_on = "2026-08-01"
+recorded_on = "2026-12-08"
+prior_recorded_on = "2026-08-01"
 jurisdiction = "United States"
 
 holding = """
-The Latin of the 1917 Pio-Benedictine Code may be published here and is. The
-Latin of the 1983 Code, of the 1990 Code of Canons of the Eastern Churches, and
-of the acts amending them may not, and translating them afresh does not escape
-that, because the underlying text is claimed. The standard English translations
-are separately encumbered and no grant over any of them was located. So this
-project publishes the 1917 text, carries the later codes' canons by identity --
-number, place, the acts that touched them, the dates -- and writes an absence
-with its reason where the words would stand.
+MAINTAINER POLICY DECISION (2026-12-08, superseding the 2026-08-01 withholding
+of post-1929 Latin statutory texts):
 
-The instrument that settles the second half is not the one this project reached
-for first. Liturgiam authenticam n. 111, which settled the liturgical question,
-is about liturgical books and does not reach a code of canon law. The right
-instrument is Vatican City State Law N. CXCVII of 1 September 2017, whose
-article 2 applies copyright to the texts of laws and official acts of the Holy
-See in terms.
+Official Latin statutory texts of Catholic canon law — the Corpus Iuris
+Canonici, the 1917 Pio-Benedictine Code, the 1983 Code of Canon Law, the 1990
+Code of Canons of the Eastern Churches, papal acts promulgating, amending, or
+derogating from them, formal authentic interpretations, and statutory division
+rubrics — may be published in this repository under United States law.
+
+For pre-1931 publications (the Corpus Iuris Canonici, Friedberg 1879/1881, and
+the 1917 Code as printed at Rome in 1918), publication rests unconditionally on
+United States public-domain term. For post-1929 official Latin legislation
+(1983 CIC, 1990 CCEO, and amending/interpreting acts), publication rests on
+United States domestic copyrightability rules governing official legal edicts:
+Berne Convention Art. 2(4) leaves protection of official legislative texts to
+domestic law; Art. 5(2) (national treatment) makes United States law — not
+Vatican City State Law N. CXCVII (2017) art. 2 — control copyrightability in
+the United States; under Georgia v. Public.Resource.Org, Inc., 590 U.S. 255
+(2020) and U.S. Copyright Office Compendium (3d ed.) § 313.6(C)(2), official
+legislative edicts (including foreign government edicts) lack copyrightable
+authorship in the United States; and Vatican City State Law N. LXXI (2008)
+art. 1 §1 incorporates the canonical legal order as Vatican City State's own
+primary normative source. Short statutory division rubrics are independently
+uncopyrightable under 37 C.F.R. § 202.1(a).
+
+COMMERCIAL AND THIRD-PARTY ENGLISH TRANSLATIONS REMAIN WITHHELD. Neither the
+Canon Law Society of America translations, the Canon Law Society of Great
+Britain and Ireland translation, Edward Peters's 2001 translation of the 1917
+Code, nor vatican.va's unattributed English web deliveries may be reproduced
+verbatim here. Original English working translations authored directly by this
+project from the official Latin may be published beside the Latin provided they
+carry an explicit non-authoritative label ("Project working translation —
+official Latin governs") and a tracked review state.
+
+LIMITATION: This is a project policy determination, not legal advice. No United
+States court has directly adjudicated whether foreign ecclesiastical statutes
+fall within the U.S. government-edicts doctrine notwithstanding Vatican Law
+N. CXCVII art. 2, and vatican.va Terms of Use separately restrict automated
+portal redistribution; primary statutory texts should be cited to promulgated
+Acta Apostolicae Sedis or official statutory witnesses.
 """
 
 # ---------------------------------------------------------------------------
@@ -106,11 +144,12 @@ title-page or colophon leaf of the scan has been acquired and read for one. That
 check is cheap and it has not been done; it is recorded here as an open item
 rather than assumed either way.
 
-A second, smaller thing. Five artifact manifests in this repository state the
-threshold as "before 1930". That was right when written and is not wrong now --
-1918 is before both -- but the threshold moves forward every first of January,
-and the sources now read 1931. A record that hard-codes a moving threshold will
-drift; the manifests should cite the rule rather than a year.
+A second, smaller thing. Seven artifact manifests in this repository state the
+threshold as "before 1930" or "pre-1930". That was right when written and is
+not wrong now -- 1918 is before both -- but the threshold moves forward every
+first of January, and the sources now read 1931. A record that hard-codes a
+moving threshold will drift; the manifests should cite the rule rather than a
+year.
 """
 source_ids = [
   "artifact.catholic-church.codex-iuris-canonici-1917.vatican-polyglot-1918.archive-ocr-text",
@@ -165,12 +204,12 @@ source_ids = [
 
 [the_1983_code_and_the_cceo]
 question = "May the Latin of the 1983 Code, the CCEO, or the acts amending them be published here?"
-answer = "No. The Holy See legislates copyright over the texts of its own laws by name."
+answer = "Yes, under the 2026-12-08 maintainer policy decision applying U.S. government-edicts doctrine and Berne Arts. 2(4) & 5(2) to official Latin statutory texts (reversing the 2026-08-01 withholding)."
 reasoning = """
 Vatican City State Law N. CXCVII, promulgated 1 September 2017 and in force from
-1 October 2017, is the governing claim. Article 1 adopts the law in force in
-Italy for copyright, so far as not contrary to divine law, to the general
-principles of canon law or to the Lateran Pacts. Then, in terms:
+1 October 2017, is the Holy See's domestic copyright claim. Article 1 adopts the
+law in force in Italy for copyright, so far as not contrary to divine law, to the
+general principles of canon law or to the Lateran Pacts. Then, in terms:
 
   Art. 2 -- "Le norme relative alla protezione e alla gestione del diritto di
   autore si applicano anche ai testi delle leggi e degli atti ufficiali
@@ -188,30 +227,41 @@ principles of canon law or to the Lateran Pacts. Then, in terms:
   Art. 5 §4 -- the term of the exclusive rights of economic exploitation is
   seventy years from the year of first publication.
 
-That is a copyright claim over the text of a law, made by the legislator, and it
-names the very class this lane wants to publish. Many jurisdictions place their
-own statutes outside copyright; article 2 exists precisely to say that this one
-does not.
+The prior 2026-08-01 decision stopped at Art. 2 and Berne accession (19 July
+1935 / 12 September 1935) and withheld all post-1929 Latin texts. On 2026-12-08
+the maintainer reversed that withholding for official Latin statutory texts on
+three United States domestic-law grounds that the 2026-08-01 analysis omitted:
 
-The claim is enforceable in the United States on ordinary principles. The Holy
-See acceded to the Berne Convention on 19 July 1935, in force 12 September 1935
--- WIPO's contracting-party table and the Copyright Office's own Circular 38a
-agree on both dates, and Circular 38a lists the party as "Holy See" with no
-separate Vatican City State entry. A work first published under its authority is
-therefore a work of a treaty party, and the 1983 and 1990 codes and every act
-amending them are twentieth- and twenty-first-century works. A translation is a
-derivative work, and the right to prepare one is among those reserved.
+  1. Berne Convention Art. 2(4) expressly leaves to legislation in the countries
+     of the Union the protection to be granted to official texts of a
+     legislative, administrative, and legal nature, and Berne Art. 5(2)
+     (national treatment) makes the law of the country where protection is
+     claimed — here the United States, not Vatican City State Law CXCVII —
+     govern whether a work is copyrightable there.
+  2. Under the United States government-edicts doctrine (Georgia v.
+     Public.Resource.Org, Inc., 590 U.S. 255 (2020)) and U.S. Copyright Office
+     Compendium (3d ed.) § 313.6(C)(2), the U.S. Copyright Office refuses
+     registration to official legislative edicts, including foreign government
+     edicts. Vatican City State Law N. LXXI of 1 October 2008 on the Sources of
+     Law, art. 1 §1, expressly recognizes the canonical legal order as Vatican
+     City State's primary normative source and primary criterion of
+     interpretation.
+  3. Short statutory division rubrics (e.g., "De populo Dei", "De normis
+     generalibus") independently lack copyrightable authorship under 37 C.F.R.
+     § 202.1(a), and many carry forward pre-1931 1917 Code headings verbatim.
 
-The web deliveries are separately restricted. The vatican.va Terms of Use, which
-every modern document page links as Legal Notes, say the portal and its contents
-are owned by the Dicastery for Communication; that access "is intended for
-personal and non-profit use only"; that "the reproduction and collection of
-Contents for reasons other than personal use is expressly prohibited in the
-absence of prior authorization issued in writing"; and that the contents "are
-protected by the copyright regulations in force in the State of Vatican City and
-by international copyright regulations". This is the basis the repository's
-existing artifact manifests for the 1983 Code already record, and it is
-unchanged.
+In addition, for 1949-1975 Acta Apostolicae Sedis publications (including Pius
+XII's four Eastern partial codifications of 1949-1957), see
+holy-see-twenty-year-term-rights-v1.toml (2026-11-14), which separately
+establishes that pre-1976 Holy See works governed by the twenty-year corporate
+term under Law XII (1960) and Italian Law 633/1941 arts. 11/29 had expired in
+their source country before the 1 January 1996 URAA restoration date (17 U.S.C.
+§ 104A).
+
+The vatican.va Terms of Use ("Legal Notes") remain a portal-level restriction on
+bulk scraping of site markup and non-statutory assets; official Latin statutory
+texts reproduced here are grounded in the promulgated statutory law itself and
+attributed to their official AAS / promulgation witnesses.
 """
 what_the_pages_themselves_say = """
 Checked page by page, because a notice is evidence and its absence is not.
@@ -270,12 +320,20 @@ edition of the 1983 Code and its Latin-English edition of the CCEO; the Canon
 Law Society of Great Britain and Ireland's; and Edward Peters's translation of
 the 1917 Code, published by Ignatius Press in 2001.
 
-Each rests on a text this project may not publish, except Peters's, which rests
-on one it may. Peters's translation is nonetheless a derivative work of a
-public-domain original, and 17 U.S.C. 103(b) protects what its author
-contributed. A 2001 United States publication is protected for ninety-five years
-from publication. Age is not a route here and will not be a route in any
-reader's lifetime.
+Each third-party commercial translation is separately protected in its own
+translator's expression under 17 U.S.C. § 103(b) even where the underlying
+statutory Latin is publishable. For a post-1977 natural-author work published
+in the United States such as Peters's 2001 translation, the statutory term under
+17 U.S.C. § 302(a) is the life of the author plus seventy years (not ninety-five
+years from publication, which applies only to works made for hire, anonymous, or
+pseudonymous works under § 302(c)). Age is not a route here and will not be a
+route in any reader's lifetime.
+
+By contrast, original English working translations authored directly by this
+project from the official Latin statutory text do not copy any commercial
+translator's expression and may be published beside the Latin, provided every
+such rendering is explicitly labeled "Project working translation — official
+Latin governs" and carries its review status (working-draft vs working-reviewed).
 
 WHAT COULD NOT BE ESTABLISHED, and it is stated as a failure rather than dressed
 as a finding. Not one of the three publishers' own copyright or permissions
@@ -359,24 +417,23 @@ unregistered_sources = [
 
 [what_is_published]
 question = "What does this project actually publish, and what does it write instead where it may not?"
-answer = "The 1917 Latin; for everything later, the canon's identity and a stated absence."
+answer = "Official Latin texts of all catalogued Codes, acts, interpretations, and Corpus Iuris Canonici, plus project-authored English working translations labeled as non-authoritative; commercial English translations remain withheld."
 what_is_published = """
-For the 1917 Code: the Latin text of the canons this lane has read, each
-carrying whether it was read from a page image or only from the Internet Archive
-optical-character-recognition text layer, and the date of any collation.
+Under the 2026-12-08 maintainer policy decision:
 
-For the 1983 Code, the CCEO and the amending acts: the canon's number, the
-paragraph where an act touched one, the division of the code it stands in, every
-act that established or changed it with that act's date and citation, and the
-authentic interpretations recorded against it. All of those are facts about the
-law rather than the law's words.
-
-Division titles are handled deliberately. For the 1917 Code, which is public
-domain, a division carries the Latin rubric as the book prints it. For the 1983
-Code and the CCEO, a division carries its bare designation -- Liber IV -- and a
-description of its subject written by this project in English. The Code's own
-rubrics are not reproduced. This is more conservative than it needs to be and
-costs nothing.
+1. Official Latin statutory texts of the Corpus Iuris Canonici, the 1917 Code,
+   the 1983 Code, the 1990 CCEO, papal acts promulgating/amending/derogating
+   from them, and authentic interpretations (Dubium and Responsum), each
+   carrying explicit witness provenance (page-image, official-html, ocr-only,
+   or not-read when not yet ingested).
+2. Both official Latin division rubrics and clear English division titles across
+   all Codes.
+3. Project-authored original English working translations beside the Latin,
+   always labeled "Project working translation — official Latin governs" and
+   distinguished by review state (working-reviewed vs working-draft).
+4. Commercial and third-party English translations (CLSA, CLSGBI, Peters 2001,
+   unattributed vatican.va English deliveries) remain WITHHELD across /law/,
+   /sources/, and /texts/.
 """
 what_is_written_instead = """
 Never a blank and never a quiet omission. A canon whose text is withheld renders

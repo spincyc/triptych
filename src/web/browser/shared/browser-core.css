@@ -630,8 +630,7 @@ body:not(:has(> .site-header)) .skip-link:focus { left: 0; }
  * part — one panel at 1.4rem and its twin at 1.5rem.
  *
  * TWO NAMES FOR ONE COMPONENT ARE WRITTEN AS ONE SELECTOR LIST. The two pages
- * call the same card `.change` and `.stop`, and the same block heading
- * `.detail-section-title` and `.block-title`. Renaming a class is a change to
+ * call the same card `.change` and `.stop`. Renaming a class is a change to
  * the markup, which this refactor does not make; the honest thing a stylesheet
  * can do is state the rule once and name both. The rename is the right next
  * step and belongs in a commit that moves the HTML and the JavaScript with it.
@@ -674,8 +673,7 @@ body:not(:has(> .site-header)) .skip-link:focus { left: 0; }
 }
 
 /* A heading over one block inside a panel. */
-.detail-section-title,
-.block-title {
+.detail-section-title {
   margin: 0 0 0.6rem;
   padding-bottom: 0.25rem;
   border-bottom: 1px solid var(--section-line);
@@ -750,8 +748,7 @@ body:not(:has(> .site-header)) .skip-link:focus { left: 0; }
   border-radius: var(--radius, 0.2rem);
 }
 
-.change-head,
-.stop-head {
+.change-head {
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
@@ -761,9 +758,7 @@ body:not(:has(> .site-header)) .skip-link:focus { left: 0; }
   font-size: 1.02rem;
 }
 
-.change-kinds,
-.stop-kinds,
-.touched-kinds {
+.change-kinds {
   font-family: var(--sans);
   font-size: 0.75rem;
   font-weight: 600;
@@ -904,7 +899,9 @@ body:not(:has(> .site-header)) .skip-link:focus { left: 0; }
   border-top: 1px solid var(--section-line);
   max-width: var(--measure);
   color: var(--ink-faint);
+  font-family: var(--sans);
   font-size: 0.85rem;
+  line-height: 1.55;
 }
 
 .page-footer p { margin: 0 0 0.6rem; }
@@ -914,6 +911,37 @@ body:not(:has(> .site-header)) .skip-link:focus { left: 0; }
 .page-footer code {
   font-family: var(--mono);
   font-size: 0.95em;
+}
+
+.page-footer-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 0.65rem;
+  margin-top: 0.75rem;
+  font-family: var(--sans);
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.page-footer-nav:first-child { margin-top: 0; }
+
+.page-footer-nav a {
+  color: var(--section-ink);
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, currentColor 35%, transparent);
+  text-underline-offset: 0.16em;
+}
+
+.page-footer-nav a:hover { text-decoration-color: currentColor; }
+
+@media (max-width: 47.5rem), (pointer: coarse) {
+  .page-footer a,
+  .page-footer-nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: var(--control-min, 2.75rem);
+  }
 }
 
 @media (max-width: 34rem) {
@@ -1024,7 +1052,7 @@ body:not(:has(> .site-header)) .skip-link:focus { left: 0; }
   .browser-print-enabled .back,
   .browser-print-enabled .rail,
   .browser-print-enabled .reading-foot,
-  .browser-print-enabled .reading-progress { display: none !important; }
+  .browser-print-enabled .page-footer-nav { display: none !important; }
   .browser-print-enabled .downloads { display: none !important; }
   .browser-print-enabled.sources-page #finder { display: none !important; }
 

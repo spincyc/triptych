@@ -294,13 +294,17 @@ marks (Commentary's is now ✦ and History's ❦, formerly § and →), and the
 instrument wears its section's colour throughout: History's map and panels
 take the section's green instead of the brown `history.css` once forced on
 them. A print page (`print/…`) wears the section colour and breadcrumb of the
-web edition or source reader it prints; one with no shelf of its own (a
-Bible's) carries no breadcrumb. The source readers an instrument lists are readers
-too: a papal document (`papal-documents/`) wears white with the breadcrumb
-Library › Papal Encyclicals, and a reading-plan volume (`reading-plans/`)
-wears gold with Library › The Story of Salvation, at the reading measure,
-instead of standing as unbranded full-width utility pages
-(`tools/public-alpha`, `SOURCE_READER_SHELVES`). Since 2026-12-01 the two
+web edition or source surface it prints: a papal document (`papal-documents/`)
+wears white with Library › Papal Encyclicals, a reading-plan volume
+(`reading-plans/`) wears gold with Library › The Story of Salvation, and a
+Bible print page (`print/bibles/`) wears white with Library › The Source Library
+(`tools/public-alpha`, `SOURCE_READER_SHELVES`). Since 2026-12-09 every
+reachable interior surface — library shelves, built docs, source readers,
+sanctuary picture dictionaries, liturgical calendars (`page-catalog`), and
+non-liturgy browser instruments — uses the shared `<nav class="breadcrumb">`
+structure, shared `--shell-max` alignment across `.site-header`, `#main-content`,
+and `.site-footer`, single-`banner`/`contentinfo` landmark semantics, and the
+uniform sibling-reader footer navigation in `browser-core.css`. Since 2026-12-01 the two
 interactive sanctuary picture dictionaries (`library/sanctuary-picture-dictionary.html`
 and `library/postconciliar-sanctuary-picture-dictionary.html`) likewise wear
 `page-catalog`, `section-toned section-red`, `aria-current="page"` on Home,
@@ -399,8 +403,10 @@ sentence-case column labels in the interface face tinted by the section ink,
 tabular numerals, and a faint section-tinted row under a hovering pointer.
 Catalogue tables add the work title in the reading face, quieter descriptive
 columns, a muted `Planned` or dash state set apart in words and tone, middle
-dots between a cell's links, and a small `print edition` mark on a link to a
-document without a web reader. The sticky head and the narrow-screen reflow
+dots between a cell's links, and a small `PDF` mark on a PDF-only descriptive
+link (or `Generate PDF` for a bare format label) whose `?print=1` target
+triggers in-place native PDF generation directly instead of opening a stub page
+(2026-12-09). The sticky head and the narrow-screen reflow
 described under the Catalogue archetype are unchanged in behaviour; a reflowed
 row is one entry with a single rule beneath it, and a cell's several links
 stack one per line instead of wrapping around their separators. Reader document tables use the
@@ -413,7 +419,7 @@ History, Law, Sources and Publications set no table, and the protected Liturgy
 sets none. The sticky catalogue head is transparent until it is stuck, where
 the browser can tell (a scroll-state container query), so it draws no band
 across a page's corner wash. Above the reflow width a cell of links is at
-least wide enough for its usual names (`Full Study Guide`, `Print edition`) to
+least wide enough for its usual names (`Full Study Guide`, `Generate PDF`) to
 stand on one line, so the automatic layout no longer squeezes a provider column
 until such a name breaks in two; a long title still wraps. Since 2026-12-01
 Seasonal Handbooks tables (`catalogue-table-handbooks`), whose provider cells
@@ -466,8 +472,10 @@ group, not a tile wall:
 3. honest count named by object type;
 4. grouped work rows with product title, collection, explicit provider,
    Independent treatment labels, browser/PDF availability, and material state —
-   where a row links a document, it links the document's page, and that page
-   carries the PDF action ([repository](repository.md#public-navigation-and-catalog));
+   where a row links a web-readable document, it links the document's reader
+   page (which carries the PDF action); where an output is PDF-only with no web
+   reader, the main link directly invokes native PDF generation (`?print=1`)
+   in place ([repository](repository.md#public-navigation-and-catalog));
 5. useful zero state that repeats the active constraint and offers a concrete
    recovery action.
 

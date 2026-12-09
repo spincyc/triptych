@@ -52,6 +52,13 @@
       "family": "Insular service-book witnesses",
       "scope": "The Mass and pastoral-rite codex within RIA D.ii.3, distinct from its bound Gospel extracts.",
       "coverage_note": "The later corrections and inserted leaves are known but not dated or collated here as a separate revision state."
+    },
+    {
+      "id": "early-western-insular-controls",
+      "label": "Insular Roman-type medieval missal controls (Drummond, Corpus, Rosslyn)",
+      "family": "Insular service-book witnesses",
+      "scope": "Eleventh- to fourteenth-century Irish and Scottish Roman-type missals preserved as explicit comparative controls separate from the archaic Stowe Missal (RIA D.ii.3).",
+      "coverage_note": "These codices attest medieval Roman-use reception in Ireland and Scotland with local saints and archaic features; they are NOT linear descendants of a single Celtic rite and must not be merged into Stowe."
     }
   ],
   "sources": [
@@ -244,6 +251,156 @@
       "checked_on": "2026-10-21",
       "status": "inspected",
       "limitations": "Three folio images only. The hand change and signature are direct observations; which leaves Máel Caích inserted or rewrote, and when, is not determined from these images."
+    },
+    {
+      "id": "early-western-round2-westwell-2024",
+      "title": "Arthur Westwell, The Carolingian Sacramentaries of Saint-Amand (2024), chapter 1",
+      "url": "https://epub.uni-regensburg.de/59552/1/10.1515_9781501517563-1.pdf",
+      "kind": "scholarship",
+      "inspection": "Open-access scholarly PDF previously verified in western-eucharistic-books-timeline-v1.toml (early-westwell2024-ch1) and ravenna-fragments.json: documents Cambrai BM 164 (Bishop Hildoard's 811–812 colophon), the Lyon prototype Vatican Reg. lat. 337 (c. 835–838), Vatican Ottob. lat. 313, and the Frankish reception and supplementation of the Hadrianum.",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Modern scholarly synthesis; emphasizes manuscript complexity beyond simplified single-author Supplement models."
+    },
+    {
+      "id": "early-western-round2-wilson-1894",
+      "title": "H. A. Wilson (ed.), The Gelasian Sacramentary: Liber Sacramentorum Romanae Ecclesiae (Oxford, 1894)",
+      "url": "https://archive.org/download/gelasiansacrame00wilsgoog/gelasiansacrame00wilsgoog.pdf",
+      "kind": "critical-edition",
+      "inspection": "Critical edition registered in western-eucharistic-books-timeline-v1.toml (early-wilson1894-comparison): edits Vatican Reg. lat. 316 in its three-book structure (Book I Temporal, Book II Sanctoral + Advent, Book III Sunday/votive Masses) and compares it with eighth-century Frankish Gelasian witnesses (Rheinau 30, St Gall 348).",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Nineteenth-century critical edition; used for structural comparison alongside current palaeographic catalogues, not as an ancient date."
+    },
+    {
+      "id": "early-western-round2-wilson-1915",
+      "title": "H. A. Wilson (ed.), The Gregorian Sacramentary under Charles the Great (Henry Bradshaw Society 49, London, 1915)",
+      "url": "https://archive.org/download/gregoriansacrame00cath/gregoriansacrame00cath.pdf",
+      "kind": "critical-edition",
+      "inspection": "Critical edition registered in western-eucharistic-books-timeline-v1.toml (early-wilson1915-hucusque): prints the unsupplemented Hadrianum (from Cambrai 164, f. 203r Hildoard colophon) together with the Supplement and Hucusque preface (p. 145, from Vatican Ottob. lat. 313 ff. 103–104 and Reg. lat. 337).",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Wilson's older attribution of the Supplement to Alcuin is superseded by Deshusses's attribution to Benedict of Aniane (c. 810–815) and Westwell's collaborative transmission analysis."
+    },
+    {
+      "id": "early-western-round2-elmss-119",
+      "title": "Earlier Latin Manuscripts, CLA 1.106, Vatican Reg. lat. 317 (Missale Gothicum)",
+      "url": "https://elmss.universityofgalway.ie/catalogue/119",
+      "kind": "institutional-catalogue",
+      "inspection": "Verified ELMSS 119 record already catalogued in latin-early.json and western-eucharistic-books-timeline-v1.toml (western:missale-gothicum-reg317): Vatican BAV Reg. lat. 317, Missale Gothicum (Gallican sacramentary from Burgundy / Luxeuil region), dated VII ex–VIII in (676–725).",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Catalogue description only; direct manuscript images not collated in this pass."
+    },
+    {
+      "id": "early-western-round2-bav-reg-lat-317",
+      "title": "Biblioteca Apostolica Vaticana Spotlight, Reg. lat. 317 (Missale Gothicum)",
+      "url": "https://spotlight.vatlib.it/it/latin-paleography/catalog/Reg_lat_317",
+      "kind": "institutional-catalogue",
+      "inspection": "Verified Vatican Library catalogue record registered in western-eucharistic-books-timeline-v1.toml (gothicum-vatican) identifying BAV Reg. lat. 317 as the Burgundian/Autun-region Missale Gothicum containing mixed Gallican and Roman Mass formularies with opening loss.",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Institutional catalogue entry; not a full-folio transcription."
+    },
+    {
+      "id": "early-western-round2-elmss-115",
+      "title": "Earlier Latin Manuscripts, CLA 1.103, Vatican Reg. lat. 257 (Missale Francorum)",
+      "url": "https://elmss.universityofgalway.ie/catalogue/115",
+      "kind": "institutional-catalogue",
+      "inspection": "Verified ELMSS 115 record already catalogued in latin-early.json and western-eucharistic-books-timeline-v1.toml (western:missale-francorum-reg257): Vatican BAV Reg. lat. 257, Missale Francorum, dated VIII¹ (701–750), written in France with Gallican-Roman Mass formularies and ordination rites.",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Catalogue description only; exact scriptorium (Corbie/Saint-Denis/Poitiers) remains debated in scholarship."
+    },
+    {
+      "id": "early-western-round2-bav-reg-lat-257",
+      "title": "Biblioteca Apostolica Vaticana, DigiVatLib, Reg. lat. 257 (Missale Francorum)",
+      "url": "https://digi.vatlib.it/view/MSS_Reg.lat.257/0283",
+      "kind": "institutional-catalogue",
+      "inspection": "Verified DigiVatLib record registered in western-eucharistic-books-timeline-v1.toml (francorum-vatican) for Vatican Reg. lat. 257.",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Holding catalogue link; individual folios not collated here."
+    },
+    {
+      "id": "early-western-round2-elmss-1569",
+      "title": "Earlier Latin Manuscripts, CLA 8.1102, Karlsruhe BLB Cod. Aug. perg. 253 (Mone Masses palimpsest main layer)",
+      "url": "https://elmss.universityofgalway.ie/catalogue/1569",
+      "kind": "institutional-catalogue",
+      "inspection": "Verified ELMSS 1569 record already catalogued in latin-early.json and western-eucharistic-books-timeline-v1.toml (western:latin-early-elmss-1569): Karlsruhe, Badische Landesbibliothek, Aug. 253 (ff. 12, 15, 26, 28, ... 144, palimpsest lower script), CLA 8.1102, dated VII (601–700), archaic Gallican Mass cycle (the Mone Masses) overwritten in the 8th century with Jerome on Matthew.",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Palimpsest catalogue description; undertext images not directly read."
+    },
+    {
+      "id": "early-western-round2-elmss-1570",
+      "title": "Earlier Latin Manuscripts, CLA 8.1103, Karlsruhe BLB Cod. Aug. perg. 253 (second Gallican palimpsest layer)",
+      "url": "https://elmss.universityofgalway.ie/catalogue/1570",
+      "kind": "institutional-catalogue",
+      "inspection": "Verified ELMSS 1570 record already catalogued in latin-early.json and western-eucharistic-books-timeline-v1.toml (western:latin-early-elmss-1570): Karlsruhe BLB Aug. 253 (ff. 13, 14, 18–25, 96, palimpsest lower script), CLA 8.1103, dated VII²–VIII¹ (651–750).",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Palimpsest catalogue description; distinct from CLA 8.1102 layer within the same reused Reichenau codex."
+    },
+    {
+      "id": "early-western-round2-elmss-1290",
+      "title": "Earlier Latin Manuscripts, ELMSS 1290, Zürich Zentralbibliothek Rh. 30 (Rheinau Gelasian Sacramentary)",
+      "url": "https://elmss.universityofgalway.ie/catalogue/1290",
+      "kind": "institutional-catalogue",
+      "inspection": "Verified ELMSS 1290 record already inspected in western-eucharistic-books-timeline-v1.toml (western:gelasian-rheinau30): Zürich ZB Rh. 30, VIII–IX (780–820), written in Switzerland probably under Rhaetian influence.",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Catalogue description only; Fintan provenance legend is explicitly called doubtful by ELMSS."
+    },
+    {
+      "id": "early-western-round2-usuarium-1531",
+      "title": "USUARIUM 1531, Vatican BAV Reg. lat. 337 (Supplemented Gregorian Sacramentary)",
+      "url": "https://usuarium.elte.hu/book/1531/view",
+      "kind": "institutional-catalogue",
+      "inspection": "Verified USUARIUM 1531 record (cross-referenced with western:gregorian-reg-lat337 and Westwell 2024): Vatican Reg. lat. 337, Lyon prototype of the Supplemented Gregorian (c. 835–838; USUARIUM envelope 800–850), carrying supplement capitula from f. 140r without the Hucusque preface.",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Catalogue and scholarly metadata; exact modern BAV folio collation remains open. Data attribution: Eötvös Loránd University, USUARIUM, 2015–."
+    },
+    {
+      "id": "early-western-round2-usuarium-6548",
+      "title": "USUARIUM 6548, Vatican BAV Ottob. lat. 313 (Supplemented Gregorian Sacramentary with Hucusque preface)",
+      "url": "https://usuarium.elte.hu/book/6548/view",
+      "kind": "institutional-catalogue",
+      "inspection": "Verified USUARIUM 6548 record (cross-referenced with western:gregorian-ottob-lat313, Wilson 1915, and Westwell 2024): Vatican Ottob. lat. 313, Paris origin, dated 830–870, carrying the Hadrianum plus full Supplement introduced by the Hucusque preface on ff. 103–104.",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Catalogue and critical-edition attestation; direct BAV folio images not inspected here. Data attribution: Eötvös Loránd University, USUARIUM, 2015–."
+    },
+    {
+      "id": "early-western-round2-forbes-1882",
+      "title": "G. H. Forbes (ed.), Missale Drummondiense (Burntisland, 1882; Morgan Library MS M.627)",
+      "url": "https://archive.org/details/missaledrummond00unkngoog",
+      "kind": "critical-edition",
+      "inspection": "Verified edition record registered in western-eucharistic-books-timeline-v1.toml (western:latin-early-drummond): Irish missal of Roman type (Morgan MS M.627), dated late 11th or early 12th century (Morgan record; Warren 1879: 11th century).",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "1882 edition scan lacks title leaf in IA item and Morgan webpage returned HTTP 403 in prior pass; treated strictly as an Insular Roman-type control witness."
+    },
+    {
+      "id": "early-western-round2-warren-1879",
+      "title": "F. E. Warren (ed.), The Manuscript Irish Missal belonging to the President and Fellows of Corpus Christi College, Oxford (London, 1879)",
+      "url": "https://archive.org/details/manuscriptirishm00cath",
+      "kind": "critical-edition",
+      "inspection": "Verified edition record registered in western-eucharistic-books-timeline-v1.toml (western:latin-early-corpus282): Oxford Corpus Christi College MS 282, written in Irish minuscule c. 1120–1130 (college catalogue; Warren 1879: 12th century), Roman-type missal with Irish saints and local features.",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Nineteenth-century edition and college manuscript list; exact Irish provenance remains debated."
+    },
+    {
+      "id": "early-western-round2-lawlor-1899",
+      "title": "H. J. Lawlor (ed.), The Rosslyn Missal: an Irish manuscript in the Advocates' Library, Edinburgh (HBS 15, London, 1899)",
+      "url": "https://archive.org/details/rosslynmissaliri00lawlrich",
+      "kind": "critical-edition",
+      "inspection": "Verified edition record registered in western-eucharistic-books-timeline-v1.toml (western:latin-early-rosslyn): Edinburgh, National Library of Scotland, Adv. MS 18.5.19, Irish Roman-type missal of pre-Sarum English type with archaic local features; copying date disputed between 13th and 14th centuries (Warren 1879: 14th century; NLS webpage blocked by Cloudflare challenge).",
+      "checked_on": "2026-12-08",
+      "status": "lead",
+      "limitations": "NLS catalogue blocked by Cloudflare challenge and palaeographic vs. decorative datings disagree; retained as provisional lead."
     }
   ],
   "stages": [
@@ -387,9 +544,9 @@
       "id": "early-western-round2-cambrai",
       "tradition_id": "early-western-gregorian",
       "label": "Cambrai Hadrianum sacramentary copy",
-      "date_label": "early ninth century; precise copying date disputed",
-      "start_year": null,
-      "end_year": null,
+      "date_label": "811–813 (Bishop Hildoard's f. 203r colophon, 21st episcopal year: 811–812 or 812–813 depending on 790/791 accession reckoning)",
+      "start_year": 811,
+      "end_year": 813,
       "date_kind": "attestation",
       "status": "documented",
       "scope": "Cambrai MS 164 (159), an extant Hadrianum-family sacramentary, with copy date deliberately unpositioned pending resolution of catalogue disagreement.",
@@ -402,16 +559,26 @@
         "western:gregorian-hadrianum-cambrai164"
       ],
       "witness_label": "Cambrai Bibliothèque municipale MS 164 (159)",
-      "summary": "USUARIUM identifies the codex and lists Ordinary, Canon and Mass-prayer material. Its 812–813 copy assertion is different from its proposed 790–800 Aachen master-copy date; the wider inventory records competing datings.",
+      "summary": "Cambrai BM MS 164 (159) is the earliest surviving unadulterated copy of the papal Hadrianum sent by Pope Hadrian I to Charlemagne (784–791). Folio 203r carries an explicit colophon stating that Bishop Hildoard of Cambrai had the codex made in the 21st year of his episcopacy, dating the extant copy to 811–812 (or 812–813 by alternative accession calculation), cleanly distinct from both the Roman dispatch and the Aachen master copy.",
       "text_coverage": "partial",
       "evidence": [
         {
           "source_id": "early-western-round2-cambrai-catalogue",
           "locus": "Shelfmark; Remark; Contents pp. 53–61",
           "claim": "Identifies the actual Cambrai codex and explicitly separates its reported 812–813 copying from the proposed earlier exemplar."
+        },
+        {
+          "source_id": "early-western-round2-westwell-2024",
+          "locus": "Westwell 2024, ch. 1",
+          "claim": "Confirms Hildoard's f. 203r colophon (anno XXI episcopatus) dating Cambrai 164 to 811–812 as an unadulterated witness of the Hadrianum."
+        },
+        {
+          "source_id": "early-western-round2-wilson-1915",
+          "locus": "Introduction (MS C = Cambrai 164)",
+          "claim": "Uses Cambrai 164 as chief witness to the unsupplemented Hadrianum text."
         }
       ],
-      "limitations": "No year coordinate is assigned while the competing 811/812, 812/813 and later palaeographic datings remain unresolved. The Roman exemplar sent to Charlemagne is not this extant codex; neither its date nor papal composition is assigned to the copy. Wilson 1915 and Lietzmann 1921 are modern editions.",
+      "limitations": "The 811–813 envelope explicitly spans both standard calculations of Hildoard's 21st episcopal year (811–812 vs. USUARIUM's 812–813) while keeping the 784–791 papal dispatch and Aachen master copy separate from the surviving Cambrai codex.",
       "reception": "A Frankish copy of a Gregorian sacramentary state; not proof of immediate universal replacement of Gelasian books.",
       "text_binding": "native-book:gregorian-wilson-1915-canon-missae"
     },
@@ -621,9 +788,577 @@
       "limitations": "The narrower 780–820 ELMSS estimate concerns the core, whereas the aggregate inventory gives eighth–ninth centuries. The Máel Caích hand is now image-checked at its f. 37r signature, but the extent and date of that revision remain undetermined and uncollated. Warner 1906/1915 are facsimile and edition dates, not early liturgical dates; no universal Celtic rite is inferred.",
       "reception": "An Irish manuscript witness with later Lorrha associations; no all-Ireland or modern Catholic authorization claim.",
       "text_binding": "native-book:stowe-warner-1915-canon-missae"
+    },
+    {
+      "id": "early-western-round2-mone-masses",
+      "tradition_id": "early-western-gallicanum",
+      "label": "Mone Masses (Karlsruhe Aug. perg. 253 Gallican palimpsest)",
+      "date_label": "7th–early 8th century palimpsest undertext (CLA 8.1102: VII, 601–700; CLA 8.1103: VII²–VIII¹, 651–750)",
+      "start_year": 601,
+      "end_year": 750,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Palimpsest lower liturgical layers beneath 8th-century Jerome on Matthew in Karlsruhe BLB Cod. Aug. perg. 253, preserving the oldest surviving archaic Gallican Mass cycle (including a Mass of St. Germanus of Auxerre).",
+      "components": [
+        "anaphoras",
+        "propers"
+      ],
+      "witness_ids": [
+        "western:latin-early-elmss-1569",
+        "western:latin-early-elmss-1570"
+      ],
+      "witness_label": "Karlsruhe, Badische Landesbibliothek, Cod. Aug. perg. 253 (CLA 8.1102 & 8.1103, Mone Masses)",
+      "summary": "Discovered by Franz Josef Mone (1850) beneath an 8th-century Reichenau copy of Jerome on Matthew, these palimpsest leaves preserve archaic pre-Roman Gallican Masses with non-Roman structural order and unique Gallican Eucharistic prayers.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "early-western-round2-elmss-1569",
+          "locus": "ELMSS 1569 / CLA 8.1102",
+          "claim": "Dates the principal Gallican palimpsest lower script to the 7th century (601–700)."
+        },
+        {
+          "source_id": "early-western-round2-elmss-1570",
+          "locus": "ELMSS 1570 / CLA 8.1103",
+          "claim": "Dates the associated Gallican palimpsest layer (ff. 13, 14, 18–25, 96) to VII²–VIII¹ (651–750)."
+        }
+      ],
+      "limitations": "Palimpsest fragments preserved inside a composite Reichenau codex; does not represent a complete annual Gallican missal.",
+      "reception": "Early Frankish/Burgundian Gallican liturgical witness overwritten by the late 8th century as Roman-Frankish books spread."
+    },
+    {
+      "id": "early-western-round2-missale-gothicum",
+      "tradition_id": "early-western-gallicanum",
+      "label": "Missale Gothicum (Vatican Reg. lat. 317)",
+      "date_label": "late 7th–early 8th century (ELMSS 119: VII ex–VIII in; 676–725)",
+      "start_year": 676,
+      "end_year": 725,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Major Burgundian Gallican sacramentary (Vatican Reg. lat. 317) combining Gallican Eucharistic structure with selected Roman prayer texts; acephalous opening.",
+      "components": [
+        "anaphoras",
+        "propers",
+        "rubrics"
+      ],
+      "witness_ids": [
+        "western:missale-gothicum-reg317"
+      ],
+      "witness_label": "Vatican City, BAV, Reg. lat. 317 (Missale Gothicum; CLA 1.106)",
+      "summary": "Written in Burgundy (Luxeuil/Autun orbit) around 700, the misnamed 'Missale Gothicum' is the fullest surviving Gallican sacramentary, juxtaposing authentic Gallican Mass formularies (Contestatio, Post Sanctus, Post Pridie) alongside already-infiltrating Roman texts.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "early-western-round2-elmss-119",
+          "locus": "ELMSS 119 / CLA 1.106",
+          "claim": "Dates Vatican Reg. lat. 317 to VII ex–VIII in (676–725) and places its origin in Burgundy (Luxeuil region)."
+        },
+        {
+          "source_id": "early-western-round2-bav-reg-lat-317",
+          "locus": "Vatican Spotlight Reg. lat. 317",
+          "claim": "Confirms the mixed Gallican-Roman sacramentary character and opening leaf loss."
+        }
+      ],
+      "limitations": "Copying interval 676–725 does not date the composition of individual prayers or establish a uniform pan-Gallican rite.",
+      "reception": "Burgundian Gallican witness; later medieval title 'Missale Gothicum' is a 17th-century antiquarian misnomer, not Visigothic attribution."
+    },
+    {
+      "id": "early-western-round2-missale-francorum",
+      "tradition_id": "early-western-gallicanum",
+      "label": "Missale Francorum (Vatican Reg. lat. 257)",
+      "date_label": "first half of the 8th century (ELMSS 115: VIII¹, 701–750)",
+      "start_year": 701,
+      "end_year": 750,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Transitional Gallican-Roman sacramentary fragment combining Frankish ordination rites, Gelasian/Roman Canon material, and Gallican prayers.",
+      "components": [
+        "anaphoras",
+        "propers",
+        "rubrics"
+      ],
+      "witness_ids": [
+        "western:missale-francorum-reg257"
+      ],
+      "witness_label": "Vatican City, BAV, Reg. lat. 257 (Missale Francorum; CLA 1.103)",
+      "summary": "Early eighth-century Frankish sacramentary demonstrating the active pre-Carolingian fusion of Roman/Gelasian Eucharistic formularies with Gallican ordination and liturgical elements.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "early-western-round2-elmss-115",
+          "locus": "ELMSS 115 / CLA 1.103",
+          "claim": "Dates Vatican Reg. lat. 257 to VIII¹ (701–750) and identifies its Frankish origin and sacramentary contents."
+        },
+        {
+          "source_id": "early-western-round2-bav-reg-lat-257",
+          "locus": "DigiVatLib MSS_Reg.lat.257",
+          "claim": "Identifies the Vatican holding."
+        }
+      ],
+      "limitations": "Incomplete fragment; exact French scriptorium remains debated.",
+      "reception": "Pre-Carolingian Frankish witness illustrating Roman-Gallican blending before Pippin III and Charlemagne."
+    },
+    {
+      "id": "early-western-round2-rheinau30",
+      "tradition_id": "early-western-frankish-gelasian",
+      "label": "Rheinau Gelasian sacramentary (Zürich ZB Rh. 30)",
+      "date_label": "780–820 (ELMSS 1290: VIII–IX)",
+      "start_year": 780,
+      "end_year": 820,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Eighth-century Frankish Gelasian sacramentary copied in Switzerland under Rhaetian influence; Fintan legend explicitly rejected as a copying date.",
+      "components": [
+        "propers",
+        "rubrics"
+      ],
+      "witness_ids": [
+        "western:gelasian-rheinau30"
+      ],
+      "witness_label": "Zürich, Zentralbibliothek, MS Rh. 30 (ELMSS 1290)",
+      "summary": "Key Swiss/Rhaetian witness to the Eighth-Century Frankish Gelasian family alongside Gellone (BnF lat. 12048) and St Gall 348, attesting the reorganized single-cycle Gelasian-Gregorian hybrid.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "early-western-round2-elmss-1290",
+          "locus": "ELMSS 1290",
+          "claim": "Dates Zürich ZB Rh. 30 to 780–820 under Rhaetian influence and flags the St. Fintan connection as doubtful."
+        },
+        {
+          "source_id": "early-western-round2-wilson-1894",
+          "locus": "Wilson 1894 comparative apparatus",
+          "claim": "Collates Rheinau 30 among the Frankish Gelasian witnesses beside Reg. lat. 316."
+        }
+      ],
+      "limitations": "Catalogue and 1894 apparatus evidence; no direct folio images inspected.",
+      "reception": "Swiss/Rhaetian Frankish Gelasian witness; no universal Frankish adoption inferred."
+    },
+    {
+      "id": "early-western-round2-gregorian-reg337",
+      "tradition_id": "early-western-gregorian",
+      "label": "Lyon prototype Supplemented Gregorian (Vatican Reg. lat. 337)",
+      "date_label": "c. 835–838 (Westwell 2024; USUARIUM 1531 envelope 800–850)",
+      "start_year": 835,
+      "end_year": 838,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Earliest structured prototype of the Supplemented Gregorian Sacramentary (supplement capitula beginning f. 140r, lacking the Hucusque prologue).",
+      "components": [
+        "ordinary",
+        "anaphoras",
+        "propers",
+        "rubrics"
+      ],
+      "witness_ids": [
+        "western:gregorian-reg-lat337"
+      ],
+      "witness_label": "Vatican City, BAV, Reg. lat. 337 (USUARIUM 1531)",
+      "summary": "Associated with Lyon/Île-Barbe around 835–838, Vatican Reg. lat. 337 transmits the Hadrianum augmented by the Frankish pastoral supplement (capitula from f. 140r) without the Hucusque preface, illustrating an early recension branch of the Supplemented Gregorian.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "early-western-round2-westwell-2024",
+          "locus": "Westwell 2024, ch. 1",
+          "claim": "Dates Reg. lat. 337 to c. 835–838 (Lyon prototype) and distinguishes its supplement structure (capitula at f. 140r without Hucusque) from Ottob. lat. 313."
+        },
+        {
+          "source_id": "early-western-round2-usuarium-1531",
+          "locus": "USUARIUM 1531",
+          "claim": "Catalogues BAV Reg. lat. 337 within the 800–850 Carolingian sacramentary corpus."
+        }
+      ],
+      "limitations": "Modern scholarly dating; direct BAV folio inspection remains open.",
+      "reception": "Major Carolingian witness to early Frankish supplementation of the Roman Hadrianum."
+    },
+    {
+      "id": "early-western-round2-gregorian-ottob313",
+      "tradition_id": "early-western-gregorian",
+      "label": "Hucusque Supplemented Gregorian (Vatican Ottob. lat. 313)",
+      "date_label": "830–870 (USUARIUM 6548; Paris origin)",
+      "start_year": 830,
+      "end_year": 870,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Full Supplemented Gregorian Sacramentary carrying the Hadrianum plus the Frankish Supplement prefaced by the Hucusque prologue (ff. 103–104).",
+      "components": [
+        "ordinary",
+        "anaphoras",
+        "propers",
+        "rubrics"
+      ],
+      "witness_ids": [
+        "western:gregorian-ottob-lat313"
+      ],
+      "witness_label": "Vatican City, BAV, Ottob. lat. 313 (USUARIUM 6548; Wilson 1915 MS O)",
+      "summary": "Copied in Paris in the mid-ninth century (830–870), Ottob. lat. 313 transmits the Roman Hadrianum followed by the Hucusque Praefatiuncula (ff. 103–104) and full pastoral Supplement (ordinary Sundays, votives, funerals, weddings, and Gallican episcopal blessings — attributed by Deshusses to Benedict of Aniane, c. 810–815), establishing the blueprint for medieval Western missals.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "early-western-round2-wilson-1915",
+          "locus": "p. 145 (Hucusque preface from Ottob. lat. 313 ff. 103–104)",
+          "claim": "Edits the Hucusque prologue and full Supplement from Ottob. lat. 313 alongside the Hadrianum core."
+        },
+        {
+          "source_id": "early-western-round2-usuarium-6548",
+          "locus": "USUARIUM 6548",
+          "claim": "Identifies BAV Ottob. lat. 313, Paris origin, dated 830–870."
+        },
+        {
+          "source_id": "early-western-round2-westwell-2024",
+          "locus": "Westwell 2024, ch. 1",
+          "claim": "Discusses the Supplemented Gregorian transmission and Deshusses's Benedict-of-Aniane attribution alongside collaborative manuscript complexity."
+        }
+      ],
+      "limitations": "Wilson's 1915 Alcuin attribution is rejected in favor of Deshusses's Benedict of Aniane attribution (c. 810–815) and Westwell's transmission qualifiers; exact BAV folio images not directly collated here.",
+      "reception": "Exemplifies the standardized Carolingian Hadrianum-plus-Hucusque synthesis that underlay subsequent medieval Roman-Frankish missals."
+    },
+    {
+      "id": "early-western-round2-drummond",
+      "tradition_id": "early-western-insular-controls",
+      "label": "Drummond Missal (Insular Roman-type control)",
+      "date_label": "late 11th–early 12th century (1050–1150)",
+      "start_year": 1050,
+      "end_year": 1150,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Irish missal of Roman type with an Irish calendar/martyrology, kept separate from the archaic Stowe Missal.",
+      "components": [
+        "ordinary",
+        "propers",
+        "calendar"
+      ],
+      "witness_ids": [
+        "western:latin-early-drummond"
+      ],
+      "witness_label": "New York, Morgan Library & Museum, MS M.627 (Drummond Missal; ed. Forbes 1882)",
+      "summary": "Medieval Irish missal of standard Roman type (with local Irish calendar entries), demonstrating the reception of continental Roman-Frankish liturgy in Ireland and serving as a comparative control against treating Stowe (RIA D.ii.3) as a continuous medieval Celtic rite.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "early-western-round2-forbes-1882",
+          "locus": "Forbes 1882 edition; Morgan M.627 record",
+          "claim": "Identifies Morgan MS M.627 (late 11th/early 12th c.) as an Irish missal of Roman type."
+        }
+      ],
+      "limitations": "Morgan online record returned HTTP 403 in earlier check; Forbes 1882 scan lacks title leaf.",
+      "reception": "Irish Roman-type liturgical witness; not a Stowe descendant."
+    },
+    {
+      "id": "early-western-round2-corpus282",
+      "tradition_id": "early-western-insular-controls",
+      "label": "Corpus Irish Missal (Insular Roman-type control)",
+      "date_label": "c. 1120–1130 (Corpus Christi College manuscript list; Warren 1879: 12th c.)",
+      "start_year": 1120,
+      "end_year": 1130,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Twelfth-century Irish compilation of Roman type written in Irish minuscule.",
+      "components": [
+        "ordinary",
+        "propers",
+        "rubrics"
+      ],
+      "witness_ids": [
+        "western:latin-early-corpus282"
+      ],
+      "witness_label": "Oxford, Corpus Christi College, MS 282 (ed. Warren 1879)",
+      "summary": "Written by a single scribe in Irish minuscule around 1120–1130, the Corpus Missal transmits a Roman-type Mass book with Irish adaptations and local saints, corroborating medieval Roman liturgical integration in Ireland.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "early-western-round2-warren-1879",
+          "locus": "Warren 1879 edition and CCC manuscript catalogue",
+          "claim": "Identifies Oxford CCC MS 282 (c. 1120–1130) as a Roman-type Irish missal written in Irish minuscule."
+        }
+      ],
+      "limitations": "College dating 1120–1130 competes with slightly broader late-11th/early-12th-century estimates; exact Irish scriptorium unproved.",
+      "reception": "Twelfth-century Irish Roman-type witness; distinct from Stowe."
+    },
+    {
+      "id": "early-western-round2-rosslyn",
+      "tradition_id": "early-western-insular-controls",
+      "label": "Rosslyn Missal (provisional Insular pre-Sarum control)",
+      "date_label": "medieval copying date disputed (13th–14th century; Warren 1879: 14th c.)",
+      "start_year": null,
+      "end_year": null,
+      "date_kind": "attestation",
+      "status": "provisional",
+      "scope": "Irish/Scottish Roman-type missal of English pre-Sarum character with archaic local features; date deliberately left unpositioned pending NLS catalogue resolution.",
+      "components": [
+        "ordinary",
+        "propers",
+        "rubrics"
+      ],
+      "witness_ids": [
+        "western:latin-early-rosslyn"
+      ],
+      "witness_label": "Edinburgh, National Library of Scotland, Adv. MS 18.5.19 (Rosslyn Missal; ed. Lawlor 1899)",
+      "summary": "Later Insular Roman-type missal of pre-Sarum English structure with Irish saints and archaic local survivals, held provisionally while NLS catalogue access (Cloudflare-blocked) and 13th- vs. 14th-century dating disagreements remain unresolved.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "early-western-round2-lawlor-1899",
+          "locus": "HBS 15 (1899) edition",
+          "claim": "Identifies NLS Adv. MS 18.5.19 as an Irish Roman-type missal with pre-Sarum English structure and local archaic traits."
+        }
+      ],
+      "limitations": "Provisional lead only: NLS catalogue blocked by Cloudflare challenge and palaeographic vs. decorative datings disagree.",
+      "reception": "Comparative Insular Roman-type control witness; no continuous Celtic rite lineage asserted."
     }
   ],
-  "transitions": [],
+  "transitions": [
+    {
+      "id": "early-western-round2-old-gelasian-to-gellone",
+      "from_stage": "early-western-round2-old-gelasian",
+      "to_stage": "early-western-round2-gellone",
+      "kind": "revision",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "Eighth-century Frankish liturgical reorganization transforming the Old Gelasian three-book structure (Reg. lat. 316) into a unified single-cycle annual sacramentary incorporating Gregorian formularies and Frankish blessings (Gellone, BnF lat. 12048).",
+      "components": [
+        "propers",
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "propers",
+          "before": "Old Gelasian (Reg. lat. 316) divides the year across three separate books (Book I Christmas–Pentecost Temporal; Book II Sanctoral plus Advent; Book III 16 Sunday Masses and votives, lacking proper post-Epiphany Sundays).",
+          "after": "Eighth-Century Frankish Gelasian (Gellone, BnF lat. 12048) merges Temporal and Sanctoral into a continuous single annual cycle, supplies missing Sunday formularies, and blends Old Gelasian prayers with Gregorian Mass sets.",
+          "locus_before": "Vatican Reg. lat. 316, Books I–III (Wilson 1894; BAV DigiVatLib ff. 4r, 132r)",
+          "locus_after": "Paris BnF lat. 12048 (Biblissima/BnF catalogue; Wilson 1894 comparison)",
+          "evidence": [
+            {
+              "source_id": "early-western-round2-wilson-1894",
+              "locus": "Wilson 1894 introduction and comparative tables",
+              "claim": "Documents the structural reorganization from the three-book Old Gelasian to the unified single-cycle Eighth-Century Frankish Gelasian family."
+            },
+            {
+              "source_id": "early-western-round2-gellone-catalogue",
+              "locus": "Biblissima/BnF description of BnF lat. 12048",
+              "claim": "Identifies Gellone as a late-8th-century Frankish Gelasian fusing Roman, Gregorian, and Frankish liturgical material."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "Old Gelasian separates presbyterial Roman-Frankish rubrics and ordination/dedication blocks across three distinct books.",
+          "after": "Gellone integrates Frankish blessings, monastic/episcopal rubrics, and Gregorian-style headings within a single annual liturgical sequence.",
+          "locus_before": "Vatican Reg. lat. 316 (ELMSS 118; BAV Reg. lat. 316)",
+          "locus_after": "Paris BnF lat. 12048 (Biblissima/BnF catalogue)",
+          "evidence": [
+            {
+              "source_id": "early-western-round2-gellone-catalogue",
+              "locus": "Description and contents",
+              "claim": "Describes the integrated Frankish-Roman-Gregorian rubric and ritual apparatus of Gellone."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "early-western-round2-wilson-1894",
+          "locus": "Introduction and comparative tables",
+          "claim": "Establishes the structural revision between Old Gelasian and Eighth-Century Frankish Gelasian sacramentaries."
+        },
+        {
+          "source_id": "early-western-round2-gellone-catalogue",
+          "locus": "Biblissima/BnF description",
+          "claim": "Attests the mixed Roman-Gregorian-Frankish composition of Gellone (c. 780–800)."
+        }
+      ],
+      "limitations": "Represents the scholarly-described recension shift from Old Gelasian to the Eighth-Century Gelasian archetype (often linked to Flavigny c. 750–760), NOT direct physical copying of Gellone from Reg. lat. 316.",
+      "comparison_ids": [],
+      "historical_parentage": "attributed"
+    },
+    {
+      "id": "early-western-round2-old-gelasian-to-stgall348",
+      "from_stage": "early-western-round2-old-gelasian",
+      "to_stage": "early-western-round2-stgall348",
+      "kind": "recension-branch",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "Rhaetian branch of the Eighth-Century Frankish Gelasian reorganization (St Gall Cod. Sang. 348, Chur c. 800), departing from the Old Gelasian three-book split to a single annual cycle (liber sacramentorum anni circuli).",
+      "components": [
+        "propers",
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "propers",
+          "before": "Old Gelasian separates Temporal (Book I), Sanctoral with Advent (Book II), and Sunday/votive sets (Book III) in Vatican Reg. lat. 316.",
+          "after": "St Gall Cod. Sang. 348 presents a single unified annual cycle (p. 32: liber sacramentorum anni circuli Romanae ecclesiae) combining Gelasian and Gregorian propers in a Rhaetian witness.",
+          "locus_before": "Vatican Reg. lat. 316 ff. 4r, 132r (BAV DigiVatLib)",
+          "locus_after": "St Gall Cod. Sang. 348 p. 32 (e-codices)",
+          "evidence": [
+            {
+              "source_id": "early-western-round2-ecodices-csg348",
+              "locus": "p. 32 incipit and Scherrer description",
+              "claim": "Shows St Gall 348's unified single-cycle title and Frankish Gelasian arrangement."
+            },
+            {
+              "source_id": "early-western-round2-wilson-1894",
+              "locus": "Comparative apparatus",
+              "claim": "Places St Gall 348 (with Rheinau 30) in the Eighth-Century Frankish Gelasian recension distinct from Reg. lat. 316."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "early-western-round2-ecodices-csg348",
+          "locus": "p. 32 and catalogue description",
+          "claim": "Attests St Gall 348's Rhaetian Frankish Gelasian structure."
+        },
+        {
+          "source_id": "early-western-round2-wilson-1894",
+          "locus": "Comparative tables",
+          "claim": "Compares the Rhaetian Frankish Gelasian witnesses against Old Gelasian Reg. lat. 316."
+        }
+      ],
+      "limitations": "Attests a recension branch via a lost Frankish Gelasian archetype; St Gall 348 was not directly copied from Reg. lat. 316.",
+      "comparison_ids": [],
+      "historical_parentage": "attributed"
+    },
+    {
+      "id": "early-western-round2-hadrianum-to-hucusque-ottob313",
+      "from_stage": "early-western-round2-cambrai",
+      "to_stage": "early-western-round2-gregorian-ottob313",
+      "kind": "revision",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "Carolingian pastoral supplementation of the pure papal Hadrianum (Cambrai BM 164, 811–813) by the Hucusque Prologue and Supplement (Vatican Ottob. lat. 313, 830–870; attributed by Deshusses to Benedict of Aniane c. 810–815).",
+      "components": [
+        "ordinary",
+        "propers"
+      ],
+      "changes": [
+        {
+          "component": "propers",
+          "before": "The unsupplemented Roman papal Hadrianum (Cambrai BM 164) omits ordinary Sundays after Epiphany and Pentecost, votive Masses, funerals, nuptial rites, and Gallican episcopal blessings required for Frankish diocesan and monastic use.",
+          "after": "The Supplemented Gregorian (Vatican Ottob. lat. 313) appends a structured Frankish Supplement after the Hadrianum supplying ordinary Sunday formularies, votive Masses, funeral/nuptial prayers, and episcopal blessings drawn largely from Gelasian and Gallican sources.",
+          "locus_before": "Cambrai BM 164 (USUARIUM 2219; Wilson 1915 Hadrianum text)",
+          "locus_after": "Vatican Ottob. lat. 313 (Wilson 1915 Supplement, pp. 145–218; USUARIUM 6548)",
+          "evidence": [
+            {
+              "source_id": "early-western-round2-wilson-1915",
+              "locus": "pp. 145–218 (Hucusque preface and Supplement from Ottob. lat. 313)",
+              "claim": "Prints the full Supplement appended to the Hadrianum in Ottob. lat. 313."
+            },
+            {
+              "source_id": "early-western-round2-westwell-2024",
+              "locus": "Westwell 2024, ch. 1",
+              "claim": "Analyzes the pastoral supplementation of the pure Hadrianum across Carolingian witnesses."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "Cambrai BM 164 transmits the pure papal Hadrianum without an editorial boundary preface separating papal and non-papal layers.",
+          "after": "Vatican Ottob. lat. 313 (ff. 103–104) inserts the programmatic Praefatiuncula beginning 'Hucusque praecedens sacramentorum libellus', explicitly demarcating the received papal Hadrianum from the appended Frankish supplement.",
+          "locus_before": "Cambrai BM 164 (unsupplemented Hadrianum)",
+          "locus_after": "Vatican Ottob. lat. 313, ff. 103–104 (Wilson 1915, p. 145)",
+          "evidence": [
+            {
+              "source_id": "early-western-round2-wilson-1915",
+              "locus": "p. 145 (text of Hucusque preface from Ottob. lat. 313 ff. 103–104)",
+              "claim": "Transmits the Hucusque prologue explaining the separation between Gregory's received book and the appended pastoral supplement."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "early-western-round2-wilson-1915",
+          "locus": "Introduction and pp. 145–218",
+          "claim": "Directly contrasts the unsupplemented Hadrianum (Cambrai 164) with the Hucusque-supplemented recension (Ottob. lat. 313)."
+        },
+        {
+          "source_id": "early-western-round2-westwell-2024",
+          "locus": "Westwell 2024, ch. 1",
+          "claim": "Documents the historical transmission from the Hadrianum to the Anianian/Hucusque Supplemented Gregorian."
+        }
+      ],
+      "limitations": "Both Cambrai 164 and Ottob. lat. 313 descend from the lost Aachen Hadrianum master copy sent by Pope Hadrian I (784–791); Ottob. lat. 313 was not copied directly from Cambrai 164, while the Supplement's explicit Hucusque prologue establishes textual dependence on the Hadrianum.",
+      "comparison_ids": [],
+      "historical_parentage": "established"
+    },
+    {
+      "id": "early-western-round2-hadrianum-to-reg337",
+      "from_stage": "early-western-round2-cambrai",
+      "to_stage": "early-western-round2-gregorian-reg337",
+      "kind": "recension-branch",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "Lyon prototype recension branch of the Supplemented Gregorian (Vatican Reg. lat. 337, c. 835–838), attaching supplement capitula at f. 140r without the Hucusque prologue.",
+      "components": [
+        "propers"
+      ],
+      "changes": [
+        {
+          "component": "propers",
+          "before": "Cambrai BM 164 preserves the unsupplemented Hadrianum alone.",
+          "after": "Vatican Reg. lat. 337 (Lyon prototype, c. 835–838) attaches the Frankish pastoral supplement (capitula beginning f. 140r) directly to the Hadrianum without the Hucusque prologue.",
+          "locus_before": "Cambrai BM 164 (USUARIUM 2219)",
+          "locus_after": "Vatican Reg. lat. 337, f. 140r (Westwell 2024, ch. 1; Wilson 1915)",
+          "evidence": [
+            {
+              "source_id": "early-western-round2-wilson-1915",
+              "locus": "Wilson 1915 apparatus (MS R = Reg. lat. 337)",
+              "claim": "Records Reg. lat. 337's supplement starting at the capitula without the Hucusque preface."
+            },
+            {
+              "source_id": "early-western-round2-westwell-2024",
+              "locus": "Westwell 2024, ch. 1",
+              "claim": "Identifies Reg. lat. 337 (c. 835–838) as the Lyon prototype of the Supplemented Gregorian."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "early-western-round2-wilson-1915",
+          "locus": "Introduction and apparatus",
+          "claim": "Distinguishes Reg. lat. 337's unsupplemented-preface supplement structure from Ottob. lat. 313."
+        },
+        {
+          "source_id": "early-western-round2-westwell-2024",
+          "locus": "Westwell 2024, ch. 1",
+          "claim": "Establishes Reg. lat. 337 as a distinct Lyon prototype branch of the Supplemented Gregorian."
+        }
+      ],
+      "limitations": "Shared descent through the Aachen Hadrianum master copy rather than direct copying from Cambrai 164.",
+      "comparison_ids": [],
+      "historical_parentage": "established"
+    },
+    {
+      "id": "early-western-round2-mone-to-gothicum",
+      "from_stage": "early-western-round2-mone-masses",
+      "to_stage": "early-western-round2-missale-gothicum",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "Chronological witness succession within Gallican sacramentary transmission from the archaic 7th-century Karlsruhe palimpsest (Mone Masses) to the fuller Burgundian Missale Gothicum (Reg. lat. 317, c. 676–725).",
+      "components": [
+        "anaphoras",
+        "propers"
+      ],
+      "changes": [],
+      "evidence": [
+        {
+          "source_id": "early-western-round2-elmss-1569",
+          "locus": "ELMSS 1569 / CLA 8.1102",
+          "claim": "Dates the primary Mone Masses palimpsest layer to the 7th century."
+        },
+        {
+          "source_id": "early-western-round2-elmss-119",
+          "locus": "ELMSS 119 / CLA 1.106",
+          "claim": "Dates the Missale Gothicum (Reg. lat. 317) to 676–725."
+        }
+      ],
+      "limitations": "Chronological witness succession only; no direct copying descent between Karlsruhe Aug. 253 and Reg. lat. 317 is asserted.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished"
+    }
+  ],
   "gaps": [
     {
       "id": "early-western-round2-gap-roman-libelli",

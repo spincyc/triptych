@@ -246,6 +246,7 @@ class GitRepositoryMetadataTests(unittest.TestCase):
         self.assertEqual("atlas", meta["atlas_branch"])
         self.assertEqual("main", meta["act_branches"]["latin-missal"])
         self.assertEqual("acts/roman-holy-week/typica", meta["act_branches"]["roman-holy-week"])
+        self.assertEqual("acts/eastern-liturgies/byzantine-roman-greek", meta["act_branches"]["eastern-liturgies"])
         self.assertEqual(
             "https://github.com/spincyc/acta-missalis/tree/atlas/editions/western-non-roman/mozarabic-1500-benedictio-panis",
             meta["version_branches"]["mozarabic-1500-benedictio-panis"]["browse_url"],
@@ -352,6 +353,36 @@ basis = "Fixture withholding departure."
         (inv_dir / "latin-missal-acts-v1.toml").write_text(
             _minimal_holy_week_toml("latin-missal", extra=latin_extra), encoding="utf-8"
         )
+        eastern_toml = '''acts_schema = 1
+vocabulary = "eastern-liturgy"
+record_type = "liturgical-act-history"
+slice = "eastern-liturgies"
+identity = "Eastern Catholic liturgies act tracer <act-history@triptych.invalid>"
+recorded_on = "2026-12-08"
+
+[[lines]]
+id = "byzantine-roman-greek"
+label = "Byzantine Greek (Rome)"
+note = "Fixture Eastern Catholic liturgical act line."
+
+[[acts]]
+id = "greek-ex-quo-primum-1756"
+line = "byzantine-roman-greek"
+station_kind = "promulgated"
+kind = "encyclical"
+date = "1756-03-01"
+authority = "Benedict XIV"
+instrument = "Apostolic Constitution Ex quo primum"
+title = "Benedict XIV approves the 1754 Roman Greek Euchologion"
+parents = []
+root_basis = "Fixture Eastern root."
+act_citation = "cited-externally"
+citation = "Benedict XIV, Ex quo primum, 1 March 1756."
+read_from = "not-read"
+effect = "Approves the 1754 Roman Greek Euchologion; no encoded unit departures in this fixture."
+effect_established = false
+'''
+        (inv_dir / "eastern-liturgies-acts-v1.toml").write_text(eastern_toml, encoding="utf-8")
 
         # Write a bounded non-native witness file & routing inventory.
         self.recon_text = "Oratio prima reconstructionis.\n"
@@ -399,6 +430,10 @@ scope_ref = "fixture-scope"
 [[act_slices]]
 id = "latin-missal"
 path = "src/sources/inventories/latin-missal-acts-v1.toml"
+
+[[act_slices]]
+id = "eastern-liturgies"
+path = "src/sources/inventories/eastern-liturgies-acts-v1.toml"
 
 [[text_sets]]
 id = "mozarabic-1500-benedictio-panis"
@@ -478,6 +513,7 @@ parents = [{{version_id = "mozarabic-1500-benedictio-panis", evidence_path = "{p
             "refs/heads/typica",
             "refs/heads/exempt-uses",
             "refs/heads/acts/latin-missal/typica",
+            "refs/heads/acts/eastern-liturgies/byzantine-roman-greek",
             "refs/heads/version/mozarabic-1500-benedictio-panis",
             "refs/heads/version/mozarabic-1755-benedictio-panis",
             "refs/heads/lineage/mozarabic-benedictio-panis",
@@ -485,6 +521,7 @@ parents = [{{version_id = "mozarabic-1500-benedictio-panis", evidence_path = "{p
             "refs/heads/reconstruction/mozarabic-1500-benedictio-panis",
             "refs/tags/act/roman-holy-week/quo-primum-1570",
             "refs/tags/act/latin-missal/missale-romanum-1970",
+            "refs/tags/act/eastern-liturgies/greek-ex-quo-primum-1756",
             "refs/tags/witness/mozarabic-1500-benedictio-panis",
             "refs/tags/witness/mozarabic-1755-benedictio-panis",
         ):

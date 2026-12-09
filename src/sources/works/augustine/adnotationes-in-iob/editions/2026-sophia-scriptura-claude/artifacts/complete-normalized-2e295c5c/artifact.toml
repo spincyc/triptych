@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.augustine.adnotationes-in-iob.2026-sophia-scriptura-claude.complete-normalized-2e295c5c"
+edition_id = "edition.augustine.adnotationes-in-iob.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its English translation by Claude (Anthropic), notes, and structured data to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Translated from the digital Latin text of Joseph Zycha, ed., CSEL 28.2 (Vienna: Tempsky; Prague: Tempsky; Leipzig: Freytag, 1895), pp. 509–628. https://sophiascriptura.com/fathers/augustine-adnotationes-iob/"
+rights_jurisdiction = "International"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/augustine-adnotationes-iob/read/"
+provenance = "Complete 39-chapter English expression of Augustine's Adnotationes in Iob (Zycha CSEL 28.2, pp. 509–628) extracted verbatim from the tracked raw English JSON artifact, one paragraph per UTF-8 physical line."
+retrieved = "2026-12-08"
+sha256 = "2e295c5cc5796db8223e5fb1b4b9908acffe57978869a4a32d79415c0cef1489"
+byte_size = 214650
+path = "src/sources/works/augustine/adnotationes-in-iob/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-2e295c5c/source.txt"
+derived_from = "artifact.augustine.adnotationes-in-iob.2026-sophia-scriptura-claude.complete-english-json-3b14fe2a"
+transformation = "Extract the English 't' field for all 39 divisions (1–39) in exact numerical order from the tracked raw JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated physical line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

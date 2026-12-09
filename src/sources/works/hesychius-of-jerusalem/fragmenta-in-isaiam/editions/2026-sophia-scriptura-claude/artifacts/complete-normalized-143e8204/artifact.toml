@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.hesychius-of-jerusalem.fragmenta-in-isaiam.2026-sophia-scriptura-claude.complete-normalized-143e8204"
+edition_id = "edition.hesychius-of-jerusalem.fragmenta-in-isaiam.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its English translation by Claude (Anthropic), notes, and data to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/hesychius-jerusalem-fragmenta-isaiam/"
+rights_jurisdiction = "International"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/hesychius-jerusalem-fragmenta-isaiam/read/"
+provenance = "Complete 10-unit English expression (PG 93 cols. 1370–1386) in exact natural numerical order, preserving published paragraph breaks as individual UTF-8 lines."
+retrieved = "2026-12-08"
+sha256 = "143e82045cdfa8966a1bb9755a71caf7c589499d611fa6a7f325b0f75bbbf5cb"
+byte_size = 20402
+path = "src/sources/works/hesychius-of-jerusalem/fragmenta-in-isaiam/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-143e8204/source.txt"
+derived_from = "artifact.hesychius-of-jerusalem.fragmenta-in-isaiam.2026-sophia-scriptura-claude.complete-english-json-19a27ac2"
+transformation = "Extract the English 't' field for all 10 units in exact natural numerical order from the tracked raw English JSON artifact, split on blank-line paragraph boundaries, and normalize internal whitespace to one UTF-8 LF-terminated line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

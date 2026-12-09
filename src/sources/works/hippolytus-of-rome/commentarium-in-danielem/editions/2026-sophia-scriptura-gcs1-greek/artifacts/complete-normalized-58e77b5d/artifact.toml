@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.hippolytus-of-rome.commentarium-in-danielem.2026-sophia-scriptura-gcs1-greek.complete-normalized-58e77b5d"
+edition_id = "edition.hippolytus-of-rome.commentarium-in-danielem.2026-sophia-scriptura-gcs1-greek"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "G. Nathanael Bonwetsch and Hans Achelis, eds., Hippolytus Werke 1, GCS 1 (Leipzig: Hinrichs, 1897), printed edition is in the public domain in the United States; Sophia Scriptura's Tesseract OCR Greek transcription from Internet Archive scans and data are dedicated under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/hippolytus-in-danielem/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/hippolytus-in-danielem/read/"
+provenance = "Complete 98-unit Greek expression (Bonwetsch–Achelis, GCS 1 (1897)) in exact natural numerical order, extracted verbatim from the tracked raw Greek JSON artifact."
+retrieved = "2026-12-08"
+sha256 = "58e77b5dd42ce807baff460b11c1ded5b8dd32a636722bc81aeebc7ba5d683a6"
+byte_size = 381567
+path = "src/sources/works/hippolytus-of-rome/commentarium-in-danielem/editions/2026-sophia-scriptura-gcs1-greek/artifacts/complete-normalized-58e77b5d/source.txt"
+derived_from = "artifact.hippolytus-of-rome.commentarium-in-danielem.2026-sophia-scriptura-gcs1-greek.complete-greek-json-3906b764"
+transformation = "Extract the Greek 'o' field for all 98 units in exact natural numerical order from the tracked raw Greek JSON artifact, split on blank-line paragraph boundaries, and normalize internal whitespace to one UTF-8 LF-terminated line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

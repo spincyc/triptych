@@ -8,17 +8,17 @@
   --instrument-serif: var(--font-text, var(--serif, "EB Garamond", Georgia, serif));
   --instrument-sans: var(--font-ui, var(--sans, "Triptych Sans", system-ui, -apple-system, "Segoe UI", sans-serif));
   --instrument-mono: var(--font-mono, var(--mono, ui-monospace, SFMono-Regular, Consolas, monospace));
-  --instrument-ink: #2c2824;
-  --instrument-soft: #544d46;
-  --instrument-faint: #625a51;
-  --instrument-paper: #ece7de;
-  --instrument-panel: #faf8f2;
+  --instrument-ink: var(--ink, #26221e);
+  --instrument-soft: var(--ink-soft, #524c45);
+  --instrument-faint: var(--muted, #665f56);
+  --instrument-paper: var(--paper, #ece7de);
+  --instrument-panel: var(--panel, #faf8f2);
   --instrument-band: #f4f0e8;
-  --instrument-line: #d6cec2;
+  --instrument-line: var(--line, #d2c8ba);
   --instrument-control-line: #8a8177;
-  --instrument-accent: #8c2c35;
+  --instrument-accent: var(--rubric, #8f3540);
   --instrument-accent-soft: #f4e9e8;
-  --instrument-focus: #1f5d8b;
+  --instrument-focus: var(--focus-ring, #1f5d8b);
   --instrument-control: clamp(44px, 3rem, 48px);
   --reader-shell-height: 4.25rem;
 }
@@ -1299,113 +1299,6 @@ html[data-reader-text-size]:not([data-reader-text-size="100"]) .reader-instrumen
 .reader-instrument .candidate-choice > p:first-of-type::first-letter {
   text-transform: uppercase;
 }
-.reader-instrument .translation-witness-choice {
-  margin: 0 0 1.15rem;
-  padding: 0.65rem 0.85rem;
-  border: 1px solid var(--instrument-line);
-  border-radius: 0.25rem;
-  background: var(--instrument-band);
-}
-.reader-instrument .translation-witness-choice legend {
-  float: left;
-  width: 100%;
-  margin: 0 0 0.12rem;
-  padding: 0;
-  color: var(--instrument-ink);
-  font: 600 0.78rem/1.35 var(--instrument-sans);
-}
-.reader-instrument .translation-witness-choice .ordinary-choice-note {
-  clear: both;
-  margin: 0 0 0.5rem;
-  color: var(--instrument-faint);
-  font: 0.74rem/1.4 var(--instrument-sans);
-}
-.reader-instrument .translation-witness-choice .witness-choice-list {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: 0.15rem;
-  border-top: 1px solid color-mix(in srgb, var(--instrument-line) 75%, transparent);
-  padding-top: 0.35rem;
-}
-.reader-instrument .translation-witness-choice .witness-option {
-  display: grid;
-  grid-template-columns: 0.95rem minmax(0, 1fr);
-  align-items: center;
-  gap: 0.55rem;
-  min-height: 2.1rem;
-  padding: 0.32rem 0.45rem;
-  margin-inline: -0.45rem;
-  border: 0;
-  border-radius: 0.25rem;
-  background: transparent;
-  cursor: pointer;
-  transition: background 120ms ease;
-}
-.reader-instrument .translation-witness-choice .witness-option:hover {
-  background: color-mix(in srgb, var(--instrument-accent-soft) 65%, transparent);
-}
-.reader-instrument .translation-witness-choice .witness-option:hover input {
-  border-color: var(--instrument-accent);
-}
-.reader-instrument .translation-witness-choice .witness-option:has(input:checked) {
-  background: var(--instrument-accent-soft);
-}
-.reader-instrument .translation-witness-choice .witness-option input {
-  appearance: none;
-  -webkit-appearance: none;
-  width: 0.92rem;
-  height: 0.92rem;
-  margin: 0;
-  border: 1.5px solid var(--instrument-control-line);
-  border-radius: 50%;
-  background: var(--instrument-panel);
-  cursor: pointer;
-  transition: border-color 120ms ease, background 120ms ease, box-shadow 120ms ease;
-}
-.reader-instrument .translation-witness-choice .witness-option input:checked {
-  border-color: var(--instrument-accent);
-  background: var(--instrument-accent);
-  box-shadow: inset 0 0 0 2.5px var(--instrument-panel);
-}
-.reader-instrument .witness-option-body {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 0.15rem 0.65rem;
-  min-width: 0;
-}
-.reader-instrument .witness-option-title {
-  color: var(--instrument-ink);
-  font: 600 0.88rem/1.3 var(--instrument-serif);
-}
-.reader-instrument .witness-option-meta {
-  display: inline-flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.15rem 0.45rem;
-}
-.reader-instrument .witness-option-count {
-  flex: none;
-  padding: 0.02rem 0.36rem;
-  border: 1px solid var(--instrument-line);
-  border-radius: 0.2rem;
-  background: var(--instrument-panel);
-  color: var(--instrument-soft);
-  font: 500 0.7rem/1.35 var(--instrument-sans);
-  font-variant-numeric: tabular-nums;
-  white-space: nowrap;
-}
-.reader-instrument .witness-option-detail {
-  color: var(--instrument-faint);
-  font: 0.72rem/1.35 var(--instrument-sans);
-}
-@media (pointer: coarse) {
-  .reader-instrument .translation-witness-choice .witness-option {
-    min-height: 44px;
-    padding-block: 0.48rem;
-  }
-}
 .reader-instrument .territorial-branch + .territorial-branch {
   margin-top: 2.5rem;
   padding-top: 2rem;
@@ -1705,7 +1598,6 @@ html[data-reader-text-size]:not([data-reader-text-size="100"]) .reader-instrumen
 .reader-instrument .details-section h3 { margin: 0 0 0.45rem; color: var(--instrument-faint); font: 600 0.72rem/1.3 var(--instrument-sans); letter-spacing: 0.07em; text-transform: uppercase; }
 .reader-instrument .details-section ul { margin: 0; padding-left: 1.2rem; color: var(--instrument-soft); font: 0.88rem/1.5 var(--instrument-serif); }
 .reader-instrument .details-section li a { display: inline-flex; align-items: center; min-height: 36px; }
-.reader-instrument .source-identifier { font-family: var(--instrument-mono); font-size: 0.76em; }
 
 .reader-instrument [data-reader-surface="mode"] {
   overflow-y: auto;
@@ -1980,7 +1872,6 @@ html[data-reader-text-size]:not([data-reader-text-size="100"]) .reader-instrumen
   .reader-instrument .ordinary-choice,
   .reader-instrument .reader-document .proper-name,
   .reader-instrument .reader-locus { border-color: CanvasText; }
-  .reader-instrument .translation-witness-choice .witness-option input,
   .reader-instrument .candidate-choice-option input,
   .reader-instrument .ordinary-choice-option input { appearance: auto; -webkit-appearance: auto; border: 0; box-shadow: none; }
   .reader-instrument .reader-actions button[aria-current="true"],
@@ -2038,8 +1929,7 @@ html[data-reader-text-size]:not([data-reader-text-size="100"]) .reader-instrumen
   .reader-instrument .reader-surface,
   .reader-workspace-bar,
   [data-workspace-panel],
-  .workspace-popover,
-  .workspace-catena-link { display: none !important; }
+  .workspace-popover { display: none !important; }
   .reader-instrument { min-height: 0; padding: 0; background: #fff; }
   .reader-instrument .reader-identity { width: auto; margin: 0; padding: 0 0 0.2in; border: 0; border-radius: 0; box-shadow: none; clip-path: none; background: #fff; text-align: left; }
   .reader-instrument .reader-identity .reader-context,
@@ -2084,7 +1974,6 @@ html[data-reader-text-size]:not([data-reader-text-size="100"]) .reader-instrumen
   .reader-instrument .reader-document .ordinary-head { font-variant-caps: normal; font-feature-settings: normal; letter-spacing: 0; break-after: avoid; }
   .reader-instrument .reader-document .ordinary-division { margin: 0.3in 0 0.12in; padding: 0; border-inline: 0; }
   .reader-instrument .reader-document .ordinary-frame > .annotated { max-width: none; margin-left: 0; }
-  .reader-instrument .translation-witness-disclosure,
   .reader-instrument .ordinary-choice,
   .reader-instrument .cycle-choice-controls { display: none; }
 }

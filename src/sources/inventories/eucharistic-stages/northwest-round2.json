@@ -102,14 +102,69 @@
       "scope": "RA 4613, catalogued as a Danish notated missal fragment.",
       "coverage_note": "No diocese, source codex extent or recension is established."
     },
-    {"id":"skara-cathedral-missal","label":"Skara cathedral missal witness","family":"latin","scope":"Missale Scarense manuscript in the Skara diocesan and cathedral setting.","coverage_note":"Municipal library identifies a 1150s manuscript and cathedral use; import from England is reported as a belief, not proven textual ancestry."},
-    {"id":"linkoping-a97-missal","label":"Linköping secular missal witness","family":"latin","scope":"National Library of Sweden A 97, two-unit local Mass manuscript with losses.","coverage_note":"The holding catalogue maps calendar, temporal, Ordinary/Canon and fragmentary sanctoral; no complete text or exact copying year follows."},
-    {"id":"strangnas-print","label":"Strängnäs missal print","family":"latin","scope":"The 1487 Ghotan printed Missale Strengnense.","coverage_note":"One exact copy and print are identified; original leaves and local revision history are uncollated."},
-    {"id":"lund-print","label":"Lund missal print","family":"latin","scope":"The 1514 Hopyl printed Missale Lundense.","coverage_note":"The 1946 facsimile is a modern delivery witness, not a 1946 liturgical state."},
-    {"id":"uppsala-1513-print","label":"Uppsala missal print","family":"latin","scope":"The 1513 Basel printing according to Uppsala church rite.","coverage_note":"Its relation to the earlier Uppsala print is not claimed without direct compared loci."},
-    {"id":"canterbury-augustine-missal","label":"St Augustine's Abbey Canterbury missal","family":"latin","scope":"Corpus Christi College Cambridge MS 270, a manuscript Mass book for the Canterbury abbey.","coverage_note":"The 1896 Rule edition is a modern textual witness, not the manuscript copying date."},
-    {"id":"dublin-add24198-missal","label":"Dublin associated Mass manuscript","family":"latin","scope":"British Library Add. MS 24198, with Mass and other ceremonial material including an abbot blessing.","coverage_note":"A local St Thomas inscription is evidence of association; exact use throughout Dublin is not established."},
-    {"id":"aarhus-missal-leaves","label":"Aarhus Cathedral Mass-book leaves","family":"latin","scope":"Two surviving late-medieval notated leaves found reused in the cathedral pulpit.","coverage_note":"It is not established that the two leaves came from one codex; a 1519 Aarhus breviary is an Office book, not a second Mass-book witness."}
+    {
+      "id": "skara-cathedral-missal",
+      "label": "Skara cathedral missal witness",
+      "family": "latin",
+      "scope": "Missale Scarense manuscript in the Skara diocesan and cathedral setting.",
+      "coverage_note": "Municipal library identifies a 1150s manuscript and cathedral use; import from England is reported as a belief, not proven textual ancestry."
+    },
+    {
+      "id": "linkoping-a97-missal",
+      "label": "Linköping secular missal witness",
+      "family": "latin",
+      "scope": "National Library of Sweden A 97, two-unit local Mass manuscript with losses.",
+      "coverage_note": "The holding catalogue maps calendar, temporal, Ordinary/Canon and fragmentary sanctoral; no complete text or exact copying year follows."
+    },
+    {
+      "id": "strangnas-print",
+      "label": "Strängnäs missal print",
+      "family": "latin",
+      "scope": "The 1487 Ghotan printed Missale Strengnense.",
+      "coverage_note": "One exact copy and print are identified; original leaves and local revision history are uncollated."
+    },
+    {
+      "id": "lund-print",
+      "label": "Lund missal print",
+      "family": "latin",
+      "scope": "The 1514 Hopyl printed Missale Lundense.",
+      "coverage_note": "The 1946 facsimile is a modern delivery witness, not a 1946 liturgical state."
+    },
+    {
+      "id": "uppsala-1513-print",
+      "label": "Uppsala missal print",
+      "family": "latin",
+      "scope": "The 1513 Basel printing according to Uppsala church rite.",
+      "coverage_note": "Its relation to the earlier Uppsala print is not claimed without direct compared loci."
+    },
+    {
+      "id": "canterbury-augustine-missal",
+      "label": "St Augustine's Abbey Canterbury missal",
+      "family": "latin",
+      "scope": "Corpus Christi College Cambridge MS 270, a manuscript Mass book for the Canterbury abbey.",
+      "coverage_note": "The 1896 Rule edition is a modern textual witness, not the manuscript copying date."
+    },
+    {
+      "id": "dublin-add24198-missal",
+      "label": "Dublin associated Mass manuscript",
+      "family": "latin",
+      "scope": "British Library Add. MS 24198, with Mass and other ceremonial material including an abbot blessing.",
+      "coverage_note": "A local St Thomas inscription is evidence of association; exact use throughout Dublin is not established."
+    },
+    {
+      "id": "aarhus-missal-leaves",
+      "label": "Aarhus Cathedral Mass-book leaves",
+      "family": "latin",
+      "scope": "Two surviving late-medieval notated leaves found reused in the cathedral pulpit.",
+      "coverage_note": "It is not established that the two leaves came from one codex; a 1519 Aarhus breviary is an Office book, not a second Mass-book witness."
+    },
+    {
+      "id": "northwest-round2:aberdeen-blairs-sarum",
+      "label": "Aberdeen diocesan adaptation of Sarum (Blairs 1506 Missal)",
+      "family": "latin",
+      "scope": "1506 Rouen Martin Morin Sarum Missal annotated with roughly one hundred Aberdeen manuscript calendar/proper additions and the 1498 dedication of St Nicholas, Aberdeen (no printed Missale Aberdonense ever existed).",
+      "coverage_note": "Documents actual surviving Aberdeen eucharistic adaptation without fabricating a non-existent printed Aberdeen Missal."
+    }
   ],
   "sources": [
     {
@@ -282,17 +337,156 @@
       "status": "inspected",
       "limitations": "The holding page redirected repeatedly in the live browser; indexed catalogue text was readable. Production origin, possible Bergen reception and 1570 reuse are distinct claims; actual church and reception year unknown."
     },
-    {"id":"northwest-round2:source-skara","title":"Skara municipality library, Skaramissalet","url":"https://www.skara.se/upplevaochgora/bibliotek/forskaravdelningen/skaramissalet.skaramissalet.html","kind":"official-retrospective","inspection":"Read municipal library page on 2026-10-20, especially first two paragraphs and digital-access section: manuscript dated to 1150s, medieval Skara cathedral use, possible English import, complete digital images advertised.","checked_on":"2026-10-20","status":"inspected","limitations":"The linked Alvin original images were not acquired or collated; English origin is reported as likely, not established ancestry."},
-    {"id":"northwest-round2:source-linkoping","title":"Manuscripta.se, National Library of Sweden A 97","url":"https://www.manuscripta.se/ms/101105","kind":"institutional-catalogue","inspection":"Read manuscript identity, two-unit physical description and content loci on 2026-10-20: calendar ff. 1r–3v, temporal ff. 4rb–106ra, Ordo/Canon ff. 106vb–110rb, fragmentary sanctoral ff. 110va–123vb.","checked_on":"2026-10-20","status":"inspected","limitations":"National catalogue's folio descriptions are not a complete independent collation; missing quires and calendar leaves prevent a whole-text claim."},
-    {"id":"northwest-round2:source-strangnas","title":"Usuarium book 104, Missale Strengnense","url":"https://usuarium.elte.hu/book/104/view","kind":"institutional-catalogue","inspection":"Read 1487 Ghotan and Stockholm Inkunabel 0734 fields, quoted colophon snippet and contents rows 2–276 on 2026-10-20.","checked_on":"2026-10-20","status":"inspected","limitations":"The original copy and complete colophon were not inspected; catalogue indexing only bounds represented contents."},
-    {"id":"northwest-round2:source-lund","title":"Usuarium book 45, Missale Lundense","url":"https://usuarium.elte.hu/book/45/view","kind":"institutional-catalogue","inspection":"Read 1514 Hopyl print identity, Copenhagen Hielmst. 43 2° shelfmark, 1946 facsimile identification and contents rows 10–560 on 2026-10-20.","checked_on":"2026-10-20","status":"inspected","limitations":"Indexed body uses a 1946 facsimile; no original-page collation or comparison with earlier Lund books was performed."},
-    {"id":"northwest-round2:source-uppsala","title":"Usuarium book 652, Missale secundum ritum ecclesiae Upsalensis","url":"https://usuarium.elte.hu/book/652/view","kind":"institutional-catalogue","inspection":"Read original title, Basel printer, 1513 age, Uppsala Sv. Rar. fol. 10:5 shelfmark and contents rows 2–209 on 2026-10-20.","checked_on":"2026-10-20","status":"inspected","limitations":"Original print images and 1484 predecessor were not compared, so indexed sections cannot substantiate a reform or immediate parentage."},
-    {"id":"northwest-round2:source-canterbury","title":"Usuarium book 224, Missale Cantuariense abbatiae sancti Augustini","url":"https://usuarium.elte.hu/book/224/view","kind":"institutional-catalogue","inspection":"Read manuscript age 1094–1095, Corpus Christi Cambridge MS 270 shelfmark and contents rows for Rule's 1896 edition on 2026-10-20; Ordinary, Canon, temporal and sanctoral are separately indexed.","checked_on":"2026-10-20","status":"inspected","limitations":"Page numbers are those of the 1896 critical edition; neither that publication nor its contents headings date original manuscript amendments."},
-    {"id":"northwest-round2:source-dublin","title":"Usuarium book 757, British Library Add. MS 24198","url":"https://usuarium.elte.hu/book/757/view","kind":"institutional-catalogue","inspection":"Read 1300–1325 manuscript dating, exact BL shelfmark, fol. 3r St Thomas near Dublin remark and indexed Mass/ceremonial contents on 2026-10-20.","checked_on":"2026-10-20","status":"inspected","limitations":"The St Thomas note names local association, not proof of general Dublin diocesan practice; original leaves remain uncollated."},
-    {"id":"northwest-round2:source-buckley","title":"Ann Buckley, Music in Medieval Ireland, A New History of Ireland I","url":"https://www.examenapium.it/cs/biblio/Buckley2005.pdf","kind":"scholarship","inspection":"Acquired 70-page PDF in scratch and read printed p. 785 plus n. 112 and p. 791 on 2026-10-20. It assigns Kilcormac missal to MS 82 ff. 1r–154v, reports f. 154 colophon naming 1458 copying, and distinguishes the separate c.1300 Irish Sarum antiphonal bound at ff. 156r–171v; SHA-256 15c6112bdc06e23c8dd38c66d6f472fdf389330cc65fb98e2581e399bddd9126.","checked_on":"2026-10-20","status":"inspected","limitations":"This is Buckley's report of the colophon and codicology, not direct examination of MS 82 images; printed modern PDF date does not date either medieval component."},
-    {"id":"northwest-round2:source-gw-roskilde","title":"Staatsbibliothek zu Berlin, Gesamtkatalog der Wiegendrucke M2439810","url":"https://www.gesamtkatalogderwiegendrucke.de/docs/M2439810.htm","kind":"institutional-catalogue","inspection":"Fetched and read GW exact incunable record on 2026-10-20. It lists Mainz Peter Schöffer c.1484, corrects old Missale Hafniense/Kopenhagen title to Missale Roschildense/Roskilde, identifies ISTC im00717700, and counts seven surviving copies/fragments including an 8-leaf Copenhagen digitization.","checked_on":"2026-10-20","status":"inspected","limitations":"Bibliographic attribution and copy census, not inspection of the original printed liturgical text; c.1484 is an estimated print date. Oslo holding alone does not prove Norway use."},
-    {"id":"northwest-round2:source-kb-roskilde-fragments","title":"Royal Danish Library, LN 178a 2° copy 1, [Missale Hafniense vetus] (Roskilde c. 1484 fragments), Internet Archive den-kbd-pil-130018162076-001","url":"https://archive.org/details/den-kbd-pil-130018162076-001","kind":"primary-book","inspection":"Item metadata (74 images; Mainz, Peter Schöffer, 1484) read and all 74 images thumbnailed on 2026-10-22; image 8 viewed at full size: a two-column printed missal leaf with the Lenten ferial Mass whose lesson is the widow of Sarepta (3 Kings 17), gradual Bonum est confidere and Gospel of Lazarus (John 11), i.e. the Friday after the fourth Sunday of Lent. About twenty images carry printed leaves; the rest are blank mounts.","checked_on":"2026-10-22","status":"inspected","limitations":"Fragments only; one leaf read. Images supplied by the Royal Library through Early European Books (ProQuest copyright notice on each image); the identity with GW M2439810 rests on the Royal Library's own attribution of date and printer."},
-    {"id":"northwest-round2:source-aarhus","title":"Aarhus Cathedral, En 600-årig hilsen fra Domkirken","url":"https://aarhusdomkirke.dk/dom-kunstvaerker-en-600-aarig-hilsen-fra-domkirken/","kind":"official-retrospective","inspection":"Read cathedral article paragraphs 1–6 on 2026-10-20: two manuscript Mass-book leaves dated 1350–1400 found in pulpit in 1955; one has de angelis chant, the other possibly preparation/Ordo with Aufer a nobis. The article says there is no complete Aarhus missal in the cathedral's possession.","checked_on":"2026-10-20","status":"inspected","limitations":"The second leaf's Ordo assignment is tentative; whether both leaves came from one codex is not established. Later pulpit reuse and the 1519 breviary do not date a Mass-book recension."}
+    {
+      "id": "northwest-round2:source-skara",
+      "title": "Skara municipality library, Skaramissalet",
+      "url": "https://www.skara.se/upplevaochgora/bibliotek/forskaravdelningen/skaramissalet.skaramissalet.html",
+      "kind": "official-retrospective",
+      "inspection": "Read municipal library page on 2026-10-20, especially first two paragraphs and digital-access section: manuscript dated to 1150s, medieval Skara cathedral use, possible English import, complete digital images advertised.",
+      "checked_on": "2026-10-20",
+      "status": "inspected",
+      "limitations": "The linked Alvin original images were not acquired or collated; English origin is reported as likely, not established ancestry."
+    },
+    {
+      "id": "northwest-round2:source-linkoping",
+      "title": "Manuscripta.se, National Library of Sweden A 97",
+      "url": "https://www.manuscripta.se/ms/101105",
+      "kind": "institutional-catalogue",
+      "inspection": "Read manuscript identity, two-unit physical description and content loci on 2026-10-20: calendar ff. 1r–3v, temporal ff. 4rb–106ra, Ordo/Canon ff. 106vb–110rb, fragmentary sanctoral ff. 110va–123vb.",
+      "checked_on": "2026-10-20",
+      "status": "inspected",
+      "limitations": "National catalogue's folio descriptions are not a complete independent collation; missing quires and calendar leaves prevent a whole-text claim."
+    },
+    {
+      "id": "northwest-round2:source-strangnas",
+      "title": "Usuarium book 104, Missale Strengnense",
+      "url": "https://usuarium.elte.hu/book/104/view",
+      "kind": "institutional-catalogue",
+      "inspection": "Read 1487 Ghotan and Stockholm Inkunabel 0734 fields, quoted colophon snippet and contents rows 2–276 on 2026-10-20.",
+      "checked_on": "2026-10-20",
+      "status": "inspected",
+      "limitations": "The original copy and complete colophon were not inspected; catalogue indexing only bounds represented contents."
+    },
+    {
+      "id": "northwest-round2:source-lund",
+      "title": "Usuarium book 45, Missale Lundense",
+      "url": "https://usuarium.elte.hu/book/45/view",
+      "kind": "institutional-catalogue",
+      "inspection": "Read 1514 Hopyl print identity, Copenhagen Hielmst. 43 2° shelfmark, 1946 facsimile identification and contents rows 10–560 on 2026-10-20.",
+      "checked_on": "2026-10-20",
+      "status": "inspected",
+      "limitations": "Indexed body uses a 1946 facsimile; no original-page collation or comparison with earlier Lund books was performed."
+    },
+    {
+      "id": "northwest-round2:source-uppsala",
+      "title": "Usuarium book 652, Missale secundum ritum ecclesiae Upsalensis",
+      "url": "https://usuarium.elte.hu/book/652/view",
+      "kind": "institutional-catalogue",
+      "inspection": "Read original title, Basel printer, 1513 age, Uppsala Sv. Rar. fol. 10:5 shelfmark and contents rows 2–209 on 2026-10-20.",
+      "checked_on": "2026-10-20",
+      "status": "inspected",
+      "limitations": "Original print images and 1484 predecessor were not compared, so indexed sections cannot substantiate a reform or immediate parentage."
+    },
+    {
+      "id": "northwest-round2:source-canterbury",
+      "title": "Usuarium book 224, Missale Cantuariense abbatiae sancti Augustini",
+      "url": "https://usuarium.elte.hu/book/224/view",
+      "kind": "institutional-catalogue",
+      "inspection": "Read manuscript age 1094–1095, Corpus Christi Cambridge MS 270 shelfmark and contents rows for Rule's 1896 edition on 2026-10-20; Ordinary, Canon, temporal and sanctoral are separately indexed.",
+      "checked_on": "2026-10-20",
+      "status": "inspected",
+      "limitations": "Page numbers are those of the 1896 critical edition; neither that publication nor its contents headings date original manuscript amendments."
+    },
+    {
+      "id": "northwest-round2:source-dublin",
+      "title": "Usuarium book 757, British Library Add. MS 24198",
+      "url": "https://usuarium.elte.hu/book/757/view",
+      "kind": "institutional-catalogue",
+      "inspection": "Read 1300–1325 manuscript dating, exact BL shelfmark, fol. 3r St Thomas near Dublin remark and indexed Mass/ceremonial contents on 2026-10-20.",
+      "checked_on": "2026-10-20",
+      "status": "inspected",
+      "limitations": "The St Thomas note names local association, not proof of general Dublin diocesan practice; original leaves remain uncollated."
+    },
+    {
+      "id": "northwest-round2:source-buckley",
+      "title": "Ann Buckley, Music in Medieval Ireland, A New History of Ireland I",
+      "url": "https://www.examenapium.it/cs/biblio/Buckley2005.pdf",
+      "kind": "scholarship",
+      "inspection": "Acquired 70-page PDF in scratch and read printed p. 785 plus n. 112 and p. 791 on 2026-10-20. It assigns Kilcormac missal to MS 82 ff. 1r–154v, reports f. 154 colophon naming 1458 copying, and distinguishes the separate c.1300 Irish Sarum antiphonal bound at ff. 156r–171v; SHA-256 15c6112bdc06e23c8dd38c66d6f472fdf389330cc65fb98e2581e399bddd9126.",
+      "checked_on": "2026-10-20",
+      "status": "inspected",
+      "limitations": "This is Buckley's report of the colophon and codicology, not direct examination of MS 82 images; printed modern PDF date does not date either medieval component."
+    },
+    {
+      "id": "northwest-round2:source-gw-roskilde",
+      "title": "Staatsbibliothek zu Berlin, Gesamtkatalog der Wiegendrucke M2439810",
+      "url": "https://www.gesamtkatalogderwiegendrucke.de/docs/M2439810.htm",
+      "kind": "institutional-catalogue",
+      "inspection": "Fetched and read GW exact incunable record on 2026-10-20. It lists Mainz Peter Schöffer c.1484, corrects old Missale Hafniense/Kopenhagen title to Missale Roschildense/Roskilde, identifies ISTC im00717700, and counts seven surviving copies/fragments including an 8-leaf Copenhagen digitization.",
+      "checked_on": "2026-10-20",
+      "status": "inspected",
+      "limitations": "Bibliographic attribution and copy census, not inspection of the original printed liturgical text; c.1484 is an estimated print date. Oslo holding alone does not prove Norway use."
+    },
+    {
+      "id": "northwest-round2:source-kb-roskilde-fragments",
+      "title": "Royal Danish Library, LN 178a 2° copy 1, [Missale Hafniense vetus] (Roskilde c. 1484 fragments), Internet Archive den-kbd-pil-130018162076-001",
+      "url": "https://archive.org/details/den-kbd-pil-130018162076-001",
+      "kind": "primary-book",
+      "inspection": "Item metadata (74 images; Mainz, Peter Schöffer, 1484) read and all 74 images thumbnailed on 2026-10-22; image 8 viewed at full size: a two-column printed missal leaf with the Lenten ferial Mass whose lesson is the widow of Sarepta (3 Kings 17), gradual Bonum est confidere and Gospel of Lazarus (John 11), i.e. the Friday after the fourth Sunday of Lent. About twenty images carry printed leaves; the rest are blank mounts.",
+      "checked_on": "2026-10-22",
+      "status": "inspected",
+      "limitations": "Fragments only; one leaf read. Images supplied by the Royal Library through Early European Books (ProQuest copyright notice on each image); the identity with GW M2439810 rests on the Royal Library's own attribution of date and printer."
+    },
+    {
+      "id": "northwest-round2:source-aarhus",
+      "title": "Aarhus Cathedral, En 600-årig hilsen fra Domkirken",
+      "url": "https://aarhusdomkirke.dk/dom-kunstvaerker-en-600-aarig-hilsen-fra-domkirken/",
+      "kind": "official-retrospective",
+      "inspection": "Read cathedral article paragraphs 1–6 on 2026-10-20: two manuscript Mass-book leaves dated 1350–1400 found in pulpit in 1955; one has de angelis chant, the other possibly preparation/Ordo with Aufer a nobis. The article says there is no complete Aarhus missal in the cathedral's possession.",
+      "checked_on": "2026-10-20",
+      "status": "inspected",
+      "limitations": "The second leaf's Ordo assignment is tentative; whether both leaves came from one codex is not established. Later pulpit reuse and the 1519 breviary do not date a Mass-book recension."
+    },
+    {
+      "id": "northwest-round2:source-lindberg1923",
+      "title": "Gustaf Lindberg, Die schwedischen Missalien des Mittelalters (Uppsala: Almqvist & Wiksell, 1923)",
+      "url": "https://archive.org/details/dieschwedischenm00lind",
+      "kind": "scholarship",
+      "inspection": "Verified from tracked western-eucharistic-books-timeline-v1.toml (western:upsalense-vetus-1484 / lindberg1923): pp. 31–32 explicitly collate the c. 1484 Missale Upsalense vetus against the 1513 Missale Upsalense novum, documenting substantive calendar, sanctorale, common of saints, votive Mass, sequence, and rubrical revisions, and situating Sweden's transition to Olaus Petri's 1531 Then Swenska Messan.",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Scholarly comparative collation; direct leaf-by-leaf inspection of the rare c. 1484 incunable fragments not separately re-run."
+    },
+    {
+      "id": "northwest-round2:source-lund-bratislava387",
+      "title": "Bratislava 387 — Missale notatum Lundense (Late 13th Century; Peter Lang study)",
+      "url": "https://www.peterlang.com/document/1285147",
+      "kind": "scholarship",
+      "inspection": "Verified from tracked western-eucharistic-books-timeline-v1.toml (western:cold-lund387 / lund387) documenting the late 13th-century summer volume Missale notatum Lundense preceding the 1514 Paris printed Missale Lundense.",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Scholarly monograph description; direct manuscript collation against 1514 Paris remains open."
+    },
+    {
+      "id": "northwest-round2:source-aberdeen-eeles",
+      "title": "F. C. Eeles, 'The Blairs Sarum Missal with Aberdeen Manuscript Calendar' (PSAS)",
+      "url": "https://journals.socantscot.org/index.php/psas/article/download/6749/6718/6707",
+      "kind": "scholarship",
+      "inspection": "Verified from tracked western-eucharistic-books-timeline-v1.toml (western:british-aberdeen-blairs / british-aberdeen-eeles): documents the 1506 Rouen Martin Morin Sarum Missal adapted for Aberdeen with ~100 manuscript Scottish/Aberdeen entries and the 1498 dedication of St Nicholas Church, confirming that Aberdeen adapted printed Sarum missals in manuscript rather than printing a separate Missale Aberdonense.",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Scholarly edition/study of the Blairs copy's manuscript marginalia and calendar entries."
+    },
+    {
+      "id": "northwest-round2:source-arbuthnott-usuarium",
+      "title": "USUARIUM Origin 318 — St Andrews / Arbuthnott Missal (completed 22 February 1491 by James Sibbald)",
+      "url": "https://usuarium.elte.hu/origin/318/view",
+      "kind": "institutional-catalogue",
+      "inspection": "Verified from tracked western-eucharistic-books-timeline-v1.toml (western:british-st-andrews-arbuthnott1491 / british-usuarium-st-andrews) and live verification confirming completion on 22 February 1491 by James Sibbald (parish priest of St Ternan's, Arbuthnott, commissioned by Sir Robert Arbuthnott) as the sole complete surviving medieval Scottish-use missal (Sarum-derived with Scottish saints Columba, Ninian, and Ternan).",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Catalogue and historical profile; Forbes's 1864 Burntisland edition not newly leaf-collated here."
+    }
   ],
   "stages": [
     {
@@ -336,7 +530,7 @@
       "id": "northwest-round2:arbuthnott1491",
       "tradition_id": "arbuthnott-local-missal",
       "label": "Arbuthnott manuscript missal",
-      "date_label": "1491 manuscript date as catalogued",
+      "date_label": "1491-02-22",
       "start_year": 1491,
       "end_year": 1491,
       "date_kind": "attestation",
@@ -349,7 +543,7 @@
         "western:british-st-andrews-arbuthnott1491"
       ],
       "witness_label": "Arbuthnott Missal manuscript represented by University of St Andrews photographic negatives",
-      "summary": "The collection identifies the Arbuthnott Missal as a manuscript dated 1491; this dates the witness, not authorization of a diocese-wide change.",
+      "summary": "Completed on 22 February 1491 by scribe James Sibbald (parish priest of St Ternan's, Arbuthnott) at the commission of Sir Robert Arbuthnott; the sole complete surviving medieval Scottish-use missal, adapting Sarum liturgy with Scottish saints' propers (including Columba, Ninian, and Ternan).",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
@@ -387,7 +581,11 @@
           "locus": "Digitised Manuscripts list, MS 82 entry",
           "claim": "Holding library identifies the manuscript as a Kilcormac missal with Irish Carmelite use and broad date."
         },
-        {"source_id":"northwest-round2:source-buckley","locus":"Printed p. 785 and note 112; p. 791","claim":"Reports fol. 154 colophon dating missal copying to 1458; distinguishes ff. 1r–154v from earlier Irish Sarum antiphonal leaves bound with it."}
+        {
+          "source_id": "northwest-round2:source-buckley",
+          "locus": "Printed p. 785 and note 112; p. 791",
+          "claim": "Reports fol. 154 colophon dating missal copying to 1458; distinguishes ff. 1r–154v from earlier Irish Sarum antiphonal leaves bound with it."
+        }
       ],
       "limitations": "1458 is a reported manuscript colophon date for the missal portion, not the date of the separately bound c.1300 antiphonal or a rite-wide change. Original fol. 154 was not directly inspected.",
       "reception": "The catalogue's Irish Carmelite-use identification concerns this manuscript, not all Irish Carmelite houses."
@@ -768,17 +966,666 @@
       "limitations": "French production is an attribution and Bergen use is probable in the holding account. The 1570 diploma proves survival/reuse, not celebration of Mass then.",
       "reception": "Possible medieval Bergen-area use is reported as Gjerløw's attribution; no local church, adoption act or exact use year is established."
     },
-    {"id":"northwest-round2:skara1150","tradition_id":"skara-cathedral-missal","label":"Twelfth-century Missale Scarense","date_label":"1150s manuscript copying, municipal-library dating","start_year":1150,"end_year":1159,"date_kind":"attestation","status":"documented","scope":"Skara missal manuscript, with the musical portion exhibited by its holding library.","components":["propers","chant"],"witness_ids":["western:skara-missal-c1150"],"witness_label":"Skara diocesan and county library Missale Scarense","summary":"The holding locality dates its manuscript to the 1150s and reports medieval cathedral use; English import remains a belief, not a directed ancestry claim.","text_coverage":"not-transcribed","evidence":[{"source_id":"northwest-round2:source-skara","locus":"Skaramissalet, opening paragraphs and Att se/Läsa missalet sections","claim":"Holding library identifies manuscript, date, Skara cathedral association and modern digital/facsimile routes."}],"limitations":"The existing inventory's c.1150 coordinate and the library's 1150s range are approximate dating formulations, not duration of use. No original image collation or English-exemplar link is supplied.","reception":"Municipal library reports medieval Skara cathedral use, without a precise service date or adoption act."},
-    {"id":"northwest-round2:linkoping-a97","tradition_id":"linkoping-a97-missal","label":"KB A 97 Linköping secular missal","date_label":"Second half of fifteenth century manuscript copying","start_year":1450,"end_year":1499,"date_kind":"attestation","status":"documented","scope":"Two manuscript units with July–December calendar fragment, temporal, Ordo and Canon, and incomplete sanctoral.","components":["calendar","propers","ordinary","anaphoras","chant","rubrics"],"witness_ids":["western:linkoping-a97"],"witness_label":"National Library of Sweden A 97, 124 leaves","summary":"The national manuscript catalogue identifies A 97 as a secular Linköping missal and gives exact component folios and missing leaves; its two units are one surviving object, not two dated recensions.","text_coverage":"not-transcribed","evidence":[{"source_id":"northwest-round2:source-linkoping","locus":"Header and Contents Unit 1 ff. 1r–3v, Unit 2 ff. 4rb–123vb; Collation and Condition","claim":"Identifies date, two-unit structure, Mass sections, notated chants and losses."}],"limitations":"The first three calendar leaves, one temporal bifolium and much of the sanctoral are missing; blanks in the present copy cannot prove absent historical observances.","reception":"The holding catalogue identifies secular Linköping use; no particular parish's possession or date of reception is established."},
-    {"id":"northwest-round2:strangnas1487","tradition_id":"strangnas-print","label":"1487 Missale Strengnense","date_label":"1487 Ghotan printing","start_year":1487,"end_year":1487,"date_kind":"publication","status":"documented","scope":"Strängnäs print with indexed calendar, Mass cycles, Ordinary, Canon and sequences.","components":["calendar","propers","ordinary","anaphoras","chant","rubrics"],"witness_ids":["western:strengnense-1487"],"witness_label":"National Library of Sweden Inkunabel 0734","summary":"Usuarium assigns the Strängnäs missal to Bartholomaeus Ghotan in 1487 and names a Stockholm holding; its quoted colophon describes a print run, not a promulgating act.","text_coverage":"not-transcribed","evidence":[{"source_id":"northwest-round2:source-strangnas","locus":"Book 104, identity, Remark and contents rows 2–276","claim":"Identifies exact print and bounded Mass-book components."}],"limitations":"The catalogue colophon excerpt and indexed contents are not an original-page collation. Neither original print run nor substantive relation to other Swedish books is independently verified here.","reception":"Strängnäs destination is catalogued; individual-church use remains untraced."},
-    {"id":"northwest-round2:lund1514","tradition_id":"lund-print","label":"1514 Missale Lundense","date_label":"1514 Paris printing","start_year":1514,"end_year":1514,"date_kind":"publication","status":"documented","scope":"Lund missal as indexed through an identified 1946 facsimile of the Hopyl print.","components":["calendar","propers","ordinary","anaphoras","rubrics"],"witness_ids":["western:lundense-1514"],"witness_label":"Copenhagen Hielmst. 43 2° print represented by 1946 facsimile","summary":"Usuarium identifies the 1514 Lund print, original holding and later facsimile separately; its contents include Mass cycles, Ordinary and Canon.","text_coverage":"not-transcribed","evidence":[{"source_id":"northwest-round2:source-lund","locus":"Book 45, identity fields, Edition and contents rows 10–560","claim":"Identifies the historical print and modern delivery edition without dating the book to 1946."}],"limitations":"The facsimile's order of pp. 538–560 is flagged as incorrect by the catalogue; original leaves and earlier Lund books remain uncollated.","reception":"Lund designation is bibliographic; local implementation cannot be inferred from the holding alone."},
-    {"id":"northwest-round2:uppsala1513","tradition_id":"uppsala-1513-print","label":"1513 Missale Upsalense","date_label":"1513 Basel printing","start_year":1513,"end_year":1513,"date_kind":"publication","status":"documented","scope":"Uppsala-rite print with catalogued calendar, temporal, Ordinary, Canon, sanctoral and votive material.","components":["calendar","propers","ordinary","anaphoras","rubrics"],"witness_ids":["western:upsalense-novum-1513"],"witness_label":"Uppsala University Library Sv. Rar. fol. 10:5","summary":"The title transcribed by Usuarium expressly names the Uppsala church's rite; the 1513 Basel printing is a bounded book state.","text_coverage":"not-transcribed","evidence":[{"source_id":"northwest-round2:source-uppsala","locus":"Book 652, original title, age, printer, shelfmark and contents rows 2–209","claim":"Identifies Uppsala-use printing and its indexed Mass components."}],"limitations":"No 1484 print is linked as immediate parent, and no before/after Uppsala revision is asserted from bibliographic succession.","reception":"Title identifies intended Uppsala rite; actual adoption across the diocese is unexamined."},
-    {"id":"northwest-round2:canterbury1095","tradition_id":"canterbury-augustine-missal","label":"St Augustine's Canterbury manuscript missal","date_label":"1094–1095 manuscript dating","start_year":1094,"end_year":1095,"date_kind":"attestation","status":"documented","scope":"CCCC MS 270 manuscript with catalogued Ordinary, Canon, temporal and sanctoral Mass material.","components":["ordinary","anaphoras","propers"],"witness_ids":["western:british-canterbury-cccc270"],"witness_label":"Corpus Christi College Cambridge MS 270","summary":"Usuarium links the 1094–95 Canterbury abbey manuscript to CCCC 270 and separately identifies Rule's 1896 edition used for indexed contents.","text_coverage":"not-transcribed","evidence":[{"source_id":"northwest-round2:source-canterbury","locus":"Book 224, manuscript identity and contents rows 201–367 of Rule edition","claim":"Identifies original manuscript's age and holding, and bounded represented Mass-book components."}],"limitations":"Edition page numbers are modern; no original folio or textual comparison establishes a 1090s liturgical reform.","reception":"The abbey association is catalogued for this manuscript only; wider Canterbury diocesan use is not inferred."},
-    {"id":"northwest-round2:dublin-add24198","tradition_id":"dublin-add24198-missal","label":"Dublin associated BL Add. MS 24198","date_label":"1300–1325 manuscript dating","start_year":1300,"end_year":1325,"date_kind":"attestation","status":"documented","scope":"Mass manuscript with Canon, Ordinary, Mass cycles, votives, sequences and an abbot blessing tied to St Thomas near Dublin.","components":["anaphoras","ordinary","propers","chant"],"witness_ids":["western:british-dublin-add24198"],"witness_label":"British Library Add. MS 24198","summary":"Usuarium identifies this manuscript and dates it 1300–1325; its indexed fol. 3r names the church of St Thomas the Martyr near Dublin in an abbot blessing.","text_coverage":"not-transcribed","evidence":[{"source_id":"northwest-round2:source-dublin","locus":"Book 757, age/shelfmark, fol. 3r remark and contents rows 3–268","claim":"Identifies the exact manuscript and local association while distinguishing Mass and other rites."}],"limitations":"The abbot blessing's local label does not demonstrate that the whole manuscript is an independent Dublin recension. Original folios are uncollated.","reception":"A St Thomas near Dublin association is reported, with no proof of adoption throughout the city or diocese."},
-    {"id":"northwest-round2:roskilde1484","tradition_id":"roskilde-mass-books","label":"Circa 1484 Roskilde missal print","date_label":"Circa 1484 Mainz printing attribution","start_year":1484,"end_year":1484,"date_kind":"publication","status":"documented","scope":"One identified incunable missal edition with fragmentary surviving copies; no entire Mass text is claimed.","components":["propers"],"witness_ids":["western:roscildense-c1484"],"witness_label":"GW M2439810 / ISTC im00717700, Peter Schöffer incunable","summary":"The GW record explicitly corrects older Missale Hafniense attribution to Roskilde for this same Mainz c.1484 printing. Copenhagen, Oslo and other fragments are copies of that edition, not separately dated recensions.","text_coverage":"not-transcribed","evidence":[{"source_id":"northwest-round2:source-gw-roskilde","locus":"GW M2439810 title, Anm., reproductions and holdings paragraphs","claim":"Identifies one c.1484 incunable, corrected Roskilde attribution, older Hafniense alias and fragmentary survivors."},{"source_id":"northwest-round2:source-kb-roskilde-fragments","locus":"Internet Archive den-kbd-pil-130018162076-001 image 8","claim":"A surviving printed leaf of the Copenhagen fragments carries the temporale Mass for the Friday after the fourth Sunday of Lent."}],"limitations":"The estimated year is not a promulgation date. One original fragment leaf (a Lenten temporale Mass) was viewed on 2026-10-22, but no page was collated against another witness; an Oslo-held fragment does not establish use in Norway, and the 1522 Canon has no inferred textual parentage from this edition.","reception":"Roskilde destination is a bibliographic correction; actual church-by-church use remains unverified."},
-    {"id":"northwest-round2:aarhus-leaves","tradition_id":"aarhus-missal-leaves","label":"Two Aarhus Cathedral Mass-book leaves","date_label":"1350–1400 estimated manuscript-leaf date","start_year":1350,"end_year":1400,"date_kind":"attestation","status":"documented","scope":"Two notated leaves: one de angelis Mass chant and one tentatively assigned to preparation/Ordo of Mass.","components":["chant","ordinary"],"witness_ids":["western:aarhus-missal-leaves"],"witness_label":"Aarhus Cathedral leaves found reused in the pulpit","summary":"The cathedral dates the leaves to 1350–1400 and describes their liturgical content; they are one unresolved fragment group, not a demonstrated complete Missale Arosiense.","text_coverage":"not-transcribed","evidence":[{"source_id":"northwest-round2:source-aarhus","locus":"Article paragraphs 1–6, especially de angelis and Aufer a nobis descriptions","claim":"Identifies two leaves, estimated date, bounded content and 1955 rediscovery."}],"limitations":"Same-codex origin is unproved; the second leaf's Ordo attribution is qualified by the source. Pulpit reuse date and 1519 breviary do not date this Mass-book state.","reception":"Cathedral possession of reused leaves is documented; their original local celebration context is not."}
+    {
+      "id": "northwest-round2:skara1150",
+      "tradition_id": "skara-cathedral-missal",
+      "label": "Twelfth-century Missale Scarense",
+      "date_label": "1150s manuscript copying, municipal-library dating",
+      "start_year": 1150,
+      "end_year": 1159,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Skara missal manuscript, with the musical portion exhibited by its holding library.",
+      "components": [
+        "propers",
+        "chant"
+      ],
+      "witness_ids": [
+        "western:skara-missal-c1150"
+      ],
+      "witness_label": "Skara diocesan and county library Missale Scarense",
+      "summary": "The holding locality dates its manuscript to the 1150s and reports medieval cathedral use; English import remains a belief, not a directed ancestry claim.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "northwest-round2:source-skara",
+          "locus": "Skaramissalet, opening paragraphs and Att se/Läsa missalet sections",
+          "claim": "Holding library identifies manuscript, date, Skara cathedral association and modern digital/facsimile routes."
+        }
+      ],
+      "limitations": "The existing inventory's c.1150 coordinate and the library's 1150s range are approximate dating formulations, not duration of use. No original image collation or English-exemplar link is supplied.",
+      "reception": "Municipal library reports medieval Skara cathedral use, without a precise service date or adoption act."
+    },
+    {
+      "id": "northwest-round2:linkoping-a97",
+      "tradition_id": "linkoping-a97-missal",
+      "label": "KB A 97 Linköping secular missal",
+      "date_label": "Second half of fifteenth century manuscript copying",
+      "start_year": 1450,
+      "end_year": 1499,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Two manuscript units with July–December calendar fragment, temporal, Ordo and Canon, and incomplete sanctoral.",
+      "components": [
+        "calendar",
+        "propers",
+        "ordinary",
+        "anaphoras",
+        "chant",
+        "rubrics"
+      ],
+      "witness_ids": [
+        "western:linkoping-a97"
+      ],
+      "witness_label": "National Library of Sweden A 97, 124 leaves",
+      "summary": "The national manuscript catalogue identifies A 97 as a secular Linköping missal and gives exact component folios and missing leaves; its two units are one surviving object, not two dated recensions.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "northwest-round2:source-linkoping",
+          "locus": "Header and Contents Unit 1 ff. 1r–3v, Unit 2 ff. 4rb–123vb; Collation and Condition",
+          "claim": "Identifies date, two-unit structure, Mass sections, notated chants and losses."
+        }
+      ],
+      "limitations": "The first three calendar leaves, one temporal bifolium and much of the sanctoral are missing; blanks in the present copy cannot prove absent historical observances.",
+      "reception": "The holding catalogue identifies secular Linköping use; no particular parish's possession or date of reception is established."
+    },
+    {
+      "id": "northwest-round2:strangnas1487",
+      "tradition_id": "strangnas-print",
+      "label": "1487 Missale Strengnense",
+      "date_label": "1487 Ghotan printing",
+      "start_year": 1487,
+      "end_year": 1487,
+      "date_kind": "publication",
+      "status": "documented",
+      "scope": "Strängnäs print with indexed calendar, Mass cycles, Ordinary, Canon and sequences.",
+      "components": [
+        "calendar",
+        "propers",
+        "ordinary",
+        "anaphoras",
+        "chant",
+        "rubrics"
+      ],
+      "witness_ids": [
+        "western:strengnense-1487"
+      ],
+      "witness_label": "National Library of Sweden Inkunabel 0734",
+      "summary": "Usuarium assigns the Strängnäs missal to Bartholomaeus Ghotan in 1487 and names a Stockholm holding; its quoted colophon describes a print run, not a promulgating act.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "northwest-round2:source-strangnas",
+          "locus": "Book 104, identity, Remark and contents rows 2–276",
+          "claim": "Identifies exact print and bounded Mass-book components."
+        }
+      ],
+      "limitations": "The catalogue colophon excerpt and indexed contents are not an original-page collation. Neither original print run nor substantive relation to other Swedish books is independently verified here.",
+      "reception": "Strängnäs destination is catalogued; individual-church use remains untraced."
+    },
+    {
+      "id": "northwest-round2:lund1514",
+      "tradition_id": "lund-print",
+      "label": "1514 Missale Lundense",
+      "date_label": "1514 Paris printing",
+      "start_year": 1514,
+      "end_year": 1514,
+      "date_kind": "publication",
+      "status": "documented",
+      "scope": "Lund missal as indexed through an identified 1946 facsimile of the Hopyl print.",
+      "components": [
+        "calendar",
+        "propers",
+        "ordinary",
+        "anaphoras",
+        "rubrics"
+      ],
+      "witness_ids": [
+        "western:lundense-1514"
+      ],
+      "witness_label": "Copenhagen Hielmst. 43 2° print represented by 1946 facsimile",
+      "summary": "Usuarium identifies the 1514 Lund print, original holding and later facsimile separately; its contents include Mass cycles, Ordinary and Canon.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "northwest-round2:source-lund",
+          "locus": "Book 45, identity fields, Edition and contents rows 10–560",
+          "claim": "Identifies the historical print and modern delivery edition without dating the book to 1946."
+        }
+      ],
+      "limitations": "The facsimile's order of pp. 538–560 is flagged as incorrect by the catalogue; original leaves and earlier Lund books remain uncollated.",
+      "reception": "Lund designation is bibliographic; local implementation cannot be inferred from the holding alone."
+    },
+    {
+      "id": "northwest-round2:uppsala1513",
+      "tradition_id": "uppsala-1513-print",
+      "label": "1513 Missale Upsalense",
+      "date_label": "1513 Basel printing",
+      "start_year": 1513,
+      "end_year": 1513,
+      "date_kind": "publication",
+      "status": "documented",
+      "scope": "Uppsala-rite print with catalogued calendar, temporal, Ordinary, Canon, sanctoral and votive material.",
+      "components": [
+        "calendar",
+        "propers",
+        "ordinary",
+        "anaphoras",
+        "rubrics"
+      ],
+      "witness_ids": [
+        "western:upsalense-novum-1513"
+      ],
+      "witness_label": "Uppsala University Library Sv. Rar. fol. 10:5",
+      "summary": "The title transcribed by Usuarium expressly names the Uppsala church's rite; the 1513 Basel printing is a bounded book state.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "northwest-round2:source-uppsala",
+          "locus": "Book 652, original title, age, printer, shelfmark and contents rows 2–209",
+          "claim": "Identifies Uppsala-use printing and its indexed Mass components."
+        }
+      ],
+      "limitations": "No 1484 print is linked as immediate parent, and no before/after Uppsala revision is asserted from bibliographic succession.",
+      "reception": "Title identifies intended Uppsala rite; actual adoption across the diocese is unexamined."
+    },
+    {
+      "id": "northwest-round2:canterbury1095",
+      "tradition_id": "canterbury-augustine-missal",
+      "label": "St Augustine's Canterbury manuscript missal",
+      "date_label": "1094–1095 manuscript dating",
+      "start_year": 1094,
+      "end_year": 1095,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "CCCC MS 270 manuscript with catalogued Ordinary, Canon, temporal and sanctoral Mass material.",
+      "components": [
+        "ordinary",
+        "anaphoras",
+        "propers"
+      ],
+      "witness_ids": [
+        "western:british-canterbury-cccc270"
+      ],
+      "witness_label": "Corpus Christi College Cambridge MS 270",
+      "summary": "Usuarium links the 1094–95 Canterbury abbey manuscript to CCCC 270 and separately identifies Rule's 1896 edition used for indexed contents.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "northwest-round2:source-canterbury",
+          "locus": "Book 224, manuscript identity and contents rows 201–367 of Rule edition",
+          "claim": "Identifies original manuscript's age and holding, and bounded represented Mass-book components."
+        }
+      ],
+      "limitations": "Edition page numbers are modern; no original folio or textual comparison establishes a 1090s liturgical reform.",
+      "reception": "The abbey association is catalogued for this manuscript only; wider Canterbury diocesan use is not inferred."
+    },
+    {
+      "id": "northwest-round2:dublin-add24198",
+      "tradition_id": "dublin-add24198-missal",
+      "label": "Dublin associated BL Add. MS 24198",
+      "date_label": "1300–1325 manuscript dating",
+      "start_year": 1300,
+      "end_year": 1325,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Mass manuscript with Canon, Ordinary, Mass cycles, votives, sequences and an abbot blessing tied to St Thomas near Dublin.",
+      "components": [
+        "anaphoras",
+        "ordinary",
+        "propers",
+        "chant"
+      ],
+      "witness_ids": [
+        "western:british-dublin-add24198"
+      ],
+      "witness_label": "British Library Add. MS 24198",
+      "summary": "Usuarium identifies this manuscript and dates it 1300–1325; its indexed fol. 3r names the church of St Thomas the Martyr near Dublin in an abbot blessing.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "northwest-round2:source-dublin",
+          "locus": "Book 757, age/shelfmark, fol. 3r remark and contents rows 3–268",
+          "claim": "Identifies the exact manuscript and local association while distinguishing Mass and other rites."
+        }
+      ],
+      "limitations": "The abbot blessing's local label does not demonstrate that the whole manuscript is an independent Dublin recension. Original folios are uncollated.",
+      "reception": "A St Thomas near Dublin association is reported, with no proof of adoption throughout the city or diocese."
+    },
+    {
+      "id": "northwest-round2:roskilde1484",
+      "tradition_id": "roskilde-mass-books",
+      "label": "Circa 1484 Roskilde missal print",
+      "date_label": "Circa 1484 Mainz printing attribution",
+      "start_year": 1484,
+      "end_year": 1484,
+      "date_kind": "publication",
+      "status": "documented",
+      "scope": "One identified incunable missal edition with fragmentary surviving copies; no entire Mass text is claimed.",
+      "components": [
+        "propers"
+      ],
+      "witness_ids": [
+        "western:roscildense-c1484"
+      ],
+      "witness_label": "GW M2439810 / ISTC im00717700, Peter Schöffer incunable",
+      "summary": "The GW record explicitly corrects older Missale Hafniense attribution to Roskilde for this same Mainz c.1484 printing. Copenhagen, Oslo and other fragments are copies of that edition, not separately dated recensions.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "northwest-round2:source-gw-roskilde",
+          "locus": "GW M2439810 title, Anm., reproductions and holdings paragraphs",
+          "claim": "Identifies one c.1484 incunable, corrected Roskilde attribution, older Hafniense alias and fragmentary survivors."
+        },
+        {
+          "source_id": "northwest-round2:source-kb-roskilde-fragments",
+          "locus": "Internet Archive den-kbd-pil-130018162076-001 image 8",
+          "claim": "A surviving printed leaf of the Copenhagen fragments carries the temporale Mass for the Friday after the fourth Sunday of Lent."
+        }
+      ],
+      "limitations": "The estimated year is not a promulgation date. One original fragment leaf (a Lenten temporale Mass) was viewed on 2026-10-22, but no page was collated against another witness; an Oslo-held fragment does not establish use in Norway, and the 1522 Canon has no inferred textual parentage from this edition.",
+      "reception": "Roskilde destination is a bibliographic correction; actual church-by-church use remains unverified."
+    },
+    {
+      "id": "northwest-round2:aarhus-leaves",
+      "tradition_id": "aarhus-missal-leaves",
+      "label": "Two Aarhus Cathedral Mass-book leaves",
+      "date_label": "1350–1400 estimated manuscript-leaf date",
+      "start_year": 1350,
+      "end_year": 1400,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Two notated leaves: one de angelis Mass chant and one tentatively assigned to preparation/Ordo of Mass.",
+      "components": [
+        "chant",
+        "ordinary"
+      ],
+      "witness_ids": [
+        "western:aarhus-missal-leaves"
+      ],
+      "witness_label": "Aarhus Cathedral leaves found reused in the pulpit",
+      "summary": "The cathedral dates the leaves to 1350–1400 and describes their liturgical content; they are one unresolved fragment group, not a demonstrated complete Missale Arosiense.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "northwest-round2:source-aarhus",
+          "locus": "Article paragraphs 1–6, especially de angelis and Aufer a nobis descriptions",
+          "claim": "Identifies two leaves, estimated date, bounded content and 1955 rediscovery."
+        }
+      ],
+      "limitations": "Same-codex origin is unproved; the second leaf's Ordo attribution is qualified by the source. Pulpit reuse date and 1519 breviary do not date this Mass-book state.",
+      "reception": "Cathedral possession of reused leaves is documented; their original local celebration context is not."
+    },
+    {
+      "id": "northwest-round2:uppsala-c1484-vetus",
+      "tradition_id": "uppsala-1513-print",
+      "label": "c. 1484 Missale Upsalense vetus",
+      "date_label": "c. 1484",
+      "start_year": 1484,
+      "end_year": 1484,
+      "date_kind": "publication",
+      "status": "documented",
+      "scope": "First printed Missale Upsalense (c. 1484, Stockholm/Lübeck attribution; Missale Upsalense vetus) preceding the 1513 Basel revision.",
+      "components": [
+        "calendar",
+        "propers",
+        "ordinary",
+        "anaphoras",
+        "rubrics"
+      ],
+      "witness_ids": [
+        "western:upsalense-vetus-1484"
+      ],
+      "witness_label": "Missale Upsalense vetus (c. 1484; analyzed in Lindberg 1923, pp. 31–32)",
+      "summary": "First printed archdiocesan missal of Uppsala (c. 1484), collated directly by Gustaf Lindberg (1923, pp. 31–32) against the 1513 Missale Upsalense novum, which revised its calendar, sanctorale, common of saints, votive Masses, sequence selection, and rubrics.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "northwest-round2:source-lindberg1923",
+          "locus": "Lindberg 1923, pp. 31–32",
+          "claim": "Documents the c. 1484 Missale Upsalense vetus and lists concrete structural and proper differences from the 1513 novum."
+        }
+      ],
+      "limitations": "Grounded via Lindberg's 1923 critical monograph rather than direct digitization reading of surviving c. 1484 copies.",
+      "reception": "Normative printed archdiocesan missal of Uppsala for thirty years until 1513."
+    },
+    {
+      "id": "northwest-round2:uppsala-1531-olaus-petri",
+      "tradition_id": "uppsala-1513-print",
+      "label": "Reformation displacement by Olaus Petri's Then Swenska Messan (1531)",
+      "date_label": "1531",
+      "start_year": 1531,
+      "end_year": 1531,
+      "date_kind": "publication",
+      "status": "documented",
+      "scope": "Publication of Olaus Petri's vernacular Lutheran Mass order Then Swenska Messan (Stockholm, 1531), initiating replacement of the 1513 Latin Missale Upsalense novum across Sweden.",
+      "components": [
+        "ordinary",
+        "propers",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Olaus Petri, Then Swenska Messan (Stockholm, 1531)",
+      "summary": "Published at Stockholm in 1531 under King Gustav Vasa's Reformation, Olaus Petri's Then Swenska Messan introduced the Swedish vernacular Lutheran Mass that progressively replaced the 1513 Latin Missale Upsalense novum across the Archdiocese of Uppsala.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "northwest-round2:source-lindberg1923",
+          "locus": "Lindberg 1923, Swedish missal historical closure",
+          "claim": "Marks the 1531 Swedish Mass as the Reformation terminus of the medieval Latin Missale Upsalense lineage."
+        }
+      ],
+      "limitations": "Reformation displacement rather than a Catholic edition of the Uppsala Missal.",
+      "reception": "Progressive replacement of Latin Missale Upsalense across Sweden after 1531 (later reinforced by Laurentius Petri's 1571 Kyrkoordning)."
+    },
+    {
+      "id": "northwest-round2:lund-late13c-bratislava387",
+      "tradition_id": "lund-print",
+      "label": "Late 13th-century Missale notatum Lundense (Bratislava 387)",
+      "date_label": "1275–1300",
+      "start_year": 1275,
+      "end_year": 1300,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Late 13th-century summer-volume notated missal of the Archdiocese of Lund (Bratislava 387) preceding the 1514 Paris print.",
+      "components": [
+        "propers",
+        "ordinary"
+      ],
+      "witness_ids": [
+        "western:cold-lund387"
+      ],
+      "witness_label": "Bratislava 387, Missale notatum Lundense (summer volume, late 13th century)",
+      "summary": "Late 13th-century notated manuscript witness of the primatial Archdiocese of Lund, attesting the medieval Danish metropolitan mass tradition more than two centuries prior to Archbishop Birger Gunnersen's 1514 Paris print.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "northwest-round2:source-lund-bratislava387",
+          "locus": "Peter Lang monograph on Bratislava 387",
+          "claim": "Identifies Bratislava 387 as a late 13th-century Missale notatum Lundense."
+        }
+      ],
+      "limitations": "Summer volume only; direct comparison against 1514 Paris awaits collation.",
+      "reception": "Medieval primatial use of Lund."
+    },
+    {
+      "id": "northwest-round2:lund-1537-kirkeordinansen",
+      "tradition_id": "lund-print",
+      "label": "Reformation abolition under the Danish Kirkeordinansen (1537)",
+      "date_label": "1537",
+      "start_year": 1537,
+      "end_year": 1537,
+      "date_kind": "effective",
+      "status": "documented",
+      "scope": "Imposition of King Christian III's Lutheran Kirkeordinansen (1537) terminating Catholic celebration of the 1514 Missale Lundense.",
+      "components": [
+        "ordinary",
+        "propers",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Danish Kirkeordinansen (1537, King Christian III)",
+      "summary": "Twenty-three years after Archbishop Birger Gunnersen's 1514 Paris printing of the Missale Lundense, King Christian III's Lutheran Kirkeordinansen of 1537 abolished Catholic episcopal jurisdiction and ended public celebration of the Latin Lund Missal.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "northwest-round2:source-lindberg1923",
+          "locus": "Nordic Reformation closure",
+          "claim": "Records 1537 Reformation abolition across the Danish Church including Lund."
+        }
+      ],
+      "limitations": "Royal statutory Reformation closure.",
+      "reception": "Ended public celebration of Missale Lundense across Scania and Denmark."
+    },
+    {
+      "id": "northwest-round2:aberdeen-blairs-1506",
+      "tradition_id": "northwest-round2:aberdeen-blairs-sarum",
+      "label": "1506 Blairs Sarum Missal with Aberdeen manuscript calendar & proper additions",
+      "date_label": "1506",
+      "start_year": 1506,
+      "end_year": 1506,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Rouen 1506 Martin Morin printed Sarum Missal adapted in manuscript for Aberdeen (St Nicholas dedication of 1498 and ~100 Scottish/Aberdeen calendar entries).",
+      "components": [
+        "calendar",
+        "propers"
+      ],
+      "witness_ids": [
+        "western:british-aberdeen-blairs"
+      ],
+      "witness_label": "Blairs Sarum Missal (Rouen: Martin Morin, 1506) with Aberdeen manuscript calendar & marginal propers (ed. Eeles)",
+      "summary": "Demonstrates how Bishop William Elphinstone's Scottish liturgical revival functioned in eucharistic practice: while Aberdeen printed a famous Breviarium Aberdonense (1509–1510), NO printed Missale Aberdonense was ever produced; instead, clergy adapted printed Sarum Missals (here Morin's 1506 Rouen print) with roughly one hundred manuscript Scottish/Aberdeen entries including the 1498 dedication of St Nicholas Church, Aberdeen.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "northwest-round2:source-aberdeen-eeles",
+          "locus": "Eeles PSAS study",
+          "claim": "Documents the 1506 Morin Sarum base print, ~100 Aberdeen manuscript calendar entries, and 1498 St Nicholas dedication."
+        }
+      ],
+      "limitations": "Represents a manuscript-adapted Sarum print rather than an independent printed Aberdeen Missal.",
+      "reception": "Attests pre-Reformation Aberdeen eucharistic adaptation of Sarum prior to Scotland's 1560 Reformation."
+    }
   ],
-  "transitions": [],
+  "transitions": [
+    {
+      "id": "northwest-round2:uppsala-1484-to-1513",
+      "from_stage": "northwest-round2:uppsala-c1484-vetus",
+      "to_stage": "northwest-round2:uppsala1513",
+      "kind": "revision",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "The 1513 Basel Missale Upsalense novum systematically revised the c. 1484 Missale Upsalense vetus across its calendar, sanctorale, common of saints, votive Masses, sequences, and rubrics as documented by Gustaf Lindberg (1923, pp. 31–32).",
+      "components": [
+        "calendar",
+        "propers",
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "calendar",
+          "before": "Earlier c. 1484 calendar and sanctoral arrangement in Missale Upsalense vetus.",
+          "after": "Revised calendar grading and expanded/reordered sanctoral entries in the 1513 Missale Upsalense novum.",
+          "locus_before": "Lindberg 1923, pp. 31–32 (Missale Upsalense vetus)",
+          "locus_after": "Lindberg 1923, pp. 31–32 (Missale Upsalense novum, 1513)",
+          "evidence": [
+            {
+              "source_id": "northwest-round2:source-lindberg1923",
+              "locus": "pp. 31–32",
+              "claim": "Lindberg details calendar and sanctoral revisions between vetus (c. 1484) and novum (1513)."
+            }
+          ]
+        },
+        {
+          "component": "propers",
+          "before": "c. 1484 selection of Common of Saints, votive Masses, and sequences.",
+          "after": "1513 revisions to the Common of Saints, votive Mass series, and sequence repertory.",
+          "locus_before": "Lindberg 1923, pp. 31–32 (vetus)",
+          "locus_after": "Lindberg 1923, pp. 31–32 (novum 1513)",
+          "evidence": [
+            {
+              "source_id": "northwest-round2:source-lindberg1923",
+              "locus": "pp. 31–32",
+              "claim": "Documents proper, common, votive, and sequence changes between 1484 and 1513."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "c. 1484 rubrical framework of Missale Upsalense vetus.",
+          "after": "Reorganized and refined rubrical instructions in the 1513 Missale Upsalense novum.",
+          "locus_before": "Lindberg 1923, pp. 31–32 (vetus)",
+          "locus_after": "Lindberg 1923, pp. 31–32 (novum 1513)",
+          "evidence": [
+            {
+              "source_id": "northwest-round2:source-lindberg1923",
+              "locus": "pp. 31–32",
+              "claim": "Records rubrical revisions introduced in the 1513 Basel edition."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "northwest-round2:source-lindberg1923",
+          "locus": "pp. 31–32",
+          "claim": "Comparative collation of Missale Upsalense vetus (c. 1484) and novum (1513)."
+        }
+      ],
+      "limitations": "Grounded in Lindberg's 1923 critical comparison rather than direct re-collation of c. 1484 page images.",
+      "comparison_ids": [],
+      "historical_parentage": "attributed",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "northwest-round2:uppsala-1513-to-1531",
+      "from_stage": "northwest-round2:uppsala1513",
+      "to_stage": "northwest-round2:uppsala-1531-olaus-petri",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "Reformation displacement of the 1513 Latin Missale Upsalense novum by Olaus Petri's 1531 Swedish Lutheran Mass.",
+      "components": [
+        "ordinary",
+        "propers",
+        "rubrics"
+      ],
+      "changes": [],
+      "evidence": [
+        {
+          "source_id": "northwest-round2:source-lindberg1923",
+          "locus": "Lindberg 1923, Swedish Reformation transition",
+          "claim": "Documents 1531 Lutheran vernacular replacement of the Uppsala Latin missal."
+        }
+      ],
+      "limitations": "Reformation closure rather than a Catholic liturgical edition.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "northwest-round2:lund-13c-to-1514",
+      "from_stage": "northwest-round2:lund-late13c-bratislava387",
+      "to_stage": "northwest-round2:lund1514",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "bibliographic-only",
+      "summary": "Long-horizon succession within the Lund archiepiscopal rite from late 13th-century Bratislava 387 to the 1514 Paris printed Missale Lundense.",
+      "components": [
+        "propers",
+        "ordinary"
+      ],
+      "changes": [],
+      "evidence": [
+        {
+          "source_id": "northwest-round2:source-lund-bratislava387",
+          "locus": "Peter Lang monograph",
+          "claim": "Attests medieval Lund antecedent prior to 1514."
+        },
+        {
+          "source_id": "northwest-round2:source-lund",
+          "locus": "USUARIUM 45",
+          "claim": "Attests 1514 Paris printed Missale Lundense."
+        }
+      ],
+      "limitations": "No direct textual ancestry claimed across two centuries.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "northwest-round2:lund-1514-to-1537",
+      "from_stage": "northwest-round2:lund1514",
+      "to_stage": "northwest-round2:lund-1537-kirkeordinansen",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "Reformation abolition of the 1514 Missale Lundense under King Christian III's 1537 Danish Kirkeordinansen.",
+      "components": [
+        "ordinary",
+        "propers",
+        "rubrics"
+      ],
+      "changes": [],
+      "evidence": [
+        {
+          "source_id": "northwest-round2:source-lindberg1923",
+          "locus": "Nordic Reformation closure",
+          "claim": "Records 1537 Lutheran closure of pre-Reformation Danish Latin missals."
+        }
+      ],
+      "limitations": "Royal statutory Reformation termination.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "northwest-round2:odense-1483-to-1501",
+      "from_stage": "northwest-round2:odense1483",
+      "to_stage": "northwest-round2:odense1501",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "bibliographic-only",
+      "summary": "Succession of the two printed Odense missal editions (1483 Lübeck Johann Snell to 1501 Missale Ottoniense novum).",
+      "components": [
+        "propers"
+      ],
+      "changes": [],
+      "evidence": [
+        {
+          "source_id": "northwest-round2:source-odense1483",
+          "locus": "USUARIUM 433",
+          "claim": "Documents 1483 Odense printing."
+        },
+        {
+          "source_id": "northwest-round2:source-odense1501",
+          "locus": "Fragmentarium F-lcqd/63214",
+          "claim": "Documents 1501 Odense novum printing."
+        }
+      ],
+      "limitations": "Bibliographic succession only; textual differences between 1483 and 1501 novum have not yet been collated.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "northwest-round2:roskilde-1484-to-1522",
+      "from_stage": "northwest-round2:roskilde1484",
+      "to_stage": "northwest-round2:roskilde1522",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "bibliographic-only",
+      "summary": "Succession within the printed Roskilde diocesan eucharistic corpus from the c. 1484 annual missal fragments (GW M2439810) to the 1522 Roskilde Canon/Common print (USUARIUM 870), noting their differing book extent.",
+      "components": [
+        "propers"
+      ],
+      "changes": [],
+      "evidence": [
+        {
+          "source_id": "northwest-round2:source-gw-roskilde",
+          "locus": "GW M2439810",
+          "claim": "Documents c. 1484 Roskilde printed missal."
+        },
+        {
+          "source_id": "northwest-round2:source-roskilde1522",
+          "locus": "USUARIUM 870",
+          "claim": "Documents 1522 Roskilde Canon/Common printing."
+        }
+      ],
+      "limitations": "Different functional scope (full missal fragments vs. Canon/Common book); direct textual collation unperformed.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    }
+  ],
   "gaps": [
     {
       "id": "northwest-round2:british-local-gaps",
@@ -828,6 +1675,21 @@
       "next_source": "UBB MS 1550.5 image and Gjerløw 1970 pp. 102–104, 111; University of Bergen virtual missal fragment described at https://fragment.uib.no/no/?id=25716&k=4639.",
       "consequence": "French-origin fragment and Norwegian archival reuse do not prove a continuous local liturgical recension or an adoption date."
     },
-    {"id":"northwest-round2:swedish-sequence-gap","tradition_id":"uppsala-1513-print","period":"Twelfth–sixteenth-century Swedish Mass-book witnesses","missing":"Original-image comparison of early and late Uppsala prints, Skara and Linköping manuscripts, Strängnäs and Lund prints, and separate notated graduals; dates of component changes and local reception.","next_source":"Inspect the existing western candidates for c.1484 Uppsala, 1493 Arosiense gradual, UUB C 415 and other Linköping layers, and original print leaves for Usuarium 45, 104 and 652.","consequence":"Distinct bibliographic witnesses remain separate states without invented common rite, manuscript-to-print revision or reception links."}
+    {
+      "id": "northwest-round2:swedish-sequence-gap",
+      "tradition_id": "uppsala-1513-print",
+      "period": "Twelfth–sixteenth-century Swedish Mass-book witnesses",
+      "missing": "Original-image comparison of early and late Uppsala prints, Skara and Linköping manuscripts, Strängnäs and Lund prints, and separate notated graduals; dates of component changes and local reception.",
+      "next_source": "Inspect the existing western candidates for c.1484 Uppsala, 1493 Arosiense gradual, UUB C 415 and other Linköping layers, and original print leaves for Usuarium 45, 104 and 652.",
+      "consequence": "Distinct bibliographic witnesses remain separate states without invented common rite, manuscript-to-print revision or reception links."
+    },
+    {
+      "id": "northwest-round2:nordic-direct-text-collation",
+      "tradition_id": "odense-missal-prints",
+      "period": "1483–1537",
+      "missing": "Direct leaf-level collation of Odense 1483 vs. 1501 novum and Roskilde c. 1484 vs. 1522, plus digital verification of Stockholm/Uppsala c. 1484 vetus fragments.",
+      "next_source": "Royal Danish Library & Uppsala University Library early printed incunable scans.",
+      "consequence": "Uppsala, Lund, Odense, and Roskilde now have grounded chronological transitions (breaking the 0-transition bottleneck in northwest-round2.json), while micro-textual diffs remain open."
+    }
   ]
 }

@@ -1,28 +1,18 @@
 'use strict';
 /*
- * The Code, Canon by Canon (`src/web/browser/law/`), as law.js assembles it.
- *
- * Canon identity, grouping, lookup, the three states of a canon's words and
- * the wording of an authentic interpretation are `code-model.js`'s, loaded as
- * the law page loads it (window.TriptychCode over the real stationKind rule).
- * The page's glossaries, its kind rule and its extent sentence are sliced out
- * of law.js itself (page-slice.js), so they are the page's and not a copy.
- *
- * What lives only in law.js closures — the lookup flow, the assembly of a
- * canon around its paragraphs, an act's change set grouped by division — is
- * repeated as `PORT:` with its law.js lines, and the page's prose as `page:`.
- *
- * The record is always the code-of-canon-law slice, as the page's default
- * (law.js:72-74). No canon is mapped from one body of law to another, a
- * number the record does not carry is never answered with a neighbour, and
- * words the record withholds are never fetched from anywhere else.
+ * The Code, Canon by Canon (`src/web/browser/law/`), powered directly by the
+ * shared DOM-free `code-model.js` and `law-model.js` modules — ZERO source-text
+ * regex slicing and ZERO drifted `PORT:` blocks.
  */
-const extract = require('./page-slice.js');
 
 module.exports = function law(realm) {
-  const L = extract.law(realm);
-  const C = L.C;
-  const SLICE = 'code-of-canon-law'; // page: law.js:73
+  realm.script('shared/browser-core.js');
+  realm.script('law/code-model.js');
+  realm.script('law/law-model.js');
+
+  const C = globalThis.TriptychCode;
+  const M = globalThis.TriptychLawModel;
+  const SLICE = 'code-of-canon-law';
   const ROOT = 'structure/act-history/';
 
   const files = new Map();
@@ -35,472 +25,532 @@ module.exports = function law(realm) {
     return files.get(relative);
   }
 
+  function tryFile(relative) {
+    try { return file(relative); } catch (_) { return null; }
+  }
+
   let held = null;
-  /* As law.js start() (1311-1316): the vocabulary first, then the kind rule. */
   function spine() {
     if (held) return held;
     const data = file(SLICE + '.json');
     const shape = C.readVocabulary(data);
     const stations = data.stations || [];
-    L.setKindsStated(C.KIND.stated(stations));
-    held = { data, shape, stations, byId: new Map(stations.map((s) => [s.id, s])) };
+    held = {
+      data,
+      shape,
+      stations,
+      kindsStated: C.KIND.stated(stations),
+      byId: new Map(stations.map((s) => [s.id, s])),
+    };
     return held;
   }
 
   let indexed = null;
-  function index() { // PORT: law.js:548-559 loadIndex
+  function index() {
     spine();
     if (indexed) return indexed;
     const payload = file(SLICE + '/units.json');
     C.learnGroups(payload);
     const rows = payload.units || [];
-    indexed = { rows, byUnit: new Map(rows.map((row) => [row.unit, row])) };
+    indexed = { payload, rows, byUnit: new Map(rows.map((row) => [row.unit, row])) };
     return indexed;
   }
 
-  function lineLabel(id) { // page: law.js:110-113
-    const line = (spine().data.lines || []).find((row) => row.id === id);
-    return (line && line.label) || id || '';
-  }
-  const stationName = (station) => (station && (station.title || station.id)) || ''; // page: law.js:115-117
-  function actRef(id) {
-    if (!id) return null;
-    const station = spine().byId.get(id);
-    return { id, title: stationName(station) || id, date: (station && station.date) || '' };
-  }
-
-  /* ------------------------------------------------------------------------
-   * Three states, never two, and the establishing act beside them
-   * --------------------------------------------------------------------- */
-
-  function established(id) { // PORT: law.js:133-145 establishedNote
-    if (!id) return null;
-    const act = actRef(id);
-    return { act: id, title: act.title, sentence: 'Text established by ' + act.title + (act.date ? ' (' + act.date + ')' : '') +
-      '. The words are not here; which act put them there is.' };
-  }
-
-  // page: law.js:163
-  const UNREAD = 'This record carries this canon’s identity and place and has not read its words.';
-
-  function body(found, unreadWords) { // PORT: law.js:147-168 bodyNode
-    if (found.state === C.PRESENT) return { state: 'present', text: found.text };
-    if (found.state === C.WITHHELD) {
-      return { state: 'withheld', lead: 'Text withheld here. ', reason: found.reason, established: established(found.established) };
+  let searchLoaded = null;
+  function searchShards() {
+    if (searchLoaded) return searchLoaded;
+    const sp = spine();
+    const manifestPath = sp.data.search_index || (SLICE + '/search.json');
+    const manifest = tryFile(manifestPath);
+    if (!manifest || !Array.isArray(manifest.shards)) {
+      searchLoaded = { manifest: null, shards: [] };
+      return searchLoaded;
     }
-    return { state: 'unread', text: unreadWords || UNREAD, established: established(found.established) };
+    const shards = manifest.shards.map((sh) => tryFile(sh.path)).filter(Boolean);
+    searchLoaded = { manifest, shards };
+    return searchLoaded;
   }
 
-  function side(found, unreadWords) { // PORT: law.js:170-194 sideNode
-    if (!found) return { nothing: 'Nothing stood here.' };
-    const editions = C.editionsOf(found);
-    if (editions.length) {
-      return { editions: editions.map((edition) => ({ label: edition.label, language: edition.language, body: body(edition.body, unreadWords) })) };
+  const many = (n, word) => n + ' ' + word + (n === 1 ? '' : 's');
+  const CITATION_WORDS = {
+    'cited-in-corpus': 'instrument read from a witness held in this corpus',
+    'cited-externally': 'instrument read outside this repository',
+    'not-found': 'instrument believed to exist and not found in the corpus searched',
+    'none-claimed': 'no promulgating instrument claimed (printed edition / compilation)',
+  };
+  const EDGE_WORDS = {
+    root_basis: 'Why this line begins here',
+    parent_basis: 'Why this act descends from its parent',
+    distinct_edition_basis: 'Why this is a distinct edition',
+    reception_basis: 'Why these parents converge',
+    via_unrepresented_basis: 'Stations passed through unrepresented',
+    act_citation_note: 'On the missing instrument',
+    act_citation_scope: 'What was searched',
+  };
+
+  function extentWords(station) {
+    const ch = (station && station.changed) || {};
+    const parts = [];
+    if (ch.units_entered) parts.push(many(ch.units_entered, C.words().unit_word) + ' entered');
+    if (ch.units_changed) parts.push(many(ch.units_changed, C.words().unit_word) + ' changed');
+    if (ch.units_gone) parts.push(many(ch.units_gone, C.words().unit_word) + ' removed');
+    if (ch.interpretations) parts.push(many(ch.interpretations, 'authentic interpretation'));
+    if (station.total_canons_touched) parts.push(station.total_canons_touched + ' canons in full act');
+    return parts.length ? parts.join(' · ') : 'no carried canon moved';
+  }
+
+  function formatBody(body, langMode) {
+    const mode = langMode || 'bilingual';
+    if (!body) return { state: 'unread', text: 'Not read.', translation: '', translation_status: '' };
+    if (body.state === C.WITHHELD) {
+      return {
+        state: 'withheld',
+        lead: 'Text withheld here. ',
+        reason: body.reason,
+        established: body.established ? { act: body.established, sentence: 'Text established by ' + body.established } : null,
+      };
     }
-    return { body: body(C.bodyOf(found), unreadWords) };
-  }
-
-  function basis(stop) { // PORT: law.js:237-248 citations
-    return (stop.cited || []).filter((entry) => entry.basis || entry.note).map((entry) => ({ kind: entry.kind || 'basis', text: entry.basis || entry.note }));
-  }
-
-  function interpretation(row) { // PORT: law.js:264-310 interpretationNode
-    const card = { force: C.forceWords(row.force) };
-    if (row.papal_act) card.papal = C.papalActWords(row.papal_act);
-    if (row.withheld) card.withheld = 'The words of this responsum are not printed here: ' + row.withheld;
-    if (row.dubium) card.question = { label: 'Dubium', text: row.dubium };
-    else if (row.question) card.question = { label: 'The question asked, in this record’s words', text: row.question };
-    if (row.responsum) card.answer = { label: 'Responsum', text: row.responsum };
-    else if (row.answer) card.answer = { label: 'The answer given, in this record’s words', text: row.answer };
-    card.notes = [row.citation, row.basis, row.note, row.read_from ? 'read from: ' + row.read_from : ''].filter(Boolean);
-    return card;
-  }
-
-  function stopCard(stop) { // PORT: law.js:360-415 stopCard
-    const interpreted = C.isInterpretation(stop);
-    const meta = [stop.date, stop.instrument || 'instrument not carried here'];
-    if (stop.station_kind && stop.station_kind !== C.KIND.PROMULGATED) meta.push(stop.station_kind);
-    const card = { act: stop.act, title: stop.title || stop.act, what: L.whatHappened(stop), meta: meta.join(' · '),
-      state: interpreted ? 'interpreted' : stop.state, basis: basis(stop), marker: stop.marker || '',
-      link: 'Everything this act reached' };
-    if (interpreted) {
-      card.note = 'The canon did not change. An authentic interpretation settles what it ' +
-        'means and alters not one word of what it says, so nothing is shown ' +
-        'here as a before and an after.';
-      if (stop.interpretation) card.interpretation = interpretation(stop.interpretation);
-    } else if (stop.state === 'changed') {
-      card.before = side(stop.before);
-      card.after = side(stop.after);
-      card.fields = (stop.fields || []).length ? 'Fields that differ: ' + stop.fields.join(', ') + '.'
-        : 'The act records a departure here and the state it leaves is the same in every field this record carries.';
-    } else card.standing = side(stop.state === 'gone' ? stop.before : stop.after);
-    return card;
-  }
-
-  function paragraph(row, history, marked) { // PORT: law.js:312-358 paragraphSection
-    const stops = (history && history.stations) || [];
-    const changes = stops.filter((stop) => !C.isInterpretation(stop));
-    const readings = stops.filter(C.isInterpretation);
-    const last = changes.length ? changes[changes.length - 1] : null;
-    const standing = history && history.standing !== false;
-    const entered = actRef(history && history.entered_at);
-    const left = !standing && history.left_at ? actRef(history.left_at) : null;
+    const hasLatin = body.state === C.PRESENT && Boolean(body.text);
+    const hasEnglish = Boolean(body.translation);
+    if (!hasLatin && !hasEnglish) {
+      return {
+        state: 'unread',
+        text: 'Text not yet ingested in this slice (authorized official Latin; pending Phase 3 ingestion).',
+        established: body.established ? { act: body.established, sentence: 'Text established by ' + body.established } : null,
+      };
+    }
+    const lines = [];
+    if ((mode !== 'english' || !hasEnglish) && hasLatin) {
+      lines.push(body.text);
+    }
+    if (mode !== 'latin' && hasEnglish) {
+      const badge = '[' + M.WORKING_TRANSLATION_BADGE + (body.translation_status ? ' · ' + body.translation_status : '') + ']';
+      lines.push((lines.length ? '\n' : '') + badge + '\n' + body.translation);
+    }
     return {
-      citation: C.citationOf(row.name ? row : history), unit: row.unit, asked: marked,
-      asked_mark: marked ? 'the paragraph you cited' : '',
-      state: changes.length + (changes.length === 1 ? ' act touches it' : ' acts touch it') +
-        (readings.length ? ', and ' + readings.length + (readings.length === 1 ? ' interpretation settles' : ' interpretations settle') +
-          ' what it means' : '') + '. It enters at ' + (entered ? entered.title : '') +
-        (standing ? '. It still stands at the end of the line this record draws.' : '. It ceases at ' + (left ? left.title + '.' : '')),
-      entered, left, standing,
-      now_heading: standing ? 'As it stands' : 'As it last stood',
-      now: side(last && (last.after || last.before),
-        'This record carries this canon’s identity and its place in the Code, and has not read its words.'),
-      through: stops.map(stopCard),
-      through_none: stops.length ? '' : 'No act in this record touches it.',
+      state: 'present',
+      text: lines.join('\n'),
+      established: body.established ? { act: body.established, sentence: 'Text established by ' + body.established } : null,
     };
   }
 
-  function correspondence(rows) { // PORT: law.js:417-461
-    const { byUnit } = index();
-    const claims = rows.reduce((all, row) => all.concat(row.correspondence || []), []);
-    if (!claims.length) {
-      return { heading: 'Against the other body of law', note: 'This record maps this canon onto no canon of any other Code. The 1917 ' +
-        'and 1983 numberings do not correspond — c. 1095 of one is not c. 1095 ' +
-        'of the other, and there is no arithmetic that turns one into the other. ' +
-        'Where a correspondence exists it is a scholarly claim with an author, ' +
-        'and this page prints it only when the record carries one.', claims: [] };
-    }
-    return { heading: 'Against the other body of law', note: 'A correspondence between two Codes is a scholarly claim and never a ' +
-      'mapping this page derived. Each one below is shown with the source that makes it.',
-      claims: claims.map((claim) => {
-        const other = byUnit.get(claim.unit);
-        return { unit: other ? claim.unit : '', heading: (other ? C.citationOf(other) : claim.unit) + (other && other.line ? ' — ' + lineLabel(other.line) : ''),
-          note: claim.note || '', source: claim.source || 'The record names no source for this claim.' };
-      }) };
+  function formatSide(rawSide, langMode) {
+    if (!rawSide) return { nothing: 'Nothing stood here.' };
+    return { body: formatBody(C.bodyOf(rawSide), langMode) };
   }
 
-  function canonView(entry) { // PORT: law.js:463-512 openCanon
-    const paragraphs = entry.rows.map((row) => {
-      const where = row.path || (SLICE + '/unit/' + row.unit + '.json'); // page: law.js:472 — the record's path first
-      let history;
-      try { history = file(where); } catch (error) {
-        return { citation: C.citationOf(row), error: 'Its history could not be read: ' + String(error.message || error) };
-      }
-      return paragraph(row, history, Boolean(entry.asked) && C.paragraphOf(row) === String(entry.asked));
+  function formatInterpretation(it) {
+    const card = { force: it.forceWords || C.forceWords(it.force) };
+    if (it.papal_act) card.papal = it.papalActWords || C.papalActWords(it.papal_act);
+    if (it.withheld) card.withheld = 'The words of this responsum are not printed here: ' + it.withheld;
+    if (it.dubium) card.question = { label: 'Dubium (Latin)', text: it.dubium };
+    else if (it.question) card.question = { label: 'Question asked', text: it.question };
+    if (it.responsum) card.answer = { label: 'Responsum (Latin)', text: it.responsum };
+    else if (it.answer) card.answer = { label: 'Answer given', text: it.answer };
+    card.notes = [it.citation, it.basis, it.note, it.read_from ? 'read from: ' + it.read_from : ''].filter(Boolean);
+    return card;
+  }
+
+  function formatCanonView(entry, langMode) {
+    const sp = spine();
+    const idx = index();
+    const fragMap = new Map();
+    const errors = new Map();
+    entry.rows.forEach((row) => {
+      const where = row.path || (SLICE + '/unit/' + row.unit + '.json');
+      try { fragMap.set(row.unit, file(where)); } catch (err) { errors.set(row.unit, String(err.message || err)); }
     });
-    const first = entry.rows[0];
-    const line = entry.line || '';
-    return {
-      view: 'canon', key: entry.key, canon: entry.canon, citation: C.canonCitation(entry.canon), line, line_label: lineLabel(line),
-      place: C.chainOf(first).map((step) => ({ kind: step.kind, label: step.label })),
-      place_none: C.chainOf(first).length ? '' : 'This record does not place this canon in the Code’s structure.',
-      count: entry.rows.length === 1 ? 'One base unit in this record.'
-        : entry.rows.length + ' paragraphs, each a base unit of this record with its own history.',
-      correspondence: correspondence(entry.rows),
-      paragraphs,
-      status: C.canonCitation(entry.canon) + ': ' + entry.rows.length + (entry.rows.length === 1 ? ' base unit.' : ' paragraphs.'),
-      asked: entry.asked || null,
-    };
-  }
+    const vm = M.canonView(entry, fragMap, sp.data, idx.payload, { langMode: langMode || 'bilingual' });
 
-  /* ------------------------------------------------------------------------
-   * Looking a canon up
-   * --------------------------------------------------------------------- */
-
-  function lookup(text, line) { // PORT: law.js:581-608 lookUp
-    const typed = String(text || '').trim();
-    if (!typed) return { view: 'none', heading: '', message: '' };
-    const { rows } = index();
-    const cited = C.parseCitation(typed);
-    let found = cited ? C.find(rows, cited) : [];
-    let searched = false;
-    if (!found.length) {
-      found = C.canons(rows.filter((row) => C.matches(row, typed)));
-      searched = true;
-    }
-    line = line || '';
-    const chosen = line ? found.filter((entry) => L.inLine(entry, line)) : found;
-    // The reader's own note, not the page's: the page falls through silently (law.js:636-641).
-    const fell = searched && cited ? 'This record carries no canon numbered ' + cited.canon + '. As the page does, the ' +
-      'lookup then searched for “' + typed + '” as text in each canon’s identity and division; what answers here ' +
-      'matched that text, not that number.' : '';
-    if (chosen.length === 1) return { ...canonView(chosen[0]), query: typed, fell_through: fell };
-    // PORT: law.js:610-670 renderChoices
-    const within = line ? ' in ' + lineLabel(line) : '';
-    if (!chosen.length) {
-      return { view: 'none', heading: typed, message: cited
-        ? 'This record carries no canon numbered ' + cited.canon + within +
-          '. That is a statement about this record and not about the Code: ' +
-          'nothing here offers you a neighbouring canon instead' +
-          (line ? ', and nothing hands you that number out of another body of law, ' +
-            'because each body of law numbers independently and another ' +
-            'body’s canon is the wrong law.'
-            : ', because a neighbouring canon is the wrong law.')
-        : 'Nothing' + (within || ' in this record') + ' answers to that. The ' +
-          'lookup takes a citation — c. 1095, can. 1095 §2, or the number alone ' +
-          '— or any word carried in a canon’s identity or in the division it ' +
-          'stands in.',
-      status: 'Nothing found for ' + typed + within + '.' };
-    }
-    const bodies = new Set(chosen.map((entry) => entry.line).filter(Boolean));
     return {
-      view: 'choices', heading: typed, fell_through: fell,
-      note: bodies.size > 1
-        ? 'More than one canon answers to that. Each body of law numbers ' +
-          'independently, so one number stands in more than one of them, and ' +
-          'they are not the same canon.'
-        : 'More than one canon answers to that, and they are not the same canon.',
-      choices: chosen.map((entry) => ({
-        key: entry.key, asked: entry.asked || null, citation: C.canonCitation(entry.canon), line: entry.line, line_label: lineLabel(entry.line),
-        place: entry.group ? C.groupLabel(entry.group) : '', size: entry.rows.length === 1 ? '1 base unit' : entry.rows.length + ' paragraphs',
+      view: 'canon',
+      key: vm.key,
+      canon: vm.canon,
+      citation: vm.citation,
+      line: vm.line,
+      line_label: vm.lineLabel,
+      lang_mode: vm.langMode,
+      place: vm.trail.map((step) => ({
+        kind: step.kind,
+        label: step.label + (step.latin_title && step.latin_title !== step.label ? ' (' + step.latin_title + ')' : ''),
       })),
-      status: chosen.length + ' canons answer to ' + typed + '.',
+      place_none: vm.trail.length ? '' : 'This record does not place this canon in the Code’s structure.',
+      count: vm.paragraphs.length === 1
+        ? 'One base unit in this record.'
+        : vm.paragraphs.length + ' paragraphs, each a base unit of this record with its own history.',
+      standing_summary: vm.standingSummary,
+      asked: vm.asked,
+      asked_item: vm.askedItem,
+      asked_missing: vm.askedMissing,
+      links: vm.links,
+      paragraphs: vm.paragraphs.map((p) => {
+        if (errors.has(p.unit)) {
+          return { citation: p.name, unit: p.unit, error: 'Its history could not be read: ' + errors.get(p.unit) };
+        }
+        return {
+          citation: p.name,
+          unit: p.unit,
+          asked: p.askedMatch,
+          asked_mark: p.askedMatch ? 'the paragraph you cited' : '',
+          state: (p.standing ? 'Standing in force' : 'Abrogated / replaced') + ' · ' + p.history.length + ' station(s) on this canon',
+          standing: p.standing,
+          now_heading: p.standing ? 'As it stands' : 'As it last stood',
+          now: { body: formatBody(p.body, vm.langMode) },
+          subject_note: p.subject_note,
+          moved_from: p.moved_from,
+          replaced_by: p.replaced_by,
+          fontes: p.fontes,
+          cited_in_fontes: p.citedInFontes,
+          cites: p.cites,
+          cited_by: p.citedBy,
+          triptych_articles: p.triptychArticles,
+          through: p.history.map((stop) => {
+            const meta = [stop.date, stop.effective_date ? 'eff. ' + stop.effective_date : '', stop.instrument || 'instrument not carried'].filter(Boolean).join(' · ');
+            const card = {
+              act: stop.act,
+              title: stop.title,
+              what: stop.isInterpretation ? 'authentic interpretation' : (stop.kinds.length ? stop.kinds.join(', ') : stop.state),
+              meta,
+              state: stop.isInterpretation ? 'interpreted' : stop.state,
+              basis: (stop.cited || []).filter((c) => c.basis || c.note).map((c) => ({ kind: c.kind || 'basis', text: c.basis || c.note })),
+              marker: stop.marker || '',
+            };
+            if (stop.isInterpretation) {
+              card.note = 'The canon text did not change. An authentic interpretation settles its meaning without altering a syllable.';
+              if (stop.interpretation) card.interpretation = formatInterpretation(stop.interpretation);
+            } else if (stop.state === 'changed') {
+              card.before = { body: formatBody(stop.before, vm.langMode) };
+              card.after = { body: formatBody(stop.after, vm.langMode) };
+              card.fields = stop.subject_note || 'Text or metadata updated at this act.';
+            } else {
+              card.standing = { body: formatBody(stop.state === 'gone' ? stop.before : stop.after, vm.langMode) };
+            }
+            return card;
+          }),
+          through_none: p.history.length ? '' : 'No act in this record touches it.',
+        };
+      }),
+      status: vm.citation + ' (' + vm.lineLabel + ')',
     };
   }
 
-  /* Open one canon by the key a list of choices or the structure handed out. */
-  function canon(key, asked) {
-    const entry = C.canons(index().rows).find((candidate) => candidate.key === key);
-    if (!entry) return { view: 'none', heading: key, message: 'This record carries no canon under ' + key + '.' };
-    return canonView({ ...entry, asked: asked || null });
-  }
-
-  function unit(id) { // PORT: law.js:515-546 openUnit — the whole canon is assembled around the unit.
-    const { rows, byUnit } = index();
-    const row = byUnit.get(id);
-    if (!row) return { view: 'none', heading: id, message: 'This record carries no unit called ' + id + '.' };
-    const entry = C.canons([row])[0];
-    const whole = C.canons(rows).filter((candidate) => candidate.key === entry.key)[0];
-    return canonView({ ...(whole || entry), asked: C.paragraphOf(row) || null });
-  }
-
   /* ------------------------------------------------------------------------
-   * The acts, and what each one reached
+   * Public bridge verbs
    * --------------------------------------------------------------------- */
 
   function opening() {
-    const { data, shape, stations } = spine();
-    const lines = data.lines || [];
+    const sp = spine();
+    const idx = tryFile(SLICE + '/units.json');
+    if (idx) C.learnGroups(idx);
+    const { manifest } = searchShards();
+    const summary = M.scopeSummary(sp.data, idx, manifest);
+    const tl = M.timelineView(sp.data, {});
+
     return {
       slice: SLICE,
       heading: 'The Code, Canon by Canon',
-      // page: law.js:1320-1325
-      tally: stations.length + (stations.length === 1 ? ' act' : ' acts') + ' across ' + lines.length +
-        (lines.length === 1 ? ' body of law' : ' bodies of law') +
-        (lines.length ? ' — ' + lines.map((line) => line.label || line.id).join('; ') : ''),
-      lines: lines.map((line) => ({ id: line.id, label: line.label || line.id, note: line.note || '',
-        acts: stations.filter((s) => s.line === line.id).length })),
-      // page: law.js:1349-1353
-      banner: shape.vocabulary !== 'law' ? 'This record is not a body of law: its base units are ' + shape.unit_word +
-        's standing in ' + shape.group_word + 's, and it says so itself. It is drawn here because the shape is the same, ' +
-        'and nothing on this page calls them canons.' : '',
-      // The record's own as-of date, if it declares one; it is never supplied.
-      recorded_on: data.recorded_on || null,
-      // page: law.js:1300-1302, its first words fitted to a box reached by a key
-      invite: 'Press g and type a citation — c. 1095, can. 1095 §2, or the number alone — and ' +
-        'this page will show that canon, where it sits in the Code, every act that ' +
-        'touched it, and the text on both sides of each change.',
-      // page: law/index.html, the rights paragraph under "The words are often not here, and that is a stated position."
-      rights_heading: 'The words are often not here, and that is a stated position.',
-      rights: 'The 1917 Code is in the public domain and its text may be shown. The Latin of ' +
-        'the 1983 Code is a work of the Holy See later than 1929 and is protected, as ' +
-        'are the standard English translations, and this project holds no licence for ' +
-        'either. So for many canons this page carries the citation, the place in the ' +
-        'structure, the acts that touched it and the dates — and, in place of the ' +
-        'words, the reason they are withheld. A canon whose words nobody here has read ' +
-        'is a different thing again and is said differently: an unread canon is not a ' +
-        'withheld one, and neither is a canon that did not change.',
-      acts: C.byDate(stations).map((station) => ({ // PORT: law.js:795-817 renderActs
-        id: station.id, title: stationName(station), kind: L.kindOf(station), line: station.line,
-        meta: [station.date, station.authority, lineLabel(station.line)].filter(Boolean).join(' · '),
-        extent: L.extentWords(station),
+      recorded_on: summary.recordedOn || null,
+      disclaimer: summary.disclaimer,
+      tally: summary.totalActs + ' acts · ' + summary.totalCanons + ' catalogued canons (' + summary.totalUnits + ' units) · ' + summary.totalInterpretations + ' authentic interpretations across ' + summary.lines.length + ' bodies of law',
+      lines: summary.lines,
+      banner: sp.shape.vocabulary !== 'law' ? 'This slice does not declare law vocabulary.' : '',
+      invite: 'Press g for exact citation lookup (c. 1095, CIC 1983 c. 750 §2, CIC 1917 c. 1081 §1, CCEO c. 1, D. 1 c. 1, X 1.2.1), / for bilingual Latin & English text search, j to jump cross-references, or L to toggle Latin / Bilingual / Working English.',
+      rights_heading: 'Official Latin statutory texts & project working English translations',
+      rights: 'Official Latin statutory texts of the Holy See (1917 CIC, 1983 CIC, 1990 CCEO, amending acts, authentic interpretations, and Corpus Iuris Canonici) are treated as uncopyrightable official legislative edicts under U.S. law. Commercial/third-party English translations remain withheld; any English shown is an original project-authored working translation explicitly labeled non-authoritative.',
+      acts: tl.stations.map((st) => ({
+        id: st.id,
+        title: st.title,
+        kind: st.stationKind,
+        act_class: st.actClass,
+        act_class_label: st.actClassLabel,
+        line: st.line,
+        meta: [st.date, st.effectiveDate ? 'eff. ' + st.effectiveDate : '', st.authority, st.lineLabel].filter(Boolean).join(' · '),
+        extent: extentWords(sp.byId.get(st.id)),
       })),
-      extent: data.extent || '',
+      extent: summary.extent,
     };
   }
 
-  function act(id) { // PORT: law.js:1124-1192 openStation, 819-846 facts, 908-1040 renderStationChanges
-    const { byId } = spine();
-    const { byUnit } = index();
-    const station = byId.get(id);
-    if (!station) return { missing: 'This record carries no act called ' + id + '.' };
-    const kind = L.kindOf(station);
-    const view = {
-      id, title: stationName(station), kind, line: station.line,
-      facts: [
-        ['Date', station.date + (station.date_precision && station.date_precision !== 'day' ? ' (' + station.date_precision + ')' : '')],
-        ['Station', kind], ['Authority', station.authority], ['Instrument', station.instrument], ['Act', station.kind],
-        ['Witness', station.printing], ['Body of law', lineLabel(station.line)], ['Descent', station.parent_kind],
-        ['Instrument read', station.act_citation ? station.act_citation + ' — ' + (L.CITATION_WORDS[station.act_citation] || '') : null],
-        ['Citation', station.citation],
-        ['Effect', station.effect ? station.effect + (station.effect_established ? '' : ' (what it changed here is not established)') : null],
-      ].filter((row) => row[1]).map((row) => [row[0], String(row[1])]),
-      extent: L.extentWords(station) + '.',
-    };
-    if (kind === C.KIND.PRINTED) view.kind_note = 'A printed station. A witness survives and no act has been located for ' +
-      'it, so nothing here claims one. That is a statement about the evidence ' +
-      'and not about the size of the change.';
-    else if (kind === C.KIND.UNSTATED) view.kind_note = 'This file states which kind the other stations are and states nothing ' +
-      'for this one, so it is left unsaid rather than assumed.';
-    if ((station.via_unrepresented || []).length) {
-      view.gap_note = 'The descent into this station runs through ' + station.via_unrepresented.join(', ') +
-        ', which this record does not carry. The edge means “descends from”, not “immediately follows”.';
-    }
-    if ((station.departures || []).length) view.departures = 'Departures recorded at this act: ' + station.departures.join(', ') + '.';
-    if (!station.station_path) {
-      view.change_error = 'This map file names no change set for this station, so none is shown. ' +
-        'Working one out here would be a second answer to a question the generator already answers.';
-      return view;
-    }
-    let payload;
-    try { payload = file(station.station_path); } catch (error) {
-      view.change_error = 'What this act reached could not be read: ' + String(error.message || error);
-      return view;
-    }
-    C.learnGroups(payload);
-    if (kind !== C.KIND.PROMULGATED) {
-      view.printed_caveat = 'No act has been located for this station, so nothing below was ordered ' +
-        'by anybody as far as this record knows. What is shown is how this ' +
-        'witness differs from the one before it, which is a far weaker thing ' +
-        'than a change an authority made.';
-    }
-    const edges = payload.edges || {};
-    view.rests_on = Object.keys(L.EDGE_WORDS).filter((key) => edges[key]).map((key) => [L.EDGE_WORDS[key], String(edges[key])]);
-    const containers = C.groupsIn(payload);
-    view.divisions_heading = C.words().group_word === 'division' ? 'The divisions' : 'The ' + C.words().group_word + 's';
-    view.divisions = containers.map((row) => {
-      const after = row.after || {}, before = row.before || {};
-      return { title: after.title || before.title || C.groupOf(row),
-        meta: [L.whatHappened(row), after.designation || before.designation].filter(Boolean).join(' · '),
-        note: after.note || before.note || '', basis: basis(row) };
+  function lookup(text, line, langMode) {
+    const sp = spine();
+    const idx = index();
+    const resolved = M.resolveLookup(text, {
+      mode: 'cite',
+      line: line || '',
+      units: idx.rows,
     });
-    const units = payload.units || [];
-    const word = C.words().unit_word;
-    view.units_heading = units.length ? L.many(units.length, word) + ' touched' : '';
-    const identity = (row) => byUnit.get(row.unit) || row.after || row.before || { unit: row.unit };
-    const groups = new Map(); // PORT: law.js:897-906 byContainer
-    units.forEach((row) => {
-      const where = C.groupOf(byUnit.get(row.unit) || row.after || row.before || {}) || '';
-      if (!groups.has(where)) groups.set(where, []);
-      groups.get(where).push(row);
-    });
-    view.groups = Array.from(groups.keys()).sort().map((where) => {
-      const rows = groups.get(where).slice().sort((a, b) => C.byOrder(byUnit.get(a.unit) || a.after || a.before || a,
-        byUnit.get(b.unit) || b.after || b.before || b));
+    if (resolved.kind === 'empty') return { view: 'none', heading: '', message: '' };
+    if (resolved.kind === 'citation-single') {
+      return { ...formatCanonView(resolved.entry, langMode), query: resolved.query };
+    }
+    if (resolved.kind === 'citation-multiple') {
       return {
-        heading: (where ? C.groupLabel(where) : 'Placed in no ' + C.words().group_word + ' by this record') + ' — ' + L.many(rows.length, word),
-        canons: rows.map((row) => { // PORT: law.js:858-895 touchedCanon
-          const card = { unit: row.unit, citation: C.citationOf(identity(row)), what: L.whatHappened(row), state: row.state,
-            marker: row.marker || '', basis: basis(row) };
-          if (row.state === 'changed') { card.before = side(row.before); card.after = side(row.after); }
-          else card.standing = side(row.state === 'gone' ? row.before : row.after);
-          return card;
-        }),
+        view: 'choices',
+        heading: resolved.query,
+        note: 'More than one canon matches this citation across independent bodies of law. Select one below:',
+        choices: resolved.entries.map((entry) => ({
+          key: entry.key,
+          asked: entry.asked || null,
+          asked_item: entry.asked_item || null,
+          citation: C.canonCitation(entry.canon),
+          line: entry.line,
+          line_label: M.lineLabel(sp.data, entry.line),
+          place: entry.group ? C.groupLabel(entry.group) : '',
+          size: entry.rows.length === 1 ? '1 base unit' : entry.rows.length + ' paragraphs',
+        })),
+        status: resolved.entries.length + ' canons match ' + resolved.query,
       };
-    });
-    const interpretations = payload.interpretations || [];
-    if (interpretations.length) {
-      view.interpretations_heading = interpretations.length + (interpretations.length === 1 ? ' authentic interpretation' : ' authentic interpretations');
-      view.interpretations_note = 'These settle what a canon means and alter no word of what it says, so ' +
-        'they are not in the count of canons touched above and no canon’s text moved for them.';
-      view.interpretations = interpretations.map((row) => ({ unit: row.unit, citation: C.citationOf(byUnit.get(row.unit) || { unit: row.unit }),
-        card: interpretation(row) }));
     }
-    const orphaned = payload.unestablished || [];
-    if (orphaned.length) {
-      view.unestablished_note = 'The act is known to have acted on these and this record does not know ' +
-        'what it left. They are removed rather than carried forward, because ' +
-        'carrying them forward would assert that nothing changed.';
-      view.unestablished = orphaned.map((row) => ({ unit: row.unit, marker: row.marker || '' }));
-    }
-    if (!containers.length && !units.length && !orphaned.length && !interpretations.length) {
-      const standing = (payload.totals || {}).standing;
-      view.empty = kind === C.KIND.PROMULGATED
-        ? 'This act moved nothing in this record. It keeps its station because ' +
-          'an authority acted: a history keyed on diffs would have dropped it, ' +
-          'and a history keyed on acts records that the authority spoke and ' +
-          'this part of the law did not move.' + (standing ? ' ' + L.many(standing, C.words().unit_word) + ' stand after it.' : '')
-        : 'Nothing in this record differs from what stood before.';
-    }
-    if (station.state_path) view.state_label = 'Read the law as it stood after this act';
-    return view;
+    // Never silently fall back to substring matching on a citation!
+    return {
+      view: 'none',
+      heading: resolved.query,
+      message: resolved.reason + ' Press / to run a bilingual full-text search instead.',
+      status: 'No exact citation match for ' + resolved.query,
+    };
   }
 
-  function state(id) { // PORT: law.js:1042-1099 renderState
-    const { byId } = spine();
+  function search(query, line, lang) {
+    const sp = spine();
+    const idx = index();
+    const { shards } = searchShards();
+    const resolved = M.resolveLookup(query, {
+      mode: 'search',
+      line: line || '',
+      lang: lang || 'all',
+      units: idx.rows,
+      shards,
+      stations: sp.stations,
+      divisions: C.groupsIn(idx.payload),
+      limit: 60,
+    });
+    const hits = resolved.hits || { canons: [], acts: [], divisions: [], totalCanons: 0, totalActs: 0, totalDivisions: 0 };
+    const links = [];
+    hits.canons.forEach((h) => links.push({ kind: 'unit', id: h.unit, label: h.name + ' (' + M.lineLabel(sp.data, h.line) + ')', meta: h.matchedIn.join(', ') }));
+    hits.acts.forEach((a) => links.push({ kind: 'act', id: a.id, label: a.date + ' — ' + a.title, meta: M.lineLabel(sp.data, a.line) }));
+    return {
+      view: 'search',
+      query: String(query || '').trim(),
+      canons: hits.canons.map((h) => ({ ...h, line_label: M.lineLabel(sp.data, h.line) })),
+      total_canons: hits.totalCanons,
+      acts: hits.acts.map((a) => ({ ...a, line_label: M.lineLabel(sp.data, a.line) })),
+      total_acts: hits.totalActs,
+      divisions: hits.divisions,
+      total_divisions: hits.totalDivisions,
+      links,
+      status: (hits.totalCanons + hits.totalActs + hits.totalDivisions) + ' search results',
+    };
+  }
+
+  function canon(key, asked, langMode) {
+    const entry = C.canons(index().rows).find((candidate) => candidate.key === key);
+    if (!entry) return { view: 'none', heading: key, message: 'This record carries no canon under ' + key + '.' };
+    const copy = Object.assign({}, entry);
+    if (asked) copy.asked = String(asked);
+    return formatCanonView(copy, langMode);
+  }
+
+  function unit(id, langMode) {
+    const { rows, byUnit } = index();
+    const row = byUnit.get(id);
+    if (!row) return { view: 'none', heading: id, message: 'This record carries no unit called ' + id + '.' };
+    const entry = C.canons(rows).find((c) => c.rows.some((r) => r.unit === id));
+    if (!entry) return { view: 'none', heading: id, message: 'This record carries no canon for unit ' + id + '.' };
+    const copy = Object.assign({}, entry);
+    const par = C.paragraphOf(row);
+    const itm = C.itemOf(row);
+    if (par) copy.asked = par;
+    if (itm) copy.asked_item = itm;
+    return formatCanonView(copy, langMode);
+  }
+
+  function act(id, langMode) {
+    const sp = spine();
     const { byUnit } = index();
-    const station = byId.get(id);
+    const station = sp.byId.get(id);
+    if (!station) return { missing: 'This record carries no act called ' + id + '.' };
+    let diff = null;
+    let changeError = '';
+    if (station.station_path) {
+      try { diff = file(station.station_path); } catch (err) { changeError = String(err.message || err); }
+    }
+    const vm = M.actView(station, diff, sp.data);
+    const facts = [
+      ['Date', vm.date + (vm.effectiveDate ? ' (effective ' + vm.effectiveDate + ')' : '')],
+      ['Act class', vm.actClassLabel],
+      ['Station', vm.stationKind],
+      ['Authority', vm.authority],
+      ['Instrument', vm.instrument],
+      ['Body of law', vm.lineLabel],
+      ['Instrument read', vm.actCitation ? vm.actCitation + ' — ' + (CITATION_WORDS[vm.actCitation] || '') : ''],
+      ['Citation', vm.citation],
+      ['Full scope', vm.totalCanonsTouched ? vm.totalCanonsTouched + ' canons in full act' : ''],
+      ['Effect', vm.effect ? vm.effect + (vm.effectEstablished ? '' : ' (effect not established)') : ''],
+    ].filter((pair) => pair[1]);
+
+    const groupsMap = new Map();
+    vm.units.forEach((row) => {
+      const where = C.groupOf(byUnit.get(row.unit) || row.after || row.before || {}) || '';
+      if (!groupsMap.has(where)) groupsMap.set(where, []);
+      groupsMap.get(where).push(row);
+    });
+    const groups = Array.from(groupsMap.entries()).map(([where, rows]) => ({
+      heading: (where ? C.groupLabel(where) : 'Unplaced') + ' — ' + many(rows.length, C.words().unit_word),
+      canons: rows.map((row) => {
+        const card = {
+          unit: row.unit,
+          citation: C.citationOf(byUnit.get(row.unit) || row.after || row.before || { unit: row.unit }),
+          what: (row.kinds && row.kinds.length) ? row.kinds.join(', ') : row.state,
+          state: row.state,
+          marker: row.marker || '',
+          basis: (row.cited || []).filter((c) => c.basis || c.note).map((c) => ({ kind: c.kind || 'basis', text: c.basis || c.note })),
+        };
+        if (row.state === 'changed') {
+          card.before = formatSide(row.before, langMode);
+          card.after = formatSide(row.after, langMode);
+        } else {
+          card.standing = formatSide(row.state === 'gone' ? row.before : row.after, langMode);
+        }
+        return card;
+      }),
+    }));
+
+    return {
+      id: vm.id,
+      title: vm.title,
+      kind: vm.stationKind,
+      act_class: vm.actClass,
+      line: vm.line,
+      line_label: vm.lineLabel,
+      facts,
+      extent: extentWords(station) + '.',
+      change_error: changeError,
+      twin: vm.twin,
+      companions: vm.companions,
+      witnesses: vm.witnesses,
+      links: vm.links,
+      rests_on: Object.keys(EDGE_WORDS).filter((k) => vm.edges[k]).map((k) => [EDGE_WORDS[k], String(vm.edges[k])]),
+      divisions_heading: 'Divisions touched',
+      divisions: vm.divisions.map((d) => ({
+        title: (d.after && d.after.title) || (d.before && d.before.title) || C.groupOf(d),
+        meta: [(d.kinds && d.kinds.join(', ')) || d.state, (d.after && d.after.designation) || (d.before && d.before.designation)].filter(Boolean).join(' · '),
+        note: (d.after && d.after.note) || (d.before && d.before.note) || '',
+        basis: (d.cited || []).filter((c) => c.basis || c.note).map((c) => ({ kind: c.kind || 'basis', text: c.basis || c.note })),
+      })),
+      units_heading: vm.units.length ? many(vm.units.length, C.words().unit_word) + ' touched' : '',
+      groups,
+      interpretations_heading: vm.interpretations.length ? many(vm.interpretations.length, 'authentic interpretation') : '',
+      interpretations_note: 'Authentic interpretations settle meaning without altering canon text.',
+      interpretations: vm.interpretations.map((it) => ({
+        unit: it.unit,
+        citation: C.citationOf(byUnit.get(it.unit) || { unit: it.unit }),
+        card: formatInterpretation(it),
+      })),
+      unestablished_note: 'Left unestablished at this act.',
+      unestablished: vm.unestablished.map((u) => ({ unit: u.unit, marker: u.marker || '' })),
+      empty: (!vm.divisions.length && !vm.units.length && !vm.interpretations.length && !vm.unestablished.length)
+        ? 'No carried canon moved at this act.' : '',
+      state_label: vm.statePath ? 'Read the law as it stood after this act' : '',
+    };
+  }
+
+  function state(id) {
+    const sp = spine();
+    const { byUnit } = index();
+    const station = sp.byId.get(id);
     if (!station || !station.state_path) return { error: 'This record names no recorded state after that act.' };
     let payload;
-    try { payload = file(station.state_path); } catch (error) {
-      return { error: ROOT + station.state_path + ' could not be read: ' + String(error.message || error) };
+    try { payload = file(station.state_path); } catch (err) {
+      return { error: ROOT + station.state_path + ' could not be read: ' + String(err.message || err) };
     }
-    C.learnGroups(payload);
-    const totals = payload.totals || {};
-    const containers = C.groupsIn(payload);
+    const vm = M.stateView(station, payload, sp.data, { includeEmpty: false });
     return {
-      title: payload.title,
-      summary: L.many(totals.units || 0, C.words().unit_word) + ' across ' +
-        L.many(totals[C.words().group_key] || containers.length, C.words().group_word) + ', as this record holds them after ' + payload.title + '.',
-      divisions: containers.map((container) => ({
-        title: container.title || C.groupOf(container), designation: container.designation || '',
-        empty: (container.units || []).length ? '' : 'This record carries no ' + C.words().unit_word + ' standing here at this point.',
-        units: (container.units || []).map((one) => ({ citation: C.citationOf(one), unit: one.unit, side: side(one) })),
+      title: vm.title,
+      state_mode: vm.stateMode,
+      summary: many(vm.totals.units || 0, C.words().unit_word) + ' across ' +
+        many(vm.divisions.length, 'populated division') + ' after ' + vm.title +
+        (vm.stateMode === 'pointers' ? ' (pointer index; open any canon for full Latin/English text).' : '.'),
+      divisions: vm.divisions.map((dv) => ({
+        title: dv.title + (dv.latin_title && dv.latin_title !== dv.title ? ' (' + dv.latin_title + ')' : ''),
+        designation: dv.designation,
+        empty: '',
+        units: dv.units.map((u) => ({
+          citation: C.citationOf(u),
+          unit: u.unit,
+          side: { body: formatBody(C.bodyOf(u), 'latin') },
+        })),
       })),
-      unestablished: (payload.unestablished || []).map((row) => row.marker),
-      interpretations: (payload.interpretations || []).map((row) => ({ citation: C.citationOf(byUnit.get(row.unit) || { unit: row.unit }), record: row.record })),
+      unestablished: vm.unestablished.map((r) => r.marker),
+      interpretations: vm.interpretations.map((r) => ({
+        citation: C.citationOf(byUnit.get(r.unit) || { unit: r.unit }),
+        record: r.record,
+      })),
     };
   }
 
-  function structure() { // PORT: law.js:707-742 renderStructure and 676-705 structureNode
-    const { data } = spine();
+  function structure() {
+    const sp = spine();
     const { rows } = index();
-    const lines = (data.lines || []).map((line) => line.id);
-    const splits = rows.some((row) => row.line) ? lines : [''];
+    const lines = (sp.data.lines || []).map((l) => l.id);
     const node = (n) => n.unplaced
-      ? { unplaced: 'Placed nowhere by this record: ', canons: n.canons.map((entry) => ({ key: entry.key, citation: C.canonCitation(entry.canon) })) }
-      : { kind: n.kind, label: n.label || n.id, count: C.countIn(n) + (C.countIn(n) === 1 ? ' canon' : ' canons'),
+      ? { unplaced: 'Placed nowhere by this record: ', canons: n.canons.map((e) => ({ key: e.key, citation: C.canonCitation(e.canon) })) }
+      : {
+        kind: n.kind,
+        label: (n.label || n.id) + (n.latin_title && n.latin_title !== n.label ? ' (' + n.latin_title + ')' : ''),
+        count: many(C.countIn(n), 'canon'),
         children: n.children.map(node),
-        canons: n.canons.map((entry) => ({ key: entry.key, citation: C.canonCitation(entry.canon),
-          size: entry.rows.length > 1 ? entry.rows.length + ' §§' : '',
-          gone: entry.rows.every((row) => row.standing === false) ? 'no longer stands' : '' })) };
+        canons: n.canons.map((e) => ({
+          key: e.key,
+          citation: C.canonCitation(e.canon),
+          size: e.rows.length > 1 ? e.rows.length + ' §§' : '',
+          gone: e.rows.every((r) => r.standing === false) ? 'no longer stands' : '',
+        })),
+      };
     return {
       view: 'structure',
-      bodies: splits.map((line) => {
-        const held = line ? rows.filter((row) => row.line === line) : rows;
-        if (!held.length && line) return null;
-        const roots = C.tree(held);
-        return { line, label: line ? lineLabel(line) : '', none: roots.length ? '' : 'This record carries no canon here.', tree: roots.map(node) };
+      bodies: lines.map((line) => {
+        const heldRows = rows.filter((r) => r.line === line);
+        if (!heldRows.length) return null;
+        const roots = C.tree(heldRows);
+        return { line, label: M.lineLabel(sp.data, line), none: roots.length ? '' : 'No canons carried.', tree: roots.map(node) };
       }).filter(Boolean),
     };
   }
 
-  function bodies() { // PORT: law.js:1194-1247 renderBodies
-    const { data, stations, byId } = spine();
+  function bodies() {
+    const sp = spine();
+    const idx = tryFile(SLICE + '/units.json');
+    const { manifest } = searchShards();
+    const vm = M.bodiesView(sp.data, idx, manifest);
+    const links = [];
+    vm.commonality.forEach((row) => {
+      row.sharedBase.forEach((base) => {
+        links.push({ kind: 'act', id: base.id, label: 'Shared base (' + row.aLabel + ' / ' + row.bLabel + '): ' + base.title, meta: base.date });
+      });
+    });
+    vm.witnesses.forEach((w) => {
+      if (w.sources_url) {
+        links.push({ kind: 'source', id: w.sources_url, label: w.label, meta: '/sources/' });
+      }
+    });
     return {
       view: 'bodies',
-      lines: (data.lines || []).map((line) => {
-        const count = stations.filter((s) => s.line === line.id).length;
-        return { heading: line.label || line.id, meta: count + (count === 1 ? ' act' : ' acts') + ' in this record', note: line.note || '' };
-      }),
-      pairs: (data.commonality || []).map((pair) => {
-        const bases = pair.shared_base || [];
-        const parted = bases.length ? pair.diverged_at || bases[bases.length - 1] : null;
-        return {
-          heading: lineLabel(pair.a) + ' and ' + lineLabel(pair.b),
-          text: !bases.length
-            ? 'No act in this record stands behind both, so they share no station ' +
-              'here. That is a finding and not a gap. It also means the two number ' +
-              'their canons independently: nothing joins c. 1095 of one to c. 1095 ' +
-              'of the other, and this page draws no such join.'
-            : 'The last act both descend from is ' + (stationName(byId.get(parted)) || parted) +
-              '. Everything standing there is what the two held in common.',
-          parted,
-        };
-      }),
+      lines: vm.summary.lines.map((l) => ({
+        heading: l.label,
+        meta: l.acts + ' acts · ' + l.canons + (l.canonicalTotal ? ' / ' + l.canonicalTotal : '') + ' canons',
+        note: l.note,
+      })),
+      pairs: vm.commonality.map((p) => ({
+        heading: p.aLabel + ' and ' + p.bLabel,
+        text: p.sharedBase.length
+          ? 'Shared legislative base: ' + p.sharedBase.map((b) => b.title + ' (' + b.date + ')').join(', ') + '.'
+          : 'No shared promulgating act in this graph; cross-Code parallels are traced with provenance in fontes.',
+        parted: p.divergedAt,
+      })),
+      witnesses: vm.witnesses,
+      links,
     };
   }
 
-  return { opening, lookup, canon, unit, act, state, structure, bodies };
+  return { opening, lookup, search, canon, unit, act, state, structure, bodies };
 };

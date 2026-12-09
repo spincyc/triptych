@@ -21,14 +21,14 @@
      would stand forever, and falsely, for a reader whose scripts do not run,
      and an empty heading stood in heading navigation with no name at all.
      The script's first act replaces it with "Loading…", then the chapter. -->
-<header class="page-header">
+<div class="page-header">
   <h1><span class="page-mark" aria-hidden="true">✦</span>Catena Omnia</h1>
   <h2 class="reference-line">
     <span id="reference">No chapter shown — needs JavaScript</span>
     <span class="reference-book" id="reference-book"></span>
   </h2>
   <p class="tally" id="tally"></p>
-</header>
+</div>
 
 <div id="banner" class="banner" role="status" hidden></div>
 
@@ -168,7 +168,7 @@
   </section>
 </main>
 
-<footer class="page-footer">
+<div class="page-footer" role="region" aria-label="Editorial notes and navigation">
   <p>
     A <em>catena</em> is a chain of excerpted comment running beside the text.
     This page shows only commentary this project actually holds: the entries
@@ -178,9 +178,10 @@
     fragment reaching across a chapter boundary appears under both chapters at
     its full extent rather than being cut at the seam.
   </p>
-  <!-- The two paragraphs below are for a reader AT the page — how opening
-       works, where the links go — so print drops them by these classes;
-       the paragraph above states what the page holds and is kept. -->
+  <!-- The interaction note and sibling navigation below are for a reader AT
+       the page — how opening works, where the links go — so print drops them
+       by these classes; the paragraph above states what the page holds and is
+       kept. -->
   <p class="footer-interaction">
     Choose a linked verse number to read its commentary, or open a fragment and use
     its Scripture link to return to the verses it discusses. Open an author
@@ -188,15 +189,17 @@
     group for you. Each fragment shows its length before you open it.
     Your browser’s find-in-page searches only the text you have opened.
   </p>
-  <p class="footer-entrances">
+  <nav class="page-footer-nav" aria-label="Other readers">
+    <a href="../liturgy/day.html">Today’s Missal</a>
+    <a href="../liturgy/">The Propers of the Mass</a>
     <a href="../scripture/">The Story of Salvation</a>
-    <a href="../liturgy/">The propers of the Mass</a>
-    <a href="../history/">How the Missal Changed</a>
+    <a href="../history/?view=timeline">Eucharistic Books Through History</a>
     <a href="../law/">The Code, Canon by Canon</a>
-    <a href="../sources/">The Source Library</a>
     <a href="../texts/">Every Document</a>
-  </p>
-</footer>
+    <a href="../sources/">The Source Library</a>
+    <a href="../encyclicals/">Papal Encyclicals</a>
+  </nav>
+</div>
 
 <script src="../shared/browser-core.js"></script>
 <script src="catena-model.js"></script>

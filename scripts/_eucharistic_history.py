@@ -34,6 +34,7 @@ PUBLISHED_REPO_ATLAS_BRANCH = "atlas"
 PUBLISHED_ACT_BRANCHES = {
     "latin-missal": "main",
     "roman-holy-week": "acts/roman-holy-week/typica",
+    "eastern-liturgies": "acts/eastern-liturgies/byzantine-roman-greek",
 }
 
 RITE_FAMILIES = (
@@ -465,7 +466,7 @@ def edition_cross_references(catalogue_payload: dict, root: Path, *, reader=None
 
     def bucket(edition_id: str) -> dict:
         return editions.setdefault(edition_id, {
-            "catalogue_records": [], "stages": [], "native_texts": [], "comparisons": [],
+            "catalogue_records": [], "stages": [], "native_texts": [], "comparisons": [], "law_links": [],
         })
 
     for entry in catalogue_payload.get("entries", []):
@@ -517,11 +518,52 @@ def edition_cross_references(catalogue_payload: dict, root: Path, *, reader=None
                     if not any(c["id"] == comp["id"] for c in row["comparisons"]):
                         row["comparisons"].append(comp)
 
+    # Bidirectional Source Library <-> Canon Law (`/law/`) cross-references
+    law_work_defaults = (
+        ("codex-iuris-canonici-1917", "pio-benedictine", "providentissima-mater-1917", "1917 Pio-Benedictine Code in The Code, Canon by Canon"),
+        ("codex-iuris-canonici-1983", "johanno-pauline", "sacrae-disciplinae-leges-1983", "1983 Code of Canon Law in The Code, Canon by Canon"),
+        ("codex-canonum-ecclesiarum-orientalium", "orientale", "sacri-canones-1990", "1990 Eastern Code (CCEO) in The Code, Canon by Canon"),
+    )
+    works_root = root / "src/sources/works/catholic-church"
+    for work_slug, line_id, act_id, label in law_work_defaults:
+        ed_dir = works_root / work_slug / "editions"
+        if not ed_dir.is_dir():
+            continue
+        for ed_toml in sorted(ed_dir.glob("*/edition.toml")):
+            try:
+                rel_ed = ed_toml.relative_to(root).as_posix()
+                raw_ed = reader(rel_ed) if reader is not None else ed_toml.read_text(encoding="utf-8")
+                if raw_ed is None:
+                    continue
+                ed_data = tomllib.loads(raw_ed)
+            except (OSError, tomllib.TOMLDecodeError, KeyError, ValueError):
+                continue
+            ed_id = ed_data.get("id")
+            if isinstance(ed_id, str) and ed_id:
+                row = bucket(ed_id)
+                link = {"line": line_id, "act": act_id, "label": label, "url": f"../law/#line={line_id}"}
+                if link not in row["law_links"]:
+                    row["law_links"].append(link)
+    papal_law_links = (
+        ("edition.papal.benedict-xv.hf-ben-xv-motu-proprio-19170915-cum-iuris-canonici.2026-10-26-vatican-la", "pio-benedictine", "cum-iuris-canonici-1917", "Cum iuris canonici (1917) in The Code, Canon by Canon"),
+        ("edition.papal.francesco.20230402-motu-proprio-expedit-ut-iura.2026-10-26-vatican-it", "johanno-pauline", "expedit-ut-iura-2023", "Expedit ut iura (2023) in The Code, Canon by Canon"),
+        ("edition.papal.francesco.20230808-motu-proprio-prelature-personali.2026-10-26-vatican-it", "johanno-pauline", "prelature-personali-2023", "Personal Prelatures motu proprio (2023) in The Code, Canon by Canon"),
+        ("edition.papal.leo-xiv.20260829-mutua-concordia.2026-10-26-vatican-la", "orientale", "mutua-concordia-2026", "Mutua concordia (2026) in The Code, Canon by Canon"),
+    )
+    for ed_id, line_id, act_id, label in papal_law_links:
+        row = bucket(ed_id)
+        link = {"line": line_id, "act": act_id, "label": label, "url": f"../law/#act={act_id}&line={line_id}"}
+        if link not in row["law_links"]:
+            row["law_links"].append(link)
+
     for row in editions.values():
         row["catalogue_records"].sort(key=lambda r: r["id"])
         row["stages"].sort(key=lambda s: s["id"])
         row["native_texts"].sort(key=lambda n: n["id"])
         row["comparisons"].sort(key=lambda c: c["id"])
+        row["law_links"].sort(key=lambda l: (l["line"], l["act"], l["url"]))
+        if not row["law_links"]:
+            del row["law_links"]
 
     return {
         "schema": EDITION_XREF_SCHEMA,

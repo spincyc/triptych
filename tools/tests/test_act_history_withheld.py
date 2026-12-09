@@ -52,6 +52,82 @@ def run(*arguments):
     )
 
 
+SYNTHETIC_WITHHELD_LAW = """\
+acts_schema = 1
+vocabulary = "law"
+slice = "synthetic-withheld-law"
+identity = "Synthetic test <test@triptych.invalid>"
+
+[withheld]
+commercial-english-translation = "a commercial translation held under third-party copyright; words withheld by policy"
+
+[[lines]]
+id = "synthetic"
+label = "Synthetic Law"
+note = "Synthetic line for withholding guard verification."
+
+[[acts]]
+id = "promulgation-1990"
+line = "synthetic"
+station_kind = "promulgated"
+kind = "promulgation"
+date = "1990-10-18"
+title = "Synthetic promulgation"
+instrument = "Constitutio apostolica Synthetic"
+authority = "Synthetic Legislator"
+act_citation = "cited-externally"
+read_from = "ocr-only"
+effect_established = true
+citation = "AAS 82 (1990)."
+root_basis = "Synthetic root for withholding guard tests."
+
+[[acts]]
+id = "interp-1999"
+line = "synthetic"
+station_kind = "promulgated"
+kind = "authentic-interpretation"
+date = "1999-07-03"
+title = "Synthetic interpretation"
+instrument = "Responsum ad propositum dubium"
+authority = "Synthetic Council"
+act_citation = "cited-externally"
+read_from = "ocr-only"
+effect_established = true
+citation = "AAS 91 (1999)."
+parents = ["promulgation-1990"]
+parent_kind = "line-order"
+parent_basis = "Follows promulgation."
+
+[[divisions]]
+id = "syn-div"
+book = "syn"
+designation = "Titulus I"
+title = "Synthetic title"
+at = "promulgation-1990"
+
+[[units]]
+code = "cceo"
+canon = 1
+division = "syn-div"
+at = "promulgation-1990"
+read_from = "ocr-only"
+withheld = "commercial-english-translation"
+
+[[interpretations]]
+act = "interp-1999"
+code = "cceo"
+canon = 1
+force = "unstated"
+papal_act = "publicari-iussit"
+question = "Whether the synthetic rule reaches this case."
+answer = "Negative."
+citation = "AAS 91 (1999)."
+basis = "Synthetic test interpretation."
+read_from = "ocr-only"
+withheld = "commercial-english-translation"
+"""
+
+
 class WithheldWordsTests(unittest.TestCase):
     """A row that both withholds its words and carries them is refused."""
 
@@ -60,6 +136,8 @@ class WithheldWordsTests(unittest.TestCase):
         self.tmp = tempfile.TemporaryDirectory()
         self.addCleanup(self.tmp.cleanup)
         self.sandbox = pathlib.Path(self.tmp.name)
+        self.withheld_law = self.sandbox / "synthetic-withheld-law.toml"
+        self.withheld_law.write_text(SYNTHETIC_WITHHELD_LAW, encoding="utf-8")
 
     # --- helpers --------------------------------------------------------------
 
@@ -77,11 +155,11 @@ class WithheldWordsTests(unittest.TestCase):
         return target
 
     def probe_file(self, field="text"):
-        """The probe: the first withheld canon of the Code slice, given words."""
+        """The probe: the withheld canon of a law slice, given words."""
         return self.patched(
-            LAW,
-            'withheld = "holy-see-post-1929"\n',
-            f'withheld = "holy-see-post-1929"\n{field} = "{PASTED}"\n',
+            self.withheld_law,
+            'withheld = "commercial-english-translation"\n',
+            f'withheld = "commercial-english-translation"\n{field} = "{PASTED}"\n',
             name=f"probe-{field}.toml",
         )
 
@@ -151,13 +229,13 @@ class WithheldWordsTests(unittest.TestCase):
         probe used a unit; fixing only units would have left this open.
         """
         addition = (
-            '\n[[departures]]\nact = "sacri-canones-1990"\nunit = "cceo-c-1"\n'
-            'kind = "replaced"\nwithheld = "holy-see-post-1929"\n'
+            '\n[[departures]]\nact = "promulgation-1990"\nunit = "cceo-c-1"\n'
+            'kind = "replaced"\nwithheld = "commercial-english-translation"\n'
             f'text = "{PASTED}"\n'
             'basis = "constructed by tools/tests/test_act_history_withheld.py"\n'
         )
         self.assert_refused(
-            self.appended(LAW, addition, name="departure.toml"),
+            self.appended(self.withheld_law, addition, name="departure.toml"),
             naming=["`text`", "departure"],
         )
 
@@ -169,10 +247,7 @@ class WithheldWordsTests(unittest.TestCase):
         tables now share one implementation, so this asserts the shared one did
         not lose the case it started from.
         """
-        # In the loaded slice rather than in the file, because the first
-        # `withheld` line the file holds belongs to a unit and the row wanted
-        # here is an interpretation, which no textual patch can pick out.
-        data = self.tool.load(LAW)
+        data = self.tool.load(self.withheld_law)
         row = next(row for row in data["interpretations"] if row.get("withheld"))
         row["responsum"] = "Ad dubium ... negative."
         with self.assertRaises(self.tool.Problem) as refused:
@@ -238,13 +313,17 @@ class WithheldWordsTests(unittest.TestCase):
                 result = run("check", "--source", str(source))
                 self.assertEqual(0, result.returncode, result.stdout + result.stderr)
 
-    def test_the_code_slice_still_holds_the_rows_the_measurement_counted(self):
-        """The guard is only worth anything if the withholdings survived it."""
+    def test_the_code_slice_publishes_official_latin_statutory_texts_unwithheld(self):
+        """Under the 2026-12-08 U.S. government-edicts policy, official Latin statutory
+        texts in code-of-canon-law are published unwithheld (0 withheld rows), while
+        commercial English translations remain declared withheld in `[withheld]`."""
         data = self.tool.load(LAW)
         units = sum(1 for row in data["units"] if row.get("withheld"))
         departures = sum(1 for row in data["departures"] if row.get("withheld"))
         interpretations = sum(1 for row in data["interpretations"] if row.get("withheld"))
-        self.assertEqual((134, 11, 29), (units, departures, interpretations))
+        self.assertEqual((0, 0, 0), (units, departures, interpretations))
+        self.assertIn("commercial-english-translation", data.get("withheld") or {})
+        self.assertGreater(len(data["units"]), 5700)
 
 
 class EmittedRepositoryGcTests(unittest.TestCase):
@@ -392,16 +471,19 @@ class EmittedReadmeTests(unittest.TestCase):
                     self.assertIn(f"{held} of {len(rows)} {word}s", readme)
 
     def test_a_slice_that_withholds_says_what_the_banner_means(self):
-        for source in (MISSAL, LAW):
-            data, readme = self.readme(source)
-            vocab = self.tool.vocabulary_of(data)
-            with self.subTest(source=source.name):
-                self.assertIn("WORDS ARE MISSING FROM THIS HISTORY ON PURPOSE", readme)
-                self.assertIn(f"[{vocab.withheld_label}: <the reason>]", readme)
-                self.assertIn("It says the words EXIST, were READ", readme)
-                # And the reason is quoted whole out of the rows, never summarised.
-                for reason in self.tool.withheld_reasons(data):
-                    self.assertIn(" ".join(reason.split()[:6]), " ".join(readme.split()))
+        with tempfile.TemporaryDirectory() as tmp:
+            syn = pathlib.Path(tmp) / "synthetic-withheld-law.toml"
+            syn.write_text(SYNTHETIC_WITHHELD_LAW, encoding="utf-8")
+            for source in (MISSAL, syn):
+                data, readme = self.readme(source)
+                vocab = self.tool.vocabulary_of(data)
+                with self.subTest(source=source.name):
+                    self.assertIn("WORDS ARE MISSING FROM THIS HISTORY ON PURPOSE", readme)
+                    self.assertIn(f"[{vocab.withheld_label}: <the reason>]", readme)
+                    self.assertIn("It says the words EXIST, were READ", readme)
+                    # And the reason is quoted whole out of the rows, never summarised.
+                    for reason in self.tool.withheld_reasons(data):
+                        self.assertIn(" ".join(reason.split()[:6]), " ".join(readme.split()))
 
     def test_a_slice_that_withholds_nothing_prints_no_withholding_paragraph(self):
         """The other direction, and the one a careless renderer gets wrong.

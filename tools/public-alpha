@@ -5514,10 +5514,11 @@ def source_to_output(
     """Resolve one source link to its published route.
 
     `document_page` is the catalogue rule (guidance/repository.md, "Public
-    navigation and catalog", 2026-11-16): a catalogue names a document, so a
-    legacy PDF link resolves to that output's own page, its reader where one is
-    served and otherwise its print page, and never requests a PDF itself. The
-    Generate PDF action lives at the top of that page.
+    navigation and catalog", 2026-12-09): a catalogue link to a web-readable
+    output opens its reader page (where Generate PDF lives in the toolbar),
+    whereas a PDF-only output with no web reader links directly to native PDF
+    generation (`?print=1`) so primary clicks generate the PDF in place rather
+    than landing on a stub page.
     """
     target_parts = urlsplit(target)
     if target_parts.scheme or target_parts.netloc or target.startswith("//"):
@@ -5590,8 +5591,11 @@ def source_to_output(
         if pdf_match and (pdf_match.group(1), pdf_match.group(2)) in included_ids:
             if document_page:
                 reader = publication_reader_path(pdf_match.group(1), pdf_match.group(2))
-                destination = (reader if reader in publication_reader_routes(included_ids)
-                               else publication_print_path(pdf_match.group(1), pdf_match.group(2)))
+                if reader in publication_reader_routes(included_ids):
+                    destination = reader
+                else:
+                    destination = publication_print_path(pdf_match.group(1), pdf_match.group(2))
+                    native_pdf_request = native_tex_declared()
             else:
                 native_pdf_request = native_tex_declared()
                 route = publication_print_path if native_pdf_request else publication_reader_path
@@ -5611,16 +5615,21 @@ def source_to_output(
             destination = resolved_text
             if (resolved_text.startswith("web/")
                     and resolved_text not in publication_reader_routes(included_ids)):
-                # An output without a reviewed reader has only its print page.
+                # An output without a reviewed reader has only its print page;
+                # from a catalogue, make native PDF generation the main link.
                 destination = publication_print_path(page_match.group(1), page_match.group(2))
+                if document_page:
+                    native_pdf_request = native_tex_declared()
+            elif resolved_text.startswith("print/") and document_page:
+                native_pdf_request = native_tex_declared()
     if destination is None:
         return None
 
     start = PurePosixPath(output_relative).parent.as_posix()
     relative = posixpath.relpath(destination, start if start != "." else ".")
     query = target_parts.query
-    if document_page and any(key == "print" for key, _ in parse_qsl(query)):
-        # A catalogue never starts a PDF; its link opens the document's page.
+    if document_page and not native_pdf_request and any(key == "print" for key, _ in parse_qsl(query)):
+        # A catalogue link to a web reader opens the reader page; Generate PDF lives there.
         query = urlencode([(key, value) for key, value in parse_qsl(query, keep_blank_values=True)
                            if key != "print"])
     if native_pdf_request and not any(key == "print" for key, _ in parse_qsl(query)):
@@ -5650,14 +5659,20 @@ TABLE_CELL_SPLIT_RE = re.compile(r"(?<!\\)\|")
 
 
 def catalogue_document_link(label: str, target: str, rewritten: str) -> str:
-    """One uniform catalogue link to a document's own page.
+    """One uniform catalogue link to a document's page or direct PDF action.
 
     A proper's outputs are named by their declared role (Full Study Guide,
     Synthesis, Homily); any other output keeps a descriptive label (a title,
-    `Booklet`, `Treatise`) and a bare format label becomes `Read`. An output
-    without a web reader opens its print page, which says so in the link.
+    `Booklet`, `Treatise`) and a bare format label becomes `Read` (when a web
+    reader exists) or `Generate PDF` / `Print edition` (when PDF-only).
+    An output without a web reader links directly with `?print=1` when native
+    PDF generation is active so primary clicks generate the PDF in place.
     """
-    print_only = re.search(r"(?:^|/)print/", urlsplit(rewritten).path) is not None
+    parsed = urlsplit(rewritten)
+    print_only = re.search(r"(?:^|/)print/", parsed.path) is not None
+    direct_pdf = print_only and any(
+        key == "print" and value == "1" for key, value in parse_qsl(parsed.query)
+    )
     edition = PDF_LINK_RE.search(target) or SOURCE_PUBLICATION_LINK_RE.search(target)
     declaration = (publication_source_records().get(edition.groups()[:2])
                    if edition and "/propers/" in target else None)
@@ -5665,11 +5680,12 @@ def catalogue_document_link(label: str, target: str, rewritten: str) -> str:
         from _publication_reader import treatment_label
         label = treatment_label(declaration[1]["role"], declaration[0]["kind"])
     elif label.strip() in CATALOGUE_FORMAT_LABELS:
-        label = "Print edition" if print_only else "Read"
-    if print_only and label != "Print edition":
+        label = ("Generate PDF" if direct_pdf else "Print edition") if print_only else "Read"
+    if print_only and label not in {"Generate PDF", "Print edition"}:
         # The space sits inside the mark, so the link's underline stops at the
-        # label while unstyled text still reads `Booklet print edition`.
-        label += '<span class="catalogue-format"> print edition</span>'
+        # label while unstyled text still reads `Booklet PDF` / `Booklet print edition`.
+        suffix = " PDF" if direct_pdf else " print edition"
+        label += f'<span class="catalogue-format">{suffix}</span>'
     return f"[{label}]({rewritten})"
 
 
@@ -5805,19 +5821,28 @@ def page_title(markdown_text: str) -> str:
     return re.sub(r"[*_`]", "", title)
 
 
+LIBRARY_RETURN_PREAMBLE_RE = re.compile(
+    r"\A(#\s+[^\n]+\n(?:[ \t]*<!--[^\n]*-->\n|\n)*)\[Return to [^\]]+\]\([^)\n]+\)[ \t]*\n+"
+)
+
+
 def page_body_markdown(source_relative: str, markdown_text: str) -> str:
-    """Move the home identity into the site header without weakening its outline."""
-    if source_relative != "README.md":
-        return markdown_text
-    match = re.match(
-        r"\A#\s+Triptych\s*\n+"
-        r"\*AI Driven Studies in Catholic Faith, Worship, and Law\*\s*\n+"
-        r"##\s+(.+?)\s*\n",
-        markdown_text,
-    )
-    if match is None:
-        return markdown_text
-    return f"# {match.group(1)}\n" + markdown_text[match.end():]
+    """Normalize source preambles so the shared layout owns chrome and breadcrumbs."""
+    if source_relative == "README.md":
+        match = re.match(
+            r"\A#\s+Triptych\s*\n+"
+            r"\*AI Driven Studies in Catholic Faith, Worship, and Law\*\s*\n+"
+            r"##\s+(.+?)\s*\n",
+            markdown_text,
+        )
+        if match is None:
+            return markdown_text
+        return f"# {match.group(1)}\n" + markdown_text[match.end():]
+    if source_relative.startswith("library/"):
+        # Library shelves keep `[Return to ...]` in raw GitHub Markdown, while
+        # the built site renders the shared `<nav class="breadcrumb">` above `<h1>`.
+        return LIBRARY_RETURN_PREAMBLE_RE.sub(r"\1", markdown_text, count=1)
+    return markdown_text
 
 
 def relative_link(output_relative: str, destination: str) -> str:
@@ -5827,55 +5852,44 @@ def relative_link(output_relative: str, destination: str) -> str:
 
 def page_classes(source_relative: str, output_relative: str) -> str:
     """Return stable semantic classes for the page's reader-facing purpose."""
-    portals = {
-        "library/faith.md",
-        "library/scripture.md",
-        "library/liturgy.md",
-        "library/history.md",
-        "library/formation.md",
-        "library/mariology.md",
-        "library/law-and-church-discipline.md",
-    }
     if output_relative.startswith(("web/", "print/", *SOURCE_READER_SHELVES)):
         kind = "reader"
     elif source_relative == "README.md":
         kind = "home"
-    elif source_relative.startswith("library/") or output_relative.startswith("library/"):
+    elif (
+        source_relative.startswith("library/")
+        or output_relative.startswith("library/")
+        or source_relative == CALENDAR_ICS_SOURCE_RELATIVE.as_posix()
+    ):
         kind = "catalog"
     else:
         kind = "utility"
     classes = ["page-shell", f"page-{kind}"]
     if kind == "reader":
         classes.append("reading")
-    if source_relative == "README.md":
-        # The landing page is the library now, so it carries the portal table and
-        # the treatment that colours it.
-        classes.extend(("page-library-root", "page-spectrum"))
-    if source_relative in portals:
-        classes.append("page-portal")
     section = liturgical_section(source_relative)
     if section is not None:
         classes.extend(("section-toned", f"section-{section}"))
     return " ".join(classes)
 
 
-# A print page (`print/…`) wears the colour and shelf of the web edition it
-# prints, breadcrumb included, as the reader beside it does. The source
-# readers — a papal document in its public-domain edition, a reading-plan
-# volume — are readers like any other and wear the colour and shelf
-# of the instrument that lists them, rather than standing as bare utility pages
-# with no section, no breadcrumb and the full page width (2026-11-16,
-# guidance/corpus-browser-vision.md, "Shared tokens and page branding").
+# A print page (`print/…`) wears the colour and shelf of the web edition or
+# source surface it prints, breadcrumb included, as the reader beside it does.
 SOURCE_READER_SHELVES = {
     "papal-documents/": ("white", "Papal Encyclicals", "encyclicals/index.html"),
     "reading-plans/": ("gold", "The Story of Salvation", "scripture/index.html"),
+    "bibles/": ("white", "The Source Library", "sources/index.html"),
 }
 
 
 def source_reader_shelf(relative: str) -> tuple[str, str, str] | None:
-    relative = relative.removeprefix("print/")
+    stripped = relative.removeprefix("print/")
     for prefix, shelf in SOURCE_READER_SHELVES.items():
-        if relative.startswith(prefix):
+        if stripped.startswith(prefix):
+            if prefix == "bibles/" and not (
+                web_data_manifest_path().is_file() and "sources/index.html" in web_browser_pages()
+            ):
+                return ("white", "Library", "index.html")
             return shelf
     return None
 
@@ -6042,10 +6056,13 @@ def navigation_state(source_relative: str) -> tuple[str, str, str]:
         return ("", "", ' aria-current="page"')
     if source_relative == "ABOUT.md":
         return ("", ' aria-current="page"', "")
-    if source_relative.startswith(("library/", "web/", "print/")) or source_relative in (
-        PICTORIAL_MANIFEST_RELATIVE.as_posix(),
-        POSTCONCILIAR_PICTORIAL_MANIFEST_RELATIVE.as_posix(),
-        CALENDAR_ICS_SOURCE_RELATIVE.as_posix(),
+    if (
+        source_relative.startswith(("library/", "web/", "print/", *SOURCE_READER_SHELVES))
+        or source_relative in (
+            PICTORIAL_MANIFEST_RELATIVE.as_posix(),
+            POSTCONCILIAR_PICTORIAL_MANIFEST_RELATIVE.as_posix(),
+            CALENDAR_ICS_SOURCE_RELATIVE.as_posix(),
+        )
     ):
         # A shelf, gallery, or reading/print page is reached from the landing
         # page, which is where the library lives.
@@ -6103,29 +6120,63 @@ def reader_shelf(source_relative: str) -> tuple[str, str] | None:
     for marker, label, destination in routes:
         if marker in normalized:
             return label, destination
-    # A print page with no shelf of its own (a Bible's) names none rather
-    # than a library page that does not exist.
-    if source_relative.startswith("print/"):
-        return None
-    return "Library", "library.html"
+    return "Library", "index.html"
+
+
+LIBRARY_SHELF_TRAILS: dict[str, tuple[tuple[str, str], ...]] = {
+    "library/traditional-latin-mass.md": (("Liturgy", "library/liturgy.html"),),
+    "library/novus-ordo-liturgy.md": (("Liturgy", "library/liturgy.html"),),
+    "library/biographies.md": (("History", "library/history.html"),),
+    "library/historical-accounts.md": (("History", "library/history.html"),),
+    "library/catholic-exorcism.md": (("History", "library/history.html"),),
+    "library/prayer.md": (("Formation", "library/formation.html"),),
+    "library/curriculums.md": (("Formation", "library/formation.html"),),
+    "library/ecclesiastical-latin.md": (
+        ("Formation", "library/formation.html"),
+        ("Curriculums", "library/curriculums.html"),
+    ),
+    "library/heresies.md": (("Law", "library/law-and-church-discipline.html"),),
+}
+
+
+def breadcrumb_trail(source_relative: str, output_relative: str) -> tuple[tuple[str, str], ...]:
+    """Return the ancestor trail rendered inside the shared breadcrumb nav."""
+    if source_relative.startswith("library/"):
+        return (("Library", "index.html"),) + LIBRARY_SHELF_TRAILS.get(source_relative, ())
+    if source_relative.startswith("docs/"):
+        return (("Library", "index.html"),)
+    if source_relative.startswith(WEB_BROWSER_ROOT_RELATIVE.as_posix() + "/"):
+        entrance = output_relative.split("/", 1)[0]
+        if entrance == "liturgy":
+            return ()
+        if output_relative == "scripture/track.html":
+            return (
+                ("Library", "index.html"),
+                ("The Story of Salvation", "scripture/index.html"),
+            )
+        return (("Library", "index.html"),)
+    shelf = reader_shelf(source_relative)
+    if shelf is None:
+        return ()
+    label, destination = shelf
+    if destination == "index.html":
+        return (("Library", "index.html"),)
+    return (("Library", "index.html"), (label, destination))
 
 
 def breadcrumb(source_relative: str, output_relative: str) -> str:
-    shelf = reader_shelf(source_relative)
-    if shelf is None:
+    trail = breadcrumb_trail(source_relative, output_relative)
+    if not trail:
         return ""
-    label, destination = shelf
-    library_href = html.escape(relative_link(output_relative, "index.html"), quote=True)
-    shelf_href = html.escape(relative_link(output_relative, destination), quote=True)
-    if destination == "index.html":
-        return (
-            '<nav class="breadcrumb" aria-label="Breadcrumb">'
-            f'<a href="{library_href}">Library</a></nav>'
-        )
+    links = [
+        f'<a href="{html.escape(relative_link(output_relative, destination), quote=True)}">'
+        f"{html.escape(label)}</a>"
+        for label, destination in trail
+    ]
     return (
         '<nav class="breadcrumb" aria-label="Breadcrumb">'
-        f'<a href="{library_href}">Library</a><span aria-hidden="true">›</span>'
-        f'<a href="{shelf_href}">{html.escape(label)}</a></nav>'
+        + '<span aria-hidden="true">›</span>'.join(links)
+        + "</nav>"
     )
 
 
@@ -6189,8 +6240,6 @@ def mark_catalogue_tables(rendered_html: str) -> str:
             ]
             if any(len(cell) > 3 for cell in first_cells):
                 classes.append("catalogue-propers-id-wide")
-        if proper and "Cycle" in headers:
-            classes.append("catalogue-propers-cycle")
         body = label_catalogue_cells(match.group(3))
         if is_handbooks:
             body = label_handbook_provider_cells(body, headers)
@@ -6576,6 +6625,7 @@ BROWSER_PAGE_PRELOADS: dict[str, tuple[str, ...]] = {
     ),
     "law/index.html": (
         "browse/structure/act-history/code-of-canon-law.json",
+        "browse/structure/act-history/code-of-canon-law/units.json",
     ),
     "scripture/index.html": (
         "browse/bibles.json",
@@ -6745,12 +6795,13 @@ def render_browser_page(
     )
     if pdf_aliases is None:
         pdf_aliases = publication_routes(()) if re.search(r'''\bhref\s*=\s*["'][^"']*pdf/''', parts["content"]) else {}
+    source_relative = source_path.relative_to(ROOT).as_posix()
     return wrap_in_layout(
-        source_path.relative_to(ROOT).as_posix(),
+        source_relative,
         output_relative,
         parts["page_class"],
         parts["title"],
-        "",
+        breadcrumb(source_relative, output_relative),
         rewrite_pdf_hrefs(parts["content"], output_relative, pdf_aliases),
         preview,
         authorization,
@@ -7018,6 +7069,10 @@ def publication_reader_shell(content: str, relative: str, output_id: str = "", *
     provider, separator, leaf = output_id.removeprefix("publication:").partition("/") if output_id else (parts[1], "/", "/".join(parts[2:]).removesuffix(".html"))
     context = publication_reader_contexts().get((provider, leaf)) if separator else None
     if context is None:
+        return standalone, "", ""
+    # A singleton print page with one edition and no sibling navigation renders
+    # no toolbar, TOC, or treatment bar; skip the empty publication-reader shell.
+    if parts[0] == "print" and len(context["choices"]) <= 1 and len(context["outputs"]) <= 1:
         return standalone, "", ""
     from _publication_reader import wrap
     head = '<link rel="stylesheet" href="' + html.escape(relative_link(relative, "shared/publication-reader.css"), quote=True) + '">'
