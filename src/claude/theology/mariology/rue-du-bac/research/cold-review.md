@@ -513,3 +513,88 @@ No rights defect was found.
 | CR5-004 | Repaired | N. 45 is quoted beside nn. 53-55: Mary is frequently "portrayed or imagined as a fountain from which all grace flows", and "we cannot think that this mystery depends on a 'passage' through Mary's hands". The note now cites nn. 45, 53-55, 67-69. The rays paragraph adds that the rays stand for the graces John Paul II spoke of in 1980, which she obtains from God, and do not picture grace passing through her hands from a store of her own. The wording was checked at the Holy See's text. | sections/80-grace-and-medal.tex; research/source-bindings.toml |
 | CR5-005 | Repaired | The promise is added in her words, between "great and small" and the victims "in other communities": "A moment will come when the danger will be great; … you will recognize my visit, the protection of God and of St Vincent upon the two communities" (p. 70). The July paragraph's assurance now uses the editors' words, "the two companies had nothing to fear and would not perish", and the Frayssinous episode follows in one sentence (pp. 14-15). | sections/00-july-night.tex |
 | CR5-006 | Repaired | The stray "(1847-1904)" is deleted, and the change log records it. | research/corpus-status.md |
+
+## Cold review 6
+
+2026-12-09, independent blind reader. Reviewed commit d1b21a01ee.
+
+The whole work was read in manifest order, endnotes, appendix and References
+included, before the research records, the reviews above or the witnesses were
+opened. The web edition was then generated to an unsealed destination and
+compared with the source. It has 94 notes on both sides, and the acts table,
+the status dossier, the four operative frames, the Latin italics and the
+italic qualifiers all survive. The web's bold terms and "Operative text" label
+are unchanged by design. Paths are relative to the leaf. Disposition:
+CHANGES_REQUIRED.
+
+### Fifth-review findings
+
+| ID | Status | Note |
+| --- | --- | --- |
+| CR5-001 | cleared | 85:5-12, 85:98-100 and 85:110-111 state the limit without audit vocabulary ("so far as their words are known"; "Not decided by any act"). No "read", "checked" or "verified" remains in the body, the dossier or the notes. The new wording "known only from" is a separate point (CR6-001). |
+| CR5-002 | cleared | 80:112-120 "In the light of Lumen gentium 62 and Mater Populi Fidelis 68 ... may be understood as"; 90:53-59 claims both interpretations as the edition's own. |
+| CR5-003 | cleared | 80:101 "in the light of the texts just cited"; 80:109-110 "warns against", matching n. 55's "one should avoid". |
+| CR5-004 | cleared | N. 45 is quoted at 80:77-79 and cited in the note, and 80:105-108 sets the rays beside John Paul II's "You obtain from God". Both quotations agree with the Holy See's text. The repair quotes "this mystery" without its antecedent (CR6-002). |
+| CR5-005 | cleared | 00:116-121 gives the promise in her words (1878 p. 70); 00:142-151 gives the editors' "would not perish" and the Frayssinous episode (pp. 14-15). |
+| CR5-006 | cleared | The stray date is gone from `corpus-status.md`, and the change log records the deletion. |
+
+### New findings
+
+| ID | File:line | Axis | Grade | Defect | Repair direction |
+| --- | --- | --- | --- | --- | --- |
+| CR6-001 | sections/85-standing.tex:10-12 | 5 source fidelity (and 1) | revise | "The feast decree of 1894 is known only from the Catholic Encyclopedia's report of it" states the edition's gap as a fact about the decree. What the study knows is that its only report of the decree is the Encyclopedia's; appendix item 4 adds that the report is "supported by the catalogue of 1893 and the rescript of 1904". | Make the report the subject: "The Catholic Encyclopedia reports a feast decree of 1894 but does not give its words; what it said of the visions is not known (see the appendix, item 4)." |
+| CR6-002 | sections/80-grace-and-medal.tex:77-79 | 5 source fidelity (and 6) | revise | The repair of CR5-004 quotes "we cannot think that this mystery depends on a 'passage' through Mary's hands" without its antecedent. In n. 45, "this mystery" is the inseparability of the indwelling of the Trinity (uncreated grace) and our participation in the divine life (created grace), and that premise is the note's reason. As quoted, "this mystery" refers to nothing in the study, and the conclusion stands without its ground. | Give the premise in a clause: "and that, because the indwelling of the Trinity and our share in the divine life are inseparable, 'we cannot think that this mystery depends on a "passage" through Mary's hands.'" |
+| CR6-003 | sections/70-feast-and-favours.tex:68 | 5 source fidelity (and 6) | revise | "A rescript of 2 December 1904 confirms the substance." The rescript (ASS 37 p. 468) records only that the priests of the Congregation and the Daughters of Charity kept the feast on 27 November, and it allows the feast to be moved to the 28th. The rank comes from the editors' note, as 75-77 says. The rescript says nothing of 23 July 1894, Leo XIII, the examination, the double major for others or the decree of 7 September. "The substance" claims more than it shows. CR-014 moved the rank to the editors' note but left this sentence. | Say what it shows: "A rescript of 2 December 1904 shows the feast kept on 27 November by the priests of the Congregation and the Daughters of Charity." Then give the petition and the transfer as now. |
+| CR6-004 | sections/70-feast-and-favours.tex:32-33 | 5 source fidelity | revise | The brief of 6 June 1904 answers the prayer of "Augustino Veneziani, altero a Procuratore Generali Congregationis Missionis" (ASS 37 p. 11). He was the deputy procurator general, but the study says "the procurator general". By 2 December he signs as "Procurator generalis" (p. 468), so 69-70 is right. | "at the request of the deputy procurator general of the Congregation of the Mission". |
+| CR6-005 | sections/00-july-night.tex:84-88 | 4 pedagogy, missed moment | revise | "Catherine hesitated, doubting" gives no ground for the doubt. The child's rebuke, that the Queen of Heaven may appear "in whatever form she pleased", then answers a question the reader was never told. The editors give the ground: the seat, the posture and the dress, a white robe a little yellow with a blue veil, recalled the St Anne in the picture above, but the face was not the same (1878 pp. 68-69). | Add the resemblance in one clause before "Catherine hesitated". |
+| CR6-006 | sections/00-july-night.tex:47-52 | 4 missed moment (and 6) | revise | St Vincent's heart is given three colours and a sadness, and the account stops there. On the last day of the octave she saw it "couleur vermeille", and an inner voice said it was "un peu consolé, parce qu'il a obtenu de Dieu, par la médiation de Marie, que ses deux familles ne périraient pas au milieu de ces malheurs" (1878 p. 12). This is the first mention of Mary's mediation in her reported experience. It is cast as obtaining from God, the distinction section 80 turns on. It is also the first form of the assurance at 145-146 that the two companies "would not perish". | Add it in the reported register, translated, in one or two sentences. 80 may point back to it. |
+| CR6-007 | sections/20-witnesses.tex:9-11; sections/40-inquiry-1836.tex:41-43 | 4 missed moment (and 5) | revise | Aladel's caution is told without its two hinges. (a) "he paid her little attention" drops the pretence in "il affectait de faire peu d'attention" (1878 p. 16), and 00:150 ("outwardly unbelieving and inwardly attentive") presupposes it. (b) To "you see he does not believe me" Catherine reported the answer "he is my servant, he would fear to displease me" (pp. 19-20). The promoter's report says the director yielded "only for fear of displeasing the Blessed Virgin, and on the advice of his superiors" (p. 96). Both prepare Aladel's own "fear of displeasing" quoted at 20:38-40. The study gives that third echo and drops the first two. | "made a show of paying her little attention". Add the reported answer of pp. 19-20 where the delay is told, and "for fear of displeasing" to the second proof at 40:42-43. |
+| CR6-008 | sections/10-medal-visions.tex:100; sections/20-witnesses.tex:92 | 4 register | revise | The same "oraison" is "meditation" at 10:7, 75 and 142 and at 85:80, but "evening prayer" at 10:100 and 20:92. "Evening prayer" suggests Vespers or night prayers, not the half-past-five meditation that 10:5-7 describes. | Use "meditation" throughout. |
+| CR6-009 | sections/70-feast-and-favours.tex:45-47, 123-124, 155 | 4 say it once | revise | The end of the days measure is told three times within a few paragraphs: "a measure the Church has since abandoned" (46-47), "Partial indulgences would no longer be reckoned in days or years" (123-124), and "The hundred days of 1884 and 1904 have lapsed" (155). | Keep the 1967 statement and the closing sentence, and delete 45-47. |
+| CR6-010 | sections/85-standing.tex:123-128 | 6 doctrinal precision | revise | The section says the medal's prayer confesses a dogma and that Pius IX defined "this doctrine", but the study never states what was defined. Its subject is Christ's unique mediation. The definition's own terms (preserved from all stain of original sin in the first instant of her conception, by a singular grace and privilege, in view of the merits of Christ Jesus, the Saviour of the human race) are the plainest statement that Mary's own grace came from Christ. | Add one clause of the definition, translated, with the Latin in the note at p. 616, and no further exposition of the dogma. |
+| CR6-011 | sections/90-scope-status-qualifications.tex:140-141 | 1 narrating compliance (and 7) | revise | "and online availability is not treated as permission to reuse" restates the project's own rights rule. It tells the reader what the edition did not assume, not the status of any text. Neither companion study prints it. | Delete the clause. The preceding words already state brief quotation with citation. |
+| CR6-012 | research/scope.md:113; research/corpus-status.md:138 | 8 records | revise | Both records give the review state as four cold reviews, each remediated. Five have been remediated, and the change log records the fifth at corpus-status.md:221. | Update both when this review is remediated. |
+
+### Verification
+
+About 250 quotations and attributed claims were checked at the cited locus in
+the witnesses' text layers. The *Acta* and *Decreta* volumes used match the
+registered fingerprints. By witness:
+
+- *La Médaille miraculeuse* (1878), the declaration, the avertissement and pp. 9-24, 34-52, 61, 65-98 and 101-111: about 100.
+- The 1835 *Notice*, title page and pp. 15-19: about 12.
+- The 1842 *Notice*, avis, with pp. 33-37 as reprinted in the 1878 book at pp. 86-90: about 12.
+- Bussierre (1859), pp. [v]-ix, 16-29, 75-76 and 118-119: about 25.
+- *Acta Apostolicae Sedis* 25 (pp. 161-163, 217-219, 367-371), 39 (pp. 37-38, 377-380, 414-418) and 40 (pp. 124, 130): about 36.
+- *Acta Sanctae Sedis* 11 (the Port-Louis text), 28 (pp. 442-443) and 37 (pp. 11-12, 468): about 16.
+- *Decreta authentica* vol. 3, nos. 3419 and 3810: about 10.
+- About 45 together: the 1910 *Raccolta* nos. 249 and 255, the *Catholic Encyclopedia* article, John Paul II's text of 1980, *Mater Populi Fidelis* nn. 45, 53-55 and 67-69, the 2024 norms nn. 11-13 and art. 27, *Lumen gentium* 60 and 62, and the 1999 *Enchiridion* with *Indulgentiarum doctrina* norms 4, 14 and 17 and its final dispositions.
+
+Every quotation agrees with its witness. Some checks produced findings that
+are not misquotations: CR6-002, CR6-003 and CR6-004, and the 1878 passages
+behind CR6-005 to CR6-007. One doubt left open by the fifth review was cleared
+on the page image. In the 1893 catalogue (no. 3810, p. 254) the medal's feast
+stands under the secondary feasts "pro aliquibus locis", as 70:54-55 says.
+
+Not reopened (about 15 claims): CCC 67, 1667, 1670-1671, 1674-1676 and 2111;
+the definition in the *Pii IX Acta* and CIC can. 750; the 2002 calendar; the
+chapel's pages; and the Dicastery and Paris lists.
+
+Not reached, as declared:
+
+- Catherine's autographs and the critical edition of her writings.
+- The 1836 procès-verbal and the promoter's report.
+- The 1894 decrees and their Office.
+- The 1876 *Acta apostolica in gratiam Congregationis Missionis*.
+- The proper calendars, the present use of the 1895 rite and the current Martyrology.
+
+The appendix states each of these gaps once and plainly (items 1 and 3-7).
+The body attributes Catherine's accounts and the procès-verbal to the 1878
+printing at each use, and incorruption is not asserted (60:155-161; item 7).
+Only the 1894 sentence in 85 states a gap as a fact about the record
+(CR6-001). The study neither restates nor contradicts the *Immaculate
+Conception* or *Lourdes* studies. The former's short account of the medal and
+of nos. 249 and 255 agrees with 30, 70 and 85. No rights defect was found
+beyond CR6-011.
+
+## Remediation 6
