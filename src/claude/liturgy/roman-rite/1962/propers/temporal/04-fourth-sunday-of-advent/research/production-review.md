@@ -756,3 +756,52 @@ no undefined reference. The first draft of the revised note pushed the colophon 
 page, and the note was condensed. It is not a print review.
 
 **Upstream.** No defect in either study or in the research records was found.
+
+## Revision run `307e03ee211a6724`, build-artifacts, iteration 0 (9 December 2026)
+
+**Scope.** Source validation of the three declared outputs and of the closure of the four reviews this
+run accepted (research, study, synthesis and homily review, iteration 0 each). No print export was
+requested: no PDF was built, and no page count, font, log or raster was checked. This entry is the
+stage's only edit. Done by a Claude Code harness subagent, model `claude-opus-5-5`, provider `claude`.
+
+**Schema and owning gates.** `tools/document-schema check --phase content --run-gates`: 1 document, 3
+outputs, 0 errors. Its gates for generation metadata (1 canonical record), proper components and content
+preflight pass. The thirteen preflight checks also pass for each edition read alone (References entries:
+study 20, concise study 17, homily 7; 93 bindings, 8 of them restricted and none reproduced), and
+`provenance-matches-run` passes for each against this run. `tools/check-web-edition` passes (1 eligible
+leaf).
+
+**Entrypoints, components and chronology.** The entrypoints and the date page are current with
+`proper-study-v1` (`tools/tpt document-types refresh --check`). The artifacts-phase source check for 20
+December 2026, and the content-phase check of each edition, with the presentation, format, authority,
+orientation and orientation-v4 requirements, pass, as do the research-phase check with source
+dispositions and the source-dispositions check. The chronology record is current: 6 scriptural elements,
+19 corpus assertions and 18 generated rows in each study; the homily makes no chronology claim.
+
+**Repository source checks.** `make -k check-sources` fails in three targets, none of them owned by this
+stage. `check-publication-inventories` reports stale hashes in the Claude publication inventory for 22 of
+this leaf's files, which this run changed and install-publication owns, and for files of the concurrent
+postconciliar revision. `check-commentary-corpus` finds the tracked mass-commentary corpus stale: rebuilt
+into scratch, it differs by Alphonsus Liguori and Hippolytus works recorded before this run's seed commit,
+not by this run's Anthony edition. `check-catena-accounting` reports seven Alphonsus Liguori passages
+(Grimm 1886) with neither a fragment edge nor a Scripture applicability disposition; those records also
+predate the seed commit.
+
+**Source identities** (`tools/document-schema identities`):
+
+| Identity | Inputs | SHA-256 |
+| --- | ---: | --- |
+| content | 31 | `8d2d807a3ad096dca4ad1f3822ec4a8711e2b3f0a0446dde249562cee2995406` |
+| evidence | 252 | `861b7db5ce7258d76887fca8355a1ccd1a935e8d6ed2f82d126592e8fd735e52` |
+| render | 1,831 | `295e33d9d066261ca610a61cdaa2ee4a7821aecd57a687f0a399570e04e90fc7` |
+| study output | 2,076 | `b9ccf97ae1b37c9987eac69b73d386026c9016e5a58db754f07a3da7ab1f897b` |
+| concise output | 2,076 | `81661da14bb441dc66a83c810d688cbb11f3aae6639e095a14180b94444db257` |
+| homily output | 2,076 | `a0fbca811a758fa80a6c463470411df31e999e8e17b673a19b41d69ecbf3fb8e` |
+
+**Review closure.** Fresh seals equal the inputs accepted by research review 0 (1,918 files), study review 0
+(21), synthesis review 0 (16) and homily review 0 (10). This record is in none of the seals or identities.
+
+**Limits.** These checks do not establish fidelity to the sources or the quality of any reader. The web
+conversion and its review are later stages.
+
+**Upstream.** No defect in the research records, either study or the homily was found.
