@@ -805,3 +805,235 @@ predate the seed commit.
 conversion and its review are later stages.
 
 **Upstream.** No defect in the research records, either study or the homily was found.
+
+## Revision run `307e03ee211a6724`, author-study, iteration 1 (9 December 2026)
+
+**Scope.** A repair of the study against the one blocking finding of web review iteration 0
+(WEB-005, passages quoted again in "Each Text in Its Setting" and the interpretations without
+pointing back). Changed: `sections/10-each-element.tex`, `sections/20-rain-and-earth.tex`,
+`sections/30-way-into-the-heart.tex`, `sections/40-judge-and-sight.tex`,
+`generation-metadata.tex` and this entry. Each repair stays in the sentence it concerns. No
+citation's attribution or locus, no research record, and no other section was changed. Done by
+a Claude Code harness subagent, model `claude-opus-5-5`, provider `claude`.
+
+**Where each passage now stands once.**
+
+| Passage | Kept in | Elsewhere |
+| --- | --- | --- |
+| Isaiah's omitted clause, "I the Lord have created him" | the note on the Introit | settings: the verse is no longer quoted; first interpretation: points back to the Introit |
+| Ps 18:2, "The heavens shew forth …" | the Introit's English | settings and second interpretation: point back to the Introit; third interpretation: unquoted |
+| Jerome on Isa 45:8 (two explanations, *justum sive justitiam*, the Latin and Septuagint words) | first interpretation | settings: one sentence naming the two explanations, pointing ahead |
+| Guéranger, p. 247 | settings, Collect (now with his prayer that mercy remove the obstacle, which the second interpretation had carried) | second interpretation: cut |
+| Chrysostom, *Hom. in 1 Cor.* XI.3 | third interpretation | settings: points ahead |
+| Schuster, "slow to judge …", p. 353 | settings, Epistle | third interpretation: points back and quotes only his next sentence |
+| Gregory 20.2, the remission John could not give | second interpretation | settings: points ahead |
+| Ambrose II.9, "read nowhere, nowhere known before" | first interpretation | settings: "a greeting never given before", pointing ahead |
+| Jerome on *bethula* and *alma* | first interpretation | settings: points ahead; the note on *carathi* stays |
+
+**The further read of every sentence of the four sections** found and removed these repeats
+as well: the Gradual's verse quoted whole in the settings and the third interpretation (the
+settings now name it, the third interpretation quotes only its first clause); the Collect's
+conclusion quoted in the settings after the note on the Collect; the Lord's sign to Achaz quoted
+in the settings after the note on the Communion; the Communion quoted whole at the start of the
+first interpretation; the Epistle's last verse quoted whole at the start of the third
+interpretation and again in its section on praise; Gregory 20.7 on *salutare Dei* quoted in the
+first interpretation and the third (the first now points ahead); Gregory's Gentiles in 20.3,
+restated in the third interpretation (now pointing back); Schuster on *devotio*, p. 355,
+restated in the second interpretation (now pointing back); and the anagogical senses of the
+second and third interpretations, which quoted again a sentence of Augustine and of Anthony
+given earlier in the same interpretation (now cited without quotation marks). Bernard's "rejoiced
+as a giant to run the way" (III.2) now says that it is the Introit's psalm, which the settings
+quote. Phrases of the appointed texts quoted where an interpretation argues from them, and
+recollections within one interpretation of a passage it has just quoted, were left.
+
+**Extent.** Words by `wc`, TeX included: opening 1,111; appointed texts 1,692; settings 1,569;
+interpretations 2,283, 2,247 and 2,027; comparison 462; scope and References 1,379. The
+substantive exposition is about 9,700 words. No print proof was made.
+
+**Checks run before submission (all passed).** The study-preflight set in source mode, as in
+iteration 0, with the web-edition probe into this run's `artifacts/author-study-0001/web-probe`,
+whose Markdown was read at every changed passage.
+
+**For the concise study.** It repeats the same pattern in two places: the themes quote the
+Introit's omitted clause and the whole of Ps 18:2, which the inventory gives in part, and the
+commentary quotes the omitted clause again. Its Ambrose (II.9), Guéranger, Gregory (20.2),
+Chrysostom (XI.3) and Schuster (p. 353) each stand once or point back. This belongs to
+derive-synthesis.
+
+## Revision run `307e03ee211a6724`, author-study, iteration 2 (9 December 2026)
+
+**Scope.** A repair of the study against the one blocking finding of study review iteration 1
+(STU-016: the repair of WEB-005 had put pointers to the study's own plan in place of repeats),
+with the advisory STU-017. Changed: `sections/10-each-element.tex`,
+`sections/20-rain-and-earth.tex`, `sections/30-way-into-the-heart.tex`,
+`sections/40-judge-and-sight.tex`, `generation-metadata.tex` and this entry. Each repair stays in
+the sentence it concerns. No quotation cut by WEB-005 was restored, no citation's attribution or
+locus moved, and no research record or other section was changed. Done by a Claude Code harness
+subagent, model `claude-opus-5-5`, provider `claude`.
+
+**Pointers removed.** Each sentence now states its own content; where a sentence still needs a
+fact stated elsewhere, it says the fact in plain words with its citation.
+
+| Place | Was | Now |
+| --- | --- | --- |
+| settings, Introit | "The first interpretation below sets out how he develops the second." | cut; the sentence naming Jerome's two explanations stands alone |
+| settings, Introit | "The psalm verse, given with the Introit above, is …" | "The psalm verse is the first line of Psalm 18 (Heb. 19)." |
+| settings, Epistle | "… Chrysostom's explanation is taken up in the third interpretation." | cut after "yet that does not justify him." |
+| settings, Gospel | "… what Gregory says that baptism could not give is taken up in the second interpretation (20.2)." | "… he preaches a baptism of penance." Gregory 20.2 stays in the second interpretation |
+| settings, Offertory | "… his words are given in the first interpretation." | cut after the citation of Ambrose II.9 |
+| settings, Communion | "… his argument on the Hebrew word for 'virgin' is given in the first interpretation." | "Jerome treats the words one by one." |
+| first interpretation, Jerome | "the clause the Introit leaves out, given with the Introit above" | "a clause the Introit leaves out" |
+| first interpretation, Epistle | "Chrysostom's faithful steward, whose description stands with the Epistle above" | "St John Chrysostom says that the faithful steward …", with *Homilies on First Corinthians* X.5 |
+| first interpretation, Gradual | "Augustine, in the comment on this verse quoted earlier" | "St Augustine, explaining this verse", with *Enarrationes in Psalmos* 144.16 |
+| first interpretation, Collect | "Schuster, whose explanation of the prayer is quoted with the Collect above" | "Schuster takes …", with *The Sacramentary*, vol. 1, p. 353 |
+| first interpretation, Gospel | "Gregory …, in the comment on that line given in the third interpretation" | "St Gregory the Great says that the salvation of God is Christ (20.7)" |
+| second interpretation, Introit | "Rupert …, in the passage … cited in the first interpretation"; "The Introit's verse, given with the Introit above, is the first of Psalm 18" | "Rupert of Deutz, explaining the *Roráte*"; "In the Introit's psalm verse the heavens show forth the glory of God." |
+| second interpretation, Gradual and Secret | "given with the Gradual above"; "in the explanation given with the Secret above" | cut |
+| third interpretation, Epistle | "Schuster, whose counsel … is given with the Epistle above, goes on" | "Schuster, on the same lesson, says" |
+| third interpretation, Gospel | "Gregory himself, as the second interpretation sets out, puts …" | "Gregory himself puts …" |
+| third interpretation, Introit | "Augustine, quoted in the second interpretation, takes …" | "Augustine takes …", with *Enarrationes in Psalmos* 18 [I].2 |
+
+The self-descriptions that open each interpretation, and the third interpretation's "This
+interpretation takes Gregory's explanation" (kept at study review 0's request), are not pointers
+to another part and were left.
+
+**Restatements removed on the reread of sections 05-40.** STU-017: the second interpretation
+no longer restates the note on the Gospel ("shall be exalted"/"shall be filled"); its paragraph
+opens with what Gregory, Anthony and Chrysostom do with Luke's "filled", in the wording the
+finding proposes. The same comparison of the settings with the notes on the appointed texts
+found five more, each cut in its sentence: in the Collect's setting, "as its conclusion shows";
+in the Alleluia's, that the verse is not a verse of Scripture (it now begins "Every phrase of the
+Alleluia's verse can be found in Scripture"); in the Gospel's, "In Luke the valleys are 'filled,'
+and the quotation ends with 'the salvation of God'"; in the Secret's, the gloss *placátus*,
+"appeased", and the sentence that the prayer is said in the Ember Saturday Mass. In the first
+interpretation, "and with it the first verse of Psalm 18, in praise of the glory of God that the
+heavens show forth" restated the Introit's setting and is cut. A six-word overlap scan of
+sections 05-40 then found only phrases of the appointed texts where an argument uses them, the
+locators of passages, and the paraphrases with citation that the finding itself proposes.
+
+**Extent.** Words by `wc`, TeX included: opening 1,111; appointed texts 1,692; settings 1,457;
+interpretations 2,240, 2,195 and 2,006; comparison 462; scope and References 1,379. The
+substantive exposition is about 9,500 words. No print proof was made.
+
+**Checks run before submission (all passed).** The study-preflight set in source mode:
+`tools/tpt document-types refresh --check`; `scripts/_proper_study.py check` in the content
+phase with presentation, format, authority and orientation-v4 requirements;
+`tools/tpt check-content-preflight` for references-used, identifiers-resolve, bindings-valid,
+restricted-not-reproduced, relation-coverage, unquoted-not-quoted, structural-meta-labels,
+house-voice, section-references, the three chronology checks and provenance-matches-run; and
+the web-edition probe into this run's `artifacts/author-study-0002/web-probe`, whose Markdown
+was read at every changed passage.
+
+## Revision run `307e03ee211a6724`, derive-synthesis, iteration 1 (9 December 2026)
+
+**Scope.** The concise study brought into line with the study's repairs at author-study
+iterations 1 and 2 (after web review iteration 0, WEB-005, and study review iteration 1,
+STU-016): each passage is quoted once in the concise study, no sentence points to another part
+of it, and its sentences that the study changed are changed with them. The advisory SYN-006 is
+repaired in its sentence. Changed: `sections/concise/04-themes.tex`,
+`sections/concise/10-commentary.tex`, `generation-metadata.tex` and this entry. The inventory,
+the overview, the scope note and References, `publication.toml`, `proper-components.toml`,
+`synthesis.tex`, the generated date page, the study, the homily and the research records were
+not changed. Done by a Claude Code harness subagent, model `claude-opus-5-5`, provider `claude`.
+
+**Where each passage now stands once.**
+
+| Passage | Kept in | Elsewhere |
+| --- | --- | --- |
+| Isaiah's omitted clause, "and let justice spring up together: I the Lord have created him" | themes, Introit | commentary: "a clause the antiphon leaves out, in which the Lord says he has created him", then Jerome on the offence of "created" |
+| Ps 18:2 | page 1, the Introit's verse | themes: "Its psalm verse is the first line of Psalm 18." |
+| The Epistle's last verse, "will bring to light the hidden things of darkness …" | commentary, the judgment on what the prayers ask | themes: the study's settings sentence, "because the Lord will bring the hidden things to light, and then each will have praise from God" |
+| The Gradual's verse | page 1 | themes: "its verse is the psalm's last line"; commentary quotes only its first clause, "My mouth shall speak the praise of the Lord", as the third interpretation does |
+| Lk 1:28 and 1:42 | page 1, the Offertory | themes: the angel greets Mary (Lk 1:28); Elizabeth blesses the fruit of her womb (1:42) |
+| Ambrose II.9, "read nowhere, nowhere known before" | commentary, "Full of grace" (as in the first interpretation) | themes: "St Ambrose notes that Mary wondered at a greeting never given before (II.9)" |
+| Guéranger, p. 247 | themes, Collect, with his prayer that mercy remove the obstacle (as in the study's settings) | commentary: cut, as from the second interpretation |
+| Gregory 20.7, *salutare Dei, videlicet Christum* | commentary, "When all flesh shall see" | commentary, rain and earth: "his word that the salvation of God is Christ" |
+| Ambrose II.17, "the first to draw the fruit of salvation" | commentary, the Collect | commentary, the Secret: "that she drew the fruit of salvation first" |
+| Lk 14:11, "he that humbleth himself shall be exalted" | commentary, Gregory on the valleys | commentary, the next paragraph: "ends with that word" |
+
+**Sentences shared with changed study sentences.** In the themes: the Gospel's "The word of
+the Lord comes to John in the desert, and he preaches a baptism of penance" and the Communion's
+"Isaiah told him that the Lord himself would give one (7:14)", with the antiphon's opening words,
+which page 1 gives, no longer quoted; the Gradual's nearness "to all who call upon him 'in
+truth'". In the commentary: Bernard's King "in the words of the Introit's psalm" (Ps 18:6, as
+the scope note says) "rejoiced as a giant"; Augustine "meets the words of Psalm 79 with which the
+Collect begins" in his exposition of Psalm 5, which no longer quotes them again. The opening of
+the themes asks when all flesh will see the salvation of God, "as the Gospel's last line
+promises", without quoting the line that the Gospel's paragraph and page 1 give. The concise
+study has no notes on the appointed texts, so the facts the study cut from its settings as
+restating those notes (the Collect addressed to the Son by its conclusion, the Alleluia's verse
+not a verse of Scripture, *placátus*, Luke's "filled" and his last line beside Isaiah's) remain
+in the themes, where they are said once.
+
+**SYN-006.** "The Mass has used the word salvation before" becomes "Words for salvation have
+come before", as the study says it; the list, with *Salvatórem*, is unchanged.
+
+**Left as they were.** Phrases of the appointed texts quoted where an author or the
+commentary argues from them ("Prepare ye the way of the Lord", "before the time: until the Lord
+come", *quod nostra peccáta præpédiunt*, "all flesh shall see the salvation of God" in the
+Gospel's paragraph and as the commentary's text in Latin and English), and the same words inside
+a witness's own quotation (Rupert, Rabanus, Anthony, Chrysostom, Cyril). A six-word overlap scan
+of the inventory, overview, themes and commentary, and a four-word scan of their quotations,
+found nothing else quoted twice.
+
+**Extent.** By `wc`, TeX included: map 471 words, overview 313, themes 1,492, commentary
+4,926, scope and References 1,020. The substantive text (themes and commentary) is about 6,420
+words. An author proof exported through `tools/print-document` into the worker's scratch area
+has 12 pages: map and overview on page 1, the generated date page on 2, themes on 3 and 4,
+commentary from 5, and the References ending on 12. It is not a print review.
+
+**Checks run before submission (all passed).** The synthesis-preflight set in source mode:
+`tools/tpt document-types refresh --check`; `scripts/_proper_study.py check` for the synthesis
+edition in the content phase with the presentation, format, authority, orientation and
+orientation-v4 requirements; `tools/tpt check-proper-components` (content, synthesis edition);
+and `tools/tpt check-content-preflight` for references-used, identifiers-resolve,
+bindings-valid, restricted-not-reproduced, relation-coverage, unquoted-not-quoted,
+structural-meta-labels, house-voice, section-references, the three chronology checks and
+provenance-matches-run against this run.
+
+## Revision run `307e03ee211a6724`, derive-homily, iteration 1 (9 December 2026)
+
+**Scope.** The homily checked against the study's repairs at author-study iterations 1 and 2
+(WEB-005: each passage quoted once; STU-016: no pointers to other parts of the study) and the
+concise study's matching repair at derive-synthesis iteration 1, and the advisory HOM-010 from
+homily review iteration 0. Changed: `sections/homily/90-note.tex` (one clause),
+`generation-metadata.tex` and this entry. The speech (`sections/homily/10-homily.tex`),
+`publication.toml`, `homily.tex` (the type reports it current), `proper-components.toml`, both
+studies and the research records were not changed. Done by a Claude Code harness subagent, model
+`claude-opus-5-5`, provider `claude`.
+
+**What the homily shares with the repaired sentences.** Nothing that changed. The speech quotes
+Scripture from the Douay, the Collect from Lasance and Chrysostom from the Nicene and
+Post-Nicene Fathers at their own places, not through the study's wording. The study's English it
+uses for Gregory (20.4, 20.6) and Anthony (9) stands unchanged in the second interpretation. The
+witnesses the study cut from its settings or its interpretations as repeats (Jerome's Latin on
+Isa 45:8 and the Septuagint's "justice"; Chrysostom XI.3 on sins committed unknowingly, now in the
+third interpretation only; Gregory 20.2 and 20.7; Guéranger, p. 247; Schuster, p. 353; Ambrose
+II.9; Jerome on *bethula* and *alma*; Ps 18:2; Isaiah's *exaltabitur* beside Luke's
+*implebitur*) are either not
+used by the speech or still stand where the note credits them: Jerome's explanation of 45:8 as
+the Lord's coming in the first interpretation, Chrysostom XI.1-3 in the third, and Corinth's
+division, "man's day" and the holy men laughed at in "Each Text in Its Setting". The speech says
+nothing of the Alleluia, so the study's standing advisory on its verse (STU-018) and the concise
+study's SYN-007 do not reach it. No pointer in the note names a passage the repairs removed.
+
+**HOM-010.** The note's "The preacher's own connections" again lists the speech's closing link:
+"the Just One asked of the Introit's heavens come down to Mary, Anthony's valley that was full".
+Neither Jerome nor Anthony makes it; the speech says it in the preacher's voice.
+
+**Length.** Unchanged: 1,438 spoken words by a Pandoc plain-text conversion of the body with
+comment lines removed, which is 11.1 to 12.0 minutes at 130 to 120 words a minute. It has not
+been delivered or timed.
+
+**Checks run before submission (all passed).** The homily-preflight set in source mode:
+`tools/tpt document-types refresh --check`; `scripts/_proper_study.py check` for the homily
+edition in the content phase with the presentation, format, authority, orientation and
+orientation-v4 requirements; `tools/tpt check-content-preflight` for references-used,
+identifiers-resolve, bindings-valid, restricted-not-reproduced, relation-coverage,
+unquoted-not-quoted, structural-meta-labels, house-voice, section-references, the three
+chronology checks and provenance-matches-run against this run. An author proof exported through
+`tools/print-document build --edition homily` into the worker's scratch area has 3 pages, with
+the note, the References and the rights colophon on page 3, and its log has no overfull box. It is
+not a print review.
+
+**Upstream.** No defect in either study or the research records was found.
