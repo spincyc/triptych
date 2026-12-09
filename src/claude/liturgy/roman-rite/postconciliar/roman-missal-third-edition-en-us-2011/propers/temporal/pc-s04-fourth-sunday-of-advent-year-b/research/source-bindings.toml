@@ -41,6 +41,34 @@ document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-20
 # Culture Advent-wreath page and Cassiodorus on Psalm 88 from monumenta.ch)
 # were registered by the source-registration stage and are bound at the end of
 # this file.
+#
+# Revised on 2026-12-08 by the research stage (iteration 1) of the same
+# revision run, after the research review: the context of the Amalarius binding
+# (Liber officialis IV.30) now records his censure and confines him to context
+# (RES-015). No binding was added or removed. The source-registration stage's
+# iteration 1 re-pinned that row and changed no binding.
+#
+# Revised on 2026-12-09 by the research stage (iteration 0) of the second
+# revision run de812c4c88951050 (proper-study v21). Changed contexts: Bernard,
+# Missus est 2.11 (what he says there, and that he does not say Mary had read
+# Isaiah, RES-017); the Honorius and Beleth negative searches, which now record
+# the searches alone (RES-018). New bindings at the end of the file give the two
+# sermons those searches had carried their own loci: Honorius's Speculum
+# ecclesiae sermon In Annuntiatione (PL 172, OCR lines 71256-71676, corrected
+# from the index line 114837) and Peter of Celle's Sermo VI (PL 202, OCR lines
+# 47029-47255). Two passages the revision's uncapped discover listed for
+# Luke 1:26-38 and this stage read are bound after them: Augustine,
+# Quaestiones in Heptateuchum 4.19, and Ambrose, De Abraham II.49, both on
+# Mary's question at Luke 1:34. Every changed or new binding needs a
+# disposition row pinned to its current digest.
+#
+# Corrected on 2026-12-09 by the source-registration stage (iteration 0) of the
+# same run. Peter of Celle's Sermo VI does not end at line 47255: line 47257 is
+# a running head ("SERMO VII. - IN VIG. NATIV. DOMINI", over column 654), and
+# the sermon runs on to the heading of Sermo VII at line 47392. This stage read
+# lines 47029-47391 and corrected the binding's locus and context (binding 126),
+# which now record what the rest of the sermon says of the sign of Isaiah 7:11-14
+# and of Mary's question at Luke 1:34. No other binding changed.
 
 [[bindings]]
 source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-10-2-kings-43e91e43"
@@ -390,7 +418,7 @@ loci = ["2.11"]
 role = "reception"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:c4b0a2423a49aca73615d5d4a9bc64a660db543216accd333ebb2e455ca18e77"
-context = "Isaiah 7:14 the plainest prophecy; one Spirit of the prophets; Gabriel shows her at last (Readings 2 and 3)."
+context = "Isaiah declared most plainly (apertissime) the Virgin and God, Ecce virgo concipiet; one Spirit of the prophets foretold the same thing, shown to Moses in the bush, to Aaron in the rod, to Gideon in the fleece and dew; Gabriel at last showed the Virgin herself, by greeting her (Gabriel tandem exhibuit ipsam, Virginem salutando). He does not say here that Mary had read or knew the prophecy; that is Ambrose's (II.15, 18) and Bede's (In Lucam on 1:34; Hom. I.1) (Readings 2 and 3)."
 notes = "Cited in this leaf as: Missus est 2.11."
 
 [[bindings]]
@@ -1079,7 +1107,7 @@ source_id = "artifact.honorius-augustodunensis.gemma-animae.1895-garnier-migne-p
 role = "negative-search"
 states = ["searched"]
 source_fingerprint = "sha256:665511bc1fd8296ba8431c2e3e3717b6e29df4fa145e1b6706a78bf81dafd667"
-context = "Honorius, PL 172 (Gemma animae and the Speculum ecclesiae in one volume): no line has 'rorate', so he nowhere comments on this Mass's Entrance antiphon in this volume. Read besides: Gemma animae III.4, De quarta Dominica (OCR line 50600), the calling of the nations, an Office not shared with this formulary; the Speculum ecclesiae sermon In Annuntiatione (OCR line 114837 and following), a narrative of Luke 1:28-33 with Eve and Mary, not used. Bounded: literal, casefolded, within physical lines; OCR damage, line breaks and variant wording can hide a match."
+context = "Honorius, PL 172 (Gemma animae and the Speculum ecclesiae in one volume): no line has 'rorate', so he nowhere comments on this Mass's Entrance antiphon in this volume. Read besides: Gemma animae III.4, De quarta Dominica (OCR line 50600), the calling of the nations, an Office not shared with this formulary; the Speculum ecclesiae sermon In Annuntiatione, read whole, has its own binding (below, with its locus, OCR lines 71256-71676; line 114837 is the volume's index of the Speculum sermons). Bounded: literal, casefolded, within physical lines; OCR damage, line breaks and variant wording can hide a match."
 search_scope = "The complete tracked OCR text of Migne PL 172 (Garnier 1895)."
 searched_on = "2026-12-08"
 search_mode = "raw-line-literal-casefold-v1"
@@ -1092,7 +1120,7 @@ source_id = "artifact.john-beleth.summa-de-ecclesiasticis-officiis.latin-migne-p
 role = "negative-search"
 states = ["searched"]
 source_fingerprint = "sha256:8364cabda52e3c0490a6ba2aced518d8ebe2c2b59f25ad29727ddb7cd4156904"
-context = "Beleth's Summa and the rest of PL 202: no line has 'rorate'. Read besides: the Summa's note that Missus est is read in Advent and at the Annunciation (OCR line 10446), with no comment on its elements; and, in the same volume, Peter of Celle's Sermo VI In tempore Adventus on Isa 7:14 (OCR lines 47025-47100), on the Virgin's singular privilege of conceiving God. Peter of Celle has no standing record in the registry and is not used. Bounded: literal, casefolded, within physical lines; OCR damage, line breaks and variant wording can hide a match."
+context = "Beleth's Summa and the rest of PL 202: no line has 'rorate'. Read besides: the Summa's note that Missus est is read in Advent and at the Annunciation (OCR line 10446), with no comment on its elements; Peter of Celle's Sermo VI in the same volume, read whole, has its own binding (below). Bounded: literal, casefolded, within physical lines; OCR damage, line breaks and variant wording can hide a match."
 search_scope = "The complete tracked OCR text of Migne PL 202."
 searched_on = "2026-12-08"
 search_mode = "raw-line-literal-casefold-v1"
@@ -1166,3 +1194,37 @@ role = "context"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:c430eb5ee2c5d0d5ca83eda0d86b1044b0256649ecbc6aac86af78564ca655ce"
 context = "Book of Blessings, order for an Advent wreath, in a third-party transcription in its state of 2026-12-08, read by context resolution at nos. 1511 and 1513 for the advent-wreath branch of research/context.md, which say what the state of 2026-12-07 says. Hash and size are context resolution's; the bytes were not retained. The 2026-12-07 state above remains the evidence for that row. Restricted; described, not reproduced."
+
+[[bindings]]
+source_id = "segment.honorius-augustodunensis.speculum-ecclesiae.1895-garnier-migne-pl-172.whole-work"
+loci = ["In Annuntiatione sanctae Mariae (PL 172, about cols. 901-908; OCR lines 71256-71676)"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d674b090ef1fb10f93a3aeca8eed023ebd4113bc85abb8b213e2ad29c9bd8da7"
+context = "Honorius, Speculum ecclesiae, sermon In Annuntiatione sanctae Mariae, read whole in the PL 172 OCR on 2026-12-09, from its heading (line 71256) to the heading Dominica de Passione Domini (line 71677). The feast and the coincidences said to fall on 25 March; the angel sent to announce the mystery of salvation, with Luke 1:28, 31-33 quoted; the Visitation and Joseph's dream narrated (Luke 1:39-56; Matthew 1:19-20); then figures of the virgin birth: the bush (Exodus 3), Aaron's rod (Numbers 17), the manna, Gideon's fleece wet with dew from heaven while the floor stayed dry (Judges 6), the rod and flower of Jesse (Isaiah 11:1-2), Isaiah 7:14 quoted as the prophet's word, the closed gate (Ezekiel 44), the stone cut without hands (Daniel 2); then the exemplum of Mary of Egypt. He does not cite Isaiah 45:8 and does not comment on the sign or on Mary's question. Honorius is an ecclesiastical writer (author-standing registry). Read and not used: no reading, row or sense rests on him. Uncorrected OCR; not collated with a page image."
+notes = "RES-018: formerly mentioned only inside the 'rorate' negative-search binding, with the index line 114837 as its locus."
+
+[[bindings]]
+source_id = "artifact.john-beleth.summa-de-ecclesiasticis-officiis.latin-migne-pl-202.ia-djvu-ocr-22b781bf"
+loci = ["Peter of Celle, Sermones, Sermo VI, In eodem tempore VI (PL 202, between the OCR's column marks 649/650 and 655/656; OCR lines 47029-47391)"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:8364cabda52e3c0490a6ba2aced518d8ebe2c2b59f25ad29727ddb7cd4156904"
+context = "The whole PL 202 volume OCR, held under Beleth's Summa; the volume also prints Peter of Celle's sermons, which the library has not registered as a work. Sermo VI, headed In eodem tempore VI among his Advent sermons, read whole on 2026-12-09 from its heading (line 47029) to the heading of Sermo VII, In vigilia Nativitatis Domini (line 47392); line 47257 is a running head, not that heading. Its theme is Isaiah 7:14, Ecce virgo concipiet et pariet filium, and it expounds that verse: the Virgin's singular privilege, given to no order of angels, to conceive God in her flesh and of her flesh; the angels not marvelling that what lay hidden from eternity (ab aeterno latuisse) the Wisdom of God brought out so silently to enter her womb; as the earth brings forth its bud, so God is conceived and born in the Virgin; she answered the angel Fiat mihi secundum verbum tuum (Luke 1:38); vocabitur Emmanuel, God with us in this pilgrimage. From line 47263 he treats the sign: Propter hoc dabit Dominus ipse vobis signum; Ahaz was urged to ask a sign in profundum inferni (the OCR is damaged there), which he refers to the Lord's descent and ascent; Ahaz, unworthy, refused, so the sign is given to the faithful; Moses, Gideon and Manoah did not refuse signs; faith takes a sign at God's command, not from weakness, and asks how things are to be done for obedience, not from distrust, whence Quomodo fiet istud (Luke 1:34); then Psalm 85:17, the Red Sea and Gideon's fleece as signs of the virginal conception, Ecce as the prophet pointing, Eve the sour grape and Mary the ripe, the angel's greeting (Luke 1:28, 42), and Ecce Virgo, the eastern gate. Nothing on alma or on the address to the house of David. Peter of Celle has no row in the author-standing registry. Read and not used: no reading, row or sense rests on him. Uncorrected OCR; not collated with a page image."
+notes = "RES-018: formerly mentioned only inside the 'rorate' negative-search binding (binding 116), with the locus OCR lines 47025-47100. The research stage bound it at lines 47029-47255; source registration found the sermon runs to line 47391 and corrected the locus and context."
+
+[[bindings]]
+source_id = "passage.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.4.19"
+loci = ["4.19"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3f336ab9996aaed229e41690aabcfb904052876083cb180a2bbd0324759ed19a"
+context = "On Numbers 11:21-23 (Moses' question how the people are to be fed), read whole in its verified passage on 2026-12-09, after the revision's uncapped discover listed it for Luke 1:26-38. Mary's Quomodo fiet istud could be charged with unbelief by cavillers, though she asked the manner and did not doubt God's power; Zechariah, saying the like, is rebuked and struck dumb, because God judges not from words but from hearts (deus non de uerbis, sed de cordibus iudicat). The same ground as Peter Chrysologus, Sermo 142, recorded beside it for Luke 1:34 (Reading 2, the consequential-difficulty test). Analogue: his passage expounds Numbers 11, and he cites Luke 1:18-20 and 1:34-35."
+
+[[bindings]]
+source_id = "passage.ambrose.de-abraham.1845-migne-pl-14.2.49"
+loci = ["2.49"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:98b163af9e0bc341a1fdaaada2ffcd22db10e83e87f73483ec5f38346438aafd"
+context = "On Genesis 15:8 (Abraham's Quomodo intelligam), read whole in its verified passage on 2026-12-09, after the revision's uncapped discover listed it for Luke 1:26-38. He who asks how he may know does not doubt that he can know, but asks the form of the knowing; so Mary rightly asked Quomodo fiet istud, since what nature supplies was lacking. Agrees with In Lucam II.14-18; recorded for Luke 1:34 and not used in a reading. Analogue: the passage expounds Genesis 15."

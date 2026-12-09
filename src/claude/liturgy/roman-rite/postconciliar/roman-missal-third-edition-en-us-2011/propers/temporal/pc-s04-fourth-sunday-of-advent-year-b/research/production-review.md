@@ -840,6 +840,9 @@ run. No research evidence record was changed by this stage.
   the homily, which this stage does not edit; their files are unchanged and are
   rederived later in the run. The shared owner's `propers/verified.md` still
   summarises Preface II with "bore"; that record is not this leaf's to change.
+  (Remark of 9 December 2026, research stage of run `de812c4c88951050`: the
+  owner has since revised that summary, which now follows the Latin and no
+  longer says "bore"; see `scope.md` section 3.9.)
 
 ### Extent
 
