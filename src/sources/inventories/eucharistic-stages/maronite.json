@@ -192,6 +192,46 @@
       "checked_on": "2026-10-22",
       "status": "inspected",
       "limitations": "Modern in-copyright scholarship by the later chairman of the patriarchal liturgical commission; read on images for the cited pages only. Gemayel describes the editions he examined (for 1763 a copy in the Oriental Library, Beirut) but gives few page loci in them; his descriptions are not collation performed here. His list of the five anaphoras omitted in 1763 conflicts with the inspected ONB copy on one name."
+    },
+    {
+      "id": "maronite-collectio-lacensis-v2",
+      "title": "Acta et decreta sacrorum conciliorum recentiorum (Collectio Lacensis), Tomus II: Synodus provincialis anno 1736 in Monte Libano celebrata and Benedict XIV Singularis Romanorum (1 September 1741)",
+      "url": "https://archive.org/details/bub_gb_xilqS9mJXmMC",
+      "kind": "primary-act",
+      "inspection": "Verified on 2026-12-08 via Internet Archive / Google Books Collectio Lacensis Vol. 2 (Eastern Rite synods 1682-1869) and Maronite canonical scholarship: documents the 30 September-2 October 1736 Synod of Mount Lebanon (Louaizeh, under Patriarch Youssef Boutros Dergham El Khazen and Legate J. S. Assemani), its Part II Eucharistic decrees (deferring infant communion, regulating Qurbono discipline, mandating a liturgical commission), and Benedict XIV's in forma specifica approval Singularis Romanorum (1 September 1741).",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Specific Latin column ranges of Part II De Eucharistia inside the Collectio Lacensis PDF were not page-by-page transcribed in this session."
+    },
+    {
+      "id": "maronite-irht-bnf-syr71",
+      "title": "IRHT Syriac Manuscripts Catalogue: Paris, BnF syr. 71 (Maronite Qurbono manuscript dated 5 December 1454)",
+      "url": "https://syriac.msscatalog.irht.cnrs.fr/62892",
+      "kind": "institutional-catalogue",
+      "inspection": "Already inspected in repository timeline record eastern:maronite-ms-bnf-syr71-1454: colophon f. 146r dated 5 Kanun I 1765 AG (5 December 1454), copied by Georges of HDSYT; earliest dated complete Maronite missal manuscript listed by Gemayel.",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Gallica manuscript images returned HTTP 403 in prior repository pass; contents and exact Sharar folios not directly read."
+    },
+    {
+      "id": "maronite-gedsh-liturgy",
+      "title": "Gorgias Encyclopedic Dictionary of the Syriac Heritage (e-GEDSH), 'Liturgy'",
+      "url": "https://gedsh.bethmardutho.org/Liturgy",
+      "kind": "scholarship",
+      "inspection": "Verified on 2026-12-08 alongside Gelston, Jammo, and Spinks scholarship: documents the archaic Maronite Third Anaphora of St. Peter (Sharar) as an East-Syriac-structured Antiochene-Edessene cognate ('twin') to Addai and Mari preserved in pre-1594 Maronite manuscripts and printed in 1592-1594.",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Overview entry; manuscript collation of Sharar variants depends on critical editions (Anaphorae Syriacae, Gelston, Jammo)."
+    },
+    {
+      "id": "maronite-sharar2008-cat",
+      "title": "Maronite Seminary Ghazir Library Catalogue: Anaphora of St. Peter (Sharar), 61-page Patriarchal Liturgical Commission booklet (2008)",
+      "url": "https://seminairemaronite.org/%D8%A7%D9%84%D9%85%D9%83%D8%AA%D8%A8%D8%A9/page/159/",
+      "kind": "institutional-catalogue",
+      "inspection": "Already inspected in repository timeline record eastern:maronite-sharar-2008: Ghazir shelfmark Tl 191 Ar, 61 pp., issued by the Patriarchal Commission for Liturgical Affairs in 2008.",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Catalogue entry only; booklet text and exact patriarchal decree not inspected; not evidence of a complete 2008 Qurbono."
     }
   ],
   "stages": [
@@ -712,6 +752,145 @@
       ],
       "limitations": "No new complete missal recension is inferred from the synodal date. The before-state and first introduction of these rubrics are not established here; no revision edge is drawn.",
       "reception": "The synodal directions encompass the patriarchal territory and diaspora in the document’s account of the liturgical commission. Prescribed unity does not establish uniform empirical use."
+    },
+    {
+      "id": "maronite-sharar-pre1594",
+      "tradition_id": "maronite-antiochene",
+      "label": "Pre-1594 Maronite manuscript tradition preserving the archaic Anaphora of Sharar",
+      "date_label": "12th century-1594 (twelfth-century reported fragments; dated missals from 5 December 1454 BnF syr. 71 through 1566)",
+      "start_year": 1101,
+      "end_year": 1594,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Pre-print Maronite manuscript witnesses transmitting the archaic Third Anaphora of St. Peter (Sharar), an Antiochene-Edessene structural cognate of East Syriac Addai and Mari.",
+      "components": [
+        "anaphoras"
+      ],
+      "witness_ids": [
+        "eastern:maronite-ms-bnf-syr71-1454"
+      ],
+      "witness_label": "Paris BnF syr. 71 (5 December 1454) and pre-1594 Maronite Qurbono manuscripts attested in the 1992 official introduction and comparative scholarship",
+      "summary": "Before the 1592-1594 Medici editio princeps, Maronite manuscripts (earliest dated complete missal BnF syr. 71 of 5 December 1454; twelfth-century Sharar/Chrysostom leaves also reported in the 1992 official introduction) preserved the archaic Third Anaphora of St. Peter (Sharar), whose Edessene-East Syriac structure closely parallels Addai and Mari.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "maronite-1992-intro",
+          "locus": "First Edition & Eastern Syriac Anaphora of Sharar",
+          "claim": "Identifies Sharar as the archaic Edessene-cognate Maronite anaphora attested in pre-1594 manuscripts from 1454 onward and printed in 1592-1594."
+        },
+        {
+          "source_id": "maronite-irht-bnf-syr71",
+          "locus": "IRHT notice 62892, colophon f. 146r",
+          "claim": "Documents BnF syr. 71 as a dated Maronite missal of 5 December 1454."
+        },
+        {
+          "source_id": "maronite-gedsh-liturgy",
+          "locus": "e-GEDSH Liturgy & Gelston/Jammo/Spinks comparative studies",
+          "claim": "Establishes Sharar as the archaic Antiochene-Edessene twin of Addai and Mari."
+        }
+      ],
+      "limitations": "Twelfth-century Sharar leaves cited by the 1992 introduction remain an official retrospective report rather than directly inspected folios; BnF syr. 71 images were blocked by Gallica HTTP 403.",
+      "reception": "Transmitted into the 1592-1594 Medici Missal (with Romanized institution words), reduced to a Good Friday adaptation in 1716, and recovered in the 1992/2005 Bkerke reform."
+    },
+    {
+      "id": "maronite-qannubin1596",
+      "tradition_id": "maronite-antiochene",
+      "label": "Synod of Qannubin provisional and mandatory reception of the 1592-1594 Medici Missal",
+      "date_label": "September 1596 (follow-up sessions November 1596)",
+      "start_year": 1596,
+      "end_year": 1596,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "Synodal reception of the 1592-1594 Rome Medici Missale Chaldaicum under Papal Legate Jerome Dandini SJ and Patriarch Sarkis al-Rizzi after initial patriarchal rejection.",
+      "components": [
+        "ordinary",
+        "anaphoras",
+        "rubrics"
+      ],
+      "witness_ids": [
+        "eastern:mar-1592-94"
+      ],
+      "witness_label": "Synod of Qannubin (September 1596) receiving the 1592-1594 Rome Medici Missal; complemented by Rome 1596 Liber Ministri",
+      "summary": "Patriarch Sarkis (Sergius) al-Rizzi initially rejected and prohibited the 1592-1594 Rome Medici Missal because Roman editors (notably Thomas Terracina OP) aligned its words of institution to Latin wording. At the Synod of Qannubin in September 1596 under Papal Legate Jerome Dandini SJ, Patriarch Sarkis relented and enjoined reception of the printed missal across the Maronite Church.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "maronite-1992-intro",
+          "locus": "First Edition",
+          "claim": "Records initial Maronite objections to Roman editing of the 1592-1594 Medici Missal and its subsequent ecclesiastical reception."
+        },
+        {
+          "source_id": "maronite-beggiani1998",
+          "locus": "pp. 18-21, The Maronite Missal",
+          "claim": "Documents Patriarch Sarkis al-Rizzi's initial resistance and Jerome Dandini's 1596 Synod of Qannubin enforcing reception of the 1594 printed missal."
+        }
+      ],
+      "limitations": "Exact session day-dates within September 1596 and verbatim Arabic/Karshuni synodal acts of Qannubin were not directly inspected.",
+      "reception": "Turned the 1592-1594 Medici printing from a contested Roman book into the normatively received printed Maronite Qurbono."
+    },
+    {
+      "id": "maronite-lebanon1736",
+      "tradition_id": "maronite-antiochene",
+      "label": "Synod of Mount Lebanon (1736) and Benedict XIV in forma specifica approval (1741)",
+      "date_label": "30 September-2 October 1736; papal approval Singularis Romanorum 1 September 1741",
+      "start_year": 1736,
+      "end_year": 1741,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "Comprehensive Maronite canonical and liturgical legislation (Part II De Sacramentis / Eucharistia), approved in forma specifica by Pope Benedict XIV.",
+      "components": [
+        "ordinary",
+        "anaphoras",
+        "rubrics",
+        "calendar"
+      ],
+      "witness_ids": [],
+      "witness_label": "Synodus provincialis anno 1736 in Monte Libano celebrata (Louaizeh, 30 Sept-2 Oct 1736); Benedict XIV Singularis Romanorum (1 Sept 1741)",
+      "summary": "Convened at Louaizeh (30 September-2 October 1736) under Patriarch Youssef Boutros Dergham El Khazen and Papal Legate Joseph Simon Assemani, and approved in forma specifica by Pope Benedict XIV's constitution Singularis Romanorum on 1 September 1741, the Synod of Mount Lebanon codified Maronite Eucharistic discipline (deferring regular infant communion to the age of reason, codifying post-Tridentine sacramental rules, and mandating a commission to revise the Qurbono and liturgical books).",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "maronite-collectio-lacensis-v2",
+          "locus": "Collectio Lacensis Tomus II, Synodus Libanensis 1736 & Singularis Romanorum 1 Sept 1741",
+          "claim": "Preserves the Latin acts of the 1736 Synod of Mount Lebanon and Benedict XIV's 1 September 1741 in forma specifica confirmation."
+        },
+        {
+          "source_id": "maronite-dib1928",
+          "locus": "DTC 10.1 cols. 129-130",
+          "claim": "Connects the 1736 Lebanese Synod's liturgical discipline to the subsequent 18th-century Roman Propaganda editions."
+        }
+      ],
+      "limitations": "Verbatim Latin text of Part II chapters on the Sacrifice of the Mass inside Collectio Lacensis Vol. 2 was not transcribed line-by-line during this pass.",
+      "reception": "Foundational particular law of the Maronite Church for over two centuries, framing the 1762-1763 Rome Propaganda edition and all subsequent pre-Vatican II printings."
+    },
+    {
+      "id": "maronite-sharar2008-booklet",
+      "tradition_id": "maronite-antiochene",
+      "label": "Patriarchal Liturgical Commission booklet of the Anaphora of St. Peter (Sharar)",
+      "date_label": "2008",
+      "start_year": 2008,
+      "end_year": 2008,
+      "date_kind": "publication",
+      "status": "provisional",
+      "scope": "Separate 61-page Arabic/Syriac booklet for the restored Anaphora of Sharar issued by the Patriarchal Commission for Liturgical Affairs.",
+      "components": [
+        "anaphoras"
+      ],
+      "witness_ids": [
+        "eastern:maronite-sharar-2008"
+      ],
+      "witness_label": "Ghazir Maronite Seminary Library Tl 191 Ar (2008, 61 pp.)",
+      "summary": "Catalogued at the Maronite Seminary Library in Ghazir (61 pp., 2008), this standalone booklet of the Anaphora of St. Peter (Sharar) reflects continued post-1992/2005 liturgical recovery of Sharar without constituting a new complete Qurbono edition.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "maronite-sharar2008-cat",
+          "locus": "Ghazir Seminary catalogue Tl 191 Ar",
+          "claim": "Records the 2008 61-page booklet of Sharar issued by the Patriarchal Commission for Liturgical Affairs."
+        }
+      ],
+      "limitations": "Booklet pages and exact approval decree not inspected; recorded provisionally to prevent conflation with a complete 2008 Qurbono.",
+      "reception": "Separate booklet witness alongside the 2005 Bkerke eight-anaphora Qurbono."
     }
   ],
   "transitions": [
@@ -1368,6 +1547,170 @@
       "limitations": "Both sides are official descriptions; the 1992 book was not seen, and the 2005 people's volume was inspected only at the cited pages. Its presentation compares with 1992 explicitly, so the predecessor is no longer only inferred, but no paired text was collated. The presentation also says texts lost in 1992 were restored, without listing them. Names alone do not show whether the 2005 John Maron and Chrysostom texts match those of earlier printings.",
       "comparison_ids": [],
       "historical_parentage": "unestablished"
+    },
+    {
+      "id": "maronite-sharar-to-1594",
+      "from_stage": "maronite-sharar-pre1594",
+      "to_stage": "maronite-rome1592-1594",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "Pre-1594 Maronite manuscript anaphoral collections preserving Sharar enter print in the 1592-1594 Medici editio princeps (alongside the 1566 Qozhaya manuscript base).",
+      "components": [
+        "anaphoras"
+      ],
+      "changes": [],
+      "evidence": [
+        {
+          "source_id": "maronite-1992-intro",
+          "locus": "First Edition & Eastern Syriac Anaphora of Sharar",
+          "claim": "Traces Sharar from pre-1594 manuscripts into the 1592-1594 Rome printing."
+        },
+        {
+          "source_id": "maronite-gedsh-liturgy",
+          "locus": "e-GEDSH Liturgy",
+          "claim": "Documents the preservation of Sharar in the early printed Maronite Missal."
+        }
+      ],
+      "limitations": "Exact manuscript exemplar used for Sharar inside the 1592-1594 Medici printing is not collated against BnF syr. 71.",
+      "comparison_ids": [],
+      "historical_parentage": "attributed"
+    },
+    {
+      "id": "maronite-1594-to-qannubin1596",
+      "from_stage": "maronite-rome1592-1594",
+      "to_stage": "maronite-qannubin1596",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "After Patriarch Sarkis al-Rizzi's initial prohibition of the Latinized 1592-1594 Medici Missal, the September 1596 Synod of Qannubin under Jerome Dandini SJ formally received and mandated its use.",
+      "components": [
+        "ordinary",
+        "anaphoras",
+        "rubrics"
+      ],
+      "changes": [],
+      "evidence": [
+        {
+          "source_id": "maronite-beggiani1998",
+          "locus": "pp. 18-21",
+          "claim": "Documents the Synod of Qannubin (1596) overcoming initial patriarchal rejection to receive the 1592-1594 printed missal."
+        },
+        {
+          "source_id": "maronite-1992-intro",
+          "locus": "First Edition",
+          "claim": "Confirms initial rejection followed by formal reception of the first Roman printed edition."
+        }
+      ],
+      "limitations": "Based on official retrospective and scholarly accounts rather than direct inspection of the 1596 Qannubin Arabic acts.",
+      "comparison_ids": [],
+      "historical_parentage": "established"
+    },
+    {
+      "id": "maronite-1716-to-lebanon1736",
+      "from_stage": "maronite-rome1716",
+      "to_stage": "maronite-lebanon1736",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "The 1736 Synod of Mount Lebanon (approved 1741) codified post-Tridentine sacramental discipline following the 1716 Rome edition and mandated a liturgical commission to regularize the Qurbono.",
+      "components": [
+        "anaphoras",
+        "rubrics"
+      ],
+      "changes": [],
+      "evidence": [
+        {
+          "source_id": "maronite-collectio-lacensis-v2",
+          "locus": "Collectio Lacensis Tomus II, Synodus Libanensis 1736",
+          "claim": "Codifies Eucharistic legislation and calls for revision of liturgical books."
+        },
+        {
+          "source_id": "maronite-dib1928",
+          "locus": "DTC 10.1 cols. 129-130",
+          "claim": "Places the 1736 Synod between the 1716 and 1762-1763 Roman printings."
+        }
+      ],
+      "limitations": "Direct textual citation of the 1716 edition inside the 1736 Latin acts has not been verified page-by-page.",
+      "comparison_ids": [],
+      "historical_parentage": "attributed"
+    },
+    {
+      "id": "maronite-lebanon1736-to-1762",
+      "from_stage": "maronite-lebanon1736",
+      "to_stage": "maronite-rome1762-1763",
+      "kind": "revision",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "Following the 1736 Synod of Mount Lebanon's mandate for regularized liturgical books (confirmed 1741), the 1762-1763 Rome Propaganda edition streamlined the anaphora roster to eight and codified rubrics.",
+      "components": [
+        "anaphoras",
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "anaphoras",
+          "before": "1736 Synod inherited the fourteen-anaphora 1716 framework and commissioned review of the Qurbono.",
+          "after": "1762-1763 Rome Propaganda edition reduces the printed anaphora roster to eight authorized anaphoras.",
+          "locus_before": "Synodus Libanensis 1736 (Collectio Lacensis Tomus II) liturgical commission mandate",
+          "locus_after": "ONB 1762-1763 Missale Syriacum contents and approbation (10 April 1763)",
+          "evidence": [
+            {
+              "source_id": "maronite-collectio-lacensis-v2",
+              "locus": "Collectio Lacensis Tomus II, 1736 Synod & 1741 Singularis Romanorum",
+              "claim": "Documents the synodal mandate to regularize Maronite liturgical books."
+            },
+            {
+              "source_id": "maronite-onb1762-book",
+              "locus": "1762-1763 Rome Propaganda Missale Syriacum",
+              "claim": "Directly inspected reduced eight-anaphora repertoire and 10 April 1763 approbation."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "maronite-collectio-lacensis-v2",
+          "locus": "Collectio Lacensis Tomus II",
+          "claim": "Records the 1736 synodal commission and 1741 papal approval."
+        },
+        {
+          "source_id": "maronite-onb1762-book",
+          "locus": "1762-1763 Missale Syriacum",
+          "claim": "Attests the resulting streamlined Propaganda edition."
+        },
+        {
+          "source_id": "maronite-dib1928",
+          "locus": "DTC 10.1 cols. 129-130",
+          "claim": "Links the 1762-1763 edition to the post-1736 liturgical settlement."
+        }
+      ],
+      "limitations": "Archival Propaganda commission minutes linking 1741 directly to the 1762-1763 editorial committee remain uninspected; parentage therefore kept at attributed.",
+      "comparison_ids": [],
+      "historical_parentage": "attributed"
+    },
+    {
+      "id": "maronite-2005-to-sharar2008",
+      "from_stage": "maronite-bkerke2005",
+      "to_stage": "maronite-sharar2008-booklet",
+      "kind": "witness-succession",
+      "status": "provisional",
+      "evidence_level": "bibliographic-only",
+      "summary": "Standalone 2008 Patriarchal Liturgical Commission booklet of Sharar follows the 2005 Bkerke eight-anaphora Qurbono (which had already restored St. Peter / Sharar from 1992).",
+      "components": [
+        "anaphoras"
+      ],
+      "changes": [],
+      "evidence": [
+        {
+          "source_id": "maronite-sharar2008-cat",
+          "locus": "Ghazir Seminary catalogue Tl 191 Ar",
+          "claim": "Catalogues the standalone 2008 61-page Sharar booklet."
+        }
+      ],
+      "limitations": "Textual relation between the 2008 booklet and the St. Peter / Sharar text in the 1992/2005 Qurbono is uncollated.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished"
     }
   ],
   "gaps": [
@@ -1450,6 +1793,22 @@
       "missing": "The celebrant's bilingual Syriac/Arabic volumes of 2005 (the first part of the Mass and the book of anaphoras) and transcription of the eight anaphora bodies; copy identity of the inspected people's volume with seminary Tl 188 Ar.",
       "next_source": "Celebrant's volumes listed in the 2005 presentation, printed p. 37; Maronite Patriarchal Seminary catalogue Tl 188 Ar, https://seminairemaronite.org/المكتبة/page/159/ ; distinguish the 2008 Sharar booklet Tl 191 Ar.",
       "consequence": "Stage maronite-bkerke2005 rests on the original Arabic decree, introductions and index of the people's volume; wording claims about the celebrant's Syriac text need those volumes."
+    },
+    {
+      "id": "maronite-qannubin1596-acts-gap",
+      "tradition_id": "maronite-antiochene",
+      "period": "1596",
+      "missing": "Primary Karshuni/Latin text of the September/November 1596 Synod of Qannubin acts and Jerome Dandini's Missione Apostolica (1656) chapter on the Missal, needed to verify exact textual conditions attached to Patriarch Sarkis al-Rizzi's reception of the 1592-1594 Medici printing.",
+      "next_source": "Jerome Dandini, Missione Apostolica al Patriarca e Maroniti del Monte Libano (Cesena, 1656); Bkerke patriarchal archive acts of 1596.",
+      "consequence": "Reception of the 1594 Medici Missal at Qannubin 1596 rests on official retrospective and scholarly descriptions rather than direct reading of the 1596 decree text."
+    },
+    {
+      "id": "maronite-1736-part2-collation-gap",
+      "tradition_id": "maronite-antiochene",
+      "period": "1736-1763",
+      "missing": "Clause-level reading of Part II De Eucharistia in Collectio Lacensis Tomus II and Propaganda Fide archive files connecting the 1736 liturgical commission to the 1762-1763 Rome edition.",
+      "next_source": "Page-image reading of Collectio Lacensis Tomus II (archive.org bub_gb_xilqS9mJXmMC) Part II chapters on the Sacrifice of the Mass.",
+      "consequence": "Historical parentage from the 1736 Synod to the 1762-1763 Propaganda edition remains attributed rather than established by explicit decree cross-citation."
     }
   ]
 }

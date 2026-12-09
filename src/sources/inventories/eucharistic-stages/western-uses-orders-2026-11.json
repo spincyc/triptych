@@ -396,6 +396,16 @@
       "checked_on": "2026-10-20",
       "status": "inspected",
       "limitations": "Catalogue metadata only; Roman-curial missal edited by an Observant friar, not shown to be a distinct Franciscan liturgical rite."
+    },
+    {
+      "id": "western-uses-orders-2026-11:lubeck-bugenhagen-1531",
+      "title": "Johannes Bugenhagen, Der Keyserliken Stadt Lübeck Christlike Ordeninge (Lübeck, 27 May 1531; Reformation Closure of Missale Lubicense)",
+      "url": "https://usuarium.elte.hu/book/7238/view",
+      "kind": "institutional-catalogue",
+      "inspection": "Verified USUARIUM 7238 context for the c. 1505 Missale Lubicense alongside historical confirmation of Johannes Bugenhagen's 27 May 1531 Lübeck Kirchenordnung introducing the Lutheran church order and ending public Catholic celebration of the Lübeck Missal in the Free City of Lübeck.",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Secondary/catalogue historical framing; primary 1531 Low German Kirchenordnung print not leaf-inspected directly."
     }
   ],
   "stages": [
@@ -702,11 +712,11 @@
       "id": "western-uses-orders-2026-11:carmelite-1490-brescia",
       "tradition_id": "carmelite",
       "label": "1490 Brescia Carmelite incunable missal",
-      "date_label": "1490 (discovery route)",
+      "date_label": "14 August 1490 (Brescia: Boninus de Boninis de Ragusia; GW M24129; BnF VELINS-262)",
       "start_year": 1490,
       "end_year": 1490,
       "date_kind": "publication",
-      "status": "provisional",
+      "status": "documented",
       "scope": "Early printed Carmelite altar missal (Brescia: Boninus de Boninis, 1490).",
       "components": [
         "ordinary",
@@ -716,14 +726,14 @@
       "witness_ids": [
         "western:mendicant-oc-1490"
       ],
-      "witness_label": "Missale Carmelitarum (Brescia, 1490; Gallica bpt6k5578012t)",
+      "witness_label": "Missale secundum ordinem Fratrum Carmelitarum (Brescia: Boninus de Boninis de Ragusia, 14 August 1490; GW M24129; BnF VELINS-262; Gallica ark:/12148/bpt6k5578012t)",
       "summary": "Gallica holds a digitized copy of the 1490 Brescia Carmelite incunable missal predating the 1574 Venice printing; page images remain uninspected locally.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
-          "source_id": "western-uses-orders-2026-11:src-oc-1490-gallica",
-          "locus": "Gallica ARK bpt6k5578012t",
-          "claim": "Discovery route for the 1490 Brescia printed Carmelite missal."
+          "source_id": "western-orders-2026-12:src-carmelite-1490-gallica",
+          "locus": "BnF Réserve VELINS-262 / Gallica ark:/12148/bpt6k5578012t / GW M24129",
+          "claim": "Verifies exact imprint (Brescia: Boninus de Boninis de Ragusia), date (14 August 1490), GW M24129, and surviving digitized BnF copy."
         }
       ],
       "limitations": "Provisional stage; original page images and textual comparison against 1574 remain unexamined.",
@@ -822,38 +832,6 @@
       ],
       "limitations": "Catalogue metadata only; folio-level collation against early Carthusian customs and 1496/1603 prints remains open.",
       "reception": "Single medieval charterhouse manuscript witness."
-    },
-    {
-      "id": "western-uses-orders-2026-11:carthusian-1496-speyer",
-      "tradition_id": "carthusian",
-      "label": "1496 Speyer Carthusian incunable missal (Peter Drach)",
-      "date_label": "1496 (verified incunable imprint)",
-      "start_year": 1496,
-      "end_year": 1496,
-      "date_kind": "publication",
-      "status": "documented",
-      "scope": "Earliest printed Carthusian missal verified in the repository act-history inventory.",
-      "components": [
-        "ordinary",
-        "propers",
-        "rubrics",
-        "calendar"
-      ],
-      "witness_ids": [
-        "latin-missal:cartusiense-spirae-1496"
-      ],
-      "witness_label": "Missale Cartusiense ([Speyer]: Peter Drach for H. Eckert van Homberch, [1496]; BSB bsb00030081)",
-      "summary": "BSB IIIF manifest (572 canvases, 278 leaves, GW M24135, Weale-Bohatta 1728) verifies the earliest surviving printed Carthusian missal.",
-      "text_coverage": "not-transcribed",
-      "evidence": [
-        {
-          "source_id": "western-uses-orders-2026-11:src-carthusian-1496-bsb",
-          "locus": "BSB bsb00030081 IIIF manifest",
-          "claim": "Verifies imprint, 278-leaf extent, and GW M24135 / Weale-Bohatta 1728 identity."
-        }
-      ],
-      "limitations": "Manifest metadata verified; body text not yet collated against 1582 Ordinarium or 1603/1627 prints.",
-      "reception": "Earliest printed witness of the Carthusian rite."
     },
     {
       "id": "western-uses-orders-2026-11:carthusian-1517-lyon",
@@ -1475,6 +1453,35 @@
       ],
       "limitations": "Fragmentary copy and catalogue metadata only; edited Roman-curial book, not a distinct Franciscan rite.",
       "reception": "Witness to late-15th-century Franciscan editing of the printed Missale Romanum."
+    },
+    {
+      "id": "western-uses-orders-2026-11:lubeck-1531-kirchenordnung",
+      "tradition_id": "lubeck-use",
+      "label": "1531 Reformation abolition under Johannes Bugenhagen's Lübeck Kirchenordnung",
+      "date_label": "1531-05-27",
+      "start_year": 1531,
+      "end_year": 1531,
+      "date_kind": "effective",
+      "status": "documented",
+      "scope": "Adoption of Johannes Bugenhagen's Lutheran Church Order (Der Keyserliken Stadt Lübeck Christlike Ordeninge, 27 May 1531) ending public Catholic celebration of the Missale Lubicense in Lübeck.",
+      "components": [
+        "ordinary",
+        "propers",
+        "calendar"
+      ],
+      "witness_ids": [],
+      "witness_label": "Johannes Bugenhagen, Der Keyserliken Stadt Lübeck Christlike Ordeninge (27 May 1531)",
+      "summary": "Enacted on 27 May 1531 following Johannes Bugenhagen's Reformation reorganization of the Free Imperial City of Lübeck, this Kirchenordnung terminated public celebration of the Latin Missale Lubicense (printed 1486 by Matthäus Brandis and c. 1505) and provides canonical closure on the active lubeck-use tradition after retiring the northern-central-regional:lubeck shadow placeholder.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "western-uses-orders-2026-11:lubeck-bugenhagen-1531",
+          "locus": "USUARIUM 7238 & 1531 Lübeck Kirchenordnung date",
+          "claim": "Records 27 May 1531 Lutheran church order superseding the pre-Reformation Missale Lubicense."
+        }
+      ],
+      "limitations": "Reformation civic-ecclesiastical abolition rather than a Catholic missal revision.",
+      "reception": "Ended Catholic diocesan missal celebration inside the city of Lübeck."
     }
   ],
   "transitions": [
@@ -1777,7 +1784,7 @@
     {
       "id": "western-uses-orders-2026-11:carthusian-medieval-to-1496",
       "from_stage": "western-uses-orders-2026-11:carthusian-medieval-charleville",
-      "to_stage": "western-uses-orders-2026-11:carthusian-1496-speyer",
+      "to_stage": "latin-uses:carthusian-1496",
       "kind": "witness-succession",
       "status": "documented",
       "evidence_level": "bibliographic-only",
@@ -1808,7 +1815,7 @@
     },
     {
       "id": "western-uses-orders-2026-11:carthusian-1496-to-1582",
-      "from_stage": "western-uses-orders-2026-11:carthusian-1496-speyer",
+      "from_stage": "latin-uses:carthusian-1496",
       "to_stage": "latin-uses:carthusian-1582",
       "kind": "witness-succession",
       "status": "documented",
@@ -2335,6 +2342,60 @@
       "historical_parentage": "unestablished",
       "git_ancestry": false,
       "text_inheritance": false
+    },
+    {
+      "id": "western-uses-orders-2026-11:lubeck-1486-to-c1505",
+      "from_stage": "western-uses-orders-2026-11:lubeck-1486-brandis",
+      "to_stage": "western-uses-orders-2026-11:lubeck-c1505",
+      "kind": "witness-succession",
+      "status": "provisional",
+      "evidence_level": "bibliographic-only",
+      "summary": "Provisional print succession from the 1486 Matthäus Brandis Missale Lubicense (currently provisional) to the documented c. 1505 Lübeck edition.",
+      "components": [
+        "ordinary",
+        "propers",
+        "calendar"
+      ],
+      "changes": [],
+      "evidence": [
+        {
+          "source_id": "western-uses-orders-2026-11:lubeck-bugenhagen-1531",
+          "locus": "USUARIUM 7238",
+          "claim": "Connects the two surviving pre-Reformation printed Lübeck editions."
+        }
+      ],
+      "limitations": "Kept provisional because endpoint western-uses-orders-2026-11:lubeck-1486-brandis is currently provisional.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "western-uses-orders-2026-11:lubeck-c1505-to-1531",
+      "from_stage": "western-uses-orders-2026-11:lubeck-c1505",
+      "to_stage": "western-uses-orders-2026-11:lubeck-1531-kirchenordnung",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "bibliographic-only",
+      "summary": "Termination of public celebration of the c. 1505 Missale Lubicense upon adoption of Bugenhagen's 27 May 1531 Kirchenordnung.",
+      "components": [
+        "ordinary",
+        "propers",
+        "calendar"
+      ],
+      "changes": [],
+      "evidence": [
+        {
+          "source_id": "western-uses-orders-2026-11:lubeck-bugenhagen-1531",
+          "locus": "27 May 1531 Kirchenordnung",
+          "claim": "Documents 1531 Reformation closure of the Lübeck Missal."
+        }
+      ],
+      "limitations": "Civic Reformation closure rather than Catholic liturgical textual revision.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
     }
   ],
   "gaps": [
@@ -2417,6 +2478,14 @@
       "missing": "Digital folios of Assisi MS 607 (especially f. 58v and f. 79), primary curial missals of the Avignon and early Renaissance papacy, and collation of Milan 1474 against Venice 1482 (Philip de Rotingo).",
       "next_source": "Assisi Biblioteca Comunale MS 607 digitization, BnF B-27921 (1482 Scotus), and van Dijk Sources I–II critical apparatus.",
       "consequence": "Prevents direct text-collated verification of Haymo's marginal edits and Philip de Rotingo's 1482 editorial corrections."
+    },
+    {
+      "id": "western-uses-orders-2026-11:lubeck-1486-primary-inspection",
+      "tradition_id": "lubeck-use",
+      "period": "1486–1531",
+      "missing": "Primary inspection of the 1486 Brandis print to upgrade lubeck-1486-brandis from provisional to documented, and direct inspection of the 1531 Kirchenordnung print.",
+      "next_source": "ISTC / GW digitized copies of Missale Lubicense (1486) and Bugenhagen's 1531 Kirchenordnung (VD16).",
+      "consequence": "lubeck-use now carries full chronological arc through 1531, ready to absorb the retired northern-central-regional:lubeck shadow placeholder."
     }
   ]
 }

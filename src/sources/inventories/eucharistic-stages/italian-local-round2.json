@@ -31,27 +31,6 @@
       "family": "latin",
       "scope": "Edition-identified Missale Messanense books in the examined catalogue.",
       "coverage_note": "Only the identified copies and the 1499 contents are mapped; no print-to-print revisions or adoption dates are established."
-    },
-    {
-      "id": "italian-local-round2:padua",
-      "label": "Padua Mass-book leads",
-      "family": "latin",
-      "scope": "Padua-origin and Padua-held books requiring specific Mass text and use attribution.",
-      "coverage_note": "No candidate in the existing Western coverage row identifies a Padua local Mass recension."
-    },
-    {
-      "id": "italian-local-round2:monza",
-      "label": "Monza Mass-book leads",
-      "family": "latin",
-      "scope": "Monza-related sacramentary, chant and order-book records requiring provenance and Mass-use tests.",
-      "coverage_note": "A bounded local annual ceremonial order is admitted from H14, with a documented 1101–1300 attestation in monza-local-next.json; its ff. 47–74 do not supply a complete Missal or Ordinary. F.1/101 and Berengar treasury 98/89 remain separately identified holdings without established Monza liturgical use. Full original texts, reception and sequence remain open."
-    },
-    {
-      "id": "italian-local-round2:ravenna",
-      "label": "Ravenna Mass-book leads",
-      "family": "latin",
-      "scope": "Ravenna-attributed components and fragments requiring physical identification and use context.",
-      "coverage_note": "No complete Ravenna Missal or independently dated local recension is identified in the reviewed set."
     }
   ],
   "sources": [
@@ -274,6 +253,46 @@
       "checked_on": "2026-10-22",
       "status": "inspected",
       "limitations": "Modern critical facsimile, copyright Peter Lang; loci cited only. The archive.org metadata mislabels the year as 1889. Origin is the editors' inference from the embolism and sanctoral; they state that presence in the episcopal library alone does not prove Beneventan origin. No literal transcription made here."
+    },
+    {
+      "id": "italian-local-round2:aquileia-usuarium-711",
+      "title": "USUARIUM 711: Udine, Biblioteca Capitolare, Cod. Quarto 26 (11th-century Aquileian Missal)",
+      "url": "https://usuarium.elte.hu/book/711/view",
+      "kind": "institutional-catalogue",
+      "inspection": "Verified USUARIUM 711 record already accepted in italian-2026-10-20.json (italian-usuarium-711): Biblioteca Capitolare di Udine Cod. Quarto 26, Aquileia use, Missal, dated 1000–1100.",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Catalogue witness card only; manuscript images and text uncollated. Data attribution: Eötvös Loránd University, USUARIUM, 2015–."
+    },
+    {
+      "id": "italian-local-round2:aquileia-usuarium-6910",
+      "title": "USUARIUM 6910: Missale Aquileiense (Venice: Gregorio de Gregoriis, 1519)",
+      "url": "https://usuarium.elte.hu/book/6910/view",
+      "kind": "institutional-catalogue",
+      "inspection": "Verified USUARIUM 6910 record (accepted in italian-2026-10-20.json as italian-usuarium-6910) corroborating ICCU CNCE002271 for Gregorio de Gregoriis's 15 September 1519 Venetian edition (reproduced in the 1963 Brussels facsimile).",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Catalogue attestation only; original 1519 pages not directly collated against 1517. Data attribution: Eötvös Loránd University, USUARIUM, 2015–."
+    },
+    {
+      "id": "italian-local-round2:aquileia-concilium-1596",
+      "title": "Concilium provinciale Aquileiense primum. Celebratum anno Domini 1596 (Udine: Giovanni Battista Natolini, 1598; Biblioteca Statale Isontina di Gorizia scan)",
+      "url": "https://archive.org/details/1016575",
+      "kind": "primary-act",
+      "inspection": "Verified digitized 1598 Udine edition on Internet Archive (identifier 1016575, from Biblioteca Statale Isontina di Gorizia): acts of the First Provincial Council of Aquileia held at Udine, 19–27 October 1596, under Patriarch Francesco Barbaro during the pontificate of Pope Clement VIII, containing the chapter De divinis officiis (ca. p. 10) mandating adoption of the Roman Missal and Breviary and ending the Patriarchal/Aquileian rite.",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Publication and chapter locus verified; exact Latin text of De divinis officiis and Roman approval brief require direct page-image reading of the 1598 scan."
+    },
+    {
+      "id": "italian-local-round2:aquileia-catholic-enc-1907",
+      "title": "Henry Jenner, Aquileian Rite, The Catholic Encyclopedia, vol. 1 (New York, 1907)",
+      "url": "https://www.newadvent.org/cathen/01655c.htm",
+      "kind": "scholarship",
+      "inspection": "Verified historical summary of the Patriarchal/Aquileian rite (ritus patriarchinus), its 1596 replacement by the Roman Rite under Patriarch Francesco Barbaro, Pope Clement VIII's 1597–1598 imposition of the Roman Rite in suffragan Como, and the sole Venetian San Marco survival until 1807.",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Reference synthesis; used alongside the 1598 published acts of the 1596 Udine Provincial Council."
     }
   ],
   "stages": [
@@ -674,6 +693,68 @@
       ],
       "limitations": "Two holdings do not establish two states; no comparison with 1499 or normative act inspected.",
       "reception": "Present Naples and Acireale holdings do not prove historical use there."
+    },
+    {
+      "id": "italian-local-round2:italian-aquileia-udine-q26",
+      "tradition_id": "italian-local-round2:aquileia",
+      "label": "11th-century Udine Aquileian Missal manuscript",
+      "date_label": "1000–1100 (USUARIUM 711 catalogue range)",
+      "start_year": 1000,
+      "end_year": 1100,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Medieval manuscript witness to the Aquileian Missal preceding the 1494–1519 printed series.",
+      "components": [
+        "propers"
+      ],
+      "witness_ids": [],
+      "witness_label": "Udine, Biblioteca Capitolare, Cod. Quarto 26 (USUARIUM 711)",
+      "summary": "Eleventh-century Aquileian manuscript missal preserved in the Udine Cathedral Chapter Library, providing a pre-print medieval anchor for the Aquileian use four centuries before Erhard Ratdolt's 1494 printing.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "italian-local-round2:aquileia-usuarium-711",
+          "locus": "USUARIUM book 711 card",
+          "claim": "Identifies Bibl. Cap. Udine Cod. Quarto 26 as an Aquileian Missal dated 1000–1100."
+        }
+      ],
+      "limitations": "Catalogue identification only; no folio images or prayer-level collation against the 1494–1519 prints.",
+      "reception": "Cathedral-chapter manuscript witness within the historic Aquileian territory."
+    },
+    {
+      "id": "italian-local-round2:italian-aquileia-1596-suppression",
+      "tradition_id": "italian-local-round2:aquileia",
+      "label": "1596 Udine Provincial Council suppression of the Aquileian Rite (and Clement VIII's 1597–1598 enforcement)",
+      "date_label": "19–27 October 1596 (Udine Provincial Council; printed 1598; Como enforced by Clement VIII 1597–1598)",
+      "start_year": 1596,
+      "end_year": 1596,
+      "date_kind": "effective",
+      "status": "documented",
+      "scope": "Formal suppression of the Patriarchal/Aquileian rite in favor of the Tridentine Roman Missal and Breviary across the Patriarchate of Aquileia.",
+      "components": [
+        "ordinary",
+        "propers",
+        "rubrics",
+        "calendar"
+      ],
+      "witness_ids": [],
+      "witness_label": "Concilium provinciale Aquileiense primum (Udine, 19–27 October 1596; printed Udine: Natolini, 1598, cap. De divinis officiis)",
+      "summary": "At the First Provincial Council of Aquileia held in Udine on 19–27 October 1596 under Patriarch Francesco Barbaro during the pontificate of Pope Clement VIII, the chapter De divinis officiis mandated adoption of the post-Tridentine Roman Missal and Breviary across the Patriarchate, formally suppressing the ancient rito patriarchino. Following Roman review, the acts were printed at Udine in 1598, while Pope Clement VIII directly enforced the abandonment of the patriarchal rite in the resistant suffragan Diocese of Como in 1597–1598 (leaving only the Basilica of San Marco in Venice retaining its related patriarchal/Marcolino rite until 1807).",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "italian-local-round2:aquileia-concilium-1596",
+          "locus": "Title and cap. De divinis officiis (Udine 1598 edition, IA 1016575)",
+          "claim": "Publishes the decrees of the October 1596 First Provincial Council of Aquileia held at Udine under Patriarch Francesco Barbaro mandating Roman liturgical uniformity."
+        },
+        {
+          "source_id": "italian-local-round2:aquileia-catholic-enc-1907",
+          "locus": "Aquileian Rite (termination of the rite)",
+          "claim": "Corroborates the 1596 suppression of the Aquileian rite in favor of the Roman Rite, Clement VIII's 1597–1598 enforcement in Como, and the exceptional San Marco survival until 1807."
+        }
+      ],
+      "limitations": "Notice the exact juridical division: the 1596 Aquileian suppression was enacted by the First Provincial Council of Aquileia at Udine (19–27 October 1596) under Patriarch Barbaro with Roman confirmation, while Pope Clement VIII intervened directly in 1597–1598 against suffragan Como; no separate standalone 1596 papal suppression bull with a distinct incipit was located.",
+      "reception": "Terminated official liturgical use of the Missale Aquileiense across the Patriarchate and its mainland suffragans (with San Marco in Venice surviving separately until 1807)."
     }
   ],
   "transitions": [
@@ -714,6 +795,141 @@
       "limitations": "Scholarly description only; the 1617 decree and book pages were not read. The change is bounded to the Ordinary; calendar and propers of the 1617 book are not compared. The attributed parentage rests solely on Amiet 1976 p. 153, which states that the local Ordo of the later-medieval witnesses stayed in force until the 1617 printed missal replaced it; it is a scholarly attribution of succession within the Aosta use, not an exemplar relation. Cod. S is one witness of the local Ordo, not the 1617 book's exemplar.",
       "comparison_ids": [],
       "historical_parentage": "attributed"
+    },
+    {
+      "id": "italian-local-round2:aquileia-udine-to-1494",
+      "from_stage": "italian-local-round2:italian-aquileia-udine-q26",
+      "to_stage": "italian-local-round2:italian-aquileia-1494",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "Chronological succession from the 11th-century Udine manuscript witness to the 23 December 1494 Augsburg editio princeps (Erhard Ratdolt).",
+      "components": [
+        "propers"
+      ],
+      "changes": [],
+      "evidence": [
+        {
+          "source_id": "italian-local-round2:aquileia-usuarium-711",
+          "locus": "USUARIUM 711",
+          "claim": "Attests the 11th-century Udine Aquileian Missal."
+        },
+        {
+          "source_id": "italian-local-round2:aquileia1494-dlib",
+          "locus": "PDF p. 521 colophon",
+          "claim": "Attests Ratdolt's 23 December 1494 printed Missale Aquileiense."
+        }
+      ],
+      "limitations": "Spans four centuries of uncollated medieval Aquileian manuscript transmission; no direct copying descent claimed.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished"
+    },
+    {
+      "id": "italian-local-round2:aquileia-1494-to-1508",
+      "from_stage": "italian-local-round2:italian-aquileia-1494",
+      "to_stage": "italian-local-round2:italian-aquileia-1508",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "Succession from Erhard Ratdolt's 1494 Augsburg printing to the 1508 Venetian printing of the Missale Aquileiense.",
+      "components": [
+        "propers"
+      ],
+      "changes": [],
+      "evidence": [
+        {
+          "source_id": "italian-local-round2:aquileia1494-card",
+          "locus": "USUARIUM 6908",
+          "claim": "Attests the 1494 printing."
+        },
+        {
+          "source_id": "italian-local-round2:aquileia1508",
+          "locus": "USUARIUM 6909",
+          "claim": "Attests the 1508 Venetian printing."
+        }
+      ],
+      "limitations": "Uncollated print sequence; direct copy-text dependence unestablished.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished"
+    },
+    {
+      "id": "italian-local-round2:aquileia-1508-to-1517",
+      "from_stage": "italian-local-round2:italian-aquileia-1508",
+      "to_stage": "italian-local-round2:italian-aquileia-1517",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "Succession from the 1508 Venetian edition to the 1517 Venetian printings (Pentius for Oswald, 16 September 1517; separate Petrus Liechtenstein 1517 edition noted).",
+      "components": [
+        "propers"
+      ],
+      "changes": [],
+      "evidence": [
+        {
+          "source_id": "italian-local-round2:aquileia1508",
+          "locus": "USUARIUM 6909",
+          "claim": "Attests the 1508 printing."
+        },
+        {
+          "source_id": "italian-local-round2:aquileia1517-bsb",
+          "locus": "BSB Res/4 Liturg. 393 colophon",
+          "claim": "Attests the 16 September 1517 Venetian printing by Pentius for Oswald."
+        }
+      ],
+      "limitations": "Textual differences between 1508 and the two 1517 Venetian printings remain uncollated.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished"
+    },
+    {
+      "id": "italian-local-round2:aquileia-1517-to-1519",
+      "from_stage": "italian-local-round2:italian-aquileia-1517",
+      "to_stage": "italian-local-round2:italian-aquileia-1519",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "Succession from the 1517 Venetian printing to Gregorio de Gregoriis's 15 September 1519 Venetian edition, the last major printed Missale Aquileiense.",
+      "components": [
+        "propers"
+      ],
+      "changes": [],
+      "evidence": [
+        {
+          "source_id": "italian-local-round2:aquileia1517",
+          "locus": "USUARIUM 164",
+          "claim": "Attests the 1517 Venetian printing."
+        },
+        {
+          "source_id": "italian-local-round2:aquileia-usuarium-6910",
+          "locus": "USUARIUM 6910 / ICCU CNCE002271",
+          "claim": "Attests Gregorio de Gregoriis's 15 September 1519 Venetian edition."
+        }
+      ],
+      "limitations": "No prayer-by-prayer collation between 1517 and 1519 performed here.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished"
+    },
+    {
+      "id": "italian-local-round2:aquileia-1519-to-1596-suppression",
+      "from_stage": "italian-local-round2:italian-aquileia-1519",
+      "to_stage": "italian-local-round2:italian-aquileia-1596-suppression",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "Post-Tridentine provincial reception of the Roman Missal at the October 1596 First Provincial Council of Aquileia (Udine), superseding the printed Aquileian rite.",
+      "components": [
+        "propers"
+      ],
+      "changes": [],
+      "evidence": [
+        {
+          "source_id": "italian-local-round2:aquileia-concilium-1596",
+          "locus": "Concilium provinciale Aquileiense primum (1598), cap. De divinis officiis",
+          "claim": "Mandates adoption of the Roman Missal and Breviary across the Patriarchate, superseding the local Aquileian books."
+        }
+      ],
+      "limitations": "Exact local compliance dates across all suffragan sees varied (e.g., Como enforced 1597–1598 under Clement VIII; San Marco Venice retained its related rite until 1807). Cold-review narrowing (2026-12-08): narrowed to scholarly-description and attributed parentage until cap. De divinis officiis of the 1598 Udine edition is directly page-read.",
+      "comparison_ids": [],
+      "historical_parentage": "attributed"
     }
   ],
   "gaps": [
@@ -750,28 +966,12 @@
       "consequence": "No print sequence, correction event, or ancient Gallican ancestry is established."
     },
     {
-      "id": "italian-local-round2:padua-local",
-      "tradition_id": "italian-local-round2:padua",
-      "period": "medieval to post-Tridentine",
-      "missing": "E.57's full original Eucharistic rubrics and later layers, D.30's disputed copying date and local use, and complete earlier/later local Mass books remain uncollated; the bounded source-described E.57 and D.30 states are now owned by padua-local-round3.",
-      "next_source": "See padua-local-round3 source loci and gaps; inspect E.57 ff. 89v–95r, edited sections 127g/140e and D.30 calendar/colophon. Keep D.47 Gregorian transmission separate, B.31 Roman-Franciscan and Paris Cholet volumes separate from local Padua recension.",
-      "consequence": "Identified local rubrics do not certify a complete Padua Missal; custody or Pataviense labeling cannot prove a local recension."
-    },
-    {
-      "id": "italian-local-round2:monza-local",
-      "tradition_id": "italian-local-round2:monza",
-      "period": "medieval to early modern",
-      "missing": "H14 local order is identified and partially edited, but original leaf collation, exact links to F.1/101 and treasury 98/89, complete Mass-text reconstruction and later reception remain unresolved.",
-      "next_source": "Collate H14 ff. 47–74 and Dell’Oro–Mambretti (2001), volume A critical text pp. 431–541; identify all Mass-book cross-references and layers. Separate F.1/101 chant, sacramentary, Ambrosian formularies and lectionary; resolve its constituent dating. Resolve Berengar treasury 98/89, 846–855 versus the 860s, before 867, and Monza holding versus northeastern-French manufacture. Inspect original 1578 instruments and f-05/109, f-12/108 leaves before any local reception or substantive transition.",
-      "consequence": "The local-order stage does not turn Monza-held Ambrosian/Roman sacramentaries or two late missals into a continuous local recension."
-    },
-    {
-      "id": "italian-local-round2:ravenna-local",
-      "tradition_id": "italian-local-round2:ravenna",
-      "period": "early medieval to early modern",
-      "missing": "Exact physical fragment identities are now bounded in ravenna-fragments, but Ravenna copying-place and church-use evidence, complete Mass/Canon extent and later reception remain unproved. Archive 011 remains an origin-unassigned, holding-only missal-calendar; the Rotulus is Advent prayer evidence with Office-use interpretation.",
-      "next_source": "Collate the exact sacramentary undertexts and surviving strips against their named critical editions; obtain archive 011 calendar, colophon, Ordinary/Canon and use notes, and establish each witness's provenance and actual local reception. Keep the Rotulus recto prayers separate from later verso letters and from an annual Mass-book claim.",
-      "consequence": "The three fragment attestations and present Ravenna holdings do not establish a local recension, continuous Mass-book history, complete Eucharistic prayer or normative adoption."
+      "id": "italian-local-round2:aquileia-1596-primary-text",
+      "tradition_id": "italian-local-round2:aquileia",
+      "period": "1596–1598 (Udine Provincial Council & Como enforcement)",
+      "missing": "Direct page-image transcription of the chapter De divinis officiis in the 1598 Udine edition (IA 1016575) and the exact papal confirmation/brief of Clement VIII for Como (1597–1598).",
+      "next_source": "Direct reading of IA 1016575 (cap. De divinis officiis, ca. p. 10) and Archival/Bullarium Romanum search for Clement VIII's 1597 brief to the Diocese of Como.",
+      "consequence": "The 1596 suppression event is now documented through the published Udine provincial acts, while the exact wording of the papal confirmation and Como brief awaits primary-text reading."
     }
   ]
 }

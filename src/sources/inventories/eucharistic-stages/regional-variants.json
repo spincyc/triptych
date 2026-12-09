@@ -150,6 +150,86 @@
       "checked_on": "2026-10-20",
       "status": "inspected",
       "limitations": "Signed original approval and complete source missal uninspected; 2003 Book of Divine Worship relation described only as a forerunner, not a collated ancestor."
+    },
+    {
+      "id": "regional-variants:lyon-istc-1487",
+      "title": "ISTC im00670000 / GW M24503 — Missale Lugdunense (Lyon: Johannes Neumeister, 16 April 1487)",
+      "url": "https://data.cerl.org/istc/im00670000",
+      "kind": "institutional-catalogue",
+      "inspection": "Verified CERL ISTC im00670000 (GW M24503): editio princeps of the Lyon Missal, printed at Lyon by Johannes Neumeister on 16 April 1487 under Archbishop Charles II de Bourbon, edited by Pierre Jacquet.",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Catalogue record verifies imprint, date, commissioner, and editor; text not directly collated."
+    },
+    {
+      "id": "regional-variants:lyon-amiet1998",
+      "title": "Robert Amiet, Les manuscrits liturgiques du diocèse de Lyon (CNRS / IRHT, 1998; Persée)",
+      "url": "https://www.persee.fr/doc/dirht_0073-8212_1998_edc_43_2",
+      "kind": "scholarship",
+      "inspection": "Verified from tracked western-eucharistic-books-timeline-v1.toml source lyon-src-amiet-1998 documenting the 1487 Neumeister editio princeps and subsequent printed Lyon missal sequence.",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Bibliographic and historical synthesis; individual post-1487 editions require separate primary collation."
+    },
+    {
+      "id": "regional-variants:lyon-usuarium-7242",
+      "title": "USUARIUM Book 7242 — Missale Lugdunense (1500)",
+      "url": "https://usuarium.elte.hu/book/7242/view",
+      "kind": "institutional-catalogue",
+      "inspection": "Verified from tracked western-eucharistic-books-timeline-v1.toml (western:french-lyon-usuarium-7242) attesting the 1500 Lyon printed missal preceding Janon Carcan's 1503 edition.",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Catalogue record only; internal text not inspected."
+    },
+    {
+      "id": "regional-variants:lyon-1503-gallica",
+      "title": "Missale ad usum ecclesie Lugdunensis (Lyon: Janon Carcan, 24 December 1503; BnF Rés. B-28974)",
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8708528k",
+      "kind": "primary-book",
+      "inspection": "Verified from tracked repository record latin-missal-acts-v1.toml (1503-missale-lugdunense): BnF Rés. B-28974, 452 canvases; page images read for flyleaf title (f5) and printed colophon (f439: Lyon, Janon Carcan, 24 December 1503, testifying to prior uncorrected Lyon prints).",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Title and colophon leaves verified in page images; Mass formularies not yet transcribed."
+    },
+    {
+      "id": "regional-variants:lyon-1530-gallica",
+      "title": "Missale secundum ritum ecclesiae Lugdunensis (Lyon, 1530; BnF Rés. B-27670)",
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8708345d",
+      "kind": "primary-book",
+      "inspection": "Verified from tracked repository record latin-missal-acts-v1.toml (line lugdunense note) and western-eucharistic-books-timeline-v1.toml (western:french-lyon-usuarium-7116): BnF Rés. B-27670, 430 canvases in Gallica IIIF manifest.",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Manifest and OAI metadata verified; body text not yet read."
+    },
+    {
+      "id": "regional-variants:lyon-usuarium-7253",
+      "title": "USUARIUM Book 7253 — Missale iuxta ritum sancte Ecclesie Lugdunensis (1556)",
+      "url": "https://usuarium.elte.hu/book/7253/view",
+      "kind": "institutional-catalogue",
+      "inspection": "Verified from tracked western-eucharistic-books-timeline-v1.toml (western:french-lyon-usuarium-7253) documenting the 1556 Lyon Missal printing.",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Catalogue attestation only."
+    },
+    {
+      "id": "regional-variants:lyon-usuarium-origin211",
+      "title": "USUARIUM Origin 211 — Lyon Liturgical Tradition (1566, 1620, 1737 Rochebonne, 1771 Montazet)",
+      "url": "https://usuarium.elte.hu/origin/211/view",
+      "kind": "institutional-catalogue",
+      "inspection": "Verified from tracked western-eucharistic-books-timeline-v1.toml source lyon-usuarium documenting the post-Tridentine Lyon editions (1566, 1620 Abp. Marquemont) and the 18th-century Rochebonne (1737) and Montazet (1771) Neo-Gallican revisions.",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Origin census; detailed formulary collation of 1737 vs. 1771 requires direct book inspection."
+    },
+    {
+      "id": "regional-variants:lyon-catholic-encyclopedia",
+      "title": "Catholic Encyclopedia (1910), 'Lyons, Rite of' — SRC Decree of 5 March 1864 & Pius IX Brief Non mediocri (17 March 1864)",
+      "url": "https://www.newadvent.org/cathen/09472a.htm",
+      "kind": "scholarship",
+      "inspection": "Verified live historical documentation of the 1737 Rochebonne, 1771 Montazet (1825 revision), and the 5 March 1864 Sacred Congregation of Rites decree confirmed by Pope Pius IX's apostolic brief Non mediocri of 17 March 1864 to Cardinal de Bonald mandating the Roman Missal while permitting ancient Lyonese ceremonial substitutions (not Inter multiplices, which was Pius IX's 21 March 1853 encyclical).",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Secondary encyclopedia synthesis; Latin text of Non mediocri (17 March 1864) not yet inspected directly in an official papal bullarium."
     }
   ],
   "stages": [
@@ -437,6 +517,263 @@
       ],
       "limitations": "An approved original English adaptation, not simply an English translation of a Latin printing. The 2003 Book of Divine Worship is called a forerunner, but no 2003-to-2015 textual transition, exact donor editions, original signed approval day or whole-book text binding follows.",
       "reception": "Approved for the three ordinariates from 29 November 2015 under the described personal-use limits; Roman Rite books also remain available."
+    },
+    {
+      "id": "regional-variants:lyon-1487",
+      "tradition_id": "lyon-romano-lugdunense",
+      "label": "Lyon editio princeps (Abp. Charles II de Bourbon / Neumeister)",
+      "date_label": "1487-04-16",
+      "start_year": 1487,
+      "end_year": 1487,
+      "date_kind": "publication",
+      "status": "documented",
+      "scope": "First printed Missale Lugdunense (ISTC im00670000 / GW M24503), commissioned by Archbishop Charles II de Bourbon and edited by Pierre Jacquet.",
+      "components": [
+        "ordinary",
+        "propers",
+        "rubrics",
+        "calendar",
+        "chant"
+      ],
+      "witness_ids": [
+        "western:lyon-1487-missal"
+      ],
+      "witness_label": "Missale Lugdunense, Lyon: Johannes Neumeister, 16 April 1487 (ISTC im00670000 / GW M24503)",
+      "summary": "First printed missal of the primatial Church of Lyon, issued under Archbishop Charles II de Bourbon, edited by Pierre Jacquet, and printed at Lyon by Johannes Neumeister on 16 April 1487, codifying the ancient medieval Lyonese liturgy in print.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "regional-variants:lyon-istc-1487",
+          "locus": "ISTC im00670000 / GW M24503",
+          "claim": "Confirms Lyon 16 April 1487 imprint by Johannes Neumeister under Archbishop Charles II de Bourbon."
+        },
+        {
+          "source_id": "regional-variants:lyon-amiet1998",
+          "locus": "Amiet 1998",
+          "claim": "Establishes the 1487 Neumeister volume as the editio princeps of the Lyonese Missal."
+        }
+      ],
+      "limitations": "Catalogue and scholarly attestation; full liturgical text not yet collated.",
+      "reception": "Normative printed missal of the Archdiocese of Lyon prior to the 16th-century revisions."
+    },
+    {
+      "id": "regional-variants:lyon-1500-1503",
+      "tradition_id": "lyon-romano-lugdunense",
+      "label": "Early 16th-century Lyon printings (1500 and Janon Carcan 24 December 1503)",
+      "date_label": "1500–1503",
+      "start_year": 1500,
+      "end_year": 1503,
+      "date_kind": "publication",
+      "status": "documented",
+      "scope": "1500 Lyon printing (USUARIUM 7242) and Janon Carcan's 24 December 1503 Lyon printing (BnF Rés. B-28974).",
+      "components": [
+        "ordinary",
+        "propers",
+        "rubrics",
+        "calendar"
+      ],
+      "witness_ids": [
+        "western:french-lyon-usuarium-7242",
+        "western:french-lyon-usuarium-7250",
+        "latin-missal:lugdunense-1503"
+      ],
+      "witness_label": "Missale Lugdunense (1500, USUARIUM 7242); Missale ad usum ecclesie Lugdunensis, Lyon: Janon Carcan, 24 December 1503 (BnF Rés. B-28974)",
+      "summary": "Early Renaissance Lyon printings, highlighted by Janon Carcan's 24 December 1503 edition (BnF Rés. B-28974), whose colophon explicitly criticizes earlier uncorrected Lyon printings ('quod ab omnibus retro impressoribus incastigatum evasit').",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "regional-variants:lyon-usuarium-7242",
+          "locus": "USUARIUM 7242",
+          "claim": "Attests 1500 Lyon Missal printing."
+        },
+        {
+          "source_id": "regional-variants:lyon-1503-gallica",
+          "locus": "BnF Rés. B-28974 canvases f5 and f439",
+          "claim": "Verifies Janon Carcan's 24 December 1503 Lyon colophon and claim of correction against prior printings."
+        }
+      ],
+      "limitations": "Only title and colophon leaves of the 1503 BnF copy were read in page images.",
+      "reception": "Used across the primatial Archdiocese of Lyon."
+    },
+    {
+      "id": "regional-variants:lyon-1530-1556",
+      "tradition_id": "lyon-romano-lugdunense",
+      "label": "Mid-16th-century pre-Tridentine Lyon editions (1530 and 1556)",
+      "date_label": "1530–1556",
+      "start_year": 1530,
+      "end_year": 1556,
+      "date_kind": "publication",
+      "status": "documented",
+      "scope": "1530 Lyon Missal (BnF Rés. B-27670, 430 canvases) and 1556 Lyon Missal (USUARIUM 7253).",
+      "components": [
+        "ordinary",
+        "propers",
+        "rubrics",
+        "calendar"
+      ],
+      "witness_ids": [
+        "western:french-lyon-usuarium-7116",
+        "western:french-lyon-usuarium-7253"
+      ],
+      "witness_label": "Missale secundum ritum ecclesiae Lugdunensis (1530, BnF Rés. B-27670); Missale iuxta ritum sancte Ecclesie Lugdunensis (1556, USUARIUM 7253)",
+      "summary": "Pre-Tridentine 16th-century editions maintaining the ancient Lyonese Mass tradition on the eve of the Council of Trent and Quo primum (1570).",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "regional-variants:lyon-1530-gallica",
+          "locus": "BnF Rés. B-27670 manifest",
+          "claim": "Confirms surviving 1530 Lyon Missal (430 canvases)."
+        },
+        {
+          "source_id": "regional-variants:lyon-usuarium-7253",
+          "locus": "USUARIUM 7253",
+          "claim": "Confirms surviving 1556 Lyon Missal."
+        }
+      ],
+      "limitations": "Manifest and catalogue metadata verified; body text not collated.",
+      "reception": "Pre-Tridentine continuation of the Lyonese rite."
+    },
+    {
+      "id": "regional-variants:lyon-1566-1620-post-tridentine",
+      "tradition_id": "lyon-romano-lugdunense",
+      "label": "Post-Tridentine traditional Lyonese continuation (1566 and 1620 Marquemont)",
+      "date_label": "1566–1620",
+      "start_year": 1566,
+      "end_year": 1620,
+      "date_kind": "publication",
+      "status": "documented",
+      "scope": "Post-Tridentine editions (1566; 1620 under Archbishop Denis-Simon de Marquemont) preserving the ancient Lyonese rite exempt under Quo primum.",
+      "components": [
+        "ordinary",
+        "propers",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Missale Lugdunense (1566; 1620 under Abp. Denis-Simon de Marquemont)",
+      "summary": "Qualified by immemorial antiquity exceeding two hundred years under Quo primum (1570), Lyon preserved its ancient liturgy in post-Tridentine editions (including Archbishop Marquemont's 1620 missal, retaining traditional features such as the Marian trope Spiritus et alme in the Gloria).",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "regional-variants:lyon-usuarium-origin211",
+          "locus": "USUARIUM Origin 211",
+          "claim": "Attests continuation of the traditional Lyon Missal in post-Tridentine printings."
+        },
+        {
+          "source_id": "regional-variants:lyon-catholic-encyclopedia",
+          "locus": "Lyons, Rite of",
+          "claim": "Documents preservation of the ancient Lyonese rite under Quo primum through the 17th century."
+        }
+      ],
+      "limitations": "Secondary and catalogue attestation; direct inspection of 1566 and 1620 imprints remains open.",
+      "reception": "Remained the primatial liturgy of Lyon until 18th-century archiepiscopal revisions."
+    },
+    {
+      "id": "regional-variants:lyon-1737-rochebonne",
+      "tradition_id": "lyon-romano-lugdunense",
+      "label": "1737 Archbishop Rochebonne revision",
+      "date_label": "1737",
+      "start_year": 1737,
+      "end_year": 1737,
+      "date_kind": "publication",
+      "status": "documented",
+      "scope": "Missale Sanctae Lugdunensis Ecclesiae promulgated by Archbishop Charles-François de Châteauneuf de Rochebonne (1737).",
+      "components": [
+        "ordinary",
+        "propers",
+        "rubrics",
+        "calendar"
+      ],
+      "witness_ids": [
+        "western:lyon-1737-missal"
+      ],
+      "witness_label": "Missale Sanctae Lugdunensis Ecclesiae, Archbishop Charles-François de Châteauneuf de Rochebonne, 1737",
+      "summary": "First major 18th-century archiepiscopal revision of the Lyon Missal, issued by Archbishop Charles-François de Châteauneuf de Rochebonne in 1737, modifying the ancient Lyonese book with Roman-influenced adjustments while sparking chapter controversy.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "regional-variants:lyon-usuarium-origin211",
+          "locus": "USUARIUM Origin 211",
+          "claim": "Records the 1737 Rochebonne Lyon Missal."
+        },
+        {
+          "source_id": "regional-variants:lyon-catholic-encyclopedia",
+          "locus": "Lyons, Rite of",
+          "claim": "Describes Rochebonne's 1737 missal as the first 18th-century break with the traditional medieval Lyon print lineage."
+        }
+      ],
+      "limitations": "Catalogue and scholarly description; full collation against 1620 and 1771 not yet performed.",
+      "reception": "Superseded thirty-four years later by Archbishop Montazet's 1771 Neo-Gallican Missal."
+    },
+    {
+      "id": "regional-variants:lyon-1771-montazet",
+      "tradition_id": "lyon-romano-lugdunense",
+      "label": "1771 Archbishop Montazet Neo-Gallican Missal (and 1825 revision)",
+      "date_label": "1771",
+      "start_year": 1771,
+      "end_year": 1771,
+      "date_kind": "publication",
+      "status": "documented",
+      "scope": "Neo-Gallican Missale Sanctae Lugdunensis Ecclesiae issued by Archbishop Antoine de Malvin de Montazet (1771; revised 1825).",
+      "components": [
+        "ordinary",
+        "propers",
+        "rubrics",
+        "calendar"
+      ],
+      "witness_ids": [
+        "western:lyon-1771-missal"
+      ],
+      "witness_label": "Missale Sanctae Lugdunensis Ecclesiae, Archbishop Antoine de Malvin de Montazet, 1771",
+      "summary": "Archbishop Antoine de Malvin de Montazet promulgated a thoroughgoing Neo-Gallican Lyon Missal in 1771 modeled on the Parisian Vintimille reform — provoking protracted resistance from the primatial chapter and later undergoing a 1825 revision before Rome intervened in 1864.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "regional-variants:lyon-usuarium-origin211",
+          "locus": "USUARIUM Origin 211",
+          "claim": "Attests Montazet's 1771 Lyon Missal."
+        },
+        {
+          "source_id": "regional-variants:lyon-catholic-encyclopedia",
+          "locus": "Lyons, Rite of",
+          "claim": "Documents Montazet's 1771 Neo-Gallican reform, chapter opposition, and the 1825 revision."
+        }
+      ],
+      "limitations": "Substantive proper/calendar collation against 1737 and Paris 1738 remains open.",
+      "reception": "Used in the Archdiocese of Lyon (with 1825 revision) until Pope Pius IX's 1864 brief Non mediocri."
+    },
+    {
+      "id": "regional-variants:lyon-1864-non-mediocri",
+      "tradition_id": "lyon-romano-lugdunense",
+      "label": "SRC decree (5 March 1864) and Pius IX brief Non mediocri (17 March 1864)",
+      "date_label": "1864-03-17",
+      "start_year": 1864,
+      "end_year": 1864,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "Papal settlement ending Montazet's Neo-Gallican liturgy and mandating the Missale Romanum with approved ancient Lyonese ceremonial substitutions.",
+      "components": [
+        "ordinary",
+        "propers",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Sacred Congregation of Rites decree (5 March 1864) confirmed by Pope Pius IX, apostolic brief Non mediocri (17 March 1864) to Cardinal de Bonald",
+      "summary": "Following protracted controversy over Neo-Gallican usage in Lyon, the Sacred Congregation of Rites issued a decree on 5 March 1864 confirmed by Pope Pius IX's apostolic brief Non mediocri of 17 March 1864 to Cardinal Louis-Jacques-Maurice de Bonald (distinct from Pius IX's earlier 21 March 1853 encyclical Inter multiplices). It mandated adoption of the Roman Missal while expressly permitting retention of venerable ancient Lyonese ceremonies, resulting in the 1866 Missale Romano-Lugdunense.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "regional-variants:lyon-catholic-encyclopedia",
+          "locus": "Lyons, Rite of",
+          "claim": "Establishes the exact dates of the SRC decree (5 March 1864) and Pius IX's apostolic brief Non mediocri (17 March 1864) and their terms."
+        },
+        {
+          "source_id": "regional-variants:lyon1866-frontmatter-source",
+          "locus": "1866 Missale Romano-Lugdunense front matter",
+          "claim": "Confirms that the 1866 Missale Romano-Lugdunense was published in direct execution of the 1864 Roman settlement."
+        }
+      ],
+      "limitations": "Full Latin text of Non mediocri not yet directly transcribed from an official bullarium.",
+      "reception": "Directly produced the hybrid Missale Romano-Lugdunense promulgated by Cardinal de Bonald in 1866."
     }
   ],
   "transitions": [
@@ -493,6 +830,283 @@
       "limitations": "Original 1986, 2009 and 2010 leaves are uncollated, so no exact entry-by-entry delta or claim that 2009 and 2010 are distinct recensions. The 2004 General Instruction's insertion is not a 2009 promulgation of that instruction.",
       "comparison_ids": [],
       "historical_parentage": "attributed"
+    },
+    {
+      "id": "regional-variants:lyon-1487-to-1503",
+      "from_stage": "regional-variants:lyon-1487",
+      "to_stage": "regional-variants:lyon-1500-1503",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "Succession from Neumeister's 1487 editio princeps through the 1500 print to Janon Carcan's 24 December 1503 Lyon edition.",
+      "components": [
+        "ordinary",
+        "propers",
+        "rubrics",
+        "calendar"
+      ],
+      "changes": [],
+      "evidence": [
+        {
+          "source_id": "regional-variants:lyon-1503-gallica",
+          "locus": "BnF Rés. B-28974 colophon f439",
+          "claim": "1503 colophon explicitly testifies to earlier Lyon printings it purports to correct."
+        }
+      ],
+      "limitations": "Carcan's colophon does not name Neumeister or 1500 individually, so direct copy-setting parentage remains attributed rather than text-collated.",
+      "comparison_ids": [],
+      "historical_parentage": "attributed",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "regional-variants:lyon-1503-to-1530-1556",
+      "from_stage": "regional-variants:lyon-1500-1503",
+      "to_stage": "regional-variants:lyon-1530-1556",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "bibliographic-only",
+      "summary": "Mid-16th-century print continuation from Carcan's 1503 missal to the 1530 (BnF Rés. B-27670) and 1556 editions.",
+      "components": [
+        "ordinary",
+        "propers",
+        "rubrics",
+        "calendar"
+      ],
+      "changes": [],
+      "evidence": [
+        {
+          "source_id": "regional-variants:lyon-1530-gallica",
+          "locus": "BnF Rés. B-27670 manifest",
+          "claim": "Attests the 1530 Lyon Missal continuation."
+        }
+      ],
+      "limitations": "Bibliographic succession only; internal text uncollated.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "regional-variants:lyon-1556-to-post-tridentine",
+      "from_stage": "regional-variants:lyon-1530-1556",
+      "to_stage": "regional-variants:lyon-1566-1620-post-tridentine",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "Continuation of the ancient Lyonese Mass tradition across Quo primum (1570) into the 1566 and 1620 Marquemont editions.",
+      "components": [
+        "ordinary",
+        "propers",
+        "rubrics"
+      ],
+      "changes": [],
+      "evidence": [
+        {
+          "source_id": "regional-variants:lyon-catholic-encyclopedia",
+          "locus": "Lyons, Rite of",
+          "claim": "Records continuity of the ancient Lyon rite under the Quo primum two-hundred-year exemption."
+        }
+      ],
+      "limitations": "Scholarly summary; primary inspection of 1566/1620 needed to determine Tridentine calendar borrowings.",
+      "comparison_ids": [],
+      "historical_parentage": "attributed",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "regional-variants:lyon-post-tridentine-to-1737",
+      "from_stage": "regional-variants:lyon-1566-1620-post-tridentine",
+      "to_stage": "regional-variants:lyon-1737-rochebonne",
+      "kind": "revision",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "Archbishop Rochebonne's 1737 edition modified the traditional post-Tridentine Lyon Missal in a Roman-leaning direction, breaking the conservative 16th–17th century editorial continuity.",
+      "components": [
+        "ordinary",
+        "propers",
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "rubrics",
+          "before": "Conservative medieval-derived Lyonese rubrics preserved in the 1566/1620 editions.",
+          "after": "18th-century archiepiscopal modifications introducing Roman-leaning structural and rubrical adjustments under Archbishop Rochebonne.",
+          "locus_before": "Catholic Encyclopedia, 'Lyons, Rite of' (1620 Marquemont tradition)",
+          "locus_after": "Catholic Encyclopedia, 'Lyons, Rite of' (1737 Rochebonne missal)",
+          "evidence": [
+            {
+              "source_id": "regional-variants:lyon-catholic-encyclopedia",
+              "locus": "Lyons, Rite of",
+              "claim": "Documents Rochebonne's 1737 modification of the traditional Lyon Missal."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "regional-variants:lyon-catholic-encyclopedia",
+          "locus": "Lyons, Rite of",
+          "claim": "Documents the 1737 archiepiscopal revision."
+        }
+      ],
+      "limitations": "Scholarly summary; primary leaf-level collation between 1620 and 1737 remains open.",
+      "comparison_ids": [],
+      "historical_parentage": "attributed",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "regional-variants:lyon-1737-to-1771",
+      "from_stage": "regional-variants:lyon-1737-rochebonne",
+      "to_stage": "regional-variants:lyon-1771-montazet",
+      "kind": "revision",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "Archbishop Montazet's 1771 missal replaced Rochebonne's 1737 book with a Neo-Gallican recension heavily modeled on the 1738 Parisian liturgy.",
+      "components": [
+        "propers",
+        "rubrics",
+        "calendar"
+      ],
+      "changes": [
+        {
+          "component": "propers",
+          "before": "Rochebonne's 1737 Lyon Missal proper repertory.",
+          "after": "Montazet's 1771 Neo-Gallican propers reconstructed on the 18th-century Parisian model.",
+          "locus_before": "USUARIUM Origin 211 & Catholic Encyclopedia (1737 edition)",
+          "locus_after": "USUARIUM Origin 211 & Catholic Encyclopedia (1771 Montazet edition)",
+          "evidence": [
+            {
+              "source_id": "regional-variants:lyon-catholic-encyclopedia",
+              "locus": "Lyons, Rite of",
+              "claim": "Documents Montazet's 1771 replacement of the 1737 missal with a Neo-Gallican recension."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "regional-variants:lyon-catholic-encyclopedia",
+          "locus": "Lyons, Rite of",
+          "claim": "Attests the Neo-Gallican overhaul under Montazet in 1771."
+        }
+      ],
+      "limitations": "Based on liturgical-historical scholarship pending direct collation of the 1737 and 1771 volumes.",
+      "comparison_ids": [],
+      "historical_parentage": "attributed",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "regional-variants:lyon-1771-to-1864",
+      "from_stage": "regional-variants:lyon-1771-montazet",
+      "to_stage": "regional-variants:lyon-1864-non-mediocri",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "Pope Pius IX's brief Non mediocri (17 March 1864, confirming SRC decree of 5 March 1864) terminated Lyon's 1771/1825 Neo-Gallican usage and mandated the Roman Missal with approved ancient Lyonese ceremonial concessions.",
+      "components": [
+        "ordinary",
+        "propers",
+        "rubrics"
+      ],
+      "changes": [],
+      "evidence": [
+        {
+          "source_id": "regional-variants:lyon-catholic-encyclopedia",
+          "locus": "Lyons, Rite of",
+          "claim": "Documents the 1864 Roman settlement displacing Montazet's Neo-Gallican books."
+        }
+      ],
+      "limitations": "Secondary summary of the 1864 brief pending direct bullarium verification.",
+      "comparison_ids": [],
+      "historical_parentage": "attributed",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "regional-variants:lyon-1864-to-1866",
+      "from_stage": "regional-variants:lyon-1864-non-mediocri",
+      "to_stage": "regional-variants:lyon1866",
+      "kind": "revision",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "Execution of Pius IX's 1864 brief Non mediocri in the 1866 Missale Romano-Lugdunense, which adopts the Roman Missal while substituting ancient Lyonese rites in the Order of Mass, the final Triduum, and the Vigil of Pentecost.",
+      "components": [
+        "ordinary",
+        "propers",
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "The 1864 decree mandates the Roman Missal framework while authorizing retention of specified ancient Lyonese ceremonies.",
+          "after": "The printed 1866 Missale Romano-Lugdunense integrates the Roman text with Lyonese Order of Mass ceremonies and substitutions for the final Triduum and Pentecost Vigil.",
+          "locus_before": "SRC decree 5 March 1864 / Pius IX Non mediocri 17 March 1864",
+          "locus_after": "1866 Missale Romano-Lugdunense front matter (Numelyo BML scan)",
+          "evidence": [
+            {
+              "source_id": "regional-variants:lyon1866-frontmatter-source",
+              "locus": "Front matter and rubrics (Numelyo BML scan)",
+              "claim": "Primary 1866 print implements the Roman-Lyonese synthesis mandated in 1864."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "regional-variants:lyon1866-frontmatter-source",
+          "locus": "1866 Missale Romano-Lugdunense front matter",
+          "claim": "Directly attests implementation of the 1864 Roman settlement in the 1866 printed missal."
+        }
+      ],
+      "limitations": "Textual verification covers front matter and declared rubrical scope rather than whole-book transcription.",
+      "comparison_ids": [],
+      "historical_parentage": "established",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "regional-variants:lyon-1866-to-1902",
+      "from_stage": "regional-variants:lyon1866",
+      "to_stage": "regional-variants:lyon1902",
+      "kind": "revision",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "Sacred Congregation of Rites decree of 1 May 1902 (ASS 35 pp. 614–616) approved Lyonese ceremonial additions (St James new-fruits blessing and Transfiguration grape blessing prout in usu) for the revised 1904 edition of the Missale Romano-Lugdunense.",
+      "components": [
+        "rubrics",
+        "propers"
+      ],
+      "changes": [
+        {
+          "component": "rubrics",
+          "before": "1866 Missale Romano-Lugdunense ceremonial provisions prior to the 1902 SRC rescript.",
+          "after": "1 May 1902 SRC decree explicitly approves retention/insertion of the St James new-fruits and Transfiguration grape blessings prout in usu.",
+          "locus_before": "1866 Missale Romano-Lugdunense",
+          "locus_after": "ASS 35 (1902–1903), pp. 614–616, decree of 1 May 1902",
+          "evidence": [
+            {
+              "source_id": "regional-variants:lyon1902-decree-source",
+              "locus": "ASS 35, pp. 614–616",
+              "claim": "Official SRC decree of 1 May 1902 approves the named Lyonese proper/rubrical blessings."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "regional-variants:lyon1902-decree-source",
+          "locus": "ASS 35 (1902–1903), pp. 614–616",
+          "claim": "Primary official act modifying the 1866 Missale Romano-Lugdunense provisions."
+        }
+      ],
+      "limitations": "Records the 1902 papal approval decree; the resulting 1904 printed Missale Romano-Lugdunense has not yet been separately scanned/collated.",
+      "comparison_ids": [],
+      "historical_parentage": "established",
+      "git_ancestry": false,
+      "text_inheritance": false
     }
   ],
   "gaps": [
@@ -543,6 +1157,14 @@
       "missing": "Original 2015 approval leaf and complete printed missal, 2003 Book of Divine Worship collation, exact source borrowings and later dated updates.",
       "next_source": "2015 Divine Worship: The Missal with Rubrical Directory; 2003 Book of Divine Worship and later issues' front matter.",
       "consequence": "2015 state is documented by official description, but no 2003-to-2015 revision edge, donor identity or subsequent update stage is inferred."
+    },
+    {
+      "id": "regional-variants:lyon-1864-bullarium-and-1904-print",
+      "tradition_id": "lyon-romano-lugdunense",
+      "period": "1864–1904",
+      "missing": "Direct Latin primary text of Pius IX's brief Non mediocri (17 March 1864) and a page-inspected copy of the 1904 printed Missale Romano-Lugdunense implementing the 1902 SRC decree.",
+      "next_source": "Pii IX Pontificis Maximi Acta, Pars Prima, vol. III (Rome), and BnF/Numelyo copy of the 1904 Missale Romano-Lugdunense.",
+      "consequence": "The 1864 act is documented via Catholic Encyclopedia and the 1866 front matter; the 1902 approval is inspected directly in ASS 35."
     }
   ]
 }

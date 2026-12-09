@@ -8,8 +8,8 @@ Builds `spincyc/acta-missalis` as a single bare Git repository combining:
   - `atlas`: chronological stage atlas (`atlas/`) and browseable checked native
     editions (`editions/<rite-family>/<id>/`), plus README, LICENSE, and
     THIRD_PARTY.md.
-  - `acts/latin-missal/*` & `acts/roman-holy-week/*` (+ compatibility aliases
-    `typica`, `exempt-uses`) and `act/<slice>/<act-id>` tags.
+  - `acts/latin-missal/*`, `acts/eastern-liturgies/*`, & `acts/roman-holy-week/*`
+    (+ compatibility aliases `typica`, `exempt-uses`) and `act/<slice>/<act-id>` tags.
   - `version/<id>` & `witness/<id>` tags for checked native-book constituents,
     preserving every independently verified `eucharistic-text-parentage` DAG.
   - `lineage/<chain-id>` tips for every verified multi-commit lineage chain.
@@ -61,11 +61,13 @@ NOON_UTC_SECONDS = 12 * 3600
 PUBLISHED_ACT_SLICES: tuple[tuple[str, str], ...] = (
     ("roman-holy-week", "src/sources/inventories/roman-holy-week-acts-v1.toml"),
     ("latin-missal", "src/sources/inventories/latin-missal-acts-v1.toml"),
+    ("eastern-liturgies", "src/sources/inventories/eastern-liturgies-acts-v1.toml"),
 )
 EXCLUDED_SLICES = frozenset({"code-of-canon-law"})
 DEFAULT_SLICE_IDENTITIES: dict[str, str] = {
     "roman-holy-week": "Roman Holy Week tracer <act-history@triptych.invalid>",
     "latin-missal": "Latin missal act tracer <act-history@triptych.invalid>",
+    "eastern-liturgies": "Eastern Catholic liturgies act tracer <act-history@triptych.invalid>",
 }
 CORPUS_IDENTITY = "Triptych eucharistic corpus <act-history@triptych.invalid>"
 ATLAS_IDENTITY = "Triptych Acta Missalis builder <act-history@triptych.invalid>"
@@ -479,10 +481,10 @@ def _render_main_readme(
         "`spincyc/acta-missalis` is a **derived, replaceable parallel Git repository** built",
         "mechanically by `tools/act-history publish-repo` from Triptych's tracked inventories and",
         "checked original-language witnesses. It brings together the normative act histories of",
-        "the Latin Missal, independently collated public-domain liturgical texts across Catholic",
-        "Western and Eastern rites, verified edition-lineage chains, and the full chronological",
-        "book-state atlas — in a form natively inspectable with `git log`, `git diff`, and",
-        "`git merge-base`.",
+        "the Latin Missal and Eastern Catholic liturgies, independently collated public-domain",
+        "liturgical texts across Catholic Western and Eastern rites, verified edition-lineage",
+        "chains, and the full chronological book-state atlas — in a form natively inspectable",
+        "with `git log`, `git diff`, and `git merge-base`.",
         "",
         "> **Replaceable Build Artifact:** Every commit in this repository is regenerated",
         "> deterministically from `spincyc/triptych` (`src/sources/inventories/`). Corrections",
@@ -498,7 +500,9 @@ def _render_main_readme(
         f"- **Checked Original-Language Native Editions:** {len(versions_info)} (`version/*`, `witness/*`, and `{ATLAS_BRANCH}:editions/`)",
         f"- **Evidence-Backed Multi-Commit Lineage Chains:** {len(lineage_branches)} (`lineage/*`)",
         f"- **Bounded Reconstructions & Text Sets:** {len(reconstructions_info)} (`reconstruction/*`)",
-        f"- **Normative & Printed Act Stations:** {sum(len(d.get('acts', [])) for _, d, _, _ in act_slices)} across {len(act_slices)} liturgical slices (`main`, `acts/latin-missal/*`, `acts/roman-holy-week/*`)",
+        f"- **Normative & Printed Act Stations:** {sum(len(d.get('acts', [])) for _, d, _, _ in act_slices)} across {len(act_slices)} liturgical slices (`main`, "
+        + ", ".join(f"`acts/{sid}/*`" for sid, _, _, _ in act_slices)
+        + ")",
         f"- **Bounded Witness Comparisons:** {len(catalogue_payload.get('comparisons', []))} (`{ATLAS_BRANCH}:atlas/comparisons.json`)",
         f"- **Cross-Tradition Research Relationships:** {len(catalogue_payload.get('relationships', []))} (`{ATLAS_BRANCH}:atlas/relationships.json`)",
         "",
@@ -530,9 +534,28 @@ def _render_main_readme(
     slice_by_id = {sid: (sdata, btips) for sid, sdata, btips, _ in act_slices}
     main_act_summary = "promulgated Roman Missal act-history DAG"
     if "latin-missal" in slice_by_id:
-        lm_data, _ = slice_by_id["latin-missal"]
+        lm_data, lm_tips = slice_by_id["latin-missal"]
+        lm_acts_by_id = {a["id"]: a for a in lm_data.get("acts", [])}
         lm_typica = [a for a in lm_data.get("acts", []) if a.get("line") == "typica"]
-        if lm_typica:
+        # Count commits reachable from the `typica` head (exact `main` history).
+        main_reachable: set[str] = set()
+        if "typica" in lm_tips:
+            stack = [lm_tips["typica"]]
+            while stack:
+                cur = stack.pop()
+                if cur in main_reachable or cur not in lm_acts_by_id:
+                    continue
+                main_reachable.add(cur)
+                stack.extend(lm_acts_by_id[cur].get("parents", []))
+        if main_reachable:
+            main_dates = sorted(str(lm_acts_by_id[aid]["date"]) for aid in main_reachable)
+            side_count = len(lm_typica) - len(main_reachable)
+            side_note = f" + {side_count} interim/sibling `typica--*` branch stations" if side_count > 0 else ""
+            main_act_summary = (
+                f"Promulgated Roman Missal act-history DAG ({len(main_reachable)} individual promulgation commits "
+                f"on `main`, {main_dates[0][:4]}–{main_dates[-1][:4]}{side_note}; exact alias `acts/latin-missal/typica`)"
+            )
+        elif lm_typica:
             lm_dates = sorted(str(a["date"]) for a in lm_typica)
             main_act_summary = (
                 f"Promulgated Roman Missal act-history DAG ({len(lm_typica)} individual promulgation commits, "
@@ -549,6 +572,18 @@ def _render_main_readme(
                 f"Latin Missal act-history DAG ({len(lm_acts)} stations across {len(lm_lines)} lines, "
                 f"{lm_all_dates[0][:4]}–{lm_all_dates[-1][:4]}; parallel uses and post-1970 `usus-antiquior` remain parallel per Rule 2)"
             )
+    el_slice_desc = None
+    if "eastern-liturgies" in slice_by_id:
+        el_data, _ = slice_by_id["eastern-liturgies"]
+        el_acts = el_data.get("acts", [])
+        el_lines = el_data.get("lines", [])
+        if el_acts:
+            el_all_dates = sorted(str(a["date"]) for a in el_acts)
+            el_slice_desc = (
+                f"Eastern Catholic liturgical act-history DAG ({len(el_acts)} stations across {len(el_lines)} "
+                f"Byzantine, Alexandrian, Armenian, West Syriac, and East Syriac lines, "
+                f"{el_all_dates[0][:4]}–{el_all_dates[-1][:4]}; canonical unions and erections distinguished from altar-book revisions)"
+            )
     hw_slice_desc = "Roman Holy Week act-history tracer"
     if "roman-holy-week" in slice_by_id:
         hw_data, _ = slice_by_id["roman-holy-week"]
@@ -561,7 +596,8 @@ def _render_main_readme(
                 f"{hw_all_dates[0][:4]}–{hw_all_dates[-1][:4]})"
             )
 
-    lines.extend([
+    slice_tag_names = ", ".join(f"`{sid}`" for sid, _, _, _ in act_slices)
+    layout_rows = [
         "",
         "## Repository Layout & Branch Guide",
         "",
@@ -570,14 +606,19 @@ def _render_main_readme(
         f"| `main` (default `HEAD`) | {main_act_summary}, carrying this guide (`README.md`), `LICENSE`, and `THIRD_PARTY.md` identically on every commit so diffs stay purely liturgical |",
         f"| [`{ATLAS_BRANCH}`]({REPO_URL}/tree/{ATLAS_BRANCH}) | Chronological stage atlas (`atlas/`) and browseable checked original-language texts (`editions/<rite-family>/<id>/`) |",
         f"| `acts/latin-missal/<line>` | {lm_slice_desc} |",
+    ]
+    if el_slice_desc:
+        layout_rows.append(f"| `acts/eastern-liturgies/<line>` | {el_slice_desc} |")
+    layout_rows.extend([
         f"| `acts/roman-holy-week/<line>` | {hw_slice_desc} |",
         "| `typica`, `exempt-uses` | Compatibility aliases pointing to `acts/roman-holy-week/{typica,exempt-uses}` |",
-        "| `act/<slice>/<act-id>` (tags) | Per-act tags across `latin-missal` and `roman-holy-week` |",
+        f"| `act/<slice>/<act-id>` (tags) | Per-act tags across {slice_tag_names} |",
         "| `lineage/<chain-id>` | Evidence-backed multi-commit lineage chain tips (`git log --stat -p lineage/<chain-id>`) |",
         "| `version/<id>` & `witness/<id>` (tags) | Independently collated native-text witnesses; Git parents exist only where an independently verified `eucharistic-text-parentage` receipt authorizes them |",
         "| `reconstruction/<id>` | Isolated-root branches for every bounded text set and native constituent |",
         "",
     ])
+    lines.extend(layout_rows)
 
     # Evidence-backed lineage chains section
     lines.append("## Evidence-Backed Lineage Chains (`lineage/*`)")
