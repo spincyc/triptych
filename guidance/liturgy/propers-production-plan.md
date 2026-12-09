@@ -433,6 +433,19 @@ for that one provider and nothing else.
 
 - Authorized 2026-12-07: provider `claude`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b`.
 
+The maintainer's 9 December 2026 request, made for the feast of the
+Immaculate Conception, opens the Claude U.S. postconciliar Solemnity of the
+Immaculate Conception of the Blessed Virgin Mary, identity `PC-G03-ABC`, for
+Tuesday, 8 December 2026, under the current three-document contract. The
+registry added the `PC-G` family for it the same day. It is an independent
+Claude production, not a companion to or a derivative of any 1962 leaf for
+8 December (Claude's F03 among them), of any provider's study, article or
+monograph on the feast, or of any other leaf. Publication to main is not part
+of this decision. It opens that one identity for that one provider and
+nothing else.
+
+- Authorized 2026-12-09: provider `claude`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc`.
+
 ### Reference-only publication scope
 
 An additional authorization here replaces full appointed-text reproduction

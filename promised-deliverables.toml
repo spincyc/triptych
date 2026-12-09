@@ -1,6 +1,41 @@
 schema_version = 1
 
 [[deliverables]]
+id = "claude-pc-immaculate-conception-and-rue-du-bac-2026-12-09"
+owner = "PROJECT-WORK.md"
+promise = "For the feast of the Immaculate Conception, as the maintainer asked on 2026-12-09: add the registry identity the postconciliar Solemnity lacks, produce the Claude postconciliar three-document proper study of the Immaculate Conception for Tuesday 8 December 2026 with independent cold reviews and its web readers, and author, cold-review and integrate a new Claude apparition study of the Rue du Bac and the Miraculous Medal. Publication to main is not part of this request."
+state = "in_progress"
+
+  [[deliverables.requirements]]
+  id = "claude-pc-ic-registry-family"
+  criterion = "The stable postconciliar registry adds the PC-G family of fixed-date General Calendar solemnities that never replace a Sunday, with keys, slugs, layout and counts, and the proper-study resolver admits PC-G general-calendar leaves, with focused negative tests and an independent code review."
+  status = "open"
+
+  [[deliverables.requirements]]
+  id = "claude-pc-ic-authorized"
+  criterion = "The production plan records the maintainer's one-provider authorization for the exact Claude PC-G03-ABC identity."
+  status = "pass"
+  evidence = ["guidance/liturgy/propers-production-plan.md"]
+  check = "contains"
+  path = "guidance/liturgy/propers-production-plan.md"
+  needle = "- Authorized 2026-12-09: provider `claude`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc`."
+
+  [[deliverables.requirements]]
+  id = "claude-pc-ic-native-acceptance"
+  criterion = "A real proper-study run for provider claude, identity liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc, date 2026-12-08, audience adult parish assembly, reaches ACCEPTED with every required fresh cold review, and its results are archived in the leaf with a cycles record."
+  status = "open"
+
+  [[deliverables.requirements]]
+  id = "claude-rue-du-bac-study"
+  criterion = "src/claude/theology/mariology/rue-du-bac is independently authored from tracked, verified witnesses under the mariology profile's apparition addendum without restating the Claude Immaculate Conception or Lourdes studies, passes an independent blind cold review after remediation, is linked in library/mariology.md, and passes its schema, source, reader-edition and native-print gates."
+  status = "open"
+
+  [[deliverables.requirements]]
+  id = "claude-pc-ic-rue-du-bac-integration"
+  criterion = "Claude source inventories, browser products, release bindings and the corpus index are current over the integrated branch, and the source, promised-deliverable, public-site and native-print gates pass on the committed branch head."
+  status = "open"
+
+[[deliverables]]
 id = "calendar-ics-feeds-2026-12-08"
 owner = "PROJECT-WORK.md"
 promise = "Create yearly 12-month subscribable iCalendar (.ics) calendar entries and generator tooling for the 1962 Roman Missal and Postconciliar Roman Missal calendars covering the next 10 years (2026-2036), with each day's primary feast and every secondary feast, source-grounded biographical blurbs on the saints, and byte-verified public-domain meditations from Church Fathers, saints, and renowned spiritual authors, reviewed by independent cold review and reconciled/pushed to main."

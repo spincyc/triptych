@@ -5,7 +5,35 @@ This is Triptych's provider-neutral operational memory. Read it together with
 handoff, and before reporting completion. “Published,” “built,” “committed,”
 “pushed,” “review copy,” and “complete” are different states.
 
-Last reconciled: 2026-12-08.
+Last reconciled: 2026-12-09.
+
+## Claude postconciliar Immaculate Conception and the Rue du Bac study, 2026-12-09
+
+<!-- promised-deliverable: claude-pc-immaculate-conception-and-rue-du-bac-2026-12-09 -->
+
+**In progress.** On 2026-12-09 the maintainer asked Claude, for the feast of
+the Immaculate Conception, for the proper documents of the 1962 Missal and of
+the postconciliar Missal and for a mariology document, with subagents
+permitted. Claude's 1962 F03 three-document study and its Immaculate
+Conception monograph were already live (see the 2026-11-30 and 2026-12-03
+sections below), so the maintainer chose:
+
+1. the postconciliar three-document proper study of the Solemnity of the
+   Immaculate Conception under the U.S. *Roman Missal, Third Edition*, for
+   Tuesday, 8 December 2026, through `proper-study`; and
+2. a new apparition study, `theology/mariology/rue-du-bac`: the reported
+   apparitions of 1830 to Catherine Labouré and the Miraculous Medal, under
+   the mariology profile.
+
+The live 1962 study and monograph are left as they are. Publication to `main`
+is not part of this request.
+
+The stable registry had no identity for 8 December: `PC-R` lists only the
+fixed-date celebrations that can replace a Sunday, and the registry already
+records that Saint Joseph, the Annunciation and the Immaculate Conception
+cannot. The work therefore first adds a `PC-G` family for fixed-date General
+Calendar solemnities that never replace a Sunday, with its resolver and
+tests, before the run is seeded.
 
 ## Yearly 12-month liturgical iCalendar (.ics) feeds, 2026-12-08
 
