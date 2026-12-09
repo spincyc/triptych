@@ -1625,3 +1625,56 @@ contract; every `check-content-preflight` check of the homily edition,
 including `restricted-not-reproduced`, `house-voice`, `section-references` and
 `provenance-matches-run`; `check-generation-metadata`;
 `check-proper-components` for the homily edition. No print proof was built.
+
+## Build-artifacts, revision run `de812c4c88951050`, iteration 1 (9 December 2026)
+
+Validated by `claude-opus-5-5` in a fresh Claude Code harness subagent
+(dispatched reasoning effort high), in source mode, after this run's second
+round of reviews accepted the web-review repairs to the study and the
+follow-on checks of the concise study and homily. No prior, carried or
+advisory finding was forwarded. No prose, evidence record, manifest,
+entrypoint or generation record was changed; only this section was added.
+
+- **Schema and owning gates.** `document-schema check --phase content
+  --run-gates`: one document, three outputs (the bare study, `-synthesis` and
+  `-homily`), no errors. The generation-metadata, proper-components and
+  content-preflight gates pass.
+- **Source outputs.** The artifact-gates source-output check (artifacts phase,
+  source mode, date 2026-12-20, every presentation, format, authority and
+  orientation-v4 contract) passes. So do the research phase with source
+  dispositions required, and the content phase of each edition (research,
+  synthesis, homily) in source mode with every contract and source
+  dispositions required. `tools/tpt document-types refresh --check` reports
+  the leaf current. No section file contains `\ref` or `\pageref`.
+- **Review closure.** The research (contract proper-study-v5), study, synthesis
+  and homily seals, computed again in source mode, equal those of the reviews
+  of this run that accepted them (research-review 0, study-review 1,
+  synthesis-review 1, homily-review 1). None of them covers this file.
+- **Source identities** (`document-schema identities`, SHA-256):
+  - content `bc43aed0a3285b8461cf0d751ef71b782f5c8da5f12deb5cac07affb5b1a946a`
+    (34 inputs)
+  - evidence `fd80e2565d3513d3e460187bd456bf40b3c4576b51b15d630e9133d331c32670`
+    (1,961 inputs; unchanged since iteration 0)
+  - render `4b9e34db4e76b3376c97532165020eb6f9b6c4b137711bcaa85213d2e07a1dc4`
+  - study output `8ce40bbb9039b8804b32d7d19951e0937c452ecd9bbebef19b5e853bbc4e8ac8`
+  - synthesis output `4a005f77591daa65a8dd9f2d35142083d9310f640000d484a19f824a0a483c9b`
+  - homily output `e613c0d6fc453af91d87a56863e9afd58dbb165b67250aef453e146f12a83fea`
+
+  Every input that changed since iteration 0 is one of the eight files the
+  second round revised and its reviews sealed: `generation-metadata.tex`,
+  sections 05, 20, 30 and 40 of the study, the concise commentary, and the
+  homily and its note.
+- **Repository source checks** (provider claude). `check-metadata`,
+  `check-web-editions` and `check-proper-components` pass. In
+  `check-sources` (run with `make -k`) the same three targets fail as at
+  iteration 0, none on a file this run changed. `check-publication-inventories`
+  reports stale hashes for 22 files of this leaf and one of its shared
+  formulary owner, as published before this revision; installation refreshes
+  them. `check-commentary-corpus` reports the mass-commentary corpus stale, and
+  `check-catena-accounting` reports the same seven Alphonsus Liguori passages
+  with neither a fragment edge nor an applicability disposition. This run
+  changed no shared source record, so both need an owner outside it.
+- **Print.** No export was requested. No PDF was built or inspected.
+
+The seals and identities above were computed again after this section was
+added, and are unchanged.
