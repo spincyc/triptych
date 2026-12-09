@@ -1,0 +1,289 @@
+schema = 2
+appointed_text_completeness = "rights-limited"
+format_contract = "propers-format-v1"
+presentation_contract = "interpretive-pagination-v1"
+authority_contract = "authority-standing-v1"
+chronology_presentation = "orientation-v4"
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "acclamation",
+  "gospel",
+  "prayer-over-offerings",
+  "preface",
+  "communion-antiphon",
+  "prayer-after-communion",
+  "solemn-blessing",
+]
+
+[presentation]
+inventory = "inventory"
+overview = "overview"
+chronology = "chronology-page"
+themes = "themes"
+commentary = "commentary"
+
+# Research edition: the expansive study, in print order.
+
+[[components]]
+key = "opening"
+kind = "front-matter"
+path = "sections/00-opening.tex"
+modes = ["research"]
+element_keys = [
+  "entrance-antiphon", "collect", "first-reading", "responsorial-psalm",
+  "second-reading", "acclamation", "gospel", "prayer-over-offerings",
+  "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing",
+]
+references = ["instance/manifest.md", "propers/verified.md"]
+depends_on = []
+
+[[components]]
+key = "appointed-texts"
+kind = "appointed-text"
+path = "sections/10-appointed-texts.tex"
+modes = ["research"]
+element_keys = [
+  "entrance-antiphon", "collect", "first-reading", "responsorial-psalm",
+  "second-reading", "acclamation", "gospel", "prayer-over-offerings",
+  "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing",
+]
+references = ["propers/verified.md", "research/context.md"]
+depends_on = []
+
+[[components]]
+key = "treatment"
+kind = "proper-treatment"
+path = "sections/20-element-by-element.tex"
+modes = ["research"]
+element_keys = [
+  "entrance-antiphon", "collect", "first-reading", "responsorial-psalm",
+  "second-reading", "acclamation", "gospel", "prayer-over-offerings",
+  "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing",
+]
+references = ["research/scope.md", "research/context.md"]
+depends_on = ["appointed-texts"]
+
+[[components]]
+key = "new-eve-enmity"
+kind = "interpretive-lane"
+path = "sections/30-new-eve-enmity.tex"
+modes = ["research"]
+element_keys = [
+  "entrance-antiphon", "collect", "first-reading", "responsorial-psalm",
+  "second-reading", "acclamation", "gospel", "prayer-over-offerings",
+  "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing",
+]
+references = ["research/interpretations.md", "research/scope.md"]
+depends_on = ["appointed-texts"]
+
+[[components]]
+key = "full-of-grace-redemption"
+kind = "interpretive-lane"
+path = "sections/40-full-of-grace-redemption.tex"
+modes = ["research"]
+element_keys = [
+  "entrance-antiphon", "collect", "first-reading", "responsorial-psalm",
+  "second-reading", "acclamation", "gospel", "prayer-over-offerings",
+  "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing",
+]
+references = ["research/interpretations.md", "research/scope.md"]
+depends_on = ["appointed-texts"]
+
+[[components]]
+key = "church-without-spot"
+kind = "interpretive-lane"
+path = "sections/50-church-without-spot.tex"
+modes = ["research"]
+element_keys = [
+  "entrance-antiphon", "collect", "first-reading", "responsorial-psalm",
+  "second-reading", "acclamation", "gospel", "prayer-over-offerings",
+  "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing",
+]
+references = ["research/interpretations.md", "research/scope.md"]
+depends_on = ["appointed-texts"]
+
+[[components]]
+key = "comparison"
+kind = "front-matter"
+path = "sections/60-comparison.tex"
+modes = ["research"]
+element_keys = [
+  "entrance-antiphon", "collect", "first-reading", "responsorial-psalm",
+  "second-reading", "acclamation", "gospel", "prayer-over-offerings",
+  "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing",
+]
+references = ["research/interpretations.md"]
+depends_on = ["new-eve-enmity", "full-of-grace-redemption", "church-without-spot"]
+
+[[components]]
+key = "chronology"
+kind = "terminal-apparatus"
+path = "generated/scriptural-date-location.tex"
+modes = ["research"]
+element_keys = []
+references = ["research/chronology-annotations.tex", "research/chronology-table.tex"]
+depends_on = []
+
+[[components]]
+key = "resolution"
+kind = "terminal-apparatus"
+path = "sections/80-liturgical-resolution.tex"
+modes = ["research"]
+element_keys = []
+references = ["instance/manifest.md", "research/context.md"]
+depends_on = []
+
+[[components]]
+key = "scope"
+kind = "terminal-apparatus"
+path = "sections/90-scope.tex"
+modes = ["research"]
+element_keys = []
+references = ["research/scope.md", "propers/verified.md"]
+depends_on = []
+
+[[components]]
+key = "references"
+kind = "terminal-apparatus"
+path = "sections/95-references.tex"
+modes = ["research"]
+element_keys = []
+references = ["research/source-bindings.toml", "research/scope.md"]
+depends_on = []
+
+# Synthesis edition: the concise study, written by a later stage.
+
+[[components]]
+key = "inventory"
+kind = "front-matter"
+path = "synthesis/00-inventory.tex"
+modes = ["synthesis"]
+element_keys = [
+  "entrance-antiphon", "collect", "first-reading", "responsorial-psalm",
+  "second-reading", "acclamation", "gospel", "prayer-over-offerings",
+  "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing",
+]
+references = []
+depends_on = []
+
+[[components]]
+key = "overview"
+kind = "front-matter"
+path = "synthesis/05-overview.tex"
+modes = ["synthesis"]
+element_keys = []
+references = []
+depends_on = []
+
+[[components]]
+key = "chronology-page"
+kind = "front-matter"
+path = "generated/scriptural-date-location-page.tex"
+modes = ["synthesis"]
+element_keys = []
+references = ["research/chronology-annotations.tex", "research/chronology-table.tex"]
+depends_on = []
+
+[[components]]
+key = "themes"
+kind = "front-matter"
+path = "synthesis/10-themes.tex"
+modes = ["synthesis"]
+element_keys = []
+references = []
+depends_on = []
+
+[[components]]
+key = "commentary"
+kind = "integrated-commentary"
+path = "synthesis/20-commentary.tex"
+modes = ["synthesis"]
+element_keys = [
+  "entrance-antiphon", "collect", "first-reading", "responsorial-psalm",
+  "second-reading", "acclamation", "gospel", "prayer-over-offerings",
+  "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing",
+]
+references = []
+depends_on = []
+
+[[components]]
+key = "synthesis-apparatus"
+kind = "terminal-apparatus"
+path = "synthesis/90-references.tex"
+modes = ["synthesis"]
+element_keys = []
+references = []
+depends_on = []
+
+# Homily edition, written by a later stage.
+
+[[components]]
+key = "homily"
+kind = "homily"
+path = "homily/10-homily.tex"
+modes = ["homily"]
+element_keys = [
+  "entrance-antiphon", "collect", "first-reading", "responsorial-psalm",
+  "second-reading", "acclamation", "gospel", "prayer-over-offerings",
+  "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing",
+]
+references = []
+depends_on = []
+
+[[components]]
+key = "homily-apparatus"
+kind = "terminal-apparatus"
+path = "homily/90-note.tex"
+modes = ["homily"]
+element_keys = []
+references = []
+depends_on = []
+
+[[lanes]]
+key = "new-eve-enmity"
+authors = [
+  "Irenaeus of Lyons", "Justin Martyr", "Jerome", "Bede",
+  "Peter Chrysologus", "Bernard of Clairvaux", "Augustine of Hippo",
+]
+carrying_authors = ["Irenaeus of Lyons", "Jerome", "Bede", "Peter Chrysologus"]
+sources = ["research/interpretations.md", "research/scope.md"]
+senses = ["allegorical", "anagogical", "literal", "moral"]
+element_keys = [
+  "entrance-antiphon", "collect", "first-reading", "responsorial-psalm",
+  "second-reading", "acclamation", "gospel", "prayer-over-offerings",
+  "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing",
+]
+component_keys = ["new-eve-enmity"]
+
+[[lanes]]
+key = "full-of-grace-redemption"
+authors = [
+  "Ambrose of Milan", "Peter Chrysologus", "Bede", "Bernard of Clairvaux",
+  "Augustine of Hippo", "Jerome", "John Chrysostom", "Thomas Aquinas",
+]
+carrying_authors = ["Ambrose of Milan", "Augustine of Hippo", "John Chrysostom", "Peter Chrysologus"]
+sources = ["research/interpretations.md", "research/scope.md"]
+senses = ["allegorical", "anagogical", "literal", "moral"]
+element_keys = [
+  "entrance-antiphon", "collect", "first-reading", "responsorial-psalm",
+  "second-reading", "acclamation", "gospel", "prayer-over-offerings",
+  "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing",
+]
+component_keys = ["full-of-grace-redemption"]
+
+[[lanes]]
+key = "church-without-spot"
+authors = ["Ambrose of Milan", "Augustine of Hippo", "Jerome", "Bede"]
+carrying_authors = ["Ambrose of Milan", "Augustine of Hippo", "Jerome", "Bede"]
+sources = ["research/interpretations.md", "research/scope.md"]
+senses = ["allegorical", "anagogical", "literal", "moral"]
+element_keys = [
+  "entrance-antiphon", "collect", "first-reading", "responsorial-psalm",
+  "second-reading", "acclamation", "gospel", "prayer-over-offerings",
+  "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing",
+]
+component_keys = ["church-without-spot"]

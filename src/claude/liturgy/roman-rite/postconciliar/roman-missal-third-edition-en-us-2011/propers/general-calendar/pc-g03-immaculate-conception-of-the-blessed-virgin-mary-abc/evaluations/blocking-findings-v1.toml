@@ -49,67 +49,105 @@ provider = "claude"
 run_id = "0b5aaace6f7454a3"
 workflow = "proper-study"
 workflow_version = 21
-stage = "research-review"
-iteration = 2
+stage = "study-review"
+iteration = 4
 disposition = "PASS"
 standing = 0
-accepted_count = 1
-advisory_count = 2
-observation_count = 4
+accepted_count = 0
+advisory_count = 7
+observation_count = 3
 
 [[stages]]
 stage = "research-review"
-iteration = 2
+iteration = 4
 disposition = "PASS"
 run_id = "0b5aaace6f7454a3"
 workflow = "proper-study"
 workflow_version = 21
 standing = 0
-accepted_count = 1
-advisory_count = 2
-observation_count = 4
+accepted_count = 0
+advisory_count = 3
+observation_count = 0
 
-[[accepted]]
-stage = "research-review"
-id = "RES-016"
-severity = "accepted"
-location = "research/interpretations.md, Reading 1 'What changes' bullet (line 59): 'It is crushing, not watching: the enmity ends in victory, not in mutual vigilance.'"
-problem = "Jerome's correction (QHG on Gn 3:15, passage 14: 'Ipse conteret caput tuum, et tu conteres eius calcaneum') makes both acts crushing, the serpent's as well. The victory comes from his Rom 16:20 application, not from the verb. Read on its own, 'not in mutual vigilance' could suggest that the corrected verb removes the mutuality, which Jerome's text keeps."
-required_result = "If the bullet is touched for another reason, say that Jerome's corrected text has conteret and conteres in both clauses and that the victory is his Rom 16:20 application."
-accepted_because = "Unchanged since iteration 1. Line 49 quotes both clauses of the correction, and the next sentence of the same bullet ties the victory to Rom 16:20 and to the Lord. A reader is not misled about what Jerome says. Rewording settled text would trade one true sentence for another."
-
-[[advisories]]
-stage = "research-review"
-id = "RES-017"
-severity = "advisory"
-location = "research/source-bindings.toml, Sermo 140 binding (binding 79, context at line 705, 'Construction: ...'); research/scope.md section 1, iteration-2 Chrysologus bullet (line 23)."
-problem = "The argument for adopting 'when she was being formed' for 'cum fieret' rests on 'reddat' read as 'give back' and on 'suam sponsam recipit, non praeripit alienam', and it concludes that the pledge 'cannot be the Incarnation'. It leaves out the paragraph's strongest internal support. In the same sentence the angel flies 'ad sponsam ... ut a Dei sponsa ...': Mary is already God's bride before Gabriel arrives. It also does not confront the counter-evidence two lines earlier in col. 576. 'Ad virginem Deus aligerum portitorem mittit: nam dat arrham, dotem suscipit, qui fert gratiam ... qui mox virginei consensus resolvit sponsionem' (OCR lines 44645-44648; image col. 576 lines 3-6) has the angel giving the betrothal earnest at the Annunciation. 'Reddere' also means 'render what is due', and a preacher's narrative tenses do not strictly exclude the Incarnation reading. The adopted reading remains the better one, and the alternative is recorded, so no claim is false. But 'cannot be' is stronger than the evidence, and a study author who follows the binding will not know that Chrysologus also places a betrothal act (the arrha) at the Annunciation."
-required_result = "In the binding's construction note and in scope.md section 1, cite 'a Dei sponsa' as the reason for the adopted reading. Record that the preceding sentence has the angel give the arrha and receive the dowry at the Annunciation, and say how the adopted reading accommodates it: a pledge made at her formation, with the earnest of the marriage brought by the angel. Change 'cannot be the Incarnation' to 'is unlikely to be the Incarnation', or justify the absolute form."
+[[stages]]
+stage = "study-review"
+iteration = 4
+disposition = "PASS"
+run_id = "0b5aaace6f7454a3"
+workflow = "proper-study"
+workflow_version = 21
+standing = 0
+accepted_count = 0
+advisory_count = 4
+observation_count = 3
 
 [[advisories]]
 stage = "research-review"
-id = "RES-018"
+id = "RES-021"
 severity = "advisory"
-location = "research/interpretations.md line 125, Reading 2 consequential difficulty, Chrysologus bullet: 'Of the witnesses read, he alone speaks of her beginning.'"
-problem = "The sentence is false as written. Two bullets earlier, in the same 'What each witness infers' list, Bernard (Letter 174: sanctified in the womb after a conception attended by concupiscence) and Aquinas (III q. 27 aa. 1-2: sanctification after animation) both speak of Mary's beginning. Their account of it is the objection the reading answers. The ground rule at line 15 ('One Father read here does speak of Mary's beginning') and line 36 ('the dossier's nearest patristic statement about her beginning') state the correct bound, which is that he is the only Father who does. A study that carried line 125 over unchanged would misstate the dossier."
-required_result = "Restrict the sentence to the Fathers, for example: 'Of the Fathers read, he alone speaks of her beginning before the Annunciation; Bernard and Aquinas, Doctors, speak of it to deny her preservation.'"
+location = "research/interpretations.md line 176 (Reading 2, anagogical sense: Chrysostom 'concludes: \"let us abide therein\"'); line 129 ('Who carries the reading': 'Chrysostom carries one point, the meaning of ἐχαρίτωσεν at Eph 1:6, and nothing on Eph 1:4') and line 182 (Limits); research/source-bindings.toml binding 92 context ('read at research iteration 3 only')."
+problem = "Three loose ends of the iteration-4 Chrysostom repair. (1) The anagogical sense says that Chrysostom, on Eph 1:6, holds that God would have the glory of his grace displayed and praised, not from want but to kindle our love, 'and he concludes: \"let us abide therein\"'. In NPNF I.13 (artifact 54274dd9…) the exhortation stands at line 5279 and draws only on the first step: 'Now then if for this He hath shown grace to us, to the praise of the glory of His grace, and that He may display His grace, let us abide therein.' The question why God wants praise, and the answer that 'our love towards Him may be kindled', come after it (lines 5279–5285). In the PG 62 passage, line 10, μείνωμεν ἐν αὐτῇ likewise precedes ἀνενδεὲς γάρ. 'He concludes' reverses that order and makes the exhortation the conclusion of the love-kindling argument. (2) Line 129 says that Chrysostom carries one point, ἐχαρίτωσεν, 'and nothing on Eph 1:4'. Line 182 names only the ἐχαρίτωσεν gloss and the reported 1:4 answer. The tropological sense, however, uses his own 1:4 charge ('we must continue holy', holy 'before Him'), and the anagogical sense now uses a second point on 1:6, the praise of the glory of grace. Binding 60's disposition reason names all three uses; the interpretation record does not. (3) Binding 92's context still says that the Greek was 'read at research iteration 3 only'. scope.md section 1 (iteration 4) and section 4 record that the opening clause Οὐ γὰρ ἀπὸ πόνων … ἀλλ’ ἀπὸ ἀγάπης was read at iteration 4."
+required_result = "Rewrite the Chrysostom sentence of the anagogical sense in his order. For example: 'Chrysostom, on 1:6, reasons that if God showed us grace so that the glory of his grace might be displayed, \"let us abide therein\"; he then asks why God wants our praise, since the divine nature lacks nothing, and answers that it is so that our love for him may be kindled.' In line 129 and the Limits, keep ἐχαρίτωσεν as the one point he carries, and add that the senses also cite, as his own words, his 1:4 charge to continue holy and his 1:6 account of the praise of grace. For example: 'Chrysostom carries one point, the meaning of ἐχαρίτωσεν at Eph 1:6. The tropological and anagogical senses also report, as his own, his charge on 1:4 that we must continue holy and his account on 1:6 of the praise of grace.' Add to binding 92's context that the opening clause was read in the passage text at research iteration 4. Re-pin its disposition row and rerun the source-dispositions check."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-022"
+severity = "advisory"
+location = "research/interpretations.md line 200 (Reading 3 controlling claim: Jerome on Mal 4:2, 'At this locus he does not name Christ') and line 215; research/scope.md line 63 (section 3, Mal 4:2 row) and line 21 (section 1, iteration-1 entry: 'the judging and healing sun with no name; Bede Hom. I.1 supplies the identification'); research/source-bindings.toml binding 64 (loci ['4.1'])."
+problem = "The record confines Jerome to his unit 4.1 and says that there he does not name Christ. Bede is left as the only Father read who identifies the sun of justice. Binding 64 already binds the complete work (segment …commentarii-in-malachiam.2026-sophia-scriptura-pl25-latin.complete-work; normalized artifact 11d8501a…). In that same work, unit 3.2 (passage …pl25-latin.3-2, PL 25:1642c–1644d, on Mal 3:1c–6a), Jerome calls the Lord who comes to his temple the judge of truth. He cites 'Non enim Pater judicat quemquam; sed judicium omne dedit Filio'. He says that this Lord comes 'ad templum suum, id est, Ecclesiam'. He then asks who can look on him 'qui est sol justitiae, et in cujus pennis est sanitas'. At 4.1 the sun is 'qui vera omnia judicabit', the same judge. The bounded sentence is true of 4.1. The record's wider wording ('with no name'; Bede 'supplies the identification') nevertheless invites a study to say that Jerome leaves the sun unnamed, and his commentary contradicts that. The record also omits a second Father for the antiphon's own identification, sol iustitiae, Christus Deus noster. No reading's argument depends on the point."
+required_result = "Read Jerome's unit 3.2 at the sentences quoted. Bind them, either by widening binding 64's loci or by binding passage …3-2, with a disposition row whose Scripture extent is the passage he actually expounds (Mal 3:1–6). Record in the section 3 Mal 4:2 row and in Reading 3 that Jerome, on Mal 3:2, calls the Son, who comes as judge to his temple, the Church, the sun of justice. Record also that at 4:2 he says what that sun does: it judges all things truly and heals the penitent. Revise the section 1 iteration-1 wording to match. Keep the claim that Bede alone, of the witnesses read, joins the sun to Mary."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-023"
+severity = "advisory"
+location = "research/interpretations.md line 174 (Reading 2, allegorical sense: 'The Collect and the Preface name that grace in Mary given in advance: she was preserved in view of the Son's foreseen death, by the sacrifice of the innocent Lamb') and line 167 (Reading 2, Preface row: 'the innocent Lamb whose sacrifice is the cause')."
+problem = "The research relies on the owner's summaries for the orations (shared owner propers/verified.md, lines 34 and 36). By those summaries the Collect makes the Son's foreseen death the ground of the preservation: in view of that death God 'preserved her from every stain'. The Preface gives a reason of another kind. The Father preserved the Virgin so that, enriched with the fullness of grace, she might be a worthy Mother for his Son, and 'she was to give the Son who as innocent Lamb would take away our sins'. The Preface does not say that she was preserved by the Lamb's sacrifice, nor that his sacrifice is the cause of her preservation. The allegorical sense, rewritten at iteration 4, joins the two prayers into one claim and credits the Preface with the Collect's ground. The Preface row states the same as the Preface's own contribution. The doctrine is sound (the definition's intuitu meritorum Christi Jesu), but crediting it to the Preface is the research's own inference. A study that follows the record would credit a prayer with words it does not say."
+required_result = "Keep the two prayers' claims apart in both places. For the allegorical sense, for example: 'The Collect names that grace in Mary given in advance: she was preserved in view of the Son's foreseen death. The Preface gives the reason: she was to give the Son who as the innocent Lamb would take away our sins.' For the Preface row, for example: 'Preserved and enriched with the fullness of grace to be a worthy Mother for the Son who, as innocent Lamb, takes away our sins.' Where the Lamb's sacrifice is called the cause of her preservation, attribute that to the Collect's foreseen death or to the definition, or label it editorial synthesis."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-033"
+severity = "advisory"
+location = "sections/30-new-eve-enmity.tex:73-76"
+problem = "'Augustine does not connect the psalm with Genesis' claims more than the source supports. In the Enarratio on Psalm 97 that the study cites (Migne Latin, binding locus 97.1-4, part-10 text, section 1), Augustine's comment on verse 1, the verse the people sing as the response, begins: 'Novus homo novit, vetus non novit. Vetus homo est vetus vita, et novus homo nova vita: vetus vita ex Adam trahitur, nova vita in Christo formatur.' On this psalm he does set the new song against the old life drawn from Adam. In section 6, beyond the appointed verses, he also quotes Genesis 3:6 ('Obtemperavit Adam Evae in paradiso'). What he does not do is link the holy arm to the woman's seed of Genesis 3:15. interpretations.md (Reading 1, Psalm 98 row) records that limit correctly as the editor's step. The overbroad negative also hides a sentence that serves this interpretation. Isolated, so advisory."
+required_result = "Narrow the negative to what is true, and consider giving Augustine's own words on Adam. For example: 'On the psalm's first verse Augustine says that the new man knows the new song and the old man does not: \"the old life is drawn from Adam, the new life is formed in Christ\" (vetus vita ex Adam trahitur, nova vita in Christo formatur). He does not mention the serpent or the woman's seed. Yet his holy arm and Irenaeus's seed of the woman are both Christ, so the victor the reading promises is the victor the psalm sings.' The minimal repair is: 'Augustine does not connect the holy arm with the seed of Genesis 3:15.'"
+
+[[advisories]]
+stage = "study-review"
+id = "STU-034"
+severity = "advisory"
+location = "sections/40-full-of-grace-redemption.tex:135-138"
+problem = "'Every child of Adam except her Son is born into the condition that Genesis 3 describes, and the prayers of this Mass say that she alone of them was kept from it.' The first clause is in the study's own voice and excepts only Christ, so it says that Mary was born into the condition of the fall. The second clause then says that the prayers kept her from it. The sentence contradicts itself, and read plainly it contradicts the definition the study expounds. It is also false of Mary's birth on every view the section reports. Bernard says that her sanctification 'made her birth holy' (40:159-161), and Aquinas that she was cleansed before birth (40:170-171). The rule as stated is the objection's premise, which Bede states ('all men are conceived in iniquity', 40:179-181), but here the study gives it as its own. Isolated sentence, so advisory."
+required_result = "State the rule and the exception without contradiction, or give the premise to those who hold it. For example: 'In the first reading the man and the woman hide from God after their sin, and their descendants are conceived in that condition. Her Son was conceived free of it, and the prayers of this Mass say that God kept her alone of the rest from it. If Mary was kept from every stain, was she redeemed?'"
+
+[[advisories]]
+stage = "study-review"
+id = "STU-035"
+severity = "advisory"
+location = "sections/40-full-of-grace-redemption.tex:126-131, 261-263 and 70-72; sections/30-new-eve-enmity.tex:140-142 and 180-181; sections/50-church-without-spot.tex:96 and 114-115"
+problem = "Several sentences repeat a limit that the study has already stated. (1) 40:126-131 marks one step twice in three lines: 'none of these Fathers applies the verse to Mary. Yet ...', and then 'a short step, though neither Paul's nor any Father's'. (2) 40:261-262 says the same a third time, for the same verse, in words that 50:114 repeats exactly ('None of the Fathers quoted above applies'). (3) 30:180-181 ('Irenaeus, Justin, Jerome, Bede and Chrysologus compared Eve and Mary, and none of them drew this conclusion') restates 30:140-142, forty lines earlier. (4) 40:70-72 ends its subsection with almost the sentence that ends 30:140-142 ('None of them, in these passages, speaks of [the grace of] her conception'). (5) 50:96 ('Bede speaks of the Annunciation, not of Mary's own conception') follows a quotation that already says 'when she conceived the Lord'. Bede's limit is now stated at 00:51-52, 40:71-72, 40:182-184 and 50:96. Each sentence is accurate, and together they make the interpretations sound defensive. These are scattered restatements of one true limit, not a device repeated at every step like STU-030. Most of the study's negative sentences prevent the reader from crediting a Father with the study's inference and should stay: 30:191, 40:182-184, 40:241-242 and 50:75-77. The reader is not misled, and the remedy is deletion or a shorter clause. Advisory."
+required_result = "Say each limit once, where it changes a claim, and cut the restatements. For example: (1) 40:126: 'Paul says \"us\". Yet the day's two passages share a verb, ...'. Drop the clause about the Fathers, because 'though neither Paul's nor any Father's' already marks the step. (2) 40:261-263: 'Paul's words fit her preservation, which the Collect ascribes to the Son's death: it is grace given through Christ, before any stain.' (3) 30:180-182: cut the first sentence and keep 'Chrysologus said that Mary belonged to Christ from her formation; the bull concludes that she never belonged to the serpent.' (4) 40:70-72: 'These Fathers agree that Mary's grace is singular, and all three speak of it at the Annunciation.' (5) 50:96: the sentence can go. Do not move any inference into a Father's or a prayer's mouth while doing so."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-036"
+severity = "advisory"
+location = "sections/50-church-without-spot.tex:73-78"
+problem = "The third interpretation introduces its difficulty with an imagined doubter: 'The communion antiphon does something a careful reader may question'. It closes the paragraph with 'Is it lawful to put one woman in the place of the whole people of God?' The question is real, and the interpretation answers it from Ambrose and the Preface. But 'a careful reader may question' sets up an objection instead of stating the difficulty, and 'lawful' puts the Church's own antiphon on trial. editorial.md, 'Speaking from within the tradition', asks a study to avoid that frame. Isolated, so advisory."
+required_result = "State the difficulty as the texts raise it. For example: 'Where the psalm says \"city of God\", the communion antiphon says \"Mary\". Augustine read the city as the Church of all nations and did not apply the verse to Mary; Jerome read Isaiah's speaker as the Church. The application is the liturgy's own. How can praise given to the whole people of God be given to one woman?'"
 
 [[observations]]
-stage = "research-review"
-location = "research/interpretations.md lines 15, 32, 35-38, 87, 125, 137, 150, 164; research/scope.md lines 23-25, 49-50, 66, 122, 130-131; source-bindings.toml bindings 79 (line 705) and 85 (line 759); source-dispositions.toml rows chrysologus-sermo-140 and chrysologus-sermo-140-leaf-n289"
-note = "RES-013 is repaired. I fetched leaf n289 again: 1,282,903 bytes, SHA-256 4d7b75820e2b..., identical to ia-leaf-n289-4d7b7582. Col. 576 lines 6-11 read on the image: 'consensus resolvit sponsionem. Pervolat ad spon-/sam ... humanæ de-/sponsationis ... neque au-/ferat a Joseph virginem, sed reddat Christo, cui est in/utero f pignorata cum fieret. Christus ergo suam/sponsam recipit, non præripit alienam'. This agrees with OCR lines 44648-44653 and with the bindings' transcription. Note f on the image, italic as quoted: 'Ex hoc loco eruit Mita ... statim ac cæpit fieri, ne ullo tempore diabolo pignorata diceretur'. Note e above it is signed MITA, so f, which is unsigned and in the third person, is correctly called the edition's report of his inference. Mita appears beside Castillo as an earlier editor in Pauli's preface (OCR line 628; running head 'SEB. PAULI' at line 492). The Father's claim, Mita's inference and the editor's synthesis are kept apart, and no record credits Chrysologus with preservation from sin."
+stage = "study-review"
+location = "Standing finding STU-030 and advisories STU-031 and STU-032"
+note = "All resolved. STU-030: no fronted 'read with / heard beside / heard as / read together / taken together' clause remains in sections 00-60. A search confirmed this. The remaining 'the same way' and 'side by side' (30:7, 30:64, 30:101, 30:122, 40:20, 50:40) report a Father's own reading. The former instances are now plain sentences or ordinary connectives: 30:73-76 'so', 30:186-188 'therefore', 30:191-194 'But', 30:198-201 and 40:116-118 plain sentences, 40:126-131 the 'short step' the review left standing, 40:219-221 'But', 40:259-263 'but' and 50:80-83 'That points to an answer'. 50:91-94 and 50:104-105 are cut, and 50:100-102 follows the suggested wording. No step is credited to a text or a Father. STU-031: 40:259-260 says what the Collect says, and 40:261-263 states the identification with Paul's grace once, as the study's own. STU-032: 50:80-83 gives 'the first of its citizens, not a replacement for the city' as the study's answer. Several of the new connectives follow a negative clause (30:73-74, 30:191, 40:126, 40:219, 40:261, 50:114). Two of these follow the iteration-3 wording (30:191) and the STU-031 wording (40:261). STU-033 and STU-035 report the ones that overstate a source or repeat a limit already stated."
 
 [[observations]]
-stage = "research-review"
-location = "research/interpretations.md line 131; research/scope.md section 9 (line 108)"
-note = "RES-014 and RES-015 are cleared. Line 131 now separates Bede's cleansing of the mind 'quantum humana fragilitas patitur' (PL 94 OCR lines 762-767) from the Bernard/Aquinas model. I checked 'Omnes quippe homines in iniquitate concipimur ... Solus vero Redemptor noster ... sine iniquitate conceptus est' at OCR lines 793-799. The comparison table at line 238 still sets 'Bede's cleansing at the Annunciation beside' the two Doctors, which agrees with line 123's 'nearer to Bernard and Aquinas than to the definition' and does not merge him into their model. Scope section 9's account of Origen's censures matches author-standing-v1.toml line 871 and the following rows: the 400 condemnation names his books, and the 543 anathemas name propositions from De principiis."
+stage = "study-review"
+location = "Consequential-difficulty tests"
+note = "Reading 1, Genesis 3:15b. Checked loci: Jerome, Hebrew Questions on Genesis (PL 23, passage 14: 'Ipse servabit ... Melius habet in Hebraeo: Ipse conteret ... et Dominus conteret Satanam sub pedibus nostris velociter'), and Jerome on Malachi 4:2-3 (PL 25, unit 4.1: 'Deus autem conterat Satanam sub pedibus vestris velociter'). 30:28-38 and 60-67 teach the pronoun and verb question and credit Jerome with the verb only: pass. The changed passage 30:69-77 was checked against Augustine, Enarratio 97.1 (Migne Latin, part 10): 'Quod est brachium sanctum Domini? Dominus noster Jesus Christus' and 'Sanavit ei' are given correctly. The negative at 73-74 is STU-033. Reading 2, the redemption objection. Checked loci: Augustine, De praedestinatione sanctorum 36-37 (NPNF I.5: 'Not, then, because we were to be so, but that we might be so'; 'He hath shown us grace by grace'; 'to the praise of His glory, and, of course, holy and immaculate') and Enarratio 97.2 ('Ipsa dextera, ipsum brachium, ipsum salutare Dominus noster Jesus Christus'). The changed passages 40:115-131, 215-221 and 255-263 report these accurately and mark the step to Mary as the study's own: pass, apart from STU-034 at 40:135-138. Reading 3, 'Mary' in place of 'city of God'. Checked loci: Ambrose, Expositio in Lucam II.7 ('Bene desponsata, sed virgo; quia est Ecclesiae typus, quae est immaculata, sed nupta. Concepit nos virgo de Spiritu ...'); Augustine, Enarratio 86.5 (Oxford: 'it exhibited the emblem ... not only is the Jewish nation ... but all nations also'); Bede, Homilies I.1 on Luke 1:35 (PL 94 OCR lines 806-811: 'qui nos veritatis scientia illustrat et amore inflammat ... Cujus scilicet solis radios beata Virgo suscepit, quando Dominum concepit'); and Jerome on Malachi 4:2 ('qui vera omnia judicabit ... ut sanatos per poenitentiam portet'). The answer at 50:80-87 rests on Ambrose's type and the Preface's 'beginning', and the study marks it as its own. The inference at 50:100-102 follows from the two Fathers' words: pass, apart from the framing reported in STU-036."
 
 [[observations]]
-stage = "research-review"
-location = "research/interpretations.md Reading 2 controlling claim (line 102) and consequential difficulty (lines 123-137)"
-note = "Consequential-difficulty test against cited witnesses. (a) Chrysologus Sermo 140, PL 52 col. 576, image and OCR: pass. He states a belonging from her formation, and the research does not stretch it to preservation. (b) Bede Hom. I.1, PL 94 OCR lines 762-799 (cleansing at 765-767; conception at 793-799): pass for lines 123 and 131. (c) Chrysologus Sermo 143, OCR lines 45246-45247, 'Mariae vero simul se totam dedit gratiae plenitudo': pass for 'the fullness of grace came whole'. Sermo 140's own clause is future, 'in te tota gratiae pariter veniet plenitudo', which agrees with the research's placing of that grace at the Annunciation (line 164)."
-
-[[observations]]
-stage = "research-review"
-location = "packet REVIEW_INPUTS; research/source-bindings.toml; research/source-dispositions.toml; research/chronology-*.{toml,tex}; src/sources/chronology/orientation.yaml (Is 61:10)"
-note = "Mechanical checks. Every sealed file, chronology-computation and source-admission hash matches the working tree. The leaf n289 artifact record and the PL 52 OCR record are in the seal. `_proper_study.py source-dispositions --mode source` passed. `tools/source-library validate` passed (bindings=10816; external witnesses metadata-only). There are 85 bindings and 85 disposition rows, every binding has a row, and the source_ids match. `proper-chronology record --check` and `annotations --presentation orientation-v4 --check` report the leaf current, and the table-tex projection regenerated to scratch is byte-identical to chronology-table.tex. The Is 61:10 orientation diff changes only the label and basis, and the new basis agrees with the Douay verse."
+stage = "study-review"
+location = "Checks, extent and limits"
+note = "All 23 files in REVIEW_INPUTS match their sealed SHA-256. research/production-review.md is in REVIEW_SCOPE but not in the seal; it was read at SHA-256 be357572c8b0. tools/tpt check-content-preflight --provider claude --edition research exited 0 for every check: 92 bindings, 33 References entries all used, house-voice, section-references, structural-meta-labels, restricted-not-reproduced and the chronology checks. Also exiting 0: provenance-matches-run (proper-study v21, run 0b5aaace6f7454a3, seed b8721dcd), tools/check-proper-components --phase content --edition research, and tools/tpt document-types refresh --check. The working tree was unchanged afterwards. A rough count of sections 00-60, without the Douay-Rheims passages, is about 11,900 words, which agrees with production-review.md ('about 12,000'). Its iteration-4 entry is accurate where checked. No authored sentence restates or contradicts a scriptural date. Sections 00, 10, 60, 80, 90 and 95 are outside REVIEW_SCOPE. They were read for consistency with the changed passages, and none contradicts them. No print export was built or inspected. No excluded leaf, other provider's tree or study of the feast was consulted."
