@@ -1678,3 +1678,66 @@ entrypoint or generation record was changed; only this section was added.
 
 The seals and identities above were computed again after this section was
 added, and are unchanged.
+
+## Install-publication, revision run `de812c4c88951050`, iteration 0 (9 December 2026)
+
+Recorded by `claude-opus-5-5` in a fresh Claude Code harness subagent
+(dispatched reasoning effort high). No prior, carried or advisory finding was
+forwarded. No prose, evidence record, component manifest, entrypoint or
+generation record was changed.
+
+**Completed reviews.** The run's recorded results. The SHA-256 is that of the
+accepting result. All 32 recorded result files still have their recorded
+hashes, and the five review seals (research with contract proper-study-v5,
+study, synthesis, homily and web), recomputed in source mode with the
+pipeline's own commands before this stage's edits, equal the inputs the
+accepting reviews sealed. Web review 0 sent one blocking finding (WEB-001, the
+doxology reading credited to Chrysostom) back to the study; the study,
+concise study and homily were then revised and reviewed again, and web review
+1 passed on the new conversion.
+
+| Review | Iterations and dispositions | Accepting result SHA-256 |
+| --- | --- | --- |
+| Research review | 0 pass, 2 advisories, 4 observations | `6006be48a71d5ac0fd4efaac9f317de37d1a9e86370d5ce593c2e28dcc1c8b4c` |
+| Study review | 0 pass, 2 advisories, 5 observations; 1 pass, 3 advisories, 7 observations | `4a6fbb78a6ea425e18739354ce87ebcdb9007bac1f2c51d492354547384998de` |
+| Synthesis review | 0 pass, 1 advisory, 1 observation; 1 pass, 1 advisory, 2 observations | `335f072e77e1a2d209d39abdf73b3c20325266181c742bb097f08f461066777e` |
+| Homily review | 0 pass, 2 advisories; 1 pass, no findings | `912beb291653b80f67abc8fea30a7359b4a3ebc064ec531b351fc07388e50a49` |
+| Artifact gates | 0 pass; 1 pass | `8d6a7c139b783c8489d67a5012f7cc8e3099b15e615f90603c523961611646cd` |
+| Web review | 0 changes required (1 blocking, 2 advisories, 6 observations); 1 pass, 1 advisory | `934d6268e20e768588d8a00ca337b9ad49eca65078fa90702772eddffb4c596a` |
+
+**Web edition.** A fresh conversion of the study is byte-identical to the
+reviewed one (SHA-256
+`d965e033fb5ad79fdaa7468be75c4cc462ea9391ab96c5f11335c5e6816a91af`, as in
+`research/web-artifact.json`), and each edition's derived revision stamp
+(study, `-synthesis`, `-homily`) is still 2026-12-09T17:10:22Z from committed
+sources, with no uncommitted input. `web-edition.toml` now records web review 1
+of this run as the study reader's inspection, replacing the record of the
+earlier run's review, whose conversion this revision superseded. No review of
+the synthesis and homily conversions ran, so those readers are
+converter-verified only.
+
+**Release records and catalog.** The three release records (study,
+`-synthesis`, `-homily`) from the first installation are correct for the
+revision, each `alpha` under `perpetual-public-repository-2026`, and were left
+unchanged; the release tooling creates records and refuses to overwrite one.
+In `library/novus-ordo-liturgy.md` the Claude cell of the Fourth Sunday of
+Advent row already links the three Year B readers and the page already carries
+the one `claude:` marker for the leaf, so the catalog was not changed. No PDF
+was built or linked.
+
+**Checks run before the shared records were refreshed.** `tools/tpt
+web-edition check --leaf`: three readers convert with every fidelity audit.
+`scripts/_proper_study.py check`, publication phase, with the options of the
+publication gate (orientation-v4 included): passed.
+
+**Shared records.** The Claude publication inventory, its classification
+review, the browser-product descriptor and the release bindings are refreshed
+after this entry is written, because some of them bind this file. The stage's
+result reports their outcomes.
+
+**Standing findings.** The advisories standing from each stage's last review
+in this run (RES-019, RES-020, STU-021 to STU-023, SYN-010, WEB-004) and the
+recorded observations are in `evaluations/blocking-findings-v1.toml`; homily
+review 1 left no homily finding standing.
+
+**Print.** No export was requested. No PDF was built or inspected.
