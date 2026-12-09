@@ -971,3 +971,120 @@ studies; the former's short account of the medal agrees with 30, 70 and 85.
 | CR9-002 | Repaired | 20 now gives both witnesses. The 1835 avis says the *Notice* was first printed in August 1834 (5,000), then in October (10,000) and November (35,000), all exhausted. The 1842 avis dates the first publication to the end of 1834. The new note cites the 1835 edition, p. v, and the 1842 avis. | sections/20-witnesses.tex |
 | CR9-003 | Repaired | Both records now read nine cold reviews, each remediated, and the change log has entries for remediations 8 and 9. | research/scope.md; research/corpus-status.md |
 | CR9-004 | Repaired | "The French, Latin and English books and acts printed from 1835 to 1911 (…; The Raccolta of 1910; the Catholic Encyclopedia of 1911) are in the public domain." | sections/90-scope-status-qualifications.tex |
+
+## Cold review 10
+
+2026-12-09, independent blind reader. Reviewed commit 356d9b64d4.
+
+The whole work was read in manifest order, from the July night through the
+endnotes, the scope appendix and the References, before the research records
+or the reviews above were opened. The web edition was then generated to an
+unsealed destination outside the leaf and compared with the source. It has 99
+notes on both sides. The acts table, the status dossier, the operative frames,
+the block quotations, the Latin italics and the italic qualifiers all survive,
+and no working vocabulary was found on any reader surface. Quotations and
+attributed claims were then checked at their cited places in the registered
+witnesses (see Verification). The *Immaculate Conception* and *Lourdes* studies
+were opened only to check for restatement or contradiction. Paths are relative
+to the leaf. Disposition: PASS, with four minor revise findings.
+
+### Ninth-review findings
+
+| ID | Status | Note |
+| --- | --- | --- |
+| CR9-001 | cleared | 80:14-22 now puts the 1835 avant-propos on the "pours out" side, in its own words: "à pleines mains, sous le symbole de rayons lumineux et vivifians" and Mary "dispensatrice du prix de cette rédemption" (p. vii); no grace "qu'elle ne passe par les mains de Marie", which Liguori is said to call the "sentiment commun" (p. ix). 80:93-97 gives the "première règle fondamentale" (pp. ix-x). 20:32-35 says that the narrative begins at p. 15, after the avis and the preface. Each agrees with the text layer of the scan. The wording of the two insertions in 80 is taken up in CR10-001 and CR10-002. |
+| CR9-002 | cleared | 20:26-32 gives the 1835 avis (August 1834, 5,000 copies; October, 10,000; November, 35,000; all exhausted; p. v) and the 1842 avis ("depuis la fin de 1834"). The note cites both. The fourth edition's title page is dated 20 March 1835, as stated. |
+| CR9-003 | cleared | scope.md:115 and corpus-status.md:145 read "nine cold reviews, each remediated". corpus-status.md:240-243 logs remediations 8 and 9. |
+| CR9-004 | cleared | 90:133-138 reads "The French, Latin and English books and acts printed from 1835 to 1911 (…; The Raccolta of 1910; the Catholic Encyclopedia of 1911) are in the public domain." |
+
+No ninth-review finding is left uncleared.
+
+### Regressions
+
+The sentences added to 80 for CR9-001 bring two defects of teaching order and
+cadence, recorded as CR10-001 and CR10-002. Nothing else regressed. These
+earlier repairs were checked at their places:
+
+- The gap wording at 85:45, 85:48, 85:65 and 85:102-104 still agrees with appendix item 6.
+- 60:54-56 reads "The decree on miracles of 1933 uses the same word", which agrees with AAS 25, p. 161.
+- 80:218-219 introduces the prayer in the form the Church's books of indulgenced prayers received it.
+- No incorruption is asserted (60:174-180; item 7).
+- The 1904 petitioner is "deputy procurator general" for the brief and "procurator general" for the rescript, as in ASS 37, pp. 11 and 468.
+- Operative frames hold only acts.
+
+### New findings
+
+| ID | File:line | Axis | Grade | Defect | Repair direction |
+| --- | --- | --- | --- | --- | --- |
+| CR10-001 | sections/80-grace-and-medal.tex:14-15, 23-24 (with 121-122) | 4 pedagogy (and 1) | revise | Two of the sentences added for CR9-001 fail the editorial tests. "The book that printed Aladel's account in 1835 reads the rays the other way in its preface" makes a book the subject of an interpretation. "The Dicastery's note of 2025 sets this image aside" relies on a Dicastery and a note that the reader first meets at 80:81-83, where the DDF and *Mater Populi Fidelis* are introduced. The same judgment is made again at 80:121-122 ("the image the 2025 note sets aside"), after n. 45 has been quoted at 80:89-93. | Let the preface speak, for example: "In its preface the same book speaks of the rays the other way: …". Drop 80:23-24. The paragraph on n. 45 answers the preface, and 80:121-122 recalls it once. |
+| CR10-002 | sections/80-grace-and-medal.tex:93-98 | 4 cadence | revise | The preface's "first fundamental rule", with its own endnote, sits inside the account of *Mater Populi Fidelis*. It falls between n. 45's "'passage' through Mary's hands" and "The note finds that the title 'Mediatrix of All Graces' has limits" (nn. 67-68). Read aloud, the paragraph leaves the note for the 1835 book and returns to "The note" a sentence later. The listener must supply the link: the same preface that has every grace pass "par les mains de Marie" also refers all devotion to her to God. | Make the link once, straight after the n. 45 quotation. For example: "That is the picture the preface of 1835 drew; yet the same preface gives as the 'first fundamental rule' of devotion to Mary that it 'must be referred to God, from whom she holds all that she is.'" Then begin a new paragraph at "The note finds that the title …". |
+| CR10-003 | sections/00-july-night.tex:51-56 | 4 pedagogy (and 5) | revise | The inner voice says that St Vincent's two families "shall not perish in the midst of these misfortunes", but the study never names the misfortunes. They are named in the first locution, which is left out: "Le cœur de saint Vincent est profondément affligé des grands malheurs qui vont fondre sur la France" (1878, p. 12). A listener takes "these misfortunes" to be "the change of government". The source's own turn, from a heart "deeply afflicted" to one "a little consoled", is lost. | After the red-black heart and "the change of government", give the first locution in translation. Then let the vermilion heart and "a little consoled" follow as they stand. |
+| CR10-004 | sections/60-catherine.tex:8-10 (with 72-75) | 5 source fidelity (and 4) | revise | "She stayed there, and at the house of Reuilly beside it, for the rest of her life" has no note, and the cited witnesses place her at Enghien. The brief sends her to the house "quam ab Enghien nuncupant" (AAS 25, p. 369). The 1878 biography attaches her office to the hospice of Enghien (p. 37). When she says "I shall go to Reuilly", her companion answers that she loves her Enghien so much "que vous n'avez jamais quitté" (p. 43). The two houses had one superior (p. 38), so the clause is imprecise rather than plainly false. At 60:72-73 the companion's answer is left out, and "I shall go to Reuilly" loses the point the source gives it. | Write, for example: "She stayed there, at the hospice of Enghien beside the Daughters' house of Reuilly, for the rest of her life." At 60:72-73 give the companion's answer: "But you will never have the heart; you love your Enghien so much that you have never left it!" |
+
+### Verification
+
+About 200 quotations and attributed claims were checked at the cited place.
+These fetched copies match their registered fingerprints:
+
+- the Holy See pages;
+- *Acta Apostolicae Sedis* 25, 39 and 40;
+- the *Decreta authentica*, vol. 3;
+- the *Catholic Encyclopedia* article.
+
+By witness:
+
+- *La Médaille miraculeuse* (1878), about 80: the declaration, the avertissement, and pp. 3-52, 60-61, 65-90 and 94-111.
+- The 1835 *Notice*, about 20: the title page, the avis (p. v), the avant-propos (pp. vii-x) and pp. 15-19.
+- The 1842 *Notice*, about 10: the avis and pp. 33-35.
+- Bussierre (1859), about 15: pp. [v]-ix, 16-18, 21-22, 26-29, 75-76 and 118-119.
+- *Acta Apostolicae Sedis*, about 28: vol. 25, pp. 161-163, 217-219 and 367-371; vol. 39, pp. 37-38, 377-380 and 414-416; vol. 40, pp. 124 and 130.
+- *Acta Sanctae Sedis*, about 12: vol. 11, pp. 512-514; vol. 28, pp. 442-443; vol. 37, pp. 11-12 and 468.
+- *Decreta authentica*, vol. 3, 4: nos. 3419 (p. 79) and 3810 (p. 254).
+- About 35 together:
+  - *Ineffabilis Deus*: the definition, p. 616. The bull does not mention the medal.
+  - The 1910 *Raccolta*, nos. 249 and 255.
+  - The *Catholic Encyclopedia* article.
+  - John Paul II's prayer of 1980.
+  - *Mater Populi Fidelis* nn. 45, 53-55 and 67-69. The note does not mention the medal.
+  - The 2024 norms, nn. 11-13 and art. 27.
+  - *Lumen gentium* 60 and 62.
+  - CCC 67, 1670, 1674-1676 and 2111.
+  - The 1999 *Enchiridion*: concession 14, the list of invocations and its note 3.
+
+Every quotation agrees with its witness, apart from the points in CR10-003 and
+CR10-004. Three small matters need no finding:
+
+- "Repeated without end by every mouth" (80:163-164) begins on p. 60, not p. 61.
+- The address "140 rue du Bac" (00:34) stands in the 1878 avertissement (p. v) and its note at p. 11. It is not on the pages the note cites.
+- 00:6 follows the brief's "vix novennis"; the 1878 biography (p. 3) has her mother die before her eighth year was complete.
+
+Not reopened:
+
+- *Indulgentiarum doctrina*.
+- CIC can. 750.
+- The 2002 calendar.
+- The chapel's pages.
+- The Dicastery and Paris lists.
+
+Not reached, as declared:
+
+- Catherine's autographs and the Laurentin-Roche edition.
+- The 1836 procès-verbal and the promoter's report.
+- The 1894 decrees and their Office.
+- The 1876 *Acta apostolica*.
+- The proper calendars, the present use of the 1895 rite and the current Martyrology.
+- Any record of the 1933 recognition of the remains.
+
+These gaps are handled honestly. Appendix items 1 and 4-7 state each of them
+once. At each use, the body attributes Catherine's accounts and the
+procès-verbal to the 1878 printing. The 1894 decrees are given as the
+Encyclopedia's report. Incorruption is not asserted. The current rank, use and
+Martyrology wording are "not known" in place.
+
+Each judgment carries its competent act, object, formula and regime. Words
+attributed to the visions are reported. No legacy act is relabelled under the
+2024 norms. The rays are read within Christ's unique mediation. The study
+neither restates nor contradicts the *Immaculate Conception* or *Lourdes*
+studies; the former's short account of the medal agrees with 30 and 70.
+
+## Remediation 10
