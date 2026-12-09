@@ -118,11 +118,11 @@ EXAMPLES = {
             (
                 "Roman Missal, 1962 typical edition: 2026-2026",
                 "  dates 365: 316 resolve to a mass, 49 to nothing, 123 carry unranked candidates",
-                "  ferial formulary on 242 dates; 0 dates reach no mass at all",
-                "  masses 491: 456 reachable, 8 never placed",
+                "  ferial formulary on 241 dates; 0 dates reach no mass at all",
+                "  masses 491: 456 reachable, 7 never placed",
                 "    never placed: epiphany-4 (seasonal) - no rule in guidance/liturgy/calendar-computation.md fixes a date for this mass",
                 "    never placed: missa-de-s-maria-in-sabbato-1 (common) - no rule in guidance/liturgy/calendar-computation.md fixes a date for this mass",
-                "... 6 more lines",
+                "... 5 more lines",
             ),
         ),
         Example(
@@ -288,15 +288,27 @@ FIXED_TERRITORIAL = {
 # `conventions` of src/sources/calendars/roman-1962/propers.yaml; nothing here
 # restates it, and every rule below cites the locus instead.
 #
-# Two windows are narrower than their season and both are stated, not chosen.
-# Christmastide runs from 25 December, but 25 December is the feast, 26 to 31
-# December are days within the octave whose own formulary the Missal prints and
-# this index does not carry, and 1 January is the octave day; only 2 to 5
-# January are ferias in the sense of RGMR 299. Epiphanytide runs from 6
-# January, which is the feast itself; the Missal's rubric at printed p. 39
-# begins the ferias at 7 January.
+# Three windows are narrower than their season and all are stated, not chosen.
+# Advent runs to 24 December, but 24 December is the Vigil of the Nativity, a
+# vigil of the first class that "in occurrentia, locum tenet dominicae IV
+# Adventus" and "festis quibuslibet praeferuntur" (RG 30 a, AAS 52 (1960)
+# p. 601; passage.holy-see.acta-apostolicae-sedis.volume-52-1960
+# .rubricae-generales-n-30), so that day is never a feria and the ferias end at
+# 23 December. Christmastide runs from 25 December, but 25 December is the
+# feast, 26 to 31 December are days within the octave whose own formulary the
+# Missal prints and this index does not carry, and 1 January is the octave day;
+# only 2 to 5 January are ferias in the sense of RGMR 299. Epiphanytide runs
+# from 6 January, which is the feast itself; the Missal's rubric at printed
+# p. 39 begins the ferias at 7 January.
+#
+# The structural pre-1955 projection is handed this tuple too, as it is handed
+# the other two narrowings. RG 30 is no authority for that calendar and is not
+# cited for it: there the Advent narrowing only withdraws a borrowing, never
+# adds one, and leaves the projection agreeing with its own rubric registry,
+# which ranks the vigil at row 2 and constitutes the Advent ferias only to 23
+# December on DA, Titulus II (roman-pre-1955/rubrics.yaml, `advent-feria-late`).
 FERIAL_SEASONS_1962 = (
-    ("advent", None, None),
+    ("advent", None, (12, 23)),
     ("christmastide", (1, 2), (1, 5)),
     ("epiphanytide", (1, 7), None),
     ("septuagesima", None, None),
@@ -575,6 +587,10 @@ class Year:
         self.placements: dict[date, list[dict]] = {}
         self.seasons: list[tuple[date, date, str]] = []
         self.weeks: dict[date, int] = {}
+        # `seasons` and `weeks` hold under every territorial option except on
+        # the dates keyed here, where the option named in the entry reads the
+        # day differently; each entry carries that option's season and week.
+        self.seasons_otherwise: dict[date, dict] = {}
         self.unresolved: list[dict] = []
         self.missing: list[dict] = []
         self.facts: dict[str, object] = {}
@@ -1603,16 +1619,41 @@ def build_postconciliar(ending: int, known: set[str]) -> Year:
         year.weeks[when] = resumed + (when - a.pentecost).days // 7
         when += timedelta(days=1)
 
-    year.seasons = [
-        (a.begins, date(ending - 1, 12, 24), "advent"),
-        (date(ending - 1, 12, 25), baptism_fixed, "christmas"),
-        (baptism_fixed + timedelta(days=1), a.ash_wednesday - timedelta(days=1), "ordinary-time"),
-        (a.ash_wednesday, easter - timedelta(days=8), "lent"),
-        (easter - timedelta(days=7), easter - timedelta(days=4), "holy-week"),
-        (easter - timedelta(days=3), easter - timedelta(days=1), "triduum"),
-        (easter, a.pentecost, "easter"),
-        (a.pentecost + timedelta(days=1), a.last_day, "ordinary-time"),
-    ]
+    def seasons_under(baptism: date) -> list[tuple[date, date, str]]:
+        return [
+            (a.begins, date(ending - 1, 12, 24), "advent"),
+            (date(ending - 1, 12, 25), baptism, "christmas"),
+            (baptism + timedelta(days=1), a.ash_wednesday - timedelta(days=1), "ordinary-time"),
+            (a.ash_wednesday, easter - timedelta(days=8), "lent"),
+            (easter - timedelta(days=7), easter - timedelta(days=4), "holy-week"),
+            (easter - timedelta(days=3), easter - timedelta(days=1), "triduum"),
+            (easter, a.pentecost, "easter"),
+            (a.pentecost + timedelta(days=1), a.last_day, "ordinary-time"),
+        ]
+
+    year.seasons = seasons_under(baptism_fixed)
+
+    # The seasons and weeks above are read on the 6 January basis, and so they
+    # stay. The guidance's Christmas Time section runs that season to the
+    # Baptism of the Lord inclusive under either option, and General
+    # Introduction 104.1 opens week I the day after it; under the transferred
+    # option that Baptism may be the Monday after the Epiphany Sunday, which
+    # the 6 January reading puts in Ordinary Time week 1. The transfer is never
+    # computed, so neither reading may be asserted alone on that Monday: the
+    # other is recorded beside it, found by reading every date both ways and
+    # kept only where the two disagree.
+    moved_seasons = seasons_under(baptism_moved)
+    when = a.begins
+    while when <= a.last_day:
+        season = next(name for start, end, name in moved_seasons if start <= when <= end)
+        week = year.weeks.get(when) if when > baptism_moved else None
+        if (season, week) != (year.season_of(when), year.weeks.get(when)):
+            year.seasons_otherwise[when] = {
+                "season": season,
+                "territorial": moved_option,
+                "week": week,
+            }
+        when += timedelta(days=1)
     return year
 
 
@@ -2396,13 +2437,26 @@ FERIAL_EXCLUDED_SEASONS = ("lent", "passiontide", "triduum")
 def check_ferial(known: set[str]) -> list[str]:
     """The ferial-formulary rule against what RGMR 299 says it may reach.
 
-    Four claims, over every year the tool emits. A rule this quiet -- it puts
+    Five claims, over every year the tool emits. A rule this quiet -- it puts
     no mass on a date, it points a date at a mass -- would otherwise drift
     without moving a single number anyone reads.
     """
     problems: list[str] = []
     for ending in range(FIRST_YEAR, LAST_YEAR + 1):
         year = build_1962(ending, known)
+        # RG 30 a makes 24 December the Vigil of the Nativity in every year, a
+        # vigil of the first class preferred to any feast, so it is never a
+        # feria and nothing may point it at the Fourth Sunday. The narrowing is
+        # exact: 23 December, where it is a weekday with no Mass of its own, is
+        # still a feria of Advent and still takes the preceding Sunday's Mass.
+        vigil, eve = date(ending - 1, 12, 24), date(ending - 1, 12, 23)
+        if vigil in year.ferial:
+            problems.append(
+                f"{ending}: {vigil} is the Vigil of the Nativity under RG 30 a, "
+                "never a feria, and it carries a ferial formulary"
+            )
+        if eve.weekday() != 6 and not year.has_own_temporal_mass(eve) and eve not in year.ferial:
+            problems.append(f"{ending}: {eve} is a feria of Advent and carries no ferial formulary")
         easter = year.anchors.easter
         window = {easter + timedelta(days=n) for n in range(40, 48)}
         seen_window = set()
@@ -2859,6 +2913,13 @@ def run_day(arguments: argparse.Namespace) -> dict:
                 "year": owner.ending,
             }
         )
+        # `season` and `week` keep the 6 January reading every consumer reads.
+        # On a date where a territorial option reads the day otherwise,
+        # that option's season and week are stated beside them, tagged as a
+        # candidate is; everywhere else the key is absent.
+        otherwise = owner.seasons_otherwise.get(when)
+        if otherwise:
+            found[-1]["season_otherwise"] = dict(otherwise)
     return {"advisory": ADVISORY, "date": when.isoformat(), "days": found, "status": "ok"}
 
 
@@ -2915,6 +2976,10 @@ def render(payload: object, arguments: argparse.Namespace) -> int:
         print(payload["date"])
         for row in payload["days"]:
             week = f" week {row['week']}" if row.get("week") else ""
+            otherwise = row.get("season_otherwise")
+            if otherwise:
+                other_week = f" week {otherwise['week']}" if otherwise.get("week") else ""
+                week += f" ({otherwise['season']}{other_week} under {otherwise['territorial']})"
             print(f"  {_calendars.missal_name(row['calendar'], root)}: {row['season']}{week}, liturgical year {row['year']}")
             if row.get("lectionary"):
                 print(f"    Lectionary {row['lectionary']['sunday']} / {row['lectionary']['weekday']}")

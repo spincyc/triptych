@@ -3232,89 +3232,163 @@ def render(payload: object, arguments: argparse.Namespace) -> int:
 
 
 def main(argv: list[str] | None = None) -> int:
-    shared = argparse.ArgumentParser(add_help=False)
-    shared.add_argument("--date", help="the civil date to resolve (default: today)")
-    shared.add_argument("--calendar", help="limit to one calendar, e.g. roman-1962")
-    shared.add_argument(
-        "--ordinary",
-        action="store_true",
-        help="print the Ordinary after the propers, unseated",
-    )
-    shared.add_argument(
-        "--expanded",
-        action="store_true",
-        help="the whole Mass: scripture in words, propers set into the Ordinary",
-    )
-    shared.add_argument(
-        "--ordinary-variant",
-        action="append",
-        help=(
-            "select an Ordinary variant option by id; repeat for independent "
-            "groups (default: each group's source-declared display default)"
-        ),
-    )
-    shared.add_argument(
-        "--territory",
-        help="select a source-authored territorial calendar branch by id",
-    )
-    shared.add_argument(
-        "--mass",
-        help="select a Mass/formulary key where the rubrics require a choice",
-    )
-    shared.add_argument("--oration-mass", help="explicitly choose a held Ordinary Time Sunday as the weekday's prayer source")
-    shared.add_argument("--dedication-location", help=(
-        "state whether this celebration is in the church whose dedication is commemorated "
-        "(in-dedicated-church) or elsewhere (outside-dedicated-church)"
-    ))
-    shared.add_argument(
-        "--form",
-        help="select a source-authored form id within the enacted Mass",
-    )
-    shared.add_argument("--proper-choice", action="append", help="select an exact proper-choice/edition/Mass/form/group=option; repeat for independent groups")
-    shared.add_argument(
-        "--no-rubrics",
-        dest="rubrics",
-        action="store_false",
-        default=True,
-        help="hide the priest's actions (they still seat the propers)",
-    )
-    shared.add_argument(
-        "--why",
-        action="store_true",
-        help="print the rule that placed each Mass, and what stayed unresolved",
-    )
-    shared.add_argument(
-        "--format", choices=("text", "yaml", "json"), default="text", help="output form"
-    )
-    shared.add_argument("--bible", help="indexed bible to resolve scripture refs against")
-    shared.add_argument(
-        "--lang",
-        help=(
-            "language projection to print, en or la (default renderer: en; "
-            "machine output keeps canonical-record mode)"
-        ),
-    )
-    shared.add_argument("--witness", help="show only this translation's source_id")
-    shared.add_argument("--source-local-1970", action="store_true", help=(
-        "explicitly read one offered historical 1970 actor sequence; requires postconciliar, expanded and an explicit language; no current 2008 correspondence claim"))
-    shared.add_argument(
-        "--json", action="store_true", help="emit one compact key-sorted JSON object (cli-v1)"
-    )
+    # `mass-today --date D show` printed today's Mass. `show` re-declared every
+    # option with an ordinary default, and a verb parser parses into a fresh
+    # namespace that is then copied over the one the top-level parser already
+    # filled, so those defaults overwrote every option given before the verb.
+    # The verb's copies now default to SUPPRESS, as calendar-days and
+    # calendar-rubrics declare theirs and as add_style_flags declares --plain,
+    # so an option means the same thing on either side of `show`.
+    #
+    # Given on both sides, a single-valued option must agree with itself. A
+    # different value is refused rather than resolved by position: whichever of
+    # `--date A show --date B` won, the other would be dropped without a word.
+    # A repeatable option keeps every occurrence in argv order across the
+    # boundary instead, as mass-propers keeps --mass, because each occurrence
+    # selects its own independent group and none contradicts another.
+    stated: dict[str, dict[str, tuple[str, object]]] = {"before": {}, "after": {}}
+    repeated: dict[str, list[str]] = {}
+
+    def shared_options(*, verb: bool) -> argparse.ArgumentParser:
+        side = "after" if verb else "before"
+
+        class Stated(argparse.Action):
+            def __call__(self, parser, namespace, values, option_string=None):
+                setattr(namespace, self.dest, values)
+                stated[side][self.dest] = (str(option_string), values)
+
+        class Repeated(argparse.Action):
+            def __call__(self, parser, namespace, values, option_string=None):
+                repeated.setdefault(self.dest, []).append(values)
+                setattr(namespace, self.dest, list(repeated[self.dest]))
+
+        def default(value: object) -> object:
+            return argparse.SUPPRESS if verb else value
+
+        shared = argparse.ArgumentParser(add_help=False)
+        shared.add_argument(
+            "--date", action=Stated, default=default(None),
+            help="the civil date to resolve (default: today)",
+        )
+        shared.add_argument(
+            "--calendar", action=Stated, default=default(None),
+            help="limit to one calendar, e.g. roman-1962",
+        )
+        shared.add_argument(
+            "--ordinary",
+            action="store_true",
+            default=default(False),
+            help="print the Ordinary after the propers, unseated",
+        )
+        shared.add_argument(
+            "--expanded",
+            action="store_true",
+            default=default(False),
+            help="the whole Mass: scripture in words, propers set into the Ordinary",
+        )
+        shared.add_argument(
+            "--ordinary-variant",
+            action=Repeated,
+            default=default(None),
+            help=(
+                "select an Ordinary variant option by id; repeat for independent "
+                "groups (default: each group's source-declared display default)"
+            ),
+        )
+        shared.add_argument(
+            "--territory", action=Stated, default=default(None),
+            help="select a source-authored territorial calendar branch by id",
+        )
+        shared.add_argument(
+            "--mass", action=Stated, default=default(None),
+            help="select a Mass/formulary key where the rubrics require a choice",
+        )
+        shared.add_argument(
+            "--oration-mass", action=Stated, default=default(None),
+            help="explicitly choose a held Ordinary Time Sunday as the weekday's prayer source",
+        )
+        shared.add_argument("--dedication-location", action=Stated, default=default(None), help=(
+            "state whether this celebration is in the church whose dedication is commemorated "
+            "(in-dedicated-church) or elsewhere (outside-dedicated-church)"
+        ))
+        shared.add_argument(
+            "--form", action=Stated, default=default(None),
+            help="select a source-authored form id within the enacted Mass",
+        )
+        shared.add_argument(
+            "--proper-choice", action=Repeated, default=default(None),
+            help="select an exact proper-choice/edition/Mass/form/group=option; repeat for independent groups",
+        )
+        shared.add_argument(
+            "--no-rubrics",
+            dest="rubrics",
+            action="store_false",
+            default=default(True),
+            help="hide the priest's actions (they still seat the propers)",
+        )
+        shared.add_argument(
+            "--why",
+            action="store_true",
+            default=default(False),
+            help="print the rule that placed each Mass, and what stayed unresolved",
+        )
+        shared.add_argument(
+            "--format", action=Stated, choices=("text", "yaml", "json"),
+            default=default("text"), help="output form",
+        )
+        shared.add_argument(
+            "--bible", action=Stated, default=default(None),
+            help="indexed bible to resolve scripture refs against",
+        )
+        shared.add_argument(
+            "--lang",
+            action=Stated,
+            default=default(None),
+            help=(
+                "language projection to print, en or la (default renderer: en; "
+                "machine output keeps canonical-record mode)"
+            ),
+        )
+        shared.add_argument(
+            "--witness", action=Stated, default=default(None),
+            help="show only this translation's source_id",
+        )
+        shared.add_argument("--source-local-1970", action="store_true", default=default(False), help=(
+            "explicitly read one offered historical 1970 actor sequence; requires postconciliar, expanded and an explicit language; no current 2008 correspondence claim"))
+        shared.add_argument(
+            "--json", action="store_true", default=default(False),
+            help="emit one compact key-sorted JSON object (cli-v1)",
+        )
+        return shared
+
+    def show(arguments: argparse.Namespace) -> dict:
+        for dest, (flag, before) in stated["before"].items():
+            after = stated["after"].get(dest)
+            if after is not None and after[1] != before:
+                raise ValueError(
+                    f"{flag} is given before `show` as {before!r} and after it as "
+                    f"{after[1]!r}; give it on one side, or give the same value on both"
+                )
+        return run_show(arguments)
+
     parser = argparse.ArgumentParser(
         prog="mass-today",
         description="Print the Mass appointed for a date, with its propers and Ordinary.",
-        parents=[shared],
+        parents=[shared_options(verb=False)],
     )
     examples_live_on_the_verbs(parser, "mass-today")
     sub = parser.add_subparsers(dest="command")
     with_examples(
-        sub.add_parser("show", help="print the Mass appointed for a date", parents=[shared]),
+        sub.add_parser(
+            "show", help="print the Mass appointed for a date",
+            parents=[shared_options(verb=True)],
+        ),
         EXAMPLES["show"],
     )
 
     return run_verb_cli(
         parser=parser,
-        handlers={"show": run_show},
+        handlers={"show": show},
         renderer=render,
         prefix="mass-today",
         argv=argv,
