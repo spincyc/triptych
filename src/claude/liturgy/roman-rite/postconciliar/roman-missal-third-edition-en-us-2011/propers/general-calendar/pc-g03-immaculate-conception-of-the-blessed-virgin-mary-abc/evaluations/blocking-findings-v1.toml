@@ -1,0 +1,115 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"
+provider = "claude"
+run_id = "0b5aaace6f7454a3"
+workflow = "proper-study"
+workflow_version = 21
+stage = "research-review"
+iteration = 2
+disposition = "PASS"
+standing = 0
+accepted_count = 1
+advisory_count = 2
+observation_count = 4
+
+[[stages]]
+stage = "research-review"
+iteration = 2
+disposition = "PASS"
+run_id = "0b5aaace6f7454a3"
+workflow = "proper-study"
+workflow_version = 21
+standing = 0
+accepted_count = 1
+advisory_count = 2
+observation_count = 4
+
+[[accepted]]
+stage = "research-review"
+id = "RES-016"
+severity = "accepted"
+location = "research/interpretations.md, Reading 1 'What changes' bullet (line 59): 'It is crushing, not watching: the enmity ends in victory, not in mutual vigilance.'"
+problem = "Jerome's correction (QHG on Gn 3:15, passage 14: 'Ipse conteret caput tuum, et tu conteres eius calcaneum') makes both acts crushing, the serpent's as well. The victory comes from his Rom 16:20 application, not from the verb. Read on its own, 'not in mutual vigilance' could suggest that the corrected verb removes the mutuality, which Jerome's text keeps."
+required_result = "If the bullet is touched for another reason, say that Jerome's corrected text has conteret and conteres in both clauses and that the victory is his Rom 16:20 application."
+accepted_because = "Unchanged since iteration 1. Line 49 quotes both clauses of the correction, and the next sentence of the same bullet ties the victory to Rom 16:20 and to the Lord. A reader is not misled about what Jerome says. Rewording settled text would trade one true sentence for another."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-017"
+severity = "advisory"
+location = "research/source-bindings.toml, Sermo 140 binding (binding 79, context at line 705, 'Construction: ...'); research/scope.md section 1, iteration-2 Chrysologus bullet (line 23)."
+problem = "The argument for adopting 'when she was being formed' for 'cum fieret' rests on 'reddat' read as 'give back' and on 'suam sponsam recipit, non praeripit alienam', and it concludes that the pledge 'cannot be the Incarnation'. It leaves out the paragraph's strongest internal support. In the same sentence the angel flies 'ad sponsam ... ut a Dei sponsa ...': Mary is already God's bride before Gabriel arrives. It also does not confront the counter-evidence two lines earlier in col. 576. 'Ad virginem Deus aligerum portitorem mittit: nam dat arrham, dotem suscipit, qui fert gratiam ... qui mox virginei consensus resolvit sponsionem' (OCR lines 44645-44648; image col. 576 lines 3-6) has the angel giving the betrothal earnest at the Annunciation. 'Reddere' also means 'render what is due', and a preacher's narrative tenses do not strictly exclude the Incarnation reading. The adopted reading remains the better one, and the alternative is recorded, so no claim is false. But 'cannot be' is stronger than the evidence, and a study author who follows the binding will not know that Chrysologus also places a betrothal act (the arrha) at the Annunciation."
+required_result = "In the binding's construction note and in scope.md section 1, cite 'a Dei sponsa' as the reason for the adopted reading. Record that the preceding sentence has the angel give the arrha and receive the dowry at the Annunciation, and say how the adopted reading accommodates it: a pledge made at her formation, with the earnest of the marriage brought by the angel. Change 'cannot be the Incarnation' to 'is unlikely to be the Incarnation', or justify the absolute form."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-018"
+severity = "advisory"
+location = "research/interpretations.md line 125, Reading 2 consequential difficulty, Chrysologus bullet: 'Of the witnesses read, he alone speaks of her beginning.'"
+problem = "The sentence is false as written. Two bullets earlier, in the same 'What each witness infers' list, Bernard (Letter 174: sanctified in the womb after a conception attended by concupiscence) and Aquinas (III q. 27 aa. 1-2: sanctification after animation) both speak of Mary's beginning. Their account of it is the objection the reading answers. The ground rule at line 15 ('One Father read here does speak of Mary's beginning') and line 36 ('the dossier's nearest patristic statement about her beginning') state the correct bound, which is that he is the only Father who does. A study that carried line 125 over unchanged would misstate the dossier."
+required_result = "Restrict the sentence to the Fathers, for example: 'Of the Fathers read, he alone speaks of her beginning before the Annunciation; Bernard and Aquinas, Doctors, speak of it to deny her preservation.'"
+
+[[observations]]
+stage = "research-review"
+location = "research/interpretations.md lines 15, 32, 35-38, 87, 125, 137, 150, 164; research/scope.md lines 23-25, 49-50, 66, 122, 130-131; source-bindings.toml bindings 79 (line 705) and 85 (line 759); source-dispositions.toml rows chrysologus-sermo-140 and chrysologus-sermo-140-leaf-n289"
+note = "RES-013 is repaired. I fetched leaf n289 again: 1,282,903 bytes, SHA-256 4d7b75820e2b..., identical to ia-leaf-n289-4d7b7582. Col. 576 lines 6-11 read on the image: 'consensus resolvit sponsionem. Pervolat ad spon-/sam ... humanæ de-/sponsationis ... neque au-/ferat a Joseph virginem, sed reddat Christo, cui est in/utero f pignorata cum fieret. Christus ergo suam/sponsam recipit, non præripit alienam'. This agrees with OCR lines 44648-44653 and with the bindings' transcription. Note f on the image, italic as quoted: 'Ex hoc loco eruit Mita ... statim ac cæpit fieri, ne ullo tempore diabolo pignorata diceretur'. Note e above it is signed MITA, so f, which is unsigned and in the third person, is correctly called the edition's report of his inference. Mita appears beside Castillo as an earlier editor in Pauli's preface (OCR line 628; running head 'SEB. PAULI' at line 492). The Father's claim, Mita's inference and the editor's synthesis are kept apart, and no record credits Chrysologus with preservation from sin."
+
+[[observations]]
+stage = "research-review"
+location = "research/interpretations.md line 131; research/scope.md section 9 (line 108)"
+note = "RES-014 and RES-015 are cleared. Line 131 now separates Bede's cleansing of the mind 'quantum humana fragilitas patitur' (PL 94 OCR lines 762-767) from the Bernard/Aquinas model. I checked 'Omnes quippe homines in iniquitate concipimur ... Solus vero Redemptor noster ... sine iniquitate conceptus est' at OCR lines 793-799. The comparison table at line 238 still sets 'Bede's cleansing at the Annunciation beside' the two Doctors, which agrees with line 123's 'nearer to Bernard and Aquinas than to the definition' and does not merge him into their model. Scope section 9's account of Origen's censures matches author-standing-v1.toml line 871 and the following rows: the 400 condemnation names his books, and the 543 anathemas name propositions from De principiis."
+
+[[observations]]
+stage = "research-review"
+location = "research/interpretations.md Reading 2 controlling claim (line 102) and consequential difficulty (lines 123-137)"
+note = "Consequential-difficulty test against cited witnesses. (a) Chrysologus Sermo 140, PL 52 col. 576, image and OCR: pass. He states a belonging from her formation, and the research does not stretch it to preservation. (b) Bede Hom. I.1, PL 94 OCR lines 762-799 (cleansing at 765-767; conception at 793-799): pass for lines 123 and 131. (c) Chrysologus Sermo 143, OCR lines 45246-45247, 'Mariae vero simul se totam dedit gratiae plenitudo': pass for 'the fullness of grace came whole'. Sermo 140's own clause is future, 'in te tota gratiae pariter veniet plenitudo', which agrees with the research's placing of that grace at the Annunciation (line 164)."
+
+[[observations]]
+stage = "research-review"
+location = "packet REVIEW_INPUTS; research/source-bindings.toml; research/source-dispositions.toml; research/chronology-*.{toml,tex}; src/sources/chronology/orientation.yaml (Is 61:10)"
+note = "Mechanical checks. Every sealed file, chronology-computation and source-admission hash matches the working tree. The leaf n289 artifact record and the PL 52 OCR record are in the seal. `_proper_study.py source-dispositions --mode source` passed. `tools/source-library validate` passed (bindings=10816; external witnesses metadata-only). There are 85 bindings and 85 disposition rows, every binding has a row, and the source_ids match. `proper-chronology record --check` and `annotations --presentation orientation-v4 --check` report the leaf current, and the table-tex projection regenerated to scratch is byte-identical to chronology-table.tex. The Is 61:10 orientation diff changes only the label and basis, and the new basis agrees with the Douay verse."
