@@ -1398,3 +1398,48 @@ changed.
   `house-voice`, `section-references` and `provenance-matches-run`;
   `check-generation-metadata`; `check-proper-components` for the homily
   edition: pass. No print proof was built.
+
+## Build-artifacts, revision run `de812c4c88951050`, iteration 0 (9 December 2026)
+
+Validated by `claude-opus-5-5` in a fresh Claude Code harness subagent
+(dispatched reasoning effort high), in source mode, after the reviews of this
+run accepted the revised research, study, concise study and homily. No prior,
+carried or advisory finding was forwarded. No prose, evidence record, manifest,
+entrypoint or generation record was changed; only this section was added.
+
+- **Schema and owning gates.** `document-schema check --phase content
+  --run-gates`: one document, three outputs (the bare study, `-synthesis` and
+  `-homily`), no errors. The generation-metadata, proper-components and
+  content-preflight gates pass.
+- **Source outputs.** The artifact-gates source-output check (artifacts phase,
+  source mode, date 2026-12-20, every presentation, format, authority and
+  orientation-v4 contract) passes. So do the research phase with source
+  dispositions required, and the content phase of each edition (research,
+  synthesis, homily) in source mode with every contract and source
+  dispositions required. `tools/tpt document-types refresh --check` reports
+  the leaf current. No section file contains `\ref` or `\pageref`.
+- **Review closure.** The research (contract proper-study-v5), study, synthesis
+  and homily seals, computed again in source mode, equal those of the accepted
+  reviews of this run (research-review 0, study-review 0, synthesis-review 0,
+  homily-review 0). None of them covers this file.
+- **Source identities** (`document-schema identities`, SHA-256):
+  - content `757221cf31da4a66d7f30afb0ab25d21848bcf08c308b8733e22db990141f60b`
+    (34 inputs)
+  - evidence `fd80e2565d3513d3e460187bd456bf40b3c4576b51b15d630e9133d331c32670`
+    (1,961 inputs)
+  - render `b4e37c50891a9702f28fa0afb2005ccb48655fd13302ee568df74e45e15c9f39`
+  - study output `e49efbfe6ca4a9a3c5735d5c742271311e852f43752568f7c5eaa456e5aace29`
+  - synthesis output `4b83a39a1cd5a618c2aeddff7b2d22f34939852d6984dc295b800a4c73ea2e5e`
+  - homily output `3c71d02ce4d169f4bfcfe07d4d8d7323a4bbf432d1136f1be9df671476595d9b`
+- **Repository source checks** (provider claude). `check-metadata`,
+  `check-web-editions` and `check-proper-components` pass. In
+  `check-sources` (run with `make -k`) three targets fail, none of them on a
+  file this run changed. `check-publication-inventories`: the Claude
+  publication inventory still holds the hashes of this leaf and its shared
+  formulary owner as published before this revision; installation refreshes
+  them. `check-commentary-corpus` reports the mass-commentary corpus stale, and
+  `check-catena-accounting` reports seven Alphonsus Liguori passages (*The
+  Incarnation, Birth and Infancy of Jesus Christ*) with neither a fragment edge
+  nor an applicability disposition. This run changed no shared source record,
+  so both need an owner outside it.
+- **Print.** No export was requested. No PDF was built or inspected.
