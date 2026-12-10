@@ -182,9 +182,15 @@ state = "in_progress"
 
   [[deliverables.requirements]]
   id = "stale-inventories"
-  criterion = "The GPT and Gemini publication inventories and the source-family-migration catalog snapshot are refreshed by their own tools, changing no publication, and make check-sources passes."
+  criterion = "The Claude and GPT publication inventories are refreshed by their own tool, changing only file hashes, snapshots and the audit date; no classification and no publication changes. The source-family-migration ledger accepts the canonical catalog under its bootstrap rule (families = [], all 179 review units pending before and after). The Gemini inventory is left for its provider. Its refresh would add 14 altar-server guide publications, added on 2026-12-06 and unclassified on main too, whose source categories are a review of Gemini's own publications in Gemini's classification review. make check-sources then fails only in that inventory."
   status = "open"
-  evidence = ["src/sources/inventories"]
+  evidence = ["src/sources/inventories/claude-publications-v1.toml", "src/sources/inventories/publications-v1.toml", "src/sources/inventories/source-family-migration-v1.toml"]
+
+  [[deliverables.requirements]]
+  id = "christmas-records-source-checks"
+  criterion = "The source checks that the earlier failure had hidden pass for the Christmas handbooks' new records. The containment inventory enters the Universal Norms work, whose 1969 edition is the Calendarium Romanum volume holding the calendar and the Commentarius, and Howell's Lives of S. Francis, holding Celano's two Lives, on the evidence of their segments. The held-passage review gives three Beleth chapters and Summa III q. 36 a. 3 the disposition incidental-citation. commentary-work-index containment and make check-catena-accounting pass."
+  status = "open"
+  evidence = ["src/sources/inventories/source-containment-v1.toml", "src/sources/commentary/held-passage-review.yaml"]
 
   [[deliverables.requirements]]
   id = "install"

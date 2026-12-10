@@ -1,5 +1,5 @@
 schema: triptych-catena-held-passage-review/v1
-reviewed_on: '2026-11-30'
+reviewed_on: '2026-12-09'
 scope: 'Bounded record-level review of every pre-change unmapped passage with explicit text: 114 verified
   records and 202 inspected records, plus ten Luther passages removed from the active mapping. The controlling
   metadata, text, context and notes determine these dispositions. This is not new image collation, work-wide
@@ -16,7 +16,9 @@ scope: 'Bounded record-level review of every pre-change unmapped passage with ex
   (NPNF volumes, Patrologia Latina 54, Bute''s Breviary) whose constituent author is eligible, which the
   gate reads under the container''s scope and so does not require. A 2026-11-19 record-level review of
   the second Advent-primer intake adds two Augustine Christmas sermons and two Gregory Homily I sections that
-  take no fragment edge, and the Homily XX heading with its apparatus footnotes.'
+  take no fragment edge, and the Homily XX heading with its apparatus footnotes. A 2026-12-09
+  record-level review of the Christmas-handbook intake adds three chapters of Beleth''s Summa and the answer
+  of Summa Theologiae III q. 36 a. 3, which cite Scripture without expounding it.'
 reviews:
 - passage_id: passage.rabanus-maurus.commentaria-in-exodum.1532-cologne-prael.3-preface
   passage_sha256: bec8514bad137f0a65a427a65109d79f143cb5f502451964434d75dc13593578
@@ -42419,3 +42421,19 @@ reviews:
     by Jerome (PL 26:219a–219c) explaining to Paula and Eustochium why he translates Origen's thirty-nine Greek homilies
     on Luke in place of inferior Latin commentaries, contrasting them with Hilary and Victorinus on Matthew; contains no
     exposition of Scripture. https://sophiascriptura.com/p/origen-homiliae-lucam/0
+- passage_id: passage.john-beleth.summa-de-ecclesiasticis-officiis.latin-migne-pl-202.christmas-handbook-1962-hist-lxix-three-masses
+  passage_sha256: b3557c8913c6eb13d44c01ca006a79f20a4e7678ecb1fd18bcea955c40b9f04d
+  disposition: incidental-citation
+  basis: The checked text and its context were read in the passage record. It explains the order and meaning of the three Christmas Masses and names the opening of the third, Puer natus est nobis (Isa. 9), and its Gospel, In principio erat Verbum (John 1), to assign each to the temporal or the eternal generation. The verses are cited as the Mass's texts, not expounded. PL 202 col. 76.
+- passage_id: passage.john-beleth.summa-de-ecclesiasticis-officiis.latin-migne-pl-202.christmas-handbook-1962-hist-lxx-stephen-john-comites
+  passage_sha256: fe2c58434a5e989a57c0298838974fd090d4da5c90fbc2aa9dc71234b8921e93
+  disposition: incidental-citation
+  basis: The checked text and its context were read in the passage record. It explains why the feasts of Stephen and John follow the Nativity. It quotes Luke 7 (Inter natos mulierum non surrexit major) to say why John the Evangelist's feast gave way to the Baptist's day, and alludes to the Bridegroom rubicundus et candidus; neither verse is expounded. PL 202 cols. 77-78.
+- passage_id: passage.john-beleth.summa-de-ecclesiasticis-officiis.latin-migne-pl-202.christmas-handbook-1962-hist-lxxi-circumcision-two-masses
+  passage_sha256: a13200b669082cbe1c6fe5e90617b6ab7131c47262ec0de0cb3ac910434379fa
+  disposition: incidental-citation
+  basis: The checked text and its context were read in the passage record. It explains why two Masses are said on 1 January and names the day's Gospel, Postquam impleti sunt dies octo (Luke 2), without expounding it. PL 202 col. 78.
+- passage_id: passage.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006.christmas-handbooks-iii-36-3-corpus
+  passage_sha256: 0d13fb5788a8d76019e0a6527e9a208caf576a5246082b76e268495e6f74ba4f
+  disposition: incidental-citation
+  basis: The checked text and its context were read in the passage record. The answer of Summa III q. 36 a. 3 argues that Christ's birth was made known to men of every condition. It cites Col. 3:11 (with the translators' note that the words are from Gal. 3:28) as a proof text and names the shepherds, the Magi, Simeon and Anna from the Gospel narratives, but expounds no verse.
