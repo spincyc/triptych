@@ -8,7 +8,7 @@ state = "in_progress"
 
   [[deliverables.requirements]]
   id = "rebase-onto-main"
-  criterion = "feature/triptych/seasonal is rebased onto origin/main (961c6352cd) at the maintainer's explicit request, with no merge commit; commits that only regenerated records are dropped and the records regenerated once on the rebased tree; the ledger, register and held-passage review keep both sides; the Claude, GPT and source-family inventories are regenerated, not hand-merged."
+  criterion = "feature/triptych/seasonal is rebased onto origin/main (961c6352cd, then onto 033b44059d after Catena Waves 7-8 landed, then onto f8778424d8 after the compact calendar hubs landed) at the maintainer's explicit request, with no merge commit; commits that only regenerated records are dropped and the records regenerated once on the rebased tree; the ledger, register and held-passage review keep both sides; the Claude, GPT and source-family inventories are regenerated, not hand-merged."
   status = "pass"
   evidence = ["PROJECT-WORK.md"]
 
@@ -32,9 +32,9 @@ state = "in_progress"
 
   [[deliverables.requirements]]
   id = "source-checks"
-  criterion = "make -k check-sources passes on the rebased tree; the catena accounting and commentary corpus failures exposed by main's author-standing row for Alphonsus are fixed by reviewed dispositions and a rebuilt corpus and register."
+  criterion = "make -k check-sources passes on the rebased tree; the catena accounting and commentary corpus failures exposed by main's author-standing row for Alphonsus are fixed by reviewed dispositions and a regenerated register, and the source-family ledger is re-pinned after Catena Waves 7-8; on the second base every other member passes and source-family-migration check passes."
   status = "pass"
-  evidence = ["src/sources/commentary/held-passage-review.yaml", "src/sources/commentary/mass-commentary-corpus.yaml", "docs/catena-collection.md"]
+  evidence = ["src/sources/commentary/held-passage-review.yaml", "docs/catena-collection.md", "src/sources/inventories/source-family-migration-v1.toml"]
 
   [[deliverables.requirements]]
   id = "mass-today-note-indent"
@@ -56,7 +56,7 @@ state = "in_progress"
 
   [[deliverables.requirements]]
   id = "records-regenerated"
-  criterion = "On the rebased tree: tools/browser-products record succeeds and check passes; release-bindings refresh is scoped with --only to this work's paths and status reports 0 stale; tools/corpus-index refresh --readers runs and make check-corpus-index passes."
+  criterion = "On the rebased tree: tools/browser-products record succeeds and check passes; release-bindings refresh is scoped with --only to this work's paths and status reports 0 stale; tools/corpus-index refresh --readers runs after the bindings, whose release record it hashes, and make check-corpus-index passes."
   status = "pass"
   evidence = ["release/browser-products.json", "release/public-alpha.json", "src/index/corpus/index.json"]
 

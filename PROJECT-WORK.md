@@ -25,32 +25,47 @@ fell away because `main` already carries the identical line. Conflicts were
 in the ledger and this register (both sides kept), the held-passage review
 (both sides' rows kept), and the Claude, GPT and family-ledger inventories,
 which were regenerated on the rebased tree rather than merged by hand.
+While the deploy gates ran, `main` gained Catena Waves 7-8 (seven commits
+to `033b44059d`), so the branch was rebased a second time, onto
+`033b44059d`. That pass conflicted only in the held-passage review (both
+sides' rows kept; 8,080 rows, no passage twice) and the generated catena
+records: the commentary corpus, rebuilt, came out identical to `main`'s,
+and the collection register was regenerated. The three record commits of
+the first pass were dropped again and the records regenerated on the new
+base. While the gates ran on that tree, `main` gained compact `.ics`
+calendar hubs (two commits to `f8778424d8`), so the branch was rebased a
+third time, onto `f8778424d8`, with no conflicts. Those commits change the
+calendar hubs' page builder, its assets, the release record and the corpus
+index; the release-binding and corpus-index commits were dropped and
+regenerated again, while the browser products and the family ledger, which
+read none of those files, were kept and check clean on the new base.
 
 Fixed:
-- Gemini's publication inventory (`a69742a905`): the 14 altar-server guides
+- Gemini's publication inventory (`cb983fbedd`): the 14 altar-server guides
   added on 2026-12-06 are inventoried and classified from an audit of each
   series' research records (1962: historical-primary, liturgical,
   magisterial, secondary; postconciliar: those and institutional-current).
   All three provider inventories check valid.
-- `tests/tools/calendar-days.test` (`b5387a365f`): four stale expectation
+- `tests/tools/calendar-days.test` (`a2e4a445d9`): four stale expectation
   blocks follow later, deliberate changes on `main` (the restored pre-1955
   January and Rogation Masses, the 1962 reading of RG 18 for the
   twenty-three-Sunday year, and the coverage counts); the test passes.
-- The web reader on the transferred-Baptism Monday (`987388b798`): year
+- The web reader on the transferred-Baptism Monday (`ab96b6c173`): year
   files carry `seasons_otherwise`, and the reader model, the Day page, the
   reader adapters and `mass-today` give each territorial branch its own
   season and week. A node regression holds 9 January 2023.
-- Catena accounting and the commentary corpus (`3aca2d531b`): `main`'s
-  author-standing row for Alphonsus made seven older Advent-primer passages
-  eligible; each is dispositioned, and the corpus and the collection
-  register are rebuilt.
-- `mass-today` notes (`a70e9dc84a`): `main`'s `c4da57836c` joins a witness's
+- Catena accounting (`093785c541`): `main`'s author-standing row for
+  Alphonsus made seven older Advent-primer passages eligible; each is
+  dispositioned and the collection register regenerated (five more
+  eligible chapter leads). Over Catena Waves 7-8 the rebuilt commentary
+  corpus is identical to `main`'s.
+- `mass-today` notes (`6373f43bad`): `main`'s `c4da57836c` joins a witness's
   caution and the row's collation note into one two-paragraph note, and
   `mass-today` printed its second paragraph at column 0, outside the
   prayer. Each paragraph is now printed whole under the prayer's indent,
   so the words still match what `mass-propers` prints.
-- Usage transcripts: `calendar-rubrics` (`00ecf0bd3b`) and `mass-today`
-  (`a70e9dc84a`) are recaptured from real runs and replay with no divergence.
+- Usage transcripts: `calendar-rubrics` (`8af1998c78`) and `mass-today`
+  (`6373f43bad`) are recaptured from real runs and replay with no divergence.
   The notes `mass-today` now prints after a Lasance prayer are the
   translation row's own caution and source qualification, which `main`
   added; they are intended.
@@ -62,7 +77,7 @@ products: `test_calendar_days_season_otherwise`, `..._nativity_vigil`,
 `test_dedication_context` pass, as do `tests/tools/calendar-days.test`, the
 `mass-today` option-order and caution tests, and
 `test_liturgy_reader_state`'s territory-branch test. One stale expectation
-inherited from `main` is fixed (`598dd5f139`): `5b40cd1db0` added three
+inherited from `main` is fixed (`eac27a4e4a`): `5b40cd1db0` added three
 reader-adapter entrances that the sparse-alternatives API contract did not
 list. Six failures are inherited from `main` and left for their owners,
 each compared against `main`'s code on the same data:
@@ -81,20 +96,36 @@ each compared against `main`'s code on the same data:
   where 24 are pinned, for example); `main`'s reader scripts fail
   identically.
 
-Installation on the rebased tree: browser products recorded (`94863ad608`;
-`check` ok), release bindings refreshed with `--only` for this work's 618
-paths (`2c856aeefb`; status then reports 0 stale), and the corpus index
-refreshed (`f4e85787e8`; `make check-corpus-index` passes at 91.8 MB of
-metadata).
+Installation on the tree rebased onto `f8778424d8`: browser products
+recorded (`6463f9da63`; on the second base two cold builds agree, 13 products,
+205,360 files, and `check` is ok again on the third); the source-family
+ledger re-pinned (`c135c3b4f3`), the one `make -k check-sources` member
+Catena Waves 7-8 left stale (every other member passed); release bindings
+refreshed with `--only` for this work's 617 paths (`fcfaae5a83`; status then
+reports 0 stale); and the corpus index refreshed after them (`70b71ed7f5`;
+105.1 MB of metadata against the 128 MiB budget), because it hashes the
+release record the bindings rewrite. On the second base the `mass-today`,
+`calendar-rubrics` and `calendar-days` usage examples replay with no
+divergence on the new products, and the reader-fix, nativity-vigil,
+sparse-alternatives and caution tests and `tests/tools/calendar-days.test`
+pass again. The first pass's reader-suite comparison above was run on the
+first base; the later bases change only the catena and its records and the
+calendar hubs' layout.
 
-Deploy gates, run locally on `598dd5f139` (the register commit after it
-changes no site input): `make public-site` (the deployment source gates, then the site
-build, in 28 minutes) and `tools/public-alpha verify --deployment-target
-github-pages` (19 minutes) both pass. The built site carries both volumes,
-web and print, linked from their library pages. Outgoing range to
-`origin/main`: a fast-forward with no merge commits, no binaries, and no
-credentials or local paths. Publication is recorded here when the Pages
-run it starts has been verified.
+Deploy gates, run locally on `70b71ed7f5`, the pushed tree but for this
+register and the ledger, which no gate reads: `make public-site`, whose
+first prerequisite is `make check-deployment-sources`, passed (24.5
+minutes); `public-alpha verify --deployment-target github-pages` verified
+the site (20.5 minutes); and `release-bindings status` reports 0 stale. On
+the second base the first gated run caught a stale corpus index, refreshed
+before the bindings rewrote the release record it hashes; refreshed after
+them, the gates passed there too, and on the third base the index was
+refreshed after the bindings from the start. The built site serves both
+Christmas volumes, web and print, linked from the Traditional Latin Mass
+and Novus Ordo library pages. The outgoing range is a fast-forward of
+`main`: 28 commits, no merges, no binary files, and no credentials,
+personal data or machine paths. Publication is recorded here when the
+Pages run it starts has been verified.
 
 ## The Story of Salvation cold review, full remediation, and yearly embedded `.ics` calendars, 2026-12-09
 
@@ -281,7 +312,7 @@ below took `main`'s 128 MiB line (`a059f366cd`) and refreshed the index, and
 section above) regenerated it again.
 
 Delivered:
-- `src/claude/liturgy/roman-rite/1962/seasons/christmas` (`181e51bd24`),
+- `src/claude/liturgy/roman-rite/1962/seasons/christmas` (`a612140874`),
   *Christmas: A Primer for the Twelve Days of the Lord's Birth*.
   - It covers the time of the Nativity, the first part of 1960 Christmastide
     (RG 72 a), from First Vespers of the Nativity to None on 5 January. The
@@ -290,7 +321,7 @@ Delivered:
   - Source audit of 638 rows; 229 bindings.
   - Daily readings from St Alphonsus's twelve Octave meditations.
 - `src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas`
-  (`12c7df6a44`), *Christmas Time: A Primer for the Season from the Lord's
+  (`65ebd48c1f`), *Christmas Time: A Primer for the Season from the Lord's
   Birth to His Baptism*, on the United States calendar.
   - Body 21,209 words; 57-page PDF.
   - Source audit of 525 rows; 253 bindings.
@@ -299,7 +330,7 @@ Delivered:
     a description, or in an older public-domain translation where the Latin
     is the same. The *Directory on Popular Piety*, the *Book of Blessings*
     and the papal texts are paraphrased and cited.
-- Witness registration (`e55c98d6be`): 669 new source records, chiefly
+- Witness registration (`24ef5f3e5e`): 669 new source records, chiefly
   printed public-domain editions verified on page images. One later record
   each: the 2026 USCCB calendar's note 4 (Hawaii), and Lasance 1945's St
   Stephen Collect.
@@ -311,7 +342,7 @@ Delivered:
   - catalog rows and the 1962 Christmas cue, with tests;
   - alpha release records;
   - the Claude publication inventory and classification review
-    (`9eda10fb8c`);
+    (`ddede33ac7`);
   - browser products recorded;
   - release bindings refreshed for these paths only (0 stale).
 
@@ -355,12 +386,12 @@ line unchanged rather than merging all of `main`.
 Fixed:
 - Corpus index: main's 128 MiB budget (`a059f366cd`, already on `main`, so
   this branch's copy of the line dropped out in the rebase), then a refresh.
-- 1962 Advent history (`7318e8dc1f`): it names the Gelasian and Gregorian
+- 1962 Advent history (`42e631ad64`): it names the Gelasian and Gregorian
   sacramentaries its count of the Advent Masses relies on.
-- Holy Family note and RG 30 a (`001766ac5a`): the propers note describes
+- Holy Family note and RG 30 a (`3cf6b1749c`): the propers note describes
   the psalm numbering correctly, and the 2028 Sunday-vigil fixture cites RG
   30 a.
-- Holy See texts of 1931–1975 (`c1083ca871`). Both Christmas volumes quoted
+- Holy See texts of 1931–1975 (`b504a5a9a3`). Both Christmas volumes quoted
   them without the notice the publication policy requires beside any text
   published on the twenty-year holding. The postconciliar volume now
   paraphrases and cites *Universal Norms* n. 33 and the 1969 commentary. The
@@ -368,20 +399,20 @@ Fixed:
   exhortation of *Sacram Communionem*. A sweep of both volumes' quotation
   rows leaves only titles, incipits, a feast name and a station. The page
   check of the 1969 scan is recorded in the postconciliar research scope.
-- St Stephen Collect (`c1083ca871`): the postconciliar row cites the
+- St Stephen Collect (`b504a5a9a3`): the postconciliar row cites the
   library's verified page-image passage of the Hadrianum (Wilson p. 13),
   re-read on 2026-12-09, not the text layer.
-- NPNF XIV 1900 edition note (`1b9d0ccb2c`): it no longer says that no
+- NPNF XIV 1900 edition note (`5290b57148`): it no longer says that no
   artifact is registered. The one fingerprinted consumer was reviewed and
   re-pinned.
-- `calendar-days` and `mass-today` (`1f2cd902e8`):
+- `calendar-days` and `mass-today` (`9b7b1e9a28`):
   - In 1962, 24 December takes no ferial formulary (RG 30 a), and the
     guidance states the rule.
   - On the 29 Mondays in 2020–2120 kept as the Baptism where the Epiphany
     is transferred, `day` states that option's season beside the 6 January
     reading.
   - `mass-today` honours options given before `show`.
-- Inventories and source checks (`ddba71ca37`):
+- Inventories and source checks (`408926fae3`):
   - The Claude and GPT inventories and the family ledger are refreshed.
   - Two checks the inventory failure had hidden now pass: containment
     entries for the 1969 *Calendarium Romanum* volume and Howell's Celano,
