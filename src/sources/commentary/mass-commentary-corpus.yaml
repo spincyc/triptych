@@ -1,9 +1,9 @@
 schema: triptych-missal-commentary-corpus/v1
 status: ok
 lead_scope_counts:
-  eligible: 7310
+  eligible: 7315
   excluded: 18
-  unreviewed: 1732
+  unreviewed: 1727
 numbering: vulgate
 numbering_note: 'Psalm loci are vulgate numbering, not Hebrew, though the book names are modern:
   Psalms 24 is Ad te levavi. Every other book stands as its missal printed it, which is the
@@ -15,7 +15,7 @@ max_results_per_mass: 20
 mass_count: 1097
 covered_mass_count: 1096
 unresolved_passage_count: 353
-chapter_matched_passage_count: 3246
+chapter_matched_passage_count: 3245
 chapter_matched_passages:
 - 1 Chronicles 29:10; 29:11ab; 29:11d-29:12a; 29:12bcd
 - 1 Chronicles 29:10; 29:11abc; 29:11d-29:12a; 29:12bcd
@@ -3051,7 +3051,6 @@ chapter_matched_passages:
 - Psalms 97:1
 - Psalms 97:1-97:2
 - Psalms 97:1; 97:2
-- Psalms 97:1; 97:2-97:3ab; 97:3bc-97:4
 - Psalms 97:1; 97:2-97:3ab; 97:3c-97:4
 - Psalms 97:1; 97:2-97:3ab; 97:3c-97:4; 97:5-97:6
 - Psalms 97:1; 97:2-97:3ab; 97:3cd-97:4
@@ -24133,11 +24132,6 @@ passages:
   masses:
   - roman-1962::easter-4
   has_commentary: true
-- passage: Psalms 97:1; 97:2-97:3ab; 97:3bc-97:4
-  mass_count: 1
-  masses:
-  - postconciliar::immaculate-conception-blessed-virgin-mary
-  has_commentary: true
 - passage: Psalms 97:1; 97:2-97:3ab; 97:3c-97:4
   mass_count: 1
   masses:
@@ -24150,12 +24144,13 @@ passages:
   - postconciliar::saint-barnabas-apostle
   has_commentary: true
 - passage: Psalms 97:1; 97:2-97:3ab; 97:3cd-97:4
-  mass_count: 8
+  mass_count: 9
   masses:
   - postconciliar::christmas-january-2
   - postconciliar::easter-4-saturday
   - postconciliar::easter-6
   - postconciliar::easter-6-thursday
+  - postconciliar::immaculate-conception-blessed-virgin-mary
   - postconciliar::ot-11-monday
   - postconciliar::ot-28
   - postconciliar::ot-28-monday
@@ -26280,7 +26275,7 @@ masses:
     date: '1637'
     role: saintly
     confidence: 1.0
-    score: 7.9583
+    score: 7.951
     passages:
     - 1 Corinthians 1:3-1:9
     - 1 Thessalonians 3:12-4:2
@@ -26350,14 +26345,13 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 1.7882
+    score: 1.7352
     passages:
     - 1 Corinthians 1:3-1:9
     - 1 Thessalonians 3:12-4:2
     - Isaiah 2:1-2:5
     - Isaiah 63:16b-63:17; 63:19b; 64:2b-64:7
     - Jeremiah 33:14-33:16
-    - Luke 21:25-21:28; 21:34-21:36
     - Mark 13:33-13:37
     - Matthew 24:37-24:44
     - Psalms 121:1-121:2; 121:4-121:5; 121:6-121:7; 121:8-121:9
@@ -26410,7 +26404,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 1.394
+    score: 1.3874
     passages:
     - 1 Corinthians 1:3-1:9
     - 1 Thessalonians 3:12-4:2
@@ -27883,7 +27877,7 @@ masses:
     date: '1637'
     role: saintly
     confidence: 1.0
-    score: 9.9958
+    score: 9.9922
     passages:
     - 2 Peter 3:8-3:14
     - Baruch 4:36
@@ -28053,7 +28047,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 1.3248
+    score: 1.3215
     passages:
     - Baruch 5:1-5:9
     - Baruch 5:5
@@ -28111,12 +28105,23 @@ masses:
     - Luke 3:4
     - Luke 3:6
   - work_id: null
+    author: Theodoret of Cyrus
+    title: Commentarius in Ieremiam, Baruch et Lamentationes
+    date: '457'
+    role: church-father
+    confidence: 1.0
+    score: 0.8667
+    passages:
+    - Baruch 4:36
+    - Baruch 5:1-5:9
+    - Baruch 5:5
+  - work_id: null
     author: Walafrid Strabo
     title: Glossa ordinaria
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.9088
+    score: 0.8588
     passages:
     - 2 Peter 3:8-3:14
     - Baruch 4:36
@@ -28128,18 +28133,6 @@ masses:
     - Matthew 3:1-3:12
     - Psalms 125:1-125:2ab; 125:2cd-125:3; 125:4-125:5; 125:6
     - Psalms 71:2; 71:7-71:8; 71:12-71:13; 71:17
-    - Psalms 84:9ab-84:10; 84:11-84:12; 84:13-84:14
-  - work_id: null
-    author: Theodoret of Cyrus
-    title: Commentarius in Ieremiam, Baruch et Lamentationes
-    date: '457'
-    role: church-father
-    confidence: 1.0
-    score: 0.8667
-    passages:
-    - Baruch 4:36
-    - Baruch 5:1-5:9
-    - Baruch 5:5
   - work_id: work.jerome.commentarii-in-isaiam
     author: Jerome
     title: Commentariorum in Isaiam libri XVIII
@@ -28400,7 +28393,7 @@ masses:
     date: '1637'
     role: saintly
     confidence: 1.0
-    score: 2.7625
+    score: 2.7588
     passages:
     - Isaiah 35:1-35:10
     - Isaiah 35:4
@@ -28510,7 +28503,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.5663
+    score: 0.5163
     passages:
     - Isaiah 35:1-35:10
     - Isaiah 35:4
@@ -28518,7 +28511,6 @@ masses:
     - Jeremiah 31:10
     - Luke 5:17-5:26
     - Psalms 105:4-105:5
-    - Psalms 84:9ab-84:10; 84:11-84:12; 84:13-84:14
   - work_id: work.ambrose.expositio-evangelii-secundum-lucam
     author: Ambrose of Milan
     title: Expositio Evangelii secundum Lucam
@@ -29954,7 +29946,7 @@ masses:
     date: '1637'
     role: saintly
     confidence: 1.0
-    score: 3.0625
+    score: 3.0588
     passages:
     - Isaiah 35:4
     - Isaiah 38:3
@@ -30096,14 +30088,13 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.4712
+    score: 0.4212
     passages:
     - Isaiah 35:4
     - Isaiah 38:3
     - Jeremiah 31:10
     - Matthew 21:23-21:27
     - Psalms 105:4-105:5
-    - Psalms 84:8
   - work_id: null
     author: Eusebius of Caesarea
     title: Commentarius in Isaiam
@@ -30145,37 +30136,36 @@ masses:
     - Isaiah 35:4
     - Isaiah 38:3
   - work_id: null
+    author: Jerome
+    title: Commentarioli in Psalmos
+    date: '420'
+    role: church-father
+    confidence: 0.5
+    score: 0.2547
+    passages:
+    - Psalms 105:4-105:5
+    - Psalms 24:4-24:5ab; 24:6-24:7bc; 24:8-24:9
+    - Psalms 84:8
+  - work_id: null
     author: Athanasius of Alexandria
     title: Expositiones in Psalmos
     date: '373'
     role: church-father
     confidence: 0.3333
-    score: 0.2576
+    score: 0.25
     passages:
     - Psalms 105:4-105:5
     - Psalms 24:4-24:5ab; 24:6-24:7bc; 24:8-24:9
     - Psalms 84:8
   - work_id: null
     author: Jerome
-    title: Commentarioli in Psalmos
+    title: Commentary on Jeremiah
     date: '420'
-    role: church-father
-    confidence: 0.5
-    score: 0.2576
-    passages:
-    - Psalms 105:4-105:5
-    - Psalms 24:4-24:5ab; 24:6-24:7bc; 24:8-24:9
-    - Psalms 84:8
-  - work_id: null
-    author: Thomas Aquinas
-    title: Postilla super Psalmos
-    date: '1274'
     role: doctor
     confidence: 1.0
-    score: 0.2526
+    score: 0.25
     passages:
-    - Psalms 24:4-24:5ab; 24:6-24:7bc; 24:8-24:9
-    - Psalms 84:8
+    - Jeremiah 31:10
   passage_count: 7
 - calendar: postconciliar
   mass_key: advent-3-thursday
@@ -30621,7 +30611,7 @@ masses:
     date: '1637'
     role: saintly
     confidence: 1.0
-    score: 5.3125
+    score: 5.3088
     passages:
     - 1 Corinthians 4:5
     - Habakkuk 2:3
@@ -30743,7 +30733,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 0.6562
+    score: 0.653
     passages:
     - 1 Corinthians 4:5
     - Habakkuk 2:3
@@ -48868,7 +48858,7 @@ masses:
     date: '1637'
     role: ecclesiastical-writer
     confidence: 0.3333
-    score: 0.4
+    score: 0.3958
     passages:
     - John 21:20-21:25
     - Psalms 10:4; 10:5; 10:7
@@ -54309,7 +54299,7 @@ masses:
     - Isaiah 61:10
     - Luke 1:26-1:38
     - Luke 1:28
-    - Psalms 97:1; 97:2-97:3ab; 97:3bc-97:4
+    - Psalms 97:1; 97:2-97:3ab; 97:3cd-97:4
   - work_id: null
     author: Denis the Carthusian
     title: Enarrationes in universam Bibliam
@@ -54323,7 +54313,7 @@ masses:
     - Isaiah 61:10
     - Luke 1:26-1:38
     - Luke 1:28
-    - Psalms 97:1; 97:2-97:3ab; 97:3bc-97:4
+    - Psalms 97:1; 97:2-97:3ab; 97:3cd-97:4
   - work_id: null
     author: Albert the Great
     title: Postilla super Isaiam
@@ -54360,7 +54350,7 @@ masses:
     confidence: 1.0
     score: 1.0
     passages:
-    - Psalms 97:1; 97:2-97:3ab; 97:3bc-97:4
+    - Psalms 97:1; 97:2-97:3ab; 97:3cd-97:4
   - work_id: null
     author: Hugh of Saint-Cher
     title: Postillae in universa Biblia
@@ -54374,7 +54364,7 @@ masses:
     - Isaiah 61:10
     - Luke 1:26-1:38
     - Luke 1:28
-    - Psalms 97:1; 97:2-97:3ab; 97:3bc-97:4
+    - Psalms 97:1; 97:2-97:3ab; 97:3cd-97:4
   - work_id: work.bede.in-lucae-evangelium-expositio
     author: Bede the Venerable
     title: In Lucae evangelium expositio
@@ -54412,7 +54402,7 @@ masses:
     confidence: 1.0
     score: 0.5
     passages:
-    - Psalms 97:1; 97:2-97:3ab; 97:3bc-97:4
+    - Psalms 97:1; 97:2-97:3ab; 97:3cd-97:4
   - work_id: null
     author: Cyril of Alexandria
     title: Commentarius in Isaiam
@@ -54467,7 +54457,7 @@ masses:
     confidence: 1.0
     score: 0.25
     passages:
-    - Psalms 97:1; 97:2-97:3ab; 97:3bc-97:4
+    - Psalms 97:1; 97:2-97:3ab; 97:3cd-97:4
   - work_id: null
     author: Denis the Carthusian
     title: Enarrationes in omnes libros sacrae Scripturae
@@ -54477,7 +54467,7 @@ masses:
     score: 0.2361
     passages:
     - Isaiah 61:10
-    - Psalms 97:1; 97:2-97:3ab; 97:3bc-97:4
+    - Psalms 97:1; 97:2-97:3ab; 97:3cd-97:4
   passage_count: 6
 - calendar: postconciliar
   mass_key: immaculate-heart-blessed-virgin-mary
@@ -69676,7 +69666,7 @@ masses:
     date: '1637'
     role: saintly
     confidence: 1.0
-    score: 1.7292
+    score: 1.7255
     passages:
     - 2 Corinthians 3:15-4:1; 4:3-4:6
     - John 13:34
@@ -69821,7 +69811,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 0.2949
+    score: 0.2917
     passages:
     - 2 Corinthians 3:15-4:1; 4:3-4:6
     - Psalms 64:10abcd; 64:10e-64:11; 64:12-64:13
@@ -74191,7 +74181,7 @@ masses:
     date: '1637'
     role: ecclesiastical-writer
     confidence: 1.0
-    score: 2.2292
+    score: 2.2255
     passages:
     - Amos 9:11-9:15
     - Genesis 27:1-27:5; 27:15-27:29
@@ -74377,13 +74367,12 @@ masses:
     date: '849'
     role: ecclesiastical-writer
     confidence: 0.3333
-    score: 0.3236
+    score: 0.2736
     passages:
     - Amos 9:11-9:15
     - Genesis 27:1-27:5; 27:15-27:29
     - John 10:27
     - Matthew 9:14-9:17
-    - Psalms 84:9; 84:11-84:12; 84:13-84:14
   - work_id: null
     author: Cyril of Alexandria
     title: Commentarius in Ioannem
@@ -76626,7 +76615,7 @@ masses:
     date: '1637'
     role: saintly
     confidence: 1.0
-    score: 9.8125
+    score: 9.8088
     passages:
     - Amos 7:12-7:15
     - Colossians 1:15-1:20
@@ -76809,7 +76798,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 1.0484
+    score: 1.0451
     passages:
     - Colossians 1:15-1:20
     - John 6:56
@@ -76878,7 +76867,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.9083
+    score: 0.8583
     passages:
     - Amos 7:12-7:15
     - Deuteronomy 30:10-30:14
@@ -76891,7 +76880,6 @@ masses:
     - Psalms 16:15
     - Psalms 68:14; 68:17; 68:30-68:31; 68:33-68:34; 68:36ab; 68:37
     - Psalms 83:4-83:5
-    - Psalms 84:9ab-84:10; 84:11-84:12; 84:13-84:14
   - work_id: work.gregory-the-great.homiliae-in-evangelia
     author: Gregory the Great
     title: Homiliae in Evangelia
@@ -79367,7 +79355,7 @@ masses:
     date: '1637'
     role: saintly
     confidence: 1.0
-    score: 2.6339
+    score: 2.6303
     passages:
     - Exodus 14:21-15:1
     - Exodus 15:8-15:9; 15:10; 15:12; 15:17
@@ -79556,7 +79544,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 0.3088
+    score: 0.3056
     passages:
     - Exodus 14:21-15:1
     - Exodus 15:8-15:9; 15:10; 15:12; 15:17
@@ -82980,7 +82968,7 @@ masses:
     date: '1637'
     role: saintly
     confidence: 1.0
-    score: 9.4625
+    score: 9.4588
     passages:
     - 1 Kings 19:4-19:8
     - 1 Kings 19:9a; 19:11-19:13a
@@ -83164,33 +83152,6 @@ masses:
     - Psalms 73:23
     - Psalms 84:9ab-84:10; 84:11-84:12; 84:13-84:14
   - work_id: null
-    author: Walafrid Strabo
-    title: Glossa ordinaria
-    date: '849'
-    role: saintly
-    confidence: 0.3333
-    score: 1.4133
-    passages:
-    - 1 Kings 19:4-19:8
-    - 1 Kings 19:9a; 19:11-19:13a
-    - Ephesians 4:30-5:2
-    - John 6:41-6:51
-    - John 6:51
-    - Luke 12:32-12:48
-    - Luke 12:35-12:40
-    - Matthew 14:22-14:33
-    - Matthew 24:42a; 24:44
-    - Psalms 129:5
-    - Psalms 147:12
-    - Psalms 147:14
-    - Psalms 33:2-33:3; 33:4-33:5; 33:6-33:7; 33:8-33:9
-    - Psalms 73:19
-    - Psalms 73:20
-    - Psalms 73:22
-    - Psalms 73:23
-    - Psalms 84:9ab-84:10; 84:11-84:12; 84:13-84:14
-    - Romans 9:1-9:5
-  - work_id: null
     author: Theodoret of Cyrus
     title: Interpretatio in Psalmos
     date: '460'
@@ -83209,12 +83170,38 @@ masses:
     - Psalms 73:23
     - Psalms 84:9ab-84:10; 84:11-84:12; 84:13-84:14
   - work_id: null
+    author: Walafrid Strabo
+    title: Glossa ordinaria
+    date: '849'
+    role: saintly
+    confidence: 0.3333
+    score: 1.3633
+    passages:
+    - 1 Kings 19:4-19:8
+    - 1 Kings 19:9a; 19:11-19:13a
+    - Ephesians 4:30-5:2
+    - John 6:41-6:51
+    - John 6:51
+    - Luke 12:32-12:48
+    - Luke 12:35-12:40
+    - Matthew 14:22-14:33
+    - Matthew 24:42a; 24:44
+    - Psalms 129:5
+    - Psalms 147:12
+    - Psalms 147:14
+    - Psalms 33:2-33:3; 33:4-33:5; 33:6-33:7; 33:8-33:9
+    - Psalms 73:19
+    - Psalms 73:20
+    - Psalms 73:22
+    - Psalms 73:23
+    - Romans 9:1-9:5
+  - work_id: null
     author: Denis the Carthusian
     title: Enarrationes in omnes libros sacrae Scripturae
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 1.3063
+    score: 1.303
     passages:
     - Ephesians 4:30-5:2
     - Hebrews 11:1-11:2; 11:8-11:12
@@ -84890,7 +84877,7 @@ masses:
     date: '1637'
     role: saintly
     confidence: 0.1667
-    score: 1.5625
+    score: 1.5588
     passages:
     - 2 Corinthians 5:19
     - Mark 3:13-3:19
@@ -84911,7 +84898,7 @@ masses:
     date: '373'
     role: church-father
     confidence: 0.1667
-    score: 1.0909
+    score: 1.0833
     passages:
     - Psalms 56:2; 56:3-56:4; 56:6; 56:11
     - Psalms 84:8; 84:10; 84:11-84:12; 84:13-84:14
@@ -85019,16 +85006,6 @@ masses:
     passages:
     - Mark 3:13-3:19
   - work_id: null
-    author: Denis the Carthusian
-    title: Enarrationes in omnes libros sacrae Scripturae
-    date: '1471'
-    role: saintly
-    confidence: 0.1667
-    score: 0.2017
-    passages:
-    - Mark 3:13-3:19
-    - Psalms 84:8; 84:10; 84:11-84:12; 84:13-84:14
-  - work_id: null
     author: Hilary of Poitiers
     title: Tractatus super Psalmos
     date: '367'
@@ -85046,6 +85023,16 @@ masses:
     score: 0.2
     passages:
     - Mark 3:13-3:19
+  - work_id: null
+    author: Denis the Carthusian
+    title: Enarrationes in omnes libros sacrae Scripturae
+    date: '1471'
+    role: saintly
+    confidence: 0.1667
+    score: 0.1984
+    passages:
+    - Mark 3:13-3:19
+    - Psalms 84:8; 84:10; 84:11-84:12; 84:13-84:14
   - work_id: work.bede.in-marci-evangelium-expositio
     author: Bede the Venerable
     title: In Marci evangelium expositio
@@ -85070,7 +85057,7 @@ masses:
     date: '420'
     role: church-father
     confidence: 0.1667
-    score: 0.1465
+    score: 0.1435
     passages:
     - Psalms 56:2; 56:3-56:4; 56:6; 56:11
     - Psalms 84:8; 84:10; 84:11-84:12; 84:13-84:14
@@ -86907,7 +86894,7 @@ masses:
     date: '1637'
     role: saintly
     confidence: 0.1667
-    score: 1.0625
+    score: 1.0588
     passages:
     - Matthew 23:1-23:12
     - Matthew 23:9b; 23:10b
@@ -87320,7 +87307,7 @@ masses:
     date: '1637'
     role: saintly
     confidence: 0.1667
-    score: 1.5625
+    score: 1.5588
     passages:
     - 2 Corinthians 8:9
     - Deuteronomy 32:26-32:27ab; 32:27cd-32:28; 32:30; 32:35cd-32:36ab
@@ -87418,7 +87405,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.1667
-    score: 0.3267
+    score: 0.3234
     passages:
     - 2 Corinthians 8:9
     - Deuteronomy 32:26-32:27ab; 32:27cd-32:28; 32:30; 32:35cd-32:36ab
@@ -88136,20 +88123,6 @@ masses:
     - Luke 21:36
     - Matthew 25:1-25:13
   - work_id: null
-    author: Denis the Carthusian
-    title: Enarrationes in universam Bibliam
-    date: '1471'
-    role: saintly
-    confidence: 0.3333
-    score: 0.5231
-    passages:
-    - 1 Corinthians 1:17-1:25
-    - 1 Thessalonians 4:1-4:8
-    - Luke 21:36
-    - Matthew 25:1-25:13
-    - Psalms 32:1-32:2; 32:4-32:5; 32:10ab; 32:11
-    - Psalms 96:1; 96:2b; 96:5-96:6; 96:10; 96:11-96:12
-  - work_id: null
     author: Basil the Great
     title: Homiliae in Psalmos
     date: '379'
@@ -88195,6 +88168,19 @@ masses:
     passages:
     - 1 Corinthians 1:17-1:25
     - 1 Thessalonians 4:1-4:8
+  - work_id: null
+    author: Denis the Carthusian
+    title: Enarrationes in universam Bibliam
+    date: '1471'
+    role: saintly
+    confidence: 0.3333
+    score: 0.4731
+    passages:
+    - 1 Corinthians 1:17-1:25
+    - 1 Thessalonians 4:1-4:8
+    - Matthew 25:1-25:13
+    - Psalms 32:1-32:2; 32:4-32:5; 32:10ab; 32:11
+    - Psalms 96:1; 96:2b; 96:5-96:6; 96:10; 96:11-96:12
   - work_id: null
     author: Peter Lombard
     title: Commentarium in Psalmos
@@ -90998,7 +90984,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 1.0
-    score: 3.7972
+    score: 3.7943
     passages:
     - 2 Corinthians 5:19
     - Ezekiel 33:7-33:9
@@ -101647,7 +101633,7 @@ masses:
     date: '1637'
     role: saintly
     confidence: 1.0
-    score: 2.0958
+    score: 2.0922
     passages:
     - Ephesians 2:12-2:22
     - Luke 12:35-12:38
@@ -101690,11 +101676,10 @@ masses:
     date: '1471'
     role: saintly
     confidence: 1.0
-    score: 1.0694
+    score: 1.0194
     passages:
     - Ephesians 2:12-2:22
     - Luke 12:35-12:38
-    - Luke 21:36
     - Psalms 39:7-39:8a; 39:8b-39:9; 39:10; 39:17
     - Psalms 84:9ab-84:10; 84:11-84:12; 84:13-84:14
     - Romans 5:12; 5:15b; 5:17-5:19; 5:20b-5:21
@@ -106707,7 +106692,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.1667
-    score: 1.2282
+    score: 1.2253
     passages:
     - 1 Peter 4:14
     - Luke 14:25-14:33
@@ -107313,10 +107298,9 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 0.5198
+    score: 0.4698
     passages:
     - Luke 17:26-17:37
-    - Luke 21:28
     - Psalms 118:1; 118:2; 118:10; 118:11; 118:17; 118:18
     - Psalms 18:2-18:3; 18:4-18:5
   - work_id: null
@@ -108560,33 +108544,6 @@ masses:
     - Psalms 15:5; 15:8; 15:9-15:10; 15:11
     - Psalms 72:28
     - Psalms 97:5-97:6; 97:7-97:8; 97:9a; 97:9bc
-  - work_id: null
-    author: Denis the Carthusian
-    title: Enarrationes in universam Bibliam
-    date: '1471'
-    role: saintly
-    confidence: 0.3333
-    score: 3.0723
-    passages:
-    - 1 Thessalonians 5:1-5:6
-    - 2 Thessalonians 3:7-3:12
-    - Daniel 12:1-12:3
-    - Hebrews 10:11-10:14; 10:18
-    - Jeremiah 29:11; 29:12; 29:14
-    - John 15:4a; 15:5b
-    - Luke 21:28
-    - Luke 21:36
-    - Luke 21:5-21:19
-    - Malachi 3:19-3:20a
-    - Mark 11:23-11:24
-    - Mark 13:24-13:32
-    - Matthew 25:14-25:15; 25:19-25:21
-    - Matthew 25:14-25:30
-    - Proverbs 31:10-31:13; 31:19-31:20; 31:30-31:31
-    - Psalms 127:1-127:2; 127:3; 127:4-127:5
-    - Psalms 15:5; 15:8; 15:9-15:10; 15:11
-    - Psalms 72:28
-    - Psalms 97:5-97:6; 97:7-97:8; 97:9a; 97:9bc
   - work_id: work.ambrose.expositio-evangelii-secundum-lucam
     author: Ambrose of Milan
     title: Expositio Evangelii secundum Lucam
@@ -108598,6 +108555,30 @@ masses:
     - Luke 21:28
     - Luke 21:36
     - Luke 21:5-21:19
+  - work_id: null
+    author: Denis the Carthusian
+    title: Enarrationes in universam Bibliam
+    date: '1471'
+    role: saintly
+    confidence: 0.3333
+    score: 2.9223
+    passages:
+    - 1 Thessalonians 5:1-5:6
+    - 2 Thessalonians 3:7-3:12
+    - Daniel 12:1-12:3
+    - Hebrews 10:11-10:14; 10:18
+    - Jeremiah 29:11; 29:12; 29:14
+    - John 15:4a; 15:5b
+    - Malachi 3:19-3:20a
+    - Mark 11:23-11:24
+    - Mark 13:24-13:32
+    - Matthew 25:14-25:15; 25:19-25:21
+    - Matthew 25:14-25:30
+    - Proverbs 31:10-31:13; 31:19-31:20; 31:30-31:31
+    - Psalms 127:1-127:2; 127:3; 127:4-127:5
+    - Psalms 15:5; 15:8; 15:9-15:10; 15:11
+    - Psalms 72:28
+    - Psalms 97:5-97:6; 97:7-97:8; 97:9a; 97:9bc
   - work_id: null
     author: Hugh of Saint-Cher
     title: Postillae in universa Biblia
@@ -110067,12 +110048,10 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 1.4095
+    score: 1.3095
     passages:
     - Daniel 3:75; 3:76; 3:77; 3:78; 3:79; 3:80; 3:81
     - Daniel 7:2-7:14
-    - Luke 21:28
-    - Luke 21:29-21:33
     - Psalms 83:3; 83:4; 83:5-83:6a; 83:8a
     - Revelation 20:1-20:4; 20:11-21:2
   - work_id: null
@@ -110307,10 +110286,9 @@ masses:
     date: '1471'
     role: saintly
     confidence: 1.0
-    score: 0.7659
+    score: 0.7159
     passages:
     - Daniel 3:52; 3:53; 3:54; 3:55; 3:56
-    - Luke 21:1-21:4
     - Matthew 24:42a; 24:44
     - Psalms 23:1-23:2; 23:3-23:4ab; 23:5-23:6
   - work_id: null
@@ -110513,20 +110491,6 @@ masses:
     passages:
     - Daniel 3:82; 3:83; 3:84; 3:85; 3:86; 3:87
     - Daniel 7:15-7:27
-  - work_id: null
-    author: Denis the Carthusian
-    title: Enarrationes in universam Bibliam
-    date: '1471'
-    role: saintly
-    confidence: 0.6667
-    score: 1.0262
-    passages:
-    - Daniel 3:82; 3:83; 3:84; 3:85; 3:86; 3:87
-    - Daniel 7:15-7:27
-    - Luke 21:34-21:36
-    - Luke 21:36
-    - Psalms 94:1-94:2; 94:3-94:5; 94:6-94:7
-    - Revelation 22:1-22:7
   - work_id: work.augustine.enarrationes-in-psalmos
     author: Augustine of Hippo
     title: Enarrationes in Psalmos
@@ -110555,6 +110519,18 @@ masses:
     passages:
     - Luke 21:34-21:36
     - Luke 21:36
+  - work_id: null
+    author: Denis the Carthusian
+    title: Enarrationes in universam Bibliam
+    date: '1471'
+    role: saintly
+    confidence: 0.6667
+    score: 0.9262
+    passages:
+    - Daniel 3:82; 3:83; 3:84; 3:85; 3:86; 3:87
+    - Daniel 7:15-7:27
+    - Psalms 94:1-94:2; 94:3-94:5; 94:6-94:7
+    - Revelation 22:1-22:7
   - work_id: null
     author: Hugh of Saint-Cher
     title: Postillae in universa Biblia
@@ -110734,11 +110710,9 @@ masses:
     date: '1471'
     role: saintly
     confidence: 1.0
-    score: 0.9333
+    score: 0.8333
     passages:
     - Daniel 3:68; 3:69; 3:70; 3:71; 3:72; 3:73; 3:74
-    - Luke 21:20-21:28
-    - Luke 21:28
     - Psalms 99:2; 99:3; 99:4; 99:5
   - work_id: null
     author: Hugh of Saint-Cher
@@ -110932,10 +110906,9 @@ masses:
     date: '1471'
     role: saintly
     confidence: 1.0
-    score: 0.8833
+    score: 0.8333
     passages:
     - Daniel 3:57; 3:58; 3:59; 3:60; 3:61
-    - Luke 21:5-21:11
     - Psalms 95:10; 95:11-95:12; 95:13
   - work_id: null
     author: Hugh of Saint-Cher
@@ -111123,17 +111096,6 @@ masses:
     passages:
     - Psalms 97:1; 97:2-97:3ab; 97:7-97:8; 97:9
   - work_id: null
-    author: Denis the Carthusian
-    title: Enarrationes in universam Bibliam
-    date: '1471'
-    role: saintly
-    confidence: 1.0
-    score: 0.6333
-    passages:
-    - Daniel 3:62; 3:63; 3:64; 3:65; 3:66; 3:67
-    - Luke 21:12-21:19
-    - Psalms 97:1; 97:2-97:3ab; 97:7-97:8; 97:9
-  - work_id: null
     author: Nicholas of Lyra
     title: Postilla litteralis super totam Bibliam
     date: '1349'
@@ -111143,6 +111105,16 @@ masses:
     passages:
     - Daniel 3:62; 3:63; 3:64; 3:65; 3:66; 3:67
     - Luke 21:12-21:19
+    - Psalms 97:1; 97:2-97:3ab; 97:7-97:8; 97:9
+  - work_id: null
+    author: Denis the Carthusian
+    title: Enarrationes in universam Bibliam
+    date: '1471'
+    role: saintly
+    confidence: 1.0
+    score: 0.5833
+    passages:
+    - Daniel 3:62; 3:63; 3:64; 3:65; 3:66; 3:67
     - Psalms 97:1; 97:2-97:3ab; 97:7-97:8; 97:9
   - work_id: null
     author: Bonaventure
@@ -153304,11 +153276,10 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 0.554
+    score: 0.504
     passages:
     - 2 Timothy 4:1-4:5
     - Luke 12:35-12:40
-    - Luke 21:36
     - Psalms 39:2; 39:4ab; 39:7-39:8a; 39:8b-39:9; 39:10
   - work_id: work.augustine.enarrationes-in-psalmos
     author: Augustine of Hippo
@@ -160264,7 +160235,7 @@ masses:
     date: '1637'
     role: saintly
     confidence: 1.0
-    score: 1.4583
+    score: 1.451
     passages:
     - Luke 21:25-21:33
     - Psalms 84:13
@@ -160276,9 +160247,8 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 1.2198
+    score: 1.1669
     passages:
-    - Luke 21:25-21:33
     - Psalms 24:1-24:3
     - Psalms 24:3
     - Psalms 24:4
@@ -160292,19 +160262,6 @@ masses:
     role: saintly
     confidence: 0.8333
     score: 1.1667
-    passages:
-    - Psalms 24:1-24:3
-    - Psalms 24:3
-    - Psalms 24:4
-    - Psalms 84:13
-    - Psalms 84:8
-  - work_id: null
-    author: Thomas Aquinas
-    title: Postilla super Psalmos
-    date: '1274'
-    role: doctor
-    confidence: 1.0
-    score: 1.1053
     passages:
     - Psalms 24:1-24:3
     - Psalms 24:3
@@ -160326,6 +160283,19 @@ masses:
     - Psalms 84:13
     - Psalms 84:8
     - Romans 13:11-13:14
+  - work_id: null
+    author: Thomas Aquinas
+    title: Postilla super Psalmos
+    date: '1274'
+    role: doctor
+    confidence: 1.0
+    score: 1.1
+    passages:
+    - Psalms 24:1-24:3
+    - Psalms 24:3
+    - Psalms 24:4
+    - Psalms 84:13
+    - Psalms 84:8
   - work_id: work.ambrose.expositio-evangelii-secundum-lucam
     author: Ambrose of Milan
     title: Expositio Evangelii secundum Lucam
@@ -160369,7 +160339,7 @@ masses:
     date: '420'
     role: church-father
     confidence: 0.5
-    score: 0.6667
+    score: 0.6608
     passages:
     - Psalms 24:1-24:3
     - Psalms 24:3
@@ -160395,7 +160365,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 0.6206
+    score: 0.6141
     passages:
     - Luke 21:25-21:33
     - Psalms 24:1-24:3
@@ -160410,28 +160380,13 @@ masses:
     date: '373'
     role: church-father
     confidence: 0.3333
-    score: 0.5985
+    score: 0.5833
     passages:
     - Psalms 24:1-24:3
     - Psalms 24:3
     - Psalms 24:4
     - Psalms 84:13
     - Psalms 84:8
-  - work_id: null
-    author: Bernard of Clairvaux
-    title: Sermones de Adventu Domini
-    date: '1153'
-    role: doctor
-    confidence: 0.1667
-    score: 0.531
-    passages:
-    - Luke 21:25-21:33
-    - Psalms 24:1-24:3
-    - Psalms 24:3
-    - Psalms 24:4
-    - Psalms 84:13
-    - Psalms 84:8
-    - Romans 13:11-13:14
   - work_id: null
     author: Bonaventure
     title: Commentarius in Evangelium S. Lucae
@@ -160451,12 +160406,25 @@ masses:
     passages:
     - Romans 13:11-13:14
   - work_id: null
+    author: Alphonsus Liguori
+    title: Traduzione dei Salmi e dei Cantici del Breviario Romano
+    date: '1787'
+    role: doctor
+    confidence: 0.1667
+    score: 0.4759
+    passages:
+    - Psalms 24:1-24:3
+    - Psalms 24:3
+    - Psalms 24:4
+    - Psalms 84:13
+    - Psalms 84:8
+  - work_id: null
     author: Bede
     title: In Psalmorum librum exegesis
     date: '735'
     role: doctor
     confidence: 0.1667
-    score: 0.4444
+    score: 0.417
     passages:
     - Psalms 24:1-24:3
     - Psalms 24:3
@@ -160490,7 +160458,7 @@ masses:
     date: '1637'
     role: saintly
     confidence: 1.0
-    score: 4.5625
+    score: 4.5588
     passages:
     - Baruch 4:36
     - Baruch 5:5
@@ -160612,23 +160580,6 @@ masses:
     - Psalms 49:2-49:3
     - Psalms 49:5
   - work_id: null
-    author: Denis the Carthusian
-    title: Enarrationes in omnes libros sacrae Scripturae
-    date: '1471'
-    role: saintly
-    confidence: 0.6667
-    score: 0.8275
-    passages:
-    - Baruch 5:5
-    - Isaiah 30:30
-    - Matthew 11:2-11:10
-    - Psalms 121:1
-    - Psalms 49:2-49:3
-    - Psalms 49:5
-    - Psalms 79:2
-    - Psalms 84:7-84:8
-    - Romans 15:4-15:13
-  - work_id: null
     author: Theodoret of Cyrus
     title: Interpretatio in Psalmos
     date: '458'
@@ -160641,6 +160592,23 @@ masses:
     - Psalms 49:5
     - Psalms 79:2
     - Psalms 84:7-84:8
+  - work_id: null
+    author: Denis the Carthusian
+    title: Enarrationes in omnes libros sacrae Scripturae
+    date: '1471'
+    role: saintly
+    confidence: 0.6667
+    score: 0.8242
+    passages:
+    - Baruch 5:5
+    - Isaiah 30:30
+    - Matthew 11:2-11:10
+    - Psalms 121:1
+    - Psalms 49:2-49:3
+    - Psalms 49:5
+    - Psalms 79:2
+    - Psalms 84:7-84:8
+    - Romans 15:4-15:13
   - work_id: null
     author: Theodoret of Cyrus
     title: Commentarius in Ieremiam, Baruch et Lamentationes
@@ -160688,21 +160656,20 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.4649
+    score: 0.4149
     passages:
     - Baruch 4:36
     - Matthew 11:2-11:10
     - Psalms 121:1
     - Psalms 49:2-49:3
     - Psalms 49:5
-    - Psalms 84:7-84:8
   - work_id: null
     author: Jerome
     title: Commentarioli in Psalmos
     date: '420'
     role: church-father
     confidence: 0.6667
-    score: 0.3863
+    score: 0.3834
     passages:
     - Psalms 121:1
     - Psalms 49:2-49:3
@@ -160754,7 +160721,7 @@ masses:
     date: '1637'
     role: saintly
     confidence: 1.0
-    score: 3.1875
+    score: 3.1765
     passages:
     - Isaiah 35:4
     - John 1:19-1:28
@@ -160892,7 +160859,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 0.7747
+    score: 0.7649
     passages:
     - John 1:19-1:28
     - Philippians 4:4-4:6
@@ -160941,7 +160908,7 @@ masses:
     date: '373'
     role: church-father
     confidence: 0.1667
-    score: 0.4545
+    score: 0.4318
     passages:
     - Psalms 79:2
     - Psalms 79:2-79:3
@@ -160963,7 +160930,7 @@ masses:
     date: '420'
     role: church-father
     confidence: 0.1667
-    score: 0.3667
+    score: 0.3579
     passages:
     - Psalms 79:2
     - Psalms 79:2-79:3
@@ -161287,7 +161254,7 @@ masses:
     date: '1637'
     role: saintly
     confidence: 1.0
-    score: 1.325
+    score: 1.3176
     passages:
     - Isaiah 11:1-11:5
     - Luke 1:39-1:47
@@ -161397,21 +161364,6 @@ masses:
     passages:
     - Luke 1:39-1:47
   - work_id: null
-    author: Walafrid Strabo
-    title: Glossa ordinaria
-    date: '849'
-    role: saintly
-    confidence: 0.3333
-    score: 0.4375
-    passages:
-    - Isaiah 11:1-11:5
-    - Luke 1:39-1:47
-    - Psalms 118:1
-    - Psalms 118:151-118:152
-    - Psalms 84:7-84:8
-    - Psalms 84:8; 84:2
-    - Zechariah 14:5-14:6
-  - work_id: null
     author: Hilary of Poitiers
     title: Tractatus super Psalmos
     date: '367'
@@ -161433,6 +161385,19 @@ masses:
     - Psalms 118:151-118:152
     - Psalms 84:7-84:8
     - Psalms 84:8; 84:2
+  - work_id: null
+    author: Walafrid Strabo
+    title: Glossa ordinaria
+    date: '849'
+    role: saintly
+    confidence: 0.3333
+    score: 0.3375
+    passages:
+    - Isaiah 11:1-11:5
+    - Luke 1:39-1:47
+    - Psalms 118:1
+    - Psalms 118:151-118:152
+    - Zechariah 14:5-14:6
   - work_id: work.bede.in-lucae-evangelium-expositio
     author: Bede the Venerable
     title: In Lucae evangelium expositio
@@ -184177,7 +184142,7 @@ masses:
     date: '1637'
     role: saintly
     confidence: 0.1667
-    score: 1.325
+    score: 1.3176
     passages:
     - 1 Peter 4:13-4:19
     - Exodus 15:11
@@ -184292,23 +184257,9 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.1667
-    score: 0.4919
+    score: 0.4854
     passages:
     - Exodus 15:11
-    - Luke 6:17-6:23
-    - Psalms 31:11
-    - Psalms 78:2; 78:11
-    - Psalms 84:2
-    - Psalms 84:9
-  - work_id: null
-    author: Walafrid Strabo
-    title: Glossa ordinaria
-    date: '849'
-    role: saintly
-    confidence: 0.1667
-    score: 0.4419
-    passages:
-    - 1 Peter 4:13-4:19
     - Luke 6:17-6:23
     - Psalms 31:11
     - Psalms 78:2; 78:11
@@ -184337,6 +184288,18 @@ masses:
     - Psalms 78:2; 78:11
     - Psalms 84:2
     - Psalms 84:9
+  - work_id: null
+    author: Walafrid Strabo
+    title: Glossa ordinaria
+    date: '849'
+    role: saintly
+    confidence: 0.3333
+    score: 0.3419
+    passages:
+    - 1 Peter 4:13-4:19
+    - Luke 6:17-6:23
+    - Psalms 31:11
+    - Psalms 78:2; 78:11
   - work_id: work.bede.in-lucae-evangelium-expositio
     author: Bede the Venerable
     title: In Lucae evangelium expositio
@@ -184361,7 +184324,7 @@ masses:
     date: '420'
     role: church-father
     confidence: 0.1667
-    score: 0.2854
+    score: 0.2795
     passages:
     - Psalms 31:11
     - Psalms 78:2; 78:11
@@ -185144,10 +185107,9 @@ masses:
     date: '1471'
     role: saintly
     confidence: 1.0
-    score: 1.0708
+    score: 1.0208
     passages:
     - John 15:16
-    - Luke 21:9-21:19
     - Psalms 31:11
     - Psalms 33:18
     - Psalms 33:18-33:19
@@ -193473,12 +193435,12 @@ masses:
     - Psalms 78:11
     - Psalms 78:12
   - work_id: null
-    author: Denis the Carthusian
-    title: Enarrationes in universam Bibliam
-    date: '1471'
+    author: Hugh of Saint-Cher
+    title: Postillae in universa Biblia
+    date: '1263'
     role: saintly
     confidence: 0.6667
-    score: 1.067
+    score: 1.024
     passages:
     - Exodus 15:11
     - Exodus 15:6
@@ -193491,16 +193453,15 @@ masses:
     - Psalms 78:11
     - Psalms 78:12
   - work_id: null
-    author: Hugh of Saint-Cher
-    title: Postillae in universa Biblia
-    date: '1263'
+    author: Denis the Carthusian
+    title: Enarrationes in universam Bibliam
+    date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 1.024
+    score: 1.017
     passages:
     - Exodus 15:11
     - Exodus 15:6
-    - Luke 21:9-21:19
     - Matthew 24:3-24:13
     - Psalms 125:5-125:6
     - Psalms 67:36
@@ -202173,7 +202134,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 1.0317
+    score: 1.0288
     passages:
     - Luke 4:22
     - Matthew 8:23-8:27
@@ -205289,7 +205250,7 @@ masses:
     date: '1637'
     role: saintly
     confidence: 1.0
-    score: 3.3958
+    score: 3.3922
     passages:
     - Colossians 1:9-1:14
     - Jeremiah 29:11-29:12; 29:14
@@ -205409,7 +205370,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 0.6548
+    score: 0.6515
     passages:
     - Colossians 1:9-1:14
     - Jeremiah 29:11-29:12; 29:14
@@ -205464,19 +205425,6 @@ masses:
     passages:
     - Colossians 1:9-1:14
   - work_id: null
-    author: Walafrid Strabo
-    title: Glossa ordinaria
-    date: '849'
-    role: saintly
-    confidence: 0.1667
-    score: 0.4034
-    passages:
-    - Mark 11:24
-    - Matthew 24:15-24:35
-    - Psalms 129:1-129:2
-    - Psalms 43:8-43:9
-    - Psalms 84:2
-  - work_id: null
     author: Albert the Great
     title: Commentarii in Psalmos
     date: '1280'
@@ -205487,6 +205435,18 @@ masses:
     - Psalms 129:1-129:2
     - Psalms 43:8-43:9
     - Psalms 84:2
+  - work_id: null
+    author: Walafrid Strabo
+    title: Glossa ordinaria
+    date: '849'
+    role: saintly
+    confidence: 0.3333
+    score: 0.3534
+    passages:
+    - Mark 11:24
+    - Matthew 24:15-24:35
+    - Psalms 129:1-129:2
+    - Psalms 43:8-43:9
   - work_id: null
     author: Jerome
     title: Commentariorum in Matthaeum Libri IV
@@ -209290,7 +209250,7 @@ masses:
     date: '1637'
     role: saintly
     confidence: 1.0
-    score: 1.5667
+    score: 1.5625
     passages:
     - Esther 13:8-13:11; 13:15-13:17
     - Matthew 20:17-20:28
@@ -209345,7 +209305,7 @@ masses:
     date: '397'
     role: doctor
     confidence: 1.0
-    score: 1.0588
+    score: 1.0556
     passages:
     - Psalms 24:1-24:3
     - Psalms 37:2
@@ -214048,7 +214008,7 @@ masses:
     date: '1637'
     role: saintly
     confidence: 1.0
-    score: 6.8958
+    score: 6.8922
     passages:
     - 1 Corinthians 11:20-11:32
     - 1 Corinthians 13:13
@@ -214251,29 +214211,6 @@ masses:
     - John 13:6
     - John 13:6-13:8
     - John 13:7
-  - work_id: null
-    author: Walafrid Strabo
-    title: Glossa ordinaria
-    date: '849'
-    role: saintly
-    confidence: 0.3333
-    score: 1.0198
-    passages:
-    - 1 Corinthians 13:13
-    - John 13:1-13:15
-    - John 13:12-13:13; 13:15
-    - John 13:14
-    - John 13:34
-    - John 13:35
-    - John 13:4-13:5; 13:15
-    - John 13:6
-    - John 13:6-13:8
-    - John 13:7
-    - Philippians 2:8-2:9
-    - Psalms 118:1
-    - Psalms 48:2
-    - Psalms 66:2
-    - Psalms 84:2
   - work_id: work.robert-bellarmine.commentary-on-the-book-of-psalms
     author: Robert Bellarmine
     title: Explanatio in Psalmos
@@ -214323,6 +214260,28 @@ masses:
     - John 13:6
     - John 13:6-13:8
     - John 13:7
+  - work_id: null
+    author: Walafrid Strabo
+    title: Glossa ordinaria
+    date: '849'
+    role: saintly
+    confidence: 0.3333
+    score: 0.9698
+    passages:
+    - 1 Corinthians 13:13
+    - John 13:1-13:15
+    - John 13:12-13:13; 13:15
+    - John 13:14
+    - John 13:34
+    - John 13:35
+    - John 13:4-13:5; 13:15
+    - John 13:6
+    - John 13:6-13:8
+    - John 13:7
+    - Philippians 2:8-2:9
+    - Psalms 118:1
+    - Psalms 48:2
+    - Psalms 66:2
   - work_id: null
     author: Peter Lombard
     title: Commentarium in Psalmos
@@ -214607,7 +214566,7 @@ masses:
     date: '1637'
     role: saintly
     confidence: 1.0
-    score: 2.6625
+    score: 2.6588
     passages:
     - Isaiah 45:8
     - Isaiah 7:10-7:15
@@ -214788,7 +214747,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 0.4406
+    score: 0.4374
     passages:
     - Isaiah 45:8
     - Isaiah 7:10-7:15
@@ -223611,7 +223570,7 @@ masses:
     date: '1637'
     role: saintly
     confidence: 1.0
-    score: 3.3958
+    score: 3.3922
     passages:
     - Jeremiah 29:11-29:12; 29:14
     - Mark 11:24
@@ -223731,7 +223690,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 0.6291
+    score: 0.6258
     passages:
     - Jeremiah 29:11-29:12; 29:14
     - Matthew 9:18-9:26
@@ -223786,19 +223745,6 @@ masses:
     passages:
     - Philippians 3:17-4:3
   - work_id: null
-    author: Walafrid Strabo
-    title: Glossa ordinaria
-    date: '849'
-    role: saintly
-    confidence: 0.1667
-    score: 0.3965
-    passages:
-    - Mark 11:24
-    - Matthew 9:18-9:26
-    - Psalms 129:1-129:2
-    - Psalms 43:8-43:9
-    - Psalms 84:2
-  - work_id: null
     author: Albert the Great
     title: Commentarii in Psalmos
     date: '1280'
@@ -223809,6 +223755,18 @@ masses:
     - Psalms 129:1-129:2
     - Psalms 43:8-43:9
     - Psalms 84:2
+  - work_id: null
+    author: Walafrid Strabo
+    title: Glossa ordinaria
+    date: '849'
+    role: saintly
+    confidence: 0.3333
+    score: 0.3465
+    passages:
+    - Mark 11:24
+    - Matthew 9:18-9:26
+    - Psalms 129:1-129:2
+    - Psalms 43:8-43:9
   - work_id: null
     author: Jerome
     title: Commentariorum in Matthaeum Libri IV
@@ -228374,7 +228332,7 @@ masses:
     date: '1637'
     role: saintly
     confidence: 1.0
-    score: 2.8958
+    score: 2.8922
     passages:
     - Jeremiah 29:11-29:12; 29:14
     - Mark 11:24
@@ -228513,7 +228471,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 0.5286
+    score: 0.5253
     passages:
     - Jeremiah 29:11-29:12; 29:14
     - Psalms 129:1-129:2
@@ -228548,19 +228506,6 @@ masses:
     passages:
     - Romans 12:16-12:21
   - work_id: null
-    author: Walafrid Strabo
-    title: Glossa ordinaria
-    date: '849'
-    role: saintly
-    confidence: 0.1667
-    score: 0.4034
-    passages:
-    - Mark 11:24
-    - Matthew 8:1-8:13
-    - Psalms 129:1-129:2
-    - Psalms 43:8-43:9
-    - Psalms 84:2
-  - work_id: null
     author: Albert the Great
     title: Commentarii in Psalmos
     date: '1280'
@@ -228572,12 +228517,24 @@ masses:
     - Psalms 43:8-43:9
     - Psalms 84:2
   - work_id: null
+    author: Walafrid Strabo
+    title: Glossa ordinaria
+    date: '849'
+    role: saintly
+    confidence: 0.3333
+    score: 0.3534
+    passages:
+    - Mark 11:24
+    - Matthew 8:1-8:13
+    - Psalms 129:1-129:2
+    - Psalms 43:8-43:9
+  - work_id: null
     author: Jerome
     title: Commentarioli in Psalmos
     date: '420'
     role: church-father
     confidence: 0.1667
-    score: 0.2808
+    score: 0.2779
     passages:
     - Psalms 129:1-129:2
     - Psalms 43:8-43:9
@@ -228607,7 +228564,7 @@ masses:
     date: '1637'
     role: saintly
     confidence: 1.0
-    score: 2.8958
+    score: 2.8922
     passages:
     - Jeremiah 29:11-29:12; 29:14
     - Mark 11:24
@@ -228646,7 +228603,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 1.2861
+    score: 1.2832
     passages:
     - Jeremiah 29:11-29:12; 29:14
     - Mark 11:24
@@ -228746,7 +228703,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 0.5286
+    score: 0.5253
     passages:
     - Jeremiah 29:11-29:12; 29:14
     - Psalms 129:1-129:2
@@ -228781,19 +228738,6 @@ masses:
     passages:
     - Romans 13:8-13:10
   - work_id: null
-    author: Walafrid Strabo
-    title: Glossa ordinaria
-    date: '849'
-    role: saintly
-    confidence: 0.1667
-    score: 0.4034
-    passages:
-    - Mark 11:24
-    - Matthew 8:23-8:27
-    - Psalms 129:1-129:2
-    - Psalms 43:8-43:9
-    - Psalms 84:2
-  - work_id: null
     author: Albert the Great
     title: Commentarii in Psalmos
     date: '1280'
@@ -228804,6 +228748,18 @@ masses:
     - Psalms 129:1-129:2
     - Psalms 43:8-43:9
     - Psalms 84:2
+  - work_id: null
+    author: Walafrid Strabo
+    title: Glossa ordinaria
+    date: '849'
+    role: saintly
+    confidence: 0.3333
+    score: 0.3534
+    passages:
+    - Mark 11:24
+    - Matthew 8:23-8:27
+    - Psalms 129:1-129:2
+    - Psalms 43:8-43:9
   - work_id: null
     author: Thomas Aquinas
     title: Super Epistolas S. Pauli lectura
@@ -228838,7 +228794,7 @@ masses:
     date: '1637'
     role: saintly
     confidence: 1.0
-    score: 2.8958
+    score: 2.8922
     passages:
     - Colossians 3:12-3:17
     - Jeremiah 29:11-29:12; 29:14
@@ -228967,7 +228923,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 0.6222
+    score: 0.6189
     passages:
     - Colossians 3:12-3:17
     - Jeremiah 29:11-29:12; 29:14
@@ -229023,18 +228979,6 @@ masses:
     - Psalms 129:1-129:2
     - Psalms 43:8-43:9
     - Psalms 84:2
-  - work_id: null
-    author: Walafrid Strabo
-    title: Glossa ordinaria
-    date: '849'
-    role: saintly
-    confidence: 0.1667
-    score: 0.3409
-    passages:
-    - Mark 11:24
-    - Psalms 129:1-129:2
-    - Psalms 43:8-43:9
-    - Psalms 84:2
   - work_id: work.gregory-the-great.homiliae-in-evangelia
     author: Gregory the Great
     title: Homiliae in Evangelia
@@ -229044,6 +228988,17 @@ masses:
     score: 0.3333
     passages:
     - Matthew 13:24-13:30
+  - work_id: null
+    author: Walafrid Strabo
+    title: Glossa ordinaria
+    date: '849'
+    role: saintly
+    confidence: 0.3333
+    score: 0.2909
+    passages:
+    - Mark 11:24
+    - Psalms 129:1-129:2
+    - Psalms 43:8-43:9
   passage_count: 7
 - calendar: roman-1962
   mass_key: resumed-epiphany-6
@@ -229069,7 +229024,7 @@ masses:
     date: '1637'
     role: saintly
     confidence: 1.0
-    score: 2.8958
+    score: 2.8922
     passages:
     - 1 Thessalonians 1:2-1:10
     - Jeremiah 29:11-29:12; 29:14
@@ -229198,7 +229153,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 0.6651
+    score: 0.6618
     passages:
     - 1 Thessalonians 1:2-1:10
     - Jeremiah 29:11-29:12; 29:14
@@ -229254,18 +229209,6 @@ masses:
     - Psalms 129:1-129:2
     - Psalms 43:8-43:9
     - Psalms 84:2
-  - work_id: null
-    author: Walafrid Strabo
-    title: Glossa ordinaria
-    date: '849'
-    role: saintly
-    confidence: 0.1667
-    score: 0.3409
-    passages:
-    - Mark 11:24
-    - Psalms 129:1-129:2
-    - Psalms 43:8-43:9
-    - Psalms 84:2
   - work_id: work.gregory-the-great.homiliae-in-evangelia
     author: Gregory the Great
     title: Homiliae in Evangelia
@@ -229275,6 +229218,17 @@ masses:
     score: 0.3333
     passages:
     - Matthew 13:31-13:35
+  - work_id: null
+    author: Walafrid Strabo
+    title: Glossa ordinaria
+    date: '849'
+    role: saintly
+    confidence: 0.3333
+    score: 0.2909
+    passages:
+    - Mark 11:24
+    - Psalms 129:1-129:2
+    - Psalms 43:8-43:9
   passage_count: 7
 - calendar: roman-1962
   mass_key: rogation-mass
@@ -275059,12 +275013,12 @@ masses:
     - Psalms 78:11
     - Psalms 78:12
   - work_id: null
-    author: Denis the Carthusian
-    title: Enarrationes in universam Bibliam
-    date: '1471'
+    author: Hugh of Saint-Cher
+    title: Postillae in universa Biblia
+    date: '1263'
     role: saintly
     confidence: 0.6667
-    score: 1.067
+    score: 1.024
     passages:
     - Exodus 15:11
     - Exodus 15:6
@@ -275077,16 +275031,15 @@ masses:
     - Psalms 78:11
     - Psalms 78:12
   - work_id: null
-    author: Hugh of Saint-Cher
-    title: Postillae in universa Biblia
-    date: '1263'
+    author: Denis the Carthusian
+    title: Enarrationes in universam Bibliam
+    date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 1.024
+    score: 1.017
     passages:
     - Exodus 15:11
     - Exodus 15:6
-    - Luke 21:9-21:19
     - Matthew 24:3-24:13
     - Psalms 125:5-125:6
     - Psalms 67:36
@@ -276484,11 +276437,10 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 0.9126
+    score: 0.8626
     passages:
     - Exodus 15:11
     - Exodus 15:6
-    - Luke 21:9-21:19
     - Psalms 67:36
     - Psalms 78:1
     - Psalms 78:11; 78:12; 78:10
@@ -278864,12 +278816,12 @@ masses:
     - Psalms 78:11
     - Psalms 78:12
   - work_id: null
-    author: Denis the Carthusian
-    title: Enarrationes in universam Bibliam
-    date: '1471'
+    author: Hugh of Saint-Cher
+    title: Postillae in universa Biblia
+    date: '1263'
     role: saintly
     confidence: 0.6667
-    score: 1.067
+    score: 1.024
     passages:
     - Exodus 15:11
     - Exodus 15:6
@@ -278882,16 +278834,15 @@ masses:
     - Psalms 78:11
     - Psalms 78:12
   - work_id: null
-    author: Hugh of Saint-Cher
-    title: Postillae in universa Biblia
-    date: '1263'
+    author: Denis the Carthusian
+    title: Enarrationes in universam Bibliam
+    date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 1.024
+    score: 1.017
     passages:
     - Exodus 15:11
     - Exodus 15:6
-    - Luke 21:9-21:19
     - Matthew 24:3-24:13
     - Psalms 125:5-125:6
     - Psalms 67:36
@@ -282377,6 +282328,11 @@ corpus:
   date: '804'
   role: saintly
 - work_id: null
+  author: Alphonsus Liguori
+  title: Traduzione dei Salmi e dei Cantici del Breviario Romano
+  date: '1787'
+  role: doctor
+- work_id: null
   author: Ambrose of Milan
   title: Apologia prophetae David
   date: '397'
@@ -282519,11 +282475,6 @@ corpus:
 - work_id: null
   author: Bernard of Clairvaux
   title: Homiliae super 'Missus est'
-  date: '1153'
-  role: doctor
-- work_id: null
-  author: Bernard of Clairvaux
-  title: Sermones de Adventu Domini
   date: '1153'
   role: doctor
 - work_id: null
