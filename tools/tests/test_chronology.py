@@ -5440,9 +5440,17 @@ class QuotedBasisTests(unittest.TestCase):
             return ([cls._book_cue(locus.split(".")[0]),
                      re.compile(spelt, re.IGNORECASE)], [])
         if source.startswith("passage."):
-            token = cls._locus_token(
-                cls.passages.get(source, {}).get("locus", ""))
-            return ([cls._book_cue(token)], []) if token else ([], [])
+            record = cls.passages.get(source, {})
+            token = cls._locus_token(record.get("locus", ""))
+            if token:
+                return ([cls._book_cue(token)], [])
+            # A prose locus names no book, but the passage is a page of the
+            # artifact it reads, and a basis names it as it names that
+            # artifact: by the author and title the artifact record gives.
+            # Without this a quotation of Maas cited through his passage
+            # records went to the nearest Scripture citation instead.
+            artifact = record.get("artifact_id", "")
+            return cls.cues(artifact) if artifact else ([], [])
         notes = cls.records.get(source, {}).get("notes", "")
         outside, anywhere = [], []
         author = re.match(
