@@ -49,12 +49,12 @@ provider = "claude"
 run_id = "0b5aaace6f7454a3"
 workflow = "proper-study"
 workflow_version = 21
-stage = "homily-review"
-iteration = 2
+stage = "web-review"
+iteration = 1
 disposition = "PASS"
-standing = 1
+standing = 0
 accepted_count = 0
-advisory_count = 16
+advisory_count = 15
 observation_count = 10
 
 [[stages]]
@@ -107,24 +107,15 @@ observation_count = 6
 
 [[stages]]
 stage = "web-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
+iteration = 1
+disposition = "PASS"
 run_id = "0b5aaace6f7454a3"
 workflow = "proper-study"
 workflow_version = 21
-standing = 1
+standing = 0
 accepted_count = 0
-advisory_count = 1
+advisory_count = 0
 observation_count = 3
-
-[[findings]]
-stage = "web-review"
-id = "WEB-001"
-severity = "blocking"
-location = "build/web/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc.md L232, L248, L266, L310, L346, L358, L374 with L392, L400; sources: sections/30-new-eve-enmity.tex 74, 142, 217; sections/40-full-of-grace-redemption.tex 71-72, 219, 262; sections/50-church-without-spot.tex 13, 75-77, 114"
-problem = "One limit recurs as a refrain across all three interpretations. The opening (L27, 00-opening.tex 52) already says that the seven Fathers quoted do not say Mary was conceived without original sin. The study then says it again, almost every time it quotes a Father: 'Augustine does not connect the psalm with Genesis' (L232); 'None of them, in these passages, speaks of her conception' (L248), followed in the next paragraph by 'none of them drew this conclusion' (L256); 'Augustine reads the feminine in this moral way and does not mention Mary' (L266); 'None of them, in these passages, speaks of the grace of her conception' (L310), which repeats L248 nearly word for word in the second lane; 'Augustine says nothing of Mary here. But...' (L346); 'None of the Fathers quoted above applies Ephesians 1:4 or 1:6 to Mary, but...' (L358, the allegorical sense), which repeats L326; L374 says the Fathers read both antiphon texts 'of the Church, not of Mary', and L392 says it three times more ('did not apply the verse to Mary... he too does not apply the verse to Mary. The application is the liturgy's own'); and 'None of the Fathers quoted above applies these verses to Mary. But if...' (L400). Each sentence takes a source as its subject and is true. Together they carry one phrase from section to section, which editorial.md forbids under 'Say what the texts say, plainly' ('Say it once'). The repeated 'X does not say Y. Yet/But...' movement also makes the reader meet each Father, and the strongest finds (Chrysologus's 'pledged in the womb when she was being formed', the one verb in Luke 1:28 and Ephesians 1:6, Ambrose's immaculata), through a disclaimer. 'Write to the reader with gravity and wonder' names this failure: a study that strips itself to attributions and qualifications, repetitive and stilted. Under 'Speaking from within the tradition', a constraint on what may be asserted is met by not asserting it, not by disclaiming it in the reader's hearing."
-required_result = "State the limit once wherever silence would mislead the reader, and cut each restatement. Keep the opening statement (L27). Keep it at the bull's conclusion from the enmity (L256). Keep it where the study takes its own step from Ephesians 1:4 to Mary (L326). Keep it once at the communion antiphon's application (L392). Keep it at Bede's 'when she conceived the Lord' (L396), where the word invites confusion. Elsewhere, say positively what each Father reads, and mark the study's own step with an ordinary connective. Neither change may credit an inference to a Father: keep the boundaries that STU-027 and STU-030 established at L256 and L326. Example rewrites: (1) L248: 'All of these writers speak of the Annunciation: Mary's obedience, her faith and her answer to the angel are the matter of the comparison.' (2) L358: '...Ambrose makes her the first to draw the fruit of salvation, at the Annunciation. Her preservation is grace of the kind Paul describes, given through Christ and before any stain.' (3) L392: 'Augustine read the city as the Church of all nations, and Jerome read Isaiah's speaker as the Church; the application to Mary is the liturgy's own.' (4) L346: 'The Son whom Augustine calls the psalm's salvation is the Son whose foreseen death, in the Collect, preserved her.' Treat L310, L232, L266 and L400 the same way, and regenerate the web edition after the study is repaired."
-repair_target = "study"
 
 [[advisories]]
 stage = "homily-review"
@@ -246,14 +237,6 @@ location = "synthesis/20-commentary.tex lines 243-245, against sections/40-full-
 problem = "Compression dropped the owner of a step and the study's qualification of it. The study: 'The pledge is the child she conceived, and the moment Ambrose names is the Annunciation. To carry his \"first\" back to her own conception, as the definition does, is a step beyond Ambrose's words, though in the direction of his thought.' The concise: 'The pledge is the child she conceived, and the moment Ambrose names is the Annunciation; to place his \"first\" at her own conception is a step beyond his words.' Without 'as the definition does' the sentence disclaims a step that no one on the page takes; without 'though in the direction of his thought' Ambrose's reason (II.17, under the lemma of Mary's answer, read for this review) reads as further from the doctrine the second interpretation defends than the study judges it. The sentence remains true and the instance is isolated."
 required_result = "Keep the study's subject and qualification. For example: 'The pledge is the child she conceived, and the moment Ambrose names is the Annunciation. The definition carries his \"first\" back to her conception, a step beyond his words though in the direction of his thought.'"
 
-[[advisories]]
-stage = "web-review"
-id = "WEB-002"
-severity = "advisory"
-location = "build/web/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc.md L392; source sections/50-church-without-spot.tex 73-78"
-problem = "The third interpretation's difficulty opens by staging an objector and a question of lawfulness: 'The communion antiphon does something a careful reader may question... Is it lawful to put one woman in the place of the whole people of God?' The difficulty is real and is the one this interpretation begins from (L25). But 'a careful reader may question' and 'lawful' put the liturgy's own text in a defense dock. 'Speaking from within the tradition' asks for real difficulties to be answered from inside the faith, without a staged objection. 'Let emphasis come from content' rejects a question answered in the next breath. This is a single instance, so the finding is advisory."
-required_result = "State the difficulty as the texts raise it, without an imagined questioner or a question of lawfulness, and keep the answer that follows. For example: 'Where the psalm says \"city of God\", the antiphon says \"Mary\". ... The application is the liturgy's own, and it sings of one woman words spoken of the whole city.' Or: 'The antiphon gives to Mary what the psalm says of the city of God, which Augustine and Jerome read as the Church.'"
-
 [[observations]]
 stage = "study-review"
 location = "sections/30-new-eve-enmity.tex, sections/40-full-of-grace-redemption.tex, sections/50-church-without-spot.tex, sections/60-comparison.tex (WEB-001 and WEB-002 source lines)"
@@ -291,15 +274,15 @@ note = "Not reader-facing, and still as recorded at iteration 2: line 82 credits
 
 [[observations]]
 stage = "web-review"
+location = "build/web/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc.md L440-456 (generated Scriptural Date and Location table) and L464-508 (evidence notes)"
+note = "Still as recorded at iteration 0, and checked again in this conversion: the generated table mixes book abbreviations with and without periods ('Gen.', 'Ps.', 'Mal.', 'Eph.' beside 'Isa', 'Lk') and era placements ('c. 1055-1015 B.C.' beside 'B.C. 740-701' and 'c. B.C. 7-3'), and the Responsorial Psalm label prints 'Ps. 98:1 (Heb.; Vg. 97)' twice. These come from the shared generator, not from this leaf's prose."
+
+[[observations]]
+stage = "web-review"
+location = "build/web/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc.md L476; src/sources/works/catholic-encyclopedia/volume-4/editions/new-york-1908/passages/corbett-david-usual-chronology.toml line 7"
+note = "Still as recorded at iteration 0: the evidence note prints the locator as ’David, King,’ with a closing glyph at both ends, because the shared passage record's locus uses ASCII straight quotes. The fix belongs to the shared record or the generator's quote handling."
+
+[[observations]]
+stage = "web-review"
 location = "src/web/browser/shared/publication-reader.css 326-347 (site chrome, not this leaf)"
-note = "At 1280 px the reader sidebar's absolutely positioned disclosure caret (.publication-reader__toc-group > summary) overlaps the ends of the two longest lane titles in the contents ('...Serpent:' and '...City of God:'). This is a site stylesheet issue and is outside this leaf's repair targets."
-
-[[observations]]
-stage = "web-review"
-location = "build/web/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc.md L444-458 (generated Scriptural Date and Location page)"
-note = "The generated date table, which belongs to the generator and the research records and is not reviewed as prose, mixes styles: 'Gen.', 'Ps.', 'Mal.' and 'Eph.' with periods beside 'Isa' and 'Lk' without; 'c. 1055-1015 B.C.' beside 'B.C. 740-701'. The Responsorial Psalm label also prints 'Ps. 98:1 (Heb.; Vg. 97)' twice. These are generator presentation points shared across leaves. The Genesis row's 'Textual attestation ... A.D. 1598' is already recorded by the synthesis review and in research/scope.md."
-
-[[observations]]
-stage = "web-review"
-location = "build/web/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc.md L478; src/sources/works/catholic-encyclopedia/volume-4/editions/new-york-1908/passages/corbett-david-usual-chronology.toml line 7"
-note = "The evidence note prints the locator as ’David, King,’, with a closing glyph at both ends, because the shared passage record's locus uses ASCII straight quotes. The fix belongs to the shared source record or the generator's quote handling, not to this leaf."
+note = "This stage recorded at iteration 0 that the sidebar's disclosure caret overlaps the two longest lane titles at 1280 px. I could not re-check it at iteration 1: in my scratch preview the sidebar contents did not display expanded, although the markup carries all 52 section links."
