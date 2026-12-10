@@ -1,0 +1,14 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/synthesis.tex",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "SYN-007",
+      "note": "Parts (a)-(d) deleted; (e) the closing paragraph now keeps only the agreement sentence. Headings unchanged.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 2,
+  "stage": "derive-synthesis",
+  "summary": "Repaired SYN-007 in synthesis/20-commentary.tex: deleted the opening self-description and the paragraph listing the sections, method and last section, and cut the closing paragraph's three 'rests on ... finds' sentences, keeping the sentence on what the interpretations agree about; no argument changed. Also cleared advisories SYN-004 (overview Literal row), SYN-005 (three register lapses) and SYN-008 (Ephesians 5:27 quotation marks); SYN-006 left because the study supplies no description of either Vulgate edition. Recorded iteration 2 in research/production-review.md. Refresh, content, component (with aux), preflight (with provenance) and web-edition checks pass; scratch pdfLaTeX build is 12 pages, no overfull boxes, page markers on pages 1, 2, 3-4 and 5."
+}

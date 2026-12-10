@@ -1,0 +1,90 @@
+{
+  "admitted_passage_ids": "29 admitted rows. Added this stage: passage.john-chrysostom.homilies-on-ephesians.1860-migne-pg62.homily-01 (binding 92, previously not-commentary). The other 28 are unchanged.",
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/research/source-dispositions.toml",
+  "binding_changes": "None by this stage. The research's changes to bindings 16, 18, 24 and 60 and its new bindings 86-92 were checked: each names a registered record and pins its current fingerprint (the source-dispositions check passes), and the quoted wording matches the bytes.",
+  "checks": {
+    "binding-digests": "ok (92)",
+    "make -k check-sources": "Fails only at check-publication-inventories, as at iterations 0-2: claude-publications-v1.toml lacks this leaf and pins stale hashes for three propers/registry files, which awaits installation. Every other target ran under -k and passed: septuagint, source graph, containment, author standing, formulary loci, held-corpus audit, catena collection, proper-chronology and generated-documents freshness.",
+    "source-dispositions --mode source": "pass (rc=0)",
+    "tools/source-library validate": "valid",
+    "tpt source-reader structure --strict / --strict --check": "pass / current (50646 files)",
+    "wording re-check": "Douay-Rheims Ps 86:2-4, Is 61:1, Eph 5:27, Jer 1:5, John 1:29, Acts 3:15, Rom 16:20, Gal 3:27, Apoc 21:2 match the binding contexts. NPNF I.13 lines 5199-5229 and 5288-5291 and note 176 (artifact 54274dd9...) match. PG 62 homily-01 Greek (041a0f1c...) matches the binding 92 context. Each file's SHA-256 matched."
+  },
+  "deferred": {
+    "32 irenaeus-adversus-haereses-5-19-1-ocr": [
+      "passage-record",
+      "scripture-extent-review"
+    ],
+    "48/49 ineffabilis-deus-english/latin-1855": [
+      "author-standing",
+      "passage-record",
+      "catena-scope"
+    ],
+    "56 chrysologus-sermo-143": [
+      "scripture-extent",
+      "clean-text",
+      "passage-record"
+    ],
+    "58 augustine-de-praedestinatione-35-37": [
+      "passage-record",
+      "text-date",
+      "original-link"
+    ],
+    "63 augustine-enarrationes-97-1-4-latin": [
+      "passage-record",
+      "text-date",
+      "english-link"
+    ],
+    "65 jerome-letter-22-21": [
+      "passage-record",
+      "scripture-extent-review",
+      "original-link"
+    ],
+    "73 augustine-de-genesi-contra-manichaeos-2-18-28": [
+      "lawful-retained-text",
+      "passage-record",
+      "text-date",
+      "english"
+    ],
+    "77, 80-82 bede-homiliae-evangelii-pl94-1-1 (OCR and leaves n12-n14)": [
+      "clean-text",
+      "passage-record",
+      "text-date"
+    ],
+    "79 chrysologus-sermo-140": [
+      "clean-text",
+      "passage-record",
+      "natural-extent"
+    ],
+    "85 chrysologus-sermo-140-leaf-n289": [
+      "clean-text",
+      "passage-record",
+      "natural-extent"
+    ]
+  },
+  "disposition": "PASS",
+  "disposition_counts": "92 rows: 29 admitted, 14 deferred, 1 rejected, 45 not-commentary, 3 lead",
+  "driver_notes": [
+    "Files changed by this stage: research/source-dispositions.toml (row for binding 92 only) and research/scope.md (sections 1, 4 and 10). No file under src/sources/ was changed, and no study-draft file was touched.",
+    "Advisory STU-014 is cleared by research iteration 3's new and widened Douay bindings, verified here. The research side of STU-012 is in scope.md section 9. This stage did nothing more for either."
+  ],
+  "iteration": 3,
+  "other_edits": [
+    "research/source-dispositions.toml row chrysostom-homily-1-on-ephesians-pg62-greek (binding 92): relationship and disposition changed from not-commentary to direct-exegesis/admitted, passage_ids added and reason rewritten. binding_sha256 and source_fingerprint are unchanged.",
+    "research/scope.md: section 1, the iteration-3 'Records changed' sentence now records the correction; section 4 has two new bullets (Chrysostom's Greek at Eph 1:4-6; the Douay-Rheims verses outside the appointed passages); section 10 has a 'Source registration (iteration 3)' bullet."
+  ],
+  "registered": {
+    "corrected_records": [],
+    "new_records": [],
+    "passages": []
+  },
+  "rejected": {
+    "55 bede-homiliae-evangelii-pl94-27": [
+      "attribution",
+      "originality",
+      "natural-extent"
+    ]
+  },
+  "stage": "source-registration",
+  "summary": "Research iteration 3 fetched nothing and created no src/sources record, so nothing new needed registration. I reconciled its binding changes (16, 18, 24 and 60 changed; 86-92 added) against the registered bytes. The ten Douay-Rheims verses, the NPNF I.13 Chrysostom sentences and note 176, and the PG 62 Greek all match, and every file's SHA-256 matched its artifact. One disposition was untruthful and I corrected it: binding 92 (the PG 62 Greek of Homily 1) had been classed not-commentary, but it is a verified Catena fragment of Chrysostom's own exposition with a validated edge at Eph 1:1-10, so its row is now admitted (direct-exegesis), naming that passage. The handoff check, source-library validate and the strict source projection pass."
+}

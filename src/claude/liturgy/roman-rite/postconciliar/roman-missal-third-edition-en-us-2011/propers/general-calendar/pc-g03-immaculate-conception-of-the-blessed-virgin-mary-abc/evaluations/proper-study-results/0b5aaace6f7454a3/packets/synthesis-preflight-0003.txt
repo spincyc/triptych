@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v21
+WORKFLOW_DIGEST: e49c29fd1786b5d6288c0497d85ac0abe0afb96d9508dca1824c68def1bd8eef
+RUN_ID: 0b5aaace6f7454a3
+COMMIT: b8721dcd8305b2e6b9dc9232556522fd4589a3a2
+STAGE: synthesis-preflight
+ITERATION: 3
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-08","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc","provider":"claude","research_handoff":"none"}
+DOCUMENT_ROOT: src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"WEB-002","location":"build/web/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc.md L392; source sections/50-church-without-spot.tex 73-78","problem":"The third interpretation's difficulty opens by staging an objector and a question of lawfulness: 'The communion antiphon does something a careful reader may question... Is it lawful to put one woman in the place of the whole people of God?' The difficulty is real and is the one this interpretation begins from (L25). But 'a careful reader may question' and 'lawful' put the liturgy's own text in a defense dock. 'Speaking from within the tradition' asks for real difficulties to be answered from inside the faith, without a staged objection. 'Let emphasis come from content' rejects a question answered in the next breath. This is a single instance, so the finding is advisory.","required_result":"State the difficulty as the texts raise it, without an imagined questioner or a question of lawfulness, and keep the answer that follows. For example: 'Where the psalm says \"city of God\", the antiphon says \"Mary\". ... The application is the liturgy's own, and it sings of one woman words spoken of the whole city.' Or: 'The antiphon gives to Mary what the psalm says of the city of God, which Augustine and Jerome read as the Church.'","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

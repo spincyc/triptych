@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v21
+WORKFLOW_DIGEST: e49c29fd1786b5d6288c0497d85ac0abe0afb96d9508dca1824c68def1bd8eef
+RUN_ID: 0b5aaace6f7454a3
+COMMIT: b8721dcd8305b2e6b9dc9232556522fd4589a3a2
+STAGE: research-preflight
+ITERATION: 2
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-08","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc","provider":"claude","research_handoff":"none"}
+DOCUMENT_ROOT: src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-014","location":"research/interpretations.md, Reading 2 difficulty bullet 'The Jeremiah precedent shows what the feast's doctrine is not' (line 124), read against the Bede bullet at line 117 and scope.md section 5 item 2 (line 61).","problem":"Line 124 groups 'Bede's cleansing at the Annunciation' with Bernard and Aquinas under 'one model: a stain contracted, then a sanctification that removes it'. The research's own report of Bede (line 117, Hom. I.1, PL 94) says something narrower. The Spirit cleansed her mind 'ab omni vitiorum sorde \u2026 quantum humana fragilitas sinit', which is a cleansing of the vices of the mind, as far as human frailty allows. Separately, all are conceived in iniquity except the Redeemer. Bede does not say that the Annunciation removed original sin. Treating his cleansing as a sanctification that removes a contracted stain is the editor's assimilation, and it is not labelled as such.","required_result":"Distinguish Bede from the Bernard and Aquinas model of sanctification in the womb. His cleansing is of the mind's vices at the Annunciation, and his general statement is that all but the Redeemer are conceived in iniquity. Alternatively, label the single model at line 124 as the editor's grouping.","severity":"advisory"},{"id":"RES-015","location":"research/scope.md section 9 'Author standing' (line 103), the sentence 'None of the censured points touches the Homilies on Luke.'","problem":"The sentence goes beyond the evidence it cites. In src/sources/inventories/author-standing-v1.toml, the Origen row records the Council of Alexandria under Theophilus (400) as 'Condemnation of Origen's books', a condemnation of the books generally and not a list of points. Only the 543 anathemas are tied to De principiis. The inventory therefore does not support the claim that no censure touches the Homilies on Luke. No harm follows, because Origen is used only for the structural fact that \u03ba\u03b5\u03c7\u03b1\u03c1\u03b9\u03c4\u03c9\u03bc\u03ad\u03bd\u03b7 occurs nowhere else.","required_result":"Delete the sentence, or restate it to match the row: the 400 condemnation names his books generally, the 543 anathemas name propositions from De principiis, and Origen is used here only for a structural fact and counted among no reading's authors.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

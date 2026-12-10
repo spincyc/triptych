@@ -1,0 +1,89 @@
+{
+  "admitted_passage_ids": "29 admitted rows, unchanged this stage, including passage.john-chrysostom.homilies-on-ephesians.english-npnf13-ccel-web-2026-09-05.homily-01 (binding 60) and passage.john-chrysostom.homilies-on-ephesians.1860-migne-pg62.homily-01 (binding 92). The English passage text contains both newly quoted sentences, and its Catena edge is Eph 1:1-10.",
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/research/source-dispositions.toml",
+  "binding_changes": "None by this stage. Research iteration 4 changed the contexts of binding 58 (Augustine, chapters 36-37 sentences), 60 (Chrysostom English, whole predestination sentence; 1:6 widened to lines 5272-5296) and 92 (PG 62 Greek, whole sentence). Each still names a registered record and pins its current fingerprint (tools/source-library fingerprint: d7f7703e..., 185d104d..., fcf8203b...).",
+  "checks": {
+    "binding-digests": "ok (92 bindings, 92 rows, 0 pin mismatches, every binding has a row)",
+    "make -k check-sources": "Fails only at check-publication-inventories, as at iterations 0-3. claude-publications-v1.toml lacks this leaf and pins stale hashes for three postconciliar propers/registry files, which awaits installation. Every other target passed under -k.",
+    "source-dispositions --mode source": "pass (rc=0)",
+    "tools/source-library validate": "valid",
+    "tpt source-reader structure --strict / --strict --check": "pass / current (50646 files)",
+    "wording re-check": "NPNF I.13 (54274dd9..., matched): lines 5214-5216 whole sentence; line 5279 'let us abide therein'. PG 62 Homily 1 passage (artifact 041a0f1c..., matched; transcription segments equal artifact lines): 'Ou gar apo ponon oude katorthomaton touto ginetai, all' apo agapes; oute apo agapes monon ...', ex amphoteron, eperastous epoiese, tekmerion kai tes auton aretes, dokimous exelexato, dei meinai hagious, meinomen en aute. NPNF I.5 (bf3dd167..., matched): 'grace by grace' line 50215 in ch. 36 (50188-50235); 'praise of His glory, and, of course, holy and immaculate' lines 50257-50259 in ch. 37 (50236-50270), inside segment lines 48403-50545."
+  },
+  "deferred": {
+    "32 irenaeus-adversus-haereses-5-19-1-ocr": [
+      "passage-record",
+      "scripture-extent-review"
+    ],
+    "48/49 ineffabilis-deus-english/latin-1855": [
+      "author-standing",
+      "passage-record",
+      "catena-scope"
+    ],
+    "56 chrysologus-sermo-143": [
+      "scripture-extent",
+      "clean-text",
+      "passage-record"
+    ],
+    "58 augustine-de-praedestinatione-35-37": [
+      "passage-record",
+      "text-date",
+      "original-link"
+    ],
+    "63 augustine-enarrationes-97-1-4-latin": [
+      "passage-record",
+      "text-date",
+      "english-link"
+    ],
+    "65 jerome-letter-22-21": [
+      "passage-record",
+      "scripture-extent-review",
+      "original-link"
+    ],
+    "73 augustine-de-genesi-contra-manichaeos-2-18-28": [
+      "lawful-retained-text",
+      "passage-record",
+      "text-date",
+      "english"
+    ],
+    "77, 80-82 bede-homiliae-evangelii-pl94-1-1 (OCR and leaves n12-n14)": [
+      "clean-text",
+      "passage-record",
+      "text-date"
+    ],
+    "79 chrysologus-sermo-140": [
+      "clean-text",
+      "passage-record",
+      "natural-extent"
+    ],
+    "85 chrysologus-sermo-140-leaf-n289": [
+      "clean-text",
+      "passage-record",
+      "natural-extent"
+    ]
+  },
+  "disposition": "PASS",
+  "disposition_counts": "92 rows: 29 admitted, 14 deferred, 1 rejected, 45 not-commentary, 3 lead",
+  "driver_notes": [
+    "Files changed by this stage: research/scope.md (section 10 only). Nothing under src/sources/ and no study-draft file was touched.",
+    "Advisory STU-014 remains cleared by Douay bindings 14-24 and 86-91. Research iteration 4 cleared RES-020. The other advisories concern study prose and do not belong to this stage."
+  ],
+  "iteration": 4,
+  "other_edits": [
+    "research/scope.md section 10: new bullet 'Source registration (iteration 4)' recording the reconciliation and the line-level checks. No other research record was changed; source-bindings.toml and source-dispositions.toml are byte-identical to their state after research iteration 4."
+  ],
+  "registered": {
+    "corrected_records": [],
+    "new_records": [],
+    "passages": []
+  },
+  "rejected": {
+    "55 bede-homiliae-evangelii-pl94-27": [
+      "attribution",
+      "originality",
+      "natural-extent"
+    ]
+  },
+  "stage": "source-registration",
+  "summary": "Research iteration 4 fetched nothing and created no src/sources record, so nothing new needed registration. I checked its changes to bindings 58, 60 and 92 against the registered bytes. Augustine De praed. sanct. 36-37 (NPNF I.5), Chrysostom Homily 1 (NPNF I.13 lines 5214-5216 and 5279) and the PG 62 Greek clause all match, and every file's SHA-256 matched its artifact. All 92 disposition pins equal the current binding digests, so no row needed correcting. I recorded the reconciliation in scope.md section 10. The handoff check, source-library validate and the strict source projection pass."
+}

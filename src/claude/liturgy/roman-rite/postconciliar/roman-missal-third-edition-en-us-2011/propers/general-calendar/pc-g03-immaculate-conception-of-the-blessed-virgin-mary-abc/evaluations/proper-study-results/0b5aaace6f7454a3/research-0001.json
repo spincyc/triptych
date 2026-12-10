@@ -1,0 +1,35 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/research/interpretations.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-001",
+      "note": "Each witness's reading is now stated at its locus: Jerome's lemma Ipse servabit corrected to conteret and applied with Rom 16:20 to believers; Augustine's feminine ipsa in De Gen. ad litt. XI.36 and De Gen. c. Man. II with illa observat caput eius; Justin without any Gn 3 text; Irenaeus V.21.1 'He shall be on the watch'. The 'what changes' step was re-derived so that the Hebrew and the rubric settle the pronoun and Jerome settles only the verb. Scope sections 3, 4 and 5.1, the Jerome QHG binding context and the disposition reasons were aligned.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-002",
+      "note": "The Liber III homily (OCR lines 24598-24720) was identified as a pseudo-Bede cento of Gregory, Hom. in Ev. 34.8 and Ambrose II.8-9; its running head was checked on page image n170. Its binding is now role context and its disposition rejected, and it is used for nothing. Bede's genuine Hom. I.1 (OCR lines 540-913) was read whole, collated on page images n12-n14, bound as binding 77 with a deferred disposition, and used in Readings 1-3, including his reservation of conception without iniquity to Christ. Gregory 34.8 is bound as binding 78, not-commentary. Every Bede entry in the reading tables was rechecked.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-003",
+      "note": "Jerome on Eph 1:4 is now credited only with what 1.1.4 says: election pertains to foreknowledge and is not for prior merit; holiness is acquired by will and virtue after election; immaculatus is not sanctus; Jeremiah was sanctified in the womb. The difference from Augustine is recorded as a real one. The Reading 2 difficulty now addresses Jerome's immaculatus against the orations' 'immaculate', and the Jeremiah precedent as it appears in Bernard, Letter 174 section 2, and Aquinas III q. 27 a. 1 corpus and a. 2 ad 1. The Aquinas binding's loci were widened to those divisions.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-004",
+      "note": "Origen's three censures (231-232, 400, 543) are recorded in interpretations.md, scope section 9, his binding context and his disposition reason. His use is limited to the structural uniqueness of kecharitomene. He is removed from the Principal Fathers and saints row and from every reading's author count. The claim that the greeting was kept for Mary alone now rests on Ambrose II.8.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-005",
+      "note": "In src/sources/chronology/orientation.yaml the Is 61:10 entry's label is now 'The speaker rejoices in God'. Its basis now describes the verse's joy and its ground, being clothed with salvation, without naming any liturgical role. No date, scope or source changed. The record check still reports the leaf current. The orientation-v4 annotations and chronology-table.tex were regenerated and pass --check, and the Entrance row now opens 'The speaker rejoices in God. Traditional attribution: ...'. scripture-chronology validate and make check-proper-chronology-current pass. Scope section 7 now states what was done. The Advent III B leaves were not opened or regenerated.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": "Records written: research/interpretations.md, research/scope.md, research/context.md (RES-006 marked as unbound corroboration), research/source-bindings.toml (contexts revised; binding 55 now the pseudo-Bede cento as context; Aquinas loci widened; new bindings 77 Bede Hom. I.1, 78 Gregory Hom. in Ev. 34.8, 79 Chrysologus Sermo 140), research/source-dispositions.toml (reasons and loci revised, RES-007 locus corrected, rows 77-79 added, every binding_sha256 refreshed from binding-digests), research/chronology-annotations.tex and research/chronology-table.tex (regenerated). The shared file changed under the driver's clearance is src/sources/chronology/orientation.yaml, Is 61:10 label and basis only. Retrieval receipts and bytes for source-registration are in <worker-scratch>/research-0001/dl/ia/: meta.json (IA metadata for patrologiaecursu0094mign), pl94_djvu.xml (SHA-1 56f069d0... matches the IA metadata; used only for leaf mapping), PL 94 page images n12.jpg, n13.jpg, n14.jpg, n169.jpg and n170.jpg (n141.jpg was fetched and not used), PL 52 page image pl52-n289.jpg (pl52-n288.jpg and pl52-n290.jpg were used only to locate the leaf), and pl52_pn.json. URLs, sizes and SHA-256 values are in scope.md section 10. The page images are not yet registered. Bindings 77 and 79 are deferred with clean-text and passage-record criteria that name them. Checks run: tools/source-library validate (valid); proper-chronology record --check and annotations --check (current); scripture-chronology validate (valid); make check-proper-chronology-current (OK, 18 tests); _proper_study.py source-dispositions --mode source (passes after the final digest refresh).",
+  "stage": "research",
+  "summary": "Repaired the five blocking research findings from the bound texts reread at their loci, and regenerated the leaf's orientation-v4 chronology after making the shared Is 61:10 orientation label role-neutral. Reading 1's Gn 3:15 difficulty was re-derived: Jerome corrects servabit to conteret and does not decide the pronoun; Augustine's Latin is feminine in both loci, with a moral reading; Justin quotes no Gn 3 text. The pseudo-Bede Liber III cento was withdrawn, and Bede's genuine Hom. I.1 was read and bound in its place. Jerome on Eph 1:4 is credited only with what his locus says, with his difference from Augustine and the Jeremiah precedent addressed. Origen's censures are recorded and his use is limited to structural evidence. The advisories RES-006 to RES-012 were also cleared in the same files."
+}

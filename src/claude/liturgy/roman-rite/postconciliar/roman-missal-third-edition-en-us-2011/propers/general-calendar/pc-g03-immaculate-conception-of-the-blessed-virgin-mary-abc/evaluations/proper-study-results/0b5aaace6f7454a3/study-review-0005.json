@@ -1,0 +1,462 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "STU-037",
+      "location": "sections/40-full-of-grace-redemption.tex lines 135-138 (opening of 'The objection of Bernard and Thomas Aquinas', rewritten this round)",
+      "problem": "The repair joins the study's own doctrinal statement to a narrative clause under one fronted 'In the first reading': 'In the first reading the man and the woman hide from God after their sin, and their descendants are conceived in that condition.' Read straight through, the sentence places the transmission of original sin by conception in Genesis 3:9-15, 20, which does not say it. In the earlier form the doctrinal statement had a sentence of its own. The narrative clause is also imprecise for the reading as appointed: verses 9-15 and 20 give only the man's 'I hid myself' (v. 10). Both hide in v. 8, which the Lectionary omits and the scope appendix lists as omitted. An isolated instance.",
+      "required_result": "Keep the narrative to what the reading tells, and give the doctrine its own sentence and subject. For example: 'In the first reading the man tells God that after eating from the tree he hid himself. The Church confesses that the descendants of the first parents are conceived in the condition of that sin. Christ was conceived free of it, and the prayers of this Mass say that God kept Mary alone of the rest from it.' Or, more briefly: 'In the first reading the man hides from God after his sin. His descendants are conceived in that condition; Christ was conceived free of it, and the prayers of this Mass say that God kept Mary alone of the rest from it.'",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-038",
+      "location": "sections/60-comparison.tex line 34, against the 'Texts most used' row at line 28",
+      "problem": "'The first and the third interpretations rest chiefly on the Lectionary and the antiphons; the second rests on the prayers.' This contradicts the table six lines above, which gives the third 'The two antiphons and the Preface'. The third interpretation's answer to its own difficulty comes from the Preface ('the Preface calls her the Church's beginning', sections/50 lines 80-83) and the Collect (line 84). The first also draws on the Collect, the Prayer over the Offerings and the Prayer after Communion (sections/30 lines 185-196). So the sentence's contrast, prayers for the second and not for the others, is untrue as a comparison. The concise study's author reported this upstream in research/production-review.md (derive-synthesis entry, line 394) and did not carry the sentence over.",
+      "required_result": "Make the sentence agree with the table, or cut it and begin the paragraph at 'Only the second takes up Aquinas's objection'. For example: 'The first rests chiefly on the first reading and the Gospel, and the third on the two antiphons and the Preface. Only the second takes up Aquinas's objection ...'",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-039",
+      "location": "sections/40-full-of-grace-redemption.tex lines 23-26 (Ambrose, Expositio in Lucam II.8)",
+      "problem": "'Mary, he says, was troubled because \"she wondered at the new form of blessing, read nowhere, never found before\"'. Ambrose does not give the wonder as the cause of her trouble. On Luke 1:29 he says that she pondered the greeting with modesty because she trembled, and with prudence because she wondered at the new form: 'Et ideo cum verecundia; quia pavebat: cum prudentia; quia benedictionis novam formulam mirabatur' (passage record luke-1-28-29, line 10). The study turns his account of her prudent pondering into a cause of her fear. The point the study needs, that the greeting was new and kept for Mary alone, stands.",
+      "required_result": "Report Ambrose's reasoning as he gives it. For example: 'Mary, he says, pondered the greeting with modesty, because she trembled, and with prudence, because \"she wondered at the new form of blessing, read nowhere, never found before\".'",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 5,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/00-opening.tex",
+          "references": [
+            "instance/manifest.md",
+            "propers/verified.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "appointed-texts",
+          "kind": "appointed-text",
+          "path": "sections/10-appointed-texts.tex",
+          "references": [
+            "propers/verified.md",
+            "research/context.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "appointed-texts"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "treatment",
+          "kind": "proper-treatment",
+          "path": "sections/20-element-by-element.tex",
+          "references": [
+            "research/scope.md",
+            "research/context.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "appointed-texts"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "new-eve-enmity",
+          "kind": "interpretive-lane",
+          "path": "sections/30-new-eve-enmity.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "appointed-texts"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "full-of-grace-redemption",
+          "kind": "interpretive-lane",
+          "path": "sections/40-full-of-grace-redemption.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "appointed-texts"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "church-without-spot",
+          "kind": "interpretive-lane",
+          "path": "sections/50-church-without-spot.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "new-eve-enmity",
+            "full-of-grace-redemption",
+            "church-without-spot"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "comparison",
+          "kind": "front-matter",
+          "path": "sections/60-comparison.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "chronology",
+          "kind": "terminal-apparatus",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "resolution",
+          "kind": "terminal-apparatus",
+          "path": "sections/80-liturgical-resolution.tex",
+          "references": [
+            "instance/manifest.md",
+            "research/context.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "scope",
+          "kind": "terminal-apparatus",
+          "path": "sections/90-scope.tex",
+          "references": [
+            "research/scope.md",
+            "propers/verified.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "references",
+          "kind": "terminal-apparatus",
+          "path": "sections/95-references.tex",
+          "references": [
+            "research/source-bindings.toml",
+            "research/scope.md"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc",
+      "element_keys": [
+        "entrance-antiphon",
+        "collect",
+        "first-reading",
+        "responsorial-psalm",
+        "second-reading",
+        "acclamation",
+        "gospel",
+        "prayer-over-offerings",
+        "preface",
+        "communion-antiphon",
+        "prayer-after-communion",
+        "solemn-blessing"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Irenaeus of Lyons",
+            "Justin Martyr",
+            "Jerome",
+            "Bede",
+            "Peter Chrysologus",
+            "Bernard of Clairvaux",
+            "Augustine of Hippo"
+          ],
+          "carrying_authors": [
+            "Irenaeus of Lyons",
+            "Jerome",
+            "Bede",
+            "Peter Chrysologus"
+          ],
+          "component_keys": [
+            "new-eve-enmity"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "new-eve-enmity",
+          "senses": [
+            "allegorical",
+            "anagogical",
+            "literal",
+            "moral"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Peter Chrysologus",
+            "Bede",
+            "Bernard of Clairvaux",
+            "Augustine of Hippo",
+            "Jerome",
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Peter Chrysologus"
+          ],
+          "component_keys": [
+            "full-of-grace-redemption"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "full-of-grace-redemption",
+          "senses": [
+            "allegorical",
+            "anagogical",
+            "literal",
+            "moral"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Augustine of Hippo",
+            "Jerome",
+            "Bede"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Augustine of Hippo",
+            "Jerome",
+            "Bede"
+          ],
+          "component_keys": [
+            "church-without-spot"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "church-without-spot",
+          "senses": [
+            "allegorical",
+            "anagogical",
+            "literal",
+            "moral"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "chronology-page",
+        "commentary": "commentary",
+        "inventory": "inventory",
+        "overview": "overview",
+        "themes": "themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc",
+    "files": {
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/generated/scriptural-date-location.tex": "a6746ef5dcb98f449528603d1ac70a415eba65c671bd990ddcf5330546a0aa88",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/instance/manifest.md": "f0bfe46b356b5ac97a81bfcee2235c58a48d866e04785eff7de67452d6e62a1d",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/main.tex": "3f91ad3be705c0788c6a96f5798c7c9391a30b095977c44ede0fa7da1c73a3f1",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/propers/verified.md": "5920504390985e9ab3e8a1321c431b55a6f2d77916f857608952409c68321507",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/research/chronology-annotations.tex": "59b0fac3c1fd1aee4ab7dea1a0d611ae0692f2f98828b8f869dfa8c7f46c3013",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/research/chronology-table.tex": "e31e631cb069fd8f6d2b9f3c9fb82fac36d9e454a76def90adbfba48cca0b9b8",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/research/context.md": "8b573a6a8b7998a147ddd9170f99f07f699430bc6a471c4c91d3a25b3a104162",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/research/interpretations.md": "e3ff11dc33a3bd466e631b342fff0f7df52bc4e7147a1fa324762eaf35790229",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/research/scope.md": "a636aa7bdb23c79b58f6c9934b47bd1be8b3b5c6900ddd79ff2a580daeef565e",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/research/source-bindings.toml": "cbf4dcff4e2e10063ab60c4fae00b21b83485c116b8cea2a6b10e37c8c5141a9",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/00-opening.tex": "73efb7ef67ea78ebf548f9ff21a9da1c093e3da03a6ab68c09d748453956d358",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/10-appointed-texts.tex": "5c2eb906fa6b927dc370987b2655c0786e0fb073f360bc72c926a9d310387bd0",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/20-element-by-element.tex": "96da6094198b4f48cf2f073a1915b84fe53090bdd0eb8fb640420b11e3993143",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/30-new-eve-enmity.tex": "91e2d5988b345b7ebf2b53d309286b8a488c87e5838ab04c773532eabf66d8ed",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/40-full-of-grace-redemption.tex": "39bdcc79e7ff1c083fca9dd25b91943c8e1d7170b8eeaa640cdbfe88d9a80e21",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/50-church-without-spot.tex": "3503e171466c8fb7fb9fe2ce481a476f743ff8a6ca91676a708b88f6e8a3a2be",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/60-comparison.tex": "9c9874b2e5b0e85b09386a0a8e676d1129565e5173f31d8a72c83aac689bb4b1",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/80-liturgical-resolution.tex": "85518d4d18af7be012e217b29a03a9218f74e09ecb73eeaa7a6fb07754f7439c",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/90-scope.tex": "75121e692ee3645020d24f2aea7dd24b7b465d5c4f33c1d43fb4422a56d1e8f3",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/95-references.tex": "f6900bef5b4c8457c22bc1f9eada741854e30f4f8487c711026b3dba32fb2f00",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "21",
+            "e49c29fd1786b5d6288c0497d85ac0abe0afb96d9508dca1824c68def1bd8eef",
+            "0b5aaace6f7454a3",
+            "b8721dcd8305b2e6b9dc9232556522fd4589a3a2",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "claude",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "Cold review of the expansive study (main.tex and its sections) of the Claude postconciliar PC-G03-ABC leaf, sealed inputs hash-matched to REVIEW_INPUTS. The one study change this round, the revised opening of 'The objection of Bernard and Thomas Aquinas' (sections/40 lines 135-143, the SYN-001 repair), is accurate and agrees with the rest of the study: Christ conceived free of the fall's condition, Mary alone of the rest kept from it (Prayer after Communion, singulariter, as the canonical owner's audit records), and Bernard's premise left to Bernard. The rest of section 40 was reread and its quotations spot-checked at their loci: Ambrose II.8 and II.17 (Latin passage records), Augustine De praedestinatione sanctorum 36-37 (NPNF I.5) and Chrysostom Homily 1 on Ephesians (NPNF I.13); Jerome on Eph 1:4, Bede Hom. I.1 and Chrysologus Sermon 140 against their binding transcriptions. Consequential-difficulty test: Bernard, Letter 174 sections 2 and 5-8 (Eales LXV, tracked text lines 8344-8509), and Aquinas, ST III q.27 a.1 corpus and a.2 corpus, replies 2 and 3 (Leonine Latin, tracked text lines 7-21). Both Doctors' inferences are reported faithfully: Bernard's Jer 1:5 distinction, his two refused answers and his reservation of holy conception to Christ; Aquinas's sanctification after animation lest she not need Christ as universal Saviour. The study then teaches the answer intelligibly from the Collect's praevisa and the definition's intuitu meritorum: preservation as redemption given in advance, nearest Bernard's second answer. Outcome: the inference holds at the loci. Mechanical checks rerun and passed: document-types refresh --check, every research-edition content-preflight check including provenance-matches-run, _proper_study.py content check (presentation, format, authority, orientation-v4) and check-proper-components content phase. Limits: no print build or page count was made this round (the change does not move the 27-page scratch count recorded at iteration 3), and the synthesis files, generated page-2 file and [document.synthesis] table in REVIEW_SCOPE are outside this stage's sealed inputs and were not judged. Verdict PASS. Three advisories, none blocking."
+}

@@ -1,0 +1,20 @@
+{
+  "bootstrap_version": 1,
+  "instructions": "EXECUTION POLICY: PROGRAM GATE\n\nThis stage is run by tpt. Do not start any subagent for it.\n\n1. This stage is a program gate. No AI worker runs it.\n2. Run: tools/tpt proper-study liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc advance 0b5aaace6f7454a3 --run-gate\n3. Follow the next packet tpt emits.\n4. Stop only at ACCEPTED or BLOCKED.",
+  "iteration": 0,
+  "normalized_args": {
+    "audience": "adult parish assembly",
+    "date": "2026-12-08",
+    "proper": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc",
+    "provider": "claude",
+    "research_handoff": "none"
+  },
+  "packet_hash": "bee4c4add3e8b397234ef13b21bbac20e14d15529e90bbb39f895ec57f6b5b23",
+  "packet_path": "build/tpt-runs/0b5aaace6f7454a3/packets/scope-gate-0000.txt",
+  "repo_commit": "b8721dcd8305b2e6b9dc9232556522fd4589a3a2",
+  "run_id": "0b5aaace6f7454a3",
+  "stage": "scope-gate",
+  "workflow_digest": "e49c29fd1786b5d6288c0497d85ac0abe0afb96d9508dca1824c68def1bd8eef",
+  "workflow_id": "proper-study",
+  "workflow_version": 21
+}

@@ -1,0 +1,238 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-008",
+      "location": "homily/10-homily.tex lines 17-22 ('He blames the woman, and the woman blames the serpent ... I will put enmities between thee and the woman') and lines 44-45 ('Mary's place is in the first half of the verse. She is the woman whom God sets against the serpent, and the one of whom the victor is born.')",
+      "problem": "Pedagogical order. The speech tells the Genesis scene with 'the woman' as the one who ate and blamed the serpent, that is, Eve, who is not named there. Four paragraphs later it states in the preacher's voice that Mary 'is the woman whom God sets against the serpent'. Only the compressed clause 'the one of whom the victor is born' gives the reason; the speech never says that the woman in the garden is Eve, and the support for hearing Mary in the promise (the Eve and Mary comparison, and Pius IX's report that the Fathers saw the Redeemer and his Mother pointed out together, lines 51-56 and 67-69) comes after the identification. The reviewed studies make this the first interpretation's governing question ('Who is the woman of Genesis 3:15?', sections/60-comparison.tex; sections/30-new-eve-enmity.tex lines 4-6). On one hearing, a parishioner who has just heard the woman blame the serpent meets the identification as an assertion before its reason. Isolated instance; the argument is not wrong and the listener recovers it within two minutes.",
+      "required_result": "Teach the step before relying on it, in one or two sentences at lines 44-45, without repeating it later. For example: 'In the garden the woman is Eve. But the woman whose offspring wins this war is the one of whom the victor is born, and Pope Pius wrote that the Fathers saw the Redeemer and his Mother pointed out together in these words. Mary's place, then, is in the first half of the verse: she is the woman whom God sets against the serpent.' Then lines 67-69 can begin from the enmity alone: 'He called her enmity eternal, and an eternal enmity has no break in it.' A shorter repair keeps lines 44-45 and adds only: 'In the garden the woman is Eve; the woman whose offspring crushes the serpent is the one of whom the victor is born.'",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 1,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "homily",
+          "kind": "homily",
+          "path": "homily/10-homily.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "homily/90-note.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc",
+      "element_keys": [
+        "entrance-antiphon",
+        "collect",
+        "first-reading",
+        "responsorial-psalm",
+        "second-reading",
+        "acclamation",
+        "gospel",
+        "prayer-over-offerings",
+        "preface",
+        "communion-antiphon",
+        "prayer-after-communion",
+        "solemn-blessing"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Irenaeus of Lyons",
+            "Justin Martyr",
+            "Jerome",
+            "Bede",
+            "Peter Chrysologus",
+            "Bernard of Clairvaux",
+            "Augustine of Hippo"
+          ],
+          "carrying_authors": [
+            "Irenaeus of Lyons",
+            "Jerome",
+            "Bede",
+            "Peter Chrysologus"
+          ],
+          "component_keys": [
+            "new-eve-enmity"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "new-eve-enmity",
+          "senses": [
+            "allegorical",
+            "anagogical",
+            "literal",
+            "moral"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Peter Chrysologus",
+            "Bede",
+            "Bernard of Clairvaux",
+            "Augustine of Hippo",
+            "Jerome",
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Peter Chrysologus"
+          ],
+          "component_keys": [
+            "full-of-grace-redemption"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "full-of-grace-redemption",
+          "senses": [
+            "allegorical",
+            "anagogical",
+            "literal",
+            "moral"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Augustine of Hippo",
+            "Jerome",
+            "Bede"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Augustine of Hippo",
+            "Jerome",
+            "Bede"
+          ],
+          "component_keys": [
+            "church-without-spot"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "church-without-spot",
+          "senses": [
+            "allegorical",
+            "anagogical",
+            "literal",
+            "moral"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "chronology-page",
+        "commentary": "commentary",
+        "inventory": "inventory",
+        "overview": "overview",
+        "themes": "themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc",
+    "files": {
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/homily.tex": "15df2ed5f31077d72daa7b447af4de280e33c93b7655de94a7849d1e1b8aa034",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/homily/10-homily.tex": "3fb88438ee49a913eac043ccea0e68996842cda275989e755c7a6ffe82c02abb",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/homily/90-note.tex": "4e7868143fd95382835b519b742b18f99bc83692e6ac0c104607caa90c2b53b7",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec",
+      "src/common/propers-homily.tex": "bd8098dbbd899d7942bad73ffbe7f7dba30d63d59df363a81745a8f68125499b"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "21",
+            "e49c29fd1786b5d6288c0497d85ac0abe0afb96d9508dca1824c68def1bd8eef",
+            "0b5aaace6f7454a3",
+            "b8721dcd8305b2e6b9dc9232556522fd4589a3a2",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "claude",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Cold review of the PC-G03 homily, 'The Grace That Went Before Her' (homily.tex; homily/10-homily.tex; homily/90-note.tex; the homily entries of research/production-review.md), at the sealed hashes, which match. I read the speech straight through as a single hearing, then checked every quotation and report against the registered witnesses: Douay-Rheims Gn 3:9, 10, 15, Ps 97:1, Lk 1:28, 34, 38, Eph 1:4, 6 and 5:27, Rom 16:20 (all exact); Ineffabilis Deus, 1855 Murphy English and Latin (the definition, 'at the first instant of her conception'; the Gn 3:15 paragraph, 'una cum Illo, et per Illum ... inimicitias exercens ... contrivit'); Irenaeus, Against Heresies V.21.1 and III.22.4, and Justin, Dialogue 100 (ANF); Augustine, En. in Ps. 97.1 (Latin) and De praed. sanct. 36 (NPNF); Chrysostom, Hom. 1 in Eph. on 1:6 (NPNF); Jerome, Quaest. hebr. in Gen. on 3:15 (PL 23); Bernard, Letter 174 sections 2 and 6 (Eales); Aquinas, ST III q.27 a.2, body and reply 2 (English Dominican); the Latin Collect and Prayer after Communion in the provider-neutral postconciliar propers record, and the owner's summaries of the Prayer over the Offerings and Preface. Every attribution holds, the preacher's own links are spoken in his voice and listed as his in the note, the note's loci, translations and review facts are accurate, and the argument (God's 'I will put enmities', the Collect's foreseen death answering Aquinas, Eph 1:4 and 1:6 with Gabriel's greeting, the Prayer after Communion's wounds) would not survive a change of readings. HOM-001 is repaired: the step to the first instant now rests on an enmity God announced before Mary existed and that has no break; HOM-002 to HOM-007 are cleared. Spoken count recomputed at 1,537 words, 89 sentences, mean 17.3, longest 30, about 11.8 to 12.8 minutes at 130 to 120 words a minute; the note claims no timed delivery and none was performed. The homily-edition content preflight passes. Limits: I did not retrieve the approved ICEL or Lectionary English, so overlap was judged from the Latin and the recorded wording; no print or web rendering was inspected. Verdict: PASS, with one advisory (HOM-008) on teaching who 'the woman' of Genesis 3:15 is before identifying her with Mary."
+}

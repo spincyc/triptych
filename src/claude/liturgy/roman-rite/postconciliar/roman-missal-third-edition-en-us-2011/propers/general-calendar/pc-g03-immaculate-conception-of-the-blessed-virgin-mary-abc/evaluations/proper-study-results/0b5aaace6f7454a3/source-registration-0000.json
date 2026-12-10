@@ -1,0 +1,113 @@
+{
+  "admitted_bindings": [
+    28,
+    29,
+    30,
+    31,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    50,
+    51,
+    52,
+    53,
+    54,
+    59,
+    60,
+    61,
+    62,
+    64
+  ],
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/research/source-dispositions.toml",
+  "binding_changes": "6: cataloged USCCB defbfd49 replaced by verified 1d8b51ca state; 63: locus 98.1-4 corrected to 97.1-4 (Vulgate-numbered edition); 70: Aquinas work lead replaced by sth4027-text reception binding; 71-76 added (Gutenberg English Aquinas, OSHB, De Gen. c. Man. as direct-witness, three NV states).",
+  "checks": {
+    "_catena.py check": "valid, fragments=29842",
+    "binding-digests": "ok (76)",
+    "make check-sources": "FAILS only at check-publication-inventories: claude-publications-v1.toml lacks the new pc-g03 publication and pins stale shas for the three propers/registry files modified by earlier stages; not a source-registration defect, left for the driver/source-inventory refresh. Every other check-sources target passes when run individually (septuagint, source-graph, containment, commentator-inventories, commentary-corpus, catena-accounting, proper-chronology-current, generated-documents-current, source-family-migration check).",
+    "source-dispositions --mode source": "pass",
+    "tools/source-library validate": "valid",
+    "tpt source-reader structure --strict / --check": "pass / current"
+  },
+  "deferred": {
+    "32 Irenaeus V.19.1 OCR": [
+      "passage-record",
+      "scripture-extent-review"
+    ],
+    "48/49 Ineffabilis Deus EN/LA": [
+      "author-standing (no Pius IX row)",
+      "passage-record (damaged OCR)",
+      "catena-scope"
+    ],
+    "55 Bede homily PL94": [
+      "clean-text",
+      "natural-extent (read stopped at Lk 1:32)",
+      "passage-record",
+      "text-date"
+    ],
+    "56 Chrysologus Sermo 143": [
+      "scripture-extent",
+      "clean-text",
+      "passage-record"
+    ],
+    "58 Augustine De praed. sanct. 35-37": [
+      "passage-record",
+      "text-date",
+      "original-link"
+    ],
+    "63 Augustine EnPs 97 Latin": [
+      "passage-record",
+      "text-date (augustinus.it chronology)",
+      "english-link"
+    ],
+    "65 Jerome Letter 22.21": [
+      "passage-record",
+      "scripture-extent-review",
+      "original-link"
+    ],
+    "73 De Gen. c. Man. II.18.28": [
+      "lawful-retained-text",
+      "passage-record",
+      "text-date",
+      "english"
+    ]
+  },
+  "disposition": "PASS",
+  "driver_notes": [
+    "research/context.md 'States read ... that the library does not hold' table and its 'Registration' bullet are now stale (the states are registered); context.md was not assigned to this stage and was not edited.",
+    "Makefile and propers/registry/* modifications in the worktree predate this stage."
+  ],
+  "iteration": 0,
+  "other_edits": [
+    "research/scope.md: section 1 registration note, Aquinas row corrected (corpus + ad 2), section 10 now records the registrations",
+    "src/sources/commentary/fragment-loci.yaml: two edges",
+    "docs/septuagint-index.md and docs/catena-collection.md regenerated for the new edges",
+    "src/sources/inventories/source-family-migration-v1.toml refreshed with --accept-canonical-catalog (bootstrap ledger, families=[])"
+  ],
+  "registered": {
+    "editions_artifacts": [
+      "edition.hebrew-bible.masoretic-text.oshb-morphhb-db6c5c9b / artifact wlc-genesis-xml-0526e5c9 (tracked, CC-BY-4.0; WLC text PD)",
+      "edition.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09 / sth4027-html-5194d64c (restricted) + sth4027-text-9c530903 (tracked PD Leonine derivative)",
+      "work.augustine.de-genesi-contra-manichaeos (new) / edition latin-augustinus-it-web-2026-12-09 / augustinus-it-liber-2-cf312d65 (remote, rights unresolved)",
+      "edition.united-states-conference-of-catholic-bishops.daily-readings.2026-12-09-page-for-2026-12-08 / lectionary-689-1d8b51ca (restricted)",
+      "nova-vulgata vatican-official-web artifacts liber-genesis-c7a864d1, epistula-ad-ephesios-5a50ea71, prophetia-malachiae-f856d7a1 (restricted)"
+    ],
+    "passages": [
+      "passage.justin-martyr.dialogus-cum-tryphone.ccel-web-2026-10-13.100 (edge Ps 21:4; Luke 1:35, 1:38)",
+      "passage.origen.homiliae-in-lucam.2026-12-03-latin-migne-wikisource.homily-6 (edge Luke 1:24-32)"
+    ]
+  },
+  "rejected": [],
+  "stage": "source-registration",
+  "summary": "Registered every research-read state not held, verified hashes/extents against bytes, rebound the leaf (76 bindings), and wrote 76 disposition rows: 28 admitted, 36 not-commentary, 9 deferred, 3 lead. The handoff check source-dispositions --mode source passes."
+}

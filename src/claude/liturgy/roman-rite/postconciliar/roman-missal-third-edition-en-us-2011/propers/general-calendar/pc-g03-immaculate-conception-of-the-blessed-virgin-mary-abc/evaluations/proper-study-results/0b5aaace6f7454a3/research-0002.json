@@ -1,0 +1,14 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/research",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-013",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 2,
+  "notes": "No new retrieval this iteration. The image read is the registered leaf n289 (SHA-256 4d7b75820e2bde8cf450224341791bb5db5e45a934704a7a32b720707bba1a6e, 1,282,903 bytes), copied from source-registration-0001/dl/pl52-n289.jpg to <worker-scratch>/research-0002/dl/pl52-n289.jpg with matching hash; crops of col. 576 lines 6-11 and footnote f are in research-0002/crops/. The OCR read is the registered artifact ia-djvu-ocr-098e5136 (hash matched). Files changed: research/source-bindings.toml (bindings 79 and 85 context), research/source-dispositions.toml (reasons and binding_sha256 of rows chrysologus-sermo-140 and chrysologus-sermo-140-leaf-n289), research/interpretations.md, research/scope.md. No source record under src/sources/ was edited; source-registration may wish to add the Lk 1:27 sentence to the notes of artifact ia-leaf-n289-4d7b7582, which currently name only the Lk 1:28 sentences and footnote f. Checks run after the edits: scripts/_proper_study.py source-dispositions --mode source (rc=0) and the research-preflight command check --phase research --require-source-dispositions --mode source --date 2026-12-08 (rc=0); both TOML files parse.",
+  "stage": "research",
+  "summary": "Repaired RES-013: read PL 52 col. 576 lines 6-11 and footnote f on the registered leaf n289 image (hash 4d7b7582... matched) and collated them with OCR lines 44648-44653 and 44693-44697. Transcribed and Englished Chrysologus's sentence on Lk 1:27 ('cui est in utero pignorata cum fieret') in the Sermon 140 and leaf n289 bindings, recorded the adopted construal ('when she was being formed') with its grammatical alternative ('when he was being made') and the reasons, described footnote f as the edition's report of Dominicus Mita's inference, kept apart and unused as the Father's claim, and revised interpretations.md (ground rule, Reading 1 claim, synthesis and limits, Reading 2 witnesses, answer, Gospel row and limits) and scope.md (§1, Gospel acclamation and Gospel rows, §5 item 2, §10) so that Chrysologus is credited only with betrothal to Christ from her formation, not preservation from sin or the 1854 definition. Updated both Sermon 140 disposition reasons and re-pinned their binding_sha256. Advisories RES-014 (Bede no longer grouped with the Bernard/Aquinas model) and RES-015 (Origen standing sentence restated to match the inventory row) were also cleared."
+}

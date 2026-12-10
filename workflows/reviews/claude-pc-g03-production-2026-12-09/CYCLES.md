@@ -5,13 +5,16 @@ Run `0b5aaace6f7454a3`, `proper-study` v21, provider `claude`, identity
 date 2026-12-08, audience "adult parish assembly". Seeded at commit
 `b8721dcd83` on 2026-12-09T12:35Z and accepted at 2026-12-10T04:51Z.
 Terminal disposition **ACCEPTED**, with no escalations: 74 packets, 74
-accepted results, 53 interventions. The engine's own record is to be
-archived in the leaf under `evaluations/proper-study-results/0b5aaace6f7454a3/`
-by `tools/proper-study-run-archive`. That archive is not yet written: the
-tool refuses intervention 0002, a driver host note that names a worker's
-scratch directory by its absolute path, and rewriting a recorded
-intervention waits on the maintainer's decision. This file is the driver's
-account of why the run went round, which the run directory does not state.
+accepted results, 53 interventions. The engine's own record is archived in
+the leaf under `evaluations/proper-study-results/0b5aaace6f7454a3/` by
+`tools/proper-study-run-archive` (receipt schema 8). Intervention 0002, a
+driver host note to source registration 0, named a worker's scratch
+directory by its absolute path, and five research results did too. The
+archive replaces that directory with `<worker-scratch>` in those six files
+and records their original and archived hashes; the native run is
+unchanged. The intervention opt-in was added to the tool for this run after
+it was accepted. This file is the driver's account of why the run went
+round, which the run directory does not state.
 
 The run is an independent Claude production. Its workers were closed to
 every provider's 1962 leaves for the feast, every other provider's

@@ -1,0 +1,506 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "STU-024",
+      "location": "sections/30-new-eve-enmity.tex, the whole interpretation (lines 1-260); natural place for the repair 184-190",
+      "problem": "The first interpretation, 'The Woman at Enmity with the Serpent', never mentions the second reading. Ephesians, Paul, and the words 'chose us in him before the foundation of the world' appear nowhere in section 30, either in its argument or in its four senses. Every other appointed element gets at least a clause there: the entrance antiphon at 192-194, the Collect and the Prayer over the Offerings at 184-188, the psalm at 69-75, the acclamation at 136-138, the Gospel at 84-142, the Preface at 76-77, the communion antiphon at 64-67, the Prayer after Communion at 188-190 and the solemn blessing at 119-121. The study-review contract requires each interpretation to engage the entire appointed formulary. The three-document profile requires every appointed element to contribute, and it says that a text the interpretation touches lightly 'gets a clause, not a manufactured role'. The manifest's new-eve-enmity lane lists second-reading among its element_keys. research/interpretations.md, Reading 1, gives the second reading a contribution, 'Chosen \"before the foundation of the world\": God's plan precedes the fall it repairs' (relation class: editorial proposal), and the study drops it. A reader of the first interpretation never learns what one of the Mass's three readings contributes to it.",
+      "repair_target": "study",
+      "required_result": "Where its argument can use it, the first interpretation gives the second reading at least a clause. The clause says what Ephesians 1 says. Any link to Genesis 3 is stated in ordinary words as an inference, credited neither to Paul nor to a Father. Reading 1 in interpretations.md already records the contribution, so no new research is needed. For example, after 30:188 ('... as the verse already says: \"I will put enmities\".'): 'The second reading places God's choice earlier still. Paul blesses God, who \"chose us in him before the foundation of the world\" (Ephesians 1:4). Heard after Genesis 3, his words put the remedy before the fault: the choice was made before the fall that the first reading tells.' Do not give the verse a Marian sense here; the second interpretation owns that question.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-025",
+      "location": "sections/40-full-of-grace-redemption.tex (no solemn-blessing clause; natural place 233-243); sections/50-church-without-spot.tex (no solemn-blessing clause; natural place 126-131)",
+      "problem": "Neither the second nor the third interpretation mentions the optional solemn blessing. research/production-review.md (iteration 1) records that this was deliberate: the blessing is left to the text-by-text section in those two interpretations. Both lanes still list solemn-blessing among their element_keys, and interpretations.md gives the blessing a contribution in each: for Reading 2, 'Through her we received the author of life'; for Reading 3, 'Her protection over the people, always and everywhere'. This is advisory because the blessing is optional, and an interpretation that leaves an optional formula to the text-by-text section does not misstate the Mass.",
+      "required_result": "If acted on, give the optional blessing a clause in each interpretation where the argument already stands, without assigning it a larger role. For example, after 40:241 (Ambrose, II.17): 'The optional solemn blessing speaks of her in the same way: through her the people received the author of life.' After 50:131: 'In the optional solemn blessing the people ask to know her protection always and everywhere, the protection of the one whom the Preface sets before them as advocate.'",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-026",
+      "location": "sections/30-new-eve-enmity.tex:192-194, 119-121; sections/50-church-without-spot.tex:133-136, 86-87; sections/40-full-of-grace-redemption.tex:241-243",
+      "problem": "In a few places the study sets an appointed text beside the argument and leaves out the reason it is there. editorial.md ('Plain is not flat') asks for the plain connection, and says the texts should not be left side by side. 30:192-194 sets the antiphon's 'hath clothed me' against Adam's 'I was naked, and I hid myself', but the point of the contrast is never stated; the paragraph is two sentences long and makes no claim. 50:133-136 closes the argument with Bede on 'blessed among women' and does not connect it to Ambrose's virgin-and-mother type or to the Church without spot. The lighter instances are 30:119-121, where the solemn blessing is dropped between Jerome and Bede; 50:86-87, where the Collect's dwelling and Psalm 86:2 are set together with 'and'; and 40:241-243, where the Preface's purpose clause follows Ambrose with no link. This is advisory: each clause says correctly what its text says, the light instances are legible, and 30:192-194 follows the wording that the iteration-1 review itself proposed.",
+      "required_result": "Each clause states the connection it implies, in ordinary words. For example: 30:192-194, 'Heard on this feast as Mary's voice, the entrance antiphon gives her what the man in the reading lacks. He says, \"I was naked, and I hid myself\"; she rejoices that God \"hath clothed me with the garments of salvation\".' 50:133-136, 'The Gospel acclamation keeps the words \"blessed art thou among women\". Bede explains her blessing by the two things Ambrose finds in the Church, virginity and motherhood: she is \"truly blessed among women\", since she alone had a mother's honour together with a virgin's beauty.' 30:119-121, 'The optional solemn blessing says the same in prayer: God willed to redeem the human race through the Virgin's childbearing.' 50:86-87, 'The Collect calls her a dwelling made ready for the Son, as the psalm calls Zion the place whose gates the Lord loves (86:2).'",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-027",
+      "location": "sections/40-full-of-grace-redemption.tex:257-260, 219-220; sections/50-church-without-spot.tex:120-121",
+      "problem": "Where the study marks its own inferences, two of the markings put the study itself in the sentence. 40:259-260: 'is this study's own step from the prayers to Paul'. 50:120-121: 'The inference is the study's own'. Both begin from 'No Father read here', which states the negative as a search. editorial.md asks for an inference to be marked 'in ordinary words where it is drawn'. Its house-voice section lists the editor's synthesis labelled in the body ('the join is the editor's') and a negative result told as its search ('consulted for this study') as defects, and these two sentences are the same forms with 'study' and 'read here'. 40:219-220 uses 'gloss' ('Augustine's gloss'), which 'Use the reader's words' lists as production vocabulary. The marking itself is right, and STU-018 asked for it; only its wording is at fault. 40:126-131 already marks the same step well ('it is a short step, though neither Paul's nor any Father's').",
+      "required_result": "Each inference is marked by its own wording (an 'if', or 'heard beside'), not by naming the study, and the negative names the Fathers quoted. For example: 40:257-260, 'None of the Fathers quoted above applies Ephesians 1:4 or 1:6 to Mary. Heard beside the Collect, Paul's grace \"in the Beloved\" describes her preservation: grace given through Christ before any stain.' 50:120-124, 'None of the Fathers quoted above joins these verses to Mary. But if Mary is the Church's beginning, as the Preface says, and was kept from every stain, as the Collect says, then the holiness that Ephesians 5 promises the whole Church at the end is given to her at her beginning.' 40:219-220, 'If the Collect is read with Augustine's words, ...'.",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-028",
+      "location": "sections/50-church-without-spot.tex:103-108",
+      "problem": "50:106 reports Jerome correctly: 'The healing in its wings is for those healed by penance' (Commentary on Malachi, PL 25: 'ut sanatos per poenitentiam portet in humeris suis'). Two lines later the inference widens this: 'the light Mary received is also the light by which all will be judged and healed'. Jerome makes the judging universal ('vera omnia judicabit') and the healing belong to the penitent. As written, the inference credits the combined reading with a universal healing that the paragraph has just denied.",
+      "required_result": "Keep Jerome's distinction in the inference. For example: 'If the two Fathers are read together, the light Mary received is also the light by which all will be judged and the penitent healed.'",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-029",
+      "location": "sections/00-opening.tex:45-46; sections/60-comparison.tex:29 (table, 'Fathers and saints', second column)",
+      "problem": "00:45-46 reads 'Thomas Aquinas raised that objection against the feast, and Bernard of Clairvaux opposed the feast on other grounds', and the comparison table lists 'Bernard and Aquinas against the feast'. Both make Aquinas an opponent of the feast. In ST III q. 27 a. 2 his redemption argument is the reply to objection 2, which concerns her purity, not the feast. Where the feast does come up (objection 3 and its reply), he says that the Roman Church tolerates it and that it 'is not to be entirely reprobated'; he reads it as a feast of her sanctification. 40:171-173 reports this correctly, so the opening and the table disagree with the body. Bernard did oppose the feast (Letter 174, sections 1 and 8). This is advisory: the body states Aquinas's position exactly, and the table's wording was proposed in the iteration-1 review's STU-021.",
+      "required_result": "Give Aquinas's objection the object it had. For example, 00:45-47: 'Thomas Aquinas raised that objection against her preservation from original sin, and Bernard of Clairvaux, writing against the feast itself, argued on other grounds.' 60:29: 'Bernard and Aquinas against her preservation at conception'.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 2,
+  "observations": [
+    {
+      "location": "Standing findings STU-003, STU-016, STU-017, STU-018 and the iteration-1 advisories",
+      "note": "All resolved. STU-003: 60:35-37 gives Aquinas the redemption objection (ST III q. 27 a. 2 ad 2) and Bernard the reservation of holy conception to Christ (Letter 174, section 7). STU-016: 40:104-113 gives Jerome's 'ad praescientiam Dei pertinet', that the chosen were not chosen 'quia erant sancti et immaculati' but to become so 'per opera atque virtutes', and 'sanctitas voluntate et studio comparatur', all at PL 26:446b-448b; 60 no longer restates the Ephesians 1:4 positions. STU-017: the paraphrases named at 40:30-32, 40:48-49, 40:132-133 and 50:67-69 are gone; each answer on Ephesians 1:4 is stated once (40:82-113) and compared once (40:115-116). STU-018: the 'already complete' claim now appears once (50:118-124) and is marked as an inference; the anagogical senses of the first two interpretations end on their own evidence; 40:251-279 follows interpretations.md Reading 2, with Chrysostom in his own order. STU-011, STU-013 and STU-019 to STU-023 are cleared as their required results asked."
+    },
+    {
+      "location": "Consequential-difficulty tests",
+      "note": "Reading 2, Ephesians 1:4. Checked against Jerome's commentary on Ephesians 1.1.4 (PL 26), Augustine's De praedestinatione sanctorum 36-37 (NPNF I.5) and Chrysostom's first homily on Ephesians (NPNF I.13). 40:76-116 teaches the question (chosen because holy, or so as to become holy?) and gives each Father's answer accurately: pass. Reading 2, the Doctors' objection. Checked against Bernard's Letter 174, sections 2 and 5-7 (Eales 1904), and Aquinas, ST III q. 27 a. 2, corpus, ad 2 and ad 3. 40:145-173 and 40:203-213 state Bernard's two refused answers, his conclusion and the definition's 'first instant' accurately: pass. Reading 1, Genesis 3:15b. Checked against Jerome's Hebrew Questions (PL 23), Augustine's De Genesi ad litteram XI.36 (CSEL 28.1), Bede's In principium Genesis 1.73-74 (PL 91) and Ineffabilis Deus, 'una cum Illo, et per Illum': pass. Reading 3, 'Mary' in place of 'city of God'. Checked against Jerome on Isaiah 61:10, Augustine's Enarrationes on Psalms 86.5 and 97.1-3, Jerome on Malachi 4:2-3 and Bede's Homily I.1 on Luke 1:35: pass, apart from STU-028."
+    },
+    {
+      "location": "Sources checked at their loci this round",
+      "note": "Accurate as quoted. Jerome: Ephesians 1:4 (PL 26), Isaiah 61:10, Malachi 4:2-3 (PL 25), and the Hebrew Questions on Genesis 3:15. Bernard: Letter 174, sections 1-8 (Eales), and Missus est II.3, II.4, III.2 and III.4 (Luddy). Augustine: De praedestinatione sanctorum 36-37 (including 'He hath shown us grace by grace'), Enarrationes 86.5 (Oxford) and 97.1-3 (Latin), and De Genesi ad litteram XI.36. Chrysostom: first homily on Ephesians (NPNF I.13). Chrysologus: Sermon 140 and the Mita note (PL 52). Bede: Homily I.1 (PL 94), including the corrected locator at Luke 1:35, and In principium Genesis 1.73, 1.74 and 1.78 (PL 91). Ambrose: Expositio in Lucam II.1-7, II.8 and II.17. Irenaeus: III.22.4, V.19.1 and V.21.1 (ANF). Aquinas: ST III q. 27 a. 2 (English). Ineffabilis Deus (1855 English). Not re-read this round: Augustine's De Genesi contra Manichaeos II.18.28 (the stored artifact is remote-only; it was checked at iteration 1) and Justin's Dialogue 100."
+    },
+    {
+      "location": "Checks, extent and limits",
+      "note": "tools/tpt check-content-preflight --edition research exited 0 for every check, including references-used, house-voice, section-references, structural-meta-labels and restricted-not-reproduced; it left the working tree unchanged. The body of sections 00-60 is about 11,800 words, consistent with production-review.md. The manifest's rights-limited mode agrees with the research records. No ICEL or Lectionary English was found reproduced: the orations are given by Latin incipit and description, and the Douay-Rheims carries its study-text notice. No authored sentence in sections 00-60 restates or contradicts a scriptural date. The production-review.md entry for iteration 2 is accurate where checked; binding 58 is the Augustine De praedestinatione segment it names. Sections 80, 90 and 95 were outside REVIEW_SCOPE and were not reviewed. No excluded leaf, provider tree or study of the feast was consulted."
+    },
+    {
+      "location": "Research advisories RES-021 to RES-023",
+      "note": "The study does not carry any of them. 40:275-279 gives Chrysostom's reasoning in his order, 50:103-106 limits Jerome to what he says at Malachi 4:2, and 40:255-256 gives the Collect's ground without crediting it to the Preface. They remain research-side records in interpretations.md."
+    }
+  ],
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/00-opening.tex",
+          "references": [
+            "instance/manifest.md",
+            "propers/verified.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "appointed-texts",
+          "kind": "appointed-text",
+          "path": "sections/10-appointed-texts.tex",
+          "references": [
+            "propers/verified.md",
+            "research/context.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "appointed-texts"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "treatment",
+          "kind": "proper-treatment",
+          "path": "sections/20-element-by-element.tex",
+          "references": [
+            "research/scope.md",
+            "research/context.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "appointed-texts"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "new-eve-enmity",
+          "kind": "interpretive-lane",
+          "path": "sections/30-new-eve-enmity.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "appointed-texts"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "full-of-grace-redemption",
+          "kind": "interpretive-lane",
+          "path": "sections/40-full-of-grace-redemption.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "appointed-texts"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "church-without-spot",
+          "kind": "interpretive-lane",
+          "path": "sections/50-church-without-spot.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "new-eve-enmity",
+            "full-of-grace-redemption",
+            "church-without-spot"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "comparison",
+          "kind": "front-matter",
+          "path": "sections/60-comparison.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "chronology",
+          "kind": "terminal-apparatus",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "resolution",
+          "kind": "terminal-apparatus",
+          "path": "sections/80-liturgical-resolution.tex",
+          "references": [
+            "instance/manifest.md",
+            "research/context.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "scope",
+          "kind": "terminal-apparatus",
+          "path": "sections/90-scope.tex",
+          "references": [
+            "research/scope.md",
+            "propers/verified.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "references",
+          "kind": "terminal-apparatus",
+          "path": "sections/95-references.tex",
+          "references": [
+            "research/source-bindings.toml",
+            "research/scope.md"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc",
+      "element_keys": [
+        "entrance-antiphon",
+        "collect",
+        "first-reading",
+        "responsorial-psalm",
+        "second-reading",
+        "acclamation",
+        "gospel",
+        "prayer-over-offerings",
+        "preface",
+        "communion-antiphon",
+        "prayer-after-communion",
+        "solemn-blessing"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Irenaeus of Lyons",
+            "Justin Martyr",
+            "Jerome",
+            "Bede",
+            "Peter Chrysologus",
+            "Bernard of Clairvaux",
+            "Augustine of Hippo"
+          ],
+          "carrying_authors": [
+            "Irenaeus of Lyons",
+            "Jerome",
+            "Bede",
+            "Peter Chrysologus"
+          ],
+          "component_keys": [
+            "new-eve-enmity"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "new-eve-enmity",
+          "senses": [
+            "allegorical",
+            "anagogical",
+            "literal",
+            "moral"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Peter Chrysologus",
+            "Bede",
+            "Bernard of Clairvaux",
+            "Augustine of Hippo",
+            "Jerome",
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Peter Chrysologus"
+          ],
+          "component_keys": [
+            "full-of-grace-redemption"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "full-of-grace-redemption",
+          "senses": [
+            "allegorical",
+            "anagogical",
+            "literal",
+            "moral"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Augustine of Hippo",
+            "Jerome",
+            "Bede"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Augustine of Hippo",
+            "Jerome",
+            "Bede"
+          ],
+          "component_keys": [
+            "church-without-spot"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "church-without-spot",
+          "senses": [
+            "allegorical",
+            "anagogical",
+            "literal",
+            "moral"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "chronology-page",
+        "commentary": "commentary",
+        "inventory": "inventory",
+        "overview": "overview",
+        "themes": "themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc",
+    "files": {
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/generated/scriptural-date-location.tex": "a6746ef5dcb98f449528603d1ac70a415eba65c671bd990ddcf5330546a0aa88",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/instance/manifest.md": "f0bfe46b356b5ac97a81bfcee2235c58a48d866e04785eff7de67452d6e62a1d",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/main.tex": "3f91ad3be705c0788c6a96f5798c7c9391a30b095977c44ede0fa7da1c73a3f1",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/propers/verified.md": "5920504390985e9ab3e8a1321c431b55a6f2d77916f857608952409c68321507",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/research/chronology-annotations.tex": "59b0fac3c1fd1aee4ab7dea1a0d611ae0692f2f98828b8f869dfa8c7f46c3013",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/research/chronology-table.tex": "e31e631cb069fd8f6d2b9f3c9fb82fac36d9e454a76def90adbfba48cca0b9b8",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/research/context.md": "8b573a6a8b7998a147ddd9170f99f07f699430bc6a471c4c91d3a25b3a104162",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/research/interpretations.md": "e3ff11dc33a3bd466e631b342fff0f7df52bc4e7147a1fa324762eaf35790229",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/research/scope.md": "a636aa7bdb23c79b58f6c9934b47bd1be8b3b5c6900ddd79ff2a580daeef565e",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/research/source-bindings.toml": "cbf4dcff4e2e10063ab60c4fae00b21b83485c116b8cea2a6b10e37c8c5141a9",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/00-opening.tex": "8778ee3ee83dab94206650fe620e60f57514478d6c26b07934a375b0789d1bdd",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/10-appointed-texts.tex": "5c2eb906fa6b927dc370987b2655c0786e0fb073f360bc72c926a9d310387bd0",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/20-element-by-element.tex": "7f6c254c50e021dea6a2de0c01c2d0f3d3d1535c816241387039e73c7db81021",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/30-new-eve-enmity.tex": "e1ea4a5ac0ea919c2cb0339618549e6a74a084208c533a65843de2d802959cfa",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/40-full-of-grace-redemption.tex": "b0eb177f0431c0fdf0c44447e9f00f76229ba7f240f40d87f0a3bcbd1c819f96",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/50-church-without-spot.tex": "27d0f30d74e9759d1ae6185246b297bed9a8b373e6d12bcb89b9d017c5b7d062",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/60-comparison.tex": "ec6edaf4e52f3f4ae779a218847440ec430d524de3d741469a5cccd7516f07c0",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/80-liturgical-resolution.tex": "85518d4d18af7be012e217b29a03a9218f74e09ecb73eeaa7a6fb07754f7439c",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/90-scope.tex": "75121e692ee3645020d24f2aea7dd24b7b465d5c4f33c1d43fb4422a56d1e8f3",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/95-references.tex": "f6900bef5b4c8457c22bc1f9eada741854e30f4f8487c711026b3dba32fb2f00",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "21",
+            "e49c29fd1786b5d6288c0497d85ac0abe0afb96d9508dca1824c68def1bd8eef",
+            "0b5aaace6f7454a3",
+            "b8721dcd8305b2e6b9dc9232556522fd4589a3a2",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "claude",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "Cold review, iteration 2, of the research edition of the Claude postconciliar study of the Immaculate Conception (PC-G03-ABC): sections 00 to 60 and research/production-review.md, with every sealed input matching REVIEW_INPUTS. The four standing blocking findings (STU-003, STU-016, STU-017, STU-018) and the advisories STU-011, STU-013 and STU-019 to STU-023 are resolved. Every quotation added or changed this round was checked at its locus and is accurate: Jerome on Ephesians 1:4 (PL 26), Bernard's Letter 174 (Eales), Augustine's De praedestinatione sanctorum 36-37, Chrysostom's first homily on Ephesians, Bede's Homily I.1 (PL 94) and Ineffabilis Deus (1855 English). The content preflight reran clean. One blocking defect remains: the first interpretation never mentions the second reading. There are five advisories. Sections 80, 90 and 95 were outside the review scope and were not reviewed."
+}

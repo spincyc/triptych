@@ -1,0 +1,73 @@
+{
+  "admitted_passage_ids": "unchanged from source-registration iteration 0 (28 admitted rows); none added",
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/research/source-dispositions.toml",
+  "binding_changes": "Bindings 80-85 were added. 80-82 are Bede Hom. I.1 leaves (textual-control). 83-84 are pseudo-Bede Hom. XXVII leaves (context, loci column-323 to column-326). 85 is the Chrysologus Sermo 140 leaf (textual-control, locus '140' under the work's locus pattern). Bindings 1-79 are unchanged, and their digests are identical to research iteration 1's.",
+  "checks": {
+    "binding-digests": "ok (85)",
+    "make check-sources": "FAILS only at check-publication-inventories, as at iteration 0. claude-publications-v1.toml does not yet list the pc-g03 publication and pins stale hashes for three propers/registry files that earlier stages modified. Installation is outside this stage. The targets after it were run individually: check-source-containment, check-commentator-inventories, check-commentary-corpus, check-catena-accounting, check-proper-chronology-current, check-generated-documents-current and source-family-migration check all pass (source-family-migration check after the refresh: valid, families=0, review_units=179, pending=179). check-septuagint and check-source-graph passed inside the make run.",
+    "source-dispositions --mode source": "pass",
+    "tools/source-library validate": "valid",
+    "tpt source-reader structure --strict / --strict --check": "pass / current"
+  },
+  "deferred": {
+    "77 Bede Hom. I.1 (OCR)": [
+      "clean-text: whole-homily checked transcription collated against registered leaves n12-n14",
+      "passage-record",
+      "text-date"
+    ],
+    "79 Chrysologus Sermo 140 (OCR)": [
+      "clean-text: whole-sermon transcription collated against registered leaf n289 and the following, unregistered leaf",
+      "passage-record",
+      "natural-extent"
+    ],
+    "80-82 Bede Hom. I.1 leaves n12/n13/n14": [
+      "clean-text",
+      "passage-record",
+      "text-date"
+    ],
+    "85 Chrysologus Sermo 140 leaf n289": [
+      "clean-text",
+      "passage-record",
+      "natural-extent: read the sermon to its close on the following leaf"
+    ],
+    "other deferred rows": "unchanged from iteration 0 and research iteration 1 (32, 48/49, 56, 58, 63, 65, 73)"
+  },
+  "disposition": "PASS",
+  "disposition_counts": "85 rows: 28 admitted, 14 deferred, 1 rejected, 39 not-commentary, 3 lead",
+  "driver_notes": [
+    "The PL 94 OCR artifact's notes still say 'no page image of this volume is registered'. They were not edited, because editing them would move the fingerprint that other leaves' bindings pin. The new leaf records are discoverable through the edition.",
+    "The advisories RES-006 to RES-012 had already been cleared by research iteration 1. This stage changed nothing for them."
+  ],
+  "iteration": 1,
+  "not_commentary_added": [
+    "83 pseudo-bede-homilia-27-leaf-n169",
+    "84 pseudo-bede-homilia-27-leaf-n170"
+  ],
+  "other_edits": [
+    "src/sources/inventories/source-containment-v1.toml: container entry for work.jacques-paul-migne.patrologia-latina-volume-94 (unresolved)",
+    "src/sources/inventories/source-family-migration-v1.toml: refreshed with --accept-canonical-catalog (bootstrap ledger, families = []) for the new canonical records",
+    "research/scope.md: section 1 registration bullet; section 10 rows marked registered; registration bullet for the page images",
+    "research/context.md: dated registration note after the 'states the library does not hold' table (the four states registered at iteration 0)"
+  ],
+  "registered": {
+    "artifacts": [
+      "artifact.bede.homiliae-evangelii.1862-migne-pl-94.ia-leaf-n12-ef9249c7 (remote, public-domain)",
+      "artifact.bede.homiliae-evangelii.1862-migne-pl-94.ia-leaf-n13-9ad8569c (remote, public-domain)",
+      "artifact.bede.homiliae-evangelii.1862-migne-pl-94.ia-leaf-n14-9d87980e (remote, public-domain)",
+      "artifact.jacques-paul-migne.patrologia-latina-volume-94.paris-1862.ia-leaf-n169-615f6fab (remote, public-domain)",
+      "artifact.jacques-paul-migne.patrologia-latina-volume-94.paris-1862.ia-leaf-n170-9903bee7 (remote, public-domain)",
+      "artifact.peter-chrysologus.sermones.1894-garnier-migne-pl-52.ia-leaf-n289-4d7b7582 (remote, public-domain)"
+    ],
+    "not_registered_locating_aids": "The PL 94 djvu.xml layout file, the PL 52 page-number map, IA item metadata, and the neighbouring leaves n141, n288 and n290 served only to locate the leaves. Each is recorded with its hash in the provenance of the leaf records. No reading relies on them.",
+    "passages": [],
+    "remote_reason": "Retaining a binary page image needs an offline delivery pack, which the maintainer holds and which falls outside this stage. The OCR of both volumes is already retained, the wording relied on is quoted in the binding contexts, and the route was shown byte-stable on 2026-12-09.",
+    "works_editions": [
+      "work.jacques-paul-migne.patrologia-latina-volume-94 / edition.jacques-paul-migne.patrologia-latina-volume-94.paris-1862 (new container record; holds leaves of Liber III, Homiliae subdititiae, which Bede's edition excludes; containment entry added as status unresolved)"
+    ]
+  },
+  "rejected": [
+    "55 pseudo-Bede Homilia XXVII (reason now cites bindings 83-84)"
+  ],
+  "stage": "source-registration",
+  "summary": "Registered the six Internet Archive page images read in the research repair (PL 94 leaves n12-n14, n169-n170; PL 52 leaf n289). Each was refetched by the same route at registration with identical bytes and inspected on the image. They are bound as bindings 80-85, with disposition rows. Rows 77 and 79 were reconciled, and scope section 10 and the stale registration statement in context.md were updated. The handoff check, source-library validate and the strict source projection pass. make check-sources fails only at check-publication-inventories, because this leaf awaits installation."
+}

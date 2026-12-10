@@ -1,0 +1,92 @@
+{
+  "admitted_passage_ids": "unchanged: 28 admitted rows, none added",
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/research/source-dispositions.toml",
+  "binding_changes": "85: source_fingerprint re-pinned to sha256:930f10e96334ea81b0e310c49a4676e8e0d028b086bf571debc53e11a877342d after rereading the image; context adds the source-registration 2 reread and the notes correction. Bindings 1-84 unchanged (digests identical to research 2's).",
+  "checks": {
+    "binding-digests": "ok (85); only binding 85 changed against research 2's digests",
+    "make check-sources": "FAILS only at check-publication-inventories, as at iterations 0 and 1 (claude-publications-v1.toml lacks this leaf and pins stale hashes for three propers/registry files; awaits installation). check-septuagint and check-source-graph passed in the make run; check-source-containment, check-commentator-inventories, check-commentary-corpus, check-catena-accounting, check-proper-chronology-current and check-generated-documents-current were run individually and passed, and source-family-migration check passed.",
+    "source-dispositions --mode source": "pass",
+    "source-family-migration check": "stale catalog before refresh (expected); valid after refresh (families=0, review_units=179, pending=179)",
+    "tools/source-library validate": "valid",
+    "tpt source-reader structure --strict / --strict --check": "pass / current (50646 files)"
+  },
+  "deferred": {
+    "32 irenaeus-adversus-haereses-5-19-1-ocr": [
+      "passage-record",
+      "scripture-extent-review"
+    ],
+    "48/49 ineffabilis-deus-english/latin-1855": [
+      "author-standing",
+      "passage-record",
+      "catena-scope"
+    ],
+    "56 chrysologus-sermo-143": [
+      "scripture-extent",
+      "clean-text",
+      "passage-record"
+    ],
+    "58 augustine-de-praedestinatione-35-37": [
+      "passage-record",
+      "text-date",
+      "original-link"
+    ],
+    "63 augustine-enarrationes-97-1-4-latin": [
+      "passage-record",
+      "text-date",
+      "english-link"
+    ],
+    "65 jerome-letter-22-21": [
+      "passage-record",
+      "scripture-extent-review",
+      "original-link"
+    ],
+    "73 augustine-de-genesi-contra-manichaeos-2-18-28": [
+      "lawful-retained-text",
+      "passage-record",
+      "text-date",
+      "english"
+    ],
+    "77, 80-82 bede-homiliae-evangelii-pl94-1-1 (OCR and leaves n12-n14)": [
+      "clean-text",
+      "passage-record",
+      "text-date"
+    ],
+    "79 chrysologus-sermo-140": [
+      "clean-text",
+      "passage-record",
+      "natural-extent"
+    ],
+    "85 chrysologus-sermo-140-leaf-n289 (binding_sha256 now 8e178a68e6b86415c1bb0b49200fbf19a38d6f0b6ba126b11f1bb8f3a81dd2a6)": [
+      "clean-text",
+      "passage-record",
+      "natural-extent"
+    ]
+  },
+  "disposition": "PASS",
+  "disposition_counts": "85 rows: 28 admitted, 14 deferred, 1 rejected, 39 not-commentary, 3 lead",
+  "driver_notes": [
+    "Advisories RES-014 and RES-015 were already cleared by research iteration 2 (interpretations.md line 131; scope.md section 9). This stage changed nothing for them.",
+    "Files changed by this stage: the n289 artifact.toml, research/source-bindings.toml (binding 85), research/source-dispositions.toml (row 85), research/scope.md (section 10), source-family-migration-v1.toml."
+  ],
+  "iteration": 2,
+  "other_edits": [
+    "research/scope.md section 10: bullet 'Source registration (iteration 2)' recording the n289 notes correction and the re-pin",
+    "src/sources/inventories/source-family-migration-v1.toml: refreshed with --accept-canonical-catalog (bootstrap ledger, families = []); only canonical_catalog_snapshot and snapshot changed"
+  ],
+  "registered": {
+    "corrected_records": [
+      "artifact.peter-chrysologus.sermones.1894-garnier-migne-pl-52.ia-leaf-n289-4d7b7582: notes name the Lk 1:27 sentence 'reddat Christo, cui est in utero pignorata cum fieret' (col. 576, lines 6-11) and quote footnote f; provenance records the hash-matched rereads at research 2 and source-registration 2 (no re-fetch). Fingerprint sha256:217a8120... -> sha256:930f10e9...; sole consumer is this leaf's binding 85 (source-library impact)."
+    ],
+    "new_records": [],
+    "passages": []
+  },
+  "rejected": {
+    "55 bede-homiliae-evangelii-pl94-27": [
+      "attribution",
+      "originality",
+      "natural-extent"
+    ]
+  },
+  "stage": "source-registration",
+  "summary": "Research iteration 2 fetched nothing new. Its two binding changes (79, 85) and two re-pinned disposition rows were reconciled against the bindings: every other binding digest is identical to research 2's. I read col. 576 lines 6-11 and footnote f again on a copy of the registered PL 52 leaf n289 image whose SHA-256 matched (4d7b7582...). The artifact record's notes, which had listed only the Lk 1:28 sentences, now give the Lk 1:27 sentence and quote footnote f as the edition's unsigned report of Mita's inference. That correction moved the artifact fingerprint, so binding 85 and its disposition row were re-pinned. The handoff check, source-library validate and the strict source projection pass."
+}

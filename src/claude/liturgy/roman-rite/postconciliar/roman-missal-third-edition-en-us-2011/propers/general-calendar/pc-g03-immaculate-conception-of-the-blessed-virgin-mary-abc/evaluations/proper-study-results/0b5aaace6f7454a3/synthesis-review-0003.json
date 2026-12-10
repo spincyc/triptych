@@ -1,0 +1,345 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "SYN-006",
+      "location": "synthesis/00-inventory.tex lines 20-21; synthesis/20-commentary.tex lines 38-40",
+      "problem": "Carried from iterations 1 and 2 and still true; neither passage was revised. The Nova Vulgata is never explained. It first appears on page 1, in the inventory's '(3:20 in the Nova Vulgata)', and again where the Genesis 3:15 argument turns on its neuter ('the Nova Vulgata prints the neuter ipsum, the seed'). The Clementine Vulgate is introduced at first use as the Latin the Douay-Rheims follows (10-themes.tex lines 44-45); the Nova Vulgata is not.",
+      "required_result": "At first use, give the Nova Vulgata one clause saying what it is, for example 'the revised Latin Bible promulgated in 1979'. If the reviser holds that this needs evidence the study does not yet carry, have the study's references or scope appendix record it first. Alternatively, drop the name from the page-1 inventory cell, which needs only the Malachi locator, and gloss it once in the commentary.",
+      "severity": "advisory"
+    },
+    {
+      "id": "SYN-009",
+      "location": "synthesis/05-overview.tex lines 40-43 (Allegorical row)",
+      "problem": "Still true; the file was not revised. 'Mary's obedience undoes Eve's disobedience (Justin, Irenaeus, Jerome, Bede)' credits four writers with a clause two of them state. Justin (Dialogue 100) and Irenaeus (Against Heresies III.22.4) state the obedience and disobedience antithesis. Jerome, Letter 22.21 (NPNF II.6, CCEL text lines 5398-5405, read for this review), says 'now the chain of the curse is broken. Death came through Eve, but life has come through Mary. And thus the gift of virginity...', in a passage about the virgin who has conceived and the gift of virginity, with no obedience. Bede (Homilies on the Gospels I.1) sets the two messengers side by side and death against life. The commentary (lines 84-88) quotes both correctly, so a reader who reads on is not misled. The profile requires an overview that names authors beside a thesis to credit each only with the clause he states. The same grouping stands in the study's allegorical sense (sections/30-new-eve-enmity.tex lines 247-248; STU-040).",
+      "required_result": "Credit each clause to the Fathers who state it. For example: 'Mary's obedience undoes Eve's disobedience (Justin, Irenaeus); death came through Eve and life through Mary (Jerome, Bede), and she is the mother of the living by grace (Peter Chrysologus).' A later study or research repair should make the same split in sections/30 and research/interpretations.md.",
+      "severity": "advisory"
+    },
+    {
+      "id": "SYN-010",
+      "location": "synthesis/20-commentary.tex lines 275-279, with lines 318-321",
+      "problem": "Still true; this paragraph was not revised in this round. Ambrose is quoted: 'Rightly betrothed, yet a virgin, because she is a type of the Church, which is immaculate, yet wedded'. Then: 'A virgin conceived us of the Spirit; a virgin brings us forth without groaning' (Expositio II.7). The concise does not say whose virginity and motherhood the second sentence describes. In the Latin (passage luke-1-26-27, line 7, read for this review) it is the Church's: 'quia est Ecclesiae typus, quae est immaculata, sed nupta. Concepit nos virgo de Spiritu... Et ideo fortasse sancta Maria alii nupta, ab alio repleta; quia et singulae Ecclesiae Spiritu quidem replentur'. The study says so ('In that sentence the Church is the virgin mother of Christians', sections/50-church-without-spot.tex lines 61-62). A concise reader can take the virgin who 'conceived us' for Mary, and 'Bede explains \"blessed among women\" by the two things Ambrose found in the Church' (lines 318-319) depends on the reader having understood that Ambrose found motherhood as well as virginity in the Church.",
+      "required_result": "Restore the clause that says whom the sentence describes. For example: 'Then, of the Church: \"A virgin conceived us of the Spirit; a virgin brings us forth without groaning.\"' Or add after the quotation: 'In that sentence the virgin who conceives and bears Christians is the Church.' Otherwise cut the quotation and rephrase line 318 so that it does not depend on it.",
+      "severity": "advisory"
+    },
+    {
+      "id": "SYN-011",
+      "location": "synthesis/10-themes.tex lines 45-48",
+      "problem": "Still true; the file was not revised. 'The Lectionary proclaims \"he\", and a rubric of the Ordo lectionum Missae ... directs that the half-verse be read \"according to the Hebrew truth\".' The rubric is 'Versus 15b interpretari debet secundum hebraicam veritatem' (research/context.md line 116), a rule about the sense, and the study's account of the appointed texts renders it 'interpreted' (sections/10-appointed-texts.tex lines 73-74). Beside 'proclaims', 'read' suggests a rule about the wording read aloud. The study's section 30 (lines 46-48) has the same 'be read' (see the observation). Isolated.",
+      "required_result": "Keep the rubric's verb. For example: '...and a rubric of the Ordo lectionum Missae, the Latin book of the Mass readings, directs that the second half of the verse be interpreted \"according to the Hebrew truth\".'",
+      "severity": "advisory"
+    },
+    {
+      "id": "SYN-012",
+      "location": "synthesis/20-commentary.tex lines 243-245, against sections/40-full-of-grace-redemption.tex lines 236-239",
+      "problem": "Compression dropped the owner of a step and the study's qualification of it. The study: 'The pledge is the child she conceived, and the moment Ambrose names is the Annunciation. To carry his \"first\" back to her own conception, as the definition does, is a step beyond Ambrose's words, though in the direction of his thought.' The concise: 'The pledge is the child she conceived, and the moment Ambrose names is the Annunciation; to place his \"first\" at her own conception is a step beyond his words.' Without 'as the definition does' the sentence disclaims a step that no one on the page takes; without 'though in the direction of his thought' Ambrose's reason (II.17, under the lemma of Mary's answer, read for this review) reads as further from the doctrine the second interpretation defends than the study judges it. The sentence remains true and the instance is isolated.",
+      "required_result": "Keep the study's subject and qualification. For example: 'The pledge is the child she conceived, and the moment Ambrose names is the Annunciation. The definition carries his \"first\" back to her conception, a step beyond his words though in the direction of his thought.'",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 3,
+  "observations": [
+    {
+      "location": "generated/scriptural-date-location-page.tex via research/chronology-table.tex and research/chronology-annotations.tex (rows row-b2cd57edd1a69a12, row-0027971cbcd22119, row-c2424ed42df7453b, row-e19330701b49a7e0, row-848c0a8bd97f36d4, row-d677d3e16b3ad323); rendered page 2 of the reviewer's scratch build",
+      "note": "Passage-to-occurrence/place/date lookup on the actual table. Luke 1:26-38 gives 'Narrated event: Gabriel visits Mary at Nazareth' with 'In Elizabeth's sixth month', and 'Composition: Luke' with 'Disputed: c. A.D. 70; Before Acts and the end of Paul's Roman imprisonment': usable. Ephesians 1:3-6, 11-12 gives Rome or Caesarea, recipients in Asia Minor, 'Proposals span A.D. 58-63': usable. Isaiah 61:10 gives Isaiah's ministry in Judah and Jerusalem, B.C. 740-701, and the oracles of Isaiah 56-66 after the exile: usable. Genesis 3:9-15, 20 still gives only 'Textual attestation: Scripture text attested in the 1598 Clementine Vulgate | A.D. 1598', with no narrated event, setting or composition, as at iterations 0-2; this is a gap in the shared projection or corpus for Genesis 3, not in this synthesis."
+    },
+    {
+      "location": "synthesis.tex (concise entrypoint as a whole)",
+      "note": "No print edition was requested and this review claims no physical pagination. A scratch build with tools/print-document into the reviewer's scratch area, from the working tree with the uncommitted commentary, set 12 pages with no overfull boxes; its auxiliary file placed the inventory and all four sense markers on page 1, the chronology on page 2, themes on pages 3-4 and the commentary start on page 5, and tools/check-proper-components --phase content --edition synthesis --aux accepted it. It is not a print proof."
+    },
+    {
+      "location": "synthesis/10-themes.tex lines 13-15 and 82-83; synthesis/20-commentary.tex lines 146-147, 175, 215-216, 243-245, 271-272, 307-309",
+      "note": "Checked against WEB-001's pattern: each remaining statement that a Father speaks of the Annunciation, or does not apply a verse to Mary, stands where the repaired study keeps one (the opening, the bull's conclusion, the step from Ephesians 1:4, Bede's 'every stain of vices', Ambrose's 'first', the communion antiphon's application, Bede's 'when she conceived the Lord'), each beside a different quotation whose wording invites the confusion, and 146-147 is in the positive form; the concise carries no refrain of its own."
+    },
+    {
+      "location": "synthesis/20-commentary.tex lines 188-191",
+      "note": "Still the construction that the standing study advisory STU-037 reports in sections/40-full-of-grace-redemption.tex lines 132-135: the fronted 'In Genesis 3' reaches 'their descendants are conceived in that condition'. A study repair of STU-037 should be matched in the concise."
+    },
+    {
+      "location": "sections/30-new-eve-enmity.tex lines 46-48",
+      "note": "The expansive study here says that the Ordo rubric 'directs that the half-verse be read', while sections/10-appointed-texts.tex lines 73-74 say 'interpreted', the rubric's own verb; a repair of SYN-011 in the concise should be matched in the study, which this stage does not own."
+    },
+    {
+      "location": "research/interpretations.md lines 82 and 161",
+      "note": "Not reader-facing, and still as recorded at iteration 2: line 82 credits Jerome Letter 22 and Bede Hom. I.1 with 'the obedient virgin who undoes Eve's disobedience' (the source of SYN-009 and STU-040), and line 161 still says 'the stain of the fall into which every child of Eve is born'. A later study or concise repair should not be drawn from either line."
+    }
+  ],
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "inventory",
+          "kind": "front-matter",
+          "path": "synthesis/00-inventory.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "overview",
+          "kind": "front-matter",
+          "path": "synthesis/05-overview.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "chronology-page",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "themes",
+          "kind": "front-matter",
+          "path": "synthesis/10-themes.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "commentary",
+          "kind": "integrated-commentary",
+          "path": "synthesis/20-commentary.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "synthesis-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "synthesis/90-references.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc",
+      "element_keys": [
+        "entrance-antiphon",
+        "collect",
+        "first-reading",
+        "responsorial-psalm",
+        "second-reading",
+        "acclamation",
+        "gospel",
+        "prayer-over-offerings",
+        "preface",
+        "communion-antiphon",
+        "prayer-after-communion",
+        "solemn-blessing"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Irenaeus of Lyons",
+            "Justin Martyr",
+            "Jerome",
+            "Bede",
+            "Peter Chrysologus",
+            "Bernard of Clairvaux",
+            "Augustine of Hippo"
+          ],
+          "carrying_authors": [
+            "Irenaeus of Lyons",
+            "Jerome",
+            "Bede",
+            "Peter Chrysologus"
+          ],
+          "component_keys": [
+            "new-eve-enmity"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "new-eve-enmity",
+          "senses": [
+            "allegorical",
+            "anagogical",
+            "literal",
+            "moral"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Peter Chrysologus",
+            "Bede",
+            "Bernard of Clairvaux",
+            "Augustine of Hippo",
+            "Jerome",
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Peter Chrysologus"
+          ],
+          "component_keys": [
+            "full-of-grace-redemption"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "full-of-grace-redemption",
+          "senses": [
+            "allegorical",
+            "anagogical",
+            "literal",
+            "moral"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Augustine of Hippo",
+            "Jerome",
+            "Bede"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Augustine of Hippo",
+            "Jerome",
+            "Bede"
+          ],
+          "component_keys": [
+            "church-without-spot"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "church-without-spot",
+          "senses": [
+            "allegorical",
+            "anagogical",
+            "literal",
+            "moral"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "chronology-page",
+        "commentary": "commentary",
+        "inventory": "inventory",
+        "overview": "overview",
+        "themes": "themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc",
+    "files": {
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/generated/scriptural-date-location-page.tex": "2d444cfb95a469adfb1bf34840a9ba905992ef1d520b225cd9283dfabb2b0d3d",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/research/chronology-annotations.tex": "59b0fac3c1fd1aee4ab7dea1a0d611ae0692f2f98828b8f869dfa8c7f46c3013",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/research/chronology-table.tex": "e31e631cb069fd8f6d2b9f3c9fb82fac36d9e454a76def90adbfba48cca0b9b8",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/synthesis.tex": "a32beeb76244c186af0bff97a6bcd52c51a6291dc60a14b07f62b8959cc13dae",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/synthesis/00-inventory.tex": "f2e6a77b27c24c082beafbae6a755b0c8d1997467a258bdb81c8c7064ced40b2",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/synthesis/05-overview.tex": "79e3e156e60863b2ea6dd485202b49ce99884c0dd9fc98d1f336e41deca2e516",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/synthesis/10-themes.tex": "5b93e7de0bd52175ab7b6cf16473002d6a83b382742c44e8725398422fbe6a16",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/synthesis/20-commentary.tex": "ce4e6bf542a999a101b6ad0f453991e7cb980b9eb49f236c684a690b7dab89cb",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/synthesis/90-references.tex": "64c81675eb1ac88112171a213de6f5f60fdfe278ed310722e9f01961d0e63a92",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "21",
+            "e49c29fd1786b5d6288c0497d85ac0abe0afb96d9508dca1824c68def1bd8eef",
+            "0b5aaace6f7454a3",
+            "b8721dcd8305b2e6b9dc9232556522fd4589a3a2",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "claude",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "Cold review of the concise study (synthesis.tex: inventory, overview, generated page 2, Themes and Movement, commentary, scope and references) at iteration 3, after the derive-synthesis revision of synthesis/20-commentary.tex that followed the study's WEB-001/WEB-002 repair (commit 8f0358e49a, sections/30, 40, 50, 60). Each cut and the moved limit were checked against the repaired study line by line; no claim, source or attribution was added, the Mita and Chrysologus bounds and the Ephesians 1:4 step keep their qualifications, and every remaining statement that a Father speaks of the Annunciation rather than of Mary's conception stands where the repaired study keeps it. Each interpretation's answer is recoverable from the concise prose alone: the woman of the enmity God puts, never on the serpent's side (the bull's reasoning from Genesis 3:15a); preservation as redemption given in advance by the Son's foreseen death, against Aquinas's premise; Mary as type, beginning and first citizen of the Church, given at her beginning the holiness promised the Church at the end. Evidence read at source: Jerome Letter 22.21 (NPNF II.6 CCEL text lines 5398-5405), Ambrose Expositio in Lucam II.7 and II.17 (PL 15 passages), the Ordo rubric record (research/context.md line 116). Synthesis content preflight passed (all checks); a scratch tools/print-document build set 12 pages with markers on pages 1, 2, 3-4 and 5 and no overfull boxes; no print edition was requested and no pagination is claimed. Date-table lookup: Luke 1:26-38, Ephesians 1:3-6, 11-12 and Isaiah 61:10 usable; Genesis 3:9-15, 20 still gives only a 1598 attestation date (shared projection). Verdict PASS: no blocking defect; four standing advisories (SYN-006, SYN-009, SYN-010, SYN-011) remain true and are re-reported, and one new advisory (SYN-012) records a compression of the study's Ambrose qualification."
+}

@@ -1,0 +1,338 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "SYN-007",
+      "location": "synthesis/20-commentary.tex lines 4-5 and 25-30 (the section 'Three Interpretations and Their Questions', added this round for SYN-002), and lines 372-379 (the closing paragraph), against lines 9-10, 16-17 and 21-23",
+      "problem": "The SYN-002 repair introduces the three interpretations well (lines 7-23), but the text around that introduction describes the document instead of saying what the texts say, and the closing paragraph now repeats the introduction. (a) Lines 4-5: 'The pages that follow compare three interpretations of this Mass. Each begins from a different difficulty in its texts and asks a different question.' The first sentence is the work describing itself ('in these pages'). The second is then said again, one interpretation at a time, in the next three paragraphs. (b) Lines 25-27: 'The next three sections take up these questions in that order: \"The Woman at Enmity with the Serpent\", \"Full of Grace, and Still Redeemed\" and \"Zion's Praise Sung of Mary\".' This lists the sections to come, the 'the next chapter is about' form that guidance/editorial.md names under 'Let the work disappear'. (c) Lines 27-28: 'Where another interpretation reads the same verse differently, it is set beside the one whose question is under discussion.' This tells the reader the comparison method, the profile's interleaving rule, instead of simply comparing ('State the finding, not the process': naming the discipline is itself the defect). (d) Lines 28-30: 'The last section compares all three at the Prayer after Communion, in what each asks of the hearer and in the hope with which each ends.' This is another forward reference, and the last section's own first sentence (lines 342-344) says it again. (e) Lines 372-379: the closing paragraph says again what each interpretation 'rests on' and what it 'finds', in nearly the words of lines 9-10, 16-17 and 21-23: 'The first rests on the first reading and the Gospel and finds the fall reversed. The second rests on the Gospel, the second reading and the four prayers ... The third rests on the two antiphons and the Preface ...'. Before this round only the closing paragraph gave that summary. Now the same summary opens and closes the commentary ('Say it once': do not restate a thesis in a lead, a closer and a summary). There are five instances, in the section that opens the developed commentary on page 5 and its echo at the close. This is a recurring pattern in the section, not an isolated lapse.",
+      "repair_target": "synthesis",
+      "required_result": "Keep lines 7-23, which introduce the three interpretations, their questions and their texts. Remove the self-description around them, and do not change the commentary's arguments. (a) Delete lines 4-5, or replace them with a sentence about the texts rather than the pages: for example, 'Three interpretations of this Mass begin from three different difficulties in its texts.' Or let the section open directly: 'The first interpretation begins from Genesis 3:15.' (b)-(d) Delete the paragraph at lines 25-30. The three paragraphs above it already put each question in the words of its section title, in the same order. If an explicit link is wanted, put it in the heading (for example, 'The First Interpretation: The Woman at Enmity with the Serpent'), not in a list of sections. (e) Cut the three 'rests on ... finds' sentences at lines 375-379, and end on what the comparison adds. For example: 'The three interpretations agree that the readings speak of the fall, of the election before the world and of the Annunciation, and that the prayers state the doctrine the Church defined.' Or end the section at the Apocalypse 21:2 quotation.",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-004",
+      "location": "synthesis/05-overview.tex lines 8-9 (Literal row)",
+      "problem": "Unchanged since iteration 0. The Literal row says 'The antiphons sing of Zion clothed by God and of the glory of the city of God.' As sung, the Communion antiphon says 'Glorious things are said of thee, Mary'. It puts Mary where the psalm has the city, as the inventory (00-inventory lines 19-21) and the themes pages (lines 107-109) say. The entrance antiphon names no Zion. It is the source verses, Isaiah 61:10 and Psalm 87 (86):3, that speak of Zion, so the row misdescribes what the antiphons themselves sing.",
+      "required_result": "Make the source verses the subject. For example: 'The antiphons take Isaiah's words of Zion clothed by God and the psalm's praise of the city of God, and sing them of Mary.'",
+      "severity": "advisory"
+    },
+    {
+      "id": "SYN-005",
+      "location": "synthesis/20-commentary.tex line 303 and lines 321-322; synthesis/10-themes.tex line 119",
+      "problem": "Unchanged since iteration 0: three isolated register lapses, each of a different form. (i) Line 303, 'The entrance antiphon serves each interpretation differently': the text 'serves' the interpretations, and the sentence says nothing about what the antiphon says. (ii) Lines 321-322, 'The second cites Bede's sentence among the Fathers' words on her grace at the Annunciation': this reports where the study filed a quotation, not what Bede's sentence shows in that interpretation. (iii) Themes line 119, 'What the communicants ask as healing, she received as preservation': a chiastic restatement of the two sentences before it.",
+      "required_result": "(i) 'Each interpretation reads the entrance antiphon's clothed speaker in its own way.' (ii) For example: 'In the second, Bede's sentence stands with his \"Truly she was full of grace\": the light she received is the grace of the Annunciation, not of her own conception.' (iii) Cut the sentence, or replace it with a plain statement of the relation: 'She was kept from the fault whose wounds the communicants ask to have healed.'",
+      "severity": "advisory"
+    },
+    {
+      "id": "SYN-006",
+      "location": "synthesis/00-inventory.tex lines 20-21; synthesis/10-themes.tex lines 44-45; synthesis/20-commentary.tex lines 48-50",
+      "problem": "Unchanged since iteration 0. The first interpretation's argument at Genesis 3:15 turns on what the Clementine Vulgate and the Nova Vulgata read. The concise uses both names and never says what either book is. The Clementine appears without explanation in the themes pages (line 44). The Nova Vulgata appears on page 1 (inventory line 21) and again at commentary line 49. The Ordo lectionum Missae and the Septuagint, by contrast, are introduced where they first matter.",
+      "required_result": "At first use, add a one-clause gloss for each: the Clementine Vulgate as the Vulgate revised under Clement VIII, the Latin text the Douay-Rheims translates; the Nova Vulgata as the revised Latin Bible promulgated in 1979.",
+      "severity": "advisory"
+    },
+    {
+      "id": "SYN-008",
+      "location": "synthesis/10-themes.tex lines 93-95 (Preface paragraph)",
+      "problem": "'In her he marked the beginning of the Church, the bride \"without spot or wrinkle\", which is Paul's phrase in Ephesians 5:27.' The quoted words are credited to Paul but are not the study translation's. The Douay-Rheims of Ephesians 5:27 reads 'not having spot or wrinkle' (registered verse text, Eph 5:27), and the commentary quotes it that way (20-commentary lines 194-195). The quoted form is the wording of modern English versions, not of the Douay-Rheims that the footnote and the scope appendix declare as the Scripture text. The expansive study has the same quoted phrase (sections/20-element-by-element.tex line 150; sections/50-church-without-spot.tex lines 7 and 151). It is an isolated instance in the concise.",
+      "required_result": "Quote Paul in the study translation, or remove the quotation marks. For example: 'In her he marked the beginning of the Church, the bride whom Christ presents to himself \"not having spot or wrinkle\" (Ephesians 5:27).' Or: 'In her he marked the beginning of the Church, the bride without spot or wrinkle of Ephesians 5:27.'",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 1,
+  "observations": [
+    {
+      "location": "generated/scriptural-date-location-page.tex via research/chronology-table.tex",
+      "note": "Lookup on the actual generated table. Luke 1:26-38 gives 'Narrated event: Gabriel visits Mary at Nazareth' with 'In Elizabeth's sixth month', and Luke's composition is marked disputed (c. A.D. 70, or before Acts and the end of Paul's Roman imprisonment): usable. Ephesians 1:3-6, 11-12 gives composition at Rome or Caesarea, recipients in Asia Minor, proposals A.D. 58-63: usable. Genesis 3:9-15, 20 gives only 'Textual attestation: Scripture text attested in the 1598 Clementine Vulgate | A.D. 1598', with no narrated event, place, attribution or composition, so the first reading's occurrence cannot be located from the page. As at iteration 0, this is a gap in the shared projection or corpus for Genesis 3, not in this synthesis."
+    },
+    {
+      "location": "synthesis.tex (concise entrypoint as a whole)",
+      "note": "No print edition was requested, so this review judged no physical-page placement. research/production-review.md (derive-synthesis iteration 1) records a scratch build of 12 pages, with the markers on pages 1, 2, 3-4 and 5. This review did not reproduce that build. On this review's count the body is about 1,400 words of themes and 4,300 of commentary."
+    },
+    {
+      "location": "synthesis/20-commentary.tex lines 200-203",
+      "note": "The concise sentence has the construction that the standing study advisory STU-037 reports in sections/40 lines 135-138: a fronted 'In Genesis 3' whose scope reaches 'their descendants are conceived in that condition'. Here the narrative clause is accurate for the chapter (Gn 3:8), so it is not raised. A study repair of STU-037 should be matched in the concise."
+    },
+    {
+      "location": "research/interpretations.md line 161 (Reading 2, element-contributions table, First reading row)",
+      "note": "The research record still says 'the stain of the fall into which every child of Eve is born', the wording behind SYN-001. It is not reader-facing, but a later study or concise repair should not be drawn from it."
+    }
+  ],
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "inventory",
+          "kind": "front-matter",
+          "path": "synthesis/00-inventory.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "overview",
+          "kind": "front-matter",
+          "path": "synthesis/05-overview.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "chronology-page",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "themes",
+          "kind": "front-matter",
+          "path": "synthesis/10-themes.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "commentary",
+          "kind": "integrated-commentary",
+          "path": "synthesis/20-commentary.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "synthesis-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "synthesis/90-references.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc",
+      "element_keys": [
+        "entrance-antiphon",
+        "collect",
+        "first-reading",
+        "responsorial-psalm",
+        "second-reading",
+        "acclamation",
+        "gospel",
+        "prayer-over-offerings",
+        "preface",
+        "communion-antiphon",
+        "prayer-after-communion",
+        "solemn-blessing"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Irenaeus of Lyons",
+            "Justin Martyr",
+            "Jerome",
+            "Bede",
+            "Peter Chrysologus",
+            "Bernard of Clairvaux",
+            "Augustine of Hippo"
+          ],
+          "carrying_authors": [
+            "Irenaeus of Lyons",
+            "Jerome",
+            "Bede",
+            "Peter Chrysologus"
+          ],
+          "component_keys": [
+            "new-eve-enmity"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "new-eve-enmity",
+          "senses": [
+            "allegorical",
+            "anagogical",
+            "literal",
+            "moral"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Peter Chrysologus",
+            "Bede",
+            "Bernard of Clairvaux",
+            "Augustine of Hippo",
+            "Jerome",
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Peter Chrysologus"
+          ],
+          "component_keys": [
+            "full-of-grace-redemption"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "full-of-grace-redemption",
+          "senses": [
+            "allegorical",
+            "anagogical",
+            "literal",
+            "moral"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Augustine of Hippo",
+            "Jerome",
+            "Bede"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Augustine of Hippo",
+            "Jerome",
+            "Bede"
+          ],
+          "component_keys": [
+            "church-without-spot"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "church-without-spot",
+          "senses": [
+            "allegorical",
+            "anagogical",
+            "literal",
+            "moral"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "chronology-page",
+        "commentary": "commentary",
+        "inventory": "inventory",
+        "overview": "overview",
+        "themes": "themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc",
+    "files": {
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/generated/scriptural-date-location-page.tex": "2d444cfb95a469adfb1bf34840a9ba905992ef1d520b225cd9283dfabb2b0d3d",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/research/chronology-annotations.tex": "59b0fac3c1fd1aee4ab7dea1a0d611ae0692f2f98828b8f869dfa8c7f46c3013",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/research/chronology-table.tex": "e31e631cb069fd8f6d2b9f3c9fb82fac36d9e454a76def90adbfba48cca0b9b8",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/synthesis.tex": "a32beeb76244c186af0bff97a6bcd52c51a6291dc60a14b07f62b8959cc13dae",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/synthesis/00-inventory.tex": "f2e6a77b27c24c082beafbae6a755b0c8d1997467a258bdb81c8c7064ced40b2",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/synthesis/05-overview.tex": "16adf6f852ea8e73ed68e804329868451f86b267f5c37e65e045fceefc2b8d82",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/synthesis/10-themes.tex": "79eccc9cd7f975f53ff856f3c061828b303ebf0a401f2a02d40b2e7c481e9201",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/synthesis/20-commentary.tex": "feaefeec4910a0d8a58845ada9dccbdc125f320515754689702e3794c262c1ae",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/synthesis/90-references.tex": "64c81675eb1ac88112171a213de6f5f60fdfe278ed310722e9f01961d0e63a92",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "21",
+            "e49c29fd1786b5d6288c0497d85ac0abe0afb96d9508dca1824c68def1bd8eef",
+            "0b5aaace6f7454a3",
+            "b8721dcd8305b2e6b9dc9232556522fd4589a3a2",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "claude",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "Cold review of the concise study (synthesis.tex: synthesis/00-inventory, 05-overview, 10-themes, 20-commentary, 90-references and the generated date page), read whole, with the moved files (10-themes, 20-commentary, sections/40, research/production-review.md) read closely against the expansive study (sections/00, 30, 40, 50, 60). The standing blocking findings are cleared: SYN-001 (the study's sentence at sections/40 lines 135-138 now puts the rule at conception and counts Mary outside it), SYN-002 (the three interpretations are introduced with their questions and texts and named by ordinal throughout) and SYN-003 (the bull's Gn 3:15 report and Augustine on Ps 97:2 restored, checked in the Murphy 1855 English, OCR lines 2065-2115, and the Latin Enarr. 97.2). Each interpretation's answer is recoverable from the concise prose alone and the alternatives meet at Gn 3:20, Eph 1:4, Is 61:10, Mal 4:2 and the Prayer after Communion. Quotations were spot-checked in the registered witnesses (Chrysologus Sermon 140 and the Mita note, Bede In princ. Gen. 1.74 and 1.78, Jerome QHG 3:15 and on Is 61:10, Ambrose Exp. Luc. II.7 and II.17, Augustine Enarr. 86.5, 97.1-3 and De praed. 36-37, Chrysostom Hom. 1 on Ephesians, Bernard Missus est II.4 and III.2, Irenaeus V.19.1). Every synthesis content-preflight check passes. One blocking register finding: the new opening section narrates the document's plan and method, and the closing paragraph now repeats its summary (SYN-007). Standing advisories SYN-004 to SYN-006 are unrepaired and restated; one new advisory (SYN-008). Limits: no print edition was requested, so physical pages were not judged; no PDF or web reader was built or inspected; the date-page lookup is recorded as an observation."
+}
