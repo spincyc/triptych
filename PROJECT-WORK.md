@@ -11,7 +11,8 @@ Last reconciled: 2026-12-09.
 
 <!-- promised-deliverable: claude-advent4-major-fixes-2026-12-09 -->
 
-**In progress.** On 2026-12-09 the maintainer asked for the major issues left
+**Published and verified live; open only for the two engine records, which are
+not archived (below).** On 2026-12-09 the maintainer asked for the major issues left
 standing by the Claude Fourth Sunday of Advent work to be fixed. "Major" is
 taken as the advisories that put an error of fact, quotation, attribution,
 doctrine or rights in front of a reader of the published editions; wording and
@@ -94,7 +95,28 @@ storage), the Gemini publication inventory, and other providers' leaves.
 `check-commentary-corpus` and `check-catena-accounting` fail on `main`'s
 Alphonsus Liguori records, which are not this work's.
 
-Next: reconciliation with `main`, the deploy gates and publication.
+Reconciled and published: `0811851b61` merges `origin/main` at `de97d6347e`
+(one conflict, the duplicate Hippolytus row in `author-standing-v1.toml`, kept
+as main's Wave 6 row with this work's note). `40ef1df51d` refreshes the Claude
+publication inventory for the seven rows `main`'s `51f00a103b` left stale;
+`1e8f5db979` records the browser products and adopts the release bindings (63
+changes, 0 stale); `f8f7c46bbc` is the corpus index's fixed point. The four
+deploy gates passed locally (`check-deployment-sources`, `public-site`,
+`public-alpha verify --deployment-target github-pages`,
+`check-release-bindings`). `main` moved by fast-forward
+`de97d6347e..f8f7c46bbc`, and Pages run 48441647214 succeeded. Live on
+mystago.gy, the twelve study, concise-study and homily readers and print pages
+of both leaves and the two library catalog pages match the local build byte
+for byte, and `PUBLICATION-MANIFEST.json` is JSON-equal. Of the 186,709 lines
+of the site-wide `SHA256SUMS`, four differ: the manifest, whose `content`
+objects order `sha256` and `inputs` differently in the CI build, and three web
+figures of the Claude *Ark of the Covenant* article, which the CI renderer
+rounds one unit differently in a clip path. Neither is this work's.
+
+The source-family-migration ledger's catalog snapshot is not refreshed: its
+refresh refuses because GPT's `src/sources/inventories/publications-v1.toml`
+is stale on `main` for four GPT `source-bindings.toml` files (from
+`51f00a103b`), and that inventory is GPT's to refresh. It is not a deploy gate.
 
 ## Yearly 12-month liturgical iCalendar (.ics) feeds, 2026-12-08
 
