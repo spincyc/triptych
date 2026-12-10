@@ -1,5 +1,5 @@
 schema: triptych-catena-held-passage-review/v1
-reviewed_on: '2026-11-30'
+reviewed_on: '2026-12-10'
 scope: 'Bounded record-level review of every pre-change unmapped passage with explicit text: 114 verified
   records and 202 inspected records, plus ten Luther passages removed from the active mapping. The controlling
   metadata, text, context and notes determine these dispositions. This is not new image collation, work-wide
@@ -16,7 +16,11 @@ scope: 'Bounded record-level review of every pre-change unmapped passage with ex
   (NPNF volumes, Patrologia Latina 54, Bute''s Breviary) whose constituent author is eligible, which the
   gate reads under the container''s scope and so does not require. A 2026-11-19 record-level review of
   the second Advent-primer intake adds two Augustine Christmas sermons and two Gregory Homily I sections that
-  take no fragment edge, and the Homily XX heading with its apparatus footnotes.'
+  take no fragment edge, and the Homily XX heading with its apparatus footnotes. A 2026-12-10 record-level
+  review adds the seven checked units of Alphonsus''s Incarnation volume (Grimm 1886), acquired for the
+  Advent primer and made eligible by his 2026-12-09 author-standing row: the contents, editor''s notice and
+  chaplet expound no Scripture, and the meditation openings cite verses, identified against the held
+  Douay-Rheims text, without expounding them.'
 reviews:
 - passage_id: passage.rabanus-maurus.commentaria-in-exodum.1532-cologne-prael.3-preface
   passage_sha256: bec8514bad137f0a65a427a65109d79f143cb5f502451964434d75dc13593578
@@ -38216,3 +38220,73 @@ reviews:
     Pastoral-disciplinary warning against preferring private dreams, fables, and human traditions to Scripture and against
     imposing fasts on the Sabbath and the Lord's day; contains only passing scriptural allusions without expounding a biblical
     lemma. https://sophiascriptura.com/p/hippolytus-in-danielem/4-20
+- passage_id: passage.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.contents
+  passage_sha256: c8c362d1ff195cf9ee05471a280b011896acf9b2df7e08bb8ac2b14d6d745d8e
+  disposition: no-scripture-commentary
+  basis: 'The checked contents list the eighteen Meditations for Every Day of Advent and the nine Meditations for the
+    Novena of Christmas by number, title and page. It is an editorial finding list: titles such as The Word was made
+    man in the fulness of time and Jesus, the man of sorrows echo Scripture without quoting or expounding a lemma, and
+    no edge is inferred. Grimm 1886, contents, printed pp. 7–8, PDF pp. 11–12. https://archive.org/download/incarnationofjes04liguuoft/incarnationofjes04liguuoft.pdf#page=11'
+- passage_id: passage.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.notice
+  passage_sha256: 1dea201aeb85b1f5e18541778d88512115d067e31d5a2d87382d30bc35f6296a
+  disposition: no-scripture-commentary
+  basis: The checked notice is signed —Ed. and is Grimm’s editorial note, not Alphonsus’s text. It dates the writing
+    to 1750 and its publication to 1758, defines a novena, fixes the first day of the Christmas novena on 16 December,
+    and announces the novenas of meditations and prayers and the list of indulgences that follow. It quotes or expounds
+    no biblical lemma. Grimm 1886, printed p. 12, PDF p. 16. https://archive.org/download/incarnationofjes04liguuoft/incarnationofjes04liguuoft.pdf#page=16
+- passage_id: passage.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.advent.1-7
+  passage_sha256: 5410d15a335c3a55eca8a7411e87d680780d47437ef1e653f292a6509c6db75e
+  disposition: incidental-citation
+  basis: The checked unit holds only the number, day, title and opening of Meditations I–VII, First Sunday to First Saturday
+    of Advent (two sentences for I); the meditation bodies and the Scripture epigraph over each are not transcribed.
+    The openings quote And the Word was made flesh (John 1:14) as the words St. Augustine wrote on the heart of St. Mary
+    Magdalene of Pazzi, His going out is from the end of heaven (Vulgate Psalm 18:7) of the Word’s descent, and the form
+    of a servant and In the likeness of sinful flesh (Philippians 2:7; Romans 8:3) of his abasement; IV’s title echoes
+    the fulness of time of Galatians 4:4. Each verse is applied to the Incarnation as a premise for devotion, not expounded;
+    no edge is inferred, and a complete meditation would need its own reviewed record. Grimm 1886, printed pp. 172–189,
+    PDF pp. 176–193. https://archive.org/download/incarnationofjes04liguuoft/incarnationofjes04liguuoft.pdf#page=176
+- passage_id: passage.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.advent.8-14
+  passage_sha256: 609a1378995e0356373ee040e9b9785d1458f6d410b5afb53c2e492fa5e6587b
+  disposition: incidental-citation
+  basis: 'The checked unit holds only the number, day, title and opening of Meditations VIII–XIV, Second Sunday to Second
+    Saturday, with XIV’s footnote moving the reader to the Novena on 16 December; the bodies and epigraphs are not transcribed.
+    X opens by saying why Isaias calls Christ the man of sorrows (Isaiah 53:3): he was created to suffer and suffered
+    from his infancy. XI quotes He bore their iniquities (Isaiah 53:11) and XII My sorrow is continually before me (Vulgate
+    Psalm 37:18), each applied to the Infant’s satisfaction for sin; VIII, IX and XIII open with doctrine and XIV with
+    a revelation to the Venerable Agatha of the Cross. The one-clause gloss and the quotations serve meditations on Christ’s
+    sufferings from the womb and are not bounded expositions of the verses; no edge is inferred, and a complete meditation
+    would need its own reviewed record. Grimm 1886, printed pp. 190–205, PDF pp. 194–209. https://archive.org/download/incarnationofjes04liguuoft/incarnationofjes04liguuoft.pdf#page=194'
+- passage_id: passage.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.advent.15-18
+  passage_sha256: 7bbb7bfb5e41ce221ca3dce0fd30fa968626dd5fbf353f8626814f910a55373b
+  disposition: incidental-citation
+  basis: The checked unit holds only the number, day, title and opening of Meditations XV–XVIII (XV printed Second Sunday,
+    by sequence the Third; XVI–XVIII Third Monday to Third Wednesday); the bodies and epigraphs are not transcribed.
+    XV quotes the Church’s O great mystery, the Christmas Matins responsory, not a Scripture text; XVI announces St.
+    Bernard’s four fountains of grace; XVII opens with the prophet’s promise of a physician who comes swiftly like a
+    bird and like the rising sun, a paraphrase of the Sun of justice with health in his wings (Malachi 4:2, the meditation’s
+    epigraph in the uncorrected OCR layer); XVIII opens with doctrine on Christ the mediator. The paraphrase applies
+    the prophecy to Christ’s coming as a premise for devotion and is not expounded; no edge is inferred, and a complete
+    meditation would need its own reviewed record. Grimm 1886, printed pp. 206–213, PDF pp. 210–217. https://archive.org/download/incarnationofjes04liguuoft/incarnationofjes04liguuoft.pdf#page=210
+- passage_id: passage.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.novena.1-9
+  passage_sha256: 7fedbaa4921459b1e5e50bdb30c7730a458186d67902a0c1efbccad8714579b6
+  disposition: incidental-citation
+  basis: The checked unit holds the section heading, its footnote pointing to the second Novena at p. 300, and only the
+    number, date, title and opening of Meditations I–IX for 16–24 December (III and IV stop at a clause boundary); the
+    bodies and epigraphs are not transcribed. I puts I have given Thee to be the light of the Gentiles (Isaiah 49:6)
+    in the Father’s mouth at the conception; II applies In the morning He wakeneth my ear … I have given my body to the
+    strikers (Isaiah 50:4–6) to the Infant’s foreseen Passion; III names the Messias the Desire of the eternal hills
+    (Genesis 49:26); V quotes He was offered because it was His own will (Isaiah 53:7); VIII glosses the grace said here
+    to have appeared (Titus 2:11, its epigraph in the uncorrected OCR layer) as Christ’s unmerited love; IX recalls Caesar’s
+    edict of enrolment (Luke 2:1–3). These openings apply prophecy and Gospel narrative to the Incarnation and are not
+    bounded expositions; no edge is inferred. The complete Meditation VIII, which in the OCR layer continues through
+    that epigraph to Titus 2:13, is not held as text and would need its own reviewed record before any Titus edge. Grimm
+    1886, printed pp. 214–237, PDF pp. 218–241. https://archive.org/download/incarnationofjes04liguuoft/incarnationofjes04liguuoft.pdf#page=218
+- passage_id: passage.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.other-novena.chaplet
+  passage_sha256: ad918dcf1754e5030bb00ef90a8e8ba07b30089598758592de2f084c3b640387
+  disposition: no-scripture-commentary
+  basis: The checked chaplet, complete in nine invocations, is a prayer to be recited before each of the other Novena
+    meditations. Each invocation names a mystery of Christ’s life (the cave and manger, the presentation, the flight
+    from Herod, seven years in Egypt, the return, the finding in the temple, the hidden life at Nazareth, the preaching
+    and the cross) and is followed by Have mercy, O Lord, the Our Father, Hail Mary and Glory be. The mysteries are recalled
+    as petitions, and the seven years in Egypt is not a Gospel datum; it quotes or expounds no biblical lemma, and no
+    edge is inferred. Grimm 1886, printed pp. 300–301, PDF pp. 304–305. https://archive.org/download/incarnationofjes04liguuoft/incarnationofjes04liguuoft.pdf#page=304
