@@ -1,0 +1,252 @@
+{
+  "disposition": "PASS",
+  "findings": [],
+  "iteration": 1,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homily/10-homily.tex",
+          "references": [
+            "propers/verified.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "homily-body"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "homily-note",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-note.tex",
+          "references": [
+            "propers/verified.md",
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Jerome",
+            "Ambrose of Milan",
+            "Bernard of Clairvaux",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Gregory the Great",
+            "Rabanus Maurus",
+            "Rupert of Deutz",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Jerome",
+            "Ambrose of Milan",
+            "Bernard of Clairvaux"
+          ],
+          "component_keys": [
+            "rain-and-earth"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "rain-and-earth",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Gregory the Great",
+            "Ambrose of Milan",
+            "Anthony of Padua",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Rupert of Deutz",
+            "Prosper Gu\u00e9ranger",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Gregory the Great",
+            "Ambrose of Milan",
+            "Anthony of Padua",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "way-into-the-heart"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "way-into-the-heart",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Gregory the Great",
+            "Anthony of Padua",
+            "Augustine of Hippo",
+            "Cyril of Alexandria",
+            "Jerome",
+            "Bernard of Clairvaux",
+            "Alfredo Ildefonso Schuster",
+            "Thomas Aquinas"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Gregory the Great",
+            "Anthony of Padua",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "judge-and-sight"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "judge-and-sight",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-date-location",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent",
+    "files": {
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/homily.tex": "7c9b1f7d1f704059956cdb2b8dd98b38beb695038a4e41b70f972364a3169531",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/propers/verified.md": "50c6c7389026052737fcbf03389fd656660c0fa43eea92ea49c4602819493a20",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/interpretations.md": "4df5d6d2f3240975a61764cbee9f0ddcc7ced13b4711568645453ed112f530ba",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/scope.md": "7a03354b2e1965d188e85b713a9ce56b58dd6b857c2be0d7ea166de4d520ef5a",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/homily/10-homily.tex": "990f6f2774594729395dc9eaf8cd8296fcfa91748871aa40b7a07ee7e3ff0fc8",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/homily/90-note.tex": "b60c516a4579ba4720373bc0611fe79348a250d22a11444b7989479d195b330a",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec",
+      "src/common/propers-homily.tex": "bd8098dbbd899d7942bad73ffbe7f7dba30d63d59df363a81745a8f68125499b"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "21",
+            "e49c29fd1786b5d6288c0497d85ac0abe0afb96d9508dca1824c68def1bd8eef",
+            "307e03ee211a6724",
+            "d631329666eda8a665bb50e7212a59ff03623c11",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "claude",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Artifact: the homily of the Claude 1962 Fourth Sunday of Advent (homily.tex; sections/homily/10-homily.tex, the spoken body, unchanged since homily review 0; sections/homily/90-note.tex, whose one change this round restores the closing join to 'The preacher's own connections'). All sealed input hashes matched REVIEW_INPUTS. I read the whole speech through as a listener, then checked it against its sources and against the study as this round's repairs left it. Verdict: no defect at any severity. The speech makes one exegetical argument: Gregory's way of the Lord prepared into the heart, with the valleys as the humble and the mountains as the proud (Hom. in Ev. 20.3-6); John and Mary as valleys (Gregory 20.4; Anthony, Dominica IV de Adventu 9); the Corinthians' judging of their teachers as a mountain, read with Chrysostom (Hom. in 1 Cor. XI.1-3); and the Collect's asking as grace's work (Anthony 6). It closes on 1 Cor 4:5 as the one response and on Emmanuel received by the humble. It would not survive a change of readings. It has no maxim closer, recurring tag, relatable inventory, answered question or Latin left to construe. The first run's homily advisories HOM-001 to HOM-009 stand repaired, and HOM-010 is now repaired in the note. Checked evidence: (1) Every Scripture quotation (Luke 1:28, 1:42, 3:2, 3:4-5, 14:11; John 3:30; Isa 7:14, 45:8; 1 Cor 1:12, 4:2-5) matches the registered Challoner verse texts word for word. (2) The Collect matches Lasance as propers/verified.md records it, with 'and with great power come to our aid' restored. (3) Gregory 20.3, 20.4 (including his citation of Luke 3:15), 20.5 (donum humiles accipiunt) and 20.6 were checked in the registered Wikisource Latin of Homily 20. (4) Chrysostom XI.1-3 was checked in the registered CCEL text (passage 11.1-3). Both quotations are verbatim, and the three 'Beyond the study' items stand at the sections the note gives: ceasing to mourn at XI.1, 'not to exalt himself, but to humble others' at XI.2, judging our own misdeeds at XI.3. (5) For Anthony, sections 6 and 9 were read in a fresh retrieval of the Basilica Latin page on 9 December 2026: grace that comes first and lightens the mind of sin's weight in contrition, then confession and satisfaction; 'Haec est via, per quam Dominus venit ad animam'; Mary full because a valley. The sermon nowhere quotes the Offertory. (6) Jerome on 45:8 was read in the registered PL 24 passage record (Quidam / Alii; ut pluant mundo justum sive justitiam; Ps 84:12; the answer on creavi). (7) The note's pointers into the study still hold after the study's repairs. The second interpretation keeps Gregory's and Anthony's English as the note says. The first keeps Jerome's explanation. 'Each Text in Its Setting' keeps Corinth's division, 'man's day' and the ridiculed holy men. The third keeps XI.1-3. (8) The spoken body is 1,438 words by wc and by a Pandoc plain-text conversion, which is 11.1 to 12.0 minutes at 130 to 120 words a minute, as the note and the production record state. The note claims no delivery or timing. (9) Source-mode checks pass: the proper-study content check for the homily edition with the presentation, format, authority, orientation and orientation-v4 requirements; all twelve content-preflight checks for the homily edition; provenance-matches-run against run 307e03ee211a6724; and the document-type refresh check. Limits: Gregory was read in the Wikisource transcription, not on PL 76 page images. Chrysostom was read in the NPNF English only, not in Greek. Jerome and Lasance were read through their passage and locator records, not on page images. The Anthony retrieval is byte-for-byte the same size as the registered artifact, but its hash differs because of per-response form tokens. No print export was built and no delivery was timed."
+}

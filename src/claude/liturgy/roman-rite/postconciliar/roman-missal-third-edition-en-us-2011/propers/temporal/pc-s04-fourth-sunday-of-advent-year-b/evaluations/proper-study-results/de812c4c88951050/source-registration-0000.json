@@ -1,0 +1,49 @@
+{
+  "admitted_passage_ids": [
+    "passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.2.11 (existing admission, re-pinned)",
+    "passage.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.4.19 (new row, binding 127, analogue)",
+    "passage.ambrose.de-abraham.1845-migne-pl-14.2.49 (new row, binding 128, analogue)"
+  ],
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/source-dispositions.toml",
+  "deferred_rows": [
+    {
+      "binding_index": 125,
+      "id": "honorius-speculum-in-annuntiatione",
+      "missing_criteria": [
+        "verified-transcription",
+        "natural-excerpt-boundary",
+        "passage-record"
+      ],
+      "relationship": "direct-exegesis",
+      "scripture_extents": "Luke 1:26-33"
+    },
+    {
+      "binding_index": 126,
+      "id": "peter-of-celle-sermo-vi",
+      "missing_criteria": [
+        "author-standing",
+        "work-registration",
+        "verified-transcription",
+        "natural-excerpt-boundary",
+        "passage-record"
+      ],
+      "relationship": "direct-exegesis",
+      "scripture_extents": "Isaiah 7:11-14; Luke 1:34"
+    }
+  ],
+  "disposition": "PASS",
+  "iteration": 0,
+  "notes": [
+    "Repository files changed (all under the leaf's research/): source-dispositions.toml (rows 43, honorius-pl-172-rorate-negative and beleth-pl-202-rorate-negative re-pinned and reasons revised; four new rows; provenance header and the new missing criterion 'work-registration' in its legend); source-bindings.toml (binding 126: the locus is now OCR lines 47029-47391 and the context covers the whole sermon; header note); scope.md (section 1 bullet, the Peter of Celle row in 3.7, a new Peter of Celle row in 3.5, and an Outcome block at the end of section 11). No source-library record, inventory, calendar, tool, script or workflow file was created or edited.",
+    "Evidence reread: Bernard 2.11 verified passage (nothing on Mary having read Isaiah); PL 172 OCR (sha256 2ebfcb5f..., matching the registered artifact) at lines 71256-71677, which bears out the binding 125 context, with line 114837 being the index; PL 202 OCR (sha256 22b781bf..., 4,583,014 bytes, matching the registered artifact) at lines 47029-47392; the verified passages for Augustine QHept 4.19 and Ambrose De Abraham II.49 and their fragment-loci edges. Research's retrieval receipts were checked: the Bede In Lucam refetch matches 116db0ca... at 973,336 bytes. The IA search (0 hits) and the liturgy.slu.edu fetch (HTTP 403 challenge, 5,127 bytes) are not evidence and are recorded in scope.md section 11. Nothing was registered.",
+    "Deviations from research's suggestions: Honorius gets no Isaiah 7:14 extent, because he quotes the verse but does not expound it. Peter of Celle's extent widens to Isaiah 7:11-14 plus Luke 1:34, because the second half of the sermon comments on both.",
+    "Shared record that needs an owner: Peter of Celle's sermons cannot be registered as a work (work, edition and segment over the PL 202 OCR, on the Honorius pattern) unless the PL 202 container entry in src/sources/inventories/source-containment-v1.toml lists the constituent; otherwise make check-sources refuses the segment. Other providers' leaves list that inventory in their review-dependencies (found with the prescribed rg -l path check, files not opened), so it was not edited and 'work-registration' stays a missing criterion. author-standing-v1.toml still has no row for Peter of Celle. The secondary web pages research saw for the CCSL 122 number of Bede's homily cannot be registered, because no URL or bytes were kept.",
+    "Checks: scripts/_proper_study.py source-dispositions --mode source passes, and check --phase research --mode source --date 2026-12-20 --require-authority --require-orientation-v4 --require-source-dispositions passes. In the shared working tree, tools/source-library validate (rc 1), tools/tpt source-reader structure --strict and --check (rc 2) and make check-sources (rc 2, check-source-graph) all fail only on src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/source-bindings.toml bindings[90]: the locus does not match work.anthony-of-padua.sermons-for-sundays-and-festivals locus_pattern. That file belongs to the concurrent 1962 run, as does the untracked src/sources/works/anthony-of-padua/.../2026-12-09-basilica-latin/. Neither was touched. On a scratch copy of HEAD (git archive) with only this leaf's research records overlaid, source-library validate passed and source-reader structure --strict wrote and --check confirmed the projection current (50,583 files). Because of that blocker, the working projection in the checkout's .scratch/browser-data-work was not regenerated: the driver should rerun source-reader structure --strict, --check and make check-sources once the 1962 leaf validates. The scratch copy has been deleted.",
+    "Two commands moved to the background by the harness timeout (a source-library fingerprint loop and the first dispositions check). The first was stopped; the second completed. No command is left running.",
+    "Provenance: Claude Code harness subagent, model claude-opus-5-5, provider claude."
+  ],
+  "registered_sources": [],
+  "rejected_rows": [],
+  "stage": "source-registration",
+  "summary": "Re-pinned the dispositions of the bindings research changed (43 Bernard 2.11; 115 and 116, the Honorius and Beleth negative searches) and wrote rows for the new bindings 125-128, after rereading each source at its locus. Honorius's Annunciation sermon and Peter of Celle's Sermo VI each have a deferred row of their own (RES-018). Augustine, Quaestiones in Heptateuchum 4.19, and Ambrose, De Abraham II.49, are admitted as analogues through their existing verified passages and Catena edges. Rereading Peter of Celle showed that research stopped at a running head (line 47257) and not at the end of the sermon: Sermo VI runs to line 47391 and goes on to treat the sign of Isaiah 7:11-14 and Mary's question at Luke 1:34. Binding 126's locus and context and the reception matrix in scope.md were corrected before the row was pinned."
+}

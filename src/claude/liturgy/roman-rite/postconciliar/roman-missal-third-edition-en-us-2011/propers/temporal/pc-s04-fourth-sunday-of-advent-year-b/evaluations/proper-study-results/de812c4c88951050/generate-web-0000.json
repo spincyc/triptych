@@ -1,0 +1,7 @@
+{
+  "artifact_path": "build/web/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b.md",
+  "disposition": "PASS",
+  "iteration": 0,
+  "stage": "generate-web",
+  "summary": "Confirmed all three edition revisions (bare, -synthesis, -homily) report uncommitted: false at commit 57f3dce19de4 (stamp 2026-12-09T14:58:57Z), converted only the canonical study with tools/tpt web-edition --output build/web (every converter fidelity audit passed; tools/web-edition check --leaf also passed for all 3 readers), and recorded the bytes with snapshot-web in research/web-artifact.json (sha256 740f3f4b8100bbe0176ee0ae0dfc490178d6dfd184fece781d991f8557ae6b50, replacing the prior run's 4079d0ce...). A second conversion into scratch reproduced the same bytes. The 611-line Markdown keeps the H1 title block, 52 headings matching the 49 source section headings plus the title and the generated two-heading date page, the source-position contents, all 12 proper-element anchors, the three interpretation lanes each closing on its literal/allegorical/moral/anagogical list, the comparison, date, liturgical-resolution and scope appendices, the references (its one URL kept as an autolink), the Last revised (UTC) stamp matching the edition revision, and the rights colophon. It has no raw TeX, model names or footnotes, and the source has none. No conversion or declaration defect was found, and no source was changed. Work done by a Claude Code harness subagent, model claude-opus-5-5, provider claude."
+}

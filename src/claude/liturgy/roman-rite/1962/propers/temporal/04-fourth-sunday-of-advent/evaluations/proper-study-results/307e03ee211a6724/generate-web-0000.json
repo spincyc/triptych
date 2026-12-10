@@ -1,0 +1,7 @@
+{
+  "artifact_path": "build/web/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent.md",
+  "disposition": "PASS",
+  "iteration": 0,
+  "stage": "generate-web",
+  "summary": "Confirmed all three editions (bare, -synthesis, -homily) report uncommitted: false at commit d196d11e71 with stamp 2026-12-09T15:06:17Z, converted only the canonical study with tools/tpt web-edition (sha256 3fa865b3c748fe611a42fdff9e00dfae721ee11c859e87baa084580506e47171, reproduced byte-for-byte by a second conversion), and recorded it with snapshot-web in research/web-artifact.json (the only tracked change; it replaced the stale hash c46ab067...). The Markdown carries the opening, appointed texts with all ten proper-<element> anchors, each-element setting, the three interpretation lanes (lane-rain-and-earth, lane-way-into-the-heart, lane-judge-and-sight) each closing with its Literal/Allegorical/Moral/Anagogical definition list, the comparison, the generated Scriptural Date and Location table with evidence, the scope appendix, references, the Last revised stamp and the rights colophon; tools/web-edition check --leaf passed for all 3 readers and the artifacts-phase proper-study check in source mode passed after the snapshot. No conversion or declaration defect was found and no source was changed. Work performed by a Claude Code harness subagent, model claude-opus-5-5, provider claude."
+}

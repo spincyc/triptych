@@ -1,0 +1,28 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/homily.tex",
+  "checks": {
+    "provenance-matches-run (proper-study v21, run 307e03ee211a6724, seed d631329666ed)": "exit 0",
+    "scripts/_proper_study.py check --phase content --edition homily --require-presentation --require-format --require-authority --require-orientation --require-orientation-v4 --mode source --date 2026-12-20": "exit 0",
+    "tools/tpt check-content-preflight --edition homily (references-used, identifiers-resolve, bindings-valid, restricted-not-reproduced, relation-coverage, unquoted-not-quoted, structural-meta-labels, house-voice, section-references, chronology-record-current, chronology-annotations-current, chronology-claims-supported)": "all exit 0",
+    "tools/tpt document-types refresh --check --leaf claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent": "exit 0"
+  },
+  "decisive_textual_detail": "Unchanged from iteration 0: Luke's 'Every valley shall be filled' (Lk 3:5), read by Gregory of the humble who keep what the proud let run off (Hom. in Ev. 20.3, 20.5), joined to 1 Cor 4:3-5 read with Chrysostom XI.1-3 and to the Collect's confession that our sins hinder.",
+  "disposition": "PASS",
+  "files_changed": [
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/homily/90-note.tex",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/generation-metadata.tex",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/production-review.md"
+  ],
+  "files_unchanged": "sections/homily/10-homily.tex (the speech), homily.tex and publication.toml (tools/tpt document-types refresh --check reports the leaf current), proper-components.toml, both studies, evaluations/blocking-findings-v1.toml and all research and source records.",
+  "hom_010": "Repaired in one clause of the note's 'The preacher's own connections': '... Paul content to wait for God's praise; the Just One asked of the Introit's heavens come down to Mary, Anthony's valley that was full; and Emmanuel, ...'. The speech is unchanged. The advisory's record in evaluations/blocking-findings-v1.toml was left for the recording review stage.",
+  "iteration": 1,
+  "length": "1,438 spoken words (Pandoc plain-text conversion of the body with comment lines removed), 11.1 to 12.0 minutes at 130 to 120 words a minute. Not delivered or timed; within the range the homily passed review at.",
+  "notes": "No blocking findings were forwarded, so the result has no finding_dispositions. No sub-agents, no git state-changing command, no reserved tool. The other run's uncommitted pc-s04 file (research/web-artifact.json) shows in git status; it was not opened and did not affect any check. src/sources/inventories/claude-publications-v1.toml may need the driver's refresh for this leaf's changed files.",
+  "print_proof": "Author proof via tools/print-document build --edition homily into this stage's scratch: 3 pages, note, References and rights colophon on page 3, no overfull box in the logs. PDF SHA-256 b94616c035f33dcc111b0582a051c5603c417a93ba8ba7fb05a417ddfdbcea9e. Not a print review.",
+  "provenance": "Claude Code harness subagent, model claude-opus-5-5, provider claude, dispatched-reasoning-effort=high (Claude Code CLI 2.1.339 installed). One \\AIModelContribution line appended to generation-metadata.tex.",
+  "relation_to_interpretations": "Unchanged: follows the second interpretation; the Epistle is read as the third reads it; Jerome on Isa 45:8 comes from the first. Lk 3:6 is not used.",
+  "shared_with_repairs": "None changed. Repaired study passages not used by the speech: Jerome's Latin on Isa 45:8 and the Septuagint's 'justice'; Gregory 20.2 and 20.7; Gueranger p. 247; Schuster p. 353; Ambrose II.9; Jerome on bethula/alma; Ps 18:2; Isaiah's exaltabitur beside Luke's implebitur; the Offertory and Communion quotations in the settings. Used, and still where the note credits them: Jerome's explanation of 45:8 as the Lord's coming (first interpretation, 20-rain-and-earth.tex lines 15-20); Chrysostom XI.3 on sins committed unknowingly, now only in the third interpretation (40-judge-and-sight.tex line 27), which the note already credits ('read with Chrysostom ... as the third interpretation reads it'); Corinth's division, 'man's day' and the holy men laughed at in 'Each Text in Its Setting' (10-each-element.tex lines 37-50). The study's English quoted for Gregory ('unless this same John had been a valley in his own eyes ...', 'by the pouring in of grace from above') and Anthony ('Blessed Mary, because she was a valley ...') stands unchanged in 30-way-into-the-heart.tex. The speech does not mention the Alleluia, so the 'every phrase' overclaim (STU-018, SYN-007) is not repeated.",
+  "stage": "derive-homily",
+  "summary": "Checked the homily against the study's WEB-005/STU-016 repairs and the concise study's matching repair: the speech shares no changed claim, citation or quotation (it quotes Douay, Lasance and NPNF Chrysostom at their own places; the study's English for Gregory 20.4, 20.6 and Anthony 9 is unchanged in the second interpretation; every place the note credits still holds), so the spoken body is unchanged at 1,438 words. Advisory HOM-010 was cleared in one clause of sections/homily/90-note.tex, which again lists the closing link of the Introit's Just One to Anthony's valley among the preacher's own connections. Done by a Claude Code harness subagent, model claude-opus-5-5, provider claude. Every homily-preflight check passes in source mode.",
+  "upstream_defects": "None found in either study or the research records."
+}

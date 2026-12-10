@@ -1,0 +1,34 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/synthesis.tex",
+  "checks": {
+    "scripts/_proper_study.py check --phase content --edition synthesis --require-presentation --require-format --require-authority --require-orientation --require-orientation-v4 --mode source": "exit 0",
+    "tools/check-web-edition (this leaf)": "exit 0",
+    "tools/tpt check-content-preflight --edition synthesis (references-used, identifiers-resolve, bindings-valid, restricted-not-reproduced, relation-coverage, unquoted-not-quoted, structural-meta-labels, house-voice, section-references, chronology-record-current, chronology-annotations-current, chronology-claims-supported, provenance-matches-run with this run's fields)": "all exit 0",
+    "tools/tpt check-proper-components --phase content --edition synthesis": "exit 0",
+    "tools/tpt document-types refresh (then --check)": "exit 0, current (no generated file changed)"
+  },
+  "disposition": "PASS",
+  "files_changed": [
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/concise/02-overview.tex",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/concise/10-commentary.tex",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/concise/90-apparatus.tex",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/generation-metadata.tex",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/production-review.md"
+  ],
+  "handoff_findings_addressed": {
+    "Other study repairs": "None of these needed a change in the concise study. It already cites Ambrose II.15, 18 for Mary's believing, does not say that Jerome's explanation rests on iustum, and has no 'the earth does not make the rain' clause.",
+    "STU-014 (carried from the study)": "The concise commentary had cut Schuster's sentence at 'grows and flourishes.' and did not mark the cut. It now quotes him as the study does: the Messianic kingdom 'resembles a little plant, which, watered by the dews of heaven ... grows and flourishes in despite of every obstacle.' (p. 353). Checked against the registered 1924 machine text.",
+    "SYN-002": "Repaired. The two Gregory clauses now form one sentence under his name: 'In the faith of the Mediator the humble Gentiles are filled with grace and Judaea loses what it was proud of; the salvation of God is Christ (Gregory).'",
+    "SYN-003": "Repaired. The paragraph now opens on the authors: Gregory and Anthony, like Chrysostom, comment on Luke's 'filled'; the saying Gregory quotes (Lk 14:11) ends 'shall be exalted'; Chrysostom, explaining the verse as Luke gives it, finds in it 'the exaltation of the lowly ...' (Hom. in Matt. X.3). The wording follows the study's paragraph in the second interpretation. The 'Gregory alone' wording was not used.",
+    "SYN-004": "Repaired with the handoff's wording: 'Christ, the flower of Mary, now flowers and bears fruit in us, and is restored by the resurrection of the body (Ambrose).' This is Ambrose's present tense (II.24, nunc floret, nunc fructificat, nunc ... reparatur), and the rest of the row is unchanged.",
+    "SYN-005": "Repaired. 'The interpretation of the judgment takes Gregory's explanation, which makes the Gospel's last line speak of the same time as the Epistle's \"until the Lord come\"; Anthony, preaching on the two lessons, set them side by side in that sense.' This agrees with the study's repaired sentence in sections/40-judge-and-sight.tex. Every attribution is kept, and so is the account of Chrysostom and Cyril before it.",
+    "WEB-004": "Repaired in sections/concise/90-apparatus.tex: 'under section 103(b) of title 17 of the United States Code (17 U.S.C. 103(b)), together with ...'. The rest of the paragraph, including 'the Tours printing of 1922', is unchanged."
+  },
+  "iteration": 0,
+  "notes": "Not this stage's: the homily's HOM-001 to HOM-009 belong to derive-homily. In git status, evaluations/blocking-findings-v1.toml shows as modified; this stage did not touch it. No shared record, tool, script or workflow was edited, and the other run's pc-s04 files were not opened. src/sources/inventories/claude-publications-v1.toml will need the driver's refresh for this leaf's changed files, as earlier stages reported. No background command is left running.",
+  "print_proof": "An author proof was exported through tools/print-document build --edition synthesis into this stage's scratch (proof/out). It has 12 pages: map and overview on page 1, the generated date page on 2, themes on 3-4, commentary from 5, and the References ending on 12. PDF SHA-256 8846e56fe4e50b2b4056dcaec4915a28aae5cfeecbeae496236b5ed5b5e749c0. The build's mechanical validation passed. This is not an independent print review.",
+  "provenance": "Claude Code harness subagent, model claude-opus-5-5, provider claude, dispatched-reasoning-effort=high. Claude Code CLI 2.1.339 is installed; the running build is not separately exposed. A contribution line for this iteration was appended to generation-metadata.tex, and the provenance line (proper-study v21, run 307e03ee211a6724) was left unchanged.",
+  "stage": "derive-synthesis",
+  "summary": "Revised the concise study of the Claude 1962 Fourth Sunday of Advent. Each standing advisory owned by the synthesis stage was repaired in the sentence it names: SYN-004 (Ambrose's present tense on page 1), SYN-002 (Gregory's clause attributed), WEB-004 (the statute spelled out in the concise rights note), SYN-003 (the commentary no longer restates the exalted/filled fact; the handoff's 'Gregory alone' wording, which research showed wrong, was not used) and SYN-005 (the sentence now matches the study's repaired wording). The study's repaired Schuster quotation (STU-014) was also carried into the concise commentary. publication.toml and the manifests were unchanged, and tools/tpt document-types refresh reports the leaf current. All work was done by a Claude Code harness subagent, model claude-opus-5-5, provider claude. Every synthesis-preflight check passes in source mode.",
+  "word_count": "Words by wc, TeX included: map 471, overview 313, themes 1,533, commentary 4,923, scope and References 1,020. The substantive text (themes and commentary) is about 6,460 words. This is recorded in research/production-review.md."
+}

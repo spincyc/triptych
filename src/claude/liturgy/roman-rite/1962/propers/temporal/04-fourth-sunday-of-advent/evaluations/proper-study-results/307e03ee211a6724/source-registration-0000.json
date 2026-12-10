@@ -1,0 +1,57 @@
+{
+  "admitted_passage_ids": [
+    "passage.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.79.3 (row augustine-psalm-79-latin; already admitted at Ps 79:3, reused, not new)"
+  ],
+  "artifact_path": "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/source-dispositions.toml",
+  "bindings_added_or_changed": {
+    "26": "Douay psalm-numbering table: context extended to Ps 56 (Vulgate 56:8 = Hebrew 57:8 = English 57:7); row resealed (binding_sha256 6ee322ae...).",
+    "89": "Denzinger, Orange canons 3-5 (added by research): fingerprint and digest checked unchanged; text of DH 373-375 read and matches the context.",
+    "90": "Anthony, Dominica IV de Adventu, 9 December state, sections 6, 8 and 9 (reception). It carries no loci field because the work's shared locus_pattern refuses any Advent address. Binding 62 carries none for the same reason.",
+    "91": "Augustine, En. in Ps. 79.2-3, Migne Latin wikisource part 8 text (context).",
+    "92": "Clementine Ps 56:7-8 (context).",
+    "93": "Douay Ps 56:7-8 (context)."
+  },
+  "checks": {
+    "make check-sources": "Exit 2, only at check-publication-inventories. Everything before it passed: catena tests OK and source-library valid. src/sources/inventories/claude-publications-v1.toml has stale sha256 values for this leaf's files and for the other run's uncommitted pc-s04 files. The stale entries for this leaf are files changed before seeding at HEAD (e.g. proper-components.toml, generated/scriptural-date-location.tex, chronology tex) and this run's research files. Not refreshed: `source-inventory refresh` rewrites the whole inventory and would stamp the other run's uncommitted bytes.",
+    "scripts/_proper_study.py check --phase research --require-source-dispositions --mode source": "exit 0",
+    "scripts/_proper_study.py source-dispositions --mode source": "exit 0",
+    "tools/source-library validate": "exit 0 (artifact=13810, edition=15280, bindings=10740)",
+    "tools/tpt source-reader structure --strict": "exit 0 (50,640 files under .scratch/browser-data-work)",
+    "tools/tpt source-reader structure --strict --check": "The first run reported drift in 96 unrelated edition files (e.g. alcuin, amalarius) right after a successful structure run. A back-to-back regenerate and check then exited 0 ('is current'). The drift was most likely the concurrent run writing to the shared working projection between the two commands."
+  },
+  "deferred_or_rejected": [
+    {
+      "disposition": "deferred",
+      "id": "anthony-advent-4-latin-2026-12-09",
+      "missing_criteria": [
+        "retained-text",
+        "passage-record"
+      ],
+      "scripture_extents": "Luke 3:4-5; 1 Cor 4:1"
+    },
+    {
+      "disposition": "not-commentary",
+      "id": "vulgate-psalm-56"
+    },
+    {
+      "disposition": "not-commentary",
+      "id": "douay-psalm-56"
+    }
+  ],
+  "disposition": "PASS",
+  "iteration": 0,
+  "notes": "Verified against the bytes in this stage: the Anthony response carries the whole sermon (themata, exordium, sections 1-14, Amen. Alleluia), and sections 6, 8 and 9 read as research/scope.md 15 says. Anthony cites Lev 26:3-4, not only 26:4. Clementine and Douay Ps 56:7-8 and the Douay numbering table support 'Ps 56:8, Heb. 57:8' (WEB-003). The Migne Latin of En. in Ps. 79 expounds Excita potentiam tuam in section 3. The other texts research reread are already bound at the loci read (bindings 27, 29, 34, 40, 48, 68, 77, 18/24). Shared records that need an owner, none edited: (1) work.anthony-of-padua.sermons-for-sundays-and-festivals locus_pattern admits only two Sundays after Pentecost, which blocks loci on bindings 62 and 90. (2) The Augustine wikisource Ps 79 passages, which the handoff names. (3) claude-publications-v1.toml needs a refresh by the driver once both runs' changes are settled. The Gregory EPUB record did not affect the source-dispositions verb in this run (exit 0). Nothing was written into tools/, scripts/, workflows/ or src/sources/calendars/. No background command is left running.",
+  "records_written": [
+    "src/sources/works/anthony-of-padua/sermons-for-sundays-and-festivals/editions/2026-12-09-basilica-latin/edition.toml (new)",
+    "src/sources/works/anthony-of-padua/sermons-for-sundays-and-festivals/editions/2026-12-09-basilica-latin/artifacts/advent-4-8b8c33d1/artifact.toml (new; restricted, bytes not retained)",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/source-bindings.toml (header; binding 26 context extended to Ps 56; bindings 90-93 appended)",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/source-dispositions.toml (header; row douay-psalm-numbering resealed with locus Pss 18, 56, 79, 144; rows for bindings 90-93 added)",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/scope.md (revision paragraph; section 3 biblical contexts; 3.1 rows Isa 7:14 and Ps 79:3; section 4 Collect row; section 6 Anthony row; new section 15.1)"
+  ],
+  "registered_sources": [
+    "edition.anthony-of-padua.sermons-for-sundays-and-festivals.2026-12-09-basilica-latin",
+    "artifact.anthony-of-padua.sermons-for-sundays-and-festivals.2026-12-09-basilica-latin.advent-4-8b8c33d1"
+  ],
+  "stage": "source-registration",
+  "summary": "I reconciled source registration for the Claude 1962 Fourth Sunday of Advent revision (run 307e03ee211a6724). I checked the sizes and SHA-256 hashes of both pages research fetched: Anthony's sermon (80,740 bytes, 8b8c33d1...) and Denzinger (matching its registered artifact). I registered the 9 December state of Anthony's sermon as a new restricted edition and artifact. Four new bindings (90-93) cover the sources research read that the leaf had not bound, each with a disposition row. The row for binding 26 was resealed after its context was extended to Psalm 56. The checked-witness and reception matrix in research/scope.md now records what was read (sections 3, 3.1, 4 and 6, and new 15.1). No passage was cut, no Scripture edge was added and no shared record was edited. The work was done by a Claude Code harness subagent, model claude-opus-5-5, provider claude."
+}

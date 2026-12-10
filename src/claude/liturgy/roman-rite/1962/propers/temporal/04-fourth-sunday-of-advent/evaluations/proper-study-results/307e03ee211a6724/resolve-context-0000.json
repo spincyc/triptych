@@ -1,0 +1,7 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/context.md",
+  "disposition": "PASS",
+  "iteration": 0,
+  "stage": "resolve-context",
+  "summary": "Re-resolved the context of the Claude 1962 Fourth Sunday of Advent revision (run 307e03ee211a6724). The production plan's 2026-12-06 authorization still governs, and the publication mode is still complete, not reference-only. The calendar and precedence tools were run again, both dated Ordos were re-read live on 2026-12-09 and still agree with the passages registered on 2026-12-06, and the 1962 facsimile was fetched again, matched its registered hash and was read at PDF 95-96: the ten-element inventory, numbers 88-97, is unchanged. research/context.md gains a 'Revision of 9 December 2026' section and a revision list under 'Remaining verification for research'. The section confirms the handoff leads that touch this record (RES-021, WEB-003, HOM-007, HOM-001) and assigns the patristic and wording leads to research and authoring. Complete inventory: research/context.md, table 'Appointed proper' (unchanged). Source plan: research/context.md, 'Lawful study-text routes' and 'Remaining verification for research'. No entrypoint was written, because main.tex already exists. Checks: _proper_study.py check --phase scope --mode source exited 0; --phase research --require-source-dispositions --mode source printed only its header line with no failure (the exit code was not captured)."
+}

@@ -1,0 +1,284 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-002",
+      "location": "sections/homily/10-homily.tex line 80 ('There is a second house.'), heard after lines 12-14 (the two meanings of 'house') and line 69 ('Both meanings of the word house come true in Mary's son.')",
+      "problem": "The speech teaches two meanings of 'house', a building and a line of kings (lines 13-14). At line 69 it says that both come true in Mary's son: he is of David's line, and his body is the house the Lord built from Mary's flesh (lines 69-71). After the paragraph on Mary's consent, the next section opens 'There is a second house' (line 80) and turns to the Church built of people (Augustine, City of God XVII.8). Heard once, 'second' collides with the count the listener has just been given. The house of the line and the house of his body are already two, and the Church is the third use of the word. The study counts only buildings ('two houses that the Lord builds: the flesh he took from Mary, and the Church', sections/20-house-for-ever.tex), but the speech's earlier lesson on two meanings counts differently. The listener recovers the sense from the next sentences, so the slip does not block.",
+      "required_result": "The opening sentence of that section names the new house without a number that conflicts with 'both meanings'. For example: 'The Lord builds one more house.' or 'The Lord builds another house as well.' No other sentence needs to change.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-003",
+      "location": "sections/homily/90-note.tex lines 19-25 (the 'For ever' item), for sections/homily/10-homily.tex line 33",
+      "problem": "The speech says that 'in the Latin Bible that Augustine read, the psalm says that God has delayed his anointed king' (line 33). That is verse 39 of Psalm 88 in the Vulgate numbering, 'distulisti christum tuum', which Augustine quotes and expounds in the second sermon, 6-7. The note gives the psalm's verses 5, 40 and 45 but not 39. The note names the Douay-Rheims as the homily's Scripture, and at 88:39 it reads 'thou hast been angry with my anointed'. A reader who checks the psalm in that version cannot find 'delayed' and is not told which verse to look at. The Augustine locus the note gives is correct, so the claim can still be verified through it.",
+      "required_result": "The 'For ever' item names the verse. For example: 'Ps 89 (88):39, where Augustine's Latin reads distulisti christum tuum, \"thou hast put off thy anointed\" (the Douay-Rheims has \"thou hast been angry with my anointed\")', placed beside the existing loci.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homily/10-homily.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "homily-body"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "homily-note",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-note.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b",
+      "element_keys": [
+        "entrance-antiphon",
+        "collect",
+        "first-reading",
+        "responsorial-psalm",
+        "second-reading",
+        "acclamation",
+        "gospel",
+        "prayer-over-offerings",
+        "preface",
+        "communion-antiphon",
+        "prayer-after-communion",
+        "solemn-blessing"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Athanasius of Alexandria",
+            "Bernard of Clairvaux",
+            "Bede",
+            "Irenaeus of Lyons",
+            "Robert Bellarmine",
+            "Thomas Aquinas",
+            "Jerome"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Athanasius of Alexandria",
+            "Bernard of Clairvaux",
+            "Bede",
+            "Irenaeus of Lyons"
+          ],
+          "component_keys": [
+            "house-for-ever"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "house-for-ever",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Bede",
+            "Peter Chrysologus",
+            "Bernard of Clairvaux",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Irenaeus of Lyons",
+            "Augustine of Hippo"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Bede",
+            "Peter Chrysologus",
+            "Bernard of Clairvaux",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Irenaeus of Lyons"
+          ],
+          "component_keys": [
+            "mystery-made-known"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "mystery-made-known",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Jerome",
+            "Thomas Aquinas",
+            "Irenaeus of Lyons",
+            "Bernard of Clairvaux",
+            "Augustine of Hippo",
+            "Peter Chrysologus"
+          ],
+          "carrying_authors": [
+            "Jerome",
+            "Thomas Aquinas",
+            "Irenaeus of Lyons",
+            "Bernard of Clairvaux",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "dew-and-the-opened-earth"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "dew-and-the-opened-earth",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-date-location",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b",
+    "files": {
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/format.tex": "e29ce9c10fe9dd7902ded65a8ebc4260c4578d5c00fc84bfc325debb0d301d05",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/homily.tex": "e3e00f494d154711220d34449fb8bbe9533ad7e56eccd2b2faedcd8a04336665",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/propers/verified.md": "c913fdd52a5e4c9d6a029cf027c4c12a17ca99677b55b762031d68dcea4f4834",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/interpretations.md": "c953fc69d5f2059237792f84f4109084d793b3f01b3d2a007c77a1be10a3d1fb",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/scope.md": "86af0bed1721cfc938b254f57e75e99230dddf3f2b8620803bf1a34da478f536",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/homily/10-homily.tex": "3350be96befdf56e3cb262d81dd7ae1a7074a436b5f9a369a8211183e532c15a",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/homily/90-note.tex": "3f2c3f8d2828833e0f77c3dc183455d7fe5463861abbfdcbf6e78cff55832b75",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec",
+      "src/common/propers-homily.tex": "bd8098dbbd899d7942bad73ffbe7f7dba30d63d59df363a81745a8f68125499b"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "21",
+            "e49c29fd1786b5d6288c0497d85ac0abe0afb96d9508dca1824c68def1bd8eef",
+            "de812c4c88951050",
+            "d631329666eda8a665bb50e7212a59ff03623c11",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "claude",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Cold review of the homily of the Claude postconciliar Fourth Sunday of Advent, Year B (homily.tex, sections/homily/10-homily.tex and sections/homily/90-note.tex at the sealed hashes, recomputed before and after review). The speech was read through once as a listener would hear it. Then every quotation and attribution was checked at its locus. Scripture: the tracked Douay-Rheims at 2 Kgs 7:5, 14, 16; Ps 88:5, 39, 40, 45; Lk 1:18-20, 27, 32-35, 38; Is 7:13-14; Prov 9:1; 1 Cor 3:17; Jn 19:15; 3 Kgs 11:4; 4 Kgs 25:7. Fathers: Augustine, En. in Ps. 88 s. I.5 and s. II.6-7 (verified Latin passages) and City of God XVII.8 (verified passage in Wilson's English, Dods edition); Ambrose, In Luc. II.14-16; Jerome, In Is. III on 7:14; Bernard, Missus est 4.2 (all verified passages). Bede, In Lucam I on 1:27 and 1:32, was read in the registered remote wikitext, fetched again into review scratch and hash-matched to 116db0ca... Orations: the Collect's Latin and the owner's Latin descriptions of the Prayer over the Offerings and the Prayer after Communion. Each quotation is exact in its named version and each attribution stays with its author: Augustine's question and answer, 'sed cecidit Salomon', distulisti/abstulisti, sedet in nobis and mercy not merits; Bede's one person in two natures and 'de domo David' of both; Ambrose's Legerat hoc Maria, hodie primum auditur and the handmaid; Jerome's descent into the womb with Prov 9:1; Bernard's house of Jacob, the rivals, Non habeo regem and renitor quantum juvor. The homily's own links are spoken in the preacher's voice and recorded in the note as the homily's own: both meanings of 'house' fulfilled in Mary's son, God as the child's Father after 2 Sam 7:14, the fight as the Lord's work by grace, and the Collect's grace and glory beside Bernard's. The speech makes one exegetical argument that would not survive a change of readings. David offers to build; the Lord builds the house himself, in a virgin of David's family and of people, and reigns there by grace now and by glory at the end. It teaches the difficulty ('for ever' against the fall of David's line and the unsung lament) before resolving it. It uses the Gospel, the first reading, the psalm, Isaiah's sign behind the Communion Antiphon and three orations. Its one response comes from Bernard's own prayer and is said once in the second person, and it ends on the conclusion the argument reached, at Communion. Compared with the series' Advent I-III invitations, the response is Bernard's prayer and not a series formula. The grave-sin and confession sentence recurs in the series but grows here from the throne image. No maxim closers, tags, relatable inventories, emphatic fragments, stage directions, Latin, spoken dates or credentials were found, and no invented anecdote, clerical identity or composed prayer. Length: 1,441 spoken words confirmed (93 sentences, mean 15.5 words; the longest, 44 words, is the Gospel quotation), an estimated 11.1-12.0 minutes at 130-120 words a minute. The note claims no timed delivery. HOM-001 (the previous run's advisory) is repaired: the speech now names the feast of Christ's birth, five days away, by describing the Prayer after Communion's quanto magis ... tanto devotius from the Latin. No Preface wording and no approved Missal or Lectionary English appears. The note's loci, Latin, translator line and references are truthful. Mechanical gates passed: scripts/_proper_study.py check, content phase, homily edition, source mode with every contract flag; and every tools/tpt check-content-preflight check of the homily edition. Limits: nothing was spoken aloud or timed for this review. No approved English text was read, so the check that the orations are described and not reproduced rests on the Latin and the owner's descriptions. Verdict: PASS, with two advisories (HOM-002, HOM-003)."
+}
