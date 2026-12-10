@@ -49,13 +49,13 @@ provider = "claude"
 run_id = "0b5aaace6f7454a3"
 workflow = "proper-study"
 workflow_version = 21
-stage = "homily-review"
-iteration = 1
+stage = "study-review"
+iteration = 6
 disposition = "PASS"
-standing = 0
+standing = 1
 accepted_count = 0
-advisory_count = 11
-observation_count = 4
+advisory_count = 15
+observation_count = 8
 
 [[stages]]
 stage = "homily-review"
@@ -83,15 +83,15 @@ observation_count = 0
 
 [[stages]]
 stage = "study-review"
-iteration = 5
+iteration = 6
 disposition = "PASS"
 run_id = "0b5aaace6f7454a3"
 workflow = "proper-study"
 workflow_version = 21
 standing = 0
 accepted_count = 0
-advisory_count = 3
-observation_count = 0
+advisory_count = 6
+observation_count = 1
 
 [[stages]]
 stage = "synthesis-review"
@@ -104,6 +104,27 @@ standing = 0
 accepted_count = 0
 advisory_count = 4
 observation_count = 4
+
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+run_id = "0b5aaace6f7454a3"
+workflow = "proper-study"
+workflow_version = 21
+standing = 1
+accepted_count = 0
+advisory_count = 1
+observation_count = 3
+
+[[findings]]
+stage = "web-review"
+id = "WEB-001"
+severity = "blocking"
+location = "build/web/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc.md L232, L248, L266, L310, L346, L358, L374 with L392, L400; sources: sections/30-new-eve-enmity.tex 74, 142, 217; sections/40-full-of-grace-redemption.tex 71-72, 219, 262; sections/50-church-without-spot.tex 13, 75-77, 114"
+problem = "One limit recurs as a refrain across all three interpretations. The opening (L27, 00-opening.tex 52) already says that the seven Fathers quoted do not say Mary was conceived without original sin. The study then says it again, almost every time it quotes a Father: 'Augustine does not connect the psalm with Genesis' (L232); 'None of them, in these passages, speaks of her conception' (L248), followed in the next paragraph by 'none of them drew this conclusion' (L256); 'Augustine reads the feminine in this moral way and does not mention Mary' (L266); 'None of them, in these passages, speaks of the grace of her conception' (L310), which repeats L248 nearly word for word in the second lane; 'Augustine says nothing of Mary here. But...' (L346); 'None of the Fathers quoted above applies Ephesians 1:4 or 1:6 to Mary, but...' (L358, the allegorical sense), which repeats L326; L374 says the Fathers read both antiphon texts 'of the Church, not of Mary', and L392 says it three times more ('did not apply the verse to Mary... he too does not apply the verse to Mary. The application is the liturgy's own'); and 'None of the Fathers quoted above applies these verses to Mary. But if...' (L400). Each sentence takes a source as its subject and is true. Together they carry one phrase from section to section, which editorial.md forbids under 'Say what the texts say, plainly' ('Say it once'). The repeated 'X does not say Y. Yet/But...' movement also makes the reader meet each Father, and the strongest finds (Chrysologus's 'pledged in the womb when she was being formed', the one verb in Luke 1:28 and Ephesians 1:6, Ambrose's immaculata), through a disclaimer. 'Write to the reader with gravity and wonder' names this failure: a study that strips itself to attributions and qualifications, repetitive and stilted. Under 'Speaking from within the tradition', a constraint on what may be asserted is met by not asserting it, not by disclaiming it in the reader's hearing."
+required_result = "State the limit once wherever silence would mislead the reader, and cut each restatement. Keep the opening statement (L27). Keep it at the bull's conclusion from the enmity (L256). Keep it where the study takes its own step from Ephesians 1:4 to Mary (L326). Keep it once at the communion antiphon's application (L392). Keep it at Bede's 'when she conceived the Lord' (L396), where the word invites confusion. Elsewhere, say positively what each Father reads, and mark the study's own step with an ordinary connective. Neither change may credit an inference to a Father: keep the boundaries that STU-027 and STU-030 established at L256 and L326. Example rewrites: (1) L248: 'All of these writers speak of the Annunciation: Mary's obedience, her faith and her answer to the angel are the matter of the comparison.' (2) L358: '...Ambrose makes her the first to draw the fruit of salvation, at the Annunciation. Her preservation is grace of the kind Paul describes, given through Christ and before any stain.' (3) L392: 'Augustine read the city as the Church of all nations, and Jerome read Isaiah's speaker as the Church; the application to Mary is the liturgy's own.' (4) L346: 'The Son whom Augustine calls the psalm's salvation is the Son whose foreseen death, in the Collect, preserved her.' Treat L310, L232, L266 and L400 the same way, and regenerate the web edition after the study is repaired."
+repair_target = "study"
 
 [[advisories]]
 stage = "homily-review"
@@ -141,25 +162,49 @@ required_result = "Keep the two prayers' claims apart in both places. For the al
 stage = "study-review"
 id = "STU-037"
 severity = "advisory"
-location = "sections/40-full-of-grace-redemption.tex lines 135-138 (opening of 'The objection of Bernard and Thomas Aquinas', rewritten this round)"
-problem = "The repair joins the study's own doctrinal statement to a narrative clause under one fronted 'In the first reading': 'In the first reading the man and the woman hide from God after their sin, and their descendants are conceived in that condition.' Read straight through, the sentence places the transmission of original sin by conception in Genesis 3:9-15, 20, which does not say it. In the earlier form the doctrinal statement had a sentence of its own. The narrative clause is also imprecise for the reading as appointed: verses 9-15 and 20 give only the man's 'I hid myself' (v. 10). Both hide in v. 8, which the Lectionary omits and the scope appendix lists as omitted. An isolated instance."
-required_result = "Keep the narrative to what the reading tells, and give the doctrine its own sentence and subject. For example: 'In the first reading the man tells God that after eating from the tree he hid himself. The Church confesses that the descendants of the first parents are conceived in the condition of that sin. Christ was conceived free of it, and the prayers of this Mass say that God kept Mary alone of the rest from it.' Or, more briefly: 'In the first reading the man hides from God after his sin. His descendants are conceived in that condition; Christ was conceived free of it, and the prayers of this Mass say that God kept Mary alone of the rest from it.'"
+location = "sections/40-full-of-grace-redemption.tex lines 132-135 (opening of 'The objection of Bernard and Thomas Aquinas')"
+problem = "Still true and unchanged this round. 'In the first reading the man and the woman hide from God after their sin, and their descendants are conceived in that condition.' Under one fronted 'In the first reading' the study's doctrinal statement on the transmission of original sin reads as something Genesis 3:9-15, 20 says, which it does not. The narrative clause is also imprecise for the reading as appointed: both hide in v. 8, which the Lectionary omits; within vv. 9-15 only the man says 'I hid myself' (v. 10). An isolated instance."
+required_result = "Keep the narrative to what the reading tells and give the doctrine its own sentence. For example: 'In the first reading the man tells God that after eating from the tree he hid himself. The Church confesses that the descendants of the first parents are conceived in the condition of that sin. Christ was conceived free of it, and the prayers of this Mass say that God kept Mary alone of the rest from it.'"
 
 [[advisories]]
 stage = "study-review"
 id = "STU-038"
 severity = "advisory"
-location = "sections/60-comparison.tex line 34, against the 'Texts most used' row at line 28"
-problem = "'The first and the third interpretations rest chiefly on the Lectionary and the antiphons; the second rests on the prayers.' This contradicts the table six lines above, which gives the third 'The two antiphons and the Preface'. The third interpretation's answer to its own difficulty comes from the Preface ('the Preface calls her the Church's beginning', sections/50 lines 80-83) and the Collect (line 84). The first also draws on the Collect, the Prayer over the Offerings and the Prayer after Communion (sections/30 lines 185-196). So the sentence's contrast, prayers for the second and not for the others, is untrue as a comparison. The concise study's author reported this upstream in research/production-review.md (derive-synthesis entry, line 394) and did not carry the sentence over."
+location = "sections/60-comparison.tex lines 33-34, against the 'Texts most used' row at line 27"
+problem = "Still true and unchanged this round. 'The first and the third interpretations rest chiefly on the Lectionary and the antiphons; the second rests on the prayers.' The table six lines above gives the third 'The two antiphons and the Preface'. The third answers its difficulty from the Preface and the Collect (sections/50 lines 75-79). The first also uses the Collect, the Prayer over the Offerings and the Prayer after Communion (sections/30 lines 181-192). The sentence's contrast, prayers for the second and not for the others, is not a true comparison."
 required_result = "Make the sentence agree with the table, or cut it and begin the paragraph at 'Only the second takes up Aquinas's objection'. For example: 'The first rests chiefly on the first reading and the Gospel, and the third on the two antiphons and the Preface. Only the second takes up Aquinas's objection ...'"
 
 [[advisories]]
 stage = "study-review"
 id = "STU-039"
 severity = "advisory"
-location = "sections/40-full-of-grace-redemption.tex lines 23-26 (Ambrose, Expositio in Lucam II.8)"
-problem = "'Mary, he says, was troubled because \"she wondered at the new form of blessing, read nowhere, never found before\"'. Ambrose does not give the wonder as the cause of her trouble. On Luke 1:29 he says that she pondered the greeting with modesty because she trembled, and with prudence because she wondered at the new form: 'Et ideo cum verecundia; quia pavebat: cum prudentia; quia benedictionis novam formulam mirabatur' (passage record luke-1-28-29, line 10). The study turns his account of her prudent pondering into a cause of her fear. The point the study needs, that the greeting was new and kept for Mary alone, stands."
+location = "sections/40-full-of-grace-redemption.tex lines 22-26 (Ambrose, Expositio in Lucam II.8)"
+problem = "Still true and unchanged this round. 'Mary, he says, was troubled because \"she wondered at the new form of blessing, read nowhere, never found before\"'. Ambrose does not make the wonder the cause of her trouble. On Luke 1:29 he says that she pondered the greeting with modesty, because she trembled, and with prudence, because she wondered at the new form: 'Et ideo cum verecundia; quia pavebat: cum prudentia; quia benedictionis novam formulam mirabatur' (passage luke-1-28-29, line 10). The point the study needs, that the greeting was new and kept for Mary alone, stands."
 required_result = "Report Ambrose's reasoning as he gives it. For example: 'Mary, he says, pondered the greeting with modesty, because she trembled, and with prudence, because \"she wondered at the new form of blessing, read nowhere, never found before\".'"
+
+[[advisories]]
+stage = "study-review"
+id = "STU-040"
+severity = "advisory"
+location = "sections/30-new-eve-enmity.tex lines 139-140 (close of 'Eve and Mary at the Annunciation') and lines 246-248 (Allegorical sense)"
+problem = "Two summary sentences credit five writers with what two of them say. Lines 139-140: 'All of these writers speak of the Annunciation. Mary's obedience, her faith and her answer to the angel are the matter of the comparison.' Since the cut of the following disclaimer this is the subsection's closing summary. The Allegorical sense: 'Mary is the virgin whose obedience loosed what Eve's disobedience had bound (Irenaeus, Justin, Jerome, Bede)'. Obedience, faith and the answer to the angel are the terms of Justin (Dialogue 100) and Irenaeus (III.22.4). 'Loosed ... bound' is Irenaeus's own knot. Jerome, Letter 22.21 (NPNF II.6, CCEL text lines 5399-5405), speaks of the virgin who 'has conceived in the womb and has borne to us a child'. 'Death came through Eve, but life has come through Mary', and the sequel is the gift of virginity, with no obedience, faith or answer. Bede, Hom. I.1, sets the two messengers and what each woman brought forth, death or the author of salvation. Chrysologus sets cursed against blessed and the mother of the dying against the mother of the living. The lane's body (lines 90-137) quotes each accurately, so a reader of the whole lane can recover the difference. The summaries nonetheless credit Jerome and Bede with a clause they do not state. The three-document profile forbids this where a summary names authors beside a thesis ('credit each only with the clause he states'). The synthesis review's SYN-009 reports the same grouping in the concise overview and names this row. Isolated to these two sentences; advisory."
+required_result = "Credit each clause to the writers who state it. For example, lines 139-140: 'All of these writers set Mary beside Eve. For Justin and Irenaeus the matter is her faith and obedience in answering the angel; for Jerome and Bede, that life came through a woman as death had; for Chrysologus, that the mother of the dying is answered by the mother of the living by grace.' Allegorical sense: 'Mary is the virgin whose obedience loosed what Eve's disobedience had bound (Irenaeus; Justin sets her faith against Eve's disobedience). Through her came life, as through Eve came death (Jerome, Bede), and she is the mother of the living by grace (Chrysologus).'"
+
+[[advisories]]
+stage = "study-review"
+id = "STU-041"
+severity = "advisory"
+location = "sections/40-full-of-grace-redemption.tex lines 54-60, with sections/50-church-without-spot.tex lines 85-90 and 138-139"
+problem = "Bede's sun-of-justice sentence is given twice in full, with the same lead-in. Section 40 (54-60): 'On the words \"the power of the Most High shall overshadow thee\" he reads Malachi's sun of justice ... as the Redeemer, and says that \"the blessed Virgin received the rays of this sun when she conceived the Lord\"', with the Latin. Section 50 (85-89): 'Bede, in his Annunciation homily, on the words \"the power of the Most High shall overshadow thee\", quotes Malachi's promise and reads the sun of justice as the Redeemer ... \"the blessed Virgin received the rays of this sun when she conceived the Lord\"'. The third interpretation is its fuller home. The communion antiphon's sun is that interpretation's argument, and the boundary at 50:90 ('Bede speaks of the Annunciation, not of Mary's own conception') belongs to it. In the second interpretation the sentence is the only touch of the communion antiphon, so a clause is needed there, not the repeated quotation. 'Say it once' (editorial.md); give each major quotation one home. Isolated; advisory."
+required_result = "Keep the full quotation and its lead-in in section 50. In section 40 reduce it to a clause that keeps the communion antiphon without re-quoting. For example, after the star of the sea: 'He also reads the sun of justice that the communion antiphon says rose from Mary as the Redeemer whom she conceived.' Leave Bede's two reasons for 'full of grace' as they stand."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-042"
+severity = "advisory"
+location = "sections/30-new-eve-enmity.tex line 74"
+problem = "The repaired sentence reads 'Augustine's holy arm and Irenaeus's seed of the woman are both Christ, so the victor the reading promises is the victor the psalm sings.' Read aloud, 'Augustine's holy arm' gives Augustine an arm. The earlier 'his holy arm' had the same slip, and the repair made it conspicuous. The inference is correctly the study's own and is marked by 'so'. An isolated read-aloud defect; advisory."
+required_result = "Name whose reading each identification is without the possessive. For example: 'The holy arm, for Augustine, and the seed of the woman, for Irenaeus, are both Christ, so the victor the first reading promises is the victor the psalm sings.'"
 
 [[advisories]]
 stage = "synthesis-review"
@@ -193,6 +238,19 @@ location = "synthesis/10-themes.tex lines 45-48"
 problem = "'The Lectionary proclaims \"he\", and a rubric of the Ordo lectionum Missae ... directs that the half-verse be read \"according to the Hebrew truth\".' The rubric is about interpretation: 'Versus 15b interpretari debet secundum hebraicam veritatem' (research/context.md line 116). The expansive study renders it 'directs that the second half of the verse be interpreted' (sections/10-appointed-texts.tex lines 72-74), and scope.md line 68 says 'interpreted'. Next to 'proclaims', the concise's 'read' suggests a rule about the wording read aloud. The rubric governs the sense. An isolated instance."
 required_result = "Keep the rubric's verb. For example: '...and a rubric of the Ordo lectionum Missae, the Latin book of the Mass readings, directs that the second half of the verse be interpreted \"according to the Hebrew truth\".'"
 
+[[advisories]]
+stage = "web-review"
+id = "WEB-002"
+severity = "advisory"
+location = "build/web/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc.md L392; source sections/50-church-without-spot.tex 73-78"
+problem = "The third interpretation's difficulty opens by staging an objector and a question of lawfulness: 'The communion antiphon does something a careful reader may question... Is it lawful to put one woman in the place of the whole people of God?' The difficulty is real and is the one this interpretation begins from (L25). But 'a careful reader may question' and 'lawful' put the liturgy's own text in a defense dock. 'Speaking from within the tradition' asks for real difficulties to be answered from inside the faith, without a staged objection. 'Let emphasis come from content' rejects a question answered in the next breath. This is a single instance, so the finding is advisory."
+required_result = "State the difficulty as the texts raise it, without an imagined questioner or a question of lawfulness, and keep the answer that follows. For example: 'Where the psalm says \"city of God\", the antiphon says \"Mary\". ... The application is the liturgy's own, and it sings of one woman words spoken of the whole city.' Or: 'The antiphon gives to Mary what the psalm says of the city of God, which Augustine and Jerome read as the Church.'"
+
+[[observations]]
+stage = "study-review"
+location = "sections/30-new-eve-enmity.tex, sections/40-full-of-grace-redemption.tex, sections/50-church-without-spot.tex, sections/60-comparison.tex (WEB-001 and WEB-002 source lines)"
+note = "Every source line WEB-001 names no longer carries the restated limit, and WEB-002's staged questioner and 'lawful' are gone from 50:70-73. research/web-artifact.json and the canonical web edition still record the pre-repair build, so the web review must regenerate the web edition before it judges WEB-001 again."
+
 [[observations]]
 stage = "synthesis-review"
 location = "generated/scriptural-date-location-page.tex via research/chronology-table.tex and research/chronology-annotations.tex (rows row-b2cd57edd1a69a12, row-c2424ed42df7453b, row-e19330701b49a7e0, row-d677d3e16b3ad323)"
@@ -212,3 +270,18 @@ note = "Still the construction that the standing study advisory STU-037 reports 
 stage = "synthesis-review"
 location = "research/interpretations.md lines 61, 82 and 161"
 note = "Not reader-facing. Line 82 (Reading 1, allegorical) credits Jerome Letter 22 and Bede Hom. I.1 with 'the obedient virgin who undoes Eve's disobedience'. That is the source of the attribution in SYN-009, and line 61 states it as 'the Eve-Mary contrast', which is accurate. Line 161 still says 'the stain of the fall into which every child of Eve is born', the wording behind SYN-001. A later study or concise repair should not be drawn from either line."
+
+[[observations]]
+stage = "web-review"
+location = "src/web/browser/shared/publication-reader.css 326-347 (site chrome, not this leaf)"
+note = "At 1280 px the reader sidebar's absolutely positioned disclosure caret (.publication-reader__toc-group > summary) overlaps the ends of the two longest lane titles in the contents ('...Serpent:' and '...City of God:'). This is a site stylesheet issue and is outside this leaf's repair targets."
+
+[[observations]]
+stage = "web-review"
+location = "build/web/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc.md L444-458 (generated Scriptural Date and Location page)"
+note = "The generated date table, which belongs to the generator and the research records and is not reviewed as prose, mixes styles: 'Gen.', 'Ps.', 'Mal.' and 'Eph.' with periods beside 'Isa' and 'Lk' without; 'c. 1055-1015 B.C.' beside 'B.C. 740-701'. The Responsorial Psalm label also prints 'Ps. 98:1 (Heb.; Vg. 97)' twice. These are generator presentation points shared across leaves. The Genesis row's 'Textual attestation ... A.D. 1598' is already recorded by the synthesis review and in research/scope.md."
+
+[[observations]]
+stage = "web-review"
+location = "build/web/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc.md L478; src/sources/works/catholic-encyclopedia/volume-4/editions/new-york-1908/passages/corbett-david-usual-chronology.toml line 7"
+note = "The evidence note prints the locator as ’David, King,’, with a closing glyph at both ends, because the shared passage record's locus uses ASCII straight quotes. The fix belongs to the shared source record or the generator's quote handling, not to this leaf."
