@@ -644,7 +644,7 @@
         "tpt"
       ],
       "stage": "draft",
-      "usage": "proper-study-run-archive RUN_ID --cycles PATH [--output DIR] [--root DIR] [--redact-repository-paths] [--redact-operation-handles] [--relativize-artifact-paths]"
+      "usage": "proper-study-run-archive RUN_ID --cycles PATH [--output DIR] [--root DIR] [--redact-repository-paths] [--redact-operation-handles] [--relativize-artifact-paths] [--redact-worker-scratch DIR]... [--redact-user-home] [--redact-repository-ancestors] [--redact-home-relative-paths] [--redact-interventions]"
     },
     "public-alpha": {
       "idempotent": true,

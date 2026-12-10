@@ -1107,6 +1107,198 @@ class HomeRelativePathTests(Fixture):
                       self.refusal(redact_home_relative_paths=True))
 
 
+class InterventionRedactionTests(Fixture):
+    """--redact-interventions: the selected path policies, on each intervention's text."""
+
+    interventions = 2
+
+    def setUp(self) -> None:
+        super().setUp()
+        self.outside = tempfile.TemporaryDirectory(dir=self.root.parent)
+        self.scratch_dir = Path(self.outside.name) / "scratchpad"
+        self.harness_dir = Path(self.outside.name) / "-harness-results"
+        self.scratch_dir.mkdir()
+        self.harness_dir.mkdir()
+
+    def tearDown(self) -> None:
+        self.outside.cleanup()
+        super().tearDown()
+
+    def briefing(self) -> str:
+        return (f"**Packet.** `{self.root}/build/tpt-runs/{RUN}/packets/research-0000.txt`.\n"
+                f"**Repository.** The checkout is `{self.root}`; start each command there.\n"
+                f"**Result.** Write `{self.scratch_dir}/run-no2/results/research-0000.json`; "
+                f"scratch `{self.scratch_dir}/run-no2/work/research-0000/` is yours.\n"
+                f"Closed: (`{self.harness_dir}/` and `~/.agent-config/projects/`), "
+                "`~/workspaces/`; see https://example.test/~/doc and "
+                "https://example.test/tmp/kept.")
+
+    def intervene(self, index: int, text: str, **extra) -> Path:
+        """An intervention as the engine writes one."""
+        record = {"encoded": False, "stage": "research", "text": text,
+                  "timestamp": "2026-12-09T10:00:00Z", **extra}
+        path = self.run_dir / "interventions" / f"{index:04d}.json"
+        path.write_text(json.dumps(record, sort_keys=True, indent=2) + "\n", encoding="utf-8")
+        return path
+
+    def all_policies(self, **extra) -> dict:
+        return {"redact_interventions": True, "redact_repository_paths": True,
+                "redact_worker_scratch": [str(self.scratch_dir), str(self.harness_dir)],
+                "redact_home_relative_paths": True, **extra}
+
+    def test_without_the_flag_every_path_policy_still_refuses_intervention_text(self) -> None:
+        self.intervene(0, self.briefing())
+        for options in ({}, {"redact_repository_paths": True},
+                        {key: value for key, value in self.all_policies().items()
+                         if key != "redact_interventions"}):
+            with self.subTest(options=options):
+                self.assertIn("private absolute filesystem path", self.refusal(**options))
+
+    def test_only_the_text_string_changes_with_a_schema_8_receipt(self) -> None:
+        changed = self.intervene(0, self.briefing())
+        untouched = self.intervene(1, "Cold-reviewer envelope; scratch closed.")
+        native, original = tree(self.run_dir), json.loads(changed.read_text())
+        dest = self.archived(**self.all_policies())
+        archived = json.loads((dest / "interventions/0000.json").read_text())
+        self.assertEqual(archived, {**original, "text": (
+            f"**Packet.** `build/tpt-runs/{RUN}/packets/research-0000.txt`.\n"
+            "**Repository.** The checkout is `<repository>`; start each command there.\n"
+            "**Result.** Write `<worker-scratch>/run-no2/results/research-0000.json`; "
+            "scratch `<worker-scratch>/run-no2/work/research-0000/` is yours.\n"
+            "Closed: (`<worker-scratch>/` and `<home-relative-path>`), "
+            "`<home-relative-path>`; see https://example.test/~/doc and "
+            "https://example.test/tmp/kept.")})
+        # Written as the engine writes an intervention: only the string differs.
+        self.assertEqual((dest / "interventions/0000.json").read_text(),
+                         json.dumps(archived, sort_keys=True, indent=2) + "\n")
+        self.assertEqual((dest / "interventions/0001.json").read_bytes(), untouched.read_bytes())
+        self.assertEqual(tree(self.run_dir), native)
+        receipt = json.loads((dest / ARCHIVER.REDACTION_RECEIPT).read_text())
+        self.assertEqual((receipt["schema"], receipt["run_id"]), (8, RUN))
+        self.assertEqual([row["policy"] for row in receipt["operations"]], [
+            ARCHIVER.REDACTION_POLICY, ARCHIVER.WORKER_SCRATCH_POLICY,
+            ARCHIVER.HOME_RELATIVE_POLICY, ARCHIVER.INTERVENTION_REPOSITORY_POLICY,
+            ARCHIVER.INTERVENTION_WORKER_SCRATCH_POLICY,
+            ARCHIVER.INTERVENTION_HOME_RELATIVE_POLICY])
+        self.assertEqual(receipt["operations"][1]["operation"],
+                         ARCHIVER.WORKER_SCRATCH_OPERATION_MANY)
+        rows = {row["path"]: row for row in receipt["files"]}
+        self.assertEqual(rows["interventions/0000.json"], {
+            "path": "interventions/0000.json", "native_sha256": sha(changed.read_bytes()),
+            "archived_sha256": sha((dest / "interventions/0000.json").read_bytes()),
+            "changes": [
+                {"json_pointer": "/text", "replacements": 2,
+                 "policy": ARCHIVER.INTERVENTION_REPOSITORY_POLICY},
+                {"json_pointer": "/text", "replacements": 3,
+                 "policy": ARCHIVER.INTERVENTION_WORKER_SCRATCH_POLICY},
+                {"json_pointer": "/text", "replacements": 2,
+                 "policy": ARCHIVER.INTERVENTION_HOME_RELATIVE_POLICY}]})
+        for name, row in rows.items():
+            self.assertEqual(row["archived_sha256"], sha((dest / name).read_bytes()))
+            if name != "interventions/0000.json":
+                self.assertEqual((row["native_sha256"], row["changes"]),
+                                 (row["archived_sha256"], []))
+        record = (dest / "record.md").read_text()
+        self.assertIn("and so is the `text` string of each intervention", record)
+        self.assertIn("in each intervention's top-level `text` string", record)
+        self.assertIn("`<repository>`", record)
+        self.assertIn("Their `text` strings are public derivatives", record)
+        private = (str(self.outside.name), ".agent-config", "~/workspaces")
+        for name, data in tree(dest).items():
+            for value in private:
+                self.assertNotIn(value.encode(), data, name)
+
+    def test_each_policy_applies_only_when_selected(self) -> None:
+        home = Path.home().resolve().as_posix()
+        ancestor = self.root.resolve().parents[1].as_posix()
+        self.intervene(0, f"Grep {home} and ({ancestor}/...) and ~/notes too.")
+        self.intervene(1, f"Read {self.scratch_dir}/x.log.")
+        dest = self.archived(redact_interventions=True, redact_user_home=True,
+                             redact_repository_ancestors=True, redact_home_relative_paths=True,
+                             redact_worker_scratch=str(self.scratch_dir))
+        self.assertEqual(json.loads((dest / "interventions/0000.json").read_text())["text"],
+                         "Grep <user-home> and (<repository-ancestor>/...) and "
+                         "<home-relative-path> too.")
+        receipt = json.loads((dest / ARCHIVER.REDACTION_RECEIPT).read_text())
+        self.assertEqual(receipt["operations"][-4:], [
+            {"policy": ARCHIVER.INTERVENTION_WORKER_SCRATCH_POLICY,
+             "operation": ARCHIVER.INTERVENTION_WORKER_SCRATCH_OPERATION},
+            {"policy": ARCHIVER.INTERVENTION_USER_HOME_POLICY,
+             "operation": ARCHIVER.INTERVENTION_USER_HOME_OPERATION},
+            {"policy": ARCHIVER.INTERVENTION_REPO_ANCESTOR_POLICY,
+             "operation": ARCHIVER.INTERVENTION_REPO_ANCESTOR_OPERATION},
+            {"policy": ARCHIVER.INTERVENTION_HOME_RELATIVE_POLICY,
+             "operation": ARCHIVER.INTERVENTION_HOME_RELATIVE_OPERATION}])
+        self.assertNotIn(ARCHIVER.INTERVENTION_REPOSITORY_POLICY, json.dumps(receipt))
+        self.assertNotIn(home, json.dumps(receipt))
+        self.build()
+        self.intervene(0, f"Read {self.root}/research/audit.md.")
+        self.assertIn("private absolute filesystem path", self.refusal(
+            output=self.root / "unselected", redact_interventions=True,
+            redact_home_relative_paths=True))
+
+    def test_the_flag_needs_a_path_policy(self) -> None:
+        self.intervene(0, "Cold-reviewer envelope; scratch closed.")
+        for options in ({}, {"redact_operation_handles": True},
+                        {"relativize_artifact_paths": True}):
+            with self.subTest(options=options):
+                self.assertIn("--redact-interventions",
+                              self.refusal(redact_interventions=True, **options))
+
+    def test_other_keys_and_residual_paths_still_refuse_the_whole_archive(self) -> None:
+        for text, extra in (
+            ("Clean text.", {"stage": f"{self.root}/research"}),
+            ("Clean text.", {"notes": f"{self.scratch_dir}/x.log"}),
+            (f"Read {self.root.parent}/elsewhere/x.log.", {}),
+            ("Read /etc/hosts.", {}),
+            (f"Read {self.scratch_dir}/../elsewhere/x.log.", {}),
+            (f"Read {self.root}/research//audit.md.", {}),
+            (f"Grep {Path.home().resolve().as_posix()}.", {}),
+            (f"Completed through aggregate session12345 in {self.root}/x.", {}),
+        ):
+            with self.subTest(text=text, extra=extra):
+                self.build()
+                self.intervene(0, text, **extra)
+                self.refusal(**self.all_policies(redact_operation_handles=True))
+
+    def test_reproduction_is_deterministic_and_flag_order_does_not_matter(self) -> None:
+        self.intervene(0, self.briefing())
+        self.retained_result(notes=f"Probes in {self.harness_dir}/a and {self.scratch_dir}/b.")
+        before = tree(self.run_dir)
+        first, second = self.root / "cli-first", self.root / "cli-second"
+        for output, dirs in ((first, (self.scratch_dir, self.harness_dir)),
+                             (second, (self.harness_dir, self.scratch_dir))):
+            with mock.patch("builtins.print"):
+                result = ARCHIVER.main([
+                    RUN, "--cycles", CYCLES, "--root", str(self.root), "--output", str(output),
+                    "--redact-interventions", "--redact-repository-paths",
+                    "--redact-home-relative-paths",
+                    "--redact-worker-scratch", str(dirs[0]),
+                    "--redact-worker-scratch", str(dirs[1])])
+            self.assertEqual(result, 0)
+        self.assertEqual(tree(first), tree(second))
+        self.assertEqual(tree(self.run_dir), before)
+        receipt = json.loads((first / ARCHIVER.REDACTION_RECEIPT).read_text())
+        row = next(item for item in receipt["files"]
+                   if item["path"] == "research-review-0001.json")
+        self.assertEqual(row["changes"], [{"json_pointer": "/notes", "replacements": 2,
+                                           "policy": ARCHIVER.WORKER_SCRATCH_POLICY}])
+        self.assertIn("worker scratch directories", (first / "record.md").read_text())
+
+    def test_one_worker_scratch_directory_keeps_the_schema_4_receipt(self) -> None:
+        self.retained_result(validation={"worker_logs": f"{self.scratch_dir}/b"})
+        first = self.archived(output=self.root / "string",
+                              redact_worker_scratch=str(self.scratch_dir))
+        second = self.archived(output=self.root / "list",
+                               redact_worker_scratch=[str(self.scratch_dir)])
+        self.assertEqual(tree(first), tree(second))
+        receipt = json.loads((first / ARCHIVER.REDACTION_RECEIPT).read_text())
+        self.assertEqual((receipt["schema"], receipt["operations"]), (4, [
+            {"policy": ARCHIVER.WORKER_SCRATCH_POLICY,
+             "operation": ARCHIVER.WORKER_SCRATCH_OPERATION}]))
+        self.assertNotIn("directories", (first / "record.md").read_text())
+
+
 class QuotedSlashSuffixTests(Fixture):
     """Single-quoted editorial slash-suffixes ('/grace') are prose, not paths."""
 
