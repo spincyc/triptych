@@ -1,5 +1,5 @@
 schema: triptych-catena-held-passage-review/v1
-reviewed_on: '2026-12-09'
+reviewed_on: '2026-12-10'
 scope: 'Bounded record-level review of every pre-change unmapped passage with explicit text: 114 verified
   records and 202 inspected records, plus ten Luther passages removed from the active mapping. The controlling
   metadata, text, context and notes determine these dispositions. This is not new image collation, work-wide
@@ -18,7 +18,10 @@ scope: 'Bounded record-level review of every pre-change unmapped passage with ex
   the second Advent-primer intake adds two Augustine Christmas sermons and two Gregory Homily I sections that
   take no fragment edge, and the Homily XX heading with its apparatus footnotes. A 2026-12-09
   record-level review of the Christmas-handbook intake adds three chapters of Beleth''s Summa and the answer
-  of Summa Theologiae III q. 36 a. 3, which cite Scripture without expounding it.'
+  of Summa Theologiae III q. 36 a. 3, which cite Scripture without expounding it. A 2026-12-10
+  record-level review adds the seven inspected passages of Alphonsus''s Incarnation (Grimm 1886) that his
+  author-standing row made eligible: four sets of meditation openings that quote Scripture without expounding
+  it, and the contents, the editor''s notice and the chaplet, which cite none.'
 reviews:
 - passage_id: passage.rabanus-maurus.commentaria-in-exodum.1532-cologne-prael.3-preface
   passage_sha256: bec8514bad137f0a65a427a65109d79f143cb5f502451964434d75dc13593578
@@ -42437,3 +42440,43 @@ reviews:
   passage_sha256: 0d13fb5788a8d76019e0a6527e9a208caf576a5246082b76e268495e6f74ba4f
   disposition: incidental-citation
   basis: The checked text and its context were read in the passage record. The answer of Summa III q. 36 a. 3 argues that Christ's birth was made known to men of every condition. It cites Col. 3:11 (with the translators' note that the words are from Gal. 3:28) as a proof text and names the shepherds, the Magi, Simeon and Anna from the Gospel narratives, but expounds no verse.
+- passage_id: passage.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.advent.1-7
+  passage_sha256: 5410d15a335c3a55eca8a7411e87d680780d47437ef1e653f292a6509c6db75e
+  disposition: incidental-citation
+  basis: The checked text and its context were read in the passage record. It gives the number, day, title and opening of
+    Advent Meditations I-VII (pp. 172-189). The openings quote John 1:14 (And the Word was made flesh) and Ps. 18:7 (His going
+    out is from the end of heaven) as devotional texts and expound neither verse.
+- passage_id: passage.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.advent.8-14
+  passage_sha256: 609a1378995e0356373ee040e9b9785d1458f6d410b5afb53c2e492fa5e6587b
+  disposition: incidental-citation
+  basis: The checked text and its context were read in the passage record. It gives the openings of Advent Meditations VIII-XIV
+    (pp. 190-205). They quote Isaias's 'man of sorrows' (Isa. 53:3), He bore their iniquities (Isa. 53:11) and My sorrow is
+    continually before me (Ps. 37:18) in passing, expounding none of them.
+- passage_id: passage.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.advent.15-18
+  passage_sha256: 7bbb7bfb5e41ce221ca3dce0fd30fa968626dd5fbf353f8626814f910a55373b
+  disposition: incidental-citation
+  basis: The checked text and its context were read in the passage record. It gives the openings of Advent Meditations XV-XVIII
+    (pp. 206-213). Meditation XVII paraphrases an unnamed prophet on the physician who comes swiftly; the others cite
+    the Church's responsory and St Bernard. No verse is expounded.
+- passage_id: passage.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.novena.1-9
+  passage_sha256: 7fedbaa4921459b1e5e50bdb30c7730a458186d67902a0c1efbccad8714579b6
+  disposition: incidental-citation
+  basis: The checked text and its context were read in the passage record. It gives the openings of the Christmas Novena Meditations
+    I-IX (pp. 214-237). They quote Isa. 49:6, Isa. 50:4-6 and Gen. 49:26 (the Desire of the eternal hills) as devotional texts
+    and expound none of them.
+- passage_id: passage.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.contents
+  passage_sha256: c8c362d1ff195cf9ee05471a280b011896acf9b2df7e08bb8ac2b14d6d745d8e
+  disposition: no-scripture-commentary
+  basis: 'The checked text and its context were read in the passage record. It is the table of contents (pp. 7-8): meditation
+    titles and page numbers, with no Scripture.'
+- passage_id: passage.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.notice
+  passage_sha256: 1dea201aeb85b1f5e18541778d88512115d067e31d5a2d87382d30bc35f6296a
+  disposition: no-scripture-commentary
+  basis: The checked text and its context were read in the passage record. It is the editor's notice (p. 12), signed by Grimm,
+    dating the work and the novena. It contains no Scripture.
+- passage_id: passage.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.other-novena.chaplet
+  passage_sha256: ad918dcf1754e5030bb00ef90a8e8ba07b30089598758592de2f084c3b640387
+  disposition: no-scripture-commentary
+  basis: 'The checked text and its context were read in the passage record. It is the chaplet recited before the second Christmas
+    novena (pp. 300-301): nine invocations recalling the events of the Infancy, each with a response and the Our Father, Hail
+    Mary and Glory be. No verse is cited or expounded.'
