@@ -1172,3 +1172,38 @@ standing = "ecclesiastical-writer"
 standing_basis = "The Catholic Encyclopedia ('Tiro Prosper of Aquitaine', 1911) identifies Tiro Prosper of Aquitaine as a fifth-century Catholic layman, correspondent and defender of St. Augustine against Semi-Pelagianism, collaborator with Pope St. Celestine and St. Leo the Great, and author of the Expositio Psalmorum (substantially an abridgment of Augustine's Enarrationes)."
 basis_sources = ["https://www.newadvent.org/cathen/12487a.htm"]
 confession = "Catholic"
+
+# ---------------------------------------------------------------------------
+# Two persons cited in support, added 2026-12-10
+#
+# Pius IX, for the bull Ineffabilis Deus (1854), and John Duns Scotus are cited
+# in support by the Claude postconciliar Immaculate Conception study (PC-G03);
+# neither is a lane author. John Paul II's homilies of 3 September 2000 and
+# 20 March 1993 and Benedict XVI's general audience of 7 July 2010 on
+# vatican.va, and the Catholic Encyclopedia articles on each, were fetched
+# whole with curl on 2026-12-10 and read locally, each confirmed by its own
+# title and date and, for the encyclopedia, its citation line.
+# ---------------------------------------------------------------------------
+
+[[persons]]
+id = "pius-ix"
+namespaces = ["pius-ix"]
+name = "Pius IX"
+names = ["Pius IX", "Pope Pius IX", "Blessed Pius IX", "Giovanni Maria Mastai-Ferretti", "Giovanni Maria Mastai Ferretti"]
+died = "7 February 1878"
+standing = "blessed"
+standing_basis = "Giovanni Maria Mastai-Ferretti, 'Pope from 1846-78; born at Sinigaglia, 13 May, 1792; died in Rome, 7 February, 1878', who on 8 December 1854 'proclaimed the Immaculate Conception of the Blessed Virgin as a dogma of the Church'; 'The so-called diocesan process of his beatification was begun on 11 February, 1907' (Catholic Encyclopedia, 'Pope Pius IX', vol. 12, 1911). Beatified by John Paul II on Sunday 3 September 2000: 'it is with deep joy that I have declared blessed two Popes, Pius IX and John XXIII' (the Pope's homily of that day on vatican.va, which names him 'Pope Pius IX, Giovanni Maria Mastai Ferretti'). These sources record no canonization."
+basis_sources = ["https://www.vatican.va/content/john-paul-ii/en/homilies/2000/documents/hf_jp-ii_hom_20000903_beatification.html", "https://www.newadvent.org/cathen/12134b.htm"]
+confession = "Catholic"
+
+[[persons]]
+id = "john-duns-scotus"
+namespaces = ["john-duns-scotus"]
+name = "John Duns Scotus"
+names = ["John Duns Scotus", "Duns Scotus", "Scotus", "Blessed John Duns Scotus"]
+died = "8 November 1308"
+standing = "blessed"
+standing_basis = "Franciscan friar and theologian. In the Vatican Basilica on the evening of Saturday 20 March 1993, John Paul II declared 'il riconoscimento del Culto Liturgico di Giovanni Duns Scoto, Francescano': 'Nato in Scozia verso il 1265, Giovanni Duns Scoto fu detto “Beato” quasi all’indomani del suo pio transito, avvenuto a Colonia l’8 novembre 1308'; the public cult paid him over the centuries in the dioceses of Cologne, Edinburgh and Nola and in the Franciscan Order is one 'che la Chiesa gli ha solennemente riconosciuto il 6 luglio 1991 (cf. AAS 84 [1992] 396-399) e che oggi conferma' (the Pope's homily of that day on vatican.va, titled 'Confermazione del beato Duns Scoto'). Benedict XVI's general audience of 7 July 2010 names him 'Blessed John Duns Scotus', 'probably born in 1266', who 'died on 8 November 1308', and says that John Paul II, wishing to confirm his cult, 'solemnly beatified him on 20 March 1993'. The Catholic Encyclopedia ('Bl. John Duns Scotus', vol. 5, 1909) gives 'died 8 November, 1308', says 'it would seem' that 'he was born in 1270', and reports: 'At the present time (1908) the process of his beatification is being agitated in Rome on the ground of a cultus immemorabilis.' These sources record no canonization."
+basis_sources = ["https://www.vatican.va/content/john-paul-ii/it/homilies/1993/documents/hf_jp-ii_hom_19930320_scoto-belanger.html", "https://www.vatican.va/content/benedict-xvi/en/audiences/2010/documents/hf_ben-xvi_aud_20100707.html", "https://www.newadvent.org/cathen/05194a.htm"]
+confession = "Catholic"
+notes = "'Doctor subtilis' is his 'traditional title' (Benedict XVI, 7 July 2010; the Catholic Encyclopedia's 'Surnamed DOCTOR SUBTILIS'), not a declaration as Doctor of the Church; he is a Blessed. His beatification is the Church's recognition (6 July 1991) and confirmation (20 March 1993) of the public cult paid him over the centuries."
