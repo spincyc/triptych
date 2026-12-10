@@ -1732,6 +1732,28 @@ def run_show(arguments: argparse.Namespace) -> dict:
             )
             settled = selected_branch.get("settled") if selected_branch else None
             unsettled = selected_branch.get("unsettled") if selected_branch else []
+            # The model's season and week keep the 6 January reading; a branch
+            # derived under a territorial option that reads the day otherwise
+            # (the Monday Baptism after an Epiphany kept on 7 or 8 January)
+            # carries its own. The selected branch's reading is the day's; with
+            # no branch selected, the other readings are stated beside it.
+            season_otherwise = []
+            if selected_branch_index is not None:
+                chosen = source_branches[selected_branch_index]
+                if "season" in chosen:
+                    day = dict(day, season=chosen.get("season"), week=chosen.get("week"))
+            else:
+                for source_branch, branch_id in zip(source_branches, branch_ids):
+                    if "season" in source_branch and (
+                        source_branch.get("season"), source_branch.get("week")
+                    ) != (day.get("season"), day.get("week")):
+                        season_otherwise.append({
+                            "season": source_branch.get("season"),
+                            "territorial": branch_id,
+                            "week": source_branch.get("week"),
+                        })
+            if season_otherwise:
+                day = dict(day, season_otherwise=season_otherwise)
         else:
             if arguments.territory:
                 # Validated after all calendars have been inspected, so an
@@ -1773,6 +1795,7 @@ def run_show(arguments: argparse.Namespace) -> dict:
             "season": day.get("season"),
             "anchors": day.get("anchors"),
             "week": day.get("week"),
+            **({"season_otherwise": day["season_otherwise"]} if day.get("season_otherwise") else {}),
             "weekday": day.get("weekday"),
             "ranked": day.get("ranked"),
             "appointed": day.get("appointed"),
@@ -3001,6 +3024,9 @@ def render(payload: object, arguments: argparse.Namespace) -> int:
             head += f" — {day['season']}"
             if day.get("week"):
                 head += f", week {day['week']}"
+            for other in day.get("season_otherwise") or []:
+                other_week = f", week {other['week']}" if other.get("week") else ""
+                head += f" ({other['season']}{other_week} under {other['territorial']})"
         print("")
         print("\n".join(style.heading(head, rule="=")) if arguments.expanded else head)
         # Which edition the scripture was read from, said with the Mass and not

@@ -1998,6 +1998,28 @@ def week_spans(weeks: dict[date, int]) -> list[dict]:
     return out
 
 
+def otherwise_spans(otherwise: dict[date, dict]) -> list[dict]:
+    """`Year.seasons_otherwise` as contiguous runs of one option's reading."""
+    out: list[dict] = []
+    for when in sorted(otherwise):
+        entry = otherwise[when]
+        if (
+            out
+            and all(out[-1][key] == entry[key] for key in ("season", "territorial", "week"))
+            and date.fromisoformat(out[-1]["to"]) == when - timedelta(days=1)
+        ):
+            out[-1]["to"] = when.isoformat()
+            continue
+        out.append({
+            "from": when.isoformat(),
+            "season": entry["season"],
+            "territorial": entry["territorial"],
+            "to": when.isoformat(),
+            "week": entry["week"],
+        })
+    return out
+
+
 def year_summary(year: Year, calendar: str) -> dict:
     anchors = year.anchors.as_json()
     if year.calendar == "roman-1962":
@@ -2016,6 +2038,12 @@ def year_summary(year: Year, calendar: str) -> dict:
         "unresolved": year.unresolved,
         "year": year.ending,
     }
+    # `seasons` and `ordinary_time_weeks` keep the 6 January reading. Where a
+    # territorial option reads a date otherwise, that option's season and week
+    # are written beside them, so a reader deriving the day under that option
+    # can say which season it is in; elsewhere the key is absent.
+    if year.seasons_otherwise:
+        summary["seasons_otherwise"] = otherwise_spans(year.seasons_otherwise)
     if CYCLED[calendar]:
         summary["lectionary"] = {
             "note": (

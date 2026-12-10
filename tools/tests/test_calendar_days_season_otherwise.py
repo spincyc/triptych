@@ -15,6 +15,7 @@ from datetime import date
 from importlib.machinery import SourceFileLoader
 import io
 from pathlib import Path
+import subprocess
 from types import SimpleNamespace
 import unittest
 
@@ -86,20 +87,42 @@ class SeasonUnderEachEpiphanyOption(unittest.TestCase):
             out.getvalue(),
         )
 
-    def test_year_document_keeps_its_shape(self):
-        # The browser reads the season spans in `liturgical_years`; they stay on
-        # the 6 January basis and gain no key.
+    def test_year_document_states_the_other_reading_beside_the_seasons(self):
+        # `seasons` and `ordinary_time_weeks` stay on the 6 January basis. A
+        # liturgical year whose Baptism moves to a Monday under the transferred
+        # option gains `seasons_otherwise`, naming that Monday alone, so the
+        # browser can derive it under that option in Christmas Time; no other
+        # year gains a key.
         index = days.load_calendar(days.DEFAULT_ROOT, "postconciliar")
-        built = days.build_years(index, [2023, 2024])
-        days.with_fixed(index, [2023])
-        document = days.year_document(index, 2023, built)
-        for summary in document["liturgical_years"]:
-            self.assertEqual(
-                set(summary),
-                {"anchors", "begins", "ends", "facts", "label", "lectionary",
-                 "ordinary_time_weeks", "seasons", "unresolved", "year"},
-            )
+        built = days.build_years(index, [2023, 2024, 2028, 2029])
+        days.with_fixed(index, [2023, 2028])
+        base = {"anchors", "begins", "ends", "facts", "label", "lectionary",
+                "ordinary_time_weeks", "seasons", "unresolved", "year"}
+        expected = {2023: "2023-01-09", 2024: "2024-01-08", 2028: None, 2029: "2029-01-08"}
+        for civil in (2023, 2028):
+            document = days.year_document(index, civil, built)
+            for summary in document["liturgical_years"]:
+                monday = expected[summary["year"]]
+                with self.subTest(civil=civil, year=summary["year"]):
+                    if monday is None:
+                        self.assertEqual(set(summary), base)
+                        continue
+                    self.assertEqual(set(summary), base | {"seasons_otherwise"})
+                    self.assertEqual(
+                        summary["seasons_otherwise"],
+                        [dict(OTHERWISE, **{"from": monday, "to": monday})],
+                    )
 
+
+class ReaderDerivesEachOptionsSeason(unittest.TestCase):
+    def test_each_branch_takes_its_own_options_season(self):
+        from tools.tests._product_data import browser_data_root
+
+        subprocess.run(
+            ["node", str(ROOT / "tools/tests/transferred_baptism_season.cjs"),
+             str(browser_data_root())],
+            cwd=ROOT, check=True,
+        )
 
 if __name__ == "__main__":
     unittest.main()
