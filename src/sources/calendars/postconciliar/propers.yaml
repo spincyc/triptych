@@ -57117,7 +57117,13 @@ sections:
         for this Solemnity; its formulary is proper, and it directs that verse 15b of the
         first reading be interpreted according to the Hebrew. The Ordo prints the Alleluia
         verse as Cf. Lc 1, 28; the reference is recorded and the Cf. is not, this file''s
-        citation grammar carrying no marker for it. The Ordo prints its responsorial psalms
+        citation grammar carrying no marker for it. The Ordo prints the responsorial psalm
+        as Ps 97, 1. 2-3ab. 3bc-4, whose third strophe overlaps its own 3ab; its other
+        printings of this psalm read here give 3cd-4 or 3c-4, and the US readings page for
+        8 December gives 3cd-4. The page image was reread on 2026-12-09 and confirms the
+        print. The strophe the book itself supplies, 3cd-4, is carried, and this page''s
+        printing is recorded here rather than harmonized away, on the precedent of n. 557
+        and n. 563. The Ordo prints its responsorial psalms
         in Vulgate numbering; they are converted here by scripts/_psalms from the tracked
         verse concordance, because this file declares psalm_numbering hebrew. The preceding description records the Lectionary inspection. The Entrance and Communion Antiphon
         appointments and citations were subsequently checked in the registered 2010 ICEL Antiphonary,
@@ -57160,9 +57166,9 @@ sections:
             end: {chapter: 98, verse: 1}
           - begin: {chapter: 98, verse: 2}
             end: {chapter: 98, verse: 3, part: ab}
-          - begin: {chapter: 98, verse: 3, part: bc}
+          - begin: {chapter: 98, verse: 3, part: cd}
             end: {chapter: 98, verse: 4}
-          ref: Psalm 98:1, 2-3ab, 3bc-4
+          ref: Psalm 98:1, 2-3ab, 3cd-4
       - name: Second Reading
         source: scripture
         verses:
