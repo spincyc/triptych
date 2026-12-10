@@ -1,11 +1,11 @@
 inventory_schema = 1
 record_type = "publication-source-inventory"
 provider = "claude"
-audited_on = "2026-12-09"
+audited_on = "2026-12-10"
 discovery_rule = "src/claude/**/main.tex"
-publication_count = 81
-source_surface_file_count = 3428
-snapshot = "sha256:36df0bd2911869783c3fa6e5f20430a3d0f8a612ce06ac7f084ee6bb688a7e5d"
+publication_count = 83
+source_surface_file_count = 3494
+snapshot = "sha256:6f0463ab99c2ec4cba60241217b59e39c006325a9ed60838a2656566b57509b6"
 
 [[owners]]
 id = "owner.articles.faith.four-last-things"
@@ -713,6 +713,17 @@ id = "liturgy/roman-rite/1962/seasons/advent"
 relationship = "local"
 
 [[documents]]
+id = "liturgy/roman-rite/1962/seasons/christmas"
+main = "src/claude/liturgy/roman-rite/1962/seasons/christmas/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "repository-internal", "scholastic", "scripture", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/1962/seasons/christmas"
+relationship = "local"
+
+[[documents]]
 id = "liturgy/roman-rite/comparative/two-missals-one-sacrifice"
 main = "src/claude/liturgy/roman-rite/comparative/two-missals-one-sacrifice/main.tex"
 publication_kind = "canonical"
@@ -883,6 +894,17 @@ inventory_state = "sources-categorized"
 source_categories = ["canon-law", "finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "scripture", "secondary"]
 [[documents.record_owners]]
 id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/reference/liturgical-calendar"
+relationship = "local"
+
+[[documents]]
+id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"
+main = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "scholastic", "scripture"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"
 relationship = "local"
 
 [[documents]]
@@ -15011,6 +15033,198 @@ kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/seasons/advent"]
 
 [[files]]
+path = "src/claude/liturgy/roman-rite/1962/seasons/christmas/format.tex"
+sha256 = "61400bf6568e66a42c7007941dd5e65257e396e06b2e240c8ba5c6d9e301256f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/seasons/christmas/main.tex"
+sha256 = "6ccd65828045d15ed5944441f6f8c41ea9604c09ba6fe7cb106dc7269d14cbd6"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/1962/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/seasons/christmas/publication.toml"
+sha256 = "974bedbad185f7a63d8390e210fd53ec358240ce8e95c50c8c32adadb68463f2"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/1962/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/seasons/christmas/research/cold-review.md"
+sha256 = "e067e280a4b584c8602baac5a0ffa6cf8b66160f52a596f4baff58de95f67a14"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/seasons/christmas/research/scope.md"
+sha256 = "fb9f597be756501da6aabc293f481ccd1926f0e459032ce81f2ee914d934faa2"
+kind = "research-scope"
+owners = ["liturgy/roman-rite/1962/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/seasons/christmas/research/source-audit.md"
+sha256 = "67f2a12a87b6edfc16639acc26363d17f93c08b7ce3db615a8b150cf58551340"
+kind = "legacy-source-audit"
+owners = ["liturgy/roman-rite/1962/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/seasons/christmas/research/source-bindings.toml"
+sha256 = "c8370fada1f65d882ebb43447dc80f0f41f285a021135d9926d462ed91fd3eaa"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/1962/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/seasons/christmas/sections/05-to-the-reader.tex"
+sha256 = "52e73dd1618fc759313a21c0e5bd6fcb33a6971e696c62674d9fdf7803bc4409"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/seasons/christmas/sections/10-the-birthday-of-the-head.tex"
+sha256 = "6f750a1b330734eac8b2b79d8bd6811505e6a6cd8fb496941de5da89d2430cba"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/seasons/christmas/sections/12-history.tex"
+sha256 = "3feac168dce8c6bfbde299d4c6d95c8a4df9067df62f7a46c039c6e908f52225"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/seasons/christmas/sections/14-the-companions.tex"
+sha256 = "544c3f3a050a66f0232a53c38f3299d52662e8dcb7a5f64aea22f18f2b5bc89a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/seasons/christmas/sections/20-a-rule-for-the-twelve-days.tex"
+sha256 = "3d73840ede84f54b983844df5054f0927843e72ca42d187c55085dc376dae1a0"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/seasons/christmas/sections/22-mass-and-office.tex"
+sha256 = "5f491f787d7bde2acf086befe517d4c1b1776ac69f14a6631f08830c74aaf2c0"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/seasons/christmas/sections/24-feasting-and-fasting.tex"
+sha256 = "9eb614aee910b700bc700a554149dc7a455bda51740a989503290e4d62561857"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/seasons/christmas/sections/26-communion.tex"
+sha256 = "94cff3255e9b173dfc20ce71be7d81015f145f81a3723d8103cf02965b83d6f2"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/seasons/christmas/sections/28-households.tex"
+sha256 = "08bec1ffd3f14c017754a95da335832bf15861002799f23742a661c21b2d54f0"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/seasons/christmas/sections/29-the-sick-the-grieving-and-the-alone.tex"
+sha256 = "dd3c1c21585fdc35c9715220731bc0885dc0ac26b9983adfc0e07cf5013671cb"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/seasons/christmas/sections/30-the-holy-night.tex"
+sha256 = "0d816e223a8d0f40f4116fc755ae9808197018fd5aa96efbd62431b568c8ca14"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/seasons/christmas/sections/31-dawn-and-day.tex"
+sha256 = "bd5fc4ab6dd2ec4b1a9f3aa44bbb4c9ed3478084adea823e4e7932ce5039572c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/seasons/christmas/sections/32-st-stephen.tex"
+sha256 = "248ba4d6bcb8fbbabd4721ab9b03ff59931e64af0ede451320eccb7c2ace65ad"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/seasons/christmas/sections/33-st-john.tex"
+sha256 = "7308e6df53ef6334b70cf04a65a23a99ca063767d7a765af282c391b009a41bc"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/seasons/christmas/sections/34-holy-innocents.tex"
+sha256 = "1fe52a1839eab62af89c491326a045e1a2d24925946fc3d81359a57307b7d845"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/seasons/christmas/sections/35-sunday-within-the-octave.tex"
+sha256 = "ff664851ad079ec07e0c1d3e0cbb778f974b8fb277de39043ad10163e2431a28"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/seasons/christmas/sections/36-the-turn-of-the-year.tex"
+sha256 = "6a30844ecbd83946b1d1b909fe033ea3afd1827df0b25d99bfd558d17bdf2703"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/seasons/christmas/sections/37-the-octave-day.tex"
+sha256 = "88400d7e6d0c596a78045dba813379d3db9e655af490713d47641e58027fe8ba"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/seasons/christmas/sections/38-the-holy-name.tex"
+sha256 = "11fb4f94f00e8dacefb57ddd61aab53628c1483786931d1c71ff3069428783ef"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/seasons/christmas/sections/39-toward-the-epiphany.tex"
+sha256 = "0699d33d316c6c6890fad21bb86c0c3829d7d8c98ce53c5ccc47c8773f9fb7f4"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/seasons/christmas/sections/90-daily-readings.tex"
+sha256 = "75de16203f847b782a708aa0fade83fcad0a7f9fb831aa00befc054f7a7a9e54"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/seasons/christmas/sections/92-prayers.tex"
+sha256 = "6ca4194e0e02a65d731ce6e199fb521c27ac05d6b717e77b4c37ff5efeae1fa3"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/seasons/christmas/sections/95-scope.tex"
+sha256 = "49c1156beb24be46ef33f93d51e9fa7b206b1a23455e960e8b6cba50dc7d85a6"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/seasons/christmas/sections/99-references.tex"
+sha256 = "e4373c996ec61c036772f48c36b440bfcdb346d7289b2708b16567d693b740d7"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/seasons/christmas/web-edition.toml"
+sha256 = "ed6681650fceb30a97d2dc3754a4d0cf454c89dd1ef73ac39e2110776862a37b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/seasons/christmas"]
+
+[[files]]
 path = "src/claude/liturgy/roman-rite/comparative/two-missals-one-sacrifice/format.tex"
 sha256 = "8dbb5484cb2ba51aa05a42f3274989241977e97dc8cbb0bc3ceca135b70001f5"
 kind = "rendered-content"
@@ -19833,6 +20047,210 @@ path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-e
 sha256 = "2c660fc441dc13bc0a6a454d7a9e179febe75910a121dfcb3143538272480190"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/reference/liturgical-calendar"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/format.tex"
+sha256 = "e6c6f8ac9e84b1652699184cfc1cc2e9a7e7062659e9468cbfd9342ad4872197"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/main.tex"
+sha256 = "9ade4e96c3462d81c6a054aeb89ea495327b9a627163d01e2c08f22ad24bc04c"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/publication.toml"
+sha256 = "6b968140bf0c854aad471e82b7a08f37f8c0d732e3fb7be2cd08c6c1c3511f3f"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/research/cold-review.md"
+sha256 = "afcd3626b2fa0bad3c7e7f2e1c19259328e6bea2f6c99e08c2e3b7b1b6f22d9d"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/research/scope.md"
+sha256 = "b47d1480a14872f10f258550d3945b9c0845cd63d773d038be868829e4e59911"
+kind = "research-scope"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/research/source-audit.md"
+sha256 = "3d203090e54a46f6ffd1a4d1ad6e876f4a0a0fe56a481ec2e1436e83e9f0740b"
+kind = "legacy-source-audit"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/research/source-bindings.toml"
+sha256 = "1bd0236628401d631c25c4082c0daf5fdafa7ebe482642d87ca841cc0b20c16f"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/sections/05-to-the-reader.tex"
+sha256 = "db08fa5445f63cd66afce9a2005fd6359984d2e3867a96de94f4433ded9ddd0a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/sections/10-the-birthday-of-the-head.tex"
+sha256 = "b58c13aabe280e8195700edd1f7eef3c6f4200dc304ea461b8719bbfdec09a29"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/sections/12-made-known.tex"
+sha256 = "b742eaff0cba21d645bf47bbd5b81bc985341b1c1dea90b1f8c1fd450c08770f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/sections/14-history.tex"
+sha256 = "5899e27d4b81b887a57124aecec37aeb5a7d7a1c87d7f6c9dc338790ee01dadb"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/sections/20-keeping-the-feast.tex"
+sha256 = "dd816fd0fad4ad0d849046eb04990b3cfddc3b08312de9ff284dc5c10d22a417"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/sections/22-prayer.tex"
+sha256 = "73d4f36a8e4469e6e540fb912290190d2de3e95a92cd65805bbaea1e7fea5e75"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/sections/24-rule.tex"
+sha256 = "6a80540627579768899d21647070223f4da087b4e6fc375963e3b0f4954520ff"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/sections/26-crib-and-household.tex"
+sha256 = "264fadfe57dd585574b3acf8c9fab1c23dea84606bea8e7848ae6cb423f3c928"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/sections/28-sorrow.tex"
+sha256 = "cd0e8c21f291b08eb087506f3814383c6ae8484e23ef0ceaacbfcff3e84d78b0"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/sections/29-law.tex"
+sha256 = "fe23e4625a3096ffcb4821fbefa98d6d38088b124df95e24f288b933f9752ec3"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/sections/30-holy-night.tex"
+sha256 = "d7aad743913063fac1f5e39c590f8bbfc290a3010da3e36023f687ca29dd0bd2"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/sections/31-dawn-and-day.tex"
+sha256 = "36ed3d88ff523e2708e498e2f526cbece233971fb5f8df64184c7fc8f37609a0"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/sections/32-stephen.tex"
+sha256 = "e11d821e3f35248dd0fcc3a8633f89f4c4e96a23021eb3adcd2bb61469a9c014"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/sections/33-john.tex"
+sha256 = "17f2f0471b95123ac4c30602a4768c74581661add875ef89c771f276585c99ad"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/sections/34-innocents.tex"
+sha256 = "303797c2169b6f7b5254fec90ed50c4022d403dcf59ddc8ea2f9cf6d798ee706"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/sections/35-holy-family.tex"
+sha256 = "bcab2d0e554816e527871f34dbb841a8dab01464dda5210a0153ed0fec90ced9"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/sections/36-end-of-the-year.tex"
+sha256 = "9fe3b324540448191a99238b5052be63d2c31dc8d0c3dcf8a85e85ff64518566"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/sections/37-mother-of-god.tex"
+sha256 = "425219fc72146c020d38d35d0539a1299d7dbc6359e5810b1245b79f37e5f05e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/sections/38-january-days.tex"
+sha256 = "bbc1d5a23123cb9385263b2beec7a7a83e9d045549bb2e53974d8338263865ce"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/sections/40-epiphany.tex"
+sha256 = "f19040ca385480c7c3b0310a0e5d73de3b34969d231287ccea5a20c8e7ae7a66"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/sections/42-after-the-epiphany.tex"
+sha256 = "bf45ef4a40be5d3a4877634ee7b691943b6f1a5caf8aa7cf11e89c1ae51d0f46"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/sections/44-baptism.tex"
+sha256 = "f44e9ad17417f6127b0998aaccdc14c22c3c76308853cda9a7126e77211849ec"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/sections/90-daily-readings.tex"
+sha256 = "80be0db2217fde13c4fe6d98379c74654afd49cc267a3353423f5a61baae3e43"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/sections/92-prayers.tex"
+sha256 = "19ba16b73574945ffc126d7199fd68ffc359935665af7a79f7db8f107309d927"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/sections/95-scope.tex"
+sha256 = "1a4cb3db30f987ead8bd4705099374245ca91e587b0c87973068cfa7c89399db"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/sections/99-references.tex"
+sha256 = "e768de56c0230e5a457c6935f382a512a17cac657650f522555f4db88a241558"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/web-edition.toml"
+sha256 = "f463808137ad1b5d513709bdd717940b835ecc5cd27ff2b16e61ca900a8dd29f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
 
 [[files]]
 path = "src/claude/theology/angelology/appendices/01-the-nine-orders.tex"
