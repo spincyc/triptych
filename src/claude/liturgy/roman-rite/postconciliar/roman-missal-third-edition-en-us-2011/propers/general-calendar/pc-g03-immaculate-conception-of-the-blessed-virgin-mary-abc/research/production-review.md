@@ -534,3 +534,167 @@ page 3 to page 4 and the commentary start on page 5. It is not a print proof.
 **Not done.** No print export, no rendered inspection of the web reader, and
 no review of the revised concise study. The contribution record in
 `generation-metadata.tex` is unchanged, for the reason given at iteration 0.
+
+## Homily: proper-study `0b5aaace6f7454a3`, derive-homily, iteration 0 (2026-12-09)
+
+**Written.** By `claude-opus-5-5` in a fresh Claude Code subagent (packet
+effort high), from the reviewed expansive study (study review iteration 5,
+PASS) and the reviewed concise study (synthesis review iteration 2, PASS). No
+prior, carried or advisory finding was forwarded in the packet. Written:
+`[document.homily]` in `publication.toml` (metadata fields, the `homily`
+region with the `homily` component and the `apparatus` region with the
+`homily-apparatus` component, closing `body-colophon`), `homily/10-homily.tex`
+and `homily/90-note.tex`. `homily.tex` was produced by `tools/tpt
+document-types refresh`, not by hand. `proper-components.toml` already
+declared both homily components and is unchanged; no study or concise
+section, research evidence record or chronology file was changed. The
+contribution record in `generation-metadata.tex` is unchanged: this stage ran
+with the same model, effort and client as the declared contribution.
+
+- **Argument.** The second interpretation, *Full of Grace and Chosen Before
+  the World*, joined with the first, *The Woman at Enmity with the Serpent*,
+  for Genesis 3:15 and the Eve and Mary comparison; from the third only the
+  Preface's beginning of the Church with Eph 5:27. The concise study relates
+  the first two as compatible: both make the preservation God's act, and only
+  the second takes up the Doctors' objection. Sequence: the feast is not the
+  conception the Gospel announces; the scene of Gn 3:9-15 and God's "I will
+  put enmities"; the pronoun of 3:15b (Hebrew, Douay-Rheims, the reading as
+  proclaimed, the *Ordo* rubric); Irenaeus on the seed (V.21.1) and Augustine
+  on the psalm's holy arm (*En. in Ps.* 97.1); Mary's place in 3:15a and the
+  bull's *with him and through him*; Justin (*Dial.* 100) and Irenaeus
+  (III.22.4) on the two virgins; the greeting and the consent (Lk 1:28, 38);
+  the bull's step from the eternal enmity to the first instant; Bernard
+  (Letter 174) and Aquinas (III q. 27 a. 2 and ad 2); the Collect's
+  *praevisa* and the Prayer over the Offerings; Eph 1:4 (*immaculati*) and
+  1:6 (*echaritōsen*, shared with Lk 1:28), with Chrysostom (*Hom. in Eph.*
+  1) and Augustine (*De praed. sanct.* 36); the Preface with Eph 5:27; the
+  Collect's petition and the Prayer after Communion; Jerome's Rom 16:20 on Gn
+  3:15; the altar.
+- **What changes for the listener, and the textual detail that changes it.**
+  The familiar difficulty is twofold: the feast is easily taken for the
+  conception announced in the Gospel, and Aquinas asked whether one never
+  touched by original sin needed a Saviour. The details that change it are
+  God's first person in Gn 3:15a, *ponam*, "I will put enmities", which makes
+  the enmity God's act and gives Mary her place in that half of the verse,
+  and the Collect's *praevisa*, which names as the cause of the preservation
+  a death that came after it. With Eph 1:4 and 1:6, the listener hears Mary's
+  preservation as redemption by the cross given before the cross, and her
+  holiness as what God chose every one of the baptized for, healed in them by
+  the same death. The argument does not survive replacing the readings: it
+  turns on Gn 3:15a, Lk 1:28, Eph 1:4 and 1:6 and the Collect.
+- **Attribution kept to each witness.** The comparison of disobedience and
+  obedience is credited to Justin and Irenaeus only; Jerome's Letter 22 and
+  Bede are not used (SYN-009). Ambrose is not used (STU-039, SYN-010). The
+  rubric on 15b is reported in the note with its verb, *interpretari*, and the
+  speech says that the Church "understands" the line by the Hebrew (SYN-011).
+  The speech tells only the man's "I hid myself" (v. 10) and puts the
+  doctrine of original sin in its own sentences, not in Genesis (STU-037).
+  The Preface is credited only with the worthy Mother and the beginning of
+  the Church, not with the cause of the preservation (RES-023). Chrysostom's
+  account of the praise of grace is not used (RES-021); only his 1:6 gloss
+  and image are. The connection of the psalm with Genesis, the inference from
+  the eternal enmity to the first instant, the pairing of Lk 1:28 with Eph
+  1:6, the application of Eph 1:4 and 5:27 to Mary, and the statement that to
+  be kept from the stain by Christ's death is to be saved by him are named in
+  the note as the homily's or the studies' own. In the last of these the
+  speech states the inference in its own voice and does not credit it to the
+  Collect.
+- **The response beside recent ones in the series.** The Claude homilies for
+  the Second and Fourth Sundays of Advent, Year B, ask for a word of comfort to
+  one who grieves over his sins and for the Lord to scatter the rival that
+  claims a seat in the heart. This one asks
+  the listener, before Communion, to name to God the wound he knows best and
+  to ask Mary's prayers that the Sacrament heal it. It grows from the Collect's
+  petition for cleansing through her intercession and the Prayer after
+  Communion's petition for the healing of the wounds of the fault from which
+  she was kept, and it is said once.
+- **Sources read for this stage.** Every Douay-Rheims quotation was compared
+  mechanically with the tracked Challoner text (Gn 3:9, 10, 15; Ps 97:1; Lk
+  1:28, 38; Eph 1:4, 6; Rom 16:20). Read in tracked texts: Justin, *Dial.*
+  100, and Irenaeus III.22.4 and V.21.1 (ANF I, CCEL text); Augustine, *De
+  praed. sanct.* 36 (NPNF I.5); Chrysostom, *Hom. in Eph.* 1 on 1:6 (NPNF
+  I.13); Augustine, *En. in Ps.* 97.1, Latin; Jerome, *Quaest. hebr. in Gen.*
+  on 3:15, Latin; Bernard, Letter 174, sections 5-8 (Eales); Aquinas, *ST* III
+  q. 27 a. 2, body and replies 1-3 (English Dominican text); Pius IX,
+  *Ineffabilis Deus*, the Gn 3:15 paragraph and the definition (Murphy 1855
+  English OCR). The Missal prayers were described from the studies'
+  descriptions; the shared owner's record was not reread at this stage.
+- **Length.** 1,476 spoken words: an estimated 11.4 to 12.3 minutes at 130 to
+  120 words a minute; 84 sentences, averaging about 18 words, the longest 30.
+  The text was read through silently for sense and for one hearing. It was not
+  spoken aloud or timed, and it has not been reviewed.
+- **Upstream observations for the homily reviewer.** None new. The standing
+  advisories STU-037, STU-038, STU-039, SYN-006, SYN-009, SYN-010 and SYN-011
+  remain in the studies as recorded; the homily depends on none of them.
+- **Checks run (2026-12-09).** Passed: `tools/tpt document-types refresh
+  --check`; `scripts/_proper_study.py check`, content phase, homily edition,
+  source mode, date 2026-12-08, with the presentation, format, authority,
+  orientation and orientation-v4 requirements; every `check-content-preflight`
+  check of the homily edition, including `references-used`, `house-voice`,
+  `section-references` and `provenance-matches-run`; `document-schema check
+  --phase content --run-gates` (no errors, three outputs);
+  `check-generation-metadata`; `check-proper-components --phase content
+  --edition homily`; `check-web-edition`. An author proof built with
+  `tools/print-document` into scratch (not a print review) set 4 pages, the
+  speech in two columns on pages 1-2, the note and References on pages 3-4
+  with the colophon on page 4, with no overfull boxes or undefined
+  references.
+
+## Homily: proper-study `0b5aaace6f7454a3`, derive-homily, iteration 1 (2026-12-09)
+
+**Revised.** By `claude-opus-5-5` in a fresh Claude Code subagent (packet
+effort high), after homily review iteration 0 (CHANGES_REQUIRED: one blocking
+finding, HOM-001, and six advisories, HOM-002 to HOM-007). Changed:
+`homily/10-homily.tex` and `homily/90-note.tex` only. `homily.tex` was
+refreshed with `tools/tpt document-types refresh` and is unchanged;
+`publication.toml`, `proper-components.toml`, the studies and the research
+records are unchanged. The contribution record in `generation-metadata.tex` is
+unchanged, as at iteration 0.
+
+- **HOM-001 (blocking), repaired.** The step from Genesis 3:15 to the first
+  instant now has a premise that reaches it: the bull calls the enmity
+  eternal, an eternal enmity has no break in it, and God announced it in Eden
+  long before Mary was born; so there was no moment of her life, not even the
+  first, when she stood on the serpent's side. This is the position Bernard
+  and Thomas, reported next, deny. The note now records that step as the
+  speech states it and says that the studies draw the same conclusion from the
+  bull's "eternal enmity", taken as complete and never interrupted.
+- **Advisories cleared.** HOM-002: Augustine's point on Eph 1:4 is given in
+  plain words with its antecedent (God chose us not because he saw that we
+  would be holy but to make us holy, by his grace), checked against *De
+  praed. sanct.* 36 (NPNF I.5). HOM-003: Jerome on Gn 3:15 with Rom 16:20 now
+  has its own paragraph after Augustine on the psalm, with his reason, from
+  the Latin, that our steps too are hindered by the serpent; the last paragraph
+  keeps to the Collect's dwelling and the altar. HOM-004: the response keeps
+  the wound and the sin apart ("the weakness that draws you back to the same
+  sin"). HOM-005: the Collect is reported in three places in the speech's own
+  construction from the Latin (*dignum Filio tuo habitaculum praeparasti*;
+  *ex morte eiusdem Filii tui praevisa*; *nos quoque mundos eius
+  intercessione ad te pervenire*), and, on the same rule, the Prayer after
+  Communion (*illius in nobis culpae vulnera reparent*) and the Preface's
+  clause on the Church as the Son's bride are now described in separate
+  sentences of the speech's own order rather than in a clause-for-clause
+  sequence. The Latin of the Collect and the Prayer after Communion was read
+  in the shared postconciliar propers record, the Preface in the study's
+  description; the approved English was not consulted. HOM-006: the note's list is headed
+  "What each author says", and Bernard's locus is Letter 174, sections 2 and
+  5-8, read again in the Eales text (the Jeremiah and John the Baptist
+  comparison is in section 2, sanctification in the womb after conception in
+  section 6). HOM-007: the note's paragraph on the familiar difficulty is
+  reduced to one sentence naming the three texts the argument depends on; the
+  audit entry for iteration 0 keeps the change and the textual detail.
+- **Length.** 1,537 spoken words by a count that strips TeX comments and
+  commands: an estimated 11.8 to 12.8 minutes at 130 to 120 words a minute;
+  89 sentences, averaging about 17 words, the longest 30. Read through
+  silently for sense and for one hearing; not spoken aloud or timed, and not
+  yet reviewed.
+- **Checks run (2026-12-09).** Passed: `tools/tpt document-types refresh
+  --check`; `scripts/_proper_study.py check`, content phase, homily edition,
+  source mode, date 2026-12-08, with the presentation, format, authority,
+  orientation and orientation-v4 requirements; every `check-content-preflight`
+  check of the homily edition, and `provenance-matches-run`; `document-schema
+  check --phase content --run-gates` (no errors, three outputs);
+  `check-generation-metadata`; `check-proper-components --phase content
+  --edition homily`; `check-web-edition`. An author proof built with
+  `tools/print-document` into scratch (not a print review) set 4 pages with no
+  overfull boxes or undefined references.

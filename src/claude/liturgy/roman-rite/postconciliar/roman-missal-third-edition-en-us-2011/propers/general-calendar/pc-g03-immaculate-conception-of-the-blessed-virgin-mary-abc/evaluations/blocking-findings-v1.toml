@@ -49,13 +49,25 @@ provider = "claude"
 run_id = "0b5aaace6f7454a3"
 workflow = "proper-study"
 workflow_version = 21
-stage = "synthesis-review"
-iteration = 2
+stage = "homily-review"
+iteration = 1
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 10
+advisory_count = 11
 observation_count = 4
+
+[[stages]]
+stage = "homily-review"
+iteration = 1
+disposition = "PASS"
+run_id = "0b5aaace6f7454a3"
+workflow = "proper-study"
+workflow_version = 21
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
 
 [[stages]]
 stage = "research-review"
@@ -92,6 +104,14 @@ standing = 0
 accepted_count = 0
 advisory_count = 4
 observation_count = 4
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-008"
+severity = "advisory"
+location = "homily/10-homily.tex lines 17-22 ('He blames the woman, and the woman blames the serpent ... I will put enmities between thee and the woman') and lines 44-45 ('Mary's place is in the first half of the verse. She is the woman whom God sets against the serpent, and the one of whom the victor is born.')"
+problem = "Pedagogical order. The speech tells the Genesis scene with 'the woman' as the one who ate and blamed the serpent, that is, Eve, who is not named there. Four paragraphs later it states in the preacher's voice that Mary 'is the woman whom God sets against the serpent'. Only the compressed clause 'the one of whom the victor is born' gives the reason; the speech never says that the woman in the garden is Eve, and the support for hearing Mary in the promise (the Eve and Mary comparison, and Pius IX's report that the Fathers saw the Redeemer and his Mother pointed out together, lines 51-56 and 67-69) comes after the identification. The reviewed studies make this the first interpretation's governing question ('Who is the woman of Genesis 3:15?', sections/60-comparison.tex; sections/30-new-eve-enmity.tex lines 4-6). On one hearing, a parishioner who has just heard the woman blame the serpent meets the identification as an assertion before its reason. Isolated instance; the argument is not wrong and the listener recovers it within two minutes."
+required_result = "Teach the step before relying on it, in one or two sentences at lines 44-45, without repeating it later. For example: 'In the garden the woman is Eve. But the woman whose offspring wins this war is the one of whom the victor is born, and Pope Pius wrote that the Fathers saw the Redeemer and his Mother pointed out together in these words. Mary's place, then, is in the first half of the verse: she is the woman whom God sets against the serpent.' Then lines 67-69 can begin from the enmity alone: 'He called her enmity eternal, and an eternal enmity has no break in it.' A shorter repair keeps lines 44-45 and adds only: 'In the garden the woman is Eve; the woman whose offspring crushes the serpent is the one of whom the victor is born.'"
 
 [[advisories]]
 stage = "research-review"
