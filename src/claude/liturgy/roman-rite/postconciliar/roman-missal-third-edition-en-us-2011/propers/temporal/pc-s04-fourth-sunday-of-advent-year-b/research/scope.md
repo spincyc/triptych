@@ -29,6 +29,15 @@ Claude Code harness subagent (model `claude-opus-5-5`, provider `claude`),
 repaired RES-015 (Amalarius's censure and role) and cleared the advisory
 RES-016 (the Romans doxology's attribution); section 11 records it.
 
+Revised on 9 December 2026 by the research stage (iteration 0) of the second
+revision run `de812c4c88951050` (`proper-study` v21), done by a Claude Code
+harness subagent (model `claude-opus-5-5`, provider `claude`). It repaired
+RES-017 and RES-018, brought the Preface records into line with the shared
+owner's revised summary, recorded Alphonsus Liguori's new standing row and the
+numbering of Bede's homily, and read two passages the uncapped discover
+listed. What it changed is marked *Revision of 9 December 2026* below and
+summarised at the end of section 11.
+
 This is a full three-document study, not reference-only. No other provider's
 record of this Mass, no 1962 leaf of any provider and no production record of
 either was read. Claude's own earlier postconciliar leaves were used for the
@@ -57,6 +66,21 @@ form of these records only.
   `formulary --calendar postconciliar --mass advent-4` again compared forty loci
   and listed none. The 2002 Missal was fetched again and read at pp. 311–312
   (Preface II) and p. 97 (section 5).
+- **Revision of 9 December 2026.** `research/context.md`, as resolve-context
+  left it for this run, was read whole. Discover was run again uncapped for the
+  same eight passages and `formulary` again compared forty loci and listed
+  none. Besides the witnesses already recorded, discover lists verified
+  passages on other texts that cite an appointed verse; two on Luke 1:34 were
+  read (section 3.5) and the rest are in section 4. Read again for the
+  findings: Bernard, *Missus est* 2.11, 4.3 and 4.4, and the fifty-four held
+  passages of the four homilies searched; Ambrose II.15 and II.18; Bede,
+  *In Lucam* on 1:34 (the registered remote text, fetched again, section 5)
+  and his homily on 1:34 (PL 94 OCR, lines 748–758); Rupert III.6 (PL 170 OCR,
+  lines 4220–4234); Honorius's Annunciation sermon, whole, and Peter of
+  Celle's Sermo VI to line 47255, which source registration found is not its
+  end (it runs to line 47391; read whole there, sections 3.7, 3.8 and 11);
+  Chrysostom's Homily 27 passage
+  record, for its extent (it ends before the lemma on Romans 15:1).
 - **Form read.** Latin is quoted only where a Latin text was read: Augustine
   on the Psalm, Ambrose and Bede on Luke, Bernard, Jerome, Aquinas, Rupert,
   Durandus, Cassiodorus, Origen in Jerome's Latin, Lapide on Romans, the
@@ -177,6 +201,9 @@ research iteration 1, RES-015).
 | Peter Chrysologus | *Sermones* 140–144, PL 52 cols. 575–588 (OCR lines 44588–45630), Latin OCR (tracked, public domain) | Revision. 140: the angel brings the pledge; *Ave*, Eve and Mary. 141, to *homo*: *conceptum Virginis noli discutere, sed crede*; *tu hic totum vis de ratione constare, ubi totum consistit ex fide*, which stands *ratione Dei, non tua*. 142: on v. 34, both asked and only Zechariah was rebuked, *quia pectorum cognitor non verba, sed corda pervidit*; she believed against nature and asked *integrae rei ordinem*; on v. 35, the power overshadows *ne portatura Deum fragilitas humana succumbat*; on v. 38, *quae credit verbo, merito concipit Verbum*. 143: the evangelist closes the mystery *ut homo, quod credere jussus est, discutere non praesumat*; *curiositas humana torpescat*; the heavenly rain on the virginal fleece (Ps 71:6). 144, on vv. 32–33: *qui sibi regnavit regnaturus est nobis* | carrier, Reading 2; analogue, Reading 3 |
 | Bede | *Hom.* I.1, *In festo Annuntiationis* (Migne's order), PL 94 cols. 9 ff., Latin OCR (fetched 2026-12-08; registered by source registration, binding 123) | Revision. On 1:27, *de domo David* is said of Mary as well as Joseph; on 1:32–33, the house of Jacob is the universal Church, and he reigns in it now in the hearts of the elect and hereafter in the homeland; on 1:34, not as one who disbelieved but certain of what she had heard and read, she asks *quo id ordine*, since the prophet *quomodo fieri posset non dixit, sed angelo dicendum reservavit*; on 1:35, the Spirit cleansed her mind and formed the body, and the overshadowing tempers the sun of the divinity; on 1:36, the example is given *bene jam credenti*; on 1:38, the application to his hearers (3.4) | carrier, Readings 1 and 2 |
 | Augustine | *Quaestiones evangeliorum* II.1, on Luke 1:13 and 20, PL 35, Latin (tracked) | Revision: Zechariah's silence signifies prophecy silent until fulfilled in the Lord. No question treats 1:26–38 | analogue, Reading 2 |
+| Augustine | *Quaestiones in Heptateuchum* 4.19, on Numbers 11:21–23, Zycha (CSEL 28.2), Latin (verified passage) | Revision of 9 December 2026: Mary asked the manner and did not doubt God's power; Zechariah, saying the like, was punished, *quia deus non de uerbis, sed de cordibus iudicat* | analogue, Reading 2 (Luke 1:34 difficulty) |
+| Ambrose | *De Abraham* II.49, on Genesis 15:8, PL 14 col. 477, Latin (verified passage) | Revision of 9 December 2026: one who asks how he may know does not doubt; so Mary rightly asked *Quomodo fiet istud* | read; agrees with *In Luc.* II.14–18; not cited |
+| Peter of Celle | *Sermo* VI, PL 202 OCR, lines 47029–47391 (see 3.7) | Revision of 9 December 2026 (source registration): in a sermon on Isaiah 7:14, faith asks how for obedience, not from distrust, whence *Quomodo fiet istud* | not used; no standing record |
 | Cyril of Alexandria | *Comm. in Luc.*, Payne Smith, host text of Sermons 1–11 | No fragment on 1:26–38: the text passes from 1:2 to 1:51 | negative |
 | Augustine, *De consensu*; Theophylact; Albert; Bonaventure; Lyra; Denis; the *Glossa*; Hugh | — | Held only for other chapters (*De consensu*: Book III only), not registered, or restricted | lead |
 
@@ -187,10 +214,10 @@ research iteration 1, RES-015).
 | Jerome | *In Isaiam* XIII on 45:8, PL 24 cols. 459–460, Latin (passage) | *Duplex hujus loci interpretatio est*: he reports two interpretations, some (*quidam*) joining the verse to the Cyrus oracle, others (*alii*) reading a prophecy of the Lord's advent, and expounds only the second: the clouds rain the Just One; Ps 84:12; *creavi eum*. He does not call either his own or rank them | carrier, Reading 3 |
 | Thomas Aquinas | *In Isaiam* 45, Parma XIV, Latin OCR | Literally the rise of Cyrus as a fruit; then heaven the Trinity, the cloud the angel, the prophets (Rom 1:2) and the just, the earth the Virgin opened in affection, mind and womb (Luke 1:31, 45), said of her alone and not applied to the believer; justice springs up with him, fulfilled in work, taught in word and given as a gift (1 Cor 1:30) | carrier, Reading 3 (revision of 8 December 2026: Reading 2 does not use this commentary; RES-014) |
 | Bernard | *Missus est* 2.7 | The fleece and the rain (Ps 71:6), not Isaiah 45:8 | analogue, Reading 3 |
-| Rupert; Sicard; Durandus; Schuster; Guéranger | See 3.8 | The Introit read of the Annunciation and the gentle first coming; Rupert also carries the verse to the faithful *in terra cordis nostri* | liturgical, Reading 3 |
+| Rupert; Sicard; Durandus; Schuster; Guéranger | See 3.8 | The Introit read of the Annunciation and the gentle first coming; Rupert reads *aperiatur terra* of Mary's consent and, on *et nubes pluant justum*, has the prophets rain Christ *in terra cordis nostri* (revision of 9 December 2026, RES-017) | liturgical, Reading 3 |
 | Amalarius | See 3.8 | The same verse sung as the Advent Vespers versicle, not as an Introit; he reads it of the Virgin's womb and the faithful's hearts | context only; censured |
 | Peter Chrysologus | *Sermo* 143, PL 52 | The heavenly rain on the virginal fleece (Ps 71:6), not Isaiah 45:8 | analogue, Reading 3 |
-| Alphonsus Liguori | *The Incarnation, Birth and Infancy of Jesus Christ*, Novena of Christmas, Discourse III, Grimm 1886, pp. 54–55, English (tracked, public domain) | Revision: the prophets and patriarchs cried "Drop down dew, ye heavens" in their longing; "we, however, have had this happiness. But what are we doing?" | support, Reading 2 (Entrance antiphon row); no record in the standing registry, so support only |
+| Alphonsus Liguori | *The Incarnation, Birth and Infancy of Jesus Christ*, Novena of Christmas, Discourse III, Grimm 1886, pp. 54–55, English (tracked, public domain) | Revision: the prophets and patriarchs cried "Drop down dew, ye heavens" in their longing; "we, however, have had this happiness. But what are we doing?" | support, Reading 2 (Entrance antiphon row). Revision of 9 December 2026: the registry now records him as a Doctor (1871); he stays support for this one row |
 | Maximus of Turin (attributed) | PL 57, Appendix, *Sermo* IV *De natali Domini*, among the sermons the editor heads as doubtful and spurious | Revision: *hodie impleta est illa prophetia*, Isaiah 45:8, at Christmas | not used; attribution doubted by the editor |
 | Lapide | — | His Isaiah commentary is not held (the library holds his Pentateuch, Gospels, Pauline and Catholic epistles); discover matched the chapter only | lead |
 | Cyril; Eusebius; Theodoret; Albert; Lyra; Denis; Hugh | — | Not registered, or restricted | lead |
@@ -203,9 +230,10 @@ research iteration 1, RES-015).
 | Thomas Aquinas | *In Isaiam* 7, Parma XIV, Latin OCR | No sign if a young woman; *alma* a guarded virgin; Hezekiah excluded by chronology, and Isaiah's son excluded; the sign from below and above (Ps 84:13); *vocabit* or *vocabis* | carrier, Reading 3 |
 | Irenaeus | *Adv. haer.* III.21.1, 4–7 | Against Theodotion and Aquila; one Spirit; God's sign | carrier, Reading 3 |
 | Origen | *Hom. in Isaiam* 2, Jerome's Latin, PL 24 cols. 943–944, damaged OCR | The sign in the depth or the height is Christ descending and ascending, which profits nothing unless it happens in me; the house of David is the Church | context only; censured; not used |
-| Ambrose; Bernard | *In Luc.* II.15, 18; *Missus est* 2.11 | Mary had read it; the plainest prophecy | carrier, Reading 2 |
+| Ambrose; Bede | *In Luc.* II.15, 18; Bede, *In Luc.* on 1:34 (PL 92, 318C) and *Hom.* I.1 (PL 94 OCR, lines 748–758) | Mary had read it, but not how it would be done | carrier, Reading 2 |
+| Bernard | *Missus est* 2.11 (verified passage) | Isaiah declared the Virgin and God most plainly; Gabriel at last showed the Virgin herself by greeting her. He does not say that Mary had read or knew it (revision of 9 December 2026, RES-017) | carrier, Reading 2; also Reading 3 |
 | Guéranger; Schuster | See 3.8 | Of the Virgin Mother and the Church (Guéranger, pp. 250–251); the two natures in Emmanuel (Schuster, p. 332) | liturgical |
-| Peter of Celle | *Sermo* VI *In tempore Adventus*, PL 202 (the volume held under Beleth), Latin OCR | Revision: the Virgin's singular privilege of conceiving God, beyond angels; no comment on the sign or the address | not used; no standing record |
+| Peter of Celle | *Sermo* VI, headed *In eodem tempore* VI among his Advent sermons, PL 202 (the volume held under Beleth), between the OCR's column marks 649/650 and 655/656, OCR lines 47029–47391, Latin OCR | Revision. Read by research on 9 December 2026 to line 47255 (the first revision read lines 47025–47100); line 47257 is a running head, not the heading of Sermo VII, which stands at line 47392. Source registration read the whole sermon the same day. Its theme is Isaiah 7:14, which it expounds: the Virgin's singular privilege, given to no order of angels, to conceive God in her flesh; the angels not marvelling that what lay hidden from eternity the Wisdom of God brought out so silently into her womb; as the earth brings forth its bud, so God is conceived in the Virgin; her *Fiat* (Luke 1:38); *Emmanuel*, God with us in this pilgrimage. From line 47263 he treats the sign (Isaiah 7:11–14): Ahaz, urged to ask it in the depth or the height (OCR damaged), which he refers to the Lord's descent and ascent, refused it unworthily, so it is given to the faithful; faith takes a sign at God's command and asks how for obedience, not from distrust, whence *Quomodo fiet istud* (Luke 1:34); then Gideon's fleece among the signs, Eve the sour grape and Mary the ripe, and *Ecce Virgo* the eastern gate. Nothing on *alma* or on the address to David's house. Bound separately (RES-018) | not used; no standing record |
 | Lapide | — | His Isaiah commentary is not held (as for 3.6; rechecked in the revision: the library holds no Lapide on Isaiah or Kings) | lead |
 | Cyril; Eusebius; Chrysostom; Theodoret; Basil; Haimo; Albert; Lyra; Denis; Hugh | — | Not registered, or restricted | lead |
 
@@ -237,7 +265,8 @@ checked against every citation of Rupert, Durandus, Guéranger and Schuster in
 | Sicard of Cremona | *Mitrale* V.3, the Ember Wednesday of Advent, PL 213 cols. 209–210, Latin OCR (revision) | Introit *Rorate*; Gospel *Missus est*; Communion *Ecce virgo* | Lessons Isa 2 and Isa 7 (*Locutus est Dominus ad Achaz*); Graduals *Tollite … Quis ascendet* and *Prope est*; Offertory *Confortamini* or *Ave Maria* | *Rorate*: the Word came down into the hall of the believing Virgin as rain on the fleece; the heavens and clouds the angels and prophets | The Introit, with Rupert |
 | Sicard of Cremona | *Mitrale* V.4, *Dominica quarta de Adventu*, and V.1 on the Advent Office (revision) | V.4: none of this formulary's elements except as borrowed from the Wednesday; V.1: *Rorate* as the Vespers versicle; the *Missus est* responsories | V.4: Gospel *Miserunt Judaei* (John 1:19); Introit *Memento nostri* "according to the moderns"; Gradual *Prope est*; Alleluia *Veni, Domine*; Offertory *Confortamini* | V.1: the heavens the doctors; on the responsories, after Ambrose, she had read *Ecce virgo concipiet*, not how | Not cited; read for the comparison |
 | Amalarius | *Liber officialis* IV.30, *De adventu Domini*, PL 105, Latin OCR (revision) | The verse of the Introit, *Rorate*, but sung as the Advent Vespers versicle, not as an Introit | He comments on the Office, not on a Mass | The heavens and clouds are the perfect who preach the incarnation; *aperta est terra, uterus scilicet sanctae Mariae virginis*; *nunc multa corda fidelium … germinant fidem rectam*. Recorded as read; none of it is used | Context only; censured (section 3): that *Rorate* was sung as the Advent Vespers versicle. No interpretive use |
-| Honorius | *Gemma animae* III.4, *De quarta Dominica*, PL 172 col. 643, and the *Speculum ecclesiae* Annunciation sermon, Latin OCR (revision) | None: no line of PL 172 has *rorate* (negative-search binding) | His Fourth Sunday's Office, of the calling of the nations | — | Not cited |
+| Honorius | *Gemma animae* III.4, *De quarta Dominica*, PL 172 col. 643, Latin OCR (revision) | None: no line of PL 172 has *rorate* (negative-search binding) | His Fourth Sunday's Office, of the calling of the nations | — | Not cited |
+| Honorius | *Speculum ecclesiae*, *In Annuntiatione sanctae Mariae*, PL 172 about cols. 901–908, OCR lines 71256–71676, Latin OCR (read whole on 9 December 2026; the first revision's locus, line 114837, is the volume's index of the sermons) | A festal sermon, not a commentary on a Mass: Luke 1:28, 31–33 quoted; the Visitation and Joseph's dream narrated; figures of the virgin birth, among them Gideon's fleece wet with dew from heaven (Judges 6) and Isaiah 7:14 quoted as the prophet's word; then Mary of Egypt | No *Rorate* and no Mass elements named | Isaiah 7:14 quoted without comment on the sign; Gideon's dew, not Isaiah 45:8. Bound separately (RES-018) | Not cited |
 | Beleth | *Summa de ecclesiasticis officiis*, PL 202, Latin OCR (revision) | The Gospel *Missus est*, named only as read in Advent and at the Annunciation | No *Rorate* in PL 202 (negative-search binding) | No comment on any shared element | Not cited |
 
 ### 3.9 Orations, Preface and blessing
@@ -250,7 +279,8 @@ antecedent was found for the other three in the *Gelasianum vetus*, the
 `interpretations.md` describes them only by the owner's summaries.
 
 *Revision of 8 December 2026: Preface II's* sustinuit *(STU-013).* The 2002
-Missal was read again at p. 311: the Preface is titled *De duplici exspectatione
+Missal was read again at pp. 311–312 (title and rubric no. 34 on p. 311, the
+text on p. 312): the Preface is titled *De duplici exspectatione
 Christi* and reads *Quem praedixerunt cunctorum praeconia prophetarum, Virgo
 Mater ineffabili dilectione sustinuit, Ioannes cecinit affuturum et adesse
 monstravit*. No author read comments on it, so the sense of *sustinuit* is the
@@ -260,10 +290,20 @@ Clementine and Challoner texts (bindings 119–122): to wait for at Isaiah 25:9
 Isaiah 1:14 and 64:3. The title and the sentence's list of those who looked
 for him favour "awaited"; "carried" remains a sense of the word.
 `interpretations.md` gives "awaited" first and names the choice as the
-editor's. The shared owner's summary of the Preface (its line on Preface II:
-"whom the Virgin Mother bore with love beyond telling") gives only the second
-sense; it is the owner's wording and this stage did not change it. It is
-reported for the owner (section 11).
+editor's. When this paragraph was written, the shared owner's summary of the
+Preface gave only the second sense ("bore"); it was reported for the owner
+(section 11).
+
+*Revision of 9 December 2026.* The owner revised its summary on 9 December
+2026, before this run. Read again here, it says from the Latin that the Virgin
+Mother "awaited" him "with ineffable love", gives "carried" as the verb's other
+sense, describes the closing petition as keeping vigil in prayer and rejoicing
+in his praises, and states that it follows the Latin and not the approved
+English. It no longer says "bore", and it agrees with `interpretations.md`.
+The owner's earlier phrase for *ineffabili dilectione*, which this record
+quoted above and `interpretations.md` had taken over, is withdrawn from
+`interpretations.md`, because STU-017 reports that it differs from the
+approved English by one word; this stage did not read the approved English.
 
 ## 4. Named corpora not opened
 
@@ -286,6 +326,16 @@ reported for the owner (section 11).
   (section 3.8); Alphonsus, *The Incarnation*; the PL 57 appendix sermon; and
   Bede's *Homiliae*, fetched from the public-domain PL 94 because the library
   did not hold it, and since registered (section 11).
+- **Held, not read (revision of 9 December 2026).** Verified passages that
+  discover lists because they cite an appointed verse while expounding another
+  text: Ambrose, *De Abraham* II.6 and II.61, *De Cain et Abel* I.10,
+  *Hexameron* II.5 and V.65, *De mysteriis* 13 and *De patriarchis* 58;
+  Augustine, *De Genesi ad litteram* VIII.14 and *Quaestiones in
+  Heptateuchum* 7.47; Jerome, *Quaestiones hebraicae in Genesim* on 24:43
+  (*alma*); John Chrysostom, *Homiliae in Genesim* 49; Gaudentius of Brescia,
+  *Tractatus* 13; Severian of Gabala, *In cosmogoniam* 4 and 6; and
+  Challoner's annotation on 2 Kings 7:12–13. Theophylact on Luke is listed as
+  a held work. They are leads; the two read are in section 3.5.
 - **Not held:** Augustine, *De sancta virginitate*; before this revision,
   Bede's *Homiliae* in any form but a restricted modern English and Italian of
   another homily (I.4), now held in PL 94 (section 11); the Bergamo and other sacramentaries; any *Graduale
@@ -305,6 +355,7 @@ hash and size below and registered or matched each state (section 11).
 | 2002 *Missale Romanum* (revision) | the registered source URL, `https://media.musicasacra.com/books/latin_missal2002.pdf` | 2026-12-08T18:36:01Z, HTTP 200 | 3,333,382 bytes, `0b458944824d2ee92854b9664f83e553af0342e0b15a9dc14b00e846405523d7` | matches the registered artifact; read at pp. 311–312 and 97; deleted after reading |
 | Haydock Douay–Rheims, page images of artifact pp. 776 and 793 (revision) | `https://archive.org/download/haydock-douay-rheims-catholic-bible/page/n775_w1600.jpg` and `…/page/n792_w1600.jpg` | 2026-12-08T18:41Z and 18:42:14Z, HTTP 200 | 1,439,485 bytes, `741ca7ef464b890a14a73c18d53d89e0d73fe60010a0ae09c6b5544c2b7a9d82`; 1,583,271 bytes, `644e393820483a9a7300a5ded5f76d6953c6023a1b84e03c3097626815d4654d` | host page derivatives of the registered remote PDF (rights unresolved); read and deleted; nothing to register (section 8) |
 | Athanasius, PG 27 OCR (revision) | the registered `source_url` of `artifact.athanasius-of-alexandria.expositiones-in-psalmos.migne-pg-27-paris.ia-djvu-ocr-969a381f` | 2026-12-08T18:48:49Z, HTTP 200 | 6,205,972 bytes, `969a381f6a2f8264066d00988532dbd6bfe4227999fc60a3a8c9d8f5a65f4269` | matches the registered remote artifact; bound (binding 111) |
+| Bede, *In Lucam*, Latin wikitext (revision of 9 December 2026) | the registered `source_url`, as in the first row | 2026-12-09T12:13:43Z, HTTP 200 | 973,336 bytes, `116db0ca16f41a0388e3dd3ba08624dc14da88cdb079d3d2efaa73b604247d8a` | matches the registered remote artifact; read on 1:34 (PL 92, 318C) for RES-017; nothing to register |
 | Bede, *Homiliae*, Migne PL 94 OCR (revision) | `https://archive.org/download/patrologiaecursu0094mign/patrologiaecursu0094mign_djvu.txt` (Internet Archive item `patrologiaecursu0094mign`, PL 94; the item metadata dates it 1844, but the title pages in the text layer print 1862) | 2026-12-08T18:49:39Z, HTTP 200 | 3,881,238 bytes, `518df376c05c189fe5f4a21aefb580a3567d1f9e677f4cae4b92b1d65d101246` (SHA-1 `90cf33423bb46bb88876f7b4d439d75924031886`, as the host lists it) | public domain; registered and kept as a tracked artifact by source registration (section 11); read at OCR lines 537–912 (*Homilia prima, In festo Annuntiationis*, lines 540–913) |
 
 ## 6. Negative results and their limits
@@ -470,7 +521,13 @@ do. That is the corpus's record and was not changed.
   English translations read are public domain except the Houghton Catena
   (CC BY 4.0: quotation needs attribution) and the modern Lapide rendering on
   Hebrews (CC0).
-- **Approved English.** Not reproduced anywhere in this leaf.
+- **Approved English.** The research records do not reproduce it. STU-017
+  (9 December 2026 handoff) reports that the study's Preface note reproduced
+  its closing clause and that the opening's map row came within one word of
+  its phrase for *ineffabili dilectione*; those are the study's and concise
+  study's to repair. `interpretations.md` had used the same near phrase and no
+  longer does. This stage did not read the approved English and checks
+  nothing against it.
 
 ## 10. Unresolved leads, with outcomes
 
@@ -486,6 +543,7 @@ do. That is the corpus's record and was not changed.
 | The antiphons' manuscript seats (*Graduale*, antiphoners) | Not held; owner finding 5 rests on later witnesses |
 | Sources of Preface II, the Prayer over the Offerings and Prayer after Communion | Not found (owner finding 6) |
 | The Romans doxology's manuscript placement | Only as reflected by Chrysostom and Theodoret |
+| Bede's homily on Luke 1:26–38 in the critical numbering (STU-019) | Revision of 9 December 2026. Verified: Migne prints it as *Homilia prima* of *Liber primus*, PL 94 from col. 9 (OCR lines 540–913), and the library's work record says the PL and CCSL numberings differ. Not verified: its number in Hurst's edition (CCSL 122, 1955) and in the Martin–Hurst English (Cistercian, 1991). A web search on 9 December 2026 returned secondary pages that give it as I.3 (one citing "CCL 122, 14–17"); neither edition was held or read, so the study should state that I.1 is Migne's number and give the column, and may give I.3 only as the critical edition's number reported, not checked |
 
 ## 11. What source registration has to do
 
@@ -623,7 +681,8 @@ has to do:
   58,170 bytes). This stage did not read it again.
 - **For the shared owner, not this stage.** The owner's summary of Preface II
   gives "bore" for *sustinuit* (section 3.9). The study's rendering is
-  "awaited", with "carried" as the second sense.
+  "awaited", with "carried" as the second sense. (Its owner revised it on
+  9 December 2026; see the revision of that date below.)
 - **Provenance header of `source-dispositions.toml`.** It records iterations
   0 and 1 of the first run's registration and not the re-pins of its iteration
   2 (bindings 39, 46, 58, 81 and 109). The file is source registration's; the
@@ -704,7 +763,9 @@ Outcome, 8 December 2026 (source-registration stage, iteration 0 of run
 - **For owners outside this stage.** The author-standing registry has no row
   for Alphonsus Liguori (used as support only) or Peter of Celle (not used).
   The shared owner's summary of Preface II (*sustinuit* as "bore") is still
-  the owner's to reconcile (section 3.9).
+  the owner's to reconcile (section 3.9). (Both were acted on before the
+  second revision run: the registry has a row for Alphonsus, Peter of Celle
+  still has none, and the owner's summary now follows the Latin.)
 
 Revision of 8 December 2026 (research stage, iteration 1 of run
 `03c1de71eac2736a`, after the research review). What this stage changed, and
@@ -763,3 +824,121 @@ Outcome, 8 December 2026 (source-registration stage, iteration 1 of run
   differed. No source was registered, since none was newly read: the Aquinas
   page fetched again by research matched the registered restricted artifact.
   No passage was admitted and no Catena edge was added.
+
+Revision of 9 December 2026 (research stage, iteration 0 of the second revision
+run `de812c4c88951050`). What this stage changed, and what source registration
+has to do:
+
+- **RES-017.** `interpretations.md` no longer credits Bernard with Mary's
+  having read Isaiah 7:14, which only Ambrose and Bede say, nor Rupert with
+  reading *aperiatur terra* of the faithful's hearts (section 3.7 and the
+  Rupert row in 3.6 likewise). Bernard's binding (43) has a new context
+  stating what 2.11 says and does not say. Rupert's binding (34) already said
+  it correctly and is unchanged.
+- **RES-018.** Honorius's Annunciation sermon and Peter of Celle's Sermo VI,
+  each now read whole, have bindings of their own (125 and 126), and the
+  negative-search bindings 115 and 116 describe the searches only; 115's
+  wrong locus (line 114837, the index) is corrected in 125 to lines
+  71256–71676. Suggested rows, for source registration to settle against the
+  source: Honorius (125), `deferred` or `rejected`, relationship
+  `direct-exegesis` (a festal sermon retelling the Annunciation), scripture
+  extents Luke 1:26–33 and Isaiah 7:14 (quoted without comment on the sign),
+  missing criteria `verified-transcription`, `passage-record` and a page-image
+  collation, and a reason that names him an ecclesiastical writer, read and
+  not used; Peter of Celle (126), `deferred`, relationship `direct-exegesis`
+  (the sermon expounds Isaiah 7:14 as its theme), scripture extent Isaiah
+  7:14, missing criteria `author-standing`, `work-registration` (PL 202's
+  container entry names only Beleth's Summa), `verified-transcription` and
+  `passage-record`. Neither supports a reading.
+- **Two passages read from discover.** Augustine, *Quaestiones in
+  Heptateuchum* 4.19 (binding 127), and Ambrose, *De Abraham* II.49 (binding
+  128), both verified passages. Each is an analogue on another text (Numbers
+  11; Genesis 15) that cites Luke 1:34; Augustine is added to the Luke 1:34
+  difficulty in `interpretations.md`, Ambrose is recorded and not cited. Rows
+  with `relationship = "analogue"` and their own Scripture extents
+  (Numbers 11:21–23; Genesis 15:7–8) are for source registration to decide.
+- **Re-pin.** Bindings 43, 115 and 116 have new contexts; 125–128 are new.
+  The provenance header now records the first revision's research iteration 1
+  (binding 114) and this stage (the research review's observation).
+- **Preface II and standing.** Section 3.9, section 9 and `interpretations.md`
+  follow the owner's revised summary; `production-review.md`'s 8 December
+  note on the owner carries a dated remark. Alphonsus Liguori's new row is
+  recorded (section 3.6).
+- **For the study, concise study, homily and manifest, not research.** STU-017
+  (the Preface note and map row, and the near phrase in three study sections),
+  STU-018, STU-019 (section 10 gives what is and is not verified), STU-020,
+  SYN-009 and HOM-001. Chrysostom's Homily 27 passage ends before the lemma on
+  Romans 15:1, which bears out STU-018.
+- **Not changed.** No chronology input or output, no shared owner, registry,
+  inventory or corpus record, and no `review-dependencies.toml` path: the
+  sources newly read are reached through their bindings.
+
+Outcome, 9 December 2026 (source-registration stage, iteration 0 of the
+second revision run `de812c4c88951050`), done by a Claude Code harness
+subagent (model `claude-opus-5-5`, provider `claude`):
+
+- **Re-pins.** Each changed binding was reread at its locus before its row
+  moved. Bernard, *Missus est* 2.11, in its verified passage: *apertissime
+  Isaias declaravit de Virgine et Deo, Gabriel tandem exhibuit ipsam,
+  Virginem salutando*; nothing there says Mary had read the prophecy, and the
+  admitted row's reason now says so. The Honorius and Beleth negative-search
+  rows (115, 116) now describe the searches alone and point to the sermons'
+  own rows; their zero-result receipts are replayed by validation.
+- **Honorius, *In Annuntiatione* (binding 125).** Read whole in the PL 172
+  OCR (SHA-256 `2ebfcb5f…`, as registered), from its heading at line 71256 to
+  *Dominica de Passione Domini* at line 71677; line 114837 is the volume's
+  index of the Speculum sermons. The binding's account holds: Luke 1:28 and
+  1:31–33 quoted, the Visitation and Joseph's dream, the figures of the virgin
+  birth (among them Gideon's fleece), Isaiah 7:14 quoted and not expounded, no
+  Isaiah 45:8, nothing on the sign or on Mary's question, then Mary of Egypt.
+  Row `honorius-speculum-in-annuntiatione`: deferred, `direct-exegesis`,
+  extent Luke 1:26–33, missing `verified-transcription`,
+  `natural-excerpt-boundary` and `passage-record`. Isaiah 7:14 is not given an
+  extent, against research's suggestion, because he quotes it without
+  expounding it.
+- **Peter of Celle, Sermo VI (binding 126), corrected.** The PL 202 OCR
+  (SHA-256 `22b781bf…`, as registered) was read from the sermon's heading at
+  line 47029. Line 47257, where research stopped, is a running head ("SERMO
+  VII. — IN VIG. NATIV. DOMINI", over column 654); the sermon continues to the
+  heading of Sermo VII at line 47392. Its second half treats the sign of
+  Isaiah 7:11–14 and reads Luke 1:34 as faith asking how for obedience, not
+  from distrust; research's "no comment on the sign" did not hold. Binding
+  126's locus and context, and the rows in sections 3.5 and 3.7, were
+  corrected. Row `peter-of-celle-sermo-vi`: deferred, `direct-exegesis`,
+  extents Isaiah 7:11–14 and Luke 1:34, missing `author-standing`,
+  `work-registration`, `verified-transcription`, `natural-excerpt-boundary`
+  and `passage-record`. He remains unused.
+- **Not registered: Peter of Celle's sermons as a work.** Registering them on
+  the library's pattern for a constituent of a Migne volume (work, edition and
+  a segment over the PL 202 OCR) also requires the PL 202 entry in
+  `src/sources/inventories/source-containment-v1.toml` to list the
+  constituent, or `make check-sources` refuses the segment. That inventory is
+  a review dependency of other providers' leaves, so this stage did not edit
+  it; `work-registration` stays a missing criterion.
+- **Admitted as analogues.** Augustine, *Quaestiones in Heptateuchum* 4.19
+  (binding 127), and Ambrose, *De Abraham* II.49 (binding 128), were reread
+  in their verified passages and already carry Catena edges (Numbers
+  11:21–23 with Numbers 20:10–12, Luke 1:18–20 and 1:34–35; Genesis 15:7–8
+  with Luke 1:34). Both rows are `admitted` through those passages. No new
+  passage or edge was written.
+- **Retrievals of 9 December 2026.** The Bede *In Lucam* wikitext research
+  fetched again was re-hashed here (973,336 bytes, `116db0ca…`) and matches
+  the registered remote artifact. An Internet Archive search at 12:14:57Z
+  (`title:(homilies on the gospels) AND creator:(bede)`) returned no item, so
+  no English of Bede's homilies was found or acquired. A fetch at 12:15:14Z of
+  a Saint Louis University liturgy page for this Sunday (2020) returned an
+  HTTP 403 challenge page (5,127 bytes); its content was not reached, it is
+  not evidence, and nothing is registered. The secondary web pages research
+  saw for the CCSL 122 number of Bede's homily (section 10) were not
+  identified by URL or retained, so they cannot be registered; the number
+  stays unverified there.
+- **English for the new rows.** None was sought: neither sermon is used, and
+  the two admitted analogues keep the English links their Catena records
+  already have (Ambrose) or lack (Augustine).
+- **Checks.** The `source-dispositions` handoff check and the research-phase
+  check pass. In the shared working tree, `tools/source-library validate`,
+  `source-reader structure --strict` (and `--check`) and `make check-sources`
+  stop on a binding of another leaf under concurrent revision, not on this
+  leaf; on a copy of the committed tree with only this leaf's research records
+  changed, the library validates and the strict source projection is
+  generated and checked current.

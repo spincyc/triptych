@@ -383,8 +383,11 @@ class AnnotationProjectionTests(unittest.TestCase):
                              corpus.chronology(f"John.4.{verse}").assertions})
         projected = chronology.annotations(legacy_dossier(TWENTIETH))
         gospel = next(e for e in projected.elements if e.key == "gospel")
+        # John's final editing is a separate final-formation bound (shared
+        # corpus since 2ba0a526bb, 2026-12-02); it follows, and never
+        # displaces, the narrated event and the composition.
         self.assertEqual([g.relation for g in gospel.groups],
-                         ["narrated-event", "composition"])
+                         ["narrated-event", "composition", "final-formation"])
         claim = gospel.groups[0].claims[0]
         self.assertEqual(claim.label, "Passover, A.U.C. 779 - about Pentecost, 780")
         self.assertIn("The healing of the ruler's son at Cana", claim.display_label)

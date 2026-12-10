@@ -1,0 +1,350 @@
+#!/usr/bin/env python3
+"""Generate and verify yearly Story of Salvation reading-plan iCalendar (.ics) feeds.
+
+Usage: reading-plan-ics {check,day,generate} [OPTIONS]
+
+Builds RFC 5545 CRLF, 75-octet-folded yearly 12-month `.ics` calendar feeds
+(2026-2036) for all three cumulative tracks of *The Story of Salvation*
+(`src/sources/reading-plans/narrative-spine.yaml`) with full public-domain
+Douay-Rheims (Challoner) Scripture text embedded directly inside each day's
+calendar entry, plus a single-file citations-and-links feed for The Full Account.
+"""
+from __future__ import annotations
+
+import argparse
+from datetime import date
+from pathlib import Path
+import sys
+import unicodedata
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+
+import _reading_plan_ics as rp_ics  # noqa: E402
+from _tooling import (  # noqa: E402
+    Example,
+    add_style_flags,
+    examples_live_on_the_verbs,
+    print_json,
+    resolve_style,
+    run_verb_cli,
+    with_examples,
+)
+
+# Captured transcripts, never composed; see scripts/_tooling.py.
+EXAMPLES = {
+    "check": (
+        Example(
+            "tools/reading-plan-ics check --first 2027 --last 2027",
+            (
+                "reading-plan-ics ok: 8 feeds (2027-2027), Douay-Rheims (Challoner)",
+                "  landmarks             1y    51 ev  split= 3/y  max_desc=7568  max=   273226 B",
+                "  story                 1y   136 ev  split=16/y  max_desc=7596  max=   737951 B",
+                "  full-account-q1       1y   105 ev  split=15/y  max_desc=7577  max=   552394 B",
+                "  full-account-q2       1y   112 ev  split=21/y  max_desc=7570  max=   640676 B",
+                "  full-account-q3       1y   120 ev  split=28/y  max_desc=7595  max=   679388 B",
+                "  full-account-q4       1y   116 ev  split=24/y  max_desc=7594  max=   657408 B",
+                "  full-account          1y   453 ev  split=88/y  max_desc=7595  max=  2526525 B",
+                "  full-account-links    1y   365 ev  split= 0/y  max_desc= 431  max=   259358 B",
+            ),
+            "verifies RFC 5545 CRLF serialization, 75-octet folding, 7,600-char event caps, and 1 MB Google Calendar bounds",
+        ),
+    ),
+    "day": (
+        Example(
+            "tools/reading-plan-ics day --date 2027-01-01 --feed landmarks --plain",
+            (
+                "The Story of Salvation -- Landmarks (landmarks) -- 2027-01-01",
+                "  Story of Salvation (1/48): Creation and the seventh day -- Genesis 1:1-2:3",
+            ),
+        ),
+    ),
+    "generate": (
+        Example(
+            "tools/reading-plan-ics generate --feed landmarks --first 2027 --last 2027 --out .scratch/example-rp-ics --plain",
+            (
+                "wrote 1 .ics files (2027-2027):",
+                "  landmarks-2027.ics\t51 events\t273226 bytes",
+            ),
+            "writes RFC 5545 CRLF .ics files into an untracked directory",
+        ),
+    ),
+}
+
+
+def _to_ascii_plain(text: str) -> str:
+    s = text.replace("\u2014", "--").replace("\u2013", "-").replace("\u2019", "'").replace("\u2018", "'")
+    s = s.replace("\u201c", '"').replace("\u201d", '"')
+    return unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode("ascii")
+
+
+def _refuse_symlink_ancestors(path: Path) -> None:
+    parts = list(path.parts)
+    if not parts:
+        return
+    cur = Path(parts[0])
+    if cur.is_symlink():
+        raise rp_ics.ReadingPlanIcsError(f"output path crosses a symlink: {cur}")
+    for part in parts[1:]:
+        cur = cur / part
+        if cur.is_symlink():
+            raise rp_ics.ReadingPlanIcsError(f"output path crosses a symlink: {cur}")
+
+
+def _refuse_symlink_tree(out_dir: Path, target: Path) -> None:
+    _refuse_symlink_ancestors(out_dir)
+    current = out_dir
+    for part in target.relative_to(out_dir).parts:
+        current = current / part
+        if current.is_symlink():
+            raise rp_ics.ReadingPlanIcsError(f"output path crosses a symlink: {current}")
+
+
+def _selected_feeds(arguments: argparse.Namespace) -> list[rp_ics.FeedSpec]:
+    feed_id = getattr(arguments, "feed", None)
+    if not feed_id:
+        return list(rp_ics.PUBLISHED_FEEDS)
+    if feed_id not in rp_ics.FEEDS_BY_ID:
+        raise rp_ics.ReadingPlanIcsError(
+            f"unknown feed {feed_id!r}; choose from {', '.join(rp_ics.FEEDS_BY_ID)}"
+        )
+    return [rp_ics.FEEDS_BY_ID[feed_id]]
+
+
+def handle_check(arguments: argparse.Namespace) -> dict:
+    first = int(arguments.first)
+    last = int(arguments.last)
+    if first > last:
+        raise ValueError(f"--first ({first}) must be <= --last ({last})")
+    resolved = rp_ics.load_resolved_plan(str(ROOT))
+    feeds = _selected_feeds(arguments)
+    summaries = []
+    for feed in feeds:
+        seen_uids: set[str] = set()
+        total_events = 0
+        max_bytes = 0
+        max_desc = 0
+        split_days_year = 0
+        for y in range(first, last + 1):
+            events = rp_ics.build_year_events(feed, y, repo_root=ROOT)
+            for ev in events:
+                uid = ev["uid"]
+                if uid in seen_uids:
+                    raise rp_ics.ReadingPlanIcsError(f"{feed.id} {y}: duplicate UID {uid!r}")
+                seen_uids.add(uid)
+                dlen = len(ev["description"])
+                if dlen > rp_ics.MAX_EVENT_DESCRIPTION_CHARS:
+                    raise rp_ics.ReadingPlanIcsError(
+                        f"{feed.id} {y} {ev['date']}: description {dlen} > {rp_ics.MAX_EVENT_DESCRIPTION_CHARS}"
+                    )
+                if dlen > max_desc:
+                    max_desc = dlen
+            source_url = f"{rp_ics.SITE_ORIGIN}/{feed.route(y)}"
+            raw = rp_ics.render_ics_bytes(feed=feed, year=y, events=events, source_url=source_url)
+            if not raw.endswith(b"\r\n") or b"\n" in raw.replace(b"\r\n", b""):
+                raise rp_ics.ReadingPlanIcsError(f"{feed.id} {y}: invalid CRLF line endings")
+            for line_no, line in enumerate(raw.split(b"\r\n")[:-1], start=1):
+                if len(line) > 75:
+                    raise rp_ics.ReadingPlanIcsError(
+                        f"{feed.id} {y}: line {line_no} exceeds 75 UTF-8 octets ({len(line)})"
+                    )
+            if feed.google_safe and len(raw) >= rp_ics.GOOGLE_SAFE_FEED_BYTES:
+                raise rp_ics.ReadingPlanIcsError(
+                    f"{feed.id} {y}: {len(raw)} bytes exceeds Google Calendar's 1 MB ceiling"
+                )
+            total_events += len(events)
+            max_bytes = max(max_bytes, len(raw))
+            if y == first:
+                split_days_year = sum(1 for e in events if e["parts"] > 1 and e["part"] == 1)
+        summaries.append({
+            "feed": feed.id,
+            "tier": feed.tier,
+            "mode": feed.mode,
+            "quarter": feed.quarter,
+            "google_safe": feed.google_safe,
+            "years": last - first + 1,
+            "total_events": total_events,
+            "split_days_per_year": split_days_year,
+            "max_desc_chars": max_desc,
+            "max_bytes": max_bytes,
+        })
+    return {
+        "status": "ok",
+        "edition": resolved["edition_label"],
+        "first": first,
+        "last": last,
+        "feeds": summaries,
+    }
+
+
+def handle_day(arguments: argparse.Namespace) -> dict:
+    date_iso = arguments.date
+    parsed = date.fromisoformat(date_iso)
+    feeds = _selected_feeds(arguments)
+    results = []
+    for feed in feeds:
+        events = [
+            ev
+            for ev in rp_ics.build_year_events(feed, parsed.year, repo_root=ROOT)
+            if ev["date"] == date_iso
+        ]
+        results.append({
+            "feed": feed.id,
+            "tier": feed.tier,
+            "tier_label": rp_ics.TIER_LABELS[feed.tier],
+            "events": events,
+        })
+    return {
+        "status": "ok",
+        "date": date_iso,
+        "calendars": results,
+    }
+
+
+def handle_generate(arguments: argparse.Namespace) -> dict:
+    first = int(arguments.first)
+    last = int(arguments.last)
+    if first > last:
+        raise ValueError(f"--first ({first}) must be <= --last ({last})")
+    out_dir = Path(arguments.out)
+    if not out_dir.is_absolute():
+        out_dir = ROOT / out_dir
+    _refuse_symlink_ancestors(out_dir)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    _refuse_symlink_ancestors(out_dir)
+
+    feeds = _selected_feeds(arguments)
+    written = []
+    for feed in feeds:
+        for y in range(first, last + 1):
+            events = rp_ics.build_year_events(feed, y, repo_root=ROOT)
+            source_url = f"{rp_ics.SITE_ORIGIN}/{feed.route(y)}"
+            data = rp_ics.render_ics_bytes(feed=feed, year=y, events=events, source_url=source_url)
+            if feed.google_safe and len(data) >= rp_ics.GOOGLE_SAFE_FEED_BYTES:
+                raise rp_ics.ReadingPlanIcsError(
+                    f"{feed.filename(y)} is {len(data):,} bytes, exceeding 1 MB"
+                )
+            dest = out_dir / feed.filename(y)
+            _refuse_symlink_tree(out_dir, dest)
+            dest.write_bytes(data)
+            written.append({
+                "file": dest.name,
+                "feed": feed.id,
+                "tier": feed.tier,
+                "year": y,
+                "events": len(events),
+                "bytes": len(data),
+            })
+    return {
+        "status": "ok",
+        "first": first,
+        "last": last,
+        "files_written": len(written),
+        "files": written,
+    }
+
+
+def render_output(payload: object, arguments: argparse.Namespace) -> int:
+    if not isinstance(payload, dict):
+        print("reading-plan-ics error: invalid payload", file=sys.stderr)
+        return 70
+    if arguments.json or arguments.format == "json":
+        print_json(payload)
+        return 0
+    style = resolve_style(arguments)
+    plain = style == "plain"
+    verb = arguments.command or "check"
+    if verb == "check":
+        ed = _to_ascii_plain(payload["edition"]) if plain else payload["edition"]
+        print(
+            f"reading-plan-ics ok: {len(payload['feeds'])} feeds "
+            f"({payload['first']}-{payload['last']}), {ed}"
+        )
+        for row in payload["feeds"]:
+            print(
+                f"  {row['feed']:20s}  {row['years']}y  {row['total_events']:4d} ev  "
+                f"split={row['split_days_per_year']:2d}/y  max_desc={row['max_desc_chars']:4d}  "
+                f"max={row['max_bytes']:9d} B"
+            )
+        return 0
+    if verb == "day":
+        sep = "--" if plain else "—"
+        for cal in payload["calendars"]:
+            hdr = f"The Story of Salvation {sep} {cal['tier_label']} ({cal['feed']}) {sep} {payload['date']}"
+            print(_to_ascii_plain(hdr) if plain else hdr)
+            if not cal["events"]:
+                print("  (no reading scheduled on this date)")
+            for ev in cal["events"]:
+                line = f"  {ev['summary']}"
+                print(_to_ascii_plain(line) if plain else line)
+        return 0
+    if verb == "generate":
+        print(f"wrote {payload['files_written']} .ics files ({payload['first']}-{payload['last']}):")
+        for row in payload["files"]:
+            print(f"  {row['file']}\t{row['events']} events\t{row['bytes']} bytes")
+        return 0
+    return 0
+
+
+def main(argv: list[str] | None = None) -> int:
+    shared = argparse.ArgumentParser(add_help=False)
+    shared.add_argument("--feed", choices=list(rp_ics.FEEDS_BY_ID), help="Limit to one feed id.")
+    shared.add_argument("--json", action="store_true", help="Emit JSON.")
+    shared.add_argument("--format", choices=("text", "json"), default="text")
+    add_style_flags(shared)
+
+    parser = argparse.ArgumentParser(
+        prog="reading-plan-ics",
+        description="Generate and verify yearly Story of Salvation reading-plan .ics feeds.",
+        parents=[shared],
+    )
+    examples_live_on_the_verbs(parser, "reading-plan-ics")
+    sub = parser.add_subparsers(dest="command")
+
+    p_check = sub.add_parser(
+        "check",
+        help="Verify RFC 5545 formatting, event size caps, and Google Calendar 1 MB bounds.",
+        parents=[shared],
+    )
+    p_check.add_argument("--first", type=int, default=rp_ics.DEFAULT_FIRST_YEAR, help="First civil year.")
+    p_check.add_argument("--last", type=int, default=rp_ics.DEFAULT_LAST_YEAR, help="Last civil year.")
+    with_examples(p_check, EXAMPLES["check"])
+
+    p_day = sub.add_parser(
+        "day",
+        help="Inspect the scheduled reading event(s) for one civil date.",
+        parents=[shared],
+    )
+    p_day.add_argument("--date", required=True, help="ISO civil date YYYY-MM-DD.")
+    with_examples(p_day, EXAMPLES["day"])
+
+    p_gen = sub.add_parser(
+        "generate",
+        help="Write RFC 5545 CRLF .ics files into an output directory.",
+        parents=[shared],
+    )
+    p_gen.add_argument("--first", type=int, default=rp_ics.DEFAULT_FIRST_YEAR, help="First civil year.")
+    p_gen.add_argument("--last", type=int, default=rp_ics.DEFAULT_LAST_YEAR, help="Last civil year.")
+    p_gen.add_argument("--out", default="build/reading-plan-ics", help="Untracked output directory.")
+    with_examples(p_gen, EXAMPLES["generate"])
+
+    return run_verb_cli(
+        parser=parser,
+        handlers={
+            "check": handle_check,
+            "day": handle_day,
+            "generate": handle_generate,
+        },
+        renderer=render_output,
+        prefix="reading-plan-ics",
+        argv=argv,
+        default_verb="check",
+        mapped_errors={
+            ValueError: ("input", 2),
+            rp_ics.ReadingPlanIcsError: ("input", 2),
+        },
+    )
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

@@ -85,6 +85,33 @@ def save(data, path):
     path.write_text("\n".join(lines) + "\n")
 
 
+# A registered proper genre path. Since publication.toml discovery replaced the
+# main.tex/proper-components.toml walk, only a leaf the document-schema
+# registry classifies is a publication, and its outputs are discovered from
+# its typed declaration.
+PUBLISHED_DOCUMENT = "liturgy/roman-rite/1962/propers/temporal/proper"
+
+
+def published(data, path, provider, document: str = PUBLISHED_DOCUMENT) -> Path:
+    """Move the fixture leaf to a registered genre path and declare it."""
+    import _document_schema as schema
+
+    leaf = provider / document
+    leaf.parent.mkdir(parents=True, exist_ok=True)
+    shutil.move(path.parent, leaf)
+    data = copy.deepcopy(data)
+    data["document"] = document
+    for mode, suffix in (("research", ""), ("synthesis", "-synthesis"), ("homily", "-homily")):
+        data["outputs"][mode] = document + suffix
+    data["outputs"]["web"] = document
+    for entry in leaf.glob("*.tex"):
+        entry.write_text(entry.read_text().replace("proper/", document + "/"))
+    save(data, leaf / components.MANIFEST)
+    (leaf / "publication.toml").write_text(
+        schema.dumps_manifest(schema.adapter_manifest(provider.parent.parent, leaf)))
+    return leaf
+
+
 class ProperV2Tests(unittest.TestCase):
     def setUp(self):
         (ROOT / ".scratch/components").mkdir(parents=True, exist_ok=True)
@@ -355,17 +382,25 @@ class ProperV2Tests(unittest.TestCase):
             checker.validate_provenance_input(source)
 
     def test_catalogue_carries_homily_as_third_issue(self):
-        with mock.patch.multiple(_corpus, ROOT=self.root, SRC=self.root / "src",
-                                 PUBLICATION_ROOT=self.root / "release/publications"):
-            issues = _corpus._issues_of(self.path.parent, "gpt", "proper", False)
+        import _document_schema as schema
+
+        leaf = published(self.data, self.path, self.provider)
+        [publication] = schema.discover(self.root)
+        self.assertEqual(publication["source_dir"], leaf.relative_to(self.root).as_posix())
+        issues = _corpus._issues_of(publication, False, self.root)
         self.assertEqual([issue.kind for issue in issues], ["full", "synthesis", "homily"])
         self.assertEqual(issues[-1].title.text, "homily")
 
     def test_publication_discovery_and_owner(self):
+        leaf = published(self.data, self.path, self.provider)
         public = load("public-alpha")
         with mock.patch.object(public, "ROOT", self.root):
-            self.assertEqual(public.discover_source_ids("gpt"), {"proper", "proper-synthesis", "proper-homily"})
-            self.assertEqual(public.publication_source_path("gpt", "proper-homily"), self.path)
+            self.assertEqual(public.discover_source_ids("gpt"),
+                             {PUBLISHED_DOCUMENT, PUBLISHED_DOCUMENT + "-synthesis",
+                              PUBLISHED_DOCUMENT + "-homily"})
+            # Each output is owned by its own entrypoint in the one canonical leaf.
+            self.assertEqual(public.publication_source_path("gpt", PUBLISHED_DOCUMENT + "-homily"),
+                             leaf / "homily.tex")
 
     def test_make_discovers_and_builds_homily_from_canonical_owner(self):
         shutil.copy2(ROOT / "Makefile", self.root / "Makefile")

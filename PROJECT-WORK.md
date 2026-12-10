@@ -5,7 +5,173 @@ This is Triptych's provider-neutral operational memory. Read it together with
 handoff, and before reporting completion. “Published,” “built,” “committed,”
 “pushed,” “review copy,” and “complete” are different states.
 
-Last reconciled: 2026-12-08.
+Last reconciled: 2026-12-09.
+
+## The Story of Salvation cold review, full remediation, and yearly embedded `.ics` calendars, 2026-12-09
+
+<!-- promised-deliverable: story-of-salvation-calendars-2026-12-09 -->
+
+**Complete and verified live.** On 2026-12-09 the
+maintainer requested (1) an independent full cold review of *The Story of
+Salvation* (appropriateness of readings, pace, structure, and UI quality),
+(2) an investigation into embedding the readings directly inside calendar
+entries so users can do their daily readings straight from their calendar app,
+and (3) yearly 12-month `.ics` calendars for reading the Bible in a year at
+each level — then approved full remediation of all cold-review findings ahead
+of publishing the calendars across 2026–2036 and authorized pushing fast-forward
+to `origin/main`.
+
+Delivered and verified live (`5e2ad59f13`, `dc9d81089b`, `7999c5b0ed`; GitHub
+Pages run `48455859775` succeeded across all jobs, and live
+`mystago.gy/scripture/calendars/index.html`, `scripture/index.html`,
+`scripture/track.html`, `library/scripture.html`, `reading-plans/`, and yearly
+`.ics` feeds match the local build byte for byte):
+- Independent blind-reader cold review and post-remediation second-pass review
+  recorded in [cold-review.md](workflows/reviews/story-of-salvation-2026-12-09/cold-review.md)
+  covering content, appropriateness, pace, structure, editorial register, web/print
+  UI, and all 88 generated `.ics` feeds (initial 9 blocking, 20 substantive, and
+  12 minor findings plus 4 substantive and 5 minor second-pass findings — all fixed).
+- Remediated canonical reading plan `src/sources/reading-plans/narrative-spine.yaml`
+  and tooling (`tools/reading-plan`, `tools/typeset-bible`, `scripts/_print_catalog.py`,
+  `docs/reading-and-commentary.md`, `library/scripture.md`): exact **48 / 120 / 365**
+  cumulative nesting (`Landmarks`, `The Story`, `The Full Account`), 43 books,
+  14,247 verses (39.8% of the 73-book Challoner Douay-Rheims canon), balanced
+  pace (219–1,897w, CV 0.39), strictly chronological Period 11, Solomon moved
+  into `The United Monarchy`, true exilic hinges and `Revelation 21:1–22:5`
+  across all three tracks, open whole-chapter/whole-psalm bounds (0 refusals
+  on Douay-Rheims, American Douay, Clementine Vulgate, and KJV `Landmarks`/`The Story`),
+  restored KJV `"— here Psalms ..."` recast headers, zero `TRAP:`/Ascension/repo
+  leaks, and fixed `carried_reference()` disjoint-range handling.
+- Remediated Story of Salvation browser reader and print styles
+  (`src/web/browser/scripture/*`, `src/web/browser/shared/browser-core.{js,css}`,
+  `release/public-alpha/assets/site.css`, `tools/tests/test_scripture_browser_fixes.py`):
+  fixed `edition_loci`/`refused` stripping, Back-button history loop, doubled
+  `"The The ..."` headings, fail-closed invalid deep links and refusal-state recovery,
+  `#reading-select` deadlock, real biblical paragraph breaks, collapsible mobile
+  chrome, CSS Grid period rail, `localStorage` translation/resume/completion state,
+  per-chapter Catena Omnia links, WCAG AA contrast, and `@media print`.
+- Embedded full-text Story of Salvation `.ics` engine (`scripts/_reading_plan_ics.py`,
+  `tools/reading-plan-ics`, `tmt.json`, `tools/tests/test_reading_plan_ics.py`,
+  `tests/tools/reading-plan-ics.test`) and site integration in `tools/public-alpha`
+  (`scripture/calendars/index.html` + 88 deterministic yearly `.ics` feeds for
+  2026–2036, year-paced across all 12 months with automatic chapter/verse-boundary
+  Part 1/Part 2 splitting under 7,600 chars, `< 1 MB` Google-Calendar-safe feeds
+  including Q1–Q4 quarters + full-year Apple/Outlook and lightweight links options,
+  fail-closed `scripture/track.html` fragment validation, `deployment-reading-plan-ics`
+  wired into `Makefile`, refreshed `release/browser-products.json` and
+  `release/public-alpha.json`, and `tools/public-alpha verify --deployment-target github-pages`
+  passing cleanly).
+
+## Claude Fourth Sunday of Advent major fixes, 2026-12-09
+
+<!-- promised-deliverable: claude-advent4-major-fixes-2026-12-09 -->
+
+**Published and verified live; open only for the two engine records, which are
+not archived (below).** On 2026-12-09 the maintainer asked for the major issues left
+standing by the Claude Fourth Sunday of Advent work to be fixed. "Major" is
+taken as the advisories that put an error of fact, quotation, attribution,
+doctrine or rights in front of a reader of the published editions; wording and
+record details are repaired only where the change is local.
+
+Done before seeding:
+- `a8661ded34`: `author-standing-v1.toml` rows for Alphonsus Liguori, Hippolytus
+  and Pius XI, so every published lane author resolves (the registry test had
+  failed on Claude 1962 leaves 61 and f01).
+- `3beaaa53cf`: the shared Claude formulary record for pc-s04 summarises
+  Preface II from the Latin ("awaited", not "bore"; no approved English), and
+  the Year B leaf's chronology record is repinned; handoff
+  `workflows/reviews/claude-pc-s04-second-revision-2026-12-09/HANDOFF.md`.
+- `d631329666`: the 1962 leaf moves to `orientation-v4`; handoff
+  `workflows/reviews/claude-1962-04-revision-2026-12-09/HANDOFF.md`.
+
+Two `proper-study` v21 revision runs, seeded at `d631329666`, ran side by side
+in one checkout, each worker closed to the other leaf:
+- **pc-s04 Year B**, run `de812c4c88951050`: ACCEPTED, 34 results. The six
+  major advisories (STU-018 Chrysostom's "last" homily, STU-017 and RES-019 the
+  approved English in the Preface and Prayer after Communion, RES-017 Bernard and
+  Rupert credited beyond their words, SYN-009 two dropped limits, STU-019
+  Bede's numbering, HOM-001 the feast five days away) and the lesser STU-020
+  and RES-018 are repaired. Web review 0 sent the study back once (WEB-001: the
+  close-of-letter reading of the Romans doxology belongs to Aquinas, not
+  Chrysostom). Account:
+  [CYCLES.md](workflows/reviews/claude-pc-s04-second-revision-2026-12-09/CYCLES.md).
+- **1962**, run `307e03ee211a6724`: ACCEPTED, 37 results. The
+  thirteen major advisories (WEB-003 the psalm verse, STU-012 three
+  attributions, STU-014 Schuster's words, WEB-004, SYN-002, SYN-004, HOM-001 the
+  Collect's missing clause, HOM-002, HOM-003, HOM-004, HOM-007 "Hail, Mary" in
+  the angel's mouth, HOM-008 who brings the proud down, RES-021) and the
+  lesser ones are repaired. Web review 0 sent the study back for repeated
+  quotations (WEB-005), and study review 1 for the pointers that replaced them
+  (STU-016). Account:
+  [CYCLES.md](workflows/reviews/claude-1962-04-revision-2026-12-09/CYCLES.md).
+
+Neither run's engine record is archived in its leaf: the driver recorded each
+worker's whole dispatch envelope as an intervention, the envelopes name host
+paths, and `tools/proper-study-run-archive` refuses absolute paths and never
+rewrites an intervention. The records stay in the driver's local run
+directories; the CYCLES accounts and each leaf's
+`evaluations/blocking-findings-v1.toml` carry the findings.
+
+Still standing after the runs (advisories; none gated a run):
+- 1962 STU-018 and SYN-007: the study and concise study say every phrase of
+  the Alleluia verse is found in Scripture; the research records only echoes,
+  and no Clementine verse reads *relaxa facinora*. A one-clause overclaim of
+  fact in each edition, raised after the last author stage; for the next
+  revision.
+- 1962 WEB-006: a straight apostrophe in a shared Catholic Encyclopedia
+  passage record prints as a closing quotation mark in the generated date
+  notes; the fix is in `scripts/` or in that shared record, both needing
+  cross-provider authority.
+- pc-s04 STU-021 to STU-023, SYN-010, WEB-004, and RES-019 and RES-020 in the
+  research records only; see the CYCLES account.
+
+Inherited tests: `c89ac12a45` corrected eighteen stale propers and chronology
+tests to the code and data their introducing commits intended. Six failures
+need a change to a shared record or script that moves other providers' pins or
+every leaf's "Last revised" stamp, and are left for that authority (proposed
+patches were prepared but not applied):
+- `test_workflow_chronology.BoundLeafTests` (3): `src/sources/chronology/composition.yaml`
+  relabels the Galatians date "the Caesarea hypothesis, A.D. 57 or 58" though
+  its own basis quotes the North-Galatian theory (from `2ba0a526bb`); restoring
+  "A.D. 57 or 58" moves every leaf whose closure includes that file.
+- `test_chronology.QuotedBasisTests` (1): `events.yaml`'s Lucan-account claim
+  quotes Maas through passage records with prose loci (from `6284b8727e`); the
+  fix adds the article-text source and rewords the basis, moving the Claude and
+  Gemini 1962 Advent I chronology records.
+- `test_chronology.RemediationTests` (2): `scripts/chronology_review_diff.py`
+  replays the pinned base loader against today's `src/sources/works`, which
+  holds a second deuterocanon-numbering artifact (from `88e92d6d08`), and
+  `profile-contract-rereview-manifest.tsv` is about 30 rows stale.
+
+Not in scope, needing another owner's authority: shared source records that
+GPT leaves also bind (Ambrose `luke-1-28-29`, Augustine's Ps 79 passage, the
+Clementine "Galiææ", the Chrysostom CCEL translator credit, the Gregory EPUB
+storage), the Gemini publication inventory, and other providers' leaves.
+`check-commentary-corpus` and `check-catena-accounting` fail on `main`'s
+Alphonsus Liguori records, which are not this work's.
+
+Reconciled and published: `0811851b61` merges `origin/main` at `de97d6347e`
+(one conflict, the duplicate Hippolytus row in `author-standing-v1.toml`, kept
+as main's Wave 6 row with this work's note). `40ef1df51d` refreshes the Claude
+publication inventory for the seven rows `main`'s `51f00a103b` left stale;
+`1e8f5db979` records the browser products and adopts the release bindings (63
+changes, 0 stale); `f8f7c46bbc` is the corpus index's fixed point. The four
+deploy gates passed locally (`check-deployment-sources`, `public-site`,
+`public-alpha verify --deployment-target github-pages`,
+`check-release-bindings`). `main` moved by fast-forward
+`de97d6347e..f8f7c46bbc`, and Pages run 48441647214 succeeded. Live on
+mystago.gy, the twelve study, concise-study and homily readers and print pages
+of both leaves and the two library catalog pages match the local build byte
+for byte, and `PUBLICATION-MANIFEST.json` is JSON-equal. Of the 186,709 lines
+of the site-wide `SHA256SUMS`, four differ: the manifest, whose `content`
+objects order `sha256` and `inputs` differently in the CI build, and three web
+figures of the Claude *Ark of the Covenant* article, which the CI renderer
+rounds one unit differently in a clip path. Neither is this work's.
+
+The source-family-migration ledger's catalog snapshot is not refreshed: its
+refresh refuses because GPT's `src/sources/inventories/publications-v1.toml`
+is stale on `main` for four GPT `source-bindings.toml` files (from
+`51f00a103b`), and that inventory is GPT's to refresh. It is not a deploy gate.
 
 ## Yearly 12-month liturgical iCalendar (.ics) feeds, 2026-12-08
 

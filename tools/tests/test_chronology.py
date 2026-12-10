@@ -1094,11 +1094,17 @@ bindings:
                          {"traditional-attribution"})
         # Ps.137 and Ps.140 were added on 2026-10-01 (KI-013) from their
         # inspected titles; Ps.140's heading is the Clementine's, as Ps.94's is.
-        attributed = (32, 33, 39, 70, 85, 94, 97, 107, 118, 137, 140, 144)
+        # Ps.22 and Ps.62 were added on 2026-11-05 (PC-S58-A) and Ps.24 on
+        # 2026-11-22 (Advent I, Year B), each from its inspected Douay title.
+        attributed = (22, 24, 32, 33, 39, 62, 70, 85, 94, 97, 107, 118, 137,
+                      140, 144)
+        # Ps.18.2-7 was added on 2026-12-06 (1962 Advent IV) from the Douay
+        # and Clementine titles, bounded to verses 2-7 as its note records.
         self.assertEqual(
             {str(span) for item in bindings for span in item.scope},
             {f"Ps.{chapter}" for chapter in attributed}
-            | {"Ps.2.8", "Ps.28.10-11", "Ps.71.1", "Ps.71.8", "Ps.71.11"},
+            | {"Ps.2.8", "Ps.28.10-11", "Ps.71.1", "Ps.71.8", "Ps.71.11"}
+            | {"Ps.18.2-7"},
         )
         # The source-authored F01 row is deliberately narrower than a whole
         # Psalm attribution. Pin its complete scope and author qualification;
@@ -6024,6 +6030,14 @@ class StoredDateAgreesWithItsLabelTests(unittest.TestCase):
             "The label is '96 or one of the succeeding years'. The end, 100, "
             "is where this corpus stops 'the succeeding years'; the note "
             "carries that and the label prints no second figure."),
+        # Declared 2026-12-09: the unit landed on 2026-11-30 without this
+        # entry, and this test had failed on it since.
+        "unit:critical.second-epistle-of-peter#0": (
+            "The label is the NABRE introduction's 'first or even second "
+            "quarter of the second century' in words and prints no figure. "
+            "101 and 150 are the first year of that century's first quarter "
+            "and the last of its second; quarter-century notation is not the "
+            "whole-century form CenturyNotationTests owns."),
     }
 
     @classmethod

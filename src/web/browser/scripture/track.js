@@ -15,7 +15,7 @@
  *   period        one period: its summary and its readings in sequence
  *   reading       one reading: its note, its text, and its neighbours
  *
- * They are views and not files. 357 readings times three tracks times every
+ * They are views and not files. 365 readings times three tracks times every
  * translation is a number that grows every time the plan changes; the shared
  * machinery's header says why that was refused, and this page does not
  * reintroduce it. Every view is instead addressable through the hash, so a
@@ -55,9 +55,12 @@
     view: 'orient',
     readingKey: null,
     periodKey: null,
-    // A one-off explanation owed to the reader when the track they asked for
-    // could not hold the reading they named. Consumed by the next render.
-    notice: null
+    // A one-off explanation owed to the reader when a track substitution or
+    // narrowing occurred. Consumed by the next render.
+    notice: null,
+    noticeActions: null,
+    // A fail-closed refusal for an invalid or out-of-tier deep link.
+    refusal: null
   };
 
   const trackSelect = document.getElementById('track-select');
@@ -67,6 +70,12 @@
   const nextButton = document.getElementById('next-button');
   const content = document.getElementById('reading');
   const controls = document.getElementById('controls');
+  const trackChrome = document.getElementById('track-chrome');
+  const mobileBar = document.getElementById('mobile-bar');
+  const mobilePrev = document.getElementById('mobile-prev');
+  const mobileNext = document.getElementById('mobile-next');
+  const mobilePosition = document.getElementById('mobile-position');
+  const mobileOptionsToggle = document.getElementById('mobile-options-toggle');
   const rail = document.getElementById('rail');
   const railList = document.getElementById('rail-list');
   const trackName = document.getElementById('track-name');
@@ -74,6 +83,10 @@
   const planLink = document.getElementById('plan-link') ||
     document.querySelector('.breadcrumb a:last-of-type');
   let printReady = false;
+  let lastRenderedTarget = null;
+  let paragraphsIndexPromise = null;
+  const paragraphCache = new Map();
+
   const printing = T.bindPrint({
     root: content,
     host: document.querySelector('.page-header'),
@@ -82,6 +95,59 @@
     identity: () => document.title + (state.view === 'reading' && currentBible()
       ? ' — ' + currentBible().label : '')
   });
+
+  function isNarrowViewport() {
+    return typeof window.matchMedia === 'function' &&
+      window.matchMedia('(max-width: 47.5rem)').matches;
+  }
+
+  function reducedMotion() {
+    return typeof window.matchMedia === 'function' &&
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  }
+
+  /* ------------------------------------------------------------------------
+   * Paragraph breaks — loaded lazily from structure/paragraphs/, never fatal
+   * --------------------------------------------------------------------- */
+
+  function loadParagraphsIndex() {
+    if (!paragraphsIndexPromise) {
+      paragraphsIndexPromise = T.loadJSON('structure/paragraphs/index.json').then(
+        (file) => (file && typeof file === 'object' ? file : null),
+        () => null
+      );
+    }
+    return paragraphsIndexPromise;
+  }
+
+  function loadChapterParagraphs(index, bibleId, book, chapter) {
+    const path = P.paragraphFilePath(index, bibleId, book, chapter);
+    if (!path) return Promise.resolve(null);
+    if (paragraphCache.has(path)) return paragraphCache.get(path);
+    const pending = T.loadJSON(path).then(
+      (file) => (file && file.breaks && typeof file.breaks === 'object' ? file.breaks : null),
+      (error) => {
+        if (error instanceof T.NotFound) return null;
+        if (paragraphCache.get(path) === pending) paragraphCache.delete(path);
+        return null;
+      }
+    );
+    paragraphCache.set(path, pending);
+    return pending;
+  }
+
+  async function fetchParagraphsFor(bible, chapters) {
+    const index = await loadParagraphsIndex();
+    const map = new Map();
+    if (!index || !chapters || !chapters.length) return map;
+    const loaded = await Promise.all(
+      chapters.map((needed) => loadChapterParagraphs(index, bible.id, needed.book, needed.chapter))
+    );
+    chapters.forEach((needed, i) => {
+      if (loaded[i]) map.set(needed.book + '|' + needed.chapter, loaded[i]);
+    });
+    return map;
+  }
 
   /* ------------------------------------------------------------------------
    * Where we are
@@ -109,6 +175,16 @@
 
   function currentBible() {
     return state.bibles.find((bible) => bible.id === state.bibleId) || null;
+  }
+
+  function nearestEarlierIn(view, order) {
+    const wanted = Number(order);
+    if (!Number.isFinite(wanted)) return null;
+    let nearest = null;
+    for (const entry of view.readings) {
+      if (entry.order <= wanted) nearest = entry;
+    }
+    return nearest;
   }
 
   /* ------------------------------------------------------------------------
@@ -153,8 +229,29 @@
   }
 
   /* ------------------------------------------------------------------------
-   * Controls
+   * Controls & mobile bar
    * --------------------------------------------------------------------- */
+
+  function setSelectUnavailable(select, text) {
+    T.clear(select);
+    const opt = T.el('option', null, text);
+    opt.value = '';
+    select.appendChild(opt);
+    select.disabled = true;
+  }
+
+  function failBoot(message) {
+    trackName.textContent = 'Reading plan unavailable';
+    trackLede.textContent = 'The reading plan could not be loaded.';
+    setSelectUnavailable(trackSelect, 'Unavailable');
+    setSelectUnavailable(readingSelect, 'Unavailable');
+    setSelectUnavailable(bibleSelect, 'Unavailable');
+    prevButton.disabled = true;
+    nextButton.disabled = true;
+    if (rail) rail.hidden = true;
+    if (mobileBar) mobileBar.hidden = true;
+    T.fail(message);
+  }
 
   function fillTrackSelect() {
     // The name alone. The reading count is a fact about the track a reader
@@ -169,25 +266,69 @@
 
   function fillReadingSelect() {
     // The plan's own order, grouped by period. Never sorted by title: the plan
-    // is a sequence, and its sequence is the point of it.
+    // is a sequence, and its sequence is the point of it. Each option carries
+    // its biblical reference directly so mobile and keyboard readers see it.
     T.fillSelect(readingSelect, currentTrack().readings.map((entry) => ({
       value: entry.key,
-      label: entry.index + '. ' + entry.title,
+      label: entry.index + '. ' + entry.title +
+        (entry.reference ? ' — ' + entry.reference : ''),
       group: entry.period.label,
       title: entry.reference
     })));
-    if (state.readingKey) readingSelect.value = state.readingKey;
+    const placeholder = T.el('option', null, '— Orientation / choose a reading —');
+    placeholder.value = '';
+    readingSelect.insertBefore(placeholder, readingSelect.firstChild);
+    readingSelect.value = state.view === 'reading' && state.readingKey
+      ? state.readingKey
+      : '';
+  }
+
+  function syncMobileChrome() {
+    if (!mobileBar) return;
+    if (trackChrome && mobileOptionsToggle) {
+      mobileOptionsToggle.setAttribute('aria-expanded', String(Boolean(trackChrome.open)));
+    }
+    const view = state.plan && state.tier ? currentTrack() : null;
+    if (!view || state.view === 'refusal') {
+      mobileBar.hidden = true;
+      return;
+    }
+    if (state.view === 'reading') {
+      const entry = currentEntry();
+      mobileBar.hidden = false;
+      mobilePosition.textContent = entry
+        ? 'Reading ' + entry.index + ' / ' + view.count
+        : view.label;
+      mobilePrev.disabled = prevButton.disabled;
+      mobileNext.disabled = nextButton.disabled;
+      mobilePrev.setAttribute('aria-label', prevButton.getAttribute('aria-label') || 'Previous reading');
+      mobileNext.setAttribute('aria-label', nextButton.getAttribute('aria-label') || 'Next reading');
+    } else if (state.view === 'period') {
+      const period = currentPeriod();
+      mobileBar.hidden = false;
+      mobilePosition.textContent = period
+        ? 'Period ' + period.index + ' / ' + period.total
+        : view.label;
+      mobilePrev.disabled = prevButton.disabled;
+      mobileNext.disabled = nextButton.disabled;
+      mobilePrev.setAttribute('aria-label', prevButton.getAttribute('aria-label') || 'Previous period');
+      mobileNext.setAttribute('aria-label', nextButton.getAttribute('aria-label') || 'Next period');
+    } else {
+      mobileBar.hidden = true;
+    }
   }
 
   function syncControls() {
     const view = currentTrack();
     if (state.tier) trackSelect.value = state.tier;
-    if (state.readingKey) readingSelect.value = state.readingKey;
+    readingSelect.value = state.view === 'reading' && state.readingKey
+      ? state.readingKey
+      : '';
     if (state.bibleId) bibleSelect.value = state.bibleId;
 
     // The step buttons step through whatever the reader is looking at: readings
-    // inside a reading, periods inside a period. On the orientation there is no
-    // sequence to step through, and saying so beats a button that does nothing.
+    // inside a reading, periods inside a period. On the orientation or refusal
+    // there is no sequence to step through, and saying so beats a button that does nothing.
     let at = -1;
     let total = 0;
     let unit = '';
@@ -207,6 +348,7 @@
     nextButton.disabled = at < 0 || at >= total - 1;
     prevButton.setAttribute('aria-label', unit ? 'Previous ' + unit : 'Previous');
     nextButton.setAttribute('aria-label', unit ? 'Next ' + unit : 'Next');
+    syncMobileChrome();
   }
 
   /* ------------------------------------------------------------------------
@@ -221,20 +363,30 @@
       const item = T.el('li', 'rail-item');
       const anchor = link('', { view: 'period', period: period.key }, 'rail-link');
 
-      const number = T.el('span', 'rail-num', String(period.index));
-      number.setAttribute('aria-hidden', 'true');
-      anchor.appendChild(number);
+      // Keep the period number in the accessible name (WCAG 2.5.3 Label in Name).
+      anchor.appendChild(T.el('span', 'rail-num', String(period.index)));
+      anchor.appendChild(T.el('span', 'visually-hidden', '. '));
       anchor.appendChild(T.el('span', 'rail-label', period.label));
+
+      const done = P.periodReadCount(period);
       anchor.appendChild(T.el('span', 'visually-hidden',
-        ', ' + P.plural(period.readings.length, 'reading')));
+        ', ' + P.plural(period.readings.length, 'reading') +
+        (done > 0 ? ', ' + done + ' read' : '')));
       anchor.setAttribute('title',
-        period.label + ' — ' + P.plural(period.readings.length, 'reading'));
+        period.index + '. ' + period.label + ' — ' +
+        P.plural(period.readings.length, 'reading') +
+        (done > 0 ? ' (' + done + ' read)' : ''));
 
       if (here && here.key === period.key) {
         item.classList.add('is-here');
         anchor.setAttribute('aria-current', 'true');
       } else if (here && period.index < here.index) {
         item.classList.add('is-earlier');
+      }
+      if (done > 0 && done >= period.readings.length) {
+        item.classList.add('is-complete');
+      } else if (done > 0) {
+        item.classList.add('is-partial');
       }
 
       item.appendChild(anchor);
@@ -250,9 +402,11 @@
   function crumbs(view, here) {
     const nav = T.el('nav', 'crumbs');
     nav.setAttribute('aria-label', 'Breadcrumb');
-    nav.appendChild(link(view.label + ' track', { view: 'orient' }, 'crumb'));
+    nav.appendChild(link(P.trackPhrase(view, { capitalize: true }), { view: 'orient' }, 'crumb'));
     if (here) {
-      nav.appendChild(T.el('span', 'crumb-sep', '›'));
+      const sep = T.el('span', 'crumb-sep', '›');
+      sep.setAttribute('aria-hidden', 'true');
+      nav.appendChild(sep);
       nav.appendChild(link(here.label, { view: 'period', period: here.key }, 'crumb'));
     }
     return nav;
@@ -268,21 +422,55 @@
     return node;
   }
 
+  function renderNotice(container) {
+    if (!state.notice) return;
+    container.appendChild(T.el('p', 'diverted', state.notice));
+    if (state.noticeActions && state.noticeActions.length) {
+      const actions = T.el('p', 'diverted-actions');
+      state.noticeActions.forEach((act, index) => {
+        if (index > 0) actions.appendChild(document.createTextNode(' · '));
+        actions.appendChild(link(act.label, act.over));
+      });
+      container.appendChild(actions);
+    }
+    state.notice = null;
+    state.noticeActions = null;
+  }
+
+  function renderRefusal(view, refusal) {
+    content.appendChild(crumbs(view, null));
+    const block = T.el('section', 'refusal-block');
+    block.appendChild(heading('h2', refusal.heading || 'Cited passage not available', 'entry-title'));
+    block.appendChild(T.notice(refusal.message));
+    if (refusal.actions && refusal.actions.length) {
+      const list = T.el('ul', 'refusal-actions');
+      for (const act of refusal.actions) {
+        const li = T.el('li');
+        li.appendChild(link(act.label, act.over, 'refusal-link'));
+        list.appendChild(li);
+      }
+      block.appendChild(list);
+    }
+    content.appendChild(block);
+
+    document.title = (refusal.heading || 'Not found') + ' — ' +
+      P.trackPhrase(view, { capitalize: true }) + ' · Triptych';
+    T.statusLine(refusal.message);
+  }
+
   /* ------------------------------------------------------------------------
    * The orientation
-   *
-   * A track opens with what it is, how long it takes, and what it deliberately
-   * leaves out — in that order, and before any scripture. The omissions prose
-   * is here in full and not behind a disclosure: an abridgement that hides its
-   * own account of itself is the thing this plan refuses to be.
    * --------------------------------------------------------------------- */
 
   function figuresLine(view) {
-    return [
+    const parts = [
       P.plural(view.count, 'reading'),
       P.plural(view.chapters, 'chapter'),
       P.plural(view.books, 'book')
-    ].join(' · ');
+    ];
+    const done = P.readCount(view);
+    if (done > 0) parts.push(done + ' of ' + view.count + ' marked read');
+    return parts.join(' · ');
   }
 
   function nestingLine(view) {
@@ -295,7 +483,7 @@
         'what follows is its own account of what it does not read at any depth.';
     }
     const said = wider.map((held) => {
-      return 'the ' + held.label.toLowerCase() + ' track reads ' + held.count +
+      return P.trackPhrase(held) + ' reads ' + held.count +
         ', ' + (held.count - view.count) + ' more than this one';
     });
     return 'This track holds ' + view.count + ' of the plan\'s ' +
@@ -307,7 +495,7 @@
   function pacingTable(view) {
     const table = T.el('table', 'pacing');
     const caption = T.el('caption', 'visually-hidden',
-      'How long the ' + view.label + ' track takes at three paces');
+      'How long ' + P.trackPhrase(view) + ' takes at three paces');
     table.appendChild(caption);
 
     const head = T.el('thead');
@@ -345,12 +533,15 @@
       );
       item.appendChild(head);
 
-      item.appendChild(T.el('p', 'contents-meta', [
+      const metaBits = [
         'Period ' + period.index + ' of ' + period.total,
         P.plural(period.readings.length, 'reading') +
           ' (' + period.first + '–' + period.last + ' of ' + view.count + ')',
         P.plural(period.chapters, 'chapter')
-      ].join(' · ')));
+      ];
+      const done = P.periodReadCount(period);
+      if (done > 0) metaBits.push(done + ' of ' + period.readings.length + ' read');
+      item.appendChild(T.el('p', 'contents-meta', metaBits.join(' · ')));
 
       if (period.summary) {
         item.appendChild(
@@ -363,6 +554,7 @@
   }
 
   function renderOrientation(view) {
+    renderNotice(content);
     content.appendChild(heading('h2', 'Before you begin'));
 
     const what = section('What this track is');
@@ -372,19 +564,28 @@
 
     const first = view.readings.length ? view.readings[0] : null;
     if (first) {
-      const start = T.el('p', 'begin');
+      const start = T.el('div', 'begin');
       start.appendChild(link(
         'Begin at reading 1 — ' + first.title,
         { view: 'reading', reading: first.key },
         'begin-link'
       ));
-      const held = currentEntry();
-      if (held && held.index > 1) {
+
+      // Resume from in-session position or browser-local saved place.
+      let resumeEntry = currentEntry();
+      if (!resumeEntry || resumeEntry.index <= 1) {
+        const saved = P.lastPlace();
+        if (saved && saved.tier === view.tier) {
+          const match = P.entryAt(view, saved.readingKey);
+          if (match && match.index > 1) resumeEntry = match;
+        }
+      }
+      if (resumeEntry && resumeEntry.index > 1) {
         const again = T.el('p', 'begin-again');
-        again.appendChild(document.createTextNode('Or return to reading '));
+        again.appendChild(document.createTextNode('Or continue at reading '));
         again.appendChild(link(
-          held.index + ' — ' + held.title,
-          { view: 'reading', reading: held.key }
+          resumeEntry.index + ' — ' + resumeEntry.title,
+          { view: 'reading', reading: resumeEntry.key }
         ));
         again.appendChild(document.createTextNode('.'));
         start.appendChild(again);
@@ -398,17 +599,6 @@
     pace.appendChild(pacingTable(view));
     content.appendChild(pace);
 
-    const cost = section('What it leaves out');
-    cost.appendChild(T.el('p', 'orient-lead', nestingLine(view)));
-    if (state.plan.omissions) cost.appendChild(P.prose(state.plan.omissions));
-    content.appendChild(cost);
-
-    if (state.plan.precedents) {
-      const from = section('Where the selection comes from');
-      from.appendChild(P.prose(state.plan.precedents));
-      content.appendChild(from);
-    }
-
     const periods = section('The twelve periods');
     periods.appendChild(T.el('p', 'orient-lead',
       'The periods are the spine of the story. Each holds its own readings in ' +
@@ -416,9 +606,42 @@
     periods.appendChild(contentsList(view));
     content.appendChild(periods);
 
-    document.title = view.label + ' track — The Story of Salvation — Triptych';
+    const editions = section('Print & calendar editions');
+    const edLinks = T.el('p', 'orient-lead');
+    edLinks.appendChild(document.createTextNode('Read this track as a static print volume: '));
+    const drLink = T.el('a', null, 'Douay-Rheims');
+    drLink.href = P.printVolumeHref(view.tier, 'douay-rheims');
+    drLink.setAttribute('aria-label', view.label + ' track — Douay-Rheims HTML volume');
+    edLinks.appendChild(drLink);
+    edLinks.appendChild(document.createTextNode(' · '));
+    const kjvLink = T.el('a', null, 'King James');
+    kjvLink.href = P.printVolumeHref(view.tier, 'king-james-version');
+    kjvLink.setAttribute('aria-label', view.label + ' track — King James HTML volume');
+    edLinks.appendChild(kjvLink);
+    edLinks.appendChild(document.createTextNode(' · '));
+    const calLink = T.el('a', null, 'Subscribe in Calendar (.ics)');
+    calLink.href = 'calendars/index.html';
+    edLinks.appendChild(calLink);
+    editions.appendChild(edLinks);
+    content.appendChild(editions);
+
+    const cost = section('What it leaves out');
+    cost.appendChild(T.el('p', 'orient-lead', nestingLine(view)));
+    if (state.plan.omissions) {
+      const fold = T.el('details', 'omissions-fold');
+      fold.appendChild(T.el('summary', 'fold-summary',
+        'Read the full account of what this plan omits'));
+      const foldBody = T.el('div', 'fold-body');
+      foldBody.appendChild(P.prose(state.plan.omissions));
+      fold.appendChild(foldBody);
+      cost.appendChild(fold);
+    }
+    content.appendChild(cost);
+
+    document.title = P.trackPhrase(view, { capitalize: true }) +
+      ' — The Story of Salvation · Triptych';
     T.statusLine(
-      'The ' + view.label + ' track: ' + figuresLine(view) + ', in ' +
+      P.trackPhrase(view, { capitalize: true }) + ': ' + figuresLine(view) + ', in ' +
       view.periods.length + ' periods.'
     );
   }
@@ -429,20 +652,25 @@
 
   function tierBadge(view, entry) {
     if (P.tierRank(entry.tier) >= P.tierRank(view.tier)) return null;
-    const badge = T.el('span', 'tier-badge', P.tierLabel(state.plan, entry.tier));
+    const label = P.tierLabel(state.plan, entry.tier);
+    const badge = T.el('span', 'tier-badge', label);
     badge.setAttribute('title',
-      'First appears at the ' + P.tierLabel(state.plan, entry.tier) + ' track');
+      'First appears in ' + P.trackPhrase(label));
     return badge;
   }
 
   function entryItem(view, entry) {
     const item = T.el('li', 'entry-item');
+    item.value = entry.index;
 
     const head = T.el('p', 'entry-item-head');
     head.appendChild(link(entry.title, { view: 'reading', reading: entry.key },
       'entry-item-link'));
     const badge = tierBadge(view, entry);
     if (badge) head.appendChild(badge);
+    if (P.isRead(entry.key)) {
+      head.appendChild(T.el('span', 'read-badge', 'Read'));
+    }
     item.appendChild(head);
 
     item.appendChild(T.el('p', 'entry-item-ref', entry.reference));
@@ -481,15 +709,19 @@
 
   function renderPeriod(view, period) {
     content.appendChild(crumbs(view, null));
+    renderNotice(content);
     content.appendChild(heading('h2', period.label, 'entry-title'));
 
-    content.appendChild(T.el('p', 'entry-meta', [
+    const metaBits = [
       'Period ' + period.index + ' of ' + period.total,
       P.plural(period.readings.length, 'reading') +
         ' — ' + period.first + '–' + period.last + ' of ' + view.count +
-        ' in the ' + view.label + ' track',
+        ' in ' + P.trackPhrase(view),
       P.plural(period.chapters, 'chapter')
-    ].join(' · ')));
+    ];
+    const done = P.periodReadCount(period);
+    if (done > 0) metaBits.push(done + ' of ' + period.readings.length + ' read');
+    content.appendChild(T.el('p', 'entry-meta', metaBits.join(' · ')));
 
     if (period.summary) content.appendChild(P.prose(period.summary, 'period-summary'));
 
@@ -501,25 +733,26 @@
     }
 
     const list = T.el('ol', 'entry-list');
+    list.start = period.first;
     for (const entry of period.readings) list.appendChild(entryItem(view, entry));
     content.appendChild(list);
 
     content.appendChild(periodSteps(view, period));
 
-    document.title = period.label + ' — ' + view.label + ' track — Triptych';
+    document.title = period.label + ' — ' + P.trackPhrase(view, { capitalize: true }) + ' · Triptych';
     T.statusLine(
       period.label + ', period ' + period.index + ' of ' + period.total +
-      ', ' + P.plural(period.readings.length, 'reading') + ' in the ' +
-      view.label + ' track.'
+      ', ' + P.plural(period.readings.length, 'reading') + ' in ' +
+      P.trackPhrase(view) + '.'
     );
   }
 
   /* ------------------------------------------------------------------------
    * A reading
    *
-   * Position, then the teaching, then the text, then the thread. The note is
-   * not a footnote: 106 of the plan's readings carry one, and it is the only
-   * place the plan says why a passage is here and what to watch for.
+   * Position, then the teaching, then the text, then patristic commentary links
+   * and the thread. The note is not a footnote: it is the only place the plan
+   * says why a passage is here and what to watch for.
    * --------------------------------------------------------------------- */
 
   function progressBar(view, entry) {
@@ -529,6 +762,90 @@
     fill.style.width = (entry.index / view.count * 100).toFixed(2) + '%';
     bar.appendChild(fill);
     return bar;
+  }
+
+  function formatScriptureBibleMeta(bible) {
+    return T.bibleMeta(bible).map((item) =>
+      item
+        .replace(/\bhebrew\b/g, 'Hebrew')
+        .replace(/\bvulgate\b/g, 'Vulgate')
+    );
+  }
+
+  function readingActions(view, entry) {
+    const row = T.el('div', 'reading-actions');
+
+    const readBtn = T.el('button', 'page-action reading-action-read');
+    readBtn.type = 'button';
+    function syncReadButton(done) {
+      readBtn.setAttribute('aria-pressed', String(done));
+      readBtn.textContent = done ? 'Marked read ✓' : 'Mark as read';
+    }
+    syncReadButton(P.isRead(entry.key));
+    readBtn.addEventListener('click', () => {
+      const done = P.toggleRead(entry.key);
+      syncReadButton(done);
+      renderRail(view);
+      T.statusLine(
+        done
+          ? 'Marked reading ' + entry.index + ' (' + entry.title + ') as read.'
+          : 'Cleared read mark on reading ' + entry.index + ' (' + entry.title + ').'
+      );
+    });
+    row.appendChild(readBtn);
+
+    const copyBtn = T.el('button', 'page-action page-action--copy', 'Copy reading link');
+    copyBtn.type = 'button';
+    const copyStatus = T.el('span', 'reading-action-status');
+    copyStatus.setAttribute('role', 'status');
+    copyBtn.addEventListener('click', async () => {
+      const targetUrl = window.location.origin + window.location.pathname +
+        window.location.search + href({ view: 'reading', reading: entry.key });
+      try {
+        if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+          await navigator.clipboard.writeText(targetUrl);
+          copyStatus.textContent = 'Link copied';
+        } else {
+          copyStatus.textContent = targetUrl;
+        }
+      } catch (_error) {
+        copyStatus.textContent = targetUrl;
+      }
+    });
+    row.appendChild(copyBtn);
+    row.appendChild(copyStatus);
+
+    return row;
+  }
+
+  function catenaLinksSection(entry, bible) {
+    const citation = P.readingCitation(entry.reading);
+    const canonical = T.lociFor(citation, state.plan.numbering || 'vulgate');
+    if (!canonical.loci || !canonical.loci.length) return null;
+
+    const seen = new Set();
+    const chapters = [];
+    for (const locus of canonical.loci) {
+      if (P.CANON_TOKENS.indexOf(locus.book) < 0) continue;
+      const key = locus.book + '|' + locus.chapter;
+      if (seen.has(key)) continue;
+      seen.add(key);
+      chapters.push({ token: locus.book, chapter: locus.chapter });
+    }
+    if (!chapters.length) return null;
+
+    const box = T.el('section', 'catena-links');
+    box.setAttribute('aria-label', 'Patristic commentary in Catena Omnia');
+    const line = T.el('p', 'catena-links-body');
+    line.appendChild(T.el('span', 'catena-links-label', 'Patristic commentary in Catena Omnia: '));
+    chapters.forEach((item, index) => {
+      if (index > 0) line.appendChild(document.createTextNode(' · '));
+      const anchor = T.el('a', 'catena-link', (entry.book || item.token) + ' ' + item.chapter);
+      anchor.href = P.catenaChapterHref(item.token, item.chapter, bible ? bible.id : null);
+      line.appendChild(anchor);
+    });
+    box.appendChild(line);
+    return box;
   }
 
   function neighbourSide(label, neighbour, entry) {
@@ -561,11 +878,7 @@
 
   function renderReading(view, entry, bible, held) {
     content.appendChild(crumbs(view, entry.period));
-
-    if (state.notice) {
-      content.appendChild(T.el('p', 'diverted', state.notice));
-      state.notice = null;
-    }
+    renderNotice(content);
 
     content.appendChild(heading('h2', entry.title, 'entry-title'));
     content.appendChild(T.el('p', 'entry-ref', entry.reference));
@@ -573,10 +886,11 @@
     content.appendChild(T.el('p', 'entry-meta', [
       'Reading ' + entry.indexInPeriod + ' of ' + entry.period.readings.length +
         ' in ' + entry.period.label,
-      entry.index + ' of ' + view.count + ' in the ' + view.label + ' track'
-    ].concat(T.bibleMeta(bible)).join(' · ')));
+      entry.index + ' of ' + view.count + ' in ' + P.trackPhrase(view)
+    ].concat(formatScriptureBibleMeta(bible)).join(' · ')));
 
     content.appendChild(progressBar(view, entry));
+    content.appendChild(readingActions(view, entry));
 
     if (entry.note) {
       const note = T.el('div', 'reading-note');
@@ -592,9 +906,33 @@
       bible,
       held.fragments,
       state.plan.numbering || null,
-      { book: entry.book, showRef: false }
+      {
+        book: entry.book,
+        ownerToken: entry.reading.token || null,
+        showRef: false,
+        paragraphs: held.paragraphs
+      }
     ));
+
+    let hasTransient = false;
+    for (const frag of held.fragments.values()) {
+      if (frag && frag.transient) { hasTransient = true; break; }
+    }
+    if (hasTransient) {
+      const retryWrap = T.el('p', 'retry-wrap');
+      const retryBtn = T.el('button', 'page-action', 'Retry loading chapter');
+      retryBtn.type = 'button';
+      retryBtn.addEventListener('click', () => {
+        render({ moveFocus: false, preserveScroll: true });
+      });
+      retryWrap.appendChild(retryBtn);
+      passage.appendChild(retryWrap);
+    }
+
     content.appendChild(passage);
+
+    const catena = catenaLinksSection(entry, bible);
+    if (catena) content.appendChild(catena);
 
     content.appendChild(continuity(view, entry));
 
@@ -605,13 +943,23 @@
       { view: 'period', period: entry.period.key }));
     content.appendChild(foot);
 
+    P.saveLastPlace({
+      tier: view.tier,
+      readingKey: entry.key,
+      index: entry.index,
+      total: view.count,
+      title: entry.title,
+      reference: entry.reference,
+      periodLabel: entry.period.label
+    });
+
     document.title = entry.title + ' — ' + entry.period.label + ' — ' +
-      view.label + ' track — Triptych';
+      P.trackPhrase(view, { capitalize: true }) + ' · Triptych';
     T.statusLine(
       entry.title + ', ' + entry.reference + ', ' + bible.label + '. Reading ' +
       entry.indexInPeriod + ' of ' + entry.period.readings.length + ' in ' +
       entry.period.label + ', ' + entry.index + ' of ' + view.count +
-      ' in the ' + view.label + ' track.'
+      ' in ' + P.trackPhrase(view) + '.'
     );
   }
 
@@ -620,19 +968,41 @@
    * --------------------------------------------------------------------- */
 
   function updateChrome(view) {
-    trackName.textContent = 'The ' + view.label + ' track';
+    trackName.textContent = P.trackPhrase(view, { capitalize: true });
     trackLede.textContent = view.description
       ? P.firstSentence(view.description)
       : P.plural(view.count, 'reading') + ' in ' + view.periods.length + ' periods.';
     if (planLink) planLink.href = './' + window.location.search;
   }
 
-  /** A view that names something the track does not hold falls back, quietly. */
+  /** A view that names something the track does not hold falls back, quietly
+   *  unless an explicit refusal is standing. */
   function normalise() {
+    if (state.view === 'refusal' && state.refusal) return;
+    if (state.view === 'refusal') state.view = 'orient';
     const view = currentTrack();
     if (state.view === 'reading' && !currentEntry()) state.view = 'orient';
     if (state.view === 'period' && !P.periodAt(view, state.periodKey)) {
       state.view = 'orient';
+    }
+  }
+
+  function maybeScrollToReading(targetKey, options) {
+    const previous = lastRenderedTarget;
+    lastRenderedTarget = targetKey;
+    if (!previous || previous === targetKey) return;
+    if (options && options.preserveScroll) return;
+    const anchor = isNarrowViewport() && mobileBar && !mobileBar.hidden
+      ? mobileBar
+      : content;
+    if (!anchor || typeof anchor.getBoundingClientRect !== 'function' ||
+        typeof window.scrollTo !== 'function') {
+      return;
+    }
+    const rect = anchor.getBoundingClientRect();
+    if (rect.top < 0 || rect.top > window.innerHeight * 0.4) {
+      const top = Math.max(0, window.scrollY + rect.top - 12);
+      window.scrollTo({ top: top, behavior: reducedMotion() ? 'auto' : 'smooth' });
     }
   }
 
@@ -646,15 +1016,26 @@
     updateChrome(view);
     renderRail(view);
 
-    if (state.view === 'reading' && bible) {
+    const targetKey = state.view + '|' + state.tier + '|' +
+      (state.view === 'reading' ? state.readingKey : (state.periodKey || ''));
+
+    if (state.view === 'refusal' && state.refusal) {
+      T.clear(content);
+      renderRefusal(view, state.refusal);
+    } else if (state.view === 'reading' && bible) {
       const entry = currentEntry();
+      const citation = P.readingCitation(entry.reading);
       content.setAttribute('aria-busy', 'true');
-      const held = await T.fetchFragments(bible, [P.readingCitation(entry.reading)]);
+      const [held, paragraphs] = await Promise.all([
+        T.fetchFragments(bible, [citation]),
+        fetchParagraphsFor(bible, T.chaptersNeeded([citation], T.lociKey(bible), bible.id))
+      ]);
 
       // A later selection may have overtaken this one while fragments were in
       // flight; the newest render wins.
       if (!T.isCurrentRender(token)) return;
 
+      held.paragraphs = paragraphs;
       T.clear(content);
       renderReading(view, entry, bible, held);
     } else if (state.view === 'period') {
@@ -666,7 +1047,9 @@
     }
 
     content.setAttribute('aria-busy', 'false');
-    printReady = !content.querySelector('.notice, .error, .placeholder');
+    printReady = state.view !== 'refusal' &&
+      !content.querySelector('.notice, .error, .placeholder');
+    maybeScrollToReading(targetKey, options);
     if (options && options.moveFocus) content.focus();
   }
 
@@ -677,13 +1060,26 @@
   function commit(options) {
     normalise();
     syncControls();
-    T.writeHash(hashPairs());
+    if (options && options.skipHash) {
+      // Fail-closed refusal views keep the cited URL hash intact.
+    } else if (options && options.replace) {
+      T.replaceHash(hashPairs());
+    } else {
+      T.writeHash(hashPairs());
+    }
     render(options);
+  }
+
+  function showOrientation(options) {
+    state.refusal = null;
+    state.view = 'orient';
+    commit(options);
   }
 
   function showReading(key, options) {
     const entry = P.entryAt(currentTrack(), key);
     if (!entry) return;
+    state.refusal = null;
     state.view = 'reading';
     state.readingKey = entry.key;
     state.periodKey = entry.period.key;
@@ -691,12 +1087,14 @@
   }
 
   function showPeriod(key, options) {
+    state.refusal = null;
     state.view = 'period';
     state.periodKey = String(key);
     commit(options);
   }
 
   function step(delta, options) {
+    if (!state.plan) return;
     const view = currentTrack();
     if (state.view === 'reading') {
       const entry = currentEntry();
@@ -714,60 +1112,169 @@
   }
 
   /**
+   * Build a fail-closed refusal when a hash names a reading, period, or
+   * translation this plan or track does not carry.
+   */
+  function refuseInvalidReading(view, wantedReading, options) {
+    const found = P.findReadingAcrossTiers(state.plan, wantedReading);
+    const first = view.readings.length ? view.readings[0] : null;
+    const actions = [];
+
+    if (found) {
+      actions.push({
+        label: 'Open reading ' + found.entry.order + ' (“' + found.entry.title + '”) in ' +
+          P.trackPhrase(found.track),
+        over: { tier: found.track.tier, view: 'reading', reading: found.entry.key }
+      });
+      const nearest = nearestEarlierIn(view, found.entry.order);
+      if (nearest) {
+        actions.push({
+          label: 'Open nearest earlier reading in ' + P.trackPhrase(view) +
+            ' (' + nearest.index + '. ' + nearest.title + ')',
+          over: { tier: view.tier, view: 'reading', reading: nearest.key }
+        });
+      }
+      actions.push({
+        label: 'View ' + P.trackPhrase(view) + ' orientation',
+        over: { tier: view.tier, view: 'orient' }
+      });
+      state.view = 'refusal';
+      state.refusal = {
+        kind: 'reading',
+        heading: 'Reading not in ' + P.trackPhrase(view),
+        message: 'Reading ' + found.entry.order + ' (“' + found.entry.title + '”, ' +
+          found.entry.reference + ') is not in ' + P.trackPhrase(view) +
+          '. It appears in ' + P.trackPhrase(found.track) + '.',
+        actions: actions
+      };
+    } else {
+      if (first) {
+        actions.push({
+          label: 'Begin at reading 1 — ' + first.title,
+          over: { tier: view.tier, view: 'reading', reading: first.key }
+        });
+      }
+      actions.push({
+        label: 'View ' + P.trackPhrase(view) + ' orientation',
+        over: { tier: view.tier, view: 'orient' }
+      });
+      state.view = 'refusal';
+      state.refusal = {
+        kind: 'reading',
+        heading: 'Reading not found',
+        message: 'This plan has no reading “' + wantedReading + '”.',
+        actions: actions
+      };
+    }
+
+    commit(Object.assign({}, options, { skipHash: true }));
+  }
+
+  function refuseInvalidPeriod(view, wantedPeriod, options) {
+    state.view = 'refusal';
+    state.refusal = {
+      kind: 'period',
+      heading: 'Period not found',
+      message: 'This plan has no period “' + wantedPeriod + '” in ' + P.trackPhrase(view) + '.',
+      actions: [
+        {
+          label: 'View ' + P.trackPhrase(view) + ' orientation and all twelve periods',
+          over: { tier: view.tier, view: 'orient' }
+        }
+      ]
+    };
+    commit(Object.assign({}, options, { skipHash: true }));
+  }
+
+  function refuseInvalidBible(view, wantedBible, entry, options) {
+    const fallback = currentBible() || state.bibles[0];
+    const actions = [];
+    if (entry && fallback) {
+      actions.push({
+        label: 'Read ' + entry.title + ' in ' + fallback.label,
+        over: { tier: view.tier, view: 'reading', reading: entry.key, bible: fallback.id }
+      });
+    }
+    actions.push({
+      label: 'View ' + P.trackPhrase(view) + ' orientation',
+      over: { tier: view.tier, view: 'orient', bible: fallback ? fallback.id : null }
+    });
+    state.view = 'refusal';
+    state.refusal = {
+      kind: 'bible',
+      heading: 'Translation not available',
+      message: 'This site does not carry a “' + wantedBible + '” translation. Choose one of the ' +
+        state.bibles.length + ' translations offered above, or continue in ' +
+        (fallback ? fallback.label : 'the default translation') + '.',
+      actions: actions
+    };
+    commit(Object.assign({}, options, { skipHash: true }));
+  }
+
+  /**
    * Change track without losing the reader's place.
    *
    * The tracks nest, so narrowing usually drops the reading in view: reading 5
-   * of the year track exists at no smaller track at all. Landing on the nearest
-   * earlier reading keeps the reader where they were in the story, and saying
-   * so keeps them from believing the plan renumbered itself. Jumping back to
-   * Genesis 1 would do neither.
+   * of the fullest track exists at no smaller track at all. Landing on the
+   * nearest earlier reading keeps the reader where they were in the story, and
+   * saying so keeps them from believing the plan renumbered itself.
    */
   function setTrack(tier, prefer, options) {
     if (P.tiers(state.plan).indexOf(tier) < 0) return;
 
     const previous = currentEntry();
     state.tier = tier;
+    state.refusal = null;
     const view = currentTrack();
     fillTrackSelect();
     fillReadingSelect();
 
     let key = null;
     if (prefer && P.entryAt(view, prefer)) key = String(prefer);
-    if (!key && state.readingKey && P.entryAt(view, state.readingKey)) {
+    if (!key && !prefer && state.readingKey && P.entryAt(view, state.readingKey)) {
       key = state.readingKey;
     }
 
     if (!key) {
-      const wanted = prefer !== null && prefer !== undefined && prefer !== ''
+      const hasPrefer = prefer !== null && prefer !== undefined && prefer !== '';
+      const instead = options && options.insteadOf;
+
+      if (hasPrefer && state.view === 'reading') {
+        const existsInPlan = P.findReadingAcrossTiers(state.plan, prefer);
+        if (!existsInPlan) {
+          // Non-existent / out-of-range reading= always fails closed.
+          refuseInvalidReading(view, prefer, options);
+          return;
+        }
+        if (!instead) {
+          // Explicit valid tier + out-of-tier reading fails closed with recovery.
+          refuseInvalidReading(view, prefer, options);
+          return;
+        }
+      }
+
+      const wanted = hasPrefer
         ? Number(prefer)
         : (previous ? previous.order : NaN);
       if (Number.isFinite(wanted)) {
-        let nearest = null;
-        for (const entry of view.readings) {
-          if (entry.order <= wanted) nearest = entry;
-        }
+        const nearest = nearestEarlierIn(view, wanted);
         if (nearest) {
           key = nearest.key;
-          // Only worth saying where the reader is actually looking at a
-          // reading; on an orientation it would sit unread until some later
-          // reading wore it, and explain nothing.
-          //
-          // WHICH TRACK, AND WHY THIS ONE. "the smaller selection" is a fact
-          // about a reader who has just narrowed, and it was said to readers
-          // who had not: a link naming a tier this plan does not offer landed
-          // on the smallest track and was then told its reading was missing
-          // from a track it had never asked for, as though it had chosen it.
-          // Where the track was chosen the sentence is unchanged; where the
-          // page chose it, the page says so.
           if (state.view === 'reading') {
-            const instead = options && options.insteadOf;
             state.notice = instead
-              ? 'This plan has no “' + instead + '” track, so the ' +
-                view.label + ' track is shown, and that reading is not in it. ' +
+              ? 'This plan has no “' + instead + '” track, so ' +
+                P.trackPhrase(view) + ' is shown, and that reading is not in it. ' +
                 'This is the nearest reading before it.'
-              : 'That reading is not in the ' + view.label +
-                (previous ? ' track, which is the smaller selection.' : ' track.') +
+              : 'That reading is not in ' + P.trackPhrase(view) +
+                (previous ? ', which is the smaller selection.' : '.') +
                 ' This is the nearest reading before it.';
+            const found = hasPrefer ? P.findReadingAcrossTiers(state.plan, prefer) : null;
+            if (found) {
+              state.noticeActions = [{
+                label: 'Open reading ' + found.entry.order + ' in ' + P.trackPhrase(found.track),
+                over: { tier: found.track.tier, view: 'reading', reading: found.entry.key }
+              }];
+            }
           }
         }
       }
@@ -789,27 +1296,178 @@
   }
 
   /* ------------------------------------------------------------------------
+   * Applying a hash (shared by initial start-up and hashchange)
+   * --------------------------------------------------------------------- */
+
+  function applyHash(hash, options) {
+    const offered = P.tiers(state.plan);
+    const wantedBible = hash.get('bible');
+    let unknownBible = null;
+    if (wantedBible) {
+      if (state.bibles.some((bible) => bible.id === wantedBible)) {
+        state.bibleId = wantedBible;
+      } else {
+        unknownBible = wantedBible;
+        if (!state.bibleId) {
+          const saved = P.savedBible();
+          state.bibleId = state.bibles.some((bible) => bible.id === saved)
+            ? saved
+            : state.bibles[0].id;
+        }
+      }
+    } else if (!state.bibleId) {
+      // Explicit #bible= always wins; when omitted (e.g., .ics links), restore
+      // the reader's preferred translation if saved.
+      const saved = P.savedBible();
+      state.bibleId = state.bibles.some((bible) => bible.id === saved)
+        ? saved
+        : state.bibles[0].id;
+    }
+    bibleSelect.value = state.bibleId;
+
+    const wantedTier = hash.get('tier');
+    const wantedReading = hash.get('reading');
+    const wantedPeriod = hash.get('period');
+
+    // Determine target tier:
+    // - If tier= is known, honour it.
+    // - If tier= is unknown (e.g., legacy #tier=narrative), substitute offered[0]
+    //   with `insteadOf` so the legacy-tier contract stays truthful.
+    // - If tier= is omitted and reading= is given, pick the narrowest tier that
+    //   carries that reading (or offered[0] if unknown so refusal still works).
+    let tier;
+    let insteadOf = null;
+    if (wantedTier) {
+      if (offered.indexOf(wantedTier) >= 0) {
+        tier = wantedTier;
+      } else {
+        tier = offered[0];
+        insteadOf = wantedTier;
+      }
+    } else if (wantedReading) {
+      const carried = P.findReadingAcrossTiers(state.plan, wantedReading);
+      tier = carried ? carried.track.tier : (state.tier || offered[0]);
+    } else {
+      tier = state.tier || offered[0];
+    }
+
+    const view = P.track(state.plan, tier);
+    state.tier = tier;
+    state.refusal = null;
+    fillTrackSelect();
+    fillReadingSelect();
+
+    if (wantedReading) {
+      state.view = 'reading';
+      const direct = P.entryAt(view, wantedReading);
+      if (unknownBible) {
+        if (direct) {
+          state.readingKey = direct.key;
+          state.periodKey = direct.period.key;
+        }
+        refuseInvalidBible(view, unknownBible, direct, options);
+        return;
+      }
+      if (direct) {
+        state.readingKey = direct.key;
+        state.periodKey = direct.period.key;
+        if (insteadOf) {
+          state.notice = 'This plan has no “' + insteadOf + '” track, so ' +
+            P.trackPhrase(view) + ' is shown.';
+        }
+        commit(Object.assign({}, options, { replace: true }));
+        return;
+      }
+      if (insteadOf) {
+        // Legacy unknown tier with valid reading in another tier: preserve
+        // nearest-earlier substitution + explicit notice contract.
+        setTrack(tier, wantedReading,
+          Object.assign({}, options, { replace: true, insteadOf: insteadOf }));
+        return;
+      }
+      // Valid tier + invalid or out-of-tier reading: fail closed.
+      refuseInvalidReading(view, wantedReading, options);
+      return;
+    }
+
+    if (wantedPeriod) {
+      const period = P.periodAt(view, wantedPeriod);
+      if (!period) {
+        refuseInvalidPeriod(view, wantedPeriod, options);
+        return;
+      }
+      state.view = 'period';
+      state.periodKey = period.key;
+      if (insteadOf) {
+        state.notice = 'This plan has no “' + insteadOf + '” track, so ' +
+          P.trackPhrase(view) + ' is shown.';
+      }
+      if (unknownBible) {
+        state.notice = (state.notice ? state.notice + ' ' : '') +
+          'This site does not carry a “' + unknownBible + '” translation, so ' +
+          currentBible().label + ' is selected instead.';
+        state.noticeActions = [{
+          label: 'Use ' + currentBible().label + ' in this address',
+          over: { view: 'period', period: period.key, bible: state.bibleId }
+        }];
+        commit(Object.assign({}, options, { skipHash: true }));
+        return;
+      }
+      commit(Object.assign({}, options, { replace: true }));
+      return;
+    }
+
+    state.view = 'orient';
+    state.periodKey = null;
+    if (insteadOf) {
+      state.notice = 'This plan has no “' + insteadOf + '” track, so ' +
+        P.trackPhrase(view) + ' is shown.';
+    }
+    if (unknownBible) {
+      state.notice = (state.notice ? state.notice + ' ' : '') +
+        'This site does not carry a “' + unknownBible + '” translation, so ' +
+        currentBible().label + ' is selected instead.';
+      state.noticeActions = [{
+        label: 'Use ' + currentBible().label + ' in this address',
+        over: { view: 'orient', bible: state.bibleId }
+      }];
+      commit(Object.assign({}, options, { skipHash: true }));
+      return;
+    }
+    commit(Object.assign({}, options, { replace: true }));
+  }
+
+  /* ------------------------------------------------------------------------
    * Start-up
    * --------------------------------------------------------------------- */
 
   async function start() {
+    trackName.textContent = 'Loading…';
+    setSelectUnavailable(trackSelect, 'Loading…');
+    setSelectUnavailable(readingSelect, 'Loading…');
+    setSelectUnavailable(bibleSelect, 'Loading…');
+
+    const arrivalHash = T.readHash();
+    // On narrow phones arriving directly at a reading (e.g., from an .ics link),
+    // collapse the secondary controls before first render so Scripture fills
+    // the first viewport.
+    if (trackChrome && isNarrowViewport() && arrivalHash.get('reading')) {
+      trackChrome.open = false;
+    }
+
+    // Kick off optional paragraph index load alongside bibles + plan.
+    loadParagraphsIndex();
+
     const [loaded, plan] = await Promise.all([T.loadBibles(), P.load()]);
     if (!loaded.ok) {
-      T.fail(loaded.message);
+      failBoot(loaded.message);
       return;
     }
     state.bibles = loaded.bibles;
     T.fillBibleSelect(bibleSelect, state.bibles);
 
-    const hash = T.readHash();
-    const wantedBible = hash.get('bible');
-    state.bibleId = state.bibles.some((bible) => bible.id === wantedBible)
-      ? wantedBible
-      : state.bibles[0].id;
-    bibleSelect.value = state.bibleId;
-
     if (!plan.ok) {
-      T.fail(plan.message);
+      failBoot(plan.message);
       return;
     }
     state.plan = plan.plan;
@@ -822,21 +1480,7 @@
       );
     }
 
-    const tiers = P.tiers(state.plan);
-    const wantedTier = hash.get('tier');
-    const known = tiers.indexOf(wantedTier) >= 0;
-    const tier = known ? wantedTier : tiers[0];
-
-    const wantedReading = hash.get('reading');
-    const wantedPeriod = hash.get('period');
-    state.view = wantedReading ? 'reading' : (wantedPeriod ? 'period' : 'orient');
-    state.periodKey = wantedPeriod || null;
-
-    // A tier this plan does not offer is carried into `setTrack` so that
-    // whatever it has to say about the reading is said about the track the
-    // page picked, and named as the page's choice rather than the reader's.
-    setTrack(tier, wantedReading,
-      { moveFocus: false, insteadOf: wantedTier && !known ? wantedTier : null });
+    applyHash(arrivalHash, { moveFocus: false, replace: true });
   }
 
   /* ------------------------------------------------------------------------
@@ -844,20 +1488,44 @@
    * --------------------------------------------------------------------- */
 
   trackSelect.addEventListener('change', () => {
+    if (!state.plan) return;
     setTrack(trackSelect.value, null, { moveFocus: false });
   });
 
   readingSelect.addEventListener('change', () => {
+    if (!state.plan) return;
+    if (!readingSelect.value) {
+      showOrientation({ moveFocus: false });
+      return;
+    }
     showReading(readingSelect.value, { moveFocus: false });
   });
 
   bibleSelect.addEventListener('change', () => {
+    if (!state.plan) return;
     state.bibleId = bibleSelect.value;
-    commit({ moveFocus: false });
+    P.saveBible(state.bibleId);
+    if (state.view === 'refusal' && state.refusal && state.refusal.kind === 'bible') {
+      state.refusal = null;
+      state.view = state.readingKey ? 'reading' : (state.periodKey ? 'period' : 'orient');
+    }
+    commit({ moveFocus: false, replace: true, preserveScroll: true });
   });
 
   prevButton.addEventListener('click', () => step(-1, { moveFocus: false }));
   nextButton.addEventListener('click', () => step(1, { moveFocus: false }));
+
+  if (mobilePrev) mobilePrev.addEventListener('click', () => step(-1, { moveFocus: false }));
+  if (mobileNext) mobileNext.addEventListener('click', () => step(1, { moveFocus: false }));
+  if (mobileOptionsToggle && trackChrome) {
+    mobileOptionsToggle.addEventListener('click', () => {
+      trackChrome.open = !trackChrome.open;
+      mobileOptionsToggle.setAttribute('aria-expanded', String(Boolean(trackChrome.open)));
+    });
+    trackChrome.addEventListener('toggle', () => {
+      mobileOptionsToggle.setAttribute('aria-expanded', String(Boolean(trackChrome.open)));
+    });
+  }
 
   controls.addEventListener('submit', (event) => event.preventDefault());
 
@@ -877,35 +1545,7 @@
       return;
     }
 
-    const wantedBible = hash.get('bible');
-    if (state.bibles.some((bible) => bible.id === wantedBible)) {
-      state.bibleId = wantedBible;
-    }
-
-    const wantedReading = hash.get('reading');
-    const wantedPeriod = hash.get('period');
-    state.view = wantedReading ? 'reading' : (wantedPeriod ? 'period' : 'orient');
-    if (wantedPeriod) state.periodKey = wantedPeriod;
-
-    const wantedTier = hash.get('tier');
-    if (wantedTier && wantedTier !== state.tier) {
-      // `setTrack` refuses a tier the plan does not offer, so a hash naming
-      // one used to change nothing at all: the address went on citing a track
-      // the page was not showing, and no words on the page mentioned it. The
-      // page answers the same way it answers the tier on arrival.
-      const offered = P.tiers(state.plan);
-      const known = offered.indexOf(wantedTier) >= 0;
-      setTrack(known ? wantedTier : offered[0], wantedReading,
-        { moveFocus: true, insteadOf: known ? null : wantedTier });
-      return;
-    }
-
-    if (wantedReading && P.entryAt(currentTrack(), wantedReading)) {
-      const entry = P.entryAt(currentTrack(), wantedReading);
-      state.readingKey = entry.key;
-      state.periodKey = entry.period.key;
-    }
-    commit({ moveFocus: true });
+    applyHash(hash, { moveFocus: true, replace: true });
   });
 
   start();

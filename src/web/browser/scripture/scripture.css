@@ -36,12 +36,111 @@
 :is(.plan-page, .track-page) a:hover { text-decoration-thickness: 2px; }
 
 /* ===========================================================================
- * The period rail — where you are in the story, always on screen
+ * Collapsible mobile chrome & compact reading bar
  *
- * The twelve periods are the spine of the plan, so the map does not disappear
- * when the reader walks into one of its regions. The current period is marked
- * with the accent; the periods before it are marked more faintly, which states
- * position in the sequence and claims nothing about what has been read.
+ * On desktop (`> 47.5rem`), `#track-chrome` stays open with its `<summary>`
+ * hidden so `#controls` and `#rail` sit calmly in flow. On phones (`<= 47.5rem`),
+ * landing directly on a reading (e.g. from a daily `.ics` calendar reminder)
+ * collapses `#track-chrome` behind a compact single-row reading bar so the
+ * passage fills the first viewport immediately.
+ * ======================================================================== */
+
+.track-chrome {
+  margin: 0;
+}
+
+.track-chrome-summary {
+  display: none;
+}
+
+.mobile-reading-bar {
+  display: none;
+}
+
+.mobile-reading-bar[hidden] {
+  display: none !important;
+}
+
+@media (max-width: 47.5rem) {
+  .track-chrome {
+    margin: 0 0 1rem;
+  }
+
+  .track-chrome-summary {
+    display: flex;
+    align-items: center;
+    min-height: var(--control-min, 2.75rem);
+    padding: 0.35rem 0;
+    cursor: pointer;
+    font-family: var(--sans);
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--section-ink);
+    border-top: 2px solid var(--section-accent);
+    border-bottom: 1px solid var(--hairline, var(--section-line));
+  }
+
+  .track-chrome[open] > .track-chrome-summary {
+    border-bottom-color: transparent;
+  }
+
+  .track-chrome .controls {
+    border-top: 0;
+    margin-bottom: 1rem;
+  }
+
+  .mobile-reading-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.4rem;
+    margin: 0 0 1.15rem;
+    padding: 0.4rem 0;
+    border-top: 1px solid var(--section-line);
+    border-bottom: 1px solid var(--hairline, var(--section-line));
+  }
+
+  .mobile-step,
+  .mobile-options-toggle {
+    min-height: var(--control-min, 2.75rem);
+    padding: 0.35rem 0.7rem;
+    font: 600 0.85rem/1.25 var(--sans);
+    font-variant-numeric: tabular-nums;
+    color: var(--ink);
+    background: var(--panel);
+    border: 1px solid var(--hairline-strong, var(--section-line));
+    border-radius: var(--radius, 0.25rem);
+    cursor: pointer;
+  }
+
+  .mobile-step:hover:not(:disabled),
+  .mobile-options-toggle:hover:not(:disabled) {
+    border-color: var(--section-accent);
+    background: color-mix(in srgb, var(--section-accent) 9%, var(--panel));
+  }
+
+  .mobile-step:disabled {
+    opacity: 0.45;
+    cursor: default;
+  }
+
+  .mobile-position {
+    flex: 1 1 auto;
+    text-align: center;
+    font-family: var(--sans);
+    font-size: 0.85rem;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    color: var(--section-ink);
+  }
+
+  .mobile-options-toggle {
+    color: var(--section-ink);
+  }
+}
+
+/* ===========================================================================
+ * The period rail — where you are in the story, symmetrical grid at all widths
  * ======================================================================== */
 
 .rail {
@@ -65,25 +164,27 @@
 }
 
 .rail-list {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.35rem;
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 0.4rem;
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
-.rail-item { flex: 1 1 5.2rem; min-width: 0; }
+.rail-item { min-width: 0; }
 
 .rail-link {
-  display: block;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
   height: 100%;
-  padding: 0.4rem 0.45rem 0.5rem;
+  padding: 0.45rem 0.5rem 0.5rem;
   border-top: 3px solid var(--section-line);
   color: var(--ink-soft);
   text-decoration: none;
-  font-size: 0.72rem;
-  line-height: 1.25;
+  font-size: 0.8125rem;
+  line-height: 1.28;
 }
 
 .rail-link:hover {
@@ -94,9 +195,9 @@
 .rail-num {
   display: block;
   font-variant-numeric: tabular-nums;
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 700;
-  letter-spacing: 0.05em;
+  letter-spacing: 0.04em;
   color: var(--ink-faint);
 }
 
@@ -104,8 +205,12 @@
 
 .is-earlier > .rail-link { border-top-color: var(--section-pale); }
 
+.is-partial > .rail-link { border-top-color: var(--section-accent); }
+
+.is-complete > .rail-link { border-top-color: var(--section-ink); }
+
 .is-here > .rail-link {
-  border-top-color: var(--section-accent);
+  border-top-color: var(--section-ink);
   border-top-width: 3px;
   background: var(--section-row);
   color: var(--section-ink);
@@ -114,20 +219,23 @@
 
 .is-here .rail-num { color: var(--section-ink); }
 
-/* Under about 30rem the twelve labels cost more room than they earn. The text
-   stays in the accessible name; only its rendering goes. */
-@media (max-width: 30rem) {
-  .rail-item { flex: 0 0 auto; }
-  .rail-label {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    margin: -1px;
-    overflow: hidden;
-    clip-path: inset(50%);
-    white-space: nowrap;
+@media (max-width: 56rem) {
+  .rail-list {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
   }
-  .rail-link { padding: 0.35rem 0.6rem; text-align: center; }
+}
+
+@media (pointer: coarse), (max-width: 47.5rem) {
+  .rail-link {
+    min-height: var(--control-min, 2.75rem);
+    justify-content: center;
+  }
+}
+
+@media (max-width: 36rem) {
+  .rail-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 /* ---- Breadcrumbs ---- */
@@ -179,6 +287,62 @@
 .period-summary.prose-aside {
   color: var(--ink);
   font-size: 1.05rem;
+}
+
+.omissions-fold {
+  margin-top: 0.6rem;
+  padding-top: 0.35rem;
+  border-top: 1px solid var(--hairline, var(--section-line));
+}
+
+.noscript-note {
+  margin: 0 0 1.5rem;
+  padding: 0.85rem 1rem;
+  max-width: var(--measure);
+  border-left: 3px solid var(--section-accent);
+  border-radius: 0 var(--radius, 0.2rem) var(--radius, 0.2rem) 0;
+  background: var(--section-row);
+  color: var(--ink);
+  font-size: 0.94rem;
+}
+
+/* ---- Resume card (browser-local persistence) ---- */
+
+.resume-card {
+  margin: 0 0 2rem;
+  padding: 0.9rem 1.1rem;
+  max-width: var(--measure);
+  border: 1px solid var(--section-line);
+  border-left: 4px solid var(--section-accent);
+  border-radius: var(--radius, 0.25rem);
+  background: var(--section-row);
+}
+
+.resume-label {
+  margin: 0 0 0.25rem;
+  font-family: var(--sans);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  color: var(--section-ink);
+}
+
+.resume-title {
+  margin: 0 0 0.2rem;
+  font-family: var(--serif);
+  font-size: 1.12rem;
+  font-weight: 600;
+}
+
+.resume-link { text-decoration: none; }
+.resume-link:hover { text-decoration: underline; }
+
+.resume-meta {
+  margin: 0;
+  font-family: var(--sans);
+  font-size: 0.84rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-soft);
 }
 
 /* ---- Orientation ---- */
@@ -235,8 +399,11 @@
   text-decoration: none;
 }
 
+/* Hover fill keeps --section-ink (#7e5802) well above WCAG 4.5:1 AA contrast. */
 .begin-link:hover {
-  background: var(--section-pale);
+  background: color-mix(in srgb, var(--section-accent) 12%, var(--panel));
+  border-color: var(--section-ink);
+  color: var(--section-ink);
   text-decoration: underline;
 }
 
@@ -248,10 +415,16 @@
 
 /* ---- Tables: pacing, nesting, per-period counts ---- */
 
-/* These are the site's one table (site.css, "Tables", 2026-11-16): hairline
-   rows, a firmer rule under the head and after the last row, sentence-case
-   labels in the section's ink, tabular figures and a faint hover. What is the
-   plan's own is a caption, right-aligned counts, and a totals row. */
+.table-scroll {
+  overflow-x: auto;
+  max-width: 100%;
+  margin: 0 0 1rem;
+}
+
+.table-scroll .nesting {
+  margin-bottom: 0;
+}
+
 .pacing,
 .nesting {
   width: 100%;
@@ -278,6 +451,11 @@
 .nesting td { text-align: right; }
 
 .nesting thead th + th { text-align: right; }
+
+/* The last column of .tracks ("A reading a day") holds prose durations, not
+   bare counts, so it stays left-aligned. */
+.tracks thead th:last-child,
+.tracks td:last-child { text-align: left; }
 
 /* The totals close the table: the firmer rule sits above them. */
 .nesting-total th,
@@ -338,7 +516,7 @@
 
 .entry-list {
   margin: 0 0 2.5rem;
-  padding-left: 1.6rem;
+  padding-left: 2rem;
   max-width: var(--measure);
 }
 
@@ -348,7 +526,7 @@
 }
 
 .entry-item::marker {
-  color: var(--section-accent);
+  color: var(--section-ink);
   font-variant-numeric: tabular-nums;
   font-size: 0.85em;
 }
@@ -379,7 +557,8 @@
 
 /* A reading that also belongs to a smaller track: the hinge the shorter
    readings of the plan are built from. */
-.tier-badge {
+.tier-badge,
+.read-badge {
   display: inline-block;
   margin-left: 0.5rem;
   padding: 0.08rem 0.45rem;
@@ -393,6 +572,11 @@
   letter-spacing: 0.01em;
   font-variant-numeric: tabular-nums;
   vertical-align: 0.1em;
+}
+
+.read-badge {
+  background: var(--panel);
+  border-color: var(--section-ink);
 }
 
 .period-steps {
@@ -434,7 +618,7 @@
 }
 
 .diverted {
-  margin: 0 0 1rem;
+  margin: 0 0 0.75rem;
   padding: 0.55rem 0.75rem;
   border-left: 3px solid var(--section-accent);
   border-radius: 0 var(--radius, 0.2rem) var(--radius, 0.2rem) 0;
@@ -444,11 +628,30 @@
   max-width: var(--measure);
 }
 
+.diverted-actions {
+  margin: 0 0 1rem;
+  font-size: 0.88rem;
+  max-width: var(--measure);
+}
+
+.refusal-block {
+  max-width: var(--measure);
+}
+
+.refusal-actions {
+  margin: 1rem 0 0;
+  padding-left: 1.25rem;
+}
+
+.refusal-actions li {
+  margin: 0 0 0.5rem;
+}
+
 /* Position within the track, said twice: in words on the meta line, and here
-   as a shape, because 47 of 111 is easier to feel than to read. */
+   as a shape. Darkened to --section-ink (5.10:1 on --section-row). */
 .progress {
   height: 4px;
-  margin: 0 0 1.75rem;
+  margin: 0 0 1rem;
   max-width: var(--measure);
   border-radius: var(--radius, 0.2rem);
   background: var(--section-row);
@@ -458,12 +661,36 @@
 .progress-fill {
   display: block;
   height: 100%;
-  background: var(--section-accent);
+  background: var(--section-ink);
 }
 
-/* The note is teaching material. 106 of the plan's readings carry one, and it
-   is the only place the plan says why a passage is here. It is given the width
-   of the reading and a colour of its own, and it is never collapsed. */
+.reading-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.75rem;
+  margin: 0 0 1.5rem;
+  max-width: var(--measure);
+}
+
+.reading-action-read[aria-pressed="true"] {
+  background: var(--section-row);
+  border-color: var(--section-ink);
+  color: var(--section-ink);
+}
+
+.reading-action-status {
+  font-family: var(--sans);
+  font-size: 0.82rem;
+  color: var(--section-ink);
+}
+
+.retry-wrap {
+  margin: 0.75rem 0 0;
+}
+
+/* The note is teaching material. It is given the width of the reading and a
+   colour of its own, and it is never collapsed. */
 .reading-note {
   margin: 0 0 2rem;
   padding: 0.85rem 1rem;
@@ -498,13 +725,41 @@
   font-style: italic;
 }
 
+/* ---- Patristic commentary cross-links (Catena Omnia) ---- */
+
+.catena-links {
+  margin: 1.75rem 0 0;
+  padding: 0.7rem 0.95rem;
+  max-width: var(--measure);
+  border: 1px solid var(--section-line);
+  border-radius: var(--radius, 0.2rem);
+  background: var(--panel);
+}
+
+.catena-links-body {
+  margin: 0;
+  font-family: var(--sans);
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: var(--ink-soft);
+}
+
+.catena-links-label {
+  font-weight: 600;
+  color: var(--section-ink);
+}
+
+.catena-link {
+  font-weight: 600;
+}
+
 /* ---- Continuity: the thread, made visible rather than implied ---- */
 
 .continuity {
   display: flex;
   flex-wrap: wrap;
   gap: 1rem 2rem;
-  margin: 2.5rem 0 0;
+  margin: 2rem 0 0;
   padding-top: 1.1rem;
   border-top: 1px solid var(--section-line);
   max-width: var(--measure);
@@ -618,17 +873,41 @@
 
 .facts dd { margin: 0; color: var(--ink-soft); }
 
-/* ---- Print editions ---- */
+/* ---- Calendar subscription & print editions ---- */
+
+.calendar-subscribe {
+  margin: 2.5rem 0 0;
+  padding: 1.2rem 0 0;
+  max-width: 46rem;
+  border-top: 1px solid var(--section-pale);
+}
+
+.calendar-subscribe h2 {
+  margin: 0 0 0.6rem;
+  font-size: 1.15rem;
+  color: var(--section-ink);
+}
+
+.calendar-subscribe p {
+  margin: 0 0 0.85rem;
+  max-width: var(--measure);
+  color: var(--ink-soft);
+}
+
+.calendar-subscribe-action {
+  margin-bottom: 0;
+}
 
 .downloads {
   margin: 2.5rem 0 0;
   padding: 1.2rem 0 0;
+  max-width: 46rem;
   border-top: 1px solid var(--section-pale);
 }
 
 .downloads h2 {
   margin: 0 0 0.8rem;
-  font-size: 1.05rem;
+  font-size: 1.15rem;
   color: var(--section-ink);
 }
 
@@ -643,22 +922,33 @@
   flex-wrap: wrap;
   gap: 0.5rem 1rem;
   align-items: baseline;
-  padding: 0.4rem 0;
+  padding: 0.45rem 0;
 }
 
 .download-track {
-  flex: 0 0 6rem;
+  flex: 0 0 10.5rem;
   font-weight: 600;
   color: var(--section-ink);
 }
 
 .download-note {
   margin: 0.9rem 0 0;
+  max-width: var(--measure);
   font-size: 0.9rem;
   color: var(--ink-soft);
 }
 
 /* ---- Narrow screens ---- */
+
+@media (max-width: 47.5rem) {
+  /* Keep site.css's narrow `table { display: block; }` from shrinking
+     two-column .pacing and scroll-wrapped .nesting off full width. */
+  .track-page .pacing,
+  .plan-page .table-scroll > .nesting {
+    display: table;
+    width: 100%;
+  }
+}
 
 @media (max-width: 34rem) {
   .continuity-side:last-child,
@@ -667,15 +957,9 @@
   .nesting { font-size: 0.82rem; }
 
   .nesting th,
-  .nesting td { padding: 0.35rem 0.35rem; }
-}
+  .nesting td { padding: 0.35rem 0.45rem; }
 
-/* A table that will not fit scrolls in its own box; the page itself never
-   scrolls sideways. */
-@media (max-width: 30rem) {
-  .plan-block .nesting {
-    display: block;
-    overflow-x: auto;
-    white-space: nowrap;
+  .download-track {
+    flex: 1 1 100%;
   }
 }

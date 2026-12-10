@@ -14,6 +14,8 @@
 # - The 1962 Ordinary and Preface records cited for appointment in research/context.md.
 #
 # The chronology engine seals the corpus files it reads, so they are not listed.
+# Revision run 307e03ee211a6724 (research, 9 December 2026) read nothing outside the leaf that
+# research/source-bindings.toml does not seal by source ID (binding 89 added), so no path is added.
 paths = [
   "src/sources/inventories/missale-romanum-1962-facsimile-rights-v1.toml",
   "src/sources/inventories/lasance-new-roman-missal-rights-v1.toml",

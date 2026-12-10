@@ -7,7 +7,12 @@ run `03c1de71eac2736a` (`proper-study` v21), by `claude-opus-5-5` in a Claude
 Code harness subagent: the standing research findings RES-012, RES-013 and
 RES-014, Preface II's *sustinuit* (STU-013), and Peter Chrysologus's sermons on
 the Annunciation, which the first run had not searched (see *Revision of
-8 December 2026* at the end). Evidence, loci and forms read are in [`scope.md`](scope.md); text
+8 December 2026* at the end). Revised again on 9 December 2026 by the research
+stage (iteration 0) of the second revision run `de812c4c88951050`
+(`proper-study` v21), by `claude-opus-5-5` in a Claude Code harness subagent:
+RES-017 (two comparison cells and the Bernard and Communion rows), the
+Preface's description and the owner's revised summary, and Alphonsus Liguori's
+standing (see *Revision of 9 December 2026* at the end). Evidence, loci and forms read are in [`scope.md`](scope.md); text
 control is in [`../propers/verified.md`](../propers/verified.md) and the
 [owner](../../shared/formularies/pc-s04-fourth-sunday-of-advent/propers/verified.md)
 (findings 4–6 added by the first run's research stage).
@@ -46,8 +51,9 @@ Bede are Fathers
 Thomas Aquinas and Robert Bellarmine are Doctors. Cassiodorus, Eusebius,
 Lapide, Rupert of Deutz, Durandus, Amalarius and Sicard of Cremona are
 ecclesiastical writers; Schuster is
-Blessed and Guéranger a Servant of God. Alphonsus Liguori has no record in the
-standing registry and is used only in support. Only Fathers and Doctors carry a
+Blessed and Guéranger a Servant of God. Alphonsus Liguori is a Doctor (declared
+1871; the registry's row was added on 9 December 2026); he is cited for one row
+only, in support, and carries no reading. Only Fathers and Doctors carry a
 reading; the others support it, except the censured writers below, who support
 nothing.
 
@@ -204,16 +210,21 @@ Church receives the same mystery as she did, *ad obeditionem fidei*.
   Deo manebat a saeculis absconditum* was not easily known: she had read
   Isaiah 7:14, but not how it could be done. On the manner he follows Ambrose; on the resolve he speaks
   where Ambrose, at the places read, is silent.
-- **Bernard** (*Super Missus est* 2.11; 4.3–4, 8, 11). Isaiah 7:14 is the
-  plainest prophecy, and one Spirit of the prophets foretold the same thing;
-  "Gabriel at last showed her" (2.11). She does not doubt the fact; she asks the
+- **Bernard** (*Super Missus est* 2.11; 4.3–4, 8, 11). Isaiah declared the
+  Virgin and God most plainly (*apertissime*) in 7:14, and one Spirit of the
+  prophets foretold the same thing; Gabriel at last showed the Virgin herself,
+  by greeting her (*Gabriel tandem exhibuit ipsam, Virginem salutando*, 2.11).
+  He does not say there, or anywhere in the homilies read, that Mary had read
+  or knew the prophecy; that is Ambrose's and Bede's. She does not doubt the fact; she asks the
   mode (4.3). The mode is hidden in God's most secret counsel (4.4). The world
   waits on her answer: *Responde verbum, et suscipe Verbum* (4.8). *Fiat* is
   the sign of desire, not of doubt: let the Word be made flesh of my flesh (4.11).
   Bernard speaks these words to Mary (*O Domina, responde verbum*; *Aperi,
   Virgo beata, cor fidei*); he does not turn them to his hearers at 4.8.
 - **Bede** (*Homiliae* I.1 in Migne's order, *In festo Annuntiationis*, on
-  Luke 1:26–38, PL 94, Latin). On 1:34: she asks not as one who disbelieved
+  Luke 1:26–38, PL 94 from col. 9, Latin; "Hom. I.1" below always means
+  Migne's number, and the critical edition and its English translation number
+  the homilies otherwise: see `scope.md` section 10). On 1:34: she asks not as one who disbelieved
   but, certain that what she heard from the angel and had read in the prophet
   must be fulfilled, *quo id ordine implendum sit*: *propheta qui hoc futurum
   praedixit, quomodo fieri posset non dixit, sed angelo dicendum reservavit*.
@@ -297,8 +308,8 @@ the doxology's obedience of faith beside her consent is [synthesis].
 | Alleluia verse | *Ecce ancilla … fiat*: the obedience of faith in one person, sung before the Gospel | Ambrose II.16; Bernard 4.9, 4.11; Chrysologus 142 (*quae credit verbo, merito concipit Verbum*); Bede, Hom. I.1, who turns her *fiat* to his hearers; Eusebius 039-1; the name "obedience of faith" for her consent is [synthesis] |
 | Gospel | The announcement, the question of manner, the answer of the Spirit, the consent | Ambrose II.14–18; Bede, *In Lucam* and Hom. I.1; Bernard 4.3–4, 4.8; Chrysologus 142–143 |
 | Prayer over the Offerings | The Spirit who overshadowed Mary is asked to sanctify the gifts; touched lightly | [synthesis] |
-| Preface II | The prophets foretold him; the people go to meet the mystery of his birth watchful and rejoicing | The Preface's own words; join [synthesis] |
-| Communion antiphon | The prophecy Mary had read | Ambrose II.15, 18; Bernard 2.11 |
+| Preface II | The prophets foretold him; the people go out rejoicing to meet the mystery of his birth, to be found keeping vigil in prayer (*pervigiles*) and rejoicing in his praises | The Preface's own words; join [synthesis] |
+| Communion antiphon | The prophecy Mary had read | Ambrose II.15, 18; Bede, *In Lucam* on 1:34 (PL 92, 318C, *legerat*) and Hom. I.1 (*prius a prophetia dictum legerat*); Bernard 2.11 calls it the plainest prophecy of the Virgin, and does not say she had read it |
 | Prayer after Communion | The people ask to celebrate *the mystery* of the Son's birth worthily | The prayer's own words; join [synthesis] |
 | Solemn blessing (optional) | Faith, hope and charity asked for those who believe and await; touched lightly | [synthesis] |
 
@@ -464,7 +475,7 @@ sides, God's initiative and her free reception, and neither replaces the other.
 | Alleluia verse | The earth opens: *Ecce ancilla … fiat* | Rupert; Durandus VII.9 (*per consensum*), on the Introit; the verse's words are Luke 1:38, within the Gospel their Masses share. Neither Mass had this Alleluia verse |
 | Gospel | The Spirit comes upon her and the power of the Most High overshadows her (1:35); nothing is impossible with God (1:37) | Aquinas on 45:8 (the Spirit causes the conception); Irenaeus III.21.6–7; Bernard 4.4 |
 | Prayer over the Offerings | The Spirit who by his power filled Mary's womb is asked to sanctify the gifts on the altar | The prayer's own words; join of the gifts to the conception [synthesis] |
-| Preface II | The Virgin Mother awaited him with love beyond telling; the second sense of *sustinuit*, that she carried him, fits the earth that buds | The Preface's own words; both senses and the choice between them are the editor's lexical judgment (see *Preface II's sustinuit*); join [synthesis] |
+| Preface II | The Virgin Mother awaited him with ineffable love; the second sense of *sustinuit*, that she carried him, fits the earth that buds | The Preface's own words; both senses and the choice between them are the editor's lexical judgment (see *Preface II's sustinuit*); join [synthesis] |
 | Communion antiphon | The sign itself: a virgin shall conceive and bear a son, Emmanuel | Jerome; Aquinas; Irenaeus; Guéranger (support) |
 | Prayer after Communion | Those who have received the pledge go forward to the feast of the birth: the sign is near its fulfilment | [synthesis] |
 | Solemn blessing (optional) | The coming in the flesh and the coming in majesty | Schuster's contrast of the two comings, said of the Introit; join [synthesis] |
@@ -516,7 +527,8 @@ in power (Schuster).
 
 ## Preface II's *sustinuit*
 
-The Preface (2002 *Missale Romanum*, Order of Mass no. 34, p. 311) is titled *De
+The Preface (2002 *Missale Romanum*, Order of Mass no. 34: title and rubric on
+p. 311, text on p. 312) is titled *De
 duplici exspectatione Christi* and says: *Quem praedixerunt cunctorum praeconia
 prophetarum, Virgo Mater ineffabili dilectione sustinuit, Ioannes cecinit
 affuturum et adesse monstravit*. The verb can mean that she awaited him or that
@@ -534,11 +546,22 @@ editor's lexical judgment, made from the Vulgate's use of the verb:
 The Preface's title names a waiting, and its sentence is a list of those who
 looked for him: the prophets foretold him, John sang that he would come and
 showed him present. Set in that list, *sustinuit* most naturally says that the
-Virgin Mother awaited him, with love beyond telling. The study gives
-"awaited" as the first sense and "carried" as a sense the word also bears, and
-names the choice as the editor's. It should not present "bore" as the
-Preface's only meaning. The shared owner's summary of the Preface, which gives
-"bore", is noted in `scope.md` for its owner.
+Virgin Mother awaited him, with ineffable love (*ineffabili dilectione*). The
+study gives "awaited" as the first sense and "carried" as a sense the word also
+bears, and names the choice as the editor's. It should not present "bore" as
+the Preface's only meaning. The shared owner's summary, which gave "bore" when
+this section was written, was revised by its owner on 9 December 2026: it now
+says, from the Latin, that the Virgin Mother "awaited" him "with ineffable
+love", gives "carried" as the verb's other sense, and states that it follows
+the Latin and not the approved English. The two records now agree.
+
+Describe the Preface only from the Latin. Its closing petition, *ut et in
+oratione pervigiles et in suis inveniat laudibus exsultantes*, asks that he may
+find his people keeping vigil in prayer and rejoicing in his praises. This
+record formerly rendered *ineffabili dilectione* with a phrase that STU-017
+reports differs from the approved English by one word; it is withdrawn here and
+should not be used in the studies; nor should the closing clause that STU-017
+names. This stage did not read the approved English.
 
 ## Comparison
 
@@ -570,8 +593,8 @@ Preface's only meaning. The shared owner's summary of the Preface, which gives
 | To whom is 2 Samuel 7:14 spoken? | Christ, Solomon a shadow (Augustine) | Not needed | Not needed |
 | What does the psalm's lament mean? | God deferred, not removed, his Christ (Augustine) | Not needed | Not needed |
 | What is the mystery of Romans 16:25? | Includes the Son of David (Romans 1:3, synthesis) | The incarnation, by Aquinas's second construal; the nations, by his first | Not needed |
-| Why does Mary ask "how"? | Not needed | She knew *that* from Isaiah, not *how* (Ambrose, Bede, Bernard); she believed first, and God judged her heart (Chrysologus) | She asks how a virgin will conceive; the answer is the Spirit (Bernard 4.4) |
-| What does *aperiatur terra* mean? | Not needed | Not needed | The Virgin opened by consent (Rupert, Durandus) and in affection, mind and womb (Aquinas); the faithful's hearts (Rupert, supporting); the hearer's opening of affection and mind is [synthesis] |
+| Why does Mary ask "how"? | Not needed | She knew *that* from Isaiah, not *how* (Ambrose II.15, 18; Bede, *In Lucam* and Hom. I.1); she does not doubt the fact and asks the manner (Bernard 4.3); she believed first, and God judged her heart (Chrysologus 142) | She asks how a virgin will conceive; the answer is the Spirit (Bernard 4.4) |
+| What does *aperiatur terra* mean? | Not needed | Not needed | The Virgin opened by consent (Rupert, Durandus) and in affection, mind and womb (Aquinas). Rupert reads *aperiatur terra* of her alone; on the clause before it, *et nubes pluant justum*, he has the prophets as clouds rain Christ *in terra cordis nostri*, the earth of our heart (supporting). The hearer's opening of affection and mind is [synthesis] |
 | Why is Isaiah 7:14 a sign? | Spoken to David's house | It was written before | It exceeds nature and is God's act (Jerome, Aquinas, Irenaeus) |
 
 ## The consequential-difficulty test
@@ -610,7 +633,11 @@ Preface's only meaning. The shared owner's summary of the Preface, which gives
   Ambrose: she believed, and asked the manner, unlike Zechariah who asked a
   sign; she had read Isaiah 7:14. Chrysologus: both asked, and only Zechariah
   was rebuked, because God judged their hearts and not their words; she
-  believed against nature and asked the order of the whole (Sermo 142). Bede's
+  believed against nature and asked the order of the whole (Sermo 142).
+  Augustine gives the same ground on another text: Mary asked the manner and
+  did not doubt God's power, and Zechariah, saying the like, was punished
+  *quia deus non de uerbis, sed de cordibus iudicat* (*Quaest. in Hept.* 4.19,
+  on Numbers 11:21–23; analogue, read 9 December 2026). Bede's
   homily: she was certain it would be fulfilled and asked in what order, since
   the prophet had not said how (Hom. I.1). Bede, *In Lucam*: she set out her resolve to lead a
   virginal life (*propositum … virginalem se ducere decrevisse*), and, as in
@@ -649,8 +676,8 @@ whose Gospel this is; Durandus names *Ecce virgo concipiet* as that Mass's
 Communion. Ambrose joins Isaiah 7:14 to Luke 1:34. Eusebius, Bellarmine and
 Bede join Psalm 88 or 2 Samuel 7 to Luke 1:32–33. Sicard joins *Rorate* to
 the Annunciation in the same Ember Wednesday Mass as Rupert, and Rupert at
-that place carries the verse on to the hearts of the faithful (*in terra cordis
-nostri*). Amalarius, who is censured, is cited for no join: he is context only,
+that place, on *et nubes pluant justum*, has the prophets rain Christ and his
+faithful *in terra cordis nostri*; his *aperiatur terra* is Mary's consent. Amalarius, who is censured, is cited for no join: he is context only,
 for *Rorate* as the Advent Vespers versicle. Chrysologus joins Psalm 71:6 to the Annunciation and
 tells his hearer to believe the conception and not sift it. Aquinas, on Isaiah 45:8,
 joins the antiphon's verse to Luke 1:31, 1:45 and Romans 1:2. No author read
@@ -711,3 +738,53 @@ three readings and their controlling claims are unchanged.
   that leaves Pauline authorship open, and Chrysostom and Aquinas read the
   doxology as Paul's. The literal sense now names Paul as their
   attribution.
+
+## Revision of 9 December 2026
+
+The research stage of the second revision run (`de812c4c88951050`) changed this
+document as follows. The three readings, their controlling claims, author
+evidence and four senses are otherwise unchanged.
+
+- **Bernard and Isaiah 7:14 (RES-017).** *Super Missus est* 2.11 (verified
+  passage, PL 183) says that Isaiah declared the Virgin and God most plainly
+  and that Gabriel at last showed the Virgin herself by greeting her; 4.3 says
+  she does not doubt the fact but asks the manner and order. Neither says that
+  Mary had read or knew the prophecy, and a search of all fifty-four held
+  passages of the four homilies (*legera-*, *legiss-*, *sciebat*, *noverat*,
+  *prophetiam*) finds no place that does. The Bernard entry in Reading 2,
+  its Communion row and the comparison cell on Mary's "how" now credit that clause only to Ambrose (II.15, *Legerat
+  hoc Maria*; II.18; the library's passage records) and Bede (*In Lucam* on 1:34, PL 92
+  318C, *Quia ergo legerat … sed quomodo id fieri posset non legerat*, reread
+  in the registered remote text, fetched again and hash-matched; Hom. I.1,
+  *prius a prophetia dictum legerat*, reread in the tracked PL 94 OCR,
+  lines 748–758), and give Bernard his own clauses.
+- **Rupert and *aperiatur terra* (RES-017).** In the PL 170 OCR (lines
+  4220–4234, reread) Rupert reads *Aperiatur terra* of the earth opened by
+  receiving the Word and saying *Ecce ancilla*, and puts *in terra cordis
+  nostri* in the clause on *et nubes pluant justum*. The comparison cell and
+  the editor-synthesis paragraph now say so; Reading 3's inference and moral
+  sense already did.
+- **Preface II.** *Ineffabili dilectione* is rendered "with ineffable love";
+  the earlier phrase, which STU-017 reports to be one word short of the
+  approved English, is withdrawn; the closing petition is described from the Latin; the page
+  reference gives p. 312 for the text; Reading 2's Preface row describes the
+  petition from *pervigiles* and *exsultantes*; and the section records that the shared
+  owner's summary now follows the Latin and agrees with this record.
+- **Two passages on Mary's question.** The uncapped discover, run again,
+  lists verified passages of the library on other texts that cite Luke
+  1:34. Two were read: Augustine, *Quaestiones in Heptateuchum* 4.19 (on
+  Numbers 11), who gives Chrysologus's ground, that God judges hearts and not
+  words, and is added as an analogue to the Luke 1:34 difficulty; and Ambrose,
+  *De Abraham* II.49 (on Genesis 15:8), who says that one who asks how does
+  not doubt, which agrees with *In Lucam* II.14–18 and is not cited. Neither
+  changes a reading.
+- **Alphonsus Liguori's standing.** The registry's new row records him as a
+  Doctor (1871). He stays a supporting witness for one row and carries
+  nothing.
+- **Not changed here.** STU-018 (Chrysostom's Homily 27 is not the last on
+  Romans: the bound passage ends before the lemma on Romans 15:1), STU-019
+  (Bede's homily numbering; see `scope.md` section 10), SYN-009, STU-020 and
+  HOM-001 are the study, concise study, manifest and homily's to repair. This
+  record cites Bede's homily as I.1, the number of Migne's order (said at its
+  first entry in Reading 2), and treats Chrysologus as an analogue, not a
+  carrier, for Reading 3.

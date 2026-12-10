@@ -50,6 +50,19 @@ Chrysostom, *Hom. in Matt.* X.2, on Lk 3:3 (section 4), marked his X.3 on Lk 3:4
 Matthew's quotation, and said in research/interpretations.md that Chrysostom carries only reading
 3's Epistle clause.
 
+**Revision of 9 December 2026.** Revision run `307e03ee211a6724` (`proper-study` v21), research
+stage iteration 0, a Claude Code harness subagent (model `claude-opus-5-5`, provider `claude`),
+re-read at their bound loci the passages on which the run's handoff
+(`workflows/reviews/claude-1962-04-revision-2026-12-09/HANDOFF.md`) places its findings, corrected
+the page-boundary note in propers/retrieved.txt (RES-021), and corrected or completed six places in
+this record where the re-reading showed them inexact or short: Jerome's two explanations of Isa 45:8
+(section 4, the Introit row; sections 7.1 and 8.4), Mary's believing in Ambrose (section 4, the
+Communion row) and Anthony's sections 6 and 9 (section 4, two Gospel rows). research/interpretations.md
+was corrected to match (reading 1) and given the agency at Lk 3:5 and the order of grace and asking
+(reading 2). Section 15 gives each lead, what the source says and the verdict. Nothing else in the first run's records was reopened.
+The source-registration stage of the same run registered the 9 December state of Anthony's sermon
+and bound the sources research read that this leaf had not bound (section 15.1).
+
 In this record **read** means that the research stage read the passage in the exact bytes
 named. **Located** means that it was found and not read. A lead is not evidence.
 
@@ -122,7 +135,8 @@ search of the held texts (section 6).
 
 The biblical contexts were read in the Douay and the Clementine: Isa 44:24-45:25, Ps 18 whole,
 Ps 144 whole, Isa 7:1-17, Ps 79 whole, 1 Cor 1:10-4:21, Lk 1:5-80, Lk 3:1-20, Isa 40:1-11, Mt
-1:18-25, Mt 3:1-12 and Mk 1:1-8.
+1:18-25, Mt 3:1-12 and Mk 1:1-8. In the revision, Ps 56:7-8 was read in both, with the Douay's
+table of psalm numbers (section 15).
 
 ### 3.1 Holdings and what was done with them
 
@@ -130,12 +144,12 @@ Ps 144 whole, Isa 7:1-17, Ps 79 whole, 1 Cor 1:10-4:21, Lk 1:5-80, Lk 3:1-20, Is
 | --- | --- | --- |
 | Lk 3:1-6 | Gregory, *Hom. in Ev.* 20.1-7; Origen, *Hom. in Lc.* 21-22 (Jerome's Latin); Ambrose, *Exp. in Lc.* II.67-73; Bede, *In Lc.* I (on 3:1-6); Anthony of Padua, *Dominica IV Adventus* §§1-14. Iteration 3: Chrysostom, *Hom. in Matt.* X.3, on Lk 3:4-6 (NPNF 1/10, CCEL text, read whole; the Greek of PG 57 compared in uncorrected OCR); Cyril of Alexandria, *Comm. in Lc.*, Payne Smith's Sermon VI on 3:1-6, with its notes (the host's modernized English); the *Catena aurea* on Lk 3:3-6 (Oxford English, uncorrected OCR, printed pp. 110-112; its block on 3:6 read again on the page image by source registration, section 13.7); the Zacynthius scholia 104-1, 104-2 (Origen) and 105-1 to 105-3 (Chrysostom, Cyril), in Houghton's English beside the verified Greek. Iteration 4: Chrysostom, *Hom. in Matt.* X.2, on Lk 3:2-3 (the same NPNF 1/10 CCEL text, lines 6145-6213, read whole); Payne Smith's Sermon VI on 3:4-6 in his 1859 printing, printed p. 33 (the registered Internet Archive OCR), to control the host's text | Of the extracts the *Catena aurea* gives on 3:4-6, these were read at their own places: Gregory, Ambrose and Origen on 3:4-5, Chrysostom on 3:5 where the Catena cites his homily on Matthew (the law's hardness turned into the ease of faith), and Chrysostom, Cyril and Gregory on 3:6 (for what each witness of Cyril's comment on 3:6 carries, see section 4). Its Chrysostom extract on 3:3 (printed pp. 109-110, OCR lines 5654-5674) is *Hom. in Matt.* X.2, read at its own place in iteration 4 (section 4). Not read at their own places: two other extracts under Chrysostom's name, on 3:4 (the forerunner's office) and 3:5 (the mountains the haughty, the hills the despairing), which are not in *Hom. in Matt.* X.3 and whose source was not sought; Basil and Gregory of Nyssa on 3:4-5, and, on 3:3, Gregory Nazianzen (no held text was sought for any of them). Nor was the Cyril extract that the Catena gives on 3:4-5 (printed p. 111, OCR lines 5737-5755), under the margin *Cyril. in Esai. 40. lib. 3.* It opens with the objection that Payne Smith prints as Cyril on Luke (Sermon VI, line 219: how shall we prepare the way of the Lord, when so much hinders those who would live well?) and goes on in sentences Payne Smith does not print: some roads are hilly and rugged, others rise and fall, and "this was in a spiritual manner brought to pass by the power of our Saviour". Payne Smith (note 39) omits the extract that follows line 219 as from the commentary on Isaiah. That commentary is not held, so where the Catena's extract passes from one commentary to the other was not checked (iteration 4). Cornelius, *In Lc.* 3 (1908 vol. 4 OCR): held, not read within the bound. Lyra, Denis, Albert: not registered. |
 | Lk 1:28 and 1:42 | Ambrose, *Exp. in Lc.* II.8-9, 15-25; Origen, *Hom. in Lc.* 6-7; Bede, *In Lc.* I (on 1:28, 1:42); Bernard, *Super Missus est* II.11-13, 17 and III.1-8 | Augustine, *Quaestiones evangeliorum*: located by discover, not read. Cornelius on Lk 1: not read, as above. The Zacynthius scholium 44 on Lk 1:42 (a lead in research/context.md): not read; by the source notices of its four parts it carries Origen's fragments on Luke and Severus of Antioch, neither a carrying author here, and Ambrose and Bede already carry the verse. |
-| Isa 7:14 | Jerome, *In Is.* III on 7:14 (English whole; Latin passage held); Bernard, *Super Missus est* II.11; Ambrose, *Exp. in Lc.* II.15, 18 | Aquinas, *Super Is.* 7: no held artifact covers ch. 7. Cyril, Eusebius, Theodoret on Isaiah: not registered. Irenaeus, *Adv. haer.* III.21.4 (a verified passage, and a lead in research/context.md): not read within the bound; Jerome carries the verse and its difficulty for reading 1. |
+| Isa 7:14 | Jerome, *In Is.* III on 7:14 (English whole; Latin passage held); Bernard, *Super Missus est* II.11; Ambrose, *Exp. in Lc.* II.15, 17, 18 | Aquinas, *Super Is.* 7: no held artifact covers ch. 7. Cyril, Eusebius, Theodoret on Isaiah: not registered. Irenaeus, *Adv. haer.* III.21.4 (a verified passage, and a lead in research/context.md): not read within the bound; Jerome carries the verse and its difficulty for reading 1. |
 | Isa 45:8 | Jerome, *In Is.* XIII, the first lemma after the preface (on 45:8), in Vallarsi's Latin as reprinted in PL 24 (Paris, 1865), cols. 459-460 (Vallarsi p. 535), read on page images of the registered PDF (iteration 1); the public-domain English was read first and is an aid only. Rabanus Maurus, *In Gen.* I.11, who applies 45:8b to Mary in passing (verified passage). The search of section 10 | Aquinas on Isa 45: no held artifact covers it. Cyril, Eusebius, Theodoret, Lyra: not registered. Cornelius: no held Isaiah volume. The restricted DCO *Pars 3* typesetting of Book XIII is held and was not opened; it is not the only held Latin. |
 | 1 Cor 4:1-5 | Chrysostom, *Hom. in 1 Cor.* X.5 (on 4:1-2) and XI.1-3 (on 4:3-5), NPNF 1/12 (CCEL text); Anthony of Padua §§8, 14; Rupert, *De div. off.* III.4 | Aquinas, *Super I Cor.*: held only restricted. Cornelius 1908 vol. 7: held, not read within the bound. Lyra: not registered. Ambrose, *De Nabuthae* 66 on 1 Cor 4:4 (a lead in research/context.md): not read within the bound; Chrysostom's homilies X-XI, which expound the lesson verse by verse, carry it. |
 | Ps 18:2 | Augustine, *En. in Ps.* 18 (first exposition) §2, NPNF 1/8 | Augustine's second exposition of Ps 18, Bellarmine, Cassiodorus, the *Expositiones* under Athanasius's name: held or located, not read within the bound. Bernard III.2 quotes Ps 18:6-7, not v. 2 (section 4). |
 | Ps 144:18, 21 | Augustine, *En. in Ps.* 144 §§16-18, NPNF 1/8 | Cassiodorus, Hilary, Chrysostom, Bellarmine on Ps 144: held, not read within the bound. |
-| Ps 79:3 (words of the Collect) | Augustine, *En. in Ps.* 79 §2 and *En. in Ps.* 5 §13 (NPNF 1/8) | Bellarmine on Ps 79:2-4: held, not read again here (bound by the Third Sunday's leaf). |
+| Ps 79:3 (words of the Collect) | Augustine, *En. in Ps.* 79 §2 and *En. in Ps.* 5 §13 (NPNF 1/8); in the revision, *En. in Ps.* 79.2-3 in the Migne Latin (wikisource), where the Collect's words are expounded in section 3 (section 15) | Bellarmine on Ps 79:2-4: held, not read again here (bound by the Third Sunday's leaf). |
 
 NPNF 1/8 prints Augustine's psalms in the Hebrew numbering ("Psalm XIX" is his *En.* 18, "Psalm
 CXLV" his *En.* 144, "Psalm LXXX" his *En.* 79). The loci here use the Vulgate numbers.
@@ -151,7 +165,7 @@ only.
 
 | Element and passage | Witness, locus | Role | What the witness says (checked) |
 | --- | --- | --- | --- |
-| Introit: Isa 45:8 | Jerome, *In Is.* XIII on 45:8 (PL 24, cols. 459-460) | D | *Duplex hujus loci interpretatio est*: either heaven and earth rejoice *Cyro rege, laxante captivos*, or the verse is *proprium capituli hujus principium, ac de adventu Domini prophetari*. On the second, the clouds of Isa 5:6, *ad quas pervenit veritas Dei*, are bidden *ut pluant mundo justum sive justitiam, terraque aperiatur et germinet Salvatorem*; of this the psalm sings *Veritas de terra orta est* (Ps 84:12). *Ego Dominus creavi eum* scandalizes no one *qui illum vermem ac servum et germinatum legerit esse de terra*. He does not say that the earth is the Virgin. |
+| Introit: Isa 45:8 | Jerome, *In Is.* XIII on 45:8 (PL 24, cols. 459-460) | D | *Duplex hujus loci interpretatio est*: either heaven and earth rejoice *Cyro rege, laxante captivos*, or the verse is *proprium capituli hujus principium, ac de adventu Domini prophetari*. On the second, the clouds of Isa 5:6, *ad quas pervenit veritas Dei*, are bidden *ut pluant mundo justum sive justitiam, terraque aperiatur et germinet Salvatorem*; of this the psalm sings *Veritas de terra orta est* (Ps 84:12). *Ego Dominus creavi eum* scandalizes no one *qui illum vermem ac servum et germinatum legerit esse de terra*. He does not say that the earth is the Virgin. Both explanations are reported as others' (*Quidam enim putant … Alii … volunt*); the first has one sentence; what follows the second (Ps 84:12, the Septuagint's mercy and justice, the answer to *creavi eum*) is in his own voice and presupposes it (revision, section 15). |
 | | Rabanus Maurus, *Comm. in Gen.* I.11 (PL 107), on Gen 2:5-7 | C | The earth that no man worked is the Virgin: *Terra mater virgo Domini Maria rectissime accipitur, de qua scriptum est: Aperiatur terra et germinet Salvatorem*; the spring that watered it is the Holy Spirit. An analogue: he expounds Genesis and applies Isa 45:8b in passing. |
 | | Rupert, *De div. off.* III.6 (Ember Wednesday) | L | *Rorate* is the angel's address, by which the Word descended into the Virgin's inner ear *sicut pluvia in vellus* (Judg 6); the clouds are Isaiah and the prophets who rain the Just; the earth is opened by receiving the Word and saying *Ecce ancilla Domini*, and buds forth the Saviour. |
 | | Sicard, *Mitrale* V.3; Durandus, *Rationale* VI.8 (Ember Wednesday) | L | Only part of Rupert's: the Word descends *in aulam credulae virginis, sicut pluvia descendit in vellus*; the heavens and clouds are angels and prophets. Neither names the earth or *Ecce ancilla* (Sicard, PL 213 OCR lines 15329-15333; Durandus, Lyon 1612 OCR lines 1870-1874, reread in iteration 2). Durandus repeats Sicard. |
@@ -159,7 +173,7 @@ only.
 | Introit verse: Ps 18:2 | Augustine, *En. in Ps.* 18 (I) §2 | D | "The heavens" are the righteous Evangelists, in whom God dwells as in heaven, setting forth the glory of Christ; the firmament shows the deeds of the Lord's power. |
 | | Bernard, *Super Missus est* III.2 | C | Quotes Ps 18:6-7 (the bridegroom, the giant running his course *a summo cælo*) for the King who outran his angel to the Virgin. This is the Introit's psalm but not its verse; it is context only. |
 | Collect: the words of Ps 79:3 | Augustine, *En. in Ps.* 5 §13 | C | *Excita potentiam tuam et veni* is said prophetically: the psalmist saw that he would come. |
-| | Augustine, *En. in Ps.* 79 §2 | C | He reads the same words of the risen Christ: crucified in weakness, "rise Thou in power". This is the psalm, not the prayer. No Father expounds the Collect. |
+| | Augustine, *En. in Ps.* 79 §2 (NPNF; section 3 in the Latin, section 15) | C | He reads the same words of the risen Christ: crucified in weakness, "rise Thou in power". This is the psalm, not the prayer. No Father expounds the Collect. |
 | | Guéranger, *Liturgical Year* I, p. 247 | L | The Church fears that her sins keep the Spouse from visiting her and prays that mercy remove the obstacle. |
 | | Schuster, p. 353 | L | Our unworthiness would deserve that he delay; the gift of the Incarnation is wholly gratuitous. |
 | Epistle: 1 Cor 4:1-2 | Chrysostom, *Hom. in 1 Cor.* X.5 | D | "Ministers of Christ": do not take a name from the servants. "Stewards": the things are not to be given to all. Faithful means not to appropriate the master's goods; "what hast thou which thou didst not receive?" (4:7). |
@@ -184,13 +198,13 @@ only.
 | Lk 3:4 | Gregory 20.3; Bede | D | Whoever preaches right faith and good works prepares the way of the Lord to the hearts of the hearers. |
 | | Origen, *Hom. in Lc.* 21 | D | The way is prepared within, in the heart: *Magnum est cor hominis, et spatiosum, et capax, si tamen mundum fuerit*. |
 | | Ambrose II.73 | D | *Vox praecedit inferior, verbum sequitur, quod praecellit.* |
-| | Anthony §§5-7 | D | The voice is the preacher, the one crying is Christ, the desert his cross. The way is prepared by contrition, confession and satisfaction (Isa 9:1). |
+| | Anthony §§5-7 | D | The voice is the preacher, the one crying is Christ, the desert his cross. The way is prepared in three days (Isa 9:1; Exod 3:18): first *gratiae infusione, quae primo praevenit peccatorem*, the mind lightened in contrition; then confession; then satisfaction. *Haec est via, per quam Dominus venit ad animam. Beatus qui sic parat. "Paratum," inquit, "cor meum, Deus" (Ps 56,8)*: Vulgate 56:8 is Hebrew 57:8, English 57:7 (§6; revision, section 15). |
 | | Chrysostom, *Hom. in Matt.* X.3 (NPNF 1/10) | D | Exegesis of Matt 3:3, Matthew's quotation of the same words of Isaiah; he expounds Lk 3:4 only in Matthew's words (section 13.7; row `chrysostom-matthew-10-3-npnf`). Prophet and Baptist say one thing: John came "making a way and preparing beforehand, not bestowing the gift, which was the remission, but ordering in good time the souls of such as should receive the God of all". (Iteration 3.) |
 | | Cyril, *Comm. in Lc.*, Payne Smith's Sermon VI | D | "Prepare ye the way of the Lord" is "Make ready for the reception of whatever Christ may wish to enact: withdraw your hearts from the shadow of the law"; the straight path is the soul kept as straight as it was made. Payne Smith (note 38) doubts that the latter part of this extract is Cyril's. (Iteration 3.) |
 | Lk 3:5 | Gregory 20.3-6; Bede | D | Valleys are the humble, mountains the proud; the Gentiles are filled and Judaea brought low. The crooked made straight are unjust hearts directed to justice; the rough made plain are angry minds made mild by grace. |
 | | Chrysostom, *Hom. in Matt.* X.3 (NPNF 1/10; the Greek of PG 57 in OCR agrees in substance) | D | Luke, "not repeating the exordium, and so passing on, but setting down likewise all the prophecy", gives 3:5-6. The filling and the levelling signify "the exaltation of the lowly, the humiliation of the self-willed, the hardness of the law changed into easiness of faith. For it is no longer toils and labors, saith he, but grace, and forgiveness of sins". The crooked are "our whole corrupt life, publicans, harlots, robbers, magicians", who afterwards walked in the right way (Mt 21:31); the wolf and the lamb of Isa 11:6 say the same. The Zacynthius scholium 105-1 carries the last part under his name. (Iteration 3.) |
 | | Origen, *Hom. in Lc.* 22 | D | The valleys are filled by the Saviour's coming, not by John. *Quid enim tibi prodest, si Christus quondam venit in carnem, nisi quoque ad tuam animam venerit? Oremus ut illius quotidie nobis adventus fiat.* The Zacynthius scholia 104-1 and 104-2 carry Greek extracts of this homily: the mountains are the opposing powers, the valleys people filled with good deeds (read in iteration 3; context only). |
-| | Anthony §§9-13 | D | The valley is humility, filled with the grain of wheat; *Beata Maria, quia vallis, ideo plena fuit*; the mountains are pride of heart, the hills pride in deed. |
+| | Anthony §§9-13 | D | The valley is humility, filled with the grain of wheat; *Beata Maria, quia vallis, ideo plena fuit*; the mountains are pride of heart, the hills pride in deed. §9 goes on: *Soli humiles implebuntur illa ubertate* that the Lord promises in Lev 26:4, *Dabo vobis pluvias temporibus suis*; *Dat Dominus pluvias, cum gratiam compunctionis infundit* (with Isa 30:23). His rain is the grace of compunction, not Jerome's Just One (revision, section 15). |
 | Lk 3:6 | Gregory 20.7; Bede | D | *Quia omnis caro accipitur omnis homo, salutare Dei, videlicet Christum, in hac vita omnis homo videre non potuit*: so the prophet looks to the last judgment, where elect and reprobate will see him alike. Gregory passes from this at once to 3:7, the wrath to come. |
 | | Chrysostom, *Hom. in Matt.* X.3 (NPNF 1/10; the Greek of PG 57 in OCR agrees in substance) | D | The verse is the cause of what 3:5 foretells: "Next he states the cause of these things, saying, 'All flesh shall see the salvation of God;' no longer Jews and proselytes only, but also all earth and sea, and the whole race of men." Joined to Isa 11:10 (the Gentiles shall trust in him), it is "everywhere declaring that the power and knowledge of these our Gospels would be poured out to the ends of the world, converting the human race, from a brutish disposition and a fierce temper to something very gentle and mild". The Zacynthius scholia 105-1 and 105-2 carry these sentences under his name; 105-1 lacks "all earth and sea". (Iteration 3.) |
 | | Cyril, *Comm. in Lc.*, Payne Smith's Sermon VI (his English of Mai's catena; the 1859 printing, p. 33, reads the same, iteration 4); Zacynthius scholium 105-3 | D | Payne Smith's extract on 3:6 has two parts. It opens: "And all flesh did see the salvation of God, even of the Father: for He sent the Son to be our Saviour. And in these words by 'flesh,' man generally is to be understood, that is, the whole human race." It goes on: "no longer Israel only, but all flesh"; the Lord did not save one nation only but "embraced within His net the whole world", and the remnant of Israel is saved with the nations (Ps 85:9, Deut 32:43). The Greek scholium under Cyril's name carries only the second part, from "no longer Israel only" (Houghton: "No longer just Israel, but 'all flesh'") to the remnant and Moses; it lacks the two opening sentences. Only the second part, then, is attested by two witnesses as Cyril's comment on Luke. (Iteration 3; corrected in iteration 4.) |
@@ -210,7 +224,7 @@ only.
 | | Honorius IV.102 | L | In the Offertory and Communion the Virgin is greeted, through whose childbearing the world is saved. |
 | Secret | Schuster, p. 355 | L | *Devotio* is consecration by vow, not piety; strictly, baptism, profession and ordination. No Father expounds the prayer. |
 | Communion: Isa 7:14 | Jerome, *In Is.* III on 7:14 | D | A sign must be new and wonderful; if a young woman gives birth, what sign is it? *Alma* is ambiguous, "young woman" and "hidden"; with emphasis it is a hidden virgin, guarded by her parents; and so far as his memory serves he never read it of a married woman (*quantum cum mea pugno memoria, numquam me arbitror alma in muliere nupta legisse*). "Emmanuel" is called now by the house of David, freed from two kings; Matthew's "they shall call" follows the sense. He rejects the reading of Hezekiah by the reigns' arithmetic. |
-| | Ambrose II.15, 18 | D | Mary had read *Ecce virgo in utero accipiet* and believed that it would happen; she had not read how, and asked. |
+| | Ambrose II.15, 17, 18 | D | Mary had read *Ecce virgo in utero accipiet* and believed that it would happen (II.15: *Legerat hoc Maria, ideo credidit futurum*; II.17: *faciendum esse crediderat*, and so *Beata quae credidisti*); she had not read how, and asked (II.15, 18). II.18 itself says only that she had read that a virgin would bear and not how; her believing is not in II.18 (revision, section 15). |
 | | Bernard, *Super Missus est* II.11 | D | One Spirit spoke in all the prophets: the bush, Aaron's rod, Gideon's fleece and dew, the strong woman, Jeremiah's woman compassing a man, and *apertissime* Isaiah's virgin and Emmanuel; Gabriel at last showed her. |
 | | Schuster, p. 355 | L | Emmanuel names an indissoluble friendship between God and man. |
 | Postcommunion | Schuster, p. 355 | L | Frequent communion increases the grace we need to continue in the way. No Father expounds the prayer. |
@@ -263,7 +277,7 @@ treat all ten elements of the 1962 Mass.
 | Honorius, *Gemma animae* IV.102 (PL 172, OCR lines 57521-57537) | Gradual, Alleluia, Gospel *parate viam*, Offertory, Communion | Introit *Memento nostri*, sung in the person of the doctors who preach the second coming; Epistle with *Dominus prope est* (Phil 4) | The Sunday was vacant for the ordinations; the moderns sing *Memento*. The OCR loses the line on the Collect; the page image was not read. |
 | Sicard, *Mitrale* V.4 (PL 213, OCR lines 15687-15730); V.3 for Ember Wednesday (OCR lines 15320-15345) | Gradual *Prope est*; on Ember Wednesday *Rorate*, *Prope est*, *Ave Maria* (*secundum quosdam*), *Ecce virgo* | Gospel *Miserunt Judaei* (John 1) | The Sunday is *vacans*: it borrows *Rorate* because the Pope was occupied with the ordinations of the day before, or because no saint could be assigned a station for a mystery John could not unloose. |
 | Durandus, *Rationale* VI.11 (Lyon 1612, OCR lines 2080-2257); VI.8 for Ember Wednesday | Borrowed *Rorate*; Epistle *Sic nos existimet* "in some churches" | Gospel *Miserunt*; in others Epistle *Gaudete* (Phil 4); Introit *Memento* in some churches | Four reasons for *Dominica vacans*: John unworthy to unloose the mystery, so no station; the borrowed *Rorate* for the ordinations; the number of Advent's days; the Pope's almsgiving. |
-| Anthony of Padua, *Sermones*, *Dominica IV de Adventu* (santantonio.org Latin, fetched 2026-12-06) | Gospel Lk 3:1-6 and Epistle 1 Cor 4:1-5, expounded whole and joined clause to clause | Introit *Memento nostri, Domine* (§2, §10) | Section 4. He divides the Gospel into the excellence of preaching (3:2-4) and the valley of humility (3:5-6) and joins each to a part of the Epistle. |
+| Anthony of Padua, *Sermones*, *Dominica IV de Adventu* (santantonio.org Latin, fetched 2026-12-06; sections 6, 8 and 9 read again in the response of 2026-12-09, section 15) | Gospel Lk 3:1-6 and Epistle 1 Cor 4:1-5, expounded whole and joined clause to clause | Introit *Memento nostri, Domine* (§2, §10) | Section 4. He divides the Gospel into the excellence of preaching (3:2-4) and the valley of humility (3:5-6) and joins each to a part of the Epistle. |
 | Guéranger, *Liturgical Year* I, pp. 243-252 (1870 English) | All ten elements | None | Section 4. The Offertory: "Give us, O Mary, this God, who fills thee with himself"; the Communion fits the Church "since that same God, who made Mary his Tabernacle, has this instant visited her". |
 | Schuster, *Sacramentary* I, pp. 352-356 | All ten elements | None | The compilation and the station: the Mass once concluded the night vigil at St Peter's; the second stational Mass at the Holy Apostles came later. |
 
@@ -278,8 +292,12 @@ one. This is history of the formulary, not a reading of it, and no reading rests
    Vallarsi's note that Victorius preferred *justitia*), and in his exposition he gives both,
    *justum sive justitiam*. The Introit stops before *et justitia oriatur simul: ego
    Dominus creavi eum*, which Jerome defends: *non scandalizabitur ad nomen creaturae, qui illum
-   vermem ac servum et germinatum legerit esse de terra*. Consequential for reading 1: the person rained
-   down is the Christological reading; the Missal's cut keeps only the person.
+   vermem ac servum et germinatum legerit esse de terra*. Consequential for reading 1. Bound (revision,
+   section 15): Jerome does not rest either explanation on the word *justum*, and he does not say
+   whether it names a person; *justum* can be masculine or neuter, and he glosses it *sive
+   justitiam*. His answer to *creavi eum* takes the one created as Christ, without saying whether
+   *eum* looks back to *justum* or to *Salvatorem*. That the Christological reading rests on the
+   person, and that the Missal's cut keeps only the person, is this record's judgment, not his.
 2. **Isa 7:14, *virgo* and *vocabitur*.** Jerome works through *alma* (not *bethula*; an
    ambiguous word, "young woman" and "hidden", which with emphasis is a hidden virgin; so far as his
    memory serves, never read of a married woman), the sign's novelty, and the verb: the Hebrew *carathi*
@@ -375,7 +393,11 @@ Schuster: Paul defending his apostleship, and the faithful slow to judge themsel
 Chrysostom's argument and says where the others narrow the reference.
 
 ### 8.4 Isa 45:8: Cyrus or the Lord
-Jerome reports both and does not choose in that place; his following exposition of 45:9ff argues
+Jerome reports both as others' views (*Quidam enim putant … Alii … volunt*) and does not reject the
+first in that place. He gives the Cyrus explanation one sentence. The second he develops: the clauses
+up to *germinet Salvatorem* still depend on *Alii … volunt*, but the Ps 84:12 join, the Septuagint's
+alternative and the answer to *ego Dominus creavi eum* from the one who is worm, servant and sprung
+from the earth are in his own voice and make sense only of Christ (revision, section 15); his following exposition of 45:9ff argues
 against referring the promises to Cyrus or Zerubbabel. The medieval liturgists read the Introit only
 of the Incarnation.
 
@@ -873,3 +895,99 @@ rebound binding 68 from the PL 24 segment to the checked passage of Jerome on Is
 is a Father's or saint's exegesis of an appointed passage; `context` and `lead` are what they say.
 The notable-and-quotable and interpretive-proposal audits are not needed under the three-document
 contract.
+
+## 15. Revision of 9 December 2026: the handoff's leads at their loci
+
+Research stage, iteration 0, of revision run `307e03ee211a6724`, 9 December 2026. Every finding in
+the handoff was taken as a lead. The loci it rests on were read again in the bytes named; each
+tracked file's SHA-256 was recomputed and matched its record: Jerome's checked PL 24 transcription
+on Isa 45:8 (`b0e292b4…`), Ambrose's Book II (`4084596e…`), Bernard's PL 183 passage III.4, Gregory's
+homilies (`dc25dd69…`), Schuster's machine text (`e78f3515…`), the NPNF 1/12 text of Chrysostom
+(`10a3454d…`), the Clementine and Douay verse texts and the Douay psalm-numbering table. Two
+restricted pages were fetched again, their bytes kept out of Git:
+
+- **Anthony of Padua, *Dominica IV de Adventu*** (santantonio.org, the registered `source_url`),
+  2026-12-09: 80,740 bytes, SHA-256 `8b8c33d1c75de701c88ede81c858e8e3045f3fe6f9c2dd22118b05be3217dee6`.
+  The registered state (`…advent-4-5aee1bd5`) is 80,731 bytes; the page is dynamic, as the Ordo
+  pages are, and the registered bytes were not retained, so the two states were not compared byte
+  for byte. The 9 December response carries the whole sermon, themata and sections 1-14; sections
+  6, 8 and 9 were read in it. Binding 62 is unchanged; whether to register this state is for source
+  registration.
+- **Denzinger, *Enchiridion*** (patristica.net, the registered `source_url`), 2026-12-09: 2,333,435
+  bytes, SHA-256 matching the registered artifact. Canons 3-5 of the Second Council of Orange (DH
+  373-375) were read in it. Bound as binding 89 (context).
+
+| Lead | Locus read | What the source says | Verdict |
+| --- | --- | --- | --- |
+| RES-021 | 1962 Missal pull, propers/retrieved.txt (PULL 1) | No. 94, the Offertory, stands before the form feed that opens printed p. 15; p. 15 begins with the Secret (95) under the running head *In vigilia Nativitatis Domini*. research/context.md read the page images again the same day and found the same. | Holds. The boundary note now says printed p. 14 carries nos. 88-94 and p. 15 nos. 95-97; the pull bytes are unchanged. |
+| WEB-003 | Anthony §6; Clementine Ps 56:7-8; Douay Ps 56:7-8; Douay psalm-numbering table | Anthony quotes *Paratum … cor meum, Deus (Ps 56,8)*. The table gives Vulgate 56:2-12 as Hebrew 57:2-12 and English 57:1-11. Vulgate 56:7 (Hebrew 57:7) is *Laqueum paraverunt pedibus meis*, the snare laid for the psalmist's feet. | Holds. In the study's Hebrew numbering the verse is Heb. 57:8. |
+| SYN-004 | Ambrose, *Exp. in Lc.* II.24 | *nunc floret, nunc fructificat in nobis, nunc rediviva corporis resurrectione reparatur*: three presents. | Holds. A future tense under his name misstates him; research/interpretations.md (reading 1, Anagogical) already keeps the present. |
+| HOM-007 | Clementine and Douay Lk 1:28 | *Ave gratia plena: Dominus tecum*; "Hail, full of grace, the Lord is with thee". Neither names Mary; the name is the antiphon's (propers/verified.md). | Holds. |
+| HOM-008 | Gregory 20.3, 20.5; Anthony §8; Chrysostom, *Hom. in 1 Cor.* XI.2 | Gregory: whoever preaches right faith and good works *venienti Domino ad corda audientium viam parat, ut haec vis gratiae penetret*; *in adventu ergo Redemptoris* the valleys were filled and the mountains brought low; *donum humiles accipiunt, quod a se corda superbientium repellunt* (20.5). Anthony §8 joins the Epistle's first verse to the Gospel's first clause: the ministers and dispensers are *praelati et praedicatores* who preach the baptism of penance, and he closes the clause praying to be cleansed *qua viam illi parare … valeamus*. Chrysostom: Paul spoke "not to exalt himself, but to humble others, and to keep down those who were rising up out of their places". | Holds. Paul's words aim at humbling the Corinthians (Chrysostom), and Paul as a minister of the word stands among the preachers who prepare the way (Anthony §8, a join Anthony makes himself); the bringing low is at the Lord's coming (Gregory). The handoff's repair agrees with all three. |
+| HOM-002, HOM-005 | Anthony §6; the Collect (propers/verified.md); Orange, canons 3-5 (DH 373-375) | Anthony: the first day of the way is *gratiae infusione, quae primo praevenit peccatorem*, then contrition, confession, satisfaction. The Collect asks *per auxilium gratiae tuae*. Canon 3: whoever says that grace is conferred at man's calling upon God, *non autem ipsam gratiam facere, ut invocetur a nobis*, contradicts Isa 65:1 (Rom 10:20); canon 4, the will to be cleansed is wrought in us by the Spirit; canon 5, so is the beginning of faith. | Holds. A sentence that makes the proud man's asking his own first step reverses the order that Anthony and the Council give. HOM-005 (the repeated sentence) is a matter of wording and needs no evidence. |
+| HOM-001 | propers/verified.md, English, Collect (Lasance 1945, p. 130, read on the page image by the first run; not re-read on the image here) | "Bestir, O Lord, Thy might, we beseech thee, and come; and with great power come to our aid, that, by the help of Thy grace, …". | Holds on the controlling record: the homily's quotation drops "and with great power come to our aid" without a mark. |
+| STU-014 | Schuster, *The Sacramentary* I, p. 353 (machine text, lines 19797-19799; the page marker "353" at line 19788; not read on the page image) | "it rather resembles a little plant, which, watered by the dews of heaven and kissed by the warm rays of the day-star, grows and flourishes in despite of every obstacle." | Holds. "like" is not Schuster's. |
+| STU-012 (1), HOM-003 | Jerome, *In Is.* XIII on 45:8 (PL 24, cols. 459-460, checked transcription) | *Duplex hujus loci interpretatio est. Quidam enim putant … Alii a superioribus separant et … volunt … de adventu Domini prophetari, quod imperetur nubibus … ut pluant mundo justum sive justitiam, terraque aperiatur et germinet Salvatorem.* Then, in his own voice: *De qua in Psalmis canitur: Veritas de terra orta est* (Ps 84:12), the Septuagint's mercy and justice, and *non scandalizabitur ad nomen creaturae, qui illum vermem ac servum et germinatum legerit esse de terra*. | STU-012 (1) holds: Jerome rests neither explanation on *justum*, and keeps *justum sive justitiam*. HOM-003 holds in part: "some read" is literally true of both explanations, which he reports as others' views, but he gives the Cyrus explanation one sentence and develops the second in sentences of his own. "Jerome sets out the reading … and he develops it" is supported; the clouds' and earth's clauses themselves are within the reported view. |
+| STU-012 (2) | Ambrose II.15, 17, 18; Bernard III.4 | II.15: *Legerat hoc Maria, ideo credidit futurum: sed quomodo fieret, ante non legerat*. II.17: *faciendum esse crediderat … Beata quae credidisti*. II.18: *legerat enim quia virgo generaret, sed non legerat quemadmodum generaret*, nothing of belief. Bernard III.4: God is with the good *propter concordiam voluntatis*, and with Mary *tanta … consensio … ut illius non solum voluntatem, sed etiam carnem sibi conjungeret*; Bernard does not join this to her believing what she had read. | Holds. Her believing is II.15 and II.17; joining Bernard's agreement of will to Ambrose's belief is the study's link. research/interpretations.md had the same slip (reading 1, Ambrose and Moral) and is corrected. |
+| STU-012 (3) | — | A matter of wording; no source is in question. | Authoring. |
+| SYN-002 | Gregory 20.3 | *in fide Mediatoris Dei et hominum hominis Christi Jesu et gentilitas plenitudinem gratiae accepit, et Judaea per errorem perfidiae hoc unde tumebat perdidit*. | Holds: the clause is Gregory's. |
+| HOM-004 | Gregory 20.6 | *aspera in vias planas immutantur cum immites atque iracundae mentes per infusionem supernae gratiae ad lenitatem mansuetudinis redeunt*: of the rough ways, not of the mountains (which are 20.3). | Holds. |
+| HOM-006 | Anthony §9; Gregory 20.3 | Anthony: *Soli humiles implebuntur illa ubertate* (Lev 26:4, *Dabo vobis pluvias*); *Dat Dominus pluvias, cum gratiam compunctionis infundit*. Gregory, already quoted in the homily: *A montibus namque aqua dilabitur … fontes in convallibus surgunt*. | Holds. Anthony's rain is the grace of compunction, distinct from Jerome's Just One; a link of the Introit's rain to the valleys may cite him only with that distinction, and remains the preacher's own if joined to Jerome's rain. |
+| HOM-009 | Chrysostom, *Hom. in 1 Cor.* XI.2-3 (NPNF 1/12, CCEL text, lines 5208-5320) | XI.2: "I judge myself unworthy of being judged by you … by any one else"; he "deposes himself also from this right of judging". XI.3: one may sin "not … knowing that they were sins"; "Ought we not to judge ourselves and our own misdeeds? Yes surely"; teachers may rebuke "in the case of open and confessed sins, and that with fitting opportunity, and even then with pain and inward vexation"; "Judgment is His, not thine". | Every point the homily gives him is in XI.2-3. The finding is one of voice, not of fact. |
+| SYN-003 | Gregory 20.3; Chrysostom, *Hom. in Matt.* X.3 | Gregory quotes Lk 14:11, which ends *exaltabitur*; he does not mention Isaiah's wording. Chrysostom's 3:5 is "the exaltation of the lowly, the humiliation of the self-willed". | The handoff's second suggestion, that Gregory "alone" keeps Isaiah's word, is not supported: Chrysostom too speaks of exaltation. That Gregory's account "keeps" Isaiah's word describes what his quotation contains, not anything he says about Isaiah. |
+| SYN-005, STU-013, STU-015, WEB-004 | `author-standing-v1.toml` (row `thomas-aquinas`, name "Thomas Aquinas") | The standing file's name for the Catena's compiler is "Thomas Aquinas" (STU-013). The others are wording, manifest and audit matters. | No evidence in question. |
+
+**Shared records named by the handoff.** None was edited. Two bear on this leaf's own records:
+
+- The shared Ambrose passage `…luke-1-28-29` has `locus = "2.8"` and runs through section 9.
+  This leaf cites *gratia plena* as II.9, which is right: in the Book II text the sentence *Bene
+  enim sola gratia plena dicitur* stands in section 9.
+- Augustine on Ps 79: in the Migne Latin (the shared wikisource passages `79.2` and `79.3`)
+  *Excita potentiam tuam, et veni* is expounded in section 3, under *[vers. 3.]*; NPNF 1/8, which
+  abridges, carries it in its section 2. This leaf's binding 41 and row `augustine-psalm-79` cite
+  NPNF's section 2 (that edition's number); in the Latin it is 79.3. No reader-facing text of the
+  leaf cites Augustine on Ps 79.
+
+**Not done.** Lasance's p. 130 and Schuster's p. 353 were not re-read on page images. Jerome's
+exposition of 45:9ff, which section 8.4 cites from the first run, was not re-read. The chronology
+record is unchanged, so `research/chronology-table.tex` was not regenerated.
+
+### 15.1 What source registration did (2026-12-09)
+
+The source-registration stage (iteration 0) of revision run `307e03ee211a6724`, a Claude Code
+harness subagent (model `claude-opus-5-5`, provider `claude`), recomputed the size and SHA-256 of
+both responses research fetched; each matches what section 15 records. It read Denzinger's canons
+3-5 of Orange (DH 373-375) and Anthony's sections 6, 8 and 9 in locally extracted text, and
+confirmed that the 9 December response carries the whole sermon, themata, exordium and sections
+1-14 to the closing *Amen. Alleluia*. It read Ps 56:7-8 in the tracked Clementine and Douay verse
+texts and the Douay numbering table, and Augustine's *En. in Ps.* 79.2-3 in the tracked Migne
+Latin, each file's SHA-256 matching its record. Each reads as section 15 says. Anthony cites Lev
+26:3-4, not 26:4 alone.
+
+Registered:
+
+- `edition.anthony-of-padua.sermons-for-sundays-and-festivals.2026-12-09-basilica-latin`, artifact
+  `…advent-4-8b8c33d1` (80,740 bytes, restricted, bytes not retained). The response carries
+  per-response form tokens; the 6 December bytes were not retained, so where the two states differ
+  was not established. The 6 December artifact (binding 62) stays the witness of the whole-sermon
+  reading of the first run and keeps its pin.
+
+Bound in research/source-bindings.toml, with rows in research/source-dispositions.toml:
+
+- 90, the 9 December state of Anthony's sermon at sections 6, 8 and 9 (reception): deferred, as
+  binding 62 is, for want of a public-domain Latin witness (restricted text, no passage).
+  It carries no `loci` field, as binding 62 carries none: the work's shared `locus_pattern`
+  admits only sections of the eleventh and twelfth Sundays after Pentecost and refuses any address
+  in this sermon. That is the shared-record defect the handoff names for Anthony; the sections read
+  are stated in the binding's context.
+- 91, Augustine, *En. in Ps.* 79.2-3 in the Migne Latin (context): admitted through the existing
+  passage `passage.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.79.3`.
+- 92 and 93, Ps 56:7-8 in the Clementine and the Douay (context): not commentary.
+- Binding 26, the Douay numbering table, now names Psalm 56 in its context; its row is resealed.
+
+Denzinger (binding 89) was already bound by research; its fingerprint and digest were checked.
+Every other text research reread is already bound at the loci read (Jerome, binding 68; Ambrose
+II.15, 17, 18 and 24, binding 29; Bernard III.4, binding 34; Gregory 20.3-6, binding 27; Schuster
+p. 353, binding 48; Chrysostom XI.2-3, binding 40, and *Hom. in Matt.* X.3, binding 77; Lk 1:28,
+bindings 18 and 24). No passage was cut and no Scripture edge was added: every text newly bound is
+restricted, Bible text, or already admitted. No shared record was edited.

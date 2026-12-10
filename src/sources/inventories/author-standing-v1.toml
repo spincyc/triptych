@@ -1058,6 +1058,42 @@ basis_sources = ["https://nominis.cef.fr/contenus/saints/573/Saint-Avit-de-Vienn
 confession = "Catholic"
 
 # ---------------------------------------------------------------------------
+# A lane author `standing` reported, added 2026-12-09
+#
+# Alphonsus Liguori is named as a lane author by the Claude 1962 Twenty-first
+# Sunday after Pentecost manifest and in support by the Claude postconciliar
+# Fourth Sunday of Advent, Year B study; Hippolytus and Pius XI by the Claude
+# 1962 Christ the King manifest. Hippolytus's row was added the same day in
+# the Wave 6 block below; it carries this block's note on his Logos theology.
+# The Catholic Encyclopedia articles and the Holy See's Italian biography of
+# Pius XI were fetched whole with curl on 2026-12-09 and read locally, each
+# confirmed by its own title and, for the encyclopedia, its citation line. The
+# biography records no cause opened for Pius XI.
+# ---------------------------------------------------------------------------
+
+[[persons]]
+id = "alphonsus-liguori"
+namespaces = ["alphonsus-liguori"]
+name = "Alphonsus Liguori"
+names = ["Alphonsus Liguori", "Alphonsus Maria de Liguori", "Alphonsus de Liguori", "Saint Alphonsus Liguori", "St Alphonsus Liguori"]
+died = "1 August 1787"
+standing = "doctor"
+standing_basis = "Bishop and founder of the Redemptorists, 'Born at Marianella, near Naples, 27 September, 1696; died at Nocera de' Pagani, 1 August, 1787'; he 'was declared \"Venerable\", 4 May, 1796; was beatified in 1816, and canonized in 1839. In 1871, he was declared a Doctor of the Church' (Catholic Encyclopedia, 'St. Alphonsus Liguori', vol. 1, 1907). The Catholic Encyclopedia's 'Doctors of the Church' records the same act: 'Pius IX gave the honour to St. Hilary (1851) and to two more modern saints, St. Alphonsus Liguori (1871) and St. Francis de Sales (1877).'"
+basis_sources = ["https://www.newadvent.org/cathen/01334a.htm", "https://www.newadvent.org/cathen/05075a.htm"]
+confession = "Catholic"
+
+[[persons]]
+id = "pius-xi"
+namespaces = ["pius-xi"]
+name = "Pius XI"
+names = ["Pius XI", "Pope Pius XI", "Achille Ratti", "Pio XI"]
+died = "10 February 1939"
+standing = "ecclesiastical-writer"
+standing_basis = "Achille Ratti, born at Desio on 31 May 1857, elected Pope on 6 February 1922 as Pius XI, died on 10 February 1939 (the Holy See's biography, 'Pio XI (1857-1939)'). The biography records no beatification, decree of heroic virtue or cause, so none of the higher standings applies; his teaching as Pope is cited for what it is, not for a personal standing."
+basis_sources = ["https://www.vatican.va/content/pius-xi/it/biography/documents/hf_p-xi_bio_20070330_biography.html"]
+confession = "Catholic"
+
+# ---------------------------------------------------------------------------
 # Patristic Old Testament commentators added 2026-12-08 (Wave 6).
 # Each cited Catholic Encyclopedia page was fetched whole with curl on
 # 2026-12-08 and read locally before recording the entry.
@@ -1113,6 +1149,7 @@ standing = "saint"
 standing_basis = "The Catholic Encyclopedia ('St. Hippolytus of Rome', 1910) records from the Chronography of 354 and Pope Damasus's epitaph that presbyter Hippolytus was banished to Sardinia with Bishop Pontian in 235, reconciled with the Catholic Church before his death (c. 236), and is commemorated as a martyr on 13 August in the Roman Calendar."
 basis_sources = ["https://www.newadvent.org/cathen/07360c.htm"]
 confession = "Catholic"
+notes = "Antipope against Callistus and reconciled before his martyrdom. The 'Fathers of the Church' article says his theology 'makes the Word proceed from God by His Will', and that he 'taught the same division of the Son from the Father as traditional'; a study does not cite him for the procession of the Word."
 
 [[persons]]
 id = "methodius-of-olympus"
