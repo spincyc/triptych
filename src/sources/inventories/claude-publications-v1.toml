@@ -3,9 +3,9 @@ record_type = "publication-source-inventory"
 provider = "claude"
 audited_on = "2026-12-09"
 discovery_rule = "src/claude/**/main.tex"
-publication_count = 82
-source_surface_file_count = 3468
-snapshot = "sha256:4b6edcb8474aaf9e6412e7cfaf08367867955612d1643c20d126bf14f48b1dd3"
+publication_count = 83
+source_surface_file_count = 3489
+snapshot = "sha256:5c8298799e31849d3f9f7cca40af4549fed467a87c3f6d9424d327c2d8c74ed4"
 
 [[owners]]
 id = "owner.articles.faith.four-last-things"
@@ -1007,6 +1007,17 @@ inventory_state = "sources-categorized"
 source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "scripture", "secondary"]
 [[documents.record_owners]]
 id = "theology/mariology/rosary"
+relationship = "local"
+
+[[documents]]
+id = "theology/mariology/rue-du-bac"
+main = "src/claude/theology/mariology/rue-du-bac/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["canon-law", "finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "prayer-devotional", "secondary"]
+[[documents.record_owners]]
+id = "theology/mariology/rue-du-bac"
 relationship = "local"
 
 [[documents]]
@@ -21599,6 +21610,132 @@ path = "src/claude/theology/mariology/rosary/web-edition.toml"
 sha256 = "c56b2ee2b382a560dd74e779a6f870118604c455656b48e875ed1e704a552d6f"
 kind = "rendered-content"
 owners = ["theology/mariology/rosary"]
+
+[[files]]
+path = "src/claude/theology/mariology/rue-du-bac/format.tex"
+sha256 = "2cb23b7a28fc84d5e122d46292db1fcf917cc8c6ea7f1a4b02e077cbba331608"
+kind = "rendered-content"
+owners = ["theology/mariology/rue-du-bac"]
+
+[[files]]
+path = "src/claude/theology/mariology/rue-du-bac/main.tex"
+sha256 = "61d7b83fd6feefe7a4389aaff4b7430207ac4ecb9c28224eb6f9c4e55adccc89"
+kind = "publication-main"
+owners = ["theology/mariology/rue-du-bac"]
+
+[[files]]
+path = "src/claude/theology/mariology/rue-du-bac/publication.toml"
+sha256 = "0567e33212ee13a9f2b388b11bdb25f5be53f6daa0fb4c942066937e52c96160"
+kind = "publication-contract"
+owners = ["theology/mariology/rue-du-bac"]
+
+[[files]]
+path = "src/claude/theology/mariology/rue-du-bac/research/cold-review.md"
+sha256 = "4df73d0be0a417d2a8930bf0447c6202755824e7760b08ede116e6b85fd34a2e"
+kind = "research-record"
+owners = ["theology/mariology/rue-du-bac"]
+
+[[files]]
+path = "src/claude/theology/mariology/rue-du-bac/research/corpus-status.md"
+sha256 = "e3960abeb42ac47690f383fc823559d5fa6c04098e094dca03fbde05a0b17ede"
+kind = "research-record"
+owners = ["theology/mariology/rue-du-bac"]
+
+[[files]]
+path = "src/claude/theology/mariology/rue-du-bac/research/scope.md"
+sha256 = "8e6106094b191f8157d4a67ae6ed778ff86bc53dc40a0c6fdb515b2b1ba2d954"
+kind = "research-scope"
+owners = ["theology/mariology/rue-du-bac"]
+
+[[files]]
+path = "src/claude/theology/mariology/rue-du-bac/research/source-audit.md"
+sha256 = "c51ce640ed62aacf320f1ba75f41ff86f9c969872a0936940af238330e212bc3"
+kind = "legacy-source-audit"
+owners = ["theology/mariology/rue-du-bac"]
+
+[[files]]
+path = "src/claude/theology/mariology/rue-du-bac/research/source-bindings.toml"
+sha256 = "4f3be6b1f15efd435c29dca2fe2eceaf68997369e52c81030e838164e771bb4f"
+kind = "source-binding"
+owners = ["theology/mariology/rue-du-bac"]
+
+[[files]]
+path = "src/claude/theology/mariology/rue-du-bac/sections/00-july-night.tex"
+sha256 = "2877bf4667852a0e2d4b5015baf2a0af8e220f047b3a20a795d4c228665b540b"
+kind = "rendered-content"
+owners = ["theology/mariology/rue-du-bac"]
+
+[[files]]
+path = "src/claude/theology/mariology/rue-du-bac/sections/10-medal-visions.tex"
+sha256 = "9818162ae39ce29fb9e9800bc96ada92f413426c5be9b82943334b43c3b1bc9e"
+kind = "rendered-content"
+owners = ["theology/mariology/rue-du-bac"]
+
+[[files]]
+path = "src/claude/theology/mariology/rue-du-bac/sections/20-witnesses.tex"
+sha256 = "71f294ab802d1fa209b54cd64c978d31e510f55f48b05fd6935d3f9d196b961e"
+kind = "rendered-content"
+owners = ["theology/mariology/rue-du-bac"]
+
+[[files]]
+path = "src/claude/theology/mariology/rue-du-bac/sections/30-medal-struck.tex"
+sha256 = "8967c8cc440d5e5b4c88c8b53960ee6fd7b3efca23654ad5488730901ed4147b"
+kind = "rendered-content"
+owners = ["theology/mariology/rue-du-bac"]
+
+[[files]]
+path = "src/claude/theology/mariology/rue-du-bac/sections/40-inquiry-1836.tex"
+sha256 = "1367515bd0a791b2693695880f33c517c2139be77d762ebfd9bcd0781b4fae80"
+kind = "rendered-content"
+owners = ["theology/mariology/rue-du-bac"]
+
+[[files]]
+path = "src/claude/theology/mariology/rue-du-bac/sections/50-ratisbonne.tex"
+sha256 = "54b13497d8bacc3715e6559eb07f195fe1ba63604538bdcaf35570e8051441c5"
+kind = "rendered-content"
+owners = ["theology/mariology/rue-du-bac"]
+
+[[files]]
+path = "src/claude/theology/mariology/rue-du-bac/sections/60-catherine.tex"
+sha256 = "97d884f586dc553350dfe25573eba92aa536969caf8c9d1a6825ad559a98faab"
+kind = "rendered-content"
+owners = ["theology/mariology/rue-du-bac"]
+
+[[files]]
+path = "src/claude/theology/mariology/rue-du-bac/sections/70-feast-and-favours.tex"
+sha256 = "6368fc5992892a23b24ef2314ec19f3b207ae7cf176b690610edc7faba5a2d94"
+kind = "rendered-content"
+owners = ["theology/mariology/rue-du-bac"]
+
+[[files]]
+path = "src/claude/theology/mariology/rue-du-bac/sections/80-grace-and-medal.tex"
+sha256 = "7dd76b94ac35d65c803615b4445aff167ee06bee066c129730c8aa9eac4793a5"
+kind = "rendered-content"
+owners = ["theology/mariology/rue-du-bac"]
+
+[[files]]
+path = "src/claude/theology/mariology/rue-du-bac/sections/85-standing.tex"
+sha256 = "825cf8e3f919145cb9d22e81a76b3f366a8dfb07d1e2b999d3d79081fe84b331"
+kind = "rendered-content"
+owners = ["theology/mariology/rue-du-bac"]
+
+[[files]]
+path = "src/claude/theology/mariology/rue-du-bac/sections/90-scope-status-qualifications.tex"
+sha256 = "fd966a8902d0ebaf249e595d4f3eb7f51382680a9a8a9d4ea6170757f5ad34da"
+kind = "rendered-content"
+owners = ["theology/mariology/rue-du-bac"]
+
+[[files]]
+path = "src/claude/theology/mariology/rue-du-bac/sections/99-references.tex"
+sha256 = "8d81a615dc053032dabea519a13e3c1e0cb97b00c00b3c8ab454c9e1ad2de32d"
+kind = "rendered-content"
+owners = ["theology/mariology/rue-du-bac"]
+
+[[files]]
+path = "src/claude/theology/mariology/rue-du-bac/web-edition.toml"
+sha256 = "588439fe9d7c9f0e1202a5dee860c93e35756497e46458b1bd9eebbcbcc43e43"
+kind = "rendered-content"
+owners = ["theology/mariology/rue-du-bac"]
 
 [[files]]
 path = "src/claude/theology/virtues/appendices/90-scope-corpus-taxonomy.tex"
