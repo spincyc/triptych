@@ -26,7 +26,10 @@ sections below), so the maintainer chose:
    the mariology profile.
 
 The live 1962 study and monograph are left as they are. Publication to `main`
-is not part of this request.
+was not part of that request. On 2026-12-10 the maintainer asked for the lane
+to be reconciled with and pushed to `main`, and for every known fix to be
+made, with subagents permitted. The lane is merged, not rebased, because the
+run's records pin commit hashes.
 
 The stable registry had no identity for 8 December: `PC-R` lists only the
 fixed-date celebrations that can replace a Sunday, and the registry already
