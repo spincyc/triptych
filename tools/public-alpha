@@ -178,6 +178,7 @@ CALENDAR_ICS_SOURCE_RELATIVE = PurePosixPath("src/sources/calendar-ics/calendar-
 CALENDAR_ICS_PAGE_OUTPUT = "liturgy/calendars/index.html"
 READING_PLAN_ICS_SOURCE_RELATIVE = PurePosixPath("src/sources/reading-plans/narrative-spine.yaml")
 READING_PLAN_ICS_PAGE_OUTPUT = "scripture/calendars/index.html"
+CALENDAR_ICS_SCRIPT_ASSET = "assets/calendar-ics.js"
 
 # The browser resolves bibles.json, structure/<kind>/<id>.json and
 # <edition>/chapters/<BookToken>/<n>.json against one configurable root, so the
@@ -4301,6 +4302,7 @@ def site_source_paths(manifest: dict | None = None) -> set[str]:
         | pictorial_gallery_source_paths()
         | postconciliar_pictorial_gallery_source_paths()
         | calendar_ics_source_paths()
+        | calendar_ics_script_source_paths()
         | browser
         | publication_inputs
         | source_inputs
@@ -5324,6 +5326,8 @@ def expected_artifact_files(
     if reading_plan_ics_declared():
         expected.add(READING_PLAN_ICS_PAGE_OUTPUT)
         expected.update(_reading_plan_ics.site_reading_plan_calendar_routes())
+    if calendar_ics_declared() or reading_plan_ics_declared():
+        expected.add(CALENDAR_ICS_SCRIPT_ASSET)
     expected.update(included_document_pages(set(included)).values())
     expected.update(web_figure_route(figure) for figure in included_web_figures(set(included)))
     expected.update(source_print_pages())
@@ -7405,6 +7409,35 @@ def calendar_ics_source_paths() -> set[str]:
     return set(_calendar_ics.companion_source_paths(ROOT))
 
 
+def calendar_ics_script_source_paths() -> set[str]:
+    if not (calendar_ics_declared() or reading_plan_ics_declared()):
+        return set()
+    return {"release/public-alpha/" + CALENDAR_ICS_SCRIPT_ASSET}
+
+
+def _render_ics_year_toolbar(first_y: int, last_y: int) -> list[str]:
+    options = [f'<option value="{y}">{y}</option>' for y in range(first_y, last_y + 1)]
+    options.append(f'<option value="all">All years ({first_y}–{last_y})</option>')
+    pills = [
+        f'<button type="button" class="ics-year-pill" data-ics-pill="{y}" aria-pressed="false">{y}</button>'
+        for y in range(first_y, last_y + 1)
+    ]
+    pills.append('<button type="button" class="ics-year-pill" data-ics-pill="all" aria-pressed="false">All</button>')
+    return [
+        '<div class="ics-year-bar" data-ics-toolbar hidden>',
+        '<div class="ics-year-controls">',
+        '<label class="ics-year-label" for="ics-year-select">Year</label>',
+        '<button type="button" class="ics-step-btn" data-ics-prev aria-label="Previous year">←</button>',
+        '<select id="ics-year-select" class="ics-year-select" data-ics-select>' + "".join(options) + "</select>",
+        '<button type="button" class="ics-step-btn" data-ics-next aria-label="Next year">→</button>',
+        "</div>",
+        '<div class="ics-year-pills" role="group" aria-label="Choose a year">' + "".join(pills) + "</div>",
+        '<span class="visually-hidden" role="status" aria-live="polite" data-ics-status></span>',
+        "</div>",
+        "",
+    ]
+
+
 def calendar_ics_payloads() -> dict[str, dict]:
     if not calendar_ics_declared():
         return {}
@@ -7432,34 +7465,26 @@ def render_calendar_ics_page(
     blocks = [
         "# Liturgical Calendars (.ics)",
         "",
-        "Subscribe to or download yearly 12-month iCalendar (`.ics`) feeds for the "
-        "1962 Roman Missal (widely called the *Traditional Latin Mass*) and the "
-        "Postconciliar Roman Missal (commonly called the *Novus Ordo*), covering "
-        f"{first_y} through {last_y} (the current year and the next ten full years).",
+        "Yearly 12-month iCalendar (`.ics`) feeds for the 1962 Roman Missal "
+        "(*Traditional Latin Mass*) and Postconciliar Roman Missal (*Novus Ordo*), "
+        f"covering {first_y}–{last_y}. Each file stays under 1 MB for live subscriptions, "
+        "carrying daily primary and secondary feasts, saint notes, and public-domain meditations. "
+        'See also <a href="../day.html">Today’s Missal</a> and '
+        '<a href="../../scripture/calendars/index.html">The Story of Salvation Calendars (.ics)</a>.',
         "",
-        "Each yearly calendar stays under 1 MB so Google Calendar, Apple Calendar, "
-        "Outlook, and Thunderbird can subscribe live by URL and pick up updates "
-        "automatically without rolling off past dates. Every day carries the primary "
-        "celebration and every secondary feast, commemoration, optional memorial, "
-        "Lenten commemoration, or additional Mass appointed by the rubrics, together "
-        "with saint biographical notes and a short public-domain meditation. "
-        'To read today’s appointed texts and rubrics in full, open <a href="../day.html">Today’s Missal</a>. '
-        'For daily Bible-in-a-year reading calendars, see <a href="../../scripture/calendars/index.html">The Story of Salvation Calendars (.ics)</a>.',
-        "",
+        *_render_ics_year_toolbar(first_y, last_y),
     ]
 
-    for prof in _calendar_ics.PUBLISHED_PROFILES:
+    for year in range(first_y, last_y + 1):
         blocks.extend([
-            f"## {prof.label}",
-            "",
-            prof.description,
-            "",
-            '<table aria-label="' + escape(prof.label) + ' yearly calendars">',
-            "<thead><tr><th scope=\"col\">Year</th><th scope=\"col\">Calendar file (.ics)</th>"
-            + ("<th scope=\"col\">Live subscribe</th>" if not preview else "")
-            + "<th scope=\"col\">Entries</th><th scope=\"col\">Size</th></tr></thead><tbody>",
+            f'<section class="ics-year-panel" id="year-{year}" data-ics-year="{year}">',
+            f'<h2 class="ics-year-heading">{year}</h2>',
+            f'<table class="ics-table" aria-label="Liturgical calendars for {year}">',
+            '<thead><tr><th scope="col">Calendar</th>'
+            + ('<th scope="col">Live subscribe</th>' if not preview else "")
+            + '<th scope="col">Download (.ics)</th></tr></thead><tbody>',
         ])
-        for year in range(first_y, last_y + 1):
+        for prof in _calendar_ics.PUBLISHED_PROFILES:
             y_route = f"liturgy/calendars/{prof.id}-{year}.ics"
             y_item = payloads[y_route]
             y_name = PurePosixPath(y_route).name
@@ -7470,21 +7495,25 @@ def render_calendar_ics_page(
                 gcal_url = "https://calendar.google.com/calendar/r?" + urlencode({"cid": webcal_url})
                 lbl = f"{prof.label}, {year}"
                 sub_cell = (
-                    f'<td><a href="{escape(webcal_url, quote=True)}" '
-                    f'aria-label="Subscribe in calendar app to {escape(lbl, quote=True)}">Calendar app</a>'
-                    f' · <a href="{escape(gcal_url, quote=True)}" '
-                    f'aria-label="Subscribe in Google Calendar to {escape(lbl, quote=True)}">Google Calendar</a></td>'
+                    '<td class="ics-actions">'
+                    f'<a href="{escape(gcal_url, quote=True)}" '
+                    f'aria-label="Subscribe in Google Calendar to {escape(lbl, quote=True)}">Google Calendar</a>'
+                    f' · <a href="{escape(webcal_url, quote=True)}" '
+                    f'aria-label="Subscribe in calendar app to {escape(lbl, quote=True)}">Calendar app</a></td>'
                 )
             blocks.append(
-                f"<tr><td>{year}</td>"
-                f'<td><a href="{escape(y_name, quote=True)}">{escape(y_name)}</a></td>'
+                "<tr>"
+                f'<td><span class="ics-title">{escape(prof.label)}</span>'
+                f'<span class="ics-meta">{escape(prof.description)} · {y_item["events"]:,} entries</span></td>'
                 f"{sub_cell}"
-                f"<td>{y_item['events']:,}</td><td>{y_size}</td></tr>"
+                f'<td><a href="{escape(y_name, quote=True)}">{escape(y_name)}</a> '
+                f'<span class="ics-size">({y_size})</span></td>'
+                "</tr>"
             )
-        blocks.extend(["</tbody></table>", ""])
+        blocks.extend(["</tbody></table>", "</section>", ""])
 
     blocks.extend([
-        "<details><summary>How to subscribe, scope, and rights</summary>",
+        '<details class="ics-notes"><summary>How to subscribe, scope, and rights</summary>',
         "<p>Select <strong>Google Calendar</strong> to subscribe directly in Google Calendar, "
         "select <strong>Calendar app</strong> (<code>webcal://</code>) for Apple Calendar, "
         "Outlook, or Thunderbird, or copy any yearly <code>.ics</code> link into your calendar "
@@ -7502,12 +7531,14 @@ def render_calendar_ics_page(
         "saints, and spiritual authors remain in the public domain; see the "
         '<a href="../../third-party.html">third-party material notice</a>.</p></details>',
     ])
+    script = relative_link(CALENDAR_ICS_PAGE_OUTPUT, CALENDAR_ICS_SCRIPT_ASSET)
     return render_page(
         CALENDAR_ICS_SOURCE_RELATIVE.as_posix(),
         "\n".join(blocks) + "\n",
         CALENDAR_ICS_PAGE_OUTPUT,
         preview,
         authorization,
+        body_extra=f'<script src="{script}" defer></script>',
     )
 
 
@@ -7535,148 +7566,155 @@ def render_reading_plan_ics_page(
     blocks = [
         "# The Story of Salvation — Reading Calendars (.ics)",
         "",
-        "Subscribe to or download yearly 12-month iCalendar (`.ics`) feeds for "
-        '<a href="../index.html">The Story of Salvation</a> across all three cumulative '
-        f"depths, covering {first_y} through {last_y} (the current year and the next ten full years).",
-        "",
-        "Every calendar entry embeds the **complete Douay-Rheims (Challoner) Scripture text** "
-        "directly inside the event description — with chapter headings, paragraph breaks, verse "
-        "numbers, and reading notes — so you can read each day’s passage straight inside your "
-        "calendar app without leaving it, or follow the direct link to read in any of the seven "
-        "translations alongside patristic commentary in Catena Omnia. Longer readings are "
-        "automatically divided cleanly at chapter or verse boundaries into same-day *Part 1* and "
-        "*Part 2* entries so Google Calendar never truncates a single verse.",
-        "",
-        "Each Google-Calendar-safe feed stays under 1 MB so Google Calendar, Apple Calendar, "
-        "Outlook, and Thunderbird can subscribe live by URL and receive updates automatically "
-        "without rolling off past dates. Looking for daily Mass feasts instead? See "
+        "Yearly 12-month iCalendar (`.ics`) feeds for "
+        '<a href="../index.html">The Story of Salvation</a> across all three cumulative depths, '
+        f"covering {first_y}–{last_y}. Every entry embeds the **complete Douay-Rheims (Challoner) "
+        "Scripture text**, reading note, and web reader link directly inside the event (splitting "
+        "longer passages cleanly into same-day *Part 1* / *Part 2* entries so Google Calendar never "
+        "truncates a verse). See also "
         '<a href="../../liturgy/calendars/index.html">Liturgical Calendars (.ics)</a>.',
         "",
+        *_render_ics_year_toolbar(first_y, last_y),
     ]
 
-    def _sub_links(route: str, label: str, google_safe: bool) -> str:
-        if preview:
-            return ""
-        webcal_url = f"{webcal_origin}/{route}"
-        parts = [
-            f'<a href="{escape(webcal_url, quote=True)}" '
-            f'aria-label="Subscribe in calendar app to {escape(label, quote=True)}">Calendar app</a>'
-        ]
-        if google_safe:
-            gcal_url = "https://calendar.google.com/calendar/r?" + urlencode({"cid": webcal_url})
-            parts.append(
-                f'<a href="{escape(gcal_url, quote=True)}" '
-                f'aria-label="Subscribe in Google Calendar to {escape(label, quote=True)}">Google Calendar</a>'
-            )
-        else:
-            parts.append("Apple / Outlook / Desktop (> 1 MB)")
-        return "<td>" + " · ".join(parts) + "</td>"
-
-    # Single-file tracks: Landmarks (48) and The Story (120)
-    for feed_id in ("landmarks", "story"):
-        feed = _reading_plan_ics.FEEDS_BY_ID[feed_id]
+    for year in range(first_y, last_y + 1):
+        is_leap = (year % 4 == 0 and (year % 100 != 0 or year % 400 == 0))
+        leap_badge = ' <span class="ics-badge">Leap year · includes Feb 29 Catch-Up Day</span>' if is_leap else ""
         blocks.extend([
-            f"## {feed.title}",
-            "",
-            feed.subtitle + ".",
-            "",
-            '<table aria-label="' + escape(feed.title) + ' yearly calendars">',
-            '<thead><tr><th scope="col">Year</th><th scope="col">Calendar file (.ics)</th>'
+            f'<section class="ics-year-panel" id="year-{year}" data-ics-year="{year}">',
+            f'<h2 class="ics-year-heading">{year}{leap_badge}</h2>',
+            f'<table class="ics-table" aria-label="The Story of Salvation calendars for {year}">',
+            '<thead><tr><th scope="col">Track &amp; format</th>'
             + ('<th scope="col">Live subscribe</th>' if not preview else "")
-            + '<th scope="col">Events</th><th scope="col">Size</th></tr></thead><tbody>',
+            + '<th scope="col">Download (.ics)</th></tr></thead><tbody>',
         ])
-        for year in range(first_y, last_y + 1):
+
+        # Landmarks & The Story (single Google-safe embedded files)
+        for feed_id in ("landmarks", "story"):
+            feed = _reading_plan_ics.FEEDS_BY_ID[feed_id]
             route = feed.route(year)
             item = payloads[route]
             name = PurePosixPath(route).name
             size = _format_ics_size(len(item["bytes"]))
+            sub_cell = ""
+            if not preview:
+                webcal_url = f"{webcal_origin}/{route}"
+                gcal_url = "https://calendar.google.com/calendar/r?" + urlencode({"cid": webcal_url})
+                lbl = f"{feed.title}, {year}"
+                sub_cell = (
+                    '<td class="ics-actions">'
+                    f'<a href="{escape(gcal_url, quote=True)}" '
+                    f'aria-label="Subscribe in Google Calendar to {escape(lbl, quote=True)}">Google Calendar</a>'
+                    f' · <a href="{escape(webcal_url, quote=True)}" '
+                    f'aria-label="Subscribe in calendar app to {escape(lbl, quote=True)}">Calendar app</a></td>'
+                )
             blocks.append(
-                f"<tr><td>{year}</td>"
-                f'<td><a href="{escape(name, quote=True)}">{escape(name)}</a></td>'
-                f"{_sub_links(route, f'{feed.title}, {year}', feed.google_safe)}"
-                f"<td>{item['events']:,}</td><td>{size}</td></tr>"
+                "<tr>"
+                f'<td><span class="ics-title">{escape(feed.title)}</span>'
+                f'<span class="ics-meta">{escape(feed.subtitle)} · {item["events"]:,} events</span></td>'
+                f"{sub_cell}"
+                f'<td><a href="{escape(name, quote=True)}">{escape(name)}</a> '
+                f'<span class="ics-size">({size})</span></td>'
+                "</tr>"
             )
-        blocks.extend(["</tbody></table>", ""])
 
-    # The Full Account (365 daily readings): Quarterly Google-safe feeds + Full-Year Apple/Outlook + Links-Only
-    blocks.extend([
-        "## The Full Account (365 daily readings)",
-        "",
-        "One reading every day from January 1 to December 31 (in leap years, February 29 is an "
-        "open Catch-Up & Reflection Day so every reading stays on the exact same date each year). "
-        "Because the complete embedded Scripture for all 365 days is ~2.4 MB — above Google "
-        "Calendar’s 1 MB per-feed ceiling — choose **Quarterly Embedded (Q1–Q4)** for Google "
-        "Calendar live subscriptions, **Full-Year Embedded** for Apple Calendar / Outlook / "
-        "Thunderbird, or **Full-Year Links** for a single lightweight Google Calendar feed.",
-        "",
-        '<table aria-label="The Full Account yearly calendars">',
-        '<thead><tr><th scope="col">Year</th><th scope="col">Google Calendar embedded (Q1–Q4, &lt; 1 MB each)</th>'
-        '<th scope="col">Full year embedded (Apple / Outlook)</th>'
-        '<th scope="col">Full year links only (&lt; 270 KB)</th></tr></thead><tbody>',
-    ])
-    for year in range(first_y, last_y + 1):
-        q_cells = []
+        # The Full Account — Quarterly Embedded (Q1–Q4, Google Calendar safe < 1 MB each)
+        q_sub_items = []
+        q_file_items = []
+        q_months = {1: "Jan–Mar", 2: "Apr–Jun", 3: "Jul–Sep", 4: "Oct–Dec"}
         for q in (1, 2, 3, 4):
             q_feed = _reading_plan_ics.FEEDS_BY_ID[f"full-account-q{q}"]
             q_route = q_feed.route(year)
             q_name = PurePosixPath(q_route).name
             q_size = _format_ics_size(len(payloads[q_route]["bytes"]))
-            if preview:
-                q_cells.append(f'<a href="{escape(q_name, quote=True)}">Q{q}</a> ({q_size})')
-            else:
+            q_lbl = f"The Full Account Q{q} ({q_months[q]}), {year}"
+            q_file_items.append(
+                f'<span><a href="{escape(q_name, quote=True)}" aria-label="Download {escape(q_lbl, quote=True)} (.ics)">Q{q}</a> '
+                f'<span class="ics-size">({q_size})</span></span>'
+            )
+            if not preview:
                 q_webcal = f"{webcal_origin}/{q_route}"
                 q_gcal = "https://calendar.google.com/calendar/r?" + urlencode({"cid": q_webcal})
-                q_lbl = f"The Full Account Q{q}, {year}"
-                q_cells.append(
-                    f'<strong>Q{q}</strong>: '
+                q_sub_items.append(
+                    f'<span><strong>Q{q}</strong> ({q_months[q]}): '
                     f'<a href="{escape(q_gcal, quote=True)}" aria-label="Subscribe in Google Calendar to {escape(q_lbl, quote=True)}">Google</a> · '
-                    f'<a href="{escape(q_webcal, quote=True)}" aria-label="Subscribe in calendar app to {escape(q_lbl, quote=True)}">App</a> · '
-                    f'<a href="{escape(q_name, quote=True)}">.ics</a> ({q_size})'
+                    f'<a href="{escape(q_webcal, quote=True)}" aria-label="Subscribe in calendar app to {escape(q_lbl, quote=True)}">App</a></span>'
                 )
+        blocks.append(
+            "<tr>"
+            '<td><span class="ics-title">The Full Account — Quarterly Embedded (365 daily)</span>'
+            '<span class="ics-meta">Full Douay-Rheims text split into 4 Google-Calendar-safe feeds (&lt; 1 MB each)</span></td>'
+            + (f'<td><div class="ics-quarters">{"".join(q_sub_items)}</div></td>' if not preview else "")
+            + f'<td><div class="ics-quarter-files">{"".join(q_file_items)}</div></td>'
+            "</tr>"
+        )
+
+        # The Full Account — Full Year Embedded (Apple / Outlook / Desktop, ~2.4 MB)
         full_feed = _reading_plan_ics.FEEDS_BY_ID["full-account"]
         full_route = full_feed.route(year)
+        full_item = payloads[full_route]
         full_name = PurePosixPath(full_route).name
-        full_size = _format_ics_size(len(payloads[full_route]["bytes"]))
-        if preview:
-            full_cell = f'<a href="{escape(full_name, quote=True)}">{escape(full_name)}</a> ({full_size})'
-        else:
+        full_size = _format_ics_size(len(full_item["bytes"]))
+        full_sub = ""
+        if not preview:
             full_webcal = f"{webcal_origin}/{full_route}"
             full_lbl = f"The Full Account Full Year, {year}"
-            full_cell = (
-                f'<a href="{escape(full_webcal, quote=True)}" aria-label="Subscribe in calendar app to {escape(full_lbl, quote=True)}">Calendar app</a> · '
-                f'<a href="{escape(full_name, quote=True)}">.ics</a> ({full_size})'
+            full_sub = (
+                '<td class="ics-actions">'
+                f'<a href="{escape(full_webcal, quote=True)}" '
+                f'aria-label="Subscribe in calendar app to {escape(full_lbl, quote=True)}">Calendar app</a> '
+                '<span class="ics-size">(Apple / Outlook · &gt; 1 MB)</span></td>'
             )
+        blocks.append(
+            "<tr>"
+            '<td><span class="ics-title">The Full Account — Full Year Embedded (365 daily)</span>'
+            f'<span class="ics-meta">Full Douay-Rheims text in one file (~2.4 MB) · {full_item["events"]:,} events</span></td>'
+            f"{full_sub}"
+            f'<td><a href="{escape(full_name, quote=True)}">{escape(full_name)}</a> '
+            f'<span class="ics-size">({full_size})</span></td>'
+            "</tr>"
+        )
 
+        # The Full Account — Links Only (< 270 KB, single Google-safe feed)
         links_feed = _reading_plan_ics.FEEDS_BY_ID["full-account-links"]
         links_route = links_feed.route(year)
+        links_item = payloads[links_route]
         links_name = PurePosixPath(links_route).name
-        links_size = _format_ics_size(len(payloads[links_route]["bytes"]))
-        if preview:
-            links_cell = f'<a href="{escape(links_name, quote=True)}">{escape(links_name)}</a> ({links_size})'
-        else:
+        links_size = _format_ics_size(len(links_item["bytes"]))
+        links_sub = ""
+        if not preview:
             links_webcal = f"{webcal_origin}/{links_route}"
             links_gcal = "https://calendar.google.com/calendar/r?" + urlencode({"cid": links_webcal})
             links_lbl = f"The Full Account Links, {year}"
-            links_cell = (
-                f'<a href="{escape(links_gcal, quote=True)}" aria-label="Subscribe in Google Calendar to {escape(links_lbl, quote=True)}">Google</a> · '
-                f'<a href="{escape(links_webcal, quote=True)}" aria-label="Subscribe in calendar app to {escape(links_lbl, quote=True)}">App</a> · '
-                f'<a href="{escape(links_name, quote=True)}">.ics</a> ({links_size})'
+            links_sub = (
+                '<td class="ics-actions">'
+                f'<a href="{escape(links_gcal, quote=True)}" '
+                f'aria-label="Subscribe in Google Calendar to {escape(links_lbl, quote=True)}">Google Calendar</a>'
+                f' · <a href="{escape(links_webcal, quote=True)}" '
+                f'aria-label="Subscribe in calendar app to {escape(links_lbl, quote=True)}">Calendar app</a></td>'
             )
-
         blocks.append(
-            f"<tr><td>{year}</td>"
-            f"<td>{'<br>'.join(q_cells)}</td>"
-            f"<td>{full_cell}</td>"
-            f"<td>{links_cell}</td></tr>"
+            "<tr>"
+            '<td><span class="ics-title">The Full Account — Links Only (365 daily)</span>'
+            f'<span class="ics-meta">Citations, reading notes, and direct web links in one file (&lt; 270 KB) · {links_item["events"]:,} events</span></td>'
+            f"{links_sub}"
+            f'<td><a href="{escape(links_name, quote=True)}">{escape(links_name)}</a> '
+            f'<span class="ics-size">({links_size})</span></td>'
+            "</tr>"
         )
+
+        blocks.extend(["</tbody></table>", "</section>", ""])
+
     blocks.extend([
-        "</tbody></table>",
-        "",
-        "<details><summary>How to subscribe, translation choice, and rights</summary>",
+        '<details class="ics-notes"><summary>How to subscribe, translation choice, and rights</summary>',
         "<p>Select <strong>Google Calendar</strong> to subscribe directly in Google Calendar, "
         "select <strong>Calendar app</strong> (<code>webcal://</code>) for Apple Calendar, "
         "Outlook, or Thunderbird, or download any <code>.ics</code> file for offline import. "
-        "All entries are transparent all-day events and do not block free/busy availability.</p>",
+        "Google Calendar enforces a 1 MB per-feed ceiling, so use <strong>Quarterly Embedded "
+        "(Q1–Q4)</strong> or <strong>Links Only</strong> for Google Calendar subscriptions on "
+        "<em>The Full Account</em>. All entries are transparent all-day events and do not block "
+        "free/busy availability; in leap years, February 29 is an open Catch-Up &amp; Reflection "
+        "Day so all 365 readings stay on identical calendar dates every year.</p>",
         "<p>Embedded text uses the <strong>Douay-Rheims Bible (Challoner revision, 1749–1752)</strong>, "
         "which carries the complete 73-book Catholic canon in the public domain worldwide with zero "
         "omitted readings. Every calendar event also links straight to the web reader, which remembers "
@@ -7686,12 +7724,14 @@ def render_reading_plan_ics_page(
         "licensing statement</a> (CC BY 4.0). The Challoner Douay-Rheims text is in the public domain "
         'worldwide; see the <a href="../../third-party.html">third-party material notice</a>.</p></details>',
     ])
+    script = relative_link(READING_PLAN_ICS_PAGE_OUTPUT, CALENDAR_ICS_SCRIPT_ASSET)
     return render_page(
         READING_PLAN_ICS_SOURCE_RELATIVE.as_posix(),
         "\n".join(blocks) + "\n",
         READING_PLAN_ICS_PAGE_OUTPUT,
         preview,
         authorization,
+        body_extra=f'<script src="{script}" defer></script>',
     )
 
 
@@ -9184,6 +9224,8 @@ def _verify_snapshot_contents(
     ]
     if has_1962_pictorial or has_postconciliar_pictorial:
         static_sources.append((TEMPLATE_ROOT / PICTORIAL_SCRIPT_ASSET, output / PICTORIAL_SCRIPT_ASSET))
+    if calendar_ics_declared() or reading_plan_ics_declared():
+        static_sources.append((TEMPLATE_ROOT / CALENDAR_ICS_SCRIPT_ASSET, output / CALENDAR_ICS_SCRIPT_ASSET))
     for source_path, artifact_path in static_sources:
         if artifact_path.is_file() and sha256(artifact_path) != sha256(source_path):
             errors.append(
@@ -9785,6 +9827,8 @@ def _build_site_contents(
     has_postconciliar_pictorial = (ROOT / POSTCONCILIAR_PICTORIAL_MANIFEST_RELATIVE).is_file()
     if has_1962_pictorial or has_postconciliar_pictorial:
         writer.copy(TEMPLATE_ROOT / PICTORIAL_SCRIPT_ASSET, PICTORIAL_SCRIPT_ASSET)
+    if calendar_ics_declared() or reading_plan_ics_declared():
+        writer.copy(TEMPLATE_ROOT / CALENDAR_ICS_SCRIPT_ASSET, CALENDAR_ICS_SCRIPT_ASSET)
     if has_1962_pictorial:
         for card in pictorial_gallery_data():
             writer.copy(card["source"], card["destination"])

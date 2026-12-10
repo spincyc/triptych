@@ -1359,6 +1359,65 @@ a.footnote-backref { text-decoration: none; }
 .section-toned .footnote hr { border-color: var(--section-accent); }
 .section-toned .footnote li:target { background: var(--section-pale); }
 
+/* Static reading-plan HTML volumes (`reading-plans/*.html`), toned in the
+   Scripture section's gold palette. */
+.reading-plan .scripture-reference {
+  margin: -0.25rem 0 0.85rem;
+  font-family: var(--font-text);
+  font-style: italic;
+  font-size: 1.05rem;
+  color: var(--ink-soft);
+}
+.reading-plan h4 {
+  margin: 1.35rem 0 0.4rem;
+  font-family: var(--font-ui);
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  font-variant-numeric: tabular-nums;
+  color: var(--section-ink);
+}
+.reading-plan .bible-paragraph {
+  margin: 0 0 0.8rem;
+  font-family: var(--font-text);
+  font-size: 1.08rem;
+  line-height: 1.66;
+  hyphens: auto;
+}
+.reading-plan .verse-number {
+  font-family: var(--font-ui);
+  font-size: 0.62em;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  line-height: 0;
+  vertical-align: super;
+  margin-right: 0.2em;
+  color: var(--section-ink);
+  user-select: none;
+}
+.reading-plan .reading-refusal {
+  margin: 0.85rem 0 1.25rem;
+  padding: 0.65rem 0.9rem;
+  border-left: 3px solid var(--notice);
+  border-radius: 0 var(--radius, 0.2rem) var(--radius, 0.2rem) 0;
+  background: var(--notice-bg);
+  color: var(--notice);
+  font-family: var(--font-ui);
+  font-size: 0.92rem;
+}
+.reading-plan .reading-refusal p { margin: 0; }
+.reading-plan .period-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.75rem 1.5rem;
+  margin: 2rem 0 1rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--section-line);
+  font-family: var(--font-ui);
+  font-size: 0.9rem;
+}
+
 .site-footer {
   max-width: var(--shell-max);
   margin: 0 auto;
@@ -1610,12 +1669,180 @@ a.footnote-backref { text-decoration: none; }
   }
 }
 
+/* ---- Compact .ics calendar hubs (liturgy/calendars & scripture/calendars) ---- */
+.ics-year-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem 1rem;
+  margin: 1.15rem 0 0.9rem;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid var(--hairline-strong);
+  border-radius: var(--radius);
+  background: var(--panel);
+  font-family: var(--font-ui);
+  font-size: var(--text-ui);
+}
+.ics-year-bar[hidden] { display: none; }
+.ics-year-controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+.ics-year-label {
+  font-weight: 600;
+  color: var(--ink);
+  margin-right: 0.2rem;
+}
+.ics-year-select {
+  min-height: 2.25rem;
+  padding: 0.25rem 0.55rem;
+  border: 1px solid var(--hairline-strong);
+  border-radius: var(--radius);
+  background: var(--surface, #fff);
+  color: var(--ink);
+  font: inherit;
+  font-variant-numeric: tabular-nums;
+}
+.ics-step-btn,
+.ics-year-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.25rem;
+  padding: 0.2rem 0.55rem;
+  border: 1px solid var(--hairline-strong);
+  border-radius: var(--radius);
+  background: var(--surface, #fff);
+  color: var(--ink);
+  font: inherit;
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+}
+.ics-step-btn { min-width: 2.25rem; padding-inline: 0.4rem; }
+.ics-step-btn:disabled { opacity: 0.42; cursor: not-allowed; }
+.ics-year-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.28rem;
+}
+.ics-year-pill {
+  min-height: 2rem;
+  padding: 0.15rem 0.48rem;
+  font-size: var(--text-sm);
+}
+.ics-step-btn:hover:not(:disabled),
+.ics-year-pill:hover {
+  border-color: var(--section-accent, var(--rubric));
+  color: var(--section-ink, var(--rubric-dark));
+}
+.ics-year-pill.is-active,
+.ics-year-pill[aria-pressed="true"] {
+  border-color: var(--section-accent, var(--rubric));
+  background: var(--section-accent, var(--rubric));
+  color: #fff;
+  font-weight: 600;
+}
+.ics-year-bar :is(select, button):focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+.ics-year-panel { margin: 0.5rem 0 1.25rem; }
+.ics-year-panel[hidden] { display: none; }
+.ics-year-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.45rem 0.75rem;
+  margin: 0.85rem 0 0.45rem;
+  font-size: 1.22rem;
+  font-variant-numeric: tabular-nums;
+}
+.ics-badge {
+  font-family: var(--font-ui);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--section-ink, var(--rubric-dark));
+  background: var(--section-pale, rgba(143, 53, 64, 0.08));
+  padding: 0.12rem 0.5rem;
+  border-radius: var(--radius);
+}
+.ics-table {
+  width: 100%;
+  margin: 0;
+  border-collapse: collapse;
+  font-family: var(--font-ui);
+  font-size: var(--text-ui);
+  line-height: 1.42;
+}
+.ics-table th {
+  padding: 0.45rem 0.65rem;
+  border-bottom: 2px solid var(--hairline-strong);
+  text-align: left;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--muted);
+}
+.ics-table td {
+  padding: 0.55rem 0.65rem;
+  border-bottom: 1px solid var(--hairline);
+  vertical-align: top;
+}
+.ics-table tbody tr:last-child td { border-bottom-color: var(--hairline-strong); }
+.ics-title { font-weight: 600; color: var(--ink); }
+.ics-meta {
+  display: block;
+  margin-top: 0.12rem;
+  font-size: var(--text-sm);
+  color: var(--muted);
+}
+.ics-actions { white-space: nowrap; }
+.ics-size {
+  color: var(--muted);
+  font-size: var(--text-sm);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.ics-quarters {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, max-content));
+  gap: 0.2rem 1rem;
+  font-size: var(--text-sm);
+}
+.ics-quarter-files {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 0.6rem;
+  font-size: var(--text-sm);
+}
+.ics-notes { margin-top: 1.1rem; }
+
+@media (max-width: 48rem) {
+  .ics-year-pills { display: none; }
+}
+
+@media (max-width: 44rem) {
+  .ics-table thead { display: none; }
+  .ics-table, .ics-table tbody, .ics-table tr, .ics-table td { display: block; width: 100%; }
+  .ics-table tr {
+    padding: 0.55rem 0;
+    border-bottom: 1px solid var(--hairline-strong);
+  }
+  .ics-table td {
+    padding: 0.18rem 0;
+    border-bottom: 0;
+  }
+  .ics-actions { white-space: normal; }
+  .ics-quarters { grid-template-columns: minmax(0, 1fr); }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
 
 @media print {
-  .site-header nav, .release-banner, .site-footer, .skip-link { display: none; }
+  .site-header nav, .release-banner, .site-footer, .skip-link, .reading-plan .period-nav, .ics-year-bar { display: none; }
   body, .page-shell { background: #fff; }
   .page-shell { max-width: none; margin: 0; padding: 0; border: 0; box-shadow: none; }
   .catalogue-table thead { position: static; }
