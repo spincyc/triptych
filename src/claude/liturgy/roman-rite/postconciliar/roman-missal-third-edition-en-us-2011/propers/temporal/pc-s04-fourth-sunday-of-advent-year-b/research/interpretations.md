@@ -12,7 +12,12 @@ stage (iteration 0) of the second revision run `de812c4c88951050`
 (`proper-study` v21), by `claude-opus-5-5` in a Claude Code harness subagent:
 RES-017 (two comparison cells and the Bernard and Communion rows), the
 Preface's description and the owner's revised summary, and Alphonsus Liguori's
-standing (see *Revision of 9 December 2026* at the end). Evidence, loci and forms read are in [`scope.md`](scope.md); text
+standing (see *Revision of 9 December 2026* at the end). Revised again on
+10 December 2026 by the research stage (iteration 0) of the third revision run
+`5b57cb77a7471c9a` (`proper-study` v21), by `claude-opus-5-5` in a Claude Code
+harness subagent: RES-019 (the Prayer after Communion rows), RES-020
+(Alphonsus's Entrance antiphon row) and the Solemn Blessing rows (see
+*Revision of 10 December 2026* at the end). Evidence, loci and forms read are in [`scope.md`](scope.md); text
 control is in [`../propers/verified.md`](../propers/verified.md) and the
 [owner](../../shared/formularies/pc-s04-fourth-sunday-of-advent/propers/verified.md)
 (findings 4–6 added by the first run's research stage).
@@ -148,7 +153,7 @@ throne: it is real, and it is a reign over the Church and in the soul.
 | Prayer over the Offerings | The Spirit who filled Mary's womb sanctifies the gifts: the house the Lord builds is first the flesh he takes; touched lightly | [synthesis] |
 | Preface II | The prophets foretold him; the Virgin Mother awaited him (*sustinuit*), and John pointed him out: the promise is kept in persons who waited for it | The Preface's own words; the sense of *sustinuit* is the editor's lexical judgment (see *Preface II's sustinuit*); join [synthesis] |
 | Communion antiphon | Isaiah's sign is spoken to the house of David (Isaiah 7:13, not sung); the house the promise builds is the Church | Jerome on 7:14 notes the address *o domus David*; the house as the Church is Augustine's (17.8, 17.12) and Bede's (on 1:33), said of 2 Samuel 7 and Luke 1:33, not of Isaiah 7:13; join [synthesis] |
-| Prayer after Communion | Having received the pledge of eternal redemption, the people press on to the feast: the kingdom is pledged, not yet complete | [synthesis] |
+| Prayer after Communion | The prayer calls the sacrament *pignus redemptionis aeternae* and asks for more devotion the nearer the feast comes (*quanto magis … tanto devotius*): what is received is a pledge, so the kingdom is promised and not yet complete | The prayer's own words; join [synthesis] |
 | Solemn blessing (optional) | The one who came in the flesh comes in majesty | [synthesis] |
 
 **Four senses.** *Literal:* Nathan's oracle promises David an heir and a
@@ -300,7 +305,7 @@ the doxology's obedience of faith beside her consent is [synthesis].
 
 | Element | Contribution | Class |
 | --- | --- | --- |
-| Entrance antiphon | A prayer for what is still to come down; touched lightly | Alphonsus Liguori (Novena of Christmas, Discourse III, Grimm's English) hears in the verse the prophets' and patriarchs' longing, and asks what we who have received it are doing (support; the registry has no standing record for him); join to Romans [synthesis] |
+| Entrance antiphon | A prayer for what is still to come down; touched lightly | Alphonsus Liguori (Novena of Christmas, Discourse III, Grimm's English) hears in the verse the prophets' and patriarchs' longing, and asks what we who have received it are doing (support only; see *Standing*); join to Romans [synthesis] |
 | Collect | *Angelo nuntiante … cognovimus*: the Church knows the incarnation by the same message Mary heard | The prayer's own words; join [synthesis] |
 | First reading | A word of the Lord comes by night to a prophet (v. 4) and promises more than David asked; touched lightly | [synthesis] |
 | Responsorial psalm | *Annuntiabo veritatem tuam in ore meo*: the singer makes known what was promised | Augustine s. I.2, *loquor, sed tua loquor*; join [synthesis] |
@@ -310,8 +315,8 @@ the doxology's obedience of faith beside her consent is [synthesis].
 | Prayer over the Offerings | The Spirit who overshadowed Mary is asked to sanctify the gifts; touched lightly | [synthesis] |
 | Preface II | The prophets foretold him; the people go out rejoicing to meet the mystery of his birth, to be found keeping vigil in prayer (*pervigiles*) and rejoicing in his praises | The Preface's own words; join [synthesis] |
 | Communion antiphon | The prophecy Mary had read | Ambrose II.15, 18; Bede, *In Lucam* on 1:34 (PL 92, 318C, *legerat*) and Hom. I.1 (*prius a prophetia dictum legerat*); Bernard 2.11 calls it the plainest prophecy of the Virgin, and does not say she had read it |
-| Prayer after Communion | The people ask to celebrate *the mystery* of the Son's birth worthily | The prayer's own words; join [synthesis] |
-| Solemn blessing (optional) | Faith, hope and charity asked for those who believe and await; touched lightly | [synthesis] |
+| Prayer after Communion | What the prayer asks to be celebrated *digne* is the *mysterium* of the Son's birth: the mystery is still being entered | The prayer's own words; join [synthesis] |
+| Solemn blessing (optional) | Those who believe the first coming and await the second (*et praeteritum creditis, et futurum exspectatis*) are asked to be made steadfast in faith, rejoicing in hope and effective in charity (*in fide stabiles, spe gaudentes, et in caritate efficaces*): faith in what was disclosed, lived; touched lightly, and not taken up in the study's second interpretation | [synthesis] |
 
 **Four senses.** *Literal:* the letter's closing praise of God for the gospel
 that discloses to the nations what was silent (Romans 16:25–26; Aquinas, first
@@ -477,7 +482,7 @@ sides, God's initiative and her free reception, and neither replaces the other.
 | Prayer over the Offerings | The Spirit who by his power filled Mary's womb is asked to sanctify the gifts on the altar | The prayer's own words; join of the gifts to the conception [synthesis] |
 | Preface II | The Virgin Mother awaited him with ineffable love; the second sense of *sustinuit*, that she carried him, fits the earth that buds | The Preface's own words; both senses and the choice between them are the editor's lexical judgment (see *Preface II's sustinuit*); join [synthesis] |
 | Communion antiphon | The sign itself: a virgin shall conceive and bear a son, Emmanuel | Jerome; Aquinas; Irenaeus; Guéranger (support) |
-| Prayer after Communion | Those who have received the pledge go forward to the feast of the birth: the sign is near its fulfilment | [synthesis] |
+| Prayer after Communion | *Sumpto pignore*: with the pledge already given, the prayer asks that devotion grow as the feast of the birth approaches (*dies salutiferae festivitatis accedit*): the sign is near its fulfilment | The prayer's own words; join [synthesis] |
 | Solemn blessing (optional) | The coming in the flesh and the coming in majesty | Schuster's contrast of the two comings, said of the Introit; join [synthesis] |
 
 **Four senses.** *Literal:* in Isaiah 45 the heavens and earth are bidden to
@@ -788,3 +793,63 @@ evidence and four senses are otherwise unchanged.
   record cites Bede's homily as I.1, the number of Migne's order (said at its
   first entry in Reading 2), and treats Chrysologus as an analogue, not a
   carrier, for Reading 3.
+
+## Revision of 10 December 2026
+
+The research stage of the third revision run (`5b57cb77a7471c9a`) changed this
+document as follows. The three readings, their controlling claims, author
+evidence and four senses are unchanged.
+
+- **The Prayer after Communion (RES-019).** Readings 1 and 3 described the
+  prayer with an English rendering of its opening clause, taken from the shared
+  owner's former summary; Reading 2's row came close to rendering its last
+  clause. All three rows now say what the prayer asks, in the editor's words,
+  keyed to the Latin read again on 10 December 2026 in the 2002 Missal (p. 97,
+  text layer): *Sumpto pignore redemptionis aeternae … ut quanto magis dies
+  salutiferae festivitatis accedit, tanto devotius proficiamus ad Filii tui
+  digne nativitatis mysterium celebrandum*. The approved English was not read,
+  and these rows were not compared with it. The shared owner's row was
+  revised on 10 December 2026, before this stage, to describe the prayer from
+  the Latin; it agrees with these rows.
+- **The Solemn Blessing.** Its second invocation reads *in fide stabiles, spe
+  gaudentes, et in caritate efficaces* (2002 Missal p. 370, read again here in
+  the text layer; `context.md`, inventory row 12). Reading 2's row now
+  describes it from that Latin, "effective in charity", as the owner's row
+  does since its correction on 10 December 2026; neither "active in charity"
+  nor "firm in faith" is used, nor "solicitous", which rendered a word the
+  Missal does not have. Readings 1 and 3 draw only on the third invocation's
+  two comings (*secundum carnem*, *in maiestate sua*), which their rows already
+  describe from the Latin, and are unchanged.
+- **Reading 2's blessing row and the study.** A study-review observation
+  reports that this row said the second interpretation touches the blessing,
+  while that interpretation in the study never names it. The row keeps the
+  contribution the blessing can make to this reading and now says that the
+  study's second interpretation does not take it up. Nothing in the reading
+  depends on it, and the blessing is optional.
+- **Alphonsus Liguori (RES-020).** The Entrance antiphon row in Reading 2 said
+  the registry had no standing record for him. The registry's row
+  `alphonsus-liguori` records him as a Doctor (1871), as the *Standing*
+  paragraph already said; the clause is removed. He remains support for one
+  row and carries nothing.
+- **Discover and formulary, run again.** The library gained, after the
+  second revision's research, verified passages on the appointed texts by
+  Cyril of Alexandria and John Chrysostom on Isaiah, Cornelius a Lapide on
+  2 Kings (2 Samuel) 7 and on Isaiah, and others (`scope.md` section 1).
+  Those read are recorded in `scope.md` sections 3.1, 3.6, 3.7 and 7 and bound
+  (bindings 129–142). They confirm the readings and change none of them:
+  Cyril (on 7:13–16) and Chrysostom (on 7:11–14) say that the sign is given to
+  the house of David, where Ahaz has refused it, which agrees with Reading 1's
+  Communion row; both argue that a sign must exceed nature and that the
+  virgin conceives by the Spirit, and Cyril reads the earth's sprout of
+  Isaiah 45:8 as Christ born of a woman of the earth, after the Cyrus oracle
+  has raised the mind from history to Emmanuel, which agrees with Reading 3
+  and bears on its difficulty that the verse is said to Cyrus. Lapide on
+  2 Kings 7:14 keeps the literal Solomon he gives on Hebrews 1:5 and adds that
+  the stronger sense is of Christ, *de fide*; on Isaiah 45:8 he takes the
+  verse literally of Christ against Aquinas (`scope.md` section 7). None is
+  added to a reading's carriers in this revision, which repairs standing
+  findings and leaves the accepted readings as they are; the readings rest on
+  the Fathers already cited, and these are available to a later revision.
+  Alphonsus's Christmas-cycle volume had seven units reviewed for the Catena on
+  10 December 2026: none is Discourse III, and none takes an appointed passage
+  as its Scripture.
