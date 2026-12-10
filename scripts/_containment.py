@@ -500,7 +500,7 @@ def identities(root: Path = ROOT) -> Identities:
         group_titles[key] = titles
         for title in titles:
             title_to_group.setdefault((key[0], title), key)
-    edges = _yaml(root / _catena.EDGES_RELATIVE)
+    edges = _catena.load_edges(root) if (root / _catena.EDGES_RELATIVE).is_file() else {}
     fragment_works: dict[tuple[str, str], set[str]] = {}
     for fragment in edges.get("fragments") or []:
         alias = (fragment or {}).get("work_alias")
@@ -595,7 +595,7 @@ def container_shaped(
 
 def _fragment_containers(root: Path, library: dict[str, Any]) -> list[tuple[str, str, str]]:
     """(container work, constituent work, passage) for every fragment's `constituent_of`."""
-    edges = _yaml(Path(root) / _catena.EDGES_RELATIVE)
+    edges = _catena.load_edges(Path(root)) if (Path(root) / _catena.EDGES_RELATIVE).is_file() else {}
     rows: list[tuple[str, str, str]] = []
     for fragment in edges.get("fragments") or []:
         container = str((fragment or {}).get("constituent_of") or "")

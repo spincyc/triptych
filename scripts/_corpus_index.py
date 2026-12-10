@@ -36,7 +36,7 @@ INDEX = 'src/index/corpus'
 SCHEMA = 'triptych-corpus-index/v1'
 ROOT_LIMIT = 512 * 1024
 SHARD_LIMIT = 4 * 1024 * 1024
-TOTAL_LIMIT = 128 * 1024 * 1024  # Raised from 64 MiB after Catena Wave 5 (>143k tracked files, ~73.5 MiB metadata).
+TOTAL_LIMIT = 256 * 1024 * 1024  # Raised from 128 MiB before Catena Waves 9-10 (>184k tracked files, ~104.6 MiB metadata).
 KINDS = frozenset(('work', 'edition', 'artifact', 'segment', 'passage', 'corpus'))
 SCOPES = ('src', 'scripts', 'tools', 'guidance', 'release', 'web', 'library',
           'workflows/fragments', 'workflows/pipelines', 'workflows/schema')

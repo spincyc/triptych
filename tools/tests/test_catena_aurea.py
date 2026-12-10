@@ -3,11 +3,16 @@
 import importlib.util
 import json
 import re
+import sys
 import tomllib
 
 import yaml
 from pathlib import Path
 import unittest
+
+REPO_ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(REPO_ROOT / "scripts"))
+import _catena
 
 SPEC = importlib.util.spec_from_file_location(
     "catena_aurea", Path(__file__).resolve().parents[2] / "scripts/_catena_aurea.py")
@@ -36,8 +41,7 @@ class CatenaAureaTests(unittest.TestCase):
         edition = root / "works/thomas-aquinas/catena-aurea-in-marcum/editions/1842-english-oxford-ccel"
         text = (edition / "artifacts/text-790ed587/source.txt").read_text().splitlines()
         index = json.loads((edition / "artifacts/candidates-756967a9/candidates.json").read_bytes())
-        edges = yaml.load((root / "commentary/fragment-loci.yaml").read_bytes(),
-                          Loader=getattr(yaml, "CSafeLoader", yaml.SafeLoader))
+        edges = _catena.load_edges(REPO_ROOT)
         extents = {row["passage_id"]: row["extent"] for row in edges["fragments"]}
         ranges = []
         for path in sorted((edition / "passages").glob("*.toml")):
@@ -61,8 +65,7 @@ class CatenaAureaTests(unittest.TestCase):
         edition = root / "works/thomas-aquinas/catena-aurea-in-matthaeum/editions/1842-english-oxford-ccel"
         text = (edition / "artifacts/text-130e334a/source.txt").read_text().splitlines()
         index = json.loads((edition / "artifacts/candidates-fd372a66/candidates.json").read_bytes())
-        edges = yaml.load((root / "commentary/fragment-loci.yaml").read_bytes(),
-                          Loader=getattr(yaml, "CSafeLoader", yaml.SafeLoader))
+        edges = _catena.load_edges(REPO_ROOT)
         extents = {row["passage_id"]: row["extent"] for row in edges["fragments"]}
         ranges = []
         full_count = 0

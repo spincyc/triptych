@@ -11,6 +11,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
+import _catena
 import _catena_scope
 
 
@@ -80,7 +81,7 @@ class TrackedScopeTests(unittest.TestCase):
         self.assertTrue(self.scope.allowed_work("work.leo-the-great.sermones"))
 
     def test_every_active_fragment_has_an_eligible_intellectual_author(self):
-        data = yaml.safe_load((ROOT / "src/sources/commentary/fragment-loci.yaml").read_text())
+        data = _catena.load_edges(ROOT)
         for section in ("fragments", "blocked"):
             for work_id in sorted({row["work_id"] for row in data.get(section, [])}):
                 with self.subTest(section=section, work=work_id):

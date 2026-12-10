@@ -1900,5 +1900,82 @@ class PipelineConsistencyTests(CatenaFixture):
             self.assertEqual(listed, emitted, edition)
 
 
+class FragmentLociShardingTests(unittest.TestCase):
+    def test_sharded_fragment_loci_loads_and_lists_paths(self) -> None:
+        import yaml
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            cdir = root / "src/sources/commentary"
+            sdir = cdir / "fragment-loci"
+            sdir.mkdir(parents=True)
+            (sdir / "Gen.yaml").write_text(
+                yaml.safe_dump({"schema": _catena.SCHEMA, "fragments": [{"passage_id": "p.gen.1"}]}),
+                encoding="utf-8",
+            )
+            (sdir / "Ex.yaml").write_text(
+                yaml.safe_dump({"schema": _catena.SCHEMA, "fragments": [{"passage_id": "p.ex.1"}]}),
+                encoding="utf-8",
+            )
+            (cdir / "fragment-loci.yaml").write_text(
+                yaml.safe_dump({
+                    "schema": _catena.SCHEMA,
+                    "numbering": "vulgate",
+                    "shards": ["fragment-loci/Gen.yaml", "fragment-loci/Ex.yaml"],
+                    "fragments": [{"passage_id": "p.inline.1"}],
+                }),
+                encoding="utf-8",
+            )
+            edges = _catena.load_edges(root)
+            self.assertEqual(
+                [row["passage_id"] for row in edges["fragments"]],
+                ["p.inline.1", "p.gen.1", "p.ex.1"],
+            )
+            self.assertEqual(
+                [p.as_posix() for p in _catena.edges_paths(root)],
+                [
+                    "src/sources/commentary/fragment-loci.yaml",
+                    "src/sources/commentary/fragment-loci/Gen.yaml",
+                    "src/sources/commentary/fragment-loci/Ex.yaml",
+                ],
+            )
+
+    def test_sharded_fragment_loci_refuses_escape_duplicate_and_bad_schema(self) -> None:
+        import yaml
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            cdir = root / "src/sources/commentary"
+            sdir = cdir / "fragment-loci"
+            sdir.mkdir(parents=True)
+            (sdir / "Gen.yaml").write_text(
+                yaml.safe_dump({"schema": "wrong/v0", "fragments": []}),
+                encoding="utf-8",
+            )
+            (sdir / "Ex.yaml").write_text(
+                yaml.safe_dump({"schema": _catena.SCHEMA, "fragments": []}),
+                encoding="utf-8",
+            )
+            for bad_shards, needle in (
+                (["../escape.yaml"], "stay beneath"),
+                (["/etc/passwd"], "stay beneath"),
+                (["fragment-loci/Ex.yaml", "fragment-loci/Ex.yaml"], "duplicate shard"),
+                (["fragment-loci/Gen.yaml"], "declares schema"),
+            ):
+                (cdir / "fragment-loci.yaml").write_text(
+                    yaml.safe_dump({
+                        "schema": _catena.SCHEMA,
+                        "numbering": "vulgate",
+                        "shards": bad_shards,
+                        "fragments": [],
+                    }),
+                    encoding="utf-8",
+                )
+                with self.subTest(bad_shards=bad_shards):
+                    with self.assertRaises(_catena.CatenaError) as ctx:
+                        _catena.load_edges(root)
+                    self.assertIn(needle, str(ctx.exception))
+
+
 if __name__ == "__main__":
     unittest.main()
