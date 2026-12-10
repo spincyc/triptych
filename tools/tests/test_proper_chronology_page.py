@@ -298,6 +298,15 @@ class CompactOrientationTests(unittest.TestCase):
 
 ADVENT_IV_B = ("liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/"
                "propers/temporal/pc-s04-fourth-sunday-of-advent-year-b")
+IMMACULATE_CONCEPTION = ("liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/"
+                         "propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc")
+# A published orientation-v3 leaf whose Introit shares one numbering note and
+# whose evidence cites the straight-quoted locus "article 'David, King,'".
+ADVENT_I_1962 = "liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent"
+CORBETT_DAVID = "passage.catholic-encyclopedia.volume-4.new-york-1908.corbett-david-usual-chronology"
+# A straight quote that opens a span. TeX sets it as a closing mark, so the
+# reader form must print none (a source's own ``quoted words'' are elided).
+STRAIGHT_QUOTE_OPENER = re.compile(r"(?<![\w'’`])'(?=[^\s'])")
 # Production vocabulary a cold reader reported on the 2026-12-07 page: digitized
 # delivery states, the corpus's own names for itself and its profiles, audit
 # states, internal dotted addresses, and ASCII hyphens in number ranges.
@@ -375,6 +384,93 @@ class ReaderFormV4Tests(unittest.TestCase):
         self.assertEqual(wiring.reader_book_names()["2 Samuel"], "2 Kings")
         self.assertEqual(wiring.reader_book_names()["Isaiah"], "Is.")
 
+    def test_a_book_cited_by_an_alias_takes_the_tables_abbreviation(self):
+        # 2026-12-10: the Immaculate Conception's inputs cite "Isa" and "Lk",
+        # aliases the citation parser accepts; v4 printed them beside "Gen.".
+        def cite(ref, book, chapter, first, last):
+            return wiring.Citation(ref, book, "", (((chapter, first, ""), (chapter, last, "")),))
+        antiphon = cite("Isa 61:10", "Isaiah", 61, 10, 10)
+        self.assertEqual(wiring._passage_display_v4("Entrance Antiphon", (antiphon,)),
+                         "Entrance Antiphon: Is. 61:10")
+        self.assertEqual(wiring._passage_display_v4("Gospel", (cite("Lk 1:26-38", "Luke", 1, 26, 38),)),
+                         "Gospel: Luke 1:26\N{EN DASH}38")
+        self.assertEqual(wiring._passage_display_v4("Gospel Acclamation", (cite("Cf. Lk 1:28", "Luke", 1, 28, 28),)),
+                         "Gospel Acclamation: Cf. Luke 1:28")
+        # Only a spelling the parser resolves to the citation's own book is respelled.
+        self.assertEqual(wiring._passage_display_v4("Verse", (cite("See Lk 1:28", "Luke", 1, 28, 28),)),
+                         "Verse: See Lk 1:28")
+        # v3 keeps the alias: its published leaves regenerate their own bytes.
+        self.assertEqual(wiring._passage_display_v3("Entrance Antiphon", (antiphon,)),
+                         "Entrance Antiphon: Isa 61:10")
+        found = as_presentation(IMMACULATE_CONCEPTION, "claude", wiring.ORIENTATION_V4)
+        cells = [wiring.orientation_passage(row) for row in found.orientation_rows if row.passage_start]
+        for cell in ("Entrance Antiphon: Is. 61:10", "Gospel: Luke 1:26\N{EN DASH}38",
+                     "Gospel Acclamation: Cf. Luke 1:28"):
+            self.assertIn(cell, cells)
+        self.assertFalse([cell for cell in cells if re.search(r"\b(?:Isa|Lk)\b", cell)])
+
+    def test_consecutive_citations_carry_one_numbering_note_once(self):
+        # v2 printed a shared note once, after the last citation; v3 dropped
+        # that without a recorded decision and v4 restores it.
+        def psalm(ref, chapter, *spans):
+            return wiring.Citation(ref, "Psalms", "hebrew", tuple(
+                ((chapter, first, first_part), (chapter, last, last_part))
+                for first, first_part, last, last_part in spans))
+        strophes = psalm("Psalm 98:1, 2-3ab", 98, (1, "", 1, ""), (2, "", 3, "ab"))
+        response = psalm("Psalm 98:1", 98, (1, "", 1, ""))
+        other = psalm("Psalm 99:1", 99, (1, "", 1, ""))
+        self.assertEqual(wiring._passage_display_v4("Responsorial Psalm", (strophes, response)),
+                         "Responsorial Psalm: Ps. 98:1, 2\N{EN DASH}3ab, Ps. 98:1 (Heb.; Vg. 97)")
+        # Distinct notes each stay beside their own citation.
+        self.assertEqual(wiring._passage_display_v4("Psalm", (response, other, strophes)),
+                         "Psalm: Ps. 98:1 (Heb.; Vg. 97), Ps. 99:1 (Heb.; Vg. 98), "
+                         "Ps. 98:1, 2\N{EN DASH}3ab (Heb.; Vg. 97)")
+        self.assertEqual(wiring._passage_display_v3("Responsorial Psalm", (strophes, response)),
+                         "Responsorial Psalm: Ps. 98:1, 2\N{EN DASH}3ab (Heb.; Vg. 97), Ps. 98:1 (Heb.; Vg. 97)")
+        cells = [wiring.orientation_passage(row) for row in self.v4.orientation_rows if row.passage_start]
+        self.assertIn("Responsorial Psalm: Ps. 89:2\N{EN DASH}3, 4\N{EN DASH}5, 27, 29, Ps. 89:2a (Heb.; Vg. 88)",
+                      cells)
+        found = as_presentation(IMMACULATE_CONCEPTION, "claude", wiring.ORIENTATION_V4)
+        self.assertIn("Responsorial Psalm: Ps. 98:1, 2\N{EN DASH}3ab, 3cd\N{EN DASH}4, Ps. 98:1 (Heb.; Vg. 97)",
+                      [wiring.orientation_passage(row) for row in found.orientation_rows if row.passage_start])
+
+    def test_a_quoted_locus_takes_typographic_marks_and_apostrophes_stay(self):
+        # TeX sets a straight ' as a closing mark at both ends: the record's
+        # "article 'David, King,'" printed ’David, King,’. The record keeps its
+        # ASCII, because its fingerprint is bound; only the reader form changes.
+        self.assertIn("article 'David, King,' printed p. 642", page.source_label(CORBETT_DAVID))
+        self.assertIn("article \N{LEFT SINGLE QUOTATION MARK}David, King,\N{RIGHT SINGLE QUOTATION MARK} printed p. 642",
+                      page.source_label(CORBETT_DAVID, reader=True))
+        self.assertEqual(page.reader_source_text("A. J. Maas, 'Jesus Christ,' 'First Journey'"),
+                         "A. J. Maas, ‘Jesus Christ,’ ‘First Journey’")
+        # An apostrophe within or after a word opens nothing, inside a span or out.
+        self.assertEqual(page.reader_source_text("David's reign; the Apostles' Creed"),
+                         "David's reign; the Apostles' Creed")
+        self.assertEqual(page.reader_source_text("article 'David's Psalms,' p. 4"), "article ‘David's Psalms,’ p. 4")
+        self.assertEqual(page.reader_source_text("simoniam ('l)."), "simoniam ('l).")
+        # A URL is printed as written. (A TeX command cannot reach this point:
+        # the reader form reads plain library text, which `tex_escape` escapes after.)
+        self.assertEqual(page.reader_source_text("https://example.org/?q='a'b and 'c'"),
+                         "https://example.org/?q='a'b and ‘c’")
+        section = page.render(as_presentation(IMMACULATE_CONCEPTION, "claude", wiring.ORIENTATION_V4),
+                              document=IMMACULATE_CONCEPTION, variant=page.SECTION)
+        self.assertIn("article ‘David, King,’ printed p. 642", section)
+        self.assertNotIn("'David, King,'", section)
+
+    def test_a_published_v3_leaf_keeps_its_own_bytes(self):
+        # 2026-12-10's three corrections amend v4 only.
+        found, projected, _why = page.projection(ADVENT_I_1962, provider="claude")
+        self.assertEqual(projected.presentation, wiring.ORIENTATION_V3)
+        cells = [wiring.orientation_passage(row) for row in projected.orientation_rows if row.passage_start]
+        self.assertIn("Introit: Ps. 24:1\N{EN DASH}3 (Vg.; Heb. 25), Ps. 24:4 (Vg.; Heb. 25)", cells)
+        section = page.render(projected, document=ADVENT_I_1962, variant=page.SECTION)
+        self.assertIn("article 'David, King,' printed p. 642", section)
+        v3 = as_presentation(IMMACULATE_CONCEPTION, "claude", wiring.ORIENTATION_V3)
+        cells = [wiring.orientation_passage(row) for row in v3.orientation_rows if row.passage_start]
+        self.assertIn("Entrance Antiphon: Isa 61:10", cells)
+        self.assertIn("Responsorial Psalm: Ps. 98:1, 2\N{EN DASH}3ab, 3cd\N{EN DASH}4 (Heb.; Vg. 97), "
+                      "Ps. 98:1 (Heb.; Vg. 97)", cells)
+
     def test_no_production_vocabulary_reaches_the_reader(self):
         for name, text in (("rows", self.rows), ("section", visible_text(self.section))):
             self.assertIsNone(PRODUCTION_VOCABULARY.search(text), name)
@@ -424,7 +520,8 @@ class ReaderFormV4Tests(unittest.TestCase):
 
     def test_every_current_leaf_prints_no_production_vocabulary(self):
         # Every proper leaf with a chronology record, rendered as v4: a corpus
-        # or library string that needs a new reader form fails here first.
+        # or library string that needs a new reader form fails here first, and
+        # so does a straight-quoted span TeX would print with two closing marks.
         leaves = sorted({(path.parts[1], "/".join(path.parts[2:-2]))
                          for provider in ("claude", "gemini", "gpt")
                          for path in (p.relative_to(ROOT) for p in
@@ -439,8 +536,10 @@ class ReaderFormV4Tests(unittest.TestCase):
             text = (visible_text(tex[tex.index("% presentation:"):])
                     + visible_text(page.render(projected, document=document, variant=page.SECTION)))
             match = PRODUCTION_VOCABULARY.search(text)
+            quote = STRAIGHT_QUOTE_OPENER.search(text)
             with self.subTest(provider=provider, document=document):
                 self.assertIsNone(match, match and text[max(0, match.start() - 80):match.end() + 40])
+                self.assertIsNone(quote, quote and text[max(0, quote.start() - 80):quote.end() + 40])
 
 
 if __name__ == "__main__":
