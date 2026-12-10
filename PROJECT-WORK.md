@@ -24,11 +24,19 @@ Done:
 - `9fbc140653` and `2935cf86d3`: the two 2026-12-09 revision runs are
   archived (see the section below).
 
-In hand:
 - Catena accounting and the commentary corpus. `check-catena-accounting`
-  has failed since `a8661ded34` added Alphonsus Liguori to
-  `author-standing-v1.toml`, which made seven Alphonsus passages eligible
-  with no fragment edge or applicability disposition.
+  and `check-commentary-corpus` had failed since `a8661ded34` added Alphonsus
+  Liguori to `author-standing-v1.toml`: seven Alphonsus passages (Grimm, 1886)
+  became eligible with no edge or disposition, and the corpus and
+  `docs/catena-collection.md` went stale (a rebuild with only that row removed
+  reproduces the tracked files). `held-passage-review.yaml` now accounts for
+  each from its text: the editor's notice, the contents and the chaplet carry
+  no Scripture commentary; the four records of meditation openings, which do
+  expound verses, are held for boundary review, since each joins several
+  meditations, omits their Scripture epigraphs, and the edition credits no
+  translator. The corpus and register are regenerated; both checks pass.
+
+In hand:
 - The shared chronology data and scripts behind the six inherited test
   failures, the 1962 leaf's WEB-006 (straight apostrophes printed as closing
   quotation marks in the generated evidence notes) and the Year B leaf's

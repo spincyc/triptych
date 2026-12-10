@@ -16,7 +16,12 @@ scope: 'Bounded record-level review of every pre-change unmapped passage with ex
   (NPNF volumes, Patrologia Latina 54, Bute''s Breviary) whose constituent author is eligible, which the
   gate reads under the container''s scope and so does not require. A 2026-11-19 record-level review of
   the second Advent-primer intake adds two Augustine Christmas sermons and two Gregory Homily I sections that
-  take no fragment edge, and the Homily XX heading with its apparatus footnotes.'
+  take no fragment edge, and the Homily XX heading with its apparatus footnotes. A 2026-12-10 record-level
+  review accounts for the seven inspected units of Alphonsus Liguori''s Christmas-cycle volume (Grimm, 1886),
+  which became eligible when the author-standing registry recorded him as a Doctor on 2026-12-09: the editor''s
+  notice, the contents and the chaplet carry no Scripture commentary, and the four records of meditation
+  openings, some of whose held sentences already expound Scripture verses, are held for boundary review
+  rather than given an edge.'
 reviews:
 - passage_id: passage.rabanus-maurus.commentaria-in-exodum.1532-cologne-prael.3-preface
   passage_sha256: bec8514bad137f0a65a427a65109d79f143cb5f502451964434d75dc13593578
@@ -38216,3 +38221,62 @@ reviews:
     Pastoral-disciplinary warning against preferring private dreams, fables, and human traditions to Scripture and against
     imposing fasts on the Sabbath and the Lord's day; contains only passing scriptural allusions without expounding a biblical
     lemma. https://sophiascriptura.com/p/hippolytus-in-danielem/4-20
+- passage_id: passage.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.notice
+  passage_sha256: 1dea201aeb85b1f5e18541778d88512115d067e31d5a2d87382d30bc35f6296a
+  disposition: no-scripture-commentary
+  basis: Editor's notice, printed p. 12 (PDF p. 16), signed '-Ed.' and so Grimm's rather than Alphonsus's. It dates the writing
+    to 1750 and its publication to 1758, explains that the Christmas novena begins on 16 December, and says how the discourses
+    and the following novenas may be used. It quotes and expounds no Scripture.
+- passage_id: passage.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.contents
+  passage_sha256: c8c362d1ff195cf9ee05471a280b011896acf9b2df7e08bb8ac2b14d6d745d8e
+  disposition: no-scripture-commentary
+  basis: 'Printed contents, pp. 7-8 (PDF pp. 11-12): the titles and page numbers of the eighteen Advent meditations and the
+    nine Novena meditations. A table of contents expounds no Scripture; the meditations'' openings are recorded separately.'
+- passage_id: passage.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.other-novena.chaplet
+  passage_sha256: ad918dcf1754e5030bb00ef90a8e8ba07b30089598758592de2f084c3b640387
+  disposition: no-scripture-commentary
+  basis: The complete chaplet to be said before each of the Other Meditations for the Novena, printed pp. 300-301. Its nine
+    invocations each recall an event of Christ's life (the cave and manger, the presentation, the flight into Egypt and seven
+    years there, the finding in the temple, Nazareth, the preaching, the cross) as the ground of a plea for mercy, followed
+    by the response, Our Father, Hail Mary and Glory be. It is a prayer; no verse is expounded.
+- passage_id: passage.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.advent.1-7
+  passage_sha256: 5410d15a335c3a55eca8a7411e87d680780d47437ef1e653f292a6509c6db75e
+  disposition: needs-boundary-review
+  basis: 'This record joins the openings of seven separately headed meditations, Advent I-VII, printed pp. 172-189. II-VII
+    each stand under a Scripture epigraph that the checked transcription omits (John 1:14, John 3:16, Galatians 4:4, Philippians
+    2:7, Jeremias 31:22, Romans 8:3 in the registered OCR layer), and held openings already read verses: V answers whence
+    the Word descends with Psalm 18:7, and VII explains the likeness of sinful flesh of Romans 8:3 as the form of a sinful
+    servant. No single natural extent can represent several meditations, and only first sentences are held. Each meditation
+    needs its own complete unit, with its epigraph, before any fragment edge. The edition must also name its translator: it
+    credits Eugene Grimm only as editor of an English made from Alphonsus''s Italian.'
+- passage_id: passage.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.advent.8-14
+  passage_sha256: 609a1378995e0356373ee040e9b9785d1458f6d410b5afb53c2e492fa5e6587b
+  disposition: needs-boundary-review
+  basis: 'This record joins the openings of seven separately headed meditations, Advent VIII-XIV, printed pp. 190-205, each
+    under a Scripture epigraph the checked transcription omits (Ephesians 2:4-5, Ephesians 5:2, Isaias 53:3, Isaias 53:11,
+    Psalm 37:18, Luke 12:50, Psalm 29:10 in the registered OCR layer). Held openings expound their epigraphs: X explains why
+    Isaias calls Christ the man of sorrows, from his infancy, and XI and XII apply Isaias 53:11 and Psalm 37:18 to him from
+    his first moment. No single natural extent can represent several meditations, and only first sentences are held. Each
+    meditation needs its own complete unit, with its epigraph, before any fragment edge. The edition must also name its translator:
+    it credits Eugene Grimm only as editor of an English made from Alphonsus''s Italian.'
+- passage_id: passage.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.advent.15-18
+  passage_sha256: 7bbb7bfb5e41ce221ca3dce0fd30fa968626dd5fbf353f8626814f910a55373b
+  disposition: needs-boundary-review
+  basis: 'This record joins the openings of four separately headed meditations, Advent XV-XVIII, printed pp. 206-213, each
+    under a Scripture epigraph the checked transcription omits (Luke 2:16, Isaias 12:3, Malachias 4:2, Romans 8:32 in the
+    registered OCR layer). XVII''s held opening paraphrases Malachias 4:2 as the prophet''s promise of a physician coming
+    swiftly like a bird and like the rising sun; XV quotes the Church''s responsory, not Scripture. No single natural extent
+    can represent several meditations, and only first sentences are held. Each meditation needs its own complete unit, with
+    its epigraph, before any fragment edge. The edition must also name its translator: it credits Eugene Grimm only as editor
+    of an English made from Alphonsus''s Italian.'
+- passage_id: passage.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.novena.1-9
+  passage_sha256: 7fedbaa4921459b1e5e50bdb30c7730a458186d67902a0c1efbccad8714579b6
+  disposition: needs-boundary-review
+  basis: 'This record joins the openings of nine separately headed Novena meditations, 16-24 December, printed pp. 214-237,
+    each under a Scripture epigraph the checked transcription omits (among them Isaias 49:6, Hebrews 10:5, Isaias 9:6, Isaias
+    53:7, John 1:11, Titus 2:11-13 and Luke 2:4 in the registered OCR layer). Held openings expound verses: I reads Isaias
+    49:6 as the Father''s words to the Infant at his conception, II reads Isaias 50:5-6 as Christ''s acceptance of his sufferings
+    from that moment, and VIII explains the grace that is said to have appeared (Titus 2:11) as Christ''s tender love. No
+    single natural extent can represent several meditations, and only first sentences are held. Each meditation needs its
+    own complete unit, with its epigraph, before any fragment edge. The edition must also name its translator: it credits
+    Eugene Grimm only as editor of an English made from Alphonsus''s Italian.'

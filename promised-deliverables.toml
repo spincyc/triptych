@@ -15,8 +15,8 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "claude-advent4-known-issues-catena"
   criterion = "make check-catena-accounting and make check-commentary-corpus pass, each Alphonsus Liguori passage made eligible by the author-standing row accounted for from its text."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  evidence = ["src/sources/commentary/held-passage-review.yaml", "src/sources/commentary/mass-commentary-corpus.yaml", "docs/catena-collection.md"]
 
   [[deliverables.requirements]]
   id = "claude-advent4-known-issues-shared"
