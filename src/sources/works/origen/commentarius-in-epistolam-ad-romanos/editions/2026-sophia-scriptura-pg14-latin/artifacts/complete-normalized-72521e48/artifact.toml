@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.origen.commentarius-in-epistolam-ad-romanos.2026-sophia-scriptura-pg14-latin.complete-normalized-72521e48"
+edition_id = "edition.origen.commentarius-in-epistolam-ad-romanos.2026-sophia-scriptura-pg14-latin"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "J.-P. Migne, Patrologiae cursus completus, series Graeca, vol. 14 (Paris, 1862), cols. 831–1292 (reprinting Charles de la Rue's edition of Rufinus's Latin translation), is in the public domain in the United States; Sophia Scriptura's library-scan OCR Latin presentation and data are dedicated under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/origen-commentarius-romanos/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/origen-commentarius-romanos/read/"
+provenance = "Complete 187-unit Latin expression (PG 14 cols. 831–1292) in exact natural numerical order, extracted verbatim from the tracked raw Latin JSON artifact."
+retrieved = "2026-12-09"
+sha256 = "72521e48b4676b9161857d051f889ec75803f1becff81ae0610a98c9fb392114"
+byte_size = 978476
+path = "src/sources/works/origen/commentarius-in-epistolam-ad-romanos/editions/2026-sophia-scriptura-pg14-latin/artifacts/complete-normalized-72521e48/source.txt"
+derived_from = "artifact.origen.commentarius-in-epistolam-ad-romanos.2026-sophia-scriptura-pg14-latin.complete-latin-json-0ef437bf"
+transformation = "Extract the Latin 'o' field for all 187 units in exact natural numerical order from the tracked raw Latin JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

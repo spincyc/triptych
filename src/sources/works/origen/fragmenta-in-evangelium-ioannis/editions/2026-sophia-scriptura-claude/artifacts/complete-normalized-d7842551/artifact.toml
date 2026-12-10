@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.origen.fragmenta-in-evangelium-ioannis.2026-sophia-scriptura-claude.complete-normalized-d7842551"
+edition_id = "edition.origen.fragmenta-in-evangelium-ioannis.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its English translation by Claude (Anthropic), notes, and data to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/origen-fragmenta-ioannem/"
+rights_jurisdiction = "International"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/origen-fragmenta-ioannem/read/"
+provenance = "Complete 104-unit English expression (GCS 10 pp. 483–574 (Preuschen 1903)) in exact natural numerical order, preserving published paragraph breaks as individual UTF-8 lines."
+retrieved = "2026-12-09"
+sha256 = "d784255177245df2024781854db32bef3408af476d78a8cace2792fe51829c71"
+byte_size = 130647
+path = "src/sources/works/origen/fragmenta-in-evangelium-ioannis/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-d7842551/source.txt"
+derived_from = "artifact.origen.fragmenta-in-evangelium-ioannis.2026-sophia-scriptura-claude.complete-english-json-64c2f930"
+transformation = "Extract the English 't' field for all 104 units in exact natural numerical order from the tracked raw English JSON artifact, split on blank-line paragraph boundaries, and normalize internal whitespace to one UTF-8 LF-terminated line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

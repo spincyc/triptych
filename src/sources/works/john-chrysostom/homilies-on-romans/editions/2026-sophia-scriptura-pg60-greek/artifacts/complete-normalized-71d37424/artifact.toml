@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.john-chrysostom.homilies-on-romans.2026-sophia-scriptura-pg60-greek.complete-normalized-71d37424"
+edition_id = "edition.john-chrysostom.homilies-on-romans.2026-sophia-scriptura-pg60-greek"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Underlying J.-P. Migne, Patrologia Graeca 60 (Paris, 1862), cols. 391–682, is in the public domain in the United States; Sophia Scriptura dedicates its data, notes, and Greek transcription presentation under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/chrysostom-hom-romanos/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/chrysostom-hom-romanos/read/"
+provenance = "Complete 154-section published Greek expression of John Chrysostom, Homiliae in epistulam ad Romanos (PG 60, cols. 391–682), extracted from the downloaded Sophia Scriptura text.json and verified in key inventory and natural numerical order against index.html (154 UTF-8 LF-terminated physical lines across 154 sections grouped into 33 cohesive native passages, preserving published paragraph breaks without added headings or notes)."
+retrieved = "2026-12-09"
+sha256 = "71d3742468f5463ff6a5c0c4c08afc909472ec95c9ec3ca6b77c6d567810b689"
+byte_size = 1668471
+path = "src/sources/works/john-chrysostom/homilies-on-romans/editions/2026-sophia-scriptura-pg60-greek/artifacts/complete-normalized-71d37424/source.txt"
+derived_from = "artifact.john-chrysostom.homilies-on-romans.2026-sophia-scriptura-pg60-greek.complete-greek-json-2f308606"
+transformation = "Extract the Greek 'o' field for all 154 sections in natural numerical reading order from the tracked raw Greek JSON artifact and normalize internal whitespace within each paragraph to one UTF-8 LF-terminated physical line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

@@ -521,7 +521,16 @@ VOICE_EMPTY_PRONOUN = "it" if VOICE_EMPTY_TOTAL == 1 else "them"
 
 ACQUISITION_ONLY_PATH = "structure/catena/51-acts/005.json"
 ACQUISITION_ONLY_HASH = "#book=Acts&chapter=5&bible=douay-rheims"
-ACQUISITION_ONLY_LEADS = len(_catena_spine(ACQUISITION_ONLY_PATH)["leads"])
+# EXPLICITLY SYNTHETIC acquisition-only edge case. Wave 7 Lapide Acts covered
+# the last live acquisition-only chapters (Acts 5 and Acts 14); retain the real
+# Acts 5 lead record with empty fragments so acquisition-only rendering stays
+# tested.
+ACQUISITION_ONLY_FIXTURE = dict(
+    _catena_spine(ACQUISITION_ONLY_PATH),
+    _fixture="Synthetic acquisition-only chapter; not corpus evidence",
+    fragments=[],
+)
+ACQUISITION_ONLY_LEADS = len(ACQUISITION_ONLY_FIXTURE["leads"])
 
 # THE TWO TERMINAL SENTENCES, AND THEY ARE DIFFERENT CLAIMS. V10, the V9
 # review: absence — no text reference stated — and refusal — a reference
@@ -1657,7 +1666,8 @@ SCENARIOS = [
     # translation: the selected-empty-voice chapter finding 8 demands be told truthfully.
     {"name": "voice-empty-chapter", "hash": VOICE_EMPTY_HASH},
     {"name": "numbering-refusal", "hash": "#book=Ps&chapter=13&bible=king-james-version"},
-    {"name": "acquisition-only", "hash": ACQUISITION_ONLY_HASH},
+    {"name": "acquisition-only", "hash": ACQUISITION_ONLY_HASH,
+     "files": {ACQUISITION_ONLY_PATH: ACQUISITION_ONLY_FIXTURE}},
     # Exodus 37 is absent from the index's `present` list: no spine is asked for.
     {"name": "nothing-held", "hash": "#book=Ex&chapter=37&bible=douay-rheims"},
     {"name": "narrow", "hash": GEN1, "narrow": True},

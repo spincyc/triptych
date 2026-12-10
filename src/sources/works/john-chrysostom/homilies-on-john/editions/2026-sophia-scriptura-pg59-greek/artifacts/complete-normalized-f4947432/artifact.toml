@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.complete-normalized-f4947432"
+edition_id = "edition.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Underlying J.-P. Migne, Patrologia Graeca 59 (Paris, 1862), cols. 23–482, is in the public domain in the United States; Sophia Scriptura dedicates its data, notes, and Greek transcription presentation under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/chrysostom-hom-ioannem/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/chrysostom-hom-ioannem/read/"
+provenance = "Complete 247-section (88-homily) published Greek expression of John Chrysostom, Homiliae in Ioannem (PG 59), extracted from the downloaded Sophia Scriptura text.json and verified in key inventory and natural numerical order against index.html. One physical UTF-8 line per delivered section (247 lines) without added headings or notes."
+retrieved = "2026-12-09"
+sha256 = "f4947432dcff7df1acebacdfb80ef94a7cf64414587c224b3a31bbeae8db23a8"
+byte_size = 2632389
+path = "src/sources/works/john-chrysostom/homilies-on-john/editions/2026-sophia-scriptura-pg59-greek/artifacts/complete-normalized-f4947432/source.txt"
+derived_from = "artifact.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.complete-greek-json-b8af78ab"
+transformation = "Extract the Greek 'o' field for all 247 sections in natural numerical reading order from the tracked raw Greek JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated physical line per section without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.eusebius-of-caesarea.quaestiones-ad-marinum.2026-sophia-scriptura-pg22-greek.complete-normalized-d3e13bfb"
+edition_id = "edition.eusebius-of-caesarea.quaestiones-ad-marinum.2026-sophia-scriptura-pg22-greek"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "J.-P. Migne, Patrologiae cursus completus, Series Graeca 22 (Paris: Migne, 1857), cols. 937–952 (from Angelo Mai, 1847), printed edition is in the public domain in the United States; Sophia Scriptura's Bavarian State Library OCR Greek transcription and data are dedicated under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/eusebius-quaestiones-marinum/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/eusebius-quaestiones-marinum/read/"
+provenance = "Complete 4-unit Greek expression (PG 22 cols. 937–952) derived verbatim from the tracked raw Greek JSON artifact (4 published sections)."
+retrieved = "2026-12-09"
+sha256 = "d3e13bfbffcfafef549b883c39380840b301a1bdbdd3cc1b5d93ad2cc9a8eb3a"
+byte_size = 44227
+path = "src/sources/works/eusebius-of-caesarea/quaestiones-ad-marinum/editions/2026-sophia-scriptura-pg22-greek/artifacts/complete-normalized-d3e13bfb/source.txt"
+derived_from = "artifact.eusebius-of-caesarea.quaestiones-ad-marinum.2026-sophia-scriptura-pg22-greek.complete-greek-json-a08e49f5"
+transformation = "Extract the Greek 'o' field for all 4 sections in exact natural numerical order from the tracked raw Greek JSON artifact, split on blank-line paragraph boundaries, and normalize internal whitespace to one UTF-8 LF-terminated line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

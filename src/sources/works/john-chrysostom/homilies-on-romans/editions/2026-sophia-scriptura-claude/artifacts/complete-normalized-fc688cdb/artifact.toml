@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.john-chrysostom.homilies-on-romans.2026-sophia-scriptura-claude.complete-normalized-fc688cdb"
+edition_id = "edition.john-chrysostom.homilies-on-romans.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura credits Claude (Anthropic) for the English translation and dedicates the translation, notes, and data to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Underlying Greek text from J.-P. Migne, Patrologia Graeca 60 (Paris, 1862), cols. 391–682, is in the public domain in the United States. https://sophiascriptura.com/fathers/chrysostom-hom-romanos/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/chrysostom-hom-romanos/read/"
+provenance = "Complete 154-section published English expression of John Chrysostom, Homiliae in epistulam ad Romanos (PG 60, cols. 391–682), extracted from the downloaded Sophia Scriptura text.json and verified in key inventory and natural numerical order against index.html (202 UTF-8 LF-terminated physical lines across 154 sections grouped into 33 cohesive native passages, preserving published paragraph breaks without added headings or notes)."
+retrieved = "2026-12-09"
+sha256 = "fc688cdb29c56b46689e00a3a7dd42a2ab9ba9af9bf7e7d259b2e9a793fb2f1e"
+byte_size = 950901
+path = "src/sources/works/john-chrysostom/homilies-on-romans/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-fc688cdb/source.txt"
+derived_from = "artifact.john-chrysostom.homilies-on-romans.2026-sophia-scriptura-claude.complete-english-json-aef4861b"
+transformation = "Extract the English 't' field for all 154 sections in natural numerical reading order from the tracked raw English JSON artifact and normalize internal whitespace within each paragraph to one UTF-8 LF-terminated physical line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.theodoret-of-cyrus.interpretatio-epistolae-ad-colossenses.2026-sophia-scriptura-pg82-greek.complete-normalized-8b2420b4"
+edition_id = "edition.theodoret-of-cyrus.interpretatio-epistolae-ad-colossenses.2026-sophia-scriptura-pg82-greek"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "J.-P. Migne, ed., Patrologia Graeca 82 (Paris, 1864), reprinting J. L. Schulze's edition of Theodoret of Cyrus's Pauline commentaries (CPG 6209), is in the public domain in the United States. Sophia Scriptura publishes an Internet Archive OCR Greek transcription (Greek column only) and dedicates its structured data, notes, and presentation to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/theodoret-interpretatio-colossenses/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/theodoret-interpretatio-colossenses/read/"
+provenance = "Complete 36-section published Greek expression of Theodoret of Cyrus on Colossians (sections 0 through 4.18, PG 82), extracted from the downloaded Sophia Scriptura JSON in exact reading order verified against index HTML. One UTF-8 LF-terminated physical line per paragraph (36 lines across 36 sections) without added modern headings or notes."
+retrieved = "2026-12-09"
+sha256 = "8b2420b4684df3a4e70e3cc9d9343e8faa0ca73a8c5198c768eb0ba331155658"
+byte_size = 83928
+path = "src/sources/works/theodoret-of-cyrus/interpretatio-epistolae-ad-colossenses/editions/2026-sophia-scriptura-pg82-greek/artifacts/complete-normalized-8b2420b4/source.txt"
+derived_from = "artifact.theodoret-of-cyrus.interpretatio-epistolae-ad-colossenses.2026-sophia-scriptura-pg82-greek.complete-greek-json-dd2cad46"
+transformation = "Extract the Greek 'o' field for all 36 sections in reading order (0–4.18) from the tracked raw Greek JSON artifact and normalize internal whitespace within each paragraph to one UTF-8 LF-terminated physical line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

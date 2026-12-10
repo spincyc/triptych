@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.augustine.de-consensu-evangelistarum.2026-sophia-scriptura-claude.complete-normalized-34f96414"
+edition_id = "edition.augustine.de-consensu-evangelistarum.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its English translation by Claude (Anthropic), notes, and structured data to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Translated from the digitized Latin text of Franz Weihrich, ed., CSEL 43 (Vienna: Tempsky; Leipzig: Freytag, 1904), pp. 1–419. https://sophiascriptura.com/fathers/augustine-consensu-evangelistarum/"
+rights_jurisdiction = "International"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/augustine-consensu-evangelistarum/read/"
+provenance = "Complete 318-section English expression of Augustine's De consensu evangelistarum (Weihrich CSEL 43, pp. 1–419) extracted verbatim from the tracked raw English JSON artifact, one paragraph per UTF-8 physical line."
+retrieved = "2026-12-09"
+sha256 = "34f96414ec675c9f0e4a2d159ce801705c174d276a5075722ce7842c353538cc"
+byte_size = 575261
+path = "src/sources/works/augustine/de-consensu-evangelistarum/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-34f96414/source.txt"
+derived_from = "artifact.augustine.de-consensu-evangelistarum.2026-sophia-scriptura-claude.complete-english-json-f0ab05cd"
+transformation = "Extract the English 't' field for all 318 sections (Books 1–4: 1.1–1.54, 2.1–2.158, 3.1–3.86, 4.1–4.20) in exact canonical reading order from the tracked raw JSON artifact, splitting on line breaks into one UTF-8 LF-terminated physical line per paragraph and normalizing internal horizontal whitespace without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

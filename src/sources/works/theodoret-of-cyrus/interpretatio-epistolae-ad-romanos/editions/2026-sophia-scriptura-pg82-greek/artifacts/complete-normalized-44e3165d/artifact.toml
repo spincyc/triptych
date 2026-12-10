@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.theodoret-of-cyrus.interpretatio-epistolae-ad-romanos.2026-sophia-scriptura-pg82-greek.complete-normalized-44e3165d"
+edition_id = "edition.theodoret-of-cyrus.interpretatio-epistolae-ad-romanos.2026-sophia-scriptura-pg82-greek"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "J.-P. Migne, ed., Patrologia Graeca 82 (Paris, 1864) is in the public domain in the United States. Sophia Scriptura publishes an archive.org OCR Greek transcription of public-domain page images (Greek column only) and dedicates its data, notes, and presentation to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/theodoret-interpretatio-romanos/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/theodoret-interpretatio-romanos/read/"
+provenance = "Complete 145-section published Greek expression of Theodoret of Cyrus's Interpretatio in Epistulam ad Romanos (Argument 0 through 16.21; PG 82), extracted from the downloaded Sophia Scriptura JSON in exact natural reading order verified against index HTML. One UTF-8 LF-terminated physical line per paragraph (145 lines across 145 sections) without added modern headings or notes."
+retrieved = "2026-12-09"
+sha256 = "44e3165d626786bc10f590f8643c159b3eb4b01fbd308a4abd2b3918ec8c4260"
+byte_size = 412841
+path = "src/sources/works/theodoret-of-cyrus/interpretatio-epistolae-ad-romanos/editions/2026-sophia-scriptura-pg82-greek/artifacts/complete-normalized-44e3165d/source.txt"
+derived_from = "artifact.theodoret-of-cyrus.interpretatio-epistolae-ad-romanos.2026-sophia-scriptura-pg82-greek.complete-greek-json-a16ba94a"
+transformation = "Extract the Greek 'o' field for all 145 sections in natural reading order (0 through 16.21) from the tracked raw Greek JSON artifact and normalize internal whitespace within each paragraph to one UTF-8 LF-terminated physical line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

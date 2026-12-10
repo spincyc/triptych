@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.theodoret-of-cyrus.interpretatio-epistolae-i-ad-thessalonicenses.2026-sophia-scriptura-pg82-greek.complete-normalized-2420f26b"
+edition_id = "edition.theodoret-of-cyrus.interpretatio-epistolae-i-ad-thessalonicenses.2026-sophia-scriptura-pg82-greek"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "J.-P. Migne, ed., Patrologia Graeca 82 (Paris, 1864), reprinting J. L. Schulze's edition of Theodoret of Cyrus's Pauline commentaries (CPG 6209), is in the public domain in the United States. Sophia Scriptura publishes an Internet Archive OCR Greek transcription (Greek column only) and dedicates its structured data, notes, and presentation to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/theodoret-interpretatio-1-thessalonicenses/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/theodoret-interpretatio-1-thessalonicenses/read/"
+provenance = "Complete 24-section published Greek expression of Theodoret of Cyrus on 1 Thessalonians (sections 0 through 5.19, PG 82), extracted from the downloaded Sophia Scriptura JSON in exact reading order verified against index HTML. One UTF-8 LF-terminated physical line per paragraph (24 lines across 24 sections) without added modern headings or notes."
+retrieved = "2026-12-09"
+sha256 = "2420f26bba8a4127aaae51d0c12761af282d6e172345ad91bf0cb930493fc61f"
+byte_size = 62907
+path = "src/sources/works/theodoret-of-cyrus/interpretatio-epistolae-i-ad-thessalonicenses/editions/2026-sophia-scriptura-pg82-greek/artifacts/complete-normalized-2420f26b/source.txt"
+derived_from = "artifact.theodoret-of-cyrus.interpretatio-epistolae-i-ad-thessalonicenses.2026-sophia-scriptura-pg82-greek.complete-greek-json-44feafeb"
+transformation = "Extract the Greek 'o' field for all 24 sections in reading order (0–5.19) from the tracked raw Greek JSON artifact and normalize internal whitespace within each paragraph to one UTF-8 LF-terminated physical line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

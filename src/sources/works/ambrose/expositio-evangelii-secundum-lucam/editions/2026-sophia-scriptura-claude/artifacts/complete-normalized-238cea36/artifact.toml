@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-claude.complete-normalized-238cea36"
+edition_id = "edition.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_jurisdiction = "International"
+rights_basis = "Sophia Scriptura credits Claude (Anthropic, 2026-10-21) and dedicates its English translation, notes, and structured data to the public domain under CC0 1.0. https://sophiascriptura.com/fathers/ambrose-expositio-lucam/ https://creativecommons.org/publicdomain/zero/1.0/"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/ambrose-expositio-lucam/read/"
+provenance = "Complete 1071-section English expression (0.1–10.184, CSEL 32.4:3–529) derived verbatim from the tracked raw English JSON artifact (1071 UTF-8 LF-delimited lines, one physical line per numbered section, without added headings or notes)."
+retrieved = "2026-12-09"
+sha256 = "238cea36bd37a6f664ec8b6281d6bcba5191b398b1e1c6226e17b1119dbfe043"
+byte_size = 866287
+path = "src/sources/works/ambrose/expositio-evangelii-secundum-lucam/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-238cea36/source.txt"
+derived_from = "artifact.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-claude.complete-english-json-e3f45622"
+transformation = "Extract the English 't' field for all 1071 sections in ascending numerical order verified against Sophia Scriptura index HTML and normalize internal whitespace to one UTF-8 LF-terminated physical line per section without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

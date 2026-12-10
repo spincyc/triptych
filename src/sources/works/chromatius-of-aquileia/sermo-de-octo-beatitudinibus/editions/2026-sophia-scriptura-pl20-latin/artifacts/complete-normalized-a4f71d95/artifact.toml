@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.chromatius-of-aquileia.sermo-de-octo-beatitudinibus.2026-sophia-scriptura-pl20-latin.complete-normalized-a4f71d95"
+edition_id = "edition.chromatius-of-aquileia.sermo-de-octo-beatitudinibus.2026-sophia-scriptura-pl20-latin"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "J.-P. Migne, ed., Patrologiae cursus completus, series Latina, vol. 20 (Paris, 1844–1864), cols. 324c–328c, printed edition is in the public domain; the digital Latin text presented by Sophia Scriptura is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). https://sophiascriptura.com/fathers/chromatius-sermo-beatitudines/"
+rights_jurisdiction = "International"
+license = "CC-BY-SA-4.0"
+source_url = "https://sophiascriptura.com/fathers/chromatius-sermo-beatitudines/read/"
+provenance = "Complete 10-unit Latin expression (PL 20 cols. 324–328) derived verbatim from the tracked raw Latin JSON artifact (10 published sections)."
+retrieved = "2026-12-09"
+sha256 = "a4f71d9501b1082a0f08955430396653e0f8849a28afa0d7c60cfa3ee2d08496"
+byte_size = 10771
+path = "src/sources/works/chromatius-of-aquileia/sermo-de-octo-beatitudinibus/editions/2026-sophia-scriptura-pl20-latin/artifacts/complete-normalized-a4f71d95/source.txt"
+derived_from = "artifact.chromatius-of-aquileia.sermo-de-octo-beatitudinibus.2026-sophia-scriptura-pl20-latin.complete-latin-json-0286f42b"
+transformation = "Extract the Latin 'o' field for all 10 sections in exact natural numerical order from the tracked raw Latin JSON artifact, split on blank-line paragraph boundaries, and normalize internal whitespace to one UTF-8 LF-terminated line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

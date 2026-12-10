@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.theodoret-of-cyrus.interpretatio-epistolae-ad-galatas.2026-sophia-scriptura-pg82-greek.complete-normalized-13c81073"
+edition_id = "edition.theodoret-of-cyrus.interpretatio-epistolae-ad-galatas.2026-sophia-scriptura-pg82-greek"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "J.-P. Migne, ed., Patrologia Graeca 82 (Paris, 1864), reprinting J. L. Schulze's edition of Theodoret of Cyrus's Pauline commentaries (CPG 6209), is in the public domain in the United States. Sophia Scriptura publishes an Internet Archive OCR Greek transcription (Greek column only) and dedicates its structured data, notes, and presentation to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/theodoret-interpretatio-galatas/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/theodoret-interpretatio-galatas/read/"
+provenance = "Complete 61-section published Greek expression of Theodoret of Cyrus on Galatians (sections 0 through 6.18, PG 82), extracted from the downloaded Sophia Scriptura JSON in exact reading order verified against index HTML. One UTF-8 LF-terminated physical line per paragraph (61 lines across 61 sections) without added modern headings or notes."
+retrieved = "2026-12-09"
+sha256 = "13c81073444e2ff8a60e6b0a97c7e131a6cc2e3779f271964d104a73da425410"
+byte_size = 99677
+path = "src/sources/works/theodoret-of-cyrus/interpretatio-epistolae-ad-galatas/editions/2026-sophia-scriptura-pg82-greek/artifacts/complete-normalized-13c81073/source.txt"
+derived_from = "artifact.theodoret-of-cyrus.interpretatio-epistolae-ad-galatas.2026-sophia-scriptura-pg82-greek.complete-greek-json-b0163836"
+transformation = "Extract the Greek 'o' field for all 61 sections in reading order (0–6.18) from the tracked raw Greek JSON artifact and normalize internal whitespace within each paragraph to one UTF-8 LF-terminated physical line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

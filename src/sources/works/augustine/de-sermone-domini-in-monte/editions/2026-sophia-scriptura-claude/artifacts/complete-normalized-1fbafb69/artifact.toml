@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.augustine.de-sermone-domini-in-monte.2026-sophia-scriptura-claude.complete-normalized-1fbafb69"
+edition_id = "edition.augustine.de-sermone-domini-in-monte.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its English translation by Claude (Anthropic), notes, and structured data to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Translated from the digitized Latin text of J.-P. Migne, Patrologia Latina 34 (Paris, 1841), cols. 1229–1308 (Maurist Benedictine edition). https://sophiascriptura.com/fathers/augustine-sermone-domini/"
+rights_jurisdiction = "International"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/augustine-sermone-domini/read/"
+provenance = "Complete 48-chapter English expression of Augustine's De sermone Domini in monte (PL 34 cols. 1230–1307) extracted verbatim from the tracked raw English JSON artifact, one paragraph per UTF-8 physical line."
+retrieved = "2026-12-09"
+sha256 = "1fbafb6971ef90523cd02e3f5769dd9d562839989e9e74db5b3875a536102e1a"
+byte_size = 260232
+path = "src/sources/works/augustine/de-sermone-domini-in-monte/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-1fbafb69/source.txt"
+derived_from = "artifact.augustine.de-sermone-domini-in-monte.2026-sophia-scriptura-claude.complete-english-json-f768e50e"
+transformation = "Extract the English 't' field for all 48 chapters (1.1–2.25) in canonical reading order from the tracked raw JSON artifact, splitting on line breaks into one UTF-8 LF-terminated physical line per paragraph and normalizing internal horizontal whitespace without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

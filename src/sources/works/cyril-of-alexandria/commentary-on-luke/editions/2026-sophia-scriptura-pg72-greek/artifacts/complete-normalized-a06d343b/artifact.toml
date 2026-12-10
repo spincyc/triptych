@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.cyril-of-alexandria.commentary-on-luke.2026-sophia-scriptura-pg72-greek.complete-normalized-a06d343b"
+edition_id = "edition.cyril-of-alexandria.commentary-on-luke.2026-sophia-scriptura-pg72-greek"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its structured data, notes, and Greek transcription presentation to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). The underlying Greek text is transcribed from Bayerische Staatsbibliothek OCR of a library copy of J.-P. Migne, ed., Patrologiae cursus completus, Series Graeca, vol. 72 (Paris, 1857–1866), cols. 475–950 (Greek catena fragments edited by A. Mai, Nova Patrum Bibliotheca 2, Rome, 1844), which is in the public domain in the United States. https://sophiascriptura.com/fathers/cyril-alexandria-commentarius-lucam/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/cyril-alexandria-commentarius-lucam/read/"
+provenance = "Complete 301-section published Greek expression (1.2–24.45, J.-P. Migne, Patrologia Graeca 72 (Paris, 1857–1866)), extracted from Sophia Scriptura text.json in exact HTML reading order. One UTF-8 physical line per paragraph (301 lines total) without added modern headings or notes."
+retrieved = "2026-12-09"
+sha256 = "a06d343bc522482f8f8db5ff9e51509100ecfbe62df23217499a9438652a158d"
+byte_size = 1155813
+path = "src/sources/works/cyril-of-alexandria/commentary-on-luke/editions/2026-sophia-scriptura-pg72-greek/artifacts/complete-normalized-a06d343b/source.txt"
+derived_from = "artifact.cyril-of-alexandria.commentary-on-luke.2026-sophia-scriptura-pg72-greek.complete-greek-json-03b0e8be"
+transformation = "Extract the Greek 'o' field for all 301 units in reading order from the tracked raw JSON artifact, split on blank lines, and normalize internal whitespace within each paragraph to one UTF-8 LF-terminated physical line without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.didymus-the-blind.enarratio-in-epistulas-catholicas.2026-sophia-scriptura-pg39-latin.complete-normalized-3bd93703"
+edition_id = "edition.didymus-the-blind.enarratio-in-epistulas-catholicas.2026-sophia-scriptura-pg39-latin"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "J.-P. Migne, Patrologiae cursus completus, Series Graeca 39 (Paris: Migne, 1858), cols. 1749–1818 (Gallandi's text of Epiphanius Scholasticus's Latin version), printed edition is in the public domain in the United States; Sophia Scriptura's Bavarian State Library OCR Latin transcription and data are dedicated under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/didymus-epistulas-catholicas/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/didymus-epistulas-catholicas/read/"
+provenance = "Complete 70-unit Latin expression (PG 39 cols. 1749–1818) derived verbatim from the tracked raw Latin JSON artifact (70 published sections)."
+retrieved = "2026-12-09"
+sha256 = "3bd9370308107359d754be970e6812cfed926bd47e9672db9390b60de0bb5dc2"
+byte_size = 140136
+path = "src/sources/works/didymus-the-blind/enarratio-in-epistulas-catholicas/editions/2026-sophia-scriptura-pg39-latin/artifacts/complete-normalized-3bd93703/source.txt"
+derived_from = "artifact.didymus-the-blind.enarratio-in-epistulas-catholicas.2026-sophia-scriptura-pg39-latin.complete-latin-json-2ff75f3d"
+transformation = "Extract the Latin 'o' field for all 70 sections in exact natural numerical order from the tracked raw Latin JSON artifact, split on blank-line paragraph boundaries, and normalize internal whitespace to one UTF-8 LF-terminated line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

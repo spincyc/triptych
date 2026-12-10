@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.origen.homiliae-in-lucam.2026-sophia-scriptura-pl26-latin.complete-normalized-0de39a84"
+edition_id = "edition.origen.homiliae-in-lucam.2026-sophia-scriptura-pl26-latin"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "J.-P. Migne, Patrologiae cursus completus, series Latina, vol. 26 (Paris: Garnier, 1884), cols. 219–306, printed edition is in the public domain; the digital Latin text presented on Sophia Scriptura is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). https://sophiascriptura.com/fathers/origen-homiliae-lucam/"
+rights_jurisdiction = "International"
+license = "CC-BY-SA-4.0"
+source_url = "https://sophiascriptura.com/fathers/origen-homiliae-lucam/read/"
+provenance = "Complete 40-unit Latin expression (PL 26 cols. 219–306) in exact natural numerical order, extracted verbatim from the tracked raw Latin JSON artifact."
+retrieved = "2026-12-09"
+sha256 = "0de39a84698b5fe6601a290f0a7f128b619ba99a41f1f93622c0f4a6284ff627"
+byte_size = 219668
+path = "src/sources/works/origen/homiliae-in-lucam/editions/2026-sophia-scriptura-pl26-latin/artifacts/complete-normalized-0de39a84/source.txt"
+derived_from = "artifact.origen.homiliae-in-lucam.2026-sophia-scriptura-pl26-latin.complete-latin-json-e51295e1"
+transformation = "Extract the Latin 'o' field for all 40 units in exact natural numerical order from the tracked raw Latin JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true
