@@ -5,7 +5,44 @@ This is Triptych's provider-neutral operational memory. Read it together with
 handoff, and before reporting completion. “Published,” “built,” “committed,”
 “pushed,” “review copy,” and “complete” are different states.
 
-Last reconciled: 2026-12-09.
+Last reconciled: 2026-12-10.
+
+## Claude Fourth Sunday of Advent known issues, 2026-12-10
+
+<!-- promised-deliverable: claude-advent4-known-issues-2026-12-10 -->
+
+**In progress.** On 2026-12-10 the maintainer asked for the known issues left
+by the Claude Fourth Sunday of Advent work to be fixed. Asked whether that
+included shared records and scripts that GPT's and Gemini's published leaves
+also depend on, the maintainer chose: fix shared records and scripts only
+where no GPT or Gemini file has to change. A fix that would change a file
+under `src/gpt/` or `src/gemini/`, their publication inventories, or one of
+their binding pins is held for those owners. A computed "Last revised" stamp
+moving on their pages is accepted.
+
+Done:
+- `9fbc140653` and `2935cf86d3`: the two 2026-12-09 revision runs are
+  archived (see the section below).
+
+In hand:
+- Catena accounting and the commentary corpus. `check-catena-accounting`
+  has failed since `a8661ded34` added Alphonsus Liguori to
+  `author-standing-v1.toml`, which made seven Alphonsus passages eligible
+  with no fragment edge or applicability disposition.
+- The shared chronology data and scripts behind the six inherited test
+  failures, the 1962 leaf's WEB-006 (straight apostrophes printed as closing
+  quotation marks in the generated evidence notes) and the Year B leaf's
+  "2 Kings" passage cell, each measured against the maintainer's rule.
+- Then a `proper-study` revision run for each leaf: the 1962 leaf for
+  STU-018 and SYN-007 (the Alleluia verse's "every phrase ... in Scripture"),
+  and the Year B leaf for STU-021 to STU-023, SYN-010, WEB-004, RES-019,
+  RES-020 and the recorded observations (the Solemn Blessing's "active in
+  charity" among them).
+
+Held for their owners under the maintainer's rule: GPT's and Gemini's stale
+publication inventories, and the shared source records GPT leaves bind
+(Ambrose `luke-1-28-29`, Augustine's Psalm 79 passage, the Clementine
+"Galiææ", the Chrysostom CCEL translator credit, the Gregory EPUB storage).
 
 ## The Story of Salvation cold review, full remediation, and yearly embedded `.ics` calendars, 2026-12-09
 
@@ -66,8 +103,8 @@ Pages run `48455859775` succeeded across all jobs, and live
 
 <!-- promised-deliverable: claude-advent4-major-fixes-2026-12-09 -->
 
-**Published and verified live; open only for the two engine records, which are
-not archived (below).** On 2026-12-09 the maintainer asked for the major issues left
+**Complete.** Published and verified live on 2026-12-09; the two engine
+records were archived on 2026-12-10 (below). On 2026-12-09 the maintainer asked for the major issues left
 standing by the Claude Fourth Sunday of Advent work to be fixed. "Major" is
 taken as the advisories that put an error of fact, quotation, attribution,
 doctrine or rights in front of a reader of the published editions; wording and
@@ -105,12 +142,12 @@ in one checkout, each worker closed to the other leaf:
   (STU-016). Account:
   [CYCLES.md](workflows/reviews/claude-1962-04-revision-2026-12-09/CYCLES.md).
 
-Neither run's engine record is archived in its leaf: the driver recorded each
-worker's whole dispatch envelope as an intervention, the envelopes name host
-paths, and `tools/proper-study-run-archive` refuses absolute paths and never
-rewrites an intervention. The records stay in the driver's local run
-directories; the CYCLES accounts and each leaf's
-`evaluations/blocking-findings-v1.toml` carry the findings.
+The driver recorded each worker's whole dispatch envelope as an intervention,
+and the envelopes name host paths, which `tools/proper-study-run-archive`
+refused. On 2026-12-10 the tool gained an opt-in `--redact-interventions`
+(`9fbc140653`), and both runs were archived under each leaf's
+`evaluations/proper-study-results/` with receipted placeholders for the host
+paths (`2935cf86d3`).
 
 Still standing after the runs (advisories; none gated a run):
 - 1962 STU-018 and SYN-007: the study and concise study say every phrase of

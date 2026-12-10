@@ -1,6 +1,48 @@
 schema_version = 1
 
 [[deliverables]]
+id = "claude-advent4-known-issues-2026-12-10"
+owner = "PROJECT-WORK.md"
+promise = "Fix the known issues left by the Claude Fourth Sunday of Advent work, as the maintainer asked on 2026-12-10: archive the two 2026-12-09 revision runs, repair the standing advisories of both Claude leaves through reviewed revision runs, restore the Catena accounting the Alphonsus author-standing row broke, and fix shared records and scripts only where no GPT or Gemini file has to change, holding the rest for their owners; then publish."
+state = "in_progress"
+
+  [[deliverables.requirements]]
+  id = "claude-advent4-known-issues-archive"
+  criterion = "Runs 307e03ee211a6724 and de812c4c88951050 are archived in their leaves, with every host path replaced by a receipted placeholder and no host path, username or session identifier in any archived file."
+  status = "pass"
+  evidence = ["src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/307e03ee211a6724/redaction-receipt.json", "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/evaluations/proper-study-results/de812c4c88951050/redaction-receipt.json", "tools/proper-study-run-archive"]
+
+  [[deliverables.requirements]]
+  id = "claude-advent4-known-issues-catena"
+  criterion = "make check-catena-accounting and make check-commentary-corpus pass, each Alphonsus Liguori passage made eligible by the author-standing row accounted for from its text."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-advent4-known-issues-shared"
+  criterion = "Each shared issue (the six inherited chronology test failures, WEB-006 and the Year B leaf's 2 Kings cell) is fixed where no GPT or Gemini file, inventory or pin changes, and every other one is recorded with the GPT or Gemini files it would move."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-advent4-known-issues-tlm"
+  criterion = "A proper-study revision run of the Claude 1962 Fourth Sunday of Advent leaf reaches ACCEPTED with every required fresh cold review, repairs STU-018 and SYN-007 or records why one stands, and is archived in the leaf with a cycles record."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-advent4-known-issues-pc-s04"
+  criterion = "A proper-study revision run of the Claude postconciliar Fourth Sunday of Advent, Year B leaf reaches ACCEPTED with every required fresh cold review, repairs STU-021, STU-022, STU-023, SYN-010, WEB-004, RES-019 and RES-020 or records why one stands, and is archived in the leaf with a cycles record."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-advent4-known-issues-live"
+  criterion = "The work reaches origin/main as a fast-forward after the deploy gates pass locally, the Pages run succeeds, and the live pages it changed match the local site build."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+[[deliverables]]
 id = "story-of-salvation-calendars-2026-12-09"
 owner = "PROJECT-WORK.md"
 promise = "Perform an independent full cold review of The Story of Salvation (appropriateness, pace, structure, and UI quality), remediate all findings across the reading plan, tooling, and web/print UI, and publish yearly 12-month subscribable .ics calendars (2026-2036) for every level with full public-domain Douay-Rheims Scripture embedded cleanly inside each calendar entry."
@@ -40,7 +82,7 @@ state = "complete"
 id = "claude-advent4-major-fixes-2026-12-09"
 owner = "PROJECT-WORK.md"
 promise = "Fix the major issues left standing by the Claude Fourth Sunday of Advent work, as the maintainer asked on 2026-12-09: the errors of fact, quotation, attribution, doctrine and rights in the published Claude 1962 and postconciliar Year B leaves, through reviewed revision runs, with the shared Claude records and the inherited test failures that are ours to fix, then reconcile with main and publish."
-state = "in_progress"
+state = "complete"
 
   [[deliverables.requirements]]
   id = "claude-advent4-major-fixes-records"
@@ -51,14 +93,14 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "claude-advent4-major-fixes-tlm"
   criterion = "A proper-study version-21 revision run of the Claude 1962 Fourth Sunday of Advent leaf reaches ACCEPTED with every required fresh cold review, repairs the thirteen major advisories its handoff names or records why one stands, and is archived in the leaf with a cycles record."
-  status = "open"
-  evidence = ["PROJECT-WORK.md", "workflows/reviews/claude-1962-04-revision-2026-12-09/HANDOFF.md", "workflows/reviews/claude-1962-04-revision-2026-12-09/CYCLES.md"]
+  status = "pass"
+  evidence = ["PROJECT-WORK.md", "workflows/reviews/claude-1962-04-revision-2026-12-09/HANDOFF.md", "workflows/reviews/claude-1962-04-revision-2026-12-09/CYCLES.md", "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/307e03ee211a6724/record.md"]
 
   [[deliverables.requirements]]
   id = "claude-advent4-major-fixes-pc-s04"
   criterion = "A proper-study version-21 revision run of the Claude postconciliar Fourth Sunday of Advent, Year B leaf reaches ACCEPTED with every required fresh cold review, repairs the six major advisories its handoff names or records why one stands, and is archived in the leaf with a cycles record."
-  status = "open"
-  evidence = ["PROJECT-WORK.md", "workflows/reviews/claude-pc-s04-second-revision-2026-12-09/HANDOFF.md", "workflows/reviews/claude-pc-s04-second-revision-2026-12-09/CYCLES.md"]
+  status = "pass"
+  evidence = ["PROJECT-WORK.md", "workflows/reviews/claude-pc-s04-second-revision-2026-12-09/HANDOFF.md", "workflows/reviews/claude-pc-s04-second-revision-2026-12-09/CYCLES.md", "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/evaluations/proper-study-results/de812c4c88951050/record.md"]
 
   [[deliverables.requirements]]
   id = "claude-advent4-major-fixes-tests"
