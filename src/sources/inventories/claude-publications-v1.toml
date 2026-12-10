@@ -1,11 +1,11 @@
 inventory_schema = 1
 record_type = "publication-source-inventory"
 provider = "claude"
-audited_on = "2026-12-09"
+audited_on = "2026-12-10"
 discovery_rule = "src/claude/**/main.tex"
-publication_count = 81
-source_surface_file_count = 3428
-snapshot = "sha256:36df0bd2911869783c3fa6e5f20430a3d0f8a612ce06ac7f084ee6bb688a7e5d"
+publication_count = 83
+source_surface_file_count = 3564
+snapshot = "sha256:c156bab3dec6ad0b2abb0fb8d9258ae98f0aa50fbe065745d52d34558e9154b2"
 
 [[owners]]
 id = "owner.articles.faith.four-last-things"
@@ -30,7 +30,7 @@ roots = ["src/claude/history/traditional-priestly-institutes"]
 [[owners]]
 id = "owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011-propers"
 kind = "edition-proper-owner"
-roots = ["src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry", "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/shared", "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared"]
+roots = ["src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry", "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/shared", "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared", "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/shared"]
 
 [[owners]]
 id = "owner.typesetting.common"
@@ -735,6 +735,20 @@ id = "liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/ordinary/00-or
 relationship = "local"
 
 [[documents]]
+id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"
+main = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/main.tex"
+publication_kind = "proper-instance"
+source_mode = "mixed"
+inventory_state = "sources-categorized"
+source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "repository-internal", "scholastic", "scripture", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"
+relationship = "local"
+[[documents.record_owners]]
+id = "owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011-propers"
+relationship = "source-owner"
+
+[[documents]]
 id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s01-first-sunday-of-advent-year-b"
 main = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s01-first-sunday-of-advent-year-b/main.tex"
 publication_kind = "proper-instance"
@@ -993,6 +1007,17 @@ inventory_state = "sources-categorized"
 source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "scripture", "secondary"]
 [[documents.record_owners]]
 id = "theology/mariology/rosary"
+relationship = "local"
+
+[[documents]]
+id = "theology/mariology/rue-du-bac"
+main = "src/claude/theology/mariology/rue-du-bac/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["canon-law", "finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "prayer-devotional", "secondary"]
+[[documents.record_owners]]
+id = "theology/mariology/rue-du-bac"
 relationship = "local"
 
 [[documents]]
@@ -15293,20 +15318,710 @@ kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/ordinary/00-order-of-mass"]
 
 [[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/blocking-findings-v1.toml"
+sha256 = "dd9ee41270b510ee557f4eba89002ba13ac4f8144c2b83da3c1c3e4bd85e15fa"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/artifact-gates-0000.txt"
+sha256 = "bbadb21b4a7332e62b75440db0246e9170aa4f78dbd759464f5ea3536da85a45"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/artifact-gates-0001.txt"
+sha256 = "2c82552d683b711f3d0098b43c8d3b3b0e479d6b162f3fd9437929f80cee376b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/author-study-0000.txt"
+sha256 = "a483c020b6886c08189ed0a4773f12332c7d6873fcb4ea9a91c18dd486fa4cea"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/author-study-0001.txt"
+sha256 = "34003f93ff49da0790d122627663af297dba613dd595df33113317b7c5941fd5"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/author-study-0002.txt"
+sha256 = "eb14535ad106a86ae45828be4f5857fd2df5503d5cd02f267aa842e3b9af9b0a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/author-study-0003.txt"
+sha256 = "ef410760c3aa0eeaa0f6351ab3cda377ba6fdf554fe51a8b90d2eb9d70479eaa"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/author-study-0004.txt"
+sha256 = "cd41b3cc2558f8744ee3429c880142b8d99610a703004fe4d2843c840c2ceae7"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/author-study-0005.txt"
+sha256 = "4a9db73a6e7be5f180bbb58548884a3254cb64737969ee44142e47a75ab73016"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/author-study-0006.txt"
+sha256 = "182ea489ed48124e9e20ffc5975c1f96ab809c2775120d8debe92ee08ae626af"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/build-artifacts-0000.txt"
+sha256 = "e7d943395f7022929af3044cee004eff8e67a844108a3a5fa435dfcaf7b8de42"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/build-artifacts-0001.txt"
+sha256 = "e480b84261c6e3adbdbf0a00794577222a5e0bd61459a937bdb76332e2c0d490"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/derive-homily-0000.txt"
+sha256 = "bbedfc9be1143a418cbcb1a190472bf7e5f436f3f1e20b17a3c9114c06366bc6"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/derive-homily-0001.txt"
+sha256 = "443b0b970d9dc49eca63561e74f9b12cd9af5d0da793fbcf1b6b89516d065357"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/derive-homily-0002.txt"
+sha256 = "95cbf2ce3117d3520930a4f922ab4bba1325c521d5b4a6db7b6b5e790e21e9d9"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/derive-synthesis-0000.txt"
+sha256 = "6c0ce719778a378ddd18e2d9fc4166606a61f0b2fdd88d0cd4a8fb16fbabe5d5"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/derive-synthesis-0001.txt"
+sha256 = "7a76e6f442e63bd71633e6a0b2e4507a2c4466f4d852dd3d0610113517829947"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/derive-synthesis-0002.txt"
+sha256 = "7a0a29a5ef10f88a1b6a69f69adba456fe0c9f59469bd9d16f500bf155407460"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/derive-synthesis-0003.txt"
+sha256 = "9348b030efd1410262fcf6c4c2b2c34aefb8f5616b75f9af52e6caa79dfa3b20"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/generate-web-0000.txt"
+sha256 = "b37b94cc40e8587d27317638512c9e9d2ffcf8ab60987c1342ee7de83ca87966"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/generate-web-0001.txt"
+sha256 = "8dddcf9daebef69f138cc348449ba7ce12534c246e665c32898770329358e59b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/homily-preflight-0000.txt"
+sha256 = "8fcbaebcfd8bec00b86678e596d280c98526d6f3f7eb82830f54e77da6b0bcf8"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/homily-preflight-0001.txt"
+sha256 = "bb6b6cd4e0577e0ad8dc3c66466e127b1a4013457ae056654d742cb0d413782c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/homily-preflight-0002.txt"
+sha256 = "3c2debaa9e9817253f6f9bdc079c861dcc7245365bd7910693a2bf2a3841aa9d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/homily-review-0000.txt"
+sha256 = "a9d1ddbe4d1a3ae3e492cb63a372c665315be065da0c8933cd77e96d1fecace5"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/homily-review-0001.txt"
+sha256 = "a24a6e98387952808cc5c3b98d4c415b031d6069137e6bfbbaafc7fd1b06cd39"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/homily-review-0002.txt"
+sha256 = "fb0a5f9c114be59332493cf2624c045ded4d675dd5c7d277ec67496114a1db16"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/install-publication-0000.txt"
+sha256 = "54dbd1aa1fe161db364f719446879ef395d2ac9827dcd0207edeb93e869b2e62"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/publication-gates-0000.txt"
+sha256 = "6855e3028ba9278e5748f80770c2afc67deb6b7272c40b0d5301ee5c15deb7b0"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/research-0000.txt"
+sha256 = "8a7f3853a57fbbb6f83f4b20159644571ff96abd89bde12a6a012d9bbf6ac783"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/research-0001.txt"
+sha256 = "afa4a58b73cbf7a7c2e82d2e4c1b3f0ec5c061f0e6ed99a06fb7822ab01aeacb"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/research-0002.txt"
+sha256 = "afd1c571eea1d116e27cae218350621534f35dcabad0fb4f7bc498d9bd3dea8a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/research-0003.txt"
+sha256 = "29349e2d8970b40115620fb231ca37e153ca7a57c472c440fae79f21f4961f12"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/research-0004.txt"
+sha256 = "727dab5b5d0636084510f5dc49b5c78d7ddd47d510eface675358f6fb8b87445"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/research-preflight-0000.txt"
+sha256 = "c723b811ea55be07e107305bfab9732eb833d61abeb0489c7b7f8195b9f9d59e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/research-preflight-0001.txt"
+sha256 = "1ea63e8d26824e6248296669efc7ad5645f8d613e8cd6d677b09c4192ceaaf4c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/research-preflight-0002.txt"
+sha256 = "5b0b9d8ec5a537ffc5f4f21e6786b55cd9004ee8191b165bd07b9c1fc8afa9ae"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/research-preflight-0003.txt"
+sha256 = "fc85eca3494b9cde6105714aed4d22acdbddcd9d990c9a2f5a7cdff8193e49ff"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/research-preflight-0004.txt"
+sha256 = "fd112b8c64a08e4537c0cee1a19ef15462ce482cb5e6b9ea63383001db114e26"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/research-review-0000.txt"
+sha256 = "39f99d7b19659b547bc223d4fd0391603230aa2be0de71fe72b52e996782bef5"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/research-review-0001.txt"
+sha256 = "cdd2fdd5e76ece8a37546cc4f5d0fc902c735c4b9bd297324f392f3b6ffdfd18"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/research-review-0002.txt"
+sha256 = "b6433111a8aa91d0f904e6c3bbff10203648edf2125b885a3e56051bcb584566"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/research-review-0003.txt"
+sha256 = "f19bb40417e4d597219bcb3f8e77271dc8613de7073584c02cf28830e1d7b645"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/research-review-0004.txt"
+sha256 = "7d03ff3f7459db32a0089daeaf00f1d40745a36e4b223551f62834e270e8b213"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/resolve-context-0000.txt"
+sha256 = "283e95b679386408f2b0d7e1f4cc43aac03813fd5fb514a602c4291e53c82080"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/scope-gate-0000.txt"
+sha256 = "bee4c4add3e8b397234ef13b21bbac20e14d15529e90bbb39f895ec57f6b5b23"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/source-registration-0000.txt"
+sha256 = "8295cd23b9c98f05e9d94a5225d3a26e195b2c780280a03f0e6dc52546d578e9"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/source-registration-0001.txt"
+sha256 = "7d0f0951cf4f9fa665c4b14d38d580dd0ab052fb91e05f062014929eb968c42b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/source-registration-0002.txt"
+sha256 = "4aae99ec142db11fec83fa3067b4928e10fbdd6fde554d7666e4681dfc451df5"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/source-registration-0003.txt"
+sha256 = "10d79f36fbc00f6624c34f45765306159a34c18401d91436787884282f47fa8b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/source-registration-0004.txt"
+sha256 = "193d88ca010b87bcfa15711aec99ba464bfb42f5d654d87cd5e899d00ddc8be6"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/study-preflight-0000.txt"
+sha256 = "34f4b193c7e5bbbb00c56735ba5ec5b82444565acf151d96e087532853846638"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/study-preflight-0001.txt"
+sha256 = "d0d159b066cbf726618442db0fcb82836ce1ceb67342cc270d5f46857674dc27"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/study-preflight-0002.txt"
+sha256 = "9f90ef554eb97f0d7d038eb8786808adc1f8b16e8c7ff32f050b79c9ee8f1e27"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/study-preflight-0003.txt"
+sha256 = "2a5248d6f7dd53117343dafa1b17e78942fc0565e9fadec98daa13b2540e3e95"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/study-preflight-0004.txt"
+sha256 = "172e4c1d16ae8307c46e7943e646954aebb0db0cc548c2351a0b85e93d7658cd"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/study-preflight-0005.txt"
+sha256 = "949b57040fc2cacfe04e1c09f63c2a5d85ea121adf634f754b0a18f66fe4a7dc"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/study-preflight-0006.txt"
+sha256 = "6f22fc3d73460164a1dec6d5b36692421778a05e41587be07e7e4f03d2dde098"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/study-review-0000.txt"
+sha256 = "3354cedf1816ba05a92823e35aa40667aceb008883f12bf3b13f06a2e0220770"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/study-review-0001.txt"
+sha256 = "c39c703a5cd537086e40a7beeae6450ef3ba9339a6d46d820aa593b4e87cd312"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/study-review-0002.txt"
+sha256 = "05f50e16439d8cc3ae0e3abb2873e9c58bdaba05f471dc30edebc73a411737cc"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/study-review-0003.txt"
+sha256 = "0a268cf3b62b479506420c76a22f053d21eb2ed63dc508b3dabc5b064228909a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/study-review-0004.txt"
+sha256 = "079c1f56603de5942de00ebaaceae8499e81244e850da4a6725762693ac3404b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/study-review-0005.txt"
+sha256 = "f36f8f621b923fadf53e5399d53acae19a99bfd8a2360be6a98ee7dedaa47e3f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/study-review-0006.txt"
+sha256 = "c01d333879a44a7ffa83afc23ef347a80160bdb19cdd26374cd65ce9040fb51b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/synthesis-preflight-0000.txt"
+sha256 = "aa231e4a6581fbf4e1fc689779f87fbc386621a2a46d6b830a1bdfe4e42541f6"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/synthesis-preflight-0001.txt"
+sha256 = "46a5541b433629370b089a2d4cae1290330605082fd99d2b944138b35e95371c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/synthesis-preflight-0002.txt"
+sha256 = "d38065221a89af76b05987f11056e444879cbf70b890d208bd6c97f460ed1ed6"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/synthesis-preflight-0003.txt"
+sha256 = "1dc632c16e89da01a79c08394ccbad2f94fbf149537c949f81215fa8de3b61a8"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/synthesis-review-0000.txt"
+sha256 = "4d6958ff365f41b2def7482eb1c9e6b89978d7afcbb4748a54bdecf18be43280"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/synthesis-review-0001.txt"
+sha256 = "33e10e089764f6697b474ae81530cb9052db7f8cf6a6da7230491b639a892f04"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/synthesis-review-0002.txt"
+sha256 = "144b7fb3af798f42cadb4401f6c29e952de1afaa926797239470dc561642eb8f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/synthesis-review-0003.txt"
+sha256 = "26a8310670d65af1c4f15fa9b1051bfb2df5305ee39aede8f8116e0c230f0a44"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/web-review-0000.txt"
+sha256 = "b0e8b31ae693441f703e0fc20f5f8f593e49a4b94020c59e9780be4a1458b06e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/packets/web-review-0001.txt"
+sha256 = "2dce5a1edc6177d9937aa87e554fd7d33f15c49c5690a7da2663cb40a5c812c2"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/0b5aaace6f7454a3/record.md"
+sha256 = "badddfae5cd1fd3ce8b4efdd50a1d2b1fe916595fc48d6aa5da9ba9295267c99"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/generated/scriptural-date-location-page.tex"
+sha256 = "2d444cfb95a469adfb1bf34840a9ba905992ef1d520b225cd9283dfabb2b0d3d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/generated/scriptural-date-location.tex"
+sha256 = "a6746ef5dcb98f449528603d1ac70a415eba65c671bd990ddcf5330546a0aa88"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/homily.tex"
+sha256 = "15df2ed5f31077d72daa7b447af4de280e33c93b7655de94a7849d1e1b8aa034"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/homily/10-homily.tex"
+sha256 = "3fb88438ee49a913eac043ccea0e68996842cda275989e755c7a6ffe82c02abb"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/homily/90-note.tex"
+sha256 = "0e10b819625d45f4f19172c6cb496ef87567bb46e631d4257c75709d7a039754"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/instance/manifest.md"
+sha256 = "f0bfe46b356b5ac97a81bfcee2235c58a48d866e04785eff7de67452d6e62a1d"
+kind = "instance-manifest"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/main.tex"
+sha256 = "3f91ad3be705c0788c6a96f5798c7c9391a30b095977c44ede0fa7da1c73a3f1"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/proper-components.toml"
+sha256 = "63fdb71e99dc0d6474b192ca35cf3ee83da8dc6a807f36e30e9a00aff0446b74"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/propers/verified.md"
+sha256 = "5920504390985e9ab3e8a1321c431b55a6f2d77916f857608952409c68321507"
+kind = "proper-verification"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/publication.toml"
+sha256 = "c5f57acd16d7333036210b0955fc94e4882dcc112c36f75fa336289f893a7941"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/research/chronology-annotations.tex"
+sha256 = "59b0fac3c1fd1aee4ab7dea1a0d611ae0692f2f98828b8f869dfa8c7f46c3013"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/research/chronology-inputs.toml"
+sha256 = "cf1da472e81f5558948d8b0b0ddbc887a8bc6a500a4389ac021b4091ee40faa7"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/research/chronology-table.tex"
+sha256 = "e31e631cb069fd8f6d2b9f3c9fb82fac36d9e454a76def90adbfba48cca0b9b8"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/research/chronology.toml"
+sha256 = "7942d23b0d9f2a75b8732a3de5522d9c57cb55b54d4854625fc706c9fc6ac33a"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/research/context.md"
+sha256 = "8b573a6a8b7998a147ddd9170f99f07f699430bc6a471c4c91d3a25b3a104162"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/research/interpretations.md"
+sha256 = "e3ff11dc33a3bd466e631b342fff0f7df52bc4e7147a1fa324762eaf35790229"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/research/production-review.md"
+sha256 = "c71f37c3359eee9f80c09355e98c8da472c57c72262bcaa56e578d8750a90fdb"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/research/review-dependencies.toml"
+sha256 = "9cae387df7de5a8d4dcfed9aad92805c0edf77bb3a469b699945cc338ff602a6"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/research/scope.md"
+sha256 = "a636aa7bdb23c79b58f6c9934b47bd1be8b3b5c6900ddd79ff2a580daeef565e"
+kind = "research-scope"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/research/source-bindings.toml"
+sha256 = "cbf4dcff4e2e10063ab60c4fae00b21b83485c116b8cea2a6b10e37c8c5141a9"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/research/source-dispositions.toml"
+sha256 = "6f7a0709a981b102b97d0d6bef021403741b3dfdb9e741964d3ae8fd7be76966"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/00-opening.tex"
+sha256 = "73efb7ef67ea78ebf548f9ff21a9da1c093e3da03a6ab68c09d748453956d358"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/10-appointed-texts.tex"
+sha256 = "5c2eb906fa6b927dc370987b2655c0786e0fb073f360bc72c926a9d310387bd0"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/20-element-by-element.tex"
+sha256 = "96da6094198b4f48cf2f073a1915b84fe53090bdd0eb8fb640420b11e3993143"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/30-new-eve-enmity.tex"
+sha256 = "f28e814d7683cbf8cdedd4222d54ad0dcacde11c7e869e3a39280af16d12bc5e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/40-full-of-grace-redemption.tex"
+sha256 = "6e8a94082efc556b702a5b304f2128218538f5c72b0bae1c56512f3f19ee1b08"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/50-church-without-spot.tex"
+sha256 = "fcdc7e43832b3ed0f60227033135a8e5ba43ea592f47d23a6ec4845fc33f7786"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/60-comparison.tex"
+sha256 = "9f820de13b840078c90721571f218d308a831197bc6956e813152f34fc73426a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/80-liturgical-resolution.tex"
+sha256 = "85518d4d18af7be012e217b29a03a9218f74e09ecb73eeaa7a6fb07754f7439c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/90-scope.tex"
+sha256 = "75121e692ee3645020d24f2aea7dd24b7b465d5c4f33c1d43fb4422a56d1e8f3"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/95-references.tex"
+sha256 = "f6900bef5b4c8457c22bc1f9eada741854e30f4f8487c711026b3dba32fb2f00"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/synthesis.tex"
+sha256 = "a32beeb76244c186af0bff97a6bcd52c51a6291dc60a14b07f62b8959cc13dae"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/synthesis/00-inventory.tex"
+sha256 = "f2e6a77b27c24c082beafbae6a755b0c8d1997467a258bdb81c8c7064ced40b2"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/synthesis/05-overview.tex"
+sha256 = "79e3e156e60863b2ea6dd485202b49ce99884c0dd9fc98d1f336e41deca2e516"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/synthesis/10-themes.tex"
+sha256 = "5b93e7de0bd52175ab7b6cf16473002d6a83b382742c44e8725398422fbe6a16"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/synthesis/20-commentary.tex"
+sha256 = "ce4e6bf542a999a101b6ad0f453991e7cb980b9eb49f236c684a690b7dab89cb"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/synthesis/90-references.tex"
+sha256 = "64c81675eb1ac88112171a213de6f5f60fdfe278ed310722e9f01961d0e63a92"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/web-edition.toml"
+sha256 = "6130d74ed87c92720de79b09fb0486b826e7baf31eb089b326a042b1f3eb8dfb"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/shared/formularies/pc-g03-immaculate-conception-of-the-blessed-virgin-mary/propers/verified.md"
+sha256 = "3c4be40aea4754c814893068f64d2292b13992cd7c00eb540b9c291deb19f0df"
+kind = "proper-verification"
+owners = ["owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011-propers"]
+
+[[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry/README.md"
-sha256 = "fe7a089728bd10c7b7da4f7d66895fddde8d05805a3b7875d8d874164eddf907"
+sha256 = "ea672f89807a9017682d28c83bfac0c56727406193805923b64f0c4113552926"
 kind = "edition-registry"
 owners = ["owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011-propers"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry/formula-dispositions.md"
-sha256 = "b177f3fb88f2cdce3aa1aab0e3ce0d9d049d59e916e25d4add5f3b614ec56186"
+sha256 = "eb940cb1ffeb5833074c7ad8b1bdc13e7ceb726f7d7a848d0dd4a6af6c8f4404"
 kind = "edition-registry"
 owners = ["owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011-propers"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry/occurrences-2026.md"
-sha256 = "0f191af4eae7f506135c886f218f405b968fe10f494c46f67eda7c9c89404bfb"
+sha256 = "aa4b53ad00fb6243ea27492c6bfb64c63b3d2f14ee201e75061f4728ad947b78"
 kind = "edition-registry"
 owners = ["owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011-propers"]
 
@@ -21345,6 +22060,132 @@ path = "src/claude/theology/mariology/rosary/web-edition.toml"
 sha256 = "c56b2ee2b382a560dd74e779a6f870118604c455656b48e875ed1e704a552d6f"
 kind = "rendered-content"
 owners = ["theology/mariology/rosary"]
+
+[[files]]
+path = "src/claude/theology/mariology/rue-du-bac/format.tex"
+sha256 = "2cb23b7a28fc84d5e122d46292db1fcf917cc8c6ea7f1a4b02e077cbba331608"
+kind = "rendered-content"
+owners = ["theology/mariology/rue-du-bac"]
+
+[[files]]
+path = "src/claude/theology/mariology/rue-du-bac/main.tex"
+sha256 = "61d7b83fd6feefe7a4389aaff4b7430207ac4ecb9c28224eb6f9c4e55adccc89"
+kind = "publication-main"
+owners = ["theology/mariology/rue-du-bac"]
+
+[[files]]
+path = "src/claude/theology/mariology/rue-du-bac/publication.toml"
+sha256 = "0567e33212ee13a9f2b388b11bdb25f5be53f6daa0fb4c942066937e52c96160"
+kind = "publication-contract"
+owners = ["theology/mariology/rue-du-bac"]
+
+[[files]]
+path = "src/claude/theology/mariology/rue-du-bac/research/cold-review.md"
+sha256 = "4df73d0be0a417d2a8930bf0447c6202755824e7760b08ede116e6b85fd34a2e"
+kind = "research-record"
+owners = ["theology/mariology/rue-du-bac"]
+
+[[files]]
+path = "src/claude/theology/mariology/rue-du-bac/research/corpus-status.md"
+sha256 = "e3960abeb42ac47690f383fc823559d5fa6c04098e094dca03fbde05a0b17ede"
+kind = "research-record"
+owners = ["theology/mariology/rue-du-bac"]
+
+[[files]]
+path = "src/claude/theology/mariology/rue-du-bac/research/scope.md"
+sha256 = "8e6106094b191f8157d4a67ae6ed778ff86bc53dc40a0c6fdb515b2b1ba2d954"
+kind = "research-scope"
+owners = ["theology/mariology/rue-du-bac"]
+
+[[files]]
+path = "src/claude/theology/mariology/rue-du-bac/research/source-audit.md"
+sha256 = "c51ce640ed62aacf320f1ba75f41ff86f9c969872a0936940af238330e212bc3"
+kind = "legacy-source-audit"
+owners = ["theology/mariology/rue-du-bac"]
+
+[[files]]
+path = "src/claude/theology/mariology/rue-du-bac/research/source-bindings.toml"
+sha256 = "b280d404b8a53bade534034f75f09931ee1c36f42ec6d64e06112c122e714c02"
+kind = "source-binding"
+owners = ["theology/mariology/rue-du-bac"]
+
+[[files]]
+path = "src/claude/theology/mariology/rue-du-bac/sections/00-july-night.tex"
+sha256 = "2877bf4667852a0e2d4b5015baf2a0af8e220f047b3a20a795d4c228665b540b"
+kind = "rendered-content"
+owners = ["theology/mariology/rue-du-bac"]
+
+[[files]]
+path = "src/claude/theology/mariology/rue-du-bac/sections/10-medal-visions.tex"
+sha256 = "9818162ae39ce29fb9e9800bc96ada92f413426c5be9b82943334b43c3b1bc9e"
+kind = "rendered-content"
+owners = ["theology/mariology/rue-du-bac"]
+
+[[files]]
+path = "src/claude/theology/mariology/rue-du-bac/sections/20-witnesses.tex"
+sha256 = "71f294ab802d1fa209b54cd64c978d31e510f55f48b05fd6935d3f9d196b961e"
+kind = "rendered-content"
+owners = ["theology/mariology/rue-du-bac"]
+
+[[files]]
+path = "src/claude/theology/mariology/rue-du-bac/sections/30-medal-struck.tex"
+sha256 = "8967c8cc440d5e5b4c88c8b53960ee6fd7b3efca23654ad5488730901ed4147b"
+kind = "rendered-content"
+owners = ["theology/mariology/rue-du-bac"]
+
+[[files]]
+path = "src/claude/theology/mariology/rue-du-bac/sections/40-inquiry-1836.tex"
+sha256 = "1367515bd0a791b2693695880f33c517c2139be77d762ebfd9bcd0781b4fae80"
+kind = "rendered-content"
+owners = ["theology/mariology/rue-du-bac"]
+
+[[files]]
+path = "src/claude/theology/mariology/rue-du-bac/sections/50-ratisbonne.tex"
+sha256 = "54b13497d8bacc3715e6559eb07f195fe1ba63604538bdcaf35570e8051441c5"
+kind = "rendered-content"
+owners = ["theology/mariology/rue-du-bac"]
+
+[[files]]
+path = "src/claude/theology/mariology/rue-du-bac/sections/60-catherine.tex"
+sha256 = "97d884f586dc553350dfe25573eba92aa536969caf8c9d1a6825ad559a98faab"
+kind = "rendered-content"
+owners = ["theology/mariology/rue-du-bac"]
+
+[[files]]
+path = "src/claude/theology/mariology/rue-du-bac/sections/70-feast-and-favours.tex"
+sha256 = "6368fc5992892a23b24ef2314ec19f3b207ae7cf176b690610edc7faba5a2d94"
+kind = "rendered-content"
+owners = ["theology/mariology/rue-du-bac"]
+
+[[files]]
+path = "src/claude/theology/mariology/rue-du-bac/sections/80-grace-and-medal.tex"
+sha256 = "7dd76b94ac35d65c803615b4445aff167ee06bee066c129730c8aa9eac4793a5"
+kind = "rendered-content"
+owners = ["theology/mariology/rue-du-bac"]
+
+[[files]]
+path = "src/claude/theology/mariology/rue-du-bac/sections/85-standing.tex"
+sha256 = "825cf8e3f919145cb9d22e81a76b3f366a8dfb07d1e2b999d3d79081fe84b331"
+kind = "rendered-content"
+owners = ["theology/mariology/rue-du-bac"]
+
+[[files]]
+path = "src/claude/theology/mariology/rue-du-bac/sections/90-scope-status-qualifications.tex"
+sha256 = "fd966a8902d0ebaf249e595d4f3eb7f51382680a9a8a9d4ea6170757f5ad34da"
+kind = "rendered-content"
+owners = ["theology/mariology/rue-du-bac"]
+
+[[files]]
+path = "src/claude/theology/mariology/rue-du-bac/sections/99-references.tex"
+sha256 = "8d81a615dc053032dabea519a13e3c1e0cb97b00c00b3c8ab454c9e1ad2de32d"
+kind = "rendered-content"
+owners = ["theology/mariology/rue-du-bac"]
+
+[[files]]
+path = "src/claude/theology/mariology/rue-du-bac/web-edition.toml"
+sha256 = "588439fe9d7c9f0e1202a5dee860c93e35756497e46458b1bd9eebbcbcc43e43"
+kind = "rendered-content"
+owners = ["theology/mariology/rue-du-bac"]
 
 [[files]]
 path = "src/claude/theology/virtues/appendices/90-scope-corpus-taxonomy.tex"
