@@ -1,0 +1,47 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "liturgy-reference-v1"
+
+[document.main]
+pdftitle = "Christmas: A Primer for the Twelve Days of the Lord's Birth"
+pdfsubject = 'A primer for keeping the time of the Nativity, the first part of Christmastide in the 1962 Roman Rite, from First Vespers of the Nativity to None on 5 January: the mystery of the birth and the companions of the octave; how Rome came to keep the feast, its three Masses and its octave; a rule for the twelve days, the Mass and the Hours, feasting and fasting then and now, Communion, and counsel for households, the sick, the bereaved and those alone; the holy night, St Stephen, St John, the Holy Innocents, the Sunday within the octave, the turn of the year, the octave day, the Holy Name and the days before the Epiphany; with daily readings from St Alphonsus Liguori, the prayers and hymns of the season, and the law then and now.'
+pdfkeywords = 'Christmas, Christmastide, Nativity, 1962 Roman Rite, octave, Holy Innocents, Holy Name, Church Fathers, Te Deum, Alma Redemptoris Mater'
+title-style = "series-detail"
+series-line = 'A Triptych Seasonal Handbook'
+title = 'Christmas'
+subtitle = "A Primer for the Twelve Days of the Lord's Birth"
+title-detail = '''\textit{Missale Romanum} and \textit{Breviarium Romanum} of 1962\\[0.35em]
+under the \textit{Rubricae Breviarii et Missalis Romani} of 26 July 1960'''
+title-notice = '''For the Church's law and the services of your own church, follow your
+parish and its calendar; \textit{About This Book} says what this book draws on.'''
+body = [
+  'sections/05-to-the-reader',
+  'sections/10-the-birthday-of-the-head',
+  'sections/12-history',
+  'sections/14-the-companions',
+  'sections/20-a-rule-for-the-twelve-days',
+  'sections/22-mass-and-office',
+  'sections/24-feasting-and-fasting',
+  'sections/26-communion',
+  'sections/28-households',
+  'sections/29-the-sick-the-grieving-and-the-alone',
+  'sections/30-the-holy-night',
+  'sections/31-dawn-and-day',
+  'sections/32-st-stephen',
+  'sections/33-st-john',
+  'sections/34-holy-innocents',
+  'sections/35-sunday-within-the-octave',
+  'sections/36-the-turn-of-the-year',
+  'sections/37-the-octave-day',
+  'sections/38-the-holy-name',
+  'sections/39-toward-the-epiphany',
+]
+apparatus = [
+  'sections/90-daily-readings',
+  'sections/92-prayers',
+  { source = 'sections/95-scope', roles = ['scope-appendix'] },
+  { source = 'sections/99-references', roles = ['references'] },
+]

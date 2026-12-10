@@ -1,0 +1,20 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.acta-papal-archives.aas.005.1913-acta-aas-005.christmas-handbook-1962-hist-abhinc-duos-annos-holy-name-checked-text-577a33a0"
+edition_id = "edition.acta-papal-archives.aas.005.1913-acta-aas-005"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "Acta Apostolicae Sedis 5 (1913), number 16 of 28 October 1913, printed in Vatican City (Typis Polyglottis Vaticanis), was published before 1931 and is in the public domain in the United States by publication date (guidance/missals.md section 5, Cornell's chart as current on 1 January 2026). This focused transcription reproduces only Latin printed in that issue and adds no authorship."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription by the HISTORY sub-lane of research lane R-TLM of the Christmas handbooks on 2026-12-09, read on page images rendered with pdftoppm at 150-200 dpi from the hashed microfilm PDF artifact.acta-papal-archives.aas.005.1913-acta-aas-005.christmas-handbook-1962-hist-ia-microfilm-issue-5-16-pdf-964efbe8 (sha256 964efbe8cc75b332429c41823c5e071dd645625090a1a6ca069aef269c68c27d): printed pp. 449 (PDF p. 5), 450 (PDF p. 6), 451 (PDF p. 7), 457 (PDF p. 13) and 458 (PDF p. 14). The optical text layer of the same PDF and the registered OCR derivative artifact.acta-papal-archives.aas.005.historical-text-3e38ed09 were used only to find the pages. No source text passed through a language model between the server and the hash."
+retrieved = "2026-12-09"
+sha256 = "577a33a02bfe929301607865319d6e7d2b24a07da9de2a218f2be3bd7e0ce434"
+byte_size = 1862
+path = "src/sources/works/holy-see/acta-apostolicae-sedis/editions/1913-acta-aas-005/artifacts/christmas-handbook-1962-hist-abhinc-duos-annos-holy-name-checked-text-577a33a0/abhinc-duos-annos-holy-name.txt"
+derived_from = "artifact.acta-papal-archives.aas.005.1913-acta-aas-005.christmas-handbook-1962-hist-ia-microfilm-issue-5-16-pdf-964efbe8"
+transformation = "Read the named printed pages as images rendered from the parent microfilm PDF and transcribe the quoted extent with one printed paragraph, heading or list item per LF-terminated UTF-8 line, each prefixed by a braced locator naming volume, printed page and number; preserve the printing's wording, spelling, capitals, abbreviations (with the tilde of Ssm̃us and Dñus as printed) and punctuation; join line-end hyphenation; italics and small capitals are not marked (small-capital headings and numerals are given in ordinary letters or capitals as read); the thin space the printing sets before a colon is not reproduced; running heads and the issue's masthead omitted. The extent is selected paragraphs, not continuous text."
+notes = "Lines 1-5 are from the motu proprio of Pius X (heading, n. I and the dating); its first words are Abhinc duos annos (p. 449), which give it its name. Lines 6-12 are from the Sacred Congregation of Rites' general decree applying it, printed in the same issue (heading, preamble, section I heading, n. 1 and n. 1 b); the decree's own dating was not read for this record."
+indexable = true
+encoding = "utf-8"

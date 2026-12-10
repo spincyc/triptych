@@ -844,28 +844,40 @@ older = {
     stamp: json.loads((root / f"roman-pre-1955-{stamp}.json").read_text(encoding="utf-8"))["days"][0]
     for stamp in ("2027-01-04", "2027-01-05", "2027-03-28")
 }
+# The earlier Missal prints its own Masses for these dates: the octave day of
+# the Holy Innocents on 4 January, and the Vigil of the Epiphany with St
+# Telesphorus commemorated on 5 January. Neither date is a refusal, and
+# neither takes the 1962 ferial rubric.
 for stamp in ("2027-01-04", "2027-01-05"):
-    refusal, = older[stamp]["unresolved"]
-    assert refusal["from"] == "2027-01-04", refusal
-    assert refusal["to"] == "2027-01-05", refusal
+    assert older[stamp]["unresolved"] == [], older[stamp]
     assert older[stamp]["ferial_formulary"] == [], older[stamp]
-assert older["2027-01-04"]["candidates"] == [], older["2027-01-04"]
+assert [entry["key"] for entry in older["2027-01-04"]["candidates"]] == [
+    "octave-holy-innocents"
+], older["2027-01-04"]
+assert older["2027-01-04"]["appointed"] == "octave-holy-innocents", older["2027-01-04"]
 assert [entry["key"] for entry in older["2027-01-05"]["candidates"]] == [
-    "comm-s-telesphori-papae-martyris"
+    "comm-s-telesphori-papae-martyris", "vigil-epiphany"
 ], older["2027-01-05"]
-assert older["2027-01-05"]["appointed"] is None, older["2027-01-05"]
+assert older["2027-01-05"]["appointed"] == "vigil-epiphany", older["2027-01-05"]
 assert older["2027-03-28"]["unresolved"] == [], older["2027-03-28"]
 
 coverage_1962 = json.loads((root / "roman-1962-coverage.json").read_text(encoding="utf-8"))["coverage"][0]
 coverage_older = json.loads((root / "roman-pre-1955-coverage.json").read_text(encoding="utf-8"))["coverage"][0]
-assert coverage_1962["dates_reaching_no_mass_at_all"] == 1, coverage_1962
-assert coverage_older["dates_reaching_no_mass_at_all"] == 76, coverage_older
+# With the earlier Missal's January, May and Rogation Masses restored, every
+# 1962 date reaches a Mass, and one pre-1955 date after Pentecost still reaches
+# none.
+assert coverage_1962["dates_reaching_no_mass_at_all"] == 0, coverage_1962
+assert coverage_older["dates_reaching_no_mass_at_all"] == 1, coverage_older
+assert coverage_older["dates_unresolved_by_season"] == {"after-pentecost": 1}, coverage_older
 PY
 
 # The twenty-three-Sunday shortfall belongs only to the Sunday where the
-# numbered and final formularies collide. Both Roman computations preserve all
-# real candidates on that date and appoint none; the preceding day remains an
-# ordinary resolved date rather than inheriting a year-wide refusal.
+# numbered and final formularies collide. The 1962 computation follows the
+# guidance's reading of general rubric 18: the last slot takes the
+# twenty-fourth-and-last formulary, the twenty-third has no Sunday, and nothing
+# is refused. The pre-1955 projection has no ruling of its own, so it keeps all
+# real candidates on that date and appoints none. In both, the preceding day
+# remains an ordinary resolved date rather than inheriting a year-wide refusal.
 for calendar in roman-1962 roman-pre-1955; do
 	for stamp in 2038-11-20 2038-11-21; do
 		run_tool day --date "$stamp" --calendar "$calendar" --format json \
@@ -876,11 +888,17 @@ python3 - "$sandbox" <<'PY'
 import json, pathlib, sys
 
 root = pathlib.Path(sys.argv[1])
-expected = [
-    "last-sunday-after-pentecost",
-    "pentecost-23",
-    "praesentatione-beatae-mariae-virginis",
-]
+expected = {
+    "roman-1962": [
+        "last-sunday-after-pentecost",
+        "praesentatione-beatae-mariae-virginis",
+    ],
+    "roman-pre-1955": [
+        "last-sunday-after-pentecost",
+        "pentecost-23",
+        "praesentatione-beatae-mariae-virginis",
+    ],
+}
 for calendar in ("roman-1962", "roman-pre-1955"):
     before = json.loads(
         (root / f"{calendar}-2038-11-20.json").read_text(encoding="utf-8")
@@ -890,11 +908,14 @@ for calendar in ("roman-1962", "roman-pre-1955"):
     )["days"][0]
     assert before["unresolved"] == [], before
     assert before["appointed"] == "s-felicis-valois-confessoris", before
-    refusal, = collision["unresolved"]
-    assert refusal["what"] == "the last Sunday after Pentecost", refusal
-    assert refusal["from"] == refusal["to"] == "2038-11-21", refusal
+    if calendar == "roman-1962":
+        assert collision["unresolved"] == [], collision
+    else:
+        refusal, = collision["unresolved"]
+        assert refusal["what"] == "the last Sunday after Pentecost", refusal
+        assert refusal["from"] == refusal["to"] == "2038-11-21", refusal
     assert collision["appointed"] is None, collision
-    assert [entry["key"] for entry in collision["candidates"]] == expected, collision
+    assert [entry["key"] for entry in collision["candidates"]] == expected[calendar], collision
 PY
 
 status=0
@@ -1036,6 +1057,8 @@ echo ok
 
 # RG 81 and 88 leave the Office of a Rogation day intact. The additional
 # Litany Mass must not suppress the 1962 feria's preceding-Sunday formulary.
+# The earlier Missal appoints the Rogation Mass itself on those ferias, so
+# there the feria borrows it.
 run_tool structure --out "$sandbox/rogation-feria" --first 2022 --last 2022 >/dev/null
 python3 - "$sandbox/rogation-feria/structure/calendar" <<'PY'
 import json, pathlib, sys
@@ -1045,7 +1068,7 @@ older = json.loads((root / "roman-pre-1955/2022.json").read_text())
 for stamp in ("2022-05-23", "2022-05-24"):
     assert "rogation-mass" in {row["key"] for row in roman["days"][stamp]}, stamp
     assert [row["key"] for row in roman["ferial_formulary"][stamp]] == ["easter-5"], stamp
-    assert stamp not in older.get("ferial_formulary", {}), stamp
+    assert [row["key"] for row in older["ferial_formulary"][stamp]] == ["rogation-mass"], stamp
 # The vigil of the Ascension is an actual temporal day, so Wednesday still
 # has its own formulary despite the same additional Litany Mass.
 assert "2022-05-25" not in roman.get("ferial_formulary", {})

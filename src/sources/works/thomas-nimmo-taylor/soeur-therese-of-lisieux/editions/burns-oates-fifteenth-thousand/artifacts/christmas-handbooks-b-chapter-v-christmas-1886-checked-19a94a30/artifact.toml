@@ -1,0 +1,21 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.thomas-nimmo-taylor.soeur-therese-of-lisieux.burns-oates-fifteenth-thousand.christmas-handbooks-b-chapter-v-christmas-1886-checked-19a94a30"
+edition_id = "edition.thomas-nimmo-taylor.soeur-therese-of-lisieux.burns-oates-fifteenth-thousand"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "Printed English text of the historical volume catalogued as 1912, with 1912 imprimatur, public domain in the United States by expired publication term as of 2026 (A work published before 1931 is out of United States copyright: that is the line guidance/missals.md section 5 records, written here as derived for calendar year 2026 and not as a standing rule.) Other jurisdictions are not assessed. This focused transcription reproduces only the printed English of that book, checked against its page images, and adds no authorship; the braced locators are finding labels. The historical wording is excluded from the project licence."
+rights_jurisdiction = "United States"
+source_url = "https://archive.org/download/saintthaeraeseof00thaeuoft/saintthaeraeseof00thaeuoft.pdf"
+provenance = "Transcribed by research sub-lane R-WIT-B s5 on 2026-12-09 from page images of the exact whole PDF artifact.thomas-nimmo-taylor.soeur-therese-of-lisieux.burns-oates-fifteenth-thousand.ia-pdf-01793fc6 (SHA-256 01793fc61c16ce1ffefc5643edd26a4f02140db1c8d90be2300bd3db446640a1), re-fetched whole with curl -sSL from the source_url on 2026-12-09; its SHA-256 equalled the registered digest. Printed pp. 71-72 (PDF pp. 99-100) were read on the images at 150 dpi, the chapter opening and the p. 71 footnote again at 250-400 dpi. No source text passed through a language model."
+retrieved = "2026-12-09"
+sha256 = "19a94a30e8661ce579cd447181120c4f81f7d80ffb50c47bda9400325510f5e4"
+byte_size = 3188
+path = "src/sources/works/thomas-nimmo-taylor/soeur-therese-of-lisieux/editions/burns-oates-fifteenth-thousand/artifacts/christmas-handbooks-b-chapter-v-christmas-1886-checked-19a94a30/checked.txt"
+derived_from = "artifact.thomas-nimmo-taylor.soeur-therese-of-lisieux.burns-oates-fifteenth-thousand.ia-pdf-01793fc6"
+transformation = "Hand transcription from the page images; the tracked OCR layer (ia-djvu-text-ec4a347d) was used only to locate the pages and was afterwards compared word by word and point by point against this file, every difference being resolved on the image. One sense unit (heading or paragraph) per LF-terminated UTF-8 line, each prefixed by a braced locator {p. N}, or {pp. 71-72} for the paragraph that crosses the page; the locators are finding labels. Wording, spelling, capitalization and pointing as printed, with these declared renderings: typographic quotation marks and apostrophes are given as straight ASCII quotes; the spaces the setting prints before ? ; : are removed; line wraps and line-end division hyphens are joined (unbear-able, in-dulging), while the compounds long-desired and dining-room, broken at a line end, keep their hyphen; the drop capital and small capitals of the opening are given as I WAS; capitals and accents of the headings as printed (VOCATION OF THÉRÈSE); italic and roman are not distinguished; footnote reference numerals are omitted and the p. 72 footnote is given on its own line after its paragraph; running heads and page numbers are omitted. The p. 71 footnote to 'to run as a giant' is printed but too faint on this scan to read even at 400 dpi, and is omitted (the OCR layer reads it as Cj '. I'bal:;. xviii. 5., which is not a reading)."
+indexable = true
+encoding = "utf-8"
+notes = "Chapter V, VOCATION OF THÉRÈSE, from its heading to 'I was perfectly happy.', printed pp. 71-72 (PDF pp. 99-100): the Christmas 1886 episode whole, which the English calls 'this inestimable grace of complete conversion'. The next paragraph on p. 72 (One Sunday, closing my book at the end of Mass...) begins a different episode and is not transcribed. The printing is an edited English rendering of the 1898/1912 Histoire d'une ame; it is not the autograph manuscript. 9 LF-terminated lines."

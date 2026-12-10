@@ -288,7 +288,9 @@ class LayerTests(unittest.TestCase):
         for one would put a celebration in the precedence table that the
         calendar never keeps, so the section is excluded here and in
         `calendar-rubrics.load_masses`, which is the only other place that
-        knows.
+        knows. The postconciliar weekday orations are excluded with them, as
+        `load_masses` excludes them: each is the prayer source of a week's
+        weekdays, read by the day that takes it, not a celebration kept.
         """
         import yaml
 
@@ -297,7 +299,7 @@ class LayerTests(unittest.TestCase):
             keys = {
                 mass["key"]
                 for section, body in (source.get("sections") or {}).items()
-                if str((body or {}).get("kind") or section) != "common"
+                if str((body or {}).get("kind") or section) not in ("common", "weekday-orations")
                 for mass in (body or {}).get("masses") or []
                 if isinstance(mass, dict) and mass.get("key")
             }
