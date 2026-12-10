@@ -2,12 +2,17 @@
 """Unit and integration tests for scripts/_reading_plan_ics.py and tools/reading-plan-ics."""
 from __future__ import annotations
 
+import importlib.machinery
+import importlib.util
 import json
+import re
+import shutil
 import subprocess
 import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -141,6 +146,180 @@ class ReadingPlanIcsTests(unittest.TestCase):
                 (p2 / "landmarks-2027.ics").read_bytes(),
                 "generated .ics must be byte-for-byte deterministic",
             )
+
+
+class CalendarHubPageAndYearSelectorTests(unittest.TestCase):
+    """Verify compact year-selector layout on both .ics calendar pages and JS runtime."""
+
+    @classmethod
+    def setUpClass(cls) -> None:
+        loader = importlib.machinery.SourceFileLoader(
+            "triptych_public_alpha_ics_ui", str(ROOT / "tools/public-alpha")
+        )
+        spec = importlib.util.spec_from_loader(loader.name, loader)
+        module = importlib.util.module_from_spec(spec)
+        loader.exec_module(module)
+        cls.pa = module
+        cls.auth = {
+            "active": True,
+            "duration": "perpetual",
+            "effective_at": "2026-09-24T16:02:59-05:00",
+            "expires_at": None,
+            "timezone": "America/Chicago",
+            "conditions": ["no-project-initiated-promotion"],
+        }
+
+    def test_rendered_calendar_pages_use_compact_per_year_panels_and_script(self) -> None:
+        fake_lit = {
+            f"liturgy/calendars/{p.id}-{y}.ics": {"bytes": b"x" * 900_000, "events": 480}
+            for p in self.pa._calendar_ics.PUBLISHED_PROFILES
+            for y in range(2026, 2037)
+        }
+        fake_rp = {
+            f.route(y): {"bytes": b"x" * (2_500_000 if f.id == "full-account" else 500_000), "events": 100}
+            for f in rp_ics.PUBLISHED_FEEDS
+            for y in range(2026, 2037)
+        }
+        with mock.patch.object(
+            self.pa, "native_print_pages",
+            return_value={"readers": {}, "pages": {}, "source_paths": set()},
+        ):
+            lit_html = self.pa.render_calendar_ics_page(False, self.auth, fake_lit)
+            rp_html = self.pa.render_reading_plan_ics_page(False, self.auth, fake_rp)
+            rp_preview = self.pa.render_reading_plan_ics_page(True, self.auth, fake_rp)
+
+        lit_parser = self.pa.LinkParser()
+        lit_parser.feed(lit_html)
+        self.assertEqual(lit_parser.duplicate_ids, [])
+        self.assertIn('src="../../assets/calendar-ics.js" defer', lit_html)
+        self.assertIn('data-ics-toolbar hidden', lit_html)
+        self.assertEqual(lit_html.count('class="ics-year-panel"'), 11)
+        self.assertEqual(len([u for u in lit_parser.links if u.endswith(".ics") and not u.startswith(("webcal://", "https://"))]), 33)
+        self.assertEqual(len([u for u in lit_parser.links if u.startswith("webcal://")]), 33)
+        self.assertEqual(len([u for u in lit_parser.links if u.startswith("https://calendar.google.com/")]), 33)
+
+        rp_parser = self.pa.LinkParser()
+        rp_parser.feed(rp_html)
+        self.assertEqual(rp_parser.duplicate_ids, [])
+        self.assertIn('src="../../assets/calendar-ics.js" defer', rp_html)
+        self.assertIn('data-ics-toolbar hidden', rp_html)
+        self.assertEqual(rp_html.count('class="ics-year-panel"'), 11)
+        self.assertEqual(rp_html.count("Leap year · includes Feb 29 Catch-Up Day"), 3)
+        self.assertEqual(len([u for u in rp_parser.links if u.endswith(".ics") and not u.startswith(("webcal://", "https://"))]), 88)
+        self.assertEqual(len([u for u in rp_parser.links if u.startswith("webcal://")]), 88)
+        self.assertEqual(len([u for u in rp_parser.links if u.startswith("https://calendar.google.com/")]), 77)
+
+        # Preview mode omits Google Calendar / webcal links cleanly
+        self.assertNotIn('href="webcal://', rp_preview)
+        self.assertNotIn('href="https://calendar.google.com/', rp_preview)
+
+    @unittest.skipIf(shutil.which("node") is None, "node is required for calendar-ics.js replay")
+    def test_calendar_ics_js_year_selector_behavior(self) -> None:
+        script_path = ROOT / "release/public-alpha/assets/calendar-ics.js"
+        subprocess.run(["node", "--check", str(script_path)], check=True)
+        runner = r"""
+'use strict';
+const fs = require('node:fs');
+const vm = require('node:vm');
+const scriptSrc = fs.readFileSync(process.argv[1], 'utf8');
+
+function runCase(opts) {
+  const listeners = new Map();
+  function mk(tag, dataset) {
+    const ls = new Map();
+    const attrs = {};
+    const cls = new Set();
+    return {
+      tagName: tag,
+      dataset: Object.assign({}, dataset || {}),
+      hidden: false,
+      disabled: false,
+      value: '',
+      textContent: '',
+      setAttribute(k, v) { attrs[k] = String(v); },
+      getAttribute(k) { return attrs[k] || null; },
+      classList: {
+        toggle(c, f) { if (f) cls.add(c); else cls.delete(c); },
+        contains(c) { return cls.has(c); }
+      },
+      addEventListener(t, fn) { if (!ls.has(t)) ls.set(t, []); ls.get(t).push(fn); },
+      dispatch(t) { for (const fn of ls.get(t) || []) fn({ type: t }); }
+    };
+  }
+  const years = ['2026','2027','2028','2029','2030','2031','2032','2033','2034','2035','2036'];
+  const panels = years.map(y => mk('SECTION', { icsYear: y }));
+  const select = mk('SELECT');
+  const prevBtn = mk('BUTTON');
+  const nextBtn = mk('BUTTON');
+  const status = mk('SPAN');
+  const pills = [...years, 'all'].map(y => mk('BUTTON', { icsPill: y }));
+  const toolbar = mk('DIV');
+  toolbar.hidden = true;
+  toolbar.querySelector = sel => ({
+    '[data-ics-select]': select,
+    '[data-ics-prev]': prevBtn,
+    '[data-ics-next]': nextBtn,
+    '[data-ics-status]': status
+  })[sel] || null;
+  toolbar.querySelectorAll = sel => sel === '[data-ics-pill]' ? pills : [];
+
+  const replaced = [];
+  const win = {
+    location: { pathname: '/scripture/calendars/index.html', search: opts.search || '', hash: opts.hash || '' },
+    history: { replaceState(_s, _t, url) { replaced.push(url); win.location.hash = url.slice(url.indexOf('#')); } },
+    addEventListener(t, fn) { if (!listeners.has(t)) listeners.set(t, []); listeners.get(t).push(fn); }
+  };
+  const doc = {
+    readyState: 'complete',
+    querySelector: sel => sel === '[data-ics-toolbar]' ? toolbar : null,
+    querySelectorAll: sel => sel === '.ics-year-panel[data-ics-year]' ? panels : []
+  };
+  const ctx = vm.createContext({ window: win, document: doc, URLSearchParams, Date, Number, Set, Array });
+  vm.runInContext(scriptSrc, ctx, { filename: 'calendar-ics.js' });
+
+  const visible = () => panels.filter(p => !p.hidden).map(p => p.dataset.icsYear);
+  const init = {
+    toolbarHidden: toolbar.hidden,
+    visible: visible(),
+    selectVal: select.value,
+    prevDisabled: prevBtn.disabled,
+    nextDisabled: nextBtn.disabled,
+    status: status.textContent
+  };
+  nextBtn.dispatch('click');
+  const afterNext = { visible: visible(), hash: win.location.hash, replacedCount: replaced.length };
+  pills.find(p => p.dataset.icsPill === 'all').dispatch('click');
+  const afterAll = { visibleCount: visible().length, prevDisabled: prevBtn.disabled, nextDisabled: nextBtn.disabled, status: status.textContent };
+  select.value = '2030';
+  select.dispatch('change');
+  const afterSelect = { visible: visible(), hash: win.location.hash };
+  return { init, afterNext, afterAll, afterSelect };
+}
+
+console.log(JSON.stringify({
+  defaultRun: runCase({}),
+  hashRun: runCase({ hash: '#year=2028' }),
+  queryRun: runCase({ search: '?year=2031' }),
+  anchorRun: runCase({ hash: '#year-2035' }),
+}));
+"""
+        res = subprocess.run(["node", "-e", runner, str(script_path)], check=True, capture_output=True, text=True)
+        out = json.loads(res.stdout)
+        # Default run unhides toolbar, selects single year, steps cleanly, toggles All, selects 2030
+        self.assertFalse(out["defaultRun"]["init"]["toolbarHidden"])
+        self.assertEqual(len(out["defaultRun"]["init"]["visible"]), 1)
+        self.assertEqual(out["defaultRun"]["afterAll"]["visibleCount"], 11)
+        self.assertTrue(out["defaultRun"]["afterAll"]["prevDisabled"])
+        self.assertTrue(out["defaultRun"]["afterAll"]["nextDisabled"])
+        self.assertEqual(out["defaultRun"]["afterSelect"]["visible"], ["2030"])
+        self.assertEqual(out["defaultRun"]["afterSelect"]["hash"], "#year=2030")
+        # Deep links via #year=, ?year=, and #year-YYYY
+        self.assertEqual(out["hashRun"]["init"]["visible"], ["2028"])
+        self.assertEqual(out["hashRun"]["afterNext"]["visible"], ["2029"])
+        self.assertEqual(out["hashRun"]["afterNext"]["hash"], "#year=2029")
+        self.assertEqual(out["queryRun"]["init"]["visible"], ["2031"])
+        self.assertEqual(out["anchorRun"]["init"]["visible"], ["2035"])
+        self.assertEqual(out["anchorRun"]["afterNext"]["visible"], ["2036"])
 
 
 if __name__ == "__main__":
