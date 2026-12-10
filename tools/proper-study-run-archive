@@ -88,6 +88,11 @@ WORKER_SCRATCH_OPERATION = (
     "replace the declared worker scratch directory, which lies outside the repository, "
     "with <worker-scratch> where it begins a path token in any retained result string"
 )
+INTERVENTION_SCRATCH_POLICY = "declared-worker-scratch-prefix-in-intervention-strings-v1"
+INTERVENTION_SCRATCH_OPERATION = (
+    "replace the same declared worker scratch directory with <worker-scratch> where it "
+    "begins a path token in any string of a recorded driver intervention"
+)
 USER_HOME_POLICY = "bare-user-home-in-result-strings-v1"
 USER_HOME_PLACEHOLDER = "<user-home>"
 USER_HOME_OPERATION = (
@@ -129,6 +134,11 @@ BARE_SYSTEM_ROOT = re.compile(
 # filesystem path; subpaths ('/grace/sub'), extensions ('/a.txt'), punctuation,
 # digits, and unquoted /grace still fail the path scan.
 QUOTED_SLASH_SUFFIX = re.compile(r"'/[a-z]{2,}'")
+# A word hyphenated across a line break in a quoted transcription, as in
+# "spon-/sam" or "de-/sponsationis", marks the break with "-/" between letters;
+# the fragment after it is one bare word, like a bare system root. A further
+# separator ("x-/home/user"), a dot or digits after it still fail the path scan.
+TRANSCRIPTION_LINE_BREAK = re.compile(r"(?<=[^\W\d_])-/(?=[^\W\d_]+(?![\w/.\\-]))")
 # A relative glob segment such as gpt-*/CYCLES.md or pustet-*/p400 is not a
 # root path, so `*` joins the word characters, dots and separators that a root
 # slash may not follow; /tmp/*/x and a slash after a space still refuse.
@@ -459,9 +469,9 @@ def public_files(files: dict[str, bytes], root: Path) -> None:
             # Keep wrapped raw tokens visible alongside decoded header values.
             operation_strings = [*strings, text]
         if any(root.resolve().as_posix() in value
-               or FILESYSTEM_PATH.search(QUOTED_SLASH_SUFFIX.sub(" ", BARE_SYSTEM_ROOT.sub(
+               or FILESYSTEM_PATH.search(TRANSCRIPTION_LINE_BREAK.sub("- ", QUOTED_SLASH_SUFFIX.sub(" ", BARE_SYSTEM_ROOT.sub(
                    " ", HTML_CLOSING_TAG.sub(
-                       " ", PLACEHOLDER_PATH.sub(" ", HTTP_URL.sub(" ", value))))))
+                       " ", PLACEHOLDER_PATH.sub(" ", HTTP_URL.sub(" ", value)))))))
                for value in strings):
             raise ArchiveError(f"private absolute filesystem path in {name}; "
                                "only result notes support --redact-repository-paths")
@@ -574,21 +584,23 @@ def redact_worker_scratch(value: str, directory: str) -> tuple[str, int]:
     return "".join([*pieces, text]), count + changed
 
 
-def redact_worker_scratch_tree(value, pointer: str, directory: str, changed: list) -> object:
-    """Apply the worker-scratch policy to every string of a result, recording pointers."""
+def redact_worker_scratch_tree(value, pointer: str, directory: str, changed: list,
+                               policy: str = WORKER_SCRATCH_POLICY) -> object:
+    """Apply the worker-scratch policy to every string of a record, recording pointers."""
     if isinstance(value, str):
         redacted, count = redact_worker_scratch(value, directory)
         if count:
             changed.append({"json_pointer": pointer, "replacements": count,
-                            "policy": WORKER_SCRATCH_POLICY})
+                            "policy": policy})
         return redacted
     if isinstance(value, list):
-        return [redact_worker_scratch_tree(item, f"{pointer}/{index}", directory, changed)
+        return [redact_worker_scratch_tree(item, f"{pointer}/{index}", directory, changed,
+                                           policy)
                 for index, item in enumerate(value)]
     if isinstance(value, dict):
         return {key: redact_worker_scratch_tree(
                     item, pointer + "/" + key.replace("~", "~0").replace("/", "~1"),
-                    directory, changed)
+                    directory, changed, policy)
                 for key, item in value.items()}
     return value
 
@@ -707,15 +719,19 @@ def derivative(root: Path, archive: Archive, files: dict[str, bytes], *,
                worker_scratch: str | None = None,
                user_home: str | None = None,
                redact_repository_ancestors: bool = False,
-               redact_home_relative_paths: bool = False) -> tuple[dict[str, bytes], dict]:
+               redact_home_relative_paths: bool = False,
+               intervention_worker_scratch: bool = False) -> tuple[dict[str, bytes], dict]:
     """An explicit public derivative of verified native bytes, never a new verdict."""
+    if intervention_worker_scratch and worker_scratch is None:
+        raise ArchiveError("--redact-intervention-worker-scratch needs --redact-worker-scratch DIR")
     output = dict(files)
     changes = {}
     prefix = root.resolve().as_posix() + "/"
     ancestors = repository_ancestors(root) if redact_repository_ancestors else []
     per_policy = (redact_operation_handles or relativize_artifact_paths
                   or worker_scratch is not None or user_home is not None
-                  or redact_repository_ancestors or redact_home_relative_paths)
+                  or redact_repository_ancestors or redact_home_relative_paths
+                  or intervention_worker_scratch)
     operations = []
     if redact_repository_paths:
         operations.append((REDACTION_POLICY, PATH_OPERATION,
@@ -766,6 +782,19 @@ def derivative(root: Path, archive: Archive, files: dict[str, bytes], *,
             output[row.result_file] = (json.dumps(data, ensure_ascii=False, sort_keys=True,
                                                  indent=2) + "\n").encode("utf-8")
             changes[row.result_file] = changed
+    if intervention_worker_scratch:
+        # The driver's own host notes, never a worker's result: only the declared
+        # scratch directory changes, and every pointer is receipted.
+        for name in sorted(output):
+            if not name.startswith("interventions/"):
+                continue
+            changed = []
+            data = redact_worker_scratch_tree(json_value(files[name], name), "", worker_scratch,
+                                              changed, INTERVENTION_SCRATCH_POLICY)
+            if changed:
+                output[name] = (json.dumps(data, ensure_ascii=False, sort_keys=True,
+                                           indent=2) + "\n").encode("utf-8")
+                changes[name] = changed
     public_files(output, root)
     receipt = {
         "schema": 1, "record_type": "proper-study-run-archive-derivative",
@@ -776,7 +805,8 @@ def derivative(root: Path, archive: Archive, files: dict[str, bytes], *,
                   for name in sorted(files)],
     }
     if per_policy:
-        receipt["schema"] = (7 if redact_home_relative_paths
+        receipt["schema"] = (8 if intervention_worker_scratch
+                             else 7 if redact_home_relative_paths
                              else 6 if redact_repository_ancestors
                              else 5 if user_home is not None
                              else 4 if worker_scratch is not None
@@ -799,6 +829,10 @@ def derivative(root: Path, archive: Archive, files: dict[str, bytes], *,
         if redact_home_relative_paths:
             receipt["operations"].append(
                 {"policy": HOME_RELATIVE_POLICY, "operation": HOME_RELATIVE_OPERATION})
+        if intervention_worker_scratch:
+            receipt["operations"].append(
+                {"policy": INTERVENTION_SCRATCH_POLICY,
+                 "operation": INTERVENTION_SCRATCH_OPERATION})
     return output, receipt
 
 
@@ -829,7 +863,7 @@ def record_text(archive: Archive, cycles: str, receipt: dict | None = None) -> s
         scopes.append("removal of current-repository-root prefixes in canonical "
                       "top-level `artifact_path` strings")
         redaction_note = "The only permitted changes are " + "; ".join(scopes) + ". "
-    elif receipt is not None and receipt["schema"] in (4, 5, 6, 7):
+    elif receipt is not None and receipt["schema"] in (4, 5, 6, 7, 8):
         policies = {operation["policy"] for operation in receipt["operations"]}
         scopes = []
         if REDACTION_POLICY in policies:
@@ -853,6 +887,11 @@ def record_text(archive: Archive, cycles: str, receipt: dict | None = None) -> s
         if HOME_RELATIVE_POLICY in policies:
             scopes.append("replacement of each whole home-relative path token (a tilde, a "
                           "slash and what follows) in result strings with `<home-relative-path>`")
+        if INTERVENTION_SCRATCH_POLICY in policies:
+            scopes.append("replacement of the same declared worker scratch directory with "
+                          "`<worker-scratch>` where it begins a path in a recorded driver "
+                          "intervention, which makes the intervention files the receipt "
+                          "names public derivatives too")
         redaction_note ="The only permitted changes are " + "; ".join(scopes) + ". "
     lines = [
         "# Actual engine results",
@@ -977,12 +1016,15 @@ def archive_run(root: Path, run_id: str, cycles: str, output: str | None,
                 redact_worker_scratch: str | None = None,
                 redact_user_home: bool = False,
                 redact_repository_ancestors: bool = False,
-                redact_home_relative_paths: bool = False) -> tuple[Path, Archive]:
+                redact_home_relative_paths: bool = False,
+                redact_intervention_worker_scratch: bool = False) -> tuple[Path, Archive]:
     if Path(cycles).is_absolute() or ".." in PurePosixPath(cycles).parts or not cycles:
         raise ArchiveError(
             "--cycles must be a repository-relative path, because record.md is "
             f"tracked and names it: {cycles!r}"
         )
+    if redact_intervention_worker_scratch and redact_worker_scratch is None:
+        raise ArchiveError("--redact-intervention-worker-scratch needs --redact-worker-scratch DIR")
     scratch = (worker_scratch_directory(root, redact_worker_scratch)
                if redact_worker_scratch is not None else None)
     home = Path.home().resolve().as_posix() if redact_user_home else None
@@ -998,7 +1040,7 @@ def archive_run(root: Path, run_id: str, cycles: str, output: str | None,
     receipt = None
     if (redact_repository_paths or redact_operation_handles or relativize_artifact_paths
             or scratch is not None or home is not None or redact_repository_ancestors
-            or redact_home_relative_paths):
+            or redact_home_relative_paths or redact_intervention_worker_scratch):
         files, receipt = derivative(root, archive, files,
                                     redact_repository_paths=redact_repository_paths,
                                     redact_operation_handles=redact_operation_handles,
@@ -1006,7 +1048,8 @@ def archive_run(root: Path, run_id: str, cycles: str, output: str | None,
                                     worker_scratch=scratch,
                                     user_home=home,
                                     redact_repository_ancestors=redact_repository_ancestors,
-                                    redact_home_relative_paths=redact_home_relative_paths)
+                                    redact_home_relative_paths=redact_home_relative_paths,
+                                    intervention_worker_scratch=redact_intervention_worker_scratch)
         files[REDACTION_RECEIPT] = (json.dumps(receipt, ensure_ascii=False, sort_keys=True,
                                             indent=2) + "\n").encode("utf-8")
     else:
@@ -1065,6 +1108,10 @@ def main(argv: list[str] | None = None) -> int:
             "path token (~/...) in retained result strings becomes <home-relative-path>,\n"
             "keeping no part of the subpath; absolute paths still refuse. Receipt schema 7\n"
             "records every changed JSON pointer without recording the replaced paths.\n\n"
+            "--redact-intervention-worker-scratch is an eighth opt-in, used with\n"
+            "--redact-worker-scratch DIR: DIR becomes <worker-scratch> where it begins a\n"
+            "path token in a recorded driver intervention as well; other absolute paths\n"
+            "there still refuse. Receipt schema 8 records every changed JSON pointer.\n\n"
             "--output DIR writes the same archive to DIR instead of the leaf, which\n"
             "is how an archive is checked: archive an already-archived run to a\n"
             "scratch directory and `diff -r` it against the committed copy."
@@ -1122,6 +1169,12 @@ def main(argv: list[str] | None = None) -> int:
         "in retained result strings; record per-policy JSON pointers and hashes",
     )
     parser.add_argument(
+        "--redact-intervention-worker-scratch", action="store_true",
+        help="with --redact-worker-scratch DIR, also replace DIR with <worker-scratch> where it "
+        "begins a path in a recorded driver intervention; record per-policy JSON pointers "
+        "and hashes",
+    )
+    parser.add_argument(
         "--root",
         metavar="DIR",
         default=str(ROOT),
@@ -1139,7 +1192,9 @@ def main(argv: list[str] | None = None) -> int:
                                     redact_worker_scratch=args.redact_worker_scratch,
                                     redact_user_home=args.redact_user_home,
                                     redact_repository_ancestors=args.redact_repository_ancestors,
-                                    redact_home_relative_paths=args.redact_home_relative_paths)
+                                    redact_home_relative_paths=args.redact_home_relative_paths,
+                                    redact_intervention_worker_scratch=(
+                                        args.redact_intervention_worker_scratch))
     except ArchiveError as error:
         print(f"{ERROR}{error}", file=sys.stderr)
         return 1

@@ -828,6 +828,85 @@ class WorkerScratchTests(Fixture):
         self.assertIn("private absolute filesystem path", self.refusal())
 
 
+class InterventionWorkerScratchTests(Fixture):
+    """The eighth opt-in: the declared scratch directory in a driver's intervention."""
+
+    def setUp(self) -> None:
+        super().setUp()
+        self.outside = tempfile.TemporaryDirectory(dir=self.root.parent)
+        self.workers = Path(self.outside.name) / "run01" / "workers"
+        self.workers.mkdir(parents=True)
+        self.intervention = self.run_dir / "interventions/0000.json"
+        self.note = {"stage": "source-registration", "encoded": False,
+                     "text": f"Host notes: research 0's bytes in {self.workers}/research-0000/ "
+                             f"and resolve-context-0000/ as read-only input."}
+        self.intervention.write_text(json.dumps(self.note), encoding="utf-8")
+
+    def tearDown(self) -> None:
+        self.outside.cleanup()
+        super().tearDown()
+
+    def test_the_result_policy_alone_still_refuses_an_intervention_path(self) -> None:
+        for options in ({}, {"redact_worker_scratch": str(self.workers)},
+                        {"redact_worker_scratch": str(self.workers),
+                         "redact_repository_paths": True}):
+            with self.subTest(options=options):
+                self.assertIn("private absolute filesystem path in interventions/0000.json",
+                              self.refusal(**options))
+
+    def test_the_opt_in_needs_the_declared_directory(self) -> None:
+        self.assertIn("--redact-intervention-worker-scratch needs --redact-worker-scratch",
+                      self.refusal(redact_intervention_worker_scratch=True))
+
+    def test_the_declared_directory_becomes_a_placeholder_in_an_intervention(self) -> None:
+        native, original = tree(self.run_dir), self.intervention.read_bytes()
+        dest = self.archived(redact_worker_scratch=str(self.workers),
+                             redact_intervention_worker_scratch=True)
+        self.assertEqual(json.loads((dest / "interventions/0000.json").read_text()), {
+            **self.note,
+            "text": "Host notes: research 0's bytes in <worker-scratch>/research-0000/ "
+                    "and resolve-context-0000/ as read-only input."})
+        self.assertEqual(tree(self.run_dir), native)
+        receipt = json.loads((dest / ARCHIVER.REDACTION_RECEIPT).read_text())
+        self.assertEqual(receipt["schema"], 8)
+        self.assertEqual(receipt["operations"], [
+            {"policy": ARCHIVER.WORKER_SCRATCH_POLICY,
+             "operation": ARCHIVER.WORKER_SCRATCH_OPERATION},
+            {"policy": ARCHIVER.INTERVENTION_SCRATCH_POLICY,
+             "operation": ARCHIVER.INTERVENTION_SCRATCH_OPERATION}])
+        row = next(item for item in receipt["files"]
+                   if item["path"] == "interventions/0000.json")
+        self.assertEqual(row, {
+            "path": "interventions/0000.json", "native_sha256": sha(original),
+            "archived_sha256": sha((dest / "interventions/0000.json").read_bytes()),
+            "changes": [{"json_pointer": "/text", "replacements": 1,
+                         "policy": ARCHIVER.INTERVENTION_SCRATCH_POLICY}]})
+        for item in receipt["files"]:
+            if item["path"] != "interventions/0000.json":
+                self.assertEqual(item["native_sha256"], item["archived_sha256"])
+        record = (dest / "record.md").read_text()
+        self.assertIn("recorded driver intervention", record)
+        private = str(self.outside.name).encode()
+        self.assertFalse(any(private in data for data in tree(dest).values()))
+
+    def test_other_paths_and_traversal_in_an_intervention_still_refuse(self) -> None:
+        for value in (f"see {self.workers}/x.log and /etc/hosts",
+                      f"{self.workers}/../elsewhere/x.log", f"{self.root}/research/a.md"):
+            with self.subTest(value=value):
+                self.intervention.write_text(json.dumps({"text": value}), encoding="utf-8")
+                self.refusal(redact_worker_scratch=str(self.workers),
+                             redact_intervention_worker_scratch=True)
+
+    def test_cli_wires_the_intervention_policy(self) -> None:
+        with mock.patch("builtins.print"):
+            result = ARCHIVER.main([RUN, "--cycles", CYCLES, "--root", str(self.root),
+                                    "--redact-worker-scratch", str(self.workers),
+                                    "--redact-intervention-worker-scratch"])
+        self.assertEqual(result, 0)
+        self.assertIn("<worker-scratch>/research-0000/", json.loads(
+            (self.leaf_archive / "interventions/0000.json").read_text())["text"])
+
+
 class OperationHandleTests(Fixture):
     # Synthetic fixture identifiers, never live execution handles.
     handle = "aggregate session12345"
@@ -1132,6 +1211,28 @@ class QuotedSlashSuffixTests(Fixture):
             "System subpath '/home/user' still refuses.",
             "Temp subpath '/tmp/x' still refuses.",
         ):
+            with self.subTest(sample=sample):
+                self.retained_result(summary=sample)
+                self.assertIn("private absolute filesystem path", self.refusal())
+
+
+class TranscriptionLineBreakTests(Fixture):
+    """A word hyphenated across a line break ("spon-/sam") is prose, not a path."""
+
+    def test_hyphenated_line_breaks_in_a_quoted_transcription_stay_exact(self) -> None:
+        path, _ = self.retained_result(observations=[{"note": (
+            "Col. 576 lines 6-11 read on the image: 'consensus resolvit sponsionem. Pervolat "
+            "ad spon-/sam ... humanæ de-/sponsationis ... neque au-/ferat a Joseph virginem, "
+            "sed reddat Christo, cui est in/utero'.")}])
+        expected = path.read_bytes()
+        dest = self.archived()
+        self.assertEqual((dest / path.name).read_bytes(), expected)
+        self.assertFalse((dest / ARCHIVER.REDACTION_RECEIPT).exists())
+
+    def test_a_path_after_a_hyphen_still_refuses(self) -> None:
+        for sample in ("Logs in x-/home/user.", "Read word-/tmp/x now.", "See a-/b.txt.",
+                       "Copy to -/var/log.", "Hyphen then digits a-/2024 refuse.",
+                       "Space then root - /srv/data refuses."):
             with self.subTest(sample=sample):
                 self.retained_result(summary=sample)
                 self.assertIn("private absolute filesystem path", self.refusal())

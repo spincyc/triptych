@@ -550,7 +550,8 @@ may name: in notes, or in fields such as `validation.worker_logs`.
   path, sibling prefixes included. A `..` that stays inside DIR, as in
   `DIR/research-0/../resolve-context-0/x.html`, is redacted like any other path;
   one that leaves DIR at any point refuses, even if it comes back.
-- Packets, seeds, interventions and terminal reports are never rewritten.
+- Packets, seeds and terminal reports are never rewritten, and interventions
+  only under the eighth opt-in below.
 
 Receipt schema 4 lists the enabled policies in fixed order: notes path,
 operation handle, artifact path, worker scratch. It records every changed JSON
@@ -608,6 +609,21 @@ records every changed JSON pointer and original/archived hashes without the
 replaced paths. Both were added after run `525a632191b82a44` reached ACCEPTED:
 web review 1 quoted a TeX line break, and research 0 named the location of the
 operator's global guidance in a limitation note.
+
+`--redact-intervention-worker-scratch` is an eighth opt-in (receipt schema 8)
+and needs `--redact-worker-scratch DIR`. Where the same DIR begins a path token
+in a recorded driver intervention, it becomes `<worker-scratch>` too; every
+other absolute path in an intervention still refuses. The receipt names each
+changed intervention with its original and archived hashes and changed JSON
+pointers, and `record.md` declares those intervention files derivatives. A
+word hyphenated across a line break in a quoted transcription, as in
+`spon-/sam`, is read as prose: `-/` between letters followed by one bare word;
+`x-/home/user`, `a-/b.txt`, `a-/2024` and `-/var/log` still refuse. Both were
+added after run `0b5aaace6f7454a3` reached ACCEPTED: its driver's host note to
+source registration 0 named the worker scratch directory, and research review
+2 quoted a column of Peter Chrysologus with its line breaks. Do not put an absolute path
+in an intervention in the first place: name a worker's scratch area by stage
+and iteration instead.
 
 Archive tooling changes belong after terminal acceptance, not inside a live
 sealed run. The worker-scratch option was added after run `77c1ca91ef2d5e93`
