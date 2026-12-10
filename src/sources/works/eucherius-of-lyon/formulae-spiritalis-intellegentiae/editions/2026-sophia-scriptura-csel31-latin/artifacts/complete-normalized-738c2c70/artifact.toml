@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.eucherius-of-lyon.formulae-spiritalis-intellegentiae.2026-sophia-scriptura-csel31-latin.complete-normalized-738c2c70"
+edition_id = "edition.eucherius-of-lyon.formulae-spiritalis-intellegentiae.2026-sophia-scriptura-csel31-latin"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Karl Wotke, ed., Sancti Eucherii Lugdunensis opera omnia, pars I, CSEL 31 (Vienna: F. Tempsky, 1894), pp. 3–63, printed edition is in the public domain; the digital Latin text presented by Sophia Scriptura is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). https://sophiascriptura.com/fathers/eucherius-formulae/"
+rights_jurisdiction = "International"
+license = "CC-BY-SA-4.0"
+source_url = "https://sophiascriptura.com/data/idx/text/eucherius-formulae.json"
+provenance = "Complete 11-section Latin reading text of Eucherius of Lyon's Formulae spiritalis intellegentiae (CSEL 31 (Wotke)), extracted verbatim in exact natural reading order (11 UTF-8 LF-terminated paragraph lines across 11 cohesive passages)."
+retrieved = "2026-12-10"
+sha256 = "738c2c704b827b0bec3e119911a19ac0899455a6588e4134a33c8af77e27027d"
+byte_size = 60042
+path = "src/sources/works/eucherius-of-lyon/formulae-spiritalis-intellegentiae/editions/2026-sophia-scriptura-csel31-latin/artifacts/complete-normalized-738c2c70/source.txt"
+derived_from = "artifact.eucherius-of-lyon.formulae-spiritalis-intellegentiae.2026-sophia-scriptura-csel31-latin.complete-latin-json-76e3558c"
+transformation = "Extract the Latin 'o' field across all 11 sections in exact natural reading order from the tracked raw JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated physical line per paragraph without altering words."
+encoding = "utf-8"
+indexable = true

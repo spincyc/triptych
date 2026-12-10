@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.hilary-of-poitiers.tractatus-mysteriorum.2026-sophia-scriptura-claude.complete-normalized-6b0ef30e"
+edition_id = "edition.hilary-of-poitiers.tractatus-mysteriorum.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "English translation by Claude (Anthropic) published by Sophia Scriptura, which dedicates all its translations and digital editions to the public domain under CC0 1.0 (https://sophiascriptura.com/about/). https://sophiascriptura.com/fathers/hilary-tractatus-mysteriorum/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/data/idx/text/hilary-tractatus-mysteriorum.json"
+provenance = "Complete 169-section English reading text of Hilary of Poitiers's Treatise on the Mysteries (CSEL 65 (Feder)), extracted verbatim in exact natural reading order (169 UTF-8 LF-terminated paragraph lines across 56 cohesive passages)."
+retrieved = "2026-12-10"
+sha256 = "6b0ef30e66b04a06891a01b807b6eb403067bbad454027384a0fc032db6d55f9"
+byte_size = 63560
+path = "src/sources/works/hilary-of-poitiers/tractatus-mysteriorum/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-6b0ef30e/source.txt"
+derived_from = "artifact.hilary-of-poitiers.tractatus-mysteriorum.2026-sophia-scriptura-claude.complete-english-json-badb8737"
+transformation = "Extract the English 't' field across all 169 sections in exact natural reading order from the tracked raw JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated physical line per paragraph without altering words."
+encoding = "utf-8"
+indexable = true

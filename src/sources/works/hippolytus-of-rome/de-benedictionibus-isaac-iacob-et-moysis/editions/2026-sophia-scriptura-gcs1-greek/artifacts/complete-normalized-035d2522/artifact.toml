@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.hippolytus-of-rome.de-benedictionibus-isaac-iacob-et-moysis.2026-sophia-scriptura-gcs1-greek.complete-normalized-035d2522"
+edition_id = "edition.hippolytus-of-rome.de-benedictionibus-isaac-iacob-et-moysis.2026-sophia-scriptura-gcs1-greek"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Public-domain Greek patristic text (Bonwetsch & Achelis, GCS 1 (1897), pp. 51–84) published in digital bilingual edition by Sophia Scriptura, which dedicates its published site texts and translations to the public domain under CC0 1.0 (https://sophiascriptura.com/about/). https://sophiascriptura.com/fathers/hippolytus-benedictiones/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/data/idx/text/hippolytus-benedictiones.json"
+provenance = "Complete 54-section Greek reading text of Hippolytus of Rome's De benedictionibus Isaac, Iacob et Moysis (Bonwetsch & Achelis, GCS 1 (1897), pp. 51–84), extracted verbatim in exact natural reading order (54 UTF-8 LF-terminated paragraph lines across 54 cohesive passages)."
+retrieved = "2026-12-10"
+sha256 = "035d2522148657f270d2d714611c5ef78360992ffd33075a6e6e03cc5e2354a3"
+byte_size = 28699
+path = "src/sources/works/hippolytus-of-rome/de-benedictionibus-isaac-iacob-et-moysis/editions/2026-sophia-scriptura-gcs1-greek/artifacts/complete-normalized-035d2522/source.txt"
+derived_from = "artifact.hippolytus-of-rome.de-benedictionibus-isaac-iacob-et-moysis.2026-sophia-scriptura-gcs1-greek.complete-greek-json-2694ebbf"
+transformation = "Extract the Greek 'o' field across all 54 sections in exact natural reading order from the tracked raw JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated physical line per paragraph without altering words."
+encoding = "utf-8"
+indexable = true

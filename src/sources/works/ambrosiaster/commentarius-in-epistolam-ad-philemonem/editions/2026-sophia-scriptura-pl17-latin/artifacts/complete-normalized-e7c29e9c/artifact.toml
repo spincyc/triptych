@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.ambrosiaster.commentarius-in-epistolam-ad-philemonem.2026-sophia-scriptura-pl17-latin.complete-normalized-e7c29e9c"
+edition_id = "edition.ambrosiaster.commentarius-in-epistolam-ad-philemonem.2026-sophia-scriptura-pl17-latin"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Public-domain Latin patristic text (PL 17:371–508) published in digital bilingual edition by Sophia Scriptura under CC BY-SA 4.0 (https://sophiascriptura.com/about/). https://sophiascriptura.com/fathers/ambrosiaster-philemonem/"
+rights_jurisdiction = "United States"
+license = "CC-BY-SA-4.0"
+source_url = "https://sophiascriptura.com/data/idx/text/ambrosiaster-philemonem.json"
+provenance = "Complete 14-section Latin reading text of Ambrosiaster's Commentarius in Epistolam ad Philemonem (PL 17:371–508), extracted verbatim in exact natural reading order (14 UTF-8 LF-terminated paragraph lines across 14 cohesive passages)."
+retrieved = "2026-12-10"
+sha256 = "e7c29e9cdcfb57a19359146e4c715eb5d5cd00675bb5acfe08779b580a866557"
+byte_size = 6795
+path = "src/sources/works/ambrosiaster/commentarius-in-epistolam-ad-philemonem/editions/2026-sophia-scriptura-pl17-latin/artifacts/complete-normalized-e7c29e9c/source.txt"
+derived_from = "artifact.ambrosiaster.commentarius-in-epistolam-ad-philemonem.2026-sophia-scriptura-pl17-latin.complete-latin-json-6f75ba5f"
+transformation = "Extract the Latin 'o' field across all 14 sections in exact natural reading order from the tracked raw JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated physical line per paragraph without altering words."
+encoding = "utf-8"
+indexable = true

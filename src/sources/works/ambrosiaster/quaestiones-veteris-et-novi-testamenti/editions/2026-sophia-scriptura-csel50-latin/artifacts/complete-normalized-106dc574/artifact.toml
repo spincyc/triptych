@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.ambrosiaster.quaestiones-veteris-et-novi-testamenti.2026-sophia-scriptura-csel50-latin.complete-normalized-106dc574"
+edition_id = "edition.ambrosiaster.quaestiones-veteris-et-novi-testamenti.2026-sophia-scriptura-csel50-latin"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Public-domain Latin patristic text (CSEL 50 (Souter)) published in digital bilingual edition by Sophia Scriptura under CC BY-SA 4.0 (https://sophiascriptura.com/about/). https://sophiascriptura.com/fathers/ambrosiaster-quaestiones/"
+rights_jurisdiction = "United States"
+license = "CC-BY-SA-4.0"
+source_url = "https://sophiascriptura.com/data/idx/text/ambrosiaster-quaestiones.json"
+provenance = "Complete 731-section Latin reading text of Ambrosiaster's Questions on the Old and New Testaments (CSEL 50 (Souter)), extracted verbatim in exact natural reading order (731 UTF-8 LF-terminated paragraph lines across 127 cohesive passages)."
+retrieved = "2026-12-10"
+sha256 = "106dc574bc105cf6f5dc01a3bdb25d367f17bb13559abb72202a3d2911c6e65f"
+byte_size = 560111
+path = "src/sources/works/ambrosiaster/quaestiones-veteris-et-novi-testamenti/editions/2026-sophia-scriptura-csel50-latin/artifacts/complete-normalized-106dc574/source.txt"
+derived_from = "artifact.ambrosiaster.quaestiones-veteris-et-novi-testamenti.2026-sophia-scriptura-csel50-latin.complete-latin-json-d9083f79"
+transformation = "Extract the Latin 'o' field across all 731 sections in exact natural reading order from the tracked raw JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated physical line per paragraph without altering words."
+encoding = "utf-8"
+indexable = true

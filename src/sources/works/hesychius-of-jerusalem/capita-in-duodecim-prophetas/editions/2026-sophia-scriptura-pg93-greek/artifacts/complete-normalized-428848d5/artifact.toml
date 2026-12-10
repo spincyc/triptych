@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.hesychius-of-jerusalem.capita-in-duodecim-prophetas.2026-sophia-scriptura-pg93-greek.complete-normalized-428848d5"
+edition_id = "edition.hesychius-of-jerusalem.capita-in-duodecim-prophetas.2026-sophia-scriptura-pg93-greek"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Public-domain Greek patristic text (Migne PG 93 cols. 1339–1370) published in digital bilingual edition by Sophia Scriptura, which dedicates its published site texts and translations to the public domain under CC0 1.0 (https://sophiascriptura.com/about/). https://sophiascriptura.com/fathers/hesychius-jerusalem-capita-prophetarum/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/data/idx/text/hesychius-jerusalem-capita-prophetarum.json"
+provenance = "Complete 12-section Greek reading text of Hesychius of Jerusalem's Capita in duodecim prophetas (Migne PG 93 cols. 1339–1370), extracted verbatim in exact natural reading order (12 UTF-8 LF-terminated paragraph lines across 12 cohesive passages)."
+retrieved = "2026-12-10"
+sha256 = "428848d5bd2eb0bf94735e55c482b57a983d4fd0e1034dfb029d509771a24136"
+byte_size = 66405
+path = "src/sources/works/hesychius-of-jerusalem/capita-in-duodecim-prophetas/editions/2026-sophia-scriptura-pg93-greek/artifacts/complete-normalized-428848d5/source.txt"
+derived_from = "artifact.hesychius-of-jerusalem.capita-in-duodecim-prophetas.2026-sophia-scriptura-pg93-greek.complete-greek-json-356985aa"
+transformation = "Extract the Greek 'o' field across all 12 sections in exact natural reading order from the tracked raw JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated physical line per paragraph without altering words."
+encoding = "utf-8"
+indexable = true

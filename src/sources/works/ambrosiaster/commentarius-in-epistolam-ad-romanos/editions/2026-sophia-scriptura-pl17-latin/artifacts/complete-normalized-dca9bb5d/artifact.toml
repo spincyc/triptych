@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.ambrosiaster.commentarius-in-epistolam-ad-romanos.2026-sophia-scriptura-pl17-latin.complete-normalized-dca9bb5d"
+edition_id = "edition.ambrosiaster.commentarius-in-epistolam-ad-romanos.2026-sophia-scriptura-pl17-latin"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Printed Latin edition of Ambrosiaster's Commentarius in Epistolam ad Romanos in J.-P. Migne, ed., Patrologiae cursus completus, series Latina, vol. 17 (Paris, 1844–1864), cols. 45–184, is in the public domain; the digitized Latin text delivered by Sophia Scriptura is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), which Triptych retains on the tracked Latin artifacts. https://sophiascriptura.com/fathers/ambrosiaster-romanos/"
+rights_jurisdiction = "United States"
+license = "CC-BY-SA-4.0"
+source_url = "https://sophiascriptura.com/data/idx/text/ambrosiaster-romanos.json"
+provenance = "Complete 322-section Latin reading text of Ambrosiaster's Commentary on Romans (PL 17:45–184), extracted verbatim in exact natural reading order (322 UTF-8 LF-terminated paragraph lines across 321 cohesive passages)."
+retrieved = "2026-12-10"
+sha256 = "dca9bb5ddeaca205594299fa9cb6d2cb25c10c233beb0b6f3084f18a72a30670"
+byte_size = 336705
+path = "src/sources/works/ambrosiaster/commentarius-in-epistolam-ad-romanos/editions/2026-sophia-scriptura-pl17-latin/artifacts/complete-normalized-dca9bb5d/source.txt"
+derived_from = "artifact.ambrosiaster.commentarius-in-epistolam-ad-romanos.2026-sophia-scriptura-pl17-latin.complete-latin-json-7a7f92fe"
+transformation = "Extract the Latin 'o' field across all 322 sections in exact natural reading order from the tracked raw JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated physical line per paragraph without altering words."
+encoding = "utf-8"
+indexable = true

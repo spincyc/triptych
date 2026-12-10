@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.severian-of-gabala.in-illud-in-principio-erat-verbum.2026-sophia-scriptura-pg63-greek.complete-normalized-5a0b6cbd"
+edition_id = "edition.severian-of-gabala.in-illud-in-principio-erat-verbum.2026-sophia-scriptura-pg63-greek"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Public-domain Greek patristic text (Migne PG 63 cols. 543–550) published in digital bilingual edition by Sophia Scriptura, which dedicates its published site texts and translations to the public domain under CC0 1.0 (https://sophiascriptura.com/about/). https://sophiascriptura.com/fathers/severian-in-principio/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/data/idx/text/severian-in-principio.json"
+provenance = "Complete 2-section Greek reading text of Severian of Gabala's In illud: In principio erat verbum (Migne PG 63 cols. 543–550), extracted verbatim in exact natural reading order (2 UTF-8 LF-terminated paragraph lines across 2 cohesive passages)."
+retrieved = "2026-12-10"
+sha256 = "5a0b6cbd0da57917b8fae55fd654f7deeb4bb34a078132cf90a202d24b7a1dbf"
+byte_size = 34287
+path = "src/sources/works/severian-of-gabala/in-illud-in-principio-erat-verbum/editions/2026-sophia-scriptura-pg63-greek/artifacts/complete-normalized-5a0b6cbd/source.txt"
+derived_from = "artifact.severian-of-gabala.in-illud-in-principio-erat-verbum.2026-sophia-scriptura-pg63-greek.complete-greek-json-3c094ebc"
+transformation = "Extract the Greek 'o' field across all 2 sections in exact natural reading order from the tracked raw JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated physical line per paragraph without altering words."
+encoding = "utf-8"
+indexable = true

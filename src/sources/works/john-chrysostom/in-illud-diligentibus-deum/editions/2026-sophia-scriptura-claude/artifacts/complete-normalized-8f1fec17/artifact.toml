@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.john-chrysostom.in-illud-diligentibus-deum.2026-sophia-scriptura-claude.complete-normalized-8f1fec17"
+edition_id = "edition.john-chrysostom.in-illud-diligentibus-deum.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "English translation by Claude (Anthropic) published by Sophia Scriptura, which dedicates all its translations and digital editions to the public domain under CC0 1.0 (https://sophiascriptura.com/about/). https://sophiascriptura.com/fathers/chrysostom-diligentibus-deum/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/data/idx/text/chrysostom-diligentibus-deum.json"
+provenance = "Complete 3-section English reading text of John Chrysostom's In illud: Diligentibus Deum (Migne PG 51, cols. 165–172), extracted verbatim in exact natural reading order (3 UTF-8 LF-terminated paragraph lines across 2 cohesive passages)."
+retrieved = "2026-12-10"
+sha256 = "8f1fec17181ea01463cc8d75cf846d7d75e5cb6877ca54f2cc1f58ca4b0e042b"
+byte_size = 17441
+path = "src/sources/works/john-chrysostom/in-illud-diligentibus-deum/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-8f1fec17/source.txt"
+derived_from = "artifact.john-chrysostom.in-illud-diligentibus-deum.2026-sophia-scriptura-claude.complete-english-json-70bab8c6"
+transformation = "Extract the English 't' field across all 3 sections in exact natural reading order from the tracked raw JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated physical line per paragraph without altering words."
+encoding = "utf-8"
+indexable = true

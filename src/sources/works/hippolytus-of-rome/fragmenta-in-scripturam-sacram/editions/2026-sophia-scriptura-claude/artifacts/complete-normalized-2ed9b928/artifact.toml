@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.hippolytus-of-rome.fragmenta-in-scripturam-sacram.2026-sophia-scriptura-claude.complete-normalized-2ed9b928"
+edition_id = "edition.hippolytus-of-rome.fragmenta-in-scripturam-sacram.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "English translation by Claude (Anthropic) published by Sophia Scriptura, which dedicates all its translations and digital editions to the public domain under CC0 1.0 (https://sophiascriptura.com/about/). https://sophiascriptura.com/fathers/hippolytus-fragmenta/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/data/idx/text/hippolytus-fragmenta.json"
+provenance = "Complete 4-section English reading text of Hippolytus of Rome's Fragmenta in Scripturam Sacram (Achelis, GCS 1 (1897), pp. 121–122), extracted verbatim in exact natural reading order (4 UTF-8 LF-terminated paragraph lines across 4 cohesive passages)."
+retrieved = "2026-12-10"
+sha256 = "2ed9b92802de1d78478a744ef99dd8017d63116352d408066b80b8552c752e81"
+byte_size = 1274
+path = "src/sources/works/hippolytus-of-rome/fragmenta-in-scripturam-sacram/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-2ed9b928/source.txt"
+derived_from = "artifact.hippolytus-of-rome.fragmenta-in-scripturam-sacram.2026-sophia-scriptura-claude.complete-english-json-47a0799f"
+transformation = "Extract the English 't' field across all 4 sections in exact natural reading order from the tracked raw JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated physical line per paragraph without altering words."
+encoding = "utf-8"
+indexable = true

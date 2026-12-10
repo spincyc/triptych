@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.gregory-of-nyssa.de-vita-moysis.2026-sophia-scriptura-pg44-greek.complete-normalized-6ca1b030"
+edition_id = "edition.gregory-of-nyssa.de-vita-moysis.2026-sophia-scriptura-pg44-greek"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Public-domain Greek patristic text (PG 44:297–430) published in digital bilingual edition by Sophia Scriptura, which dedicates its published site texts and translations to the public domain under CC0 1.0 (https://sophiascriptura.com/about/). https://sophiascriptura.com/fathers/gregory-nyssa-vita-moysis/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/data/idx/text/gregory-nyssa-vita-moysis.json"
+provenance = "Complete 68-section Greek reading text of Gregory of Nyssa's De vita Moysis (PG 44:297–430), extracted verbatim in exact natural reading order (68 UTF-8 LF-terminated paragraph lines across 68 cohesive passages)."
+retrieved = "2026-12-10"
+sha256 = "6ca1b03024f59ef5fdf353459d46ea22727f2ea84588b1ec2b621312e7a959ed"
+byte_size = 336575
+path = "src/sources/works/gregory-of-nyssa/de-vita-moysis/editions/2026-sophia-scriptura-pg44-greek/artifacts/complete-normalized-6ca1b030/source.txt"
+derived_from = "artifact.gregory-of-nyssa.de-vita-moysis.2026-sophia-scriptura-pg44-greek.complete-greek-json-048fda2f"
+transformation = "Extract the Greek 'o' field across all 68 sections in exact natural reading order from the tracked raw JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated physical line per paragraph without altering words."
+encoding = "utf-8"
+indexable = true

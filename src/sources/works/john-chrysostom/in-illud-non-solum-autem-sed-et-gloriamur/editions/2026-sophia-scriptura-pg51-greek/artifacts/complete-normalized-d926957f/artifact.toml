@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.john-chrysostom.in-illud-non-solum-autem-sed-et-gloriamur.2026-sophia-scriptura-pg51-greek.complete-normalized-d926957f"
+edition_id = "edition.john-chrysostom.in-illud-non-solum-autem-sed-et-gloriamur.2026-sophia-scriptura-pg51-greek"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Public-domain Greek patristic text (Migne PG 51, cols. 155–166) published in digital bilingual edition by Sophia Scriptura, which dedicates its published site texts and translations to the public domain under CC0 1.0 (https://sophiascriptura.com/about/). https://sophiascriptura.com/fathers/chrysostom-gloria-tribulationibus/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/data/idx/text/chrysostom-gloria-tribulationibus.json"
+provenance = "Complete 3-section Greek reading text of John Chrysostom's In illud: Non solum autem, sed et gloriamur (Migne PG 51, cols. 155–166), extracted verbatim in exact natural reading order (3 UTF-8 LF-terminated paragraph lines across 3 cohesive passages)."
+retrieved = "2026-12-10"
+sha256 = "d926957fb637a874c58a3c4ed9552abba730e8f3654f04663e7b2fc3f30bb6a5"
+byte_size = 45606
+path = "src/sources/works/john-chrysostom/in-illud-non-solum-autem-sed-et-gloriamur/editions/2026-sophia-scriptura-pg51-greek/artifacts/complete-normalized-d926957f/source.txt"
+derived_from = "artifact.john-chrysostom.in-illud-non-solum-autem-sed-et-gloriamur.2026-sophia-scriptura-pg51-greek.complete-greek-json-6680eb2c"
+transformation = "Extract the Greek 'o' field across all 3 sections in exact natural reading order from the tracked raw JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated physical line per paragraph without altering words."
+encoding = "utf-8"
+indexable = true

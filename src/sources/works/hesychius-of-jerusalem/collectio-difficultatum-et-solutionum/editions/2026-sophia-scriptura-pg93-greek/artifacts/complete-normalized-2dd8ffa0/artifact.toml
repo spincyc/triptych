@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.hesychius-of-jerusalem.collectio-difficultatum-et-solutionum.2026-sophia-scriptura-pg93-greek.complete-normalized-2dd8ffa0"
+edition_id = "edition.hesychius-of-jerusalem.collectio-difficultatum-et-solutionum.2026-sophia-scriptura-pg93-greek"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Public-domain Greek patristic text (Migne PG 93 cols. 1391–1450) published in digital bilingual edition by Sophia Scriptura, which dedicates its published site texts and translations to the public domain under CC0 1.0 (https://sophiascriptura.com/about/). https://sophiascriptura.com/fathers/hesychius-jerusalem-quaestiones/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/data/idx/text/hesychius-jerusalem-quaestiones.json"
+provenance = "Complete 47-section Greek reading text of Hesychius of Jerusalem's Collectio difficultatum et solutionum (Migne PG 93 cols. 1391–1450), extracted verbatim in exact natural reading order (47 UTF-8 LF-terminated paragraph lines across 46 cohesive passages)."
+retrieved = "2026-12-10"
+sha256 = "2dd8ffa088ea02d3e684975530142118a07fb8ec6527d2e82e8f978935c30c8b"
+byte_size = 98073
+path = "src/sources/works/hesychius-of-jerusalem/collectio-difficultatum-et-solutionum/editions/2026-sophia-scriptura-pg93-greek/artifacts/complete-normalized-2dd8ffa0/source.txt"
+derived_from = "artifact.hesychius-of-jerusalem.collectio-difficultatum-et-solutionum.2026-sophia-scriptura-pg93-greek.complete-greek-json-156adb29"
+transformation = "Extract the Greek 'o' field across all 47 sections in exact natural reading order from the tracked raw JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated physical line per paragraph without altering words."
+encoding = "utf-8"
+indexable = true

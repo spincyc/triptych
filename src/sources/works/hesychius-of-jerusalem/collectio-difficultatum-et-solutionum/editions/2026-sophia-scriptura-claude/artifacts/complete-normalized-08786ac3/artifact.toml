@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.hesychius-of-jerusalem.collectio-difficultatum-et-solutionum.2026-sophia-scriptura-claude.complete-normalized-08786ac3"
+edition_id = "edition.hesychius-of-jerusalem.collectio-difficultatum-et-solutionum.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "English translation by Claude (Anthropic) published by Sophia Scriptura, which dedicates all its translations and digital editions to the public domain under CC0 1.0 (https://sophiascriptura.com/about/). https://sophiascriptura.com/fathers/hesychius-jerusalem-quaestiones/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/data/idx/text/hesychius-jerusalem-quaestiones.json"
+provenance = "Complete 47-section English reading text of Hesychius of Jerusalem's Collectio difficultatum et solutionum (Migne PG 93 cols. 1391–1450), extracted verbatim in exact natural reading order (125 UTF-8 LF-terminated paragraph lines across 46 cohesive passages)."
+retrieved = "2026-12-10"
+sha256 = "08786ac3da495eb77b62a41e678bd99cb338be509216b89f183f673a79720e04"
+byte_size = 55021
+path = "src/sources/works/hesychius-of-jerusalem/collectio-difficultatum-et-solutionum/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-08786ac3/source.txt"
+derived_from = "artifact.hesychius-of-jerusalem.collectio-difficultatum-et-solutionum.2026-sophia-scriptura-claude.complete-english-json-4693458a"
+transformation = "Extract the English 't' field across all 47 sections in exact natural reading order from the tracked raw JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated physical line per paragraph without altering words."
+encoding = "utf-8"
+indexable = true

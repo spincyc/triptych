@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.john-chrysostom.in-illud-sive-per-occasionem.2026-sophia-scriptura-pg51-greek.complete-normalized-eb7b8439"
+edition_id = "edition.john-chrysostom.in-illud-sive-per-occasionem.2026-sophia-scriptura-pg51-greek"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Public-domain Greek patristic text (Migne PG 51, cols. 311–320) published in digital bilingual edition by Sophia Scriptura, which dedicates its published site texts and translations to the public domain under CC0 1.0 (https://sophiascriptura.com/about/). https://sophiascriptura.com/fathers/chrysostom-sive-per-occasionem/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/data/idx/text/chrysostom-sive-per-occasionem.json"
+provenance = "Complete 8-section Greek reading text of John Chrysostom's In illud: Sive per occasionem (Migne PG 51, cols. 311–320), extracted verbatim in exact natural reading order (8 UTF-8 LF-terminated paragraph lines across 3 cohesive passages)."
+retrieved = "2026-12-10"
+sha256 = "eb7b8439dfc5a8efc29cd6a8f6ddd003d86c20350a16f809ef65246a6d90310f"
+byte_size = 52631
+path = "src/sources/works/john-chrysostom/in-illud-sive-per-occasionem/editions/2026-sophia-scriptura-pg51-greek/artifacts/complete-normalized-eb7b8439/source.txt"
+derived_from = "artifact.john-chrysostom.in-illud-sive-per-occasionem.2026-sophia-scriptura-pg51-greek.complete-greek-json-da5d100e"
+transformation = "Extract the Greek 'o' field across all 8 sections in exact natural reading order from the tracked raw JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated physical line per paragraph without altering words."
+encoding = "utf-8"
+indexable = true

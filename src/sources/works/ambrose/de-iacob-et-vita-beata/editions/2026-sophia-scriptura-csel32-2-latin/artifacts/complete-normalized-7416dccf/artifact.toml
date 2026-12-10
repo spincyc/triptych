@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.ambrose.de-iacob-et-vita-beata.2026-sophia-scriptura-csel32-2-latin.complete-normalized-7416dccf"
+edition_id = "edition.ambrose.de-iacob-et-vita-beata.2026-sophia-scriptura-csel32-2-latin"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Karl Schenkl, ed., Sancti Ambrosii opera, pars II, CSEL 32.2 (Vienna: Tempsky, 1897), pp. 3–70: the 1897 printed edition is in the public domain; the digital Latin text from OpenGreekAndLatin/csel-dev presented by Sophia Scriptura is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). https://sophiascriptura.com/fathers/ambrose-iacob/"
+rights_jurisdiction = "International"
+license = "CC-BY-SA-4.0"
+source_url = "https://sophiascriptura.com/data/idx/text/ambrose-iacob.json"
+provenance = "Complete 95-section Latin reading text of Ambrose of Milan's On Jacob and the Happy Life (CSEL 32.2:3–70), extracted verbatim in exact natural reading order (95 UTF-8 LF-terminated paragraph lines across 92 cohesive passages)."
+retrieved = "2026-12-10"
+sha256 = "7416dccf323f213f64a0cb4f3a6e353479798508f013383ca77a33aafba04513"
+byte_size = 90611
+path = "src/sources/works/ambrose/de-iacob-et-vita-beata/editions/2026-sophia-scriptura-csel32-2-latin/artifacts/complete-normalized-7416dccf/source.txt"
+derived_from = "artifact.ambrose.de-iacob-et-vita-beata.2026-sophia-scriptura-csel32-2-latin.complete-latin-json-ba27a295"
+transformation = "Extract the Latin 'o' field across all 95 sections in exact natural reading order from the tracked raw JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated physical line per paragraph without altering words."
+encoding = "utf-8"
+indexable = true
