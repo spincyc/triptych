@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.ambrose.expositio-psalmi-cxviii.2026-sophia-scriptura-csel62-latin.complete-normalized-1bd75301"
+edition_id = "edition.ambrose.expositio-psalmi-cxviii.2026-sophia-scriptura-csel62-latin"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_jurisdiction = "International"
+rights_basis = "Michael Petschenig, ed., Sancti Ambrosii opera, pars V, CSEL 62 (Vienna: F. Tempsky, 1913) printed edition (1913) is in the public domain in the United States; the digitized Latin text from OpenGreekAndLatin/csel-dev (University of Leipzig), presented on Sophia Scriptura, is licensed under CC BY-SA 4.0. https://sophiascriptura.com/fathers/ambrose-psalmo-118/ https://creativecommons.org/licenses/by-sa/4.0/"
+license = "CC-BY-SA-4.0"
+source_url = "https://sophiascriptura.com/fathers/ambrose-psalmo-118/read/"
+provenance = "Complete 1925-section Latin expression (0.1.1–22.45.1) derived verbatim from the tracked raw Latin JSON artifact (1925 UTF-8 LF-delimited lines, one physical line per numbered section, without added headings or notes)."
+retrieved = "2026-12-08"
+sha256 = "1bd753014725f2dddb6b6ddebfa9bd33d6f9759992b0d29d90bb4a64f7f3ecc0"
+byte_size = 801767
+path = "src/sources/works/ambrose/expositio-psalmi-cxviii/editions/2026-sophia-scriptura-csel62-latin/artifacts/complete-normalized-1bd75301/source.txt"
+derived_from = "artifact.ambrose.expositio-psalmi-cxviii.2026-sophia-scriptura-csel62-latin.complete-latin-json-0334623c"
+transformation = "Extract the Latin 'o' field for all 1925 sections in ascending numerical order verified against Sophia Scriptura index HTML and normalize internal whitespace to one UTF-8 LF-terminated physical line per section without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

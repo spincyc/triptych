@@ -21,6 +21,14 @@ document = "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"
 # Research iteration 4 corrected the context of binding 83 (what scholium 105-3 carries) and
 # appended bindings 87 (Chrysostom, Hom. in Matt. X.2, on Luke 3:3) and 88 (the 1859 printing of
 # Payne Smith's Cyril on Luke, read in its registered remote OCR) (research/scope.md 13.8).
+# The research stage (iteration 0) of revision run 307e03ee211a6724, a Claude Code harness subagent
+# (model claude-opus-5-5), appended binding 89 (the Council of Orange, canons 3-5, in Denzinger) and
+# changed no other binding (research/scope.md 15).
+# The source-registration stage (iteration 0) of the same revision run, a Claude Code harness
+# subagent (model claude-opus-5-5), extended the context of binding 26 to Psalm 56 and appended
+# bindings 90 (the 9 December state of Anthony's sermon, sections 6, 8 and 9), 91 (Augustine on
+# Psalm 79 in the Migne Latin, sections 2-3) and 92-93 (Ps 56:7-8 in the Clementine and the Douay),
+# each a source the research stage read (research/scope.md 15.1).
 
 [[bindings]]
 source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
@@ -221,7 +229,7 @@ source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gute
 role = "context"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:c3702f219d6641eb66186bd7d3d557375aec2843467d0d54aabe3397ec7e8fb7"
-context = "Psalm numbering for the Douay, confirming Vulgate Pss 18, 79 and 144."
+context = "Psalm numbering for the Douay, confirming Vulgate Pss 18, 79 and 144; and, in revision run 307e03ee211a6724, Ps 56, the psalm Anthony quotes at section 6: Vulgate 56:2-12 is Hebrew 57:2-12 and English 57:1-11, so Vulgate 56:8 is Hebrew 57:8 and English 57:7."
 
 [[bindings]]
 source_id = "artifact.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.complete-extracted-text-dc25dd69"
@@ -715,3 +723,42 @@ role = "context"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:91e77b7d3c2e2495ac5c04348f75efc51f10570e1390dde7dff3f7d3a04ebe31"
 context = "Payne Smith's 1859 printing of Cyril on Luke, Part I, in the registered remote Internet Archive OCR, fetched whole again in research iteration 4 (SHA-256 matching the record) and read in uncorrected OCR, not on the page image, to control the host's modernized text (binding 79). At printed p. 33 the extract on Luke 3:6 reads as the host's does: 'And all flesh did see the salvation of God, even of the Father: for He sent the Son to be our Saviour', then flesh as the whole human race, 'no longer Israel only', the net, the Psalm and the remnant. Footnote q, the host's note 39, sets aside the extract that follows the objection on 3:4 as from the Commentary on Isaiah. Rights unresolved; no bytes retained; nothing quoted beyond the locus (research/scope.md 13.8)."
+
+[[bindings]]
+source_id = "artifact.denzinger.enchiridion-symbolorum.latin-patristica-web-2026-07-25.patristica-latin-html"
+loci = ["373-375"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:70351ed8e6b7458a344ac0eceffddee8df593f6de328dbbefb124fed20143289"
+context = "Denzinger's Latin of the Second Council of Orange (529), canons 3-5 (DH 373-375, the bound loci), fetched whole from its registered URL in the research stage of revision run 307e03ee211a6724 on 2026-12-09 (2,333,435 bytes, SHA-256 matching the record) and read in locally extracted text. Canon 3: whoever says that grace can be conferred at man's calling upon God, and not that grace itself makes us call upon it, contradicts Isa 65:1 (Rom 10:20); canon 4, the will to be cleansed is wrought in us by the Spirit (Prov 8:35 LXX; Phil 2:13); canon 5, the beginning of faith is by the gift of grace. A doctrinal bound on how the homily may state the order of grace and the asking in the Collect (research/scope.md 15); not commentary on any appointed text. Restricted; no bytes retained."
+
+[[bindings]]
+source_id = "artifact.anthony-of-padua.sermons-for-sundays-and-festivals.2026-12-09-basilica-latin.advent-4-8b8c33d1"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:cdd6086fc031c61c3c9e3d4b065d4f60a263617ae1095027e32798756ed815ab"
+context = "Anthony of Padua, Dominica IV de Adventu, in the response of 9 December 2026 (the whole sermon, themata, exordium and sections 1-14), fetched by the research stage of revision run 307e03ee211a6724 and read at sections 6, 8 and 9 in locally extracted text (no loci field: the work's shared locus_pattern admits only two Sundays after Pentecost, a shared-record defect the run's handoff names; research/scope.md 15.1). Section 6, on Lk 3:4: the way is prepared in three days, first by the infusion of grace, quae primo praevenit peccatorem, in contrition, then in confession, then in satisfaction, closing with Paratum cor meum, Deus (Ps 56,8). Section 8 joins 1 Cor 4:1 to the Gospel's first clause: the ministers and dispensers are praelati et praedicatores who preach the baptism of penance; the clause ends praying to be cleansed qua viam illi parare valeamus. Section 9, on Lk 3:5: Beata Maria, quia vallis, ideo plena fuit; Soli humiles implebuntur, with Lev 26:3-4, and Dat Dominus pluvias, cum gratiam compunctionis infundit (Isa 30:23). The 6 December state (binding 62) carries the reading of the whole sermon; its bytes were not retained, so the two states were not compared (research/scope.md 15, 15.1). Restricted; its bytes stay out of Git."
+
+[[bindings]]
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.wikisource-part-8-latin-text"
+loci = ["79.2", "79.3"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:16b6bd931cc8d47c8c4027712cd065055300b817e371a88ac4d44029bc704d4e"
+context = "Augustine, Enarrationes in Psalmos 79, sections 2 and 3 in the Migne Latin (wikisource), read by the research stage of revision run 307e03ee211a6724 to place the Collect's opening words: Excita potentiam tuam is expounded in section 3, under [vers. 3.] (the crucified seemed weak; rise in power), where NPNF 1/8, which abridges, carries it in its section 2 (binding 41). This leaf's reader-facing text does not cite Augustine on Ps 79 (research/scope.md 15)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+loci = ["Ps.56.7-8"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+context = "Clementine Ps 56:7-8, read in revision run 307e03ee211a6724 for the psalm verse Anthony quotes at section 6 (binding 90): 56:8 is Paratum cor meum, Deus; 56:7 is Laqueum paraverunt pedibus meis, the snare. With the Douay numbering table (binding 26), Vulgate 56:8 is Hebrew 57:8 (research/scope.md 15)."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-21-psalms-578f023d"
+loci = ["Ps.56.7-8"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:04b581584ed78f861cef34251b2da71ddc94429cd7228ea8cc6585a2aa4a5a41"
+context = "Douay Ps 56:7-8, read in revision run 307e03ee211a6724 beside the Clementine (binding 92): 56:8 is My heart is ready, O God, my heart is ready; 56:7 is They prepared a snare for my feet (research/scope.md 15)."

@@ -3,9 +3,9 @@ record_type = "publication-source-inventory"
 provider = "claude"
 audited_on = "2026-12-09"
 discovery_rule = "src/claude/**/main.tex"
-publication_count = 83
-source_surface_file_count = 3489
-snapshot = "sha256:5c8298799e31849d3f9f7cca40af4549fed467a87c3f6d9424d327c2d8c74ed4"
+publication_count = 81
+source_surface_file_count = 3428
+snapshot = "sha256:36df0bd2911869783c3fa6e5f20430a3d0f8a612ce06ac7f084ee6bb688a7e5d"
 
 [[owners]]
 id = "owner.articles.faith.four-last-things"
@@ -30,7 +30,7 @@ roots = ["src/claude/history/traditional-priestly-institutes"]
 [[owners]]
 id = "owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011-propers"
 kind = "edition-proper-owner"
-roots = ["src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry", "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/shared", "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared", "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/shared"]
+roots = ["src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry", "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/shared", "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared"]
 
 [[owners]]
 id = "owner.typesetting.common"
@@ -735,20 +735,6 @@ id = "liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/ordinary/00-or
 relationship = "local"
 
 [[documents]]
-id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"
-main = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/main.tex"
-publication_kind = "proper-instance"
-source_mode = "mixed"
-inventory_state = "sources-categorized"
-source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "repository-internal", "scholastic", "scripture", "secondary"]
-[[documents.record_owners]]
-id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"
-relationship = "local"
-[[documents.record_owners]]
-id = "owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011-propers"
-relationship = "source-owner"
-
-[[documents]]
 id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s01-first-sunday-of-advent-year-b"
 main = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s01-first-sunday-of-advent-year-b/main.tex"
 publication_kind = "proper-instance"
@@ -1007,17 +993,6 @@ inventory_state = "sources-categorized"
 source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "scripture", "secondary"]
 [[documents.record_owners]]
 id = "theology/mariology/rosary"
-relationship = "local"
-
-[[documents]]
-id = "theology/mariology/rue-du-bac"
-main = "src/claude/theology/mariology/rue-du-bac/main.tex"
-publication_kind = "canonical"
-source_mode = "local"
-inventory_state = "sources-categorized"
-source_categories = ["canon-law", "finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "prayer-devotional", "secondary"]
-[[documents.record_owners]]
-id = "theology/mariology/rue-du-bac"
 relationship = "local"
 
 [[documents]]
@@ -2557,7 +2532,7 @@ owners = ["articles/faith/that-great-and-terrible-commerce"]
 
 [[files]]
 path = "src/claude/articles/faith/that-great-and-terrible-commerce/research/source-bindings.toml"
-sha256 = "1d564778b0db142f94bbb19e29830149f6d88dedfb7a84fc81c3ef70a889a459"
+sha256 = "b4d640719d389c597e5890b8eff0fa85556ddc51c7d202f9193dad15331165d9"
 kind = "source-binding"
 owners = ["articles/faith/that-great-and-terrible-commerce"]
 
@@ -4195,7 +4170,7 @@ owners = ["biographies/saint-thomas-aquinas"]
 
 [[files]]
 path = "src/claude/biographies/saint-thomas-aquinas/research/source-bindings.toml"
-sha256 = "0c339e42fbbf90fcff525da6aeb635b8bcf02af335e0171b0238ce8979d4ad85"
+sha256 = "5c7b300ebf14e4cf0fab8a2ea392c83bafb89ef4c6b68a6725dce4eb33704d11"
 kind = "source-binding"
 owners = ["biographies/saint-thomas-aquinas"]
 
@@ -4765,7 +4740,7 @@ owners = ["history/traditional-priestly-institutes/01-sspx"]
 
 [[files]]
 path = "src/claude/history/traditional-priestly-institutes/01-sspx/research/source-bindings.toml"
-sha256 = "b58edb6688e1fe69469c6f09a9a113ae712b09ccd3676e10e54fe4514e35ce4e"
+sha256 = "ffe5d01c913b0a3267d986a2cd55e41384ee25898539683b3e3bc55eeaf30449"
 kind = "source-binding"
 owners = ["history/traditional-priestly-institutes/01-sspx"]
 
@@ -4921,7 +4896,7 @@ owners = ["history/traditional-priestly-institutes/02-fssp"]
 
 [[files]]
 path = "src/claude/history/traditional-priestly-institutes/02-fssp/research/source-bindings.toml"
-sha256 = "e27fa1de8def5f25ac9108a3709494b513d717ab0a3975f0a8e31f3b3127368d"
+sha256 = "9a300ebf3839b33e3a3c25ce8c0109804b351aaa267fa2f1900855fe613aca8a"
 kind = "source-binding"
 owners = ["history/traditional-priestly-institutes/02-fssp"]
 
@@ -6787,7 +6762,7 @@ owners = ["liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/blocking-findings-v1.toml"
-sha256 = "27d295bd8fa352a53040371a33796009ea3654f9fca57c9119f817730d6abe26"
+sha256 = "df1cc726bfee3e6ed5c1ad350264c466f961774edc04995a38bbc64f46314edd"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
 
@@ -7141,7 +7116,7 @@ owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/generated/scriptural-date-location.tex"
-sha256 = "ee2d400e8e93e389853e816feeeab23c618ee0157c419608bdeb61eaee395e2d"
+sha256 = "89025bf9def358efc2f65844624f2562d3a11a1f33d907b62aac417d93d0a8dd"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
 
@@ -7159,13 +7134,13 @@ owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/proper-components.toml"
-sha256 = "4de874aacee8b07d2ba8cbbdf104e420447ede76590d8cdfb50e8b34c43213e0"
+sha256 = "247e8e786a208cba97ba6f26c7f22cd810742a63182103e5f330f3aba2513779"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/propers/retrieved.txt"
-sha256 = "9fb797a2fe6f35c0be84e6af2e42f234e417d3117dded164f25a6fac63790e8a"
+sha256 = "01033856e5ea7d07781df405b12af0d44445a24d82524db33382e4185d945e67"
 kind = "local-evidence-payload"
 owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
 
@@ -7183,13 +7158,13 @@ owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/chronology-annotations.tex"
-sha256 = "e08ac45893726d6c0587b2a59bff0f2fda1d22ffe4cc80e8001c6ab9416d80ad"
+sha256 = "97b6b902d347c0fb916039914b0fc00eb2bd419bcccf98536b9437c781526c19"
 kind = "research-record"
 owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/chronology-table.tex"
-sha256 = "7633a085e96ba97a15ee4072a3be8c6b4064b3e2876f3882d91c82f25245f161"
+sha256 = "2e26b31216346dabd543a46c87cd5fdb7daba12a4210e6e890382ee1e5c0b39c"
 kind = "research-record"
 owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
 
@@ -7201,43 +7176,43 @@ owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/context.md"
-sha256 = "e072567172932ec329232f1db12e1df7d2c57040d5a5bd7711f959cec606ab80"
+sha256 = "6db97e1ce263aca4c7f276dfe362b7addd7bc2462aa2caeb3e594ccdda12f732"
 kind = "research-record"
 owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/interpretations.md"
-sha256 = "3e66c553187565005a298ecb078e13414dfe740efb6d6d7755c805c079bc4fff"
+sha256 = "4df5d6d2f3240975a61764cbee9f0ddcc7ced13b4711568645453ed112f530ba"
 kind = "research-record"
 owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/production-review.md"
-sha256 = "81e67d938b6cbed01ec8fbccf65ce382e366953b27ca220d66900520d5312430"
+sha256 = "6a6242eefdd172c304c2ded35118844e8b0515d7dfd750c69302ae53feb13b1d"
 kind = "research-record"
 owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/review-dependencies.toml"
-sha256 = "e031d41367520c262b66dfebd4df4940d36ba23f0bc61082628fd0be6088b9aa"
+sha256 = "9194e8a313488a75988f6e42d3034b1d5273eaddab3e7ae01ff12c8ad477029c"
 kind = "research-record"
 owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/scope.md"
-sha256 = "9a1e1267e9a80dc911609fd8483d69b0092fe1475fbc75e10ab9e990e0bd49b4"
+sha256 = "7a03354b2e1965d188e85b713a9ce56b58dd6b857c2be0d7ea166de4d520ef5a"
 kind = "research-scope"
 owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/source-bindings.toml"
-sha256 = "ae1ca7a90ecf4e9fc7c5b969190c4f7ac9a43636f929aab706c6d0aadf5afe9a"
+sha256 = "41a2a1ded2c40577f293af1278035bbc3cdc9c121055143623afa219d111216b"
 kind = "source-binding"
 owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/source-dispositions.toml"
-sha256 = "7bbc96267e899d1b668691b737c67143ccd5000093f154cdbdc0d4b7772767d0"
+sha256 = "2ecf63234926998e8325477eb7fc1f2911614b99779e4165b3d1f9c28f2ca7d6"
 kind = "research-record"
 owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
 
@@ -7255,25 +7230,25 @@ owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/10-each-element.tex"
-sha256 = "39014d06492e0aef3f008d53008d89c05c9b38e21cf899e09285890c5b852296"
+sha256 = "1947b30b6cd7b28324877da2f7a640be14128f46d804433d0997db28e0a71063"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/20-rain-and-earth.tex"
-sha256 = "bfdca024b99dd69f5af732b0d52cdb3cb57c903b4cc82aa493a3a88af2a7ec37"
+sha256 = "2b9d4314fa2e7db10ebcdc89a2cf3c44790661d4b87a5e7b6f56e0e6ffb60460"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/30-way-into-the-heart.tex"
-sha256 = "ba0efa8e75e432b3a010f487b6d93a01a8dd5255b49063444ace2ad501416163"
+sha256 = "062ae64c4e410d3de1049a4b428d383e0b3aa341d3d1c85e17d3414817ab9455"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/40-judge-and-sight.tex"
-sha256 = "44faaee90e69e23c09720017e70778169b1adfdb9a3c60dd0c295cf363ec8793"
+sha256 = "228d60e89635dc1816212c5e2b58d7f6242071ef1aff31c7d4677309ca6360ed"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
 
@@ -7285,7 +7260,7 @@ owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/90-apparatus.tex"
-sha256 = "76a277aaff661e936a1b50e3d5d3653d2616f056a18ca39cc4d4bf62b701b1a5"
+sha256 = "c350b67e8ef2097be2d4e69452733cbdc1668e07ebfb4f916d1b8dbc749d6d49"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
 
@@ -7297,37 +7272,37 @@ owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/concise/02-overview.tex"
-sha256 = "095745d273b0fa5b22ed879d920ede74b091206996b9cd86d7a9d0ca01449ab4"
+sha256 = "9f079d17ce3403ca05a1b5a609ed800e9079b6627def86cd1e7c49b04dc30b55"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/concise/04-themes.tex"
-sha256 = "b506e0f026b2ab3265e864ed7fdf9325329ed798bbd04df1ac3c6647987e1262"
+sha256 = "eae7664fb617ce7c7ed05cdb7aed06d8a3029b3295dfc50a3c4eb85baabdab16"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/concise/10-commentary.tex"
-sha256 = "7ad8116b858fa627083b89ac39232a1d1452ec5fbf20159df9bd43c7901156e5"
+sha256 = "47a0b98c3abecfb88ed8f1c78ce81f93b046c0d2b50e4900333ab212e7f22e58"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/concise/90-apparatus.tex"
-sha256 = "d74e3f5b9726cbab0779e0f47611892ec4d29bae314f971045edb11d80cf2c81"
+sha256 = "ff4b38157c4008dece7362b801a5c823f218143ea4c7f4f74f6cb75de705d75b"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/homily/10-homily.tex"
-sha256 = "15bf0d6c3b5d667f9886bc2b15ea0f21292390a10fe50162f347ce5c84996797"
+sha256 = "990f6f2774594729395dc9eaf8cd8296fcfa91748871aa40b7a07ee7e3ff0fc8"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/homily/90-note.tex"
-sha256 = "9f5a5363d6aa6720b28083e259a94cf6e0edd73a727a405d3c17c4e63da8c7cd"
+sha256 = "b60c516a4579ba4720373bc0611fe79348a250d22a11444b7989479d195b330a"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
 
@@ -7339,7 +7314,7 @@ owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/web-edition.toml"
-sha256 = "ec6cdfc0af56a64ca1c66fb4f2efa304261855052c7af93bfcca090225d34815"
+sha256 = "07ff83712d3f6913e8c4fddc10d4bd1f147613bd0caf72775f3874f7d68aaeea"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
 
@@ -14881,7 +14856,7 @@ owners = ["liturgy/roman-rite/1962/seasons/advent"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/1962/seasons/advent/research/source-bindings.toml"
-sha256 = "bf87ee2a7a6a73b5369f37c1b5356ffa82898cd28e150b58fe0fb08298aef2da"
+sha256 = "9f95943e2bbf10132db2db9af66c1db8f2fb8a0abc09162e420d2b282bb0c05f"
 kind = "source-binding"
 owners = ["liturgy/roman-rite/1962/seasons/advent"]
 
@@ -15318,260 +15293,20 @@ kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/ordinary/00-order-of-mass"]
 
 [[files]]
-path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/blocking-findings-v1.toml"
-sha256 = "dd9ee41270b510ee557f4eba89002ba13ac4f8144c2b83da3c1c3e4bd85e15fa"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/generated/scriptural-date-location-page.tex"
-sha256 = "2d444cfb95a469adfb1bf34840a9ba905992ef1d520b225cd9283dfabb2b0d3d"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/generated/scriptural-date-location.tex"
-sha256 = "a6746ef5dcb98f449528603d1ac70a415eba65c671bd990ddcf5330546a0aa88"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/homily.tex"
-sha256 = "15df2ed5f31077d72daa7b447af4de280e33c93b7655de94a7849d1e1b8aa034"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/homily/10-homily.tex"
-sha256 = "3fb88438ee49a913eac043ccea0e68996842cda275989e755c7a6ffe82c02abb"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/homily/90-note.tex"
-sha256 = "0e10b819625d45f4f19172c6cb496ef87567bb46e631d4257c75709d7a039754"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/instance/manifest.md"
-sha256 = "f0bfe46b356b5ac97a81bfcee2235c58a48d866e04785eff7de67452d6e62a1d"
-kind = "instance-manifest"
-owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/main.tex"
-sha256 = "3f91ad3be705c0788c6a96f5798c7c9391a30b095977c44ede0fa7da1c73a3f1"
-kind = "publication-main"
-owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/proper-components.toml"
-sha256 = "63fdb71e99dc0d6474b192ca35cf3ee83da8dc6a807f36e30e9a00aff0446b74"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/propers/verified.md"
-sha256 = "5920504390985e9ab3e8a1321c431b55a6f2d77916f857608952409c68321507"
-kind = "proper-verification"
-owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/publication.toml"
-sha256 = "c5f57acd16d7333036210b0955fc94e4882dcc112c36f75fa336289f893a7941"
-kind = "publication-contract"
-owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/research/chronology-annotations.tex"
-sha256 = "59b0fac3c1fd1aee4ab7dea1a0d611ae0692f2f98828b8f869dfa8c7f46c3013"
-kind = "research-record"
-owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/research/chronology-inputs.toml"
-sha256 = "cf1da472e81f5558948d8b0b0ddbc887a8bc6a500a4389ac021b4091ee40faa7"
-kind = "research-record"
-owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/research/chronology-table.tex"
-sha256 = "e31e631cb069fd8f6d2b9f3c9fb82fac36d9e454a76def90adbfba48cca0b9b8"
-kind = "research-record"
-owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/research/chronology.toml"
-sha256 = "7942d23b0d9f2a75b8732a3de5522d9c57cb55b54d4854625fc706c9fc6ac33a"
-kind = "research-record"
-owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/research/context.md"
-sha256 = "8b573a6a8b7998a147ddd9170f99f07f699430bc6a471c4c91d3a25b3a104162"
-kind = "research-record"
-owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/research/interpretations.md"
-sha256 = "e3ff11dc33a3bd466e631b342fff0f7df52bc4e7147a1fa324762eaf35790229"
-kind = "research-record"
-owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/research/production-review.md"
-sha256 = "c71f37c3359eee9f80c09355e98c8da472c57c72262bcaa56e578d8750a90fdb"
-kind = "research-record"
-owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/research/review-dependencies.toml"
-sha256 = "9cae387df7de5a8d4dcfed9aad92805c0edf77bb3a469b699945cc338ff602a6"
-kind = "research-record"
-owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/research/scope.md"
-sha256 = "a636aa7bdb23c79b58f6c9934b47bd1be8b3b5c6900ddd79ff2a580daeef565e"
-kind = "research-scope"
-owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/research/source-bindings.toml"
-sha256 = "cbf4dcff4e2e10063ab60c4fae00b21b83485c116b8cea2a6b10e37c8c5141a9"
-kind = "source-binding"
-owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/research/source-dispositions.toml"
-sha256 = "6f7a0709a981b102b97d0d6bef021403741b3dfdb9e741964d3ae8fd7be76966"
-kind = "research-record"
-owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/00-opening.tex"
-sha256 = "73efb7ef67ea78ebf548f9ff21a9da1c093e3da03a6ab68c09d748453956d358"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/10-appointed-texts.tex"
-sha256 = "5c2eb906fa6b927dc370987b2655c0786e0fb073f360bc72c926a9d310387bd0"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/20-element-by-element.tex"
-sha256 = "96da6094198b4f48cf2f073a1915b84fe53090bdd0eb8fb640420b11e3993143"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/30-new-eve-enmity.tex"
-sha256 = "f28e814d7683cbf8cdedd4222d54ad0dcacde11c7e869e3a39280af16d12bc5e"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/40-full-of-grace-redemption.tex"
-sha256 = "6e8a94082efc556b702a5b304f2128218538f5c72b0bae1c56512f3f19ee1b08"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/50-church-without-spot.tex"
-sha256 = "fcdc7e43832b3ed0f60227033135a8e5ba43ea592f47d23a6ec4845fc33f7786"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/60-comparison.tex"
-sha256 = "9f820de13b840078c90721571f218d308a831197bc6956e813152f34fc73426a"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/80-liturgical-resolution.tex"
-sha256 = "85518d4d18af7be012e217b29a03a9218f74e09ecb73eeaa7a6fb07754f7439c"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/90-scope.tex"
-sha256 = "75121e692ee3645020d24f2aea7dd24b7b465d5c4f33c1d43fb4422a56d1e8f3"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/95-references.tex"
-sha256 = "f6900bef5b4c8457c22bc1f9eada741854e30f4f8487c711026b3dba32fb2f00"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/synthesis.tex"
-sha256 = "a32beeb76244c186af0bff97a6bcd52c51a6291dc60a14b07f62b8959cc13dae"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/synthesis/00-inventory.tex"
-sha256 = "f2e6a77b27c24c082beafbae6a755b0c8d1997467a258bdb81c8c7064ced40b2"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/synthesis/05-overview.tex"
-sha256 = "79e3e156e60863b2ea6dd485202b49ce99884c0dd9fc98d1f336e41deca2e516"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/synthesis/10-themes.tex"
-sha256 = "5b93e7de0bd52175ab7b6cf16473002d6a83b382742c44e8725398422fbe6a16"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/synthesis/20-commentary.tex"
-sha256 = "ce4e6bf542a999a101b6ad0f453991e7cb980b9eb49f236c684a690b7dab89cb"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/synthesis/90-references.tex"
-sha256 = "64c81675eb1ac88112171a213de6f5f60fdfe278ed310722e9f01961d0e63a92"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/web-edition.toml"
-sha256 = "6130d74ed87c92720de79b09fb0486b826e7baf31eb089b326a042b1f3eb8dfb"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/shared/formularies/pc-g03-immaculate-conception-of-the-blessed-virgin-mary/propers/verified.md"
-sha256 = "3c4be40aea4754c814893068f64d2292b13992cd7c00eb540b9c291deb19f0df"
-kind = "proper-verification"
-owners = ["owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011-propers"]
-
-[[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry/README.md"
-sha256 = "ea672f89807a9017682d28c83bfac0c56727406193805923b64f0c4113552926"
+sha256 = "fe7a089728bd10c7b7da4f7d66895fddde8d05805a3b7875d8d874164eddf907"
 kind = "edition-registry"
 owners = ["owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011-propers"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry/formula-dispositions.md"
-sha256 = "eb940cb1ffeb5833074c7ad8b1bdc13e7ceb726f7d7a848d0dd4a6af6c8f4404"
+sha256 = "b177f3fb88f2cdce3aa1aab0e3ce0d9d049d59e916e25d4add5f3b614ec56186"
 kind = "edition-registry"
 owners = ["owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011-propers"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry/occurrences-2026.md"
-sha256 = "aa4b53ad00fb6243ea27492c6bfb64c63b3d2f14ee201e75061f4728ad947b78"
+sha256 = "0f191af4eae7f506135c886f218f405b968fe10f494c46f67eda7c9c89404bfb"
 kind = "edition-registry"
 owners = ["owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011-propers"]
 
@@ -17011,7 +16746,7 @@ owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-201
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/evaluations/blocking-findings-v1.toml"
-sha256 = "c533d7618d08a6ddbab25857c7f5a37e591778396da133296537825d897ebde8"
+sha256 = "3b44ae3c89e542a6fe073fc0f01743e180ad49c432539be617b5f2119dc45424"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
 
@@ -17521,7 +17256,7 @@ owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-201
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/proper-components.toml"
-sha256 = "3b44a26743fadfc9f894af8cf78ea19d944f4a20d8c31cebf3753b67c8c556fa"
+sha256 = "133b4276e49f75d5c3df1905d0e13b23f0596b9575490ef6b2ab7adcea61c9fb"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
 
@@ -17539,7 +17274,7 @@ owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-201
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/chronology-annotations.tex"
-sha256 = "fb19444a80bd622ffb3afc447445ee426dd7a0311db73f64bfadfd2a8a71afb9"
+sha256 = "c6543457d84119798b6413f66b6aff3207c77bf274594065dcb899da1d527551"
 kind = "research-record"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
 
@@ -17557,25 +17292,25 @@ owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-201
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/chronology.toml"
-sha256 = "76b989798b300e9d40683ba9858665a29b6ddc87cad9c9cec8376e48a93b65b2"
+sha256 = "2399713709fc30221df4e6f6a4b91aa0e45e8c1da84c56973a4503760e8e8595"
 kind = "research-record"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/context.md"
-sha256 = "f8938345d3ce33652a0b50edc0183295751bea11c5f497a6c67cda5ccbf5d3fd"
+sha256 = "31235d37b6241660d2e963fe29a54e69cac16402a9a54f6d687c35b5a2487abd"
 kind = "research-record"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/interpretations.md"
-sha256 = "7d5355133745b2d727c7cfbb6c35cc9b6ae662420f23314c9c2fec2059fdbfa6"
+sha256 = "c953fc69d5f2059237792f84f4109084d793b3f01b3d2a007c77a1be10a3d1fb"
 kind = "research-record"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/production-review.md"
-sha256 = "4134dd9d7943dc83b948af0fd2922b67026141cfd3e34a1ec231e4dc97c3d919"
+sha256 = "59dbd408010e36ae3171563647f9e9ef2b28520fe22c2ddb5643fd21314a6d0e"
 kind = "research-record"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
 
@@ -17587,31 +17322,31 @@ owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-201
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/scope.md"
-sha256 = "ede292d3111646062c98d3e9f2ff2866a89604ee34e198160dd95f761374b514"
+sha256 = "86af0bed1721cfc938b254f57e75e99230dddf3f2b8620803bf1a34da478f536"
 kind = "research-scope"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/source-bindings.toml"
-sha256 = "ad1911289e700883f72ba9aadf386758da48e7052478025cbd8150490fa50cc6"
+sha256 = "e272b8680bc6633874d85fa5dd72a8fd973b92bdd16c0c870c0860fc2188f65a"
 kind = "source-binding"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/source-dispositions.toml"
-sha256 = "33a1512040d53564176d63740b5130f776385ca5353cd2cea20c43fc215d6c34"
+sha256 = "bac287921588ee46df2442170ea5c60ff30d4363266734edfd85fe24be0ca8ef"
 kind = "research-record"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/00-opening.tex"
-sha256 = "1485d4e3284a8a0dfe360ffbf29fc08371d64f20d0000b3643ef5e76a3e377fe"
+sha256 = "26df0d445c6d6e85fea06fe703d237c39d1bfe66719dea3a5bc79825d6f45514"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/05-appointed-texts.tex"
-sha256 = "e6301f85c8e97ed9447a5012d3920dbfacd7c1f53976f463b5b9d89bc373c4a4"
+sha256 = "bddfb9087a8f21a6196414bf1b934f0c7e23fcb9cfb00fd4e9b68bd21f613031"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
 
@@ -17623,19 +17358,19 @@ owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-201
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/20-house-for-ever.tex"
-sha256 = "44cb86fc46e701b91a6f9e95f4fd6334123edef66013a917ff50f3af8160750a"
+sha256 = "053eea55229ce8e71e05f33895ca1d0ad876c88dc04245358ee585a9b8fe1cf8"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/30-mystery-made-known.tex"
-sha256 = "eb6433641ddbd0e0cf614fc3541ea5d3c50d6908d3afc810cce08550e1a07497"
+sha256 = "5230fd7f28519c466020fb2f9dfc9200ce117178d6f7921a04a45b9456216df0"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/40-dew-and-the-opened-earth.tex"
-sha256 = "a108cd8e1ea8cbba7e2e4061b6bbe7a6260f7e047472383b38761c4a7d6b6331"
+sha256 = "f4375f5fe28165bd1d938787c21cb267e2b9239aa9cd234939d431a3c4680168"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
 
@@ -17653,13 +17388,13 @@ owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-201
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/90-apparatus.tex"
-sha256 = "3313d1aa89e37ed26d37992f74321c751221022cea0beaeef40b453f54b34869"
+sha256 = "87f8fb04fea3420114cf2788c6ef90b4b33e91cf06a57878d37cc1f1f78946b5"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/concise/01-inventory.tex"
-sha256 = "d67993bf837a2c0a669f3e505cbf3d359c6130fc3235910e357dda95bbe90671"
+sha256 = "a080ad33187ddefee422d29a62aef5141bb1c70bef55b974eaa319f995db6420"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
 
@@ -17671,31 +17406,31 @@ owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-201
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/concise/04-themes.tex"
-sha256 = "9c1df85bf13bbd2d61dbf38f271f32ee929ad2f1aafe634c58ba63bfe0cfd1af"
+sha256 = "485d978ba8900ce94741387c8cb0f8a311c90b7e3c7a81f84096ede98ea09e07"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/concise/10-commentary.tex"
-sha256 = "7a01cf3bcc2b9fc33d6e865f0b6579fdc45f73e27105e00e89416e588e0f48c3"
+sha256 = "279de97f4dd3ede3ab9505cbd1d5c551112d54594e6dc0b77d393c19c0b53e1e"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/concise/90-apparatus.tex"
-sha256 = "d7f2928e31ca1c798f6164365d03d43e7df9e61b464df2814b19230d3b83a220"
+sha256 = "81faf351059d7c8f0832c097cf454546aaae116033bc7d107742d73f3224e085"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/homily/10-homily.tex"
-sha256 = "7ffa895102e289edf40f60b44e2ae424418a2c5d12e8175f7eaa547d858acf3a"
+sha256 = "6acf94e6600956e554e93f1224532325efba66ce1d152f0cd96a3c58ae1551f7"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/homily/90-note.tex"
-sha256 = "3838d119635992ccfc6274d7b30abc912049d66a8e5db443264e89e23d1ae63a"
+sha256 = "93e71af0c42b31bf9c03bc7aeb08e9e553c8d9c945602d2499bcad97628df6c0"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
 
@@ -17707,7 +17442,7 @@ owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-201
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/web-edition.toml"
-sha256 = "0ce77f5ab0729e8f3d69706b657ca7a398ef3cc62f2c1a14212cd4b171e31b46"
+sha256 = "f4bd32914b33ded470b806c92524d5358512ee07256eca60873dd31170a54745"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
 
@@ -19909,7 +19644,7 @@ owners = ["owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s04-fourth-sunday-of-advent/propers/verified.md"
-sha256 = "e3690d7985bca3b0ee4d44763e0490176f821a9bb54c107542117cf9612919d6"
+sha256 = "9ee9e24e99792d1525c94892bb23d6bf6ef75486b216834cded1110cc3fb415b"
 kind = "proper-verification"
 owners = ["owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011-propers"]
 
@@ -21061,7 +20796,7 @@ owners = ["theology/mariology/immaculate-conception"]
 
 [[files]]
 path = "src/claude/theology/mariology/immaculate-conception/research/source-bindings.toml"
-sha256 = "5a49eeef493a9f6267ce949e8c202e43e16e94d49559fb164d6dba648bfd27d7"
+sha256 = "c08726f888ffc5d98b37641339198d71dc7a542c74aa7fefb7239e42d83c3449"
 kind = "source-binding"
 owners = ["theology/mariology/immaculate-conception"]
 
@@ -21612,132 +21347,6 @@ kind = "rendered-content"
 owners = ["theology/mariology/rosary"]
 
 [[files]]
-path = "src/claude/theology/mariology/rue-du-bac/format.tex"
-sha256 = "2cb23b7a28fc84d5e122d46292db1fcf917cc8c6ea7f1a4b02e077cbba331608"
-kind = "rendered-content"
-owners = ["theology/mariology/rue-du-bac"]
-
-[[files]]
-path = "src/claude/theology/mariology/rue-du-bac/main.tex"
-sha256 = "61d7b83fd6feefe7a4389aaff4b7430207ac4ecb9c28224eb6f9c4e55adccc89"
-kind = "publication-main"
-owners = ["theology/mariology/rue-du-bac"]
-
-[[files]]
-path = "src/claude/theology/mariology/rue-du-bac/publication.toml"
-sha256 = "0567e33212ee13a9f2b388b11bdb25f5be53f6daa0fb4c942066937e52c96160"
-kind = "publication-contract"
-owners = ["theology/mariology/rue-du-bac"]
-
-[[files]]
-path = "src/claude/theology/mariology/rue-du-bac/research/cold-review.md"
-sha256 = "4df73d0be0a417d2a8930bf0447c6202755824e7760b08ede116e6b85fd34a2e"
-kind = "research-record"
-owners = ["theology/mariology/rue-du-bac"]
-
-[[files]]
-path = "src/claude/theology/mariology/rue-du-bac/research/corpus-status.md"
-sha256 = "e3960abeb42ac47690f383fc823559d5fa6c04098e094dca03fbde05a0b17ede"
-kind = "research-record"
-owners = ["theology/mariology/rue-du-bac"]
-
-[[files]]
-path = "src/claude/theology/mariology/rue-du-bac/research/scope.md"
-sha256 = "8e6106094b191f8157d4a67ae6ed778ff86bc53dc40a0c6fdb515b2b1ba2d954"
-kind = "research-scope"
-owners = ["theology/mariology/rue-du-bac"]
-
-[[files]]
-path = "src/claude/theology/mariology/rue-du-bac/research/source-audit.md"
-sha256 = "c51ce640ed62aacf320f1ba75f41ff86f9c969872a0936940af238330e212bc3"
-kind = "legacy-source-audit"
-owners = ["theology/mariology/rue-du-bac"]
-
-[[files]]
-path = "src/claude/theology/mariology/rue-du-bac/research/source-bindings.toml"
-sha256 = "4f3be6b1f15efd435c29dca2fe2eceaf68997369e52c81030e838164e771bb4f"
-kind = "source-binding"
-owners = ["theology/mariology/rue-du-bac"]
-
-[[files]]
-path = "src/claude/theology/mariology/rue-du-bac/sections/00-july-night.tex"
-sha256 = "2877bf4667852a0e2d4b5015baf2a0af8e220f047b3a20a795d4c228665b540b"
-kind = "rendered-content"
-owners = ["theology/mariology/rue-du-bac"]
-
-[[files]]
-path = "src/claude/theology/mariology/rue-du-bac/sections/10-medal-visions.tex"
-sha256 = "9818162ae39ce29fb9e9800bc96ada92f413426c5be9b82943334b43c3b1bc9e"
-kind = "rendered-content"
-owners = ["theology/mariology/rue-du-bac"]
-
-[[files]]
-path = "src/claude/theology/mariology/rue-du-bac/sections/20-witnesses.tex"
-sha256 = "71f294ab802d1fa209b54cd64c978d31e510f55f48b05fd6935d3f9d196b961e"
-kind = "rendered-content"
-owners = ["theology/mariology/rue-du-bac"]
-
-[[files]]
-path = "src/claude/theology/mariology/rue-du-bac/sections/30-medal-struck.tex"
-sha256 = "8967c8cc440d5e5b4c88c8b53960ee6fd7b3efca23654ad5488730901ed4147b"
-kind = "rendered-content"
-owners = ["theology/mariology/rue-du-bac"]
-
-[[files]]
-path = "src/claude/theology/mariology/rue-du-bac/sections/40-inquiry-1836.tex"
-sha256 = "1367515bd0a791b2693695880f33c517c2139be77d762ebfd9bcd0781b4fae80"
-kind = "rendered-content"
-owners = ["theology/mariology/rue-du-bac"]
-
-[[files]]
-path = "src/claude/theology/mariology/rue-du-bac/sections/50-ratisbonne.tex"
-sha256 = "54b13497d8bacc3715e6559eb07f195fe1ba63604538bdcaf35570e8051441c5"
-kind = "rendered-content"
-owners = ["theology/mariology/rue-du-bac"]
-
-[[files]]
-path = "src/claude/theology/mariology/rue-du-bac/sections/60-catherine.tex"
-sha256 = "97d884f586dc553350dfe25573eba92aa536969caf8c9d1a6825ad559a98faab"
-kind = "rendered-content"
-owners = ["theology/mariology/rue-du-bac"]
-
-[[files]]
-path = "src/claude/theology/mariology/rue-du-bac/sections/70-feast-and-favours.tex"
-sha256 = "6368fc5992892a23b24ef2314ec19f3b207ae7cf176b690610edc7faba5a2d94"
-kind = "rendered-content"
-owners = ["theology/mariology/rue-du-bac"]
-
-[[files]]
-path = "src/claude/theology/mariology/rue-du-bac/sections/80-grace-and-medal.tex"
-sha256 = "7dd76b94ac35d65c803615b4445aff167ee06bee066c129730c8aa9eac4793a5"
-kind = "rendered-content"
-owners = ["theology/mariology/rue-du-bac"]
-
-[[files]]
-path = "src/claude/theology/mariology/rue-du-bac/sections/85-standing.tex"
-sha256 = "825cf8e3f919145cb9d22e81a76b3f366a8dfb07d1e2b999d3d79081fe84b331"
-kind = "rendered-content"
-owners = ["theology/mariology/rue-du-bac"]
-
-[[files]]
-path = "src/claude/theology/mariology/rue-du-bac/sections/90-scope-status-qualifications.tex"
-sha256 = "fd966a8902d0ebaf249e595d4f3eb7f51382680a9a8a9d4ea6170757f5ad34da"
-kind = "rendered-content"
-owners = ["theology/mariology/rue-du-bac"]
-
-[[files]]
-path = "src/claude/theology/mariology/rue-du-bac/sections/99-references.tex"
-sha256 = "8d81a615dc053032dabea519a13e3c1e0cb97b00c00b3c8ab454c9e1ad2de32d"
-kind = "rendered-content"
-owners = ["theology/mariology/rue-du-bac"]
-
-[[files]]
-path = "src/claude/theology/mariology/rue-du-bac/web-edition.toml"
-sha256 = "588439fe9d7c9f0e1202a5dee860c93e35756497e46458b1bd9eebbcbcc43e43"
-kind = "rendered-content"
-owners = ["theology/mariology/rue-du-bac"]
-
-[[files]]
 path = "src/claude/theology/virtues/appendices/90-scope-corpus-taxonomy.tex"
 sha256 = "3cf42a26f9902389a15ea85516aa80e4a34036eafa2c425e2aefc8bd083f7b1b"
 kind = "rendered-content"
@@ -21829,7 +21438,7 @@ owners = ["theology/virtues"]
 
 [[files]]
 path = "src/claude/theology/virtues/research/source-bindings.toml"
-sha256 = "88b08c1e14997f4667517b4ae65248f1238d343564d67696391d359740b7219a"
+sha256 = "22107cdefa4360268ef8f74e99708fe0939b88267a5e4bb5a4987c94c890670a"
 kind = "source-binding"
 owners = ["theology/virtues"]
 

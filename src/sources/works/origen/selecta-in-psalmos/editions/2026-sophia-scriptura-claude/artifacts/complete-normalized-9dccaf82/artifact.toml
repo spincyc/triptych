@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.origen.selecta-in-psalmos.2026-sophia-scriptura-claude.complete-normalized-9dccaf82"
+edition_id = "edition.origen.selecta-in-psalmos.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its English translation by Claude (Anthropic), notes, and data to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/origen-selecta-psalmos/"
+rights_jurisdiction = "International"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/origen-selecta-psalmos/read/"
+provenance = "Complete 280-unit English expression (PG 12 cols. 1053–1686) in exact natural numerical order, preserving published paragraph breaks as individual UTF-8 lines."
+retrieved = "2026-12-08"
+sha256 = "9dccaf82bd505e215155889e14e818efdbc7f9f2ce5caaddbb243cc77788800d"
+byte_size = 685858
+path = "src/sources/works/origen/selecta-in-psalmos/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-9dccaf82/source.txt"
+derived_from = "artifact.origen.selecta-in-psalmos.2026-sophia-scriptura-claude.complete-english-json-a71af8b7"
+transformation = "Extract the English 't' field for all 280 units in exact natural numerical order from the tracked raw English JSON artifact, split on blank-line paragraph boundaries, and normalize internal whitespace to one UTF-8 LF-terminated line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

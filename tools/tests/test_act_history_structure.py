@@ -45,11 +45,12 @@ def comparison_paths() -> set[str]:
 
 
 def expected_file_count() -> int:
-    # The three recovered slices retain 505 fragments; coverage adds one
-    # catalogue, one thin stage-history projection, one Source Library edition
+    # The four tracked slices (canon-law, roman-holy-week, latin-missal, and
+    # eastern-liturgies) retain 12881 fragments; coverage adds one catalogue,
+    # one thin stage-history projection, one Source Library edition
     # cross-reference index, one file per comparison and one per bound native
     # constituent.
-    return 508 + len(comparison_paths()) + len(native_text_paths())
+    return 12884 + len(comparison_paths()) + len(native_text_paths())
 
 
 def native_text_paths() -> set[str]:
@@ -141,7 +142,7 @@ class ActHistoryStructureTests(unittest.TestCase):
     def test_prepared_projection_is_a_fresh_complete_derivation(self) -> None:
         checked = run("structure", "--check", "--out", str(browser_data_root(ROOT)))
         self.assertEqual(checked.returncode, 0, checked.stdout + checked.stderr)
-        self.assertIn(f"current: {expected_file_count()} files for 3 slices", checked.stdout)
+        self.assertIn(f"current: {expected_file_count()} files for 4 slices", checked.stdout)
         projected = self.projection_root
         self.assertTrue((projected / "catalogue.json").is_file())
         self.assertTrue((projected / "stage-history.json").is_file())

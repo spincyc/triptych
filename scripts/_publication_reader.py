@@ -333,7 +333,7 @@ def wrap(content: str, context: dict, route: str, action: str = "") -> str:
             title_attr = ' title="' + escape(full_label, quote=True) + '"' if shared_prefix else ''
             options.append('<option value="' + link(choice["href"]) + '"' + title_attr + selected + '>' + escape(option_label) + '</option>')
         selector_label = "Sunday / celebration" if proper else "Document"
-        selector = ('<label class="publication-reader__document publication-reader__select-label" hidden>'
+        selector = ('<label class="publication-reader__document" hidden>'
                     '<span class="publication-reader__field-name">' + selector_label + '</span>'
                     '<select data-reader-document-select aria-label="' + selector_label + '">' + ''.join(options) + '</select></label>')
     parsed = _Sections(content)

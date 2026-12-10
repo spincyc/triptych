@@ -24,6 +24,13 @@
       "family": "West Syriac",
       "scope": "Catholic Syriac Eucharistic books, Malayalam service-book witnesses under use review, and original Eucharistic legislation; independent diaspora and lay translation histories deferred.",
       "coverage_note": "1934 two-anaphora book documented from contemporary page image; the approved, issued 1966 Malayalam book and the 2006 approval/2007 release of the Malayalam Taksa remain in Eastern origin review pending evidence of their actual use. The 2007 rubrical act is separately documented here. The 1934 original, exact 2007 printing and textual predecessors remain uninspected. A 1930 reception stage records the Holy See's retention of the liturgical books described as coming from Propaganda and the reunited bishops' earliest reported Mass from the Syriac Catholic missal, edition unidentified."
+    },
+    {
+      "id": "west-syriac-ancestral",
+      "label": "Shared West Syriac (Antiochene-Jerusalem) patristic, medieval, and pre-reunion witnesses",
+      "family": "West Syriac",
+      "scope": "Shared ancestral Greek/Syriac Jerusalem-Antiochene Eucharistic witnesses (4th-11th c.) and pre-1930 Malankara West Syriac controls; never projected backward as medieval Catholic service books.",
+      "coverage_note": "Closes the patristic and early medieval West Syriac void (Greek St. James core, Jacob of Edessa c. 700 letters, Vat. gr. 2282 9th c., BL Syriac St. James MSS 8th-11th c.) and provides the 1665/1886-1920 Kerala West Syriac baseline prior to the 1930 Syro-Malankara Catholic reunion."
     }
   ],
   "sources": [
@@ -176,6 +183,186 @@
       "checked_on": "2026-10-17",
       "status": "inspected",
       "limitations": "English 163 dates the fourth Synod 31 October–3 November 2005; Malayalam 159 says 2006. The letter does not identify the renewed book’s language, edition or precise textual changes. The instruction to read the letter is not a commencement order for the book."
+    },
+    {
+      "id": "west-syriac-stages-vatgr2282",
+      "title": "Biblioteca Apostolica Vaticana, Vat. gr. 2282 (9th-century Greek liturgical roll of the Liturgy of St. James, Damascus/Antioch milieu)",
+      "url": "https://digi.vatlib.it/view/MSS_Vat.gr.2282",
+      "kind": "primary-book",
+      "inspection": "Verified via DigiVatLib shelfmark entry and scholarly apparatus summaries (Mercier PO 26.2) on 2026-12-08 as the oldest surviving Greek parchment rotulus of the Liturgy of St. James (9th c., Damascus/Antiochene milieu, Greek with later Arabic notations).",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Individual roll membrane images were not transcribed or collated word-for-word during this pass; text structure relies on Mercier 1946 critical-edition characterization."
+    },
+    {
+      "id": "west-syriac-stages-mercier1946",
+      "title": "Basile-Charles Mercier, La Liturgie de Saint Jacques: edition critique du texte grec avec traduction latine, Patrologia Orientalis 26.2 (Paris, 1946)",
+      "url": "https://archive.org/details/patrologia-orientalis_202105",
+      "kind": "critical-edition",
+      "inspection": "Verified bibliographic identity, 1946 Paris publication in Patrologia Orientalis 26.2, Internet Archive multi-volume host, and reliance on Vat. gr. 2282 as chief Eastern witness separating pre-Byzantinized Jerusalem-Antiochene strata from later Byzantinized copies.",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Page-level apparatus readings were not transcribed from the PDF scan; used for critical witness classification and macro-structural provenance."
+    },
+    {
+      "id": "west-syriac-stages-brightman1896",
+      "title": "F. E. Brightman, Liturgies Eastern and Western, Vol. I: Eastern Liturgies (Oxford, 1896)",
+      "url": "https://archive.org/details/b29353233",
+      "kind": "critical-edition",
+      "inspection": "Already held and independently reviewed in repository timeline record eastern:syr-brightman1896-greek-james; prints Greek St. James from Paris BnF gr. 2509 (15th c. per p. cii correction) alongside Syriac St. James apparatus.",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Brightman's Greek base text is a 15th-century manuscript (Paris gr. 2509), not the 9th-century Vat. gr. 2282; kept distinct from Mercier 1946."
+    },
+    {
+      "id": "west-syriac-stages-gedsh-yaqub",
+      "title": "Gorgias Encyclopedic Dictionary of the Syriac Heritage (e-GEDSH), 'Yaqub of Edessa'",
+      "url": "https://gedsh.bethmardutho.org/Yaqub-of-Edessa",
+      "kind": "scholarship",
+      "inspection": "Verified on 2026-12-08 alongside Varghese/Brock scholarship: documents Jacob of Edessa (c. 633-708, bishop 684-688/708), his Letter to Thomas the Presbyter (JETh) and Letter to George of Serugh (JEGS), and modern scholarly skepticism (Rucker, Heiming, Brock, Varghese) doubting his direct authorship of the 'New Recension' attributed to him in BL Add. 14493.",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Encyclopedic synthesis; critical Syriac text of JETh (preserved via Dionysius bar Salibi, West Syrian Synodicon, and Bar Hebraeus) was not collated directly."
+    },
+    {
+      "id": "west-syriac-stages-gedsh-liturgy",
+      "title": "Gorgias Encyclopedic Dictionary of the Syriac Heritage (e-GEDSH), 'Liturgy'",
+      "url": "https://gedsh.bethmardutho.org/Liturgy",
+      "kind": "scholarship",
+      "inspection": "Verified on 2026-12-08: documents the patristic Jerusalem-Antiochene development of the Liturgy of St. James, its Syriac translation (Old Syriac Version and revised recension), and the broader West Syriac anaphoral corpus.",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Reference overview; manuscript-specific collation relies on Wright 1870 and specialized editions."
+    },
+    {
+      "id": "west-syriac-stages-gedsh-sharfeh",
+      "title": "Gorgias Encyclopedic Dictionary of the Syriac Heritage (e-GEDSH), 'Sharfeh'",
+      "url": "https://gedsh.bethmardutho.org/Sharfeh",
+      "kind": "scholarship",
+      "inspection": "Verified on 2026-12-08: documents Patriarch Michael Jarweh's 1786 purchase of Dar'un/Harisa founding Our Lady of Deliverance at Sharfeh as patriarchal seat, seminary, manuscript archive, and press, and the 1888 Synod of Sharfeh.",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Secondary encyclopedia entry; archival patriarchal deeds at Sharfeh were not directly inspected."
+    },
+    {
+      "id": "west-syriac-stages-gedsh-syrcath",
+      "title": "Gorgias Encyclopedic Dictionary of the Syriac Heritage (e-GEDSH), 'Syriac Catholic Church'",
+      "url": "https://gedsh.bethmardutho.org/Syriac-Catholic-Church",
+      "kind": "scholarship",
+      "inspection": "Verified on 2026-12-08 together with Ignace Ziade DTC 14.2: documents Andrew Akhijian (elected April / enthroned 20 August 1662), Ignatius Michael III Jarweh (profession 1782, enthronement 22 January 1783, Pius VI confirmation 14 September 1783, pallium 15 December 1783), Ignatius Antony I Samheri (1853), and the 1888 Synod of Sharfeh (22 July-13 October 1888, confirmed by Leo XIII 10 September 1889, published Rome 1896).",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Historical synthesis; individual papal briefs of 1662-1663 and 1783 and the 1896 printed Synodus Sciarfensis text remain uninspected in page image."
+    },
+    {
+      "id": "west-syriac-stages-gedsh-malankara",
+      "title": "Gorgias Encyclopedic Dictionary of the Syriac Heritage (e-GEDSH), 'Malankara Catholic Church'",
+      "url": "https://gedsh.bethmardutho.org/Malankara-Catholic-Church",
+      "kind": "scholarship",
+      "inspection": "Verified on 2026-12-08 alongside Malankara historical sources: documents the 1665 arrival of Syriac Orthodox Metropolitan Mor Gregorios Abdul Jaleel introducing the West Syriac liturgy in Malabar after the 1653 Coonen Cross Oath, and the 20 September 1930 Catholic reunion of Mar Ivanios and Mar Theophilos at Quilon preserving the West Syriac rite.",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Summary entry; 17th-century Malayalam/Syriac manuscript witnesses of the post-1665 liturgical transition remain uninspected."
+    },
+    {
+      "id": "west-syriac-stages-bl-add14615",
+      "title": "British Library / Syriaca.org catalogue: BL Add. 14615 (8th-century lower layer)",
+      "url": "https://bl.syriac.uk/ms/355",
+      "kind": "institutional-catalogue",
+      "inspection": "Already catalogued in repository timeline record eastern:syriac-malankara-add14615-lower-cold; confirms palaeographic 8th-century dating of an early West Syriac liturgical witness layer alongside BL Add. 14523 (Wright no. 256, 8th-9th c.) and Add. 14493 (10th c.).",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Catalogue metadata only; palimpsest lower-layer folios not directly read."
+    },
+    {
+      "id": "west-syriac-stages-mosul1877-cal",
+      "title": "Calendarium ad usum dioeceseos Mausiliensis Syrorum (Mosul: Dominican Press, 1877)",
+      "url": "https://digitale-sammlungen.ulb.uni-bonn.de/content/titleinfo/725112",
+      "kind": "primary-book",
+      "inspection": "Already inspected on original page images in repository timeline record eastern:syriac-malankara-syr-mosul-1877-calendar: diocesan calendar approved by Archbishop Cyril Behnam Benni with an appended table of Mass readings by Clemens Joseph David (printed p. 202 ff., p. 206 viewed).",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Calendar and Mass-reading table only; not a celebrant altar missal."
+    },
+    {
+      "id": "west-syriac-stages-mosul1887-cal",
+      "title": "Syriac Catholic rite-wide liturgical calendar (Mosul: Dominican Press, 1887)",
+      "url": "https://digitale-sammlungen.ulb.uni-bonn.de/content/titleinfo/598417",
+      "kind": "primary-book",
+      "inspection": "Already inspected on original page images in repository timeline record eastern:syriac-malankara-syr-mosul-1887-calendar: Arabic contents list (PDF 7-10) enumerates common/leap calendars, movable-day tables, feasts/commemorations, and Office rules; distinct from the 1877 diocesan calendar.",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "No table of Mass readings listed; Eucharistic relevance is bounded to calendar and feast ranks."
+    },
+    {
+      "id": "west-syriac-stages-sharfeh1901-pericopes-src",
+      "title": "Table of Epistle and Gospel pericopes at Mass for the year (Sharfeh: Patriarchal Press, 1901)",
+      "url": "https://digitale-sammlungen.ulb.uni-bonn.de/content/titleinfo/3207188",
+      "kind": "primary-book",
+      "inspection": "Already inspected on original page images in repository timeline record eastern:syriac-malankara-syr-sharfeh-1901-pericopes: Syriac title leaf (PDF 101) names Patriarchal Press of Sharfeh, year 1901 in Syriac letters; begins from Sunday of Consecration of the Church; pencil note links to David's 1877 Mosul table.",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Pericope index only; full biblical readings not collated against the 1912 Gospel lectionary."
+    },
+    {
+      "id": "west-syriac-stages-sharfeh1912-gospels-src",
+      "title": "Book of Gospel readings of the Qurbono according to the Syriac Antiochene rite, Part I (Sharfeh: Patriarchal Press, 1912)",
+      "url": "https://digitale-sammlungen.ulb.uni-bonn.de/content/titleinfo/3077091",
+      "kind": "primary-book",
+      "inspection": "Already inspected via Bonn IIIF title page (canvas 418) in repository timeline record eastern:syriac-malankara-syr-sharfeh-1912-gospels: 405 pp., Part I Gospel readings of the Qurbono, Patriarchal Press at Sharfeh, year 1912 in Syriac letters.",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Complementary lectionary volume; companion 1925 Epistles volume remains unacquired."
+    },
+    {
+      "id": "west-syriac-stages-beirut1926-service-src",
+      "title": "Khidmat al-quddas al-suryani (Beirut: Syriac Press, 1926), with Patriarch Ignatius Ephrem II Rahmani's declaration of 15 May 1926",
+      "url": "https://digitale-sammlungen.ulb.uni-bonn.de/content/titleinfo/4156832",
+      "kind": "primary-book",
+      "inspection": "Already inspected via Bonn IIIF canvases 65-66 in repository timeline record eastern:syriac-malankara-syr-beirut-1926: 63 pp., Syriac and Arabic; facing leaf (canvas 65) carries Patriarch Rahmani's declaration dated Beirut, 15 May 1926 (28th year of patriarchate), certifying conformity and prohibiting non-conforming copies.",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Short deacon/server book; body text not collated against the 392-page 1905 Sharfeh Diaconicon."
+    },
+    {
+      "id": "west-syriac-stages-hayek1978-lead",
+      "title": "Reported Syriac Catholic simplified Qurbono order associated with Patriarch Ignatius Antony II Hayek (1978)",
+      "url": "https://bakhdida.ca/Churches/PatHaik.htm",
+      "kind": "scholarship",
+      "inspection": "Recorded in repository timeline record eastern:syriac-malankara-syr-hayek-1978 from community bibliographies reporting consolidation of the two preparatory services into one from 1978; direct page open failed in repository pass and primary book remains unacquired.",
+      "checked_on": "2026-12-08",
+      "status": "lead",
+      "limitations": "Primary book, synodal promulgation decree, and exact Syriac-Arabic text remain unseen."
+    },
+    {
+      "id": "west-syriac-stages-lugmayr2013",
+      "title": "Martin Lugmayr, article citing Johannes Madey (1973) on Pampakuda 1886 and 1931 Taksa use in Malankara",
+      "url": "https://www.una-voce.de/uploads/1/2/8/3/12837883/03_h_4.pdf",
+      "kind": "scholarship",
+      "inspection": "Already inspected in repository timeline records eastern:syriac-malankara-mal-pampakuda-1886 and eastern:syriac-malankara-mal-pampakuda-1931 (p. 242): reports continued Syro-Malankara use of the non-Catholic Pampakuda 1886 Taksa and the expanded 1931 Pampakuda edition after the 1930 reunion.",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Secondary scholarly citation mediated via Madey (1973); original 1886 and 1931 Pampakuda printings not acquired."
+    },
+    {
+      "id": "west-syriac-stages-malankara-kunnamkulam1920",
+      "title": "Qurbana Thaksa (Kunnamkulam, c. 1920), Malankara Digital Library scan",
+      "url": "https://archive.malankaralibrary.com/ImageUpload/6d1ae8a1eb378b9392e20fe9969a97f9.pdf",
+      "kind": "primary-book",
+      "inspection": "Already inspected in repository timeline record eastern:syriac-malankara-mal-kunnamkulam-1920-malayalam-cold (preface and opening text viewed): pre-reunion Malayalam West Syriac Qurbana book printed at Kunnamkulam.",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Malayalam-era preface year not securely deciphered; non-Catholic Malankara control witness prior to 1930, not a Catholic edition."
+    },
+    {
+      "id": "west-syriac-stages-malankara2012-epl",
+      "title": "Syro-Malankara Catholic Exarchate in the USA, Eparchial Pastoral Letter EPL 3/2012 (27 November 2012)",
+      "url": "https://www.mccna.org/sites/default/files/epl/EPL-3-2012-web.pdf",
+      "kind": "primary-act",
+      "inspection": "Already inspected in repository timeline record eastern:malankara-2012-takso (p. 2, alongside EPL 2/2012): records official English Qurbono Takso (six anaphoras plus variable proemion-sedro) and companion four-column people's book declared official for exarchate use.",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Exarchate diaspora official English witness, not proof of a universal rite revision; front matter of the 2012 printed Takso itself remains uninspected."
     }
   ],
   "stages": [
@@ -494,6 +681,518 @@
       ],
       "limitations": "Earlier rubrics have not been identified, so this is an attested prescribed rubrical state with no fabricated before/after transition. The 2008 journal date is not the decision date. These directions are separate from the released Taksa's uncollated printing; independent diaspora and lay translation histories remain deferred.",
       "reception": "Directions of the Syro-Malankara Catholic synod. Published prescription does not by itself prove adoption rates or exact printing in the released Taksa."
+    },
+    {
+      "id": "west-syriac-stages-greek-james-patristic-core",
+      "tradition_id": "west-syriac-ancestral",
+      "label": "Patristic Jerusalem-Antiochene Greek Liturgy of St. James core",
+      "date_label": "4th-5th century (reconstructed Jerusalem core behind earliest Greek rolls)",
+      "start_year": 350,
+      "end_year": 499,
+      "date_kind": "reconstruction",
+      "status": "documented",
+      "scope": "Patristic Greek Jerusalem-Antiochene Eucharistic core preceding both surviving medieval Greek rolls and Syriac translations.",
+      "components": [
+        "ordinary",
+        "anaphoras"
+      ],
+      "witness_ids": [],
+      "witness_label": "Reconstructed patristic Jerusalem-Antiochene core (attested via Cyril of Jerusalem Mystagogical Catecheses and Mercier 1946 apparatus)",
+      "summary": "Comparative critical scholarship reconstructs a 4th-5th-century Jerusalem-Antiochene Greek Eucharistic core of St. James underlying both the 9th-century Eastern Greek roll Vat. gr. 2282 and the early Syriac translations.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "west-syriac-stages-mercier1946",
+          "locus": "PO 26.2 critical introduction",
+          "claim": "Identifies the early Jerusalem-Antiochene stratum preserved in the Eastern manuscript branch prior to medieval Byzantinization."
+        },
+        {
+          "source_id": "west-syriac-stages-gedsh-liturgy",
+          "locus": "e-GEDSH Liturgy",
+          "claim": "Situates the Jerusalem Greek Liturgy of St. James as the shared patristic matrix for West Syriac Eucharistic liturgy."
+        },
+        {
+          "source_id": "west-syriac-stages-brightman1896",
+          "locus": "Eastern Liturgies, pp. 2-68 (Greek) & 69-110 (Syriac)",
+          "claim": "Provides parallel Greek and Syriac St. James apparatus corroborating the shared patristic Jerusalem-Antiochene core (printing 15th-c. Paris gr. 2509 for Greek)."
+        }
+      ],
+      "limitations": "No complete 4th-5th-century manuscript of Greek St. James survives; dated as a comparative scholarly reconstruction rather than a single dated codex.",
+      "reception": "Shared ancestral Jerusalem-Antiochene inheritance across Greek Melkite, Syriac Orthodox, Syriac Catholic, Maronite, and Malankara traditions; not a Catholic-only recension."
+    },
+    {
+      "id": "west-syriac-stages-jacob-edessa-c700",
+      "tradition_id": "west-syriac-ancestral",
+      "label": "Jacob of Edessa's liturgical letters to Thomas the Presbyter and George of Serugh",
+      "date_label": "c. 684-708 (episcopate and epistolary commentaries of Jacob of Edessa)",
+      "start_year": 684,
+      "end_year": 708,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "West Syriac Eucharistic commentary and rubrical prescriptions in Jacob of Edessa's Letter to the Presbyter Thomas (JETh) and Letter to George of Serugh (JEGS).",
+      "components": [
+        "ordinary",
+        "anaphoras",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Jacob of Edessa, Letter to Thomas the Presbyter (JETh) and Letter to George of Serugh (JEGS), preserved in Bar Salibi, West Syrian Synodicon, and Bar Hebraeus",
+      "summary": "Jacob of Edessa's authentic liturgical letters document the late-7th-century West Syriac Eucharistic order and rubrics. Modern scholarship (Rucker, Heiming, Brock, Varghese) demonstrates that JETh aligns closer to the Old Syriac Version than to the later 'New Recension' attributed to Jacob in BL Add. 14493.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "west-syriac-stages-gedsh-yaqub",
+          "locus": "e-GEDSH Yaqub of Edessa",
+          "claim": "Documents Jacob's liturgical epistles (JETh, JEGS) and modern scholarly doubt regarding his direct authorship of the 'New Recension' of St. James."
+        }
+      ],
+      "limitations": "JETh survives through later canonical and commentary excerpts (Dionysius bar Salibi, Synodicon, Bar Hebraeus) rather than a 7th-century autograph missal.",
+      "reception": "Foundational canonical and rubrical witness for the West Syriac tradition; later manuscript rubrics retrospectively credited the standard Syriac St. James recension to Jacob."
+    },
+    {
+      "id": "west-syriac-stages-vatgr2282-9c",
+      "tradition_id": "west-syriac-ancestral",
+      "label": "Vatican gr. 2282: earliest surviving Greek roll of the Liturgy of St. James",
+      "date_label": "9th century (palaeographic dating; Damascus/Antioch milieu)",
+      "start_year": 801,
+      "end_year": 900,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Oldest extant complete Greek liturgical roll (rotulus) of the Liturgy of St. James; Eastern non-Byzantinized witness.",
+      "components": [
+        "ordinary",
+        "anaphoras",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Biblioteca Apostolica Vaticana, Vat. gr. 2282 (9th-c. Greek parchment roll with later Arabic notes; base witness of Mercier 1946)",
+      "summary": "The 9th-century parchment rotulus Vat. gr. 2282, from the Damascus/Antiochene milieu, is the earliest surviving Greek manuscript witness of the Liturgy of St. James and serves as the anchor witness of Mercier's 1946 Patrologia Orientalis critical edition (distinct from Brightman 1896, which printed 15th-century Paris BnF gr. 2509).",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "west-syriac-stages-vatgr2282",
+          "locus": "DigiVatLib MSS_Vat.gr.2282",
+          "claim": "Catalogues the 9th-century Greek liturgical roll of St. James."
+        },
+        {
+          "source_id": "west-syriac-stages-mercier1946",
+          "locus": "PO 26.2 critical edition",
+          "claim": "Anchors the critical text of Greek St. James on Vat. gr. 2282 as chief witness of the Eastern group."
+        }
+      ],
+      "limitations": "Roll text not transcribed or directly collated in this repository; distinct from the 15th-century Paris gr. 2509 witness printed in Brightman 1896.",
+      "reception": "Shared Greek Jerusalem-Antiochene witness reflecting pre-Byzantinized Damascus liturgical use; comparative control for Syriac St. James."
+    },
+    {
+      "id": "west-syriac-stages-syriac-james-early-mss",
+      "tradition_id": "west-syriac-ancestral",
+      "label": "Early Syriac Anaphora of St. James manuscripts (BL Add. 14523, 14493, 17128)",
+      "date_label": "8th-11th century (composite British Library manuscripts: Add. 14523 ff. 1-7, 8th-9th c.; Add. 14493, 10th c.; Add. 17128, 10th-11th c.)",
+      "start_year": 701,
+      "end_year": 1000,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Earliest extant West Syriac manuscript witnesses of the Anaphora of St. James (including the 'New Recension' attributed to Jacob of Edessa in Add. 14493) and early anaphoral collections.",
+      "components": [
+        "anaphoras",
+        "rubrics"
+      ],
+      "witness_ids": [
+        "eastern:syr-add14523-james",
+        "eastern:syriac-malankara-add14493",
+        "eastern:syriac-malankara-add17128"
+      ],
+      "witness_label": "BL Add. 14523 ff. 1-7 (Wright 256, 8th-9th c.), BL Add. 14493 (Wright 286, 10th c., titled New Recension of Jacob of Edessa), BL Add. 17128 (Wright 290, 10th-11th c.); cf. BL Add. 14494 and Add. 14615 (8th c.)",
+      "summary": "British Library manuscripts from the 8th-11th centuries transmit the earliest surviving Syriac witnesses of the Anaphora of St. James, including BL Add. 14493 (10th c.), explicitly titled 'New recension of Jacob of Edessa', and BL Add. 17128 (10th-11th c.), which Patriarch Rahmani later cited editorially in 1922 for Twelve Apostles commemorations and supplementary prayers.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "west-syriac-stages-wright1870",
+          "locus": "Part I pp. 204, 226-227",
+          "claim": "Catalogues Add. 14523 ff. 1-7 (8th-9th c.) and Add. 17128 (10th-11th c. main hand with Twelve Apostles, James, and Cyril of Jerusalem)."
+        },
+        {
+          "source_id": "west-syriac-stages-gedsh-yaqub",
+          "locus": "e-GEDSH Yaqub of Edessa & Rucker/Varghese scholarship",
+          "claim": "Documents BL Add. 14493 (10th c.) as the primary witness of the 'New Recension' attributed to Jacob of Edessa alongside Add. 14494."
+        },
+        {
+          "source_id": "west-syriac-stages-bl-add14615",
+          "locus": "Syriaca.org BL Add. 14615",
+          "claim": "Attests an 8th-century West Syriac liturgical palimpsest lower layer."
+        }
+      ],
+      "limitations": "Composite volumes contain separately dated leaves (e.g., Add. 14523 ff. 1-7 vs. later leaves; Add. 17128 ff. 1-10, 66-70, 183-192); no single copy date applies across whole codices.",
+      "reception": "Shared West Syriac manuscript heritage; Rahmani's 1922 editorial citation of Add. 17128 is modern scholarly retrieval, not proof of medieval Catholic reception."
+    },
+    {
+      "id": "west-syriac-stages-akhijian1662",
+      "tradition_id": "syriac-catholic-celebrant",
+      "label": "Patriarch Andrew Akhijian and first Syriac Catholic hierarchy",
+      "date_label": "1662 (elected April 1662; enthroned 20 August 1662)",
+      "start_year": 1662,
+      "end_year": 1662,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Establishment of the first separate Syriac Catholic patriarchal hierarchy under Pope Alexander VII while continuing manuscript West Syriac liturgy.",
+      "components": [
+        "ordinary",
+        "anaphoras"
+      ],
+      "witness_ids": [],
+      "witness_label": "No distinct Syriac Catholic printed missal existed in 1662; worship continued from West Syriac manuscripts",
+      "summary": "The election (April 1662) and enthronement (20 August 1662) of Ignatius Andrew Akhijian established the first formal Syriac Catholic patriarchal hierarchy in Aleppo in communion with Rome under Pope Alexander VII, retaining the West Syriac Eucharistic liturgy in manuscript form.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "west-syriac-stages-gedsh-syrcath",
+          "locus": "e-GEDSH Syriac Catholic Church & historical notices",
+          "claim": "Records Akhijian's April 1662 election and 20 August 1662 enthronement initiating the separate Syriac Catholic hierarchy."
+        }
+      ],
+      "limitations": "No surviving Eucharistic manuscript specifically linked to Akhijian's 1662-1677 patriarchate has been collated; this hierarchy lapsed after 1702 until 1782-1783. Canonical union/patriarchal erection milestone only; does not establish a new liturgical book version per eastern-eucharistic-books-timeline-v1.toml coverage_definition.",
+      "reception": "Foundational institutional phase of Syriac Catholic communion; liturgical books remained manuscript until the 1843 Rome Propaganda printing."
+    },
+    {
+      "id": "west-syriac-stages-jarweh1783",
+      "tradition_id": "syriac-catholic-celebrant",
+      "label": "Patriarch Ignatius Michael III Jarweh reunion and Sharfeh foundation",
+      "date_label": "1782-1783 (Catholic profession 1782; enthroned 22 January 1783; Pius VI confirmation 14 September 1783; pallium 15 December 1783)",
+      "start_year": 1782,
+      "end_year": 1783,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "Permanent restoration of the unbroken Syriac Catholic patriarchal line confirmed by Pope Pius VI and subsequent establishment of Sharfeh (1786).",
+      "components": [
+        "ordinary",
+        "anaphoras"
+      ],
+      "witness_ids": [],
+      "witness_label": "Papal confirmation by Pius VI (14 September / 15 December 1783); Sharfeh monastery acquired 1786",
+      "summary": "Metropolitan Michael Jarweh of Aleppo professed the Catholic faith in 1782, was enthroned as Patriarch Ignatius Michael III at Dayr al-Zafaran on 22 January 1783, and received confirmation (14 September 1783) and the pallium (15 December 1783) from Pope Pius VI. Establishing Sharfeh in 1786 created the permanent seat and future press of the Syriac Catholic liturgy.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "west-syriac-stages-gedsh-syrcath",
+          "locus": "e-GEDSH Syriac Catholic Church",
+          "claim": "Documents Jarweh's 1782-1783 accession, 22 January 1783 enthronement, and Pius VI's 14 September / 15 December 1783 confirmation."
+        },
+        {
+          "source_id": "west-syriac-stages-gedsh-sharfeh",
+          "locus": "e-GEDSH Sharfeh",
+          "claim": "Records Jarweh's 1786 purchase of Dar'un/Harisa founding Sharfeh Monastery."
+        }
+      ],
+      "limitations": "Some secondary summaries loosely cite 22 January 1782 (conflating the 1782 profession/schism year with the 22 January 1783 Dayr al-Zafaran enthronement); papal briefs of 1783 not directly read. Canonical union/patriarchal erection milestone only; does not establish a new liturgical book version per eastern-eucharistic-books-timeline-v1.toml coverage_definition.",
+      "reception": "Established the continuous Syriac Catholic patriarchal succession leading directly to Patriarch Ignatius Peter VII Jarweh's 1840 attestation for the 1843 Rome Missale Syriacum."
+    },
+    {
+      "id": "west-syriac-stages-mosul1877-calendar",
+      "tradition_id": "syriac-catholic-auxiliary",
+      "label": "Mosul diocesan calendar with Mass reading table",
+      "date_label": "1877",
+      "start_year": 1877,
+      "end_year": 1877,
+      "date_kind": "publication",
+      "status": "documented",
+      "scope": "Mosul Dominican Press Syriac Catholic diocesan calendar with appended annual table of Mass readings by Clemens Joseph David.",
+      "components": [
+        "calendar",
+        "lectionary"
+      ],
+      "witness_ids": [
+        "eastern:syriac-malankara-syr-mosul-1877-calendar"
+      ],
+      "witness_label": "Calendarium ad usum dioeceseos Mausiliensis Syrorum (Mosul, 1877; ULB Bonn 725112)",
+      "summary": "Approved by Archbishop Cyril Behnam Benni and printed at the Mosul Dominican Press in 1877, this diocesan calendar appends an annual table of Eucharistic readings compiled by Clemens Joseph David (printed p. 202 ff.).",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "west-syriac-stages-mosul1877-cal",
+          "locus": "ULB Bonn 725112, printed p. 206",
+          "claim": "Directly inspected diocesan calendar with appended Mass-reading table."
+        }
+      ],
+      "limitations": "Auxiliary calendar and pericope index only; not a complete celebrant missal or full lectionary text.",
+      "reception": "Diocesan Mosul calendar whose pericope table served as an explicitly noted precursor to the 1901 Sharfeh pericope book."
+    },
+    {
+      "id": "west-syriac-stages-mosul1887-calendar",
+      "tradition_id": "syriac-catholic-auxiliary",
+      "label": "Mosul rite-wide Syriac Catholic liturgical calendar",
+      "date_label": "1887",
+      "start_year": 1887,
+      "end_year": 1887,
+      "date_kind": "publication",
+      "status": "documented",
+      "scope": "Rite-wide Syriac Catholic liturgical calendar with fixed/movable tables and feast ranks, distinct from the 1877 diocesan calendar.",
+      "components": [
+        "calendar"
+      ],
+      "witness_ids": [
+        "eastern:syriac-malankara-syr-mosul-1887-calendar"
+      ],
+      "witness_label": "Mosul Dominican Press rite-wide calendar (1887; ULB Bonn 598417)",
+      "summary": "Printed at Mosul in 1887, this rite-wide calendar generalizes feast-rank and movable-date tables beyond the 1877 Mosul diocesan calendar without printing a Mass-reading table.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "west-syriac-stages-mosul1887-cal",
+          "locus": "ULB Bonn 598417, Arabic contents PDF 7-10",
+          "claim": "Directly inspected contents establishing rite-wide common/leap calendars, Easter/movable tables, and feast ranks."
+        }
+      ],
+      "limitations": "Contains no Mass-reading table; Eucharistic scope is limited to calendar and feast ranks.",
+      "reception": "Rite-wide liturgical calendar published on the eve of the 1888 National Synod of Sharfeh."
+    },
+    {
+      "id": "west-syriac-stages-sharfeh1888-synod",
+      "tradition_id": "syriac-catholic-celebrant",
+      "label": "National Synod of Sharfeh liturgical and Eucharistic decrees",
+      "date_label": "1888-1889 (held 22 July-13 October 1888; confirmed by Pope Leo XIII 10 September 1889; printed Rome 1896)",
+      "start_year": 1888,
+      "end_year": 1889,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "Syriac Catholic particular synodal legislation governing Eucharistic communion, mandatory missa pro populo feast days, and Roman/Propaganda oversight of liturgical books.",
+      "components": [
+        "ordinary",
+        "rubrics",
+        "calendar"
+      ],
+      "witness_ids": [],
+      "witness_label": "Synodus Sciarfensis Syrorum in Monte Libano celebrata anno 1888 (confirmed by Leo XIII 10 September 1889; published Rome 1896)",
+      "summary": "Convened at Sharfeh from 22 July to 13 October 1888 under Patriarch Ignatius George V Shelhot and Apostolic Delegate Luigi Piavi, and confirmed by Pope Leo XIII on 10 September 1889, the Synod codified Syriac Catholic Eucharistic discipline: affirming distribution via cochlear or intinction while teaching that laity are not bound by divine command to both species, enumerating mandatory missa pro populo feasts, and subjecting liturgical books to Propaganda Fide oversight.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "west-syriac-stages-gedsh-syrcath",
+          "locus": "e-GEDSH Syriac Catholic Church & Synodus Sciarfensis summaries",
+          "claim": "Documents the 22 July-13 October 1888 synod, Leo XIII's 10 September 1889 confirmation, and 1896 Roman publication."
+        },
+        {
+          "source_id": "west-syriac-stages-gedsh-sharfeh",
+          "locus": "e-GEDSH Sharfeh",
+          "claim": "Situates the 1888 National Synod as the defining legislative synod held at Sharfeh."
+        }
+      ],
+      "limitations": "The 1896 Roman printed text (Synodus Sciarfensis Syrorum) has not yet been read directly on page images; specific chapter citations for any anaphoral directives remain to be verified.",
+      "reception": "Normative particular law of the Syriac Catholic Church from 1889/1896 until modern postconciliar codification."
+    },
+    {
+      "id": "west-syriac-stages-sharfeh1901-pericopes",
+      "tradition_id": "syriac-catholic-auxiliary",
+      "label": "Sharfeh Patriarchal Press Mass pericope table",
+      "date_label": "1901",
+      "start_year": 1901,
+      "end_year": 1901,
+      "date_kind": "publication",
+      "status": "documented",
+      "scope": "Annual table of Epistle and Gospel pericopes for the Qurbono from the Sunday of the Consecration of the Church.",
+      "components": [
+        "lectionary",
+        "calendar"
+      ],
+      "witness_ids": [
+        "eastern:syriac-malankara-syr-sharfeh-1901-pericopes"
+      ],
+      "witness_label": "Sharfeh Patriarchal Press annual Qurbono pericope table (1901; ULB Bonn 3207188)",
+      "summary": "Printed at the Sharfeh Patriarchal Press in 1901, this lectionary index lists annual Mass Epistle and Gospel pericopes beginning from the Consecration of the Church, continuing the earlier 1877 Mosul table of Clemens Joseph David.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "west-syriac-stages-sharfeh1901-pericopes-src",
+          "locus": "ULB Bonn 3207188, Syriac title leaf PDF 101",
+          "claim": "Directly inspected imprint and pencil cross-reference to David's 1877 Mosul table."
+        }
+      ],
+      "limitations": "Pericope table only; full scriptural readings appear in separate lectionary volumes (e.g., 1912 Gospels).",
+      "reception": "Patriarchal Press lectionary control preceding the 1912 Sharfeh Gospel lectionary and 1922 Missale."
+    },
+    {
+      "id": "west-syriac-stages-sharfeh1912-gospels",
+      "tradition_id": "syriac-catholic-auxiliary",
+      "label": "Sharfeh Patriarchal Press Qurbono Gospel lectionary (Part I)",
+      "date_label": "1912",
+      "start_year": 1912,
+      "end_year": 1912,
+      "date_kind": "publication",
+      "status": "documented",
+      "scope": "Full liturgical Gospel lectionary for the yearly Qurbono cycle (405 pp., Part I).",
+      "components": [
+        "lectionary"
+      ],
+      "witness_ids": [
+        "eastern:syriac-malankara-syr-sharfeh-1912-gospels"
+      ],
+      "witness_label": "Sharfeh Patriarchal Press Qurbono Gospel Lectionary Part I (1912; ULB Bonn 3077091)",
+      "summary": "Published at the Sharfeh Patriarchal Press in 1912 (405 pp.), Part I provides the full annual cycle of Gospel readings for the Syriac Antiochene Qurbono.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "west-syriac-stages-sharfeh1912-gospels-src",
+          "locus": "ULB Bonn 3077091, IIIF canvas 418",
+          "claim": "Directly inspected Syriac title leaf naming Part I Gospel readings of the Qurbono, Sharfeh 1912."
+        }
+      ],
+      "limitations": "Complementary lectionary volume; body readings not collated against the 1901 pericope table, and the 1925 Epistles companion remains unacquired.",
+      "reception": "Official patriarchal lectionary companion to the altar missal tradition at Sharfeh."
+    },
+    {
+      "id": "west-syriac-stages-beirut1926-service",
+      "tradition_id": "syriac-catholic-auxiliary",
+      "label": "Beirut short deacon and server book under Rahmani's conformity mandate",
+      "date_label": "1926 (patriarchal conformity declaration 15 May 1926)",
+      "start_year": 1926,
+      "end_year": 1926,
+      "date_kind": "publication",
+      "status": "documented",
+      "scope": "63-page Syriac-Arabic deacon and server Qurbono service book mandated exclusively by Patriarch Ignatius Ephrem II Rahmani.",
+      "components": [
+        "ordinary",
+        "rubrics"
+      ],
+      "witness_ids": [
+        "eastern:syriac-malankara-syr-beirut-1926"
+      ],
+      "witness_label": "Khidmat al-quddas al-suryani (Beirut: Syriac Press, 1926; ULB Bonn 4156832)",
+      "summary": "Printed at Beirut in 1926 (63 pp., Syriac and Arabic), this concise deacon/server service book carries Patriarch Rahmani's declaration dated Beirut, 15 May 1926, certifying conformity to the normative text and prohibiting the use of other copies.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "west-syriac-stages-beirut1926-service-src",
+          "locus": "ULB Bonn 4156832, IIIF canvases 65-66",
+          "claim": "Directly inspected title leaf and Rahmani's dated 15 May 1926 patriarchal conformity declaration."
+        }
+      ],
+      "limitations": "Body text not collated against the 1905 Sharfeh 392-page Diaconicon or the 1922 celebrant Missale.",
+      "reception": "Authoritatively mandated auxiliary book complementing Rahmani's 1922 Sharfeh Missale Syriacum."
+    },
+    {
+      "id": "west-syriac-stages-hayek1978-simplified",
+      "tradition_id": "syriac-catholic-celebrant",
+      "label": "Postconciliar Syriac-Arabic simplified Qurbono order associated with Patriarch Hayek",
+      "date_label": "1978 (reported)",
+      "start_year": 1978,
+      "end_year": 1978,
+      "date_kind": "publication",
+      "status": "provisional",
+      "scope": "Reported postconciliar Syriac-Arabic Qurbono revision under Patriarch Ignatius Antony II Hayek consolidating preparatory services.",
+      "components": [
+        "ordinary",
+        "rubrics"
+      ],
+      "witness_ids": [
+        "eastern:syriac-malankara-syr-hayek-1978"
+      ],
+      "witness_label": "Reported 1978 Hayek edition (reissued/updated 1993 reported); primary book unseen",
+      "summary": "Community bibliographies attribute to Patriarch Ignatius Antony II Hayek (1968-1998) a 1978 liturgical order consolidating the two preparatory services of the Qurbono into a single service of preparing the offerings (with a further 1993 printing reported). Kept provisional pending acquisition of the primary book and synodal decree.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "west-syriac-stages-hayek1978-lead",
+          "locus": "Community bibliographical report (unreachable direct host)",
+          "claim": "Attributes the 1978 simplification of the preparatory services to Patriarch Hayek."
+        }
+      ],
+      "limitations": "Neither the 1978 nor 1993 printed book nor any synodal promulgation decree has been inspected; direct community host was unreachable.",
+      "reception": "Reported modern practical reception across Syriac Catholic parishes; exact juridical promulgation status unverified."
+    },
+    {
+      "id": "west-syriac-stages-malankara-jaleel1665",
+      "tradition_id": "west-syriac-ancestral",
+      "label": "Arrival of Mor Gregorios Abdul Jaleel introducing West Syriac Qurbana in Malabar",
+      "date_label": "1665",
+      "start_year": 1665,
+      "end_year": 1665,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Initiation of West Syriac (Antiochene) Eucharistic liturgy among the Puthenkoor Malankara St. Thomas Christians in Kerala.",
+      "components": [
+        "ordinary",
+        "anaphoras"
+      ],
+      "witness_ids": [],
+      "witness_label": "Mission of Syriac Orthodox Metropolitan Mor Gregorios Abdul Jaleel of Jerusalem in Kerala (1665)",
+      "summary": "Following the 1653 Coonen Cross Oath against Padroado Latinization, the arrival of Syriac Orthodox Metropolitan Mor Gregorios Abdul Jaleel of Jerusalem in 1665 established communion between the Puthenkoor St. Thomas Christians and Antioch, initiating the progressive reception of the West Syriac Qurbana in Malabar.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "west-syriac-stages-gedsh-malankara",
+          "locus": "e-GEDSH Malankara Catholic Church & Malankara historical accounts",
+          "claim": "Records Mor Gregorios Abdul Jaleel's 1665 arrival in Kerala initiating West Syriac liturgical reception."
+        }
+      ],
+      "limitations": "West Syriac reception in Kerala unfolded gradually across the 17th-19th centuries rather than instantaneously in 1665; no 1665 liturgical manuscript from Kerala has been inspected.",
+      "reception": "Non-Catholic West Syriac reception in Malabar that formed the liturgical patrimony later carried into Catholic communion by Mar Ivanios in 1930."
+    },
+    {
+      "id": "west-syriac-stages-pampakuda1886-control",
+      "tradition_id": "west-syriac-ancestral",
+      "label": "Pre-1930 Malankara West Syriac printed Taksa control (Pampakuda 1886 and Kunnamkulam c. 1920)",
+      "date_label": "1886-1920 (Pampakuda Syriac Taksa 1886; Kunnamkulam Malayalam Taksa c. 1920)",
+      "start_year": 1886,
+      "end_year": 1920,
+      "date_kind": "publication",
+      "status": "documented",
+      "scope": "Pre-reunion Malankara West Syriac printed Qurbana Taksa baseline used in Kerala immediately before and alongside the 1930 Syro-Malankara Catholic reunion.",
+      "components": [
+        "ordinary",
+        "anaphoras"
+      ],
+      "witness_ids": [
+        "eastern:syriac-malankara-mal-pampakuda-1886",
+        "eastern:syriac-malankara-mal-kunnamkulam-1920-malayalam-cold"
+      ],
+      "witness_label": "Pampakuda Press Syriac Taksa (1886) and Kunnamkulam Malayalam Qurbana Thaksa (c. 1920)",
+      "summary": "Printed West Syriac Qurbana Taksa editions at Pampakuda (1886, Syriac) and Kunnamkulam (c. 1920, Malayalam) represent the immediate pre-1930 Malankara Eucharistic book baseline. Scholarship (Lugmayr citing Madey) notes that reunited Syro-Malankara Catholics continued using the 1886 Pampakuda Taksa (and its expanded 1931 edition) alongside Propaganda/Syriac Catholic missals after 20 September 1930.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "west-syriac-stages-lugmayr2013",
+          "locus": "p. 242 citing Madey 1973",
+          "claim": "Documents the 1886 Pampakuda Taksa and its continued use by Syro-Malankara Catholics after the 1930 reunion."
+        },
+        {
+          "source_id": "west-syriac-stages-malankara-kunnamkulam1920",
+          "locus": "Preface and opening text",
+          "claim": "Directly inspected pre-reunion Kunnamkulam Malayalam Qurbana Thaksa witness."
+        }
+      ],
+      "limitations": "Non-Catholic Malankara prints; original 1886 Pampakuda print not acquired and Kunnamkulam Malayalam-era preface date not securely read.",
+      "reception": "Direct local liturgical baseline inherited by Mar Ivanios's community upon reunion on 20 September 1930."
+    },
+    {
+      "id": "west-syriac-stages-malankara2012-english",
+      "tradition_id": "syro-malankara-catholic",
+      "label": "North American Exarchate official English six-anaphora Qurbono Takso (2012)",
+      "date_label": "2012 (August release reported; episcopal circular 27 November 2012)",
+      "start_year": 2012,
+      "end_year": 2012,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "Official English diaspora clergy Takso (six anaphoras plus variable proemion-sedro) and companion four-column people's book promulgated for North American exarchate use.",
+      "components": [
+        "ordinary",
+        "anaphoras",
+        "propers"
+      ],
+      "witness_ids": [
+        "eastern:malankara-2012-takso",
+        "eastern:malankara-2012-people"
+      ],
+      "witness_label": "Syro-Malankara Catholic Exarchate in the USA English Qurbono Takso and people's book (EPL 2/2012 & EPL 3/2012)",
+      "summary": "Eparchial Pastoral Letter EPL 3/2012 (27 November 2012, alongside EPL 2/2012) promulgates an official English Qurbono Takso containing six anaphoras and variable proemion-sedro alongside a four-column people's book for North American Exarchate use.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "west-syriac-stages-malankara2012-epl",
+          "locus": "EPL 3/2012 p. 2",
+          "claim": "Declares the 2012 English Qurbono Takso and companion four-column people's book official for exarchate liturgical use."
+        }
+      ],
+      "limitations": "Scoped strictly to North American Exarchate English usage rather than universal Syro-Malankara rite revision; front matter of the printed 2012 Takso itself remains uninspected.",
+      "reception": "Official exarchate English reception following the 2006-2007 synodal Malayalam Taksa."
     }
   ],
   "transitions": [
@@ -671,6 +1370,198 @@
         "syriac-1843-to-1922-st-james"
       ],
       "historical_parentage": "established"
+    },
+    {
+      "id": "west-syriac-stages-greek-to-syriac-james",
+      "from_stage": "west-syriac-stages-greek-james-patristic-core",
+      "to_stage": "west-syriac-stages-syriac-james-early-mss",
+      "kind": "recension-branch",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "The Jerusalem-Antiochene Greek Liturgy of St. James branched into Syriac through an Old Syriac Version and a revised Syriac recension attested in 8th-11th-century British Library manuscripts.",
+      "components": [
+        "anaphoras"
+      ],
+      "changes": [
+        {
+          "component": "anaphoras",
+          "before": "Patristic Greek Jerusalem-Antiochene anaphora of St. James.",
+          "after": "Syriac translation and revised West Syriac anaphoral text ('New Recension' attributed to Jacob of Edessa in BL Add. 14493 alongside early witnesses BL Add. 14523 and Add. 17128).",
+          "locus_before": "Reconstructed 4th-5th-century Greek Jerusalem core (Mercier 1946)",
+          "locus_after": "BL Add. 14523 ff. 1-7 (8th-9th c.) and BL Add. 14493 (10th c., Wright 286)",
+          "evidence": [
+            {
+              "source_id": "west-syriac-stages-gedsh-liturgy",
+              "locus": "e-GEDSH Liturgy",
+              "claim": "Traces the translation and Syriac recensional branching of the Greek Liturgy of St. James."
+            },
+            {
+              "source_id": "west-syriac-stages-gedsh-yaqub",
+              "locus": "e-GEDSH Yaqub of Edessa & Varghese/Brock studies",
+              "claim": "Distinguishes the Old Syriac Version from the revised 'New Recension' transmitted in BL Add. 14493."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "west-syriac-stages-mercier1946",
+          "locus": "PO 26.2 introduction",
+          "claim": "Establishes the Greek Jerusalem-Antiochene structural baseline."
+        },
+        {
+          "source_id": "west-syriac-stages-gedsh-liturgy",
+          "locus": "e-GEDSH Liturgy",
+          "claim": "Documents the Syriac translation and recensional adaptation of St. James."
+        },
+        {
+          "source_id": "west-syriac-stages-wright1870",
+          "locus": "Part I pp. 204, 226-227",
+          "claim": "Documents the earliest surviving Syriac St. James manuscript witnesses."
+        }
+      ],
+      "limitations": "Macro-historical recension branch based on critical scholarship; clause-level Greek-to-Syriac collation not performed here.",
+      "comparison_ids": [],
+      "historical_parentage": "attributed"
+    },
+    {
+      "id": "west-syriac-stages-jacob-to-new-recension",
+      "from_stage": "west-syriac-stages-jacob-edessa-c700",
+      "to_stage": "west-syriac-stages-syriac-james-early-mss",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "Tenth-century BL Add. 14493 titles the revised Syriac St. James after Jacob of Edessa, though modern scholarship notes structural divergences from Jacob's own authentic Letter to Thomas the Presbyter.",
+      "components": [
+        "anaphoras",
+        "rubrics"
+      ],
+      "changes": [],
+      "evidence": [
+        {
+          "source_id": "west-syriac-stages-gedsh-yaqub",
+          "locus": "e-GEDSH Yaqub of Edessa & Heiming/Brock/Varghese scholarship",
+          "claim": "Records both the traditional manuscript attribution in BL Add. 14493 and modern critical skepticism based on JETh."
+        }
+      ],
+      "limitations": "Attribution is reported as a manuscript tradition challenged by critical scholarship, not established direct authorship.",
+      "comparison_ids": [],
+      "historical_parentage": "attributed"
+    },
+    {
+      "id": "west-syriac-stages-mosul1877-to-sharfeh1901-pericopes",
+      "from_stage": "west-syriac-stages-mosul1877-calendar",
+      "to_stage": "west-syriac-stages-sharfeh1901-pericopes",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "The 1901 Sharfeh Patriarchal Press annual Qurbono pericope table explicitly continues the pericope indexing initiated in Clemens Joseph David's 1877 Mosul calendar.",
+      "components": [
+        "calendar",
+        "lectionary"
+      ],
+      "changes": [],
+      "evidence": [
+        {
+          "source_id": "west-syriac-stages-mosul1877-cal",
+          "locus": "ULB Bonn 725112, p. 206",
+          "claim": "Appended Mass-reading table in the 1877 Mosul diocesan calendar."
+        },
+        {
+          "source_id": "west-syriac-stages-sharfeh1901-pericopes-src",
+          "locus": "ULB Bonn 3207188, title leaf PDF 101",
+          "claim": "Catalogue and pencil note explicitly cross-reference Clemens Joseph David's 1877 Mosul table."
+        }
+      ],
+      "limitations": "Entry-by-entry pericope collation between 1877 and 1901 has not been executed.",
+      "comparison_ids": [],
+      "historical_parentage": "attributed"
+    },
+    {
+      "id": "west-syriac-stages-sharfeh1905-to-beirut1926",
+      "from_stage": "west-syriac-stages-sharfeh1905-diaconicon",
+      "to_stage": "west-syriac-stages-beirut1926-service",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "The concise 63-page 1926 Beirut Syriac-Arabic server book follows the 392-page 1905 Sharfeh Diaconicon under Patriarch Rahmani's 15 May 1926 exclusive-conformity declaration.",
+      "components": [
+        "ordinary"
+      ],
+      "changes": [],
+      "evidence": [
+        {
+          "source_id": "west-syriac-stages-diaconicon1905",
+          "locus": "ULB Bonn 3724368, title and preface",
+          "claim": "Documents the comprehensive 392-page 1905 Sharfeh minister's book."
+        },
+        {
+          "source_id": "west-syriac-stages-beirut1926-service-src",
+          "locus": "ULB Bonn 4156832, IIIF canvases 65-66",
+          "claim": "Documents the 63-page 1926 Beirut service book and Rahmani's 15 May 1926 declaration."
+        }
+      ],
+      "limitations": "Textual abridgement or prayer changes between 1905 and 1926 are uncollated; modeled conservatively as witness-succession.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished"
+    },
+    {
+      "id": "west-syriac-stages-jaleel1665-to-pampakuda1886",
+      "from_stage": "west-syriac-stages-malankara-jaleel1665",
+      "to_stage": "west-syriac-stages-pampakuda1886-control",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "West Syriac Eucharistic practice introduced to Malabar from 1665 crystallized into printed Syriac (Pampakuda 1886) and Malayalam (Kunnamkulam c. 1920) Qurbana Taksa editions.",
+      "components": [
+        "ordinary",
+        "anaphoras"
+      ],
+      "changes": [],
+      "evidence": [
+        {
+          "source_id": "west-syriac-stages-gedsh-malankara",
+          "locus": "e-GEDSH Malankara Catholic Church",
+          "claim": "Traces the post-1665 establishment of West Syriac liturgy in Malankara."
+        },
+        {
+          "source_id": "west-syriac-stages-lugmayr2013",
+          "locus": "p. 242",
+          "claim": "Identifies the 1886 Pampakuda Taksa as the printed West Syriac Qurbana book in local use prior to 1930."
+        }
+      ],
+      "limitations": "Intermediate 18th- and early-19th-century Kerala West Syriac manuscripts remain uninspected.",
+      "comparison_ids": [],
+      "historical_parentage": "attributed"
+    },
+    {
+      "id": "west-syriac-stages-pampakuda1886-to-malankara1930",
+      "from_stage": "west-syriac-stages-pampakuda1886-control",
+      "to_stage": "west-syriac-stages-malankara-reception1930",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "Upon reunion on 20 September 1930, Mar Ivanios's community retained its local Pampakuda West Syriac Qurbana Taksa alongside the Holy See's authorization of Propaganda/Syriac Catholic liturgical books.",
+      "components": [
+        "ordinary",
+        "anaphoras"
+      ],
+      "changes": [],
+      "evidence": [
+        {
+          "source_id": "west-syriac-stages-lugmayr2013",
+          "locus": "p. 242 citing Madey 1973",
+          "claim": "Reports continued Syro-Malankara use of the 1886 Pampakuda Taksa after the 1930 reunion."
+        },
+        {
+          "source_id": "west-syriac-stages-pallath2023-documents",
+          "locus": "Documents 1, 12, 13, 22",
+          "claim": "Documents the Holy See's 1930 retention of the West Syriac liturgical rite for the reunited Malankara hierarchy."
+        }
+      ],
+      "limitations": "Local continued use of Pampakuda 1886 is attested via secondary scholarship (Lugmayr/Madey) rather than an archival liturgical decree.",
+      "comparison_ids": [],
+      "historical_parentage": "attributed"
     }
   ],
   "gaps": [
@@ -737,6 +1628,22 @@
       "missing": "The 2007 Malayalam Taksa's actual liturgical use, original printed copy, exact readings, predecessor and effective date remain uninspected despite its 2006 synodal approval and October 2007 release. A distinct Qurbonokramam was published by February 2007 with Qyomto and Sleebo prayers, but its own language, role and actual use remain to be checked from the book.",
       "next_source": "Acquire the Taksa released in October 2007 and the separately reported Qurbonokramam available by 15 February 2007. Compare 2006 synod report and Decision II.6, 2007 synod report printed 24–25, pastoral letter Prot. ADM2/2007 printed 159/163, and the 2023 English preface PDF 4; preserve the pastoral letter's English 2005/Malayalam 2006 synod-year conflict.",
       "consequence": "The approved and released October Taksa remains in origin review pending evidence of actual use under guidance/time-machine.md §11. No textual transition or historical parent is established from the uncollated release report. The February Qurbonokramam cannot be merged with the October Taksa or promoted as a Malayalam candidate from inferred language alone."
+    },
+    {
+      "id": "west-syriac-stages-1853-sharfeh-gap",
+      "tradition_id": "syriac-catholic-celebrant",
+      "period": "1853",
+      "missing": "No primary liturgical-book decree located for the 1853 Sharfeh assembly (election of Patriarch Ignatius Antony I Samheri and administrative/monastic consolidation), in contrast to the Rome-confirmed 1888 National Synod of Sharfeh.",
+      "next_source": "Sharfeh patriarchal archive acts of 1853-1854 and Propaganda Fide Scritture riferite (Siri 1853-1855).",
+      "consequence": "1853 is not asserted as a documented missal-revision act without primary decree text."
+    },
+    {
+      "id": "west-syriac-stages-post1922-editions-gap",
+      "tradition_id": "syriac-catholic-celebrant",
+      "period": "1952-2026",
+      "missing": "Primary altar missals and synodal promulgation decrees after Rahmani 1922: 1952 Sharfeh publications under Cardinal Tappouni appear to concern Pontifical rites rather than an altar Missale revision; 1966 bilingual Syriac-Arabic, 1978/1993 Patriarch Hayek editions, and 2000s Patriarch Younan synodal updates remain unacquired; 1896 printed Synodus Sciarfensis page images also remain uninspected.",
+      "next_source": "ULB Bonn scan of Synodus Sciarfensis (1896); Sharfeh Patriarchal Press catalogues and primary scans of 1952 Pontifical, 1978/1993 Hayek Qurbono, and 2000s Beirut/Sharfeh editions.",
+      "consequence": "Post-1922 Syriac Catholic celebrant revision remains provisional at 1978 and uncollated."
     }
   ]
 }

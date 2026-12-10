@@ -18,23 +18,15 @@
   background: color-mix(in srgb, var(--surface, #fff) 96%, var(--section-pale));
 }
 
-.page-browser > .celebration-head,
-.page-browser > .utility-disclosure,
 .page-browser > .reading,
 .page-browser > .page-footer {
   width: min(100%, var(--missal-measure));
   margin-inline: auto;
 }
 
-.page-browser .celebration-head,
 .page-browser .reading,
 .page-browser .page-footer {
   font-family: var(--serif);
-}
-
-.page-browser .celebration-head {
-  margin-bottom: 0.8rem;
-  text-align: center;
 }
 
 .page-browser .celebration-title {
@@ -78,31 +70,6 @@ body:where(:has(> .day-reader-candidate, > .visual-reset-page)) > .site-header n
   justify-self: end;
   gap: 0.85rem;
   font-size: 0.78rem;
-}
-
-/* Settings and Notices are compact native disclosures. Their contents exist
-   in the document but do not occupy the reading face while closed. */
-.page-browser .utility-disclosure {
-  border-top: 1px solid var(--section-pale);
-  color: var(--ink-soft);
-  font-family: var(--sans);
-  font-size: 0.78rem;
-}
-
-.page-browser .utility-disclosure:last-of-type {
-  border-bottom: 1px solid var(--section-pale);
-}
-
-.page-browser .utility-disclosure > summary {
-  min-height: 2.05rem;
-  padding: 0.45rem 0.15rem;
-  cursor: pointer;
-  font-weight: 600;
-  letter-spacing: 0.03em;
-}
-
-.page-browser .utility-disclosure[open] > summary {
-  color: var(--missal-rubric);
 }
 
 .page-browser .controls,
@@ -166,10 +133,6 @@ body:where(:has(> .day-reader-candidate, > .visual-reset-page)) > .site-header n
   border-radius: 0.15rem;
 }
 
-.page-browser .field-options .field-legend {
-  margin: 0;
-}
-
 .page-browser .notices-disclosure .banner,
 .page-browser #rendered-notices {
   margin: 0;
@@ -208,37 +171,8 @@ body:where(:has(> .day-reader-candidate, > .visual-reset-page)) > .site-header n
   outline-offset: 0.18rem;
 }
 
-/* One measure throughout. Existing resolution details remain closed and, when
-   requested, follow the passage they explain instead of opening a column. */
-.page-browser .reading-annotated {
-  max-width: var(--missal-measure);
-}
-
-/* The direct-formulary entrance uses the same book page and type system, but
-   its Proper headings are the top-level landmarks rather than elements seated
-   inside an Ordinary frame. */
-.page-browser .reading-formulary {
-  max-width: var(--missal-measure);
-  padding-top: 1.25rem;
-}
-
-.page-browser .reading-formulary .proper-name {
-  margin-bottom: 1rem;
-  padding: 0.7rem 0 0;
-  border-top: 1px solid color-mix(in srgb, var(--section-line) 54%, transparent);
-  font-size: 0.95rem;
-  letter-spacing: 0.12em;
-  line-height: 1.45;
-  text-align: left;
-}
-
-.page-browser .reading-formulary .proper-ref {
-  margin-top: 0.24rem;
-  font-size: 0.72em;
-  line-height: 1.4;
-  text-align: left;
-}
-
+/* Existing resolution details remain closed and, when requested, follow the
+   passage they explain instead of opening a column. */
 .page-browser .annotated {
   display: block;
   margin-bottom: 0;
@@ -642,10 +576,6 @@ body:where(:has(> .day-reader-candidate, > .visual-reset-page)) > .site-header n
     font-size: clamp(1.55rem, 7vw, 1.85rem);
   }
 
-  .page-browser .celebration-head {
-    margin-bottom: 0.55rem;
-  }
-
   .page-browser .controls {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -679,11 +609,6 @@ body:where(:has(> .day-reader-candidate, > .visual-reset-page)) > .site-header n
 
   .page-browser .entry-meta {
     font-size: 0.69rem;
-  }
-
-  .page-browser .utility-disclosure > summary {
-    min-height: 1.85rem;
-    padding-block: 0.35rem;
   }
 
   .page-browser .contents-disclosure > nav {
@@ -755,7 +680,6 @@ body:where(:has(> .day-reader-candidate, > .visual-reset-page)) > .site-header n
     background: #fff;
   }
 
-  .page-browser > .utility-disclosure,
   .page-browser > .page-footer,
   .page-browser .mass-choice {
     display: none;
@@ -768,11 +692,6 @@ body:where(:has(> .day-reader-candidate, > .visual-reset-page)) > .site-header n
   .page-browser .proper-placement-toggle,
   .page-browser .proper-placement-note {
     display: none !important;
-  }
-
-  .page-browser > .celebration-head {
-    width: auto;
-    margin: 0 0 1.4rem;
   }
 
   .page-browser .celebration-title {

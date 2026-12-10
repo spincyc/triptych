@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.theodoret-of-cyrus.interpretatio-in-psalmos.2026-sophia-scriptura-pg80-greek.complete-normalized-41352a32"
+edition_id = "edition.theodoret-of-cyrus.interpretatio-in-psalmos.2026-sophia-scriptura-pg80-greek"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "J.-P. Migne, ed., Patrologia Graeca 80 (Paris, 1864), cols. 857–1997 (reprinting J. L. Schulze's Halle edition), is in the public domain in the United States. Sophia Scriptura publishes an OCR Greek transcription (Bayerische Staatsbibliothek page images, Greek column only) and dedicates its data, notes, and presentation to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/theodoret-interpretatio-psalmos/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/theodoret-interpretatio-psalmos/read/"
+provenance = "Complete 1,932-section published Greek expression of Theodoret of Cyrus's Interpretatio in Psalmos (Prologue 0 and all 150 Psalms, sections 1.1–150.4, PG 80 cols. 857–1995), extracted from the downloaded Sophia Scriptura JSON in exact natural reading order verified against index HTML. One UTF-8 LF-terminated physical line per paragraph (1932 lines across 1,932 sections) without added modern headings or notes."
+retrieved = "2026-12-08"
+sha256 = "41352a328083acae47fe46e0e6e7b24bf45f4ce67cfc33fca65c22036a928da2"
+byte_size = 2337097
+path = "src/sources/works/theodoret-of-cyrus/interpretatio-in-psalmos/editions/2026-sophia-scriptura-pg80-greek/artifacts/complete-normalized-41352a32/source.txt"
+derived_from = "artifact.theodoret-of-cyrus.interpretatio-in-psalmos.2026-sophia-scriptura-pg80-greek.complete-greek-json-8926c735"
+transformation = "Extract the Greek 'o' field for all 1,932 sections in natural reading order (0; 1.1–150.4) from the tracked raw Greek JSON artifact and normalize internal whitespace within each paragraph to one UTF-8 LF-terminated physical line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

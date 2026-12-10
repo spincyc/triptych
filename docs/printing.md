@@ -25,8 +25,11 @@ of the page, which typesets the edition without leaving the page: a small
 progress bar appears beside the link, and the PDF downloads when it is ready.
 Cancel it from that popover. Open the link in a new tab to use the print
 page instead, and select **Generate PDF** there; opening or reloading the print
-page does not start it. The library's tables link each document's page, not its
-PDF: open the document, then use its Generate PDF action. The selected edition includes its own notes,
+page does not start it. For works that have a web reader, the library's tables
+link that reader page, where **Generate PDF** sits in the toolbar; for PDF-only
+editions (such as altar server guides, flash/cue cards, workbooks, and 1962
+sanctuary pictorial dictionaries), the main link triggers **Generate PDF** in
+place directly instead of sending you to an intermediate print page. The selected edition includes its own notes,
 appendices, references, revision and rights notices. Companions, such as a
 proper's concise study or homily, select their own TeX entrypoint.
 

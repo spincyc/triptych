@@ -370,7 +370,7 @@ def generate(root: Path, out: Path, product_ids=None, *, environment=None, cache
             name: index
             for index, name in enumerate((
                 "web-editions", "act-history", "propers", "documents",
-                "sources", "catena", "encyclicals", "readings", "paragraphs", "law",
+                "sources", "catena", "encyclicals", "readings", "paragraphs",
             ))
         }
         order = sorted(selected, key=lambda recipe: priority.get(recipe["id"], len(priority)))

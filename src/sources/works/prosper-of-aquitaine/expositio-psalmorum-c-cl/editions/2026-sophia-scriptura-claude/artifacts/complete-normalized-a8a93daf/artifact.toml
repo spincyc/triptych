@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.prosper-of-aquitaine.expositio-psalmorum-c-cl.2026-sophia-scriptura-claude.complete-normalized-a8a93daf"
+edition_id = "edition.prosper-of-aquitaine.expositio-psalmorum-c-cl.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its English translation by Claude (Anthropic), notes, and structured data to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Translated from the digital Latin text of J.-P. Migne, ed., Patrologiae cursus completus, series Latina, vol. 51 (Paris, 1846), cols. 277–426. https://sophiascriptura.com/fathers/prosper-expositio-psalmorum/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/prosper-expositio-psalmorum/read/"
+provenance = "Complete 79-section published expression of Prosper of Aquitaine's Expositio Psalmorum C–CL (100.1–150.1, Migne PL 51 cols. 277–426) extracted from the tracked raw language-specific JSON artifact, one section per UTF-8 physical line without added editorial headings or notes."
+retrieved = "2026-12-08"
+sha256 = "a8a93daf2ef7df09e7fc43178bb6bf2f25c6798c0055b8e545da5a3e9a985d1a"
+byte_size = 418420
+path = "src/sources/works/prosper-of-aquitaine/expositio-psalmorum-c-cl/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-a8a93daf/source.txt"
+derived_from = "artifact.prosper-of-aquitaine.expositio-psalmorum-c-cl.2026-sophia-scriptura-claude.complete-english-json-eecf8f9d"
+transformation = "Extract the English 't' field for all 79 sections in exact numerical order (100.1–150.1) from the tracked raw English JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated physical line per section without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

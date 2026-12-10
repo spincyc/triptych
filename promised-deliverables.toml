@@ -40,6 +40,78 @@ state = "in_progress"
   evidence = ["PROJECT-WORK.md", "release/browser-products.json"]
 
 [[deliverables]]
+id = "story-of-salvation-calendars-2026-12-09"
+owner = "PROJECT-WORK.md"
+promise = "Perform an independent full cold review of The Story of Salvation (appropriateness, pace, structure, and UI quality), remediate all findings across the reading plan, tooling, and web/print UI, and publish yearly 12-month subscribable .ics calendars (2026-2036) for every level with full public-domain Douay-Rheims Scripture embedded cleanly inside each calendar entry."
+state = "complete"
+
+  [[deliverables.requirements]]
+  id = "story-of-salvation-cold-review"
+  criterion = "An independent blind-reader cold review audits appropriateness, pace, structure, editorial register, and web/print UI across all tracked Story of Salvation sources and records every finding and disposition."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md", "workflows/reviews/story-of-salvation-2026-12-09/cold-review.md"]
+
+  [[deliverables.requirements]]
+  id = "story-of-salvation-plan-remediation"
+  criterion = "src/sources/reading-plans/narrative-spine.yaml, tools/reading-plan, tools/typeset-bible, scripts/_print_catalog.py, docs/reading-and-commentary.md, and library/scripture.md remediate all content, chronology, pace, cross-edition, and editorial findings with exact 48/120/365 cumulative tiers and pass their tests and examples."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md", "src/sources/reading-plans/narrative-spine.yaml", "tools/reading-plan", "tools/typeset-bible", "scripts/_print_catalog.py"]
+
+  [[deliverables.requirements]]
+  id = "story-of-salvation-ui-remediation"
+  criterion = "src/web/browser/scripture/*, src/web/browser/shared/browser-core.{js,css}, and release/public-alpha/assets/site.css remediate all blocking and substantive UI defects (edition_loci/refused, Back-button loop, doubled article, fail-closed deep links, select deadlock, biblical paragraphs, mobile chrome, translation persistence, Catena links) and pass browser tests."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md", "src/web/browser/scripture/track.js", "src/web/browser/scripture/plan-model.js", "tools/tests/test_scripture_browser_fixes.py"]
+
+  [[deliverables.requirements]]
+  id = "story-of-salvation-ics-and-site"
+  criterion = "Registered tool tools/reading-plan-ics and scripts/_reading_plan_ics.py emit strict RFC 5545 CRLF yearly 12-month embedded-text .ics feeds (2026-2036) with <=7,600-char part splitting and <1 MB Google-Calendar-safe feeds integrated into tools/public-alpha at scripture/calendars/index.html, passing all local deployment and verification gates."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md", "scripts/_reading_plan_ics.py", "tools/reading-plan-ics", "tools/public-alpha", "Makefile", "release/public-alpha.json"]
+
+  [[deliverables.requirements]]
+  id = "story-of-salvation-main-and-pages"
+  criterion = "Upon maintainer authorization, rebase cleanly onto origin/main, push fast-forward to origin/main, and confirm the GitHub Pages deployment succeeds."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md"]
+
+[[deliverables]]
+id = "claude-advent4-major-fixes-2026-12-09"
+owner = "PROJECT-WORK.md"
+promise = "Fix the major issues left standing by the Claude Fourth Sunday of Advent work, as the maintainer asked on 2026-12-09: the errors of fact, quotation, attribution, doctrine and rights in the published Claude 1962 and postconciliar Year B leaves, through reviewed revision runs, with the shared Claude records and the inherited test failures that are ours to fix, then reconcile with main and publish."
+state = "in_progress"
+
+  [[deliverables.requirements]]
+  id = "claude-advent4-major-fixes-records"
+  criterion = "The shared Claude formulary record no longer summarises Preface II with 'bore' or the approved English clause, and every published lane author resolves in author-standing-v1.toml, each row's basis read from sources fetched whole."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md", "src/sources/inventories/author-standing-v1.toml"]
+
+  [[deliverables.requirements]]
+  id = "claude-advent4-major-fixes-tlm"
+  criterion = "A proper-study version-21 revision run of the Claude 1962 Fourth Sunday of Advent leaf reaches ACCEPTED with every required fresh cold review, repairs the thirteen major advisories its handoff names or records why one stands, and is archived in the leaf with a cycles record."
+  status = "open"
+  evidence = ["PROJECT-WORK.md", "workflows/reviews/claude-1962-04-revision-2026-12-09/HANDOFF.md", "workflows/reviews/claude-1962-04-revision-2026-12-09/CYCLES.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-advent4-major-fixes-pc-s04"
+  criterion = "A proper-study version-21 revision run of the Claude postconciliar Fourth Sunday of Advent, Year B leaf reaches ACCEPTED with every required fresh cold review, repairs the six major advisories its handoff names or records why one stands, and is archived in the leaf with a cycles record."
+  status = "open"
+  evidence = ["PROJECT-WORK.md", "workflows/reviews/claude-pc-s04-second-revision-2026-12-09/HANDOFF.md", "workflows/reviews/claude-pc-s04-second-revision-2026-12-09/CYCLES.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-advent4-major-fixes-tests"
+  criterion = "Each inherited failing test in the proper-components, synthesis-preflight and chronology suites is diagnosed with its introducing commit, and fixed where the fix is a test correction or a shared Claude record; the rest are recorded with the authority they need."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-advent4-major-fixes-live"
+  criterion = "The work reaches origin/main as a fast-forward after the deploy gates pass locally, the Pages run succeeds, and the live readers and print pages it changed match the local site build."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md"]
+
+[[deliverables]]
 id = "calendar-ics-feeds-2026-12-08"
 owner = "PROJECT-WORK.md"
 promise = "Create yearly 12-month subscribable iCalendar (.ics) calendar entries and generator tooling for the 1962 Roman Missal and Postconciliar Roman Missal calendars covering the next 10 years (2026-2036), with each day's primary feast and every secondary feast, source-grounded biographical blurbs on the saints, and byte-verified public-domain meditations from Church Fathers, saints, and renowned spiritual authors, reviewed by independent cold review and reconciled/pushed to main."

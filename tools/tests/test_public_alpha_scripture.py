@@ -179,6 +179,38 @@ class PublicAlphaScriptureTest(unittest.TestCase):
         with self.assertRaisesRegex(self.tool.ReleaseError, "quarantined English body"):
             self.tool.web_data_files()
 
+    def test_verify_links_validates_scripture_track_state_fragments(self) -> None:
+        site = self.root / "site-check"
+        (site / "scripture").mkdir(parents=True)
+        (site / "reading-plans/narrative-spine-story-douay-rheims").mkdir(parents=True)
+        (site / "browse/structure/readings").mkdir(parents=True)
+        (site / "scripture/track.html").write_text("<html><body><main id='reading'></main></body></html>", encoding="utf-8")
+        (site / "browse/structure/readings/narrative-spine.json").write_text(json.dumps({
+            "tiers": {"landmarks": {}, "story": {}, "full-account": {}},
+            "periods": [{"key": "early-world", "readings": [{"order": 1}]}],
+        }), encoding="utf-8")
+        (site / "browse/bibles.json").write_text(json.dumps({
+            "bibles": [{"id": "douay-rheims"}],
+        }), encoding="utf-8")
+        part = site / "reading-plans/narrative-spine-story-douay-rheims/period-early-world.html"
+        part.write_text(
+            '<html><body>'
+            '<a href="../../scripture/track.html#tier=story&amp;period=early-world&amp;bible=douay-rheims">OK</a>'
+            '</body></html>',
+            encoding="utf-8",
+        )
+        self.assertEqual(self.tool.verify_links(site), [])
+        part.write_text(
+            '<html><body>'
+            '<a href="../../scripture/track.html#tier=story&amp;period=no-such&amp;bible=douay-rheims">Bad</a>'
+            '<a href="../../scripture/track.html#tier=story&amp;period=early-world&amp;bible=nabre">Bad2</a>'
+            '</body></html>',
+            encoding="utf-8",
+        )
+        errors = self.tool.verify_links(site)
+        self.assertEqual(len(errors), 2)
+        self.assertTrue(all("missing fragment target" in err for err in errors))
+
 
 if __name__ == "__main__":
     unittest.main()

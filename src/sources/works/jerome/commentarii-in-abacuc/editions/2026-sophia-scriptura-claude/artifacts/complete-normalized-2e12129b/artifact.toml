@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.jerome.commentarii-in-abacuc.2026-sophia-scriptura-claude.complete-normalized-2e12129b"
+edition_id = "edition.jerome.commentarii-in-abacuc.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its English translation by Claude (Anthropic), notes, and structured data to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Translated from the published Latin text of Migne, Patrologia Latina 25 (PL 25:1335a–1402a). https://sophiascriptura.com/fathers/jerome-commentarii-abacuc/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/jerome-commentarii-abacuc/read/"
+provenance = "Complete 28-unit published expression of Commentariorum in Abacuc prophetam libri duo ad Chromatium (PL 25:1335a–1402a) extracted from the tracked raw language-specific JSON artifact, one paragraph per UTF-8 physical line without added modern headings or notes."
+retrieved = "2026-12-08"
+sha256 = "2e12129bb614640436b172210df5e9b71a204c00573058c44137dc9bb1255f42"
+byte_size = 186124
+path = "src/sources/works/jerome/commentarii-in-abacuc/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-2e12129b/source.txt"
+derived_from = "artifact.jerome.commentarii-in-abacuc.2026-sophia-scriptura-claude.complete-english-json-5f130445"
+transformation = "Extract the English 't' field for all 28 units in canonical reading order from the tracked raw English JSON artifact, splitting on line breaks into one UTF-8 LF-terminated physical line per paragraph and normalizing internal horizontal whitespace without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

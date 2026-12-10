@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.cyril-of-alexandria.commentarius-in-xii-prophetas-minores.2026-sophia-scriptura-claude.complete-normalized-714bef7e"
+edition_id = "edition.cyril-of-alexandria.commentarius-in-xii-prophetas-minores.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its Claude (Anthropic) English translation, notes, and structured data to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). The underlying Greek text of J.-P. Migne, Patrologia Graeca 71–72 (Paris, 1864), is in the public domain in the United States. https://sophiascriptura.com/fathers/cyril-alexandria-prophetas-minores/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/cyril-alexandria-prophetas-minores/read/"
+provenance = "Complete 568-unit published English expression covering all Twelve Minor Prophets (Hosea 1.0.0 through Malachi 12.4.5, PG 71–72), extracted from the downloaded Sophia Scriptura text.json and verified in key inventory and natural numerical order against the HTML index. One physical UTF-8 line per paragraph (1971 lines across 568 units), preserving the published paragraph breaks without added modern headings or notes."
+retrieved = "2026-12-08"
+sha256 = "714bef7e93bdbec749847de99e5b30dd4aa20264fe6f0cae2f056451a7d4fd9d"
+byte_size = 2050242
+path = "src/sources/works/cyril-of-alexandria/commentarius-in-xii-prophetas-minores/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-714bef7e/source.txt"
+derived_from = "artifact.cyril-of-alexandria.commentarius-in-xii-prophetas-minores.2026-sophia-scriptura-claude.complete-english-json-d83dff25"
+transformation = "Extract the English 't' field for all 568 units in natural numerical reading order (1.0.0–12.4.5) from the tracked raw English JSON artifact, split on blank lines, and normalize internal whitespace within each paragraph to one UTF-8 LF-terminated physical line without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

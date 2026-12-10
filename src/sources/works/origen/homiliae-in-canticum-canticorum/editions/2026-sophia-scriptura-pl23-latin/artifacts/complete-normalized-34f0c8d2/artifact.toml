@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.origen.homiliae-in-canticum-canticorum.2026-sophia-scriptura-pl23-latin.complete-normalized-34f0c8d2"
+edition_id = "edition.origen.homiliae-in-canticum-canticorum.2026-sophia-scriptura-pl23-latin"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Jerome's ancient Latin translation and the printed text of J.-P. Migne, Patrologiae cursus completus, series Latina, vol. 23 (Paris: Garnier), cols. 1174–1196, are in the public domain; the digital Latin text presented by Sophia Scriptura is licensed under CC BY-SA 4.0. https://sophiascriptura.com/fathers/origen-homiliae-canticum/ https://creativecommons.org/licenses/by-sa/4.0/"
+rights_jurisdiction = "International"
+license = "CC-BY-SA-4.0"
+provenance = "Complete normalized Latin text of all 3 units (Jerome's preface 0 and Homilies 1–2; Migne PL 23 cols. 1174–1196, digital text CC BY-SA 4.0), one physical line per unit in natural numerical reading order."
+retrieved = "2026-12-07"
+sha256 = "34f0c8d2598692f808c705e79cfde6c4cc16339da8ef05c61ac56da34a010bec"
+byte_size = 57814
+path = "src/sources/works/origen/homiliae-in-canticum-canticorum/editions/2026-sophia-scriptura-pl23-latin/artifacts/complete-normalized-34f0c8d2/source.txt"
+indexable = true
+encoding = "utf-8"
+source_url = "https://sophiascriptura.com/fathers/origen-homiliae-canticum/read/"
+derived_from = "artifact.origen.homiliae-in-canticum-canticorum.2026-sophia-scriptura-pl23-latin.source-json-88cad683"
+transformation = "Extract the Latin text of each of the 3 units (0, 1, 2) from source.json in natural numerical order, normalize internal whitespace to single ASCII spaces without altering words, and emit one LF-terminated physical line per unit."

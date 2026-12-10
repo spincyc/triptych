@@ -1152,21 +1152,26 @@ tree or fetch binary evidence to fill a miss.
 
 ### Native print pages and source bundles
 
-Every admitted output has one print page: 281 provider outputs (including
-synthesis and homily companions), seven Bibles, 350 papal selections and six
-reading-plan volumes, 644 in all. [`_native_print.py`](../scripts/_native_print.py)
+Every admitted output has one print page: currently 441 provider outputs
+(including synthesis and homily companions), seven Bibles, 350 papal selections
+and six reading-plan volumes, 804 in all (up from 644 at the 2026-11-03
+migration). [`_native_print.py`](../scripts/_native_print.py)
 owns that admitted universe, the route rule and the page itself. Publications
 print from `print/<provider>/<output>.html`, Bibles from `print/bibles/<id>.html`,
 and a source reader's edition from its reader path under `print/`. The page is
 small and carries no edition text: title and edition or companion label, what
 Generate PDF does, the native controls, any earlier TeX PDF in the
 [print archive](../release/print-archive.json), and a link to the edition's web
-reader where one exists. Reader pages carry only a Generate PDF action that links
+reader where one exists. Reader pages carry a Generate PDF action that links
 there; a plain click generates the PDF in place from this page's selection
 ([web editions](web-editions.md#browser-printing)). Since 2026-11-04 every admitted output of an eligible or conditional
-leaf, companions included, has a web reader; the outputs of the 15 ineligible
-leaves (cards, workbooks, server guides) have no HTML reading surface, and their
-print page is their only page. The publisher refuses a build whose native
+leaf, companions included, has a web reader; the outputs of the 36 ineligible
+leaves (cards, workbooks, server guides, 1962 sanctuary dictionaries,
+quick-reference matrices) have no HTML reading surface. Since 2026-12-09
+catalogue and `/texts/` main links for those PDF-only outputs carry `?print=1`
+directly so primary clicks generate the PDF in place without landing on a stub
+page, while their `print/` page remains published as the selection manifest
+owner and new-tab/no-JS fallback. The publisher refuses a build whose native
 admissions differ from its included publications, publishable Bibles and source
 readers.
 

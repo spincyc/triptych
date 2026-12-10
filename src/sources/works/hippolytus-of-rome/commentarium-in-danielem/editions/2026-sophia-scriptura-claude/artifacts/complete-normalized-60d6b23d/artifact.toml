@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.hippolytus-of-rome.commentarium-in-danielem.2026-sophia-scriptura-claude.complete-normalized-60d6b23d"
+edition_id = "edition.hippolytus-of-rome.commentarium-in-danielem.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its English translation by Claude (Anthropic), notes, and data to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/hippolytus-in-danielem/"
+rights_jurisdiction = "International"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/hippolytus-in-danielem/read/"
+provenance = "Complete 107-unit English expression (Bonwetsch–Achelis, GCS 1 (1897)) in exact natural numerical order, preserving published paragraph breaks as individual UTF-8 lines."
+retrieved = "2026-12-08"
+sha256 = "60d6b23df9ed30416bc7927d6326907f20c7030361681402a5b9421f5e5324fc"
+byte_size = 217277
+path = "src/sources/works/hippolytus-of-rome/commentarium-in-danielem/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-60d6b23d/source.txt"
+derived_from = "artifact.hippolytus-of-rome.commentarium-in-danielem.2026-sophia-scriptura-claude.complete-english-json-97511eca"
+transformation = "Extract the English 't' field for all 107 units in exact natural numerical order from the tracked raw English JSON artifact, split on blank-line paragraph boundaries, and normalize internal whitespace to one UTF-8 LF-terminated line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

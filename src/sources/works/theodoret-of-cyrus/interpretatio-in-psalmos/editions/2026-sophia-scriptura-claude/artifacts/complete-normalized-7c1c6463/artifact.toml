@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.theodoret-of-cyrus.interpretatio-in-psalmos.2026-sophia-scriptura-claude.complete-normalized-7c1c6463"
+edition_id = "edition.theodoret-of-cyrus.interpretatio-in-psalmos.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its English translation by Claude (Anthropic), data, and notes to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/theodoret-interpretatio-psalmos/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/theodoret-interpretatio-psalmos/read/"
+provenance = "Complete 1,932-section published English expression of Theodoret of Cyrus's Interpretatio in Psalmos (Prologue 0 and all 150 Psalms, sections 1.1–150.4, PG 80 cols. 857–1995), extracted from the downloaded Sophia Scriptura JSON in exact natural reading order verified against index HTML. One UTF-8 LF-terminated physical line per paragraph (1938 lines across 1,932 sections) without added modern headings or notes."
+retrieved = "2026-12-08"
+sha256 = "7c1c6463a21129e1d220381126495e2b401705de8b0a44cbd336aff312e74a09"
+byte_size = 1205739
+path = "src/sources/works/theodoret-of-cyrus/interpretatio-in-psalmos/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-7c1c6463/source.txt"
+derived_from = "artifact.theodoret-of-cyrus.interpretatio-in-psalmos.2026-sophia-scriptura-claude.complete-english-json-f578f845"
+transformation = "Extract the English 't' field for all 1,932 sections in natural reading order (0; 1.1–150.4) from the tracked raw English JSON artifact and normalize internal whitespace within each paragraph to one UTF-8 LF-terminated physical line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.ambrose.de-helia-et-ieiunio.2026-sophia-scriptura-csel32-2-latin.complete-normalized-045b0a46"
+edition_id = "edition.ambrose.de-helia-et-ieiunio.2026-sophia-scriptura-csel32-2-latin"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_jurisdiction = "International"
+rights_basis = "Karl Schenkl, ed., Sancti Ambrosii opera, pars II, CSEL 32.2 (Vienna: F. Tempsky, 1897) printed edition (1897) is in the public domain in the United States; the digitized Latin text from OpenGreekAndLatin/csel-dev (University of Leipzig), presented on Sophia Scriptura, is licensed under CC BY-SA 4.0. https://sophiascriptura.com/fathers/ambrose-helia/ https://creativecommons.org/licenses/by-sa/4.0/"
+license = "CC-BY-SA-4.0"
+source_url = "https://sophiascriptura.com/fathers/ambrose-helia/read/"
+provenance = "Complete 85-section Latin expression (1–85) derived verbatim from the tracked raw Latin JSON artifact (85 UTF-8 LF-delimited lines, one physical line per numbered section, without added headings or notes)."
+retrieved = "2026-12-08"
+sha256 = "045b0a460ecb37d86df5f9d475cb67a50417071206cddb97de2bd6abc76d1cdd"
+byte_size = 62311
+path = "src/sources/works/ambrose/de-helia-et-ieiunio/editions/2026-sophia-scriptura-csel32-2-latin/artifacts/complete-normalized-045b0a46/source.txt"
+derived_from = "artifact.ambrose.de-helia-et-ieiunio.2026-sophia-scriptura-csel32-2-latin.complete-latin-json-938903d6"
+transformation = "Extract the Latin 'o' field for all 85 sections in ascending numerical order verified against Sophia Scriptura index HTML and normalize internal whitespace to one UTF-8 LF-terminated physical line per section without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

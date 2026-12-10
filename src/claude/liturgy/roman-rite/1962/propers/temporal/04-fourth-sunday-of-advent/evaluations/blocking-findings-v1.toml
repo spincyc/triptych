@@ -46,273 +46,122 @@ standing_findings_schema = 4
 record_type = "standing-blocking-findings"
 document = "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"
 provider = "claude"
-run_id = "525a632191b82a44"
+run_id = "307e03ee211a6724"
 workflow = "proper-study"
-workflow_version = 20
+workflow_version = 21
 stage = "web-review"
 iteration = 1
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 20
-observation_count = 8
+advisory_count = 3
+observation_count = 5
 
 [[stages]]
 stage = "homily-review"
 iteration = 1
 disposition = "PASS"
-run_id = "525a632191b82a44"
+run_id = "307e03ee211a6724"
 workflow = "proper-study"
-workflow_version = 20
+workflow_version = 21
 standing = 0
 accepted_count = 0
-advisory_count = 9
+advisory_count = 0
 observation_count = 0
 
 [[stages]]
 stage = "research-review"
-iteration = 4
+iteration = 0
 disposition = "PASS"
-run_id = "525a632191b82a44"
+run_id = "307e03ee211a6724"
 workflow = "proper-study"
-workflow_version = 20
+workflow_version = 21
 standing = 0
 accepted_count = 0
-advisory_count = 1
-observation_count = 2
+advisory_count = 0
+observation_count = 3
 
 [[stages]]
 stage = "study-review"
-iteration = 3
+iteration = 2
 disposition = "PASS"
-run_id = "525a632191b82a44"
+run_id = "307e03ee211a6724"
 workflow = "proper-study"
-workflow_version = 20
+workflow_version = 21
 standing = 0
 accepted_count = 0
-advisory_count = 4
-observation_count = 2
+advisory_count = 1
+observation_count = 1
 
 [[stages]]
 stage = "synthesis-review"
 iteration = 1
 disposition = "PASS"
-run_id = "525a632191b82a44"
+run_id = "307e03ee211a6724"
 workflow = "proper-study"
-workflow_version = 20
+workflow_version = 21
 standing = 0
 accepted_count = 0
-advisory_count = 4
+advisory_count = 1
 observation_count = 1
 
 [[stages]]
 stage = "web-review"
 iteration = 1
 disposition = "PASS"
-run_id = "525a632191b82a44"
+run_id = "307e03ee211a6724"
 workflow = "proper-study"
-workflow_version = 20
+workflow_version = 21
 standing = 0
 accepted_count = 0
-advisory_count = 2
-observation_count = 3
-
-[[advisories]]
-stage = "homily-review"
-id = "HOM-001"
-severity = "advisory"
-location = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/homily/10-homily.tex lines 83-85 (Collect quotation)"
-problem = "The Collect is quoted as what 'we prayed', in two fragments either side of those words, and a clause is silently missing between them. Lasance (1945, p. 130; propers/verified.md, English; propers/retrieved.txt line 460; sections/05-appointed-texts.tex lines 54-56) reads 'Bestir, O Lord, Thy might, we beseech thee, and come; and with great power come to our aid, that, by the help of Thy grace, ...'. The speech drops 'and with great power come to our aid' with no mark, though it later asks the Lord 'to come with his power' (lines 86 and 112), which is the clause it dropped. Re-checked in this iteration; the body is unchanged since homily review iteration 0 raised it."
-required_result = "Restore the clause inside the quotation: \"``Bestir, O Lord, Thy might, we beseech thee, and come; and with great power come to our aid,'' we prayed, ``that, by the help of Thy grace, that which is hindered by our sins may be hastened by Thy merciful forgiveness.''\" (8 words more), and update the word count in the note and the production audit. Alternatively close the quotation at 'and come' and give the rest outside quotation marks."
-
-[[advisories]]
-stage = "homily-review"
-id = "HOM-002"
-severity = "advisory"
-location = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/homily/10-homily.tex lines 92-94 (second paragraph on the Collect)"
-problem = "'What the mountain can do is what the Collect does: tell God that its sins are in the way, and ask him to come. A man who prays that prayer has begun to come down.' Heard on its own this puts the first step of conversion, the asking, in the proud man's own power. The speech has just given the right order with Anthony, grace 'comes first to the sinner' (lines 87-89; Dominica IV de Adventu 6, 'gratiae infusione, quae primo praevenit peccatorem'), and the Collect itself asks 'by the help of Thy grace'; the Church teaches that grace moves even the prayer for grace (Council of Orange, 529, canons 3-5). The sentence states the order loosely at the homily's hinge. Single instance; re-confirmed from homily review iteration 0."
-required_result = "Make the asking depend on the grace already named, for example: \"What grace moves the mountain to do is what the Collect does: tell God that its sins are in the way, and ask him to come.\" Or: \"Once grace has reached it, the mountain can do what the Collect does: ...\". Keep Anthony's order: grace first, then sorrow, confession and penance."
-
-[[advisories]]
-stage = "homily-review"
-id = "HOM-003"
-severity = "advisory"
-location = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/homily/10-homily.tex lines 34-37 (Introit and Jerome)"
-problem = "'St Jerome tells us that some read these words as a prophecy of the Lord's coming. Read in that way, ...' is accurate as far as it goes: Jerome reports both explanations of Isa 45:8 as others' (Quidam ... Cyro rege; Alii ... de adventu Domini prophetari; PL 24, cols. 459-460, verified passage record). But he gives the Cyrus explanation one sentence and develops the second in his own voice: the clouds are those of Isa 5:6 'to which the truth of God reaches', he adds Ps 84:12 'Truth is sprung out of the earth', and he answers 'I the Lord have created him' from the one who is 'a worm and a servant, sprung from the earth' (non scandalizabitur ... qui ... legerit). 'Some read ... Read in that way' holds at arm's length the reading the Church sings in this Introit and on which the speech then builds (lines 37-39, 108), the grammar named in guidance/editorial.md, 'Speaking from within the tradition'. Single instance; re-confirmed from homily review iteration 0."
-required_result = "Give the reading as Jerome develops it, without claiming it is his only one, for example: \"St Jerome sets out the reading that takes these words of the Lord's coming, and he develops it: the clouds are told to rain upon the world the Just One, and the earth to open and bring forth the Saviour.\" Keep the Cyrus explanation in the note as it stands."
-
-[[advisories]]
-stage = "homily-review"
-id = "HOM-004"
-severity = "advisory"
-location = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/homily/10-homily.tex lines 89-90 (last sentence of the Collect paragraph)"
-problem = "\"And Gregory says that harsh and angry minds are made gentle 'by the pouring in of grace from above.'\" Gregory is explaining the Gospel's 'the rough ways plain' (Hom. in Ev. 20.6: aspera in vias planas immutantur cum immites atque iracundae mentes per infusionem supernae gratiae ad lenitatem mansuetudinis redeunt). The listener last heard those words in the first paragraph, and in a paragraph about mountains the sentence can be heard as Gregory's word on the mountains. On one hearing it is an authority's sentence tied to no words of the text. Single instance; re-confirmed from homily review iteration 0."
-required_result = "Tie it to the Gospel in the same sentence, for example: \"Gregory reads the Gospel's 'rough ways plain' of harsh and angry minds, which are made gentle 'by the pouring in of grace from above.'\" Or cut the sentence and its entry in the note's quotation list."
-
-[[advisories]]
-stage = "homily-review"
-id = "HOM-005"
-severity = "advisory"
-location = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/homily/10-homily.tex lines 92-93, against lines 82-86"
-problem = "\"So it is the Lord who brings the mountain down, by coming to it\" restates what lines 82-86 have just said: 'a mountain cannot level itself. The Collect of this Mass asks the Lord to do it ... we ask him to come with his power all the same.' This breaks 'Say it once' (guidance/editorial.md, 'Say what the texts say, plainly'). Single instance; re-confirmed from homily review iteration 0. HOM-008 concerns the same hinge from the other side."
-required_result = "Cut the sentence and open the paragraph on its next step, for example with the HOM-002 rewrite: \"What grace moves the mountain to do is what the Collect does: ...\"."
-
-[[advisories]]
-stage = "homily-review"
-id = "HOM-006"
-severity = "advisory"
-location = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/homily/10-homily.tex lines 37-39 (rain kept in the low ground); src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/homily/90-note.tex lines 37-39 (the preacher's own connections)"
-problem = "The speech's own image, that the rain asked for falls on mountains and valleys alike and is kept in the low ground, has a saintly source the homily already cites and does not use. In the same section 9 where Anthony calls Mary a valley he goes on: 'Soli humiles implebuntur illa ubertate', with Lev 26:4 'Dabo vobis pluvias temporibus suis', and 'Dat Dominus pluvias, cum gratiam compunctionis infundit': only the humble will be filled, and the Lord gives rain when he pours in the grace of compunction. Checked again in this iteration in the Basilica Latin, retrieved by this reviewer on 6 December 2026. A moment the sources offered and the speech passed by (guidance/editorial.md, blind-review axis 4)."
-required_result = "Optional. Ground the rain-and-valley link in Anthony, section 9, keeping his rain (the grace of compunction) distinct from Jerome's (the Just One), record it under 'Beyond the study' with the locus, and remove the matching item from 'The preacher's own connections'. Leaving the link as the preacher's own, as the note records it now, also resolves this."
-
-[[advisories]]
-stage = "homily-review"
-id = "HOM-007"
-severity = "advisory"
-location = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/homily/10-homily.tex lines 49-50 (the Offertory)"
-problem = "\"At the Offertory we hear of someone else who was filled. The angel says to Mary, ``Hail, Mary, full of grace,''\" puts the antiphon's words into the angel's mouth. Gabriel's greeting carries no name: Douay Lk 1:28 'Hail, full of grace, the Lord is with thee' (tracked Challoner verse text), Vulgate 'Ave gratia plena'. The name is the Offertory antiphon's addition (Ave, Maria; propers/verified.md, comparison table, and Lasance's Offertory, which the note says is quoted here). The present tense 'we hear' also speaks of a chant still to come, where line 109 says of the Communion 'we will hear'. Single instance; it misleads no one about the faith, and the repair is a clause."
-required_result = "Attribute the words to the antiphon, or quote Luke. For example: \"At the Offertory we will greet Mary as the angel did, ``Hail, Mary, full of grace,'' and as Elizabeth did, ``blessed is the fruit of thy womb.''\" Or: \"The angel says to her, ``Hail, full of grace,'' and Elizabeth adds ...\" (Douay), with the note's Translations paragraph adjusted to match."
-
-[[advisories]]
-stage = "homily-review"
-id = "HOM-008"
-severity = "advisory"
-location = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/homily/10-homily.tex lines 55-56 and 64, against lines 82-83 and 92"
-problem = "The speech twice says that Paul brought the Corinthians' mountains down: 'the Epistle shows how St Paul brought them down' (lines 55-56) and 'Paul brings the Corinthians down by going down himself' (line 64). The turn to the Collect then says that 'Telling a proud man to come down does not bring him down, and a mountain cannot level itself' (lines 82-83), and 'it is the Lord who brings the mountain down' (line 92). A listener is told first that the apostle did it and then that no one but the Lord can, and the speech never says how the two fit. Gregory, whom the speech has already quoted, supplies the relation: the preacher of right faith and good works prepares the way for the Lord who comes to the hearts (Hom. in Ev. 20.3, lines 21-22 of the speech). The note lists 'that Paul brought them down by going down himself' among the preacher's own connections (lines 40-41). Single hinge; the movement stays intelligible, but the agency is stated two ways."
-required_result = "Make Paul's part the preacher's preparing of the way, so that the turn at line 82 does not contradict it. For example, lines 55-56: \"There were mountains in the church at Corinth, and in the Epistle St Paul prepares the Lord's way among them.\" Line 64: \"Paul begins by going down himself.\" Lines 82-83: \"Paul's words could prepare the way, but telling a proud man to come down does not bring him down, and a mountain cannot level itself.\" Adjust the matching item in the note's 'The preacher's own connections'."
-
-[[advisories]]
-stage = "homily-review"
-id = "HOM-009"
-severity = "advisory"
-location = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/homily/10-homily.tex lines 64-75 (the Epistle paragraph), with lines 57, 60 and 77 either side"
-problem = "In the paragraph that walks through 1 Cor 4:2-4 the explanation alternates sentence by sentence between Paul's words and a tag for Chrysostom: 'By ``man's day'' Chrysostom understands' (67), 'Chrysostom points out' (68), 'Chrysostom asks' (71), 'He answers' (72), 'Chrysostom says' (73); with 'Chrysostom describes' (57), 'Chrysostom says' (60) and 'Chrysostom also says' (77) on either side, that is eight tags in some twenty lines. Every point is accurate to Hom. in 1 Cor. XI.1-3 (NPNF, checked), the paraphrase is plain, and the preacher draws the conclusion, so this is not a lecture assembled from quotations. But a listener has to track three voices in one paragraph, which goes beyond naming a Father 'naturally when useful' (guidance/liturgy/propers-three-documents.md, 'The homily': 'give the Fathers' arguments in the preacher's own plain speech'). Confined to this passage: the Gregory paragraphs name him as they introduce his reasoning, which a listener follows."
-required_result = "Name Chrysostom once or twice where his reasoning is the point, as in the question about a clear conscience at lines 71-73, and give the rest of his explanation in the preacher's own voice; the note already credits each point to XI.1-3. Plain rewrites: line 67-68 \"By ``man's day'' Chrysostom understands the judgment of anyone at all.\" becomes \"``Man's day'' is the judgment of anyone at all.\" Lines 68-70 \"Chrysostom points out that with these words Paul takes away from himself, too, the right to pass that kind of sentence.\" becomes \"With these words Paul takes from himself, too, the right to pass that kind of sentence.\" Line 77 \"Chrysostom also says that we must indeed judge our own misdeeds ...\" becomes \"We must still judge our own misdeeds when we sin, and teachers may rebuke open and acknowledged sins, at the right time and with sorrow.\""
-
-[[advisories]]
-stage = "research-review"
-id = "RES-021"
-severity = "advisory"
-location = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/propers/retrieved.txt lines 28-30 (PULL 1, 'Boundaries shown'); outside REVIEW_SCOPE"
-problem = "The boundary note says that PDF p. 95 (printed p. 14) carries nos. 88-93 and that printed p. 15 carries nos. 94-97. The pull below it shows otherwise. The Offertory heading 'Ant. ad Offertorium ... Luc. 1, 28 94' and its whole antiphon stand at lines 77-80, before the form feed at line 81 that opens printed p. 15, whose first headings are Secreta (95) and Postcommunio (97). propers/verified.md, read on the page images, also puts no. 94 in the right column of p. 14 (line 165). So p. 14 carries nos. 88-94 and p. 15 nos. 95-97. verified.md, the controlling locator record, is right, and no reading depends on the note, but this tracked record misstates a page boundary of the controlling witness. Iteration 3 recorded the disagreement as an observation without settling it; the form feed in the pull settles it."
-required_result = "Correct the note at retrieved.txt lines 29-30 to read that printed p. 14 carries nos. 88-94 and printed p. 15 nos. 95-97, before the Vigil rubric, so that it agrees with its own pull and with verified.md. Leave the pull bytes unchanged."
+advisory_count = 1
+observation_count = 0
 
 [[advisories]]
 stage = "study-review"
-id = "STU-012"
+id = "STU-018"
 severity = "advisory"
-location = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/20-rain-and-earth.tex lines 27-31, 134 and 184-186"
-problem = "The first interpretation has three isolated slips, each of a different kind. (1) Lines 27-28: 'The second, which he expounds at greater length, rests on the Latin word.' In Jerome's comment (In Is. XIII on 45:8, PL 24 cols. 459-460), the clouds of the prophecy of the Lord's coming are bidden to rain 'justum sive justitiam', the just one or justice. He does not ground that explanation on iustum, and the study's next clause says that he keeps both words. That the Christological reading rests on the person is the study's own judgment (research/interpretations.md, reading 1, 'Difficulty and disagreement'). This sentence credits that judgment to Jerome's explanation, at the textual difficulty on which the interpretation turns. (2) Lines 184-186, the moral sense: 'she gave that agreement by believing what she had read before she knew how it would be done (Ambrose, II.18).' The agreement is Bernard's concordia (III.4), and joining it to Ambrose's account of her belief is the study's link. The body states that link with care at lines 122-124 ('Mary's will agreed with God's when, in Ambrose's account, she believed ...'). The compressed sense puts the whole clause under Ambrose's locus. It also cites II.18, which says only that she had read that a virgin would bear and had not read how. Her believing is in II.15 ('Legerat hoc Maria, ideo credidit futurum') and II.17. (3) Line 134: 'The earth does not make the rain;' denies something nobody holds, only to lead into the point that the earth merely opens. Each slip is isolated, and none misleads the reader about the interpretation's argument, so each is advisory."
-required_result = "Credit Jerome and Ambrose only with what their loci say, and state the study's links in its own voice. For example: (1) Cut the sentence 'The second, which he expounds at greater length, rests on the Latin word.' and write: 'The Latin Bible asks for a person, iustum, \"the just one,\" where the Septuagint, which Jerome gives in Latin beside it, asks for \"justice\"; in the second explanation Jerome keeps both: the clouds rain \"the just one, or justice.\" The Introit sings only the person.' (2) '... with Mary so fully that he took her flesh (Bernard, III.4). Mary believed what she had read before she knew how it would be done (Ambrose, II.15, 18), and in that belief her will agreed with his.' (3) Cut the clause and begin: 'The earth is asked only to open and bud forth once the heavens have rained on it.'"
-
-[[advisories]]
-stage = "study-review"
-id = "STU-013"
-severity = "advisory"
-location = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/proper-components.toml, [[lanes]] key judge-and-sight, authors; compare src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/40-judge-and-sight.tex lines 90-92"
-problem = "The manifest's own comment says that `authors` names the authors an interpretation cites, and this round removed Guéranger from two lanes on that ground (STU-011). The opposite gap remains. Lines 90-92 of sections/40-judge-and-sight.tex cite 'the Catena aurea of St Thomas Aquinas' for the order in which it gives Chrysostom, Cyril and Gregory on Lk 3:6, and the References list the Catena under Aquinas. The authors of lane judge-and-sight do not name Thomas Aquinas. The Claude Second Sunday of Advent manifest, which cites the Catena, lists him. Nothing reader-facing is affected."
-required_result = "Add \"Thomas Aquinas\", the name src/sources/inventories/author-standing-v1.toml uses, to the authors of lane judge-and-sight and leave carrying_authors unchanged. Alternatively, say in the manifest comment that a compiler cited only for the order of a catena's extracts is not listed."
-
-[[advisories]]
-stage = "study-review"
-id = "STU-014"
-severity = "advisory"
-location = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/40-judge-and-sight.tex lines 133-136 (Schuster on the Introit's dew, subsection 'The coming asked for'); outside REVIEW_SCOPE"
-problem = "The quotation reads ``like a little plant, which, watered by the dews of heaven \\ldots{} grows and flourishes.'' Schuster's English (The Sacramentary, vol. 1, p. 353; the registered Burns Oates machine text, source.txt lines 19797-19799) reads: 'it rather resembles a little plant, which, watered by the dews of heaven and kissed by the warm rays of the day-star, grows and flourishes in despite of every obstacle.' The word 'like' is the study's and stands inside his quotation marks. The meaning is unchanged. A scan of every quotation in the study against its bound sources found no other altered wording. The synthesis review recorded the same slip in the concise study (SYN-001) and asked for the expansive lane to be corrected when next revised, but no study record carried it."
-required_result = "Keep the comparison word outside the quotation, for example: 'the kingdom, he says, ``resembles a little plant, which, watered by the dews of heaven \\ldots{} grows and flourishes''', or: 'the kingdom grows like ``a little plant, which, watered by the dews of heaven \\ldots{} grows and flourishes.''' Change nothing else in the paragraph."
-
-[[advisories]]
-stage = "study-review"
-id = "STU-015"
-severity = "advisory"
-location = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/generation-metadata.tex line 2 (the author-study contribution); compare src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/production-review.md, entries 'Author-study, iteration 1', 'iteration 2' and 'iteration 3'"
-problem = "The contribution record describes the study's authorship only as 'author-study iteration 0: the expansive study, its manifests and its three interpretations'. The production record shows that author-study iterations 1, 2 and 3 of the same run revised the study, each by a fresh dispatch: the repairs after study review iterations 0 and 1 and after web review iteration 0 (WEB-001). guidance/editorial.md, 'Audit records and generation metadata', calls the declarations 'the complete tracked audit record', and the contract asks that actual model contributions be recorded. The sibling Claude 1962 Advent leaves (01, 02 and 03) record each author-study iteration. Nothing reader-facing is affected, and no model, qualifier or runtime fact is wrong; the record omits three contributions."
-required_result = "Record the three revisions. Either extend the existing description to name author-study iterations 0 to 3 (the expansive study and its repairs after study review iterations 0 and 1 and web review iteration 0), or append one \\AIModelContribution per iteration, adjacent to the iteration-0 line, in the form the 01-03 Advent leaves use. Give each the qualifiers its dispatch actually exposed, and keep the derive-synthesis and derive-homily lines unchanged."
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/10-each-element.tex lines 75-76 (subsection 'Alleluia: a plea in the words of the prophets', first sentence)"
+problem = "'Every phrase of the Alleluia's verse can be found in Scripture: “come,” “do not delay,” “thy people Israel.”' claims more than the research found. propers/verified.md (lines 232-237, the note on the Alleluia verse) records its clauses as 'echoes only' of Hab 2:3, Heb 10:37, Ps 39:18, Ps 69:6 and Dan 9:19, and calls plebis tuæ Israël 'common psalm language'. research/context.md (line 356) records that no verse of the Clementine carries noli tardare or relaxa facinora. In this review a search of the 73 tracked Clementine verse texts found no form of relaxa at all. The setting's next sentence then turns to that very clause, reláxa, 'loose', the crimes, so a reader takes 'every phrase' to include it. The Lasance English comes closer: the Douay has 'forgive the sin of thy people Israel' (3 Kgs 8:34) and 'delay not' (Dan 9:19). But the research records neither, and the sentence is about the verse the Missal sings. The note under the Alleluia in 'The Appointed Texts' (05:136-139) states the matter correctly: the clauses 'recall' those verses. This round reworded the sentence from 'The verse of the Alleluia is not a verse of Scripture, but every phrase of it can be found there', which made the same claim. The slip is isolated, and it misleads a reader only about how much of the chant is Scripture's own wording."
+required_result = "Say no more than the research records, in the setting's own words, and do not restate the note under the text. For example: 'The verse's “come” and “do not delay” echo the prophets and the psalms, and “thy people Israel” is the psalms' language.' Or cut the sentence and begin the paragraph with Schuster: 'Schuster says that the verse “makes us feel all the loving eagerness …”'. Keep the stronger claim only if research first records the loci that support it, for the Latin clauses as well as the English."
 
 [[advisories]]
 stage = "synthesis-review"
-id = "SYN-002"
+id = "SYN-007"
 severity = "advisory"
-location = "sections/concise/02-overview.tex lines 16-18 (Allegorical row)"
-problem = "Unrepaired from iteration 0. The sentence 'In the faith of the Mediator the humble Gentiles are filled with grace, and Judaea loses what it was proud of.' carries no attribution. It is Gregory's (Hom. in Ev. 20.3: 'in fide Mediatoris Dei et hominum hominis Christi Jesu et gentilitas plenitudinem gratiae accepit, et Judaea per errorem perfidiae hoc unde tumebat perdidit'). The '(Gregory)' that follows is attached only to 'The salvation of God is Christ.' A Father's allegory therefore stands in the study's own voice, against the file's own rule (header comment, lines 2-3) that each author is named beside the clause he states."
-required_result = "Attribute the clause to Gregory, for example: 'In the faith of the Mediator the Gentiles receive the fullness of grace, and Judaea loses what it was proud of (Gregory).' Or merge the two Gregory clauses into one attributed sentence: 'In the faith of the Mediator the humble Gentiles are filled with grace and Judaea loses what it was proud of; the salvation of God is Christ (Gregory).'"
-
-[[advisories]]
-stage = "synthesis-review"
-id = "SYN-003"
-severity = "advisory"
-location = "sections/concise/10-commentary.tex lines 103-104, restating sections/concise/04-themes.tex lines 82-83"
-problem = "Unrepaired from iteration 0. The themes pages already state that Isaiah's Latin says every valley 'shall be exalted' and Luke's that it 'shall be filled'. The commentary paragraph opens by stating the same textual fact again before it turns to how Gregory, Anthony and Chrysostom use it. This is an isolated restatement; the rest of the commentary develops reasoning beyond the themes pages."
-required_result = "Open the paragraph on what the authors do with the difference, without restating it. For example: 'Gregory and Anthony, like Chrysostom, comment on Luke's \\emph{filled}, and Gregory's account keeps Isaiah's \\emph{exalted} as well, since the saying of the Lord he quotes ends, ``he that humbleth himself shall be exalted.''' Or: 'All three comment on Luke's word; Gregory alone keeps Isaiah's too, since ...'"
-
-[[advisories]]
-stage = "synthesis-review"
-id = "SYN-004"
-severity = "advisory"
-location = "sections/concise/02-overview.tex lines 24-25 (Anagogical row)"
-problem = "The row says, under Ambrose's name, that Christ the flower of Mary 'bears fruit in us now and will be restored by the resurrection of the body (Ambrose).' Ambrose's sentence (Exp. in Lc. II.24, checked in the registered Latin) is in the present throughout: 'nunc floret, nunc fructificat in nobis, nunc rediviva corporis resurrectione reparatur'. The expansive study's anagogical sense (sections/20-rain-and-earth.tex lines 189-190) and the concise commentary (sections/concise/10-commentary.tex lines 343-345) both keep his present, 'now is restored'. Only the page-1 row gives him a future tense. The interpretation's hope for the resurrection is the study's to state; the parenthesis credits the future to Ambrose. The meaning is close and a reader is little misled."
-required_result = "Keep Ambrose's present under his name, for example: 'Christ, the flower of Mary, now flowers and bears fruit in us, and is restored by the resurrection of the body (Ambrose).' Change nothing else in the row."
-
-[[advisories]]
-stage = "synthesis-review"
-id = "SYN-005"
-severity = "advisory"
-location = "sections/concise/10-commentary.tex lines 294-297 (subsection 'When all flesh shall see')"
-problem = "'The interpretation of the judgment follows Gregory, for two reasons.' announces the interpretation's own editorial choice before giving the reasons. guidance/editorial.md, 'State the finding, not the process that produced it', names 'the reason one emphasis was preferred to another' as process narration. The two reasons that follow are claims about Gregory and Anthony and stand without the announcement. The sentence is carried over from the expansive study, where the web review recorded the same sentence as WEB-002 (sections/40-judge-and-sight.tex lines 98-101). It is the only such sentence in the concise study."
-required_result = "Drop the announcement and state what the interpretation takes, with the reasons as claims about the sources. For example: 'The interpretation of the judgment takes Gregory's explanation, which makes the Gospel's last line speak of the same time as the Epistle's ``until the Lord come''; Anthony, preaching on the two lessons, set them side by side in that sense.' Keep every attribution and keep the preceding account of Chrysostom's and Cyril's position. If the expansive study's sentence is repaired under WEB-002, keep the two in agreement."
+location = "sections/concise/04-themes.tex lines 63-64 (first sentence of the Alleluia paragraph)"
+problem = "\"The verse of the Alleluia is not a verse of Scripture, though every phrase of it can be found there\" claims more than the evidence holds. propers/verified.md (Alleluia, lines 232-237) records that the verse only echoes Scripture: Hab 2:3, Heb 10:37, Ps 39:18, Ps 69:6, Dan 9:19, with plebis tuae Israel as common psalm language. research/context.md records that no Clementine verse carries noli tardare or relaxa facinora. A search of the tracked Clementine Vulgate confirms this. The nearest verses are Heb 10:37 'veniet, et non tardabit', Hab 2:3, Ps 39:18 'ne tardaveris' and Ecclus 7:18, and nothing reads relaxa facinora or plebis tuae Israel. The next sentence turns to relaxa, so a reader takes 'every phrase' to cover that clause too. The expansive study's 05-appointed-texts.tex gets this right ('Its clauses recall Hebrews 10:37'). The same overclaim in sections/10-each-element.tex is standing advisory STU-018. This is an isolated instance, so it is advisory."
+required_result = "Make the sentence claim echoes, not presence. For example: \"The verse of the Alleluia is not a verse of Scripture, though its clauses recall the prophets and the psalms. ``Come, O Lord, and do not delay'' recalls ``he that is to come will come and will not delay'' (Hebrews 10:37).\" Alternatively, end the first sentence at 'not a verse of Scripture.' Change nothing else. If STU-018 is repaired in the same pass, the two studies should say the same thing."
 
 [[advisories]]
 stage = "web-review"
-id = "WEB-003"
+id = "WEB-006"
 severity = "advisory"
-location = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/30-way-into-the-heart.tex line 163, subsection 'What the prayers ask' (the Secret paragraph); web Markdown line 353"
-problem = "The psalm verse Anthony adds, “My heart is ready, O God,” is cited “Ps 56:8, Heb. 57:7”. Vulgate Ps 56:8 (*Paratum cor meum, Deus*; tracked Clementine Vulgate, Ps 56, v. 8) is verse 8 of Psalm 57 in the Hebrew numbering. It is 57:7 only in English Bibles that leave the psalm's title unnumbered (tracked World English Bible Catholic, Ps 57:7). Everywhere else the study gives the Hebrew verse, which is one higher where the psalm has a title: Ps 18:2 (Heb. 19:2), 79:3 (Heb. 80:3), 84:12 (Heb. 85:12), 64:14 (Heb. 65:14). The opening and the note before the appointed texts tell the reader that “Heb.” gives the Hebrew number. A reader using a Bible with that numbering who turns to 57:7 finds the verse about the net laid for the psalmist's steps. This is the only such instance."
-required_result = "Cite the verse as “Ps 56:8, Heb. 57:8”, matching the study's other Hebrew numbers. Change nothing else in the sentence."
-
-[[advisories]]
-stage = "web-review"
-id = "WEB-004"
-severity = "advisory"
-location = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/90-apparatus.tex line 78, Appendix: Scope and Qualifications, paragraph 'Rights'; web Markdown line 540"
-problem = "“The Latin is published on 17 U.S.C. 103(b) together with its public-domain antecedent” leaves the abbreviation U.S.C. (United States Code) unexpanded. guidance/editorial.md, “Translate in the sentence and expand abbreviations”, asks that every unfamiliar abbreviation be expanded at its first use in each edition, and a parish reader will not know this statute citation. It is the only unexpanded abbreviation left in the study's authored text after the WEB-001 repair expanded RG, RGMR, CMAA, PL and NPNF in the same appendix and in the References. The generated date appendix is outside this finding. The concise study's scope note (sections/concise/90-apparatus.tex line 50) has the same sentence."
-required_result = "Expand the abbreviation at its only use, for example: “The Latin is published under section 103(b) of title 17 of the United States Code (17 U.S.C. 103(b)), together with its public-domain antecedent, the Mame printing of 1922.” Change nothing else in the paragraph."
+location = "build/web/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent.md line 478 (twice); src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/generated/scriptural-date-location.tex line 21; src/sources/works/catholic-encyclopedia/volume-4/editions/new-york-1908/passages/corbett-david-usual-chronology.toml line 7 (locus); scripts/_proper_chronology_page.py source_label"
+problem = "Unchanged since iteration 0. In the generated evidence notes the Catholic Encyclopedia article is printed with two closing quotation marks, ’David, King,’, in web and print alike. The shared passage record gives the locus with straight apostrophes, \"article 'David, King,' printed p. 642\"; source_label passes it into TeX unchanged, and TeX sets a straight apostrophe as a closing quote. It is an isolated notation slip in generated text, and the leaf's authors cannot repair it: the generator is in scripts/ and the record is a shared source record whose edit moves other providers' pins."
+required_result = "The article title prints with an opening and a closing mark, ‘David, King,’ or “David, King,”, in both editions. Either the generator converts quotation marks in a locus to TeX quotes, or the shared record's locus is rewritten. The driver decides which, with the authority each needs."
 
 [[observations]]
 stage = "research-review"
-location = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/chronology-annotations.tex line 104 (Epistle, 1 Cor 4:1-5, composition row); src/sources/chronology/composition.yaml, composition.first-epistle-to-the-corinthians"
-note = "The composition row still prints only 'Proposals span A.D. 56-57' and gives no place, though 1 Cor 16:8 places the writing at Ephesus. The gap is in the shared chronology corpus, not in this leaf; iteration 3 recorded it and nothing has changed it."
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/chronology-annotations.tex line 104 (Epistle, 1 Cor 4:1-5, composition row) and lines 89, 95 and 101 (Luke composition rows), with the matching rows of chronology-table.tex; src/sources/chronology/composition.yaml, composition.first-epistle-to-the-corinthians"
+note = "Unchanged from earlier reviews. The Epistle composition row prints 'Proposals span A.D. 56-57' and no place, though 1 Cor 16:8 and the Catholic Encyclopedia article the corpus entry already cites place the writing at Ephesus; the Luke composition rows give no place and do not say that it is unknown. The gap is in the shared chronology corpus and its projection, whose repair moves other providers' pins and needs maintainer authority, so it is not research's to repair in this leaf."
 
 [[observations]]
 stage = "research-review"
-location = "workflows/fragments/proper-study/research.md lines 54-56 (passage-level difficulty test) and the research-review fragment of this packet"
-note = "Neither fragment asks research to record which witness carries each sentence of a position drawn from a catena, under which work and locus. RES-018 came from that gap: Mai's catena, the Codex Zacynthius and the Catena aurea each carried a different part of Cyril on Lk 3:6, under different work loci. This looks like a missing criterion, not a fact about this leaf."
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/chronology-annotations.tex lines 56 and 65 ('Historical setting' rows of the Introit, Ps 18:2, and the Gradual, Ps 144:18, 21), with the matching rows of chronology-table.tex"
+note = "The setting cells name a theme ('The heavens proclaim God's glory'; 'The Lord is near those who call on him in truth') with an honest 'Occasion date unresolved' rather than an occasion. This is the shared projection's generated wording, recorded already by synthesis review, and no repair owner of this run can change it."
+
+[[observations]]
+stage = "research-review"
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/source-dispositions.toml, row anthony-advent-4-latin-2026-12-09 (binding 90)"
+note = "The row's reason says section 8 joins 1 Cor 4:1 to Luke 3:2-4, and section 8 also quotes 1 Cor 4:2, but its scripture extents give only Luke 3:4-5 and 1 Cor 4:1. Row anthony-advent-4-latin (binding 62) already covers Luke 3:2-6 for the same sermon, so nothing is lost; the extents are narrower than the reason."
 
 [[observations]]
 stage = "study-review"
-location = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/proper-components.toml, [[lanes]] authors; tools/check-content-preflight (relation-coverage) and tools/check-proper-components"
-note = "In two successive study reviews, a reader found by hand that a lane's authors did not match its section: Guéranger was listed but not cited (STU-011), and Aquinas is cited but not listed (STU-013). The content preflight and the component check pass this leaf with Aquinas missing. No gate compares a lane's declared authors with the names its component cites, which looks like a missing mechanical check rather than a fact about this leaf."
-
-[[observations]]
-stage = "study-review"
-location = "workflows/fragments/proper-study/study-review.md and workflows/fragments/proper-study/review.md (register criteria); tools/check-content-preflight --check house-voice"
-note = "The unexpanded abbreviations of WEB-001 (RG, RGMR, CMAA, PL, NPNF, and 'Heb.' used both for the Letter and for Hebrew psalm numbers) passed three study reviews and the content preflight and were found only at web review. Neither review fragment names the editorial rule to expand every unfamiliar abbreviation at its first use in each independent edition, and no screen looks for it. The concise study and the homily note still print PL, NPNF and CMAA unexpanded (research/production-review.md, author-study iteration 3). This looks like a missing review criterion or check, not a fact about this leaf."
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/10-each-element.tex lines 13-15 and 123"
+note = "The pointers' removal leaves the Introit setting's Jerome sentence as a one-sentence paragraph, and the Communion setting's second paragraph opens 'Jerome treats the words one by one.' before turning to the Communion's own verb. Both are the rewrites study review iteration 1 proposed, both are accurate to Jerome (PL 24 on 45:8, 'Duplex hujus loci interpretatio est'; on 7:14 his comment goes word by word), and neither is a finding."
 
 [[observations]]
 stage = "synthesis-review"
-location = "generated/scriptural-date-location-page.tex, rows of research/chronology-table.tex for 'Epistle: 1 Cor. 4:1-5' and 'Introit: Ps. 18:2' (page 2 of the concise export)"
-note = "In the page-2 lookup, the Epistle row gives only 'Composition: The First Epistle to the Corinthians' with A.D. 56-57: it names no place of writing or of the recipients and does not say that the place is unknown, which the three-document profile asks of the table; and the Ps 18:2 'Historical setting' cell names a theme ('The heavens proclaim God's glory') rather than an occasion. Both cells are the shared projection's generated wording, which no repair owner of this run can change."
-
-[[observations]]
-stage = "web-review"
-location = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/generated/scriptural-date-location.tex, subsection 'Evidence for each date' (web Markdown lines 474-526)"
-note = "The generated evidence notes use working vocabulary (“how the corpus weighs each answer”, “No date: the chronology corpus has not yet dated this (research pending)”, “Project Gutenberg eBook 1581”, “USCCB web state (2026)”). They leave NABRE and USCCB unexpanded, and they print the Catholic Encyclopedia article as ’David, King,’ with two closing quotation marks, because the library label has straight quotes ('David, King,'). The same text appears in the PDF and the reader. scripts/_proper_chronology_page.py generates the page from the corpus and the source-library labels, and the absent-state wording is what Scripture chronology §14.1 prescribes. No stage reviews the page as prose, so no review criterion reaches this wording, which will recur in every proper that cites these sources."
-
-[[observations]]
-stage = "web-review"
-location = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/publication.toml [document.main] occasion-line; web Markdown lines 11-12"
-note = "The occasion line's print line break (\\\\) becomes <br> in the reader. In the reading column at desktop widths (checked at 1280 px), the first half wraps just before the break, so “the heart,” stands alone on a line of the title block. Twenty-one other proper leaves split an occasion line the same way, so this is a converter or site question about hard breaks in title fields, not a defect of this leaf."
-
-[[observations]]
-stage = "web-review"
-location = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/generation-metadata.tex"
-note = "The contribution record has lines for author-study iteration 0, derive-synthesis iterations 0 and 1 and derive-homily iterations 0 and 1, but none for author-study iterations 1-3. According to research/production-review.md those iterations revised the study's text, iteration 3 being the WEB-001 repair. The record is inconsistent about what counts as a separate contribution. None of this reaches the reader, who sees only the derived revision stamp."
+location = "sections/concise/04-themes.tex lines 32, 34, 56; sections/concise/10-commentary.tex lines 23, 129, 193"
+note = "The page-1 map gives psalms in Vulgate numbering with the Hebrew in parentheses (01-inventory.tex lines 10, 19, 42-43), but the body cites Psalm 18, Psalm 79, Psalm 144 and Ps 84:12 by Vulgate number alone. That is consistent with the Douay-Rheims the guide quotes, so it is not a defect here. Whether the page-1 convention should extend to citations in the prose is a house-form question no current criterion settles."

@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="The Story of Salvation — an abridged Catholic Scripture reading plan in twelve periods and three cumulative tracks, across seven Bible editions.">
 <title>The Story of Salvation</title>
 <!-- The shared machinery first, then this section's colour. Both are local;
      the page makes no external request of any kind. -->
@@ -12,59 +13,87 @@
 <body class="plan-page">
 <a class="skip-link" href="#reading">Skip to the plan</a>
 
-<header class="page-header">
-  <h1><span class="page-mark" aria-hidden="true">α</span>The Story of Salvation</h1>
-  <p class="lede" id="plan-lede">Loading the plan…</p>
-</header>
+<div class="page-header">
+  <h1>The Story of Salvation</h1>
+  <p class="lede" id="plan-lede">An abridged reading of salvation history in twelve periods and three cumulative depths.</p>
+</div>
 
 <div id="banner" class="banner" role="status" hidden></div>
 
-<main id="reading" class="reading" tabindex="-1" aria-busy="true">
-  <p class="placeholder">Loading the plan…</p>
+<main id="reading" class="reading" tabindex="-1">
+  <div id="plan-body">
+    <p class="placeholder" id="plan-placeholder">The interactive track index appears here when JavaScript is enabled.</p>
+    <noscript>
+      <p class="noscript-note">
+        JavaScript is turned off. You can read every track in full using the
+        static HTML editions below, or subscribe through a calendar feed.
+      </p>
+    </noscript>
+  </div>
+
+  <section class="calendar-subscribe" aria-labelledby="calendar-heading">
+    <h2 id="calendar-heading">Subscribe in Calendar (.ics)</h2>
+    <p>
+      Read <em>The Story of Salvation</em> directly inside Google Calendar,
+      Apple Calendar, Outlook, or Thunderbird: every calendar entry embeds the
+      full public-domain Douay-Rheims Scripture text for that reading alongside
+      its note and a link back to all seven translations, paced across the year
+      at every depth (<em>Landmarks</em> four times a month, <em>The Story</em>
+      ten times a month, <em>The Full Account</em> daily).
+    </p>
+    <p class="calendar-subscribe-action">
+      <a class="begin-link" href="calendars/index.html">Open reading plan calendars (.ics)</a>
+    </p>
+  </section>
+
+  <!-- Complete source-generated track views, separate from the selected reading. -->
+  <section class="downloads" aria-labelledby="downloads-heading">
+    <h2 id="downloads-heading">Complete track print views</h2>
+    <ul class="download-list">
+      <li>
+        <span class="download-track">Landmarks</span>
+        <a href="../reading-plans/narrative-spine-landmarks-douay-rheims.html" aria-label="Landmarks track — Douay-Rheims HTML volume">Douay-Rheims</a>
+        <a href="../reading-plans/narrative-spine-landmarks-king-james-version.html" aria-label="Landmarks track — King James HTML volume">King James</a>
+      </li>
+      <li>
+        <span class="download-track">The Story</span>
+        <a href="../reading-plans/narrative-spine-story-douay-rheims.html" aria-label="The Story track — Douay-Rheims HTML volume (contents and period pages)">Douay-Rheims</a>
+        <a href="../reading-plans/narrative-spine-story-king-james-version.html" aria-label="The Story track — King James HTML volume (contents and period pages)">King James</a>
+      </li>
+      <li>
+        <span class="download-track">The Full Account</span>
+        <a href="../reading-plans/narrative-spine-full-account-douay-rheims.html" aria-label="The Full Account track — Douay-Rheims HTML volume (contents and period pages)">Douay-Rheims</a>
+        <a href="../reading-plans/narrative-spine-full-account-king-james-version.html" aria-label="The Full Account track — King James HTML volume (contents and period pages)">King James</a>
+      </li>
+    </ul>
+    <p class="download-note">
+      The plan cites psalms by their Vulgate numbers, which the Douay-Rheims
+      prints and the King James does not. Each King James volume converts them
+      and names every reading that edition cannot carry. <em>Landmarks</em>
+      opens as a single flowed HTML volume; <em>The Story</em> and <em>The Full
+      Account</em> split online into one page per period from their volume
+      contents pages, with a single complete typeset PDF available from each
+      volume’s print action. All seven corpus Bible translations are available
+      inside the interactive track reader above.
+    </p>
+  </section>
 </main>
 
-<!-- Complete source-generated track views, separate from the selected reading. -->
-<section class="downloads" aria-labelledby="downloads-heading">
-  <h2 id="downloads-heading">Complete track print views</h2>
-  <ul class="download-list">
-    <li>
-      <span class="download-track">Landmarks</span>
-      <a href="../reading-plans/narrative-spine-landmarks-douay-rheims.html">Douay-Rheims</a>
-      <a href="../reading-plans/narrative-spine-landmarks-king-james-version.html">King James</a>
-    </li>
-    <li>
-      <span class="download-track">The Story</span>
-      <a href="../reading-plans/narrative-spine-story-douay-rheims.html">Douay-Rheims</a>
-      <a href="../reading-plans/narrative-spine-story-king-james-version.html">King James</a>
-    </li>
-    <li>
-      <span class="download-track">The Full Account</span>
-      <a href="../reading-plans/narrative-spine-full-account-douay-rheims.html">Douay-Rheims</a>
-      <a href="../reading-plans/narrative-spine-full-account-king-james-version.html">King James</a>
-    </li>
-  </ul>
-  <p class="download-note">
-    The plan cites psalms by their Vulgate numbers, which the Douay-Rheims
-    prints and the King James does not. Each King James volume converts them
-    and names every reading that edition cannot carry. These flowed views
-    contain each complete selected track; the overview print action above
-    prints only this plan overview.
-  </p>
-</section>
-
-<footer class="page-footer">
-  <p>
-    Reading by the day rather than straight through?
-    <a href="../liturgy/">The propers of the Mass</a> are a separate page,
-    <a href="../history/">How the Missal Changed</a> maps every change to the
-    Missal act by act, and
-    <a href="../texts/">Every Document</a> lists the whole corpus.
-    <a href="../sources/">The Source Library</a> holds the works this project
-    reads from, and says of each whether it may be read here.
-    <a href="../law/">The Code, Canon by Canon</a> looks a canon up by its
-    citation and shows every act that touched it.
-  </p>
-</footer>
+<div class="page-footer" role="region" aria-label="Editorial notes and navigation">
+  <nav class="page-footer-nav" aria-label="Other readers">
+    <a href="../library/scripture.html">Scripture Library</a>
+    <a href="calendars/index.html">Reading Plan Calendars (.ics)</a>
+    <a href="../catena/">Catena Omnia</a>
+    <a href="../liturgy/day.html">Today’s Missal</a>
+    <a href="../liturgy/">The Propers of the Mass</a>
+    <a href="../liturgy/calendars/index.html">Liturgical Calendars (.ics)</a>
+    <a href="../history/?view=timeline">Eucharistic Books Through History</a>
+    <a href="../law/">The Code, Canon by Canon</a>
+    <a href="../texts/">Every Document</a>
+    <a href="../sources/">The Source Library</a>
+    <a href="../encyclicals/">Papal Encyclicals</a>
+  </nav>
+</div>
 
 <script src="../shared/browser-core.js"></script>
 <script src="plan-model.js"></script>

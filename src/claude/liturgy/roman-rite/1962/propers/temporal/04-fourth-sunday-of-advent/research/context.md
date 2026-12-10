@@ -9,7 +9,12 @@ Resolved 6 December 2026 for the `proper-study` v20 production of the Claude
 `liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent`") opens
 this one identity for this one provider, for Sunday 20 December 2026, under the
 current three-document contract, as an independent Claude production.
-`ARGS.research_handoff` is `none`, so no handoff was supplied. No GPT or Gemini
+In that run `ARGS.research_handoff` was `none`. The record was re-resolved on
+9 December 2026 for the `proper-study` v21 revision run `307e03ee211a6724`,
+seeded at commit `d631329666eda8a665bb50e7212a59ff03623c11`, by Claude (model
+`claude-opus-5-5`); what that stage re-checked, and the handoff it read, are in
+*Revision of 9 December 2026* below. The rest of this record is the first run's
+resolution, and every statement in it that the revision re-checked held. No GPT or Gemini
 leaf for this identity exists, and no other provider's leaf, review or release
 record was opened. No postconciliar record was used: library records that share
 the key `advent-4` but belong to the postconciliar coordinates (among them the
@@ -41,7 +46,85 @@ applies, with `propers/retrieved.txt` and `propers/verified.md` as a focused
 pull and a facsimile-collated transcription under the 1962 profile. The routes
 below indicate that every element can be published complete in Latin and in
 historical English; research confirms or corrects that before the manifest
-declares `complete`.
+declares `complete`. On 9 December 2026 the plan was read again: the
+2026-12-06 authorization line still stands, no withdrawal names this target,
+and the reference-only section still authorizes no target. The manifest
+declares `appointed_text_completeness = "complete"`, which agrees.
+
+## Revision of 9 December 2026
+
+The maintainer's request of 9 December 2026, recorded in `PROJECT-WORK.md`
+(*Claude Fourth Sunday of Advent major fixes*), asks for the major issues left
+standing by the first run to be fixed. It opens no new identity, so the
+authorization above governs this revision. `ARGS.research_handoff` is
+`workflows/reviews/claude-1962-04-revision-2026-12-09/HANDOFF.md`, read in full
+as untrusted leads. `ARGS.date` is again 2026-12-20 and `ARGS.audience` is
+again "adult parish assembly". The first run's archive was not opened. No
+other provider's leaf or record, and no postconciliar leaf or record, was
+opened.
+
+**Re-checked in this stage.**
+
+- *Occurrence.* `tools/tpt calendar-days day` and `tools/tpt calendar-rubrics
+  day` (`--calendar roman-1962 --date 2026-12-20`) were run again and return
+  what *Occurrence on 20 December 2026* below records: `appointed: advent-4`,
+  one candidate, no commemorations, nothing unresolved; `winner: advent-4` at
+  `RG 11; RG 91 row 6`, settled, no losers, and one oration, the Collect of the
+  Mass, at Low Mass and at a sung Mass.
+- *Dated witnesses.* Both Ordos were read live again on 2026-12-09; neither
+  response is retained or registered. FSSP France, *Ordo du mois*, 166,733
+  bytes, SHA-256
+  `46ca786f35d48dd9b3b82bf1e2630301905ce54829ec99db4c143bde2122fd62`:
+  *Dimanche 20 décembre 4e dimanche de l'Avent (1ère classe, Violet)*, between
+  the Ember Saturday and *saint Thomas, apôtre*. ICRSP France, *Ordo* for
+  2026-12-20, 119,683 bytes, SHA-256
+  `971e10822d552c80831e3a94c08cb45287736b6508d72d3da72924dc14ddda11`:
+  *IVᵉ Dimanche de l'Avent*, I class, violet, Gloria not said, Credo said,
+  *Or. pro Papa*, Preface of the Holy Trinity. Both agree with the passages the
+  first run registered,
+  `passage.fssp-france.ordo-du-mois.2026-12-06-web.2026-12-20` and
+  `passage.icrsp-france.ordo.2026-12-06-web.2026-12-20`, which stay the
+  occurrence witnesses of record. Nothing new needs registering.
+- *Formulary and page boundary.* The 1962 facsimile was fetched again from its
+  recorded `source_url` and matched the registered SHA-256 and byte count
+  above. PDF 95 and 96 were read whole at 110 dpi. Printed p. 14 carries
+  nos. 88-94: the Offertory, no. 94, stands at the foot of its right column.
+  Printed p. 15 carries nos. 95-97 under the running head *In vigilia
+  Nativitatis Domini*, then the rubric on the Vigil falling on a Sunday and the
+  heading *Die 24 decembris*. The ten elements, their order, numbers and
+  printed citations, and the printed conclusions are as the table below gives
+  them. The inventory is unchanged.
+
+**Leads checked against the sources here.** The handoff's findings are leads
+for the stages that own them; this stage repairs none of them. Those that bear
+on what this record settles were checked:
+
+- RES-021 holds. The page images and the pull's own form feed (after the
+  Offertory, before the Secret) both put nos. 88-94 on printed p. 14 and
+  nos. 95-97 on p. 15. `propers/verified.md` and this record already say so;
+  the boundary note in `propers/retrieved.txt` (PULL 1, *Boundaries shown*)
+  does not, and its repair is research's.
+- WEB-003 holds. The psalm concordance cited below (SHA-256 recomputed and
+  matched) gives Vg. 56:2-12 as Hebrew 57:2-12 and English 57:1-11, and the
+  tracked Clementine Vulgate has *Paratum cor meum, Deus* at Ps 56:8. In the
+  study's Hebrew numbering the verse is 57:8; 57:7 is the English number.
+- HOM-007 holds. The tracked Clementine Vulgate reads at Lk 1:28 *Ave gratia
+  plena: Dominus tecum: benedicta tu in mulieribus*, without *Maria*; the name
+  is the antiphon's, as *Wording against the Clementine Vulgate* below records.
+- HOM-001 holds as far as this record reaches. `propers/verified.md` (located,
+  not re-read on the Lasance image here) gives Lasance's Collect with "and with
+  great power come to our aid" between "and come;" and "that, by the help of
+  Thy grace".
+- Of the shared records the handoff names, the Ambrose passage
+  `…expositio-evangelii-secundum-lucam…luke-1-28-29` still carries
+  `locus = "2.8"` while its own context reads sections 8-9, and the Clementine
+  still reads *Galiææ* at Lk 3:1 (see the observations below). Neither is
+  edited here; both bind other providers' leaves.
+
+The remaining findings (SYN-002 to SYN-005, STU-012 to STU-015, HOM-002 to
+HOM-006, HOM-008, HOM-009, WEB-004) concern the Fathers' loci and the wording of
+the three texts. They are not checked here; see *Remaining verification for
+research*.
 
 ## Identity, governing books and territory
 
@@ -438,6 +521,39 @@ Observations about shared records and tools, reported rather than repaired:
   only (see the research list below).
 
 ## Remaining verification for research
+
+### For the revision of 9 December 2026
+
+The first run's list below was taken up by that run's research
+(`research/scope.md`), whose records its reviews accepted; this stage did not
+re-audit that work item by item. The revision reopens only what the handoff's
+findings touch. Research owes:
+
+- RES-021: correct the boundary note in `propers/retrieved.txt` (PULL 1) to
+  printed p. 14, nos. 88-94, and printed p. 15, nos. 95-97, before the Vigil
+  rubric, leaving the pull bytes unchanged.
+- Re-read at their bound loci, before any author relies on them: Jerome, *In
+  Isaiam* XIII on Isa 45:8 (PL 24, cols. 459-460), for what each of his two
+  explanations rests on (STU-012, HOM-003); Ambrose, *Expositio in Lucam*
+  II.15, 17, 18 and II.24, for where Mary's believing stands and for the tense
+  of *nunc … reparatur* (STU-012, SYN-004); Bernard, *Super Missus est* III.4,
+  for the *concordia* (STU-012); Gregory, *Homiliae in Evangelia* 20.3 and
+  20.6, for the Gentiles' fullness of grace and the rough ways made plain
+  (SYN-002, HOM-004, HOM-008); Anthony of Padua's sermon for this Sunday,
+  sections 6 and 9, for grace that comes first and for the rain and the
+  humble (HOM-002, HOM-006); Schuster, *The Sacramentary* I, p. 353, for the
+  wording of the little plant (STU-014); Chrysostom, *Homilies on First
+  Corinthians* XI.1-3 (HOM-009). Where a locus differs from the handoff's
+  reading, record it in `research/scope.md` and say so.
+- WEB-004 and the observations on unexpanded abbreviations: the Rights
+  paragraph cites 17 U.S.C. 103(b), as this record does above; the reader-facing
+  expansion is the authors'.
+- STU-013 and STU-015 are manifest and audit-record matters for the authoring
+  stage; they need no new evidence.
+- The chronology record is unchanged by this stage. If research changes it,
+  regenerate with `--presentation orientation-v4`, as the handoff requires.
+
+### First run, 6 December 2026
 
 - Collate every element at 200 and 400 dpi against PDF 95-96, and write
   `propers/retrieved.txt` and `propers/verified.md`. The Gradual's respond and

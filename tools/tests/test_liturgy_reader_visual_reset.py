@@ -49,7 +49,12 @@ def instrument_tokens(css: str) -> dict[str, str]:
     root = re.search(r":root\s*\{([^}]*)\}", css, re.DOTALL)
     if root is None:
         return {}
-    return dict(re.findall(r"--([\w-]+):\s*(#[0-9a-fA-F]{6})\s*;", root.group(1)))
+    return dict(
+        re.findall(
+            r"--([\w-]+):\s*(?:var\(--[\w-]+,\s*)?(#[0-9a-fA-F]{6})\)?\s*;",
+            root.group(1),
+        )
+    )
 
 
 class LiturgyReaderVisualResetTest(unittest.TestCase):

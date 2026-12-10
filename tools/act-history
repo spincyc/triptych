@@ -88,6 +88,7 @@ import sys
 import tempfile
 import textwrap
 import tomllib
+import zlib
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
@@ -159,32 +160,67 @@ LANDING_SLICE = "latin-missal"
 DEPARTURE_KINDS = ("absent", "added", "replaced", "renamed", "moved", "reslotted", "unrecorded")
 
 # What an authentic interpretation does to the canon it interprets. These are
-# the Code's own four, not a vocabulary invented here: 1917 c. 17 §2 divides an
+# the Code's own four, not a vocabulary invented here: 1917 c. 17 §2 divided an
 # interpretation given by way of law into one that merely DECLARES words certain
-# in themselves, which needs no promulgation and is retroactive, and one that
-# RESTRICTS the law, EXTENDS it, or EXPLAINS a doubtful one, which is not
-# retroactive and must be promulgated. 1983 c. 16 §2 keeps the division. The
-# consequence is a date, so the kind must be recorded rather than averaged into
-# `an interpretation was given`.
+# in themselves (which under the 1917 Code needed no promulgation and was
+# retroactive), and one that RESTRICTS the law, EXTENDS it, or EXPLAINS a
+# doubtful one (which was not retroactive and had to be promulgated). 1983 c. 16
+# §2 keeps the fourfold division of force (retroactive vs. non-retroactive) but
+# ABROGATES the promulgation exemption: "Interpretatio authentica per modum
+# legis exhibita eandem vim habet ac lex ipsa et promulgari debet." Every
+# authentic interpretation given by way of law under the 1983 Code must be
+# promulgated. The consequence is a date and a rule of retroactivity, so the
+# kind must be recorded rather than averaged into `an interpretation was given`.
 INTERPRETATION_FORCES = ("declarative", "restrictive", "extensive", "explaining-a-doubt", "unstated")
 
 # How the Pope disposed of the decision, as the published record states it,
 # reduced to a controlled value so that it can be counted and compared.
 #
-# THIS IS NOT A FORCE AND MUST NEVER BE READ AS ONE. Under 1983 c. 16 §2 an
-# interpretation that merely declares words certain in themselves needs no
-# promulgation, while one that restricts, extends or explains a doubtful law
-# does -- so a formula saying the Pope ORDERED IT PROMULGATED bears on the
-# question and a formula saying he ORDERED IT PUBLISHED does not settle it. The
-# sources name the species nowhere, and turning the formula into a species here
-# would be this record deciding a point of canon law, which is precisely what it
-# must not do. So the formula is carried as evidence and `force` stays
-# `unstated` until somebody reads a source that says otherwise.
+# THIS IS NOT A FORCE AND MUST NEVER BE READ AS ONE. Under 1983 c. 16 §2 every
+# authentic interpretation given per modum legis must be promulgated (unlike 1917
+# c. 17 §2, which exempted merely declarative interpretations from promulgation),
+# while retroactivity still depends on whether the interpretation merely declares
+# words certain in themselves or restricts, extends, or explains a doubtful law.
+# Thus a curial formula ("publicari iussit", "confirmavit et promulgari iussit",
+# "publici iuris fieri iussit") records the publication/promulgation mandate
+# without itself naming the fourfold force species. Turning the formula into a
+# force here would be this record deciding a contested point of canon law, which
+# is precisely what it must not do. So the formula is carried as evidence and
+# `force` stays `unstated` unless an authoritative source states otherwise.
 PAPAL_ACTS = (
     "publicari-iussit",                 # ...eas publicari iussit
     "confirmavit-et-promulgari-iussit",  # ...eam confirmavit et promulgari iussit
     "publici-iuris-fieri-iussit",       # ...eam publici iuris fieri iussit
     "unstated",
+)
+
+# Optional controlled act classification for law slices, separating ordinary
+# promulgations/amendments/interpretations from rescripts and derogating acts.
+ACT_CLASSES = (
+    "codification",
+    "amendment",
+    "interpretation",
+    "rescript",
+    "derogation",
+    "edition",
+    "commission",
+)
+
+# Controlled review state for project-authored working English translations.
+TRANSLATION_STATUSES = ("working-reviewed", "working-draft", "latin-only")
+
+# Provenance-attributed cross-index relations (`[[fontes]]`).
+FONTES_RELATIONS = ("source", "parallel", "derogates", "abrogates", "replaces", "supplements", "cites")
+
+# Citation grammars for law units: modern Codes (`modern-code`) plus the six
+# collections of the classical Corpus Iuris Canonici.
+CANON_GRAMMARS = (
+    "modern-code",
+    "decretum-dist",
+    "decretum-causa",
+    "decretum-depen",
+    "decretum-decons",
+    "decretales",
 )
 
 # guidance/sources.md separates availability from review. This file's ceiling is
@@ -347,7 +383,7 @@ VOCABULARIES = {
         name="law",
         group_table="divisions",
         group_word="division",
-        group_fields=("title", "designation", "note"),
+        group_fields=("title", "latin_title", "designation", "note"),
         group_always=("title", "designation"),
         unit_word="canon",
         unit_plural="canons",
@@ -358,6 +394,18 @@ VOCABULARIES = {
         # names its own `book` overrides this; the canon-law slice names the
         # code, so a path reads `cic-1983/<division>/can-1671.txt`.
         default_book="canons",
+    ),
+    "eastern-liturgy": Vocabulary(
+        name="eastern-liturgy",
+        group_table="liturgies",
+        group_word="liturgy",
+        group_fields=("title", "tradition", "note"),
+        group_always=("title",),
+        unit_word="unit",
+        unit_plural="units",
+        withheld_label="text withheld",
+        unit_carries_establishing_act=False,
+        default_book="liturgies",
     ),
 }
 DEFAULT_VOCABULARY = "liturgy"
@@ -854,7 +902,7 @@ def _replace_directory_entry(
 # interpretation is an event, and a second one on the same canon is a second
 # row rather than a correction of the first.
 KEYED_TABLES = ("lines", "acts", "witnesses", "masses", "units")
-APPENDED_TABLES = ("departures", "interpretations")
+APPENDED_TABLES = ("departures", "interpretations", "fontes")
 
 
 def load(source: Path) -> dict:
@@ -874,10 +922,93 @@ def load(source: Path) -> dict:
     return _load(source, seen=[])
 
 
-_SOURCE_ARTIFACT_RECORDS: dict[str, dict] | None = None
+class _SourceArtifactLookup:
+    """Lazy canonical artifact lookup with full-tree fallback.
+
+    Preserves layout independence: a targeted author/slug probe is tried first
+    for speed, and any miss falls back to scanning every `artifact.toml` under
+    `SOURCE_ARTIFACTS` so non-standard layouts are never missed.
+    """
+
+    def __init__(self, root: Path) -> None:
+        self.root = root
+        self._cache: dict[str, dict] = {}
+        self._scanned_full = False
+
+    def _read_manifest(self, path: Path) -> dict | None:
+        try:
+            record = tomllib.loads(path.read_text(encoding="utf-8"))
+        except (OSError, tomllib.TOMLDecodeError) as error:
+            raise Problem(f"cannot read canonical source artifact {path}: {error}") from error
+        identifier = record.get("id")
+        if not isinstance(identifier, str) or not identifier:
+            return None
+        existing = self._cache.get(identifier)
+        if existing is not None and existing != record:
+            raise Problem(f"canonical source artifact id {identifier!r} is duplicated")
+        self._cache[identifier] = record
+        return record
+
+    def _probe(self, identifier: str) -> dict | None:
+        parts = identifier.split(".")
+        if len(parts) < 3 or parts[0] != "artifact":
+            return None
+        candidates: list[Path] = []
+        if parts[1] == "papal":
+            papal_dir = self.root / "papal-documents"
+            if papal_dir.is_dir():
+                slug_hint = parts[3] if len(parts) > 3 else parts[2]
+                short_hint = slug_hint.split("-")[-1] if "-" in slug_hint else slug_hint
+                for entry in sorted(papal_dir.iterdir()):
+                    if entry.is_dir() and (slug_hint in entry.name or short_hint in entry.name):
+                        candidates.append(entry)
+        else:
+            author_dir = self.root / parts[1]
+            if author_dir.is_dir():
+                work_dir = author_dir / parts[2]
+                if work_dir.is_dir():
+                    candidates.append(work_dir)
+                else:
+                    candidates.append(author_dir)
+        for base in candidates:
+            for path in sorted(base.rglob("artifact.toml")):
+                self._read_manifest(path)
+                if identifier in self._cache:
+                    return self._cache[identifier]
+        return None
+
+    def _scan_all(self) -> None:
+        if self._scanned_full:
+            return
+        for path in sorted(self.root.rglob("artifact.toml")):
+            self._read_manifest(path)
+        self._scanned_full = True
+
+    def get(self, identifier: str, default=None):
+        if identifier in self._cache:
+            return self._cache[identifier]
+        if self._scanned_full:
+            return default
+        found = self._probe(identifier)
+        if found is not None:
+            return found
+        self._scan_all()
+        return self._cache.get(identifier, default)
+
+    def __contains__(self, identifier: object) -> bool:
+        return isinstance(identifier, str) and self.get(identifier) is not None
+
+    def __getitem__(self, identifier: str) -> dict:
+        found = self.get(identifier)
+        if found is None:
+            raise KeyError(identifier)
+        return found
 
 
-def source_artifact_records() -> dict[str, dict]:
+_SOURCE_ARTIFACT_RECORDS: _SourceArtifactLookup | None = None
+
+
+def source_artifact_records():
     """Return canonical source-library artifact manifests by exact id.
 
     An act-history witness is a local description of a physical source.  When
@@ -889,20 +1020,50 @@ def source_artifact_records() -> dict[str, dict]:
     global _SOURCE_ARTIFACT_RECORDS
     if _SOURCE_ARTIFACT_RECORDS is not None:
         return _SOURCE_ARTIFACT_RECORDS
-    records: dict[str, dict] = {}
-    for path in SOURCE_ARTIFACTS.rglob("artifact.toml"):
-        try:
-            record = tomllib.loads(path.read_text(encoding="utf-8"))
-        except (OSError, tomllib.TOMLDecodeError) as error:
-            raise Problem(f"cannot read canonical source artifact {path}: {error}") from error
-        identifier = record.get("id")
-        if not isinstance(identifier, str) or not identifier:
-            continue
-        if identifier in records:
-            raise Problem(f"canonical source artifact id {identifier!r} is duplicated")
-        records[identifier] = record
-    _SOURCE_ARTIFACT_RECORDS = records
-    return records
+    _SOURCE_ARTIFACT_RECORDS = _SourceArtifactLookup(SOURCE_ARTIFACTS)
+    return _SOURCE_ARTIFACT_RECORDS
+
+
+def _load_shard(shard_path: Path, parent_dir: Path, vocabulary: str, seen: list[Path]) -> tuple[dict, list[str]]:
+    resolved = shard_path.resolve()
+    parent_resolved = parent_dir.resolve()
+    try:
+        resolved.relative_to(parent_resolved)
+    except ValueError:
+        raise Problem(f"includes: shard {shard_path} escapes inventory directory {parent_resolved}") from None
+    if resolved in seen:
+        raise Problem("includes: " + " -> ".join(str(step) for step in [*seen, resolved]) + " is a cycle")
+    if not resolved.exists():
+        raise Problem(f"includes: no shard at {resolved}")
+    shard = tomllib.loads(resolved.read_text(encoding="utf-8"))
+    if SCHEMA_KEY in shard and shard.get(SCHEMA_KEY) != SCHEMA_VERSION:
+        raise Problem(f"{resolved}: {SCHEMA_KEY} must be {SCHEMA_VERSION}")
+    shard_vocab = shard.get("vocabulary")
+    if shard_vocab and str(shard_vocab) != vocabulary:
+        raise Problem(f"{resolved}: shard vocabulary {shard_vocab!r} disagrees with {vocabulary!r}")
+    shard.setdefault("vocabulary", vocabulary)
+    nested_includes = shard.pop("includes", None) or []
+    normalise(shard, resolved)
+    files = [str(resolved)]
+    for rel in nested_includes:
+        if not isinstance(rel, str) or not rel.strip():
+            raise Problem(f"{resolved}: includes entries must be non-empty relative paths")
+        child, child_files = _load_shard(resolved.parent / rel, parent_resolved, vocabulary, [*seen, resolved])
+        _merge_shard_into(shard, child, resolved)
+        files.extend(child_files)
+    return shard, files
+
+
+def _merge_shard_into(target: dict, shard: dict, source: Path) -> None:
+    if isinstance(shard.get("withheld"), dict):
+        reasons = target.setdefault("withheld", {})
+        for key, value in shard["withheld"].items():
+            if key in reasons and reasons[key] != value:
+                raise Problem(f"{source.name}: conflicting [withheld] definition for {key!r}")
+            reasons[key] = value
+    for table in (*KEYED_TABLES, *APPENDED_TABLES):
+        if shard.get(table):
+            target.setdefault(table, []).extend(shard[table])
 
 
 def _load(source: Path, seen: list[Path]) -> dict:
@@ -914,24 +1075,50 @@ def _load(source: Path, seen: list[Path]) -> dict:
     data = tomllib.loads(source.read_text(encoding="utf-8"))
     if data.get(SCHEMA_KEY) != SCHEMA_VERSION:
         raise Problem(f"{source}: {SCHEMA_KEY} must be {SCHEMA_VERSION}")
+    vocabulary = str(data.get("vocabulary") or DEFAULT_VOCABULARY)
+    includes = data.pop("includes", None) or []
+    if not isinstance(includes, list):
+        raise Problem(f"{source}: includes must be a list of relative paths")
     normalise(data, source)
+    loaded_files = [str(source)]
+    for rel in includes:
+        if not isinstance(rel, str) or not rel.strip():
+            raise Problem(f"{source}: includes entries must be non-empty relative paths")
+        shard, shard_files = _load_shard(source.parent / rel, source.parent, vocabulary, [*seen, source])
+        _merge_shard_into(data, shard, source)
+        loaded_files.extend(shard_files)
     resolve_withholdings(data, source)
     extends = data.pop("extends", None)
     if not extends:
-        data.update(chained([str(source)]))
+        data.update(chained(loaded_files, anchor=source.parent))
         return data
     base = _load(source.parent / extends, [*seen, source])
-    return overlay(base, data, source)
+    merged = overlay(base, data, source)
+    if len(loaded_files) > 1:
+        merged.update(chained([*base.get("source_files", []), *loaded_files], anchor=source.parent))
+    return merged
 
 
-def chained(paths: list[str]) -> dict:
+def chained(paths: list[str], *, anchor: Path | None = None) -> dict:
     """The files a slice was read from, and the names derived from them.
 
     One fact and not two. `plate` hashes the files to pin the edition it drew
     and everything else names them, and a hand-kept list of names beside a list
     of paths is the restatement guidance/the-shape.md section 2 is about.
     """
-    return {"source_files": paths, "extends_chain": [Path(path).name for path in paths]}
+    names: list[str] = []
+    anchor_resolved = anchor.resolve() if anchor else None
+    for path in paths:
+        item = Path(path)
+        if anchor_resolved is not None:
+            try:
+                rel = item.resolve().relative_to(anchor_resolved).as_posix()
+                names.append(rel)
+                continue
+            except ValueError:
+                pass
+        names.append(item.name)
+    return {"source_files": paths, "extends_chain": names}
 
 
 # --- One number, typed once ---------------------------------------------------
@@ -952,10 +1139,11 @@ def chained(paths: list[str]) -> dict:
 
 CANON_PAD = 4
 PARAGRAPH_PAD = 2
+ITEM_PAD = 2
 
 
 def canon_identity(row: dict, where: str) -> dict:
-    """`code = "cic17", canon = 1012, paragraph = 1` -> id, slot, order, name."""
+    """`code = "cic17", canon = 1012, paragraph = 1[, item = 2]` -> id, slot, order, name."""
     code = str(row.get("code") or "").strip()
     if not code:
         raise Problem(f"{where}: a canon row must name the `code` it stands in")
@@ -971,13 +1159,27 @@ def canon_identity(row: dict, where: str) -> dict:
             paragraph = int(paragraph)
         except (TypeError, ValueError):
             raise Problem(f"{where}: `paragraph` must be a whole number") from None
+    item = row.get("item")
+    if item is not None:
+        try:
+            item = int(item)
+        except (TypeError, ValueError):
+            raise Problem(f"{where}: `item` must be a whole number") from None
     tail = f"-{paragraph}" if paragraph is not None else ""
     padded = f"-{paragraph:0{PARAGRAPH_PAD}d}" if paragraph is not None else ""
+    if item is not None:
+        tail += f"-i{item}"
+        padded += f"-i{item:0{ITEM_PAD}d}"
+    label = f"can. {canon}"
+    if paragraph is not None:
+        label += f" §{paragraph}"
+    if item is not None:
+        label += (", " if paragraph is not None else " ") + f"{item}°"
     return {
         "id": f"{code}-c-{canon}{tail}",
         "slot": f"can-{canon:0{CANON_PAD}d}{padded}",
-        "order": canon * 100 + (paragraph or 0),
-        "name": f"can. {canon}" + (f" §{paragraph}" if paragraph is not None else ""),
+        "order": canon * 10000 + (paragraph or 0) * 100 + (item or 0),
+        "name": label,
     }
 
 
@@ -1023,12 +1225,13 @@ def normalise(data: dict, source: Path) -> None:
             derived = canon_identity(row, f"{source.name}: unit {index}")
             for field, value in derived.items():
                 row.setdefault(field, value)
-            if not row.get("mass"):
-                if not row.get("division"):
-                    raise Problem(
-                        f"{source.name}: unit {row['id']} names no `division` of the code to stand in"
-                    )
+        if not row.get("mass"):
+            if row.get("division"):
                 row["mass"] = row.pop("division")
+            elif "canon" in row or row.get("grammar"):
+                raise Problem(
+                    f"{source.name}: unit {row.get('id', index)} names no `division` of the code to stand in"
+                )
     for index, row in enumerate(data.get("departures", [])):
         # `division` is the law slice's word for the container, and only the
         # word: internally there is one container table and one key, so nothing
@@ -1528,16 +1731,19 @@ def nests(groups: dict[str, dict]) -> bool:
 
 
 def chain_of(groups: dict[str, dict], group_id: str, vocab: Vocabulary) -> list[dict]:
-    """One container's ancestry as the page reads it: id, designation, title."""
+    """One container's ancestry as the page reads it: id, designation, title[, latin_title]."""
     if not nests(groups) or group_id not in groups:
         return []
-    return [
-        {
+    out = []
+    for step in ancestry(groups, group_id):
+        entry = {
             "id": step,
             **{field: groups[step].get(field, "") for field in vocab.group_always},
         }
-        for step in ancestry(groups, group_id)
-    ]
+        if groups[step].get("latin_title"):
+            entry["latin_title"] = groups[step]["latin_title"]
+        out.append(entry)
+    return out
 
 
 class State:
@@ -1551,8 +1757,8 @@ class State:
 
     def copy(self) -> "State":
         other = State(self.vocab)
-        other.units = {key: dict(value) for key, value in self.units.items()}
-        other.masses = {key: dict(value) for key, value in self.masses.items()}
+        other.units = dict(self.units)
+        other.masses = dict(self.masses)
         other.files = dict(self.files)
         return other
 
@@ -1688,25 +1894,62 @@ def established(state: State, unit_id: str, act_id: str) -> None:
     field cannot drift from the station it names.
     """
     if state.vocab.unit_carries_establishing_act:
-        state.units[unit_id]["established_at"] = act_id
+        unit = dict(state.units[unit_id])
+        unit["established_at"] = act_id
+        state.units[unit_id] = unit
+
+
+OPTIONAL_LAW_UNIT_FIELDS = (
+    "translation",
+    "translation_status",
+    "subject_note",
+    "moved_from",
+    "replaced_by",
+    "grammar",
+    "citation_label",
+)
 
 
 def apply_departures(state: State, act_id: str, departures: list[dict]) -> list[str]:
     """Apply one act's departures, and report the kinds it used."""
     used: list[str] = []
-    for departure in sorted(departures, key=lambda row: (row.get("kind", ""), row.get("unit") or row.get("mass") or "")):
+    ordered = sorted(
+        departures,
+        key=lambda row: (
+            row.get("kind", ""),
+            1 if (row.get("kind") == "absent" and not row.get("unit") and row.get("mass")) else 0,
+            row.get("unit") or row.get("mass") or "",
+        ),
+    )
+    for departure in ordered:
         kind = departure.get("kind")
         used.append(kind)
         target = departure.get("unit")
         mass_target = departure.get("mass")
         if kind == "absent":
-            if target not in state.units:
-                raise Problem(f"{act_id}: absent names unit {target!r}, which the inherited state does not hold")
-            del state.units[target]
+            if mass_target is not None and target is None:
+                if mass_target not in state.masses:
+                    raise Problem(
+                        f"{act_id}: absent names {state.vocab.group_word} {mass_target!r}, "
+                        "which the inherited state does not hold"
+                    )
+                remaining = sorted(
+                    uid for uid, row in state.units.items() if row.get("mass") == mass_target
+                )
+                if remaining:
+                    raise Problem(
+                        f"{act_id}: absent removes {state.vocab.group_word} {mass_target!r}, "
+                        f"which still holds standing units ({', '.join(remaining[:5])})"
+                    )
+                del state.masses[mass_target]
+            else:
+                if target not in state.units:
+                    raise Problem(f"{act_id}: absent names unit {target!r}, which the inherited state does not hold")
+                del state.units[target]
         elif kind == "added":
             if target in state.units:
                 raise Problem(f"{act_id}: added names unit {target!r}, which already stands")
-            state.units[target] = {
+            added_unit = {
                 "mass": departure["to_mass"],
                 "slot": departure["to_slot"],
                 "name": departure["name"],
@@ -1715,14 +1958,22 @@ def apply_departures(state: State, act_id: str, departures: list[dict]) -> list[
                 "order": departure["order"],
                 "withheld": departure.get("withheld", ""),
             }
+            if state.vocab.name == "law":
+                for extra in OPTIONAL_LAW_UNIT_FIELDS:
+                    if departure.get(extra):
+                        added_unit[extra] = departure[extra]
+            state.units[target] = added_unit
             established(state, target, act_id)
         elif kind == "replaced":
             if target not in state.units:
                 raise Problem(f"{act_id}: replaced names unit {target!r}, which the inherited state does not hold")
-            unit = state.units[target]
+            unit = dict(state.units[target])
             words = lambda row: {key: value for key, value in row.items() if key != "established_at"}
             before = words(unit)
-            for field in ("incipit", "text", "name", "withheld"):
+            replace_fields = ("incipit", "text", "name", "withheld")
+            if state.vocab.name == "law":
+                replace_fields = replace_fields + OPTIONAL_LAW_UNIT_FIELDS
+            for field in replace_fields:
                 if field in departure:
                     unit[field] = departure[field]
             # Identity writes no row -- except where the words are withheld. An
@@ -1732,34 +1983,43 @@ def apply_departures(state: State, act_id: str, departures: list[dict]) -> list[
             # canon was substituted at all.
             if words(unit) == before and not (state.vocab.unit_carries_establishing_act and unit.get("withheld")):
                 raise Problem(f"{act_id}: replaced on {target!r} changes nothing; identity writes no row")
+            state.units[target] = unit
             established(state, target, act_id)
         elif kind == "renamed":
             if mass_target is not None:
                 if mass_target not in state.masses:
                     raise Problem(f"{act_id}: renamed names mass {mass_target!r}, which the inherited state does not hold")
-                if state.masses[mass_target]["title"] == departure["title"]:
+                group = dict(state.masses[mass_target])
+                before_group = dict(group)
+                for field in ("title", "latin_title", "designation", "note"):
+                    if field in departure:
+                        group[field] = departure[field]
+                if group == before_group:
                     raise Problem(f"{act_id}: renamed on mass {mass_target!r} changes nothing")
-                state.masses[mass_target]["title"] = departure["title"]
+                state.masses[mass_target] = group
             else:
                 if target not in state.units:
                     raise Problem(f"{act_id}: renamed names unit {target!r}, which the inherited state does not hold")
                 if state.units[target]["name"] == departure["name"]:
                     raise Problem(f"{act_id}: renamed on unit {target!r} changes nothing")
-                state.units[target]["name"] = departure["name"]
+                unit = dict(state.units[target])
+                unit["name"] = departure["name"]
+                state.units[target] = unit
         elif kind == "moved":
             if mass_target not in state.masses:
                 raise Problem(f"{act_id}: moved names mass {mass_target!r}, which the inherited state does not hold")
-            mass = state.masses[mass_target]
+            mass = dict(state.masses[mass_target])
             before = dict(mass)
             for field in ("day", "hour"):
                 if field in departure:
                     mass[field] = departure[field]
             if mass == before:
                 raise Problem(f"{act_id}: moved on mass {mass_target!r} changes nothing")
+            state.masses[mass_target] = mass
         elif kind == "reslotted":
             if target not in state.units:
                 raise Problem(f"{act_id}: reslotted names unit {target!r}, which the inherited state does not hold")
-            unit = state.units[target]
+            unit = dict(state.units[target])
             if departure.get("to_mass", unit["mass"]) == unit["mass"] and departure.get("to_slot", unit["slot"]) == unit["slot"]:
                 raise Problem(f"{act_id}: reslotted on {target!r} moves it nowhere")
             unit["mass"] = departure.get("to_mass", unit["mass"])
@@ -1768,6 +2028,7 @@ def apply_departures(state: State, act_id: str, departures: list[dict]) -> list[
                 unit["name"] = departure["name"]
             if "order" in departure:
                 unit["order"] = departure["order"]
+            state.units[target] = unit
         elif kind == "unrecorded":
             # guidance/recensions.md Rule 3, both halves of it. The departure
             # resolves to nothing -- no state is guessed -- and it must not
@@ -1868,6 +2129,14 @@ because an authority is known to have issued it. Nothing about the date, the
 authority or the reach of a change may be read off this station.
 """
 
+LAW_PRINTED_WARNING = """\
+THIS STATION IS AN EDITION OR COMPILATION, NOT A PAPAL PROMULGATION.
+No promulgating act has been claimed for it. It stands here because the printed
+or compiled text survives and shaped canonical practice -- not because a
+legislator promulgated it as law. Nothing about statutory force may be read off
+this station without consulting the act record.
+"""
+
 # What a reader of the emitted history must be told about a rejoining, in the
 # commit itself and in the act's own record. Two lines meeting is the strongest
 # claim this shape can make, and the second parent's diff would otherwise be
@@ -1899,25 +2168,29 @@ def reception_lines(act: dict, acts: dict[str, dict] | None = None) -> list[str]
     return said
 
 
-def render_act(act: dict, acts: dict[str, dict] | None = None) -> str:
+def render_act(act: dict, acts: dict[str, dict] | None = None, vocab: Vocabulary | None = None) -> str:
     printed = act.get("station_kind") == "printed"
+    is_law = vocab is not None and vocab.name == "law"
     lines = [
         act["title"],
         "",
         f"station:    {act.get('station_kind', 'promulgated')}",
     ]
     if printed:
-        lines.extend(["", PRINTED_WARNING.strip(), ""])
+        warning = LAW_PRINTED_WARNING if is_law else PRINTED_WARNING
+        lines.extend(["", warning.strip(), ""])
         lines.append(f"printing:   {act.get('printing', 'not named')}")
     else:
         lines.append(f"instrument: {act['instrument']}")
         lines.append(f"authority:  {act['authority']}")
     lines.extend([
         f"date:       {act['date']} ({precision_of(act['date'])})",
+        *([f"effective:  {act['effective_date']} ({precision_of(act['effective_date'])})"] if act.get("effective_date") else []),
         f"kind:       {act['kind']}",
+        *([f"act class:  {act['act_class']}"] if act.get("act_class") else []),
         f"line:       {act['line']}",
         f"citation:   {act['citation']}",
-        f"instrument: {act['act_citation']}",
+        f"{'act status:' if is_law else 'instrument:'} {act['act_citation']}",
         f"read from:  {act.get('read_from', 'not-read')}",
     ])
     if act.get("parent_kind"):
@@ -1928,6 +2201,10 @@ def render_act(act: dict, acts: dict[str, dict] | None = None) -> str:
         lines.append("")
     if act.get("same_instrument_as"):
         lines.append(f"also at:    {act['same_instrument_as']} (one instrument, two bodies of law)")
+    if act.get("companion_acts"):
+        lines.append(f"companions: {', '.join(act['companion_acts'])}")
+    if act.get("total_canons_touched"):
+        lines.append(f"scope:      {act['total_canons_touched']} canons touched in the full act")
     if act.get("locus"):
         lines.append(f"locus:      {act['locus']}")
     if act.get("dateline"):
@@ -2252,40 +2529,71 @@ def readme_no_git_level_movement() -> str:
 
 def render_readme(data: dict, line: dict) -> str:
     vocab = vocabulary_of(data)
+    is_law = vocab.name == "law"
+    if is_law:
+        intro_mid = (
+            "\nA commit is normally an ACT -- a promulgation, amendment, authentic\n"
+            "interpretation, rescript, or derogation -- and cites its instrument.\n"
+            "A printing is normally NOT an act: printings are witnesses, under witnesses/,\n"
+            "and hang beneath the history. A difference between two printings with no act\n"
+            "behind it is a difference between witnesses or an error of a scanner, and\n"
+            "never appears as a commit.\n\n"
+            "THE ONE EXCEPTION DECLARES ITSELF. Where a canonical compilation or edition\n"
+            "shaped practice without papal promulgation, it stands as a station and its\n"
+            "commit subject begins `[printed]`. That is a WEAKER claim than every other\n"
+            "commit here, and its message says so at length. `[printed]` never means an\n"
+            "act was found and not read; it means none is claimed.\n\n"
+            "READ THE DATES FROM THE SUBJECT LINE. Every commit subject begins with the\n"
+            "act's true date, so `git log --oneline` and `--graph` show the true dates.\n"
+            "The date is also in each commit's Act-date trailer and in acts/.\n\n"
+            "The commit STAMP is that date shifted forward ten thousand years, and cannot\n"
+            "be the real one. fast-import will write a negative timestamp and the object\n"
+            "keeps it, but git then prints every date format empty, `fsck --strict` calls\n"
+            "it badDate, and GitHub runs fsck on receive and refuses the push:\n\n"
+            "    remote: error: object ...: badDate: invalid author/committer line\n"
+            "    error: remote unpack failed: index-pack failed\n\n"
+            "A smaller shift was rejected on purpose: a shift small enough to look\n"
+            "plausible could be mistaken for a real date, which is worse than a stamp no\n"
+            "one can misread. A ten-thousand-year shift cannot be mistaken for anything.\n\n"
+        )
+    else:
+        intro_mid = (
+            "\nA commit is normally an ACT -- a promulgation, revision, reform, rubrical code\n"
+            "or exemption -- and cites its instrument. A printing is normally NOT an act:\n"
+            "printings are witnesses, under witnesses/, and hang beneath the history. A\n"
+            "difference between two printings with no act behind it is a difference between\n"
+            "witnesses or an error of a scanner, and never appears as a commit.\n\n"
+            "THE ONE EXCEPTION DECLARES ITSELF. Where no act has been located for a missal\n"
+            "that survives, the printing stands as a station and its commit subject begins\n"
+            "`[printed]`. That is a WEAKER claim than every other commit here, and its\n"
+            "message says so at length. `[printed]` never means an act was found and not\n"
+            "read; it means none is claimed.\n\n"
+            "READ THE DATES FROM THE SUBJECT LINE. Every commit subject begins with the\n"
+            "act's true date, so `git log --oneline` and `--graph` show 1570 through 1962.\n"
+            "The date is also in each commit's Act-date trailer and in acts/.\n\n"
+            "The commit STAMP is that date shifted forward ten thousand years, and cannot\n"
+            "be the real one. fast-import will write a negative timestamp and the object\n"
+            "keeps it, but git then prints every date format empty, `fsck --strict` calls\n"
+            "it badDate, and GitHub runs fsck on receive and refuses the push:\n\n"
+            "    remote: error: object ...: badDate: invalid author/committer line\n"
+            "    error: remote unpack failed: index-pack failed\n\n"
+            "A smaller shift was rejected on purpose. The least shift clearing 1970 is\n"
+            "about four hundred years, which would date Quo primum to 1970 and the 1962\n"
+            "edition to 2362 -- plausible enough to be mistaken for a real date, which is\n"
+            "worse than a stamp no one can misread. 11570 cannot be mistaken for anything.\n\n"
+        )
     return (
         f"# {data['slice']}: {line['label']}\n\n"
         "A generated repository. It is a build artifact like a PDF: regenerate it and\n"
         "every hash changes. The record is the source encoding it was built from, in the\n"
         "Triptych repository, under src/sources/inventories/:\n\n"
         + "".join(f"    {name}\n" for name in data.get("extends_chain", []))
-        + "\nA commit is normally an ACT -- a promulgation, revision, reform, rubrical code\n"
-        "or exemption -- and cites its instrument. A printing is normally NOT an act:\n"
-        "printings are witnesses, under witnesses/, and hang beneath the history. A\n"
-        "difference between two printings with no act behind it is a difference between\n"
-        "witnesses or an error of a scanner, and never appears as a commit.\n\n"
-        "THE ONE EXCEPTION DECLARES ITSELF. Where no act has been located for a missal\n"
-        "that survives, the printing stands as a station and its commit subject begins\n"
-        "`[printed]`. That is a WEAKER claim than every other commit here, and its\n"
-        "message says so at length. `[printed]` never means an act was found and not\n"
-        "read; it means none is claimed.\n\n"
-        "READ THE DATES FROM THE SUBJECT LINE. Every commit subject begins with the\n"
-        "act's true date, so `git log --oneline` and `--graph` show 1570 through 1962.\n"
-        "The date is also in each commit's Act-date trailer and in acts/.\n\n"
-        "The commit STAMP is that date shifted forward ten thousand years, and cannot\n"
-        "be the real one. fast-import will write a negative timestamp and the object\n"
-        "keeps it, but git then prints every date format empty, `fsck --strict` calls\n"
-        "it badDate, and GitHub runs fsck on receive and refuses the push:\n\n"
-        "    remote: error: object ...: badDate: invalid author/committer line\n"
-        "    error: remote unpack failed: index-pack failed\n\n"
-        "A smaller shift was rejected on purpose. The least shift clearing 1970 is\n"
-        "about four hundred years, which would date Quo primum to 1970 and the 1962\n"
-        "edition to 2362 -- plausible enough to be mistaken for a real date, which is\n"
-        "worse than a stamp no one can misread. 11570 cannot be mistaken for anything.\n\n"
+        + intro_mid
         + readme_commit_graph()
         + "\n" + readme_withholding(data, vocab)
         + "\n" + readme_rights(data)
         + "\n" + readme_no_git_level_movement()
-        + f"\n{line['note'].strip()}\n"
+        + f"\n{(line.get('note') or '').strip()}\n"
     )
 
 
@@ -2331,16 +2639,24 @@ def build(data: dict) -> tuple[list[str], dict[str, State], dict[str, list[str]]
             raise Problem(problem)
         state = inherit(act_id, acts, states, vocab)
         for mass in masses_by_act.get(act_id, []):
-            state.masses[mass["id"]] = {
+            entry = {
                 **{field: mass.get(field, "") for field in vocab.group_fields},
                 "book": mass.get("book") or vocab.default_book,
             }
+            if mass.get("order") is not None:
+                entry["order"] = int(mass["order"])
+            state.masses[mass["id"]] = entry
         for unit in units_by_act.get(act_id, []):
-            state.units[unit["id"]] = {
+            unit_entry = {
                 "mass": unit["mass"], "slot": unit["slot"], "name": unit["name"],
                 "incipit": unit.get("incipit", ""), "text": unit.get("text", ""),
                 "order": unit["order"], "withheld": unit.get("withheld", ""),
             }
+            if vocab.name == "law":
+                for extra in OPTIONAL_LAW_UNIT_FIELDS:
+                    if unit.get(extra):
+                        unit_entry[extra] = unit[extra]
+            state.units[unit["id"]] = unit_entry
             established(state, unit["id"], act_id)
         kinds_used[act_id] = apply_departures(state, act_id, departures_by_act.get(act_id, []))
         apply_interpretations(state, acts, act_id, interpretations_by_act.get(act_id, []))
@@ -2356,7 +2672,7 @@ def build(data: dict) -> tuple[list[str], dict[str, State], dict[str, list[str]]
             carried = withheld_and_carried(unit, WITHHELD_WORDS["units"], f"unit {unit_id}")
             if carried:
                 raise Problem(f"{act_id}: {carried[0]}")
-        state.files[act_file(act)] = render_act(act, acts)
+        state.files[act_file(act)] = render_act(act, acts, vocab)
         for witness in sorted(witnesses_by_act.get(act_id, []), key=lambda row: row["id"]):
             state.files[witness_file(witness)] = render_witness(witness)
         if act.get("via_unrepresented"):
@@ -2367,7 +2683,7 @@ def build(data: dict) -> tuple[list[str], dict[str, State], dict[str, list[str]]
                 "'immediately follows'.\n"
                 + ("\n" + act["via_unrepresented_basis"].strip() + "\n" if act.get("via_unrepresented_basis") else "")
             )
-        if not parents:
+        if not parents or (vocab.name == "law" and acts[parents[0]]["line"] != act["line"]):
             state.files["README.md"] = render_readme(data, lines[act["line"]])
         states[act_id] = state
     return order, states, kinds_used
@@ -2408,6 +2724,19 @@ def check(data: dict) -> dict:
                 )
         except Problem as problem:
             problems.append(f"act {act_id}: {problem}")
+        if act.get("effective_date"):
+            try:
+                precision_of(str(act["effective_date"]))
+            except Problem as problem:
+                problems.append(f"act {act_id}: effective_date {problem}")
+        if act.get("act_class") and act.get("act_class") not in ACT_CLASSES:
+            problems.append(f"act {act_id}: act_class must be one of {ACT_CLASSES}")
+        if act.get("total_canons_touched") is not None:
+            try:
+                if int(act["total_canons_touched"]) < 0:
+                    raise ValueError
+            except (TypeError, ValueError):
+                problems.append(f"act {act_id}: total_canons_touched must be a non-negative integer")
         parents = act.get("parents", [])
         parent_kind = act.get("parent_kind")
         if not parents and not act.get("root_basis"):
@@ -2515,6 +2844,19 @@ def check(data: dict) -> dict:
                             f"act {act_id}: and {twin!r} are declared one instrument and their "
                             f"{field} disagrees: {act.get(field)!r} against {acts[twin].get(field)!r}"
                         )
+        companions = act.get("companion_acts") or []
+        if companions and not isinstance(companions, list):
+            problems.append(f"act {act_id}: companion_acts must be a list of act ids")
+        else:
+            for companion in companions:
+                if companion not in acts:
+                    problems.append(f"act {act_id}: companion_acts names {companion!r}, which is not an act")
+                elif companion == act_id:
+                    problems.append(f"act {act_id}: companion_acts cannot name itself")
+                elif act_id not in (acts[companion].get("companion_acts") or []):
+                    problems.append(
+                        f"act {act_id}: names {companion!r} in companion_acts, and {companion!r} does not name it back"
+                    )
 
     for witness_id, witness in sorted(witnesses.items()):
         for field in ("label", "language", "printed", "attests", "attests_basis", "read_from", "rights", "rights_basis"):
@@ -2616,9 +2958,14 @@ def check(data: dict) -> dict:
             problems.append(f"unit {unit_id}: read_from must be one of {READINGS}")
         if unit.get("read_from") == "page-image" and not unit.get("collated"):
             problems.append(f"unit {unit_id}: claims a page image without a collation date")
+        if unit.get("translation_status") and unit["translation_status"] not in TRANSLATION_STATUSES:
+            problems.append(f"unit {unit_id}: translation_status must be one of {TRANSLATION_STATUSES}")
+        if unit.get("grammar") and unit["grammar"] not in CANON_GRAMMARS:
+            problems.append(f"unit {unit_id}: grammar must be one of {CANON_GRAMMARS}")
         problems.extend(withheld_and_carried(unit, WITHHELD_WORDS["units"], f"unit {unit_id}"))
 
     departures = data.get("departures", [])
+    added_units: set[str] = set()
     for index, departure in enumerate(departures):
         where = f"departure {index}"
         if departure.get("act") not in acts:
@@ -2631,11 +2978,17 @@ def check(data: dict) -> dict:
             problems.append(f"{where}: unrecorded must say what is not established")
         if departure.get("kind") == "reslotted" and not (departure.get("to_mass") or departure.get("to_slot")):
             problems.append(f"{where}: reslotted must say where to")
+        if departure.get("kind") == "added" and departure.get("unit"):
+            added_units.add(str(departure["unit"]))
+        if departure.get("translation_status") and departure["translation_status"] not in TRANSLATION_STATUSES:
+            problems.append(f"{where}: translation_status must be one of {TRANSLATION_STATUSES}")
         # An `added` or `replaced` departure carries the words it puts into the
         # unit, so it can withhold and carry in one row exactly as a base unit
         # can. TASK-130 counted 11 withheld departures of 131 in the Code slice
         # and 2 of 13 in the missal, so this is not the rarer half of the hole.
         problems.extend(withheld_and_carried(departure, WITHHELD_WORDS["departures"], where))
+
+    known_units = set(units) | added_units
 
     # An interpretation asserts that an authority answered a doubt about a
     # named canon. Each half of that has to be there: the act, the canon, the
@@ -2646,7 +2999,7 @@ def check(data: dict) -> dict:
         where = f"interpretation {index}"
         if row.get("act") not in acts:
             problems.append(f"{where}: act {row.get('act')!r} is not an act")
-        if row.get("unit") not in units:
+        if row.get("unit") not in known_units:
             problems.append(f"{where}: unit {row.get('unit')!r} is not a unit")
         for field in ("citation", "basis"):
             if not row.get(field):
@@ -2669,15 +3022,33 @@ def check(data: dict) -> dict:
                 withheld_and_carried(row, WITHHELD_WORDS["interpretations"], where)
             )
         else:
-            for field in ("dubium", "responsum"):
-                if not row.get(field):
-                    problems.append(f"{where}: missing {field}")
+            has_latin = bool(row.get("dubium") and row.get("responsum"))
+            has_english = bool(row.get("question") and row.get("answer"))
+            if not has_latin and not has_english:
+                for field in ("dubium", "responsum"):
+                    if not row.get(field):
+                        problems.append(f"{where}: missing {field}")
         if row.get("read_from") not in READINGS:
             problems.append(f"{where}: read_from must be one of {READINGS}")
         if row.get("force") not in INTERPRETATION_FORCES:
             problems.append(f"{where}: force must be one of {INTERPRETATION_FORCES}")
         if row.get("papal_act") is not None and row.get("papal_act") not in PAPAL_ACTS:
             problems.append(f"{where}: papal_act must be one of {PAPAL_ACTS}")
+
+    for index, row in enumerate(data.get("fontes", [])):
+        where = f"fontes {index}"
+        if row.get("unit") not in known_units:
+            problems.append(f"{where}: unit {row.get('unit')!r} is not a unit")
+        if not str(row.get("source") or "").strip():
+            problems.append(f"{where}: missing provenance `source`")
+        if row.get("relation") not in FONTES_RELATIONS:
+            problems.append(f"{where}: relation must be one of {FONTES_RELATIONS}")
+        target_unit = row.get("target_unit")
+        target_citation = str(row.get("target_citation") or "").strip()
+        if not target_unit and not target_citation:
+            problems.append(f"{where}: must name either `target_unit` or `target_citation`")
+        if target_unit and target_unit not in known_units:
+            problems.append(f"{where}: target_unit {target_unit!r} is not a unit")
 
     if problems:
         raise Problem("\n".join(problems))
@@ -2806,29 +3177,61 @@ def git(repo: Path, *args: str, stdin: str | None = None) -> str:
     return result.stdout.strip()
 
 
-def write_tree(repo: Path, files: dict[str, str]) -> str:
+def _write_loose_object(repo: Path, kind: str, payload: bytes, written: set[str]) -> str:
+    """Write a standard SHA-1 Git loose object directly, avoiding subprocess churn."""
+    raw = f"{kind} {len(payload)}\0".encode("ascii") + payload
+    oid = hashlib.sha1(raw).hexdigest()
+    if oid not in written:
+        obj_dir = repo / "objects" / oid[:2]
+        obj_path = obj_dir / oid[2:]
+        if not obj_path.exists():
+            obj_dir.mkdir(parents=True, exist_ok=True)
+            obj_path.write_bytes(zlib.compress(raw))
+        written.add(oid)
+    return oid
+
+
+def write_tree(
+    repo: Path,
+    files: dict[str, str],
+    *,
+    blob_cache: dict[str, str] | None = None,
+    written_objects: set[str] | None = None,
+) -> str:
     """Build a tree object from a flat path map, without touching a work tree.
 
-    Going through the index would need a checkout and would make the result
-    depend on the filesystem; `mktree` from the bottom up keeps the emit
-    deterministic and lets an empty directory simply not exist.
+    Writes standard SHA-1 loose blob and tree objects directly with Git's
+    canonical tree-entry sort order (directories sorted as `name + '/'`) so
+    large slices (10,000+ canons across 59 acts) emit deterministically in
+    seconds without spawning a subprocess per blob.
     """
+    cache = blob_cache if blob_cache is not None else {}
+    written = written_objects if written_objects is not None else set()
     nested: dict = {}
     for path, body in sorted(files.items()):
         parts = path.split("/")
         here = nested
         for part in parts[:-1]:
             here = here.setdefault(part, {})
-        here[parts[-1]] = git(repo, "hash-object", "-w", "--stdin", stdin=body)
+        oid = cache.get(body)
+        if oid is None:
+            oid = _write_loose_object(repo, "blob", body.encode("utf-8"), written)
+            cache[body] = oid
+        here[parts[-1]] = oid
 
     def tree_of(level: dict) -> str:
-        entries = []
-        for name, value in sorted(level.items()):
+        items = sorted(
+            level.items(),
+            key=lambda kv: (kv[0] + "/" if isinstance(kv[1], dict) else kv[0]).encode("utf-8"),
+        )
+        chunks: list[bytes] = []
+        for name, value in items:
             if isinstance(value, dict):
-                entries.append(f"040000 tree {tree_of(value)}\t{name}")
+                sub_oid = tree_of(value)
+                chunks.append(b"40000 " + name.encode("utf-8") + b"\0" + bytes.fromhex(sub_oid))
             else:
-                entries.append(f"100644 blob {value}\t{name}")
-        return git(repo, "mktree", stdin="\n".join(entries) + "\n")
+                chunks.append(b"100644 " + name.encode("utf-8") + b"\0" + bytes.fromhex(value))
+        return _write_loose_object(repo, "tree", b"".join(chunks), written)
 
     return tree_of(nested)
 
@@ -2914,9 +3317,11 @@ def emit(data: dict, out: Path) -> dict:
     git(out, "config", "gc.writeCommitGraph", "false")
 
     commits: dict[str, str] = {}
+    blob_cache: dict[str, str] = {}
+    written_objects: set[str] = set()
     for act_id in order:
         act = acts[act_id]
-        tree = write_tree(out, states[act_id].tree())
+        tree = write_tree(out, states[act_id].tree(), blob_cache=blob_cache, written_objects=written_objects)
         header = [f"tree {tree}"]
         # EVERY parent, received ones included, and in the order the record
         # writes them. The tree above is this line's own -- a reception carries
@@ -3137,15 +3542,20 @@ def commonality(data: dict, repo: Path, wanted: tuple[str, str] | None) -> dict:
         if key not in derived:
             raise Problem(f"commonality: no such pair of lines: {left!r}, {right!r}")
         row = derived[key]
-        # The proof. git is asked the same question the DAG was asked, and a
+        # The proof. git is asked the same question the DAG was asked (union of
+        # merge-bases across every pair of heads of the two lines), and a
         # disagreement is a defect in this tool rather than a fact about the
         # history, so it raises instead of reporting.
         left_ref, right_ref = heads[key[0]][0], heads[key[1]][0]
-        result = subprocess.run(
-            ["git", "merge-base", "--all", f"act/{left_ref}", f"act/{right_ref}"],
-            cwd=repo, text=True, capture_output=True,
-        )
-        found = sorted(line.strip() for line in result.stdout.splitlines() if line.strip())
+        found_set: set[str] = set()
+        for lh in heads[key[0]]:
+            for rh in heads[key[1]]:
+                result = subprocess.run(
+                    ["git", "merge-base", "--all", f"act/{lh}", f"act/{rh}"],
+                    cwd=repo, text=True, capture_output=True,
+                )
+                found_set.update(line.strip() for line in result.stdout.splitlines() if line.strip())
+        found = sorted(found_set)
         expected = sorted(
             git(repo, "rev-parse", f"act/{act_id}") for act_id in row["shared_base"]
         )
@@ -3201,12 +3611,69 @@ def commonality(data: dict, repo: Path, wanted: tuple[str, str] | None) -> dict:
 # ignorance. It is carried to the fragments so the page can say which it is.
 UNIT_FIELDS = ("mass", "slot", "name", "incipit", "text", "order", "withheld")
 LAW_UNIT_FIELDS = UNIT_FIELDS + ("established_at",)
+ALL_LAW_UNIT_FIELDS = LAW_UNIT_FIELDS + OPTIONAL_LAW_UNIT_FIELDS
 UNESTABLISHED = "unestablished/"
 INTERPRETATIONS = "interpretations/"
 
+ROMAN_VALUES = {"I": 1, "V": 5, "X": 10, "L": 50, "C": 100, "D": 500, "M": 1000}
+ROMAN_TOKEN = re.compile(r"^[IVXLCDM]+$", re.IGNORECASE)
+INTRA_CODE_REF = re.compile(
+    r"\b(?:cann?\.?|canones?|cc?\.?)\s+"
+    r"(\d{1,4}(?:\s*-\s*\d{1,4})?(?:\s*,\s*(?:§\s*\d{1,2}|\d{1,4}(?:\s*-\s*\d{1,4})?))*)",
+    re.IGNORECASE,
+)
+CANON_NUMBER_TOKEN = re.compile(r"(\d{1,4})(?:\s*-\s*(\d{1,4}))?")
+PASSAGE_CANON_RE = re.compile(
+    r"^passage\.catholic-church\.(codex-iuris-canonici-1917|codex-iuris-canonici-1983|codex-canonum-ecclesiarum-orientalium)"
+    r"\.[^.]+\.canon-(\d{1,4})(?:-paragraph-(\d{1,2}))?$"
+)
+WORK_TO_CODE = {
+    "codex-iuris-canonici-1917": "cic17",
+    "codex-iuris-canonici-1983": "cic83",
+    "codex-canonum-ecclesiarum-orientalium": "cceo",
+}
+
+
+def roman_to_int(token: str) -> int | None:
+    if not token or not ROMAN_TOKEN.match(token):
+        return None
+    total = 0
+    previous = 0
+    for ch in reversed(token.upper()):
+        val = ROMAN_VALUES[ch]
+        if val < previous:
+            total -= val
+        else:
+            total += val
+            previous = val
+    return total
+
+
+def division_sort_key(group_id: str, group: dict | None = None) -> tuple:
+    """Sort canonical divisions naturally: explicit order first, then Roman/numeric segments."""
+    explicit = (group or {}).get("order")
+    order_key = (0, int(explicit)) if explicit is not None else (1, 0)
+    parts: list[tuple[int, int | str]] = []
+    for seg in group_id.split("-"):
+        if seg.isdigit():
+            parts.append((0, int(seg)))
+        else:
+            roman = roman_to_int(seg)
+            if roman is not None and len(seg) <= 7 and seg.lower() not in ("c", "d", "l", "m", "i"):
+                parts.append((1, roman))
+            elif seg.lower() == "i":
+                parts.append((1, 1))
+            elif seg.lower() == "v":
+                parts.append((1, 5))
+            elif seg.lower() == "x":
+                parts.append((1, 10))
+            else:
+                parts.append((2, seg))
+    return (order_key, parts, group_id)
+
 
 def unit_fields(vocab: Vocabulary) -> tuple[str, ...]:
-    return LAW_UNIT_FIELDS if vocab.unit_carries_establishing_act else UNIT_FIELDS
+    return ALL_LAW_UNIT_FIELDS if vocab.unit_carries_establishing_act else UNIT_FIELDS
 
 
 def side(row: dict | None, fields: tuple[str, ...]) -> dict | None:
@@ -3214,17 +3681,159 @@ def side(row: dict | None, fields: tuple[str, ...]) -> dict | None:
 
     An empty incipit is not an empty prayer: it is a unit whose words this
     record never carried. The value is passed through as it stands so the page
-    can say so, and nothing here fills it in.
+    can say so, and nothing here fills it in. Optional law metadata fields are
+    emitted only when non-empty so fragments stay compact.
     """
     if row is None:
         return None
-    return {field: row.get(field, "") for field in fields}
+    out = {}
+    for field in fields:
+        value = row.get(field, "")
+        if field in OPTIONAL_LAW_UNIT_FIELDS and not value:
+            continue
+        out[field] = value
+    return out
 
 
 def differing(before: dict | None, after: dict | None, fields: tuple[str, ...]) -> list[str]:
     if before is None or after is None:
         return []
     return [field for field in fields if before.get(field, "") != after.get(field, "")]
+
+
+def _compact_incipit(unit: dict, limit: int = 160) -> str:
+    inc = (unit.get("incipit") or "").strip()
+    if inc:
+        return inc
+    text = " ".join((unit.get("text") or "").split())
+    if not text:
+        return ""
+    if len(text) <= limit:
+        return text
+    cut = text[:limit].rsplit(" ", 1)[0]
+    return (cut or text[:limit]).rstrip(" ,;:") + "…"
+
+
+def _extract_intra_code_refs(text: str, line: str, known_by_line_canon: dict[tuple[str, int], list[str]], self_unit: str) -> list[str]:
+    """Parse canonical references like `can. 1095` or `cann. 1671-1691` inside one Code."""
+    if not text:
+        return []
+    found: list[str] = []
+    seen: set[str] = set()
+    for match in INTRA_CODE_REF.finditer(text):
+        span = match.group(1)
+        for part in span.split(","):
+            piece = part.strip()
+            if not piece or piece.startswith("§"):
+                continue
+            num_match = CANON_NUMBER_TOKEN.match(piece)
+            if not num_match:
+                continue
+            start = int(num_match.group(1))
+            end = int(num_match.group(2)) if num_match.group(2) else start
+            if end < start or end - start > 60:
+                end = start
+            for num in range(start, end + 1):
+                for target in known_by_line_canon.get((line, num), ()):
+                    if target != self_unit and target not in seen:
+                        seen.add(target)
+                        found.append(target)
+    return found
+
+
+_TRIPTYCH_LAW_BACKLINKS_CACHE: tuple[Path, dict[str, list[dict]]] | None = None
+
+
+def triptych_law_backlinks(root: Path = ROOT) -> dict[str, list[dict]]:
+    """Map canon unit ids (and code+canon keys) to Triptych articles binding them."""
+    global _TRIPTYCH_LAW_BACKLINKS_CACHE
+    resolved = root.resolve()
+    if _TRIPTYCH_LAW_BACKLINKS_CACHE is not None and _TRIPTYCH_LAW_BACKLINKS_CACHE[0] == resolved:
+        return _TRIPTYCH_LAW_BACKLINKS_CACHE[1]
+    by_key: dict[str, dict[str, dict]] = {}
+    for provider in ("gpt", "claude", "gemini"):
+        base = resolved / "src" / provider
+        if not base.is_dir():
+            continue
+        for binding_path in sorted(base.rglob("source-bindings.toml")):
+            if "evaluations" in binding_path.parts:
+                continue
+            try:
+                raw = binding_path.read_text(encoding="utf-8")
+            except OSError:
+                continue
+            if "codex-iuris-canonici-" not in raw and "codex-canonum-ecclesiarum-orientalium" not in raw:
+                continue
+            try:
+                parsed = tomllib.loads(raw)
+            except tomllib.TOMLDecodeError:
+                continue
+            document = str(parsed.get("document") or "").strip()
+            if not document:
+                continue
+            article_key = f"{provider}:{document}"
+            entry = {
+                "document": document,
+                "provider": provider,
+                "url": f"../texts/#find={document}",
+            }
+            for row in parsed.get("bindings", []):
+                if not isinstance(row, dict):
+                    continue
+                sid = str(row.get("source_id") or "")
+                m = PASSAGE_CANON_RE.match(sid)
+                if m:
+                    code = WORK_TO_CODE[m.group(1)]
+                    canon_num = int(m.group(2))
+                    par = m.group(3)
+                    unit_key = f"{code}-c-{canon_num}" + (f"-{par}" if par else "")
+                    by_key.setdefault(unit_key, {})[article_key] = entry
+                    by_key.setdefault(f"{code}-c-{canon_num}", {})[article_key] = entry
+                    continue
+                for work_slug, code in WORK_TO_CODE.items():
+                    if work_slug in sid:
+                        for locus in row.get("loci") or []:
+                            lm = re.match(r"^canon-(\d{1,4})(?:-paragraph-(\d{1,2}))?$", str(locus))
+                            if lm:
+                                cnum = int(lm.group(1))
+                                par = lm.group(2)
+                                uk = f"{code}-c-{cnum}" + (f"-{par}" if par else "")
+                                by_key.setdefault(uk, {})[article_key] = entry
+                                by_key.setdefault(f"{code}-c-{cnum}", {})[article_key] = entry
+    result = {
+        key: sorted(entries.values(), key=lambda item: (item["document"], item["provider"]))
+        for key, entries in by_key.items()
+    }
+    _TRIPTYCH_LAW_BACKLINKS_CACHE = (resolved, result)
+    return result
+
+
+def law_witnesses_summary(data: dict) -> list[dict]:
+    """Compact witness summary with /sources/ work/edition linkage for law slices."""
+    artifacts = source_artifact_records()
+    out = []
+    for witness in sorted(data.get("witnesses", []), key=lambda row: str(row.get("id") or "")):
+        row = {
+            "id": witness["id"],
+            "label": witness["label"],
+            "language": witness["language"],
+            "printed": witness["printed"],
+            "attests": witness["attests"],
+            "read_from": witness["read_from"],
+            "rights": witness["rights"],
+        }
+        artifact_id = witness.get("artifact_id")
+        if artifact_id:
+            row["artifact_id"] = artifact_id
+            record = artifacts.get(str(artifact_id))
+            if record:
+                if record.get("work_id"):
+                    row["work_id"] = record["work_id"]
+                if record.get("edition_id"):
+                    row["edition_id"] = record["edition_id"]
+                    row["sources_url"] = f"../sources/#edition={record['edition_id']}"
+        out.append(row)
+    return out
 
 
 def cited(departures: list[dict]) -> list[dict]:
@@ -3356,33 +3965,68 @@ def change_set(act_id: str, before: State, after: State, departures: list[dict],
     return payload
 
 
-def standing(act_id: str, act: dict, state: State) -> dict:
+def standing(act_id: str, act: dict, state: State, *, slice_id: str | None = None) -> dict:
     """The text as it stood when that act had done its work.
 
     A reader arriving at a station wants to read the book, not only the delta,
     and a container that holds no unit is printed with none rather than dropped:
     an empty Mass, or an empty title of the Code, is this record saying it
     carries nothing there.
+
+    For `law` slices, states emit compact unit pointers (`state_mode: "pointers"`)
+    so full statutory texts live once in `unit/*.json` and `station/*.json`
+    instead of being duplicated across dozens of historical act snapshots.
     """
     vocab = state.vocab
+    is_law = vocab.name == "law"
     fields = unit_fields(vocab)
     held: dict[str, list[dict]] = {}
     for unit_id, unit in state.units.items():
-        held.setdefault(unit["mass"], []).append({"unit": unit_id, **side(unit, fields)})
+        if is_law:
+            ptr = {
+                "unit": unit_id,
+                "mass": unit["mass"],
+                "division": unit["mass"],
+                "slot": unit["slot"],
+                "name": unit["name"],
+                "order": unit["order"],
+                "incipit": _compact_incipit(unit, limit=72),
+                "has_text": bool((unit.get("text") or "").strip()),
+                "has_translation": bool((unit.get("translation") or "").strip()),
+                "established_at": unit.get("established_at", ""),
+            }
+            if unit.get("withheld"):
+                ptr["withheld"] = unit["withheld"]
+            if unit.get("translation_status") and unit.get("translation_status") != "latin-only":
+                ptr["translation_status"] = unit["translation_status"]
+            if slice_id:
+                ptr["unit_path"] = f"{slice_id}/unit/{unit_id}.json"
+            held.setdefault(unit["mass"], []).append(ptr)
+        else:
+            held.setdefault(unit["mass"], []).append({"unit": unit_id, **side(unit, fields)})
+    mass_ids = set(state.masses) | set(held)
+    if is_law:
+        ordered_mass_ids = sorted(mass_ids, key=lambda mid: division_sort_key(mid, state.masses.get(mid)))
+    else:
+        ordered_mass_ids = sorted(mass_ids)
     masses = []
-    for mass_id in sorted(set(state.masses) | set(held)):
+    for mass_id in ordered_mass_ids:
         mass = state.masses.get(mass_id) or {}
-        masses.append({
+        entry = {
             vocab.group_word: mass_id,
             **{field: mass.get(field, "") for field in vocab.group_fields},
             "units": sorted(held.get(mass_id, []), key=lambda row: (row["order"], row["slot"])),
-        })
+        }
+        if is_law and mass.get("order") is not None:
+            entry["order"] = mass["order"]
+        masses.append(entry)
     payload = {
         "act": act_id,
         "date": str(act.get("date")),
         "title": act.get("title"),
         "line": act.get("line"),
         "station_kind": act.get("station_kind"),
+        **({"state_mode": "pointers"} if is_law else {}),
         vocab.group_table: masses,
         "unestablished": [
             {"unit": unit_id, "marker": text} for unit_id, text in sorted(markers(state).items())
@@ -3448,6 +4092,7 @@ def unit_histories(order: list[str], acts: dict[str, dict], sets: dict[str, dict
         history["name"] = last.get("name", "")
         history["mass"] = last.get("mass", "")
         history["slot"] = last.get("slot", "")
+        history["order"] = last.get("order", 0)
         history["last_held_at"] = recent["act"] if recent else None
         history["left_at"] = stops[-1]["act"] if stops[-1]["state"] == "gone" else None
     return histories
@@ -3473,8 +4118,11 @@ def fragments(data: dict, root: Path, slice_id: str, *, selected: str | None = N
         if selected is None or target.relative_to(root).as_posix() == selected:
             (emit or write_json)(target, payload)
 
+    vocab = vocabulary_of(data)
+    is_law = vocab.name == "law"
     order, states, _ = build(data)
     acts = indexed(data.get("acts", []), "id", "acts")
+    groups = indexed(data.get("masses", []), "id", vocab.group_table)
     departures_by_act: dict[str, list[dict]] = {}
     for departure in data.get("departures", []):
         departures_by_act.setdefault(departure.get("act", ""), []).append(departure)
@@ -3494,6 +4142,88 @@ def fragments(data: dict, root: Path, slice_id: str, *, selected: str | None = N
     }
     histories = unit_histories(order, acts, sets)
 
+    if is_law:
+        # Cross-indexing for law slices:
+        # 1) Sourced `[[fontes]]` (outgoing + reverse `cited_in_fontes`)
+        # 2) Parsed intra-Code canon citations (`cites` + reverse `cited_by`)
+        # 3) Triptych `/texts/` publication backlinks from `source-bindings.toml`
+        known_by_line_canon: dict[tuple[str, int], list[str]] = {}
+        for uid, hist in histories.items():
+            line_id = hist["stations"][0]["line"]
+            m = re.match(r"^[a-z0-9]+-c-(\d+)(?:-|$)", uid)
+            if m:
+                known_by_line_canon.setdefault((line_id, int(m.group(1))), []).append(uid)
+        for key in known_by_line_canon:
+            known_by_line_canon[key].sort(key=lambda uid: (histories[uid].get("order", 0), uid))
+
+        fontes_out: dict[str, list[dict]] = {}
+        fontes_in: dict[str, list[dict]] = {}
+        for row in data.get("fontes", []):
+            src_uid = str(row["unit"])
+            tgt_uid = row.get("target_unit")
+            entry = {
+                "relation": row["relation"],
+                "source": str(row["source"]).strip(),
+            }
+            if tgt_uid:
+                entry["target_unit"] = tgt_uid
+                if tgt_uid in histories:
+                    entry["target_name"] = histories[tgt_uid]["name"]
+                    entry["target_line"] = histories[tgt_uid]["stations"][0]["line"]
+            if row.get("target_citation"):
+                entry["target_citation"] = str(row["target_citation"]).strip()
+            if row.get("target_code"):
+                entry["target_code"] = str(row["target_code"]).strip()
+            if row.get("note"):
+                entry["note"] = str(row["note"]).strip()
+            fontes_out.setdefault(src_uid, []).append(entry)
+            if tgt_uid:
+                rev = {
+                    "unit": src_uid,
+                    "name": histories[src_uid]["name"] if src_uid in histories else src_uid,
+                    "line": histories[src_uid]["stations"][0]["line"] if src_uid in histories else "",
+                    "relation": row["relation"],
+                    "source": str(row["source"]).strip(),
+                }
+                if row.get("note"):
+                    rev["note"] = str(row["note"]).strip()
+                fontes_in.setdefault(str(tgt_uid), []).append(rev)
+
+        cites_out: dict[str, list[str]] = {}
+        cited_by_in: dict[str, list[str]] = {}
+        for uid, hist in histories.items():
+            line_id = hist["stations"][0]["line"]
+            recent = next((stop for stop in reversed(hist["stations"]) if stop["after"]), None)
+            text = ((recent or {}).get("after") or {}).get("text", "")
+            refs = _extract_intra_code_refs(text, line_id, known_by_line_canon, uid)
+            if refs:
+                cites_out[uid] = refs
+                for target_uid in refs:
+                    cited_by_in.setdefault(target_uid, []).append(uid)
+
+        backlinks = triptych_law_backlinks(ROOT)
+        for uid, hist in histories.items():
+            if fontes_out.get(uid):
+                hist["fontes"] = fontes_out[uid]
+            if fontes_in.get(uid):
+                hist["cited_in_fontes"] = fontes_in[uid]
+            if cites_out.get(uid):
+                hist["cites"] = cites_out[uid]
+            if cited_by_in.get(uid):
+                hist["cited_by"] = sorted(
+                    set(cited_by_in[uid]),
+                    key=lambda other: (histories[other].get("order", 0), other),
+                )
+            if backlinks.get(uid):
+                hist["triptych_articles"] = backlinks[uid]
+            hist["division"] = hist["mass"]
+            chain = chain_of(groups, hist["mass"], vocab)
+            if chain:
+                hist["divisions"] = chain
+    else:
+        for hist in histories.values():
+            hist.pop("order", None)
+
     for act_id in order:
         act = acts[act_id]
         name = sorted_name(str(act["date"]), act_id)
@@ -3504,8 +4234,8 @@ def fragments(data: dict, root: Path, slice_id: str, *, selected: str | None = N
         edges = {
             field: (act.get(field) or "").strip()
             for field in ("root_basis", "parent_basis", "reception_basis",
-                          "via_unrepresented_basis", "printing_basis", "act_citation_note",
-                          "act_citation_scope")
+                          "via_unrepresented_basis", "printing_basis", "distinct_edition_basis",
+                          "act_citation_note", "act_citation_scope")
             if act.get(field)
         }
         if receptions_of(act):
@@ -3518,13 +4248,25 @@ def fragments(data: dict, root: Path, slice_id: str, *, selected: str | None = N
                 for row in receptions_of(act)
             ]
         write(root / slice_id / "station" / f"{name}.json", {**sets[act_id], "edges": edges})
-        write(root / slice_id / "state" / f"{name}.json", standing(act_id, act, states[act_id]))
+        write(
+            root / slice_id / "state" / f"{name}.json",
+            standing(act_id, act, states[act_id], slice_id=slice_id if is_law else None),
+        )
     for unit_id, history in sorted(histories.items()):
         write(root / slice_id / "unit" / f"{unit_id}.json", history)
-    vocab = vocabulary_of(data)
-    groups = indexed(data.get("masses", []), "id", vocab.group_table)
+
+    ordered_histories = (
+        sorted(
+            histories.values(),
+            key=lambda h: (h["stations"][0]["line"], h.get("order", 0), h["unit"]),
+        )
+        if is_law
+        else [histories[uid] for uid in sorted(histories)]
+    )
     index = []
-    for _, history in sorted(histories.items()):
+    for history in ordered_histories:
+        recent = next((stop for stop in reversed(history["stations"]) if stop["after"]), None)
+        last = (recent or {}).get("after") or {}
         row = {
             "unit": history["unit"],
             "name": history["name"],
@@ -3541,10 +4283,39 @@ def fragments(data: dict, root: Path, slice_id: str, *, selected: str | None = N
             # canon 1012 belongs to would gather two different canons into one.
             "line": history["stations"][0]["line"],
         }
-        chain = chain_of(groups, history["mass"], vocab)
-        if chain:
-            row["divisions"] = chain
+        if is_law:
+            row["division"] = history["mass"]
+            row["order"] = history.get("order", 0)
+            row["has_text"] = bool((last.get("text") or "").strip())
+            row["has_translation"] = bool((last.get("translation") or "").strip())
+            # Extract paragraph numbers present in whole-canon text so citation
+            # lookups like `c. 87 §1` distinguish present vs non-existent §N.
+            if not re.search(r"-\d+(?:-i\d+)?$", history["unit"]):
+                par_nums = sorted({
+                    int(m.group(1))
+                    for m in re.finditer(r"§\s*(\d{1,2})\b", str(last.get("text") or ""))
+                })
+                if par_nums:
+                    row["paragraphs"] = par_nums
+            if last.get("translation_status"):
+                row["translation_status"] = last["translation_status"]
+            if last.get("grammar"):
+                row["grammar"] = last["grammar"]
+            if last.get("citation_label"):
+                row["citation_label"] = last["citation_label"]
+            if history.get("triptych_articles"):
+                row["articles"] = len(history["triptych_articles"])
+        if not is_law:
+            chain = chain_of(groups, history["mass"], vocab)
+            if chain:
+                row["divisions"] = chain
         index.append(row)
+
+    ordered_groups = (
+        sorted(groups.items(), key=lambda pair: division_sort_key(pair[0], pair[1]))
+        if is_law
+        else sorted(groups.items())
+    )
     write(root / slice_id / "units.json", {
         "slice": slice_id,
         "units": index,
@@ -3556,10 +4327,81 @@ def fragments(data: dict, root: Path, slice_id: str, *, selected: str | None = N
                 vocab.group_word: group_id,
                 **{field: group.get(field, "") for field in vocab.group_fields},
                 **({"within": group["within"]} if group.get("within") else {}),
+                **({"order": int(group["order"])} if is_law and group.get("order") is not None else {}),
             }
-            for group_id, group in sorted(groups.items())
+            for group_id, group in ordered_groups
         ],
     })
+
+    if is_law:
+        # Bilingual search shards: one per body of law (`search/<line>.json`) plus
+        # manifest (`search.json`) so clients search Latin, English working
+        # translations, rubrics, acts, and interpretations without fetching
+        # thousands of individual unit fragments.
+        shards_meta = []
+        by_line: dict[str, list[dict]] = {}
+        for history in ordered_histories:
+            line_id = history["stations"][0]["line"]
+            recent = next((stop for stop in reversed(history["stations"]) if stop["after"]), None)
+            last = (recent or {}).get("after") or {}
+            chain = chain_of(groups, history["mass"], vocab)
+            rubrics = " | ".join(
+                part
+                for step in chain
+                for part in (step.get("designation", ""), step.get("title", ""), step.get("latin_title", ""))
+                if part
+            )
+            interps = [
+                " ".join(
+                    piece for piece in (
+                        stop["interpretation"].get("dubium", ""),
+                        stop["interpretation"].get("responsum", ""),
+                        stop["interpretation"].get("question", ""),
+                        stop["interpretation"].get("answer", ""),
+                    ) if piece
+                )
+                for stop in history["stations"]
+                if stop.get("state") == "interpreted" and stop.get("interpretation")
+            ]
+            entry = {
+                "u": history["unit"],
+                "n": history["name"],
+                "d": history["mass"],
+                "o": history.get("order", 0),
+                "s": 1 if history["standing"] else 0,
+                "la": " ".join((last.get("text") or "").split()),
+                "en": " ".join((last.get("translation") or "").split()),
+                "r": rubrics,
+            }
+            if last.get("translation_status"):
+                entry["ts"] = last["translation_status"]
+            if last.get("subject_note"):
+                entry["sn"] = last["subject_note"]
+            if interps:
+                entry["i"] = " | ".join(interps)
+            by_line.setdefault(line_id, []).append(entry)
+        line_order = [line["id"] for line in (data.get("lines") or [])]
+        for line_id in sorted(by_line, key=lambda lid: (line_order.index(lid) if lid in line_order else 999, lid)):
+            entries = by_line[line_id]
+            shard_rel = f"{slice_id}/search/{line_id}.json"
+            write(root / shard_rel, {
+                "slice": slice_id,
+                "line": line_id,
+                "units": entries,
+            })
+            shards_meta.append({
+                "line": line_id,
+                "path": shard_rel,
+                "units": len(entries),
+                "with_latin": sum(1 for item in entries if item["la"]),
+                "with_english": sum(1 for item in entries if item["en"]),
+            })
+        write(root / slice_id / "search.json", {
+            "schema": "triptych-law-search/v1",
+            "slice": slice_id,
+            "shards": shards_meta,
+        })
+
     return {act_id: sets[act_id]["totals"] for act_id in order}
 
 
@@ -3749,6 +4591,10 @@ def map_payload(data: dict, totals: dict) -> dict:
                 "parent_kind": act.get("parent_kind"),
                 "printing": act.get("printing"),
                 "same_instrument_as": act.get("same_instrument_as"),
+                **({"effective_date": str(act["effective_date"])} if act.get("effective_date") else {}),
+                **({"act_class": act["act_class"]} if act.get("act_class") else {}),
+                **({"companion_acts": list(act["companion_acts"])} if act.get("companion_acts") else {}),
+                **({"total_canons_touched": int(act["total_canons_touched"])} if act.get("total_canons_touched") is not None else {}),
                 "act_citation": act.get("act_citation"),
                 "citation": act.get("citation"),
                 "effect": act.get("effect"),
@@ -3774,6 +4620,9 @@ def map_payload(data: dict, totals: dict) -> dict:
         "group_word": vocab.group_word,
         "unit_word": vocab.unit_word,
         "extent": data.get("extent"),
+        **({"recorded_on": str(data["recorded_on"])} if data.get("recorded_on") else {}),
+        **({"search_index": f"{slice_id}/search.json"} if vocab.name == "law" else {}),
+        **({"witnesses": law_witnesses_summary(data)} if vocab.name == "law" else {}),
         "lines": data.get("lines"),
         "stations": stations,
         # Derived from the act graph, never typed. `commonality` proves the same
@@ -5310,7 +6159,11 @@ def main(argv: list[str] | None = None) -> int:
             if arguments.check and arguments.out is None:
                 with verified_products(ROOT, product_ids=["act-history"]) as products:
                     return structure_all(products.data_root, check_only=True)
-            output = arguments.out or working_data_root(ROOT)
+            output = (
+                (Path.cwd() / arguments.out)
+                if (arguments.out is not None and not arguments.out.is_absolute())
+                else (arguments.out or working_data_root(ROOT))
+            )
             if not arguments.check:
                 output = assert_working_output(ROOT, output)
             return structure_all(output, check_only=arguments.check)
@@ -5326,7 +6179,12 @@ def main(argv: list[str] | None = None) -> int:
             return graph(data)
         check(data)
         if arguments.command == "structure":
-            return structure(data, assert_working_output(ROOT, arguments.out or working_data_root(ROOT)))
+            raw_out = (
+                (Path.cwd() / arguments.out)
+                if (arguments.out is not None and not arguments.out.is_absolute())
+                else (arguments.out or working_data_root(ROOT))
+            )
+            return structure(data, assert_working_output(ROOT, raw_out))
         if arguments.command == "plate":
             payload = plate(data, arguments.out)
             if arguments.preview:

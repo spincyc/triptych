@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek.complete-normalized-48704193"
+edition_id = "edition.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "J.-P. Migne, ed., Patrologiae cursus completus, Series Graeca 27 (Paris: Migne, 1857), cols. 55–546 (reprinting the Benedictine edition of Bernard de Montfaucon, Paris, 1698), printed edition is in the public domain in the United States. Sophia Scriptura presents an OCR transcription of public-domain page images from the Bavarian State Library retaining the printed edition's public-domain status, while dedicating its own notes and structured data under CC0 1.0. https://sophiascriptura.com/fathers/athanasius-expositiones-psalmos/"
+rights_jurisdiction = "United States"
+source_url = "https://sophiascriptura.com/fathers/athanasius-expositiones-psalmos/read/"
+provenance = "Complete 146-unit Greek expression of Expositiones in Psalmos (PG 27 cols. 59–546; Psalms 1–146, breaking off at Ps 146:8) extracted verbatim from the tracked raw Greek JSON artifact, one paragraph per UTF-8 physical line."
+retrieved = "2026-12-08"
+sha256 = "4870419388c90e5f0a6f117ba0d2441a331dd2fc0301425383ae93918ad802d7"
+byte_size = 1149194
+path = "src/sources/works/athanasius-of-alexandria/expositiones-in-psalmos/editions/2026-sophia-scriptura-pg27-greek/artifacts/complete-normalized-48704193/source.txt"
+derived_from = "artifact.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek.complete-greek-json-cb81e337"
+transformation = "Extract the Greek 'o' field for all 146 Psalm units (1–146) in exact numerical order from the tracked raw JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated physical line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

@@ -297,9 +297,7 @@
   --line: #d2c8ba;
   --rubric: #8f3540;
   --rubric-dark: #6f2831;
-  --banner: #641b25;
   --gold: #9f7018;
-  --blue: #3f7180;
   --shadow: 0 1px 2px rgba(38, 34, 30, 0.045);
 
   /* Semantic roles (guidance/corpus-browser-vision.md, "Semantic visual
@@ -319,10 +317,8 @@
   --font-ui: "Triptych Sans", "Triptych Sans Fallback", system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-mono: "Triptych Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   --font-mark: "Triptych Marks", "EB Garamond", "Triptych Serif Fallback", Georgia, serif;
-  --text-xs: 0.75rem;
   --text-sm: 0.8125rem;
   --text-ui: 0.875rem;
-  --text-base: 1rem;
   --text-prose: 1.125rem;
   --hairline: rgba(38, 34, 30, 0.13);
   --hairline-strong: rgba(38, 34, 30, 0.3);
@@ -374,6 +370,12 @@ body:has(.publication-reader),
 body:has(.encyclicals-page) { --shell-max: 88rem; }
 body:has(.page-home),
 body:has(.page-catalog) { --shell-max: 92rem; }
+@media (min-width: 60rem) {
+  body:has(.catena-page) { --shell-max: 94rem; }
+}
+@media (min-width: 68.75rem) {
+  body:has(.history-page) { --shell-max: 92rem; }
+}
 
 a { color: var(--rubric); text-decoration-thickness: 0.07em; text-underline-offset: 0.16em; }
 a:hover { color: var(--rubric-dark); }
@@ -439,20 +441,19 @@ a:focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 3px; }
   line-height: 1.32;
 }
 
-nav { display: flex; gap: 1.35rem; font-family: var(--font-ui); font-size: var(--text-ui); font-weight: 500; }
-nav a { color: var(--ink); text-decoration: none; }
-nav a:hover { color: var(--rubric-dark); text-decoration: underline; text-underline-offset: 0.25rem; }
+.site-header nav { display: flex; gap: 1.35rem; font-family: var(--font-ui); font-size: var(--text-ui); font-weight: 500; }
+.site-header nav a { color: var(--ink); text-decoration: none; }
+.site-header nav a:hover { color: var(--rubric-dark); text-decoration: underline; text-underline-offset: 0.25rem; }
 
 .release-banner {
   padding: 0.65rem 1rem;
   color: #fff;
-  background: var(--banner);
+  background: var(--rubric-dark);
   font-family: var(--font-ui);
   font-size: 0.88rem;
   text-align: center;
 }
 .release-banner.preview { background: #5f5043; }
-.release-banner.conditional { background: var(--blue); }
 .release-banner strong { margin-right: 0.35rem; }
 
 .page-shell {
@@ -613,16 +614,8 @@ nav a:hover { color: var(--rubric-dark); text-decoration: underline; text-underl
 .section-toned li::marker { color: var(--section-accent); }
 .section-toned ::selection { background: var(--section-pale); }
 
-/* A catalog is scanned across its full width; a document is read down a
-   column, so its page takes a calm reading measure. */
-.page-shell.reading { max-width: 48rem; }
-
-/* The reading browsers. Wider than a page of prose because they carry a row of
-   controls above the text, narrower than the catalogs because what is under the
-   controls is still prose meant to be read. Everything inside them is styled by
-   shared/browser-core.css and the section stylesheet beside it; what belongs
-   here is only how the site frames them. */
-.page-shell.page-browser { max-width: 72rem; }
+/* Every page archetype inherits its horizontal measure from `--shell-max` on
+   `.page-shell` so `.site-header`, `#main-content`, and `.site-footer` align. */
 .page-shell.reading table { display: block; width: max-content; max-width: 100%; overflow-x: auto; }
 
 /* A reading table whose unbreakable words are wider than the column scrolls
@@ -756,11 +749,10 @@ html:has(.sanctuary-table) { scroll-behavior: auto; }
   padding: 0.45rem 0.6rem;
   border: 1px solid var(--hairline-strong);
   border-radius: var(--radius);
-  background: #fff;
+  background: var(--panel);
   color: var(--ink);
   font: inherit;
 }
-.dictionary-toolbar output { padding-block: 0.6rem; font-variant-numeric: tabular-nums; }
 .dictionary-scroll-hint { margin: 0.4rem 0; color: var(--muted); font-size: 0.88rem; }
 .dictionary-table-region { max-width: 100%; overflow-x: auto; margin-block: 0.8rem 1.5rem; }
 .dictionary-table-region:focus-visible,
@@ -861,14 +853,10 @@ html:has(.sanctuary-table) { scroll-behavior: auto; }
 .dictionary-views figcaption { margin-block: 0.6rem 0.9rem; font-size: 0.9rem; }
 .dictionary-notes { max-width: 75ch; }
 .dictionary-notes :is(h2, h3, h4) { margin: 1.2rem 0 0.5rem; padding: 0; color: var(--ink); font-size: 1.1rem; }
-.dictionary-notes dl { margin: 0; }
-.dictionary-notes dt { margin-top: 0.8rem; font-weight: 600; }
-.dictionary-notes dd { margin: 0.25rem 0 0; }
 .dictionary-notes p { margin: 0.6rem 0; }
 .dictionary-notes summary,
 .dictionary-views summary { min-height: var(--control-min); padding-block: 0.6rem; cursor: pointer; }
-.dictionary-notes :is(.gallery-definition, .gallery-related) { scroll-margin-top: 1rem; }
-.dictionary-notes .gallery-related { margin-top: 1rem; padding-top: 0.6rem; border-top: 1px solid var(--line); }
+.dictionary-notes .gallery-related { scroll-margin-top: 1rem; margin-top: 1rem; padding-top: 0.6rem; border-top: 1px solid var(--line); }
 .sanctuary-table .dictionary-empty td { padding: 1.2rem 0.7rem; }
 .dictionary-empty-message {
   position: sticky;
@@ -885,7 +873,6 @@ html:has(.sanctuary-table) { scroll-behavior: auto; }
 @media (max-width: 760px) {
   .page-shell:has(.sanctuary-table) { padding-inline: 1rem; }
   .dictionary-toolbar label { flex: 1 1 100%; }
-  .dictionary-toolbar output { padding-block: 0; }
   /* A prose cell must fit at one scroll position, even on a 320px viewport. */
   .sanctuary-table { min-width: min(38rem, calc(74px + 12.375rem + var(--dictionary-visible-width, calc(100vw - 3rem)))); }
   .sanctuary-table :is(th, td) { padding: 0.55rem 0.3rem; }
@@ -987,21 +974,12 @@ tbody tr:last-child > :is(th, td) { border-bottom-color: var(--hairline-strong);
    spending height on wrapping. Reading pages keep their own text measure. */
 html:has(.page-catalog, .page-home) { scroll-behavior: auto; }
 :is(.page-catalog, .page-home) {
-  max-width: var(--catalogue-measure, 92rem);
+  max-width: var(--catalogue-measure, var(--shell-max));
   padding: clamp(1.15rem, 2.8vw, 2.75rem);
 }
 :is(.page-catalog, .page-home) > h1 { font-size: clamp(2.1rem, 5vw, 3.1rem); }
 :is(.page-catalog, .page-home) > p { max-width: 72ch; }
-.page-home > h1 + p:has(> em) {
-  margin-top: -0.35rem;
-  margin-bottom: 1.5rem;
-  color: var(--ink-soft);
-  font-family: var(--font-text);
-  font-size: 1.2rem;
-  font-style: italic;
-  font-weight: 400;
-}
-.page-home > h1 + p:not(:has(> em)),
+.page-home > h1 + p,
 .page-home > h2 + p {
   margin-top: -0.25rem;
   color: var(--muted);
@@ -1011,14 +989,7 @@ html:has(.page-catalog, .page-home) { scroll-behavior: auto; }
 }
 .page-home > h1 + p a,
 .page-home > h2 + p a { color: var(--rubric-dark); }
-/* Library portal top navigation (`[Return to ...]`) and intra-page anchor strips. */
-.page-catalog > h1 + p:has(> a:only-child) {
-  margin-top: -0.15rem;
-  margin-bottom: 1.15rem;
-  font-family: var(--font-ui);
-  font-size: var(--text-ui);
-  font-weight: 500;
-}
+/* Intra-page anchor strips on long library catalogues. */
 .page-catalog > p:has(> a[href^="#"] + a[href^="#"]) {
   max-width: none;
   margin-block: 1.1rem 1.4rem;
@@ -1062,7 +1033,6 @@ html:has(.page-catalog, .page-home) { scroll-behavior: auto; }
 /* Home (`Library` and `Read in the browser`) and two-column library sub-portals
    set both columns in EB Garamond for calm, uniform editorial typography. */
 .page-home .catalogue-table tbody td:first-child,
-.page-library-root .catalogue-table tbody td:first-child,
 .page-catalog .catalogue-table:has(> thead > tr > th:nth-child(2):last-child) tbody td:first-child {
   width: 28%;
   color: var(--ink);
@@ -1072,12 +1042,10 @@ html:has(.page-catalog, .page-home) { scroll-behavior: auto; }
   line-height: 1.38;
 }
 .page-home .catalogue-table tbody td:first-child :is(a, strong),
-.page-library-root .catalogue-table tbody td:first-child :is(a, strong),
 .page-catalog .catalogue-table:has(> thead > tr > th:nth-child(2):last-child) tbody td:first-child :is(a, strong) {
   font-weight: 600;
 }
 .page-home .catalogue-table tbody td:last-child,
-.page-library-root .catalogue-table tbody td:last-child,
 .page-catalog .catalogue-table:has(> thead > tr > th:nth-child(2):last-child) tbody td:last-child {
   color: var(--ink-soft);
   font-family: var(--font-text);
@@ -1086,7 +1054,6 @@ html:has(.page-catalog, .page-home) { scroll-behavior: auto; }
   line-height: 1.52;
 }
 .page-home .catalogue-table tbody td:last-child strong,
-.page-library-root .catalogue-table tbody td:last-child strong,
 .page-catalog .catalogue-table:has(> thead > tr > th:nth-child(2):last-child) tbody td:last-child strong {
   color: var(--ink);
   font-weight: 600;
@@ -1164,21 +1131,18 @@ html:has(.page-catalog, .page-home) { scroll-behavior: auto; }
 
 /* The landing's portal table carries each portal's own colour and mark: a
    narrow rule, the mark, and a light wash on the title cell only. */
-.page-home table:first-of-type td,
-.page-library-root table:first-of-type td {
+.page-home table:first-of-type td {
   border-color: var(--hairline);
   background: transparent;
 }
-.page-home table:first-of-type td:first-child,
-.page-library-root table:first-of-type td:first-child {
+.page-home table:first-of-type td:first-child {
   width: 28%;
   border-left: 3px solid var(--portal-accent);
   background: linear-gradient(90deg, color-mix(in srgb, var(--portal-pale) 75%, transparent), color-mix(in srgb, var(--portal-pale) 20%, transparent));
   font-family: var(--font-text);
   font-size: 1.12rem;
 }
-.page-home table:first-of-type td:first-child::before,
-.page-library-root table:first-of-type td:first-child::before {
+.page-home table:first-of-type td:first-child::before {
   float: right;
   margin-left: 0.55rem;
   color: var(--portal-accent);
@@ -1198,20 +1162,13 @@ html:has(.page-catalog, .page-home) { scroll-behavior: auto; }
   font-weight: 400;
   opacity: 0.8;
 }
-.page-home table:first-of-type tbody tr:nth-child(1),
-.page-library-root table:first-of-type tbody tr:nth-child(1) { --portal-accent: #c0b189; --portal-pale: #ede9de; --portal-symbol: "☧"; }
-.page-home table:first-of-type tbody tr:nth-child(2),
-.page-library-root table:first-of-type tbody tr:nth-child(2) { --portal-accent: #b07c07; --portal-pale: #e1cda1; --portal-symbol: "α"; --portal-symbol-scale: 1.3em; }
-.page-home table:first-of-type tbody tr:nth-child(3),
-.page-library-root table:first-of-type tbody tr:nth-child(3) { --portal-accent: #b02419; --portal-pale: #e1aca8; --portal-symbol: "℣"; }
-.page-home table:first-of-type tbody tr:nth-child(4),
-.page-library-root table:first-of-type tbody tr:nth-child(4) { --portal-accent: #2c7a51; --portal-pale: #afccbd; --portal-symbol: "❦"; }
-.page-home table:first-of-type tbody tr:nth-child(5),
-.page-library-root table:first-of-type tbody tr:nth-child(5) { --portal-accent: #5a3f96; --portal-pale: #c0b6d7; --portal-symbol: "✦"; }
-.page-home table:first-of-type tbody tr:nth-child(6),
-.page-library-root table:first-of-type tbody tr:nth-child(6) { --portal-accent: #da8aa0; --portal-pale: #f2d7df; --portal-symbol: "✷"; }
-.page-home table:first-of-type tbody tr:nth-child(7),
-.page-library-root table:first-of-type tbody tr:nth-child(7) { --portal-accent: #484d57; --portal-pale: #cfd1d3; --portal-symbol: "§"; }
+.page-home table:first-of-type tbody tr:nth-child(1) { --portal-accent: #c0b189; --portal-pale: #ede9de; --portal-symbol: "☧"; }
+.page-home table:first-of-type tbody tr:nth-child(2) { --portal-accent: #b07c07; --portal-pale: #e1cda1; --portal-symbol: "α"; --portal-symbol-scale: 1.3em; }
+.page-home table:first-of-type tbody tr:nth-child(3) { --portal-accent: #b02419; --portal-pale: #e1aca8; --portal-symbol: "℣"; }
+.page-home table:first-of-type tbody tr:nth-child(4) { --portal-accent: #2c7a51; --portal-pale: #afccbd; --portal-symbol: "❦"; }
+.page-home table:first-of-type tbody tr:nth-child(5) { --portal-accent: #5a3f96; --portal-pale: #c0b6d7; --portal-symbol: "✦"; }
+.page-home table:first-of-type tbody tr:nth-child(6) { --portal-accent: #da8aa0; --portal-pale: #f2d7df; --portal-symbol: "✷"; }
+.page-home table:first-of-type tbody tr:nth-child(7) { --portal-accent: #484d57; --portal-pale: #cfd1d3; --portal-symbol: "§"; }
 
 code, pre { font-family: var(--font-mono); }
 code { padding: 0.1rem 0.28rem; border-radius: 0.2rem; background: #f0ebe4; font-size: 0.9em; }
@@ -1402,6 +1359,65 @@ a.footnote-backref { text-decoration: none; }
 .section-toned .footnote hr { border-color: var(--section-accent); }
 .section-toned .footnote li:target { background: var(--section-pale); }
 
+/* Static reading-plan HTML volumes (`reading-plans/*.html`), toned in the
+   Scripture section's gold palette. */
+.reading-plan .scripture-reference {
+  margin: -0.25rem 0 0.85rem;
+  font-family: var(--font-text);
+  font-style: italic;
+  font-size: 1.05rem;
+  color: var(--ink-soft);
+}
+.reading-plan h4 {
+  margin: 1.35rem 0 0.4rem;
+  font-family: var(--font-ui);
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  font-variant-numeric: tabular-nums;
+  color: var(--section-ink);
+}
+.reading-plan .bible-paragraph {
+  margin: 0 0 0.8rem;
+  font-family: var(--font-text);
+  font-size: 1.08rem;
+  line-height: 1.66;
+  hyphens: auto;
+}
+.reading-plan .verse-number {
+  font-family: var(--font-ui);
+  font-size: 0.62em;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  line-height: 0;
+  vertical-align: super;
+  margin-right: 0.2em;
+  color: var(--section-ink);
+  user-select: none;
+}
+.reading-plan .reading-refusal {
+  margin: 0.85rem 0 1.25rem;
+  padding: 0.65rem 0.9rem;
+  border-left: 3px solid var(--notice);
+  border-radius: 0 var(--radius, 0.2rem) var(--radius, 0.2rem) 0;
+  background: var(--notice-bg);
+  color: var(--notice);
+  font-family: var(--font-ui);
+  font-size: 0.92rem;
+}
+.reading-plan .reading-refusal p { margin: 0; }
+.reading-plan .period-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.75rem 1.5rem;
+  margin: 2rem 0 1rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--section-line);
+  font-family: var(--font-ui);
+  font-size: 0.9rem;
+}
+
 .site-footer {
   max-width: var(--shell-max);
   margin: 0 auto;
@@ -1448,21 +1464,21 @@ a.footnote-backref { text-decoration: none; }
 
 @media (max-width: 760px) {
   .site-header { grid-template-columns: auto 1fr; padding-block: 1rem 0.5rem; }
-  nav { grid-column: 1 / -1; flex-wrap: wrap; border-top: 1px solid var(--line); }
+  .site-header nav { grid-column: 1 / -1; flex-wrap: wrap; border-top: 1px solid var(--line); }
   /* The primary navigation is the most-tapped thing on the site and these
      links were bare text about 24px tall. 2.75rem is 44px, the smallest target
      Apple's interface guidelines will call reliable. The height is spent on the
      touch box, not on chrome: the header's own padding gives most of it back. */
-  nav a { display: inline-flex; align-items: center; min-height: var(--control-min); }
-  .site-footer a { display: inline-block; padding-block: 0.35rem; }
+  .brand a,
+  .site-header nav a,
+  .breadcrumb a,
+  .site-footer a { display: inline-flex; align-items: center; min-height: var(--control-min); }
   .page-shell { margin-top: 0; border-left: 0; border-right: 0; border-radius: 0; box-shadow: none; }
   table { display: block; overflow-x: auto; }
   .catalogue-table { --catalogue-cell-padding: 0.45rem 0.4rem; font-size: 0.875rem; }
   .page-home .catalogue-table tbody td:first-child,
-  .page-library-root .catalogue-table tbody td:first-child,
   .page-catalog .catalogue-table:has(> thead > tr > th:nth-child(2):last-child) tbody td:first-child { width: auto; font-size: 1.02rem; }
   .page-home .catalogue-table tbody td:last-child,
-  .page-library-root .catalogue-table tbody td:last-child,
   .page-catalog .catalogue-table:has(> thead > tr > th:nth-child(2):last-child) tbody td:last-child { font-size: 0.96rem; }
   .catalogue-table :is(th, td) {
     min-width: 0;
@@ -1570,7 +1586,6 @@ a.footnote-backref { text-decoration: none; }
     grid-row: auto;
     padding-top: 0.4rem;
   }
-  .catalogue-propers-cycle tr { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .catalogue-propers tr > :nth-last-child(2) { grid-column: 1; }
   .catalogue-propers tr > :last-child { grid-column: 2; }
   .catalogue-propers-id tr { grid-template-columns: 2.1rem repeat(2, minmax(0, 1fr)); }
@@ -1578,27 +1593,6 @@ a.footnote-backref { text-decoration: none; }
   .catalogue-propers-id tr > :nth-child(2) { grid-column: 2 / -1; grid-row: 1; }
   .catalogue-propers-id tr > :nth-last-child(2) { grid-column: 2; }
   .catalogue-propers-id tr > :last-child { grid-column: 3; }
-  .catalogue-propers-cycle tr > :first-child { padding-right: 3.2rem; }
-  .catalogue-propers-cycle tr > :nth-child(2) {
-    grid-column: 2;
-    grid-row: 1;
-    justify-self: end;
-  }
-  .catalogue-propers-id.catalogue-propers-cycle tr {
-    grid-template-columns: 3.7rem repeat(2, minmax(0, 1fr));
-  }
-  .catalogue-propers-id.catalogue-propers-cycle tr > :first-child { padding-right: 0.35rem; }
-  .catalogue-propers-id.catalogue-propers-cycle tr > :nth-child(2) {
-    grid-column: 2 / -1;
-    padding-right: 3.2rem;
-    justify-self: stretch;
-  }
-  .catalogue-propers-id.catalogue-propers-cycle tr > :nth-child(3) {
-    grid-column: 3;
-    grid-row: 1;
-    justify-self: end;
-  }
-  .catalogue-propers-3.catalogue-propers-cycle tr { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .catalogue-propers-3 tr > :nth-last-child(3) { grid-column: 1; }
   .catalogue-propers-3 tr > :nth-last-child(2) { grid-column: 2; }
   .catalogue-propers-3 tr > :last-child { grid-column: 3; }
@@ -1612,19 +1606,6 @@ a.footnote-backref { text-decoration: none; }
   .catalogue-propers-id.catalogue-propers-id-wide tr > :first-child { padding-right: 0.35rem; }
   .catalogue-propers-3.catalogue-propers-id.catalogue-propers-id-wide tr {
     grid-template-columns: 3.7rem repeat(3, minmax(0, 1fr));
-  }
-  .catalogue-propers-3.catalogue-propers-cycle tr > :nth-child(2) {
-    grid-column: 3;
-    grid-row: 1;
-    justify-self: end;
-  }
-  .catalogue-propers-3.catalogue-propers-id.catalogue-propers-cycle tr {
-    grid-template-columns: 3.7rem repeat(3, minmax(0, 1fr));
-  }
-  .catalogue-propers-3.catalogue-propers-id.catalogue-propers-cycle tr > :nth-child(3) {
-    grid-column: 4;
-    grid-row: 1;
-    justify-self: end;
   }
   /* The dossier's four columns need up to about 570px of unbreakable words,
      against 342px of measure at a 390px phone, so each row is set as two lines
@@ -1693,7 +1674,7 @@ a.footnote-backref { text-decoration: none; }
 }
 
 @media print {
-  .site-header nav, .release-banner, .site-footer, .skip-link { display: none; }
+  .site-header nav, .release-banner, .site-footer, .skip-link, .reading-plan .period-nav { display: none; }
   body, .page-shell { background: #fff; }
   .page-shell { max-width: none; margin: 0; padding: 0; border: 0; box-shadow: none; }
   .catalogue-table thead { position: static; }

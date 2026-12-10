@@ -661,6 +661,7 @@
         "index-bible",
         "mass-propers",
         "papal-documents",
+        "reading-plan-ics",
         "source-library",
         "source-reader",
         "typeset-bible",
@@ -679,6 +680,21 @@
       "requires": [],
       "stage": "draft",
       "usage": "reading-plan {check,structure} [--root DIR] [--out DIR] [--verbose]"
+    },
+    "reading-plan-ics": {
+      "idempotent": true,
+      "json": true,
+      "lang": "python",
+      "mutates": true,
+      "origin": "local",
+      "purpose": "Generate and verify yearly Story of Salvation reading-plan iCalendar (.ics) feeds.",
+      "requires": [
+        "calendar-ics",
+        "reading-plan",
+        "typeset-bible"
+      ],
+      "stage": "draft",
+      "usage": "reading-plan-ics {check,day,generate} [--feed ID] [--first Y] [--last Y] [--date D] [--out DIR] [--json]"
     },
     "release-bindings": {
       "idempotent": true,

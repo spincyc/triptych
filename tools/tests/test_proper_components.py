@@ -471,7 +471,7 @@ class ResearchBuildTests(unittest.TestCase):
         (self.root / "scripts").mkdir()
         # Copies, not links: the checker finds its repository from its own path.
         shutil.copy2(PATH, self.root / "tools/check-proper-components")
-        for name in ("_proper_components.py", "_tooling.py"):
+        for name in ("_proper_components.py", "_tooling.py", "_document_types.py"):
             shutil.copy2(ROOT / "scripts" / name, self.root / "scripts" / name)
         self.executable("tools/tpt", "#!/usr/bin/env python3\n"
                         "import os, sys\n"

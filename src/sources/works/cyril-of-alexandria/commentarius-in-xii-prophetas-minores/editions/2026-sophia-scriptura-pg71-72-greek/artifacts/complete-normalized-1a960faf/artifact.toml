@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.cyril-of-alexandria.commentarius-in-xii-prophetas-minores.2026-sophia-scriptura-pg71-72-greek.complete-normalized-1a960faf"
+edition_id = "edition.cyril-of-alexandria.commentarius-in-xii-prophetas-minores.2026-sophia-scriptura-pg71-72-greek"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its structured data, notes, and Greek transcription presentation to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). The underlying Greek text is transcribed from Bayerische Staatsbibliothek OCR of a library copy of J.-P. Migne, ed., Patrologiae cursus completus, Series Graeca, vols. 71–72 (Paris, 1864; reprinting J. Aubert, Paris, 1638), which is in the public domain in the United States. https://sophiascriptura.com/fathers/cyril-alexandria-prophetas-minores/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/cyril-alexandria-prophetas-minores/read/"
+provenance = "Complete 568-unit published Greek expression covering all Twelve Minor Prophets (Hosea 1.0.0 through Malachi 12.4.5, PG 71–72), extracted from the downloaded Sophia Scriptura text.json and verified in key inventory and natural numerical order against the HTML index. One physical UTF-8 line per unit (568 lines) without added modern headings or notes."
+retrieved = "2026-12-08"
+sha256 = "1a960faf28a7de98a11f919da58fc2ed189f69b42f96d3749112952d23726927"
+byte_size = 3674067
+path = "src/sources/works/cyril-of-alexandria/commentarius-in-xii-prophetas-minores/editions/2026-sophia-scriptura-pg71-72-greek/artifacts/complete-normalized-1a960faf/source.txt"
+derived_from = "artifact.cyril-of-alexandria.commentarius-in-xii-prophetas-minores.2026-sophia-scriptura-pg71-72-greek.complete-greek-json-b0810b80"
+transformation = "Extract the Greek 'o' field for all 568 units in natural numerical reading order (1.0.0–12.4.5) from the tracked raw Greek JSON artifact, split on blank lines, and normalize internal whitespace within each paragraph to one UTF-8 LF-terminated physical line without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

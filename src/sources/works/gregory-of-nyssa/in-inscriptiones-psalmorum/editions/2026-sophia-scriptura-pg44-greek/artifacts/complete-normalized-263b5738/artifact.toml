@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.gregory-of-nyssa.in-inscriptiones-psalmorum.2026-sophia-scriptura-pg44-greek.complete-normalized-263b5738"
+edition_id = "edition.gregory-of-nyssa.in-inscriptiones-psalmorum.2026-sophia-scriptura-pg44-greek"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "J.-P. Migne, Patrologiae cursus completus, Series Graeca 44 (Paris: Migne, 1863), cols. 431–608, is in the public domain in the United States; Sophia Scriptura's Bavarian State Library OCR Greek presentation and data are dedicated under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/gregory-nyssa-inscriptiones-psalmorum/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/gregory-nyssa-inscriptiones-psalmorum/read/"
+provenance = "Complete 26-unit Greek expression (PG 44 cols. 431–608) in exact natural numerical order, extracted verbatim from the tracked raw Greek JSON artifact."
+retrieved = "2026-12-07"
+sha256 = "263b5738786d2ff45198855dfec3a76d021f12061e7efc00cf8a83498ef97b89"
+byte_size = 431531
+path = "src/sources/works/gregory-of-nyssa/in-inscriptiones-psalmorum/editions/2026-sophia-scriptura-pg44-greek/artifacts/complete-normalized-263b5738/source.txt"
+derived_from = "artifact.gregory-of-nyssa.in-inscriptiones-psalmorum.2026-sophia-scriptura-pg44-greek.complete-greek-json-ec47158e"
+transformation = "Extract the Greek 'o' field for all 26 units in exact natural numerical order from the tracked raw Greek JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

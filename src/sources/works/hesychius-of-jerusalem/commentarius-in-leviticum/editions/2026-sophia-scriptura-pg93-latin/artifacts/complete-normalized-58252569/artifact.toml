@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.hesychius-of-jerusalem.commentarius-in-leviticum.2026-sophia-scriptura-pg93-latin.complete-normalized-58252569"
+edition_id = "edition.hesychius-of-jerusalem.commentarius-in-leviticum.2026-sophia-scriptura-pg93-latin"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "J.-P. Migne, Patrologia Graeca 93 (Paris, 1860), cols. 787–1180, printed edition is in the public domain in the United States; Sophia Scriptura's Tesseract OCR transcription from Internet Archive public-domain page images and data are dedicated under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/hesychius-jerusalem-commentarius-leviticum/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/hesychius-jerusalem-commentarius-leviticum/read/"
+provenance = "Complete 33-unit Latin expression (PG 93 cols. 787–1180) in exact natural numerical order, extracted verbatim from the tracked raw Latin JSON artifact."
+retrieved = "2026-12-08"
+sha256 = "5825256970366158c26dec7dd1e97d09300ace2afaa3c102e6c57ec1b1ea5f0d"
+byte_size = 1062187
+path = "src/sources/works/hesychius-of-jerusalem/commentarius-in-leviticum/editions/2026-sophia-scriptura-pg93-latin/artifacts/complete-normalized-58252569/source.txt"
+derived_from = "artifact.hesychius-of-jerusalem.commentarius-in-leviticum.2026-sophia-scriptura-pg93-latin.complete-latin-json-c4d6a1d5"
+transformation = "Extract the Latin 'o' field for all 33 units in exact natural numerical order from the tracked raw Latin JSON artifact, split on blank-line paragraph boundaries, and normalize internal whitespace to one UTF-8 LF-terminated line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

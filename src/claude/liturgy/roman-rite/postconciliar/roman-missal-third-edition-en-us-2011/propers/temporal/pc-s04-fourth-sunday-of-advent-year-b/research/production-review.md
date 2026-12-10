@@ -840,6 +840,9 @@ run. No research evidence record was changed by this stage.
   the homily, which this stage does not edit; their files are unchanged and are
   rederived later in the run. The shared owner's `propers/verified.md` still
   summarises Preface II with "bore"; that record is not this leaf's to change.
+  (Remark of 9 December 2026, research stage of run `de812c4c88951050`: the
+  owner has since revised that summary, which now follows the Latin and no
+  longer says "bore"; see `scope.md` section 3.9.)
 
 ### Extent
 
@@ -1157,5 +1160,584 @@ result reports their outcomes.
 **Standing findings.** The advisories of the passing reviews of this run
 (RES-017, RES-018, STU-017 to STU-020, SYN-009, HOM-001) and their
 observations are in `evaluations/blocking-findings-v1.toml`.
+
+**Print.** No export was requested. No PDF was built or inspected.
+
+## Author-study, revision run `de812c4c88951050`, iteration 0 (9 December 2026)
+
+Revised 9 December 2026 in `proper-study` v21, run `de812c4c88951050`, seeded at
+commit `d631329666eda8a665bb50e7212a59ff03623c11`, by `claude-opus-5-5` in a
+fresh Claude Code harness subagent (dispatched reasoning effort high). The run
+carries the maintainer's request of 9 December 2026 to fix the advisories the
+first revision left standing. No prior, carried or advisory finding was
+forwarded in the packet; the study-owned items below come from the run's
+research handoff and from the research-review advisory RES-019. Each repair
+stays in the sentence or record it concerns. No research evidence record was
+changed by this stage.
+
+### What changed
+
+- **STU-017.** Preface II is described from its Latin, read again for this
+  stage in the 2002 Missal at p. 312 (registered artifact, SHA-256
+  `0b458944…`, matched before reading). The appointed-text note says that
+  Christ grants his people to go out with joy to meet the mystery of his birth
+  (*tribuit nos praevenire gaudentes*), and that he is to find them keeping
+  vigil in prayer and rejoicing as they praise him, with the Latin *in oratione
+  pervigiles et in suis … laudibus exsultantes*. The map row in the opening
+  says the same. *Ineffabili dilectione* is "with ineffable love" in the map
+  row, the appointed-text note, the first interpretation and the third, in
+  place of the phrase the research record withdrew. The concise study's themes
+  page, which STU-017's observation names, belongs to the synthesis stage and
+  was not edited here.
+- **RES-019 (study side).** The Prayer after Communion is described from its
+  Latin (read again at p. 97), not by an English rendering of its opening
+  clause. The map row and the appointed-text note say that the prayer calls
+  what the people have received a pledge, *pignus*, of eternal redemption, and
+  asks that the nearer the day of the saving feast comes, the more devoutly
+  they may make their way toward keeping the mystery of the Son's birth
+  worthily (*quanto magis … tanto devotius*). The second interpretation's
+  sentence on the Missal's word *mysterium* uses the same description and drops
+  "watchful in prayer". "Press on" is gone from the study. The concise
+  inventory, which prints the old opening in quotation marks, belongs to the
+  synthesis stage. The approved English was not read; these descriptions were
+  made from the Latin and were not compared with it.
+- **STU-018.** The second interpretation now says that Chrysostom explains the
+  doxology in the twenty-seventh of his homilies on Romans, where he reads it
+  after 14:23, in place of "the last of his homilies". The citation is
+  unchanged.
+- **STU-019.** The first in-text citation of Bede's homily on this Gospel (first
+  interpretation) reads "*Homilies on the Gospels* I.1, in Migne's numbering".
+  The References give PL 94, cols. 9 ff., and say that the critical edition
+  (*Corpus Christianorum, Series Latina* 122) numbers the homilies
+  differently. The critical edition's own number for the homily is not given,
+  because research reports it only from secondary pages that were not
+  identified or checked (`scope.md` section 10).
+- **STU-020.** In `proper-components.toml`, Peter Chrysologus stays among the
+  third lane's `authors` and is removed from its `carrying_authors`, and the
+  lane comment says so. This agrees with `interpretations.md`, which treats him
+  as an analogue for the third reading, and with the study, which sets Sermon
+  143 beside Bernard 2.7 and says that neither quotes Isaiah 45:8.
+- **RES-017.** Checked, not changed: the study credits Bernard 2.11 only with
+  *Gabriel tandem exhibuit ipsam* ("showed the Virgin herself"), credits
+  Mary's having read Isaiah 7:14 to Ambrose and Bede, and gives Rupert's
+  *in terra cordis nostri* as the earth of our heart in the clause on the
+  clouds.
+- **Provenance.** `generation-metadata.tex` now states run `de812c4c88951050`
+  of `proper-study` v21 and its seed commit, and a contribution for this stage
+  is added.
+- **Not acted on.** SYN-009 (concise commentary) and HOM-001 (homily) belong to
+  the concise study and the homily, which this stage does not edit; they are
+  rederived later in the run. RES-020 concerns research records only.
+
+### Extent
+
+About 11,700 words of exposition (opening, setting, interpretations,
+comparison), about 8,770 of them in the three interpretations, by the method of
+the previous entry; the repairs added some 30 words. No print compile was made
+at this iteration.
+
+### Source limits
+
+Read again for this stage: the 2002 *Missale Romanum*, pp. 97 (*Sumpto
+pignore*) and 312 (Preface II), in the text layer of the registered artifact,
+fetched from its recorded location and matched to its SHA-256 and length; the
+fetched copy was kept outside the repository. Chrysostom's Homily 27 and Bede's
+homily were not read again for this stage: the placement after 14:23 is the
+appointed-text note's, and the PL column and the numbering statement come from
+the registered edition record of Bede's homilies and `scope.md` section 10. The
+limits of the earlier author-study entries stand.
+
+### Checks
+
+- `tools/tpt document-types refresh --check`: current.
+- `scripts/_proper_study.py check --phase content --edition research
+  --require-presentation --require-format --require-authority
+  --require-orientation --require-orientation-v4 --mode source`: pass.
+- Every `check-content-preflight` check of the study-preflight gate, including
+  `restricted-not-reproduced`, `house-voice`, `section-references` and
+  `provenance-matches-run`: pass.
+- Web probe (`tools/tpt web-edition`, run artifacts `author-study-0000/web-probe`):
+  converted, with the twelve `proper-<key>` anchors.
+- No print proof was requested or made.
+
+## Derive-synthesis, revision run `de812c4c88951050`, iteration 0 (9 December 2026)
+
+Revised by `claude-opus-5-5` in a fresh Claude Code harness subagent
+(dispatched reasoning effort high), from the expansive study as the
+author-study stage of this run revised it and its review accepted it. No prior,
+carried or advisory finding was forwarded in the packet; the items below come
+from the run's research handoff (SYN-009 and the concise side of STU-017) and
+from the author-study stage's note on the Prayer after Communion. No study
+section, research record, shared formulary record, `publication.toml` or
+component manifest was changed; `synthesis.tex` and the generated page 2 are
+current after `tools/tpt document-types refresh`.
+
+### What changed
+
+- **Preface II.** The inventory row and the themes pages now follow the study's
+  description from the Latin: the Virgin Mother awaited him "with ineffable
+  love" (*ineffabili dilectione*; the previous entry's *ineffabili amore*
+  misnames the Latin word), and Christ grants his people to go out with joy to
+  meet the mystery of his birth and is to find them "keeping vigil in prayer and
+  rejoicing as they praise him". "Inexpressible" and "keeping watch in prayer"
+  are gone. The commentary's sentence on the Missal's word *mysterium* says
+  "going out with joy to meet". No approved English was read or quoted.
+- **Prayer after Communion.** The inventory no longer prints an English opening
+  in quotation marks beside *Sumpto pignore*; its row says that the people call
+  what they have received a pledge of eternal redemption and ask to keep the
+  feast of the Son's birth more devoutly as it nears. The themes pages follow
+  the study: the prayer calls what the people have received a pledge of eternal
+  redemption and asks that, the nearer the feast comes, the more devoutly they
+  may make their way toward keeping the mystery of the Son's birth worthily.
+  "Press on" and "celebrate" are gone; the commentary says the prayer "asks to
+  keep it worthily".
+- **SYN-009.** Both limits are restored in the commentary. Ambrose's silence on
+  Mary's resolve is bounded to "the passage read here", as in the study's
+  comparison. Augustine's words on Zechariah "show one way in which" a mystery
+  written in the prophets could still be kept silent, "it was not understood
+  until it was fulfilled", as in the second interpretation.
+- **Scope note.** Its account of the links the authors themselves make now
+  adds Augustine's, who sets the psalm's clause on the children who forsake the
+  law beside Nathan's words on the son's sins (*City of God* XVII.9), and
+  Bernard's, who brings Isaiah's prophecy of the Virgin to the Annunciation
+  (*Super Missus est* 2.11). Both are already reported in the commentary, and
+  without them the closing sentence credited them to the study. The study's own
+  relations paragraph has the same gap (study-review advisory STU-021) and was
+  not edited here.
+- **Not changed.** RES-017 was checked in the concise prose: Bernard 2.11 is
+  credited only with Gabriel showing the Virgin herself, Mary's having read
+  Isaiah 7:14 is credited to Ambrose and Bede, and Rupert is credited with the
+  Virgin's opening by receiving the Word. Bede's homily keeps its title and its
+  References entry in Migne's numbering, PL 94, col. 9 onward (STU-019).
+  Chrysostom's homily is cited as *Homilies on Romans* 27 with no "last of"
+  (STU-018). The map row and the themes sentence on the Prayer over the
+  Offerings, accepted in earlier reviews, were not compared with the approved
+  English.
+
+### Extent and checks
+
+- Substantive words, counted on the sources without markup: page 1, about 590;
+  Themes and Movement, about 1,590; commentary with its table, about 4,950;
+  about 7,130 in all, with about 970 more in the scope note and References. The
+  revision added about 50 words.
+- `tools/tpt document-types refresh --check`; `scripts/_proper_study.py check`
+  in source mode, content phase, synthesis edition (date 2026-12-20) with every
+  presentation, format, authority and orientation-v4 contract; every
+  `check-content-preflight` check of the synthesis preflight gate, including
+  `restricted-not-reproduced`, `house-voice`, `section-references` and
+  `provenance-matches-run`; `check-generation-metadata`;
+  `check-proper-components` for the synthesis edition and against the proof's
+  auxiliary file: pass.
+- Author proof, built with `tools/print-document` outside the repository with an
+  uncommitted revision stamp (not a print review): 12 pages, no overfull or
+  underfull boxes and no undefined references; inventory and all four overview
+  rows on page 1, dates on 2, themes on 3–4, commentary from 5, and the
+  colophon on page 12. A first proof with a longer Prayer after Communion row
+  pushed the anagogical row to page 2; the row was shortened to two lines.
+
+## Derive-homily, revision run `de812c4c88951050`, iteration 0 (9 December 2026)
+
+Revised by `claude-opus-5-5` in a fresh Claude Code harness subagent
+(dispatched reasoning effort high), from the published homily and the two
+studies as this run revised them and their reviews accepted them. No prior,
+carried or advisory finding was forwarded in the packet; the homily-review
+advisory HOM-001 came from the run's research handoff. Only
+`sections/homily/10-homily.tex`, `sections/homily/90-note.tex`, one
+contribution line in `generation-metadata.tex` and this section were changed;
+`homily.tex` is current after `tools/tpt document-types refresh`. No study or
+concise section, research record, `publication.toml` or component manifest was
+changed.
+
+- **Argument.** Unchanged: the first interpretation, *The House God Builds for
+  David*, with Ambrose on Mary's question and on her answer (*In Lucam*
+  II.14–16) from the second, *The Mystery Spoken to Mary*.
+- **What changes for the listener, and the textual detail that changes it.**
+  Unchanged: "Shalt thou build me a house to dwell in?" (2 Sam 7:5) against
+  "the Lord will make thee a house" (7:11), with Mary's "How shall this be
+  done, because I know not man?" answered by the Spirit (Lk 1:34–35): no man
+  builds this house, and the fight against vice is Bernard's "as far as I am
+  helped" (*renitor quantum juvor*), done by one who already belongs to Christ.
+- **HOM-001 (handoff lead).** The speech again names the feast now near. After
+  the pledge of the Prayer after Communion it says: "We will also ask to keep
+  the feast of Christ's birth, five days away, more devoutly the nearer it
+  comes." That describes the prayer's *quanto magis dies salutiferae
+  festivitatis accedit, tanto devotius proficiamus ad Filii tui digne
+  nativitatis mysterium celebrandum* from the Latin, in the words the study
+  and the concise study use for it; no approved English was read or quoted.
+  The sentence stands before "David received a promise and died before he saw
+  it kept", so the feast near at hand is heard beside the promise David did not
+  live to see kept. The note gives the Latin and the date. The 22 words it adds
+  were taken out elsewhere, so the length is unchanged: Nathan's return is told
+  in one sentence ("but that night the Lord sends Nathan back with a
+  question"), Solomon's heart is turned "to other gods", the psalm's accusation
+  is one sentence, and two connecting words are cut. No quotation, attribution
+  or citation moved.
+- **SYN-001 and the Preface.** The homily does not use *Super Missus est* 2.11
+  or the prophets' one spirit, so the synthesis-review advisory does not reach
+  it. It does not use Preface II, and describes the Collect, the Prayer over the
+  Offerings and the Prayer after Communion from their Latin, as before.
+- **Not inherited.** The homily does not use the Romans doxology (STU-018),
+  Bede's homily (STU-019), Chrysologus (STU-020), the concise sentences of
+  SYN-009, or the relations paragraph of STU-021. It names no section by number
+  and has no `\ref`.
+- **Sources read again.** The shared owner's description of the Prayer after
+  Communion, the study's appointed-text note on it and the concise inventory
+  row. The edited retellings were read against the tracked Challoner text
+  (2 Kgs 7:4–5; 3 Kgs 11:4; Ps 88:40, 45). The quotations and attributions are
+  those the previous homily review checked; none was changed.
+- **Length.** 1,441 spoken words, as before: an estimated 11.1 to 12.0 minutes
+  at 130 to 120 words a minute; 93 sentences, averaging 15.5 words, the longest
+  the 44-word Gospel quotation. The text was read through silently for sense
+  and for one hearing. It was not spoken aloud or timed. This revision has not
+  been reviewed.
+- **Checks.** Every check of the homily preflight in source mode:
+  `tools/tpt document-types refresh --check`; `scripts/_proper_study.py check`,
+  content phase, homily edition (date 2026-12-20) with every presentation,
+  format, authority and orientation-v4 contract; every `check-content-preflight`
+  check of the homily edition, including `restricted-not-reproduced`,
+  `house-voice`, `section-references` and `provenance-matches-run`;
+  `check-generation-metadata`; `check-proper-components` for the homily
+  edition: pass. No print proof was built.
+
+## Build-artifacts, revision run `de812c4c88951050`, iteration 0 (9 December 2026)
+
+Validated by `claude-opus-5-5` in a fresh Claude Code harness subagent
+(dispatched reasoning effort high), in source mode, after the reviews of this
+run accepted the revised research, study, concise study and homily. No prior,
+carried or advisory finding was forwarded. No prose, evidence record, manifest,
+entrypoint or generation record was changed; only this section was added.
+
+- **Schema and owning gates.** `document-schema check --phase content
+  --run-gates`: one document, three outputs (the bare study, `-synthesis` and
+  `-homily`), no errors. The generation-metadata, proper-components and
+  content-preflight gates pass.
+- **Source outputs.** The artifact-gates source-output check (artifacts phase,
+  source mode, date 2026-12-20, every presentation, format, authority and
+  orientation-v4 contract) passes. So do the research phase with source
+  dispositions required, and the content phase of each edition (research,
+  synthesis, homily) in source mode with every contract and source
+  dispositions required. `tools/tpt document-types refresh --check` reports
+  the leaf current. No section file contains `\ref` or `\pageref`.
+- **Review closure.** The research (contract proper-study-v5), study, synthesis
+  and homily seals, computed again in source mode, equal those of the accepted
+  reviews of this run (research-review 0, study-review 0, synthesis-review 0,
+  homily-review 0). None of them covers this file.
+- **Source identities** (`document-schema identities`, SHA-256):
+  - content `757221cf31da4a66d7f30afb0ab25d21848bcf08c308b8733e22db990141f60b`
+    (34 inputs)
+  - evidence `fd80e2565d3513d3e460187bd456bf40b3c4576b51b15d630e9133d331c32670`
+    (1,961 inputs)
+  - render `b4e37c50891a9702f28fa0afb2005ccb48655fd13302ee568df74e45e15c9f39`
+  - study output `e49efbfe6ca4a9a3c5735d5c742271311e852f43752568f7c5eaa456e5aace29`
+  - synthesis output `4b83a39a1cd5a618c2aeddff7b2d22f34939852d6984dc295b800a4c73ea2e5e`
+  - homily output `3c71d02ce4d169f4bfcfe07d4d8d7323a4bbf432d1136f1be9df671476595d9b`
+- **Repository source checks** (provider claude). `check-metadata`,
+  `check-web-editions` and `check-proper-components` pass. In
+  `check-sources` (run with `make -k`) three targets fail, none of them on a
+  file this run changed. `check-publication-inventories`: the Claude
+  publication inventory still holds the hashes of this leaf and its shared
+  formulary owner as published before this revision; installation refreshes
+  them. `check-commentary-corpus` reports the mass-commentary corpus stale, and
+  `check-catena-accounting` reports seven Alphonsus Liguori passages (*The
+  Incarnation, Birth and Infancy of Jesus Christ*) with neither a fragment edge
+  nor an applicability disposition. This run changed no shared source record,
+  so both need an owner outside it.
+- **Print.** No export was requested. No PDF was built or inspected.
+
+## Author-study, revision run `de812c4c88951050`, iteration 1 (9 December 2026)
+
+Revised by `claude-opus-5-5` in a fresh Claude Code harness subagent
+(dispatched reasoning effort high), answering web review 0 of this run. One
+blocking finding (WEB-001) and two advisories (WEB-002, WEB-003) were
+forwarded. Each repair stays in the sentence it concerns. No research record,
+manifest, entrypoint or shared source record was changed; the concise study
+and the homily were not edited.
+
+### What changed
+
+- **WEB-001.** The appointed-text note on the second reading no longer says
+  that Chrysostom read the doxology as Paul's close to the letter. It now says
+  that Chrysostom takes it as Paul's own prayer for the weak, the believers
+  still anxious about the Law, closing an exhortation before Paul turns to the
+  strong, and that Aquinas reads it as Paul's thanksgiving at the end of the
+  letter. Checked against the bound passage of Homily 27 (lines 48202–48286:
+  "It is always a custom with Paul to conclude his exhortation with prayers and
+  doxologies"; "he again clings to those weak brethren"; "he again goes from
+  prayer to exhortation, directing his discourse against the stronger") and
+  against Aquinas as `interpretations.md` reports him (*Super Rom.* 16, l. 2,
+  *finit epistolam cum gratiarum actione*). No other sentence of the study, the
+  concise study or the homily credits Chrysostom with reading the doxology as
+  the close of the letter: the concise study and the homily were searched for
+  it. Where the concise study says that the doxology closes the letter
+  (overview and themes), it describes the reading's place in the Latin Bible
+  and the Lectionary, not Chrysostom's view.
+- **WEB-002.** The first body citation of Augustine on Psalm 88 (first
+  interpretation) reads *Enarrationes in Psalmos* 88, sermon I.3; the later
+  ones read *Enarrationes* 88 and spell out "sermon", and the bare "s." in the
+  short citations that follow is spelled out as well.
+- **WEB-003.** Augustine's Latin in the second interpretation keeps
+  *inquit*, as the bound Migne text has it (*Enarrationes* 88, sermon I.2):
+  *Obsequantur membra, inquit, mea Domino meo: loquor, sed tua loquor*; the
+  English gives "he says" in the same place.
+- **Provenance.** A contribution for this iteration is added to
+  `generation-metadata.tex`.
+
+### Extent
+
+The repairs added about 20 words; the extent of the previous entry otherwise
+stands. No print proof was requested or made.
+
+### Source limits
+
+Read again for this stage: Chrysostom's Homily 27 passage and the Migne text
+of Augustine's first sermon on Psalm 88, section 2, both in their tracked
+passage records. Aquinas on Romans 16 was not read again; his reading is
+taken from `interpretations.md` and `scope.md`.
+
+### Checks
+
+- `tools/tpt document-types refresh --check`: current.
+- `scripts/_proper_study.py check --phase content --edition research
+  --require-presentation --require-format --require-authority
+  --require-orientation --require-orientation-v4 --mode source`: pass.
+- Every `check-content-preflight` check of the study-preflight gate, including
+  `restricted-not-reproduced`, `house-voice`, `section-references` and
+  `provenance-matches-run`: pass.
+- Web probe (`tools/tpt web-edition`, run artifacts `author-study-0001/web-probe`):
+  converted, with the twelve `proper-<key>` anchors.
+
+## Derive-synthesis, revision run `de812c4c88951050`, iteration 1 (9 December 2026)
+
+Revised by `claude-opus-5-5` in a fresh Claude Code harness subagent
+(dispatched reasoning effort high), from the expansive study as author-study
+iteration 1 repaired it for web review 0 and study review 1 accepted it. No
+prior, carried or advisory finding was forwarded in the packet; the run's
+driver asked for the web-review repairs to be carried over where the concise
+study shares them, and allowed the synthesis-review advisory SYN-001 to be
+cleared locally. No study section, research record, shared source record,
+`publication.toml` or component manifest was changed; `synthesis.tex` and the
+generated page 2 are current after `tools/tpt document-types refresh`.
+
+### What changed
+
+- **WEB-001 (confirmed, no change).** The concise study makes no claim about
+  where Chrysostom reads the doxology as falling in the letter. Its commentary
+  says only that he reads the doxology as Paul's and hears him speaking to
+  believers in Rome still anxious about the Law. Where the overview and the
+  themes pages say that the doxology closes the letter, they give its place
+  in the Latin Bibles and the Lectionary in the work's own voice. The scope
+  note and References cite *Homilies on Romans* 27 alone.
+- **WEB-002 (no change needed).** The concise study cites Augustine on
+  Psalm 88 by its English title, *Expositions of the Psalms*, with the psalm
+  and the sermon spelled out ("Psalm 88, second sermon, 6–7"), and its
+  References give the Latin title beside it. It has no "En. in Ps." and no bare
+  "s.", so the study's new citation form has nothing to replace here.
+- **WEB-003 (not shared).** The concise study does not quote *Obsequantur
+  membra, inquit, mea Domino meo*. The Augustine quotations it does share
+  with the study (sermon II.6 and II.7, *sed cecidit Salomon* and *Christum
+  tuum non abstulisti, sed distulisti*; sermon I.5, *Sedet ergo in nobis* and
+  *In aeternum Christus regnabit in sanctis suis*; sermon I.6, *Excipiat
+  Ecclesia rorem coelorum*) are unchanged in the study.
+- **SYN-001.** In the commentary on what the prophets wrote, Bernard's sentence
+  now makes the prophets the ones who foresaw and foretold: "There was one
+  spirit of the prophets, *unus nimirum fuit spiritus prophetarum*, and
+  different men, in different ways, foresaw and foretold the same thing by no
+  different spirit (*Super Missus est* 2.11)". Checked against the bound
+  passage record for 2.11 (PL 183): *eamdem rem diversi, non diverso spiritu et
+  praeviderunt et praedixerunt*. The expansive study's sentence in the second
+  interpretation still attaches "who foresaw and foretold" to the spirit
+  (study-review advisory STU-023) and was not edited here; the two now differ
+  in this clause until the study is next revised.
+- **Provenance.** A contribution for this iteration is added to
+  `generation-metadata.tex`.
+
+### Extent and checks
+
+- The revision added about 8 words; the extent of the previous entry
+  otherwise stands (about 7,140 substantive words from page 1 to the end of the
+  commentary, and about 970 in the scope note and References). No print proof
+  was requested or made; the changed sentence gains one line in the
+  commentary, which begins on page 5.
+
+## Derive-homily, revision run `de812c4c88951050`, iteration 1 (9 December 2026)
+
+Revised by `claude-opus-5-5` in a fresh Claude Code harness subagent
+(dispatched reasoning effort high), after the expansive study's web-review
+repairs (author-study iteration 1, accepted by study review 1) and the concise
+study's SYN-001 repair (derive-synthesis iteration 1, accepted by synthesis
+review 1). No prior, carried or advisory finding was forwarded in the packet;
+the run's driver asked for any shared change to be carried over and allowed
+the homily-review advisories HOM-002 and HOM-003 to be cleared where local.
+The argument, quotations, attributions and response are unchanged. No study
+or concise section, research or source record, `publication.toml` or
+component manifest was changed; `homily.tex` is current after
+`tools/tpt document-types refresh`.
+
+### What changed
+
+- **Upstream repairs (not shared, no change).** The homily does not use the
+  Romans doxology, so WEB-001's correction of Chrysostom does not reach it. It
+  cites Augustine on Psalm 88 as *Expositions of the Psalms*, with the psalm
+  and the sermon spelled out, and its References give *Enarrationes in
+  Psalmos* beside it, so WEB-002's citation form has nothing to replace. It
+  does not quote *Obsequantur membra, inquit* (WEB-003), or Bernard's
+  *Super Missus est* 2.11 on the one spirit of the prophets (SYN-001).
+- **HOM-002.** The passage on the Church built of people now opens "The Lord
+  builds one more house." in place of "There is a second house.", so it no
+  longer collides with the speech's earlier count of the two meanings of
+  "house", both fulfilled in Mary's son. The note's item for that passage is
+  headed "The house of people".
+- **HOM-003.** The note's "For ever" item now gives the psalm's verse 39 with
+  verses 40 and 45 among those not sung. It says that at verse 39 the Latin
+  Augustine read has *distulisti Christum tuum*, you have put off your
+  anointed, where the Douay–Rheims has "thou hast been angry with my
+  anointed". Checked against the Migne passage record for the second sermon,
+  section 7 (*«Distulisti Christum tuum.» ... Christum tuum non abstulisti,
+  sed «distulisti.»*), and the tracked Challoner text of Psalm 88:39 ("But
+  thou hast rejected and despised: thou hast been angry with my anointed").
+  The Clementine Vulgate has *distulisti christum tuum* at the same verse.
+- **Names of the books.** The note now names each book of Scripture in full
+  at its first citation (2 Samuel, 1 and 2 Kings, Psalm, Luke, Romans,
+  Isaiah, Proverbs, 1 Corinthians, John, Genesis). Its paragraph on the texts
+  quoted says that the Douay–Rheims follows the Latin Bible's names and psalm
+  numbers (Second Samuel is Second Kings, First and Second Kings are Third and
+  Fourth Kings, the psalm of this Mass is Psalm 88), and that the note gives
+  the modern names with the Latin psalm number in brackets. The bibliographic
+  "St", "vol." and "trans." of the References are kept, as in both studies.
+- **Provenance.** A contribution for this iteration is added to
+  `generation-metadata.tex`.
+
+### Length
+
+1,442 spoken words (one more than before): an estimated 11.1 to 12.0 minutes
+at 130 to 120 words a minute; 93 sentences, averaging 15.5 words, the longest
+the 44-word Gospel quotation. The changed sentence was read through silently
+with the paragraphs on either side for sense and for one hearing. Nothing was
+spoken aloud or timed. This revision has not been reviewed.
+
+### Checks
+
+Every check of the homily preflight, in source mode, with this run's
+provenance values: `tools/tpt document-types refresh --check`;
+`scripts/_proper_study.py check`, content phase, homily edition (date
+2026-12-20) with every presentation, format, authority and orientation-v4
+contract; every `check-content-preflight` check of the homily edition,
+including `restricted-not-reproduced`, `house-voice`, `section-references` and
+`provenance-matches-run`; `check-generation-metadata`;
+`check-proper-components` for the homily edition. No print proof was built.
+
+## Build-artifacts, revision run `de812c4c88951050`, iteration 1 (9 December 2026)
+
+Validated by `claude-opus-5-5` in a fresh Claude Code harness subagent
+(dispatched reasoning effort high), in source mode, after this run's second
+round of reviews accepted the web-review repairs to the study and the
+follow-on checks of the concise study and homily. No prior, carried or
+advisory finding was forwarded. No prose, evidence record, manifest,
+entrypoint or generation record was changed; only this section was added.
+
+- **Schema and owning gates.** `document-schema check --phase content
+  --run-gates`: one document, three outputs (the bare study, `-synthesis` and
+  `-homily`), no errors. The generation-metadata, proper-components and
+  content-preflight gates pass.
+- **Source outputs.** The artifact-gates source-output check (artifacts phase,
+  source mode, date 2026-12-20, every presentation, format, authority and
+  orientation-v4 contract) passes. So do the research phase with source
+  dispositions required, and the content phase of each edition (research,
+  synthesis, homily) in source mode with every contract and source
+  dispositions required. `tools/tpt document-types refresh --check` reports
+  the leaf current. No section file contains `\ref` or `\pageref`.
+- **Review closure.** The research (contract proper-study-v5), study, synthesis
+  and homily seals, computed again in source mode, equal those of the reviews
+  of this run that accepted them (research-review 0, study-review 1,
+  synthesis-review 1, homily-review 1). None of them covers this file.
+- **Source identities** (`document-schema identities`, SHA-256):
+  - content `bc43aed0a3285b8461cf0d751ef71b782f5c8da5f12deb5cac07affb5b1a946a`
+    (34 inputs)
+  - evidence `fd80e2565d3513d3e460187bd456bf40b3c4576b51b15d630e9133d331c32670`
+    (1,961 inputs; unchanged since iteration 0)
+  - render `4b9e34db4e76b3376c97532165020eb6f9b6c4b137711bcaa85213d2e07a1dc4`
+  - study output `8ce40bbb9039b8804b32d7d19951e0937c452ecd9bbebef19b5e853bbc4e8ac8`
+  - synthesis output `4a005f77591daa65a8dd9f2d35142083d9310f640000d484a19f824a0a483c9b`
+  - homily output `e613c0d6fc453af91d87a56863e9afd58dbb165b67250aef453e146f12a83fea`
+
+  Every input that changed since iteration 0 is one of the eight files the
+  second round revised and its reviews sealed: `generation-metadata.tex`,
+  sections 05, 20, 30 and 40 of the study, the concise commentary, and the
+  homily and its note.
+- **Repository source checks** (provider claude). `check-metadata`,
+  `check-web-editions` and `check-proper-components` pass. In
+  `check-sources` (run with `make -k`) the same three targets fail as at
+  iteration 0, none on a file this run changed. `check-publication-inventories`
+  reports stale hashes for 22 files of this leaf and one of its shared
+  formulary owner, as published before this revision; installation refreshes
+  them. `check-commentary-corpus` reports the mass-commentary corpus stale, and
+  `check-catena-accounting` reports the same seven Alphonsus Liguori passages
+  with neither a fragment edge nor an applicability disposition. This run
+  changed no shared source record, so both need an owner outside it.
+- **Print.** No export was requested. No PDF was built or inspected.
+
+The seals and identities above were computed again after this section was
+added, and are unchanged.
+
+## Install-publication, revision run `de812c4c88951050`, iteration 0 (9 December 2026)
+
+Recorded by `claude-opus-5-5` in a fresh Claude Code harness subagent
+(dispatched reasoning effort high). No prior, carried or advisory finding was
+forwarded. No prose, evidence record, component manifest, entrypoint or
+generation record was changed.
+
+**Completed reviews.** The run's recorded results. The SHA-256 is that of the
+accepting result. All 32 recorded result files still have their recorded
+hashes, and the five review seals (research with contract proper-study-v5,
+study, synthesis, homily and web), recomputed in source mode with the
+pipeline's own commands before this stage's edits, equal the inputs the
+accepting reviews sealed. Web review 0 sent one blocking finding (WEB-001, the
+doxology reading credited to Chrysostom) back to the study; the study,
+concise study and homily were then revised and reviewed again, and web review
+1 passed on the new conversion.
+
+| Review | Iterations and dispositions | Accepting result SHA-256 |
+| --- | --- | --- |
+| Research review | 0 pass, 2 advisories, 4 observations | `6006be48a71d5ac0fd4efaac9f317de37d1a9e86370d5ce593c2e28dcc1c8b4c` |
+| Study review | 0 pass, 2 advisories, 5 observations; 1 pass, 3 advisories, 7 observations | `4a6fbb78a6ea425e18739354ce87ebcdb9007bac1f2c51d492354547384998de` |
+| Synthesis review | 0 pass, 1 advisory, 1 observation; 1 pass, 1 advisory, 2 observations | `335f072e77e1a2d209d39abdf73b3c20325266181c742bb097f08f461066777e` |
+| Homily review | 0 pass, 2 advisories; 1 pass, no findings | `912beb291653b80f67abc8fea30a7359b4a3ebc064ec531b351fc07388e50a49` |
+| Artifact gates | 0 pass; 1 pass | `8d6a7c139b783c8489d67a5012f7cc8e3099b15e615f90603c523961611646cd` |
+| Web review | 0 changes required (1 blocking, 2 advisories, 6 observations); 1 pass, 1 advisory | `934d6268e20e768588d8a00ca337b9ad49eca65078fa90702772eddffb4c596a` |
+
+**Web edition.** A fresh conversion of the study is byte-identical to the
+reviewed one (SHA-256
+`d965e033fb5ad79fdaa7468be75c4cc462ea9391ab96c5f11335c5e6816a91af`, as in
+`research/web-artifact.json`), and each edition's derived revision stamp
+(study, `-synthesis`, `-homily`) is still 2026-12-09T17:10:22Z from committed
+sources, with no uncommitted input. `web-edition.toml` now records web review 1
+of this run as the study reader's inspection, replacing the record of the
+earlier run's review, whose conversion this revision superseded. No review of
+the synthesis and homily conversions ran, so those readers are
+converter-verified only.
+
+**Release records and catalog.** The three release records (study,
+`-synthesis`, `-homily`) from the first installation are correct for the
+revision, each `alpha` under `perpetual-public-repository-2026`, and were left
+unchanged; the release tooling creates records and refuses to overwrite one.
+In `library/novus-ordo-liturgy.md` the Claude cell of the Fourth Sunday of
+Advent row already links the three Year B readers and the page already carries
+the one `claude:` marker for the leaf, so the catalog was not changed. No PDF
+was built or linked.
+
+**Checks run before the shared records were refreshed.** `tools/tpt
+web-edition check --leaf`: three readers convert with every fidelity audit.
+`scripts/_proper_study.py check`, publication phase, with the options of the
+publication gate (orientation-v4 included): passed.
+
+**Shared records.** The Claude publication inventory, its classification
+review, the browser-product descriptor and the release bindings are refreshed
+after this entry is written, because some of them bind this file. The stage's
+result reports their outcomes.
+
+**Standing findings.** The advisories standing from each stage's last review
+in this run (RES-019, RES-020, STU-021 to STU-023, SYN-010, WEB-004) and the
+recorded observations are in `evaluations/blocking-findings-v1.toml`; homily
+review 1 left no homily finding standing.
 
 **Print.** No export was requested. No PDF was built or inspected.

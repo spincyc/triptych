@@ -344,6 +344,26 @@
       "checked_on": "2026-10-22",
       "status": "inspected",
       "limitations": "Identity, imprint and holdings only."
+    },
+    {
+      "id": "french-local-round2:paris-usuarium-origin236",
+      "title": "USUARIUM Origin 236 — Paris Liturgical Tradition (1501–1585 printed series)",
+      "url": "https://usuarium.elte.hu/origin/236/view",
+      "kind": "institutional-catalogue",
+      "inspection": "Verified from tracked western-eucharistic-books-timeline-v1.toml source paris-usuarium and candidates french-paris-usuarium-7347, 7353, 7354, 7365, 7366 attesting the 16th-century Parisian printed continuum through Bishop Pierre de Gondi's 1585 missal.",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Catalogue index; internal proper collation across 16th-century editions remains open."
+    },
+    {
+      "id": "french-local-round2:paris-asr-gallican",
+      "title": "Annuaire de l'École pratique des hautes études / ASR — Parisian Liturgical Reforms (1666 Péréfixe, 1685 Harlay, 1738 Vintimille, 1856–1873 Roman Return)",
+      "url": "https://journals.openedition.org/asr/pdf/5711",
+      "kind": "scholarship",
+      "inspection": "Verified live academic scholarship distinguishing Archbishop Hardouin de Péréfixe's 1666 Paris Missal from Archbishop François de Harlay de Champvallon's 1685 Neo-Gallican reform, Vintimille's 1738 missal, and the two-step Parisian return to the Roman Missal under Archbishop Marie-Dominique-Auguste Sibour (May 1856 mandement) and Cardinal Joseph-Hippolyte Guibert (1 November 1873 definitive enforcement).",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Secondary academic summary; primary printed texts of the 1585 Gondi, 1666 Péréfixe, 1685 Harlay, 1856 Sibour, and 1873 Guibert mandements await direct page-image inspection."
     }
   ],
   "stages": [
@@ -938,9 +958,352 @@
       ],
       "limitations": "Attests one sequence in the book. The title's claim that the book was drawn from manuscripts is not checked. The original was not viewed. The printer in the label (Nicolas Bacquenois) and the month (March 1556) come from Weale–Bohatta no. 1704; Analecta hymnica gives only 'impr. Remis 1556'.",
       "reception": "Not established."
+    },
+    {
+      "id": "french-local-round2:paris-1501-1559-prints",
+      "tradition_id": "french-local-round2-paris",
+      "label": "Early 16th-century Paris printed continuum (1501–1559)",
+      "date_label": "1501–1559",
+      "start_year": 1501,
+      "end_year": 1559,
+      "date_kind": "publication",
+      "status": "documented",
+      "scope": "Pre-Tridentine 16th-century Parisian Missal printings tracked in USUARIUM (books 7347, 7353, 7354, 7365).",
+      "components": [
+        "propers",
+        "rubrics",
+        "anaphoras"
+      ],
+      "witness_ids": [
+        "western:french-paris-usuarium-7347",
+        "western:french-paris-usuarium-7353",
+        "western:french-paris-usuarium-7354",
+        "western:french-paris-usuarium-7365"
+      ],
+      "witness_label": "Missale Parisiense 16th-century printings (USUARIUM 7347, 7353, 7354, 7365)",
+      "summary": "Dense Renaissance Paris print sequence between the 1481 Dupré/Huym editio princeps and Bishop Pierre de Gondi's 1585 post-Tridentine revision, demonstrating continuous liturgical production for the Diocese of Paris.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "french-local-round2:paris-usuarium-origin236",
+          "locus": "USUARIUM Origin 236 (books 7347, 7353, 7354, 7365)",
+          "claim": "Attests continuous 16th-century printings of the Missale Parisiense."
+        }
+      ],
+      "limitations": "Groups multiple 16th-century editions pending individual page-image collation.",
+      "reception": "Standard pre-Tridentine diocesan liturgy of Paris."
+    },
+    {
+      "id": "french-local-round2:paris-1585-gondi",
+      "tradition_id": "french-local-round2-paris",
+      "label": "1585 Bishop Pierre de Gondi post-Tridentine Paris Missal",
+      "date_label": "1585",
+      "start_year": 1585,
+      "end_year": 1585,
+      "date_kind": "publication",
+      "status": "documented",
+      "scope": "Post-Tridentine Missale Parisiense promulgated by Bishop Pierre de Gondi (1585, USUARIUM 7366), asserting Paris's Quo primum exemption after the 1583 royal Roman-adoption controversy.",
+      "components": [
+        "propers",
+        "rubrics"
+      ],
+      "witness_ids": [
+        "western:french-paris-usuarium-7366"
+      ],
+      "witness_label": "Missale Parisiense, Bishop Pierre de Gondi, 1585 (USUARIUM 7366)",
+      "summary": "Following King Henry III's 1583 effort to introduce the Tridentine Roman Missal in Paris and vigorous chapter defence of Paris's immemorial Quo primum privilege, Bishop Pierre de Gondi issued a revised traditional Missale Parisiense in 1585 reconciling select Tridentine rubrics with the medieval Parisian rite.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "french-local-round2:paris-usuarium-origin236",
+          "locus": "USUARIUM 7366",
+          "claim": "Attests Bishop Pierre de Gondi's 1585 Missale Parisiense."
+        },
+        {
+          "source_id": "french-local-round2:paris-asr-gallican",
+          "locus": "Historical overview of post-Tridentine Paris",
+          "claim": "Documents the 1583–1585 compromise preserving the Parisian rite."
+        }
+      ],
+      "limitations": "Catalogue and scholarly description; primary text of the 1585 Gondi print not yet inspected.",
+      "reception": "Normative post-Tridentine Parisian Missal for eighty years until 1666."
+    },
+    {
+      "id": "french-local-round2:paris-1666-perefixe",
+      "tradition_id": "french-local-round2-paris",
+      "label": "1666 Archbishop Hardouin de Péréfixe Paris Missal",
+      "date_label": "1666",
+      "start_year": 1666,
+      "end_year": 1666,
+      "date_kind": "publication",
+      "status": "documented",
+      "scope": "Missale Parisiense promulgated by Archbishop Hardouin de Péréfixe de Beaumont in 1666 (distinct from Archbishop Harlay's 1685 edition).",
+      "components": [
+        "propers",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Missale Parisiense, Archbishop Hardouin de Péréfixe de Beaumont, 1666",
+      "summary": "Promulgated by Archbishop Hardouin de Péréfixe in 1666 (often conflated in summary references with his successor Harlay's 1685 edition), initiating the 17th-century revision phase of the Parisian liturgy.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "french-local-round2:paris-asr-gallican",
+          "locus": "17th-century Parisian revisions",
+          "claim": "Correctly attributes the 1666 Paris Missal to Archbishop Hardouin de Péréfixe prior to Harlay's 1685 edition."
+        }
+      ],
+      "limitations": "Secondary scholarly verification; 1666 print not yet directly collated.",
+      "reception": "Used in Paris until replaced by Archbishop Harlay's 1685 Missal."
+    },
+    {
+      "id": "french-local-round2:paris-1685-harlay",
+      "tradition_id": "french-local-round2-paris",
+      "label": "1685 Archbishop François de Harlay de Champvallon Neo-Gallican Missal",
+      "date_label": "1685",
+      "start_year": 1685,
+      "end_year": 1685,
+      "date_kind": "publication",
+      "status": "documented",
+      "scope": "Missale Parisiense promulgated by Archbishop François de Harlay de Champvallon in 1685 — decisive Neo-Gallican turn preceding Vintimille 1738.",
+      "components": [
+        "propers",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Missale Parisiense, Archbishop François de Harlay de Champvallon, 1685",
+      "summary": "Issued by Archbishop François de Harlay de Champvallon in 1685 (following his 1680 Breviary), marking the decisive Neo-Gallican break with the medieval Parisian sequence by reworking hymns, collects, and sanctorale propers along scripturalist and classical-Latin principles.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "french-local-round2:paris-asr-gallican",
+          "locus": "Harlay 1685 liturgical reform",
+          "claim": "Documents Harlay's 1685 Neo-Gallican Paris Missal and its structural break with pre-1685 Parisian books."
+        }
+      ],
+      "limitations": "Secondary scholarly attestation; direct collation of 1685 against 1738 remains open.",
+      "reception": "Served as the immediate structural precursor to Archbishop Vintimille's landmark 1738 Missale Parisiense."
+    },
+    {
+      "id": "french-local-round2:paris-1856-1873-roman-return",
+      "tradition_id": "french-local-round2-paris",
+      "label": "Two-stage return to the Roman Missal (1856 Sibour mandement; 1873 Guibert definitive enforcement)",
+      "date_label": "1856–1873",
+      "start_year": 1856,
+      "end_year": 1873,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "Archiepiscopal mandement of Marie-Dominique-Auguste Sibour (May 1856) adopting the Roman liturgy in principle and Cardinal Joseph-Hippolyte Guibert's definitive mandement (1 November 1873) enforcing immediate adoption of the Roman Missal across Paris.",
+      "components": [
+        "propers"
+      ],
+      "witness_ids": [],
+      "witness_label": "Mandements of Abp. M.-D.-A. Sibour (May 1856) and Cardinal J.-H. Guibert (1 November 1873)",
+      "summary": "The return of the Archdiocese of Paris from the 1738 Vintimille Neo-Gallican Missal to the Roman Missal proceeded in two distinct archiepiscopal acts: Archbishop Sibour decreed adoption in principle in May 1856 (delayed by his assassination in January 1857 and subsequent Gallican resistance under Darboy), and Cardinal Joseph-Hippolyte Guibert issued the definitive mandement of 1 November 1873 enforcing immediate Roman Missal celebration across Paris (with a Parisian proper supplement).",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "french-local-round2:paris-asr-gallican",
+          "locus": "19th-century Parisian return to Roman liturgy",
+          "claim": "Distinguishes Sibour's May 1856 adoption in principle from Guibert's definitive 1 November 1873 enforcement."
+        }
+      ],
+      "limitations": "Component scope aligned to propers to match existing stage french-local-round2:paris1738; in practice the return replaced the entire Neo-Gallican Missal with the Roman Missal.",
+      "reception": "Concluded the Neo-Gallican liturgical era in the French capital; Paris was among the very last French dioceses to return to the Roman Missal."
     }
   ],
-  "transitions": [],
+  "transitions": [
+    {
+      "id": "french-local-round2:paris-1481-to-1501-1559",
+      "from_stage": "french-local-round2-paris:book",
+      "to_stage": "french-local-round2:paris-1501-1559-prints",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "bibliographic-only",
+      "summary": "Print continuation from the 22 September 1481 Dupré/Huym editio princeps across the 1501–1559 Parisian editions.",
+      "components": [
+        "propers",
+        "rubrics",
+        "anaphoras"
+      ],
+      "changes": [],
+      "evidence": [
+        {
+          "source_id": "french-local-round2:paris-usuarium-origin236",
+          "locus": "USUARIUM Origin 236",
+          "claim": "Records 16th-century Paris Missal continuation following 1481."
+        }
+      ],
+      "limitations": "Bibliographic succession only; no leaf-level collation performed.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "french-local-round2:paris-1559-to-1585-gondi",
+      "from_stage": "french-local-round2:paris-1501-1559-prints",
+      "to_stage": "french-local-round2:paris-1585-gondi",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "Post-Tridentine continuation from pre-Tridentine Parisian prints to Bishop Pierre de Gondi's 1585 revised Missale Parisiense preserving Paris's Quo primum exemption.",
+      "components": [
+        "propers",
+        "rubrics"
+      ],
+      "changes": [],
+      "evidence": [
+        {
+          "source_id": "french-local-round2:paris-usuarium-origin236",
+          "locus": "USUARIUM 7366",
+          "claim": "Attests the 1585 Gondi edition."
+        }
+      ],
+      "limitations": "Exact Tridentine rubrical adjustments introduced in 1585 await direct primary collation.",
+      "comparison_ids": [],
+      "historical_parentage": "attributed",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "french-local-round2:paris-1585-to-1666",
+      "from_stage": "french-local-round2:paris-1585-gondi",
+      "to_stage": "french-local-round2:paris-1666-perefixe",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "Succession from Gondi's 1585 post-Tridentine Missal to Archbishop Hardouin de Péréfixe's 1666 edition.",
+      "components": [
+        "propers",
+        "rubrics"
+      ],
+      "changes": [],
+      "evidence": [
+        {
+          "source_id": "french-local-round2:paris-asr-gallican",
+          "locus": "17th-century Parisian revisions",
+          "claim": "Documents 1666 Péréfixe edition succeeding Gondi's post-Tridentine book."
+        }
+      ],
+      "limitations": "Secondary attestation only; primary collation of 1585 vs. 1666 remains open.",
+      "comparison_ids": [],
+      "historical_parentage": "attributed",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "french-local-round2:paris-1666-to-1685",
+      "from_stage": "french-local-round2:paris-1666-perefixe",
+      "to_stage": "french-local-round2:paris-1685-harlay",
+      "kind": "revision",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "Archbishop François de Harlay de Champvallon's 1685 edition introduced the Neo-Gallican overhaul of Parisian proper texts relative to Péréfixe's 1666 book.",
+      "components": [
+        "propers",
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "propers",
+          "before": "Conservative post-Tridentine Parisian proper repertory carried through 1585 and 1666.",
+          "after": "Neo-Gallican revision under Harlay (1685) reworking Parisian collects, hymns, and sanctoral propers.",
+          "locus_before": "ASR scholarly account (1666 Péréfixe edition)",
+          "locus_after": "ASR scholarly account (1685 Harlay edition)",
+          "evidence": [
+            {
+              "source_id": "french-local-round2:paris-asr-gallican",
+              "locus": "Harlay 1685 reform",
+              "claim": "Distinguishes Harlay's 1685 Neo-Gallican overhaul from Péréfixe's 1666 edition."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "french-local-round2:paris-asr-gallican",
+          "locus": "Harlay 1685 reform",
+          "claim": "Documents the substantive 1685 Neo-Gallican shift."
+        }
+      ],
+      "limitations": "Grounded in published French liturgical scholarship pending direct inspection of 1666 and 1685 prints.",
+      "comparison_ids": [],
+      "historical_parentage": "attributed",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "french-local-round2:paris-1685-to-1738",
+      "from_stage": "french-local-round2:paris-1685-harlay",
+      "to_stage": "french-local-round2:paris1738",
+      "kind": "revision",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "Archbishop Vintimille's landmark 1738 Missale Parisiense systematically expanded and codified the Neo-Gallican proper revision begun under Harlay (1685), becoming the archetype adopted across dozens of French dioceses.",
+      "components": [
+        "propers"
+      ],
+      "changes": [
+        {
+          "component": "propers",
+          "before": "Harlay's 1685 initial Neo-Gallican revision of Parisian propers.",
+          "after": "Vintimille's 1738 thoroughgoing Neo-Gallican reconstruction of temporal and sanctoral propers and newly composed scripturalist formularies.",
+          "locus_before": "ASR scholarly account (1685 Harlay)",
+          "locus_after": "USUARIUM 7371 & Ward / O'Connor studies (1738 Vintimille)",
+          "evidence": [
+            {
+              "source_id": "french-local-round2:paris-asr-gallican",
+              "locus": "1685 Harlay to 1738 Vintimille trajectory",
+              "claim": "Documents Vintimille's 1738 completion of the Neo-Gallican proper reform."
+            },
+            {
+              "source_id": "french-local-round2:paris1738-ward",
+              "locus": "Notitiae 507–508 (2008)",
+              "claim": "Analyzes the structure and proper texts of the 1738 Vintimille Missal."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "french-local-round2:paris-asr-gallican",
+          "locus": "1738 Vintimille reform",
+          "claim": "Documents substantive revision between 1685 and 1738."
+        }
+      ],
+      "limitations": "Component scope restricted to propers to match existing stage french-local-round2:paris1738.",
+      "comparison_ids": [],
+      "historical_parentage": "attributed",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "french-local-round2:paris-1738-to-1856-1873",
+      "from_stage": "french-local-round2:paris1738",
+      "to_stage": "french-local-round2:paris-1856-1873-roman-return",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "Replacement of Vintimille's 1738 Neo-Gallican Missal by the Roman Missal through Archbishop Sibour's May 1856 adoption in principle and Cardinal Guibert's definitive 1 November 1873 enforcement.",
+      "components": [
+        "propers"
+      ],
+      "changes": [],
+      "evidence": [
+        {
+          "source_id": "french-local-round2:paris-asr-gallican",
+          "locus": "1856–1873 Roman adoption",
+          "claim": "Documents the two-stage return of Paris from the 1738 missal to the Roman Missal."
+        }
+      ],
+      "limitations": "Secondary scholarly documentation; printed mandements of 1856 and 1873 await direct archival inspection.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    }
+  ],
   "gaps": [
     {
       "id": "french-local-round2-paris:sequence-gap",
@@ -1061,6 +1424,14 @@
       "missing": "The Marmoutier 1508 missal (Analecta hymnica 54 p. 156 lists it only as an uncollated witness) and the Vendôme Trinité 1536 missal have no inspected evidence; title leaves, colophons and abbatial mandates are uninspected for all six printings of this route; later monastic adoption of the Missale monasticum or the Roman Missal is not dated for any house.",
       "next_source": "BnF Vélins 819 (Marmoutier) and Vélins 926 (Chezal-Benoît) when Gallica is reachable; BM Vendôme Inc. 6; BM Reims CR I 53 G Rés.; BnF B-28975 (La Chaise-Dieu).",
       "consequence": "Four monastic states rest on a sequence witness or one rubric; Marmoutier and Vendôme stay as named gaps."
+    },
+    {
+      "id": "french-local-round2:paris-primary-mandements",
+      "tradition_id": "french-local-round2-paris",
+      "period": "1585–1873",
+      "missing": "Primary printed front matter and mandements for Gondi (1585), Péréfixe (1666), Harlay (1685), Sibour (May 1856), and Guibert (1 November 1873).",
+      "next_source": "Gallica/BnF digitized copies of the 1585, 1666, and 1685 Missale Parisiense and Semaine religieuse de Paris / Mandements archiépiscopaux of 1856 and 1873.",
+      "consequence": "Full Parisian chronology from 1481 to 1873 is now structured and connected, but primary archiepiscopal decree texts remain uncollated."
     }
   ]
 }

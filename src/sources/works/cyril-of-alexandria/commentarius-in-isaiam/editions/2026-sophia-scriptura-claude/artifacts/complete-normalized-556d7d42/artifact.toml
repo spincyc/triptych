@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-claude.complete-normalized-556d7d42"
+edition_id = "edition.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its data, notes, Greek transcription presentation, and Claude English translation to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). The underlying Greek text and J.-P. Migne, Patrologia Graeca 70 (Paris, 1859), cols. 9–1450, are in the public domain in the United States. https://sophiascriptura.com/fathers/cyril-alexandria-commentarius-isaiam/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/cyril-alexandria-commentarius-isaiam/read/"
+provenance = "Complete 630-unit published English expression covering the two-part Preface (1.0.1–1.0.2) and all 66 chapters of Isaiah across Books 1–5 (628 body units, 1.1.1–5.6.22), extracted from the downloaded Sophia Scriptura text.json and verified in key inventory and natural numerical order against index.html. One physical UTF-8 line per paragraph (1837 lines across 630 units), preserving the published paragraph breaks without added modern headings or notes."
+retrieved = "2026-12-07"
+sha256 = "556d7d42d723d7493bac4792a67e5639feda3b13669e03ad967107fdb80013ae"
+byte_size = 2031082
+path = "src/sources/works/cyril-of-alexandria/commentarius-in-isaiam/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-556d7d42/source.txt"
+derived_from = "artifact.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-claude.complete-english-json-553d323d"
+transformation = "Extract the English 't' field for all 630 units in natural numerical reading order (1.0.1–1.0.2; 1.1.1–5.6.22) from the tracked raw English JSON artifact and normalize internal whitespace within each paragraph to one UTF-8 LF-terminated physical line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

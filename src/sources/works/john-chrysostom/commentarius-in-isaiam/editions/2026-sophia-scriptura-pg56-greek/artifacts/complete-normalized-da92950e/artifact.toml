@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.john-chrysostom.commentarius-in-isaiam.2026-sophia-scriptura-pg56-greek.complete-normalized-da92950e"
+edition_id = "edition.john-chrysostom.commentarius-in-isaiam.2026-sophia-scriptura-pg56-greek"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Underlying J.-P. Migne, Patrologia Graeca 56 (Paris, 1862), cols. 11–94, is in the public domain in the United States; Sophia Scriptura dedicates its data, notes, and Greek transcription presentation under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/chrysostom-in-isaiam/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/chrysostom-in-isaiam/read/"
+provenance = "Complete 46-unit published Greek expression of John Chrysostom, Commentarius in Isaiam (PG 56, cols. 11–94), extracted from the downloaded Sophia Scriptura text.json and verified in key inventory and natural numerical order against index.html. One physical UTF-8 line per unit (46 lines) without added headings or notes."
+retrieved = "2026-12-08"
+sha256 = "da92950eb27d75863fdda4768ceccd4b59cbdf3a24837b33e9b5248202e0283a"
+byte_size = 452444
+path = "src/sources/works/john-chrysostom/commentarius-in-isaiam/editions/2026-sophia-scriptura-pg56-greek/artifacts/complete-normalized-da92950e/source.txt"
+derived_from = "artifact.john-chrysostom.commentarius-in-isaiam.2026-sophia-scriptura-pg56-greek.complete-greek-json-4dd081eb"
+transformation = "Extract the Greek 'o' field for all 46 units in natural numerical reading order from the tracked raw Greek JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated physical line per unit without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

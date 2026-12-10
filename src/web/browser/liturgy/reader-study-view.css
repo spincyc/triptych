@@ -94,11 +94,6 @@
   background: var(--instrument-accent-soft);
   color: var(--instrument-accent);
 }
-.reader-instrument .reader-document .study-overview-summary {
-  margin: 0.25rem 0 0.5rem;
-  color: var(--instrument-soft);
-  font: 0.82rem/1.45 var(--instrument-sans);
-}
 .reader-instrument .reader-document .study-event {
   margin: 1rem 0 1.4rem;
   padding: 0.75rem 0.95rem;
@@ -147,17 +142,6 @@
 }
 .reader-instrument .reader-document .study-event-disclosure[open] > .study-event-summary > h3 {
   color: var(--instrument-ink);
-}
-.reader-instrument .reader-document .study-technical {
-  margin-top: 0.45rem;
-}
-.reader-instrument .reader-document .study-technical > summary {
-  display: inline-flex;
-  align-items: center;
-  min-height: 36px;
-  color: var(--instrument-faint);
-  font: 500 0.76rem/1.4 var(--instrument-sans);
-  cursor: pointer;
 }
 .reader-instrument .reader-document .study-source-link {
   font-family: var(--instrument-mono);

@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.gregory-thaumaturgus.metaphrasis-in-ecclesiastem.2026-sophia-scriptura-pg10-greek.complete-normalized-22936d29"
+edition_id = "edition.gregory-thaumaturgus.metaphrasis-in-ecclesiastem.2026-sophia-scriptura-pg10-greek"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "J.-P. Migne, Patrologiae cursus completus, Series Graeca 10 (Paris: Migne, 1857), cols. 985–1018, printed edition is in the public domain in the United States; Sophia Scriptura's OCR Greek transcription of public-domain page images and data are dedicated under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/gregory-thaum-metaphrase-ecclesiastes/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/gregory-thaum-metaphrase-ecclesiastes/read/"
+provenance = "Complete 12-unit Greek expression (PG 10 cols. 985–1018) in exact natural numerical order, extracted verbatim from the tracked raw Greek JSON artifact."
+retrieved = "2026-12-08"
+sha256 = "22936d29a637f1bd7099ddb8e32e57b73827060dce64d101fc6a8c4b0e0f09ae"
+byte_size = 64476
+path = "src/sources/works/gregory-thaumaturgus/metaphrasis-in-ecclesiastem/editions/2026-sophia-scriptura-pg10-greek/artifacts/complete-normalized-22936d29/source.txt"
+derived_from = "artifact.gregory-thaumaturgus.metaphrasis-in-ecclesiastem.2026-sophia-scriptura-pg10-greek.complete-greek-json-98e9acb5"
+transformation = "Extract the Greek 'o' field for all 12 units in exact natural numerical order from the tracked raw Greek JSON artifact, split on blank-line paragraph boundaries, and normalize internal whitespace to one UTF-8 LF-terminated line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

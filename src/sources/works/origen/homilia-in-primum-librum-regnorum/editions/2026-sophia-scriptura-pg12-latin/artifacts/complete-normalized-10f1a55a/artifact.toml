@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.origen.homilia-in-primum-librum-regnorum.2026-sophia-scriptura-pg12-latin.complete-normalized-10f1a55a"
+edition_id = "edition.origen.homilia-in-primum-librum-regnorum.2026-sophia-scriptura-pg12-latin"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "J.-P. Migne, Patrologiae cursus completus, series Graeca, vol. 12 (Paris, 1862), cols. 995–1012 (reprinting Charles de la Rue), is in the public domain in the United States; Sophia Scriptura's library-scan OCR Latin presentation and data are dedicated under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/origen-homilia-1-regnorum/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/origen-homilia-1-regnorum/read/"
+provenance = "Complete 19-unit Latin expression (PG 12 cols. 995–1012) in exact natural numerical order, extracted verbatim from the tracked raw Latin JSON artifact."
+retrieved = "2026-12-07"
+sha256 = "10f1a55a755897afc0208fb3a58c4f13336dafc5b2aaa488868109d7f5dc19f9"
+byte_size = 43539
+path = "src/sources/works/origen/homilia-in-primum-librum-regnorum/editions/2026-sophia-scriptura-pg12-latin/artifacts/complete-normalized-10f1a55a/source.txt"
+derived_from = "artifact.origen.homilia-in-primum-librum-regnorum.2026-sophia-scriptura-pg12-latin.complete-latin-json-a7d76435"
+transformation = "Extract the Latin 'o' field for all 19 units in exact natural numerical order from the tracked raw Latin JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

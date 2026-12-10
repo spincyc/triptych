@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.jerome.commentarii-in-ieremiam.2026-sophia-scriptura-csel59-latin.complete-normalized-b63ebcde"
+edition_id = "edition.jerome.commentarii-in-ieremiam.2026-sophia-scriptura-csel59-latin"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "Sebastian Reiter, ed., S. Eusebii Hieronymi in Hieremiam libros VI, CSEL 59 (Vienna: Tempsky, 1913), is in the public domain in the United States by publication date (1913). Sophia Scriptura presents an Internet Archive OCR of the 1913 printing and states that original-language texts retain the rights status of their printed edition ('Printed edition (1913) in the public domain'), while dedicating its own notes and structured data under CC0 1.0. https://sophiascriptura.com/fathers/jerome-in-ieremiam/"
+rights_jurisdiction = "United States"
+source_url = "https://sophiascriptura.com/fathers/jerome-in-ieremiam/read/"
+provenance = "Complete 386-unit published expression of Jerome's Commentarii in Ieremiam (0.1–6.50, CSEL 59) extracted from the tracked raw language-specific JSON artifact, one paragraph per UTF-8 physical line without added modern headings or notes."
+retrieved = "2026-12-07"
+sha256 = "b63ebcdebd9ff98d8aa03bbffc7b261d126d87a91d1dc9f70218b18931a6a1e9"
+byte_size = 584027
+path = "src/sources/works/jerome/commentarii-in-ieremiam/editions/2026-sophia-scriptura-csel59-latin/artifacts/complete-normalized-b63ebcde/source.txt"
+derived_from = "artifact.jerome.commentarii-in-ieremiam.2026-sophia-scriptura-csel59-latin.complete-latin-json-9a7f522e"
+transformation = "Extract the Latin 'o' field for all 386 units in exact numerical order (0.1–6.50) from the tracked raw Latin JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated physical line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

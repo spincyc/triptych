@@ -66,8 +66,8 @@ Replaceability Authority: `spincyc/acta-missalis`, 2026-12-03**):
 Every build of `spincyc/acta-missalis` runs fail-closed through four independent gates
 before touching the target output directory or pushing:
 
-1. **Slice Exclusion Gate:** Only liturgical Mass act slices (`roman-holy-week`,
-   `latin-missal`) are included. `code-of-canon-law` (`canon-law-acts-v1.toml`) is
+1. **Slice Exclusion Gate:** Only liturgical Eucharistic act slices (`roman-holy-week`,
+   `latin-missal`, `eastern-liturgies`) are included. `code-of-canon-law` (`canon-law-acts-v1.toml`) is
    unconditionally excluded (non-liturgical, `vocabulary = "law"`).
 2. **Withheld-Words Gate:** `tools/act-history check`, `build`, and an independent
    `withheld_and_carried()` pass over every row (`units`, `departures`, `interpretations`)

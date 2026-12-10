@@ -292,16 +292,15 @@ window.Triptych = (function () {
               ' (' + path + ').'
           };
         }
-        return { ok: false, problem: String(error.message || error) };
+        // Evict transient network / HTTP 5xx / parse failures so a later retry
+        // can recover without forcing a full page reload.
+        if (chapterCache.get(key) === pending) chapterCache.delete(key);
+        return { ok: false, transient: true, problem: String(error.message || error) };
       }
     );
 
     chapterCache.set(key, pending);
     return pending;
-  }
-
-  function cachedChapterCount() {
-    return chapterCache.size;
   }
 
   /* ------------------------------------------------------------------------
@@ -647,7 +646,7 @@ window.Triptych = (function () {
 
   function bibleMeta(bible) {
     const meta = [bible.label + ' — ' + numberingLabel(bible)];
-    if (bible.psalter) meta.push(bible.psalter + ' psalter');
+    if (bible.psalter) meta.push(titleCase(bible.psalter) + ' psalter');
     return meta;
   }
 
@@ -820,18 +819,36 @@ window.Triptych = (function () {
     return runs;
   }
 
+  // Display labels for deuterocanonical additions that non-Vulgate editions
+  // print as separate books when `edition_loci` moves off the owner token.
+  const CROSS_BOOK_NAMES = {
+    Sus: 'Susanna',
+    Bel: 'Bel and the Dragon',
+    SgThree: 'Song of the Three Children',
+    EsthGr: 'Greek Esther'
+  };
+
+  function bookDisplayName(token, bookLabel, ownerToken) {
+    if (bookLabel && (!ownerToken || token === ownerToken)) return bookLabel;
+    return CROSS_BOOK_NAMES[token] || token;
+  }
+
   /**
    * One run, in the notation the plan's own prose uses: "Genesis 1:1-2:2",
    * "Genesis 3:1-24", "Psalm 46", "Daniel 1-6".
+   *
+   * When `ownerToken` is supplied and a cross-book `edition_loci` run leaves
+   * that owner book (for example Daniel 13 -> Sus 1 / Bel 1 in the KJV),
+   * `bookLabel` is NOT stamped over the foreign book token.
    *
    * A run left open at one end only — which this corpus does not produce, but
    * a hand-written structure file could — is printed with "ff." rather than
    * with a verse number nobody computed.
    */
-  function formatRun(run, bookLabel) {
+  function formatRun(run, bookLabel, ownerToken) {
     const head = run[0];
     const tail = run[run.length - 1];
-    const book = bookLabel || head.book;
+    const book = bookDisplayName(head.book, bookLabel, ownerToken);
     const from = Number(head.chapter);
     const to = Number(tail.chapter);
 
@@ -862,7 +879,8 @@ window.Triptych = (function () {
    */
   function formatLoci(loci, options) {
     const book = (options && options.book) || null;
-    return lociRuns(loci).map((run) => formatRun(run, book)).join(', ');
+    const ownerToken = (options && options.ownerToken) || null;
+    return lociRuns(loci).map((run) => formatRun(run, book, ownerToken)).join(', ');
   }
 
   /**
@@ -984,23 +1002,76 @@ window.Triptych = (function () {
 
     if (options && options.showChapter) {
       const mark = el('p', 'chapter-mark');
-      mark.appendChild(el('span', 'chapter-mark-word', 'Chapter '));
+      if (options.chapterLabel) {
+        mark.appendChild(el('span', 'chapter-mark-word', options.chapterLabel + ' '));
+      } else {
+        mark.appendChild(el('span', 'chapter-mark-word', 'Chapter '));
+      }
       mark.appendChild(el('span', 'chapter-mark-number', String(locus.chapter)));
       out.appendChild(mark);
     }
 
+    // Optional biblical paragraph breaks (verse-number string -> 'printed'|'projected').
+    // Callers that omit `options.paragraphs` get the exact legacy single-passage DOM.
+    const breaks = options && options.paragraphs && typeof options.paragraphs === 'object'
+      ? options.paragraphs
+      : null;
+
     // A segment after the first joins the passage already open, so a citation
     // cited in pieces reads as the one passage it is.
     const joining = options && options.into;
-    const passage = joining || el('p', 'passage');
-    // The edition's own language, so that Latin is spoken and hyphenated as
-    // Latin and English as English.
-    if (language) passage.lang = language;
-    if (joining && options.elide) {
-      passage.appendChild(el('span', 'elision', ' … '));
+    let passage = joining || null;
+    if (!breaks) {
+      passage = joining || el('p', 'passage');
+      // The edition's own language, so that Latin is spoken and hyphenated as
+      // Latin and English as English.
+      if (language) passage.lang = language;
+      if (joining && options.elide) {
+        passage.appendChild(el('span', 'elision', ' … '));
+      }
     }
 
+    const PSALM_SUPERSCRIPTION_CLAUSE =
+      '(?:' +
+      'Unto the end[^.]*(?:\\.|,$)' +
+      '|The inscription of a title[^.]*\\.' +
+      '|Tituli inscriptio[^.]*\\.' +
+      '|A (?:[Pp]salm|[Cc]anticle|gradual canticle)[^.]*(?:\\.|,$)' +
+      '|The (?:[Pp]salm|[Cc]anticle|[Pp]raise of a [Cc]anticle|understanding|prayer)[^.]*\\.' +
+      '|Understanding [^.]*\\.' +
+      '|Of (?:David|understanding)[^.]*\\.' +
+      '|(?:For|To) (?:David|the (?:oil|presses|sons|morning|tasks|octave|hidden|end|lily|lilies|people))[^.]*\\.' +
+      '|A prayer (?:of|for)[^.]*\\.' +
+      '|Allelu[ij]a\\.' +
+      '|In finem[^.]*(?:\\.|,$)' +
+      '|Psalmus[^.]*(?:\\.|,$)' +
+      '|Canticum[^.]*\\.' +
+      '|Laus cantici[^.]*\\.' +
+      '|Oratio [^.]*\\.' +
+      '|Ipsi David\\.' +
+      '|Intellectus[^.]*\\.' +
+      ')';
+    const PSALM_SUPERSCRIPTION_RE = new RegExp(
+      '^(' + PSALM_SUPERSCRIPTION_CLAUSE + '(?:\\s+' + PSALM_SUPERSCRIPTION_CLAUSE + ')*)(?:\\s+(.+))?$'
+    );
+
+    let firstInLocus = true;
     for (const number of numbers) {
+      if (breaks) {
+        const breakKind = Object.prototype.hasOwnProperty.call(breaks, String(number))
+          ? breaks[String(number)]
+          : null;
+        const shouldOpen = !passage || (breakKind && (!firstInLocus || Boolean(joining)));
+        if (shouldOpen) {
+          passage = el('p', 'passage');
+          if (language) passage.lang = language;
+          if (breakKind === 'projected') passage.classList.add('passage-projected');
+          out.appendChild(passage);
+        }
+        if (firstInLocus && joining && options.elide) {
+          passage.appendChild(el('span', 'elision', ' … '));
+        }
+      }
       const verse = el('span', 'verse');
       const marker = el('sup', 'verse-num', String(number));
       marker.setAttribute('aria-hidden', 'true');
@@ -1012,17 +1083,18 @@ window.Triptych = (function () {
       verse.appendChild(label);
       const rawText = String(fragment.verses[number] || '');
       const psalmTitle = locus && (locus.book === 'Ps' || locus.book === 'Psalm' || locus.book === 'Psalms') && number === 1
-        ? /^((?:Unto the end[^.]*\.|A psalm[^.]*\.|The psalm[^.]*\.|A canticle[^.]*\.|Understanding for[^.]*\.|Of David[^.]*\.|In finem[^.]*\.|Psalmus[^.]*\.|Canticum[^.]*\.|Intellectus[^.]*\.)(?:\s+(?:A psalm|The psalm|A canticle|Psalmus|Canticum|For|Of|To|The|In|On|When|David|By|From|With)[^.]*\.)*)\s+(.+)$/.exec(rawText)
+        ? PSALM_SUPERSCRIPTION_RE.exec(rawText)
         : null;
       if (psalmTitle) {
         verse.appendChild(el('span', 'psalm-superscription', psalmTitle[1]));
-        verse.appendChild(document.createTextNode(' ' + psalmTitle[2] + ' '));
+        verse.appendChild(document.createTextNode(psalmTitle[2] ? ' ' + psalmTitle[2] + ' ' : ' '));
       } else {
         verse.appendChild(document.createTextNode(rawText + ' '));
       }
       passage.appendChild(verse);
+      firstInLocus = false;
     }
-    if (!joining) out.appendChild(passage);
+    if (!breaks && !joining) out.appendChild(passage);
 
     out.passage = passage;
 
@@ -1058,18 +1130,26 @@ window.Triptych = (function () {
    * notices that they disagree is owed the reason rather than left to doubt one
    * of them.
    */
+  function formatOptionsFor(citation, options) {
+    const ownerToken = (options && options.ownerToken) || (citation && citation.token) || null;
+    if (!options) return ownerToken ? { ownerToken: ownerToken } : null;
+    if (options.ownerToken || !ownerToken) return options;
+    return Object.assign({ ownerToken: ownerToken }, options);
+  }
+
   function recastLoci(citation, bible, sourceNumbering, picked, options) {
     const written = citationNumbering(citation, sourceNumbering);
     if (!picked.loci) return null;
+    const formatOpts = formatOptionsFor(citation, options);
     if (citation.lectionary_reconstruction) {
       return citation.lectionary_reconstruction.printed_ref +
-        ' (OLM 448, Year II) · Bible reconstruction · ' + formatLoci(picked.loci, options) +
+        ' (OLM 448, Year II) · Bible reconstruction · ' + formatLoci(picked.loci, formatOpts) +
         ' as this edition prints it';
     }
     if (!written) return null;
     const source = lociFor(citation, written);
     if (!source.loci) return null;
-    if (formatLoci(source.loci, options) === formatLoci(picked.loci, options)) {
+    if (formatLoci(source.loci, formatOpts) === formatLoci(picked.loci, formatOpts)) {
       return null;
     }
     // An edition whose own printing departs from its numbering is not "in"
@@ -1077,9 +1157,12 @@ window.Triptych = (function () {
     const departs = Boolean(
       citation.edition_loci && Array.isArray(citation.edition_loci[bible.id])
     );
-    return formatLoci(picked.loci, options) + (departs
+    const recastNumbering = numberingLabel(bible)
+      .replace(/\bhebrew\b/i, 'Hebrew')
+      .replace(/\bvulgate\b/i, 'Vulgate');
+    return formatLoci(picked.loci, formatOpts) + (departs
       ? ' as this edition prints it'
-      : ' in this edition\'s ' + numberingLabel(bible));
+      : ' in this edition\'s ' + recastNumbering);
   }
 
   /**
@@ -1130,11 +1213,12 @@ window.Triptych = (function () {
     }
 
     const picked = editionLoci(citation, bible);
+    const formatOpts = formatOptionsFor(citation, options);
     const label = citation.ref ||
-      (picked.loci ? formatLoci(picked.loci, options) : null) ||
+      (picked.loci ? formatLoci(picked.loci, formatOpts) : null) ||
       (options && options.book) || citation.book || citation.token ||
       'Unlabelled citation';
-    const recast = recastLoci(citation, bible, sourceNumbering, picked, options);
+    const recast = recastLoci(citation, bible, sourceNumbering, picked, formatOpts);
     if (showRef) {
       const line = el('p', 'citation-ref', label);
       // Which psalm numbering the reference above is written in; the recast
@@ -1152,10 +1236,17 @@ window.Triptych = (function () {
       return block;
     }
 
-    // Verse numbers restart at a chapter boundary, so a citation that crosses
-    // one must say where the boundary is.
-    const chapters = new Set(picked.loci.map((locus) => String(locus.chapter)));
+    // Verse numbers restart at a chapter or book boundary, so a citation that
+    // crosses one must say where the boundary is.
+    const chapters = new Set(picked.loci.map((locus) => locus.book + '|' + locus.chapter));
+    const books = new Set(picked.loci.map((locus) => locus.book));
     const showChapter = chapters.size > 1;
+    const multiBook = books.size > 1;
+    const paraMap = options && options.paragraphs && typeof options.paragraphs.get === 'function'
+      ? options.paragraphs
+      : null;
+    const ownerToken = (formatOpts && formatOpts.ownerToken) || null;
+    const ownerBookLabel = (options && options.book) || citation.book || null;
 
     // A citation is one passage even when it is cited in segments: the
     // reference line above already names them ("Psalm 24:16, 18"), so the words
@@ -1165,20 +1256,26 @@ window.Triptych = (function () {
     let previous = null;
     let open = null;
     for (const locus of picked.loci) {
-      const fragment = fragments.get(locus.book + '|' + locus.chapter) ||
+      const key = locus.book + '|' + locus.chapter;
+      const fragment = fragments.get(key) ||
         { ok: false, problem: locus.book + ' ' + locus.chapter + ' was not loaded.' };
       const abuts = previous !== null &&
+        previous.book === locus.book &&
         previous.chapter === locus.chapter &&
         previous.last !== null && previous.last !== undefined &&
         locus.first === previous.last + 1;
-      // A new chapter opens a new passage, since its verse numbers restart and
-      // the chapter mark has to sit between them; within one chapter the
-      // segments join, with an ellipsis where verses were passed over.
-      const sameChapter = previous !== null && previous.chapter === locus.chapter;
+      // A new chapter (or book) opens a new passage, since its verse numbers
+      // restart and the chapter mark has to sit between them; within one
+      // chapter the segments join, with an ellipsis where verses were passed over.
+      const sameChapter = previous !== null &&
+        previous.book === locus.book &&
+        previous.chapter === locus.chapter;
       const rendered = renderLocus(locus, fragment, bible.language, {
         showChapter: showChapter && !sameChapter,
+        chapterLabel: multiBook ? bookDisplayName(locus.book, ownerBookLabel, ownerToken) : null,
         into: sameChapter ? open : null,
-        elide: sameChapter && !abuts
+        elide: sameChapter && !abuts,
+        paragraphs: paraMap ? (paraMap.get(key) || null) : null
       });
       block.appendChild(rendered);
       if (rendered.passage) open = rendered.passage;
@@ -4152,7 +4249,6 @@ window.Triptych = (function () {
     loadReaderJSON: loadReaderJSON,
     exists: exists,
     loadChapter: loadChapter,
-    cachedChapterCount: cachedChapterCount,
     addInlineFiles: addInlineFiles,
     setInlineNotice: setInlineNotice,
     isInline: function () { return inlineMode; },
@@ -4238,7 +4334,6 @@ window.Triptych = (function () {
     showBanner: showBanner,
     statusLine: statusLine,
     fail: fail,
-    documentLandmarks: DOCUMENT_LANDMARKS.slice(),
     documentRegion: documentRegion,
     titleCase: titleCase,
     fillSelect: fillSelect,

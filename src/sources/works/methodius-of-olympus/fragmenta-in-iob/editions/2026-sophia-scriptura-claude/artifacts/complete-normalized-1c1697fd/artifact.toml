@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.methodius-of-olympus.fragmenta-in-iob.2026-sophia-scriptura-claude.complete-normalized-1c1697fd"
+edition_id = "edition.methodius-of-olympus.fragmenta-in-iob.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its English translation by Claude (Anthropic), notes, and data to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/methodius-fragmenta/"
+rights_jurisdiction = "International"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/methodius-fragmenta/read/"
+provenance = "Complete 25-unit English expression (Bonwetsch, GCS 27 pp. 511–520) in exact natural numerical order, preserving published paragraph breaks as individual UTF-8 lines."
+retrieved = "2026-12-08"
+sha256 = "1c1697fd961258729d1f7b67bd82c8dd4f3cfbaccc7672c48848aeaa0fcd5e1c"
+byte_size = 10519
+path = "src/sources/works/methodius-of-olympus/fragmenta-in-iob/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-1c1697fd/source.txt"
+derived_from = "artifact.methodius-of-olympus.fragmenta-in-iob.2026-sophia-scriptura-claude.complete-english-json-65aec58b"
+transformation = "Extract the English 't' field for all 25 units in exact natural numerical order from the tracked raw English JSON artifact, split on blank-line paragraph boundaries, and normalize internal whitespace to one UTF-8 LF-terminated line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

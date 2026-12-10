@@ -218,22 +218,44 @@ class ProbeFailureTests(unittest.TestCase):
         self.assertTrue(result.stderr.endswith("RuntimeError: unexpected computation defect\n"))
 
 
+def sealing_record(name: str) -> str:
+    """The sealed file that pins a read: itself, or the artifact manifest
+    whose `path` and `sha256` name it exactly. A source-mode seal holds a
+    library payload by its manifest, never by the payload's own bytes.
+    """
+    for directory in (ROOT / name).parents:
+        if directory == ROOT:
+            break
+        manifest = directory / "artifact.toml"
+        if manifest.is_file():
+            if tomllib.loads(manifest.read_text(encoding="utf-8")).get("path") == name:
+                return manifest.relative_to(ROOT).as_posix()
+            break
+    return name
+
+
 class RealLeafSealTests(unittest.TestCase):
-    """The v4 seal of a published leaf, against its v3 seal."""
+    """The v4 seal of a published leaf, against its v3 seal.
+
+    Sealed in source mode, as the proper-study workflow seals research
+    (`--mode source`). The print-mode seal hashes binary witness payloads,
+    which since the source-first migration are delivered through
+    `src/sources/artifact-delivery.json` rather than kept in the checkout.
+    """
 
     def test_v4_adds_reads_and_cited_sources_and_keeps_everything_v3_sealed(self):
         v3 = study.review_inputs(ROOT, "gpt", NINETEENTH, "research",
-                                 review_contract=study.RESEARCH_REVIEW_CONTRACT)
+                                 review_contract=study.RESEARCH_REVIEW_CONTRACT, mode="source")
         v4 = study.review_inputs(ROOT, "gpt", NINETEENTH, "research",
-                                 review_contract=study.CHRONOLOGY_READS_CONTRACT)
+                                 review_contract=study.CHRONOLOGY_READS_CONTRACT, mode="source")
         self.assertEqual(v4["review_contract"], "proper-study-v4")
         for name, value in v3["files"].items():
             self.assertEqual(v4["files"].get(name), value, name)
         traced = _proper_chronology.computation_reads(NINETEENTH, ROOT, "gpt")
         for name in traced["reads"]:
             if not name.startswith(f"src/gpt/{NINETEENTH}/"):
-                self.assertIn(name, v4["files"])
-        for path in study.source_evidence(ROOT, traced["sources"]):
+                self.assertIn(sealing_record(name), v4["files"])
+        for path in study.source_evidence(ROOT, traced["sources"], metadata_only=True):
             self.assertIn(path.relative_to(ROOT).as_posix(), v4["files"])
         self.assertEqual(v4["chronology_cited_sources"], traced["sources"])
         # This leaf declared none of them by hand, and v3 sealed none of them.
@@ -241,7 +263,7 @@ class RealLeafSealTests(unittest.TestCase):
 
     def test_the_component_manifest_is_never_research_evidence(self):
         sealed = study.review_inputs(ROOT, "claude", TWENTY_FIFTH, "research",
-                                     review_contract=study.CHRONOLOGY_READS_CONTRACT)
+                                     review_contract=study.CHRONOLOGY_READS_CONTRACT, mode="source")
         self.assertNotIn(f"src/claude/{TWENTY_FIFTH}/proper-components.toml", sealed["files"])
         self.assertIn("src/sources/chronology/events.yaml", sealed["files"])
 

@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.origen.homiliae-in-iesu-nave.2026-sophia-scriptura-pg12-latin.complete-normalized-0852508f"
+edition_id = "edition.origen.homiliae-in-iesu-nave.2026-sophia-scriptura-pg12-latin"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Rufinus's ancient Latin translation and the 1862 Paris printing of Migne PG 12 (cols. 825–948) are in the United States public domain; W. A. Baehrens, GCS 30 (1921), from which section numbering and scan-lost lines are drawn, is also public domain in the United States. Sophia Scriptura dedicates its structured data, notes, and publication to the public domain under CC0 1.0. https://sophiascriptura.com/fathers/origen-homiliae-iesu-nave/ https://creativecommons.org/publicdomain/zero/1.0/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+provenance = "Complete normalized Latin text of all 123 sections (Rufinus's prologue 0.1 and Homilies 1–26, sections 1.1–26.3), one physical line per section in canonical Baehrens reading order, preserving Sophia Scriptura's published wording."
+retrieved = "2026-12-07"
+sha256 = "0852508f5be1279b33cc7b04a5ec556ca2088b57f8aa3aad9d58383f994454b6"
+byte_size = 281148
+path = "src/sources/works/origen/homiliae-in-iesu-nave/editions/2026-sophia-scriptura-pg12-latin/artifacts/complete-normalized-0852508f/source.txt"
+indexable = true
+encoding = "utf-8"
+source_url = "https://sophiascriptura.com/fathers/origen-homiliae-iesu-nave/read/"
+derived_from = "artifact.origen.homiliae-in-iesu-nave.2026-sophia-scriptura-pg12-latin.source-json-e8089562"
+transformation = "Extract the Latin text of each of the 123 units from source.json in natural numerical homily.section order (0.1, 1.1–26.3), normalize internal whitespace to single ASCII spaces without altering words, and emit one LF-terminated physical line per unit."

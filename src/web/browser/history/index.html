@@ -12,14 +12,14 @@
 <body class="history-page">
 <a class="skip-link" href="#reading">Skip to the history</a>
 
-<header class="page-header">
+<div class="page-header">
   <h1><span class="page-mark" aria-hidden="true">❦</span>Eucharistic Books Through History</h1>
   <p class="tally" id="tally"></p>
   <p class="lede">
     Trace liturgical books across time, rites, and regions: recorded states, attested transitions, and primary evidence.
   </p>
   <p class="panel-note history-epistemic-note">Text coverage is partial. Counts describe locally recorded material; unread and withheld text remain explicit.<span class="history-header-links"><a href="../docs/catholic-rites-history.html">History of all Catholic rites</a><span aria-hidden="true"> · </span><a href="https://github.com/spincyc/acta-missalis">Parallel Git repository</a></span></p>
-</header>
+</div>
 
 <nav class="history-views" aria-label="History views">
   <a id="history-timeline-link" href="?view=timeline">Books through time</a>
@@ -57,7 +57,7 @@
               <span><strong>Documented state</strong> (colored by rite family)</span>
             </li>
             <li class="timeline-key-item">
-              <svg viewBox="0 0 20 16" width="20" height="16" aria-hidden="true"><path d="M 10 2 L 16 8 L 10 14 L 4 8 Z" fill="#fffdf8" stroke="currentColor" stroke-width="2"/></svg>
+              <svg viewBox="0 0 20 16" width="20" height="16" aria-hidden="true"><path d="M 10 2 L 16 8 L 10 14 L 4 8 Z" fill="var(--surface, #f8f5ef)" stroke="currentColor" stroke-width="2"/></svg>
               <span><strong>Provisional lead</strong> (separate from documented states)</span>
             </li>
             <li class="timeline-key-item">
@@ -65,15 +65,15 @@
               <span><strong>Date uncertainty</strong> (attestation/publication window, not lifespan)</span>
             </li>
             <li class="timeline-key-item">
-              <svg viewBox="0 0 38 16" width="38" height="16" aria-hidden="true"><path d="M 2 8 H 30" fill="none" stroke="#4f4a44" stroke-width="2.5"/><path d="M 26 4 L 35 8 L 26 12 Z" fill="#4f4a44"/></svg>
+              <svg viewBox="0 0 38 16" width="38" height="16" aria-hidden="true"><path d="M 2 8 H 30" fill="none" stroke="var(--ink-soft, #524c45)" stroke-width="2.5"/><path d="M 26 4 L 35 8 L 26 12 Z" fill="var(--ink-soft, #524c45)"/></svg>
               <span><strong>Solid</strong>: primary description or text collation</span>
             </li>
             <li class="timeline-key-item">
-              <svg viewBox="0 0 38 16" width="38" height="16" aria-hidden="true"><path d="M 2 8 H 30" fill="none" stroke="#4f4a44" stroke-width="2" stroke-dasharray="6 4"/><path d="M 26 4 L 35 8 L 26 12 Z" fill="#4f4a44"/></svg>
+              <svg viewBox="0 0 38 16" width="38" height="16" aria-hidden="true"><path d="M 2 8 H 30" fill="none" stroke="var(--ink-soft, #524c45)" stroke-width="2" stroke-dasharray="6 4"/><path d="M 26 4 L 35 8 L 26 12 Z" fill="var(--ink-soft, #524c45)"/></svg>
               <span><strong>Dashed</strong>: scholarly description</span>
             </li>
             <li class="timeline-key-item">
-              <svg viewBox="0 0 38 16" width="38" height="16" aria-hidden="true"><path d="M 2 8 H 30" fill="none" stroke="#4f4a44" stroke-width="2" stroke-dasharray="2 4"/><path d="M 26 4 L 35 8 L 26 12 Z" fill="#4f4a44"/></svg>
+              <svg viewBox="0 0 38 16" width="38" height="16" aria-hidden="true"><path d="M 2 8 H 30" fill="none" stroke="var(--ink-soft, #524c45)" stroke-width="2" stroke-dasharray="2 4"/><path d="M 26 4 L 35 8 L 26 12 Z" fill="var(--ink-soft, #524c45)"/></svg>
               <span><strong>Dotted</strong>: bibliographic succession or lead</span>
             </li>
             <li class="timeline-key-item">
@@ -265,7 +265,7 @@
 </section>
 </main>
 
-<footer class="page-footer">
+<div class="page-footer" role="region" aria-label="Editorial notes and navigation">
   <p>Dates and recorded transitions describe the available evidence. They do not establish uninterrupted use or complete text coverage.</p>
   <div id="history-act-note" hidden>
   <p>
@@ -288,14 +288,17 @@
     what you have opened.
   </p>
   </div>
-  <p>
-    <a href="../liturgy/day.html">Today’s Missal</a> ·
-    <a href="../liturgy/">The propers of the Mass</a> ·
-    <a href="../law/">The Code, Canon by Canon</a> ·
-    <a href="../sources/">The Source Library</a> ·
+  <nav class="page-footer-nav" aria-label="Other readers">
+    <a href="../liturgy/day.html">Today’s Missal</a>
+    <a href="../liturgy/">The Propers of the Mass</a>
+    <a href="../scripture/">The Story of Salvation</a>
+    <a href="../catena/">Catena Omnia</a>
+    <a href="../law/">The Code, Canon by Canon</a>
     <a href="../texts/">Every Document</a>
-  </p>
-</footer>
+    <a href="../sources/">The Source Library</a>
+    <a href="../encyclicals/">Papal Encyclicals</a>
+  </nav>
+</div>
 
 <script src="../shared/browser-core.js"></script>
 <script src="history.js"></script>

@@ -495,12 +495,20 @@ GEN36_LEADS = len(GEN36_SPINE["leads"])
 GEN42_SPINE = _catena_spine("structure/catena/01-gen/042.json")
 GEN42_TOTAL = len(GEN42_SPINE["fragments"])
 
-VOICE_EMPTY_PATH = "structure/catena/22-prov/023.json"
-VOICE_EMPTY_LABEL = "Proverbs 23"
-VOICE_EMPTY_HASH = "#book=Prov&chapter=23&bible=douay-rheims&voice=translation:en"
+VOICE_EMPTY_PATH = "structure/catena/02-ex/039.json"
+VOICE_EMPTY_LABEL = "Exodus 39"
+VOICE_EMPTY_HASH = "#book=Ex&chapter=39&bible=douay-rheims&voice=translation:en"
 VOICE_EMPTY_SPINE = _catena_spine(VOICE_EMPTY_PATH)
 VOICE_EMPTY_TOTAL = len(VOICE_EMPTY_SPINE["fragments"])
 VOICE_EMPTY_LEADS = len(VOICE_EMPTY_SPINE["leads"])
+VOICE_EMPTY_LEADS_TALLY = (
+    f" · {VOICE_EMPTY_LEADS} lead entries on the acquisition list"
+    if VOICE_EMPTY_LEADS else ""
+)
+VOICE_EMPTY_LEADS_STATUS = (
+    f", {VOICE_EMPTY_LEADS} lead entries on the acquisition list"
+    if VOICE_EMPTY_LEADS else ""
+)
 VOICE_EMPTY_HELD = (
     f"{VOICE_EMPTY_TOTAL} fragment held"
     if VOICE_EMPTY_TOTAL == 1 else f"{VOICE_EMPTY_TOTAL} fragments held"
@@ -511,8 +519,8 @@ VOICE_EMPTY_HERE = (
 )
 VOICE_EMPTY_PRONOUN = "it" if VOICE_EMPTY_TOTAL == 1 else "them"
 
-ACQUISITION_ONLY_PATH = "structure/catena/26-ecclus/035.json"
-ACQUISITION_ONLY_HASH = "#book=Ecclus&chapter=35&bible=douay-rheims"
+ACQUISITION_ONLY_PATH = "structure/catena/51-acts/005.json"
+ACQUISITION_ONLY_HASH = "#book=Acts&chapter=5&bible=douay-rheims"
 ACQUISITION_ONLY_LEADS = len(_catena_spine(ACQUISITION_ONLY_PATH)["leads"])
 
 # THE TWO TERMINAL SENTENCES, AND THEY ARE DIFFERENT CLAIMS. V10, the V9
@@ -1645,7 +1653,7 @@ SCENARIOS = [
                 "label": "unsupported"},
                {"do": "hash", "value": GEN1 + "&voice=translation:en",
                 "label": "supported-again"}]},
-    # Proverbs 23 holds original-Latin commentary only, with no English
+    # Exodus 39 holds original-Latin commentary only, with no English
     # translation: the selected-empty-voice chapter finding 8 demands be told truthfully.
     {"name": "voice-empty-chapter", "hash": VOICE_EMPTY_HASH},
     {"name": "numbering-refusal", "hash": "#book=Ps&chapter=13&bible=king-james-version"},
@@ -3780,7 +3788,7 @@ class VoiceCountTruthTest(ReplayTest):
         self.assertEqual(
             page["tallyText"],
             f"{VOICE_EMPTY_HELD} · none in English translation"
-            f" · {VOICE_EMPTY_LEADS} lead entries on the acquisition list")
+            f"{VOICE_EMPTY_LEADS_TALLY}")
         self.assertNotIn("Nothing", page["tallyText"])
         self.assertIn(f"{VOICE_EMPTY_HELD}, none in English translation",
                       page["statusText"])
@@ -3984,7 +3992,7 @@ class LeadsCopyTest(ReplayTest):
         page = self.page("acquisition-only")
         self.assertEqual(page["fragmentCount"], 0)
         self.assertEqual(len(page["leads"]), ACQUISITION_ONLY_LEADS)
-        # Genesis 1's 29 rows include held works; they are not hidden here.
+        # Genesis 1's 30 rows include held works; they are not hidden here.
         self.assertEqual(len(self.page("default")["leads"]), GEN1_LEADS)
 
     def test_the_rows_render_exact_identity_in_record_order(self):
@@ -3999,7 +4007,7 @@ class LeadsCopyTest(ReplayTest):
             (lead.get("title") or "") +
             (" (" + str(lead["date"]) + ")" if lead.get("date") else "")
             for lead in spine["leads"]]
-        self.assertEqual(len(expected), 29)
+        self.assertEqual(len(expected), 30)
         self.assertEqual(
             expected[0],
             "Alcuin of York — Interrogationes et responsiones in Genesim (804)")
@@ -5287,12 +5295,11 @@ class BlockedVoiceClaimTest(ReplayTest):
                          f"language; choose “Everything held” to see {VOICE_EMPTY_PRONOUN}.")
         self.assertEqual(page["tallyText"],
                          f"{VOICE_EMPTY_HELD} · 1 work held, not renderable yet"
-                         f" · {VOICE_EMPTY_LEADS} lead entries on the acquisition list")
+                         f"{VOICE_EMPTY_LEADS_TALLY}")
         self.assertNotIn("none in", page["tallyText"])
         self.assertEqual(page["statusText"],
                          f"{VOICE_EMPTY_LABEL}, Douay-Rheims (Challoner), {VOICE_EMPTY_HELD}, "
-                         f"1 work held, not renderable yet, {VOICE_EMPTY_LEADS} lead entries on the "
-                         "acquisition list.")
+                         f"1 work held, not renderable yet{VOICE_EMPTY_LEADS_STATUS}.")
 
     def test_with_nothing_blocked_the_provable_absence_is_still_stated(self):
         # The contrast that keeps the suppression honest: the same chapter and
@@ -5499,8 +5506,8 @@ class StaticDocumentTruthTest(unittest.TestCase):
         self.assertNotIn("every commentator and fragment is closed", footer)
 
     def test_the_footer_keeps_its_six_entrances(self):
-        for entrance in ("../scripture/", "../liturgy/", "../history/",
-                         "../law/", "../sources/", "../texts/"):
+        for entrance in ("../scripture/", "../liturgy/", "../history/?view=timeline",
+                         "../law/", "../sources/", "../texts/", "../encyclicals/"):
             self.assertIn(f'href="{entrance}"', self.page)
 
 
@@ -5548,20 +5555,20 @@ class PrintStylesTest(unittest.TestCase):
         # footer entrances, the interaction paragraph and the error-recovery
         # link were all on paper; none belongs there.
         for interactive in (".catena-page .fragment-whole",
-                            ".catena-page .footer-entrances",
+                            ".catena-page .page-footer-nav",
                             ".catena-page .footer-interaction",
                             ".catena-page .error-recovery"):
             self.assertIn(interactive, self.hidden)
 
     def test_the_footer_split_matches_the_page(self):
-        # The classes the print rules hide are the footer paragraphs that
-        # speak of opening and of the other entrances; the paragraph that
-        # states what the page holds carries neither class and prints.
+        # The print rules hide the interaction prose and sibling navigation
+        # while keeping the opening statement of what the page holds.
         self.assertIn('<p class="footer-interaction">', self.page)
-        self.assertIn('<p class="footer-entrances">', self.page)
-        footer = self.page[self.page.index("<footer"):]
-        self.assertEqual(footer.count("<p"), 3)
-        self.assertEqual(footer.count('<p class="footer-'), 2)
+        self.assertIn('<nav class="page-footer-nav"', self.page)
+        footer = self.page[self.page.index('<div class="page-footer"'):]
+        self.assertEqual(footer.count("<p"), 2)
+        self.assertEqual(footer.count('<p class="footer-interaction">'), 1)
+        self.assertEqual(footer.count('<nav class="page-footer-nav"'), 1)
 
     def test_the_scripture_edition_prints(self):
         # The mandated identity: the selected edition (and the commentary

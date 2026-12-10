@@ -1,0 +1,9 @@
+schema = 1
+record_type = "edition"
+id = "edition.cornelius-a-lapide.commentarius-in-tertium-librum-regum.lapide-org-latin"
+work_id = "work.cornelius-a-lapide.commentarius-in-tertium-librum-regum"
+title = "Commentarius in Tertium Librum Regum"
+language = "la"
+publication = "Lapide.org. Based on OCR of the UANL Vivès (Paris 1891) print. The publisher made English first, then aligned its Latin markup."
+date = "2026"
+notes = "Complete Latin HTML delivery (23 pages: Argumentum/regnal tables and chapters 1–22) from farant/lapide commit acc0fb6bf5cf9710b00255d3c22c38eb54ae3b45 (CC0-1.0). Preserves 100% of delivered body paragraphs verbatim. Forensically audited: chapters 1–16 and 19–22 align cleanly (with minor upstream tail truncations noted at 7:14, 13:33, and 15:5, and truncated #vulgate-text in chapters 10 and 12); chapters 17 and 18 exhibit upstream Latin anchor drift, Vulgate-text spillovers into #verse-1 (ch. 17) and #verse-1/#verse-3 (ch. 18), a missing Latin 17:22 exposition (preserved in English), and two duplicated trailing paragraphs in 18:44. All misaligned synthetic headings, Vulgate spillovers, bare-lemma sections (7:28, 11:37, 12:26, 15:1), and duplicate paragraphs are held as no-scripture-commentary while every genuine Latin commentary paragraph is anchored to its exact canonical Clementine Vulgate verse."

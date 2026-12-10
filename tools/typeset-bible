@@ -124,11 +124,10 @@ EXAMPLES = {
         Example(
             "tools/typeset-bible check --volume narrative-spine-landmarks-king-james-version --verbose",
             (
-                "narrative-spine-landmarks-king-james-version: 36 readings, 43 chapters, 1142 verses, 1 refused (pu... [+27 chars]",
-                "  refused 263 The desolation of the sanctuary (1 Maccabees 1:1-67): 1Mach 1:65 is past 1Mach 1:64, ... [+134 chars]",
+                "narrative-spine-landmarks-king-james-version: 48 readings, 56 chapters, 1544 verses, 0 refused (pu... [+27 chars]",
                 "refused (not publishable): knox",
             ),
-            "a refused reading is named, never dropped: this edition ends that chapter a verse earlier",
+            "every Landmarks reading now resolves in the King James edition with zero refusals",
         ),
     ),
     "render": (
@@ -151,7 +150,7 @@ EXAMPLES = {
             "tools/typeset-bible render --volume narrative-spine-landmarks-douay-rheims --out build/example-typeset",
             (
                 "narrative-spine-landmarks-douay-rheims: unchanged <repo>/build/example-typeset/narrative-spine-lan... [+23 chars]",
-                "  narrative-spine-landmarks-douay-rheims: 36 readings, 44 chapters, 1210 verses, 0 refused (public-d... [+21 chars]",
+                "  narrative-spine-landmarks-douay-rheims: 48 readings, 56 chapters, 1548 verses, 0 refused (public-d... [+21 chars]",
             ),
             "WRITES TeX for one tier of one plan in one edition",
         ),
@@ -655,7 +654,7 @@ def volumes(plan: Plan) -> list[tuple[str, str]]:
 
 
 def reference(book: str, ranges: list) -> str:
-    """One passage as a citation reads: `Genesis 1:1-2:2`, `Exodus 14:15-15:1`."""
+    """One passage as a citation reads: `Genesis 1:1-2:3`, `Genesis 3`, `Genesis 13-14`."""
     parts: list[str] = []
     for span in ranges:
         begin = (span or {}).get("begin") or {}
@@ -663,12 +662,25 @@ def reference(book: str, ranges: list) -> str:
         first, opening = begin.get("chapter"), begin.get("verse")
         last, closing = end.get("chapter", first), end.get("verse")
         if first == last:
-            if opening == closing:
+            if opening is None and closing is None:
+                parts.append(f"{first}")
+            elif opening is None:
+                parts.append(f"{first}:1-{closing}")
+            elif closing is None:
+                parts.append(f"{first}:{opening}ff.")
+            elif opening == closing:
                 parts.append(f"{first}:{opening}")
             else:
                 parts.append(f"{first}:{opening}-{closing}")
         else:
-            parts.append(f"{first}:{opening}-{last}:{closing}")
+            if opening is None and closing is None:
+                parts.append(f"{first}-{last}")
+            elif opening is None:
+                parts.append(f"{first}-{last}:{closing}")
+            elif closing is None:
+                parts.append(f"{first}:{opening}-{last}")
+            else:
+                parts.append(f"{first}:{opening}-{last}:{closing}")
     return f"{book} {'; '.join(parts)}"
 
 
@@ -716,6 +728,8 @@ def numbered_span(bible, token: str, span: dict) -> tuple[list[tuple[str, int, i
         high = end.get("verse") if chapter == int(last) else None
         low = base if low is None else int(low)
         high = bound if high is None else int(high)
+        if low > high:
+            return [], bible.refusal(token, chapter, low, bounds)
         for verse in range(low, high + 1):
             here = bible.carrier(token, chapter, verse)
             if here is None:
@@ -741,6 +755,7 @@ def resolve(plan: Plan, reading: dict, edition: Edition, bible) -> dict[str, obj
     module = indexer()
     book = str(reading.get("book") or "")
     ranges = [span for span in (reading.get("ranges") or []) if isinstance(span, dict)]
+    cited_ranges = list(ranges)
     resolved = {
         "order": int(reading.get("order")),
         "tier": str(reading.get("tier")),
@@ -798,38 +813,78 @@ def resolve(plan: Plan, reading: dict, edition: Edition, bible) -> dict[str, obj
         verses.extend(found)
     resolved["verses"] = verses
     resolved["token"] = token
-    here = carried_reference(edition, verses)
-    resolved["here"] = "" if here == resolved["cited"] else here
+    here = carried_reference(edition, verses, bible)
+    same_chapters = _carried_matches_open_citation(token, cited_ranges, verses, bible)
+    resolved["here"] = "" if (here == resolved["cited"] or same_chapters) else here
     return resolved
 
 
-def carried_reference(edition: Edition, verses: list) -> str:
+def _carried_matches_open_citation(token: str, ranges: list, verses: list, bible) -> bool:
+    """True when an open-bound citation stays in the exact same book and chapters."""
+    if not verses or not ranges:
+        return False
+    expected_chapters: list[int] = []
+    for span in ranges:
+        begin = (span or {}).get("begin") or {}
+        end = (span or {}).get("end") or begin
+        if begin.get("verse") is not None or end.get("verse") is not None:
+            return False
+        first = int(begin["chapter"])
+        last = int(end.get("chapter", first))
+        expected_chapters.extend(range(first, last + 1))
+    seen_books = {v[0] for v in verses}
+    if seen_books != {token}:
+        return False
+    seen_chapters: list[int] = []
+    for _, ch, _, _ in verses:
+        if not seen_chapters or seen_chapters[-1] != ch:
+            seen_chapters.append(ch)
+    if seen_chapters != expected_chapters:
+        return False
+    # Verify opening and closing verses match full chapter extents
+    first_bounds = bible.chapters.get((token, expected_chapters[0]))
+    last_bounds = bible.chapters.get((token, expected_chapters[-1]))
+    if not first_bounds or not last_bounds:
+        return False
+    return verses[0][2] == first_bounds[0] and verses[-1][2] == last_bounds[1]
+
+
+def carried_reference(edition: Edition, verses: list, bible=None) -> str:
     """Where this edition holds the passage, in its own books and its own numbers.
 
-    Written as runs rather than as one span, because a citation can reach into
-    more than one of this edition's books: a Vulgate Daniel 13-14 is Susanna and
-    then Bel, and a single opening and closing locus would name a range that
-    runs through a book the passage never touches.
+    Written as contiguous runs rather than collapsing disjoint spans of the same
+    book: `Jeremiah 36; 38:1-13` must remain two runs rather than falsely
+    claiming chapter 37, and Vulgate `Daniel 13` splits cleanly across `Susanna`
+    and `Bel and the Dragon`.
     """
     runs: list[tuple[str, int, int, int, int]] = []
     for token, chapter, verse, _ in verses:
+        continues = False
         if runs and runs[-1][0] == token:
+            _, _, _, prev_ch, prev_v = runs[-1]
+            if chapter == prev_ch and verse == prev_v + 1:
+                continues = True
+            elif bible is not None and chapter == prev_ch + 1:
+                prev_bounds = bible.chapters.get((token, prev_ch))
+                cur_bounds = bible.chapters.get((token, chapter))
+                if prev_bounds and cur_bounds and prev_v == prev_bounds[1] and verse == cur_bounds[0]:
+                    continues = True
+        if continues:
             first_token, first_chapter, first_verse, _, _ = runs[-1]
             runs[-1] = (first_token, first_chapter, first_verse, chapter, verse)
         else:
             runs.append((token, chapter, verse, chapter, verse))
-    return "; ".join(
-        reference(
-            edition.name_of(token),
-            [
-                {
-                    "begin": {"chapter": first_chapter, "verse": first_verse},
-                    "end": {"chapter": last_chapter, "verse": last_verse},
-                }
-            ],
-        )
-        for token, first_chapter, first_verse, last_chapter, last_verse in runs
-    )
+    groups: list[tuple[str, list[dict]]] = []
+    for token, first_chapter, first_verse, last_chapter, last_verse in runs:
+        span = {
+            "begin": {"chapter": first_chapter, "verse": first_verse},
+            "end": {"chapter": last_chapter, "verse": last_verse},
+        }
+        if groups and groups[-1][0] == token:
+            groups[-1][1].append(span)
+        else:
+            groups.append((token, [span]))
+    return "; ".join(reference(edition.name_of(token), spans) for token, spans in groups)
 
 
 class Volume:
@@ -1267,17 +1322,17 @@ def render_plan_tex(volume: Volume, generator: str) -> tuple[str, dict[str, obje
         )
 
     if plan.omissions:
-        lines.append(r"\section*{What this plan does not read}")
         lines.append(
-            r"\noindent This account belongs at the front and not in a footnote. An "
-            r"abridgement is defined by what it drops.\par\vspace{0.5em}"
+            r"\noindent\textbf{Scope.} This is an abridgement of the seventy-three-book "
+            r"Catholic canon; a full accounting of what is read and what remains unread "
+            r"stands in Appendix E.\par\vspace{0.35em}"
         )
-        lines.extend(prose(plan.omissions, f"{where} omissions"))
 
     # The body is built before the appendices close, because the extent and
     # the substitution note can only be stated once the verses have been set.
     body: list[str] = []
     contents: list[str] = []
+    track_number = 0
     for period, rows in volume.periods:
         period_label = str(period.get("label") or period.get("key") or "")
         body.append(r"\periodstart{%s}" % tex(period_label, f"{where} period"))
@@ -1288,10 +1343,11 @@ def render_plan_tex(volume: Volume, generator: str) -> tuple[str, dict[str, obje
             % tex(period_label, f"{where} period")
         )
         for row in rows:
+            track_number += 1
             anchor = "rd:%d" % row["order"]
             body.append(
                 r"\readingstart{%d}{%s}"
-                % (row["order"], tex(str(row["title"]), where))
+                % (track_number, tex(str(row["title"]), where))
             )
             body.append(r"\label{%s}" % anchor)
             cited = str(row["cited"])
@@ -1330,7 +1386,7 @@ def render_plan_tex(volume: Volume, generator: str) -> tuple[str, dict[str, obje
             contents.append(
                 r"\readingline{%d}{%s}{%s}{%s}"
                 % (
-                    row["order"],
+                    track_number,
                     tex(str(row["title"]), where),
                     tex(cited, where),
                     anchor,
@@ -1371,14 +1427,13 @@ def render_plan_tex(volume: Volume, generator: str) -> tuple[str, dict[str, obje
 
     lines.append(r"\subsection*{A. This edition}")
     for name, value in (
-        ("Registered as", edition.id),
-        ("Source record", edition.source_id),
+        ("Edition", edition.label),
         ("Publication", str(edition.record.get("publication", ""))),
         ("Date", str(edition.record.get("date", ""))),
         ("Language", edition.language),
-        ("Chapter and verse numbering", edition.numbering),
-        ("Psalter", edition.psalter),
-        ("Psalm inscriptions", edition.psalm_titles),
+        ("Chapter and verse numbering", edition.numbering.title()),
+        ("Psalter", edition.psalter.title()),
+        ("Psalm inscriptions", edition.psalm_titles.title()),
     ):
         if not value:
             continue
@@ -1394,38 +1449,35 @@ def render_plan_tex(volume: Volume, generator: str) -> tuple[str, dict[str, obje
             % (name.title(), tex(edition.rights[name], f"{where} rights {name}"))
         )
     lines.append(
-        r"\noindent\small This notice states the rights of this edition alone, quoted "
-        r"from the tracked artifact records of the very verse files set here. It does "
-        r"not extend to any other edition. The plan itself, its periods, its titles "
-        r"and its notes are project-created content; see the colophon."
+        r"\noindent\small This notice states the rights of this edition alone and "
+        r"does not extend to any other edition. The reading sequence, its period "
+        r"headings, titles and notes are project-created content; see the colophon."
         r"\par\vspace{0.35em}\normalsize"
     )
 
     lines.append(r"\subsection*{C. How this was made}")
     lines.append(
-        r"\noindent The sequence is %s, read at its %s tier. The tiers nest: every "
-        r"reading carries the tier at which it first appears and appears at no other, "
-        r"so a tier is read by taking every reading at that tier or above, in order. "
-        r"The text is the tracked per-book verse files of this edition under %s. "
-        r"Nothing was retrieved, corrected or supplied while typesetting."
+        r"\noindent This volume presents %s (%s). The three depths nest: every "
+        r"reading enters at its shortest depth and stays through each fuller one, "
+        r"without overlapping verses. Scripture text is taken verbatim from the "
+        r"witness of %s named in Appendix A."
         r"\par\vspace{0.35em}"
         % (
-            tex_path(plan_location(plan), "plan path"),
-            tex(volume.tier, "tier"),
-            tex_path(edition.location(), "artifact path"),
+            tex(plan.name, "plan name"),
+            tex(track, "track"),
+            tex(edition.label, "edition label"),
         )
     )
     lines.append(
-        r"\noindent\textbf{Numbering.} The plan cites in %s numbering and this edition "
-        r"prints %s. Where the two differ a reading is converted through the tracked "
-        r"verse-level psalm concordance, and the reference this edition carries is "
-        r"printed beside the one the plan cites. Where no correspondence is recorded "
-        r"the reading is refused and says so, because a psalm reference that resolves "
-        r"to a real verse of the wrong psalm cannot be told from a correct one."
+        r"\noindent\textbf{Numbering.} The readings cite in %s numbering and this "
+        r"edition prints %s. Where the two differ, whole chapters and psalms are "
+        r"mapped through a verse-level psalm concordance, and the reference this "
+        r"edition carries is printed beside the cited one. Where no correspondence "
+        r"exists, the reading is refused in view rather than silently substituted."
         r"\par\vspace{0.35em}"
         % (
-            tex(plan.numbering, "plan numbering"),
-            tex(edition.numbering, "edition numbering"),
+            tex(plan.numbering.title(), "plan numbering"),
+            tex(edition.numbering.title(), "edition numbering"),
         )
     )
     lines.extend(paragraph_note(used))
@@ -1446,10 +1498,6 @@ def render_plan_tex(volume: Volume, generator: str) -> tuple[str, dict[str, obje
                     "" if row["count"] == 1 else "s",
                 )
             )
-    lines.append(
-        r"\noindent\textbf{Digest.} Of the verse rows set, in the order set "
-        r"(SHA-256): %s\par\vspace{0.35em}" % tex_digest(volume.digest())
-    )
 
     refused = volume.refused
     lines.append(r"\subsection*{D. What this edition cannot carry}")
@@ -1460,21 +1508,18 @@ def render_plan_tex(volume: Volume, generator: str) -> tuple[str, dict[str, obje
         )
     else:
         lines.append(
-            r"\noindent %d of the %d readings of this track %s refused here. This is "
-            r"an index and not the record: each one is refused \emph{in view}, in the "
-            r"body of the volume, at the place it would have stood, and none of them "
-            r"is printed only here. A refusal is a result. It names a passage this "
-            r"edition divides or numbers differently, and no text is offered in its "
-            r"place, because a reading printed nowhere cannot be told from a reading "
-            r"the plan never appointed.\par\vspace{0.5em}"
+            r"\noindent %d of the %d readings of this track %s refused here. Each "
+            r"is refused \emph{in view}, in the body of the volume, at the place it "
+            r"would have stood. A refusal names a passage this edition divides or "
+            r"numbers differently, and no substitute text is printed in its place."
+            r"\par\vspace{0.5em}"
             % (len(refused), counts["readings"], "is" if len(refused) == 1 else "are")
         )
         for row in refused:
             lines.append(
-                r"\noindent\textbf{%d. %s} (%s), page \pageref{rd:%d} --- %s"
+                r"\noindent\textbf{%s} (%s), page \pageref{rd:%d} --- %s"
                 r"\par\vspace{0.3em}"
                 % (
-                    row["order"],
                     tex(str(row["title"]), where),
                     tex(str(row["cited"]), where),
                     row["order"],
@@ -1482,14 +1527,16 @@ def render_plan_tex(volume: Volume, generator: str) -> tuple[str, dict[str, obje
                 )
             )
 
-    lines.append(r"\subsection*{E. Colophon}")
+    if plan.omissions:
+        lines.append(r"\subsection*{E. Scope and omissions}")
+        lines.extend(prose(plan.omissions, f"{where} omissions"))
+
+    lines.append(r"\subsection*{F. Colophon}")
     lines.append(
-        r"\noindent Generated by %s from the tracked sources of the Triptych "
-        r"repository. Project-created content, the plan among it, is licensed CC BY "
-        r"4.0 and the reusable infrastructure MIT; see \texttt{LICENSE} and "
-        r"\texttt{THIRD\_PARTY.md}. The scripture text set here is not project-owned "
-        r"expression: its rights are stated in Appendix B.\par"
-        % tex(generator, "generator")
+        r"\noindent Typeset for Triptych. Project-created content, including the "
+        r"reading sequence, titles, and notes, is licensed under Creative Commons "
+        r"Attribution 4.0 (CC BY 4.0). The scripture text retains its own rights "
+        r"as stated in Appendix B.\par"
     )
     lines.append(r"\end{document}")
     counts["substitutions"] = substituted
@@ -1520,19 +1567,14 @@ def paragraph_note(found: dict) -> list[str]:
     tally = paragraph_counts(found)
     if not tally["breaks"]:
         return [
-            r"\noindent\textbf{Paragraphs.} None. This edition's tracked verse files "
-            r"carry no paragraph structure, and this volume was set with the paragraph "
-            r"projection off, so each chapter runs on as a single paragraph exactly as "
-            r"the stored text does.\par\vspace{0.35em}"
+            r"\noindent\textbf{Paragraphs.} None. This edition's verse text carries "
+            r"no paragraph structure, and this volume was set without projected "
+            r"paragraph breaks, so each chapter runs on as a single paragraph.\par\vspace{0.35em}"
         ]
     lines = [
-        r"\noindent\textbf{Paragraphs.} %d paragraph breaks are set in this volume, "
-        r"and not one of them was chosen while typesetting. The tracked verse files of "
-        r"every edition in this library are one verse per row and carry no paragraph "
-        r"structure at all; the markers their sources carried were dropped when the "
-        r"text was derived. Where a break is printed here it comes from one of two "
-        r"places, and both are tracked tables that can be read, counted and "
-        r"regenerated.\par\vspace{0.35em}"
+        r"\noindent\textbf{Paragraphs.} %d paragraph breaks are set in this volume "
+        r"from two distinct sources: marks printed by the edition itself, or "
+        r"paragraph openings shared across reference Bible witnesses.\par\vspace{0.35em}"
         % tally["breaks"]
     ]
     if tally["printed"]:
@@ -1542,9 +1584,7 @@ def paragraph_note(found: dict) -> list[str]:
             r"point. These are the 2,970 pilcrows of the standardized King James "
             r"text, which run from Genesis 1:6 to Acts 20:36 and then stop, the "
             r"printers having abandoned them partway through Acts; the twenty-two "
-            r"books after it carry none. Nothing is added by setting them: the "
-            r"pilcrow is the edition's own character, dropped when the verse files "
-            r"were derived and put back here.\par\vspace{0.35em}"
+            r"books after it carry none.\par\vspace{0.35em}"
             % tally["printed"]
         )
     if tally["projected"]:
@@ -1557,9 +1597,7 @@ def paragraph_note(found: dict) -> list[str]:
             r"witness able to carry that verse opens a paragraph at it, and at least "
             r"two do. The witnesses are %s. Where they disagree nothing is printed "
             r"--- and they disagree often, concurring at %d of the %d places where "
-            r"any of them breaks, which is %.1f\%%. That refusal is deliberate. A "
-            r"break resting on one witness alone would read as this edition's own "
-            r"paragraphing, and it would not be.\par\vspace{0.35em}"
+            r"any of them breaks, which is %.1f\%%.\par\vspace{0.35em}"
             % (
                 tally["projected"],
                 tex(" and ".join(module.witnesses()), "witnesses"),
@@ -1572,21 +1610,9 @@ def paragraph_note(found: dict) -> list[str]:
         lines.append(
             r"\noindent\hspace{1.2em}So the two are told apart on the page and not "
             r"only in these totals. A paragraph opening with \textparagraph{} is this "
-            r"edition's own; a paragraph opening with a plain indent is this "
-            r"project's inference from the witnesses named above. The distinction is "
-            r"the point of recording them apart, because a reader who cannot see it "
-            r"has been handed the second as though it were the first."
-            r"\par\vspace{0.35em}"
+            r"edition's own; a paragraph opening with a plain indent is projected "
+            r"from the witnesses named above.\par\vspace{0.35em}"
         )
-    lines.append(
-        r"\noindent\hspace{1.2em}Set \texttt{-{}-no-paragraphs} to remove every break "
-        r"and set the text exactly as the stored verse files hold it, each chapter "
-        r"running on as one paragraph. A mechanical review of this edition should use "
-        r"it: with the projection on, what is under review is partly this projection. "
-        r"It removes the paragraphing and nothing else: the verses set, their order "
-        r"and their wording are identical either way. The pilcrows go with the "
-        r"breaks, being paragraph marks themselves.\par\vspace{0.35em}"
-    )
     return lines
 
 

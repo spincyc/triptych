@@ -48,13 +48,13 @@ EXAMPLES = {
         Example(
             "tools/reading-plan check",
             (
-                "narrative-spine: 357 readings",
+                "narrative-spine: 365 readings",
             ),
         ),
         Example(
             "tools/reading-plan check --json",
             (
-                "{\"plans\":{\"narrative-spine\":357},\"problems\":[],\"status\":\"ok\",\"v\":1}",
+                "{\"plans\":{\"narrative-spine\":365},\"problems\":[],\"status\":\"ok\",\"v\":1}",
             ),
         ),
     ),
@@ -62,7 +62,7 @@ EXAMPLES = {
         Example(
             "tools/reading-plan structure --out .scratch/example-reading",
             (
-                "narrative-spine: 357 readings",
+                "narrative-spine: 365 readings",
                 "  -> <repo>/.scratch/example-reading/structure/readings/narrative-spine.json",
                 "  refused: 0",
             ),
@@ -71,7 +71,7 @@ EXAMPLES = {
         Example(
             "tools/reading-plan structure --out .scratch/example-reading --verbose",
             (
-                "narrative-spine: 357 readings",
+                "narrative-spine: 365 readings",
                 "  -> <repo>/.scratch/example-reading/structure/readings/narrative-spine.json",
             ),
             "WRITES. --verbose names each refused reading instead of counting them",
@@ -171,6 +171,32 @@ def check_plan(path: Path, document: dict, tokens: dict, bounds: dict) -> list[s
     orders = [reading.get("order") for _, reading in pairs]
     if orders != list(range(1, len(orders) + 1)):
         problems.append(f"{path}: order must run 1..{len(orders)} without gaps or repeats")
+
+    # Guard reader-facing prose against rights-prohibited third-party period
+    # labels and developer-note leaks.
+    forbidden_reader_tokens = (
+        "TRAP:",
+        "Early World",
+        "Desert Wanderings",
+        "Royal Kingdom",
+        "Divided Kingdom",
+        "Messianic Fulfilment",
+        "indexed in this repository",
+    )
+    for period in document.get("periods") or []:
+        if not isinstance(period, dict):
+            continue
+        for field in ("label", "summary"):
+            text = str(period.get(field) or "")
+            for bad in forbidden_reader_tokens:
+                if bad in text:
+                    problems.append(f"{path}: period {period.get('key')!r} {field} contains forbidden text {bad!r}")
+    for _, reading in pairs:
+        for field in ("title", "note"):
+            text = str(reading.get(field) or "")
+            for bad in forbidden_reader_tokens:
+                if bad in text:
+                    problems.append(f"{path}: reading {reading.get('order')} {field} contains forbidden text {bad!r}")
 
     selected_cells = {}
     for _, reading in pairs:

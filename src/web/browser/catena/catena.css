@@ -1341,7 +1341,7 @@
 }
 
 /* ---------------------------------------------------------------------------
- * The static entry and footer links
+ * The static entry
  * ------------------------------------------------------------------------ */
 
 .catena-page .static-entry p {
@@ -1359,18 +1359,6 @@
 }
 
 .catena-page .reading:focus-visible { outline: 3px solid var(--focus); }
-
-.catena-page .footer-entrances {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0 1rem;
-}
-
-.catena-page .footer-entrances a {
-  display: inline-flex;
-  align-items: center;
-  min-height: 2.75rem;
-}
 
 /* ---------------------------------------------------------------------------
  * Narrow viewports (< 60rem): clean mobile reading & 44px touch targets
@@ -1464,18 +1452,12 @@
  * ------------------------------------------------------------------------ */
 
 @media (min-width: 60rem) {
-  body:has(.catena-page) > .site-header {
-    max-width: 94rem;
-    padding: 0.55rem clamp(1rem, 2.2vw, 1.85rem);
-  }
-
-  body:has(.catena-page) .breadcrumb {
+  .catena-page > .breadcrumb {
     margin: 0 0 0.35rem;
     font-size: 0.8rem;
   }
 
   #main-content.catena-page {
-    max-width: 94rem;
     margin-top: 0.45rem;
     padding: 0.75rem clamp(1rem, 2.2vw, 1.85rem) 2.5rem;
   }
@@ -1887,7 +1869,7 @@
   .catena-page .controls-filter > summary,
   .catena-page .controls .field:not(.print-identity),
   .catena-page .footer-interaction,
-  .catena-page .footer-entrances,
+  .catena-page .page-footer-nav,
   .catena-page .fragment-whole,
   .catena-page .fragment-snippets,
   .catena-page .error-recovery { display: none !important; }

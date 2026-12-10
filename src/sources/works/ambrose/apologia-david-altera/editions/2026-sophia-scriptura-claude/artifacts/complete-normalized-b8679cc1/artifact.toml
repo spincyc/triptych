@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.ambrose.apologia-david-altera.2026-sophia-scriptura-claude.complete-normalized-b8679cc1"
+edition_id = "edition.ambrose.apologia-david-altera.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_jurisdiction = "International"
+rights_basis = "Sophia Scriptura credits Claude (Anthropic, 2026-10-22) and dedicates its English translation, notes, and structured data to the public domain under CC0 1.0. https://sophiascriptura.com/fathers/ambrose-apologia-altera/ https://creativecommons.org/publicdomain/zero/1.0/"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/ambrose-apologia-altera/read/"
+provenance = "Complete 75-section English expression (1–75) derived verbatim from the tracked raw English JSON artifact (75 UTF-8 LF-delimited lines, one physical line per numbered section, without added headings or notes)."
+retrieved = "2026-12-08"
+sha256 = "b8679cc1dd88f4e105a0f0630768532330130d8e3b9697b03104b951bfd4403d"
+byte_size = 79229
+path = "src/sources/works/ambrose/apologia-david-altera/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-b8679cc1/source.txt"
+derived_from = "artifact.ambrose.apologia-david-altera.2026-sophia-scriptura-claude.complete-english-json-983836b0"
+transformation = "Extract the English 't' field for all 75 sections in ascending numerical order verified against Sophia Scriptura index HTML and normalize internal whitespace to one UTF-8 LF-terminated physical line per section without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

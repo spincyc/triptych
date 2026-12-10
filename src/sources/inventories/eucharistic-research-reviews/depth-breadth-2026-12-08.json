@@ -1,0 +1,677 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "depth-breadth-2026-12-08",
+  "title": "Depth-and-breadth Catholic liturgical history closing pass and independent cold review, 2026-12-08",
+  "lane": "depth-breadth-2026-12-08",
+  "side": "both",
+  "checked_on": "2026-12-08",
+  "reviewed_on": "2026-12-08",
+  "target_inventory": "src/sources/inventories/catholic-eucharistic-history-v1.toml",
+  "coverage_rows": [
+    "ambrosian",
+    "hispano-mozarabic",
+    "braga",
+    "aquileia",
+    "dominican",
+    "carthusian",
+    "carmelite",
+    "premonstratensian",
+    "cistercian",
+    "monastic-benedictine",
+    "sarum",
+    "york",
+    "hereford",
+    "lyon",
+    "paris",
+    "glagolitic-slavonic",
+    "polish-historic-uses",
+    "roman-typica",
+    "roman-curial",
+    "usus-antiquior",
+    "global-missionary",
+    "byzantine-14-sui-iuris",
+    "alexandrian-coptic",
+    "alexandrian-ethiopian-eritrean",
+    "armenian-catholic",
+    "armenian-lviv",
+    "west-syriac-maronite",
+    "west-syriac-catholic",
+    "west-syriac-malankara",
+    "east-syriac-chaldean",
+    "east-syriac-malabar"
+  ],
+  "uses": [
+    "src/sources/inventories/eucharistic-stages/*.json",
+    "src/sources/inventories/eucharistic-tradition-taxonomy-v1.toml",
+    "src/sources/inventories/eucharistic-stage-coverage-v1.json",
+    "src/sources/inventories/latin-missal-acts-v1.toml",
+    "src/sources/inventories/eastern-liturgies-acts-v1.toml"
+  ],
+  "searches": [
+    "7 parallel primary/institutional/scholarly rite-research lanes (western-non-roman, western-orders, western-local-uses, roman-and-missionary, byzantine-catholic, alexandrian-and-armenian, syriac-east-and-west)",
+    "2 independent cold-review audits with 38 live primary/web spot-checks (18 Western, 20 Eastern)"
+  ],
+  "versions": [],
+  "acquisitions": [],
+  "semantics": "Durable audit receipt for the 2026-12-08 depth-and-breadth research and independent cold-review wave across all Western and Eastern Catholic liturgical traditions. All 21 blocking findings and 52 narrow/correct/remove dispositions from both independent cold reviews are enforced before integration; historical stage transitions never grant Git ancestry or text inheritance, and Eastern jurisdictional/union acts remain distinguished from liturgical book revisions.",
+  "review_files": {
+    "storage": "untracked workspace scratch, pinned here by SHA-256",
+    "cold_review_western_path": ".scratch/depth-breadth-2026-12-08/cold-review-western/review.json",
+    "cold_review_western_sha256": "4c6a63275b0c2c07e901a840285acd8f6eb3de1c44b654097ef0c9b07b6e61a3",
+    "cold_review_western_verdict": "CONDITIONAL_APPROVE_WITH_REQUIRED_FIXES",
+    "cold_review_eastern_path": ".scratch/depth-breadth-2026-12-08/cold-review-eastern/review.json",
+    "cold_review_eastern_sha256": "81b2da916e33a54116ebf1e840f5cc2c744f7aed419ee257803b316885c496dc",
+    "cold_review_eastern_verdict": "conditional-approve-after-blocking-fixes",
+    "lane_western-non-roman_path": ".scratch/depth-breadth-2026-12-08/western-non-roman/proposals.json",
+    "lane_western-non-roman_sha256": "95534643a6f6dc36cbd10acf85f11d3d09f5b14b496b0f834e333e6202480301",
+    "lane_western-orders_path": ".scratch/depth-breadth-2026-12-08/western-orders/proposals.json",
+    "lane_western-orders_sha256": "f213c5ac9a939d46aae9fd199607444a888d458200a2e69f908fee344c68a269",
+    "lane_western-local-uses_path": ".scratch/depth-breadth-2026-12-08/western-local-uses/proposals.json",
+    "lane_western-local-uses_sha256": "1d89321186fd30d633753b90a6291f42c76d9783f1c4628a1d13234bd12ff4a7",
+    "lane_roman-and-missionary_path": ".scratch/depth-breadth-2026-12-08/roman-and-missionary/proposals.json",
+    "lane_roman-and-missionary_sha256": "2b43b4a76a122103b7217181d074e2e03741718168895439e30222d8c64e510c",
+    "lane_byzantine-catholic_path": ".scratch/depth-breadth-2026-12-08/byzantine-catholic/proposals.json",
+    "lane_byzantine-catholic_sha256": "e180d180009eb8dd2132c661a4746498b3e56ca9b960cc5cd6f499b82ff3796e",
+    "lane_alexandrian-and-armenian_path": ".scratch/depth-breadth-2026-12-08/alexandrian-and-armenian/proposals.json",
+    "lane_alexandrian-and-armenian_sha256": "290fc629ecb8698233fcb2a4591df77347a8ac649d955aa85b648f9db4b02b98",
+    "lane_syriac-east-and-west_path": ".scratch/depth-breadth-2026-12-08/syriac-east-and-west/proposals.json",
+    "lane_syriac-east-and-west_sha256": "acfd7fb871d52b7d877f7f30bf50be3c8250da0802aa0f92a898439458e8e892"
+  },
+  "integration_status": "integrated-after-independent-cold-review",
+  "audit_summary": {
+    "schema_version": 1,
+    "record_type": "eucharistic-research-cold-review-receipt",
+    "review_id": "depth-breadth-2026-12-08",
+    "checked_on": "2026-12-08",
+    "scope": "Independent cold review of the 7-lane depth-and-breadth Catholic liturgical history expansion across Western Non-Roman, Western Religious Orders, Western Local Uses, Roman & Missionary, Byzantine Catholic (14 sui iuris Churches), Alexandrian & Armenian, and East & West Syriac traditions.",
+    "independent_review": {
+      "independent": true,
+      "mandate": "narrow, correct, or remove",
+      "reviewers": [
+        "Independent Cold-Review Auditor (Western, Roman & Missionary Lanes)",
+        "Independent Cold-Review Auditor (Eastern Catholic Lanes)"
+      ],
+      "western_verdict": "CONDITIONAL_APPROVE_WITH_REQUIRED_FIXES",
+      "eastern_verdict": "conditional-approve-after-blocking-fixes",
+      "blocking_issues_resolved": 21,
+      "dispositions_applied": 52,
+      "spot_checks_total": 38
+    },
+    "western_audit_summary": {
+      "blocking_issues": [
+        {
+          "id": "BLK-01",
+          "lane": "roman-and-missionary",
+          "severity": "blocking",
+          "category": "act-history-schema-failure",
+          "items": [
+            "romanum-mediolani-1474",
+            "burchard-ordo-1501",
+            "burchard-ordo-1502"
+          ],
+          "failure": "tools/act-history check() FAILS with 'missing citation' on all three printed stations (tools/act-history requires citation on every station regardless of station_kind). All three also manually prepend '[printed] ' in title (causing double '[printed] [printed] ' rendering) and set authority = 'none-claimed' (existing printed stations omit authority).",
+          "required_fix": "Add exact citation strings referencing Lippe HBS 17 & 33 (1474) and Legg HBS 27 (1501, 1502); strip literal '[printed] ' from title; remove authority field."
+        },
+        {
+          "id": "BLK-02",
+          "lane": "roman-and-missionary",
+          "severity": "blocking",
+          "category": "act-history-schema-failure",
+          "items": [
+            "reimpressio-emendata-1971"
+          ],
+          "failure": "tools/act-history check() FAILS with 'act_citation_scope records the bound on a not-found search and this station's instrument is not not-found'. The existing station carries act_citation_scope, and existing_act_amendments changes act_citation to 'cited-externally' without removing act_citation_scope.",
+          "required_fix": "Add explicit removal of act_citation_scope when upgrading reimpressio-emendata-1971 to cited-externally (citing already-inspected Notitiae 9 [1973], no. 79, pp. 41-42 and Notitiae 21 [1985], p. 398 in roman.json)."
+        },
+        {
+          "id": "BLK-03",
+          "lane": "roman-and-missionary",
+          "severity": "blocking",
+          "category": "act-history-schema-and-epistemic-violation",
+          "items": [
+            "quattuor-abhinc-annos-1984"
+          ],
+          "failure": "Double failure: (1) mechanically FAILS tools/act-history check() because act_citation is upgraded to 'cited-externally' without removing act_citation_scope; (2) substantively violates guidance/act-histories.md §7.2 and the station's own existing act_citation_scope, which already knew AAS 76 (1984) pp. 1088-1089 and explicitly ruled that act_citation must stay 'not-found' until the letter's text is actually read ('naming a document and reading it are different acts'). The proposal keeps read_from = 'not-read' and admits verbatim reading remains pending.",
+          "required_fix": "Keep act_citation = 'not-found' and retain act_citation_scope; enrich authority, citation, and act_citation_scope with the verified signatories (Abp. Paul Augustin Mayer & Abp. Virgilio Noe), Notitiae 17 (1981) no. 185 background, and absence of a protocol number. Upgrade only after the letter's Latin text is actually read."
+        },
+        {
+          "id": "BLK-04",
+          "lane": "roman-and-missionary",
+          "severity": "blocking",
+          "category": "broken-source-url-and-overstated-inspection",
+          "items": [
+            "roman-stages-source-notitiae-1969-ordo"
+          ],
+          "failure": "URL 'https://www.cultodivino.va/content/dam/cultodivino/archivio/notitiae/1969/Notitiae-047-1969.pdf' uses a non-existent path ('/archivio/notitiae/1969/' instead of '/rivista-notitiae/1960/notitiae-05-%281969%29/') and points to issue 047 (July-August 1969) rather than the April/May 1969 issue carrying p. 147. Moreover, the source is marked primary-act + inspected despite the PDF never being read (matching act ordo-missae-typica-1969 has read_from = 'not-read').",
+          "required_fix": "Do NOT cite the broken URL as an inspected primary-act. Anchor roman-stages-1969-ordo and roman-stages-1968-to-1969-ordo on already-inspected roman-stages-source-1969 (Missale Romanum, 3 April 1969) and already-inspected roman-stages-source-1971-date (Notitiae 21 [1985], p. 397 item I.1.1.4 cataloging the 1969 Ordo Missae editio typica), and demote roman-stages-source-notitiae-1969-ordo to status = 'lead' with verified cultodivino.va archive URL until the exact issue PDF for Notitiae 5 (1969) p. 147 is opened."
+        },
+        {
+          "id": "BLK-05",
+          "lane": "western-local-uses",
+          "severity": "blocking",
+          "category": "cross-file-referential-integrity-precondition",
+          "items": [
+            "italian-local-round2:monza",
+            "italian-local-round2:padua",
+            "italian-local-round2:ravenna",
+            "northern-central-regional:lubeck",
+            "northern-central-regional:merseburg"
+          ],
+          "failure": "Retiring these 5 zero-stage placeholder traditions from italian-local-round2.json and northern-central-regional.json without coordinated deletions will IMMEDIATELY BREAK (1) scripts/_eucharistic_stages.py line 396 (5 active gaps rows reference them: italian-local-round2:monza-local, padua-local, ravenna-local; northern-central-regional:lubeck-original, merseburg-original) and (2) tools/missal-coverage-reconciliation (10 entries in eucharistic-stage-coverage-v1.json under canonical_traditions and dossier_snapshot).",
+          "required_fix": "Execute each retirement atomically with: (a) deletion/migration of all 5 linked gap rows; (b) removal of all 5 entries from eucharistic-stage-coverage-v1.json (canonical_traditions, dossier_snapshot) and fingerprint refresh."
+        },
+        {
+          "id": "BLK-06",
+          "lane": "western-orders",
+          "severity": "blocking",
+          "category": "cross-file-referential-integrity-precondition",
+          "items": [
+            "western-uses-orders-2026-11:carthusian-1496-speyer"
+          ],
+          "failure": "Retiring duplicate stage western-uses-orders-2026-11:carthusian-1496-speyer and promoting latin-uses:carthusian-1496 without updating eucharistic-stage-coverage-v1.json will IMMEDIATELY BREAK tools/missal-coverage-reconciliation (referenced at western_trajectory_coverage[20] 'carthusian' stage_ids[6], with latin-uses:carthusian-1496 currently in provisional_stage_ids, plus dossier_snapshot counts for both latin-uses and western-uses-orders-2026-11).",
+          "required_fix": "Update eucharistic-stage-coverage-v1.json atomically alongside the Carthusian 1496 deduplication (remove carthusian-1496-speyer from stage_ids, move latin-uses:carthusian-1496 from provisional_stage_ids to stage_ids, refresh dossier_snapshot counts and input hashes)."
+        },
+        {
+          "id": "BLK-07",
+          "lane": "roman-and-missionary",
+          "severity": "blocking",
+          "category": "broken-parent-quotation-on-existing-acts",
+          "items": [
+            "missale-romanum-1969",
+            "celebrationis-eucharisticae-1970"
+          ],
+          "failure": "Proposed amendments replace parents of missale-romanum-1969 (sacrosanctum-concilium-1963 -> preces-eucharisticae-1968) and celebrationis-eucharisticae-1970 (missale-romanum-1969 -> ordo-missae-typica-1969) while retaining parent_kind = 'act-states-it'. Neither act states descent from the proposed replacement parent, and both existing stations carry verbatim parent_quotation blocks that explicitly name Sacrosanctum Concilium (1963) and Missale Romanum (3 April 1969) respectively.",
+          "required_fix": "Keep missale-romanum-1969's parent as ['sacrosanctum-concilium-1963'] (letting the 1964-1968 interim reforms branch off sacrosanctum-concilium-1963) and keep celebrationis-eucharisticae-1970's parent as ['missale-romanum-1969'] (letting ordo-missae-typica-1969 stand as a sibling child of missale-romanum-1969) — OR if insisting on linear chaining, downgrade both to parent_kind = 'line-order' and remove/rewrite the contradictory parent_quotation blocks (not recommended, as it destroys verified act-states-it edges)."
+        },
+        {
+          "id": "BLK-08",
+          "lane": "western-orders",
+          "severity": "blocking",
+          "category": "summary-vs-proposals-protocol-contradiction",
+          "items": [
+            "western-orders/summary.md (lines 19, 59, 68)",
+            "roman-and-missionary/summary.md (line 89)"
+          ],
+          "failure": "western-orders/summary.md prints three fabricated/drifted protocol numbers that contradict both western-orders/proposals.json and tracked repository dossiers: 'Prot. 585/75' (actual OCSO 1975 in ocso-next.json and proposals.json: Prot. CD 83/75), 'Prot. CD 941/76' (actual O.Cist. 1977 in ocso-next.json and proposals.json: Prot. CD 452/77), and 'Prot. CD 948/83' (actual Dominican 1983/1985 in latin-uses.json and proposals.json: CD 671/76, CD 1590/77, Prot. 50/85/310). Separately, roman-and-missionary/summary.md line 89 misspells stage ID 'global-mission-regional-2026-11:india-twelve-points-1969' as 'india-1969-twelve-points' (proposals.json is correct).",
+          "required_fix": "Ignore the drifted protocol numbers in western-orders/summary.md (0 hits in proposals.json) and the stage ID typo in roman-and-missionary/summary.md; integrate strictly from the audited proposals.json values."
+        }
+      ],
+      "narrow_correct_remove_count": 29,
+      "verified_spot_checks": [
+        {
+          "id": "SC-01",
+          "lane": "roman-and-missionary",
+          "claim": "Chiapas indigenous liturgical adaptations recognitio dated 8 November 2024, Prot. N. 402/23 (Tseltal translation + Spanish/Tseltal Ordo Missae adaptations for Tsotsil, Ch'ol, Tojolabal, Zoque)",
+          "method": "live search_web",
+          "verdict": "verified",
+          "details": "Verified verbatim Latin text on cultodivino.va Index Decretorum: '8 novembris, Prot. N. 402/23, MEXICI: textum translationis in linguam v.d. tseltal partium aliquarum Missalis Romani perlibenter confirmamus. Item, aptationes in textum hispanicum partis Missalis Romani cui titulus est Ordo Missae inductas pro communitatibus v.d. tsotsil, chol, tojolabal et zoque, atque earum translationem in linguam v.d. tseltal, perlibenter recognitas declaramus.'",
+          "source_url": "https://www.cultodivino.va/content/cultodivino/it/documenti/index-decretorum/index-decretorum-septembrem-decembrem-2024.html"
+        },
+        {
+          "id": "SC-02",
+          "lane": "roman-and-missionary",
+          "claim": "Leo XIII Apostolic Brief Nullo unquam tempore (28 July 1882, ASS 15:54-56, Card. Mertel) and SRC Decree Romanorum Pontificum sollicitudo (10/26 April 1883, ASS 15:507-510)",
+          "method": "tracked repo inspection + live search_web",
+          "verdict": "verified",
+          "details": "1882-07-28 Nullo unquam tempore verified directly in tracked repo work.acta-papal-archives.ass.015-ass-015-act-002 (composed = '1882-07-28', Card. Mertel subscription, inserted feasts and translation rubric). 1883-04-26 Romanorum Pontificum sollicitudo verified via live search_web confirming SRC decree of 26 April 1883 reconfirming Regensburg chant editions under Leo XIII.",
+          "source_url": "https://www.vatican.va/archive/ass/documents/ASS-15-1882-ocr.pdf"
+        },
+        {
+          "id": "SC-03",
+          "lane": "roman-and-missionary",
+          "claim": "1714-09-15/29 Clement XI, 1860-09-23/1861-03-14 Pius IX, and 1862-07-10 Pius IX decrees in tracked 1889 Desclée OCR, plus 1759-01-03 Clement XIII Trinity Preface (Decreta authentica 2449)",
+          "method": "tracked repo inspection + live search_web",
+          "verdict": "verified",
+          "details": "Read tracked missaleromanumex1889cath_djvu.txt directly: lines 502-612 print 15/29 Sept 1714 decree (Card. De Abdua & Tedeschi); lines 615-645 print 23 Sept 1860 ad III / 14 Mar 1861 imperial prayers decree (Card. Patrizi & Capalti); lines 648-687 print 10 July 1862 Propaganda Fide decree (Card. Patrizi & Bartolini). Live search_web confirmed Clement XIII's 3 January 1759 SRC Decree 2449 appointing the Trinity Preface for ordinary Sundays.",
+          "source_url": "https://archive.org/download/missaleromanumex1889cath/missaleromanumex1889cath.pdf"
+        },
+        {
+          "id": "SC-04",
+          "lane": "roman-and-missionary",
+          "claim": "Quattuor abhinc annos dated 3 October 1984 in AAS 76 (1984), pp. 1088-1089",
+          "method": "live search_web + tracked latin-missal-acts-v1.toml check",
+          "verdict": "verified-with-nuance",
+          "details": "Date (3 October 1984) and AAS 76 (1984) pp. 1088-1089 confirmed via live search_web. However, tracked latin-missal-acts-v1.toml ALREADY recorded AAS 76:1088-1089 and explicitly ruled that act_citation must stay 'not-found' until the letter's text is actually read (see BLK-03 / NCR-03).",
+          "source_url": "https://www.vatican.va/archive/aas/documents/AAS-76-1984-ocr.pdf"
+        },
+        {
+          "id": "SC-05",
+          "lane": "roman-and-missionary",
+          "claim": "1971 Reimpressio emendata recorded retrospectively in Notitiae 9 (1973), no. 79, pp. 41-42 and dated 1971 in Notitiae 21 (1985), p. 398",
+          "method": "tracked roman.json inspection + live search_web",
+          "verdict": "verified-with-nuance",
+          "details": "Confirmed in existing roman.json (roman-stages-source-1971-corrections & roman-stages-source-1971-date) that PDF pp. 46-47 of Notitiae-079-1973.pdf carry 'Emendationes in primam reimpressionem Missalis Romani inductae' (pp. 41-42, distinct from the following Aliae variationes section on p. 43 for Ministeria quaedam) and Notitiae 21 (1985) p. 398 assigns the first reprint to 1971. Valid upgrade once act_citation_scope is removed (BLK-02).",
+          "source_url": "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1970/notitiae-09-%281973%29/Notitiae-079-1973.pdf"
+        },
+        {
+          "id": "SC-06",
+          "lane": "roman-and-missionary",
+          "claim": "6 April 1969 Ordo Missae editio typica in Notitiae 5 (1969), p. 147, and URL 'archivio/notitiae/1969/Notitiae-047-1969.pdf'",
+          "method": "live search_web + tracked Notitiae URL check",
+          "verdict": "discrepancy-caught",
+          "details": "Date (6 April 1969) and citation (Notitiae 5 [1969], p. 147) are historically verified, BUT the proposed URL path '/archivio/notitiae/1969/Notitiae-047-1969.pdf' is wrong (official cultodivino.va path is '/rivista-notitiae/1960/notitiae-05-%281969%29/', and issue 047 is July-August 1969). See BLK-04 / NCR-04.",
+          "source_url": "https://www.cultodivino.va/content/cultodivino/it/rivista-notitiae.html"
+        },
+        {
+          "id": "SC-07",
+          "lane": "roman-and-missionary",
+          "claim": "2020-02-22 CDF decrees Quo magis and Cum sanctissima explicitly invoke Summorum Pontificum (2007) and Universae Ecclesiae (2011, n. 25), and 1585 Third Council of Mexico confirmed by Sixtus V in 1589",
+          "method": "live search_web",
+          "verdict": "verified",
+          "details": "Verified on vatican.va that both Quo magis and Cum sanctissima explicitly cite Summorum Pontificum and Universae Ecclesiae n. 25. Verified Third Provincial Council of Mexico (1585) papal approval under Sixtus V (1589) aligning New Spain with the post-Tridentine Missale Romanum.",
+          "source_url": "https://www.vatican.va/"
+        },
+        {
+          "id": "SC-08",
+          "lane": "western-non-roman",
+          "claim": "Braga editio princeps printed 20 June 1498 in Lisbon by Nicolaus de Saxonia, and 18 November 1971 CDW Prot. n. 1857/71 making the Rite of Braga optional",
+          "method": "live search_web + tracked iberian-2026-10-20.json check",
+          "verdict": "verified",
+          "details": "Verified Lisbon printing by Nicolaus de Saxonia dated 20 June 1498 (GW M24284 / ISTC im00652000). Verified 18 November 1971 CDW Prot. n. 1857/71 preserving the 1924 Missale Bracarense without hybridization and making it optional alongside the Roman Rite; confirmed Notitiae-073-1972.pdf (pp. 145-150) was already acquired/inspected in tracked iberian-2026-10-20.json (brief notice also in no. 72, pp. 114-115).",
+          "source_url": "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1970/notitiae-08-%281972%29/Notitiae-073-1972.pdf"
+        },
+        {
+          "id": "SC-09",
+          "lane": "western-non-roman",
+          "claim": "First Provincial Council of Aquileia (October 1596, Udine, Patriarch Francesco Barbaro, cap. De divinis officiis, printed Udine: Natolini, 1598) suppressing the Aquileian Rite",
+          "method": "live search_web",
+          "verdict": "verified-with-nuance",
+          "details": "Verified council date (October 1596), place (Udine), Patriarch Francesco Barbaro, 1598 Udine Natolini publication, and cap. De divinis officiis mandating the Roman Missal. Because page images of cap. De divinis officiis have not been read yet (summary.md §4), aquileia-1519-to-1596-suppression should be narrowed to scholarly-description / attributed (NCR-14).",
+          "source_url": "https://archive.org/details/1016575"
+        },
+        {
+          "id": "SC-10",
+          "lane": "western-non-roman",
+          "claim": "Pope Julius II bull Admonet nos dated 20 September 1508 ratifying Cisneros's Capilla Mozárabe in Toledo Cathedral",
+          "method": "live search_web",
+          "verdict": "verified",
+          "details": "Confirmed via live search_web (including OpenEdition / Casa de Velázquez scholarship) that Pope Julius II issued the bull Admonet nos on 20 September 1508 legally establishing Cisneros's Mozarabic Chapel foundation in Toledo.",
+          "source_url": "https://journals.openedition.org/mcv/9834"
+        },
+        {
+          "id": "SC-11",
+          "lane": "western-local-uses",
+          "claim": "Lyon 1864-03-17 apostolic brief is Non mediocri (Pius IX to Card. de Bonald), and 1487-04-16 Lyon editio princeps is ISTC im00670000 / GW M24503 (Johannes Neumeister, ed. Pierre Jacquet)",
+          "method": "live search_web",
+          "verdict": "verified",
+          "details": "Confirmed Pius IX's 17 March 1864 brief to Cardinal de Bonald is titled Non mediocri (correcting conflation with 1853 Inter multiplices), and confirmed 1487 Lyon Missale Lugdunense (Neumeister, Jacquet, Charles II de Bourbon, ISTC im00670000 / GW M24503). Note: lugdunense-1487 should be station_kind = 'printed' (NCR-25).",
+          "source_url": "https://data.cerl.org/istc/im00670000"
+        },
+        {
+          "id": "SC-12",
+          "lane": "western-local-uses",
+          "claim": "York Missal 1517 (STC 16222: Rouen, Pierre Olivier for Guillaume Bernard & Jacques Cousin), York 1530 (STC 16223: Rouen, Pierre Olivier/'Holivier', not Paris Regnault), and Sarum 1557 (STC 16219: London, John Kingston & Henry Sutton)",
+          "method": "live search_web",
+          "verdict": "verified",
+          "details": "Verified all three STC assignments and printer/publisher attributions (STC 16222 Olivier for Bernard & Jacques Cousin; STC 16223 1530 Rouen Olivier/'Holivier' workshop, with Regnault printing 1533 STC 16224; STC 16219 1557 London Kingston & Sutton).",
+          "source_url": "https://archive.org/details/missaleadusumin00churgoog"
+        },
+        {
+          "id": "SC-13",
+          "lane": "western-local-uses",
+          "claim": "Glagolitic 1906-12-18 De usu linguae slavonicae republished in AAS 1 (1909), pp. 577-580, and 1927-03-09 SRC Decree Zagrabien. et aliarum in AAS 19 (1927), p. 156 approving Vajs's Latin-character Slavonic Missal",
+          "method": "live search_web + tracked roman-adaptations-2026-10-20.json check",
+          "verdict": "verified-with-nuance",
+          "details": "Confirmed both 1906/1909 single-decree reconciliation (AAS 1:577-580) and 9 March 1927 decree Zagrabien. et aliarum (AAS 19:156, directly inspected in tracked roman-adaptations-2026-10-20.json). Caught two narrowing items: (1) vajs1927-google was a failed PDF download and must be kind = 'institutional-catalogue' (NCR-29); (2) AAS 19:156 does not explicitly cite 1906/1909 by name, so parent_kind should be 'line-order' (NCR-28).",
+          "source_url": "https://www.vatican.va/archive/aas/documents/AAS-19-1927-ocr.pdf"
+        },
+        {
+          "id": "SC-14",
+          "lane": "western-local-uses",
+          "claim": "Paris 1666 (Abp. Hardouin de Péréfixe) vs 1685 (Abp. François de Harlay Neo-Gallican turn) and Lübeck 27 May 1531 Bugenhagen Kirchenordnung",
+          "method": "live search_web",
+          "verdict": "verified",
+          "details": "Confirmed 1666 Missale Parisiense under Péréfixe (Tridentine conformity) vs 1685 Missale Parisiense under Harlay (Neo-Gallican departure), and confirmed Johannes Bugenhagen's Lübeckische Kirchenordnung introduced 27 May 1531.",
+          "source_url": "https://journals.openedition.org/asr/pdf/5711"
+        },
+        {
+          "id": "SC-15",
+          "lane": "western-orders",
+          "claim": "Dominican 7 July 1267 bull Consurgit in nobis (Clement IV), 1551/1553 Fra Angelo Bettini Salamanca revision, 1595/1596 Paolo Castrucci Venice revision, and 2 June 1969 CDW Prot. n. 98/69 (Notitiae 5:359-360)",
+          "method": "live search_web + tracked latin-uses.json check",
+          "verdict": "verified-with-nuance",
+          "details": "All four verified via live search_web (including Treccani for Fra Angelo Bettini at Salamanca 1551 and Bonniwell/Archive.org for Paolo Castrucci 1595/1596) and tracked latin-uses.json (Prot. 98/69, Notitiae 5:359-360). Caught summary.md drift 'Prot. CD 948/83' for 1983/1985 (proposals.json correctly has CD 671/76, 1590/77, Prot. 50/85/310; see BLK-08).",
+          "source_url": "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1960/notitiae-05-%281969%29/Notitiae-048-1969.pdf"
+        },
+        {
+          "id": "SC-16",
+          "lane": "western-orders",
+          "claim": "Cistercian 7 February 1871 Pius IX brief Quae a sanctissimis and 8 June 1971 joint O.Cist./OCSO CDW Prot. n. 525/71 (Notitiae 8:12), plus 1975 OCSO / 1977 O.Cist. proper confirmations",
+          "method": "live search_web + tracked ocso-next.json check",
+          "verdict": "verified-with-nuance",
+          "details": "Verified 7 February 1871 Quae a sanctissimis and 8 June 1971 Prot. n. 525/71. Caught two major protocol drifts in western-orders/summary.md ('Prot. 585/75' and 'Prot. CD 941/76'); verified against tracked ocso-next.json that western-orders/proposals.json is accurate with Prot. CD 83/75 (16 Sept 1975, Notitiae 11:343) and Prot. CD 452/77 (9 May 1977, Notitiae 19:329). See BLK-08.",
+          "source_url": "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1970/notitiae-08-%281972%29/Notitiae-069-1972.pdf"
+        },
+        {
+          "id": "SC-17",
+          "lane": "western-orders",
+          "claim": "Carmelite 4 July 1972 CDW Prot. n. 863/72 (Notitiae 8 [1972], p. 362) and Carthusian 22 December 1133 Innocent II confirmation of Guigo I Consuetudines Cartusiae",
+          "method": "live search_web",
+          "verdict": "verified",
+          "details": "Verified 4 July 1972 CDW Prot. n. 863/72 (Notitiae 8:362, confirming O.Carm. adoption of the 1969 Roman Missal) and 22 December 1133 Innocent II papal confirmation of Guigo I's Consuetudines Cartusiae.",
+          "source_url": "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1970/notitiae-08-%281972%29/Notitiae-078-1972.pdf"
+        },
+        {
+          "id": "SC-18",
+          "lane": "western-orders",
+          "claim": "Benedictine Confederation 1 June 1974 CDW Prot. n. 1268/74 (Notitiae 10 [1974], p. 291) confirming Proprium Missarum OSB (prefaced 8 Dec 1974 by Abbot Primate Rembert Weakland, published Rome 1975)",
+          "method": "live search_web",
+          "verdict": "verified",
+          "details": "Verified 1 June 1974 CDW approval Prot. 1268/74 (Card. Knox & Abp. Bugnini), 8 Dec 1974 Abbot Primate Weakland preface at Sant'Anselmo, and 1975 Rome publication (Archive.org PropMissaOSB).",
+          "source_url": "https://archive.org/details/PropMissaOSB"
+        }
+      ]
+    },
+    "eastern_audit_summary": {
+      "blocking_issues": [
+        {
+          "id": "BLK-01",
+          "severity": "blocking",
+          "category": "eucharistic-stages-schema-crash",
+          "lane": "alexandrian-and-armenian",
+          "target_file": "src/sources/inventories/eucharistic-stages/alexandrian.json",
+          "item_id": "alexandrian-stages-coptic1898-to-1971",
+          "validator": "scripts/_eucharistic_stages.py:385",
+          "problem": "Documented revision transition declares a 'rubrics' change, but existing from_stage 'alexandrian-stages-coptic1898' has components ['ordinary', 'anaphoras'] (missing 'rubrics'). Raises StageError on load().",
+          "required_fix": "Either add a stage_update adding 'rubrics' to alexandrian-stages-coptic1898 (supported by its already-cited Synodus Alexandrina Coptorum 1898 Sectio II pp. 105-108 Eucharistic rubrics), OR narrow the change component in alexandrian-stages-coptic1898-to-1971 from 'rubrics' to 'ordinary' (covering the common portion of the three anaphoras) and update transition components to ['ordinary']."
+        },
+        {
+          "id": "BLK-02",
+          "severity": "blocking",
+          "category": "eucharistic-stages-schema-crash",
+          "lane": "alexandrian-and-armenian",
+          "target_file": "src/sources/inventories/eucharistic-stages/armenian.json",
+          "item_id": "armenian-eucharistic-stages:xosrov-to-lambronatsi",
+          "validator": "scripts/_eucharistic_stages.py:385",
+          "problem": "Documented revision transition declares a 'rubrics' change, but existing from_stage 'armenian-eucharistic-stages:xosrov-tenth' has components ['anaphoras'] (missing 'ordinary' and 'rubrics'). Raises StageError on load().",
+          "required_fix": "Either add a stage_update expanding armenian-eucharistic-stages:xosrov-tenth components to ['ordinary', 'anaphoras', 'rubrics'] (only if verified against its cited source armenian-eucharistic-stages:findikyan), OR narrow armenian-eucharistic-stages:xosrov-to-lambronatsi to kind='witness-succession', components=['anaphoras'], changes=[]."
+        },
+        {
+          "id": "BLK-03",
+          "severity": "blocking",
+          "category": "eucharistic-stages-schema-crash",
+          "lane": "alexandrian-and-armenian",
+          "target_file": "src/sources/inventories/eucharistic-stages/armenian.json",
+          "item_id": "armenian-eucharistic-stages:venice1823-to-vienna1858",
+          "validator": "scripts/_eucharistic_stages.py:374",
+          "problem": "Transition declares evidence_level='text-collated' with changes=[]. Raises StageError ('requires bounded changes') because _eucharistic_stages.py requires non-empty changes for every text-collated transition. Furthermore, the transition's own limitations admit Vienna 1858 cites the Rome 1677 exemplar rather than typesetting from Venice 1823.",
+          "required_fix": "Downgrade evidence_level from 'text-collated' to 'primary-description' (which allows changes=[] for reception/witness-succession attesting textual agreement across two Rome-1677-derived editions) and set historical_parentage='unestablished' (or re-anchor from_stage to armenian-eucharistic-stages:rome1677 with historical_parentage='attributed')."
+        },
+        {
+          "id": "BLK-04",
+          "severity": "blocking",
+          "category": "act-history-schema-crash",
+          "lane": "all-three-eastern-lanes",
+          "target_file": "src/sources/inventories/eastern-liturgies-acts-v1.toml",
+          "item_id": "all-183-stations",
+          "validator": "tools/act-history:2400",
+          "problem": "All 183 stations (98 Byzantine, 34 Alexandrian/Armenian, 51 Syriac) omit the mandatory 'read_from' field ('page-image' | 'ocr-only' | 'not-read'). Fails tools/act-history check() on every station.",
+          "required_fix": "Add explicit 'read_from' to all 183 stations: 'not-read' wherever the underlying decree/book text layer was not read directly in-corpus; 'ocr-only' or 'page-image' strictly where a repository-inspected scan or AAS PDF was directly read."
+        },
+        {
+          "id": "BLK-05",
+          "severity": "blocking",
+          "category": "act-history-schema-crash",
+          "lane": "alexandrian-and-armenian",
+          "target_file": "src/sources/inventories/eastern-liturgies-acts-v1.toml",
+          "item_id": "act_history_proposals (34 stations, 11 printed)",
+          "validator": "tools/act-history:2415,2417,2435,2471",
+          "problem": "Four simultaneous schema failures: (1) all 24 non-root stations encode 'parents' as dicts [{'id': ..., 'parent_kind': ...}] instead of string arrays with top-level 'parent_kind'; (2) all 24 non-root stations omit mandatory 'parent_basis'; (3) all 34 stations omit mandatory 'effect_established'; (4) all 11 'printed' stations reference 'printing = \"eastern:...\"' with zero declared [[witnesses]] rows.",
+          "required_fix": "Normalize 'parents' to string arrays with top-level 'parent_kind' and explicit 'parent_basis'; add 'effect_established = false' to all 34 stations (plus explicit jurisdictional-only 'effect' notes where applicable); declare a compliant [[witnesses]] table with slug IDs and all 8 required witness fields (label, language, printed, attests, attests_basis, read_from, rights, rights_basis) matching all 11 'printing' values."
+        },
+        {
+          "id": "BLK-06",
+          "severity": "blocking",
+          "category": "act-history-schema-crash",
+          "lane": "syriac-east-and-west",
+          "target_file": "src/sources/inventories/eastern-liturgies-acts-v1.toml",
+          "item_id": "11 printed stations (maronite-medici-missale-1594, maronite-propaganda-1716, maronite-qozhaya-1816, maronite-dibs-1888, syriac-catholic-sharfeh-diaconicon-1905, malankara-pampakuda-1934, malankara-takso-1987, chaldean-urmia-1906, chaldean-mosul-1936, malabar-propaganda-1845, malabar-alwaye-1946)",
+          "validator": "tools/act-history:2469-2482",
+          "problem": "All 11 'printed' stations populate the forbidden 'instrument' field (explicitly rejected by tools/act-history:2478: 'a printed station names an instrument; if an act was located the station is promulgated') AND omit mandatory 'printing' plus any declared [[witnesses]] table.",
+          "required_fix": "Delete 'instrument' (and non-act 'authority') from all 11 'printed' stations; add 'printing' referencing 11 newly declared [[witnesses]] rows carrying all 8 required tools/act-history witness fields."
+        },
+        {
+          "id": "BLK-07",
+          "severity": "blocking",
+          "category": "act-history-schema-and-edge-semantics",
+          "lane": "syriac-east-and-west; byzantine-catholic",
+          "target_file": "src/sources/inventories/eastern-liturgies-acts-v1.toml",
+          "item_id": "7 Syriac use-continuity stations + 2 Byzantine use-continuity stations (ruthenian-lviv-1905, melkite-jerusalem-1865)",
+          "validator": "tools/act-history:2421; guidance/act-histories.md §12",
+          "problem": "All 7 Syriac 'use-continuity' stations (maronite-propaganda-1716, maronite-qozhaya-1816, maronite-dibs-1888, syriac-catholic-sharfeh-diaconicon-1905, malankara-pampakuda-1934, malankara-takso-1987, malabar-alwaye-1946) omit mandatory 'use_declared' (hard crash). Moreover, 6 of those 7 Syriac edges AND 2 Byzantine edges (ruthenian-lviv-1905 <- ruthenian-univ-1740-pontifical; melkite-jerusalem-1865 <- melkite-vienna-1862) apply 'use-continuity' from a 'promulgated' parent to a 'printed' child, contradicting guidance/act-histories.md §12 ('two printings declare the same use and this is their order').",
+          "required_fix": "Add explicit 'use_declared' quoting both printings on genuinely printing-to-printing use-continuity edges (maronite-dibs-1888 <- maronite-qozhaya-1816); change parent_kind from 'use-continuity' to 'attributed' (or 'book-states-it' only where the printed front matter explicitly names the earlier act) on the 8 promulgated-to-printed edges."
+        },
+        {
+          "id": "BLK-08",
+          "severity": "blocking",
+          "category": "act-history-schema-crash",
+          "lane": "syriac-east-and-west",
+          "target_file": "src/sources/inventories/eastern-liturgies-acts-v1.toml",
+          "item_id": "chaldean-baghdad-1971",
+          "validator": "tools/act-history:2439,2448",
+          "problem": "Promulgated station declares act_citation='not-found' without mandatory 'act_citation_note' and 'act_citation_scope'. Hard failure in tools/act-history check().",
+          "required_fix": "Add 'act_citation_note' documenting that Patriarch Paul II Cheikho's 1971 synodal promulgation decree is attested retrospectively by Sako (2025) and the Addai Congress Bibliography without an acquired instrument, AND 'act_citation_scope' naming the exact search scope (Vatican/AAS, ULB Bonn, Internet Archive, and repository Eastern inventory checked 2026-12-08)."
+        },
+        {
+          "id": "BLK-09",
+          "severity": "blocking",
+          "category": "act-history-witness-schema-crash",
+          "lane": "byzantine-catholic",
+          "target_file": "src/sources/inventories/eastern-liturgies-acts-v1.toml",
+          "item_id": "act_slice_additions.witnesses (all 41 witnesses)",
+          "validator": "tools/act-history:2520-2527",
+          "problem": "All 41 witness rows supply only {id, title, printed, url, catalogue_id} and omit all 7 mandatory tools/act-history witness fields ('label', 'language', 'attests', 'attests_basis', 'read_from', 'rights', 'rights_basis'). Additionally, 9 'catalogue_id' values mix external library shelfmarks (e.g. 'EDIT16 CNCE 12035', 'BSB/MDZ bsb10496331') or stage IDs into a catalogue ID field.",
+          "required_fix": "Rename 'title' -> 'label' and populate 'language', 'attests' (valid station ID), 'attests_basis', 'read_from', 'rights', and 'rights_basis' on all 41 witnesses; move non-'eastern:' external identifiers into a separate 'external_catalogue_ref' or 'digitisation' field."
+        },
+        {
+          "id": "BLK-10",
+          "severity": "blocking",
+          "category": "act-history-duplicate-printing",
+          "lane": "byzantine-catholic",
+          "target_file": "src/sources/inventories/eastern-liturgies-acts-v1.toml",
+          "item_id": "belarusian-vilnius-1617 vs ruthenian-vilnius-1617",
+          "validator": "guidance/act-histories.md §11 (distinct_edition_basis)",
+          "problem": "Two separate 'printed' stations on two lines (ruthenian-vilnius-1617 on byzantine-ruthenian-ukrainian; belarusian-vilnius-1617 on byzantine-belarusian) stand on the EXACT SAME physical printing witness ('1617-vilnius-mamonych', dated 1617-01-01). Violates guidance/act-histories.md §11 requiring each printed station to represent a distinct edition rather than duplicating one printing.",
+          "required_fix": "Remove duplicate station 'belarusian-vilnius-1617' from byzantine-belarusian; retain 'ruthenian-vilnius-1617' as the single 1617 Vilnius Mamonych station and fork byzantine-belarusian at 'belarusian-suprasl-1732' from 'ruthenian-vilnius-suprasl-1695' (or 'ruthenian-vilnius-1617') with parent_kind='use-continuity' and explicit use_declared."
+        },
+        {
+          "id": "BLK-11",
+          "severity": "blocking",
+          "category": "act-history-effect-established-overclaim",
+          "lane": "syriac-east-and-west",
+          "target_file": "src/sources/inventories/eastern-liturgies-acts-v1.toml",
+          "item_id": "46 stations with effect_established=true (specifically all 11 printed stations and malankara-reunion-1930)",
+          "validator": "latin-missal-acts-v1.toml convention & guidance/act-histories.md §17; eastern-eucharistic-books-timeline-v1.toml coverage_definition",
+          "problem": "Syriac sets effect_established=true on 46/51 stations—including ALL 11 'printed' stations and the union/reception act 'malankara-reunion-1930'—even though eastern-liturgies-acts-v1.toml encodes zero [[units]] and zero [[departures]]. Directly contradicts latin-missal-acts-v1.toml (where 25/25 printed stations and all un-encoded promulgated stations carry effect_established=false) and byzantine-catholic (98/98 effect_established=false), and falsely implies malankara-reunion-1930 established textual altar-book departures.",
+          "required_fix": "Set effect_established=false on all 11 printed stations, on malankara-reunion-1930, and across all 51 Syriac stations in the empty-tree eastern-liturgies slice until concrete [[units]] and [[departures]] are encoded (retaining the prose 'effect' summaries clearly labeled as source-reported liturgical/historical scope without encoded tree departures)."
+        },
+        {
+          "id": "BLK-12",
+          "severity": "blocking",
+          "category": "undated-stage-overclaim",
+          "lane": "alexandrian-and-armenian",
+          "target_file": "src/sources/inventories/eucharistic-stages/alexandrian.json",
+          "item_id": "alexandrian-stages-geezum039 (stage_update)",
+          "validator": "eastern-eucharistic-books-timeline-v1.toml (alex-geez-aksumite-um039) & Bausi et al. 2020",
+          "problem": "Proposes setting start_year=1100, end_year=1299 ('12th–13th century') for Aksumite Collection Codex Sigma (UM-039). Directly violates both live-verified Bausi et al. (2020) ('13th century or earlier; lower bound unresolved') and the repository's own standing rule on eastern:alex-geez-aksumite-um039: date_note='manuscript-upper-bound-only; no-plottable-closed-interval' and 'Do not invent a 12th-century point date.'",
+          "required_fix": "REMOVE the 1100-1299 integer bounds; preserve start_year=null, end_year=null and retain date_label='Extant codex: thirteenth century or earlier (lower bound unresolved); Aksumite translation layer: fifth–seventh century'."
+        },
+        {
+          "id": "BLK-13",
+          "severity": "blocking",
+          "category": "undated-stage-overclaim",
+          "lane": "alexandrian-and-armenian",
+          "target_file": "src/sources/inventories/eucharistic-stages/armenian.json",
+          "item_id": "armenian-eucharistic-stages:lviv-corrected (stage_update)",
+          "validator": "src/sources/inventories/eucharistic-stages/armenian.json (armenian-eucharistic-stages:lvivcatalogue)",
+          "problem": "Proposes setting start_year=1677, end_year=1791 for San Lazzaro MS 669's correction layer. Directly overrides the existing dossier's own inspected source limitation on armenian-eucharistic-stages:lvivcatalogue: 'Acquisition by San Lazzaro before 1791 is not a proven terminus for every annotation.' Furthermore, 1677 is only the exemplar target of the Mass corrections, not a proven terminus post quem for the separate Annunciation calendar erasure (April 7 -> March 25).",
+          "required_fix": "REMOVE the closed integer bounds 1677-1791; keep start_year=null, end_year=null, optionally keeping an improved limitations note explaining Rome 1677 as the Mass-correction target and pre-1791 San Lazzaro acquisition as an unproven upper reference point."
+        }
+      ],
+      "narrow_correct_remove_count": 23,
+      "verified_spot_checks": [
+        {
+          "id": "SC-01",
+          "lane": "byzantine-catholic",
+          "claim": "Pope Benedict XVI, Spiritali emolumento (30 Jan 2008, AAS 100 [2008], pp. 58-59), elevating Prešov to Slovak Metropolitan Church sui iuris",
+          "result": "confirmed",
+          "checked_on": "2026-12-08",
+          "notes": "Verified exact Latin text, incipit Spiritali emolumento (correcting 'Spiritali progressioni'), date 30 January 2008, and AAS Vol. C (2008), n. 2, pp. 58-59."
+        },
+        {
+          "id": "SC-02",
+          "lane": "byzantine-catholic",
+          "claim": "Pope Pius XII, Inter regiones (11 Nov 1939, AAS 32 [1940], pp. 139-140), erecting Apostolic Administration of Southern Albania",
+          "result": "confirmed",
+          "checked_on": "2026-12-08",
+          "notes": "Verified date 11 November 1939 and publication in AAS Vol. 32 (1940), starting p. 139."
+        },
+        {
+          "id": "SC-03",
+          "lane": "byzantine-catholic",
+          "claim": "Pontifical Commission for Russia, Decree Fidelium Russorum (20 May 1928, AAS 20 [1928], pp. 366-367), erecting Harbin Ordinariate",
+          "result": "confirmed",
+          "checked_on": "2026-12-08",
+          "notes": "Verified incipit, date 20 May 1928, authority, and AAS Vol. 20 (1928), pp. 366-367."
+        },
+        {
+          "id": "SC-04",
+          "lane": "byzantine-catholic",
+          "claim": "Pittsburgh/Passaic English Divine Liturgy approval Prot. N. 380/62 (10 December 1964, published 1964/1965 'red book')",
+          "result": "confirmed",
+          "checked_on": "2026-12-08",
+          "notes": "Verified Prot. N. 380/62 dated 10 December 1964 from the Sacred Oriental Congregation and Byzantine Seminary Press 1964/1965 publication derived from 1942 Ruthenian Liturgikon."
+        },
+        {
+          "id": "SC-05",
+          "lane": "byzantine-catholic",
+          "claim": "Demetrios Doucas editio princeps of the Greek Divine Liturgies (Rome, October 1526; EDIT16 CNCE 12035; USTC 819881)",
+          "result": "confirmed",
+          "checked_on": "2026-12-08",
+          "notes": "Verified Demetrios Doucas as independent editor-printer in Rome under Clement VII in October 1526, matching EDIT16 CNCE 12035 and USTC 819881."
+        },
+        {
+          "id": "SC-06",
+          "lane": "byzantine-catholic",
+          "claim": "Pope Pius XI, Pervetustum Cryptaeferratae Coenobium (26 Sept 1937, AAS 30 [1938], pp. 183-186), Grottaferrata Exarchic Abbey",
+          "result": "confirmed",
+          "checked_on": "2026-12-08",
+          "notes": "Verified exact Latin incipit, date 26 September 1937, and AAS 30 (1938), p. 183."
+        },
+        {
+          "id": "SC-07",
+          "lane": "byzantine-catholic",
+          "claim": "Pope Pius X, Christifideles Graeci (8 June 1912, AAS 4 [1912], pp. 429-435), erecting Hajdudorog and prescribing Ancient Greek",
+          "result": "confirmed",
+          "checked_on": "2026-12-08",
+          "notes": "Verified date 8 June 1912, AAS Vol. IV (1912) pp. 429-435, and Ancient Greek liturgical-language provision."
+        },
+        {
+          "id": "SC-08",
+          "lane": "byzantine-catholic",
+          "claim": "Pope Benedict XIII, Apostolatus officium (19 July 1724), confirming the 1720 Synod of Zamosc",
+          "result": "confirmed",
+          "checked_on": "2026-12-08",
+          "notes": "Verified brief title, pope, and date 19 July 1724."
+        },
+        {
+          "id": "SC-09",
+          "lane": "byzantine-catholic",
+          "claim": "Catholici fideles (13 Feb 1919, AAS 11:222-226, Lungro) & Apostolica Sedes (26 Oct 1937, AAS 30 [1938]:213-216, Piana)",
+          "result": "confirmed",
+          "checked_on": "2026-12-08",
+          "notes": "Verified both titles, popes (Benedict XV; Pius XI), exact dates, and exact AAS volumes/pages."
+        },
+        {
+          "id": "SC-10",
+          "lane": "byzantine-catholic",
+          "claim": "Slovak Prot. N. 45/78 (14 Sept 1997, Chrysostom) & Macedoniae (11 Jan 2001, AAS 93:339) & Dudas Hungarian Liturgy (19 Nov 1965)",
+          "result": "confirmed",
+          "checked_on": "2026-12-08",
+          "notes": "Verified Prot. N. 45/78 dated 14 Sept 1997 (Silvestrini/Marusyn), Macedoniae AAS 93 (2001) p. 339 separating from Krizevci, and Bishop Miklos Dudas's 19 Nov 1965 Hungarian Chrysostom Liturgy during Vatican II (narrowing 1965 stage transition from 'revision' to 'reception')."
+        },
+        {
+          "id": "SC-11",
+          "lane": "alexandrian-and-armenian",
+          "claim": "Pope Leo XIII, Christi Domini (26 Nov 1895), re-establishing the Coptic Catholic Patriarchate of Alexandria",
+          "result": "confirmed",
+          "checked_on": "2026-12-08",
+          "notes": "Verified on vatican.va (26 Novembris 1895)."
+        },
+        {
+          "id": "SC-12",
+          "lane": "alexandrian-and-armenian",
+          "claim": "Coptic Patriarch Gabriel II ibn Turaik (1131-1145), Canon 26 standardizing the three Coptic anaphoras (Basil, Gregory, Cyril)",
+          "result": "confirmed",
+          "checked_on": "2026-12-08",
+          "notes": "Verified patriarchate dates 1131-1145 and Canon 26 restricting unauthorized Upper Egyptian anaphoras to Basil, Gregory, and Cyril."
+        },
+        {
+          "id": "SC-13",
+          "lane": "alexandrian-and-armenian",
+          "claim": "Pope Francis, Multum fructum (19 Jan 2015, AAS 107 [2015]:246) & John XXIII, Quod venerabiles (20 Feb 1961, AAS 53 [1961]:648)",
+          "result": "confirmed",
+          "checked_on": "2026-12-08",
+          "notes": "Verified both apostolic constitutions, dates, and exact AAS volumes/pages."
+        },
+        {
+          "id": "SC-14",
+          "lane": "alexandrian-and-armenian",
+          "claim": "Pope St. Pius X, Vobis plane (30 Aug 1911, AAS 3 [1911]:645-648), convoking Armenian Catholic National Synod in Rome",
+          "result": "confirmed",
+          "checked_on": "2026-12-08",
+          "notes": "Verified date 30 August 1911, AAS Vol. 3 p. 645, and explicit liturgical mandate ('de cultus divini decore, de S. Liturgia')."
+        },
+        {
+          "id": "SC-15",
+          "lane": "alexandrian-and-armenian",
+          "claim": "Vienna 1858 Mekhitarist Khorhrdatetr (arar.sci.am ID 292692 / 268727) vs Aksumite Collection UM-039 dating (1100-1299)",
+          "result": "requires-narrowing",
+          "checked_on": "2026-12-08",
+          "notes": "Vienna 1858 Mekhitarist Khorhrdatetr CONFIRMED directly in arar.sci.am (ID 292692 / oai:arar.sci.am:268727). HOWEVER, Bausi's dating of Aksumite Collection UM-039 is strictly '13th century or earlier' (lower bound unresolved), refuting the proposed 1100-1299 bound (BLK-12)."
+        },
+        {
+          "id": "SC-16",
+          "lane": "syriac-east-and-west",
+          "claim": "Synod of Sharfeh (1888; Leo XIII confirmation 10 Sept 1889) & Ignatius Michael III Jarweh (confirmed 14 Sept 1783, pallium 15 Dec 1783)",
+          "result": "confirmed",
+          "checked_on": "2026-12-08",
+          "notes": "Verified 1888 Sharfeh synod, Leo XIII's 10 September 1889 confirmation, and Pius VI's 14 September / 15 December 1783 acts for Jarweh."
+        },
+        {
+          "id": "SC-17",
+          "lane": "syriac-east-and-west",
+          "claim": "Synod of Mount Lebanon (1736) & Benedict XIV, Singularis Romanorum (1 Sept 1741) & Julius III Divina disponente clementia (1553 Sulaqa)",
+          "result": "confirmed",
+          "checked_on": "2026-12-08",
+          "notes": "Verified 1736 Mount Lebanon Synod, Benedict XIV's Singularis Romanorum (1 Sept 1741, in forma specifica), and Sulaqa's 1553 sequence (20 Feb profession, 9 Apr consecration, 28 Apr pallium/consistory)."
+        },
+        {
+          "id": "SC-18",
+          "lane": "syriac-east-and-west",
+          "claim": "PCPCU Guidelines for Admission to the Eucharist between Chaldean and Assyrian Churches (20 July 2001; Addai & Mari validity approved 17 Jan 2001)",
+          "result": "confirmed",
+          "checked_on": "2026-12-08",
+          "notes": "Verified both 17 January 2001 papal/CDF validity determination and 20 July 2001 PCPCU publication date."
+        },
+        {
+          "id": "SC-19",
+          "lane": "syriac-east-and-west",
+          "claim": "Syro-Malabar Pius XII approval (26 June 1957), Solemn Raza Decree Prot. N. 955/65 (19 Dec 1985, AAS 78:588-589), and 2021 uniform-mode Prot. N. 248/2004 (9 June 2021) / Prot. No. 0775/2021 (8 Sept 2021)",
+          "result": "confirmed",
+          "checked_on": "2026-12-08",
+          "notes": "Verified all four dates, protocol numbers (955/65, 248/2004, 0775/2021), AAS 78 p. 588, and 28 Nov 2021 effective date across both web sources and repo-inspected front matter."
+        },
+        {
+          "id": "SC-20",
+          "lane": "syriac-east-and-west",
+          "claim": "Syro-Malabar 2018 promulgation of Mar Theodore (Prot. No. 2108/2018, 15 Dec 2018) and Mar Nestorius (4 Aug 2018) as 'definitive' Malayalam restorations",
+          "result": "requires-narrowing",
+          "checked_on": "2026-12-08",
+          "notes": "Malayalam decree dates (4 Aug 2018 Nestorius; 15 Dec 2018 Prot. No. 2108/2018 Theodore) match repo-inspected Malayalam PDFs (distinct from 12 Dec 2018 Prot. No. 2082/2018 for English). HOWEVER, the 19 June 2018 recognitio approved Mar Theodore DEFINITIVELY and Mar Nestorius AD EXPERIMENTUM; calling both 'definitive' in 2018 overstates Nestorius's canonical status (NCR-20)."
+        }
+      ]
+    }
+  }
+}

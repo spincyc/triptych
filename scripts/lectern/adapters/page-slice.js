@@ -105,34 +105,8 @@ function history(realm) {
   });
 }
 
-/* law.js: the glossaries and the extent sentence, over code-model.js, which
- * loads on its own as the law page loads it. */
-function law(realm) {
-  realm.script('shared/browser-core.js');
-  realm.script('law/code-model.js');
-  return slicePage(realm, 'law/law.js', [
-    ['  function kindOf(station) {', FN],
-    ['  function many(count, word) {', FN],
-    ['  const CITATION_WORDS = {', TABLE],
-    ['  const STATE_WORDS = {', TABLE],
-    ['  function whatHappened(stop) {', FN],
-    ['  function inLine(entry, line) {', FN],
-    ['  function extentWords(station) {', FN],
-    ['  const EDGE_WORDS = {', TABLE],
-  ], {
-    params: ['C'],
-    args: [globalThis.TriptychCode],
-    prelude: 'let kindsStated = false;',
-    returns: [
-      'C', 'kindOf', 'many', 'CITATION_WORDS', 'STATE_WORDS', 'whatHappened', 'inLine', 'extentWords',
-      'EDGE_WORDS', 'setKindsStated: function (value) { kindsStated = value; }',
-    ],
-  });
-}
-
 module.exports = function () { return {}; };
 module.exports.history = history;
-module.exports.law = law;
 module.exports.slicePage = slicePage;
 module.exports.FN = FN;
 module.exports.LINE = LINE;

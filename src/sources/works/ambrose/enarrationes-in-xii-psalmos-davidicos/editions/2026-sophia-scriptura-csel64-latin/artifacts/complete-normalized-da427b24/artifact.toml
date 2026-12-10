@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.ambrose.enarrationes-in-xii-psalmos-davidicos.2026-sophia-scriptura-csel64-latin.complete-normalized-da427b24"
+edition_id = "edition.ambrose.enarrationes-in-xii-psalmos-davidicos.2026-sophia-scriptura-csel64-latin"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_jurisdiction = "International"
+rights_basis = "Michael Petschenig, ed., Sancti Ambrosii opera, pars VII, CSEL 64 (Vienna: F. Tempsky, 1919) printed edition (1919) is in the public domain in the United States; the digitized Latin text from OpenGreekAndLatin/csel-dev (University of Leipzig), presented on Sophia Scriptura, is licensed under CC BY-SA 4.0. https://sophiascriptura.com/fathers/ambrose-psalmos-xii/ https://creativecommons.org/licenses/by-sa/4.0/"
+license = "CC-BY-SA-4.0"
+source_url = "https://sophiascriptura.com/fathers/ambrose-psalmos-xii/read/"
+provenance = "Complete 1476-section Latin expression (1.1.1–61.35.1) derived verbatim from the tracked raw Latin JSON artifact (1476 UTF-8 LF-delimited lines, one physical line per numbered section, without added headings or notes)."
+retrieved = "2026-12-08"
+sha256 = "da427b24ac0e8c96768a041fc4c4fd9b1ae40f2d068e35be36eac80520f50276"
+byte_size = 642857
+path = "src/sources/works/ambrose/enarrationes-in-xii-psalmos-davidicos/editions/2026-sophia-scriptura-csel64-latin/artifacts/complete-normalized-da427b24/source.txt"
+derived_from = "artifact.ambrose.enarrationes-in-xii-psalmos-davidicos.2026-sophia-scriptura-csel64-latin.complete-latin-json-b20cca79"
+transformation = "Extract the Latin 'o' field for all 1476 sections in ascending numerical order verified against Sophia Scriptura index HTML and normalize internal whitespace to one UTF-8 LF-terminated physical line per section without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

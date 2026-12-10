@@ -523,6 +523,9 @@ class History(Surface):
                                                                 station=station, record=record, q=q, group=group).items()
                             if value}
             return
+        if slice == "code-of-canon-law":
+            self.app.action_surface("law", act=station)
+            return
         if slice or station:
             self.slice = slice or self.slice
             self.view = "map"
@@ -915,7 +918,7 @@ class History(Surface):
     def action_slice(self) -> None:
         if not self._in("map"):
             return
-        ids = [row["id"] for row in self.opening["slices"]]
+        ids = [row["id"] for row in self.opening["slices"] if row["id"] != "code-of-canon-law"]
         if ids:
             following = ids[(ids.index(self.slice) + 1) % len(ids)] if self.slice in ids else ids[0]
             self.load_map(following, None)

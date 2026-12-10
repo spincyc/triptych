@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.origen.homiliae-in-isaiam.2026-sophia-scriptura-pl24-latin.complete-normalized-af6a5884"
+edition_id = "edition.origen.homiliae-in-isaiam.2026-sophia-scriptura-pl24-latin"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "J.-P. Migne, Patrologiae cursus completus, series Latina, vol. 24 (Paris: Garnier, 1865), cols. 938–973, printed edition is in the public domain; the digital Latin text presented on Sophia Scriptura is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). https://sophiascriptura.com/fathers/origen-homiliae-isaiam/"
+rights_jurisdiction = "International"
+license = "CC-BY-SA-4.0"
+source_url = "https://sophiascriptura.com/fathers/origen-homiliae-isaiam/read/"
+provenance = "Complete 9-unit Latin expression (PL 24 cols. 938–973) in exact natural numerical order, extracted verbatim from the tracked raw Latin JSON artifact."
+retrieved = "2026-12-07"
+sha256 = "af6a588449931a8407605888f448966e65862c54d5a784595616f03e3e118b9d"
+byte_size = 91469
+path = "src/sources/works/origen/homiliae-in-isaiam/editions/2026-sophia-scriptura-pl24-latin/artifacts/complete-normalized-af6a5884/source.txt"
+derived_from = "artifact.origen.homiliae-in-isaiam.2026-sophia-scriptura-pl24-latin.complete-latin-json-f62024b4"
+transformation = "Extract the Latin 'o' field for all 9 units in exact natural numerical order from the tracked raw Latin JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

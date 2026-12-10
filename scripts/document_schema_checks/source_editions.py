@@ -75,7 +75,21 @@ def _need(condition, message):
 
 def _read(path):
     if path.suffix == ".toml":
-        return tomllib.loads(path.read_text(encoding="utf-8"))
+        data = tomllib.loads(path.read_text(encoding="utf-8"))
+        if isinstance(data, dict) and "acts_schema" in data and isinstance(data.get("includes"), list):
+            merged = dict(data)
+            for rel in data["includes"]:
+                shard = (path.parent / rel).resolve()
+                _need(shard.is_file() and shard.is_relative_to(path.parent.resolve()),
+                      f"invalid acts include path: {rel}")
+                part = tomllib.loads(shard.read_text(encoding="utf-8"))
+                for key, value in part.items():
+                    if isinstance(value, list):
+                        merged.setdefault(key, []).extend(value)
+                    elif key not in merged:
+                        merged[key] = value
+            return merged
+        return data
     if path.suffix == ".json":
         return json.loads(path.read_text(encoding="utf-8"))
     import yaml

@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.ambrose.de-helia-et-ieiunio.2026-sophia-scriptura-claude.complete-normalized-31c263da"
+edition_id = "edition.ambrose.de-helia-et-ieiunio.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_jurisdiction = "International"
+rights_basis = "Sophia Scriptura credits Claude (Anthropic, 2026-10-22) and dedicates its English translation, notes, and structured data to the public domain under CC0 1.0. https://sophiascriptura.com/fathers/ambrose-helia/ https://creativecommons.org/publicdomain/zero/1.0/"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/ambrose-helia/read/"
+provenance = "Complete 85-section English expression (1–85) derived verbatim from the tracked raw English JSON artifact (85 UTF-8 LF-delimited lines, one physical line per numbered section, without added headings or notes)."
+retrieved = "2026-12-08"
+sha256 = "31c263da6bbb4ec054e62752bebf75fefc705ed8dec2e7d241b62de8e1bd8380"
+byte_size = 71564
+path = "src/sources/works/ambrose/de-helia-et-ieiunio/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-31c263da/source.txt"
+derived_from = "artifact.ambrose.de-helia-et-ieiunio.2026-sophia-scriptura-claude.complete-english-json-b0c2bf89"
+transformation = "Extract the English 't' field for all 85 sections in ascending numerical order verified against Sophia Scriptura index HTML and normalize internal whitespace to one UTF-8 LF-terminated physical line per section without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

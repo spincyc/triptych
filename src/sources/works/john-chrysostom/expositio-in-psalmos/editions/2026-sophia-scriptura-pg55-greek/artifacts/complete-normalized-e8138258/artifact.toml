@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.john-chrysostom.expositio-in-psalmos.2026-sophia-scriptura-pg55-greek.complete-normalized-e8138258"
+edition_id = "edition.john-chrysostom.expositio-in-psalmos.2026-sophia-scriptura-pg55-greek"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Underlying J.-P. Migne, Patrologia Graeca 55 (Paris, 1862), cols. 35–498, is in the public domain in the United States; Sophia Scriptura dedicates its data, notes, and Greek transcription presentation under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/chrysostom-expositiones-psalmos/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/chrysostom-expositiones-psalmos/read/"
+provenance = "Complete 229-unit published Greek expression of John Chrysostom, Expositiones in Psalmos (PG 55, cols. 35–498), extracted from the downloaded Sophia Scriptura text.json and verified in key inventory and natural numerical order against index.html. One physical UTF-8 line per unit (229 lines) without added headings or notes."
+retrieved = "2026-12-08"
+sha256 = "e8138258bdf826769bc53bbf59c0a03b7959c43f192f5c11170de3b23ae25b7a"
+byte_size = 2424659
+path = "src/sources/works/john-chrysostom/expositio-in-psalmos/editions/2026-sophia-scriptura-pg55-greek/artifacts/complete-normalized-e8138258/source.txt"
+derived_from = "artifact.john-chrysostom.expositio-in-psalmos.2026-sophia-scriptura-pg55-greek.complete-greek-json-c12ed51f"
+transformation = "Extract the Greek 'o' field for all 229 units in natural numerical reading order from the tracked raw Greek JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated physical line per unit without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

@@ -38,20 +38,6 @@
       "family": "latin",
       "scope": "Printed missals for the diocese of Halberstadt issued under Archbishop Ernst of Magdeburg as administrator: the c. 1498 edition with his mandate and the 1511 edition.",
       "coverage_note": "Mandate, title, colophon and January calendars are inspected in BSB copies; Mass bodies, other months and local reception remain uncollated."
-    },
-    {
-      "id": "northern-central-regional:lubeck",
-      "label": "Lübeck diocesan missal",
-      "family": "latin",
-      "scope": "The Missale Lubicense catalogued for about 1505.",
-      "coverage_note": "No original copy was located online; catalogue witness only."
-    },
-    {
-      "id": "northern-central-regional:merseburg",
-      "label": "Merseburg diocesan missal",
-      "family": "latin",
-      "scope": "The Missale Merseburgense catalogued for 1502.",
-      "coverage_note": "No original copy was located online; catalogue witness only."
     }
   ],
   "sources": [
@@ -154,6 +140,46 @@
       "checked_on": "2026-10-22",
       "status": "inspected",
       "limitations": "A contemporary practitioner's remark in a pastoral column ('Zkušenosti ze správy duchovní'), not a bibliographic description and not an inspection of the 1845 book by this project; the claim concerns one rubric. Publisher, imprint and approval of the 1845 edition are not stated."
+    },
+    {
+      "id": "northern-central-regional:nidaros-icelandic-uib",
+      "title": "University of Bergen Fragment Catalogue — c. 1250 Icelandic Breviary-Missal Fragment (Nidaros Use)",
+      "url": "https://fragment.uib.no/index2.asp?id=26675&k=4643",
+      "kind": "institutional-catalogue",
+      "inspection": "Verified from tracked western-eucharistic-books-timeline-v1.toml (western:cold-nidaros-icelandic1250 / nidaros-icelandic) documenting medieval Nidaros provincial eucharistic attestation prior to the 1519 Copenhagen printed Missale Nidrosiense.",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Fragmentary witness; full comparison against 1519 Missale Nidrosiense remains open."
+    },
+    {
+      "id": "northern-central-regional:turku-cantus-group",
+      "title": "Cantus Database 1000045 — Turku Reconstructed Missal Group I (F.m.I.243 + I.251, pre-1488)",
+      "url": "https://cantusdatabase.org/source/1000045/",
+      "kind": "institutional-catalogue",
+      "inspection": "Verified from tracked western-eucharistic-books-timeline-v1.toml (western:cold-turku-group-i / turku-group) attesting pre-1488 Dominican-derived manuscript liturgical practice in the Diocese of Turku (Åbo) prior to the 1488 Lübeck Missale Aboense.",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Fragmentary manuscript attestation; calendar and chant overlap with 1488 Missale Aboense relies on Cantus metadata."
+    },
+    {
+      "id": "northern-central-regional:nordic-reformation-lindberg1923",
+      "title": "Gustaf Lindberg, Die schwedischen Missalien des Mittelalters (Uppsala, 1923) — Nordic Reformation Cessation Context",
+      "url": "https://archive.org/details/dieschwedischenm00lind",
+      "kind": "scholarship",
+      "inspection": "Verified from tracked western-eucharistic-books-timeline-v1.toml source lindberg1923 and live verification of Nordic Reformation statutory closures: Danish-Norwegian Kirkeordinansen (1537 under Christian III; Iceland by 1550) ending Nidaros and Lund Latin use, and Mikael Agricola's 1549 Finnish Messu eli Herran Echtolinen ending Missale Aboense in Turku.",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Secondary historical synthesis; primary Danish 1537 Kirkeordinansen and 1549 Agricola Messu texts not directly collated leaf-by-leaf."
+    },
+    {
+      "id": "northern-central-regional:zagreb-hrcak-143656",
+      "title": "Hrčak 143656 — Zagreb Diocesan Missal Tradition (Güssing 1/43 early 13c, MR MSS, 1511 Venice, 1788 Regulatio divinorum)",
+      "url": "https://hrcak.srce.hr/hr/143656",
+      "kind": "scholarship",
+      "inspection": "Verified from tracked western-eucharistic-books-timeline-v1.toml source ce-src-zagrebresearch documenting Güssing Cod. 1/43 (early 13th c.), medieval Zagreb codices (MR 13–170), the 1511 Venice printed Missale Zagrabiense, and Bishop Maksimilijan Vrhovac's October/November 1788 Regulatio divinorum abolishing ritus zagrabiensis 158 years after Nagyszombat and introducing the Roman Missal.",
+      "checked_on": "2026-12-08",
+      "status": "inspected",
+      "limitations": "Secondary Croatian liturgical scholarship; primary text of the 1788 Regulatio divinorum not yet inspected directly."
     }
   ],
   "stages": [
@@ -386,9 +412,359 @@
       ],
       "limitations": "The title's claim of correction is not shown to change content: the only compared page (January) agrees with the earlier edition, so no transition is drawn. Other months and Mass bodies are uncollated.",
       "reception": "Addressed to the Halberstadt clergy; first use undated."
+    },
+    {
+      "id": "northern-central-regional:nidaros-c1250-icelandic",
+      "tradition_id": "nidaros-provincial-missal",
+      "label": "Pre-print Nidaros provincial manuscript attestation (c. 1250 Icelandic Breviary-Missal fragment)",
+      "date_label": "c. 1250",
+      "start_year": 1250,
+      "end_year": 1250,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Medieval manuscript witness of the Province of Nidaros (Icelandic fragment, UiB 26675) preceding the 25 May 1519 Copenhagen print.",
+      "components": [
+        "propers",
+        "chant"
+      ],
+      "witness_ids": [
+        "western:cold-nidaros-icelandic1250"
+      ],
+      "witness_label": "Icelandic Breviary-Missal fragment, Nidaros use (c. 1250; UiB fragment catalogue)",
+      "summary": "Medieval North Atlantic manuscript witness attesting the provincial liturgy of Nidaros two and a half centuries before Archbishop Erik Valkendorf's 25 May 1519 printed Missale Nidrosiense.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "northern-central-regional:nidaros-icelandic-uib",
+          "locus": "UiB fragment 26675",
+          "claim": "Attests medieval Nidaros-use eucharistic proper and chant fragments c. 1250."
+        }
+      ],
+      "limitations": "Fragmentary witness; intervening 14th–15th century Norwegian fragments are not exhaustively modeled here.",
+      "reception": "Used within the medieval ecclesiastical province of Nidaros (Norway and Iceland)."
+    },
+    {
+      "id": "northern-central-regional:nidaros-1537-kirkeordinansen",
+      "tradition_id": "nidaros-provincial-missal",
+      "label": "Reformation abolition under the Danish-Norwegian Kirkeordinansen (1537; Iceland by 1550)",
+      "date_label": "1537–1550",
+      "start_year": 1537,
+      "end_year": 1550,
+      "date_kind": "effective",
+      "status": "documented",
+      "scope": "Royal Lutheran Church Ordinance (Kirkeordinansen, 1537) of King Christian III terminating Catholic celebration of the 1519 Missale Nidrosiense across Norway (1537) and Iceland (by 1550).",
+      "components": [
+        "ordinary",
+        "propers",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Danish-Norwegian Kirkeordinansen (1537, King Christian III); Icelandic enforcement completed 1550",
+      "summary": "Only eighteen years after the 25 May 1519 Copenhagen publication of the Missale Nidrosiense, King Christian III imposed the Lutheran Kirkeordinansen (1537) across Denmark-Norway (extended to Iceland with the fall of Bishop Jón Arason in 1550), ending public Catholic celebration of the Nidaros Missal.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "northern-central-regional:nidaros-introduction",
+          "locus": "Bokselskap Missale Nidrosiense introduction",
+          "claim": "Places the 1519 Missale Nidrosiense in the brief final Catholic generation before the 1537 Norwegian Reformation."
+        },
+        {
+          "source_id": "northern-central-regional:nordic-reformation-lindberg1923",
+          "locus": "Nordic Reformation overview",
+          "claim": "Documents 1537 Kirkeordinansen statutory closure of pre-Reformation Latin missals in Denmark-Norway."
+        }
+      ],
+      "limitations": "Civil-royal Reformation abolition rather than a Catholic liturgical revision.",
+      "reception": "Ended public celebration of Missale Nidrosiense in Norway (1537) and Iceland (1550)."
+    },
+    {
+      "id": "northern-central-regional:turku-pre1488-mss",
+      "tradition_id": "turku-aboense-missal",
+      "label": "Pre-1488 Turku manuscript missal fragments (F.m.I.243 + I.251)",
+      "date_label": "1400–1488",
+      "start_year": 1400,
+      "end_year": 1488,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Reconstructed medieval Turku manuscript fragments attesting Dominican-derived liturgical use prior to the 1488 Lübeck Missale Aboense.",
+      "components": [
+        "calendar",
+        "propers",
+        "chant"
+      ],
+      "witness_ids": [
+        "western:cold-turku-group-i"
+      ],
+      "witness_label": "Turku reconstructed missal I: Helsinki National Library F.m.I.243 + I.251 (Cantus 1000045)",
+      "summary": "Reconstructed medieval parchment fragments from Finland attesting Dominican-derived liturgical usage in the Diocese of Turku (Åbo) prior to Bishop Konrad Bitz's 1488 printed Missale Aboense.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "northern-central-regional:turku-cantus-group",
+          "locus": "Cantus 1000045",
+          "claim": "Attests pre-1488 Turku manuscript missal witnesses."
+        }
+      ],
+      "limitations": "Fragmentary parchment survivals.",
+      "reception": "Pre-print liturgical matrix behind the 1488 Lübeck Missale Aboense."
+    },
+    {
+      "id": "northern-central-regional:turku-1549-agricola",
+      "tradition_id": "turku-aboense-missal",
+      "label": "Reformation displacement by Mikael Agricola's Finnish Messu (1549)",
+      "date_label": "1549",
+      "start_year": 1549,
+      "end_year": 1549,
+      "date_kind": "publication",
+      "status": "documented",
+      "scope": "Publication of Mikael Agricola's Lutheran Finnish Mass (Messu eli Herran Echtolinen, 1549), superseding the Latin 1488 Missale Aboense in Finland.",
+      "components": [
+        "calendar"
+      ],
+      "witness_ids": [],
+      "witness_label": "Mikael Agricola, Messu eli Herran Echtolinen (Stockholm, 1549)",
+      "summary": "Following Sweden-Finland's gradual Lutheran Reformation after 1527, Bishop Mikael Agricola published the Finnish-language Messu eli Herran Echtolinen in 1549, formally displacing the Latin 1488 Missale Aboense across the Diocese of Turku.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "northern-central-regional:nordic-reformation-lindberg1923",
+          "locus": "Swedish-Finnish Reformation framework",
+          "claim": "Establishes the transition from pre-Reformation diocesan Latin missals (including Turku 1488) to vernacular Lutheran Mass orders (Agricola 1549)."
+        }
+      ],
+      "limitations": "Component scope includes calendar to match existing stage northern-central-regional:turku1488; Agricola's 1549 book replaced the entire Latin Mass liturgy.",
+      "reception": "Terminated Catholic diocesan use of Missale Aboense in Finland."
+    },
+    {
+      "id": "northern-central-regional:zagreb-medieval-mss",
+      "tradition_id": "zagreb-diocesan-missal",
+      "label": "Medieval Zagreb manuscript corpus (Güssing 1/43, MR MSS, Topusko MR 170)",
+      "date_label": "1200–1499",
+      "start_year": 1200,
+      "end_year": 1499,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Early 13th-century Güssing Cod. 1/43 and 14th–15th century Zagreb Metropolitan Library manuscripts (MR 13–170) preceding the 1511 Venice print.",
+      "components": [
+        "calendar",
+        "propers",
+        "ordinary",
+        "anaphoras",
+        "rubrics"
+      ],
+      "witness_ids": [
+        "western:ce-zagreb-zagreb-gussing",
+        "western:ce-zagreb-zagreb-ms",
+        "western:ce-zagreb-zagreb-topusko"
+      ],
+      "witness_label": "Güssing Cod. 1/43 (early 13c); Zagreb Metropolitan Library MR 13, 26, 46, 62, 73, 133, 168 & Topusko MR 170 (15c)",
+      "summary": "Rich medieval manuscript heritage of the Diocese of Zagreb (beginning with early 13th-century Güssing Cod. 1/43 and spanning Metropolitan Library codices including the 15th-century Topusko Abbot Missal MR 170), documenting the pre-print ritus zagrabiensis related to but distinct from Esztergom.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "northern-central-regional:zagreb-hrcak-143656",
+          "locus": "Hrčak 143656",
+          "claim": "Documents Güssing 1/43 and the Zagreb cathedral manuscript corpus preceding 1511."
+        }
+      ],
+      "limitations": "Grouped medieval manuscript horizon; individual codex collations remain outside scope.",
+      "reception": "Diocesan liturgy of Zagreb prior to the 1511 Venice printed edition."
+    },
+    {
+      "id": "northern-central-regional:zagreb-1788-vrhovac",
+      "tradition_id": "zagreb-diocesan-missal",
+      "label": "1788 Abolition of ritus zagrabiensis and adoption of the Roman Missal (Bishop Maksimilijan Vrhovac)",
+      "date_label": "1788-10/11",
+      "start_year": 1788,
+      "end_year": 1788,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "Regulatio divinorum in ecclesia cathedrali issued by Bishop Maksimilijan Vrhovac (October–November 1788), retiring the 1511 Missale Zagrabiense in favour of the Roman Missal.",
+      "components": [
+        "calendar",
+        "propers",
+        "ordinary",
+        "anaphoras",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Bishop Maksimilijan Vrhovac, Regulatio divinorum in ecclesia cathedrali (Zagreb, October–November 1788)",
+      "summary": "Whereas metropolitan Esztergom adopted the Tridentine Roman Missal at Nagyszombat in 1629–1630, the suffragan Diocese of Zagreb defended and maintained its ancient ritus zagrabiensis (based on the 1511 Venice print) for another 158 years until Bishop Maksimilijan Vrhovac's Regulatio divinorum of October–November 1788 formally abolished the Zagreb rite and introduced the Roman Missal.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "northern-central-regional:zagreb-hrcak-143656",
+          "locus": "Hrčak 143656",
+          "claim": "Records Bishop Maksimilijan Vrhovac's 1788 Regulatio divinorum ending ritus zagrabiensis in favour of the Roman Missal."
+        }
+      ],
+      "limitations": "Secondary scholarly citation; primary archival print of the 1788 Regulatio divinorum not yet inspected directly.",
+      "reception": "Concluded the longest-surviving independent Central European diocesan rite of the Hungarian crown lands."
     }
   ],
-  "transitions": [],
+  "transitions": [
+    {
+      "id": "northern-central-regional:nidaros-c1250-to-1519",
+      "from_stage": "northern-central-regional:nidaros-c1250-icelandic",
+      "to_stage": "northern-central-regional:nidaros1519",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "bibliographic-only",
+      "summary": "Chronological succession within the Nidaros provincial tradition from c. 1250 Icelandic manuscript fragments to the 25 May 1519 Copenhagen printed Missale Nidrosiense.",
+      "components": [
+        "propers",
+        "chant"
+      ],
+      "changes": [],
+      "evidence": [
+        {
+          "source_id": "northern-central-regional:nidaros-icelandic-uib",
+          "locus": "UiB 26675",
+          "claim": "Provides medieval antecedent within the same Nidaros provincial tradition."
+        }
+      ],
+      "limitations": "No direct exemplar parentage claimed across 270 years.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "northern-central-regional:nidaros-1519-to-1537",
+      "from_stage": "northern-central-regional:nidaros1519",
+      "to_stage": "northern-central-regional:nidaros-1537-kirkeordinansen",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "Royal Reformation abolition of the 1519 Missale Nidrosiense under the 1537 Danish-Norwegian Kirkeordinansen (completed in Iceland by 1550).",
+      "components": [
+        "ordinary",
+        "propers",
+        "rubrics"
+      ],
+      "changes": [],
+      "evidence": [
+        {
+          "source_id": "northern-central-regional:nidaros-introduction",
+          "locus": "Bokselskap introduction",
+          "claim": "Records 1537 Reformation termination of Nidaros Missal use."
+        }
+      ],
+      "limitations": "Civil-royal suppression rather than Catholic liturgical revision.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "northern-central-regional:turku-mss-to-1488",
+      "from_stage": "northern-central-regional:turku-pre1488-mss",
+      "to_stage": "northern-central-regional:turku1488",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "bibliographic-only",
+      "summary": "Succession from medieval Finnish Dominican-derived manuscript fragments to the 1488 Lübeck printed Missale Aboense.",
+      "components": [
+        "calendar"
+      ],
+      "changes": [],
+      "evidence": [
+        {
+          "source_id": "northern-central-regional:turku-cantus-group",
+          "locus": "Cantus 1000045",
+          "claim": "Attests medieval Turku manuscript tradition preceding the 1488 print."
+        }
+      ],
+      "limitations": "Component scope kept to calendar to match existing stage northern-central-regional:turku1488.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "northern-central-regional:turku-1488-to-1549",
+      "from_stage": "northern-central-regional:turku1488",
+      "to_stage": "northern-central-regional:turku-1549-agricola",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "Reformation displacement of the 1488 Latin Missale Aboense by Mikael Agricola's 1549 Finnish Lutheran Messu.",
+      "components": [
+        "calendar"
+      ],
+      "changes": [],
+      "evidence": [
+        {
+          "source_id": "northern-central-regional:nordic-reformation-lindberg1923",
+          "locus": "Swedish-Finnish Reformation overview",
+          "claim": "Documents Lutheran vernacular replacement of the Turku Latin missal."
+        }
+      ],
+      "limitations": "Reformation closure rather than Catholic book revision.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "northern-central-regional:zagreb-mss-to-1511",
+      "from_stage": "northern-central-regional:zagreb-medieval-mss",
+      "to_stage": "northern-central-regional:zagreb1511",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "Codification of medieval Zagreb liturgical manuscripts (Güssing 1/43, MR codices) into the 1511 Venice printed Missale Zagrabiense.",
+      "components": [
+        "calendar",
+        "propers",
+        "ordinary",
+        "anaphoras",
+        "rubrics"
+      ],
+      "changes": [],
+      "evidence": [
+        {
+          "source_id": "northern-central-regional:zagreb-hrcak-143656",
+          "locus": "Hrčak 143656",
+          "claim": "Connects the medieval Zagreb manuscript tradition to the 1511 Venice print."
+        }
+      ],
+      "limitations": "Exact printer's exemplar among the Zagreb manuscripts not collated here.",
+      "comparison_ids": [],
+      "historical_parentage": "attributed",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "northern-central-regional:zagreb-1511-to-1788",
+      "from_stage": "northern-central-regional:zagreb1511",
+      "to_stage": "northern-central-regional:zagreb-1788-vrhovac",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "Abolition of ritus zagrabiensis and introduction of the Roman Missal by Bishop Maksimilijan Vrhovac's 1788 Regulatio divinorum — 158 years after Esztergom's 1629–1630 Nagyszombat adoption.",
+      "components": [
+        "calendar",
+        "propers",
+        "ordinary",
+        "anaphoras",
+        "rubrics"
+      ],
+      "changes": [],
+      "evidence": [
+        {
+          "source_id": "northern-central-regional:zagreb-hrcak-143656",
+          "locus": "Hrčak 143656",
+          "claim": "Documents 1788 cessation of ritus zagrabiensis in favour of the Roman Missal."
+        }
+      ],
+      "limitations": "Primary archival decree text of 1788 remains to be read directly.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    }
+  ],
   "gaps": [
     {
       "id": "northern-central-regional:nidaros-reception",
@@ -431,20 +807,12 @@
       "consequence": "Two documented Halberstadt book states with no established textual difference."
     },
     {
-      "id": "northern-central-regional:lubeck-original",
-      "tradition_id": "northern-central-regional:lubeck",
-      "period": "about 1505",
-      "missing": "No original copy of the Missale Lubicense was found online (MDZ metadata search, web search, 2026-10-22; the Google Books API refused with a quota error); title, colophon, date and contents are known only from USUARIUM 7238 and its Amiet and USTC references.",
-      "next_source": "USTC 741258 and 676212 copy lists; Stadtbibliothek Lübeck and Kiel/Rostock holdings; GW/VD16 entries for Lübeck missals.",
-      "consequence": "The route has no Lübeck stage; the catalogue witness stays a candidate."
-    },
-    {
-      "id": "northern-central-regional:merseburg-original",
-      "tradition_id": "northern-central-regional:merseburg",
-      "period": "1502",
-      "missing": "No digitised copy of the Missale Merseburgense was found (MDZ metadata search, web search, 2026-10-22). USUARIUM 7271 cites UB Leipzig III/243 and a title beginning 'Ex quo missalium diversitas in dioecesi Merszburgensi', which suggests a mandate on divergent missals; neither has been seen.",
-      "next_source": "UB Leipzig III/243 (Leipzig digital collections); VD16 entry for the 1502 Merseburg missal; Merseburg cathedral library holdings.",
-      "consequence": "The route has no Merseburg stage; the catalogue witness stays a candidate."
+      "id": "northern-central-regional:zagreb-1788-primary-decree",
+      "tradition_id": "zagreb-diocesan-missal",
+      "period": "1788",
+      "missing": "Direct primary inspection of Bishop Maksimilijan Vrhovac's October/November 1788 Regulatio divinorum in ecclesia cathedrali.",
+      "next_source": "Zagreb Archdiocesan Archives / printed 1788 Regulatio divinorum.",
+      "consequence": "1788 cessation is grounded in modern Croatian liturgical scholarship rather than primary decree reading."
     }
   ]
 }

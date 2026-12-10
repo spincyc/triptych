@@ -2,7 +2,7 @@
 
 [Return to the library](../README.md)
 
-For the liturgical books and promulgations across Latin and Eastern Catholic Churches *sui iuris*, see **[Eucharistic Books Through History](../history/?view=timeline)** and **[The Code, Canon by Canon](../law/)**.
+For the interactive canon-law workspace — with citation lookup across the 1917 Code, 1983 Code, 1990 Eastern Code, and *Corpus Iuris Canonici*, bilingual Latin and working English search, authentic interpretations, rescripts, and sourced cross-Code *fontes* — see **[The Code, Canon by Canon](../law/)**. For liturgical books through history, see **[Eucharistic Books Through History](../history/?view=timeline)**.
 
 | Publication | ChatGPT | Claude | Gemini | Focus |
 | --- | --- | --- | --- | --- |
