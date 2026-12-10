@@ -6,7 +6,9 @@ with Credo and the Preface of the Holy Trinity. No feast occurs and no
 commemoration is made (research/context.md, occurrence section). Read and
 recorded on 6 December 2026 in the research stage (iteration 0) of proper-study
 run `525a632191b82a44`. The study is in the ordinary appointed-text mode, not
-reference-only.
+reference-only. On 10 December 2026 the research stage of second revision run
+`440bb05ac989b61b` corrected the note on the Alleluia verse under *The chants
+and lessons against the Clementine Vulgate*; nothing else here changed.
 
 ## Provenance
 
@@ -229,12 +231,33 @@ nostri*, 40:4 *exaltabitur* for *implebitur*, and 40:5 *et revelabitur gloria
 Domini, et videbit omnis caro pariter quod os Domini locutum est*. The Gospel's
 *salutáre Dei* is Luke's, not Isaiah's Vulgate.
 
-**The Alleluia verse** is not a verse of Scripture. Its clauses echo Hab 2:3
-and Heb 10:37 (*veniet, et non tardabit*), Ps 39:18 (*Deus meus, ne
-tardaveris*), Ps 69:6 (*Domine, ne moreris*) and Dan 9:19 (*ne moreris propter
-temetipsum*); *plebis tuæ Israël* is common psalm language. These are
-echoes only; the verse is recorded as a composed chant text, and no Father
-expounds it as a lemma (research/scope.md, section 4).
+**The Alleluia verse** is not a verse of Scripture, and the Missal prints no
+citation for it. Its clauses were compared with every verse of the tracked
+Clementine Vulgate and Douay-Rheims on 10 December 2026 (research/scope.md,
+section 16.2):
+
+- *Veni, Dómine* stands word for word at Apoc 22:20 (*Veni, Domine Jesu*).
+- *et noli tardáre* stands in no verse. It echoes in sense the pleas of Ps 39:18
+  (*Deus meus, ne tardaveris*), Ps 69:6 (*Domine, ne moreris*) and Dan 9:19
+  (*ne moreris propter temetipsum*), and the promise of Hab 2:3 and Heb 10:37
+  (*veniet, et non tardabit*).
+- *reláxa facínora* stands in no verse: no form of *relaxare* and no
+  *facinora* occurs in the Clementine. Nearest in sense are the prayers for the
+  sin of "thy people Israel" in Solomon's prayer (3 Kgs 8:34, 36; 2 Par 6:25,
+  27) and Daniel's plea (Dan 9:19-20).
+- *plebis tuæ Israël* stands word for word at Lk 2:32 (*et gloriam plebis tuæ
+  Israël*), and nowhere else. It is not the Psalms' language: no psalm verse
+  speaks of "thy people" with Israel, and the one psalm verse with *plebis
+  tuæ*, Ps 84:3, names no Israel.
+
+These are comparisons made by reading the Bible, not sources the verse is shown
+to draw on. The verse is recorded as a composed chant text, and no Father
+expounds it as a lemma (research/scope.md, sections 4 and 10). For the English:
+Lasance's "do not delay" is in no Douay verse, which has "delay not" at Dan
+9:19 and "make no delay" at Ps 69:6; his "forgive the sins of Thy people
+Israel" is in none as one phrase, the nearest being "forgive the sin of thy
+people Israel" (3 Kgs 8:34; 2 Par 6:25) and "forgive the sins of thy servants,
+and of thy people Israel" (3 Kgs 8:36; 2 Par 6:27).
 
 **The Collect** opens with the words of Ps 79:3 (*Excita potentiam tuam, et
 veni*). It is a prayer, not a quotation, and is not compared as one.

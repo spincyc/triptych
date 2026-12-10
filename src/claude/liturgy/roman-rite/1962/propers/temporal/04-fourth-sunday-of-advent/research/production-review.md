@@ -1143,3 +1143,121 @@ result reports their outcomes.
 **Standing findings.** The advisories STU-018, SYN-007 and WEB-006 and the reviews' observations are in
 `evaluations/blocking-findings-v1.toml`. WEB-006 (a straight apostrophe in a shared passage record's
 locus set as a closing quotation mark in the generated evidence notes) needs an owner outside this leaf.
+
+## Second revision run `440bb05ac989b61b`, author-study, iteration 0 (10 December 2026)
+
+**Scope.** A repair of the study against the standing advisory STU-018, carried by the run's
+handoff, from the record research made of the Alleluia verse in this run (research/scope.md,
+section 16; the rewritten note on the verse in propers/verified.md) and its review. Changed:
+`sections/10-each-element.tex` (the Alleluia's setting, its title and first two sentences),
+`generation-metadata.tex` and this entry. No other section, no research record, no quotation, no
+attribution and no other verse number moved. SYN-007 belongs to the concise study and is left to
+derive-synthesis. Done by a Claude Code harness subagent, model `claude-opus-5-5`, provider
+`claude`.
+
+**The repair.** The setting's first sentence said that every phrase of the verse can be found in
+Scripture; research found *noli tardare* and *reláxa facínora* in no verse. It now says only what
+section 16.2 records word for word: *Veni, Dómine* in "Come, Lord Jesus" (Apoc 22:20) and *plebis
+tuæ Israël* in "the glory of thy people Israel" (Lk 2:32). Both verses and their Douay English were
+read in the tracked Clementine and Douay verse texts; the verse numbers are the same in every
+numbering. The sentence claims no source for the verse and makes no negative claim about the
+Psalms or Isaiah (research review advisories RES-022 and RES-023). The next sentence's "it" became
+"the verse", since its antecedent had moved; Schuster's words are unchanged. The title "a plea in
+the words of the prophets" claimed what the sentence could no longer claim (the research review's
+observation on it); it is now "a plea that the Lord come and loose the crimes of his people",
+which is what the verse asks. The note under the Alleluia in the appointed texts, which gives the
+parallels in sense, is unchanged and is not restated.
+
+**Extent.** Words by `wc`, TeX included: opening 1,111; appointed texts 1,692; settings 1,483;
+interpretations 2,240, 2,195 and 2,006; comparison 462; scope and References 1,379. The
+substantive exposition is about 9,500 words. No print proof was made.
+
+**Source limits.** As in the research record; this stage read no source beyond the two verses
+above in the tracked Bibles.
+
+## Second revision run `440bb05ac989b61b`, derive-synthesis, iteration 0 (10 December 2026)
+
+**Scope.** The concise study brought into line with the study's repair of STU-018 at
+author-study iteration 0, which study review iteration 0 passed with no findings, and the
+standing advisory SYN-007 repaired in the sentence it names. Changed:
+`sections/concise/04-themes.tex` (the Alleluia paragraph's first sentences),
+`sections/concise/90-apparatus.tex` (the References entry for the Bibles),
+`generation-metadata.tex` and this entry. The inventory, the overview, the commentary, the scope
+note, `publication.toml`, `proper-components.toml`, `synthesis.tex`, the generated date page, the
+study, the homily and the research records were not changed; `tools/tpt document-types refresh`
+reported the leaf current. Done by a Claude Code harness subagent, model `claude-opus-5-5`,
+provider `claude`.
+
+**SYN-007.** The themes said that the verse of the Alleluia "is not a verse of Scripture, though
+every phrase of it can be found there"; research found *noli tardare* and *reláxa facínora* in no
+verse (research/scope.md, section 16.2). The first sentence now ends at "not a verse of
+Scripture", as the study's note under the Alleluia says. The comparison with Heb 10:37, which
+that note gives, is kept. A new sentence says what the study's repaired setting says: two phrases
+of the verse stand word for word in the New Testament, *Veni, Dómine* in "Come, Lord Jesus"
+(Apoc 22:20) and *plebis tuæ Israël* in Simeon's "the glory of thy people Israel" (Lk 2:32). It
+names no source for the verse and makes no negative claim about the Psalms or Isaiah (research
+review advisories RES-022, Ps 84:2-3, and RES-023, Isa 46:13). SYN-007's own suggested wording
+("its clauses recall the prophets and the psalms") and its statement that nothing reads *plebis
+tuæ Israël* were not followed, since section 16.3 of the research record shows both to be wrong.
+The next sentence's "Its last clause" became "The verse's last clause", since its antecedent had
+moved. The References entry for the Douay and the Clementine Vulgate now says that the Vulgate
+is used for the comparison of the Alleluia's verse with the New Testament as well as of Luke's
+quotation with Isaiah. The quotations were checked against the study's setting and section 16.2.
+
+**Extent.** By `wc`, TeX included: map 471 words, overview 313, themes 1,521, commentary
+4,926, scope and References 1,029. The substantive text (themes and commentary) is about 6,450
+words. An author proof exported through `tools/print-document` into the worker's scratch area
+has 12 pages; its settled references put map and overview on page 1, the generated date page on
+2, themes on 3 and 4, and commentary from 5. PDF SHA-256
+`ac6c0e687c0cd80f00550f52e8eb16bee9df637c438b70062b164455b807591a`, auxiliary file
+`18035ebec1b29d4a37b4b8ea2312f74fe070f11212268df93ef213cf0ca264d2`, log
+`c8e06f514c2a281d58d6b8acfe11cef6c2168d569d8da3d9df86f2511c22b924`. It is not a print review.
+
+**Checks run before submission (all passed).** The synthesis-preflight set in source mode:
+`tools/tpt document-types refresh --check`; `scripts/_proper_study.py check` for the synthesis
+edition in the content phase with the presentation, format, authority, orientation and
+orientation-v4 requirements; `tools/tpt check-proper-components` (content, synthesis edition);
+and `tools/tpt check-content-preflight` for references-used, identifiers-resolve,
+bindings-valid, restricted-not-reproduced, relation-coverage, unquoted-not-quoted,
+structural-meta-labels, house-voice, section-references, the three chronology checks and
+provenance-matches-run against this run.
+
+## Second revision run `440bb05ac989b61b`, derive-homily, iteration 0 (10 December 2026)
+
+**Scope.** The homily checked against the study's repair of STU-018 at author-study iteration 0
+and the concise study's repair of SYN-007 at derive-synthesis iteration 0, both passed by their
+reviews. No finding was forwarded against the homily. Changed: `generation-metadata.tex` and
+this entry. The speech (`sections/homily/10-homily.tex`), the note
+(`sections/homily/90-note.tex`), `publication.toml`, `homily.tex` (the type reports it
+current), `proper-components.toml`, both studies, `evaluations/blocking-findings-v1.toml` and the
+research records were not changed. Done by a Claude Code harness subagent, model
+`claude-opus-5-5`, provider `claude`.
+
+**What the homily shares with the repaired sentences.** Nothing. The speech and its note say
+nothing of the Alleluia or its verse, so they neither claim that every phrase of it is
+Scripture's nor name a source for it. The research this run added (the Alleluia's clauses
+searched in the tracked Bibles, section 16 of `research/scope.md`; the widened Scripture extents
+of Anthony's sermon) touches no claim the speech makes. Anthony is used at sections 6 and 9 only,
+for grace that comes first to the sinner and for Mary full because she was a valley; the study's
+English for them, and for Gregory 20.4 and 20.6, stands unchanged in the second interpretation.
+
+**Length.** Unchanged: 1,438 spoken words by a Pandoc plain-text conversion of the body with
+comment lines removed, which is 11.1 to 12.0 minutes at 130 to 120 words a minute. It has not
+been delivered or timed.
+
+**Checks run before submission (all passed).** The homily-preflight set in source mode:
+`tools/tpt document-types refresh --check`; `scripts/_proper_study.py check` for the homily
+edition in the content phase with the presentation, format, authority, orientation and
+orientation-v4 requirements; `tools/tpt check-content-preflight` for references-used,
+identifiers-resolve, bindings-valid, restricted-not-reproduced, relation-coverage,
+unquoted-not-quoted, structural-meta-labels, house-voice, section-references, the three
+chronology checks and provenance-matches-run against this run. No print proof was made.
+
+**Upstream.** The concise study's advisory SYN-008 (Anthony's "Viam trium dierum pergemus in
+solitudinem et sacrificabimus Domino Deo nostro" cited as Exod 3:18, though its words are the
+Clementine Exod 8:27) applies equally to the expansive study, `sections/30-way-into-the-heart.tex`,
+where the same words, introduced as those "Moses spoke to Pharaoh", are cited as Exod 3:18. In the
+tracked Clementine Vulgate, Exod 3:18 reads "ibimus viam trium dierum in solitudinem, ut immolemus
+Domino Deo nostro" and Exod 8:27 "Viam trium dierum pergemus in solitudinem: et sacrificabimus
+Domino Deo nostro". It is reported for the homily review to route; the homily cites no verse of
+Exodus.

@@ -29,6 +29,14 @@ document = "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"
 # bindings 90 (the 9 December state of Anthony's sermon, sections 6, 8 and 9), 91 (Augustine on
 # Psalm 79 in the Migne Latin, sections 2-3) and 92-93 (Ps 56:7-8 in the Clementine and the Douay),
 # each a source the research stage read (research/scope.md 15.1).
+# The research stage (iteration 0) of second revision run 440bb05ac989b61b, a Claude Code harness
+# subagent (model claude-opus-5-5), appended bindings 94-113: the Clementine and Douay verse texts it
+# read to establish what the composed Alleluia verse shares with Scripture, and Isa 63:15-64:12 for
+# Schuster's phrase (research/scope.md 16). It changed no other binding.
+# The source-registration stage (iteration 0) of the same second revision run, a Claude Code
+# harness subagent (model claude-opus-5-5), registered the 10 December state of Anthony's sermon,
+# which the research stage read, and appended it as binding 114 (research/scope.md 16.6). It changed
+# no other binding.
 
 [[bindings]]
 source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
@@ -762,3 +770,170 @@ role = "context"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:04b581584ed78f861cef34251b2da71ddc94429cd7228ea8cc6585a2aa4a5a41"
 context = "Douay Ps 56:7-8, read in revision run 307e03ee211a6724 beside the Clementine (binding 92): 56:8 is My heart is ready, O God, my heart is ready; 56:7 is They prepared a snare for my feet (research/scope.md 15)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-73-apocalypse-8f990cb5"
+loci = ["Apoc.22.20"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1e09288828e4aec305ad49b08772c911f0d6a98526f66f7a5c47ed359ecad92b"
+context = "Clementine Apoc 22:20, Veni, Domine Jesu: the only verse with veni, Domine, read in the second revision run 440bb05ac989b61b to establish what the Alleluia verse shares with Scripture (research/scope.md 16)."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-73-apocalypse-9ae5c352"
+loci = ["Apoc.22.20"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b28bde358a8ffc3aa2486baeeeda9bb23021b0bab1a8dccd447d33b2f7225cdb"
+context = "Douay Apoc 22:20, Come, Lord Jesus, read beside the Clementine for the Alleluia verse (research/scope.md 16)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-49-luke-28ae5d9a"
+loci = ["Luke.1.21", "Luke.2.29-32"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c5eb7131bf4e265eeb034ea4bcbceb09f8cddff2c696746f2b4545321b823993"
+context = "Clementine Lk 2:32, et gloriam plebis tuae Israel, the only verse with plebis tuae Israel, read in Simeon's canticle (2:29-32); and Lk 1:21 tardaret, the nearest form to tardare. Read in the second revision run 440bb05ac989b61b for the Alleluia verse (research/scope.md 16)."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-49-luke-d8269c33"
+loci = ["Luke.2.29-32"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b6acab91674d3bbe04726da30c835175a133104d3db53fcf3f8e45b1d5b4ba6e"
+context = "Douay Lk 2:32, the glory of thy people Israel, read beside the Clementine for the Alleluia verse (research/scope.md 16)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+loci = ["Ps.39.18", "Ps.69.6", "Ps.84.3", "Ps.13.7", "Ps.49.7", "Ps.52.7", "Ps.80.9", "Ps.80.12", "Ps.80.14", "Ps.134.12", "Ps.148.14"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+context = "Clementine Psalms read for the Alleluia verse in the second revision run 440bb05ac989b61b: the pleas ne tardaveris (39:18) and ne moreris (69:6); Ps 84:3, the one psalm verse with plebis tuae, which names no Israel; and the verses that set Israel beside his or my people, none of which says thy people Israel (research/scope.md 16)."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-21-psalms-578f023d"
+loci = ["Ps.39.18", "Ps.69.6", "Ps.84.3"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:04b581584ed78f861cef34251b2da71ddc94429cd7228ea8cc6585a2aa4a5a41"
+context = "Douay Ps 39:18 (be not slack), 69:6 (make no delay) and 84:3, read beside the Clementine for the Alleluia verse (research/scope.md 16)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-40-habacuc-d6e5d8f1"
+loci = ["Hab.2.3"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:bd86f3efacd7813094d2ca159c9a16eb5ea7ef3593050cea7944474044c2333e"
+context = "Clementine Hab 2:3, veniens veniet, et non tardabit, read for the Alleluia verse in the second revision run 440bb05ac989b61b (research/scope.md 16)."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-40-habacuc-22eeb703"
+loci = ["Hab.2.3"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:76b8a3d5fdbf228a4c4d9e3c3a138459e4025c69a78f8cc085c7ee794275b88a"
+context = "Douay Hab 2:3, read beside the Clementine for the Alleluia verse (research/scope.md 16)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-65-hebrews-86bab25c"
+loci = ["Heb.10.37"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:93020342c4fcb4cf5048061e4033bdf9d92049dc7b3ccfc354c3f892cf14e9bf"
+context = "Clementine Heb 10:37, qui venturus est, veniet, et non tardabit, read for the Alleluia verse in the second revision run 440bb05ac989b61b (research/scope.md 16)."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-65-hebrews-78520956"
+loci = ["Heb.10.37"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:0c686e9320485622fa117ab272c9fdd8858abc5e2473747a5b8ee6557bd89d3b"
+context = "Douay Heb 10:37, he that is to come will come and will not delay, read beside the Clementine for the Alleluia verse (research/scope.md 16)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-32-daniel-3ca259b5"
+loci = ["Dan.9.15-20"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ae0e4b0004c2512a90fde4b632b6cfa2a0d608a71f9cd58c98d54d3aa0904cb6"
+context = "Clementine Dan 9:15-20, Daniel's prayer: ne moreris (9:19), and his confessing peccata populi mei Israel (9:20). Read for the Alleluia verse in the second revision run 440bb05ac989b61b (research/scope.md 16)."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-32-daniel-8954f60d"
+loci = ["Dan.9.15-20"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d0b3ef2c7944402acdaed457d921aff389826a39dc2ec7ada6adc53ff9feadac"
+context = "Douay Dan 9:15-20 (delay not, 9:19; the sins of my people of Israel, 9:20), read beside the Clementine for the Alleluia verse (research/scope.md 16)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-11-3-kings-fe6dadfe"
+loci = ["3Kings.8.30-52"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1c71e4298ffdadb00a2e0807e33648a7399b0d111b59f9180bf1971ed1c725ae"
+context = "Clementine 3 Kgs 8:30-52, Solomon's prayer: dimitte peccatum populi tui Israel (8:34) and dimitte peccata servorum tuorum, et populi tui Israel (8:36), the prayers nearest in sense to relaxa facinora. Read for the Alleluia verse in the second revision run 440bb05ac989b61b (research/scope.md 16)."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-11-3-kings-d9087035"
+loci = ["3Kings.8.30-52"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:fb541071169340125c0e6d0a506c9f70a7d0d37e8569292042ae42102f9c3fc6"
+context = "Douay 3 Kgs 8:30-52 (forgive the sin of thy people Israel, 8:34; the sins of thy servants, and of thy people Israel, 8:36), read beside the Clementine for the Alleluia verse (research/scope.md 16)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-14-2-paralipomenon-3215c20c"
+loci = ["2Par.6.21-33"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3797809559e9a4bd63ccacd9c470498e83bac1a95fdd38632ecdd5dde1ae03c9"
+context = "Clementine 2 Par 6:21-33, Solomon's prayer in the Chronicler: propitiare peccato populi tui Israel (6:25), dimitte peccata servis tuis et populi tui Israel (6:27). Read for the Alleluia verse in the second revision run 440bb05ac989b61b (research/scope.md 16)."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-14-2-paralipomenon-6ae21cdf"
+loci = ["2Par.6.21-33"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:8bd377a3322f4bed36674a595167ace8cb55e329f7f9cf1a66c376340536ff8a"
+context = "Douay 2 Par 6:21-33 (6:25, 6:27), read beside the Clementine for the Alleluia verse (research/scope.md 16)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-26-ecclesiasticus-47e0c32c"
+loci = ["Ecclus.5.8", "Ecclus.7.18"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4684fa2aecac39a227241c498dc62c7533a1d2a760a7e2040f6ce6383ffa848e"
+context = "Clementine Ecclus 5:8 (Non tardes converti) and 7:18 (non tardabit, of wrath), read for the Alleluia verse in the second revision run 440bb05ac989b61b and set aside: neither is a plea to God (research/scope.md 16)."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-26-ecclesiasticus-c9d262f0"
+loci = ["Ecclus.5.8", "Ecclus.7.18"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3452d146cbe0f6865d02307cba892923e69b6ebdb18489b2dffee07628210ffb"
+context = "Douay Ecclus 5:8 and 7:18, read beside the Clementine for the Alleluia verse (research/scope.md 16)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-27-isaias-0eb1c68d"
+loci = ["Isa.63.15-19", "Isa.64.1-12"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c8ebe298666fd689c0132d046e7f8fa2dfd6c20878929f328179eceec44e8ef5"
+context = "Clementine Isa 63:15-64:12, read in the second revision run 440bb05ac989b61b to bound Schuster's inspired by Isaias: no verse of Isaiah carries a clause of the Alleluia verse; Isa 64:1 and 64:9 are the Isaian prayer nearest in sense (research/scope.md 16)."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-27-isaias-7c9a1228"
+loci = ["Isa.63.15-19", "Isa.64.1-12"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:41639d5457be3a0a6446fe59d3c59c7561aacfef7bc43089f650a7353452bbf8"
+context = "Douay Isa 63:15-64:12 (64:1, come down; 64:9, we are all thy people), read beside the Clementine for Schuster's phrase (research/scope.md 16)."
+
+[[bindings]]
+source_id = "artifact.anthony-of-padua.sermons-for-sundays-and-festivals.2026-12-10-basilica-latin.advent-4-b6c59d5b"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:0a50a0fab2b2775fc959dd4a827f0fc7bffbb22b9fce1778628a5c4aeab74d7d"
+context = "Anthony of Padua, Dominica IV de Adventu, in the response of 10 December 2026 (the whole sermon, themata, exordium and sections 1-14), fetched by the research stage of second revision run 440bb05ac989b61b and read at sections 2, 6, 8 and 9 in locally extracted text; source registration extracted the text again from the same bytes and read sections 2, 6, 8, 9 and 14 (no loci field: the work's shared locus_pattern admits only two Sundays after Pentecost, a shared-record defect the run's handoff names; research/scope.md 16.4, 16.6). Section 2 divides the Gospel at Factum est (Lk 3:2) and Omnis vallis (Lk 3:5) and the Epistle at Sic nos (1 Cor 4:1) and Itaque nolite ante tempus iudicare (4:5). Section 8 joins 1 Cor 4:1 to the Gospel's first clause: the ministers and dispensers are praelati et praedicatores who baptismum poenitentiae in remissionem peccatorum praedicant (Lk 3:3); it then quotes and expounds 1 Cor 4:2, Hic iam quaeritur inter dispensatores, ut fidelis quis inveniatur, with Eliacim (Isa 22:20-21) as the faithful dispenser and Isa 1:21-23 on the unfaithful, and closes praying qua viam illi parare et rectas semitas facere valeamus. Sections 6 (Lk 3:4) and 9 (Lk 3:5) read as binding 90 records. Section 14 joins 1 Cor 4:5 to Lk 3:6, as binding 62 records. This state is the witness of the extents of rows anthony-advent-4-latin-2026-12-09 and anthony-advent-4-latin-2026-12-10. The 6 and 9 December states (bindings 62 and 90) were not retained, so the three were not compared byte for byte. Restricted; its bytes stay out of Git."

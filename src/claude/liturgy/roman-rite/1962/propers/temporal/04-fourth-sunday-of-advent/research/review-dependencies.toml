@@ -16,6 +16,8 @@
 # The chronology engine seals the corpus files it reads, so they are not listed.
 # Revision run 307e03ee211a6724 (research, 9 December 2026) read nothing outside the leaf that
 # research/source-bindings.toml does not seal by source ID (binding 89 added), so no path is added.
+# Second revision run 440bb05ac989b61b (research, 10 December 2026) likewise read nothing outside
+# the leaf that its bindings do not seal (bindings 94-113, the Bible verse texts), so no path is added.
 paths = [
   "src/sources/inventories/missale-romanum-1962-facsimile-rights-v1.toml",
   "src/sources/inventories/lasance-new-roman-missal-rights-v1.toml",

@@ -18,6 +18,13 @@
 # The source-registration stage (iteration 0) of the same revision run resealed the row of binding
 # 26, whose context it extended to Psalm 56, and added the rows for bindings 90-93
 # (research/scope.md 15.1).
+# The research stage (iteration 0) of second revision run 440bb05ac989b61b widened the scripture
+# extents of row anthony-advent-4-latin-2026-12-09 to Luke 3:2-5 and 1 Cor 4:1-2, the verses its
+# reason and section 8 of the sermon use, and added the rows for bindings 94-113, the Bible verses
+# read for the Alleluia verse (research/scope.md 16).
+# The source-registration stage (iteration 0) of the same second revision run added the row for
+# binding 114, the registered 10 December state of Anthony's sermon (research/scope.md 16.6); no
+# other row changed.
 
 schema = 1
 contract = "proper-study-source-dispositions-v1"
@@ -1217,9 +1224,9 @@ locus = "Sermones dominicales, Dominica IV de Adventu, sections 6, 8 and 9"
 relationship = "direct-exegesis"
 disposition = "deferred"
 source_fingerprint = "sha256:cdd6086fc031c61c3c9e3d4b065d4f60a263617ae1095027e32798756ed815ab"
-scripture_extents = [{ token = "Luke", first_chapter = 3, first_verse = 4, last_chapter = 3, last_verse = 5 }, { token = "1Cor", first_chapter = 4, first_verse = 1, last_chapter = 4, last_verse = 1 }]
+scripture_extents = [{ token = "Luke", first_chapter = 3, first_verse = 2, last_chapter = 3, last_verse = 5 }, { token = "1Cor", first_chapter = 4, first_verse = 1, last_chapter = 4, last_verse = 2 }]
 missing_criteria = ["retained-text", "passage-record"]
-reason = "The 9 December state of the page row anthony-advent-4-latin defers, read at sections 6 (Luke 3:4), 8 (1 Cor 4:1 joined to Luke 3:2-4) and 9 (Luke 3:5). The page's modern text and apparatus carry no reproduction grant, so it is restricted and no passage can be cut; a public-domain Latin witness of the sermon is still needed."
+reason = "The 9 December state of the page row anthony-advent-4-latin defers, read at sections 6 (Luke 3:4), 8 (1 Cor 4:1, then 4:2 on the faithful dispenser, joined to the Gospel's first clause, Luke 3:2-4, with its baptism of penance, 3:3) and 9 (Luke 3:5). The page's modern text and apparatus carry no reproduction grant, so it is restricted and no passage can be cut; a public-domain Latin witness of the sermon is still needed."
 
 [[sources]]
 id = "augustine-psalm-79-latin"
@@ -1254,3 +1261,236 @@ relationship = "not-commentary"
 disposition = "not-commentary"
 source_fingerprint = "sha256:04b581584ed78f861cef34251b2da71ddc94429cd7228ea8cc6585a2aa4a5a41"
 reason = "Bible text in English, read for the verse Anthony quotes."
+
+[[sources]]
+id = "vulgate-alleluia-apocalypse"
+binding_index = 94
+binding_sha256 = "5e1912467c794c4f733b7417a3af425cdb1f394ced1f973aab41f298f7b0fada"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-73-apocalypse-8f990cb5"
+locus = "Apoc 22:20"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:1e09288828e4aec305ad49b08772c911f0d6a98526f66f7a5c47ed359ecad92b"
+reason = "Bible text in Latin, read to establish what the composed Alleluia verse shares with Scripture and what it does not."
+
+[[sources]]
+id = "douay-alleluia-apocalypse"
+binding_index = 95
+binding_sha256 = "deb8882d2759187b3db21ebbdaa36b7dc90b8a15dd685d8b8e83c1aa1813e7c5"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-73-apocalypse-9ae5c352"
+locus = "Apoc 22:20"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:b28bde358a8ffc3aa2486baeeeda9bb23021b0bab1a8dccd447d33b2f7225cdb"
+reason = "Bible text in English, read to establish what the composed Alleluia verse shares with Scripture and what it does not."
+
+[[sources]]
+id = "vulgate-alleluia-luke"
+binding_index = 96
+binding_sha256 = "c4bbef21cafe0810628da00d046a3aedc65e0020c934121f2d119742a04f2aa7"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-49-luke-28ae5d9a"
+locus = "Lk 1:21; 2:29-32"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:c5eb7131bf4e265eeb034ea4bcbceb09f8cddff2c696746f2b4545321b823993"
+reason = "Bible text in Latin, read to establish what the composed Alleluia verse shares with Scripture and what it does not."
+
+[[sources]]
+id = "douay-alleluia-luke"
+binding_index = 97
+binding_sha256 = "5e1576f08fdd11a4bd0337a294e5c55151d5169bc10d301c7b8926e46c65fe21"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-49-luke-d8269c33"
+locus = "Lk 2:29-32"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:b6acab91674d3bbe04726da30c835175a133104d3db53fcf3f8e45b1d5b4ba6e"
+reason = "Bible text in English, read to establish what the composed Alleluia verse shares with Scripture and what it does not."
+
+[[sources]]
+id = "vulgate-alleluia-psalms"
+binding_index = 98
+binding_sha256 = "515d383baa491a2e89699f48d5b2a7e7c54669a27ae252b49f8c85b100dd6105"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+locus = "Ps 39:18; 69:6; 84:3; 13:7; 49:7; 52:7; 80:9, 12, 14; 134:12; 148:14"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+reason = "Bible text in Latin, read to establish what the composed Alleluia verse shares with Scripture and what it does not."
+
+[[sources]]
+id = "douay-alleluia-psalms"
+binding_index = 99
+binding_sha256 = "9c71d7067418e7f1ca7680e21e15ee4f022133ee86881afd508005d807e13955"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-21-psalms-578f023d"
+locus = "Ps 39:18; 69:6; 84:3"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:04b581584ed78f861cef34251b2da71ddc94429cd7228ea8cc6585a2aa4a5a41"
+reason = "Bible text in English, read to establish what the composed Alleluia verse shares with Scripture and what it does not."
+
+[[sources]]
+id = "vulgate-alleluia-habacuc"
+binding_index = 100
+binding_sha256 = "1c168f2ab897fb29fba89aa6a1391a0f802f9de1bb518ac4b9570073f494d1ba"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-40-habacuc-d6e5d8f1"
+locus = "Hab 2:3"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:bd86f3efacd7813094d2ca159c9a16eb5ea7ef3593050cea7944474044c2333e"
+reason = "Bible text in Latin, read to establish what the composed Alleluia verse shares with Scripture and what it does not."
+
+[[sources]]
+id = "douay-alleluia-habacuc"
+binding_index = 101
+binding_sha256 = "ed71a4b89d5399645b693bd388b38e6392075ba753135800acae769b021d3a7e"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-40-habacuc-22eeb703"
+locus = "Hab 2:3"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:76b8a3d5fdbf228a4c4d9e3c3a138459e4025c69a78f8cc085c7ee794275b88a"
+reason = "Bible text in English, read to establish what the composed Alleluia verse shares with Scripture and what it does not."
+
+[[sources]]
+id = "vulgate-alleluia-hebrews"
+binding_index = 102
+binding_sha256 = "ec02b6a0cd36a09f4275cef0180a24ca3e4896b19cdf21e509b6942001d2a617"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-65-hebrews-86bab25c"
+locus = "Heb 10:37"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:93020342c4fcb4cf5048061e4033bdf9d92049dc7b3ccfc354c3f892cf14e9bf"
+reason = "Bible text in Latin, read to establish what the composed Alleluia verse shares with Scripture and what it does not."
+
+[[sources]]
+id = "douay-alleluia-hebrews"
+binding_index = 103
+binding_sha256 = "1b721dcb1d4c17bae846e05222a10dccc79796b51d0a789dda702191eaa13cc8"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-65-hebrews-78520956"
+locus = "Heb 10:37"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:0c686e9320485622fa117ab272c9fdd8858abc5e2473747a5b8ee6557bd89d3b"
+reason = "Bible text in English, read to establish what the composed Alleluia verse shares with Scripture and what it does not."
+
+[[sources]]
+id = "vulgate-alleluia-daniel"
+binding_index = 104
+binding_sha256 = "a2c71c6b78241d02abd586aa967a3b97d4645cbc8d24432af0f04c702aeacb83"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-32-daniel-3ca259b5"
+locus = "Dan 9:15-20"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:ae0e4b0004c2512a90fde4b632b6cfa2a0d608a71f9cd58c98d54d3aa0904cb6"
+reason = "Bible text in Latin, read to establish what the composed Alleluia verse shares with Scripture and what it does not."
+
+[[sources]]
+id = "douay-alleluia-daniel"
+binding_index = 105
+binding_sha256 = "394e8b441a3c15e4bc52fe5702800958a4127156d86c94b2867f1d0b62df783b"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-32-daniel-8954f60d"
+locus = "Dan 9:15-20"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:d0b3ef2c7944402acdaed457d921aff389826a39dc2ec7ada6adc53ff9feadac"
+reason = "Bible text in English, read to establish what the composed Alleluia verse shares with Scripture and what it does not."
+
+[[sources]]
+id = "vulgate-alleluia-3-kings"
+binding_index = 106
+binding_sha256 = "3f8c539cdcbd171e8f3bee4fb053d21070c4a960481ce61f7aaafed2a05ec789"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-11-3-kings-fe6dadfe"
+locus = "3 Kgs 8:30-52"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:1c71e4298ffdadb00a2e0807e33648a7399b0d111b59f9180bf1971ed1c725ae"
+reason = "Bible text in Latin, read to establish what the composed Alleluia verse shares with Scripture and what it does not."
+
+[[sources]]
+id = "douay-alleluia-3-kings"
+binding_index = 107
+binding_sha256 = "bf27dd8da9984b3ccdd5f3174da110701d165e3fca0b7f2929e1a2468f05ba19"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-11-3-kings-d9087035"
+locus = "3 Kgs 8:30-52"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:fb541071169340125c0e6d0a506c9f70a7d0d37e8569292042ae42102f9c3fc6"
+reason = "Bible text in English, read to establish what the composed Alleluia verse shares with Scripture and what it does not."
+
+[[sources]]
+id = "vulgate-alleluia-2-paralipomenon"
+binding_index = 108
+binding_sha256 = "44d0a260502529e38cf4b0a90ee28916e578a647d145f9fee7020d39c3e1e37a"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-14-2-paralipomenon-3215c20c"
+locus = "2 Par 6:21-33"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:3797809559e9a4bd63ccacd9c470498e83bac1a95fdd38632ecdd5dde1ae03c9"
+reason = "Bible text in Latin, read to establish what the composed Alleluia verse shares with Scripture and what it does not."
+
+[[sources]]
+id = "douay-alleluia-2-paralipomenon"
+binding_index = 109
+binding_sha256 = "985ca0ba213b185e18a5376c9718b9161281f85b28b010c6d3e1225911cfe173"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-14-2-paralipomenon-6ae21cdf"
+locus = "2 Par 6:21-33"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:8bd377a3322f4bed36674a595167ace8cb55e329f7f9cf1a66c376340536ff8a"
+reason = "Bible text in English, read to establish what the composed Alleluia verse shares with Scripture and what it does not."
+
+[[sources]]
+id = "vulgate-alleluia-ecclesiasticus"
+binding_index = 110
+binding_sha256 = "00601066fa12474a360c49a18213a736d6a525d234f43ab60f7d37a75b4c9eff"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-26-ecclesiasticus-47e0c32c"
+locus = "Ecclus 5:8; 7:18"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:4684fa2aecac39a227241c498dc62c7533a1d2a760a7e2040f6ce6383ffa848e"
+reason = "Bible text in Latin, read to establish what the composed Alleluia verse shares with Scripture and what it does not."
+
+[[sources]]
+id = "douay-alleluia-ecclesiasticus"
+binding_index = 111
+binding_sha256 = "790c20c840868d8f9e20dcd74773375ed621bd683f6aedc1b2e4692de69dff5f"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-26-ecclesiasticus-c9d262f0"
+locus = "Ecclus 5:8; 7:18"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:3452d146cbe0f6865d02307cba892923e69b6ebdb18489b2dffee07628210ffb"
+reason = "Bible text in English, read to establish what the composed Alleluia verse shares with Scripture and what it does not."
+
+[[sources]]
+id = "vulgate-alleluia-isaias"
+binding_index = 112
+binding_sha256 = "6e093baa488829711ec57cd9fe0320d1ca018812d95f04d1140caca0ace9059e"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-27-isaias-0eb1c68d"
+locus = "Isa 63:15-64:12"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:c8ebe298666fd689c0132d046e7f8fa2dfd6c20878929f328179eceec44e8ef5"
+reason = "Bible text in Latin, read to establish what the composed Alleluia verse shares with Scripture and what it does not."
+
+[[sources]]
+id = "douay-alleluia-isaias"
+binding_index = 113
+binding_sha256 = "2063a68bb48c2c3ac8cf03b3badfd6d9a786e711189e09c224713c2ff80c2b3d"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-27-isaias-7c9a1228"
+locus = "Isa 63:15-64:12"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:41639d5457be3a0a6446fe59d3c59c7561aacfef7bc43089f650a7353452bbf8"
+reason = "Bible text in English, read to establish what the composed Alleluia verse shares with Scripture and what it does not."
+
+[[sources]]
+id = "anthony-advent-4-latin-2026-12-10"
+binding_index = 114
+binding_sha256 = "69f9d4206bcb96555afbc282437ab152497465c47137ea3f845ce7f466d9e3b1"
+source_id = "artifact.anthony-of-padua.sermons-for-sundays-and-festivals.2026-12-10-basilica-latin.advent-4-b6c59d5b"
+locus = "Sermones dominicales, Dominica IV de Adventu, sections 2, 6, 8 and 9"
+relationship = "direct-exegesis"
+disposition = "deferred"
+source_fingerprint = "sha256:0a50a0fab2b2775fc959dd4a827f0fc7bffbb22b9fce1778628a5c4aeab74d7d"
+scripture_extents = [{ token = "Luke", first_chapter = 3, first_verse = 2, last_chapter = 3, last_verse = 5 }, { token = "1Cor", first_chapter = 4, first_verse = 1, last_chapter = 4, last_verse = 2 }]
+missing_criteria = ["retained-text", "passage-record"]
+reason = "The 10 December state of the page rows anthony-advent-4-latin and anthony-advent-4-latin-2026-12-09 defer, read at sections 2 (its division of the Gospel at Luke 3:2 and 3:5 and of the Epistle at 1 Cor 4:1 and 4:5), 6 (Luke 3:4), 8 (1 Cor 4:1, then 4:2 on the faithful dispenser, joined to the Gospel's first clause, Luke 3:2-4, with its baptism of penance, 3:3) and 9 (Luke 3:5). The page's modern text and apparatus carry no reproduction grant, so it is restricted and no passage can be cut; a public-domain Latin witness of the sermon is still needed."
