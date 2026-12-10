@@ -29,8 +29,11 @@ a claim, and neither can a change to a refusal.
 Shared reference data -- `src/sources/bibles` and `src/sources/works`, which
 `_canon`, `_psalms` and `_deuterocanon` read -- is taken from the INVOKING
 checkout for both revisions, so the book index and the two concordances are one
-lens over both corpora. Where those paths differ between the revisions the tool
-says so, and the `sources` section reports the difference as its own case.
+lens over both corpora. Each revision is shown only the files it itself
+tracked there: a file added later (a superseding artifact beside the one an
+older loader globbed for) is not visible to the older loader. Where those
+paths differ between the revisions the tool says so, and the `sources` section
+reports the difference as its own case.
 
 What it compares
 ----------------
@@ -217,11 +220,19 @@ def load_revision(repo: Path, rev: str, workdir: Path) -> dict:
     """The corpus at `rev`, read by the loader at `rev`, as plain structure."""
     tree = workdir / rev.replace("/", "_")
     _extract(repo, rev, tree, "scripts", CHRONOLOGY)
+    # The invoking checkout's copy, but only of the files `rev` tracked there:
+    # a loader written before an artifact existed must not meet it. A
+    # superseding artifact beside its predecessor (two
+    # `deuterocanon-numbering-*` directories since 2026-12-01) otherwise
+    # refuses a loader that found its one table by globbing. Where a file
+    # both revisions track moved, the lens is still the invoking checkout's,
+    # and `shared_data_warnings` still says so.
     for shared in SHARED:
-        link = tree / shared
-        link.parent.mkdir(parents=True, exist_ok=True)
-        if not link.exists():
-            link.symlink_to(repo / shared)
+        for name in _blobs(repo, rev, shared):
+            source, link = repo / name, tree / name
+            if source.is_file() and not link.exists():
+                link.parent.mkdir(parents=True, exist_ok=True)
+                link.symlink_to(source)
     worker = tree / "_review_projection.py"
     worker.write_text(WORKER)
     done = subprocess.run([sys.executable, str(worker), str(tree / CHRONOLOGY)],
