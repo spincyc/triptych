@@ -21,8 +21,8 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "claude-advent4-known-issues-shared"
   criterion = "Each shared issue (the six inherited chronology test failures, WEB-006 and the Year B leaf's 2 Kings cell) is fixed where no GPT or Gemini file, inventory or pin changes, and every other one is recorded with the GPT or Gemini files it would move."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  evidence = ["PROJECT-WORK.md", "src/sources/chronology/composition.yaml", "src/sources/chronology/events.yaml", "scripts/chronology_review_diff.py", "scripts/_proper_chronology_page.py", "guidance/scripture-chronology.md"]
 
   [[deliverables.requirements]]
   id = "claude-advent4-known-issues-tlm"

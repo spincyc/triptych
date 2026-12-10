@@ -36,16 +36,47 @@ Done:
   meditations, omits their Scripture epigraphs, and the edition credits no
   translator. The corpus and register are regenerated; both checks pass.
 
-In hand:
-- The shared chronology data and scripts behind the six inherited test
-  failures, the 1962 leaf's WEB-006 (straight apostrophes printed as closing
-  quotation marks in the generated evidence notes) and the Year B leaf's
-  "2 Kings" passage cell, each measured against the maintainer's rule.
-- Then a `proper-study` revision run for each leaf: the 1962 leaf for
+- Shared chronology fixes, each measured against the maintainer's rule by a
+  live render of all 317 typed leaves before and after; no GPT or Gemini file,
+  inventory or pin changes:
+  - `506fc0f7bf`: `scripts/chronology_review_diff.py` reads each revision's
+    own works tree, and the cold-review manifest is regenerated (540 to 570
+    rows); RemediationTests pass. `Edition-Revision: none`.
+  - `080017b667`: the Lucan-account basis in `events.yaml` names Maas before
+    each quotation, and the quoted-basis test resolves a passage record with a
+    prose locus through its artifact's author and title; no rendered byte
+    changes. `Edition-Revision: none`. The drafted alternative, adding the
+    article artifact to the claim's sources, is held: it would move the
+    Claude, GPT and Gemini 1962 Advent I chronology records.
+  - `e0ae738eb4`: the Galatians composition label is again "A.D. 57 or 58",
+    which the Claude and GPT 1962 14th-16th Sundays after Pentecost snapshots
+    already print; their live pages return to it. BoundLeafTests pass.
+  - `f5c4f68426` (`Edition-Revision: none`) and `51230f75ec`: `orientation-v4`,
+    whose only leaves are the two Claude Advent IV leaves, is amended in place
+    (dated in `guidance/scripture-chronology.md` §14.1): a straight-quoted
+    source title prints with opening and closing marks (WEB-006), and a
+    postconciliar Passage cell prints 2 Samuel where the Douay name would name
+    another book. The shared Catholic Encyclopedia record is unchanged, since
+    GPT and Gemini bindings pin it.
+  - At `5093c66e5a` the full `test_chronology`, `test_workflow_chronology` and
+    page-test modules pass, with `check-proper-chronology-current`,
+    `check-generated-documents-current`, `check-source-graph`,
+    `check-catena-accounting` and `check-commentary-corpus`.
+- `5093c66e5a`: the Claude owner record for the postconciliar Fourth Sunday
+  of Advent describes the Solemn Blessing's second invocation from the Latin
+  ("steadfast in faith, rejoicing in hope and solicitous in charity"), no
+  longer one word from the approved English; the Year B chronology record is
+  regenerated.
+
+In hand, seeded at `0a520b77f3`:
+- `proper-study` v21 revision runs for each leaf: the 1962 leaf (run
+  `440bb05ac989b61b`, handoff
+  `workflows/reviews/claude-1962-04-second-revision-2026-12-10/HANDOFF.md`) for
   STU-018 and SYN-007 (the Alleluia verse's "every phrase ... in Scripture"),
-  and the Year B leaf for STU-021 to STU-023, SYN-010, WEB-004, RES-019,
-  RES-020 and the recorded observations (the Solemn Blessing's "active in
-  charity" among them).
+  and the Year B leaf (run `5b57cb77a7471c9a`, handoff
+  `workflows/reviews/claude-pc-s04-third-revision-2026-12-10/HANDOFF.md`) for
+  STU-021 to STU-023, SYN-010, WEB-004, RES-019, RES-020 and the recorded
+  observations. Interventions are recorded as one-line summaries.
 
 Held for their owners under the maintainer's rule: GPT's and Gemini's stale
 publication inventories, and the shared source records GPT leaves bind
