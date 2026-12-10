@@ -802,3 +802,40 @@ before converting because the publication has no alpha or hold disposition.
 **Not done.** No print export, no rendered inspection of the web reader, and
 no review of the revised concise study. The contribution record in
 `generation-metadata.tex` is unchanged, for the reason given at iteration 0.
+
+## Homily: proper-study `0b5aaace6f7454a3`, derive-homily, iteration 2 (2026-12-09)
+
+**Aligned with the revised study.** By `claude-opus-5-5` in a fresh Claude
+Code subagent (packet effort high), after the study's iteration 6 (WEB-001,
+WEB-002) and the concise study's iteration 3. No prior, carried or advisory
+finding was forwarded in the packet. One file changed, `homily/90-note.tex`;
+the spoken text, `publication.toml`, `proper-components.toml`, `homily.tex`,
+the studies and the research records are unchanged. The contribution record
+in `generation-metadata.tex` is unchanged, as at iteration 0.
+
+- **The speech.** It states the limit twice, each where the study keeps it:
+  "None of today's readings speaks of Mary's conception" in the opening, and
+  "These Fathers speak of the Annunciation" before the bull's step from the
+  eternal enmity to the first instant. It carries none of the restatements the
+  study cut, and its other steps are spoken in the preacher's own voice
+  without a disclaimer. Nothing in it is changed.
+- **The note.** Two restatements matching the ones the study and the concise
+  study cut are removed: "without connecting the psalm with Genesis or with
+  Mary" after Augustine on Psalm 97 (98):1, and "which the Fathers cited
+  comment on apart" after Gabriel's greeting set beside Ephesians 1:6. Both
+  connections remain in the note's list of what is the homily's or the
+  studies' own and no Father makes, so no inference is moved to a Father.
+  "Though Paul says `us'" stays with Ephesians 1:4, where the study keeps the
+  limit.
+- **Length.** Unchanged: 1,537 spoken words, an estimated 11.8 to 12.8
+  minutes at 130 to 120 words a minute. Not spoken aloud or timed, and the
+  revised note has not been reviewed.
+
+**Checks run (2026-12-09).** Passed: `tools/tpt document-types refresh
+--check`; `scripts/_proper_study.py check`, content phase, homily edition,
+source mode, date 2026-12-08, with the presentation, format, authority,
+orientation and orientation-v4 requirements; every `check-content-preflight`
+check of the homily edition, and `provenance-matches-run`; `check-proper-components
+--phase content --edition homily`; `document-schema check --phase content
+--run-gates` (no errors, three outputs); `check-generation-metadata`;
+`check-web-edition`. No scratch print build was made at this iteration.
