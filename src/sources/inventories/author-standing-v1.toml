@@ -1207,3 +1207,50 @@ standing_basis = "Franciscan friar and theologian. In the Vatican Basilica on th
 basis_sources = ["https://www.vatican.va/content/john-paul-ii/it/homilies/1993/documents/hf_jp-ii_hom_19930320_scoto-belanger.html", "https://www.vatican.va/content/benedict-xvi/en/audiences/2010/documents/hf_ben-xvi_aud_20100707.html", "https://www.newadvent.org/cathen/05194a.htm"]
 confession = "Catholic"
 notes = "'Doctor subtilis' is his 'traditional title' (Benedict XVI, 7 July 2010; the Catholic Encyclopedia's 'Surnamed DOCTOR SUBTILIS'), not a declaration as Doctor of the Church; he is a Blessed. His beatification is the Church's recognition (6 July 1991) and confirmation (20 March 1993) of the public cult paid him over the centuries."
+
+# ---------------------------------------------------------------------------
+# Liturgical-commentary authors the coverage test reported, added 2026-12-10
+#
+# `standing` and tools/tests/test_author_standing.py reported four registered
+# liturgical commentaries with no row; these rows give the three persons. The
+# fourth, the Commentary on the Proper Prayers of Advent, is the work of the
+# United States Conference of Catholic Bishops, a body and not a person; this
+# file has no row for an institution, and that case awaits the maintainer's
+# decision. The web pages were fetched whole with curl on 2026-12-10 and read
+# locally. The two books were fetched the same day from their artifacts'
+# source URLs, matched to the artifacts' SHA-256, and their title pages read
+# on page images.
+# ---------------------------------------------------------------------------
+
+[[persons]]
+id = "alessio-simmaco-mazzocchi"
+namespaces = ["alessio-simmaco-mazzocchi"]
+name = "Alessio Simmaco Mazzocchi"
+names = ["Alessio Simmaco Mazzocchi", "A. S. Mazzocchi", "Mazzocchi"]
+died = "12 September 1771"
+standing = "ecclesiastical-writer"
+standing_basis = "Canon of the cathedral of Naples and professor of Sacred Scripture, born 'nell’odierna Santa Maria Capua Vetere il 22 ott. 1684'. Cardinal Giuseppe Spinelli 'lo nominò canonico del duomo napoletano, assegnandogli inoltre la cattedra di Sacre Scritture presso la Regia Università'; the reigning house conferred on him the archbishopric of Lanciano, 'che egli rifiutò'. 'Tra il 1744 e il 1755 pubblicò a Napoli l’opera in tre volumi In vetus marmoreum sanctae Neapolitanae Ecclesiae kalendarium Commentarius, studio critico, storico, filologico su un calendario liturgico'; 'Il M. morì a Napoli il 12 sett. 1771' (Flavia Luise, 'MAZZOCCHI, Alessio Simmaco', Dizionario Biografico degli Italiani, vol. 72, 2008). No cause, beatification or canonization is recorded in this source. He is also a modern historian of the liturgy in this file's sense; an ecclesiastical writer comes first in its precedence."
+basis_sources = ["https://www.treccani.it/enciclopedia/alessio-simmaco-mazzocchi_(Dizionario-Biografico)/"]
+confession = "Catholic"
+
+[[persons]]
+id = "joseph-husslein"
+namespaces = ["joseph-husslein"]
+name = "Joseph Husslein"
+names = ["Joseph Husslein", "Joseph Husslein, S.J.", "Joseph Casper Husslein", "Husslein"]
+died = "19 October 1952"
+standing = "ecclesiastical-writer"
+standing_basis = "Jesuit priest and sociologist, born in Milwaukee on 10 June 1873 (the page prints 'June l0, 1873'); in 1891 'he joined the Society of Jesus at St. Stanislaus Seminary in Florissant, Missouri'; 'Husslein was ordained a priest in 1905'; 'He was named associate editor of America in 1911, where he labored until 1927'; 'Husslein died on October 19, 1952 of a stroke' (Saint Louis University Archives, agent record 'Husslein, Joseph Casper, S.J.'). Christ the King is 'By the Reverend Joseph Husslein, S.J.', published by The America Press, New York, with the nihil obstat of Arthur J. Scanlan, S.T.D., censor librorum, and the imprimatur of Patrick Cardinal Hayes, Archbishop of New York, dated 20 September 1926 (its title page and verso, read on the page images of the library's facsimile). No cause, beatification or canonization is recorded in these sources."
+basis_sources = ["https://archives.slu.edu/agents/people/350", "artifact.joseph-husslein.christ-the-king.america-press-1926-seventh-printing.facsimile-473775a5"]
+confession = "Catholic"
+
+[[persons]]
+id = "patrick-l-murphy"
+namespaces = ["patrick-l-murphy"]
+name = "Patrick Laurence Murphy"
+names = ["Patrick Laurence Murphy", "Patrick L. Murphy", "Rev. Patrick L. Murphy"]
+died = "18 March 2007"
+standing = "ecclesiastical-writer"
+standing_basis = "Priest of Sydney and later bishop, 'Born on 28 October 1920 in Eastwood (NSW)'; 'He was ordained priest on 22 July 1944 in St Mary's Cathedral Sydney'; on the staff of St Patrick's College, Manly, from 1949 'until the end of 1973 teaching Dogmatic Theology'; consecrated auxiliary bishop of Sydney on 22 January 1977, installed as the first Bishop of Broken Bay on 28 May 1986, retired on 9 July 1996; 'Bishop Patrick Laurence Murphy passed away peacefully on 18 March 2007' (Catholic Diocese of Broken Bay, 'Bishop Patrick Murphy'). Catholic-Hierarchy gives the same dates ('born 28 Oct 1920, died 18 Mar 2007'). The 1960 book's title page reads 'EDITED BY REV. PATRICK L. MURPHY ST. PATRICK'S COLLEGE, MANLY', with a nihil obstat and the imprimatur of the vicar general of Sydney dated 6 December 1960, and the posthumous re-publication is dedicated 'to the memory of its author The Most Reverend Patrick Laurence Murphy DD', 1920-2007 (read on the page images of the library's artifact). No cause, beatification or canonization is recorded in these sources."
+basis_sources = ["https://www.bbcatholic.org.au/about/history/past-bishops/bishop-patrick-murphy", "https://www.catholic-hierarchy.org/bishop/bmurphypl.html", "artifact.patrick-l-murphy.new-rubrics-of-the-roman-breviary-and-missal.sydney-1960.memorial-republication-scan-pdf-a519a5cf"]
+confession = "Catholic"
