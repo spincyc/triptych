@@ -839,3 +839,66 @@ check of the homily edition, and `provenance-matches-run`; `check-proper-compone
 --phase content --edition homily`; `document-schema check --phase content
 --run-gates` (no errors, three outputs); `check-generation-metadata`;
 `check-web-edition`. No scratch print build was made at this iteration.
+
+## Install-publication: proper-study `0b5aaace6f7454a3`, install-publication, iteration 0 (2026-12-09)
+
+Recorded by `claude-opus-5-5` in a fresh Claude Code subagent (packet effort
+high). No prior, carried or advisory finding was forwarded. No prose, evidence
+record, component manifest, entrypoint or generation record was changed.
+
+**Completed reviews.** From the run's engine state. The SHA-256 is that of the
+accepting result. Every one of the run's 72 recorded result files still has its
+recorded hash, and the five review seals, recomputed in source mode with the
+pipeline's own seal commands before this stage's edits, equal the inputs the
+accepting reviews sealed.
+
+| Review | Iterations and dispositions | Accepting result SHA-256 |
+| --- | --- | --- |
+| Research review | 0 changes required; 1 changes required; 2 pass; 3 changes required; 4 pass | `0088b236dd84ced35ac56b04477f23db77abb1228862a6fa5d03989f4d66a7a8` |
+| Study review | 0 changes required (routed to research); 1, 2 and 3 changes required; 4 pass; 5 pass; 6 pass | `18afeadcc0b35a45dc8109f2698bf6ffc562405c74963a957b91e90b0ea88d58` |
+| Synthesis review | 0 changes required (routed to the study); 1 changes required; 2 pass; 3 pass | `40a2955c74760610c923dccdb5305c1712b18959b9e53a536348702d8e17057d` |
+| Homily review | 0 changes required; 1 pass; 2 pass | `1eb588648c4fa64c9eb816069428cfbbe915e46db78494b558f8eb50b20f13b0` |
+| Artifact gates | 0 pass; 1 pass | `8d6a7c139b783c8489d67a5012f7cc8e3099b15e615f90603c523961611646cd` |
+| Web review | 0 changes required (routed to the study); 1 pass | `cec09e7b3fd55e4845e50640519d24efd63fc892082af661cbf2c19cc489a970` |
+
+Research reviews 3 and 4 re-reviewed the research after the host's role
+correction of the ICEL antiphonary binding (commit `02c3e42393`), which study
+review 0 found had left the accepted research seal stale; review 4 passed. Study review 5 judged the SYN-001
+repair, and study review 6 the WEB-001 repair; synthesis review 3 and homily
+review 2 judged the companions brought into line after it, and web review 1
+passed the repaired conversion. The engine holds one accepted finding, RES-016,
+from research review.
+
+**Web edition.** A fresh conversion of the study from current sources is
+byte-identical to the reviewed one (SHA-256
+`7d22a31102f5959013fc25947c101bb6f328b2b13902a1ec335bd55e3b6d57fd`, as in
+`research/web-artifact.json`). The derived revision stamps from committed
+sources are 2026-12-10T02:40:24Z (study), 2026-12-10T02:58:27Z (concise study)
+and 2026-12-10T03:13:48Z (homily). `web-edition.toml` records web review 1 as
+the study reader's inspection. No review of the synthesis and homily
+conversions ran, so those readers are converter-verified only.
+
+**Release records and catalog.** `make add-publication` created the three
+release records (study, `-synthesis`, `-homily`), each `alpha` under
+`perpetual-public-repository-2026`. In `library/novus-ordo-liturgy.md`, the
+Claude cell of the PC-G03 row under "Solemnities never celebrated on a Sunday",
+until now `Planned`, links the three readers, and the page has one `claude:`
+marker for the leaf, GPT being the primary provider. The row's ChatGPT and
+Gemini cells are unchanged; no other row or marker changed. No PDF was built or
+linked.
+
+**Checks run before the shared records were refreshed.** `tools/tpt
+web-edition check --leaf`: three readers convert with every fidelity audit.
+`scripts/_proper_study.py check`, publication phase, with the options of the
+publication gate: passed. `make check-web-editions`: passed.
+
+**Shared records.** The Claude publication inventory, its classification
+review, the browser-product descriptor and the release bindings are refreshed
+after this entry is written, because some of them bind this file. The stage's
+result reports their outcomes.
+
+**Standing findings.** No blocking finding stands. The advisories and
+observations of the passing reviews are in
+`evaluations/blocking-findings-v1.toml`.
+
+**Print.** No export was requested. No PDF was built or inspected.

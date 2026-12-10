@@ -54,6 +54,7 @@ Season boundaries follow [The liturgical year in the United States](https://www.
 Each Sunday occupies one row across the three-year Lectionary cycle; available editions name their cycle (Year A, Year B, or Year C), and unlisted cycles are planned.
 
 <!-- triptych-publication-id: liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-r07-all-saints-abc -->
+<!-- triptych-publication-id: claude:liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc -->
 <!-- triptych-publication-id: claude:liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s01-first-sunday-of-advent-year-b -->
 <!-- triptych-publication-id: claude:liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b -->
 <!-- triptych-publication-id: claude:liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b -->
@@ -182,4 +183,4 @@ Fixed-date solemnities of the General Calendar, the same in every cycle (Years A
 | --- | --- | --- | --- | --- |
 | PC-G01 | **Saint Joseph, Spouse of the Blessed Virgin Mary** | Planned | Planned | Planned |
 | PC-G02 | **Annunciation of the Lord** | Planned | Planned | Planned |
-| PC-G03 | **Immaculate Conception of the Blessed Virgin Mary** | Planned | Planned | Planned |
+| PC-G03 | **Immaculate Conception of the Blessed Virgin Mary** | Planned | [Full Study Guide](../web/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc.html) · [Synthesis](../web/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc-synthesis.html) · [Homily](../web/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc-homily.html) | Planned |

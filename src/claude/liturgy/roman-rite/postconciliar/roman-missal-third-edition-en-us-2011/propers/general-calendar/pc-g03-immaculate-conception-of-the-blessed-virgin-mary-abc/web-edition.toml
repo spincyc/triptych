@@ -4,3 +4,6 @@ document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-20
 eligibility = "eligible"
 blocking_constructs = []
 reviewed = "2026-12-09"
+inspected = "2026-12-09"
+inspected_by = "Anthropic Claude (claude-opus-5-5): proper-study v21 run 0b5aaace6f7454a3 independent web-review iteration 1"
+inspection = "Iteration 1, a fresh cold reviewer, passed the study reader's conversion of current canonical sources with no blocking or advisory finding, after iteration 0 had required the WEB-001 repair of the study. The engine sealed as its review inputs the study's current source identities and the conversion it judged (conversion SHA-256 7d22a31102f5959013fc25947c101bb6f328b2b13902a1ec335bd55e3b6d57fd, as in research/web-artifact.json). Its three observations, kept in evaluations/blocking-findings-v1.toml, concern the generated Scriptural Date and Location table and evidence notes, a shared passage record's quotation marks, and site sidebar chrome it could not re-check in its scratch preview; none is this leaf's prose. At installation the conversion was reconverted from current sources with tools/web-edition and every converter fidelity audit, reproducing the reviewed bytes, and the sealed review inputs still matched. The synthesis and homily readers and all PDFs were outside this inspection."
