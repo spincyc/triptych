@@ -306,3 +306,231 @@ No scratch PDF build was made at this iteration.
 
 **Checks not passed, with cause.** `tools/document-schema check` reports that
 `synthesis.tex` does not yet exist, as at iterations 0 to 3.
+
+## Expansive study: proper-study `0b5aaace6f7454a3`, author-study, iteration 5 (2026-12-09)
+
+**Revised.** The blocking finding of the synthesis review that routed to the
+study (SYN-001, which also clears the standing advisory STU-034). One section
+file changed: `40-full-of-grace-redemption.tex`. The manifests, research
+records, generated files and the concise study are unchanged.
+
+- **The rule and its exceptions (SYN-001).** The opening paragraph of the
+  Bernard–Aquinas subsection no longer says, in the study's voice, that every
+  child of Adam but Christ is born into the condition of Genesis 3. It now says
+  that the descendants of the first parents are conceived in that condition,
+  that Christ was conceived free of it, and that the prayers say God kept Mary
+  alone of the rest from it. The question is placed at conception, as in the
+  definition, the Collect and the Prayer after Communion, and Bernard's premise
+  is left to Bernard.
+
+**Substantive word count.** About 12,000 words on the same measure as
+iteration 0. The appendices are unchanged at about 1,800 words.
+
+**Checks run on the revised sources (2026-12-09).** Passed:
+`tools/tpt document-types refresh --check`; the content-phase check of
+`scripts/_proper_study.py` for the research edition with presentation,
+format, authority and orientation-v4 requirements;
+`tools/check-proper-components` (content phase); `tools/tpt web-edition`
+conversion to the run's author-study web probe for this iteration (twelve
+`proper-*` anchors, each once); `tools/check-web-edition`; and every
+content-preflight check for the research edition, with provenance-matches-run.
+No scratch PDF build was made at this iteration.
+
+**Checks not passed, with cause.** `tools/document-schema check` reports that
+`homily.tex` does not yet exist; the concise study's draft is in the working
+tree and the homily is not yet derived.
+
+## Concise study: proper-study `0b5aaace6f7454a3`, derive-synthesis, iteration 0 (2026-12-09)
+
+**Written.** The concise study from the accepted expansive study (study review
+iteration 4, PASS): `[document.synthesis]` in `publication.toml` (metadata
+fields; `opening` region with the `inventory` and `overview` components; `body`
+region with `themes`, a page break, `commentary` and `synthesis-apparatus`),
+and five section files under `synthesis/`. `synthesis.tex` and
+`generated/scriptural-date-location-page.tex` were produced by
+`tools/tpt document-types refresh`, not by hand. `proper-components.toml` is
+unchanged: its synthesis-only components and the `chronology-page` component
+with both chronology references were already declared.
+
+**Scope of the concise study.**
+
+- Page 1: the twelve appointed texts in the shared `properinventory` form,
+  grouped by part of the Mass, with the solemn blessing marked optional and its
+  alternative named; then the four overview rows in `conciseoverview`.
+- Page 2: the generated Scriptural Date and Location page.
+- Pages 3–4: The Propers: Themes and Movement, in the order of the Mass, with
+  the study-translation notice at the first Scripture quotation.
+- From page 5: four sections organized by question, not by interpretation:
+  the woman of Gn 3:15 (pronoun and verb, the three readers of the feminine,
+  the Eve–Mary comparison, Gn 3:20 given to Mary by Chrysologus and to the
+  Church by Bede, Chrysologus's "pledged in the womb" and Mita's inference, the
+  bull's argument); "full of grace" and Eph 1:4–6 (the three answers of
+  Augustine, Chrysostom and Jerome kept as a real disagreement, and the three
+  interpretations' different inferences from the verse); the Bernard–Aquinas
+  objection, Bede's cleansing at the Annunciation, and the prayers' account of
+  preservation as redemption; the two antiphons (Jerome, Augustine, Ambrose's
+  type, Bede and Jerome on Malachi), with the entrance antiphon and the sun of
+  justice compared across all three interpretations; and the Prayer after
+  Communion and the moral and anagogical senses compared.
+- Terminal apparatus: Appendix: Scope and Qualifications (celebration and
+  edition, the study-translation notice with the Gn 3:15 and Lk 1:28
+  differences, the prayers described and not reproduced, source and rights
+  limits, connections between texts as drawn from each Father's own passage),
+  References (29 entries, every one cited in the concise prose), and the
+  type's revision and rights colophon.
+
+**Precision carried from the study's standing advisories.** The concise prose
+does not repeat the study sentences that STU-033 to STU-036 report. It makes no
+claim about Augustine and Genesis on Ps 97 (STU-033). The redemption question
+says that the descendants of the first parents are conceived in their
+condition, that Christ was conceived free of it, and that the prayers say God
+kept Mary alone of the rest from it (STU-034). Each limit on the Fathers is
+stated once, at the claim it bounds (STU-035). The difficulty of the Communion
+antiphon is stated as the texts raise it, without an imagined objector or a
+question of lawfulness (STU-036). The research advisories are also respected:
+Chrysostom's 1:6 reasoning is given in his order (RES-021); Jerome is not said
+to leave the sun of justice unnamed (RES-022); and the Preface's reason, a
+worthy Mother for the Son, is kept apart from the Collect's ground, the Son's
+foreseen death (RES-023). The study's comparison sentence that the first and
+third interpretations "rest chiefly on the Lectionary and the antiphons" is not
+carried over, because the third also rests on the Preface; the concise study
+says which texts each interpretation rests on. No new source or claim was
+added; every attribution and quotation was checked against the study's text.
+
+**Substantive word count.** About 5,900 words: about 530 on page 1 (inventory
+and overview), about 1,390 in Themes and Movement and about 4,000 in the
+developed commentary. The apparatus adds about 860 words.
+
+**Checks run on the final sources (2026-12-09).** Passed:
+`tools/tpt document-types refresh --check`; the synthesis content check of
+`scripts/_proper_study.py` with presentation, format, authority, orientation
+and orientation-v4 requirements; `tools/check-proper-components --phase content
+--edition synthesis`; every synthesis content-preflight check of the
+`synthesis-preflight` gate (references-used, identifiers-resolve,
+bindings-valid, restricted-not-reproduced, relation-coverage,
+unquoted-not-quoted, structural-meta-labels, house-voice, section-references,
+chronology-record-current, chronology-annotations-current,
+chronology-claims-supported and provenance-matches-run); conversion of the
+synthesis companion reader from `synthesis.tex` with the converter's own
+edition selection and audits; and `tools/check-web-edition` for the leaf. A
+scratch pdfLaTeX build with a placeholder revision stamp, outside the print
+tooling, set 11 pages with no TeX errors, no overfull boxes and settled
+references. Its auxiliary file placed the inventory and overview markers on
+page 1, the chronology markers on page 2, themes from page 3 to page 4 and the
+commentary start on page 5, and the colophon on the final page with the
+References. It is not a print proof.
+
+**Checks not passed, with cause.** `tools/document-schema check` and the
+all-editions component and web-edition checks stop on the missing
+`homily.tex`, which the homily stage writes.
+
+**Not done.** No print export, no rendered inspection of the web reader, and
+no review of the concise study. The contribution record in
+`generation-metadata.tex` is unchanged: this stage ran with the same model,
+effort and client as the declared contribution, and the rule against an exact
+duplicate declaration applies.
+
+## Concise study: proper-study `0b5aaace6f7454a3`, derive-synthesis, iteration 1 (2026-12-09)
+
+**Revised.** The two blocking findings of the synthesis review that routed to
+the concise study (SYN-002 and SYN-003). Two section files changed:
+`synthesis/20-commentary.tex` and `synthesis/10-themes.tex`. The manifests,
+the generated files, the expansive study and the research records are
+unchanged.
+
+- **The three interpretations introduced (SYN-002).** The commentary now
+  opens with a short section, "Three Interpretations and Their Questions",
+  which carries the `commentary:start` marker. It names each interpretation
+  by its order, says which text it begins from, the question it asks, the
+  texts it rests on and what it finds (Mary as the new Eve and the fall
+  reversed; preservation as redemption given in advance, against the
+  difficulty Aquinas raised and Bernard's opposition to the feast; Mary as
+  the beginning of the Church). It then names the three section headings that
+  take up those questions in the same order. The Gn 3:20 paragraph now says
+  "the first" and "the third" interpretation, so the interpretations are
+  called by the same ordinal names throughout. The arguments of the
+  commentary are unchanged. Every element of the introduction is taken from
+  the study's opening, lane introductions and comparison table.
+- **Attributions restored (SYN-003).** (a) Themes, Annunciation paragraph:
+  the bull is no longer said to make Justin's and Irenaeus's reading of
+  Gn 3:15 its own. It now reports that "the Fathers and writers of the
+  Church" saw the Redeemer and his Mother designated together in the verse,
+  and concludes from the "eternal enmity" that she was never under the
+  serpent's power. Checked in the Murphy 1855 English, the Gn 3:15
+  paragraph. (b) Commentary, the prayers' account of preservation: Augustine
+  is said to call the psalm's salvation Christ himself, and the sentence now
+  adds that he does not speak of Mary there and that the link to the
+  Collect's foreseen death is drawn from the prayer, as in the study.
+  Checked in the Latin of *Enarrationes in Psalmos* 97.2 (*Notum fecit
+  Dominus salutare suum. Ipsa dextera, ipsum brachium, ipsum salutare Dominus
+  noster Jesus Christus*).
+
+**Substantive word count.** About 6,300 words on this iteration's count:
+about 560 on page 1 (unchanged), about 1,410 in Themes and Movement and about
+4,350 in the developed commentary, of which about 290 are the new
+introduction. The apparatus is unchanged.
+
+**Checks run on the revised sources (2026-12-09).** Passed:
+`tools/tpt document-types refresh --check`; the synthesis content check of
+`scripts/_proper_study.py` with presentation, format, authority, orientation
+and orientation-v4 requirements; `tools/check-proper-components --phase
+content --edition synthesis`, also with the scratch build's auxiliary file;
+every synthesis content-preflight check, with provenance-matches-run; and
+`tools/check-web-edition` for the leaf. A scratch pdfLaTeX build with a
+placeholder revision stamp, outside the print tooling, set 12 pages with no
+TeX errors and no overfull boxes. Its auxiliary file placed the inventory and
+overview markers on page 1, the chronology markers on page 2, themes from
+page 3 to page 4 and the commentary start on page 5. It is not a print proof.
+
+**Not done.** No print export, no rendered inspection of the web reader, and
+no review of the revised concise study. The contribution record in
+`generation-metadata.tex` is unchanged, for the reason given at iteration 0.
+
+## Concise study: proper-study `0b5aaace6f7454a3`, derive-synthesis, iteration 2 (2026-12-09)
+
+**Revised.** The one blocking finding of the synthesis review that routed to
+the concise study (SYN-007), with four of the standing advisories. Three
+section files changed: `synthesis/20-commentary.tex`,
+`synthesis/10-themes.tex` and `synthesis/05-overview.tex`. The manifests, the
+generated files, the expansive study and the research records are unchanged.
+
+- **Self-description removed (SYN-007).** In "Three Interpretations and Their
+  Questions" the opening sentences about "the pages that follow" and the
+  paragraph listing the next three section titles, the comparison method and
+  the last section's subject were deleted; the section now opens with the
+  first interpretation and keeps its three paragraphs unchanged. The section
+  headings are unchanged. The closing paragraph of the commentary keeps only
+  the sentence on what the three interpretations agree about; the three
+  sentences repeating what each "rests on" and "finds" were cut. No argument
+  of the commentary changed.
+- **Advisories cleared.** SYN-004: the overview's Literal row now says that
+  the antiphons take Isaiah's words of Zion and the psalm's praise of the
+  city of God and sing them of Mary. SYN-005: the entrance-antiphon paragraph
+  now opens on how each interpretation reads the clothed speaker; the
+  sentence on Bede's sun in the second interpretation now says that it speaks
+  of grace received at the Annunciation, not at her conception, as the
+  study's second interpretation says; the chiastic sentence closing the
+  Prayer after Communion paragraph of the themes pages was cut. SYN-008: the
+  Ephesians 5:27 phrase in the themes pages' Preface paragraph is no longer
+  in quotation marks. SYN-006 was left: the study gives no date or
+  description of either Vulgate edition from which a gloss could be derived.
+
+**Substantive word count.** About 6,150 words on this iteration's count:
+about 570 on page 1, about 1,400 in Themes and Movement and about 4,190 in
+the developed commentary. The apparatus is unchanged.
+
+**Checks run on the revised sources (2026-12-09).** Passed:
+`tools/tpt document-types refresh --check`; the synthesis content check of
+`scripts/_proper_study.py` with presentation, format, authority, orientation
+and orientation-v4 requirements; `tools/check-proper-components --phase
+content --edition synthesis`, also with the scratch build's auxiliary file;
+every synthesis content-preflight check, with provenance-matches-run; and
+`tools/check-web-edition` for the leaf. A scratch pdfLaTeX build with a
+placeholder revision stamp, outside the print tooling, set 12 pages with no
+TeX errors and no overfull boxes. Its auxiliary file placed the inventory and
+overview markers on page 1, the chronology markers on page 2, themes from
+page 3 to page 4 and the commentary start on page 5. It is not a print proof.
+
+**Not done.** No print export, no rendered inspection of the web reader, and
+no review of the revised concise study. The contribution record in
+`generation-metadata.tex` is unchanged, for the reason given at iteration 0.

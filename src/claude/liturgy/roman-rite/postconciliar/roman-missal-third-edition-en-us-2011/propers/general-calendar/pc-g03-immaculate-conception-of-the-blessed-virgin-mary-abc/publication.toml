@@ -23,3 +23,18 @@ apparatus = [
   { component = 'scope' },
   { component = 'references' },
 ]
+
+[document.synthesis]
+pdftitle = "The Immaculate Conception of the Blessed Virgin Mary: A Concise Study of the Mass (Roman Missal, Third Edition)"
+pdfsubject = "Three interpretations of the readings, chants and prayers of the Solemnity of 8 December in the Roman Missal, Third Edition (United States), compared with the Fathers and saints"
+subtitle = "A Concise Study of the Readings and Prayers of the Mass"
+opening = [
+  { component = 'inventory' },
+  { component = 'overview' },
+]
+body = [
+  { component = 'themes' },
+  '\clearpage',
+  { component = 'commentary' },
+  { component = 'synthesis-apparatus' },
+]

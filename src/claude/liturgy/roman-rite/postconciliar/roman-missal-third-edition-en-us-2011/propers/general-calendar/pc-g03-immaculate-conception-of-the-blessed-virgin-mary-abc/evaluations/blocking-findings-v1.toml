@@ -49,13 +49,13 @@ provider = "claude"
 run_id = "0b5aaace6f7454a3"
 workflow = "proper-study"
 workflow_version = 21
-stage = "study-review"
-iteration = 5
+stage = "synthesis-review"
+iteration = 2
 disposition = "PASS"
-standing = 3
+standing = 0
 accepted_count = 0
-advisory_count = 9
-observation_count = 3
+advisory_count = 10
+observation_count = 4
 
 [[stages]]
 stage = "research-review"
@@ -83,42 +83,15 @@ observation_count = 0
 
 [[stages]]
 stage = "synthesis-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
+iteration = 2
+disposition = "PASS"
 run_id = "0b5aaace6f7454a3"
 workflow = "proper-study"
 workflow_version = 21
-standing = 3
+standing = 0
 accepted_count = 0
-advisory_count = 3
-observation_count = 3
-
-[[findings]]
-stage = "synthesis-review"
-id = "SYN-001"
-severity = "blocking"
-location = "sections/40-full-of-grace-redemption.tex lines 135-138 (expansive study, opening paragraph of 'The objection of Bernard and Thomas Aquinas'); the standing advisory STU-034"
-problem = "The study says in its own voice: 'Every child of Adam except her Son is born into the condition that Genesis 3 describes, and the prayers of this Mass say that she alone of them was kept from it.' The first clause makes Christ the only exception and so counts Mary among those who fall under the condition, which is exactly what the solemnity's dogma denies. The second clause then says she was kept from it. The sentence contradicts itself on the very point the feast defines. It also puts the question at birth, although the definition ('at the first instant of her conception'), the Collect and the Prayer after Communion speak of her conception. Two paragraphs later the study itself reports (lines 146-147 and 159-161) that Bernard held her birth holy, as Jeremiah's and John the Baptist's were, and Aquinas held the same. So 'every child of Adam except her Son is born into' it is false even on the Doctors' account that the paragraph introduces. The clause also restates Bernard's own premise in Letter 174 ('He being excepted, all the children of Adam are in the same case') as the study's fact, before the objection has been put. A reader of the expansive study meets a confused statement of what the Church defines. The concise study already states it correctly (synthesis/20-commentary.tex lines 171-174)."
-required_result = "Rewrite the sentence so that the general rule concerns conception and both exceptions stand without contradiction. For example: 'In the first reading the man and the woman hide from God after their sin, and their descendants are conceived in that condition. Christ was conceived free of it, and the prayers of this Mass say that God kept Mary alone of the rest from it.' Another option is to give the universal to Bernard as his premise ('Bernard held that, Christ excepted, every child of Adam is conceived in sin'). The study's own voice must not count Mary among those who contract the condition, and must not place the question at birth."
-repair_target = "study"
-
-[[findings]]
-stage = "synthesis-review"
-id = "SYN-002"
-severity = "blocking"
-location = "synthesis/20-commentary.tex lines 1-4, where the commentary begins and no interpretation is introduced; the references that depend on it at lines 74-79, 158-169, 171, 232-237, 265-266, 272-276, 288-293 and 309-348; and synthesis/05-overview.tex and synthesis/10-themes.tex, which never mention the interpretations"
-problem = "The concise study never tells its reader that it compares three interpretations or what question each one asks. The overview, the themes pages and the start of the commentary are silent. The first mention is 'Here two of the interpretations part' (line 75). It is followed by 'the interpretation of Mary as the new Eve' and 'the interpretation of Mary as the beginning of the Church' (lines 76-78), names that appear nowhere else in the concise; 'new Eve' occurs only at line 76. From line 159 on, the prose says 'the first', 'the second' and 'the third', and the reader has to guess that these follow the order of the section headings. Those headings do not carry the names used at lines 76-78 (the third is 'Zion's Praise Sung of Mary'). Only the closing paragraph (lines 341-348) says what each interpretation rests on and what it finds. So the reader uses the alternatives before learning them, throughout the commentary. Only the expansive study's opening (sections/00-opening.tex lines 35-49) introduces them, so the concise cannot be understood without the long study. That is weak pedagogical order, and the profile's test fails: a reader should understand the alternatives without opening the long work."
-required_result = "Before the first comparison, introduce the three interpretations in the concise's own prose, each with its question and the texts it starts from. Then name them the same way every time, either matching the section titles or giving each section a title that carries its interpretation's name. For example, at the head of the commentary: 'Three interpretations of this Mass are compared below. The first begins from Genesis 3:15 and asks who the woman is whom God sets at enmity with the serpent; it finds Mary as the new Eve. The second begins from \"full of grace\" and \"holy and unspotted\" and asks how one kept from every stain can still be redeemed by Christ. The third begins from the two antiphons and asks why words Scripture speaks of Zion are sung of Mary; it finds in her the beginning of the Church.' Then use those same names at lines 75-78 and later. Leave the commentary's arguments as they are."
-repair_target = "synthesis"
-
-[[findings]]
-stage = "synthesis-review"
-id = "SYN-003"
-severity = "blocking"
-location = "synthesis/10-themes.tex lines 79-85 (lines 83-84 in particular); synthesis/20-commentary.tex lines 214-219 (lines 217-219 in particular)"
-problem = "In two places the compression credits a Father with what the expansive study keeps as its own inference or as the bull's. (a) Themes, lines 79-85: 'Justin Martyr and Irenaeus set this scene beside the fall ... These Fathers speak of the Annunciation. Pius IX, in the bull of 1854, makes their reading of Genesis 3:15 his own.' Here 'their' refers to Justin and Irenaeus. Justin quotes no verse of Genesis 3, as the concise itself says at 20-commentary.tex line 56. The bull's Genesis 3:15 paragraph (Murphy 1855) reports what 'the Fathers and writers of the Church' taught in general. The study (sections/30-new-eve-enmity.tex lines 159-161) says that 'Pius IX reports the Fathers' reading of Genesis 3:15' only after it has shown that the Eve-Mary Fathers speak of the Annunciation. The compressed sentence turns Justin into a reader of Genesis 3:15 whose reading the bull adopted, and it contradicts the concise's own commentary. (b) Commentary, lines 214-219: after 'the grace that saved her was the grace of her Son's death', the concise goes on: 'Augustine, on the psalm of the day, names that salvation: \"The right hand itself, the arm itself, the salvation itself, is our Lord Jesus Christ\"'. In Enarrationes 97.2 (Latin checked: verse 2, 'Notum fecit Dominus salutare suum') Augustine names the salvation the Lord made known to the nations, and he says nothing of Mary. The study (sections/40-full-of-grace-redemption.tex lines 215-221) keeps the bound: 'Augustine says nothing of Mary here. But the Son whom he calls the psalm's salvation is the Son whose foreseen death, in the Collect, preserved her.' The concise drops that qualification and puts the study's link into Augustine's mouth. Both are compressions that add to the evidence without saying so."
-required_result = "Restore each Father's own claim and mark the link as the study's. (a) For example: 'These Fathers speak of the Annunciation. Pius IX, in the bull of 1854, reports that the Fathers saw the Redeemer and his Mother designated together in Genesis 3:15, and concludes that the Virgin, in \"eternal enmity\" with the serpent, was never under its power.' Do not make Justin a reader of Genesis 3:15. (b) For example: 'Augustine, on the psalm of the day, calls the psalm's salvation Christ himself: \"The right hand itself, the arm itself, the salvation itself, is our Lord Jesus Christ\" (Enarrationes in Psalmos 97.2). He does not speak of Mary there; the Son he names is the Son whose foreseen death, in the Collect, preserved her.' Check every rewritten attribution against its locus."
-repair_target = "synthesis"
+advisory_count = 4
+observation_count = 4
 
 [[advisories]]
 stage = "research-review"
@@ -170,39 +143,52 @@ required_result = "Report Ambrose's reasoning as he gives it. For example: 'Mary
 
 [[advisories]]
 stage = "synthesis-review"
-id = "SYN-004"
-severity = "advisory"
-location = "synthesis/05-overview.tex lines 8-9 (Literal row)"
-problem = "The Literal row says 'The antiphons sing of Zion clothed by God and of the glory of the city of God.' As sung, the Communion antiphon says 'Glorious things are said of thee, Mary': it puts Mary where the psalm has the city, as the inventory (00-inventory.tex lines 19-21) and the themes pages (lines 106-108) say. The entrance antiphon names no Zion. It is the source verses, Isaiah 61:10 and Psalm 87 (86):3, that speak of Zion, so the row misdescribes what the antiphons themselves sing."
-required_result = "Name the source verses as the subject. For example: 'The antiphons take Isaiah's words of Zion clothed by God and the psalm's praise of the city of God, and sing them of Mary.'"
-
-[[advisories]]
-stage = "synthesis-review"
-id = "SYN-005"
-severity = "advisory"
-location = "synthesis/20-commentary.tex line 272 and lines 290-291; synthesis/10-themes.tex lines 117-118"
-problem = "There are three isolated register lapses, each a different form. (i) Line 272, 'The entrance antiphon serves each interpretation differently': the text 'serves' the interpretations, which says nothing about what the antiphon says. (ii) Lines 290-291, 'The second cites Bede's sentence among the Fathers' words on her grace at the Annunciation': this reports where the study filed a quotation rather than what Bede's sentence shows in that interpretation. (iii) Themes lines 117-118, 'What the communicants ask as healing, she received as preservation': a chiastic restatement of the two sentences before it."
-required_result = "(i) 'Each interpretation reads the entrance antiphon's clothed speaker in its own way.' (ii) For example: 'In the second, Bede's sentence stands with his \"Truly she was full of grace\": the light she received is the grace of the Annunciation, not of her own conception.' (iii) Cut the sentence, or replace it with a plain statement of the relation: 'She was kept from the fault whose wounds the communicants ask to have healed.'"
-
-[[advisories]]
-stage = "synthesis-review"
 id = "SYN-006"
 severity = "advisory"
-location = "synthesis/00-inventory.tex lines 20-21; synthesis/10-themes.tex lines 44-45; synthesis/20-commentary.tex lines 18-20"
-problem = "The first interpretation's argument at Genesis 3:15 turns on what the Clementine Vulgate and the Nova Vulgata read. The concise relies on both names without ever saying what either book is. The first appears unexplained in the themes pages (line 44); the second appears on page 1 (inventory line 21) and again at commentary line 19. The Ordo lectionum Missae and the Septuagint, by contrast, are introduced where they first matter."
-required_result = "At first use, add a one-clause gloss for each: the Clementine Vulgate as the Vulgate as revised under Clement VIII, the Latin text the Douay-Rheims translates; the Nova Vulgata as the revised Latin Bible promulgated in 1979."
+location = "synthesis/00-inventory.tex line 21; synthesis/20-commentary.tex lines 39-40"
+problem = "Carried from iteration 1, still true in part. The Clementine Vulgate is now introduced at its first use as the Latin that the Douay-Rheims follows (10-themes.tex lines 44-45). The Nova Vulgata is still never explained. It first appears on page 1, in the inventory's '(3:20 in the Nova Vulgata)'. It appears again where the Genesis 3:15 argument turns on its neuter ipsum (commentary lines 39-40). The derive-synthesis iteration-2 entry left this because the expansive study gives no description from which a gloss could be drawn without a new claim."
+required_result = "At first use, give the Nova Vulgata one clause saying what it is, for example 'the revised Latin Bible promulgated in 1979'. If the reviser holds that this needs evidence the study does not yet carry, have the study's references or scope appendix record it first. Alternatively, drop the name from the page-1 inventory cell, which needs only the Malachi locator, and gloss it once in the commentary."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-009"
+severity = "advisory"
+location = "synthesis/05-overview.tex lines 13-15 (Allegorical row)"
+problem = "'Mary's obedience undoes Eve's disobedience (Justin, Irenaeus, Jerome, Bede)' gives all four names one clause, which the profile forbids in an overview ('credit each only with the clause he states'). Justin (Dialogue 100) and Irenaeus (III.22.4) state the obedience and disobedience antithesis. Jerome does not. Letter 22.21 (NPNF II.6) reads 'now the chain of the curse is broken. Death came through Eve, but life has come through Mary', and the context is the virginal conception and the gift of virginity. Bede (Hom. I.1, PL 94) also contrasts death and life and the two messengers: Eve 'seduced by the devil through the serpent', Mary 'taught by God through the angel' ('Quia ergo mors intravit per feminam, apte redit et vita per feminam'). He speaks of her humble service only later, at 'Ecce ancilla', and does not set it against Eve's disobedience. The commentary (lines 84-88) quotes both Fathers correctly, so the reader who reads on is not misled. The same grouping stands in the expansive study's allegorical sense (sections/30-new-eve-enmity.tex lines 252-253) and in research/interpretations.md line 82."
+required_result = "Credit each clause to the Fathers who state it. For example: 'Mary's obedience undoes Eve's disobedience (Justin, Irenaeus); death came through Eve and life through Mary (Jerome, Bede), and she is the mother of the living by grace (Peter Chrysologus).' A later study or research repair should make the same split in sections/30 and interpretations.md."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-010"
+severity = "advisory"
+location = "synthesis/20-commentary.tex lines 279-283, with lines 323-325"
+problem = "Ambrose is quoted as 'Rightly betrothed, yet a virgin, because she is a type of the Church, which is immaculate, yet wedded'. Then: 'A virgin conceived us of the Spirit; a virgin brings us forth without groaning' (Expositio II.7). The concise does not say whose virginity and motherhood the second sentence speaks of. In Ambrose it is the Church's ('Concepit nos virgo de Spiritu, parit nos virgo sine gemitu. Et ideo fortasse sancta Maria alii nupta, ab alio repleta; quia et singulae Ecclesiae Spiritu quidem replentur...'). The expansive study says so: 'In that sentence the Church is the virgin mother of Christians' (sections/50-church-without-spot.tex lines 64-65). Compression dropped that clause, so a reader can take the virgin who 'conceived us' for Mary. The later sentence 'Bede explains \"blessed among women\" by the two things Ambrose found in the Church' (lines 323-325) depends on the reader having understood that Ambrose found motherhood as well as virginity in the Church."
+required_result = "Restore the clause that says whom the sentence describes. For example: 'Then, of the Church: \"A virgin conceived us of the Spirit; a virgin brings us forth without groaning.\"' Or add after the quotation: 'In that sentence the virgin who conceives and bears Christians is the Church.' Otherwise cut the quotation and rephrase line 323 so that it does not depend on it."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-011"
+severity = "advisory"
+location = "synthesis/10-themes.tex lines 45-48"
+problem = "'The Lectionary proclaims \"he\", and a rubric of the Ordo lectionum Missae ... directs that the half-verse be read \"according to the Hebrew truth\".' The rubric is about interpretation: 'Versus 15b interpretari debet secundum hebraicam veritatem' (research/context.md line 116). The expansive study renders it 'directs that the second half of the verse be interpreted' (sections/10-appointed-texts.tex lines 72-74), and scope.md line 68 says 'interpreted'. Next to 'proclaims', the concise's 'read' suggests a rule about the wording read aloud. The rubric governs the sense. An isolated instance."
+required_result = "Keep the rubric's verb. For example: '...and a rubric of the Ordo lectionum Missae, the Latin book of the Mass readings, directs that the second half of the verse be interpreted \"according to the Hebrew truth\".'"
 
 [[observations]]
 stage = "synthesis-review"
-location = "generated/scriptural-date-location-page.tex via research/chronology-table.tex (First Reading row, Genesis 3:9-15, 20)"
-note = "Lookup recorded on the rendered table. Luke 1:26-38 gives 'Gabriel visits Mary at Nazareth', 'In Elizabeth's sixth month', and Luke's composition disputed (c. A.D. 70, or before Acts): usable. Genesis 3:9-15, 20 gives only 'Textual attestation: Scripture text attested in the 1598 Clementine Vulgate | A.D. 1598', with no narrated event, place, traditional attribution or composition. The page cannot locate the first reading's occurrence. This is a gap in the shared projection or corpus for Genesis 3, not this synthesis's."
-
-[[observations]]
-stage = "synthesis-review"
-location = "research/interpretations.md line 161 (Reading 2, element-contributions table, First reading row)"
-note = "The research record carries the phrasing behind SYN-001: 'the stain of the fall into which every child of Eve is born'. It is not reader-facing, but a study repair should not be drawn from it again."
+location = "generated/scriptural-date-location-page.tex via research/chronology-table.tex and research/chronology-annotations.tex (rows row-b2cd57edd1a69a12, row-c2424ed42df7453b, row-e19330701b49a7e0, row-d677d3e16b3ad323)"
+note = "Lookup on the actual generated table. Luke 1:26-38 gives 'Narrated event: Gabriel visits Mary at Nazareth', 'In Elizabeth's sixth month', and Luke's composition as disputed (c. A.D. 70; before Acts and the end of Paul's Roman imprisonment): occurrence, place and date can be paired, so it is usable. Ephesians 1:3-6, 11-12 gives Rome or Caesarea, recipients in Asia Minor, proposals A.D. 58-63: usable. Isaiah 61:10 gives Isaiah's ministry (B.C. 740-701) and the composition of Isaiah 56-66 (after the exile): usable. Genesis 3:9-15, 20 still gives only 'Textual attestation: Scripture text attested in the 1598 Clementine Vulgate | A.D. 1598', with no narrated event, setting or composition. A reader looking up the first reading finds only a sixteenth-century date. As at iterations 0 and 1, this is a gap in the shared projection or corpus for Genesis 3, not in this synthesis."
 
 [[observations]]
 stage = "synthesis-review"
 location = "synthesis.tex (concise entrypoint as a whole)"
-note = "No print edition was requested, so physical-page placement was not checked. Page 1 carries about 550 words of inventory and overview, and whether that fits one page is unverified. The concise body (themes about 1,390 words, commentary about 4,000) plus its apparatus is consistent with roughly 10-12 pages but has not been measured."
+note = "No print edition was requested, and this review claims no physical pagination. A scratch pdfLaTeX build of the reviewed sources was made outside the print tooling, in the reviewer's scratch area, with a placeholder revision stamp. It set 12 pages with no overfull boxes. Its auxiliary file placed the inventory and all four sense markers on page 1, the chronology on page 2, themes from page 3 to page 4 and the commentary start on page 5. The themes text ends about three-quarters of the way down page 4. It is not a print proof."
+
+[[observations]]
+stage = "synthesis-review"
+location = "synthesis/20-commentary.tex lines 190-193"
+note = "Still the construction that the standing study advisory STU-037 reports in sections/40 lines 135-138. The fronted 'In Genesis 3' reaches 'their descendants are conceived in that condition'. Not raised here, as at iteration 1, because the narrative clause is accurate for the chapter. A study repair of STU-037 should be matched in the concise."
+
+[[observations]]
+stage = "synthesis-review"
+location = "research/interpretations.md lines 61, 82 and 161"
+note = "Not reader-facing. Line 82 (Reading 1, allegorical) credits Jerome Letter 22 and Bede Hom. I.1 with 'the obedient virgin who undoes Eve's disobedience'. That is the source of the attribution in SYN-009, and line 61 states it as 'the Eve-Mary contrast', which is accurate. Line 161 still says 'the stain of the fall into which every child of Eve is born', the wording behind SYN-001. A later study or concise repair should not be drawn from either line."
