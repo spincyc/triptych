@@ -301,7 +301,10 @@
   /* Long handbooks group child headings under per-chapter disclosures while
      keeping every chapter heading link directly clickable. */
   .publication-reader__toc-chapter { position: relative; }
-  .publication-reader__toc-chapter > a { padding-inline-end: 2.4rem; }
+  /* Clear the absolutely placed disclosure caret. Scoped under the Contents
+     panel so it outranks `.publication-reader__toc a`'s padding shorthand below,
+     which otherwise resets this to .65rem and lets long titles run under it. */
+  .publication-reader__toc .publication-reader__toc-chapter > a { padding-inline-end: 2.4rem; }
   .publication-reader__toc-group { margin: 0; }
   .publication-reader__toc-group > summary {
     position: absolute;
