@@ -35,6 +35,39 @@ cannot. The work therefore first adds a `PC-G` family for fixed-date General
 Calendar solemnities that never replace a Sunday, with its resolver and
 tests, before the run is seeded.
 
+**State on 2026-12-10, on the local lane `lane/claude-ic-novus-ordo`, not
+pushed.**
+
+- *Postconciliar proper study.* Run `0b5aaace6f7454a3` (`proper-study` v21)
+  reached **ACCEPTED** with no escalations: 74 packets and results, 21 cold
+  reviews, 11 cycles. The driver's account is
+  `workflows/reviews/claude-pc-g03-production-2026-12-09/CYCLES.md`. The
+  study (27 pages), concise study (12) and homily (4) are installed as
+  alpha (`a6faa1c29f`), with the Claude cell of the PC-G03 row in
+  `library/novus-ordo-liturgy.md` linking the three readers. Fifteen
+  advisories and ten observations stand in the leaf's
+  `evaluations/blocking-findings-v1.toml`. The engine archive is **not yet
+  written**: `tools/proper-study-run-archive` refuses intervention 0002, a
+  driver host note naming a worker scratch directory by absolute path, and
+  rewriting that recorded intervention waits on the maintainer.
+- *Rue du Bac study.* Ten blind cold reviews and a final verification on its
+  own lane, merged at `a39ae9de18`, released alpha and classified
+  (`90ea7d46b4`): 26 pages in native print.
+- *Integration.* Browser products recorded, release bindings refreshed
+  (scoped to this lane's 66 paths; 0 stale), corpus index fully refreshed.
+  These pass on the branch head `1321041197`:
+  `make check-document-schemas`, `check-web-editions`,
+  `check-promised-deliverables`, `public-site` and `check-release-bindings`;
+  `tools/tpt public-alpha verify --deployment-target github-pages`; and
+  native print for all four editions. The Claude inventory, classification
+  and source-family checks pass. `make check-sources` still fails, solely in
+  `gemini-publications-v1.toml`: the Gemini 1962 altar-server guides
+  (`c264e23283`, 2026-12-06) were never inventoried. That gap predates this
+  work, and refreshing another provider's inventory waits on the maintainer.
+- *Shared data changed.* The Is 61:10 orientation label is now neutral
+  (`17c0d31523`); the Third Sunday of Advent Year B leaves that use the
+  verse take it at their next regeneration.
+
 ## Yearly 12-month liturgical iCalendar (.ics) feeds, 2026-12-08
 
 <!-- promised-deliverable: calendar-ics-feeds-2026-12-08 -->

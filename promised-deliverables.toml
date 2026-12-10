@@ -24,19 +24,19 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "claude-pc-ic-native-acceptance"
   criterion = "A real proper-study run for provider claude, identity liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc, date 2026-12-08, audience adult parish assembly, reaches ACCEPTED with every required fresh cold review, and its results are archived in the leaf with a cycles record."
-  status = "open"
-  evidence = ["PROJECT-WORK.md", "guidance/liturgy/propers-production-plan.md"]
+  status = "blocked"
+  evidence = ["PROJECT-WORK.md", "guidance/liturgy/propers-production-plan.md", "workflows/reviews/claude-pc-g03-production-2026-12-09/CYCLES.md"]
 
   [[deliverables.requirements]]
   id = "claude-rue-du-bac-study"
   criterion = "src/claude/theology/mariology/rue-du-bac is independently authored from tracked, verified witnesses under the mariology profile's apparition addendum without restating the Claude Immaculate Conception or Lourdes studies, passes an independent blind cold review after remediation, is linked in library/mariology.md, and passes its schema, source, reader-edition and native-print gates."
-  status = "open"
-  evidence = ["PROJECT-WORK.md", "library/mariology.md"]
+  status = "pass"
+  evidence = ["PROJECT-WORK.md", "library/mariology.md", "src/claude/theology/mariology/rue-du-bac/research/cold-review.md", "release/publications/claude/theology/mariology/rue-du-bac.json"]
 
   [[deliverables.requirements]]
   id = "claude-pc-ic-rue-du-bac-integration"
   criterion = "Claude source inventories, browser products, release bindings and the corpus index are current over the integrated branch, and the source, promised-deliverable, public-site and native-print gates pass on the committed branch head."
-  status = "open"
+  status = "blocked"
   evidence = ["PROJECT-WORK.md", "release/browser-products.json"]
 
 [[deliverables]]
