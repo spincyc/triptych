@@ -1601,7 +1601,7 @@ computed exactly as in v1; the generated header names the presentation.
    note is only as true as the declaration beneath it, so research review
    checks that declaration against the controlling witness.
 
-**What v4 corrects (2026-12-08).** Cold review of the Claude postconciliar
+**What v4 corrects (2026-12-08; amended 2026-12-10).** Cold review of the Claude postconciliar
 Fourth Sunday of Advent, Year B (2026-12-07) found the generated page printing
 what no author wrote and no reader should read. v4 fixes it; v3 keeps it,
 because the leaves published under v3 must regenerate byte for byte. v4 is
@@ -1638,10 +1638,41 @@ Sunday of Advent, Year B is its first leaf.
    introduction and the absent-date sentences no longer speak of "the corpus"
    or "research pending".
 
+On 2026-12-10 cold review of the Claude postconciliar Immaculate Conception
+found three more. They amend v4 in place rather than open a v5: rows, keys,
+the record and every sealed argument stay v3's, and only visible wording
+moves. v3 keeps all three, so its published leaves still regenerate byte for
+byte. The published v4 leaves regenerate: the Claude postconciliar Immaculate
+Conception and Fourth Sunday of Advent, Year B, and the Claude 1962 Fourth
+Sunday of Advent.
+
+5. **A book is named one way however its citation spells it.** v3
+   abbreviates a book only where the ref spells its name or corpus token, so
+   "Isa" and "Lk", aliases the citation parser accepts, printed beside "Gen."
+   and "Eph.". v4 respells an alias the parser resolves to the citation's own
+   book as that book's name, then abbreviates it as rule 1 does
+   (`_book_by_name` in the wiring): "Is. 61:10", "Luke 1:26–38",
+   "Cf. Luke 1:28". Display only: the ref stored and queried keeps its
+   spelling.
+6. **A shared numbering note is carried once again.** v2's rule that
+   consecutive citations with one note carry it once, after the last, was
+   dropped by v3 without a recorded decision, so a response drawn from its own
+   psalm printed "Ps. 98:1 (Heb.; Vg. 97)" twice. v4 restores it:
+   "Ps. 98:1, 2–3ab, 3cd–4, Ps. 98:1 (Heb.; Vg. 97)". Distinct notes stay
+   beside their own citations.
+7. **A quoted title takes typographic marks.** A passage record's locus can
+   quote an article's title in straight marks ("article 'David, King,'"), and
+   TeX sets a straight ' as a closing mark at both ends. The reader form of a
+   library label prints the span as ‘David, King,’ (`_typographic_quotes` in
+   the page module); an apostrophe in or after a word ("David's") and a URL
+   are printed as written. The record keeps its ASCII, because its
+   fingerprint is bound wherever the passage is cited.
+
 `ReaderFormV4Tests` in `tools/tests/test_proper_chronology_page.py` renders
-every current leaf as v4 and refuses any of that vocabulary, so a new corpus
-title or library label that needs a reader form fails there before it reaches
-a page; extend the table that owns the string rather than editing the corpus.
+every current leaf as v4 and refuses any of that vocabulary, and any
+straight-quoted span, so a new corpus title or library label that needs a
+reader form fails there before it reaches a page; extend the table that owns
+the string rather than editing the corpus.
 
 Background dates of a named anchor have their own **Historical background**
 row. Its subject, relationship to the passage, and same-year possibility remain

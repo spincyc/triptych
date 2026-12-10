@@ -1174,13 +1174,14 @@ basis_sources = ["https://www.newadvent.org/cathen/12487a.htm"]
 confession = "Catholic"
 
 # ---------------------------------------------------------------------------
-# Two persons cited in support, added 2026-12-10
+# Three persons cited in support, added 2026-12-10
 #
-# Pius IX, for the bull Ineffabilis Deus (1854), and John Duns Scotus are cited
-# in support by the Claude postconciliar Immaculate Conception study (PC-G03);
-# neither is a lane author. John Paul II's homilies of 3 September 2000 and
-# 20 March 1993 and Benedict XVI's general audience of 7 July 2010 on
-# vatican.va, and the Catholic Encyclopedia articles on each, were fetched
+# Pius IX, for the bull Ineffabilis Deus (1854), John Duns Scotus and Anselm
+# of Canterbury are cited in support by the Claude postconciliar Immaculate
+# Conception study (PC-G03); none is a lane author. John Paul II's homilies of
+# 3 September 2000 and 20 March 1993 and Benedict XVI's general audience of
+# 7 July 2010 on vatican.va, the Catholic Encyclopedia articles on each person,
+# and its 'Doctors of the Church' and 'Fathers of the Church', were fetched
 # whole with curl on 2026-12-10 and read locally, each confirmed by its own
 # title and date and, for the encyclopedia, its citation line.
 # ---------------------------------------------------------------------------
@@ -1207,6 +1208,18 @@ standing_basis = "Franciscan friar and theologian. In the Vatican Basilica on th
 basis_sources = ["https://www.vatican.va/content/john-paul-ii/it/homilies/1993/documents/hf_jp-ii_hom_19930320_scoto-belanger.html", "https://www.vatican.va/content/benedict-xvi/en/audiences/2010/documents/hf_ben-xvi_aud_20100707.html", "https://www.newadvent.org/cathen/05194a.htm"]
 confession = "Catholic"
 notes = "'Doctor subtilis' is his 'traditional title' (Benedict XVI, 7 July 2010; the Catholic Encyclopedia's 'Surnamed DOCTOR SUBTILIS'), not a declaration as Doctor of the Church; he is a Blessed. His beatification is the Church's recognition (6 July 1991) and confirmation (20 March 1993) of the public cult paid him over the centuries."
+
+[[persons]]
+id = "anselm-of-canterbury"
+namespaces = ["anselm-of-canterbury"]
+name = "Anselm of Canterbury"
+names = ["Anselm of Canterbury", "St Anselm of Canterbury", "Saint Anselm of Canterbury", "St Anselm", "Anselmus Cantuariensis"]
+died = "21 April 1109"
+standing = "doctor"
+standing_basis = "'Archbishop of Canterbury, Doctor of the Church; born at Aosta a Burgundian town on the confines of Lombardy, died 21 April, 1109', consecrated archbishop on 4 December 1093; 'he has been declared a Doctor of the Church by Clement XI, 1720, and in the office read on his feast day (21 April) it is said that his works are a pattern for all theologians' (Catholic Encyclopedia, 'St. Anselm', vol. 1, 1907). The Catholic Encyclopedia's 'Doctors of the Church' records the same act, 'St. Anselm was added by Clement XI (1720)', a declaration made by extending to the universal Church 'the use of the Office and Mass of a saint in which the title of doctor is applied to him'. Neither article names the act of his canonization; he is a saint by the feast and Office that 'St. Anselm' records. Not a Father: the Catholic Encyclopedia's 'Fathers of the Church' classes Isidore of Seville (d. 636) and Bede (d. 735) among the Fathers and calls the limits that reach St. Bernard (d. 1153) 'evidently too wide'. A Doctor, by this file's precedence."
+basis_sources = ["https://www.newadvent.org/cathen/01546a.htm", "https://www.newadvent.org/cathen/05075a.htm", "https://www.newadvent.org/cathen/06001a.htm"]
+confession = "Catholic"
+notes = "Distinct from Anselm of Laon, whom the commentary aliases name, and from Anselm Schott, who has his own library namespace; 'Anselm' alone is therefore not among his names."
 
 # ---------------------------------------------------------------------------
 # Liturgical-commentary authors the coverage test reported, added 2026-12-10

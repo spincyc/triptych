@@ -376,13 +376,33 @@ READER_SOURCE_FORMS = (
 _DOTTED_LOCUS_RE = re.compile(r"([0-9]?[A-Za-z]+)\.([0-9]+)(?:\.([0-9]+))?(?:-([0-9]+))?")
 _SLUG_LOCUS_RE = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)+")
 _ROMAN_RANGE_RE = re.compile(r"\b([ivxlc]+)-([ivxlc]+)\b")
+# A span a record quotes in straight marks ("article 'David, King,'"). The
+# opening mark follows no letter or mark; an apostrophe between two letters
+# ("'David's Psalms'") stays inside the span.
+_QUOTED_SPAN_RE = re.compile(r"(?<![\w'’])'(?=[^\s'])((?:[^'\n]|(?<=\w)'(?=\w))*?[^\s'])'(?!\w)")
+_URL_RE = re.compile(r"(https?://\S+)")
+
+
+def _typographic_quotes(text: str) -> str:
+    """Straight-quoted spans in typographic marks; apostrophes and URLs as written.
+
+    TeX sets a straight ' as a closing mark at both ends of a span, so a
+    passage record's "article 'David, King,'" printed ’David, King,’. The
+    record keeps its ASCII (its fingerprint is bound); the reader form prints
+    ‘David, King,’. An apostrophe in or after a word ("David's", "the
+    Apostles' Creed") opens nothing, and a URL is never rewritten.
+    """
+    parts = _URL_RE.split(text)
+    for index in range(0, len(parts), 2):
+        parts[index] = _QUOTED_SPAN_RE.sub("‘\\1’", parts[index])
+    return "".join(parts)
 
 
 def reader_source_text(text: str) -> str:
     """A library label in `orientation-v4`'s reader form."""
     for pattern, replacement in READER_SOURCE_FORMS:
         text = pattern.sub(replacement, text)
-    return text
+    return _typographic_quotes(text)
 
 
 def _reader_token(token: str) -> str | None:

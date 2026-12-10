@@ -2135,36 +2135,81 @@ def _short_book_names() -> dict[str, str]:
             + ("" if book["token"] == book["name"] else ".") for book in _canon.books()}
 
 
+def _citation_display_v3(citation: Citation) -> str:
+    """One citation as the v3 Passage cell spells it, before its numbering note."""
+    text = citation.ref
+    book = citation.book
+    short = _short_book_names().get(book, book)
+    # A split row's envelope is spelled with the corpus token ("Ps 8:2",
+    # "Tob 12:6"); it takes the same short name as an appointed citation,
+    # so one book is never printed two ways in one table.
+    token = _tokens().get(book, "")
+    # "Cf. " belongs to the citation; the book name after it is spelled
+    # as any other in the table.
+    cf, text = ("Cf. ", text[4:]) if text.startswith("Cf. ") else ("", text)
+    if book == "Psalms":
+        text = re.sub(r"^Psalms?\b", "Ps.", text)
+        text = re.sub(r"^Ps(?= )", "Ps.", text)
+    elif text.startswith(book + " "):
+        text = short + text[len(book):]
+    elif token and token != book and text.startswith(token + " "):
+        text = short + text[len(token):]
+    text = cf + text
+    # Parsed appointment parts include suffixes such as 1bc, not just 1b.
+    return re.sub(r"(?<=[0-9])([a-z]*)-(?=[0-9])", lambda match: match[1] + "\N{EN DASH}", text)
+
+
+def _short_numbering_note(citation: Citation) -> str:
+    """A psalm citation's numbering note in the table's short form: "(Heb.; Vg. 97)"."""
+    note = psalm_numbering_note(citation)
+    if note:
+        note = note.replace("Vulgate", "Vg.").replace("Hebrew", "Heb.")
+        note = note.replace(" numbering", "").replace(" and ", "/").replace(" agree", "")
+    return note
+
+
 def _passage_display_v3(name: str, citations: tuple[Citation, ...]) -> str:
     items = []
     for citation in citations:
-        text = citation.ref
-        book = citation.book
-        short = _short_book_names().get(book, book)
-        # A split row's envelope is spelled with the corpus token ("Ps 8:2",
-        # "Tob 12:6"); it takes the same short name as an appointed citation,
-        # so one book is never printed two ways in one table.
-        token = _tokens().get(book, "")
-        # "Cf. " belongs to the citation; the book name after it is spelled
-        # as any other in the table.
-        cf, text = ("Cf. ", text[4:]) if text.startswith("Cf. ") else ("", text)
-        if book == "Psalms":
-            text = re.sub(r"^Psalms?\b", "Ps.", text)
-            text = re.sub(r"^Ps(?= )", "Ps.", text)
-        elif text.startswith(book + " "):
-            text = short + text[len(book):]
-        elif token and token != book and text.startswith(token + " "):
-            text = short + text[len(token):]
-        text = cf + text
-        # Parsed appointment parts include suffixes such as 1bc, not just 1b.
-        text = re.sub(r"(?<=[0-9])([a-z]*)-(?=[0-9])", lambda match: match[1] + "\N{EN DASH}", text)
-        note = psalm_numbering_note(citation)
+        text = _citation_display_v3(citation)
+        note = _short_numbering_note(citation)
         if note:
-            note = note.replace("Vulgate", "Vg.").replace("Hebrew", "Heb.")
-            note = note.replace(" numbering", "").replace(" and ", "/").replace(" agree", "")
             text += " " + note
         items.append(text)
     return f"{name}: {', '.join(items)}"
+
+
+# The book as a citation spells it before its first chapter: "Isa", "Lk.",
+# "1 Cor", "Song of Songs".
+CITED_BOOK = re.compile(r"(?:[1-4] ?)?[A-Za-z][A-Za-z.']*(?: [A-Za-z][A-Za-z.']*)*(?= [0-9])")
+
+
+def _book_by_name(citation: Citation) -> Citation:
+    """The citation with an alias of its book respelled as the book's name.
+
+    v3 abbreviates a book only where the ref spells its name or corpus token,
+    so an alias the canonical citation parser accepts ("Isa", "Lk") printed as
+    written beside "Gen." and "Eph.". Spelled by name it takes the table's one
+    abbreviation. Only a spelling the parser itself resolves to the citation's
+    book is replaced; anything else is left as printed. A psalm keeps v3's own
+    rule ("Psalm", "Psalms" and "Ps" all print "Ps."), so a leaf that cites no
+    other alias never loads the parser. Display only: the ref held by the row
+    key, the record and the queries is unchanged.
+    """
+    cf, text = ("Cf. ", citation.ref[4:]) if citation.ref.startswith("Cf. ") else ("", citation.ref)
+    spelled = CITED_BOOK.match(text)
+    if (spelled is None or citation.book == PSALMS_BOOK or citation.book not in _tokens()
+            or spelled[0] in (citation.book, _tokens()[citation.book])):
+        return citation
+    import _proper_chronology_inputs
+
+    try:
+        named = _proper_chronology_inputs._citations().canonical_book(spelled[0])
+    except ValueError:
+        return citation
+    if named != citation.book:
+        return citation
+    return citation._replace(ref=cf + named + text[spelled.end():])
 
 
 @lru_cache(maxsize=1)
@@ -2187,8 +2232,24 @@ def reader_book_names() -> dict[str, str]:
 
 
 def _passage_display_v4(name: str, citations: tuple[Citation, ...]) -> str:
-    """v3's Passage cell, with a whole-word book name left unpunctuated."""
-    display = _passage_display_v3(name, citations)
+    """v3's Passage cell in reader form.
+
+    A book the citation spells by an alias takes the table's abbreviation
+    ("Isa 61:10" prints "Is. 61:10"); a whole-word book name is left
+    unpunctuated ("2 Kings 7:1"); and consecutive citations that share one
+    numbering note carry it once, after the last, as v2 did
+    ("Ps. 98:1, 2–3ab, 3cd–4, Ps. 98:1 (Heb.; Vg. 97)").
+    """
+    citations = tuple(_book_by_name(citation) for citation in citations)
+    notes = [_short_numbering_note(citation) for citation in citations]
+    items = []
+    for index, citation in enumerate(citations):
+        text = _citation_display_v3(citation)
+        following = notes[index + 1] if index + 1 < len(notes) else None
+        if notes[index] and notes[index] != following:
+            text += " " + notes[index]
+        items.append(text)
+    display = f"{name}: {', '.join(items)}"
     for citation in citations:
         short = _short_book_names().get(citation.book, citation.book)
         reader = reader_book_names().get(citation.book, short)
