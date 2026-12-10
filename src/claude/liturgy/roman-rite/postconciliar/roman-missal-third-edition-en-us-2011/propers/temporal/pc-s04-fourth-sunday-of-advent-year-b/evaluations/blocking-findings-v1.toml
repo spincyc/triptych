@@ -49,13 +49,13 @@ provider = "claude"
 run_id = "5b57cb77a7471c9a"
 workflow = "proper-study"
 workflow_version = 21
-stage = "homily-review"
+stage = "web-review"
 iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 1
-advisory_count = 6
-observation_count = 15
+advisory_count = 5
+observation_count = 16
 
 [[stages]]
 stage = "homily-review"
@@ -107,15 +107,15 @@ observation_count = 3
 
 [[stages]]
 stage = "web-review"
-iteration = 1
+iteration = 0
 disposition = "PASS"
-run_id = "de812c4c88951050"
+run_id = "5b57cb77a7471c9a"
 workflow = "proper-study"
 workflow_version = 21
 standing = 0
 accepted_count = 0
-advisory_count = 1
-observation_count = 0
+advisory_count = 0
+observation_count = 1
 
 [[accepted]]
 stage = "study-review"
@@ -165,14 +165,6 @@ severity = "advisory"
 location = "sections/concise/04-themes.tex lines 69-70; sections/concise/10-commentary.tex lines 216-217"
 problem = "The concise study carries over the two small rhetorical closers that standing advisory STU-024 records against the expansive study (10-texts-in-setting.tex lines 103-104 and 30-mystery-made-known.tex lines 190-192). The first is a chiasmus: 'Its last words are read today, and its first words, which name David, are not.' The second ends a paragraph on a tag: '...to sanctify the gifts on the altar, and it does not say how.' These are two isolated instances in the concise study, not a recurring pattern, so this is advisory, in line with STU-024."
 required_result = "State each one plainly. For example: 'The opening of the letter, which names David, is not read at this Mass.' and 'The Prayer over the Offerings asks that same Spirit, who by his power filled Mary's womb, to sanctify the gifts on the altar.' If the link to Bernard's hidden manner is kept, present it as the study's own comparison, not as something the prayer or Bernard says. Where STU-024 is cleared in the expansive study, clear the matching concise sentences in the same pass."
-
-[[advisories]]
-stage = "web-review"
-id = "WEB-004"
-severity = "advisory"
-location = "Web line 264 (The Mystery Spoken to Mary > Chrysostom and Aquinas: foretold, and now disclosed); source sections/30-mystery-made-known.tex line 49"
-problem = "The body cites Aquinas's lecture on Romans as '(Super Romanos c. 16, l. 2)'. 'c.' and 'l.' (caput, lectio) are scholarly abbreviations that are never expanded, and this is the only such locator left in the body after the WEB-002 repair. A reader in the parish-assembly audience meets 'l. 2' without being told that it means the second lecture. This is an isolated instance. The References entry uses the same form, which is acceptable in apparatus."
-required_result = "The body citation spells out the locator, for example '(Super Romanos, chapter 16, lecture 2)'. The References entry may keep 'c. 16, l. 2'."
 
 [[observations]]
 stage = "research-review"
@@ -248,3 +240,8 @@ note = "The page is usable. Two minor gaps belong to the shared projection, not 
 stage = "synthesis-review"
 location = "sections/concise/04-themes.tex lines 103-106; sections/concise/01-inventory.tex lines 32-33"
 note = "The description of the Prayer after Communion follows the Latin petition clause by clause in indirect speech, quoting only 'quanto magis ... tanto devotius'. The same sentence stands in the accepted expansive study (05-appointed-texts.tex lines 283-287), and restricted-not-reproduced passes. I read it as a description, not a rendering of the project's own, so no action is needed. It is noted only because it is the closest any oration description comes to a translation."
+
+[[observations]]
+stage = "web-review"
+location = "research/source-bindings.toml, line 1318 (context of the binding for passage.cornelius-a-lapide.commentarius-in-isaiam-prophetam.lapide-org-latin.chapter-45-verse-8)"
+note = "The context still ends 'Not cited in the study.', but this revision's comparison cites the passage (sections/50-comparison.tex lines 42-45; web line 400) and the References list it. This is the same staleness that this run's study review observed in the file's header comment at line 82 ('None is cited in the study.'). It is a research-record lapse only, and nothing reader-facing depends on it."
