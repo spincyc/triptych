@@ -4,7 +4,7 @@
 
 - **Typical Edition:** *Missale Romanum ex decreto SS. Concilii Tridentini restitutum, Summorum Pontificum cura recognitum, editio typica* (Vatican City: Typis Polyglottis Vaticanis, 1962).
 - **Tracked Repository Edition Root:** `src/sources/works/catholic-church/missale-romanum/editions/vatican-typica-1962/`
-- **General Rubrics (1960):** `src/sources/works/catholic-church/rubricae-breviarii-et-missalis-romani/editions/latin-missale-romanum-vatican-typica-1962/` and `latin-aas-52-1960/` (Sacred Congregation of Rites, *Rubricarum instructum*, 25 July 1960, AAS 52 [1960] 593–740).
+- **General Rubrics (1960):** `src/sources/works/catholic-church/rubricae-breviarii-et-missalis-romani/editions/latin-missale-romanum-vatican-typica-1962/` and `latin-aas-52-1960/` (John XXIII, motu proprio *Rubricarum instructum*, 25 July 1960, AAS 52 [1960] 593–740).
 - **Sacred Music & Sung Mass Instruction (1958):** Sacred Congregation of Rites, *De musica sacra et sacra liturgia* (3 September 1958, AAS 50 [1958] 630–663), specifically nn. 28–34 (chants, choir responses, dialogue participation, and *Missa Cantata* norms).
 - **Ceremonial Companion for Solemn Mass:** *Caeremoniale Episcoporum*, tracked edition `src/sources/works/catholic-church/caeremoniale-episcoporum/editions/marietti-third-after-typical-1948/`.
 

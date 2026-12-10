@@ -1,11 +1,11 @@
 inventory_schema = 1
 record_type = "publication-source-inventory"
 provider = "gemini"
-audited_on = "2026-12-04"
+audited_on = "2026-12-10"
 discovery_rule = "src/gemini/**/main.tex"
-publication_count = 57
-source_surface_file_count = 1780
-snapshot = "sha256:a24c1ecc6d07cc4b0c9ebc79e1c26af325e0383371a6b7a38ffd17ef4791382d"
+publication_count = 71
+source_surface_file_count = 1897
+snapshot = "sha256:cfd4eea017bc957f45693f0305ce70d2e77230efe184899a72e37aa845e21496"
 
 [[owners]]
 id = "owner.articles.faith.four-last-things"
@@ -28,9 +28,19 @@ kind = "shared-render-owner"
 roots = ["src/gemini/history/biblical-translations"]
 
 [[owners]]
+id = "owner.liturgy.roman-rite.1962.altar-server-guides"
+kind = "server-training-source-owner"
+roots = ["src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/research", "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/shared"]
+
+[[owners]]
 id = "owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"
 kind = "shared-render-owner"
 roots = ["src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary"]
+
+[[owners]]
+id = "owner.liturgy.roman-rite.postconciliar.2008-latin-2011-us-english.altar-server-guides"
+kind = "server-training-source-owner"
+roots = ["src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/research", "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/shared"]
 
 [[owners]]
 id = "owner.liturgy.roman-rite.postconciliar.2008-latin-2011-us-english.roman-sanctuary-dictionary"
@@ -411,6 +421,104 @@ id = "liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"
 relationship = "local"
 
 [[documents]]
+id = "liturgy/roman-rite/1962/reference/altar-server-guides/01-low-mass"
+main = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/01-low-mass/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["liturgical", "magisterial", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/1962/reference/altar-server-guides/01-low-mass"
+relationship = "local"
+[[documents.record_owners]]
+id = "owner.liturgy.roman-rite.1962.altar-server-guides"
+relationship = "source-owner"
+
+[[documents]]
+id = "liturgy/roman-rite/1962/reference/altar-server-guides/01-low-mass-flash-cards"
+main = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/01-low-mass-flash-cards/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["liturgical", "magisterial", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/1962/reference/altar-server-guides/01-low-mass-flash-cards"
+relationship = "local"
+[[documents.record_owners]]
+id = "owner.liturgy.roman-rite.1962.altar-server-guides"
+relationship = "source-owner"
+
+[[documents]]
+id = "liturgy/roman-rite/1962/reference/altar-server-guides/01-low-mass-trainer-manual"
+main = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/01-low-mass-trainer-manual/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["liturgical", "magisterial", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/1962/reference/altar-server-guides/01-low-mass-trainer-manual"
+relationship = "local"
+[[documents.record_owners]]
+id = "owner.liturgy.roman-rite.1962.altar-server-guides"
+relationship = "source-owner"
+
+[[documents]]
+id = "liturgy/roman-rite/1962/reference/altar-server-guides/02-missa-cantata"
+main = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/02-missa-cantata/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["liturgical", "magisterial", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/1962/reference/altar-server-guides/02-missa-cantata"
+relationship = "local"
+[[documents.record_owners]]
+id = "owner.liturgy.roman-rite.1962.altar-server-guides"
+relationship = "source-owner"
+
+[[documents]]
+id = "liturgy/roman-rite/1962/reference/altar-server-guides/02-missa-cantata-cue-cards"
+main = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/02-missa-cantata-cue-cards/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["liturgical", "magisterial", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/1962/reference/altar-server-guides/02-missa-cantata-cue-cards"
+relationship = "local"
+[[documents.record_owners]]
+id = "owner.liturgy.roman-rite.1962.altar-server-guides"
+relationship = "source-owner"
+
+[[documents]]
+id = "liturgy/roman-rite/1962/reference/altar-server-guides/03-solemn-mass"
+main = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/03-solemn-mass/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["liturgical", "magisterial", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/1962/reference/altar-server-guides/03-solemn-mass"
+relationship = "local"
+[[documents.record_owners]]
+id = "owner.liturgy.roman-rite.1962.altar-server-guides"
+relationship = "source-owner"
+
+[[documents]]
+id = "liturgy/roman-rite/1962/reference/altar-server-guides/03-solemn-mass-cue-cards"
+main = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/03-solemn-mass-cue-cards/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["liturgical", "magisterial", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/1962/reference/altar-server-guides/03-solemn-mass-cue-cards"
+relationship = "local"
+[[documents.record_owners]]
+id = "owner.liturgy.roman-rite.1962.altar-server-guides"
+relationship = "source-owner"
+
+[[documents]]
 id = "liturgy/roman-rite/1962/reference/assembling-the-mass"
 main = "src/gemini/liturgy/roman-rite/1962/reference/assembling-the-mass/main.tex"
 publication_kind = "canonical"
@@ -537,6 +645,104 @@ source_categories = ["canon-law", "historical-primary", "institutional-current",
 [[documents.record_owners]]
 id = "liturgy/roman-rite/comparative/two-missals-one-sacrifice"
 relationship = "local"
+
+[[documents]]
+id = "liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/01-simple-mass"
+main = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/01-simple-mass/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["institutional-current", "liturgical", "magisterial", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/01-simple-mass"
+relationship = "local"
+[[documents.record_owners]]
+id = "owner.liturgy.roman-rite.postconciliar.2008-latin-2011-us-english.altar-server-guides"
+relationship = "source-owner"
+
+[[documents]]
+id = "liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/01-simple-mass-flash-cards"
+main = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/01-simple-mass-flash-cards/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["institutional-current", "liturgical", "magisterial", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/01-simple-mass-flash-cards"
+relationship = "local"
+[[documents.record_owners]]
+id = "owner.liturgy.roman-rite.postconciliar.2008-latin-2011-us-english.altar-server-guides"
+relationship = "source-owner"
+
+[[documents]]
+id = "liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/01-simple-mass-trainer-manual"
+main = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/01-simple-mass-trainer-manual/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["institutional-current", "liturgical", "magisterial", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/01-simple-mass-trainer-manual"
+relationship = "local"
+[[documents.record_owners]]
+id = "owner.liturgy.roman-rite.postconciliar.2008-latin-2011-us-english.altar-server-guides"
+relationship = "source-owner"
+
+[[documents]]
+id = "liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/02-sung-parish-mass"
+main = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/02-sung-parish-mass/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["institutional-current", "liturgical", "magisterial", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/02-sung-parish-mass"
+relationship = "local"
+[[documents.record_owners]]
+id = "owner.liturgy.roman-rite.postconciliar.2008-latin-2011-us-english.altar-server-guides"
+relationship = "source-owner"
+
+[[documents]]
+id = "liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/02-sung-parish-mass-cue-cards"
+main = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/02-sung-parish-mass-cue-cards/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["institutional-current", "liturgical", "magisterial", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/02-sung-parish-mass-cue-cards"
+relationship = "local"
+[[documents.record_owners]]
+id = "owner.liturgy.roman-rite.postconciliar.2008-latin-2011-us-english.altar-server-guides"
+relationship = "source-owner"
+
+[[documents]]
+id = "liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/03-solemn-mass-with-deacon"
+main = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/03-solemn-mass-with-deacon/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["institutional-current", "liturgical", "magisterial", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/03-solemn-mass-with-deacon"
+relationship = "local"
+[[documents.record_owners]]
+id = "owner.liturgy.roman-rite.postconciliar.2008-latin-2011-us-english.altar-server-guides"
+relationship = "source-owner"
+
+[[documents]]
+id = "liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/03-solemn-mass-with-deacon-cue-cards"
+main = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/03-solemn-mass-with-deacon-cue-cards/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["institutional-current", "liturgical", "magisterial", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/03-solemn-mass-with-deacon-cue-cards"
+relationship = "local"
+[[documents.record_owners]]
+id = "owner.liturgy.roman-rite.postconciliar.2008-latin-2011-us-english.altar-server-guides"
+relationship = "source-owner"
 
 [[documents]]
 id = "liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/roman-sanctuary-dictionary/altar-server"
@@ -3645,7 +3851,7 @@ owners = ["history/catholic-exorcism/01-history-and-current-practice"]
 
 [[files]]
 path = "src/gemini/history/catholic-exorcism/01-history-and-current-practice/research/source-bindings.toml"
-sha256 = "03c5071827dcb438dcb35f52c3586e2c6434a14c0c11d3161359d1b9badd509f"
+sha256 = "b7b6e0074626d74677039696099d71381c069990e0ccd582ce3b1610a3173270"
 kind = "source-binding"
 owners = ["history/catholic-exorcism/01-history-and-current-practice"]
 
@@ -6164,6 +6370,354 @@ kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
 
 [[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/01-low-mass-flash-cards/format.tex"
+sha256 = "425a96f593b2085e18b04542668a6e1650a616a1a121c86750bcefef2de81ca7"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/reference/altar-server-guides/01-low-mass-flash-cards"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/01-low-mass-flash-cards/main.tex"
+sha256 = "3a4fcd0fe10f088969306fa478e73dd36ce60d31643e1a7ed2fe35bbd619648e"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/1962/reference/altar-server-guides/01-low-mass-flash-cards"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/01-low-mass-flash-cards/publication.toml"
+sha256 = "534ba7c086e607a11b4895d759b6102edade7bd75bd07f1a1757e43f9e37ab04"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/1962/reference/altar-server-guides/01-low-mass-flash-cards"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/01-low-mass-flash-cards/research/guide-map.md"
+sha256 = "971550a99ae959d4f97df5ce7c85767f58f13c88dc47c348625e4d8062ef4a7b"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/reference/altar-server-guides/01-low-mass-flash-cards"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/01-low-mass-flash-cards/sections/response-cards.tex"
+sha256 = "4c66bdd896ef057d0a485157a12ece0343129d9e1a58680a6210191023ca764b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/reference/altar-server-guides/01-low-mass-flash-cards"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/01-low-mass-flash-cards/web-edition.toml"
+sha256 = "0923424151f1aec8b450276237cdc1b1af0cddee2169d93a8632e10e26d51cc4"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/reference/altar-server-guides/01-low-mass-flash-cards"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/01-low-mass-trainer-manual/main.tex"
+sha256 = "7be54b40873ad92e9805fc0a32c20a624a3ae6d0acb3c5dd6a6435ed8d33ebc4"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/1962/reference/altar-server-guides/01-low-mass-trainer-manual"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/01-low-mass-trainer-manual/publication.toml"
+sha256 = "81890290a468a4eaed5b5927496c48e400a3b7b3ba94337f6cd8b3b24c0f98d3"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/1962/reference/altar-server-guides/01-low-mass-trainer-manual"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/01-low-mass-trainer-manual/research/guide-map.md"
+sha256 = "f4a362f6581af54a8bab77a1e567e51483496e69cfa4d45e7385ec781b5c59f1"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/reference/altar-server-guides/01-low-mass-trainer-manual"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/01-low-mass-trainer-manual/web-edition.toml"
+sha256 = "93d718dc48f30bd7b5886a3100258a4f42cf536420833b98daddee8738920ba9"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/reference/altar-server-guides/01-low-mass-trainer-manual"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/01-low-mass/main.tex"
+sha256 = "3f95edc65b752cf78f0aa660bc865cbc5e6a0711608d3975ef27e1722b7d644e"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/1962/reference/altar-server-guides/01-low-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/01-low-mass/publication.toml"
+sha256 = "f00410c51d93e2320ffb2a897ff86147b4228d1162b9bc425f909fb95da6de8a"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/1962/reference/altar-server-guides/01-low-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/01-low-mass/research/guide-map.md"
+sha256 = "afd8c8cbf382018ab02ed1e379de18085c5b19de072108961609ea8fcdaba9c0"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/reference/altar-server-guides/01-low-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/01-low-mass/web-edition.toml"
+sha256 = "6a97e529f5fdeae3b04efa17fd14a5764bdc7fe7d6b0f7b3604e77d25edca922"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/reference/altar-server-guides/01-low-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/02-missa-cantata-cue-cards/main.tex"
+sha256 = "4e5776c11be4a7b786429a1b81bc42478c66bebe50e517acc4f183ff49252208"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/1962/reference/altar-server-guides/02-missa-cantata-cue-cards"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/02-missa-cantata-cue-cards/publication.toml"
+sha256 = "a396cd4d7be8f0f9d1b1530ff741f66f4cab45757520c796e7b3a68cd57f6f19"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/1962/reference/altar-server-guides/02-missa-cantata-cue-cards"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/02-missa-cantata-cue-cards/research/guide-map.md"
+sha256 = "3ee0972f96bbdf186c6c80fcaaf7a3a19bd3fa31979b0df996dcbe396850b458"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/reference/altar-server-guides/02-missa-cantata-cue-cards"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/02-missa-cantata-cue-cards/web-edition.toml"
+sha256 = "dcfe25c9b91dab9a0972410d23fc1a89e41bad33c9220cec9dca3bfcf9ae26b3"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/reference/altar-server-guides/02-missa-cantata-cue-cards"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/02-missa-cantata/main.tex"
+sha256 = "22cfb19d6b73e06fef1641eae5e756f095ce71da0a2461755cf3845fc6706286"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/1962/reference/altar-server-guides/02-missa-cantata"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/02-missa-cantata/publication.toml"
+sha256 = "3fdbb8daf6a99a4a5f632d1d391ed54570aead34979d14fe711381a2c596c898"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/1962/reference/altar-server-guides/02-missa-cantata"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/02-missa-cantata/research/guide-map.md"
+sha256 = "d32f764a362fd6b4fe3849c7c6fe7ad8f21171859c3352026e4ccc57b01136a0"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/reference/altar-server-guides/02-missa-cantata"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/02-missa-cantata/sections/00-begin.tex"
+sha256 = "44329f940ea92ebd10c37da4a4a8729d9b8baf49dfd793497a985c1f1bbfe52e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/reference/altar-server-guides/02-missa-cantata"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/02-missa-cantata/web-edition.toml"
+sha256 = "ff487ee2a5dc36f25f2fc1ae71fc47e18566b71defd88817c84c43c6e7b43215"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/reference/altar-server-guides/02-missa-cantata"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/03-solemn-mass-cue-cards/main.tex"
+sha256 = "3cba01e958091732d78b19c8d82faf90e85089643117defb3f2af3934832b77e"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/1962/reference/altar-server-guides/03-solemn-mass-cue-cards"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/03-solemn-mass-cue-cards/publication.toml"
+sha256 = "daee6b6069875119f581831d8c9a4c20eecd59ebf4f215bd8311f529af003542"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/1962/reference/altar-server-guides/03-solemn-mass-cue-cards"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/03-solemn-mass-cue-cards/research/guide-map.md"
+sha256 = "532e33b28c3c891f9d956dec981d34e3c36caf5596c92d2e86b2b7fd123cfbf7"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/reference/altar-server-guides/03-solemn-mass-cue-cards"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/03-solemn-mass-cue-cards/web-edition.toml"
+sha256 = "5ff6d4860d28593cb3178b35e1b41de2994b0ed7010cb81b1d72eabea7c09e29"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/reference/altar-server-guides/03-solemn-mass-cue-cards"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/03-solemn-mass/main.tex"
+sha256 = "efe9eed7b55c96f0aff7a815f8fffb98ef29d340acf58af52a2478ae67eee49c"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/1962/reference/altar-server-guides/03-solemn-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/03-solemn-mass/publication.toml"
+sha256 = "8e0088114013da31f55c0fe21348d58ce2734b5f1f3bf7e83661a277875b8442"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/1962/reference/altar-server-guides/03-solemn-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/03-solemn-mass/research/guide-map.md"
+sha256 = "87c2fa5978380f57c7893ae9a359649a808f7a61ec1be13570d9d594b1f37ea4"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/reference/altar-server-guides/03-solemn-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/03-solemn-mass/sections/00-begin.tex"
+sha256 = "737ba9bbd599d93848f68d8d3e30c51d560fa41913e59751fa92de326d3ba72c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/reference/altar-server-guides/03-solemn-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/03-solemn-mass/web-edition.toml"
+sha256 = "c70b730a35758ca39dee55c812e0d1fd60a206d63ea73a08bfbf7c849e92b679"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/reference/altar-server-guides/03-solemn-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/research/artwork-manifest.md"
+sha256 = "a2019621327c654b1595b6dec33300616675155509c24292373346b84d323d09"
+kind = "research-record"
+owners = ["owner.liturgy.roman-rite.1962.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/research/artwork-manifest.toml"
+sha256 = "43bb95bf107efb0c30e2456fa8ef3223e62bc0302bd6dfbc6f3108abdb840d3b"
+kind = "research-record"
+owners = ["owner.liturgy.roman-rite.1962.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/research/ceremonial-inventory.md"
+sha256 = "25a854d90b59fbaac6aeef6c467fa5ddee78b368ecd1b80d138c7c925556b4b6"
+kind = "research-record"
+owners = ["owner.liturgy.roman-rite.1962.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/research/cold-review.md"
+sha256 = "92fd252bed722687f0aac6aef56cc497afd90790671246a3515cad7b45c3290c"
+kind = "research-record"
+owners = ["owner.liturgy.roman-rite.1962.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/research/edition-manifest.md"
+sha256 = "91df33ba3acfc775203d5727d17cfa5f1d63b3e7b5569980fd2ac72b95e425ad"
+kind = "research-record"
+owners = ["owner.liturgy.roman-rite.1962.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/research/flash-card-manifest.md"
+sha256 = "59b48c23867946301969c82f42247e35226abcde7616dd21dda97f749a5db7c5"
+kind = "research-record"
+owners = ["owner.liturgy.roman-rite.1962.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/research/presentation-research.md"
+sha256 = "ba78fa7950677babcafbb4fa159e0523b88e599da929064ac3b495eb7b69e6ef"
+kind = "research-record"
+owners = ["owner.liturgy.roman-rite.1962.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/research/production-manifest.md"
+sha256 = "eac8c02b887106544e0c1d0afa69a44c6011e0dfe1a462ce3ccf38464c8754c7"
+kind = "research-record"
+owners = ["owner.liturgy.roman-rite.1962.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/research/pronunciation-audit.md"
+sha256 = "92a9f58a702020592baa9e52364526cfe3837a7e477f7f83d90bf349cc3aaf30"
+kind = "research-record"
+owners = ["owner.liturgy.roman-rite.1962.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/research/response-inventory.md"
+sha256 = "46d20f3a724ac295eaaf8265e15c422b2b06fdf07f57bd7942bac3aa36d1a04d"
+kind = "research-record"
+owners = ["owner.liturgy.roman-rite.1962.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/research/scope.md"
+sha256 = "221bc871dee7f29428d3c7b64ea4c7bda0f4cd322aefcbf0ed3b0ae642bdcc7d"
+kind = "research-scope"
+owners = ["owner.liturgy.roman-rite.1962.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/research/source-audit.md"
+sha256 = "a284874fb85b95e00b553ec6dca92fd9db20602faca1b17f56f948543e33eab7"
+kind = "legacy-source-audit"
+owners = ["owner.liturgy.roman-rite.1962.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/shared/low-mass-book-format.tex"
+sha256 = "f03d9fba5c1fe8702ee6424331805de6edb3d5dcfe03eb302b2fbc8c8cc76c35"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/shared/low-mass-ceremony.tex"
+sha256 = "65ae3dffeecb6c0144b560e41f81d64c14251850ba65b25240f625348934d04a"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/shared/low-mass-diagrams.tex"
+sha256 = "2113e143403f0780d03242800d97faed9f06525ef82594b77b1b6ce689e0277d"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/shared/missa-cantata-action-cards.tex"
+sha256 = "8a42e72ea517eab86b42a5fd1bd4e7fc0ca1c1916ec6a98cac5e3a118b8304bc"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/shared/missa-cantata-ceremony.tex"
+sha256 = "eae9f5d1c00f3195078f689d1f64cff93d204cdc752617efeace94d5b2c6062e"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/shared/missa-cantata-role-sheets.tex"
+sha256 = "660464524c2e9f8cb4918423729ef4308c5d8a355ed460dff0502258e02d3047"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/shared/pictograms.tex"
+sha256 = "672a0e8b23abb92ce01f076a44e740f5e2bde6aa3fdc78c9d19af3bb8719b04d"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/shared/response-reference.tex"
+sha256 = "88fea70954b16d1302457eb90612fdc93df1b5be1f309cee4e2675491e170318"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/shared/server-guide-format.tex"
+sha256 = "e73f72a62ffa1821cd539ffd09c93250556a965d9563fb542f4c7086c129349e"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/shared/solemn-action-cards.tex"
+sha256 = "0356fcac74c7a5f8f89251c9e76255c483ed08cb25eba19dcf8de18913b005f9"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/shared/solemn-ceremony.tex"
+sha256 = "47bb63530ec0b4f29eef3a8a83060f50b1d2c3e6b943b8215cf15e29c5a93a67"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/shared/solemn-role-sheets.tex"
+sha256 = "e47116e5a1d6746d7371eade04c3d53af5b8bb9d3588ec377fd30c04a261caeb"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/shared/sung-mass-diagrams.tex"
+sha256 = "3c1c9e44cfb2e1683b1d09c026e2f997a962f8a0a0499bdcbdee1815fe890fa8"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/shared/terminal-apparatus.tex"
+sha256 = "e004e8cf498aa0abc5269e051a621d6d85895035f9824d1a97329122493967a5"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.altar-server-guides"]
+
+[[files]]
 path = "src/gemini/liturgy/roman-rite/1962/reference/assembling-the-mass/format.tex"
 sha256 = "c88a90f8e07c3e361c1952a669da6abe3765205c597c73d727c3e481fce1ebd2"
 kind = "rendered-content"
@@ -7011,7 +7565,7 @@ owners = ["liturgy/roman-rite/1962/seasons/advent"]
 
 [[files]]
 path = "src/gemini/liturgy/roman-rite/1962/seasons/advent/research/source-bindings.toml"
-sha256 = "fba5435dd928bf48f8f4f7a50bfc5b7fce94ebd075c4b6d76a6a668b55ccd195"
+sha256 = "5dd991773d95090789e65c186cba53137e4c629a13100c5c2d6a0407e042c942"
 kind = "source-binding"
 owners = ["liturgy/roman-rite/1962/seasons/advent"]
 
@@ -7161,7 +7715,7 @@ owners = ["liturgy/roman-rite/1962/seasons/christmas"]
 
 [[files]]
 path = "src/gemini/liturgy/roman-rite/1962/seasons/christmas/research/source-bindings.toml"
-sha256 = "97397ba212ed9732395631cb401281b4ba00cfa0ccbae32c8ee34ab7933f9af9"
+sha256 = "f88ca1af6f7c71059b2edf99efdbf4e77107aceabf0772287b2289e94a711585"
 kind = "source-binding"
 owners = ["liturgy/roman-rite/1962/seasons/christmas"]
 
@@ -7317,7 +7871,7 @@ owners = ["liturgy/roman-rite/comparative/two-missals-one-sacrifice"]
 
 [[files]]
 path = "src/gemini/liturgy/roman-rite/comparative/two-missals-one-sacrifice/research/source-bindings.toml"
-sha256 = "7e620f7a6c5a2929ded7a584c066ddcca7b8de83550ad24e70bb7ce4d1f11455"
+sha256 = "c09a2b169a0a8d5fe3625a8db2207073315a5077d28869be48fcaaad0abf004d"
 kind = "source-binding"
 owners = ["liturgy/roman-rite/comparative/two-missals-one-sacrifice"]
 
@@ -7374,6 +7928,360 @@ path = "src/gemini/liturgy/roman-rite/comparative/two-missals-one-sacrifice/web-
 sha256 = "12df243e7757ac11cb61922ad2594662d6cc41948c47a1ed3b362e8350101b9a"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/comparative/two-missals-one-sacrifice"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/01-simple-mass-flash-cards/format.tex"
+sha256 = "d87ef2f8a68b8e43fcf1a4ea5ca0b5fd615fdda4a6c8d4559bd734a5a2e7db9a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/01-simple-mass-flash-cards"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/01-simple-mass-flash-cards/main.tex"
+sha256 = "cffbc73e65684ef3956acf8a250e41da66b9267b1a56ab7b0a966951ca8d389f"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/01-simple-mass-flash-cards"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/01-simple-mass-flash-cards/publication.toml"
+sha256 = "b6090a8cb2357860b6f09c72b01539d25185d2fd91ed67cbf4d9dd451567a78f"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/01-simple-mass-flash-cards"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/01-simple-mass-flash-cards/research/guide-map.md"
+sha256 = "4b5c355762022f94cc0ea42c8a3d3a6a0f7560374ab307794eec1781f2faabac"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/01-simple-mass-flash-cards"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/01-simple-mass-flash-cards/sections/cue-cards.tex"
+sha256 = "4d3db628d44db72fb107fc3da1eb132acccb37690f5102aef817fad97d3232ff"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/01-simple-mass-flash-cards"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/01-simple-mass-flash-cards/web-edition.toml"
+sha256 = "2a8f39e7875a7a32ddf259484a2881438b163c6d0782f4459bc9ccfb532ca260"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/01-simple-mass-flash-cards"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/01-simple-mass-trainer-manual/main.tex"
+sha256 = "f9509ff00b4e59b7525e9c2cf80f402bc58a78899e7fbc73a1285ad8e54d78e7"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/01-simple-mass-trainer-manual"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/01-simple-mass-trainer-manual/publication.toml"
+sha256 = "87fca0d9458a5cd0e2583bfe96176cab1d10043e1eba07a9ff79a555a7e8bff8"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/01-simple-mass-trainer-manual"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/01-simple-mass-trainer-manual/research/guide-map.md"
+sha256 = "b70cf74d3d065c56ecda53b4258f36590efe5b000c39b6364e3c98f855341e7b"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/01-simple-mass-trainer-manual"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/01-simple-mass-trainer-manual/web-edition.toml"
+sha256 = "dfa0aaeec1a0ad32daa4794e29460b5e6ba2197fff2a57ea395f87facadc846c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/01-simple-mass-trainer-manual"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/01-simple-mass/main.tex"
+sha256 = "d64b65091d97aae56de3358ec2d49c91120a179e267bdd538d7222bf7103f8dd"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/01-simple-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/01-simple-mass/publication.toml"
+sha256 = "4d9f53f386fe198c7697f427dbc62aaa87d170b1ed70f2fb33fbc49fb922716c"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/01-simple-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/01-simple-mass/research/guide-map.md"
+sha256 = "4e36ae2bf21cfb22c98c69910433a323dac44c758bb17fa5a2e16f449863c712"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/01-simple-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/01-simple-mass/web-edition.toml"
+sha256 = "dad2aff5944f1b062e11d73707e953a97423bd1a51e45e7af0951952fd34e2e5"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/01-simple-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/02-sung-parish-mass-cue-cards/main.tex"
+sha256 = "a8f53b5a8e9d8a38b27be61d2f41c1af1d99ec69eabedee7157f88c39110771b"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/02-sung-parish-mass-cue-cards"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/02-sung-parish-mass-cue-cards/publication.toml"
+sha256 = "32529249e2181d22e78fb4bacb2932afc46a359c7896580db9ad550bfb152199"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/02-sung-parish-mass-cue-cards"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/02-sung-parish-mass-cue-cards/research/guide-map.md"
+sha256 = "75c139e36ce38ef5403c8fc3f54b371618feea1464fc996e75201b3237b3b050"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/02-sung-parish-mass-cue-cards"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/02-sung-parish-mass-cue-cards/web-edition.toml"
+sha256 = "f376ef72b3b49beda6f9b6962c3e82913a725c6810d9115f6500c2e215655852"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/02-sung-parish-mass-cue-cards"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/02-sung-parish-mass/main.tex"
+sha256 = "7530c44fb962e5756b9a03360f924f3f9d42a6ef3d2bf21e70d084b5320244db"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/02-sung-parish-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/02-sung-parish-mass/publication.toml"
+sha256 = "abde5065057a3fb938004760062e0e702deb2364dcbe0c28ef70c29c9e9ebb70"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/02-sung-parish-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/02-sung-parish-mass/research/guide-map.md"
+sha256 = "17d0031b20f1fbe2ead63e0707166208853f4091ac56809b9abe042701ea3823"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/02-sung-parish-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/02-sung-parish-mass/sections/00-begin.tex"
+sha256 = "d370aba7a4de56a46f6218b51d1b89bb42efb7e9a93a7081248d81bac7fd5ea0"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/02-sung-parish-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/02-sung-parish-mass/web-edition.toml"
+sha256 = "b79bfcae75c0267a9729fd2833420e2b2a1287a07bff69e9a0fe7c2ee4cad3b6"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/02-sung-parish-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/03-solemn-mass-with-deacon-cue-cards/main.tex"
+sha256 = "8d558205f4809a85c7b137930c4ca9dcef9e31b42cff918ebc9a5608247c052d"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/03-solemn-mass-with-deacon-cue-cards"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/03-solemn-mass-with-deacon-cue-cards/publication.toml"
+sha256 = "102cc0545fac244bd6d508891c9a3cbc0cfa56b4e850381f7894a160a8e50a25"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/03-solemn-mass-with-deacon-cue-cards"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/03-solemn-mass-with-deacon-cue-cards/research/guide-map.md"
+sha256 = "9bf55cc5ec5f41246489145868ac3b369c4f9eb8515c4e1c717770dc19fcfa84"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/03-solemn-mass-with-deacon-cue-cards"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/03-solemn-mass-with-deacon-cue-cards/web-edition.toml"
+sha256 = "beeef73064757dd1699d7399c6308417e12f1443c2a461fe976bff767b318f23"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/03-solemn-mass-with-deacon-cue-cards"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/03-solemn-mass-with-deacon/main.tex"
+sha256 = "0aeeda7593f936d3b2b3a09ce65a247c45da54030564ce55d33e0153c7a6b3e9"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/03-solemn-mass-with-deacon"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/03-solemn-mass-with-deacon/publication.toml"
+sha256 = "0f5ae14f22519c68ca8a7096fce98974e8fbb6a005e4165ee0581da0ee4a6f5f"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/03-solemn-mass-with-deacon"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/03-solemn-mass-with-deacon/research/guide-map.md"
+sha256 = "d45286bd02b79d4443e42b4693e3fa5e94b1124369abec8a20d31c08d1661cde"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/03-solemn-mass-with-deacon"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/03-solemn-mass-with-deacon/sections/00-begin.tex"
+sha256 = "923b86f294dbdda329f308d7d87328fee12dddcae201ecac72c263766851d82f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/03-solemn-mass-with-deacon"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/03-solemn-mass-with-deacon/web-edition.toml"
+sha256 = "5202e669a5fc0911c36f084fb9cd4c3a0d2a57ad17b1e59dd92e3594eb5f367b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/03-solemn-mass-with-deacon"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/research/artwork-manifest.md"
+sha256 = "4e415bce948317a27aaabdc969f3fae901303cd255e1251711abbaa0f9a9d2ab"
+kind = "research-record"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2011-us-english.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/research/artwork-manifest.toml"
+sha256 = "d16328f65ca35a9f1b07a66721e7bf4ca5834e122812008e4b91518520a2b581"
+kind = "research-record"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2011-us-english.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/research/ceremonial-inventory.md"
+sha256 = "c53a42cdbdd85073b8c1b7d4450f09c8ecc083a97b6d04410a448ccc1d39a5e6"
+kind = "research-record"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2011-us-english.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/research/cold-review.md"
+sha256 = "a2320d46494b97dfe21ab0e839180916638d1c8aaad0116d7099c506b21559bf"
+kind = "research-record"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2011-us-english.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/research/edition-manifest.md"
+sha256 = "2cc79e6b4cb7faf9a180cda866aaf40e26e5706a70a032cc4c01839d144e77bb"
+kind = "research-record"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2011-us-english.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/research/flash-card-manifest.md"
+sha256 = "a20c41ad3e966d00812b813cc2fe20003cadb363d3c213c7aec38dc25575fefe"
+kind = "research-record"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2011-us-english.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/research/presentation-research.md"
+sha256 = "1d7abb5b0c580098e2634e87d64fec9da6aad41dc53ba20fba1942f97a948a45"
+kind = "research-record"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2011-us-english.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/research/production-manifest.md"
+sha256 = "1c2d9a82a1f51cc72f8c047a5d524de4313d4759a21c83c86b3a89362b102940"
+kind = "research-record"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2011-us-english.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/research/pronunciation-audit.md"
+sha256 = "82c048dfddbb903e454cdcde14121c7153a62508118615637c2764ea1fae617f"
+kind = "research-record"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2011-us-english.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/research/response-inventory.md"
+sha256 = "8dd6b99e41eae39c1ba319dba30f125cca8e9face23ca562dac45aa23c979034"
+kind = "research-record"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2011-us-english.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/research/scope.md"
+sha256 = "9d782844b9cc896358407ab70fc5bb32092eae7b72f43523eefb5ccbf0b6104a"
+kind = "research-scope"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2011-us-english.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/research/source-audit.md"
+sha256 = "7e6fc009d5281f9ba4bd4bd8171198ad912d5e311f7c1f8c5800448b24bed196"
+kind = "legacy-source-audit"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2011-us-english.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/shared/cue-reference.tex"
+sha256 = "0bb05fa7ea28fab6a12f101abb3460f0adbb806af4d448ec9d5799b3438bdaf2"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2011-us-english.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/shared/pictograms.tex"
+sha256 = "c86db5cd643bdbd2f478a9dd4ddd12f64c2c7a35772eccb28484cbb84a8905a2"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2011-us-english.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/shared/server-guide-format.tex"
+sha256 = "e53f04a09a66678af1e6578dfbf2bd76d1f5e642fffba080a27ec9375b0ce1b6"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2011-us-english.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/shared/simple-mass-book-format.tex"
+sha256 = "e1c5c8a901060fd9083634370b2ba9249852246c77ef7e2ddf44b7ac96ab1239"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2011-us-english.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/shared/simple-mass-ceremony.tex"
+sha256 = "1dfb4272b4fca300b55cc12af99e643a35bee2629c09028b6875363857b02c7e"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2011-us-english.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/shared/simple-mass-diagrams.tex"
+sha256 = "3ae15d15365ca786865adc9a16848bb198a5870e12d453ca91911b8355a8ebb5"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2011-us-english.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/shared/solemn-deacon-action-cards.tex"
+sha256 = "bfd36f0d607dadcf246942ea6077294042b40aef1915788986b7773408ab0ab8"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2011-us-english.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/shared/solemn-deacon-ceremony.tex"
+sha256 = "fb769a5fb9ee7a5602cab0a8b69e7777439b0a5d017ef0489e7ed63633010147"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2011-us-english.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/shared/solemn-deacon-diagrams.tex"
+sha256 = "487e88f2ca7924074cdb87a043628e43c308f0f83292fd0435dea454da8e4c70"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2011-us-english.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/shared/solemn-deacon-role-sheets.tex"
+sha256 = "bee2b798581946f2573895060aec215cc330866606bb7a115396b745139848b8"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2011-us-english.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/shared/sung-parish-action-cards.tex"
+sha256 = "4a97f322969ba4f0dc2fe2bf4224ebceee9fa655523af6056b53c11b5c92b4b2"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2011-us-english.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/shared/sung-parish-ceremony.tex"
+sha256 = "fab8e14c84d044492c53cb77e4cfc4f1fe75e7464ba7972c52f63998843443ab"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2011-us-english.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/shared/sung-parish-diagrams.tex"
+sha256 = "314b31fa96f4c54a16cc2321367706b3f381774b92956e84ce01388871d93aef"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2011-us-english.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/shared/sung-parish-role-sheets.tex"
+sha256 = "9d0683e49035814cf9ef5af6139dde79347a64201df855b93f67c6d56a8cfbb9"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2011-us-english.altar-server-guides"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/shared/terminal-apparatus.tex"
+sha256 = "4f0e76581ed499a0bd62cab3121f5338a22c784b7b62ef1635148e02febb15ea"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.postconciliar.2008-latin-2011-us-english.altar-server-guides"]
 
 [[files]]
 path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/roman-sanctuary-dictionary/altar-server/format.tex"
@@ -9987,7 +10895,7 @@ owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-201
 
 [[files]]
 path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/advent/research/source-bindings.toml"
-sha256 = "ba149bf10e9b21667ba378befcd5b50a31f03ac2350cd4d8588d475986500739"
+sha256 = "818d06a0cdfd797aefaf5f55301fd4b53aeec3ccb998d2bc214ee7e1096d7e9f"
 kind = "source-binding"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/advent"]
 
@@ -10125,7 +11033,7 @@ owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-201
 
 [[files]]
 path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/research/source-bindings.toml"
-sha256 = "22f56a85ae6a7db4e31df269fd4055a85799f840fd72b01cd0968a942dd9b549"
+sha256 = "2e45600bd14916d20a4e205bcf9bef9976c425b37b091dbfc888f113472e9a94"
 kind = "source-binding"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
 
@@ -11091,7 +11999,7 @@ owners = ["theology/sacraments-at-a-glance"]
 
 [[files]]
 path = "src/gemini/theology/sacraments-at-a-glance/research/source-bindings.toml"
-sha256 = "96ae2b2b7b9332675cf584ce4e36f28809e9c19c8596290ed9b7d54962f1b70b"
+sha256 = "2f74628befff23175279651023a8f1f9318ebaeb0c570dcc521ff32c00187825"
 kind = "source-binding"
 owners = ["theology/sacraments-at-a-glance"]
 
@@ -11151,7 +12059,7 @@ owners = ["theology/sacraments"]
 
 [[files]]
 path = "src/gemini/theology/sacraments/research/source-bindings.toml"
-sha256 = "0853fab144235a9c6c71c58b5f1fda48a23f7947ae23c486a3b0af0f6a0532ab"
+sha256 = "c3654a42578545e4aabab233bac32239e2a73e44150a9b3a3ed2e9923faef18d"
 kind = "source-binding"
 owners = ["theology/sacraments"]
 
