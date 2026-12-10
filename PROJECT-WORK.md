@@ -11,16 +11,21 @@ Last reconciled: 2026-12-09.
 
 <!-- promised-deliverable: story-of-salvation-calendars-2026-12-09 -->
 
-**Committed and locally verified on `feature/calendar-ics` (reconciled onto `origin/main` for publication).** On 2026-12-09 the
+**Complete and verified live.** On 2026-12-09 the
 maintainer requested (1) an independent full cold review of *The Story of
 Salvation* (appropriateness of readings, pace, structure, and UI quality),
 (2) an investigation into embedding the readings directly inside calendar
 entries so users can do their daily readings straight from their calendar app,
 and (3) yearly 12-month `.ics` calendars for reading the Bible in a year at
 each level — then approved full remediation of all cold-review findings ahead
-of publishing the calendars across 2026–2036.
+of publishing the calendars across 2026–2036 and authorized pushing fast-forward
+to `origin/main`.
 
-Delivered and locally verified on `feature/calendar-ics`:
+Delivered and verified live (`5e2ad59f13`, `dc9d81089b`, `7999c5b0ed`; GitHub
+Pages run `48455859775` succeeded across all jobs, and live
+`mystago.gy/scripture/calendars/index.html`, `scripture/index.html`,
+`scripture/track.html`, `library/scripture.html`, `reading-plans/`, and yearly
+`.ics` feeds match the local build byte for byte):
 - Independent blind-reader cold review and post-remediation second-pass review
   recorded in [cold-review.md](workflows/reviews/story-of-salvation-2026-12-09/cold-review.md)
   covering content, appropriateness, pace, structure, editorial register, web/print

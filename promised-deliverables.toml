@@ -4,7 +4,7 @@ schema_version = 1
 id = "story-of-salvation-calendars-2026-12-09"
 owner = "PROJECT-WORK.md"
 promise = "Perform an independent full cold review of The Story of Salvation (appropriateness, pace, structure, and UI quality), remediate all findings across the reading plan, tooling, and web/print UI, and publish yearly 12-month subscribable .ics calendars (2026-2036) for every level with full public-domain Douay-Rheims Scripture embedded cleanly inside each calendar entry."
-state = "in_progress"
+state = "complete"
 
   [[deliverables.requirements]]
   id = "story-of-salvation-cold-review"
@@ -33,7 +33,7 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "story-of-salvation-main-and-pages"
   criterion = "Upon maintainer authorization, rebase cleanly onto origin/main, push fast-forward to origin/main, and confirm the GitHub Pages deployment succeeds."
-  status = "open"
+  status = "pass"
   evidence = ["PROJECT-WORK.md"]
 
 [[deliverables]]
