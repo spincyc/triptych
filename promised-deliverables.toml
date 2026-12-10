@@ -1,6 +1,78 @@
 schema_version = 1
 
 [[deliverables]]
+id = "claude-christmas-integration-2026-12-10"
+owner = "PROJECT-WORK.md"
+promise = "Rebase and reconcile the Claude Christmas handbooks and their known-issues work onto origin/main, fix what that work had left open (the Gemini inventory, the web reader's transferred-Baptism season, the stale calendar-days shell test and usage transcripts) and anything the rebase exposes, and publish the result to main as a fast-forward."
+state = "in_progress"
+
+  [[deliverables.requirements]]
+  id = "rebase-onto-main"
+  criterion = "feature/triptych/seasonal is rebased onto origin/main (961c6352cd) at the maintainer's explicit request, with no merge commit; commits that only regenerated records are dropped and the records regenerated once on the rebased tree; the ledger, register and held-passage review keep both sides; the Claude, GPT and source-family inventories are regenerated, not hand-merged."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "gemini-inventory"
+  criterion = "Gemini's publication inventory includes the 14 altar-server guides added on 2026-12-06, each classified from an audit of its series' research records; source-inventory check passes for the Claude, GPT and Gemini inventories."
+  status = "pass"
+  evidence = ["src/sources/inventories/gemini-publications-v1.toml", "src/sources/inventories/gemini-classification-review-v1.toml"]
+
+  [[deliverables.requirements]]
+  id = "reader-transferred-baptism-season"
+  criterion = "Year files state seasons_otherwise where a territorial option reads a date otherwise, and the reader model, the Day page, the reader adapters and mass-today give each territorial branch its own season and week, so 9 January 2023 under the transferred Epiphany is Christmas Time; tools/tests/transferred_baptism_season.cjs and test_calendar_days_season_otherwise pass."
+  status = "pass"
+  evidence = ["tools/calendar-days", "src/web/browser/liturgy/assembly-model.js", "tools/tests/transferred_baptism_season.cjs"]
+
+  [[deliverables.requirements]]
+  id = "calendar-days-shell-test"
+  criterion = "tests/tools/calendar-days.test passes, its stale expectations updated only where a later deliberate change on main explains the new value."
+  status = "pass"
+  evidence = ["tests/tools/calendar-days.test"]
+
+  [[deliverables.requirements]]
+  id = "source-checks"
+  criterion = "make -k check-sources passes on the rebased tree; the catena accounting and commentary corpus failures exposed by main's author-standing row for Alphonsus are fixed by reviewed dispositions and a rebuilt corpus and register."
+  status = "pass"
+  evidence = ["src/sources/commentary/held-passage-review.yaml", "src/sources/commentary/mass-commentary-corpus.yaml", "docs/catena-collection.md"]
+
+  [[deliverables.requirements]]
+  id = "mass-today-note-indent"
+  criterion = "mass-today prints each paragraph of a multi-paragraph note whole under the prayer's indent in both the compact and expanded views, rather than beginning the second paragraph at column 0; test_historical_latin_cli and test_mass_today_option_order pass."
+  status = "pass"
+  evidence = ["tools/mass-today", "tools/tests/test_historical_latin_cli.py"]
+
+  [[deliverables.requirements]]
+  id = "usage-transcripts"
+  criterion = "scripts/replay_examples.py reports no divergence for calendar-rubrics and mass-today."
+  status = "pass"
+  evidence = ["tools/calendar-rubrics", "tools/mass-today"]
+
+  [[deliverables.requirements]]
+  id = "reader-suites"
+  criterion = "The reader and calendar unittest suites run against the rebased tree's own browser products; every failure is either fixed or shown inherited from main by running main's code on the same data, and the inherited ones are named in the register."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md", "tools/tests/test_liturgy_sparse_alternatives.py"]
+
+  [[deliverables.requirements]]
+  id = "records-regenerated"
+  criterion = "On the rebased tree: tools/browser-products record succeeds and check passes; release-bindings refresh is scoped with --only to this work's paths and status reports 0 stale; tools/corpus-index refresh --readers runs and make check-corpus-index passes."
+  status = "pass"
+  evidence = ["release/browser-products.json", "release/public-alpha.json", "src/index/corpus/index.json"]
+
+  [[deliverables.requirements]]
+  id = "deploy-gates"
+  criterion = "make check-deployment-sources, make public-site and public-alpha verify --deployment-target github-pages pass locally before the push."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "published"
+  criterion = "The work reaches origin/main as a genuine fast-forward, the Pages run it triggers succeeds, and the two Christmas volumes are served live."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+[[deliverables]]
 id = "story-of-salvation-calendars-2026-12-09"
 owner = "PROJECT-WORK.md"
 promise = "Perform an independent full cold review of The Story of Salvation (appropriateness, pace, structure, and UI quality), remediate all findings across the reading plan, tooling, and web/print UI, and publish yearly 12-month subscribable .ics calendars (2026-2036) for every level with full public-domain Douay-Rheims Scripture embedded cleanly inside each calendar entry."
@@ -110,7 +182,7 @@ state = "complete"
 
   [[deliverables.requirements]]
   id = "christmas-handbooks-corpus-index"
-  criterion = "src/index is regenerated from the committed inputs with tools/corpus-index refresh --readers and make check-corpus-index passes. Blocked on 2026-12-09 at first: the regenerated index would be 67,331,399 bytes against the 64 MiB TOTAL_LIMIT in scripts/_corpus_index.py. Resolved the same day by the known-issues deliverable, which took main's 128 MiB line (a059f366cd) and refreshed the index (895b924494)."
+  criterion = "src/index is regenerated from the committed inputs with tools/corpus-index refresh --readers and make check-corpus-index passes. Blocked on 2026-12-09 at first: the regenerated index would be 67,331,399 bytes against the 64 MiB TOTAL_LIMIT in scripts/_corpus_index.py. Resolved the same day by the known-issues deliverable, which took main's 128 MiB line (a059f366cd) and refreshed the index; the 2026-12-10 rebase onto main regenerated it again (claude-christmas-integration-2026-12-10)."
   status = "pass"
   evidence = ["scripts/_corpus_index.py", "src/index/corpus/index.json", "PROJECT-WORK.md"]
 
