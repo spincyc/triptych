@@ -372,6 +372,10 @@ READER_SOURCE_FORMS = (
     (re.compile(r",? physical HTML lines? [0-9]+(?:(?:,| and) [0-9]+)*"), ""),
     (re.compile(r"source-internal chronological calibration"), "the article's own chronology"),
     (re.compile(r"(?<=[0-9])-(?=[0-9])"), "–"),
+    # A title a record quotes with straight marks ("article 'David, King,'")
+    # would print in TeX as two closing quotes; give it its opening one. An
+    # apostrophe inside or after a word ("Paul's", "writers'") opens nothing.
+    (re.compile(r"(?<![\w'])'([^'\n]*?\S)'(?!\w)"), "\N{LEFT SINGLE QUOTATION MARK}\\1\N{RIGHT SINGLE QUOTATION MARK}"),
 )
 _DOTTED_LOCUS_RE = re.compile(r"([0-9]?[A-Za-z]+)\.([0-9]+)(?:\.([0-9]+))?(?:-([0-9]+))?")
 _SLUG_LOCUS_RE = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)+")

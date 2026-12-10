@@ -1463,10 +1463,12 @@ shown as a date pending that qualification rather than printed bare or left to
 refuse the whole table.
 
 No sentence refers to a row by its position, and a book is named one way: the
-table's abbreviation in passage labels, the corpus's own subject titles
-elsewhere (the Apocalypse, never "Revelation"). A proper with no dossier prints
-its absent state instead of a table: a ritual Mass's missing calendar formulary,
-or a postconciliar leaf whose reviewed appointment input is not yet written.
+table's abbreviation in passage labels (save a postconciliar v4 citation the
+Douay name would turn into another book; see v4's first correction below),
+the corpus's own subject titles elsewhere (the Apocalypse, never
+"Revelation"). A proper with no dossier prints its absent state instead of a
+table: a ritual Mass's missing calendar formulary, or a postconciliar leaf
+whose reviewed appointment input is not yet written.
 Because `refresh --check` holds every byte, the content preflight's scan of
 authored prose for dates does not read `generated/`; the rows the page inputs
 are still checked. A leaf whose manifest cannot declare a presentation (no
@@ -1616,7 +1618,14 @@ Sunday of Advent, Year B is its first leaf.
    token that differs from the book's name: "2 Kings. 7:1–5". "Kings" is a
    word of the book's own title, so v4 prints "2 Kings 7:1–5", the rule the
    evidence notes already used (`reader_book_names` in the wiring, read by
-   both).
+   both). *Amended 2026-12-10:* a postconciliar Passage cell keeps the
+   appointment's own book name wherever the Douay name would be the
+   canonical name of a different book, because the Lectionary's reader
+   knows "2 Kings" as another book: Year B's First Reading prints
+   "2 Samuel 7:1–5". A 1962 table, and the Douay-Rheims edition's own loci
+   in the evidence notes, keep the Douay names, and "3 Kings", which names
+   no other book, is not renamed. v4 is amended in place rather than
+   succeeded because no leaf published under it must keep the old bytes.
 2. **Corpus wording in reader form.** Subject titles, short labels,
    descriptions, settings, concise dates, qualifications and calendar
    estimates pass through `READER_FORMS`: "Petavius via Sloet; transcription
@@ -1634,6 +1643,10 @@ Sunday of Advent, Year B is its first leaf.
    Catholic Bishops website (2026)", not "… USCCB web state (2026)". A passage
    record's dotted locus prints as the page cites Scripture ("Ps. 70:1",
    "1 Kings 21:1–15"), and a file-name slug as words ("responsa I–IX").
+   A title a record quotes with straight marks ("article 'David, King,'")
+   takes its opening mark, where TeX would print two closing ones
+   (amended 2026-12-10; the record itself, pinned by other providers'
+   bindings, keeps its bytes).
 4. **Fixed sentences without production vocabulary.** The evidence
    introduction and the absent-date sentences no longer speak of "the corpus"
    or "research pending".
