@@ -4,7 +4,7 @@ schema_version = 1
 id = "claude-christmas-integration-2026-12-10"
 owner = "PROJECT-WORK.md"
 promise = "Rebase and reconcile the Claude Christmas handbooks and their known-issues work onto origin/main, fix what that work had left open (the Gemini inventory, the web reader's transferred-Baptism season, the stale calendar-days shell test and usage transcripts) and anything the rebase exposes, and publish the result to main as a fast-forward."
-state = "in_progress"
+state = "complete"
 
   [[deliverables.requirements]]
   id = "rebase-onto-main"
@@ -69,7 +69,7 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "published"
   criterion = "The work reaches origin/main as a genuine fast-forward, the Pages run it triggers succeeds, and the two Christmas volumes are served live."
-  status = "open"
+  status = "pass"
   evidence = ["PROJECT-WORK.md"]
 
 [[deliverables]]

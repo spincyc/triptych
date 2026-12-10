@@ -11,7 +11,7 @@ Last reconciled: 2026-12-10.
 
 <!-- promised-deliverable: claude-christmas-integration-2026-12-10 -->
 
-**In progress: gates pass; the push and its Pages run are pending.** On
+**Complete.** On
 2026-12-10 the maintainer asked for the Christmas handbooks and their
 known-issues work to be rebased and reconciled onto `main`, pushed to
 `main`, and for what was still open to be fixed.
@@ -124,8 +124,16 @@ refreshed after the bindings from the start. The built site serves both
 Christmas volumes, web and print, linked from the Traditional Latin Mass
 and Novus Ordo library pages. The outgoing range is a fast-forward of
 `main`: 28 commits, no merges, no binary files, and no credentials,
-personal data or machine paths. Publication is recorded here when the
-Pages run it starts has been verified.
+personal data or machine paths.
+
+Published. `main` fast-forwarded from `f8778424d8` to `092093bb56`, and
+the Pages run that push started passed every job, its deploy in 1 minute
+17 seconds. mystago.gy serves both Christmas volumes: the two web
+editions byte-identical to the local build, and the two print pages,
+whose typesetting bundles load. `main`'s two Pages runs before it
+(`033b44059d`, `f8778424d8`) failed only in the deploy step, which waited
+out its 10-minute limit with no status from Pages; this run's deploy did
+not, so the workflow is unchanged.
 
 ## The Story of Salvation cold review, full remediation, and yearly embedded `.ics` calendars, 2026-12-09
 
