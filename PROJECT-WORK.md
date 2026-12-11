@@ -93,7 +93,10 @@ Two independent builds agreed across all thirteen browser-product families
 and all 169,389 files. The global release check accepted the 27 existing
 source records needed by this edition, with zero stale bindings. The
 [archived run](src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/record.md)
-contains the 54 packets, 54 results and terminal acceptance.
+contains the 54 packets, 54 results and terminal acceptance. Its independent
+reproduction was byte-identical. Recording and checking the products after
+archiving reproduced the same descriptor and the same three reader files.
+The deliverable ledger passed its completion check for this edition.
 
 ## Pages deploy: retry a timed-out deployment, 2026-12-10
 
