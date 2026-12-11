@@ -49,13 +49,13 @@ provider = "claude"
 run_id = "b9ee489b4bb28f17"
 workflow = "proper-study"
 workflow_version = 21
-stage = "homily-review"
+stage = "web-review"
 iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
 advisory_count = 5
-observation_count = 9
+observation_count = 7
 
 [[stages]]
 stage = "homily-review"
@@ -107,15 +107,15 @@ observation_count = 5
 
 [[stages]]
 stage = "web-review"
-iteration = 1
+iteration = 0
 disposition = "PASS"
-run_id = "0b5aaace6f7454a3"
+run_id = "b9ee489b4bb28f17"
 workflow = "proper-study"
 workflow_version = 21
 standing = 0
 accepted_count = 0
 advisory_count = 0
-observation_count = 3
+observation_count = 1
 
 [[advisories]]
 stage = "research-review"
@@ -189,15 +189,5 @@ note = "The prior advisories SYN-006 and SYN-009 to SYN-012 were each checked ag
 
 [[observations]]
 stage = "web-review"
-location = "build/web/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc.md L440-456 (generated Scriptural Date and Location table) and L464-508 (evidence notes)"
-note = "Still as recorded at iteration 0, and checked again in this conversion: the generated table mixes book abbreviations with and without periods ('Gen.', 'Ps.', 'Mal.', 'Eph.' beside 'Isa', 'Lk') and era placements ('c. 1055-1015 B.C.' beside 'B.C. 740-701' and 'c. B.C. 7-3'), and the Responsorial Psalm label prints 'Ps. 98:1 (Heb.; Vg. 97)' twice. These come from the shared generator, not from this leaf's prose."
-
-[[observations]]
-stage = "web-review"
-location = "build/web/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc.md L476; src/sources/works/catholic-encyclopedia/volume-4/editions/new-york-1908/passages/corbett-david-usual-chronology.toml line 7"
-note = "Still as recorded at iteration 0: the evidence note prints the locator as ’David, King,’ with a closing glyph at both ends, because the shared passage record's locus uses ASCII straight quotes. The fix belongs to the shared record or the generator's quote handling."
-
-[[observations]]
-stage = "web-review"
-location = "src/web/browser/shared/publication-reader.css 326-347 (site chrome, not this leaf)"
-note = "This stage recorded at iteration 0 that the sidebar's disclosure caret overlaps the two longest lane titles at 1280 px. I could not re-check it at iteration 1: in my scratch preview the sidebar contents did not display expanded, although the markup carries all 52 section links."
+location = "build/web/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc.md L438-510 (generated Scriptural Date and Location table and evidence notes; generated/scriptural-date-location.tex, research/chronology-table.tex)"
+note = "Checked again in this conversion: the earlier book-abbreviation mix and the 'David, King,' quotation glyph are resolved, but the table still mixes era placements ('c. 1055-1015 B.C.', 'B.C. 740-701', 'c. B.C. 7-3', 'A.D. 1598', 'c. A.D. 70'), the Responsorial Psalm label prints 'Ps. 98:1' twice, the Communion Antiphon label is Vulgate-first ('Ps. 86:3 (Vg.; Heb. 87)') where the Responsorial Psalm label and the study's body are Hebrew-first ('Psalm 87 (86)'), and the evidence notes spell 'Douay-Rheims' with a hyphen where the study uses an en dash. These come from the shared generator and corpus, not this leaf's prose."

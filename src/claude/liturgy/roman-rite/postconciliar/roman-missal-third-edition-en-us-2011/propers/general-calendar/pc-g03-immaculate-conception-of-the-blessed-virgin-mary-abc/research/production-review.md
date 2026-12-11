@@ -1200,3 +1200,64 @@ authority, orientation and orientation-v4 requirements; every
 scratch (not a print review) set 4 pages, the speech on pages 1-2 and the
 note and References on pages 3-4, with no overfull boxes or undefined
 references.
+
+## Install-publication: proper-study `b9ee489b4bb28f17`, install-publication, iteration 0 (2026-12-10)
+
+Recorded by `claude-opus-5-5` in a fresh Claude Code subagent (packet effort
+high). No prior, carried or advisory finding was forwarded. No prose, evidence
+record, component manifest, entrypoint or generation record was changed. The
+leaf was installed by run `0b5aaace6f7454a3`; this revision run refreshes that
+installation and creates no new wiring.
+
+**Completed reviews.** From the run's engine state. The SHA-256 is that of the
+accepting result. Every one of the run's 28 recorded result files still has its
+recorded hash, and the five review seals, recomputed in source mode with the
+pipeline's own seal commands, equal the inputs the accepting reviews sealed;
+the web seal was recomputed again after this stage's inspection record and
+still matched.
+
+| Review | Iterations and dispositions | Accepting result SHA-256 |
+| --- | --- | --- |
+| Research review | 0 pass; 1 pass | `cee245737c8c882157cf5fcd9c4bfb835bcd6dc76642636747e8ae3d14b0b57e` |
+| Study review | 0 changes required (routed to research); 1 pass | `96b09abbaba6d8a12663820f1014121a0d93ccc545c49e2a99100b20283a41b6` |
+| Synthesis review | 0 pass | `069e7e880066ca451f5f002dc7bf7f8efcd1f11bfdceeb60536943b509f69bb0` |
+| Homily review | 0 pass | `1aab2fa0445838de6da4895a190cfcb5e3758a83acf92b4ed72e726c9a659e05` |
+| Artifact gates | 0 pass | `97af5c9c6c70bfc4459030f6b4c4d3ef1c5d44f458a9759ff4ab5fcbb5607d3c` |
+| Web review | 0 pass | `70a3a9424907ebe4d9d998246a4934999a7aac46f23844eeb19ec08a71110e1d` |
+
+Study review 0 routed STU-043 to research; research review 1 judged the
+repaired research and study review 1 the study written from it. The engine
+holds no accepted finding from this run.
+
+**Web edition.** A fresh conversion of the study from current sources is
+byte-identical to the reviewed one (SHA-256
+`9cdf410b5c07642b2f3df429c51670e24614e90900670ceb9d210ced19cf8f32`, as in
+`research/web-artifact.json`). The derived revision stamp from committed
+sources, as generate-web reported it for all three editions, is
+2026-12-11T02:57:47Z. `web-edition.toml` now records this run's web review 0
+as the study reader's inspection, replacing the first run's record. No review
+of the synthesis and homily conversions ran, so those readers remain
+converter-verified only.
+
+**Release records and catalog.** The three release records (study,
+`-synthesis`, `-homily`) from the first run's installation are correct and
+unchanged: each `alpha` under `perpetual-public-repository-2026`. In
+`library/novus-ordo-liturgy.md` the Claude cell of the PC-G03 row already links
+the three readers and the page keeps its one `claude:` marker for the leaf; no
+catalog row or marker changed. No PDF was built or linked.
+
+**Checks run before the shared records were refreshed.** `tools/tpt
+web-edition check --leaf`: three readers convert with every fidelity audit.
+`scripts/_proper_study.py check`, publication phase, with the options of the
+publication gate: passed. `tools/check-web-edition` for the leaf and `make
+check-web-editions` for Claude: passed.
+
+**Shared records.** The Claude publication inventory, the browser-product
+descriptor and the release bindings are refreshed after this entry is written,
+because some of them bind this file. The stage's result reports their outcomes.
+
+**Standing findings.** No blocking finding stands. The five advisories and
+seven observations of the passing reviews are in
+`evaluations/blocking-findings-v1.toml`.
+
+**Print.** No export was requested. No PDF was built or inspected.
