@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.marius-victorinus.commentarii-in-epistulam-ad-philippenses.2026-sophia-scriptura-pl8-latin.complete-normalized-6d99d346"
+edition_id = "edition.marius-victorinus.commentarii-in-epistulam-ad-philippenses.2026-sophia-scriptura-pl8-latin"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Public-domain Latin patristic text (Migne PL 8:1197–1236) published in digital bilingual edition by Sophia Scriptura under CC BY-SA 4.0 (https://sophiascriptura.com/about/). https://sophiascriptura.com/fathers/victorinus-philippenses/"
+rights_jurisdiction = "United States"
+license = "CC-BY-SA-4.0"
+source_url = "https://sophiascriptura.com/data/idx/text/victorinus-philippenses.json"
+provenance = "Complete 57-section Latin reading text of Marius Victorinus's Commentarii in epistulam ad Philippenses (Migne PL 8:1197–1236), extracted verbatim in exact natural reading order (57 UTF-8 LF-terminated paragraph lines across 57 cohesive passages)."
+retrieved = "2026-12-10"
+sha256 = "6d99d3465a5c972e1cca2f2b38fa1da6740aefe9f84571e0f15537ebe1c9bde7"
+byte_size = 96724
+path = "src/sources/works/marius-victorinus/commentarii-in-epistulam-ad-philippenses/editions/2026-sophia-scriptura-pl8-latin/artifacts/complete-normalized-6d99d346/source.txt"
+derived_from = "artifact.marius-victorinus.commentarii-in-epistulam-ad-philippenses.2026-sophia-scriptura-pl8-latin.complete-latin-json-6748fa15"
+transformation = "Extract the Latin 'o' field across all 57 sections in exact natural reading order from the tracked raw JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated physical line per paragraph without altering words."
+encoding = "utf-8"
+indexable = true

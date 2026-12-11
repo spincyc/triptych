@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.hesychius-of-jerusalem.capita-in-duodecim-prophetas.2026-sophia-scriptura-claude.complete-normalized-b372dba0"
+edition_id = "edition.hesychius-of-jerusalem.capita-in-duodecim-prophetas.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "English translation by Claude (Anthropic) published by Sophia Scriptura, which dedicates all its translations and digital editions to the public domain under CC0 1.0 (https://sophiascriptura.com/about/). https://sophiascriptura.com/fathers/hesychius-jerusalem-capita-prophetarum/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/data/idx/text/hesychius-jerusalem-capita-prophetarum.json"
+provenance = "Complete 12-section English reading text of Hesychius of Jerusalem's Capita in duodecim prophetas (Migne PG 93 cols. 1339–1370), extracted verbatim in exact natural reading order (32 UTF-8 LF-terminated paragraph lines across 12 cohesive passages)."
+retrieved = "2026-12-10"
+sha256 = "b372dba076269d07e48a787bdd26f4ee67ff6e425866ec57638fa8a8311a7f7b"
+byte_size = 37449
+path = "src/sources/works/hesychius-of-jerusalem/capita-in-duodecim-prophetas/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-b372dba0/source.txt"
+derived_from = "artifact.hesychius-of-jerusalem.capita-in-duodecim-prophetas.2026-sophia-scriptura-claude.complete-english-json-8fe8ab35"
+transformation = "Extract the English 't' field across all 12 sections in exact natural reading order from the tracked raw JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated physical line per paragraph without altering words."
+encoding = "utf-8"
+indexable = true

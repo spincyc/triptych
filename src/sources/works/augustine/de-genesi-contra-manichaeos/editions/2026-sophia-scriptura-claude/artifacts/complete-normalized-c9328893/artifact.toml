@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.augustine.de-genesi-contra-manichaeos.2026-sophia-scriptura-claude.complete-normalized-c9328893"
+edition_id = "edition.augustine.de-genesi-contra-manichaeos.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its English translation by Claude (Anthropic), notes, and structured data to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Translated from J.-P. Migne, ed., PL 34 (Paris, 1841), cols. 173–220. https://sophiascriptura.com/fathers/augustine-genesi-manichaeos/"
+rights_jurisdiction = "International"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/data/idx/text/augustine-genesi-manichaeos.json"
+provenance = "Complete 54-section English reading text of Augustine of Hippo's On Genesis against the Manichees (PL 34:173–220), extracted verbatim in exact natural reading order (69 UTF-8 LF-terminated paragraph lines across 54 cohesive passages)."
+retrieved = "2026-12-10"
+sha256 = "c9328893139d1ac6b99d34292b4ad2915d46396203bb3a6eaf988ef323f97d18"
+byte_size = 142515
+path = "src/sources/works/augustine/de-genesi-contra-manichaeos/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-c9328893/source.txt"
+derived_from = "artifact.augustine.de-genesi-contra-manichaeos.2026-sophia-scriptura-claude.complete-english-json-07b15609"
+transformation = "Extract the English 't' field across all 54 sections in exact natural reading order from the tracked raw JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated physical line per paragraph without altering words."
+encoding = "utf-8"
+indexable = true

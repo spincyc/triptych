@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.eusebius-of-caesarea.eclogae-propheticae.2026-sophia-scriptura-claude.complete-normalized-879c2e5a"
+edition_id = "edition.eusebius-of-caesarea.eclogae-propheticae.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "English translation by Claude (Anthropic) published by Sophia Scriptura, which dedicates all its translations and digital editions to the public domain under CC0 1.0 (https://sophiascriptura.com/about/). https://sophiascriptura.com/fathers/eusebius-eclogae-propheticae/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/data/idx/text/eusebius-eclogae-propheticae.json"
+provenance = "Complete 127-section English reading text of Eusebius of Caesarea's Prophetic Extracts (Gaisford (1842) / PG 22:1021–1262), extracted verbatim in exact natural reading order (151 UTF-8 LF-terminated paragraph lines across 126 cohesive passages)."
+retrieved = "2026-12-10"
+sha256 = "879c2e5a1f8d10a1fc46fc5e0d01309b4dcf96e9977b2aae6f03fcb66ac1310d"
+byte_size = 333586
+path = "src/sources/works/eusebius-of-caesarea/eclogae-propheticae/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-879c2e5a/source.txt"
+derived_from = "artifact.eusebius-of-caesarea.eclogae-propheticae.2026-sophia-scriptura-claude.complete-english-json-b9d94fa6"
+transformation = "Extract the English 't' field across all 127 sections in exact natural reading order from the tracked raw JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated physical line per paragraph without altering words."
+encoding = "utf-8"
+indexable = true

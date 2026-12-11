@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.ambrosiaster.commentarius-in-epistolam-ad-corinthios-primam.2026-sophia-scriptura-pl17-latin.complete-normalized-ea7431cd"
+edition_id = "edition.ambrosiaster.commentarius-in-epistolam-ad-corinthios-primam.2026-sophia-scriptura-pl17-latin"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Public-domain Latin patristic text (J.-P. Migne, Patrologiae cursus completus, series Latina, vol. 17, Paris, 1844–1864, cols. 183–276); digital Latin transcription published by Sophia Scriptura under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0; https://creativecommons.org/licenses/by-sa/4.0/), which Triptych retains on tracked Latin artifacts. https://sophiascriptura.com/fathers/ambrosiaster-1-corinthios/"
+rights_jurisdiction = "United States"
+license = "CC-BY-SA-4.0"
+source_url = "https://sophiascriptura.com/data/idx/text/ambrosiaster-1-corinthios.json"
+provenance = "Complete 348-section Latin reading text of Ambrosiaster's Commentary on 1 Corinthians (PL 17:183–276), extracted verbatim in exact natural reading order (348 UTF-8 LF-terminated paragraph lines across 347 cohesive passages)."
+retrieved = "2026-12-10"
+sha256 = "ea7431cde0a387488816fe717c2ead3ce4507ac4c0ff2280e5df4831c1f3ba9f"
+byte_size = 239723
+path = "src/sources/works/ambrosiaster/commentarius-in-epistolam-ad-corinthios-primam/editions/2026-sophia-scriptura-pl17-latin/artifacts/complete-normalized-ea7431cd/source.txt"
+derived_from = "artifact.ambrosiaster.commentarius-in-epistolam-ad-corinthios-primam.2026-sophia-scriptura-pl17-latin.complete-latin-json-2afa32d5"
+transformation = "Extract the Latin 'o' field across all 348 sections in exact natural reading order from the tracked raw JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated physical line per paragraph without altering words."
+encoding = "utf-8"
+indexable = true

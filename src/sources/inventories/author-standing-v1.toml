@@ -1284,3 +1284,42 @@ standing = "saint"
 standing_basis = "Pope Benedict XVI's General Audience of 5 December 2007 ('Saint Chromatius of Aquileia') and the Catholic Encyclopedia ('St. Chromatius', 1908) identify St. Chromatius (bishop of Aquileia from 387/388, died about 406–407) as a Nicene bishop and exegete who participated in the Council of Aquileia (381), opposed Arianism, corresponded with St. Ambrose, St. Jerome, and Rufinus, supported St. John Chrysostom, and authored the surviving treatises on the Gospel of Matthew and sermon on the Beatitudes."
 basis_sources = ["https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20071205.html", "https://www.newadvent.org/cathen/03730a.htm"]
 confession = "Catholic"
+
+# ---------------------------------------------------------------------------
+# Patristic commentators added 2026-12-10 (Wave 9).
+# Each cited Catholic Encyclopedia page was fetched whole with curl on
+# 2026-12-10 and read locally before recording the entry.
+# ---------------------------------------------------------------------------
+
+[[persons]]
+id = "ambrosiaster"
+namespaces = ["ambrosiaster"]
+name = "Ambrosiaster"
+names = ["Ambrosiaster", "Pseudo-Ambrose", "Pseudo-Ambrosius"]
+died = "not established by the cited source (wrote in Rome under Pope Damasus, 366–384)"
+standing = "ecclesiastical-writer"
+standing_basis = "The Catholic Encyclopedia ('Ambrosiaster', 1907) identifies Ambrosiaster as the fourth-century Latin ecclesiastical writer active in Rome under Pope Damasus (366–384) who authored the commentary on all thirteen Epistles of St. Paul except Hebrews (PL 17:45–508) and the Quaestiones Veteris et Novi Testamenti, noting that his teaching is orthodox with the sole reservation of a belief in the millennium."
+basis_sources = ["https://www.newadvent.org/cathen/01406a.htm"]
+confession = "Catholic"
+
+[[persons]]
+id = "eucherius-of-lyon"
+namespaces = ["eucherius-of-lyon"]
+name = "Eucherius of Lyon"
+names = ["Eucherius of Lyon", "Eucherius of Lyons", "St Eucherius", "St Eucherius of Lyon", "Saint Eucherius of Lyon"]
+died = "about 449"
+standing = "saint"
+standing_basis = "The Catholic Encyclopedia ('St. Eucherius', 1909) identifies St. Eucherius (born latter half of the fourth century; died about 449) as a monk of Lérins and Metropolitan Bishop of Lyons (probably from 434; attended the First Council of Orange in 441), friend and correspondent of John Cassian, St. Hilary of Arles, and St. Honoratus, and author of the Formulae spiritalis intellegentiae and Instructiones ad Salonium."
+basis_sources = ["https://www.newadvent.org/cathen/05595a.htm"]
+confession = "Catholic"
+
+[[persons]]
+id = "marius-victorinus"
+namespaces = ["marius-victorinus"]
+name = "Marius Victorinus"
+names = ["Marius Victorinus", "Caius Marius Victorinus", "Gaius Marius Victorinus", "Victorinus Afer"]
+died = "after 362 (exact date not stated by the cited article)"
+standing = "ecclesiastical-writer"
+standing_basis = "The Catholic Encyclopedia ('Caius Marius Victorinus', 1912) identifies Caius Marius Victorinus (born in Africa about 300; public teacher of rhetoric in Rome; publicly converted to Christianity before 361 as recounted by St. Augustine; retired under Julian's 362 edict) as a fourth-century Nicene Catholic theologian who wrote anti-Arian treatises (Adversus Arium, De Homoousio Recipiendo), hymns on the Trinity, and Latin commentaries on Galatians, Ephesians, and Philippians."
+basis_sources = ["https://www.newadvent.org/cathen/15414b.htm"]
+confession = "Catholic"

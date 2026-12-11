@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.severian-of-gabala.in-illud-quomodo-hic-litteras-scit.2026-sophia-scriptura-claude.complete-normalized-61071e9d"
+edition_id = "edition.severian-of-gabala.in-illud-quomodo-hic-litteras-scit.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "English translation by Claude (Anthropic) published by Sophia Scriptura, which dedicates all its translations and digital editions to the public domain under CC0 1.0 (https://sophiascriptura.com/about/). https://sophiascriptura.com/fathers/severian-litteras/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/data/idx/text/severian-litteras.json"
+provenance = "Complete 4-section English reading text of Severian of Gabala's In illud: Quomodo hic litteras scit (Migne PG 59 cols. 643–652), extracted verbatim in exact natural reading order (6 UTF-8 LF-terminated paragraph lines across 4 cohesive passages)."
+retrieved = "2026-12-10"
+sha256 = "61071e9d1afc3360d72b9bc6f2a38aa6704d7119f53f16d95d64f1655b9fb301"
+byte_size = 37266
+path = "src/sources/works/severian-of-gabala/in-illud-quomodo-hic-litteras-scit/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-61071e9d/source.txt"
+derived_from = "artifact.severian-of-gabala.in-illud-quomodo-hic-litteras-scit.2026-sophia-scriptura-claude.complete-english-json-9e2925a0"
+transformation = "Extract the English 't' field across all 4 sections in exact natural reading order from the tracked raw JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated physical line per paragraph without altering words."
+encoding = "utf-8"
+indexable = true

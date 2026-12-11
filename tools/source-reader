@@ -952,11 +952,11 @@ def read_discovery(target: Path) -> dict:
 
 def reviewed_versions(root: Path, works: list[dict]) -> dict:
     """Group explicitly reviewed passage pairs by the edition a reader has opened."""
-    from _catena import EDGES_RELATIVE, _load_yaml, _passage_translators
+    from _catena import EDGES_RELATIVE, _passage_translators, load_edges
     register = root / EDGES_RELATIVE
     if not register.is_file():
         return {}
-    fragments = {row["passage_id"]: row for row in _load_yaml(register)["fragments"]}
+    fragments = {row["passage_id"]: row for row in load_edges(root)["fragments"]}
     readable = {passage["id"]: (edition, passage)
                 for work in works for edition in work["editions"] for passage in edition["passages"]
                 if passage["reading"]["readable"]}

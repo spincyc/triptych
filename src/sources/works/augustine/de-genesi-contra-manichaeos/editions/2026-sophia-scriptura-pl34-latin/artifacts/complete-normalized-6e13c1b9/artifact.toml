@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.augustine.de-genesi-contra-manichaeos.2026-sophia-scriptura-pl34-latin.complete-normalized-6e13c1b9"
+edition_id = "edition.augustine.de-genesi-contra-manichaeos.2026-sophia-scriptura-pl34-latin"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "J.-P. Migne, ed., Patrologiae cursus completus, series Latina, vol. 34 (Paris, 1841), cols. 173–220 (Benedictine text of the Maurists): the 1841 printed edition is in the public domain; the digital Latin text presented by Sophia Scriptura is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). https://sophiascriptura.com/fathers/augustine-genesi-manichaeos/"
+rights_jurisdiction = "International"
+license = "CC-BY-SA-4.0"
+source_url = "https://sophiascriptura.com/data/idx/text/augustine-genesi-manichaeos.json"
+provenance = "Complete 54-section Latin reading text of Augustine of Hippo's On Genesis against the Manichees (PL 34:173–220), extracted verbatim in exact natural reading order (54 UTF-8 LF-terminated paragraph lines across 54 cohesive passages)."
+retrieved = "2026-12-10"
+sha256 = "6e13c1b93cceff07845470aa035be5f8c7a152f289f9092d9ab08f73a49b09a1"
+byte_size = 130367
+path = "src/sources/works/augustine/de-genesi-contra-manichaeos/editions/2026-sophia-scriptura-pl34-latin/artifacts/complete-normalized-6e13c1b9/source.txt"
+derived_from = "artifact.augustine.de-genesi-contra-manichaeos.2026-sophia-scriptura-pl34-latin.complete-latin-json-9f21505a"
+transformation = "Extract the Latin 'o' field across all 54 sections in exact natural reading order from the tracked raw JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated physical line per paragraph without altering words."
+encoding = "utf-8"
+indexable = true

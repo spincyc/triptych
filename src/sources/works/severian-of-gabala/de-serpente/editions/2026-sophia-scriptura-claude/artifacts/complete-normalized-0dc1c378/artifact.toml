@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.severian-of-gabala.de-serpente.2026-sophia-scriptura-claude.complete-normalized-0dc1c378"
+edition_id = "edition.severian-of-gabala.de-serpente.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "English translation by Claude (Anthropic) published by Sophia Scriptura, which dedicates all its translations and digital editions to the public domain under CC0 1.0 (https://sophiascriptura.com/about/). https://sophiascriptura.com/fathers/severian-serpente/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/data/idx/text/severian-serpente.json"
+provenance = "Complete 9-section English reading text of Severian of Gabala's De serpente (Migne PG 56 cols. 499–516), extracted verbatim in exact natural reading order (9 UTF-8 LF-terminated paragraph lines across 9 cohesive passages)."
+retrieved = "2026-12-10"
+sha256 = "0dc1c3786674cfbcb1f595f9bca8ab298ec22a5b33617252824ff4f72fc16907"
+byte_size = 54017
+path = "src/sources/works/severian-of-gabala/de-serpente/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-0dc1c378/source.txt"
+derived_from = "artifact.severian-of-gabala.de-serpente.2026-sophia-scriptura-claude.complete-english-json-787db8b5"
+transformation = "Extract the English 't' field across all 9 sections in exact natural reading order from the tracked raw JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated physical line per paragraph without altering words."
+encoding = "utf-8"
+indexable = true
