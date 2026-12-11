@@ -1,0 +1,38 @@
+{
+  "admitted_passage_ids_new": [],
+  "admitted_passage_ids_standing": "Unchanged from iteration 0: 26 admitted rows naming 42 passage ids (Ambrose, Augustine, Bernard, Cyril, the Greek catena of Codex Zacynthius, Gregory, Jerome, Chrysostom, Rabanus Maurus and the Catena aurea), as listed in source-registration-0000.json.",
+  "artifact_path": "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/source-dispositions.toml",
+  "checks": [
+    "tools/tpt source-reader structure --strict: exit 0, written to the working projection (86525 files).",
+    "tools/tpt source-reader structure --strict --check: exit 0 at about 10:38; exit 2 (drift) at about 11:00 after only the concurrent run's leaf files changed; after regeneration, exit 0 ('is current', 86525 files) at 11:09.",
+    "tools/source-library validate: exit 0 (artifact=14073 corpus=5 edition=15413 passage=78697 segment=13512 work=11411 bindings=10777).",
+    "python3 scripts/_proper_study.py source-dispositions --mode source (claude, this document): exit 0.",
+    "python3 scripts/_proper_study.py binding-digests (claude, this document): 114 bindings. Every one of the 126 rows' binding_sha256 and source_id matches, and every binding has at least one row.",
+    "python3 scripts/_proper_study.py check --phase research --require-source-dispositions --mode source: exit 0.",
+    "python3 scripts/_proper_study.py check --phase scope --mode source: exit 0.",
+    "make check-sources was not rerun. In iteration 0 it failed only on stale publication-inventory pins (this run's working-tree research files, the concurrent run's files and inherited GPT pins) and on the source-family-migration catalog snapshot. Those re-records are reserved to the installer and driver."
+  ],
+  "deferred_and_rejected_standing": "Unchanged: 29 deferred rows (including anthony-advent-4-latin-2026-12-10, missing retained-text and passage-record) and 1 rejected row (breviary-lesson-7). Totals: 26 admitted, 29 deferred, 1 rejected, 8 lead and 62 not-commentary, which is 126 rows for 114 bindings.",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "GATE-SOURCE-PROJECTION-CURRENT",
+      "note": "Regenerated with tools/tpt source-reader structure --strict, and --check reported it current (exit 0) at about 10:38. At about 11:00 a second --check failed (exit 2) with the same drift message and the same first three editions. Neither the projection files nor any src/sources record had changed, and HEAD had not moved. The only files changed in between were the concurrent postconciliar run's leaf files (sections, generation metadata, evaluations and production review), so the projection evidently depends on leaf files outside src/sources. Regenerated again: structure --strict exit 0, then --check exit 0 ('is current', 86525 files) at 11:09. It will drift again whenever the concurrent run edits its leaf before this run's preflight.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes_for_driver": [
+    "No repository file was created or changed in this iteration.",
+    "The strict working projection depends on leaf files outside src/sources: the concurrent postconciliar run's authoring edits (no source-record change) brought back the same 100-edition drift. Before this run's preflight, either pause the concurrent run's authoring or regenerate the projection (tools/tpt source-reader structure --strict) immediately before the gate. If the drift is unintended, it may need a fix in tools or scripts, which this stage may not edit.",
+    "Inventory re-records named in iteration 0 still belong to the installer and driver: claude-publications-v1.toml pins, the GPT publications-v1.toml pins and the source-family-migration canonical_catalog_snapshot.",
+    "No background commands are left running."
+  ],
+  "records_written": [],
+  "registered_sources": [
+    "edition.anthony-of-padua.sermons-for-sundays-and-festivals.2026-12-10-basilica-latin (registered in iteration 0, unchanged)",
+    "artifact.anthony-of-padua.sermons-for-sundays-and-festivals.2026-12-10-basilica-latin.advent-4-b6c59d5b (registered in iteration 0, unchanged; restricted, bytes not retained)"
+  ],
+  "stage": "source-registration",
+  "summary": "Claude Code harness subagent, model claude-opus-5-5, provider claude. Re-entry for GATE-SOURCE-PROJECTION-CURRENT only. The strict working source projection under .scratch/browser-data-work/structure/sources was regenerated (86525 files) and confirmed current with --check (exit 0). tools/source-library validate and the source-dispositions handoff check also exit 0. No check found a defect, so no registered record, binding or disposition was changed in this iteration. The registration from iteration 0 stands unchanged."
+}

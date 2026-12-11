@@ -1,0 +1,14 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/main.tex",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "STU-016",
+      "note": "All seven forward/cross pointers replaced by the finding's rewrites (1)-(7); all back-pointers ('given with the Introit/Collect/Epistle/Gradual/Secret above', 'quoted earlier', 'cited in the first interpretation', 'quoted in the second interpretation') dropped, with the work and locus cited in place where needed. No pointer to another part of the study remains in sections 05-40 apart from each interpretation's opening self-description and the third interpretation's 'This interpretation takes Gregory's explanation', which study review 0 asked to keep. No WEB-005 quotation returned (checked by a six-word overlap scan of sections 05-40). Production-review entry records each change.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 2,
+  "stage": "author-study",
+  "summary": "Repaired STU-016 in the sentences it names: the seven forward and cross pointers are removed with the finding's plain rewrites (settings: Introit, Epistle, Gospel, Offertory, Communion; first interpretation: Gregory 20.7; third interpretation: Gregory's Gentiles), and every back-pointer is dropped (settings' psalm verse; first interpretation: Isaiah's omitted clause, Chrysostom X.5, Augustine 144.16, Schuster p. 353; second interpretation: Rupert, the Introit's psalm verse, Augustine 144.16, Schuster p. 355; third interpretation: Schuster p. 353, Augustine on Ps 18), with the work cited where the sentence now stands alone. No quotation that WEB-005 removed was restored and no attribution or locus moved. Cleared advisory STU-017 with its proposed wording, and on a reread of sections 05-40 cut five further restatements of the notes on the appointed texts from the settings (Collect 'as its conclusion shows'; Alleluia 'not a verse of Scripture'; Gospel 'In Luke the valleys are filled ...'; Secret 'placatus, appeased' and its Ember Saturday sentence) and one restatement of the settings in the first interpretation (the first verse of Psalm 18). The study-preflight set in source mode and the web-edition probe (artifacts/author-study-0002/web-probe) pass; production-review entry and generation-metadata contribution line added. Only the study was changed; the concise study and homily are untouched. Done by a Claude Code harness subagent, model claude-opus-5-5, provider claude."
+}

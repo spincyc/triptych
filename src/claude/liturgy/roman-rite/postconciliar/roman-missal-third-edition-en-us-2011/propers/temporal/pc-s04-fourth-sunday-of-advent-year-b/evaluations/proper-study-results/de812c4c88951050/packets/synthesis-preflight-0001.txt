@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v21
+WORKFLOW_DIGEST: e49c29fd1786b5d6288c0497d85ac0abe0afb96d9508dca1824c68def1bd8eef
+RUN_ID: de812c4c88951050
+COMMIT: d631329666eda8a665bb50e7212a59ff03623c11
+STAGE: synthesis-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-20","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b","provider":"claude","research_handoff":"workflows/reviews/claude-pc-s04-second-revision-2026-12-09/HANDOFF.md"}
+DOCUMENT_ROOT: src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"WEB-002","location":"Web lines 206, 248, 300, 356, 378 (citations of Augustine's Enarrationes); sources sections/20-house-for-ever.tex lines 70 and 250, 30-mystery-made-known.tex line 235, 40-dew-and-the-opened-earth.tex lines 147 and 205","problem":"Augustine on Psalm 88 is cited five times in the body as '(En. in Ps. 88, s. I.3)' and similar. Neither the abbreviation nor 's.' for sermon is expanded at first use. The full title appears only in the References (web line 559). Every other work in the body is cited by a full Latin or English title (In Isaiam, In Lucam, Super Missus est, Homilies on the Gospels, Expositions on the Psalms for Athanasius). A reader of the parish-assembly audience meets a bare scholarly abbreviation.","required_result":"The first body citation names the work in full and spells out the sermon, for example '(Enarrationes in Psalmos 88, sermon I.3)' at web line 206. Later citations either keep that form or use an abbreviation the first one has introduced, for example '(Enarrationes 88, sermon I.6)' at web line 378.","severity":"advisory"},{"id":"WEB-003","location":"Web line 300 (The Mystery Spoken to Mary > The obedience of faith); source sections/30-mystery-made-known.tex line 233","problem":"The Latin given as Augustine's words, 'Obsequantur membra mea Domino meo: loquor, sed tua loquor', silently drops a word. The bound text (Enarrationes in Psalmos 88, sermo I.2, Wikisource Migne artifact line 150, also passage 88-sermo-i-2) reads 'Obsequantur membra, inquit, mea Domino meo: loquor, sed tua loquor'. The omission is unmarked, and this was the only such omission among the quotations collated.","required_result":"The quotation either keeps 'inquit' ('Obsequantur membra, inquit, mea Domino meo: loquor, sed tua loquor') or marks the omission ('Obsequantur membra \u2026 mea Domino meo: loquor, sed tua loquor').","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

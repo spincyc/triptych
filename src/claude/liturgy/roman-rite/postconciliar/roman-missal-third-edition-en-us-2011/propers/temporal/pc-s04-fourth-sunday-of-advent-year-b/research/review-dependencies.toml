@@ -38,6 +38,12 @@
 # no path added or removed. It read the author-standing registry and the
 # chronology orientation corpus, both listed, and reread Rupert, Chrysostom on
 # Romans and Aquinas on Romans through their bindings.
+# Checked on 2026-12-10 by the research stage (iteration 0) of the third
+# revision run 5b57cb77a7471c9a: one path added. The Catena held-passage review
+# record is where this stage read that the seven newly reviewed units of
+# Alphonsus Liguori's Christmas-cycle volume are not Discourse III and take no
+# appointed passage as their Scripture (scope.md section 1). The commentaries
+# it read are reached through their bindings (129-142).
 paths = [
   "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s04-fourth-sunday-of-advent",
   "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry",
@@ -50,6 +56,7 @@ paths = [
   "src/sources/inventories/author-standing-v1.toml",
   "src/sources/commentary/formulary-loci.yaml",
   "src/sources/commentary/passage-commentary-index.yaml",
+  "src/sources/commentary/held-passage-review.yaml",
   "src/sources/chronology/profiles.yaml",
   "src/sources/chronology/events.yaml",
   "src/sources/chronology/composition.yaml",

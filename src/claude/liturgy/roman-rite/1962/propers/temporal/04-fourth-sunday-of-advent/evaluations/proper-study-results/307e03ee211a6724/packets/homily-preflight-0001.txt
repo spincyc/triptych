@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v21
+WORKFLOW_DIGEST: e49c29fd1786b5d6288c0497d85ac0abe0afb96d9508dca1824c68def1bd8eef
+RUN_ID: 307e03ee211a6724
+COMMIT: d631329666eda8a665bb50e7212a59ff03623c11
+STAGE: homily-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-20","proper":"liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent","provider":"claude","research_handoff":"workflows/reviews/claude-1962-04-revision-2026-12-09/HANDOFF.md"}
+DOCUMENT_ROOT: src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"WEB-006","location":"build/web/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent.md line 478 (twice); src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/generated/scriptural-date-location.tex line 21; src/sources/works/catholic-encyclopedia/volume-4/editions/new-york-1908/passages/corbett-david-usual-chronology.toml line 7 (locus); scripts/_proper_chronology_page.py source_label","problem":"In the generated evidence notes, the Catholic Encyclopedia article is printed with two closing quotation marks, \u2019David, King,\u2019, in web and print alike. The shared passage record gives the locus with straight apostrophes, \"article 'David, King,' printed p. 642\". source_label passes it into TeX unchanged, and TeX sets a straight apostrophe as a closing quote. This is an isolated notation slip in generated text. The leaf's authors cannot repair it, because the generator is in scripts/ and the record is a shared source record whose edit moves other providers' pins.","required_result":"The article title prints with an opening and a closing mark, \u2018David, King,\u2019 or \u201cDavid, King,\u201d, in both editions. Either the generator converts quotation marks in a locus to TeX quotes, or the shared record's locus is rewritten. The driver decides which, with the authority each needs.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

@@ -1143,3 +1143,177 @@ result reports their outcomes.
 **Standing findings.** The advisories STU-018, SYN-007 and WEB-006 and the reviews' observations are in
 `evaluations/blocking-findings-v1.toml`. WEB-006 (a straight apostrophe in a shared passage record's
 locus set as a closing quotation mark in the generated evidence notes) needs an owner outside this leaf.
+
+## Second revision run `440bb05ac989b61b`, author-study, iteration 0 (10 December 2026)
+
+**Scope.** A repair of the study against the standing advisory STU-018, carried by the run's
+handoff, from the record research made of the Alleluia verse in this run (research/scope.md,
+section 16; the rewritten note on the verse in propers/verified.md) and its review. Changed:
+`sections/10-each-element.tex` (the Alleluia's setting, its title and first two sentences),
+`generation-metadata.tex` and this entry. No other section, no research record, no quotation, no
+attribution and no other verse number moved. SYN-007 belongs to the concise study and is left to
+derive-synthesis. Done by a Claude Code harness subagent, model `claude-opus-5-5`, provider
+`claude`.
+
+**The repair.** The setting's first sentence said that every phrase of the verse can be found in
+Scripture; research found *noli tardare* and *reláxa facínora* in no verse. It now says only what
+section 16.2 records word for word: *Veni, Dómine* in "Come, Lord Jesus" (Apoc 22:20) and *plebis
+tuæ Israël* in "the glory of thy people Israel" (Lk 2:32). Both verses and their Douay English were
+read in the tracked Clementine and Douay verse texts; the verse numbers are the same in every
+numbering. The sentence claims no source for the verse and makes no negative claim about the
+Psalms or Isaiah (research review advisories RES-022 and RES-023). The next sentence's "it" became
+"the verse", since its antecedent had moved; Schuster's words are unchanged. The title "a plea in
+the words of the prophets" claimed what the sentence could no longer claim (the research review's
+observation on it); it is now "a plea that the Lord come and loose the crimes of his people",
+which is what the verse asks. The note under the Alleluia in the appointed texts, which gives the
+parallels in sense, is unchanged and is not restated.
+
+**Extent.** Words by `wc`, TeX included: opening 1,111; appointed texts 1,692; settings 1,483;
+interpretations 2,240, 2,195 and 2,006; comparison 462; scope and References 1,379. The
+substantive exposition is about 9,500 words. No print proof was made.
+
+**Source limits.** As in the research record; this stage read no source beyond the two verses
+above in the tracked Bibles.
+
+## Second revision run `440bb05ac989b61b`, derive-synthesis, iteration 0 (10 December 2026)
+
+**Scope.** The concise study brought into line with the study's repair of STU-018 at
+author-study iteration 0, which study review iteration 0 passed with no findings, and the
+standing advisory SYN-007 repaired in the sentence it names. Changed:
+`sections/concise/04-themes.tex` (the Alleluia paragraph's first sentences),
+`sections/concise/90-apparatus.tex` (the References entry for the Bibles),
+`generation-metadata.tex` and this entry. The inventory, the overview, the commentary, the scope
+note, `publication.toml`, `proper-components.toml`, `synthesis.tex`, the generated date page, the
+study, the homily and the research records were not changed; `tools/tpt document-types refresh`
+reported the leaf current. Done by a Claude Code harness subagent, model `claude-opus-5-5`,
+provider `claude`.
+
+**SYN-007.** The themes said that the verse of the Alleluia "is not a verse of Scripture, though
+every phrase of it can be found there"; research found *noli tardare* and *reláxa facínora* in no
+verse (research/scope.md, section 16.2). The first sentence now ends at "not a verse of
+Scripture", as the study's note under the Alleluia says. The comparison with Heb 10:37, which
+that note gives, is kept. A new sentence says what the study's repaired setting says: two phrases
+of the verse stand word for word in the New Testament, *Veni, Dómine* in "Come, Lord Jesus"
+(Apoc 22:20) and *plebis tuæ Israël* in Simeon's "the glory of thy people Israel" (Lk 2:32). It
+names no source for the verse and makes no negative claim about the Psalms or Isaiah (research
+review advisories RES-022, Ps 84:2-3, and RES-023, Isa 46:13). SYN-007's own suggested wording
+("its clauses recall the prophets and the psalms") and its statement that nothing reads *plebis
+tuæ Israël* were not followed, since section 16.3 of the research record shows both to be wrong.
+The next sentence's "Its last clause" became "The verse's last clause", since its antecedent had
+moved. The References entry for the Douay and the Clementine Vulgate now says that the Vulgate
+is used for the comparison of the Alleluia's verse with the New Testament as well as of Luke's
+quotation with Isaiah. The quotations were checked against the study's setting and section 16.2.
+
+**Extent.** By `wc`, TeX included: map 471 words, overview 313, themes 1,521, commentary
+4,926, scope and References 1,029. The substantive text (themes and commentary) is about 6,450
+words. An author proof exported through `tools/print-document` into the worker's scratch area
+has 12 pages; its settled references put map and overview on page 1, the generated date page on
+2, themes on 3 and 4, and commentary from 5. PDF SHA-256
+`ac6c0e687c0cd80f00550f52e8eb16bee9df637c438b70062b164455b807591a`, auxiliary file
+`18035ebec1b29d4a37b4b8ea2312f74fe070f11212268df93ef213cf0ca264d2`, log
+`c8e06f514c2a281d58d6b8acfe11cef6c2168d569d8da3d9df86f2511c22b924`. It is not a print review.
+
+**Checks run before submission (all passed).** The synthesis-preflight set in source mode:
+`tools/tpt document-types refresh --check`; `scripts/_proper_study.py check` for the synthesis
+edition in the content phase with the presentation, format, authority, orientation and
+orientation-v4 requirements; `tools/tpt check-proper-components` (content, synthesis edition);
+and `tools/tpt check-content-preflight` for references-used, identifiers-resolve,
+bindings-valid, restricted-not-reproduced, relation-coverage, unquoted-not-quoted,
+structural-meta-labels, house-voice, section-references, the three chronology checks and
+provenance-matches-run against this run.
+
+## Second revision run `440bb05ac989b61b`, derive-homily, iteration 0 (10 December 2026)
+
+**Scope.** The homily checked against the study's repair of STU-018 at author-study iteration 0
+and the concise study's repair of SYN-007 at derive-synthesis iteration 0, both passed by their
+reviews. No finding was forwarded against the homily. Changed: `generation-metadata.tex` and
+this entry. The speech (`sections/homily/10-homily.tex`), the note
+(`sections/homily/90-note.tex`), `publication.toml`, `homily.tex` (the type reports it
+current), `proper-components.toml`, both studies, `evaluations/blocking-findings-v1.toml` and the
+research records were not changed. Done by a Claude Code harness subagent, model
+`claude-opus-5-5`, provider `claude`.
+
+**What the homily shares with the repaired sentences.** Nothing. The speech and its note say
+nothing of the Alleluia or its verse, so they neither claim that every phrase of it is
+Scripture's nor name a source for it. The research this run added (the Alleluia's clauses
+searched in the tracked Bibles, section 16 of `research/scope.md`; the widened Scripture extents
+of Anthony's sermon) touches no claim the speech makes. Anthony is used at sections 6 and 9 only,
+for grace that comes first to the sinner and for Mary full because she was a valley; the study's
+English for them, and for Gregory 20.4 and 20.6, stands unchanged in the second interpretation.
+
+**Length.** Unchanged: 1,438 spoken words by a Pandoc plain-text conversion of the body with
+comment lines removed, which is 11.1 to 12.0 minutes at 130 to 120 words a minute. It has not
+been delivered or timed.
+
+**Checks run before submission (all passed).** The homily-preflight set in source mode:
+`tools/tpt document-types refresh --check`; `scripts/_proper_study.py check` for the homily
+edition in the content phase with the presentation, format, authority, orientation and
+orientation-v4 requirements; `tools/tpt check-content-preflight` for references-used,
+identifiers-resolve, bindings-valid, restricted-not-reproduced, relation-coverage,
+unquoted-not-quoted, structural-meta-labels, house-voice, section-references, the three
+chronology checks and provenance-matches-run against this run. No print proof was made.
+
+**Upstream.** The concise study's advisory SYN-008 (Anthony's "Viam trium dierum pergemus in
+solitudinem et sacrificabimus Domino Deo nostro" cited as Exod 3:18, though its words are the
+Clementine Exod 8:27) applies equally to the expansive study, `sections/30-way-into-the-heart.tex`,
+where the same words, introduced as those "Moses spoke to Pharaoh", are cited as Exod 3:18. In the
+tracked Clementine Vulgate, Exod 3:18 reads "ibimus viam trium dierum in solitudinem, ut immolemus
+Domino Deo nostro" and Exod 8:27 "Viam trium dierum pergemus in solitudinem: et sacrificabimus
+Domino Deo nostro". It is reported for the homily review to route; the homily cites no verse of
+Exodus.
+
+## Second revision run `440bb05ac989b61b`, install-publication, iteration 0 (10 December 2026)
+
+**Scope.** Installation of the twice-revised study, concise study and homily as source and HTML,
+`proper-study` v21. No print export was requested: no PDF was built, installed or linked. No
+edition source, research record, `publication.toml` or `proper-components.toml` was changed.
+Done by a Claude Code harness subagent, model `claude-opus-5-5`, provider `claude`.
+
+**Completed reviews.** The run's recorded results. The SHA-256 is that of the accepting result.
+Every recorded result file still has its recorded hash, and the five review seals, recomputed
+with the pipeline's own commands before this stage's edits, equal the inputs the accepting
+reviews sealed (research 1,927 files, study 21, synthesis 16, homily 10, web: the conversion
+and the source identities). The web seal was recomputed again after the inspection below was
+recorded and is unchanged.
+
+| Review | Iterations and dispositions | Accepting result SHA-256 |
+| --- | --- | --- |
+| Research review | 0 pass, 2 advisories, 3 observations | `e21df0f2d4a8fdcc13de052fdeb03da19d505fb7cf1678b8509d139f82467b8e` |
+| Study review | 0 pass, 1 observation | `2304545f0bd90dc7a42d1ac56d604f948250e9e133ee7ef12242053734bd45c8` |
+| Synthesis review | 0 pass, 1 advisory | `8518f02be951dd2f506b651242d4255e97b594c3f21a78f599844f70296c0395` |
+| Homily review | 0 pass, 1 advisory, 1 observation | `6e75e5d0c1b216f3a3e87198766a7b3f66690164094f002093e42cd1d5185a57` |
+| Artifact gates | 0 pass | `97af5c9c6c70bfc4459030f6b4c4d3ef1c5d44f458a9759ff4ab5fcbb5607d3c` |
+| Web review | 0 pass, 1 advisory, 1 observation | `bbe7b67ee3cd410211948748ea60e48625e892f67ed42918b288f12cfa169de2` |
+
+Before research review, research preflight 0 failed on the source projection
+(GATE-SOURCE-PROJECTION-CURRENT); source registration 1 repaired it and research preflight 1
+passed. Every review then passed at its first iteration.
+
+**Web edition.** A fresh conversion of the study is byte-identical to the reviewed one (SHA-256
+`b4ed071073594cc8fbf108c004de04e8c020eb1aefbd2889c33e80110ec472fb`, as in
+`research/web-artifact.json`). The study and the concise study derive the revision stamp
+2026-12-10T19:26:50Z from commit `6a4af44880`, and the homily 2026-12-09T17:47:26Z from commit
+`d706df0597`, each with no uncommitted input. `web-edition.toml` now records web review 0 of this
+run as the study reader's inspection, replacing the record of the earlier run's review; its
+eligibility and `reviewed` date are unchanged. No review of the synthesis and homily conversions
+ran, so those readers are converter-verified only.
+
+**Release records and catalog.** The three release records made at the first installation exist
+and are unchanged, each `alpha` under `perpetual-public-repository-2026`. Row 04 of
+`library/traditional-latin-mass.md` already links the three Claude readers and the page carries
+one `claude:` marker for the leaf; neither changed.
+
+**Checks run before the shared records were refreshed.** `tools/tpt web-edition check --leaf`: 3
+readers convert with every fidelity audit. `scripts/_proper_study.py check`, publication phase,
+with the options of the publication gate: passed.
+
+**Shared records.** The Claude publication inventory, the browser-product descriptor and the
+release bindings are refreshed after this entry is written, because some of them bind this file.
+The stage's result reports their outcomes.
+
+**Standing findings.** The advisories RES-022, RES-023, SYN-008, HOM-010 and WEB-007 and the
+reviews' observations are in `evaluations/blocking-findings-v1.toml`. SYN-008 and WEB-007 name
+one slip in two editions: Anthony's *Viam trium dierum pergemus in solitudinem* is cited as
+Exod 3:18, though its words are Exod 8:27 in the Clementine Vulgate. The web review's
+observation on the reader sidebar's chapter toggle concerns the shared reader stylesheet and
+needs an owner outside this leaf.

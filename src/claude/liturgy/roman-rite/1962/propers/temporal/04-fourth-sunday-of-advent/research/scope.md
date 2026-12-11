@@ -63,6 +63,17 @@ was corrected to match (reading 1) and given the agency at Lk 3:5 and the order 
 The source-registration stage of the same run registered the 9 December state of Anthony's sermon
 and bound the sources research read that this leaf had not bound (section 15.1).
 
+**Revision of 10 December 2026.** Second revision run `440bb05ac989b61b` (`proper-study` v21),
+research stage iteration 0, a Claude Code harness subagent (model `claude-opus-5-5`, provider
+`claude`), searched the whole of the tracked Clementine and Douay Bibles for each clause of the
+Alleluia verse (STU-018, SYN-007), recorded what each clause shares with Scripture and what none
+does, and corrected the note on the verse in propers/verified.md, which called *plebis tuæ Israël*
+psalm language. It widened the scripture extents of the disposition row
+`anthony-advent-4-latin-2026-12-09` to what its reason and the sermon use, and bound the Bible verses
+it read. Section 16 gives the method, each clause and each verdict. Nothing else was reopened.
+The source-registration stage of the same run registered the 10 December state of Anthony's sermon,
+which research had read, bound it, and checked the Bible bindings research added (section 16.6).
+
 In this record **read** means that the research stage read the passage in the exact bytes
 named. **Located** means that it was found and not read. A lead is not evidence.
 
@@ -136,7 +147,9 @@ search of the held texts (section 6).
 The biblical contexts were read in the Douay and the Clementine: Isa 44:24-45:25, Ps 18 whole,
 Ps 144 whole, Isa 7:1-17, Ps 79 whole, 1 Cor 1:10-4:21, Lk 1:5-80, Lk 3:1-20, Isa 40:1-11, Mt
 1:18-25, Mt 3:1-12 and Mk 1:1-8. In the revision, Ps 56:7-8 was read in both, with the Douay's
-table of psalm numbers (section 15).
+table of psalm numbers (section 15). In the second revision, the whole of both Bibles was searched
+for the clauses of the Alleluia verse, and each hit was read in its verse, with Dan 9:15-20, Lk
+2:29-32 and Isa 63:15-64:12 read whole (section 16; bindings 94-113).
 
 ### 3.1 Holdings and what was done with them
 
@@ -186,7 +199,7 @@ only.
 | | Sicard, *Mitrale* V.3 (Ember Wednesday) | L | After the lesson *Pete tibi signum* (Isa 7) the Gradual *Prope est* answers: ask, because he is near. |
 | | Honorius, *Gemma animae* IV.102 | L | In the Gradual the faithful applaud that he is near to those who call on him. |
 | Alleluia (composed) | Honorius IV.102 | L | In the Alleluia they ask him to come more quickly to loose their crimes. |
-| | Schuster, pp. 353-354 | L | The "people" whose crimes are to be loosed is not a nation in a narrow sense but all believing humanity, the sons of Abraham by faith. He calls the verse "inspired by Isaias"; no verse of Isaiah carries it (propers/verified.md). |
+| | Schuster, pp. 353-354 | L | The "people" whose crimes are to be loosed is not a nation in a narrow sense but all believing humanity, the sons of Abraham by faith. He calls the verse "inspired by Isaias"; no verse of Isaiah carries it (propers/verified.md; section 16.2). |
 | Gospel: Lk 3:1-2 | Gregory, *Hom. in Ev.* 20.1 | D | The Roman emperor and the Jewish rulers are named because John preached him who would redeem some from Judaea and many from the Gentiles; the tetrarchies show Judaea's kingdom at its end (*Omne regnum in seipsum divisum*); kings and priests are named because Christ is king and priest. |
 | | Origen, *Hom. in Lc.* 21 | D | When the word was for Judaea only, Jewish kings stood in the title; now the gospel goes to the whole world, so Tiberius is named. "In the desert": more are the children of the desolate (Isa 54:1). |
 | | Ambrose, *Exp. in Lc.* II.67 | D | The Son, about to gather the Church, works first in his servant, *ut Ecclesia non ab homine coeperit, sed a Verbo*; the Church is the desert. The word came *ut quae erat ante deserta, fructum nobis terra generaret*; *verbum prius intus operatur, sequitur vocis officium*. |
@@ -277,7 +290,7 @@ treat all ten elements of the 1962 Mass.
 | Honorius, *Gemma animae* IV.102 (PL 172, OCR lines 57521-57537) | Gradual, Alleluia, Gospel *parate viam*, Offertory, Communion | Introit *Memento nostri*, sung in the person of the doctors who preach the second coming; Epistle with *Dominus prope est* (Phil 4) | The Sunday was vacant for the ordinations; the moderns sing *Memento*. The OCR loses the line on the Collect; the page image was not read. |
 | Sicard, *Mitrale* V.4 (PL 213, OCR lines 15687-15730); V.3 for Ember Wednesday (OCR lines 15320-15345) | Gradual *Prope est*; on Ember Wednesday *Rorate*, *Prope est*, *Ave Maria* (*secundum quosdam*), *Ecce virgo* | Gospel *Miserunt Judaei* (John 1) | The Sunday is *vacans*: it borrows *Rorate* because the Pope was occupied with the ordinations of the day before, or because no saint could be assigned a station for a mystery John could not unloose. |
 | Durandus, *Rationale* VI.11 (Lyon 1612, OCR lines 2080-2257); VI.8 for Ember Wednesday | Borrowed *Rorate*; Epistle *Sic nos existimet* "in some churches" | Gospel *Miserunt*; in others Epistle *Gaudete* (Phil 4); Introit *Memento* in some churches | Four reasons for *Dominica vacans*: John unworthy to unloose the mystery, so no station; the borrowed *Rorate* for the ordinations; the number of Advent's days; the Pope's almsgiving. |
-| Anthony of Padua, *Sermones*, *Dominica IV de Adventu* (santantonio.org Latin, fetched 2026-12-06; sections 6, 8 and 9 read again in the response of 2026-12-09, section 15) | Gospel Lk 3:1-6 and Epistle 1 Cor 4:1-5, expounded whole and joined clause to clause | Introit *Memento nostri, Domine* (§2, §10) | Section 4. He divides the Gospel into the excellence of preaching (3:2-4) and the valley of humility (3:5-6) and joins each to a part of the Epistle. |
+| Anthony of Padua, *Sermones*, *Dominica IV de Adventu* (santantonio.org Latin, fetched 2026-12-06; sections 6, 8 and 9 read again in the response of 2026-12-09, section 15, and sections 2, 6, 8 and 9 in that of 2026-12-10, section 16.4) | Gospel Lk 3:1-6 and Epistle 1 Cor 4:1-5, expounded whole and joined clause to clause | Introit *Memento nostri, Domine* (§2, §10) | Section 4. He divides the Gospel into the excellence of preaching (3:2-4) and the valley of humility (3:5-6) and joins each to a part of the Epistle. |
 | Guéranger, *Liturgical Year* I, pp. 243-252 (1870 English) | All ten elements | None | Section 4. The Offertory: "Give us, O Mary, this God, who fills thee with himself"; the Communion fits the Church "since that same God, who made Mary his Tabernacle, has this instant visited her". |
 | Schuster, *Sacramentary* I, pp. 352-356 | All ten elements | None | The compilation and the station: the Mass once concluded the night vigil at St Peter's; the second stational Mass at the Holy Apostles came later. |
 
@@ -454,6 +467,7 @@ either verse, so the listing does not change.
 
 - **The Alleluia verse.** No Father expounds *Veni, Domine, et noli tardare* as a lemma. The echoes
   in propers/verified.md were found by reading the Clementine verses, not by any commentary.
+  What each clause shares with Scripture, and what none does, is in section 16.2.
 - **The Collect, Secret and Postcommunion.** No Father expounds these prayers; only the liturgical
   commentators in section 6 speak of them.
 - **Amalarius on this Mass.** `tools/source-library search` on the PL 105 OCR, 2026-12-06:
@@ -991,3 +1005,160 @@ II.15, 17, 18 and 24, binding 29; Bernard III.4, binding 34; Gregory 20.3-6, bin
 p. 353, binding 48; Chrysostom XI.2-3, binding 40, and *Hom. in Matt.* X.3, binding 77; Lk 1:28,
 bindings 18 and 24). No passage was cut and no Scripture edge was added: every text newly bound is
 restricted, Bible text, or already admitted. No shared record was edited.
+
+## 16. Revision of 10 December 2026: the Alleluia verse and Scripture
+
+Research stage, iteration 0, of second revision run `440bb05ac989b61b` (`proper-study` v21), 10
+December 2026, a Claude Code harness subagent (model `claude-opus-5-5`, provider `claude`). The
+run's handoff (`workflows/reviews/claude-1962-04-second-revision-2026-12-10/HANDOFF.md`) carries
+STU-018 and SYN-007: the study and the concise study say that every phrase of the Alleluia verse is
+found in Scripture. It also carries an observation on the disposition row
+`anthony-advent-4-latin-2026-12-09`. research/context.md (*Revision of 10 December 2026*) refined
+both findings. Each was taken as a lead and checked here in the sources.
+
+### 16.1 Method
+
+Every verse of the tracked Clementine Vulgate (the 73 per-book verse texts of the `ebible-latvuc`
+edition, 35,809 verses) and of the tracked Douay-Rheims (the 73 per-book verse texts of the
+`challoner-gutenberg-1581` edition, 35,804 verses) was searched by script. The SHA-256 of each file
+cited below was recomputed and matched its artifact record. The Latin was compared after folding
+case, accents, ligatures, the diaeresis, *i/j* and *u/v*. The Latin searches were for *relax-*,
+*facinor-*, *noli tardare*, *tardare*, *ne tardaveris*, *non tardabit*, *ne moreris*, *non tardes*,
+*veni, Domine*, *plebis tuae*, *populi tui Israel*, and every form of *plebs* or *populus* with
+*tuus* or *eius* beside *Israel*; the Psalter was also searched for any verse that has *Israel* and
+a form of *plebs* or *populus*. The English searches were for "delay not", "make no delay", "do not
+delay", "come, O Lord" and "thy people Israel". Each hit was read in its verse, with Dan 9:15-20,
+Lk 2:29-32 and Isa 63:15-64:12 read whole in both Bibles.
+
+### 16.2 What each clause of the verse shares with Scripture
+
+| Clause (no. 92) | Clementine | Douay | Verdict |
+| --- | --- | --- | --- |
+| *Veni, Dómine* | Apoc 22:20 *Veni, Domine Jesu*, the only verse that has *veni, Domine* | "Come, Lord Jesus" | In Scripture word for word, as the Bible's last prayer. |
+| *et noli tardáre* | No verse has *noli tardare*, and the word *tardare* stands in none (Lk 1:21 *tardaret*, of Zachary in the temple, is the nearest form). Pleas to God in the same sense: Ps 39:18 *Deus meus, ne tardaveris*; Ps 69:6 *Domine, ne moreris*; Dan 9:19 *ne moreris propter temetipsum*. Promises: Hab 2:3 *veniens veniet, et non tardabit*; Heb 10:37 *qui venturus est, veniet, et non tardabit*. Ecclus 5:8 *Non tardes converti ad Dominum* and 7:18 *non tardabit* (of wrath) are not pleas to God. | "O my God, be not slack" (Ps 39:18); "O Lord, make no delay" (Ps 69:6); "delay not, for thy own sake" (Dan 9:19); "it shall not be slack" (Hab 2:3); "he that is to come will come and will not delay" (Heb 10:37). "Delay not" also at Ecclus 5:8 and in two other verses, none a plea to God. Lasance's "do not delay" is in no Douay verse. | Not in Scripture in these words; parallels in sense. |
+| *reláxa facínora* | No form of *relaxare* in any verse, and *facinora* in none (only singular forms of *facinus* occur, in two verses of the historical books, neither in a prayer). Nearest in sense, Solomon's prayer for the people: *dimitte peccatum populi tui Israël* (3 Kgs 8:34), *propitiare peccato populi tui Israël* (2 Par 6:25), *dimitte peccata servorum tuorum, et populi tui Israël* (3 Kgs 8:36; 2 Par 6:27 *servis tuis*); and Daniel's, who pleads *ne moreris* (Dan 9:19) and says in the next verse that he was confessing *peccata populi mei Israël* (Dan 9:20). | "forgive the sin of thy people Israel" (3 Kgs 8:34; 2 Par 6:25); "forgive the sins of thy servants, and of thy people Israel" (3 Kgs 8:36; 2 Par 6:27); "the sins of my people of Israel" (Dan 9:20). Lasance's "forgive the sins of Thy people Israel" is in no Douay verse as one phrase. | Not in Scripture in word; nearest in sense, Solomon's and Daniel's prayers. |
+| *plebis tuæ Israël* | Lk 2:32 *et gloriam plebis tuæ Israël*, Simeon's canticle, the only verse. The one psalm verse with *plebis tuæ* is Ps 84:3 *Remisisti iniquitatem plebis tuæ*, which names no Israel and states a forgiveness given, not asked. Psalms set Israel beside "his" or "my" people (Ps 13:7; 49:7; 52:7; 80:9, 12, 14; 134:12; 148:14), but no psalm verse speaks of "thy people" with Israel. *populi tui Israël* stands in prayers outside the Psalter, above all Solomon's (3 Kgs 8:30-52; 2 Par 6:21-33). | "the glory of thy people Israel" (Lk 2:32); "thy people Israel" stands in 26 Douay verses, none of them in the Psalms. | In Scripture word for word, at Lk 2:32; not the Psalms' language. |
+
+So two of the verse's four clauses stand in Scripture word for word, each in one verse of the New
+Testament; *noli tardare* has parallels in sense in the Psalms, in Daniel and in Hab 2:3 with Heb
+10:37, which quotes it; and *reláxa facínora* has none in word. These are the research stage's
+comparisons, made by reading the Bible. No source says that the verse's composer drew on any of
+these verses, and no Father expounds the verse (section 10). propers/verified.md now states the
+same (its note on the Alleluia verse).
+
+Schuster calls the verse "inspired by Isaias" (section 4) and names no verse. No verse of Isaiah
+carries any clause of it. The Isaian prayer nearest in sense is Isa 64:1 (*Utinam dirumperes cælos,
+et descenderes*; "O that thou wouldst rend the heavens, and wouldst come down") with Isa 64:9 (*ne
+ultra memineris iniquitatis nostræ; ecce, respice, populus tuus omnes nos*; "remember no longer our
+iniquity: behold, see we are all thy people"): a plea that the Lord come down, joined to a plea that
+he not remember the iniquity of his people. It shares no word with the verse, and whether Schuster
+had it in view is not known.
+
+### 16.3 Verdicts on the leads
+
+| Lead | Verdict |
+| --- | --- |
+| STU-018, SYN-007: "every phrase of it can be found there" | Holds. *reláxa facínora* and *noli tardare* are in no verse. |
+| STU-018's first suggested wording, "'thy people Israel' is the psalms' language", and propers/verified.md's "common psalm language" | Not supported. No psalm verse has "thy people" with Israel; the phrase is Lk 2:32's, and in the form *populi tui Israël* it belongs to prayers outside the Psalter. propers/verified.md is corrected. |
+| STU-018: the Douay has "forgive the sin of thy people Israel" (3 Kgs 8:34) and "delay not" (Dan 9:19) | Holds for those verses; also 2 Par 6:25, and the plural at 3 Kgs 8:36 and 2 Par 6:27. They are parallels to Lasance's English, not to the Missal's Latin, which has *relaxa facinora*, not *dimitte peccatum*. |
+| SYN-007: nothing in the Clementine reads *plebis tuae Israel* | Wrong in that detail: Lk 2:32. |
+| SYN-007's suggested "its clauses recall the prophets and the psalms" | Holds for *noli tardare* only (Ps 39:18; 69:6; Dan 9:19; Hab 2:3). *Veni, Domine* is the Apocalypse's and *plebis tuæ Israël* Luke's, and *reláxa facínora* recalls no verse in word. |
+| SYN-007's example, "Come, O Lord, and do not delay" recalls "he that is to come will come and will not delay" (Heb 10:37) | The Douay's words are quoted correctly; Heb 10:37 is a promise and the verse a plea. |
+| research/context.md: no verse contains *tardare* | Holds of the word; the string occurs inside *tardaret* at Lk 1:21, which is not the same verb form or sense. |
+
+For the authors, the supported claims are these: the verse is not a verse of Scripture; "Come,
+Lord" stands at Apoc 22:20 and "thy people Israel" at Lk 2:32 (Douay "the glory of thy people
+Israel"); "do not delay" echoes in sense the pleas of Ps 39:18, Ps 69:6 and Dan 9:19 and the promise
+of Hab 2:3 and Heb 10:37; the plea to loose the crimes of the people is the verse's own, nearest in
+sense to Solomon's and Daniel's prayers. Unsupported: that every phrase, or every clause, is found
+in Scripture; that "thy people Israel" is the Psalms' language; that any of these verses is the
+verse's source.
+
+### 16.4 The disposition row `anthony-advent-4-latin-2026-12-09`
+
+Anthony's sermon was fetched again from its registered `source_url` on 2026-12-10T14:53:53Z: 80,731
+bytes, SHA-256 `b6c59d5b8c8a0f9c4cd7be34586b48a9a22690e0726414ab10a43e44f3c4a3b5`. It differs from
+both registered states (`…advent-4-5aee1bd5`, 80,731 bytes; `…advent-4-8b8c33d1`, 80,740 bytes): the
+page carries per-response form tokens, and neither registered state's bytes were retained, so the
+three were not compared. It carries the whole sermon. Sections 2, 6, 8 and 9 were read in locally
+extracted text. Every phrase that binding 90 quotes from the 9 December state stands in it.
+
+- Section 2 divides the Gospel at *Factum est* (Lk 3:2) and *Omnis vallis* (Lk 3:5), and the
+  Epistle at *Sic nos* (1 Cor 4:1) and *Itaque nolite ante tempus iudicare* (4:5).
+- Section 6 expounds *Parate viam Domino* (Lk 3:4).
+- Section 8 joins *Sic nos existimet homo ut ministros Christi* (1 Cor 4:1) to the first clause:
+  the ministers and dispensers are *praelati et praedicatores* who *baptismum poenitentiae in
+  remissionem peccatorum praedicant* (Lk 3:3). It then quotes and
+  expounds 1 Cor 4:2, *Hic iam quaeritur inter dispensatores, ut fidelis quis inveniatur*, with
+  Eliacim (Isa 22:20-21) as the faithful dispenser and Isa 1:21-23 on the unfaithful. It closes
+  praying that *verbum suae inspirationis super nos fiat, baptismo poenitentiae nos abluat, qua viam
+  illi parare et rectas semitas facere valeamus*, which takes up Lk 3:2, 3:3 and 3:4.
+- Section 9 expounds *Omnis vallis implebitur* (Lk 3:5).
+
+The row's reason said section 8 joins 1 Cor 4:1 to Lk 3:2-4, while its scripture extents gave only
+Lk 3:4-5 and 1 Cor 4:1. The extents are now Lk 3:2-5 and 1 Cor 4:1-2, and the reason names 1 Cor
+4:2. The quotation of 1 Cor 4:2 in the 9 December state is the research review's record (run
+`307e03ee211a6724`); this stage read it in the 10 December response. Binding 90 is unchanged, so
+the row's binding digest is unchanged. Row `anthony-advent-4-latin` (binding 62) already covers Lk
+3:2-6 for the same sermon. Whether to register the 10 December response is source registration's
+decision; its bytes are restricted and stay out of Git.
+
+### 16.5 Records changed, and what was not done
+
+- propers/verified.md: the note on the Alleluia verse, restated from 16.2.
+- This section; the revision paragraph at the head of this record; the Schuster row of section 4 and
+  the Alleluia entry of section 10 now point here.
+- research/source-bindings.toml: bindings 94-113 append the Clementine and Douay verse texts read
+  in 16.2 (Apocalypse, Luke, Psalms, Habacuc, Hebrews, Daniel, 3 Kings, 2 Paralipomenon,
+  Ecclesiasticus and Isaias in each Bible), each role `context`. research/source-dispositions.toml
+  gives each a `not-commentary` row and corrects the row `anthony-advent-4-latin-2026-12-09` (16.4).
+- research/interpretations.md is unchanged: it calls the verse composed and quotes it only in
+  English (readings 1-3), and claims nothing about its relation to Scripture.
+- Not done. Lasance's p. 131 was not re-read on the page image; his English is taken from
+  propers/verified.md. Only Isa 63:15-64:12 of Isaiah was read for Schuster's phrase. The chronology
+  record is unchanged and was not regenerated: the chronology observations in the handoff concern
+  the shared corpus and its projection, outside this leaf's repair. The study-review and
+  synthesis-review observations raise nothing for research. No shared record was edited.
+
+### 16.6 What source registration did (2026-12-10)
+
+The source-registration stage (iteration 0) of second revision run `440bb05ac989b61b`, a Claude
+Code harness subagent (model `claude-opus-5-5`, provider `claude`), recomputed the size and SHA-256
+of the response research fetched; both match section 16.4 (80,731 bytes, `b6c59d5b…`). It extracted
+the text again from those exact bytes and confirmed that they carry the whole sermon, themata,
+exordium and sections 1-14 to the closing *Amen. Alleluia*. It read sections 2, 6, 8, 9 and 14 there,
+and each reads as section 16.4 and binding 90 say: section 8 quotes and expounds 1 Cor 4:2 after 4:1,
+with Eliacim (Isa 22:20-21) and Isa 1:21-23; section 14 joins 1 Cor 4:5 to Lk 3:6.
+
+Registered:
+
+- `edition.anthony-of-padua.sermons-for-sundays-and-festivals.2026-12-10-basilica-latin`, artifact
+  `…advent-4-b6c59d5b` (80,731 bytes, restricted, bytes not retained). Its byte count is that of the
+  6 December state and its hash is not; the page carries per-response form tokens, and neither
+  earlier state was retained, so where the three states differ was not established. The 6 and 9
+  December artifacts (bindings 62 and 90) keep their pins.
+
+Bound in research/source-bindings.toml, with a row in research/source-dispositions.toml:
+
+- 114, the 10 December state at sections 2, 6, 8 and 9 (reception): deferred, as bindings 62 and 90
+  are, for want of a public-domain Latin witness (restricted text, no passage), with scripture
+  extents Lk 3:2-5 and 1 Cor 4:1-2. It is now the bound witness of the extents research gave row
+  `anthony-advent-4-latin-2026-12-09`, which rest on the reading of 1 Cor 4:2 in this state. Like
+  bindings 62 and 90 it carries no `loci` field, because Anthony's shared `locus_pattern` refuses
+  any address in this sermon (the handoff's shared-record defect, not edited here).
+
+Checked and left as research wrote them:
+
+- Bindings 94-113, the Clementine and Douay verse texts of section 16. Each artifact's payload
+  SHA-256 was recomputed and matches its record; each is tracked and public domain, and already
+  registered. Apoc 22:20 and Lk 2:32 were read in the Clementine, and no Clementine verse text has
+  any form of *relax-*. Their fingerprints are checked by `tools/source-library validate`, and their
+  `not-commentary` rows match the current binding digests. Bible text is not commentary, so nothing
+  was cut and no Scripture edge was added.
+- Every row's `binding_sha256` (bindings 1-113) matches `binding-digests`; no row was resealed.
+
+Not registered: the two Ordo responses that research/context.md (*Revision of 10 December 2026*)
+records reading live on 2026-12-10. Their bytes were not retained and are not in this stage's
+receipts, so their hashes cannot be checked here, and the registered 6 December passages stay the
+occurrence witnesses of record, as in the revision of 9 December. No passage was cut, no Scripture
+edge was added and no shared record was edited.

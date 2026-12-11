@@ -1,0 +1,19 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/context.md",
+  "disposition": "PASS",
+  "inventory_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/context.md",
+  "iteration": 0,
+  "notes": [
+    "The checkout's HEAD is 53ce16f698, one commit past the seed commit 0a520b77f3. That commit changes only PROJECT-WORK.md and promised-deliverables.toml.",
+    "calendar-rubrics day failed against the workspace browser data, which had no rubrics file. This is the expected browser-products gap. The rubrics and day structures were generated into this worker's scratch with --out, and the day was derived there. Nothing was written into the checkout.",
+    "proper-study check --mode source passes at --phase scope (exit 0) and reports no failure at --phase research."
+  ],
+  "owner_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s04-fourth-sunday-of-advent/propers/verified.md",
+  "shared_records_needing_an_owner": [
+    "Claude formulary owner record (owner_path), Solemn Blessing row: 'solicitous in charity (in fide stabiles, spe gaudentes, et in caritate sollicitos)' should be 'in caritate efficaces', 2002 artifact p. 370, rendered for example 'effective in charity'. The 10 December edit introduced the error. Repairing it moves this leaf's chronology.toml and chronology-annotations.tex owner pin, as 5093c66e5a did. That commit changed only Claude files, but whether a GPT or Gemini pin would move is for the driver to confirm.",
+    "Same owner record, Prayer after Communion row: it opens with an English rendering of the prayer's first clause ('Having received the pledge of eternal redemption'), the source of the RES-019 phrase (research-review observation). Not this stage's to change."
+  ],
+  "source_plan_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/context.md",
+  "stage": "resolve-context",
+  "summary": "Re-resolved the context for the third revision (run 5b57cb77a7471c9a), working directly as a Claude Code harness subagent (claude-opus-5-5, provider claude). Ran the calendar computation again, fetched both USCCB calendars, the 2002 Missal and the Notitiae 2008 issue again and matched their registered hashes, and checked the handoff's leads that touch this record. The celebration (Fourth Sunday of Advent, 20 December 2026, Year B, Lectionary no. 11), the inventory of twelve elements (eleven required, one optional) and the branches are unchanged. One lead is not borne out. The shared owner's Solemn Blessing row, revised on 10 December 2026 (5093c66e5a), quotes the second invocation as 'in caritate sollicitos' and renders it 'solicitous in charity'. The 2002 Missal p. 370 (page image and text layer) reads 'in caritate efficaces', and the 2008 Variationes for the Ordo Missae (Notitiae 44, journal p. 372) list no change at printed p. 606. Inventory row 12 now records the correct Latin, and the record tells the authors to describe 'efficaces' rather than 'sollicitos', and not to use 'active in charity' or 'firm in faith'. The record's statements on the approved English now claim only what was checked (the RES-019 pattern). The orientation-v4 '2 Samuel' cell and Alphonsus's registry row are confirmed. 'What remains for research' now lists this revision's findings. The readings page returned a new, unregistered state (56,592 bytes, SHA-256 3f663810...); its content agrees with the registered state, and the new state is listed for registration."
+}

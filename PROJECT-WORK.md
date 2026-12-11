@@ -7,6 +7,133 @@ handoff, and before reporting completion. “Published,” “built,” “commi
 
 Last reconciled: 2026-12-10.
 
+## Claude Fourth Sunday of Advent known issues, 2026-12-10
+
+<!-- promised-deliverable: claude-advent4-known-issues-2026-12-10 -->
+
+**Complete and verified live.** On 2026-12-10 the maintainer asked for the
+known issues left by the Claude Fourth Sunday of Advent work to be fixed. Asked whether that
+included shared records and scripts that GPT's and Gemini's published leaves
+also depend on, the maintainer chose: fix shared records and scripts only
+where no GPT or Gemini file has to change. A fix that would change a file
+under `src/gpt/` or `src/gemini/`, their publication inventories, or one of
+their binding pins is held for those owners. A computed "Last revised" stamp
+moving on their pages is accepted.
+
+Done:
+- `9fbc140653` and `2935cf86d3`: the two 2026-12-09 revision runs are
+  archived (see the section below).
+
+- Catena accounting and the commentary corpus. `check-catena-accounting`
+  and `check-commentary-corpus` had failed since `a8661ded34` added Alphonsus
+  Liguori to `author-standing-v1.toml`: seven Alphonsus passages (Grimm, 1886)
+  became eligible with no edge or disposition, and the corpus and
+  `docs/catena-collection.md` went stale (a rebuild with only that row removed
+  reproduces the tracked files). `ace5ccb977` accounted for each from its
+  text. `main`'s `093785c541` had accounted for the same seven first, and the
+  merge keeps `main`'s record: the notice, contents and chaplet carry no
+  Scripture commentary, and the four sets of meditation openings are
+  incidental citations. Our reading of those four differed and is left for
+  the Catena owner: some held openings expound their verses (Advent V answers
+  with Psalm 18:7, Advent X explains Isaias's "man of sorrows", Novena I reads
+  Isaias 49:6 as the Father's words to the Infant), each record joins several
+  meditations without their Scripture epigraphs, and the edition credits no
+  translator, so `ace5ccb977` held them for boundary review.
+
+- Shared chronology fixes, each measured against the maintainer's rule by a
+  live render of all 317 typed leaves before and after; no GPT or Gemini file,
+  inventory or pin changes:
+  - `506fc0f7bf`: `scripts/chronology_review_diff.py` reads each revision's
+    own works tree, and the cold-review manifest is regenerated (540 to 570
+    rows); RemediationTests pass. `Edition-Revision: none`.
+  - `080017b667`: the Lucan-account basis in `events.yaml` names Maas before
+    each quotation, and the quoted-basis test resolves a passage record with a
+    prose locus through its artifact's author and title; no rendered byte
+    changes. `Edition-Revision: none`. The drafted alternative, adding the
+    article artifact to the claim's sources, is held: it would move the
+    Claude, GPT and Gemini 1962 Advent I chronology records.
+  - `e0ae738eb4`: the Galatians composition label is again "A.D. 57 or 58",
+    which the Claude and GPT 1962 14th-16th Sundays after Pentecost snapshots
+    already print; their live pages return to it. BoundLeafTests pass.
+  - `f5c4f68426` (`Edition-Revision: none`) and `51230f75ec`: `orientation-v4`,
+    whose only leaves are the two Claude Advent IV leaves, is amended in place
+    (dated in `guidance/scripture-chronology.md` §14.1): a straight-quoted
+    source title prints with opening and closing marks (WEB-006), and a
+    postconciliar Passage cell prints 2 Samuel where the Douay name would name
+    another book. The shared Catholic Encyclopedia record is unchanged, since
+    GPT and Gemini bindings pin it.
+  - At `5093c66e5a` the full `test_chronology`, `test_workflow_chronology` and
+    page-test modules pass, with `check-proper-chronology-current`,
+    `check-generated-documents-current`, `check-source-graph`,
+    `check-catena-accounting` and `check-commentary-corpus`.
+- `5093c66e5a` and `719ea2559f`: the Claude owner record for the
+  postconciliar Fourth Sunday of Advent describes the Solemn Blessing's second
+  invocation from the Latin, no longer one word from the approved English;
+  the Year B chronology record is regenerated. `5093c66e5a` followed a review
+  observation that quoted the Missal as *in caritate sollicitos*; the 2002
+  Missal (p. 370) reads *in caritate efficaces*, and `719ea2559f` corrects the
+  record to "steadfast in faith, rejoicing in hope and effective in charity".
+
+- `proper-study` v21 revision runs, seeded at `0a520b77f3`: both reached
+  ACCEPTED with no escalation, every review passing on its first reading, and
+  are installed and archived in their leaves (`54e8627a1e`). Interventions
+  are one-line summaries.
+  - 1962 (run `440bb05ac989b61b`; reviewed sources `6a4af44880`, installed
+    `3984cce6fa`): STU-018 and SYN-007 repaired. The study and concise study
+    no longer say that every phrase of the Alleluia's verse is Scripture's;
+    they name only the two phrases that stand word for word in the New
+    Testament (Apoc 22:20, Lk 2:32). WEB-006 confirmed in the generated page.
+    Account:
+    `workflows/reviews/claude-1962-04-second-revision-2026-12-10/CYCLES.md`.
+  - Year B (run `5b57cb77a7471c9a`; reviewed sources `86995e1128`, installed
+    `41e965d198`): STU-021 to STU-023, SYN-010, WEB-004, RES-019 and RES-020
+    repaired, the blessing described from *efficaces*, and Lapide's contrary
+    ranking of the literal sense of Isaiah 45:8 reported. Installation adopted 39 Ambrose,
+    Cyril, Chrysostom and Lapide source records (on `main` since 8 December)
+    that the leaf now binds; the driver ran that scoped adoption, since the
+    installer's brief did not list them. Account:
+    `workflows/reviews/claude-pc-s04-third-revision-2026-12-10/CYCLES.md`.
+
+Advisories the two runs' reviews raised that stand (none gated a run; each
+is for a later revision):
+- 1962 SYN-008 and WEB-007: Anthony's *Viam trium dierum pergemus in
+  solitudinem et sacrificabimus Domino Deo nostro* is cited as Exod 3:18,
+  following the Basilica edition's "cf."; the words are Exod 8:27 (study
+  `30-way-into-the-heart.tex`, concise commentary, `research/scope.md`). The
+  one citation slip in reader-facing text.
+- 1962 RES-022 (the owner note's "not the Psalms' language" is broader than
+  the search; Ps 84:2-3), RES-023 (Isa 46:13 missed), HOM-010 (two repeated
+  closing sentences in the homily's 1 Cor 4:5 paragraph).
+- Year B RES-021 to RES-023 (research records only), STU-024 and SYN-011
+  (two rhetorical closers), and stale "not cited" comments on Lapide in
+  `research/source-bindings.toml`. The concise study's twelfth page is full.
+- Shared: the reader sidebar's contents toggle overlaps long entries
+  (`src/web/browser/shared/publication-reader.css`); Claude's 1962 homilies
+  keep closing "as the Collect asked"; two concurrent runs share and drift
+  the working source projection under `.scratch/browser-data-work`.
+
+Published. `origin/main` was merged twice: `a1958c78a7`, then `48b52590f5`
+(Catena Waves 9–10). The derived records were refreshed after each merge
+(`0a709803e5`, `3818d61b54`, `ca17c54720`, `333c2b139f`). Each binding
+adoption was scoped to the same 85 paths, all ones the Advent IV
+installations had refreshed or adopted; none is a GPT or Gemini path. The
+four deploy gates passed on `333c2b139f`, which reached `main` as a
+fast-forward, and Pages run 48738960086 succeeded, deploy step included.
+
+Live at mystago.gy, the two leaves' twelve web and print pages (edition,
+synthesis and homily for each) and the two library pages match the local
+build by sha256, and `PUBLICATION-MANIFEST.json` is equal as JSON. The site
+has 240,746 `SHA256SUMS` entries. Besides the manifest, only three differ:
+figures in Claude's Ark of the Covenant article, outside this work. Each is
+off by one unit in one clip rectangle, because CI and the local build round
+differently.
+
+Held for their owners under the maintainer's rule: the shared source records
+GPT leaves bind (Ambrose `luke-1-28-29`, Augustine's Psalm 79 passage, the
+Clementine "Galiææ", the Chrysostom CCEL translator credit, the Gregory EPUB
+storage). GPT's and Gemini's publication inventories, held here earlier, are
+now current on `main` (`408926fae3`, `cb983fbedd`).
+
 ## Catena Omnia Waves 7–10 expansion, fragment-loci sharding, and 100% canonical chapter coverage, 2026-12-10
 
 - **Waves 7–8 reconciled & pushed fast-forward to `origin/main` and `origin/feature/catena` (`033b44059d`):** Complete Cornelius a Lapide New Testament (19 books, `+11,140` fragments, `e8ebb6e702`) + 46 remaining orthodox NT patristic commentaries on Sophia Scriptura (`+6,216` fragments across Ambrose, Augustine, Jerome, Cyril of Alexandria, Chrysostom, Origen, Theodoret completing all 14 Pauline Epistles, Hilary, St. Chromatius of Aquileia, Gregory of Nyssa, Eusebius, Didymus, Hesychius, `81ea2b6398`), bringing live `main` to `77,931` indexed fragments (`73/73` books, `1,333/1,334` chapters).
@@ -266,8 +393,8 @@ Pages run `48455859775` succeeded across all jobs, and live
 
 <!-- promised-deliverable: claude-advent4-major-fixes-2026-12-09 -->
 
-**Published and verified live; open only for the two engine records, which are
-not archived (below).** On 2026-12-09 the maintainer asked for the major issues left
+**Complete.** Published and verified live on 2026-12-09; the two engine
+records were archived on 2026-12-10 (below). On 2026-12-09 the maintainer asked for the major issues left
 standing by the Claude Fourth Sunday of Advent work to be fixed. "Major" is
 taken as the advisories that put an error of fact, quotation, attribution,
 doctrine or rights in front of a reader of the published editions; wording and
@@ -305,12 +432,12 @@ in one checkout, each worker closed to the other leaf:
   (STU-016). Account:
   [CYCLES.md](workflows/reviews/claude-1962-04-revision-2026-12-09/CYCLES.md).
 
-Neither run's engine record is archived in its leaf: the driver recorded each
-worker's whole dispatch envelope as an intervention, the envelopes name host
-paths, and `tools/proper-study-run-archive` refuses absolute paths and never
-rewrites an intervention. The records stay in the driver's local run
-directories; the CYCLES accounts and each leaf's
-`evaluations/blocking-findings-v1.toml` carry the findings.
+The driver recorded each worker's whole dispatch envelope as an intervention,
+and the envelopes name host paths, which `tools/proper-study-run-archive`
+refused. On 2026-12-10 the tool gained an opt-in `--redact-interventions`
+(`9fbc140653`), and both runs were archived under each leaf's
+`evaluations/proper-study-results/` with receipted placeholders for the host
+paths (`2935cf86d3`).
 
 Still standing after the runs (advisories; none gated a run):
 - 1962 STU-018 and SYN-007: the study and concise study say every phrase of

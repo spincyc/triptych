@@ -373,10 +373,11 @@ class ReaderFormV4Tests(unittest.TestCase):
         self.assertEqual(wiring.ORIENTATION_PRESENTATION, wiring.ORIENTATION_V4)
 
     def test_a_whole_word_douay_book_name_takes_no_period(self):
-        # 2 Samuel, declared with Vulgate numbering, is the Douay "2 Kings".
-        cells = [wiring.orientation_passage(row) for row in self.v4.orientation_rows if row.passage_start]
-        self.assertIn("First Reading: 2 Kings 7:1\N{EN DASH}5, 8b\N{EN DASH}12, 14a, 16", cells)
-        self.assertIn(r"\textit{First Reading: 2 Kings 7:1--5, 8b--12, 14a, 16}", self.section)
+        # 2 Samuel is the Douay "2 Kings": in a 1962 table "Kings" is a word of
+        # the book's own title and takes no period.
+        samuel = wiring.Citation("2 Samuel 7:1-5", "2 Samuel", "vulgate", (((7, 1, ""), (7, 5, "")),))
+        self.assertEqual(wiring._passage_display_v4("First Reading", (samuel,), "roman-1962"),
+                         "First Reading: 2 Kings 7:1\N{EN DASH}5")
         self.assertNotIn("Kings.", self.rows + self.section)
         # True abbreviations keep their period.
         self.assertIn("Is. 7:14b", self.rows)
@@ -471,6 +472,20 @@ class ReaderFormV4Tests(unittest.TestCase):
         self.assertIn("Responsorial Psalm: Ps. 98:1, 2\N{EN DASH}3ab, 3cd\N{EN DASH}4 (Heb.; Vg. 97), "
                       "Ps. 98:1 (Heb.; Vg. 97)", cells)
 
+    def test_a_postconciliar_citation_is_not_renamed_into_another_book(self):
+        # The Lectionary's reader knows "2 Kings" as another book: the
+        # postconciliar Passage cell keeps the appointment's own 2 Samuel.
+        cells = [wiring.orientation_passage(row) for row in self.v4.orientation_rows if row.passage_start]
+        self.assertIn("First Reading: 2 Samuel 7:1\N{EN DASH}5, 8b\N{EN DASH}12, 14a, 16", cells)
+        self.assertIn(r"\textit{First Reading: 2 Samuel 7:1--5, 8b--12, 14a, 16}", self.section)
+        self.assertNotIn("First Reading: 2 Kings", self.rows + self.section)
+        # A Douay name that names no other book is not a misreading, and the
+        # Douay-Rheims edition's own loci keep its names.
+        kings = wiring.Citation("1 Kings 19:4-8", "1 Kings", "vulgate", (((19, 4, ""), (19, 8, "")),))
+        self.assertEqual(wiring._passage_display_v4("First Reading", (kings,), "postconciliar"),
+                         "First Reading: 3 Kings 19:4\N{EN DASH}8")
+        self.assertIn("The Holy Bible, Douay-Rheims (Challoner revision): 2 Kings 5:4", self.section)
+
     def test_no_production_vocabulary_reaches_the_reader(self):
         for name, text in (("rows", self.rows), ("section", visible_text(self.section))):
             self.assertIsNone(PRODUCTION_VOCABULARY.search(text), name)
@@ -496,6 +511,24 @@ class ReaderFormV4Tests(unittest.TestCase):
         self.assertEqual(page.reader_locus("1K.21.1-15"), "1 Kings 21:1\N{EN DASH}15")
         self.assertEqual(page.reader_locus("responsa-i-ix"), "responsa I\N{EN DASH}IX")
         self.assertEqual(page.reader_locus("Psalms introduction"), "Psalms introduction")
+
+    def test_a_quoted_title_opens_and_closes(self):
+        # A record's straight-quoted article title printed in TeX as two
+        # closing quotes (’David, King,’); v4 gives it its opening mark.
+        self.assertEqual(page.reader_locus("article 'David, King,' printed p. 642, opening paragraph"),
+                         "article \N{LEFT SINGLE QUOTATION MARK}David, King,\N{RIGHT SINGLE QUOTATION MARK}"
+                         " printed p. 642, opening paragraph")
+        for kept in ("Paul's Roman imprisonment", "the writers' dating", "Jesus' birth"):
+            self.assertEqual(page.reader_source_text(kept), kept)
+        document = "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"
+        found, projected, _why = page.projection(document, provider="claude")
+        self.assertEqual(projected.presentation, wiring.ORIENTATION_V4)
+        section = page.render(projected, document=document, variant=page.SECTION)
+        self.assertIn("article \N{LEFT SINGLE QUOTATION MARK}David, King,\N{RIGHT SINGLE QUOTATION MARK}", section)
+        self.assertNotIn("'David", section)
+        v3 = page.render(as_presentation(document, "claude", wiring.ORIENTATION_V3),
+                         document=document, variant=page.SECTION)
+        self.assertIn("article 'David, King,'", v3)
 
     def test_v4_changes_wording_only(self):
         # Same rows, keys, order, claims, sources and raw labels as v3.

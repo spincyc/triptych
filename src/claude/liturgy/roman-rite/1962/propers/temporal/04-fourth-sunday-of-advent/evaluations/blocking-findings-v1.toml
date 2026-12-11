@@ -46,70 +46,58 @@ standing_findings_schema = 4
 record_type = "standing-blocking-findings"
 document = "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"
 provider = "claude"
-run_id = "307e03ee211a6724"
+run_id = "440bb05ac989b61b"
 workflow = "proper-study"
 workflow_version = 21
 stage = "web-review"
-iteration = 1
+iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 3
-observation_count = 5
+advisory_count = 5
+observation_count = 6
 
 [[stages]]
 stage = "homily-review"
-iteration = 1
+iteration = 0
 disposition = "PASS"
-run_id = "307e03ee211a6724"
+run_id = "440bb05ac989b61b"
 workflow = "proper-study"
 workflow_version = 21
 standing = 0
 accepted_count = 0
-advisory_count = 0
-observation_count = 0
+advisory_count = 1
+observation_count = 1
 
 [[stages]]
 stage = "research-review"
 iteration = 0
 disposition = "PASS"
-run_id = "307e03ee211a6724"
+run_id = "440bb05ac989b61b"
+workflow = "proper-study"
+workflow_version = 21
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 3
+
+[[stages]]
+stage = "study-review"
+iteration = 0
+disposition = "PASS"
+run_id = "440bb05ac989b61b"
 workflow = "proper-study"
 workflow_version = 21
 standing = 0
 accepted_count = 0
 advisory_count = 0
-observation_count = 3
-
-[[stages]]
-stage = "study-review"
-iteration = 2
-disposition = "PASS"
-run_id = "307e03ee211a6724"
-workflow = "proper-study"
-workflow_version = 21
-standing = 0
-accepted_count = 0
-advisory_count = 1
 observation_count = 1
 
 [[stages]]
 stage = "synthesis-review"
-iteration = 1
+iteration = 0
 disposition = "PASS"
-run_id = "307e03ee211a6724"
-workflow = "proper-study"
-workflow_version = 21
-standing = 0
-accepted_count = 0
-advisory_count = 1
-observation_count = 1
-
-[[stages]]
-stage = "web-review"
-iteration = 1
-disposition = "PASS"
-run_id = "307e03ee211a6724"
+run_id = "440bb05ac989b61b"
 workflow = "proper-study"
 workflow_version = 21
 standing = 0
@@ -117,51 +105,84 @@ accepted_count = 0
 advisory_count = 1
 observation_count = 0
 
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "440bb05ac989b61b"
+workflow = "proper-study"
+workflow_version = 21
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 1
+
 [[advisories]]
-stage = "study-review"
-id = "STU-018"
+stage = "homily-review"
+id = "HOM-010"
 severity = "advisory"
-location = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/10-each-element.tex lines 75-76 (subsection 'Alleluia: a plea in the words of the prophets', first sentence)"
-problem = "'Every phrase of the Alleluia's verse can be found in Scripture: “come,” “do not delay,” “thy people Israel.”' claims more than the research found. propers/verified.md (lines 232-237, the note on the Alleluia verse) records its clauses as 'echoes only' of Hab 2:3, Heb 10:37, Ps 39:18, Ps 69:6 and Dan 9:19, and calls plebis tuæ Israël 'common psalm language'. research/context.md (line 356) records that no verse of the Clementine carries noli tardare or relaxa facinora. In this review a search of the 73 tracked Clementine verse texts found no form of relaxa at all. The setting's next sentence then turns to that very clause, reláxa, 'loose', the crimes, so a reader takes 'every phrase' to include it. The Lasance English comes closer: the Douay has 'forgive the sin of thy people Israel' (3 Kgs 8:34) and 'delay not' (Dan 9:19). But the research records neither, and the sentence is about the verse the Missal sings. The note under the Alleluia in 'The Appointed Texts' (05:136-139) states the matter correctly: the clauses 'recall' those verses. This round reworded the sentence from 'The verse of the Alleluia is not a verse of Scripture, but every phrase of it can be found there', which made the same claim. The slip is isolated, and it misleads a reader only about how much of the chant is Scripture's own wording."
-required_result = "Say no more than the research records, in the setting's own words, and do not restate the note under the text. For example: 'The verse's “come” and “do not delay” echo the prophets and the psalms, and “thy people Israel” is the psalms' language.' Or cut the sentence and begin the paragraph with Schuster: 'Schuster says that the verse “makes us feel all the loving eagerness …”'. Keep the stronger claim only if research first records the loci that support it, for the Latin clauses as well as the English."
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/homily/10-homily.tex lines 106-107 (last two sentences of the paragraph that begins 'Paul also tells the Corinthians what the Lord will do when he comes')"
+problem = "After Paul's own words end the thought ('And then shall every man have praise from God'), the paragraph adds 'The Corinthians were handing out praise to one another. Paul was content to wait for the praise that God will give.' The pair is an antithesis closer, and both of its halves repeat earlier points. The Corinthians' ranking of their teachers is at lines 56-63 ('such an one is worthy: such an one is better than such another'). Paul leaves his own case to the Lord at line 97 and again in the response at lines 101-102 ('as Paul left his own'). Without the two sentences the paragraph loses nothing and ends on Scripture ('Let the source have the last word'; 'Say it once'). 'To one another' is also looser than Chrysostom's picture (XI.1), in which they ranked their teachers. Elsewhere the speech ends its paragraphs on a source or a step of the argument, so this is an isolated instance."
+required_result = "Cut the two sentences so that the paragraph ends on Paul's 'And then shall every man have praise from God.' If a link back to Corinth is wanted, put it in one clause before the verse and let the verse end the paragraph, for example: 'Paul tells the Corinthians, who had been ranking their teachers, what the Lord will do when he comes. He \"will bring to light the hidden things of darkness and will make manifest the counsels of the hearts. And then shall every man have praise from God.\"' Change nothing else; if the paragraph changes, update the note's word count and its list of the preacher's own connections ('Paul content to wait for God's praise')."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-022"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/scope.md section 16.2 (rows 'reláxa facínora' and 'plebis tuæ Israël', lines 1039-1040) and 16.3; propers/verified.md lines 244-251 (Alleluia note); research/source-bindings.toml binding 98 context"
+problem = "The record's account of the verse's last clause leaves out the two verses nearest to it and states its psalm verdict more broadly than the search supports. (1) Ps 84:3 is recorded only as 'the one psalm verse with plebis tuæ', which 'names no Israel'. But its parallel, Ps 84:2, names Jacob (avertisti captivitatem Jacob), so the 'thy people' of 84:3 is Jacob, and 84:3 joins plebis tuæ to the remission of the people's iniquity (Remisisti iniquitatem plebis tuæ; operuisti omnia peccata eorum; Douay 'Thou hast forgiven the iniquity of thy people'). That is the nearest Scripture wording to reláxa facínora plebis tuæ as a whole, differing in mood (a forgiveness given, not asked), yet the 'reláxa facínora' row names only Solomon's and Daniel's prayers, and verified.md concludes 'It is not the Psalms' language'. The search supports only that no psalm verse has 'thy people' with the word Israel. (2) The populi tui Israel search also hits Deut 21:8, a plea for the guilt of the people: propitius esto populo tuo Israël, quem redemisti, Domine, et ne reputes sanguinem innocentem in medio populi tui Israël (Douay 'Be merciful to thy people Israel ... and lay not innocent blood to their charge'). The record names prayers 'above all Solomon's' and omits it. (3) The list of psalm verses that set Israel beside 'his' or 'my' people omits Ps 67:36 (Deus Israël ipse dabit virtutem et fortitudinem plebi suæ), which the record's own Psalter search for Israel with plebs or populus returns. The verdicts STU-018 and SYN-007 need (not 'every phrase'; plebis tuæ Israël word for word only at Lk 2:32) are unaffected."
+required_result = "In scope.md 16.2 and the verified.md note, narrow the psalm verdict to what the search shows, for example: 'No psalm verse joins \"thy people\" to the name Israel; Ps 84:3, Remisisti iniquitatem plebis tuæ, with Jacob in the parallel of 84:2, speaks of the iniquity of thy people as forgiven, not as a plea.' Record Ps 84:2-3 under the 'reláxa facínora' clause as the nearest psalm wording in sense, with its difference of mood, and add Deut 21:8 beside Solomon's prayers, or state why each is set aside; add Ps 67:36 to the list of verses with Israel beside 'his people'. Drop or narrow 'It is not the Psalms' language'."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-023"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/scope.md section 16.1 (search terms, lines 1025-1031), 16.2 ('et noli tardáre' row, line 1038, and the Schuster paragraph, lines 1049-1056), section 4 Schuster row (line 202), 16.5 ('Only Isa 63:15-64:12 of Isaiah was read'); propers/verified.md lines 240-243; research/source-bindings.toml binding 112 context"
+problem = "The record's parallels for noli tardare and its account of Schuster's 'inspired by Isaias' miss Isa 46:13: Prope feci justitiam meam, non elongabitur, et salus mea non morabitur. Dabo in Sion salutem, et in Israël gloriam meam (tracked Douay, numbered 46:12 there: 'my salvation shall not tarry. I will give salvation in Sion, and my glory in Israel'). It is a promise that the Lord's salvation will not delay, of the same kind as Hab 2:3 and Heb 10:37, which the record lists, and it uses the verb (morari) of the pleas it does list (ne moreris, Ps 69:6; Dan 9:19). It is also the only Douay verse in Isaiah with 'shall not tarry', and Schuster's own English of the verse, in the bound text of The Sacramentary I, p. 353, is 'Come, O Lord, and tarry no longer to deliver thy people from the bondage of sin', immediately after 'The alleluiatic verse is inspired by Isaias'. The search missed it because the Latin terms included ne moreris but no other form of morari, and the English terms were Lasance's ('delay not', 'do not delay') and not Schuster's ('tarry'). The record then offers Isa 64:1 with 64:9 as 'the Isaian prayer nearest in sense', 'sharing no word with the verse', after reading only Isa 63:15-64:12, and the section 4 row says simply that 'no verse of Isaiah carries it'. Each statement is true in its words ('no verse of Isaiah carries any clause of it' in wording; 64:1 and 64:9 as a prayer), but an author who follows the record on Schuster's phrase would not learn of the Isaian promise his own rendering points to."
+required_result = "Add Isa 46:13 (Douay 46:12 in the tracked file) to the 'et noli tardáre' row as an Isaian promise in the same sense as Hab 2:3 and Heb 10:37, with its Latin and Douay, and bind the verse texts read for it. In the Schuster paragraph and the section 4 row, record that Schuster's own English renders the verse 'tarry no longer', that Isa 46:13 is the Isaian promise nearest in sense to that clause and Isa 64:1, 9 the Isaian prayer nearest to the plea, that neither shares the verse's wording, and that which passage Schuster had in view is not known. Either widen the search to the other forms of morari and to 'tarry', or state that bound in 16.1."
 
 [[advisories]]
 stage = "synthesis-review"
-id = "SYN-007"
+id = "SYN-008"
 severity = "advisory"
-location = "sections/concise/04-themes.tex lines 63-64 (first sentence of the Alleluia paragraph)"
-problem = "\"The verse of the Alleluia is not a verse of Scripture, though every phrase of it can be found there\" claims more than the evidence holds. propers/verified.md (Alleluia, lines 232-237) records that the verse only echoes Scripture: Hab 2:3, Heb 10:37, Ps 39:18, Ps 69:6, Dan 9:19, with plebis tuae Israel as common psalm language. research/context.md records that no Clementine verse carries noli tardare or relaxa facinora. A search of the tracked Clementine Vulgate confirms this. The nearest verses are Heb 10:37 'veniet, et non tardabit', Hab 2:3, Ps 39:18 'ne tardaveris' and Ecclus 7:18, and nothing reads relaxa facinora or plebis tuae Israel. The next sentence turns to relaxa, so a reader takes 'every phrase' to cover that clause too. The expansive study's 05-appointed-texts.tex gets this right ('Its clauses recall Hebrews 10:37'). The same overclaim in sections/10-each-element.tex is standing advisory STU-018. This is an isolated instance, so it is advisory."
-required_result = "Make the sentence claim echoes, not presence. For example: \"The verse of the Alleluia is not a verse of Scripture, though its clauses recall the prophets and the psalms. ``Come, O Lord, and do not delay'' recalls ``he that is to come will come and will not delay'' (Hebrews 10:37).\" Alternatively, end the first sentence at 'not a verse of Scripture.' Change nothing else. If STU-018 is repaired in the same pass, the two studies should say the same thing."
+location = "sections/concise/10-commentary.tex, subsection 'Emmanuel, and the salvation that grows', Secret paragraph (line 347-349: 'the words of Moses to Pharaoh ... (Exod 3:18)'); inherited from sections/30-way-into-the-heart.tex line 151 and research/scope.md line 214"
+problem = "Anthony's words, 'Viam trium dierum pergemus in solitudinem et sacrificabimus Domino Deo nostro' (Sermo Dom. IV Adv. 6), are verbatim Clementine Exod 8:27, which Moses speaks to Pharaoh (Douay 8:27: 'We will go three days' journey into the wilderness: and we will sacrifice to the Lord our God'). At Exod 3:18 the Lord tells Moses and the elders what to say ('ibimus viam trium dierum in solitudinem, ut immolemus'). The study gives the 8:27 wording and calls it 'the words of Moses to Pharaoh', but cites 3:18, following the Basilica edition's loose 'cf. Ex 3,18'. A reader who looks up the reference finds the same journey in other words, so the reader is not misled about what Anthony says, but the reference does not point to the verse quoted."
+required_result = "Cite the verse Anthony quotes, 'Exod 8:27' (Vulgate and Douay numbering; Hebrew 8:23), or 'Exod 8:27; cf. 3:18'. Make the same change in the expansive study and in research/scope.md so that the documents agree. Alternatively, keep 3:18 and describe it as the words the Lord gave Moses to say to Pharaoh."
 
 [[advisories]]
 stage = "web-review"
-id = "WEB-006"
+id = "WEB-007"
 severity = "advisory"
-location = "build/web/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent.md line 478 (twice); src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/generated/scriptural-date-location.tex line 21; src/sources/works/catholic-encyclopedia/volume-4/editions/new-york-1908/passages/corbett-david-usual-chronology.toml line 7 (locus); scripts/_proper_chronology_page.py source_label"
-problem = "Unchanged since iteration 0. In the generated evidence notes the Catholic Encyclopedia article is printed with two closing quotation marks, ’David, King,’, in web and print alike. The shared passage record gives the locus with straight apostrophes, \"article 'David, King,' printed p. 642\"; source_label passes it into TeX unchanged, and TeX sets a straight apostrophe as a closing quote. It is an isolated notation slip in generated text, and the leaf's authors cannot repair it: the generator is in scripts/ and the record is a shared source record whose edit moves other providers' pins."
-required_result = "The article title prints with an opening and a closing mark, ‘David, King,’ or “David, King,”, in both editions. Either the generator converts quotation marks in a locus to TeX quotes, or the shared record's locus is rewritten. The driver decides which, with the authority each needs."
+location = "build/web/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent.md line 353 (second interpretation, subsection 'What the prayers ask', Secret paragraph); source src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/30-way-into-the-heart.tex line 151; also research/scope.md line 214"
+problem = "The canonical reader says that Anthony takes his three days 'from the words Moses spoke to Pharaoh, Viam trium dierum pergemus in solitudinem et sacrificabimus Domino Deo nostro ... (Exod 3:18)'. Those Latin words are Exod 8:27 word for word in the tracked Clementine Vulgate ('Viam trium dierum pergemus in solitudinem: et sacrificabimus Domino Deo nostro, sicut præcepit nobis'), and there Moses is speaking to Pharaoh. At Exod 3:18 the Lord tells Moses what to say, in other words ('ibimus viam trium dierum in solitudinem, ut immolemus Domino Deo nostro'). So the citation does not point to the verse quoted, though a reader who looks it up finds the same journey. The conversion reproduces the source faithfully; the slip is in the study's prose. This is the expansive-study instance of standing advisory SYN-008, recorded by this run's synthesis review against the concise study, whose required result already asks for the same change here. It is isolated, so it is advisory."
+required_result = "Cite the verse the Latin quotes, for example '(Exod 8:27; cf. 3:18)' or '(Exod 8:27)', in sections/30-way-into-the-heart.tex, and make the same change in the concise study and research/scope.md so that the three agree (one repair clears this and SYN-008). Alternatively keep 3:18 and say these are the words the Lord gave Moses to say to Pharaoh. Nothing in the converter needs to change."
+
+[[observations]]
+stage = "homily-review"
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/homily/10-homily.tex lines 113-115 (closing sentence)"
+note = "The closing words 'ask him, as the Collect asks, to come' are earned here: this Collect begins with the same Excita ... et veni as the First Sunday's, and the speech develops it at lines 84-97. Claude's 1962 First Sunday of Advent homily ('ask him, as the Collect asked, to come') and its Immaculate Conception homily ('as the Collect asked for you') also close on the Collect, so a series-level closing formula may be forming. A single homily review does not weigh it, because each review sees only its own homily."
 
 [[observations]]
 stage = "research-review"
-location = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/chronology-annotations.tex line 104 (Epistle, 1 Cor 4:1-5, composition row) and lines 89, 95 and 101 (Luke composition rows), with the matching rows of chronology-table.tex; src/sources/chronology/composition.yaml, composition.first-epistle-to-the-corinthians"
-note = "Unchanged from earlier reviews. The Epistle composition row prints 'Proposals span A.D. 56-57' and no place, though 1 Cor 16:8 and the Catholic Encyclopedia article the corpus entry already cites place the writing at Ephesus; the Luke composition rows give no place and do not say that it is unknown. The gap is in the shared chronology corpus and its projection, whose repair moves other providers' pins and needs maintainer authority, so it is not research's to repair in this leaf."
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/10-each-element.tex line 73 (subsection title 'Alleluia: a plea in the words of the prophets')"
+note = "STU-018 names only the first sentence of this setting, but research/scope.md 16.3 also bears on its title: Veni, Domine is the Apocalypse's, plebis tuæ Israël is Luke's, noli tardare echoes the Psalms, Daniel and Habacuc only in sense, and reláxa facínora is in no verse, so 'in the words of the prophets' claims what the sentence it heads must no longer claim; the study review should read the title with the repaired sentence."
 
 [[observations]]
 stage = "research-review"
-location = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/chronology-annotations.tex lines 56 and 65 ('Historical setting' rows of the Introit, Ps 18:2, and the Gradual, Ps 144:18, 21), with the matching rows of chronology-table.tex"
-note = "The setting cells name a theme ('The heavens proclaim God's glory'; 'The Lord is near those who call on him in truth') with an honest 'Occasion date unresolved' rather than an occasion. This is the shared projection's generated wording, recorded already by synthesis review, and no repair owner of this run can change it."
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/context.md, Revision of 10 December 2026, 'Dated witnesses'; research/scope.md 16.6 ('Not registered')"
+note = "The FSSP and ICRSP Ordo pages were read live again on 2026-12-10 and their sizes and hashes recorded, but the responses were neither retained, registered nor bound; no claim rests on them, since the registered 6 December passages stay the occurrence witnesses, as in the 9 December revision. The v15 handoff has no stated form for a currentness re-read of an already-registered dynamic page, which may be a missing criterion rather than a defect of this leaf."
 
 [[observations]]
 stage = "research-review"
-location = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/source-dispositions.toml, row anthony-advent-4-latin-2026-12-09 (binding 90)"
-note = "The row's reason says section 8 joins 1 Cor 4:1 to Luke 3:2-4, and section 8 also quotes 1 Cor 4:2, but its scripture extents give only Luke 3:4-5 and 1 Cor 4:1. Row anthony-advent-4-latin (binding 62) already covers Luke 3:2-6 for the same sermon, so nothing is lost; the extents are narrower than the reason."
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/scope.md 16.2 (the Schuster paragraph) and section 4 (Anthony rows on Lk 3:5)"
+note = "In the sermon research and registration bound (binding 114; read again in this review), Anthony section 12 quotes Isa 64:1-2 with 'Dicit Isaias, adventum Christi desiderans', expounding Lk 3:5, and section 10 quotes Isa 63:15 and 64:9 ('Ecce, Domine, respice, populus tuus omnes nos'), though section 10 ties them to his own Introit Memento nostri, which this formulary does not share. So the Isaian prayer the record names as nearest in sense to the Alleluia is one a Doctor in this leaf's evidence reads of Christ's coming; the reception matrix does not record section 12."
 
 [[observations]]
 stage = "study-review"
-location = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/10-each-element.tex lines 13-15 and 123"
-note = "The pointers' removal leaves the Introit setting's Jerome sentence as a one-sentence paragraph, and the Communion setting's second paragraph opens 'Jerome treats the words one by one.' before turning to the Communion's own verb. Both are the rewrites study review iteration 1 proposed, both are accurate to Jerome (PL 24 on 45:8, 'Duplex hujus loci interpretatio est'; on 7:14 his comment goes word by word), and neither is a finding."
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/generated/scriptural-date-location.tex line 21 (Catholic Encyclopedia locus in the generated evidence notes)"
+note = "As the run's handoff asked the reviewers to confirm, the generated appendix now prints the article title as ‘David, King,’ with an opening and a closing mark (the WEB-006 notation slip); whether the web reader shows the same is for web review."
 
 [[observations]]
-stage = "synthesis-review"
-location = "sections/concise/04-themes.tex lines 32, 34, 56; sections/concise/10-commentary.tex lines 23, 129, 193"
-note = "The page-1 map gives psalms in Vulgate numbering with the Hebrew in parentheses (01-inventory.tex lines 10, 19, 42-43), but the body cites Psalm 18, Psalm 79, Psalm 144 and Ps 84:12 by Vulgate number alone. That is consistent with the Douay-Rheims the guide quotes, so it is not a defect here. Whether the page-1 convention should extend to citations in the prose is a house-form question no current criterion settles."
+stage = "web-review"
+location = "src/web/browser/shared/publication-reader.css lines 303-304 and 330-337 (reader sidebar contents); seen on this reader at 1280 px"
+note = "In the sidebar contents, the chapter toggle ▸ sits over the end of the first line of the long entry 'The Heavens Rain the Just One, and the Earth Brings Forth the Saviour' ('and the'). '.publication-reader__toc-chapter > a { padding-inline-end: 2.4rem }' is overridden by the later '.publication-reader__toc a { padding: .6rem .65rem }', which has equal specificity, so a wrapped entry gets no room for the toggle. The defect is in the shared reader shell, not in this leaf or its conversion, and no repair owner of this run can change it."

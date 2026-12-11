@@ -39,6 +39,29 @@
 # was found to run to line 47391, not 47255, and binding 126 was corrected
 # before its row was pinned.
 #
+# Revised on 2026-12-10 by the research stage (iteration 0) of the third
+# revision run 5b57cb77a7471c9a (proper-study v21), for RES-020: the row
+# alphonsus-novena-of-christmas-iii no longer says that the author-standing
+# registry has no row for Alphonsus Liguori, who has had the row
+# alphonsus-liguori (standing doctor) since 2026-12-09, and drops the
+# author-standing criterion. Binding 117 did not change, so the row's pin
+# stands. Rows for the bindings this stage added or changed (125, 129-142)
+# are source registration's to write or re-pin.
+#
+# Revised on 2026-12-10 by the source-registration stage (iteration 0) of
+# the same run. The Honorius row (binding 125) was re-pinned after the
+# sermon's figures were reread in the PL 172 OCR (lines 71440-71510: the
+# furnace of Daniel 3 and the sealed den of Daniel 14), and its reason now
+# names them. The Alphonsus row was confirmed against binding 117 and the
+# Grimm text (lines 2499-2525). Rows were added for bindings 129-142, all
+# verified passages with existing Catena edges, each checked against its
+# passage text and admitted (Cyril on Isaiah, Chrysostom on Isaiah, Lapide on
+# 2 Kings 7 and Isaiah, and the Apologia David altera); binding 132's context
+# was corrected before its row was pinned. Rows were added for bindings 143
+# (the USCCB readings page as delivered on 2026-12-10) and 144 (the Saint
+# Louis University page reporting Bede's CCSL number), both registered at this
+# stage as restricted metadata.
+#
 
 # admitted        each passage named is verified and has a canonical Scripture
 #                 edge in src/sources/commentary/fragment-loci.yaml
@@ -55,9 +78,14 @@
 #   author-standing           the author has no row in
 #                             src/sources/inventories/author-standing-v1.toml
 #   canonical-scripture-edge  no canonical edge can yet be proposed
+#   controlling-edition       the page reprints an excerpt from a printed
+#                             edition the library does not hold, so it does
+#                             not control the excerpt's wording
 #   natural-excerpt-boundary  the excerpt's natural extent is not fixed
 #   passage-record            no passage record holds the excerpt
 #   quoted-text-attribution   part of the comment is another author's
+#   redistribution-rights     the wording is a copyrighted translation with
+#                             no redistribution grant
 #   scripture-extent          the Scripture the source expounds is unresolved;
 #                             none is inferred from this leaf
 #   tracked-text-controller   the text read is not kept in the repository, and a
@@ -1511,8 +1539,8 @@ source_fingerprint = "sha256:d2f5ccc31fcef24345024de7e8cfaa8c5e256a4ce96461c4a14
 locus = "The Incarnation, Birth and Infancy of Jesus Christ, Novena of Christmas, Discourse III, Grimm 1886 pp. 54-55 (text lines 2499-2525)"
 relationship = "doctrinal-illumination"
 disposition = "deferred"
-reason = "In Grimm's English: the prophets and patriarchs cried incessantly 'Drop down dew, ye heavens' (Isa 45:8) in their longing for the Redeemer; we have had this happiness, but what are we doing? Support only for the Entrance antiphon as a prayer of longing; the translator's words are not quoted as the author's. He applies the verse in a devotional discourse rather than expounding it, the author-standing registry has no row for him, and the text is uncorrected OCR of a translation."
-missing_criteria = ["author-standing", "verified-transcription", "natural-excerpt-boundary", "passage-record"]
+reason = "In Grimm's English: the prophets and patriarchs cried incessantly 'Drop down dew, ye heavens' (Isa 45:8) in their longing for the Redeemer; we have had this happiness, but what are we doing? Support only for the Entrance antiphon as a prayer of longing; the translator's words are not quoted as the author's. He applies the verse in a devotional discourse rather than expounding it, and the text is uncorrected OCR of a translation. He is a Doctor (author-standing row alphonsus-liguori, added 2026-12-09); standing is not what defers this row."
+missing_criteria = ["verified-transcription", "natural-excerpt-boundary", "passage-record"]
 scripture_extents = [{ token = "Is", first_chapter = 45, first_verse = 8, last_chapter = 45, last_verse = 8 }]
 
 [[sources]]
@@ -1599,13 +1627,13 @@ reason = "The order for blessing an Advent wreath, in the state of 2026-12-08 re
 [[sources]]
 id = "honorius-speculum-in-annuntiatione"
 binding_index = 125
-binding_sha256 = "63ac872b195a83260f397fae50d7d088a099167aeba7d053131fa53c645bfc37"
+binding_sha256 = "85c928b22d762198c09fcbf17aa9a2bbda674c6467582367345e554bb6257360"
 source_id = "segment.honorius-augustodunensis.speculum-ecclesiae.1895-garnier-migne-pl-172.whole-work"
 source_fingerprint = "sha256:d674b090ef1fb10f93a3aeca8eed023ebd4113bc85abb8b213e2ad29c9bd8da7"
 locus = "Speculum ecclesiae, In Annuntiatione sanctae Mariae, PL 172 about cols. 901-908 (OCR lines 71256-71676)"
 relationship = "direct-exegesis"
 disposition = "deferred"
-reason = "A festal sermon for the Annunciation, read whole in the PL 172 OCR: the angel sent to announce the mystery of salvation, with Luke 1:28 and 1:31-33 quoted, the conception following at once on the angel's words; the Visitation and Joseph's dream narrated; then figures of the virgin birth, each expounded (the bush, Aaron's rod, the manna, Gideon's fleece wet with heavenly dew, the rod of Jesse, the closed gate, the stone cut without hands, the furnace, Daniel's sealed den), with Isaiah 7:14 quoted as the prophet's word and not expounded; then Mary of Egypt. He does not cite Isaiah 45:8 and does not comment on the sign or on Mary's question. Honorius is an ecclesiastical writer in the author-standing registry. Read and not used in this study. The candidate extent is the narrated Gospel; the figures would each need their own bounds, and Isaiah 7:14 is not given an extent because he quotes it without expounding it."
+reason = "A festal sermon for the Annunciation, read whole in the PL 172 OCR: the angel sent to announce the mystery of salvation, with Luke 1:28 and 1:31-33 quoted, the conception following at once on the angel's words; the Visitation and Joseph's dream narrated; then figures of the virgin birth, each expounded (the bush, Aaron's rod, the manna, Gideon's fleece wet with heavenly dew, the rod of Jesse, the closed gate, the stone cut without hands (Daniel 2), the three youths unharmed in the furnace (Daniel 3: so the Holy Spirit, enlightening the Virgin within by his fire, made her fruitful), Daniel's den sealed with the king's ring and found unbroken (Daniel 14: so Christ entered and left the virginal womb with its seal unbroken)), with Isaiah 7:14 quoted as the prophet's word and not expounded; then Mary of Egypt. He does not cite Isaiah 45:8 and does not comment on the sign or on Mary's question. Honorius is an ecclesiastical writer in the author-standing registry. Read and not used in this study. The candidate extent is the narrated Gospel; the figures would each need their own bounds, and Isaiah 7:14 is not given an extent because he quotes it without expounding it."
 missing_criteria = ["verified-transcription", "natural-excerpt-boundary", "passage-record"]
 scripture_extents = [{ token = "Luke", first_chapter = 1, first_verse = 26, last_chapter = 1, last_verse = 33 }]
 
@@ -1645,3 +1673,195 @@ relationship = "analogue"
 disposition = "admitted"
 reason = "On Abraham's Quomodo intelligam (Genesis 15:8): one who asks how he may know does not doubt that he can know; so Mary rightly asked Quomodo fiet istud, since what nature supplies was lacking. Agrees with In Lucam II.14-18; recorded for Luke 1:34 and not cited in a reading. Its canonical edge anchors it to Genesis 15:7-8 with Luke 1:34."
 passage_ids = ["passage.ambrose.de-abraham.1845-migne-pl-14.2.49"]
+
+[[sources]]
+id = "cyril-in-isaiam-1-4-21"
+binding_index = 129
+binding_sha256 = "09be92b0c9ed5b198abc21bbcb57d462bf4465ca724b27ae0a9d86ad0a6ba179"
+source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.1-4-21"
+source_fingerprint = "sha256:6a88104d470409b42f84a5547a4957dcf19871f0d64944259fe3da4fdfd3e7f3"
+locus = "Cyril of Alexandria, Commentary on Isaiah 1.4.21 (Sophia Scriptura numbering; PG 70), on Isaiah 7:13-16"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On the sign of Isaiah 7:13-16, the verse of the Communion antiphon, as research read it whole in the verified Greek with its checked English, checked again here at these clauses: God addresses the house of David, of which Christ came, and no longer Ahaz; against 'young woman' and its reference to Hezekiah (who called Hezekiah Emmanuel?); the sign beyond expectation, in depth and height together; the virgin birth by the Holy Spirit, with Luke 1:35 quoted; Emmanuel the confession of God appeared in human form. A Father; agrees with Reading 1's Communion row and with Reading 3. Read and recorded, not cited in a reading or in the study. Its existing Catena edge anchors it to Isaiah 7:13-16."
+passage_ids = ["passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.1-4-21"]
+
+[[sources]]
+id = "cyril-in-isaiam-4-2-17"
+binding_index = 130
+binding_sha256 = "ca75b87edc71c62918e449e64a40571c2e938acdde4616b49767c6e1cbc79e05"
+source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.4-2-17"
+source_fingerprint = "sha256:f4f35470710c858b973fd2fc96238ee38bb8c91869fb1eb346eac52a3be06b3f"
+locus = "Cyril of Alexandria, Commentary on Isaiah 4.2.17 (PG 70), on Isaiah 45:7-8"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Isaiah 45:7-8, as research read it whole in the verified Greek with its checked English, checked again here at these clauses: Scripture carries the discourse from the history of Cyrus, who freed Israel from Babylon, to Emmanuel, who frees captives from the devil, reconciles them to the Father and builds his temple, the Church. A Father; agrees with Reading 3 on the turn from Cyrus to Christ and bears on its difficulty that the verse is said to Cyrus. Read and recorded, not cited in a reading or in the study. Its existing Catena edge anchors it to Isaiah 45:7-8."
+passage_ids = ["passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.4-2-17"]
+
+[[sources]]
+id = "cyril-in-isaiam-4-2-18"
+binding_index = 131
+binding_sha256 = "1f9d6ed803a72ebc0fe854aa5335594a4de1aa00fcc257553b5677704ebd8737"
+source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.4-2-18"
+source_fingerprint = "sha256:f204d02ccf57efc864abae210e9845c46e03fe9e6784414dd0a56acc63c5f50c"
+locus = "Cyril of Alexandria, Commentary on Isaiah 4.2.18 (PG 70), on Isaiah 45:8"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Isaiah 45:8, the Entrance antiphon's verse, as research read it whole in the verified Greek with its checked English, checked again here at these clauses: the heavens the angelic powers rejoicing at the earth's salvation; the clouds the powers above, or the apostles who watered the earth with the word; what the earth puts forth the fruits of the gospel, or Christ himself, born according to the flesh of a woman. A Father; agrees with Reading 3. Read and recorded, not cited in a reading or in the study. Its existing Catena edge anchors it to Isaiah 45:8."
+passage_ids = ["passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.4-2-18"]
+
+[[sources]]
+id = "cyril-in-isaiam-4-2-19"
+binding_index = 132
+binding_sha256 = "ef628d97afbb4de7671253b0a424abbefc739670da314e003a4f190c74c95aa1"
+source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.4-2-19"
+source_fingerprint = "sha256:e45aab139cc250f77814e21ff6a7bc99aa13f7fec159684b9a5982dfdddb1d60"
+locus = "Cyril of Alexandria, Commentary on Isaiah 4.2.19 (PG 70), on Isaiah 45:8-10"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Read in its checked English, with the Greek opening compared: it opens on the closing clause of Isaiah 45:8 in the Septuagint, I am the Lord God who created you, which Cyril reads of the Son who emptied himself and of man's dignity as God's image, then expounds 45:9-10 (the clay and the potter; the law yielding to the gospel). Nothing on the dew, the clouds or the earth's sprout. Read and not used. Its existing Catena edge anchors it to Isaiah 45:8-10, which the opening lemma bears out."
+passage_ids = ["passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.4-2-19"]
+
+[[sources]]
+id = "chrysostom-in-isaiam-7-5"
+binding_index = 133
+binding_sha256 = "1f1c0b20f4fb49c2f64eb8289f25b0ecf65691045cbf553128a5f6354380efc8"
+source_id = "passage.john-chrysostom.commentarius-in-isaiam.2026-sophia-scriptura-pg56-greek.7-5"
+source_fingerprint = "sha256:01e9a3c36f936c88daa452fdf0c2de94908cf6935b372ddd8e8ce9d16f6c8005"
+locus = "John Chrysostom, Commentary on Isaiah 7.5 (Sophia Scriptura numbering; PG 56), on Isaiah 7:11-14"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Isaiah 7:11-14, read whole in the checked English and compared with the verified Greek at its key clause: Ahaz proved unworthy, so the sign is given to all of the house of David, from which it sprang; if she were not a virgin it would be no sign (ei de me parthenos en, oude semeion en), since a sign passes beyond the custom of nature; the article marks one unique of her kind. A Father; agrees with Readings 1 and 3. Read and recorded, not cited in a reading or in the study. Its existing Catena edge anchors it to Isaiah 7:11-14."
+passage_ids = ["passage.john-chrysostom.commentarius-in-isaiam.2026-sophia-scriptura-pg56-greek.7-5"]
+
+[[sources]]
+id = "chrysostom-in-isaiam-7-6"
+binding_index = 134
+binding_sha256 = "4e3583a89dd31e24e3f48021976afa8a1f22c61eb0f1dcf3880f1ec02f39018e"
+source_id = "passage.john-chrysostom.commentarius-in-isaiam.2026-sophia-scriptura-pg56-greek.7-6"
+source_fingerprint = "sha256:c60dee5e2cf3e799a22eb49bb375644f1b834b1b00d37963a2a9dd4e96f5622e"
+locus = "John Chrysostom, Commentary on Isaiah 7.6 (PG 56), on Isaiah 7:14-16"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Isaiah 7:14-16, read whole in the checked English of the same unit; the Greek was not compared by this leaf. The prophet veiled the Spirit's part, yet a virgin who remains a virgin can conceive of no one else; Emmanuel a name from the facts, God with us when he lived among men; butter and honey his true human nature against Marcion and Valentinus. A Father; agrees with Reading 3. Read and recorded, not cited in a reading or in the study. Its existing Catena edge anchors it to Isaiah 7:14-16."
+passage_ids = ["passage.john-chrysostom.commentarius-in-isaiam.2026-sophia-scriptura-pg56-greek.7-6"]
+
+[[sources]]
+id = "lapide-in-ii-regum-7-12"
+binding_index = 135
+binding_sha256 = "5d86f82e7488b09cc0b2615ec3c3f5d3f9a041c1bc43fb5814af2ab8acef96df"
+source_id = "passage.cornelius-a-lapide.commentarius-in-secundum-librum-regum.lapide-org-latin.chapter-7-verse-12"
+source_fingerprint = "sha256:4a4caaa814d03ae774559655addf7be135c6656e0a621d89aa82a63cbab96a35"
+locus = "Cornelius a Lapide, Commentarius in II Regum (lapide.org Latin), chapter 7, verse 12"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On 2 Kings (2 Samuel) 7:12, within the First Reading: suscitabo semen tuum post te is Solomon, raised to reign after David. Support, Reading 1 (the literal referent). Its existing Catena edge anchors it to 2 Kings 7:12."
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-secundum-librum-regum.lapide-org-latin.chapter-7-verse-12"]
+
+[[sources]]
+id = "lapide-in-ii-regum-7-13"
+binding_index = 136
+binding_sha256 = "bb39d76a3ba8d9cc9fcbcb15f29efd0170761a08050838da7c17968144da066b"
+source_id = "passage.cornelius-a-lapide.commentarius-in-secundum-librum-regum.lapide-org-latin.chapter-7-verse-13"
+source_fingerprint = "sha256:ede9a3df257314ea9add1e7c6c56edc34d6a0c91c12ab1152ee7ae4d45fa6bf6"
+locus = "Cornelius a Lapide, Commentarius in II Regum (lapide.org Latin), chapter 7, verse 13"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On 2 Kings (2 Samuel) 7:13, a verse the Lectionary omits from the First Reading: ipse aedificabit domum nomini meo is Solomon (1 Chronicles 28:6); allegorically Christ built the Church; Angelomus, Eucherius and Rupert take the words of Solomon by hyperbole and properly of Christ, whose throne is everlasting absolutely. Support, Reading 1 (for ever). Its existing Catena edge anchors it to 2 Kings 7:13."
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-secundum-librum-regum.lapide-org-latin.chapter-7-verse-13"]
+
+[[sources]]
+id = "lapide-in-ii-regum-7-14"
+binding_index = 137
+binding_sha256 = "a13fb3018909df81ac09b226801fe350c68a7c49804365f4e64e02bc6d58cc64"
+source_id = "passage.cornelius-a-lapide.commentarius-in-secundum-librum-regum.lapide-org-latin.chapter-7-verse-14"
+source_fingerprint = "sha256:1685a52ff385c3ed4c35b7cf2db6efb60dce7ff06f6b1801c844cb34f74665b3"
+locus = "Cornelius a Lapide, Commentarius in II Regum (lapide.org Latin), chapter 7, verse 14"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On 2 Kings (2 Samuel) 7:14, within the First Reading: four opinions on the referent; he holds 'literally of Solomon, allegorically of Christ' verior (1 Chronicles 28:6), yet says the words are said of Christ potiore sensu, fitting Solomon tenuiter et inchoate and Christ plene et perfecte, so that de fide est the place is understood of Christ (Hebrews 1:5), citing Augustine, City of God XVII.8-9. Agrees with his exposition of Hebrews 1:5 already bound. Support, Reading 1 and the literal-referent dispute. Its existing Catena edge anchors it to 2 Kings 7:14."
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-secundum-librum-regum.lapide-org-latin.chapter-7-verse-14"]
+
+[[sources]]
+id = "lapide-in-ii-regum-7-15"
+binding_index = 138
+binding_sha256 = "6599d65a534603e77ed9d421a259b7198b1e81909491561a771fa9c5f657f620"
+source_id = "passage.cornelius-a-lapide.commentarius-in-secundum-librum-regum.lapide-org-latin.chapter-7-verse-15"
+source_fingerprint = "sha256:6e9deab20eb62f57fc15a98869adf4e2db0f9678438fbf6c9deb689050332abf"
+locus = "Cornelius a Lapide, Commentarius in II Regum (lapide.org Latin), chapter 7, verses 15-16"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On 2 Kings (2 Samuel) 7:15-16 (verse 16 is in the First Reading, 15 is omitted): fidelis means firm, stable and lasting; the chastisement of verse 14b cannot be said of Christ's sinless person but of his members, whom God corrects as a father. Support, Reading 1. Its existing Catena edge anchors it to 2 Kings 7:15-16."
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-secundum-librum-regum.lapide-org-latin.chapter-7-verse-15"]
+
+[[sources]]
+id = "lapide-in-isaiam-45-8"
+binding_index = 139
+binding_sha256 = "02e155cccadb8a29ae736340e4e8462d1a7496575af6d63a976868956a6de536"
+source_id = "passage.cornelius-a-lapide.commentarius-in-isaiam-prophetam.lapide-org-latin.chapter-45-verse-8"
+source_fingerprint = "sha256:02588149eb431a4f12f9cab15d2b0ce422c11d3847ef9fa883b03bb0e1cf21a8"
+locus = "Cornelius a Lapide, Commentarius in Isaiam prophetam (lapide.org Latin), chapter 45, verse 8"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Isaiah 45:8, read whole: against Aquinas, Lyra and Forerius, who take the verse literally of Cyrus and allegorically of Christ, augustiora hic dicuntur quam ut Cyro conveniant, so it is to be taken literally of Christ and set off as a parenthesis (ita communiter Patres; Augustine, De quinque haeresibus 4); he reports the reading of the two natures and prefers both halves of Christ's human generation, of the heavenly dew of the Spirit and of the Virgin. An ecclesiastical writer; support for Reading 3 and the disagreement with Aquinas recorded in scope.md section 7. Not cited in the study. Its existing Catena edge anchors it to Isaiah 45:8."
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-isaiam-prophetam.lapide-org-latin.chapter-45-verse-8"]
+
+[[sources]]
+id = "lapide-in-isaiam-7-synopsis"
+binding_index = 140
+binding_sha256 = "c9bf2c96d00c7e638d617c7a3381836bf4b91e79a84f0d91ae6fa18a4e3fad9e"
+source_id = "passage.cornelius-a-lapide.commentarius-in-isaiam-prophetam.lapide-org-latin.chapter-7-synopsis"
+source_fingerprint = "sha256:bf8f8c37dca7f3b9237ab1049a66b18eec4b4a979b4511d7c07a4fd6d9b521d5"
+locus = "Cornelius a Lapide, Commentarius in Isaiam prophetam (lapide.org Latin), chapter 7, synopsis"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The synopsis of Isaiah 7: the second general prophecy, under Ahaz, chiefly of Emmanuel to be born of a virgin, the sign offered and given from verse 10. The library holds this edition's chapter 7 at verse 1 and verses 15-25 only, so his exposition of 7:14 is not held. Read and not used. Its existing Catena edge anchors it to Isaiah 7:1-25."
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-isaiam-prophetam.lapide-org-latin.chapter-7-synopsis"]
+
+[[sources]]
+id = "apologia-david-altera-23"
+binding_index = 141
+binding_sha256 = "fbeef823c237f967b353c5a822b839e198c56d876d0ee082e61f605c480c6459"
+source_id = "passage.ambrose.apologia-david-altera.2026-sophia-scriptura-csel32-2-latin.23"
+source_fingerprint = "sha256:08616250de9961824966411eba4c0a4760ea8b6e0791191d333305c0329e024e"
+locus = "Apologia David altera (Schenkl, CSEL 32.2, Latin), under Ambrose's name, section 23"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Solomon was not the Son of God: he asked for wisdom and fell from it, and the temple he built burned; of the promise to David, excitabo semen tuum post te (2 Kings 7:12-13), the temple promised is not bodily but the holy Church, founded by heavenly power. Agrees with Augustine, City of God XVII.8 and 12. Read and not used. Admitted under the attribution the library's work record gives; this leaf did not examine it. Its existing Catena edge anchors it to 2 Kings 7:12-13, with 3 Kings 3:5-12 and Psalm 126:1."
+passage_ids = ["passage.ambrose.apologia-david-altera.2026-sophia-scriptura-csel32-2-latin.23"]
+
+[[sources]]
+id = "apologia-david-altera-30"
+binding_index = 142
+binding_sha256 = "26b7adbf6b5863f2b6b2c11f27799884eaff19c4d81364f5f66df183147b922f"
+source_id = "passage.ambrose.apologia-david-altera.2026-sophia-scriptura-csel32-2-latin.30"
+source_fingerprint = "sha256:7660730db66b1f3e3c44dd861bb51cfe1d9fe4eee2915d404dc1492efc793668"
+locus = "Apologia David altera (Schenkl, CSEL 32.2, Latin), under Ambrose's name, section 30"
+relationship = "doctrinal-illumination"
+disposition = "admitted"
+reason = "Against Gentiles and Jews who object that the Son of God could not take flesh, it asks how the Jew reads Ecce uirgo in utero accipiet et pariet filium (Isaiah 7:14), Ecce qui loquebar adsum and Hosea 13:7-8. It quotes Isaiah 7:14 as an argument for the Incarnation and does not expound it, hence doctrinal illumination rather than exegesis. Read and not used. Admitted under the attribution the library's work record gives; this leaf did not examine it. Its existing Catena edge anchors it to Isaiah 7:14, with Hosea 13:7-8."
+passage_ids = ["passage.ambrose.apologia-david-altera.2026-sophia-scriptura-csel32-2-latin.30"]
+
+[[sources]]
+id = "usccb-readings-2026-12-10"
+binding_index = 143
+binding_sha256 = "77919e57618c04d7e38027ae49a0b9d76ffbfb15791a2f689d4a83b1660f4f52"
+source_id = "artifact.united-states-conference-of-catholic-bishops.daily-readings.2026-12-10-page-for-2026-12-20.lectionary-11-3f663810"
+source_fingerprint = "sha256:e80443d8001180cb0f41657af76b0176c5924bcade979c940791746fc90a325d"
+locus = "Whole page"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The readings page in its state of 2026-12-10, a currentness check: the same Lectionary number, citations and response locator as the state of 2026-12-03, which remains the evidence. Liturgical text; restricted; no wording kept."
+
+[[sources]]
+id = "slu-thoughts-from-the-early-church-bede-ccsl-report"
+binding_index = 144
+binding_sha256 = "6033d9a1b5ee6b1e3165b97fd0df7a6a87b1d8a86a62ed70c0617ab8d7205d6a"
+source_id = "artifact.saint-louis-university.thoughts-from-the-early-church-4-advent-b-2020.2024-08-18-wayback-capture.wayback-html-5c67bbd9"
+source_fingerprint = "sha256:d2649728a7741f49beaf42697263de84e71f2e246b15b7eb3c6d880ba578ca9e"
+locus = "Whole page: the English excerpt of Bede and the citation line 'Homily 3 on Advent: CCL 122, 14-17'"
+relationship = "direct-exegesis"
+disposition = "rejected"
+reason = "This leaf binds the page only as an unverified secondary report of the critical number of Bede's homily on Luke 1:26-38 (I.3 in Hurst's CCSL 122, against Migne's I.1); CCSL 122 was not read, and no reading, row or sense rests on the page. As a candidate witness to Bede's commentary it is rejected: its English excerpt (Luke 1:26-33) is Edith Barnecut's translation under a 1993 New City Press copyright with no redistribution grant, and the page reprints it from a printed anthology the library does not hold, so it is not the excerpt's controlling edition. The Latin of the same homily is held in PL 94 (row bede-homiliae-i-1-annunciation)."
+missing_criteria = ["redistribution-rights", "controlling-edition", "passage-record"]
+scripture_extents = [{ token = "Luke", first_chapter = 1, first_verse = 26, last_chapter = 1, last_verse = 33 }]

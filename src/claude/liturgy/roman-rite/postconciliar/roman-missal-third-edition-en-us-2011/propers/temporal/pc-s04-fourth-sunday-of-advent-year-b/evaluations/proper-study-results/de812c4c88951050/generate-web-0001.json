@@ -1,0 +1,7 @@
+{
+  "artifact_path": "build/web/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b.md",
+  "disposition": "PASS",
+  "iteration": 1,
+  "stage": "generate-web",
+  "summary": "All three editions (bare, -synthesis, -homily) report uncommitted: false at commit a33039ae09 (stamp 2026-12-09T17:10:22Z). Converted the canonical study with tools/tpt web-edition (all fidelity audits passed; a second conversion to scratch reproduced identical bytes, SHA-256 d965e033fb5ad79fdaa7468be75c4cc462ea9391ab96c5f11335c5e6816a91af) and recorded them with snapshot-web in research/web-artifact.json, the only repository file changed. The Markdown keeps the H1, title block, [TOC], 11 H2 sections including the three interpretation lanes each closing on literal/allegorical/moral/anagogical, the twelve proper-element anchors, comparison, generated date page, appendices, references, Last revised stamp and rights colophon, with no raw TeX, bracketed labels or model names; the web-review-0 repairs (Chrysostom/Aquinas doxology, Enarrationes in Psalmos, inquit) appear in it. tools/web-edition check --leaf (3 readers), tools/check-web-edition, proper-study check --phase artifacts --mode source and seal --review web --mode source all exit 0. Done by Claude Code harness subagent, model claude-opus-5-5, provider claude. Note for installation: web-edition.toml's inspection still names the iteration-0 conversion hash 4079d0ce...; this stage did not touch it."
+}

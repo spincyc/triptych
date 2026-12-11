@@ -93,7 +93,9 @@ ANNOTATIONS_GENERATOR = "tools/tpt proper-chronology annotations"
 # book name that is a whole word takes no abbreviation period ("2 Kings 7:1",
 # not "2 Kings. 7:1"), and corpus and library wording printed on the page
 # loses its production vocabulary (`reader_text`, and the page's source
-# labels). Row identity, order and every sealed audit argument are v3's.
+# labels). Row identity, order and every sealed audit argument are v3's. Since
+# 2026-12-10 a postconciliar v4 Passage cell keeps the appointment's own book
+# name where the Douay name is another book's ("2 Samuel 7:1", never "2 Kings").
 ORIENTATION_V1 = "orientation-v1"
 ORIENTATION_V2 = "orientation-v2"
 ORIENTATION_V3 = "orientation-v3"
@@ -1858,9 +1860,11 @@ def orientation_rows(found: Dossier, presentation: str | None = None) -> tuple[O
                     if printed:
                         citations = printed
                         refs = tuple(citation.ref for citation in printed)
-                display = (_passage_display_v4 if selected == ORIENTATION_V4 else
-                           _passage_display_v3 if shared else _passage_display_v2)
-                displays.append(display(element.name, citations))
+                if selected == ORIENTATION_V4:
+                    displays.append(_passage_display_v4(element.name, citations, found.calendar))
+                else:
+                    display = _passage_display_v3 if shared else _passage_display_v2
+                    displays.append(display(element.name, citations))
             passages.append(OrientationPassage(element.key, element.name, refs, loci))
         coverage = tuple((p.element_key, p.refs, p.loci) for p in passages)
         row_key = "row-" + hashlib.sha256(json.dumps((key, coverage)).encode()).hexdigest()[:16]
@@ -2231,7 +2235,7 @@ def reader_book_names() -> dict[str, str]:
     return names
 
 
-def _passage_display_v4(name: str, citations: tuple[Citation, ...]) -> str:
+def _passage_display_v4(name: str, citations: tuple[Citation, ...], calendar: str = CALENDAR) -> str:
     """v3's Passage cell in reader form.
 
     A book the citation spells by an alias takes the table's abbreviation
@@ -2239,6 +2243,12 @@ def _passage_display_v4(name: str, citations: tuple[Citation, ...]) -> str:
     unpunctuated ("2 Kings 7:1"); and consecutive citations that share one
     numbering note carry it once, after the last, as v2 did
     ("Ps. 98:1, 2–3ab, 3cd–4, Ps. 98:1 (Heb.; Vg. 97)").
+
+    A postconciliar appointment is cited from the Lectionary, whose reader
+    knows 2 Samuel as 2 Samuel and "2 Kings" as another book. Where the Douay
+    name would be the canonical name of a different book, its Passage cell
+    keeps the book name the appointment itself uses: "2 Samuel 7:1–5", never
+    "2 Kings 7:1–5". A 1962 table keeps the Douay names throughout.
     """
     citations = tuple(_book_by_name(citation) for citation in citations)
     notes = [_short_numbering_note(citation) for citation in citations]
@@ -2250,9 +2260,12 @@ def _passage_display_v4(name: str, citations: tuple[Citation, ...]) -> str:
             text += " " + notes[index]
         items.append(text)
     display = f"{name}: {', '.join(items)}"
+    canonical = {book["name"] for book in _canon.books()}
     for citation in citations:
         short = _short_book_names().get(citation.book, citation.book)
         reader = reader_book_names().get(citation.book, short)
+        if calendar == "postconciliar" and reader in canonical and reader != citation.book:
+            reader = citation.book
         if reader != short:
             display = re.sub(rf"(?<![\w.]){re.escape(short)}(?= [0-9])", reader, display)
     return display

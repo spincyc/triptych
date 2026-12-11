@@ -8,16 +8,17 @@ date 2026-12-20, audience "adult parish assembly", research handoff
 recorded interventions. The first revision's account is
 [`../claude-pc-s04-revision-2026-12-08/CYCLES.md`](../claude-pc-s04-revision-2026-12-08/CYCLES.md).
 
-This run's engine record is **not archived** in the leaf. Each intervention
-recorded the worker's whole dispatch envelope, which names the checkout and
-scratch paths on the host. `tools/proper-study-run-archive` refuses absolute
-paths and never rewrites an intervention, and host paths do not belong in
-tracked files. So the record (packets, results, interventions, state and
-replay) stays in the driver's local run directory, and this account and the
-leaf's `evaluations/blocking-findings-v1.toml` carry the run's findings. The
-earlier runs `4ff8210409c9cb67` and `03c1de71eac2736a` stay archived under
-`evaluations/proper-study-results/`, where their interventions were one-line
-summaries.
+This run's engine record is archived under
+`evaluations/proper-study-results/de812c4c88951050/`. Each intervention recorded the
+worker's whole dispatch envelope, which named the checkout and scratch paths
+on the host, so the archive refused it until 10 December 2026, when
+`tools/proper-study-run-archive` gained `--redact-interventions`. The archive
+replaces the checkout root, the two host scratch directories and home-relative
+paths with placeholders in each intervention's text and in one result's
+strings, and `redaction-receipt.json` records every change with the native and
+archived hashes; nothing else in the record changed. The
+earlier runs `4ff8210409c9cb67` and `03c1de71eac2736a` are archived beside
+it, where their interventions were one-line summaries.
 
 On 9 December 2026 the maintainer asked for the major issues the Advent IV
 work had left standing to be fixed. For this leaf, those are the advisories

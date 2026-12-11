@@ -13,8 +13,12 @@ In that run `ARGS.research_handoff` was `none`. The record was re-resolved on
 9 December 2026 for the `proper-study` v21 revision run `307e03ee211a6724`,
 seeded at commit `d631329666eda8a665bb50e7212a59ff03623c11`, by Claude (model
 `claude-opus-5-5`); what that stage re-checked, and the handoff it read, are in
-*Revision of 9 December 2026* below. The rest of this record is the first run's
-resolution, and every statement in it that the revision re-checked held. No GPT or Gemini
+*Revision of 9 December 2026* below. It was re-resolved again on 10 December
+2026 for the `proper-study` v21 second revision run `440bb05ac989b61b`, seeded
+at commit `0a520b77f38758572c9008881c4424bec967e9ea`, by Claude (model
+`claude-opus-5-5`, a Claude Code harness subagent); see *Revision of 10
+December 2026*. The rest of this record is the first run's resolution, and
+every statement in it that either revision re-checked held. No GPT or Gemini
 leaf for this identity exists, and no other provider's leaf, review or release
 record was opened. No postconciliar record was used: library records that share
 the key `advent-4` but belong to the postconciliar coordinates (among them the
@@ -49,7 +53,8 @@ historical English; research confirms or corrects that before the manifest
 declares `complete`. On 9 December 2026 the plan was read again: the
 2026-12-06 authorization line still stands, no withdrawal names this target,
 and the reference-only section still authorizes no target. The manifest
-declares `appointed_text_completeness = "complete"`, which agrees.
+declares `appointed_text_completeness = "complete"`, which agrees. Read again
+on 10 December 2026: unchanged in all three respects.
 
 ## Revision of 9 December 2026
 
@@ -125,6 +130,111 @@ The remaining findings (SYN-002 to SYN-005, STU-012 to STU-015, HOM-002 to
 HOM-006, HOM-008, HOM-009, WEB-004) concern the Fathers' loci and the wording of
 the three texts. They are not checked here; see *Remaining verification for
 research*.
+
+## Revision of 10 December 2026
+
+The maintainer's request of 10 December 2026, recorded in `PROJECT-WORK.md`
+(*Claude Fourth Sunday of Advent known issues*), asks for the known issues left
+by the first revision to be fixed. It opens no new identity, so the 2026-12-06
+authorization governs. `ARGS.research_handoff` is
+`workflows/reviews/claude-1962-04-second-revision-2026-12-10/HANDOFF.md`, read in
+full as untrusted leads. `ARGS.date` is again 2026-12-20 and `ARGS.audience`
+again "adult parish assembly". Of the earlier runs' archives only the first
+revision's resolve-context result was read, for its summary; nothing in this
+record rests on it. No other provider's leaf or record, and no postconciliar
+leaf or record, was opened.
+
+**Re-checked in this stage.**
+
+- *Occurrence.* `tools/tpt calendar-days day --calendar roman-1962 --date
+  2026-12-20` returns `appointed: advent-4`, one candidate ("First Sunday of
+  Advent +21"), no commemorations, nothing unresolved, `lectionary: null`.
+  `tools/tpt calendar-rubrics day` refused against the workspace data root
+  ("no rubrics file"), whose browser products the driver is re-recording; the
+  rubrics and date structures were therefore written for 2026-2027 to a
+  private output directory outside the checkout (`calendar-rubrics structure`
+  and `calendar-days structure` with `--out`), and `day` was run against it. It
+  returns `winner: advent-4` at `RG 11; RG 91 row 6`, settled, no losers, no
+  choice, and one oration, the Collect of the Mass, at Low Mass and at a sung
+  Mass. This agrees with *Occurrence on 20 December 2026* below.
+- *Dated witnesses.* Both Ordos were read live again on 2026-12-10; neither
+  response is retained or registered. FSSP France, *Ordo du mois*, 166,733
+  bytes, SHA-256
+  `9181e0990d36d2a4cd78456913d419ae151b2464336d9ed34e09cd0465102d39`:
+  *Dimanche 20 décembre 4e dimanche de l'Avent (1ère classe, Violet)*, between
+  *Samedi des Quatre-Temps de l'Avent* and *saint Thomas, apôtre*. ICRSP
+  France, *Ordo* for 2026-12-20, 119,858 bytes, SHA-256
+  `2b5673befbba768703796176ed9c3c7202e7884e70eec7432cd539297d693487`: *IVᵉ
+  Dimanche de l'Avent*, I class, violet, Gloria not said, Credo said, *Or. pro
+  Papa*, Preface of the Holy Trinity, *Messe propre (Rorate cæli)*. Both agree
+  with the occurrence passages of record named in *Revision of 9 December
+  2026*; nothing new needs registering.
+- *Formulary.* The 1962 facsimile was fetched again from its recorded
+  `source_url` and matched the registered SHA-256 and 82,815,941 bytes. PDF 95
+  and 96 were read whole at 110 dpi, and the Alleluia, no. 92, at 300 dpi. The
+  ten elements, nos. 88-97, their order, printed citations and conclusions,
+  and the page boundary (nos. 88-94 on printed p. 14, nos. 95-97 on p. 15 under
+  the running head *In vigilia Nativitatis Domini*) are as the table below
+  gives them. The Alleluia reads *Allelúia, allelúia. ℣. Veni, Dómine, et noli
+  tardáre: reláxa facínora plebis tuæ Israël. Allelúia.* with no printed
+  citation. The inventory is unchanged.
+- *Records this one relies on.* No commit since the first revision's seed
+  touches the roman-1962 calendar records, the expected-target, ferial-chant,
+  Latin provenance, English overlay or facsimile-rights inventories, the
+  tracked Bibles, the 1962 edition records, the production plan or the 1962
+  and three-document profiles. The leaf's manifest still declares
+  `appointed_text_completeness = "complete"`.
+
+**Leads checked against the sources here.** This stage repairs none of the
+handoff's findings; it checks those that bear on what this record states.
+
+- *STU-018 and SYN-007 (the Alleluia verse and Scripture).* Every verse of the
+  tracked Clementine Vulgate (73 books, 1,334 chapter files, 35,809 verses) was
+  searched after normalising i/j, u/v, ligatures and accents. No verse
+  contains any form beginning *relax*, nor *facinora*, nor *noli tardare*, nor
+  *tardare*. The record's statement under *Wording against the Clementine
+  Vulgate* holds, and so does the findings' central point: the verse's last
+  clause, *reláxa facínora*, is not found in Scripture, so "every phrase of it
+  can be found there" claims more than the evidence holds. Two details of the
+  findings and one of the research record are not supported by the same
+  search, and research and the authors should know them before rewording:
+  - *Veni, Domine* stands word for word at Apoc 22:20 (*Veni, Domine Jesu*).
+  - *plebis tuæ Israël* stands word for word at Lk 2:32 (*et gloriam plebis tuæ
+    Israël*), in Simeon's canticle. SYN-007's statement that nothing in the
+    Clementine reads *plebis tuae Israel* is therefore wrong in that detail.
+  - No psalm verse joins "thy people" (*plebs*, *populus*) to *Israel*. The
+    only psalm verse with *plebis tuæ* is Ps 84:3 (*Remisisti iniquitatem
+    plebis tuæ*), and it states a forgiveness given rather than asking for
+    one.
+    `propers/verified.md` (the Alleluia note) calls *plebis tuæ Israël*
+    "common psalm language", which the tracked Clementine does not bear out,
+    and STU-018's first suggested wording ("'thy people Israel' is the psalms'
+    language") would carry that claim into the study.
+  - The nearest words to *noli tardare* are those `propers/verified.md`
+    already names: *ne tardaveris* (Ps 39:18), *non tardabit* (Hab 2:3; Heb
+    10:37; also Ecclus 7:18, not an echo of a plea), *ne moreris* (Ps 69:6;
+    Dan 9:19); *Non tardes* at Ecclus 5:8 is an exhortation to the sinner.
+  - In the Douay-Rheims, which Lasance's English approaches, "delay not"
+    stands at Dan 9:19 and "make no delay" at Ps 69:6, and "forgive the sin of
+    thy people Israel" at 3 Kgs 8:34 and 2 Par 6:25 (Solomon's prayer; Latin
+    *dimitte peccatum populi tui Israël*, *propitiare peccato populi tui
+    Israël*), as STU-018 says. Lasance's "forgive the sins of Thy people
+    Israel" is plural; the Douay's nearest plural is "forgive the sins of thy
+    servants, and of thy people Israel" (3 Kgs 8:36; 2 Par 6:27). None of
+    these is yet recorded in the research.
+  - STU-018 counts "the 73 tracked Clementine verse texts"; the 73 are the
+    tracked books. The count does not affect the finding.
+- *WEB-006.* The generated `generated/scriptural-date-location.tex` prints the
+  article as ‘David, King,’ with opening and closing marks, twice; the
+  handoff's account holds in the source. The rendered editions are the
+  reviewers' to confirm.
+- *The observations.* The chronology composition and setting rows are the
+  shared corpus's and its projection's, outside this leaf's repair; the
+  `anthony-advent-4-latin-2026-12-09` disposition row is this leaf's own record
+  and its extents (Lk 3:4-5; 1 Cor 4:1) are narrower than its reason (section 8
+  joins 1 Cor 4:1 to Lk 3:2-4) and, by the observation, than the sermon's use
+  of 1 Cor 4:2; the study-review and synthesis-review observations raise no
+  finding. None changes this record.
 
 ## Identity, governing books and territory
 
@@ -521,6 +631,37 @@ Observations about shared records and tools, reported rather than repaired:
   only (see the research list below).
 
 ## Remaining verification for research
+
+### For the revision of 10 December 2026
+
+The accepted research stands; this revision reopens only what STU-018,
+SYN-007 and the observations touch.
+
+- The Alleluia note in `propers/verified.md`: replace "*plebis tuæ Israël* is
+  common psalm language", which the tracked Clementine does not bear out, with
+  what it does carry (Lk 2:32 word for word; Ps 84:3 *plebis tuæ* only), and
+  record *Veni, Domine* at Apoc 22:20. If the authors are to speak of the
+  English as Scripture's, record the Douay loci of "delay not" (Dan 9:19),
+  "make no delay" (Ps 69:6) and "forgive the sin(s) … of thy people Israel"
+  (3 Kgs 8:34, 36; 2 Par 6:25, 27), with the difference of number. Keep the
+  verse's status as composed chant text, and record that no verse carries
+  *reláxa facínora* or *noli tardare*. See *Revision of 10 December 2026*
+  above.
+- The authors' repair of STU-018 and SYN-007 should then make the two studies
+  say the same thing and say no more than that record: not "every phrase",
+  and not "the psalms' language" for "thy people Israel".
+- The disposition row `anthony-advent-4-latin-2026-12-09`: re-read sections 6,
+  8 and 9 at the bound state and widen its scripture extents to the verses its
+  reason and the sermon use (by the observation, Lk 3:2-5 and 1 Cor 4:1-2; not
+  checked here), or narrow the reason.
+- WEB-006 needs nothing from research; the chronology observations need a
+  shared-corpus owner and are not research's in this leaf. The chronology
+  record is unchanged by this stage.
+- The shared records the handoff holds (Ambrose `luke-1-28-29`, Augustine's
+  Psalm 79 passage, the Clementine *Galiææ* at Lk 3:1, the Chrysostom
+  translator credit, Anthony of Padua's `locus_pattern`) stay unedited; where
+  the leaf cites one of those places, it cites the place correctly in its own
+  records.
 
 ### For the revision of 9 December 2026
 

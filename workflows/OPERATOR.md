@@ -550,8 +550,10 @@ may name: in notes, or in fields such as `validation.worker_logs`.
   path, sibling prefixes included. A `..` that stays inside DIR, as in
   `DIR/research-0/../resolve-context-0/x.html`, is redacted like any other path;
   one that leaves DIR at any point refuses, even if it comes back.
-- Packets, seeds and terminal reports are never rewritten, and interventions
-  only under the eighth opt-in below.
+- Packets, seeds and terminal reports are never rewritten; interventions only
+  under `--redact-interventions` or `--redact-intervention-worker-scratch`,
+  below.
+- DIR may be given more than once; each is checked and redacted alike.
 
 Receipt schema 4 lists the enabled policies in fixed order: notes path,
 operation handle, artifact path, worker scratch. It records every changed JSON
@@ -618,8 +620,27 @@ replaced paths. Both were added after run `525a632191b82a44` reached ACCEPTED:
 web review 1 quoted a TeX line break, and research 0 named the location of the
 operator's global guidance in a limitation note.
 
-`--redact-intervention-worker-scratch` is an eighth opt-in (receipt schema 8)
-and needs `--redact-worker-scratch DIR`. Where the same DIR begins a path token
+`--redact-interventions` is an eighth opt-in (receipt schema 8). It applies the
+path policies selected with it (repository paths, worker scratch, user home,
+repository ancestors, home-relative paths) to the top-level `text` string of
+each `interventions/*.json`, under intervention-specific policy names, and needs
+at least one of them. There the repository-root policy covers the whole string:
+a path under the checkout loses its prefix, and the bare checkout root becomes
+`<repository>`. No other key is touched, and a changed intervention is written
+as the engine writes one. Operation handles, residual absolute paths and paths
+in any other key still refuse the whole archive. The receipt records each
+changed `/text` pointer with its count, policy and both hashes, and `record.md`
+names the policies. It was added after runs `de812c4c88951050` and
+`307e03ee211a6724` reached ACCEPTED with whole worker briefings, naming the
+checkout, two host scratch directories and home-relative guidance paths,
+recorded as intervention text; record a short summary instead.
+
+`--redact-intervention-worker-scratch` is a narrower alternative, written the
+same day on another branch and reconciled with it on merge. It also writes
+receipt schema 8, under its own policy name
+(`declared-worker-scratch-prefix-in-intervention-strings-v1`), cannot be
+combined with `--redact-interventions`, and needs `--redact-worker-scratch
+DIR`. Where the same DIR begins a path token
 in a recorded driver intervention, it becomes `<worker-scratch>` too; every
 other absolute path in an intervention still refuses. The receipt names each
 changed intervention with its original and archived hashes and changed JSON

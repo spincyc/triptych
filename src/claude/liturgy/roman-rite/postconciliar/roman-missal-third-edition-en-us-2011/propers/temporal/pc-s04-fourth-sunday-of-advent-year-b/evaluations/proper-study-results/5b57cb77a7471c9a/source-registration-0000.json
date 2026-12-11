@@ -1,0 +1,46 @@
+{
+  "admitted_passage_ids": [
+    "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.1-4-21",
+    "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.4-2-17",
+    "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.4-2-18",
+    "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.4-2-19",
+    "passage.john-chrysostom.commentarius-in-isaiam.2026-sophia-scriptura-pg56-greek.7-5",
+    "passage.john-chrysostom.commentarius-in-isaiam.2026-sophia-scriptura-pg56-greek.7-6",
+    "passage.cornelius-a-lapide.commentarius-in-secundum-librum-regum.lapide-org-latin.chapter-7-verse-12",
+    "passage.cornelius-a-lapide.commentarius-in-secundum-librum-regum.lapide-org-latin.chapter-7-verse-13",
+    "passage.cornelius-a-lapide.commentarius-in-secundum-librum-regum.lapide-org-latin.chapter-7-verse-14",
+    "passage.cornelius-a-lapide.commentarius-in-secundum-librum-regum.lapide-org-latin.chapter-7-verse-15",
+    "passage.cornelius-a-lapide.commentarius-in-isaiam-prophetam.lapide-org-latin.chapter-45-verse-8",
+    "passage.cornelius-a-lapide.commentarius-in-isaiam-prophetam.lapide-org-latin.chapter-7-synopsis",
+    "passage.ambrose.apologia-david-altera.2026-sophia-scriptura-csel32-2-latin.23",
+    "passage.ambrose.apologia-david-altera.2026-sophia-scriptura-csel32-2-latin.30"
+  ],
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/source-dispositions.toml",
+  "deferred_or_rejected": [
+    "honorius-speculum-in-annuntiatione (binding 125): deferred, re-pinned; missing verified-transcription, natural-excerpt-boundary, passage-record; extent Luke 1:26-33 unchanged",
+    "alphonsus-novena-of-christmas-iii (binding 117): deferred, confirmed unchanged; missing verified-transcription, natural-excerpt-boundary, passage-record",
+    "slu-thoughts-from-the-early-church-bede-ccsl-report (binding 144): rejected as a Catena candidate; missing redistribution-rights, controlling-edition, passage-record; extent Luke 1:26-33. Bound only as an unverified bibliographic report of Bede's CCSL 122 number",
+    "usccb-readings-2026-12-10 (binding 143): not-commentary",
+    "All earlier deferred and rejected rows are retained unchanged"
+  ],
+  "disposition": "PASS",
+  "iteration": 0,
+  "notes": [
+    "Repository files created: src/sources/works/united-states-conference-of-catholic-bishops/daily-readings/editions/2026-12-10-page-for-2026-12-20/edition.toml and .../artifacts/lectionary-11-3f663810/artifact.toml; src/sources/works/saint-louis-university/thoughts-from-the-early-church-4-advent-b-2020/work.toml, .../editions/2024-08-18-wayback-capture/edition.toml and .../artifacts/wayback-html-5c67bbd9/artifact.toml. Changed: the leaf's research/source-bindings.toml (bindings 143-144 added; binding 132 context corrected), research/source-dispositions.toml (header, two new missing-criterion definitions, Honorius re-pin and reason, rows for 129-144; 150 rows over 144 bindings) and research/scope.md (section 5 rows for this revision's retrievals, section 10 Bede row, section 11 outcome). No shared record bound by another provider was edited; the USCCB state is a new edition beside the GPT-bound 2026-12-03 edition, which is untouched.",
+    "USCCB 2026-12-10: fetched again by this stage at 2026-12-10T15:12:37Z, HTTP 200, the identical 56,592 bytes (sha256 3f663810...). Read: Lectionary 11, the five citations, response (2a), no 'Or', copyright notice. Bytes deleted with scratch; not retained.",
+    "SLU page: research scratch bytes re-hashed (14,302 bytes, 5c67bbd9...) and read. The English excerpt follows the opening of Bede's Homilia I.1 (Migne order; PL 94 OCR line 548, Exordium nostre redemptionis) to Luke 1:33, under 'Homily 3 on Advent: CCL 122, 14-17', Barnecut, New City Press 1993, Journey with the Fathers Year B pp. 16-17. It is the only English of the homily met; restricted.",
+    "Bindings 129-142: all fourteen are verified passages with existing Catena edges; each binding context was checked against the passage text at the clauses it reports, and each row is admitted through its own passage. Relationships are direct-exegesis except Apologia David altera 30 (doctrinal-illumination: quotes Isaiah 7:14 against an objection without expounding it). Lapide on 2 Kings 7:13 and 7:15 rows note that the Lectionary omits those verses. Apologia rows say the attribution is the library work record's and was not examined. No new passage or Catena edge was written.",
+    "Binding 132 corrected: research's context said Cyril 4.2.19 says nothing more of Isaiah 45:8; the passage opens on the closing clause of LXX 45:8 ('I am the Lord God who created you'), so the Catena edge 45:8-10 is right. The context now says so; the study's use (read and not used) is unchanged.",
+    "Honorius (binding 125): OCR lines 71440-71510 reread (Daniel 3 furnace, Daniel 14 sealed den, then Mary of Egypt); new context holds; row re-pinned with the figures named.",
+    "2002 Missal fetched by research on 2026-12-10 re-hashed: matches the registered restricted artifact (0b458944..., 3,333,382 bytes); nothing to register. The research worker's fetch/missal copy is restricted and should be deleted with scratch.",
+    "Checks: proper-study source-dispositions --mode source: pass (exit 0). proper-study check --phase research --mode source --require-source-dispositions: pass. tools/source-library validate: pass. tools/tpt source-reader structure --strict then --check: the first check drifted only on src/sources/works/anthony-of-padua/sermons-for-sundays-and-festivals/editions/2026-12-10-basilica-latin, which the concurrent 1962 Advent IV run created during the check; regenerated and the second check reported current. make check-sources: fails at check-publication-inventories because src/sources/inventories/claude-publications-v1.toml has stale hashes for this leaf's research files, for the concurrent 1962 Advent IV leaf, and for files changed by the already-committed owner correction (chronology.toml, chronology-annotations.tex, the shared formulary verified.md). Inventory refresh is the installer's, not this stage's. The remaining check-sources targets (containment, commentator inventories, commentary corpus, Catena accounting, proper-chronology current, generated documents current) pass under make -k. source-family-migration check reports stale GPT rows in publications-v1.toml (inherited) and a stale canonical_catalog_snapshot (new records from both runs; acceptance is for the installer after review).",
+    "Fingerprints for the two new artifacts were computed with the source-library fingerprint algorithm in scratch (the CLI was too slow under host load) and confirmed by source-library validate and the dispositions check.",
+    "For the driver: no blockers, no refused commands, no shared record needing an owner. Peter of Celle still lacks an author-standing row and a work registration (unchanged from the prior run)."
+  ],
+  "registered_sources": [
+    "work.united-states-conference-of-catholic-bishops.daily-readings (existing work) / edition.united-states-conference-of-catholic-bishops.daily-readings.2026-12-10-page-for-2026-12-20 / artifact.united-states-conference-of-catholic-bishops.daily-readings.2026-12-10-page-for-2026-12-20.lectionary-11-3f663810 (restricted, 56,592 bytes; bound as binding 143, role currentness-control)",
+    "work.saint-louis-university.thoughts-from-the-early-church-4-advent-b-2020 / edition.saint-louis-university.thoughts-from-the-early-church-4-advent-b-2020.2024-08-18-wayback-capture / artifact.saint-louis-university.thoughts-from-the-early-church-4-advent-b-2020.2024-08-18-wayback-capture.wayback-html-5c67bbd9 (restricted, 14,302 bytes; bound as binding 144, role bibliographic)"
+  ],
+  "stage": "source-registration",
+  "summary": "Source registration for the PC-S04-B third revision, by a Claude Code harness subagent (claude-opus-5-5, provider claude). Registered the USCCB readings page state of 2026-12-10 (re-fetched byte for byte, 3f663810...) and the Internet Archive capture of the Saint Louis University page (5c67bbd9...) as restricted metadata and bound them (bindings 143, 144); wrote admitted disposition rows for the fourteen verified passages of bindings 129-142; re-pinned the Honorius row to binding 125's new digest after rereading the OCR; confirmed the Alphonsus row; corrected binding 132's context. The handoff check, the research-phase check, source-library validate and the strict source projection pass."
+}

@@ -9,14 +9,16 @@ results and 25 recorded interventions. The first run's account (`525a632191b82a4
 `proper-study` v20) is
 [`../claude-1962-04-production-2026-12-06/CYCLES.md`](../claude-1962-04-production-2026-12-06/CYCLES.md).
 
-This run's engine record is **not archived** in the leaf. Each intervention
-recorded the worker's whole dispatch envelope, which names the checkout and
-scratch paths on the host. `tools/proper-study-run-archive` refuses absolute
-paths and never rewrites an intervention, and host paths do not belong in
-tracked files. So the record (packets, results, interventions, state and
-replay) stays in the driver's local run directory, and this account and the
-leaf's `evaluations/blocking-findings-v1.toml` carry the run's findings. The
-first run stays archived under
+This run's engine record is archived under
+`evaluations/proper-study-results/307e03ee211a6724/`. Each intervention recorded the
+worker's whole dispatch envelope, which named the checkout and scratch paths
+on the host, so the archive refused it until 10 December 2026, when
+`tools/proper-study-run-archive` gained `--redact-interventions`. The archive
+replaces the checkout root, the two host scratch directories and home-relative
+paths with placeholders in each intervention's text and in one result's
+strings, and `redaction-receipt.json` records every change with the native and
+archived hashes; nothing else in the record changed. The
+first run is archived beside it, under
 `evaluations/proper-study-results/525a632191b82a44/`.
 
 On 9 December 2026 the maintainer asked for the major issues the Advent IV

@@ -1,0 +1,54 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/web-edition.toml",
+  "changed_files": [
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/web-edition.toml",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/production-review.md",
+    "src/sources/inventories/claude-publications-v1.toml",
+    "release/browser-products.json",
+    "release/public-alpha.json",
+    "release/rights/public-alpha-2026-07-15.md"
+  ],
+  "disposition": "PASS",
+  "iteration": 0,
+  "notes_for_driver": [
+    "Uncommitted files I did not write and left alone: the run's own blocking-findings-v1.toml and web-artifact.json changes, and untracked workflows/reviews/*/CYCLES.md for both Advent IV runs.",
+    "Standing advisories SYN-008 and WEB-007 (Exod 3:18 cited for words of Exod 8:27) remain for a later revision. Web review's observation on the reader sidebar toggle concerns src/web/browser/shared/publication-reader.css, which needs an owner outside this leaf.",
+    "The inventory binds production-review.md; any later edit to it requires another Claude inventory refresh."
+  ],
+  "other_checks": {
+    "Claude inventory check and classify": "pass",
+    "browser-products check": "ok",
+    "browser-products record": "ok: 13 products, 169386 files",
+    "corpus-index check": "FAIL: stale reader derivation (commentary, documents, history, liturgy, sources); left to the driver",
+    "make check-publication-inventories": "FAIL: Gemini inventory (inherited from origin/main, not this run's); GPT inventory separately has 4 stale src/gpt source-bindings rows (held for owner)",
+    "source-family-migration check": "FAIL: the same GPT stale rows and the stale pinned canonical_catalog_snapshot (left to the driver)",
+    "source-reader structure --strict --check": "pass",
+    "tools/tpt web-edition check --leaf (before the shared refresh)": "pass"
+  },
+  "publication_gates": {
+    "document-catalogue": "pass (document-library check and structure --check)",
+    "public-alpha": "pass: 443 publications valid; scope is the three Advent IV outputs",
+    "release-bindings (make check-release-bindings)": "pass: exact, 0 stale bindings",
+    "three-document-publication": "pass",
+    "web-editions-current": "pass: 3 reader outputs, 0 figures"
+  },
+  "release_bindings": {
+    "adopted": [],
+    "commands": [
+      "make refresh-release-bindings ONLY=\"release/browser-products.json src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/web-edition.toml\""
+    ],
+    "pending_before_refresh": [],
+    "refreshed": [
+      "release/browser-products.json",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/web-edition.toml",
+      "release/rights/public-alpha-2026-07-15.md (rights table, rewritten by the tool)",
+      "release/public-alpha.json rights_record_sha256"
+    ],
+    "stale_before_refresh": [
+      "release/browser-products.json",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/web-edition.toml"
+    ]
+  },
+  "stage": "install-publication",
+  "summary": "Installed the twice-revised Claude 1962 Fourth Sunday of Advent study, concise study and homily as source and HTML (no PDF). Packet SHA-256 verified. Every recorded result still has its recorded hash, and the five review seals (research 1,927 files, study 21, synthesis 16, homily 10, web) were recomputed with the pipeline's seal commands and equal the inputs the accepting reviews sealed. The web seal was unchanged after the inspection was recorded. A fresh conversion of the study is byte-identical to the reviewed one (b4ed071073594cc8fbf108c004de04e8c020eb1aefbd2889c33e80110ec472fb). _edition_revision.py reports uncommitted: false for all three editions: the study and concise study at 6a4af44880 (2026-12-10T19:26:50Z), the homily at d706df0597 (2026-12-09T17:47:26Z). web-edition.toml now records web review 0 of run 440bb05ac989b61b as the study reader's inspection (inspected 2026-12-10). Eligibility and reviewed are unchanged, and the companion readers remain converter-verified only. The three release records (alpha, perpetual-public-repository-2026) and catalog row 04 with its single claude: marker exist and were confirmed unchanged. research/production-review.md has the installation entry. The Claude publication inventory was refreshed with tools/tpt source-inventory refresh (audited-on 2026-12-10); only this leaf's rows changed (blocking-findings-v1.toml, production-review.md, web-edition.toml) plus the snapshot. The classification review did not change. No postconciliar or formulary-owner row moved. browser-products build refused because inputs changed (act-history, documents, propers, sources, web-editions), so I ran record: 13 products, 169,386 files, ok. browser-products check: ok. source-reader structure --strict --check: passed. release-bindings status after record: stale = release/browser-products.json and this leaf's web-edition.toml; pending/unrecorded = none. Refreshed with one scoped make refresh-release-bindings ONLY=<those two paths>, which also rewrote the rights table and rights_record_sha256 (4 changes). Nothing adopted. All five publication-gate commands pass. Report-only checks: make check-publication-inventories fails on the Gemini inventory (inherited from origin/main; the loop stops there). The GPT inventory has 4 stale source-bindings rows (held for their owner, untouched). The Claude inventory check passes. tools/tpt source-family-migration check fails on the same GPT stale rows and the stale pinned canonical_catalog_snapshot, both left to the driver. tools/tpt corpus-index check reports a stale reader derivation (commentary, documents, history, liturgy, sources); the driver refreshes it. Done by a Claude Code harness subagent, model claude-opus-5-5, provider claude."
+}

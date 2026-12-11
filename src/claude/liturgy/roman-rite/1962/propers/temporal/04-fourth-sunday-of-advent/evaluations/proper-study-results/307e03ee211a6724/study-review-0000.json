@@ -1,0 +1,442 @@
+{
+  "disposition": "PASS",
+  "findings": [],
+  "iteration": 0,
+  "observations": [
+    {
+      "location": "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/20-rain-and-earth.tex lines 27-30",
+      "note": "'The Latin Bible asks for a person, iustum' reads the adjective as masculine. research/interpretations.md records that the form can be masculine or neuter. Jerome's own 'justum sive justitiam' sets the one against justice, and the Introit and the Douay ('the just') take it in the same way, so the sentence speaks from within the tradition's reading. It is not a finding."
+    },
+    {
+      "location": "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/20-rain-and-earth.tex lines 49-50; sections/30-way-into-the-heart.tex lines 18-19",
+      "note": "Rupert is located at his comment on the Rorate 'where it is sung on the Ember Wednesday'. The 1962 Missal sings the same Introit that day, and the opening has already said (through Schuster) that the Sunday's chants are the Ember Wednesday's. Rupert is cited only for what he says of the shared chant. His own Fourth Sunday, with its other Introit and Gospel, appears only in the one clause of the scope appendix (90-apparatus.tex lines 53-55). I judged this compliant with 'Liturgical commentators' in guidance/liturgy/propers-three-documents.md."
+    },
+    {
+      "location": "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/generation-metadata.tex lines 3-5",
+      "note": "The contribution lines for author-study iterations 1-3 of run 525a632191b82a44 give the CLI version 'installed at the dispatches before and after it'. The production record says that the version was not recorded at the time. The wording states its own basis, and the neighbouring lines bear it out (2.1.337 before and after)."
+    }
+  ],
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/00-opening.tex",
+          "references": [
+            "propers/verified.md",
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "appointed-texts",
+          "kind": "appointed-text",
+          "path": "sections/05-appointed-texts.tex",
+          "references": [
+            "propers/verified.md",
+            "research/context.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "appointed-texts"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "each-element",
+          "kind": "proper-treatment",
+          "path": "sections/10-each-element.tex",
+          "references": [
+            "propers/verified.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "each-element"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "rain-and-earth",
+          "kind": "interpretive-lane",
+          "path": "sections/20-rain-and-earth.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "each-element"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "way-into-the-heart",
+          "kind": "interpretive-lane",
+          "path": "sections/30-way-into-the-heart.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "each-element"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "judge-and-sight",
+          "kind": "interpretive-lane",
+          "path": "sections/40-judge-and-sight.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "rain-and-earth",
+            "way-into-the-heart",
+            "judge-and-sight"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "comparison",
+          "kind": "front-matter",
+          "path": "sections/60-comparison.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "epistle",
+            "gradual",
+            "gospel",
+            "offertory",
+            "communion"
+          ],
+          "key": "scriptural-date-location",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex",
+            "research/chronology.toml",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "study-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/90-apparatus.tex",
+          "references": [
+            "propers/verified.md",
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Jerome",
+            "Ambrose of Milan",
+            "Bernard of Clairvaux",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Gregory the Great",
+            "Rabanus Maurus",
+            "Rupert of Deutz",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Jerome",
+            "Ambrose of Milan",
+            "Bernard of Clairvaux"
+          ],
+          "component_keys": [
+            "rain-and-earth"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "rain-and-earth",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Gregory the Great",
+            "Ambrose of Milan",
+            "Anthony of Padua",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Rupert of Deutz",
+            "Prosper Gu\u00e9ranger",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Gregory the Great",
+            "Ambrose of Milan",
+            "Anthony of Padua",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "way-into-the-heart"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "way-into-the-heart",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Gregory the Great",
+            "Anthony of Padua",
+            "Augustine of Hippo",
+            "Cyril of Alexandria",
+            "Jerome",
+            "Bernard of Clairvaux",
+            "Alfredo Ildefonso Schuster",
+            "Thomas Aquinas"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Gregory the Great",
+            "Anthony of Padua",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "judge-and-sight"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "judge-and-sight",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-date-location",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent",
+    "files": {
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/generated/scriptural-date-location.tex": "89025bf9def358efc2f65844624f2562d3a11a1f33d907b62aac417d93d0a8dd",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/main.tex": "375a864df8b622f6f084ac347f924b7fb4529e13dd39da94389f99904263aaab",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/propers/verified.md": "50c6c7389026052737fcbf03389fd656660c0fa43eea92ea49c4602819493a20",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/chronology-annotations.tex": "97b6b902d347c0fb916039914b0fc00eb2bd419bcccf98536b9437c781526c19",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/chronology-table.tex": "2e26b31216346dabd543a46c87cd5fdb7daba12a4210e6e890382ee1e5c0b39c",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/chronology.toml": "6c22b936b88cc9030d36fcd59079d5a2776880680395e611a50241888bfb4484",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/context.md": "6db97e1ce263aca4c7f276dfe362b7addd7bc2462aa2caeb3e594ccdda12f732",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/interpretations.md": "4df5d6d2f3240975a61764cbee9f0ddcc7ced13b4711568645453ed112f530ba",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/scope.md": "7a03354b2e1965d188e85b713a9ce56b58dd6b857c2be0d7ea166de4d520ef5a",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/source-bindings.toml": "41a2a1ded2c40577f293af1278035bbc3cdc9c121055143623afa219d111216b",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/00-opening.tex": "e51f314291d59795f5ec325dd804c7107f855a3fd4f70f933a58e65d70b8d3a0",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/05-appointed-texts.tex": "63640fb6a21b57630576f6c593818d977c81cf99f5b8982a2fee03b1107acfba",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/10-each-element.tex": "39014d06492e0aef3f008d53008d89c05c9b38e21cf899e09285890c5b852296",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/20-rain-and-earth.tex": "cbaf55d1aaa72c2a8e4b1a1d7d5d0a8f2777e07afdfd3d69c1c67a55b926d460",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/30-way-into-the-heart.tex": "7d460a46db64ce25e8e89fbbe16a8fbb3731fdd6ed0ac6b65899fb9ade3192b3",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/40-judge-and-sight.tex": "0d80f8290b8ba100c939ee1279603ed1f684bf5408f7888d0f322df09560c0be",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/60-comparison.tex": "f1df176643ee52015f0065fca74098f80efc39022ae8eb95d3584f50a60da948",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/90-apparatus.tex": "c350b67e8ef2097be2d4e69452733cbdc1668e07ebfb4f916d1b8dbc749d6d49",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "21",
+            "e49c29fd1786b5d6288c0497d85ac0abe0afb96d9508dca1824c68def1bd8eef",
+            "307e03ee211a6724",
+            "d631329666eda8a665bb50e7212a59ff03623c11",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "claude",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "Cold review, iteration 0 of revision run 307e03ee211a6724 (proper-study v21), by a Claude Code harness subagent (model claude-opus-5-5, provider claude), of the expansive study main.tex of the Claude 1962 Fourth Sunday of Advent (src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent). All 21 REVIEW_INPUTS hashes match the working tree. I read the whole study: the opening, Appointed Texts, settings, the three interpretations, the comparison, the scope appendix and the References. I also read proper-components.toml, generation-metadata.tex, research/interpretations.md and this revision's production record, and compared the study with the seed commit. The appointed-text mode is complete in the manifest and the research records, and nothing declares it reference-only. The ten Latin texts in the Appointed Texts match propers/verified.md word for word (the Introit together with its verse). Each repair was checked at its source. WEB-003: Anthony's 'Paratum cor meum' is Clementine Ps 56:8 in the tracked verse text, Heb. 57:8. STU-012 (1) to (3): the first point was checked in Jerome, In Is. XIII on 45:8, PL 24 passage record. In his second explanation he keeps 'justum sive justitiam', and the study now credits him with only that. The second point: the agreement of wills is credited to Bernard, Super Missus est III.4, and Mary's believing what she had read before she knew how is credited to Ambrose, Exp. Lc. II.15 and 18. The third point: the clause 'the earth does not make the rain' is cut. STU-014: Schuster p. 353, read in the 1924 machine text, is now quoted exactly, to the end of his sentence. WEB-002 and SYN-005: the announcement of reasons is now a claim. Anthony's pairing of 1 Cor 4:5 with Lk 3:6 (Dominica IV de Adventu 13-14) is exact. WEB-004: the statute is written out in full. STU-013: Thomas Aquinas is added to lane judge-and-sight under the name author-standing-v1.toml gives him. STU-015: generation-metadata.tex now records author-study iterations 1-3 of run 525a632191b82a44 and this iteration. Every other quotation was checked again at its locus, and all match: Ambrose, Exp. Lc. II.9, 15, 17, 18, 24, 67 and 73; Jerome on Isa 7:14 and 45:8; Bernard, Super Missus est II.11, III.2, III.4 and III.5; Gregory, Hom. in Ev. 20 (the registered Latin); Chrysostom, Hom. in 1 Cor. X-XI and Hom. in Matt. X.3 (NPNF); Cyril on Lk 3:6 (Payne Smith); Augustine, En. in Ps. 5.13, 18 [I].2, 144.16 and 144.18 (NPNF 8); Rabanus, In Gen. I.11 (PL 107); Rupert, De div. off. III.6 (PL 170 OCR); Schuster pp. 352-355; Gu\u00e9ranger (Duffy, 1870); and Anthony, Dominica IV de Adventu 5-14, in a fresh fetch of the Basilica's Latin web page kept in this reviewer's scratch area. The three interpretations are distinct: rain and earth; the way into the heart; judge and sight. Each covers the whole formulary in its own four senses, and each develops at least two eligible witnesses: Jerome, Ambrose and Bernard in the first; Gregory, Anthony, Augustine and Ambrose in the second; Gregory, Chrysostom, Anthony and Augustine in the third. No interpretation opens or closes with a roll-call. A register read of the editorial sections found no recurring pattern: the one remaining 'This interpretation' marker (40:98-101) is the only one in the study, and it distinguishes Gregory's answer from Chrysostom's. Anthony's and Rupert's other Masses appear only in one clause each of the scope appendix. Consequential-difficulty test, two loci. (1) Isa 45:8 justum, at Jerome, In Is. XIII (PL 24 cols. 459-460, 'ut pluant mundo justum sive justitiam'). The first interpretation now credits Jerome only with keeping both words in his second explanation, and it gives as its own statement that the Introit sings the person. The reader can follow how the Vulgate and the Septuagint differ, and the difficulty is taught correctly. (2) Lk 3:6 'all flesh shall see', at Gregory, Hom. in Ev. 20.7. The third interpretation teaches Gregory's inference: not every man saw Christ in this life, so the prophet looks to the judgment. It sets Chrysostom (Hom. in Matt. X.3) and Cyril beside it as the other answer. It is taught faithfully. Mechanical checks passed in source mode: scripts/_proper_study.py check in the content phase (research edition, with the presentation, format, authority and orientation-v4 requirements); and tools/tpt check-content-preflight for references-used, identifiers-resolve, bindings-valid, restricted-not-reproduced, house-voice, section-references, relation-coverage, unquoted-not-quoted, structural-meta-labels and provenance-matches-run. Limits: the Catena aurea was checked through its binding contexts, not reread at the locus. Rupert was read in uncorrected OCR and Schuster in machine text, as the scope appendix says. The generated Scriptural Date and Location appendix was not reviewed as prose. The concise study and the homily belong to other stages. Verdict: PASS, with no finding."
+}

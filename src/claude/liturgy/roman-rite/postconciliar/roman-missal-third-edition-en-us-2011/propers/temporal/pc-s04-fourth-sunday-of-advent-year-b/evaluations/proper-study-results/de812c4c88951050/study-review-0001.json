@@ -1,0 +1,545 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "STU-021",
+      "location": "sections/90-apparatus.tex lines 39-50 ('Relations among the texts', closing sentence 'Every other connection drawn between one text of this Mass and another is the study's own.')",
+      "problem": "Unchanged since iteration 0, and still true. The list of joins made by the authors leaves out joins that the body credits to them, so the closing sentence wrongly assigns those joins to the study. Two are confirmed at their sources. Augustine sets Psalm 88 beside the Book of Samuel: City of God XVII.9 begins 'in the 89th Psalm ... some things are there added similar to those found in the Book of Samuel'. The body reports this at 20, lines 48-56, and the paragraph credits only Athanasius with that join. Bernard, Super Missus est 2.11, joins Isaiah's prophecy of the Virgin to Gabriel's greeting in today's Gospel: 'apertissime Isaias declaravit de Virgine et Deo, Gabriel tandem exhibuit ipsam, Virginem salutando'. The body reports this at 30, lines 194-200. The paragraph exists to tell the tradition's joins from the study's own, and here it misplaces two of them. The error runs toward modesty, not overclaiming.",
+      "required_result": "The relations paragraph also names Augustine's join of Psalm 88 with Nathan's oracle (City of God XVII.9) and Bernard's join of Isaiah 7:14 to Gabriel's greeting (Super Missus est 2.11), and any other join the body credits to an author. For example: 'Augustine, like Athanasius, sets Psalm 88 beside Nathan's oracle; Bernard has Isaiah declare the Virgin and Gabriel show her by his greeting.' Alternatively, the closing sentence is narrowed so that it no longer says that every unlisted connection is the study's own.",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-022",
+      "location": "sections/30-mystery-made-known.tex lines 202-204 ('Irenaeus had said the same: the one Spirit of God who proclaimed through the prophets what the Lord's coming would be announced through the apostles that the time had come')",
+      "problem": "Unchanged since iteration 0, and still a garden path. 'what the Lord's coming would be announced through the apostles' reads at first as one clause, and the main verb 'announced' arrives with no comma and no resumed subject, so the reader has to parse the sentence twice. The report is accurate to Against Heresies III.21.4: 'the one and the same Spirit of God, who proclaimed by the prophets what and of what sort the advent of the Lord should be ... did Himself, by the apostles, announce that the fulness of the times of the adoption had arrived'. The instance is isolated.",
+      "required_result": "The two clauses are made plain, for example: 'Irenaeus had said the same: the one Spirit of God, who proclaimed through the prophets what the Lord's coming would be, announced through the apostles that the time had come (Against Heresies III.21.4).'",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-023",
+      "location": "sections/30-mystery-made-known.tex lines 200-202 ('Unus nimirum fuit spiritus prophetarum: there was one spirit of the prophets, who foresaw and foretold the same thing in different ways (2.11)')",
+      "problem": "After 'one spirit of the prophets,' the relative clause most naturally takes 'spirit' as its subject, and the next sentence's Irenaeus parallel, the one Spirit who proclaimed through the prophets, confirms that reading. The English thus makes the spirit the one who foresaw and foretold. In the bound passage (Super Missus est 2.11, PL 183) the different prophets do the foreseeing and foretelling: 'Unus nimirum fuit spiritus prophetarum, et licet diversis modis, signis et temporibus; eamdem rem diversi, non diverso spiritu et praeviderunt et praedixerunt'. Different men, by no different spirit, foresaw and foretold the same thing. The Latin quoted is rendered correctly, and no controlling claim rests on the clause. The synthesis review's advisory SYN-001 found the same rendering in the concise study and noted it here as well. The instance is isolated.",
+      "required_result": "The English makes the prophets the ones who foresaw and foretold. For example: 'Unus nimirum fuit spiritus prophetarum: there was one spirit of the prophets, and different men, in different ways, signs and times, foresaw and foretold the same thing by no different spirit (2.11).' If STU-022's sentence is rewritten in the same paragraph, the two are best repaired together.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 1,
+  "observations": [
+    {
+      "location": "sections/05-appointed-texts.tex lines 155-167 (note on the second reading)",
+      "note": "The WEB-001 repair is checked at both loci. The note now separates Chrysostom (Hom. 27: a prayer for the weak closing an exhortation, read after 14:23, after which Paul turns to the stronger) from Aquinas (Super Rom. c. 16, l. 2: 'finit epistolam cum gratiarum actione'). It agrees with the second interpretation's account of Chrysostom at 30, lines 23-35."
+    },
+    {
+      "location": "sections/30-mystery-made-known.tex lines 159-160, 177-178, 277",
+      "note": "These three in-text citations still read 'Homilies on the Gospels I.1' without the words 'in Migne's numbering' that 20, line 171, carries. The References entry gives Migne's numbering and column, so a reader can find the homily. Adding the phrase at the first citation in the second interpretation would make the form uniform, as WEB-002 has now done for Augustine."
+    },
+    {
+      "location": "sections/30-mystery-made-known.tex (whole lane); research/interpretations.md, second-lane map, solemn-blessing row",
+      "note": "The research map says the second interpretation touches the optional solemn blessing lightly, but the lane never mentions it; the first and third do. The interpretations need not use every element, so this is not a defect in the study, but the record and the study disagree."
+    },
+    {
+      "location": "sections/50-comparison.tex lines 44-46",
+      "note": "'Aquinas gives both, the virgin and Judah' is accurate: the Parma XIV OCR, line 73494, reads 'Vocabit, scilicet virgo, vel vocabis tu, Juda'. The body never presents Aquinas's reading of the verb, so a reader may not see that Judah is the one addressed as 'thou'."
+    },
+    {
+      "location": "sections/05-appointed-texts.tex lines 283-289; sections/20-house-for-ever.tex lines 256-258; sections/40-dew-and-the-opened-earth.tex lines 212-213",
+      "note": "'pledge of eternal redemption' renders the Latin three words 'pignore redemptionis aeternae' literally. The rest of each description of the Prayer after Communion is in the study's own words and follows the Latin ('quanto magis ... tanto devotius'), not the approved English sentence."
+    },
+    {
+      "location": "sections/20-house-for-ever.tex lines 205-207; sections/30-mystery-made-known.tex lines 240-244",
+      "note": "The Collect's 'brought ... to the glory of his Resurrection' renders 'ad resurrectionis gloriam perducamur'. An earlier review of this leaf checked and accepted it, as the leaf's evaluations record shows, and I did not raise it again."
+    },
+    {
+      "location": "research/web-artifact.json",
+      "note": "The record still names the web conversion reviewed before this revision (SHA-256 740f3f4b...). The study's 05, 20, 30 and 40 have changed since then, so the canonical web edition must be regenerated and reviewed again, as WEB-001's required result says. The author's web probe converted the revised text with the repaired sentences."
+    }
+  ],
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/00-opening.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/context.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "appointed-texts",
+          "kind": "appointed-text",
+          "path": "sections/05-appointed-texts.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/context.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "appointed-texts"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "each-element",
+          "kind": "proper-treatment",
+          "path": "sections/10-texts-in-setting.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/context.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "each-element"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "house-for-ever",
+          "kind": "interpretive-lane",
+          "path": "sections/20-house-for-ever.tex",
+          "references": [
+            "format.tex",
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "each-element"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "mystery-made-known",
+          "kind": "interpretive-lane",
+          "path": "sections/30-mystery-made-known.tex",
+          "references": [
+            "format.tex",
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "each-element"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "dew-and-the-opened-earth",
+          "kind": "interpretive-lane",
+          "path": "sections/40-dew-and-the-opened-earth.tex",
+          "references": [
+            "format.tex",
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "house-for-ever",
+            "mystery-made-known",
+            "dew-and-the-opened-earth"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "comparison",
+          "kind": "front-matter",
+          "path": "sections/50-comparison.tex",
+          "references": [
+            "format.tex",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "communion-antiphon"
+          ],
+          "key": "scriptural-date-location",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "format.tex",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex",
+            "research/chronology.toml",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "liturgical-resolution",
+          "kind": "terminal-apparatus",
+          "path": "sections/85-liturgical-resolution.tex",
+          "references": [
+            "format.tex",
+            "instance/manifest.md",
+            "research/context.md",
+            "propers/verified.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "study-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/90-apparatus.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b",
+      "element_keys": [
+        "entrance-antiphon",
+        "collect",
+        "first-reading",
+        "responsorial-psalm",
+        "second-reading",
+        "acclamation",
+        "gospel",
+        "prayer-over-offerings",
+        "preface",
+        "communion-antiphon",
+        "prayer-after-communion",
+        "solemn-blessing"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Athanasius of Alexandria",
+            "Bernard of Clairvaux",
+            "Bede",
+            "Irenaeus of Lyons",
+            "Robert Bellarmine",
+            "Thomas Aquinas",
+            "Jerome"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Athanasius of Alexandria",
+            "Bernard of Clairvaux",
+            "Bede",
+            "Irenaeus of Lyons"
+          ],
+          "component_keys": [
+            "house-for-ever"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "house-for-ever",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Bede",
+            "Peter Chrysologus",
+            "Bernard of Clairvaux",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Irenaeus of Lyons",
+            "Augustine of Hippo"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Bede",
+            "Peter Chrysologus",
+            "Bernard of Clairvaux",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Irenaeus of Lyons"
+          ],
+          "component_keys": [
+            "mystery-made-known"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "mystery-made-known",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Jerome",
+            "Thomas Aquinas",
+            "Irenaeus of Lyons",
+            "Bernard of Clairvaux",
+            "Augustine of Hippo",
+            "Peter Chrysologus"
+          ],
+          "carrying_authors": [
+            "Jerome",
+            "Thomas Aquinas",
+            "Irenaeus of Lyons",
+            "Bernard of Clairvaux",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "dew-and-the-opened-earth"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "dew-and-the-opened-earth",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-date-location",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b",
+    "files": {
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/format.tex": "e29ce9c10fe9dd7902ded65a8ebc4260c4578d5c00fc84bfc325debb0d301d05",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/generated/scriptural-date-location.tex": "8610013632c711470ad8616244dd66bda1710f34ead2bbf07fa08f28795c0368",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/instance/manifest.md": "82b0af97318799d25cc0e90455f13712f9c5ba7d684e60fea77e4b56e024373d",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/main.tex": "4563e952096ebccf5d2d9c971c02db486bc913da14baa93b9bd2c598ccdf7cc0",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/propers/verified.md": "c913fdd52a5e4c9d6a029cf027c4c12a17ca99677b55b762031d68dcea4f4834",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/chronology-annotations.tex": "c6543457d84119798b6413f66b6aff3207c77bf274594065dcb899da1d527551",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/chronology-table.tex": "17e207e2a8b2dcfa0628829397fe8909f2f6d7050ca8abc7a72110e54c32b04d",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/chronology.toml": "2399713709fc30221df4e6f6a4b91aa0e45e8c1da84c56973a4503760e8e8595",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/context.md": "31235d37b6241660d2e963fe29a54e69cac16402a9a54f6d687c35b5a2487abd",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/interpretations.md": "c953fc69d5f2059237792f84f4109084d793b3f01b3d2a007c77a1be10a3d1fb",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/scope.md": "86af0bed1721cfc938b254f57e75e99230dddf3f2b8620803bf1a34da478f536",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/source-bindings.toml": "e272b8680bc6633874d85fa5dd72a8fd973b92bdd16c0c870c0860fc2188f65a",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/00-opening.tex": "26df0d445c6d6e85fea06fe703d237c39d1bfe66719dea3a5bc79825d6f45514",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/05-appointed-texts.tex": "bddfb9087a8f21a6196414bf1b934f0c7e23fcb9cfb00fd4e9b68bd21f613031",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/10-texts-in-setting.tex": "d23bb789ed6c05b5665c0a88c74541508fbdc99bdebeef7377a85c491ca56f3b",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/20-house-for-ever.tex": "053eea55229ce8e71e05f33895ca1d0ad876c88dc04245358ee585a9b8fe1cf8",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/30-mystery-made-known.tex": "5230fd7f28519c466020fb2f9dfc9200ce117178d6f7921a04a45b9456216df0",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/40-dew-and-the-opened-earth.tex": "f4375f5fe28165bd1d938787c21cb267e2b9239aa9cd234939d431a3c4680168",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/50-comparison.tex": "fd4c7c2e3102bc2f4a7f59c246b8fdd0b51e71e7ab2efaf764243308779d0678",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/85-liturgical-resolution.tex": "4481ef8422c56ea3b6ad3e9dc8096b7e87bac9b02e15b1045bbc1be0aa880809",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/90-apparatus.tex": "87f8fb04fea3420114cf2788c6ef90b4b33e91cf06a57878d37cc1f1f78946b5",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "21",
+            "e49c29fd1786b5d6288c0497d85ac0abe0afb96d9508dca1824c68def1bd8eef",
+            "de812c4c88951050",
+            "d631329666eda8a665bb50e7212a59ff03623c11",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "claude",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "Artifact: the expansive study of the Claude postconciliar leaf pc-s04-fourth-sunday-of-advent-year-b (Fourth Sunday of Advent, Year B, 20 December 2026), main.tex and its components, as revised at author-study iteration 1 of this run. Reviewer: a fresh Claude Code harness subagent, model claude-opus-5-5, provider claude, with no authoring conversation. The 24 review inputs matched the seal. Following REVIEW_SCOPE, I read sections 05, 20, 30 and 40 in full, with the working-tree diff against HEAD, the new generation-metadata entry and the new production-review entry. I also read 50 and 90 for the standing study advisories, and searched every study, concise and homily section for statements about Chrysostom and the doxology. Repairs checked against the sources. WEB-001 is repaired. Section 05 now says that Chrysostom takes the doxology as Paul's own prayer for the weak, the believers still anxious about the Law, closing an exhortation before Paul turns to the strong. This matches the verified Homily 27 passage (lines 48202-48286): 'It is always a custom with Paul to conclude his exhortation with prayers and doxologies'; 'he again clings to those weak brethren ... when he is praying, it is for these'; 'releasing the weak person from fear ... lest thou depart from the Law'; 'he again goes from prayer to exhortation, directing his discourse against the stronger'. Section 05 now credits Aquinas with reading the doxology as Paul's thanksgiving at the end of the letter. I fetched Super Romanos into my own scratch; its SHA-256 matched the registered 1c3db878... artifact, and c. 16, l. 2 reads 'Et finit epistolam cum gratiarum actione'. No other surface of the study, concise study or homily credits Chrysostom with reading the doxology as the letter's close. Where the opening, the overview and the themes page say the doxology closes the letter, they speak of its place in the Latin Bible and the Lectionary in the work's own voice. WEB-002 is repaired. The first body citation (20, line 70) reads 'Enarrationes in Psalmos 88, sermon I.3'; later citations use 'Enarrationes 88' or the sermon alone, and no 'En. in Ps.' or bare 's.' remains in the study. The References entry covers every cited section. WEB-003 is repaired. 30, line 233, reads 'Obsequantur membra, inquit, mea Domino meo: loquor, sed tua loquor', as in the Migne passage record for sermo I.2. Its English 'he says' and the report 'if I do not obey ... I am a liar' ('Si non obsequor, servus non sum; si a me loquor, mendax sum') are accurate. I re-collated every Augustine quotation whose citation the repair touched against the verified passage records: sermo I.3, I.4, I.5, I.6, I.28, II.6 and II.7. None moved an attribution, quotation or qualification. Consequential-difficulty test. Locus: Romans 16:25-26 in the second interpretation (30, lines 5-64), where the mystery is 'kept silent' and yet 'made manifest by the scriptures of the prophets'. At their loci, Chrysostom says it 'had been determined long ago, but was only manifested now', and that the Law 'foretold it from of old'. Aquinas says it was silent 'quia antea non erat ita manifestum', is now 'patefactum ... per Scripturas prophetarum, qui hoc praedixerunt', and on his preferred construal is made manifest 'per operis impletionem'. The study states the apparent contradiction before resolving it, gives each author's reasoning in plain prose, and keeps the join to the Annunciation as the Lectionary's. Outcome: passes. The source-mode component check passed (scripts/_proper_study.py check --phase content --edition research with the presentation, format, authority and orientation-v4 requirements, --mode source; exit 0), and tools/tpt document-types refresh --check reported the leaf current. Limits: Aquinas on Romans was read in the restricted web transcription, retrieved for this check and not retained. The Missal's approved English, the Nova Vulgata and the Lectionary were not consulted. Unchanged prose outside the moved passages was not re-collated, as REVIEW_SCOPE directs. The concise-study and homily files in REVIEW_SCOPE are not part of this stage's sealed inputs; I read them only for WEB-001's condition that no surface credits Chrysostom with the letter's close. I did not open or judge the concurrent 1962 run's files, and none of my checks touched them. The standing study advisories STU-021 and STU-022 are still true and are filed again at the same severity. One new advisory, STU-023, is isolated. Verdict: PASS."
+}
