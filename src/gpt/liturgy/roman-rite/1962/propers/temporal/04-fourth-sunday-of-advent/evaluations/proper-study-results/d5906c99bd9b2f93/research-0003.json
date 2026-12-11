@@ -1,0 +1,15 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "WEB-001",
+      "note": "The Psalms quotation preserves both statements in source order with an explicit omission. Souvay\u2019s qualification about 701 BC and the NABRE\u2019s interval for Tiberius are quoted verbatim. The Commission\u2019s dated Latin text now appears alongside an English summary, and the research scope identifies the study\u2019s translated gloss.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 3,
+  "notes": "Files changed: src/sources/chronology/composition.yaml and events.yaml, and the target leaf\u2019s research/scope.md, chronology.toml, chronology-annotations.tex and chronology-table.tex. The registered December USCCB witnesses are explicitly cited with the earlier sources. Verified 11 source artifacts, including the 7 other dating quotations, against the regenerated Markdown at .scratch/advent4/research-3/web/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent.md (SHA-256 ebc3e2fac59e6fbbaa0fb7d027243c5c401ed220d769b19a260bdbb7f6e3e632). Source registration may reuse .scratch/advent4/research-3/receipts.json, which gives paths, edition identities, fingerprints, URLs, lengths, dates, rights and checked extents. The exact retained sources include .scratch/advent4/registration-0/psalms-reader.txt, .scratch/advent4/research-0/luke.html and aas.pdf, and the registered historical article texts. The inspected AAS image is .scratch/advent4/research-3/aas-464.png. Prior retrievals remain in research-0/receipts.json, research-1/receipts.json and research-2/receipts.json under .scratch/advent4/. The modern introduction survives as a restricted reader extract. The raw July HTML was not reverified. The shared corpus validates, the 1,921-row coverage table is current, and this leaf\u2019s record and annotations check current. All 73 consumers found with saved records are typed live-assembly leaves, and representative Claude and Gemini content-preflight checks passed without editing any other provider. Official web generation and independent review remain later stages.",
+  "stage": "research",
+  "summary": "Corrected four shared chronology labels against the identified sources and regenerated the Fourth Sunday of Advent research records. Compared every quotation in the regenerated date appendix with its witness, including the Latin of responsum VII on the printed page."
+}

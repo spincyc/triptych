@@ -1,0 +1,321 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "SYN-001",
+      "location": "sections/concise/01-inventory.tex:4, Collect row, compared with sections/concise/04-themes.tex:10",
+      "problem": "The map says the sins delay the people themselves. In the 1962 Missal, no. 89, quod is the unspecified thing that sins impede and merciful pardon hastens. The map supplies an object the prayer leaves open, contradicting the concise discussion and obscuring the difference between Gu\u00e9ranger\u2019s and Schuster\u2019s applications.",
+      "repair_target": "synthesis",
+      "required_result": "Give the Collect a short summary that preserves both actions and the open object, for example \u2018The people ask the Son to come to their aid and by his mercy hasten what their sins have hindered.\u2019",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-002",
+      "location": "sections/concise/10-commentary.tex:60, last sentence of the paragraph on Isaiah 7:14",
+      "problem": "The paragraph attributes to Gabriel words about the Holy Spirit overshadowing Mary. Both Luke 1:35 in the cited Challoner version and Jerome, Commentary on Isaiah III on 7:14, distinguish the Holy Spirit coming upon Mary from the power of the Most High overshadowing her. The expansive study refers accurately to Gabriel\u2019s answer about the Holy Spirit. Compression has fused the two clauses.",
+      "repair_target": "synthesis",
+      "required_result": "Restore the agents and verbs of Luke 1:35 in recounting the answer Jerome cites, or state Jerome\u2019s argument about the extraordinary conception without paraphrasing the verbs.",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-003",
+      "location": "sections/concise/04-themes.tex:16, 23, with the same questioning device in sections/concise/10-commentary.tex:44",
+      "problem": "The narrator repeatedly gives a Father an illustration or question more specific than his text. Augustine\u2019s man says that God restored his health (Ps 144 \u00a716). The concise study has him asking for his health beforehand. Gregory XX.7 argues that every person could not have seen Christ in this life. It is the concise writer who imagines an individual who lived and died before Christ. Gregory XX.6 directly likens an angry person\u2019s refusal of correction to rough ground that stops a traveller. The question about why a rough road is hard to travel is the narrator\u2019s.",
+      "repair_target": "synthesis",
+      "required_result": "Give the Fathers their own examples and let the narrator introduce any additional illustration. For instance, \u2018Augustine imagines asking a man why he loves God. The man answers that God restored his health.\u2019 For Gregory, \u2018Consider someone who died before Christ was born. Gregory asks when every human being could see Christ, since so many never saw him in this life.\u2019 At the rough road, let Gregory make his comparison directly.",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-004",
+      "location": "sections/concise/10-commentary.tex:12 and sections/concise/90-apparatus.tex:7, the two accounts of Gregory\u2019s Ember Saturday lesson",
+      "problem": "Both passages take the concise reader to another Mass and describe its lesson. The three-document profile reserves that liturgical comparison for the research record and at most a clause in the expansive scope appendix. The necessary qualification is scriptural and belongs alongside Gregory\u2019s argument. John\u2019s warning in Luke 3:7 supplies Gregory with evidence, while this Sunday\u2019s reading stops at verse 6.",
+      "repair_target": "synthesis",
+      "required_result": "Keep the boundary and Gregory\u2019s appeal to the next verse at the point of interpretation, and leave the other Mass\u2019s name and appointment out of the concise study. For example, \u2018This Sunday\u2019s Gospel ends with the promise. Gregory also reads John\u2019s next question in Luke 3:7, where he warns the crowds of the wrath to come.\u2019 The duplicate in the scope appendix can then be cut.",
+      "severity": "blocking"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-inventory",
+          "kind": "front-matter",
+          "path": "sections/concise/01-inventory.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-overview",
+          "kind": "front-matter",
+          "path": "sections/concise/02-overview.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-chronology",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/chronology.toml",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-themes",
+          "kind": "front-matter",
+          "path": "sections/concise/04-themes.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-commentary",
+          "kind": "integrated-commentary",
+          "path": "sections/concise/10-commentary.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "concise-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/concise/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Cyril of Alexandria",
+            "Ambrose of Milan",
+            "Jerome",
+            "Thomas Aquinas",
+            "John Chrysostom",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "Cyril of Alexandria",
+            "Ambrose of Milan"
+          ],
+          "component_keys": [
+            "nations"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "nations",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "Gregory the Great",
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Thomas Aquinas",
+            "Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Gregory the Great",
+            "John Chrysostom"
+          ],
+          "component_keys": [
+            "judgment"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "judgment",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/generated/scriptural-date-location-page.tex": "5ac0d713ee71b77ef1249b27a18085f28bf1745d169e3d59d1d0df350fdda9f7",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/chronology-annotations.tex": "39f8e77f82500c41fa271248733043f0c5e7e725fd75512c1e281345917f59bc",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/chronology-table.tex": "c33280a2137bcdc14542c80ffd4a0f8ec917c9c9cd8100fe64fb5d69a20ff92b",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/chronology.toml": "6c22b936b88cc9030d36fcd59079d5a2776880680395e611a50241888bfb4484",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/interpretations.md": "6893dcbc3d37a70d9bd73430f01059502e10831e0464ba793ee036cb9b2fe037",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/scope.md": "5b00b1f3ad150076b6dd46950e30e6922adf5b3aa9d1687b0c3669f24fe1c06f",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/source-bindings.toml": "835f749744ed9e75c1fba7826b716cc5b0fde56d3a008ba04694121f18e903dd",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/concise/01-inventory.tex": "8b2508d6a7faa0548b0f71278aa0411fa788a0ac5407a239eb2aedd1a09879b6",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/concise/02-overview.tex": "1a6faf8a405cef11d59d0da2bf39f8bcdca22368b7b87f1617b670a209c5de06",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/concise/04-themes.tex": "658fc2fed81983b66304ebaf5e5bc4957498f4742fc063d1e0fcdaa41e27bd34",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/concise/10-commentary.tex": "26761bd3661e4d9381e82909dd85144729421a338c2e6386d9fb09e69f379627",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/concise/90-apparatus.tex": "ac1b5d83b8ecc60df61dc4a021c5184f7906b3146e13f9779ee50326da248d80",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/synthesis.tex": "e29b59192476622fd7c025cf568d7d2a32f3bf51b1dd5ffef30d9a4c80f21e14"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "21",
+            "e49c29fd1786b5d6288c0497d85ac0abe0afb96d9508dca1824c68def1bd8eef",
+            "d5906c99bd9b2f93",
+            "e5f1d193abd0aa7a14dd2475415a265a1a0e940b",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "Read the concise study independently. At Luke 3:6, Cyril takes the worship of Gentiles with Israel as fulfilment already visible, while Gregory asks when every individual, including those who refuse Christ, will see him. Compared both answers with the expansive study, Cyril\u2019s extract, Gregory XX.2\u20137 and 15, Ambrose II.17 and 24, Chrysostom XI.1\u20134 and the other loci cited in the findings. The eleven appointments, four senses and thematic opening are present, and the developed comparison explains why Paul can require a steward\u2019s fidelity while reserving judgment of his motives to Christ. In the converted reader\u2019s chronology table, Luke 1:28 gives Gabriel\u2019s visit to Mary at Nazareth in Elizabeth\u2019s sixth month, distinct from Luke\u2019s disputed composition date on the following row. Source and reader-text review only. The concise prose requires the corrections below."
+}

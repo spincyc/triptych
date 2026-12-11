@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v21
+WORKFLOW_DIGEST: e49c29fd1786b5d6288c0497d85ac0abe0afb96d9508dca1824c68def1bd8eef
+RUN_ID: d5906c99bd9b2f93
+COMMIT: e5f1d193abd0aa7a14dd2475415a265a1a0e940b
+STAGE: research-preflight
+ITERATION: 2
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-20","proper":"liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-VIOLET-RUBRIC","location":"research/context.md line 32; research/source-bindings.toml, Vatican facsimile loci","problem":"The wording \u2018violet-vestment rule at RGMR 431\u2013432b\u2019 can suggest that these paragraphs assign violet to Advent. PDF 29 establishes which Masses omit the Gloria when violet is used. The assignment of violet from Advent I through the Christmas Vigil is General Rubric 128a, p. XX, PDF 18.","required_result":"Cite RG 128a for this Sunday's color and RGMR 432b for the consequent omission of the Gloria. Add the additional primary locus to the appropriate collation record after inspecting it.","severity":"advisory"},{"id":"RES-ORDO-SNAPSHOT","location":"research/context.md line 11","problem":"The passage IDs immediately following the account of the 11 December inspection point to the 6 December snapshots. Both dated pairs exist, and both ordos agree about the celebration. The source bindings distinguish the earlier comparison from the later acquisition.","required_result":"Point the 11 December inspection to the two 2026-12-11-web passage IDs. Identify the 6 December records as the earlier comparison if they are also cited there.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

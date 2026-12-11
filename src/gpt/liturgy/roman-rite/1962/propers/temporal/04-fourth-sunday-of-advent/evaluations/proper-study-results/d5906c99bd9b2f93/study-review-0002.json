@@ -1,0 +1,369 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "STU-AUGUSTINE-EVANGELISTS",
+      "location": "sections/20-commentary.tex:9, Augustine on Psalm 18",
+      "problem": "\u201cThe righteous people in whom God dwells, above all the evangelists\u201d gives Augustine's identification a wider scope than the cited exposition. At \u00a72 he identifies the heavens with the righteous evangelists themselves.",
+      "required_result": "Give his identification directly, for example, \u201cAugustine hears the evangelists telling of Christ's glory. God dwells in them as in the heavens.\u201d",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-THOMAS-PSALM-QUESTION",
+      "location": "sections/40-judgment.tex:17, Thomas on 1 Corinthians 4:4",
+      "problem": "Thomas quotes the question from Psalm 18:13 about who understands his sins and then cites Job 9:21. The petition for cleansing is the continuation of the psalm itself. Saying Thomas brings in both clauses obscures where the study resumes its own reading of the psalm.",
+      "required_result": "Distinguish the two steps, for example, \u201cThomas quotes the psalmist's question about who can understand his faults. The psalmist goes on to ask God to cleanse him of hidden sins.\u201d",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-ALLELUIA-GOSPEL-ORDER",
+      "location": "sections/20-commentary.tex:31, final sentence",
+      "problem": "Calling Alleluia the last sound before Luke names the emperor overlooks the Gospel introduction printed in the study at sections/10-appointed-text.tex:70 and 74.",
+      "required_result": "Describe the ending of the chant precisely, for example, \u201cOn Sunday the choir repeats Alleluia after the petition for Israel.\u201d",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-GREGORY-OCCASION",
+      "location": "sections/40-judgment.tex:5, opening sentences",
+      "problem": "The interpretation opens by naming Ember Saturday and describing the Gospel at that Mass. The source note and scope appendix already identify the occasion. What bears on Gregory's argument here is the extra verse about wrath.",
+      "required_result": "Leave the historical occasion in the scope appendix and reference. Introduce Gregory's argument through the promise itself and retain the explanation at line 7 that he reads Luke 3:6 with the following verse.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 2,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/00-opening.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "appointed-text",
+          "kind": "appointed-text",
+          "path": "sections/10-appointed-text.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "propers/verified.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "commentary",
+          "kind": "proper-treatment",
+          "path": "sections/20-commentary.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "nations",
+          "kind": "interpretive-lane",
+          "path": "sections/30-nations.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "judgment",
+          "kind": "interpretive-lane",
+          "path": "sections/40-judgment.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "comparison",
+          "kind": "front-matter",
+          "path": "sections/50-comparison.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "historical-appendix",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/chronology.toml",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "study-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Cyril of Alexandria",
+            "Ambrose of Milan",
+            "Jerome",
+            "Thomas Aquinas",
+            "John Chrysostom",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "Cyril of Alexandria",
+            "Ambrose of Milan"
+          ],
+          "component_keys": [
+            "nations"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "nations",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "Gregory the Great",
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Thomas Aquinas",
+            "Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Gregory the Great",
+            "John Chrysostom"
+          ],
+          "component_keys": [
+            "judgment"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "judgment",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/generated/scriptural-date-location.tex": "b0847d11ba2d75a6a03255e55056a82e7f2084c0aa88864569b69f0706fade41",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/main.tex": "55ffab191b3714b44c8723ba5adb37aa8777987566d38cb4420c740c47dde01e",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/propers/verified.md": "70e8811e9db43770dc59a2de97001550439914f034f0fe866e879e133644b0b1",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/chronology-annotations.tex": "29597504d44aeea881b3509b21dca38245b3af2b311d5e99ec4cf193b749b2fa",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/chronology-table.tex": "3fb9bb28ae6d2f69cf72fd1282d89b7149762ba66981ef7d6307f2e286e947ac",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/chronology.toml": "7f007445e9096a8909b061732121c2dcadb7e2546c88d11a772e431b92942af0",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/interpretations.md": "6893dcbc3d37a70d9bd73430f01059502e10831e0464ba793ee036cb9b2fe037",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/scope.md": "efb7de83afd15a8fe8ea1f11b480efbf1daee1f6e269f0154af85bf26f0dc191",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/source-bindings.toml": "c704d2fd47c973faa5cda774ff2449daa289a62f1369c7ce3ca8cc701e04b27a",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/00-opening.tex": "c754968cb84061f0753ace16b2fb114b5d1d9e65a405e710a748bb7492e78742",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/10-appointed-text.tex": "d0b285340f8f26d308dc1389a278e53f26865619894a0390a5e88dc82c044041",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/20-commentary.tex": "890a0e6138eb7040f00e50132185c4df1b1b6f65e7acfe8a6b4d26b31c14795f",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/30-nations.tex": "86403bd790786f1f540678caef1caadf1fc55276f28bfb8ee663b8b9bc73c1bb",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/40-judgment.tex": "c0b37458b61b1fbfbcfa9f581f78bdf55e01b5911cac42106a20a1b415d4f1c6",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/50-comparison.tex": "290fd20d6f00edaa577238019661ca83dd827bb9e58960dfed8eef08b6efaf75",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/90-apparatus.tex": "8678e8b384dc12be2aea399149c75662ad5abe007881644eeafac94817919b9a"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "21",
+            "e49c29fd1786b5d6288c0497d85ac0abe0afb96d9508dca1824c68def1bd8eef",
+            "d5906c99bd9b2f93",
+            "e5f1d193abd0aa7a14dd2475415a265a1a0e940b",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "The complete-text expansive study for the 1962 Fourth Sunday of Advent passes source review. I checked the eleven appointments against the Missal and source record, Ambrose II.8\u20139, 17 and 24, Chrysostom X.5 and XI.1\u20133, and the decisive difference at Luke 3:6: Cyril's Sermon VI and Zacynthius 105-3 gather the nations with Israel's remnant, while Gregory XX.7 uses the next verse about wrath to explain how the elect and wicked both see Christ; the revised dating evidence introduces no conflict in the authored chapters, and this review covers source rather than print layout."
+}
