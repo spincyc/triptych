@@ -182,7 +182,7 @@ Every previously recorded evidence path is present. Eight corpus, rubric or
 registry inputs and one generated annotation changed. The source bindings,
 dispositions and sixteen cited chronology sources retained their identities.
 
-Independent regeneration at `6227e4bdd5` matched all five chronology files.
+Independent regeneration at `4156e49d9d` matched all five chronology files.
 The eighteen underlying rows remained identical. In the full and concise
 readers the Gradual now gives the shared Psalm numbering once. The full
 reader also corrects the opening quotation mark in two references to
