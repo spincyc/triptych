@@ -312,7 +312,7 @@ def report(root: Path = _catena.ROOT) -> dict[str, Any]:
         for lead in entry.get("works") or []:
             lead_counts[scope.lead_decision(lead)["status"]] += 1
     totals["chapter_leads_by_scope"] = dict(sorted(lead_counts.items()))
-    inputs = [_catena.EDGES_RELATIVE, _catena.ALIASES_RELATIVE, _catena.INDEX_RELATIVE,
+    inputs = [*_catena.edges_paths(root), _catena.ALIASES_RELATIVE, _catena.INDEX_RELATIVE,
               _catena.ABSENCES_RELATIVE, REVIEW_PATH, _septuagint.NATIVE_FRAGMENTS,
               *(Path(path) for path in _catena_scope.INPUTS)]
     return {

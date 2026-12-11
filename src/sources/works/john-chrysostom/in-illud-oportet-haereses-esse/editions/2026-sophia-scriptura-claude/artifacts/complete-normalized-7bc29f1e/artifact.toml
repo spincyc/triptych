@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.john-chrysostom.in-illud-oportet-haereses-esse.2026-sophia-scriptura-claude.complete-normalized-7bc29f1e"
+edition_id = "edition.john-chrysostom.in-illud-oportet-haereses-esse.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "English translation by Claude (Anthropic) published by Sophia Scriptura, which dedicates all its translations and digital editions to the public domain under CC0 1.0 (https://sophiascriptura.com/about/). https://sophiascriptura.com/fathers/chrysostom-oportet-haereses/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/data/idx/text/chrysostom-oportet-haereses.json"
+provenance = "Complete 4-section English reading text of John Chrysostom's In illud: Oportet haereses esse (Migne PG 51, cols. 251–260), extracted verbatim in exact natural reading order (16 UTF-8 LF-terminated paragraph lines across 4 cohesive passages)."
+retrieved = "2026-12-10"
+sha256 = "7bc29f1e1401f955373886207bdf70551242c4f30c36a1bd01f1cd2722c63250"
+byte_size = 23995
+path = "src/sources/works/john-chrysostom/in-illud-oportet-haereses-esse/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-7bc29f1e/source.txt"
+derived_from = "artifact.john-chrysostom.in-illud-oportet-haereses-esse.2026-sophia-scriptura-claude.complete-english-json-d0ba36bd"
+transformation = "Extract the English 't' field across all 4 sections in exact natural reading order from the tracked raw JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated physical line per paragraph without altering words."
+encoding = "utf-8"
+indexable = true

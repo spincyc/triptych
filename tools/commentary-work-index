@@ -1777,14 +1777,12 @@ class HeldFragments:
         if scope.errors:
             raise ValueError("; ".join(scope.errors))
         path = holdings.root / _catena.EDGES_RELATIVE
-        data = _calendars.read_yaml(path) if path.is_file() else {}
+        try:
+            data = _catena.load_edges(holdings.root) if path.is_file() else {}
+        except _catena.CatenaError as error:
+            raise ValueError(str(error)) from error
         if not isinstance(data, dict):
             data = {}
-        if data and data.get("schema") != _catena.SCHEMA:
-            raise ValueError(
-                f"{_catena.EDGES_RELATIVE.as_posix()} declares schema "
-                f"{data.get('schema')!r}, expected {_catena.SCHEMA!r}"
-            )
         self.numbering = _coerce_str(data.get("numbering"))
         names = {book["token"]: name for name, book in self.books.books.items()}
         self.rows: list[tuple[list[_containment.Span], dict[str, Any]]] = []

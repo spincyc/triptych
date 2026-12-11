@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.hippolytus-of-rome.fragmenta-et-homiliae-in-vetus-testamentum.2026-sophia-scriptura-claude.complete-normalized-9cdd442a"
+edition_id = "edition.hippolytus-of-rome.fragmenta-et-homiliae-in-vetus-testamentum.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "English translation by Claude (Anthropic) published by Sophia Scriptura, which dedicates all its translations and digital editions to the public domain under CC0 1.0 (https://sophiascriptura.com/about/). https://sophiascriptura.com/fathers/hippolytus-fragmenta-2/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/data/idx/text/hippolytus-fragmenta-2.json"
+provenance = "Complete 76-section English reading text of Hippolytus of Rome's Fragmenta et homiliae in Vetus Testamentum (Achelis, GCS 1 (1897), pp. 123–267), extracted verbatim in exact natural reading order (76 UTF-8 LF-terminated paragraph lines across 74 cohesive passages)."
+retrieved = "2026-12-10"
+sha256 = "9cdd442abef6fef9d890d0140b3702dbec9d1bd9a156efadf147be9beba9e86f"
+byte_size = 54969
+path = "src/sources/works/hippolytus-of-rome/fragmenta-et-homiliae-in-vetus-testamentum/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-9cdd442a/source.txt"
+derived_from = "artifact.hippolytus-of-rome.fragmenta-et-homiliae-in-vetus-testamentum.2026-sophia-scriptura-claude.complete-english-json-51af6229"
+transformation = "Extract the English 't' field across all 76 sections in exact natural reading order from the tracked raw JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated physical line per paragraph without altering words."
+encoding = "utf-8"
+indexable = true

@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.ambrosiaster.commentarius-in-epistolam-ad-romanos.2026-sophia-scriptura-claude.complete-normalized-0d243451"
+edition_id = "edition.ambrosiaster.commentarius-in-epistolam-ad-romanos.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "English translation by Claude (Anthropic) published by Sophia Scriptura, which dedicates all its translations and digital editions to the public domain under CC0 1.0 (https://sophiascriptura.com/about/). https://sophiascriptura.com/fathers/ambrosiaster-romanos/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/data/idx/text/ambrosiaster-romanos.json"
+provenance = "Complete 322-section English reading text of Ambrosiaster's Commentary on Romans (PL 17:45–184), extracted verbatim in exact natural reading order (322 UTF-8 LF-terminated paragraph lines across 321 cohesive passages)."
+retrieved = "2026-12-10"
+sha256 = "0d243451953e95d3580e01c5b21964db13ec67ee9d56441f3c79ef3c0aac2a02"
+byte_size = 389031
+path = "src/sources/works/ambrosiaster/commentarius-in-epistolam-ad-romanos/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-0d243451/source.txt"
+derived_from = "artifact.ambrosiaster.commentarius-in-epistolam-ad-romanos.2026-sophia-scriptura-claude.complete-english-json-82af8598"
+transformation = "Extract the English 't' field across all 322 sections in exact natural reading order from the tracked raw JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated physical line per paragraph without altering words."
+encoding = "utf-8"
+indexable = true

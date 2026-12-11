@@ -1054,7 +1054,50 @@ def load_sources(root: Path = ROOT) -> Sources:
 # ---------------------------------------------------------------------------
 
 
+def _resolve_shard_path(root: Path, shard: Any) -> Path:
+    if not isinstance(shard, str) or not shard.strip():
+        raise CatenaError(f"{EDGES_RELATIVE}: shard path must be a non-empty relative string, got {shard!r}")
+    rel = Path(shard)
+    if rel.is_absolute() or ".." in rel.parts or not rel.parts:
+        raise CatenaError(
+            f"{EDGES_RELATIVE}: shard path must stay beneath {EDGES_RELATIVE.parent.as_posix()}: {shard!r}"
+        )
+    base = (root / EDGES_RELATIVE).parent.resolve()
+    full = (base / rel).resolve()
+    try:
+        full.relative_to(base)
+    except ValueError as error:
+        raise CatenaError(f"{EDGES_RELATIVE}: shard path escapes commentary directory: {shard!r}") from error
+    return EDGES_RELATIVE.parent / rel
+
+
+def edges_paths(root: Path = ROOT) -> list[Path]:
+    """Return EDGES_RELATIVE followed by any declared shard files (repo-relative)."""
+    root = Path(root)
+    register = root / EDGES_RELATIVE
+    if not register.is_file():
+        return [EDGES_RELATIVE]
+    data = _load_yaml(register)
+    if not isinstance(data, dict):
+        return [EDGES_RELATIVE]
+    shards = data.get("shards")
+    if not shards:
+        return [EDGES_RELATIVE]
+    if not isinstance(shards, list):
+        raise CatenaError(f"{EDGES_RELATIVE}: shards must be a list")
+    paths = [EDGES_RELATIVE]
+    seen: set[Path] = set()
+    for shard in shards:
+        rel = _resolve_shard_path(root, shard)
+        if rel in seen:
+            raise CatenaError(f"{EDGES_RELATIVE}: duplicate shard path {shard!r}")
+        seen.add(rel)
+        paths.append(rel)
+    return paths
+
+
 def load_edges(root: Path = ROOT) -> dict[str, Any]:
+    root = Path(root)
     data = _load_yaml(root / EDGES_RELATIVE)
     if not isinstance(data, dict):
         raise CatenaError(f"{EDGES_RELATIVE}: not a mapping")
@@ -1062,7 +1105,33 @@ def load_edges(root: Path = ROOT) -> dict[str, Any]:
         raise CatenaError(
             f"{EDGES_RELATIVE}: declares schema {data.get('schema')!r}, expected {SCHEMA!r}"
         )
-    return data
+    shards = data.get("shards")
+    if shards is None:
+        return data
+    if not isinstance(shards, list):
+        raise CatenaError(f"{EDGES_RELATIVE}: shards must be a list")
+    root_fragments = data.get("fragments")
+    if root_fragments is not None and not isinstance(root_fragments, list):
+        raise CatenaError(f"{EDGES_RELATIVE}: fragments must be a list")
+    merged_fragments = list(root_fragments or [])
+    seen: set[Path] = set()
+    for shard in shards:
+        rel = _resolve_shard_path(root, shard)
+        if rel in seen:
+            raise CatenaError(f"{EDGES_RELATIVE}: duplicate shard path {shard!r}")
+        seen.add(rel)
+        shard_data = _load_yaml(root / rel)
+        if not isinstance(shard_data, dict):
+            raise CatenaError(f"{rel.as_posix()}: not a mapping")
+        if shard_data.get("schema") != SCHEMA:
+            raise CatenaError(
+                f"{rel.as_posix()}: declares schema {shard_data.get('schema')!r}, expected {SCHEMA!r}"
+            )
+        shard_frags = shard_data.get("fragments")
+        if not isinstance(shard_frags, list):
+            raise CatenaError(f"{rel.as_posix()}: fragments must be a list")
+        merged_fragments.extend(shard_frags)
+    return {**data, "fragments": merged_fragments}
 
 
 def load_absences(root: Path = ROOT) -> dict[str, Any]:

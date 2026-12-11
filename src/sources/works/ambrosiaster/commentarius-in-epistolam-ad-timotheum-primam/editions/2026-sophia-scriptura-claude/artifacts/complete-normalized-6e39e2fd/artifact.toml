@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.ambrosiaster.commentarius-in-epistolam-ad-timotheum-primam.2026-sophia-scriptura-claude.complete-normalized-6e39e2fd"
+edition_id = "edition.ambrosiaster.commentarius-in-epistolam-ad-timotheum-primam.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "English translation by Claude (Anthropic) published by Sophia Scriptura, which dedicates all its translations and digital editions to the public domain under CC0 1.0 (https://sophiascriptura.com/about/). https://sophiascriptura.com/fathers/ambrosiaster-1-timotheum/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/data/idx/text/ambrosiaster-1-timotheum.json"
+provenance = "Complete 59-section English reading text of Ambrosiaster's Commentarius in Epistolam ad Timotheum Primam (PL 17:371–508), extracted verbatim in exact natural reading order (59 UTF-8 LF-terminated paragraph lines across 59 cohesive passages)."
+retrieved = "2026-12-10"
+sha256 = "6e39e2fd778f22f57566fecb3f6fba2815c18260cb6f78f2cc5de728bf8324ec"
+byte_size = 72350
+path = "src/sources/works/ambrosiaster/commentarius-in-epistolam-ad-timotheum-primam/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-6e39e2fd/source.txt"
+derived_from = "artifact.ambrosiaster.commentarius-in-epistolam-ad-timotheum-primam.2026-sophia-scriptura-claude.complete-english-json-de92a2fd"
+transformation = "Extract the English 't' field across all 59 sections in exact natural reading order from the tracked raw JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated physical line per paragraph without altering words."
+encoding = "utf-8"
+indexable = true

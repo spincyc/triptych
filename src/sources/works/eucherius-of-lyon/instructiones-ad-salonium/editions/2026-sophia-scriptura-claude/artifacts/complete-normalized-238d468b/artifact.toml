@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.eucherius-of-lyon.instructiones-ad-salonium.2026-sophia-scriptura-claude.complete-normalized-238d468b"
+edition_id = "edition.eucherius-of-lyon.instructiones-ad-salonium.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "English translation by Claude (Anthropic) published by Sophia Scriptura, which dedicates all its translations and digital editions to the public domain under CC0 1.0 (https://sophiascriptura.com/about/). https://sophiascriptura.com/fathers/eucherius-instructiones/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/data/idx/text/eucherius-instructiones.json"
+provenance = "Complete 82-section English reading text of Eucherius of Lyon's Instructiones ad Salonium (CSEL 31 (Wotke)), extracted verbatim in exact natural reading order (82 UTF-8 LF-terminated paragraph lines across 82 cohesive passages)."
+retrieved = "2026-12-10"
+sha256 = "238d468b044c06315c283e50febc76526fee297eea5efc79c3549c32f0fda6cb"
+byte_size = 60665
+path = "src/sources/works/eucherius-of-lyon/instructiones-ad-salonium/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-238d468b/source.txt"
+derived_from = "artifact.eucherius-of-lyon.instructiones-ad-salonium.2026-sophia-scriptura-claude.complete-english-json-e3fae040"
+transformation = "Extract the English 't' field across all 82 sections in exact natural reading order from the tracked raw JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated physical line per paragraph without altering words."
+encoding = "utf-8"
+indexable = true

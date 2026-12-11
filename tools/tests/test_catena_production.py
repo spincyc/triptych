@@ -498,7 +498,20 @@ GEN42_TOTAL = len(GEN42_SPINE["fragments"])
 VOICE_EMPTY_PATH = "structure/catena/02-ex/039.json"
 VOICE_EMPTY_LABEL = "Exodus 39"
 VOICE_EMPTY_HASH = "#book=Ex&chapter=39&bible=douay-rheims&voice=translation:en"
-VOICE_EMPTY_SPINE = _catena_spine(VOICE_EMPTY_PATH)
+# EXPLICITLY SYNTHETIC voice-empty edge case. Wave 10 Lapide Exodus added
+# English commentary to Exodus 39 (the last live Latin-only chapter); retain
+# the real Exodus 39 original-language fragments with translations filtered
+# out so selected-empty-voice rendering stays tested.
+_VOICE_EMPTY_LIVE = _catena_spine(VOICE_EMPTY_PATH)
+VOICE_EMPTY_FIXTURE = dict(
+    _VOICE_EMPTY_LIVE,
+    _fixture="Synthetic voice-empty chapter; not corpus evidence",
+    fragments=[
+        f for f in _VOICE_EMPTY_LIVE["fragments"]
+        if _VOICE_EMPTY_LIVE["sources"][f["source"]].get("voice") != "translation"
+    ],
+)
+VOICE_EMPTY_SPINE = VOICE_EMPTY_FIXTURE
 VOICE_EMPTY_TOTAL = len(VOICE_EMPTY_SPINE["fragments"])
 VOICE_EMPTY_LEADS = len(VOICE_EMPTY_SPINE["leads"])
 VOICE_EMPTY_LEADS_TALLY = (
@@ -518,6 +531,28 @@ VOICE_EMPTY_HERE = (
     if VOICE_EMPTY_TOTAL == 1 else f"{VOICE_EMPTY_TOTAL} fragments are held here"
 )
 VOICE_EMPTY_PRONOUN = "it" if VOICE_EMPTY_TOTAL == 1 else "them"
+
+# EXPLICITLY SYNTHETIC nothing-held edge case. Wave 10 Lapide Exodus covered
+# Exodus 37, reaching 1,334 / 1,334 canonical chapters; retain the real index
+# with Exodus 37 removed from `present` so plain-absence rendering stays tested.
+_LIVE_INDEX = _catena_spine("structure/catena/index.json")
+NOTHING_HELD_INDEX = dict(
+    _LIVE_INDEX,
+    held=[
+        (
+            dict(
+                book,
+                present=[ch for ch in book["present"] if ch != 37],
+                commentary_chapters=[
+                    c for c in book.get("commentary_chapters", [])
+                    if c.get("chapter") != 37
+                ],
+            )
+            if book.get("token") == "Ex" else book
+        )
+        for book in _LIVE_INDEX["held"]
+    ],
+)
 
 ACQUISITION_ONLY_PATH = "structure/catena/51-acts/005.json"
 ACQUISITION_ONLY_HASH = "#book=Acts&chapter=5&bible=douay-rheims"
@@ -1662,14 +1697,17 @@ SCENARIOS = [
                 "label": "unsupported"},
                {"do": "hash", "value": GEN1 + "&voice=translation:en",
                 "label": "supported-again"}]},
-    # Exodus 39 holds original-Latin commentary only, with no English
-    # translation: the selected-empty-voice chapter finding 8 demands be told truthfully.
-    {"name": "voice-empty-chapter", "hash": VOICE_EMPTY_HASH},
+    # Synthetic voice-empty chapter: real Exodus 39 original-Latin fragments
+    # only, with no English translation, so finding 8 stays tested after Wave 10.
+    {"name": "voice-empty-chapter", "hash": VOICE_EMPTY_HASH,
+     "files": {VOICE_EMPTY_PATH: VOICE_EMPTY_FIXTURE}},
     {"name": "numbering-refusal", "hash": "#book=Ps&chapter=13&bible=king-james-version"},
     {"name": "acquisition-only", "hash": ACQUISITION_ONLY_HASH,
      "files": {ACQUISITION_ONLY_PATH: ACQUISITION_ONLY_FIXTURE}},
-    # Exodus 37 is absent from the index's `present` list: no spine is asked for.
-    {"name": "nothing-held", "hash": "#book=Ex&chapter=37&bible=douay-rheims"},
+    # Synthetic nothing-held chapter: Exodus 37 removed from `present` so
+    # plain-absence rendering stays tested after 1,334/1,334 coverage.
+    {"name": "nothing-held", "hash": "#book=Ex&chapter=37&bible=douay-rheims",
+     "files": {"structure/catena/index.json": NOTHING_HELD_INDEX}},
     {"name": "narrow", "hash": GEN1, "narrow": True},
     {"name": "one-commentator", "hash": GEN42},
     {"name": "sole-author-fixture", "hash": GEN42,
@@ -1920,8 +1958,7 @@ SCENARIOS = [
     # R2-F2 variant (b): renderable fragments in ANOTHER voice beside a
     # blocked row. The absence claim may cover the renderable rows only.
     {"name": "blocked-beside-unshown-voice", "hash": VOICE_EMPTY_HASH,
-     "patch": {VOICE_EMPTY_PATH:
-               {"blocked": BLOCKED_FIXTURE["blocked"]}}},
+     "files": {VOICE_EMPTY_PATH: dict(VOICE_EMPTY_FIXTURE, blocked=BLOCKED_FIXTURE["blocked"])}},
     # R2-F3/F4/F5: malformed payload body, lead rows and blocked rows, each
     # beside a sound row of the same kind.
     {"name": "malformed-record", "hash": GEN1,

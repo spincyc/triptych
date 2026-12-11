@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.ambrosiaster.commentarius-in-epistolam-ad-ephesios.2026-sophia-scriptura-pl17-latin.complete-normalized-0a3814cf"
+edition_id = "edition.ambrosiaster.commentarius-in-epistolam-ad-ephesios.2026-sophia-scriptura-pl17-latin"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Public-domain Latin patristic text (PL 17:371–508) published in digital bilingual edition by Sophia Scriptura under CC BY-SA 4.0 (https://sophiascriptura.com/about/). https://sophiascriptura.com/fathers/ambrosiaster-ephesios/"
+rights_jurisdiction = "United States"
+license = "CC-BY-SA-4.0"
+source_url = "https://sophiascriptura.com/data/idx/text/ambrosiaster-ephesios.json"
+provenance = "Complete 98-section Latin reading text of Ambrosiaster's Commentarius in Epistolam ad Ephesios (PL 17:371–508), extracted verbatim in exact natural reading order (98 UTF-8 LF-terminated paragraph lines across 98 cohesive passages)."
+retrieved = "2026-12-10"
+sha256 = "0a3814cf58bf10ea92c71992306f4ed9a22f6f8202b2ea6b35059b60f7b335b2"
+byte_size = 82027
+path = "src/sources/works/ambrosiaster/commentarius-in-epistolam-ad-ephesios/editions/2026-sophia-scriptura-pl17-latin/artifacts/complete-normalized-0a3814cf/source.txt"
+derived_from = "artifact.ambrosiaster.commentarius-in-epistolam-ad-ephesios.2026-sophia-scriptura-pl17-latin.complete-latin-json-ed12f8c8"
+transformation = "Extract the Latin 'o' field across all 98 sections in exact natural reading order from the tracked raw JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated physical line per paragraph without altering words."
+encoding = "utf-8"
+indexable = true

@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.severian-of-gabala.in-illud-non-quod-volo-facio.2026-sophia-scriptura-pg59-greek.complete-normalized-8939eaca"
+edition_id = "edition.severian-of-gabala.in-illud-non-quod-volo-facio.2026-sophia-scriptura-pg59-greek"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Public-domain Greek patristic text (Migne PG 59 cols. 663–674) published in digital bilingual edition by Sophia Scriptura, which dedicates its published site texts and translations to the public domain under CC0 1.0 (https://sophiascriptura.com/about/). https://sophiascriptura.com/fathers/severian-non-quod-volo/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/data/idx/text/severian-non-quod-volo.json"
+provenance = "Complete 4-section Greek reading text of Severian of Gabala's In illud: Non quod volo facio (Migne PG 59 cols. 663–674), extracted verbatim in exact natural reading order (4 UTF-8 LF-terminated paragraph lines across 4 cohesive passages)."
+retrieved = "2026-12-10"
+sha256 = "8939eacaccad6fcfba086d95a55db5904295bef5973a7345b628153a59cf43f8"
+byte_size = 60933
+path = "src/sources/works/severian-of-gabala/in-illud-non-quod-volo-facio/editions/2026-sophia-scriptura-pg59-greek/artifacts/complete-normalized-8939eaca/source.txt"
+derived_from = "artifact.severian-of-gabala.in-illud-non-quod-volo-facio.2026-sophia-scriptura-pg59-greek.complete-greek-json-4e3d410d"
+transformation = "Extract the Greek 'o' field across all 4 sections in exact natural reading order from the tracked raw JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated physical line per paragraph without altering words."
+encoding = "utf-8"
+indexable = true

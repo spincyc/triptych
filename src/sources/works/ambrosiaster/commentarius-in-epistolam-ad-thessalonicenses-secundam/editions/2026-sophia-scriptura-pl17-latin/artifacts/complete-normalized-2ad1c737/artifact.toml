@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.ambrosiaster.commentarius-in-epistolam-ad-thessalonicenses-secundam.2026-sophia-scriptura-pl17-latin.complete-normalized-2ad1c737"
+edition_id = "edition.ambrosiaster.commentarius-in-epistolam-ad-thessalonicenses-secundam.2026-sophia-scriptura-pl17-latin"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Public-domain Latin patristic text (PL 17:371–508) published in digital bilingual edition by Sophia Scriptura under CC BY-SA 4.0 (https://sophiascriptura.com/about/). https://sophiascriptura.com/fathers/ambrosiaster-2-thessalonicenses/"
+rights_jurisdiction = "United States"
+license = "CC-BY-SA-4.0"
+source_url = "https://sophiascriptura.com/data/idx/text/ambrosiaster-2-thessalonicenses.json"
+provenance = "Complete 24-section Latin reading text of Ambrosiaster's Commentarius in Epistolam ad Thessalonicenses Secundam (PL 17:371–508), extracted verbatim in exact natural reading order (24 UTF-8 LF-terminated paragraph lines across 24 cohesive passages)."
+retrieved = "2026-12-10"
+sha256 = "2ad1c73793e84cdeda6bc6a65f9a880caef322fa2fba850782de70cb00a7ab11"
+byte_size = 18713
+path = "src/sources/works/ambrosiaster/commentarius-in-epistolam-ad-thessalonicenses-secundam/editions/2026-sophia-scriptura-pl17-latin/artifacts/complete-normalized-2ad1c737/source.txt"
+derived_from = "artifact.ambrosiaster.commentarius-in-epistolam-ad-thessalonicenses-secundam.2026-sophia-scriptura-pl17-latin.complete-latin-json-ca85660f"
+transformation = "Extract the Latin 'o' field across all 24 sections in exact natural reading order from the tracked raw JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated physical line per paragraph without altering words."
+encoding = "utf-8"
+indexable = true

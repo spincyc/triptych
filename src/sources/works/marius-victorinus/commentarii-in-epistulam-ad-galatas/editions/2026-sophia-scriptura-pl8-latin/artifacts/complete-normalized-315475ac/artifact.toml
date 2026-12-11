@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.marius-victorinus.commentarii-in-epistulam-ad-galatas.2026-sophia-scriptura-pl8-latin.complete-normalized-315475ac"
+edition_id = "edition.marius-victorinus.commentarii-in-epistulam-ad-galatas.2026-sophia-scriptura-pl8-latin"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Public-domain Latin patristic text (Migne PL 8:1145–1198) published in digital bilingual edition by Sophia Scriptura under CC BY-SA 4.0 (https://sophiascriptura.com/about/). https://sophiascriptura.com/fathers/victorinus-galatas/"
+rights_jurisdiction = "United States"
+license = "CC-BY-SA-4.0"
+source_url = "https://sophiascriptura.com/data/idx/text/victorinus-galatas.json"
+provenance = "Complete 105-section Latin reading text of Marius Victorinus's Commentarii in epistulam ad Galatas (Migne PL 8:1145–1198), extracted verbatim in exact natural reading order (105 UTF-8 LF-terminated paragraph lines across 105 cohesive passages)."
+retrieved = "2026-12-10"
+sha256 = "315475ac9265c78c297763b927118840d7a7914780a6d904d47edcb041fd748e"
+byte_size = 130014
+path = "src/sources/works/marius-victorinus/commentarii-in-epistulam-ad-galatas/editions/2026-sophia-scriptura-pl8-latin/artifacts/complete-normalized-315475ac/source.txt"
+derived_from = "artifact.marius-victorinus.commentarii-in-epistulam-ad-galatas.2026-sophia-scriptura-pl8-latin.complete-latin-json-e28ba635"
+transformation = "Extract the Latin 'o' field across all 105 sections in exact natural reading order from the tracked raw JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated physical line per paragraph without altering words."
+encoding = "utf-8"
+indexable = true
