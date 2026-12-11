@@ -1,0 +1,20 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-SCRIPTURAL-ENGLISH",
+      "note": "The six English scriptural blocks now follow Gutenberg 1581 with documented liturgical limits, including the repeated Introit, partial Gradual, Gospel opening, and Offertory name and join. The three orations, their responses, the Alleluia, Ordinary and lesson introductions retain Lasance. The raw sources, comparison notes, scope, context, bindings and dispositions agree.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-CANDIDATE-EXTENTS",
+      "note": "Distinguished Payne Smith\u2019s Luke 3:4 paragraphs and the objection at line 219 (3:4\u20136) from the admitted 3:6 interpretation at lines 221\u2013223. Each Schuster whole-Sunday source now has five separately bounded candidates for the Introit, Epistle, desert call, Offertory and Communion. The four-paragraph derivative keeps its own three extents. No candidate was promoted.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 2,
+  "notes": "Changed propers/retrieved.txt and verified.md and research/context.md, scope.md, source-bindings.toml and source-dispositions.toml under the canonical leaf. Raw registered Challoner verse files, SHA-256, size, edition URL, retained source dates and checked loci are listed in .scratch/advent4/research-2/receipts.json. No fresh external delivery was required. Reuse original retrieval receipts .scratch/advent4/research-0/receipts.json and .scratch/advent4/research-1/receipts.json, including ../../.scratch/missale62.pdf and .scratch/advent4/research-review-0/schuster.pdf. Printed images inspected in this pass are in .scratch/advent4/research-2/ (RG 128a and Schuster pp. 352\u2013356), .scratch/advent4/research-0/L-0131.jpg through L-0133.jpg, .scratch/advent4/research-1/missal-29.png and ../../.scratch/advent-iv-0095.png. RG 128a prescribes Advent violet; RGMR 432b governs Gloria omission. The context now points the 11 December inspection to both 11 December snapshots. All 87 dispositions match the 75 current binding digests and identities; chronology record and orientation-v4 annotations check current. The exhaustive source-dispositions/Catena gate belongs to the ensuing source-registration stage. Competing attributions in the Payne Smith catena, OCR quality, and Schuster\u2019s translation-voice metadata remain documented limits.",
+  "stage": "research",
+  "summary": "Collated the six scriptural units against the registered Challoner verse files and identified every hand-missal supplement. Separated the Payne Smith and Schuster candidates by the biblical passages their individual paragraphs address, and corrected the color rubric and dated Ordo citations."
+}

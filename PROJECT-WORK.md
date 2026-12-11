@@ -11,11 +11,11 @@ Last reconciled: 2026-12-11.
 
 <!-- promised-deliverable: gpt-1962-advent-4-2026-12-20 -->
 
-The 10 December request opens temporal identity 04 for the GPT collection.
-The full study, concise study and parish homily are in preparation for
-20 December 2026 on `feature/triptych/propers`. The production plan records
-the scope. The local deliverable includes the three source editions, their
-reader conversions and their independent reviews.
+The GPT full study, concise study and parish homily for Sunday, 20 December
+2026 passed the local source-and-reader workflow on
+`feature/triptych/propers`. The [Traditional Latin Mass catalog](library/traditional-latin-mass.md)
+links all three at temporal row 04. The [review history](workflows/reviews/gpt-1962-04-advent-2026-12-20/CYCLES.md)
+documents the source evidence, revisions and independent reviews.
 
 The [celebration and text inventory](src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/context.md)
 identifies the ten units on printed Missal pages 14–15. Two dated Ordos
@@ -53,7 +53,7 @@ assessment.
 The expansive study passed its second independent source review after
 corrections to attribution, the speakers in Luke and the Preface, and the
 account of fraternal correction. It contains 7,736 words of exposition and
-eleven bilingual text pairs. The concise companion and homily follow.
+eleven bilingual text pairs. The companions were derived from this study.
 
 The second concise reviewer accepted the 3,883-word companion after four
 corrections. The chronology places John at the Jordan and distinguishes the
@@ -89,7 +89,11 @@ advisory on Paul’s account of God giving growth in 1 Corinthians 3:6.
 The second full web review accepted all 45 notes, both four-sense readings
 and the corrected chronology appendix. The three GPT editions now have
 local release records and links in temporal row 04 of the TLM catalog.
-The browser products and terminal publication checks are in preparation.
+Two independent builds agreed across all thirteen browser-product families
+and all 169,389 files. The global release check accepted the 27 existing
+source records needed by this edition, with zero stale bindings. The
+[archived run](src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/record.md)
+contains the 54 packets, 54 results and terminal acceptance.
 
 ## Pages deploy: retry a timed-out deployment, 2026-12-10
 

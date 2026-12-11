@@ -1,0 +1,35 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-001",
+      "note": "Corrected the governing question, Gospel explanations, both literal summaries and the Gospel audit.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-002",
+      "note": "Checked Ambrose II.8\u20139, Jerome XI on Is 40:3\u20135 and Aquinas [85000, 85005], compared their inferences, and recorded their separate native and biblical loci, edition controls and dispositions.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-003",
+      "note": "Matched the public-domain 1924 scan digest and inspected printed pp. 352\u2013356. The Offertory, Epistle and three prayers are Schuster\u2019s exceptions. His devotio gloss specifies consecration sealed by a vow. The OCR is a finding aid.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-004",
+      "note": "Inspected the underlying Vatican page images, PDF 10\u201311, 14\u201316, 29, 31\u201332, extended the binding\u2019s loci and verified the declared same-provider rubric index is admitted by the research dependency resolver.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-005",
+      "note": "Added the passage-specific sourced context for 1 Cor 4:1\u20135 in the shared orientation owner and regenerated with proper-chronology. Both composition proposals remain visible in the projection.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": "New and extended retrieval receipts: .scratch/advent4/research-1/receipts.json. Unchanged receipts and acquired payloads: .scratch/advent4/research-0/receipts.json; existing registration paths and pins: .scratch/advent4/registration-0/. The Schuster 149350698-byte full PDF is .scratch/advent4/research-review-0/schuster.pdf, with original-page images schuster-368.png through schuster-372.png. Source registration can retain a bounded public-domain excerpt of printed pp. 352\u2013356 (PDF 368\u2013372) from this verified full scan. For the Vatican pages see ../../.scratch/missale62.pdf and .scratch/advent4/research-1/missal-*.png. The restricted Aquinas edition remains at .scratch/advent4/research-0/aquinas.html for inspection. Ambrose and Jerome use catalogued, licensed, tracked Latin; receipts give their exact payload paths. Ambrose section extraction, Schuster paragraph text/edges and reusable rights for the Corpus Thomisticum delivery remain specific Catena deferrals. Jerome\u2019s registered direct Isaiah edge is admitted. RES-006 also cleared against Lasance printed pp. 130\u2013131, including the capital after the semicolon on p. 131. Ten tracked paths changed: propers/verified.md; research/context.md, scope.md, interpretations.md, review-dependencies.toml, source-bindings.toml, source-dispositions.toml, chronology-annotations.tex, chronology-table.tex; and src/sources/chronology/orientation.yaml. The chronology record and v4 annotations checked current. Other providers\u2019 historical artifacts were outside this repair. All 73 source-binding pins and 76 dispositions reconciled with canonical binding-digests. The exhaustive source-dispositions/Catena check is independently owned and rerun by source registration. The first research-side execution terminated with status 143. A monitored retry writes .scratch/advent4/research-1/dispositions-retry.log and dispositions-exit.",
+  "stage": "research",
+  "summary": "Repaired the five blocking findings and the Lasance capitalization. The two interpretations now distinguish Luke\u2019s citation from John\u2019s preaching, compare the embedded prophecy and both Marian greetings, and use the collated Schuster and Vatican page images. The regenerated 1 Corinthians row locates Paul in Ephesus, his readers in Corinth, and their judgment of stewards in the appointed verses."
+}

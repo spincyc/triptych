@@ -1,0 +1,191 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-PAUL-001",
+      "location": "sections/homily/10-body.tex:17, the description of Apollo",
+      "problem": "The words \u2018helped their faith to grow\u2019 describe Apollo's service accurately, but leave the listener to work out who gave the growth. Paul names God twice in 1 Cor 3:6\u20137, a detail that makes the move to stewardship easier to hear.",
+      "required_result": "Give the listener Paul's distinction in his image of planting and watering. One possible sentence is \u2018Paul says he planted and Apollo watered, and God gave the growth.\u2019",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 1,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homily/10-body.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Cyril of Alexandria",
+            "Ambrose of Milan",
+            "Jerome",
+            "Thomas Aquinas",
+            "John Chrysostom",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "Cyril of Alexandria",
+            "Ambrose of Milan"
+          ],
+          "component_keys": [
+            "nations"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "nations",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "Gregory the Great",
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Thomas Aquinas",
+            "Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Gregory the Great",
+            "John Chrysostom"
+          ],
+          "component_keys": [
+            "judgment"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "judgment",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec",
+      "src/common/propers-homily.tex": "bd8098dbbd899d7942bad73ffbe7f7dba30d63d59df363a81745a8f68125499b",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/homily.tex": "5de1f12dbf14955b649522cf78863b22f39b2301ed0fe0e012cc4695f073e6b5",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/interpretations.md": "6893dcbc3d37a70d9bd73430f01059502e10831e0464ba793ee036cb9b2fe037",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/scope.md": "efb7de83afd15a8fe8ea1f11b480efbf1daee1f6e269f0154af85bf26f0dc191",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/source-bindings.toml": "c704d2fd47c973faa5cda774ff2449daa289a62f1369c7ce3ca8cc701e04b27a",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/homily/10-body.tex": "49ac774a6a693d77f84b6c40b3f2d189c901ba5abded8ff2b4a51686b71ee575",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/homily/90-apparatus.tex": "450a5dfa262086a89ca8b74658c9e4fe17c53284aa1d4993145c4c71c61985fd"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "21",
+            "e49c29fd1786b5d6288c0497d85ac0abe0afb96d9508dca1824c68def1bd8eef",
+            "d5906c99bd9b2f93",
+            "e5f1d193abd0aa7a14dd2475415a265a1a0e940b",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "In A Prayer for Israel, the turn comes when the hearer who has learned to praise God in Israel's words asks for Israel the mercy he has already asked for himself. I checked that movement against the 1962 Missal, nos. 89\u201394 and 96\u201397, Luke 1 and 3, Psalms 85 and 144, Paul, Cyril's extract on Luke 3:6 (including Codex Zacynthius 105-3), Ambrose II.24 and the study's interpretation of the nations. The invitation differs from the preceding three Advent homilies, and the ending carries Ambrose's account of the fruit of Mary's womb through Communion to bodily resurrection. The 1,042 spoken words take an estimated 10:25\u201310:58 at the stated 95\u2013100 words per minute. This was a continuous reading and source review without a timed human delivery. Pass with one advisory."
+}
