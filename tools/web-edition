@@ -722,6 +722,12 @@ PARTIAL_RULE_RE = re.compile(
 # the carried \unitphase definition, and a body row ending \\* put a star
 # before the next row's first cell. The star has no web counterpart.
 STARRED_ROW_END_RE = re.compile(r"\\\\\*")
+# Source passage records for encyclopedia articles carry ASCII straight single
+# quotes (e.g., `article 'David, King,'`), which pandoc's LaTeX reader renders
+# as two closing single quotes (’David, King,’) because TeX opens a single
+# quote with a backtick. Convert the opening quote in `article '...'` phrases
+# before pandoc sees them without mutating tracked source or generated TeX files.
+ASCII_SINGLE_QUOTED_ARTICLE_RE = re.compile(r"(\barticle\s+)'([^'\n]+)'")
 # Register assignments carry no text and are not brace-argument macros.
 REGISTER_ASSIGNMENT_RE = re.compile(r"\\Urlmuskip\s*=[^\\\n]*(?:\\relax)?")
 # pandoc's reader drops an enumitem option list and every \item label with it.
@@ -3546,6 +3552,7 @@ def convert_markdown(provider: str, leaf: str, *, selected: dict | None = None,
     ))
     body = strip_layout_macros(body)
     body = LIST_OPTION_RE.sub(r"\1", body)
+    body = ASCII_SINGLE_QUOTED_ARTICLE_RE.sub(r"\1`\2'", body)
     # The dossier names are the shared format's; a leaf's own dossier is not lifted.
     if semantic_graph is not None:
         body = lift_dossier_notes(body)

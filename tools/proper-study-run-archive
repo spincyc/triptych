@@ -189,6 +189,25 @@ URL_LANGUAGE_SEGMENT = re.compile(r"(?<![\w./\\*])/[a-z]{2}/(?![\w/\\*-]|\.[\w/]
 # the fragment after it is one bare word, like a bare system root. A further
 # separator ("x-/home/user"), a dot or digits after it still fail the path scan.
 TRANSCRIPTION_LINE_BREAK = re.compile(r"(?<=[^\W\d_])-/(?=[^\W\d_]+(?![\w/.\\-]))")
+# A numbered citation sub-item joined by a slash to another number or range,
+# such as 16(c)/59-60 in "NUALC 5/16(c)/59-60", is a citation, not a POSIX
+# root path; non-numeric suffixes (16(c)/secret), extra path segments
+# (16(c)/59-60/secret), extensions (16(c)/59.txt), and unnumbered (c)/59-60
+# still fail the path scan.
+CITATION_SUBITEM_SLASH = re.compile(
+    r"\b[0-9]+\([a-z0-9]+\)/[0-9]+(?:-[0-9]+)?(?![\w/\\-]|\.\w)"
+)
+# A transliterated word ending with an apostrophe (such as Hebrew hu') joined
+# directly by slashes to alphabetic gloss words (hu'/autos, hu'/autos/Ipse) is
+# comparative philological prose, not a POSIX root path; single-quoted tokens
+# ('hu'/autos), system root subpaths (hu'/home/user, hu'/tmp/x), digits,
+# hyphens, extensions (hu'/autos/file.txt), single-letter segments, and
+# path-prefixed forms still fail the path scan.
+APOSTROPHE_WORD_SLASH = re.compile(
+    r"(?<![\w./\\'])\b[A-Za-z]+'(?:/(?!(?:bin|boot|dev|etc|home|lib|lib32|lib64|"
+    r"media|mnt|opt|proc|root|run|sbin|srv|sys|tmp|usr|var)\b)[A-Za-z]{2,})+"
+    r"(?![\w/\\'-]|\.\w)"
+)
 # A relative glob segment such as gpt-*/CYCLES.md or pustet-*/p400 is not a
 # root path, so `*` joins the word characters, dots and separators that a root
 # slash may not follow; /tmp/*/x and a slash after a space still refuse.
@@ -519,9 +538,15 @@ def public_files(files: dict[str, bytes], root: Path) -> None:
             # Keep wrapped raw tokens visible alongside decoded header values.
             operation_strings = [*strings, text]
         if any(root.resolve().as_posix() in value
-               or FILESYSTEM_PATH.search(TRANSCRIPTION_LINE_BREAK.sub("- ", QUOTED_SLASH_SUFFIX.sub(" ", URL_LANGUAGE_SEGMENT.sub(" ", BARE_SYSTEM_ROOT.sub(
-                   " ", HTML_CLOSING_TAG.sub(
-                       " ", PLACEHOLDER_PATH.sub(" ", HTTP_URL.sub(" ", value))))))))
+               or FILESYSTEM_PATH.search(APOSTROPHE_WORD_SLASH.sub(
+                   " ", CITATION_SUBITEM_SLASH.sub(
+                       " ", TRANSCRIPTION_LINE_BREAK.sub(
+                           "- ", QUOTED_SLASH_SUFFIX.sub(
+                               " ", URL_LANGUAGE_SEGMENT.sub(
+                                   " ", BARE_SYSTEM_ROOT.sub(
+                                       " ", HTML_CLOSING_TAG.sub(
+                                           " ", PLACEHOLDER_PATH.sub(
+                                               " ", HTTP_URL.sub(" ", value))))))))))
                for value in strings):
             raise ArchiveError(f"private absolute filesystem path in {name}; "
                                "only result notes support --redact-repository-paths")

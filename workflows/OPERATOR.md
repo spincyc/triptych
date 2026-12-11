@@ -654,6 +654,16 @@ source registration 0 named the worker scratch directory, and research review
 in an intervention in the first place: name a worker's scratch area by stage
 and iteration instead.
 
+Numbered citation sub-items joined by a slash to another number or numeric range
+(`16(c)/59-60` in `NUALC 5/16(c)/59-60`) and transliterated words ending with
+an apostrophe joined directly by slashes to alphabetic gloss words (`hu'/autos`,
+`hu'/autos/Ipse`) are likewise read as prose; non-numeric citation suffixes,
+extra segments, file extensions, single-quoted `'hu'/autos`, and system root
+subpaths (`hu'/home/user`, `hu'/tmp/x`) still refuse. Both were added after run
+`01a31f64115ba423` reached ACCEPTED, for the NUALC citation in
+`research-review-0000.json` and the Hebrew/LXX/Latin `Gen. 3:15b` glosses in
+`study-review-0001.json` and `study-review-0002.json`.
+
 Archive tooling changes belong after terminal acceptance, not inside a live
 sealed run. The worker-scratch option was added after run `77c1ca91ef2d5e93`
 reached ACCEPTED, for the paths its workers left in `validation.worker_logs`.

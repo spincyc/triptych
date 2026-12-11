@@ -606,6 +606,32 @@ class DriverConversionTests(unittest.TestCase):
         )
         self.assertEqual([], DRIVER.audit_output("", markdown))
 
+    def test_bid_macro_and_ascii_article_single_quotes_convert_cleanly(self) -> None:
+        if shutil.which("pandoc") is None:
+            self.skipTest("pandoc is not installed")
+        document = (
+            "\\input{common/preamble}\n"
+            "\\hypersetup{pdftitle={T}}\n"
+            "\\newcommand{\\bid}[1]{{\\ttfamily #1}}\n"
+            "\\begin{document}\n"
+            "\\section{Resolution}\n"
+            "Branch \\bid{pc-g01-abc-01} cites article 'David, King,' printed p. 642.\n"
+            "\\AIModelContribution{m}{q}{r}\n"
+            "\\end{document}\n"
+        )
+        with tempfile.TemporaryDirectory() as raw:
+            root = Path(raw)
+            leaf = root / "src" / "provider" / "doc"
+            leaf.mkdir(parents=True)
+            (leaf / "main.tex").write_text(document, encoding="utf-8")
+            with mock.patch.object(DRIVER, "SRC", root / "src"), mock.patch.object(
+                    DRIVER, "edition_revision", return_value="2026-12-10T00:00:00Z"):
+                written = DRIVER.convert("provider", "doc", out=root / "out")
+            rendered = written.read_text(encoding="utf-8")
+            self.assertIn("`pc-g01-abc-01`", rendered)
+            self.assertIn("article \u2018David, King,\u2019", rendered)
+            self.assertNotIn("article \u2019David, King,\u2019", rendered)
+
 
 class TrackedWebEditionRecordTests(unittest.TestCase):
     """The tracked declarations must satisfy the gate they are governed by."""

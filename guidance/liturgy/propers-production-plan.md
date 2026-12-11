@@ -446,6 +446,10 @@ nothing else.
 
 - Authorized 2026-12-09: provider `claude`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc`.
 
+The maintainer's 9 December 2026 request (and 10 December 2026 authorization to fix all known issues, reconcile, and push fast-forward to `main`) also opens the independent Gemini U.S. postconciliar Solemnity of the Immaculate Conception of the Blessed Virgin Mary, identity `PC-G03-ABC`, for Tuesday, 8 December 2026, under the current three-document contract while leaving the already-published Gemini 1962 `F03` proper study and Gemini Immaculate Conception Mariology monograph untouched.
+
+- Authorized 2026-12-09: provider `gemini`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc`.
+
 ### Reference-only publication scope
 
 An additional authorization here replaces full appointed-text reproduction
