@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v21
+WORKFLOW_DIGEST: e49c29fd1786b5d6288c0497d85ac0abe0afb96d9508dca1824c68def1bd8eef
+RUN_ID: b9ee489b4bb28f17
+COMMIT: e34803e6b413e6a0c30ecc6c7be25757ed8d8253
+STAGE: study-preflight
+ITERATION: 0
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-08","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc","provider":"claude","research_handoff":"workflows/reviews/claude-pc-g03-revision-2026-12-10/HANDOFF.md"}
+DOCUMENT_ROOT: src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: []
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

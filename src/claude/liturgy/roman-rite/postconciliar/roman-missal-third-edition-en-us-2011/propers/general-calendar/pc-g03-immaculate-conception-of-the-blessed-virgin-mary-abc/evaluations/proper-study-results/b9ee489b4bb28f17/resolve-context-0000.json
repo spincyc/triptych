@@ -1,0 +1,20 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/research/context.md",
+  "disposition": "PASS",
+  "files_written": [
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/research/context.md"
+  ],
+  "inventory_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/research/context.md",
+  "iteration": 0,
+  "notes": [
+    "Only research/context.md changed. main.tex exists and was not touched; no registry, Makefile, owner or shared calendar file was edited.",
+    "For research: propers/verified.md, Discrepancies item 1, still says the finding-aid index copies 3bc-4; since commit e7af293e96 it carries 3cd-4 and records 3bc-4 in its notes. That file is research's, so it was left for that stage. The handoff's author-standing lead (rows now held for Pius IX, Duns Scotus, Anselm) affects research/scope.md and research/source-dispositions.toml, also research's.",
+    "The readings page fetched on 10 December has SHA-256 85919d0e... and 57,378 bytes, matching neither registered state byte for byte (the page carries per-request form_build_id tokens). It is recorded in context.md as unbound corroboration and not proposed for registration; nothing rests on it alone. The 2027 calendar matched its registered hash d7997b57... and length exactly.",
+    "calendar-rubrics day needed derived structure files; they were built with --out into my scratch directory/bd, not into the checkout's browser-data root.",
+    "Check run: python -m unittest tools.tests.test_proper_study_postconciliar_identity, 10 OK.",
+    "Independence: no 1962 leaf, GPT or Gemini leaf, Immaculate Conception article/monograph/study, or Rue du Bac study was opened. Only this leaf's files, its first run's resolve-context result, the shared calendar index and its commit, the edition registry rows, the Makefile edge and the source-library artifact records were read."
+  ],
+  "source_plan_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/research/context.md",
+  "stage": "resolve-context",
+  "summary": "Re-resolved PC-G03-ABC (Solemnity of the Immaculate Conception, Lectionary no. 689) for Tuesday 8 December 2026 for revision run b9ee489b4bb28f17. Computation (calendar-days and calendar-rubrics: solemnity said at NUALC 59 place 3, Advent Tuesday place 13 displaced, Sunday cycle B), a fresh copy of the USCCB 2027 calendar (hash and length matched; p. 12 entry reread) and a fresh readings page (same title, 689, citations, response (1), no alternatives) agree with the published record; the twelve-element inventory, boundaries, branches, registry rows, Makefile edge and shared owner stand unchanged. research/context.md gains a revision paragraph, records that the finding-aid index now carries 3cd-4 (commit e7af293e96) with the Ordo's 3bc-4 in its notes, adds the 10 December source reads, and brings its 'what remains for research' notes up to date. Work done by a Claude Code harness subagent, model claude-opus-5-5, provider claude."
+}

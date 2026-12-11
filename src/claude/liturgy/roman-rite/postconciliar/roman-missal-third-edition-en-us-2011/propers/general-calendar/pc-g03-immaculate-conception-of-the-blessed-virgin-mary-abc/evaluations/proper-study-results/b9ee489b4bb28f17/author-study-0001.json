@@ -1,0 +1,22 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/main.tex",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "GATE-RESTRICTED-NOT-REPRODUCED",
+      "note": "The repair was the driver's intervention to research binding 95 in research/source-bindings.toml and its row in research/source-dispositions.toml (role changed to bibliographic, binding_sha256 and reason re-pinned), not a change to the study; the study, which quotes none of that restricted English, is unchanged, and restricted-not-reproduced now exits 0. The intervention makes the accepted research review stale for binding 95, so a new independent research review is still owed.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": [
+    "Packet SHA-256 checked before starting: 46e542e723ccf677aeda6f2f23f28788eb0edd6f15e489189a46e9abdb3aac02 (matches).",
+    "File changed: src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/research/production-review.md (the closing 'Checks run on the revised sources' paragraph now records the initial failure, the driver's binding correction, the stale research review it causes, and the second pass's all-pass result). No section, manifest, generated file, generation-metadata, research evidence record (source-bindings.toml, source-dispositions.toml), synthesis or homily file was edited.",
+    "Checks run after the last edit, all exit 0 (logs in my scratch directory/final/): check-content-preflight --edition research for restricted-not-reproduced, bindings-valid, chronology-annotations-current, chronology-claims-supported, chronology-record-current, house-voice, identifiers-resolve, references-used, relation-coverage, section-references, structural-meta-labels, unquoted-not-quoted, and provenance-matches-run with this packet's run identity; scripts/_proper_study.py check --phase content --edition research with presentation, format, authority, orientation and orientation-v4 requirements --mode source; tools/tpt document-types refresh --check; tools/tpt web-edition to build/tpt-runs/b9ee489b4bb28f17/artifacts/author-study-0001/web-probe (twelve proper-* anchors, each once; pandoc 3.11, Python Markdown 3.10.3); tools/check-web-edition --provider claude --document for this leaf (1 eligible). No PDF was built.",
+    "Sanity check: the study's sections hold no wording of the Holy See's English of Scripturarum thesaurus; the constitution appears only in the References entry and the one-clause Nova Vulgata gloss from iteration 0.",
+    "For the research reviewer, not repaired here: binding 95's context field in research/source-bindings.toml quotes short phrases of the restricted English ('on 29 November 1965', 'revise all the books of Sacred Scripture', 'published in separate volumes from 1969 to 1977', 'typical', 'to be used especially in the sacred Liturgy') while saying 'no wording is reproduced in the study'. This is a research record, not study prose, and the checks pass, but the reviewer may want to weigh it.",
+    "Independence kept: no 1962 leaf, GPT or Gemini file, Immaculate Conception article/monograph/study, Rue du Bac study, other checkout or other worker's scratch was opened. Work done by claude-opus-5-5, effort high, provider claude; no sub-agents."
+  ],
+  "stage": "author-study",
+  "summary": "Re-ran every study-preflight check on the unchanged study after the driver's intervention to research binding 95 (Holy See English of Scripturarum thesaurus, role translation-control -> bibliographic, disposition row re-pinned); restricted-not-reproduced now passes (95 bound sources, 17 restricted, none reproduced) and every other check still passes. No study text changed; the only edit is research/production-review.md's check paragraph, which still recorded the failure."
+}

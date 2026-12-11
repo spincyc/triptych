@@ -1,0 +1,7 @@
+{
+  "artifact_path": "build/web/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc.md",
+  "disposition": "PASS",
+  "iteration": 0,
+  "stage": "generate-web",
+  "summary": "All three editions (bare, -synthesis, -homily) report uncommitted: false at commit 6cc6efc4bd (stamp 2026-12-11T02:57:47Z). Converted the canonical study with tools/tpt web-edition and ran tools/web-edition check on the leaf: all three readers converted with every fidelity audit passing. Spot checks of the generated Markdown found the title block, the contents marker, all 12 appointed-text anchors, the three interpretation lanes, each with its own Literal/Allegorical/Moral/Anagogical distillation, the comparison, the Scriptural Date and Location page with its evidence, both appendices, the references, the single source footnote, the revision stamp and the rights colophon, with no stray TeX. The source has no cross-references; the one external link (CC BY 4.0) is correct. snapshot-web rewrote research/web-artifact.json with sha256 9cdf410b5c07642b2f3df429c51670e24614e90900670ceb9d210ced19cf8f32, which matches the generated file. No conversion or declaration defects were found, and no other file was changed."
+}

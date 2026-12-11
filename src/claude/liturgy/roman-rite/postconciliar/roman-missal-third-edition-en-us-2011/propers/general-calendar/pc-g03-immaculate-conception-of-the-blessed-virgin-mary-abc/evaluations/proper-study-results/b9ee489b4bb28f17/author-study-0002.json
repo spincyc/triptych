@@ -1,0 +1,13 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/main.tex",
+  "disposition": "PASS",
+  "iteration": 2,
+  "notes": [
+    "Packet SHA-256 checked before starting: 5a2f12734f903d046afb26424f76f4032b56b95bf6ae8a0c8a902bd140349d30 (matches). PRIOR_FINDINGS, CARRIED_FINDINGS and ADVISORY_FINDINGS were empty, so no finding_dispositions are returned; the advisories carried were taken from study-review 0's result and the research re-entry's repairs.",
+    "Files changed this pass (leaf-relative): sections/30-new-eve-enmity.tex, sections/40-full-of-grace-redemption.tex, sections/50-church-without-spot.tex, research/production-review.md (new iteration-2 entry). No manifest, research evidence record, generated file, generation metadata, synthesis or homily file was edited.",
+    "STU-046 (John 5:22 binding) was repaired by research and needed no study change. Research review 1's advisory RES-024 (research/context.md psalm-division bullet) is research-owned and was left for the following reviewer.",
+    "Checks passed (log in my scratch directory/checks.log): tools/tpt document-types refresh --check; scripts/_proper_study.py content-phase check (research edition, all require flags); all twelve check-content-preflight checks plus provenance-matches-run with this packet's header; tools/tpt web-edition to build/tpt-runs/b9ee489b4bb28f17/artifacts/author-study-0002/web-probe (twelve proper-* anchors, each once); tools/check-web-edition for this leaf. No PDF built; substantive word count about 12,000."
+  ],
+  "stage": "author-study",
+  "summary": "After research re-entered for STU-043 and passed a new independent review, carried the study's share of study review 0's advisories from the revised research: Bede 1.74 now keeps 'venomous persuasions' and Jerome on Eph 1:4 renders 'whole in body' (STU-044), Jerome is credited with his own Galatians 3:27 proof (STU-045), and the 'short step' negative is scoped to the Fathers read here (STU-047); research/production-review.md records the pass. Every study-preflight check and the web-edition probe pass."
+}
