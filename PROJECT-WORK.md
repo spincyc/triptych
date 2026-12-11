@@ -69,6 +69,14 @@ entrypoints and eight generated files against the four accepted review
 inputs. The authoring and review record is in the leaf’s
 [production audit](src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/production-review.md).
 
+The first web review verified the full reader’s 45 notes and returned its
+date appendix to research. Four shared chronology labels had presented
+summaries as quotations. The corrected labels have exact source wording,
+including the 1912 Commission’s Latin. All eleven appendix citations were
+checked against their witnesses. The 44 annotation tests passed. The four
+query examples matched their current captures, and the ten outstanding CLI
+transcript differences reproduced at the starting revision.
+
 ## Pages deploy: retry a timed-out deployment, 2026-12-10
 
 <!-- promised-deliverable: pages-deploy-retry-2026-12-10 -->

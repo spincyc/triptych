@@ -194,14 +194,14 @@ class AnnotationProjectionTests(unittest.TestCase):
             claim for group in gospel["groups"] for claim in group["claims"]
             if claim["precision"] == "relative"
         )
-        self.assertEqual(
-            relative["label"],
-            "before the end of the Roman imprisonment, when the Acts was finished",
+        self.assertEqual(relative["label"],
+                         "Evangelium Lucae praecessisse librum Actuum Apostolorum")
+        self.assertEqual(relative["display_label"], relative["label"])
+        approximate = next(
+            claim for group in gospel["groups"] for claim in group["claims"]
+            if claim["label"] == "About the year 70"
         )
-        self.assertEqual(
-            relative["display_label"],
-            "Before the end of the Roman imprisonment, when the Acts was finished",
-        )
+        self.assertEqual(approximate["display_label"], "c. A.D. 70")
         self.assertEqual(relative["date"],
                          "before the Acts of the Apostles, and therefore before "
                          "the end of the Roman imprisonment, and not as late as "
@@ -209,10 +209,10 @@ class AnnotationProjectionTests(unittest.TestCase):
         self.assertEqual(relative["profile"], "catholic-traditional-v1")
         text = chronology.render_annotations_text(chronology.annotations(legacy_dossier(FIFTEENTH)))
         self.assertIn(
-            "Before the end of the Roman imprisonment, when the Acts was finished.",
+            "Evangelium Lucae praecessisse librum Actuum Apostolorum.",
             text,
         )
-        self.assertNotIn("imprisonment…", text)
+        self.assertNotIn("Actuum…", text)
 
     def test_recent_propers_foreground_only_supported_traditional_attributions(self) -> None:
         expected = {
@@ -248,7 +248,7 @@ class AnnotationProjectionTests(unittest.TestCase):
                     self.assertEqual(composition.claims[0].precision, "boundary")
                     self.assertEqual(composition.claims[0].profile,
                                      "catholic-critical-v1")
-                    self.assertIn("no individual psalm can be dated securely",
+                    self.assertIn("there is no sure way of dating any Psalm",
                                   composition.claims[0].label)
                 self.assertEqual(found, appointed)
 
@@ -771,7 +771,7 @@ class AnnotationProjectionTests(unittest.TestCase):
         # copied source labels; all alternatives remain present above.
         self.assertIn("{A.D. 56}", rendered)
         self.assertIn(
-            "{Before the end of the Roman imprisonment, when the Acts was finished}",
+            "{Evangelium Lucae praecessisse librum Actuum Apostolorum}",
             rendered,
         )
         self.assertIn(
