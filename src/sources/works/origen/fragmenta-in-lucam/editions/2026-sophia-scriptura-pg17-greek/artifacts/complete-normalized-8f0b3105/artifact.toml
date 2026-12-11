@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.origen.fragmenta-in-lucam.2026-sophia-scriptura-pg17-greek.complete-normalized-8f0b3105"
+edition_id = "edition.origen.fragmenta-in-lucam.2026-sophia-scriptura-pg17-greek"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "J.-P. Migne, Patrologiae cursus completus, Series Graeca 17 (Paris, 1862), cols. 311–371, is in the public domain in the United States; Sophia Scriptura's library-scan OCR Greek presentation and data are dedicated under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/origen-fragmenta-lucam/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/origen-fragmenta-lucam/read/"
+provenance = "Complete 30-unit Greek expression (PG 17 cols. 311–371) in exact natural numerical order, extracted verbatim from the tracked raw Greek JSON artifact."
+retrieved = "2026-12-09"
+sha256 = "8f0b3105edf0c06d3071c2967d3d33159d99630ac3564a8539bc5a89794c3a38"
+byte_size = 129946
+path = "src/sources/works/origen/fragmenta-in-lucam/editions/2026-sophia-scriptura-pg17-greek/artifacts/complete-normalized-8f0b3105/source.txt"
+derived_from = "artifact.origen.fragmenta-in-lucam.2026-sophia-scriptura-pg17-greek.complete-greek-json-129bea08"
+transformation = "Extract the Greek 'o' field for all 30 units in exact natural numerical order from the tracked raw Greek JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

@@ -2524,6 +2524,19 @@
     return result;
   }
 
+  // A branch derived under a territorial option carries that option's season
+  // and week, which differ from the day's 6 January reading only where the
+  // option reads the date otherwise (the Monday Baptism of the Lord after an
+  // Epiphany kept on 7 or 8 January). A branch without them, such as the
+  // stub of an unchosen territory, falls back to the day's own reading.
+  function branchSeason(branch, derived) {
+    return branch && branch.season !== undefined ? branch.season : derived && derived.season;
+  }
+
+  function branchWeek(branch, derived) {
+    return branch && branch.week !== undefined ? branch.week : derived && derived.week;
+  }
+
   function adaptDay(input, presentSourceGap) {
     const request = input.request;
     const checked = Contract.validateReaderState(request);
@@ -2611,19 +2624,19 @@
         adaptedRequest, input.structure, ordinary, 'day',
         Seating.predicateFacts({
           settled: branch.settled, weekday: derived.weekday,
-          season: derived.season, nature: branch.winner && branch.winner.nature,
+          season: branchSeason(branch, derived), nature: branch.winner && branch.winner.nature,
           date: derived.date,
           office: {settled: branch.settled, winner: branch.winner, formulary: readable.key, standing: readable.state, weekday: derived.weekday},
           anchors: derived.liturgicalYear && derived.liturgicalYear.anchors || null,
           appointments: formularyAppointments(mass, formSelection.form, branch.winner)
-        }), {date: derived.date, season: derived.season, formId: formSelection.id || 'main', conditionFacts: input.conditionFacts, usageContext: {
+        }), {date: derived.date, season: branchSeason(branch, derived), formId: formSelection.id || 'main', conditionFacts: input.conditionFacts, usageContext: {
           calendar: derived.calendar, entrance: request.entrance, branch: branch, readable: readable,
           mass: mass, formId: formSelection.id || 'main'
         }}, input.ordinary
       );
     } catch (error) {
       const reading = relatedProperReading(error, input, presentSourceGap, mass, properRows,
-        adaptedRequest, {date: derived.date, season: derived.season, territory: branch.option,
+        adaptedRequest, {date: derived.date, season: branchSeason(branch, derived), territory: branch.option,
           formId: formSelection.id || 'main', usageContext: {calendar: derived.calendar, entrance: 'day',
             mass, branch, readable, formId: formSelection.id || 'main'}});
       if (reading) return Object.assign({entrance: 'day', request, resolved,
@@ -2638,7 +2651,7 @@
     const preceding = presentSourceGap && precedingDayService(mass, input.structure, branch, readable);
     let events = riteReading ? seated.events : withOrationGroups(
       seated.events, branch, readable, mass, adaptedRequest, input.structure, null, {
-        season: derived.season, properRows: dedicationSelection ? properRows : null,
+        season: branchSeason(branch, derived), properRows: dedicationSelection ? properRows : null,
         unresolvedDedicationContext: !dedicationSelection && Model && Model.dedicationAnniversaryChoices({
           derived: derived, rubrics: input.rubrics, structure: input.structure,
           territory: branch.option, mass: mass.key, formId: formSelection.id || 'main'
@@ -2662,8 +2675,8 @@
         winner: branch.winner && branch.winner.id || null,
         selectedBranch: branch.option,
         settled: branch.settled,
-        season: derived.season || null,
-        week: derived.week || null,
+        season: branchSeason(branch, derived) || null,
+        week: branchWeek(branch, derived) || null,
         lectionary: lectionary
       },
       resolved: resolved,
@@ -3737,7 +3750,7 @@
     }
     const adaptedRequest = Object.assign({}, request, { lectionary: lectionary });
     const prepared = prepareAppointments(generatedMass, generatedRows, adaptedRequest, input.structure, {
-      date: input.derived.date, season: input.derived.season, conditionFacts: input.conditionFacts, usageContext: {
+      date: input.derived.date, season: branchSeason(branch, input.derived), conditionFacts: input.conditionFacts, usageContext: {
         calendar: input.derived.calendar, entrance: request.entrance, branch: branch, readable: readable,
         mass: generatedMass, formId: formSelection.id || 'main'
       }
@@ -3814,7 +3827,7 @@
         prepared.rows.map(function (row) { return row.proper; }),
         Seating.predicateFacts({
           settled: branch.settled, weekday: input.derived.weekday,
-          season: input.derived.season,
+          season: branchSeason(branch, input.derived),
           nature: branch.winner && branch.winner.nature,
           date: input.derived.date,
           office: {settled: branch.settled, winner: branch.winner, formulary: readable.key, standing: readable.state, weekday: input.derived.weekday},
@@ -3925,7 +3938,7 @@
           seat: anchor.seat || null,
           sourceHooks: sourceHooks(proper, selected, request.edition.id, member.key, member.sourceIndex)
         };
-      }, {season: input.derived.season, properRows: dedicationSelection ? generatedRows : null,
+      }, {season: branchSeason(branch, input.derived), properRows: dedicationSelection ? generatedRows : null,
         unresolvedDedicationContext: !dedicationSelection && Model && Model.dedicationAnniversaryChoices({
           derived: input.derived, rubrics: input.rubrics, structure: input.structure,
           territory: branch.option, mass: generatedMass.key, formId: formSelection.id || 'main'

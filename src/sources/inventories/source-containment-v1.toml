@@ -69147,3 +69147,48 @@ title = "Homilies on the Gospels"
 work_id = "work.bede.homiliae-evangelii"
 locator = "'Homiliae genuinae', Liber primus from col. 9 and Liber secundus, before the Homiliae subdititiae at col. 261, as the Elenchus and the Ordo rerum list them; physical lines 537-19237. Homilia prima of Liber primus, In festo Annuntiationis, on Luke 1:26-38, at lines 540-913"
 basis = "The owning edition, edition.bede.homiliae-evangelii.1862-migne-pl-94; the Elenchus ('Homiliae genuinae, col. 9; Homiliae subdititiae, 261') and the Ordo rerum, which list Liber primus and Liber secundus of the genuine homilies by title. Whether Migne's two books print the whole of the collection the work record names, and how his numbering corresponds to the CCSL's, were not established at this registration, so no whole-work claim is made. The commentary index names the work 'Homilies on the Gospels' under 'Bede'."
+
+[[containers]]
+id = "work.catholic-church.normae-universales-de-anno-liturgico-et-de-calendario"
+manifest_sha256 = "b8ae124ad530c30ac033f2cd8473de1efb9b4c08572871950b4ab8436bcd0b42"
+status = "partial"
+basis = "Container-shaped by derivation: the work's 1969 edition is the whole Calendarium Romanum volume (artifact ia-pdf-745b2e78), and segments of two separately registered works point into it. The Norms themselves are the record's own work."
+unresolved = "Only the works registered through segments are listed; the rest of the 1969 volume's contents is not enumerated."
+
+[[containers.constituents]]
+author = "Catholic Church"
+title = "Calendarium Romanum generale"
+work_id = "work.catholic-church.calendarium-romanum-generale"
+locator = "Calendarium Romanum (1969): artifact pp. 23-34"
+extent_unresolved = "The segment's bounds were found on the text layer (January on artifact p. 23, December on p. 32), and its end bound of p. 34 was not checked against the page images, so whether the calendar stands whole here is not recorded."
+basis = "segment segment.catholic-church.calendarium-romanum-generale.1969-calendarium-romanum-editio-typica.calendarium-romanum-1969-artifact-pages-23-34: The General Roman Calendar, January to December, as printed in the 1969 Calendarium Romanum."
+
+[[containers.constituents]]
+author = "Consilium ad exsequendam Constitutionem de sacra Liturgia"
+title = "Commentarius in annum liturgicum instauratum"
+work_id = "work.catholic-church.commentarius-in-annum-liturgicum-instauratum"
+locator = "Calendarium Romanum (1969): artifact pp. 53-177"
+extent_unresolved = "The start was read on the text layer at artifact p. 53; the end bound follows the Norms edition record and was not re-read."
+basis = "segment segment.catholic-church.commentarius-in-annum-liturgicum-instauratum.1969-calendarium-romanum-editio-typica.calendarium-romanum-1969-artifact-pages-53-177: The commentary from its title, COMMENTARIUS IN ANNUM LITURGICUM INSTAURATUM, on artifact p. 53."
+
+[[containers]]
+id = "work.thomas-of-celano.lives-of-s-francis-of-assisi"
+manifest_sha256 = "081c4360ea6fe90bda26f794cbbf4db836b5c2a6a0b08ee779cf861ccd14894d"
+status = "resolved"
+basis = "The record's description: Howell's one-volume English of Thomas of Celano's First Life (Vita prima) and Second Life (Vita secunda) of Francis of Assisi, with an introduction and index; segments of both Lives point into the volume's checked transcription."
+
+[[containers.constituents]]
+author = "Thomas of Celano"
+title = "Vita prima sancti Francisci"
+work_id = "work.thomas-of-celano.vita-prima-sancti-francisci"
+locator = "Howell (1908), Part I; the registered segment is ch. XXX, sections 84-87"
+extent_unresolved = "The description names the First Life as printed in the volume without saying whether whole, and only one chapter is registered."
+basis = "segment segment.thomas-of-celano.vita-prima-sancti-francisci.english-howell-1908.christmas-handbooks-b-greccio-chapter: Part I, ch. XXX, sections 84-87 (the crib at Greccio), in the checked transcription of the Howell volume."
+
+[[containers.constituents]]
+author = "Thomas of Celano"
+title = "Vita secunda sancti Francisci"
+work_id = "work.thomas-of-celano.vita-secunda-sancti-francisci"
+locator = "Howell (1908); the registered segment is ch. CLI, sections 199-200"
+extent_unresolved = "The description names the Second Life as printed in the volume without saying whether whole, and only one chapter is registered."
+basis = "segment segment.thomas-of-celano.vita-secunda-sancti-francisci.english-howell-1908.christmas-handbooks-b-christmas-chapter: Ch. CLI, sections 199-200 (Christmas the feast of feasts), in the checked transcription of the Howell volume."

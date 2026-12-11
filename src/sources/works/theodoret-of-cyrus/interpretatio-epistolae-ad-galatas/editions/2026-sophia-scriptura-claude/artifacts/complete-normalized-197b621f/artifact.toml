@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.theodoret-of-cyrus.interpretatio-epistolae-ad-galatas.2026-sophia-scriptura-claude.complete-normalized-197b621f"
+edition_id = "edition.theodoret-of-cyrus.interpretatio-epistolae-ad-galatas.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its English translation by Claude (Anthropic), structured data, and notes to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/theodoret-interpretatio-galatas/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/theodoret-interpretatio-galatas/read/"
+provenance = "Complete 61-section published English expression of Theodoret of Cyrus on Galatians (sections 0 through 6.18, PG 82), extracted from the downloaded Sophia Scriptura JSON in exact reading order verified against index HTML. One UTF-8 LF-terminated physical line per paragraph (61 lines across 61 sections) without added modern headings or notes."
+retrieved = "2026-12-09"
+sha256 = "197b621f5ab2ce29a988a280895de65b4f36b057104aec1759f80423a7f99967"
+byte_size = 55917
+path = "src/sources/works/theodoret-of-cyrus/interpretatio-epistolae-ad-galatas/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-197b621f/source.txt"
+derived_from = "artifact.theodoret-of-cyrus.interpretatio-epistolae-ad-galatas.2026-sophia-scriptura-claude.complete-english-json-488c14a5"
+transformation = "Extract the English 't' field for all 61 sections in reading order (0–6.18) from the tracked raw English JSON artifact and normalize internal whitespace within each paragraph to one UTF-8 LF-terminated physical line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

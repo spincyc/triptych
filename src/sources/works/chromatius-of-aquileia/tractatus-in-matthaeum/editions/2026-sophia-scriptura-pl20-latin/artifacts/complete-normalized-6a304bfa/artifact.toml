@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.chromatius-of-aquileia.tractatus-in-matthaeum.2026-sophia-scriptura-pl20-latin.complete-normalized-6a304bfa"
+edition_id = "edition.chromatius-of-aquileia.tractatus-in-matthaeum.2026-sophia-scriptura-pl20-latin"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "J.-P. Migne, ed., Patrologiae cursus completus, series Latina, vol. 20 (Paris, 1844–1864), cols. 328–368, printed edition is in the public domain; the digital Latin text presented by Sophia Scriptura is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). https://sophiascriptura.com/fathers/chromatius-tractatus-matthaeum/"
+rights_jurisdiction = "International"
+license = "CC-BY-SA-4.0"
+source_url = "https://sophiascriptura.com/fathers/chromatius-tractatus-matthaeum/read/"
+provenance = "Complete 67-unit Latin expression (PL 20 cols. 328–368) derived verbatim from the tracked raw Latin JSON artifact (67 published sections)."
+retrieved = "2026-12-09"
+sha256 = "6a304bfaf7f85f668abba1858abc9f25e68426de83b4d03f29866c0a80b79400"
+byte_size = 104568
+path = "src/sources/works/chromatius-of-aquileia/tractatus-in-matthaeum/editions/2026-sophia-scriptura-pl20-latin/artifacts/complete-normalized-6a304bfa/source.txt"
+derived_from = "artifact.chromatius-of-aquileia.tractatus-in-matthaeum.2026-sophia-scriptura-pl20-latin.complete-latin-json-70aa647a"
+transformation = "Extract the Latin 'o' field for all 67 sections in exact natural numerical order from the tracked raw Latin JSON artifact, split on blank-line paragraph boundaries, and normalize internal whitespace to one UTF-8 LF-terminated line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

@@ -400,7 +400,7 @@ jobs:
     if: github.ref == 'refs/heads/main'
     needs: [print-verify]
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 35
     permissions:
       pages: write
       id-token: write
@@ -412,3 +412,5 @@ jobs:
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5
+        with:
+          timeout: 1800000

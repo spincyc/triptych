@@ -1,0 +1,20 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.roman-calendar.chronography-of-354-fasti-consulares.mommsen-1892-latin.christmas-handbook-1962-hist-year-1-checked-text-f7f17c41"
+edition_id = "edition.roman-calendar.chronography-of-354-fasti-consulares.mommsen-1892-latin"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "Manuscript-derived Latin list entry and apparatus note as printed in the public-domain 1892 Mommsen edition. The checked transcription adds no editorial text to the source."
+rights_jurisdiction = "United States"
+provenance = "Print-image-checked by the HISTORY sub-lane of research lane R-TLM of the Christmas handbooks on 2026-12-09 against PDF page 72 of the exact 1892 witness (rendered at 300 dpi, the entry and the apparatus cropped). The Internet Archive text layer was used only to find the page. No source text passed through a language model between the page image and these bytes."
+retrieved = "2026-12-09"
+sha256 = "f7f17c41901e11c25d5d9d919c71f7f960f0902af5a522abc86f168e876eab80"
+byte_size = 215
+path = "src/sources/works/roman-calendar/chronography-of-354-fasti-consulares/editions/1892-mommsen-latin/artifacts/christmas-handbook-1962-hist-year-1-checked-text-f7f17c41/fasti-consulares-year-1.txt"
+derived_from = "artifact.roman-calendar.chronography-of-354-fasti-consulares.mommsen-1892-latin.christmas-handbook-1962-hist-ia-facsimile-1421d388"
+transformation = "Normalize small-cap numerals to capitals, join the entry's column continuation, keep the printed column spacing of the consular line as single spaces, and prefix each UTF-8 line with its printed page; the apparatus note keeps Mommsen's own lemma number 1 and the siglum V at its end. Italic in the apparatus is not marked."
+notes = "Line 1 is the era heading of the column, line 2 the consular year as printed (Mommsen's year number 1 p. Chr., the consuls Caesar and Paulus, and the entries Sat. XIII of the list's day and moon columns), line 3 the annotation, line 4 Mommsen's apparatus to it, which gives the line as V has it."
+indexable = true
+encoding = "utf-8"

@@ -139,14 +139,34 @@
     });
   }
 
-  function seasonOf(owner, isoDate) {
+  /**
+   * The year file's `seasons` and `ordinary_time_weeks` keep the 6 January
+   * reading. Where a territorial option reads a date otherwise (the Monday
+   * Baptism of the Lord after an Epiphany kept on 7 or 8 January is still
+   * Christmas Time), `seasons_otherwise` states that option's season and week,
+   * and a branch derived under that option takes them. With no option, or on
+   * any other date, the 6 January reading stands.
+   */
+  function otherwiseOf(owner, isoDate, option) {
+    if (!option) return null;
+    for (const span of (owner && owner.seasons_otherwise) || []) {
+      if (span.territorial === option && span.from <= isoDate && isoDate <= span.to) return span;
+    }
+    return null;
+  }
+
+  function seasonOf(owner, isoDate, option) {
+    const otherwise = otherwiseOf(owner, isoDate, option);
+    if (otherwise) return otherwise.season;
     for (const span of (owner && owner.seasons) || []) {
       if (span.from <= isoDate && isoDate <= span.to) return span.season;
     }
     return null;
   }
 
-  function weekOf(owner, isoDate) {
+  function weekOf(owner, isoDate, option) {
+    const otherwise = otherwiseOf(owner, isoDate, option);
+    if (otherwise) return otherwise.week;
     for (const span of (owner && owner.ordinary_time_weeks) || []) {
       if (span.from <= isoDate && isoDate <= span.to) return span.week;
     }
@@ -676,7 +696,7 @@
       for (const opt of runOpts) {
         const keep = (one) => opt === null || !one.territorial || one.territorial === opt;
         const set = dBase.filter(keep).map((one) => Object.assign({}, one));
-        const dSeason = seasonOf(dOwner, d);
+        const dSeason = seasonOf(dOwner, d, opt);
         const implied = impliedCandidate(rubrics, dOwner, d, dSeason, set);
         if (implied) set.unshift(implied);
         if (sourceUnsettledOn(rubrics, set).length) continue;
@@ -770,7 +790,7 @@
             const dBase = indexCandidates(year, rubrics, d).candidates
               .concat(namedArrivals(year, rubrics, dOwner, d))
               .filter(keep);
-            const dSeason = seasonOf(dOwner, d);
+            const dSeason = seasonOf(dOwner, d, simOpt);
             const implied = impliedCandidate(rubrics, dOwner, d, dSeason, dBase);
             if (implied) dBase.unshift(implied);
             blocked = isDayBlockedForTransfer(rubrics, cfg, dBase);
@@ -1539,7 +1559,7 @@
     const ceilingLocus = (rubrics.commemoration && rubrics.commemoration.ceilings || {}).locus || null;
     const impediment = rubrics.impediment || {};
     const reduction = impediment.reduction || null;
-    const season = seasonOf(owner, isoDate);
+    const season = seasonOf(owner, isoDate, option);
     const commemorates = !(rubrics.commemoration && rubrics.commemoration.exists === false);
 
     // First pass: everything that leaves the day entirely.
@@ -2241,7 +2261,7 @@
     // into a winner by continuing the derivation underneath it.
     const unsettled = (calendarRefusals || []).map((row) => Object.assign({}, row));
     const remarks = [];
-    const season = seasonOf(owner, isoDate);
+    const season = seasonOf(owner, isoDate, option);
     const absent = absencesOn(rubrics, isoDate);
 
     // A territorial branch may share the objects that came from the year file
@@ -2407,6 +2427,7 @@
     return {
       option: option,
       season: season,
+      week: weekOf(owner, isoDate, option),
       candidates: effectiveCandidates.map(function (one) {
         return {
           id: one.id,
@@ -2585,7 +2606,7 @@
             : applyVigilLookahead(year, rubrics, isoDate, inscribed.filter(keep), option));
       const set = baseSet;
       const takes = borrowed.filter(keep);
-      const implied = impliedCandidate(rubrics, owner, isoDate, season, set);
+      const implied = impliedCandidate(rubrics, owner, isoDate, seasonOf(owner, isoDate, option), set);
       if (implied) {
         // RGMR 270: the Mass agrees with the Office of the day. A day with a
         // Mass of its own — the Office of Our Lady on Saturday — takes that

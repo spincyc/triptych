@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.gregory-of-nyssa.de-beatitudinibus.2026-sophia-scriptura-claude.complete-normalized-f7f0ac96"
+edition_id = "edition.gregory-of-nyssa.de-beatitudinibus.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its English translation by Claude (Anthropic), notes, and structured data to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/gregory-nyssa-beatitudines/"
+rights_jurisdiction = "International"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/gregory-nyssa-beatitudines/read/"
+provenance = "Complete 8-unit English expression (PG 44 cols. 1193–1302) derived verbatim from the tracked raw English JSON artifact (55 published sections)."
+retrieved = "2026-12-09"
+sha256 = "f7f0ac961e6c572406063900c143a4282151d487e800d4630190647247895ddb"
+byte_size = 136974
+path = "src/sources/works/gregory-of-nyssa/de-beatitudinibus/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-f7f0ac96/source.txt"
+derived_from = "artifact.gregory-of-nyssa.de-beatitudinibus.2026-sophia-scriptura-claude.complete-english-json-5fa83c46"
+transformation = "Extract the English 't' field for all 55 Migne-page entries in numerical order (1193–1301) from the tracked raw English JSON artifact, split the 6 bridge pages (1207, 1231, 1247, 1263, 1277, 1291) at their exact 'Homily N.' headings, and join each homily's contiguous pages into one UTF-8 LF-terminated physical line (8 lines total, one per homily) without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

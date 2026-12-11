@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.origen.commentarii-in-iohannem.2026-sophia-scriptura-gcs10-greek.complete-normalized-223e0b32"
+edition_id = "edition.origen.commentarii-in-iohannem.2026-sophia-scriptura-gcs10-greek"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Erwin Preuschen, ed., Origenes Werke 4: Der Johanneskommentar, GCS 10 (Leipzig: Hinrichs, 1903), printed edition is in the public domain; the digital Greek text (First1KGreek / OpenGreekAndLatin, CTS URN urn:cts:greekLit:tlg2042.tlg005) presented on Sophia Scriptura is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). https://sophiascriptura.com/fathers/origen-ioannem/"
+rights_jurisdiction = "International"
+license = "CC-BY-SA-4.0"
+source_url = "https://sophiascriptura.com/fathers/origen-ioannem/read/"
+provenance = "Complete 2,848-section Greek expression of Origen's Commentarii in evangelium Iohannis (Preuschen GCS 10, surviving Books 1, 2, 4–5 [Philocalia], 6, 10, 13, 19, 20, 28, and 32) extracted verbatim in exact natural book.section order from the tracked raw Greek JSON artifact, one Preuschen section per UTF-8 physical line."
+retrieved = "2026-12-09"
+sha256 = "223e0b32dabe2c23fa2e8ca95078fdcb9983ec280938d8cc24ea0c8c10189a6e"
+byte_size = 1851836
+path = "src/sources/works/origen/commentarii-in-iohannem/editions/2026-sophia-scriptura-gcs10-greek/artifacts/complete-normalized-223e0b32/source.txt"
+derived_from = "artifact.origen.commentarii-in-iohannem.2026-sophia-scriptura-gcs10-greek.complete-greek-json-0235fc3c"
+transformation = "Extract the Greek 'o' field for all 2,848 Preuschen GCS 10 sections in exact natural (book, section) order from the tracked raw JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated physical line per Preuschen section without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

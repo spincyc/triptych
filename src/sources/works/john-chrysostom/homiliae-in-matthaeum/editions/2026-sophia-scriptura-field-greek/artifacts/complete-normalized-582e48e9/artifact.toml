@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-field-greek.complete-normalized-582e48e9"
+edition_id = "edition.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-field-greek"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Underlying Frederick Field, ed., Joannis Chrysostomi Homiliae in Matthaeum, 3 vols. (Cambridge: Cambridge University Press, 1839), vols. 1–2, is in the public domain in the United States; Sophia Scriptura dedicates its data, notes, and Greek transcription presentation under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/chrysostom-hom-matthaeum/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/chrysostom-hom-matthaeum/read/"
+provenance = "Complete 378-section (90-homily) published Greek expression of John Chrysostom, Homiliae in Matthaeum (Field 1839 vols. 1–2), extracted from the downloaded Sophia Scriptura text.json and verified in key inventory and natural numerical order against index.html. One physical UTF-8 line per delivered section (378 lines) without added headings or notes."
+retrieved = "2026-12-09"
+sha256 = "582e48e911c564847f21a8577171d311ecf551aa67060692fb07846ca88cc6ba"
+byte_size = 3940442
+path = "src/sources/works/john-chrysostom/homiliae-in-matthaeum/editions/2026-sophia-scriptura-field-greek/artifacts/complete-normalized-582e48e9/source.txt"
+derived_from = "artifact.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-field-greek.complete-greek-json-2a029a48"
+transformation = "Extract the Greek 'o' field for all 378 sections in natural numerical reading order from the tracked raw Greek JSON artifact and normalize internal whitespace to one UTF-8 LF-terminated physical line per section without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.john-chrysostom.in-epistulam-ad-galatas-commentarius.2026-sophia-scriptura-claude.complete-normalized-46696406"
+edition_id = "edition.john-chrysostom.in-epistulam-ad-galatas-commentarius.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura credits Claude (Anthropic) for the English translation and dedicates the translation, notes, and data to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Underlying Greek text from J.-P. Migne, Patrologia Graeca 61 (Paris, 1862), cols. 611–682, is in the public domain in the United States. https://sophiascriptura.com/fathers/chrysostom-comm-galatas/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/chrysostom-comm-galatas/read/"
+provenance = "Complete 22-section published English expression of John Chrysostom, In epistulam ad Galatas commentarius (PG 61, cols. 611–682), extracted from the downloaded Sophia Scriptura text.json and verified in key inventory and natural numerical order against index.html (22 UTF-8 LF-terminated physical lines across 22 sections grouped into 6 cohesive native passages, preserving published paragraph breaks without added headings or notes)."
+retrieved = "2026-12-09"
+sha256 = "46696406164ecd99271cd963f8e6e44a2b77edfab9881312214d8da46c965b18"
+byte_size = 204179
+path = "src/sources/works/john-chrysostom/in-epistulam-ad-galatas-commentarius/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-46696406/source.txt"
+derived_from = "artifact.john-chrysostom.in-epistulam-ad-galatas-commentarius.2026-sophia-scriptura-claude.complete-english-json-c63eadfb"
+transformation = "Extract the English 't' field for all 22 sections in natural numerical reading order from the tracked raw English JSON artifact and normalize internal whitespace within each paragraph to one UTF-8 LF-terminated physical line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

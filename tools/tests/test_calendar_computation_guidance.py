@@ -256,6 +256,9 @@ class CalendarComputationGuidanceTest(unittest.TestCase):
     self.assertIn("*Christmas handbook*", cue)
     self.assertIn(f"[Gemini](../web/gemini/{christmas_leaf}.html)", cue)
     self.assertIn(f"<!-- triptych-publication-reference: gemini:{christmas_leaf} -->", cue)
+    self.assertIn(f"[Claude](../web/claude/{christmas_leaf}.html)", cue)
+    self.assertIn(f"<!-- triptych-publication-reference: claude:{christmas_leaf} -->", cue)
+    self.assertIn(f"](../web/claude/{christmas_leaf}.html)", rows[1])
     # Non-proper tables use consistent 5-column provider structure and Celebration header on Other Masses.
     self.assertIn("| Form | ChatGPT | Claude | Gemini | Best for |", landing)
     self.assertIn("| Edition | ChatGPT | Claude | Gemini | Focus |", landing)
@@ -275,6 +278,7 @@ class CalendarComputationGuidanceTest(unittest.TestCase):
       self.assertEqual(publications[(provider, leaf)]["catalog"], "library/traditional-latin-mass.md")
       self.assertEqual(occurrences[(provider, leaf)], ["library/traditional-latin-mass.md"])
     self.assertEqual(occurrences[("gemini", christmas_leaf)], ["library/traditional-latin-mass.md"])
+    self.assertEqual(occurrences[("claude", christmas_leaf)], ["library/traditional-latin-mass.md"])
 
   def test_postconciliar_seasonal_handbooks(self):
     landing = (ROOT / "library/novus-ordo-liturgy.md").read_text()
@@ -288,6 +292,8 @@ class CalendarComputationGuidanceTest(unittest.TestCase):
     leaf = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/advent"
     self.assertIn(f"](../web/gpt/{leaf}.html)", rows[0])
     self.assertIn(f"](../web/gemini/{leaf}.html)", rows[0])
+    christmas_leaf = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"
+    self.assertIn(f"](../web/claude/{christmas_leaf}.html)", rows[1])
     self.assertNotIn("../pdf/gemini/", rows[0])
     self.assertIn("[Seasonal handbooks](#seasonal-handbooks)", landing.split("## Core", 1)[0])
     self.assertNotIn('<a id="sanctuary-pictorial-dictionaries"></a>', landing)

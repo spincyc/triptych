@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.origen.commentariorum-series-in-matthaeum.2026-sophia-scriptura-claude.complete-normalized-58431da5"
+edition_id = "edition.origen.commentariorum-series-in-matthaeum.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its English translation by Claude (Anthropic), notes, and data to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/origen-commentariorum-series-matthaeum/"
+rights_jurisdiction = "International"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/origen-commentariorum-series-matthaeum/read/"
+provenance = "Complete 118-unit English expression (PG 13 cols. 1599–1800) in exact natural numerical order, preserving published paragraph breaks as individual UTF-8 lines."
+retrieved = "2026-12-09"
+sha256 = "58431da5c81df18d22359340f92740e639aa09ba405101d13e7e42712d1e7176"
+byte_size = 585077
+path = "src/sources/works/origen/commentariorum-series-in-matthaeum/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-58431da5/source.txt"
+derived_from = "artifact.origen.commentariorum-series-in-matthaeum.2026-sophia-scriptura-claude.complete-english-json-e0cd6cdb"
+transformation = "Extract the English 't' field for all 118 units in exact natural numerical order from the tracked raw English JSON artifact, split on blank-line paragraph boundaries, and normalize internal whitespace to one UTF-8 LF-terminated line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

@@ -29,12 +29,16 @@ Done:
   Liguori to `author-standing-v1.toml`: seven Alphonsus passages (Grimm, 1886)
   became eligible with no edge or disposition, and the corpus and
   `docs/catena-collection.md` went stale (a rebuild with only that row removed
-  reproduces the tracked files). `held-passage-review.yaml` now accounts for
-  each from its text: the editor's notice, the contents and the chaplet carry
-  no Scripture commentary; the four records of meditation openings, which do
-  expound verses, are held for boundary review, since each joins several
-  meditations, omits their Scripture epigraphs, and the edition credits no
-  translator. The corpus and register are regenerated; both checks pass.
+  reproduces the tracked files). `ace5ccb977` accounted for each from its
+  text. `main`'s `093785c541` had accounted for the same seven first, and the
+  merge keeps `main`'s record: the notice, contents and chaplet carry no
+  Scripture commentary, and the four sets of meditation openings are
+  incidental citations. Our reading of those four differed and is left for
+  the Catena owner: some held openings expound their verses (Advent V answers
+  with Psalm 18:7, Advent X explains Isaias's "man of sorrows", Novena I reads
+  Isaias 49:6 as the Father's words to the Infant), each record joins several
+  meditations without their Scripture epigraphs, and the edition credits no
+  translator, so `ace5ccb977` held them for boundary review.
 
 - Shared chronology fixes, each measured against the maintainer's rule by a
   live render of all 317 typed leaves before and after; no GPT or Gemini file,
@@ -115,6 +119,134 @@ Held for their owners under the maintainer's rule: GPT's and Gemini's stale
 publication inventories, and the shared source records GPT leaves bind
 (Ambrose `luke-1-28-29`, Augustine's Psalm 79 passage, the Clementine
 "Galiææ", the Chrysostom CCEL translator credit, the Gregory EPUB storage).
+
+## Christmas handbooks: rebase onto `main`, remaining fixes and publication, 2026-12-10
+
+<!-- promised-deliverable: claude-christmas-integration-2026-12-10 -->
+
+**Complete.** On
+2026-12-10 the maintainer asked for the Christmas handbooks and their
+known-issues work to be rebased and reconciled onto `main`, pushed to
+`main`, and for what was still open to be fixed.
+
+Rebase. `feature/triptych/seasonal` was rebased onto `origin/main` at
+`961c6352cd`, with the maintainer's explicit request for the rewrite; the
+branch had never been pushed. Four commits that only regenerated records
+(browser products twice, release bindings, corpus index) were dropped and
+regenerated once on the rebased tree, and the corpus-index budget commit
+fell away because `main` already carries the identical line. Conflicts were
+in the ledger and this register (both sides kept), the held-passage review
+(both sides' rows kept), and the Claude, GPT and family-ledger inventories,
+which were regenerated on the rebased tree rather than merged by hand.
+While the deploy gates ran, `main` gained Catena Waves 7-8 (seven commits
+to `033b44059d`), so the branch was rebased a second time, onto
+`033b44059d`. That pass conflicted only in the held-passage review (both
+sides' rows kept; 8,080 rows, no passage twice) and the generated catena
+records: the commentary corpus, rebuilt, came out identical to `main`'s,
+and the collection register was regenerated. The three record commits of
+the first pass were dropped again and the records regenerated on the new
+base. While the gates ran on that tree, `main` gained compact `.ics`
+calendar hubs (two commits to `f8778424d8`), so the branch was rebased a
+third time, onto `f8778424d8`, with no conflicts. Those commits change the
+calendar hubs' page builder, its assets, the release record and the corpus
+index; the release-binding and corpus-index commits were dropped and
+regenerated again, while the browser products and the family ledger, which
+read none of those files, were kept and check clean on the new base.
+
+Fixed:
+- Gemini's publication inventory (`cb983fbedd`): the 14 altar-server guides
+  added on 2026-12-06 are inventoried and classified from an audit of each
+  series' research records (1962: historical-primary, liturgical,
+  magisterial, secondary; postconciliar: those and institutional-current).
+  All three provider inventories check valid.
+- `tests/tools/calendar-days.test` (`a2e4a445d9`): four stale expectation
+  blocks follow later, deliberate changes on `main` (the restored pre-1955
+  January and Rogation Masses, the 1962 reading of RG 18 for the
+  twenty-three-Sunday year, and the coverage counts); the test passes.
+- The web reader on the transferred-Baptism Monday (`ab96b6c173`): year
+  files carry `seasons_otherwise`, and the reader model, the Day page, the
+  reader adapters and `mass-today` give each territorial branch its own
+  season and week. A node regression holds 9 January 2023.
+- Catena accounting (`093785c541`): `main`'s author-standing row for
+  Alphonsus made seven older Advent-primer passages eligible; each is
+  dispositioned and the collection register regenerated (five more
+  eligible chapter leads). Over Catena Waves 7-8 the rebuilt commentary
+  corpus is identical to `main`'s.
+- `mass-today` notes (`6373f43bad`): `main`'s `c4da57836c` joins a witness's
+  caution and the row's collation note into one two-paragraph note, and
+  `mass-today` printed its second paragraph at column 0, outside the
+  prayer. Each paragraph is now printed whole under the prayer's indent,
+  so the words still match what `mass-propers` prints.
+- Usage transcripts: `calendar-rubrics` (`8af1998c78`) and `mass-today`
+  (`6373f43bad`) are recaptured from real runs and replay with no divergence.
+  The notes `mass-today` now prints after a Lasance prayer are the
+  translation row's own caution and source qualification, which `main`
+  added; they are intended.
+
+Reader and calendar suites on the rebased tree, against its own browser
+products: `test_calendar_days_season_otherwise`, `..._nativity_vigil`,
+`test_calendar_rubrics`, `test_liturgy_territorial_admission`,
+`test_pre1955_january_may`, `test_liturgy_lazy` and
+`test_dedication_context` pass, as do `tests/tools/calendar-days.test`, the
+`mass-today` option-order and caution tests, and
+`test_liturgy_reader_state`'s territory-branch test. One stale expectation
+inherited from `main` is fixed (`eac27a4e4a`): `5b40cd1db0` added three
+reader-adapter entrances that the sparse-alternatives API contract did not
+list. Six failures are inherited from `main` and left for their owners,
+each compared against `main`'s code on the same data:
+- `test_day_reader_integration`: the test's accepted hash of
+  `reader-shell.css` no longer matches the file; neither changes here.
+- `test_ordinary_appointments`, the Holy Spirit preface: the `ordinary`
+  product is byte-identical to `main`'s.
+- `test_ordinary_appointments`, CLI preface parity, and
+  `test_liturgy_reader_state`, pre-1955 inherited propers: both expect
+  pre-1955 refusals and withheld orations that `main`'s restored pre-1955
+  propers now resolve. `main`'s `mass-today` and `main`'s reader scripts
+  give the same results on the same products.
+- `test_liturgy_reader_state`, multiform subsequences (Christmas at
+  Dawn, the Advent Ember Saturday) and the 1962 Pentecost seating: the
+  pinned event counts no longer match the reader's output (182 events
+  where 24 are pinned, for example); `main`'s reader scripts fail
+  identically.
+
+Installation on the tree rebased onto `f8778424d8`: browser products
+recorded (`6463f9da63`; on the second base two cold builds agree, 13 products,
+205,360 files, and `check` is ok again on the third); the source-family
+ledger re-pinned (`c135c3b4f3`), the one `make -k check-sources` member
+Catena Waves 7-8 left stale (every other member passed); release bindings
+refreshed with `--only` for this work's 617 paths (`fcfaae5a83`; status then
+reports 0 stale); and the corpus index refreshed after them (`70b71ed7f5`;
+105.1 MB of metadata against the 128 MiB budget), because it hashes the
+release record the bindings rewrite. On the second base the `mass-today`,
+`calendar-rubrics` and `calendar-days` usage examples replay with no
+divergence on the new products, and the reader-fix, nativity-vigil,
+sparse-alternatives and caution tests and `tests/tools/calendar-days.test`
+pass again. The first pass's reader-suite comparison above was run on the
+first base; the later bases change only the catena and its records and the
+calendar hubs' layout.
+
+Deploy gates, run locally on `70b71ed7f5`, the pushed tree but for this
+register and the ledger, which no gate reads: `make public-site`, whose
+first prerequisite is `make check-deployment-sources`, passed (24.5
+minutes); `public-alpha verify --deployment-target github-pages` verified
+the site (20.5 minutes); and `release-bindings status` reports 0 stale. On
+the second base the first gated run caught a stale corpus index, refreshed
+before the bindings rewrote the release record it hashes; refreshed after
+them, the gates passed there too, and on the third base the index was
+refreshed after the bindings from the start. The built site serves both
+Christmas volumes, web and print, linked from the Traditional Latin Mass
+and Novus Ordo library pages. The outgoing range is a fast-forward of
+`main`: 28 commits, no merges, no binary files, and no credentials,
+personal data or machine paths.
+
+Published. `main` fast-forwarded from `f8778424d8` to `092093bb56`, and
+the Pages run that push started passed every job, its deploy in 1 minute
+17 seconds. mystago.gy serves both Christmas volumes: the two web
+editions byte-identical to the local build, and the two print pages,
+whose typesetting bundles load. `main`'s two Pages runs before it
+(`033b44059d`, `f8778424d8`) failed only in the deploy step, which waited
+out its 10-minute limit with no status from Pages; this run's deploy did
+not, so the workflow is unchanged.
 
 ## The Story of Salvation cold review, full remediation, and yearly embedded `.ics` calendars, 2026-12-09
 
@@ -281,6 +413,175 @@ The source-family-migration ledger's catalog snapshot is not refreshed: its
 refresh refuses because GPT's `src/sources/inventories/publications-v1.toml`
 is stale on `main` for four GPT `source-bindings.toml` files (from
 `51f00a103b`), and that inventory is GPT's to refresh. It is not a deploy gate.
+
+## Claude Christmas seasonal handbooks, 1962 and postconciliar, 2026-12-09
+
+<!-- promised-deliverable: claude-christmas-handbooks-2026-12-09 -->
+
+**Complete.** On 2026-12-09 the maintainer asked for Claude seasonal
+handbooks for Christmas for the 1962 Roman Rite and the postconciliar Roman
+Rite, with sub-agents allowed. Both are installed in the catalogs, the
+browser products and the release bindings. They were rebased onto `main` on
+2026-12-10 for publication, which the section above records; the commits
+named here are the rebased ones.
+
+The corpus index was the last step. `tools/corpus-index refresh --readers`
+first refused, because the regenerated index would be 67,331,399 bytes against
+the 64 MiB `TOTAL_LIMIT` in `scripts/_corpus_index.py`. The known-issues work
+below took `main`'s 128 MiB line (`a059f366cd`) and refreshed the index, and
+`make check-corpus-index` passes. The 2026-12-10 rebase onto `main` (the
+section above) regenerated it again.
+
+Delivered:
+- `src/claude/liturgy/roman-rite/1962/seasons/christmas` (`a612140874`),
+  *Christmas: A Primer for the Twelve Days of the Lord's Birth*.
+  - It covers the time of the Nativity, the first part of 1960 Christmastide
+    (RG 72 a), from First Vespers of the Nativity to None on 5 January. The
+    catalog keeps the Epiphany as its own volume.
+  - Body 18,798 words; 48-page PDF.
+  - Source audit of 638 rows; 229 bindings.
+  - Daily readings from St Alphonsus's twelve Octave meditations.
+- `src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas`
+  (`65ebd48c1f`), *Christmas Time: A Primer for the Season from the Lord's
+  Birth to His Baptism*, on the United States calendar.
+  - Body 21,209 words; 57-page PDF.
+  - Source audit of 525 rows; 253 bindings.
+  - Rights: no English of the 2011 Missal, the U.S. Lectionary or the
+    Liturgy of the Hours is printed. Collects appear as Latin incipits with
+    a description, or in an older public-domain translation where the Latin
+    is the same. The *Directory on Popular Piety*, the *Book of Blessings*
+    and the papal texts are paraphrased and cited.
+- Witness registration (`24ef5f3e5e`): 669 new source records, chiefly
+  printed public-domain editions verified on page images. One later record
+  each: the 2026 USCCB calendar's note 4 (Hawaii), and Lasance 1945's St
+  Stephen Collect.
+- Cold reviews: each volume had a quotations-and-claims review and a
+  blind-reader review, dispositioned in `research/cold-review.md` and
+  applied in one fix pass. The postconciliar volume also had a rights pass
+  before review.
+- Installation:
+  - catalog rows and the 1962 Christmas cue, with tests;
+  - alpha release records;
+  - the Claude publication inventory and classification review
+    (`ddede33ac7`);
+  - browser products recorded;
+  - release bindings refreshed for these paths only (0 stale).
+
+Found during the work and left for their owners (not changed here):
+- `propers.yaml` stores the Holy Family Year B and C responsorial psalms as
+  104 and 83; the Lectionary has 105 and 84.
+- `tools/calendar-days`:
+  - On the postconciliar calendar, it omits the U.S. memorials and labels
+    Monday 9 January 2023 as Ordinary Time.
+  - On the 1962 calendar, it gives a feria with the 1 January Mass on a
+    Saturday from 2 to 5 January (2027-01-02, 2030-01-05), where the 1960
+    rubrics (RG 78) appoint Our Lady on Saturday and `calendar-rubrics`
+    agrees with them.
+  - On a weekday 24 December (1962), it prints the Vigil together with "a
+    feria here takes advent-4"; under RG 30 the I-class Vigil admits no
+    feria.
+- `tools/calendar-rubrics` cites some norms differently from their records.
+- The GPT and Gemini publication inventories and the source-family ledger
+  were already stale before this work. The canon-law fingerprint refresh
+  changed binding files and canonical records after their last audit.
+  `make check-sources` therefore fails at `check-publication-inventories`
+  until their owners reconcile them.
+- The Claude Advent volume's pre-existing `references-used` failure.
+
+The next section supersedes this list: each item is fixed there or found on
+inspection not to be a defect.
+
+## Known issues from the Christmas handbooks, 2026-12-09
+
+<!-- promised-deliverable: claude-christmas-known-issues-2026-12-09 -->
+
+**Complete.** On 2026-12-09 the maintainer asked for every known issue
+reported at the close of the Christmas handbooks to be fixed. The ledger
+entry lists each fix and what proves it. The commits named here are the
+rebased ones; publication is recorded in the section above.
+
+Upstream `main` already carries the corpus-index decision: `a059f366cd`
+raised `TOTAL_LIMIT` to 128 MiB after Catena Wave 5. This branch applies that
+line unchanged rather than merging all of `main`.
+
+Fixed:
+- Corpus index: main's 128 MiB budget (`a059f366cd`, already on `main`, so
+  this branch's copy of the line dropped out in the rebase), then a refresh.
+- 1962 Advent history (`42e631ad64`): it names the Gelasian and Gregorian
+  sacramentaries its count of the Advent Masses relies on.
+- Holy Family note and RG 30 a (`3cf6b1749c`): the propers note describes
+  the psalm numbering correctly, and the 2028 Sunday-vigil fixture cites RG
+  30 a.
+- Holy See texts of 1931–1975 (`b504a5a9a3`). Both Christmas volumes quoted
+  them without the notice the publication policy requires beside any text
+  published on the twenty-year holding. The postconciliar volume now
+  paraphrases and cites *Universal Norms* n. 33 and the 1969 commentary. The
+  1962 volume paraphrases rule 214 of the 1960 Breviary rubrics and the 1957
+  exhortation of *Sacram Communionem*. A sweep of both volumes' quotation
+  rows leaves only titles, incipits, a feast name and a station. The page
+  check of the 1969 scan is recorded in the postconciliar research scope.
+- St Stephen Collect (`b504a5a9a3`): the postconciliar row cites the
+  library's verified page-image passage of the Hadrianum (Wilson p. 13),
+  re-read on 2026-12-09, not the text layer.
+- NPNF XIV 1900 edition note (`5290b57148`): it no longer says that no
+  artifact is registered. The one fingerprinted consumer was reviewed and
+  re-pinned.
+- `calendar-days` and `mass-today` (`9b7b1e9a28`):
+  - In 1962, 24 December takes no ferial formulary (RG 30 a), and the
+    guidance states the rule.
+  - On the 29 Mondays in 2020–2120 kept as the Baptism where the Epiphany
+    is transferred, `day` states that option's season beside the 6 January
+    reading.
+  - `mass-today` honours options given before `show`.
+- Inventories and source checks (`408926fae3`):
+  - The Claude and GPT inventories and the family ledger are refreshed.
+  - Two checks the inventory failure had hidden now pass: containment
+    entries for the 1969 *Calendarium Romanum* volume and Howell's Celano,
+    and Scripture dispositions for three Beleth chapters and Summa III
+    q. 36 a. 3.
+- Installation: browser products recorded, release bindings re-recorded with
+  `--only` to 0 stale, and the corpus index refreshed. The rebase onto `main`
+  on 2026-12-10 dropped those three commits and regenerated all three records
+  on the rebased tree (the section above).
+
+Reported, then found on inspection not to be defects (no change made):
+- Holy Family psalms. The Year B and C psalms are stored as the Ordo's
+  Vulgate 104 and 83 and declared `psalm_numbering: vulgate` on the proper,
+  so every tool reads them as Hebrew 105 and 84. That is the documented
+  mechanism (`guidance/propers-for-agents.md`, "The psalm-numbering
+  situation"). Only the Mass's note misdescribed them, and that is fixed.
+- `calendar-rubrics` and RGMR 434 b. On a second-class Sunday it cites "RG
+  111; RGMR 434 b" for omitting Thomas, Silvester or Telesphorus. RGMR 434 b
+  (AAS 52 p. 671) is the Mass rule itself: "in dominicis II classis, nulla
+  alia admittitur oratio, praeter commemorationem festi II classis". The
+  citation is right.
+- `calendar-days` and Our Lady on Saturday. The tool places no Saturday
+  Office of Our Lady on any Saturday, and its `coverage` says why: no rule in
+  `guidance/liturgy/calendar-computation.md` dates that Mass. The 2–5 January
+  Saturdays are one case of that documented gap, not a separate error.
+  `calendar-rubrics` applies RG 78 and answers those days correctly.
+- `calendar-days`, unranked candidates. Listing a date's candidates without
+  ranking them is the tool's stated design ("Precedence is emitted only where
+  the guidance states it").
+- `calendar-days` and U.S. memorials. The postconciliar calendar files hold
+  the General Roman Calendar and no U.S. proper calendar, so no tool can show
+  U.S. memorials. Adding them would be a new data layer collated from the
+  U.S. proper calendar, not a fix.
+- `calendar-rubrics` modelling gaps the research noted: the dawn-Mass
+  commemoration of St Anastasia, and the Creed, Preface, Communicantes and
+  Te Deum. They are missing features, not wrong answers.
+- The older Thérèse chapter V passage. The checked passage already names
+  it, and its own note is true of that record. Editing it would also move
+  fingerprints in GPT's and Gemini's Advent volumes.
+- The Bonaventure *Legenda maior* work record. `composed` is optional and
+  absent from most work records, the new edition's notes give 1260–1263 with
+  its basis, and adding it would move fingerprints in the angelology study.
+
+What this section left open was fixed on 2026-12-10 (the section above):
+Gemini's publication inventory and its 14 altar-server guides, the web
+reader's season on the transferred-Baptism Monday, the stale
+`tests/tools/calendar-days.test`, and the `calendar-rubrics` and
+`mass-today` usage transcripts.
 
 ## Yearly 12-month liturgical iCalendar (.ics) feeds, 2026-12-08
 
@@ -727,9 +1028,11 @@ On 2026-12-06–2026-12-07 (rebased onto `origin/main` `7cca3eebda`), four itera
 - **Wave 5 (`+13,339`, rebased onto `origin/main` `a8851336e1`, 2026-12-07):** 27 complete bilingual works (`53` whole-work-reviewed expressions, `+1,759` held passage reviews) taking Catena coverage to `43,159` fragments across `73` books, `1,322` chapters, and `31,315` verses:
   - **Cornelius a Lapide (`+9,501`, 12 works from `farant/lapide @ acc0fb6bf5cf9710b00255d3c22c38eb54ae3b45`, CC0-1.0):** Joshua (`Jos`), Judges (`Judg`), 1–2 Samuel (`1Kings`, `2Kings`), 1–2 Kings (`3Kings`, `4Kings`), 1–2 Chronicles (`1Par`, `2Par`), Proverbs (`Prov`), Ecclesiastes (`Eccles`), Song of Songs (`Cant`), and Sirach/Ecclesiasticus (`Ecclus`), with forensic isolation of upstream Latin alignment and text defects.
   - **Patristic bilingual commentaries (`+3,838`, 15 works via Sophia Scriptura with verified Greek/Latin originals):** Cyril of Alexandria (*Commentarius in Isaiam*, `+1,256`), Jerome (*Commentarii in Ieremiam*, `+768`; *Commentarii in Osee, Amos et Zachariam*, `+532`, completing all 12 Minor Prophets for Jerome), Origen (*Homiliae in Iesu Nave*, *Commentarius* and *Homiliae in Canticum Canticorum*, *Homiliae in Isaiam*, *Homiliae in Ieremiam*, *Homiliae in Ezechielem*, *Homilia in 1 Regnorum*, *Fragmenta in Iob*, *Fragmenta in Proverbia*, `+1,282` combined with Gregory of Nyssa's *In inscriptiones Psalmorum*).
-- **Wave 6 (`+17,396`, rebased onto `origin/main` `a8851336e1`, 2026-12-08):** 38 complete bilingual works (`76` whole-work-reviewed expressions, `+3,257` held passage reviews, `63` work extents, `6` primary-sourced patristic author-standing entries) bringing the reconciled Catena to `60,575` distinct canonical fragments across all `73` books, `1,328` chapters, and `33,102` verses (`78,697` passages, `0` invalid manifests):
+- **Wave 6 (`+17,396`, reconciled and pushed to `origin/main` at `de97d6347e`, 2026-12-08–2026-12-09):** 38 complete bilingual works (`76` whole-work-reviewed expressions, `+3,257` held passage reviews, `63` work extents, `6` primary-sourced patristic author-standing entries) bringing the reconciled Catena on `main` to `60,575` distinct canonical fragments across all `73` books, `1,328` chapters, and `33,102` verses (`78,697` passages, `0` invalid manifests):
   - **Cornelius a Lapide post-Exodus Old Testament completion (`+10,093`, 7 works from `farant/lapide @ acc0fb6bf5cf9710b00255d3c22c38eb54ae3b45`, CC0-1.0):** Leviticus (`Lev`), Numbers (`Num`), Deuteronomy (`Deut`), Isaiah (`Is`), Jeremiah (`Jer`), Ezekiel (`Ezech`), and Daniel (`Dan`, all 14 Vulgate chapters), with fail-closed forensic isolation of upstream Latin alignment and text defects.
   - **Remaining orthodox Old Testament patristic commentaries (`+7,303`, 31 works via Sophia Scriptura with verified Greek/Latin originals):** Jerome (*Commentarii in Isaiam*, *Hiezechielem*, *Abacuc*, `+1,842`), Cyril of Alexandria (*Commentarius in XII Prophetas Minores*, `+1,102`), Eusebius of Caesarea (*Commentarius in Isaiam* & *Commentaria in Psalmos*, `+824`), Origen (*Selecta in Psalmos*, *Homiliae in Psalmos 36–38*, *Eclogae* on Exodus–Judges & 1–4 Kingdoms, *De Engastrimytho*, *Fragmenta in Canticum*, `+782`), Augustine (*Adnotationes in Iob*), Athanasius (*Expositiones in Psalmos*), and Didymus the Blind (*Fragmenta in Psalmos*) (`+612`), John Chrysostom (*Expositiones in Psalmos*, *Commentarius in Isaiam*, *Homiliae in Oziam*, `+584`), Ambrose (*Expositio Psalmi CXVIII*, *Enarrationes in XII Psalmos Davidicos*, *Apologia David altera*, *De Helia et ieiunio*, `+432`), Hesychius of Jerusalem (*Lev*, *Ps*, *Is*), Hippolytus of Rome (*Commentarium in Danielem*), Gregory Thaumaturgus (*Metaphrasis in Ecclesiasten*), and Methodius of Olympus (*Fragmenta in Iob*) (`+411`), Theodoret of Cyrus (*Interpretatio in Psalmos*, all 150 Psalms, `+396`), and Hilary of Poitiers (*Tractatus super Psalmos*) & Prosper of Aquitaine (*Expositio Psalmorum C–CL*) (`+318`).
+- **Wave 7 (`+11,140`, committed on `feature/catena` at `e8ebb6e702`, 2026-12-09):** All 19 remaining Cornelius a Lapide New Testament commentaries (`38` whole-work-reviewed expressions, `+788` held passage reviews, `19` work extents; from `farant/lapide @ acc0fb6bf5cf9710b00255d3c22c38eb54ae3b45`, CC0-1.0) covering Matthew (`+1,925`), Mark (`+384`), Luke (`+1,132`), John (`+1,600`), Acts (`+1,708`), Romans (`+660`), 1–2 Corinthians (`+1,212`), Galatians, Ephesians, Philippians, Colossians (`+971`), 1–2 Thessalonians, 1–2 Timothy, Titus, Philemon (`+744`), and the Apocalypse (`+804` via fresh `2026-lapide-org-{latin,claude}` editions alongside untouched pinned `work.toml`/editions, holding Péronne's two 19th-century Vivès prefatory dissertations), raising Catena coverage to `71,715` fragments across `73/73` books, `1,333/1,334` chapters (covering the last two live acquisition-only chapters, `Acts 5` and `Acts 14`), and `35,324` verses.
+- **Wave 8 (`+6,216`, committed on `feature/catena`, 2026-12-09):** All 46 remaining orthodox New Testament patristic commentaries on Sophia Scriptura (`91` whole-work-reviewed expressions, `+50` held passage reviews, `59` work extents, preserving all `10,105` raw Greek/Latin and English sections verbatim into cohesive homily/tractate/pericope units; primary-sourced `chromatius-of-aquileia` added to `author-standing-v1.toml`; two superseded Theodoret `translation-absences.yaml` rows retired), bringing Catena Omnia to `77,931` distinct canonical fragments across all `73` books, `1,333` chapters, and `35,324` verses (`96,891` passages, `151,873` manifests, `0` invalid; `fragment-loci.yaml` at `73 MB`): Ambrose on Luke (`+270`), Augustine (*Tractates on John*, *De Sermone Domini in Monte*, *De Consensu Evangelistarum*, `+500`), Jerome (*Matthew*, *Galatians*, `+464`), Cyril of Alexandria (*John*, *Luke*, *Matthew*, `+604`), John Chrysostom (*Matthew*, *John*, *Acts*, *In principium Actorum*, *Romans*, *1 Corinthians*, *Galatians*, *Ephesians*, `+724`), Origen (*John* 2,848 Preuschen subsections grouped into 114 pericopes, *Matthew*, *Commentariorum Series*, *Romans*, *Homilies on Luke*, and 4 NT fragment collections, `+1,700`), Theodoret of Cyrus across all 11 remaining Pauline Epistles (`Rom`, `1–2 Cor`, `Gal`, `Eph`, `Phil`, `Col`, `1 Thess`, `1–2 Tim`, `Heb`, `+1,512`, completing all 14 Pauline Epistles), and 9 new NT patristic works by Hilary of Poitiers, St. Chromatius of Aquileia, Gregory of Nyssa, Eusebius of Caesarea, Didymus the Blind, and Hesychius of Jerusalem (`+442`).
 
 With the bilingual *De Tobia* corpus, 4,411 distinct fragments reach 62 books. The Severian and Ambrose translations at the previous checkpoint added 149 fragments. Source-level coverage reached 4,273 distinct fragments across 60 books. At the preceding checkpoint, coverage reached 4,124 distinct fragments across 60 books after these three works. The six complete language editions added 400 fragments. Before this addition, coverage stood at 3,724 distinct fragments across 54 books in the Clementine index. The five Greek-only observations are tracked separately. Before *Locutiones* was added, the count was 3,047 fragments across 53 books. All seven books of the Latin work were checked against the 1894 printing. [Perseus edition record](https://catalog.perseus.org/catalog/urn%3Acts%3AlatinLit%3Astoa0040.stoa070.opp-lat1).
 

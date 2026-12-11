@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-claude.complete-normalized-51f21d5d"
+edition_id = "edition.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its English translation by Claude (Anthropic), notes, and structured data to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Translated from the published Latin text of J.-P. Migne, Patrologiae cursus completus, series Latina, vol. 35 (Paris, 1841), cols. 1379–1976 (Benedictine text of the Maurists). https://sophiascriptura.com/fathers/augustine-tractatus-ioannem/"
+rights_jurisdiction = "International"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/augustine-tractatus-ioannem/read/"
+provenance = "Complete 124-tractate, 1,122-section English expression of Augustine's In Iohannis evangelium tractatus CXXIV (PL 35 cols. 1380–1975, sections 1.1–124.8) extracted verbatim from the tracked raw English JSON artifact, one section per UTF-8 physical line."
+retrieved = "2026-12-09"
+sha256 = "51f21d5d01775442191b745a90a6597ec40d7bc1edf6d891c3301abf0387b3cc"
+byte_size = 1953255
+path = "src/sources/works/augustine/in-iohannis-evangelium-tractatus/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-51f21d5d/source.txt"
+derived_from = "artifact.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-claude.complete-english-json-e9769a1d"
+transformation = "Extract the English 't' field for all 1,122 sections across Tractates 1–124 (1.1–124.8) in exact ascending (tractate, section) order from the tracked raw JSON artifact and normalize internal horizontal whitespace to one UTF-8 LF-terminated physical line per section without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

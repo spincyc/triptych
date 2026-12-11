@@ -304,8 +304,13 @@
     const missal = currentMissal();
     const meta = [];
     if (missal) meta.push(missal.edition || missal.label);
-    if (derived.season) meta.push(T.titleCase(derived.season));
-    if (derived.week) meta.push('Week ' + derived.week);
+    // The head names the first branch's celebration, so it names that
+    // branch's season and week: under a transferred Epiphany the Monday
+    // Baptism of the Lord is still Christmas Time.
+    const season = first && first.season !== undefined ? first.season : derived.season;
+    const week = first && first.week !== undefined ? first.week : derived.week;
+    if (season) meta.push(T.titleCase(season));
+    if (week) meta.push('Week ' + week);
     const cycle = derived.liturgicalYear && derived.liturgicalYear.lectionary;
     if (cycle) meta.push('Lectionary ' + cycle.sunday + '/' + cycle.weekday);
     celebrationMeta.textContent = meta.concat(T.bibleMeta(bible)).join(' · ');

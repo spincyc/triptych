@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.theodoret-of-cyrus.interpretatio-epistolae-ad-colossenses.2026-sophia-scriptura-claude.complete-normalized-7bf0db99"
+edition_id = "edition.theodoret-of-cyrus.interpretatio-epistolae-ad-colossenses.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its English translation by Claude (Anthropic), structured data, and notes to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/theodoret-interpretatio-colossenses/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/theodoret-interpretatio-colossenses/read/"
+provenance = "Complete 36-section published English expression of Theodoret of Cyrus on Colossians (sections 0 through 4.18, PG 82), extracted from the downloaded Sophia Scriptura JSON in exact reading order verified against index HTML. One UTF-8 LF-terminated physical line per paragraph (54 lines across 36 sections) without added modern headings or notes."
+retrieved = "2026-12-09"
+sha256 = "7bf0db99ebec49077bda57243e4efb79a6978a323655783728b5968f438093c4"
+byte_size = 45365
+path = "src/sources/works/theodoret-of-cyrus/interpretatio-epistolae-ad-colossenses/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-7bf0db99/source.txt"
+derived_from = "artifact.theodoret-of-cyrus.interpretatio-epistolae-ad-colossenses.2026-sophia-scriptura-claude.complete-english-json-e5a2dc2e"
+transformation = "Extract the English 't' field for all 36 sections in reading order (0–4.18) from the tracked raw English JSON artifact and normalize internal whitespace within each paragraph to one UTF-8 LF-terminated physical line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true

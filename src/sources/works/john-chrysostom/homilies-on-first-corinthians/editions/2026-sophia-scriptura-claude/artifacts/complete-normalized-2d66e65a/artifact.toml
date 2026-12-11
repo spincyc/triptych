@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.john-chrysostom.homilies-on-first-corinthians.2026-sophia-scriptura-claude.complete-normalized-2d66e65a"
+edition_id = "edition.john-chrysostom.homilies-on-first-corinthians.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura credits Claude (Anthropic) for the English translation and dedicates the translation, notes, and data to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Underlying Greek text from J.-P. Migne, Patrologia Graeca 61 (Paris, 1862), cols. 9–382, is in the public domain in the United States. https://sophiascriptura.com/fathers/chrysostom-hom-1-corinthios/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/chrysostom-hom-1-corinthios/read/"
+provenance = "Complete 187-section published English expression of John Chrysostom, Homiliae in epistulam I ad Corinthios (PG 61, cols. 9–382), extracted from the downloaded Sophia Scriptura text.json and verified in key inventory and natural numerical order against index.html (187 UTF-8 LF-terminated physical lines across 187 sections grouped into 45 cohesive native passages, preserving published paragraph breaks without added headings or notes)."
+retrieved = "2026-12-09"
+sha256 = "2d66e65aec5a50f2ecddf92822c0f3a4129a71207e333e14f57e68a844bb0223"
+byte_size = 1194085
+path = "src/sources/works/john-chrysostom/homilies-on-first-corinthians/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-2d66e65a/source.txt"
+derived_from = "artifact.john-chrysostom.homilies-on-first-corinthians.2026-sophia-scriptura-claude.complete-english-json-bd531ddb"
+transformation = "Extract the English 't' field for all 187 sections in natural numerical reading order from the tracked raw English JSON artifact and normalize internal whitespace within each paragraph to one UTF-8 LF-terminated physical line per paragraph without altering words or punctuation."
+encoding = "utf-8"
+indexable = true
