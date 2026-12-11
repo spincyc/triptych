@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate and verify yearly Story of Salvation reading-plan iCalendar (.ics) feeds.
+"""Generate and verify yearly reading-plan iCalendar (.ics) feeds.
 
 Usage: reading-plan-ics {check,day,generate} [OPTIONS]
 
@@ -49,6 +49,12 @@ EXAMPLES = {
             ),
             "verifies RFC 5545 CRLF serialization, 75-octet folding, 7,600-char event caps, and 1 MB Google Calendar bounds",
         ),
+        Example(
+            "tools/reading-plan-ics check --first 2027 --last 2027 --json",
+            (
+                "{\"edition\":\"Douay-Rheims (Challoner)\",\"feeds\":[{\"feed\":\"landmarks\",\"google_safe\":true,\"max_bytes\":273226,\"max_desc_chars\":7568,\"mode\":\"embedded\",\"quarter\":null,\"split_days_per_year\":3,\"tier\":\"landmarks\",\"total_events\":51,\"years\":1},{\"feed\":\"story\",\"google_safe\":true,\"max_bytes\":737951,\"max_desc_chars\":7596,\"mode\":\"embedded\",\"quarter\":null,\"split_days_per_year\":16,\"tier\":\"story\",\"total_events\":136,\"years\":1},{\"feed\":\"full-account-q1\",\"google_safe\":true,\"max_bytes\":552394,\"max_desc_chars\":7577,\"mode\":\"embedded\",\"quarter\":1,\"split_days_per_year\":15,\"tier\":\"full-account\",\"total_events\":105,\"years\":1},{\"feed\":\"full-account-q2\",\"google_safe\":true,\"max_bytes\":640676,\"max_desc_chars\":7570,\"mode\":\"embedded\",\"quarter\":2,\"split_days_per_year\":21,\"tier\":\"full-account\",\"total_events\":112,\"years\":1},{\"feed\":\"full-account-q3\",\"google_safe\":true,\"max_bytes\":679388,\"max_desc_chars\":7595,\"mode\":\"embedded\",\"quarter\":3,\"split_days_per_year\":28,\"tier\":\"full-account\",\"total_events\":120,\"years\":1},{\"feed\":\"full-account-q4\",\"google_safe\":true,\"max_bytes\":657408,\"max_desc_chars\":7594,\"mode\":\"embedded\",\"quarter\":4,\"split_days_per_year\":24,\"tier\":\"full-account\",\"total_events\":116,\"years\":1},{\"feed\":\"full-account\",\"google_safe\":false,\"max_bytes\":2526525,\"max_desc_chars\":7595,\"mode\":\"embedded\",\"quarter\":null,\"split_days_per_year\":88,\"tier\":\"full-account\",\"total_events\":453,\"years\":1},{\"feed\":\"full-account-links\",\"google_safe\":true,\"max_bytes\":259358,\"max_desc_chars\":431,\"mode\":\"links\",\"quarter\":null,\"split_days_per_year\":0,\"tier\":\"full-account\",\"total_events\":365,\"years\":1}],\"first\":2027,\"last\":2027,\"status\":\"ok\",\"v\":1}",
+            ),
+        ),
     ),
     "day": (
         Example(
@@ -56,6 +62,12 @@ EXAMPLES = {
             (
                 "The Story of Salvation -- Landmarks (landmarks) -- 2027-01-01",
                 "  Story of Salvation (1/48): Creation and the seventh day -- Genesis 1:1-2:3",
+            ),
+        ),
+        Example(
+            "tools/reading-plan-ics day --date 2027-01-01 --feed full-account-links --json",
+            (
+                "{\"calendars\":[{\"events\":[{\"categories\":\"STORY-OF-SALVATION,FULL-ACCOUNT\",\"cited\":\"Genesis 1:1-2:3\",\"date\":\"2027-01-01\",\"description\":\"Track: The Full Account (Reading 1 of 365)\\nPeriod: Primeval History\\nPassage: Genesis 1:1-2:3\\n\\nNote:\\nThe first lesson of the Easter Vigil in the Postconciliar Roman Missal (1970). God creates by his word, beholds all things as very good, and blesses the seventh day.\\n\\nRead online (all 7 translations & Catena commentary): https://mystago.gy/scripture/track.html#tier=full-account&reading=1\",\"order\":1,\"part\":1,\"parts\":1,\"period_label\":\"Primeval History\",\"step\":1,\"summary\":\"Story of Salvation (1/365): Creation and the seventh day — Genesis 1:1-2:3\",\"title\":\"Creation and the seventh day\",\"total_steps\":365,\"uid\":\"story-of-salvation-full-account-links-20270101-r1@mystago.gy\",\"url\":\"https://mystago.gy/scripture/track.html#tier=full-account&reading=1\"}],\"feed\":\"full-account-links\",\"tier\":\"full-account\",\"tier_label\":\"The Full Account\"}],\"date\":\"2027-01-01\",\"status\":\"ok\",\"v\":1}",
             ),
         ),
     ),
@@ -67,6 +79,12 @@ EXAMPLES = {
                 "  landmarks-2027.ics\t51 events\t273226 bytes",
             ),
             "writes RFC 5545 CRLF .ics files into an untracked directory",
+        ),
+        Example(
+            "tools/reading-plan-ics generate --feed full-account-links --first 2027 --last 2027 --out .scratch/example-rp-ics --json",
+            (
+                "{\"files\":[{\"bytes\":259358,\"events\":365,\"feed\":\"full-account-links\",\"file\":\"full-account-links-2027.ics\",\"tier\":\"full-account\",\"year\":2027}],\"files_written\":1,\"first\":2027,\"last\":2027,\"status\":\"ok\",\"v\":1}",
+            ),
         ),
     ),
 }

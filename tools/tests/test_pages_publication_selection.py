@@ -34,6 +34,8 @@ SOURCE_COMMANDS = {
     ("tools/tpt", "check-calendar-masses"),
     ("tools/tpt", "mass-propers", "structure", "--check"),
     ("tools/tpt", "calendar-rubrics", "check"),
+    ("tools/tpt", "calendar-ics", "check"),
+    ("tools/tpt", "reading-plan-ics", "check"),
     ("tools/tpt", "mass-ordinary", "check"),
     ("-m", "unittest", "tools.tests.test_generated_proper_chronology_freshness", "-v"),
     ("-m", "unittest", "tools.tests.test_generated_documents_freshness", "-v"),
