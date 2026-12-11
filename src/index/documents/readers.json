@@ -1,5 +1,5 @@
 {
- "generation_commit": "dd62110c28249ddadae794a40f11573756150e77",
+ "generation_commit": "0839a0d5038c0d8287ba75714842a94e5b9bb14e",
  "readers": {
   "claude/articles/canon-law/clerical-celibacy-chastity-and-continence": {
    "canonical": "articles/canon-law/clerical-celibacy-chastity-and-continence",
@@ -8810,6 +8810,156 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "The Illustrated Dictionary of the Postconciliar Roman Sanctuary: Sacristan Visual Dictionary"
+  },
+  "gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc",
+    "eligibility": "eligible",
+    "inspected": "2026-12-11",
+    "inspected_by": "gemini (gemini-4-neon, post-acceptance remediation blind cold web-review + PC-G03 alignment)",
+    "inspection": "Independent blind cold remediation review (2026-12-10, PASS, 0 blocking findings) verified the updated canonical expansive study conversion and headless Chromium rendering at 1280px desktop and 390px narrow viewports (computed padding-inline-end 38.4px on all 9 chapter TOC links, 0px overlap against disclosure triangles, 0 horizontal overflow; 12/12 monospace \\bid branch codes; proper left single opening quote in article 'David, King,'; inline English gloss for Per Dominum.). Upon aligning the leaf from pre-merge provisional PC-G01 to canonical origin/main PC-G03 (c9eb0421a4: PC-G03-ABC, Ps 98:1, 2-3ab, 3cd-4, neutral Is. 61:10 orientation caption, amended orientation-v4 reader forms, and shared publication-reader.css TOC caret padding), two-pass canonical web conversion passed byte-identically (571 lines, 21,216 words, 138,579 bytes; sha256:dbc9ee95d479fb85cbb34ea0191cce651af63f1c814bfa4d1595e6d18ae5c036) with all 12 monospace pc-g03-abc-* branch codes, article 'David, King,', neutral Entrance Antiphon caption, and Ps 98:1, 2-3ab, 3cd-4 verified. Synthesis and homily companion readers remain converter-verified only.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-09",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/main.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc",
+   "edition": "main",
+   "entrypoint": "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc",
+   "kind": "proper-postconciliar",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The Immaculate Conception of the Blessed Virgin Mary: Expansive Study"
+  },
+  "gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc-homily": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc",
+    "eligibility": "eligible",
+    "inspected": "2026-12-11",
+    "inspected_by": "gemini (gemini-4-neon, post-acceptance remediation blind cold web-review + PC-G03 alignment)",
+    "inspection": "Independent blind cold remediation review (2026-12-10, PASS, 0 blocking findings) verified the updated canonical expansive study conversion and headless Chromium rendering at 1280px desktop and 390px narrow viewports (computed padding-inline-end 38.4px on all 9 chapter TOC links, 0px overlap against disclosure triangles, 0 horizontal overflow; 12/12 monospace \\bid branch codes; proper left single opening quote in article 'David, King,'; inline English gloss for Per Dominum.). Upon aligning the leaf from pre-merge provisional PC-G01 to canonical origin/main PC-G03 (c9eb0421a4: PC-G03-ABC, Ps 98:1, 2-3ab, 3cd-4, neutral Is. 61:10 orientation caption, amended orientation-v4 reader forms, and shared publication-reader.css TOC caret padding), two-pass canonical web conversion passed byte-identically (571 lines, 21,216 words, 138,579 bytes; sha256:dbc9ee95d479fb85cbb34ea0191cce651af63f1c814bfa4d1595e6d18ae5c036) with all 12 monospace pc-g03-abc-* branch codes, article 'David, King,', neutral Entrance Antiphon caption, and Ps 98:1, 2-3ab, 3cd-4 verified. Synthesis and homily companion readers remain converter-verified only.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-09",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/homily.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc-homily",
+   "edition": "homily",
+   "entrypoint": "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc-homily",
+   "kind": "proper-postconciliar",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The Immaculate Conception of the Blessed Virgin Mary: Homily"
+  },
+  "gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc-synthesis": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc",
+    "eligibility": "eligible",
+    "inspected": "2026-12-11",
+    "inspected_by": "gemini (gemini-4-neon, post-acceptance remediation blind cold web-review + PC-G03 alignment)",
+    "inspection": "Independent blind cold remediation review (2026-12-10, PASS, 0 blocking findings) verified the updated canonical expansive study conversion and headless Chromium rendering at 1280px desktop and 390px narrow viewports (computed padding-inline-end 38.4px on all 9 chapter TOC links, 0px overlap against disclosure triangles, 0 horizontal overflow; 12/12 monospace \\bid branch codes; proper left single opening quote in article 'David, King,'; inline English gloss for Per Dominum.). Upon aligning the leaf from pre-merge provisional PC-G01 to canonical origin/main PC-G03 (c9eb0421a4: PC-G03-ABC, Ps 98:1, 2-3ab, 3cd-4, neutral Is. 61:10 orientation caption, amended orientation-v4 reader forms, and shared publication-reader.css TOC caret padding), two-pass canonical web conversion passed byte-identically (571 lines, 21,216 words, 138,579 bytes; sha256:dbc9ee95d479fb85cbb34ea0191cce651af63f1c814bfa4d1595e6d18ae5c036) with all 12 monospace pc-g03-abc-* branch codes, article 'David, King,', neutral Entrance Antiphon caption, and Ps 98:1, 2-3ab, 3cd-4 verified. Synthesis and homily companion readers remain converter-verified only.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-09",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/proper-components.toml",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc-synthesis",
+   "kind": "proper-postconciliar",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The Immaculate Conception of the Blessed Virgin Mary: Concise Study"
   },
   "gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s01-first-sunday-of-advent-year-b": {
    "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s01-first-sunday-of-advent-year-b",
