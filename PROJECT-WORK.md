@@ -77,6 +77,15 @@ checked against their witnesses. The 44 annotation tests passed. The four
 query examples matched their current captures, and the ten outstanding CLI
 transcript differences reproduced at the starting revision.
 
+After the chronology correction the researcher and independent reviewer
+reproduced all eighteen rows. The full study’s corrected appendix matched
+the independent projection. Source review accepted the full study, and
+the reviewer of the 3,882-word concise study checked both its source and
+HTML with no findings. The revised 1,042-word homily distinguishes Cyril’s
+Psalm 85 from the Sunday Gradual’s Psalm 144 and identifies Cyril’s Greek
+wording of Deuteronomy 32:43. Independent review accepted it with an
+advisory on Paul’s account of God giving growth in 1 Corinthians 3:6.
+
 ## Pages deploy: retry a timed-out deployment, 2026-12-10
 
 <!-- promised-deliverable: pages-deploy-retry-2026-12-10 -->
