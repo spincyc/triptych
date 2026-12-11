@@ -55,6 +55,12 @@ corrections to attribution, the speakers in Luke and the Preface, and the
 account of fraternal correction. It contains 7,736 words of exposition and
 eleven bilingual text pairs. The concise companion and homily follow.
 
+The second concise reviewer accepted the 3,883-word companion after four
+corrections. The chronology places John at the Jordan and distinguishes the
+preaching from the Gospel’s composition. The reviewer retained one advisory
+about Guéranger’s account of what might delay the Spouse’s visit. The author’s
+draft typesetting placed the commentary on page five of ten.
+
 ## Pages deploy: retry a timed-out deployment, 2026-12-10
 
 <!-- promised-deliverable: pages-deploy-retry-2026-12-10 -->
