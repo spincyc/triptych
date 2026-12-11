@@ -1,6 +1,48 @@
 schema_version = 1
 
 [[deliverables]]
+id = "pages-deploy-retry-2026-12-10"
+owner = "PROJECT-WORK.md"
+promise = "Reconcile the branch onto origin/main, push it, and fix the Pages deploy job that main's recent runs fail in: deploy-pages caps its wait at ten minutes, so a timed-out deployment of the same verified artifact is retried instead of failing the run."
+state = "in_progress"
+
+  [[deliverables.requirements]]
+  id = "diagnosis"
+  criterion = "The register shows from the run logs that main's failing Pages runs failed only in the deploy job, at deploy-pages polling, and that deploy-pages lowers the 1,800,000 ms timeout set in ad3a54bbae to 600,000 ms."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "deploy-retry"
+  criterion = "The deploy job tries the same pinned deploy-pages up to three times, each later attempt only after every earlier one failed, the last failure failing the job; test_pages_publication_selection pins this and fails against the previous workflow."
+  status = "pass"
+  evidence = [".github/workflows/pages.yml", "tools/tests/test_pages_publication_selection.py"]
+
+  [[deliverables.requirements]]
+  id = "pages-test-suite"
+  criterion = "tools.tests.test_pages_publication_selection passes in full: the calendar-ics and reading-plan-ics deployment gates main added in 8d76c79d9d are in the test's source-command coverage table."
+  status = "pass"
+  evidence = ["tools/tests/test_pages_publication_selection.py"]
+
+  [[deliverables.requirements]]
+  id = "records-and-gates"
+  criterion = "Release bindings are refreshed with --only for the changed paths and status reports 0 stale; the corpus index is refreshed after them; make public-site (with check-deployment-sources) and public-alpha verify --deployment-target github-pages pass locally before the push."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "published"
+  criterion = "The change reaches origin/main as a fast-forward and the Pages run it triggers deploys; the live site serves main's head."
+  status = "blocked"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "pages-limits"
+  criterion = "The published site is within GitHub Pages' documented limits (a site no larger than 1 GB, a deployment within ten minutes), or is hosted where they do not apply; the maintainer chooses how, since every option changes the browser products, their release bindings and the site's readers."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+[[deliverables]]
 id = "claude-advent4-known-issues-2026-12-10"
 owner = "PROJECT-WORK.md"
 promise = "Fix the known issues left by the Claude Fourth Sunday of Advent work, as the maintainer asked on 2026-12-10: archive the two 2026-12-09 revision runs, repair the standing advisories of both Claude leaves through reviewed revision runs, restore the Catena accounting the Alphonsus author-standing row broke, and fix shared records and scripts only where no GPT or Gemini file has to change, holding the rest for their owners; then publish."

@@ -5,7 +5,98 @@ This is Triptych's provider-neutral operational memory. Read it together with
 handoff, and before reporting completion. “Published,” “built,” “committed,”
 “pushed,” “review copy,” and “complete” are different states.
 
-Last reconciled: 2026-12-10.
+Last reconciled: 2026-12-11.
+
+## Pages deploy: retry a timed-out deployment, 2026-12-10
+
+<!-- promised-deliverable: pages-deploy-retry-2026-12-10 -->
+
+**Pushed to `main`; not live: the Pages deploy still times out because
+the site exceeds GitHub Pages' limits, and the fix needs the maintainer's
+decision.** On 2026-12-10 the maintainer asked again for the branch to be
+reconciled onto `main`, pushed and fixed. The branch had nothing left to
+push (`main` had fast-forwarded past it, to `a2d3474513`), but `main`'s
+Pages runs were failing. `main` moved three times more while this work was
+gated, to `00aedb515a`, `642e9a8d56` and `c9eb0421a4`; each time the work
+was carried onto the new head, its records regenerated and its gates run
+again there.
+
+Six of `main`'s Pages runs from 2026-12-10 to 2026-12-11 failed
+(`033b44059d`, `f8778424d8`, `53d5f977a2`, `a2d3474513`, `642e9a8d56`,
+`c9eb0421a4`), every one only in the deploy job: every build, source,
+corpus and print job passed. In each, `deploy-pages` created the
+deployment and polled Pages, which stayed at `syncing_files` (or reported
+no status) until the action's timeout cancelled it ("Timeout reached,
+aborting!"). `092093bb56` synced in about 30 seconds, and `333c2b139f`
+deployed with its deploy step at 8 minutes 48 seconds, 72 seconds inside
+the cap. `ad3a54bbae` raised the action's `timeout` to 1,800,000 ms, but
+`deploy-pages` lowers any timeout above 600,000 ms to that maximum and
+says so in a warning. `2c410ccaa1` on `main` removed that setting and
+lowered the job limit to 15 minutes, which does not change the wait:
+`642e9a8d56` and `c9eb0421a4` timed out at ten minutes, and the site
+stayed on `333c2b139f`.
+
+Fix (`01fabd4ab4`, `.github/workflows/pages.yml`): the deploy job tries
+the same pinned `deploy-pages` up to three times, each later attempt only
+after every earlier one failed and after a 30-second pause for Pages to
+settle the cancelled deployment; the last failure fails the job, and the
+environment URL comes from whichever attempt succeeded. The job's own
+limit is 40 minutes, enough for three ten-minute attempts.
+`test_pages_publication_selection` now pins that contract, and it fails
+against the previous workflow.
+
+The same module's inherited failure, from `8d76c79d9d` adding the
+`calendar-ics` and `reading-plan-ics` deployment gates without adding them
+to the test's coverage table, was fixed on this branch first and then on
+`main` by `2c410ccaa1` with the same two entries, so this branch's copy
+was dropped. With the workflow commit on `c9eb0421a4` all 26 tests pass.
+
+Records on `c9eb0421a4`: the local browser-product cache was rebuilt
+offline for `main`'s products and checks clean (13 products, 223,323
+files); the workflow's release binding was refreshed with `--only`
+(`0dab46b83e`, 3 changes: its digest, the rights table's site-source hash
+and the rights record's hash); then the corpus index after it
+(`9a9f553fde`; 195,822 files, 111.9 MB of metadata).
+
+Gates, run locally on `9a9f553fde` before the push: `make -k
+public-site`, whose prerequisite is `check-deployment-sources`, built
+`build/public-alpha/site` (exit 0, 17 minutes); `tools/tpt public-alpha
+verify --deployment-target github-pages` verified it (exit 0, 11
+minutes); `tools/tpt release-bindings status` reports `exact: 0 stale
+binding(s)`. Before the push, `origin/main` was still `c9eb0421a4`; the
+range was three commits, without merges or binary files, touching only
+the workflow, its test, the two release records and the corpus index, and
+with no host path, private identifier or credential pattern in any
+added line or message. The push, `c9eb0421a4..9a9f553fde`, was a
+fast-forward.
+
+Pages run 48833137427 for `9a9f553fde`: every build, source, corpus and
+print job passed; the deploy job ran all three attempts (17:38, 17:49 and
+18:00 UTC), each cancelled at ten minutes with "Timeout reached,
+aborting!", and the job failed. The site still serves `333c2b139f`, the
+`native_print.source_revision` its `PUBLICATION-MANIFEST.json` names. The
+failure is not transient, so the retry does not fix it.
+
+Cause: GitHub's Pages limits say "Published GitHub Pages sites may be no
+larger than 1 GB" and "GitHub Pages deployments will timeout if they take
+longer than 10 minutes." The `9a9f553fde` site is 2,334.7 MB in 240,807
+files (a 736 MB compressed artifact). `browse/` holds 1,542 MB in 232,298
+files, mostly `browse/structure/sources` (700 MB, 114,416 files) and
+`browse/structure/catena` (507 MB, 88,019 files), then `native-tex/` (418
+MB). Artifacts of 713 to 736 MB both succeeded and failed, and 80 sampled
+`browse/` files were byte-identical between the live site and this build,
+which points to the size of the whole site, not changed content, as what
+now runs past the server's ten-minute limit.
+
+Open, for the maintainer: bring the published site within the Pages
+limits (for example by publishing the largest browser products compressed
+or bundled into far fewer files, or by serving them from elsewhere), or
+host the site where these limits do not apply. Each choice changes the
+browser products, their release bindings and the site's readers, so none
+was made here. The retry stays: it adds at most twenty minutes to a failed
+deploy, and gives a sync that ends near the limit (as `333c2b139f`'s did,
+at 8 minutes 48 seconds) two more chances. Re-running the failed deploy
+job of run 48833137427 is the quickest retry; it was not re-run here.
 
 ## Claude Fourth Sunday of Advent known issues, 2026-12-10
 
