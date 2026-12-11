@@ -103,3 +103,11 @@ Recalculation matched the inputs accepted at research review iteration 3 (1,861 
 | Homily | 2,057 | `75ed197d929cd922dc3be4289c901257e73b3f54cf0475cbd5cbbfdfc0a589d5` |
 
 This validation covered the source editions. The packet requested no print export.
+
+## Independent reviews and local publication, 11 December 2026
+
+The final independent research review passed at iteration 3. The reviewer checked the eleven appointments, the eighteen chronology rows and the eleven distinct quotations about the dates. The expansive and concise studies passed at iteration 2, and the homily passed at iteration 1. The five stored source and web review reports matched the digests recorded by the workflow. The final research, expansive and homily reports retain six advisory findings. The content schema and its owning validators passed for all three entrypoints, and recalculation reproduced the six source identities recorded above.
+
+At iteration 1 the independent web reviewer compared the revised chronology evidence with the source and examined the Markdown and rendered HTML. The reader retained the eleven bilingual appointments, both interpretations and their four senses, the eighteen chronology rows, and all forty-five notes with return links. Internal fragment targets resolved. The external URLs matched the source. The review covered the article structure without a viewport or live external-link test. A fresh conversion reproduced the reviewed Markdown byte for byte (SHA-256 `87123e67cb33b103013d6276b4b7b1c5e8ee2c9328e108da4a531c3ded0152d3`).
+
+The Fourth Sunday of Advent row in the Traditional Latin Mass catalog links the GPT expansive study, concise study and homily in order. Each has its own release record under the standing public-alpha authorization. All three readers passed the converter's fidelity checks. The independent web inspection applies to the expansive study. This installation produced no print export.

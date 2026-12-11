@@ -86,6 +86,11 @@ Psalm 85 from the Sunday Gradual’s Psalm 144 and identifies Cyril’s Greek
 wording of Deuteronomy 32:43. Independent review accepted it with an
 advisory on Paul’s account of God giving growth in 1 Corinthians 3:6.
 
+The second full web review accepted all 45 notes, both four-sense readings
+and the corrected chronology appendix. The three GPT editions now have
+local release records and links in temporal row 04 of the TLM catalog.
+The browser products and terminal publication checks are in preparation.
+
 ## Pages deploy: retry a timed-out deployment, 2026-12-10
 
 <!-- promised-deliverable: pages-deploy-retry-2026-12-10 -->
