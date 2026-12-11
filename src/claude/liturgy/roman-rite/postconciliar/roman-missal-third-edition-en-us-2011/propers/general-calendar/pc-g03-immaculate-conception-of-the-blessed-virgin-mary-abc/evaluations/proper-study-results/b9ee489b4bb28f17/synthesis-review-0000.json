@@ -1,0 +1,320 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "SYN-013",
+      "location": "synthesis/05-overview.tex:21-22 (Allegorical row), against synthesis/20-commentary.tex:267-270",
+      "problem": "'The city and the bride are the Church (Augustine, Jerome)' credits Jerome with making the bride the Church. In the Commentary on Isaiah on 61:10, Jerome makes the speaker the Church, which answers Christ and puts him on in baptism. He divides the bridegroom and the bride into two ranks within the Church, the perfect and the beginners ('incipientes sponsae assimilat ornatui'). The concise commentary says this itself: for Jerome the two figures are 'not Christ and the Church but two kinds of believers'. The accepted study's allegorical sense (sections/50-church-without-spot.tex:142) credits Jerome only with the Church answering Christ and being clothed with him. The overview's compression therefore upgrades Jerome's claim and contradicts the concise's own commentary. It is one clause and does not recur.",
+      "required_result": "Credit each Father only with the clause he states. For example: 'The city is the Church gathered from all nations (Augustine), and Isaiah's speaker, clothed with Christ in baptism, is the Church (Jerome)'. Alternatively, drop Jerome from the bride clause. The research line it came from is noted in the observations.",
+      "severity": "advisory"
+    },
+    {
+      "id": "SYN-014",
+      "location": "synthesis/20-commentary.tex:367-369",
+      "problem": "The commentary's last sentence ('The three interpretations agree that the readings speak of the fall, of the election before the world and of the Annunciation, and that the prayers state the doctrine the Church defined') restates what the themes already say (synthesis/10-themes.tex:10-13) and what the commentary's opening section establishes. Deleting it loses nothing, and it takes the last word from Apocalypse 21:2, which closes the third interpretation's anagogical sense. This is an isolated instance of the editorial test that each sentence must add something.",
+      "required_result": "Cut the sentence so that the commentary ends on Apocalypse 21:2. Alternatively, replace it with a sentence that makes a comparison among the three interpretations not already made.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "observations": [
+    {
+      "location": "generated/scriptural-date-location-page.tex (research/chronology-table.tex, research/chronology-annotations.tex)",
+      "note": "The passage-to-occurrence/place/date lookup was performed from the generated page. Luke 1:26-38 is usable: Gabriel's visit to Mary at Nazareth, in Elizabeth's sixth month, with composition disputed (c. A.D. 70, or before Acts). Ephesians 1:3-6, 11-12 is usable: Rome or Caesarea, recipients in Asia Minor, A.D. 58-63. Isaiah 61:10 is usable. Genesis 3:9-15, 20 gives only 'Textual attestation: 1598 Clementine Vulgate', because research/chronology.toml marks the element attestation-only. A reader asking when and where the passage is set or written gets no answer. This gap belongs to the shared chronology projection and corpus, not to this leaf's prose, and it is unchanged from the prior synthesis-review observation. The Responsorial Psalm row repeats Psalm 98:1 as both the appointed range and the response, as recorded."
+    },
+    {
+      "location": "research/interpretations.md:237",
+      "note": "Reading 3's allegorical line, 'the Church is that city and bride (Jerome, Augustine)', is the source of the SYN-013 wording. If research is next repaired, split it so that Jerome is credited only with the Church as Isaiah's speaker, clothed with Christ, and Augustine with the city gathered from all nations, matching sections/50-church-without-spot.tex:142."
+    },
+    {
+      "location": "synthesis/20-commentary.tex:100-101",
+      "note": "'The two identifications differ without contradicting each other, since Ambrose calls Mary a type of the Church' does not appear in the expansive study. It is a marked inference resting on the Ambrose the concise itself quotes at 20-commentary 279-282 (Expositio in Lucam II.7), so it introduces no new source-dependent claim. It is recorded so that a later reviewer need not re-derive it."
+    },
+    {
+      "location": "synthesis.tex; synthesis/*.tex",
+      "note": "Read-only checks were run on the synthesis edition, and each exited 0: tools/tpt check-content-preflight --edition synthesis for references-used (30 entries, 6 loci), house-voice, structural-meta-labels, restricted-not-reproduced (95 bound, 17 restricted, none reproduced), unquoted-not-quoted and section-references; and tools/check-proper-components --phase content --edition synthesis. No print build was made, so the page-1/2/3-4/5 markers and the 12-page count reported in research/production-review.md are the author's and were not confirmed here."
+    },
+    {
+      "location": "evaluations/blocking-findings-v1.toml",
+      "note": "The prior advisories SYN-006 and SYN-009 to SYN-012 were each checked against the current text and are repaired. The Nova Vulgata is no longer cited for the Communion antiphon, 'interpreted' stands at 10-themes 45-48, 'Then, of the Church' stands at 20-commentary 282, and the 246-248 wording is repaired. STU-037 and STU-049 match the study. Every quotation checked matches its registered text, and the English of Chrysostom, Augustine and Jerome's Letter 22 follows the NPNF translations named in the references."
+    }
+  ],
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "inventory",
+          "kind": "front-matter",
+          "path": "synthesis/00-inventory.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "overview",
+          "kind": "front-matter",
+          "path": "synthesis/05-overview.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "chronology-page",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "themes",
+          "kind": "front-matter",
+          "path": "synthesis/10-themes.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "commentary",
+          "kind": "integrated-commentary",
+          "path": "synthesis/20-commentary.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "synthesis-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "synthesis/90-references.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc",
+      "element_keys": [
+        "entrance-antiphon",
+        "collect",
+        "first-reading",
+        "responsorial-psalm",
+        "second-reading",
+        "acclamation",
+        "gospel",
+        "prayer-over-offerings",
+        "preface",
+        "communion-antiphon",
+        "prayer-after-communion",
+        "solemn-blessing"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Irenaeus of Lyons",
+            "Justin Martyr",
+            "Jerome",
+            "Bede",
+            "Peter Chrysologus",
+            "Bernard of Clairvaux",
+            "Augustine of Hippo"
+          ],
+          "carrying_authors": [
+            "Irenaeus of Lyons",
+            "Jerome",
+            "Bede",
+            "Peter Chrysologus"
+          ],
+          "component_keys": [
+            "new-eve-enmity"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "new-eve-enmity",
+          "senses": [
+            "allegorical",
+            "anagogical",
+            "literal",
+            "moral"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Peter Chrysologus",
+            "Bede",
+            "Bernard of Clairvaux",
+            "Augustine of Hippo",
+            "Jerome",
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Peter Chrysologus"
+          ],
+          "component_keys": [
+            "full-of-grace-redemption"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "full-of-grace-redemption",
+          "senses": [
+            "allegorical",
+            "anagogical",
+            "literal",
+            "moral"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Augustine of Hippo",
+            "Jerome",
+            "Bede"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Augustine of Hippo",
+            "Jerome",
+            "Bede"
+          ],
+          "component_keys": [
+            "church-without-spot"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "church-without-spot",
+          "senses": [
+            "allegorical",
+            "anagogical",
+            "literal",
+            "moral"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "chronology-page",
+        "commentary": "commentary",
+        "inventory": "inventory",
+        "overview": "overview",
+        "themes": "themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc",
+    "files": {
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/generated/scriptural-date-location-page.tex": "2d444cfb95a469adfb1bf34840a9ba905992ef1d520b225cd9283dfabb2b0d3d",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/research/chronology-annotations.tex": "16b3df24a855236bcc40535bd74614141b0fbe2e6a2c0d06f29d46101ddab8d7",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/research/chronology-table.tex": "e31e631cb069fd8f6d2b9f3c9fb82fac36d9e454a76def90adbfba48cca0b9b8",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/synthesis.tex": "a32beeb76244c186af0bff97a6bcd52c51a6291dc60a14b07f62b8959cc13dae",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/synthesis/00-inventory.tex": "59cb3cacc7290ac5736c1b63baf7ffd69d18842f569d7d0d28ee87c5237747e0",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/synthesis/05-overview.tex": "c0f46f7b5370117e6ab7941e499aa975501d426609ab15855e62619c38b038a5",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/synthesis/10-themes.tex": "fa0699db2197a39eb64e804ef369aa963b75b5c63ca901cfcc45f8f7f32089ef",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/synthesis/20-commentary.tex": "0c65a70340b89907f448d988a0fcd1e78d3cdb6ed9b2311cdd675af9ebff35eb",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/synthesis/90-references.tex": "3ff4f8957596e027f1f64eb4e2f13652022fb13abc1ac9e562e6274d9b8d4a0e",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "21",
+            "e49c29fd1786b5d6288c0497d85ac0abe0afb96d9508dca1824c68def1bd8eef",
+            "b9ee489b4bb28f17",
+            "e34803e6b413e6a0c30ecc6c7be25757ed8d8253",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "claude",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "Cold source review of the concise study of pc-g03 (synthesis.tex and synthesis/00-inventory, 05-overview, 10-themes, 20-commentary, 90-references; locations below are relative to DOCUMENT_ROOT), as written by derive-synthesis iteration 0 of run b9ee489b4bb28f17. Each interpretation's distinct answer was first recovered from the concise prose alone: (1) the enmity of Genesis 3:15 and the new Eve, with the bull concluding that Mary was never under the serpent's power; (2) the Collect's 'foreseen' making her preservation a redemption in advance, answering the objections of Aquinas and Bernard; (3) Mary as type and beginning of the Church, its first citizen and not its replacement. These were then compared with the accepted expansive study (sections/30, 40, 50, 60), research/interpretations.md and the registered texts of every quotation and attribution checked (Irenaeus, Justin, Ambrose on Luke, Jerome on Isaiah, Malachi, Ephesians, Letter 22 and the Hebrew Questions, Augustine on Psalm 86 and On the Predestination of the Saints, Peter Chrysologus Sermon 140, Bede, Bernard, Chrysostom on Ephesians, Aquinas III.27.2, Challoner, Pius IX). The three answers are interleaved at Genesis 3:15 and 3:20, Ephesians 1:4, Isaiah 61:10, Malachi 4:2, the Prayer after Communion and the moral and anagogical senses, not set out in successive blocks. The opening order is correct (inventory, four-sense overview, generated chronology page, themes, commentary), and the chronology lookup was performed. No new source-dependent claim was found beyond the study and research; the one unshared sentence (20-commentary 100-101) is a marked inference from the Ambrose it cites. Register holds under editorial.md. The handoff repairs SYN-006, SYN-009 to SYN-012, STU-037, STU-044, STU-045, STU-049 and RES-021 to RES-023 are in place, and no repair moved an attribution. Two advisories remain: one isolated compression upgrade in the overview's Jerome credit, and one redundant closing sentence. Limits: this is a source review. No print edition was built and no pagination is claimed. Read-only content checks were run on the synthesis edition and passed. Verdict: PASS."
+}

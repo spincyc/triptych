@@ -597,6 +597,14 @@ path. Both were added after run `47b456bf260fd153` reached ACCEPTED, for the
 quoted `'/grace'` finding phrase and the elided workspace ancestor prefix in
 `research-review-0005.json`.
 
+A URL's language segment named in prose, such as "the English at the same
+path under `/en/`" (strictly `/` plus two lowercase ASCII letters plus `/`),
+is read as prose; a further segment, a third letter, capitals, digits, a
+suffix such as `/en/.cache`, and a one-slash `/en` still refuse. A sentence's
+closing period after it is prose. This was added after run
+`b9ee489b4bb28f17` reached ACCEPTED, for research 0's note that the Holy
+See's English page sits at the same path under `/en/`.
+
 A UNC root needs a host name, or the `.` and `?` device prefixes, after its
 backslashes. A TeX line break quoted before closing punctuation, as in `(\\)`,
 is therefore read as prose; `\\host`, `\\host\share`, `\\.\pipe` and `\\?\C:`

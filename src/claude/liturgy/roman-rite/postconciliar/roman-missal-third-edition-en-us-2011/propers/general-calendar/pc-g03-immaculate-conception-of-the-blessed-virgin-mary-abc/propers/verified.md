@@ -75,8 +75,13 @@ Eucharistic Prayer branch.
    follows the United States witness and records the *Ordo*'s reading as a
    probable misprint; no erratum was found or searched for beyond the
    variation list named by the owner. The provider-neutral finding aid
-   `src/sources/calendars/postconciliar/propers.yaml` copies `3bc-4`; that is
-   a defect for its owner, not edited here.
+   `src/sources/calendars/postconciliar/propers.yaml` copied `3bc-4` when this
+   record was first written. Since 10 December 2026 (commit `e7af293e96`, by
+   that file's owner) it carries `3cd-4`, as the United States page and this
+   record do, and records the *Ordo* page's `3bc-4` in the celebration's
+   notes. It was read at that state at the
+   revision of this leaf (run `b9ee489b4bb28f17`). It is a lead; this record
+   controls, and it was not edited here.
 2. **Response locus.** *Ordo* `1a`; USCCB page `(1)`. The response is the
    first half of v. 1 in both.
 3. **Psalm numbering.** The *Ordo* numbers the psalm 97 (Vulgate); the United

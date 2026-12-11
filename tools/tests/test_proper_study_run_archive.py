@@ -1216,6 +1216,34 @@ class QuotedSlashSuffixTests(Fixture):
                 self.assertIn("private absolute filesystem path", self.refusal())
 
 
+class UrlLanguageSegmentTests(Fixture):
+    """A URL's language segment named in prose ("under /en/") is not a path."""
+
+    def test_two_letter_language_segment_stays_exact_in_results(self) -> None:
+        path, _ = self.retained_result(summary=(
+            "st-en.html, the English at the same path under /en/, HTTP 200; "
+            "the Latin is under /la/."))
+        expected = path.read_bytes()
+        dest = self.archived()
+        self.assertEqual((dest / path.name).read_bytes(), expected)
+        self.assertFalse((dest / ARCHIVER.REDACTION_RECEIPT).exists())
+
+    def test_deeper_longer_or_marked_segments_still_refuse(self) -> None:
+        for sample in (
+            "A subpath /en/x still refuses.",
+            "Three letters /eng/ still refuse.",
+            "Capitals /EN/ still refuse.",
+            "Digits /e1/ still refuse.",
+            "A dot after /en/.cache still refuses.",
+            "A hyphen after /en/-x still refuses.",
+            "One slash /en still refuses.",
+            "System subpath /home/user still refuses.",
+        ):
+            with self.subTest(sample=sample):
+                self.retained_result(summary=sample)
+                self.assertIn("private absolute filesystem path", self.refusal())
+
+
 class TranscriptionLineBreakTests(Fixture):
     """A word hyphenated across a line break ("spon-/sam") is prose, not a path."""
 

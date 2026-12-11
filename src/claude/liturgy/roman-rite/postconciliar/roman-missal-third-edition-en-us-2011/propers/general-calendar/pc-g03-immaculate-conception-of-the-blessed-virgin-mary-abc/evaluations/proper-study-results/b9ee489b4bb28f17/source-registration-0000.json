@@ -1,0 +1,92 @@
+{
+  "admitted_passage_ids": "30 admitted rows, unchanged by this stage. They include passage.jerome.commentarii-in-malachiam.2026-sophia-scriptura-pl25-latin.3-2 (binding 93, written at research, Catena edge Mal 3:1-6), passage.jerome.commentarii-in-malachiam.2026-sophia-scriptura-pl25-latin.4-1 (binding 64), passage.john-chrysostom.homilies-on-ephesians.english-npnf13-ccel-web-2026-09-05.homily-01 (binding 60) and passage.john-chrysostom.homilies-on-ephesians.1860-migne-pg62.homily-01 (binding 92).",
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/research/source-dispositions.toml",
+  "binding_changes": "Added binding 94 (Latin, role bibliographic, states acquired/inspected/verified, verified_on 2026-12-10) and binding 95 (English, role translation-control, same states). No other binding was changed by this stage. Research's changes to bindings 60, 64 and 92 and its new binding 93 were checked: binding 93 names the existing verified passage passage.jerome.commentarii-in-malachiam.2026-sophia-scriptura-pl25-latin.3-2. Its pin equals tools/source-library fingerprint (sha256:105370b7...). The four quoted sentences (qui judex est veritatis; judicium omne dedit Filio; ad templum suum, id est, Ecclesiam; qui est sol justitiae, et in cujus pennis est sanitas) stand in its text at artifact line 17, and its Catena edge in src/sources/commentary/fragment-loci.yaml is Mal 3:1-6.",
+  "checks": {
+    "_proper_study.py check --phase research --require-source-dispositions --mode source --date 2026-12-08": "pass (rc=0); this is the research-preflight gate's research-records command",
+    "binding-digests": "95 bindings, 95 rows. Every row's binding_sha256 and source_id equal the binding-digests output, and every row's source_fingerprint equals its binding's pin.",
+    "byte verification": "Research's two receipts hash to eaee856f... (39,118 bytes) and 20db9b61... (40,486 bytes). A fresh fetch of both URLs at registration (2026-12-10T21:25Z, HTTP 200, text/html) gave identical bytes. Both texts were read whole from my scratch directory/dl/ (my own extraction with python -I). The scope.md section 4 account was checked against them: the commission of 29 November 1965, the volumes of 1969-1977, and the declaration as typica, praesertim in sacra Liturgia utendam, of 25 April 1979.",
+    "make check-sources": "Fails at check-publication-inventories: src/sources/inventories/claude-publications-v1.toml pins stale hashes for this leaf's eight revised files (propers/verified.md, chronology-annotations.tex, chronology.toml, context.md, interpretations.md, scope.md, source-bindings.toml, source-dispositions.toml). The first run's source-registration stages hit the same failure and left the refresh to installation, and so did this stage: the inventory was not refreshed. Under make -k every other target of check-sources passed; that inventory target was the only failure (rc=2).",
+    "source-dispositions --mode source": "pass (rc=0)",
+    "tools/source-library validate": "valid (artifact=14358, bindings=10865)",
+    "tpt source-reader structure --strict / --strict --check": "written / current (104861 files, in the checkout's .scratch/browser-data-work)"
+  },
+  "deferred": {
+    "32 irenaeus-adversus-haereses-5-19-1-ocr": [
+      "passage-record",
+      "scripture-extent-review"
+    ],
+    "48/49 ineffabilis-deus-english/latin-1855": [
+      "passage-record",
+      "catena-scope"
+    ],
+    "56 chrysologus-sermo-143": [
+      "scripture-extent",
+      "clean-text",
+      "passage-record"
+    ],
+    "58 augustine-de-praedestinatione-35-37": [
+      "passage-record",
+      "text-date",
+      "original-link"
+    ],
+    "63 augustine-enarrationes-97-1-4-latin": [
+      "passage-record",
+      "text-date",
+      "english-link"
+    ],
+    "65 jerome-letter-22-21": [
+      "passage-record",
+      "scripture-extent-review",
+      "original-link"
+    ],
+    "73 augustine-de-genesi-contra-manichaeos-2-18-28": [
+      "lawful-retained-text",
+      "passage-record",
+      "text-date",
+      "english"
+    ],
+    "77, 80-82 bede-homiliae-evangelii-pl94-1-1 (OCR and leaves n12-n14)": [
+      "clean-text",
+      "passage-record",
+      "text-date"
+    ],
+    "79 chrysologus-sermo-140": [
+      "clean-text",
+      "passage-record",
+      "natural-extent"
+    ],
+    "85 chrysologus-sermo-140-leaf-n289": [
+      "clean-text",
+      "passage-record",
+      "natural-extent"
+    ]
+  },
+  "disposition": "PASS",
+  "disposition_counts": "95 rows for 95 bindings: 30 admitted, 14 deferred, 1 rejected, 47 not-commentary (two of them the new rows 94 and 95), 3 lead.",
+  "iteration": 0,
+  "notes": [
+    "Files changed by this stage: two new records under src/sources/works/papal-documents/1979-04-25-papal-john-paul-ii-hf-jp-ii-apc-19790425-scripturarum-thesaurus-3a972eb7/ (editions/2026-10-26-vatican-la/artifacts/html-eaee856f/artifact.toml and editions/2026-10-26-vatican-en/artifacts/html-20db9b61/artifact.toml). In the leaf: research/source-bindings.toml (bindings 94 and 95 appended), research/source-dispositions.toml (rows 94 and 95 appended) and research/scope.md (the run line, a sub-bullet closing section 1's Revision entry, and a new 'Registered at the revision' block at the end of section 10). No existing source record was edited. The catalogue-only records ...2026-10-26-vatican-la.html and ...-en.html have no uses and are unchanged, following the sibling-artifact precedent of ...vix-pervenit...2026-10-26-vatican-it.html-658491ea.",
+    "Rights: both new artifacts are restricted and keep no bytes. The Holy See's legal notes grant no redistribution, and the English page prints a 1979 Libreria Editrice Vaticana copyright. The 1979 act lies outside the 1931-1975 span of holy-see-twenty-year-term-rights-v1.toml.",
+    "Not registered: the USCCB readings-page state of 10 December that the context stage read (SHA-256 85919d0e..., context.md). The page embeds per-request form tokens, so every fetch is a new byte state. Nothing rests on it alone, because the registered 9 December state (binding 6) carries the same entries, and its bytes were not handed to registration. scope.md section 10 records it as unbound corroboration.",
+    "Independence disclosure: one grep for role = \"bibliographic\" over src/claude/**/source-bindings.toml, run to choose a role, printed binding source_id and context lines from several leaves, among them a Claude 1962 propers leaf (the Thirteenth Sunday after Pentecost). It printed no Immaculate Conception leaf or study. Nothing from that output was used, and later searches excluded the closed trees.",
+    "Work done by a Claude Code harness subagent, model claude-opus-5-5, provider claude."
+  ],
+  "registered": {
+    "corrected_records": [],
+    "new_records": [
+      "artifact.papal.john-paul-ii.hf-jp-ii-apc-19790425-scripturarum-thesaurus.2026-10-26-vatican-la.html-eaee856f (src/sources/works/papal-documents/1979-04-25-papal-john-paul-ii-hf-jp-ii-apc-19790425-scripturarum-thesaurus-3a972eb7/editions/2026-10-26-vatican-la/artifacts/html-eaee856f/artifact.toml): restricted, retrieved 2026-12-10, 39,118 bytes, SHA-256 eaee856f0576fe392ed37c8c6cd369cb0bda7e3488a63d71d52d243421abb8d9, fingerprint sha256:aaedaab5f54a4e80a955c739b2e9a50d2e3c2d5a1e2e5204b598379b883eba4b",
+      "artifact.papal.john-paul-ii.hf-jp-ii-apc-19790425-scripturarum-thesaurus.2026-10-26-vatican-en.html-20db9b61 (src/sources/works/papal-documents/1979-04-25-papal-john-paul-ii-hf-jp-ii-apc-19790425-scripturarum-thesaurus-3a972eb7/editions/2026-10-26-vatican-en/artifacts/html-20db9b61/artifact.toml): restricted, retrieved 2026-12-10, 40,486 bytes, SHA-256 20db9b617f7d050a68695b2e74eb8bde8db0f9cc2d744a20415c8051c2adcd0f, fingerprint sha256:8759e09a0f3a35e7cbfd1e946bc1f7334bb43abe439762afb21c2ba5e3534570"
+    ],
+    "passages": []
+  },
+  "rejected": {
+    "55 bede-homiliae-evangelii-pl94-27": [
+      "attribution",
+      "originality",
+      "natural-extent"
+    ]
+  },
+  "stage": "source-registration",
+  "summary": "Registered the two Scripturarum thesaurus page states that research 0 read for the Nova Vulgata gloss (SYN-006). Both were fetched again with identical bytes, entered as restricted, hash-only sibling artifacts of their catalogue-only Holy See delivery records, and bound as bindings 94 (Latin, bibliographic) and 95 (English, translation control), each with a not-commentary row. I checked research's binding 93 (Jerome, In Malachiam 3.2) and its re-pinned rows against the records, and recorded the registration in scope.md section 10. The handoff check, source-library validate, the strict source projection and its replay, and the research-phase check pass. make check-sources fails only at check-publication-inventories, on stale hashes of this leaf's revised files, which installation refreshes."
+}
