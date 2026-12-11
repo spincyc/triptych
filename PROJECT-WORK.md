@@ -61,6 +61,14 @@ preaching from the Gospel’s composition. The reviewer retained one advisory
 about Guéranger’s account of what might delay the Spouse’s visit. The author’s
 draft typesetting placed the commentary on page five of ten.
 
+The 1,050-word parish homily, *A Prayer for Israel*, passed its first
+independent review. Its delivery note estimates about eleven minutes. The
+review records two advisories concerning the biblical witnesses in Cyril
+and the Collect’s description of delay. Source assembly verified all three
+entrypoints and eight generated files against the four accepted review
+inputs. The authoring and review record is in the leaf’s
+[production audit](src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/production-review.md).
+
 ## Pages deploy: retry a timed-out deployment, 2026-12-10
 
 <!-- promised-deliverable: pages-deploy-retry-2026-12-10 -->

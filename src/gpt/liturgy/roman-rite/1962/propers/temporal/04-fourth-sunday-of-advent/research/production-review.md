@@ -33,3 +33,28 @@ The Collect map leaves open what sin hinders and merciful pardon hastens. The ex
 By the iteration 0 counting method, the revision has **3,883 substantive words**, with 785 in the themes and 3,098 in the detailed commentary. The source checks confirmed the six components in synthesis order and the eleven appointments in the map. The generated files are current, the generation record matches the run, and the synthesis converted to Markdown with SHA-256 53ad15819553337eaa67e779c6394329a7d5494bf8ceaa2a7418d9324d35af5f. Three draft-mode typesetting passes gave identical auxiliary files. The map and four sense rows fall on page 1, the chronology on page 2 and the themes on pages 3–4. The detailed commentary begins on page 5 and the edition ends on page 10. This check produced no print PDF.
 
 All thirteen synthesis-edition preflight checks passed, including the 75 source bindings, 18 chronology rows and six references entries.
+
+## Homily, author iteration 0
+
+The homily follows the studies' interpretation of the Son sent to Israel and the nations. The Gospel (Lk 3:1–6) and Gradual (Ps 144:18, 21) both say “all flesh.” The singer wants people of every nation to bless the Lord. The person singing with him has already received Israel's words of praise. Hearing the Alleluia's request for Israel's forgiveness immediately after praying for one's own pardon in the Collect changes how a hearer can pray for the Jewish people. The homily draws this connection from the Sunday Mass (1962 Missal nos. 89–94, 96–97), Cyril's extract on Lk 3:6 (Payne Smith, Sermon VI, pp. 33–34), Ambrose on the fruit of Mary's womb (Exposition of Luke II.24), and Paul's account of stewardship (1 Cor 3:4–9, 4:1–5). Cyril's summons from Moses is to rejoice with God's people. The psalm in the Gradual is a separate use of the Sunday's text.
+
+The spoken body has 1,050 words for an adult parish assembly. At 95–100 words per minute the estimate is 10½–11 minutes. A silent reading for sense and cadence distinguished Elizabeth's blessing from Gabriel's earlier greeting and left one invitation to intercede. The three preceding Advent homilies asked hearers to correct an account of a quarrel, listen to a dying person or accompany someone to confession. This invitation arises from the name Israel in the Alleluia. No audible rehearsal or timed human delivery took place.
+
+The component check and the generated-entrypoint and provenance checks passed. The homily passed all thirteen edition content checks, including its four used reference entries and 75 source bindings. Its web conversion gave Markdown SHA-256 75bbc9255f7ac7e7065a531ebb503325124739bd91be8ab3766ecea996f548fc. This was an author conversion check. No print export or independent web review took place.
+
+## Source output validation
+
+The content-phase schema check and its owning validators passed for one publication with three outputs. All three entrypoints and all five chronology files matched the live assembly byte for byte. Each edition imports the shared generation record, and its section order agrees with its declaration in the publication manifest.
+
+The independent research review passed at iteration 2, the expansive and concise studies at iteration 1 and the homily at iteration 0. Fresh calculations matched the inputs recorded at each acceptance.
+
+| Source identity | Inputs | SHA-256 |
+| --- | ---: | --- |
+| Publication content | 28 | `3c7e55d105c074cb97ab824fc66d32c28cbf9942122a9673faaba084f9a71fd9` |
+| Evidence metadata | 290 | `52e24ab333fcd5ec40dd74e62af1542a1993e2f4b82f3308c765d88ca86f8eb4` |
+| Render inputs | 1,831 | `08061acf1e29176ae456572436b448dd6c85d6b3f0277500143c87a8cba68d14` |
+| Expansive study | 2,057 | `40f2e706366419491126216197717d437eb949540fb8574c3593e4d3a5244545` |
+| Concise study | 2,057 | `610cf77f81f6db748c1ff5280f8e05266e2969546e65f7d98ddd44df9be5e1e9` |
+| Homily | 2,057 | `59c91f71c842597d21e2488348a3e5ff5aee123ca132ee137a5077e621c6ab22` |
+
+This stage validated the sources. The packet requested no print export, and physical pagination and visual inspection were outside its scope.

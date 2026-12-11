@@ -49,9 +49,21 @@ provider = "gpt"
 run_id = "d5906c99bd9b2f93"
 workflow = "proper-study"
 workflow_version = 21
-stage = "synthesis-review"
-iteration = 1
+stage = "homily-review"
+iteration = 0
 disposition = "PASS"
+standing = 0
+accepted_count = 0
+advisory_count = 4
+observation_count = 0
+
+[[stages]]
+stage = "homily-review"
+iteration = 0
+disposition = "PASS"
+run_id = "d5906c99bd9b2f93"
+workflow = "proper-study"
+workflow_version = 21
 standing = 0
 accepted_count = 0
 advisory_count = 2
@@ -92,6 +104,22 @@ standing = 0
 accepted_count = 0
 advisory_count = 1
 observation_count = 0
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-001"
+severity = "advisory"
+location = "sections/homily/10-body.tex, lines 5–7; sections/homily/90-apparatus.tex, line 12"
+problem = "On one hearing, the step from Cyril to the Gradual is easy to miss. The only psalm described aloud after his name is the Gradual, Ps 144, while Cyril appeals to Ps 85:9 for the nations coming to worship. The speech proceeds to dwell on “with” in Moses’ invitation. Cyril quotes that word, but a listener looking up Dt 32:43 in the Douay–Rheims listed in the notes will find “Praise his people, ye nations.”"
+required_result = "Let the listener hear whose psalm is whose. For example, “Cyril remembered a psalm in which the nations God made come to worship him. In the psalm we sang today, one man asks all flesh to bless God with him.” In the source note identify the invitation as Dt 32:43 in the Greek wording Cyril quotes. His own locus already establishes his wording."
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-002"
+severity = "advisory"
+location = "sections/homily/10-body.tex, line 1"
+problem = "“We acknowledged how much delay we ourselves had caused” gives the Collect a measure of past delay. The prayer says our sins impede and the Lord’s merciful pardon can hasten what they impede. It gives no measure."
+required_result = "Keep the admission as concrete as it is in the Collect. For example, “We asked the Lord Jesus to come to our help. We know that our own sins stand in the way.”"
 
 [[advisories]]
 stage = "research-review"
