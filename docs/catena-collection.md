@@ -30,7 +30,7 @@ Use `tools/tpt commentary-work-index queue --book Gen` with the token shown in t
 | Judith (`Jdt`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-judith-catalogues.json) | 44 | 19 | 25 | 0 | 3 | 3 | 339 |
 | Esther (`Esth`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-esther-catalogues.json) | 73 | 24 | 49 | 0 | 5 | 3 | 332 |
 | Job (`Job`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-job-catalogues.json) | 87 | 56 | 31 | 0 | 31 | 26 | 450 |
-| Psalms (`Ps`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-psalms-catalogues.json) | 206 | 156 | 49 | 1 | 83 | 75 | 5221 |
+| Psalms (`Ps`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-psalms-catalogues.json) | 206 | 156 | 49 | 1 | 83 | 75 | 5222 |
 | Proverbs (`Prov`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-proverbs-catalogues.json) | 121 | 81 | 40 | 0 | 41 | 36 | 2080 |
 | Ecclesiastes (`Eccles`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-ecclesiastes-catalogues.json) | 69 | 48 | 21 | 0 | 25 | 24 | 601 |
 | Song of Songs (`Cant`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-canticles-catalogues.json) | 114 | 67 | 47 | 0 | 25 | 22 | 806 |
@@ -63,7 +63,7 @@ Use `tools/tpt commentary-work-index queue --book Gen` with the token shown in t
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Matthew (`Matt`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-matthew-catalogues.json) | 190 | 158 | 32 | 0 | 94 | 87 | 5283 |
 | Mark (`Mark`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-mark-catalogues.json) | 91 | 55 | 36 | 0 | 31 | 27 | 1034 |
-| Luke (`Luke`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-luke-catalogues.json) | 169 | 135 | 34 | 0 | 68 | 64 | 3546 |
+| Luke (`Luke`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-luke-catalogues.json) | 170 | 136 | 34 | 0 | 68 | 64 | 3548 |
 | John (`John`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-john-catalogues.json) | 159 | 128 | 31 | 0 | 78 | 68 | 3900 |
 | Acts (`Acts`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-acts-catalogues.json) | 113 | 87 | 26 | 0 | 55 | 49 | 2127 |
 | Romans (`Rom`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-romans-catalogues.json) | 148 | 109 | 39 | 0 | 54 | 48 | 2672 |
