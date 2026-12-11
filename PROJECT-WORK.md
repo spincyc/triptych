@@ -62,21 +62,54 @@ Done:
     page-test modules pass, with `check-proper-chronology-current`,
     `check-generated-documents-current`, `check-source-graph`,
     `check-catena-accounting` and `check-commentary-corpus`.
-- `5093c66e5a`: the Claude owner record for the postconciliar Fourth Sunday
-  of Advent describes the Solemn Blessing's second invocation from the Latin
-  ("steadfast in faith, rejoicing in hope and solicitous in charity"), no
-  longer one word from the approved English; the Year B chronology record is
-  regenerated.
+- `5093c66e5a` and `719ea2559f`: the Claude owner record for the
+  postconciliar Fourth Sunday of Advent describes the Solemn Blessing's second
+  invocation from the Latin, no longer one word from the approved English;
+  the Year B chronology record is regenerated. `5093c66e5a` followed a review
+  observation that quoted the Missal as *in caritate sollicitos*; the 2002
+  Missal (p. 370) reads *in caritate efficaces*, and `719ea2559f` corrects the
+  record to "steadfast in faith, rejoicing in hope and effective in charity".
 
-In hand, seeded at `0a520b77f3`:
-- `proper-study` v21 revision runs for each leaf: the 1962 leaf (run
-  `440bb05ac989b61b`, handoff
-  `workflows/reviews/claude-1962-04-second-revision-2026-12-10/HANDOFF.md`) for
-  STU-018 and SYN-007 (the Alleluia verse's "every phrase ... in Scripture"),
-  and the Year B leaf (run `5b57cb77a7471c9a`, handoff
-  `workflows/reviews/claude-pc-s04-third-revision-2026-12-10/HANDOFF.md`) for
-  STU-021 to STU-023, SYN-010, WEB-004, RES-019, RES-020 and the recorded
-  observations. Interventions are recorded as one-line summaries.
+- `proper-study` v21 revision runs, seeded at `0a520b77f3`: both reached
+  ACCEPTED with no escalation, every review passing on its first reading, and
+  are installed and archived in their leaves (`54e8627a1e`). Interventions
+  are one-line summaries.
+  - 1962 (run `440bb05ac989b61b`; reviewed sources `6a4af44880`, installed
+    `3984cce6fa`): STU-018 and SYN-007 repaired. The study and concise study
+    no longer say that every phrase of the Alleluia's verse is Scripture's;
+    they name only the two phrases that stand word for word in the New
+    Testament (Apoc 22:20, Lk 2:32). WEB-006 confirmed in the generated page.
+    Account:
+    `workflows/reviews/claude-1962-04-second-revision-2026-12-10/CYCLES.md`.
+  - Year B (run `5b57cb77a7471c9a`; reviewed sources `86995e1128`, installed
+    `41e965d198`): STU-021 to STU-023, SYN-010, WEB-004, RES-019 and RES-020
+    repaired, the blessing described from *efficaces*, and Lapide's contrary
+    ranking of the literal sense of Isaiah 45:8 reported. Installation adopted 39 Ambrose,
+    Cyril, Chrysostom and Lapide source records (on `main` since 8 December)
+    that the leaf now binds; the driver ran that scoped adoption, since the
+    installer's brief did not list them. Account:
+    `workflows/reviews/claude-pc-s04-third-revision-2026-12-10/CYCLES.md`.
+
+Advisories the two runs' reviews raised that stand (none gated a run; each
+is for a later revision):
+- 1962 SYN-008 and WEB-007: Anthony's *Viam trium dierum pergemus in
+  solitudinem et sacrificabimus Domino Deo nostro* is cited as Exod 3:18,
+  following the Basilica edition's "cf."; the words are Exod 8:27 (study
+  `30-way-into-the-heart.tex`, concise commentary, `research/scope.md`). The
+  one citation slip in reader-facing text.
+- 1962 RES-022 (the owner note's "not the Psalms' language" is broader than
+  the search; Ps 84:2-3), RES-023 (Isa 46:13 missed), HOM-010 (two repeated
+  closing sentences in the homily's 1 Cor 4:5 paragraph).
+- Year B RES-021 to RES-023 (research records only), STU-024 and SYN-011
+  (two rhetorical closers), and stale "not cited" comments on Lapide in
+  `research/source-bindings.toml`. The concise study's twelfth page is full.
+- Shared: the reader sidebar's contents toggle overlaps long entries
+  (`src/web/browser/shared/publication-reader.css`); Claude's 1962 homilies
+  keep closing "as the Collect asked"; two concurrent runs share and drift
+  the working source projection under `.scratch/browser-data-work`.
+
+In hand: merge `origin/main`, refresh the derived records, pass the deploy
+gates and publish.
 
 Held for their owners under the maintainer's rule: GPT's and Gemini's stale
 publication inventories, and the shared source records GPT leaves bind
