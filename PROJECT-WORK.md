@@ -7,6 +7,23 @@ handoff, and before reporting completion. “Published,” “built,” “commi
 
 Last reconciled: 2026-12-11.
 
+## GPT Christmas seasonal handbooks, 2026-12-11
+
+<!-- promised-deliverable: gpt-christmas-handbooks-2026-12-11 -->
+
+Two authors prepared separate GPT handbooks from the governing liturgical
+books. *Christmas: What the Shepherds Heard* follows the 1962 time of the
+Nativity through None on 5 January. *Christmas Time: From the Manger to the
+Jordan* follows the U.S. calendar through the Baptism of the Lord, including
+the years it falls on Monday. Both include the Mass, the Hours and a course
+of readings and received prayers for home.
+
+Independent readers worked through the handbooks from their opening pages
+to the references and tried dated overlaps. Their findings, corrections and
+the separate liturgical checks are in each book's `research/` directory.
+The two catalogues link their GPT editions. Final print inspection and
+discovery checks follow the source commit.
+
 ## GPT Fourth Sunday of Advent in the 1962 Missal
 
 <!-- promised-deliverable: gpt-1962-advent-4-2026-12-20 -->

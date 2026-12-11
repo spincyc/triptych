@@ -1,6 +1,31 @@
 schema_version = 1
 
 [[deliverables]]
+id = "gpt-christmas-handbooks-2026-12-11"
+owner = "PROJECT-WORK.md"
+promise = "Create separate GPT Christmas seasonal handbooks for the 1962 Roman Rite and the postconciliar Roman Rite in the United States."
+state = "in_progress"
+
+  [[deliverables.requirements]]
+  id = "nativity-1962"
+  criterion = "The 1962 handbook explains the three Christmas Masses and the Office, gives a usable course through 5 January, and records its sources and an independent reader review."
+  status = "pass"
+  evidence = ["src/gpt/liturgy/roman-rite/1962/seasons/christmas/publication.toml", "src/gpt/liturgy/roman-rite/1962/seasons/christmas/research/source-audit.md", "src/gpt/liturgy/roman-rite/1962/seasons/christmas/research/cold-review.md"]
+  check = "path_exists"
+
+  [[deliverables.requirements]]
+  id = "christmas-time-us"
+  criterion = "The U.S. handbook follows the Mass readings and Hours from the Nativity to the Baptism, including the Sunday cycles and transfers, with daily prayer, source records and an independent reader review."
+  status = "pass"
+  evidence = ["src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/publication.toml", "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/research/source-audit.md", "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/research/cold-review.md"]
+  check = "path_exists"
+
+  [[deliverables.requirements]]
+  id = "reader-and-print"
+  criterion = "Both catalogues link to their GPT handbook. Each reader converts from its canonical sections and the selected print edition builds and is inspected."
+  status = "open"
+
+[[deliverables]]
 id = "gpt-1962-advent-4-2026-12-20"
 owner = "PROJECT-WORK.md"
 promise = "Prepare the GPT Fourth Sunday of Advent study, concise companion and homily for the 1962 Missal on the assigned feature branch."
