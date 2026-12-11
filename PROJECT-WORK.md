@@ -11,8 +11,8 @@ Last reconciled: 2026-12-10.
 
 <!-- promised-deliverable: claude-advent4-known-issues-2026-12-10 -->
 
-**In progress.** On 2026-12-10 the maintainer asked for the known issues left
-by the Claude Fourth Sunday of Advent work to be fixed. Asked whether that
+**Complete and verified live.** On 2026-12-10 the maintainer asked for the
+known issues left by the Claude Fourth Sunday of Advent work to be fixed. Asked whether that
 included shared records and scripts that GPT's and Gemini's published leaves
 also depend on, the maintainer chose: fix shared records and scripts only
 where no GPT or Gemini file has to change. A fix that would change a file
@@ -112,13 +112,27 @@ is for a later revision):
   keep closing "as the Collect asked"; two concurrent runs share and drift
   the working source projection under `.scratch/browser-data-work`.
 
-In hand: merge `origin/main`, refresh the derived records, pass the deploy
-gates and publish.
+Published. `origin/main` was merged twice: `a1958c78a7`, then `48b52590f5`
+(Catena Waves 9–10). The derived records were refreshed after each merge
+(`0a709803e5`, `3818d61b54`, `ca17c54720`, `333c2b139f`). Each binding
+adoption was scoped to the same 85 paths, all ones the Advent IV
+installations had refreshed or adopted; none is a GPT or Gemini path. The
+four deploy gates passed on `333c2b139f`, which reached `main` as a
+fast-forward, and Pages run 48738960086 succeeded, deploy step included.
 
-Held for their owners under the maintainer's rule: GPT's and Gemini's stale
-publication inventories, and the shared source records GPT leaves bind
-(Ambrose `luke-1-28-29`, Augustine's Psalm 79 passage, the Clementine
-"Galiææ", the Chrysostom CCEL translator credit, the Gregory EPUB storage).
+Live at mystago.gy, the two leaves' twelve web and print pages (edition,
+synthesis and homily for each) and the two library pages match the local
+build by sha256, and `PUBLICATION-MANIFEST.json` is equal as JSON. The site
+has 240,746 `SHA256SUMS` entries. Besides the manifest, only three differ:
+figures in Claude's Ark of the Covenant article, outside this work. Each is
+off by one unit in one clip rectangle, because CI and the local build round
+differently.
+
+Held for their owners under the maintainer's rule: the shared source records
+GPT leaves bind (Ambrose `luke-1-28-29`, Augustine's Psalm 79 passage, the
+Clementine "Galiææ", the Chrysostom CCEL translator credit, the Gregory EPUB
+storage). GPT's and Gemini's publication inventories, held here earlier, are
+now current on `main` (`408926fae3`, `cb983fbedd`).
 
 ## Catena Omnia Waves 7–10 expansion, fragment-loci sharding, and 100% canonical chapter coverage, 2026-12-10
 

@@ -4,7 +4,7 @@ schema_version = 1
 id = "claude-advent4-known-issues-2026-12-10"
 owner = "PROJECT-WORK.md"
 promise = "Fix the known issues left by the Claude Fourth Sunday of Advent work, as the maintainer asked on 2026-12-10: archive the two 2026-12-09 revision runs, repair the standing advisories of both Claude leaves through reviewed revision runs, restore the Catena accounting the Alphonsus author-standing row broke, and fix shared records and scripts only where no GPT or Gemini file has to change, holding the rest for their owners; then publish."
-state = "in_progress"
+state = "complete"
 
   [[deliverables.requirements]]
   id = "claude-advent4-known-issues-archive"
@@ -39,8 +39,8 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "claude-advent4-known-issues-live"
   criterion = "The work reaches origin/main as a fast-forward after the deploy gates pass locally, the Pages run succeeds, and the live pages it changed match the local site build."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  evidence = ["PROJECT-WORK.md", "release/public-alpha.json", "release/browser-products.json"]
 
 [[deliverables]]
 id = "claude-christmas-integration-2026-12-10"
