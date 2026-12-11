@@ -17,6 +17,11 @@ The full study, concise study and parish homily are in preparation for
 the scope. The local deliverable includes the three source editions, their
 reader conversions and their independent reviews.
 
+The [celebration and text inventory](src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/context.md)
+identifies the ten units on printed Missal pages 14–15. Two dated Ordos
+corroborate the calendar appointment. Run `d5906c99bd9b2f93` passed the
+scope and context stages and entered research.
+
 ## Pages deploy: retry a timed-out deployment, 2026-12-10
 
 <!-- promised-deliverable: pages-deploy-retry-2026-12-10 -->
