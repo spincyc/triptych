@@ -6,9 +6,9 @@ document = "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"
 source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
 role = "official-control"
 states = ["cataloged", "acquired", "inspected"]
-context = "General calendar and Sunday appointments, with printed abbreviation and boundary control."
+context = "Vatican page images control rank, occurrence, commemoration, Mass Ordinary and proper boundaries."
 source_fingerprint = "sha256:489586789f24da05ee18ba23686f134dd71e18c7a91bd4b22190fa922d10dd76"
-loci = ["LIII, [14]–15, 293; nos. 88–97, 1082"]
+loci = ["RG 11a, 15 (PDF 10), 20–21 and 30a (PDF 11), 91 row 6 (PDF 14–15), 109 and 111a (PDF 16)", "RGMR 431–432b and 434a (PDF 29), 475a–476 (PDF 31), 494b and 500–501 (PDF 32)", "LIII, [14]–15, 293; nos. 88–97, 1082"]
 
 [[bindings]]
 source_id = "artifact.catholic-church.missale-romanum.benziger-iuxta-typicam-1962.ia-djvu-ocr"
@@ -212,7 +212,7 @@ role = "textual-control"
 states = ["cataloged", "acquired", "inspected"]
 context = "Biblical context, numbering and comparison with the liturgical selection. English readings in the paired texts follow Lasance."
 source_fingerprint = "sha256:86aa4aafa5cb1a66218d81b3f7735715d33eac0a1b62c9c471499728c0838a11"
-loci = ["1Cor.3.1-23", "1Cor.4.1-21", "1Cor.16.8"]
+loci = ["1Cor.1.2", "1Cor.3.1-23", "1Cor.4.1-21", "1Cor.16.8"]
 
 [[bindings]]
 source_id = "passage.jerome.commentarii-in-isaiam.1865-vallarsi-migne-pl24.isaiah-45-8"
@@ -353,9 +353,9 @@ source_fingerprint = "sha256:1a8f85f9e12d7af2d7dccbe474037092037dfbab10222b39c03
 source_id = "artifact.thomas-aquinas.expositio-super-isaiam-ad-litteram.latin-corpusthomisticum-chapters-40-49-2026-10-13.aquinas-isaiah40-e257c197"
 role = "direct-witness"
 states = ["cataloged", "acquired", "inspected"]
-context = "Aquinas on the birth of Cyrus and the image of the fruit tree in the literal exposition."
+context = "Isaiah 40 on the visible Son, the judgment, and the exiles’ return. Isaiah 45 on Cyrus and, mystically, the Virgin receiving and believing the angel’s word."
 source_fingerprint = "sha256:746ec252978527e01935f06eed43d4a3a388489c9be1f5251ebd44baa1f58866"
-loci = ["cap. 45, Rorate at Is 45:8"]
+loci = ["cap. 40 [85000], Vox clamantis to Vox dicentis, on Is 40:3–5", "cap. 45 [85005], Rorate and Mystice, rorate, on Is 45:8"]
 
 [[bindings]]
 source_id = "artifact.thomas-aquinas.super-i-ad-corinthios.latin-corpusthomisticum-web-2026-07-26.c1c-html-8be5b71c"
@@ -385,9 +385,9 @@ loci = ["vol-i-p-243", "vol-i-p-244", "vol-i-p-245", "vol-i-p-246", "vol-i-p-247
 source_id = "artifact.ildefonso-schuster.the-sacramentary.1924-burns-oates-washbourne-volume-1-english.isidore-machine-text-e78f3515"
 role = "reception"
 states = ["cataloged", "acquired", "inspected"]
-context = "Schuster, English OCR on the historical Mass, its Collect, Secret and Postcommunion; paraphrase only."
+context = "Machine-text finding aid for Fourth Sunday. The 1924 printed pages control the reception claims."
 source_fingerprint = "sha256:ba1999084cfbd51b025743c26d07fc6b441d12c5bdd506f9d5ce07c875628280"
-loci = ["vol. I, pp. 352–356"]
+loci = ["The Fourth Sunday of Advent, vol. I, printed pp. 352–356"]
 
 [[bindings]]
 source_id = "artifact.catholic-encyclopedia.volume-11.new-york-1911.newadvent-11567b-bff0dda8-article-text"
@@ -524,3 +524,45 @@ role = "lead"
 states = ["cataloged"]
 context = "Structural match in the formulary index only. No direct reading of this chapter or exposition of a Sunday proper is claimed."
 loci = ["Summa L"]
+
+[[bindings]]
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.latin-wikisource-web-2026-09-05.book-2-html-5e1ec0cf"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Ambrose explains Mary’s response to Gabriel’s greeting, especially its singular blessing and the author of grace. Compare PL 15, cols. 1555D–1556A, book II HTML lines 498–499."
+source_fingerprint = "sha256:7daf111995415d8417a8f1e40c085b97f0d96960a3beeb5aca27e2816590615d"
+loci = ["2.8", "2.9"]
+
+[[bindings]]
+source_id = "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.11-40-3"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Jerome compares two wordings of Isaiah 40:3–5 and interprets them of the Baptist, the peoples of the desert, Christ’s baptism and the teachers of the churches. Book XI, PL 24, cols. 415a–b."
+source_fingerprint = "sha256:c49d46c5d2f6a702edfea55d5d364a8bcf197626bb75b339f05e342b1626c180"
+loci = ["11.40.3"]
+
+[[bindings]]
+source_id = "artifact.ildefonso-schuster.the-sacramentary.1924-burns-oates-washbourne-volume-1-english.ia-original-volume-1-13aa55ad"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "English page images of the entire Sunday chapter. Historical and liturgical claims collated at their printed paragraphs."
+source_fingerprint = "sha256:ebc4de4527c14f714355a5f72f7075cc3e57cb1471b9effa4350c1238a8bbd12"
+loci = ["The Fourth Sunday of Advent, I, pp. 352–356 (PDF 368–372), before Christmas Eve", "p. 352, station and exceptions to borrowing; p. 353, Collect and Epistle; pp. 353–354, Gradual and Alleluia; pp. 354–355, Gospel and Offertory; p. 355, Secret and Communion; pp. 355–356, Postcommunion"]
+
+[[bindings]]
+source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.luke-1-28-29"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "The checked Latin of sections II.8–9 in the registered excerpt agrees with both sections in the separately inspected book II HTML. The checked text occupies lines 8–10."
+source_fingerprint = "sha256:8961b778b25d8de44717e907a493b5a8861327ce29183667488c14a7b136c32e"
+loci = ["2.8", "2.9"]
+verified_on = "2026-12-11"
+
+[[bindings]]
+source_id = "artifact.ildefonso-schuster.the-sacramentary.1924-burns-oates-washbourne-volume-1-english.fourth-advent-offertory-secret-communion-ae3805d2"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Four consecutive paragraphs collated with the 1924 scan on the Offertory greetings, Mary’s dedication, the Secret and the Communion."
+source_fingerprint = "sha256:9593765d817afe6fc0770fe0a8231dfeaf61ce5c32a945467e35697360f738f9"
+loci = ["Fourth Sunday of Advent, pp. 354–355, from “The Offertory is from St Luke” to “sins in his Blood”"]
+verified_on = "2026-12-11"

@@ -28,8 +28,17 @@ compares Cyril of Alexandria and Gregory the Great on who sees salvation
 in Luke 3:6. Registration checked 70 source bindings and the 19 distinct
 admitted passages. The strict source-reader projection regenerated and
 verified 86,525 files. Refreshing the GPT inventories also brought the
-four previously stale binding hashes recorded below up to date. Independent
-research review and the three authored editions are still due.
+four previously stale binding hashes recorded below up to date.
+
+The first independent research review requested five corrections. The
+revised dossier distinguishes Luke's narration from John's preaching,
+separates the two Lucan greetings, and cites the printed Schuster pages and
+numbered Missal rubrics. The shared chronology locates the writer in
+Ephesus and the recipients in Corinth for 1 Corinthians 4:1–5. The revised
+registration passes with 75 bindings and 21 distinct admitted passages.
+The strict source-reader replay passes. The 11 Gemini inventory diagnostics
+from `make check-sources` also occur at the starting revision. A second
+independent research review and the three authored editions are still due.
 
 ## Pages deploy: retry a timed-out deployment, 2026-12-10
 
