@@ -50,74 +50,55 @@ run_id = "d5906c99bd9b2f93"
 workflow = "proper-study"
 workflow_version = 21
 stage = "research-review"
-iteration = 0
+iteration = 1
 disposition = "CHANGES_REQUIRED"
-standing = 5
+standing = 2
 accepted_count = 0
-advisory_count = 1
+advisory_count = 2
 observation_count = 0
 
 [[stages]]
 stage = "research-review"
-iteration = 0
+iteration = 1
 disposition = "CHANGES_REQUIRED"
 run_id = "d5906c99bd9b2f93"
 workflow = "proper-study"
 workflow_version = 21
-standing = 5
+standing = 2
 accepted_count = 0
-advisory_count = 1
+advisory_count = 2
 observation_count = 0
 
 [[findings]]
 stage = "research-review"
-id = "RES-001"
+id = "RES-SCRIPTURAL-ENGLISH"
 severity = "blocking"
-location = "research/interpretations.md:5, 18, 25, 53; propers/verified.md, no. 93"
-problem = "The first interpretation frames its governing question as a promise John makes and says that John quotes the prophet. Luke 3:3 reports John's preaching. In verses 4–6 the evangelist introduces Isaiah in his own narrative, and verse 7 begins John's reported address to the crowds. Both readings depend on whose words promise that all flesh will see salvation. Gregory XX.7 explicitly asks where the prophet directed his gaze."
-required_result = "Attribute the quotation to Luke and the prophecy to Isaiah throughout the question and the two literal summaries. Keep John as the preacher of repentance to whom Luke applies the prophecy. For example, ask how Isaiah's promise, quoted by Luke, can include all flesh when few saw the infant. Describe Luke identifying John's preaching with Isaiah's voice in the wilderness."
+location = "propers/verified.md lines 3, 11, 27, 35, 51, 59, 134; research/context.md, Study-text sources and collation; research/scope.md line 11"
+problem = "The paired text and evidence records designate Lasance as the English for all ten units. The edition-specific study profile requires Douay–Rheims Challoner for directly scriptural text and a historical hand missal for the orations (guidance/liturgy/roman-1962-propers.md lines 8–11 and 351–366). This changes actual words. In Luke 3:2 the 1945 hand missal reads ‘the word of the Lord came to John’, while the registered Challoner reads ‘the word of the Lord was made unto John’. At Isaiah 7:14 Lasance has ‘bring forth a son’, and the registered Challoner has ‘bear a son’."
+required_result = "Collate the directly scriptural English in the Introit, Epistle, Gradual, Gospel, Offertory and Communion to the registered Challoner chapters at the precise appointed limits. Identify any liturgical frame, added word or acclamation supplied separately from Lasance, especially the greeting by name at the Offertory. Preserve the sourced hand-missal English for the three orations, the non-biblical Alleluia and the Ordinary, and preserve Lasance as a separately credited historical comparison. Reconcile the collation and research records with those choices so the study has a single unambiguous text to print."
 repair_target = "research"
 
 [[findings]]
 stage = "research-review"
-id = "RES-002"
+id = "RES-CANDIDATE-EXTENTS"
 severity = "blocking"
-location = "research/scope.md:19, 25–26; research/interpretations.md:13, 18–19; research/source-bindings.toml and source-dispositions.toml"
-problem = "The survey joins Luke 1:28 to 1:42 but supplies Ambrose on 1:34 and 1:42 while omitting his available direct reading of Gabriel's greeting. In Exposition of Luke II.8–9 he explains the singular greeting by Mary's reception of the author of grace. At the Gospel's Isaiah 40:3–5 quotation the row mentions Thomas's Isaiah commentary generically, while the actually available Expositio 40 [85000] distinguishes the visible Son, a judgment interpretation citing Apocalypse 1:7, and a reading about removing impediments to the exiles' return. Jerome XI on Isaiah 40:3–5 juxtaposes the textual forms of the prophecy and interprets the desert among the nations. These particulars bear directly on the two interpretations' controlling dispute. Even the already cited Thomas 45 [85005], at Mystice, Rorate, identifies the sprouting earth as the Virgin receiving and believing the angel's word. The audit captures Cyrus and the clouds but loses this expressly argued link to the Offertory."
-required_result = "Complete the distinct reception entries for Gabriel's words, Elizabeth's blessing and Isaiah's embedded prophecy, with direct evidence checked at its natural scope. Compare the relevant wording and inference with the existing lanes. Preserve Thomas's literal and mystical readings of Isaiah 45 and his reported alternatives on Isaiah 40, with the editorial whole-Mass application clearly attributed. Register/dispose the particular witnesses actually read, including any rights-limited edition. No additional interpretation is needed."
-repair_target = "research"
-
-[[findings]]
-stage = "research-review"
-id = "RES-003"
-severity = "blocking"
-location = "research/scope.md:9, 21, 24, 26–30, 70; research/interpretations.md:48; research/source-bindings.toml:385; source-dispositions.toml, schuster-fourth-advent"
-problem = "The study uses Schuster’s historical argument and his explanation of devotio as evidence, while its sole binding is the OCR and the scope explicitly leaves image collation open. The registered public-domain printed witness is available. I matched the original 1924 scan's SHA-256 13aa55ad6422aa379be5a4cbad2d72c0eb776ef57aaad6dfdd12bc9ce97a3299 and inspected printed pp. 352–356 (PDF 368–372). Page 352 explicitly excepts the Offertory as well as the Epistle and three collects from the claim of borrowing. Pages 354–355 distinguish the angel's and Elizabeth's greetings and identify devotio as consecration sealed by a vow."
-required_result = "Collate the Schuster claims actually used against the identified printed pages and bind the inspected facsimile and native loci. Bring the OCR/facsimile dispositions and the scope's statement of limits into agreement with that work. Preserve the Offertory exception wherever the chant-borrowing claim is retained. Any uncollated claim should remain a research lead."
-repair_target = "research"
-
-[[findings]]
-stage = "research-review"
-id = "RES-004"
-severity = "blocking"
-location = "research/context.md:9, 32; research/review-dependencies.toml; research/source-bindings.toml:5–11; src/sources/calendars/roman-1962/rubrics.yaml:28–33, 78–85"
-problem = "The context cites specific front-matter rulings on occurrence, commemorations, Gloria, Creed and Preface. The research seal includes the derivative rubrics.yaml but none of its declared Assembling the Mass owners, including research/rubric-index.md. The Vatican facsimile binding names only the December calendar, the proper, and no. 1082. Its stated inspected extent does not include the underlying numbered front-matter rules. For instance, the index records RG 91 at digital pp. 14–15 and independently identifies RG 109, 111 and RGMR 431–432 and 475–476."
-required_result = "Establish direct control at the numbered front-matter loci in the already registered 1962 witness, recording the pages and actual scope inspected, or include the specific same-family rubric index and source records on which the derivative findings rely. Confirm that the next research seal contains the evidence actually used for the cited branch decisions."
-repair_target = "research"
-
-[[findings]]
-stage = "research-review"
-id = "RES-005"
-severity = "blocking"
-location = "research/chronology-annotations.tex:104; research/scope.md:42; src/sources/chronology/orientation.yaml"
-problem = "The actual generated lookup for 1 Corinthians 4:1–5 supplies the title of the letter and the years AD 56–57. The Context cell gives neither Paul's writing location nor the action in the appointed verses. The research itself identifies the sending city and addressee. First Corinthians 1:2 addresses Corinth, 16:8 locates Paul in Ephesus, and 4:1–5 concerns faithful stewards awaiting the Lord's judgment. The generated row is the only chronology row for this Epistle, so neither study gives the reader the supported place in its date-and-location table."
-required_result = "Supply the scoped, sourced orientation in its shared owner and regenerate the leaf's chronology by its normal entry point. Distinguish Ephesus as the place of writing and Corinth as the destination. Identify what Paul tells the Corinthians about their judgment of stewards and retain both composition proposals. Do not hand-edit a generated cell."
+location = "research/source-dispositions.toml lines 483–493, 620–630 and 867–877"
+problem = "Three candidate extents disagree with the native loci identified in their rows. The Payne Smith row covers Sermon VI lines 209–219 but records only Luke 3:4. Line 219 answers the objection about impediments with both the leveling of the terrain and the promise to all flesh (3:5–6). Both full-Sunday Schuster rows identify pp. 352–356 yet list only Luke 1:28, 1:42 and Isaiah 7:14, the subjects of the separate four-paragraph extract. On p. 353 the author expressly expounds 1 Corinthians 4:1–5, including Paul's conscience and Christ's judgment. On p. 354 he expounds the Baptist hearing God's word in the desert. These checked passages disappear from the recorded reach of the whole-Sunday candidates."
+required_result = "Match each candidate's Scripture reach to the specific paragraphs actually proposed. Represent the Pauline discussion and John's call where the whole-Sunday Schuster loci are recorded, or split those loci into individually identified candidates with their own scope and disposition. Keep the four-paragraph derivative at its narrower extent. For Payne Smith, distinguish the sections commenting on the voice and straight paths from the objection answered by Luke 3:5–6, retaining the relevant attribution limits and the separate admitted v. 6 extract. Reconcile the dispositions and bindings without promoting unresolved candidates."
 repair_target = "research"
 
 [[advisories]]
 stage = "research-review"
-id = "RES-006"
+id = "RES-VIOLET-RUBRIC"
 severity = "advisory"
-location = "propers/verified.md:27, English Epistle"
-problem = "Lasance p. 131 prints a semicolon before an uppercase ‘Who’ in the second half of verse 5. The collation has the semicolon but changes the capital to lowercase. The transcription conventions do not declare capitalization changes."
-required_result = "Restore the printed capital and check the historic English's punctuation with that page during revision."
+location = "research/context.md line 32; research/source-bindings.toml, Vatican facsimile loci"
+problem = "The wording ‘violet-vestment rule at RGMR 431–432b’ can suggest that these paragraphs assign violet to Advent. PDF 29 establishes which Masses omit the Gloria when violet is used. The assignment of violet from Advent I through the Christmas Vigil is General Rubric 128a, p. XX, PDF 18."
+required_result = "Cite RG 128a for this Sunday's color and RGMR 432b for the consequent omission of the Gloria. Add the additional primary locus to the appropriate collation record after inspecting it."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-ORDO-SNAPSHOT"
+severity = "advisory"
+location = "research/context.md line 11"
+problem = "The passage IDs immediately following the account of the 11 December inspection point to the 6 December snapshots. Both dated pairs exist, and both ordos agree about the celebration. The source bindings distinguish the earlier comparison from the later acquisition."
+required_result = "Point the 11 December inspection to the two 2026-12-11-web passage IDs. Identify the 6 December records as the earlier comparison if they are also cited there."

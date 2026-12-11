@@ -37,8 +37,15 @@ numbered Missal rubrics. The shared chronology locates the writer in
 Ephesus and the recipients in Corinth for 1 Corinthians 4:1–5. The revised
 registration passes with 75 bindings and 21 distinct admitted passages.
 The strict source-reader replay passes. The 11 Gemini inventory diagnostics
-from `make check-sources` also occur at the starting revision. A second
-independent research review and the three authored editions are still due.
+from `make check-sources` also occur at the starting revision.
+
+The second review confirmed the appointments and chronology. Its two
+required revisions corrected the English witness for the scriptural
+propers and the biblical scope of the Payne Smith and Schuster records.
+The revised collation distinguishes Challoner's scriptural English from
+Lasance's prayers and liturgical cues. Registration verified 75 bindings,
+87 dispositions and the strict source-reader projection. Research review
+and drafting continue.
 
 ## Pages deploy: retry a timed-out deployment, 2026-12-10
 
