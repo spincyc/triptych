@@ -18,6 +18,24 @@ production record or release record was opened. Nothing here comes from the
 monograph on the feast was opened. This record settles what is studied.
 Research collates the sources and may correct it from evidence.
 
+**Revision, 10 December 2026.** Re-resolved for the `proper-study` v21
+revision of this leaf, run `b9ee489b4bb28f17`, seeded at commit
+`e34803e6b413e6a0c30ecc6c7be25757ed8d8253`, by `claude-opus-5-5` in a fresh
+Claude Code harness subagent. The run's research handoff,
+`workflows/reviews/claude-pc-g03-revision-2026-12-10/HANDOFF.md`, was read as
+preliminary leads; it asks for repairs to the research, the studies and the
+homily, and nothing in it bears on the celebration, its date or its
+inventory. Its one lead for this record, the change to the finding-aid index,
+was checked in the index and its commit and is recorded below. The
+computation was run again with the same result; the USCCB *Liturgical
+Calendar* 2027 was fetched again and matched its registered hash and length,
+and its entry for 8 December was read again; the readings page was fetched
+again and gives the same heading, number and citations (*Sources read*). The
+edition registry rows, the Makefile edge and the shared owner named below
+stand as written, and no governing guidance named here has changed since the
+first resolution. The identity, occurrence, inventory, boundaries and branches
+below are unchanged.
+
 ## Identity, governing books and territory
 
 | Field | Resolution |
@@ -40,10 +58,14 @@ Research collates the sources and may correct it from evidence.
 
 The finding-aid index `src/sources/calendars/postconciliar/propers.yaml`
 carries this Mass as `immaculate-conception-blessed-virgin-mary`
-(`registry: pc-12-08`). Its readings agree with the *Ordo* read below, except
-that it copies the *Ordo*'s psalm division `3bc-4` (see *Appointed
-inventory*), and it lists no Preface or blessing. It is a lead; this record
-controls. The index is shared calendar data and is not edited here.
+(`registry: pc-12-08`). At the first resolution it copied the *Ordo*'s psalm
+division `3bc-4` (see *Appointed inventory*). Since 10 December 2026 (commit
+`e7af293e96`, by that file's owner) it carries `3cd-4`, the strophe the *Ordo*
+prints for this psalm elsewhere and the readings page gives, and records the
+*Ordo*'s `3bc-4` in the celebration's notes. Its readings now agree with the
+citations this record follows. It still lists no Preface or blessing. It is a
+lead; this record controls. The index is shared calendar data and is not
+edited here.
 
 ## Occurrence on 8 December 2026
 
@@ -324,6 +346,17 @@ registered after context resolution and are now held as restricted records:
 the readings page and the three *Nova Vulgata* books are bound in
 `source-bindings.toml` (bindings 6 and 74–76).
 
+**10 December 2026, at the revision.** Fetched whole into the run's ignored
+scratch space and hashed before reading:
+
+| Source | State and check | What was read |
+| --- | --- | --- |
+| USCCB *Liturgical Calendar* 2027, `https://www.usccb.org/resources/2027cal.pdf` | HTTP 200; matched the registered SHA-256 `d7997b57…` and 662,348 bytes | Printed p. 12 (PDF p. 14), text layer: the entry for Tuesday 8 December as recorded under *Dated official witnesses* |
+| USCCB readings page for 8 December 2026, `https://bible.usccb.org/bible/readings/120826.cfm` | HTTP 200, 57,378 bytes, SHA-256 `85919d0eed9eb695ee3fb5e89aa6c202d6f382da78c8a54db1d3109c3702705c`. Not the registered state of 9 December (`1d8b51ca…`), whose length it shares; the page carries per-request form tokens. Not registered: unbound corroboration, on which nothing rests alone | Title, "Lectionary: 689", the citation of every unit as recorded above, response (1), and no "Or" alternative. No wording retained |
+
+The finding-aid index was read in the repository at its current state and in
+its commit `e7af293e96`. Nothing fetched is retained in the repository.
+
 ## What remains for research
 
 - **Missal texts.** The early sources of the Collect, the two other prayers,
@@ -338,13 +371,25 @@ the readings page and the three *Nova Vulgata* books are bound in
   and its variants; Isaiah 61:10's omitted bridegroom; Psalm 87 (86):3 and
   Malachi's sun of justice.
 - **The psalm division.** Whether the *Ordo*'s `3bc-4` at no. 689 is a misprint
-  for `3cd-4`, as every other use read here and the United States page suggest;
-  the finding-aid index copies it (a defect for that index's owner, not edited
-  here).
+  for `3cd-4`, as every other use read here and the United States page suggest.
+  The finding-aid index, which copied it at the first resolution, has carried
+  `3cd-4` since 10 December 2026 and records `3bc-4` in its notes. The leaf
+  audit's account of the index (`propers/verified.md`, *Discrepancies*,
+  item 1) still says that it copies `3bc-4`; that record is research's to
+  bring up to date.
+- **Revision leads (run `b9ee489b4bb28f17`).** The research handoff's other
+  leads concern research records (the Chrysostom, Jerome and Preface
+  findings, and the author-standing rows now held for Pius IX, Duns Scotus and
+  Anselm), the studies and the homily. None changes this record's inventory,
+  boundaries or branches, and each is left to the stage that owns it.
 - **Instance, audit and dependencies.** `instance/manifest.md`,
   `propers/verified.md`, `research/review-dependencies.toml` and the chronology
-  inputs are not yet written. They must name the owner above, the edition
+  inputs were not yet written at the first resolution; the first run's
+  research wrote them. They must name the owner above, the edition
   registry records and the Makefile edge, and carry the twelve keys
   listed under *Appointed inventory* in that order.
-- **Registration.** The four unregistered states above, and any read in
-  research, as metadata only, with their bindings.
+- **Registration.** The four states read on 9 December were registered at the
+  first run (see the registration note above). Any read in research is
+  registered as metadata only, with its binding. The readings-page state of
+  10 December is unbound corroboration and needs no registration unless a
+  claim comes to rest on it.

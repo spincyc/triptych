@@ -902,3 +902,301 @@ observations of the passing reviews are in
 `evaluations/blocking-findings-v1.toml`.
 
 **Print.** No export was requested. No PDF was built or inspected.
+
+## Expansive study: proper-study `b9ee489b4bb28f17`, author-study, iteration 0 (2026-12-10)
+
+**Revised.** This run carries the maintainer's request of 10 December 2026 to
+repair the advisories recorded by run `0b5aaace6f7454a3`. No blocking, carried
+or advisory finding was forwarded in the packet; the study's share of the
+handoff's advisories was repaired from the revised research. Each source
+behind a changed sentence was reread in its registered text before the
+sentence changed. Section files changed: `10-appointed-texts.tex`,
+`30-new-eve-enmity.tex`, `40-full-of-grace-redemption.tex`,
+`50-church-without-spot.tex`, `60-comparison.tex` and `95-references.tex`.
+`generation-metadata.tex` now states this run and adds this revision's
+contribution. The manifests, research records, generated files, the concise
+study and the homily are unchanged.
+
+- **Original sin and the first reading (STU-037).** The objection of Bernard
+  and Aquinas now opens with what the reading tells: the man says that he hid
+  himself and admits that he ate of the tree (Gn 3:10, 12). The transmission
+  of original sin to the first parents' descendants stands in its own
+  sentence, as the Church's teaching.
+- **The comparison's closing paragraph (STU-038).** The sentence assigning
+  the first and third interpretations to the Lectionary and the antiphons, and
+  the second to the prayers, disagreed with the table and is cut. The
+  paragraph begins with Aquinas's objection.
+- **Ambrose on Mary's pondering (STU-039).** The study now gives Ambrose's
+  two reasons as he gives them on Lk 1:29 (*Expositio in Lucam* II.8,
+  passage `luke-1-28-29`): she pondered with modesty, because she trembled,
+  and with prudence, because she wondered at the new form of blessing.
+- **Eve and Mary credited by clause (STU-040).** The close of the Annunciation
+  comparison and the allegorical sense of the first interpretation now credit
+  faith and obedience to Justin and Irenaeus, life through a woman against
+  death through a woman to Jerome (Letter 22.21, NPNF II.6) and Bede (Hom.
+  I.1, PL 94), and the mother of the living by grace to Chrysologus. Both were
+  reread.
+- **Bede's sun of justice said once (STU-041).** The full quotation stays in
+  the third interpretation. In the second it is one clause keeping the
+  communion antiphon.
+- **The holy arm (STU-042).** "Augustine's holy arm" now reads "The holy arm,
+  for Augustine, and the seed of the woman, for Irenaeus".
+- **The rubric's verb (synthesis-review observation).** The first
+  interpretation now says that the *Ordo* directs that the half-verse be
+  interpreted according to the Hebrew truth, as the account of the appointed
+  texts does.
+- **Jerome on the sun of justice (from research RES-022).** The third
+  interpretation now reports Jerome on Mal 3:1–2 (PL 25, unit 3.2, read in the
+  bound text): the Lord who comes to his temple, the Church, is the judge of
+  truth, the Son of Jn 5:22, "who is the sun of justice, and in whose wings is
+  healing". Its allegorical sense names Jerome beside Bede. Bede remains the
+  only Father joining the sun to Mary. The References entry now cites
+  Malachi 3:1–2.
+- **The *Nova Vulgata* (the study's share of SYN-006).** At its first use the
+  study now says in one clause that it is the revised Latin Vulgate that John
+  Paul II promulgated in 1979 chiefly for use in the liturgy, from
+  *Scripturarum thesaurus* as `scope.md` §4 records it. No wording of that
+  restricted text is reproduced. The References add the constitution.
+- **Checked and left unchanged.** Research RES-021 (Chrysostom's order on Eph
+  1:6) and RES-023 (the Collect's ground and the Preface's purpose) needed no
+  study change: the study's anagogical sense already follows Chrysostom's
+  order, and the study nowhere credits the Preface with the Collect's ground.
+  The synthesis and homily advisories (SYN-006, SYN-009 to SYN-012, HOM-008)
+  belong to their own stages.
+
+**Substantive word count.** About 12,000 words on the same measure as
+iteration 0 of the first run. The appendices are about 1,800 words.
+
+**Checks run on the revised sources (2026-12-10).** Passed: `tools/tpt
+document-types refresh --check`; the content-phase check of
+`scripts/_proper_study.py` for the research edition with presentation,
+format, authority, orientation and orientation-v4 requirements; the
+content-preflight checks references-used, identifiers-resolve,
+bindings-valid, relation-coverage, unquoted-not-quoted,
+structural-meta-labels, house-voice, section-references, the three
+chronology checks and provenance-matches-run; `tools/tpt web-edition`
+conversion to the run's author-study web probe for this iteration (twelve
+`proper-*` anchors, each once); and `tools/check-web-edition` for this leaf.
+At first restricted-not-reproduced failed, on the research's binding of the
+Holy See's English of *Scripturarum thesaurus* in the role
+`translation-control`, which that check reads as a declaration that the
+study's English is that restricted text's words. The study quotes none of it.
+The binding is research's record and the study stage did not edit it. Before
+the study's second pass the driver changed that binding's role to
+`bibliographic`, the role of its Latin, and re-pinned its disposition row; the
+change makes the accepted research review stale for that binding, and a new
+independent research review is required. On the second pass
+(2026-12-10) every check above was run again on the unchanged study and
+passed, restricted-not-reproduced included (95 bound sources, 17 restricted,
+none reproduced), with a fresh web-edition conversion to that iteration's
+probe. No study text changed on that pass. No PDF was built. The canonical web
+edition is not regenerated by this stage.
+
+## Expansive study: proper-study `b9ee489b4bb28f17`, author-study, iteration 2 (2026-12-10)
+
+**Revised.** Study review 0 of this run returned one blocking finding,
+STU-043, owned by research, and four advisories. Research re-entered,
+repaired STU-043 and the research side of STU-044 to STU-046, and passed a
+new independent research review. This pass forwarded no blocking, carried or
+advisory finding; it carries the study's share of the review's advisories
+from the revised research. Section files changed:
+`30-new-eve-enmity.tex`, `40-full-of-grace-redemption.tex` and
+`50-church-without-spot.tex`. The manifests, research records, generated
+files, generation metadata, the concise study and the homily are unchanged.
+
+- **Two quotations made whole (STU-044).** Bede on Gn 3:15 (*In principium
+  Genesis* 1.74, binding 35) now reads "drives away the snares and venomous
+  persuasions of the devil, detected at their very beginning", keeping the
+  *suasiones venenosas* on which the next paragraph's "as for Augustine and
+  Bede" rests. Jerome on Eph 1:4 (binding 59) now reads "Little children are
+  immaculate, because, whole in body, they have committed no sin, and yet not
+  holy", rendering *integro corpore*.
+- **Jerome's own proof from Galatians (STU-045).** The third interpretation
+  now says that Jerome proves the baptismal robe of Is 61:10 from Paul
+  (Gal 3:27), as his commentary does (*Quotquot enim in Christo baptizati
+  sumus, induimur Christo*; binding 61), instead of presenting the verse as
+  the study's own parallel. The Douay–Rheims wording of the verse is
+  unchanged.
+- **A negative scoped to the evidence (STU-047).** The "short step" in the
+  second interpretation is now "one taken neither by Paul nor by any Father
+  read here".
+- **Left to research.** STU-046 (John 5:22 in the Douay–Rheims John binding)
+  was repaired in the research re-entry and needed no study change. Research
+  review's advisory RES-024 (`context.md`, the psalm-division bullet) is
+  research's record and was not touched.
+
+**Substantive word count.** About 12,000 words on the same measure as
+iteration 0 of the first run; the pass adds about ten words. The appendices
+are unchanged at about 1,800 words.
+
+**Checks run on the revised sources (2026-12-10).** Passed: `tools/tpt
+document-types refresh --check`; the content-phase check of
+`scripts/_proper_study.py` for the research edition with presentation,
+format, authority, orientation and orientation-v4 requirements; the
+content-preflight checks references-used, identifiers-resolve,
+bindings-valid, restricted-not-reproduced, relation-coverage,
+unquoted-not-quoted, structural-meta-labels, house-voice, section-references,
+the three chronology checks and provenance-matches-run; `tools/tpt
+web-edition` conversion to the run's author-study web probe for this
+iteration (twelve `proper-*` anchors, each once); and `tools/check-web-edition`
+for this leaf. No PDF was built. The canonical web edition is not regenerated
+by this stage.
+
+## Concise study: proper-study `b9ee489b4bb28f17`, derive-synthesis, iteration 0 (2026-12-10)
+
+**Revised.** The concise study is brought into line with the expansive study as
+revised and accepted in this run (study review iteration 1, PASS), and the
+synthesis advisories in the research handoff are repaired. No blocking,
+carried or advisory finding was forwarded in the packet. Every changed
+quotation or attribution was checked against the accepted study and, where
+named below, against the registered passage text. Five section files changed:
+`synthesis/00-inventory.tex`, `synthesis/05-overview.tex`,
+`synthesis/10-themes.tex`, `synthesis/20-commentary.tex` and
+`synthesis/90-references.tex`. `publication.toml` and `proper-components.toml`
+are unchanged. `tools/tpt document-types refresh` reported `synthesis.tex` and
+the generated page 2 current. The study, the homily and the research records
+are unchanged.
+
+- **The *Nova Vulgata* (SYN-006).** The page-1 inventory cell for the
+  Communion antiphon now gives only Psalm 87 (86):3 and Malachi 4:2. At the
+  first use in the commentary the *Nova Vulgata* is now "the revised Latin
+  Vulgate that John Paul II promulgated in 1979", as the study says. The
+  References add *Scripturarum thesaurus*, as the study's do, and the
+  *Nova Vulgata* entry now names Genesis only, the one book the concise study
+  cites from it.
+- **Eve and Mary credited by clause (SYN-009).** The overview's Allegorical row
+  now credits Justin with Mary's faith set against Eve's disobedience,
+  Irenaeus with the obedience that loosed what disobedience had bound, Jerome
+  and Bede with death through Eve and life through Mary, and Chrysologus with
+  the mother of the living by grace, following the study's revised allegorical
+  sense.
+- **Whose virginity and motherhood (SYN-010).** Ambrose's "A virgin conceived
+  us of the Spirit" is now introduced "Then, of the Church". Checked in
+  *Expositio in Lucam* II.7 (passage `luke-1-26-27`, line 7): *quia est
+  Ecclesiae typus, quae est immaculata, sed nupta. Concepit nos virgo de
+  Spiritu*.
+- **The rubric's verb (SYN-011).** Themes and Movement now says that the rubric
+  directs that the half-verse be interpreted according to the Hebrew truth.
+- **Ambrose's "first" (SYN-012).** The sentence now keeps the study's subject
+  and qualification: "The definition takes his 'first' back to her own
+  conception, a step beyond his words though in the direction of his thought."
+- **Original sin and the first reading (synthesis-review observation; the
+  concise match of STU-037).** The redemption paragraph now tells what the
+  reading tells, that the man says he hid himself and admits that he ate of
+  the tree, and gives the transmission of original sin its own sentence, as
+  the Church's teaching.
+- **Matched to the study's other repairs of this run.** Bede, *In principium
+  Genesis* 1.74, now reads "the snares and venomous persuasions of the devil"
+  (*insidias diaboli et suasiones venenosas*), and Jerome on Ephesians 1:4
+  "because, whole in body, they have committed no sin" (*integro corpore*);
+  both checked in the passage texts (STU-044). Jerome is credited with his own
+  proof of the baptismal robe from Galatians 3:27 (STU-045). The commentary
+  now reports Jerome on Malachi 3:1–2: the Lord who comes to his temple, the
+  Church, is the Son to whom the Father has given all judgment, "who is the
+  sun of justice, and in whose wings is healing" (checked in PL 25, unit 3.2:
+  *qui judex est veritatis*, *ad templum suum, id est, Ecclesiam*, *qui est sol
+  justitiae, et in cujus pennis est sanitas*); the References cite Malachi
+  3:1–2 with 4:2–3. The Communion antiphon's second clause is now said to
+  give a reason for Mary's glory, not the city's, as the study review's
+  STU-049 asks of the study.
+- **The Collect's ground kept to the Collect (RES-023).** The overview's
+  Literal row said that "the prayers" give the Son's foreseen death as the
+  ground of Mary's preservation. It now says that the prayers say God kept her
+  from every stain of original sin, and the Collect that he did so because of
+  the Son's death, foreseen.
+- **Checked and left unchanged.** Chrysostom on Eph 1:6 already stands in his
+  order (RES-021). Ambrose on Mary's wonder at the greeting (STU-039) is not
+  reported in the concise study as the cause of her trouble. The concise
+  study's opening sentence that the Fathers who read these texts of Mary speak
+  of her obedience, her singular grace and her likeness to the Church names no
+  author and is left; the study's STU-048 concerns a sentence that names
+  seven. The overview's Allegorical row keeps Bede alone for the sun of
+  justice; Jerome's naming of it is in the commentary. HOM-008 belongs to the
+  homily stage.
+
+**Substantive word count.** About 6,190 words: about 575 on page 1 (inventory
+and overview), about 1,390 in Themes and Movement and about 4,225 in the
+developed commentary. The apparatus adds about 890 words.
+
+**Checks run on the revised sources (2026-12-10).** Passed: `tools/tpt
+document-types refresh --check`; the synthesis content check of
+`scripts/_proper_study.py` with presentation, format, authority, orientation
+and orientation-v4 requirements; `tools/check-proper-components --phase
+content --edition synthesis`, also with the scratch build's auxiliary file;
+every synthesis content-preflight check of the `synthesis-preflight` gate,
+with provenance-matches-run; `tools/check-web-edition` for the leaf;
+`tools/document-schema check --phase content --run-gates` (no errors, three
+outputs); and conversion of the concise reader from `synthesis.tex` through
+the converter's edition selection, into scratch. A scratch pdfLaTeX build with
+a placeholder revision stamp, outside the print tooling, set 12 pages with no
+TeX errors and no overfull boxes. Its auxiliary file placed the inventory and
+overview markers on page 1, the chronology markers on page 2, themes from page
+3 to page 4 and the commentary start on page 5. It is not a print proof.
+
+**Not done.** No print export, no rendered inspection of the web reader, and
+no review of the revised concise study. The contribution record in
+`generation-metadata.tex` now names this revision of the concise study beside
+the study's, in the one declaration for this run's model, effort and client.
+
+## Homily: proper-study `b9ee489b4bb28f17`, derive-homily, iteration 0 (2026-12-10)
+
+**Revised.** By `claude-opus-5-5` in a fresh Claude Code subagent (packet
+effort high), after the study and the concise study were revised in this run.
+No blocking, carried or advisory finding was forwarded in the packet; the
+research handoff names one homily advisory, HOM-008. Changed:
+`homily/10-homily.tex` and `homily/90-note.tex`, and the contribution record
+in `generation-metadata.tex`, whose declaration for this run now names the
+homily beside the two studies. `tools/tpt document-types refresh` reported
+`homily.tex` current; `publication.toml`, `proper-components.toml`, the
+studies and the evidence records are unchanged.
+
+- **The step from Eve to Mary taught before it is used (HOM-008).** The
+  paragraph after Jerome on Romans 16:20 now says that in the first reading
+  the woman is Eve, whom Adam names at its end "because she was the mother of
+  all the living" (Gn 3:20, compared with the tracked Challoner text); that
+  the offspring who wins the war is Christ, and his mother is Mary; and that
+  Pius IX wrote that the Fathers saw the Redeemer and his Mother pointed out
+  together in God's words to the serpent, with the enmity of both against it.
+  Only then does it say that Mary's place is in the first half of the verse.
+  The report of the Fathers is moved there from the later paragraph, which
+  now begins "Justin and Irenaeus set Eve beside Mary as she was at the
+  Annunciation" and proceeds from the eternal enmity alone, so that nothing
+  is said twice. The bull's sentence was read again in the 1855 English
+  (the Gn 3:15 paragraph: "clearly and openly pointed out the merciful
+  Redeemer ... his Most Blessed Mother, the Virgin Mary, was designated, and
+  at the same time that the enmity of both against the serpent was signally
+  expressed"). The note lists the reasoning from the victor to his mother as
+  the homily's own and says that the bull reports only that the Fathers saw
+  her designated there; Gn 3:20 is added to the texts quoted, the loci and
+  the References.
+- **The speech checked against this run's other repairs.** It credits the
+  comparison of Eve's disobedience and Mary's obedience to Justin and Irenaeus
+  only and does not use Jerome's Letter 22, Bede or Chrysologus (STU-040,
+  SYN-009); it tells only the man's "I hid myself" and gives original sin its
+  own sentences in the preacher's voice (STU-037); it credits the Collect, not
+  the Preface, with the Son's foreseen death and the Preface only with the
+  beginning of the Church and the bride without spot (RES-023); it uses
+  Chrysostom only for his gloss on 1:6 and the leper (RES-021); it does not
+  use Ambrose or Jerome on Malachi (STU-039, RES-022); and the note keeps the
+  rubric's verb "interpreted" (SYN-011). No change was needed for these.
+- **What changes for the listener, and the textual detail.** Unchanged from
+  the first run: God's first person in Gn 3:15a, "I will put enmities", and
+  the Collect's *praevisa*.
+- **Length.** 1,577 spoken words by the count that strips TeX comments and
+  commands: an estimated 12.1 to 13.1 minutes at 130 to 120 words a minute;
+  91 sentences, averaging about 17 words, the longest 30. Read through
+  silently for sense and for one hearing; not spoken aloud or timed, and not
+  yet reviewed.
+
+**Checks run (2026-12-10).** Passed: `tools/tpt document-types refresh
+--check --leaf`; `scripts/_proper_study.py check`, content phase, homily
+edition, source mode, date 2026-12-08, with the presentation, format,
+authority, orientation and orientation-v4 requirements; every
+`check-content-preflight` check of the homily edition, and
+`provenance-matches-run` for this run; `document-schema check --phase content
+--run-gates` (no errors, three outputs); `check-generation-metadata`;
+`check-proper-components --phase content --edition homily`;
+`check-web-edition`. An author proof built with `tools/print-document` into
+scratch (not a print review) set 4 pages, the speech on pages 1-2 and the
+note and References on pages 3-4, with no overfull boxes or undefined
+references.

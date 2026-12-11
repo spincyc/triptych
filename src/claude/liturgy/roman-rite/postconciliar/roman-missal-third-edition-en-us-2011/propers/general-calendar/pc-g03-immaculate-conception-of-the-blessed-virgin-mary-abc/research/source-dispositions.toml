@@ -388,13 +388,13 @@ passage_ids = ["passage.bede.in-principium-genesis.latin-migne-pl-91.1-73"]
 [[sources]]
 id = "bede-in-principium-genesis-1-74"
 binding_index = 35
-binding_sha256 = "1d00b73eb2416b2adca5ba1e4c9c1c2c5ce454e91617fe5e8d98d9e26bb04f46"
+binding_sha256 = "d0710235c0da8cd1bcf082db0ba6270039f29adaba4ccbd27e98004fefe087fb"
 source_id = "passage.bede.in-principium-genesis.latin-migne-pl-91.1-74"
 source_fingerprint = "sha256:8ef2bc01879ffcb3a00408b2ba448642aa38f47ed3099dbd2fd068413d02aa84"
 locus = "Bede, In principium Genesis 1.74 (PL 91), on Gn 3:15"
 relationship = "direct-exegesis"
 disposition = "admitted"
-reason = "The bound verified passage has a validated canonical edge at Gen 3:15; Catena accepts it."
+reason = "The bound verified passage has a validated canonical edge at Gen 3:15; Catena accepts it. The woman crushes the head when the Church drives away the devil's snares and venomous persuasions, detected at their beginning (suasiones venenosas, reread at the research re-entry of 2026-12-10)."
 passage_ids = ["passage.bede.in-principium-genesis.latin-migne-pl-91.1-74"]
 
 [[sources]]
@@ -549,8 +549,8 @@ source_fingerprint = "sha256:32ddcdb1eee7314b6776176d5357ea56ff6bc1e7cd647366f1a
 locus = "Pius IX, Ineffabilis Deus (1854), English of the 1855 Murphy printing: the paragraphs on the Fathers' reading of Gn 3:15 and on Gabriel's salutation"
 relationship = "doctrinal-illumination"
 disposition = "deferred"
-reason = "Read and used as doctrinal illumination: the bull reports the Fathers' reading of Gn 3:15 and of 'full of grace'. It cannot yet be admitted: the author has no standing row, the OCR is damaged, and whether a dogmatic bull's report of patristic exegesis counts as Catena commentary is undecided."
-missing_criteria = ["author-standing: Pius IX has no row in src/sources/inventories/author-standing-v1.toml, so Catena eligibility is unreviewed", "passage-record: a verified passage needs a checked transcription of the two paragraphs from the damaged 1855 OCR", "catena-scope: decide whether a magisterial report of the Fathers' exegesis is admissible commentary"]
+reason = "Read and used as doctrinal illumination: the bull reports the Fathers' reading of Gn 3:15 and of 'full of grace'. It cannot yet be admitted: the OCR is damaged, and whether a dogmatic bull's report of patristic exegesis counts as Catena commentary is undecided. Since 10 December 2026 Pius IX has a row in src/sources/inventories/author-standing-v1.toml (blessed), and the Catena scope policy finds him eligible, so author standing is no longer a missing criterion."
+missing_criteria = ["passage-record: a verified passage needs a checked transcription of the two paragraphs from the damaged 1855 OCR", "catena-scope: decide whether a magisterial report of the Fathers' exegesis is admissible commentary"]
 scripture_extents = [{ token = "Gen", first_chapter = 3, first_verse = 15, last_chapter = 3, last_verse = 15 }, { token = "Luke", first_chapter = 1, first_verse = 28, last_chapter = 1, last_verse = 28 }]
 
 [[sources]]
@@ -562,8 +562,8 @@ source_fingerprint = "sha256:43045fd77cab7fc87d13f3bd0b5c01260a95604df5c285d6490
 locus = "Pius IX, Ineffabilis Deus (1854), Latin of the 1855 Murphy printing: the Gn 3:15 paragraph (per Illum ... immaculato pede) and the definition"
 relationship = "doctrinal-illumination"
 disposition = "deferred"
-reason = "The Latin of the same paragraphs, read for the Gn 3:15 paragraph and the definition; deferred for the same reasons as the English."
-missing_criteria = ["author-standing: Pius IX has no row in src/sources/inventories/author-standing-v1.toml, so Catena eligibility is unreviewed", "passage-record: a verified passage needs a checked transcription of the Gn 3:15 paragraph from the damaged OCR", "catena-scope: decide whether a magisterial report of the Fathers' exegesis is admissible commentary"]
+reason = "The Latin of the same paragraphs, read for the Gn 3:15 paragraph and the definition; deferred for the same reasons as the English. Author standing is no longer among them: Pius IX has had a row (blessed) since 10 December 2026, and the Catena scope policy finds him eligible."
+missing_criteria = ["passage-record: a verified passage needs a checked transcription of the Gn 3:15 paragraph from the damaged OCR", "catena-scope: decide whether a magisterial report of the Fathers' exegesis is admissible commentary"]
 scripture_extents = [{ token = "Gen", first_chapter = 3, first_verse = 15, last_chapter = 3, last_verse = 15 }]
 
 [[sources]]
@@ -679,37 +679,37 @@ scripture_extents = [{ token = "Eph", first_chapter = 1, first_verse = 3, last_c
 [[sources]]
 id = "jerome-in-ephesios-1-4"
 binding_index = 59
-binding_sha256 = "17721b921eb427bf7a32d41c9e993da8d9ac856b617b05872fa312120e9a6d72"
+binding_sha256 = "d48f911d86ade571b69858e6925f6906c3ba6460fbe82247d4e31f475f0c45b8"
 source_id = "passage.jerome.commentariorum-in-epistolam-ad-ephesios.2026-sophia-scriptura-migne-latin.1.1.4"
 source_fingerprint = "sha256:118a9a20d3988bae4d22cc8b0aae63793489620bd21e6cb5e64b769f3a027802"
 locus = "Jerome, Commentarius in Epistolam ad Ephesios I, on Eph 1:4 (record locus 1.1.4)"
 relationship = "direct-exegesis"
 disposition = "admitted"
-reason = "The bound verified passage has a validated canonical edge at Eph 1:4; Catena accepts it. Election pertains to God's foreknowledge and is not for prior merit; the elect become holy and immaculate through works and virtues in later life; immaculatus (no sin committed, as in little children) is distinguished from sanctus (holiness acquired by will and effort); Jeremiah sanctified in the womb is cited as an instance."
+reason = "The bound verified passage has a validated canonical edge at Eph 1:4; Catena accepts it. Election pertains to God's foreknowledge and is not for prior merit; the elect become holy and immaculate through works and virtues in later life; immaculatus (no sin committed, as in little children, 'integro corpore') is distinguished from sanctus (holiness acquired by will and effort); Jeremiah sanctified in the womb is cited as an instance."
 passage_ids = ["passage.jerome.commentariorum-in-epistolam-ad-ephesios.2026-sophia-scriptura-migne-latin.1.1.4"]
 
 [[sources]]
 id = "chrysostom-homily-1-on-ephesians"
 binding_index = 60
-binding_sha256 = "f5f813b1494f4fc3f4e8647d15447c985280641a519cda23a592927df97ab9ed"
+binding_sha256 = "e01a3dd88b5779caee904cb9c020952a41dd73be6a6e1ebfa507da8d4a749e07"
 source_id = "segment.john-chrysostom.homilies-on-ephesians.english-npnf13-ccel-web-2026-09-05.complete-commentary"
 source_fingerprint = "sha256:185d104d2923cf3d552b5a772297a3e30e367eeec02f952fa642cf8ca46b35bf"
 locus = "John Chrysostom, Homilies on Ephesians, Homily 1 (NPNF I.13, CCEL)"
 relationship = "direct-exegesis"
 disposition = "admitted"
-reason = "The verified passage of Homily 1, controlled by the bound segment, has a validated canonical edge at Eph 1:1-10; Catena accepts it. Used for two things, each as he states it. On 1:6, echaritosen: God not only released us from sins but made us objects of his love (the use carried in Reading 2). On 1:4, his own answer, quoted whole: predestination comes 'not of any pains, nor of any good works of ours, but of love; and yet not of love alone, but of our virtue also', 'neither of His love alone, nor yet of our virtue, but of both'; election is a token of God's loving kindness and of the chosen's virtue, for he chose 'those who were approved'; God made us holy and we must continue holy. He shares the denial that predestination comes of our works, makes virtue a co-cause, and is not cited as holding that grace alone makes the elect holy. On 1:6 also, the praise of the glory of his grace: 'let us abide therein'."
+reason = "The verified passage of Homily 1, controlled by the bound segment, has a validated canonical edge at Eph 1:1-10; Catena accepts it. Used for three things, each as he states it. On 1:6, echaritosen: God not only released us from sins but made us objects of his love (the use carried in Reading 2). On 1:4, his own answer, quoted whole: predestination comes 'not of any pains, nor of any good works of ours, but of love; and yet not of love alone, but of our virtue also', 'neither of His love alone, nor yet of our virtue, but of both'; election is a token of God's loving kindness and of the chosen's virtue, for he chose 'those who were approved'; God made us holy and we must continue holy. He shares the denial that predestination comes of our works, makes virtue a co-cause, and is not cited as holding that grace alone makes the elect holy. On 1:6 also, the praise of the glory of his grace, in his order: if God showed us grace that its glory might be displayed, 'let us abide therein'; then, since the divine nature lacks nothing, God would be praised so 'that our love towards Him may be kindled'. Only the echaritosen gloss carries Reading 2; the other two are reported as his own words in its tropological and anagogical senses."
 passage_ids = ["passage.john-chrysostom.homilies-on-ephesians.english-npnf13-ccel-web-2026-09-05.homily-01"]
 
 [[sources]]
 id = "jerome-in-isaiam-61-10-11"
 binding_index = 61
-binding_sha256 = "7a910cbdefc3cfd87c7b586029a945fa720180a55f957d034bd66926e29bbe91"
+binding_sha256 = "7f09a3852cd11de03da62792d71378fff80b2df4a0ff7342bc5ac095f74dcb93"
 source_id = "passage.jerome.commentarii-in-isaiam.2026-12-02-wikisource-migne.isaiah-61-10-11"
 source_fingerprint = "sha256:28646a3aa84f9a3a9fb782d14da40f351b4c940783acf49f17b6df995b34a9a6"
 locus = "Jerome, Commentarii in Isaiam XVII, on Is 61:10-11 (Wikisource, Migne)"
 relationship = "direct-exegesis"
 disposition = "admitted"
-reason = "The bound verified passage has a validated canonical edge at Is 61:10-11; Catena accepts it. The Church answers Christ."
+reason = "The bound verified passage has a validated canonical edge at Is 61:10-11; Catena accepts it. The Church answers Christ; the robe of justice is Christ put on in baptism, which Jerome himself proves from Gal 3:27."
 passage_ids = ["passage.jerome.commentarii-in-isaiam.2026-12-02-wikisource-migne.isaiah-61-10-11"]
 
 [[sources]]
@@ -740,13 +740,13 @@ scripture_extents = [{ token = "Ps", first_chapter = 97, first_verse = 1, last_c
 [[sources]]
 id = "jerome-in-malachiam-4-1"
 binding_index = 64
-binding_sha256 = "50e7f62524dbf64b03a4193516f5aac446d6e9a2c588834985432be33b4bd3ac"
+binding_sha256 = "47fa64cdc5710c15fad3e6cf0c3cac18aa723c886895e2952fd359778a8d8889"
 source_id = "segment.jerome.commentarii-in-malachiam.2026-sophia-scriptura-pl25-latin.complete-work"
 source_fingerprint = "sha256:f97d27bbed7ce6cb3b667433f9e81e098e9949c0152953e86660d629483ffa1f"
 locus = "Jerome, Commentarii in Malachiam, on Mal 4:1-3 (record locus 4.1)"
 relationship = "direct-exegesis"
 disposition = "admitted"
-reason = "The verified passage, controlled by the bound segment, has a validated canonical edge at Mal 4:1-3; Catena accepts it. The sun of justice rises in the day of judgment as the one who will judge all things truly, with healing for those healed by penance; at this locus Jerome does not name Christ."
+reason = "The verified passage, controlled by the bound segment, has a validated canonical edge at Mal 4:1-3; Catena accepts it. The sun of justice rises in the day of judgment as the one who will judge all things truly, with healing for those healed by penance. At this locus Jerome does not name the sun; in unit 3.2 of the same work (binding 93), on Mal 3:2, he has named it as the Son who comes as judge to his temple, the Church."
 passage_ids = ["passage.jerome.commentarii-in-malachiam.2026-sophia-scriptura-pl25-latin.4-1"]
 
 [[sources]]
@@ -1007,10 +1007,10 @@ reason = "Lawful English study text of a verse quoted outside the appointed pass
 [[sources]]
 id = "douay-john-1-29"
 binding_index = 87
-binding_sha256 = "7ac9f0c8d9e6bbb2d4a097afdbb71f88b77ad2fce1cfbfa7525fb72254774280"
+binding_sha256 = "b7bfbcfbfa2fd05bc865d765d8f7aa9aad100a40ea1688af8dfcbf332afdbc26"
 source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-50-john-27b8f3ed"
 source_fingerprint = "sha256:4498ea55e49e3577649969ed0bcf456423b8aec2f9edda55586c37190dfe77a4"
-locus = "Douay-Rheims (Challoner), John 1:29"
+locus = "Douay-Rheims (Challoner), John 1:29 and 5:22"
 relationship = "not-commentary"
 disposition = "not-commentary"
 reason = "Lawful English study text of a verse quoted outside the appointed passages; a translation control, not commentary."
@@ -1040,13 +1040,13 @@ reason = "Lawful English study text of a verse quoted outside the appointed pass
 [[sources]]
 id = "douay-galatians-3-27"
 binding_index = 90
-binding_sha256 = "d4d8b5baa831b352ab30abfd54cde2d650092a6febb88902b7e2ed7104a86c3b"
+binding_sha256 = "b65e63b03290bb66b95665bbc68824ababe15512d22fe4e21f9a6df7aed69f2e"
 source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-55-galatians-e95d4a59"
 source_fingerprint = "sha256:d1becf65404d8b685106f60ada2ee449c6fc70f69fdb1e90b6eb4712794c0a17"
 locus = "Douay-Rheims (Challoner), Galatians 3:27"
 relationship = "not-commentary"
 disposition = "not-commentary"
-reason = "Lawful English study text of a verse quoted outside the appointed passages; a translation control, not commentary."
+reason = "Lawful English study text of a verse quoted outside the appointed passages, the verse Jerome himself cites on Is 61:10 (binding 61); a translation control, not commentary."
 
 [[sources]]
 id = "douay-apocalypse-21-2"
@@ -1062,11 +1062,45 @@ reason = "Lawful English study text of a verse quoted outside the appointed pass
 [[sources]]
 id = "chrysostom-homily-1-on-ephesians-pg62-greek"
 binding_index = 92
-binding_sha256 = "bd4915efd2d2214ebf8955e1ff43b8d5e4932532a2abf8684fa0d02439accf99"
+binding_sha256 = "7951bf295b925d77efd4c474ab9f5bb827df2d1c98ccf72c88c5ab3cd9208a21"
 source_id = "passage.john-chrysostom.homilies-on-ephesians.1860-migne-pg62.homily-01"
 source_fingerprint = "sha256:fcf8203bf40e56740f65828d58bc96a584772fdf85ea7d02d13e959dedd950ef"
 locus = "John Chrysostom, In epistulam ad Ephesios homilia 1 (PG 62), Greek, at Eph 1:4-6"
 relationship = "direct-exegesis"
 disposition = "admitted"
-reason = "The bound record is itself the verified Greek passage of Homily 1 (PG 62), Chrysostom's own exposition of Eph 1, and the Catena already holds it with a validated canonical edge at Eph 1:1-10, the NPNF English of binding 60 recorded as its whole English version. The study uses it only as a textual control of the Greek behind the English sentences relied on at binding 60 at Eph 1:4-6 (tekmerion kai tes auton aretes; dokimous exelexato; dei meinai hagious; ou gar apo ponon oude katorthomaton touto ginetai, all' apo agapes; ex amphoteron; eperastous epoiese), each found in the passage text at source registration. It is commentary, not a Scripture text, so it is admitted rather than classed not-commentary."
+reason = "The bound record is itself the verified Greek passage of Homily 1 (PG 62), Chrysostom's own exposition of Eph 1, and the Catena already holds it with a validated canonical edge at Eph 1:1-10, the NPNF English of binding 60 recorded as its whole English version. The study uses it only as a textual control of the Greek behind the English sentences relied on at binding 60 at Eph 1:4-6 (tekmerion kai tes auton aretes; dokimous exelexato; dei meinai hagious; ou gar apo ponon oude katorthomaton touto ginetai, all' apo agapes; ex amphoteron; eperastous epoiese), each found in the passage text at source registration, and of the 1:6 sentences on the praise of grace (meinomen en aute, then anendees gar to Theion and the love kindled), read in the passage text at the revision of 2026-12-10. It is commentary, not a Scripture text, so it is admitted rather than classed not-commentary."
 passage_ids = ["passage.john-chrysostom.homilies-on-ephesians.1860-migne-pg62.homily-01"]
+
+[[sources]]
+id = "jerome-in-malachiam-3-2"
+binding_index = 93
+binding_sha256 = "af7457d0b0eb8c33095698dfe1bf2e882c10958554e0227750c08ee6d22279ed"
+source_id = "passage.jerome.commentarii-in-malachiam.2026-sophia-scriptura-pl25-latin.3-2"
+source_fingerprint = "sha256:105370b7eb5c57c63ebfd058c0e71eb64304aeeeaf00995026e54226f8b25448"
+locus = "Jerome, Commentarii in Malachiam, on Mal 3:1c-6a (record locus 3.2, PL 25:1642c-1644d)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The bound record is itself the verified passage, controlled by the work's complete-work segment, with a validated canonical edge at Mal 3:1-6, the passage Jerome expounds; Catena accepts it. Read at the revision of 2026-12-10 for one point: the Lord who comes to his temple, the Church, is the judge of truth, the Son to whom the Father has given all judgment (Jn 5:22), and he 'is the sun of justice, and in whose wings is healing'. Jerome thus identifies the sun of justice of Mal 4:2, which the communion antiphon names; he does not join it to Mary. The passage's own Scripture is Mal 3:1-6, not the antiphon's Mal 4:2."
+passage_ids = ["passage.jerome.commentarii-in-malachiam.2026-sophia-scriptura-pl25-latin.3-2"]
+
+[[sources]]
+id = "scripturarum-thesaurus-latin"
+binding_index = 94
+binding_sha256 = "b047d6878cb19a1c559b1559c0a0c63984419b2bb9b38954a47570aca39e2c16"
+source_id = "artifact.papal.john-paul-ii.hf-jp-ii-apc-19790425-scripturarum-thesaurus.2026-10-26-vatican-la.html-eaee856f"
+source_fingerprint = "sha256:aaedaab5f54a4e80a955c739b2e9a50d2e3c2d5a1e2e5204b598379b883eba4b"
+locus = "John Paul II, Scripturarum thesaurus (25 April 1979), Holy See Latin: heading, the paragraphs on Paul VI's Pontifical Commission (29 November 1965) and the volumes of 1969-1977, the declaration and promulgation, and the dating clause"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "An apostolic constitution that declares and promulgates the Nova Vulgata as the typical edition; read only to identify that edition. It expounds no verse of Scripture, so it is not commentary. Restricted."
+
+[[sources]]
+id = "scripturarum-thesaurus-english"
+binding_index = 95
+binding_sha256 = "8c62dcbcb759bc0289be81916dac679abf517777e411f36f7434a08c671b2c9a"
+source_id = "artifact.papal.john-paul-ii.hf-jp-ii-apc-19790425-scripturarum-thesaurus.2026-10-26-vatican-en.html-20db9b61"
+source_fingerprint = "sha256:8759e09a0f3a35e7cbfd1e946bc1f7334bb43abe439762afb21c2ba5e3534570"
+locus = "John Paul II, Scripturarum thesaurus (25 April 1979), Holy See English: the paragraphs on the Pontifical Commission and the volumes of 1969-1977, the declaration and promulgation, and the dating clause"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Holy See's English of the same constitution, read to check the Latin reading of binding 94 and bound, like it, as bibliographic: the study reproduces none of its English. It comments on no verse of Scripture. Restricted."
