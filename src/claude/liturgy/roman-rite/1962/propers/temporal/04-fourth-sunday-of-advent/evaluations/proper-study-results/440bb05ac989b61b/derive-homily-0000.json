@@ -1,0 +1,27 @@
+{
+  "alleluia_check": "grep for Alleluia, Veni, Apoc and plebis in sections/homily/*.tex finds nothing. The speech quotes the Introit (Isa 45:8), the Gospel, the Epistle, the Collect, the Offertory's two sayings (Lk 1:28, 42) and the Communion (Isa 7:14), and does not quote the Alleluia.",
+  "artifact_path": "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/homily.tex",
+  "checks": {
+    "provenance-matches-run (proper-study v21, run 440bb05ac989b61b, seed 0a520b77f387)": "exit 0",
+    "python3 scripts/_proper_study.py check --phase content --edition homily --require-presentation --require-format --require-authority --require-orientation --require-orientation-v4 --mode source --date 2026-12-20": "exit 0",
+    "tools/tpt check-content-preflight --edition homily (references-used, identifiers-resolve, bindings-valid, restricted-not-reproduced, relation-coverage, unquoted-not-quoted, structural-meta-labels, house-voice, section-references, chronology-record-current, chronology-annotations-current, chronology-claims-supported)": "all exit 0",
+    "tools/tpt document-types refresh --check --leaf claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent": "exit 0"
+  },
+  "decisive_textual_detail": "Unchanged from earlier iterations: Luke's 'Every valley shall be filled' (Lk 3:5), read by Gregory of the humble, who take in what runs off the proud (Hom. in Ev. 20.3, 20.5), joined to 1 Cor 4:3-5 read with Chrysostom XI.1-3 and to the Collect's confession that our sins hinder the Lord's coming.",
+  "disposition": "PASS",
+  "files_changed": [
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/generation-metadata.tex",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/production-review.md"
+  ],
+  "files_unchanged": "sections/homily/10-homily.tex (the speech), sections/homily/90-note.tex, homily.tex and publication.toml (tools/tpt document-types refresh --check reports the leaf current), proper-components.toml, both studies, evaluations/blocking-findings-v1.toml, and all research and source records.",
+  "iteration": 0,
+  "length": "1,438 spoken words (Pandoc plain-text conversion of the body with comment lines removed), 11.1 to 12.0 minutes at 130 to 120 words a minute. Not delivered or timed.",
+  "notes": "No blocking findings were forwarded, so the result carries no finding_dispositions. No sub-agents, no git state-changing command, no reserved tool. The other run's uncommitted pc-s04 changes and the untracked src/sources editions show in git status; none was opened, and no check failed. The Claude publication inventory may need the driver's refresh for this leaf's changed files.",
+  "print_proof": "None made; the speech and note are unchanged.",
+  "provenance": "Claude Code harness subagent, model claude-opus-5-5, provider claude, dispatched-reasoning-effort=high (Claude Code CLI 2.1.339 installed). One \\AIModelContribution line appended to generation-metadata.tex.",
+  "relation_to_interpretations": "Unchanged: follows the second interpretation; the Epistle is read as the third reads it; Jerome on Isa 45:8 comes from the first.",
+  "shared_with_repairs": "None. Research this run added (scope.md section 16 on the Alleluia's clauses; Anthony's extents widened to Lk 3:2-5 and 1 Cor 4:1-2; Bible bindings 94-113; binding 114) does not touch a claim the speech makes. Anthony is used at sections 6 and 9 only; the study's English for Anthony 9 and Gregory 20.4 and 20.6 is unchanged in sections/30-way-into-the-heart.tex.",
+  "stage": "derive-homily",
+  "summary": "Checked the homily against this run's repairs of the Alleluia's verse (STU-018 in the study, SYN-007 in the concise study). The speech and its note say nothing of the Alleluia, so they neither claim every phrase is Scripture's nor name a source for the verse; nothing else they use moved. As the envelope directs, the speech (1,438 spoken words) and the note are unchanged. Recorded a generation-metadata contribution line and a production-review entry. All 15 homily-preflight checks pass in source mode. Done by a Claude Code harness subagent, model claude-opus-5-5, provider claude.",
+  "upstream_defects": "The synthesis review's advisory SYN-008 applies equally to the expansive study: sections/30-way-into-the-heart.tex (lines 148-151) introduces Anthony's 'Viam trium dierum pergemus in solitudinem et sacrificabimus Domino Deo nostro' as the words Moses spoke to Pharaoh and cites them as Exod 3:18, but in the tracked Clementine Vulgate those words are Exod 8:27; Exod 3:18 reads 'ibimus viam trium dierum in solitudinem, ut immolemus Domino Deo nostro'. Reported for the homily review to route to the study's owner; the homily cites no verse of Exodus and was not affected. Not repaired here, because the study is upstream."
+}

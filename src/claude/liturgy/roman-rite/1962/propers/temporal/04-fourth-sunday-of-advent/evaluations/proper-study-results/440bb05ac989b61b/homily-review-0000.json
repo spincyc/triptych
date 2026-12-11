@@ -1,0 +1,266 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-010",
+      "location": "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/homily/10-homily.tex lines 106-107 (last two sentences of the paragraph that begins 'Paul also tells the Corinthians what the Lord will do when he comes')",
+      "problem": "After Paul's own words end the thought ('And then shall every man have praise from God'), the paragraph adds 'The Corinthians were handing out praise to one another. Paul was content to wait for the praise that God will give.' The pair is an antithesis closer, and both of its halves repeat earlier points. The Corinthians' ranking of their teachers is at lines 56-63 ('such an one is worthy: such an one is better than such another'). Paul leaves his own case to the Lord at line 97 and again in the response at lines 101-102 ('as Paul left his own'). Without the two sentences the paragraph loses nothing and ends on Scripture ('Let the source have the last word'; 'Say it once'). 'To one another' is also looser than Chrysostom's picture (XI.1), in which they ranked their teachers. Elsewhere the speech ends its paragraphs on a source or a step of the argument, so this is an isolated instance.",
+      "required_result": "Cut the two sentences so that the paragraph ends on Paul's 'And then shall every man have praise from God.' If a link back to Corinth is wanted, put it in one clause before the verse and let the verse end the paragraph, for example: 'Paul tells the Corinthians, who had been ranking their teachers, what the Lord will do when he comes. He \"will bring to light the hidden things of darkness and will make manifest the counsels of the hearts. And then shall every man have praise from God.\"' Change nothing else; if the paragraph changes, update the note's word count and its list of the preacher's own connections ('Paul content to wait for God's praise').",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "observations": [
+    {
+      "location": "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/homily/10-homily.tex lines 113-115 (closing sentence)",
+      "note": "The closing words 'ask him, as the Collect asks, to come' are earned here: this Collect begins with the same Excita ... et veni as the First Sunday's, and the speech develops it at lines 84-97. Claude's 1962 First Sunday of Advent homily ('ask him, as the Collect asked, to come') and its Immaculate Conception homily ('as the Collect asked for you') also close on the Collect, so a series-level closing formula may be forming. A single homily review does not weigh it, because each review sees only its own homily."
+    }
+  ],
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homily/10-homily.tex",
+          "references": [
+            "propers/verified.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "homily-body"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "homily-note",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-note.tex",
+          "references": [
+            "propers/verified.md",
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Jerome",
+            "Ambrose of Milan",
+            "Bernard of Clairvaux",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Gregory the Great",
+            "Rabanus Maurus",
+            "Rupert of Deutz",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Jerome",
+            "Ambrose of Milan",
+            "Bernard of Clairvaux"
+          ],
+          "component_keys": [
+            "rain-and-earth"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "rain-and-earth",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Gregory the Great",
+            "Ambrose of Milan",
+            "Anthony of Padua",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Rupert of Deutz",
+            "Prosper Gu\u00e9ranger",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Gregory the Great",
+            "Ambrose of Milan",
+            "Anthony of Padua",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "way-into-the-heart"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "way-into-the-heart",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Gregory the Great",
+            "Anthony of Padua",
+            "Augustine of Hippo",
+            "Cyril of Alexandria",
+            "Jerome",
+            "Bernard of Clairvaux",
+            "Alfredo Ildefonso Schuster",
+            "Thomas Aquinas"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Gregory the Great",
+            "Anthony of Padua",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "judge-and-sight"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "judge-and-sight",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-date-location",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent",
+    "files": {
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/homily.tex": "7c9b1f7d1f704059956cdb2b8dd98b38beb695038a4e41b70f972364a3169531",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/propers/verified.md": "36cae5ee79fa9a5aa6474b50e187edeacd5cf64d265e154962d32ed932c9d105",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/interpretations.md": "4df5d6d2f3240975a61764cbee9f0ddcc7ced13b4711568645453ed112f530ba",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/scope.md": "770a793734cd1179c22d9af9a19e8534cb99732b6a6a8bd58cb6202a8ad683b9",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/homily/10-homily.tex": "990f6f2774594729395dc9eaf8cd8296fcfa91748871aa40b7a07ee7e3ff0fc8",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/homily/90-note.tex": "b60c516a4579ba4720373bc0611fe79348a250d22a11444b7989479d195b330a",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec",
+      "src/common/propers-homily.tex": "bd8098dbbd899d7942bad73ffbe7f7dba30d63d59df363a81745a8f68125499b"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "21",
+            "e49c29fd1786b5d6288c0497d85ac0abe0afb96d9508dca1824c68def1bd8eef",
+            "440bb05ac989b61b",
+            "0a520b77f38758572c9008881c4424bec967e9ea",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "claude",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Cold review of the homily of the 1962 Fourth Sunday of Advent for 20 December 2026 (sections/homily/10-homily.tex, sections/homily/90-note.tex and the generated homily.tex), read through once as a parishioner would hear it, then checked at the sources. Every quotation and paraphrase was compared with its witness: Gregory, Homiliae in Evangelia 20.3-6, in the registered Wikisource transcription of the Migne Latin; Anthony of Padua, Dominica IV de Adventu 6 and 9, in the Basilica's Latin, retrieved afresh by this review; Chrysostom, Homilies on First Corinthians XI.1-3, in the registered NPNF text; Jerome on Isaiah 45:8 in the checked PL 24 transcription; the Douay verses in the registered Challoner verse texts; and the Lasance Collect as propers/verified.md records it. Each was found accurate at the locus the note gives, and the speech keeps the bounds in research/interpretations.md: Paul and the preacher prepare the way, the Lord fills and brings low, and grace moves the asking of the Collect. The speech makes one argument. Gregory reads Luke's valleys and mountains as the humble and the proud. The preacher takes the Corinthians who ranked their teachers as mountains of that kind, and Paul and Chrysostom show the remedy: leave the verdict to the Lord. The Collect is the prayer of one who has begun to come down, and Emmanuel, who comes to the altar, fills the humble. That argument would not survive replacing this Sunday's texts. The response is concrete and drawn from 1 Corinthians 4:5, and the speech ends in hope. The spoken body recounts at 1,438 words, about 11 to 12 minutes, as the note says; it was not delivered or timed. The source-mode proper-study check and nine homily content-preflight checks pass. Limits: the Lasance Collect was checked against the leaf's verified record, not the page image; no web or print output of the homily was inspected. One advisory: a closing restatement. Verdict PASS."
+}

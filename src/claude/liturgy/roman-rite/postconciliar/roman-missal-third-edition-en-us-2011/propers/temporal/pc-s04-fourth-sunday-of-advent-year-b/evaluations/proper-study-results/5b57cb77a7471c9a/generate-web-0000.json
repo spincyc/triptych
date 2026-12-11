@@ -1,0 +1,7 @@
+{
+  "artifact_path": "build/web/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b.md",
+  "disposition": "PASS",
+  "iteration": 0,
+  "stage": "generate-web",
+  "summary": "Confirmed all three editions (bare, -synthesis, -homily) report uncommitted: false (study and synthesis at commit 86995e1128, stamp 2026-12-10T19:07:43Z; homily at a33039ae09, unchanged since 2026-12-09), converted the canonical study with tools/tpt web-edition (every fidelity audit passed; tools/web-edition check --leaf also converts all three readers cleanly), and recorded the bytes with snapshot-web: research/web-artifact.json now names SHA-256 d82179190dd11b744e398ef86740b74eb3d1ee0eeefc330522dd405b169058fa (was d965e033...). Spot checks of the generated Markdown: H1, 11 H2 sections, twelve proper-element anchors, three interpretation lanes each closing on Literal/Allegorical/Moral/Anagogical, references, rights colophon and Last revised (UTC) 2026-12-10T19:07:43Z present; no TeX residue, bracketed labels or model names; the Solemn Blessing is described as 'steadfast in faith, rejoicing in hope and effective in charity', with no 'solicitous', 'active in charity' or 'firm in faith'. scripts/_proper_study.py check --phase artifacts --mode source also passed after the snapshot, and the bytes were unchanged by it. No conversion or declaration change was needed; the only tracked change is research/web-artifact.json; work by Claude Code harness subagent, model claude-opus-5-5, provider claude."
+}

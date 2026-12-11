@@ -1,0 +1,352 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "SYN-008",
+      "location": "sections/concise/10-commentary.tex, subsection 'Emmanuel, and the salvation that grows', Secret paragraph (line 347-349: 'the words of Moses to Pharaoh ... (Exod 3:18)'); inherited from sections/30-way-into-the-heart.tex line 151 and research/scope.md line 214",
+      "problem": "Anthony's words, 'Viam trium dierum pergemus in solitudinem et sacrificabimus Domino Deo nostro' (Sermo Dom. IV Adv. 6), are verbatim Clementine Exod 8:27, which Moses speaks to Pharaoh (Douay 8:27: 'We will go three days' journey into the wilderness: and we will sacrifice to the Lord our God'). At Exod 3:18 the Lord tells Moses and the elders what to say ('ibimus viam trium dierum in solitudinem, ut immolemus'). The study gives the 8:27 wording and calls it 'the words of Moses to Pharaoh', but cites 3:18, following the Basilica edition's loose 'cf. Ex 3,18'. A reader who looks up the reference finds the same journey in other words, so the reader is not misled about what Anthony says, but the reference does not point to the verse quoted.",
+      "required_result": "Cite the verse Anthony quotes, 'Exod 8:27' (Vulgate and Douay numbering; Hebrew 8:23), or 'Exod 8:27; cf. 3:18'. Make the same change in the expansive study and in research/scope.md so that the documents agree. Alternatively, keep 3:18 and describe it as the words the Lord gave Moses to say to Pharaoh.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-inventory",
+          "kind": "front-matter",
+          "path": "sections/concise/01-inventory.tex",
+          "references": [
+            "propers/verified.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "concise-inventory"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-overview",
+          "kind": "front-matter",
+          "path": "sections/concise/02-overview.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "epistle",
+            "gradual",
+            "gospel",
+            "offertory",
+            "communion"
+          ],
+          "key": "concise-date-location",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex",
+            "research/chronology.toml"
+          ]
+        },
+        {
+          "depends_on": [
+            "concise-overview"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-themes",
+          "kind": "front-matter",
+          "path": "sections/concise/04-themes.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "concise-themes"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-commentary",
+          "kind": "integrated-commentary",
+          "path": "sections/concise/10-commentary.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/concise/90-apparatus.tex",
+          "references": [
+            "propers/verified.md",
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Jerome",
+            "Ambrose of Milan",
+            "Bernard of Clairvaux",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Gregory the Great",
+            "Rabanus Maurus",
+            "Rupert of Deutz",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Jerome",
+            "Ambrose of Milan",
+            "Bernard of Clairvaux"
+          ],
+          "component_keys": [
+            "rain-and-earth"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "rain-and-earth",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Gregory the Great",
+            "Ambrose of Milan",
+            "Anthony of Padua",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Rupert of Deutz",
+            "Prosper Gu\u00e9ranger",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Gregory the Great",
+            "Ambrose of Milan",
+            "Anthony of Padua",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "way-into-the-heart"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "way-into-the-heart",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Gregory the Great",
+            "Anthony of Padua",
+            "Augustine of Hippo",
+            "Cyril of Alexandria",
+            "Jerome",
+            "Bernard of Clairvaux",
+            "Alfredo Ildefonso Schuster",
+            "Thomas Aquinas"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Gregory the Great",
+            "Anthony of Padua",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "judge-and-sight"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "judge-and-sight",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-date-location",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent",
+    "files": {
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/generated/scriptural-date-location-page.tex": "5ac0d713ee71b77ef1249b27a18085f28bf1745d169e3d59d1d0df350fdda9f7",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/propers/verified.md": "36cae5ee79fa9a5aa6474b50e187edeacd5cf64d265e154962d32ed932c9d105",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/chronology-annotations.tex": "97b6b902d347c0fb916039914b0fc00eb2bd419bcccf98536b9437c781526c19",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/chronology-table.tex": "2e26b31216346dabd543a46c87cd5fdb7daba12a4210e6e890382ee1e5c0b39c",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/chronology.toml": "6c22b936b88cc9030d36fcd59079d5a2776880680395e611a50241888bfb4484",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/interpretations.md": "4df5d6d2f3240975a61764cbee9f0ddcc7ced13b4711568645453ed112f530ba",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/scope.md": "770a793734cd1179c22d9af9a19e8534cb99732b6a6a8bd58cb6202a8ad683b9",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/concise/01-inventory.tex": "1b24ad9449c35ae096eb3758542cd46a40a483884f9ca47511eb56b1cd25cbba",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/concise/02-overview.tex": "9f079d17ce3403ca05a1b5a609ed800e9079b6627def86cd1e7c49b04dc30b55",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/concise/04-themes.tex": "9cb3ced88aac841108ecf4571f5ba0d3c62649fae972e7a609a6ac922390618d",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/concise/10-commentary.tex": "47a0b98c3abecfb88ed8f1c78ce81f93b046c0d2b50e4900333ab212e7f22e58",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/concise/90-apparatus.tex": "c1543a4b3453035e711ae180f19084e6cd27a181932df88c083ec1148fddf347",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/synthesis.tex": "d1ec6acb67f29cf49c2227138dda6119a88a391ae237a9347b73a458a4f2bafe",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "21",
+            "e49c29fd1786b5d6288c0497d85ac0abe0afb96d9508dca1824c68def1bd8eef",
+            "440bb05ac989b61b",
+            "0a520b77f38758572c9008881c4424bec967e9ea",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "claude",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "Reviewed the concise study of the Claude 1962 leaf liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent (synthesis.tex with sections/concise/01-inventory, 02-overview, 04-themes, 10-commentary, 90-apparatus and the generated page 2), read whole and cold, then against the accepted expansive study and the cited loci. Mechanical: proper-study check content and the full preflight, both on the synthesis edition in source mode, exited 0; no failure arose from the concurrent run or the expected inherited gates. Interpretations: from the concise prose alone the three answers are recoverable and distinct: the rain and the earth (the Just One rained from heaven and born of the Virgin; Rabanus and Rupert make the earth Mary; looks to Christmas), the way (Gregory's preacher prepares the Lord's way into the heart, the humble filled, Anthony's grace that comes first, Augustine's God who gives himself; looks to the present), and the judgment (Gregory on Lk 3:6 at the last judgment, Chrysostom on judging before the time, the Epistle's 'until the Lord come'; looks to the last day). All eight commentary sections set the interpretations side by side at the shared words rather than in successive blocks; the closing section compares the times each looks to. Controlling claims and qualifications survive: Jerome's two explanations of Isa 45:8 and his silence on the earth, the Ps 18:6 caution on Bernard's 'giant', Cyril's catena extract limited to the 'no longer Israel only' sentences, the Catena aurea cited only for its order. Commentators' other Masses are not mentioned, as the guidance requires; no new source-dependent claim was found. Opening: complete ten-text map and exactly four sense rows on page 1, generated page 2, Themes and Movement in Mass order, commentary from the next page. Page-2 lookup on the actual table: Gospel Lk 3:1-6 resolves to John's preaching at the Jordan, A.D. 27-29, with the composition of Luke disputed; Communion Isa 7:14 resolves to the sign given to the house of David in the Syro-Ephraimite war, B.C. 735-732, with the Nativity c. B.C. 7-3. The page is usable. SYN-007 repair (04-themes.tex, Alleluia): it says the verse is not a verse of Scripture, that 'Veni, Domine' (Apoc 22:20) and 'plebis tuae Israel' (Lk 2:32) stand word for word in the New Testament, and that 'do not delay' recalls Heb 10:37. That is exactly research/scope.md section 16's supported set, no more and no less. It makes no negative claim, so the too-broad negatives of RES-022 and RES-023 (Ps 84:2-3, Isa 46:13) do not reach it. It agrees with the repaired expansive 10-each-element.tex, and the Clementine reference entry was updated to match. Sources checked at their loci: Jerome on Isa 45:8 (PL 24 passage) and on 7:14 (book III Latin); Ambrose II.9, 15, 17, 18, 24, 67 and 73; Gregory Hom. 20.1-7; Bernard III.2, III.4 and III.5; Rabanus I.11 (verified excerpt plus the optical lines for the Holy Spirit as spring); Rupert's Latin; Augustine 5.13, 18.2, 144.16 and 144.18; Chrysostom on Matthew X and on 1 Corinthians XI; Cyril Sermon 6; the Catena order (Chrys., Cyril, Greg. 'Or else'); Schuster pp. 353-355; Gu\u00e9ranger p. 247; and Douay/Clementine verse texts. Every quotation and rendering matched. Anthony of Padua's Latin (sections 5, 6, 8, 9, 11, 13 and 14) was read in a fresh fetch of the Basilica page into private scratch; its bytes are not retained, and its size differs by the per-response form tokens that research/scope.md records. Every quoted phrase and attribution matched. Register: plain and attributed throughout, Latin construed, no pipeline or OCR leaks, no recurring defect. One isolated advisory, SYN-008: Anthony's three-days text is cited as Exod 3:18 but its words are Exod 8:27. Limits: source/HTML review only; no print export was made, so no physical-page count or pagination is claimed. Verdict: PASS."
+}
