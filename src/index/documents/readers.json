@@ -1,5 +1,5 @@
 {
- "generation_commit": "3d23142758f044b7bc00b396f2336fe093f99fd9",
+ "generation_commit": "792827846b019479894ef806f03f3ff9b5a65853",
  "readers": {
   "claude/articles/canon-law/clerical-celibacy-chastity-and-continence": {
    "canonical": "articles/canon-law/clerical-celibacy-chastity-and-continence",
@@ -4403,6 +4403,53 @@
    "source_format": "latex",
    "title": "Advent: A Primer for the Season of the Lord's Coming"
   },
+  "claude/liturgy/roman-rite/1962/seasons/christmas": {
+   "canonical": "liturgy/roman-rite/1962/seasons/christmas",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:claude/liturgy/roman-rite/1962/seasons/christmas"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "liturgy/roman-rite/1962/seasons/christmas",
+    "eligibility": "eligible",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-09",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/claude/liturgy/roman-rite/1962/seasons/christmas/generation-metadata.tex",
+    "src/claude/liturgy/roman-rite/1962/seasons/christmas/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/claude/liturgy/roman-rite/1962/seasons/christmas",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/seasons/christmas",
+   "edition": "main",
+   "entrypoint": "src/claude/liturgy/roman-rite/1962/seasons/christmas/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:claude/liturgy/roman-rite/1962/seasons/christmas",
+   "kind": "seasonal-handbook-1962",
+   "provider": "claude",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Christmas: A Primer for the Twelve Days of the Lord's Birth"
+  },
   "claude/liturgy/roman-rite/comparative/two-missals-one-sacrifice": {
    "canonical": "liturgy/roman-rite/comparative/two-missals-one-sacrifice",
    "command": [
@@ -5844,6 +5891,53 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "The Liturgical Calendar of the Roman Missal, Third Edition"
+  },
+  "claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas",
+    "eligibility": "eligible",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-09",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/generation-metadata.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas",
+   "edition": "main",
+   "entrypoint": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas",
+   "kind": "seasonal-handbook-postconciliar",
+   "provider": "claude",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Christmas Time: A Primer for the Season from the Lord's Birth to His Baptism"
   },
   "claude/theology/angelology": {
    "canonical": "theology/angelology",
