@@ -98,6 +98,14 @@ reproduction was byte-identical. Recording and checking the products after
 archiving reproduced the same descriptor and the same three reader files.
 The deliverable ledger passed its completion check for this edition.
 
+On 11 December the maintainer authorized integration and publication to main.
+Reconciliation with `9a9f553fde` preserved the Claude editions and the
+expanded Catena. Independent comparison confirmed the text of all 21
+admitted Catena passages and all eighteen chronology rows. The full and
+concise readers reflect the current chronology typography and Psalm
+numbering. The homily reproduced byte for byte. The review history above
+records the three integrated reader digests.
+
 ## Pages deploy: retry a timed-out deployment, 2026-12-10
 
 <!-- promised-deliverable: pages-deploy-retry-2026-12-10 -->
