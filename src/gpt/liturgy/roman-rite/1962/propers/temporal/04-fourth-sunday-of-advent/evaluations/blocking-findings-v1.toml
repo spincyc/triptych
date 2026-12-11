@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "d5906c99bd9b2f93"
 workflow = "proper-study"
 workflow_version = 21
-stage = "study-review"
+stage = "synthesis-review"
 iteration = 1
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 1
+advisory_count = 2
 observation_count = 0
 
 [[stages]]
@@ -81,6 +81,18 @@ accepted_count = 0
 advisory_count = 0
 observation_count = 0
 
+[[stages]]
+stage = "synthesis-review"
+iteration = 1
+disposition = "PASS"
+run_id = "d5906c99bd9b2f93"
+workflow = "proper-study"
+workflow_version = 21
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
 [[advisories]]
 stage = "research-review"
 id = "RES-PUSTET-IMPRINT"
@@ -88,3 +100,11 @@ severity = "advisory"
 location = "research/scope.md:11, the sentence on the 1862 Pustet edition"
 problem = "The wording “establishes pre-existing Latin in the United States by its 1862 publication” can suggest that the edition documents U.S. publication in 1862. Its title page and colophon name Ratisbon. The United States is the jurisdiction of the publication assessment."
 required_result = "At the next edit, specify that Pustet printed the Latin in Ratisbon in 1862 and that this earlier publication supplies the public-domain witness used under the project’s U.S. rights assessment."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-005"
+severity = "advisory"
+location = "sections/concise/10-commentary.tex:48, the account of Guéranger on the Collect"
+problem = "The sentence about sin preventing the Church from welcoming her Spouse can suggest that he has come and she fails to receive him. Guéranger, Advent, p. 247, describes her fear that her sins may keep him from visiting her. The expansive study distinguishes his explanation from its own application about readiness to receive Christ."
+required_result = "State Guéranger’s immediate point in his order, for example ‘She fears her sins may keep him from visiting her.’ The following sentence can then apply the Collect to the hearer’s refusal to listen."
