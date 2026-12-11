@@ -44,8 +44,16 @@ required revisions corrected the English witness for the scriptural
 propers and the biblical scope of the Payne Smith and Schuster records.
 The revised collation distinguishes Challoner's scriptural English from
 Lasance's prayers and liturgical cues. Registration verified 75 bindings,
-87 dispositions and the strict source-reader projection. Research review
-and drafting continue.
+87 dispositions and the strict source-reader projection. Independent
+research review 2 passed the corrected texts, 18 chronology rows, and both
+interpretations of Luke 3:6. It advised distinguishing Ratisbon, the place
+of printing, from the United States, the jurisdiction of the rights
+assessment.
+
+The expansive study passed its second independent source review after
+corrections to attribution, the speakers in Luke and the Preface, and the
+account of fraternal correction. It contains 7,736 words of exposition and
+eleven bilingual text pairs. The concise companion and homily follow.
 
 ## Pages deploy: retry a timed-out deployment, 2026-12-10
 
