@@ -1764,7 +1764,7 @@ To recompute it:
 
 | Inventory | SHA-256 |
 | --- | --- |
-| `release/public-alpha.json:site_sources` | `d11ee6dc666b7594d9737de8b1189df89bd7b74389018a41a2deb2d8311d5782` |
+| `release/public-alpha.json:site_sources` | `b43ebad4b90e32fa3b838f5036d74e6c48abfbd14eac530f54163fa713364f78` |
 
 ## Operational controls
 
