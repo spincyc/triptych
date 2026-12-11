@@ -49,10 +49,10 @@ provider = "gpt"
 run_id = "d5906c99bd9b2f93"
 workflow = "proper-study"
 workflow_version = 21
-stage = "homily-review"
+stage = "web-review"
 iteration = 1
 disposition = "PASS"
-standing = 1
+standing = 0
 accepted_count = 0
 advisory_count = 6
 observation_count = 0
@@ -107,24 +107,15 @@ observation_count = 0
 
 [[stages]]
 stage = "web-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
+iteration = 1
+disposition = "PASS"
 run_id = "d5906c99bd9b2f93"
 workflow = "proper-study"
 workflow_version = 21
-standing = 1
+standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
-
-[[findings]]
-stage = "web-review"
-id = "WEB-001"
-severity = "blocking"
-location = "Canonical web reader, Evidence for each date, lines 392, 400, 412, 420, 428 and 438. Source labels in src/sources/chronology/composition.yaml (critical.psalms.latest-composition-boundary and composition.gospel-of-luke) and events.yaml (israel.prophets.isaias-traditional-era and life-of-christ.john-begins-preaching)."
-problem = "The appendix promises the source's own words and sets several editorial summaries in quotation marks. The verse note at https://bible.usccb.org/bible/luke/3 gives the same range but never says “Tiberius’s fifteenth year, AD 27–29 by different reckonings”. The Psalms introduction at https://bible.usccb.org/bible/psalms/0 gives the dating caution first and the Maccabean boundary separately. The quoted label reverses and rewrites them. The Isaias label joins wording from different sentences of Souvay’s Life section (https://www.newadvent.org/cathen/08179b.htm) around an inserted parenthetical date. The second quotation on Luke's composition gives English without identifying a translation of the cited Latin responsum VII. These strings already appear in the source side of the conversion."
-required_result = "Check the appendix quotations against the editions they identify. Use exact short source phrases, retain qualifiers, and identify any translation as such. For example, the cited Psalms introduction gives “there is no sure way of dating any Psalm” and separately “not as late as the Maccabean period (ca. 165)”. The note to Luke 3:1 gives “between A.D. 27 and 29”; its explanation of the regnal-year calculation can remain an attributed paraphrase. Apply the same distinction to Souvay's separate statements and the commission's Latin. Repair the controlling records or their evidence representation and regenerate the affected reader."
-repair_target = "research"
 
 [[advisories]]
 stage = "homily-review"
