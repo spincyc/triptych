@@ -6,13 +6,13 @@ numbering = "vulgate"
 [[sources]]
 id = "vatican-1962-appointments"
 binding_index = 1
-binding_sha256 = "7e83dd96a6aa4a3c0d4e5783f7332481e97d1c99f12f2110203573cb6a7a0112"
+binding_sha256 = "ef8de696a9f4ca26d33c4eed233b441ee0dbe171335ca752225818afdf59f6b8"
 source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
 source_fingerprint = "sha256:489586789f24da05ee18ba23686f134dd71e18c7a91bd4b22190fa922d10dd76"
-locus = "LIII, [14]–15, 293; nos. 88–97, 1082"
+locus = "RG 11a, 15 (PDF 10), 20–21 and 30a (PDF 11), 91 row 6 (PDF 14–15), 109 and 111a (PDF 16); RGMR 431–432b and 434a (PDF 29), 475a–476 (PDF 31), 494b and 500–501 (PDF 32); LIII, [14]–15, 293; nos. 88–97, 1082"
 relationship = "not-commentary"
 disposition = "not-commentary"
-reason = "General calendar and Sunday appointments, with printed abbreviation and boundary control."
+reason = "Vatican page images control rank, occurrence, commemoration, Mass Ordinary and proper boundaries."
 
 [[sources]]
 id = "benziger-1962-ocr"
@@ -303,13 +303,13 @@ reason = "Scripture in its own edition supplies the text and context for compari
 [[sources]]
 id = "challoner-1-corinthians"
 binding_index = 28
-binding_sha256 = "7e815976f7a3a18122ade36c1e57eac608b085f729932b47d11c2bc5c75fcef5"
+binding_sha256 = "a555c47c56d763a2c96eeb6284f626b5589de5d35f33d4b82d696d78912b4291"
 source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-53-1-corinthians-ffc4f260"
 source_fingerprint = "sha256:86aa4aafa5cb1a66218d81b3f7735715d33eac0a1b62c9c471499728c0838a11"
-locus = "1Cor.3.1-23, 1Cor.4.1-21, 1Cor.16.8"
+locus = "1Cor.1.2; 1Cor.3.1-23; 1Cor.4.1-21; 1Cor.16.8"
 relationship = "not-commentary"
 disposition = "not-commentary"
-reason = "Scripture in its own edition supplies the text and context for comparison with the liturgical selections."
+reason = "Biblical context, numbering and comparison with the liturgical selection. English readings in the paired texts follow Lasance."
 
 [[sources]]
 id = "jerome-book-xiii-isaiah-45-8"
@@ -567,13 +567,13 @@ passage_ids = ["passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.
 [[sources]]
 id = "aquinas-isaiah-cyrus"
 binding_index = 48
-binding_sha256 = "77f68d9dc66dcc1d285349c986fae1b03da1615a80d3a4bf5ebe2a9bca0be84c"
+binding_sha256 = "37545badc74a81467b62f9f6e9f742f2a1367cf44d14606feb49c0d60ac871c6"
 source_id = "artifact.thomas-aquinas.expositio-super-isaiam-ad-litteram.latin-corpusthomisticum-chapters-40-49-2026-10-13.aquinas-isaiah40-e257c197"
 source_fingerprint = "sha256:746ec252978527e01935f06eed43d4a3a388489c9be1f5251ebd44baa1f58866"
 locus = "Expositio super Isaiam 45 [85005], Rorate and Mystice, Rorate"
 relationship = "direct-exegesis"
 disposition = "deferred"
-reason = "The Corpus Thomisticum digital text of the Leonine edition controls the argument on Cyrus and the clouds. The separate Parma 1863 facsimile, pp. 538–539, belongs to a different edition. No publishable excerpt controlled by the bound delivery has been established."
+reason = "The restricted Corpus Thomisticum electronic Latin controls the readings of Cyrus, the Trinity’s action, the announcing angel and Mary receiving and believing his word. A separately reusable passage in this electronic edition has no cleared text."
 scripture_extents = [{ token = "Is", first_chapter = 45, first_verse = 8, last_chapter = 45, last_verse = 8 }]
 missing_criteria = ["redistributable-checked-text"]
 
@@ -619,15 +619,15 @@ missing_criteria = ["constituent-work-attribution", "ocr-wording-collation"]
 [[sources]]
 id = "schuster-fourth-advent"
 binding_index = 52
-binding_sha256 = "933687f7c2e97198a7955b61facc9d542c863d073e21c0497a5a0a22f90d7b82"
+binding_sha256 = "6ac6b8af4b97d46e2d77f4e16bd961feca44a6fbfbfe60d0f59c32ab0bd999d4"
 source_id = "artifact.ildefonso-schuster.the-sacramentary.1924-burns-oates-washbourne-volume-1-english.isidore-machine-text-e78f3515"
 source_fingerprint = "sha256:ba1999084cfbd51b025743c26d07fc6b441d12c5bdd506f9d5ce07c875628280"
 locus = "The Sacramentary I, Fourth Sunday of Advent, pp. 352–356"
 relationship = "liturgical-commentary"
-disposition = "deferred"
-reason = "The machine text supports paraphrase of the station, prayers, Marian Offertory and Emmanuel Communion. Its Isaiah allusion for the Alleluia has no definite verse; the bounded Gospel greeting and Isaiah sign below refer to his explicit Offertory and Communion comments. A verified transcription needs page-image collation of each complete comment."
+disposition = "rejected"
+reason = "OCR word breaks and misreadings make the machine text unsuitable for a separate text fragment. Its historical and liturgical claims have been checked against the original printed pages bound separately."
 scripture_extents = [{ token = "Luke", first_chapter = 1, first_verse = 28, last_chapter = 1, last_verse = 28 }, { token = "Luke", first_chapter = 1, first_verse = 42, last_chapter = 1, last_verse = 42 }, { token = "Is", first_chapter = 7, first_verse = 14, last_chapter = 7, last_verse = 14 }]
-missing_criteria = ["page-image-collation-of-separate-comments"]
+missing_criteria = ["reliable-verbatim-text-from-ocr"]
 
 [[sources]]
 id = "ce-11567b-chronology"
@@ -824,3 +824,79 @@ locus = "Summa L"
 relationship = "lead"
 disposition = "lead"
 reason = "Structural match in the formulary index only. No direct reading of this chapter or exposition of a Sunday proper is claimed."
+
+[[sources]]
+id = "aquinas-isaiah-road"
+binding_index = 48
+binding_sha256 = "37545badc74a81467b62f9f6e9f742f2a1367cf44d14606feb49c0d60ac871c6"
+source_id = "artifact.thomas-aquinas.expositio-super-isaiam-ad-litteram.latin-corpusthomisticum-chapters-40-49-2026-10-13.aquinas-isaiah40-e257c197"
+source_fingerprint = "sha256:746ec252978527e01935f06eed43d4a3a388489c9be1f5251ebd44baa1f58866"
+locus = "Expositio super Isaiam 40 [85000], Vox clamantis through the explanation attributed to others before Vox dicentis"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "This electronic edition supplies the Latin on the revealed Son, judgment and the return to Judah. Its delivery rights do not cover a redistributable passage."
+scripture_extents = [{ token = "Is", first_chapter = 40, first_verse = 3, last_chapter = 40, last_verse = 5 }]
+missing_criteria = ["redistributable-checked-text"]
+
+[[sources]]
+id = "ambrose-gabriels-greeting"
+binding_index = 71
+binding_sha256 = "bf419500abd420b8a3fea7bfc4703fb6a654c1b7855ad8f88a069c6616913852"
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.latin-wikisource-web-2026-09-05.book-2-html-5e1ec0cf"
+source_fingerprint = "sha256:7daf111995415d8417a8f1e40c085b97f0d96960a3beeb5aca27e2816590615d"
+locus = "Expositio evangelii secundum Lucam II.8–9, Luke 1:28–29"
+relationship = "direct-exegesis"
+disposition = "rejected"
+reason = "The two sections in this whole-book HTML agree word for word with the separately registered passage of II.8–9 after omission of the same section and column markers. A second copy of this excerpt would duplicate the checked Latin. The existing passage is admitted under its own binding."
+scripture_extents = [{ token = "Luke", first_chapter = 1, first_verse = 28, last_chapter = 1, last_verse = 29 }]
+missing_criteria = ["independent-textual-contribution"]
+
+[[sources]]
+id = "jerome-isaiah-wilderness"
+binding_index = 72
+binding_sha256 = "5a310ea59424bacfc54a6a0ca6673d3eab765be5a8f527200a233fbcbdb30ddf"
+source_id = "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.11-40-3"
+source_fingerprint = "sha256:c49d46c5d2f6a702edfea55d5d364a8bcf197626bb75b339f05e342b1626c180"
+locus = "Commentarii in Isaiam XI, 11.40.3, PL 24, cols. 415a–b"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The registered Latin passage and its Isaiah 40:3–5 edge contain both textual forms, the desert among the nations and the manifestation at Jesus’ baptism."
+passage_ids = ["passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.11-40-3"]
+
+[[sources]]
+id = "schuster-fourth-advent-facsimile"
+binding_index = 73
+binding_sha256 = "bbaf6fba5dd57aac97804b1b6c79c8e5cbd1250ed3a5fe4ca96a4ec54f41db65"
+source_id = "artifact.ildefonso-schuster.the-sacramentary.1924-burns-oates-washbourne-volume-1-english.ia-original-volume-1-13aa55ad"
+source_fingerprint = "sha256:ebc4de4527c14f714355a5f72f7075cc3e57cb1471b9effa4350c1238a8bbd12"
+locus = "The Sacramentary I, Fourth Sunday of Advent, printed pp. 352–356, PDF 368–372"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "The Offertory, Secret and Communion paragraphs have been transcribed from pp. 354–355 and the exact derivative is held separately. The shared work record includes English among its composition languages, whereas the volume identifies Arthur Levelis-Marke as the translator from Italian. An English fragment would be represented as Schuster’s original words. Reconciliation of the work’s language and its reviewed consumers precedes Catena admission."
+scripture_extents = [{ token = "Luke", first_chapter = 1, first_verse = 28, last_chapter = 1, last_verse = 28 }, { token = "Luke", first_chapter = 1, first_verse = 42, last_chapter = 1, last_verse = 42 }, { token = "Is", first_chapter = 7, first_verse = 14, last_chapter = 7, last_verse = 14 }]
+missing_criteria = ["reconciled-original-language-and-translation-voice"]
+
+[[sources]]
+id = "ambrose-gabriels-greeting-checked-passage"
+binding_index = 74
+binding_sha256 = "6f45ee3f569fd14c845a36a553f83397b649747152cc7145f37859e1711b7217"
+source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.luke-1-28-29"
+source_fingerprint = "sha256:8961b778b25d8de44717e907a493b5a8861327ce29183667488c14a7b136c32e"
+locus = "Expositio evangelii secundum Lucam II.8–9, checked Latin excerpt lines 8–10"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The registered passage contains both complete sections, including the latter part of Luke 1:29 between them. Its checked edge covers the greeting and Mary’s response."
+passage_ids = ["passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.luke-1-28-29"]
+
+[[sources]]
+id = "schuster-fourth-advent-checked-paragraphs"
+binding_index = 75
+binding_sha256 = "7d9f27f99c4ee90d3b72d474eb0cbbbcbd058e4261f9e14e95c4bf8a162a4921"
+source_id = "artifact.ildefonso-schuster.the-sacramentary.1924-burns-oates-washbourne-volume-1-english.fourth-advent-offertory-secret-communion-ae3805d2"
+source_fingerprint = "sha256:9593765d817afe6fc0770fe0a8231dfeaf61ce5c32a945467e35697360f738f9"
+locus = "The Sacramentary I, Fourth Sunday, four consecutive paragraphs on pp. 354–355"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "The four paragraphs preserve the English wording of Arthur Levelis-Marke. The shared work’s composition languages must be reconciled before the Catena can label this translation accurately."
+scripture_extents = [{ token = "Luke", first_chapter = 1, first_verse = 28, last_chapter = 1, last_verse = 28 }, { token = "Luke", first_chapter = 1, first_verse = 42, last_chapter = 1, last_verse = 42 }, { token = "Is", first_chapter = 7, first_verse = 14, last_chapter = 7, last_verse = 14 }]
+missing_criteria = ["reconciled-original-language-and-translation-voice"]

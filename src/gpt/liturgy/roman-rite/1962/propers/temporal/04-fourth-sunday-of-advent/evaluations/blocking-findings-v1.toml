@@ -1,0 +1,123 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"
+provider = "gpt"
+run_id = "d5906c99bd9b2f93"
+workflow = "proper-study"
+workflow_version = 21
+stage = "research-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+standing = 5
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[stages]]
+stage = "research-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+run_id = "d5906c99bd9b2f93"
+workflow = "proper-study"
+workflow_version = 21
+standing = 5
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[findings]]
+stage = "research-review"
+id = "RES-001"
+severity = "blocking"
+location = "research/interpretations.md:5, 18, 25, 53; propers/verified.md, no. 93"
+problem = "The first interpretation frames its governing question as a promise John makes and says that John quotes the prophet. Luke 3:3 reports John's preaching. In verses 4–6 the evangelist introduces Isaiah in his own narrative, and verse 7 begins John's reported address to the crowds. Both readings depend on whose words promise that all flesh will see salvation. Gregory XX.7 explicitly asks where the prophet directed his gaze."
+required_result = "Attribute the quotation to Luke and the prophecy to Isaiah throughout the question and the two literal summaries. Keep John as the preacher of repentance to whom Luke applies the prophecy. For example, ask how Isaiah's promise, quoted by Luke, can include all flesh when few saw the infant. Describe Luke identifying John's preaching with Isaiah's voice in the wilderness."
+repair_target = "research"
+
+[[findings]]
+stage = "research-review"
+id = "RES-002"
+severity = "blocking"
+location = "research/scope.md:19, 25–26; research/interpretations.md:13, 18–19; research/source-bindings.toml and source-dispositions.toml"
+problem = "The survey joins Luke 1:28 to 1:42 but supplies Ambrose on 1:34 and 1:42 while omitting his available direct reading of Gabriel's greeting. In Exposition of Luke II.8–9 he explains the singular greeting by Mary's reception of the author of grace. At the Gospel's Isaiah 40:3–5 quotation the row mentions Thomas's Isaiah commentary generically, while the actually available Expositio 40 [85000] distinguishes the visible Son, a judgment interpretation citing Apocalypse 1:7, and a reading about removing impediments to the exiles' return. Jerome XI on Isaiah 40:3–5 juxtaposes the textual forms of the prophecy and interprets the desert among the nations. These particulars bear directly on the two interpretations' controlling dispute. Even the already cited Thomas 45 [85005], at Mystice, Rorate, identifies the sprouting earth as the Virgin receiving and believing the angel's word. The audit captures Cyrus and the clouds but loses this expressly argued link to the Offertory."
+required_result = "Complete the distinct reception entries for Gabriel's words, Elizabeth's blessing and Isaiah's embedded prophecy, with direct evidence checked at its natural scope. Compare the relevant wording and inference with the existing lanes. Preserve Thomas's literal and mystical readings of Isaiah 45 and his reported alternatives on Isaiah 40, with the editorial whole-Mass application clearly attributed. Register/dispose the particular witnesses actually read, including any rights-limited edition. No additional interpretation is needed."
+repair_target = "research"
+
+[[findings]]
+stage = "research-review"
+id = "RES-003"
+severity = "blocking"
+location = "research/scope.md:9, 21, 24, 26–30, 70; research/interpretations.md:48; research/source-bindings.toml:385; source-dispositions.toml, schuster-fourth-advent"
+problem = "The study uses Schuster’s historical argument and his explanation of devotio as evidence, while its sole binding is the OCR and the scope explicitly leaves image collation open. The registered public-domain printed witness is available. I matched the original 1924 scan's SHA-256 13aa55ad6422aa379be5a4cbad2d72c0eb776ef57aaad6dfdd12bc9ce97a3299 and inspected printed pp. 352–356 (PDF 368–372). Page 352 explicitly excepts the Offertory as well as the Epistle and three collects from the claim of borrowing. Pages 354–355 distinguish the angel's and Elizabeth's greetings and identify devotio as consecration sealed by a vow."
+required_result = "Collate the Schuster claims actually used against the identified printed pages and bind the inspected facsimile and native loci. Bring the OCR/facsimile dispositions and the scope's statement of limits into agreement with that work. Preserve the Offertory exception wherever the chant-borrowing claim is retained. Any uncollated claim should remain a research lead."
+repair_target = "research"
+
+[[findings]]
+stage = "research-review"
+id = "RES-004"
+severity = "blocking"
+location = "research/context.md:9, 32; research/review-dependencies.toml; research/source-bindings.toml:5–11; src/sources/calendars/roman-1962/rubrics.yaml:28–33, 78–85"
+problem = "The context cites specific front-matter rulings on occurrence, commemorations, Gloria, Creed and Preface. The research seal includes the derivative rubrics.yaml but none of its declared Assembling the Mass owners, including research/rubric-index.md. The Vatican facsimile binding names only the December calendar, the proper, and no. 1082. Its stated inspected extent does not include the underlying numbered front-matter rules. For instance, the index records RG 91 at digital pp. 14–15 and independently identifies RG 109, 111 and RGMR 431–432 and 475–476."
+required_result = "Establish direct control at the numbered front-matter loci in the already registered 1962 witness, recording the pages and actual scope inspected, or include the specific same-family rubric index and source records on which the derivative findings rely. Confirm that the next research seal contains the evidence actually used for the cited branch decisions."
+repair_target = "research"
+
+[[findings]]
+stage = "research-review"
+id = "RES-005"
+severity = "blocking"
+location = "research/chronology-annotations.tex:104; research/scope.md:42; src/sources/chronology/orientation.yaml"
+problem = "The actual generated lookup for 1 Corinthians 4:1–5 supplies the title of the letter and the years AD 56–57. The Context cell gives neither Paul's writing location nor the action in the appointed verses. The research itself identifies the sending city and addressee. First Corinthians 1:2 addresses Corinth, 16:8 locates Paul in Ephesus, and 4:1–5 concerns faithful stewards awaiting the Lord's judgment. The generated row is the only chronology row for this Epistle, so neither study gives the reader the supported place in its date-and-location table."
+required_result = "Supply the scoped, sourced orientation in its shared owner and regenerate the leaf's chronology by its normal entry point. Distinguish Ephesus as the place of writing and Corinth as the destination. Identify what Paul tells the Corinthians about their judgment of stewards and retain both composition proposals. Do not hand-edit a generated cell."
+repair_target = "research"
+
+[[advisories]]
+stage = "research-review"
+id = "RES-006"
+severity = "advisory"
+location = "propers/verified.md:27, English Epistle"
+problem = "Lasance p. 131 prints a semicolon before an uppercase ‘Who’ in the second half of verse 5. The collation has the semicolon but changes the capital to lowercase. The transcription conventions do not declare capitalization changes."
+required_result = "Restore the printed capital and check the historic English's punctuation with that page during revision."
