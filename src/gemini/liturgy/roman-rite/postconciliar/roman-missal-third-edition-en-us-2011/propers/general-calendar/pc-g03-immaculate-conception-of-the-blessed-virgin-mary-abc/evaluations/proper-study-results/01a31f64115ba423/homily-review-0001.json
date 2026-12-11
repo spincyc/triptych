@@ -1,0 +1,269 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-007",
+      "location": "sections/homily/90-note.tex:25",
+      "problem": "In the rubrics sentence of the Rights, study English, and edition bounds paragraph, 'and sung entrance, psalm, acclamation, Communion, Preface, and blessing options stand under GIRM, nn.~48, 61, 62, 87, 90, and~364--365' compresses three distinct rubrical categories under 'sung ... options'. Direct check of the bound U.S. GIRM passages confirms that nn. 48, 61, 62, and 87 govern chant and acclamation options, n. 90 governs the Concluding Rites and optional solemn blessing (not a sung option), and nn. 364--365 govern the purpose of Prefaces and Eucharistic Prayer compatibility with the day's Proper Preface (which is proper to the Solemnity, not an option or sung option; only the compatible Eucharistic Prayer I, II, or III is open).",
+      "required_result": "If sections/homily/90-note.tex:25 is touched in a future pass, separate the three categories cleanly: e.g., 'sung entrance, psalm, acclamation, and Communion options stand under GIRM, nn.~48, 61, 62, and~87; final-blessing options under GIRM, n.~90; and Proper Preface and Eucharistic Prayer coupling under GIRM, nn.~364--365.'",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-008",
+      "location": "research/production-review.md:161",
+      "problem": "The Homily Inventory table records the wc -w word count of sections/homily/90-note.tex as 2,817, whereas direct wc -w measurement of the current file is 2,818 words (a one-word discrepancy on the terminal apparatus; the spoken homily count of 1,481 words in 90-note.tex:5 and production-review.md:160, 163, 164 is exact).",
+      "required_result": "If research/production-review.md is updated in a subsequent stage, update the homily-note wc -w entry at line 161 from 2,817 to 2,818.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 1,
+  "observations": [
+    {
+      "location": "sections/homily/10-homily.tex:1-33",
+      "note": "Continuous fresh-listener reading and text-substitution test confirmed that the homily's movement depends concretely on December 8's appointed readings and orations (Advent Gloria and Isa. 61:10; Gen. 3:9-15, 20 omitting vv. 16-19 and applying OLM n. 689's masculine seed; Ps. 98[97]:1-4; Luke 1:26-38; Eph. 1:3-6, 11-12 omitting vv. 7-10 juxtaposed with Bernard/Aquinas and answered by Collect ex morte praevisa and the echaritosen/kecharitomene link; and Prayer after Communion singulariter praeservasti vs. culpae vulnera reparent). All five prior blocking findings (HOM-001 through HOM-005) and advisory HOM-006 are verified cleared; the speech is verbatim-ready with zero inline Latin beyond Gloria, zero dates/credentials/footnotes, zero excluded homiletic gimmicks, zero production/AI jargon, and clear sacramental distinction between Confession for grave sin and Holy Communion in grace for lingering wounds."
+    },
+    {
+      "location": "sections/homily/10-homily.tex:1-33; sections/homily/90-note.tex:5, 9-65",
+      "note": "Direct verification against tracked Challoner Douay-Rheims Bible TSVs and bound primary witnesses in src/sources/ confirmed verbatim accuracy for all 16 quoted Scripture passages, exact spoken metrics (1,481 words, 17 paragraphs, 89 sentences, avg 16.6 words, max 30 words, 11.0-11.8 min at 125-135 wpm), exact expansion on first use of every uppercase acronym in 90-note.tex, exact match of Bernard Letter 174 \u00a77 and Aquinas ST III q. 27 a. 2 supporting P10's candid rejection wording, exact Gen. 3:14 backing in Chrysostom Hom. 17 \u00a7\u00a75-6 and Augustine De Gen. ad litt. XI.36, and faithful alignment of Chrysostom Homilies on Genesis translator credit with edition.toml."
+    },
+    {
+      "location": "homily.tex; sections/homily/10-homily.tex; sections/homily/90-note.tex; research/production-review.md:152-200",
+      "note": "Independent execution of mechanical gates passed with exit 0: tools/tpt document-types refresh --check (current), scripts/_proper_study.py check --phase content --edition homily --mode source, tools/tpt check-content-preflight --edition homily (182 bindings, 63 restricted none reproduced, 17/17 references used, 25 headings clean, 3 reader-facing files clean on house-voice and section-references, chronology current), tools/tpt check-web-edition, and tools/check-generation-metadata. Series invitation comparison in research/production-review.md:166 was independently confirmed against pc-s01, pc-s02, and pc-s03 homilies."
+    }
+  ],
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "proper-preface-immaculate-conception",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-blessed-virgin-mary"
+          ],
+          "key": "homily-spoken",
+          "kind": "homily",
+          "path": "sections/homily/10-homily.tex"
+        },
+        {
+          "key": "homily-note",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-note.tex"
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g01-immaculate-conception-of-the-blessed-virgin-mary-abc",
+      "element_keys": [
+        "entrance-antiphon",
+        "collect",
+        "first-reading",
+        "responsorial-psalm",
+        "second-reading",
+        "gospel-acclamation",
+        "gospel",
+        "prayer-over-the-offerings",
+        "proper-preface-immaculate-conception",
+        "communion-antiphon",
+        "prayer-after-communion",
+        "solemn-blessing-blessed-virgin-mary"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Justin Martyr",
+            "Irenaeus of Lyons",
+            "Jerome",
+            "Ephrem the Syrian",
+            "Gregory the Great",
+            "Bernard of Clairvaux",
+            "Ambrose of Milan",
+            "Bede",
+            "Pius IX",
+            "Richard Challoner"
+          ],
+          "carrying_authors": [
+            "Justin Martyr",
+            "Irenaeus of Lyons",
+            "Jerome",
+            "Ephrem the Syrian",
+            "Gregory the Great",
+            "Bernard of Clairvaux"
+          ],
+          "component_keys": [
+            "lane-recapitulation"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "proper-preface-immaculate-conception",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-blessed-virgin-mary"
+          ],
+          "key": "recapitulation-new-eve-fiat",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Jerome",
+            "Ambrose of Milan",
+            "Bernard of Clairvaux",
+            "Thomas Aquinas",
+            "Pius IX"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Jerome",
+            "Ambrose of Milan"
+          ],
+          "component_keys": [
+            "lane-preservative-redemption"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "proper-preface-immaculate-conception",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-blessed-virgin-mary"
+          ],
+          "key": "prevenient-election-preservative-redemption",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Gregory of Nyssa",
+            "Ambrose of Milan",
+            "Augustine of Hippo",
+            "Jerome",
+            "John Chrysostom",
+            "Bede",
+            "Robert Bellarmine",
+            "Cassiodorus",
+            "Bernard of Clairvaux"
+          ],
+          "carrying_authors": [
+            "Gregory of Nyssa",
+            "Ambrose of Milan",
+            "Augustine of Hippo",
+            "Jerome",
+            "John Chrysostom",
+            "Bede",
+            "Robert Bellarmine"
+          ],
+          "component_keys": [
+            "lane-clothed-bride"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "proper-preface-immaculate-conception",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-blessed-virgin-mary"
+          ],
+          "key": "clothed-bride-healing-adams-wound",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g01-immaculate-conception-of-the-blessed-virgin-mary-abc",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec",
+      "src/common/propers-homily.tex": "bd8098dbbd899d7942bad73ffbe7f7dba30d63d59df363a81745a8f68125499b",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g01-immaculate-conception-of-the-blessed-virgin-mary-abc/homily.tex": "2813b66f3b516e76f0dbee86f45be2d7eaf675ab7efa984b4b9c31be3d3dbe4b",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g01-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/homily/10-homily.tex": "98cdcdc3fc3273cf0af0f74bad918035dea406beb03e4886c0bd69decac435ea",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g01-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/homily/90-note.tex": "08146558ff5ebb972ffd3c7eb719d98224b8803a1cc404ca743443a592b6f269"
+    },
+    "generation_provenance": {
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g01-immaculate-conception-of-the-blessed-virgin-mary-abc/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "21",
+            "e49c29fd1786b5d6288c0497d85ac0abe0afb96d9508dca1824c68def1bd8eef",
+            "01a31f64115ba423",
+            "856b79242ff24b2249c6ef6f7f2aae22632741ec",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gemini",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Independent cold review of the standalone homily for the Solemnity of the Immaculate Conception of the Blessed Virgin Mary (src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g01-immaculate-conception-of-the-blessed-virgin-mary-abc, homily.tex, sections/homily/10-homily.tex, sections/homily/90-note.tex, and research/production-review.md \u00a75) returns PASS with zero blocking findings and two minor apparatus advisories (HOM-007, HOM-008). Direct verification confirmed complete clearance of prior standing findings HOM-001 through HOM-005 and advisory HOM-006, verbatim accuracy of all sixteen Challoner Douay-Rheims Scripture quotations against tracked Bible TSVs, primary-source fidelity across all cited patristic, doctoral, and magisterial witnesses in src/sources/ (Chrysostom Hom. in Gen. 17 \u00a7\u00a71-3, 5-6 and Hom. in Eph. 1-2; Augustine De Gen. ad litt. XI.34-36, De praed. sanct. I.18, and Enarr. in Ps. 97; Ambrose De paradiso \u00a7\u00a770-71 and In Lucam II.7-9, 14-15; Gregory the Great Hom. 34 \u00a79; Justin Martyr Trypho 100; Irenaeus Adv. haer. III.22.4, V.21.1; Jerome QHG 14, 17 and In Isaiam XVII; Ephrem Homily on Our Lord \u00a73 and Hymn XV.31; Bernard Letter 174 \u00a7\u00a74-8; Aquinas ST III q. 27 aa. 1-2 and q. 30 a. 1, a. 4 ad 2; Gregory of Nyssa In diem luminum close; Bellarmine Ps. 97; Challoner Gen. 3:15; Pius IX Ineffabilis Deus), exact spoken metrics (1,481 spoken words across 17 paragraphs and 89 sentences, averaging 16.6 words/sentence, max 30 words; estimated 11.0-11.8 minutes at 125-135 wpm, honestly distinguished from timed human delivery), clear exegetical movement passing the text-substitution test, sound Catholic sacramental discipline, strict rights restraint, plain read-aloud Catholic register, and exit-0 mechanical gates (document-types refresh --check, scripts/_proper_study.py check --edition homily, all 15 check-content-preflight checks, check-web-edition, and check-generation-metadata). Meaningful limits: the delivery duration remains a word-count pace estimate rather than a timed audible rehearsal; offline printed-book collation boundaries (2002/2008 altar-book pages, Entrance Antiphon excerpt extent, USCCB 2027 Dec. 8 entry, Lectionary No. 689 refrain/acclamation wording) remain honestly disclosed in 90-note.tex and the companion studies; and this review certifies source/content quality, not a print PDF export or web-reader review."
+}

@@ -1,0 +1,454 @@
+schema = 2
+appointed_text_completeness = "rights-limited"
+format_contract = "propers-format-v1"
+presentation_contract = "interpretive-pagination-v1"
+authority_contract = "authority-standing-v1"
+chronology_presentation = "orientation-v4"
+
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "proper-preface-immaculate-conception",
+  "communion-antiphon",
+  "prayer-after-communion",
+  "solemn-blessing-blessed-virgin-mary",
+]
+
+[[components]]
+key = "opening"
+kind = "front-matter"
+path = "sections/10-opening.tex"
+modes = ["research"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "proper-preface-immaculate-conception",
+  "communion-antiphon",
+  "prayer-after-communion",
+  "solemn-blessing-blessed-virgin-mary",
+]
+
+[[components]]
+key = "appointed-text"
+kind = "appointed-text"
+path = "sections/20-appointed-texts.tex"
+modes = ["research"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "proper-preface-immaculate-conception",
+  "communion-antiphon",
+  "prayer-after-communion",
+  "solemn-blessing-blessed-virgin-mary",
+]
+
+[[components]]
+key = "proper-treatment"
+kind = "proper-treatment"
+path = "sections/30-detailed-commentary.tex"
+modes = ["research"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "proper-preface-immaculate-conception",
+  "communion-antiphon",
+  "prayer-after-communion",
+  "solemn-blessing-blessed-virgin-mary",
+]
+depends_on = ["appointed-text"]
+
+[[components]]
+key = "lane-recapitulation"
+kind = "interpretive-lane"
+path = "sections/40-lane-recapitulation.tex"
+modes = ["research"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "proper-preface-immaculate-conception",
+  "communion-antiphon",
+  "prayer-after-communion",
+  "solemn-blessing-blessed-virgin-mary",
+]
+depends_on = ["proper-treatment"]
+
+[[components]]
+key = "lane-preservative-redemption"
+kind = "interpretive-lane"
+path = "sections/50-lane-preservative-redemption.tex"
+modes = ["research"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "proper-preface-immaculate-conception",
+  "communion-antiphon",
+  "prayer-after-communion",
+  "solemn-blessing-blessed-virgin-mary",
+]
+depends_on = ["proper-treatment"]
+
+[[components]]
+key = "lane-clothed-bride"
+kind = "interpretive-lane"
+path = "sections/60-lane-clothed-bride.tex"
+modes = ["research"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "proper-preface-immaculate-conception",
+  "communion-antiphon",
+  "prayer-after-communion",
+  "solemn-blessing-blessed-virgin-mary",
+]
+depends_on = ["proper-treatment"]
+
+[[components]]
+key = "comparison"
+kind = "front-matter"
+path = "sections/70-comparison.tex"
+modes = ["research"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "proper-preface-immaculate-conception",
+  "communion-antiphon",
+  "prayer-after-communion",
+  "solemn-blessing-blessed-virgin-mary",
+]
+depends_on = [
+  "lane-recapitulation",
+  "lane-preservative-redemption",
+  "lane-clothed-bride",
+]
+
+[[components]]
+key = "chronology-appendix"
+kind = "terminal-apparatus"
+path = "generated/scriptural-date-location.tex"
+modes = ["research"]
+references = [
+  "research/chronology-annotations.tex",
+  "research/chronology-table.tex",
+]
+
+[[components]]
+key = "liturgical-resolution"
+kind = "terminal-apparatus"
+path = "sections/80-liturgical-resolution.tex"
+modes = ["research"]
+
+[[components]]
+key = "scope-qualifications"
+kind = "terminal-apparatus"
+path = "sections/90-scope.tex"
+modes = ["research"]
+
+[[components]]
+key = "references"
+kind = "terminal-apparatus"
+path = "sections/95-references.tex"
+modes = ["research"]
+
+[[components]]
+key = "concise-inventory"
+kind = "front-matter"
+path = "sections/synthesis/10-inventory.tex"
+modes = ["synthesis"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "proper-preface-immaculate-conception",
+  "communion-antiphon",
+  "prayer-after-communion",
+  "solemn-blessing-blessed-virgin-mary",
+]
+
+[[components]]
+key = "concise-overview"
+kind = "front-matter"
+path = "sections/synthesis/20-overview.tex"
+modes = ["synthesis"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "proper-preface-immaculate-conception",
+  "communion-antiphon",
+  "prayer-after-communion",
+  "solemn-blessing-blessed-virgin-mary",
+]
+
+[[components]]
+key = "concise-chronology"
+kind = "front-matter"
+path = "generated/scriptural-date-location-page.tex"
+modes = ["synthesis"]
+references = [
+  "research/chronology-annotations.tex",
+  "research/chronology-table.tex",
+]
+
+[[components]]
+key = "concise-themes"
+kind = "front-matter"
+path = "sections/synthesis/30-themes.tex"
+modes = ["synthesis"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "proper-preface-immaculate-conception",
+  "communion-antiphon",
+  "prayer-after-communion",
+  "solemn-blessing-blessed-virgin-mary",
+]
+
+[[components]]
+key = "concise-commentary"
+kind = "integrated-commentary"
+path = "sections/synthesis/40-commentary.tex"
+modes = ["synthesis"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "proper-preface-immaculate-conception",
+  "communion-antiphon",
+  "prayer-after-communion",
+  "solemn-blessing-blessed-virgin-mary",
+]
+
+[[components]]
+key = "concise-apparatus"
+kind = "terminal-apparatus"
+path = "sections/synthesis/90-apparatus.tex"
+modes = ["synthesis"]
+
+[[components]]
+key = "homily-spoken"
+kind = "homily"
+path = "sections/homily/10-homily.tex"
+modes = ["homily"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "proper-preface-immaculate-conception",
+  "communion-antiphon",
+  "prayer-after-communion",
+  "solemn-blessing-blessed-virgin-mary",
+]
+
+[[components]]
+key = "homily-note"
+kind = "terminal-apparatus"
+path = "sections/homily/90-note.tex"
+modes = ["homily"]
+
+[presentation]
+inventory = "concise-inventory"
+overview = "concise-overview"
+chronology = "concise-chronology"
+themes = "concise-themes"
+commentary = "concise-commentary"
+
+[[lanes]]
+key = "recapitulation-new-eve-fiat"
+authors = [
+  "Justin Martyr",
+  "Irenaeus of Lyons",
+  "Jerome",
+  "Ephrem the Syrian",
+  "Gregory the Great",
+  "Bernard of Clairvaux",
+  "Ambrose of Milan",
+  "Bede",
+  "Pius IX",
+  "Richard Challoner",
+]
+carrying_authors = [
+  "Justin Martyr",
+  "Irenaeus of Lyons",
+  "Jerome",
+  "Ephrem the Syrian",
+  "Gregory the Great",
+  "Bernard of Clairvaux",
+]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "proper-preface-immaculate-conception",
+  "communion-antiphon",
+  "prayer-after-communion",
+  "solemn-blessing-blessed-virgin-mary",
+]
+component_keys = ["lane-recapitulation"]
+sources = [
+  "research/interpretations.md",
+  "research/scope.md",
+  "research/source-bindings.toml",
+]
+
+[[lanes]]
+key = "prevenient-election-preservative-redemption"
+authors = [
+  "Augustine of Hippo",
+  "John Chrysostom",
+  "Jerome",
+  "Ambrose of Milan",
+  "Bernard of Clairvaux",
+  "Thomas Aquinas",
+  "Pius IX",
+]
+carrying_authors = [
+  "Augustine of Hippo",
+  "John Chrysostom",
+  "Jerome",
+  "Ambrose of Milan",
+]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "proper-preface-immaculate-conception",
+  "communion-antiphon",
+  "prayer-after-communion",
+  "solemn-blessing-blessed-virgin-mary",
+]
+component_keys = ["lane-preservative-redemption"]
+sources = [
+  "research/interpretations.md",
+  "research/scope.md",
+  "research/source-bindings.toml",
+]
+
+[[lanes]]
+key = "clothed-bride-healing-adams-wound"
+authors = [
+  "Gregory of Nyssa",
+  "Ambrose of Milan",
+  "Augustine of Hippo",
+  "Jerome",
+  "John Chrysostom",
+  "Bede",
+  "Robert Bellarmine",
+  "Cassiodorus",
+  "Bernard of Clairvaux",
+]
+carrying_authors = [
+  "Gregory of Nyssa",
+  "Ambrose of Milan",
+  "Augustine of Hippo",
+  "Jerome",
+  "John Chrysostom",
+  "Bede",
+  "Robert Bellarmine",
+]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "proper-preface-immaculate-conception",
+  "communion-antiphon",
+  "prayer-after-communion",
+  "solemn-blessing-blessed-virgin-mary",
+]
+component_keys = ["lane-clothed-bride"]
+sources = [
+  "research/interpretations.md",
+  "research/scope.md",
+  "research/source-bindings.toml",
+]

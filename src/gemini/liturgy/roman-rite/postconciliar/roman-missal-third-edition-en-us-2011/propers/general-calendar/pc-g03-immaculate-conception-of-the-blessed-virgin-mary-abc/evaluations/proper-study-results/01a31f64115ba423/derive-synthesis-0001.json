@@ -1,0 +1,29 @@
+{
+  "artifact_path": "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g01-immaculate-conception-of-the-blessed-virgin-mary-abc/synthesis.tex",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "SYN-001",
+      "outcome": "repaired"
+    },
+    {
+      "id": "SYN-002",
+      "outcome": "repaired"
+    },
+    {
+      "id": "SYN-003",
+      "outcome": "repaired"
+    },
+    {
+      "id": "SYN-004",
+      "outcome": "repaired"
+    },
+    {
+      "id": "SYN-005",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "stage": "derive-synthesis",
+  "summary": "Repaired all five blocking synthesis-review findings (SYN-001 through SYN-005) and cleared advisory SYN-006 across sections/synthesis/{10,20,30,40,90}.tex without modifying main.tex, any accepted expansive section, or any sealed research/registry/shared-owner file: reorganized 40-commentary.tex into four cross-proper subsections genuinely interleaving all three interpretations at shared texts without boilerplate footers (SYN-001), fixed all five compression/attribution/grammar errors including Gen. 3:15 crushing the serpent's head, clause-level patristic attribution across 20-overview.tex and comparisontable, explicit early-Fathers roster excluding Bernard, Gregory's Dei fortitudo, and Irenaeus III.22.4 grammar (SYN-002), scrubbed all ten audit/rights/rubric-code/unit-number/guardrail leaks from body prose and aligned 90-apparatus.tex:44 to PL 23 verse lemmata (SYN-003), broke habitual 50-94-word chains into crisp read-aloud sentences averaging 20.2w in 30-themes.tex and 21.9w in 40-commentary.tex (SYN-004), distinguished ICEL Missal (*) and CCD Lectionary (**) markers with the mandatory Douay-Rheims standing notice on page 1 (SYN-005), and aligned Augustine Enarr. in Ps. 97 \u00a71 verbatim with NPNF 1-8 and PL 37 (SYN-006). Verified 15/15 synthesis-preflight checks, document-types refresh --check (current), 3-pass disposable scratch PDF (12 pages, exact zref markers 1/1/2/3-4/5, 0 overfull hboxes, 100% embedded LM fonts), check-proper-components --aux, and companion synthesis web-edition probe (0 raw TeX, 0 leaks)."
+}

@@ -1,0 +1,252 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"
+provider = "gemini"
+run_id = "01a31f64115ba423"
+workflow = "proper-study"
+workflow_version = 21
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+standing = 0
+accepted_count = 1
+advisory_count = 5
+observation_count = 13
+
+[[stages]]
+stage = "homily-review"
+iteration = 1
+disposition = "PASS"
+run_id = "01a31f64115ba423"
+workflow = "proper-study"
+workflow_version = 21
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 3
+
+[[stages]]
+stage = "research-review"
+iteration = 1
+disposition = "PASS"
+run_id = "01a31f64115ba423"
+workflow = "proper-study"
+workflow_version = 21
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 2
+
+[[stages]]
+stage = "study-review"
+iteration = 2
+disposition = "PASS"
+run_id = "01a31f64115ba423"
+workflow = "proper-study"
+workflow_version = 21
+standing = 0
+accepted_count = 1
+advisory_count = 0
+observation_count = 3
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 1
+disposition = "PASS"
+run_id = "01a31f64115ba423"
+workflow = "proper-study"
+workflow_version = 21
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 3
+
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "01a31f64115ba423"
+workflow = "proper-study"
+workflow_version = 21
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 2
+
+[[accepted]]
+stage = "study-review"
+id = "STU-013"
+severity = "accepted"
+location = "sections/30-detailed-commentary.tex:20"
+problem = "Citing St. Augustine's The Literal Meaning of Genesis (Book XI, chs. 34-35) alongside St. John Chrysostom's Homilies on Genesis (Homily 17, §§3, 5) for the joint summary 'God does not ask out of ignorance; he calls a hiding sinner to confession' slightly smooths Augustine's sterner judicial accent in CSEL 28/1 XI.34-35. Both Fathers deny divine ignorance (Augustine XI.34: 'increpantis uox est, non ignorantis'; Chrysostom Hom. 17 §5: 'not in ignorance, but knowing'), and Chrysostom explicitly writes that God 'calls them forth unto confession of their stumblings' (§5); Augustine in XI.35, however, frames the interrogation as a voice of rebuke ('uolens iam peccatores more iustitiae interrogatos punire amplius') that exposes Adam's and Eve's proud refusal to confess ('non habet confessionis humilitatem ... quanto melius sic et isti!')."
+required_result = "If sections/30-detailed-commentary.tex:20 is ever revised in a future pass, note that Chrysostom hears a merciful call to confession while Augustine hears a voice of rebuke exposing proud refusal to confess."
+accepted_because = "Both Fathers deny divine ignorance and measure Adam's reply against humble confession, and sections/60-lane-clothed-bride.tex:16 already sets out Augustine's severer rebuke-and-pride reading explicitly against Chrysostom and Ambrose; reopening settled prose in sections/30-detailed-commentary.tex:20 would gain the reader nothing because no reader of the study is misled."
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-007"
+severity = "advisory"
+location = "sections/homily/90-note.tex:25"
+problem = "In the rubrics sentence of the Rights, study English, and edition bounds paragraph, 'and sung entrance, psalm, acclamation, Communion, Preface, and blessing options stand under GIRM, nn.~48, 61, 62, 87, 90, and~364--365' compresses three distinct rubrical categories under 'sung ... options'. Direct check of the bound U.S. GIRM passages confirms that nn. 48, 61, 62, and 87 govern chant and acclamation options, n. 90 governs the Concluding Rites and optional solemn blessing (not a sung option), and nn. 364--365 govern the purpose of Prefaces and Eucharistic Prayer compatibility with the day's Proper Preface (which is proper to the Solemnity, not an option or sung option; only the compatible Eucharistic Prayer I, II, or III is open)."
+required_result = "If sections/homily/90-note.tex:25 is touched in a future pass, separate the three categories cleanly: e.g., 'sung entrance, psalm, acclamation, and Communion options stand under GIRM, nn.~48, 61, 62, and~87; final-blessing options under GIRM, n.~90; and Proper Preface and Eucharistic Prayer coupling under GIRM, nn.~364--365.'"
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-008"
+severity = "advisory"
+location = "research/production-review.md:161"
+problem = "The Homily Inventory table records the wc -w word count of sections/homily/90-note.tex as 2,817, whereas direct wc -w measurement of the current file is 2,818 words (a one-word discrepancy on the terminal apparatus; the spoken homily count of 1,481 words in 90-note.tex:5 and production-review.md:160, 163, 164 is exact)."
+required_result = "If research/production-review.md is updated in a subsequent stage, update the homily-note wc -w entry at line 161 from 2,817 to 2,818."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-007"
+severity = "advisory"
+location = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/research/scope.md:72,138"
+problem = "In research/scope.md:72 and :138, St. John Chrysostom's Homilies on Ephesians Hom. 1 Greek clause 'οὔτε ἀπὸ ἀγάπης μόνον, ἀλλὰ καὶ ἀπὸ τῆς ἡμετέρας ἀρετῆς' (literally rendered in NPNF 1-13 as 'not of love alone, but of our virtue also') is parenthetically paired with the English translation of the closing summary clause two sentences later ('neither of His love alone, nor yet of our virtue, but of both', which translates 'Ἀλλ’ οὔτε ἀπὸ ἀγάπης μόνης, οὔτε ἀπὸ τῆς ἡμετέρας ἀρετῆς, ἀλλ’ ἐξ ἀμφοτέρων' in passage.john-chrysostom.homilies-on-ephesians.1860-migne-pg62.homily-01). Because research/interpretations.md:85 already quotes both NPNF 1-13 clauses verbatim with an ellipsis and both sentences make the identical point in the same paragraph, this does not mislead downstream drafting or warrant blocking."
+required_result = "When quoting Chrysostom's Eph 1:4-5 qualification in downstream study prose (or during any future touch to research/scope.md:72,138), pair each Greek clause strictly with its own NPNF 1-13 translation: 'οὔτε ἀπὸ ἀγάπης μόνον, ἀλλὰ καὶ ἀπὸ τῆς ἡμετέρας ἀρετῆς' ('not of love alone, but of our virtue also') and 'Ἀλλ’ οὔτε ἀπὸ ἀγάπης μόνης, οὔτε ἀπὸ τῆς ἡμετέρας ἀρετῆς, ἀλλ’ ἐξ ἀμφοτέρων' ('neither of His love alone, nor yet of our virtue, but of both')."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-001"
+severity = "advisory"
+location = "build/web/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc.md lines 478-489 (sections/80-liturgical-resolution.tex lines 16-27; scripts/web-shim.tex)"
+problem = "In print, src/common/propers-format.tex defines \\bid{#1} with \\ttfamily so the twelve semantic Branch IDs (pc-g03-abc-*) appear in monospace. Unlike \\branchid (mapped to \\texttt{#1} in scripts/web-shim.tex), \\bid has no web-shim mapping, so Pandoc strips \\ttfamily and renders the Branch ID column as plain sans-serif table text rather than inline code."
+required_result = "If monospace formatting is desired for \\bid branch identifiers to match print and \\branchid, add \\newcommand{\\bid}[1]{\\texttt{#1}} to scripts/web-shim.tex and reconvert; no content or legibility is lost in the current output."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-002"
+severity = "advisory"
+location = "build/web/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc.md line 58 (sections/20-appointed-texts.tex line 18)"
+problem = "In the Collect locus paragraph, the long conclusion cue *Per Dominum.* is printed in Latin without an inline English rendering, whereas the short conclusion cue *Per Christum* is rendered inline as \"Through Christ\" at lines 126 and 144. This is an isolated instance (every other Latin and Greek phrase in the body carries an inline translation on first use)."
+required_result = "Render the cue inline on first appearance in sections/20-appointed-texts.tex line 18 (e.g., \"long conclusion cue *Per Dominum.* ('Through our Lord')\") if the source is next revised."
+
+[[observations]]
+stage = "homily-review"
+location = "sections/homily/10-homily.tex:1-33"
+note = "Continuous fresh-listener reading and text-substitution test confirmed that the homily's movement depends concretely on December 8's appointed readings and orations (Advent Gloria and Isa. 61:10; Gen. 3:9-15, 20 omitting vv. 16-19 and applying OLM n. 689's masculine seed; Ps. 98[97]:1-4; Luke 1:26-38; Eph. 1:3-6, 11-12 omitting vv. 7-10 juxtaposed with Bernard/Aquinas and answered by Collect ex morte praevisa and the echaritosen/kecharitomene link; and Prayer after Communion singulariter praeservasti vs. culpae vulnera reparent). All five prior blocking findings (HOM-001 through HOM-005) and advisory HOM-006 are verified cleared; the speech is verbatim-ready with zero inline Latin beyond Gloria, zero dates/credentials/footnotes, zero excluded homiletic gimmicks, zero production/AI jargon, and clear sacramental distinction between Confession for grave sin and Holy Communion in grace for lingering wounds."
+
+[[observations]]
+stage = "homily-review"
+location = "sections/homily/10-homily.tex:1-33; sections/homily/90-note.tex:5, 9-65"
+note = "Direct verification against tracked Challoner Douay-Rheims Bible TSVs and bound primary witnesses in src/sources/ confirmed verbatim accuracy for all 16 quoted Scripture passages, exact spoken metrics (1,481 words, 17 paragraphs, 89 sentences, avg 16.6 words, max 30 words, 11.0-11.8 min at 125-135 wpm), exact expansion on first use of every uppercase acronym in 90-note.tex, exact match of Bernard Letter 174 §7 and Aquinas ST III q. 27 a. 2 supporting P10's candid rejection wording, exact Gen. 3:14 backing in Chrysostom Hom. 17 §§5-6 and Augustine De Gen. ad litt. XI.36, and faithful alignment of Chrysostom Homilies on Genesis translator credit with edition.toml."
+
+[[observations]]
+stage = "homily-review"
+location = "homily.tex; sections/homily/10-homily.tex; sections/homily/90-note.tex; research/production-review.md:152-200"
+note = "Independent execution of mechanical gates passed with exit 0: tools/tpt document-types refresh --check (current), scripts/_proper_study.py check --phase content --edition homily --mode source, tools/tpt check-content-preflight --edition homily (182 bindings, 63 restricted none reproduced, 17/17 references used, 25 headings clean, 3 reader-facing files clean on house-voice and section-references, chronology current), tools/tpt check-web-edition, and tools/check-generation-metadata. Series invitation comparison in research/production-review.md:166 was independently confirmed against pc-s01, pc-s02, and pc-s03 homilies."
+
+[[observations]]
+stage = "research-review"
+location = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/research/interpretations.md:119"
+note = "The Latin quotation 'visio est tota merces' from Aquinas Super Eph. ch. 1 silently corrects an obvious OCR misread ('visio est iota merces') in the raw Dessain 1857 OCR artifact book-ocr-2b7b11dc (already honestly deferred in source-dispositions.toml for facsimile collation); downstream study authoring should keep that uncollated raw-OCR boundary in view if quoting Latin from book-ocr-2b7b11dc."
+
+[[observations]]
+stage = "research-review"
+location = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/research/source-bindings.toml; research/source-dispositions.toml; research/scope.md:26,48-52"
+note = "Direct verification confirmed that all four iteration-0 blocking findings (RES-001 through RES-004) and prior advisory RES-006 are fully resolved against tracked primary files in src/sources/, including confirmation that SBLGNT Ephesians eph-main-c15837d2 is cataloged storage='remote' (so scope.md:26 is accurate), Cyril's Payne Smith Luke text contains ch. 1 fragments on Lk 1:2, 1:51-54, 1:69, 1:72-73, 1:76, and 1:79 with 0 Annunciation matches, all 182 bindings / 185 disposition rows pass source-dispositions, and all five uncapped commentary-work-index discover counts match scope.md §2.2 exactly."
+
+[[observations]]
+stage = "study-review"
+location = "sections/30-detailed-commentary.tex:8, 20, 50, 64; sections/40-lane-recapitulation.tex:32, 46; sections/50-lane-preservative-redemption.tex:30; sections/60-lane-clothed-bride.tex:12, 14, 16, 41; sections/95-references.tex:16, 18, 34"
+note = "Direct verification against primary witness TOMLs in src/sources/ confirmed complete clearance of standing blocking finding STU-011 and advisory STU-012: Ambrose De paradiso §§70-71 (Savage 1961) now accurately quotes 'not a question, but a reproof', 'not \"in what place,\" but \"in what condition\"', 'the healing power of salvation', 'a remedy' (§70), and 'No one can be justified from sin unless he has first made confession of his sin' on Eve's Gen. 3:13 reply (§71), while the physician-and-ulcer/wound imagery is transferred verbatim to Chrysostom Homilies on Genesis Homily 17 §§1-3 (with §5 verified for 'not in ignorance... calls them forth unto confession' at 30:20, and 95:34 updated to 'Homily 17, §§1-3, 5 (on Gen. 3:8-13)'); Jerome In Isaiam XVII (isaiah-61-10-11.toml) accurately reports 'in quo introducitur Ecclesia, Christi respondere sermonibus', 'tunicam justitiae', the perfected/beginners distinction, and 'cunctis gentibus, quae in Ecclesia congregantur' without 'restored Jerusalem' or 'Christ her Bridegroom'; Augustine De Gen. ad litt. is narrowed to Book XI, chs. 34-35 everywhere; Ambrose In Lucam is narrowed to Book II, §§14-15 (on Luke 1:27-29, 34); CCEL is expanded on first use at 95:18; 30:64 restores agency to the Church; 50:30 adds [Hebrew 29] to Jerome's verified 'vigesimo octavo psalmo' (In Eph. 1.1.6); 40:32 matches Bernard Missus est IV.8 (Luddy 1921) verbatim; and 40:46 matches Douay-Rheims Luke 1:33 verbatim."
+
+[[observations]]
+stage = "study-review"
+location = "sections/40-lane-recapitulation.tex:14-20; sections/50-lane-preservative-redemption.tex:24-30; sections/60-lane-clothed-bride.tex:10-24"
+note = "Independent consequential-difficulty verification across all three lanes: (1) Lane 1 (Gen. 3:15b masculine hu'/autos/Ipse vs. Vulgate ipsa and Gen. 3:16-19 omission before 3:20): verified verbatim against Irenaeus Adv. haer. V.21.1 and III.22.4 (ANF CCEL) and Jerome QHG 14 and 17 (PL 23) — PASS, prose teaches the textual crux and recapitulation inference clearly. (2) Lane 2 (omission of Eph. 1:7-10 alongside Bernard/Aquinas objections and Augustine/Chrysostom divergence on Eph. 1:4-5): verified verbatim against Chrysostom PG 62 and NPNF 1-13 Hom. 1 (including exact Greek-English pairings on Eph. 1:4-5 and echaritosen/kecharitomena at 1:6), Jerome In Eph. 1.1.6, and Ambrose In Lucam II.8-9 — PASS, prose preserves the Eastern synergy accent and candidly explains the medieval objection resolved by Collect ex morte praevisa and Ineffabilis Deus. (3) Lane 3 (bridal, corporate, and medicinal arc across Isa. 61:10, Gen. 3:8-13, Luke 1:27, and Postcommunion): verified verbatim against Gregory of Nyssa In diem luminum close, Jerome In Isaiam XVII, Augustine Enarr. in Ps. 74.4 and De Gen. ad litt. XI.34-35, Chrysostom Hom. in Gen. 17 §§1-3, 5, Ambrose De paradiso §§70-71 and In Lucam II.7, and Bede In principium Genesis I.74, I.78 — PASS, each Father is accurately credited for his own passage and genuine divergence between Ambrose (§71) and Augustine (XI.35) on Eve's reply is preserved."
+
+[[observations]]
+stage = "study-review"
+location = "proper-components.toml; publication.toml; research/production-review.md; sections/10-opening.tex through sections/95-references.tex"
+note = "Independent execution of mechanical and audit checks confirmed exit 0 for tools/tpt document-types refresh --check (current), tools/tpt check-content-preflight (all checks PASS: 182 bindings, 63 restricted none reproduced, 19/19 references used, 84 headings, 14 reader-facing files clean on house-voice and section-references, chronology current), scripts/_proper_study.py check --phase content --edition research --mode source, tools/tpt check-web-edition, and tools/check-generation-metadata. Appointed-text completeness 'rights-limited' matches guidance/liturgy/propers-production-plan.md:445 and instance/manifest.md; all wc -w figures in research/production-review.md (12,081 substantive; 19,154 total) match the files byte-for-byte; every uppercase abbreviation across sections/10-95 is expanded on first use; and no authored sentence restates or contradicts the generated dates in generated/scriptural-date-location.tex."
+
+[[observations]]
+stage = "synthesis-review"
+location = "sections/synthesis/10-inventory.tex through sections/synthesis/40-commentary.tex"
+note = "Independent blind recovery performed strictly before consulting the expansive study or research prose recovered all three interpretations' distinct questions, arguments, authors, four senses, and preserved disagreements (Augustine vs. Chrysostom on Eph. 1:4-5; Chrysostom/Ambrose vs. Augustine on Gen. 3:9-13; Jerome vs. Augustine on Isa. 61:10; Vulgate vs. Old Latin vs. Cassiodorus on Vg. Ps. 97:1b; Bernard Letter 174 and Aquinas ST III q. 27 a. 2 objections; Bede's ecclesial reading of Gen. 3:15, 20 beside Marian recapitulation)."
+
+[[observations]]
+stage = "synthesis-review"
+location = "sections/synthesis/10-inventory.tex; sections/synthesis/20-overview.tex; sections/synthesis/30-themes.tex; sections/synthesis/40-commentary.tex; sections/synthesis/90-apparatus.tex"
+note = "Direct verification against the accepted expansive study and primary witnesses in src/sources/ confirmed complete clearance of SYN-001 through SYN-005 and advisory SYN-006: genuine four-question cross-proper interleaving without boilerplate footers; accurate Gen. 3:15 literal sense and strict clause-level patristic attribution across 20-overview.tex and 40-commentary.tex; exact Augustine Enarr. in Ps. 97 §1 NPNF 1-8 and PL 37 wording, Augustine De natura et gratia 36.42 NPNF 1-5 wording, Gregory Hom. 34 §9 Dei fortitudo, Irenaeus III.22.4 grammar, Jerome In Eph. 1.1.6 citations, and Pius IX Ineffabilis Deus quotes; removal of all ten body-prose audit/rubric/unit/guardrail leaks and 50-94-word periodic chains; accurate Page-1 ICEL vs. CCD markers and standing Douay-Rheims notice; and full expansion/translation of every uppercase acronym and foreign term."
+
+[[observations]]
+stage = "synthesis-review"
+location = "synthesis.tex; research/production-review.md; generated/scriptural-date-location-page.tex"
+note = "Independent execution of mechanical checks passed with exit 0: tools/tpt document-types refresh --check (current), scripts/_proper_study.py check --phase content --edition synthesis --mode source, tools/tpt check-content-preflight --edition synthesis (182 bindings, 63 restricted none reproduced, 17/17 references used, 16/16 held loci cited, 38 headings clean, 9 reader-facing files clean on house-voice and section-references, chronology current), tools/check-generation-metadata, tools/tpt check-web-edition, exact wc -w verification (6,809 total words matching production-review.md), and disposable scratch pdflatex verification (12 physical pages, 0 errors/warnings/overfull hboxes, 100% embedded Latin Modern fonts, tools/check-proper-components --aux PASS on pages 1, 1, 2, 3-4, 5)."
+
+[[observations]]
+stage = "web-review"
+location = "src/web/browser/shared/publication-reader.css lines 324 and 353"
+note = "In the 1280px and 390px Chromium previews of this 50-heading reader, .publication-reader__toc a { padding: .6rem .65rem; } at line 353 overrides .publication-reader__toc-chapter > a { padding-inline-end: 2.4rem; } at line 324 at equal specificity, causing the collapsible chapter disclosure triangle to overlap the rightmost character of long wrapped H2 links in the sidebar Contents."
+
+[[observations]]
+stage = "web-review"
+location = "build/web/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc.md lines 414, 434, and 444 (generated/scriptural-date-location.tex line 25; research/chronology-annotations.tex line 87)"
+note = "Two upstream shared-chronology-corpus artifacts carry through faithfully into the generated Scriptural Date and Location appendix: (1) line 434 prints article ’David, King,’ with a reversed opening single quote because the shared Catholic Encyclopedia passage locus uses ASCII single quotes that Pandoc converts as TeX closing quotes; (2) lines 414 and 444 carry 'In the response the speaker rejoices in God' from shared src/sources/chronology/orientation.yaml for Is. 61:10 (a wording authored for Advent III Year B's responsorial canticle, already noted in research/scope.md section 7)."
+
+[[escalations]]
+stage = "research-review"
+iteration = 1
+id = "RES-005"
+severity = "escalation"
+location = "src/sources/chronology/orientation.yaml:75-79; scripts/_proper_chronology.py; projected into src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/research/chronology-annotations.tex:72,87"
+problem = "In shared src/sources/chronology/orientation.yaml:75-79, the whole_passage: true context for {book: Is, chapter: 61, first: 10, last: 10} carries label 'In the response the speaker rejoices in God' (basis: 'The refrain takes the speaker's first-person joy in God from the opening of verse 10, before the account of being clothed'), authored specifically for Advent III Year B's Responsorial Psalm refrain (Is 61:10b) and sealed in published pc-s03-third-sunday-of-advent-year-b leaves. Because orientation.yaml and scripts/_proper_chronology.py match whole_passage contexts solely by canonical whole-verse scope (Is.61.10) without distinguishing liturgical element role or sub-verse appointment, this leaf's generated orientation-v4 table still prints the factually inaccurate caption 'In the response the speaker rejoices in God.' beside 'Entrance Antiphon: Is. 61:10' (research/chronology-annotations.tex:87), even though Is 61:10 here is the Entrance Antiphon (not a responsorial refrain) and draws on the verse's clothing imagery. In addition, shared orientation.yaml currently holds no passage context description for Gen 3:9-15, 20 (leaving First Reading at chronology-annotations.tex:72 with bare 'Textual attestation: Scripture text attested in the 1598 Clementine Vulgate'), Ps 97:1-4, or Eph 1:3-6, 11-12. Editing shared orientation.yaml or scripts/_proper_chronology.py lies outside this single-leaf run's ownership because altering Is.61.10 drifts sealed published pc-s03 leaves (which research/scope.md:151 documents honestly)."
+required_result = "Maintainer resolution in shared src/sources/chronology/orientation.yaml and/or scripts/_chronology.py and scripts/_proper_chronology.py so Entrance Antiphon: Is. 61:10 does not inherit the Responsorial Psalm refrain label ('In the response the speaker rejoices in God') from pc-s03 — either by supporting liturgical-role / sub-verse context scoping or by generalizing the Is.61.10 caption and refreshing affected pc-s03 projections — and, where appropriate for orientation-v4 completeness, supplying sourced context descriptions for Gen 3:9-15, 20 and Eph 1:3-6, 11-12."
+escalated_to = "maintainer"
+
+[[escalations]]
+stage = "synthesis-review"
+iteration = 1
+id = "SYN-007"
+severity = "escalation"
+location = "generated/scriptural-date-location-page.tex; research/chronology-table.tex; research/chronology-annotations.tex:72, 87 (from shared src/sources/chronology/orientation.yaml:75-79 and scripts/_proper_chronology.py)"
+problem = "Concrete passage-to-occurrence/place/date lookup on the generated Page 2 orientation-v4 table confirmed clean, legible pairing on four of six passage groups (Ps. 98:1, 2-3ab, 3bc-4 [Heb.; Vg. 97]; Luke 1:26-38; Cf. Luke 1:28; Eph. 1:3-6, 11-12), but confirmed two standing shared-projection/corpus usability defects outside this leaf's repair ownership (tracking research-review escalation RES-005): (1) 'Entrance Antiphon: Is. 61:10' still prints the factually mismatched caption 'In the response the speaker rejoices in God.' inherited from Advent III Year B's responsorial refrain via canonical whole-verse matching in shared src/sources/chronology/orientation.yaml:75-79; and (2) 'First Reading: Gen. 3:9-15, 20' still displays only 'Textual attestation: Scripture text attested in the 1598 Clementine Vulgate | A.D. 1598' with no episode description, place, or composition/event orientation."
+required_result = "Maintainer resolution in shared src/sources/chronology/orientation.yaml and/or scripts/_proper_chronology.py (tracking RES-005) so Entrance Antiphon: Is. 61:10 does not inherit a responsorial-refrain caption from pc-s03 and so Gen. 3:9-15, 20 receives sourced orientation context when added to the shared chronology corpus, without modifying generated Page 2 inside this leaf."
+escalated_to = "maintainer"

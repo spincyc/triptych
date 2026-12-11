@@ -1,0 +1,426 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "accepted_because": "Both Fathers deny divine ignorance and measure Adam's reply against humble confession, and sections/60-lane-clothed-bride.tex:16 already sets out Augustine's severer rebuke-and-pride reading explicitly against Chrysostom and Ambrose; reopening settled prose in sections/30-detailed-commentary.tex:20 would gain the reader nothing because no reader of the study is misled.",
+      "id": "STU-013",
+      "location": "sections/30-detailed-commentary.tex:20",
+      "problem": "Citing St. Augustine's The Literal Meaning of Genesis (Book XI, chs. 34-35) alongside St. John Chrysostom's Homilies on Genesis (Homily 17, \u00a7\u00a73, 5) for the joint summary 'God does not ask out of ignorance; he calls a hiding sinner to confession' slightly smooths Augustine's sterner judicial accent in CSEL 28/1 XI.34-35. Both Fathers deny divine ignorance (Augustine XI.34: 'increpantis uox est, non ignorantis'; Chrysostom Hom. 17 \u00a75: 'not in ignorance, but knowing'), and Chrysostom explicitly writes that God 'calls them forth unto confession of their stumblings' (\u00a75); Augustine in XI.35, however, frames the interrogation as a voice of rebuke ('uolens iam peccatores more iustitiae interrogatos punire amplius') that exposes Adam's and Eve's proud refusal to confess ('non habet confessionis humilitatem ... quanto melius sic et isti!').",
+      "required_result": "If sections/30-detailed-commentary.tex:20 is ever revised in a future pass, note that Chrysostom hears a merciful call to confession while Augustine hears a voice of rebuke exposing proud refusal to confess.",
+      "severity": "accepted"
+    }
+  ],
+  "iteration": 2,
+  "observations": [
+    {
+      "location": "sections/30-detailed-commentary.tex:8, 20, 50, 64; sections/40-lane-recapitulation.tex:32, 46; sections/50-lane-preservative-redemption.tex:30; sections/60-lane-clothed-bride.tex:12, 14, 16, 41; sections/95-references.tex:16, 18, 34",
+      "note": "Direct verification against primary witness TOMLs in src/sources/ confirmed complete clearance of standing blocking finding STU-011 and advisory STU-012: Ambrose De paradiso \u00a7\u00a770-71 (Savage 1961) now accurately quotes 'not a question, but a reproof', 'not \"in what place,\" but \"in what condition\"', 'the healing power of salvation', 'a remedy' (\u00a770), and 'No one can be justified from sin unless he has first made confession of his sin' on Eve's Gen. 3:13 reply (\u00a771), while the physician-and-ulcer/wound imagery is transferred verbatim to Chrysostom Homilies on Genesis Homily 17 \u00a7\u00a71-3 (with \u00a75 verified for 'not in ignorance... calls them forth unto confession' at 30:20, and 95:34 updated to 'Homily 17, \u00a7\u00a71-3, 5 (on Gen. 3:8-13)'); Jerome In Isaiam XVII (isaiah-61-10-11.toml) accurately reports 'in quo introducitur Ecclesia, Christi respondere sermonibus', 'tunicam justitiae', the perfected/beginners distinction, and 'cunctis gentibus, quae in Ecclesia congregantur' without 'restored Jerusalem' or 'Christ her Bridegroom'; Augustine De Gen. ad litt. is narrowed to Book XI, chs. 34-35 everywhere; Ambrose In Lucam is narrowed to Book II, \u00a7\u00a714-15 (on Luke 1:27-29, 34); CCEL is expanded on first use at 95:18; 30:64 restores agency to the Church; 50:30 adds [Hebrew 29] to Jerome's verified 'vigesimo octavo psalmo' (In Eph. 1.1.6); 40:32 matches Bernard Missus est IV.8 (Luddy 1921) verbatim; and 40:46 matches Douay-Rheims Luke 1:33 verbatim."
+    },
+    {
+      "location": "sections/40-lane-recapitulation.tex:14-20; sections/50-lane-preservative-redemption.tex:24-30; sections/60-lane-clothed-bride.tex:10-24",
+      "note": "Independent consequential-difficulty verification across all three lanes: (1) Lane 1 (Gen. 3:15b masculine hu'/autos/Ipse vs. Vulgate ipsa and Gen. 3:16-19 omission before 3:20): verified verbatim against Irenaeus Adv. haer. V.21.1 and III.22.4 (ANF CCEL) and Jerome QHG 14 and 17 (PL 23) \u2014 PASS, prose teaches the textual crux and recapitulation inference clearly. (2) Lane 2 (omission of Eph. 1:7-10 alongside Bernard/Aquinas objections and Augustine/Chrysostom divergence on Eph. 1:4-5): verified verbatim against Chrysostom PG 62 and NPNF 1-13 Hom. 1 (including exact Greek-English pairings on Eph. 1:4-5 and echaritosen/kecharitomena at 1:6), Jerome In Eph. 1.1.6, and Ambrose In Lucam II.8-9 \u2014 PASS, prose preserves the Eastern synergy accent and candidly explains the medieval objection resolved by Collect ex morte praevisa and Ineffabilis Deus. (3) Lane 3 (bridal, corporate, and medicinal arc across Isa. 61:10, Gen. 3:8-13, Luke 1:27, and Postcommunion): verified verbatim against Gregory of Nyssa In diem luminum close, Jerome In Isaiam XVII, Augustine Enarr. in Ps. 74.4 and De Gen. ad litt. XI.34-35, Chrysostom Hom. in Gen. 17 \u00a7\u00a71-3, 5, Ambrose De paradiso \u00a7\u00a770-71 and In Lucam II.7, and Bede In principium Genesis I.74, I.78 \u2014 PASS, each Father is accurately credited for his own passage and genuine divergence between Ambrose (\u00a771) and Augustine (XI.35) on Eve's reply is preserved."
+    },
+    {
+      "location": "proper-components.toml; publication.toml; research/production-review.md; sections/10-opening.tex through sections/95-references.tex",
+      "note": "Independent execution of mechanical and audit checks confirmed exit 0 for tools/tpt document-types refresh --check (current), tools/tpt check-content-preflight (all checks PASS: 182 bindings, 63 restricted none reproduced, 19/19 references used, 84 headings, 14 reader-facing files clean on house-voice and section-references, chronology current), scripts/_proper_study.py check --phase content --edition research --mode source, tools/tpt check-web-edition, and tools/check-generation-metadata. Appointed-text completeness 'rights-limited' matches guidance/liturgy/propers-production-plan.md:445 and instance/manifest.md; all wc -w figures in research/production-review.md (12,081 substantive; 19,154 total) match the files byte-for-byte; every uppercase abbreviation across sections/10-95 is expanded on first use; and no authored sentence restates or contradicts the generated dates in generated/scriptural-date-location.tex."
+    }
+  ],
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "proper-preface-immaculate-conception",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-blessed-virgin-mary"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/10-opening.tex"
+        },
+        {
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "proper-preface-immaculate-conception",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-blessed-virgin-mary"
+          ],
+          "key": "appointed-text",
+          "kind": "appointed-text",
+          "path": "sections/20-appointed-texts.tex"
+        },
+        {
+          "depends_on": [
+            "appointed-text"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "proper-preface-immaculate-conception",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-blessed-virgin-mary"
+          ],
+          "key": "proper-treatment",
+          "kind": "proper-treatment",
+          "path": "sections/30-detailed-commentary.tex"
+        },
+        {
+          "depends_on": [
+            "proper-treatment"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "proper-preface-immaculate-conception",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-blessed-virgin-mary"
+          ],
+          "key": "lane-recapitulation",
+          "kind": "interpretive-lane",
+          "path": "sections/40-lane-recapitulation.tex"
+        },
+        {
+          "depends_on": [
+            "proper-treatment"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "proper-preface-immaculate-conception",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-blessed-virgin-mary"
+          ],
+          "key": "lane-preservative-redemption",
+          "kind": "interpretive-lane",
+          "path": "sections/50-lane-preservative-redemption.tex"
+        },
+        {
+          "depends_on": [
+            "proper-treatment"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "proper-preface-immaculate-conception",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-blessed-virgin-mary"
+          ],
+          "key": "lane-clothed-bride",
+          "kind": "interpretive-lane",
+          "path": "sections/60-lane-clothed-bride.tex"
+        },
+        {
+          "depends_on": [
+            "lane-recapitulation",
+            "lane-preservative-redemption",
+            "lane-clothed-bride"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "proper-preface-immaculate-conception",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-blessed-virgin-mary"
+          ],
+          "key": "comparison",
+          "kind": "front-matter",
+          "path": "sections/70-comparison.tex"
+        },
+        {
+          "key": "chronology-appendix",
+          "kind": "terminal-apparatus",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "key": "liturgical-resolution",
+          "kind": "terminal-apparatus",
+          "path": "sections/80-liturgical-resolution.tex"
+        },
+        {
+          "key": "scope-qualifications",
+          "kind": "terminal-apparatus",
+          "path": "sections/90-scope.tex"
+        },
+        {
+          "key": "references",
+          "kind": "terminal-apparatus",
+          "path": "sections/95-references.tex"
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g01-immaculate-conception-of-the-blessed-virgin-mary-abc",
+      "element_keys": [
+        "entrance-antiphon",
+        "collect",
+        "first-reading",
+        "responsorial-psalm",
+        "second-reading",
+        "gospel-acclamation",
+        "gospel",
+        "prayer-over-the-offerings",
+        "proper-preface-immaculate-conception",
+        "communion-antiphon",
+        "prayer-after-communion",
+        "solemn-blessing-blessed-virgin-mary"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Justin Martyr",
+            "Irenaeus of Lyons",
+            "Jerome",
+            "Ephrem the Syrian",
+            "Gregory the Great",
+            "Bernard of Clairvaux",
+            "Ambrose of Milan",
+            "Bede",
+            "Pius IX",
+            "Richard Challoner"
+          ],
+          "carrying_authors": [
+            "Justin Martyr",
+            "Irenaeus of Lyons",
+            "Jerome",
+            "Ephrem the Syrian",
+            "Gregory the Great",
+            "Bernard of Clairvaux"
+          ],
+          "component_keys": [
+            "lane-recapitulation"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "proper-preface-immaculate-conception",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-blessed-virgin-mary"
+          ],
+          "key": "recapitulation-new-eve-fiat",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Jerome",
+            "Ambrose of Milan",
+            "Bernard of Clairvaux",
+            "Thomas Aquinas",
+            "Pius IX"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Jerome",
+            "Ambrose of Milan"
+          ],
+          "component_keys": [
+            "lane-preservative-redemption"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "proper-preface-immaculate-conception",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-blessed-virgin-mary"
+          ],
+          "key": "prevenient-election-preservative-redemption",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Gregory of Nyssa",
+            "Ambrose of Milan",
+            "Augustine of Hippo",
+            "Jerome",
+            "John Chrysostom",
+            "Bede",
+            "Robert Bellarmine",
+            "Cassiodorus",
+            "Bernard of Clairvaux"
+          ],
+          "carrying_authors": [
+            "Gregory of Nyssa",
+            "Ambrose of Milan",
+            "Augustine of Hippo",
+            "Jerome",
+            "John Chrysostom",
+            "Bede",
+            "Robert Bellarmine"
+          ],
+          "component_keys": [
+            "lane-clothed-bride"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "proper-preface-immaculate-conception",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-blessed-virgin-mary"
+          ],
+          "key": "clothed-bride-healing-adams-wound",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g01-immaculate-conception-of-the-blessed-virgin-mary-abc",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g01-immaculate-conception-of-the-blessed-virgin-mary-abc/generated/scriptural-date-location.tex": "34d11b1e81a2f290fbbbaabadaa969d0c747520e9287cba9569623ecec905455",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g01-immaculate-conception-of-the-blessed-virgin-mary-abc/main.tex": "4b2d225457ad6cf85acf7b68d10a2a9f6dd485dd27064d381167a61a4631b36a",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g01-immaculate-conception-of-the-blessed-virgin-mary-abc/research/chronology-annotations.tex": "be79527a18e4fa93ac92dabc23419424efd276a65e24eddc86325316945612c1",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g01-immaculate-conception-of-the-blessed-virgin-mary-abc/research/chronology-table.tex": "2d496c7df7849ffaa03dc12dda30620df19f4b35204a11b4f373b67bf3c79b27",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g01-immaculate-conception-of-the-blessed-virgin-mary-abc/research/interpretations.md": "b486598e9e566daa95cf768269e4680a4e05f75453982773d426855593db0430",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g01-immaculate-conception-of-the-blessed-virgin-mary-abc/research/scope.md": "12b689aeefaac71f70cff5230aa149ca90b014c745073a077385e73d74de9fe1",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g01-immaculate-conception-of-the-blessed-virgin-mary-abc/research/source-bindings.toml": "06087a9a424daa1f8329fba063b122859da813500869183dec733ec708c141c5",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g01-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/10-opening.tex": "1acb1c25baa481b3afaae71a7772665b98a4945be14d941c24a6de57ea19f2b8",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g01-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/20-appointed-texts.tex": "0e8ff0acdd0bc87827568bb0c564d69f01854cbdd01bf551ab22d084d9d882cb",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g01-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/30-detailed-commentary.tex": "773dfcbe96274a289154bc5ebe950852b0198c75936f642205b9d29674266e6f",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g01-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/40-lane-recapitulation.tex": "0a060f8fd05f98616a6a9ecab7bd0dde9a26894654b0aeea021cfa095579e8a4",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g01-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/50-lane-preservative-redemption.tex": "b31db45d2e5da36e101f290d6c455f503f510295cac17bed0467d904a3b05e24",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g01-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/60-lane-clothed-bride.tex": "9eb3d34875350066aac753855eaaa68ba5b6171f6c79f075f89c858d4daf543e",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g01-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/70-comparison.tex": "9841fd0d3db2974e323fad17730ffaf6719a31f1ce236a79c6d5b90d735f4420",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g01-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/80-liturgical-resolution.tex": "b80d04a49ccefb5a4cf7b63bd569ce5c7de90b5ae49c9d9f1dcd757599407759",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g01-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/90-scope.tex": "0e95394c530482015a2b091c1a9ae8433710201248e968a57cbabdcfdc7087a6",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g01-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/95-references.tex": "6edbf2d70d39f354d8809e068fbcf99b6634fbdab1de0d780f49991ea147e9d0"
+    },
+    "generation_provenance": {
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g01-immaculate-conception-of-the-blessed-virgin-mary-abc/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "21",
+            "e49c29fd1786b5d6288c0497d85ac0abe0afb96d9508dca1824c68def1bd8eef",
+            "01a31f64115ba423",
+            "856b79242ff24b2249c6ef6f7f2aae22632741ec",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gemini",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "Independent cold review (iteration 2) of the Gemini postconciliar expansive study for the Solemnity of the Immaculate Conception of the Blessed Virgin Mary (PC-G01-ABC, Tuesday 2026-12-08) across all files in REVIEW_SCOPE (sections/30-detailed-commentary.tex, sections/40-lane-recapitulation.tex, sections/50-lane-preservative-redemption.tex, sections/60-lane-clothed-bride.tex, sections/95-references.tex, and research/production-review.md) plus cross-file consistency and primary-witness checks in src/sources/. All four sub-items of standing blocking finding STU-011 and all five items of prior advisory STU-012 are cleanly resolved against the bound primary passages without introducing new source, locus, rights, or register defects. Independent consequential-difficulty checks passed across all three interpretive lanes (Gen. 3:15b/20 via Irenaeus Adv. haer. V.21.1, III.22.4 and Jerome QHG 14, 17; Eph. 1:4-7/11 and Lk. 1:28 via Chrysostom PG 62 & NPNF 1-13 Hom. 1, Jerome In Eph. I.1.6, and Ambrose In Lucam II.8-9; Isa. 61:10, Gen. 3:8-13, and Lk. 1:27 via Gregory of Nyssa In diem luminum, Jerome In Isaiam XVII, Augustine Enarr. in Ps. 74.4 and De Gen. ad litt. XI.34-35, Chrysostom Hom. in Gen. 17 \u00a7\u00a71-3, 5, Ambrose De paradiso \u00a7\u00a770-71 and In Lucam II.7, II.14-15, and Bede In principium Genesis I.74, I.78), and all mechanical preflight, content, web-edition, generation-metadata, and exact word-count checks pass. One minor nuance in sections/30-detailed-commentary.tex:20 (grouping Augustine De Gen. ad litt. XI.34-35 with Chrysostom Hom. 17 \u00a7\u00a73, 5 under 'calls a hiding sinner to confession') is recorded as accepted (STU-013) because sections/60-lane-clothed-bride.tex:16 states Augustine's severer rebuke accent explicitly. Standing research-stage escalation RES-005 (shared orientation.yaml caption for Is. 61:10) and open printed-book collation boundaries remain honestly disclosed in sections/80-liturgical-resolution.tex and sections/90-scope.tex. Verdict: PASS."
+}

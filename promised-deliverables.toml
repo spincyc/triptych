@@ -8098,3 +8098,61 @@ state = "complete"
     "src/sources/works/metropolitan-museum-of-art/icon-with-christ-pantepotes-468607/editions/2026-11-24-collection-record/passages/central-plaque.toml",
     "src/sources/works/george-bartlett/christ-pantepoptes-inscriptions/editions/2026-04-22-courtauld-abstract/passages/naming-inscriptions.toml",
   ]
+
+[[deliverables]]
+id = "gemini-postconciliar-pc-g03-immaculate-conception-2026-12-09"
+owner = "PROJECT-WORK.md"
+promise = "Keep the existing published Gemini 1962 F03 proper study and Gemini Immaculate Conception Mariology monograph unchanged, authorize Gemini for canonical postconciliar General Calendar Solemnity identity PC-G03 (8 December), and independently author, blind cold-review, remediate, integrate, archive, and native-print-verify the Gemini postconciliar (2008 Latin / 2011 U.S. English) three-document proper study for the Solemnity of the Immaculate Conception of the Blessed Virgin Mary (Tuesday, 8 December 2026)."
+state = "complete"
+
+  [[deliverables.requirements]]
+  id = "pc-g03-gemini-authorization"
+  criterion = "Gemini authorization for canonical postconciliar General Calendar solemnity identity PC-G03 (PC-G03-ABC) is recorded in guidance/liturgy/propers-production-plan.md."
+  status = "pass"
+  check = "contains"
+  path = "guidance/liturgy/propers-production-plan.md"
+  needle = "- Authorized 2026-12-09: provider `gemini`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc`."
+  evidence = [
+    "guidance/liturgy/postconciliar-propers-registry.md",
+    "guidance/liturgy/postconciliar-propers.md",
+    "guidance/liturgy/propers-production-plan.md",
+    "PROJECT-WORK.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "pc-g03-proper-study-v21-acceptance"
+  criterion = "A real proper-study version-21 run for provider gemini (01a31f64115ba423, date 2026-12-08, adult parish assembly) reaches ACCEPTED with every required fresh blind cold review, is archived byte-exact in the PC-G03 leaf with a cycles record, and passes post-acceptance blind cold remediation review."
+  status = "pass"
+  evidence = [
+    "PROJECT-WORK.md",
+    "workflows/reviews/gemini-postconciliar-pc-g03-immaculate-conception-2026-12-08/CYCLES.md",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/01a31f64115ba423/record.md",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/01a31f64115ba423/redaction-receipt.json",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/blocking-findings-v1.toml",
+  ]
+
+  [[deliverables.requirements]]
+  id = "pc-g03-reviewed-publication-and-gates"
+  criterion = "The expansive study, concise study, and homily sources pass schema, preflight, web-edition, and publication gates under canonical PC-G03; library/novus-ordo-liturgy.md, release records, Gemini source inventories, browser products, release bindings, and corpus index are current."
+  status = "pass"
+  evidence = [
+    "PROJECT-WORK.md",
+    "library/novus-ordo-liturgy.md",
+    "release/publications/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc.json",
+    "release/publications/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc-synthesis.json",
+    "release/publications/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc-homily.json",
+    "src/sources/inventories/gemini-publications-v1.toml",
+    "src/sources/inventories/gemini-classification-review-v1.toml",
+    "release/browser-products.json",
+    "release/public-alpha.json",
+    "src/index/corpus/index.json",
+  ]
+
+  [[deliverables.requirements]]
+  id = "pc-g03-native-print-verification"
+  criterion = "All three admitted Gemini PC-G03 outputs compile cleanly under tools/native-print-compile against the pinned wasmtex runtime."
+  status = "pass"
+  evidence = [
+    "PROJECT-WORK.md",
+    "workflows/reviews/gemini-postconciliar-pc-g03-immaculate-conception-2026-12-08/CYCLES.md",
+  ]

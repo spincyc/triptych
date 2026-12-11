@@ -1,0 +1,26 @@
+{
+  "artifact_path": "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g01-immaculate-conception-of-the-blessed-virgin-mary-abc/research/interpretations.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-001",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-002",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-003",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-004",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": "Offline repair iteration; no external network downloads were performed and no scratch retrieval receipts require ingestion by source-registration. All 182 bindings in research/source-bindings.toml and 185 rows in research/source-dispositions.toml have verified matching binding_sha256 digests and pass tools/source-library validate (source-library valid: artifact=13809 ... bindings=10913). Both tools/tpt proper-chronology record --check and annotations --presentation orientation-v4 --check pass after refreshing appointment dependencies; shared src/sources/chronology/orientation.yaml was left untouched (Gen 3 attestation-only and Is 61:10 shared wording remain documented in research/scope.md \u00a77). Note on RES-006 SBLGNT Ephesians: artifact.society-of-biblical-literature.sbl-greek-new-testament.holmes-v1.2-2023.eph-main-c15837d2 is storage = \"remote\" without local bytes in src/sources/, so it remains unbound while all cited Ephesians Greek terms are directly verified in Chrysostom PG 62 Homilies 1-2 (Eph 1:1-14).",
+  "stage": "research",
+  "summary": "Repaired all four blocking research findings (RES-001..RES-004) with direct byte verification in src/sources/ and cleared all four advisory tightenings (RES-006): corrected Irenaeus III.22.4/V.21.1, Jerome QHG 13/14/17, Gregory of Nyssa In diem luminum close, Ephrem Homily on Our Lord \u00a7\u00a71-3, Ambrose De institutione virginis XIII.83-84, Chrysostom Hom. in Eph. 1, Augustine Enarr. in Ps. 97 \u00a71, and Duns Scotus catalog lead; restructured Interpretation 2 separating Bernard Letter 174 and Aquinas ST III q. 27 a. 2 into a dedicated Historical Objection subsection while preserving Chrysostom's narrower Eph 1:4-5 qualification beside Augustine; bound and reconciled currentness leads official-html-9939c12b and official-html-4531f6b6 (182 bindings, 185 disposition rows); cleared stale pre-research wording across manifest, leaf/shared verified.md, context.md, and occurrences-2026.md; cleared all four RES-006 items (PG 62 Eph 1:1-14 scope noting SBLGNT Ephesians eph-main-c15837d2 is remote-only, Cyril Luke 1 fragments on 1:2/1:51-54/1:69/1:72-73/1:76/1:79, Augustine 1.41 contextual continuation, and neutral withheld-slot wording on Preface C-1-III and Solemn Blessing n. 15); and regenerated and verified proper-chronology record/annotations (--presentation orientation-v4) and source-library validation."
+}

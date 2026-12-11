@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v21
+WORKFLOW_DIGEST: e49c29fd1786b5d6288c0497d85ac0abe0afb96d9508dca1824c68def1bd8eef
+RUN_ID: 01a31f64115ba423
+COMMIT: 856b79242ff24b2249c6ef6f7f2aae22632741ec
+STAGE: study-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-08","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g01-immaculate-conception-of-the-blessed-virgin-mary-abc","provider":"gemini","research_handoff":"none"}
+DOCUMENT_ROOT: src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g01-immaculate-conception-of-the-blessed-virgin-mary-abc
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-010","location":"sections/20-appointed-texts.tex:106, 118; sections/40-lane-recapitulation.tex:32; sections/60-lane-clothed-bride.tex:14, 18; sections/70-comparison.tex:9, 11; sections/80-liturgical-resolution.tex:16, 18, 27; sections/90-scope.tex:10","problem":"A few Latin phrases appear without an immediate English gloss on first occurrence in their context (e.g., Post communionem at 20:106, Variationes et additiones at 20:118 and Variationes at 80:27, Super Missus est at 40:32, Ecclesiae Typus in the subsection title at 60:18 before its gloss at 60:20-22, Feriae Adventus and Ordo Missae at 80:16, 18, and Salutarem hostiam / Gloriosa dicta sunt at 90:10), and sections/60-lane-clothed-bride.tex:14 wraps the work title Homilies on Genesis in \\mbox{...} rather than \\work{...}.","required_result":"Add brief English glosses where non-English liturgical or bibliographic terms first appear (or render subsection heading 60:18 in English, e.g., \"Mary as Type of the Church: Immaculate, Yet Wedded\") and change \\mbox{Homilies on Genesis} at 60-lane:14 to \\work{Homilies on Genesis}.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

@@ -1,0 +1,334 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "escalated_to": "maintainer",
+      "id": "SYN-007",
+      "location": "generated/scriptural-date-location-page.tex; research/chronology-table.tex; research/chronology-annotations.tex:72, 87 (from shared src/sources/chronology/orientation.yaml:75-79 and scripts/_proper_chronology.py)",
+      "problem": "Concrete passage-to-occurrence/place/date lookup on the generated Page 2 orientation-v4 table confirmed clean, legible pairing on four of six passage groups (Ps. 98:1, 2-3ab, 3bc-4 [Heb.; Vg. 97]; Luke 1:26-38; Cf. Luke 1:28; Eph. 1:3-6, 11-12), but confirmed two standing shared-projection/corpus usability defects outside this leaf's repair ownership (tracking research-review escalation RES-005): (1) 'Entrance Antiphon: Is. 61:10' still prints the factually mismatched caption 'In the response the speaker rejoices in God.' inherited from Advent III Year B's responsorial refrain via canonical whole-verse matching in shared src/sources/chronology/orientation.yaml:75-79; and (2) 'First Reading: Gen. 3:9-15, 20' still displays only 'Textual attestation: Scripture text attested in the 1598 Clementine Vulgate | A.D. 1598' with no episode description, place, or composition/event orientation.",
+      "required_result": "Maintainer resolution in shared src/sources/chronology/orientation.yaml and/or scripts/_proper_chronology.py (tracking RES-005) so Entrance Antiphon: Is. 61:10 does not inherit a responsorial-refrain caption from pc-s03 and so Gen. 3:9-15, 20 receives sourced orientation context when added to the shared chronology corpus, without modifying generated Page 2 inside this leaf.",
+      "severity": "escalation"
+    }
+  ],
+  "iteration": 1,
+  "observations": [
+    {
+      "location": "sections/synthesis/10-inventory.tex through sections/synthesis/40-commentary.tex",
+      "note": "Independent blind recovery performed strictly before consulting the expansive study or research prose recovered all three interpretations' distinct questions, arguments, authors, four senses, and preserved disagreements (Augustine vs. Chrysostom on Eph. 1:4-5; Chrysostom/Ambrose vs. Augustine on Gen. 3:9-13; Jerome vs. Augustine on Isa. 61:10; Vulgate vs. Old Latin vs. Cassiodorus on Vg. Ps. 97:1b; Bernard Letter 174 and Aquinas ST III q. 27 a. 2 objections; Bede's ecclesial reading of Gen. 3:15, 20 beside Marian recapitulation)."
+    },
+    {
+      "location": "sections/synthesis/10-inventory.tex; sections/synthesis/20-overview.tex; sections/synthesis/30-themes.tex; sections/synthesis/40-commentary.tex; sections/synthesis/90-apparatus.tex",
+      "note": "Direct verification against the accepted expansive study and primary witnesses in src/sources/ confirmed complete clearance of SYN-001 through SYN-005 and advisory SYN-006: genuine four-question cross-proper interleaving without boilerplate footers; accurate Gen. 3:15 literal sense and strict clause-level patristic attribution across 20-overview.tex and 40-commentary.tex; exact Augustine Enarr. in Ps. 97 \u00a71 NPNF 1-8 and PL 37 wording, Augustine De natura et gratia 36.42 NPNF 1-5 wording, Gregory Hom. 34 \u00a79 Dei fortitudo, Irenaeus III.22.4 grammar, Jerome In Eph. 1.1.6 citations, and Pius IX Ineffabilis Deus quotes; removal of all ten body-prose audit/rubric/unit/guardrail leaks and 50-94-word periodic chains; accurate Page-1 ICEL vs. CCD markers and standing Douay-Rheims notice; and full expansion/translation of every uppercase acronym and foreign term."
+    },
+    {
+      "location": "synthesis.tex; research/production-review.md; generated/scriptural-date-location-page.tex",
+      "note": "Independent execution of mechanical checks passed with exit 0: tools/tpt document-types refresh --check (current), scripts/_proper_study.py check --phase content --edition synthesis --mode source, tools/tpt check-content-preflight --edition synthesis (182 bindings, 63 restricted none reproduced, 17/17 references used, 16/16 held loci cited, 38 headings clean, 9 reader-facing files clean on house-voice and section-references, chronology current), tools/check-generation-metadata, tools/tpt check-web-edition, exact wc -w verification (6,809 total words matching production-review.md), and disposable scratch pdflatex verification (12 physical pages, 0 errors/warnings/overfull hboxes, 100% embedded Latin Modern fonts, tools/check-proper-components --aux PASS on pages 1, 1, 2, 3-4, 5)."
+    }
+  ],
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "proper-preface-immaculate-conception",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-blessed-virgin-mary"
+          ],
+          "key": "concise-inventory",
+          "kind": "front-matter",
+          "path": "sections/synthesis/10-inventory.tex"
+        },
+        {
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "proper-preface-immaculate-conception",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-blessed-virgin-mary"
+          ],
+          "key": "concise-overview",
+          "kind": "front-matter",
+          "path": "sections/synthesis/20-overview.tex"
+        },
+        {
+          "key": "concise-chronology",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "proper-preface-immaculate-conception",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-blessed-virgin-mary"
+          ],
+          "key": "concise-themes",
+          "kind": "front-matter",
+          "path": "sections/synthesis/30-themes.tex"
+        },
+        {
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "proper-preface-immaculate-conception",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-blessed-virgin-mary"
+          ],
+          "key": "concise-commentary",
+          "kind": "integrated-commentary",
+          "path": "sections/synthesis/40-commentary.tex"
+        },
+        {
+          "key": "concise-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/synthesis/90-apparatus.tex"
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g01-immaculate-conception-of-the-blessed-virgin-mary-abc",
+      "element_keys": [
+        "entrance-antiphon",
+        "collect",
+        "first-reading",
+        "responsorial-psalm",
+        "second-reading",
+        "gospel-acclamation",
+        "gospel",
+        "prayer-over-the-offerings",
+        "proper-preface-immaculate-conception",
+        "communion-antiphon",
+        "prayer-after-communion",
+        "solemn-blessing-blessed-virgin-mary"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Justin Martyr",
+            "Irenaeus of Lyons",
+            "Jerome",
+            "Ephrem the Syrian",
+            "Gregory the Great",
+            "Bernard of Clairvaux",
+            "Ambrose of Milan",
+            "Bede",
+            "Pius IX",
+            "Richard Challoner"
+          ],
+          "carrying_authors": [
+            "Justin Martyr",
+            "Irenaeus of Lyons",
+            "Jerome",
+            "Ephrem the Syrian",
+            "Gregory the Great",
+            "Bernard of Clairvaux"
+          ],
+          "component_keys": [
+            "lane-recapitulation"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "proper-preface-immaculate-conception",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-blessed-virgin-mary"
+          ],
+          "key": "recapitulation-new-eve-fiat",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Jerome",
+            "Ambrose of Milan",
+            "Bernard of Clairvaux",
+            "Thomas Aquinas",
+            "Pius IX"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Jerome",
+            "Ambrose of Milan"
+          ],
+          "component_keys": [
+            "lane-preservative-redemption"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "proper-preface-immaculate-conception",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-blessed-virgin-mary"
+          ],
+          "key": "prevenient-election-preservative-redemption",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Gregory of Nyssa",
+            "Ambrose of Milan",
+            "Augustine of Hippo",
+            "Jerome",
+            "John Chrysostom",
+            "Bede",
+            "Robert Bellarmine",
+            "Cassiodorus",
+            "Bernard of Clairvaux"
+          ],
+          "carrying_authors": [
+            "Gregory of Nyssa",
+            "Ambrose of Milan",
+            "Augustine of Hippo",
+            "Jerome",
+            "John Chrysostom",
+            "Bede",
+            "Robert Bellarmine"
+          ],
+          "component_keys": [
+            "lane-clothed-bride"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "proper-preface-immaculate-conception",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-blessed-virgin-mary"
+          ],
+          "key": "clothed-bride-healing-adams-wound",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g01-immaculate-conception-of-the-blessed-virgin-mary-abc",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g01-immaculate-conception-of-the-blessed-virgin-mary-abc/generated/scriptural-date-location-page.tex": "fdfcbc8d4d98941d2b39e5291417deba9d37a9b40ae646a29f62c790e1b341bc",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g01-immaculate-conception-of-the-blessed-virgin-mary-abc/research/chronology-annotations.tex": "be79527a18e4fa93ac92dabc23419424efd276a65e24eddc86325316945612c1",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g01-immaculate-conception-of-the-blessed-virgin-mary-abc/research/chronology-table.tex": "2d496c7df7849ffaa03dc12dda30620df19f4b35204a11b4f373b67bf3c79b27",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g01-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/synthesis/10-inventory.tex": "32d2d35efd75a63fc043efefa910c113d52256bd292f5f52542cd78ff4ec87fd",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g01-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/synthesis/20-overview.tex": "05b5f3b9b8fa0e153a259d6ef2ec874ee4cc2e361d5c56f6fa3c1cd569284ec9",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g01-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/synthesis/30-themes.tex": "dc527e113979c7cacd372edd1b792da63fe20f7d462329c56f4cd9fdb593a7b0",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g01-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/synthesis/40-commentary.tex": "70221ca9ea3da6e3ec3bdeff6e23436e44f6c1f284fcd202f760e8fa6c6caf36",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g01-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/synthesis/90-apparatus.tex": "88c6c3fa4c2e2b64613c8d17032a53006882fcd8b099ec160c586d2faf534494",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g01-immaculate-conception-of-the-blessed-virgin-mary-abc/synthesis.tex": "78b1c50cf276a5b5d77384f4abd3b646740509710e6acd2690279b44aae5cc92"
+    },
+    "generation_provenance": {
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g01-immaculate-conception-of-the-blessed-virgin-mary-abc/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "21",
+            "e49c29fd1786b5d6288c0497d85ac0abe0afb96d9508dca1824c68def1bd8eef",
+            "01a31f64115ba423",
+            "856b79242ff24b2249c6ef6f7f2aae22632741ec",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gemini",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "Independent cold review of the concise study for the Solemnity of the Immaculate Conception of the Blessed Virgin Mary (PC-G01-ABC, 2026-12-08, synthesis.tex and sections/synthesis/10-inventory.tex through 90-apparatus.tex, plus research/production-review.md): PASS with 0 blocking findings and 1 retained maintainer escalation (SYN-007). Blind recovery from the concise prose alone before reading the expansive study recovered all three interpretations (Recapitulation and the New Eve; Prevenient Election and Preservative Redemption; The Clothed Bride and Adam's Wound) with distinct exegetical questions, chains of patristic/doctoral reasoning, four-sense answers, and preserved disagreements. Direct comparison against the accepted expansive study and primary witnesses in src/sources/ confirmed complete repair of all five iteration-0 blocking findings (SYN-001 through SYN-005) and advisory SYN-006, clean plain Catholic register and read-aloud cadence under guidance/editorial.md, and exit-0 mechanical/preflight checks (including independent scratch pagination verification: 12 physical pages, 0 errors/warnings/overfull hboxes, exact interpretive-pagination-v1 markers on pages 1, 2, 3-4, and 5). Concrete Page 2 passage-to-occurrence/place/date lookups confirmed clean pairing on four of six groups (Ps. 98[97]:1-4; Luke 1:26-38; Cf. Luke 1:28; Eph. 1:3-6, 11-12) while confirming the two shared-projection usability limits outside this leaf's ownership retained as SYN-007 (Is. 61:10 inheriting Advent III Year B's 'In the response' caption; Gen. 3:9-15, 20 showing only 1598 Clementine Vulgate textual attestation). Meaningful limits remain the disclosed offline printed-book collation boundaries and rights-limited text withholding."
+}

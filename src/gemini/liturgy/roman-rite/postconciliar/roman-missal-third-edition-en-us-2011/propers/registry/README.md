@@ -8,7 +8,7 @@
 - **Territory:** Dioceses of the United States of America (`en-US`).
 - **Stable registry:** [`guidance/liturgy/postconciliar-propers-registry.md`](../../../../../../../guidance/liturgy/postconciliar-propers-registry.md).
 - **Governing profile:** [`guidance/liturgy/postconciliar-propers.md`](../../../../../../../guidance/liturgy/postconciliar-propers.md).
-- **Currentness:** Initialized 2026-11-25 for `PC-S01-B`; updated 2026-11-30 for `PC-S02-B`; updated 2026-12-02 for the authorized Gemini Third Sunday of Advent, Year B (`PC-S03-B`) target.
+- **Currentness:** Initialized 2026-11-25 for `PC-S01-B`; updated 2026-11-30 for `PC-S02-B`; updated 2026-12-02 for the authorized Gemini Third Sunday of Advent, Year B (`PC-S03-B`) target; updated 2026-12-09 for the authorized Gemini Solemnity of the Immaculate Conception of the Blessed Virgin Mary (`PC-G03-ABC`) target.
 
 ## Records in this directory
 
