@@ -49,13 +49,13 @@ provider = "claude"
 run_id = "440bb05ac989b61b"
 workflow = "proper-study"
 workflow_version = 21
-stage = "homily-review"
+stage = "web-review"
 iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
 advisory_count = 5
-observation_count = 5
+observation_count = 6
 
 [[stages]]
 stage = "homily-review"
@@ -107,15 +107,15 @@ observation_count = 0
 
 [[stages]]
 stage = "web-review"
-iteration = 1
+iteration = 0
 disposition = "PASS"
-run_id = "307e03ee211a6724"
+run_id = "440bb05ac989b61b"
 workflow = "proper-study"
 workflow_version = 21
 standing = 0
 accepted_count = 0
 advisory_count = 1
-observation_count = 0
+observation_count = 1
 
 [[advisories]]
 stage = "homily-review"
@@ -151,11 +151,11 @@ required_result = "Cite the verse Anthony quotes, 'Exod 8:27' (Vulgate and Douay
 
 [[advisories]]
 stage = "web-review"
-id = "WEB-006"
+id = "WEB-007"
 severity = "advisory"
-location = "build/web/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent.md line 478 (twice); src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/generated/scriptural-date-location.tex line 21; src/sources/works/catholic-encyclopedia/volume-4/editions/new-york-1908/passages/corbett-david-usual-chronology.toml line 7 (locus); scripts/_proper_chronology_page.py source_label"
-problem = "Unchanged since iteration 0. In the generated evidence notes the Catholic Encyclopedia article is printed with two closing quotation marks, ’David, King,’, in web and print alike. The shared passage record gives the locus with straight apostrophes, \"article 'David, King,' printed p. 642\"; source_label passes it into TeX unchanged, and TeX sets a straight apostrophe as a closing quote. It is an isolated notation slip in generated text, and the leaf's authors cannot repair it: the generator is in scripts/ and the record is a shared source record whose edit moves other providers' pins."
-required_result = "The article title prints with an opening and a closing mark, ‘David, King,’ or “David, King,”, in both editions. Either the generator converts quotation marks in a locus to TeX quotes, or the shared record's locus is rewritten. The driver decides which, with the authority each needs."
+location = "build/web/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent.md line 353 (second interpretation, subsection 'What the prayers ask', Secret paragraph); source src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/30-way-into-the-heart.tex line 151; also research/scope.md line 214"
+problem = "The canonical reader says that Anthony takes his three days 'from the words Moses spoke to Pharaoh, Viam trium dierum pergemus in solitudinem et sacrificabimus Domino Deo nostro ... (Exod 3:18)'. Those Latin words are Exod 8:27 word for word in the tracked Clementine Vulgate ('Viam trium dierum pergemus in solitudinem: et sacrificabimus Domino Deo nostro, sicut præcepit nobis'), and there Moses is speaking to Pharaoh. At Exod 3:18 the Lord tells Moses what to say, in other words ('ibimus viam trium dierum in solitudinem, ut immolemus Domino Deo nostro'). So the citation does not point to the verse quoted, though a reader who looks it up finds the same journey. The conversion reproduces the source faithfully; the slip is in the study's prose. This is the expansive-study instance of standing advisory SYN-008, recorded by this run's synthesis review against the concise study, whose required result already asks for the same change here. It is isolated, so it is advisory."
+required_result = "Cite the verse the Latin quotes, for example '(Exod 8:27; cf. 3:18)' or '(Exod 8:27)', in sections/30-way-into-the-heart.tex, and make the same change in the concise study and research/scope.md so that the three agree (one repair clears this and SYN-008). Alternatively keep 3:18 and say these are the words the Lord gave Moses to say to Pharaoh. Nothing in the converter needs to change."
 
 [[observations]]
 stage = "homily-review"
@@ -181,3 +181,8 @@ note = "In the sermon research and registration bound (binding 114; read again i
 stage = "study-review"
 location = "src/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/generated/scriptural-date-location.tex line 21 (Catholic Encyclopedia locus in the generated evidence notes)"
 note = "As the run's handoff asked the reviewers to confirm, the generated appendix now prints the article title as ‘David, King,’ with an opening and a closing mark (the WEB-006 notation slip); whether the web reader shows the same is for web review."
+
+[[observations]]
+stage = "web-review"
+location = "src/web/browser/shared/publication-reader.css lines 303-304 and 330-337 (reader sidebar contents); seen on this reader at 1280 px"
+note = "In the sidebar contents, the chapter toggle ▸ sits over the end of the first line of the long entry 'The Heavens Rain the Just One, and the Earth Brings Forth the Saviour' ('and the'). '.publication-reader__toc-chapter > a { padding-inline-end: 2.4rem }' is overridden by the later '.publication-reader__toc a { padding: .6rem .65rem }', which has equal specificity, so a wrapped entry gets no room for the toggle. The defect is in the shared reader shell, not in this leaf or its conversion, and no repair owner of this run can change it."
