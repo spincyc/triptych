@@ -22,6 +22,15 @@ identifies the ten units on printed Missal pages 14–15. Two dated Ordos
 corroborate the calendar appointment. Run `d5906c99bd9b2f93` passed the
 scope and context stages and entered research.
 
+The [collation](src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/propers/verified.md)
+covers the ten propers and the Preface of the Holy Trinity. The dossier
+compares Cyril of Alexandria and Gregory the Great on who sees salvation
+in Luke 3:6. Registration checked 70 source bindings and the 19 distinct
+admitted passages. The strict source-reader projection regenerated and
+verified 86,525 files. Refreshing the GPT inventories also brought the
+four previously stale binding hashes recorded below up to date. Independent
+research review and the three authored editions are still due.
+
 ## Pages deploy: retry a timed-out deployment, 2026-12-10
 
 <!-- promised-deliverable: pages-deploy-retry-2026-12-10 -->
