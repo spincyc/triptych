@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.bernard-of-clairvaux.sermons-of-st-bernard-on-advent-and-christmas.1909-london-washbourne.christmas-handbooks-bernard-holy-name-food-checked-text-5d15ae14"
+edition_id = "edition.bernard-of-clairvaux.sermons-of-st-bernard-on-advent-and-christmas.1909-london-washbourne"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This focused transcription reproduces a few sentences of the English translation of Bernard of Clairvaux by a member of the community of St. Mary's Convent, York, published at London in 1909, which is in the United States public domain by date of publication (the parent facsimile's rights_basis gives the evidence and the reasoning). It is transcribed from page images rendered from the hashed Internet Archive facsimile and contains no Internet Archive markup or text-layer bytes."
+rights_jurisdiction = "United States"
+provenance = "Triptych manual transcription collated against the printed page images of the hashed Internet Archive facsimile ia-pdf-c50d779c (SHA-256 c50d779cd1a20fea5ee3643f8c964791e5911b0d02f1c11a9ed0a1ae9cf0cec4), on 2026-12-09, read from a local copy of the same file whose SHA-256 was recomputed and found equal before any page was rendered; the tracked optical text layer ia-djvu-text-15cf4394 was used only to locate the pages. Printed pages 145-146, PDF pages 157-158."
+retrieved = "2026-12-09"
+sha256 = "5d15ae14ab679c590491b801bf20c16969dd18d70d049b2a9035487bfce3f68d"
+byte_size = 910
+path = "src/sources/works/bernard-of-clairvaux/sermons-of-st-bernard-on-advent-and-christmas/editions/1909-london-washbourne/artifacts/christmas-handbooks-bernard-holy-name-food-checked-text-5d15ae14/christmas-handbooks-bernard-holy-name-food.txt"
+derived_from = "artifact.bernard-of-clairvaux.sermons-of-st-bernard-on-advent-and-christmas.1909-london-washbourne.ia-pdf-c50d779c"
+transformation = "Read the named printed pages as images rendered from the hashed facsimile with pdftoppm at 140 dots per inch, cropped to the text block and contrast-stretched, and transcribe the quoted sentences with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator naming the sermon; preserve the printed wording, capitalization, spelling, punctuation and typographic quotation marks and apostrophes; join line-end hyphenation and close the printer's spaces before punctuation; omit running heads, page numbers, footnote markers and italics."
+indexable = true
+encoding = "utf-8"

@@ -1,0 +1,2290 @@
+# Source bindings for the Christmas handbook (1962 Roman Rite), second version (after the fix pass).
+#
+# One binding per library record the handbook's text quotes or relies on, written
+# by the collation lane on 2026-12-09 from the claim-to-source matrix in
+# research/source-audit.md. `claim_keys` name that matrix's rows; `states` and
+# `verified_on` mirror each record's own evidence states (a tracked Scripture
+# verse text, which records no states, is bound as read: cataloged, acquired,
+# inspected); `loci` give the passage's locus, or the verses read in a verse text.
+#
+# Pinned 2026-12-09: each `source_fingerprint` is the value `tools/source-library
+# fingerprint` computed for the record as it stood that day. A later change to a
+# bound record or its artifacts moves the fingerprint and must be re-reviewed.
+
+schema = 2
+record_type = "bindings"
+document = "liturgy/roman-rite/1962/seasons/christmas"
+
+[[bindings]]
+source_id = "passage.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.christmas-handbook-1962-pustet-christmas-second-vespers-hodie-christus-natus-est"
+loci = ["In Nativitate Domini / In II. Vesperis / Ad Magnif. Ant. Hodie Christus natus est, and the rubric Deinde pro S. Stephano, printed p. 192"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:da3a5b7483259b983c4a9aebc5fcbc258ee0e5c089caeb681d12a4b6710d8202"
+claim_keys = ["c05-6-attribution-setting-quotation-hodie-christus", "c05-q6-hodie-christus-natus-hodie-salvator", "c31-121-hodie", "c31-q122-hodie-christus-natus"]
+context = "Breviarium Romanum, editio prima post typicam, pars hiemalis. Quoted or relied on in 05-to-the-reader, 31-dawn-and-day (4 audit rows); first: Attribution and setting of the quotation: *Hodie Christus natus est* at the Magnificat of II Vespers, with its English"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.christmas-handbook-1962-propers-collation"
+loci = ["Proprium de tempore, Tempus Nativitatis, printed pp. 15-36 (artifact PDF pp. 96-117) and Missae de sancta Maria in sabbato II (A Nativitate Domini usque ad Purificationem), printed pp. [44]-[45] (PDF pp. 852-853): titles, ranks, stations and the incipit-level scriptural and oration units (Introit, Collect, Epistle or Lesson, Gospel citations) and the local rubrics (commemorations, Creed, Preface, Communicantes) of In vigilia Nativitatis Domini; the three Masses of In Nativitate Domini; Dominica infra octavam Nativitatis; S. Stephani, S. Ioannis, Ss. Innocentium; Diebus infra octavam with the V, VI and VII days and the commemorations of S. Thomae and S. Silvestri; In octava Nativitatis Domini (1 January); the ferial rubric for 2-5 January and Ssmi Nominis Iesu; and the commemoration of S. Telesphori (5 January)", "Missal 1962, M pp. 34-35 (PDF 115-116)", "Missal 1962, M pp. 15-16 (PDF 96-97), In vigilia Nativitatis Domini", "Missal 1962, M pp. 17-21 (PDF 98-102)", "Missal 1962, M pp. 22-23 (PDF 103-104)", "Missal 1962, M pp. 27-28 (PDF 108-109)", "Missal 1962, M p. 33 (PDF 114)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:135fc67f27da511274dc82ae4d1bf7e07b64d21894a721e6d9cf37a5d4894cfd"
+claim_keys = ["c05-41-window-runs-first-vespers-none", "c14-41-privileged-commemoration-octave-creed-preface", "c14-42-ratione-octavae-st-john", "c20-165-table-nomine-iesu", "c20-q167-nomine-iesu", "c22-4-hodie-scietis-advent-ends-none", "c22-q6-day-shall-know", "c22-q26-puer-natus", "c22-q33-dum-medium-silentium", "c22-42-gloria-creed-preface-proper-communicantes", "c22-42-january", "c22-44-holy-name", "c22-46-saturday-vultum-tuum-preface-lady", "c22-57-three-masses-incipits-epistles-gospels", "c30-6-vigil-mass-weekday-sunday", "c31-5-lux-fulgebit-anastasia-station", "c31-q6-light-shall-shine", "c32-2-station-sederunt", "c33-4-creed-communicantes-nativity-preface", "c34-q10-ex-ore-infantium", "c36-q6-puer-natus", "c37-q8-st-mary-across-tiber", "c37-q8-s-mariam-trans-tiberim", "c37-q9-puer-natus", "c38-6-placement-sunday-rights", "c38-q23-nomine-iesu", "c38-25-holy-name-mass-introit-nomine", "c39-4-ferias", "c39-12-one-days-january-always-feast", "c39-13-saturday", "c90-16-daily-readings-route-table-derived"]
+context = "Missale Romanum, editio typica. Quoted or relied on in 05-to-the-reader, 14-the-companions, 20-a-rule-for-the-twelve-days, 22-mass-and-office, 30-the-holy-night, 31-dawn-and-day, 32-st-stephen, 33-st-john, 34-holy-innocents, 36-the-turn-of-the-year, 37-the-octave-day, 38-the-holy-name, 39-toward-the-epiphany, 90-daily-readings (31 audit rows); first: The window runs from First Vespers to None of 5 January"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-n-71"
+loci = ["aas-52-p-607-rubricae-generales-n-71"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-18"
+source_fingerprint = "sha256:ea51ae0e3415f72558bc2af42dbae005775d533d4e562e753b4dce2eec25ac27"
+claim_keys = ["c05-41-window-runs-first-vespers-none", "c22-4-hodie-scietis-advent-ends-none", "c30-5-advent-ends-none"]
+context = "Acta Apostolicae Sedis, volume 52. Relied on in 05-to-the-reader, 22-mass-and-office, 30-the-holy-night (3 audit rows); first: The window runs from First Vespers to None of 5 January"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rg-72"
+loci = ["aas-52-p-607-rubricae-generales-n-72"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:37abf048c30660e7045a5e45dcfc5787d6ef86bb888e769b8aa66fcc73cb54db"
+claim_keys = ["c05-41-christmastide-tempus-natalicium-runs-january", "c20-19-books-time-nativity-twelve-days", "c95-5-christmastide-runs-january-time-nativity"]
+context = "Acta Apostolicae Sedis, volume 52. Relied on in 05-to-the-reader, 20-a-rule-for-the-twelve-days, 95-scope (3 audit rows); first: Christmastide (tempus natalicium) runs to 13 January; its first part, the time of the Nativity, runs from First Vespers of the Nativity to None of 5 January; th"
+
+[[bindings]]
+source_id = "passage.nicene-and-post-nicene-fathers.series-2-volume-12.new-york-1895.christmas-handbooks-leo-sermo-26.1"
+loci = ["Leo the Great, Sermo XXVI.1"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:da72caa9878dc0f00598585236f2d0aa4d69e7b4ce66c71038b92769561dc1a6"
+claim_keys = ["c10-q9-nativity-adored-heaven-earth-suggested", "c10-12-attribution-setting-quotation-leo-sermon"]
+context = "NPNF Second Series, Volume XII: Leo the Great, Gregory the Great. Quoted or relied on in 10-the-birthday-of-the-head (2 audit rows); first: Quotes “But this Nativity which is to be adored in heaven and on earth is suggested to us by no da …”"
+
+[[bindings]]
+source_id = "passage.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.christmas-handbook-1962-pustet-january-1-lesson-4-leo-sermo-7"
+loci = ["In Circumcisione Domini / In II. Nocturno / Sermo sancti Leonis Papae, Sermone 7. de Nativitate Domini / Lectio iv, first sentence, printed p. 228"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:89d6da5aa87f83c49a86592b9fb160f54e90056178f0bffc2da4e8c3c26ca2f2"
+claim_keys = ["c10-19-breviary-reads-leo-christmas-january", "c37-61-attribution-setting-quotation-leo-lesson", "c37-q61-festivitatis-hodiernae-dilectissimi-verus-venerator", "c37-q63-true-reverencer-devout-keeper-day"]
+context = "Breviarium Romanum, editio prima post typicam, pars hiemalis. Quoted or relied on in 10-the-birthday-of-the-head, 37-the-octave-day (4 audit rows); first: The Breviary reads Leo at Christmas and 1 January"
+
+[[bindings]]
+source_id = "passage.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.advent-primer-20261119-christmas-matins-lesson-4-leo-sermo-1"
+loci = ["In Nativitate Domini / Ad Matutinum / In II. Nocturno / Lectio iv, Sermo sancti Leonis Papae, Sermo 1. de Nativitate Domini, printed p. 183"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-19"
+source_fingerprint = "sha256:545f4f6ee7af040cac63d51baeba39195852785bbaa9d12eb8d53a75da7c468e"
+claim_keys = ["c10-19-breviary-reads-leo-christmas-january", "c22-53-office-lessons-ix"]
+context = "Breviarium Romanum, editio prima post typicam, pars hiemalis. Quoted or relied on in 10-the-birthday-of-the-head, 22-mass-and-office (2 audit rows); first: The Breviary reads Leo at Christmas and 1 January"
+
+[[bindings]]
+source_id = "passage.nicene-and-post-nicene-fathers.series-2-volume-12.new-york-1895.christmas-handbooks-leo-sermo-22.2"
+loci = ["Leo the Great, Sermo XXII.2"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:1bf3dca6d4c669773e6c545bddc8663d205dc3646773b7f8ba2edf63cc47a9cc"
+claim_keys = ["c10-q24-new-order", "c10-q26-new-nativity", "c10-q28-new-order-because-being-invisible", "c10-29-attribution-setting-quotation-leo-sermon"]
+context = "NPNF Second Series, Volume XII: Leo the Great, Gregory the Great. Quoted or relied on in 10-the-birthday-of-the-head (4 audit rows); first: Quotes “in a new order”"
+
+[[bindings]]
+source_id = "passage.nicene-and-post-nicene-fathers.series-2-volume-12.new-york-1895.christmas-handbooks-leo-sermo-26.2"
+loci = ["Leo the Great, Sermo XXVI.2"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:c9718caec3c0bd1ee1444032827f6ee99cbfb32815f0358db18d5335c145aebd"
+claim_keys = ["c10-q42-renews-us-holy-childhood-jesus", "c10-q45-birth-christ-source-life-christian", "c10-49-attribution-setting-quotation-leo-sermon", "c10-q56-quits-old-paths-original-nature", "c14-69-leo-birthday-head", "c14-q70-birthday-head-birthday-body", "c20-69-table-leo", "c20-q151-birthday-head-birthday-body"]
+context = "NPNF Second Series, Volume XII: Leo the Great, Gregory the Great. Quoted or relied on in 10-the-birthday-of-the-head, 14-the-companions, 20-a-rule-for-the-twelve-days (8 audit rows); first: Quotes “renews for us the holy childhood of Jesus”"
+
+[[bindings]]
+source_id = "passage.nicene-and-post-nicene-fathers.series-2-volume-13.new-york-1898.christmas-handbooks-hymn-3-high-one-little-child"
+loci = ["Ephraim Syrus, Hymns on the Nativity, Hymn III"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:0f9349ebdb6f269ddf0f281aa27881821f2a9a63291e8e5ebc2dbf4d116e4fff"
+claim_keys = ["c10-q65-high-one-became-little-child", "c10-66-attribution-setting-quotation-ephrem-hymn"]
+context = "NPNF Second Series, Volume XIII: Gregory the Great (Part II), Ephraim Syrus, Aphrahat. Quoted or relied on in 10-the-birthday-of-the-head (2 audit rows); first: Quotes “The High One became as a little child, and in Him was hidden a treasure of wisdom sufficin …”"
+
+[[bindings]]
+source_id = "passage.nicene-and-post-nicene-fathers.series-2-volume-13.new-york-1898.christmas-handbooks-hymn-4-mary-lullaby"
+loci = ["Ephraim Syrus, Hymns on the Nativity, Hymn IV"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:fe9d441ae1f92487353452781bad892a6d6b4437f2dfdbee42792d40d1fbfae4"
+claim_keys = ["c10-q76-ever-saw-child-whole-beholdeth", "c10-q79-how-shall-open-fountain-milk", "c10-81-attribution-setting-quotation-ephrem-hymn"]
+context = "NPNF Second Series, Volume XIII: Gregory the Great (Part II), Ephraim Syrus, Aphrahat. Quoted or relied on in 10-the-birthday-of-the-head (3 audit rows); first: Quotes “Who ever saw a Child the whole of Whom beholdeth every place?”"
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.christmas-handbooks-bernard-in-nativitate-1-shortened-word"
+loci = ["Bernard of Clairvaux, In Nativitate Domini sermo I (First Sermon for Christmas Day, On the Fountains of the Saviour), opening"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:655c2fc6cdc1786b99c2bfa4b276cb18b500e1cfd630004218f8110350af32fa"
+claim_keys = ["c10-q92-nor-ought-surprised-shorten-words", "c10-94-attribution-setting-quotation-bernard-shortened", "c10-q103-diligent-acquiring-humility", "c10-q104-foundation-guardian-virtues"]
+context = "St. Bernard's Sermons for the Seasons & Principal Festivals of the Year, Vol. I (Dublin: Browne and Nolan, 1921). Quoted or relied on in 10-the-birthday-of-the-head (4 audit rows); first: Quotes “Nor ought you to be surprised that I shorten my words, seeing that God the Father has to-d …”"
+
+[[bindings]]
+source_id = "passage.nicene-and-post-nicene-fathers.series-1-volume-7.new-york-1888.christmas-handbooks-augustine-tractate-2.16"
+loci = ["Augustine, Tractate II on John, 16"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:96913c900fb80004065e3ff59197417f46b96a5aa8bd17cf6a69a7e93cc1cccb"
+claim_keys = ["c10-q108-because-word-made-flesh-dwelt", "c10-110-attribution-setting-quotation-augustine-tractate", "c10-q118-dust-wert-blinded", "c10-q118-dust-art-healed-flesh-then"]
+context = "NPNF First Series, Volume VII: St. Augustin: Homilies on the Gospel of John, Homilies on the First Epistle of John, Soliloquies. Quoted or relied on in 10-the-birthday-of-the-head (4 audit rows); first: Quotes “But because \"the Word was made flesh, and dwelt among us,\" by His very nativity he made an …”"
+
+[[bindings]]
+source_id = "passage.roman-calendar.chronography-of-354-depositio-martyrum.mommsen-1892-latin.december-25"
+loci = ["Chronographus anni CCCLIIII, XII, Feriale Ecclesiae Romanae, p. 71 line 2, first entry of the Depositio Martirum."]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-20"
+source_fingerprint = "sha256:641f56cb5cf6b0a975917d956fe127309d2bf6303992c8307eb1dc39f7ea1943"
+claim_keys = ["c12-5-chronography-line-consular-list-friday", "c12-5-chronography-early-dated-witness-december", "c12-q9-viii-kal-ian-natus-christus", "c12-q10-eighth-day-before-kalends-january"]
+context = "Feriale Ecclesiae Romanae, in Chronographus anni CCCLIIII. Quoted or relied on in 12-history (4 audit rows); first: Chronography line; the consular list; Friday and Monday in the copies"
+
+[[bindings]]
+source_id = "passage.roman-calendar.chronography-of-354-fasti-consulares.mommsen-1892-latin.christmas-handbook-1962-hist-christ-born-year-1"
+loci = ["Chronographus anni CCCLIIII, Fasti consulares, year 1 p. Chr. (Caesare et Paulo), printed p. 56 with apparatus; physical PDF p. 72"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:3920711c0bca669a0154def14d8b38027a64f53221970f6bb4955e584a73c472"
+claim_keys = ["c12-5-chronography-line-consular-list-friday", "c12-5-chronography-early-dated-witness-december"]
+context = "Fasti consulares, in Chronographus anni CCCLIIII. Quoted or relied on in 12-history (2 audit rows); first: Chronography line; the consular list; Friday and Monday in the copies"
+
+[[bindings]]
+source_id = "passage.prosper-gueranger.the-liturgical-year.english-duffy-1868-volume-2.christmas-handbooks-b-gueranger-history-east-and-armenia"
+loci = ["vol-ii-p-3"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:ddf5cdcb44823636e95a54389dd247a3c07413ad3f597961b8f916a7c8ee128e"
+claim_keys = ["c12-26-guéranger-east-chrysostom-armenians"]
+context = "The Liturgical Year: Christmas, Vol. I. Quoted or relied on in 12-history (1 audit row); first: Guéranger on the East, Chrysostom in 386 and the Armenians"
+
+[[bindings]]
+source_id = "passage.catholic-church.sacramentarium-veronense.feltoe-1896.nativity-xl-00-section-heading"
+loci = ["Printed p. 159, ll. 5-8 (PDF p. 183): opening December and Section XL Nativity heading"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:f811b537a4ab12d3ddfafec02ce72054d7ad7985c1dd034a00e67cc34e546293"
+claim_keys = ["c12-36-veronense-xl-anastasia-q-latin"]
+context = "Sacramentarium Leonianum, edited with introduction, notes and three photographs by C. L. Feltoe. Quoted or relied on in 12-history (1 audit row); first: Veronense XL, Anastasia, and Q the Latin prayer (*Ds* in the witness; quoted from *qui…*)"
+
+[[bindings]]
+source_id = "passage.catholic-church.sacramentarium-veronense.feltoe-1896.nativity-xl-m01-01-oratio"
+loci = ["Printed p. 159, ll. 9-12 (PDF p. 183): Section XL, Formulary I, 1st prayer (Ds qui humanae substantiae)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:2d8c69008f1085ef7f871220fc29af5484970510567eeb922f7b167a14c20795"
+claim_keys = ["c12-36-veronense-xl-anastasia-q-latin", "c12-q38-humanae-substantiae-dignitatem-mirabiliter-condidisti", "c12-q39-didst-wonderfully-create-dignity-man"]
+context = "Sacramentarium Leonianum, edited with introduction, notes and three photographs by C. L. Feltoe. Quoted or relied on in 12-history (3 audit rows); first: Veronense XL, Anastasia, and Q the Latin prayer (*Ds* in the witness; quoted from *qui…*)"
+
+[[bindings]]
+source_id = "passage.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.christmas-handbook-1962-hist-hadrianum-humanae-substantiae"
+loci = ["Natale Domini, Alia after the day Mass, printed p. 13, PDF p. 71"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:396d0014c27d9e251acc9e262992a1e40c980b9fb5960a711ae375da9f0099d8"
+claim_keys = ["c12-44-hadrianum-three-masses-stations-second"]
+context = "The Gregorian Sacramentary under Charles the Great, edited from three MSS. of the ninth century by H. A. Wilson. Quoted or relied on in 12-history (1 audit row); first: The Hadrianum: the three Masses and stations; the second Mass of Anastasia with the alternative; the day Mass at St Peter's"
+
+[[bindings]]
+source_id = "passage.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.christmas-handbook-1962-hist-hadrianum-christmas-stations"
+loci = ["Vigil, Natale Domini ad sanctam Mariam maiorem, De nocte ad sanctam Anastasiam and In natale domini ad sanctum Petrum; printed pp. 8-11, PDF pp. 66-69"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:e8e2d7fce9c774d6567fa14eeb8aa1403d177d8bad88b15be54475c099216a63"
+claim_keys = ["c12-44-hadrianum-three-masses-stations-second", "c12-q49-nocte-sanctam-anastasiam"]
+context = "The Gregorian Sacramentary under Charles the Great, edited from three MSS. of the ninth century by H. A. Wilson. Quoted or relied on in 12-history (2 audit rows); first: The Hadrianum: the three Masses and stations; the second Mass of Anastasia with the alternative; the day Mass at St Peter's"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.pustet-ratisbon-1862.advent-primer-20261119-christmas-stations"
+loci = ["Proprium de Tempore: In Nativitate Domini, the three Mass titles with their stations, printed pp. 16, 17 and 19 (artifact pages 102, 103 and 105)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-19"
+source_fingerprint = "sha256:02fd07d9326007f177d0c517eac491e0e251add66c023fc8d7e21d3d20d08088"
+claim_keys = ["c12-44-stations"]
+context = "Missale Romanum, the Pustet printing of Ratisbon, 1862: a commercial hand-format printing conformed to the Roman text, NOT a typical edition. Quoted or relied on in 12-history (1 audit row); first: The 1962 stations"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.advent-primer-20261119-advent-christmas-stations"
+loci = ["Proprium de tempore: Dominica I Adventus, printed p. 1 (PDF 82); In vigilia Nativitatis Domini, printed p. 15 (PDF 96); Ad primam Missam in nocte, p. 17 (PDF 98); Ad secundam Missam in aurora, p. 19 (PDF 100); Ad tertiam Missam in die Nativitatis Domini, p. 20 (PDF 101); station headings"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-19"
+source_fingerprint = "sha256:9507fce3b0e7a1a1674561f6bbbb04a5d71e560d795e7f76b772dd60c1b6cd2b"
+claim_keys = ["c12-44-stations", "c31-5-lux-fulgebit-anastasia-station"]
+context = "Missale Romanum, editio typica. Quoted or relied on in 12-history, 31-dawn-and-day (2 audit rows); first: The 1962 stations"
+
+[[bindings]]
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-10-20.christmas-night-collect"
+loci = ["Christmas night Collect, editorial projection physical lines 1-3; Mame 1922 PDF 133 / printed 19; Oratio, left-column foot, beneath Ad primam Missam in Nocte; opening page has no visible printed folio, but lies between printed 18 and 20; 1962 PDF 98 / printed 17, no. 109; Oratio 109, left-column foot continuing at the top of the right column, beneath Ad primam Missam in Nocte."]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-10-20"
+source_fingerprint = "sha256:d2fa2c08eeeaf984a03697ae42108bebdb48e34f6f10cfe6405e6a97fa84169c"
+claim_keys = ["c12-q47-deus-hanc-sacratissimam-noctem-veri", "c12-q48-o-god-hast-made-most", "c30-q61-deus-hanc-sacratissimam-noctem-veri", "c30-67-night-collect", "c92-q71-deus-hanc-sacratissimam-noctem-veri", "c92-143-appendix-b-texts-grants-collects"]
+context = "Roman 1962 Latin Proper Editorial Projection, 20 October 2026. Quoted or relied on in 12-history, 30-the-holy-night, 92-prayers (6 audit rows); first: Quotes “Deus, qui hanc sacratissimam noctem veri luminis fecisti illustratione clarescere”"
+
+[[bindings]]
+source_id = "passage.john-beleth.summa-de-ecclesiasticis-officiis.latin-migne-pl-202.christmas-handbook-1962-hist-lxix-three-masses"
+loci = ["LXIX (De Nativitate Domini), PL 202 col. 76, right column of leaf n43"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:4a7914cb49afac0d60d1f47851ed3aeef6bb054fe129c560d90d4ebc7552c792"
+claim_keys = ["c12-62-attribution-setting-quotation-beleth-three", "c12-q64-pertinet-generationem-ex-patre-sine", "c30-55-beleth"]
+context = "Summa de ecclesiasticis officiis, printed as Rationale divinorum officiorum in Migne's Patrologia Latina volume 202. Quoted or relied on in 12-history, 30-the-holy-night (3 audit rows); first: Attribution and setting of the quotation: Beleth on the three births"
+
+[[bindings]]
+source_id = "passage.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.advent-primer-20261119-christmas-matins-lesson-7-gregory-homily-8"
+loci = ["In Nativitate Domini / Ad Matutinum / In III. Nocturno / Lectio vii, Luke 2 with Homilia sancti Gregorii Papae, Homilia 8. in Evang., printed p. 187"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-19"
+source_fingerprint = "sha256:b5497f35e91978377c37db4771b44b2cd41bff610ec10ab3035c2abfb4185097"
+claim_keys = ["c12-66-gregory-s-homily-three-masses", "c22-53-office-lessons-ix"]
+context = "Breviarium Romanum, editio prima post typicam, pars hiemalis. Quoted or relied on in 12-history, 22-mass-and-office (2 audit rows); first: Gregory's homily on the three Masses"
+
+[[bindings]]
+source_id = "passage.catholic-church.breviarium-romanum.blackwood-bute-winter-1908.advent-primer-20261119-christmas-mattins-lesson-7"
+loci = ["Proper of the Season, Christmas Day, Mattins, third nocturn, Seventh Lesson (Luke ii. 1; St Gregory, 8th Homily on the Gospels); printed p. 276"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-19"
+source_fingerprint = "sha256:22414d71e062fdfa8df9487bd85a713121a01ebeffc242d61fe51e5b8388c09a"
+claim_keys = ["c12-66-gregory-s-homily-three-masses"]
+context = "The Roman Breviary, translated by John, Marquess of Bute, new edition for use in England, volume I: Winter. Quoted or relied on in 12-history (1 audit row); first: Gregory's homily on the three Masses"
+
+[[bindings]]
+source_id = "passage.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.christmas-handbook-1962-hist-telesphorus-three-masses"
+loci = ["Appendix Officia propria ... Romano clero ... concessa, pars hiemalis: Die 12. Februarii, S. Telesphori Papae et Martyris, Duplex, II Nocturn, lessons iv (first sentence) and v; appendix pp. 22*-23*, PDF pp. 928-929"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:82b43a8a280014b25b49af7aa54d00ed19b4d90e8b619a35d2c846489b4ea5ac"
+claim_keys = ["c12-71-telesphorus-tradition-lesson-roman-clergy", "c39-19-telesphorus", "c39-21-older-tradition-read-roman-clergy"]
+context = "Breviarium Romanum, editio prima post typicam, pars hiemalis. Quoted or relied on in 12-history, 39-toward-the-epiphany (3 audit rows); first: Telesphorus: the tradition, his lesson for the Roman clergy, and the 1962 commemoration"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-hist-calendarium-christmas-entries"
+loci = ["Calendarium Breviarii et Missalis Romani, Ianuarius 1, 5, 6 (p. 686, PDF p. 100) and December 24-31 (p. 698, PDF p. 112)"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:9b16c7e04b83fdad9deb0e823ee0e94b6104c0f57918969aaac44d2f6017d019"
+claim_keys = ["c12-71-telesphorus-tradition-lesson-roman-clergy", "c22-25-anastasia-dawn-mass-only", "c22-41-january-class", "c39-19-telesphorus", "c39-19-st-telesphorus-commemorated-lauds-low"]
+context = "Acta Apostolicae Sedis, volume 52. Relied on in 12-history, 22-mass-and-office, 39-toward-the-epiphany (5 audit rows); first: Telesphorus: the tradition, his lesson for the Roman clergy, and the 1962 commemoration"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rgbr-214"
+loci = ["aas-52-p-634-rubricae-generales-breviarii-n-214"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:e77e84fc402ff808d6f609023f7f9777246ae99d1af0fe6ffab0a769867c4c6e"
+claim_keys = ["c12-71-telesphorus-tradition-lesson-roman-clergy", "c22-60-office-rgbr", "c36-39-thomas-no-lesson", "c39-19-telesphorus", "c39-19-st-telesphorus-commemorated-lauds-low", "c95-31-scope-appendix-rubrics-history-cited"]
+context = "Acta Apostolicae Sedis, volume 52. Relied on in 12-history, 22-mass-and-office, 36-the-turn-of-the-year, 39-toward-the-epiphany, 95-scope (6 audit rows); first: Telesphorus: the tradition, his lesson for the Roman clergy, and the 1962 commemoration"
+
+[[bindings]]
+source_id = "passage.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.christmas-handbook-1962-hist-hadrianum-stephen-innocents-silvester"
+loci = ["VII Kal. Ian. Natale sancti Stephani (p. 13); V Kal. Ian. Natale Innocentum ad sanctum Paulum with its collect (p. 15); II Kal. Ian. Natale sancti Siluestri pape (p. 15); PDF pp. 71, 73"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:f59e943bf22912137c6b77feb5923bdb326b5e51a36768c74ee57a191a9d9f8e"
+claim_keys = ["c12-76-hadrianum-s-december", "c34-25-collect-hadrianum"]
+context = "The Gregorian Sacramentary under Charles the Great, edited from three MSS. of the ninth century by H. A. Wilson. Quoted or relied on in 12-history, 34-holy-innocents (2 audit rows); first: The Hadrianum's 26, 28 and 31 December"
+
+[[bindings]]
+source_id = "passage.john-beleth.summa-de-ecclesiasticis-officiis.latin-migne-pl-202.christmas-handbook-1962-hist-lxx-stephen-john-comites"
+loci = ["LXX (De festis Nativitatem sequentibus), PL 202 cols. 77-78, leaf n44"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:151a8e14ebc767b818d98c90cd6428982da0117b3fcb14e62de6a766bdbbcc42"
+claim_keys = ["c12-79-attribution-setting-quotation-beleth-heri", "c12-q81-heri-christus-natus-terris-stephanus", "c12-q82-yesterday-christ-born-earth-stephen", "c14-47-beleth-s-comites"]
+context = "Summa de ecclesiasticis officiis, printed as Rationale divinorum officiorum in Migne's Patrologia Latina volume 202. Quoted or relied on in 12-history, 14-the-companions (4 audit rows); first: Attribution and setting of the quotation: Beleth, *Heri Christus…* and *comites*"
+
+[[bindings]]
+source_id = "passage.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.christmas-handbook-1962-hist-hadrianum-octave-day"
+loci = ["Mense Ianuario, In Octabas Domini ad sanctam Mariam ad martyres, printed p. 16, PDF p. 74"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:7c68cab30f623d04051c868fcc1865bbfa89730b72683a3ee28030bd4e440bd0"
+claim_keys = ["c12-85-january-octabas-domini-s-maria", "c12-q86-octabas-domini", "c37-43-roman-church-has-long-kept", "c37-50-hadrianum"]
+context = "The Gregorian Sacramentary under Charles the Great, edited from three MSS. of the ninth century by H. A. Wilson. Quoted or relied on in 12-history, 37-the-octave-day (4 audit rows); first: 1 January: *In octabas Domini* at S. Maria ad Martyres, with the Marian prayer"
+
+[[bindings]]
+source_id = "passage.john-beleth.summa-de-ecclesiasticis-officiis.latin-migne-pl-202.christmas-handbook-1962-hist-lxxi-circumcision-two-masses"
+loci = ["LXXI De Circumcisione, PL 202 col. 78, right column of leaf n44"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:27c992739b3b67103c2239668d19efab1313c08571b73b0dec71145752f55801"
+claim_keys = ["c12-88-january-attribution-setting-quotation-beleth", "c37-43-roman-church-has-long-kept", "c37-44-attribution-setting-quotation-beleth", "c37-q45-parientis-scilicet-partus", "c37-q46-one-gave-birth-birth"]
+context = "Summa de ecclesiasticis officiis, printed as Rationale divinorum officiorum in Migne's Patrologia Latina volume 202. Quoted or relied on in 12-history, 37-the-octave-day (5 audit rows); first: 1 January: Attribution and setting of the quotation: Beleth's two Masses"
+
+[[bindings]]
+source_id = "passage.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.advent-primer-20261119-circumcision-lauds-antiphon-1-o-admirabile-commercium"
+loci = ["In Circumcisione Domini et Octava Nativitatis / Ad Laudes et per Horas / Ant. 1 O admirabile commercium, printed p. 231, with the I Vespers direction on p. 223"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-19"
+source_fingerprint = "sha256:392c29417a47720e9929f98ac171aa713081d8f89af673a7a01a08668f8a4e9e"
+claim_keys = ["c12-q91-circumcisione-domini-octava-nativitatis", "c12-114-january-title", "c37-55-attribution-setting-quotation-o-admirabile", "c37-q57-o-wonderful-exchange", "c37-q57-o-admirabile-commercium"]
+context = "Breviarium Romanum, editio prima post typicam, pars hiemalis. Quoted or relied on in 12-history, 37-the-octave-day (5 audit rows); first: Quotes “In Circumcisione Domini et Octava Nativitatis”"
+
+[[bindings]]
+source_id = "passage.acta-papal-archives.aas.005.1913-acta-aas-005.christmas-handbook-1962-hist-abhinc-duos-annos-n-i-holy-name"
+loci = ["Motu proprio De officiis divinis novo aliqua ex parte modo ordinandis (Abhinc duos annos), n. I, and dating; printed pp. 449-451, PDF pp. 5-7"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:629fc4c5d8633b8fd800aa339db8914a8921f27f3b32f4e1022e9715d413dc41"
+claim_keys = ["c12-98-q-propter-coniunctionem", "c12-q99-propter-coniunctionem-quam-habet-mysterio", "c38-13-attribution-setting-quotation", "c38-q15-propter-coniunctionem-quam-habet-mysterio", "c38-q16-because-connection-has-mystery-circumcision", "c95-31-scope-appendix-rubrics-history-cited"]
+context = "Acta Apostolicae Sedis — source witness aas.005. Relied on in 12-history, 38-the-holy-name, 95-scope (6 audit rows); first: 1913, Q *propter coniunctionem…*"
+
+[[bindings]]
+source_id = "passage.acta-papal-archives.aas.005.1913-acta-aas-005.christmas-handbook-1962-hist-src-decree-1913-holy-name-sunday"
+loci = ["Decretum generale super motu proprio Abhinc duos annos, preamble, I n. 1 and n. 1 b; printed pp. 457-458, PDF pp. 13-14"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:5dd4267f78af4052714b728d160f3b645a6be725b2866b218c55fe3b9e022c49"
+claim_keys = ["c12-98-q-propter-coniunctionem", "c38-6-placement-sunday-rights"]
+context = "Acta Apostolicae Sedis — source witness aas.005. Relied on in 12-history, 38-the-holy-name (2 audit rows); first: 1913, Q *propter coniunctionem…*"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-47-1955.christmas-handbook-1962-hist-cum-nostra-christmas"
+loci = ["Decretum generale de rubricis ad simpliciorem formam redigendis (Cum nostra hac aetate), 23 March 1955, with its rubrics tit. II b) nn. 8-9, c) nn. 11, 13-15; printed pp. 218-220, PDF pp. 62-64"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:800f07c5a041248eef1fa21c4df0e9d5a4035860070e3d16f02e0855651dbbad"
+claim_keys = ["c12-105-nostra", "c12-q105-nostra-hac-aetate"]
+context = "Acta Apostolicae Sedis, volume 47. Relied on in 12-history (2 audit rows); first: 1955, *Cum nostra*"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-hist-variationes-proprio-de-tempore-christmas"
+loci = ["Variationes ..., caput IV Variationes in proprio de tempore, nn. 21 and 22 (title and Mass paragraph); printed p. 709, PDF p. 123"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:79d06f388d0258e2f1564df7086dadc40e291863d3104df9a5f0c13bd7632728"
+claim_keys = ["c12-111-ferias", "c12-111-thomas-silvester-reduced-innocents-red", "c34-105-red-te-deum-gloria-alleluia"]
+context = "Acta Apostolicae Sedis, volume 52. Relied on in 12-history, 34-holy-innocents (3 audit rows); first: 1960: The ferias"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-hist-variationes-calendario-christmas"
+loci = ["Variationes in Breviario et Missali Romano, caput I Variationes in calendario, nn. 4, 5 h-i, 6 a, 12 a; printed pp. 706-707, PDF pp. 120-121"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:5ea051b8b738622e001741a6198a74560c4b9d28b975877055f695300571f288"
+claim_keys = ["c12-111-ferias", "c12-111-thomas-silvester-reduced-innocents-red", "c12-114-january-name", "c12-q116-octava-nativitatis-domini", "c37-6-name-rank", "c95-31-scope-appendix-rubrics-history-cited"]
+context = "Acta Apostolicae Sedis, volume 52. Relied on in 12-history, 37-the-octave-day, 95-scope (6 audit rows); first: 1960: The ferias"
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.christmas-handbooks-bernard-innocents-three-martyrdoms"
+loci = ["Bernard of Clairvaux, In Natali Sanctorum Innocentium sermo (Sermon for the Feast of the Holy Innocents), the three kinds of martyrdom"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:70c76137bdc2af1818435c4e99de015f605525b234fcb0727943956dfa2310b4"
+claim_keys = ["c14-q8-vain-brethren-holy-one-born", "c14-12-attribution-setting-quotation-bernard-innocents", "c14-q24-st-stephen-have-both-will", "c32-65-bernard-will-act"]
+context = "St. Bernard's Sermons for the Seasons & Principal Festivals of the Year, Vol. I (Dublin: Browne and Nolan, 1921). Quoted or relied on in 14-the-companions, 32-st-stephen (4 audit rows); first: Quotes “It was not in vain, my brethren, that the Holy One was born of Mary, seeing that thereby b …”"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rg-91-tabella-christmas-rows"
+loci = ["aas-52-p-610-612-rubricae-generales-n-91-tabella-rows-1-3-14-17-27-28"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:d96cd2ab3bae7f319160a4688849395d6f9d748182b82b98df853b4df94aa3e3"
+claim_keys = ["c14-41-privileged-commemoration-octave-creed-preface", "c22-42-gloria-creed-preface-proper-communicantes"]
+context = "Acta Apostolicae Sedis, volume 52. Relied on in 14-the-companions, 22-mass-and-office (2 audit rows); first: The privileged commemoration of the octave, the Creed, the Preface and the Communicantes on 26–28 December"
+
+[[bindings]]
+source_id = "passage.prosper-gueranger.the-liturgical-year.english-duffy-1868-volume-2.christmas-handbooks-b-gueranger-sunday-within-octave-introit"
+loci = ["vol-ii-p-374"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:d1e6150936f2e7e7cf8b7ef83e32f04dcdd63b97b2c4d1250e938a3405bb9f36"
+claim_keys = ["c14-q56-during-octaves-epiphany-easter-pentecost", "c14-60-attribution-setting-quotation-guéranger-s", "c14-q65-desires-give-mankind-confidence-adorable", "c35-q26-midnight-lord-delivered-people-bondage", "c35-29-attribution-setting-quotation-guéranger"]
+context = "The Liturgical Year: Christmas, Vol. I. Quoted or relied on in 14-the-companions, 35-sunday-within-the-octave (5 audit rows); first: Quotes “During the Octaves of the Epiphany, Easter, and Pentecost, the Church is so absorbed in th …”"
+
+[[bindings]]
+source_id = "passage.prosper-gueranger.the-liturgical-year.english-duffy-1868-volume-2.christmas-handbooks-b-gueranger-practice-joy"
+loci = ["vol-ii-p-19"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:df50772fad325574c461a65b060ceed17589d7ef0bcf0cf361c66661f1130bc6"
+claim_keys = ["c20-q10-come-then-faithful-children-church", "c20-11-attribution-setting-quotation-guéranger-joy"]
+context = "The Liturgical Year: Christmas, Vol. I. Quoted or relied on in 20-a-rule-for-the-twelve-days (2 audit rows); first: Quotes “Come, then, faithful Children of the Church, let us take our share in her joy! This is not …”"
+
+[[bindings]]
+source_id = "passage.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.advent-primer-20261118-alma-redemptoris-antiphon"
+loci = ["Ad Completorium / Antiphona Alma Redemptoris Mater with its season rubric, printed p. 130"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-18"
+source_fingerprint = "sha256:443624aa66b22e3a7ff4fb6c49d849e1242ccc2fe91b4635f5931fe1d8678d31"
+claim_keys = ["c20-q27-alma-redemptoris-mater", "c20-q98-alma-redemptoris-mater", "c22-q71-alma-redemptoris-mater", "c22-q72-loving-mother-redeemer", "c28-q89-alma-redemptoris-mater", "c29-q114-alma-redemptoris-mater", "c37-q52-alma-redemptoris-mater", "c92-q15-alma-redemptoris-mater-pervia-coeli", "c92-143-appendix-b-texts-grants-collects"]
+context = "Breviarium Romanum, editio prima post typicam, pars hiemalis. Quoted or relied on in 20-a-rule-for-the-twelve-days, 22-mass-and-office, 28-households, 29-the-sick-the-grieving-and-the-alone, 37-the-octave-day, 92-prayers (9 audit rows); first: Quotes “Alma Redemptoris Mater”"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-49-luke-d8269c33"
+loci = ["Luke.2.19", "Luke.2.15-20", "Luke.2.14", "Luke.2.15-16", "Luke.2.20", "Luke.23.34", "Luke.23.46", "Luke.2.34-35", "Luke.2.40", "Luke.2.21", "Luke.2.1", "Luke.2.15"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b6acab91674d3bbe04726da30c835175a133104d3db53fcf3f8e45b1d5b4ba6e"
+claim_keys = ["c20-34-luke", "c20-q35-mary-kept-these-words-pondering", "c20-146-table-luke-phil-phil", "c30-76-titus-luke", "c30-q78-glory-god-highest-earth-peace", "c31-8-luke", "c31-q8-let-us-go-over-bethlehem", "c31-q11-glorifying-praising-god", "c31-q12-mary-kept-these-words-pondering", "c32-43-stephen-s-two-last-prayers", "c35-q57-behold-child-set-fall-resurrection", "c35-59-luke", "c35-q64-child-grew-waxed-strong-full", "c37-q13-after-eight-days-were-accomplished", "c37-15-luke", "c38-q38-name-called-jesus-called-angel", "c38-39-phil-acts-luke-matthew", "c90-q34-came-pass-those-days-there", "c90-q42-let-us-go-over-bethlehem", "c90-q48-after-eight-days-were-accomplished"]
+context = "The Bible, Douay-Rheims, Complete: the Challoner revision, Project Gutenberg eBook 1581. Quoted or relied on in 20-a-rule-for-the-twelve-days, 30-the-holy-night, 31-dawn-and-day, 32-st-stephen, 35-sunday-within-the-octave, 37-the-octave-day, 38-the-holy-name, 90-daily-readings (20 audit rows); first: Luke 2:19"
+
+[[bindings]]
+source_id = "passage.gertrude-the-great.insinuationes-divinae-pietatis.english-kenmare-new-edition.christmas-handbooks-b-part-4-ch-3-nativity-matins"
+loci = ["Part IV, ch. III, printed pp. 308-313"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:0b7b3a836670bd03b08738c15ee5d084870b94c24854da56e3c4a4835bc7d16d"
+claim_keys = ["c20-q53-lord-replied-recommend-each-divine", "c20-113-attribution-setting-quotation-gertrude-iv", "c20-113-gertrude-s-lawful-cause", "c20-q114-would-have-accomplished-many-things", "c20-163-table-verbum-caro", "c20-163-matins-christmas-night-st-gertrude", "c20-q164-verbum-caro-factum", "c26-39-attribution-setting-quotation-gertrude-iv", "c26-q46-understood-those-placed-offerings-bosom", "c30-q91-word-made-flesh", "c30-q91-verbum-caro-factum", "c30-q94-whenever-any-one-inclines-these", "c30-95-attribution-setting-quotation-gertrude-bow"]
+context = "The Life and Revelations of Saint Gertrude, Virgin and Abbess, of the Order of St. Benedict. New Edition. Quoted or relied on in 20-a-rule-for-the-twelve-days, 26-communion, 30-the-holy-night (13 audit rows); first: Quotes “To this our Lord replied: \"Recommend each to My Divine kindness and love, since it is this …”"
+
+[[bindings]]
+source_id = "passage.holy-see.raccolta.english-st-john-1910.christmas-handbooks-b-prayer-before-the-crib"
+loci = ["no. 77 Prayer before the Crib, printed pp. 65-66"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:4a3d5668268250ef99ed37eb6f905f4f07e70b5324450959f13ee70d540d7255"
+claim_keys = ["c20-63-prayer-before-crib-phrase", "c20-q64-grant-world-peace-goodwill", "c28-65-crib-prayer-indulgence", "c28-q67-prostrate-myself-before-simplicity-shepherds", "c92-q390-adore-o-word-incarnate-true", "c92-462-appendix-b-texts-grants-records"]
+context = "The Raccolta, or Collection of Indulgenced Prayers & Good Works, by Ambrose St John: The 1910 Edition. Quoted or relied on in 20-a-rule-for-the-twelve-days, 28-households, 92-prayers (6 audit rows); first: Prayer before the Crib phrase"
+
+[[bindings]]
+source_id = "passage.john-henry-newman.parochial-and-plain-sermons.rivingtons-1869-volume-8.christmas-handbooks-b-religious-joy-opening"
+loci = ["Vol. VIII, Sermon XVII, Religious Joy, heading and opening, printed pp. 244-246"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:c1561fe40428a706d71cc63a36f127217e2b0f43ba69be2fb858dea84d98ec79"
+claim_keys = ["c20-69-newman-preached-religious-joy-sermon", "c20-q72-midst-those-obscure-ordinary-circumstances", "c20-79-attribution-setting-quotation-newman-religious", "c95-53-newman-s-sermons-were-preached"]
+context = "Parochial and Plain Sermons, Volume VIII. Quoted or relied on in 20-a-rule-for-the-twelve-days, 95-scope (4 audit rows); first: Newman preached Religious Joy, a sermon for Christmas Day, at Oxford"
+
+[[bindings]]
+source_id = "passage.john-henry-newman.parochial-and-plain-sermons.rivingtons-1869-volume-8.christmas-handbooks-b-religious-joy-close"
+loci = ["Vol. VIII, Sermon XVII, Religious Joy, conclusion, printed pp. 252-255"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:6fff01a1d5bc22fb20676a2a66d4a6ba18fc856ec806109794a114dfd8b40005"
+claim_keys = ["c20-q75-take-these-thoughts-brethren-homes", "c20-79-attribution-setting-quotation-newman-religious"]
+context = "Parochial and Plain Sermons, Volume VIII. Quoted or relied on in 20-a-rule-for-the-twelve-days (2 audit rows); first: Quotes “Take these thoughts with you, my brethren, to your homes on this festive day; let them be  …”"
+
+[[bindings]]
+source_id = "passage.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.christmas-handbooks-b-octave-1-december-25-birth-of-jesus"
+loci = ["Octave I, December 25, The Birth of Jesus, printed pp. 238-240"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:6be3060a13800f6dae716264832d6bdad98c5daed82e4696fdfda0bfaae6cb1c"
+claim_keys = ["c20-79-alphonsus-meditations", "c90-q9-octave-christmas-following-days-until", "c90-q127-birth-jesus-christ-caused-universal", "c90-134-daily-readings-alphonsus-sentences"]
+context = "The Incarnation, Birth and Infancy of Jesus Christ; or, The Mysteries of the Faith (Centenary Edition, vol. IV), second edition. Quoted or relied on in 20-a-rule-for-the-twelve-days, 90-daily-readings (4 audit rows); first: Alphonsus meditations"
+
+[[bindings]]
+source_id = "passage.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.christmas-handbooks-b-octave-2-december-26-born-an-infant"
+loci = ["Octave II, December 26, Jesus is born an Infant, printed pp. 240-243"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:c26aa451ab8101d6e0693239ee8119da9a6e2f13002bf2f7e5aa54c4ddec153b"
+claim_keys = ["c20-79-alphonsus-meditations", "c90-q133-consider-first-sign-angel-gave", "c90-134-daily-readings-alphonsus-sentences"]
+context = "The Incarnation, Birth and Infancy of Jesus Christ; or, The Mysteries of the Faith (Centenary Edition, vol. IV), second edition. Quoted or relied on in 20-a-rule-for-the-twelve-days, 90-daily-readings (3 audit rows); first: Alphonsus meditations"
+
+[[bindings]]
+source_id = "passage.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.christmas-handbooks-b-octave-3-december-27-swaddling-clothes"
+loci = ["Octave III, December 27, Jesus in Swaddling-clothes, printed pp. 243-246"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:728d882b3ea25598e372360797332271946bf1d6cb0dbc9a9d23303138742542"
+claim_keys = ["c20-79-alphonsus-meditations", "c90-134-daily-readings-alphonsus-sentences", "c90-q141-behold-infant-jesus-obediently-offers"]
+context = "The Incarnation, Birth and Infancy of Jesus Christ; or, The Mysteries of the Faith (Centenary Edition, vol. IV), second edition. Quoted or relied on in 20-a-rule-for-the-twelve-days, 90-daily-readings (3 audit rows); first: Alphonsus meditations"
+
+[[bindings]]
+source_id = "passage.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.christmas-handbooks-b-octave-4-december-28-taking-milk"
+loci = ["Octave IV, December 28, Jesus taking Milk, printed pp. 246-248"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:116692ec3f26824a0235a26bd93f5354e3bfc1dc152cc16e8718dc354ab34071"
+claim_keys = ["c20-79-alphonsus-meditations", "c90-134-daily-readings-alphonsus-sentences", "c90-q149-soon-jesus-swathed-looked-took"]
+context = "The Incarnation, Birth and Infancy of Jesus Christ; or, The Mysteries of the Faith (Centenary Edition, vol. IV), second edition. Quoted or relied on in 20-a-rule-for-the-twelve-days, 90-daily-readings (3 audit rows); first: Alphonsus meditations"
+
+[[bindings]]
+source_id = "passage.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.christmas-handbooks-b-octave-5-december-29-lying-on-the-straw"
+loci = ["Octave V, December 29, Jesus lying on the Straw, printed pp. 248-251"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:4124f70c221662097332069f8e5e52f4882fa62401bdfae0dbc0607281a94bf3"
+claim_keys = ["c20-79-alphonsus-meditations", "c90-134-daily-readings-alphonsus-sentences", "c90-q155-jesus-born-stable-bethlehem-poor"]
+context = "The Incarnation, Birth and Infancy of Jesus Christ; or, The Mysteries of the Faith (Centenary Edition, vol. IV), second edition. Quoted or relied on in 20-a-rule-for-the-twelve-days, 90-daily-readings (3 audit rows); first: Alphonsus meditations"
+
+[[bindings]]
+source_id = "passage.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.christmas-handbooks-b-octave-6-december-30-sleeping"
+loci = ["Octave VI, December 30, Jesus sleeping, printed pp. 251-253"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:92303bd063ff9b0cabd0cc2f202fe34202cc6d12843b4ebd14390e91ed694a40"
+claim_keys = ["c20-79-alphonsus-meditations", "c90-134-daily-readings-alphonsus-sentences", "c90-q161-sleep-jesus-differed-very-much"]
+context = "The Incarnation, Birth and Infancy of Jesus Christ; or, The Mysteries of the Faith (Centenary Edition, vol. IV), second edition. Quoted or relied on in 20-a-rule-for-the-twelve-days, 90-daily-readings (3 audit rows); first: Alphonsus meditations"
+
+[[bindings]]
+source_id = "passage.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.christmas-handbooks-b-octave-7-december-31-weeping"
+loci = ["Octave VII, December 31, Jesus weeping, printed pp. 253-255"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:ea03811e4db8baa8cb13a093affefef35e491f26b3c950b92c1157f162618a42"
+claim_keys = ["c20-79-alphonsus-meditations", "c90-134-daily-readings-alphonsus-sentences", "c90-q167-tears-infant-jesus-were-very"]
+context = "The Incarnation, Birth and Infancy of Jesus Christ; or, The Mysteries of the Faith (Centenary Edition, vol. IV), second edition. Quoted or relied on in 20-a-rule-for-the-twelve-days, 90-daily-readings (3 audit rows); first: Alphonsus meditations"
+
+[[bindings]]
+source_id = "passage.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.christmas-handbooks-b-octave-8-january-1-name-of-jesus"
+loci = ["Octave VIII, January 1, The Name of Jesus, printed pp. 255-258"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:1109a041aadc27f2806e715a2ceb4460413591f4f05c135661f7f889391e4aee"
+claim_keys = ["c20-79-alphonsus-meditations", "c90-134-daily-readings-alphonsus-sentences", "c90-q173-name-jesus-divine-name-announced"]
+context = "The Incarnation, Birth and Infancy of Jesus Christ; or, The Mysteries of the Faith (Centenary Edition, vol. IV), second edition. Quoted or relied on in 20-a-rule-for-the-twelve-days, 90-daily-readings (3 audit rows); first: Alphonsus meditations"
+
+[[bindings]]
+source_id = "passage.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.christmas-handbooks-b-octave-9-january-2-solitude-in-the-stable"
+loci = ["Octave IX, January 2, The Solitude of Jesus in the Stable, printed pp. 258-260"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:6bc5868de664c09aa2aeab00f2785bcb399986ccc00e98727a3017febb7245e2"
+claim_keys = ["c20-79-alphonsus-meditations", "c29-105-attribution-setting-quotation-alphonsus-ix", "c29-q105-jesus-chose-birth-stable-bethlehem", "c90-134-daily-readings-alphonsus-sentences", "c90-q179-silence-other-infants-impotence-jesus"]
+context = "The Incarnation, Birth and Infancy of Jesus Christ; or, The Mysteries of the Faith (Centenary Edition, vol. IV), second edition. Quoted or relied on in 20-a-rule-for-the-twelve-days, 29-the-sick-the-grieving-and-the-alone, 90-daily-readings (5 audit rows); first: Alphonsus meditations"
+
+[[bindings]]
+source_id = "passage.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.christmas-handbooks-b-octave-10-january-3-occupations-in-the-stable"
+loci = ["Octave X, January 3, The Occupations of the Infant Jesus in the Stable of Bethlehem, printed pp. 261-263"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:9b4946f0333609e2a362ea77d695a99e2601b8aefcad0b5b7ba1bd0ade07e8dd"
+claim_keys = ["c20-79-alphonsus-meditations", "c90-134-daily-readings-alphonsus-sentences", "c90-q185-there-two-principal-occupations-solitary"]
+context = "The Incarnation, Birth and Infancy of Jesus Christ; or, The Mysteries of the Faith (Centenary Edition, vol. IV), second edition. Quoted or relied on in 20-a-rule-for-the-twelve-days, 90-daily-readings (3 audit rows); first: Alphonsus meditations"
+
+[[bindings]]
+source_id = "passage.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.christmas-handbooks-b-octave-11-january-4-poverty"
+loci = ["Octave XI, January 4, The Poverty of the Infant Jesus, printed pp. 263-265"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:1e8d1d1b2cf9cb1bf556331daa95d4e67342dcf72a017117167123df8d0a082f"
+claim_keys = ["c20-79-alphonsus-meditations", "c90-134-daily-readings-alphonsus-sentences", "c90-q191-o-god-would-feel-compassion"]
+context = "The Incarnation, Birth and Infancy of Jesus Christ; or, The Mysteries of the Faith (Centenary Edition, vol. IV), second edition. Quoted or relied on in 20-a-rule-for-the-twelve-days, 90-daily-readings (3 audit rows); first: Alphonsus meditations"
+
+[[bindings]]
+source_id = "passage.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.christmas-handbooks-b-octave-12-january-5-abasement"
+loci = ["Octave XII, January 5, The Abasement of Jesus, printed pp. 265-267"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:46dde31d375c4cc253db6a2d24dd1f82733e539d33b461728af10781df6c184a"
+claim_keys = ["c20-79-alphonsus-meditations", "c39-28-attribution-setting-quotation-alphonsus-xii", "c39-q29-creature-small-weak-afflicted-servant", "c39-q32-besides-son-god-having-become", "c39-q44-sweetest-jesus-permit-separate-myself", "c90-134-daily-readings-alphonsus-sentences", "c90-q197-eternal-word-descends-earth-save"]
+context = "The Incarnation, Birth and Infancy of Jesus Christ; or, The Mysteries of the Faith (Centenary Edition, vol. IV), second edition. Quoted or relied on in 20-a-rule-for-the-twelve-days, 39-toward-the-epiphany, 90-daily-readings (7 audit rows); first: Alphonsus meditations"
+
+[[bindings]]
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-lexical-resume-20261025-lexical46-publish-nativitate-domini-octave--dawn--collect--all--1"
+loci = ["Christmas The Second or Day-Break Mass, own Prayer printed140–141.; printed pp. 140-141; PDF 141,142"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-10-25"
+source_fingerprint = "sha256:7de7dbd9902ae5de375bb0482be6e4f41702ff51f83f6b6d40049d7c9d357fa2"
+claim_keys = ["c20-88-dawn-collect-english", "c20-q88-filled-new-light-thine-incarnate", "c31-q57-grant-beseech-o-almighty-god", "c31-59-dawn-collect", "c92-q86-grant-beseech-o-almighty-god", "c92-143-appendix-b-texts-grants-collects"]
+context = "The New Roman Missal in Latin and English, revised edition. Quoted or relied on in 20-a-rule-for-the-twelve-days, 31-dawn-and-day, 92-prayers (6 audit rows); first: The dawn Collect English"
+
+[[bindings]]
+source_id = "passage.francis-de-sales.lettres.mackey-persons-in-the-world-benziger-undated.christmas-handbooks-b-book-6-letter-1-to-chantal-nativity"
+loci = ["Book VI (Various Letters), letter I, To Madame de Chantal, On the Feast of our Lord's Nativity, undated, printed pp. 245-247"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:7bc2ac2ff7942e9941a5e0ded0bc8b052e50b5da30c32decfe07964e1ebf8160"
+claim_keys = ["c20-q119-pray-repose-quietly-can-near", "c20-124-attribution-setting-quotation-sales-nativity"]
+context = "Library of St. Francis de Sales. I.—Letters to Persons in the World. Quoted or relied on in 20-a-rule-for-the-twelve-days (2 audit rows); first: Quotes “I pray you, repose as quietly as you can near this little child: he will not cease loving  …”"
+
+[[bindings]]
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-christmas-one-christmas-day-one-20261023-publish-nativitate-domini-octave--day--collect--all--1"
+loci = ["Christmas The Third Mass heading printed143; own Prayer printed144.; printed pp. 143-144; PDF 144,145"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-10-23"
+source_fingerprint = "sha256:c3204da6605ea93831c75bb5fbef2ef64d5ef578a4761300872b27a1912f46d6"
+claim_keys = ["c20-136-table-collects", "c31-q113-grant-beseech-o-almighty-god", "c31-115-day-collect", "c92-q97-grant-beseech-o-almighty-god", "c92-143-appendix-b-texts-grants-collects"]
+context = "The New Roman Missal in Latin and English, revised edition. Quoted or relied on in 20-a-rule-for-the-twelve-days, 31-dawn-and-day, 92-prayers (5 audit rows); first: The table: Collects"
+
+[[bindings]]
+source_id = "passage.catholic-church.breviarium-romanum.blackwood-bute-winter-1908.advent-primer-alma-redemptoris-mater"
+loci = ["Psalter, Compline, first of the Four Antiphons of the Blessed Virgin Mary (Alma Redemptoris Mater, 'Maiden! Mother of Him Who redeemed us'), with Verse, Answer and Prayer for Advent and for Christmastide; printed pp. 210-211"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-18"
+source_fingerprint = "sha256:84ddcfd985f80bfeaa9fc123ed8c251e59a63b47ec5712f804388e5bb9df5af5"
+claim_keys = ["c20-136-table-collects", "c37-50-collect", "c37-50-alma-prayer", "c92-q34-maiden-mother-him-redeemed-us", "c92-q40-verse-after-delivery-still-remainest", "c92-143-appendix-b-texts-grants-collects", "c92-q163-english-prayer-after-alma-redemptoris"]
+context = "The Roman Breviary, translated by John, Marquess of Bute, new edition for use in England, volume I: Winter. Quoted or relied on in 20-a-rule-for-the-twelve-days, 37-the-octave-day, 92-prayers (7 audit rows); first: The table: Collects"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-57-philippians-4ff760a7"
+loci = ["Phil.2.5-11", "Phil.2.10", "Phil.2.5"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:54e63d9ca96234397f0c14d3931dc07c142fc0ee3372786d16091c899ccc0632"
+claim_keys = ["c20-146-table-luke-phil-phil", "c20-q167-name-jesus", "c20-q168-every-knee-should-bow", "c38-q23-name-jesus-every-knee-should", "c38-39-phil-acts-luke-matthew", "c90-q56-let-mind-also-christ-jesus"]
+context = "The Bible, Douay-Rheims, Complete: the Challoner revision, Project Gutenberg eBook 1581. Quoted or relied on in 20-a-rule-for-the-twelve-days, 38-the-holy-name, 90-daily-readings (6 audit rows); first: The table: Luke 2:15–20, Phil 2:5–11 and Phil 2:10"
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.sermons-of-st-bernard-on-advent-and-christmas.1909-london-washbourne.christmas-handbooks-bernard-holy-name-oil"
+loci = ["Bernard of Clairvaux, Super Cantica XV (the Holy Name as oil: light, food, medicine)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:1466bb4cdebf2defe4a11b6a60ec0fab8288e52673e813fa112514873626bfe5"
+claim_keys = ["c20-152-table-bernard-sc"]
+context = "Sermons of St. Bernard on Advent & Christmas (London: R. & T. Washbourne, 1909). Quoted or relied on in 20-a-rule-for-the-twelve-days (1 audit row); first: The table: Bernard SC 15"
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.sermons-of-st-bernard-on-advent-and-christmas.1909-london-washbourne.christmas-handbooks-bernard-holy-name-food"
+loci = ["Bernard of Clairvaux, Super Cantica XV (the Holy Name as food: Jesus is honey to the mouth)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:101d8de3656ec22a2ba6fc540b752fe23dd0306ec3b66a3294fc3134a6b92000"
+claim_keys = ["c20-152-table-bernard-sc", "c38-q68-food-soul-unsavoury-if-oil", "c38-80-attribution-setting-quotation-bernard"]
+context = "Sermons of St. Bernard on Advent & Christmas (London: R. & T. Washbourne, 1909). Quoted or relied on in 20-a-rule-for-the-twelve-days, 38-the-holy-name (3 audit rows); first: The table: Bernard SC 15"
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.sermons-of-st-bernard-on-advent-and-christmas.1909-london-washbourne.christmas-handbooks-bernard-holy-name-medicine"
+loci = ["Bernard of Clairvaux, Super Cantica XV (the Holy Name as medicine)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:08ead3ca8b18f981fabe95307b8f1b327e0e037366e2ff674b8968a0f7a1d008"
+claim_keys = ["c20-152-table-bernard-sc", "c38-q79-if-there-anyone-overwhelmed-sorrow", "c38-80-attribution-setting-quotation-bernard"]
+context = "Sermons of St. Bernard on Advent & Christmas (London: R. & T. Washbourne, 1909). Quoted or relied on in 20-a-rule-for-the-twelve-days, 38-the-holy-name (3 audit rows); first: The table: Bernard SC 15"
+
+[[bindings]]
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-09-03.octava-nativitatis-domini-collect"
+loci = ["octava-nativitatis-domini, Collect; editorial-projection artifact physical lines 6-9; antecedent Pustet Ratisbon 1862, whole-book text layer lines 16593-16605 (that book's page images are registered storage=remote and were not available to this lane; every 1862 reading here rests on the text layer alone); target printed p. 33, no. 227; artifact PDF p. 114 (marginal number read on the page image)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-09-03"
+source_fingerprint = "sha256:9c4b45c488011abc428f7f6dd0915f79268f01e7922a3672ab33f8d45b1e65b3"
+claim_keys = ["c20-q159-deus-salutis-aeternae", "c22-q75-deus-salutis-aeternae", "c37-50-collect", "c37-q51-deus-salutis-aeternae", "c90-q48-deus-salutis-aeternae", "c92-143-appendix-b-texts-grants-collects", "c92-q159-deus-salutis-aeternae-beatae-mariae"]
+context = "Roman 1962 Latin Proper Editorial Projection, 3 September 2026. Quoted or relied on in 20-a-rule-for-the-twelve-days, 22-mass-and-office, 37-the-octave-day, 90-daily-readings, 92-prayers (7 audit rows); first: Quotes “Deus, qui salutis aeternae”"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-50-john-27b8f3ed"
+loci = ["John.1.14", "John.1.1", "John.19.25-27", "John.21.20", "John.21.24", "John.21.19"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4498ea55e49e3577649969ed0bcf456423b8aec2f9edda55586c37190dfe77a4"
+claim_keys = ["c20-q164-word-made-flesh", "c22-57-three-masses-incipits-epistles-gospels", "c30-q91-word-made-flesh", "c31-68-isaias-john", "c31-q70-beginning-word-word-god-word", "c33-4-mother-lord-gave-into-john", "c33-21-john", "c33-q22-disciple-jesus-loved-also-leaned", "c33-q24-disciple-giveth-testimony-these-things", "c33-q40-beginning-word", "c35-q34-beginning-word", "c90-q38-when-had-said-saith-him"]
+context = "The Bible, Douay-Rheims, Complete: the Challoner revision, Project Gutenberg eBook 1581. Quoted or relied on in 20-a-rule-for-the-twelve-days, 22-mass-and-office, 30-the-holy-night, 31-dawn-and-day, 33-st-john, 35-sunday-within-the-octave, 90-daily-readings (12 audit rows); first: Quotes “The Word was made flesh”"
+
+[[bindings]]
+source_id = "passage.holy-see.raccolta.english-st-john-1910.christmas-handbooks-b-devotion-to-the-holy-name"
+loci = ["no. 55 Devotion to the Holy Name, printed p. 50"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:2a7d756b226c1dc8bd538a1af220493b70524a0ceb5e32dd36829381cab16037"
+claim_keys = ["c20-167-table-holy-name-devotion", "c38-123-devotion", "c38-q124-may-holy-name-jesus-infinitely", "c92-q412-may-holy-name-jesus-infinitely", "c92-462-appendix-b-texts-grants-records"]
+context = "The Raccolta, or Collection of Indulgenced Prayers & Good Works, by Ambrose St John: The 1910 Edition. Quoted or relied on in 20-a-rule-for-the-twelve-days, 38-the-holy-name, 92-prayers (5 audit rows); first: The table: Holy Name devotion"
+
+[[bindings]]
+source_id = "passage.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.christmas-handbook-1962-pustet-christmas-first-vespers-rex-pacificus"
+loci = ["In Nativitate Domini / In I. Vesperis / Antiph. 1-2 (Rex pacificus), printed p. 177"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:8d445f4501caeb9c419615f37216e0c8822d2ab672539a7d3e364d01b6c15dec"
+claim_keys = ["c22-5-rex-pacificus", "c30-13-antiphons-first-vespers", "c30-q14-rex-pacificus-magnificatus-cujus-vultum", "c30-q15-king-peace-magnified-whose-face", "c30-q17-magnificatus-rex-pacificus-super-omnes", "c30-q18-king-peace-magnified-above-kings"]
+context = "Breviarium Romanum, editio prima post typicam, pars hiemalis. Quoted or relied on in 22-mass-and-office, 30-the-holy-night (6 audit rows); first: *Rex pacificus*"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.christmas-handbook-1962-hist-octave-titles-ranks-stations"
+loci = ["Proprium de tempore: Die 26 decembris, printed p. 23 (PDF 104); Die 27 decembris, p. 25 (PDF 106); Die 28 decembris, p. 27 (PDF 108); Die 29 decembris, p. 29 (PDF 110); Die 30 and 31 decembris, p. 31 (PDF 112); Die 1 ianuarii, p. 33 (PDF 114); headings, ranks and stations"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:6789af53e82728675b498e8235415c24005ed46e2958b22ded5ab6b73ce63ff8"
+claim_keys = ["c22-25-december-puer-natus-dawn-readings", "c22-25-sunday-commemorations", "c22-41-january-class", "c32-2-station-sederunt", "c33-3-station-st-mary-major", "c34-13-station-st-paul-s", "c35-3-placement-commemorations", "c36-1-december-mass-matins", "c36-40-thomas-commemoration", "c36-40-silvester-commemoration-vespers-december", "c37-6-name-rank", "c37-7-station", "c95-35-scope-appendix-worked-year-route"]
+context = "Missale Romanum, editio typica. Quoted or relied on in 22-mass-and-office, 32-st-stephen, 33-st-john, 34-holy-innocents, 35-sunday-within-the-octave, 36-the-turn-of-the-year, 37-the-octave-day, 95-scope (13 audit rows); first: 29–31 December, *Puer natus est* with the dawn readings and commemorations"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rg-17"
+loci = ["aas-52-p-598-599-rubricae-generales-n-17"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:536faf5d50fc52efd131bb4dd54bd5d9cce6f6ce86555278108ec5aa8860fd03"
+claim_keys = ["c22-25-sunday-commemorations", "c22-44-holy-name", "c35-3-placement-commemorations", "c38-6-placement-sunday-rights", "c38-25-holy-name-mass-introit-nomine", "c39-12-one-days-january-always-feast", "c39-19-st-telesphorus-commemorated-lauds-low", "c39-70-books-january-feria-christmastide-unless", "c90-16-daily-readings-route-table-derived"]
+context = "Acta Apostolicae Sedis, volume 52. Relied on in 22-mass-and-office, 35-sunday-within-the-octave, 38-the-holy-name, 39-toward-the-epiphany, 90-daily-readings (9 audit rows); first: The Sunday and its commemorations"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-n-30"
+loci = ["aas-52-p-601-rubricae-generales-n-30"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-18"
+source_fingerprint = "sha256:8a50c0d4b964cd724e7c7fce70ecd5ddb82e3e4b07a355d8465e448e6d4c1371"
+claim_keys = ["c22-25-sunday-commemorations", "c35-3-placement-commemorations", "c90-16-daily-readings-route-table-derived"]
+context = "Acta Apostolicae Sedis, volume 52. Relied on in 22-mass-and-office, 35-sunday-within-the-octave, 90-daily-readings (3 audit rows); first: The Sunday and its commemorations"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rg-111-b-d"
+loci = ["aas-52-p-615-616-rubricae-generales-n-111-b-d"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:644072e57e2e4f89cfd0d82113d8561dd1a4aefd564dfa7f0d44e89c44b9f245"
+claim_keys = ["c22-28-ordinary-commemorations-lauds-conventual-mass", "c36-40-thomas-commemoration", "c39-19-st-telesphorus-commemorated-lauds-low"]
+context = "Acta Apostolicae Sedis, volume 52. Relied on in 22-mass-and-office, 36-the-turn-of-the-year, 39-toward-the-epiphany (3 audit rows); first: Ordinary commemorations at Lauds, the conventual Mass and low Masses; none at a sung parish Mass"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rg-112-a-c"
+loci = ["aas-52-p-616-rubricae-generales-n-112-a-c"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:3679e2195c339e8d3145eff069fdf0f8721c0fa2c06cd2dcade608bf1f195bf3"
+claim_keys = ["c22-28-ordinary-commemorations-lauds-conventual-mass", "c36-40-thomas-commemoration"]
+context = "Acta Apostolicae Sedis, volume 52. Relied on in 22-mass-and-office, 36-the-turn-of-the-year (2 audit rows); first: Ordinary commemorations at Lauds, the conventual Mass and low Masses; none at a sung parish Mass"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rg-115-a-c"
+loci = ["aas-52-p-616-rubricae-generales-n-115-a-c"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:f85858c4823838a89d609774dd2a0697d764c54aafd6c00d9ee9a5fa8d2060a2"
+claim_keys = ["c22-28-ordinary-commemorations-lauds-conventual-mass", "c36-40-thomas-commemoration"]
+context = "Acta Apostolicae Sedis, volume 52. Relied on in 22-mass-and-office, 36-the-turn-of-the-year (2 audit rows); first: Ordinary commemorations at Lauds, the conventual Mass and low Masses; none at a sung parish Mass"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rg-78"
+loci = ["aas-52-p-608-rubricae-generales-n-78"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:6d3536f45d749d58b600ed7b1a9ed9a4a7aeddce4699f59d8bb942e145188bc4"
+claim_keys = ["c22-46-saturday-vultum-tuum-preface-lady", "c39-70-books-january-feria-christmastide-unless"]
+context = "Acta Apostolicae Sedis, volume 52. Relied on in 22-mass-and-office, 39-toward-the-epiphany (2 audit rows); first: Saturday: *Vultum tuum*, Preface of Our Lady, no Creed:, T-R"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rgmr-495"
+loci = ["aas-52-p-679-rubricae-generales-missalis-n-495"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:86c758ae97f800a670209e14e59d444fdecab74e7899a58c0420e9c424f1a810"
+claim_keys = ["c22-46-saturday-vultum-tuum-preface-lady"]
+context = "Acta Apostolicae Sedis, volume 52. Relied on in 22-mass-and-office (1 audit row); first: Saturday: *Vultum tuum*, Preface of Our Lady, no Creed:, T-R"
+
+[[bindings]]
+source_id = "passage.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.advent-primer-20261119-christmas-matins-invitatory-and-first-nocturn-incipits"
+loci = ["In Nativitate Domini / Ad Matutinum / invitatory and hymn rubric (printed p. 178); In I. Nocturno, lessons i-iii headings and incipits (pp. 180-181)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-19"
+source_fingerprint = "sha256:292079ba56bd3f7b57f7134bde3ea866bfbda1dbbdabab9c53bf243a99e52e70"
+claim_keys = ["c22-51-office-invitatory", "c22-53-office-lessons-ix", "c22-q53-christus-natus-nobis-venite-adoremus", "c22-q54-christ-born-us-come-let", "c30-26-isaias-first-lesson"]
+context = "Breviarium Romanum, editio prima post typicam, pars hiemalis. Quoted or relied on in 22-mass-and-office, 30-the-holy-night (5 audit rows); first: Office: Invitatory"
+
+[[bindings]]
+source_id = "passage.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.advent-primer-20261119-christmas-matins-lessons-8-9-headings-incipits"
+loci = ["In Nativitate Domini / Ad Matutinum / In III. Nocturno / Lectiones viii (Ambrose) and ix (Augustine): headings and incipits, printed pp. 187-188"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-19"
+source_fingerprint = "sha256:85e0c4aec13adae2a0caf558cc166fa414d00bed1c177114f3bfba0f7efaf349"
+claim_keys = ["c22-53-office-lessons-ix", "c22-q58-see-beginning-church-rises", "c22-q58-videte-ecclesiae-surgentis-exordium", "c31-74-attribution-setting-quotation-augustine-lesson", "c31-q76-ne-vile-aliquid-putares-quale", "c31-q77-lest-should-think-something-cheap"]
+context = "Breviarium Romanum, editio prima post typicam, pars hiemalis. Quoted or relied on in 22-mass-and-office, 31-dawn-and-day (6 audit rows); first: Office: Lessons i–ix"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-21-psalms-578f023d"
+loci = ["Ps.2.7", "Ps.118.23", "Ps.8.3", "Ps.97.1"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:04b581584ed78f861cef34251b2da71ddc94429cd7228ea8cc6585a2aa4a5a41"
+claim_keys = ["c22-57-three-masses-incipits-epistles-gospels", "c30-54-psalm", "c30-q56-art-son-day-have-begotten", "c32-q4-princes-sat-spoke-against", "c32-5-psalm-matthew", "c34-8-matthew-psalm-apocalypse", "c34-q10-out-mouth-infants-sucklings-hast", "c90-q46-sing-ye-lord-new-canticle"]
+context = "The Bible, Douay-Rheims, Complete: the Challoner revision, Project Gutenberg eBook 1581. Quoted or relied on in 22-mass-and-office, 30-the-holy-night, 32-st-stephen, 34-holy-innocents, 90-daily-readings (8 audit rows); first: Three Masses: incipits, Epistles and Gospels:,; Psalm 2:7, Titus 2:11, John 1:14"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-63-titus-cc381a3c"
+loci = ["Tit.2.11", "Tit.2.11-13", "Tit.3.4-5", "Tit.3.4"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1330502f1896cc0458d28128af9456d217f8846e1f00063d1737b59362987818"
+claim_keys = ["c22-57-three-masses-incipits-epistles-gospels", "c30-q72-grace-god-saviour-hath-appeared", "c30-76-titus-luke", "c31-28-titus", "c31-q30-when-goodness-kindness-god-saviour", "c90-q44-when-goodness-kindness-god-saviour"]
+context = "The Bible, Douay-Rheims, Complete: the Challoner revision, Project Gutenberg eBook 1581. Quoted or relied on in 22-mass-and-office, 30-the-holy-night, 31-dawn-and-day, 90-daily-readings (6 audit rows); first: Three Masses: incipits, Epistles and Gospels:,; Psalm 2:7, Titus 2:11, John 1:14"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rgbr-175"
+loci = ["aas-52-p-629-rubricae-generales-breviarii-n-175"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:0ca1132b12130889496b0a7243cf2dea55d89e964553ba1b26b5dec77248c16b"
+claim_keys = ["c22-61-office-rgbr", "c36-1-december-mass-matins", "c36-40-silvester-commemoration-vespers-december", "c95-31-scope-appendix-rubrics-history-cited"]
+context = "Acta Apostolicae Sedis, volume 52. Relied on in 22-mass-and-office, 36-the-turn-of-the-year, 95-scope (4 audit rows); first: Office: RGBR 175"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rgbr-237"
+loci = ["aas-52-p-637-rubricae-generales-breviarii-n-237-c-d-e-g"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:dda3a470b76247d950c618eeb917aa777dbe43e6f573b9d07cbc940d1a1db3c9"
+claim_keys = ["c22-64-office-te-deum", "c34-105-red-te-deum-gloria-alleluia"]
+context = "Acta Apostolicae Sedis, volume 52. Relied on in 22-mass-and-office, 34-holy-innocents (2 audit rows); first: Office: Te Deum"
+
+[[bindings]]
+source_id = "passage.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.advent-primer-20261118-alma-redemptoris-christmastide-change"
+loci = ["Ad Completorium / Alma Redemptoris / A I. Vesp. Nativ. Domini: versicle Post partum and Oratio Deus qui salutis, printed p. 131"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-18"
+source_fingerprint = "sha256:09f618bc536fe51936a674b3d8fdad521f5486bef8a2c924548631d8c77a0835"
+claim_keys = ["c22-71-alma-unchanged-christmastide-versicle-prayer", "c22-q74-post-partum-virgo-inviolata-permansisti", "c37-50-alma-prayer", "c92-q24-v-post-partum-virgo-inviolata", "c92-143-appendix-b-texts-grants-collects"]
+context = "Breviarium Romanum, editio prima post typicam, pars hiemalis. Quoted or relied on in 22-mass-and-office, 37-the-octave-day, 92-prayers (5 audit rows); first: *Alma*, unchanged, with its Christmastide versicle and prayer"
+
+[[bindings]]
+source_id = "passage.third-plenary-council-of-baltimore.manual-of-prayers.new-york-catholic-publication-society-1889.christmas-handbooks-b-alma-redemptoris-christmastide-versicle-and-prayer"
+loci = ["Evening Prayers / Alma Redemptoris Mater, From Christmas day to the Purification: versicle Post partum and prayer Deus, qui salutis aeternae, printed p. 77"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:8dc37d2d65e5e9d6bf62be9349079b76f6aa0873ff0470833763aab5566ff984"
+claim_keys = ["c22-q74-after-child-birth-didst-remain", "c22-q74-post-partum-virgo-inviolata-permansisti"]
+context = "A Manual of Prayers for the Use of the Catholic Laity (New York: The Catholic Publication Society Co.; London: Burns & Oates, 1889). Quoted or relied on in 22-mass-and-office (2 audit rows); first: Quotes “After child-birth thou didst remain a pure virgin”"
+
+[[bindings]]
+source_id = "passage.thomas-of-celano.lives-of-s-francis-of-assisi.english-howell-1908.christmas-handbooks-b-second-life-151-christmas"
+loci = ["Second Life, ch. CLI, sections 199-200, printed pp. 327-328"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:805e3b976ada801b113684124c33af4d6373c63ffb28ac806eaa337525e63dd0"
+claim_keys = ["c24-q7-when-there-talk-eating-flesh", "c24-q97-poor-hungry-feasted-rich-oxen", "c24-q99-day-such-high-festival-little", "c24-100-attribution-setting-quotation-celano-ii", "c24-100-celano-larks-bread-ground"]
+context = "The Lives of S. Francis of Assisi by Brother Thomas of Celano, translated by A. G. Ferrers Howell. Quoted or relied on in 24-feasting-and-fasting (5 audit rows); first: Quotes “When there was a talk of not eating flesh, because it was a Friday, he answered brother Mo …”"
+
+[[bindings]]
+source_id = "passage.catholic-church.codex-iuris-canonici-1917.vatican-polyglot-1918.christmas-handbook-1962-law-canon-1247-paragraphs-1-3"
+loci = ["canon-1247"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:279531e77240f30ed7541f38348f157c8654f0e5dc8398b1b8d3bebed2d7c717"
+claim_keys = ["c24-21-law-holy-days", "c37-98-holy-day-under", "c95-98-scope-appendix-cited"]
+context = "Codex Iuris Canonici — Typis Polyglottis Vaticanis printing, 1918. Relied on in 24-feasting-and-fasting, 37-the-octave-day, 95-scope (3 audit rows); first: Law of 1962: Holy days"
+
+[[bindings]]
+source_id = "passage.third-plenary-council-of-baltimore.manual-of-prayers.new-york-catholic-publication-society-1889.fasting-and-abstinence-days"
+loci = ["pp. 18-19"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-18"
+source_fingerprint = "sha256:b007b8372517b67123a6c9222577952b8d4664af39189d286a272e6a7803af16"
+claim_keys = ["c24-26-law-manual", "c24-q28-when-friday-happens-christmas-day", "c95-98-scope-appendix-cited"]
+context = "A Manual of Prayers for the Use of the Catholic Laity (New York: The Catholic Publication Society Co.; London: Burns & Oates, 1889). Quoted or relied on in 24-feasting-and-fasting, 95-scope (3 audit rows); first: Law of 1962: Manual 1889"
+
+[[bindings]]
+source_id = "passage.catholic-church.codex-iuris-canonici-1917.vatican-polyglot-1918.canon-1252-paragraph-1"
+loci = ["canon-1252"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-19"
+source_fingerprint = "sha256:ea3a4c2a9d5292f0142702f3014b3a9ab247449c43f574e76ce81c2a25dada03"
+claim_keys = ["c24-31-law-fridays-vigil-cessation", "c95-98-scope-appendix-cited"]
+context = "Codex Iuris Canonici — Typis Polyglottis Vaticanis printing, 1918. Relied on in 24-feasting-and-fasting, 95-scope (2 audit rows); first: Law of 1962: Fridays, the Vigil and cessation"
+
+[[bindings]]
+source_id = "passage.catholic-church.codex-iuris-canonici-1917.vatican-polyglot-1918.canon-1252-paragraph-2"
+loci = ["canon-1252"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-18"
+source_fingerprint = "sha256:da2d00c131442cc9f63a3e7210e5f6117d23fe531a961834d53b070ebcb71ece"
+claim_keys = ["c24-31-law-fridays-vigil-cessation", "c95-98-scope-appendix-cited"]
+context = "Codex Iuris Canonici — Typis Polyglottis Vaticanis printing, 1918. Relied on in 24-feasting-and-fasting, 95-scope (2 audit rows); first: Law of 1962: Fridays, the Vigil and cessation"
+
+[[bindings]]
+source_id = "passage.catholic-church.codex-iuris-canonici-1917.vatican-polyglot-1918.canon-1252-paragraph-4"
+loci = ["canon-1252"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-18"
+source_fingerprint = "sha256:18a54206ee3e97b4aa0220a52164f9afa4baacfd7352798088f63b5075f4c33e"
+claim_keys = ["c24-31-law-fridays-vigil-cessation", "c95-98-scope-appendix-cited"]
+context = "Codex Iuris Canonici — Typis Polyglottis Vaticanis printing, 1918. Relied on in 24-feasting-and-fasting, 95-scope (2 audit rows); first: Law of 1962: Fridays, the Vigil and cessation"
+
+[[bindings]]
+source_id = "passage.acta-papal-archives.aas.051.1959-acta-aas-051.sacra-congregatio-concilii-decretum-1959-12-03"
+loci = ["aas-51-p-918-sacra-congregatio-concilii-decretum-1959-12-03"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-18"
+source_fingerprint = "sha256:e493aab71cd14b9ad673e7a4dadf4f40638765f340c4df2394db89dc77edcdfd"
+claim_keys = ["c24-33-law-faculty", "c95-98-scope-appendix-cited"]
+context = "Acta Apostolicae Sedis — source witness aas.051. Relied on in 24-feasting-and-fasting, 95-scope (2 audit rows); first: Law of 1962: 1959 faculty"
+
+[[bindings]]
+source_id = "passage.catholic-church.codex-iuris-canonici-1917.vatican-polyglot-1918.christmas-handbook-1962-law-canon-1254"
+loci = ["canon-1254"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:8f7832d96b31440b73890a01e811a5624c96f3f94e68b64ae34c0096b5442f73"
+claim_keys = ["c24-37-law-ages-fast", "c95-98-scope-appendix-cited"]
+context = "Codex Iuris Canonici — Typis Polyglottis Vaticanis printing, 1918. Relied on in 24-feasting-and-fasting, 95-scope (2 audit rows); first: Law of 1962: Ages and the fast"
+
+[[bindings]]
+source_id = "passage.catholic-church.codex-iuris-canonici-1917.vatican-polyglot-1918.christmas-handbook-1962-law-canon-1251-paragraph-1"
+loci = ["canon-1251"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:0a05bb3149ac7905b139008f3536eb0928b78056e0a63ce751cad12957020c62"
+claim_keys = ["c24-37-law-ages-fast", "c95-98-scope-appendix-cited"]
+context = "Codex Iuris Canonici — Typis Polyglottis Vaticanis printing, 1918. Relied on in 24-feasting-and-fasting, 95-scope (2 audit rows); first: Law of 1962: Ages and the fast"
+
+[[bindings]]
+source_id = "passage.papal.paul-vi.hf-p-vi-apc-19660217-paenitemini.2026-10-26-vatican-la.norm-ii"
+loci = ["norm-II"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-18"
+source_fingerprint = "sha256:d55039abbf6344b484331b6a420eb3afd8ed3799ef8743ee5fc5ff07bf7839bd"
+claim_keys = ["c24-44-paenitemini-kept-fasting-abstinence-only", "c24-49-law-now", "c95-97-paenitemini-norm-ii-abstinence-fridays", "c95-98-scope-appendix-cited"]
+context = "Paenitemini — Holy See la web delivery. Relied on in 24-feasting-and-fasting, 95-scope (4 audit rows); first: Paenitemini (1966) kept fasting with abstinence only on Ash Wednesday and Good Friday, so the Vigil fast ceased everywhere; the 1983 Code keeps the same two day"
+
+[[bindings]]
+source_id = "passage.catholic-church.codex-iuris-canonici-1983.latin-vatican-web-codex-2026-07-25.canon-1251"
+loci = ["canon-1251"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-18"
+source_fingerprint = "sha256:d325f9ff34d6ff32911a579a17c962e654e895031733930eb42de2252a6cf3d5"
+claim_keys = ["c24-44-paenitemini-kept-fasting-abstinence-only", "c24-49-law-now", "c24-52-under-code-friday-abstinence-yields", "c95-97-paenitemini-norm-ii-abstinence-fridays", "c95-98-scope-appendix-cited"]
+context = "Codex Iuris Canonici, Books I-V and VII — Vatican Latin web state. Relied on in 24-feasting-and-fasting, 95-scope (5 audit rows); first: Paenitemini (1966) kept fasting with abstinence only on Ash Wednesday and Good Friday, so the Vigil fast ceased everywhere; the 1983 Code keeps the same two day"
+
+[[bindings]]
+source_id = "passage.united-states-conference-of-catholic-bishops.pastoral-statement-on-penance-and-abstinence.english-usccb-web-wayback-2026-09-14.paragraph-17"
+loci = ["paragraph-17"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-18"
+source_fingerprint = "sha256:845b1014fdfd99b113ef10591b3f5e2be675b251a0df6188d5c8e9c7f770470e"
+claim_keys = ["c24-44-paenitemini-kept-fasting-abstinence-only", "c24-49-law-now", "c95-97-paenitemini-norm-ii-abstinence-fridays", "c95-98-scope-appendix-cited"]
+context = "Pastoral Statement on Penance and Abstinence - USCCB web presentation, Wayback capture 20260914081959. Relied on in 24-feasting-and-fasting, 95-scope (4 audit rows); first: Paenitemini (1966) kept fasting with abstinence only on Ash Wednesday and Good Friday, so the Vigil fast ceased everywhere; the 1983 Code keeps the same two day"
+
+[[bindings]]
+source_id = "passage.united-states-conference-of-catholic-bishops.pastoral-statement-on-penance-and-abstinence.english-usccb-web-wayback-2026-09-14.effective-date"
+loci = ["effective-date"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-18"
+source_fingerprint = "sha256:f82a0e0998a7e47b5bb526b28c6bb871a48af2feeaada3d75cd472b49a998435"
+claim_keys = ["c24-44-paenitemini-kept-fasting-abstinence-only", "c24-49-law-now", "c95-97-paenitemini-norm-ii-abstinence-fridays", "c95-98-scope-appendix-cited"]
+context = "Pastoral Statement on Penance and Abstinence - USCCB web presentation, Wayback capture 20260914081959. Relied on in 24-feasting-and-fasting, 95-scope (4 audit rows); first: Paenitemini (1966) kept fasting with abstinence only on Ash Wednesday and Good Friday, so the Vigil fast ceased everywhere; the 1983 Code keeps the same two day"
+
+[[bindings]]
+source_id = "passage.united-states-conference-of-catholic-bishops.pastoral-statement-on-penance-and-abstinence.english-usccb-web-wayback-2026-09-14.paragraph-24-25"
+loci = ["paragraph-24-25"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-18"
+source_fingerprint = "sha256:5cc4e47ae494d53a10f6c6a77e86c4ea74d3192b9de520aadbd34c6652e50a7a"
+claim_keys = ["c24-44-paenitemini-kept-fasting-abstinence-only", "c24-49-law-now", "c95-97-paenitemini-norm-ii-abstinence-fridays", "c95-98-scope-appendix-cited"]
+context = "Pastoral Statement on Penance and Abstinence - USCCB web presentation, Wayback capture 20260914081959. Relied on in 24-feasting-and-fasting, 95-scope (4 audit rows); first: Paenitemini (1966) kept fasting with abstinence only on Ash Wednesday and Good Friday, so the Vigil fast ceased everywhere; the 1983 Code keeps the same two day"
+
+[[bindings]]
+source_id = "passage.united-states-conference-of-catholic-bishops.pastoral-statement-on-penance-and-abstinence.english-usccb-web-wayback-2026-09-14.paragraph-22-23"
+loci = ["paragraph-22-23"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-18"
+source_fingerprint = "sha256:dc8aded0fa870528a5cf7e655ce2975a45e86c6d52923e08fd343a82b1cbabfe"
+claim_keys = ["c24-49-law-now", "c95-98-scope-appendix-cited"]
+context = "Pastoral Statement on Penance and Abstinence - USCCB web presentation, Wayback capture 20260914081959. Relied on in 24-feasting-and-fasting, 95-scope (2 audit rows); first: Law now"
+
+[[bindings]]
+source_id = "passage.united-states-conference-of-catholic-bishops.complementary-norm-canons-1252-1253.english-usccb-web-wayback-2026-04-17.norm"
+loci = ["norm"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-18"
+source_fingerprint = "sha256:c858cd425cec01f18c67989ef0b9761240824f5b7ea117f75930c6db53c5fc12"
+claim_keys = ["c24-49-law-now", "c95-97-paenitemini-norm-ii-abstinence-fridays", "c95-98-scope-appendix-cited"]
+context = "Complementary Norm: Canons 1252 and 1253, Observance of Fast and Abstinence - USCCB web presentation, Wayback capture 20260417130043. Relied on in 24-feasting-and-fasting, 95-scope (3 audit rows); first: Law now"
+
+[[bindings]]
+source_id = "passage.catholic-church.codex-iuris-canonici-1983.latin-vatican-web-codex-2026-07-25.canon-1246"
+loci = ["canon-1246"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-07-25"
+source_fingerprint = "sha256:08921b36f6148ab32e44fe8ad926455daa77931aa72de8b0d2bce11fef423d87"
+claim_keys = ["c24-49-law-now", "c24-52-under-code-friday-abstinence-yields", "c24-56-united-states-january-holy-day", "c95-98-scope-appendix-cited"]
+context = "Codex Iuris Canonici, Books I-V and VII — Vatican Latin web state. Relied on in 24-feasting-and-fasting, 95-scope (4 audit rows); first: Law now"
+
+[[bindings]]
+source_id = "passage.united-states-conference-of-catholic-bishops.complementary-norm-canon-1246.english-usccb-web-2026-12-09.christmas-handbook-pc-decree-1991"
+loci = ["general decree of 13 December 1991 and declaration of 17 November 1992"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:41a49900697f145d62edef8a016013e3900349edac3ee9ed7b08dbaec1a8c880"
+claim_keys = ["c24-52-under-code-friday-abstinence-yields", "c24-56-united-states-january-holy-day", "c95-106-present-law-us-decree-december"]
+context = "Canon 1246, §2 - Holy Days of Obligation - USCCB web presentation, retrieved 2026-12-09. Relied on in 24-feasting-and-fasting, 95-scope (3 audit rows); first: Under the 1983 Code Friday abstinence yields to a solemnity; Christmas Day and 1 January, the solemnity of Mary, Mother of God, are solemnities and holy days of"
+
+[[bindings]]
+source_id = "passage.catholic-church.calendarium-romanum-generale.latin-missale-romanum-typica-tertia-2002.complete-calendar"
+loci = ["complete-calendar"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-07-23"
+source_fingerprint = "sha256:202acb4b84ac611e8f4fe9254c52cb706d93ba755f67adc9c2eb086332604d37"
+claim_keys = ["c24-52-under-code-friday-abstinence-yields"]
+context = "Calendarium Romanum generale. Relied on in 24-feasting-and-fasting (1 audit row); first: Under the 1983 Code Friday abstinence yields to a solemnity; Christmas Day and 1 January, the solemnity of Mary, Mother of God, are solemnities and holy days of"
+
+[[bindings]]
+source_id = "passage.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2026.christmas-handbook-pc-collation-miscellaneous-note-4"
+loci = ["christmas-handbook-pc-collation-miscellaneous-note-4"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:7e042a97866814306114f712702a449cbd4bffea92e24bdec09d2e862f73881c"
+claim_keys = ["c24-56-united-states-january-holy-day", "c95-106-present-law-us-decree-december"]
+context = "Liturgical Calendar for the Dioceses of the United States of America - 2026. Relied on in 24-feasting-and-fasting, 95-scope (2 audit rows); first: In the United States 1 January is a holy day of obligation unless it falls on a Saturday or a Monday; in the State of Hawaii only Christmas and the Immaculate C"
+
+[[bindings]]
+source_id = "passage.nicene-and-post-nicene-fathers.series-2-volume-7.new-york-1894.christmas-handbooks-gregory-oration-38.4"
+loci = ["Gregory of Nazianzus, Oration XXXVIII.4"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:736a9112f8993e16aa8b96792394f5873b1935b8b9c0b20e4185fbbd36d63635"
+claim_keys = ["c24-q69-therefore-let-us-keep-feast", "c24-70-attribution-setting-quotation-nazianzen"]
+context = "NPNF Second Series, Volume VII: Cyril of Jerusalem, Gregory Nazianzen. Quoted or relied on in 24-feasting-and-fasting (2 audit rows); first: Quotes “Therefore let us keep the Feast, not after the manner of a heathen festival, but after a g …”"
+
+[[bindings]]
+source_id = "passage.nicene-and-post-nicene-fathers.series-2-volume-7.new-york-1894.christmas-handbooks-gregory-oration-38.5"
+loci = ["Gregory of Nazianzus, Oration XXXVIII.5"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:c8bb6c071ae44a1b29ce94ec12ba47bfe6a71f639b093647e9ef61e65b317785"
+claim_keys = ["c24-79-paraphrase-q", "c24-q79-while-others-hungry-want-made"]
+context = "NPNF Second Series, Volume VII: Cyril of Jerusalem, Gregory Nazianzen. Quoted or relied on in 24-feasting-and-fasting (2 audit rows); first: 38.5 paraphrase and Q"
+
+[[bindings]]
+source_id = "passage.nicene-and-post-nicene-fathers.series-2-volume-13.new-york-1898.christmas-handbooks-hymn-1-night-of-reconcilement"
+loci = ["Ephraim Syrus, Hymns on the Nativity, Hymn I"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:ea902915bc61457442b3121404fbe6e0a952124a77f5aed3ad0b1ddc94d7cc0a"
+claim_keys = ["c24-q87-day-pardoning-let-us-exact", "c24-90-attribution-setting-quotation-ephrem-hymn", "c24-q108-night-reconcilement-let-no-man"]
+context = "NPNF Second Series, Volume XIII: Gregory the Great (Part II), Ephraim Syrus, Aphrahat. Quoted or relied on in 24-feasting-and-fasting (3 audit rows); first: Quotes “In this day of pardoning let us not exact trespasses! In this day of gladnesses let us not …”"
+
+[[bindings]]
+source_id = "passage.catholic-church.codex-iuris-canonici-1917.vatican-polyglot-1918.christmas-handbook-1962-law-canon-821-paragraphs-1-3"
+loci = ["canon-821"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:3fffafcd040314016a68c2406c0b0385bc4894d35f9f6e29033014fa2f26e492"
+claim_keys = ["c26-7-c", "c95-98-scope-appendix-cited"]
+context = "Codex Iuris Canonici — Typis Polyglottis Vaticanis printing, 1918. Relied on in 26-communion, 95-scope (2 audit rows); first: c. 821 §§2–3"
+
+[[bindings]]
+source_id = "passage.catholic-church.codex-iuris-canonici-1917.vatican-polyglot-1918.christmas-handbook-1962-law-canon-858-paragraph-1"
+loci = ["canon-858"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:8efed20e71d56ef7ab73c97aa3cfa759e77c7bf618c804ce2170ebc8b6d30dd1"
+claim_keys = ["c26-10-fast-before", "c95-98-scope-appendix-cited"]
+context = "Codex Iuris Canonici — Typis Polyglottis Vaticanis printing, 1918. Relied on in 26-communion, 95-scope (2 audit rows); first: The fast before 1953"
+
+[[bindings]]
+source_id = "passage.prosper-gueranger.the-liturgical-year.english-duffy-1868-volume-2.christmas-handbooks-b-gueranger-yule-log-household-eve"
+loci = ["vol-ii-p-137"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:7c1e447808e71b13a59992eae225300c79e7675848eb60dbba5ae8c19806d366"
+claim_keys = ["c26-14-guéranger-s-supper", "c26-q15-frugal-evening-collation", "c26-q15-plain-savoury-supper-eaten-return", "c28-q12-cares-life-were-forgotten-troubles", "c28-14-attribution-setting-quotation-guéranger-first", "c28-q21-show-how-holiest-feelings-religion"]
+context = "The Liturgical Year: Christmas, Vol. I. Quoted or relied on in 26-communion, 28-households (6 audit rows); first: Guéranger's supper"
+
+[[bindings]]
+source_id = "passage.acta-papal-archives.aas.045.1953-acta-aas-045.christmas-handbook-1962-law-christus-dominus-1953-norm-i"
+loci = ["aas-45-pp-15-24-christus-dominus"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:d97cd3989936468a64fe4fa51fc30dd8b273139f583b3909b51553ef83ccf3e4"
+claim_keys = ["c26-18-x", "c95-98-scope-appendix-cited"]
+context = "Acta Apostolicae Sedis — source witness aas.045. Relied on in 26-communion, 95-scope (2 audit rows); first: 1953"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-49-1957.christmas-handbook-1962-law-sacram-communionem-1957-nn-2-3"
+loci = ["aas-49-pp-177-178-sacram-communionem"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:003584b2fbef59f160054170be082b66d1f7eaff56a6dbf9e2d977bc92b5b845"
+claim_keys = ["c26-22-q-enixe", "c95-98-scope-appendix-cited"]
+context = "Acta Apostolicae Sedis, volume 49. Relied on in 26-communion, 95-scope (2 audit rows); first: 1957: Pius XII earnestly urged those who could to keep the ancient form of the fast (n. 3), paraphrased"
+
+[[bindings]]
+source_id = "passage.catholic-church.codex-iuris-canonici-1917.vatican-polyglot-1918.christmas-handbook-1962-law-canon-857"
+loci = ["canon-857"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:6fd0a08c5992c6799b31f91d83d07a3c1e0206badb64ec5704984c4b4a44f4f2"
+claim_keys = ["c26-29-c", "c95-98-scope-appendix-cited"]
+context = "Codex Iuris Canonici — Typis Polyglottis Vaticanis printing, 1918. Relied on in 26-communion, 95-scope (2 audit rows); first: c. 857"
+
+[[bindings]]
+source_id = "passage.catholic-church.codex-iuris-canonici-1983.latin-vatican-web-codex-2026-07-25.christmas-handbook-1962-canon-919"
+loci = ["canon-919"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:1638c50ce811c2072c395b9597b6f844e2582d8ab34dd8da493dd18d536836a8"
+claim_keys = ["c26-33-c", "c95-98-scope-appendix-cited"]
+context = "Codex Iuris Canonici, Books I-V and VII — Vatican Latin web state. Relied on in 26-communion, 95-scope (2 audit rows); first: c. 919"
+
+[[bindings]]
+source_id = "passage.elizabeth-ann-seton.memoir-letters-and-journal.oshea-1869-volume-1.christmas-handbooks-b-journal-lazaretto-2-december-1803"
+loci = ["Volume I, journal, entry 2d December [1803], in the Lazaretto at Leghorn, printed pp. 122-123"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:7ca8c6912b6a77b20a8db34b768e07a1a11324a7b536e77f29356c9fd691e326"
+claim_keys = ["c26-q69-capitano", "c26-q73-one-thing-power-though-communion", "c26-74-attribution-setting-quotation-seton-december"]
+context = "Memoir, Letters and Journal of Elizabeth Seton, Convert to the Catholic Faith, and Sister of Charity, Volume I. Quoted or relied on in 26-communion (3 audit rows); first: Quotes “our Capitano”"
+
+[[bindings]]
+source_id = "passage.thomas-of-celano.lives-of-s-francis-of-assisi.english-howell-1908.christmas-handbooks-b-first-life-1-30-greccio"
+loci = ["First Life, Part I, ch. XXX, sections 84-87, printed pp. 82-85"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:c1348d07f977634fc3ccdedd6275e423153d5d74bfd1dda4022eaf5433edfb56"
+claim_keys = ["c28-q35-would-make-memorial-child-born", "c28-43-greccio-attribution-setting-quotation-celano", "c28-q43-concerning-birth-poor-king-little", "c28-q48-child-jesus-had-been-given"]
+context = "The Lives of S. Francis of Assisi by Brother Thomas of Celano, translated by A. G. Ferrers Howell. Quoted or relied on in 28-households (4 audit rows); first: Quotes “For I would make memorial of that Child who was born in Bethlehem, and in some sort behold …”"
+
+[[bindings]]
+source_id = "passage.bonaventure.legenda-maior-sancti-francisci.english-salter-1904.christmas-handbooks-b-x-7-greccio"
+loci = ["x.7, printed pp. 110-112"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:96e2a774e67928a68fc473525eefb28a47d92a4ae73a8a1ec8531750bf9a7848"
+claim_keys = ["c28-q53-sought-obtained-license-supreme-pontiff", "c28-q54-might-seem-innovation", "c28-55-greccio-bonaventure-x-q-licence", "c28-q56-seemed-awakened-sleep-when-blessed", "c28-q58-confirmed-truth-set-forth-withal"]
+context = "The Life of Saint Francis by Saint Bonaventura, translated by E. Gurney Salter (The Temple Classics). Quoted or relied on in 28-households (5 audit rows); first: Quotes “sought and obtained license from the Supreme Pontiff”"
+
+[[bindings]]
+source_id = "passage.elizabeth-ann-seton.memoir-letters-and-journal.oshea-1869-volume-1.christmas-handbooks-b-letter-to-amabilia-filicchi-january-1805"
+loci = ["Volume I, TO AMABILIA FILICCHI, the portion dated January, 1805, printed pp. 210-213"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:9d3c69929ceca60de8b527a9577457baa44008e6127551a0fc0e3b534752b4fc"
+claim_keys = ["c28-q76-play-piano-evening-children-after", "c28-80-attribution-setting-quotation-seton-january"]
+context = "Memoir, Letters and Journal of Elizabeth Seton, Convert to the Catholic Faith, and Sister of Charity, Volume I. Quoted or relied on in 28-households (2 audit rows); first: Quotes “I play the piano in the evening for my children, and after they have danced themselves tir …”"
+
+[[bindings]]
+source_id = "passage.elizabeth-ann-seton.memoir-letters-and-journal.oshea-1869-volume-1.christmas-handbooks-b-letter-to-philip-filicchi-january-1805"
+loci = ["Volume I, letter MRS. SETON TO MR. PHILIP FILICCHI, New York, January, 1805, printed pp. 208-210"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:aa04598c082ba90542534943873d0ccb6054c428b5b92a7863acf50d112cb124"
+claim_keys = ["c28-80-attribution-setting-quotation-seton-january"]
+context = "Memoir, Letters and Journal of Elizabeth Seton, Convert to the Catholic Faith, and Sister of Charity, Volume I. Quoted or relied on in 28-households (1 audit row); first: Attribution and setting of the quotation: Seton, January 1805; New York"
+
+[[bindings]]
+source_id = "passage.therese-of-lisieux.histoire-dune-ame.taylor-fifteenth-thousand.christmas-handbooks-b-chapter-v-christmas-1886-text"
+loci = ["Chapter V, VOCATION OF THÉRÈSE, opening through the catch of fish, printed pp. 71-72 (physical PDF pp. 99-100)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:92720f2e28abe698cb0592ead7eb5d43c5c5fb3ed5de15faf8d854c8c34218da"
+claim_keys = ["c28-95-attribution-setting-quotation-thérèse-ch", "c28-q96-just-when-little-child", "c28-q101-choking-back-tears-ran-down", "c28-q109-inestimable-grace-complete-conversion", "c28-q110-becoming-weak-little-love-made"]
+context = "The Autobiography of Sœur Thérèse of Lisieux. Quoted or relied on in 28-households (5 audit rows); first: Attribution and setting of the quotation: Thérèse, ch. V, with \"just as…\", the vexed father, Céline, \"inestimable grace…\" and \"By becoming…\""
+
+[[bindings]]
+source_id = "passage.gertrude-the-great.insinuationes-divinae-pietatis.english-kenmare-new-edition.christmas-handbooks-b-part-4-ch-2-first-vespers"
+loci = ["Part IV, ch. II, printed pp. 307-308 (extract to end of chapter)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:91dde3f7084f8e63b6091d56496197d5a0140c451ac7ef09644f14a7778fcb84"
+claim_keys = ["c29-q13-after-vespers-relics-convent-image", "c29-18-attribution-setting-quotation-gertrude-iv"]
+context = "The Life and Revelations of Saint Gertrude, Virgin and Abbess, of the Order of St. Benedict. New Edition. Quoted or relied on in 29-the-sick-the-grieving-and-the-alone (2 audit rows); first: Quotes “After Vespers, as the relics of the convent and the image of the Blessed Virgin were carri …”"
+
+[[bindings]]
+source_id = "passage.third-plenary-council-of-baltimore.manual-of-prayers.new-york-catholic-publication-society-1889.christmas-handbooks-b-prayer-for-the-sick"
+loci = ["Occasional Prayers / For the Sick, printed p. 171, directing to the Visitation of the Sick, printed p. 496"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:a426b43fb0d665fccae46201a0e10b7c3c219b29cb3e39dfefa40cd8e9822824"
+claim_keys = ["c29-31-rite-sick", "c92-q441-let-us-pray-almighty-eternal", "c92-462-appendix-b-texts-grants-records"]
+context = "A Manual of Prayers for the Use of the Catholic Laity (New York: The Catholic Publication Society Co.; London: Burns & Oates, 1889). Quoted or relied on in 29-the-sick-the-grieving-and-the-alone, 92-prayers (3 audit rows); first: Rite for the sick"
+
+[[bindings]]
+source_id = "passage.elizabeth-ann-seton.memoir-letters-and-journal.oshea-1869-volume-1.christmas-handbooks-b-journal-pisa-20-27-december-1803"
+loci = ["Volume I, journal, entries Tuesday, 20th December to the end of the journal [Pisa, December 1803], printed pp. 129-132"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:0e9b8f1dff1026200918ca415db0e7d8c9f9f1902de859a4248303ac4c3f0527"
+claim_keys = ["c29-q38-said-no-love-sweetest-reflections", "c29-40-attribution-setting-quotation-seton-december", "c38-104-attribution-setting-quotation-seton", "c38-q110-had-spoken-long-night-final"]
+context = "Memoir, Letters and Journal of Elizabeth Seton, Convert to the Catholic Faith, and Sister of Charity, Volume I. Quoted or relied on in 29-the-sick-the-grieving-and-the-alone, 38-the-holy-name (4 audit rows); first: Quotes “I said \"No, love, for the sweetest reflections keep me awake; Christmas day is begun, the  …”"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-47-matthew-dd0ba183"
+loci = ["Matt.2.18", "Matt.23.37", "Matt.2.16", "Matt.1.21", "Matt.1.20", "Matt.2.13"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ed47ecb092ecb6256fb84450e8ad39d0debf2efe6c65442199a76a7fb1a8b98b"
+claim_keys = ["c29-52-matthew", "c29-q52-rachel-bewailing-children-would-comforted", "c32-5-psalm-matthew", "c32-q6-killest-prophets-stonest-them-sent", "c34-q4-exceeding-angry-sending-killed-menchildren", "c34-q6-voice-rama-heard-lamentation-great", "c34-8-matthew-psalm-apocalypse", "c38-39-phil-acts-luke-matthew", "c38-q40-shalt-call-name-jesus-shall", "c90-q32-while-thought-these-things-behold", "c90-q40-arise-take-child-mother-fly"]
+context = "The Bible, Douay-Rheims, Complete: the Challoner revision, Project Gutenberg eBook 1581. Quoted or relied on in 29-the-sick-the-grieving-and-the-alone, 32-st-stephen, 34-holy-innocents, 38-the-holy-name, 90-daily-readings (11 audit rows); first: Matthew 2:18"
+
+[[bindings]]
+source_id = "passage.nicene-and-post-nicene-fathers.series-1-volume-10.new-york-1888.christmas-handbooks-chrysostom-matthew-homily-9.4-rachel"
+loci = ["John Chrysostom, Homily IX on Matthew, 4"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:4ac1358354f2c9d05448c8d45e14a8b3bd50ca0ad2f35831e15dbbb7e234cd4d"
+claim_keys = ["c29-q57-never-confounded-when-happening-contrary", "c29-61-attribution-setting-quotation-chrysostom-homily"]
+context = "NPNF First Series, Volume X: Saint Chrysostom: Homilies on the Gospel of Saint Matthew. Quoted or relied on in 29-the-sick-the-grieving-and-the-alone (2 audit rows); first: Quotes “never to be confounded when what is happening is contrary to the promise of God. Behold, f …”"
+
+[[bindings]]
+source_id = "passage.francis-de-sales.lettres.mackey-persons-in-the-world-benziger-undated.christmas-handbooks-b-book-2-letter-33-to-a-lady-3-january-1613"
+loci = ["Book II (Letters to Married Women), letter XXXIII, To a Lady, Consolation to a mother on the death of her son in childhood, 3rd January, 1613, printed pp. 113-114"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:43a6b584f20e74fcd43d1e1e67fee1027ae6f2c6a877983ee855e9f962c15ea1"
+claim_keys = ["c29-q70-same-do-consider-founded-truth", "c29-q72-no-dear-child-punish-favour", "c29-77-attribution-setting-quotation-sales-january"]
+context = "Library of St. Francis de Sales. I.—Letters to Persons in the World. Quoted or relied on in 29-the-sick-the-grieving-and-the-alone (3 audit rows); first: Quotes “but all the same I do not consider that it is founded in truth”"
+
+[[bindings]]
+source_id = "passage.third-plenary-council-of-baltimore.manual-of-prayers.new-york-catholic-publication-society-1889.christmas-handbooks-b-prayers-for-the-dead"
+loci = ["Occasional Prayers / For the Dead, printed p. 171, directing to the Litany of the Saints, printed pp. 269-270"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:d5c680d3a99034520634caae7faf03e0df9ee5b452bf914a7e02b8c728dc0825"
+claim_keys = ["c29-85-prayers-dead", "c92-q449-fidelium-deus-omnium-conditor-redemptor", "c92-q452-o-god-creator-redeemer-faithful", "c92-q457-omnipotens-sempiterne-deus-vivorum-dominaris", "c92-462-appendix-b-texts-grants-records", "c92-q466-almighty-everlasting-god-hast-dominion"]
+context = "A Manual of Prayers for the Use of the Catholic Laity (New York: The Catholic Publication Society Co.; London: Burns & Oates, 1889). Quoted or relied on in 29-the-sick-the-grieving-and-the-alone, 92-prayers (6 audit rows); first: Prayers for the dead"
+
+[[bindings]]
+source_id = "passage.john-henry-newman.parochial-and-plain-sermons.rivingtons-1869-volume-8.christmas-handbooks-b-religious-joy-nativity"
+loci = ["Vol. VIII, Sermon XVII, Religious Joy, the angel and the manger, printed pp. 250-252"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:35522cb3bdbbebe8250cd0ed40598cdb1b14690d34523feffd22a2c9c45ffb34"
+claim_keys = ["c29-q95-such-events-told-friends-intimates", "c29-96-attribution-setting-quotation-newman-religious"]
+context = "Parochial and Plain Sermons, Volume VIII. Quoted or relied on in 29-the-sick-the-grieving-and-the-alone (2 audit rows); first: Quotes “Such events are told to friends and intimates, to those whom we love, to those who will sy …”"
+
+[[bindings]]
+source_id = "passage.third-plenary-council-of-baltimore.manual-of-prayers.new-york-catholic-publication-society-1889.christmas-handbooks-b-short-recommendation-to-god"
+loci = ["Occasional Prayers / A Short Recommendation to God, printed p. 171"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:f1afa0bed8db80c072d782eddceed821e44d80f011b27f402511bccf3d6bb603"
+claim_keys = ["c29-114-short-recommendation", "c29-q115-into-hands-unspeakable-mercy-o", "c92-q433-into-hands-unspeakable-mercy-o", "c92-462-appendix-b-texts-grants-records"]
+context = "A Manual of Prayers for the Use of the Catholic Laity (New York: The Catholic Publication Society Co.; London: Burns & Oates, 1889). Quoted or relied on in 29-the-sick-the-grieving-and-the-alone, 92-prayers (4 audit rows); first: Short Recommendation"
+
+[[bindings]]
+source_id = "passage.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.advent-primer-20261119-christmas-first-vespers-hymn-jesu-redemptor-omnium"
+loci = ["In Nativitate Domini / In I. Vesperis / Hymnus Jesu Redemptor omnium, printed pp. 177-178"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-19"
+source_fingerprint = "sha256:0c72dabe03dcf5f20fbf8e111b7ab0f7e4cbb69221c230d8a18abcb2546e6268"
+claim_keys = ["c30-19-jesu-redemptor", "c30-q21-jesu-redemptor-omnium", "c92-143-appendix-b-texts-grants-collects", "c92-q183-jesu-redemptor-omnium-quem-lucis"]
+context = "Breviarium Romanum, editio prima post typicam, pars hiemalis. Quoted or relied on in 30-the-holy-night, 92-prayers (4 audit rows); first: *Jesu Redemptor*"
+
+[[bindings]]
+source_id = "passage.edward-caswall.lyra-catholica.london-1849.advent-primer-20261119-christmas-jesu-redemptor-omnium"
+loci = ["jesu-redemptor-omnium"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-19"
+source_fingerprint = "sha256:fa41271402f9da82c623f12edaa19e96ec8d404bff8474d7ee6b17810ad5f341"
+claim_keys = ["c30-q21-jesu-redeemer-world", "c92-143-appendix-b-texts-grants-collects", "c92-q219-jesu-redeemer-world-ere-earliest"]
+context = "Lyra Catholica, London printing of 1849. Quoted or relied on in 30-the-holy-night, 92-prayers (3 audit rows); first: Quotes “Jesu, Redeemer of the world”"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-27-isaias-7c9a1228"
+loci = ["Is.9.2", "Is.9.6"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:41639d5457be3a0a6446fe59d3c59c7561aacfef7bc43089f650a7353452bbf8"
+claim_keys = ["c30-26-isaias-first-lesson", "c30-q28-people-walked-darkness-have-seen", "c31-q66-child-born-us-son-given", "c31-68-isaias-john"]
+context = "The Bible, Douay-Rheims, Complete: the Challoner revision, Project Gutenberg eBook 1581. Quoted or relied on in 30-the-holy-night, 31-dawn-and-day (4 audit rows); first: Isaias 9:2 as the first lesson"
+
+[[bindings]]
+source_id = "passage.nicene-and-post-nicene-fathers.series-2-volume-7.new-york-1894.christmas-handbooks-gregory-oration-38.2"
+loci = ["Gregory of Nazianzus, Oration XXXVIII.2"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:a7b153c1f4209055dd07ca374cde11a06963ba9eac846d22150f16278e92e6a1"
+claim_keys = ["c30-q31-again-darkness-past-again-light", "c30-32-attribution-setting-quotation-nazianzen"]
+context = "NPNF Second Series, Volume VII: Cyril of Jerusalem, Gregory Nazianzen. Quoted or relied on in 30-the-holy-night (2 audit rows); first: Quotes “Again the darkness is past; again Light is made; again Egypt is punished with darkness; ag …”"
+
+[[bindings]]
+source_id = "passage.thomas-aquinas.catena-aurea-in-lucam.1843-1865-english-oxford-composite-ia.bede-on-luke-2-9"
+loci = ["Luke 2:9, Bede (Homily on the Nativity, as the margin cites it); Catena printed page 69 (Part I, 1843), facsimile PDF page 91"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-19"
+source_fingerprint = "sha256:30bf55e31143a3075e8f37d9b70820b9af88bb365f619603300a5515693894c8"
+claim_keys = ["c30-q43-no-where-whole-course-old", "c30-46-attribution-setting-quotation-bede"]
+context = "Catena Aurea: Luke, historical Oxford English translation. Quoted or relied on in 30-the-holy-night (2 audit rows); first: Quotes “No where in the whole course of the Old Testament do we find that the Angels who so consta …”"
+
+[[bindings]]
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-orations-remaining-strict12-publish-nativitate-domini-octave--night--collect--all--1"
+loci = ["Christmas Day, The Nativity of Our Lord and Saviour Jesus Christ, The First or Midnight Mass, printed137 own Prayer. Actual caelo ae ligature.; printed p. 137; PDF 138"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-10-23"
+source_fingerprint = "sha256:06b6d4ba115ced5d74381a7754edba42067e7ec2536b1221564151776ae04fea"
+claim_keys = ["c30-q65-o-god-hast-brightened-most", "c30-67-night-collect", "c92-q75-o-god-hast-brightened-most", "c92-143-appendix-b-texts-grants-collects"]
+context = "The New Roman Missal in Latin and English, revised edition. Quoted or relied on in 30-the-holy-night, 92-prayers (4 audit rows); first: Quotes “O God, Who hast brightened this most holy night with the shining of the true light, grant, …”"
+
+[[bindings]]
+source_id = "passage.nicene-and-post-nicene-fathers.series-2-volume-12.new-york-1895.christmas-handbooks-leo-sermo-26.3"
+loci = ["Leo the Great, Sermo XXVI.3"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:fc3f0667a3ddc0e379e56acac85c88db664ca766ed18f19d76f3b7e1aaf79b2a"
+claim_keys = ["c30-79-leo-peace", "c30-q80-dearly-beloved-have-peace-towards"]
+context = "NPNF Second Series, Volume XII: Leo the Great, Gregory the Great. Quoted or relied on in 30-the-holy-night (2 audit rows); first: Leo, \"peace\""
+
+[[bindings]]
+source_id = "passage.thomas-aquinas.catena-aurea-in-lucam.1843-1865-english-oxford-composite-ia.chrysostom-on-luke-2-14"
+loci = ["Luke 2:14, Chrysostom (as the Catena gives it); Catena printed pages 72-73 (Part I, 1843), facsimile PDF pages 94-95"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-19"
+source_fingerprint = "sha256:0e0c89739bbdd36c5f4c9a0c5738c45429279a8520f289fd90bc5a4306f9f023"
+claim_keys = ["c30-84-chrysostom-catena", "c30-q84-first-brings-angels-down-men"]
+context = "Catena Aurea: Luke, historical Oxford English translation. Quoted or relied on in 30-the-holy-night (2 audit rows); first: Chrysostom in the Catena"
+
+[[bindings]]
+source_id = "passage.birgitta-of-sweden.revelationes.english-sadlier-1862.christmas-handbooks-b-preface"
+loci = ["Preface, printed pp. i-iv"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:15e8c4bbb9de288afa420e925ab9146c9fc618a2423b788574c328a9f297f0a6"
+claim_keys = ["c30-105-birgitta-preface-confessors"]
+context = "Revelations of St. Bridget, on the Life and Passion of Our Lord, and the Life of His Blessed Mother. Translated from the Latin. Quoted or relied on in 30-the-holy-night (1 audit row); first: Birgitta, the preface and the confessors"
+
+[[bindings]]
+source_id = "passage.birgitta-of-sweden.revelationes.english-sadlier-1862.christmas-handbooks-b-book-7-ch-21-nativity-vision"
+loci = ["Lib. vii., c. 21 (as cited by this English), printed pp. 37-39"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:26d752ad6c27ab21475c0d36ced408e7cddbc8b71c7b1d4418693f92002aacdb"
+claim_keys = ["c30-q109-while-thus-stood-prayer-beheld", "c30-110-attribution-setting-quotation-birgitta-vii", "c30-q119-welcome-god-lord-son"]
+context = "Revelations of St. Bridget, on the Life and Passion of Our Lord, and the Life of His Blessed Mother. Translated from the Latin. Quoted or relied on in 30-the-holy-night (3 audit rows); first: Quotes “And while she thus stood in prayer, I beheld her child move in her womb, and at once in a  …”"
+
+[[bindings]]
+source_id = "passage.nicene-and-post-nicene-fathers.series-2-volume-13.new-york-1898.christmas-handbooks-hymn-5-shepherds-lamb"
+loci = ["Ephraim Syrus, Hymns on the Nativity, Hymn V"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:ce116f317ff37962ab3c3649b2f143f788784740ea8b807b553f039bf0aa61eb"
+claim_keys = ["c31-q18-shepherds-also-came-laden-best", "c31-19-attribution-setting-quotation-ephrem-hymn"]
+context = "NPNF Second Series, Volume XIII: Gregory the Great (Part II), Ephraim Syrus, Aphrahat. Quoted or relied on in 31-dawn-and-day (2 audit rows); first: Quotes “The shepherds also came laden with the best gifts of their flock: sweet milk, clean flesh, …”"
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.christmas-handbooks-bernard-in-nativitate-1-goodness-appeared"
+loci = ["Bernard of Clairvaux, In Nativitate Domini sermo I (First Sermon for Christmas Day, On the Fountains of the Saviour), the paragraph quoting Titus 3:4"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:8db5e5479bf9d26e0c00baf70376dd124befc1d1b55174275d88308ba04d52aa"
+claim_keys = ["c31-q35-became-especially-manifest-incarnation", "c31-q39-therefore-let-goodness-o-lord", "c31-43-bernard-paraphrase-q"]
+context = "St. Bernard's Sermons for the Seasons & Principal Festivals of the Year, Vol. I (Dublin: Browne and Nolan, 1921). Quoted or relied on in 31-dawn-and-day (3 audit rows); first: Quotes “became especially manifest in His incarnation”"
+
+[[bindings]]
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-10-20.christmas-dawn-collect"
+loci = ["Christmas dawn Collect, editorial projection physical lines 13-16; Mame 1922 PDF 135,136 / printed 21,22; Principal Oratio begins at the foot of AP135 right column and ends at the head of AP136 left column, before Et fit Commemoratio S. Anastasiæ and its Oratio; 1962 PDF 100 / printed 19, no. 119; Principal Oratio 119, left column, below the Introit and above the rubric and separate Anastasia Oratio 120."]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-10-20"
+source_fingerprint = "sha256:d31640cbea7cd514ae09911ed61247990c8f4061b4d6999a2857f2dab03e9b5c"
+claim_keys = ["c31-q52-da-nobis-quaesumus-omnipotens-deus", "c31-59-dawn-collect", "c31-115-day-collect", "c92-q82-da-nobis-quaesumus-omnipotens-deus", "c92-143-appendix-b-texts-grants-collects"]
+context = "Roman 1962 Latin Proper Editorial Projection, 20 October 2026. Quoted or relied on in 31-dawn-and-day, 92-prayers (5 audit rows); first: Quotes “Da nobis, quaesumus, omnipotens Deus: ut, qui nova incarnati Verbi tui luce perfundimur; h …”"
+
+[[bindings]]
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-10-20.christmas-day-collect"
+loci = ["Christmas day Collect, editorial projection physical lines 26-29; Mame 1922 PDF 137 / printed 23; Oratio begins at the left-column foot under Ad tertiam Missam and continues at the right-column head of that same lower two-column block; 1962 PDF 101 / printed 20, no. 132; Oratio 132, right-column foot beneath Ad tertiam Missam in die Nativitatis Domini; full conclusion and response are printed."]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-10-20"
+source_fingerprint = "sha256:e9d0568d6eff20838f6447a5ff4880d7929c4c5c73016d1b6b172488780fdefe"
+claim_keys = ["c31-59-dawn-collect", "c31-q108-concede-quaesumus-omnipotens-deus-nos", "c31-115-day-collect", "c92-q93-concede-quaesumus-omnipotens-deus-nos", "c92-143-appendix-b-texts-grants-collects"]
+context = "Roman 1962 Latin Proper Editorial Projection, 20 October 2026. Quoted or relied on in 31-dawn-and-day, 92-prayers (5 audit rows); first: Dawn Collect"
+
+[[bindings]]
+source_id = "passage.nicene-and-post-nicene-fathers.series-2-volume-12.new-york-1895.christmas-handbooks-leo-epistula-28.4"
+loci = ["Leo the Great, Epistula XXVIII (Tome to Flavian), 4"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:b5dfa443fc7013cfd9bf7bbaeec7ecad8ec6a46837d6a5db4fb1c5878cd9a0a2"
+claim_keys = ["c31-q84-infancy-babe-shown-humbleness-cradle", "c31-85-attribution-setting-quotation-leo-letter"]
+context = "NPNF Second Series, Volume XII: Leo the Great, Gregory the Great. Quoted or relied on in 31-dawn-and-day (2 audit rows); first: Quotes “The infancy of a babe is shown in the humbleness of its cradle: the greatness of the Most  …”"
+
+[[bindings]]
+source_id = "passage.john-henry-newman.parochial-and-plain-sermons.rivingtons-1868-volume-2.christmas-handbooks-b-incarnation-opening"
+loci = ["Vol. II, Sermon III, The Incarnation, headings and opening, printed pp. 26-28"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:e8f0306361223f1f55e2964138cb7a76f7fa8479d455b1efccfe28a1ac6ef650"
+claim_keys = ["c31-q94-thus-does-favoured-apostle-evangelist", "c31-96-attribution-setting-quotation-newman-incarnation", "c95-53-newman-s-sermons-were-preached"]
+context = "Parochial and Plain Sermons, Volume II. Quoted or relied on in 31-dawn-and-day, 95-scope (3 audit rows); first: Quotes “Thus does the favoured Apostle and Evangelist announce to us that Sacred Mystery, which we …”"
+
+[[bindings]]
+source_id = "passage.catholic-church.breviarium-romanum.blackwood-bute-winter-1908.christmas-handbook-1962-bute-stephen-mattins-lesson-4"
+loci = ["Proper of the Season, St Stephen's Day, Mattins, second nocturn, Fourth Lesson (St Fulgentius, On St Stephen), heading and first two sentences; printed p. 282"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:45565a57eb85d6aa3da47c9ca97d48f4b6a6ac0248e343128353e02c375ab969"
+claim_keys = ["c32-13-attribution-setting-quotation-fulgentius-bute", "c32-q13-yesterday-were-celebrating-birth-time"]
+context = "The Roman Breviary, translated by John, Marquess of Bute, new edition for use in England, volume I: Winter. Quoted or relied on in 32-st-stephen (2 audit rows); first: Attribution and setting of the quotation: Fulgentius (Bute), with the Latin"
+
+[[bindings]]
+source_id = "passage.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.christmas-handbook-1962-pustet-stephen-lesson-4-fulgentius"
+loci = ["26. Decembris. S. Stephani Protomartyris / In II. Nocturno / Sermo sancti Fulgentii Episcopi, Serm. de S. Stephano / Lectio iv, first two sentences, printed p. 194"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:22248cc7f1007e22b5839057633262be364d029dfaf8bdbb89c4c3bf621ba397"
+claim_keys = ["c32-13-attribution-setting-quotation-fulgentius-bute"]
+context = "Breviarium Romanum, editio prima post typicam, pars hiemalis. Quoted or relied on in 32-st-stephen (1 audit row); first: Attribution and setting of the quotation: Fulgentius (Bute), with the Latin"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-51-acts-73f7a420"
+loci = ["Acts.6.8", "Acts.7.55", "Acts.6.10", "Acts.7.57-59", "Acts.7.58-59", "Acts.4.10-12", "Acts.4.8"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:dd87be0f13bd98112feedd55e3532a9a4dcbbfe28dee45371197dbc842acd2da"
+claim_keys = ["c32-q25-full-grace-fortitude", "c32-q28-being-full-holy-ghost-looking", "c32-31-acts", "c32-q36-invoking-saying-lord-jesus-receive", "c32-43-stephen-s-two-last-prayers", "c32-q81-were-able-resist-wisdom-spirit", "c38-q28-known-people-israel-name-lord", "c38-39-phil-acts-luke-matthew", "c90-q36-stephen-full-grace-fortitude-did", "c90-q75-then-peter-filled-holy-ghost"]
+context = "The Bible, Douay-Rheims, Complete: the Challoner revision, Project Gutenberg eBook 1581. Quoted or relied on in 32-st-stephen, 38-the-holy-name, 90-daily-readings (10 audit rows); first: Quotes “full of grace and fortitude”"
+
+[[bindings]]
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-10-22.phase3-second-day-within-octave-s-stephani-collect"
+loci = ["second-day-within-octave-s-stephani Collect; 1962 printed p. 23, no. 152, column R; artifact PDF p. 104; Pustet Ratisbon 1862 printed p. 20, column R bottom; original PDF p. 106; retained extract p. 1"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-10-22"
+source_fingerprint = "sha256:a35380a37642aff51d53ac69317edd2f49bdd32749ad59b4cb6252c3d40f7c2c"
+claim_keys = ["c32-q47-da-nobis-quaesumus-domine-imitari", "c32-54-collect", "c92-q104-da-nobis-quaesumus-domine-imitari", "c92-143-appendix-b-texts-grants-collects"]
+context = "Roman 1962 Latin Proper Editorial Projection, 22 October 2026. Quoted or relied on in 32-st-stephen, 92-prayers (4 audit rows); first: Quotes “Da nobis, quaesumus, Domine, imitari quod colimus: ut discamus et inimicos diligere; quia  …”"
+
+[[bindings]]
+source_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.resume-orations-reader-completion-20261026-extra4-publish-second-day-within-octave-s-stephani--main--collect--all--1"
+loci = ["second-day-within-octave-s-stephani/collect"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-10-26"
+source_fingerprint = "sha256:d86e946ee99ca976d708eba556e15c9b1435eca47b6b0153d8252554e13af548"
+claim_keys = ["c32-q52-grant-us-beseech-o-lord", "c32-54-collect", "c32-q60-imitate-revere", "c92-q108-grant-us-beseech-o-lord", "c92-143-appendix-b-texts-grants-collects"]
+context = "Daily Missal with Vespers for Sundays and Feasts. Quoted or relied on in 32-st-stephen, 92-prayers (5 audit rows); first: Quotes “Grant us, we beseech Thee, O Lord, so to imitate what we revere that we may learn to love  …”"
+
+[[bindings]]
+source_id = "passage.elizabeth-ann-seton.memoir-letters-and-journal.oshea-1869-volume-2.christmas-handbooks-b-note-st-stephen"
+loci = ["Volume II, private note beginning 'Brain and heart burning this day of St. Stephen', undated, printed pp. 174-175"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:a36348bd6c32f0f6b9d9fa8db205b793010c1a005c1704f8b2bbf6e4ae8064bc"
+claim_keys = ["c32-q74-brain-heart-burning-day-st", "c32-76-attribution-setting-quotation-seton-st"]
+context = "Memoir, Letters and Journal of Elizabeth Seton, Convert to the Catholic Faith, and Sister of Charity, Volume II. Quoted or relied on in 32-st-stephen (2 audit rows); first: Quotes “Brain and heart burning this day of St. Stephen, who saw heaven open. Our poor Miss M----- …”"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-69-1-john-109bfb9f"
+loci = ["1John.4.7-8"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:49cb9b0f5c004489d8ca8d01109560c49c03b9b6ef95aa7d441c06fb1d9bc9b1"
+claim_keys = ["c33-1-john", "c33-q72-dearly-beloved-let-us-love"]
+context = "The Bible, Douay-Rheims, Complete: the Challoner revision, Project Gutenberg eBook 1581. Quoted or relied on in 33-st-john (2 audit rows); first: 1 John 4:7–8"
+
+[[bindings]]
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-10-22.phase3-third-day-within-octave-s-ioannis-collect"
+loci = ["third-day-within-octave-s-ioannis Collect; 1962 printed p. 25, no. 167, column R; artifact PDF p. 106; Pustet Ratisbon 1862 printed p. 22, column L; original PDF p. 108; retained extract p. 3"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-10-22"
+source_fingerprint = "sha256:f7ae48abee04202da2852e604475bdb29017a1fd15553fac7ffd36d561e375b4"
+claim_keys = ["c33-q9-ecclesiam-tuam-domine-benignus-illustra", "c33-15-collect", "c92-q116-ecclesiam-tuam-domine-benignus-illustra", "c92-143-appendix-b-texts-grants-collects"]
+context = "Roman 1962 Latin Proper Editorial Projection, 22 October 2026. Quoted or relied on in 33-st-john, 92-prayers (4 audit rows); first: Quotes “Ecclesiam tuam, Domine, benignus illustra: ut, beati Joannis Apostoli tui et Evangelistae  …”"
+
+[[bindings]]
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-orations-append209-strict165-2026-10-23-publish-third-day-within-octave-s-ioannis--main--collect--all--1"
+loci = ["December27 John Apostle and Evangelist own Prayer.; printed p. 150; PDF p. 151"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-10-23"
+source_fingerprint = "sha256:ff4e0e09d887cc66d2492a53212320ff5b2d11d30033569b66b59b098e94c21a"
+claim_keys = ["c33-q13-loving-kindness-o-lord-shed", "c33-15-collect", "c92-q119-loving-kindness-o-lord-shed", "c92-143-appendix-b-texts-grants-collects"]
+context = "The New Roman Missal in Latin and English, revised edition. Quoted or relied on in 33-st-john, 92-prayers (4 audit rows); first: Quotes “Of Thy loving-kindness, O Lord, shed light upon Thy Church; that, being enlightened by the …”"
+
+[[bindings]]
+source_id = "passage.nicene-and-post-nicene-fathers.series-1-volume-7.new-york-1888.christmas-handbooks-augustine-tractate-36.1"
+loci = ["Augustine, Tractate XXXVI on John, 1"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:194d40862ab1d682fde0189a25877be49514f09ed645c00f19d4203f0e4991cb"
+claim_keys = ["c33-q29-had-drank-same-gave-forth", "c33-30-attribution-setting-quotation-augustine-tractate"]
+context = "NPNF First Series, Volume VII: St. Augustin: Homilies on the Gospel of John, Homilies on the First Epistle of John, Soliloquies. Quoted or relied on in 33-st-john (2 audit rows); first: Quotes “What he had drank in, the same he gave forth. For it is not without reason that it is reco …”"
+
+[[bindings]]
+source_id = "passage.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.christmas-handbook-1962-pustet-john-lesson-7-augustine-tract-124"
+loci = ["27. Dec. S. Joannis Apost. et Evang. / In III. Nocturno / Homilia sancti Augustini Episcopi, Tract. 124 in Joann. / Lectio vii, first sentence, printed p. 201"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:67a806df5df516d2a8c47ea421a8779d7a2c1657fea4ab904a2485878e92b039"
+claim_keys = ["c33-41-lesson-vii-q-duas-vitas", "c33-q42-duas-vitas-sibi-divinitus-praedicatas", "c33-q43-church-knows-two-lives-preached"]
+context = "Breviarium Romanum, editio prima post typicam, pars hiemalis. Quoted or relied on in 33-st-john (3 audit rows); first: Lesson vii, Q *Duas vitas*"
+
+[[bindings]]
+source_id = "passage.gertrude-the-great.insinuationes-divinae-pietatis.english-kenmare-new-edition.christmas-handbooks-b-part-4-ch-4-st-john"
+loci = ["Part IV, ch. IV, printed pp. 313-316 (to over the face of the earth)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:d58d6a74f28dbe046e0b92ae41fb898cb975b45c30440c8610fe19a9ef4fc382"
+claim_keys = ["c33-51-gertrude-john-heart", "c33-q51-concerning-mysteries-uncreated-word", "c33-q52-world-might-aroused-torpor-animated"]
+context = "The Life and Revelations of Saint Gertrude, Virgin and Abbess, of the Order of St. Benedict. New Edition. Quoted or relied on in 33-st-john (3 audit rows); first: Gertrude, John and the Heart"
+
+[[bindings]]
+source_id = "passage.catholic-church.breviarium-romanum.blackwood-bute-winter-1908.christmas-handbook-1962-bute-john-mattins-lesson-6"
+loci = ["Proper of the Season, St John's Day, Mattins, Sixth Lesson (St Jerome, Commentary on Galatians iii. 6), whole; printed p. 289"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:04afdfc8c7bc41f967a7cc774da9975bb3da2a38f607e1c6c7b48f51afd4735a"
+claim_keys = ["c33-q60-blessed-evangelist-john-lived-ephesus", "c33-66-attribution-setting-quotation-jerome-lesson"]
+context = "The Roman Breviary, translated by John, Marquess of Bute, new edition for use in England, volume I: Winter. Quoted or relied on in 33-st-john (2 audit rows); first: Quotes “The Blessed Evangelist John lived at Ephesus down to an extreme old age, and, at length, w …”"
+
+[[bindings]]
+source_id = "passage.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.christmas-handbook-1962-pustet-john-lesson-6-jerome-filioli"
+loci = ["27. Dec. S. Joannis Apost. et Evang. / In II. Nocturno / Ex libro sancti Hieronymi ... ; Ex Commentariis ejusdem in Epistolam ad Galatas / Lectio vi whole, printed pp. 200-201"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:1685282f1b596d325ea9a7ad3168a0a1937da449e836bd1c5fe2c64dbf088824"
+claim_keys = ["c33-66-attribution-setting-quotation-jerome-lesson"]
+context = "Breviarium Romanum, editio prima post typicam, pars hiemalis. Quoted or relied on in 33-st-john (1 audit row); first: Attribution and setting of the quotation: Jerome, lesson vi (Bute)"
+
+[[bindings]]
+source_id = "passage.augustine.in-epistulam-iohannis-ad-parthos-tractatus-decem.1888-browne-npnf.homily-7"
+loci = ["7"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-04"
+source_fingerprint = "sha256:38f3aeb5845048a4977b720e8fa84dca8541ef4a804805e471ca065e2666ff56"
+claim_keys = ["c33-q78-once-then-short-precept-given", "c33-79-attribution-setting-quotation-augustine-homily"]
+context = "Ten Homilies on the First Epistle of John. Quoted or relied on in 33-st-john (2 audit rows); first: Quotes “Once for all, then, a short precept is given thee: Love, and do what thou wilt: whether th …”"
+
+[[bindings]]
+source_id = "passage.nicene-and-post-nicene-fathers.series-2-volume-1.new-york-1904.christmas-handbooks-eusebius-historia-3.23.17-19"
+loci = ["Eusebius, Church History III.23.17-19 (quoting Clement of Alexandria)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:f727d842d272e4f59323d79baae35bf7a08023d25f2f57efafee37a553eb099d"
+claim_keys = ["c33-q92-john-forgetting-age-pursued-him", "c33-94-attribution-setting-quotation-eusebius-sequel"]
+context = "NPNF Second Series, Volume I: Eusebius: Church History, Life of Constantine the Great, and Oration in Praise of Constantine. Quoted or relied on in 33-st-john (2 audit rows); first: Quotes “But John, forgetting his age, pursued him with all his might, crying out, `Why, my son, do …”"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-73-apocalypse-9ae5c352"
+loci = ["Apoc.14.4"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b28bde358a8ffc3aa2486baeeeda9bb23021b0bab1a8dccd447d33b2f7225cdb"
+claim_keys = ["c34-8-matthew-psalm-apocalypse", "c34-q13-these-follow-lamb-whithersoever-goeth"]
+context = "The Bible, Douay-Rheims, Complete: the Challoner revision, Project Gutenberg eBook 1581. Quoted or relied on in 34-holy-innocents (2 audit rows); first: Matthew 2:16, 2:18; Psalm 8:3; Apocalypse 14:4"
+
+[[bindings]]
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-10-22.phase3-fourth-day-within-octave-ss-innocentium-collect"
+loci = ["fourth-day-within-octave-ss-innocentium Collect; 1962 printed p. 27, no. 182, column L; artifact PDF p. 108; Pustet Ratisbon 1862 printed p. 23, column R; original PDF p. 109; retained extract p. 4"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-10-22"
+source_fingerprint = "sha256:b6cc5d1d54f8b8742c84adc699d8a9fd4dbc98fe59907016244fc01bde0ede4c"
+claim_keys = ["c34-q24-deus-cujus-hodierna-die-praeconium", "c34-31-collect", "c92-q126-deus-cujus-hodierna-die-praeconium", "c92-143-appendix-b-texts-grants-collects"]
+context = "Roman 1962 Latin Proper Editorial Projection, 22 October 2026. Quoted or relied on in 34-holy-innocents, 92-prayers (4 audit rows); first: Quotes “Deus, cujus hodierna die praeconium Innocentes Martyres non loquendo, sed moriendo confess …”"
+
+[[bindings]]
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-orations-append209-strict165-2026-10-23-publish-fourth-day-within-octave-ss-innocentium--main--collect--all--1"
+loci = ["December28 Holy Innocents own Prayer.; printed p. 154; PDF p. 155"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-10-23"
+source_fingerprint = "sha256:eeb4804b8b1534b458e3c4ec5dfb8360c00952f21c537d341fe0e0b0dc099322"
+claim_keys = ["c34-q29-o-god-whose-praise-martyred", "c34-31-collect", "c92-q130-o-god-whose-praise-martyred", "c92-143-appendix-b-texts-grants-collects"]
+context = "The New Roman Missal in Latin and English, revised edition. Quoted or relied on in 34-holy-innocents, 92-prayers (4 audit rows); first: Quotes “O God, Whose praise the martyred innocents did this day proclaim, not by speaking, but by  …”"
+
+[[bindings]]
+source_id = "passage.ante-nicene-fathers.volume-5.buffalo-1888.christmas-handbooks-cyprian-epistle-55.6-infants"
+loci = ["Cyprian, Epistle LV (Oxford LVIII) to the Thibaritans, 6"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:c89cb8375f70a80666899f2b751ca2f5521765b071d7dc451935a9e3639fd76b"
+claim_keys = ["c34-q40-nativity-christ-witnessed-once-martyrdom", "c34-41-attribution-setting-quotation-cyprian"]
+context = "The Ante-Nicene Fathers, Volume V: Hippolytus, Cyprian, Caius, Novatian, Appendix. Quoted or relied on in 34-holy-innocents (2 audit rows); first: Quotes “The nativity of Christ witnessed at once the martyrdom of infants, so that they who were t …”"
+
+[[bindings]]
+source_id = "passage.catholic-church.breviarium-romanum.blackwood-bute-winter-1908.christmas-handbook-1962-bute-innocents-mattins-lesson-6"
+loci = ["Proper of the Season, Holy Innocents, Mattins, Sixth Lesson, whole; printed p. 294"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:bf58e0d61c2a693949cca504e4ae7d94c4fe1b886081d4eff2e26bad59c62010"
+claim_keys = ["c34-q52-wickedness-herod-tore-mothers-breasts", "c34-53-attribution-setting-quotation-lesson-vi"]
+context = "The Roman Breviary, translated by John, Marquess of Bute, new edition for use in England, volume I: Winter. Quoted or relied on in 34-holy-innocents (2 audit rows); first: Quotes “They whom the wickedness of Herod tore from their mothers' breasts are rightfully called t …”"
+
+[[bindings]]
+source_id = "passage.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.christmas-handbook-1962-pustet-innocents-lessons-4-6"
+loci = ["28. Decembris. Ss. Innocentium / In II. Nocturno / Sermo sancti Augustini Episcopi, Sermo 10. de Sanctis / Lectio iv first sentence and Lectio vi whole; In III. Nocturno homily heading (Jerome), printed pp. 205-206"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:6cd5223bc5d638066beaa212f482675fdf86ee0ff61d9aad4defba2b18344669"
+claim_keys = ["c34-53-attribution-setting-quotation-lesson-vi"]
+context = "Breviarium Romanum, editio prima post typicam, pars hiemalis. Quoted or relied on in 34-holy-innocents (1 audit row); first: Attribution and setting of the quotation: lesson vi"
+
+[[bindings]]
+source_id = "passage.edward-caswall.lyra-catholica.london-1849.christmas-handbooks-b-holy-innocents-salvete-flores"
+loci = ["salvete-flores-martyrum"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:18e96f17cad97f9eb12236cddbbb4ec84f373ad32b1f3fc5b27f165cc8fb9152"
+claim_keys = ["c34-60-salvete-flores", "c34-q61-lovely-flowers-martyrs-hail-smitten", "c92-282-appendix-b-texts-grants-cummiskey", "c92-q338-lovely-flowers-martyrs-hail-smitten"]
+context = "Lyra Catholica, London printing of 1849. Quoted or relied on in 34-holy-innocents, 92-prayers (4 audit rows); first: *Salvete flores*"
+
+[[bindings]]
+source_id = "passage.nicene-and-post-nicene-fathers.series-2-volume-12.new-york-1895.christmas-handbooks-leo-sermo-31.3"
+loci = ["Leo the Great, Sermo XXXI.3"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:d9095da4f72f72646a4917a2569671598974ff9d0c25dd236e32242848da589a"
+claim_keys = ["c34-68-leo-epiphany", "c34-q68-wicked-king-removes-world-christ"]
+context = "NPNF Second Series, Volume XII: Leo the Great, Gregory the Great. Quoted or relied on in 34-holy-innocents (2 audit rows); first: Leo, Epiphany"
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.christmas-handbooks-bernard-innocents-crowned"
+loci = ["Bernard of Clairvaux, In Natali Sanctorum Innocentium sermo (Sermon for the Feast of the Holy Innocents), the Innocents crowned"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:368832ec3c8de0bbbfaee0914835cc0a8b03534336a84698c5aab09294f2950f"
+claim_keys = ["c34-q73-if-ask-merit-before-god", "c34-74-attribution-setting-quotation-bernard"]
+context = "St. Bernard's Sermons for the Seasons & Principal Festivals of the Year, Vol. I (Dublin: Browne and Nolan, 1921). Quoted or relied on in 34-holy-innocents (2 audit rows); first: Quotes “And if you ask what was their merit before God that they should be crowned, inquire also w …”"
+
+[[bindings]]
+source_id = "passage.nicene-and-post-nicene-fathers.series-1-volume-10.new-york-1888.christmas-handbooks-chrysostom-matthew-homily-9.3"
+loci = ["John Chrysostom, Homily IX on Matthew, 3"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:a6bdb8b38d75642efc8108da305f4788c6cf2bc32be50fed7393538c5d11f883"
+claim_keys = ["c34-84-chrysostom-waveless-harbor-these", "c34-q84-borne-away-speedily-into-waveless", "c34-q86-these-there-also-others-more"]
+context = "NPNF First Series, Volume X: Saint Chrysostom: Homilies on the Gospel of Saint Matthew. Quoted or relied on in 34-holy-innocents (3 audit rows); first: Chrysostom, \"waveless harbor\" and \"these are not all\""
+
+[[bindings]]
+source_id = "passage.prosper-gueranger.the-liturgical-year.english-duffy-1868-volume-2.christmas-handbooks-b-gueranger-holy-innocents-mothers-violet-choirboys"
+loci = ["vol-ii-p-312"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:d7c61ff9031bae6838a86544717bee2037377b80a354df4d1da9ad471c587adc"
+claim_keys = ["c34-q95-midst-joy-holy-time-fills", "c34-96-guéranger-relics", "c34-96-attribution-setting-quotation-guéranger-violet", "c34-q112-through-these-youthful-choristers-church"]
+context = "The Liturgical Year: Christmas, Vol. I. Quoted or relied on in 34-holy-innocents (4 audit rows); first: Quotes “In the midst of the joy, which, at this holy time, fills both heaven and earth, the Holy C …”"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-25-wisdom-2fe4073b"
+loci = ["Wis.18.14-15"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ba6486854e8c3bfd51466a3a0992b72fe10788c371c5839b92799410b5cd21f7"
+claim_keys = ["c35-q16-while-things-were-quiet-silence", "c35-18-attribution-setting-quotation-wisdom"]
+context = "The Bible, Douay-Rheims, Complete: the Challoner revision, Project Gutenberg eBook 1581. Quoted or relied on in 35-sunday-within-the-octave (2 audit rows); first: Quotes “For while all things were in quiet silence, and the night was in the midst of her course,  …”"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-55-galatians-e95d4a59"
+loci = ["Gal.4.1", "Gal.4.4-7", "Gal.4.6", "Gal.4.4"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d1becf65404d8b685106f60ada2ee449c6fc70f69fdb1e90b6eb4712794c0a17"
+claim_keys = ["c35-37-galatians", "c35-q40-differeth-nothing-servant-though-lord", "c35-q43-when-fulness-time-come-god", "c35-q89-abba-father", "c90-q73-when-fulness-time-come-god"]
+context = "The Bible, Douay-Rheims, Complete: the Challoner revision, Project Gutenberg eBook 1581. Quoted or relied on in 35-sunday-within-the-octave, 90-daily-readings (5 audit rows); first: Galatians 4:1, 4:4–7"
+
+[[bindings]]
+source_id = "passage.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.christmas-handbook-1962-pustet-sunday-octave-lesson-7-ambrose"
+loci = ["Dominica infra Octavam Nativitatis / In III. Nocturno / Lectio vii (Luc. 2, 33) with Homilia sancti Ambrosii, first sentence, printed p. 216"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:35e2b3a408aa2b95f68c2b8f53b15ff14ff879539ef4ead0f8249e9a4eda958b"
+claim_keys = ["c35-65-attribution-setting-quotation-ambrose-vides", "c35-q66-vides-uberem-omnes-gratiam-domini", "c35-q67-see-grace-lord-s-birth"]
+context = "Breviarium Romanum, editio prima post typicam, pars hiemalis. Quoted or relied on in 35-sunday-within-the-octave (3 audit rows); first: Attribution and setting of the quotation: Ambrose, *Vides uberem*"
+
+[[bindings]]
+source_id = "passage.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.christmas-handbook-1962-hist-hadrianum-alia-dominica"
+loci = ["Oratio in alia dominica, printed p. 16, PDF p. 74"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:4fe742702f987a67ac18054d35b6798ccfc928ec4c8b72b33b00ecab1782a339"
+claim_keys = ["c35-77-collect-hadrianum"]
+context = "The Gregorian Sacramentary under Charles the Great, edited from three MSS. of the ninth century by H. A. Wilson. Quoted or relied on in 35-sunday-within-the-octave (1 audit row); first: Collect in the Hadrianum"
+
+[[bindings]]
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-09-03.sunday-within-octave-of-nativity-collect"
+loci = ["sunday-within-octave-of-nativity, Collect; editorial-projection artifact physical lines 1-3; antecedent printed p. 27; text-layer lines 16262-16269 (heading 'Oratio.' at 16262, text 16264-16269); target printed p. 22, no. 142; artifact PDF p. 103"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-09-03"
+source_fingerprint = "sha256:7aa90652e50810ce63b6dec503d71b993c74ec78b748135ba7f3c6bf3c2612ae"
+claim_keys = ["c35-q77-omnipotens-sempiterne-deus-dirige-actus", "c35-83-collect", "c90-q73-omnipotens-sempiterne-deus-dirige", "c92-143-appendix-b-texts-grants-collects", "c92-q149-omnipotens-sempiterne-deus-dirige-actus"]
+context = "Roman 1962 Latin Proper Editorial Projection, 3 September 2026. Quoted or relied on in 35-sunday-within-the-octave, 90-daily-readings, 92-prayers (5 audit rows); first: Quotes “Omnipotens sempiterne Deus, dirige actus nostros in beneplacito tuo: ut in nomine dilecti  …”"
+
+[[bindings]]
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-orations-append209-strict165-2026-10-23-publish-sunday-within-octave-of-nativity--main--collect--all--1"
+loci = ["Seasonal target sunday-within-octave-of-nativity, form main, Collect. Complete historical Latin and English body, actual paired conclusion and all continuations read on printed pages 160, 161; appointment heading/directive and surrounding context read on printed pages 160, 161. ; printed pp. 160-161; PDF pp. 161-162"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-10-23"
+source_fingerprint = "sha256:10199937e2bcfaeb5c5dbb20c83ebf58408ac30a18dbfcf94486a9dd08664907"
+claim_keys = ["c35-q81-o-almighty-eternal-god-direct", "c35-83-collect", "c92-143-appendix-b-texts-grants-collects", "c92-q152-o-almighty-eternal-god-direct"]
+context = "The New Roman Missal in Latin and English, revised edition. Quoted or relied on in 35-sunday-within-the-octave, 92-prayers (4 audit rows); first: Quotes “O almighty and eternal God, direct our actions in conformity with Thy good pleasure, that  …”"
+
+[[bindings]]
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-10-22.phase3-comm-s-thomae-episcopi-martyris-collect"
+loci = ["comm-s-thomae-episcopi-martyris Collect; 1962 printed p. 30, no. 207, column L; artifact PDF p. 111; Pustet Ratisbon 1862 printed p. 25, column L; original PDF p. 111; retained extract p. 6"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-10-22"
+source_fingerprint = "sha256:cbae21e2578996fc16ef1a2239073258e4e84348b1d0aa3cbf4f321ca7b636f3"
+claim_keys = ["c36-q20-deus-pro-cujus-ecclesia-gloriosus", "c36-27-thomas-collect", "c92-q138-deus-pro-cujus-ecclesia-gloriosus", "c92-143-appendix-b-texts-grants-collects"]
+context = "Roman 1962 Latin Proper Editorial Projection, 22 October 2026. Quoted or relied on in 36-the-turn-of-the-year, 92-prayers (4 audit rows); first: Quotes “Deus, pro cujus Ecclesia gloriosus Pontifex Thomas gladiis impiorum occubuit: praesta, qua …”"
+
+[[bindings]]
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-orations-append209-strict165-2026-10-23-publish-comm-s-thomae-episcopi-martyris--main--collect--all--1"
+loci = ["December29 Thomas bishop martyr own Prayer crosses pp157–158.; printed pp. 157-158; PDF pp. 158-159"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-10-23"
+source_fingerprint = "sha256:c4c9c012f2e049dc3b8b3a5a7b4b66e0fbb3547f402135b2d89457400defdd2f"
+claim_keys = ["c36-q25-o-god-whose-church-glorious", "c36-27-thomas-collect", "c92-q142-o-god-whose-church-glorious", "c92-143-appendix-b-texts-grants-collects"]
+context = "The New Roman Missal in Latin and English, revised edition. Quoted or relied on in 36-the-turn-of-the-year, 92-prayers (4 audit rows); first: Quotes “O God, for Whose Church the glorious Bishop Thomas fell by the swords of wicked men, grant …”"
+
+[[bindings]]
+source_id = "passage.prosper-gueranger.the-liturgical-year.english-duffy-1868-volume-2.christmas-handbooks-b-gueranger-st-thomas-liberty-of-the-church"
+loci = ["vol-ii-p-339"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:6d9cd21b6bb6787687c5d1b164c428a7c010d46e0796e178a31402879ff760c2"
+claim_keys = ["c36-32-thomas-twelfth-century-q-martyr", "c36-q34-martyr-liberty-church"]
+context = "The Liturgical Year: Christmas, Vol. I. Quoted or relied on in 36-the-turn-of-the-year (2 audit rows); first: Thomas: Twelfth century; Q \"Martyr for the Liberty\""
+
+[[bindings]]
+source_id = "passage.prosper-gueranger.the-liturgical-year.english-duffy-1868-volume-2.christmas-handbooks-b-gueranger-close-of-year"
+loci = ["vol-ii-p-405"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:e356347fbcee4c90d859e1d3c9ab53fa42f187afd3c8bc8880ecd23ac66b104a"
+claim_keys = ["c36-q49-has-no-special-prayers-beginning", "c36-51-guéranger-close-year-gesù-te", "c36-q51-fervent-act-thanksgiving-god-blessings"]
+context = "The Liturgical Year: Christmas, Vol. I. Quoted or relied on in 36-the-turn-of-the-year (3 audit rows); first: Quotes “has no special prayers for the beginning of the Year on the First of January”"
+
+[[bindings]]
+source_id = "passage.holy-see.raccolta.english-st-john-1910.christmas-handbooks-b-new-years-eve-thanksgiving"
+loci = ["no. 9 Thanksgiving on New-Year's Eve, printed p. 8"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:2be2cd24cd56b4f8fda40d4db224d8978e9adb4df6e3e58bf1f96c7e7a13e6dd"
+claim_keys = ["c36-55-attribution-setting-quotation-raccolta-no", "c36-q56-two-half-hours-viz-last"]
+context = "The Raccolta, or Collection of Indulgenced Prayers & Good Works, by Ambrose St John: The 1910 Edition. Quoted or relied on in 36-the-turn-of-the-year (2 audit rows); first: Attribution and setting of the quotation: Raccolta no. 9"
+
+[[bindings]]
+source_id = "passage.francis-de-sales.lettres.mackey-persons-in-the-world-benziger-undated.christmas-handbooks-b-book-5-letter-13-to-chantal-29-december-1606"
+loci = ["Book V (Various Letters), letter XIII, To the Same [Madame de Chantal], Wishes of blessing for the New Year, 29th December, 1606, printed pp. 232-233"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:341917aee85d4ed0c1bdfdf0363299b4551d2f42108c7a81ee38bcd985b2e8e4"
+claim_keys = ["c36-q67-behold-year-dearest-child-about", "c36-68-q-sales-december", "c36-q76-when-think-how-have-used"]
+context = "Library of St. Francis de Sales. I.—Letters to Persons in the World. Quoted or relied on in 36-the-turn-of-the-year (3 audit rows); first: Quotes “Behold this year, my dearest child, about to lose itself in the gulf in which all the prec …”"
+
+[[bindings]]
+source_id = "passage.francis-de-sales.lettres.mackey-persons-in-the-world-benziger-undated.christmas-handbooks-b-book-5-letter-14-to-a-lady-29-december-1606"
+loci = ["Book V (Various Letters), letter XIV, To a Lady, Wishes for the New Year, 29th December, 1606, printed pp. 233-234"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:8fe5b68d7bf273e44654c4a66cd8f7a8653bd127e9ccb47a95dd3bdfe1c3f337"
+claim_keys = ["c36-79-q-sales-lady", "c36-q79-wind-off-mortal-life", "c36-q80-while-waiting-see-lord-glorified", "c37-q104-long-live-jesus"]
+context = "Library of St. Francis de Sales. I.—Letters to Persons in the World. Quoted or relied on in 36-the-turn-of-the-year, 37-the-octave-day (4 audit rows); first: Q de Sales: Lady"
+
+[[bindings]]
+source_id = "passage.francis-de-sales.lettres.mackey-persons-in-the-world-benziger-undated.christmas-handbooks-b-book-5-letter-12-to-chantal-28-december-1605"
+loci = ["Book V (Various Letters), letter XII, To Madame de Chantal, Thoughts on the renewal of the year, 28th December, 1605, printed pp. 231-232"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:8c078dacdcde4b04282cbbb960550e52996dbee16b0b2dad54d7de2be61f7ecc"
+claim_keys = ["c36-q87-god-how-wish-child-bethlehem", "c36-90-q-sales-december"]
+context = "Library of St. Francis de Sales. I.—Letters to Persons in the World. Quoted or relied on in 36-the-turn-of-the-year (2 audit rows); first: Quotes “My God! how I wish you, my child, in Bethlehem now with your holy Abbess (the blessed Virg …”"
+
+[[bindings]]
+source_id = "passage.catholic-church.breviarium-romanum.blackwood-bute-winter-1908.christmas-handbook-1962-bute-new-years-day-mattins-lesson-7"
+loci = ["Proper of the Season, New Year's Day, Mattins, third nocturn, Seventh Lesson (Luke ii. 21; St Ambrose, Book ii on Luke ii), heading and first two sentences; printed pp. 313-314"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:8527fc26eb104536d0bf86150a81cc756f4417877151754d3748ab2c645b56c5"
+claim_keys = ["c37-19-attribution-setting-quotation-ambrose-lesson", "c37-q20-child-circumcised", "c37-q21-child-said-unto-us-child"]
+context = "The Roman Breviary, translated by John, Marquess of Bute, new edition for use in England, volume I: Winter. Quoted or relied on in 37-the-octave-day (3 audit rows); first: Attribution and setting of the quotation: Ambrose lesson vii"
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.christmas-handbooks-bernard-circumcision-2-name-jesus"
+loci = ["Bernard of Clairvaux, In Circumcisione Domini sermo II (Second Sermon for the Circumcision), on the name Jesus"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:75af2489c678baefed5e650aa9e55e3456995fd1fe04a222f99af0855a095888"
+claim_keys = ["c37-q30-very-properly-therefore-did-child", "c37-31-attribution-setting-quotation-bernard"]
+context = "St. Bernard's Sermons for the Seasons & Principal Festivals of the Year, Vol. I (Dublin: Browne and Nolan, 1921). Quoted or relied on in 37-the-octave-day (2 audit rows); first: Quotes “Very properly, therefore, did the Child Who was born for us receive the name of Jesus, tha …”"
+
+[[bindings]]
+source_id = "passage.prosper-gueranger.the-liturgical-year.english-duffy-1868-volume-2.christmas-handbooks-b-gueranger-circumcision-mother-of-god"
+loci = ["vol-ii-p-409"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:1d780e891fe2f4dc4a7351111bec7c62743c3cfa7980756095c603e186e4dfe7"
+claim_keys = ["c37-31-attribution-setting-quotation-guéranger", "c37-43-roman-church-has-long-kept", "c37-q48-now-unites-two-intentions-one"]
+context = "The Liturgical Year: Christmas, Vol. I. Quoted or relied on in 37-the-octave-day (3 audit rows); first: Attribution and setting of the quotation: Guéranger"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.temporal-octava-nativitatis-domini-orations"
+loci = ["Secret at printed p. 34, no. 233; artifact PDF p. 115 (marginal number read on the page image)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-09-03"
+source_fingerprint = "sha256:ad151fd6834a6e8a4da1086807816a26804287a55ed8bb9fd7e2c59adb05d972"
+claim_keys = ["c37-50-collect"]
+context = "Missale Romanum, editio typica. Quoted or relied on in 37-the-octave-day (1 audit row); first: Collect"
+
+[[bindings]]
+source_id = "passage.gertrude-the-great.insinuationes-divinae-pietatis.english-kenmare-new-edition.christmas-handbooks-b-part-4-ch-5-circumcision"
+loci = ["Part IV, ch. V, printed pp. 322-325"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:464ae1c8e0bc590f12b2bcac30dea053a684a6f42b0325568384ab0e27f5902a"
+claim_keys = ["c37-69-attribution-setting-quotation-gertrude-iv", "c37-q70-renewed-spirit-mind", "c37-q71-circumcise-yourself-meditating-rule", "c37-q76-kind-master-holds-child-teaches"]
+context = "The Life and Revelations of Saint Gertrude, Virgin and Abbess, of the Order of St. Benedict. New Edition. Quoted or relied on in 37-the-octave-day (4 audit rows); first: Attribution and setting of the quotation: Gertrude IV.5"
+
+[[bindings]]
+source_id = "passage.francis-de-sales.lettres.mackey-persons-in-the-world-benziger-undated.christmas-handbooks-b-book-5-letter-15-to-chantal-holy-name"
+loci = ["Book V (Various Letters), letter XV, To Madame de Chantal, Same Subject [the New Year], undated, printed pp. 234-236"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:69289a6e9218e6f8a6d5e89a82fc09ea494cde44088004cefcad22a138f898b0"
+claim_keys = ["c37-q86-o-jesus-fill-heart-sacred", "c37-87-attribution-setting-quotation-sales", "c37-q94-god", "c37-q94-how-aptly-fits-circumcision-child", "c37-q103-vive-jésus", "c37-q104-long-live-jesus"]
+context = "Library of St. Francis de Sales. I.—Letters to Persons in the World. Quoted or relied on in 37-the-octave-day (6 audit rows); first: Quotes “O JESUS! fill our heart with the sacred balm of your Divine name, that the sweetness of it …”"
+
+[[bindings]]
+source_id = "passage.edward-caswall.lyra-catholica.london-1849.christmas-handbooks-b-holy-name-jesu-dulcis-memoria"
+loci = ["jesu-dulcis-memoria"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:db98ab7bbcb6242b30be0942b6b39e421a3e0f80f0a2e7e169fb6e6aaa44dd4c"
+claim_keys = ["c38-12-caswall-heading", "c38-q13-second-sunday-after-epiphany", "c38-q90-jesu-dulcis-memoria", "c38-q93-jesu-very-thought-sweetness-fills", "c38-94-caswall", "c92-282-appendix-b-texts-grants-cummiskey", "c92-q359-jesu-very-thought-sweetness-fills"]
+context = "Lyra Catholica, London printing of 1849. Quoted or relied on in 38-the-holy-name, 92-prayers (7 audit rows); first: Caswall heading"
+
+[[bindings]]
+source_id = "passage.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.publish-roman-1962-most-holy-name-of-jesus--main--collect--all--1"
+loci = ["most-holy-name-of-jesus/collect"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-08-27"
+source_fingerprint = "sha256:646a778077b66b0218940671aaeb3847810b33293149825b25fa50a77ce8e138"
+claim_keys = ["c38-41-collect", "c38-q50-o-god-didst-appoint-only", "c38-52-english-holy-name-collect-cummiskey", "c92-q173-o-god-didst-appoint-only", "c92-282-appendix-b-texts-grants-cummiskey"]
+context = "The Roman Missal translated into the English language for the use of the laity, first revised edition. Quoted or relied on in 38-the-holy-name, 92-prayers (5 audit rows); first: Collect"
+
+[[bindings]]
+source_id = "passage.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.verify-roman-1962-most-holy-name-of-jesus--main--collect--all--1"
+loci = ["most-holy-name-of-jesus/collect"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-12"
+source_fingerprint = "sha256:5202d8936a533e0122590707b9deeb7ce9bd7860e14ff03bdf8e3dfdfb9cb330"
+claim_keys = ["c38-41-collect", "c38-52-english-holy-name-collect-cummiskey", "c92-282-appendix-b-texts-grants-cummiskey"]
+context = "The Roman Missal translated into the English language for the use of the laity, first revised edition. Quoted or relied on in 38-the-holy-name, 92-prayers (3 audit rows); first: Collect"
+
+[[bindings]]
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-09-03.most-holy-name-of-jesus-collect"
+loci = ["most-holy-name-of-jesus, Collect; editorial-projection artifact physical lines 12-14; antecedent printed p. 378, in the main sanctoral run 'Festa Januarii', under the heading 'Dominica II. post Epiphaniam. / In Festo / SS. Nominis Jesu.' at lines 54878-54881; text-layer lines 54897-54907 (heading 'Oratio.' at 54897, text 54899-54907); target printed p. 34, no. 237; artifact PDF p. 115"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-09-03"
+source_fingerprint = "sha256:d2e6982fde79666b6a3870adb26272a4f426e61e95ef7fd5c5b286c4694800eb"
+claim_keys = ["c38-41-collect", "c38-q45-deus-unigenitum-filium-tuum-constituisti", "c38-52-english-holy-name-collect-cummiskey", "c92-143-appendix-b-texts-grants-collects", "c92-q169-deus-unigenitum-filium-tuum-constituisti"]
+context = "Roman 1962 Latin Proper Editorial Projection, 3 September 2026. Quoted or relied on in 38-the-holy-name, 92-prayers (5 audit rows); first: Collect"
+
+[[bindings]]
+source_id = "passage.catholic-church.breviarium-romanum.blackwood-bute-winter-1908.christmas-handbook-1962-bute-holy-name-mattins-lesson-4"
+loci = ["Proper of the Season, Holy Name of Jesus, Mattins, second nocturn, Fourth Lesson (St Bernard, 15th on the Song of Songs), heading and first five sentences; printed p. 368"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:cf4b4a7e63caa565020f631c0b25d073ccd94072b403833e77da3a0fe16febeb"
+claim_keys = ["c38-59-attribution-setting-quotation-lesson-iv", "c38-q61-oil-indeed-giveth-light-meat"]
+context = "The Roman Breviary, translated by John, Marquess of Bute, new edition for use in England, volume I: Winter. Quoted or relied on in 38-the-holy-name (2 audit rows); first: Attribution and setting of the quotation: lesson iv (Bute)"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-24-canticle-of-canticles-147bc517"
+loci = ["Cant.1.2"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:12305302af5bd9468b6a70ea89400e21aa5b7f76c89fd30747beb3d2f7a32f9f"
+claim_keys = ["c38-q60-name-oil-poured-out"]
+context = "The Bible, Douay-Rheims, Complete: the Challoner revision, Project Gutenberg eBook 1581. Quoted or relied on in 38-the-holy-name (1 audit row); first: Quotes “Thy name is as oil poured out”"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rg-108"
+loci = ["aas-52-p-615-rubricae-generales-n-108"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:7f7d62e456abc703c4104f5c1221724990d1ff4b3255f390ccf76ff04db23389"
+claim_keys = ["c39-19-st-telesphorus-commemorated-lauds-low"]
+context = "Acta Apostolicae Sedis, volume 52. Relied on in 39-toward-the-epiphany (1 audit row); first: St Telesphorus is commemorated at Lauds and at low Mass, unless 5 January is the Sunday of the Holy Name; he has no lesson (Q9)"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-n-111-a"
+loci = ["aas-52-p-615-rubricae-generales-n-111-a"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-18"
+source_fingerprint = "sha256:69435d78b9b5e513062ff3e93539a3e41f383a77fdfc4298ed06719dfeeff32c"
+claim_keys = ["c39-19-st-telesphorus-commemorated-lauds-low"]
+context = "Acta Apostolicae Sedis, volume 52. Relied on in 39-toward-the-epiphany (1 audit row); first: St Telesphorus is commemorated at Lauds and at low Mass, unless 5 January is the Sunday of the Holy Name; he has no lesson (Q9)"
+
+[[bindings]]
+source_id = "passage.prosper-gueranger.the-liturgical-year.english-duffy-1868-volume-2.christmas-handbooks-b-gueranger-vigil-of-epiphany-telesphorus"
+loci = ["vol-ii-p-484"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:786e69b5795778ef857edcc81e05171e8ee77e08d48638112b7c65d9ea31d1e5"
+claim_keys = ["c39-q58-must-spend-fifth-january-preparing", "c39-59-attribution-setting-quotation-guéranger-january", "c39-q69-twelfth-day-since-birth-emmanuel"]
+context = "The Liturgical Year: Christmas, Vol. I. Quoted or relied on in 39-toward-the-epiphany (3 audit rows); first: Quotes “We must spend this fifth of January in preparing ourselves for the Manifestation which Jes …”"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rg-26"
+loci = ["aas-52-p-600-rubricae-generales-n-26"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:5572466179c6d7271bad73a0711292b63fe0d3f0474c9343e33f6403de86cf63"
+claim_keys = ["c39-70-books-january-feria-christmastide-unless"]
+context = "Acta Apostolicae Sedis, volume 52. Relied on in 39-toward-the-epiphany (1 audit row); first: In the 1962 books 5 January is a feria of Christmastide, unless it is the Sunday of the Holy Name or Our Lady's Saturday (Q9)"
+
+[[bindings]]
+source_id = "passage.nicene-and-post-nicene-fathers.series-2-volume-7.new-york-1894.christmas-handbooks-gregory-oration-39.14"
+loci = ["Gregory of Nazianzus, Oration XXXIX.14"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:e652a7a9dc44fd749afae819b4bdbb11648448c57be0f2f30fbbdb6763f5f24a"
+claim_keys = ["c39-q81-birth-duly-kept-festival-both", "c39-86-attribution-setting-quotation-nazianzen"]
+context = "NPNF Second Series, Volume VII: Cyril of Jerusalem, Gregory Nazianzen. Quoted or relied on in 39-toward-the-epiphany (2 audit rows); first: Quotes “At His birth we duly kept Festival, both I, the leader of the Feast, and you, and all that …”"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-33-osee-9c572236"
+loci = ["Os.2.14"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7b996377951e1504746c31c2e2b6ee1d131ee4ec54950d0eb7372c46bb5f3482"
+claim_keys = ["c90-q50-therefore-behold-will-allure-will"]
+context = "The Bible, Douay-Rheims, Complete: the Challoner revision, Project Gutenberg eBook 1581. Quoted or relied on in 90-daily-readings (1 audit row); first: Quotes “Therefore, behold I will allure her, and will lead her into the wilderness: and I will spe …”"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-65-hebrews-78520956"
+loci = ["Heb.10.5"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:0c686e9320485622fa117ab272c9fdd8858abc5e2473747a5b8ee6557bd89d3b"
+claim_keys = ["c90-q52-sacrifice-oblation-wouldest-body-hast"]
+context = "The Bible, Douay-Rheims, Complete: the Challoner revision, Project Gutenberg eBook 1581. Quoted or relied on in 90-daily-readings (1 audit row); first: Quotes “Sacrifice and oblation thou wouldest not: but a body thou hast fitted to me.”"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-54-2-corinthians-f732ea5d"
+loci = ["2Cor.8.9"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d46805368cfb0a0832754b383d0c21f3e10361c941f720df0f6e28be6a1f43d2"
+claim_keys = ["c90-q54-know-grace-lord-jesus-christ"]
+context = "The Bible, Douay-Rheims, Complete: the Challoner revision, Project Gutenberg eBook 1581. Quoted or relied on in 90-daily-readings (1 audit row); first: Quotes “For you know the grace of our Lord Jesus Christ, that being rich he became poor for your s …”"
+
+[[bindings]]
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-09-03.vigil-nativity-lord-collect"
+loci = ["vigil-nativity-lord, Collect; editorial-projection artifact physical lines 1-4; antecedent Pustet Ratisbon 1862, whole-book text layer lines 14764-14775 (that book's page images are registered storage=remote and were not available to this lane; every 1862 reading here rests on the text layer alone); target printed p. 15, no. 99; artifact PDF p. 96 (marginal number read on the page image)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-09-03"
+source_fingerprint = "sha256:09ca88bd3d0558e5bf59036d2f58bef44db5065f4fdd36b90a2a2fcc8998ac21"
+claim_keys = ["c92-q59-deus-nos-redemptionis-nostrae-annua", "c92-143-appendix-b-texts-grants-collects"]
+context = "Roman 1962 Latin Proper Editorial Projection, 3 September 2026. Quoted or relied on in 92-prayers (2 audit rows); first: Quotes “Deus, qui nos redemptionis nostrae annua exspectatione laetificas: praesta; ut Unigenitum  …”"
+
+[[bindings]]
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-orations-remaining-strict12-publish-vigil-nativity-lord--main--collect--all--1"
+loci = ["Christmas Eve, printed133 heading and own Prayer, through135 ending.; printed pp. 133-135; PDF 134,135,136"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-10-23"
+source_fingerprint = "sha256:c3eedde4edceb859d62cbdb70c0c3ad30d19c63b9bbfd217732f3d6ef1b16600"
+claim_keys = ["c92-q63-o-god-dost-gladden-us", "c92-143-appendix-b-texts-grants-collects"]
+context = "The New Roman Missal in Latin and English, revised edition. Quoted or relied on in 92-prayers (2 audit rows); first: Quotes “O God, Who dost gladden us year by year with the expectation of our redemption, grant that …”"
+
+[[bindings]]
+source_id = "passage.third-plenary-council-of-baltimore.manual-of-prayers.new-york-catholic-publication-society-1889.christmas-handbooks-b-te-deum-latin"
+loci = ["Special Prayers / The Te Deum laudamus, Latin, printed pp. 160-162"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:372ce64ce7a20c760a5b6e846078f8f62e50cf397b4313fe44cb79783e4fd9ae"
+claim_keys = ["c92-q263-te-deum-laudamus-te-dominum", "c92-q264-te-aeternum-patrem-omnis-terra", "c92-q265-tibi-omnes-angeli-tibi-coeli", "c92-q266-tibi-cherubim-seraphim-incessabili-voce", "c92-q267-sanctus-sanctus-sanctus-dominus-deus", "c92-q268-pleni-sunt-coeli-terra-majestatis", "c92-q269-te-gloriosus-apostolorum-chorus", "c92-q270-te-prophetarum-laudabilis-numerus", "c92-q271-te-martyrum-candidatus-laudat-exercitus", "c92-q272-te-per-orbem-terrarum-sancta", "c92-q273-patrem-immensae-majestatis", "c92-q274-venerandum-tuum-verum-unicum-filium", "c92-q275-sanctum-quoque-paraclitum-spiritum", "c92-q276-tu-rex-gloriae-christe", "c92-q277-tu-patris-sempiternus-es-filius", "c92-q278-tu-liberandum-suscepturus-hominem-non", "c92-q279-tu-devicto-mortis-aculeo-aperuisti", "c92-q280-tu-dexteram-dei-sedes-gloria", "c92-q281-judex-crederis-esse-venturus", "c92-282-appendix-b-texts-grants-cummiskey", "c92-q282-te-ergo-quaesumus-tuis-famulis", "c92-q283-aeterna-fac-sanctis-tuis-gloria", "c92-q284-salvum-fac-populum-tuum-domine", "c92-q285-rege-eos-extolle-illos-usque", "c92-q286-per-singulos-dies-benedicimus-te", "c92-q287-laudamus-nomen-tuum-saeculum-saeculum", "c92-q288-dignare-domine-die-isto-sine", "c92-q289-miserere-nostri-domine-miserere-nostri", "c92-q290-fiat-misericordia-tua-domine-super", "c92-q291-te-domine-speravi-non-confundar", "c92-q295-verse-te-ergo-quaesumus-beseech"]
+context = "A Manual of Prayers for the Use of the Catholic Laity (New York: The Catholic Publication Society Co.; London: Burns & Oates, 1889). Quoted or relied on in 92-prayers (31 audit rows); first: Quotes “Te Deum laudamus: * te Dominum confitemur.”"
+
+[[bindings]]
+source_id = "passage.third-plenary-council-of-baltimore.manual-of-prayers.new-york-catholic-publication-society-1889.christmas-handbooks-b-te-deum-english"
+loci = ["Special Prayers / The Te Deum laudamus, English, printed pp. 160-162"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:a9aa785a5901bbe95192e7e82de6d7357b8ff27c49859d7cfc2a920dc969997b"
+claim_keys = ["c92-q263-praise-o-god-acknowledge-lord", "c92-q264-earth-doth-worship-father-everlasting", "c92-q265-angels-heavens-powers-therein", "c92-q266-cherubim-seraphim-cry-unceasing-voice", "c92-q267-holy-holy-holy-lord-god", "c92-q268-heavens-earth-full-majesty-glory", "c92-q269-glorious-choir-apostles", "c92-q270-admirable-company-prophets", "c92-q271-white-robed-army-martyrs-praise", "c92-q272-holy-church-throughout-world-doth", "c92-q273-father-infinite-majesty", "c92-q274-thine-adorable-true-only-son", "c92-q275-also-holy-ghost-paraclete", "c92-q276-art-king-glory-o-christ", "c92-q277-art-everlasting-son-father", "c92-q278-having-taken-upon-deliver-man", "c92-q279-having-overcome-sting-death-didst", "c92-q280-sittest-right-hand-god-glory", "c92-q281-believe-shalt-come-judge", "c92-282-appendix-b-texts-grants-cummiskey", "c92-q282-beseech-therefore-help-servants-hast", "c92-q283-make-them-numbered-saints-glory", "c92-q284-o-lord-save-people-bless", "c92-q285-govern-them-lift-them-up", "c92-q286-day-day-bless", "c92-q287-praise-name-ever-world-without", "c92-q288-vouchsafe-o-lord-day-keep", "c92-q289-have-mercy-us-o-lord", "c92-q290-let-mercy-o-lord-upon", "c92-q291-o-lord-have-hoped-let", "c92-q295-verse-te-ergo-quaesumus-beseech"]
+context = "A Manual of Prayers for the Use of the Catholic Laity (New York: The Catholic Publication Society Co.; London: Burns & Oates, 1889). Quoted or relied on in 92-prayers (31 audit rows); first: Quotes “We praise Thee, O God: we acknowledge Thee to be the Lord.”"
+
+[[bindings]]
+source_id = "passage.hierarchy-of-england-and-wales.westminster-hymnal.washbourne-terry-1912.christmas-handbooks-b-adeste-fideles-oakeley"
+loci = ["no. 5 Adeste fideles, printed p. 5"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:1f593a8fb3b66751c8a34c3613238d05cbb25808f3f9caed2e8f2672f2742a0d"
+claim_keys = ["c92-282-appendix-b-texts-grants-cummiskey", "c92-q302-come-ye-faithful-joyful-triumphant"]
+context = "The Westminster Hymnal, London: R. & T. Washbourne, 1912. Quoted or relied on in 92-prayers (2 audit rows); first: Appendix B texts and their grants: Cummiskey"
+
+[[bindings]]
+source_id = "passage.third-plenary-council-of-baltimore.manual-of-prayers.new-york-catholic-publication-society-1889.christmas-handbooks-b-grace-before-and-after-meals"
+loci = ["Grace before and after Meals, printed pp. 58-59"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:3ae074fed7b57c836ab3b289175b672fe11759ae7b25a1034e82292268479df8"
+claim_keys = ["c92-q419-before-meals-bless-us-o", "c92-q422-after-meals-give-thanks-o", "c92-462-appendix-b-texts-grants-records"]
+context = "A Manual of Prayers for the Use of the Catholic Laity (New York: The Catholic Publication Society Co.; London: Burns & Oates, 1889). Quoted or relied on in 92-prayers (3 audit rows); first: Quotes “Before meals. Bless us, O Lord, and these Thy gifts, which we are about to receive from Th …”"
+
+[[bindings]]
+source_id = "passage.holy-see.raccolta.english-st-john-1910.christmas-handbooks-b-ejaculations-for-a-happy-death"
+loci = ["no. 427 Ejaculations for a Happy Death, printed p. 369"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:cba8a36dd77fbfb0635ab6ece19502bc3dfa195bd4edced1ef5c63c28b5f18fc"
+claim_keys = ["c92-462-appendix-b-texts-grants-records", "c92-q480-jesus-mary-joseph-give-heart"]
+context = "The Raccolta, or Collection of Indulgenced Prayers & Good Works, by Ambrose St John: The 1910 Edition. Quoted or relied on in 92-prayers (2 audit rows); first: Appendix B texts and their grants: records named"
+
+[[bindings]]
+source_id = "passage.catholic-church.codex-iuris-canonici-1917.vatican-polyglot-1918.christmas-handbook-1962-law-canon-1250"
+loci = ["canon-1250"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:10e4433f11a503e728facd8172377b816efd6506900e0160211e829d0645ddd5"
+claim_keys = ["c95-98-scope-appendix-cited"]
+context = "Codex Iuris Canonici — Typis Polyglottis Vaticanis printing, 1918. Relied on in 95-scope (1 audit row); first: Scope appendix: to as cited"
+
+[[bindings]]
+source_id = "passage.catholic-church.codex-iuris-canonici-1917.vatican-polyglot-1918.christmas-handbook-1962-law-canon-1248"
+loci = ["canon-1248"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:2f804da2c9314d7ca7fbf5a173217dc7905caea1fb3dfd57592e005f7141c5a5"
+claim_keys = ["c95-98-scope-appendix-cited"]
+context = "Codex Iuris Canonici — Typis Polyglottis Vaticanis printing, 1918. Relied on in 95-scope (1 audit row); first: Scope appendix: to as cited"
+
+[[bindings]]
+source_id = "passage.third-plenary-council-of-baltimore.manual-of-prayers.new-york-catholic-publication-society-1889.christmas-handbook-1962-law-holyday-table"
+loci = ["p. 16"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:82b107e7c0c94ec44d042c088c3d12f1e8484cc05dd3e755091bb1153f348442"
+claim_keys = ["c95-98-scope-appendix-cited"]
+context = "A Manual of Prayers for the Use of the Catholic Laity (New York: The Catholic Publication Society Co.; London: Burns & Oates, 1889). Quoted or relied on in 95-scope (1 audit row); first: Scope appendix: to as cited"
+
+[[bindings]]
+source_id = "passage.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2026.miscellaneous-notes"
+loci = ["miscellaneous-notes"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-07-25"
+source_fingerprint = "sha256:74d036d3c18b3146f1381c9dc7c00d6f3e4754baf85b93a28bfbea522ec568c5"
+claim_keys = ["c95-98-scope-appendix-cited"]
+context = "Liturgical Calendar for the Dioceses of the United States of America - 2026. Relied on in 95-scope (1 audit row); first: Scope appendix: to as cited"
+
+[[bindings]]
+source_id = "passage.catholic-church.codex-iuris-canonici-1917.vatican-polyglot-1918.christmas-handbook-1962-law-canon-806-paragraph-1"
+loci = ["canon-806"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:7dec427052ef4b3ed3d94a8a6b17fee0e4371293ad6dd3ebb3fd6962a18912c9"
+claim_keys = ["c95-98-scope-appendix-cited"]
+context = "Codex Iuris Canonici — Typis Polyglottis Vaticanis printing, 1918. Relied on in 95-scope (1 audit row); first: Scope appendix: to as cited"
+
+[[bindings]]
+source_id = "passage.catholic-church.codex-iuris-canonici-1917.vatican-polyglot-1918.christmas-handbook-1962-law-canon-808"
+loci = ["canon-808"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:5eb0a7028e14bc259e5f308bf9b3bb610ac7765295e5076b5d4ac28568b1189e"
+claim_keys = ["c95-98-scope-appendix-cited"]
+context = "Codex Iuris Canonici — Typis Polyglottis Vaticanis printing, 1918. Relied on in 95-scope (1 audit row); first: Scope appendix: to as cited"
+
+[[bindings]]
+source_id = "passage.catholic-church.codex-iuris-canonici-1917.vatican-polyglot-1918.christmas-handbook-1962-law-canon-867-paragraphs-1-4"
+loci = ["canon-867"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:2eafbf82db4bdceb04efd749dc687062f67e000940746ff586fbabfefa8c97a9"
+claim_keys = ["c95-98-scope-appendix-cited"]
+context = "Codex Iuris Canonici — Typis Polyglottis Vaticanis printing, 1918. Relied on in 95-scope (1 audit row); first: Scope appendix: to as cited"
+
+[[bindings]]
+source_id = "passage.catholic-church.codex-iuris-canonici-1917.vatican-polyglot-1918.canon-1108-paragraph-2"
+loci = ["canon-1108"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-18"
+source_fingerprint = "sha256:582107e4baeb4bdf0bca0208c8c50b8a1025b117c9d92505e681137f492117a2"
+claim_keys = ["c95-98-scope-appendix-cited"]
+context = "Codex Iuris Canonici — Typis Polyglottis Vaticanis printing, 1918. Relied on in 95-scope (1 audit row); first: Scope appendix: to as cited"
+
+[[bindings]]
+source_id = "passage.council-of-trent.canones-et-decreta.latin-tauchnitz-1887.sessio-24-ref-matr-10"
+loci = ["sessio-24-reformatio-matrimonii-10"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-18"
+source_fingerprint = "sha256:ead8b4e29d0f906406f5e2118ae8cdbda82a00df0d038cc4c6223832043427ca"
+claim_keys = ["c95-98-scope-appendix-cited"]
+context = "Canones et decreta sacrosancti oecumenici Concilii Tridentini, editio stereotypa undecima. Relied on in 95-scope (1 audit row); first: Scope appendix: to as cited"
+
+[[bindings]]
+source_id = "passage.catholic-church.codex-iuris-canonici-1983.latin-vatican-web-codex-2026-07-25.christmas-handbook-1962-canon-1248"
+loci = ["canon-1248"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:babad7464524b128355e1039342df7600e668c61e21f59b371170a379ecc67df"
+claim_keys = ["c95-106-present-law-us-decree-december"]
+context = "Codex Iuris Canonici, Books I-V and VII — Vatican Latin web state. Relied on in 95-scope (1 audit row); first: Present law: the US decree of 13 December 1991, confirmed and in force from 1 January 1993, keeps Christmas and 1 January as holy days and lifts the 1 January p"
+
+[[bindings]]
+source_id = "passage.catholic-church.codex-iuris-canonici-1983.english-vatican-web-codex-2026-07-25.christmas-handbook-1962-canon-1248"
+loci = ["canon-1248"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-09"
+source_fingerprint = "sha256:b5fbdf49b1958dbe36d0906fe29323b528ee58a6c747291f5d599932fa1e8b86"
+claim_keys = ["c95-106-present-law-us-decree-december"]
+context = "Code of Canon Law, selected canon-range pages — Vatican English web state. Relied on in 95-scope (1 audit row); first: Present law: the US decree of 13 December 1991, confirmed and in force from 1 January 1993, keeps Christmas and 1 January as holy days and lifts the 1 January p"

@@ -1,0 +1,20 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.catholic-church.codex-iuris-canonici-1917.vatican-polyglot-1918.christmas-handbook-1962-law-p359-checked-text-1ea424c5"
+edition_id = "edition.catholic-church.codex-iuris-canonici-1917.vatican-polyglot-1918"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The 1917 Latin code in its 1918 Vatican printing, public domain in the United States by date of publication."
+rights_jurisdiction = "United States"
+provenance = "Transcribed on 2026-12-09 by research lane R-TLM (law) of the Christmas handbooks from the page image named in each line's locator (scan page n412, fetched whole on 2026-12-09 and matching SHA-256 2a8021f5e0ba755069247e60538887ea97799c9d4f4d296aef9127568422d02c); the OCR layer was used only to find the page. No source text passed through a language model."
+retrieved = "2026-12-09"
+sha256 = "1ea424c507d800fba108dd7034c4b28e26da59ba9a5ef6306158702d60faf18e"
+byte_size = 211
+path = "src/sources/works/catholic-church/codex-iuris-canonici-1917/editions/vatican-polyglot-1918/artifacts/christmas-handbook-1962-law-p359-checked-text-1ea424c5/cic1917-p359.txt"
+derived_from = "artifact.catholic-church.codex-iuris-canonici-1917.vatican-polyglot-1918.leaf-n412-a3-2a8021f5"
+transformation = "Read the named printed page(s) as image(s) of the parent artifact and transcribe the quoted extent with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator naming the printed page or column; preserve the printing's wording, spelling, capitalization, accents and punctuation; join line-end hyphenation; expand nothing; omit running heads, marginal numbers and footnote markers unless a line says otherwise."
+indexable = true
+encoding = "utf-8"
+notes = "Footnote markers are omitted."

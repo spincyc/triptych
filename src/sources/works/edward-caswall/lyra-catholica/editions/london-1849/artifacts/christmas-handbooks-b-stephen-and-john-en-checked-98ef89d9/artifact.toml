@@ -1,0 +1,21 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.edward-caswall.lyra-catholica.london-1849.christmas-handbooks-b-stephen-and-john-en-checked-98ef89d9"
+edition_id = "edition.edward-caswall.lyra-catholica.london-1849"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The 1849 London printing is in the public domain in the United States on the pre-1931 line as derived for calendar year 2026, and 17 U.S.C. 104A restoration is unavailable because United Kingdom protection for a translator who died in 1878 ended in 1948; the edition's ia-djvu-ocr record argues the case in full. This focused transcription reproduces only Caswall's printed English, the Latin incipits he prints as headings and his printed headings; it adds no authorship. The Google page-foot stamp on the page images is not text of the book and is not reproduced."
+rights_jurisdiction = "United States"
+source_url = "https://archive.org/download/LyraCatholica1849/LyraCatholica1849.pdf"
+provenance = "Transcribed by research lane R-WIT-B (sub-lane s2) of the Christmas seasonal handbooks from page images of the exact registered PDF artifact.edward-caswall.lyra-catholica.london-1849.ia-scan-pdf, re-fetched whole with curl -sSL on 2026-12-09 and matched to its registered SHA-256 c8f7b620f69a376613e1e8956b41c4047485aee0ab3d5726be60b666305238f9 with sha256sum before use. No source text passed through a language model."
+retrieved = "2026-12-09"
+sha256 = "98ef89d927246ae11212d93c2c8d621cff397455c8a642a74397b8d91834b73c"
+byte_size = 3229
+path = "src/sources/works/edward-caswall/lyra-catholica/editions/london-1849/artifacts/christmas-handbooks-b-stephen-and-john-en-checked-98ef89d9/english.txt"
+derived_from = "artifact.edward-caswall.lyra-catholica.london-1849.ia-scan-pdf"
+transformation = "Read on page images rendered with pdftoppm at 200 dpi, with doubtful points re-read at 500 and 600 dpi (600 dpi is the native resolution of the page images), on 2026-12-09. Body pages: PDF page = printed page + 38, checked on every running folio opened. One sense unit per LF-terminated UTF-8 line (a printed verse line, heading, or prose paragraph), each prefixed by a braced printed-page locator such as {p. 51}. Wording, spelling, elision, accents, capitalization and pointing as printed, with these declared renderings: words set in capitals and small capitals (including the opening word of each hymn or poem) are given in full capitals; the ligatures ae and oe are expanded; the apostrophe is U+2019, single quotation marks U+2018/U+2019, double quotation marks U+201C/U+201D, the dash U+2014; the printer's space before ! ? ; : and inside quotation marks is not reproduced; physical line wraps and division hyphens are joined; running heads, folios, printer's signatures, rules, ornaments and indentation are not reproduced; italic, roman and blackletter are not distinguished. Blackletter day headings are given in ordinary case as printed; headings set in full capitals stay in capitals. The OCR text layer (ia-djvu-ocr) was used only to find the pages and, after transcription, as a word-level cross-check whose every disagreement was resolved on the image."
+indexable = true
+encoding = "utf-8"
+notes = "Printed pp. 285-290, PDF pp. 323-328, in the third portion of the book, HYMNS FROM VARIOUS SOURCES, which the Preface (p. vii) says draws the hymns to St. Stephen and St. John the Evangelist from the Monastic Breviary of Cluny: Feast of St. Stephen the Protomartyr. December 26. O qui tuo dux Martyrum (seven stanzas, the seventh a doxology); Feast of St. John the Evangelist. December 27. Quae dixit, egit, pertulit (five stanzas, the fifth a doxology); Another Hymn for the same Feast. Jussu tyranni pro fide (six stanzas, the sixth a doxology). The hymns carry no Hour heading. READINGS: p. 286 prints bruisèd with a grave accent, retained; p. 287 prints the incipit Quæ, expanded to Quae; p. 289 prints the incipit Jussu with a dot-shaped mark above the first u at the native 600 dpi, read as a speck and not transcribed; the p. 289 signature U is omitted. 84 LF-terminated lines."

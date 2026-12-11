@@ -1,0 +1,20 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.john-beleth.summa-de-ecclesiasticis-officiis.latin-migne-pl-202.christmas-handbook-1962-hist-lxix-col-76-checked-text-d11cbe96"
+edition_id = "edition.john-beleth.summa-de-ecclesiasticis-officiis.latin-migne-pl-202"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This focused transcription reproduces a few sentences of John Beleth's Latin as printed in Migne's Patrologia Latina volume 202 (Paris: J.-P. Migne), a printing published long before 1931 and in the public domain in the United States (guidance/missals.md section 5, Cornell's chart as current on 1 January 2026); the underlying medieval text is likewise public domain. A faithful transcription adds no original authorship, and nothing of the Internet Archive's delivery is reproduced."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-09 by the HISTORY sub-lane of research lane R-TLM of the Christmas handbooks from the page image artifact.john-beleth.summa-de-ecclesiasticis-officiis.latin-migne-pl-202.christmas-handbook-1962-hist-ia-leaf-n43-dce81d22 (sha256 dce81d225aed2739f5271eae37a96516d9f736365c62596ec69f4ff0fe682d78), read on the image itself. The retained optical text layer artifact.john-beleth.summa-de-ecclesiasticis-officiis.latin-migne-pl-202.ia-djvu-ocr-22b781bf was used only to find the locus; where it differs, the page governs. No source text passed through a language model between the page image and these bytes."
+retrieved = "2026-12-09"
+sha256 = "d11cbe96daa9abafe691515aa0b02e74cf715de81ac2222e4a513d7a223144c3"
+byte_size = 1087
+path = "src/sources/works/john-beleth/summa-de-ecclesiasticis-officiis/editions/latin-migne-pl-202/artifacts/christmas-handbook-1962-hist-lxix-col-76-checked-text-d11cbe96/beleth-summa-lxix-three-masses.txt"
+derived_from = "artifact.john-beleth.summa-de-ecclesiasticis-officiis.latin-migne-pl-202.christmas-handbook-1962-hist-ia-leaf-n43-dce81d22"
+transformation = "Read the named column on the parent page image (local crops of the unmodified fetched bytes, enlarged for small type) and transcribe the quoted extent with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator naming the volume column; preserve the printing's wording, spelling (including j and the ae/oe ligatures as printed), capitalization and punctuation; join line-end hyphenation; the printer's space before a colon, semicolon or comma is not reproduced; italics are not marked; expand nothing. The extent is selected sentences, not continuous text: each line is a whole printed sentence, and the sentences between non-adjacent lines are omitted."
+notes = "Lines 1-5 are continuous on col. 76; between lines 5 and 6 the printing has the objection of a 'semidoctus aliquis grammaticus' on lux fulgens and its answer, and the end of the dawn Mass (Ecce completa sunt), which are omitted. The chapter is cap. LXIX De Nativitate Domini by the optical text layer; the running head of the edition is RATIONALE DIVINORUM OFFICIORUM."
+indexable = true
+encoding = "utf-8"

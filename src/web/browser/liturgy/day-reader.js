@@ -737,7 +737,9 @@
         ['Celebration', winner && winner.name],
         ['Rank', winner && (winner.rank || winner.grade || winner.class)],
         ['Color', winner && winner.color],
-        ['Season', runtime.derived && runtime.derived.season && T.titleCase(runtime.derived.season)],
+        ['Season', (function (season) { return season && T.titleCase(season); })(
+          runtime.branch && runtime.branch.season !== undefined
+            ? runtime.branch.season : runtime.derived && runtime.derived.season)],
         ['Standing', runtime.result.resolved && runtime.result.resolved.standing]
       ]));
       detailsBody.appendChild(calendar);
