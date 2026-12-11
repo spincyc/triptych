@@ -134,6 +134,12 @@ BARE_SYSTEM_ROOT = re.compile(
 # filesystem path; subpaths ('/grace/sub'), extensions ('/a.txt'), punctuation,
 # digits, and unquoted /grace still fail the path scan.
 QUOTED_SLASH_SUFFIX = re.compile(r"'/[a-z]{2,}'")
+# A URL's language segment named in prose, as in "the English at the same
+# path under /en/", is two lowercase ASCII letters between slashes and names
+# no host detail; a further segment (/en/x), a third letter (/eng/), capitals,
+# digits, a suffix (/en/.cache), a hyphen or a leading word character still
+# fail the path scan; a sentence's closing period after it is prose.
+URL_LANGUAGE_SEGMENT = re.compile(r"(?<![\w./\\*])/[a-z]{2}/(?![\w/\\*-]|\.[\w/])")
 # A word hyphenated across a line break in a quoted transcription, as in
 # "spon-/sam" or "de-/sponsationis", marks the break with "-/" between letters;
 # the fragment after it is one bare word, like a bare system root. A further
@@ -469,9 +475,9 @@ def public_files(files: dict[str, bytes], root: Path) -> None:
             # Keep wrapped raw tokens visible alongside decoded header values.
             operation_strings = [*strings, text]
         if any(root.resolve().as_posix() in value
-               or FILESYSTEM_PATH.search(TRANSCRIPTION_LINE_BREAK.sub("- ", QUOTED_SLASH_SUFFIX.sub(" ", BARE_SYSTEM_ROOT.sub(
+               or FILESYSTEM_PATH.search(TRANSCRIPTION_LINE_BREAK.sub("- ", QUOTED_SLASH_SUFFIX.sub(" ", URL_LANGUAGE_SEGMENT.sub(" ", BARE_SYSTEM_ROOT.sub(
                    " ", HTML_CLOSING_TAG.sub(
-                       " ", PLACEHOLDER_PATH.sub(" ", HTTP_URL.sub(" ", value)))))))
+                       " ", PLACEHOLDER_PATH.sub(" ", HTTP_URL.sub(" ", value))))))))
                for value in strings):
             raise ArchiveError(f"private absolute filesystem path in {name}; "
                                "only result notes support --redact-repository-paths")
