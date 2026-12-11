@@ -1,11 +1,11 @@
 inventory_schema = 1
 record_type = "publication-source-inventory"
 provider = "gpt"
-audited_on = "2026-12-10"
+audited_on = "2026-12-11"
 discovery_rule = "src/gpt/**/main.tex"
-publication_count = 167
-source_surface_file_count = 4541
-snapshot = "sha256:184d5c84bd54ca9de4baba6417794d0e4a8d35b1e49b92134954b0a5d8065323"
+publication_count = 168
+source_surface_file_count = 4631
+snapshot = "sha256:2725a4e5ef2418efdd17a740c211cac8bcc7ca11fbb8f86ba702a5f31e05846b"
 
 [[owners]]
 id = "owner.articles.faith.four-last-things"
@@ -1167,6 +1167,17 @@ inventory_state = "sources-categorized"
 source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "repository-internal", "scholastic", "scripture", "secondary"]
 [[documents.record_owners]]
 id = "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent"
+relationship = "local"
+
+[[documents]]
+id = "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"
+main = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "repository-internal", "scholastic", "scripture", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"
 relationship = "local"
 
 [[documents]]
@@ -11644,6 +11655,546 @@ path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-adve
 sha256 = "68610e1a1c211cc69307b3770dc3bcc9609ee8862dd1775c095f215fae084353"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/blocking-findings-v1.toml"
+sha256 = "a11aad7c4282bf680187f1802261e88787c09e480a9fd20d5fc0a3a20fd2621f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/packets/artifact-gates-0000.txt"
+sha256 = "af6be8fce115c0d256989a5e00848ec5bb5647ba83b79da32e62035cdfd9107f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/packets/artifact-gates-0001.txt"
+sha256 = "452a4cfc7fb7356ffbe18cacd7f508068e2b9c94e49ad0bca483a8f71dd82895"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/packets/author-study-0000.txt"
+sha256 = "4387bee4c57d3ce3949fde3a52263ec05007e2de9c3d2d00a5f44629bf58722c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/packets/author-study-0001.txt"
+sha256 = "751e8b8502cdc24ea52b15e73b547464ac00556a055e70ade4b3ba660d073297"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/packets/author-study-0002.txt"
+sha256 = "d2d1daa1a1c3de506126943cbc735783a7c38fcf2664a9f9d9df655292875021"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/packets/build-artifacts-0000.txt"
+sha256 = "3d87d316ac278c4aaf0f704bc2cd519f18df60f49fd5b0d35833c7c83231c58f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/packets/build-artifacts-0001.txt"
+sha256 = "306310490bf6933b28fde00c58b03c5b3831fcbcda9f628f85bc84a8adf17354"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/packets/derive-homily-0000.txt"
+sha256 = "a86bbf8f6a09aaee5464ffcba2fd3626a29b8b59092f6321ba2c7fa18877ad54"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/packets/derive-homily-0001.txt"
+sha256 = "53843f4dca426332aecec71ce37d9f96755af4d61652e61efceaf5d158321f02"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/packets/derive-synthesis-0000.txt"
+sha256 = "9b0d50b5c130902edf0acf5709051bb6bb67a9fcae482b97f9fef0f71705319a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/packets/derive-synthesis-0001.txt"
+sha256 = "1467d33e7acc12561c4e628390132b2741c58980e2c50046d07c4da37d428e5f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/packets/derive-synthesis-0002.txt"
+sha256 = "9bc059dcc0fdaf547e313f1f9b7a96dd97baece33dfb5d2cf15fdfb016e40429"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/packets/generate-web-0000.txt"
+sha256 = "ccd46b086aa79577b37e3ae41577c9d4c390c8ef2a5e919273005b5316606f9f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/packets/generate-web-0001.txt"
+sha256 = "bee3dc33f5ca536db5e0c1e9046705b40b23a0f7acd1d87c17f47c00d75ef9d9"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/packets/homily-preflight-0000.txt"
+sha256 = "d3c2f12f2b38433eed9ecaa9bad771e29f4481d6a0e9a7aefffb1879d0772f7f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/packets/homily-preflight-0001.txt"
+sha256 = "a6fc0dd715145bd1bd76193a455066187f0a815f4f31faa681ff696f4fff91c8"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/packets/homily-review-0000.txt"
+sha256 = "4e6847bbdf7df59c21425582fc652cf7307dc880443378e9dfa51be60d711e36"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/packets/homily-review-0001.txt"
+sha256 = "421913deb5bb19421046f55aff31a7d95048a32769f373d1c383b5f62f5044ae"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/packets/install-publication-0000.txt"
+sha256 = "75f6953648a1e77180bbb9c8a49bca11e39f76e192fb3459f830294eb286e37b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/packets/install-publication-0001.txt"
+sha256 = "838f056a33578d41e812c78045f565f9f8479e1c7394bd2a16d950483705c131"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/packets/publication-gates-0000.txt"
+sha256 = "4fad3644f82ff5bec7171ba0c6410f814811edc3164cc3e1edb63bbe3c5fc250"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/packets/publication-gates-0001.txt"
+sha256 = "35e6b12dbe80197644c87e2858c82efacbd6302c5599d3d38d9df6e2e3628b69"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/packets/research-0000.txt"
+sha256 = "289d0b353f2d3fb53d7364c06a59f7af5b9f84cb39717a6f422b247f9c5af9f4"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/packets/research-0001.txt"
+sha256 = "68c2e6f46c62621fe74c079c0acb3b9372db301d3b54ada88bfc481c6b5b50d5"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/packets/research-0002.txt"
+sha256 = "f3d5bf08f1372f8cc058e4eb18164a5e45c5ed6c2cce29d509e7a60a6330a6ed"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/packets/research-0003.txt"
+sha256 = "3776f352a7f3dea0094cdc2feed4e709c3bd2cb507b6cb60ae7303888e9489cc"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/packets/research-preflight-0000.txt"
+sha256 = "00a670f6d0d8b9bf5067c0abf3a7d57fed045b4ab2f674f411397d04d6ef5117"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/packets/research-preflight-0001.txt"
+sha256 = "8b22e8256dccc4b31b4cffbd2f2342f2d94807cf87a1cc580d308ec46a15a785"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/packets/research-preflight-0002.txt"
+sha256 = "65e585b58f914cab4560c1c69231508f8f3f067e06731f20f5c9e1997b282fc9"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/packets/research-preflight-0003.txt"
+sha256 = "a34b5332d6ae5a48af71870f9d86a32023849fe148122f782975bda3124f780c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/packets/research-review-0000.txt"
+sha256 = "f280da1f0bd8b445ab6105ba7c0529d7036c7e7ca73deb8a72c7ec30341c28c2"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/packets/research-review-0001.txt"
+sha256 = "f77fcdedbb73fc79f72c9aa27de5c262b505dd1c7c1cfe14292c6a2321b95332"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/packets/research-review-0002.txt"
+sha256 = "b0309a61d0626c9fa3e941a4918fa59c14e1ae7551a6c4946ddb2dd38ad76136"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/packets/research-review-0003.txt"
+sha256 = "6dca69c236d70818e05bfaac9a1cd2751fefe6aaf8892adc5a88491abc97bee3"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/packets/resolve-context-0000.txt"
+sha256 = "7e9620555c6b58fcd7c25398bad33ef218740f007a648103fc227a082241bd49"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/packets/scope-gate-0000.txt"
+sha256 = "cc400a3c67a7da6d02ac0168931ce4f8bad328064f8e72785a47266824474a61"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/packets/source-registration-0000.txt"
+sha256 = "cfd25db0d642eccd8f8111185cc7904ce3a3839a745df00d793954399be264cb"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/packets/source-registration-0001.txt"
+sha256 = "5d8a85db3d208e653c0ff578737b5074ff452687b3cf01079203c86da4153137"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/packets/source-registration-0002.txt"
+sha256 = "6c5eea5d6b3362265d28096c8375a724cb4773009a3ed4955f1227e035c579a0"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/packets/source-registration-0003.txt"
+sha256 = "3eaf05cb0307040a89b448be0ea8764202575e9978c26a4ab12239441c47193e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/packets/study-preflight-0000.txt"
+sha256 = "39a875f4472f0271b5eb18124faf37aed1ebd8260dbed9bd5f5fcdca9d529ee9"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/packets/study-preflight-0001.txt"
+sha256 = "e85dd935293dd450f87cead5581a3c520c80cdb07eb9f7fbd9eff0cc640966d6"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/packets/study-preflight-0002.txt"
+sha256 = "f3c34e53322aa0c3fc515b3aadb5a9c84d8eb0a989afa46d39a3b546ea50a903"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/packets/study-review-0000.txt"
+sha256 = "44cb731a9de7037de844d322f024c563701816ac390c49960fcd4776a10db3e4"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/packets/study-review-0001.txt"
+sha256 = "17d1f550be5daaca81e78edd44805a39aa52208f46053c3a59b9435fbffb3dbd"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/packets/study-review-0002.txt"
+sha256 = "c8b4ac41d6f4b0c65e865892dce80d83b51fcc27814c1025b4d0724c25e3ff61"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/packets/synthesis-preflight-0000.txt"
+sha256 = "bb9b8178d68aaefde851afb4287d115c116fd868abe48259bd879c753ab26e5f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/packets/synthesis-preflight-0001.txt"
+sha256 = "529760db26b2738791f234637f28e8e577690e69be15e296fc47c7624918b19c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/packets/synthesis-preflight-0002.txt"
+sha256 = "c3d5fce18e6da2b2317f90ff846e313ff286bd5ad269ed52141deaa3221c157d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/packets/synthesis-review-0000.txt"
+sha256 = "7b4b6c8320ccfe9d3771ef6c7bffb9570d4d98453cdb63fa2d9db930723423a9"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/packets/synthesis-review-0001.txt"
+sha256 = "f61212bb85f89379e6aa50af61842c7f89f107b81549250dc9ade4b700c2c311"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/packets/synthesis-review-0002.txt"
+sha256 = "42c50ecb1fc3ee71e55ee673a03f0f41c271c09ecf44d9d9c2a3e4895d75c59b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/packets/web-review-0000.txt"
+sha256 = "73c9212d56e2474bcd0cf14e744ba0f4b7d68319ff6f3ad6f755bbf4919b0752"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/packets/web-review-0001.txt"
+sha256 = "6a9f2e699780526e67c92557aee339456724f7c07791b3381c34896775fc5dbf"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/record.md"
+sha256 = "c75f167c6d52227842d6f67ac4094f6bc8e81683c073b4a3f679ab9635bbe3cb"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/generated/scriptural-date-location-page.tex"
+sha256 = "5ac0d713ee71b77ef1249b27a18085f28bf1745d169e3d59d1d0df350fdda9f7"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/generated/scriptural-date-location.tex"
+sha256 = "b108250ba658437b9279f763f096f8bd0e32caabe82ad28f53ff50a602220e2c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/homily.tex"
+sha256 = "5de1f12dbf14955b649522cf78863b22f39b2301ed0fe0e012cc4695f073e6b5"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/main.tex"
+sha256 = "55ffab191b3714b44c8723ba5adb37aa8777987566d38cb4420c740c47dde01e"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/proper-components.toml"
+sha256 = "db3e0cfa5d150427e9223ec6c60bf76823eba2ea73059fb124fc27dc05545632"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/propers/retrieved.txt"
+sha256 = "6b4c57905e2ad70290e8185a4472702077a1522699815194501e381b551c8483"
+kind = "local-evidence-payload"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/propers/verified.md"
+sha256 = "70e8811e9db43770dc59a2de97001550439914f034f0fe866e879e133644b0b1"
+kind = "proper-verification"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/publication.toml"
+sha256 = "3b8f8675c3fe5322c41fd7b08bd59afc7b4367624eb75f5bb908f5276cf73077"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/chronology-annotations.tex"
+sha256 = "ba2ee0de82cd034497cc4ccf2d8014e4d3b24da464f3f585aaccaa23fefdc1d0"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/chronology-table.tex"
+sha256 = "3fb9bb28ae6d2f69cf72fd1282d89b7149762ba66981ef7d6307f2e286e947ac"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/chronology.toml"
+sha256 = "7f007445e9096a8909b061732121c2dcadb7e2546c88d11a772e431b92942af0"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/context.md"
+sha256 = "0b025a2b41295d55f5df3a39114f07954a2058880a09a81ef6ea9929851da5b5"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/interpretations.md"
+sha256 = "6893dcbc3d37a70d9bd73430f01059502e10831e0464ba793ee036cb9b2fe037"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/production-review.md"
+sha256 = "aca824c4828ccc4b370b0c476b4a79bd093638bba8e6f281d6d2e38e41902d17"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/review-dependencies.toml"
+sha256 = "25c9c3b612d6c26131e48353b22791ff96a282a1bf7699370879f0e617bc0659"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/scope.md"
+sha256 = "efb7de83afd15a8fe8ea1f11b480efbf1daee1f6e269f0154af85bf26f0dc191"
+kind = "research-scope"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/source-bindings.toml"
+sha256 = "c704d2fd47c973faa5cda774ff2449daa289a62f1369c7ce3ca8cc701e04b27a"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/source-dispositions.toml"
+sha256 = "bc9b6c5b1ed0479600de4a7105f08dbc39a13a577a494c16940b025b099cf434"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/00-opening.tex"
+sha256 = "c754968cb84061f0753ace16b2fb114b5d1d9e65a405e710a748bb7492e78742"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/10-appointed-text.tex"
+sha256 = "d0b285340f8f26d308dc1389a278e53f26865619894a0390a5e88dc82c044041"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/20-commentary.tex"
+sha256 = "890a0e6138eb7040f00e50132185c4df1b1b6f65e7acfe8a6b4d26b31c14795f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/30-nations.tex"
+sha256 = "86403bd790786f1f540678caef1caadf1fc55276f28bfb8ee663b8b9bc73c1bb"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/40-judgment.tex"
+sha256 = "c0b37458b61b1fbfbcfa9f581f78bdf55e01b5911cac42106a20a1b415d4f1c6"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/50-comparison.tex"
+sha256 = "290fd20d6f00edaa577238019661ca83dd827bb9e58960dfed8eef08b6efaf75"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/90-apparatus.tex"
+sha256 = "8678e8b384dc12be2aea399149c75662ad5abe007881644eeafac94817919b9a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/concise/01-inventory.tex"
+sha256 = "05deecee9a29a3ac457aaa4926ea4b4dc17b6336100e34a5419ad8d849b6f553"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/concise/02-overview.tex"
+sha256 = "1a6faf8a405cef11d59d0da2bf39f8bcdca22368b7b87f1617b670a209c5de06"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/concise/04-themes.tex"
+sha256 = "8f0097b789a1d9e150f98e2f1c78f4c3c58455c93df74372b2efb246533b25f2"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/concise/10-commentary.tex"
+sha256 = "632a919c60ac054b58017d8e219837c4e1114b1c8a14feb1462a6c86be5b798f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/concise/90-apparatus.tex"
+sha256 = "eaa8935f5e6779184da6696c7a9a30dab68fea9727ed2a7134fe8c758a1a0731"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/homily/10-body.tex"
+sha256 = "49ac774a6a693d77f84b6c40b3f2d189c901ba5abded8ff2b4a51686b71ee575"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/sections/homily/90-apparatus.tex"
+sha256 = "450a5dfa262086a89ca8b74658c9e4fe17c53284aa1d4993145c4c71c61985fd"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/synthesis.tex"
+sha256 = "e29b59192476622fd7c025cf568d7d2a32f3bf51b1dd5ffef30d9a4c80f21e14"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/web-edition.toml"
+sha256 = "2569300bc82a7fd43fa236b7d06872f6bac309f6abce356c3eb5d0a66dc774cb"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/propers/temporal/39-trinity-sunday/generated/scriptural-date-location-evidence.tex"

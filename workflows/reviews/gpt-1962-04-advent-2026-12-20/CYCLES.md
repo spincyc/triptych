@@ -165,3 +165,34 @@ The archive reproduced byte for byte. Repeating the browser record and its
 independent check after archiving preserved the complete descriptor and all three
 reader digests. The final GPT publication inventory covers 168 publications and
 4,631 source files. The edition's deliverable ledger passed its completion check.
+
+## Integration with the expanded commentary corpus
+
+Integration with main at `9a9f553fde` reproduced the 1,880 unique file
+digests in the original research seal at the reviewed revision. All 21
+distinct Catena passages admitted to the study retained their text and
+source records. The ten Scripture ranges in the dossier gained 101 distinct
+commentary fragments. Every previously returned fragment remained identical.
+Cyril's Greek on Luke 3:6 in *Patrologia Graeca* 72, col. 511, corroborates
+the study's reading of the Son sent for the nations and the remnant of Israel.
+
+The integrated research seal accounts for 1,934 evidence files. The 73 new
+files correspond to the biblical books in the divided Catena register.
+Every previously recorded evidence path is present. Eight corpus, rubric or
+registry inputs and one generated annotation changed. The source bindings,
+dispositions and sixteen cited chronology sources retained their identities.
+
+Independent regeneration at `6227e4bdd5` matched all five chronology files.
+The eighteen underlying rows remained identical. In the full and concise
+readers the Gradual now gives the shared Psalm numbering once. The full
+reader also corrects the opening quotation mark in two references to
+Corbett's article “David, King.” These editions acquired a new revision
+stamp. The homily remained byte-identical. The reviewer compared all three
+readers with the archived acceptance, checked their catalog links and
+confirmed that every internal link still reaches the same heading or note.
+
+| Reader | SHA-256 of the integrated Markdown |
+| --- | --- |
+| Full study | `a746613433143913e105b01611f456399beeb79e6a9db87f28e156845db1f625` |
+| Concise study | `8c89e089c26cbcf5807778460da52e062791c557c22660db890f632f635fd49b` |
+| Parish homily | `762f5110cf98423cbed4308b4b73030541cd96fd42cc982e311e117fca64acee` |
