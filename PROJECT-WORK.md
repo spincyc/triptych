@@ -95,8 +95,10 @@ host the site where these limits do not apply. Each choice changes the
 browser products, their release bindings and the site's readers, so none
 was made here. The retry stays: it adds at most twenty minutes to a failed
 deploy, and gives a sync that ends near the limit (as `333c2b139f`'s did,
-at 8 minutes 48 seconds) two more chances. Re-running the failed deploy
-job of run 48833137427 is the quickest retry; it was not re-run here.
+at 8 minutes 48 seconds) two more chances. At the maintainer's request the
+failed deploy job of run 48833137427 was re-run on 2026-12-11 (attempt 2):
+all three attempts, from 18:43 to 19:15 UTC, timed out again, and the site
+still serves `333c2b139f`.
 
 ## Claude Fourth Sunday of Advent known issues, 2026-12-10
 
@@ -365,7 +367,9 @@ not, so the workflow is unchanged.
 
 <!-- promised-deliverable: claude-pc-immaculate-conception-and-rue-du-bac-2026-12-09 -->
 
-**In progress.** On 2026-12-09 the maintainer asked Claude, for the feast of
+**Pushed to `main`; not live: the Pages deploy times out (see "Pages deploy:
+retry a timed-out deployment, 2026-12-10").**
+On 2026-12-09 the maintainer asked Claude, for the feast of
 the Immaculate Conception, for the proper documents of the 1962 Missal and of
 the postconciliar Missal and for a mariology document, with subagents
 permitted. Claude's 1962 F03 three-document study and its Immaculate
@@ -392,38 +396,98 @@ cannot. The work therefore first adds a `PC-G` family for fixed-date General
 Calendar solemnities that never replace a Sunday, with its resolver and
 tests, before the run is seeded.
 
-**State on 2026-12-10, on the local lane `lane/claude-ic-novus-ordo`, not
-pushed.**
+**State on 2026-12-11: pushed to `main` as a fast-forward at `c9eb0421a4`;
+not live.**
 
 - *Postconciliar proper study.* Run `0b5aaace6f7454a3` (`proper-study` v21)
   reached **ACCEPTED** with no escalations: 74 packets and results, 21 cold
   reviews, 11 cycles. The driver's account is
   `workflows/reviews/claude-pc-g03-production-2026-12-09/CYCLES.md`. The
-  study (27 pages), concise study (12) and homily (4) are installed as
-  alpha (`a6faa1c29f`), with the Claude cell of the PC-G03 row in
-  `library/novus-ordo-liturgy.md` linking the three readers. Fifteen
-  advisories and ten observations stand in the leaf's
-  `evaluations/blocking-findings-v1.toml`. The engine archive is **not yet
-  written**: `tools/proper-study-run-archive` refuses intervention 0002, a
-  driver host note naming a worker scratch directory by absolute path, and
-  rewriting that recorded intervention waits on the maintainer.
+  study, concise study and homily were installed as alpha (`a6faa1c29f`),
+  with the Claude cell of the PC-G03 row in `library/novus-ordo-liturgy.md`
+  linking the three readers. The run is archived in the leaf
+  (`95392da41a`). The archive first refused intervention 0002, a driver
+  host note naming the worker scratch directory by absolute path. Rather
+  than rewrite that recorded intervention, `3da035b896` added the opt-in
+  `--redact-intervention-worker-scratch`, which replaces only the declared
+  directory and receipts every change.
+- *Revision run.* Run `b9ee489b4bb28f17` repaired all fifteen advisories the
+  production run left standing (RES-021 to RES-023, STU-037 to STU-042,
+  SYN-006, SYN-009 to SYN-012 and HOM-008). It reached **ACCEPTED** with no
+  escalations: 30 packets and results, two cycles. Its account is
+  `workflows/reviews/claude-pc-g03-revision-2026-12-10/CYCLES.md`; the
+  revision is installed (`9f81f70e7e`) and the run archived (`8a1301aaff`).
+  Five new advisories (RES-024, STU-048, STU-049, SYN-013, SYN-014) and seven
+  observations stand in the leaf's `evaluations/blocking-findings-v1.toml`.
+  The First Reading's attestation-only date is by design: Genesis has no
+  composition date the corpus can defend.
 - *Rue du Bac study.* Ten blind cold reviews and a final verification on its
   own lane, merged at `a39ae9de18`, released alpha and classified
   (`90ea7d46b4`): 26 pages in native print.
-- *Integration.* Browser products recorded, release bindings refreshed
-  (scoped to this lane's 66 paths; 0 stale), corpus index fully refreshed.
-  These pass on the branch head `1321041197`:
-  `make check-document-schemas`, `check-web-editions`,
-  `check-promised-deliverables`, `public-site` and `check-release-bindings`;
-  `tools/tpt public-alpha verify --deployment-target github-pages`; and
-  native print for all four editions. The Claude inventory, classification
-  and source-family checks pass. `make check-sources` still fails, solely in
-  `gemini-publications-v1.toml`: the Gemini 1962 altar-server guides
-  (`c264e23283`, 2026-12-06) were never inventoried. That gap predates this
-  work, and refreshing another provider's inventory waits on the maintainer.
-- *Shared data changed.* The Is 61:10 orientation label is now neutral
-  (`17c0d31523`); the Third Sunday of Advent Year B leaves that use the
-  verse take it at their next regeneration.
+- *Integration.* The lane merged `main` repeatedly, never rebasing, last at
+  `0fc5f514ee`. After each merge the Catena registers, the source-family
+  ledger, browser products, release bindings and the full corpus index were
+  refreshed. On the pushed head these passed: `make
+  check-deployment-sources`, `public-site`, `check-document-schemas`,
+  `check-web-editions`, `check-sources`, `check-promised-deliverables` and
+  `check-release-bindings`; `tools/tpt public-alpha verify
+  --deployment-target github-pages`; and the run-archive tests. Main's
+  `cb983fbedd` closed the Gemini altar-server inventory gap noted earlier.
+- *Deployment.* Pages run 48820064829 for `c9eb0421a4` passed every
+  build, source, corpus and print job and timed out only in the deploy job.
+  Main's `9a9f553fde`, which carries this work and the deploy retry, failed
+  the same way in run 48833137427. At the maintainer's request its deploy
+  job was re-run on 2026-12-11, and all three attempts timed out again. The
+  site still serves `333c2b139f`, without this work. Publishing it waits on
+  the maintainer's decision about the site's size, recorded under "Pages
+  deploy: retry a timed-out deployment, 2026-12-10".
+- *Shared changes this work made.*
+  - The Is 61:10 orientation label is neutral as to liturgical role
+    (`17c0d31523`).
+  - The postconciliar calendar carries the Immaculate Conception's psalm
+    strophe 3cd–4 and records the Ordo's 3bc–4 (`e7af293e96`).
+  - `author-standing-v1.toml` gained Pius IX and John Duns Scotus
+    (`4849f17bc1`), Mazzocchi, Husslein and Patrick L. Murphy
+    (`5456782fe1`), and Anselm of Canterbury (`9c933bc4cc`). The Mass
+    commentary corpus was rebuilt (`667a8cd055`), and the seven units of
+    Alphonsus's Incarnation volume accounted for (`bfe844c975`).
+  - `orientation-v4` was amended in place by three reader-form corrections
+    (`bbea4d1bc1`): a book cited by an alias takes the table's abbreviation,
+    a shared psalm-numbering note is carried once, and a quoted title takes
+    typographic marks. Main's Advent IV known-issues work fixed the quoted
+    title the same day (WEB-006) and added the postconciliar "2 Samuel"
+    rule. The merge `1d1d383818` keeps one quotation rule, this lane's,
+    which also leaves URLs and inner apostrophes alone, and both other rules
+    (`guidance/scripture-chronology.md`, "What v4 corrects").
+  - Long Contents titles stay clear of the Reader's disclosure caret
+    (`7625deb32d`).
+  - The run archive reads a hyphenated transcription line break
+    (`3da035b896`) and a URL's two-letter language segment (`5c102f4b5c`)
+    as prose. Main added the general `--redact-interventions` the same day.
+    The merge keeps both intervention flags as exclusive alternatives, with
+    the record wording keyed to policy names, because both write receipt
+    schema 8. Both committed PC-G03 archives re-derive byte for byte.
+  - Main's merged work record for Augustine's *De Genesi contra
+    Manichaeos* moved its fingerprint; the PC-G03 binding is re-pinned
+    (`ba14157e0a`). The Rue du Bac canon 750 binding is re-pinned too
+    (`d380cebfce`).
+  - The 1962 Gemini altar-server edition manifest now credits *Rubricarum
+    instructum* to John XXIII, as the guides' own apparatus does
+    (`bd6a2f2564`). This moves one Gemini research record and the Gemini
+    inventory snapshot.
+- *Left for the maintainer.*
+  - `tools/tests/test_author_standing.py` still fails, now only for the
+    USCCB *Commentary on the Proper Prayers of Advent*: the registry has no
+    form for a corporate author.
+  - `pius-ix-acta` is not among Pius IX's `namespaces`. It is a series
+    namespace for *Pii IX Pontificis Maximi Acta*, and its container works
+    name the collection's editors.
+  - The Gemini guides cite the USCCB *Guidelines for Altar Servers* without
+    a date, edition or locator.
+  - The generated date table's shared-generator observations stand (see the
+    revision's account): mixed era placements, "Ps. 98:1" printed in both
+    the strophes and the response, a Vulgate-first Communion label, and
+    "Douay-Rheims" hyphenated in the evidence notes.
 
 ## The Story of Salvation cold review, full remediation, and yearly embedded `.ics` calendars, 2026-12-09
 

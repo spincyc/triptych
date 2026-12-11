@@ -192,8 +192,20 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "claude-pc-ic-rue-du-bac-integration"
   criterion = "Claude source inventories, browser products, release bindings and the corpus index are current over the integrated branch, and the source, promised-deliverable, public-site and native-print gates pass on the committed branch head."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md", "release/browser-products.json", "release/public-alpha.json", "src/sources/inventories/claude-publications-v1.toml"]
+
+  [[deliverables.requirements]]
+  id = "claude-pc-ic-revision"
+  criterion = "A proper-study revision run of the Claude postconciliar Immaculate Conception leaf reaches ACCEPTED with every required fresh cold review, repairs the fifteen advisories run 0b5aaace6f7454a3 left standing or records why one stands, and is archived in the leaf with a cycles record."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md", "workflows/reviews/claude-pc-g03-revision-2026-12-10/CYCLES.md", "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/proper-study-results/b9ee489b4bb28f17/record.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-pc-ic-live"
+  criterion = "The work reaches origin/main as a fast-forward after the deploy gates pass locally, the Pages run succeeds, and the live pages it changed match the local site build."
   status = "blocked"
-  evidence = ["PROJECT-WORK.md", "release/browser-products.json"]
+  evidence = ["PROJECT-WORK.md", "release/public-alpha.json", "release/browser-products.json"]
 
 [[deliverables]]
 id = "story-of-salvation-calendars-2026-12-09"
