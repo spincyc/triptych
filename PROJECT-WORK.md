@@ -7,6 +7,16 @@ handoff, and before reporting completion. “Published,” “built,” “commi
 
 Last reconciled: 2026-12-11.
 
+## GPT Fourth Sunday of Advent in the 1962 Missal
+
+<!-- promised-deliverable: gpt-1962-advent-4-2026-12-20 -->
+
+The 10 December request opens temporal identity 04 for the GPT collection.
+The full study, concise study and parish homily are in preparation for
+20 December 2026 on `feature/triptych/propers`. The production plan records
+the scope. The local deliverable includes the three source editions, their
+reader conversions and their independent reviews.
+
 ## Pages deploy: retry a timed-out deployment, 2026-12-10
 
 <!-- promised-deliverable: pages-deploy-retry-2026-12-10 -->

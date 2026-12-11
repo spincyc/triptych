@@ -1,6 +1,22 @@
 schema_version = 1
 
 [[deliverables]]
+id = "gpt-1962-advent-4-2026-12-20"
+owner = "PROJECT-WORK.md"
+promise = "Prepare the GPT Fourth Sunday of Advent study, concise companion and homily for the 1962 Missal on the assigned feature branch."
+state = "in_progress"
+
+  [[deliverables.requirements]]
+  id = "gpt-1962-advent-4-reviewed"
+  criterion = "The proper-study run for identity 04 on 20 December 2026 accepts the three GPT editions after independent reviews, with their evidence and run record retained."
+  status = "open"
+
+  [[deliverables.requirements]]
+  id = "gpt-1962-advent-4-readers"
+  criterion = "The local source editions convert to their three readers, pass the publication gates, and are linked from the 1962 catalog."
+  status = "open"
+
+[[deliverables]]
 id = "pages-deploy-retry-2026-12-10"
 owner = "PROJECT-WORK.md"
 promise = "Reconcile the branch onto origin/main, push it, and fix the Pages deploy job that main's recent runs fail in: deploy-pages caps its wait at ten minutes, so a timed-out deployment of the same verified artifact is retried instead of failing the run."
