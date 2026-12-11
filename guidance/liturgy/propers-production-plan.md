@@ -446,6 +446,12 @@ nothing else.
 
 - Authorized 2026-12-09: provider `claude`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc`.
 
+The maintainer's 10 December request opens the GPT study, concise companion
+and homily for the Fourth Sunday of Advent in the 1962 Missal, occurring on
+20 December 2026, for preparation and review on the assigned branch.
+
+- Authorized 2026-12-10: provider `gpt`, identity `liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent`.
+
 ### Reference-only publication scope
 
 An additional authorization here replaces full appointed-text reproduction
