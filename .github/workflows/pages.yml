@@ -396,19 +396,40 @@ jobs:
         run: python .github/scripts/verify-native-print.py join --receipts .scratch/print-shards --shards 8 --revision "$GITHUB_SHA" --site-key "$SITE_KEY"
 
   # Publishing is this job's only act. Both gates must have passed the join.
+  # deploy-pages waits at most ten minutes for Pages to sync the artifact: it
+  # lowers any longer timeout to 600000 ms, then cancels the deployment. Pages
+  # sometimes takes longer than that for this 220,000-file site and sometimes
+  # under a minute, so a timed-out deployment of the same verified artifact
+  # is attempted twice more before the job fails.
   deploy:
     if: github.ref == 'refs/heads/main'
     needs: [print-verify]
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 40
     permissions:
       pages: write
       id-token: write
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.second-deployment.outputs.page_url || steps.third-deployment.outputs.page_url }}
 
     steps:
       - name: Deploy
         id: deployment
+        continue-on-error: true
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5
+      - name: Let Pages settle the cancelled deployment
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 30
+      - name: Deploy again
+        id: second-deployment
+        if: steps.deployment.outcome == 'failure'
+        continue-on-error: true
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5
+      - name: Let Pages settle the second cancelled deployment
+        if: steps.deployment.outcome == 'failure' && steps.second-deployment.outcome == 'failure'
+        run: sleep 30
+      - name: Deploy a third time
+        id: third-deployment
+        if: steps.deployment.outcome == 'failure' && steps.second-deployment.outcome == 'failure'
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5

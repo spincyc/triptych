@@ -896,7 +896,29 @@ class PagesPublicationSelectionTests(DeploymentFixture, unittest.TestCase):
         self.assertEqual(deploy["if"], "github.ref == 'refs/heads/main'")
         self.assertEqual(deploy["permissions"], {"pages": "write", "id-token": "write"})
         self.assertEqual(deploy["environment"]["name"], "github-pages")
-        self.assertEqual([step["uses"].partition("@")[0] for step in deploy["steps"]], ["actions/deploy-pages"])
+        # Publishing is still the deploy job's only act: the same pinned
+        # deploy-pages, which caps its own wait for Pages at ten minutes, tried
+        # up to three times. Each later attempt runs only after every earlier
+        # one failed, after a pause under the same condition, and the last
+        # failure fails the job.
+        attempts = [step for step in deploy["steps"] if "uses" in step]
+        pauses = [step for step in deploy["steps"] if "uses" not in step]
+        self.assertEqual([step["uses"].partition("@")[0] for step in attempts], ["actions/deploy-pages"] * 3)
+        self.assertEqual(len({step["uses"] for step in attempts}), 1)
+        self.assertEqual([step["id"] for step in attempts], ["deployment", "second-deployment", "third-deployment"])
+        self.assertEqual([step.get("if") for step in attempts], [
+            None,
+            "steps.deployment.outcome == 'failure'",
+            "steps.deployment.outcome == 'failure' && steps.second-deployment.outcome == 'failure'"])
+        self.assertEqual([step.get("continue-on-error") for step in attempts], [True, True, None])
+        self.assertEqual([step.get("with") for step in attempts], [None, None, None])
+        self.assertEqual([step["run"] for step in pauses], ["sleep 30", "sleep 30"])
+        self.assertEqual([step["if"] for step in pauses], [step["if"] for step in attempts[1:]])
+        for pause, attempt in zip(pauses, attempts[1:]):
+            self.assertEqual(deploy["steps"].index(pause) + 1, deploy["steps"].index(attempt))
+        self.assertEqual(deploy["environment"]["url"], "${{ steps.deployment.outputs.page_url"
+                         " || steps.second-deployment.outputs.page_url || steps.third-deployment.outputs.page_url }}")
+        self.assertEqual(deploy["timeout-minutes"], 40)
         self.assertNotIn("environment", jobs["build"])
         self.assertNotIn("environment", jobs["print-compile"])
         # Every action outside the build job is pinned to a full commit.
