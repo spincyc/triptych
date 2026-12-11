@@ -1,14 +1,14 @@
 # Fourth Sunday of Advent — appointed texts
 
-The Latin below follows the Vatican 1962 *Missale Romanum* (T), printed pp. [14]–15, PDF 95–96. The public-domain Latin wording is attested in the Pustet 1862 *Missale Romanum* (P), pp. 13–14, PDF 99–100. The English is the historical study translation from Lasance and Walsh, *The New Roman Missal*, Benziger revised edition 1945 (L), pp. 130–132, PDF 131–133. It is transcribed from the facing English column. This record uses the images of all three witnesses, expands ligatures, removes stress accents, uses i for consonantal j in the Latin, and rejoins line-end word breaks. Acclamations, conclusions and the sung antiphon repeat are given in full below. The two books' abbreviated cues are also recorded. Scripture references follow the Missal's Vulgate numbering.
+The Latin below follows the Vatican 1962 *Missale Romanum* (T), printed pp. [14]–15, PDF 95–96. The public-domain Latin wording is attested in the Pustet 1862 *Missale Romanum* (P), pp. 13–14, PDF 99–100. The English of Scripture follows the Douay–Rheims, Challoner revision, Project Gutenberg eBook 1581 (D), at the verse limits given below. Lasance and Walsh, *The New Roman Missal*, Benziger revised edition 1945 (L), Fourth Sunday of Advent, pp. 130–132 (PDF 131–133), supplies the three orations, Alleluia, liturgical introductions and added name at the Offertory. Its Ordinary supplies the doxology, responses, expanded conclusions and Trinity Preface. L also gives a historical comparison for the six scriptural units. This record uses the images of all three witnesses, expands ligatures, removes stress accents, uses i for consonantal j in the Latin, and rejoins line-end word breaks. Acclamations, conclusions and the sung antiphon repeat are given in full below. The two books' abbreviated cues are also recorded. Scripture references follow the Missal's Vulgate numbering.
 
 ## 88. Introit
 
-T [14] left, P 13 left, L 130. Isaiah 45:8a ends at *Salvatorem*, before justice springing up and the Lord's declaration of creation. Ps 18:2 (Heb 19:2, common English 19:1) supplies the single verse. P p. 1 prints the doxology and explicitly directs repetition of the antiphon throughout the year. The English doxology is the ordinary form on L p. 103, and L 130 cues it with “Glory.”
+T [14] left, P 13 left, L 130. Isaiah 45:8a ends at *Salvatorem*, before justice springing up and the Lord's declaration of creation. Ps 18:2 (Heb 19:2, common English 19:1) supplies the single verse. D supplies Isaiah’s first petition through “a saviour” and the complete psalm verse. P p. 1 prints the doxology and directs repetition of the antiphon. T gives the order at RGMR 427 (p. XXXI, PDF 29). The English doxology is the ordinary form on L p. 103, and L 130 cues it with “Glory.”
 
 **Latin.** Rorate, caeli, desuper, et nubes pluant iustum: aperiatur terra, et germinet Salvatorem. Ps. Caeli enarrant gloriam Dei: et opera manuum eius annuntiat firmamentum. V. Gloria Patri, et Filio, et Spiritui Sancto. Sicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen. Rorate, caeli, desuper, et nubes pluant iustum: aperiatur terra, et germinet Salvatorem.
 
-**English.** Drop down dew, ye heavens, from above, and let the clouds rain the just; let the earth be opened and bud forth a Saviour. Ps. The heavens show forth the glory of God, and the firmament declareth the work of His Hands. V. Glory be to the Father, and to the Son, and to the Holy Ghost. As it was in the beginning, is now, and ever shall be, world without end. Amen. Drop down dew, ye heavens, from above, and let the clouds rain the just; let the earth be opened and bud forth a Saviour.
+**English.** Drop down dew, ye heavens, from above, and let the clouds rain the just: let the earth be opened, and bud forth a saviour. Ps. The heavens shew forth the glory of God, and the firmament declareth the work of his hands. V. Glory be to the Father, and to the Son, and to the Holy Ghost. As it was in the beginning, is now, and ever shall be, world without end. Amen. Drop down dew, ye heavens, from above, and let the clouds rain the just: let the earth be opened, and bud forth a saviour.
 
 ## 89. Collect
 
@@ -20,19 +20,19 @@ T [14] left ends *Qui vivis et regnas cum Deo Patre in unitate*. P 13 has *Qui v
 
 ## 90. Epistle
 
-T [14] left, P 13 right, L 130–131. 1 Corinthians 4:1–5 in full, introduced by the heading and *Fratres*. The end is God's praise of each. Verse 6, where Paul names himself and Apollo, lies outside the lesson. L 131 breaks “any thing” across two lines.
+T [14] left, P 13 right, L 130–131. 1 Corinthians 4:1–5 in full, introduced by the heading and *Fratres*. The end is God's praise of each. Verse 6, where Paul names himself and Apollo, lies outside the lesson. L p. 130 supplies the lesson heading and “Brethren,” before D’s five verses. The initial “Let” of D becomes lower case after the salutation. L pp. 130–131 have “any thing” where D has “anything.”
 
 **Latin.** Lectio Epistolae beati Pauli Apostoli ad Corinthios. Fratres: Sic nos existimet homo ut ministros Christi, et dispensatores mysteriorum Dei. Hic iam quaeritur inter dispensatores, ut fidelis quis inveniatur. Mihi autem pro minimo est, ut a vobis iudicer, aut ab humano die: sed neque meipsum iudico. Nihil enim mihi conscius sum: sed non in hoc iustificatus sum: qui autem iudicat me, Dominus est. Itaque nolite ante tempus iudicare, quoadusque veniat Dominus: qui et illuminabit abscondita tenebrarum, et manifestabit consilia cordium: et tunc laus erit unicuique a Deo.
 
-**English.** Lesson from the Epistle of blessed Paul the Apostle to the Corinthians. Brethren, let a man so account of us as of the ministers of Christ, and the dispensers of the mysteries of God. Here now it is required among the dispensers, that a man be found faithful. But to me it is a very small thing to be judged by you, or by man's day: but neither do I judge my own self. For I am not conscious to myself of any thing, yet am I not hereby justified: but He that judgeth me is the Lord. Therefore judge not before the time, until the Lord come; Who both will bring to light the hidden things of darkness, and will make manifest the counsels of the hearts: and then shall every man have praise from God.
+**English.** Lesson from the Epistle of blessed Paul the Apostle to the Corinthians. Brethren, let a man so account of us as of the ministers of Christ and the dispensers of the mysteries of God. Here now it is required among the dispensers that a man be found faithful. But to me it is a very small thing to be judged by you or by man’s day. But neither do I judge my own self. For I am not conscious to myself of anything. Yet am I not hereby justified: but he that judgeth me is the Lord. Therefore, judge not before the time: until the Lord come, who both will bring to light the hidden things of darkness and will make manifest the counsels of the hearts. And then shall every man have praise from God.
 
 ## 91. Gradual
 
-T [14] left to right, P 13 right, L 131. Ps 144:18 and 21 (Heb 145:18, 21). The liturgical verse ends before the biblical duration “for ever and ever.” The Clementine psalm reads *Laudationem* and *nomini sancto* where this chant has *Laudem* and *nomen sanctum*. Both *omnibus* phrases belong to v. 18. The ferial direction preserves this Gradual.
+T [14] left to right, P 13 right, L 131. Ps 144:18 and 21 (Heb 145:18, 21). The English takes v. 18 entire and v. 21 through “his holy name.” D continues “forever; yea, for ever and ever.” The versicle marker follows T and L. The Clementine psalm reads *Laudationem* and *nomini sancto* where this chant has *Laudem* and *nomen sanctum*. Both *omnibus* phrases belong to v. 18. The ferial direction preserves this Gradual.
 
 **Latin.** Prope est Dominus omnibus invocantibus eum: omnibus qui invocant eum in veritate. V. Laudem Domini loquetur os meum: et benedicat omnis caro nomen sanctum eius.
 
-**English.** The Lord is nigh unto all them that call upon Him, to all that call upon Him in truth. V. My mouth shall speak the praise of the Lord; and let all flesh bless His holy name.
+**English.** The Lord is nigh unto all them that call upon him: to all that call upon him in truth. V. My mouth shall speak the praise of the Lord: and let all flesh bless his holy name.
 
 ## 92. Alleluia
 
@@ -44,19 +44,19 @@ T [14] right, P 13 right, L 131. T and P read *plebis tuae Israel*, genitive. L'
 
 ## 93. Gospel
 
-T [14] right, P 13 right–14 left, L 131–132. Luke 3:1–6. Luke reports John’s preaching in v. 3 and identifies it with Isaiah’s voice in the wilderness by quoting Isaiah 40:3–5 in vv. 4–6. T begins directly with the regnal year. The address to the crowds in v. 7 begins outside the Sunday reading. P's *Caipha* and T's accented *Caipha* accompany Anna. L reads “Caiphas.” T prints *Credo* immediately after the reading.
+T [14] right, P 13 right–14 left, L 131–132. Luke 3:1–6. Luke reports John’s preaching in v. 3 and identifies it with Isaiah’s voice in the wilderness by quoting Isaiah 40:3–5 in vv. 4–6. L p. 131 supplies the Gospel heading. T starts *Anno quintodecimo* where the Clementine begins *Anno autem quintodecimo*. The English therefore begins at “in the fifteenth year,” omitting D’s initial “Now” and capitalizing “In.” The remainder is D’s Luke 3:1–6, including “was made unto John” in v. 2 where L reads “came to John.” The address to the crowds in v. 7 begins outside the Sunday reading. P's *Caipha* and T's accented *Caipha* accompany Anna. L reads “Caiphas.” T prints *Credo* immediately after the reading.
 
 **Latin.** Sequentia sancti Evangelii secundum Lucam. Anno quintodecimo imperii Tiberii Caesaris, procurante Pontio Pilato Iudaeam, tetrarcha autem Galilaeae Herode, Philippo autem fratre eius tetrarcha Ituraeae, et Trachonitidis regionis, et Lysania Abilinae tetrarcha, sub principibus sacerdotum Anna et Caipha: factum est verbum Domini super Ioannem, Zachariae filium, in deserto. Et venit in omnem regionem Iordanis, praedicans baptismum paenitentiae in remissionem peccatorum, sicut scriptum est in libro sermonum Isaiae prophetae: Vox clamantis in deserto: Parate viam Domini: rectas facite semitas eius: omnis vallis implebitur: et omnis mons, et collis humiliabitur: et erunt prava in directa, et aspera in vias planas: et videbit omnis caro salutare Dei.
 
-**English.** Continuation of the holy Gospel according to St. Luke. In the fifteenth year of the reign of Tiberius Caesar, Pontius Pilate being governor of Judea, and Herod being tetrarch of Galilee, and Philip his brother tetrarch of Iturea and the country of Trachonitis, and Lysanias tetrarch of Abilina, under the high priests Annas and Caiphas; the word of the Lord came to John the son of Zachary, in the desert. And he came into all the country about the Jordan, preaching the baptism of penance for the remission of sins; as it is written in the book of the sayings of Isaias the prophet: A voice of one crying in the wilderness: Prepare ye the way of the Lord, make straight His paths. Every valley shall be filled; and every mountain and hill shall be brought low: the crooked shall be made straight, and the rough ways plain: and all flesh shall see the salvation of God.
+**English.** Continuation of the holy Gospel according to St. Luke. In the fifteenth year of the reign of Tiberius Caesar, Pontius Pilate being governor of Judea, and Herod being tetrarch of Galilee, and Philip his brother tetrarch of Iturea and the country of Trachonitis, and Lysanias tetrarch of Abilina: Under the high priests Annas and Caiphas: the word of the Lord was made unto John, the son of Zachary, in the desert. And he came into all the country about the Jordan, preaching the baptism of penance for the remission of sins. As it was written in the book of the sayings of Isaias the prophet: A voice of one crying in the wilderness: Prepare ye the way of the Lord, make straight his paths. Every valley shall be filled and every mountain and hill shall be brought low: and the crooked shall be made straight, and the rough ways plain. And all flesh shall see the salvation of God.
 
 ## 94. Offertory
 
-T [14] right, P 14 left, L 132. T cites Luke 1:28. The chant addresses Mary by name, joins Gabriel's greeting to Elizabeth's blessing in Luke 1:42, and ends with the fruit of the womb. The prayer's subsequent devotional petitions have no place in this antiphon.
+T [14] right, P 14 left, L 132. T cites Luke 1:28. The chant addresses Mary by name, joins Gabriel's greeting to Elizabeth's blessing in Luke 1:42, and ends with the fruit of the womb. D supplies the direct speech in v. 28 from “Hail” through “among women.” The name “Mary” after “Hail” comes from L p. 132 for T’s *Maria*. Only “and blessed is the fruit of thy womb” is taken from v. 42. The overlapping blessing of Mary occurs once.
 
 **Latin.** Ave, Maria, gratia plena: Dominus tecum: benedicta tu in mulieribus, et benedictus fructus ventris tui.
 
-**English.** Hail, Mary, full of grace; the Lord is with thee: blessed art thou among women, and blessed is the fruit of thy womb.
+**English.** Hail, Mary, full of grace, the Lord is with thee: blessed art thou among women and blessed is the fruit of thy womb.
 
 ## 95. Secret
 
@@ -127,11 +127,11 @@ name of the Lord. Hosanna in the highest.
 
 ## 96. Communion
 
-T 15 left, P 14 left, L 132. Isaiah 7:14b, beginning at *Ecce*. T's passive *vocabitur* agrees with the older chant in P. The Clementine biblical text reads *vocabitur* here as well. The address to the house of David and the opening announcement of the sign belong to the larger passage.
+T 15 left, P 14 left, L 132. Isaiah 7:14b, beginning at *Ecce*. T's passive *vocabitur* agrees with the older chant in P. The Clementine biblical text reads *vocabitur* here as well. D supplies the close of v. 14 from “Behold” to “Emmanuel,” with “bear a son” where L p. 132 has “bring forth a son.” The address to the house of David and the opening announcement of the sign belong to the larger passage.
 
 **Latin.** Ecce virgo concipiet, et pariet filium: et vocabitur nomen eius Emmanuel.
 
-**English.** Behold a virgin shall conceive, and bring forth a son; and His name shall be called Emmanuel.
+**English.** Behold a virgin shall conceive, and bear a son and his name shall be called Emmanuel.
 
 ## 97. Postcommunion
 
@@ -147,4 +147,4 @@ P demonstrates the Latin's publication in 1862. Its substantive prayer and chant
 
 ## Witness identities
 
-The three printed witnesses were reacquired on 11 December 2026. The acquisition register in `research/scope.md` gives their whole-file SHA-256 checksums and the separate treatment of facsimiles and underlying texts. The reusable Latin is attested in P, and the historical English belongs to the cleared portion of L. [Vatican 1962 typical edition](https://media.churchmusicassociation.org/pdf/missale62.pdf) · [Pustet 1862](https://archive.org/download/bub_gb_E7sPAAAAIAAJ/bub_gb_E7sPAAAAIAAJ.pdf) · [Lasance–Walsh revised 1945](https://archive.org/download/fr-lasance-missal-1937/fr-lasance-missal-1937.pdf)
+The three printed witnesses were reacquired on 11 December 2026. The acquisition register in `research/scope.md` gives their whole-file SHA-256 checksums and the separate treatment of facsimiles and underlying texts. The reusable Latin is attested in P. D is the registered public-domain Challoner electronic edition, compiled from multiple printings. L’s historical English belongs to the cleared portion of the 1945 main body. [Challoner, Project Gutenberg eBook 1581](https://www.gutenberg.org/ebooks/1581). [Vatican 1962 typical edition](https://media.churchmusicassociation.org/pdf/missale62.pdf) · [Pustet 1862](https://archive.org/download/bub_gb_E7sPAAAAIAAJ/bub_gb_E7sPAAAAIAAJ.pdf) · [Lasance–Walsh revised 1945](https://archive.org/download/fr-lasance-missal-1937/fr-lasance-missal-1937.pdf)
