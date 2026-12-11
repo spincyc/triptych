@@ -1,5 +1,5 @@
 {
- "generation_commit": "ca17c54720fb17aa7b264719543df567b9a6b075",
+ "generation_commit": "06050ce80c2461afd840621901604927d463f2e9",
  "readers": {
   "claude/articles/canon-law/clerical-celibacy-chastity-and-continence": {
    "canonical": "articles/canon-law/clerical-celibacy-chastity-and-continence",
@@ -4542,6 +4542,156 @@
    "source_format": "latex",
    "title": "The Order of Mass"
   },
+  "claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc",
+    "eligibility": "eligible",
+    "inspected": "2026-12-10",
+    "inspected_by": "Anthropic Claude (claude-opus-5-5): proper-study v21 run b9ee489b4bb28f17 independent web-review iteration 0",
+    "inspection": "Iteration 0 of the revision run, a fresh cold reviewer, passed the study reader's conversion of current canonical sources with no blocking or advisory finding. It reconverted the sources with tools/web-edition and every fidelity audit, compared every word of the study's sections and generated date page in order against the reader, checked the revised sentences against their registered texts, and rendered the reader with the site's pinned renderer, reader shell and stylesheets in headless Chromium at 1280 px and at a true 390 px viewport. The engine sealed as its review inputs the study's current source identities and the conversion it judged (conversion SHA-256 9cdf410b5c07642b2f3df429c51670e24614e90900670ceb9d210ced19cf8f32, as in research/web-artifact.json). Its one observation, kept in evaluations/blocking-findings-v1.toml, concerns the generated Scriptural Date and Location table and evidence notes from the shared generator and corpus, not this leaf's prose. At installation the conversion was reconverted from current sources with tools/web-edition and every converter fidelity audit, reproducing the reviewed bytes, and the sealed review inputs still matched. The synthesis and homily readers and all PDFs were outside this inspection.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-09",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/generation-metadata.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/main.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc",
+   "edition": "main",
+   "entrypoint": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc",
+   "kind": "proper-postconciliar",
+   "provider": "claude",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The Immaculate Conception of the Blessed Virgin Mary: A Study of the Mass (Roman Missal, Third Edition)"
+  },
+  "claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc-homily": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc",
+    "eligibility": "eligible",
+    "inspected": "2026-12-10",
+    "inspected_by": "Anthropic Claude (claude-opus-5-5): proper-study v21 run b9ee489b4bb28f17 independent web-review iteration 0",
+    "inspection": "Iteration 0 of the revision run, a fresh cold reviewer, passed the study reader's conversion of current canonical sources with no blocking or advisory finding. It reconverted the sources with tools/web-edition and every fidelity audit, compared every word of the study's sections and generated date page in order against the reader, checked the revised sentences against their registered texts, and rendered the reader with the site's pinned renderer, reader shell and stylesheets in headless Chromium at 1280 px and at a true 390 px viewport. The engine sealed as its review inputs the study's current source identities and the conversion it judged (conversion SHA-256 9cdf410b5c07642b2f3df429c51670e24614e90900670ceb9d210ced19cf8f32, as in research/web-artifact.json). Its one observation, kept in evaluations/blocking-findings-v1.toml, concerns the generated Scriptural Date and Location table and evidence notes from the shared generator and corpus, not this leaf's prose. At installation the conversion was reconverted from current sources with tools/web-edition and every converter fidelity audit, reproducing the reviewed bytes, and the sealed review inputs still matched. The synthesis and homily readers and all PDFs were outside this inspection.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-09",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/generation-metadata.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/homily.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc-homily",
+   "edition": "homily",
+   "entrypoint": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc-homily",
+   "kind": "proper-postconciliar",
+   "provider": "claude",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The Immaculate Conception of the Blessed Virgin Mary: The Grace That Went Before Her"
+  },
+  "claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc-synthesis": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc",
+    "eligibility": "eligible",
+    "inspected": "2026-12-10",
+    "inspected_by": "Anthropic Claude (claude-opus-5-5): proper-study v21 run b9ee489b4bb28f17 independent web-review iteration 0",
+    "inspection": "Iteration 0 of the revision run, a fresh cold reviewer, passed the study reader's conversion of current canonical sources with no blocking or advisory finding. It reconverted the sources with tools/web-edition and every fidelity audit, compared every word of the study's sections and generated date page in order against the reader, checked the revised sentences against their registered texts, and rendered the reader with the site's pinned renderer, reader shell and stylesheets in headless Chromium at 1280 px and at a true 390 px viewport. The engine sealed as its review inputs the study's current source identities and the conversion it judged (conversion SHA-256 9cdf410b5c07642b2f3df429c51670e24614e90900670ceb9d210ced19cf8f32, as in research/web-artifact.json). Its one observation, kept in evaluations/blocking-findings-v1.toml, concerns the generated Scriptural Date and Location table and evidence notes from the shared generator and corpus, not this leaf's prose. At installation the conversion was reconverted from current sources with tools/web-edition and every converter fidelity audit, reproducing the reviewed bytes, and the sealed review inputs still matched. The synthesis and homily readers and all PDFs were outside this inspection.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-09",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/generation-metadata.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/proper-components.toml",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc-synthesis",
+   "kind": "proper-postconciliar",
+   "provider": "claude",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The Immaculate Conception of the Blessed Virgin Mary: A Concise Study of the Mass (Roman Missal, Third Edition)"
+  },
   "claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s01-first-sunday-of-advent-year-b": {
    "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s01-first-sunday-of-advent-year-b",
    "command": [
@@ -6412,6 +6562,52 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "The Holy Rosary: Form, Mysteries, History, and Teaching"
+  },
+  "claude/theology/mariology/rue-du-bac": {
+   "canonical": "theology/mariology/rue-du-bac",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:claude/theology/mariology/rue-du-bac"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "theology/mariology/rue-du-bac",
+    "eligibility": "eligible",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-09",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/claude/theology/mariology/rue-du-bac/generation-metadata.tex",
+    "src/claude/theology/mariology/rue-du-bac/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/claude/theology/mariology/rue-du-bac",
+    "src/common"
+   ],
+   "document": "theology/mariology/rue-du-bac",
+   "edition": "main",
+   "entrypoint": "src/claude/theology/mariology/rue-du-bac/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:claude/theology/mariology/rue-du-bac",
+   "kind": "marian-apparition",
+   "provider": "claude",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Rue du Bac 1830: Catherine Labouré, the Miraculous Medal, and the Church's Judgment"
   },
   "claude/theology/virtues": {
    "canonical": "theology/virtues",
