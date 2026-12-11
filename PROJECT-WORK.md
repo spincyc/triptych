@@ -104,7 +104,8 @@ expanded Catena. Independent comparison confirmed the text of all 21
 admitted Catena passages and all eighteen chronology rows. The full and
 concise readers reflect the current chronology typography and Psalm
 numbering. The homily reproduced byte for byte. The review history above
-records the three integrated reader digests.
+records the three integrated reader digests. The subsequent rebase included the
+Pages deployment status recorded at `808e026683`.
 
 ## Pages deploy: retry a timed-out deployment, 2026-12-10
 
