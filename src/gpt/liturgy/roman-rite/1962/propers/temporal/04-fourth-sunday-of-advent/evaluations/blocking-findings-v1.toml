@@ -49,29 +49,29 @@ provider = "gpt"
 run_id = "d5906c99bd9b2f93"
 workflow = "proper-study"
 workflow_version = 21
-stage = "web-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
+stage = "homily-review"
+iteration = 1
+disposition = "PASS"
 standing = 1
 accepted_count = 0
-advisory_count = 4
+advisory_count = 6
 observation_count = 0
 
 [[stages]]
 stage = "homily-review"
-iteration = 0
+iteration = 1
 disposition = "PASS"
 run_id = "d5906c99bd9b2f93"
 workflow = "proper-study"
 workflow_version = 21
 standing = 0
 accepted_count = 0
-advisory_count = 2
+advisory_count = 1
 observation_count = 0
 
 [[stages]]
 stage = "research-review"
-iteration = 2
+iteration = 3
 disposition = "PASS"
 run_id = "d5906c99bd9b2f93"
 workflow = "proper-study"
@@ -83,7 +83,19 @@ observation_count = 0
 
 [[stages]]
 stage = "study-review"
-iteration = 1
+iteration = 2
+disposition = "PASS"
+run_id = "d5906c99bd9b2f93"
+workflow = "proper-study"
+workflow_version = 21
+standing = 0
+accepted_count = 0
+advisory_count = 4
+observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 2
 disposition = "PASS"
 run_id = "d5906c99bd9b2f93"
 workflow = "proper-study"
@@ -91,18 +103,6 @@ workflow_version = 21
 standing = 0
 accepted_count = 0
 advisory_count = 0
-observation_count = 0
-
-[[stages]]
-stage = "synthesis-review"
-iteration = 1
-disposition = "PASS"
-run_id = "d5906c99bd9b2f93"
-workflow = "proper-study"
-workflow_version = 21
-standing = 0
-accepted_count = 0
-advisory_count = 1
 observation_count = 0
 
 [[stages]]
@@ -128,32 +128,48 @@ repair_target = "research"
 
 [[advisories]]
 stage = "homily-review"
-id = "HOM-001"
+id = "HOM-PAUL-001"
 severity = "advisory"
-location = "sections/homily/10-body.tex, lines 5–7; sections/homily/90-apparatus.tex, line 12"
-problem = "On one hearing, the step from Cyril to the Gradual is easy to miss. The only psalm described aloud after his name is the Gradual, Ps 144, while Cyril appeals to Ps 85:9 for the nations coming to worship. The speech proceeds to dwell on “with” in Moses’ invitation. Cyril quotes that word, but a listener looking up Dt 32:43 in the Douay–Rheims listed in the notes will find “Praise his people, ye nations.”"
-required_result = "Let the listener hear whose psalm is whose. For example, “Cyril remembered a psalm in which the nations God made come to worship him. In the psalm we sang today, one man asks all flesh to bless God with him.” In the source note identify the invitation as Dt 32:43 in the Greek wording Cyril quotes. His own locus already establishes his wording."
-
-[[advisories]]
-stage = "homily-review"
-id = "HOM-002"
-severity = "advisory"
-location = "sections/homily/10-body.tex, line 1"
-problem = "“We acknowledged how much delay we ourselves had caused” gives the Collect a measure of past delay. The prayer says our sins impede and the Lord’s merciful pardon can hasten what they impede. It gives no measure."
-required_result = "Keep the admission as concrete as it is in the Collect. For example, “We asked the Lord Jesus to come to our help. We know that our own sins stand in the way.”"
+location = "sections/homily/10-body.tex:17, the description of Apollo"
+problem = "The words ‘helped their faith to grow’ describe Apollo's service accurately, but leave the listener to work out who gave the growth. Paul names God twice in 1 Cor 3:6–7, a detail that makes the move to stewardship easier to hear."
+required_result = "Give the listener Paul's distinction in his image of planting and watering. One possible sentence is ‘Paul says he planted and Apollo watered, and God gave the growth.’"
 
 [[advisories]]
 stage = "research-review"
 id = "RES-PUSTET-IMPRINT"
 severity = "advisory"
-location = "research/scope.md:11, the sentence on the 1862 Pustet edition"
-problem = "The wording “establishes pre-existing Latin in the United States by its 1862 publication” can suggest that the edition documents U.S. publication in 1862. Its title page and colophon name Ratisbon. The United States is the jurisdiction of the publication assessment."
-required_result = "At the next edit, specify that Pustet printed the Latin in Ratisbon in 1862 and that this earlier publication supplies the public-domain witness used under the project’s U.S. rights assessment."
+location = "research/scope.md:11, sentence on Pustet’s 1862 publication"
+problem = "The phrase “pre-existing Latin in the United States by its 1862 publication” leaves the place of publication ambiguous. The Pustet imprint names Ratisbon. The U.S. reference concerns the rights assessment."
+required_result = "Identify Ratisbon as the place of the 1862 printing and the United States as the jurisdiction for the rights assessment."
 
 [[advisories]]
-stage = "synthesis-review"
-id = "SYN-005"
+stage = "study-review"
+id = "STU-AUGUSTINE-EVANGELISTS"
 severity = "advisory"
-location = "sections/concise/10-commentary.tex:48, the account of Guéranger on the Collect"
-problem = "The sentence about sin preventing the Church from welcoming her Spouse can suggest that he has come and she fails to receive him. Guéranger, Advent, p. 247, describes her fear that her sins may keep him from visiting her. The expansive study distinguishes his explanation from its own application about readiness to receive Christ."
-required_result = "State Guéranger’s immediate point in his order, for example ‘She fears her sins may keep him from visiting her.’ The following sentence can then apply the Collect to the hearer’s refusal to listen."
+location = "sections/20-commentary.tex:9, Augustine on Psalm 18"
+problem = "“The righteous people in whom God dwells, above all the evangelists” gives Augustine's identification a wider scope than the cited exposition. At §2 he identifies the heavens with the righteous evangelists themselves."
+required_result = "Give his identification directly, for example, “Augustine hears the evangelists telling of Christ's glory. God dwells in them as in the heavens.”"
+
+[[advisories]]
+stage = "study-review"
+id = "STU-THOMAS-PSALM-QUESTION"
+severity = "advisory"
+location = "sections/40-judgment.tex:17, Thomas on 1 Corinthians 4:4"
+problem = "Thomas quotes the question from Psalm 18:13 about who understands his sins and then cites Job 9:21. The petition for cleansing is the continuation of the psalm itself. Saying Thomas brings in both clauses obscures where the study resumes its own reading of the psalm."
+required_result = "Distinguish the two steps, for example, “Thomas quotes the psalmist's question about who can understand his faults. The psalmist goes on to ask God to cleanse him of hidden sins.”"
+
+[[advisories]]
+stage = "study-review"
+id = "STU-ALLELUIA-GOSPEL-ORDER"
+severity = "advisory"
+location = "sections/20-commentary.tex:31, final sentence"
+problem = "Calling Alleluia the last sound before Luke names the emperor overlooks the Gospel introduction printed in the study at sections/10-appointed-text.tex:70 and 74."
+required_result = "Describe the ending of the chant precisely, for example, “On Sunday the choir repeats Alleluia after the petition for Israel.”"
+
+[[advisories]]
+stage = "study-review"
+id = "STU-GREGORY-OCCASION"
+severity = "advisory"
+location = "sections/40-judgment.tex:5, opening sentences"
+problem = "The interpretation opens by naming Ember Saturday and describing the Gospel at that Mass. The source note and scope appendix already identify the occasion. What bears on Gregory's argument here is the extra verse about wrath."
+required_result = "Leave the historical occasion in the scope appendix and reference. Introduce Gregory's argument through the promise itself and retain the explanation at line 7 that he reads Luke 3:6 with the following verse."
