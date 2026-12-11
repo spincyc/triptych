@@ -4,17 +4,19 @@ schema_version = 1
 id = "gpt-1962-advent-4-2026-12-20"
 owner = "PROJECT-WORK.md"
 promise = "Prepare the GPT Fourth Sunday of Advent study, concise companion and homily for the 1962 Missal on the assigned feature branch."
-state = "in_progress"
+state = "complete"
 
   [[deliverables.requirements]]
   id = "gpt-1962-advent-4-reviewed"
   criterion = "The proper-study run for identity 04 on 20 December 2026 accepts the three GPT editions after independent reviews, with their evidence and run record retained."
-  status = "open"
+  status = "pass"
+  evidence = ["src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/record.md", "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/terminal-status.json", "workflows/reviews/gpt-1962-04-advent-2026-12-20/CYCLES.md"]
 
   [[deliverables.requirements]]
   id = "gpt-1962-advent-4-readers"
   criterion = "The local source editions convert to their three readers, pass the publication gates, and are linked from the 1962 catalog."
-  status = "open"
+  status = "pass"
+  evidence = ["src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/publication.toml", "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/web-edition.toml", "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/web-artifact.json", "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/publication-gates-0001.json", "library/traditional-latin-mass.md"]
 
 [[deliverables]]
 id = "pages-deploy-retry-2026-12-10"

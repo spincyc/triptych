@@ -160,3 +160,8 @@ editions passed. The [engine
 record](../../../src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/evaluations/proper-study-results/d5906c99bd9b2f93/record.md)
 preserves the packets, results, terminal status and replay. The source-and-reader
 run produced local publication records. No print export was requested.
+
+The archive reproduced byte for byte. Repeating the browser record and its
+independent check after archiving preserved the complete descriptor and all three
+reader digests. The final GPT publication inventory covers 168 publications and
+4,631 source files. The edition's deliverable ledger passed its completion check.
