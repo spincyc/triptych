@@ -176,18 +176,22 @@ class UndatedAdmissionTests(CatenaFixture):
         self.assertEqual([row["date"] for row in first], [400, 417, None, None])
 
     def test_unknown_reason_is_shared_and_reaches_lazy_date_apparatus(self) -> None:
+        import _gzip_packs
         self.declare(composition_date_unestablished="  " + REASON + "  ")
         self.write(str(_catena.MODEL_RELATIVE), (ROOT / _catena.MODEL_RELATIVE).read_text())
         directory, files, _written = _catena._structure_files(self.root, self.root / "out")
         index = json.loads(files[directory / "index.json"])
         folder = next(book["path"] for book in index["canon"] if book["token"] == "Gen")
-        chapter_name = _catena._canon.chapter_name(1, index["chapter_digits"])
-        spine = json.loads(files[directory / folder / chapter_name])
+        book_pack = _gzip_packs.loads_json_or_gz(files[directory / "books" / f"{folder}.json.gz"])
+        spine = book_pack["chapters"][f"{1:0{index['chapter_digits']}d}"]
         source = spine["sources"][spine["fragments"][0]["source"]]
         self.assertIsNone(source["date"])
         self.assertEqual(source["composition_date_status"], "unestablished")
         self.assertEqual(source["composition_date_basis"], REASON)
-        payload = json.loads(files[directory / "text" / (self.passage_id + ".json")])
+        bucket = _gzip_packs.bucket_name(self.passage_id, index["apparatus_packs"]["buckets"])
+        app_pack = _gzip_packs.loads_json_or_gz(files[directory / "apparatus-packs" / f"{bucket}.json.gz"])
+        payload = app_pack[self.passage_id]
+        self.assertNotIn("text", payload)
         self.assertEqual(payload["date_basis"], REASON)
 
     def test_unknown_without_text_is_still_refused(self) -> None:

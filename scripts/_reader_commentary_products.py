@@ -21,6 +21,7 @@ from unittest.mock import patch
 import _canon
 import _catena
 import _catena_scope
+import _gzip_packs
 import _loci
 import _paragraphs
 import _psalms
@@ -81,15 +82,31 @@ def build_catalog(root: Path) -> dict:
     directory, products, _ = _catena._structure_files(root, destination)
     catalog = json.loads(products[directory / "index.json"])
     catalog.pop("absences")  # The source-owned reason is read when requested.
+    for key in ("apparatus_packs", "text_packs", "book_packs"):
+        catalog.pop(key, None)
     chapters, spines = {}, {}
+    books_dir = directory / _catena.BOOK_PACKS_DIRECTORY
     for path, body in products.items():
-        if path.parent == directory or path.parent.name in {"text", "scripture"}:
+        if path.parent == books_dir and path.name.endswith(".json.gz"):
+            folder = path.name.removesuffix(".json.gz")
+            pack = _gzip_packs.loads_json_or_gz(body)
+            for padded, chapter in sorted((pack.get("chapters") or {}).items()):
+                spines[f"structure/catena/{folder}/{padded}.json"] = chapter
+                chapters.setdefault(folder, {})[str(chapter["chapter"])] = [
+                    row["id"] for row in chapter["fragments"]]
+            continue
+        if path.parent == directory or path.parent.name in {
+            "text", "scripture", _catena.APPARATUS_PACKS_DIRECTORY, _catena.BOOK_PACKS_DIRECTORY,
+        }:
             continue
         chapter = json.loads(body)
         spines[path.relative_to(destination).as_posix()] = chapter
         chapters.setdefault(path.parent.name, {})[str(chapter["chapter"])] = [
             row["id"] for row in chapter["fragments"]]
     paragraph_directory, paragraph_products, _ = _catena._paragraph_files(root, destination)
+    paragraphs_index = json.loads(paragraph_products[paragraph_directory / "index.json"])
+    for key in ("pack_mode", "pack_prefix", "pack_suffix"):
+        paragraphs_index.pop(key, None)
     absent_works = {work for work, _ in _catena.absences_by_work(root)}
     absence_editions = sorted(identifier for identifier, edition
                               in _catena._sources_cache(root).editions.items()
@@ -101,7 +118,7 @@ def build_catalog(root: Path) -> dict:
     return {"schema": SCHEMA, "catena": catalog, "chapters": chapters,
             "absence_editions": absence_editions,
             "density": density_metadata(root, catalog, spines, editions),
-            "paragraphs": json.loads(paragraph_products[paragraph_directory / "index.json"])}
+            "paragraphs": paragraphs_index}
 
 
 def refresh_metadata(root: Path) -> list[str]:

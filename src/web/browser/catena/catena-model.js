@@ -524,6 +524,103 @@
    * namespace and not a longer spelling of this one.
    */
   const TEXT_HOME = 'structure/catena/text/';
+  const PACK_SCHEMA = 'triptych-hash-packs/v1';
+  const BOOK_PACKS_SCHEMA = 'triptych-catena-book-packs/v1';
+  const BOOK_PACK_SCHEMA = 'triptych-catena-book-pack/v1';
+  const APPARATUS_PACK_HOME = 'structure/catena/apparatus-packs/';
+  const SOURCES_TEXT_PACK_HOME = 'structure/sources/text-packs/';
+  const BOOK_PACK_HOME = 'structure/catena/books/';
+  const PARAGRAPH_PACK_HOME = 'structure/paragraphs/';
+  const PACK_SUFFIX = '.json.gz';
+  const PARAGRAPH_PACK_MODE = 'edition-gzip';
+  const HASH_PACK_MEMBERS = ['schema', 'buckets', 'prefix', 'suffix'];
+  const BOOK_PACK_MEMBERS = ['schema', 'prefix', 'suffix'];
+  const PARAGRAPH_PACK_MEMBERS = ['pack_mode', 'pack_prefix', 'pack_suffix'];
+  const APPARATUS_FIELDS = [
+    'basis', 'date_basis', 'acknowledgement', 'snippets', 'source_record', 'text_structure'
+  ];
+
+  /** Deterministic UTF-8 FNV-1a 32-bit hash matching scripts/_gzip_packs.py. */
+  function fnv1a32(text) {
+    const str = String(text);
+    let h = 0x811c9dc5;
+    for (let i = 0; i < str.length; i += 1) {
+      let cp = str.charCodeAt(i);
+      if (cp >= 0xd800 && cp <= 0xdbff && i + 1 < str.length) {
+        const lo = str.charCodeAt(i + 1);
+        if (lo >= 0xdc00 && lo <= 0xdfff) {
+          cp = 0x10000 + ((cp - 0xd800) << 10) + (lo - 0xdc00);
+          i += 1;
+        }
+      }
+      if (cp < 0x80) {
+        h ^= cp;
+        h = Math.imul(h, 0x01000193) >>> 0;
+      } else if (cp < 0x800) {
+        h ^= 0xc0 | (cp >> 6);
+        h = Math.imul(h, 0x01000193) >>> 0;
+        h ^= 0x80 | (cp & 0x3f);
+        h = Math.imul(h, 0x01000193) >>> 0;
+      } else if (cp < 0x10000) {
+        h ^= 0xe0 | (cp >> 12);
+        h = Math.imul(h, 0x01000193) >>> 0;
+        h ^= 0x80 | ((cp >> 6) & 0x3f);
+        h = Math.imul(h, 0x01000193) >>> 0;
+        h ^= 0x80 | (cp & 0x3f);
+        h = Math.imul(h, 0x01000193) >>> 0;
+      } else {
+        h ^= 0xf0 | (cp >> 18);
+        h = Math.imul(h, 0x01000193) >>> 0;
+        h ^= 0x80 | ((cp >> 12) & 0x3f);
+        h = Math.imul(h, 0x01000193) >>> 0;
+        h ^= 0x80 | ((cp >> 6) & 0x3f);
+        h = Math.imul(h, 0x01000193) >>> 0;
+        h ^= 0x80 | (cp & 0x3f);
+        h = Math.imul(h, 0x01000193) >>> 0;
+      }
+    }
+    return h >>> 0;
+  }
+
+  function bucketName(key, buckets) {
+    const width = Math.max(2, String(buckets - 1).length);
+    return String(fnv1a32(key) % buckets).padStart(width, '0');
+  }
+
+  function validHashPackSpec(spec, expectedPrefix) {
+    if (realmAdmitsThenable()) return null;
+    const record = bag(spec);
+    if (record !== spec || !plainPrototype(record)) return null;
+    const above = Object.getPrototypeOf(record);
+    if (above !== null && HASH_PACK_MEMBERS.some((name) => name in above)) return null;
+    const verdict = { contaminated: false };
+    const schema = ownMember(record, 'schema', verdict);
+    const buckets = whole(ownMember(record, 'buckets', verdict));
+    const prefix = ownMember(record, 'prefix', verdict);
+    const suffix = ownMember(record, 'suffix', verdict);
+    if (verdict.contaminated || schema !== PACK_SCHEMA || buckets === null || buckets > 4096 ||
+        prefix !== expectedPrefix || suffix !== PACK_SUFFIX) {
+      return null;
+    }
+    return Object.freeze({ buckets: buckets, prefix: prefix, suffix: suffix });
+  }
+
+  function validBookPackSpec(spec) {
+    if (realmAdmitsThenable()) return null;
+    const record = bag(spec);
+    if (record !== spec || !plainPrototype(record)) return null;
+    const above = Object.getPrototypeOf(record);
+    if (above !== null && BOOK_PACK_MEMBERS.some((name) => name in above)) return null;
+    const verdict = { contaminated: false };
+    const schema = ownMember(record, 'schema', verdict);
+    const prefix = ownMember(record, 'prefix', verdict);
+    const suffix = ownMember(record, 'suffix', verdict);
+    if (verdict.contaminated || schema !== BOOK_PACKS_SCHEMA ||
+        prefix !== BOOK_PACK_HOME || suffix !== PACK_SUFFIX) {
+      return null;
+    }
+    return Object.freeze({ prefix: prefix, suffix: suffix });
+  }
 
   /**
    * A DIRECTORY CATENA TEXT MAY BE REQUESTED FROM — `TEXT_HOME` or below — or
@@ -1996,6 +2093,100 @@
     return missing ? TEXT_LOST : TEXT_FAILED + (why || TEXT_UNSAID);
   }
 
+  /** E1-hardened resolution of one row's text transport target (direct or packed).
+   *  Always records the V14 row-ownership witness through `textAsked(row)`.
+   *  Fails closed (`mode: 'invalid'`) on partial, polluted, accessor-backed, or
+   *  out-of-namespace pack descriptors instead of falling back to direct paths. */
+  function textTarget(index, row) {
+    const directPath = textAsked(row);
+    if (!rowOwners.has(row)) return null;
+    if (!directPath) return Object.freeze({ mode: 'none', path: '' });
+    if (realmAdmitsThenable()) return Object.freeze({ mode: 'invalid', path: directPath });
+    const root = bag(index);
+    if (root !== index || !plainPrototype(root)) {
+      return Object.freeze({ mode: 'invalid', path: directPath });
+    }
+    const above = Object.getPrototypeOf(root);
+    if (above !== null && ('apparatus_packs' in above || 'text_packs' in above)) {
+      return Object.freeze({ mode: 'invalid', path: directPath });
+    }
+    const appSpot = Object.getOwnPropertyDescriptor(root, 'apparatus_packs');
+    const txtSpot = Object.getOwnPropertyDescriptor(root, 'text_packs');
+    if (appSpot === undefined && txtSpot === undefined) {
+      return Object.freeze({ mode: 'direct', path: directPath });
+    }
+    if (appSpot === undefined || txtSpot === undefined ||
+        !Object.hasOwn(appSpot, 'value') || !Object.hasOwn(txtSpot, 'value')) {
+      return Object.freeze({ mode: 'invalid', path: directPath });
+    }
+    const appSpec = validHashPackSpec(appSpot.value, APPARATUS_PACK_HOME);
+    const txtSpec = validHashPackSpec(txtSpot.value, SOURCES_TEXT_PACK_HOME);
+    const id = ident(ownData(row, 'id'));
+    if (!appSpec || !txtSpec || !id || directPath !== TEXT_HOME + id + '.json') {
+      return Object.freeze({ mode: 'invalid', path: directPath });
+    }
+    return Object.freeze({
+      mode: 'packed',
+      id: id,
+      path: directPath,
+      textPath: SOURCES_TEXT_PACK_HOME + bucketName(id, txtSpec.buckets) + PACK_SUFFIX,
+      apparatusPath: APPARATUS_PACK_HOME + bucketName(id, appSpec.buckets) + PACK_SUFFIX
+    });
+  }
+
+  function packEntry(pack, id) {
+    if (realmAdmitsThenable()) return { state: 'invalid', value: null };
+    const wantId = ident(id);
+    if (!wantId) return { state: 'invalid', value: null };
+    const root = bag(pack);
+    if (root !== pack || !plainPrototype(root)) return { state: 'invalid', value: null };
+    const above = Object.getPrototypeOf(root);
+    if (above !== null && wantId in above) return { state: 'invalid', value: null };
+    const spot = Object.getOwnPropertyDescriptor(root, wantId);
+    if (spot === undefined) return { state: 'missing', value: null };
+    if (!Object.hasOwn(spot, 'value')) return { state: 'invalid', value: null };
+    const entry = bag(spot.value);
+    if (entry !== spot.value || !plainPrototype(entry)) return { state: 'invalid', value: null };
+    const verdict = { contaminated: false };
+    const entryId = ownMember(entry, 'id', verdict);
+    if (verdict.contaminated || entryId !== wantId) return { state: 'invalid', value: null };
+    return { state: 'ok', value: entry };
+  }
+
+  /** True only when `pack` is a valid plain bucket that genuinely lacks `id`. */
+  function packMissing(pack, id) {
+    return packEntry(pack, id).state === 'missing';
+  }
+
+  /** Finalize a fragment body from split canonical text (Sources pack) and
+   *  Catena apparatus (Catena pack). Never accepts `text` from apparatus or
+   *  Catena apparatus fields from Sources. */
+  function packedTextPayload(id, textPack, apparatusPack) {
+    const wantId = ident(id);
+    if (!wantId || realmAdmitsThenable()) return textPayload(null);
+    const textRes = packEntry(textPack, wantId);
+    const appRes = packEntry(apparatusPack, wantId);
+    if (textRes.state !== 'ok' || appRes.state !== 'ok') return textPayload(null);
+    const verdict = { contaminated: false };
+    const rawText = ownMember(textRes.value, 'text', verdict);
+    const merged = Object.create(null);
+    merged.id = wantId;
+    if (rawText !== undefined) merged.text = rawText;
+    const appAbove = Object.getPrototypeOf(appRes.value);
+    for (const name of APPARATUS_FIELDS) {
+      const spot = Object.getOwnPropertyDescriptor(appRes.value, name);
+      if (spot !== undefined) {
+        if (!Object.hasOwn(spot, 'value')) { verdict.contaminated = true; break; }
+        merged[name] = spot.value;
+      } else if (appAbove !== null && name in appAbove) {
+        verdict.contaminated = true;
+        break;
+      }
+    }
+    if (verdict.contaminated) return textPayload(null);
+    return textPayload(merged);
+  }
+
   function textPayload(loaded) {
     // A value that crossed the loader while a `then` stood on the prototypes
     // `JSON.parse` builds on may not be the document that was fetched
@@ -2513,6 +2704,51 @@
     return readable ? recorded : null;
   }
 
+  /** Resolve one chapter spine target: either a per-book gzip pack (`packed: true`)
+   *  when `book_packs` is declared, or a direct per-chapter path when absent.
+   *  Fails closed (`null`) on polluted, accessor-backed, or invalid `book_packs`. */
+  function chapterTarget(index, token, chapter) {
+    if (realmAdmitsThenable()) return null;
+    const root = bag(index);
+    if (root !== index || !plainPrototype(root)) return null;
+    const above = Object.getPrototypeOf(root);
+    if (above !== null && 'book_packs' in above) return null;
+    const spot = Object.getOwnPropertyDescriptor(root, 'book_packs');
+    const direct = chapterPath(index, token, chapter);
+    if (spot === undefined) {
+      if (!direct) return direct;
+      return Object.freeze({ packed: false, path: direct, key: '', logical: direct });
+    }
+    if (!Object.hasOwn(spot, 'value') || !validBookPackSpec(spot.value)) return null;
+    if (!direct) return direct;
+    const match = /^structure\/catena\/([a-z0-9]+(?:[.-][a-z0-9]+)*)\/([0-9]+)\.json$/.exec(direct);
+    if (!match) return null;
+    return Object.freeze({
+      packed: true,
+      path: BOOK_PACK_HOME + match[1] + PACK_SUFFIX,
+      key: match[2],
+      logical: direct
+    });
+  }
+
+  /** Extract one chapter spine from a loaded book pack under E1 own-data checks. */
+  function bookChapter(pack, chapterKey) {
+    if (realmAdmitsThenable()) return null;
+    if (typeof chapterKey !== 'string' || !/^[0-9]+$/.test(chapterKey)) return null;
+    const root = bag(pack);
+    if (root !== pack || !plainPrototype(root)) return null;
+    const verdict = { contaminated: false };
+    const schema = ownMember(root, 'schema', verdict);
+    const chapters = ownMember(root, 'chapters', verdict);
+    if (verdict.contaminated || schema !== BOOK_PACK_SCHEMA) return null;
+    if (bag(chapters) !== chapters || !plainPrototype(chapters)) return null;
+    const above = Object.getPrototypeOf(chapters);
+    if (above !== null && chapterKey in above) return null;
+    const spot = Object.getOwnPropertyDescriptor(chapters, chapterKey);
+    if (!spot || !Object.hasOwn(spot, 'value')) return null;
+    return spot.value;
+  }
+
   /**
    * Where this edition opens paragraphs in one chapter: its path, `''` where
    * this edition publishes no such layer, or `null` where the layer root
@@ -2604,6 +2840,66 @@
     }
     return prefix + book + '/' +
       String(number).padStart(whole(stated) || 1, '0') + '.json';
+  }
+
+  /** Resolve one chapter's paragraph target: edition gzip pack when `pack_mode`
+   *  is declared, direct per-chapter file when pack metadata is absent.
+   *  Fails closed (`null`) on partial, polluted, accessor-backed, or hostile pack metadata. */
+  function paragraphTarget(layer, edition, bookPath, chapter, token) {
+    if (layer === undefined) return '';
+    if (realmAdmitsThenable()) return null;
+    const root = bag(layer);
+    if (root !== layer || !plainPrototype(root)) return null;
+    const above = Object.getPrototypeOf(root);
+    if (above !== null && PARAGRAPH_PACK_MEMBERS.some((name) => name in above)) return null;
+    let hasAny = false;
+    const packVals = Object.create(null);
+    for (const name of PARAGRAPH_PACK_MEMBERS) {
+      const spot = Object.getOwnPropertyDescriptor(root, name);
+      if (spot !== undefined) {
+        hasAny = true;
+        if (!Object.hasOwn(spot, 'value')) return null;
+        packVals[name] = spot.value;
+      }
+    }
+    const direct = paragraphPath(layer, edition, bookPath, chapter, token);
+    if (!hasAny) {
+      if (!direct) return direct;
+      return Object.freeze({ packed: false, path: direct, key: '' });
+    }
+    if (packVals.pack_mode !== PARAGRAPH_PACK_MODE ||
+        packVals.pack_prefix !== PARAGRAPH_PACK_HOME ||
+        packVals.pack_suffix !== PACK_SUFFIX) {
+      return null;
+    }
+    if (!direct) return direct;
+    const edKey = ident(edition);
+    const book = ident(bookPath);
+    const number = whole(chapter);
+    const digits = whole(ownData(root, 'chapter_digits')) || 1;
+    if (!edKey || !book || number === null) return null;
+    return Object.freeze({
+      packed: true,
+      path: PARAGRAPH_PACK_HOME + edKey + PACK_SUFFIX,
+      key: book + '/' + String(number).padStart(digits, '0')
+    });
+  }
+
+  /** Extract one chapter's paragraph record from a loaded edition pack. */
+  function paragraphEntry(pack, key) {
+    if (pack === undefined) return undefined;
+    if (realmAdmitsThenable()) return { unfetched: true };
+    if (typeof key !== 'string' || !/^[a-z0-9]+(?:[.-][a-z0-9]+)*\/[0-9]+$/.test(key)) {
+      return { unfetched: true };
+    }
+    const root = bag(pack);
+    if (root !== pack || !plainPrototype(root)) return { unfetched: true };
+    const above = Object.getPrototypeOf(root);
+    if (above !== null && key in above) return { unfetched: true };
+    const spot = Object.getOwnPropertyDescriptor(root, key);
+    if (spot === undefined) return undefined;
+    if (!Object.hasOwn(spot, 'value')) return { unfetched: true };
+    return spot.value;
   }
 
   /** The chapter projection is complete even where no commentary is held.
@@ -3672,6 +3968,9 @@
     textCompleted: textCompleted,
     textFailed: textFailed,
     textAsked: textAsked,
+    textTarget: textTarget,
+    packMissing: packMissing,
+    packedTextPayload: packedTextPayload,
     fragmentRow: fragmentRow,
     textPayload: textPayload,
     textBlocks: textBlocks,
@@ -3707,7 +4006,11 @@
     canonBooks: canonBooks,
     bookOf: bookOf,
     chapterPath: chapterPath,
+    chapterTarget: chapterTarget,
+    bookChapter: bookChapter,
     paragraphPath: paragraphPath,
+    paragraphTarget: paragraphTarget,
+    paragraphEntry: paragraphEntry,
     compositionDateMetadata: compositionDateMetadata,
     compositionDateLabel: compositionDateLabel,
     commentaryGroups: commentaryGroups,
@@ -3753,6 +4056,12 @@
     trail: trail,
     leaf: leaf,
     TEXT_HOME: TEXT_HOME,
+    APPARATUS_PACK_HOME: APPARATUS_PACK_HOME,
+    SOURCES_TEXT_PACK_HOME: SOURCES_TEXT_PACK_HOME,
+    BOOK_PACK_HOME: BOOK_PACK_HOME,
+    PARAGRAPH_PACK_HOME: PARAGRAPH_PACK_HOME,
+    fnv1a32: fnv1a32,
+    bucketName: bucketName,
     TEXT_REFUSED: TEXT_REFUSED,
     TEXT_UNESTABLISHED: TEXT_UNESTABLISHED,
     textTrail: textTrail,

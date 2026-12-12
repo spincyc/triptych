@@ -41,19 +41,61 @@ module.exports = function sources(realm) {
   /* The page fetches an edition's file each time it is opened. Stepping from
    * passage to passage asks for the same one again, so the last few are kept
    * as fetched, unaltered. */
+  function makePackLoader(limit) {
+    if (typeof T.createPackLoader === 'function') return T.createPackLoader(limit);
+    const cache = new Map();
+    return {
+      load: function (packPath) {
+        if (cache.has(packPath)) {
+          const hit = cache.get(packPath);
+          cache.delete(packPath);
+          cache.set(packPath, hit);
+          return hit;
+        }
+        const pending = T.loadJSON(packPath);
+        cache.set(packPath, pending);
+        while (cache.size > limit) cache.delete(cache.keys().next().value);
+        pending.catch(() => { if (cache.get(packPath) === pending) cache.delete(packPath); });
+        return pending;
+      }
+    };
+  }
+  const editionPacks = makePackLoader(16);
+  const textPacks = makePackLoader(16);
+
   const payloads = new Map();
-  function payload(where) {
-    if (payloads.has(where)) {
-      const held = payloads.get(where);
-      payloads.delete(where);
-      payloads.set(where, held);
+  async function payload(file, where) {
+    const target = M.editionPackTarget(file, where);
+    if (!target) throw new Error('The edition pack index is invalid for ' + where);
+    if (target.packed) {
+      const pack = await editionPacks.load(target.path);
+      if (!pack || typeof pack !== 'object' || !Object.prototype.hasOwnProperty.call(pack, target.key)) {
+        throw new Error(where + ' is not in ' + target.path);
+      }
+      return M.hydrateEdition(pack[target.key]);
+    }
+    if (payloads.has(target.path)) {
+      const held = payloads.get(target.path);
+      payloads.delete(target.path);
+      payloads.set(target.path, held);
       return held;
     }
-    const asked = T.loadJSON(where);
-    payloads.set(where, asked);
-    asked.catch(() => payloads.delete(where));
+    const asked = T.loadJSON(target.path).then((body) => M.hydrateEdition(body));
+    payloads.set(target.path, asked);
+    asked.catch(() => payloads.delete(target.path));
     while (payloads.size > 12) payloads.delete(payloads.keys().next().value);
     return asked;
+  }
+
+  async function loadPassageText(file, passageId, directPath) {
+    const target = M.textPackTarget(file, passageId, directPath);
+    if (!target) throw new Error((passageId || directPath || '') + ' is not addressable');
+    if (!target.packed) return T.loadJSON(target.path);
+    const pack = await textPacks.load(target.path);
+    if (!pack || typeof pack !== 'object' || !Object.prototype.hasOwnProperty.call(pack, target.key)) {
+      throw new Error(passageId + ' is not in ' + target.path);
+    }
+    return pack[target.key];
   }
 
   function titleOf(work) { return work.title || work.id; } // sources.js:66-68
@@ -185,9 +227,9 @@ module.exports = function sources(realm) {
     const where = M.editionPath(file, work, edition);
     if (!where) return { work, edition, problem: 'The index records no file for ' + edition.id + '.' }; // sources.js:239
     try {
-      return { work, edition, where, payload: await payload(where) };
+      return { file, work, edition, where, payload: await payload(file, where) };
     } catch (error) {
-      return { work, edition, where, problem: 'This edition could not be loaded: ' + (error.message || error) }; // sources.js:258
+      return { file, work, edition, where, problem: 'This edition could not be loaded: ' + (error.message || error) }; // sources.js:258
     }
   }
 
@@ -295,7 +337,7 @@ module.exports = function sources(realm) {
     }
     let text;
     try {
-      text = await T.loadJSON(one.text_path);
+      text = await loadPassageText(found.file, one.id, one.text_path);
     } catch (error) { // sources.js:494-502
       said.unloaded = 'the text of this passage could not be loaded: ' + (error.message || error);
       return said;
@@ -329,7 +371,7 @@ module.exports = function sources(realm) {
     if (!place && passageId) {
       let pointer = null;
       try {
-        pointer = await T.loadJSON((file.texts || '') + passageId + '.json');
+        pointer = await loadPassageText(file, passageId, (file.texts || '') + passageId + '.json');
       } catch (error) {
         pointer = null;
       }

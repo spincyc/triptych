@@ -10,6 +10,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 import _catena  # noqa: E402
+import _gzip_packs  # noqa: E402
 if __package__:
     from .test_catena import CatenaFixture  # noqa: E402
 else:
@@ -48,19 +49,23 @@ class RequiredCommentaryNoticeTests(CatenaFixture):
     def files(self) -> tuple[dict, dict]:
         self.write(str(_catena.MODEL_RELATIVE), (ROOT / _catena.MODEL_RELATIVE).read_text())
         directory, files, _ = _catena._structure_files(self.root, self.root / "out")
-        payload = json.loads(files[directory / "text" / (self.passage_id + ".json")])
+        self.assertFalse(any(path.parent == directory / "text" for path in files))
         index = json.loads(files[directory / "index.json"])
+        app_spec = index["apparatus_packs"]
+        bucket = _gzip_packs.bucket_name(self.passage_id, app_spec["buckets"])
+        app_pack = _gzip_packs.loads_json_or_gz(files[directory / "apparatus-packs" / f"{bucket}.json.gz"])
+        payload = app_pack[self.passage_id]
         folder = next(book["path"] for book in index["canon"] if book["token"] == "Gen")
-        spine = json.loads(files[directory / folder / _catena._canon.chapter_name(
-            1, index["chapter_digits"],
-        )])
+        book_pack = _gzip_packs.loads_json_or_gz(files[directory / "books" / f"{folder}.json.gz"])
+        spine = book_pack["chapters"][f"{1:0{index['chapter_digits']}d}"]
         return payload, spine
 
     def test_public_domain_words_and_metadata_gain_no_optional_notice(self) -> None:
         row = self.row()
         self.assertNotIn("acknowledgement", row)
         payload, spine = self.files()
-        self.assertEqual(set(payload), {"id", "text", "basis", "date_basis", "source_record"})
+        self.assertNotIn("text", payload)
+        self.assertEqual(set(payload), {"id", "basis", "date_basis", "source_record"})
         self.assertEqual(payload["source_record"]["artifact_id"], self.artifact_id)
         self.assertNotIn("acknowledgement", json.dumps(spine))
 
@@ -77,8 +82,8 @@ class RequiredCommentaryNoticeTests(CatenaFixture):
         self.artifact()
         row = self.row()
         payload, spine = self.files()
+        self.assertNotIn("text", payload)
         self.assertEqual(payload["acknowledgement"], NOTICE)
-        self.assertEqual(payload["text"], row["text"])
         self.assertEqual(payload["basis"], row["basis"])
         self.assertNotIn(NOTICE, json.dumps(spine))
         self.assertEqual(spine["fragments"][0]["text_words"], len(row["text"].split()))

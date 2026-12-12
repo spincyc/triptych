@@ -108,6 +108,9 @@ function loadModules(opts) {
 
   let fetchCalls = 0;
   const fetchMock = async (url) => {
+    if (String(url).endsWith('/bibles.json') || String(url) === 'bibles.json') {
+      return { status: 200, ok: true, async text() { return '{"bibles":[]}'; } };
+    }
     fetchCalls += 1;
     if (opts && opts.fetchScript) {
       const step = opts.fetchScript[Math.min(fetchCalls - 1, opts.fetchScript.length - 1)];
@@ -189,6 +192,9 @@ function findByClass(root, cls, out) {
     } else if (job.op === 'para_path') {
       const { P } = loadModules();
       output[name] = P.paragraphFilePath(job.index, job.bibleId, job.token, job.chapter);
+    } else if (job.op === 'para_target') {
+      const { P } = loadModules();
+      output[name] = P.paragraphTarget(job.index, job.bibleId, job.token, job.chapter);
     } else if (job.op === 'catena_href') {
       const { P } = loadModules();
       output[name] = P.catenaChapterHref(job.token, job.chapter, job.bibleId);
@@ -397,14 +403,41 @@ class PlanModelAndCoreFixesTest(unittest.TestCase):
         gen1_frag = json.loads((BIBLES / "douay-rheims/chapters/Gen/1.json").read_text(encoding="utf-8"))
         gen2_frag = json.loads((BIBLES / "douay-rheims/chapters/Gen/2.json").read_text(encoding="utf-8"))
         para_index = json.loads((DATA / "structure/paragraphs/index.json").read_text(encoding="utf-8"))
-        gen1_para = json.loads(
-            (DATA / "structure/paragraphs/douay-rheims/01-gen/001.json").read_text(encoding="utf-8")
-        )
+        if para_index.get("pack_mode") == "edition-gzip":
+            import _gzip_packs
+            gen1_pack = _gzip_packs.read_json_or_gz(DATA / "structure/paragraphs/douay-rheims.json.gz")
+            gen1_para = gen1_pack["01-gen/001"]
+        else:
+            gen1_para = json.loads(
+                (DATA / "structure/paragraphs/douay-rheims/01-gen/001.json").read_text(encoding="utf-8")
+            )
 
+        unpacked_index = {
+            k: v for k, v in para_index.items()
+            if k not in ("pack_mode", "pack_prefix", "pack_suffix")
+        }
         res = run_node({
             "canon": {"op": "canon_paths", "tokens": list(expected_paths.keys())},
             "gen1_path": {
                 "op": "para_path", "index": para_index,
+                "bibleId": "douay-rheims", "token": "Gen", "chapter": 1,
+            },
+            "gen1_target": {
+                "op": "para_target", "index": para_index,
+                "bibleId": "douay-rheims", "token": "Gen", "chapter": 1,
+            },
+            "gen1_direct_target": {
+                "op": "para_target", "index": unpacked_index,
+                "bibleId": "douay-rheims", "token": "Gen", "chapter": 1,
+            },
+            "hostile_prefix_target": {
+                "op": "para_target",
+                "index": {**para_index, "pack_mode": "edition-gzip", "pack_prefix": "../secrets/", "pack_suffix": ".json.gz"},
+                "bibleId": "douay-rheims", "token": "Gen", "chapter": 1,
+            },
+            "unknown_mode_target": {
+                "op": "para_target",
+                "index": {**para_index, "pack_mode": "unknown"},
                 "bibleId": "douay-rheims", "token": "Gen", "chapter": 1,
             },
             "ps1_absent": {
@@ -432,6 +465,19 @@ class PlanModelAndCoreFixesTest(unittest.TestCase):
 
         self.assertEqual(res["canon"], expected_paths)
         self.assertEqual(res["gen1_path"], "structure/paragraphs/douay-rheims/01-gen/001.json")
+        if para_index.get("pack_mode") == "edition-gzip":
+            self.assertEqual(res["gen1_target"], {
+                "packed": True,
+                "path": "structure/paragraphs/douay-rheims.json.gz",
+                "key": "01-gen/001",
+            })
+        self.assertEqual(res["gen1_direct_target"], {
+            "packed": False,
+            "path": "structure/paragraphs/douay-rheims/01-gen/001.json",
+            "key": "01-gen/001",
+        })
+        self.assertIsNone(res["hostile_prefix_target"])
+        self.assertIsNone(res["unknown_mode_target"])
         self.assertIsNone(res["ps1_absent"])
         # Backwards-compatible default: 1 passage per chapter.
         self.assertEqual(res["without_para"]["passages"], 2)
@@ -921,6 +967,17 @@ function createHarness(opts) {
     ];
     for (const candidate of candidates) {
       if (fs.existsSync(candidate) && fs.statSync(candidate).isFile()) {
+        if (candidate.endsWith('.gz')) {
+          const buf = fs.readFileSync(candidate);
+          return {
+            status: 200,
+            ok: true,
+            async arrayBuffer() {
+              return buf.buffer.slice(buf.byteOffset, buf.byteOffset + buf.byteLength);
+            },
+            async text() { return buf.toString('utf8'); }
+          };
+        }
         const body = fs.readFileSync(candidate, 'utf8');
         return { status: 200, ok: true, async text() { return body; } };
       }
@@ -930,7 +987,8 @@ function createHarness(opts) {
 
   const context = vm.createContext({
     window, document, navigator: window.navigator, console, URLSearchParams, URL,
-    fetch, setTimeout, clearTimeout, Promise, JSON, Math, Date
+    fetch, setTimeout, clearTimeout, Promise, JSON, Math, Date,
+    Uint8Array, ArrayBuffer, TextDecoder, TextEncoder, ReadableStream, DecompressionStream
   });
   context.globalThis = context;
   vm.runInContext(fs.readFileSync(req.core, 'utf8'), context, { filename: 'browser-core.js' });

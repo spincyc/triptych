@@ -734,10 +734,12 @@ class VoiceTests(CatenaFixture):
             encoding="utf-8",
         )
         _catena.structure(self.root, self.root / "out")
-        chapter = self.root / "out" / "structure" / "catena" / "01-gen" / "1.json"
+        book_pack = self.root / "out" / "structure" / "catena" / "books" / "01-gen.json.gz"
         script = f"""
+        const fs = require('node:fs'), zlib = require('node:zlib');
         const M = require({str(ROOT / 'src/web/browser/catena/catena-model.js')!r});
-        const file = require({str(chapter)!r});
+        const pack = JSON.parse(zlib.gunzipSync(fs.readFileSync({str(book_pack)!r})).toString('utf8'));
+        const file = M.bookChapter(pack, '1');
         const all = M.chapterFragments(file);
         console.log(JSON.stringify({{
           voices: M.chapterVoices(file).map((one) => one.key),
@@ -1538,6 +1540,7 @@ class StructureTests(CatenaFixture):
 
     def test_separated_ranges_share_one_body_and_do_not_claim_the_intervals(self):
         import _catena_audit
+        import _gzip_packs
         psalm = {"token": "Ps", "first_chapter": 1, "first_verse": 1, "last_chapter": 1, "last_verse": 2}
         self.write("src/sources/bibles/clementine-vulgate/chapters/Ps/1.json",
                    json.dumps({"book": "Ps", "chapter": 1, "verses": {"1": "a", "2": "b"}}))
@@ -1546,14 +1549,22 @@ class StructureTests(CatenaFixture):
             dict(token="Gen", first_chapter=3, first_verse=8, last_chapter=3, last_verse=8), psalm])
         self.assertEqual(self.errors(), [])
         directory = self.emit()
-        genesis = json.loads((directory / "01-gen/1.json").read_text())
+        gen_pack = _gzip_packs.read_json_or_gz(directory / "books/01-gen.json.gz")
+        self.assertEqual(gen_pack["schema"], _catena.BOOK_PACK_SCHEMA)
+        genesis = gen_pack["chapters"]["1"]
         self.assertEqual(len(genesis["fragments"]), 1)
-        self.assertFalse((directory / "01-gen/2.json").exists())
-        self.assertTrue((directory / "01-gen/3.json").exists())
-        psalms = json.loads((directory / "02-ps/1.json").read_text())
+        self.assertNotIn("2", gen_pack["chapters"])
+        self.assertIn("3", gen_pack["chapters"])
+        ps_pack = _gzip_packs.read_json_or_gz(directory / "books/02-ps.json.gz")
+        psalms = ps_pack["chapters"]["1"]
         self.assertEqual(psalms["fragments"][0]["extent"], psalm)
         self.assertEqual(psalms["fragments"][0]["id"], genesis["fragments"][0]["id"])
-        self.assertEqual(len(list((directory / "text").glob("*.json"))), 1)
+        self.assertFalse((directory / "text").exists())
+        app_packs = list((directory / "apparatus-packs").glob("*.json.gz"))
+        self.assertEqual(len(app_packs), 1)
+        app_entries = _gzip_packs.read_json_or_gz(app_packs[0])
+        self.assertEqual(list(app_entries), [genesis["fragments"][0]["id"]])
+        self.assertNotIn("text", app_entries[genesis["fragments"][0]["id"]])
         probe = """
             const fs = require('fs'), M = require(process.argv[1]);
             const file = JSON.parse(fs.readFileSync(0, 'utf8'));
@@ -1576,12 +1587,29 @@ class StructureTests(CatenaFixture):
         self.assertEqual(books["Ps"]["chapters"][0]["verses_with_fragments"], 2)
 
     def test_the_chapter_spine_carries_no_prose(self) -> None:
+        import _gzip_packs
         directory = self.emit()
-        spine = json.loads(
-            (directory / "01-gen" / "1.json").read_text(encoding="utf-8")
-        )
+        gen_pack = _gzip_packs.read_json_or_gz(directory / "books" / "01-gen.json.gz")
+        spine = gen_pack["chapters"]["1"]
         self.assertEqual(len(spine["fragments"]), 1)
         index = json.loads((directory / "index.json").read_text())
+        self.assertEqual(index["apparatus_packs"], {
+            "schema": "triptych-hash-packs/v1",
+            "buckets": 128,
+            "prefix": "structure/catena/apparatus-packs/",
+            "suffix": ".json.gz",
+        })
+        self.assertEqual(index["text_packs"], {
+            "schema": "triptych-hash-packs/v1",
+            "buckets": 512,
+            "prefix": "structure/sources/text-packs/",
+            "suffix": ".json.gz",
+        })
+        self.assertEqual(index["book_packs"], {
+            "schema": "triptych-catena-book-packs/v1",
+            "prefix": "structure/catena/books/",
+            "suffix": ".json.gz",
+        })
         book = next(row for row in index["held"] if row["token"] == "Gen")
         self.assertEqual(book["commentary_chapters"], [{"chapter": 1, "fragments": 1, "english": 1}])
         fragment = spine["fragments"][0]
@@ -1594,11 +1622,11 @@ class StructureTests(CatenaFixture):
         shared = spine["sources"][fragment["source"]]
         self.assertNotIn("author", fragment)
         self.assertTrue(shared["author"])
-        text_path = spine["text_prefix"] + fragment["id"] + ".json"
-        payload = json.loads(
-            (self.root / "out" / text_path).read_text(encoding="utf-8")
-        )
-        self.assertIn("light", payload["text"])
+        self.assertFalse((directory / "text").exists())
+        bucket = _gzip_packs.bucket_name(fragment["id"], index["apparatus_packs"]["buckets"])
+        app_pack = _gzip_packs.read_json_or_gz(directory / "apparatus-packs" / f"{bucket}.json.gz")
+        payload = app_pack[fragment["id"]]
+        self.assertNotIn("text", payload)
         self.assertIn("light", payload["basis"])
 
     def test_two_fragments_of_one_edition_share_one_source_entry(self) -> None:
@@ -1626,20 +1654,22 @@ class StructureTests(CatenaFixture):
         self.assertEqual(shared[slim[2]["source"]]["date"], 415)
 
     def test_a_chapter_with_nothing_gets_no_file(self) -> None:
+        import _gzip_packs
         directory = self.emit()
         # The fixture's fragment and its one lead both stand on Genesis 1.
-        self.assertTrue((directory / "01-gen" / "1.json").is_file())
-        self.assertFalse((directory / "01-gen" / "2.json").exists())
+        self.assertFalse((directory / "01-gen").exists())
+        gen_pack = _gzip_packs.read_json_or_gz(directory / "books" / "01-gen.json.gz")
+        self.assertIn("1", gen_pack["chapters"])
+        self.assertNotIn("2", gen_pack["chapters"])
         index = json.loads((directory / "index.json").read_text(encoding="utf-8"))
         held = {book["token"]: book for book in index["held"]}
         self.assertEqual(held["Gen"]["present"], [1])
         self.assertEqual(held["Gen"]["path"], "structure/catena/01-gen/")
 
     def test_the_lead_stands_on_its_own_chapter_and_not_in_the_book(self) -> None:
+        import _gzip_packs
         directory = self.emit()
-        spine = json.loads(
-            (directory / "01-gen" / "1.json").read_text(encoding="utf-8")
-        )
+        spine = _gzip_packs.read_json_or_gz(directory / "books" / "01-gen.json.gz")["chapters"]["1"]
         self.assertTrue(spine["leads"])
         self.assertNotIn("Gen.json", [path.name for path in directory.iterdir()])
 
@@ -1651,12 +1681,25 @@ class StructureTests(CatenaFixture):
         """
         directory = self.emit()
         stale = directory / "01-gen" / "9.json"
+        stale.parent.mkdir(parents=True, exist_ok=True)
         stale.write_text("{}", encoding="utf-8")
         orphan = directory / "text" / "passage.gone.json"
+        orphan.parent.mkdir(parents=True, exist_ok=True)
         orphan.write_text("{}", encoding="utf-8")
+        stale_book = directory / "books" / "99-gone.json.gz"
+        stale_book.write_bytes(b"stale")
+        stale_app = directory / "apparatus-packs" / "999.json.gz"
+        stale_app.write_bytes(b"stale")
+        checked, drifted = _catena.structure_drift(self.root, self.root / "out")
+        self.assertEqual({p.resolve() for p in drifted}, {stale.resolve(), orphan.resolve(), stale_book.resolve(), stale_app.resolve()})
         self.emit()
         self.assertFalse(stale.exists())
         self.assertFalse(orphan.exists())
+        self.assertFalse(stale_book.exists())
+        self.assertFalse(stale_app.exists())
+        checked2, drifted2 = _catena.structure_drift(self.root, self.root / "out")
+        self.assertEqual(drifted2, [])
+        self.assertTrue(checked2)
 
     def test_the_chapter_view_is_derived_by_the_page_s_own_model(self) -> None:
         """One derivation, and it is `catena-model.js`.
@@ -1882,15 +1925,22 @@ class PipelineConsistencyTests(CatenaFixture):
         self.assertEqual(module.SOURCE_ROLES.get("ecclesiastical-writer"), "ecclesiastical-writer")
 
     def test_paragraph_index_emits_chapters_map_matching_emitted_files(self) -> None:
+        import _gzip_packs
         directory, files, _ = _catena._paragraph_files(ROOT, self.root / "out")
         index = json.loads(files[directory / "index.json"])
+        self.assertEqual(index["pack_mode"], "edition-gzip")
+        self.assertEqual(index["pack_prefix"], "structure/paragraphs/")
+        self.assertEqual(index["pack_suffix"], ".json.gz")
         self.assertTrue(index["editions"])
+        self.assertEqual(len(files), len(index["editions"]) + 1)
         for edition, entry in index["editions"].items():
             self.assertIn("chapters", entry)
+            pack_path = directory / f"{edition}.json.gz"
+            self.assertIn(pack_path, files)
+            pack = _gzip_packs.loads_json_or_gz(files[pack_path])
             emitted = {
-                (json.loads(body)["token"], json.loads(body)["chapter"])
-                for path, body in files.items()
-                if path != directory / "index.json" and path.relative_to(directory).parts[0] == edition
+                (item["token"], item["chapter"])
+                for item in pack.values()
             }
             listed = {
                 (token, chapter)

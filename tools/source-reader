@@ -85,6 +85,7 @@ CORPUS_CACHE_FLOOR = 1000
 # requires every file in tools/ to be a registered tool, stays clean.
 sys.path.insert(0, str(ROOT / "scripts"))
 
+import _gzip_packs  # noqa: E402
 from _tooling import cached_json, code_fingerprint, tree_fingerprint  # noqa: E402
 from _tooling import (  # noqa: E402
     Example,
@@ -160,6 +161,19 @@ STRUCTURE_RELATIVE = Path("structure") / "sources"
 INDEX_NAME = "index.json"
 EDITION_DIRECTORY = "editions"
 TEXT_DIRECTORY = "text"
+PACK_SCHEMA = "triptych-hash-packs/v1"
+EDITION_PACKS_DIRECTORY = "edition-packs"
+EDITION_PACK_BUCKETS = 256
+TEXT_PACKS_DIRECTORY = "text-packs"
+TEXT_PACK_BUCKETS = 512
+ARTIFACT_SHARED_FIELDS = (
+    "artifact_type",
+    "media_type",
+    "rights",
+    "rights_jurisdiction",
+    "storage",
+    "source_url",
+)
 
 # The page's own derivation — what a choice selects, what a record is called,
 # and in what order. It exists once, in the browser, because the browser is what
@@ -917,36 +931,47 @@ DISCOVERY_SCHEMA = "triptych-source-discovery/v3"
 DISCOVERY_PAGE = 128
 
 
-def discovery_files(built: dict) -> dict[str, str]:
+def discovery_files(
+    built: dict,
+    *,
+    gzip_shards: bool = False,
+    extra_manifest: dict[str, Any] | None = None,
+) -> dict[str, str | bytes]:
     """A small entry point and bounded metadata shards, in finder default order."""
     # Match reader-model.order('author'), including its missing-field treatment.
     works = sorted(built["works"], key=lambda work: (
         str(work["author"]).lower() if work["author"] else "\uffff",
         str(work["title"]).lower() if work["title"] else "\uffff" + work["id"], work["id"]))
-    files = {}
+    files: dict[str, str | bytes] = {}
     shards = []
+    suffix = ".json.gz" if gzip_shards else ".json"
     for offset in range(0, len(works), DISCOVERY_PAGE):
         selected = works[offset:offset + DISCOVERY_PAGE]
-        name = f"catalogue/{offset // DISCOVERY_PAGE:04d}.json"
+        name = f"catalogue/{offset // DISCOVERY_PAGE:04d}{suffix}"
         packed = compact_spine({"works": selected})
-        files[name] = catalogue_bytes(packed)
+        if gzip_shards:
+            files[name] = _gzip_packs.gzip_bytes(_gzip_packs.canonical_json_bytes(packed))
+        else:
+            files[name] = catalogue_bytes(packed)
         shards.append({"path": f"{STRUCTURE_RELATIVE.as_posix()}/{name}",
                        "works": len(selected)})
     manifest = {**{key: value for key, value in built.items() if key not in ("works", "schema")},
                 "schema": DISCOVERY_SCHEMA, "shards": shards}
+    if extra_manifest:
+        manifest.update(extra_manifest)
     files[INDEX_NAME] = catalogue_bytes(manifest)
     return files
 
 
 def read_discovery(target: Path) -> dict:
     """Expand discovery for validators that deliberately inspect the whole view."""
-    built = json.loads(target.read_text(encoding="utf-8"))
+    built = _gzip_packs.read_json_or_gz(target)
     if built.get("schema") != DISCOVERY_SCHEMA:
         return expand_spine(built)
     works = []
     for shard in built["shards"]:
         name = shard["path"].removeprefix(f"{STRUCTURE_RELATIVE.as_posix()}/")
-        works.extend(expand_spine(json.loads((target.parent / name).read_text(encoding="utf-8")))["works"])
+        works.extend(expand_spine(_gzip_packs.read_json_or_gz(target.parent / name))["works"])
     return {**built, "works": works}
 
 
@@ -1154,6 +1179,102 @@ def edition_payload(work: dict, edition: dict, versions: dict | None = None) -> 
     }
 
 
+def compact_edition_payload(payload: dict) -> dict:
+    """Fold repeated controlling-artifact fields and derivable text_path out of passages[]."""
+    artifacts = {
+        one["id"]: one
+        for one in payload.get("artifacts") or ()
+        if isinstance(one, dict) and one.get("id")
+    }
+    default_text_prefix = f"{STRUCTURE_RELATIVE.as_posix()}/{TEXT_DIRECTORY}/"
+    passages = []
+    for row in payload.get("passages") or ():
+        compacted = dict(row)
+        art = artifacts.get(compacted.get("artifact_id"))
+        if art is not None:
+            for field in ARTIFACT_SHARED_FIELDS:
+                if field in compacted and field in art and compacted[field] == art[field]:
+                    compacted.pop(field)
+        if compacted.get("readable") is True:
+            rights = row.get("rights")
+            if (
+                art is not None
+                and "rights_basis" in compacted
+                and "rights_basis" in art
+                and compacted["rights_basis"] == art["rights_basis"]
+            ):
+                compacted.pop("rights_basis")
+            if (
+                rights in ATTRIBUTION_REQUIRED
+                and "acknowledgement" in compacted
+                and compacted["acknowledgement"] == row.get("rights_basis")
+            ):
+                compacted.pop("acknowledgement")
+            identifier = compacted.get("id")
+            if (
+                isinstance(identifier, str)
+                and identifier
+                and compacted.get("text_path") == f"{default_text_prefix}{identifier}.json"
+            ):
+                compacted.pop("text_path")
+        passages.append(compacted)
+    return {**payload, "passages": passages}
+
+
+def hydrate_edition_payload(payload: dict) -> dict:
+    """Restore artifact-folded fields and derivable text_path onto passages[]."""
+    artifacts = {
+        one["id"]: one
+        for one in payload.get("artifacts") or ()
+        if isinstance(one, dict) and one.get("id")
+    }
+    default_text_prefix = f"{STRUCTURE_RELATIVE.as_posix()}/{TEXT_DIRECTORY}/"
+    passages = []
+    for row in payload.get("passages") or ():
+        hydrated = dict(row)
+        art = artifacts.get(hydrated.get("artifact_id"))
+        if art is not None:
+            for field in ARTIFACT_SHARED_FIELDS:
+                if field not in hydrated and field in art:
+                    hydrated[field] = art[field]
+        if hydrated.get("readable") is True:
+            if art is not None and "rights_basis" not in hydrated and "rights_basis" in art:
+                hydrated["rights_basis"] = art["rights_basis"]
+            if (
+                hydrated.get("rights") in ATTRIBUTION_REQUIRED
+                and "acknowledgement" not in hydrated
+                and "rights_basis" in hydrated
+            ):
+                hydrated["acknowledgement"] = hydrated["rights_basis"]
+            identifier = hydrated.get("id")
+            if isinstance(identifier, str) and identifier and "text_path" not in hydrated:
+                hydrated["text_path"] = f"{default_text_prefix}{identifier}.json"
+        passages.append(hydrated)
+    return {**payload, "passages": passages}
+
+
+def _pack_manifest() -> dict[str, dict[str, Any]]:
+    base = STRUCTURE_RELATIVE.as_posix()
+    return {
+        "text_packs": {
+            "schema": PACK_SCHEMA,
+            "buckets": TEXT_PACK_BUCKETS,
+            "prefix": f"{base}/{TEXT_PACKS_DIRECTORY}/",
+            "suffix": ".json.gz",
+        },
+        "edition_packs": {
+            "schema": PACK_SCHEMA,
+            "buckets": EDITION_PACK_BUCKETS,
+            "prefix": f"{base}/{EDITION_PACKS_DIRECTORY}/",
+            "suffix": ".json.gz",
+        },
+    }
+
+
+def _as_bytes(body: str | bytes) -> bytes:
+    return bytes(body) if isinstance(body, (bytes, bytearray)) else body.encode("utf-8")
+
+
 def run_structure(arguments: argparse.Namespace) -> dict:
     from _browser_products import ProductError, assert_working_output, working_data_root
     explicit_out = getattr(arguments, "out", None)
@@ -1172,15 +1293,22 @@ def run_structure(arguments: argparse.Namespace) -> dict:
     counted = tally(works)
     built = spine(works, counted)
 
-    files: dict[str, str] = discovery_files(built)
+    raw_discovery = discovery_files(built, gzip_shards=True, extra_manifest=_pack_manifest())
+    files: dict[str, bytes] = {name: _as_bytes(body) for name, body in raw_discovery.items()}
     versions = reviewed_versions(library.root, works) if works else {}
     from _septuagint import CROSSWALK, native_browser_product
     if works and (library.root / CROSSWALK).is_file():
-        files["native-scripture.json"] = _serialise(native_browser_product(library.root))
+        files["native-scripture.json"] = _serialise(native_browser_product(library.root)).encode("utf-8")
+    edition_buckets: dict[str, dict[str, Any]] = {}
+    text_buckets: dict[str, dict[str, Any]] = {}
+    base = STRUCTURE_RELATIVE.as_posix()
     for work in works:
         for edition in work["editions"]:
-            where = edition["directory"] + edition["file"]
-            files[where] = _serialise(edition_payload(work, edition, versions.get(edition["id"])))
+            logical_path = f"{base}/{edition['directory']}{edition['file']}"
+            ed_bucket = _gzip_packs.bucket_name(logical_path, EDITION_PACK_BUCKETS)
+            edition_buckets.setdefault(ed_bucket, {})[logical_path] = compact_edition_payload(
+                edition_payload(work, edition, versions.get(edition["id"]))
+            )
             for passage in edition["passages"]:
                 reading = passage["reading"]
                 if not reading["readable"]:
@@ -1188,9 +1316,17 @@ def run_structure(arguments: argparse.Namespace) -> dict:
                 identifier = str(passage.get("id") or "")
                 if not SAFE_ID.fullmatch(identifier):
                     raise ReaderError(f"passage id is not safe as a filename: {identifier!r}")
-                files[f"{TEXT_DIRECTORY}/{identifier}.json"] = _serialise(
-                    text_payload(work, edition, passage)
-                )
+                text_bucket = _gzip_packs.bucket_name(identifier, TEXT_PACK_BUCKETS)
+                text_buckets.setdefault(text_bucket, {})[identifier] = text_payload(work, edition, passage)
+
+    for bucket, mapping in sorted(edition_buckets.items()):
+        files[f"{EDITION_PACKS_DIRECTORY}/{bucket}.json.gz"] = _gzip_packs.gzip_bytes(
+            _gzip_packs.canonical_json_bytes(mapping)
+        )
+    for bucket, mapping in sorted(text_buckets.items()):
+        files[f"{TEXT_PACKS_DIRECTORY}/{bucket}.json.gz"] = _gzip_packs.gzip_bytes(
+            _gzip_packs.canonical_json_bytes(mapping)
+        )
 
     if arguments.check:
         held = _existing(target)
@@ -1215,16 +1351,17 @@ def run_structure(arguments: argparse.Namespace) -> dict:
     for name, body in files.items():
         path = target / name
         path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text(body, encoding="utf-8")
+        path.write_bytes(body)
     return {**counted, "files": len(files), "written": str(reported_target), "status": "ok"}
 
 
-def _existing(target: Path) -> dict[str, str]:
+def _existing(target: Path) -> dict[str, bytes]:
     if not target.is_dir():
         return {}
+    found = {*target.rglob("*.json"), *target.rglob("*.json.gz")}
     return {
-        path.relative_to(target).as_posix(): path.read_text(encoding="utf-8")
-        for path in target.rglob("*.json")
+        path.relative_to(target).as_posix(): path.read_bytes()
+        for path in sorted(found)
         if path.is_file()
     }
 

@@ -43,6 +43,151 @@
 }(typeof self !== 'undefined' ? self : this, function () {
 
   const ANY = '';
+  const PACK_SCHEMA = 'triptych-hash-packs/v1';
+  const EDITION_PACK_PREFIX = 'structure/sources/edition-packs/';
+  const TEXT_PACK_PREFIX = 'structure/sources/text-packs/';
+  const TEXT_DIRECT_PREFIX = 'structure/sources/text/';
+  const PACK_SUFFIX = '.json.gz';
+  const SAFE_PASSAGE_ID = /^[a-z0-9][a-z0-9._-]*$/;
+  const ARTIFACT_SHARED_FIELDS = [
+    'artifact_type', 'media_type', 'rights', 'rights_jurisdiction', 'storage', 'source_url'
+  ];
+  const ATTRIBUTION_REQUIRED = new Set(['licensed', 'permission', 'qualified-public-domain']);
+
+  /** Deterministic UTF-8 FNV-1a 32-bit hash matching scripts/_gzip_packs.py. */
+  function fnv1a32(text) {
+    const str = String(text);
+    let h = 0x811c9dc5;
+    for (let i = 0; i < str.length; i += 1) {
+      let cp = str.charCodeAt(i);
+      if (cp >= 0xd800 && cp <= 0xdbff && i + 1 < str.length) {
+        const lo = str.charCodeAt(i + 1);
+        if (lo >= 0xdc00 && lo <= 0xdfff) {
+          cp = 0x10000 + ((cp - 0xd800) << 10) + (lo - 0xdc00);
+          i += 1;
+        }
+      }
+      if (cp < 0x80) {
+        h ^= cp;
+        h = Math.imul(h, 0x01000193) >>> 0;
+      } else if (cp < 0x800) {
+        h ^= 0xc0 | (cp >> 6);
+        h = Math.imul(h, 0x01000193) >>> 0;
+        h ^= 0x80 | (cp & 0x3f);
+        h = Math.imul(h, 0x01000193) >>> 0;
+      } else if (cp < 0x10000) {
+        h ^= 0xe0 | (cp >> 12);
+        h = Math.imul(h, 0x01000193) >>> 0;
+        h ^= 0x80 | ((cp >> 6) & 0x3f);
+        h = Math.imul(h, 0x01000193) >>> 0;
+        h ^= 0x80 | (cp & 0x3f);
+        h = Math.imul(h, 0x01000193) >>> 0;
+      } else {
+        h ^= 0xf0 | (cp >> 18);
+        h = Math.imul(h, 0x01000193) >>> 0;
+        h ^= 0x80 | ((cp >> 12) & 0x3f);
+        h = Math.imul(h, 0x01000193) >>> 0;
+        h ^= 0x80 | ((cp >> 6) & 0x3f);
+        h = Math.imul(h, 0x01000193) >>> 0;
+        h ^= 0x80 | (cp & 0x3f);
+        h = Math.imul(h, 0x01000193) >>> 0;
+      }
+    }
+    return h >>> 0;
+  }
+
+  function bucketName(key, buckets) {
+    const width = Math.max(2, String(buckets - 1).length);
+    return String(fnv1a32(key) % buckets).padStart(width, '0');
+  }
+
+  function validPackSpec(spec, expectedPrefix) {
+    return Boolean(
+      spec && typeof spec === 'object' &&
+      spec.schema === PACK_SCHEMA &&
+      Number.isInteger(spec.buckets) && spec.buckets > 0 && spec.buckets <= 4096 &&
+      spec.prefix === expectedPrefix &&
+      spec.suffix === PACK_SUFFIX
+    );
+  }
+
+  function editionPackTarget(spine, logicalPath) {
+    if (typeof logicalPath !== 'string' || !logicalPath) return null;
+    const spec = spine && Object.prototype.hasOwnProperty.call(spine, 'edition_packs')
+      ? spine.edition_packs : undefined;
+    if (spec === undefined || spec === null) {
+      return { packed: false, path: logicalPath, key: logicalPath };
+    }
+    if (!validPackSpec(spec, EDITION_PACK_PREFIX)) return null;
+    return {
+      packed: true,
+      path: spec.prefix + bucketName(logicalPath, spec.buckets) + spec.suffix,
+      key: logicalPath
+    };
+  }
+
+  function textPackTarget(spine, passageId, directPath) {
+    const spec = spine && Object.prototype.hasOwnProperty.call(spine, 'text_packs')
+      ? spine.text_packs : undefined;
+    if (spec === undefined || spec === null) {
+      const path = typeof directPath === 'string' && directPath
+        ? directPath
+        : (typeof passageId === 'string' && passageId
+          ? ((spine && spine.texts) || '') + passageId + '.json'
+          : null);
+      return path ? { packed: false, path: path, key: passageId || null } : null;
+    }
+    if (!validPackSpec(spec, TEXT_PACK_PREFIX)) return null;
+    if (typeof passageId !== 'string' || !SAFE_PASSAGE_ID.test(passageId)) return null;
+    return {
+      packed: true,
+      path: spec.prefix + bucketName(passageId, spec.buckets) + spec.suffix,
+      key: passageId
+    };
+  }
+
+  /** Restore artifact-folded passage fields and derivable text_path without mutating input. */
+  function hydrateEdition(payload) {
+    if (!payload || typeof payload !== 'object' || !Array.isArray(payload.passages)) return payload;
+    const artifacts = Object.create(null);
+    for (const one of payload.artifacts || []) {
+      if (one && typeof one === 'object' && typeof one.id === 'string' && one.id) {
+        artifacts[one.id] = one;
+      }
+    }
+    const passages = payload.passages.map(function (row) {
+      if (!row || typeof row !== 'object') return row;
+      const hydrated = Object.assign({}, row);
+      const art = typeof hydrated.artifact_id === 'string' && hydrated.artifact_id
+        ? artifacts[hydrated.artifact_id] : null;
+      if (art) {
+        for (const field of ARTIFACT_SHARED_FIELDS) {
+          if (!Object.prototype.hasOwnProperty.call(hydrated, field) &&
+              Object.prototype.hasOwnProperty.call(art, field)) {
+            hydrated[field] = art[field];
+          }
+        }
+      }
+      if (hydrated.readable === true) {
+        if (art &&
+            !Object.prototype.hasOwnProperty.call(hydrated, 'rights_basis') &&
+            Object.prototype.hasOwnProperty.call(art, 'rights_basis')) {
+          hydrated.rights_basis = art.rights_basis;
+        }
+        if (ATTRIBUTION_REQUIRED.has(hydrated.rights) &&
+            !Object.prototype.hasOwnProperty.call(hydrated, 'acknowledgement') &&
+            Object.prototype.hasOwnProperty.call(hydrated, 'rights_basis')) {
+          hydrated.acknowledgement = hydrated.rights_basis;
+        }
+        if (typeof hydrated.id === 'string' && hydrated.id &&
+            !Object.prototype.hasOwnProperty.call(hydrated, 'text_path')) {
+          hydrated.text_path = TEXT_DIRECT_PREFIX + hydrated.id + '.json';
+        }
+      }
+      return hydrated;
+    });
+    return Object.assign({}, payload, { passages: passages });
+  }
 
   /** Decode the compact discovery metadata; edition apparatus stays lazy. */
   function catalogue(input) {
@@ -86,7 +231,8 @@
     if (!Array.isArray(input.shards) || !input.counted ||
         !Number.isInteger(input.counted.works) || input.counted.works < 0 ||
         input.shards.some(function (shard, at) {
-          return !shard || shard.path !== 'structure/sources/catalogue/' + String(at).padStart(4, '0') + '.json' ||
+          const stem = 'structure/sources/catalogue/' + String(at).padStart(4, '0');
+          return !shard || (shard.path !== stem + '.json' && shard.path !== stem + '.json.gz') ||
             !Number.isInteger(shard.works) || shard.works < 1 || shard.works > 128;
         }) || input.shards.reduce(function (sum, shard) { return sum + shard.works; }, 0) !== input.counted.works) {
       throw new Error('Invalid Sources discovery');
@@ -413,6 +559,12 @@
     order: order,
     tally: tally,
     editionPath: editionPath,
+    fnv1a32: fnv1a32,
+    bucketName: bucketName,
+    validPackSpec: validPackSpec,
+    editionPackTarget: editionPackTarget,
+    textPackTarget: textPackTarget,
+    hydrateEdition: hydrateEdition,
     openingEdition: openingEdition,
     passageVersions: passageVersions,
     biblePrintForEdition: biblePrintForEdition

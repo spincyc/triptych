@@ -358,14 +358,26 @@ class TrackedProjectionTests(unittest.TestCase):
         if not index.is_file():
             raise unittest.SkipTest("run `make source-projection` first")
         cls.spine = reader.read_discovery(index)
-        # Read once for the class. Four tests below walk the same 730 edition
-        # projections and parse every one of them again; the tree cannot change
-        # between them, and `setUpClass` is where this class already reads the
-        # spine for the same reason.
-        cls.editions = [
-            (path, json.loads(path.read_text(encoding="utf-8")))
-            for path in sorted((TRACKED / "editions").rglob("*.json"))
-        ]
+        cls.packed = "edition_packs" in cls.spine
+        cls.edition_map: dict[str, dict] = {}
+        cls.text_map: dict[str, dict] = {}
+        if cls.packed:
+            import _gzip_packs
+            for path in sorted((TRACKED / "edition-packs").glob("*.json.gz")):
+                for logical, raw in _gzip_packs.read_json_or_gz(path).items():
+                    cls.edition_map[logical] = reader.hydrate_edition_payload(raw)
+            for path in sorted((TRACKED / "text-packs").glob("*.json.gz")):
+                cls.text_map.update(_gzip_packs.read_json_or_gz(path))
+            cls.editions = [(logical, payload) for logical, payload in sorted(cls.edition_map.items())]
+        else:
+            cls.editions = [
+                (path, json.loads(path.read_text(encoding="utf-8")))
+                for path in sorted((TRACKED / "editions").rglob("*.json"))
+            ]
+            if (TRACKED / "text").is_dir():
+                for path in sorted((TRACKED / "text").glob("*.json")):
+                    payload = json.loads(path.read_text(encoding="utf-8"))
+                    cls.text_map[payload["id"]] = payload
 
     def test_the_spine_carries_no_prose(self) -> None:
         """A search index that shipped the corpus would be the whole failure."""
@@ -387,11 +399,12 @@ class TrackedProjectionTests(unittest.TestCase):
         for path, payload in self.editions:
             for row in payload["passages"]:
                 (readable if row["readable"] else withheld).add(row["id"])
-        written = {
-            path.stem for path in (TRACKED / "text").glob("*.json")
-        } if (TRACKED / "text").is_dir() else set()
+        written = set(self.text_map)
         self.assertEqual(written & withheld, set())
         self.assertEqual(written, readable)
+        if self.packed:
+            self.assertFalse((TRACKED / "text").exists())
+            self.assertFalse((TRACKED / "editions").exists())
 
     def test_every_withheld_passage_states_its_reason(self) -> None:
         for path, payload in self.editions:
@@ -405,11 +418,13 @@ class TrackedProjectionTests(unittest.TestCase):
     def test_every_edition_the_spine_names_has_a_file(self) -> None:
         for work in self.spine["works"]:
             for edition in work["editions"]:
-                where = TRACKED.parent.parent / (
-                    self.spine["root"] + work["directory"] + edition["file"]
-                )
+                logical = self.spine["root"] + work["directory"] + edition["file"]
                 with self.subTest(edition=edition["id"]):
-                    self.assertTrue(where.is_file(), f"{where} is missing")
+                    if self.packed:
+                        self.assertIn(logical, self.edition_map)
+                    else:
+                        where = TRACKED.parent.parent / logical
+                        self.assertTrue(where.is_file(), f"{where} is missing")
 
     def test_every_edition_keeps_its_recorded_title_in_the_spine(self) -> None:
         for work in self.spine["works"]:
@@ -443,16 +458,14 @@ class TrackedProjectionTests(unittest.TestCase):
 
     def test_every_text_payload_names_the_edition_it_belongs_to(self) -> None:
         """The route Catena Omnia follows, written by the generator."""
-        directory = TRACKED / "text"
-        if not directory.is_dir():
+        if not self.text_map:
             self.skipTest("no readable passages")
         known = {
             edition["id"]
             for work in self.spine["works"]
             for edition in work["editions"]
         }
-        for path in directory.glob("*.json"):
-            payload = json.loads(path.read_text(encoding="utf-8"))
+        for payload in self.text_map.values():
             with self.subTest(passage=payload["id"]):
                 self.assertIn(payload["edition_id"], known)
                 self.assertTrue(payload["edition_path"])
@@ -488,6 +501,153 @@ class PageTests(unittest.TestCase):
             json.loads(found.stdout),
             {"works": 0, "editions": 0, "passages": 0, "readable": 0},
         )
+
+    def test_packed_edition_hydration_hash_parity_and_adapter_deep_link(self) -> None:
+        """Compacted editions hydrate losslessly in Python and JS without leaking withheld fields."""
+        import _gzip_packs
+        full_payload = {
+            "schema": "triptych-source-reader/v1",
+            "work": {"id": "work.test.one", "title": "Test Work", "author": "Author",
+                     "category": "patristic", "languages": ["en"], "alternate_titles": [],
+                     "description": "About"},
+            "edition": {"id": "edition.test.one.2020", "title": "Test Ed", "language": "en",
+                        "date": "2020", "year": 2020, "publication": "Pub",
+                        "editors": [], "translators": ["Tr"], "authority": None, "jurisdiction": None},
+            "artifacts": [
+                {"id": "art.licensed", "artifact_type": "text", "media_type": "text/plain",
+                 "rights": "licensed", "rights_jurisdiction": "global", "storage": "tracked",
+                 "source_url": "https://example.org/a", "retrieved": None, "byte_size": 10,
+                 "page_count": None, "edition_owned": True,
+                 "rights_basis": "CC BY 4.0 Attribution", "notes": "N"},
+                {"id": "art.remote", "artifact_type": "text", "media_type": "text/plain",
+                 "rights": "licensed", "rights_jurisdiction": "global", "storage": "remote",
+                 "source_url": "https://example.org/b", "retrieved": None, "byte_size": 10,
+                 "page_count": None, "edition_owned": True,
+                 "rights_basis": "Remote CC BY basis must not leak to withheld passage", "notes": "N"},
+            ],
+            "passages": [
+                {"id": "passage.test.one.2020.1", "locus": "1", "states": ["verified"],
+                 "verified_on": None, "readable": True, "artifact_id": "art.licensed",
+                 "artifact_type": "text", "media_type": "text/plain", "rights": "licensed",
+                 "rights_jurisdiction": "global", "storage": "tracked",
+                 "source_url": "https://example.org/a", "segment_id": None,
+                 "context": "Ctx", "notes": "Note", "rights_basis": "CC BY 4.0 Attribution",
+                 "source": "inline", "words": 3,
+                 "text_path": "structure/sources/text/passage.test.one.2020.1.json",
+                 "acknowledgement": "CC BY 4.0 Attribution"},
+                {"id": "passage.test.one.2020.2", "locus": "2", "states": [],
+                 "verified_on": None, "readable": False, "artifact_id": "art.remote",
+                 "artifact_type": "text", "media_type": "text/plain", "rights": "licensed",
+                 "rights_jurisdiction": "global", "storage": "remote",
+                 "source_url": "https://example.org/b", "segment_id": None,
+                 "withheld": "storage", "reason": "Not tracked locally."},
+            ],
+        }
+        compacted = reader.compact_edition_payload(full_payload)
+        self.assertNotIn("rights", compacted["passages"][0])
+        self.assertNotIn("rights_basis", compacted["passages"][0])
+        self.assertNotIn("acknowledgement", compacted["passages"][0])
+        self.assertNotIn("text_path", compacted["passages"][0])
+        self.assertNotIn("rights", compacted["passages"][1])
+        self.assertEqual(reader.hydrate_edition_payload(compacted), full_payload)
+        # Withheld passage must never gain rights_basis/acknowledgement/text_path even when artifact has rights_basis.
+        hydrated_withheld = reader.hydrate_edition_payload(compacted)["passages"][1]
+        for forbidden in ("rights_basis", "acknowledgement", "text_path"):
+            self.assertNotIn(forbidden, hydrated_withheld)
+
+        # Verify JS ReaderModel.hydrateEdition, FNV-1a parity, and Lectern adapter packed mode + #passage deep link.
+        logical_ed = "structure/sources/editions/test/one/2020.json"
+        ed_bucket = _gzip_packs.bucket_name(logical_ed, 256)
+        tx_bucket = _gzip_packs.bucket_name("passage.test.one.2020.1", 512)
+        keys = ["passage.test.one.2020.1", logical_ed, "unicode-λ-ψ-😀"]
+        expected_hashes = {k: _gzip_packs.fnv1a32(k) for k in keys}
+        expected_buckets = {k: _gzip_packs.bucket_name(k, 512) for k in keys}
+        built = {
+            "schema": "triptych-source-reader/v1", "advisory": "",
+            "counted": {"works": 1, "editions": 1, "passages": 2, "readable": 1},
+            "facets": {"authors": [], "categories": [], "languages": [], "rights": [], "periods": []},
+            "root": "structure/sources/", "texts": "structure/sources/text/",
+            "works": [{
+                "id": "work.test.one", "title": "Test Work", "author": "Author",
+                "category": "patristic", "languages": ["en"], "alternate_titles": [],
+                "directory": "editions/test/one/",
+                "editions": [{
+                    "id": "edition.test.one.2020", "title": "Test Ed", "language": "en",
+                    "date": "2020", "year": 2020, "file": "2020.json",
+                    "passages": 2, "readable": 1, "rights": ["licensed"],
+                }],
+            }],
+        }
+        disc = reader.discovery_files(built, gzip_shards=True, extra_manifest=reader._pack_manifest())
+        files_map = {
+            "structure/sources/index.json": json.loads(disc["index.json"]),
+            "structure/sources/catalogue/0000.json.gz": _gzip_packs.loads_json_or_gz(disc["catalogue/0000.json.gz"]),
+            f"structure/sources/edition-packs/{ed_bucket}.json.gz": {logical_ed: compacted},
+            f"structure/sources/text-packs/{tx_bucket}.json.gz": {
+                "passage.test.one.2020.1": {
+                    "id": "passage.test.one.2020.1", "locus": "1", "source": "inline",
+                    "language": "en", "text": "Packed source words.", "edition_id": "edition.test.one.2020",
+                    "edition_path": logical_ed, "work_id": "work.test.one",
+                }
+            },
+        }
+        harness = r"""
+        const fs = require('node:fs');
+        const input = JSON.parse(fs.readFileSync(0, 'utf8'));
+        const M = require(input.modelPath);
+        const adapterFactory = require(input.adapterPath);
+        const loads = [];
+        globalThis.Triptych = {
+          languageName: (c) => c,
+          loadJSON: async (p) => {
+            loads.push(p);
+            if (!Object.prototype.hasOwnProperty.call(input.files, p)) throw new Error('404 ' + p);
+            return JSON.parse(JSON.stringify(input.files[p]));
+          }
+        };
+        globalThis.ReaderModel = M;
+        const api = adapterFactory({ script: () => {} });
+        (async () => {
+          const hydrated = M.hydrateEdition(input.compacted);
+          const hashes = {}, buckets = {};
+          for (const k of input.keys) {
+            hashes[k] = M.fnv1a32(k);
+            buckets[k] = M.bucketName(k, 512);
+          }
+          const hostileEd = M.editionPackTarget({ edition_packs: { schema: 'triptych-hash-packs/v1', buckets: 256, prefix: '../evil/', suffix: '.json.gz' } }, input.logicalEd);
+          const hostileTx = M.textPackTarget({ text_packs: { schema: 'triptych-hash-packs/v1', buckets: 512, prefix: 'structure/catena/text/', suffix: '.json.gz' } }, 'passage.test.one.2020.1');
+          const followed = await api.follow('', 'passage.test.one.2020.1');
+          const p0 = await api.passage(followed.work, followed.edition, followed.at);
+          const p1 = await api.passage(followed.work, followed.edition, 1);
+          process.stdout.write(JSON.stringify({ hydrated, hashes, buckets, hostileEd, hostileTx, followed, p0, p1, loads }));
+        })();
+        """
+        proc = subprocess.run(
+            ["node", "-e", harness],
+            input=json.dumps({
+                "modelPath": str(MODEL),
+                "adapterPath": str(ROOT / "scripts/lectern/adapters/sources.js"),
+                "compacted": compacted,
+                "keys": keys,
+                "logicalEd": logical_ed,
+                "files": files_map,
+            }),
+            capture_output=True, text=True, check=True,
+        )
+        out = json.loads(proc.stdout)
+        self.assertEqual(out["hydrated"], full_payload)
+        self.assertEqual(out["hashes"], expected_hashes)
+        self.assertEqual(out["buckets"], expected_buckets)
+        self.assertIsNone(out["hostileEd"])
+        self.assertIsNone(out["hostileTx"])
+        self.assertEqual(out["followed"], {"work": 0, "edition": 0, "at": 0})
+        self.assertEqual(out["p0"]["acknowledgement"], "CC BY 4.0 Attribution")
+        self.assertEqual(out["p0"]["paragraphs"], [["Packed source words."]])
+        self.assertFalse(out["p1"]["readable"])
+        self.assertEqual(out["p1"]["provenance"]["basis"], "")
+        # Each pack fetched at most once (cached by pack loader).
+        self.assertEqual(out["loads"].count(f"structure/sources/text-packs/{tx_bucket}.json.gz"), 1)
+        self.assertEqual(out["loads"].count(f"structure/sources/edition-packs/{ed_bucket}.json.gz"), 1)
 
 
 class CommandTests(unittest.TestCase):

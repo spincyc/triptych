@@ -114,4 +114,124 @@ class StructureOutputTests(unittest.TestCase):
         self.assertEqual(output.out, "chosen-output")
         self.assertFalse(hasattr(output, "cache_root"))
 
+    def test_packed_structure_emits_gzip_buckets_and_check_detects_drift_and_orphans(self):
+        import json
+        import _gzip_packs
+        from types import SimpleNamespace
+
+        works = [{
+            "id": "work.test.alpha",
+            "title": "Alpha",
+            "author": "Test Author",
+            "category": "patristic",
+            "languages": ["en"],
+            "alternate_titles": [],
+            "description": "Desc",
+            "editions": [{
+                "id": "edition.test.alpha.2020",
+                "title": "Alpha 2020",
+                "language": "en",
+                "date": "2020",
+                "year": 2020,
+                "publication": "Test Pub",
+                "editors": [],
+                "translators": [],
+                "authority": None,
+                "jurisdiction": None,
+                "notes": None,
+                "directory": "editions/test/alpha/",
+                "file": "2020.json",
+                "artifacts": [{
+                    "id": "artifact.test.alpha.2020.body",
+                    "artifact_type": "text",
+                    "media_type": "text/plain",
+                    "rights_status": "public-domain",
+                    "rights_jurisdiction": "global",
+                    "rights_basis": "Public domain.",
+                    "storage": "tracked",
+                    "source_url": "https://example.org/alpha",
+                    "retrieved": None,
+                    "byte_size": 12,
+                    "page_count": None,
+                    "notes": None,
+                }],
+                "passages": [
+                    {
+                        "id": "passage.test.alpha.2020.1",
+                        "locus": "1",
+                        "states": ["verified"],
+                        "verified_on": None,
+                        "context": "Ctx",
+                        "notes": None,
+                        "reading": {
+                            "readable": True,
+                            "artifact_id": "artifact.test.alpha.2020.body",
+                            "artifact_type": "text",
+                            "media_type": "text/plain",
+                            "rights": "public-domain",
+                            "rights_basis": "Public domain.",
+                            "rights_jurisdiction": "global",
+                            "storage": "tracked",
+                            "source_url": "https://example.org/alpha",
+                            "segment_id": None,
+                            "source": "inline",
+                            "text": "Hello packed sources.",
+                        },
+                    },
+                    {
+                        "id": "passage.test.alpha.2020.2",
+                        "locus": "2",
+                        "states": [],
+                        "verified_on": None,
+                        "reading": {
+                            "readable": False,
+                            "artifact_id": "artifact.test.alpha.2020.body",
+                            "artifact_type": "text",
+                            "media_type": "text/plain",
+                            "rights": "restricted",
+                            "rights_jurisdiction": "global",
+                            "storage": "remote",
+                            "source_url": "https://example.org/alpha",
+                            "segment_id": None,
+                            "withheld": "rights",
+                            "reason": "Restricted.",
+                        },
+                    },
+                ],
+            }],
+        }]
+        target = self.root / ".scratch/packed-working-data"
+        fake_lib = SimpleNamespace(root=self.root)
+        with mock.patch.object(reader, "ROOT", self.root), \
+                mock.patch.object(reader, "load", return_value=fake_lib), \
+                mock.patch.object(reader, "corpus", return_value=works):
+            written = reader.run_structure(self.arguments(out=str(target)))
+            checked = reader.run_structure(self.arguments(out=str(target), check=True))
+            self.assertEqual(written["status"], "ok")
+            self.assertEqual(checked["status"], "ok")
+            self.assertEqual(written["files"], 4)  # index.json + catalogue/0000.json.gz + 1 ed pack + 1 text pack
+            sources_dir = target / "structure/sources"
+            index = json.loads((sources_dir / "index.json").read_text(encoding="utf-8"))
+            self.assertEqual(index["text_packs"], {
+                "schema": "triptych-hash-packs/v1", "buckets": 512,
+                "prefix": "structure/sources/text-packs/", "suffix": ".json.gz",
+            })
+            self.assertEqual(index["edition_packs"], {
+                "schema": "triptych-hash-packs/v1", "buckets": 256,
+                "prefix": "structure/sources/edition-packs/", "suffix": ".json.gz",
+            })
+            self.assertEqual(index["shards"], [{"path": "structure/sources/catalogue/0000.json.gz", "works": 1}])
+            self.assertFalse((sources_dir / "editions").exists())
+            self.assertFalse((sources_dir / "text").exists())
+            # Stale .json.gz orphan is caught by --check.
+            orphan = sources_dir / "text-packs/999.json.gz"
+            orphan.write_bytes(b"stale")
+            with self.assertRaisesRegex(reader.ReaderError, "drifted"):
+                reader.run_structure(self.arguments(out=str(target), check=True))
+            orphan.unlink()
+            # Re-run reproduces exact bytes.
+            before = reader._existing(sources_dir)
+            reader.run_structure(self.arguments(out=str(target)))
+            self.assertEqual(before, reader._existing(sources_dir))
+
 

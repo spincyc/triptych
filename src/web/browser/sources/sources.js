@@ -312,6 +312,8 @@
 
   const editionCache = new Map();
   const passageCache = new Map();
+  const editionPacks = T.createPackLoader(16);
+  const textPacks = T.createPackLoader(16);
 
   async function loadCached(cache, limit, path) {
     if (cache.has(path)) {
@@ -324,6 +326,32 @@
     cache.set(path, value);
     if (cache.size > limit) cache.delete(cache.keys().next().value);
     return value;
+  }
+
+  async function loadEdition(logicalPath) {
+    const target = M.editionPackTarget(spine, logicalPath);
+    if (!target) throw new Error('The edition pack index is invalid for ' + logicalPath);
+    if (!target.packed) {
+      return M.hydrateEdition(await loadCached(editionCache, 24, target.path));
+    }
+    const pack = await editionPacks.load(target.path);
+    if (!pack || typeof pack !== 'object' || !Object.prototype.hasOwnProperty.call(pack, target.key)) {
+      throw new T.NotFound(logicalPath + ' is not in ' + target.path);
+    }
+    return M.hydrateEdition(pack[target.key]);
+  }
+
+  async function loadPassageText(passageId, directPath) {
+    const target = M.textPackTarget(spine, passageId, directPath);
+    if (!target) throw new T.NotFound((passageId || directPath || '') + ' is not addressable');
+    if (!target.packed) {
+      return loadCached(passageCache, 96, target.path);
+    }
+    const pack = await textPacks.load(target.path);
+    if (!pack || typeof pack !== 'object' || !Object.prototype.hasOwnProperty.call(pack, target.key)) {
+      throw new T.NotFound(passageId + ' is not in ' + target.path);
+    }
+    return pack[target.key];
   }
 
   async function openEdition(work, edition, wantedPassage, canonicalize, nativeKey) {
@@ -348,7 +376,7 @@
 
     let payload, scripture;
     try {
-      [payload, scripture] = await Promise.all([loadCached(editionCache, 24, path), nativeScripture()]);
+      [payload, scripture] = await Promise.all([loadEdition(path), nativeScripture()]);
     } catch (error) {
       if (!T.isCurrentRender(token)) return;
       T.clear(elements.reader);
@@ -749,7 +777,7 @@
     body.appendChild(T.el('p', 'placeholder', 'Loading ' + passage.words + ' words…'));
     let text;
     try {
-      text = await loadCached(passageCache, 96, passage.text_path);
+      text = await loadPassageText(passage.id, passage.text_path);
     } catch (error) {
       if (!T.isCurrentRender(token)) return;
       body.removeChild(body.lastChild);
@@ -985,7 +1013,7 @@
   async function followPassage(passageId) {
     let pointer;
     try {
-      pointer = await loadCached(passageCache, 96, (spine.texts || '') + passageId + '.json');
+      pointer = await loadPassageText(passageId, (spine.texts || '') + passageId + '.json');
     } catch (error) {
       return null;
     }
