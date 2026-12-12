@@ -1,0 +1,8 @@
+{
+  "artifact_path": "release/publications/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g01-immaculate-conception-of-the-blessed-virgin-mary-abc.json",
+  "disposition": "PASS",
+  "iteration": 0,
+  "notes": "Left src/sources/inventories/gemini-publications-v1.toml and gemini-classification-review-v1.toml untouched because origin/main omits 14 unrelated Gemini altar-server guides from the classification review; tools/source-family-migration check passed (valid: families=0 review_units=179). No PDFs were built, installed, or tracked, and no git commit/push was run.",
+  "stage": "install-publication",
+  "summary": "Installed the reviewed three-document Gemini postconciliar PC-G01 Immaculate Conception source/web publication: verified fresh canonical web conversion byte parity (sha256:1801c8ebdea254bddb13d045ceeb5c0b7fe643d47b80981b77a5ddce9cacc2d3), recorded cold web-review inspection in web-edition.toml, created the three alpha release records under release/publications/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/, wired library/novus-ordo-liturgy.md (canonical marker plus General Calendar solemnities subsection preserving all 63 Sunday Propers rows and Sunday replacements), updated research/production-review.md (including clearing advisory HOM-008) prior to aggregate recording, recorded and checked browser products (13 products, 90,350 files; ok), completed the exact scoped 146-path release-bindings refresh (148 changes including rights record digest, exact: 0 stale binding(s)), and verified all publication-gates checks, test_calendar_computation_guidance.py (15/15 OK), and exact parity of all five accepted review seals."
+}

@@ -1,0 +1,288 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "HOM-001",
+      "location": "sections/homily/10-homily.tex:29, 31, 33; sections/homily/90-note.tex:19",
+      "problem": "Two theological and sacramental imprecisions occur in the Eucharistic climax and application. First, 10-homily.tex:31 moves directly from 'When sin shames you or a hard truth exposes failure... admit what you did without excuse' to 'Do not wait until you feel spotless to draw near. Bring your real wounds to this altar today, trusting that the Christ who preserved his Mother whole comes into you in Holy Communion to heal you from within' (followed at line 33 by 'Walk forward to receive the Lord with honest hearts'), without distinguishing grave sin\u2014which under Catholic sacramental discipline requires the Sacrament of Confession before approaching Holy Communion\u2014from venial frailty and the lingering wounds of original sin. This risks misleading a parishioner conscious of grave sin and undercuts both St. John Chrysostom's warning already preached at line 23 ('prepares pure hearts and lips for the Eucharistic table, and calls those who stained their baptism to weep and repair it') and the accepted studies' moral synthesis (sections/60-lane-clothed-bride.tex:41; sections/synthesis/40-commentary.tex:71). Second, 10-homily.tex:29 and 90-note.tex:19 render the Prayer after Communion's 'a qua immaculatam beatae Mariae Conceptionem singulariter praeservasti' as 'from which God preserved Mary alone' (explicitly glossing singulariter praeservasti that way in 90-note.tex:19). The adverb singulariter means 'singularly' or 'uniquely' (as rendered across the accepted studies' expositions at sections/20-appointed-texts.tex:108, sections/30-detailed-commentary.tex:62, sections/60-lane-clothed-bride.tex:36, and sections/synthesis/30-themes.tex:35), not solam ('alone'); saying 'preserved Mary alone' mistranslates the verified Latin and introduces Christological ambiguity for a listener regarding Christ himself.",
+      "repair_target": "homily",
+      "required_result": "In sections/homily/10-homily.tex:31 (and aligned with line 33), distinguish grave sin requiring sacramental Confession from daily frailty and the lingering wounds of original sin brought to Holy Communion for healing (for example: 'Bring grave sin to Confession without delay; and when daily weakness and the lingering wounds of Adam's fault weigh on you, do not wait until you feel spotless to draw near...'). In sections/homily/10-homily.tex:29 and sections/homily/90-note.tex:19, replace 'preserved Mary alone' with an accurate rendering of singulariter praeservasti (such as 'from which God singularly preserved Mary' or 'from which God preserved Mary by a singular grace').",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-002",
+      "location": "sections/homily/10-homily.tex:1, 17, 25; sections/homily/90-note.tex:9, 25",
+      "problem": "Two source-fidelity and evidence-boundary defects appear across the spoken body and terminal note. First, 10-homily.tex:17 states that St. Bernard and St. Thomas Aquinas 'both hesitated to call her conception sinless' (and 90-note.tex:9 calls this 'their historical hesitation over conception-instant sanctification'). Direct verification of the bound sources shows that both Doctors explicitly rejected conception-instant sanctification: Bernard (Letter 174, \u00a7\u00a76-7, Gasquet/Eales 1904) argues 'this is not tenable in reason... it remains to be believed that she received sanctification when existing in the womb after conception, which, by excluding sin, made her birth holy, but not her conception' (\u00a76) and 'to none has it been given to be conceived with it' (\u00a77), while Aquinas (Summa Theologiae, III, q. 27, a. 2, corpus & ad 2, Gutenberg 19950) concludes 'The sanctification of the Blessed Virgin cannot be understood as having taken place before animation... It remains, therefore, that the Blessed Virgin was sanctified after animation.' Softening an explicit rejection into 'hesitated' weakens genuine historical disagreement that the accepted studies state candidly (sections/90-scope.tex:18; sections/synthesis/40-commentary.tex:25, 27, 73). Second, 10-homily.tex:1 reverses the ritual sequence of the Introductory Rites ('today we sing it [the Gloria] and open Mass with Isaiah's bridal song'), and 10-homily.tex:25 asserts as fact that 'we began Mass rejoicing that God \"hath clothed me with the garments of salvation: and with the robe of justice he hath covered me.\"' That both presumes the assembly used the Missal Entrance Antiphon rather than a permitted GIRM 48 hymn and claims a specific verse excerpt whose exact printed-Missal extent (and possible 'Cf.' prefix) the shared Missal owner (shared/formularies/pc-g01-immaculate-conception-of-the-blessed-virgin-mary/propers/verified.md:34, 67) and expansive study (sections/20-appointed-texts.tex:8; sections/90-scope.tex:30) explicitly mark unverified offline. Meanwhile 90-note.tex:25 contradicts 10-homily.tex:25 by stating without qualification that the Entrance Antiphon wording is 'neither reproduced nor summarized.'",
+      "repair_target": "homily",
+      "required_result": "In sections/homily/10-homily.tex:17, state candidly that Bernard and Aquinas argued against (or rejected) calling Mary's conception sinless lest Christ's universal mediation be diminished, and align sections/homily/90-note.tex:9 ('their historical rejection of conception-instant sanctification'). In sections/homily/10-homily.tex:1, place Isaiah's bridal song before the Gloria in actual liturgical order (e.g., 'today the Church opens Mass with Isaiah's bridal song and sings the \\emph{Gloria}'); in 10-homily.tex:25, attribute the Douay-Rheims Isa. 61:10 quotation to Isaiah's appointed entrance song rather than claiming as an unverified liturgical fact that the assembly recited that exact excerpt; and in 90-note.tex:25, reconcile the rights statement by explaining that 10-homily.tex quotes the verified underlying biblical verse Isa. 61:10 in Douay-Rheims study English while withholding the copyrighted Missal antiphon wording and leaving its exact printed-Missal excerpt extent unverified.",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-003",
+      "location": "sections/homily/10-homily.tex:11, 15, 21, 27",
+      "problem": "Four concrete oral-clarity and pedagogical-flow breaks impede comprehension for an adult parishioner hearing the homily once: (1) At line 27 (P14), Psalm 98 is introduced by quoting only v. 1a ('Sing ye to the Lord a new canticle: because he hath done wonderful things'), skipping v. 1b completely, and then abruptly asserting 'Christ is the Father's right hand and holy arm, winning our deliverance unaided' with no textual anchor telling the listener that 'right hand' and 'holy arm' come from the psalm's next line; P14 also shifts silently from Augustine's Old Latin interior-healing reading ('Only a heart healed from within') to Bellarmine's Vulgate 'unaided' reading, then leaps via 'That is why' to v. 3b ('All the ends of the earth have seen the salvation of our God') without citing vv. 2-3a's public revelation before the nations, while interrupting the direct sacramental bridge from Baptism (P13) to Eucharistic healing (P15). (2) At line 11 (P6), 'He came to announce the Lord mighty in battle, humbling himself in our flesh to overthrow the powers of the air' leaves a dangling participle that attaches 'humbling himself' to 'He' (Gabriel) rather than to the Lord (unlike Gregory the Great's relative clause 'qui... humilis apparere dignatus est', Hom. 34.9). (3) At line 15 (P8), after calling Eve Adam's 'wife' twice (lines 1 and 9), calling her 'an undefiled virgin' without a brief gloss (such as Irenaeus's 'as yet a virgin', Adv. haer. III.22.4) jolts a listener on a single hearing. (4) At line 21 (P11), 'That is why Saint Paul writes that God chose us before creation...' immediately follows the pit analogy's 'preventing the fall is the greater mercy,' creating a false causal link: Paul did not write Eph. 1:4 because preventive rescue is greater than curative rescue, but because God's saving choice precedes human merit.",
+      "repair_target": "homily",
+      "required_result": "In sections/homily/10-homily.tex:27, anchor 'right hand' and 'holy arm' explicitly in Psalm 98:1b (quoting or naming the psalm's own words), make the transition from interior renewal to God revealing salvation before the nations ('All the ends of the earth') logically clear, and place or integrate the psalm so it does not sever the Baptism-to-Eucharist bridge between P13 and P15. At line 11, replace the dangling participle with an unambiguous relative clause ('He came to announce the Lord mighty in battle, who humbled himself in our flesh to overthrow the powers of the air.'). At line 15, gloss Eve's virginity cleanly in a few words ('In Eden, Eve\u2014still an undefiled virgin\u2014believed the serpent's lie...' or 'while still a virgin'). At line 21, replace the false 'That is why' with the real logical bridge grounded in unmerited prevenient grace ('In both rescues, God's mercy acts before anyone can earn it. In the same way, Saint Paul writes...').",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-004",
+      "location": "sections/homily/10-homily.tex:5, 17, 21, 25, 27",
+      "problem": "A recurring transition and text-agency register pattern violates guidance/editorial.md ('Say what the texts say, plainly' and 'Write to the reader with gravity and wonder') and guidance/liturgy/propers-three-documents.md (\u00a7 The homily): line 17 uses a liturgical reading as grammatical subject of a forbidden agency verb ('Today's second reading sharpens the question'); line 25 opens with self-narrating structural filler ('Now Isaiah's opening song comes into focus'); lines 21, 25, and 27 repeat the stock causal tag 'That is why...' three times across four paragraphs ('That is why Saint Paul writes...', 'That is why we began Mass...', 'That is why the psalm proclaims...'); and line 5 closes P3 with abstract personification ('leaving pride to hide from the voice that could heal them').",
+      "repair_target": "homily",
+      "required_result": "Remove anthropomorphic text-agency, self-narrating structural transitions, abstract personification, and the repeated 'That is why' formula across sections/homily/10-homily.tex while keeping spoken length within the 10-12-minute scope. Plain rewrites: (1) line 17: replace 'Today's second reading sharpens the question. Saint Paul blesses...' with 'In today's second reading, Saint Paul blesses the Father who chose us...'; (2) line 25: cut 'Now Isaiah's opening song comes into focus.' and go straight into 'Saint Luke notes that Mary was a virgin betrothed to Joseph, and Saint Ambrose sees in her the living pattern of the Church, spotless yet wedded to Christ.'; (3) line 5: replace 'leaving pride to hide from the voice that could heal them' with 'leaving them too proud and frightened to answer the voice that could heal them'; (4) lines 21, 25, and 27: replace the repeated 'That is why' openings with varied, substantive transitions.",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-005",
+      "location": "sections/homily/90-note.tex:5, 12, 13, 14, 25, 33, 41, 55",
+      "problem": "Direct audit of the source-and-delivery note against sections/homily/10-homily.tex, shared/formularies/pc-g01-immaculate-conception-of-the-blessed-virgin-mary/propers/verified.md, and bound witnesses in src/sources/ reveals four factual and locus inaccuracies: (1) Line 25 groups 'GIRM, nn. 48, 53, 61, 62, 68, 87, 90, 364--365; Latin Institutio Generalis Missalis Romani [IGMR], nn. 53, 54, 68, 89' under 'Sung entrance, psalm, acclamation, Communion, Preface, and blessing options,' when GIRM/IGMR 53 governs the required Gloria, GIRM/IGMR 68 governs the required Creed (not treated in the homily), IGMR 54 governs the Collect conclusion, and IGMR 89 governs the Prayer after Communion conclusion. (2) Lines 14, 41, and 55 cite St. John Chrysostom's Homilies on Genesis only at Homily 17, \u00a7\u00a71--3, 5 (on Gen. 3:8--13) and St. Augustine's The Literal Meaning of Genesis only at Book XI, chs. 34--35 (on Gen. 3:9--13), omitting the bound primary loci\u2014Chrysostom Homily 17, \u00a76 and Augustine Book XI, ch. 36 (on Gen. 3:14)\u2014that support 10-homily.tex:7 ('God asks the serpent nothing, giving the tempter no room to repent'). (3) Lines 14 and 41 list St. Augustine's Expositions on the Psalms on Ps. 74 (Hebrew 75), \u00a74 ('on the Whole Christ') as an informing source even though 10-homily.tex never preaches Augustine's Bridegroom-and-Bride / Totus Christus exposition of Isa. 61:10; likewise line 13 attaches De praedestinatione sanctorum Book I, ch. 15 (\u00a7\u00a730--31) alongside ch. 18 (\u00a7\u00a735--36) 'on God choosing us in Christ before creation so that we might become holy rather than for prior merit,' whereas ch. 18 (\u00a7\u00a735--36) expounds Eph. 1:4 while ch. 15 (\u00a7\u00a730--31) treats Christ's birth from Mary 'full of grace' (not preached in 10-homily.tex). (4) Line 12 labels Jerome's Latin renderings 'Hebrew masculine Ipse conteret' and 'Hebrew EVA' rather than distinguishing Jerome's Latin from the underlying Hebrew (hu', Hawwah).",
+      "repair_target": "homily",
+      "required_result": "Update sections/homily/90-note.tex so every locus and rubric citation is exact and matches the revised spoken homily: (1) at lines 25 and 33, separate the Gloria rubric (GIRM/IGMR 53) and oration-conclusion rubrics (IGMR 54, 89) from the sung/optional-element rubrics (GIRM 48, 61, 62, 87, 90, 364--365), and remove GIRM/IGMR 68 if the Creed is not discussed; (2) at lines 14, 41, and 55, add the bound Gen. 3:14 loci supporting 10-homily.tex:7 (Chrysostom Homily 17, \u00a76 and/or Augustine Book XI, ch. 36); (3) at lines 13, 14, and 41, remove unused Ps. 74 (Hebrew 75), \u00a74 and De praedestinatione sanctorum ch. 15 (\u00a7\u00a730--31) (or restrict ch. 15 accurately if genuinely used in the revised speech); (4) at line 12, distinguish Jerome's Latin renderings (Ipse conteret, EVA) from the Hebrew (hu', Hawwah); and (5) at line 5 (and in research/production-review.md \u00a75), recompute and record the exact spoken word count, paragraph count, sentence statistics, and pace estimate of the revised 10-homily.tex.",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-006",
+      "location": "sections/homily/10-homily.tex:13, 17, 29",
+      "problem": "Three isolated oral-precision touches can be tightened while revising the spoken text: (1) at line 13, 'He uses no personal name because grace already fills her before he speaks' could sound to an alert listener as if Gabriel never names Mary in the scene, although he calls her 'Mary' two verses later (Luke 1:30); (2) at line 17, 'Mid-sentence, the reading skips four verses...' is true of Paul's continuous Greek sentence (Eph. 1:3-14) but may briefly puzzle a listener who just heard an English punctuation break at v. 6; and (3) at line 29, 'In that opening prayer...' reaches back five paragraphs to P10.",
+      "required_result": "While editing sections/homily/10-homily.tex, tighten the three phrases for immediate one-hearing clarity: 'In that greeting, he uses no personal name...' (line 13), 'Right in the middle of Paul's blessing, the reading skips four verses...' (line 17), and 'In today's opening prayer...' (line 29).",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "proper-preface-immaculate-conception",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-blessed-virgin-mary"
+          ],
+          "key": "homily-spoken",
+          "kind": "homily",
+          "path": "sections/homily/10-homily.tex"
+        },
+        {
+          "key": "homily-note",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-note.tex"
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g01-immaculate-conception-of-the-blessed-virgin-mary-abc",
+      "element_keys": [
+        "entrance-antiphon",
+        "collect",
+        "first-reading",
+        "responsorial-psalm",
+        "second-reading",
+        "gospel-acclamation",
+        "gospel",
+        "prayer-over-the-offerings",
+        "proper-preface-immaculate-conception",
+        "communion-antiphon",
+        "prayer-after-communion",
+        "solemn-blessing-blessed-virgin-mary"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Justin Martyr",
+            "Irenaeus of Lyons",
+            "Jerome",
+            "Ephrem the Syrian",
+            "Gregory the Great",
+            "Bernard of Clairvaux",
+            "Ambrose of Milan",
+            "Bede",
+            "Pius IX",
+            "Richard Challoner"
+          ],
+          "carrying_authors": [
+            "Justin Martyr",
+            "Irenaeus of Lyons",
+            "Jerome",
+            "Ephrem the Syrian",
+            "Gregory the Great",
+            "Bernard of Clairvaux"
+          ],
+          "component_keys": [
+            "lane-recapitulation"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "proper-preface-immaculate-conception",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-blessed-virgin-mary"
+          ],
+          "key": "recapitulation-new-eve-fiat",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Jerome",
+            "Ambrose of Milan",
+            "Bernard of Clairvaux",
+            "Thomas Aquinas",
+            "Pius IX"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Jerome",
+            "Ambrose of Milan"
+          ],
+          "component_keys": [
+            "lane-preservative-redemption"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "proper-preface-immaculate-conception",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-blessed-virgin-mary"
+          ],
+          "key": "prevenient-election-preservative-redemption",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Gregory of Nyssa",
+            "Ambrose of Milan",
+            "Augustine of Hippo",
+            "Jerome",
+            "John Chrysostom",
+            "Bede",
+            "Robert Bellarmine",
+            "Cassiodorus",
+            "Bernard of Clairvaux"
+          ],
+          "carrying_authors": [
+            "Gregory of Nyssa",
+            "Ambrose of Milan",
+            "Augustine of Hippo",
+            "Jerome",
+            "John Chrysostom",
+            "Bede",
+            "Robert Bellarmine"
+          ],
+          "component_keys": [
+            "lane-clothed-bride"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "proper-preface-immaculate-conception",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-blessed-virgin-mary"
+          ],
+          "key": "clothed-bride-healing-adams-wound",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g01-immaculate-conception-of-the-blessed-virgin-mary-abc",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec",
+      "src/common/propers-homily.tex": "bd8098dbbd899d7942bad73ffbe7f7dba30d63d59df363a81745a8f68125499b",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g01-immaculate-conception-of-the-blessed-virgin-mary-abc/homily.tex": "2813b66f3b516e76f0dbee86f45be2d7eaf675ab7efa984b4b9c31be3d3dbe4b",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g01-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/homily/10-homily.tex": "e718b8e2864e705590e4daddd690b180364296d1d42c8d439df16a2d6ca7a7cb",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g01-immaculate-conception-of-the-blessed-virgin-mary-abc/sections/homily/90-note.tex": "63cd2b97262753b166018ecf8bf35195b421fca32596b638bad884b220719e90"
+    },
+    "generation_provenance": {
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g01-immaculate-conception-of-the-blessed-virgin-mary-abc/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "21",
+            "e49c29fd1786b5d6288c0497d85ac0abe0afb96d9508dca1824c68def1bd8eef",
+            "01a31f64115ba423",
+            "856b79242ff24b2249c6ef6f7f2aae22632741ec",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gemini",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Independent cold review of the standalone homily (homily.tex, sections/homily/10-homily.tex, sections/homily/90-note.tex) for PC-G01-ABC (Immaculate Conception of the Blessed Virgin Mary, Tuesday, December 8, 2026) against the accepted expansive and concise studies, shared Missal owner, Douay-Rheims Bible JSONs, and bound patristic/doctoral witnesses in src/sources/ (Chrysostom Homilies on Genesis 17-18 and Homilies on Ephesians 1-2, Ambrose De paradiso 69-74 and Expositio in Lucam II.7-9, 14-15, Augustine De Genesi ad litteram XI.34-38, De praedestinatione sanctorum 18, and Enarrationes in Psalmos 97, Gregory the Great Hom. 34.9, Justin Martyr Trypho 100, Irenaeus Adv. haer. III.22.4 and V.21.1, Jerome QHG 14, 17 and In Isaiam XVII, Ephrem Homily on Our Lord 3 and Nativity XV.31, Gregory of Nyssa In diem luminum, Bellarmine Ps. 97, Bernard Letter 174.4-8, Aquinas ST III q. 27 aa. 1-2 and q. 30 a. 1, a. 4 ad 2, Challoner, and Pius IX). Spoken length (1,485 words, 17 paragraphs, 90 sentences, avg 16.5 / max 29 words; ~11.0-11.9 min at 125-135 wpm), Douay-Rheims quotations (15/15 verified verbatim), rights restraint, series distinctness, and core exegetical specificity to December 8 are sound; review scope was bounded by the offline printed-book collation limits documented in the shared owner and scope appendix and by text-only review (no audible timing or print-layout check). Verdict: CHANGES_REQUIRED (5 blocking homily-owned findings, 1 advisory) for sacramental and Latin precision in the Eucharistic climax (Confession before Communion for grave sin; singulariter praeservasti rendered 'preserved Mary alone'), source fidelity on Bernard/Aquinas's explicit rejection and unverified Entrance Antiphon excerpt/order, one-hearing oral clarity (Psalm 98 missing v. 1b anchor and jumps, Gregory dangling participle, unexplained virgin Eve, strained Eph. 1:4 transition), a recurring text-agency/self-narration register pattern, and factual/locus inaccuracies in 90-note.tex."
+}

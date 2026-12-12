@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v21
+WORKFLOW_DIGEST: e49c29fd1786b5d6288c0497d85ac0abe0afb96d9508dca1824c68def1bd8eef
+RUN_ID: 01a31f64115ba423
+COMMIT: 856b79242ff24b2249c6ef6f7f2aae22632741ec
+STAGE: synthesis-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-08","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g01-immaculate-conception-of-the-blessed-virgin-mary-abc","provider":"gemini","research_handoff":"none"}
+DOCUMENT_ROOT: src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g01-immaculate-conception-of-the-blessed-virgin-mary-abc
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"SYN-006","location":"sections/synthesis/40-commentary.tex:61","problem":"On St. Augustine's Expositions on the Psalms (Ps. 97 [Hebrew 98], \u00a71), 40-commentary.tex:61 prints \"Who is he that is healed for Him? He who is healed inwardly\" (Qui intus sanatur). In src/sources/, the bound NPNF 1-8 English witness reads \"Who is he who is healed unto Him? He who is healed inwardly.\", while the bound PL 37 Latin witness reads 'Quis est qui sanatur ei? Qui intus sanatur.' Dropping the first Latin clause (retained in sections/60-lane-clothed-bride.tex:28) makes the literal Latin rendering 'that is healed for Him' look like a verbatim NPNF quotation.","required_result":"Match the verbatim NPNF 1-8 English wording (\"Who is he who is healed unto Him? He who is healed inwardly\") or include both Latin clauses (Quis est qui sanatur ei? Qui intus sanatur) alongside the gloss.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)
