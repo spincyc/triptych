@@ -1,5 +1,5 @@
 {
- "generation_commit": "0839a0d5038c0d8287ba75714842a94e5b9bb14e",
+ "generation_commit": "1a4eb52bfbdf60325a0f19882ea28d51eab3a9d7",
  "readers": {
   "claude/articles/canon-law/clerical-celibacy-chastity-and-continence": {
    "canonical": "articles/canon-law/clerical-celibacy-chastity-and-continence",
@@ -14213,6 +14213,156 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "Third Sunday of Advent: One Stands Among You"
+  },
+  "gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent",
+    "eligibility": "eligible",
+    "inspected": "2026-12-11",
+    "inspected_by": "gpt, proper-study v21 run d5906c99bd9b2f93, web-review iteration 1",
+    "inspection": "Compared the revised chronology notes with the cited sources and the canonical TeX. Inspection of the Markdown and site-rendered HTML confirmed eleven bilingual appointments, two interpretations with four senses each, eighteen chronology rows, forty-five notes with return links and the internal fragment targets. External URLs matched the source. No browser viewport or live external links were tested. Conversion SHA-256 87123e67cb33b103013d6276b4b7b1c5e8ee2c9328e108da4a531c3ded0152d3.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-11",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/main.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent",
+   "edition": "main",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Fourth Sunday of Advent: All Flesh Shall See the Salvation of God"
+  },
+  "gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent-homily": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent",
+    "eligibility": "eligible",
+    "inspected": "2026-12-11",
+    "inspected_by": "gpt, proper-study v21 run d5906c99bd9b2f93, web-review iteration 1",
+    "inspection": "Compared the revised chronology notes with the cited sources and the canonical TeX. Inspection of the Markdown and site-rendered HTML confirmed eleven bilingual appointments, two interpretations with four senses each, eighteen chronology rows, forty-five notes with return links and the internal fragment targets. External URLs matched the source. No browser viewport or live external links were tested. Conversion SHA-256 87123e67cb33b103013d6276b4b7b1c5e8ee2c9328e108da4a531c3ded0152d3.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-11",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/homily.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent-homily",
+   "edition": "homily",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent-homily",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Fourth Sunday of Advent: A Prayer for Israel"
+  },
+  "gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent-synthesis": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent",
+    "eligibility": "eligible",
+    "inspected": "2026-12-11",
+    "inspected_by": "gpt, proper-study v21 run d5906c99bd9b2f93, web-review iteration 1",
+    "inspection": "Compared the revised chronology notes with the cited sources and the canonical TeX. Inspection of the Markdown and site-rendered HTML confirmed eleven bilingual appointments, two interpretations with four senses each, eighteen chronology rows, forty-five notes with return links and the internal fragment targets. External URLs matched the source. No browser viewport or live external links were tested. Conversion SHA-256 87123e67cb33b103013d6276b4b7b1c5e8ee2c9328e108da4a531c3ded0152d3.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-11",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/proper-components.toml",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent-synthesis",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Fourth Sunday of Advent: Who Will See the Saviour?"
   },
   "gpt/liturgy/roman-rite/1962/propers/temporal/39-trinity-sunday": {
    "canonical": "liturgy/roman-rite/1962/propers/temporal/39-trinity-sunday",
