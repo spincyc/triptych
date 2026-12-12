@@ -567,6 +567,13 @@ def _recipes():
     return _validate_recipes(json.loads(_json(RECIPES)))
 
 
+from _gzip_packs import gunzip_bytes, gzip_bytes, is_gzip
+
+
+def _is_json_output(name: str) -> bool:
+    return name.endswith(".json") or name.endswith(".json.gz")
+
+
 def _validate_manifest(value, *, current_recipes=True):
     """Validate a descriptor; `current_recipes=False` only for `record` retention."""
     _keys(value, {"schema", "inputs", "recipes", "products", "proof", "editorial_approval"}, "browser product descriptor")
@@ -598,7 +605,7 @@ def _validate_manifest(value, *, current_recipes=True):
             _relative(name)
             if not any(name == prefix or name.startswith(prefix + "/") for prefix in recipe["output_prefixes"]):
                 raise ProductError(f"browser product path is outside its owning recipe: {name}")
-            if not name.endswith(".json") or name in seen:
+            if not _is_json_output(name) or name in seen:
                 raise ProductError(f"unexpected or overlapping browser product: {name}")
             seen.add(name)
             _keys(identity, {"sha256", "bytes"}, "browser output identity")
@@ -681,7 +688,7 @@ def _inventory(target: Path, *, allow_parallel: bool = True) -> dict:
             original = entry.stat(follow_symlinks=False)
             if stat.S_ISDIR(original.st_mode):
                 subdirs.append((entry.name, original, name))
-            elif stat.S_ISREG(original.st_mode) and original.st_nlink == 1 and name.endswith(".json"):
+            elif stat.S_ISREG(original.st_mode) and original.st_nlink == 1 and _is_json_output(name):
                 digest, size = safe_files._file_hash_at(directory, entry.name, name)
                 out[name] = {"sha256": digest, "bytes": size}
             else:
@@ -759,7 +766,7 @@ def candidate_hint(files: dict) -> dict:
         _relative(name)
         _keys(identity, {"sha256", "bytes"}, "browser candidate file")
         _digest(identity["sha256"])
-        if not name.endswith(".json") or type(identity["bytes"]) is not int or identity["bytes"] < 0:
+        if not _is_json_output(name) or type(identity["bytes"]) is not int or identity["bytes"] < 0:
             raise ProductError("invalid browser candidate file extent or suffix")
     return {"files_sha256": _sha(_json(files)), "count": len(files),
             "bytes": sum(identity["bytes"] for identity in files.values())}
@@ -1110,17 +1117,19 @@ def _candidate_family_data(cache_root, key, prefix):
 def _refresh_history_fingerprints(body: bytes, name: str, inputs: dict) -> bytes | None:
     """Propose bytes for a current proof. Candidate paths never select file reads."""
     try:
-        payload = _decode(body)
+        compressed = name.endswith(".json.gz") and is_gzip(body)
+        payload = _decode(gunzip_bytes(body) if compressed else body)
         if not isinstance(payload, dict):
             return None
-        if name.endswith("/stage-history.json"):
+        logical = name[:-3] if name.endswith(".json.gz") else name
+        if logical.endswith("/stage-history.json"):
             stages = payload.get("stage_history")
             if not isinstance(stages, dict):
                 return None
             groups = [stages.get("inputs")]
         else:
             groups = [payload.get("inputs")]
-            if name.endswith("/catalogue.json"):
+            if logical.endswith("/catalogue.json"):
                 stages = payload.get("stage_history")
                 if not isinstance(stages, dict):
                     return None
@@ -1138,7 +1147,8 @@ def _refresh_history_fingerprints(body: bytes, name: str, inputs: dict) -> bytes
                     row.update(sha256=record["sha256"], byte_size=record["bytes"])
         # The history producer uses compact JSON. Formatting changes are
         # ordinary misses, since the current proof checks the complete bytes.
-        return (json.dumps(payload, ensure_ascii=False, sort_keys=True, separators=(",", ":")) + "\n").encode()
+        raw = (json.dumps(payload, ensure_ascii=False, sort_keys=True, separators=(",", ":")) + "\n").encode()
+        return gzip_bytes(raw) if compressed else raw
     except (ProductError, RecursionError, UnicodeError):
         return None
 
@@ -1157,7 +1167,7 @@ def _recover_history_candidate(root, product, entries, cache_root, inputs):
         if previous.keys() != wanted.keys():
             continue
         changed = [name for name in wanted if previous[name] != wanted[name]]
-        if any(not re.fullmatch(r"structure/act-history/(?:catalogue|stage-history|comparisons/[a-z0-9-]+)\.json", name)
+        if any(not re.fullmatch(r"structure/act-history/(?:catalogue|stage-history|comparisons/[a-z0-9-]+)\.json(?:\.gz)?", name)
                or previous[name]["bytes"] > 2 * wanted[name]["bytes"] for name in changed):
             continue
         with tempfile.TemporaryDirectory(prefix="history-", dir=_scratch(root)) as temporary:

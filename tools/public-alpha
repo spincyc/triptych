@@ -2112,10 +2112,15 @@ def postconciliar_pictorial_gallery_source_paths() -> set[str]:
     return paths
 
 
+def _is_json_data_path(name: str) -> bool:
+    return name.endswith(".json") or name.endswith(".json.gz")
+
+
 def load_json_file(path: Path, label: str) -> object:
+    from _gzip_packs import gunzip_bytes
     try:
-        return json.loads(path.read_text(encoding="utf-8"))
-    except (OSError, json.JSONDecodeError) as exc:
+        return json.loads(gunzip_bytes(path.read_bytes()).decode("utf-8"))
+    except (OSError, UnicodeError, json.JSONDecodeError, ValueError) as exc:
         raise ReleaseError(f"cannot read {label}: {exc}") from exc
 
 
@@ -3028,15 +3033,16 @@ def _validate_liturgical_public_data(
                 or any(part in {"", ".", ".."} for part in logical_relative.split("/"))
                 or "\\" in logical_relative):
             raise ReleaseError(f"unsafe browser product path: {logical_relative!r}")
-    if path.suffix != ".json":
+    if not _is_json_data_path(path.name):
         return
     parts = relative.parts
     label = (SITE_DATA_ROOT / relative).as_posix()
+    from _gzip_packs import gunzip_bytes
     try:
         raw = path.read_bytes()
-        text = raw.decode("utf-8")
+        text = gunzip_bytes(raw).decode("utf-8")
         payload = json.loads(text)
-    except (OSError, UnicodeError, json.JSONDecodeError) as exc:
+    except (OSError, UnicodeError, json.JSONDecodeError, ValueError) as exc:
         raise ReleaseError(f"cannot read liturgical structure {label}: {exc}") from exc
     reader_metadata = parts[:3] == ("structure", "propers", "reader")
     # A postconciliar Mass envelope is an exact copy of its monolith Mass
@@ -4173,9 +4179,9 @@ def _scan_web_data_files() -> dict[str, Path]:
             continue
         if path.is_symlink() or not path.is_file():
             raise ReleaseError(f"missing or unsafe browser product: {relative}")
-        if path.suffix != ".json":
+        if not _is_json_data_path(path.name):
             raise ReleaseError(
-                "the generated data root must hold JSON only: "
+                "the generated data root must hold JSON or gzipped JSON only: "
                 f"{relative}"
             )
         if PurePosixPath(relative).parts[:3] == ("structure", "propers", "reader"):
@@ -8674,7 +8680,10 @@ def verify_web_data(
     # the served structure resolves has verse text beside it, in the numbering
     # that edition declares, since the browser ships no numbering logic of its own.
     loci: dict[str, set[tuple[str, int]]] = {}
-    for path in sorted((data_root / "structure").rglob("*.json")):
+    for path in sorted(
+        p for p in (data_root / "structure").rglob("*")
+        if p.is_file() and _is_json_data_path(p.name)
+    ):
         try:
             structure_loci(
                 load_json_file(path, path.relative_to(output).as_posix()), loci, offered,
@@ -9120,6 +9129,7 @@ def _verify_snapshot_contents(
             elif (
                 path.name not in {".nojekyll", "SHA256SUMS", "robots.txt", "_headers"}
                 and path.suffix not in TEXT_SUFFIXES | {".png"}
+                and not (relative.startswith(SITE_DATA_ROOT.as_posix() + "/") and path.name.endswith(".json.gz"))
                 and relative not in WEB_BROWSER_FONT_ASSETS
                 and relative not in SITE_FONT_ASSETS
                 and not declared_native_tex_asset(relative)
