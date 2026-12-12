@@ -5451,8 +5451,68 @@ def artifact_authorization(manifest: dict, included: dict[tuple[str, str], dict]
     }
 
 
-def validate_deployment_target(authorization: dict, deployment_target: str) -> None:
-    """Reject release conditions that the named deployment target cannot enforce."""
+PAGES_SITE_BYTES_WARN = 650_000_000
+PAGES_SITE_BYTES_FAIL = 800_000_000
+PAGES_SITE_FILES_WARN = 12_000
+PAGES_SITE_FILES_FAIL = 20_000
+PAGES_SINGLE_FILE_BYTES_WARN = 10_000_000
+PAGES_SINGLE_FILE_BYTES_FAIL = 20_000_000
+PAGES_MANIFEST_BYTES_FAIL = 5_000_000
+
+
+def artifact_budget_metrics(
+    output: Path | None = None,
+    topology: dict[str, os.stat_result] | None = None,
+) -> dict:
+    """Measure uncompressed site size, file count, largest file, and manifest bytes."""
+    total_bytes = 0
+    total_files = 0
+    largest_path = ""
+    largest_bytes = 0
+    manifest_bytes = 0
+    checksums_bytes = 0
+    if topology is not None:
+        items = (
+            (relative, entry.st_size)
+            for relative, entry in topology.items()
+            if stat.S_ISREG(entry.st_mode)
+        )
+    elif output is not None:
+        items = (
+            (path.relative_to(output).as_posix(), path.stat().st_size)
+            for path in output.rglob("*")
+            if path.is_file() and not path.is_symlink()
+        )
+    else:
+        items = ()
+    for relative, size in items:
+        total_files += 1
+        total_bytes += size
+        if size > largest_bytes:
+            largest_bytes = size
+            largest_path = relative
+        if relative == "PUBLICATION-MANIFEST.json":
+            manifest_bytes = size
+        elif relative == "SHA256SUMS":
+            checksums_bytes = size
+    return {
+        "total_bytes": total_bytes,
+        "total_files": total_files,
+        "largest_path": largest_path,
+        "largest_bytes": largest_bytes,
+        "manifest_bytes": manifest_bytes,
+        "checksums_bytes": checksums_bytes,
+    }
+
+
+def validate_deployment_target(
+    authorization: dict,
+    deployment_target: str,
+    *,
+    output: Path | None = None,
+    topology: dict[str, os.stat_result] | None = None,
+) -> None:
+    """Reject release conditions or artifact budgets the deployment target cannot sustain."""
     if deployment_target != "github-pages":
         raise ReleaseError(f"unsupported deployment target: {deployment_target}")
     if authorization.get("expires_at") or requires_unadvertised_controls(authorization):
@@ -5461,6 +5521,53 @@ def validate_deployment_target(authorization: dict, deployment_target: str) -> N
             "request-time headers or expiration worker; use a host that runs the "
             "generated controls before every HTML and PDF request"
         )
+    if output is None and topology is None:
+        return
+    metrics = artifact_budget_metrics(output=output, topology=topology)
+    failures: list[str] = []
+    warnings: list[str] = []
+    if metrics["total_bytes"] >= PAGES_SITE_BYTES_FAIL:
+        failures.append(
+            f"uncompressed site size {metrics['total_bytes'] / 1_000_000:.2f} MB "
+            f"exceeds github-pages limit {PAGES_SITE_BYTES_FAIL / 1_000_000:.0f} MB"
+        )
+    elif metrics["total_bytes"] >= PAGES_SITE_BYTES_WARN:
+        warnings.append(
+            f"uncompressed site size {metrics['total_bytes'] / 1_000_000:.2f} MB "
+            f"reached github-pages warning threshold {PAGES_SITE_BYTES_WARN / 1_000_000:.0f} MB"
+        )
+    if metrics["total_files"] >= PAGES_SITE_FILES_FAIL:
+        failures.append(
+            f"site file count {metrics['total_files']:,} exceeds github-pages limit {PAGES_SITE_FILES_FAIL:,}"
+        )
+    elif metrics["total_files"] >= PAGES_SITE_FILES_WARN:
+        warnings.append(
+            f"site file count {metrics['total_files']:,} reached github-pages warning threshold {PAGES_SITE_FILES_WARN:,}"
+        )
+    if metrics["largest_bytes"] >= PAGES_SINGLE_FILE_BYTES_FAIL:
+        failures.append(
+            f"largest file {metrics['largest_path']} ({metrics['largest_bytes'] / 1_000_000:.2f} MB) "
+            f"exceeds github-pages single-file limit {PAGES_SINGLE_FILE_BYTES_FAIL / 1_000_000:.0f} MB"
+        )
+    elif metrics["largest_bytes"] >= PAGES_SINGLE_FILE_BYTES_WARN:
+        warnings.append(
+            f"largest file {metrics['largest_path']} ({metrics['largest_bytes'] / 1_000_000:.2f} MB) "
+            f"reached github-pages single-file warning threshold {PAGES_SINGLE_FILE_BYTES_WARN / 1_000_000:.0f} MB"
+        )
+    if metrics["manifest_bytes"] >= PAGES_MANIFEST_BYTES_FAIL:
+        failures.append(
+            f"PUBLICATION-MANIFEST.json ({metrics['manifest_bytes'] / 1_000_000:.2f} MB) "
+            f"exceeds github-pages manifest limit {PAGES_MANIFEST_BYTES_FAIL / 1_000_000:.0f} MB"
+        )
+    if metrics["checksums_bytes"] >= PAGES_MANIFEST_BYTES_FAIL:
+        failures.append(
+            f"SHA256SUMS ({metrics['checksums_bytes'] / 1_000_000:.2f} MB) "
+            f"exceeds github-pages manifest limit {PAGES_MANIFEST_BYTES_FAIL / 1_000_000:.0f} MB"
+        )
+    for warning in warnings:
+        print(f"WARNING: {warning}", file=sys.stderr)
+    if failures:
+        raise ReleaseError("github-pages artifact budget exceeded:\n- " + "\n- ".join(failures))
 
 
 def artifact_manifest_data(
@@ -10507,6 +10614,7 @@ def main() -> int:
                             manifest, included_publications(publications, False)
                         ),
                         args.deployment_target,
+                        output=output,
                     )
                 print(f"verified {output.relative_to(ROOT)}")
     except ReleaseError as exc:

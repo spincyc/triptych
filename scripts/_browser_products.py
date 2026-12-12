@@ -574,7 +574,27 @@ def _is_json_output(name: str) -> bool:
     return name.endswith(".json") or name.endswith(".json.gz")
 
 
-def _validate_manifest(value, *, current_recipes=True):
+MANIFEST_BYTES_WARN = 10_000_000
+MANIFEST_BYTES_FAIL = 20_000_000
+PRODUCT_FILES_FAIL = 15_000
+
+
+def _check_manifest_size(raw_bytes: bytes) -> None:
+    size = len(raw_bytes)
+    if size >= MANIFEST_BYTES_FAIL:
+        raise ProductError(
+            f"{MANIFEST_RELATIVE} ({size / 1_000_000:.2f} MB) "
+            f"exceeds limit {MANIFEST_BYTES_FAIL / 1_000_000:.0f} MB"
+        )
+    if size >= MANIFEST_BYTES_WARN:
+        print(
+            f"WARNING: {MANIFEST_RELATIVE} ({size / 1_000_000:.2f} MB) "
+            f"reached warning threshold {MANIFEST_BYTES_WARN / 1_000_000:.0f} MB",
+            file=sys.stderr,
+        )
+
+
+def _validate_manifest(value, *, current_recipes=True, enforce_budgets=True):
     """Validate a descriptor; `current_recipes=False` only for `record` retention."""
     _keys(value, {"schema", "inputs", "recipes", "products", "proof", "editorial_approval"}, "browser product descriptor")
     if value["schema"] != SCHEMA or value["proof"] != PROOF or value["editorial_approval"] is not False:
@@ -621,12 +641,18 @@ def _validate_manifest(value, *, current_recipes=True):
         raise ProductError("browser product family membership differs from recipes")
     if value["inputs"] != _aggregate({product["id"]: product["inputs"] for product in value["products"]}):
         raise ProductError("browser product aggregate inputs differ from its family inputs")
+    if enforce_budgets and len(seen) >= PRODUCT_FILES_FAIL:
+        raise ProductError(
+            f"browser products emitted {len(seen):,} files, exceeding limit {PRODUCT_FILES_FAIL:,}"
+        )
     return value
 
 
 def load_manifest(root: Path) -> dict:
     try:
-        return _validate_manifest(_decode(_read(_safe_directory(root), MANIFEST_RELATIVE)))
+        raw = _read(_safe_directory(root), MANIFEST_RELATIVE)
+        _check_manifest_size(raw)
+        return _validate_manifest(_decode(raw))
     except ProductError as error:
         raise ProductError(f"browser product descriptor is missing, invalid, or stale: {error}") from error
 
@@ -1356,7 +1382,9 @@ def record(root: Path, *, cache_root=None) -> dict:
         # Another family's recipe change does not invalidate this family's
         # proof: a family is retained only when its own recipe, and so its
         # content-addressed key, is unchanged.
-        previous = _validate_manifest(_decode(_read(root, MANIFEST_RELATIVE)), current_recipes=False)
+        previous = _validate_manifest(
+            _decode(_read(root, MANIFEST_RELATIVE)), current_recipes=False, enforce_budgets=False
+        )
     except ProductError:
         previous = None
     if previous:
@@ -1396,8 +1424,10 @@ def record(root: Path, *, cache_root=None) -> dict:
         descriptor_after = _read(root, MANIFEST_RELATIVE) if os.path.lexists(root / MANIFEST_RELATIVE) else None
         if descriptor_before != descriptor_after:
             raise ProductError("browser product descriptor changed during recording; no descriptor was written")
+        serialized = (json.dumps(manifest, ensure_ascii=False, sort_keys=True, indent=1) + "\n").encode("utf-8")
+        _check_manifest_size(serialized)
         try:
-            safe_files.atomic_write(root, MANIFEST_RELATIVE, (json.dumps(manifest, ensure_ascii=False, sort_keys=True, indent=1) + "\n").encode("utf-8"), scratch=_scratch(root))
+            safe_files.atomic_write(root, MANIFEST_RELATIVE, serialized, scratch=_scratch(root))
         except (OSError, safe_files.SafeFileError) as error:
             raise ProductError(f"cannot safely write product descriptor: {error}") from error
     return manifest

@@ -351,9 +351,13 @@ def verify_site():
             succeeded(writer_reference)
             manifest, publications = current_policy(tool, before)
             report("all source gates passed; opening the assembled artifact for read-back")
-            tool.verify_output(manifest, publications, tool.OUTPUT_ROOT / "site", False)
-            tool.validate_deployment_target(tool.artifact_authorization(
-                manifest, tool.included_publications(publications, False)), "github-pages")
+            site_output = tool.OUTPUT_ROOT / "site"
+            tool.verify_output(manifest, publications, site_output, False)
+            tool.validate_deployment_target(
+                tool.artifact_authorization(manifest, tool.included_publications(publications, False)),
+                "github-pages",
+                output=site_output,
+            )
             report("artifact read-back and deployment target passed; rechecking source snapshot")
         report("artifact, deployment target and final source checks passed")
     finally:

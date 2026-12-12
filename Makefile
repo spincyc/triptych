@@ -495,6 +495,7 @@ check-source-evidence:
 
 check-document-schemas: | prepare-browser-data
 	@$(PYTHON) $(DOCUMENT_SCHEMA_TOOL) check --include-sources
+	@$(PYTHON) scripts/check_tracked_file_sizes.py
 	@test -z "$$(git ls-files -- ':(icase)*.pdf')" || { printf '%s\n' 'Generated PDFs must remain untracked; keep their canonical sources and shared styles in Git.' >&2; exit 1; }
 	@test -z "$$(git ls-files -- ':(icase)*.zip' ':(icase)*.zip.part-*')" || { printf '%s\n' 'Tracked binary archives must be preserved outside Git and replaced by exact manifests.' >&2; exit 1; }
 	@test -z "$$(git ls-files -- src/web/data)" || { printf '%s\n' 'Generated browser products must live in the validated content cache, not Git.' >&2; exit 1; }

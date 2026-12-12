@@ -2447,3 +2447,19 @@ will re-report the five defects `origin/main` already fixed, because
 still widens the search past the chosen body of law, which `add105f39` fixed on
 `main` with a comment and 712 lines of test. Re-check every finding with
 `git show origin/main:<path>` before calling it live.
+
+## 21. Gzip pack transport and data-origin seam
+
+Published browser payloads under `browse/` (and `native-tex/sources/*.json.gz`)
+use deterministic `.json.gz` packs decoded in the browser via native
+`DecompressionStream('gzip')` (no JS gunzip polyfill). `browser-core.js`
+exports `fnv1a32`, `bucketName`, and `createPackLoader(maxEntries)`, decodes
+`.gz` responses inside `loadJSON()` while preserving `handedOn()` prototype
+checks, reads per-book Bible packs (`browse/<edition>/books/<Book>.json.gz`)
+when `bibles.json` sets `"chapter_pack_mode": "book-gzip"`, and honors
+`window.TRIPTYCH_DATA_BASE_URL` / `<meta name="triptych-data-base">` (with
+`credentials: 'omit'` cross-origin) alongside `native-tex.js`'s
+`TRIPTYCH_DATA_ORIGIN` / `<meta name="triptych-data-origin">` seam. Every
+instrument retains direct `.json` fallback when pack descriptors are absent so
+`?data=fixture` and `--indexed` Lectern stay unchanged; see
+`guidance/web-data.md` for the full pack schema and GitHub Pages budget gates.

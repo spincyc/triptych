@@ -245,6 +245,110 @@ class PublicAlphaPacksTest(unittest.TestCase):
         errors = self.tool.verify_web_data(output)
         self.assertTrue(any("unpublishable editions" in err and "unoffered" in err for err in errors), errors)
 
+    def test_pages_deployment_target_enforces_artifact_budgets(self) -> None:
+        import stat as stat_mod
+        from types import SimpleNamespace
+
+        def fake_stat(size: int):
+            return SimpleNamespace(st_mode=stat_mod.S_IFREG | 0o644, st_size=size)
+
+        auth = {"conditions": []}
+        ok_topo = {
+            "index.html": fake_stat(1024),
+            "PUBLICATION-MANIFEST.json": fake_stat(100_000),
+            "SHA256SUMS": fake_stat(100_000),
+        }
+        self.tool.validate_deployment_target(auth, "github-pages", topology=ok_topo)
+
+        with self.assertRaisesRegex(self.tool.ReleaseError, "uncompressed site size"):
+            self.tool.validate_deployment_target(
+                auth, "github-pages",
+                topology={f"f{i}.bin": fake_stat(10_000_000) for i in range(81)},
+            )
+        with self.assertRaisesRegex(self.tool.ReleaseError, "site file count"):
+            self.tool.validate_deployment_target(
+                auth, "github-pages",
+                topology={f"f{i}.txt": fake_stat(1) for i in range(20_000)},
+            )
+        with self.assertRaisesRegex(self.tool.ReleaseError, "single-file limit"):
+            self.tool.validate_deployment_target(
+                auth, "github-pages",
+                topology={"huge.bin": fake_stat(20_000_000)},
+            )
+        with self.assertRaisesRegex(self.tool.ReleaseError, "PUBLICATION-MANIFEST.json"):
+            self.tool.validate_deployment_target(
+                auth, "github-pages",
+                topology={"PUBLICATION-MANIFEST.json": fake_stat(5_000_000)},
+            )
+        with self.assertRaisesRegex(self.tool.ReleaseError, "SHA256SUMS"):
+            self.tool.validate_deployment_target(
+                auth, "github-pages",
+                topology={"SHA256SUMS": fake_stat(5_000_000)},
+            )
+
+    def test_pages_budget_script_measures_tar_gz_and_enforces_limits(self) -> None:
+        loader = importlib.machinery.SourceFileLoader(
+            "test_pages_budget_script",
+            str(REPOSITORY / ".github/scripts/check-pages-artifact-budget.py"),
+        )
+        spec = importlib.util.spec_from_loader(loader.name, loader)
+        budget = importlib.util.module_from_spec(spec)
+        loader.exec_module(budget)
+
+        site = self.root / "budget-site"
+        (site / "browse").mkdir(parents=True)
+        (site / "index.html").write_text("<html>ok</html>\n", encoding="utf-8")
+        (site / "PUBLICATION-MANIFEST.json").write_text("{}\n", encoding="utf-8")
+        (site / "SHA256SUMS").write_text("0" * 64 + "  index.html\n", encoding="utf-8")
+        (site / "browse/a.json.gz").write_bytes(gzip_bytes(b'{"a":1}\n'))
+
+        metrics = budget.measure_site(site, measure_tar_gz=True)
+        self.assertEqual(metrics["total_files"], 4)
+        self.assertGreater(metrics["tar_gz_bytes"], 0)
+        warnings, errors = budget.evaluate_budget(metrics)
+        self.assertEqual((warnings, errors), ([], []))
+        summary = budget.format_summary_markdown(metrics, warnings, errors)
+        self.assertIn("Compressed tar.gz", summary)
+
+        bad_metrics = dict(metrics, tar_gz_bytes=budget.COMPRESSED_TAR_GZ_FAIL)
+        _, bad_errors = budget.evaluate_budget(bad_metrics)
+        self.assertTrue(any("compressed Pages tar.gz" in err for err in bad_errors), bad_errors)
+
+    def test_browser_products_enforces_manifest_size_and_file_count_budgets(self) -> None:
+        import _browser_products as bp
+        bp._check_manifest_size(b"x" * 1000)
+        with self.assertRaisesRegex(bp.ProductError, "exceeds limit"):
+            bp._check_manifest_size(b"x" * bp.MANIFEST_BYTES_FAIL)
+        with mock.patch.object(bp, "PRODUCT_FILES_FAIL", 1):
+            recipe = {
+                "id": "demo", "version": 1, "output_prefixes": ["demo"],
+                "argv": ["tools/demo"], "input_trees": [], "input_files": [],
+                "exclude_paths": [], "delivery": "browser-data",
+            }
+            inputs_body = {
+                "schema": bp.INPUT_SCHEMA, "content": "0" * 64, "rights": "0" * 64,
+                "generator": "0" * 64, "lock": "0" * 64, "membership": "0" * 64, "count": 0,
+            }
+            inputs = {**inputs_body, "sha256": bp._sha(bp._json(inputs_body))}
+            files = {"demo/a.json": {"sha256": "0" * 64, "bytes": 2}}
+            product = {
+                "id": "demo", "inputs": inputs, "files": files, "count": 1, "bytes": 2,
+                "path_set_sha256": bp._sha(bp._json(sorted(files))),
+            }
+            product["key"] = bp.family_identity(product, [recipe])
+            manifest = {
+                "schema": bp.SCHEMA,
+                "inputs": bp._aggregate({"demo": inputs}),
+                "recipes": [recipe],
+                "products": [product],
+                "proof": bp.PROOF,
+                "editorial_approval": False,
+            }
+            with self.assertRaisesRegex(bp.ProductError, "exceeding limit"):
+                bp._validate_manifest(manifest, current_recipes=False)
+            # Migration path (`enforce_budgets=False`) still admits legacy manifests.
+            bp._validate_manifest(manifest, current_recipes=False, enforce_budgets=False)
+
 
 if __name__ == "__main__":
     unittest.main()
