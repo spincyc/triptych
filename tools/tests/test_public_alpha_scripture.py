@@ -119,23 +119,35 @@ class PublicAlphaScriptureTest(unittest.TestCase):
         self.assertEqual((output / relative).read_bytes(), source.read_bytes())
         self.assertEqual(self.tool.verify_web_data(output), [])
 
+    def drop_packed_chapter(self, output: Path, edition: str, token: str, chapter: int) -> None:
+        import gzip
+        pack_path = output / self.tool.SITE_DATA_ROOT / f"{edition}/books/{token}.json.gz"
+        payload = json.loads(gzip.decompress(pack_path.read_bytes()).decode("utf-8"))
+        payload["chapters"].pop(str(chapter), None)
+        if not payload["chapters"]:
+            pack_path.unlink()
+        else:
+            pack_path.write_bytes(gzip.compress(json.dumps(payload).encode("utf-8"), mtime=0))
+
     def test_missing_cross_book_native_chapters_are_rejected(self) -> None:
         output = self.assemble()
         for token in ("Sus", "Bel"):
-            (output / self.tool.SITE_DATA_ROOT / f"king-james-version/chapters/{token}/1.json").unlink()
+            (output / self.tool.SITE_DATA_ROOT / f"king-james-version/books/{token}.json.gz").unlink()
         errors = self.tool.verify_web_data(output)
         self.assertTrue(any("Sus 1" in error and "Bel 1" in error for error in errors), errors)
 
     def test_an_edition_departure_does_not_require_its_unused_base_chapter(self) -> None:
         output = self.assemble()
-        (output / self.tool.SITE_DATA_ROOT / "king-james-version/chapters/Dan/13.json").unlink()
+        (output / self.tool.SITE_DATA_ROOT / "king-james-version/books/Dan.json.gz").unlink()
         self.assertEqual(self.tool.verify_web_data(output), [])
 
     def test_manifest_addressing_selects_the_untitled_hebrew_chapter(self) -> None:
         output = self.assemble()
-        (output / self.tool.SITE_DATA_ROOT / "king-james-version/chapters/Ps/50.json").unlink()
-        self.assertEqual(self.tool.verify_web_data(output), [])
-        (output / self.tool.SITE_DATA_ROOT / "king-james-version/chapters/Ps/51.json").unlink()
+        self.drop_packed_chapter(output, "king-james-version", "Ps", 50)
+        errors = self.tool.verify_web_data(output)
+        self.assertFalse(any("Ps 50" in error for error in errors), errors)
+        self.assertTrue(any("Ps.json.gz" in error and "does not match" in error for error in errors), errors)
+        self.drop_packed_chapter(output, "king-james-version", "Ps", 51)
         errors = self.tool.verify_web_data(output)
         self.assertTrue(any("Ps 51" in error for error in errors), errors)
 
@@ -145,8 +157,8 @@ class PublicAlphaScriptureTest(unittest.TestCase):
         }
         self.write_json(self.prefix + "scripture/32-dan.json", self.daniel)
         output = self.assemble()
-        for token, chapter in (("Dan", 13), ("Sus", 1), ("Bel", 1)):
-            (output / self.tool.SITE_DATA_ROOT / f"king-james-version/chapters/{token}/{chapter}.json").unlink()
+        for token in ("Dan", "Sus", "Bel"):
+            (output / self.tool.SITE_DATA_ROOT / f"king-james-version/books/{token}.json.gz").unlink()
         self.assertEqual(self.tool.verify_web_data(output), [])
 
     def test_native_book_tokens_remain_safe(self) -> None:

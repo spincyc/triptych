@@ -22,8 +22,10 @@ const extract = require('./page-slice.js');
 
 module.exports = function history(realm) {
   const P = extract.history(realm);
+  const T = globalThis.Triptych;
   const M = P.M;
   const BASE = 'structure/act-history/';
+  const PACK_CACHE_LIMIT = 16;
 
   // page: history.js:2757 — record words, as the page prints them.
   const words = (value) => String(value || '').replace(/-/g, ' ');
@@ -40,11 +42,41 @@ module.exports = function history(realm) {
     return files.get(relative);
   }
 
-  /* catalogue.json is 10.7 MB: read once, checked once, as the page does. */
+  function tryFile(relative) {
+    try { return file(relative); } catch (_) { return null; }
+  }
+
+  const unitPacks = new Map();
+  function readPack(packPath) {
+    if (unitPacks.has(packPath)) {
+      const hit = unitPacks.get(packPath);
+      unitPacks.delete(packPath);
+      unitPacks.set(packPath, hit);
+      return hit;
+    }
+    const value = realm.read(BASE + packPath);
+    if (value === undefined) throw new Error(BASE + packPath + ' could not be read');
+    unitPacks.set(packPath, value);
+    while (unitPacks.size > PACK_CACHE_LIMIT) {
+      unitPacks.delete(unitPacks.keys().next().value);
+    }
+    return value;
+  }
+
+  function cataloguePath() {
+    const manifest = tryFile('index.json');
+    const declared = manifest && typeof manifest.catalogue_path === 'string' ? manifest.catalogue_path : '';
+    if (declared && /^[a-z0-9][a-z0-9._/-]*\.json(?:\.gz)?$/.test(declared) && !declared.includes('..')) {
+      return declared;
+    }
+    return 'catalogue.json';
+  }
+
+  /* catalogue.json[.gz]: read once, checked once, as the page does. */
   let held = null;
   function loaded() {
     if (held) return held;
-    const data = file('catalogue.json');
+    const data = file(cataloguePath());
     // page: history.js:2559
     if (!P.catalogueValid(data)) throw new Error('The source catalogue has an unsupported or malformed record.');
     // page: history.js:2748
@@ -67,9 +99,11 @@ module.exports = function history(realm) {
     return row.title || row.label || row.id.replace(/-/g, ' ');
   }
 
-  function comparisonRouted(row) { // page: history.js:2533-2536
+  function comparisonRouted(row) { // page: history.js:3898-3900
     return Boolean(row && /^[a-z0-9][a-z0-9-]*$/.test(row.id || '') && row.left && row.right &&
-      typeof row.apparatus_caveat === 'string' && row.projection_path === 'comparisons/' + row.id + '.json');
+      typeof row.apparatus_caveat === 'string' &&
+      (row.projection_path === 'comparisons/' + row.id + '.json' ||
+       row.projection_path === 'comparisons/' + row.id + '.json.gz'));
   }
 
   /* ------------------------------------------------------------------------
@@ -712,10 +746,14 @@ module.exports = function history(realm) {
     };
   }
 
+  function sliceUnitsPath(S) {
+    return (S.spine && typeof S.spine.units_path === 'string' && S.spine.units_path) || (S.slice + '/units.json');
+  }
+
   function units(asked) { // PORT: history.js:1601-1619 loadIndex
     const S = sliceOf(asked);
     let payload;
-    try { payload = file(S.slice + '/units.json'); } catch (error) {
+    try { payload = file(sliceUnitsPath(S)); } catch (error) {
       return { error: 'The unit index could not be read: ' + String(error.message || error) }; // page: history.js:1628
     }
     return { follow_word: P.followWord(), units: (payload.units || []).map((unit) => ({
@@ -726,13 +764,25 @@ module.exports = function history(realm) {
 
   function unit(asked, id) { // PORT: history.js:1578-1585 openUnit and 1537-1576 renderUnit
     const S = sliceOf(asked);
-    let index = null;
-    try { index = file(S.slice + '/units.json'); } catch (error) { index = null; }
-    const row = index && (index.units || []).find((one) => one.unit === id);
-    // The record's own path; the page composes one only for a unit with no index row.
-    const where = row && row.path ? row.path : S.slice + '/unit/' + id + '.json';
+    const index = tryFile(sliceUnitsPath(S));
+    const packs = index && index.unit_packs;
     let payload;
-    try { payload = file(where); } catch (error) {
+    try {
+      if (packs && packs.schema === 'triptych-hash-packs/v1' &&
+          Number.isInteger(packs.buckets) && packs.buckets > 0) {
+        const packPath = packs.prefix + T.bucketName(id, packs.buckets) + packs.suffix;
+        const pack = readPack(packPath);
+        if (!pack || !Object.prototype.hasOwnProperty.call(pack, id)) {
+          throw new Error(id + ' was not found in ' + BASE + packPath);
+        }
+        payload = pack[id];
+      } else {
+        const row = index && (index.units || []).find((one) => one.unit === id);
+        // The record's own path; the page composes one only for a unit with no index row.
+        const where = row && row.path ? row.path : S.slice + '/unit/' + id + '.json';
+        payload = file(where);
+      }
+    } catch (error) {
       return { error: 'That unit’s history could not be read: ' + String(error.message || error) }; // page: history.js:1588
     }
     return {

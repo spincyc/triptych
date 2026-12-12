@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-import { repositoryPath } from './_product_data.cjs';
+import { readProductJSON, repositoryPath } from './_product_data.cjs';
 
 /* Focused source-served C4/G16 regression: unit-local options and partial witnesses. */
 
@@ -23,8 +23,7 @@ const failures = [];
 const consoleProblems = [];
 const failedRequests = [];
 const httpProblems = [];
-const structure = JSON.parse(await readFile(repositoryPath(ROOT,
-  'src/web/data/structure/propers/roman-1962.json')));
+const structure = readProductJSON(ROOT, 'src/web/data/structure/propers/roman-1962.json');
 const pentecost = structure.masses.find((mass) => mass.key === MASS);
 assert.ok(pentecost, 'source-served Pentecost formulary is absent');
 const introit = pentecost.propers[0];

@@ -42,11 +42,36 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 from lectern import bridge, refs, webedition  # noqa: E402
 from lectern.repo import Refused  # noqa: E402
-from _product_data import data_path
+from _product_data import data_path, read_json
+from _gzip_packs import bucket_name, read_json_or_gz
 
 
 def structure_path(relative):
     return data_path("structure/" + relative)
+
+
+def read_catena_spine(book_folder: str, chapter_key: str) -> dict:
+    legacy = structure_path(f"catena/{book_folder}/{chapter_key}.json")
+    if legacy.is_file():
+        return json.loads(legacy.read_text(encoding="utf-8"))
+    book_pack = structure_path(f"catena/books/{book_folder}.json.gz")
+    return read_json_or_gz(book_pack)["chapters"][chapter_key]
+
+
+def read_catena_text_payload(ident: str) -> dict:
+    legacy = structure_path(f"catena/text/{ident}.json")
+    if legacy.is_file():
+        return json.loads(legacy.read_text(encoding="utf-8"))
+    index = read_json("structure/catena/index.json")
+    apparatus_desc = index["apparatus_packs"]
+    text_desc = index["text_packs"]
+    apparatus = read_json_or_gz(
+        data_path(f"{apparatus_desc['prefix']}{bucket_name(ident, apparatus_desc['buckets'])}{apparatus_desc['suffix']}")
+    )[ident]
+    text_record = read_json_or_gz(
+        data_path(f"{text_desc['prefix']}{bucket_name(ident, text_desc['buckets'])}{text_desc['suffix']}")
+    )[ident]
+    return {**apparatus, "text": text_record["text"]}
 
 NODE = shutil.which("node")
 TEXTUAL = importlib.util.find_spec("textual") is not None
@@ -110,7 +135,7 @@ class SurfaceMetadataTests(unittest.TestCase):
 class CatenaAdapterTests(unittest.TestCase):
     def test_the_chain_is_the_spines_own_order(self) -> None:
         view = bridge.call("catena", "view", "Gen", 1, "", "")
-        spine = json.loads(structure_path("catena/01-gen/001.json").read_text(encoding="utf-8"))
+        spine = read_catena_spine("01-gen", "001")
         self.assertEqual(
             [row["id"] for row in view["chain"]["fragments"]],
             [row["id"] for row in spine["fragments"]],
@@ -147,7 +172,7 @@ class CatenaAdapterTests(unittest.TestCase):
 
     def test_passage_excerpts_match_the_focus_and_keep_complete_source_context(self) -> None:
         ident = "passage.john-chrysostom.homilies-on-philippians.ccel-web-2026-09-17.3"
-        payload = json.loads(structure_path(f"catena/text/{ident}.json").read_text(encoding="utf-8"))
+        payload = read_catena_text_payload(ident)
         recorded = next(one for one in payload["snippets"] if one["id"] == "verse-21")
         exact = payload["text"].encode("utf-16-le")[2 * recorded["start"]:2 * recorded["end"]].decode("utf-16-le")
         focused = bridge.call("catena", "body", "Phil", 1, "", ident, "21")
@@ -326,7 +351,7 @@ class PortedPageLogicTests(unittest.TestCase):
 
     def test_the_catalogue_shows_every_record_unfiltered(self) -> None:
         view = bridge.call("history", "catalogue", {})
-        catalogue = json.loads(structure_path("act-history/catalogue.json").read_text())
+        catalogue = read_json("structure/act-history/catalogue.json")
         expected = {row["id"] for row in catalogue["entries"]}
         shown = [row["id"] for section in view["sections"] for row in section["rows"]]
         self.assertCountEqual(shown, expected)

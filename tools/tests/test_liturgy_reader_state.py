@@ -18,7 +18,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _product_data import browser_data_root
+from _product_data import browser_data_root, data_file, read_json
 
 ROOT = Path(__file__).resolve().parents[2]
 FIXTURES = ROOT / "tools/tests/fixtures/liturgy-reader-state/v1"
@@ -48,7 +48,7 @@ MASS_PROPERS_MODULE = load_tool_module(
 
 
 NODE_BRIDGE = r"""
-const productFixturePath = file => require(require('path').join(process.cwd(), 'tools/tests/_product_data.cjs')).repositoryPath(process.cwd(), file);
+const readProductJSON = file => require(require('path').join(process.cwd(), 'tools/tests/_product_data.cjs')).readProductJSON(process.cwd(), file);
 
 const fs = require('fs');
 const C = require('./src/web/browser/liturgy/reader-state.js');
@@ -58,7 +58,7 @@ const input = JSON.parse(fs.readFileSync(0, 'utf8'));
 const reads = [];
 const read = (path) => {
   reads.push(path);
-  return JSON.parse(fs.readFileSync(productFixturePath(path), 'utf8'));
+  return readProductJSON(path);
 };
 const base = 'src/web/data/structure/';
 
@@ -1212,7 +1212,7 @@ class FixtureTests(unittest.TestCase):
         for fixture in load_fixtures():
             if fixture["visibility"] == "public-data":
                 for path in fixture["basis"]["paths"]:
-                    file = DATA / path.removeprefix("src/web/data/") if path.startswith("src/web/data/") else ROOT / path
+                    file = data_file(path.removeprefix("src/web/data/"), ROOT) if path.startswith("src/web/data/") else ROOT / path
                     self.assertTrue(file.is_file(), f"{fixture['id']}: {path}")
 
     def test_synthetic_fixtures_are_explicitly_non_public_and_claim_free(self) -> None:
@@ -2580,7 +2580,7 @@ class ParityTests(unittest.TestCase):
 
     def test_date_free_advent_keeps_source_condition_and_literal_epistle(self) -> None:
         fixture = fixture_named("propers-roman-1962-advent-1")
-        structure = json.loads((DATA / "structure/propers/roman-1962.json").read_text())
+        structure = read_json("structure/propers/roman-1962.json", ROOT)
         mass = next(row for row in structure["masses"] if row["key"] == "advent-1")
         actual = node_call({"op": "adapt-fixture", "fixture": fixture})
         alleluia = mass["propers"][4]
@@ -2679,7 +2679,7 @@ class ParityTests(unittest.TestCase):
 
         # The unsupported inherited Advent view is not executed, but its raw
         # fourth Latin body must remain withheld, not a new pre-1955 attestation.
-        structure = json.loads((DATA / "structure/propers/roman-pre-1955.json").read_text())
+        structure = read_json("structure/propers/roman-pre-1955.json", ROOT)
         advent = next(row for row in structure["masses"] if row["key"] == "advent-1")
         withheld = [row for row in advent["propers"] if (row.get("latin") or {}).get("withheld")]
         self.assertEqual([row["name"] for row in withheld],

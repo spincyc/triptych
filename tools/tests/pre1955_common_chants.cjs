@@ -2,12 +2,20 @@
 
 // Run against calendar-days, calendar-rubrics and mass-propers from the same source state.
 const assert = require('node:assert/strict');
+const fs = require('node:fs');
 const path = require('node:path');
+const zlib = require('node:zlib');
 const adapters = require('../../src/web/browser/liturgy/reader-state-adapters.js');
 const model = require('../../src/web/browser/liturgy/assembly-model.js');
 const state = require('../../src/web/browser/liturgy/reader-state.js');
 const calendar = 'roman-pre-1955';
-const data = name => require(path.resolve(process.argv[2], 'structure', name));
+const data = name => {
+  let file = path.resolve(process.argv[2], 'structure', name);
+  if (!fs.existsSync(file) && file.endsWith('.json') && fs.existsSync(file + '.gz')) file += '.gz';
+  let raw = fs.readFileSync(file);
+  if (raw.length >= 2 && raw[0] === 0x1f && raw[1] === 0x8b) raw = zlib.gunzipSync(raw);
+  return JSON.parse(raw.toString('utf8'));
+};
 const structure = data('propers/' + calendar + '.json');
 const rubrics = data('rubrics/' + calendar + '.json');
 const leo = 's-leonis-i-papae-confessoris-ecclesiae';

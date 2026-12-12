@@ -1187,9 +1187,9 @@ def join_dedication_context(mass: dict, owner: dict, selection: dict, derived: d
     if owner.get("refused"):
         raise Refused(f"Dedication Common is unavailable: {owner['refused']}")
     harness = (
-        "const fs=require('fs'),path=require('path'),model=require(process.argv[1]);let raw='';"
+        "const fs=require('fs'),path=require('path'),zlib=require('zlib'),model=require(process.argv[1]);let raw='';"
         "process.stdin.on('data',c=>raw+=c);process.stdin.on('end',()=>{const i=JSON.parse(raw);"
-        "const read=p=>JSON.parse(fs.readFileSync(path.join(process.argv[2],p),'utf8'));"
+        "const read=p=>{let f=path.join(process.argv[2],p);if(!fs.existsSync(f)&&fs.existsSync(f+'.gz'))f+='.gz';let b=fs.readFileSync(f);if(b.length>=2&&b[0]===0x1f&&b[1]===0x8b)b=zlib.gunzipSync(b);return JSON.parse(b.toString('utf8'));};"
         "const structure=read('structure/propers/roman-1962.json'),rubrics=read('structure/rubrics/roman-1962.json');"
         "const mass=structure.masses.find(m=>m.key===i.selection.mass);"
         "const properRows=mass.propers.map((proper,sourceIndex)=>({proper,sourceIndex}));"
@@ -1271,9 +1271,9 @@ def project_dated_conclusions(payload: dict, ranked: dict, arguments: argparse.N
         if getattr(arguments, "proper_choice", None):
             request["properChoices"] = dict(choice.split("=", 1) for choice in arguments.proper_choice)
         harness = r"""
-const fs=require('fs'),path=require('path'),A=require(process.argv[1]);
+const fs=require('fs'),path=require('path'),zlib=require('zlib'),A=require(process.argv[1]);
 let raw='';process.stdin.on('data',c=>raw+=c);process.stdin.on('end',()=>{
- const i=JSON.parse(raw),read=p=>JSON.parse(fs.readFileSync(path.join(process.argv[2],p),'utf8'));
+ const i=JSON.parse(raw),read=p=>{let f=path.join(process.argv[2],p);if(!fs.existsSync(f)&&fs.existsSync(f+'.gz'))f+='.gz';let b=fs.readFileSync(f);if(b.length>=2&&b[0]===0x1f&&b[1]===0x8b)b=zlib.gunzipSync(b);return JSON.parse(b.toString('utf8'));};
  const result=A.adaptCli({request:i.request,derived:i.derived,payload:i.payload,
   structure:read('structure/propers/roman-1962.json'),rubrics:read('structure/rubrics/roman-1962.json'),
   ordinary:read('structure/ordinary/roman-1962.json')});
@@ -1345,9 +1345,9 @@ def project_source_local_1970(payload: dict, ranked: dict, arguments: argparse.N
     if getattr(arguments, "proper_choice", None):
         request["properChoices"] = dict(choice.split("=", 1) for choice in arguments.proper_choice)
     harness = r"""
-const fs=require('fs'),path=require('path'),A=require(process.argv[1]);
+const fs=require('fs'),path=require('path'),zlib=require('zlib'),A=require(process.argv[1]);
 let raw='';process.stdin.on('data',c=>raw+=c);process.stdin.on('end',()=>{
- const i=JSON.parse(raw),read=p=>JSON.parse(fs.readFileSync(path.join(process.argv[2],p),'utf8'));
+ const i=JSON.parse(raw),read=p=>{let f=path.join(process.argv[2],p);if(!fs.existsSync(f)&&fs.existsSync(f+'.gz'))f+='.gz';let b=fs.readFileSync(f);if(b.length>=2&&b[0]===0x1f&&b[1]===0x8b)b=zlib.gunzipSync(b);return JSON.parse(b.toString('utf8'));};
  const result=A.adaptCli({request:i.request,derived:i.derived,payload:i.payload,
   structure:read('structure/propers/postconciliar.json'),rubrics:read('structure/rubrics/postconciliar.json'),
   ordinary:read('structure/ordinary/postconciliar.json')});

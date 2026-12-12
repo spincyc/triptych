@@ -39,12 +39,14 @@
   }
 
   async function loadStructure(input) {
-    const monolith = 'structure/propers/' + input.missal + '.json';
     const key = eligibleKey(input);
     const row = ((input.index && input.index.missals) || []).find(function (one) {
       return one.id === input.missal;
     });
     const reader = root.LiturgyReaderProperPayload;
+    const monolith = reader && typeof reader.structurePath === 'function'
+      ? reader.structurePath(input.missal, row)
+      : (row && row.structure_file) || ('structure/propers/' + input.missal + '.json');
     if (row && row.reader_index && reader) return reader.loadIndexed({
       load: input.load, calendar: input.missal, indexRow: row,
       roots: reader.dayRoots(input.derived, input.parsed && input.parsed.recognized.mass,

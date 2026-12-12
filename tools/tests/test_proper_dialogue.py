@@ -12,6 +12,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from _product_data import browser_data_root
 
 ROOT = Path(os.environ.get("TRIPTYCH_REVIEW_ROOT", Path(__file__).resolve().parents[2]))
+sys.path.insert(0, str(ROOT / "scripts"))
+import _gzip_packs  # noqa: E402
 CORE = Path(os.environ.get("TRIPTYCH_CORE_PATH", ROOT / "src/web/browser/shared/browser-core.js"))
 
 HARNESS = r"""
@@ -64,7 +66,12 @@ def render(*cases: dict) -> list[dict]:
 
 
 def proper(key: str, name: str) -> dict:
-    payload = json.loads((browser_data_root(ROOT) / f"structure/propers/mass/roman-1962/{key}.json").read_text())
+    propers_dir = browser_data_root(ROOT) / "structure/propers"
+    pack_path = propers_dir / "mass-packs/roman-1962" / f"{_gzip_packs.bucket_name(key, 16)}.json.gz"
+    if pack_path.is_file():
+        payload = _gzip_packs.read_json_or_gz(pack_path)[key]
+    else:
+        payload = json.loads((propers_dir / f"mass/roman-1962/{key}.json").read_text())
     return next(row for row in payload["mass"]["propers"] if row["name"] == name)
 
 

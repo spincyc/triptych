@@ -18,6 +18,7 @@ import tempfile
 import tomllib
 from urllib.parse import quote, urlsplit
 
+from _gzip_packs import gzip_bytes
 from _source_delivery_policy import external_source_identity
 
 SCHEMA = "triptych-eucharistic-history/v1"
@@ -601,6 +602,11 @@ def json_bytes(value: object) -> bytes:
     return (json.dumps(value, ensure_ascii=False, sort_keys=True, separators=(",", ":"), default=str) + "\n").encode()
 
 
+def projection_bytes(value: object, target: Path) -> bytes:
+    raw = json_bytes(value)
+    return gzip_bytes(raw) if target.name.endswith(".gz") else raw
+
+
 def digest(payload: bytes) -> str:
     return hashlib.sha256(payload).hexdigest()
 
@@ -922,7 +928,7 @@ def source_library_links(entries: list[dict], root: Path, inputs: dict) -> None:
                                "url": "../sources/#edition=" + quote(identifier, safe="")})
 
 
-def catalogue(source: Path, root: Path, *, act_loader, binding_loader=None) -> dict:
+def catalogue(source: Path, root: Path, *, act_loader, binding_loader=None, compressed: bool = False) -> dict:
     root = root.resolve()
     data, inputs = route(source, root)
     entries = []
@@ -1001,10 +1007,11 @@ def catalogue(source: Path, root: Path, *, act_loader, binding_loader=None) -> d
         holdings = {"inventory": path.relative_to(root).as_posix(), "checked_on": held.get("checked_on"),
                     "artifacts": held.get("artifacts", []),
                     "status": "recorded-acquisition-audit-not-reverified"}
+    projection_suffix = ".json.gz" if compressed else ".json"
     text_sets = [{**row, "status": "configured-not-generated"} for row in data.get("text_sets", [])]
     comparisons = [{**row, "status": "configured-not-generated", "historical_ancestry_claimed": False,
                     "identity_claim": comparison_identity(row),
-                    "projection_path": f"comparisons/{row['id']}.json", "relationship_ids": []}
+                    "projection_path": f"comparisons/{row['id']}{projection_suffix}", "relationship_ids": []}
                    for row in data.get("comparisons", [])]
     for comparison in comparisons:
         for side in ("left", "right"):
@@ -1030,7 +1037,8 @@ def catalogue(source: Path, root: Path, *, act_loader, binding_loader=None) -> d
         stage_history = load_stages(root, catalogue_ids=set(by_id), catalogue_records=by_id, comparisons=comparisons_by_id,
                                     fingerprint=fingerprint,
                                     default_tradition_id=data.get("stage_history_default_tradition"),
-                                    binding_loader=binding_loader)
+                                    binding_loader=binding_loader,
+                                    projection_suffix=projection_suffix)
     except StageError as error:
         raise HistoryError(f"stage history: {error}") from error
     for stamp in stage_history["inputs"]:
@@ -1049,7 +1057,7 @@ def catalogue(source: Path, root: Path, *, act_loader, binding_loader=None) -> d
         # The stage loader has checked the binding, extent, rights and exact
         # catalogue witnesses. One constituent is stored once across stages.
         identifier = stage["text_binding"].removeprefix("native-book:")
-        projection_path = f"native-texts/{identifier}.json"
+        projection_path = f"native-texts/{identifier}{projection_suffix}"
         binding_hash = inputs[f"src/sources/inventories/eucharistic-books/{identifier}.json"]["sha256"]
         stage["text_projection_path"] = projection_path
         stage["text_binding_sha256"] = binding_hash
@@ -1161,7 +1169,7 @@ def stage_history_projection(payload: dict) -> dict:
 
 
 def write_stage_history(payload: dict, out: Path, *, check: bool = False) -> dict:
-    wanted = json_bytes(payload)
+    wanted = projection_bytes(payload, out)
     if check:
         if not out.is_file() or out.is_symlink() or out.read_bytes() != wanted:
             raise HistoryError(f"stage-history projection differs or is missing: {out}")
@@ -1174,7 +1182,7 @@ def write_stage_history(payload: dict, out: Path, *, check: bool = False) -> dic
 
 
 def write_catalogue(payload: dict, out: Path, *, check: bool = False) -> dict:
-    wanted = json_bytes(payload)
+    wanted = projection_bytes(payload, out)
     if check:
         if not out.is_file() or out.is_symlink() or out.read_bytes() != wanted:
             raise HistoryError(f"catalogue projection differs or is missing: {out}")
@@ -1810,7 +1818,7 @@ def write_comparison(payload: dict, out: Path) -> dict:
     if out.is_symlink():
         raise HistoryError("refusing a symlink comparison output")
     out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_bytes(json_bytes(payload))
+    out.write_bytes(projection_bytes(payload, out))
     return {"schema": COMPARISON_SCHEMA, "id": payload["id"], "written": str(out),
             "left_units": len(payload["left"]["members"]), "right_units": len(payload["right"]["members"]),
             "identical_serialized_text": payload["identical_serialized_text"], "historical_ancestry_claimed": False}

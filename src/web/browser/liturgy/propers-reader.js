@@ -128,7 +128,10 @@
   function structurePath(id) {
     const row = runtime.manifests?.properIndexRaw.missals.find(one => one.id === id);
     if (row?.reader_index) return window.LiturgyReaderProperPayload.indexPath(id, row);
-    return 'structure/propers/' + id + '.json';
+    if (window.LiturgyReaderProperPayload?.structurePath) {
+      return window.LiturgyReaderProperPayload.structurePath(id, row);
+    }
+    return row?.structure_file || ('structure/propers/' + id + '.json');
   }
 
   function ordinaryPath(id) { return 'structure/ordinary/' + id + '.json'; }

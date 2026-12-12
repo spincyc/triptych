@@ -12,13 +12,14 @@ import unittest
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _product_data import browser_data_root
+from _product_data import browser_data_root, data_file, read_json
 
 ROOT = Path(os.environ.get('TRIPTYCH_REVIEW_ROOT', Path(__file__).resolve().parents[2]))
 CODE = Path(os.environ.get('TRIPTYCH_ORDINARY_GATE_ROOT', ROOT))
 SEATING = Path(os.environ.get('TRIPTYCH_APPOINTMENT_SEATING', ROOT / 'src/web/browser/liturgy/ordinary-seating.js'))
-STRUCTURE = Path(os.environ['TRIPTYCH_SOURCE_PATH_STRUCTURE']) if os.environ.get('TRIPTYCH_SOURCE_PATH_STRUCTURE') else browser_data_root(ROOT) / 'structure/propers/postconciliar.json'
+STRUCTURE = Path(os.environ['TRIPTYCH_SOURCE_PATH_STRUCTURE']) if os.environ.get('TRIPTYCH_SOURCE_PATH_STRUCTURE') else data_file('structure/propers/postconciliar.json', ROOT)
 sys.path.insert(0, str(ROOT / 'scripts'))
+import _gzip_packs  # noqa: E402
 loader = SourceFileLoader('_source_path_ordinary_transport', str(CODE / 'tools/mass-ordinary'))
 spec = spec_from_loader(loader.name, loader)
 O = module_from_spec(spec)
@@ -31,8 +32,8 @@ O.SEATING_MODEL = SEATING
 class OrdinarySourcePathTransport(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.ordinary = json.loads((browser_data_root(ROOT) / 'structure/ordinary/postconciliar.json').read_text())
-        cls.structure = json.loads(STRUCTURE.read_text())
+        cls.ordinary = read_json('structure/ordinary/postconciliar.json', ROOT)
+        cls.structure = _gzip_packs.read_json_or_gz(STRUCTURE)
         # Exercise all held source-path forms. The fixture is canonical producer
         # output, and root's normal generated file is the durable default.
         cls.structure['masses'] = [m for m in cls.structure['masses'] if 'proper_source_paths' in m]

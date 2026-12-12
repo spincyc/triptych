@@ -27,10 +27,17 @@
   }
 
   async function load(input) {
-    const monolith = function () { return input.load(input.monolith); };
     const indexRow = (input.index.missals || []).find(function (row) {
       return row.id === input.calendar;
     });
+    const monolith = function () {
+      if (input.monolith) return input.load(input.monolith);
+      const reader = root.LiturgyReaderProperPayload;
+      const path = reader && typeof reader.structurePath === 'function'
+        ? reader.structurePath(input.calendar, indexRow)
+        : (indexRow && indexRow.structure_file) || ('structure/propers/' + input.calendar + '.json');
+      return input.load(path);
+    };
     if (indexRow && indexRow.reader_index && root.LiturgyReaderProperPayload) {
       return root.LiturgyReaderProperPayload.loadIndexed({
         load: input.load, calendar: input.calendar, indexRow: indexRow,

@@ -193,9 +193,9 @@ class WeekdayOrationTests(unittest.TestCase):
         from _product_data import browser_data_root
         data = browser_data_root(ROOT)
         harness = r"""
-          const fs=require('fs'),assert=require('assert/strict'),path=require('path');
+          const fs=require('fs'),zlib=require('zlib'),assert=require('assert/strict'),path=require('path');
           const root=process.argv[1],base=process.argv[2],lang=process.argv[3];
-          const read=p=>JSON.parse(fs.readFileSync(path.join(base,p),'utf8'));
+          const read=p=>{let f=path.join(base,p);if(!fs.existsSync(f)&&f.endsWith('.json')&&fs.existsSync(f+'.gz'))f+='.gz';const b=fs.readFileSync(f);return JSON.parse(b.length>=2&&b[0]===0x1f&&b[1]===0x8b?zlib.gunzipSync(b).toString('utf8'):b.toString('utf8'));};
           const M=require(root+'/src/web/browser/liturgy/assembly-model.js');
           const A=require(root+'/src/web/browser/liturgy/reader-state-adapters.js');
           const C=require(root+'/src/web/browser/liturgy/reader-state.js');

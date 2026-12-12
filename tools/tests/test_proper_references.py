@@ -37,7 +37,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _product_data import browser_data_root
+from _product_data import browser_data_root, read_json
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -830,11 +830,7 @@ class ResolveAppointedPassages(unittest.TestCase):
             )
         }
 
-        browser = json.loads(
-            (browser_data_root(ROOT) / 'structure/propers/roman-1962.json').read_text(
-                encoding="utf-8"
-            )
-        )
+        browser = read_json("structure/propers/roman-1962.json", ROOT)
         projected = next(row for row in browser["masses"] if row["key"] == mass_key)
         browser_refs = {
             str(citation["ref"])
@@ -1435,11 +1431,7 @@ class ResolveAppointedPassages(unittest.TestCase):
         and the citations are served whole. OLM 448 has its own printed verse
         divisions, scoped to the seven collated editions.
         """
-        payload = json.loads(
-            (browser_data_root(ROOT) / 'structure/propers/postconciliar.json').read_text(
-                encoding="utf-8"
-            )
-        )
+        payload = read_json("structure/propers/postconciliar.json", ROOT)
         masses = {mass["key"]: mass for mass in payload["masses"]}
 
         def cited(key: str, proper: str, course: str = "", cycle: str = "") -> dict:
@@ -1531,10 +1523,15 @@ class ResolveAppointedPassages(unittest.TestCase):
         index = json.loads((tree / "index.json").read_text(encoding="utf-8"))
         self.assertEqual({row["id"] for row in index["missals"]}, expected)
         self.assertEqual(
-            {path.stem for path in tree.glob("*.json")} - {"index"}, expected
+            {
+                path.name.removesuffix(".gz").removesuffix(".json")
+                for path in (*tree.glob("*.json"), *tree.glob("*.json.gz"))
+            }
+            - {"index"},
+            expected,
         )
         for name in sorted(expected):
-            payload = json.loads((tree / f"{name}.json").read_text(encoding="utf-8"))
+            payload = read_json(f"structure/propers/{name}.json", ROOT)
             checked, uneven = 0, []
             for mass, citation in citations(payload):
                 if citation.get("book") != "Psalms" or citation["unresolved"]:

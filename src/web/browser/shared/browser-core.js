@@ -376,36 +376,86 @@ window.Triptych = (function () {
    * --------------------------------------------------------------------- */
 
   const chapterCache = new Map();
+  const bibleBookPacks = createPackLoader(16);
+  let biblePackMode = null;
+  let biblePackModePromise = null;
+
+  function recordBiblePackMode(file) {
+    biblePackMode = (file && file.chapter_pack_mode === 'book-gzip') ? 'book-gzip' : 'chapters';
+    return biblePackMode;
+  }
+
+  function ensureBiblePackMode() {
+    if (inlineMode) return Promise.resolve('chapters');
+    if (biblePackMode !== null) return Promise.resolve(biblePackMode);
+    if (biblePackModePromise) return biblePackModePromise;
+    const url = dataPath('bibles.json');
+    biblePackModePromise = Promise.resolve().then(function () {
+      return fetch(url, fetchOptions(url));
+    }).then(function (response) {
+      if (!response || !response.ok) return recordBiblePackMode(null);
+      return response.text().then(function (text) {
+        return recordBiblePackMode(handedOn(JSON.parse(text), url));
+      });
+    }).catch(function () {
+      return recordBiblePackMode(null);
+    }).finally(function () {
+      biblePackModePromise = null;
+    });
+    return biblePackModePromise;
+  }
 
   function loadChapter(bibleId, book, chapter) {
     const key = bibleId + '|' + book + '|' + chapter;
     const held = chapterCache.get(key);
     if (held) return held;
 
-    const path = bibleId + '/chapters/' + book + '/' + chapter + '.json';
-    const pending = loadJSON(path).then(
-      (fragment) => {
+    const directPath = bibleId + '/chapters/' + book + '/' + chapter + '.json';
+    const packPath = bibleId + '/books/' + book + '.json.gz';
+    const pending = ensureBiblePackMode().then(function (mode) {
+      if (mode === 'book-gzip') {
+        return bibleBookPacks.load(packPath).then(function (pack) {
+          const chapters = pack && pack.chapters;
+          const chapterKey = String(chapter);
+          if (!chapters || typeof chapters !== 'object' ||
+              !Object.prototype.hasOwnProperty.call(chapters, chapterKey)) {
+            return {
+              ok: false,
+              problem:
+                'This edition has no fragment for ' + book + ' ' + chapter +
+                ' (' + packPath + ').'
+            };
+          }
+          const fragment = chapters[chapterKey];
+          const verses = fragment && fragment.verses;
+          if (!verses || typeof verses !== 'object') {
+            return { ok: false, problem: packPath + ' carries no verses' };
+          }
+          return { ok: true, verses: verses };
+        });
+      }
+      return loadJSON(directPath).then(function (fragment) {
         const verses = fragment && fragment.verses;
         if (!verses || typeof verses !== 'object') {
-          return { ok: false, problem: path + ' carries no verses' };
+          return { ok: false, problem: directPath + ' carries no verses' };
         }
         return { ok: true, verses: verses };
-      },
-      (error) => {
-        if (error instanceof NotFound) {
-          return {
-            ok: false,
-            problem:
-              'This edition has no fragment for ' + book + ' ' + chapter +
-              ' (' + path + ').'
-          };
-        }
-        // Evict transient network / HTTP 5xx / parse failures so a later retry
-        // can recover without forcing a full page reload.
-        if (chapterCache.get(key) === pending) chapterCache.delete(key);
-        return { ok: false, transient: true, problem: String(error.message || error) };
+      });
+    }).catch(function (error) {
+      if (error instanceof NotFound) {
+        const where = biblePackMode === 'book-gzip' ? packPath : directPath;
+        return {
+          ok: false,
+          problem:
+            'This edition has no fragment for ' + book + ' ' + chapter +
+            ' (' + where + ').'
+        };
       }
-    );
+      // Evict transient network / HTTP 5xx / parse failures so a later retry
+      // can recover without forcing a full page reload.
+      if (chapterCache.get(key) === pending) chapterCache.delete(key);
+      return { ok: false, transient: true, problem: String(error.message || error) };
+    });
 
     chapterCache.set(key, pending);
     return pending;
@@ -770,6 +820,7 @@ window.Triptych = (function () {
       };
     }
     doneBootstrapping();
+    recordBiblePackMode(file);
     const bibles = (file && file.bibles) || [];
     if (!bibles.length) {
       return { ok: false, message: 'bibles.json lists no translations.' };

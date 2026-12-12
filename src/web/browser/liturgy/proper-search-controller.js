@@ -58,7 +58,13 @@
         return context && context.notice || null;
       },
       loadIndex: function (id) {
-        return input.load('structure/propers/search/' + id + '.json');
+        const raw = runtime.manifests && runtime.manifests.properIndexRaw;
+        const row = raw && (raw.missals || []).find(function (one) { return one.id === id; });
+        const reader = root.LiturgyReaderProperPayload;
+        const path = reader && typeof reader.searchPath === 'function'
+          ? reader.searchPath(id, row)
+          : (row && row.search_file) || ('structure/propers/search/' + id + '.json');
+        return input.load(path);
       },
       href: function (id, row) {
         const selected = target(id, row);

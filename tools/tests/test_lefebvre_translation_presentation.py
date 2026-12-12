@@ -10,13 +10,13 @@ ROOT = Path(__file__).resolve().parents[2]
 BROWSER_CORE = ROOT / "src/web/browser/shared/browser-core.js"
 
 CONTRACT = r"""
-const productFixturePath = file => require(require('path').join(root, 'tools/tests/_product_data.cjs')).repositoryPath(root, file);
-
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
 const vm = require('node:vm');
 const root = process.argv[2], code = process.argv[3], check = process.argv[4];
+const { readProductJSON } = require(path.join(root, 'tools/tests/_product_data.cjs'));
+const Payload = require(path.join(root, 'src/web/browser/liturgy/reader-proper-payload.js'));
 const dom = require(path.join(root, 'scripts/lectern/dom.js'));
 Object.assign(globalThis, {document: dom.document, window: globalThis,
   location: {search: '', hash: '', pathname: '/'},
@@ -24,8 +24,7 @@ Object.assign(globalThis, {document: dom.document, window: globalThis,
 vm.runInThisContext(fs.readFileSync(code, 'utf8'));
 const T = globalThis.Triptych;
 const witness = 'edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925';
-const structure = JSON.parse(fs.readFileSync(productFixturePath(path.join(root,
-  'src/web/data/structure/propers/roman-1962.json')), 'utf8'));
+const structure = readProductJSON(root, 'src/web/data/structure/propers/roman-1962.json');
 const proper = (key, role) => structure.masses.find(m => m.key === key).propers.find(p => p.name === role);
 const flat = node => dom.read(node).map(b => b.runs.map(r => r.text).join('')).join('\n');
 
@@ -62,8 +61,13 @@ if (check === 'study') {
 }
 
 if (check === 'source_link') {
-  const earlier = JSON.parse(fs.readFileSync(productFixturePath(path.join(root,
-    'src/web/data/structure/propers/mass/roman-pre-1955/comm-s-marci-papae-confessoris.json')), 'utf8'));
+  const key = 'comm-s-marci-papae-confessoris';
+  const packRel = 'src/web/data/structure/propers/mass-packs/roman-pre-1955/' + Payload.bucketName(key, 16) + '.json.gz';
+  let earlier;
+  try { earlier = readProductJSON(root, packRel)[key]; }
+  catch (_error) {
+    earlier = readProductJSON(root, 'src/web/data/structure/propers/mass/roman-pre-1955/' + key + '.json');
+  }
   const owner = earlier.mass.propers.find(row => row.name === 'Collect');
   const published = owner.published_english_source;
   assert.match(published.url, /#page=1729$/);

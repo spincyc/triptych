@@ -10,10 +10,12 @@ module.exports = function law(realm) {
   realm.script('law/code-model.js');
   realm.script('law/law-model.js');
 
+  const T = globalThis.Triptych;
   const C = globalThis.TriptychCode;
   const M = globalThis.TriptychLawModel;
   const SLICE = 'code-of-canon-law';
   const ROOT = 'structure/act-history/';
+  const PACK_CACHE_LIMIT = 16;
 
   const files = new Map();
   function file(relative) {
@@ -27,6 +29,43 @@ module.exports = function law(realm) {
 
   function tryFile(relative) {
     try { return file(relative); } catch (_) { return null; }
+  }
+
+  const unitPacks = new Map();
+  function readPack(packPath) {
+    if (unitPacks.has(packPath)) {
+      const hit = unitPacks.get(packPath);
+      unitPacks.delete(packPath);
+      unitPacks.set(packPath, hit);
+      return hit;
+    }
+    const value = realm.read(ROOT + packPath);
+    if (value === undefined) throw new Error(ROOT + packPath + ' could not be read');
+    unitPacks.set(packPath, value);
+    while (unitPacks.size > PACK_CACHE_LIMIT) {
+      unitPacks.delete(unitPacks.keys().next().value);
+    }
+    return value;
+  }
+
+  function unitsPath() {
+    const sp = spine();
+    return (sp.data && typeof sp.data.units_path === 'string' && sp.data.units_path) || (SLICE + '/units.json');
+  }
+
+  function readUnit(row, idx) {
+    const packs = idx && idx.payload && idx.payload.unit_packs;
+    if (packs && packs.schema === 'triptych-hash-packs/v1' &&
+        Number.isInteger(packs.buckets) && packs.buckets > 0) {
+      const packPath = packs.prefix + T.bucketName(row.unit, packs.buckets) + packs.suffix;
+      const pack = readPack(packPath);
+      if (!pack || !Object.prototype.hasOwnProperty.call(pack, row.unit)) {
+        throw new Error(row.unit + ' was not found in ' + ROOT + packPath);
+      }
+      return pack[row.unit];
+    }
+    const where = row.path || (SLICE + '/unit/' + row.unit + '.json');
+    return file(where);
   }
 
   let held = null;
@@ -49,7 +88,7 @@ module.exports = function law(realm) {
   function index() {
     spine();
     if (indexed) return indexed;
-    const payload = file(SLICE + '/units.json');
+    const payload = file(unitsPath());
     C.learnGroups(payload);
     const rows = payload.units || [];
     indexed = { payload, rows, byUnit: new Map(rows.map((row) => [row.unit, row])) };
@@ -157,8 +196,7 @@ module.exports = function law(realm) {
     const fragMap = new Map();
     const errors = new Map();
     entry.rows.forEach((row) => {
-      const where = row.path || (SLICE + '/unit/' + row.unit + '.json');
-      try { fragMap.set(row.unit, file(where)); } catch (err) { errors.set(row.unit, String(err.message || err)); }
+      try { fragMap.set(row.unit, readUnit(row, idx)); } catch (err) { errors.set(row.unit, String(err.message || err)); }
     });
     const vm = M.canonView(entry, fragMap, sp.data, idx.payload, { langMode: langMode || 'bilingual' });
 
@@ -240,7 +278,7 @@ module.exports = function law(realm) {
 
   function opening() {
     const sp = spine();
-    const idx = tryFile(SLICE + '/units.json');
+    const idx = tryFile(unitsPath());
     if (idx) C.learnGroups(idx);
     const { manifest } = searchShards();
     const summary = M.scopeSummary(sp.data, idx, manifest);
@@ -519,7 +557,7 @@ module.exports = function law(realm) {
 
   function bodies() {
     const sp = spine();
-    const idx = tryFile(SLICE + '/units.json');
+    const idx = tryFile(unitsPath());
     const { manifest } = searchShards();
     const vm = M.bodiesView(sp.data, idx, manifest);
     const links = [];

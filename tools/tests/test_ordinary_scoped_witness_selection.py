@@ -211,10 +211,10 @@ for (const rows of reversed([historical, study])) {
 
     def test_current_joseph_preface_selects_exact_source_in_both_readers(self):
         self.run_case(r"""
-const productFixturePath = file => require(require('path').join(root, 'tools/tests/_product_data.cjs')).repositoryPath(root, file);
+const readProductJSON = file => require(require('path').join(root, 'tools/tests/_product_data.cjs')).readProductJSON(root, file);
 
-const parsed = JSON.parse(fs.readFileSync(productFixturePath(process.env.TRIPTYCH_ORDINARY_DATA ||
-  path.join(root, 'src/web/data/structure/ordinary/roman-1962.json')), 'utf8'));
+const parsed = readProductJSON(process.env.TRIPTYCH_ORDINARY_DATA ||
+  path.join(root, 'src/web/data/structure/ordinary/roman-1962.json'));
 const ordinary = parsed.ordinary ? parsed.ordinary[0] : parsed;
 const preface = ordinary.sections.flatMap(section => section.elements || [])
   .find(row => row.key === 'praefatio/praefatio-sancto-ioseph');
@@ -237,8 +237,8 @@ const latinRows = preface.translations.filter(row => row.lang === 'la');
 assert.deepEqual(latinRows.map(row => [row.source_id, row.applicability.formularies]),
   [['edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam', [march]]]);
 assert.ok(latinRows[0].reading_note);
-const structure = JSON.parse(fs.readFileSync(productFixturePath(path.join(root,
-  'src/web/data/structure/propers/roman-1962.json')), 'utf8'));
+const structure = readProductJSON(path.join(root,
+  'src/web/data/structure/propers/roman-1962.json'));
 function adapt(formulary, frame = ordinary) {
   const request = {schema: 'triptych-liturgy-reader-state/v1', entrance: 'propers', civilDate: null,
     edition: {id: calendar}, formulary: {id: formulary},

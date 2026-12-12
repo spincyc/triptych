@@ -7,9 +7,12 @@ import assert from 'node:assert/strict';
 import { spawn } from 'node:child_process';
 import { createServer } from 'node:http';
 import { mkdir, mkdtemp, readFile, rm } from 'node:fs/promises';
+import { createRequire } from 'node:module';
 import { extname, resolve, sep } from 'node:path';
 
+const require = createRequire(import.meta.url);
 const ROOT = resolve(process.env.TRIPTYCH_REVIEW_ROOT || resolve(import.meta.dirname, '../..'));
+const Payload = require(resolve(ROOT, 'src/web/browser/liturgy/reader-proper-payload.js'));
 const OVERLAY = process.env.TRIPTYCH_WITNESS_MODULE_ROOT;
 const CHROME = process.env.TRIPTYCH_CHROME || '/usr/bin/chromium';
 const SCRATCH = resolve(process.env.TRIPTYCH_BROWSER_SCRATCH ||
@@ -176,16 +179,17 @@ try {
     assert.ok(value.collectAbsences.includes('en:absent-in-witness'), JSON.stringify({ absences: value.collectAbsences, collect: value.collect }));
   }
   await visit(); const read = await capture(); partial(read);
-  assert.equal(read.loads['structure/propers/catalog/roman-1962.json'], 1);
-  assert.equal(read.loads['structure/propers/mass/roman-1962/' + key + '.json'], 1);
-  assert.equal(read.loads['structure/propers/roman-1962.json'] || 0, 0);
+  const allSoulsPack = 'structure/propers/mass-packs/roman-1962/' + Payload.bucketName(key, 16) + '.json.gz';
+  assert.equal(read.loads['structure/propers/reader/roman-1962.json.gz'], 1);
+  assert.equal(read.loads[allSoulsPack], 1);
+  assert.equal(read.loads['structure/propers/roman-1962.json.gz'] || 0, 0);
   assert.equal(read.loads['structure/ordinary/roman-1962.json'] || 0, 0);
   assertions.push('split All Souls first-form Read accepts partial Caswall and preserves the Collect absence');
 
   await click('[data-reader-action="mode"]'); await click('[data-mode="missal"]'); await ready();
   const missal = await capture(); partial(missal);
   assert.equal(missal.state.requestedMode, 'missal'); assert.equal(missal.state.languages.ordinary, 'en');
-  assert.equal(missal.loads['structure/propers/roman-1962.json'], 1);
+  assert.equal(missal.loads['structure/propers/roman-1962.json.gz'] || 0, 0);
   assert.equal(missal.loads['structure/ordinary/roman-1962.json'], 1);
   assert.ok(missal.ordinary.some(selected => selected.availability === 'held'));
   assert.ok(missal.ordinary.every(selected => selected.sourceId !== caswall));

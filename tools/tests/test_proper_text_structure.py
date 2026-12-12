@@ -24,10 +24,9 @@ import yaml
 
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _product_data import browser_data_root
+from _product_data import browser_data_root, read_json
 
 ROOT = Path(__file__).resolve().parents[2]
-STRUCTURE = browser_data_root(ROOT) / 'structure/propers/roman-1962.json'
 CALENDAR = ROOT / "src/sources/calendars/roman-1962/propers.yaml"
 OVERLAY = ROOT / "src/sources/inventories/roman-1962-proper-translations-v1.toml"
 
@@ -181,7 +180,7 @@ class PentecostExemplarTests(unittest.TestCase):
             mass for section in document["sections"].values()
             for mass in section["masses"] if mass["key"] == "pentecost")
         cls.served = next(
-            mass for mass in json.loads(STRUCTURE.read_text(encoding="utf-8"))["masses"]
+            mass for mass in read_json("structure/propers/roman-1962.json", ROOT)["masses"]
             if mass["key"] == "pentecost")
         cls.overlay = tomllib.loads(OVERLAY.read_text(encoding="utf-8"))
 

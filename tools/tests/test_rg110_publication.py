@@ -14,7 +14,7 @@ import unittest
 
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _product_data import browser_data_root
+from _product_data import browser_data_root, read_json
 
 ROOT = Path(os.environ.get("TRIPTYCH_RG110_PUBLICATION_ROOT", Path(__file__).resolve().parents[2]))
 TOOL = Path(os.environ.get("TRIPTYCH_RG110_PUBLICATION_TOOL", ROOT / "tools/public-alpha"))
@@ -37,10 +37,10 @@ class Rg110Publication(unittest.TestCase):
         cls.rubrics = json.loads((browser_data_root(ROOT) / 'structure/rubrics/roman-1962.json').read_bytes())
         pairs = cls.rubrics["commemoration"]["inseparable"]["pairs"]
         cls.keys = [pair[field] for pair in pairs for field in ("host", "companion")]
-        cls.structure = json.loads((browser_data_root(ROOT) / 'structure/propers/roman-1962.json').read_bytes())
+        cls.structure = read_json('structure/propers/roman-1962.json', ROOT)
         cls.structure["masses"] = [mass for mass in cls.structure["masses"] if mass["key"] in cls.keys]
         assert len(cls.structure["masses"]) == 6
-        cls.index = json.loads((browser_data_root(ROOT) / 'structure/propers/index.json').read_bytes())
+        cls.index = read_json('structure/propers/index.json', ROOT)
         scratch = ROOT / ".scratch"
         scratch.mkdir(exist_ok=True)
         cls.temporary = tempfile.TemporaryDirectory(prefix="rg110-publication-test-", dir=scratch)
@@ -59,7 +59,20 @@ class Rg110Publication(unittest.TestCase):
         rubrics = copy.deepcopy(self.rubrics if rubrics is None else rubrics)
         self.write_json(data / "structure/rubrics/roman-1962.json", rubrics)
         index = copy.deepcopy(self.index)
-        index["missals"] = [row for row in index["missals"] if row["id"] == "roman-1962"]
+        row = next(row for row in index["missals"] if row["id"] == "roman-1962")
+        legacy_row = {
+            "id": row["id"],
+            "edition": row["edition"],
+            "edition_short": row["edition_short"],
+            **({"edition_qualification": row["edition_qualification"]} if "edition_qualification" in row else {}),
+            "read_payload": {
+                "catalog": "structure/propers/catalog/roman-1962.json",
+                "mass_prefix": "structure/propers/mass/roman-1962/",
+            },
+            "reader_index": True,
+            "reader_file": "structure/propers/reader/roman-1962.json",
+        }
+        index["missals"] = [legacy_row]
         self.write_json(data / "structure/propers/index.json", index)
         source = data / "structure/propers/roman-1962.json"
         source.write_text(self.producer._serialise_structure(structure))
@@ -108,7 +121,7 @@ class Rg110Publication(unittest.TestCase):
             self.tool.validate_propers_read_payload_sources(self.fixture(structure))
 
     def test_relation_cannot_be_attached_to_an_unlisted_mass(self):
-        generated = json.loads((browser_data_root(ROOT) / 'structure/propers/roman-1962.json').read_bytes())
+        generated = read_json('structure/propers/roman-1962.json', ROOT)
         unrelated = copy.deepcopy(next(mass for mass in generated["masses"] if mass["key"] == "advent-1"))
         unrelated["oration_relation"] = copy.deepcopy(self.structure["masses"][0]["oration_relation"])
         structure = copy.deepcopy(self.structure)

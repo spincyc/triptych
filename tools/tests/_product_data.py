@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import gzip
+import json
 import os
 from pathlib import Path
 import sys
@@ -44,6 +46,26 @@ def data_path(relative: str | Path, root: Path = ROOT) -> Path:
     if relative.is_absolute() or ".." in relative.parts:
         raise ValueError(f"expected a browser-product-relative path: {relative}")
     return browser_data_root(root) / relative
+
+
+def data_file(relative: str | Path, root: Path = ROOT) -> Path:
+    """Resolve a product-relative JSON path, falling back to its `.gz` sibling."""
+    path = data_path(relative, root)
+    if path.is_file():
+        return path
+    if path.name.endswith(".json"):
+        gz = path.with_name(path.name + ".gz")
+        if gz.is_file():
+            return gz
+    return path
+
+
+def read_json(relative: str | Path, root: Path = ROOT):
+    """Read a JSON or `.json.gz` product file from prepared regression data."""
+    raw = data_file(relative, root).read_bytes()
+    if raw[:2] == b"\x1f\x8b":
+        raw = gzip.decompress(raw)
+    return json.loads(raw.decode("utf-8"))
 
 
 if __name__ == "__main__":

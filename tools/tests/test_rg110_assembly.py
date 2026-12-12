@@ -138,7 +138,7 @@ class Rg110Assembly(unittest.TestCase):
 
     def test_missing_principal_or_companion_slot_refuses_instead_of_losing_a_group_member(self):
         harness = r"""
-const productFixturePath = file => require(require('path').join(root, 'tools/tests/_product_data.cjs')).repositoryPath(root, file);
+const readProductJSON = file => require(require('path').join(root, 'tools/tests/_product_data.cjs')).readProductJSON(root, file);
 
 const fs=require('fs'), root=process.argv[1], code=process.argv[2];
 const A=require(code+'/src/web/browser/liturgy/reader-state-adapters.js');
@@ -146,7 +146,7 @@ const fixture=JSON.parse(fs.readFileSync(root+'/tools/tests/fixtures/liturgy-rea
 let raw='';process.stdin.on('data',s=>raw+=s);process.stdin.on('end',()=>{
  const derived=JSON.parse(raw), results=[];
  for(const key of ['cathedrae-s-petri-apostoli','comm-s-pauli-apostoli']) {
-  const structure=JSON.parse(fs.readFileSync(productFixturePath(root+'/src/web/data/structure/propers/roman-1962.json')));
+  const structure=readProductJSON(root+'/src/web/data/structure/propers/roman-1962.json');
   const mass=structure.masses.find(m=>m.key===key);mass.propers=mass.propers.filter(p=>p.name!=='Collect');
   const request=JSON.parse(JSON.stringify(fixture.requested));delete request.selectedReadableFormulary;request.civilDate=derived.date;
   try{A.adaptDay({request,derived,structure});results.push(false);}catch(error){results.push(/inseparable/.test(String(error)) || ['principal-oration-slot-unbound','oration-source-slot-unbound'].includes(error.code));}
@@ -161,15 +161,15 @@ let raw='';process.stdin.on('data',s=>raw+=s);process.stdin.on('end',()=>{
 
     def test_direct_propers_preserves_raw_bodies_and_exposes_source_qualified_unknown_use(self):
         harness = r"""
-const productFixturePath = file => require(require('path').join(root, 'tools/tests/_product_data.cjs')).repositoryPath(root, file);
+const readProductJSON = file => require(require('path').join(root, 'tools/tests/_product_data.cjs')).readProductJSON(root, file);
 
 const fs=require('fs'),vm=require('vm'),root=process.argv[1],code=process.argv[2],relations=JSON.parse(process.argv[3]);
 const A=require(code+'/src/web/browser/liturgy/reader-state-adapters.js');
 const dom=require(root+'/scripts/lectern/dom.js');globalThis.window=globalThis;globalThis.document=dom.document;
 globalThis.location={search:''};globalThis.addEventListener=()=>{};
 vm.runInThisContext(fs.readFileSync(code+'/src/web/browser/shared/browser-core.js','utf8'));
-const structure=JSON.parse(fs.readFileSync(productFixturePath(root+'/src/web/data/structure/propers/roman-1962.json')));
-const ordinary=JSON.parse(fs.readFileSync(productFixturePath(root+'/src/web/data/structure/ordinary/roman-1962.json')));
+const structure=readProductJSON(root+'/src/web/data/structure/propers/roman-1962.json');
+const ordinary=readProductJSON(root+'/src/web/data/structure/ordinary/roman-1962.json');
 const fixture=JSON.parse(fs.readFileSync(root+'/tools/tests/fixtures/liturgy-reader-state/v1/propers-roman-1962-advent-1.json'));
 for(const mass of structure.masses)if(relations[mass.key])mass.oration_relation=relations[mass.key];
 const results=[];
@@ -203,7 +203,7 @@ process.stdout.write(JSON.stringify(results));
 
     def test_read_and_missal_keep_every_member_exact_and_do_not_fill_english_or_latin_holds(self):
         harness = r"""
-const productFixturePath = file => require(require('path').join(root, 'tools/tests/_product_data.cjs')).repositoryPath(root, file);
+const readProductJSON = file => require(require('path').join(root, 'tools/tests/_product_data.cjs')).readProductJSON(root, file);
 
 const fs = require('fs'), vm = require('vm');
 const root = process.argv[1], code = process.argv[2];
@@ -212,8 +212,8 @@ const dom = require(root + '/scripts/lectern/dom.js');
 globalThis.window = globalThis; globalThis.document = dom.document;
 globalThis.location = { search: '' }; globalThis.addEventListener = () => {};
 vm.runInThisContext(fs.readFileSync(code + '/src/web/browser/shared/browser-core.js', 'utf8'));
-const structure = JSON.parse(fs.readFileSync(productFixturePath(root + '/src/web/data/structure/propers/roman-1962.json')));
-const ordinary = JSON.parse(fs.readFileSync(productFixturePath(root + '/src/web/data/structure/ordinary/roman-1962.json')));
+const structure = readProductJSON(root + '/src/web/data/structure/propers/roman-1962.json');
+const ordinary = readProductJSON(root + '/src/web/data/structure/ordinary/roman-1962.json');
 const fixture = JSON.parse(fs.readFileSync(root + '/tools/tests/fixtures/liturgy-reader-state/v1/day-roman-1962-2026-08-02.json'));
 let raw = ''; process.stdin.on('data', s => raw += s); process.stdin.on('end', () => {
   const reports = [];
@@ -271,13 +271,30 @@ let raw = ''; process.stdin.on('data', s => raw += s); process.stdin.on('end', (
         # The optional module root lets pre-admission review run the real bridge
         # with proposed code and source, while retaining canonical filenames.
         preload = r"""
-const fs = require('fs'), path = require('path'), Module = require('module');
+const fs = require('fs'), zlib = require('zlib'), path = require('path'), Module = require('module');
 const root = process.argv[1], code = process.argv[2], rubrics = JSON.parse(process.argv[3]), relations = JSON.parse(process.argv[4]);
 const products = require(root + '/tools/tests/_product_data.cjs');
 const dataRoot = products.browserDataRoot(root);
 const rubricsPath = path.join(dataRoot, 'structure/rubrics/roman-1962.json');
-const propersPath = path.join(dataRoot, 'structure/propers/roman-1962.json');
+const propersPaths = new Set([
+  path.join(dataRoot, 'structure/propers/roman-1962.json'),
+  path.join(dataRoot, 'structure/propers/roman-1962.json.gz')
+]);
+const massDir = path.join(dataRoot, 'structure/propers/mass/roman-1962') + path.sep;
+const massPackDir = path.join(dataRoot, 'structure/propers/mass-packs/roman-1962') + path.sep;
 const read = fs.readFileSync, extension = Module._extensions['.js'];
+function readJsonFile(file) {
+  const raw = read(file);
+  const text = raw.length >= 2 && raw[0] === 0x1f && raw[1] === 0x8b
+    ? zlib.gunzipSync(raw).toString('utf8')
+    : raw.toString('utf8');
+  return JSON.parse(text);
+}
+function encodeLike(file, obj, options) {
+  const body = JSON.stringify(obj);
+  if (typeof options === 'string' || options && options.encoding) return body;
+  return file.endsWith('.gz') ? zlib.gzipSync(Buffer.from(body, 'utf8')) : Buffer.from(body, 'utf8');
+}
 function proposed(file) {
   if (typeof file !== 'string' || !file.startsWith(root + path.sep)) return file;
   const candidate = path.join(code, path.relative(root, file));
@@ -293,11 +310,26 @@ fs.readFileSync = function(file, options) {
     const body = JSON.stringify(rubrics);
     return typeof options === 'string' || options && options.encoding ? body : Buffer.from(body);
   }
-  if (file === propersPath) {
-    const structure = JSON.parse(read(file, 'utf8'));
+  if (typeof file === 'string' && propersPaths.has(file)) {
+    const structure = readJsonFile(file);
     structure.masses.forEach(mass => { if (relations[mass.key]) mass.oration_relation = relations[mass.key]; });
-    const body = JSON.stringify(structure);
-    return typeof options === 'string' || options && options.encoding ? body : Buffer.from(body);
+    return encodeLike(file, structure, options);
+  }
+  if (typeof file === 'string' && file.startsWith(massDir) && file.endsWith('.json')) {
+    const envelope = readJsonFile(file);
+    if (envelope && envelope.mass && relations[envelope.mass.key]) {
+      envelope.mass.oration_relation = relations[envelope.mass.key];
+    }
+    return encodeLike(file, envelope, options);
+  }
+  if (typeof file === 'string' && file.startsWith(massPackDir) && file.endsWith('.json.gz')) {
+    const pack = readJsonFile(file);
+    for (const [key, envelope] of Object.entries(pack)) {
+      if (envelope && envelope.mass && relations[key]) {
+        envelope.mass.oration_relation = relations[key];
+      }
+    }
+    return encodeLike(file, pack, options);
   }
   return read(proposed(file), options);
 };

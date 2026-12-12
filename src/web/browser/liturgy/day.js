@@ -66,7 +66,14 @@
 
   function rubricsPath(id) { return 'structure/rubrics/' + id + '.json'; }
   function yearPath(id, year) { return 'structure/calendar/' + id + '/' + year + '.json'; }
-  function propersPath(id) { return 'structure/propers/' + id + '.json'; }
+  function propersPath(id) {
+    const row = missalNamed(id);
+    const plain = 'structure/propers/' + id + '.json';
+    if (row && (row.structureFile === plain || row.structureFile === plain + '.gz')) {
+      return row.structureFile;
+    }
+    return plain;
+  }
   function ordinaryPath(id) { return 'structure/ordinary/' + id + '.json'; }
 
   const MONTHS = [
@@ -247,17 +254,21 @@
     // Offered only where the Propers manifest lists the missal, which it does
     // only for a missal contributing text of its own.
     const propers = await T.loadJSON(PROPERS_INDEX);
-    const offered = new Set(((propers && propers.missals) || []).map((row) => row.id));
+    const offered = new Map(((propers && propers.missals) || []).map((row) => [row.id, row]));
     const rows = ((file && file.calendars) || []).filter((row) => offered.has(row.calendar));
     // The short name for the control and the edition for the hover, the same
     // two names the propers page shows and out of the same designator registry.
-    return rows.map((row) => ({
-      id: row.calendar,
-      label: T.missalLabel(row, true),
-      edition: row.edition || null,
-      code: row.code || null,
-      commemorates: row.commemorates !== false
-    }));
+    return rows.map((row) => {
+      const properRow = offered.get(row.calendar);
+      return {
+        id: row.calendar,
+        label: T.missalLabel(row, true),
+        edition: row.edition || null,
+        code: row.code || null,
+        commemorates: row.commemorates !== false,
+        structureFile: (properRow && properRow.structure_file) || null
+      };
+    });
   }
 
   // One attempt per file, remembered, including a failure: a missal that cannot

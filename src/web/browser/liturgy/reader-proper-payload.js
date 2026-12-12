@@ -8,9 +8,44 @@
 }(typeof globalThis !== 'undefined' ? globalThis : this, function () {
   const CATALOG_SCHEMA = 'triptych-propers-read-catalog/v1';
   const MASS_SCHEMA = 'triptych-propers-read-mass/v1';
+  const MASS_PACKS_SCHEMA = 'triptych-hash-packs/v1';
+  const DEFAULT_PACK_BUCKETS = 16;
   const ID = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
   const SHA = /^[a-f0-9]{64}$/;
   const DESCRIPTOR_KEYS = ['key', 'name', 'kind', 'season', 'date', 'listing', 'coverage', 'forms'];
+  const UTF8_ENCODER = typeof TextEncoder === 'function' ? new TextEncoder() : null;
+
+  function fnv1a32(text) {
+    const bytes = UTF8_ENCODER ? UTF8_ENCODER.encode(String(text)) : [];
+    let h = 0x811c9dc5;
+    for (let i = 0; i < bytes.length; i += 1) {
+      h ^= bytes[i];
+      h = Math.imul(h, 0x01000193) >>> 0;
+    }
+    return h >>> 0;
+  }
+
+  function bucketName(key, buckets) {
+    const width = Math.max(2, String(buckets - 1).length);
+    return String(fnv1a32(key) % buckets).padStart(width, '0');
+  }
+
+  function validateMassPacks(calendar, packs) {
+    const expectedPrefix = 'structure/propers/mass-packs/' + calendar + '/';
+    if (!object(packs) ||
+        !same(Object.keys(packs).sort(), ['buckets', 'prefix', 'schema', 'suffix']) ||
+        packs.schema !== MASS_PACKS_SCHEMA ||
+        !Number.isInteger(packs.buckets) || packs.buckets < 1 || packs.buckets > 1024 ||
+        packs.prefix !== expectedPrefix ||
+        packs.suffix !== '.json.gz') {
+      fail('mass_packs descriptor is invalid');
+    }
+    return packs;
+  }
+
+  function packPath(calendar, key, packs) {
+    return packs.prefix + bucketName(key, packs.buckets) + packs.suffix;
+  }
 
   function object(value) {
     return value !== null && typeof value === 'object' && !Array.isArray(value);
@@ -100,6 +135,10 @@
     if (structure.schema !== 'triptych-propers-structure/v1' ||
         !ID.test(structure.calendar || '') || !SHA.test(structure.generation || '') ||
         !Array.isArray(structure.masses)) fail('reader index identity is invalid');
+    const packs = Object.prototype.hasOwnProperty.call(structure, 'mass_packs') &&
+      structure.mass_packs !== undefined
+      ? validateMassPacks(structure.calendar, structure.mass_packs)
+      : null;
     const byKey = new Map();
     structure.masses.forEach(function (mass, index) {
       if (!object(mass) || !ID.test(mass.key || '') || byKey.has(mass.key) ||
@@ -109,6 +148,7 @@
       byKey.set(mass.key, index);
     });
     const seen = new Set();
+    const loadedPacks = new Map();
     let pending = references(input.roots, byKey);
     while (pending.length) {
       const keys = pending.filter(function (key) { return !seen.has(key); });
@@ -122,7 +162,34 @@
         if (descriptor.payload !== path) fail('reader index Mass path disagrees with its identity');
         return { key: key, path: path, descriptor: descriptor };
       });
-      const envelopes = requests.length ? yield requests.map(function (one) { return one.path; }) : [];
+      let envelopes;
+      if (packs && requests.length) {
+        const packPaths = [];
+        const seenPaths = new Set();
+        requests.forEach(function (one) {
+          const where = packPath(structure.calendar, one.key, packs);
+          one.packPath = where;
+          if (!loadedPacks.has(where) && !seenPaths.has(where)) {
+            seenPaths.add(where);
+            packPaths.push(where);
+          }
+        });
+        if (packPaths.length) {
+          const fetched = yield packPaths;
+          packPaths.forEach(function (where, index) {
+            const pack = fetched[index];
+            if (!object(pack)) fail('Mass pack payload is not an object: ' + where);
+            loadedPacks.set(where, pack);
+          });
+        }
+        envelopes = requests.map(function (one) {
+          const pack = loadedPacks.get(one.packPath);
+          return object(pack) && Object.prototype.hasOwnProperty.call(pack, one.key)
+            ? pack[one.key] : undefined;
+        });
+      } else {
+        envelopes = requests.length ? yield requests.map(function (one) { return one.path; }) : [];
+      }
       requests.forEach(function (one, index) {
         const envelope = envelopes[index];
         if (!object(envelope) || envelope.schema !== MASS_SCHEMA ||
@@ -155,12 +222,40 @@
   }
 
   function indexPath(calendar, row) {
-    const expected = 'structure/propers/reader/' + calendar + '.json';
+    const expectedPlain = 'structure/propers/reader/' + calendar + '.json';
+    const expectedGz = expectedPlain + '.gz';
     if (!ID.test(calendar || '') || !object(row) || row.id !== calendar ||
-        row.reader_index !== true || row.reader_file !== expected) {
+        row.reader_index !== true ||
+        (row.reader_file !== expectedPlain && row.reader_file !== expectedGz)) {
       fail('the index row has no matching reader file');
     }
     return row.reader_file;
+  }
+
+  function structurePath(calendar, row) {
+    if (!ID.test(calendar || '')) fail('calendar identity is invalid');
+    const plain = 'structure/propers/' + calendar + '.json';
+    const gz = plain + '.gz';
+    if (object(row) && row.id === calendar && row.structure_file !== undefined) {
+      if (row.structure_file !== plain && row.structure_file !== gz) {
+        fail('the index row has no matching structure file');
+      }
+      return row.structure_file;
+    }
+    return plain;
+  }
+
+  function searchPath(calendar, row) {
+    if (!ID.test(calendar || '')) fail('calendar identity is invalid');
+    const plain = 'structure/propers/search/' + calendar + '.json';
+    const gz = plain + '.gz';
+    if (object(row) && row.id === calendar && row.search_file !== undefined) {
+      if (row.search_file !== plain && row.search_file !== gz) {
+        fail('the index row has no matching search file');
+      }
+      return row.search_file;
+    }
+    return plain;
   }
 
   async function loadIndexed(input) {
@@ -170,6 +265,11 @@
     const structure = await input.load(indexPath(input.calendar, input.indexRow));
     if (!structure || structure.calendar !== input.calendar || structure.reader_index !== true) {
       fail('the selected calendar has no matching reader index');
+    }
+    const rowPacks = input.indexRow && input.indexRow.read_payload &&
+      input.indexRow.read_payload.mass_packs;
+    if (rowPacks !== undefined && !same(structure.mass_packs, rowPacks)) {
+      fail('reader index mass_packs disagrees with the index row');
     }
     return hydrate({ structure: structure, roots: input.roots, load: input.load });
   }
@@ -191,9 +291,11 @@
       return one.id === input.missal;
     });
     if (row && row.reader_index) return warm(input.load, indexPath(input.missal, row));
+    const catalogPlain = 'structure/propers/catalog/roman-1962.json';
+    const catalogGz = catalogPlain + '.gz';
     if (input.missal !== 'roman-1962' || input.mode !== 'read' ||
         input.needsOrdinary || !row || !row.read_payload ||
-        row.read_payload.catalog !== 'structure/propers/catalog/roman-1962.json' ||
+        (row.read_payload.catalog !== catalogPlain && row.read_payload.catalog !== catalogGz) ||
         !parsed || !parsed.recognized || (parsed.duplicates || []).length ||
         parsed.recognized.why === '1' ||
         ['mass', 'form', 'territory', 'compare', 'peer-missal'].some(function (key) {
@@ -215,7 +317,7 @@
         (params.has('mode') && params.get('mode') !== 'read') ||
         keys.some(function (key) { return !allowed.has(key); }) ||
         new Set(keys).size !== keys.length) return null;
-    return warm(load, 'structure/propers/reader/roman-1962.json');
+    return warm(load, 'structure/propers/reader/roman-1962.json.gz');
   }
 
   // Hints only warm browser responses. The ordinary loaders remain responsible
@@ -234,7 +336,7 @@
         (params.has('mode') && params.get('mode') !== 'read') ||
         (params.has('ordinary') && params.get('ordinary') !== '0')) return [];
     const paths = ['bibles.json', 'structure/propers/index.json', 'structure/ordinary/index.json',
-      'structure/propers/reader/roman-1962.json'];
+      'structure/propers/reader/roman-1962.json.gz'];
     if (input.entrance === 'day') {
       const date = params.get('date') || '';
       if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) return [];
@@ -246,7 +348,7 @@
       const mass = params.get('mass') || '';
       if (!['seasonal', 'christological', 'marian', 'sanctoral'].includes(params.get('type')) ||
           mass.length > 128 || !ID.test(mass)) return [];
-      paths.push('structure/propers/mass/roman-1962/' + mass + '.json');
+      paths.push('structure/propers/mass-packs/roman-1962/' + bucketName(mass, DEFAULT_PACK_BUCKETS) + '.json.gz');
     }
     try {
       const urls = paths.map(function (path) { return new URL(input.dataPath(path), input.baseURI); });
@@ -298,14 +400,26 @@
     const key = input.massKey;
     const row = input.indexRow;
     const paths = row && row.read_payload;
+    const catalogPlain = 'structure/propers/catalog/' + calendar + '.json';
+    const catalogGz = catalogPlain + '.gz';
+    const hasPacks = object(paths) && Object.prototype.hasOwnProperty.call(paths, 'mass_packs') &&
+      paths.mass_packs !== undefined;
+    const allowedKeys = hasPacks ? ['catalog', 'mass_packs', 'mass_prefix'] : ['catalog', 'mass_prefix'];
     if (!object(row) || row.id !== calendar || !object(paths) ||
-        paths.catalog !== 'structure/propers/catalog/' + calendar + '.json' ||
+        !same(Object.keys(paths).sort(), allowedKeys) ||
+        (paths.catalog !== catalogPlain && paths.catalog !== catalogGz) ||
         paths.mass_prefix !== 'structure/propers/mass/' + calendar + '/') {
       fail('the index row has no matching bounded payload paths');
     }
-    const [catalog, envelope] = await Promise.all([
-      input.load(paths.catalog), input.load(paths.mass_prefix + key + '.json')
+    const packs = hasPacks ? validateMassPacks(calendar, paths.mass_packs) : null;
+    const targetPath = packs ? packPath(calendar, key, packs) : paths.mass_prefix + key + '.json';
+    const [catalog, loadedTarget] = await Promise.all([
+      input.load(paths.catalog), input.load(targetPath)
     ]);
+    const envelope = packs
+      ? (object(loadedTarget) && Object.prototype.hasOwnProperty.call(loadedTarget, key)
+          ? loadedTarget[key] : undefined)
+      : loadedTarget;
     if (!object(catalog) || catalog.schema !== CATALOG_SCHEMA ||
         catalog.calendar !== calendar || !SHA.test(catalog.generation || '') ||
         !object(catalog.structure) || catalog.structure.calendar !== calendar ||
@@ -346,10 +460,11 @@
   }
 
   return Object.freeze({ load: load, hydrate: hydrate, hydrateSync: hydrateSync,
-    loadIndexed: loadIndexed, indexPath: indexPath, dayRoots: dayRoots, references: references,
+    loadIndexed: loadIndexed, indexPath: indexPath, structurePath: structurePath, searchPath: searchPath,
+    bucketName: bucketName, dayRoots: dayRoots, references: references,
     warmDay: warmDay, warmPropers: warmPropers,
     startupHints: startupHints, selfContainedMass: selfContainedMass, framedRequest: framedRequest, framedMass: framedMass,
-    CATALOG_SCHEMA: CATALOG_SCHEMA, MASS_SCHEMA: MASS_SCHEMA });
+    CATALOG_SCHEMA: CATALOG_SCHEMA, MASS_SCHEMA: MASS_SCHEMA, MASS_PACKS_SCHEMA: MASS_PACKS_SCHEMA });
 }));
 
 (function (root) {

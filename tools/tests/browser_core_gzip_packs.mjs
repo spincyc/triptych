@@ -103,3 +103,55 @@ test('meta triptych-data-base configures cross-origin dataBaseUrl with credentia
   assert.deepEqual(structuredClone(await T.loadJSON('index.json')), { v: 1 });
   assert.equal(fetches[0].options.credentials, 'omit');
 });
+
+test('loadChapter reads gzipped book packs when bibles.json declares book-gzip mode', async () => {
+  const pack = gzipSync(Buffer.from(JSON.stringify({
+    schema: 'triptych-bible-book-pack/v1',
+    chapters: {
+      '1': { book: 'Gen', chapter: 1, verses: { '1': 'In the beginning' } },
+      '2': { book: 'Gen', chapter: 2, verses: { '1': 'So the heavens' } },
+    },
+  }), 'utf8'));
+  const { T, fetches } = loadCore({
+    resources: {
+      '../browse/bibles.json': JSON.stringify({
+        chapter_pack_mode: 'book-gzip',
+        bibles: [{ id: 'douay-rheims', numbering: 'vulgate' }],
+      }),
+      '../browse/douay-rheims/books/Gen.json.gz': pack,
+    },
+  });
+  const ch1 = await T.loadChapter('douay-rheims', 'Gen', 1);
+  const ch2 = await T.loadChapter('douay-rheims', 'Gen', 2);
+  const ch9 = await T.loadChapter('douay-rheims', 'Gen', 9);
+  assert.deepEqual(structuredClone(ch1), { ok: true, verses: { '1': 'In the beginning' } });
+  assert.deepEqual(structuredClone(ch2), { ok: true, verses: { '1': 'So the heavens' } });
+  assert.equal(ch9.ok, false);
+  assert.match(ch9.problem, /Gen 9/);
+  // One fetch for bibles.json and only ONE fetch for Gen.json.gz across three chapter reads.
+  assert.deepEqual(fetches.map((item) => item.url), [
+    '../browse/bibles.json',
+    '../browse/douay-rheims/books/Gen.json.gz',
+  ]);
+});
+
+test('loadChapter falls back to per-chapter JSON when chapter_pack_mode is absent', async () => {
+  const { T, fetches } = loadCore({
+    resources: {
+      '../browse/bibles.json': JSON.stringify({
+        bibles: [{ id: 'douay-rheims', numbering: 'vulgate' }],
+      }),
+      '../browse/douay-rheims/chapters/Gen/1.json': JSON.stringify({
+        book: 'Gen', chapter: 1, verses: { '1': 'Legacy chapter' },
+      }),
+    },
+  });
+  const manifest = await T.loadBibles();
+  assert.equal(manifest.ok, true);
+  const ch1 = await T.loadChapter('douay-rheims', 'Gen', 1);
+  assert.deepEqual(structuredClone(ch1), { ok: true, verses: { '1': 'Legacy chapter' } });
+  assert.deepEqual(fetches.map((item) => item.url), [
+    '../browse/bibles.json',
+    '../browse/douay-rheims/chapters/Gen/1.json',
+  ]);
+});

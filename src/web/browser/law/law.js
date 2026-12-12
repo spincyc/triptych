@@ -52,6 +52,7 @@
   let searchShards = null;
   let searchPending = null;
   const fragmentCache = new Map();
+  const unitPackLoader = T.createPackLoader(16);
 
   let currentCanonKey = '';
   let currentUnitId = '';
@@ -76,10 +77,26 @@
     return pending;
   }
 
+  function loadUnit(row, idx) {
+    const packs = idx && idx.unit_packs;
+    if (packs && packs.schema === 'triptych-hash-packs/v1' &&
+        Number.isInteger(packs.buckets) && packs.buckets > 0) {
+      const packPath = packs.prefix + T.bucketName(row.unit, packs.buckets) + packs.suffix;
+      return unitPackLoader.load('structure/act-history/' + packPath).then(function (pack) {
+        if (!pack || !Object.prototype.hasOwnProperty.call(pack, row.unit)) {
+          throw new Error(row.unit + ' was not found in ' + packPath);
+        }
+        return pack[row.unit];
+      });
+    }
+    return loadFragment(row.path || (SLICE + '/unit/' + row.unit + '.json'));
+  }
+
   function loadIndex() {
     if (indexData) return Promise.resolve(indexData);
     if (!indexPending) {
-      indexPending = T.loadJSON(ROOT + '/units.json').then(function (data) {
+      const unitsPath = (spine && spine.units_path) || (SLICE + '/units.json');
+      indexPending = T.loadJSON('structure/act-history/' + unitsPath).then(function (data) {
         indexData = data;
         C.learnGroups(data);
         renderScopeSummary();
@@ -328,7 +345,7 @@
     try {
       const idx = await loadIndex();
       const loaded = await Promise.all(entry.rows.map(function (row) {
-        return loadFragment(row.path).then(function (frag) { return [row.unit, frag]; });
+        return loadUnit(row, idx).then(function (frag) { return [row.unit, frag]; });
       }));
       if (token !== canonToken) return;
 

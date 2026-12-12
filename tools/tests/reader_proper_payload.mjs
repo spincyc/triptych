@@ -1,8 +1,7 @@
 #!/usr/bin/env node
-import { repositoryPath } from './_product_data.cjs';
+import { readProductJSON } from './_product_data.cjs';
 
 import assert from 'node:assert/strict';
-import { readFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import test from 'node:test';
 import { createRequire } from 'node:module';
@@ -15,11 +14,12 @@ const Day = require(resolve(ROOT, 'src/web/browser/liturgy/day-read-payload.js')
 const calendar = 'roman-1962';
 const key = 'last-sunday-after-pentecost';
 const indexPath = 'structure/propers/index.json';
-const catalogPath = 'structure/propers/catalog/roman-1962.json';
-const massPath = 'structure/propers/mass/roman-1962/' + key + '.json';
-const monolithPath = 'structure/propers/roman-1962.json';
-const readerPath = 'structure/propers/reader/roman-1962.json';
-const data = async (path) => JSON.parse(await readFile(repositoryPath(ROOT, 'src/web/data/' + path)));
+const catalogPath = 'structure/propers/catalog/roman-1962.json.gz';
+const massPackPath = 'structure/propers/mass-packs/roman-1962/' + Payload.bucketName(key, 16) + '.json.gz';
+const legacyMassPath = 'structure/propers/mass/roman-1962/' + key + '.json';
+const monolithPath = 'structure/propers/roman-1962.json.gz';
+const readerPath = 'structure/propers/reader/roman-1962.json.gz';
+const data = async (path) => readProductJSON(ROOT, 'src/web/data/' + path);
 const clone = (value) => structuredClone(value);
 const chosen = (index) => index.missals.find((row) => row.id === calendar);
 
@@ -29,16 +29,17 @@ async function fixture() {
   // transport has its own all-calendar hydration and semantic-parity tests.
   index.missals.forEach(row => { delete row.reader_index; delete row.reader_file; });
   const catalog = await data(catalogPath);
-  const envelope = await data(massPath);
-  return { index, catalog, envelope };
+  const pack = await data(massPackPath);
+  return { index, catalog, pack, envelope: pack[key] };
 }
 
 function loadFor(parts, requests) {
   return async (path) => {
     requests.push(path);
-    if (path === catalogPath) return parts.catalog;
-    if (path === massPath) return parts.envelope;
-    if (path === monolithPath) return { fallback: true };
+    if (path === catalogPath || path === 'structure/propers/catalog/roman-1962.json') return parts.catalog;
+    if (path === massPackPath) return parts.pack;
+    if (path === legacyMassPath) return parts.envelope;
+    if (path === monolithPath || path === 'structure/propers/roman-1962.json') return { fallback: true };
     throw new Error('unexpected request ' + path);
   };
 }
@@ -59,7 +60,7 @@ test('generated 1962 payload retains the selected exact Mass and every catalog i
     paths.push(path); return data(path);
   }, indexRow: chosen(index), calendar, massKey: key });
   const full = await data(monolithPath);
-  assert.deepEqual(paths, [catalogPath, massPath]);
+  assert.deepEqual(paths, [catalogPath, massPackPath]);
   assert.equal(partial.masses.length, full.masses.length);
   assert.deepEqual(partial.masses.find((row) => row.key === key),
     full.masses.find((row) => row.key === key));
@@ -79,8 +80,8 @@ test('catalog and selected Mass start together, then validate before rendering',
       return new Promise((resolve) => { pending.set(path, resolve); });
     }
   });
-  assert.deepEqual(requests, [catalogPath, massPath]);
-  pending.get(massPath)(parts.envelope);
+  assert.deepEqual(requests, [catalogPath, massPackPath]);
+  pending.get(massPackPath)(parts.pack);
   pending.get(catalogPath)(parts.catalog);
   const structure = await loaded;
   assert.equal(structure.masses.find((row) => row.key === key).name,
@@ -99,7 +100,7 @@ test('speculative catalog requests stay inside eligible Read state and reuse cac
   input.load = load;
   await Payload.warmDay(input);
   await Day.loadStructure(input);
-  assert.deepEqual(requests, [catalogPath, massPath]);
+  assert.deepEqual(requests, [catalogPath, massPackPath]);
 
   for (const change of [
     (row) => { row.mode = 'missal'; },
@@ -139,12 +140,28 @@ test('untrusted paths, generation, and descriptor identity reject before renderi
   const wrongPath = clone(normal.indexRow);
   wrongPath.read_payload.catalog = '../outside.json';
   await assert.rejects(Payload.load({ ...normal, indexRow: wrongPath }), /bounded payload paths/);
+  const wrongPack = clone(normal.indexRow);
+  wrongPack.read_payload.mass_packs.prefix = 'structure/propers/mass-packs/other/';
+  await assert.rejects(Payload.load({ ...normal, indexRow: wrongPack }), /mass_packs/);
   const broken = clone(parts);
-  broken.envelope.generation = '0'.repeat(64);
+  broken.pack[key].generation = '0'.repeat(64);
   await assert.rejects(Payload.load({ ...normal, load: loadFor(broken, []) }), /Mass envelope/);
-  broken.envelope.generation = parts.envelope.generation;
-  broken.envelope.mass.name = 'Substituted Mass';
+  broken.pack[key].generation = parts.envelope.generation;
+  broken.pack[key].mass.name = 'Substituted Mass';
   await assert.rejects(Payload.load({ ...normal, load: loadFor(broken, []) }), /Mass envelope/);
+
+  // Legacy unpacked catalog + individual mass/<cal>/<key>.json fallback stays supported.
+  const legacyRow = clone(normal.indexRow);
+  legacyRow.read_payload = {
+    catalog: 'structure/propers/catalog/roman-1962.json',
+    mass_prefix: 'structure/propers/mass/roman-1962/'
+  };
+  const legacyRequests = [];
+  const legacyLoaded = await Payload.load({
+    ...normal, indexRow: legacyRow, load: loadFor(parts, legacyRequests)
+  });
+  assert.deepEqual(legacyRequests, ['structure/propers/catalog/roman-1962.json', legacyMassPath]);
+  assert.equal(legacyLoaded.masses.find((row) => row.key === key).name, parts.envelope.mass.name);
 });
 
 test('Day uses only one settled said Read Mass and falls back for unresolved or cross-Mass text', async () => {
@@ -153,7 +170,7 @@ test('Day uses only one settled said Read Mass and falls back for unresolved or 
   const input = dayInput(parts, requests);
   assert.equal(Day.eligibleKey(input), key);
   assert.notEqual((await Day.loadStructure(input)).fallback, true);
-  assert.deepEqual(requests, [catalogPath, massPath]);
+  assert.deepEqual(requests, [catalogPath, massPackPath]);
   for (const change of [
     (row) => { row.mode = 'study'; },
     (row) => { row.parsed.recognized.why = '1'; },
@@ -165,11 +182,11 @@ test('Day uses only one settled said Read Mass and falls back for unresolved or 
     assert.equal(Day.eligibleKey(candidate), null);
   }
   const cross = clone(parts);
-  cross.envelope.mass.takes_from = { mass: 'commune-virginum' };
+  cross.pack[key].mass.takes_from = { mass: 'commune-virginum' };
   // The shared loader first validates descriptor identity; takes_from is outside
   // the descriptor, so Day itself must reject this cross-Mass dependency.
   const fallbackRequests = [];
   const fallback = await Day.loadStructure(dayInput(cross, fallbackRequests));
   assert.deepEqual(fallback, { fallback: true });
-  assert.deepEqual(fallbackRequests, [catalogPath, massPath, monolithPath]);
+  assert.deepEqual(fallbackRequests, [catalogPath, massPackPath, monolithPath]);
 });

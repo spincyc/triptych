@@ -1,16 +1,19 @@
 'use strict';
-const { repositoryPath } = require('./_product_data.cjs');
+const { readProductJSON, repositoryFile } = require('./_product_data.cjs');
 
 // The static gate validates every original candidate and every authored tuple;
 // it does not choose a calendar course or an actual-use path.
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
+const zlib = require('node:zlib');
 const root = path.resolve(__dirname, '../..');
 const S = require(path.join(root, 'src/web/browser/liturgy/ordinary-seating.js'));
-const structurePath = process.env.TRIPTYCH_SOURCE_PATH_STRUCTURE || repositoryPath(root, 'src/web/data/structure/propers/postconciliar.json');
-const structure = JSON.parse(fs.readFileSync(structurePath));
-const ordinary = JSON.parse(fs.readFileSync(repositoryPath(root, 'src/web/data/structure/ordinary/postconciliar.json')));
+const structurePath = process.env.TRIPTYCH_SOURCE_PATH_STRUCTURE || repositoryFile(root, 'src/web/data/structure/propers/postconciliar.json');
+let rawStructure = fs.readFileSync(structurePath);
+if (rawStructure.length >= 2 && rawStructure[0] === 0x1f && rawStructure[1] === 0x8b) rawStructure = zlib.gunzipSync(rawStructure);
+const structure = JSON.parse(rawStructure.toString('utf8'));
+const ordinary = readProductJSON(root, 'src/web/data/structure/ordinary/postconciliar.json');
 const copy = (value) => JSON.parse(JSON.stringify(value));
 const masses = structure.masses.filter((mass) => (mass.proper_source_paths || []).length);
 const records = [];

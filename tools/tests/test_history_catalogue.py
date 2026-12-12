@@ -19,7 +19,7 @@ from urllib.parse import quote
 
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _product_data import browser_data_root
+from _product_data import browser_data_root, data_file, read_json
 
 ROOT = Path(__file__).resolve().parents[2]
 NODE = shutil.which("node")
@@ -76,11 +76,17 @@ const Triptych = {
   loadJSON: async path => {
     calls.push(path);
     if (input.missing) throw Error('HTTP 404');
-    if (path === 'structure/act-history/stage-history.json') {
+    if (path === 'structure/act-history/index.json') {
+      if (Object.hasOwn(input, 'manifest')) return input.manifest;
+      throw Error('HTTP 404');
+    }
+    if (path === 'structure/act-history/stage-history.json' ||
+        path === 'structure/act-history/stage-history.json.gz') {
       if (input.catalogue_only) throw Error('HTTP 404');
       return Object.hasOwn(input, 'stage_data') ? input.stage_data : input.data;
     }
-    if (path === 'structure/act-history/catalogue.json') return input.data;
+    if (path === 'structure/act-history/catalogue.json' ||
+        path === 'structure/act-history/catalogue.json.gz') return input.data;
     if (input.fragments && Object.hasOwn(input.fragments, path)) {
       if (input.defer_native && path.includes('/native-texts/')) return new Promise(resolve=>pending.push(()=>resolve(input.fragments[path])));
       return input.fragments[path];
@@ -433,7 +439,7 @@ class TimelineControllerTests(unittest.TestCase):
         got=self.drive(search="")
         self.assertFalse(got["timelineHidden"])
         self.assertTrue(got["mapHidden"])
-        self.assertEqual(got["calls"],["structure/act-history/stage-history.json"])
+        self.assertEqual(got["calls"],["structure/act-history/index.json","structure/act-history/stage-history.json"])
         self.assertEqual(got["timelineSelection"]["tradition"],"fixture-line")
         self.assertIn("standing rubric is replaced",got["timeline-chart"]["text"])
         self.assertIn("view=map",got["navigation"])
@@ -569,9 +575,9 @@ class TimelineControllerTests(unittest.TestCase):
         for mobile in (False,True):
             with self.subTest(mobile=mobile):
                 closed=self.drive(history,mobile=mobile,fragments=fragments,hash="#stage=second")
-                self.assertEqual(closed["calls"],["structure/act-history/stage-history.json"])
+                self.assertEqual(closed["calls"],["structure/act-history/index.json","structure/act-history/stage-history.json"])
                 got=self.drive(history,mobile=mobile,fragments=fragments,hash="#stage=second",actions=[dict(do="native-text")])
-                self.assertEqual(got["calls"],["structure/act-history/stage-history.json",*fragments])
+                self.assertEqual(got["calls"],["structure/act-history/index.json","structure/act-history/stage-history.json",*fragments])
                 shown=got["timeline-detail"]
                 self.assertEqual([row["text"] for row in shown["nativeTexts"]],[unit["text"] for unit in payload["units"]])
                 self.assertEqual([row["attrs"] for row in shown["nativeTexts"]],
@@ -584,9 +590,14 @@ class TimelineControllerTests(unittest.TestCase):
                 self.assertTrue(any(e["attrs"].get("aria-busy")=="false" for e in shown["elements"]))
 
     def test_retained_1657_canon_links_every_unit_to_its_exact_source_passage(self):
-        payload = json.loads((browser_data_root(ROOT) / 'structure/act-history/native-texts/cistercian-1657-canon.json').read_text())
-        history = json.loads((browser_data_root(ROOT) / 'structure/act-history/catalogue.json').read_text())["stage_history"]
-        path = "structure/act-history/native-texts/cistercian-1657-canon.json"
+        payload = read_json('structure/act-history/native-texts/cistercian-1657-canon.json', ROOT)
+        history = read_json('structure/act-history/catalogue.json', ROOT)["stage_history"]
+        stage = next(s for s in history["stages"] if s["id"] == payload["stage_ids"][0])
+        binding = next(
+            b for b in stage.get("text_projections", [stage])
+            if b.get("text_binding") == payload["adapter_id"]
+        )
+        path = "structure/act-history/" + binding["text_projection_path"]
         for mobile in (False, True):
             with self.subTest(mobile=mobile):
                 shown = self.drive(history, mobile=mobile, hash="#stage=" + payload["stage_ids"][0],
@@ -600,7 +611,16 @@ class TimelineControllerTests(unittest.TestCase):
                     self.assertIn(unit["source_locator"], shown["text"])
                     # The existing destination identifies the very same text artifact,
                     # rather than a title-matched edition or an invented provider URL.
-                    source = json.loads((browser_data_root(ROOT) / 'structure/sources/text' / (unit["source_id"] + ".json")).read_text())
+                    data_root = browser_data_root(ROOT)
+                    legacy_source = data_root / 'structure/sources/text' / (unit["source_id"] + ".json")
+                    if legacy_source.is_file():
+                        source = json.loads(legacy_source.read_text())
+                    else:
+                        from _gzip_packs import bucket_name, read_json_or_gz
+                        sources_index = json.loads((data_root / 'structure/sources/index.json').read_text())
+                        tp = sources_index["text_packs"]
+                        pack_path = data_root / f"{tp['prefix']}{bucket_name(unit['source_id'], tp['buckets'])}{tp['suffix']}"
+                        source = read_json_or_gz(pack_path)[unit["source_id"]]
                     self.assertEqual(unit["text_edition_id"], source["edition_id"])
                     self.assertEqual(unit["source_artifact_id"], source["artifact_id"])
 
@@ -668,14 +688,14 @@ class TimelineControllerTests(unittest.TestCase):
         for mobile in (False, True):
             with self.subTest(mobile=mobile):
                 closed = self.drive(history, mobile=mobile, fragments=fragments, hash="#stage=second")
-                self.assertEqual(["structure/act-history/stage-history.json"], closed["calls"])
+                self.assertEqual(["structure/act-history/index.json", "structure/act-history/stage-history.json"], closed["calls"])
                 self.assertEqual(bindings, [e["attrs"]["data-text-binding"] for e in closed["timeline-detail"]["elements"]
                                             if "data-text-binding" in e["attrs"]])
                 for payload in payloads:
                     self.assertIn("Read available source text: " + payload["title"], closed["timeline-detail"]["text"])
                 only_second = self.drive(history, mobile=mobile, fragments=fragments, hash="#stage=second",
                                          actions=[dict(do="native-text", binding=bindings[1])])
-                self.assertEqual(["structure/act-history/stage-history.json", list(fragments)[1]], only_second["calls"])
+                self.assertEqual(["structure/act-history/index.json", "structure/act-history/stage-history.json", list(fragments)[1]], only_second["calls"])
                 self.assertEqual([u["text"] for u in payloads[1]["units"]],
                                  [u["text"] for u in only_second["timeline-detail"]["nativeTexts"]])
                 both = self.drive(history, mobile=mobile, fragments=fragments, hash="#stage=second",
@@ -700,7 +720,7 @@ class TimelineControllerTests(unittest.TestCase):
                 elif defect == "title": stage["text_projections"][1]["title"] = ""
                 else: stage["text_coverage"] = "complete"
                 got = self.drive(changed, fragments=fragments, hash="#stage=second")
-                self.assertEqual(["structure/act-history/stage-history.json"], got["calls"])
+                self.assertEqual(["structure/act-history/index.json", "structure/act-history/stage-history.json"], got["calls"])
                 self.assertEqual([], got["timeline-detail"]["nativeTexts"])
                 self.assertIn("invalid routing metadata", got["timeline-detail"]["text"])
 
@@ -789,8 +809,29 @@ class TimelineControllerTests(unittest.TestCase):
         history,fragments=native_reading_fixture()
         history["stages"][1]["text_projection_path"]="../../unreviewed.json"
         got=self.drive(history,fragments=fragments,hash="#stage=second")
-        self.assertEqual(got["calls"],["structure/act-history/stage-history.json"])
+        self.assertEqual(got["calls"],["structure/act-history/index.json","structure/act-history/stage-history.json"])
         self.assertIn("invalid routing metadata",got["timeline-detail"]["text"])
+
+    def test_gzip_manifest_and_gzip_native_and_comparison_paths_are_accepted(self):
+        history, fragments = native_reading_fixture()
+        old_key = next(iter(fragments))
+        gz_key = old_key + ".gz"
+        history["stages"][1]["text_projection_path"] += ".gz"
+        gz_fragments = {gz_key: fragments[old_key]}
+        manifest = {"default": "latin-missal", "slices": [],
+                    "catalogue_path": "catalogue.json.gz",
+                    "stage_history_path": "stage-history.json.gz"}
+        got = self.drive(history, manifest=manifest, fragments=gz_fragments,
+                         hash="#stage=second", actions=[dict(do="native-text")])
+        self.assertEqual(got["calls"], ["structure/act-history/index.json",
+                                        "structure/act-history/stage-history.json.gz", gz_key])
+        self.assertTrue(got["timeline-detail"]["nativeTexts"])
+        # Unsafe .json.gz paths remain refused.
+        history["stages"][1]["text_projection_path"] = "../../unreviewed.json.gz"
+        refused = self.drive(history, manifest=manifest, fragments=gz_fragments, hash="#stage=second")
+        self.assertEqual(refused["calls"], ["structure/act-history/index.json",
+                                            "structure/act-history/stage-history.json.gz"])
+        self.assertIn("invalid routing metadata", refused["timeline-detail"]["text"])
 
     def test_selecting_state_reveals_change_loci_witness_and_independent_text_status(self):
         got=self.drive(actions=[dict(do="stage",id="second")])
@@ -977,8 +1018,7 @@ class TimelineControllerTests(unittest.TestCase):
         self.assertIn("C001 · pp. 2–3"," ".join(node["changeLines"]))
 
     def test_projected_stage_comparisons_load_actual_source_payloads_only_when_opened(self):
-        path=browser_data_root(ROOT) / 'structure/act-history/catalogue.json'
-        data=json.loads(path.read_text())
+        data=read_json('structure/act-history/catalogue.json', ROOT)
         history=data.get("stage_history")
         if not history:
             self.skipTest("stage projection has not been generated")
@@ -988,13 +1028,13 @@ class TimelineControllerTests(unittest.TestCase):
             for index,identifier in enumerate(transition["comparison_ids"]):
                 with self.subTest(transition=transition["id"],comparison=identifier):
                     row=comparisons[identifier]
-                    payload=json.loads((path.parent / row["projection_path"]).read_text())
+                    payload=read_json("structure/act-history/" + row["projection_path"], ROOT)
                     fragment="structure/act-history/"+row["projection_path"]
                     options=dict(data=data,hash="#transition="+transition["id"],fragments={fragment:payload})
                     closed=self.drive(history,**options)
-                    self.assertEqual(closed["calls"],["structure/act-history/stage-history.json"])
+                    self.assertEqual(closed["calls"],["structure/act-history/index.json","structure/act-history/stage-history.json"])
                     opened=self.drive(history,**options,actions=[dict(do="stage-comparison",index=index)])
-                    self.assertEqual(opened["calls"],["structure/act-history/stage-history.json",fragment])
+                    self.assertEqual(opened["calls"],["structure/act-history/index.json","structure/act-history/stage-history.json",fragment])
                     self.assertEqual(opened["timeline-detail"]["texts"],
                                      [payload["left"]["joined_source_text"],payload["right"]["joined_source_text"]])
                     self.assertIn(payload["unified_diff"],opened["timeline-detail"]["text"])
@@ -1003,7 +1043,7 @@ class TimelineControllerTests(unittest.TestCase):
 
     def test_timeline_falls_back_to_catalogue_when_stage_history_slice_is_absent(self):
         got=self.drive(catalogue_only=True,search="")
-        self.assertEqual(got["calls"],["structure/act-history/stage-history.json","structure/act-history/catalogue.json"])
+        self.assertEqual(got["calls"],["structure/act-history/index.json","structure/act-history/stage-history.json","structure/act-history/catalogue.json"])
         self.assertFalse(got["timelineHidden"])
         self.assertEqual(got["timelineSelection"]["tradition"],"fixture-line")
         self.assertIn("standing rubric is replaced",got["timeline-chart"]["text"])
@@ -1056,7 +1096,7 @@ class TimelineControllerTests(unittest.TestCase):
             {**data, "scope_ref": data.get("scope_ref", "fixture-scope"), "counts": data.get("counts", {})}
         )
         got_timeline = self.drive(data["stage_history"], data=data, stage_data=thin_stage, hash="#stage=second")
-        self.assertEqual(got_timeline["calls"], ["structure/act-history/stage-history.json"])
+        self.assertEqual(got_timeline["calls"], ["structure/act-history/index.json", "structure/act-history/stage-history.json"])
         self.assertIn("Elsewhere in Triptych", got_timeline["timeline-detail"]["text"])
         self.assertTrue(any(link["href"] == "../sources/#edition=edition.fixture.1210" for link in got_timeline["timeline-detail"]["links"]))
         self.assertTrue(any(link["href"] == "../liturgy/day.html#missal=roman-1962" for link in got_timeline["timeline-detail"]["links"]))
@@ -1077,7 +1117,7 @@ class CatalogueControllerTests(unittest.TestCase):
 
     def test_catalogue_fetches_only_its_projection_and_preserves_date_uncertainty(self):
         got = self.drive()
-        self.assertEqual(got["calls"], ["structure/act-history/catalogue.json"])
+        self.assertEqual(got["calls"], ["structure/act-history/index.json", "structure/act-history/catalogue.json"])
         self.assertTrue(got["mapHidden"])
         self.assertFalse(got["catalogueHidden"])
         self.assertIn("Undated or unresolved (1)", got["catalogue-results"]["text"])
@@ -1124,7 +1164,7 @@ class CatalogueControllerTests(unittest.TestCase):
                 self.assertEqual(1, sum(link["href"] == route for link in links))
                 self.assertTrue(any(link["text"] == "Open edition in the Source Library" for link in links))
                 self.assertTrue(any(link["href"] == row["sources"][0]["url"] for link in links))
-                self.assertEqual(["structure/act-history/catalogue.json"], got["calls"])
+                self.assertEqual(["structure/act-history/index.json", "structure/act-history/catalogue.json"], got["calls"])
 
     def test_source_library_route_requires_exact_type_identity_and_same_site_path(self):
         identifier = "edition.armenian-fixture.venice-1823"
@@ -1215,7 +1255,7 @@ class CatalogueControllerTests(unittest.TestCase):
     def test_overview_shows_typed_connection_evidence_and_undated_donor_without_admitting_station(self):
         data, fragments = self.relationship_fixture()
         got = self.drive(data, search="?view=overview&data=fixture", fragments=fragments)
-        self.assertEqual(got["calls"], ["structure/act-history/catalogue.json"])
+        self.assertEqual(got["calls"], ["structure/act-history/index.json", "structure/act-history/catalogue.json"])
         self.assertFalse(got["history-overview"]["hidden"])
         text = got["overview-connections"]["text"]
         for term in ["Borrowing", "sourced", "Only the named prayer", "donor edition is not established",
@@ -1230,7 +1270,7 @@ class CatalogueControllerTests(unittest.TestCase):
         self.assertIn("not a census of rites", got["tally"]["text"])
         loaded = self.drive(data, search="?view=overview", fragments=fragments,
                             actions=[{"do": "relationship-comparison"}])
-        self.assertEqual(loaded["calls"], ["structure/act-history/catalogue.json", *fragments])
+        self.assertEqual(loaded["calls"], ["structure/act-history/index.json", "structure/act-history/catalogue.json", *fragments])
         self.assertIn("First wording.", loaded["overview-connections"]["text"])
 
     def test_connected_network_retains_triangle_local_links_direction_and_uncertainty(self):
@@ -1320,20 +1360,20 @@ class CatalogueControllerTests(unittest.TestCase):
                 self.assertEqual(got["overview-connections"]["text"], "")
 
     def test_generated_catalogue_obeys_the_browser_contract_when_present(self):
-        path = browser_data_root(ROOT) / 'structure/act-history/catalogue.json'
+        path = data_file('structure/act-history/catalogue.json', ROOT)
         if not path.exists():
             self.skipTest("catalogue projection has not been generated")
-        data = json.loads(path.read_text())
+        data = read_json('structure/act-history/catalogue.json', ROOT)
         got = self.drive(data)
         self.assertIn(f'{len(data["entries"])} of {len(data["entries"])}', got["catalogue-status"]["text"])
 
     def test_comparison_fetch_is_lazy_and_displays_exact_text_and_owning_diff(self):
         data, fragments = comparison_fixture()
         unopened = self.drive(data, fragments=fragments)
-        self.assertEqual(unopened["calls"], ["structure/act-history/catalogue.json"])
+        self.assertEqual(unopened["calls"], ["structure/act-history/index.json", "structure/act-history/catalogue.json"])
         self.assertIn("does not date its introduction", unopened["catalogue-comparison-list"]["text"])
         got = self.drive(data, fragments=fragments, actions=[{"do": "comparison"}, {"do": "comparison"}])
-        self.assertEqual(got["calls"], ["structure/act-history/catalogue.json", *fragments])
+        self.assertEqual(got["calls"], ["structure/act-history/index.json", "structure/act-history/catalogue.json", *fragments])
         self.assertEqual(got["catalogue-comparison-list"]["texts"], ["First wording.", "Second wording."])
         for term in ["--- left\n+++ right", "ninth century", "1915", "1861", "source.left-1", "source.right-2",
                      "2 source units", "Publication basis", "does not date its introduction",
@@ -1369,8 +1409,23 @@ class CatalogueControllerTests(unittest.TestCase):
         self.assertEqual(got["catalogue-comparison-list"]["texts"], [])
         data["comparisons"][0]["projection_path"] = "../../private.json"
         got = self.drive(data, fragments=fragments)
-        self.assertEqual(got["calls"], ["structure/act-history/catalogue.json"])
+        self.assertEqual(got["calls"], ["structure/act-history/index.json", "structure/act-history/catalogue.json"])
         self.assertIn("invalid metadata", got["catalogue-comparison-list"]["text"])
+
+    def test_catalogue_accepts_manifest_gz_catalogue_and_gz_comparison_paths(self):
+        data, fragments = self.relationship_fixture()
+        old_key = next(iter(fragments))
+        gz_key = old_key + ".gz"
+        data["comparisons"][0]["projection_path"] += ".gz"
+        data["relationships"][0]["comparison_links"][0]["projection_path"] += ".gz"
+        manifest = {"default": "latin-missal", "slices": [],
+                    "catalogue_path": "catalogue.json.gz",
+                    "stage_history_path": "stage-history.json.gz"}
+        got = self.drive(data, manifest=manifest, fragments={gz_key: fragments[old_key]},
+                         actions=[{"do": "comparison"}])
+        self.assertEqual(got["calls"], ["structure/act-history/index.json",
+                                        "structure/act-history/catalogue.json.gz", gz_key])
+        self.assertEqual(got["catalogue-comparison-list"]["texts"], ["First wording.", "Second wording."])
 
     def test_comparison_text_and_diff_are_text_nodes(self):
         data, fragments = comparison_fixture()
@@ -1383,15 +1438,15 @@ class CatalogueControllerTests(unittest.TestCase):
         self.assertNotIn("img", got["catalogue-comparison-list"]["tags"])
 
     def test_generated_comparisons_match_declared_members_and_display_exact_bodies(self):
-        path = browser_data_root(ROOT) / 'structure/act-history/catalogue.json'
+        path = data_file('structure/act-history/catalogue.json', ROOT)
         if not path.exists():
             self.skipTest("catalogue projection has not been generated")
-        data = json.loads(path.read_text())
+        data = read_json('structure/act-history/catalogue.json', ROOT)
         if not data.get("comparisons"):
             self.skipTest("no comparisons have been generated")
         for row in data["comparisons"]:
             with self.subTest(comparison=row["id"]):
-                payload = json.loads((path.parent / row["projection_path"]).read_text())
+                payload = read_json("structure/act-history/" + row["projection_path"], ROOT)
                 isolated = {**data, "comparisons": [row]}
                 got = self.drive(isolated, fragments={"structure/act-history/" + row["projection_path"]: payload},
                                  actions=[{"do": "comparison"}])
@@ -1406,7 +1461,7 @@ class CatalogueBrowserTests(unittest.TestCase):
     def test_narrow_keyboard_selection_and_forced_colors(self):
         from tools.tests import test_browser_truthfulness as browser
 
-        self.assertTrue((browser_data_root(ROOT) / 'structure/act-history/catalogue.json').exists(),
+        self.assertTrue(data_file('structure/act-history/catalogue.json', ROOT).exists(),
                         "generate the catalogue before running real-browser acceptance")
         marker = "      } else {\n        throw new Error('unknown act: ' + act.do);"
         self.assertEqual(browser.HARNESS.count(marker), 1)
@@ -1471,9 +1526,8 @@ class CatalogueBrowserTests(unittest.TestCase):
         self.assertEqual(got["returned"]["focus"], "catalogue-title")
         self.assertTrue(got["returned"]["forced"])
         self.assertFalse(got["returned"]["overflow"])
-        catalogue_path = browser_data_root(ROOT) / 'structure/act-history/catalogue.json'
-        declaration = json.loads(catalogue_path.read_text())["comparisons"][0]
-        payload = json.loads((catalogue_path.parent / declaration["projection_path"]).read_text())
+        declaration = read_json('structure/act-history/catalogue.json', ROOT)["comparisons"][0]
+        payload = read_json("structure/act-history/" + declaration["projection_path"], ROOT)
         self.assertEqual(got["comparison"]["texts"], [payload["left"]["joined_source_text"], payload["right"]["joined_source_text"]])
         self.assertEqual(got["comparison"]["caveat"], payload["apparatus_caveat"])
         self.assertFalse(got["comparison"]["overflow"])

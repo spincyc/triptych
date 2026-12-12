@@ -173,7 +173,7 @@ class Rg110Diagnostic(unittest.TestCase):
 
     def test_reader_requires_explicit_raw_selection_and_preserves_each_prayer_body(self):
         harness = r"""
-const productFixturePath = file => require(require('path').join(process.argv[1], 'tools/tests/_product_data.cjs')).repositoryPath(process.argv[1], file);
+const readProductJSON = file => require(require('path').join(process.argv[1], 'tools/tests/_product_data.cjs')).readProductJSON(process.argv[1], file);
 
 const fs = require('fs');
 const crypto = require('crypto');
@@ -182,7 +182,7 @@ let raw = '';
 process.stdin.on('data', one => raw += one);
 process.stdin.on('end', () => {
   const derived = JSON.parse(raw);
-  const structure = JSON.parse(fs.readFileSync(productFixturePath(process.argv[1] + '/src/web/data/structure/propers/roman-1962.json')));
+  const structure = readProductJSON(process.argv[1] + '/src/web/data/structure/propers/roman-1962.json');
   const fixture = JSON.parse(fs.readFileSync(process.argv[1] + '/tools/tests/fixtures/liturgy-reader-state/v1/day-roman-1962-2026-08-02.json'));
   const request = fixture.requested;
   request.civilDate = derived.date;

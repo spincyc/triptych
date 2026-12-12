@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-import { browserDataRoot, repositoryPath } from './_product_data.cjs';
+import { browserDataRoot, readProductJSON, repositoryPath } from './_product_data.cjs';
 
 /* Real-Chromium interaction, race, reflow, parity, and review gates for W3. */
 
@@ -7,12 +7,17 @@ import assert from 'node:assert/strict';
 import { spawn } from 'node:child_process';
 import { createServer } from 'node:http';
 import { mkdir, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
+import { createRequire } from 'node:module';
 import { tmpdir } from 'node:os';
 import { extname, resolve, sep } from 'node:path';
 import process from 'node:process';
+import { gunzipSync, gzipSync } from 'node:zlib';
 import { refreshCoverage, readerTools, fixtureRequest, verifyRealWitnesses, allSoulsEnglishRoles } from './reader_coverage_fixture.mjs';
 
+const require = createRequire(import.meta.url);
 const ROOT = resolve(process.env.TRIPTYCH_REVIEW_ROOT || resolve(import.meta.dirname, '../..'));
+const Payload = require(resolve(ROOT, 'src/web/browser/liturgy/reader-proper-payload.js'));
+const romanPack = (mass) => 'structure/propers/mass-packs/roman-1962/' + Payload.bucketName(mass, 16) + '.json.gz';
 const CANDIDATE = '/src/web/browser/liturgy/propers-reader.html';
 const CURRENT = '/src/web/browser/liturgy/index.html';
 const SOURCE_ONLY = process.env.TRIPTYCH_SOURCE_ONLY === '1';
@@ -153,11 +158,13 @@ function server() {
       const corrupt = relative.startsWith(DATA.slice(1) + '-failure/');
       if (corrupt) {
         relative = relative.replace(DATA.slice(1) + '-failure/', DATA.slice(1) + '/');
-        if (relative.endsWith('/structure/propers/reader/roman-1962.json')) {
+        if (relative.endsWith('/structure/propers/reader/roman-1962.json') ||
+            relative.endsWith('/structure/propers/reader/roman-1962.json.gz')) {
           response.writeHead(200, { 'content-type': 'application/json', 'cache-control': 'no-store' });
           response.end('{"schema":"invalid"}'); return;
         }
-        if (relative.endsWith('/structure/propers/roman-1962.json')) {
+        if (relative.endsWith('/structure/propers/roman-1962.json') ||
+            relative.endsWith('/structure/propers/roman-1962.json.gz')) {
           response.writeHead(200, { 'content-type': 'application/json', 'cache-control': 'no-store' });
           response.end('{'); return;
         }
@@ -187,20 +194,25 @@ function server() {
       if (SOURCE_ONLY && /^src\/web\/data\/[^/]+\/chapters\//.test(relative)) {
         relative = relative.replace(/^src\/web\/data\//, 'src/sources/bibles/');
       }
-      if (SOURCE_ONLY && /^src\/web\/data\/structure\/propers\/[^/]+\.json$/.test(relative)) {
+      if (SOURCE_ONLY && /^src\/web\/data\/structure\/propers\/[^/]+\.json(?:\.gz)?$/.test(relative)) {
         relative = relative.replace('src/web/data/structure/propers', SOURCE_PROPERS);
       }
       const file = resolve(ROOT, relative || 'README.md');
       if (file !== ROOT && !file.startsWith(ROOT + sep)) throw new Error('outside root');
       let body = await readFile(repositoryPath(ROOT, file));
-      if (cycleUntranslated && relative.endsWith('/structure/propers/postconciliar.json')) {
-        body = Buffer.from(JSON.stringify(withCycleUntranslated(body.toString('utf8'))));
+      const unwrap = (buf) => (buf.length >= 2 && buf[0] === 0x1f && buf[1] === 0x8b ? gunzipSync(buf) : buf).toString('utf8');
+      const wrap = (text) => relative.endsWith('.gz') ? gzipSync(Buffer.from(text)) : Buffer.from(text);
+      if (cycleUntranslated && (relative.endsWith('/structure/propers/postconciliar.json') ||
+          relative.endsWith('/structure/propers/postconciliar.json.gz'))) {
+        body = wrap(JSON.stringify(withCycleUntranslated(unwrap(body))));
       }
-      if (noWitness && relative.endsWith('/structure/propers/roman-1962.json')) {
-        body = Buffer.from(JSON.stringify(withoutWitness(body.toString('utf8'))));
+      if (noWitness && (relative.endsWith('/structure/propers/roman-1962.json') ||
+          relative.endsWith('/structure/propers/roman-1962.json.gz'))) {
+        body = wrap(JSON.stringify(withoutWitness(unwrap(body))));
       }
-      if (collectUntranslated && relative.endsWith('/structure/propers/roman-1962.json')) {
-        body = Buffer.from(JSON.stringify(withoutWitness(body.toString('utf8'), ['Collect'], 'trinity')));
+      if (collectUntranslated && (relative.endsWith('/structure/propers/roman-1962.json') ||
+          relative.endsWith('/structure/propers/roman-1962.json.gz'))) {
+        body = wrap(JSON.stringify(withoutWitness(unwrap(body), ['Collect'], 'trinity')));
       }
       if ((cycleUntranslated || noWitness || collectUntranslated || legacySplit) &&
           relative.endsWith('/structure/propers/index.json')) {
@@ -209,6 +221,11 @@ function server() {
         delete edition.reader_index;
         if (!legacySplit) delete edition.read_payload;
         body = Buffer.from(JSON.stringify(index));
+      }
+      if ((badSplit || legacySplit) && /\/structure\/propers\/mass-packs\/roman-1962\/[^/]+\.json\.gz$/.test(relative)) {
+        const pack = JSON.parse(unwrap(body));
+        for (const envelope of Object.values(pack)) envelope.generation = '0'.repeat(64);
+        body = wrap(JSON.stringify(pack));
       }
       if ((badSplit || legacySplit) && /\/structure\/propers\/mass\/roman-1962\/[^/]+\.json$/.test(relative)) {
         const envelope = JSON.parse(body);
@@ -519,7 +536,8 @@ async function snapshot(cdp) {
 // contract rather than against a fixed count (C2).
 async function latinExactIncomplete(cdp, calendar, debug = 'propersReaderDebug') {
   return evaluate(cdp, `(async () => {
-    const structure = await window.Triptych.loadJSON('structure/propers/${calendar}.json');
+    const idx = await window.Triptych.loadJSON('structure/propers/index.json');
+    const structure = await window.Triptych.loadJSON((idx.missals.find(r => r.id === '${calendar}')?.structure_file) || 'structure/propers/${calendar}.json');
     const report = window.Triptych.summarizeCoverage(
       window.Triptych.selectedCoverageUnits(window[${JSON.stringify(debug)}].semantic, structure));
     const row = report.languages.find(one => one.lang === 'la');
@@ -533,7 +551,8 @@ async function latinExactIncomplete(cdp, calendar, debug = 'propersReaderDebug')
 async function bibleClaimAudit(cdp, debug, calendar) {
   return evaluate(cdp, `(async () => {
     const T = window.Triptych;
-    const structure = await T.loadJSON('structure/propers/${calendar}.json');
+    const idx = await T.loadJSON('structure/propers/index.json');
+    const structure = await T.loadJSON((idx.missals.find(r => r.id === '${calendar}')?.structure_file) || 'structure/propers/${calendar}.json');
     const events = [];
     (window[${JSON.stringify(debug)}].semantic.events || []).forEach(row => {
       if (row.kind === 'proper') events.push(row);
@@ -594,7 +613,8 @@ function assertBibleClaims(rows, label) {
 async function textStructureAudit(cdp, calendar, massKey) {
   return evaluate(cdp, `(async () => {
     const T = window.Triptych;
-    const structure = await T.loadJSON('structure/propers/${calendar}.json');
+    const idx = await T.loadJSON('structure/propers/index.json');
+    const structure = await T.loadJSON((idx.missals.find(r => r.id === '${calendar}')?.structure_file) || 'structure/propers/${calendar}.json');
     const mass = structure.masses.find(row => row.key === ${JSON.stringify(massKey)});
     const clean = text => String(text || '').replace(/\\s+/g, ' ').trim();
     const shown = node => {
@@ -719,7 +739,8 @@ function assertCopied(row, label) {
 async function mixedClaimAudit(cdp, calendar, massKey) {
   return evaluate(cdp, `(async () => {
     const T = window.Triptych;
-    const structure = await T.loadJSON('structure/propers/${calendar}.json');
+    const idx = await T.loadJSON('structure/propers/index.json');
+    const structure = await T.loadJSON((idx.missals.find(r => r.id === '${calendar}')?.structure_file) || 'structure/propers/${calendar}.json');
     const bibles = await T.loadJSON('bibles.json');
     const wanted = new URLSearchParams(location.hash.slice(1)).get('bible');
     const bible = bibles.bibles.find(row => row.id === wanted);
@@ -818,9 +839,9 @@ async function assertions(cdp, base) {
   await check('valid deep link uses the shared calm shell and reports typed material coverage', async () => {
     const value = await snapshot(cdp);
     const splitLoads = await evaluate(cdp, 'propersReaderDebug.loads');
-    assert.equal(splitLoads['structure/propers/reader/roman-1962.json'], 1);
-    assert.equal(splitLoads['structure/propers/mass/roman-1962/advent-1.json'], 1);
-    assert.equal(splitLoads['structure/propers/roman-1962.json'] || 0, 0);
+    assert.equal(splitLoads['structure/propers/reader/roman-1962.json.gz'], 1);
+    assert.equal(splitLoads[romanPack('advent-1')], 1);
+    assert.equal(splitLoads['structure/propers/roman-1962.json.gz'] || 0, 0);
     assert.equal(value.title, 'First Sunday of Advent', JSON.stringify(value));
     assert.equal(value.outcome, 'ready');
     // Held bodies do not establish target fidelity or exact Scripture wording.
@@ -855,11 +876,11 @@ async function assertions(cdp, base) {
       candidateResourceCount: measured.resources.length,
       duplicateResources,
       manifestRequests: measured.resources.filter(row => /\/(bibles|index)\.json$/.test(row)).length,
-      properStructureRequests: measured.resources.filter(row => /\/structure\/propers\/(?!index)[^/]+\.json$/.test(row)).length,
+      properStructureRequests: measured.resources.filter(row => /\/structure\/propers\/(?!index)[^/]+\.json(?:\.gz)?$/.test(row)).length,
       properFragmentRequests: measured.resources.filter(row => /\/chapters\//.test(row)).length,
       initializationLayoutShift: measured.layoutShift,
       detailsLazy: measured.detailsBuilds === 0,
-      selectedStructureLoadCount: measured.loadCounts['structure/propers/roman-1962.json']
+      selectedStructureLoadCount: measured.loadCounts['structure/propers/roman-1962.json.gz']
     };
 
     // Claret's own Collect and the two Common prayers now have public Latin.
@@ -877,7 +898,7 @@ async function assertions(cdp, base) {
   await check('Proper search loads only on demand and links a titled incipit to its exact edition', async () => {
     await candidate(cdp, base, STATES.roman);
     assert.equal(await evaluate(cdp,
-      `propersReaderDebug.loads['structure/propers/search/roman-1962.json'] || 0`), 0);
+      `propersReaderDebug.loads['structure/propers/search/roman-1962.json.gz'] || 0`), 0);
     await click(cdp, '[data-reader-action="browse"]');
     await evaluate(cdp, `(() => {
       document.querySelector('#proper-search-input').value = 'Spiritus Domini';
@@ -889,7 +910,7 @@ async function assertions(cdp, base) {
       status: document.querySelector('#proper-search-status').textContent,
       first: document.querySelector('.proper-search-results li').textContent,
       href: document.querySelector('.proper-search-results a').href,
-      loads: propersReaderDebug.loads['structure/propers/search/roman-1962.json']
+      loads: propersReaderDebug.loads['structure/propers/search/roman-1962.json.gz']
     }))()`);
     assert.match(found.status, /1962 typical edition/);
     assert.match(found.first, /Spiritus Domini/);
@@ -1180,7 +1201,8 @@ async function assertions(cdp, base) {
     assert.match(value.source, /Triptych, study translation from public-domain Latin · Rights: Project Created/);
     const row = await evaluate(cdp, `(async () => {
       const T = window.Triptych;
-      const structure = await T.loadJSON('structure/propers/postconciliar.json');
+      const idx = await T.loadJSON('structure/propers/index.json');
+      const structure = await T.loadJSON((idx.missals.find(r => r.id === 'postconciliar')?.structure_file) || 'structure/propers/postconciliar.json');
       const event = propersReaderDebug.semantic.events.find(one =>
         one.kind === 'proper' && one.editionSlotLabel === 'Prayer over the Offerings');
       if (!event) throw new Error('Prayer over the Offerings semantic event is absent');
@@ -1449,9 +1471,9 @@ async function assertions(cdp, base) {
       assert.equal(value.outcome, 'ready');
       assert.equal(value.semantic.resolved.formulary, mass);
       assert.equal(value.semantic.resolved.form, form);
-      assert.equal(value.loads['structure/propers/reader/roman-1962.json'], 1);
-      assert.equal(value.loads[`structure/propers/mass/roman-1962/${mass}.json`], 1);
-      assert.equal(value.loads['structure/propers/roman-1962.json'] || 0, 0);
+      assert.equal(value.loads['structure/propers/reader/roman-1962.json.gz'], 1);
+      assert.equal(value.loads[romanPack(mass)], 1);
+      assert.equal(value.loads['structure/propers/roman-1962.json.gz'] || 0, 0);
       assert.deepEqual(value.dom, value.semantic.events.map(row => row.id));
       if (route === STATES.englishWitness) {
         assert.equal(value.state.languages.translationWitness, MULTIPLE_TRANSLATION_WITNESS);
@@ -1468,7 +1490,7 @@ async function assertions(cdp, base) {
     assert.equal(rejected.texts.length, 0);
     assert.ok(rejected.error.some(row => row.code === 'candidate-load' &&
       /Mass envelope disagrees with its reader index descriptor: advent-1/.test(row.message)));
-    assert.equal(await evaluate(cdp, "propersReaderDebug.loads['structure/propers/roman-1962.json'] || 0"), 0);
+    assert.equal(await evaluate(cdp, "propersReaderDebug.loads['structure/propers/roman-1962.json.gz'] || 0"), 0);
     await candidate(cdp, base, STATES.roman, LEGACY_BAD_SPLIT_DATA);
     const fallback = await snapshot(cdp);
     const loads = await evaluate(cdp, 'propersReaderDebug.loads');
@@ -1476,9 +1498,9 @@ async function assertions(cdp, base) {
     assert.deepEqual(fallback.semantic, baseline.semantic);
     assert.deepEqual(fallback.texts, baseline.texts);
     assert.equal(fallback.notice, baseline.notice);
-    assert.equal(loads['structure/propers/catalog/roman-1962.json'], 1);
-    assert.equal(loads['structure/propers/mass/roman-1962/advent-1.json'], 1);
-    assert.equal(loads['structure/propers/roman-1962.json'], 1);
+    assert.equal(loads['structure/propers/catalog/roman-1962.json.gz'], 1);
+    assert.equal(loads[romanPack('advent-1')], 1);
+    assert.equal(loads['structure/propers/roman-1962.json.gz'], 1);
   });
 
   await check('C6 each mode loads the selected Mass and its declared source dependencies from the reader index', async () => {
@@ -1489,9 +1511,9 @@ async function assertions(cdp, base) {
     assert.equal(missal.outcome, 'ready');
     assert.equal(missal.state.requestedMode, 'missal');
     assert.equal(missal.state.options.ordinary, true);
-    assert.equal(missal.loads['structure/propers/reader/roman-1962.json'], 1);
-    assert.equal(missal.loads['structure/propers/mass/roman-1962/trinity.json'], 1);
-    assert.equal(missal.loads['structure/propers/roman-1962.json'] || 0, 0);
+    assert.equal(missal.loads['structure/propers/reader/roman-1962.json.gz'], 1);
+    assert.equal(missal.loads[romanPack('trinity')], 1);
+    assert.equal(missal.loads['structure/propers/roman-1962.json.gz'] || 0, 0);
     assert.equal(missal.loads['structure/ordinary/roman-1962.json'], 1);
     assert.ok(missal.ordinary > 0);
     const cases = [
@@ -1510,13 +1532,13 @@ async function assertions(cdp, base) {
       const value = await evaluate(cdp, `({ outcome: propersReaderDebug.outcome,
         loads: propersReaderDebug.loads })`);
       assert.equal(value.outcome, outcome);
-      assert.equal(value.loads['structure/propers/reader/roman-1962.json'], 1);
-      assert.equal(value.loads['structure/propers/roman-1962.json'] || 0, 0);
+      assert.equal(value.loads['structure/propers/reader/roman-1962.json.gz'], 1);
+      assert.equal(value.loads['structure/propers/roman-1962.json.gz'] || 0, 0);
       const mass = new URLSearchParams(route.slice(1)).get('mass');
       const owners = mass ? [mass] : [];
       if (mass === 'comm-s-telesphori-papae-martyris') owners.push('commune-summorum-pontificum');
-      const paths = Object.keys(value.loads).filter(path => path.startsWith('structure/propers/mass/'));
-      assert.deepEqual(paths.sort(), owners.map(key => 'structure/propers/mass/roman-1962/' + key + '.json').sort());
+      const paths = Object.keys(value.loads).filter(path => path.startsWith('structure/propers/mass-packs/'));
+      assert.deepEqual(paths.sort(), Array.from(new Set(owners.map(romanPack))).sort());
     }
   });
 
@@ -2149,7 +2171,7 @@ async function assertions(cdp, base) {
     })()`);
     // Hold the new missal so the placeholder-only document is painted, then
     // let the taller identity block and its coverage notice arrive above it.
-    const gate = armGate((path) => path.endsWith('/structure/propers/reader/roman-1962.json'));
+    const gate = armGate((path) => path.endsWith('/structure/propers/reader/roman-1962.json') || path.endsWith('/structure/propers/reader/roman-1962.json.gz'));
     await cdp.send('Runtime.evaluate', {
       expression: `location.hash=${JSON.stringify(STATES.englishWitness.slice(1))}` });
     await waitGate(gate);
@@ -2318,7 +2340,7 @@ async function assertions(cdp, base) {
 
   await check('superseded Browse missal load cannot overwrite a newer valid route form', async () => {
     await freshCandidate(cdp, base, STATES.post); await click(cdp, '[data-reader-action="browse"]');
-    const gate = armGate((path) => path.endsWith('/structure/propers/reader/roman-1962.json'));
+    const gate = armGate((path) => path.endsWith('/structure/propers/reader/roman-1962.json') || path.endsWith('/structure/propers/reader/roman-1962.json.gz'));
     await select(cdp, '#reader-missal', 'roman-1962'); await waitGate(gate);
     await evaluate(cdp, `location.hash=${JSON.stringify(STATES.fast.slice(1))}`);
     await waitFor(cdp, `propersReaderDebug.ready && propersReaderDebug.state.formulary.id === 'visitation-blessed-virgin-mary'`, 'new valid route');
@@ -2331,7 +2353,7 @@ async function assertions(cdp, base) {
   });
 
   await check('Details opened during load refreshes only from the committed Propers result', async () => {
-    const gate = armGate((path) => path.endsWith('/structure/propers/reader/roman-1962.json'));
+    const gate = armGate((path) => path.endsWith('/structure/propers/reader/roman-1962.json') || path.endsWith('/structure/propers/reader/roman-1962.json.gz'));
     await cdp.send('Page.navigate', { url: candidateUrl(base, STATES.roman) });
     await waitGate(gate);
     await waitFor(cdp, `window.propersReaderDebug && propersReaderDebug.outcome === 'loading'`,
@@ -2361,7 +2383,7 @@ async function assertions(cdp, base) {
 
   await check('superseded Browse load cannot overwrite an invalid route form', async () => {
     await freshCandidate(cdp, base, STATES.post); await click(cdp, '[data-reader-action="browse"]');
-    const gate = armGate((path) => path.endsWith('/structure/propers/reader/roman-1962.json'));
+    const gate = armGate((path) => path.endsWith('/structure/propers/reader/roman-1962.json') || path.endsWith('/structure/propers/reader/roman-1962.json.gz'));
     await select(cdp, '#reader-missal', 'roman-1962'); await waitGate(gate);
     await evaluate(cdp, `location.hash=${JSON.stringify(STATES.invalid.slice(1))}`);
     await waitFor(cdp, `propersReaderDebug.ready && propersReaderDebug.outcome === 'invalid'`, 'invalid route');
@@ -2376,7 +2398,7 @@ async function assertions(cdp, base) {
 
   await check('superseded Browse load cannot overwrite missing-formulary Browse state', async () => {
     await freshCandidate(cdp, base, STATES.post); await click(cdp, '[data-reader-action="browse"]');
-    const gate = armGate((path) => path.endsWith('/structure/propers/reader/roman-1962.json'));
+    const gate = armGate((path) => path.endsWith('/structure/propers/reader/roman-1962.json') || path.endsWith('/structure/propers/reader/roman-1962.json.gz'));
     await select(cdp, '#reader-missal', 'roman-1962'); await waitGate(gate);
     await evaluate(cdp, `location.hash=${JSON.stringify(STATES.postMissing.slice(1))}`);
     await waitFor(cdp, `propersReaderDebug.ready && propersReaderDebug.outcome === 'browse'`, 'missing formulary Browse state');
@@ -2389,7 +2411,7 @@ async function assertions(cdp, base) {
   await check('superseded Browse failure cannot overwrite a current valid form', async () => {
     await freshCandidate(cdp, base, STATES.post, DATA + '-failure');
     await click(cdp, '[data-reader-action="browse"]');
-    const gate = armGate((path) => path === DATA.slice(1) + '-failure/structure/propers/reader/roman-1962.json');
+    const gate = armGate((path) => path === DATA.slice(1) + '-failure/structure/propers/reader/roman-1962.json' || path === DATA.slice(1) + '-failure/structure/propers/reader/roman-1962.json.gz');
     await select(cdp, '#reader-missal', 'roman-1962'); await waitGate(gate);
     await evaluate(cdp, `location.hash=${JSON.stringify(STATES.fast.slice(1))}`);
     await waitFor(cdp, `propersReaderDebug.ready && propersReaderDebug.outcome === 'ready'`, 'valid after Browse failure');
@@ -2402,7 +2424,7 @@ async function assertions(cdp, base) {
 
   await check('rapid Browse Missal A to Missal B keeps the latest form', async () => {
     await freshCandidate(cdp, base, STATES.post); await click(cdp, '[data-reader-action="browse"]');
-    const gate = armGate((path) => path.endsWith('/structure/propers/reader/roman-1962.json'));
+    const gate = armGate((path) => path.endsWith('/structure/propers/reader/roman-1962.json') || path.endsWith('/structure/propers/reader/roman-1962.json.gz'));
     await select(cdp, '#reader-missal', 'roman-1962'); await waitGate(gate);
     await select(cdp, '#reader-missal', 'postconciliar');
     await waitFor(cdp, `document.querySelector('#reader-type').disabled === false`, 'latest Browse missal');
@@ -2414,7 +2436,7 @@ async function assertions(cdp, base) {
 
   await check('Back and Forward invalidate an older pending Browse request', async () => {
     await freshCandidate(cdp, base, STATES.post); await click(cdp, '[data-reader-action="browse"]');
-    const gate = armGate((path) => path.endsWith('/structure/propers/reader/roman-1962.json'));
+    const gate = armGate((path) => path.endsWith('/structure/propers/reader/roman-1962.json') || path.endsWith('/structure/propers/reader/roman-1962.json.gz'));
     await select(cdp, '#reader-missal', 'roman-1962'); await waitGate(gate);
     await evaluate(cdp, `location.hash=${JSON.stringify(STATES.fast.slice(1))}`);
     await waitFor(cdp, `propersReaderDebug.ready && propersReaderDebug.state.formulary.id === 'visitation-blessed-virgin-mary'`, 'forward Browse state');
@@ -2631,7 +2653,7 @@ async function assertions(cdp, base) {
 
   await check('superseded slow valid cannot overwrite fast valid or fast invalid', async () => {
     for (const [next, expected] of [[STATES.fast, 'visitation-blessed-virgin-mary'], [STATES.invalid, null]]) {
-      const gate = armGate((path) => path.endsWith('/structure/propers/reader/roman-1962.json'));
+      const gate = armGate((path) => path.endsWith('/structure/propers/reader/roman-1962.json') || path.endsWith('/structure/propers/reader/roman-1962.json.gz'));
       const target = `${base}${CANDIDATE}?data=${DATA}&race=${Math.random()}${STATES.roman}`;
       await cdp.send('Page.navigate', { url: target }); await waitGate(gate);
       await evaluate(cdp, `location.hash=${JSON.stringify(next.slice(1))}`);
@@ -2644,7 +2666,7 @@ async function assertions(cdp, base) {
   });
 
   await check('superseded slow failure cannot overwrite fast valid', async () => {
-    const gate = armGate((path) => path === DATA.slice(1) + '-failure/structure/propers/reader/roman-1962.json');
+    const gate = armGate((path) => path === DATA.slice(1) + '-failure/structure/propers/reader/roman-1962.json' || path === DATA.slice(1) + '-failure/structure/propers/reader/roman-1962.json.gz');
     await cdp.send('Page.navigate', { url: candidateUrl(base, STATES.roman, DATA + '-failure') });
     await waitGate(gate); await evaluate(cdp, `location.hash=${JSON.stringify(STATES.fast.slice(1))}`);
     await waitFor(cdp, `propersReaderDebug.ready && propersReaderDebug.outcome === 'ready'`, 'fast valid after pending failure');
@@ -2653,7 +2675,7 @@ async function assertions(cdp, base) {
   });
 
   await check('Back and Forward cannot revive an older pending render', async () => {
-    const gate = armGate((path) => path.endsWith('/structure/propers/reader/roman-1962.json'));
+    const gate = armGate((path) => path.endsWith('/structure/propers/reader/roman-1962.json') || path.endsWith('/structure/propers/reader/roman-1962.json.gz'));
     const target = `${base}${CANDIDATE}?data=${DATA}&history-race=${Math.random()}${STATES.roman}`;
     await cdp.send('Page.navigate', { url: target }); await waitGate(gate);
     await evaluate(cdp, `location.hash=${JSON.stringify(STATES.fast.slice(1))}`);
@@ -2699,7 +2721,7 @@ async function captures(cdp, base) {
   await candidate(cdp, base, STATES.englishNone); await click(cdp, '[data-reader-action="browse"]');
   await shot(cdp, resolve(captureDir, 'propers-reader-translation-no-witness-393x852.png')); await escape(cdp);
   await freshCandidate(cdp, base, STATES.post); await click(cdp, '[data-reader-action="browse"]');
-  const raceGate = armGate((path) => path.endsWith('/structure/propers/reader/roman-1962.json'));
+  const raceGate = armGate((path) => path.endsWith('/structure/propers/reader/roman-1962.json') || path.endsWith('/structure/propers/reader/roman-1962.json.gz'));
   await select(cdp, '#reader-missal', 'roman-1962'); await waitGate(raceGate);
   await evaluate(cdp, `location.hash=${JSON.stringify(STATES.fast.slice(1))}`);
   await waitFor(cdp, `propersReaderDebug.ready && propersReaderDebug.state.formulary.id === 'visitation-blessed-virgin-mary'`, 'capture race outcome');
@@ -2775,8 +2797,8 @@ async function captures(cdp, base) {
 }
 
 if (process.argv.includes('--check-fixtures')) {
-  const read = async (edition) => readFile(resolve(browserDataRoot(ROOT),
-    'structure/propers', edition + '.json'), 'utf8');
+  const read = async (edition) => JSON.stringify(readProductJSON(ROOT,
+    'src/web/data/structure/propers/' + edition + '.json'));
   const { T, A } = readerTools(ROOT);
   const roman = await read('roman-1962');
   const empty = withoutWitness(roman);

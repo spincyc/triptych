@@ -280,8 +280,10 @@
     if (runtime.missalNames) return runtime.missalNames;
     const index = await T.loadJSON(PROPERS_INDEX);
     runtime.missalNames = {};
+    runtime.missalFiles = {};
     ((index && index.missals) || []).forEach((row) => {
       runtime.missalNames[row.id] = { edition: T.missalLabel(row), short: T.missalLabel(row, true) };
+      if (row.structure_file) runtime.missalFiles[row.id] = row.structure_file;
     });
     return runtime.missalNames;
   }
@@ -291,7 +293,10 @@
   }
 
   function structurePath(edition) {
-    return 'structure/propers/' + edition + '.json';
+    const plain = 'structure/propers/' + edition + '.json';
+    const declared = runtime.missalFiles && runtime.missalFiles[edition];
+    if (declared === plain || declared === plain + '.gz') return declared;
+    return plain;
   }
 
   function massFrom(structure, key) {

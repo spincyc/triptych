@@ -471,14 +471,14 @@ class DayReaderIntegrationTests(unittest.TestCase):
 
     def test_held_weekday_readings_have_a_scoped_heading_without_settling_orations(self) -> None:
         script = r"""
-const productFixturePath = file => require(require('path').join(root, 'tools/tests/_product_data.cjs')).repositoryPath(root, file);
+const readProduct = file => require(require('path').join(root, 'tools/tests/_product_data.cjs')).readProductJSON(root, file);
 
 const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
 const root=process.argv[1],source=fs.readFileSync(process.argv[2],'utf8');
 const begin=source.indexOf('  function resultHeading('),end=source.indexOf('  function commitResultDocuments(',begin);
 assert(begin>=0&&end>begin,'readable-course heading owner is present');
 const heading=eval('('+source.slice(begin,end).trim()+')');
-const read=relative=>JSON.parse(fs.readFileSync(productFixturePath(path.join(root,relative)),'utf8'));
+const read=relative=>readProduct(relative);
 const C=require(path.join(root,'src/web/browser/liturgy/reader-state.js'));
 const A=require(path.join(root,'src/web/browser/liturgy/reader-state-adapters.js'));
 const M=require(path.join(root,'src/web/browser/liturgy/assembly-model.js'));

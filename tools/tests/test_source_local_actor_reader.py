@@ -12,12 +12,13 @@ import unittest
 
 ROOT = Path(os.environ.get("TRIPTYCH_REVIEW_ROOT", Path(__file__).resolve().parents[2]))
 sys.path.insert(0, str(ROOT / "tools/tests"))
-from _product_data import browser_data_root
+from _product_data import browser_data_root, data_file
 
 SCRIPT = r"""
-const fs=require('fs'),path=require('path'),assert=require('assert/strict');
+const fs=require('fs'),zlib=require('zlib'),path=require('path'),assert=require('assert/strict');
 const A=require(process.argv[1]),C=require(path.join(path.dirname(process.argv[1]),'reader-state.js'));
-const source=JSON.parse(fs.readFileSync(process.argv[2]));
+const rawSource=fs.readFileSync(process.argv[2]);
+const source=JSON.parse(rawSource.length>=2&&rawSource[0]===0x1f&&rawSource[1]===0x8b?zlib.gunzipSync(rawSource).toString('utf8'):rawSource.toString('utf8'));
 const targets=['lent-4','good-friday'];
 function adapt(data,key,language,witness) {
  const mass=data.masses.find(m=>m.key===key);
@@ -73,7 +74,7 @@ class SourceLocalActorReaderTests(unittest.TestCase):
         adapter = os.environ.get("TRIPTYCH_REVIEW_READER_ADAPTER", str(ROOT / "src/web/browser/liturgy/reader-state-adapters.js"))
         source = os.environ.get("TRIPTYCH_REVIEW_ACTOR_STRUCTURE")
         if source is None:
-            source = str(browser_data_root(ROOT) / "structure/propers/postconciliar.json")
+            source = str(data_file("structure/propers/postconciliar.json", ROOT))
         done = subprocess.run(["node", "-e", SCRIPT, adapter, source, operation], cwd=ROOT,
                               capture_output=True, text=True, check=True)
         return json.loads(done.stdout)
