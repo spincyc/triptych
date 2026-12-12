@@ -4,7 +4,7 @@ schema_version = 1
 id = "gpt-christmas-handbooks-2026-12-11"
 owner = "PROJECT-WORK.md"
 promise = "Create separate GPT Christmas seasonal handbooks for the 1962 Roman Rite and the postconciliar Roman Rite in the United States."
-state = "in_progress"
+state = "complete"
 
   [[deliverables.requirements]]
   id = "nativity-1962"
@@ -23,7 +23,9 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "reader-and-print"
   criterion = "Both catalogues link to their GPT handbook. Each reader converts from its canonical sections and the selected print edition builds and is inspected."
-  status = "open"
+  status = "pass"
+  evidence = ["PROJECT-WORK.md", "library/traditional-latin-mass.md", "library/novus-ordo-liturgy.md", "tools/tests/test_calendar_computation_guidance.py"]
+  check = "path_exists"
 
 [[deliverables]]
 id = "gpt-1962-advent-4-2026-12-20"

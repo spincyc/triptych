@@ -2,13 +2,13 @@ migration_ledger_schema = 1
 record_type = "reviewed-source-family-migration-ledger"
 audited_on = "2026-12-11"
 inventory_path = "src/sources/inventories/publications-v1.toml"
-inventory_snapshot = "sha256:2725a4e5ef2418efdd17a740c211cac8bcc7ca11fbb8f86ba702a5f31e05846b"
+inventory_snapshot = "sha256:0ddae7fd724abe813e7816465d984130ecef30a0edb66d458ab709343b2d99c5"
 classification_review_path = "src/sources/inventories/classification-review-v1.toml"
-classification_snapshot = "sha256:108c2b5c82ad88ff046a380c9cee6e3692c80f2ade138189b61ed2815e9f012c"
+classification_snapshot = "sha256:200527fae69cab518bd4417d0592654a380fdf97fc3c8bf52d3984fd7781e7ce"
 canonical_catalog_snapshot = "sha256:a798419c4a89b04feb5652037d5cbe072711de17885e363e5217d0365f628ce5"
 coverage_granularity = "owner-record-family"
 atomic_citation_coverage = false
-snapshot = "sha256:c1aa63f29592b79b83cf35bf8def9381d86bd6408f42cb5b36f405a92d853a0b"
+snapshot = "sha256:4eee2fe6241946b7b496992ee225e093273b752537c715c5c2b11b60cb796d1e"
 families = []
 
 [[review_units]]
@@ -637,6 +637,11 @@ surface_snapshot = "sha256:b0a3397b84a6635acd3cda6a033e1583f928ec647ec4e59ceba9d
 review_state = "pending"
 
 [[review_units]]
+owner_id = "liturgy/roman-rite/1962/seasons/christmas"
+surface_snapshot = "sha256:46d42f298d2aafc7783327d0d9afa318890daaf7052679951e777d8518cb89f5"
+review_state = "pending"
+
+[[review_units]]
 owner_id = "liturgy/roman-rite/comparative/two-missals-one-sacrifice"
 surface_snapshot = "sha256:8fec9dc393aa44a1846a81d7f9bd7b92da7f0c26e34be8c116d3528572f66353"
 review_state = "pending"
@@ -764,6 +769,11 @@ review_state = "pending"
 [[review_units]]
 owner_id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/advent"
 surface_snapshot = "sha256:d463888990889d7c9a225fb947c6ebbca4c08c08b1aa71ac2b9db690ff86a11c"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"
+surface_snapshot = "sha256:017edec0ed71448f94ef64c3fc3c59a6ff99b0896f82ddcd8efd1282c5303574"
 review_state = "pending"
 
 [[review_units]]
