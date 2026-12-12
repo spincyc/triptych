@@ -456,6 +456,33 @@ and homily for the Fourth Sunday of Advent in the 1962 Missal, occurring on
 
 - Authorized 2026-12-10: provider `gpt`, identity `liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent`.
 
+The maintainer's 12 December 2026 request opens the collection's first
+editions in a language other than English: the Claude U.S. postconciliar
+First and Second Sundays of Advent, Year B, identities `pc-s01` and `pc-s02`,
+in Spanish, for Sundays 29 November and 6 December 2026, under the current
+three-document contract. They stand under a new edition-locale,
+`misal-romano-tercera-edicion-es-us-2018`: the *Misal Romano, tercera
+edición* for the dioceses of the United States (mandatory from 2 December
+2018) with the *Leccionario* used in the United States, for a U.S. Hispanic
+adult parish assembly. Each is the Spanish edition of Claude's own study of
+the same identity under `roman-missal-third-edition-en-us-2011`, and that is
+the one relation it has to another leaf: it may read that leaf's research
+records as leads, each re-verified, and it keeps that leaf's section
+architecture so that the two languages share one layout; it is written in
+Spanish from the research and from Spanish or original-language sources, and
+is never a translation of the English prose. Every quotation comes from an
+identified Spanish witness or is the study's own labelled rendering from the
+original language, and no text for vocal prayer is composed or translated. A
+native Spanish-speaking priest reads the published pages; his reading is not
+a gate of any kind, and what he finds enters later revisions. The same request
+adds a site-wide English/Español switch to the site header, with a planned tag
+wherever no Spanish edition yet exists. Publication to main is not part of
+this decision. It opens those two identities for that one provider and
+nothing else.
+
+- Authorized 2026-12-12: provider `claude`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b`.
+- Authorized 2026-12-12: provider `claude`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b`.
+
 ### Reference-only publication scope
 
 An additional authorization here replaces full appointed-text reproduction

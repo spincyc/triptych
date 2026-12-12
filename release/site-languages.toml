@@ -1,0 +1,41 @@
+schema_version = 1
+record_type = "site-languages"
+
+# The languages the site is published in, and the one place a publication's
+# language is decided. `scripts/_site_languages.py` reads this file; nothing
+# else maps an edition-locale to a language.
+#
+# A publication's language follows from its edition-locale: the path segment
+# under `liturgy/roman-rite/<family>/` that names the governing books and
+# territory (guidance/repository.md). A publication under no listed
+# edition-locale is in the default language.
+#
+# On 2026-12-12 the maintainer added Spanish for the United States, the first
+# language after English, with a site-wide language switch in the header and
+# a "planned" tag wherever no Spanish edition yet exists.
+
+[[languages]]
+tag = "en-US"
+name = "English"
+default = true
+# Site path prefix of this language's own chrome pages ("" is the site root).
+prefix = ""
+
+[[languages]]
+tag = "es-US"
+name = "Español"
+default = false
+prefix = "es/"
+
+[[edition_locales]]
+id = "roman-missal-third-edition-en-us-2011"
+language = "en-US"
+
+[[edition_locales]]
+id = "misal-romano-tercera-edicion-es-us-2018"
+language = "es-US"
+# The edition-locale whose leaf at the same relative identity is this one's
+# counterpart in the other language: the same provider's study of the same
+# registry target. A counterpart is a pairing for navigation, never a claim
+# that one edition is translated from the other.
+counterpart = "roman-missal-third-edition-en-us-2011"
