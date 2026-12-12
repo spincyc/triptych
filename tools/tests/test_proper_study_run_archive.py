@@ -1470,6 +1470,41 @@ class TranscriptionLineBreakTests(Fixture):
                 self.assertIn("private absolute filesystem path", self.refusal())
 
 
+class CitationAndTransliterationSlashTests(Fixture):
+    """Numbered citation sub-items (16(c)/59-60) and apostrophe-final transliterations (hu'/autos/Ipse) are prose."""
+
+    def test_citation_subitem_and_transliteration_slashes_stay_exact(self) -> None:
+        path, _ = self.retained_result(
+            summary="Verified NUALC 5/16(c)/59-60 and Hebrew/LXX/Latin hu'/autos and hu'/autos/Ipse.")
+        packet = self.run_dir / "packets/scope-gate-0000.txt"
+        packet.write_text("PRIOR_FINDINGS: [{\"problem\":\"check 16(c)/59-60 and hu'/autos/Ipse\"}]\n")
+        self.state["packet_hashes"][0]["hash"] = sha(packet.read_bytes())
+        self.write_json("state.json", self.state)
+        expected_result, expected_packet = path.read_bytes(), packet.read_bytes()
+        dest = self.archived()
+        self.assertEqual((dest / path.name).read_bytes(), expected_result)
+        self.assertEqual((dest / "packets/scope-gate-0000.txt").read_bytes(), expected_packet)
+        self.assertFalse((dest / ARCHIVER.REDACTION_RECEIPT).exists())
+
+    def test_pathlike_citation_or_apostrophe_forms_still_refuse(self) -> None:
+        for sample in (
+            "Non-numeric suffix 16(c)/secret still refuses.",
+            "System subpath 16(c)/etc/passwd still refuses.",
+            "Extra segment 16(c)/59-60/secret still refuses.",
+            "File extension 16(c)/59.txt still refuses.",
+            "Unnumbered (c)/59-60 still refuses.",
+            "Single-quoted 'hu'/autos still refuses.",
+            "System subpath hu'/home/user still refuses.",
+            "System subpath hu'/tmp/x still refuses.",
+            "File extension hu'/autos/file.txt still refuses.",
+            "Hyphenated hu'/my-dir still refuses.",
+            "Numeric hu'/123 still refuses.",
+            "Single-letter hu'/a still refuses.",
+            "Prefixed foo/hu'/autos still refuses.",
+        ):
+            with self.subTest(sample=sample):
+                self.retained_result(summary=sample)
+                self.assertIn("private absolute filesystem path", self.refusal())
 class RepositoryAncestorTests(Fixture):
     """Elided strict ancestor prefixes (<ancestor>/...) in retained result strings."""
 
