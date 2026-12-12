@@ -1,11 +1,11 @@
 inventory_schema = 1
 record_type = "publication-source-inventory"
 provider = "claude"
-audited_on = "2026-12-10"
+audited_on = "2026-12-12"
 discovery_rule = "src/claude/**/main.tex"
 publication_count = 85
-source_surface_file_count = 3780
-snapshot = "sha256:ff32810cae51dd0987be423446565717c715b97f42a4251cb36d3dffb20fd793"
+source_surface_file_count = 3783
+snapshot = "sha256:492be7271ef154ca586e3d7ebb6fbf43b8cc15a33040fde057b048c6872058b2"
 
 [[owners]]
 id = "owner.articles.faith.four-last-things"
@@ -26,6 +26,11 @@ roots = ["src/claude/history/biblical-translations"]
 id = "owner.history.traditional-priestly-institutes"
 kind = "shared-render-owner"
 roots = ["src/claude/history/traditional-priestly-institutes"]
+
+[[owners]]
+id = "owner.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018-propers"
+kind = "edition-proper-owner"
+roots = ["src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/registry"]
 
 [[owners]]
 id = "owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011-propers"
@@ -15902,6 +15907,24 @@ path = "src/claude/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/o
 sha256 = "86b681d3e5ccad2b7d8c1eaba939e9fd256226623fcc1962a3a9b8a33d8b1f76"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/ordinary/00-order-of-mass"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/registry/README.md"
+sha256 = "858b5d62ba1c5fcddd74891ff5f6bc9326334af918ae2f1f1ddf28cb302197c7"
+kind = "edition-registry"
+owners = ["owner.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018-propers"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/registry/formula-dispositions.md"
+sha256 = "236a6316a60ced6ef655ade87628a626c64018b178748843b0f7a7e5eee16870"
+kind = "edition-registry"
+owners = ["owner.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018-propers"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/registry/occurrences-2026.md"
+sha256 = "f1d435bba1f9df42ac429be6df66599456124599b036bcb0c386561f4c268620"
+kind = "edition-registry"
+owners = ["owner.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018-propers"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc/evaluations/blocking-findings-v1.toml"

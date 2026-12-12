@@ -480,6 +480,24 @@ In particular:
   remedial step is required is a release-policy and counsel decision for the
   maintainer; this notice neither clears those historical copies nor claims that
   current-tree removal makes them undistributed; and
+- the Spanish of the *Misal Romano, Tercera Edición*, for the dioceses of the
+  United States is copyright the United States Conference of Catholic Bishops
+  and the Conferencia Episcopal Mexicana (© 2014), and its United States proper
+  texts and adaptations are copyright the USCCB (© 2017). The Spanish readings
+  and psalms of the *Leccionarios* I–III used with it in the United States are
+  the property of the Comisión Episcopal de Pastoral Litúrgica of the
+  Conferencia Episcopal Mexicana (© 1987, fifth edition 2004). Each notice
+  reserves all rights. No standing permission like ICEL's covers either work on
+  any surface, and this repository distributes neither. Its Spanish studies
+  give each oration by its Latin incipit and a Spanish description, cite
+  readings by Leccionario number and biblical locus, and link to the USCCB's
+  Spanish readings page; only text-free source and rights metadata is tracked.
+  The Spanish titles of celebrations in the appendix of the USCCB's annual
+  *Liturgical Calendar* (© USCCB, all rights reserved) are used one at a time
+  as the names of the celebrations studied; the list itself is not reproduced.
+  Nothing here implies review, approval, or endorsement by the USCCB, the
+  Conferencia Episcopal Mexicana, or the Holy See. The factual rights record is
+  `src/sources/inventories/liturgical-spanish-us-rights-v1.toml`; and
 - the English recorded in
   `src/sources/inventories/postconciliar-proper-translations-v1.toml` includes
   non-ICEL routes with different rights positions, and the file marks every

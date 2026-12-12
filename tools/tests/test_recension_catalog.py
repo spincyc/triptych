@@ -73,7 +73,10 @@ class RealCatalogTests(unittest.TestCase):
         )
         self.assertEqual(
             [(row["id"], row["parent"]) for row in self.catalog["expressions"]],
-            [("roman-missal-en-us-2011", "roman-2008-reimpressio-emendata")],
+            [
+                ("roman-missal-en-us-2011", "roman-2008-reimpressio-emendata"),
+                ("roman-missal-es-us-2018", "roman-2008-reimpressio-emendata"),
+            ],
         )
 
     def test_transitional_gap_is_unavailable_and_cannot_be_discovered(self) -> None:

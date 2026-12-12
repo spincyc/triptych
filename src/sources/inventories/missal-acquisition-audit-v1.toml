@@ -1282,6 +1282,52 @@ priority = 5
 priority_basis = "Do not acquire for publication. Cite only."
 evidence = "verified"
 
+[[books]]
+id = "misal-romano-spanish-us-2018"
+group = "roman-line"
+station = false
+is_typical_edition = false
+kind = "vernacular-official-translation"
+label = "Misal Romano, Tercera Edición, for use in the dioceses of the United States, Spanish, 2018"
+attests_act = "de-editione-typica-tertia-2000"
+aliases_tried = []
+aliases_that_hit = []
+rights = "third-party-copyright"
+rights_basis = """
+Added 2026-12-12 for the edition-locale
+`misal-romano-tercera-edicion-es-us-2018`. The Congregation for Divine Worship
+confirmed this Spanish translation for the United States on 1 July 2016 (Prot.
+n. 170/14); it could be used from Pentecost 2018 and was required from 2
+December 2018. Its base text is the Mexican translation, supplemented by the
+United States adaptations and proper texts [verified: USCCB BCDW Newsletter,
+January-February 2018, https://www.usccb.org/resources/newsletter-2018-01-and-02.pdf,
+sha256 e0451452045aa49fea1bd8f1597cf309e775d31f1b78913fd283cbc0f1dd8238,
+retrieved 2026-12-12]. The USCCB's Spanish General Instruction page prints the
+owners' notice: the Misal Romano © 2014 USCCB – Conferencia Episcopal Mexicana,
+the United States proper texts and adaptations © 2017 USCCB, with all rights
+reserved [verified in a Wayback raw capture of 22 April 2026, sha256
+637626d9fa97da1fb52a2d4332c4670de8c4b9f4272e8a2b2325ac8c78984dc0]. The rights
+position is settled in
+`src/sources/inventories/liturgical-spanish-us-rights-v1.toml`: no standing
+grant exists for the Spanish, and policy section 1, step 7 applies. `rights` is
+written `third-party-copyright` as for the 2011 English row, although the book
+has more than one rightsholder; the record names each.
+"""
+may_publish_text = "no"
+digitisation = "No official complete digital altar book is known to this audit, and none is registered. The USCCB's Spanish General Instruction web page, read for the notice above, is a separate text and not this book."
+retrievable = "unresolved"
+retrievable_basis = "No bounded external repository search for a complete copy of the altar book was made for this row, so the verdict is `unresolved`, not `not-located`."
+bound_reached = "Only the confirmation, dates, base text and copyright notice were established, from the USCCB's own newsletter and web page. No publisher preview, printing or digital edition was sought or inspected; the printed publishers are not identified here."
+note = """
+`recensions.json` parents this expression on the 2008 emended reprint, as it
+does the 2011 English. That parent is assumed for symmetry: whether the Spanish
+translation follows the 2008 variations everywhere has not been established
+from the book.
+"""
+priority = 5
+priority_basis = "Do not acquire for publication. Cite only; a copy would serve collation of wording this project may not publish."
+evidence = "sourced"
+
 # ===== Group: the Latin uses and orders =====================================
 #
 # Every book in this group descends from the exempting clause of Quo primum,
@@ -2421,21 +2467,21 @@ status = "applied on 2026-08-27"
 
 [counts]
 acts_recorded = 14
-books_recorded = 32
+books_recorded = 33
 books_that_are_stations = 0
 books_group_latin_uses = 10
 books_group_pre_tridentine = 2
-books_group_roman_line = 20
+books_group_roman_line = 21
 typical_editions = 19
-witnesses_not_typical = 13
+witnesses_not_typical = 14
 retrievable_whole = 23
 retrievable_bounded = 2
 retrievable_restricted = 1
 retrievable_not_located = 4
-retrievable_unresolved = 2
+retrievable_unresolved = 3
 may_publish_yes = 15
 may_publish_conditional = 1
-may_publish_no = 9
+may_publish_no = 10
 may_publish_mixed = 6
 may_publish_unresolved = 1
 rights_public_domain_us_pre_1931 = 15
@@ -2443,12 +2489,12 @@ rights_public_domain_us_not_renewed = 1
 rights_holy_see_post_1929 = 7
 rights_mixed = 6
 rights_unresolved = 2
-rights_third_party_copyright = 1
+rights_third_party_copyright = 2
 priority_1 = 6
 priority_2 = 8
 priority_3 = 9
 priority_4 = 3
-priority_5 = 6
+priority_5 = 7
 
 counts_note = """
 `books_that_are_stations = 0` is an assertion under test, not a tally. It is the
@@ -2456,7 +2502,7 @@ model's central rule -- the station is the act, never the book -- expressed as a
 number that must stay at zero. If a later edit sets `station = true` on any book
 row, this count moves and the rule has been broken visibly rather than quietly.
 
-`retrievable_whole = 23` of 32 is the audit's most encouraging figure and its
+`retrievable_whole = 23` of 33 is the audit's most encouraging figure and its
 most misleading one, so read it with `may_publish_yes = 15` and
 `may_publish_conditional = 1`. Nearly three quarters of these books can be READ
 in full today; sixteen may be PUBLISHED from, one only after the title-page
@@ -2477,6 +2523,10 @@ printing became a new `whole` row, and the whole count therefore stays 23.
 movements. Treat every remaining `not-located` as provisional on the same
 ground: each one now names the repository searched, and none of them names every
 repository there is.
+
+The 33rd row, `misal-romano-spanish-us-2018`, was added on 2026-12-12 without
+a repository search and is therefore `unresolved`; it moves no other count's
+reading.
 """
 
 # --- Recommended acquisition order ------------------------------------------

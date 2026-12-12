@@ -168,13 +168,25 @@ DEFAULT_PROVIDER = "gpt"
 
 CURRICULUM_OWNER = "owner.curriculums.ecclesiastical-latin"
 NOVENA_OWNER = "owner.devotions.novenas.shared"
-POSTCONCILIAR_OWNER = (
-    "owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011-propers"
+# Each postconciliar edition-locale that holds proper studies has one
+# edition-proper owner of its registry and shared records. The first is the
+# U.S. English edition; the U.S. Spanish edition was added on 2026-12-12.
+POSTCONCILIAR_PROPER_LOCALES = (
+    "roman-missal-third-edition-en-us-2011",
+    "misal-romano-tercera-edicion-es-us-2018",
 )
-POSTCONCILIAR_GENERAL_SHARED = (
-    "liturgy/roman-rite/postconciliar/"
-    "roman-missal-third-edition-en-us-2011/propers/general-calendar/shared"
-)
+
+
+def _postconciliar_owner(locale: str) -> str:
+    return f"owner.liturgy.roman-rite.postconciliar.{locale}-propers"
+
+
+def _postconciliar_general_shared(locale: str) -> str:
+    return f"liturgy/roman-rite/postconciliar/{locale}/propers/general-calendar/shared"
+
+
+POSTCONCILIAR_OWNER = _postconciliar_owner(POSTCONCILIAR_PROPER_LOCALES[0])
+POSTCONCILIAR_GENERAL_SHARED = _postconciliar_general_shared(POSTCONCILIAR_PROPER_LOCALES[0])
 BIOGRAPHY_OWNER = "owner.biographies.shared"
 MARIOLOGY_OWNER = "owner.theology.mariology.shared"
 BIBLICAL_HISTORY_OWNER = "owner.history.biblical-translations"
@@ -268,19 +280,19 @@ PROVIDER_NONPUBLICATION_OWNERS = (
         ],
         "kind": "shared-render-owner",
     },
-    {
-        "id": POSTCONCILIAR_OWNER,
-        "roots": [
-            "liturgy/roman-rite/postconciliar/"
-            "roman-missal-third-edition-en-us-2011/propers/registry",
-            "liturgy/roman-rite/postconciliar/"
-            "roman-missal-third-edition-en-us-2011/propers/shared",
-            "liturgy/roman-rite/postconciliar/"
-            "roman-missal-third-edition-en-us-2011/propers/temporal/shared",
-            POSTCONCILIAR_GENERAL_SHARED,
-        ],
-        "kind": "edition-proper-owner",
-    },
+    *(
+        {
+            "id": _postconciliar_owner(locale),
+            "roots": [
+                f"liturgy/roman-rite/postconciliar/{locale}/propers/registry",
+                f"liturgy/roman-rite/postconciliar/{locale}/propers/shared",
+                f"liturgy/roman-rite/postconciliar/{locale}/propers/temporal/shared",
+                _postconciliar_general_shared(locale),
+            ],
+            "kind": "edition-proper-owner",
+        }
+        for locale in POSTCONCILIAR_PROPER_LOCALES
+    ),
     {
         "id": "owner.theology.mariology.magnificat-icon",
         "providers": {"gemini"},
@@ -469,25 +481,24 @@ def _document_shape(document: str, provider: str = DEFAULT_PROVIDER) -> tuple[st
             ],
             "derived-companion",
         )
-    postconciliar_prefix = (
-        "liturgy/roman-rite/postconciliar/"
-        "roman-missal-third-edition-en-us-2011/propers/temporal/pc-"
-    )
-    general_calendar_prefix = (
-        "liturgy/roman-rite/postconciliar/"
-        "roman-missal-third-edition-en-us-2011/propers/general-calendar/"
-    )
-    # PC-R replacements and PC-G solemnities share the general-calendar layout.
-    if document.startswith(postconciliar_prefix) or (
-        document.startswith(general_calendar_prefix)
-        and re.fullmatch(r"pc-[rg][0-9]{2}-[a-z0-9]+(?:-[a-z0-9]+)*",
-                         document[len(general_calendar_prefix):]) is not None
-    ):
-        return (
-            "mixed",
-            [local, {"id": POSTCONCILIAR_OWNER, "relationship": "source-owner"}],
-            "proper-instance",
+    for locale in POSTCONCILIAR_PROPER_LOCALES:
+        postconciliar_prefix = (
+            f"liturgy/roman-rite/postconciliar/{locale}/propers/temporal/pc-"
         )
+        general_calendar_prefix = (
+            f"liturgy/roman-rite/postconciliar/{locale}/propers/general-calendar/"
+        )
+        # PC-R replacements and PC-G solemnities share the general-calendar layout.
+        if document.startswith(postconciliar_prefix) or (
+            document.startswith(general_calendar_prefix)
+            and re.fullmatch(r"pc-[rg][0-9]{2}-[a-z0-9]+(?:-[a-z0-9]+)*",
+                             document[len(general_calendar_prefix):]) is not None
+        ):
+            return (
+                "mixed",
+                [local, {"id": _postconciliar_owner(locale), "relationship": "source-owner"}],
+                "proper-instance",
+            )
     edges = [local]
     if document in FOUR_LAST_THINGS_DOCUMENTS:
         edges.append({"id": FOUR_LAST_THINGS_OWNER, "relationship": "render-import"})
@@ -743,12 +754,20 @@ def _inventory_classification_errors(
 def _active_owners(root: Path, provider: str) -> list[dict[str, Any]]:
     # General-calendar (PC-R or PC-G) owners are created only when that provider
     # first consumes one. Do not require an empty general-calendar tree in other
-    # providers.
-    replacement_root = f"src/{provider}/{POSTCONCILIAR_GENERAL_SHARED}"
+    # providers. A later edition-locale's shared records likewise appear only
+    # when its first run registers them; its registry is required from the start.
+    replacement_roots = {
+        f"src/{provider}/{_postconciliar_general_shared(locale)}"
+        for locale in POSTCONCILIAR_PROPER_LOCALES
+    } | {
+        f"src/{provider}/liturgy/roman-rite/postconciliar/{locale}/propers/{shared}"
+        for locale in POSTCONCILIAR_PROPER_LOCALES[1:]
+        for shared in ("shared", "temporal/shared")
+    }
     return [
         {"id": owner["id"], "kind": owner["kind"],
          "roots": [owner_root for owner_root in owner["roots"]
-                   if owner_root != replacement_root or (root / owner_root).is_dir()]}
+                   if owner_root not in replacement_roots or (root / owner_root).is_dir()]}
         for owner in _nonpublication_owners(provider)
         if any((root / owner_root).is_dir() for owner_root in owner["roots"])
     ]

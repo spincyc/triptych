@@ -1,0 +1,410 @@
+# The rights position on Spanish liturgical texts in the United States,
+# settled once so that it is not settled again.
+#
+# The question: may this project publish the Spanish of the Misal Romano,
+# tercera edición, for the dioceses of the United States, or the readings of
+# the Leccionario used with it? The English answer is recorded in
+# liturgical-english-rights-v1.toml and icel-web-permission-rights-v1.toml.
+# Its one favourable route, ICEL's standing web permission, belongs to another
+# rightsholder and has no Spanish counterpart. This record states the Spanish
+# position, the evidence for it, the routes examined and refused, what may be
+# published instead, and the permission requests only the maintainer may send.
+#
+# It is not legal advice, it is not an opinion of counsel, and it binds nobody
+# outside this repository. The jurisdiction throughout is the United States.
+# The governing presumption and per-surface procedure are in
+# guidance/liturgical-text-publication-policy.md; where that page and this
+# record differ on a fact, this record is right, and where they differ on the
+# presumption, that page is right.
+#
+# Evidence labels follow that policy: [verified] read on 2026-12-12 from bytes
+# fetched to this machine, with SHA-256; [sourced] cited by URL; [recorded]
+# taken from a record already in this repository. Two USCCB permissions pages
+# answer automated clients with a proof-of-work HTTP 403, so they were read in
+# Internet Archive Wayback Machine raw captures, whose capture dates are part
+# of each URL. Nothing below is quoted beyond the notices and the sentences a
+# finding turns on.
+
+rights_schema = 1
+record_type = "liturgical-spanish-us-rights"
+recorded_on = "2026-12-12"
+jurisdiction = "United States"
+edition_locale = "misal-romano-tercera-edicion-es-us-2018"
+missal_designator = "roman-missal-es-us-2018"
+
+holding = """
+The Spanish of the Misal Romano, tercera edición, for the dioceses of the
+United States is not published here on any surface: not in the corpus, the
+public Git tree, the static web bundle, the command line, a PDF or a download.
+The same holds for the readings and psalms of the Mexican Leccionario that the
+United States uses. Both are third-party texts whose owners print a reservation
+of all rights. The holder of the United States licensing route, the USCCB, says
+it typically does not grant permission to post liturgical texts online, and no
+standing grant for either Spanish text is recorded anywhere. Policy section 1,
+step 7 applies: keep the metadata, do not republish, and show a typed
+unavailable state.
+
+What a Spanish study may carry instead: the Latin, wherever a basis for it
+already exists; the Lectionary assignment and its citations, which are facts;
+a description of each oration in Spanish under its Latin incipit, never the
+Misal Romano's Spanish wording and never a project rendering offered in its
+place; a link to the USCCB's Spanish readings page for the day; a public-domain
+Spanish Bible as a labelled study text, recorded in its own rights record; and
+the individual Spanish names of celebrations, used as names.
+"""
+
+[the_misal_romano]
+id = "misal-romano-us-2018"
+question = "Who owns the Spanish of the United States Misal Romano, and may it be reproduced here?"
+answer = "The USCCB and the Conferencia Episcopal Mexicana (CEM), with the United States proper texts and adaptations the USCCB's alone. It may not be reproduced here."
+identity = """
+The Misal Romano, tercera edición, for the United States is a Spanish
+translation of the Missale Romanum, editio typica tertia, confirmed for use in
+the United States by the Congregation for Divine Worship and the Discipline of
+the Sacraments on 1 July 2016 (Prot. n. 170/14). It could be used from
+Pentecost 2018 and became the required Spanish edition from the First Sunday of
+Advent, 2 December 2018. Its base text is the translation prepared and approved
+for the dioceses of Mexico, which the conferences of Costa Rica, Guatemala,
+Honduras and Venezuela also approved. The base text is supplemented with the
+previously confirmed United States ritual adaptations and proper texts. It
+uses the "ustedes" forms, and it renders "pro multis" in the words of
+consecration as "por muchos". [verified: BCDW Newsletter, January-February
+2018; Spanish GIRM page]
+"""
+reasoning = """
+The USCCB's Spanish page for the General Instruction prints the owners' notice:
+"Extractos del Misal Romano, tercera edición © 2014 United States Conference
+of Catholic Bishops – Conferencia Episcopal Mexicana. Los textos propios y las
+adaptaciones para las diócesis de los Estados Unidos de América © 2017 United
+States Conference of Catholic Bishops", followed by an express prohibition on
+reproduction or transmission in any form or medium without the owner's written
+permission [verified]. The same page states the 2016 confirmation and its
+protocol number, and carries its own © 2019 USCCB notice for the translation
+of the Instrucción General.
+
+So the book has at least three layers of ownership. The joint USCCB–CEM base
+translation, © 2014. The United States proper texts and adaptations, © 2017
+USCCB. And the Latin underneath, which the Holy See claims; that claim is
+recorded once, in liturgical-english-rights-v1.toml `[the_latin]` and
+postconciliar-latin-rights-v1.toml. Postquam Summus Pontifex n. 40 places the
+copyright of vernacular liturgical texts with the bishops' conference
+[recorded]. A fresh Spanish translation made from the Latin is no way round
+any of this, for the reason `[the_latin]` gives: the project's own Spanish of a
+prayer the reform composed would be a derivative of a protected Latin text.
+
+The 2025 USCCB Guidelines say the same thing from the licensing side: "Portions
+of Spanish texts are copyrighted by various Spanish-speaking episcopal
+conferences and are able to be licensed through the USCCB" (para. 12). Their
+section "Participation Aids in Other Languages" (printed pp. 37-38) requires
+that Spanish ritual texts approved by the USCCB and confirmed for the United
+States be used where a United States Spanish edition exists [verified in bytes
+matching the registered PDF's SHA-256; that section is not yet a registered
+passage].
+"""
+not_held = """
+No copy of the altar book is held or registered: no publisher preview, no
+printing and no digital edition. Publisher-specific and printing-specific
+collation of the Spanish is therefore impossible here, and none is claimed.
+The missal acquisition audit row `misal-romano-spanish-us-2018` records the
+book and leaves its retrievability unresolved.
+"""
+source_ids = [
+  "passage.congregation-for-divine-worship-and-the-discipline-of-the-sacraments.decree-implementing-canon-838-2021.english-press-office-bulletin-2021-10-22.40",
+  "passage.united-states-conference-of-catholic-bishops.guidelines-publication-liturgical-books.2025-first-printing.publication-scope-and-rightsholder-terms",
+  "artifact.united-states-conference-of-catholic-bishops.guidelines-publication-liturgical-books.2025-first-printing.usccb-pdf-daab2999",
+]
+
+[[the_misal_romano.unregistered_sources]]
+title = "USCCB Committee on Divine Worship, Newsletter, vol. LIV, January-February 2018: Introducing the Misal Romano, Tercera Edición for the United States"
+url = "https://www.usccb.org/resources/newsletter-2018-01-and-02.pdf"
+retrieved = "2026-12-12"
+sha256 = "e0451452045aa49fea1bd8f1597cf309e775d31f1b78913fd283cbc0f1dd8238"
+byte_size = 400632
+evidence = "verified"
+supports = "confirmation of 1 July 2016; use from Pentecost 2018; required from 2 December 2018; Mexican base text; United States adaptations; ustedes; por muchos"
+
+[[the_misal_romano.unregistered_sources]]
+title = "USCCB, Instrucción General del Misal Romano (Spanish web page), Wayback Machine raw capture of 22 April 2026"
+url = "https://web.archive.org/web/20260422051308id_/https://www.usccb.org/es/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal"
+retrieved = "2026-12-12"
+sha256 = "637626d9fa97da1fb52a2d4332c4670de8c4b9f4272e8a2b2325ac8c78984dc0"
+byte_size = 45363
+evidence = "verified"
+supports = "Prot. n. 170/14 of 1 July 2016; © 2014 USCCB–CEM; © 2017 USCCB proper texts and adaptations; reservation of all rights"
+
+[no_standing_grant]
+id = "no-spanish-standing-grant"
+question = "Is there a standing permission for Spanish like ICEL's for English?"
+answer = "No. None was found, and the holder's own statements point the other way."
+reasoning = """
+The English position turned on a fact about a different rightsholder: ICEL had
+granted in advance, in its own Publication Policies, the conditional web
+permission that the USCCB's office would otherwise be asked for. Policy
+section 6 explains why a generic USCCB statement does not override that grant.
+No such grant exists for Spanish. Neither the CEM nor the USCCB has published
+one, and the USCCB is itself the licensing route for the Spanish texts used in
+the United States (Guidelines para. 12).
+
+The USCCB's Copyright Permission Requirements for the Use of Liturgical Texts,
+excerpted from the July-August 2021 Newsletter of the Committee on Divine
+Worship, addresses "typical uses of the liturgical texts in English and/or
+Spanish". Under the heading for posting text online it says: "Typically,
+permission is not granted to post the liturgical texts online." It requires a
+written agreement "to reproduce the readings in English or Spanish and the Mass
+texts in Spanish" in weekly worship aids and in pew resources [verified,
+Wayback capture]. For the Spanish texts the USCCB actually licenses, this page
+is the licensor's own word. No competing grant exists, and policy section 6's
+"What none of that reaches" paragraph applies to it unchanged.
+
+The older Policy on Electronic Copyrights adds: "With the exception of
+publication permission for single daily collects from the Roman Missal, no
+permission will be given for the publication of liturgical texts on the
+Internet at this time" [verified, Wayback capture]. As written it describes a
+permission given on request, not a standing grant. Whether "the Roman Missal"
+there reaches the Misal Romano is not stated, and this record does not assume
+it. It is the subject of the first permission request below.
+"""
+
+[[no_standing_grant.unregistered_sources]]
+title = "USCCB, Copyright Permission Requirements for the Use of Liturgical Texts (excerpted from the July-August 2021 Newsletter), Wayback Machine raw capture of 15 April 2026"
+url = "https://web.archive.org/web/20260415233207id_/https://www.usccb.org/committees/divine-worship/policies/copyright-permissions-requirements"
+live_url = "https://www.usccb.org/committees/divine-worship/policies/copyright-permissions-requirements"
+retrieved = "2026-12-12"
+sha256 = "8f1391a1b2887a0c24e35cc170c9e952a383e35d570b8786f077b9911f6b6106"
+byte_size = 49732
+evidence = "verified"
+supports = "English and/or Spanish scope; online posting typically not permitted; written agreement for the Mass texts in Spanish in worship aids and pew resources; the RSS carve-out"
+
+[[no_standing_grant.unregistered_sources]]
+title = "USCCB Committee on Divine Worship, Policies (Policy on Electronic Copyrights), Wayback Machine raw capture of 9 February 2026"
+url = "https://web.archive.org/web/20260209075334id_/https://www.usccb.org/committees/divine-worship/policies"
+live_url = "https://www.usccb.org/committees/divine-worship/policies"
+retrieved = "2026-12-12"
+sha256 = "447650d1c14746f1d24e9cca6e2708c4535751b26bc25d4e4407a9a2be7bbf53"
+byte_size = 48458
+evidence = "verified"
+supports = "single daily collects exception; no permission for Internet publication of liturgical texts"
+
+[the_leccionario]
+id = "leccionario-used-in-the-united-states"
+question = "Which Leccionario do United States Spanish celebrations use, and may its readings be reproduced here?"
+answer = "The Mexican Leccionario of the CEM's Comisión Episcopal de Pastoral Litúrgica, which the USCCB itself publishes online under permission. Its text may not be reproduced here; its assignments may be cited and the USCCB page linked."
+reasoning = """
+There is no United States Spanish Leccionario in use. The USCCB's own Spanish
+daily-readings pages state their source: "Los textos de la Sagrada Escritura
+utilizados en esta obra han sido tomados de los Leccionarios I, II y III,
+propiedad de la Comisión Episcopal de Pastoral Litúrgica de la Conferencia
+Episcopal Mexicana, copyright © 1987, quinta edición de septiembre de 2004.
+Utilizados con permiso. Todos los derechos reservados." They add that, because
+of printing permissions, the responsorial psalms given there are those of the
+Leccionario used in Mexico, and that a parish may use a different text
+[verified on the pages for 29 November and 6 December 2026, which head the
+readings "Lectionary: 2" and "Lectionary: 5"]. The permission they record is
+the CEM's to the USCCB, not to this project.
+
+The 2025 Guidelines' section "Participation Aids in Other Languages" (printed
+pp. 37-38) allows, for ritual texts with no United States Spanish edition, any
+Spanish edition approved by another conference and confirmed by the Apostolic
+See [verified in bytes matching the registered PDF's SHA-256]. This record does
+not decide which Leccionario a given United States parish proclaims. It
+records that the maintainer chose the Mexican Leccionario, as the USCCB
+publishes it, for this edition-locale on 2026-12-12.
+
+Assignment is not text (policy section 9). Which passage is appointed, and its
+citation in Leccionario numbering, is a fact this project records. The reading
+text is linked at https://bible.usccb.org/es, never stored. The USCCB's RSS page
+lists a Spanish daily-readings feed beside the English one. It also states that
+no permission or fee is needed to display the daily readings through an RSS
+feed on a website that asks nothing of value from its users [verified, Wayback
+capture]. That is an authorized syndication route under policy section 1, step
+4, and nothing here implements it. Like the English feed, it is never a right
+to build a local Leccionario corpus.
+"""
+psalm_caution = """
+Because the USCCB says its pages print Mexico's psalter by reason of
+permissions, and a parish may use another text, the responsorial psalm's
+wording is not even uniform across the United States. A study must cite the
+psalm and its response by locus and must not present the USCCB page's psalm
+text as the one every parish hears.
+"""
+source_ids = [
+  "artifact.united-states-conference-of-catholic-bishops.guidelines-publication-liturgical-books.2025-first-printing.usccb-pdf-daab2999",
+]
+
+[[the_leccionario.unregistered_sources]]
+title = "USCCB, Lecturas de Hoy, Primer Domingo de Adviento, 29 November 2026"
+url = "https://bible.usccb.org/es/bible/lecturas/112926.cfm"
+retrieved = "2026-12-12"
+sha256 = "de3b4b4794ef97834a0652b51c4dba91e67b0170e9018e1af8339b91c951e1c5"
+byte_size = 54942
+evidence = "verified"
+supports = "Mexican Leccionario notice; psalter caution; heading Lectionary: 2"
+
+[[the_leccionario.unregistered_sources]]
+title = "USCCB, Lecturas de Hoy, Segundo Domingo de Adviento, 6 December 2026"
+url = "https://bible.usccb.org/es/bible/lecturas/120626.cfm"
+retrieved = "2026-12-12"
+sha256 = "ea549b7471252933a0ab4f85bb2f88b9f90da95edb32ba2ff72770213adb0c69"
+byte_size = 55772
+evidence = "verified"
+supports = "Mexican Leccionario notice; psalter caution; heading Lectionary: 5"
+
+[[the_leccionario.unregistered_sources]]
+title = "USCCB, RSS feeds, Wayback Machine raw capture of 14 November 2025"
+url = "https://web.archive.org/web/20251114033244id_/https://www.usccb.org/subscribe/rss"
+live_url = "https://www.usccb.org/subscribe/rss"
+retrieved = "2026-12-12"
+sha256 = "a88271bbbe211bef645c0a5cfb0bd037cb1884f0e2b3f0671da78a404be12a20"
+byte_size = 43936
+evidence = "verified"
+supports = "Daily Readings feeds in English and en Español; the no-fee RSS display statement; e-books and applications require a license"
+
+[the_superseded_us_leccionario]
+id = "us-leccionario-2009"
+question = "Is there a United States Spanish Leccionario that should be cited instead?"
+answer = "Not in use. The 2009 book was confirmed and then abandoned; a future one awaits a new liturgical Bible."
+reasoning = """
+The USCCB approved a United States Leccionario in June 2009. It used the
+Mexican Leccionario's readings with the psalms of Spain's. The Congregation
+confirmed it by a decree of 12 June 2013 (Prot. n. 69/10/L) [verified: BCDW
+Newsletter, August-September 2013]. The November-December 2018 Newsletter
+reports that it "was approved in 2009 and confirmed by the Holy See in 2011",
+was found to have serious technical deficiencies, and "was forced to be
+abandoned". The same newsletter says a future Leccionario will correspond to
+the Biblia de la Iglesia en América, prepared with Latin American conferences
+[verified]. The two newsletters disagree on the confirmation year; the 2013
+decree date is the primary statement and is preferred. When and how the
+abandonment took effect is not established here. No chapter of this record
+depends on that book.
+"""
+
+[[the_superseded_us_leccionario.unregistered_sources]]
+title = "USCCB Committee on Divine Worship, Newsletter, August-September 2013"
+url = "https://www.usccb.org/resources/newsletter-2013-08-and-09.pdf"
+retrieved = "2026-12-12"
+sha256 = "573a153d44e211b2331e249f4c92167f6f559c839e28da2430f3a8b907f616c4"
+evidence = "verified"
+supports = "decree of 12 June 2013, Prot. n. 69/10/L; Mexican readings with the psalms of Spain"
+
+[[the_superseded_us_leccionario.unregistered_sources]]
+title = "USCCB Committee on Divine Worship, Newsletter, vol. LIV, November-December 2018"
+url = "https://www.usccb.org/resources/newsletter-2018-11-and-12.pdf"
+retrieved = "2026-12-12"
+sha256 = "dcc1f6b999f0cf8d7727e5139da26d9634ec48970a993b88bbe4b1ce9ced83b9"
+evidence = "verified"
+supports = "the 2009 Leccionario abandoned; the Biblia de la Iglesia en América as the future basis"
+
+[celebration_titles]
+id = "spanish-celebration-titles"
+question = "May the Spanish names of celebrations be used, and may the list they come from be reproduced?"
+answer = "Individual titles may be used as names. The list itself is not reproduced. This is a working position for the maintainer to confirm."
+authority = """
+The authoritative Spanish titles are the list headed TÍTULOS LITÚRGICOS in the
+Spanish appendix of the USCCB's annual Liturgical Calendar for the Dioceses of
+the United States of America. The appendix says it gives "los títulos de los
+días litúrgicos, según se ofrece en la edición estadounidense del Misal Romano,
+Tercera Edición (2018)". In the 2027 calendar, which opens with the First
+Sunday of Advent on 29 November 2026, the appendix begins on printed p. 51
+(PDF p. 53) and the list on printed p. 54 (PDF p. 56). Its first entry gives the Advent Sundays
+as "[I, II, III, IV] Domingo de Adviento" [verified in the registered artifact's
+bytes]. The 2026 calendar's list is registered by month as passages of that
+edition. Both calendar artifacts are restricted: their copyright pages reserve
+all rights to the USCCB [recorded].
+
+Other USCCB surfaces style the same days differently. The Spanish readings
+pages head them "Primer Domingo de Adviento" and "Segundo Domingo de Adviento"
+[verified]. The Misal's own form, as the calendar reports it, governs a title
+this project presents as the celebration's name. A study that quotes a page's
+heading quotes it as that page prints it.
+"""
+working_position = """
+A single liturgical title is a short phrase and a name. Words and short phrases
+such as names and titles are not subject to copyright under 37 C.F.R. section
+202.1(a), the basis this repository already applies to short statutory rubrics
+[recorded: canon-law-rights-v1.toml]. Using the title of the day, one
+celebration at a time, as the name of a study and in its prose is therefore
+treated as lawful.
+
+The list as a whole is a different object. Its selection and arrangement could
+attract a compilation claim, and the calendar's notice reserves every part of
+the document. So the list is not reproduced, mirrored, bundled or projected
+into a table of titles, and no Spanish calendar of names is built by copying
+it. A title is carried only where a celebration this project actually treats
+needs its name, and is cited to the list by date and page.
+
+This position is the project's own reading, unadjudicated. It is recorded
+because the alternative, a study with no Spanish name for its own day, would
+defeat the edition, and because writing it down is what lets the maintainer
+overturn it in one place.
+"""
+source_ids = [
+  "artifact.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2027.usccb-pdf-d7997b57",
+  "passage.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2026.titulos-liturgicos-septiembre",
+]
+
+[study_classification]
+id = "spanish-study-classification"
+question = "Do the Spanish studies fall under the Guidelines' para. 69 class of non-liturgical publications that quote liturgical texts?"
+answer = "Possibly, and unsettled. The Secretariat decides; nothing here relies on it."
+reasoning = """
+Paragraph 69 describes texts that quote portions of liturgical texts and are
+not complete ritual texts, not intended for liturgical use, and not usable
+liturgically. A source-critical study and its comparison may fit it. Policy
+section 7.2 already holds that this is a possible category and not a
+publication basis until the Secretariat classifies the surface. Even inside
+para. 69, a license from the owner would still be needed for any Spanish
+liturgical text quoted. The present studies quote none, so the classification
+changes nothing today. It is the subject of the second permission request
+below.
+"""
+source_ids = [
+  "passage.united-states-conference-of-catholic-bishops.guidelines-publication-liturgical-books.2025-first-printing.non-liturgical-publications-that-quote",
+  "passage.united-states-conference-of-catholic-bishops.guidelines-publication-liturgical-books.2025-first-printing.devotional-classification-and-ambiguity",
+]
+
+[routes_examined]
+public_domain = "Refused. The Spanish translation dates from 2014 and 2017 with notice and an express reservation; no age route exists in any reader's lifetime."
+standing_licence = "Refused. No standing grant for the Misal Romano's Spanish or the Leccionario is published by the CEM, the CEPL or the USCCB."
+existing_project_permission = "Refused. The project holds no written permission from any of them."
+authorized_syndication = "Open for readings only and not implemented. The USCCB Spanish daily-readings RSS feed may be displayed on a free site; it reaches no Missal text and never a stored corpus. The chosen presentation is a link to the day's page."
+earlier_witness = "Refused for the Misal Romano. No public-domain Spanish antecedent of a postconciliar oration is registered, and the antecedent route of liturgical-english-rights-v1.toml would need a named Spanish antecedent, a shown Latin identity and an enumerated difference list for each prayer. None is attempted here."
+project_translation = "Refused for orations. The maintainer's 2026-12-12 decision gives each oration as its Latin incipit with a Spanish description and no Spanish text; this record also holds that a project Spanish rendering of a reform-composed prayer would not escape the Latin claim."
+public_domain_bible = "Open, separately. A public-domain Spanish Bible may serve as a labelled study text, never as the Leccionario's text, under its own rights record and THIRD_PARTY.md entry."
+
+[[permission_requests]]
+id = "spanish-sunday-collect"
+status = "not-sent"
+sender = "maintainer only"
+to = "USCCB Secretariat of Divine Worship, permissions"
+rightsholders = "USCCB and the Conferencia Episcopal Mexicana (joint © 2014 base translation); USCCB (© 2017 United States proper texts)"
+request = "Whether the Policy on Electronic Copyrights exception for single daily collects reaches the Spanish oración colecta of the United States Misal Romano for each Sunday studied, displayed on a free, no-registration, noncommercial study site, not downloadable and not for liturgical use. The request must ask whether the CEM's consent is also required."
+why_needed = "No other route listed in `routes_examined` reaches the Spanish collect."
+
+[[permission_requests]]
+id = "paragraph-69-classification"
+status = "not-sent"
+sender = "maintainer only"
+to = "USCCB Secretariat of Divine Worship"
+rightsholders = "not a rights request; a classification request"
+request = "Whether the Spanish proper studies and their Latin-Spanish comparison are non-liturgical publications that quote liturgical texts under para. 69 of the 2025 Guidelines for the Publication of Liturgical Books, and, if any Spanish liturgical text is later quoted, what license that requires."
+why_needed = "Policy section 7.2: the Secretariat decides, and until it does para. 69 is no publication basis."
+
+[[permission_requests]]
+id = "leccionario-readings"
+status = "not-sent"
+sender = "maintainer only"
+to = "Comisión Episcopal de Pastoral Litúrgica of the Conferencia Episcopal Mexicana, or its publisher (reported as Buena Prensa, unverified), and the USCCB as licensor"
+rightsholders = "CEM CEPL (Leccionarios I–III, © 1987, 5th edition September 2004)"
+request = "Display of the Sunday readings of named Sundays on a free study site, not downloadable, beside a study; a later request, after the link-out presentation has been in use."
+why_needed = "The link-out and the RSS route leave the reading text off this site; only a permission would put it here."
+
+[what_would_change_this]
+summary = """
+A published standing grant from the CEM or the USCCB; a written permission
+answering one of the requests above; a Secretariat classification together with
+a license; or a public-domain Spanish antecedent shown prayer by prayer. Any of
+them must be recorded here first, with its source, date and surface, before any
+Spanish liturgical text is written to a tracked file. Per policy section 13, the
+publication path must also be shown to render the text with its required
+notice before the import is declared done.
+"""

@@ -537,6 +537,50 @@
           ]
         }
       ]
+    },
+    {
+      "id": "roman-missal-es-us-2018",
+      "parent": "roman-2008-reimpressio-emendata",
+      "identity_status": "identified",
+      "language": "es-US",
+      "territory": "US",
+      "year": 2018,
+      "evidence_refs": [
+        "src/sources/inventories/missal-acquisition-audit-v1.toml#id=misal-romano-spanish-us-2018"
+      ],
+      "capabilities": {
+        "propers": {
+          "data_availability": "unavailable",
+          "publication_availability": "unavailable",
+          "collation": "unestablished"
+        },
+        "ordinary": {
+          "data_availability": "unavailable",
+          "publication_availability": "unavailable",
+          "collation": "unestablished"
+        }
+      },
+      "activation_requirements": [
+        {
+          "id": "acquire-2018-spanish-altar-book",
+          "kind": "source-acquisition",
+          "capabilities": ["propers", "ordinary"],
+          "need": "No copy of the United States Misal Romano is held or registered, so no Spanish slot can be collated; identify an authorized exemplar before any Spanish coverage is claimed.",
+          "evidence_refs": [
+            "src/sources/inventories/missal-acquisition-audit-v1.toml#id=misal-romano-spanish-us-2018"
+          ]
+        },
+        {
+          "id": "resolve-2018-spanish-publication-path",
+          "kind": "rights-review",
+          "capabilities": ["propers", "ordinary"],
+          "need": "Keep the USCCB and Conferencia Episcopal Mexicana Spanish text unpublished on every surface: no standing grant exists, and only a written permission or license the maintainer obtains could open one.",
+          "evidence_refs": [
+            "src/sources/inventories/liturgical-spanish-us-rights-v1.toml",
+            "src/sources/inventories/missal-acquisition-audit-v1.toml#id=misal-romano-spanish-us-2018"
+          ]
+        }
+      ]
     }
   ]
 }
