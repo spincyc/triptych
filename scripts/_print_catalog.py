@@ -146,6 +146,35 @@ def _review(records, released):
              "papal reused pages lack exact proofs")
 
 
+def _matches_canonical_json_input(payload: bytes, expected_sha256: str) -> bool:
+    """Accept exact compact JSON when its indent=2 expansion matches the pinned SHA-256."""
+    if hashlib.sha256(payload).hexdigest() == expected_sha256:
+        return True
+    try:
+        def _unique_pairs(pairs):
+            result = {}
+            for key, value in pairs:
+                _require(key not in result, f"duplicate JSON key: {key}")
+                result[key] = value
+            return result
+
+        def _reject_constant(value):
+            raise PrintCatalogError(f"non-finite JSON value: {value}")
+
+        obj = json.loads(
+            payload.decode("utf-8"),
+            object_pairs_hook=_unique_pairs,
+            parse_constant=_reject_constant,
+        )
+    except (UnicodeError, json.JSONDecodeError, PrintCatalogError):
+        return False
+    compact = (json.dumps(obj, ensure_ascii=False, sort_keys=True, separators=(",", ":")) + "\n").encode("utf-8")
+    if payload != compact:
+        return False
+    pretty = (json.dumps(obj, ensure_ascii=False, sort_keys=True, indent=2) + "\n").encode("utf-8")
+    return hashlib.sha256(pretty).hexdigest() == expected_sha256
+
+
 def _current_plan(records, release, wanted):
     plan = records.snapshots.header(release["source_plan"])
     provenance = plan.get("selection_plan", {})
@@ -153,7 +182,13 @@ def _current_plan(records, release, wanted):
              "papal release requires a frozen source-selection plan")
     pinned = set()
     for item in provenance["inputs"]:
-        records.read(item["path"], item)
+        if item["path"].endswith(".json") and "bytes" not in item:
+            payload = records.read(item["path"])
+            _require(_matches_canonical_json_input(payload, item.get("sha256", "")),
+                     f"source evidence SHA-256 mismatch: {item['path']}")
+            pinned.add(hashlib.sha256(payload).hexdigest())
+        else:
+            records.read(item["path"], item)
         pinned.add(item["sha256"])
     # An added withdrawal must take effect even when the frozen release and
     # all of its old inputs are still byte-identical.  Existing source-plan
