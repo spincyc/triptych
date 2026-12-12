@@ -1,0 +1,22 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.usfm-36-oba-6efb038a"
+edition_id = "edition.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon"
+artifact_type = "structured-text"
+media_type = "text/x-usfm; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "The translation is Félix Torres Amat's (1772-1847), first published 1823-1825 and printed here in Barcelona in 1883-1884; Gustave Doré died in 1883. It is in the public domain in the United States and everywhere by age. Emendatio (Reverdin Fides) made this transcription directly from the printed page images and dedicates its data to the public domain under CC0 1.0 Universal: its index for es-torres-amat-1884 declares licence CC0-1.0, and its licence page (https://emendatio.reverdin.eu/en/licenza/) dedicates all Emendatio collations, API structures and code under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)."
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://emendatio.reverdin.eu/scarica/es-torres-amat-1884.usfm.zip"
+provenance = "Complete member OBA.usfm of the Emendatio archive es-torres-amat-1884.usfm.zip (SHA-256 d0fbee011e6d43d55e375aef2c7a0f1dfba0b76e28d835493a035c1c239f06d8), retrieved whole on 2026-12-12 from the archive route the Emendatio API page names (/scarica/<id>.usfm.zip); the archive's central directory and member CRCs were verified before extraction."
+retrieved = "2026-12-12"
+sha256 = "6efb038a92f8a7eb348995bf5ff9100c9d9606582a158c334afb99a16ac7b582"
+byte_size = 4149
+path = "src/sources/works/felix-torres-amat/sagrada-biblia/editions/1883-barcelona-montaner-y-simon/artifacts/usfm-36-oba-6efb038a/OBA.usfm"
+derived_from = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.emendatio-usfm-zip-d0fbee01"
+transformation = "Exact ZIP-member extraction only: the complete OBA.usfm member is retained byte for byte, without Unicode, line-ending, whitespace, marker, spelling, chapter or verse changes."
+indexable = true
+encoding = "utf-8"
+notes = "La Profecía de Abdías: 1 chapters and 21 verses in Emendatio's transcription of the 1883-1884 Barcelona printing, Vulgate numbering. The member uses only the \\id, \\h, \\c and \\v markers, one verse per line. The printed italics, notes, chapter summaries and headings are not in the transcription. Read by scripts/_torres_amat_usfm.py."

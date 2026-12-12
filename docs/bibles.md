@@ -98,6 +98,9 @@ cases the same text is filed under a different book.
 
 A seventh edition, the Knox translation, is registered but is licensed rather
 than public domain; it is discussed under rights below.
+The Spanish Torres Amat translation (Barcelona 1883-1884 printing; 73 books, 1334
+chapters, 35,807 verses, Vulgate numbering, Gallican psalter) is registered in the
+source library for publication bindings but is not indexed for the reader or browser.
 
 The Catholic canon fixed at Trent is 73 books. The King James and the Revised
 Version print 80. The extra seven are not seven extra Catholic books.
@@ -596,7 +599,9 @@ answer is *nobody has established this* are all in
 
 Public domain by age is the ordinary basis here, and for most of the library it
 is uncomplicated: the Douay-Rheims Challoner revision dates to 1749-1752, the
-Clementine Vulgate to 1592.
+Clementine Vulgate to 1592. Torres Amat's Spanish translation (1823-1825) is public
+domain by age too; its Emendatio transcription is CC0, and the scans it was checked
+against are under the Public Domain Mark.
 
 Two of them are not uncomplicated, and in the same way. The King James Version and
 the Revised Version are public domain in the United States and everywhere else

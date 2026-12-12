@@ -1,0 +1,18 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.book-index-c15f4757"
+edition_id = "edition.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon"
+artifact_type = "reference-table"
+media_type = "text/tab-separated-values; charset=utf-8"
+storage = "tracked"
+rights_status = "project-created"
+rights_basis = "Triptych-created reference table recording the identity and naming of public-domain biblical books. It contains no third-party text beyond the printed book titles, and no exclusive right is claimed in the underlying facts."
+rights_jurisdiction = "United States"
+provenance = "Compiled by Triptych on 2026-12-12. Token, douay_title, modern_name, missal_latin_abbreviation and testament restate the Douay-Rheims Challoner book index row for the same canonical position, so a citation resolves to the same book in either edition; each USFM member was matched to its row by USFM book code (scripts/_torres_amat_usfm.USFM_CODES) and its chapter count checked against the Douay-Rheims. edition_title is the modern Spanish name a Spanish reader is shown for the book; alternate_names carries Spanish spellings and abbreviations; note records the printed running title as the transcription's \\h line gives it; chapters and verses are counted from the tracked verse text."
+retrieved = "2026-12-12"
+sha256 = "c15f4757e165e5d3dc2acd7de6bc07b0f7a28931cd946cb71962406af32fac1b"
+byte_size = 11392
+path = "src/sources/works/felix-torres-amat/sagrada-biblia/editions/1883-barcelona-montaner-y-simon/artifacts/book-index-c15f4757/book-index.tsv"
+indexable = true
+encoding = "utf-8"
+notes = "73 books. Tokens are shared with the Douay-Rheims and the Clementine. Spanish display names are modern es-US forms (1 Samuel, not the printing's Reyes I), so that the printing's own Vulgate names never stand where a modern Spanish reader would read another book: Torres Amat prints 1-2 Samuel as Los Reyes, libro I-II, 1-2 Kings as libro III-IV, and Nehemiah as II de Esdras, and those printed titles appear only in note. No alternate name of one book equals a name or token of another."

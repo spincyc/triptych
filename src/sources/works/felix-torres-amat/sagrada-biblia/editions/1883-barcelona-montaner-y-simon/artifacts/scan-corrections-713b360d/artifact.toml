@@ -1,0 +1,18 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-corrections-713b360d"
+edition_id = "edition.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon"
+artifact_type = "collation-report"
+media_type = "text/tab-separated-values; charset=utf-8"
+storage = "tracked"
+rights_status = "project-created"
+rights_basis = "Triptych-created verification record. It quotes only a few words of public-domain text to identify each reading and claims no exclusive right in the underlying facts."
+rights_jurisdiction = "United States"
+provenance = "Compiled by Triptych on 2026-12-12 from the readings marked differs in this edition's scan-collation table. Each row quotes the words as the tracked verse text gives them (transcription) and as the 1883-1884 printing shows them on the named Internet Archive leaf (printed)."
+retrieved = "2026-12-12"
+sha256 = "713b360d915ba141132ecb16a73d241ca343829f037de65d297399c6333cfadf"
+byte_size = 450
+path = "src/sources/works/felix-torres-amat/sagrada-biblia/editions/1883-barcelona-montaner-y-simon/artifacts/scan-corrections-713b360d/scan-corrections.tsv"
+encoding = "utf-8"
+indexable = true
+notes = "2 rows. The verse text is left as the transcription gives it: it stays a byte-replayable reading of the retained USFM, and these rows say where the printed page reads otherwise. A consumer quoting the printing itself, rather than the Emendatio transcription, applies the printed column. Italic type, which this printing uses for the translator's supplied words, is flattened throughout the transcription and is not recorded here as a difference."

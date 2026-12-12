@@ -118,6 +118,19 @@ extended to those support files. This boundary does not assert that all
 publisher packaging is nonredistributable. The exact unchanged complete Bible
 book members have their separately verified distribution basis.
 
+The retained USFM book members of Félix Torres Amat's Spanish translation of
+the Vulgate, in the Barcelona, Montaner y Simón 1883–1884 printing, come from
+Emendatio's transcription es-torres-amat-1884
+(https://emendatio.reverdin.eu/scarica/es-torres-amat-1884.usfm.zip), which
+its publisher dedicates to the public domain under
+[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+(https://emendatio.reverdin.eu/en/licenza/). The translation (1823–1825) and
+the printing are public domain in the United States by age. The Internet
+Archive scans of the Biblioteca de la Universidad de Sevilla copy
+(AI156–AI159) used for collation carry the Public Domain Mark 1.0. Only
+verse-to-scan locators and a few words of public-domain text are kept in the
+project's collation and correction tables.
+
 The retained 1871 English *City of God* texts are normalized derivatives of
 Project Gutenberg eBooks 45304 and 45305. Marcus Dods edited the edition and is
 the named translator; George Wilson translated Books IV, XVII, and XVIII, and

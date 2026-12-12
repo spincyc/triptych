@@ -1,0 +1,13 @@
+schema = 1
+record_type = "work"
+id = "work.felix-torres-amat.sagrada-biblia"
+title = "La Sagrada Biblia, traducida de la Vulgata latina al español por Félix Torres Amat"
+responsible = "Félix Torres Amat (1772-1847), Bishop of Astorga, translator"
+work_type = "biblical-translation"
+alternate_titles = ["Biblia de Torres Amat", "Torres Amat Bible", "La Sagrada Biblia nuevamente traducida de la Vulgata latina al español", "Sagrada Biblia (Torres Amat)"]
+languages = ["es"]
+locus_pattern = "[1-4]?[A-Z][A-Za-z]*\\.[1-9][0-9]*\\.[1-9][0-9]*(?:-(?:[1-9][0-9]*\\.)?[1-9][0-9]*)?"
+relations = ["work.catholic-church.vulgata-clementina", "work.english-college-of-douay.douay-rheims-bible"]
+description = "The Spanish Catholic Bible translated from the Latin Vulgate by Félix Torres Amat, Bishop of Astorga, first published at Madrid in 1823-1825 and reissued in a second edition in 1832-1835. It is the Spanish counterpart of the Douay-Rheims in this library: a translation of the Clementine Vulgate, in the Vulgate's chapter and verse numbering, with the Gallican psalter and the Vulgate's 73-book canon. It is a study text, not a liturgical translation, and not the Spanish text proclaimed at Mass in any territory. Edition records must keep each printing and each electronic transcription apart, because spelling and the translator's apparatus differ between them. A locus is BookToken.chapter.verse, optionally with a closing verse or chapter.verse after a hyphen, with the Douay-Rheims book tokens; Psalm numbers are the Vulgate ones, so Ps 84 here is Ps 85 in a modern Bible. Each edition's book index and verse-alias table carry its naming and its departures from the Clementine numbering."
+composed = "1823-1825"
+composed_basis = "Dated, as guidance/sources.md dates bible translations, by the act of translating: the first edition, Madrid 1823-1825. The date is the translation's, not the 1883-1884 printing registered as an edition; it was not checked against a copy of the first edition in this registration."

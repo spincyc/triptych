@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-38-miqueas-c28b4ade"
+edition_id = "edition.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon"
+artifact_type = "normalized-text"
+media_type = "text/tab-separated-values; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The verse text is Félix Torres Amat's Spanish translation (first published 1823-1825; the translator died in 1847) as printed at Barcelona in 1883-1884, out of copyright everywhere by age. It was transcribed by Emendatio, which dedicates its transcription to the public domain under CC0 1.0. This derivative contains only the scripture words with a mechanical reference column, and none of Emendatio's metadata, markup or added matter."
+rights_jurisdiction = "United States"
+retrieved = "2026-12-12"
+sha256 = "c28b4ade04f00d7636514edee26f10afa3066e1c558524ddf8863a628fde1286"
+byte_size = 19282
+path = "src/sources/works/felix-torres-amat/sagrada-biblia/editions/1883-barcelona-montaner-y-simon/artifacts/verse-text-38-miqueas-c28b4ade/38-miqueas.tsv"
+derived_from = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.usfm-38-mic-eed20ec4"
+transformation = "scripts/_torres_amat_usfm.verse_tsv over the exact USFM member: read \\c for the chapter and each \\v line for one printed verse, refusing any other marker, text outside a verse line, or an unordered address; collapse runs of whitespace to one space and strip the ends; emit \"book<TAB>chapter<TAB>verse<TAB>text\" with a header line, LF terminated, in the member's order, with the Douay-Rheims book token Mich. Nothing is renumbered and no word or spelling is changed. tools/tests/test_torres_amat_usfm.py replays the transformation."
+indexable = true
+encoding = "utf-8"
+notes = "Miqueas (Micah; printed title \"La Profecía de Micheas\"): 7 chapters and 104 verses, one LF-terminated physical line per printed verse after a header line, so verse v of chapter c is found by its Mich<TAB>c<TAB>v prefix. Chapter and verse numbers are the printing's own, which follow the Vulgate; read this edition's verse-aliases table before resolving a citation in another numbering. The words keep the 1884 spelling and accentuation (\"á\" as a word, \"Jesu-Christo\"), and the translator's italic additions are not distinguished from the text. This is a study text: it is not the Spanish text proclaimed at Mass."

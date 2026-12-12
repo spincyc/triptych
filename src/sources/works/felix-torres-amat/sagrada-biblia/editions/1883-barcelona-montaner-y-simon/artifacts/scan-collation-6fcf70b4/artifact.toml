@@ -1,0 +1,18 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-collation-6fcf70b4"
+edition_id = "edition.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon"
+artifact_type = "collation-report"
+media_type = "text/tab-separated-values; charset=utf-8"
+storage = "tracked"
+rights_status = "project-created"
+rights_basis = "Triptych-created verification record. It quotes only a few words of public-domain text to identify each reading and claims no exclusive right in the underlying facts."
+rights_jurisdiction = "United States"
+provenance = "Collated by Triptych on 2026-12-12: each verse of the tracked verse text was read word by word against the printed column on the named Internet Archive leaf, fetched whole as the IIIF JPEG rendition (https://iiif.archive.org/image/iiif/3/AI15N%2fAI15N_jp2.zip%2fAI15N_jp2%2fAI15N_NNNN.jp2/full/max/0/default.jpg, with the item and four-digit leaf filled in) and hashed on receipt; leaf_sha256 is the SHA-256 of that JPEG. The leaf for each verse was found through Emendatio's verse-to-scan map (https://emendatio.reverdin.eu/api/v1/bible-pages/es-torres-amat-1884.json, SHA-256 3eac55e2aeaf1b4f2c647a6ae58b0177287f236208b77b14ae9875cd9389fbb4) and confirmed by the printed running head and verse numbers. Leaves read: AI158 0018, AI158 0022, AI158 0048, AI158 0049, AI158 0050, AI158 0149, AI158 0190, AI158 0191, AI158 0196, AI158 0203, AI158 0215, AI158 0281, AI158 0391, AI159 0050, AI159 0064, AI159 0065, AI159 0076, AI159 0211, AI159 0281, AI159 0288, AI159 0339, AI159 0342."
+retrieved = "2026-12-12"
+sha256 = "6fcf70b437ac75f657ad24fe1d68a55b6d65426b82770cd555f81f5fa7f7d0fe"
+byte_size = 29216
+path = "src/sources/works/felix-torres-amat/sagrada-biblia/editions/1883-barcelona-montaner-y-simon/artifacts/scan-collation-6fcf70b4/scan-collation.tsv"
+encoding = "utf-8"
+indexable = true
+notes = "191 verses, 2 differing. Covers every verse the Claude First and Second Sundays of Advent (Year B) bind in the Douay-Rheims, in the shared Vulgate numbering, and the verses on either side of each numbering difference in the five chapters whose verse numbers differ from the Clementine's (Psalm 15:9-11, Ecclesiasticus 29:15-20, Isaias 45:22-26, 1 Thessalonians 4:10-14, 2 Thessalonians 2:9-12). outcome agrees means the words, spelling, accents and punctuation of the verse match the print once italic type is set aside; differs means a reading on the page is not the transcription's, and the reading is given in artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-corrections-713b360d. The leaf is Internet Archive's zero-padded image index in the item's JP2 archive, not the printed page or column number. Verses not listed here have not been collated on the scans."

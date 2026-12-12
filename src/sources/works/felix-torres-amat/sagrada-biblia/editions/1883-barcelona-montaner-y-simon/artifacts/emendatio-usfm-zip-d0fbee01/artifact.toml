@@ -1,0 +1,17 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.emendatio-usfm-zip-d0fbee01"
+edition_id = "edition.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon"
+artifact_type = "electronic-text"
+media_type = "application/zip"
+storage = "remote"
+rights_status = "licensed"
+rights_basis = "Emendatio (Reverdin Fides) dedicates this transcription to the public domain under CC0 1.0 Universal: its index for es-torres-amat-1884 declares licence CC0-1.0 and its licence page (https://emendatio.reverdin.eu/en/licenza/) dedicates all Emendatio collations, API structures and code under CC0 1.0. The underlying translation (Torres Amat, died 1847; printed 1883-1884) is in the public domain by age."
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://emendatio.reverdin.eu/scarica/es-torres-amat-1884.usfm.zip"
+provenance = "Retrieved whole over HTTPS on 2026-12-12 from the bulk-download route the Emendatio API page names for this Bible (/scarica/<id>.usfm.zip); HTTP 200, Last-Modified Thu, 03 Dec 2026 13:57:46 GMT, ETag \"tph2sa1488m\", Content-Length 1876918, and the same SHA-256 as a copy fetched earlier the same day. The ZIP central directory and every member CRC were verified. The companion JSON download https://emendatio.reverdin.eu/scarica/es-torres-amat-1884.json (SHA-256 b4ec5390bdb35378ca79c343876f22b81022942ee98bcca56e59bd9e74d8f78a, 5,713,769 bytes) was fetched the same day and its 35,807 verse strings compared equal to the USFM members; it is not registered."
+retrieved = "2026-12-12"
+sha256 = "d0fbee011e6d43d55e375aef2c7a0f1dfba0b76e28d835493a035c1c239f06d8"
+byte_size = 1876918
+notes = "Complete Emendatio USFM archive of es-torres-amat-1884, version 1.0.0 (date_modified 2026-11-20): 73 members, one per book of the Vulgate canon, each using only the \\id, \\h, \\c and \\v markers; no licence, readme or other member. Not retained: its 73 members are each tracked byte for byte as this edition's usfm-* artifacts, which derive from it, and an archive whose every member is tracked would duplicate them. The verse-to-page map at https://emendatio.reverdin.eu/api/v1/bible-pages/es-torres-amat-1884.json (SHA-256 3eac55e2aeaf1b4f2c647a6ae58b0177287f236208b77b14ae9875cd9389fbb4) was used to locate scan leaves for the collation and is cited, with its hash, in the scan-collation table."
