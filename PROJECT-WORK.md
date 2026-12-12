@@ -25,12 +25,11 @@ Both rite catalogues link their GPT editions.
 
 The reviewed publication trees are `1064d567f0e31c22a45d2286b66f7aa50bc93b4c`
 for the 1962 handbook and `3aa722e3cc6b3b0bf4e170a32288ca23f9afab4b` for the
-U.S. handbook. Both PDFs and both Markdown editions rebuilt byte for byte
-from these sources. In each edition the only change from the
-previously reviewed copy is the revision line, now 2026-12-11T17:43:34Z.
-On the two affected physical pages the date, references and rights notice
-remain legible and unclipped. Images of the other 25 pages matched their
-reviewed counterparts at 120 dpi.
+U.S. handbook. On reconciliation, both PDFs and both Markdown editions
+matched the reviewed copies byte for byte. During print review the
+revision line was updated to 2026-12-11T17:43:34Z. On the two affected
+pages the date, references and rights notice remained legible and
+unclipped. Images of the other 25 pages matched at 120 dpi.
 
 | Selected print edition | Physical pages inspected | PDF SHA-256 |
 | --- | ---: | --- |
@@ -41,6 +40,11 @@ The selected prints use the committed `liturgy-reference-v1` template
 and pdfTeX 1.40.29. Pandoc 3.11 produced the Markdown editions and
 Poppler 26.11.0 rendered the physical pages. The source and content
 validators passed for both books, as did both catalogue ownership tests.
+The full source check verified 11,758 bindings. Two independent browser
+builds agreed across 223,334 files. The web editions
+gained the two Christmas handbooks and their shared index was updated.
+All existing reader editions, including the three Fourth Sunday of Advent
+readers, retained their recorded hashes.
 
 ## GPT Fourth Sunday of Advent in the 1962 Missal
 
