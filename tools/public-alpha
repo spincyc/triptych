@@ -472,6 +472,7 @@ FIXED_ARTIFACT_INPUT_PATHS = {
     "scripts/_publication_reader.py",
     "scripts/_print_document.py",
     "scripts/_print_catalog.py",
+    "scripts/_gzip_packs.py",
     "scripts/_native_tex_publication.py",
     "scripts/_artifact_store.py",
     "scripts/_source_delivery_policy.py",
@@ -1185,6 +1186,30 @@ def prefetch_publication_dependencies(keys: Iterable[tuple[str, str]]) -> None:
     document_assembly().prefetch_dependencies(owners)
 
 
+def _compact_identity_digest(block: object) -> object:
+    if not isinstance(block, dict):
+        return block
+    compacted = {key: value for key, value in block.items() if key != "inputs"}
+    if isinstance(block.get("inputs"), list):
+        compacted["input_count"] = len(block["inputs"])
+    return compacted
+
+
+def manifest_source_identity(identity: dict) -> dict:
+    """Compact publication source identity for PUBLICATION-MANIFEST.json.
+
+    Retains every cryptographic SHA-256 commitment and input count while
+    omitting the quadratic per-output dependency path arrays.
+    """
+    return {
+        **identity,
+        "content": _compact_identity_digest(identity.get("content")),
+        "evidence": _compact_identity_digest(identity.get("evidence")),
+        "render": _compact_identity_digest(identity.get("render")),
+        "output": _compact_identity_digest(identity.get("output")),
+    }
+
+
 def publication_source_identity(provider: str, leaf: str) -> dict:
     from _document_schema import identities
     records = publication_source_records()
@@ -1539,7 +1564,20 @@ def pictorial_gallery_selection() -> tuple[dict[str, set[str]], set[str]]:
     return {leaf: set(paths) for leaf, paths in editions.items()}, set(sources)
 
 
-def pictorial_gallery_data(edition: str | None = None, *, _editions: dict[str, set[str]] | None = None) -> list[dict]:
+def _gallery_destination(default_destination: str, digest: str, *, native_assets: dict | None = None) -> str:
+    if native_assets:
+        native_route = f"native-tex/assets/{digest}.png"
+        if native_route in native_assets:
+            return native_route
+    return default_destination
+
+
+def pictorial_gallery_data(
+    edition: str | None = None,
+    *,
+    _editions: dict[str, set[str]] | None = None,
+    native_assets: dict | None = None,
+) -> list[dict]:
     """Describe exactly the artwork typeset by one edition, or the family union.
 
     An old artwork's review receipt does not make it a current illustration.
@@ -1652,10 +1690,14 @@ def pictorial_gallery_data(edition: str | None = None, *, _editions: dict[str, s
             raise ReleaseError(f"{source_relative}: admitted artwork has no object identity")
         if not all(isinstance(entry[item], int) and entry[item] > 0 for item in ("width", "height")):
             raise ReleaseError(f"{source_relative}: invalid canonical PNG dimensions")
-        destination = (
-            PICTORIAL_GALLERY_ASSET_ROOT
-            / f"{entry['sha256'][:16]}-{Path(source_relative).name}"
-        ).as_posix()
+        destination = _gallery_destination(
+            (
+                PICTORIAL_GALLERY_ASSET_ROOT
+                / f"{entry['sha256'][:16]}-{Path(source_relative).name}"
+            ).as_posix(),
+            entry["sha256"],
+            native_assets=native_assets,
+        )
         cards.append(
             {
                 **entry,
@@ -1907,7 +1949,7 @@ def postconciliar_pictorial_objects() -> list[dict]:
     return sorted(objects.values(), key=lambda item: (item["sort_order"], item["id"]))
 
 
-def postconciliar_pictorial_gallery_data() -> list[dict]:
+def postconciliar_pictorial_gallery_data(*, native_assets: dict | None = None) -> list[dict]:
     """Load and cryptographically verify approved postconciliar dictionary plates."""
     schema = _load_postconciliar_pictorial_toml(POSTCONCILIAR_PICTORIAL_SCHEMA_RELATIVE)
     patterns = _require_mapping(schema.get("id_patterns"), "inventory-schema.id_patterns")
@@ -1999,10 +2041,14 @@ def postconciliar_pictorial_gallery_data() -> list[dict]:
                 raise ReleaseError(f"{art_id}: superseded form {object_id!r} may not appear on a current plate")
 
         source_relative = path.relative_to(ROOT).as_posix()
-        destination = (
-            POSTCONCILIAR_PICTORIAL_GALLERY_ASSET_ROOT
-            / f"{actual_hash[:16]}-{path.name}"
-        ).as_posix()
+        destination = _gallery_destination(
+            (
+                POSTCONCILIAR_PICTORIAL_GALLERY_ASSET_ROOT
+                / f"{actual_hash[:16]}-{path.name}"
+            ).as_posix(),
+            actual_hash,
+            native_assets=native_assets,
+        )
         if destination in seen_destinations:
             raise ReleaseError(f"{art_id}: duplicate postconciliar gallery destination {destination}")
         seen_destinations.add(destination)
@@ -5198,6 +5244,7 @@ def artifact_authorization(manifest: dict, included: dict[tuple[str, str], dict]
                 (expires_at.astimezone(timezone.utc), authorization["expires_at"], authorization["timezone"])
             )
         conditions.update(authorization["conditions"])
+        site_sources = dict(sorted(authorization["site_sources"].items()))
         entries.append(
             {
                 "id": authorization_id,
@@ -5207,7 +5254,15 @@ def artifact_authorization(manifest: dict, included: dict[tuple[str, str], dict]
                 "expires_at": authorization["expires_at"],
                 "timezone": authorization["timezone"],
                 "conditions": sorted(authorization["conditions"]),
-                "site_sources": dict(sorted(authorization["site_sources"].items())),
+                "site_sources_sha256": hashlib.sha256(
+                    json.dumps(
+                        site_sources,
+                        ensure_ascii=False,
+                        sort_keys=True,
+                        separators=(",", ":"),
+                    ).encode("utf-8")
+                ).hexdigest(),
+                "site_sources_count": len(site_sources),
             }
         )
     latest_effective = max(effective_candidates)[1] if effective_candidates else None
@@ -5259,7 +5314,7 @@ def artifact_manifest_data(
                 "status": "alpha",
                 "print": publication_print_path(provider, leaf),
                 "authorization": authorization_id,
-                "source_identity": publication_source_identity(provider, leaf),
+                "source_identity": manifest_source_identity(publication_source_identity(provider, leaf)),
             }
         )
         if publication_reader_path(provider, leaf) in readers:
@@ -5312,12 +5367,13 @@ def expected_artifact_files(
     expected = set(PAGE_MAP.values())
     has_1962_pictorial = (ROOT / PICTORIAL_MANIFEST_RELATIVE).is_file()
     has_postconciliar_pictorial = (ROOT / POSTCONCILIAR_PICTORIAL_MANIFEST_RELATIVE).is_file()
+    native_assets = native_tex_catalog()["assets"]
     if has_1962_pictorial:
         expected.add(PICTORIAL_GALLERY_OUTPUT)
-        expected.update(card["destination"] for card in pictorial_gallery_data())
+        expected.update(card["destination"] for card in pictorial_gallery_data(native_assets=native_assets))
     if has_postconciliar_pictorial:
         expected.add(POSTCONCILIAR_PICTORIAL_GALLERY_OUTPUT)
-        expected.update(card["destination"] for card in postconciliar_pictorial_gallery_data())
+        expected.update(card["destination"] for card in postconciliar_pictorial_gallery_data(native_assets=native_assets))
     if has_1962_pictorial or has_postconciliar_pictorial:
         expected.add(PICTORIAL_SCRIPT_ASSET)
     if calendar_ics_declared():
@@ -7735,8 +7791,8 @@ def render_reading_plan_ics_page(
     )
 
 
-def render_pictorial_gallery(preview: bool, authorization: dict) -> str:
-    rows = pictorial_dictionary_rows(pictorial_gallery_data())
+def render_pictorial_gallery(preview: bool, authorization: dict, *, native_assets: dict | None = None) -> str:
+    rows = pictorial_dictionary_rows(pictorial_gallery_data(native_assets=native_assets))
     escape = html.escape
     options = ''.join(f'<option value="{escape(row["group_id"])}">{escape(row["group"])}</option>'
                       for index, row in enumerate(rows)
@@ -8171,8 +8227,8 @@ def postconciliar_pictorial_definition_notes(
     return "".join(parts)
 
 
-def render_postconciliar_pictorial_gallery(preview: bool, authorization: dict) -> str:
-    cards = postconciliar_pictorial_gallery_data()
+def render_postconciliar_pictorial_gallery(preview: bool, authorization: dict, *, native_assets: dict | None = None) -> str:
+    cards = postconciliar_pictorial_gallery_data(native_assets=native_assets)
     objects = postconciliar_pictorial_objects()
     objects_by_id = {obj["id"]: obj for obj in objects}
     rows = postconciliar_pictorial_dictionary_rows(cards, objects)
@@ -9155,27 +9211,28 @@ def _verify_snapshot_contents(
 
     has_1962_pictorial = (ROOT / PICTORIAL_MANIFEST_RELATIVE).is_file()
     has_postconciliar_pictorial = (ROOT / POSTCONCILIAR_PICTORIAL_MANIFEST_RELATIVE).is_file()
+    native_assets = native_tex_catalog()["assets"]
     if has_1962_pictorial:
         gallery_path = output / PICTORIAL_GALLERY_OUTPUT
-        expected_gallery = render_pictorial_gallery(preview, expected_authorization)
+        expected_gallery = render_pictorial_gallery(preview, expected_authorization, native_assets=native_assets)
         if gallery_path.is_file() and gallery_path.read_text(
             encoding="utf-8", errors="replace"
         ) != expected_gallery:
             errors.append(f"{PICTORIAL_GALLERY_OUTPUT}: generated gallery does not match canonical inputs")
-        for card in pictorial_gallery_data():
+        for card in pictorial_gallery_data(native_assets=native_assets):
             artifact_path = output / card["destination"]
             if artifact_path.is_file() and sha256(artifact_path) != card["sha256"]:
                 errors.append(f"{card['destination']}: gallery PNG does not match canonical bytes")
     if has_postconciliar_pictorial:
         gallery_path = output / POSTCONCILIAR_PICTORIAL_GALLERY_OUTPUT
-        expected_gallery = render_postconciliar_pictorial_gallery(preview, expected_authorization)
+        expected_gallery = render_postconciliar_pictorial_gallery(preview, expected_authorization, native_assets=native_assets)
         if gallery_path.is_file() and gallery_path.read_text(
             encoding="utf-8", errors="replace"
         ) != expected_gallery:
             errors.append(
                 f"{POSTCONCILIAR_PICTORIAL_GALLERY_OUTPUT}: generated gallery does not match canonical inputs"
             )
-        for card in postconciliar_pictorial_gallery_data():
+        for card in postconciliar_pictorial_gallery_data(native_assets=native_assets):
             artifact_path = output / card["destination"]
             if artifact_path.is_file() and sha256(artifact_path) != card["sha256"]:
                 errors.append(f"{card['destination']}: gallery PNG does not match canonical bytes")
@@ -9278,18 +9335,24 @@ def _verify_snapshot_contents(
     )
     native_source_texts = {
         relative for relative, asset in native_tex_catalog()["assets"].items()
-        if asset.get("kind") == "source-text"
+        if asset.get("kind") in {"source-text", "source-bundle", "source-pack"}
     }
     # Privacy, fragment and catalog checks read the same private artifact
     # snapshot. Discard its parsed links and anchors with this verification.
+    from _gzip_packs import gunzip_bytes
     parse_html = cache(parsed_html)
     for path in output.rglob("*"):
         relative = path.relative_to(output).as_posix()
-        if (not path.is_file() or path.suffix not in TEXT_SUFFIXES | {".svg"}
+        is_gzip_json = path.name.endswith(".json.gz")
+        if (not path.is_file() or (path.suffix not in TEXT_SUFFIXES | {".svg"}
+                and not is_gzip_json
                 and path.name not in {"robots.txt", "SHA256SUMS", "_headers"}
-                and relative not in native_source_texts):
+                and relative not in native_source_texts)):
             continue
-        text = path.read_text(encoding="utf-8", errors="replace")
+        if is_gzip_json or (relative in native_source_texts and path.suffix == ".bin"):
+            text = gunzip_bytes(path.read_bytes()).decode("utf-8", errors="replace")
+        else:
+            text = path.read_text(encoding="utf-8", errors="replace")
         privacy_text = public_native_loader_privacy_text(relative, text)
         for literal, pattern, label in privacy_patterns:
             if literal in privacy_text and pattern.search(privacy_text):
@@ -9318,7 +9381,7 @@ def _verify_snapshot_contents(
                             f"{relative}: links to excluded publication "
                             f"{publication_label(excluded_key, primary)}"
                         )
-            elif (path.suffix == ".json" or relative in native_source_texts) and any(
+            elif (path.suffix == ".json" or is_gzip_json or relative in native_source_texts) and any(
                 target in text for target in excluded_targets
             ):
                 errors.append(
@@ -9829,12 +9892,15 @@ def _build_site_contents(
         writer.copy(TEMPLATE_ROOT / PICTORIAL_SCRIPT_ASSET, PICTORIAL_SCRIPT_ASSET)
     if calendar_ics_declared() or reading_plan_ics_declared():
         writer.copy(TEMPLATE_ROOT / CALENDAR_ICS_SCRIPT_ASSET, CALENDAR_ICS_SCRIPT_ASSET)
+    native_assets = native_tex_catalog()["assets"]
     if has_1962_pictorial:
-        for card in pictorial_gallery_data():
-            writer.copy(card["source"], card["destination"])
+        for card in pictorial_gallery_data(native_assets=native_assets):
+            if card["destination"] not in native_assets:
+                writer.copy(card["source"], card["destination"])
     if has_postconciliar_pictorial:
-        for card in postconciliar_pictorial_gallery_data():
-            writer.copy(card["source"], card["destination"])
+        for card in postconciliar_pictorial_gallery_data(native_assets=native_assets):
+            if card["destination"] not in native_assets:
+                writer.copy(card["source"], card["destination"])
 
     assemble_web_data(writer, preview, authorization, pdf_aliases)
 
@@ -9874,12 +9940,12 @@ def _build_site_contents(
     if has_1962_pictorial:
         writer.text(
             PICTORIAL_GALLERY_OUTPUT,
-            render_pictorial_gallery(preview, authorization),
+            render_pictorial_gallery(preview, authorization, native_assets=native_assets),
         )
     if has_postconciliar_pictorial:
         writer.text(
             POSTCONCILIAR_PICTORIAL_GALLERY_OUTPUT,
-            render_postconciliar_pictorial_gallery(preview, authorization),
+            render_postconciliar_pictorial_gallery(preview, authorization, native_assets=native_assets),
         )
     if calendar_ics_declared():
         ics_payloads = calendar_ics_payloads()

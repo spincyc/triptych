@@ -11,7 +11,7 @@
   const encoder = new TextEncoder();
   // Bump the implementation key when bridge,
   // convergence or output checks change without changing the admitted pins.
-  const COMPILER_VERSION = 'triptych-native-tex-v4';
+  const COMPILER_VERSION = 'triptych-native-tex-v5';
   const PDF_CACHE = 'triptych-native-pdf-v1';
   const CACHE_BYTES = 64 * 1024 * 1024;
   const CACHE_ENTRIES = 3;
@@ -22,10 +22,27 @@
     if (signal && signal.aborted) throw new DOMException('PDF generation cancelled.', 'AbortError');
   }
 
+  function allowedDataOrigin() {
+    const configured = typeof global.TRIPTYCH_DATA_ORIGIN === 'string' && global.TRIPTYCH_DATA_ORIGIN
+      ? global.TRIPTYCH_DATA_ORIGIN
+      : (typeof document !== 'undefined' && document.querySelector
+          ? (document.querySelector('meta[name="triptych-data-origin"]')?.getAttribute('content') || '')
+          : '');
+    if (!configured) return null;
+    try {
+      const parsed = new URL(configured);
+      return /^https?:$/.test(parsed.protocol) && !parsed.username && !parsed.password ? parsed.origin : null;
+    } catch (_) {
+      return null;
+    }
+  }
+
   function sameOrigin(value, base) {
     const url = new URL(value, base);
     const origin = new URL(document.baseURI).origin;
-    if (url.origin !== origin || !/^https?:$/.test(url.protocol) || url.username || url.password || url.hash) {
+    const dataOrigin = allowedDataOrigin();
+    const okOrigin = url.origin === origin || (dataOrigin && url.origin === dataOrigin);
+    if (!okOrigin || !/^https?:$/.test(url.protocol) || url.username || url.password || url.hash) {
       throw new Error('The print source and runtime must be served by this website.');
     }
     return url.href;
@@ -256,14 +273,50 @@
     return amount => { loadedBytes += amount; publish(); };
   }
 
+  async function maybeGunzip(bytes, signal) {
+    if (bytes.byteLength < 2 || bytes[0] !== 0x1f || bytes[1] !== 0x8b) return bytes;
+    if (typeof DecompressionStream !== 'function') {
+      throw new Error('This browser cannot unpack the native TeX assets. Use a browser with gzip decompression support.');
+    }
+    const reader = gzipStream(bytes, signal).getReader();
+    const chunks = [];
+    let total = 0;
+    const cooperate = taskBudget(signal);
+    const abort = () => { reader.cancel().catch(() => {}); };
+    signal.addEventListener('abort', abort, { once: true });
+    try {
+      stop(signal);
+      while (true) {
+        const { value, done } = await reader.read();
+        stop(signal);
+        if (done) break;
+        total += value.byteLength;
+        if (total > MAX_RESOURCE) throw new Error('A decompressed native print resource exceeds its size limit.');
+        chunks.push(value);
+        await cooperate();
+      }
+      const out = new Uint8Array(total);
+      let offset = 0;
+      for (const chunk of chunks) { out.set(chunk, offset); offset += chunk.byteLength; }
+      return out;
+    } finally {
+      signal.removeEventListener('abort', abort);
+      reader.cancel().catch(() => {});
+    }
+  }
+
   function transportPin(pin, base) {
     if (!resourcePin(pin)) throw new Error('Invalid native engine resource.');
     sameOrigin(pin.url, base);
     if (pin.transport !== undefined) {
       if (!resourcePin(pin.transport) || pin.transport.compression !== 'gzip') throw new Error('Invalid compressed native engine resource.');
       sameOrigin(pin.transport.url, base);
+      if (typeof DecompressionStream !== 'function') {
+        throw new Error('This browser cannot unpack the native TeX runtime. Use a browser with gzip decompression support.');
+      }
+      return pin.transport;
     }
-    return pin.transport && typeof DecompressionStream === 'function' ? pin.transport : pin;
+    return pin;
   }
 
   async function engineResource(pin, base, signal, onBytes) {
@@ -488,7 +541,10 @@
       }
       if (members.size !== expected.size) throw new Error('Incomplete native TeX package pack inventory.');
     }
-    if (runtime.texPacks !== undefined && typeof DecompressionStream === 'function') {
+    if (runtime.texPacks !== undefined) {
+      if (typeof DecompressionStream !== 'function') {
+        throw new Error('This browser cannot unpack the native TeX packages. Use a browser with gzip decompression support.');
+      }
       const groups = new Set(runtime.texPacks.filter(pack => requested && pack.font_group &&
         pack.files.some(file => requested.has(file.sha256 + ':' + file.bytes))).map(pack => pack.font_group));
       const selected = runtime.texPacks.filter(pack => !requested || !pack.deferred ||
@@ -952,7 +1008,7 @@ self.importScripts=function(...urls){
       const sourceDownload = downloadProgress(progress, 'Checking the original sources and print runtime',
         options.bundleBytes + options.runtimeBytes);
       const bundleBody = await verified(bundleURL, options.bundleSHA256, options.bundleBytes, signal, MAX_RESOURCE, 'default', sourceDownload);
-      const bundle = json(bundleBody, 'native source bundle');
+      const bundle = json(await maybeGunzip(bundleBody, signal), 'native source bundle');
       const renderSHA256 = await sourceRenderIdentity(bundle, bundleURL);
       const key = options.cache === false ? null : await cacheKey(options, bundleURL, runtimeURL, renderSHA256);
       if (key) {

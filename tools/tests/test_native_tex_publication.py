@@ -121,7 +121,7 @@ class NativeTeXPublicationTest(unittest.TestCase):
             transport = pin["transport"]
             self.assertEqual({field: pin[field] for field in ("url", "sha256", "bytes")},
                              original["engines"]["xelatex"][role])
-            self.assertIn(pin["url"], catalog["assets"])
+            self.assertNotIn(pin["url"], catalog["assets"])
             body = catalog["assets"][transport["url"]]["body"]
             self.assertEqual(transport, {"url": "native-tex/transports/" + digest(body) + ".bin",
                                         "sha256": digest(body), "bytes": len(body), "compression": "gzip"})
@@ -143,7 +143,7 @@ class NativeTeXPublicationTest(unittest.TestCase):
         descriptor = json.loads(initial["assets"][RUNTIME_ROUTE]["body"])
         self.assertEqual(descriptor["engines"]["pdflatex"]["wasm"]["transport"],
                          descriptor["engines"]["xelatex"]["wasm"]["transport"])
-        self.assertIn(first["url"], initial["assets"])
+        self.assertNotIn(first["url"], initial["assets"])
 
     def test_tiny_incompressible_and_already_gzipped_resources_keep_original_descriptors(self):
         gzip_body = gzip.compress(b"already compressed", mtime=0)
@@ -212,7 +212,7 @@ class NativeTeXPublicationTest(unittest.TestCase):
         published = json.loads(catalog["assets"][RUNTIME_ROUTE]["body"])
         self.assertEqual(self.runtime, original)
         self.assertEqual(published["texFiles"], original["texFiles"])
-        self.assertTrue(routes <= catalog["assets"].keys())
+        self.assertTrue(routes.isdisjoint(catalog["assets"].keys()))
         self.assertEqual(len(published["texPacks"]), 2)
         recovered = set()
         for pack in published["texPacks"]:
@@ -342,11 +342,13 @@ class NativeTeXPublicationTest(unittest.TestCase):
 
     def test_exact_admitted_bundle_and_pinned_runtime_are_the_only_public_files(self):
         catalog = self.build()
-        self.assertEqual(set(catalog["assets"]), {RUNTIME_ROUTE, self.runtime_route,
-                         self.source_catalog["bundles"][self.identity]["route"]})
+        expected_bundle_route = self.source_catalog["bundles"][self.identity]["route"] + ".gz"
+        self.assertEqual(set(catalog["assets"]), {RUNTIME_ROUTE, self.runtime_route, expected_bundle_route})
         self.assertEqual(set(catalog["selections"]), set(self.documents))
+        self.assertEqual(catalog["selections"][self.identity]["bundle_href"], expected_bundle_route)
         self.assertEqual(catalog["selections"][self.identity]["bundle_bytes"],
-                         len(next(iter(self.source_catalog["assets"].values()))))
+                         len(catalog["assets"][expected_bundle_route]["body"]))
+        self.assertEqual(json.loads(gzip.decompress(catalog["assets"][expected_bundle_route]["body"])), self.bundle)
         self.assertNotIn("https://example.org/source.tar.gz", catalog["assets"])
         self.assertTrue(set(INPUT_PATHS) <= set(catalog["source_paths"]))
         published_runtime = json.loads(catalog["assets"][RUNTIME_ROUTE]["body"])
@@ -435,6 +437,60 @@ class NativeTeXPublicationTest(unittest.TestCase):
                 (self.root / path).symlink_to(self.root / "src/gpt/work/main.tex")
             with self.subTest(path=path), self.assertRaises(NativeTeXPublicationError):
                 self.build(source_catalog=sources)
+
+    def test_published_bundle_strips_source_inputs_and_omits_packed_text_fallbacks(self):
+        import _native_print_bundles as bundles
+        sources = copy.deepcopy(self.source_catalog)
+        shared_body = (b"% shared tex\n" * 40)
+        shared_sha = digest(shared_body)
+        raw_route = f"native-tex/assets/{shared_sha}.bin"
+        packed = gzip.compress(shared_body, compresslevel=9, mtime=0)
+        pack_sha = digest(packed)
+        pack_route = f"native-tex/source-packs/{pack_sha}.bin"
+        bundle = {
+            "schema": bundles.SCHEMA,
+            "document": self.identity,
+            "output_id": self.identity,
+            "edition": "main",
+            "title": "Work",
+            "source_revision": self.revision,
+            "engine": "pdftex",
+            "format": "pdflatex",
+            "entrypoint": "src/gpt/work/main.tex",
+            "cwd": "src/gpt/work",
+            "environment": {"TEXINPUTS": "..:"},
+            "options": {"shell_escape": False, "minimum_passes": 2, "max_passes": 8, "settle_auxiliary_files": True},
+            "files": [
+                {"path": "src/common/shared.tex", "encoding": "url", "href": f"../assets/{shared_sha}.bin",
+                 "bytes": len(shared_body), "sha256": shared_sha},
+                {"path": "src/gpt/work/main.tex", "encoding": "utf8", "content": "\\input{shared}\n",
+                 "bytes": len(b"\\input{shared}\n"), "sha256": digest(b"\\input{shared}\n")},
+            ],
+            "sourcePacks": [{
+                "href": f"../source-packs/{pack_sha}.bin", "sha256": pack_sha,
+                "bytes": len(packed), "compression": "gzip", "expanded_bytes": len(shared_body),
+                "files": [{"sha256": shared_sha, "bytes": len(shared_body), "offset": 0}],
+            }],
+            "source_inputs": [{"path": "src/gpt/work/main.tex", "bytes": 15, "sha256": digest(b"\\input{shared}\n")}],
+            "computed_source_inputs": ["src/gpt/work/main.tex"],
+        }
+        bundle["render_sha256"] = bundles.render_identity(bundle)
+        bundle["content_sha256"] = digest(bundles.canonical(bundle))
+        raw_json = bundles.canonical(bundle) + b"\n"
+        in_route = f"native-tex/sources/{bundle['content_sha256']}.json"
+        sources["bundles"] = {self.identity: {"route": in_route, "sha256": digest(raw_json), "bytes": len(raw_json)}}
+        sources["assets"] = {in_route: raw_json, raw_route: shared_body, pack_route: packed}
+        catalog = self.build(source_catalog=sources)
+        self.assertNotIn(raw_route, catalog["assets"])
+        self.assertIn(pack_route, catalog["assets"])
+        pub_href = catalog["selections"][self.identity]["bundle_href"]
+        self.assertTrue(pub_href.endswith(".json.gz"))
+        pub_bundle = json.loads(gzip.decompress(catalog["assets"][pub_href]["body"]))
+        self.assertNotIn("source_inputs", pub_bundle)
+        self.assertNotIn("computed_source_inputs", pub_bundle)
+        self.assertEqual(pub_bundle["source_inputs_count"], 1)
+        self.assertEqual(pub_bundle["render_sha256"], bundle["render_sha256"])
+        bundles.validate_bundle(pub_bundle)
 
 
 class PublicAlphaNativeTeXTest(unittest.TestCase):
@@ -659,6 +715,22 @@ class PublicAlphaNativeTeXTest(unittest.TestCase):
             self.base.build_verified()
         self.assertIn("home-directory path", str(failure.exception))
         self.assertIn("local file URL", str(failure.exception))
+
+    def test_gzipped_source_bundle_and_source_pack_keep_privacy_scanning(self):
+        body = gzip.compress(b'{"content":"/home/private-user/secret"}\n', mtime=0)
+        route = "native-tex/sources/" + digest(body) + ".json.gz"
+        self.catalog["assets"][route] = {
+            "body": body, "bytes": len(body), "sha256": digest(body), "kind": "source-bundle",
+        }
+        with self.assertRaisesRegex(self.tool.ReleaseError, "home-directory path"):
+            self.base.build_verified()
+        self.catalog["assets"].pop(route)
+        pack_route = "native-tex/source-packs/" + digest(body) + ".bin"
+        self.catalog["assets"][pack_route] = {
+            "body": body, "bytes": len(body), "sha256": digest(body), "kind": "source-pack",
+        }
+        with self.assertRaisesRegex(self.tool.ReleaseError, "home-directory path"):
+            self.base.build_verified()
 
 
 if __name__ == "__main__":
