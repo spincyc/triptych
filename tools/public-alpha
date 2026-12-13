@@ -692,7 +692,10 @@ PDF_LINK_RE = re.compile(r"(?:\.\./)?pdf/([a-z0-9-]+)/([^)#\s]+)\.pdf(?:#[^)]*)?
 # Catalog links to a reviewed web edition. Catalog counting rules read only
 # PDF links, so a Read link never adds or moves a publication's one home.
 WEB_LINK_RE = re.compile(r"(?:\.\./)?web/([a-z0-9-]+)/([^)#\s]+)\.html(?:#[^)]*)?")
-SOURCE_PUBLICATION_LINK_RE = re.compile(r"(?:\.\./)?(?:web|print)/([a-z0-9-]+)/([^?#\s]+)\.html")
+# A catalog links an edition from its own depth: `library/` one level down,
+# a language's `es/library/` two. Where the link resolves is the site
+# verifier's question; this one reads which edition it names.
+SOURCE_PUBLICATION_LINK_RE = re.compile(r"(?:\.\./)*(?:web|print)/([a-z0-9-]+)/([^?#\s]+)\.html")
 CATALOG_PUBLICATION_ID_RE = re.compile(
     r"<!--\s*triptych-publication-id:\s*"
     r"(?:([a-z0-9-]+):)?"
