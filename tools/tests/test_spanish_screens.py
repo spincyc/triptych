@@ -364,6 +364,42 @@ class AdaptedEnglishScreens(SpanishLeaf, unittest.TestCase):
         self.assertEqual(_house_voice.house_voice(text, "es-US"), [])
 
 
+class SpanishQuotationAttribution(SpanishLeaf, unittest.TestCase):
+    """unquoted-not-quoted and restricted-not-reproduced read a Spanish leaf."""
+
+    def test_unquoted_not_quoted_finds_the_referencias(self):
+        problems, summary = self.check("unquoted-not-quoted")
+        self.assertEqual(problems, [])
+        self.assertIn("declared unquoted", summary)
+
+    def test_a_leaf_without_referencias_is_refused_in_spanish_terms(self):
+        self.replace("\\section*{Referencias}", "\\section*{Bibliografía}")
+        self.refused("unquoted-not-quoted", "no Referencias section")
+
+    def test_a_source_declared_unquoted_in_spanish_cannot_be_set(self):
+        self.replace("\\item San Jerónimo, \\work{Commentarii in Isaiam} XVII, PL~24.",
+                     "\\item San Jerónimo, \\work{Commentarii in Isaiam} XVII, PL~24; "
+                     "no se cita, solo se resume.")
+        problems = self.refused("unquoted-not-quoted", "jeronimo")
+        self.assertIn("declare unquoted", "\n".join(problems))
+
+    def test_spanishwitness_blocks_are_attributed_passages(self):
+        blocks = PREFLIGHT.attributed_blocks(self.leaf, "research", True)
+        self.assertIn("San Jerónimo, traducción propia del latín", blocks)
+        self.assertEqual(PREFLIGHT.attributed_blocks(self.leaf, "research"), [])
+
+
+class SpanishSenseLabels(unittest.TestCase):
+    def test_each_language_has_its_own_four_labels(self):
+        import _proper_components as components
+        spanish = ROOT / "src/claude" / SPANISH_DOC
+        english = ROOT / "src/claude" / ENGLISH_DOC
+        self.assertEqual(components.sense_labels(spanish),
+                         ["Literal", "Alegórico", "Moral", "Anagógico"])
+        self.assertEqual(components.sense_labels(english),
+                         ["Literal", "Allegorical", "Moral", "Anagogical"])
+
+
 class TheEnglishLeafIsUntouched(SpanishLeaf, unittest.TestCase):
     document = ENGLISH_DOC
 

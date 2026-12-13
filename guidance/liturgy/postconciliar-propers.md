@@ -262,7 +262,10 @@ the system named, as *Sal 79 (80)*; the Sunday's title as the *Títulos
 litúrgicos* list appended to the USCCB calendar for that liturgical year prints
 it; the Spanish names of
 the parts of the Mass in `src/sources/inventories/liturgical-terms-es-us-v1.toml`;
-and `\section*{Referencias}` for the used-reference list.
+`\section*{Referencias}` for the used-reference list; and the four senses
+labelled, in order, `Literal`, `Alegórico`, `Moral` and `Anagógico`, as the
+Spanish text of the Catechism names them (CEC 115-117), which the component
+check requires of an es-US leaf.
 
 **Gates and review.** The content preflights add `spanish-verb-forms`,
 `english-leakage`, `citation-format` and `quotation-sources` for a Spanish
@@ -294,8 +297,10 @@ Spanish and says that the table rows and their evidence stay in English. The
 rows, the chronology table's heads and the evidence come from the shared
 chronology corpus, which has no Spanish labels yet.
 
-The web edition currently keeps the English rights notice and revision label.
-Its converter inserts both and audits them in English.
+The web edition states the same rights colophon and revision label in
+Spanish: `tools/web-edition` reads `\TriptychSetLanguage{es-US}` from the
+leaf's preamble, restates both notices from `common/preamble`, and audits
+for the Spanish labels.
 
 pdfLaTeX sets the Spanish under T1 and UTF-8. It does not use babel, because
 babel is not established in all three pinned toolchains, so the Spanish is
