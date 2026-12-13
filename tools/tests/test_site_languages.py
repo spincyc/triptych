@@ -384,6 +384,75 @@ class PublisherTest(unittest.TestCase):
         self.assertEqual(english, (("Library", "index.html"), ("Liturgy", "library/liturgy.html")))
 
 
+def load_web_edition():
+    import importlib.machinery
+    import importlib.util
+    loader = importlib.machinery.SourceFileLoader("triptych_web_edition_languages", str(ROOT / "tools/web-edition"))
+    spec = importlib.util.spec_from_loader(loader.name, loader)
+    module = importlib.util.module_from_spec(spec)
+    sys.modules[spec.name] = module
+    spec.loader.exec_module(module)
+    return module
+
+
+class WebEditionNoticeTest(unittest.TestCase):
+    """A reader edition in another language states its notices in that language."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.edition = load_web_edition()
+
+    def test_the_preamble_selects_the_notice_language(self):
+        self.assertIsNone(self.edition.notice_language("\\usepackage{x}\n% \\TriptychSetLanguage{es-US}\n"))
+        self.assertEqual(self.edition.notice_language("\\TriptychSetLanguage{es-US}\n"), "es-US")
+        with self.assertRaises(self.edition.ConversionError):
+            self.edition.notice_language("\\TriptychSetLanguage{es-US}\\TriptychSetLanguage{fr}")
+
+    def test_default_language_editions_keep_the_shim(self):
+        self.assertEqual(self.edition.notice_overrides(None), "")
+        self.assertEqual(self.edition.notice_labels(None), ("Reuse and rights.", "Last revised (UTC):"))
+
+    def test_spanish_notices_come_from_the_print_preamble(self):
+        rights, revised = self.edition.language_notices("es-US")
+        self.assertTrue(rights.startswith("\\textbf{Reutilización y derechos.}"))
+        self.assertIn("deed.es", rights)
+        # The rendered-PDF revision check finds the stamp by the English phrase.
+        self.assertTrue(revised.endswith("Last revised (UTC):"))
+        overrides = self.edition.notice_overrides("es-US")
+        self.assertIn("\\renewcommand{\\TriptychRightsNotice}", overrides)
+        self.assertIn("\\renewcommand{\\AIDocumentRevisionTimestamp}[1]", overrides)
+        self.assertEqual(self.edition.notice_labels("es-US")[0], "Reutilización y derechos.")
+        with self.assertRaises(self.edition.ConversionError):
+            self.edition.language_notices("xx-XX")
+
+    def test_the_audit_asks_for_the_edition_language_label(self):
+        english = "Reuse and rights. Last revised (UTC): 2026"
+        spanish = "Reutilización y derechos. Última revisión · Last revised (UTC): 2026"
+        def notices(markdown, tag):
+            return [failure for failure in self.edition.audit_output("", markdown, notice_tag=tag)
+                    if "colophon" in failure or "revision timestamp" in failure]
+        self.assertEqual(notices(english, None), [])
+        self.assertEqual(notices(spanish, "es-US"), [])
+        self.assertEqual(notices(english, "es-US"), ["rights colophon missing from output",
+                                                     "revision timestamp missing from output"])
+
+    @unittest.skipUnless(shutil.which("pandoc"), "pandoc is not installed")
+    def test_pandoc_renders_the_spanish_notices(self):
+        import subprocess
+        shim = (ROOT / "scripts/web-shim.tex").read_text(encoding="utf-8")
+        document = (shim + "\n" + self.edition.notice_overrides("es-US")
+                    + "\\begin{document}\n\\AIDocumentRevisionTimestamp{2026-12-12}\n"
+                    "\\TriptychRightsNotice\n\\end{document}\n")
+        with tempfile.NamedTemporaryFile("w", suffix=".tex", encoding="utf-8") as handle:
+            handle.write(document)
+            handle.flush()
+            markdown = subprocess.run(["pandoc", "-f", "latex", "-t", "gfm", handle.name],
+                                      capture_output=True, text=True, check=True).stdout
+        self.assertIn("**Última revisión · Last revised (UTC):** 2026-12-12", markdown)
+        self.assertIn("**Reutilización y derechos.**", markdown)
+        self.assertNotIn("Reuse and rights", markdown)
+
+
 class RecordShapeTest(unittest.TestCase):
     def test_mirrored_pages_is_a_top_level_key(self):
         data = tomllib.loads((ROOT / languages.RECORD).read_text(encoding="utf-8"))

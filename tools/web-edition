@@ -3187,6 +3187,60 @@ def list_item_shortfalls(
     ]
 
 
+# A publication in another language selects its own words for the rights
+# colophon and the revision stamp with \TriptychSetLanguage{<tag>}, which its
+# common/propers-language-<tag>.tex calls. The words are common/preamble.tex's
+# (`\@namedef{TriptychRightsNoticeText@<tag>}`,
+# `\@namedef{TriptychRevisedLabel@<tag>}`), the one table of them for both
+# editions: the web shim states the default language's, and `notice_overrides`
+# restates the shim's two notices in the selected language from that table.
+SET_LANGUAGE_RE = re.compile(r"\\TriptychSetLanguage\s*\{([^{}]+)\}")
+DEFAULT_NOTICE_LABELS = ("Reuse and rights.", "Last revised (UTC):")
+
+
+def notice_language(preamble: str) -> str | None:
+    """The language a leaf's preamble selects for its notices, if any."""
+    tags = set(SET_LANGUAGE_RE.findall(mask_tex_comments(preamble)))
+    if len(tags) > 1:
+        raise ConversionError("the preamble selects more than one notice language: "
+                              + ", ".join(sorted(tags)))
+    return next(iter(tags), None)
+
+
+def language_notices(tag: str) -> tuple[str, str]:
+    """(rights colophon text, revision label) in `tag`, from common/preamble.tex."""
+    preamble = (SRC / "common/preamble.tex").read_text(encoding="utf-8")
+    words = []
+    for name in ("TriptychRightsNoticeText", "TriptychRevisedLabel"):
+        marker = f"\\@namedef{{{name}@{tag}}}"
+        at = preamble.find(marker)
+        if at < 0:
+            raise ConversionError(f"no publication notices for language {tag} in common/preamble")
+        words.append(re.sub(r"^%\s*", "", brace_group(preamble, at + len(marker))[0]).strip())
+    return words[0], words[1]
+
+
+def notice_overrides(tag: str | None) -> str:
+    """The shim's two notices restated in the selected language; nothing for the default."""
+    if tag is None:
+        return ""
+    rights, revised = language_notices(tag)
+    return ("\\renewcommand{\\AIDocumentRevisionTimestamp}[1]"
+            f"{{\\par\\textbf{{{revised}}} #1\\par}}\n"
+            f"\\renewcommand{{\\TriptychRightsNotice}}{{%\n  \\par{rights}\\par}}\n")
+
+
+def notice_labels(tag: str | None) -> tuple[str, str]:
+    """The (rights, revision) labels an edition in `tag` must carry."""
+    if tag is None:
+        return DEFAULT_NOTICE_LABELS
+    rights, revised = language_notices(tag)
+    label = re.match(r"\\textbf\{([^{}]+)\}", rights)
+    if label is None:
+        raise ConversionError(f"the {tag} rights colophon opens with no bold label")
+    return label.group(1), revised
+
+
 def audit_output(
     body: str,
     markdown: str,
@@ -3204,6 +3258,7 @@ def audit_output(
     preserve_titlepage: bool = False,
     source_block_openings: set[str] | None = None,
     raw_html_notes: set[str] | None = None,
+    notice_tag: str | None = None,
 ) -> list[str]:
     """Compare critical macro payloads in the LaTeX body against the Markdown.
 
@@ -3404,9 +3459,10 @@ def audit_output(
                 "generated chronology annotation payload shortfall: "
                 f"expected {expected_count}, found {actual_count}: {payload}"
             )
-    if "Reuse and rights." not in markdown:
+    rights_label, revised_label = notice_labels(notice_tag)
+    if rights_label not in markdown:
         failures.append("rights colophon missing from output")
-    if "Last revised (UTC):" not in markdown:
+    if revised_label not in markdown:
         failures.append("revision timestamp missing from output")
     # Model metadata is a contribution's model named on the page, or a bold
     # "Model:" field label. The word alone is not: the Ecclesiastical Latin
@@ -3579,7 +3635,9 @@ def convert_markdown(provider: str, leaf: str, *, selected: dict | None = None,
         failures = proper_anchor_failures(LABEL_RE.findall(strip_for_scan(body)), required_anchors, "source")
         if failures:
             raise ConversionError("\n".join(failures))
-    shim_source = shim_path.read_text(encoding="utf-8") + "\n" + web_figures.SHIM_ADDITIONS
+    notice_tag = notice_language(preamble)
+    shim_source = (shim_path.read_text(encoding="utf-8") + "\n" + web_figures.SHIM_ADDITIONS
+                   + "\n" + notice_overrides(notice_tag))
     shim_text, shim_bracketed = guard_opening_brackets(
         terminate_swallowers(fix_column_specs(set_text_dashes(shim_source)))
     )
@@ -3737,6 +3795,9 @@ def convert_markdown(provider: str, leaf: str, *, selected: dict | None = None,
         bool(selected is not None and selected.get("preserve_titlepage")),
         set(selected.get("source_openings", ())) if selected is not None else None,
         set(selected.get("raw_html_notes", ())) if selected is not None else None,
+        # Only a leaf that selects a language passes it, so an audit callback
+        # written for the default language keeps its signature.
+        **({"notice_tag": notice_tag} if notice_tag is not None else {}),
     )
     if expected_spans and rendered_table_spans(markdown) != expected_spans:
         failures.append("source multicolumn spans changed in site-rendered tables")

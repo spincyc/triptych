@@ -523,17 +523,15 @@ strings in `release/site-languages.toml`. The words `publication-reader.js`
 shows travel in the shell's `data-reader-strings` attribute, which only a
 non-default language's reader carries, so English readers are byte-identical
 to before. The reader body's own rights colophon and revision label are the
-print edition's words, not the site table's. A leaf in another language calls
+print edition's words, not the site table's: a leaf in another language calls
 `\TriptychSetLanguage{<tag>}` (from `common/propers-language-<tag>.tex`), and
-`common/preamble.tex` holds that language's notices
-(`TriptychRightsNoticeText@<tag>`, `TriptychRevisedLabel@<tag>`). Until
-`tools/web-edition` restates the shim's two notices from there, a Spanish
-reader's colophon and revision label are the shim's English ones. That change
-is held for the next browser-product record: `tools/web-edition` is in the
-code closure of the `documents` and `web-editions` products, so any edit to it
-must be recorded with two cold builds, which installing the first Spanish
-leaves needs anyway. It must never read `release/site-languages.toml`, an
-input those recipes do not declare.
+`tools/web-edition` restates the shim's two notices in that language from
+`common/preamble.tex`'s `TriptychRightsNoticeText@<tag>` and
+`TriptychRevisedLabel@<tag>`, then audits for that language's labels. So
+both editions share one source of those words, and `tools/web-edition` never
+reads `release/site-languages.toml`: it is in the code closure of the
+`documents` and `web-editions` browser products, whose recipes declare `src/`
+but not the language table.
 A Spanish reader's Previous and Next stay within Spanish publications:
 siblings are grouped by edition-locale directory. The header's language switch
 opens the counterpart edition when it is published and is marked planned when
