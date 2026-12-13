@@ -1,0 +1,241 @@
+schema = 2
+format_contract = "propers-format-v1"
+authority_contract = "authority-standing-v1"
+appointed_text_completeness = "rights-limited"
+presentation_contract = "interpretive-pagination-v1"
+chronology_presentation = "orientation-v4"
+# The twelve keys of instance/manifest.md and propers/verified.md, in
+# liturgical order. The Preface is appointed by the formulary's rubric; the
+# solemn blessing is optional. The verse before the Gospel is keyed
+# `acclamation`. The architecture is the English counterpart's, as the
+# Spanish edition must keep it; every file and sentence is this edition's own.
+element_keys = ["entrance-antiphon", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
+
+# Physical-page roles of the concise companion's fixed opening, to be written
+# by the concise author. The chronology role is the generated page; the
+# study's reviewed home for the same chronology is its terminal appendix
+# (component scriptural-date-location).
+[presentation]
+inventory = "concise-inventory"
+overview = "concise-overview"
+chronology = "concise-date-location"
+themes = "concise-themes"
+commentary = "concise-commentary"
+
+# --- Research study (main.tex) ------------------------------------------------
+
+[[components]]
+key = "opening"
+kind = "front-matter"
+path = "sections/00-apertura.tex"
+modes = ["research"]
+depends_on = []
+element_keys = ["entrance-antiphon", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
+references = ["propers/verified.md", "research/context.md", "research/scope.md", "research/renderings.toml"]
+
+[[components]]
+key = "appointed-texts"
+kind = "appointed-text"
+path = "sections/05-textos.tex"
+modes = ["research"]
+depends_on = []
+element_keys = ["entrance-antiphon", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
+references = ["propers/verified.md", "research/context.md", "research/renderings.toml"]
+
+[[components]]
+key = "each-element"
+kind = "proper-treatment"
+path = "sections/10-cada-texto.tex"
+modes = ["research"]
+depends_on = ["appointed-texts"]
+element_keys = ["entrance-antiphon", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
+references = ["propers/verified.md", "research/context.md", "research/scope.md", "research/renderings.toml"]
+
+[[components]]
+key = "rend-the-heavens"
+kind = "interpretive-lane"
+path = "sections/20-rasgar-los-cielos.tex"
+modes = ["research"]
+depends_on = ["each-element"]
+element_keys = ["entrance-antiphon", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
+references = ["research/interpretations.md", "research/scope.md", "research/renderings.toml"]
+
+[[components]]
+key = "watch-at-the-door"
+kind = "interpretive-lane"
+path = "sections/30-velar-a-la-puerta.tex"
+modes = ["research"]
+depends_on = ["each-element"]
+element_keys = ["entrance-antiphon", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
+references = ["research/interpretations.md", "research/scope.md", "research/renderings.toml"]
+
+[[components]]
+key = "clay-and-faithful-potter"
+kind = "interpretive-lane"
+path = "sections/40-barro-y-alfarero.tex"
+modes = ["research"]
+depends_on = ["each-element"]
+element_keys = ["entrance-antiphon", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
+references = ["research/interpretations.md", "research/scope.md", "research/renderings.toml"]
+
+[[components]]
+key = "comparison"
+kind = "front-matter"
+path = "sections/50-comparacion.tex"
+modes = ["research"]
+depends_on = ["rend-the-heavens", "watch-at-the-door", "clay-and-faithful-potter"]
+element_keys = ["entrance-antiphon", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
+references = ["research/interpretations.md"]
+
+# The study's terminal historical appendix, generated from the chronology
+# record. The orations, Preface and blessing carry no biblical date and no key
+# here.
+[[components]]
+key = "scriptural-date-location"
+kind = "front-matter"
+path = "generated/scriptural-date-location.tex"
+modes = ["research"]
+depends_on = []
+element_keys = ["entrance-antiphon", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "communion-antiphon"]
+references = ["research/chronology-annotations.tex", "research/chronology-table.tex", "research/chronology.toml", "research/scope.md"]
+
+[[components]]
+key = "liturgical-resolution"
+kind = "terminal-apparatus"
+path = "sections/85-resolucion-liturgica.tex"
+modes = ["research"]
+depends_on = []
+element_keys = ["entrance-antiphon", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
+references = ["instance/manifest.md", "research/context.md", "propers/verified.md"]
+
+[[components]]
+key = "study-apparatus"
+kind = "terminal-apparatus"
+path = "sections/90-aparato.tex"
+modes = ["research"]
+depends_on = []
+element_keys = ["entrance-antiphon", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
+references = ["propers/verified.md", "research/context.md", "research/scope.md", "research/interpretations.md", "research/source-bindings.toml", "research/renderings.toml"]
+
+# --- Concise study (synthesis.tex), written at the derive-synthesis stage ------
+
+[[components]]
+key = "concise-inventory"
+kind = "front-matter"
+path = "sections/concise/01-inventario.tex"
+modes = ["synthesis"]
+depends_on = []
+element_keys = ["entrance-antiphon", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
+references = ["propers/verified.md"]
+
+[[components]]
+key = "concise-overview"
+kind = "front-matter"
+path = "sections/concise/02-panorama.tex"
+modes = ["synthesis"]
+depends_on = ["concise-inventory"]
+element_keys = ["entrance-antiphon", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
+references = ["research/interpretations.md"]
+
+[[components]]
+key = "concise-date-location"
+kind = "front-matter"
+path = "generated/scriptural-date-location-page.tex"
+modes = ["synthesis"]
+depends_on = []
+element_keys = ["entrance-antiphon", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "communion-antiphon"]
+references = ["research/chronology-annotations.tex", "research/chronology-table.tex", "research/chronology.toml"]
+
+[[components]]
+key = "concise-themes"
+kind = "front-matter"
+path = "sections/concise/04-temas.tex"
+modes = ["synthesis"]
+depends_on = ["concise-overview"]
+element_keys = ["entrance-antiphon", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
+references = ["research/interpretations.md"]
+
+[[components]]
+key = "concise-commentary"
+kind = "integrated-commentary"
+path = "sections/concise/10-comentario.tex"
+modes = ["synthesis"]
+depends_on = ["concise-themes"]
+element_keys = ["entrance-antiphon", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
+references = ["research/interpretations.md", "research/scope.md"]
+
+[[components]]
+key = "concise-apparatus"
+kind = "terminal-apparatus"
+path = "sections/concise/90-aparato.tex"
+modes = ["synthesis"]
+depends_on = []
+element_keys = ["entrance-antiphon", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
+references = ["propers/verified.md", "research/scope.md", "research/interpretations.md"]
+
+# --- Homily (homily.tex), written at the derive-homily stage -------------------
+
+[[components]]
+key = "homily-body"
+kind = "homily"
+path = "sections/homily/10-homilia.tex"
+modes = ["homily"]
+depends_on = []
+element_keys = ["entrance-antiphon", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
+references = ["propers/verified.md", "research/interpretations.md"]
+
+[[components]]
+key = "homily-note"
+kind = "terminal-apparatus"
+path = "sections/homily/90-nota.tex"
+modes = ["homily"]
+depends_on = ["homily-body"]
+element_keys = ["entrance-antiphon", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
+references = ["propers/verified.md", "research/interpretations.md", "research/scope.md"]
+
+# --- Interpretations of the whole Mass ----------------------------------------
+#
+# Lane keys are those of research/interpretations.md. `authors` names every
+# Father, Doctor or saint whose own exegesis the lane's section develops, as
+# src/sources/inventories/author-standing-v1.toml names them; `carrying_authors`
+# names those whose checked reasoning carries the reading in that record.
+# Bellarmine is not used in this edition (research/interpretations.md,
+# Standing); the Athanasian Expositiones support and are never counted as a
+# second Father.
+#
+# rend-the-heavens: Cyril of Alexandria is a recorded contrast on Is 64:1;
+# Athanasius (Expositiones) and Bernard support on the psalm and the Communion
+# antiphon; Chrysostom supports on 1 Cor 1:7; Gregory and Bede support on the
+# man gone abroad.
+#
+# watch-at-the-door: Aquinas (1 Cor 1:8; Ps 24) supports. Bede carries the
+# reading for Mark 13:34-37 only; his comments on 13:32-33 are Jerome's.
+#
+# clay-and-faithful-potter: Bede (Mark 13:34) supports.
+
+[[lanes]]
+key = "rend-the-heavens"
+authors = ["Jerome", "Thomas Aquinas", "Augustine of Hippo", "Cyril of Jerusalem", "Cyril of Alexandria", "Athanasius of Alexandria", "Bernard of Clairvaux", "John Chrysostom", "Gregory the Great", "Bede"]
+carrying_authors = ["Jerome", "Augustine of Hippo", "Cyril of Jerusalem", "Thomas Aquinas"]
+sources = ["research/interpretations.md", "research/scope.md", "research/source-bindings.toml"]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+element_keys = ["entrance-antiphon", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
+component_keys = ["rend-the-heavens"]
+
+[[lanes]]
+key = "watch-at-the-door"
+authors = ["Jerome", "John Chrysostom", "Augustine of Hippo", "Gregory the Great", "Bede", "Thomas Aquinas"]
+carrying_authors = ["Jerome", "Augustine of Hippo", "Gregory the Great", "John Chrysostom", "Bede"]
+sources = ["research/interpretations.md", "research/scope.md", "research/source-bindings.toml"]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+element_keys = ["entrance-antiphon", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
+component_keys = ["watch-at-the-door"]
+
+[[lanes]]
+key = "clay-and-faithful-potter"
+authors = ["Jerome", "Thomas Aquinas", "Augustine of Hippo", "John Chrysostom", "Cyril of Alexandria", "Bede"]
+carrying_authors = ["Jerome", "Thomas Aquinas", "Augustine of Hippo", "John Chrysostom", "Cyril of Alexandria"]
+sources = ["research/interpretations.md", "research/scope.md", "research/source-bindings.toml"]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+element_keys = ["entrance-antiphon", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
+component_keys = ["clay-and-faithful-potter"]

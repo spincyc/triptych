@@ -1,0 +1,238 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b"
+provider = "claude"
+run_id = "a376c3d1b764965d"
+workflow = "proper-study"
+workflow_version = 22
+stage = "homily-review"
+iteration = 3
+disposition = "PASS"
+standing = 0
+accepted_count = 0
+advisory_count = 9
+observation_count = 12
+
+[[stages]]
+stage = "homily-review"
+iteration = 3
+disposition = "PASS"
+run_id = "a376c3d1b764965d"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 1
+
+[[stages]]
+stage = "research-review"
+iteration = 2
+disposition = "PASS"
+run_id = "a376c3d1b764965d"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 3
+
+[[stages]]
+stage = "study-review"
+iteration = 5
+disposition = "PASS"
+run_id = "a376c3d1b764965d"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 3
+observation_count = 6
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 3
+disposition = "PASS"
+run_id = "a376c3d1b764965d"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 4
+observation_count = 2
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-014"
+severity = "advisory"
+location = "sections/homily/90-nota.tex L14-16 («La homilía no cita la antífona de entrada ni la de la Comunión, que pueden sustituirse por otros cantos aprobados, ni la bendición solemne, que es opcional.»)"
+problem = "The note gives the texts the homily leaves uncited and a reason for each (the chant can be replaced; the blessing is optional). A reader will take the list as complete, and will also take its logic to be that every required, fixed text is used. Two appointed texts are missing from it. The speech never refers to the prayer over the offerings (Suscipe, quaesumus, Domine, munera), which is required and fixed, or to the verse of the Gospel acclamation (Sal 84 (85), 8). So the note's account of how the homily uses the appointed texts is incomplete in a way that suggests more coverage than the speech has. The instance is isolated and misleads little."
+required_result = "Make the sentence complete or make it state what is used. For example: «La homilía no cita la antífona de entrada ni la de la Comunión, que pueden sustituirse por otros cantos aprobados, ni la oración sobre las ofrendas, el versículo del Aleluya o la bendición solemne, que es opcional.» Or: «De los textos de la misa, la homilía se sirve de las tres lecturas, del salmo, de la colecta, del Prefacio y de la oración después de la Comunión; no cita los demás.»"
+
+[[advisories]]
+stage = "research-review"
+id = "RES-010"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/research/renderings.toml, [[renderings]] key jeronimo-is-64-8, notes"
+problem = "The note quotes Jerome's Latin «Si tuam autem clementiam… audemus preces fundere». The rendering's declared original witness, original_source_id artifact.jerome.commentarii-in-isaiam.2026-12-02-wikisource-migne.book-17-wikitext-e75c7efe, reads at Vallarsi p. 765 «audemus preces fondere (Hebr. XII)». «fundere» is what the now-bound Sophia Scriptura unit 17.64.8 reads (PL 24 artifact line 537), and it is evidently right. But the note corrects its own witness without saying so. Every other Latin clause in the five jeronimo-is-* notes matches the Wikisource text verbatim. These include «Non quo Deus erroris causa sit et duritiae», «Convertere, ait, Domine, sive converte nos propter servos tuos» (p. 757), «Pulchreque juxta Hebraicum, quasi exauditi essent», «Descendisti, Verbum caro factum es» (p. 760), «Ordo praeposterus…», «Sive juxta Hebraicum… tua tantum salvabimur misericordia» (p. 762), «atque dicemus, Ostende faciem tuam, et salvi erimus (Ps. LXXIX, 4)» (p. 764) and «tamen scientes esse nos filios, audemus dicere» (p. 765)."
+required_result = "In the jeronimo-is-64-8 note, record that the Wikisource transcription reads «fondere» and that «fundere» follows the bound PL 24 unit 17.64.8. For example: «…audemus preces fundere (Wikisource: fondere; corrected from Sophia Scriptura 17.64.8)…». Or name 17.64.8 as the control for that clause. The rendering itself and its binding need no change."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-032"
+severity = "advisory"
+location = "sections/30-velar-a-la-puerta.tex lines 150-154 and 176-177; sections/40-barro-y-alfarero.tex lines 84-86"
+problem = "Aquinas's comments on Isaiah 64 are cited only by the Lectionary's numbering in three places, though he comments on the Vulgate verses. At 30:150-154 «la frase latina» is Vulgate 64, 7 («non est qui invocet, et teneat te, precibus»), and «Sobre Is 64, 4» is Vulgate 64, 5 («occurristi laetanti … dum adhuc erat in petendo»). At 30:176-177, «Tomás, sobre Is 64, 6» is Vulgate 64, 7. At 40:84-86, «En Is 64, 5 … Tomás, al comentar la frase» is his note on Vulgate 64, 6 («quasi pannus menstruatae universae justitiae»), checked in Super Isaiam [85024], SHA-256 5300798b… The earlier filing missed this third place. Elsewhere the study marks the Vulgate number when a commentator's verse departs from the Lectionary's (40:61, 96, 136, 153, 190; 50:39, 54). A reader who looks for these comments under the Lectionary numbers finds the wrong lemma. The claims themselves are accurate. The prose is unchanged since the advisory was first filed, so it still stands."
+required_result = "Give the Vulgate number beside the Lectionary number in each place. For example, at 30:150-154: «Santo Tomás comenta la frase latina (Vulgata 64, 7) diciendo que nadie retiene a Dios con sus ruegos…» and «Sobre Is 64, 4 (Vulgata 64, 5), donde Dios sale al encuentro…». At 30:177: «y Tomás, sobre Is 64, 6 (Vulgata 64, 7), lamenta…». At 40:84-85: «En Is 64, 5 (Vulgata 64, 6) el pueblo dice que sus obras de justicia son como un trapo sucio.»"
+
+[[advisories]]
+stage = "study-review"
+id = "STU-034"
+severity = "advisory"
+location = "sections/00-apertura.tex line 46 (map row); sections/10-cada-texto.tex lines 231-235; sections/20-rasgar-los-cielos.tex lines 186-187 (moral sense); sections/30-velar-a-la-puerta.tex lines 137-139"
+problem = "In four places the Prayer after Communion is described as asking that the faithful learn, or be taught, to love heavenly things: 00:46 «para que amen desde ahora lo celestial»; 10:233-234 «pide que esos misterios les enseñen a amar ya ahora lo celestial»; 20:186-187 «pide que aprenda … a amar ya lo celestial»; 30:138 «pide que aprendan a amar ya ahora lo celestial». The Latin, checked in the registered Missale Romanum 2002 PDF (SHA-256 0b458944…, Dominica I Adventus, Post communionem), reads «Prosint nobis, quaesumus, Domine, frequentata mysteria, quibus nos, inter praetereuntia ambulantes, iam nunc instituis amare caelestia et inhaerere mansuris». The petition is «prosint», that the mysteries profit the faithful. «instituis» is indicative, in a relative clause: through the mysteries God already teaches them. The study itself says so at 05-textos 222-225 («porque por ellos Dios les enseña») and at 40-barro 202-203, and the concise map follows that reading. So the document contradicts itself about what one oration says. The derive-synthesis record (research/production-review.md, SYN-004 entry) reported sections 20 and 30 for this. It is advisory because the prayer's petition and the teaching it names are close in sense, the correct account stands twice in the study, and both interpretations' arguments survive the correction."
+required_result = "In the four places, describe the prayer as asking that the mysteries profit the faithful and as saying that through them God teaches them now. Keep every description clear of the Misal's Spanish. Plain rewrites: 30:137-139 «La oración después de la Comunión llama a los fieles caminantes entre cosas que pasan y dice que, por los misterios celebrados, Dios les enseña ya ahora a amar lo celestial y a aferrarse a lo que permanece.» 10:233-235 «Describe a los fieles como caminantes (\\latin{inter praetereuntia ambulantes}), pide que les aprovechen esos misterios y dice que por ellos Dios les enseña ya ahora (\\latin{iam nunc instituis}) a amar lo celestial y a adherirse a lo que permanece (\\latin{inhaerere mansuris}).» 20:186-187 «…y la oración después de la Comunión pide que le aprovechen los misterios por los que Dios le enseña, de camino entre cosas que pasan, a amar ya lo celestial.» Bring the map row at 00:46 into line in the same way."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-035"
+severity = "advisory"
+location = "sections/00-apertura.tex lines 17-21"
+problem = "The opening says «La primera lectura es la última parte de una larga súplica del libro de Isaías, en la que un pueblo … termina diciendo que son barro en manos del alfarero». The study itself says, at 10-cada-texto 50-57, that the supplication runs from 63, 7 to 64, 11. It continues past the reading with «No te irrites, Señor, en demasía», the ruined cities and temple, and the question whether God will keep silent (64, 8-11). The Lectionary takes three pieces of it (05-textos 41; 10-cada-texto 55-57). So the sentence is false whichever antecedent «en la que» takes. Either the reading is not the last part of the supplication, or the supplication does not end with the clay. A reader of the first page comes away with the wrong shape of the passage, though two pages later the study gives it correctly. This run's homily review judged the homily's version of the same sentence blocking (HOM-001, iteration 0), and the homily now says that the reading takes three pieces. The concise themes repeat the error (see observation). It is advisory here because the study corrects it in its own detailed treatment."
+required_result = "Say that the reading takes three pieces of the supplication, and give the clay as the end of the reading, not of the supplication. For example: «La primera lectura toma tres trozos de una larga súplica del libro de Isaías (63, 7--64, 11). En ella, un pueblo que ha visto pisoteado el santuario llama a Dios Padre, le pregunta por qué ha dejado que se extravíe, le pide que rasgue los cielos y baje y confiesa que todas sus obras justas están manchadas; la lectura termina cuando dicen que son barro en manos del alfarero.» A shorter repair keeps the sentence and changes «es la última parte de» to «toma tres trozos de la segunda mitad de» and «y termina diciendo» to «y la lectura termina diciendo»."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-301"
+severity = "advisory"
+location = "sections/concise/90-aparato.tex lines 8-16 ('La misa y su fecha'); affects sections/concise/01-inventario.tex lines 17 and 24"
+problem = "Compression dropped a qualification from the expansive study's scope (sections/90-aparato.tex lines 13-17): no printing of the Misal Romano was collated, and the Spanish Misal's rubrics were not read; the rubrics cited are the Latin ones. The shared formulary audit marks this outstanding ('Whether the Spanish book prints this formulary with the same elements, rubrics... is not verified'). The concise note says the study treats the texts 'según el Misal Romano... para las diócesis de los Estados Unidos'. It discloses the missing collation only for the readings. Yet the page-1 claims 'Prefacio I de Adviento' and 'Sin Gloria; con Credo' rest on the Latin rubrics alone. A reader is not told that the Spanish book might add or change a Preface option or rubric unchecked."
+required_result = "Add one clause to the scope note, e.g. «No se cotejó una impresión del Misal Romano en español ni se leyeron sus rúbricas; el Prefacio, el Gloria y el Credo se indican según las rúbricas del Missale Romanum.»"
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-302"
+severity = "advisory"
+location = "sections/concise/10-comentario.tex lines 401-407 (against 04-temas.tex lines 102-117); 10-comentario.tex lines 15-17 and 23-25 (against 04-temas.tex lines 45-49); 10-comentario.tex lines 151-152 (against 04-temas.tex lines 40-44)"
+problem = "In a few places the commentary repeats a description the themes pages already gave, almost word for word, instead of building on it. The Prayer over the Offerings ('presenta dones tomados de lo que Dios mismo dio (de tuis … collata beneficiis)') and the Prayer after Communion ('pide que los misterios celebrados aprovechen a los fieles y dice que por ellos Dios les enseña ya ahora (iam nunc instituis) a amar lo celestial') are re-described nearly verbatim. The commentary's first paragraph says twice that the proclaimed Spanish keeps the past tense of 64, 2b, which 04-temas lines 45-49 already state. Line 151-152 repeats that the proclaimed Spanish takes 63, 17 in the permissive sense; 04-temas lines 41-44 already say this and already tie it to Jerome and Aquinas. The rest of the commentary does develop the Fathers' reasoning beyond the opening, and these repetitions mislead no one. They spend words that the commentary could give to comparison, so this is advisory, not a recurring pattern."
+required_result = "Where the commentary reuses a fact the themes pages established, recall it in a clause and spend the words on the new point. Rewrites: (a) lines 401-407 → «También las demás oraciones dicen que lo que se ofrece y se recibe viene de Dios: los dones se toman de sus propios beneficios, y es él quien, por los misterios, enseña ya ahora a amar lo celestial; la bendición pide como don la fe, la esperanza y la caridad.» (b) lines 23-25 → «El texto que se proclama permite las dos, porque conserva ese pasado y traduce 64, 4 en sentido causal.» (c) Delete the sentence at lines 151-152."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-303"
+severity = "advisory"
+location = "sections/concise/04-temas.tex line 36"
+problem = "'La primera lectura es el final de una larga súplica (Is 63, 7--64, 11)' is imprecise. The reading stops at 64, 7 and the supplication runs on to 64, 11. The same paragraph notes (lines 57-58) that the next verse is not read. The reading comes from the latter part of the supplication, not its end."
+required_result = "Rewrite as «La primera lectura procede de la parte final de una larga súplica (Is 63, 7--64, 11)…» or «se toma de la segunda mitad de una larga súplica…»."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-304"
+severity = "advisory"
+location = "sections/concise/10-comentario.tex lines 332-333"
+problem = "'Tomás no pide una vida sin falta alguna, sino sin pecado grave' credits Aquinas with asking something. In fact he explains what Paul's promise of 1 Cor 1, 8 means: 'sine crimine', that is, without mortal sin. The expansive study words it correctly ('no se pide…'). This is an isolated attribution slip."
+required_result = "Rewrite as «Según Tomás, lo que Pablo promete no es una vida sin falta alguna, sino sin pecado grave.»"
+
+[[observations]]
+stage = "homily-review"
+location = "research/production-review.md, «Derive-homily, iteration 2», Scope list (HOM-001 to HOM-005), against «Derive-homily, iteration 1», Scope list (HOM-001 to HOM-008)"
+note = "The ids HOM-001 to HOM-005 name different defects in the two sections. Iteration 1 answers homily review iteration 0, while iteration 2 answers review iteration 1's advisories, which evidently reused those ids. A cold reviewer sees only the last iteration's entries in evaluations/blocking-findings-v1.toml, so it cannot know which ids were already spent, and stable ids across review iterations cannot be guaranteed. This review numbered from HOM-014 to avoid the ids it could see. The gap is a missing input, not a defect of the document: the packet does not give an evaluator the ids its stage has already used."
+
+[[observations]]
+stage = "research-review"
+location = "src/sources/commentary/fragment-loci/Is.yaml, edges of passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.17-64-4 (Is 64:4-5) and .17-64-6 (Is 64:6); src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/research/source-dispositions.toml rows jerome-in-isaiam-sophia-17-64-4 and -17-64-6"
+note = "The shared verse-level edges split Vulgate Is 64:5 wrongly. Unit 17.64.4's lemma ends at «recordabuntur tui» (64:5a), yet its edge takes the whole of 64:5. Unit 17.64.6's lemma opens at «Ecce tu iratus es» (64:5b), yet its edge is only 64:6. The corpus therefore attaches Jerome's «Ordo praeposterus» comment to 64:6 and not to 64:5b, the half-verse it expounds. This leaf records the boundary honestly in both rows and in scope.md section 6 and leaves the shared record alone, which is right for this stage. Correcting the edge is a source-library task, not a research repair."
+
+[[observations]]
+stage = "research-review"
+location = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/research/scope.md section 4 (Cyril of Alexandria against Jerome and Aquinas on Isaiah 64:4 Hebrew / Vulgate 64:5)"
+note = "Consequential-difficulty test, run independently at the cited loci. Torres Amat Is 64:5 renders the verse causally («estás enojado contra nosotros, porque hemos pecado… por tu misericordia seremos salvos»), and Is 63:17 permissively («nos dejaste desviar… permitiste que se endureciese»). Jerome (Wikisource p. 762; PL 24 unit 17.64.6) and Aquinas ([85024], refetched) call the order inverted: «ideo iratus, quia peccavimus». Cyril (passage 5.6.1) reports «τισὶ τῶν ἐξηγητῶν» who reverse the clauses lest the wrath seem to procure sin. He keeps the order and argues that those under wrath are «ἀνικάνως» able to escape sin, citing «Χωρὶς ἐμοῦ οὐ δύνασθε ποιεῖν οὐδέν», and adds «ὠργίσθης τοίνυν ἐφ᾽ οἷς… πεπαρῳνήκαμεν». The disagreement and what it changes are stated at the loci as the record states them. The outcome holds."
+
+[[observations]]
+stage = "research-review"
+location = "review method and limits"
+note = "This reviewer is a fresh worker. It read the REVIEW_SCOPE files whole, and outside them only the passages the standing findings name, along with interpretations.md, context.md, propers/verified.md and review-dependencies.toml where they cite Jerome's loci or seal dependencies. No inconsistency with the new bindings was found. augustinus.it returned 4,612- and 4,572-byte HTTP 999 error pages for the four BAC Spanish pages on 13 December 2026. The Spanish quotations in the published-translation rows therefore rest, for this round, on the iteration-1 reviewer's byte-identical refetch. Nothing in renderings.toml suggests those rows changed. Discovery passes were not re-run."
+
+[[observations]]
+stage = "study-review"
+location = "REVIEW_SCOPE (generation-metadata.tex, homily.tex, publication.toml, research/production-review.md, sections/concise/*, sections/homily/*); src/common/propers-format.tex and src/common/propers-language-es-us.tex"
+note = "What moved since iteration 4, as it bears on the study. No study section, research record or manifest named in REVIEW_INPUTS changed, and all 25 sealed input hashes match the working tree. The sealed shared files changed only by commit 2f0d24fedd, which defines \\tptlabelhomily («Homilía» for es-US) for the properhomily environment. main.tex does not use it, so the study's output is unchanged. `tools/tpt document-types refresh --check` reports the leaf current, and [document.main] still matches main.tex. In generation-metadata.tex the author-study declaration now records its revisions at iterations 1-5, which clears STU-033, so STU-033 is not re-filed. research/production-review.md carries no machine paths. Its statements about the study match the study as it stands, including the iteration-1 note that the English sense labels were superseded."
+
+[[observations]]
+stage = "study-review"
+location = "sections/20-rasgar-los-cielos.tex lines 9-58; sections/50-comparacion.tex lines 39-43"
+note = "Consequential-difficulty test, independent of the two loci tested at iteration 4: the «descendiste» after the wish, Is 64, 3 (Vulgate). Aquinas, Super Isaiam [85024], was refetched; 151,512 bytes, SHA-256 5300798b…, equal to the registered artifact. He treats «descendisti» as the fulfilment of the petition and gives «ad judicandum nos: praeteritum pro futuro. Vel in uterum virginis. Vel melius, secundum litteralem sensum, ponit effectus probationem … quando descendisti ut liberares populum tuum de Aegypto», then Ps 17. Jerome is checked in the registered book-17 wikitext, pp. 759-760: «qui semper promitteris … Hoc autem eo tempore dicebatur, quando necdum Salvator advenerat … Pulchreque juxta Hebraicum, quasi exauditi essent … Descendisti, Verbum caro factum es», with the mountains as «adversariae potestates». Both own renderings are faithful. The prose first asks the question, «¿Cuándo bajó?», after the past tense. It gives each author's inference, and the comparison states what changes. Outcome: pass."
+
+[[observations]]
+stage = "study-review"
+location = "sections/30-velar-a-la-puerta.tex lines 10-43, 58-112"
+note = "Second consequential-difficulty test: why the hour is hidden (Mk 13, 32). Jerome, PL 26 liber-4.11: «qua consequentia potest ejus ignorare partem, cujus totum noverit? … ostendit quod ipse sciat, sed non expediat nosse apostolis, ut semper incerti … quasi die alia judicandi sint». Jerome on 24:42 (liber-4.12) has «Et non dixit, quia nescimus … sed nescitis». Bede copies both at Mk 13, 32-33, and his own comment on 13, 34-37 matches the block quotation. In the registered text, Gregory's Hom. 13 places «Vigilat qui…» at §3, «longanimitatis suae patientiam» at §5 and «ut semper possit esse suspecta» at §6, as cited. The augustinus.it BAC page of Ep. 199 was refetched (HTTP 200; 83,194 bytes, SHA-256 02b0c100…, the registered artifact). Its three quotations are verbatim, its credit «Traductor: Lope Cilleruelo, OSA; Revisión: Pío de Luis, OSA» matches, and the paraphrase of «a todos» follows §3. Outcome: pass."
+
+[[observations]]
+stage = "study-review"
+location = "sections/05-textos.tex; sections/10-cada-texto.tex; sections/20-rasgar-los-cielos.tex lines 99-106, 146-168"
+note = "Further checks this round. In the registered Missale Romanum 2002 PDF (SHA-256 0b458944…, refetched) the following match the study's Latin and descriptions: the Entrance antiphon with «qui te exspectant»; «Non dicitur Gloria… Dicitur Credo»; the Collect, prayer over the offerings and Preface I («in suae gloria maiestatis … quod vigilantes nunc audemus exspectare promissum»); the Communion antiphon, Postcommunion and solemn blessing. The Greek of Cyril of Jerusalem, Catechesis 15, 1 reads «Οὐχ ἱστάμεθα τοίνυν ἐπὶ τῇ πρώτῃ παρουσίᾳ μόνον, ἀλλὰ καὶ τὴν δευτέραν προσδοκῶμεν», which the indicative rendering keeps. Bernard, Super Missus est 1.1 and 1.3 (PL 183), match. Limits: the USCCB Spanish readings page returned HTTP 403 this round. The study's descriptions of the proclaimed Spanish therefore rest on the iteration-4 check against that page. The BAC Enarrationes pages were not refetched."
+
+[[observations]]
+stage = "study-review"
+location = "sections/concise/04-temas.tex lines 36-40"
+note = "The concise themes say «La primera lectura es el final de una larga súplica (Is 63, 7--64, 11) que … termina preguntando si Dios callará para siempre. El Leccionario toma de ella tres trozos…». This is the misstatement of STU-035 in a form that contradicts itself: the reading is called the end of a supplication that ends at 64, 11, beyond the reading. The homily's equivalent was repaired at HOM-001. The concise is outside this stage's criteria and repair targets."
+
+[[observations]]
+stage = "study-review"
+location = "sections/20-rasgar-los-cielos.tex line 119; research/renderings.toml key crisostomo-1cor-hom-2"
+note = "Lane one cites Chrysostom's «Dice “revelación” …» as Homilías sobre la Primera Carta a los Corintios «2, 1». In the registered PG 61 text, which carries one Sophia Scriptura unit per line, «Ἀποκάλυψιν δὲ λέγει…» opens unit 2.2, and the rendering record gives «2, 1-2». The OCR's section letters do not show where PG's own §2 begins, so no finding is raised. A later source pass could settle the section number."
+
+[[observations]]
+stage = "synthesis-review"
+location = "generated/scriptural-date-location-page.tex via research/chronology-table.tex row-0e4147cfb812f0d1 (Primera lectura)"
+note = "The first reading's passage label 'Is. 63:16b–17; 64:1, 3b–8' uses Vulgate numbering without the '(Vg.)' marker that the psalm rows carry. The concise study, its map and the Leccionario all cite 'Is 63, 16b-17. 19b; 64, 2b-7'. The lookup still succeeds through the 'Primera lectura' label. This belongs to the shared projection, not the synthesis."
+
+[[observations]]
+stage = "synthesis-review"
+location = "generated/scriptural-date-location-page.tex via research/chronology-table.tex row-70f590fc8306682b (Segunda lectura)"
+note = "The 1 Cor 1:3–9 row gives date proposals (A.D. 56–57) but no place of writing, so the passage-to-place lookup returns no place for this reading. This is a fact about the shared corpus and projection, not the synthesis."
