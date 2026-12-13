@@ -294,8 +294,9 @@ Spanish and says that the table rows and their evidence stay in English. The
 rows, the chronology table's heads and the evidence come from the shared
 chronology corpus, which has no Spanish labels yet.
 
-The web edition currently keeps the English rights notice and revision label.
-Its converter inserts both and audits them in English.
+The web converter inserts and audits the same Spanish rights notice and
+bilingual revision label as the print edition. See the
+[web edition profile](../web-editions.md).
 
 pdfLaTeX sets the Spanish under T1 and UTF-8. It does not use babel, because
 babel is not established in all three pinned toolchains, so the Spanish is

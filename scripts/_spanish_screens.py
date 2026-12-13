@@ -85,7 +85,7 @@ def not_applicable(language: str) -> str:
 # --- What the study's own prose is ------------------------------------------
 
 COMMENT = re.compile(r"(?<!\\)((?:\\\\)*)%[^\n]*")
-WITNESS_ENVIRONMENTS = ("spanishwitness", "englishwitness", "quote",
+WITNESS_ENVIRONMENTS = ("spanishwitness", "englishwitness", "latinproper", "quote",
                         "quotation", "verse")
 # The four the contract forbids in an es-US leaf; `quotation-sources` refuses
 # them, and the prose screens read none of them as the study's own words.

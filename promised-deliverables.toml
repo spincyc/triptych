@@ -19,7 +19,13 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "gpt-es-sacraments"
   criterion = "The Spanish sacramental treatise and its companion share the seven summaries and comparative material."
-  status = "open"
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/theology/es-us/sacraments/main.tex",
+    "src/gpt/theology/es-us/sacraments-at-a-glance/main.tex",
+    "src/gpt/theology/es-us/sacraments/research/source-audit.md",
+  ]
 
   [[deliverables.requirements]]
   id = "gpt-es-integration"

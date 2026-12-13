@@ -528,10 +528,10 @@ print edition's words, not the site table's: a leaf in another language calls
 `tools/web-edition` restates the shim's two notices in that language from
 `common/preamble.tex`'s `TriptychRightsNoticeText@<tag>` and
 `TriptychRevisedLabel@<tag>`, then audits for that language's labels. So
-both editions share one source of those words, and `tools/web-edition` never
-reads `release/site-languages.toml`: it is in the code closure of the
-`documents` and `web-editions` browser products, whose recipes declare `src/`
-but not the language table.
+both editions share one source of those words. Release catalog discovery
+also reads `release/site-languages.toml` through the document schema.
+The `documents` and `web-editions` browser recipes declare that table
+alongside `src/` so a language change invalidates the affected products.
 A Spanish reader's Previous and Next stay within Spanish publications:
 siblings are grouped by edition-locale directory. The header's language switch
 opens the counterpart edition when it is published and is marked planned when

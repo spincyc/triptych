@@ -215,8 +215,11 @@ class SpanishVerbForms(SpanishLeaf, unittest.TestCase):
 
     def test_a_witness_hosea_and_latin_are_not_the_study_s_words(self):
         self.replace("Pablo da gracias",
+                     r"\begin{latinproper}Laudem Domini loquetur os meum.\end{latinproper}"
                      "Oseas lo anuncia (Os 6, 1). Pablo da gracias")
         self.assertEqual(self.check("spanish-verb-forms")[0], [])
+        self.replace("Pablo da gracias", "Pablo os da gracias")
+        self.refused("spanish-verb-forms", "'os'")
 
     def test_nouns_in_is_are_not_verbs(self):
         self.replace("Pablo da gracias",

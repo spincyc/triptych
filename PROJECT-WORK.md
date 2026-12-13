@@ -37,6 +37,17 @@ curriculum, formation and Mariology shelves. The relative language link
 on the 404 page can resolve under a missing nested directory. The browser
 apps and native print controls retain their existing language scope.
 
+The sacramental pair is in e53e5d0d34 under `src/gpt/theology/es-us/`.
+The two readers share the same seven summaries, glossary, matrix and
+initiation table. The cold reading tested emergency Baptism, Communion,
+Anointing and marriage. Corrections distinguish validity from ordinary
+Eastern practice, the Armenian usage and exceptions concerning reception.
+Both documents passed the content schema, reader conversion and scoped
+print build. The US Letter review copies ran to 31 and 10 pages. They
+are generated on demand. The four dated postconciliar reading records
+and the common formularies are in 3645d0dde8. No permission to republish
+the Spanish Missal or Lectionary text has been inferred.
+
 ## Claude U.S. Spanish First and Second Sundays of Advent, Year B, and the site language switch
 
 <!-- promised-deliverable: claude-es-pc-s01-advent-year-b-2026-11-29 -->
