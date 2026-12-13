@@ -1,0 +1,7 @@
+# II Domingo de Adviento, año B
+
+Manuscritos para estudio, síntesis y homilía, 13 de diciembre de 2026. Redacción directa en español. No hubo ejecución del flujo formal por etapas ni aceptación anterior de las piezas de las que dependen la síntesis y la homilía. Estas dos se han preparado como propuestas para su revisión en orden. No hay dictamen de publicación ni inspección de una edición impresa.
+
+El cuerpo hablado contiene 1115 palabras por separación en blancos. A 110 palabras por minuto se estiman de diez a once minutos. Sin ensayo cronometrado. El pago de un salario injustamente retenido es una escena hipotética. La primera persona permite preguntar por la paciencia que Dios concede a quien necesita arrepentirse, sin exigir a quien espera el salario que se resigne a la demora. La lectura del salmo en san Agustín permite pasar de la confesión ante Dios al camino del Señor que se abre en el Jordán. El comentario de san Beda fundamenta la distinción entre la reparación de un daño y la recuperación de la confianza del perjudicado.
+
+Los controles de reconocimiento de fuentes y los textos de estudio se consignan en los registros de investigación. El cotejo por otro lector motivó cambios en la distinción entre la fidelidad del salmo en el Leccionario y la verdad en el texto latino de Agustín, en la descripción del pastor y en el ritmo de la predicación. La relación entre Ex 23, 20, Mal 3, 1 e Is 40, 3 permite localizar las palabras sobre el mensajero y la voz en el comienzo de Marcos. Queda pendiente el dictamen formal por etapas.

@@ -1,0 +1,13 @@
+# Dos preguntas ante la casa de Mc 13, 33-37
+
+## turned-to-god — Los hijos que aún se atreven a llamar a su Padre
+
+La afirmación de que nadie invoca a Dios aparece en una plegaria. Para Jerónimo, *Comentario a Isaías*, XVII, sobre Is 63, 17 y 64, 5-8 según la Vulgata, pueden hablar voces diferentes dentro del mismo pueblo. La queja atribuye a Dios la propia culpa. La filiación hace posible pedir misericordia incluso cuando el barro carece de argumentos contra el alfarero. Agustín, *Exposiciones sobre los salmos*, 84, 8-9 y 14-15 (numeración de la edición latina), explica que Dios mismo llama primero al fugitivo. Puede moverlo hasta el punto de que a quien le gustaba quitar ahora le guste dar. Tomás, comentario a Is 64, observaciones finales, distingue las faltas de intención y de ejecución.
+
+Síntesis de esta edición. La confianza inicial y la voluntad solicitada en la colecta dan paso al reconocimiento de la culpa y a la súplica por la viña. En Corinto la gracia precede a la corrección. La misericordia de la aclamación y la orden de velar se refieren a personas capaces de fallar. Ofrendas, prefacio y Comunión permiten relacionar el auxilio recibido con el fruto. La poscomunión y, si se escoge, la bendición hacen concreta la espera. Literalmente hay ruina y súplica. La Iglesia reconoce al Salvador en Cristo. La voluntad se convierte hasta dar. La esperanza mira al Reino y al rostro de Dios.
+
+## household-work — Cada uno al cuidado de la casa
+
+El portero recibe una orden particular que termina dirigida a todos. Beda, *Comentario a Marcos*, sobre Mc 13, 33-37, explica el oficio pastoral, la puerta del propio corazón y el don del Espíritu por el Señor ascendido. Juan Crisóstomo, homilía II sobre 1 Cor 1, 4-9, distingue la alabanza de la gracia inicial del juicio final sobre la conducta. Tomás, *Comentario a 1 Corintios*, 1, lección 1, al v. 7, distribuye los dones entre personas distintas. La abundancia de la Iglesia no hace a nadie autosuficiente.
+
+Síntesis de esta edición. La confianza del salmo de entrada sostiene unas obras que la colecta orienta hacia el Señor. El alfarero y el dueño de la viña conservan la iniciativa. La carta y Marcos concretan responsabilidades distintas. La petición de salvación impide confundir un cargo con una garantía de salvación. Los bienes recibidos y ofrecidos, el retorno que canta el prefacio y la cosecha de la Comunión vinculan el trabajo a su fruto. La poscomunión, con la bendición si se usa, orienta el servicio. Sentidos respectivos: trabajo repartido, Cristo presente en su Iglesia, servicio mutuo y reunión de los elegidos. A diferencia de la primera interpretación, la cuestión es qué requiere del creyente el don del otro.
