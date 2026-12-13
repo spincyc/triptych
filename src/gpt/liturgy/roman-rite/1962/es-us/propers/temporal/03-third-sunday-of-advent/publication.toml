@@ -1,0 +1,42 @@
+[document]
+type = "proper-study-v1"
+title = "Tercer Domingo de Adviento"
+running-head = "Tercer Domingo de Adviento"
+
+[document.main]
+pdftitle = "Tercer Domingo de Adviento · El Señor se hace prójimo"
+pdfsubject = "Estudio completo del Tercer Domingo de Adviento según el Misal Romano de 1962"
+subtitle = "El Señor se hace prójimo"
+source-line = "Misal Romano de 1962 · Estudio completo"
+occasion-line = "13 de diciembre de 2026 · Domingo de primera clase"
+body = [
+  { component = "opening" },
+  { component = "appointed-text" },
+  { component = "commentary" },
+  { component = "joy" },
+  { component = "voice" },
+  { component = "comparison" },
+]
+apparatus = [{ component = "study-apparatus" }]
+
+[document.synthesis]
+pdftitle = "Tercer Domingo de Adviento · La dicha de oír a otro"
+pdfsubject = "Síntesis del Tercer Domingo de Adviento según el Misal Romano de 1962"
+subtitle = "La dicha de oír a otro"
+source-line = "Misal Romano de 1962 · Síntesis"
+occasion-line = "13 de diciembre de 2026 · Domingo de primera clase"
+opening = [{ component = "concise-inventory" }, { component = "concise-overview" }]
+body = [
+  { component = "concise-themes" },
+  { component = "concise-commentary" },
+  { component = "concise-apparatus" },
+]
+
+[document.homily]
+pdftitle = "Tercer Domingo de Adviento · Cuando se alegra el amigo"
+pdfsubject = "Homilía del Tercer Domingo de Adviento según el Misal Romano de 1962"
+subtitle = "Cuando se alegra el amigo"
+source-line = "Misal Romano de 1962 · Homilía"
+occasion-line = "13 de diciembre de 2026 · Asamblea parroquial"
+homily = [{ component = "homily-body" }]
+apparatus = [{ component = "homily-apparatus" }]

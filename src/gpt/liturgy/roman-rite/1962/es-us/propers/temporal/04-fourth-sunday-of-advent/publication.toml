@@ -1,0 +1,42 @@
+[document]
+type = "proper-study-v1"
+title = "Cuarto Domingo de Adviento"
+running-head = "Cuarto Domingo de Adviento"
+
+[document.main]
+pdftitle = "Cuarto Domingo de Adviento · El Salvador al que todos verán"
+pdfsubject = "Estudio completo del Cuarto Domingo de Adviento según el Misal Romano de 1962"
+subtitle = "El Salvador al que todos verán"
+source-line = "Misal Romano de 1962 · Estudio completo"
+occasion-line = "20 de diciembre de 2026 · Domingo de primera clase"
+body = [
+  { component = "opening" },
+  { component = "appointed-text" },
+  { component = "commentary" },
+  { component = "nations" },
+  { component = "judgment" },
+  { component = "comparison" },
+]
+apparatus = [{ component = "study-apparatus" }]
+
+[document.synthesis]
+pdftitle = "Cuarto Domingo de Adviento · El camino y el corazón"
+pdfsubject = "Síntesis del Cuarto Domingo de Adviento según el Misal Romano de 1962"
+subtitle = "El camino y el corazón"
+source-line = "Misal Romano de 1962 · Síntesis"
+occasion-line = "20 de diciembre de 2026 · Domingo de primera clase"
+opening = [{ component = "concise-inventory" }, { component = "concise-overview" }]
+body = [
+  { component = "concise-themes" },
+  { component = "concise-commentary" },
+  { component = "concise-apparatus" },
+]
+
+[document.homily]
+pdftitle = "Cuarto Domingo de Adviento · El día en que Dios nos alabe"
+pdfsubject = "Homilía del Cuarto Domingo de Adviento según el Misal Romano de 1962"
+subtitle = "El día en que Dios nos alabe"
+source-line = "Misal Romano de 1962 · Homilía"
+occasion-line = "20 de diciembre de 2026 · Asamblea parroquial"
+homily = [{ component = "homily-body" }]
+apparatus = [{ component = "homily-apparatus" }]
