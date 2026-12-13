@@ -1,11 +1,11 @@
 inventory_schema = 1
 record_type = "publication-source-inventory"
 provider = "gpt"
-audited_on = "2026-12-12"
+audited_on = "2026-12-13"
 discovery_rule = "src/gpt/**/main.tex"
-publication_count = 170
-source_surface_file_count = 4670
-snapshot = "sha256:e068b57a776614a8db25139d6efda546515329ca656799bffa495d5d0db3ff1c"
+publication_count = 184
+source_surface_file_count = 5089
+snapshot = "sha256:f4b23e39fdaaf0c362075d68ed29f86c118f147f7c302e117242d47e8e4acde2"
 
 [[owners]]
 id = "owner.articles.faith.four-last-things"
@@ -51,6 +51,11 @@ roots = ["src/gpt/liturgy/roman-rite/1962/reference/altar-server-guides/research
 id = "owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"
 kind = "shared-render-owner"
 roots = ["src/gpt/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary"]
+
+[[owners]]
+id = "owner.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018-propers"
+kind = "edition-proper-owner"
+roots = ["src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/registry", "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared"]
 
 [[owners]]
 id = "owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011-propers"
@@ -1112,6 +1117,72 @@ id = "owner.history.traditional-priestly-institutes"
 relationship = "render-import"
 
 [[documents]]
+id = "liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent"
+main = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["historical-primary", "liturgical", "patristic", "repository-internal", "scholastic", "scripture"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent"
+relationship = "local"
+
+[[documents]]
+id = "liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent"
+main = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["historical-primary", "liturgical", "patristic", "repository-internal", "scholastic", "scripture"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent"
+relationship = "local"
+
+[[documents]]
+id = "liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent"
+main = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["historical-primary", "liturgical", "patristic", "repository-internal", "scholastic", "scripture"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent"
+relationship = "local"
+
+[[documents]]
+id = "liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent"
+main = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["historical-primary", "liturgical", "patristic", "repository-internal", "scholastic", "scripture"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent"
+relationship = "local"
+
+[[documents]]
+id = "liturgy/roman-rite/1962/es-us/seasons/advent"
+main = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/advent/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "repository-internal", "scripture"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/1962/es-us/seasons/advent"
+relationship = "local"
+
+[[documents]]
+id = "liturgy/roman-rite/1962/es-us/seasons/christmas"
+main = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/christmas/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "repository-internal", "scholastic", "scripture"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/1962/es-us/seasons/christmas"
+relationship = "local"
+
+[[documents]]
 id = "liturgy/roman-rite/1962/ordinary/00-ordinary-of-the-mass"
 main = "src/gpt/liturgy/roman-rite/1962/ordinary/00-ordinary-of-the-mass/main.tex"
 publication_kind = "canonical"
@@ -1704,6 +1775,84 @@ id = "liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/ordinary/00-or
 relationship = "local"
 
 [[documents]]
+id = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b"
+main = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/main.tex"
+publication_kind = "proper-instance"
+source_mode = "mixed"
+inventory_state = "sources-categorized"
+source_categories = ["institutional-current", "liturgical", "patristic", "repository-internal", "scholastic", "scripture"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b"
+relationship = "local"
+[[documents.record_owners]]
+id = "owner.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018-propers"
+relationship = "source-owner"
+
+[[documents]]
+id = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b"
+main = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/main.tex"
+publication_kind = "proper-instance"
+source_mode = "mixed"
+inventory_state = "sources-categorized"
+source_categories = ["institutional-current", "liturgical", "patristic", "repository-internal", "scholastic", "scripture"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b"
+relationship = "local"
+[[documents.record_owners]]
+id = "owner.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018-propers"
+relationship = "source-owner"
+
+[[documents]]
+id = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b"
+main = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/main.tex"
+publication_kind = "proper-instance"
+source_mode = "mixed"
+inventory_state = "sources-categorized"
+source_categories = ["institutional-current", "liturgical", "patristic", "repository-internal", "scholastic", "scripture"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b"
+relationship = "local"
+[[documents.record_owners]]
+id = "owner.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018-propers"
+relationship = "source-owner"
+
+[[documents]]
+id = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"
+main = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/main.tex"
+publication_kind = "proper-instance"
+source_mode = "mixed"
+inventory_state = "sources-categorized"
+source_categories = ["institutional-current", "liturgical", "patristic", "repository-internal", "scholastic", "scripture"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"
+relationship = "local"
+[[documents.record_owners]]
+id = "owner.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018-propers"
+relationship = "source-owner"
+
+[[documents]]
+id = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/advent"
+main = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/advent/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "repository-internal", "scripture"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/advent"
+relationship = "local"
+
+[[documents]]
+id = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas"
+main = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "repository-internal", "scripture"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas"
+relationship = "local"
+
+[[documents]]
 id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-r07-all-saints-abc"
 main = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-r07-all-saints-abc/main.tex"
 publication_kind = "proper-instance"
@@ -2054,6 +2203,28 @@ source_categories = ["historical-primary", "institutional-current", "liturgical"
 [[documents.record_owners]]
 id = "theology/angelology"
 relationship = "local"
+
+[[documents]]
+id = "theology/es-us/sacraments"
+main = "src/gpt/theology/es-us/sacraments/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "repository-internal", "scholastic", "scripture"]
+[[documents.record_owners]]
+id = "theology/es-us/sacraments"
+relationship = "local"
+
+[[documents]]
+id = "theology/es-us/sacraments-at-a-glance"
+main = "src/gpt/theology/es-us/sacraments-at-a-glance/main.tex"
+publication_kind = "derived-companion"
+source_mode = "inherited"
+inventory_state = "sources-categorized"
+source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "repository-internal", "scholastic", "scripture"]
+[[documents.record_owners]]
+id = "theology/es-us/sacraments"
+relationship = "derived-source-owner"
 
 [[documents]]
 id = "theology/heresies/heresies-in-catholic-history"
@@ -9919,6 +10090,1122 @@ path = "src/gpt/history/traditional-priestly-institutes/institution-format.tex"
 sha256 = "ea2fe6fcc8ea6d2f91e2343eb24f71133dd3036fa4c180bb07248e391b1f7541"
 kind = "rendered-content"
 owners = ["owner.history.traditional-priestly-institutes"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent/generated/scriptural-date-location-page.tex"
+sha256 = "eb02476d7c644393f64b6ed28bee809fda45a7b1442b7a4f80b0fee7f20e89a1"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent/generated/scriptural-date-location.tex"
+sha256 = "5a5ec9716984e6d68e08d9ac2636130e13f621987069a07c8998842cd776434a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent/homily.tex"
+sha256 = "57bbb758333f58f4cc15be9b7ce354a7813aa5fce8bfc221c6ca3768625700fa"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent/main.tex"
+sha256 = "8cf14dd63689d0a8e5a9e3eaf4d8335e16408e1d91466abe9348078d2ce514e5"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent/proper-components.toml"
+sha256 = "ad47a44afc685a0028e9f33b0e6864ae3aa1fcdff0a30b39be38d6fd98df9921"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent/propers/retrieved.txt"
+sha256 = "879747dbd63e72a2f50410cc62d1b175b4d4021a1a298d9cf437df8e4a912d1a"
+kind = "local-evidence-payload"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent/propers/verified.md"
+sha256 = "dd87445795f828e954d08f3d0e5bd304d533905f8cfd4271c1b5da0f97cea454"
+kind = "proper-verification"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent/publication.toml"
+sha256 = "2544abfa863a8e07423b1fd3d521621f65dbf10ab21331d64df0f0699c5815d0"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent/research/chronology-annotations.tex"
+sha256 = "a0f50efec04d9b2622203ebe3bae99c9ebef1873021a0549317352bad5be691d"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent/research/chronology-table.tex"
+sha256 = "3a09ca738d77bdea0010eabd7c7af79caff694966c5c8e26e4299ec7ac76d3be"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent/research/chronology.toml"
+sha256 = "5a8b74dd562312c599a9c6c54f224c877a86b91cf67278bbf04b583fb1abdffa"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent/research/context.md"
+sha256 = "d060c24904e84f5e28ea0ec628ed58adcd7f4cbe98de3657529c89225f1937ea"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent/research/handoff.md"
+sha256 = "ec9b6be564ed28b55e30c85286dd8866b950e26c7265262147a8ac0a56faaf75"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent/research/interpretations.md"
+sha256 = "e1169571a374a35f73e53db4a69fa3727d14288b37a47af41ec36990f78d844b"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent/research/production-review.md"
+sha256 = "57f79502880080e5ab4fafe77d42d280acb700b4b5e2674a15280e41f3fdc32f"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent/research/renderings.toml"
+sha256 = "afc0eaa5f7b9f1bdb21aa17bb257c3a01b51ec8df3281f567e07c935384c5ca5"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent/research/review-dependencies.toml"
+sha256 = "f65a3cf5c9c0ecd226dd9fe778813bc1a42d80f46cecc72bf6acbd3942f07fcc"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent/research/scope.md"
+sha256 = "b1fd1d9f21ead2c7cf4c1fe52bb1274ca3b944750847f3960a9eaab41f256950"
+kind = "research-scope"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent/research/source-bindings.toml"
+sha256 = "378018190b82dad4428a85cda5637240ae206e340261bb06d40f56587cff4637"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent/research/source-dispositions.toml"
+sha256 = "224ca00acb8500142b46e90cfd0381934045015dde75a58d76e76ede2a8ab789"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent/sections/00-opening.tex"
+sha256 = "9dcb0ca15c2e49bd7b105c2dba0c4a236b8d770367016b37618906aace64cdc8"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent/sections/10-appointed-text.tex"
+sha256 = "0857fe6744eb22cd5a9d1bd90c853fdaba78b258766f57cb77bc120a60e381fa"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent/sections/20-commentary.tex"
+sha256 = "882a66db33cc5c5529abb4ccbb8af95833c9c0f2e151090d1027fdf9000a9d84"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent/sections/30-the-judge.tex"
+sha256 = "a73f2b9b047ae2e7a83d6b63ea6b2e95ca40c3feadad86bc085fc6159851b3f1"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent/sections/40-the-promised-son.tex"
+sha256 = "dca93e8e9c71f8e1ee934038179da1d207f9c3c9cafde471053eadb7a8378f35"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent/sections/50-comparison.tex"
+sha256 = "a30bd9afbad70dc1b2dd5b69ccbdcd4039fcb8257d7cb3246f7ff8ca1d347c44"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent/sections/90-apparatus.tex"
+sha256 = "24d074eef43f58ae02e0cdec52168c9a626a423511f093b8c20f5baacacc0a1d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent/sections/concise/01-inventory.tex"
+sha256 = "aab8a32d30d9c077fcb1d04d1fc0f42f95df1c18019a2aff2e2062abf512a1a3"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent/sections/concise/02-overview.tex"
+sha256 = "9b4a7aa81772f1c81fd819dedf4057288dacf4a533dc3c3b59d01cdc5b0664a6"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent/sections/concise/04-themes.tex"
+sha256 = "c365fc29d80705e185637c2cbdbfbc4ea0c2a988ef7034fe52776ee005ad3eca"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent/sections/concise/10-commentary.tex"
+sha256 = "1b114ed9e07dad6daf98c09bfed1d27684e212d5627979165c98500bccb0b228"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent/sections/concise/90-apparatus.tex"
+sha256 = "d0372ff7cc5442568ed14b4f23b419f0bf75dd578ee64497a5f2499eb3ea9c67"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent/sections/homily/10-body.tex"
+sha256 = "265a161840043a634c9def63f89fdc2605a0626e7b928598c7d3b3316f0b00b5"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent/sections/homily/90-apparatus.tex"
+sha256 = "9203fa1d82c686899edcbaa0eb148c3fe2a077df7e15f58ac3ccda5aed361aad"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent/synthesis.tex"
+sha256 = "f5e340ac8095520e2304aa8a9d5de18c2a6bc41aa7f08b4aee925dda99bea2de"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent/web-edition.toml"
+sha256 = "9cf79ccd7909fb7def62729c4e3a9dc8e67ea2a0eb0df3d72558c639232ebcfd"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent/generated/scriptural-date-location-page.tex"
+sha256 = "cfaf38e94f9c8a2776136350885a4cecd97226983747132766dbf6cf090051c4"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent/generated/scriptural-date-location.tex"
+sha256 = "13293a3d0934e50c533d6d75a202265adf38b91787063ecca1c7f4741b65752d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent/homily.tex"
+sha256 = "47a52afe4b4cd21ad2f11fa63c799bdbfeeb411e270ed38ca01022a92bdb4b3e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent/main.tex"
+sha256 = "e2713e776d13880d9a635f303b967efcc20e3997519c8908bb83f715fdeda69f"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent/proper-components.toml"
+sha256 = "d648b08ab376ed3a3e0112d18fe37f88c8a67ff15b26df864d2813632040c373"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent/propers/retrieved.txt"
+sha256 = "62fce84d7fc0ad1fe2fd11d299ce6adc9747309cae0b0337fb68dcfa4231a00b"
+kind = "local-evidence-payload"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent/propers/verified.md"
+sha256 = "89ac93b9512bbb04602a2afad6261cdcebeb17fddeda125bc40705e75154dbd2"
+kind = "proper-verification"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent/publication.toml"
+sha256 = "92c5f29754926b0bae5ef8771aa2d3cfc30c99fbc3e7c7cdf56632667e15e41b"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent/research/chronology-annotations.tex"
+sha256 = "dc93c57215e217aea7f57c00d09f1f82baf8eb35388f355645e64347def28e86"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent/research/chronology-table.tex"
+sha256 = "9649cc210487aeaff0f284aac084c70551def7cdbd4c8967a70368d0963fddae"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent/research/chronology.toml"
+sha256 = "56058b78916b75e37af069b56686dada105e8b254a87e1684f65d0e5f832ddf4"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent/research/context.md"
+sha256 = "72a87419ccc6b4a880b901c61aaa1b569416192e59fdbb0a7522edf24c3117a7"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent/research/handoff.md"
+sha256 = "f2574a9f29459141a6094ae1f903fa170217d260cf80dc22ee7e4ef6b259462a"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent/research/interpretations.md"
+sha256 = "ab5d64e47d9030c886221d058f4a69de54b8550cf21aa9faf5d284058571d933"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent/research/production-review.md"
+sha256 = "87339e98b8244dae3615eceb52f2d1e1da63879f34562a47a90bf925790ba6ba"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent/research/renderings.toml"
+sha256 = "3ff80689b2699ab54280d2e1902a7429b83907b186933f09b327d2cf9bca1a85"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent/research/review-dependencies.toml"
+sha256 = "f65a3cf5c9c0ecd226dd9fe778813bc1a42d80f46cecc72bf6acbd3942f07fcc"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent/research/scope.md"
+sha256 = "f237514b25d993bca3c54478e6608c4f1f438a9ef01fc37d27cd7172c789fd5a"
+kind = "research-scope"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent/research/source-bindings.toml"
+sha256 = "4199e32de0f5df199ae231a9d4932cef360afe89722667797a627c3d2237bfcd"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent/research/source-dispositions.toml"
+sha256 = "6988934a1ab0069a7d68e21f5fe62a42ee8ebfd6d214a897496134fd90d6616d"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent/sections/00-opening.tex"
+sha256 = "8f0748f8ed311dbdc6f4e3991c83faf15daae98b6f644425fc16e7f062097f06"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent/sections/10-appointed-text.tex"
+sha256 = "5dd1c799798f090c699638bd0eeb9f4687dae56d2c9fe38afa1e8f362648ffcf"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent/sections/20-commentary.tex"
+sha256 = "c4392702d723f593087584fac520394c46fe1f362903ca5d8010b6033e5978c3"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent/sections/30-disciples.tex"
+sha256 = "e337f6b9fc8a40e193c138a722228afcb613def214f902ac5d1c526c1eb76331"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent/sections/40-descent.tex"
+sha256 = "88ee9f16806fca3311d4eb89c59a73dfcc94c0622d0f760346ad50a2a9d16a3e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent/sections/50-comparison.tex"
+sha256 = "4f4c564d1e4bf834541e90bf4bc8e5021af6555d4a6d672d908b827c0f6c5d11"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent/sections/90-apparatus.tex"
+sha256 = "e4409786f29c44456732dfefe4b3081dfd31947e3ce5cab266490bc5f1d8eae1"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent/sections/concise/01-inventory.tex"
+sha256 = "a26042a5933a74942af0b7bb33259281422d1c3ce21254e148e911692e80ffe7"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent/sections/concise/02-overview.tex"
+sha256 = "71910d8eecb2dbd95ff7b0136838f0a5932ef6c93bc2b114acf5f014be9f6b94"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent/sections/concise/04-themes.tex"
+sha256 = "cafccd218dbbc40f1a40c19c24bb26d64853447ae9c51e14c655edc3d6a6e1e9"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent/sections/concise/10-commentary.tex"
+sha256 = "371dd1db82c7b689877ece1eee1f2832bc256d331ffad6bcb7e8c286e67f0c9c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent/sections/concise/90-apparatus.tex"
+sha256 = "f4a9006979bef50c4f4a4b781d0bc018da19b2946e1d1ff54768d68fa3c45cff"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent/sections/homily/10-body.tex"
+sha256 = "db454875e33ef212a592405e392d6b65b249906acab68661bc9c7813992e1edd"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent/sections/homily/90-apparatus.tex"
+sha256 = "b6cf987cb46535df545233f269c987ba16ba4e46135b8f723e55e77aa88fb02a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent/synthesis.tex"
+sha256 = "8fd8a79746daba2c572a74695aff24a8fbafc6682026c3bdbd5ab78c998ef439"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent/web-edition.toml"
+sha256 = "1d1e48c28a4ddbd255573f53d41159dd3014c76f5cdb0670e11ce179aff9cfdf"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent/generated/scriptural-date-location-page.tex"
+sha256 = "9f05ec122f8aca2f9cc47d49f2e1e7d3cad56a8ab5f4ca3b150883d0782d695e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent/generated/scriptural-date-location.tex"
+sha256 = "b5d7e5aafbdb0bf984b08bf9db967d0e71a2739c9e3b7de9d99d4f3860d32d7a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent/homily.tex"
+sha256 = "6f619166b0cec2fb362e399023b58a6b4167422d054f8aac11fb6f8351c085de"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent/main.tex"
+sha256 = "1729ce32813c4d07eb2b11e5e964b15e635c9145ad8201abc4edd3a946aefb68"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent/proper-components.toml"
+sha256 = "501f1ead15cfcb968d1404978e7051640e9327bd7fa4544f74fa87680c3181f9"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent/propers/retrieved.txt"
+sha256 = "a08c5d5d53a129d45e6a3c350a31792e51bf1f7a8711525a68b539b1f8559455"
+kind = "local-evidence-payload"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent/propers/verified.md"
+sha256 = "5eacba44c24f60ad98ab3fde1281ca3fc4d478d08a086e73924dc7d8ef285d1d"
+kind = "proper-verification"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent/publication.toml"
+sha256 = "28a9f296f13fe6c7742afc70838e2195db9d4436a3724dba7416fa65cb482f76"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent/research/chronology-annotations.tex"
+sha256 = "c2d0d858bada266938c61da6548ed2e1065af656a8c4f582458fd35d26fe5859"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent/research/chronology-table.tex"
+sha256 = "fb00ccadcf28279526a91d8f7d186fbd5206c838f4c050aa0cb02be946e405da"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent/research/chronology.toml"
+sha256 = "da5f709980f05e3cb741238df8b553ab741ea76a5a6c65cf278daae6840daba8"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent/research/context.md"
+sha256 = "aae4eac036045656e6ca6fde46453b35eca565aa78c9f91a09400e7080f2cc20"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent/research/handoff.md"
+sha256 = "15012db9f43c65dd3543c507d544ec4d324f6146c38bc7752aa203b9e13a1ec1"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent/research/interpretations.md"
+sha256 = "a59340330cc67b064079a7130594c177bcd3d40c7f43b82ec80d7527f13df4e2"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent/research/production-review.md"
+sha256 = "571384859be57ed4afdfbff1afadecab0fdf4b87fcdf13ea8ce18bfff2ce57a1"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent/research/renderings.toml"
+sha256 = "32e86b0cb8bf9d519109a4a8e476350166b11f0b3e8c823dc0f10d833c6bb218"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent/research/review-dependencies.toml"
+sha256 = "e71fdd01c03a5dfd30db17e6f806b3931559a083485a3eff241ee28c0499a7e8"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent/research/scope.md"
+sha256 = "ac87efa255e65afc04d9855673df8aa8e7b63a97c9825ce5999f331056308d9e"
+kind = "research-scope"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent/research/source-bindings.toml"
+sha256 = "a871b1dd2a6f96040c3f55986c190b8086b53ae56f06689711d80269d85a12a6"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent/research/source-dispositions.toml"
+sha256 = "91d8982d4d81684a176b497404d06bcabf9bd46df171998b4bda029bb80e3f35"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent/sections/00-opening.tex"
+sha256 = "4ec5c1c70dd46bd06245bb9d8d5a807c9f83ef4be7d1131dc4cd6a45c2cd4481"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent/sections/10-appointed-text.tex"
+sha256 = "c3c16d012e99ec4bbf82904ef907ae8e2e3f553e81622adb262c6bd111c19f5b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent/sections/20-commentary.tex"
+sha256 = "0e75567bfded76476156e1cf2a918ba3e14a48e7179d940c80043f32e53862ec"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent/sections/30-joy.tex"
+sha256 = "a5ac6757e24f133dc299baeb095f6d7bf79f9d6636c7db1ee5e38dddb4a3c13b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent/sections/40-voice.tex"
+sha256 = "ea1638f299e663c2b936610a916e6e8d89f7bf78cf07624a1ce2b4502ab40bd6"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent/sections/50-comparison.tex"
+sha256 = "61d8a0f73c2fa680735e4f7c3d6d0f1f20bf5b5c663df77e09665876e18f95f7"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent/sections/90-apparatus.tex"
+sha256 = "9f1ca9798e9c6742079c7856c8e10e83474ac5f4011ac96fd302d50360979a67"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent/sections/concise/01-inventory.tex"
+sha256 = "d07f40b0eb5091478d932af17601fa7eb32931bba79063b4177a57fb639d18ac"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent/sections/concise/02-overview.tex"
+sha256 = "55fad26b1aedf1420ba3536e926ca9796ae00af149e59e854e9b180acac79fd5"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent/sections/concise/04-themes.tex"
+sha256 = "64aa5bf39d5ac1d43331c65ba048fd7510d30f12968d18d466ec26ff2eea6e2e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent/sections/concise/10-commentary.tex"
+sha256 = "69609af6d3656022c181f942ab079cdd43ce8bb29e182fca5635417f441f7252"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent/sections/concise/90-apparatus.tex"
+sha256 = "741e148bd5738934e6043458935ac585a34c194980a662f17fc4b1d30f2fb719"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent/sections/homily/10-body.tex"
+sha256 = "ae7c58c539c644fb32784f12c0a0de28b69965c3baf32758cac85613741179f1"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent/sections/homily/90-apparatus.tex"
+sha256 = "d9bed884eb0c76440278c1a631c12ac3a8c729215259c8df0f218470a895f90c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent/synthesis.tex"
+sha256 = "caf419c675dd5f28ac859422f543b24da2ad8cede26085f20292e6154deb86a9"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent/web-edition.toml"
+sha256 = "b43fa503ff0132469d66e5923ab77eaf827f1531cdd711574dcdf7946029f275"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/generated/scriptural-date-location-page.tex"
+sha256 = "f96d668c03ad0bebbfc8a379186f332a4c1d2e1adeb9fabaa7c8c5dec4151bab"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/generated/scriptural-date-location.tex"
+sha256 = "e00f18f70215c2623439e045497cb4907d5b52ab85d2bc3fd26bbf3b09afb910"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/homily.tex"
+sha256 = "0a69a52feaa6b3a9f839246cedbe24f819bac588d5353f1d4a94159819d095cb"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/main.tex"
+sha256 = "1547e068b7770c5e2fd7536cf59b701fc872d10835db4af22d5b054fba1bd4e4"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/proper-components.toml"
+sha256 = "0e23f3377fdd83351674527e4c223522c03ed2d176e020a6ae4910fd16136b69"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/propers/retrieved.txt"
+sha256 = "e9d7b81607077bdf9b6654dd09978fe26490ea7091a625b6a90f9bfc3ccfb177"
+kind = "local-evidence-payload"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/propers/verified.md"
+sha256 = "bd8fdbcbd117bd735de503d9ecb843b70480607bbe371cefed7a396313a9cdf7"
+kind = "proper-verification"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/publication.toml"
+sha256 = "8c186db0f8f1661e58cd356ca02da562e3746e42856bfc2a04ccb8430cf6ed32"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/research/chronology-annotations.tex"
+sha256 = "e5269d65a3e3331ed37ef91bc16a4b91bee1806ebe996392ed20c0d216cd571a"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/research/chronology-table.tex"
+sha256 = "3fb9bb28ae6d2f69cf72fd1282d89b7149762ba66981ef7d6307f2e286e947ac"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/research/chronology.toml"
+sha256 = "e180c4ca7bb7a3bf7c610937dbe54302d8c131e22a6112d7affb11425828927c"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/research/context.md"
+sha256 = "b0d88dfd6b266c4d8a70a072312c5f8fda6f222eaeeef4dae9c1ea2795137535"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/research/handoff.md"
+sha256 = "d6e8779b5a45746d2fce818afa3d14de9de7ce059b895ad6c76899ad4da9ccec"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/research/interpretations.md"
+sha256 = "677a0b7c4e542544a5db731ff08519754f2b3efce5cda0e33b46e23c2a27efbe"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/research/production-review.md"
+sha256 = "86056e67325a3f2ba366a5461cfd61a2281627a5c0b9f216946b68df9089224c"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/research/renderings.toml"
+sha256 = "a050aa396090f3ed1f66a3deb411dc6fcabbbbf85f42911e4bba4077c6d426ad"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/research/review-dependencies.toml"
+sha256 = "b1e0ddf41c198796bdb97924a048b77ea54960954b370cf89271e967d22501e9"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/research/scope.md"
+sha256 = "781889b5d4f8a26f27a779b2849e339e51b5933a336c732f63e81c822acfc730"
+kind = "research-scope"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/research/source-bindings.toml"
+sha256 = "e6ddf37de4fcd71b9b749de11da6f5d95b034d236d9fffc18af15e399b60024c"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/research/source-dispositions.toml"
+sha256 = "5f020cf6a5c7871c9afc4ba26b82e8f61949abbc5d30ae7ffcea6e8fb5ce2e2b"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/sections/00-opening.tex"
+sha256 = "ff59a0768118c6e4d0337ccd229fc6e781e469eadfe249cde88cb8e6eb766e85"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/sections/10-appointed-text.tex"
+sha256 = "2805567eb0805a4f2ebb50d97aa9cee05277ed2ec805bc556d0e8342ad7083d3"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/sections/20-commentary.tex"
+sha256 = "ad9b8477931fe701bf1881c278bfb47f7a95848d377ea838e5e3e2f030991597"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/sections/30-nations.tex"
+sha256 = "241f035859ecd6181e01d2ff623a4d8fd866411eac620f0524d7b7435af9e701"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/sections/40-judgment.tex"
+sha256 = "ee0e3906ab564ce0842d5d3323672daf83301b5b20ed6a64b690d66fa05cf65b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/sections/50-comparison.tex"
+sha256 = "e0b54bb6618ea3e07e14b9e840c555dcb913f2fe8b11caf8c34abd67f1d785b8"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/sections/90-apparatus.tex"
+sha256 = "446ee5e2f53a30911f69694004bc75b2dc8191f88eff5603fa4e057e88576ce4"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/sections/concise/01-inventory.tex"
+sha256 = "e8ce4cd5cd8661114d7e5ca15c085b9c1a39eb6495bd19c009f95cf62525d35b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/sections/concise/02-overview.tex"
+sha256 = "453fe2d6306a717d95b1f079948b3e3e8c22dc3ae7c790c769aa4505ea86b83e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/sections/concise/04-themes.tex"
+sha256 = "ca255de932461eb20a74c4c120eb97eae10849618d64f785f923751b1b6c4a0e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/sections/concise/10-commentary.tex"
+sha256 = "19ca7428f973c60b27b5b05560b7d7042a2a46c9ae3ca03bbe105be359442714"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/sections/concise/90-apparatus.tex"
+sha256 = "795fd165e1d98b7b20ccda84be59927769701237eb2da531e23460bda1fd938c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/sections/homily/10-body.tex"
+sha256 = "2a4034d8ec03302efad8b02ecf86a46a37ede094937f7f2cd3aec8cdb7631dbb"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/sections/homily/90-apparatus.tex"
+sha256 = "306e254460bf63fca91dc4a5414e9808add1cafe6905b67e8071a3626549fea2"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/synthesis.tex"
+sha256 = "ed358a6b30faca8ca94b72c96a99b02b4a7963f72760777f1c2e39d5acf0b65b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/web-edition.toml"
+sha256 = "3a3f23267f7caf99793b0de4fb7efe04fbdde1223ccf165f5abc793b0230b3d8"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/advent/format.tex"
+sha256 = "a50dae6d9d00b3755f26444c436885bbc03dd35c6ffac1dcfe3bb0b435f10eda"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/advent/main.tex"
+sha256 = "7a86e6c4ad83a61ad44cc77a97ef9b8d6bb98502d542d2fd757d07fc256d3b5b"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/advent/publication.toml"
+sha256 = "9db7f3d0e8afbc4898736636bef347f458d534064a739eeb0a1dc1681200c02f"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/advent/research/cold-review.md"
+sha256 = "aa35622fa44b86a1f13e5ae741acd076d845991ed8e920f7c0254aaffcb6ae1e"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/advent/research/scope.md"
+sha256 = "659590b057fca53c7ad16e08acb667a4a7de42d87f296f2d81cfb0e1b5a540e7"
+kind = "research-scope"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/advent/research/source-audit.md"
+sha256 = "cc5e0612e85a063cfce6b82864c846c34f0d47b123c16688c4ab77caa7102c4b"
+kind = "legacy-source-audit"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/advent/research/source-bindings.toml"
+sha256 = "29dd672edb576bfc9d0310a6fd755c125db1a4f82c92a9ffd6c4aa42bb3176cd"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/advent/sections/05-before-advent.tex"
+sha256 = "2696db795bdc0d4bc3d86db517c77f9c705024d7d0ac52f156934a5193e595ee"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/advent/sections/10-the-coming.tex"
+sha256 = "f0dda3432ebd74ec672516d70ceea9edb1134a8f93bfab56638cc8c7d3b605d9"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/advent/sections/12-history.tex"
+sha256 = "54a7a26e79862e274b6d640ddebe68c1c08034d38cc105787a50cc1447c3592b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/advent/sections/14-mass-and-office.tex"
+sha256 = "790c6d7874f5ef5df0c775ae7f59419d303bfdc861028cba22eafc2a8485ee78"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/advent/sections/20-keeping-advent.tex"
+sha256 = "394ba8f08b5c36bb62ed534cb02206742090bfc1a9f0df2f8f01d415a4350a53"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/advent/sections/22-household.tex"
+sha256 = "448cf535064d131d5d120f2899148fa14354d0e769bd93162fb09354af3418ac"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/advent/sections/24-mercy.tex"
+sha256 = "79eb1dc211f0c9de718121d03761b45504f14648151068cfba5434f55a2cc68f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/advent/sections/30-through-advent.tex"
+sha256 = "6eeeb1c722e5fe3d3af254fd58bc1d9ffd4870c28a52bc5668d45716d3758f28"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/advent/sections/40-bethlehem.tex"
+sha256 = "b3e69615018cfcb46dc07140ad8a8b68146bc5ec7cac88ac552e45228f3c48db"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/advent/sections/90-daily-readings.tex"
+sha256 = "f2a6a45e4a8e6492cc7e850178cca9c82dea7fec928bd085d82fdf095df6c7e4"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/advent/sections/92-prayers.tex"
+sha256 = "11699fb346ae1a882e38e8267539fbbbde696274fcd4b0e4d18c97c75f585b08"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/advent/sections/95-about.tex"
+sha256 = "7424c0e1c445e6b523338e2f61ef17db4882dcd96e6063d657d5220e6607ced0"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/advent/sections/99-references.tex"
+sha256 = "791911eebd11ff8b4d0a1517fb5ac8d701e9aaf2623a9ac52d177f301f9b28a0"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/advent/web-edition.toml"
+sha256 = "6fef3c8d8afe7ef1a4dba67a7f1612156d7059bf24d4bf307232c4aaab25820b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/christmas/format.tex"
+sha256 = "a50dae6d9d00b3755f26444c436885bbc03dd35c6ffac1dcfe3bb0b435f10eda"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/christmas"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/christmas/main.tex"
+sha256 = "1ec15891383417a0335dd5efa9959bc5b836ce9af7cc0502df731730d9551fb0"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/christmas"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/christmas/publication.toml"
+sha256 = "831ae4eb02163977e4ddc77c88f31910f668278d9cb1d468ff86493102125636"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/christmas"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/christmas/research/cold-review.md"
+sha256 = "c4b8c0c2ab0ca23a00582a7254a59439e7a0be363299ab434452db392b186c45"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/christmas"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/christmas/research/scope.md"
+sha256 = "4e88cb9914a7f8e51fc73d34255f77225a7a1e50f4981912bf320d3771199dc4"
+kind = "research-scope"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/christmas"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/christmas/research/source-audit.md"
+sha256 = "a9ba41c790277a61a45797344a2ae9961fc04fa02a0d97abe1fa97d5268e39b1"
+kind = "legacy-source-audit"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/christmas"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/christmas/research/source-bindings.toml"
+sha256 = "95c9c475aa5d26dc7d3969e4a7fc600d42f2e1b196fb3808c7f8b163ebaa46ba"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/christmas"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/christmas/sections/05-to-the-reader.tex"
+sha256 = "a28eff179ff5cabc73a992ccbd65b6d9e967c9670e3f038ca773e504ea6e1178"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/christmas"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/christmas/sections/10-a-child-in-swaddling-clothes.tex"
+sha256 = "66813a5657a16bac7474804f5edbac04b0980e271cec40ddc55a6b2263375073"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/christmas"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/christmas/sections/15-christmas-at-rome.tex"
+sha256 = "2354a54e30878cb008931165538076ba90b15d1a130be783b34b23041c206734"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/christmas"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/christmas/sections/20-keeping-the-feast.tex"
+sha256 = "6e03f122ade50781144f37cee01e8d94b6981015946f034903206523891e9cec"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/christmas"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/christmas/sections/30-night-dawn-and-day.tex"
+sha256 = "b655037592003a34de5c9ba9dba2abbc60a7d70d129820257e9747a894833f79"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/christmas"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/christmas/sections/35-witnesses-to-the-child.tex"
+sha256 = "d0db8284bd95d8b4ee8256af6d0133ca0172176e645d0f0d5bd043942ac8e31e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/christmas"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/christmas/sections/40-simeon-and-anna.tex"
+sha256 = "cd0a17bedc3f0194ab33effbb54b0812e405e9e8b14c7f7251643984acf62f25"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/christmas"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/christmas/sections/45-the-eighth-day.tex"
+sha256 = "d2eacffdba73352953a765260601e3012868dcecfd18a326799d632d5d4ed53d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/christmas"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/christmas/sections/50-until-the-star.tex"
+sha256 = "26b50947dcbd109b85b48e0ffa43fb0e8c1eaf30255db6d67dbc54897881bc80"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/christmas"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/christmas/sections/90-the-daily-course.tex"
+sha256 = "c186190424a5a1ca09349c0eff5de424263e441cae234763ec36889348a3c85c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/christmas"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/christmas/sections/92-prayers.tex"
+sha256 = "c8761c82e0aa44fa3a60e8a7341dadc8b9bbc2c4e6da659f1f0bab24f28474ea"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/christmas"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/christmas/sections/95-about.tex"
+sha256 = "b48f804a137bc6dc9ac7c3eaf7ef88d3005f7b791cc67f05e2fd11cc2582788e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/christmas"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/christmas/sections/99-references.tex"
+sha256 = "f61666a5620f4a00dafb68b261a46d6ee911943d3d94a8db4062bbd3501cab9c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/christmas"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/1962/es-us/seasons/christmas/web-edition.toml"
+sha256 = "86a87913455ff85f46f53799d85ee408a1a6a354f245b32bf515eff44663e62b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/seasons/christmas"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/1962/ordinary/00-ordinary-of-the-mass/format.tex"
@@ -21573,6 +22860,1194 @@ kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/ordinary/00-order-of-mass"]
 
 [[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/registry/README.md"
+sha256 = "0d16b204c2e579864049c00cfb420ce6688e2e7d9536e86f5d5e34d6367fcf41"
+kind = "edition-registry"
+owners = ["owner.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018-propers"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/registry/formula-dispositions.md"
+sha256 = "440765e66a9601ad3fe5db80f75ccf502737cb339648b43abfd61f90cc246bee"
+kind = "edition-registry"
+owners = ["owner.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018-propers"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/registry/occurrences-2026.md"
+sha256 = "215504fdeb8f8aac9c197bc15798fe4256a9864ec22bc0d092df8f509af92f62"
+kind = "edition-registry"
+owners = ["owner.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018-propers"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/generated/scriptural-date-location-page.tex"
+sha256 = "d11420007f13416e8bfcfbd6070663372819e5eec66f50c9b656723c098565d4"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/generated/scriptural-date-location.tex"
+sha256 = "a584d929fe0d164c27a7a21785beb371baac194310388b10de166c6b350d47cb"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/homily.tex"
+sha256 = "51006da32eb56d946bae9b5ad3acdd2b8dd27da9598695a087b53e8fea0962a8"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/instance/manifest.md"
+sha256 = "50f6a0c969b9e47d3d798775f67b470e3eac05c813f4127dbaa7e8d412d5f8d3"
+kind = "instance-manifest"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/main.tex"
+sha256 = "b66625b6a03ec043fb972afe99361e19cba9573e3630c27c28bd42e6662b2c7b"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/proper-components.toml"
+sha256 = "52b23a8f34766865706418f9dcbe69004cc3ee6da869d01c081f697e4e7f3b22"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/propers/verified.md"
+sha256 = "a7e3db80db4bd01d0fc5232472d063fe4f46dcd6fdfc5a72295b5750a2b73d4a"
+kind = "proper-verification"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/publication.toml"
+sha256 = "d5180c9fc6ae0442994a46d4f8bb3ec576abbc576b96576afaaf69088c31c2a1"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/research/chronology-annotations.tex"
+sha256 = "1a8109dde7f6535765da7042dc667be195cdd42745c10b78e1cc91aacf47ff3d"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/research/chronology-inputs.toml"
+sha256 = "b0602a5db90a9b2e6883260eb074437ffeb1cee337081f6fb8c88da02cfe983a"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/research/chronology-profile-comparisons.toml"
+sha256 = "b465430a9041d8afa5059e0d92b998e690d948dc2c9f3cc325f562e57388d5f1"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/research/chronology-table.tex"
+sha256 = "cd690c19251eb1424d42c54be903ea120ea53488b2761948ae678193e2deaa84"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/research/chronology.toml"
+sha256 = "c944a1102e3d757e509f84451f70120a98110fa83ab1a266a68bd211d8e8ae9f"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/research/context.md"
+sha256 = "3de630d57d3e7f84f9be556aeba17d770d69784456fbc4366015ef7ae76e5ad4"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/research/handoff.md"
+sha256 = "29f47eba1deb5fbcb9bdac0a4613d588ce267788c4246ad6a117afbdb57b4a7f"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/research/interpretations.md"
+sha256 = "9d157c6fb5634936a42127136ffd2b53144e45ef37b20ba13f83d4c118af229c"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/research/production-review.md"
+sha256 = "fa6ff596d3548f93773a1c9b92d31bc5f92acff83196ab8d8fa643d4f553adbb"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/research/renderings.toml"
+sha256 = "f2877a7b8c649845555a72f35b49f6edbf6e35ece12a20d7804cb6d08d45f304"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/research/review-dependencies.toml"
+sha256 = "e06b8e2c9052f7abe1964989979829b90bedeedcbb8abbf806d0f812707a0bd3"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/research/scope.md"
+sha256 = "c826ea1a53a8578e7515c93bce0456f32f8fbad67251dccadf1e798d44972b2b"
+kind = "research-scope"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/research/source-bindings.toml"
+sha256 = "c70e77c8930e4eafc4f1e5d8b015b7b5a65393f69030bcceb8bbdf706118d387"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/research/source-dispositions.toml"
+sha256 = "33a645aafde9f97b9771b655b81ec65b75056980f7bb68d360fe8e703750cee4"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/sections/00-umbral.tex"
+sha256 = "1be30d5526fb021992ccf7feca5e1cc12bc99c7ee5582964280b7c06969ae813"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/sections/01-misa.tex"
+sha256 = "97363c5d4dd90ae288c6f362d0bef3d3272392ea39ba53ba5e3e3970df77c07c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/sections/10-comentario.tex"
+sha256 = "d27937a1f25269eddab3e9f384b53098d8e566111d2bb2a287fa713b5e4ab5af"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/sections/20-pasajes.tex"
+sha256 = "0687c409543ad55d91ea175efe0b3e93e608fd6c2a1c13e3a383c8395dc0fa35"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/sections/30-el-alfarero.tex"
+sha256 = "2477efce27164324f408af23f5b45014e94e185cf81a31bd1a505d17d5d5105b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/sections/40-la-casa.tex"
+sha256 = "fcef568ea322eaa197120c44b752fb4434cc8ec2e9e98a1b24f0c9974a9fff80"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/sections/50-comparacion.tex"
+sha256 = "e086febdcae996255ebcfe0d851b4fa45d6d859e874640783e4eb30af142e57c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/sections/90-notas.tex"
+sha256 = "442ce05b55f332ef272a9e6912201e484f24db2f0220b2c6b9bc1b42361b4538"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/sections/homilia-10-texto.tex"
+sha256 = "15aa3ecc702d9ba1217a41ac0b88e8837716a2662aac6864c1ae1142f0881069"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/sections/homilia-90-notas.tex"
+sha256 = "5be64ce190f9d04f21f832fd7f105d48fbfacc077ddda1de9e63f242b8708854"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/sections/sintesis-01-misa.tex"
+sha256 = "97a3df31e2c1658939c5609cd549938f5b744de3616ec4130b12a78773dc2b82"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/sections/sintesis-02-sentidos.tex"
+sha256 = "9eb6c0c9ee867d050b6c50193f20a2114fb9dc63e6d1214fa30ced6a2e28fa4e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/sections/sintesis-04-temas.tex"
+sha256 = "91c88a5995e134feb8c0b976c8e98b8799f8e60a1efed73728c5cb49f1b8f01a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/sections/sintesis-05-comentario.tex"
+sha256 = "983104c3dab0232b7c4e4918eecd7feca2d277592469911de021929527d15561"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/sections/sintesis-90-notas.tex"
+sha256 = "5707743297fd6d20c24ed4a782739ae2c030dd1720cd37dfe1733487a4b2e91d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/synthesis.tex"
+sha256 = "074138d0570fa9ac22f9ac2219765327ec39d43eb9fe71855fd2de6fc696068b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/web-edition.toml"
+sha256 = "2d8abfe016f15ce095bf0004ccd679e9a8007e32dbab711dd112e4843c172966"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/generated/scriptural-date-location-page.tex"
+sha256 = "486dbc79e65abca3e9dd59337bb50139812ddf3dbc096675e65332081879ee87"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/generated/scriptural-date-location.tex"
+sha256 = "cfa983697f47dd27b089bd5a727d1669aacdc8ec876f888dacd5d22e8b71837f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/homily.tex"
+sha256 = "e16c699fc56840648946c15b5bc46b0c53625df963c50c944859ba33edfe7f48"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/instance/manifest.md"
+sha256 = "be2721f0150fbde32dedabe3d2489dc45101cd9629b1ff50e6bbd2ca808f04de"
+kind = "instance-manifest"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/main.tex"
+sha256 = "411f90d4bec4dcd2d28e5f4e27cb82ee32f02f89e8459a1a18a282ddbe52b20c"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/proper-components.toml"
+sha256 = "a954eee475a20ef802135e23363721dc55f5211eb7b834b0e0926b425b04834e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/propers/verified.md"
+sha256 = "d2a85425bc54e88aa1460655f1279fcbb761daa40be3bf57253ec192cc947024"
+kind = "proper-verification"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/publication.toml"
+sha256 = "4408a16acc625d10cb8684d96c76c71271da9375ceb552ac7451c95ec69ee372"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/chronology-annotations.tex"
+sha256 = "bad43aba7e4b7bfc7993373560da5dbaa42c3d59be8446bf489d001bc5f6b4ad"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/chronology-inputs.toml"
+sha256 = "cf7a8c7e9891c180c1b3f83d874cb419ac14c196533286a79d7bb14c9d731b5e"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/chronology-profile-comparisons.toml"
+sha256 = "b073faee1870fac8c5cd077bb84efec6ecae61f51418462622bb5dbc8c9e715f"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/chronology-table.tex"
+sha256 = "231fb1b5727b61b0959988b68196bd5c7fffc69cbed045c3b41690f772dd8e79"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/chronology.toml"
+sha256 = "1e09fb56c0e745789b264e818f4a911181af6b4197188dff25d1d62d9eebbb77"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/context.md"
+sha256 = "a84f8a047dc878cf4e649569c9aae90525f79ee1af2db39fef2b9a14bcdf397d"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/handoff.md"
+sha256 = "774088d003ace3abeb377bd3caeb59004cf08d4a235e03d1a1fe6bc131de8b0c"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/interpretations.md"
+sha256 = "226e6635783d4c4f1739f1fc2dbf0a14985dee86eee30b72471e03467e48b6d8"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/production-review.md"
+sha256 = "f9e2e066280aff8f145f33bcf99dd7b2e47f1ba953485176c43e698a51b35544"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/renderings.toml"
+sha256 = "709c286dae0db0ea7a97a376c4413e126e681e74c552c23a67f45835a247e366"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/review-dependencies.toml"
+sha256 = "6ef21e9df1d5a7843174e4442d5b58d4b8274ed6779911a82830c43778617281"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/scope.md"
+sha256 = "ef1e81259d0e422f072388ed420f2a458bd8aa898ab2ca517aa43cab94388329"
+kind = "research-scope"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/source-bindings.toml"
+sha256 = "86de90ccc81920a50b9e830225bd24a7e80c3edb156295ff521f4a9029f6a979"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/source-dispositions.toml"
+sha256 = "b6956cadb58fc11a0f32504abcd3568d5315da66db861f6ab0b117032015de70"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/00-umbral.tex"
+sha256 = "18f94b2ba11beabe09d44b0c9b5e78410d4fa1384c689080696454cdc8d63d5f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/01-misa.tex"
+sha256 = "1d9fc434e65c71d0987bd26d4b3c4543233339c6d8adddcbe64c4df34b7dd7ae"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/10-pasajes.tex"
+sha256 = "699cb80fb0f10f404903650c1072963d73e7968b4e700d5a3f11215b0a032b72"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/20-comentario.tex"
+sha256 = "343b9349bdf6568d32c3358ea226e535a305e5668d70d8122a6f9730c5d98013"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/30-el-pastor.tex"
+sha256 = "dd7099386f83ebd0ca06a07ff64d703c143e645ce107acbd1f0ff7ed2fa62fc1"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/40-la-paciencia.tex"
+sha256 = "3bb53219a352e4eba5bbc12a3136f80ee1d711e3a3da20830c0b0d7f3e086a82"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/50-comparacion.tex"
+sha256 = "7148545b67776feb1ed76b198fc3230890fee268a3390d5bbda924d7e6efc6a6"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/90-notas.tex"
+sha256 = "e1d8e32add8f63a8a195689706de858c2c7c6839fc351d08abceb021a1c88628"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/homilia-10-texto.tex"
+sha256 = "34c52467f91292372fb955821625b4af0d323c7c215a4b595db74c0ebc319910"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/homilia-90-notas.tex"
+sha256 = "04c6c2e2c0a3f332882b6579d37bc8f86321fc681763baa0ca62078e91284e31"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/sintesis-01-misa.tex"
+sha256 = "6f432c4530c64cbd1c804642f380ce50b2ba360eda55f7e80054183ac325a745"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/sintesis-02-sentidos.tex"
+sha256 = "be3d497f7a8235e449a2c06caaab9fe064bed4877262959c7035f1185a16af53"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/sintesis-04-temas.tex"
+sha256 = "f5bde9df9eb8ceb13c75e2c3e89782547950e0de7482c5223f0c96ca7332cc4d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/sintesis-05-comentario.tex"
+sha256 = "cc50d3ff8214a6f3c98ed87bf9f15629d1fba8eaf620f3205a71fd50ea7fb1ed"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/sintesis-90-notas.tex"
+sha256 = "06581d32f00389b3e0a8c604850d882f1510c14c1f07f5c92cd0f7c8fa6031d9"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/synthesis.tex"
+sha256 = "edfc707336cef209b924b3d7481bbe7d688c0b71861226508a37308b4d22e6b2"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/web-edition.toml"
+sha256 = "d83ca29c1954d81f38214f7714099020b5fd80c966a698d27a71a7060bd65152"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/generated/scriptural-date-location-page.tex"
+sha256 = "31cac4b1aab6f5c4a18cf53d2312998027ad9b024523d6c57e973ce7a1e92947"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/generated/scriptural-date-location.tex"
+sha256 = "5460a6ab98834a69f5544d48de7e74d406d1814cf1ea1f1009b00d6052bef6c3"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/homily.tex"
+sha256 = "e513db24dab140d2727c2284b5a095c917d5579bfb2b76e4377a5c57516b76f7"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/instance/manifest.md"
+sha256 = "19b6102d695e8d43f4d4891036e3baafec6bffcab3c4a7de07c44082ffddd7ec"
+kind = "instance-manifest"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/main.tex"
+sha256 = "333d4dc14bb4009ae1c9a24d3dcf9a3dada4a32c62e97a78258787bc22c056ac"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/proper-components.toml"
+sha256 = "f5fe1460c42290ed7fd0147d0c02db47e5b2bff4c9ac2a36f1e59f9adee0f22f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/propers/verified.md"
+sha256 = "68fa473851e40de5bb64878c1acb1e774dd29581dda4f15dea2c391dd0c683e9"
+kind = "proper-verification"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/publication.toml"
+sha256 = "b76d2e195eb79b7c295efc801f36fd33661e137613bb0a782257b33bf8043c0f"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/research/chronology-annotations.tex"
+sha256 = "d20087dc23c214ec9035e3c0bd0c23a9cdbca1a4b7f003930102a2feb9560189"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/research/chronology-inputs.toml"
+sha256 = "4bcbc6ef4486490ca88e25b53403350944d86d7961ff67a0b0758b7fc637e8ea"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/research/chronology-profile-comparisons.toml"
+sha256 = "c42a9f1f6a9e40dc3b85eff18a09df09ee43fe0ce237996d6193ec9d451ddd13"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/research/chronology-table.tex"
+sha256 = "a2242ee5c860796236e05dbd95595123ae381aad5a57e861e779fe3357ef081d"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/research/chronology.toml"
+sha256 = "a7a4cb3b719481bb6055c18b68f829615d40974a8356a7d5ad2fd75501514199"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/research/context.md"
+sha256 = "de9b5cb55cf5945915e705fa3585cbe8117b9355f125eea937bf6725541a727e"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/research/handoff.md"
+sha256 = "4bbbc8cbace1f60632307f78c9b993ac4c53637aa0a76f5a8198940339d72543"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/research/interpretations.md"
+sha256 = "10cb6702111cfc817a1c0defea417c46101b8abaf7f577235e014f48975d37ae"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/research/production-review.md"
+sha256 = "73bfa6d5013d9b883b583b55e21f1214944303f84c8416ea2bcd4bbec4283a0d"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/research/renderings.toml"
+sha256 = "c38031b43ce489460c4ea0e806388ddf4ac548b214c7faa39c0338a0b2e0789a"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/research/review-dependencies.toml"
+sha256 = "efdcdd8188ea5317118f8175bded28be07cbaae6db5f06b0f6708d3816c65efb"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/research/scope.md"
+sha256 = "f8475a08a52a0ba62be667540b05af64c1c31fbd5d79737d0920f899ee7347a5"
+kind = "research-scope"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/research/source-bindings.toml"
+sha256 = "6f6a67f70cfde06057b06b0c062889daf40c685f15bb4d90ffae381b40d52f5c"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/research/source-dispositions.toml"
+sha256 = "ca4f8efb450f14e4543d5ef99bcb563bdaf92cf2cb1b6a5eba1654856d0f5268"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/00-apertura.tex"
+sha256 = "8ad725f628f58efe5967c3d319bcb5e9d4630cf0952748f3047bd55df218c375"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/01-mapa.tex"
+sha256 = "05e52d49733eb59e510238c04b2aa107c7503a9f2f9e29233401ea750b60e8e7"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/10-lecturas.tex"
+sha256 = "03b4f6614667216324143938eeb703cb1c52ffd974e272e6eb025bf597fda4b3"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/20-textos.tex"
+sha256 = "a0416045ed4197987308d8d62879e8cffc767e8817d47c17e1c5a2d511b07804"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/30-testigo.tex"
+sha256 = "50cc268ea0c8528551cdb5bd530dfec907aaa7f83b9b0392ea91627e61a1206b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/40-vestiduras.tex"
+sha256 = "957c3a896db13b9cafc5ab46bab6fb24cf3b0b5448fb5115767ff4919cbc2c82"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/50-encuentro.tex"
+sha256 = "eda3119f630e2c0556c599697b286f8d1d26f409391b33cf19b69387fc73776e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/90-fuentes.tex"
+sha256 = "cb709eb0b7d7b06bd0a81b1b5de3d5780e96392b535bc37b006bb92b8f8b3d2b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/homilia-10-predicacion.tex"
+sha256 = "077744041406422113da4a8374c84ddf33211150544028f9ff7a7c91b2f2ceae"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/homilia-90-nota.tex"
+sha256 = "187868049a9a7b758db7fe398d1dcb99535cb7af06ab065e10e0ea535a13c9a1"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/sintesis-01-propios.tex"
+sha256 = "8adcafbd943418c6c8fb3e8dbc7879ac80401e44f89e931325a9703078ba2982"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/sintesis-02-sentidos.tex"
+sha256 = "8f21a2dfc29edf6fa3ebf9a49c12607a15975f1bf6fcc521b7b63b35c398af64"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/sintesis-04-temas.tex"
+sha256 = "9c5b5bca17d86701e8e2b478dae564a8f61719fbf0ef88d5c3346cc8b8ebe0a6"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/sintesis-05-comentario.tex"
+sha256 = "10a230978ea311c1a7dce52a8f23617d90a75b91c813d3829d43d0e04e122c10"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/sintesis-90-fuentes.tex"
+sha256 = "d017c05512aaf5819c340e396456a19273ebec2b266abf28430913ade026fbfc"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/synthesis.tex"
+sha256 = "f2e927ba9123bbcc1fdeba0a4fd283d0320aa398e36ad6caded5902239c956dd"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/web-edition.toml"
+sha256 = "9395259917d0200e1a14148257cce38d780c97a5e34364897b6dbb25e44226d0"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/generated/scriptural-date-location-page.tex"
+sha256 = "77dd4466d44e4e39c591d054fee6f6c6d0ece4aa8c77f91c94c91d4f78043334"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/generated/scriptural-date-location.tex"
+sha256 = "447b69f8662bbae0d9ffa23550e5f3bb06996a691e39f1f56c1154b6e38eb83d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/homily.tex"
+sha256 = "cc35b73e5995608bd7987a6020e90b6d0be58d71b16adf5884ead91a4e686115"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/instance/manifest.md"
+sha256 = "356053f63477652a80b19ea51ca1e45df025208b15419f80087a979c0a07ef45"
+kind = "instance-manifest"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/main.tex"
+sha256 = "438c691cd5697272b0c8fecc45a6287f5b681bcdb1fe8da626774f94f8c449e3"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/proper-components.toml"
+sha256 = "e2a8b7af5717e8bcfb986261dd80ff233cae5e3e712d9fda010ca2f66263d29b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/propers/verified.md"
+sha256 = "7659b0bc39baf4b1a2c45110f888a21084be72aae6ab7b214ccd9b6e946a8965"
+kind = "proper-verification"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/publication.toml"
+sha256 = "3c82456c2fa300a42b8a2ddb76b3c6944afb765342782e3da8c947c638809548"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/chronology-annotations.tex"
+sha256 = "b9079383d363a3e7b3535184118e1bb723cd9ada7c0ac48d2061578806b291bb"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/chronology-inputs.toml"
+sha256 = "eec3c1a6a0b877ba55a851399dfaf41cc2a7587c8fe610b025e8607955188722"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/chronology-profile-comparisons.toml"
+sha256 = "f0bdef9de0888a4f58e25c0e85c87be0d405d486de362cfba97c8005735655f9"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/chronology-table.tex"
+sha256 = "dc63c5553a0c797aafc55f0f31b4bd078a1195dfc20dd413c7d87756bc8acf46"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/chronology.toml"
+sha256 = "d1ee5f4d084dba0413f45ffbf37fbf37aac56b53c16243cc259000f9fea9d82b"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/context.md"
+sha256 = "ed63730d995569d8ec1fb66457922c926d7b3597003e29e136693a87d9b17eb3"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/handoff.md"
+sha256 = "22bc999b5fa856d10fcb9ed5c3ca573e51a3afb088bd36504d5b6f2af6c39f2a"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/interpretations.md"
+sha256 = "20343465dfb4f9f8b1616fcb01252da524e2e86c0bec5d17ba72332bc29dae32"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/production-review.md"
+sha256 = "c1d6b4d1da869a8c8d5b350e49ec4923b01a905b9ca752b35b5eae8774b1670d"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/renderings.toml"
+sha256 = "05f0d08b4b2cc8c477dc3b902e6b8a2f7f2375d306cdf8de0c1b7dc0f656dfdd"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/review-dependencies.toml"
+sha256 = "216bed828e54e7d61b21c81fa1be032b02d42640b7cbd470b7d9341625bc762e"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/scope.md"
+sha256 = "d969501bde48f630bdc127693a9adb3505b039020bc64699e33a88372f67d810"
+kind = "research-scope"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/source-bindings.toml"
+sha256 = "8ba1c528549fbe8d10efdba5e545a1b7b90caca33cacf4eb5491cd9eee69a317"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/source-dispositions.toml"
+sha256 = "ce310b72a531514386b3e3a4cc7464dc78ec1e3d0cab36a6c2cd6de3a69b562a"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/00-apertura.tex"
+sha256 = "680b0f84adc925cc6e5a212b69a97c93c8c1aae03a4bd570c42baec88bab2711"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/01-mapa.tex"
+sha256 = "813c577506328f8677a8e7986f635e7a90831cc4c7870cf99ec4b23067cfb932"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/10-lecturas.tex"
+sha256 = "abe7c9e84b4857987ef96a627200ead372a3012bab8c281674538c07a2781537"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/20-textos.tex"
+sha256 = "708c847ebd63ab391b3ec560e32aba92f6eb6d2b8e9165c97bb9d030dcb8d714"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/30-casa.tex"
+sha256 = "caecee73cbfb0d67e8f1b8b3647d756812421d5bcf2012936710003e4e981709"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/40-respuesta.tex"
+sha256 = "fd0ec035e64bf27d5aa60517bee3de0262ebe275762539e65967e000732bf6e1"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/50-encuentro.tex"
+sha256 = "6238be3043908297b78e97a33b5e17918119d3b180d1d092055bcf2039dfd9ea"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/90-fuentes.tex"
+sha256 = "f9f35fe391369db54c9b5e0177e5adca8746244220e6f779f6005feb3cda5cee"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/homilia-10-predicacion.tex"
+sha256 = "fc97acdaef43963fa4ba53e2cf4920f651a5f748d9b8ffa88c4ad59366003287"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/homilia-90-nota.tex"
+sha256 = "6cce37272a4c99d6a42c54222c5018a7e642d3ad19bd25cf1799e190426578ed"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/sintesis-01-propios.tex"
+sha256 = "ee7db6b6b35a3f53dfef71b4a6b679fb5b127534c56299501db5c0cd2ae4e3e6"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/sintesis-02-sentidos.tex"
+sha256 = "2bd8b9eedaca364867e1121de064011dd6ddd24f48bc4b11fb7a8d45ce46e579"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/sintesis-04-temas.tex"
+sha256 = "46d165fa473e9267f8b17e313250c7a6c7cffae4f2e448543174a5bfc0736296"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/sintesis-05-comentario.tex"
+sha256 = "e4f4f57527fc925a7c4b54ff3fc95512b29774ef1b3b2983c3eaae5e2b5b23c4"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/sintesis-90-fuentes.tex"
+sha256 = "e7eeb60ec9d11543a7070f7a9e0dc3360527a8d08703915edcca20129fb4ee33"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/synthesis.tex"
+sha256 = "94ccf7a1e98467c86b558e2959abe8b9825ad753dc95eda41245891bb256bcd8"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/web-edition.toml"
+sha256 = "e95ae0f26ee16a732c8219aea5d0ac3cf59ad1d0656abf10d13e1f60c9c0bf65"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s01-first-sunday-of-advent/propers/verified.md"
+sha256 = "4c0ec6c8d016920a01db5b595060e2ebfa0fb8568e21bbaeb553a61cf4dd8c41"
+kind = "proper-verification"
+owners = ["owner.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018-propers"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s02-second-sunday-of-advent/propers/verified.md"
+sha256 = "94047848d0ca915a1f33072ec04bba621da3cbaa0dedd3095846ce9afdabe079"
+kind = "proper-verification"
+owners = ["owner.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018-propers"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s03-third-sunday-of-advent/propers/verified.md"
+sha256 = "b4f2e18c8a2b27bfdff6de9e97b9dbc82d9415093ef25fcf7ceb49b6c5059a8f"
+kind = "proper-verification"
+owners = ["owner.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018-propers"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s04-fourth-sunday-of-advent/propers/verified.md"
+sha256 = "3ba2e367b01cfeb72dfd0aa5a33391d03e018e2cae6eee890c1c5213d2e304cd"
+kind = "proper-verification"
+owners = ["owner.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018-propers"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/advent/format.tex"
+sha256 = "a50dae6d9d00b3755f26444c436885bbc03dd35c6ffac1dcfe3bb0b435f10eda"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/advent/main.tex"
+sha256 = "399767b14da6bdf97833ac9719c6483f9b6a43193aa73674cc713c627f990df0"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/advent/publication.toml"
+sha256 = "7a42f142d339e14d80b0320bd0aa46a332b9f57862c26ee3ed06f02d82fbb75e"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/advent/research/cold-review.md"
+sha256 = "610000154e7b521722cc7f3b911cac8fd404f07fa9bed3ad8b279d1fb07d09eb"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/advent/research/scope.md"
+sha256 = "4aa1e11adf803533fda39adf58c35e242d0671b5c4a4ae5800e83d842c47b1ee"
+kind = "research-scope"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/advent/research/source-audit.md"
+sha256 = "557fad947bf1ed56bec883c3dfa95ce36cd6f593ce8e8a0d2595a01ff63af6af"
+kind = "legacy-source-audit"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/advent/research/source-bindings.toml"
+sha256 = "f010b7c635db5235bebf5a1a154a9e2cedee7076a4aaa2640fbab790f4ab184c"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/advent/sections/05-comenzar.tex"
+sha256 = "ada04dcb12e65ae6a10dc810b24c5f1ca526cd09be7fcbc9e0a21ef0a7b2f189"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/advent/sections/10-historia.tex"
+sha256 = "bbef8771fc40f7145132280c35f445b4fe6cf18bb224ae94c2e21cb4d4d25767"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/advent/sections/20-esperanza.tex"
+sha256 = "bd06227d2355834a0491227de6ce0863404faeb5ccb403311c8964c5a29a58d3"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/advent/sections/30-misa-y-horas.tex"
+sha256 = "511918cc5c74f4cd874dc044600d28a95d32e1aef9bb8ebbebc2211896c437eb"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/advent/sections/40-domingos.tex"
+sha256 = "f8e0f60272a4fbc3fc3148af20fbff143ffa5ee639c6113b8196c69d3c9b6857"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/advent/sections/50-entre-semana.tex"
+sha256 = "941f9af3926f0c9d95920213b7bc7315a38bebfe38c5f0cb28bb6b27061bc861"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/advent/sections/60-belen.tex"
+sha256 = "b5ec0afde7e1219e0076acf9045d7bb2fe1519bb92174d3311c757426566e54b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/advent/sections/90-libros.tex"
+sha256 = "2c875921cbccda0caf3b9fe5990480595080a9c6e3883c1743c5c584d4880013"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/advent/sections/99-referencias.tex"
+sha256 = "8e3e31e17b981efb1045abdd8d057786195fe8e19d697cf414172d969f9150d1"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/advent/web-edition.toml"
+sha256 = "ccc183de1e0b2166362b0000e6d2bdfcb5d6e5d03c45cc4082bc80bc0a0e26b9"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/advent"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas/format.tex"
+sha256 = "a50dae6d9d00b3755f26444c436885bbc03dd35c6ffac1dcfe3bb0b435f10eda"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas/main.tex"
+sha256 = "c96e9f6067232465e81399be5ffd767e00b5af994de2bb85a92f6eb2734e9985"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas/publication.toml"
+sha256 = "5ae90cbf56e9338830979df87455eb3825dcccbcda652d1161f58bb3a05dcf00"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas/research/cold-review.md"
+sha256 = "3bd9358a6ef8d1749987581300bb6d06d18c52b6d3867ff14206ccfa7469ea1b"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas/research/scope.md"
+sha256 = "814227a891111163597723df18e19f429825047ef147aebe8486aa5344de7709"
+kind = "research-scope"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas/research/source-audit.md"
+sha256 = "f704f2c8265db438e5bff604ceb840a63d633265d1b875f36ec3e1bcfe321430"
+kind = "legacy-source-audit"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas/research/source-bindings.toml"
+sha256 = "98923f6fd9940c1f7c1b74e4627bdaa0fc7ee645aebe34a44cbb080b6989d45d"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas/sections/05-hoy.tex"
+sha256 = "7fca6ca5b1ef001f1d6cfb0d666f9bf83c5fb943ccfc3c0a083f6c6807799377"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas/sections/10-historia.tex"
+sha256 = "1647a4711a78341ac8104d455c745210b530a9eb7cb4b21a7c8ab7291562ea96"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas/sections/20-oracion.tex"
+sha256 = "959e2e0c3f390d9c7480e41264e06d9348f509461199f6ee8a0c10dab159e6b7"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas/sections/30-natividad.tex"
+sha256 = "cb5f62b57c68e37ffdd1aa12ee9b8ebd2e13cd17dea2caf498a72af67802791d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas/sections/40-octava.tex"
+sha256 = "b29b9d4306db617b1a86c3ecfe158d326fc29aef89f547037d9804e301aac259"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas/sections/50-enero.tex"
+sha256 = "175d03e5bd4643466b6f8fec7d6b4fd4006b434c268839d8786930e89244094d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas/sections/60-epifania.tex"
+sha256 = "51109159b75f0a20886ab51cb71270e7e3a26f60fa25ecc832e0ec19f913e160"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas/sections/70-jordan.tex"
+sha256 = "4b15ff3534530e2fe736fc33404184e058e78f60e7258aa5332e4735e251f1d8"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas/sections/90-libros.tex"
+sha256 = "47681c8f990f6188351d3cbcfb51b0b9c0e8ac704856f5f6101c085279d5c9f6"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas/sections/99-referencias.tex"
+sha256 = "afec241655ed778c1f6d3f39cf95681972da3eac80387c01207725e222f71291"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas/web-edition.toml"
+sha256 = "4192a39e130f0e3d5a9480aa274500c06064fb79b5bb9bba607990ed1d562af2"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas"]
+
+[[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-r07-all-saints-abc/evaluations/blocking-findings-v1.toml"
 sha256 = "24f7631a862a1fb757f60c050b91d281325b991d770e8092d01f7e4d865e9e88"
 kind = "rendered-content"
@@ -28039,6 +30514,216 @@ path = "src/gpt/theology/angelology/web-edition.toml"
 sha256 = "9fcedda8f72f6e90b7ba97fcea77a2501c02ef2b66a5e8e4115ee9b9c1e8bee3"
 kind = "rendered-content"
 owners = ["theology/angelology"]
+
+[[files]]
+path = "src/gpt/theology/es-us/sacraments-at-a-glance/main.tex"
+sha256 = "01a9aff12b3d81aea681c9b4cb018c6482fd28a79043579fae39cf6b2d76d827"
+kind = "publication-main"
+owners = ["theology/es-us/sacraments-at-a-glance"]
+
+[[files]]
+path = "src/gpt/theology/es-us/sacraments-at-a-glance/publication.toml"
+sha256 = "23e80cc5823e24ac45a3e841c3227a061a1824c78df0224a55e56981ac4fdad0"
+kind = "publication-contract"
+owners = ["theology/es-us/sacraments-at-a-glance"]
+
+[[files]]
+path = "src/gpt/theology/es-us/sacraments-at-a-glance/research/source-bindings.toml"
+sha256 = "92efd3d1a97a6aa753b86448c053347b01cea7479569341ec63e3b4b56e75543"
+kind = "source-binding"
+owners = ["theology/es-us/sacraments-at-a-glance"]
+
+[[files]]
+path = "src/gpt/theology/es-us/sacraments-at-a-glance/web-edition.toml"
+sha256 = "e90ebcaab79e174cd118dfe4e238fcee0a82c53f2e5c83be9a6977c13df33a8e"
+kind = "rendered-content"
+owners = ["theology/es-us/sacraments-at-a-glance"]
+
+[[files]]
+path = "src/gpt/theology/es-us/sacraments/format.tex"
+sha256 = "c7f15e264b83b1b68e7a2454bf5aff692a8d2b771e3ac78ebba1df6bbda128d6"
+kind = "rendered-content"
+owners = ["theology/es-us/sacraments"]
+
+[[files]]
+path = "src/gpt/theology/es-us/sacraments/fragments/full-matrix.tex"
+sha256 = "d3b3bf052386899f200d48e13a7ec61c17c002601b33ec799c5af02d8e362e97"
+kind = "rendered-content"
+owners = ["theology/es-us/sacraments"]
+
+[[files]]
+path = "src/gpt/theology/es-us/sacraments/fragments/lexicon.tex"
+sha256 = "ac2a76a319799ec857d07fd2d2b4dd8dd2a430c59da08b830973493e2b57bc7a"
+kind = "rendered-content"
+owners = ["theology/es-us/sacraments"]
+
+[[files]]
+path = "src/gpt/theology/es-us/sacraments/main.tex"
+sha256 = "24ea959cff4cf16c9a0b5d6d3a8aaabe451036d6a6bb212f2f9bbc88dfda8370"
+kind = "publication-main"
+owners = ["theology/es-us/sacraments"]
+
+[[files]]
+path = "src/gpt/theology/es-us/sacraments/publication.toml"
+sha256 = "772c579dc21b4f2a3f5258198e6a78483c0a0395e7c386b241646013e443abf3"
+kind = "publication-contract"
+owners = ["theology/es-us/sacraments"]
+
+[[files]]
+path = "src/gpt/theology/es-us/sacraments/research/scope.md"
+sha256 = "8b9958e6182bbf5b9f455a3a3b0a681c7d2f3830818d3ba1eb3969f0d17cf411"
+kind = "research-scope"
+owners = ["theology/es-us/sacraments"]
+
+[[files]]
+path = "src/gpt/theology/es-us/sacraments/research/source-audit.md"
+sha256 = "7b409780c2e00fdfc312c6617b6b7b76e74b5dc012f29e56019d7d6c4c31cb5f"
+kind = "legacy-source-audit"
+owners = ["theology/es-us/sacraments"]
+
+[[files]]
+path = "src/gpt/theology/es-us/sacraments/research/source-bindings.toml"
+sha256 = "90c8657d28b8d44b3e0b5cf120a5cf4a8f7be8445f01bf3b96b46642eba4888c"
+kind = "source-binding"
+owners = ["theology/es-us/sacraments"]
+
+[[files]]
+path = "src/gpt/theology/es-us/sacraments/sections/10-initiation-introduction.tex"
+sha256 = "8c8411c3a71d06352cda029cc05903986e108e06603d518849ecd149765f2d3b"
+kind = "rendered-content"
+owners = ["theology/es-us/sacraments"]
+
+[[files]]
+path = "src/gpt/theology/es-us/sacraments/sections/11-baptism.tex"
+sha256 = "817f8e274a04d977de25444b51785aa650c0524cfd65db566e03303b0b62091a"
+kind = "rendered-content"
+owners = ["theology/es-us/sacraments"]
+
+[[files]]
+path = "src/gpt/theology/es-us/sacraments/sections/12-confirmation.tex"
+sha256 = "3666036ab6d4cfb1fb4a518a9fd78fa8dd6ad96317cef3d0680a4cb4944fec63"
+kind = "rendered-content"
+owners = ["theology/es-us/sacraments"]
+
+[[files]]
+path = "src/gpt/theology/es-us/sacraments/sections/13-eucharist.tex"
+sha256 = "ab98849018332922e46a6808ddac10be26855bdb788557f860f148430f2b30a4"
+kind = "rendered-content"
+owners = ["theology/es-us/sacraments"]
+
+[[files]]
+path = "src/gpt/theology/es-us/sacraments/sections/14-churches-initiation.tex"
+sha256 = "2aa2c3c0f4baf61ad3a75d4d54afef4500a3220603b682848136ae6b6bc2cc8c"
+kind = "rendered-content"
+owners = ["theology/es-us/sacraments"]
+
+[[files]]
+path = "src/gpt/theology/es-us/sacraments/sections/20-healing-introduction.tex"
+sha256 = "95891dc6fa5df1e9b287b56ac4019a6ebebf39aac87b7bbf7f4589654bd25ae1"
+kind = "rendered-content"
+owners = ["theology/es-us/sacraments"]
+
+[[files]]
+path = "src/gpt/theology/es-us/sacraments/sections/21-penance.tex"
+sha256 = "e1e48f6af1c1db3fc10cc1ff8bd1c3a34ccb0e125eec0bc874c1a76c9e29fab8"
+kind = "rendered-content"
+owners = ["theology/es-us/sacraments"]
+
+[[files]]
+path = "src/gpt/theology/es-us/sacraments/sections/22-anointing.tex"
+sha256 = "2737913e441d897f5e2e1d7953b561abd1df65b334110afc80dd173865d0488f"
+kind = "rendered-content"
+owners = ["theology/es-us/sacraments"]
+
+[[files]]
+path = "src/gpt/theology/es-us/sacraments/sections/30-communion-introduction.tex"
+sha256 = "e991690d7e620268c0c814171c21997f6dcfe9749ddf5190d5804503e4234809"
+kind = "rendered-content"
+owners = ["theology/es-us/sacraments"]
+
+[[files]]
+path = "src/gpt/theology/es-us/sacraments/sections/31-orders.tex"
+sha256 = "8a54345ed8428614994eb88aa9b8d4cdafe9d05117fe8700ee0d6bbb744a43b0"
+kind = "rendered-content"
+owners = ["theology/es-us/sacraments"]
+
+[[files]]
+path = "src/gpt/theology/es-us/sacraments/sections/32-matrimony.tex"
+sha256 = "a82c43e2d00cd3983af7928160c182af87eab0cd440d7383734526c7bb03b479"
+kind = "rendered-content"
+owners = ["theology/es-us/sacraments"]
+
+[[files]]
+path = "src/gpt/theology/es-us/sacraments/sections/40-synthesis.tex"
+sha256 = "fe5e693f5c677c801bd9ea774035b465f5875f6a794a5ee8084ac42e23bac004"
+kind = "rendered-content"
+owners = ["theology/es-us/sacraments"]
+
+[[files]]
+path = "src/gpt/theology/es-us/sacraments/sections/90-references.tex"
+sha256 = "9b486ebc81e08b6adc69f233bc0f98d51ec1148f77f6e272fdba91fa62ea3a01"
+kind = "rendered-content"
+owners = ["theology/es-us/sacraments"]
+
+[[files]]
+path = "src/gpt/theology/es-us/sacraments/sections/91-scope-terms-qualifications.tex"
+sha256 = "92572df2ff82bdcab72db800a4df8393d0a2275b9fe122dca89637757569c8ff"
+kind = "rendered-content"
+owners = ["theology/es-us/sacraments"]
+
+[[files]]
+path = "src/gpt/theology/es-us/sacraments/summaries/anointing.tex"
+sha256 = "ddd6e90f72c4b891bf983ff2e866db89a585925e47df8bf1718ba30c60438f14"
+kind = "rendered-content"
+owners = ["theology/es-us/sacraments"]
+
+[[files]]
+path = "src/gpt/theology/es-us/sacraments/summaries/baptism.tex"
+sha256 = "2403fc71ef2d9a6926a3ff309400dca7ec77d329de598fd14ddd9636d3df2198"
+kind = "rendered-content"
+owners = ["theology/es-us/sacraments"]
+
+[[files]]
+path = "src/gpt/theology/es-us/sacraments/summaries/confirmation.tex"
+sha256 = "eb3ae9cbac8c9ba0eaa8bc3fdba078be1b354b7ac9075cb053fcd86bc5b092b0"
+kind = "rendered-content"
+owners = ["theology/es-us/sacraments"]
+
+[[files]]
+path = "src/gpt/theology/es-us/sacraments/summaries/eucharist.tex"
+sha256 = "c8e3b0ec2b160b3aeafbdfb578143de80ea6780a6f2e46d961e765c9fc2a4292"
+kind = "rendered-content"
+owners = ["theology/es-us/sacraments"]
+
+[[files]]
+path = "src/gpt/theology/es-us/sacraments/summaries/matrimony.tex"
+sha256 = "11ffc2c8913e3bd503ecea5b04d7a84cb4f4e44fb80e0b1e4e07d9e49ef8ec6a"
+kind = "rendered-content"
+owners = ["theology/es-us/sacraments"]
+
+[[files]]
+path = "src/gpt/theology/es-us/sacraments/summaries/orders.tex"
+sha256 = "233a8921a8fda52d05f2dc9ba1b5eab30e2a3f74dbcd4e392f45569bb5309ad0"
+kind = "rendered-content"
+owners = ["theology/es-us/sacraments"]
+
+[[files]]
+path = "src/gpt/theology/es-us/sacraments/summaries/penance.tex"
+sha256 = "a63e2e336f9cec49cb3ec8f0c56133fa9d7c68c350bfe591dacf112071dd2944"
+kind = "rendered-content"
+owners = ["theology/es-us/sacraments"]
+
+[[files]]
+path = "src/gpt/theology/es-us/sacraments/summary-preamble.tex"
+sha256 = "7af4a35f7cf3585bfbd9731ed3e798491276d8c04bab9f3a3b0626bb69ad056b"
+kind = "rendered-content"
+owners = ["theology/es-us/sacraments"]
+
+[[files]]
+path = "src/gpt/theology/es-us/sacraments/web-edition.toml"
+sha256 = "525cec2993b27fb0810a36a7778d3c5873edb7fb66dae115f0c81325dddcbae3"
+kind = "rendered-content"
+owners = ["theology/es-us/sacraments"]
 
 [[files]]
 path = "src/gpt/theology/heresies/heresies-in-catholic-history/format.tex"
