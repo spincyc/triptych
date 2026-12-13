@@ -364,6 +364,41 @@ class AdaptedEnglishScreens(SpanishLeaf, unittest.TestCase):
         self.assertEqual(_house_voice.house_voice(text, "es-US"), [])
 
 
+class OwnRenderingsSayUstedes(SpanishLeaf, unittest.TestCase):
+    """An own rendering is the study's Spanish; Scripture keeps vosotros."""
+
+    def test_vosotros_in_an_own_rendering_is_refused(self):
+        self.replace("Ojalá rasgaras los cielos y descendieras.",
+                     "Velad, porque no sabéis el día.")
+        problems = self.refused("spanish-verb-forms", "jeronimo-is-17",
+                                "'sabéis'")
+        self.assertIn("own rendering", "\n".join(problems))
+
+    def test_scripture_quoted_verbatim_keeps_its_forms(self):
+        self.replace("Redentor nuestro.", "Redentor vuestro, y lo sabéis.")
+        self.assertEqual(self.check("spanish-verb-forms")[0], [])
+
+    def test_a_quotation_inside_an_own_rendering_is_not_read(self):
+        self.replace("Ojalá rasgaras los cielos y descendieras.",
+                     "Ojalá rasgaras los cielos, pues dijiste: «velad».")
+        self.assertEqual(self.check("spanish-verb-forms")[0], [])
+
+    def test_a_published_translation_keeps_its_forms(self):
+        path = self.leaf / "research/renderings.toml"
+        path.write_text(path.read_text().replace(
+            'voice = "own-rendering"', 'voice = "published-translation"'))
+        self.replace("Ojalá rasgaras los cielos y descendieras.",
+                     "Velad, porque no sabéis el día.")
+        self.assertEqual(self.check("spanish-verb-forms")[0], [])
+
+    def test_the_line_named_is_the_line_printed(self):
+        self.replace("Ojalá rasgaras los cielos y descendieras.",
+                     "Velad, porque no sabéis el día.")
+        text = (self.leaf / "sections/research.tex").read_text()
+        line = text[:text.index("sabéis")].count("\n") + 1
+        self.refused("spanish-verb-forms", f"research.tex:{line}:")
+
+
 class SpanishQuotationAttribution(SpanishLeaf, unittest.TestCase):
     """unquoted-not-quoted and restricted-not-reproduced read a Spanish leaf."""
 

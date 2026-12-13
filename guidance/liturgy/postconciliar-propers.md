@@ -252,7 +252,10 @@ the registered Latin, Greek or Hebrew witness. `research/renderings.toml`
 records every quotation's key, witness, locus, language and voice
 (`published-translation`, `own-rendering` with its original witness and
 language, or `scripture-study-text`), and every block quotation is a
-`spanishwitness` environment naming its key.
+`spanishwitness` environment naming its key. An own rendering is the study's
+Spanish: where its original addresses hearers in the plural it says
+*ustedes*, and `spanish-verb-forms` reads it. A published translation and
+Scripture keep their own forms, Torres Amat's *vosotros* included.
 
 **Style.** These defaults are recorded for the maintainer to change: RAE
 orthography; « » quotation marks, with “ ” nested and ‘ ’ inside those;
