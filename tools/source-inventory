@@ -751,12 +751,9 @@ def _inventory_classification_errors(
     return sorted(set(errors))
 
 
-def _active_owners(root: Path, provider: str) -> list[dict[str, Any]]:
-    # General-calendar (PC-R or PC-G) owners are created only when that provider
-    # first consumes one. Do not require an empty general-calendar tree in other
-    # providers. A later edition-locale's shared records likewise appear only
-    # when its first run registers them; its registry is required from the start.
-    replacement_roots = {
+def _optional_owner_roots(provider: str) -> set[str]:
+    """Owner roots that exist only once a provider's first run creates them."""
+    return {
         f"src/{provider}/{_postconciliar_general_shared(locale)}"
         for locale in POSTCONCILIAR_PROPER_LOCALES
     } | {
@@ -764,6 +761,33 @@ def _active_owners(root: Path, provider: str) -> list[dict[str, Any]]:
         for locale in POSTCONCILIAR_PROPER_LOCALES[1:]
         for shared in ("shared", "temporal/shared")
     }
+
+
+def _owner_within_rules(owner: dict[str, Any], expected: dict[str, Any] | None,
+                        provider: str) -> bool:
+    """A prior owner row is valid if it is the rule's row less optional roots.
+
+    `_active_owners` writes an owner without the optional roots that did not
+    exist yet, so a refresh must accept that row when the tree has since grown
+    one: the same id and kind, the rule's roots in the rule's order, and every
+    omitted root optional.
+    """
+    if expected is None or set(owner) != set(expected):
+        return False
+    if owner.get("id") != expected["id"] or owner.get("kind") != expected["kind"]:
+        return False
+    roots = owner.get("roots")
+    kept = [value for value in expected["roots"] if value in (roots or [])]
+    omitted = set(expected["roots"]) - set(kept)
+    return roots == kept and omitted <= _optional_owner_roots(provider)
+
+
+def _active_owners(root: Path, provider: str) -> list[dict[str, Any]]:
+    # General-calendar (PC-R or PC-G) owners are created only when that provider
+    # first consumes one. Do not require an empty general-calendar tree in other
+    # providers. A later edition-locale's shared records likewise appear only
+    # when its first run registers them; its registry is required from the start.
+    replacement_roots = _optional_owner_roots(provider)
     return [
         {"id": owner["id"], "kind": owner["kind"],
          "roots": [owner_root for owner_root in owner["roots"]
@@ -990,13 +1014,10 @@ def _validate(
                 ),
                 None,
             )
-            # A refresh may migrate the prior, valid PC owner definition,
-            # which predates the additive general-calendar/shared root.
-            legacy_owner = ({**expected_owner, "roots": [
-                value for value in expected_owner["roots"]
-                if value != f"src/{provider}/{POSTCONCILIAR_GENERAL_SHARED}"]}
-                if expected_owner is not None and owner_id == POSTCONCILIAR_OWNER else None)
-            if expected_owner is None or (owner != expected_owner and owner != legacy_owner):
+            # A refresh may migrate a prior, valid owner definition written
+            # before an optional root (a general-calendar or later
+            # edition-locale shared tree) existed.
+            if not _owner_within_rules(owner, expected_owner, provider):
                 errors.append(f"{label} does not match explicit ownership rules")
         owner_ids.append(owner_id)
         normalized_owners.append(owner)
