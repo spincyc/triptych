@@ -1404,6 +1404,12 @@ DECLARES_UNQUOTED = re.compile(
     r"|summarised rather than quoted|summarized rather than quoted"
     r"|was not used|were not used|supplies no English"
     r"|protected text is not reproduced)", re.I)
+# The same declarations as an es-US leaf's Referencias write them.
+SPANISH_DECLARES_UNQUOTED = re.compile(
+    r"(no se cita\b|no se citan\b|no citad[oa]s?\b|nunca se cita"
+    r"|solo se resume|sólo se resume|se resume sin citar|resumid[oa]s? sin citar"
+    r"|no se reproduce|no se reproducen|no se usó|no se usaron|no se utiliza"
+    r"|no se utilizó|texto protegido no se reproduce)", re.I)
 
 TITLED = re.compile(r"\\(?:work|emph|textit|sourceurl)\{")
 
@@ -1433,6 +1439,9 @@ def attributed_author(item: str) -> str | None:
 # the one being declared unquoted, and testing for it refuses four published
 # leaves that are correct.
 BASE_ATTRIBUTED = ("namedtranslation", "sourcecard")
+# An es-US leaf sets each printed passage in `spanishwitness`, whose first
+# argument is the printed label naming the witness, as `namedtranslation`'s is.
+SPANISH_ATTRIBUTED = ("spanishwitness",)
 
 # ...but a leaf may rename them. `format.tex` is per-leaf, and six of the
 # twenty published propers wrap the base environment in one of their own —
@@ -1447,7 +1456,8 @@ WRAPPER = re.compile(
 
 
 def attributed_blocks(leaf: Path,
-                      edition: str = LEAF_EDITION) -> list[str]:
+                      edition: str = LEAF_EDITION,
+                      spanish: bool = False) -> list[str]:
     """The attribution argument of every printed passage the leaf sets.
 
     Reads `format.tex` for the leaf's own aliases of the base environments
@@ -1457,7 +1467,7 @@ def attributed_blocks(leaf: Path,
     too, because four leaves branch inside it and an alias defined in one
     branch alone is an alias in one edition alone.
     """
-    names = set(BASE_ATTRIBUTED)
+    names = set(BASE_ATTRIBUTED) | (set(SPANISH_ATTRIBUTED) if spanish else set())
     format_tex = leaf / "format.tex"
     if format_tex.is_file():
         names.update(WRAPPER.findall(
@@ -1480,21 +1490,29 @@ def check_unquoted_not_quoted(leaf: Path, root: Path,
     hand, and then prints that witness's words as quoted text, contradicts
     itself in a way neither statement shows on its own.
     """
-    references, _ = split_leaf(leaf, edition)
+    # An es-US leaf heads its list Referencias, declares a source unquoted in
+    # Spanish, and prints its passages in `spanishwitness`.
+    spanish = es.spanish(leaf, root)
+    references, _ = split_leaf(
+        leaf, edition, SPANISH_REFERENCES if spanish else REFERENCES)
     if not references:
-        return (["the leaf prints no References section"], "")
+        return ([f"the leaf prints no "
+                 f"{es.REFERENCES_HEADING if spanish else 'References'} "
+                 f"section"], "")
+    declares = SPANISH_DECLARES_UNQUOTED if spanish else DECLARES_UNQUOTED
+    weak_words = es.COMMON | es.GENERIC if spanish else frozenset()
     declared = []
     for item in reference_items(references):
         # The fragments are hard-wrapped, so the declaration routinely spans
         # two lines and a line-shaped search would never see it whole.
         flat = " ".join(prose(item).split())
-        if not DECLARES_UNQUOTED.search(flat):
+        if not declares.search(flat):
             continue
         author = attributed_author(item)
-        if author:
+        if author and author not in weak_words:
             declared.append((author, flat[:80]))
     problems = []
-    for attribution in attributed_blocks(leaf, edition):
+    for attribution in attributed_blocks(leaf, edition, spanish):
         credited = fold(prose(attribution))
         for author, entry in declared:
             if re.search(r"\b" + re.escape(author), credited):
@@ -1711,7 +1729,9 @@ def check_restricted_not_reproduced(
         for token in words:
             times_used[token] = times_used.get(token, 0) + 1
 
-    for attribution in attributed_blocks(leaf, edition):
+    # An es-US leaf's set passages are `spanishwitness` blocks; a restricted
+    # source named in one is refused exactly as in `namedtranslation`.
+    for attribution in attributed_blocks(leaf, edition, es.spanish(leaf, root)):
         credited = fold(prose(attribution))
         for source_id in restricted:
             naming = sorted(

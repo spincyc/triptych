@@ -354,9 +354,30 @@ def format_sources(data: dict, leaf: Path, provider_root: Path,
             senses = re.findall(r"\\begin\{fourSenses\}(.*?)\\end\{fourSenses\}", source, re.S)
             if len(senses) != 1:
                 raise ValueError(f"lane {lane['key']} requires one shared fourSenses block")
-            labels = re.findall(r"\\item\[([A-Za-z]+)\.\]", senses[0])
-            if labels != ["Literal", "Allegorical", "Moral", "Anagogical"]:
-                raise ValueError(f"lane {lane['key']} requires four ordered sense labels")
+            labels = re.findall(r"\\item\[([^\].]+)\.\]", senses[0])
+            expected = sense_labels(leaf)
+            if labels != expected:
+                raise ValueError(f"lane {lane['key']} requires four ordered sense labels: "
+                                 + ", ".join(expected))
+
+
+# The four senses' labels in each publication language, in their fixed order.
+# A study prints its labels in its own language: an es-US leaf names the senses
+# as the Catechism's Spanish text does (CEC 115-117).
+SENSE_LABELS = {
+    "en-US": ["Literal", "Allegorical", "Moral", "Anagogical"],
+    "es-US": ["Literal", "Alegórico", "Moral", "Anagógico"],
+}
+
+
+def sense_labels(leaf: Path) -> list[str]:
+    """The ordered sense labels for the leaf's publication language."""
+    import _site_languages
+
+    tag = _site_languages.publication_language(Path(leaf).as_posix())
+    if tag not in SENSE_LABELS:
+        raise ValueError(f"no four-senses labels are defined for language {tag}")
+    return SENSE_LABELS[tag]
 
 
 def format_artifacts(data: dict, destination: Path, modes: tuple) -> None:
