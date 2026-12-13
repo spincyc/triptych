@@ -49,13 +49,13 @@ provider = "claude"
 run_id = "a376c3d1b764965d"
 workflow = "proper-study"
 workflow_version = 22
-stage = "homily-review"
-iteration = 3
+stage = "web-review"
+iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 9
-observation_count = 12
+advisory_count = 10
+observation_count = 15
 
 [[stages]]
 stage = "homily-review"
@@ -104,6 +104,18 @@ standing = 0
 accepted_count = 0
 advisory_count = 4
 observation_count = 2
+
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "a376c3d1b764965d"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 3
 
 [[advisories]]
 stage = "homily-review"
@@ -177,6 +189,14 @@ location = "sections/concise/10-comentario.tex lines 332-333"
 problem = "'Tomás no pide una vida sin falta alguna, sino sin pecado grave' credits Aquinas with asking something. In fact he explains what Paul's promise of 1 Cor 1, 8 means: 'sine crimine', that is, without mortal sin. The expansive study words it correctly ('no se pide…'). This is an isolated attribution slip."
 required_result = "Rewrite as «Según Tomás, lo que Pablo promete no es una vida sin falta alguna, sino sin pecado grave.»"
 
+[[advisories]]
+stage = "web-review"
+id = "WEB-001"
+severity = "advisory"
+location = "sections/05-textos.tex:95; sections/10-cada-texto.tex:88, 100, 121; sections/20-rasgar-los-cielos.tex:4-5; sections/30-velar-a-la-puerta.tex:73; sections/40-barro-y-alfarero.tex:104-105; sections/50-comparacion.tex:24-25 (web Markdown lines 104, 214, 222, 264, 370, 452, 525)"
+problem = "Eight sentences call the U.S. Spanish liturgical books «esta edición» («La respuesta que canta la asamblea en esta edición», «la lectura de esta edición no la tiene», «El texto que se proclama en esta edición»). The study never says which edition the phrase names. Its title and first page name the «Misal Romano, tercera edición», which holds no readings, while the readings come from the Mexican Leccionario. A U.S. Hispanic reader therefore has to infer that «esta edición» means the Leccionario as used in the United States. Saying that a text is proclaimed or sung «en esta edición» also sounds translated. The meaning can be recovered from context, so this does not block."
+required_result = "Name the book or the place of proclamation wherever the phrase occurs. For example: «La respuesta que canta la asamblea según el Leccionario pide al Señor que muestre su favor y salve» (05-textos.tex:95); «es la forma que recoge san Pablo en 1 Cor 2, 9, y la lectura del Leccionario no la tiene» (10-cada-texto.tex:88); «En el texto del Leccionario que se proclama en la misa, al deseo sigue inmediatamente un verbo en pasado» (20-rasgar-los-cielos.tex:4-5); «El Evangelio que se proclama en la misa no tiene ese sustantivo» (30-velar-a-la-puerta.tex:73)."
+
 [[observations]]
 stage = "homily-review"
 location = "research/production-review.md, «Derive-homily, iteration 2», Scope list (HOM-001 to HOM-005), against «Derive-homily, iteration 1», Scope list (HOM-001 to HOM-008)"
@@ -236,3 +256,18 @@ note = "The first reading's passage label 'Is. 63:16b–17; 64:1, 3b–8' uses V
 stage = "synthesis-review"
 location = "generated/scriptural-date-location-page.tex via research/chronology-table.tex row-70f590fc8306682b (Segunda lectura)"
 note = "The 1 Cor 1:3–9 row gives date proposals (A.D. 56–57) but no place of writing, so the passage-to-place lookup returns no place for this reading. This is a fact about the shared corpus and projection, not the synthesis."
+
+[[observations]]
+stage = "web-review"
+location = "generated/scriptural-date-location.tex, Primera lectura row and its evidence heading (web Markdown lines 560 and 610); research/chronology-inputs.toml line 59"
+note = "The Isaiah row prints Vulgate verse numbers (Is. 63:16b–17; 64:1, 3b–8) with no numbering label. The Psalm rows name their system (Vg.; Heb.), and the opening table cites the Leccionario's Is 63, 16b-17. 19b; 64, 2b-7. The generator labels only Psalm numbering, so the appendix alone does not tell a reader that the two Isaiah citations are the same verses; the study's section «Las traducciones» explains the Torres Amat count. A non-Psalm Vulgate label in the shared generator would close this."
+
+[[observations]]
+stage = "web-review"
+location = "generated/scriptural-date-location.tex, evidence for «Salmo responsorial: Ps. 79:4,15–16,18–19» (web Markdown line 592)"
+note = "The row's Historical setting reads «As under Antífona de entrada: Cf. Ps. 24:1–3». The generator thus sends Ps 79's setting to Ps 24's entry, which has no setting text of its own, only «No date»; a reader who follows the cross-reference finds no setting there. This is generator output, outside the authored study."
+
+[[observations]]
+stage = "web-review"
+location = "review conduct"
+note = "To learn how earlier web reviews were run, this review read the inspection lines of the English Claude pc-s02, pc-s03 and pc-s04 web-edition.toml files (other identities). It also saw only the generic header comments of this leaf's evaluations/blocking-findings-v1.toml and read none of its entries. No closed material of this identity, its English counterpart's prose, or the pc-s02 Spanish run was opened."
