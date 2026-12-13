@@ -305,6 +305,14 @@ class PublisherTest(unittest.TestCase):
             tag = self.tool.page_language(source, output)
             return self.tool.language_switch(source, output, tag, self.tool.breadcrumb_trail(source, output))
 
+    def test_a_language_catalog_names_its_editions_from_two_levels_down(self):
+        found = self.tool.source_catalog_ids(
+            f"[Estudio completo](../../web/claude/{ES_LEAF}.html) · "
+            f"[Homilía](../../web/claude/{ES_LEAF}-homily.html)")
+        self.assertEqual(found, [("claude", ES_LEAF), ("claude", f"{ES_LEAF}-homily")])
+        self.assertEqual(self.tool.source_catalog_ids(f"[Study](../web/claude/{EN_LEAF}.html)"),
+                         [("claude", EN_LEAF)])
+
     def test_mirrors_are_published_pages(self):
         self.assertEqual(self.tool.PAGE_MAP["es/README.md"], "es/index.html")
         self.assertEqual(self.tool.PAGE_MAP["es/library/novus-ordo-liturgy.md"], "es/library/novus-ordo-liturgy.html")
