@@ -1,6 +1,30 @@
 schema_version = 1
 
 [[deliverables]]
+id = "gpt-december-reader-revision-2026-12-12"
+owner = "PROJECT-WORK.md"
+promise = "Review and improve the December 11 GPT liturgical publications, checking their sources and each revised reader."
+state = "in_progress"
+
+  [[deliverables.requirements]]
+  id = "advent-iv-readers"
+  criterion = "The 1962 full study, concise guide and homily receive an editorial and source review, with corrections and independent readings recorded."
+  status = "pass"
+  evidence = ["src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/production-review.md"]
+
+  [[deliverables.requirements]]
+  id = "christmas-readers"
+  criterion = "Each Christmas handbook receives its own liturgical, editorial and independent reader review, including practical use of the prayer course."
+  status = "pass"
+  evidence = ["src/gpt/liturgy/roman-rite/1962/seasons/christmas/research/cold-review.md", "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/research/cold-review.md"]
+
+  [[deliverables.requirements]]
+  id = "reader-verification"
+  criterion = "The revised sources, content and conversions pass their validators and the reader metadata is reconciled."
+  status = "open"
+  evidence = ["PROJECT-WORK.md", "release/browser-products.json", "src/index/readers.json"]
+
+[[deliverables]]
 id = "gpt-christmas-handbooks-2026-12-11"
 owner = "PROJECT-WORK.md"
 promise = "Create separate GPT Christmas seasonal handbooks for the 1962 Roman Rite and the postconciliar Roman Rite in the United States."

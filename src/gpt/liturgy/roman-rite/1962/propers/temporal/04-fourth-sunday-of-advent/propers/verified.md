@@ -1,10 +1,10 @@
 # Fourth Sunday of Advent — appointed texts
 
-The Latin below follows the Vatican 1962 *Missale Romanum* (T), printed pp. [14]–15, PDF 95–96. The public-domain Latin wording is attested in the Pustet 1862 *Missale Romanum* (P), pp. 13–14, PDF 99–100. The English of Scripture follows the Douay–Rheims, Challoner revision, Project Gutenberg eBook 1581 (D), at the verse limits given below. Lasance and Walsh, *The New Roman Missal*, Benziger revised edition 1945 (L), Fourth Sunday of Advent, pp. 130–132 (PDF 131–133), supplies the three orations, Alleluia, liturgical introductions and added name at the Offertory. Its Ordinary supplies the doxology, responses, expanded conclusions and Trinity Preface. L also gives a historical comparison for the six scriptural units. This record uses the images of all three witnesses, expands ligatures, removes stress accents, uses i for consonantal j in the Latin, and rejoins line-end word breaks. Acclamations, conclusions and the sung antiphon repeat are given in full below. The two books' abbreviated cues are also recorded. Scripture references follow the Missal's Vulgate numbering.
+The Latin below follows the Vatican 1962 *Missale Romanum* (T), printed pp. [14]–15, PDF 95–96. The public-domain Latin wording is attested in the Pustet 1862 *Missale Romanum* (P), pp. 13–14, PDF 99–100. The English of Scripture follows the Douay–Rheims, Challoner revision, Project Gutenberg eBook 1581 (D), at the verse limits given below. Lasance and Walsh, *The New Roman Missal*, Benziger revised edition 1945 (L), Fourth Sunday of Advent, pp. 130–132 (PDF 131–133), supplies the three orations, Alleluia, liturgical introductions and added name at the Offertory. The English doxology comes from the Introit of Advent I (L 103), the conclusions from Prayer Conclusions (L 819) and the Preface and its responses from L 772–774. L also gives a historical comparison for the six scriptural units. This record uses the images of all three witnesses, expands ligatures, removes stress accents, uses i for consonantal j in the Latin, and rejoins line-end word breaks. Acclamations, conclusions and the sung antiphon repeat are given in full below. The two books' abbreviated cues are also recorded. Scripture references follow the Missal's Vulgate numbering.
 
 ## 88. Introit
 
-T [14] left, P 13 left, L 130. Isaiah 45:8a ends at *Salvatorem*, before justice springing up and the Lord's declaration of creation. Ps 18:2 (Heb 19:2, common English 19:1) supplies the single verse. D supplies Isaiah’s first petition through “a saviour” and the complete psalm verse. P p. 1 prints the doxology and directs repetition of the antiphon. T gives the order at RGMR 427 (p. XXXI, PDF 29). The English doxology is the ordinary form on L p. 103, and L 130 cues it with “Glory.”
+T [14] left, P 13 left, L 130. Isaiah 45:8a ends at *Salvatorem*, before justice springing up and the Lord's declaration of creation. Ps 18:2 (Heb 19:2, common English 19:1) supplies the single verse. D supplies Isaiah’s first petition through “a saviour” and the complete psalm verse. P p. 1 prints the doxology and directs repetition of the antiphon. T gives the order at RGMR 427 (p. XXXI, PDF 29). T no. 1, p. [1] (PDF 82), prints the full Latin doxology and repetition rubric. The English doxology is in the Introit of Advent I on L p. 103, and L 130 cues it with “Glory.”
 
 **Latin.** Rorate, caeli, desuper, et nubes pluant iustum: aperiatur terra, et germinet Salvatorem. Ps. Caeli enarrant gloriam Dei: et opera manuum eius annuntiat firmamentum. V. Gloria Patri, et Filio, et Spiritui Sancto. Sicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen. Rorate, caeli, desuper, et nubes pluant iustum: aperiatur terra, et germinet Salvatorem.
 
@@ -12,9 +12,9 @@ T [14] left, P 13 left, L 130. Isaiah 45:8a ends at *Salvatorem*, before justice
 
 ## 89. Collect
 
-T [14] left ends *Qui vivis et regnas cum Deo Patre in unitate*. P 13 has *Qui vivis et regnas* and P 1 supplies the remainder. L 130 ends “Who livest.” Its final formula on p. 819 supplies the full English. The prayer addresses the Son. The other prayers mentioned in P and L refer to their own use.
+T [14] left ends *Qui vivis et regnas cum Deo Patre in unitate*. T no. 2 (PDF 82) gives the full Latin conclusion, including the colon after *Deus*. P 13 has *Qui vivis et regnas* and P 1 supplies the remainder. L 130 ends “Who livest.” Its final formula on p. 819 supplies the full English. The prayer addresses the Son. The other prayers mentioned in P and L refer to their own use.
 
-**Latin.** Excita, quaesumus, Domine, potentiam tuam, et veni: et magna nobis virtute succurre; ut per auxilium gratiae tuae, quod nostra peccata praepediunt, indulgentia tuae propitiationis acceleret: Qui vivis et regnas cum Deo Patre in unitate Spiritus Sancti, Deus, per omnia saecula saeculorum. R. Amen.
+**Latin.** Excita, quaesumus, Domine, potentiam tuam, et veni: et magna nobis virtute succurre; ut per auxilium gratiae tuae, quod nostra peccata praepediunt, indulgentia tuae propitiationis acceleret: Qui vivis et regnas cum Deo Patre in unitate Spiritus Sancti, Deus: per omnia saecula saeculorum. R. Amen.
 
 **English.** Bestir, O Lord, Thy might, we beseech thee, and come; and with great power come to our aid, that, by the help of Thy grace, that which is hindered by our sins may be hastened by Thy merciful forgiveness. Who livest and reignest, with God the Father, in the unity of the Holy Ghost, God, world without end. R. Amen.
 
@@ -28,7 +28,7 @@ T [14] left, P 13 right, L 130–131. 1 Corinthians 4:1–5 in full, introduced 
 
 ## 91. Gradual
 
-T [14] left to right, P 13 right, L 131. Ps 144:18 and 21 (Heb 145:18, 21). The English takes v. 18 entire and v. 21 through “his holy name.” D continues “forever; yea, for ever and ever.” The versicle marker follows T and L. The Clementine psalm reads *Laudationem* and *nomini sancto* where this chant has *Laudem* and *nomen sanctum*. Both *omnibus* phrases belong to v. 18. The ferial direction preserves this Gradual.
+T [14] left to right, P 13 right, L 131. Ps 144:18 and 21 (Heb 145:18, 21). The English takes v. 18 entire and v. 21 through “his holy name.” D continues “forever; yea, for ever and ever.” The versicle marker follows T and L. The Clementine psalm reads *Laudationem* and *nomini sancto* where this chant has *Laudem* and *nomen sanctum*. Both *omnibus* phrases belong to v. 18. The ferial direction preserves this Gradual. In v. 18 the Clementine Psalter repeats *omnibus invocantibus eum*. T and P give *omnibus qui invocant eum* the second time. L omits the second *eum* in the Latin. T, P and the Clementine Psalter retain it.
 
 **Latin.** Prope est Dominus omnibus invocantibus eum: omnibus qui invocant eum in veritate. V. Laudem Domini loquetur os meum: et benedicat omnis caro nomen sanctum eius.
 
@@ -36,7 +36,7 @@ T [14] left to right, P 13 right, L 131. Ps 144:18 and 21 (Heb 145:18, 21). The 
 
 ## 92. Alleluia
 
-T [14] right, P 13 right, L 131. T and P read *plebis tuae Israel*, genitive. L's English has “of Thy people Israel.” No biblical reference in T. The whole unit is sung on Sunday and omitted upon the indicated ferial reuse.
+T [14] right, P 13 right, L 131. T and P read *plebis tuae Israel*, genitive. L's English has “of Thy people Israel.” No biblical reference in T. The whole unit is sung on Sunday and omitted upon the indicated ferial reuse. L prints a semicolon after “delay.” The registered Alleluia transcription has a colon there. The English here follows the printed page.
 
 **Latin.** Alleluia, alleluia. V. Veni, Domine, et noli tardare: relaxa facinora plebis tuae Israel. Alleluia.
 
@@ -60,9 +60,9 @@ T [14] right, P 14 left, L 132. T cites Luke 1:28. The chant addresses Mary by n
 
 ## 95. Secret
 
-T 15 left ends *Per Dominum nostrum*. P 14 left shortens the cue to *Per Dominum*. L 132 has “Through our Lord.” L 819 gives the full conclusion in both languages. T directs the Trinity Preface after the prayer.
+T 15 left ends *Per Dominum nostrum*. P 14 left shortens the cue to *Per Dominum*. L 132 has “Through our Lord.” T no. 8 (PDF 83) supplies the Latin including the colon after *Deus*. L 819 gives the full conclusion in both languages. T directs the Trinity Preface after the prayer.
 
-**Latin.** Sacrificiis praesentibus, quaesumus, Domine, placatus intende: ut et devotioni nostrae proficiant, et saluti. Per Dominum nostrum Iesum Christum, Filium tuum: Qui tecum vivit et regnat in unitate Spiritus Sancti, Deus, per omnia saecula saeculorum. R. Amen.
+**Latin.** Sacrificiis praesentibus, quaesumus, Domine, placatus intende: ut et devotioni nostrae proficiant, et saluti. Per Dominum nostrum Iesum Christum, Filium tuum: Qui tecum vivit et regnat in unitate Spiritus Sancti, Deus: per omnia saecula saeculorum. R. Amen.
 
 **English.** Look with favor, we beseech Thee, O Lord upon these offerings here before Thee, that they may profit both for our devotion and for our salvation. Through Our Lord Jesus Christ, Thy Son, Who liveth and reigneth with Thee in the unity of the Holy Ghost, God, world without end. R. Amen.
 
@@ -135,9 +135,9 @@ T 15 left, P 14 left, L 132. Isaiah 7:14b, beginning at *Ecce*. T's passive *voc
 
 ## 97. Postcommunion
 
-T 15 right, P 14 left, L 132. T's cue prints *Per Dominum nostrum Iesum Christum, Filium tuum: Qui tecum vivit et regnat in unitate*. P reads *Per Dominum*. L has “Through our Lord.” The continuation is given in L 819. This is the last proper before the distinct heading and no. 98 of the Vigil.
+T 15 right, P 14 left, L 132. T's cue prints *Per Dominum nostrum Iesum Christum, Filium tuum: Qui tecum vivit et regnat in unitate*. P reads *Per Dominum*. L has “Through our Lord.” The Latin continuation follows T no. 8 (PDF 83), the English L 819. This is the last proper before the distinct heading and no. 98 of the Vigil.
 
-**Latin.** Sumptis muneribus, quaesumus, Domine: ut, cum frequentatione mysterii, crescat nostrae salutis effectus. Per Dominum nostrum Iesum Christum, Filium tuum: Qui tecum vivit et regnat in unitate Spiritus Sancti, Deus, per omnia saecula saeculorum. R. Amen.
+**Latin.** Sumptis muneribus, quaesumus, Domine: ut, cum frequentatione mysterii, crescat nostrae salutis effectus. Per Dominum nostrum Iesum Christum, Filium tuum: Qui tecum vivit et regnat in unitate Spiritus Sancti, Deus: per omnia saecula saeculorum. R. Amen.
 
 **English.** Having received Thy gifts, O Lord, we pray that the saving effect of the mystery may increase as we frequent it. Through Our Lord Jesus Christ, Thy Son, Who liveth and reigneth with Thee in the unity of the Holy Ghost, God, world without end. R. Amen.
 

@@ -25,3 +25,11 @@ No AI or internal production vocabulary, endnotes or illustrations were found in
 ## Reader checks
 
 The selected web edition converted from the leaf. The repository Markdown renderer produced 49 internal links; all 13 distinct destination IDs were present, with no duplicate ID. These include the opening routes, Sunday cycle, the first-week exercise and the printed prayer group. The web eligibility and generation-metadata checks passed for the selected leaf. All four vocal prayers were compared in full to the hash-identified public-domain Challoner verse table. No licensed Mass or Office translations were printed as a home prayer. Print inspection is recorded separately by the coordinator.
+
+## Independent reading of the revision, December 12, 2026
+
+The reader went through all ten sections in order before checking the profile or supporting evidence. All seven calendar rows were tested against U.S. calendars for 2019, 2020, 2022–24 and 2026–27. The exercises covered both Monday Baptisms, January 2 and 8 Epiphanies, the Friday Holy Family, a Saturday Christmas evening, late starts on January 4 and 7 and both ways of entering Ordinary Time. A short season ended on January 8 and a long one on January 13.
+
+The reader took Luke and Ephrem to a meal, Galatians and Cyril to a caregiver and Matthew and Irenaeus to a newcomer. On January 5, 2027, the Tuesday after Epiphany, the reader went from Mark 6 and Ephrem to the food in the cupboard and Psalm 116. The calendar directions now distinguish date from weekday. The closing entry identifies the change of volume in the Hours and the optional joining of the Monday readings to Tuesday's.
+
+The review led to the 1977 decree and commentary on the Monday transfer, checked on the printed pages of *Notitiae*. The history now explains the passage from Christ's hidden life to his public ministry. The revision also clarifies Anna's family and the connection of Luke 2:21 with Galatians 4:4. The references lead to the daily calendar and the weekly readings. A visual reading of the seventeen-page working proof found the table, contents and colophon intact and prompted shorter retrieval directions and a check of breaks between lessons and prayer.

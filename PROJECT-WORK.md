@@ -5,7 +5,19 @@ This is Triptych's provider-neutral operational memory. Read it together with
 handoff, and before reporting completion. “Published,” “built,” “committed,”
 “pushed,” “review copy,” and “complete” are different states.
 
-Last reconciled: 2026-12-11.
+Last reconciled: 2026-12-12.
+
+## GPT Advent IV and Christmas editorial review, 12 December 2026
+
+<!-- promised-deliverable: gpt-december-reader-revision-2026-12-12 -->
+
+The requested set comprises the 1962 Fourth Sunday of Advent study, concise
+guide and homily and the two Christmas handbooks on main at `18c40ebdc0`.
+The author records identify GPT-6 without an exact variant. Separate readers
+tested all five texts. The Advent collation and review are recorded in
+`research/production-review.md` and the calendar and prayer exercises in
+each handbook's `research/cold-review.md`. Reader verification is in progress.
+The December 11 production and print records below describe the earlier texts.
 
 ## GPT Christmas seasonal handbooks, 2026-12-11
 
