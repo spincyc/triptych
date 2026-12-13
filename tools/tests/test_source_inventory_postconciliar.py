@@ -127,6 +127,33 @@ class PostconciliarSourceInventoryTests(unittest.TestCase):
         self.assertIn("source-bearing file has no explicit owner", result.stderr)
         self.assertFalse((self.root / "inventories/refused.toml").exists())
 
+    def test_refresh_admits_a_later_locale_shared_root_created_by_its_first_run(self):
+        # A later edition-locale starts with only its registry; its first run
+        # creates temporal/shared. The owner row bootstrap wrote then lacks
+        # that optional root, and refresh must migrate it, not refuse it.
+        spanish = ("liturgy/roman-rite/postconciliar/"
+                   "misal-romano-tercera-edicion-es-us-2018/propers")
+        spanish_owner = ("owner.liturgy.roman-rite.postconciliar."
+                         "misal-romano-tercera-edicion-es-us-2018-propers")
+        self.edition("gpt")
+        self.write(f"src/gpt/{spanish}/registry/README.md", "Registro.\n")
+        self.run_tool("bootstrap", "inventories/gpt.toml", "--provider", "gpt",
+                      "--audited-on", "2026-10-25")
+        self.review("inventories/gpt-review.toml", [TEMPORAL])
+        self.run_tool("classify", "inventories/gpt.toml", "--review", "inventories/gpt-review.toml")
+        owner = next(row for row in tomllib.loads((self.root / "inventories/gpt.toml").read_text())["owners"]
+                     if row["id"] == spanish_owner)
+        self.assertEqual(owner["roots"], [f"src/gpt/{spanish}/registry"])
+        self.write(f"src/gpt/{spanish}/temporal/shared/formularies/pc-s01-first-sunday-of-advent/"
+                   "propers/verified.md", "Formulario verificado.\n")
+        self.run_tool("refresh", "inventories/gpt.toml", "--review", "inventories/gpt-review.toml",
+                      "--audited-on", "2026-10-25")
+        owner = next(row for row in tomllib.loads((self.root / "inventories/gpt.toml").read_text())["owners"]
+                     if row["id"] == spanish_owner)
+        self.assertEqual(owner["roots"], [f"src/gpt/{spanish}/registry",
+                                          f"src/gpt/{spanish}/temporal/shared"])
+        self.run_tool("check", "inventories/gpt.toml", "--review", "inventories/gpt-review.toml")
+
     def test_legacy_refresh_exception_does_not_accept_other_owner_changes(self):
         self.edition("gpt")
         self.run_tool("bootstrap", "inventories/gpt.toml", "--provider", "gpt",
