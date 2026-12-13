@@ -24,9 +24,11 @@ What is the study's own prose, and what is a witness's words, is settled
 once in `own_prose`: a `spanishwitness` environment and a quotation in
 `«...»`, `“...”` or ``` ``...'' ``` are a witness's words (Torres Amat says
 vosotros, and the study quotes him), and so are `\\latin{...}`, comments,
-`\\work{...}` titles, URLs, identifiers and labels. The generated Scriptural
-Date and Location page and its table are a projection with a check of their
-own and are not read. What is cut is replaced by spaces, newlines kept, so a
+`\\work{...}` titles, URLs, identifiers and labels. `spanish-verb-forms`
+alone also reads the bodies of the study's own renderings (voice
+`own-rendering`), which are its Spanish and say ustedes. The generated
+Scriptural Date and Location page and its table are a projection with a
+check of their own and are not read. What is cut is replaced by spaces, newlines kept, so a
 refusal names the line an editor shows.
 
 The vocabulary each screen refuses, with the source for each term, is
@@ -232,15 +234,87 @@ def vosotros_form(word: str, after: str) -> str | None:
     return None
 
 
-def verb_form_problems(where: str, text: str) -> list[str]:
+def own_rendering_keys(leaf: Path) -> frozenset[str]:
+    """The keys `research/renderings.toml` records as the study's own renderings.
+
+    An unreadable record yields none: `quotation-sources` owns its refusal.
+    """
+    try:
+        data = tomllib.loads((leaf / RENDERINGS).read_text(encoding="utf-8"))
+    except (OSError, tomllib.TOMLDecodeError):
+        return frozenset()
+    rows = data.get("renderings", [])
+    if not isinstance(rows, list):
+        return frozenset()
+    return frozenset(row["key"] for row in rows
+                     if isinstance(row, dict) and isinstance(row.get("key"), str)
+                     and row.get("voice") == "own-rendering")
+
+
+def opened_renderings(text: str, keys: frozenset[str]
+                      ) -> tuple[str, list[tuple[int, int, str]]]:
+    """`text` with each `spanishwitness` whose key is in `keys` opened.
+
+    Its markers and arguments become spaces, so its body reads as the study's
+    own prose; quotations inside it stay a witness's words. Offsets are kept.
+    Returns the text and each opened body's `(start, stop, key)`.
+    """
+    clean = uncommented(text)
+    opened = []
+    for hit in reversed(list(ENVIRONMENT.finditer(clean))):
+        if hit.group(1) != "spanishwitness":
+            continue
+        arguments, at = [], hit.end(1) + 1
+        for _ in range(2):
+            while at < hit.end() and clean[at] in " \t\r\n":
+                at += 1
+            if at >= hit.end() or clean[at] != "{":
+                arguments.append(None)
+                continue
+            stop = _closing(clean, at)
+            arguments.append(clean[at + 1:stop - 1])
+            at = stop
+        if arguments[1] not in keys:
+            continue
+        end = hit.end() - len("\\end{spanishwitness}")
+        clean = _blank(clean, end, hit.end())
+        clean = _blank(clean, hit.start(), at)
+        opened.append((at, end, arguments[1]))
+    return clean, opened
+
+
+def verb_form_problems(where: str, text: str,
+                       own_renderings: frozenset[str] = frozenset()
+                       ) -> list[str]:
+    """Vosotros forms in the study's own Spanish.
+
+    That is its prose and the bodies of its own renderings, the
+    `spanishwitness` blocks whose keys `own_renderings` names: an own
+    rendering is the study's Spanish, and where its original addresses hearers
+    in the plural it says ustedes. A published translation and Scripture keep
+    their own forms and are not read.
+    """
+    text, opened = opened_renderings(text, own_renderings)
     words = own_prose(text)
     problems = []
     for hit in WORD.finditer(words):
         form = vosotros_form(hit.group(0), words[hit.end():hit.end() + 6])
         if form is None:
             continue
+        line = line_of(words, hit.start())
+        key = next((key for start, stop, key in opened
+                    if start <= hit.start() < stop), None)
+        if key is not None:
+            problems.append(
+                f"{where}:{line}: the study's own rendering {key!r} uses "
+                f"{form} of vosotros, {hit.group(0)!r}; an own rendering is "
+                f"the study's Spanish and addresses plural hearers with "
+                f"ustedes (\"velen\", \"ustedes\", \"su\", \"los\"). Only a "
+                f"published translation or Scripture, recorded with that "
+                f"voice, keeps its own vosotros")
+            continue
         problems.append(
-            f"{where}:{line_of(words, hit.start())}: the study's own Spanish "
+            f"{where}:{line}: the study's own Spanish "
             f"uses {form} of vosotros, {hit.group(0)!r}; es-US prose "
             f"addresses its readers with ustedes (\"velen\", \"ustedes\", "
             f"\"su\", \"los\"). A witness that says vosotros is quoted inside "

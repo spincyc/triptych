@@ -4115,11 +4115,15 @@ def check_spanish_verb_forms(leaf: Path, root: Path,
     if not files:
         return _no_prose(edition, leaf), ""
     problems = []
+    own = es.own_rendering_keys(leaf)
     for path in files:
         problems += es.verb_form_problems(
-            path.relative_to(leaf).as_posix(), edition_text(leaf, path, edition))
+            path.relative_to(leaf).as_posix(), edition_text(leaf, path, edition),
+            own)
     return problems, (f"{len(files)} reader-facing files, no vosotros form in "
-                      f"the study's own Spanish; quoted witnesses not read")
+                      f"the study's own Spanish or its {len(own)} own "
+                      f"renderings; published and scriptural witnesses not "
+                      f"read")
 
 
 def check_english_leakage(leaf: Path, root: Path,
