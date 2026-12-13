@@ -84,8 +84,11 @@ pipeline attaches through `fragments_when`. The study, synthesis and homily
 preflights add `spanish-verb-forms`, `english-leakage`, `citation-format` and
 `quotation-sources`, which pass English with "not applicable".
 
-A non-default-language review seal also records the language table and its
-reader. Research must write `research/renderings.toml`. From content onward,
+A non-default-language review seal also records what the language table
+decides for the identity: its tag, the language's site prefix, its
+edition-locale and its default-language counterpart. The table's chrome
+strings and the reader's code are not sealed, so a site label correction
+never reopens a review. Research must write `research/renderings.toml`. From content onward,
 the gates hold the leaf's section architecture to its default-language
 counterpart's. The catalog row goes to the language's own catalog
 (`es/library/novus-ordo-liturgy.md`).

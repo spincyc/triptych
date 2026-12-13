@@ -213,8 +213,11 @@ class LanguageDerivationTests(unittest.TestCase):
         self.assertIsNone(study.language_seal(ROOT, EN_S01))
         seal = study.language_seal(ROOT, ES_S01)
         self.assertEqual(seal["tag"], "es-US")
-        self.assertEqual(sorted(seal["files"]),
-                         ["release/site-languages.toml", "scripts/_site_languages.py"])
+        self.assertEqual(seal["decided"], {
+            "prefix": "es/",
+            "edition_locale": "misal-romano-tercera-edicion-es-us-2018",
+            "counterpart": EN_S01,
+        })
 
     def test_a_spanish_identity_routes_to_the_spanish_catalog(self):
         self.assertEqual(study.catalog_prefix(ROOT, ES_S01), "es/")

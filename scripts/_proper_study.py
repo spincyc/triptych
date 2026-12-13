@@ -132,18 +132,28 @@ def catalog_prefix(root: Path, document: str) -> str:
 def language_seal(root: Path, document: str) -> dict | None:
     """The language a non-default-language review was sealed under.
 
-    The language table and its reader decide which language's rules a review
-    applies, so for a publication outside the default language both are
-    review inputs; changing either during a run invalidates its reviews. A
-    default-language seal stays exactly as it was before languages existed.
+    What the language table decides for this identity (its tag, that
+    language's site prefix, the edition-locale that places it there and its
+    default-language counterpart) chooses which language's rules a review
+    applies, so for a publication outside the default language that decision
+    is a review input: a change to it during a run invalidates the run's
+    reviews. The rest of the table (the site's chrome strings, its mirrored
+    pages) and the reader's code are not, so a label correction on the site
+    never reopens a sealed study. A default-language seal stays exactly as it
+    was before languages existed.
     """
     import _site_languages
 
+    table = language_root(root)
     tag = language(root, document)
-    if tag == _site_languages.default_language(language_root(root)).tag:
+    default = _site_languages.default_language(table).tag
+    if tag == default:
         return None
-    return {"tag": tag, "files": {name: digest(language_root(root) / name) for name in (
-        _site_languages.RECORD, "scripts/_site_languages.py")}}
+    return {"tag": tag, "decided": {
+        "prefix": _site_languages.language(tag, table).prefix,
+        "edition_locale": _site_languages.edition_locale(document, table),
+        "counterpart": _site_languages.counterpart(document, default, table),
+    }}
 
 
 def architecture_parity(root: Path, provider: str, document: str) -> None:
