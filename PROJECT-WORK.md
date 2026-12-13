@@ -48,6 +48,13 @@ are generated on demand. The four dated postconciliar reading records
 and the common formularies are in 3645d0dde8. No permission to republish
 the Spanish Missal or Lectionary text has been inferred.
 
+The four handbooks live in the Spanish `seasons` directories. Each
+volume includes an independent reading and its dispositions under
+`research/cold-review.md`. The 1962 Advent book opens with the primer.
+Checks included weekday and Sunday navigation, the Christmas octave,
+the transferred Immaculate Conception, Epiphany and the Baptism of
+the Lord. The U.S. postconciliar pair is in 505a64010a.
+
 ## Claude U.S. Spanish First and Second Sundays of Advent, Year B, and the site language switch
 
 <!-- promised-deliverable: claude-es-pc-s01-advent-year-b-2026-11-29 -->

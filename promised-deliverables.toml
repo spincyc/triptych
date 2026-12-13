@@ -14,7 +14,15 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "gpt-es-seasons"
   criterion = "Both forms have Spanish Advent and Christmas handbooks including the Advent primer material, daily guidance and sources."
-  status = "open"
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/1962/es-us/seasons/advent/sections/05-before-advent.tex",
+    "src/gpt/liturgy/roman-rite/1962/es-us/seasons/advent/main.tex",
+    "src/gpt/liturgy/roman-rite/1962/es-us/seasons/christmas/main.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/advent/main.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas/main.tex",
+  ]
 
   [[deliverables.requirements]]
   id = "gpt-es-sacraments"

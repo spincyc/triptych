@@ -1,0 +1,33 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "liturgy-reference-v1"
+
+[document.main]
+pdftitle = "Navidad. Lo que oyeron los pastores"
+pdfsubject = "La Navidad en el rito romano de 1962, desde las primeras Vísperas hasta Nona del 5 de enero. Lecturas y oraciones para cada día."
+pdfkeywords = "Navidad, Natividad, Misal romano, Oficio divino, octava, Santísimo Nombre de Jesús, Padres de la Iglesia"
+title-style = "series-detail"
+series-line = "Guías de Triptych para el año litúrgico"
+title = "Navidad"
+subtitle = "Lo que oyeron los pastores"
+title-detail = "Rito romano de 1962"
+body = [
+  "sections/05-to-the-reader",
+  "sections/10-a-child-in-swaddling-clothes",
+  "sections/15-christmas-at-rome",
+  "sections/20-keeping-the-feast",
+  "sections/30-night-dawn-and-day",
+  "sections/35-witnesses-to-the-child",
+  "sections/40-simeon-and-anna",
+  "sections/45-the-eighth-day",
+  "sections/50-until-the-star",
+]
+apparatus = [
+  "sections/90-the-daily-course",
+  "sections/92-prayers",
+  { source = "sections/95-about", roles = ["scope-appendix"] },
+  { source = "sections/99-references", roles = ["references"] },
+]
