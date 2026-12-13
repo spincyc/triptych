@@ -5,7 +5,31 @@ This is Triptych's provider-neutral operational memory. Read it together with
 handoff, and before reporting completion. “Published,” “built,” “committed,”
 “pushed,” “review copy,” and “complete” are different states.
 
-Last reconciled: 2026-12-11.
+Last reconciled: 2026-12-12.
+
+## Claude U.S. Spanish First and Second Sundays of Advent, Year B, and the site language switch
+
+<!-- promised-deliverable: claude-es-pc-s01-advent-year-b-2026-11-29 -->
+<!-- promised-deliverable: claude-es-pc-s02-advent-year-b-2026-12-06 -->
+<!-- promised-deliverable: site-languages-es-us-switch-2026-12-12 -->
+
+**In progress: authorized; seeding, on `feature/spanish`.** On 2026-12-12 the
+maintainer asked for Spanish-language editions of the Novus Ordo proper-study
+documents for the First and Second Sundays of Advent, and for a site-wide
+language switch in the upper-right corner with Planned tags for Spanish
+content still to come, with the same layout in both languages. The audience
+is U.S. Hispanic Catholics. The identities sit under the new es-US
+edition-locale `misal-romano-tercera-edicion-es-us-2018`:
+`liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b` (29 November 2026) and
+`liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b` (6 December 2026). The production
+plan records the one-provider authorization and the method: the Claude English
+leaf's research supplies leads only; every document is written natively in
+Spanish with the English section architecture; no Spanish *Misal* or
+*Leccionario* text is reproduced; Scripture is quoted from Torres Amat (1884).
+A native Spanish-speaking priest reviews on the published site; there is no
+approval gate. Publication to `main` is not yet authorized. The two runs are
+driven on local branches `feature/spanish-s01` and `feature/spanish-s02` and
+merged back into `feature/spanish`.
 
 ## GPT Fourth Sunday of Advent in the 1962 Missal
 

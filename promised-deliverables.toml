@@ -1,6 +1,99 @@
 schema_version = 1
 
 [[deliverables]]
+id = "claude-es-pc-s01-advent-year-b-2026-11-29"
+owner = "PROJECT-WORK.md"
+promise = "Complete the Claude U.S. Spanish (es-US) postconciliar First Sunday of Advent, Year B (pc-s01) proper-study workflow for Sunday 29 November 2026: produce the Spanish expansive study, concise study and homily, written natively in Spanish with the English counterpart's section architecture, with independent cold reviews and their web readers, on the feature branch; publication to main awaits the maintainer's separate authorization."
+state = "in_progress"
+
+  [[deliverables.requirements]]
+  id = "claude-es-pc-s01-authorized"
+  criterion = "The production plan records the maintainer's one-provider authorization for the exact Claude es-US pc-s01 identity."
+  status = "pass"
+  evidence = ["guidance/liturgy/propers-production-plan.md"]
+  check = "contains"
+  path = "guidance/liturgy/propers-production-plan.md"
+  needle = "- Authorized 2026-12-12: provider `claude`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b`."
+
+  [[deliverables.requirements]]
+  id = "claude-es-pc-s01-native-acceptance"
+  criterion = "A real proper-study version-22 run for provider claude, identity liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b, date 2026-11-29, reaches ACCEPTED with every required fresh cold review, and its results are archived in the leaf with a cycles record."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-es-pc-s01-reviewed-publications"
+  criterion = "The Spanish expansive study, concise study and homily sources pass their gates and reviews; the web reader conversion is reviewed and current; the Spanish catalog es/library/novus-ordo-liturgy.md, the inventories and the release records are current and the publication gates pass."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-es-pc-s01-main-and-pages"
+  criterion = "After the maintainer authorizes publication, the validated work reaches origin/main once the deploy gates pass locally, the Pages run succeeds, and the live Spanish reader routes match the local site build."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+[[deliverables]]
+id = "claude-es-pc-s02-advent-year-b-2026-12-06"
+owner = "PROJECT-WORK.md"
+promise = "Complete the Claude U.S. Spanish (es-US) postconciliar Second Sunday of Advent, Year B (pc-s02) proper-study workflow for Sunday 6 December 2026: produce the Spanish expansive study, concise study and homily, written natively in Spanish with the English counterpart's section architecture, with independent cold reviews and their web readers, on the feature branch; publication to main awaits the maintainer's separate authorization."
+state = "in_progress"
+
+  [[deliverables.requirements]]
+  id = "claude-es-pc-s02-authorized"
+  criterion = "The production plan records the maintainer's one-provider authorization for the exact Claude es-US pc-s02 identity."
+  status = "pass"
+  evidence = ["guidance/liturgy/propers-production-plan.md"]
+  check = "contains"
+  path = "guidance/liturgy/propers-production-plan.md"
+  needle = "- Authorized 2026-12-12: provider `claude`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b`."
+
+  [[deliverables.requirements]]
+  id = "claude-es-pc-s02-native-acceptance"
+  criterion = "A real proper-study version-22 run for provider claude, identity liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b, date 2026-12-06, reaches ACCEPTED with every required fresh cold review, and its results are archived in the leaf with a cycles record."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-es-pc-s02-reviewed-publications"
+  criterion = "The Spanish expansive study, concise study and homily sources pass their gates and reviews; the web reader conversion is reviewed and current; the Spanish catalog es/library/novus-ordo-liturgy.md, the inventories and the release records are current and the publication gates pass."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-es-pc-s02-main-and-pages"
+  criterion = "After the maintainer authorizes publication, the validated work reaches origin/main once the deploy gates pass locally, the Pages run succeeds, and the live Spanish reader routes match the local site build."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+[[deliverables]]
+id = "site-languages-es-us-switch-2026-12-12"
+owner = "PROJECT-WORK.md"
+promise = "Give the public site a site-wide English/Spanish language switch in the upper-right header, Spanish (es-US) chrome pages that mirror the English pages' layout, and a Planned tag wherever no Spanish edition exists yet, checked by an executable parity check, on the feature branch; publication to main awaits the maintainer's separate authorization."
+state = "in_progress"
+
+  [[deliverables.requirements]]
+  id = "site-languages-record"
+  criterion = "release/site-languages.toml records English as the default language and es-US under es/, with the es-US Misal Romano edition-locale and its English counterpart."
+  status = "pass"
+  evidence = ["release/site-languages.toml"]
+  check = "contains"
+  path = "release/site-languages.toml"
+  needle = "misal-romano-tercera-edicion-es-us-2018"
+
+  [[deliverables.requirements]]
+  id = "site-languages-switch-and-parity"
+  criterion = "Every public page carries the language switch; each mirrored English page has its es/ counterpart with the same structure; untranslated content is tagged Planned; the parity check and the public-site build pass."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "site-languages-main-and-pages"
+  criterion = "After the maintainer authorizes publication, the switch reaches origin/main once the deploy gates pass locally and the Pages run succeeds."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+[[deliverables]]
 id = "gpt-1962-advent-4-2026-12-20"
 owner = "PROJECT-WORK.md"
 promise = "Prepare the GPT Fourth Sunday of Advent study, concise companion and homily for the 1962 Missal on the assigned feature branch."
