@@ -67,12 +67,28 @@ owners record the changes made after those readings.
 
 These are local alpha candidates. No formal proper-study workflow
 acceptance, specialist clearance or finished print edition is claimed.
-The First Sunday samples in 1962 and Year B ran to 16 and 17 pages
-respectively. Both concise samples ran to seven. They fall short of
-the finished-print profile (20–50 and about 10–12 pages). The two
-interpretations, their evidence and the four-page orientation are
-available for further review. A print release would require substantive
-development and another review.
+All 30 selections built with `tools/print-document` on US Letter, 328
+pages in total. The four handbooks ran to 29 and 15 pages for 1962,
+and 14 each for the U.S. postconciliar calendar. The two latter books
+had pointed their references bookmarks to the previous subsection.
+The separate appendices in 489cfa7441 passed the PDF anchor check
+with 33 and 45 distinct destinations. The printed tables of contents
+and continued homily headings use Spanish. Each PDF has its revision
+notice and terms of reuse. No PDFs are tracked.
+
+For Sundays I–IV the full 1962 studies ran to 16, 17, 14 and 15
+pages. Year B ran to 17, 18, 18 and 20 pages. Each concise study
+ran to seven and each homily to three. Seven full studies and all
+eight concise studies fall short of the finished-print profile
+(20–50 and about 10–12 pages). A print release would require
+substantive development and another review.
+
+The three shelves under `es/library/` link to 30 GPT outputs, one
+canonical shelf per output. Each Spanish `web-edition.toml` records
+the inspection at 390 and 1280 CSS pixels and the Markdown hash.
+The 30 readers resolved all 1,384 internal fragment links at both
+widths. The two revised handbooks were checked again in 268c37b640.
+The independent review of the assembled Pages artifact remains open.
 
 ## Claude U.S. Spanish First and Second Sundays of Advent, Year B, and the site language switch
 
