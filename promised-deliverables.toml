@@ -4,7 +4,7 @@ schema_version = 1
 id = "gpt-december-reader-revision-2026-12-12"
 owner = "PROJECT-WORK.md"
 promise = "Review and improve all GPT Advent Sunday propers in both Roman calendars and both Christmas handbooks, checking the sources and each revised reader."
-state = "in_progress"
+state = "complete"
 
   [[deliverables.requirements]]
   id = "advent-iv-readers"
@@ -27,7 +27,7 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "reader-verification"
   criterion = "The revised sources, content and conversions pass their validators and the reader metadata is reconciled."
-  status = "open"
+  status = "pass"
   evidence = ["PROJECT-WORK.md", "release/browser-products.json", "src/index/readers.json"]
 
 [[deliverables]]
@@ -3686,7 +3686,7 @@ state = "in_progress"
   id = "source-aware-catalogue-tooling"
   criterion = "The existing history browser consumes a deterministic source-aware catalogue with separate acquisition, transcription and collation statuses, explicit dating uncertainty, and links to accepted stations; discovery records cannot silently create historical acts or ancestry."
   status = "pass"
-  evidence = ["scripts/_eucharistic_history.py", "src/web/data/structure/act-history/catalogue.json", "src/web/browser/history/history.js", "tools/tests/test_eucharistic_history.py", "tools/tests/test_history_catalogue.py"]
+  evidence = ["scripts/_eucharistic_history.py", "src/web/data/structure/act-history/catalogue.json.gz", "src/web/browser/history/history.js", "tools/tests/test_eucharistic_history.py", "tools/tests/test_history_catalogue.py"]
 
   [[deliverables.requirements]]
   id = "bounded-source-acquisitions"

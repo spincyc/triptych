@@ -21,11 +21,41 @@ each handbook's `research/cold-review.md`. The editorial work is in
 
 The extension covers the other three 1962 Sundays and all four U.S. Year B
 Sundays. The full studies, concise guides and homilies bring the total to
-24 Advent readers and two Christmas handbooks. Each Sunday had its own
-editor and a different reader. Each reader started with the concise guide,
-tried a chronology lookup, read the homily once and then checked the full
-study. The findings and responses are in each Sunday's production review.
-Verification of the revisions is in progress.
+24 Advent readers and two Christmas handbooks. For each of the seven
+additional Sundays a reader independent of the editor first tried the
+concise guide, including a chronology lookup, then read the homily once
+and checked the full study. Each Sunday's production review records the
+findings and responses. See `09b477b4ed` for the revisions, `754366177a`
+for the inspections and `0994b710e5` for the Christmas passage locators.
+
+The First Sunday Gradual now distinguishes Challoner's verse divisions
+from the modern psalm number. The Second Sunday studies in the 1962
+series connect the answer to the prisoner with the healings and promised
+release in Isaiah. The U.S. studies distinguish liturgical options from
+the texts appointed for Year B. The Fourth Sunday guide keeps all twelve
+passage groups and the date key on page 2 at the original type size.
+
+All ten publications passed the content schema checks. Generation
+metadata, components, source dispositions, chronology and content
+preflight were checked for the eight Sundays. The preflight checks ran
+in batches with the library validation shared across publications.
+`make check-sources` passed. The full schema check covered 327 documents,
+457 outputs and 13 source families. Twelve chronology conversion tests
+passed. In the 318 pages of local TeX proofs, every concise study kept
+its prescribed opening and ran to ten or eleven pages. Homily times are
+estimates. Earlier limits on access to liturgical witnesses remain in
+the sources and scope notes.
+
+All 26 conversions were inspected with the site renderer in Chromium
+at 390 and 1280 pixels. All 1,425 internal fragment links resolved.
+The reader texts in the reproduced browser products matched the inspected
+Markdown byte for byte. The local release update in `1e294d304e` changed
+only the affected hashes and their dependent digests. Release status
+reported zero stale bindings. The corpus and reader indexes were
+regenerated from the committed changes and passed `make check-corpus-index`.
+
+These are local editorial changes and working proofs. No new production
+acceptance, physical print approval, push or deployment was made.
 The December 11 production and print records below describe the earlier texts.
 
 ## GPT Christmas seasonal handbooks, 2026-12-11
