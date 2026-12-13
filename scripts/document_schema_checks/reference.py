@@ -334,6 +334,7 @@ def _novena(root: Path, record: dict, view: SourceView, errors: list[str]) -> No
 
 def _sacraments(root: Path, record: dict, view: SourceView, errors: list[str]) -> None:
     from _document_schema import _owner
+    from _site_languages import publication_language
     owner = _owner(root, record["provider"], record["leaf"]).resolve()
     summaries = [owner / "summaries" / (name + ".tex") for name in SACRAMENTS]
     _once(errors, summaries, view, "seven sacramental summaries")
@@ -351,11 +352,20 @@ def _sacraments(root: Path, record: dict, view: SourceView, errors: list[str]) -
         _once(errors, treatments, view, "seven sacramental treatments")
     initiation = role_paths(root, record, "initiation-table")
     _once(errors, initiation, view, "initiation table")
+    spanish = publication_language(record["leaf"]) == "es-US"
     for source in initiation:
         churches = []
-        for row in table_rows(source.read_text(encoding="utf-8")):
-            if len(row) == 5 and "Church" in row[1] and r"\textbf" not in row[1]:
-                churches.append(_normal(_plain(row[1])))
+        rows = table_rows(source.read_text(encoding="utf-8"))
+        # The Spanish table states the adult order once above the table.
+        # Each row gives tradition, Church name and the order for children.
+        if spanish and not any(len(r) == 3 and _normal(_plain(r[1])) == "iglesia católica" for r in rows):
+            errors.append("Spanish initiation table requires an Iglesia católica column")
+        for row in rows:
+            if len(row) != (3 if spanish else 5) or r"\textbf" in row[1]:
+                continue
+            name = _normal(_plain(row[1]))
+            if (spanish and name and all(_plain(c) for c in row)) or (not spanish and "Church" in row[1]):
+                churches.append(name)
         if len(churches) != 24 or len(set(churches)) != 24:
             errors.append(f"initiation table must have 24 distinct Church rows (found {len(churches)}, distinct {len(set(churches))})")
     if record["kind"] == "sacraments-summary":

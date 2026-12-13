@@ -1404,6 +1404,9 @@ DECLARES_UNQUOTED = re.compile(
     r"|summarised rather than quoted|summarized rather than quoted"
     r"|was not used|were not used|supplies no English"
     r"|protected text is not reproduced)", re.I)
+SPANISH_UNQUOTED = re.compile(
+    r"\b(?:no se (?:cita|citan|reproduce|reproducen)|sin cita textual"
+    r"|solo se resumen?|no se transcriben?)\b", re.I)
 
 TITLED = re.compile(r"\\(?:work|emph|textit|sourceurl)\{")
 
@@ -1432,7 +1435,7 @@ def attributed_author(item: str) -> str | None:
 # the same paragraph routinely quotes an original whose only translation is
 # the one being declared unquoted, and testing for it refuses four published
 # leaves that are correct.
-BASE_ATTRIBUTED = ("namedtranslation", "sourcecard")
+BASE_ATTRIBUTED = ("namedtranslation", "sourcecard", "spanishwitness")
 
 # ...but a leaf may rename them. `format.tex` is per-leaf, and six of the
 # twenty published propers wrap the base environment in one of their own —
@@ -1480,15 +1483,19 @@ def check_unquoted_not_quoted(leaf: Path, root: Path,
     hand, and then prints that witness's words as quoted text, contradicts
     itself in a way neither statement shows on its own.
     """
-    references, _ = split_leaf(leaf, edition)
+    spanish = es.spanish(leaf, root)
+    references, _ = split_leaf(
+        leaf, edition, SPANISH_REFERENCES if spanish else REFERENCES)
     if not references:
-        return (["the leaf prints no References section"], "")
+        heading = es.REFERENCES_HEADING if spanish else "References"
+        return ([f"the leaf prints no {heading} section"], "")
     declared = []
     for item in reference_items(references):
         # The fragments are hard-wrapped, so the declaration routinely spans
         # two lines and a line-shaped search would never see it whole.
         flat = " ".join(prose(item).split())
-        if not DECLARES_UNQUOTED.search(flat):
+        if not (DECLARES_UNQUOTED.search(flat) or
+                (spanish and SPANISH_UNQUOTED.search(flat))):
             continue
         author = attributed_author(item)
         if author:

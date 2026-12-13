@@ -193,10 +193,10 @@ VOSOTROS_CLITIC = ("os",)
 # that follow a fixed stem vowel.
 VOSOTROS_ENDINGS = ("áis", "éis", "ís", "abais", "íais", "arais", "ierais",
                     "aseis", "ieseis", "areis", "iereis")
-# Spanish words that end in -ís and are not verbs.
-NOT_VERBS_IN_IS = frozenset({"país", "anís", "cutís", "parís", "luís",
-                             "maravedís", "adonís", "tamarís", "colibrís",
-                             "lis", "tris", "bis", "chis"})
+# Nouns and numerals that share a verb ending.
+NOT_VERBS = frozenset({"país", "anís", "cutís", "parís", "luís",
+                       "maravedís", "adonís", "tamarís", "colibrís",
+                       "lis", "tris", "bis", "chis", "dieciséis", "veintiséis"})
 # The imperatives a liturgical text puts in the plural, closed: `id`, `sed`
 # and `creed` are left out because Latin and English print them too.
 VOSOTROS_IMPERATIVES = (
@@ -225,7 +225,7 @@ def vosotros_form(word: str, after: str) -> str | None:
         return "the clitic"
     if lower in VOSOTROS_IMPERATIVES:
         return "the imperative"
-    if len(lower) >= 4 and lower not in NOT_VERBS_IN_IS:
+    if len(lower) >= 4 and lower not in NOT_VERBS:
         for ending in VOSOTROS_ENDINGS:
             if lower.endswith(ending) and len(lower) > len(ending) + 1:
                 return "the verb ending"
@@ -236,6 +236,10 @@ def verb_form_problems(where: str, text: str) -> list[str]:
     words = own_prose(text)
     problems = []
     for hit in WORD.finditer(words):
+        # The place name in «san Francisco de Asís» is also the form
+        # «asís» of asir. Keep checking the verb outside the place name.
+        if hit.group() == "Asís" and re.search(r"\b(?:de|en|a)[\s~]+$", words[:hit.start()]):
+            continue
         form = vosotros_form(hit.group(0), words[hit.end():hit.end() + 6])
         if form is None:
             continue
