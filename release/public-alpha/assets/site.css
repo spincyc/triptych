@@ -445,6 +445,96 @@ a:focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 3px; }
 .site-header nav a { color: var(--ink); text-decoration: none; }
 .site-header nav a:hover { color: var(--rubric-dark); text-decoration: underline; text-underline-offset: 0.25rem; }
 
+/* The language switch: the last item of the primary navigation, so it sits at
+   the header's upper right on every page and wraps with the navigation on a
+   narrow screen. A `<details>` opens without script; each entry names its
+   language in that language. Rules: guidance/corpus-browser-implementation.md,
+   "Site languages". */
+.language-switch { position: relative; margin-inline-start: auto; }
+.language-switch > summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  min-height: var(--control-compact);
+  padding: 0 0.6rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--panel);
+  color: var(--ink);
+  cursor: pointer;
+  list-style: none;
+  white-space: nowrap;
+}
+.language-switch > summary::-webkit-details-marker { display: none; }
+.language-switch > summary::after {
+  content: "";
+  width: 0.38em;
+  height: 0.38em;
+  margin-inline-start: 0.2rem;
+  border-right: 1.5px solid;
+  border-bottom: 1.5px solid;
+  transform: translateY(-0.15em) rotate(45deg);
+}
+.language-switch[open] > summary::after { transform: translateY(0.1em) rotate(-135deg); }
+.language-switch > summary:hover { border-color: var(--hairline-strong); }
+.language-switch > summary:focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 2px; }
+.language-switch__label { color: var(--muted); }
+.language-switch__list {
+  position: absolute;
+  top: calc(100% + 0.3rem);
+  right: 0;
+  z-index: 20;
+  min-width: 100%;
+  max-width: calc(100vw - 2rem);
+  margin: 0;
+  padding: 0.3rem 0;
+  list-style: none;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: 0 4px 14px rgba(38, 34, 30, 0.14);
+}
+.site-header .language-switch__list a {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: var(--control-compact);
+  padding: 0.2rem 0.85rem;
+  color: var(--ink);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.site-header .language-switch__list a[aria-current] { color: var(--rubric-dark); font-weight: 600; }
+.site-header .language-switch__list a:hover { background: var(--panel); text-decoration: underline; }
+
+/* The planned tag: content this language does not have yet. One small pill
+   everywhere; its note is for assistive technology and for copied text. */
+.planned-tag {
+  display: inline-block;
+  padding: 0 0.45em;
+  border: 1px solid color-mix(in srgb, var(--gold) 55%, var(--line));
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--gold) 10%, var(--surface));
+  color: var(--ink-soft);
+  font-family: var(--font-ui);
+  font-size: 0.75em;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+  vertical-align: 0.1em;
+}
+.planned-tag__note {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
 .release-banner {
   padding: 0.65rem 1rem;
   color: #fff;
@@ -1465,6 +1555,27 @@ a.footnote-backref { text-decoration: none; }
 @media (max-width: 760px) {
   .site-header { grid-template-columns: auto 1fr; padding-block: 1rem 0.5rem; }
   .site-header nav { grid-column: 1 / -1; flex-wrap: wrap; border-top: 1px solid var(--line); }
+  /* On a narrow screen the navigation takes its own row, so the switch moves
+     to the header's upper right, beside the brand, which leaves it room. The
+     Day Missal's compact header (day-missal.css) keeps it in its one row. */
+  body:not(:has(> .day-reader-candidate, > .visual-reset-page)) > .site-header { position: relative; }
+  body:not(:has(> .day-reader-candidate, > .visual-reset-page)) > .site-header:has(.language-switch) > .brand {
+    padding-inline-end: 5.75rem;
+  }
+  body:not(:has(> .day-reader-candidate, > .visual-reset-page)) > .site-header .language-switch {
+    position: absolute;
+    top: 1rem;
+    right: clamp(1rem, 3vw, 2.25rem);
+  }
+  .language-switch__label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
   /* The primary navigation is the most-tapped thing on the site and these
      links were bare text about 24px tall. 2.75rem is 44px, the smallest target
      Apple's interface guidelines will call reliable. The height is spent on the
@@ -1842,7 +1953,7 @@ a.footnote-backref { text-decoration: none; }
 }
 
 @media print {
-  .site-header nav, .release-banner, .site-footer, .skip-link, .reading-plan .period-nav, .ics-year-bar { display: none; }
+  .language-switch, .site-header nav, .release-banner, .site-footer, .skip-link, .reading-plan .period-nav, .ics-year-bar { display: none; }
   body, .page-shell { background: #fff; }
   .page-shell { max-width: none; margin: 0; padding: 0; border: 0; box-shadow: none; }
   .catalogue-table thead { position: static; }

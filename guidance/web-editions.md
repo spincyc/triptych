@@ -511,6 +511,34 @@ series number. Ordinary links and fragment addresses remain usable without
 enhancement JavaScript. Session/history position recovery yields to explicit
 section links and remains usable with storage unavailable.
 
+**A reader in another language speaks that language (2026-12-12).** A
+publication's language is its edition-locale's
+([language paths](repository.md#language-paths)). A Spanish reader is wrapped
+in the same layout with `es-US` chrome: `<html lang="es-US">`, the Spanish
+header, footer and breadcrumbs, and breadcrumbs leading to the Spanish
+catalog. The reader's own words (Previous and Next, the selector, Contents,
+Treatments, **Estudio completo**, **Síntesis**, **Homilía**, **Generar PDF**,
+Copy section link) come from that language's `reader_*` and `treatment_*`
+strings in `release/site-languages.toml`. The words `publication-reader.js`
+shows travel in the shell's `data-reader-strings` attribute, which only a
+non-default language's reader carries, so English readers are byte-identical
+to before. The reader body's own rights colophon and revision label are the
+print edition's words, not the site table's. A leaf in another language calls
+`\TriptychSetLanguage{<tag>}` (from `common/propers-language-<tag>.tex`), and
+`common/preamble.tex` holds that language's notices
+(`TriptychRightsNoticeText@<tag>`, `TriptychRevisedLabel@<tag>`). Until
+`tools/web-edition` restates the shim's two notices from there, a Spanish
+reader's colophon and revision label are the shim's English ones. That change
+is held for the next browser-product record: `tools/web-edition` is in the
+code closure of the `documents` and `web-editions` products, so any edit to it
+must be recorded with two cold builds, which installing the first Spanish
+leaves needs anyway. It must never read `release/site-languages.toml`, an
+input those recipes do not declare.
+A Spanish reader's Previous and Next stay within Spanish publications:
+siblings are grouped by edition-locale directory. The header's language switch
+opens the counterpart edition when it is published and is marked planned when
+it is not.
+
 Keep this interface opt-in. It does not restyle the Missal or other browser
 apps, and screen layout does not alter the native print edition's source or
 physical geometry. Verify wide tables, narrow-screen reflow, keyboard focus,

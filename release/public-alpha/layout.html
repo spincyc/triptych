@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en-US">
+<html lang="{{LANG}}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -10,19 +10,19 @@
   <link rel="stylesheet" href="{{ASSET_PATH}}">{{HEAD_EXTRA}}
 </head>
 <body>
-  <a class="skip-link" href="#main-content">Skip to content</a>
+  <a class="skip-link" href="#main-content">{{SKIP_LINK}}</a>
   <header class="site-header">
     <div class="triptych-mark" aria-hidden="true">
       <i></i><i></i><i></i>
     </div>
     <div class="brand">
       <a href="{{HOME_PATH}}">Triptych</a>
-      <span>AI Driven Studies in Catholic Faith, Worship, and Law</span>
+      <span>{{TAGLINE}}</span>
     </div>
-    <nav aria-label="Primary navigation">
-      <a href="{{HOME_PATH}}"{{HOME_CURRENT}}>Home</a>
-      <a href="{{ABOUT_PATH}}"{{ABOUT_CURRENT}}>About</a>
-      <a href="{{CONTRIBUTING_PATH}}"{{FEEDBACK_CURRENT}}>Feedback</a>
+    <nav aria-label="{{NAV_LABEL}}">
+      <a href="{{HOME_PATH}}"{{HOME_CURRENT}}>{{NAV_HOME}}</a>
+      <a href="{{ABOUT_PATH}}"{{ABOUT_CURRENT}}>{{NAV_ABOUT}}</a>
+      <a href="{{CONTRIBUTING_PATH}}"{{FEEDBACK_CURRENT}}>{{NAV_FEEDBACK}}</a>{{LANGUAGE_SWITCH}}
     </nav>
   </header>
   {{MODE_BANNER}}
@@ -32,9 +32,9 @@
   </{{CONTENT_ELEMENT}}>
   <footer class="site-footer">
     <div class="triptych-divider" aria-hidden="true"><i></i><i></i><i></i></div>
-    <p>Independent study editions—not official Church publications.</p>
-    <p><a href="{{LICENSE_PATH}}">Licensing</a> · <a href="{{THIRD_PARTY_PATH}}">Third-party material</a></p>
-    <p class="privacy-note">Feedback submitted through GitHub is public. Do not include confidential personal, sacramental, pastoral, medical, or legal details.</p>
+    <p>{{FOOTER_DISCLAIMER}}</p>
+    <p>{{FOOTER_LICENSING}}</p>
+    <p class="privacy-note">{{FOOTER_PRIVACY}}</p>
   </footer>{{BODY_EXTRA}}
 </body>
 </html>
