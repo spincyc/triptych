@@ -13,7 +13,7 @@ Last reconciled: 2026-12-12.
 <!-- promised-deliverable: claude-es-pc-s02-advent-year-b-2026-12-06 -->
 <!-- promised-deliverable: site-languages-es-us-switch-2026-12-12 -->
 
-**In progress: authorized; seeding, on `feature/spanish`.** On 2026-12-12 the
+**In progress: structure on `main`; studies running on their branches.** On 2026-12-12 the
 maintainer asked for Spanish-language editions of the Novus Ordo proper-study
 documents for the First and Second Sundays of Advent, and for a site-wide
 language switch in the upper-right corner with Planned tags for Spanish
@@ -27,9 +27,13 @@ leaf's research supplies leads only; every document is written natively in
 Spanish with the English section architecture; no Spanish *Misal* or
 *Leccionario* text is reproduced; Scripture is quoted from Torres Amat (1884).
 A native Spanish-speaking priest reviews on the published site; there is no
-approval gate. Publication to `main` is not yet authorized. The two runs are
-driven on local branches `feature/spanish-s01` and `feature/spanish-s02` and
-merged back into `feature/spanish`.
+approval gate. Later that day the maintainer authorized publishing the structure to `main`, so
+that other providers can start their Spanish editions. The structure covers
+the language table, the es-US edition-locale with Claude's registry and the
+rights record, Torres Amat, `proper-study` v22, and the site language switch
+with its Spanish chrome pages. The two Claude leaves are not yet authorized for
+`main`. Their runs are driven on local branches `feature/spanish-s01` and
+`feature/spanish-s02` and merged back into `feature/spanish`.
 
 ## GPT Christmas seasonal handbooks, 2026-12-11
 

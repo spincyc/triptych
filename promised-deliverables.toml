@@ -69,7 +69,7 @@ state = "in_progress"
 [[deliverables]]
 id = "site-languages-es-us-switch-2026-12-12"
 owner = "PROJECT-WORK.md"
-promise = "Give the public site a site-wide English/Spanish language switch in the upper-right header, Spanish (es-US) chrome pages that mirror the English pages' layout, and a Planned tag wherever no Spanish edition exists yet, checked by an executable parity check, on the feature branch; publication to main awaits the maintainer's separate authorization."
+promise = "Give the public site a site-wide English/Spanish language switch in the upper-right header, Spanish (es-US) chrome pages that mirror the English pages' layout, and a Planned tag wherever no Spanish edition exists yet, checked by an executable parity check, and publish it to main, which the maintainer authorized on 2026-12-12 together with the rest of the Spanish structure."
 state = "in_progress"
 
   [[deliverables.requirements]]
@@ -89,7 +89,7 @@ state = "in_progress"
 
   [[deliverables.requirements]]
   id = "site-languages-main-and-pages"
-  criterion = "After the maintainer authorizes publication, the switch reaches origin/main once the deploy gates pass locally and the Pages run succeeds."
+  criterion = "The switch reaches origin/main once the deploy gates pass locally, and the Pages run succeeds."
   status = "open"
   evidence = ["PROJECT-WORK.md"]
 

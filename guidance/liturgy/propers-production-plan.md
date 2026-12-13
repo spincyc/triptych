@@ -483,6 +483,20 @@ nothing else.
 - Authorized 2026-12-12: provider `claude`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b`.
 - Authorized 2026-12-12: provider `claude`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b`.
 
+Later on 12 December 2026 the maintainer authorized publishing the Spanish
+structure to `main`, so that other providers can begin their own Spanish
+editions from it. The structure is:
+- the language table `release/site-languages.toml`;
+- the es-US edition-locale with Claude's registry and the rights record;
+- the Torres Amat Bible;
+- `proper-study` version 22;
+- the site language switch with its Spanish chrome pages and planned tags.
+
+It does not publish the two Claude Spanish leaves; their runs continue on
+their own branches. It authorizes no other provider's identity. Another
+provider's Spanish edition needs its own exact authorization line and its own
+es-US registry, as Claude's does.
+
 ### Reference-only publication scope
 
 An additional authorization here replaces full appointed-text reproduction
