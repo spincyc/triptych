@@ -1,0 +1,175 @@
+# El rito romano de 1962 {#the-1962-roman-rite}
+
+[Volver a Liturgia](liturgy.md)
+
+Aquí se estudian el Misal y el Breviario de 1962. Esta Misa se conoce también como *Misa tradicional en latín* o *Forma extraordinaria*. Sigan la genealogía histórica de esta edición y sus comparaciones textuales en Previsto · **[Los libros eucarísticos a lo largo de la historia (Missale Romanum de 1962)](../../history/?view=timeline)**, o suscríbanse a Previsto · [calendarios litúrgicos anuales de 12 meses (.ics, 2026-2036)](../../liturgy/calendars/index.html).
+
+[Obras básicas y de referencia](#core-and-reference-works) ·
+[Manuales de los tiempos litúrgicos](#seasonal-handbooks) ·
+[Guías para monaguillos](#altar-server-guides) ·
+[Diccionarios ilustrados del presbiterio](#sanctuary-pictorial-dictionaries) ·
+[Calendario de los propios dominicales](#sunday-propers-calendar) ·
+[Otras Misas](#other-masses)
+
+## Obras básicas y de referencia {#core-and-reference-works}
+
+| Publicación | ChatGPT | Claude | Gemini | Enfoque |
+| --- | --- | --- | --- | --- |
+| **El Ordinario y el orden de la Misa** | Previsto · [en inglés](../../web/gpt/liturgy/roman-rite/1962/ordinary/00-ordinary-of-the-mass.html) | Previsto · [en inglés](../../web/claude/liturgy/roman-rite/1962/ordinary/00-ordinary-of-the-mass.html) | — | Textos fijos, secuencia ritual y exposición teológica. |
+| **Cómo se compone la Misa** | Previsto · [en inglés](../../web/gpt/liturgy/roman-rite/1962/reference/assembling-the-mass.html) | Previsto · [en inglés](../../web/claude/liturgy/roman-rite/1962/reference/assembling-the-mass.html) | Previsto · [en inglés](../../web/gemini/liturgy/roman-rite/1962/reference/assembling-the-mass.html) | Calendario, precedencia, clases de Misas, formularios y conmemoraciones. |
+| **El calendario romano de 1962** | Previsto · [en inglés](../../web/gpt/liturgy/roman-rite/1962/reference/liturgical-calendar.html) | Previsto · [en inglés](../../web/claude/liturgy/roman-rite/1962/reference/liturgical-calendar.html) | — | Historia de su elaboración e inventarios recurrentes completos, universal y de los Estados Unidos. |
+
+<a id="seasonal-primers"></a>
+
+## Manuales de los tiempos litúrgicos {#seasonal-handbooks}
+
+| Tiempo y comienzo | ChatGPT | Claude | Gemini | Enfoque |
+| --- | --- | --- | --- | --- |
+| **Adviento**<br>I Vísperas del Primer Domingo de Adviento | Previsto · [Adviento: en vela, a la espera de Cristo](../../web/gpt/liturgy/roman-rite/1962/seasons/advent.html) | Previsto · [Adviento: introducción al tiempo de la venida del Señor](../../web/claude/liturgy/roman-rite/1962/seasons/advent.html) | Previsto · [Vivir el Adviento: guía para el rito romano de 1962](../../web/gemini/liturgy/roman-rite/1962/seasons/advent.html) | La Misa, las Horas y la oración diaria hasta la Nochebuena. |
+| **Navidad**<br>I Vísperas de la Natividad | Previsto | Previsto · [Navidad: introducción a los doce días del nacimiento del Señor](../../web/claude/liturgy/roman-rite/1962/seasons/christmas.html) | Previsto · [Vivir la Navidad: guía para el rito romano de 1962](../../web/gemini/liturgy/roman-rite/1962/seasons/christmas.html) | Las tres Misas de Navidad y los santos de la octava. |
+| **Epifanía**<br>I Vísperas de la Epifanía | Previsto | Previsto | Previsto | Los Magos, el bautismo de Cristo y las bodas de Caná. |
+| **Tiempo después de Epifanía**<br>14 de enero | Previsto | Previsto | Previsto | Los Evangelios dominicales antes de Septuagésima. |
+| **Septuagésima**<br>I Vísperas del Domingo de Septuagésima | Previsto | Previsto | Previsto | Tres domingos de preparación para la Cuaresma. |
+| **Cuaresma**<br>Maitines del Miércoles de Ceniza | Previsto | Previsto | Previsto | El ayuno y la preparación para el bautismo. |
+| **Tiempo de Pasión**<br>I Vísperas del Domingo de Pasión | Previsto | Previsto | Previsto | La Pasión, la Semana Santa y el Sagrado Triduo. |
+| **Pascua**<br>Misa de la Vigilia Pascual | Previsto | Previsto | Previsto | El bautismo, la octava y las apariciones de Cristo resucitado. |
+| **Tiempo de la Ascensión**<br>I Vísperas de la Ascensión | Previsto | Previsto | Previsto | El regreso de Cristo al Padre y la espera de Pentecostés. |
+| **Octava de Pentecostés**<br>Misa de la Vigilia de Pentecostés | Previsto | Previsto | Previsto | El don del Espíritu Santo y las Témporas. |
+| **Tiempo después de Pentecostés**<br>I Vísperas del Domingo de la Santísima Trinidad | Previsto | Previsto | Previsto | Los Evangelios dominicales y los domingos después de Epifanía que se reanudan. |
+
+El comienzo y el final de cada tiempo siguen las [Rúbricas generales, nn. 71-77](https://archive.org/download/sim_acta-apostolicae-sedis_1960-08-15_52_10/sim_acta-apostolicae-sedis_1960-08-15_52_10.pdf#page=19).
+
+## Guías para monaguillos {#altar-server-guides}
+
+| Forma | ChatGPT | Claude | Gemini | Ideal para |
+| --- | --- | --- | --- | --- |
+| **Cuadernillo infantil de la Misa rezada** | Previsto · [Cuadernillo](../../pdf/gpt/liturgy/roman-rite/1962/reference/altar-server-guides/01-low-mass.pdf) · Previsto · [Manual del instructor](../../pdf/gpt/liturgy/roman-rite/1962/reference/altar-server-guides/01-low-mass-trainer-manual.pdf) · Previsto · [Tarjetas didácticas](../../pdf/gpt/liturgy/roman-rite/1962/reference/altar-server-guides/01-low-mass-flash-cards.pdf) | — | Previsto · [Cuadernillo](../../pdf/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/01-low-mass.pdf) · Previsto · [Manual del instructor](../../pdf/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/01-low-mass-trainer-manual.pdf) · Previsto · [Tarjetas didácticas](../../pdf/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/01-low-mass-flash-cards.pdf) | De 8 a 10 años; recorrido para dos monaguillos, notas para el instructor y tarjetas de respuestas. |
+| **Servir en la Misa cantada** | Previsto · [Cuadernillo](../../pdf/gpt/liturgy/roman-rite/1962/reference/altar-server-guides/02-missa-cantata.pdf) · Previsto · [Tarjetas de indicaciones](../../pdf/gpt/liturgy/roman-rite/1962/reference/altar-server-guides/02-missa-cantata-cue-cards.pdf) | — | Previsto · [Cuadernillo](../../pdf/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/02-missa-cantata.pdf) · Previsto · [Tarjetas de indicaciones](../../pdf/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/02-missa-cantata-cue-cards.pdf) | De 8 a 14 años; práctica de las funciones y cronología para el instructor. |
+| **Servir en la Misa solemne** | Previsto · [Cuadernillo](../../pdf/gpt/liturgy/roman-rite/1962/reference/altar-server-guides/03-solemn-mass.pdf) · Previsto · [Tarjetas de indicaciones](../../pdf/gpt/liturgy/roman-rite/1962/reference/altar-server-guides/03-solemn-mass-cue-cards.pdf) | — | Previsto · [Cuadernillo](../../pdf/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/03-solemn-mass.pdf) · Previsto · [Tarjetas de indicaciones](../../pdf/gemini/liturgy/roman-rite/1962/reference/altar-server-guides/03-solemn-mass-cue-cards.pdf) | De 8 a 14 años; práctica de las funciones y cronología para el instructor. |
+
+## Diccionarios ilustrados del presbiterio {#sanctuary-pictorial-dictionaries}
+
+Previsto · [Explorar imágenes y definiciones](../../library/sanctuary-picture-dictionary.html)
+
+| Edición | ChatGPT | Claude | Gemini | Enfoque |
+| --- | --- | --- | --- | --- |
+| **Diccionario completo** | Previsto · [en inglés](../../pdf/gpt/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/comprehensive.pdf) | — | Previsto · [en inglés](../../pdf/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/comprehensive.pdf) | Inventario común y delimitación histórica. |
+| **Monaguillo** | Previsto · [en inglés](../../pdf/gpt/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/altar-server.pdf) | — | Previsto · [en inglés](../../pdf/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/altar-server.pdf) | Reconocimiento, cercanía y manejo. |
+| **Sacristán** | Previsto · [en inglés](../../pdf/gpt/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/sacristan.pdf) | — | Previsto · [en inglés](../../pdf/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/sacristan.pdf) | Preparación, colocación y almacenamiento. |
+| **Maestro de ceremonias e instructor** | Previsto · [en inglés](../../pdf/gpt/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/mc-trainer.pdf) | — | Previsto · [en inglés](../../pdf/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/mc-trainer.pdf) | Funciones, entregas de objetos y relaciones ceremoniales. |
+| **Público general** | Previsto · [en inglés](../../pdf/gpt/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/general-reader.pdf) | — | Previsto · [en inglés](../../pdf/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/general-reader.pdf) | Identidad, simbolismo, vigencia y época. |
+| **Ceremonias pontificales** | Previsto · [en inglés](../../pdf/gpt/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/pontifical-ceremonies.pdf) | — | Previsto · [en inglés](../../pdf/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/pontifical-ceremonies.pdf) | Vestiduras, insignias, mobiliario y ministros. |
+
+## Calendario de los propios dominicales {#sunday-propers-calendar}
+
+La fila 16 remite al Quinto Domingo después de Epifanía reanudado, por sus oraciones,
+Epístola y Evangelio comunes. Sus cantos provienen del Vigésimo Tercer Domingo después de
+Pentecostés. La guía de invierno está prevista. [Misal de 1962, RGMR 298](https://www.clerus.org/bibliaclerusonline/fr/irt.htm)
+
+*Manual de Adviento* · Previsto · [ChatGPT](../../web/gpt/liturgy/roman-rite/1962/seasons/advent.html) · Previsto · [Claude](../../web/claude/liturgy/roman-rite/1962/seasons/advent.html) · Previsto · [Gemini](../../web/gemini/liturgy/roman-rite/1962/seasons/advent.html)<br>*Manual de Navidad* · Previsto · [Claude](../../web/claude/liturgy/roman-rite/1962/seasons/christmas.html) · Previsto · [Gemini](../../web/gemini/liturgy/roman-rite/1962/seasons/christmas.html)
+
+| ID | Domingo | ChatGPT | Claude | Gemini |
+| ---: | --- | --- | --- | --- |
+| 01 | **Primer Domingo de Adviento** | Previsto · [en inglés](../../web/gpt/liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent.html) | Previsto · [en inglés](../../web/claude/liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent.html) | Previsto · [en inglés](../../web/gemini/liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent.html) |
+| 02 | **Segundo Domingo de Adviento** | Previsto · [en inglés](../../web/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent.html) | Previsto · [en inglés](../../web/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent.html) | Previsto · [en inglés](../../web/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent.html) |
+| 03 | **Tercer Domingo de Adviento** | Previsto · [en inglés](../../web/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent.html) | Previsto · [en inglés](../../web/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent.html) | Previsto · [en inglés](../../web/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent.html) |
+| 04 | **Cuarto Domingo de Adviento** | Previsto · [en inglés](../../web/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent.html) | Previsto · [en inglés](../../web/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent.html) | Previsto |
+| 05 | **Vigilia de la Natividad del Señor (24 de diciembre)** | Previsto | Previsto | Previsto |
+| 06 | **Natividad del Señor (25 de diciembre)** | Previsto | Previsto | Previsto |
+| 07 | **Domingo dentro de la Octava de la Natividad** | Previsto | Previsto | Previsto |
+| 08 | **Octava de la Natividad (1 de enero)** | Previsto | Previsto | Previsto |
+| 09 | **Santísimo Nombre de Jesús** | Previsto | Previsto | Previsto |
+| 10 | **Epifanía del Señor** | Previsto | Previsto | Previsto |
+| 11 | **Sagrada Familia (Primer Domingo después de Epifanía)** | Previsto | Previsto | Previsto |
+| 12 | **Bautismo del Señor (13 de enero)** | Previsto | Previsto | Previsto |
+| 13 | **Segundo Domingo después de Epifanía** † | Previsto | Previsto | Previsto |
+| 14 | **Tercer Domingo después de Epifanía** † | Previsto | Previsto | Previsto |
+| 15 | **Cuarto Domingo después de Epifanía** † | Previsto | Previsto | Previsto |
+| 16 | **Quinto Domingo después de Epifanía** † | Lecturas comunes, en el formulario reanudado: Previsto · [en inglés](../../web/gpt/liturgy/roman-rite/1962/propers/temporal/66-resumed-fifth-after-epiphany.html) | Previsto | Previsto |
+| 17 | **Sexto Domingo después de Epifanía** † | Previsto | Previsto | Previsto |
+| 18 | **Domingo de Septuagésima** | Previsto | Previsto | Previsto |
+| 19 | **Domingo de Sexagésima** | Previsto | Previsto | Previsto |
+| 20 | **Domingo de Quincuagésima** | Previsto | Previsto | Previsto |
+| 21 | **Primer Domingo de Cuaresma** | Previsto | Previsto | Previsto |
+| 22 | **Segundo Domingo de Cuaresma** | Previsto | Previsto | Previsto |
+| 23 | **Tercer Domingo de Cuaresma** | Previsto | Previsto | Previsto |
+| 24 | **Cuarto Domingo de Cuaresma** | Previsto | Previsto | Previsto |
+| 25 | **Primer Domingo de Pasión (Domingo de Pasión)** | Previsto | Previsto | Previsto |
+| 26 | **Segundo Domingo de Pasión (Domingo de Ramos)** | Previsto | Previsto | Previsto |
+| 27 | **Misa de la Cena del Señor** | Previsto | Previsto | Previsto |
+| 28 | **Solemne acción litúrgica de la Pasión y Muerte del Señor** | Previsto | Previsto | Previsto |
+| 29 | **Vigilia Pascual** | Previsto | Previsto | Previsto |
+| 30 | **Domingo de Pascua** | Previsto | Previsto | Previsto |
+| 31 | **Domingo *in albis* (Primer Domingo después de Pascua)** | Previsto | Previsto | Previsto |
+| 32 | **Segundo Domingo después de Pascua** | Previsto | Previsto | Previsto |
+| 33 | **Tercer Domingo después de Pascua** | Previsto | Previsto | Previsto |
+| 34 | **Cuarto Domingo después de Pascua** | Previsto | Previsto | Previsto |
+| 35 | **Quinto Domingo después de Pascua** | Previsto | Previsto | Previsto |
+| 36 | **Ascensión del Señor** | Previsto | Previsto | Previsto |
+| 37 | **Domingo después de la Ascensión** | Previsto | Previsto | Previsto |
+| 38 | **Domingo de Pentecostés** | Previsto | Previsto | Previsto |
+| 39 | **Domingo de la Santísima Trinidad** | Previsto · [en inglés](../../pdf/gpt/liturgy/roman-rite/1962/propers/temporal/39-trinity-sunday.pdf) | Previsto | Previsto |
+| 40 | **Corpus Christi** | Previsto | Previsto | Previsto |
+| 41 | **Segundo Domingo después de Pentecostés** | Previsto · [en inglés](../../pdf/gpt/liturgy/roman-rite/1962/propers/temporal/41-second-after-pentecost.pdf) | Previsto | Previsto |
+| 42 | **Sacratísimo Corazón de Jesús** | Previsto | Previsto | Previsto |
+| 43 | **Tercer Domingo después de Pentecostés** | Previsto · [en inglés](../../web/gpt/liturgy/roman-rite/1962/propers/temporal/43-third-after-pentecost.html) | Previsto | Previsto |
+| 44 | **Cuarto Domingo después de Pentecostés** | Previsto · [en inglés](../../web/gpt/liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost.html) | Previsto | Previsto |
+| 45 | **Quinto Domingo después de Pentecostés** | Previsto · [en inglés](../../pdf/gpt/liturgy/roman-rite/1962/propers/temporal/45-fifth-after-pentecost.pdf) | Previsto | Previsto |
+| 46 | **Sexto Domingo después de Pentecostés** | Previsto · [en inglés](../../pdf/gpt/liturgy/roman-rite/1962/propers/temporal/46-sixth-after-pentecost.pdf) | Previsto | Previsto |
+| 47 | **Séptimo Domingo después de Pentecostés** | Previsto · [en inglés](../../pdf/gpt/liturgy/roman-rite/1962/propers/temporal/47-seventh-after-pentecost.pdf) | Previsto | Previsto |
+| 48 | **Octavo Domingo después de Pentecostés** | Previsto · [en inglés](../../pdf/gpt/liturgy/roman-rite/1962/propers/temporal/48-eighth-after-pentecost.pdf) | Previsto · [en inglés](../../web/claude/liturgy/roman-rite/1962/propers/temporal/48-eighth-after-pentecost.html) | Previsto |
+| 49 | **Noveno Domingo después de Pentecostés** | Previsto · [en inglés](../../web/gpt/liturgy/roman-rite/1962/propers/temporal/49-ninth-after-pentecost.html) | Previsto · [en inglés](../../web/claude/liturgy/roman-rite/1962/propers/temporal/49-ninth-after-pentecost.html) | Previsto |
+| 50 | **Décimo Domingo después de Pentecostés** | Previsto · [en inglés](../../web/gpt/liturgy/roman-rite/1962/propers/temporal/50-tenth-after-pentecost.html) | Previsto | Previsto |
+| 51 | **Undécimo Domingo después de Pentecostés** | Previsto · [en inglés](../../web/gpt/liturgy/roman-rite/1962/propers/temporal/51-eleventh-after-pentecost.html) | Previsto · [en inglés](../../web/claude/liturgy/roman-rite/1962/propers/temporal/51-eleventh-after-pentecost.html) | Previsto |
+| 52 | **Duodécimo Domingo después de Pentecostés** | Previsto · [en inglés](../../web/gpt/liturgy/roman-rite/1962/propers/temporal/52-twelfth-after-pentecost.html) | Previsto · [en inglés](../../web/claude/liturgy/roman-rite/1962/propers/temporal/52-twelfth-after-pentecost.html) | Previsto |
+| 53 | **Decimotercer Domingo después de Pentecostés** | Previsto · [en inglés](../../web/gpt/liturgy/roman-rite/1962/propers/temporal/53-thirteenth-after-pentecost.html) | Previsto · [en inglés](../../web/claude/liturgy/roman-rite/1962/propers/temporal/53-thirteenth-after-pentecost.html) | Previsto |
+| 54 | **Decimocuarto Domingo después de Pentecostés** | Previsto · [en inglés](../../web/gpt/liturgy/roman-rite/1962/propers/temporal/54-fourteenth-after-pentecost.html) | Previsto | Previsto |
+| 55 | **Decimoquinto Domingo después de Pentecostés** | Previsto · [en inglés](../../web/gpt/liturgy/roman-rite/1962/propers/temporal/55-fifteenth-after-pentecost.html) | Previsto · [en inglés](../../web/claude/liturgy/roman-rite/1962/propers/temporal/55-fifteenth-after-pentecost.html) | Previsto |
+| 56 | **Decimosexto Domingo después de Pentecostés** | Previsto · [en inglés](../../web/gpt/liturgy/roman-rite/1962/propers/temporal/56-sixteenth-after-pentecost.html) | Previsto · [en inglés](../../web/claude/liturgy/roman-rite/1962/propers/temporal/56-sixteenth-after-pentecost.html) | Previsto |
+| 57 | **Decimoséptimo Domingo después de Pentecostés** | Previsto · [en inglés](../../web/gpt/liturgy/roman-rite/1962/propers/temporal/57-seventeenth-after-pentecost.html) | Previsto · [en inglés](../../web/claude/liturgy/roman-rite/1962/propers/temporal/57-seventeenth-after-pentecost.html) | Previsto |
+| 58 | **Decimoctavo Domingo después de Pentecostés** | Previsto | Previsto · [en inglés](../../web/claude/liturgy/roman-rite/1962/propers/temporal/58-eighteenth-after-pentecost.html) | Previsto |
+| 59 | **Decimonoveno Domingo después de Pentecostés** | Previsto · [en inglés](../../web/gpt/liturgy/roman-rite/1962/propers/temporal/59-nineteenth-after-pentecost.html) | Previsto · [en inglés](../../web/claude/liturgy/roman-rite/1962/propers/temporal/59-nineteenth-after-pentecost.html) | Previsto |
+| 60 | **Vigésimo Domingo después de Pentecostés** | Previsto · [en inglés](../../web/gpt/liturgy/roman-rite/1962/propers/temporal/60-twentieth-after-pentecost.html) | Previsto · [en inglés](../../web/claude/liturgy/roman-rite/1962/propers/temporal/60-twentieth-after-pentecost.html) | Previsto |
+| 61 | **Vigésimo Primer Domingo después de Pentecostés** | Previsto · [en inglés](../../web/gpt/liturgy/roman-rite/1962/propers/temporal/61-twenty-first-after-pentecost.html) | Previsto · [en inglés](../../web/claude/liturgy/roman-rite/1962/propers/temporal/61-twenty-first-after-pentecost.html) | Previsto |
+| 62 | **Vigésimo Segundo Domingo después de Pentecostés** | Previsto | Previsto | Previsto |
+| 63 | **Vigésimo Tercer Domingo después de Pentecostés** | Previsto | Previsto | Previsto |
+| 68 | **Vigésimo Cuarto y Último Domingo después de Pentecostés** † | Previsto · [en inglés](../../web/gpt/liturgy/roman-rite/1962/propers/temporal/68-twenty-fourth-and-last-after-pentecost.html) | Previsto · [en inglés](../../web/claude/liturgy/roman-rite/1962/propers/temporal/68-twenty-fourth-after-pentecost.html) | Previsto |
+
+*Para los cuatro últimos domingos del año:*
+[Los novísimos](faith.md#the-four-last-things) §<br>
+ChatGPT: Previsto · [La muerte](../../web/gpt/articles/faith/four-last-things-01-death.html) · Previsto · [El juicio](../../web/gpt/articles/faith/four-last-things-02-judgment.html) · Previsto · [El infierno](../../web/gpt/articles/faith/four-last-things-03-hell.html) · Previsto · [El cielo](../../web/gpt/articles/faith/four-last-things-04-heaven.html)<br>
+Claude: Previsto · [La muerte](../../web/claude/articles/faith/four-last-things-01-death.html) · Previsto · [El juicio](../../web/claude/articles/faith/four-last-things-02-judgment.html) · Previsto · [El infierno](../../web/claude/articles/faith/four-last-things-03-hell.html) · Previsto · [El cielo](../../web/claude/articles/faith/four-last-things-04-heaven.html)<br>
+Gemini: Previsto · [La muerte](../../web/gemini/articles/faith/four-last-things-01-death.html) · Previsto · [El juicio](../../web/gemini/articles/faith/four-last-things-02-judgment.html) · Previsto · [El infierno](../../web/gemini/articles/faith/four-last-things-03-hell.html) · Previsto · [El cielo](../../web/gemini/articles/faith/four-last-things-04-heaven.html)
+
+† Estos domingos cambian cada año según la fecha de Pascua. De la fecha de Pascua dependen cuántos domingos después de Epifanía se celebran antes de Septuagésima y cuántos de los omitidos se reanudan después de Pentecostés, antes del último domingo después de Pentecostés.
+
+§ La Iglesia ora por los difuntos al comenzar noviembre. El último domingo después de
+Pentecostés mira hacia el fin del mundo (Mateo 24, 15-35), y el Adviento se abre
+con la venida gloriosa de Cristo
+(Lucas 21, 25-33). Tradicionalmente, los predicadores tomaban los novísimos como temas
+para los domingos de Adviento.
+
+### Domingos después de Epifanía que se reanudan {#resumed-sundays-after-the-epiphany}
+
+| ID | Domingo | ChatGPT | Claude | Gemini |
+| ---: | --- | --- | --- | --- |
+| 64 | **Tercer Domingo después de Epifanía, reanudado** ‡ | Previsto | Previsto | Previsto |
+| 65 | **Cuarto Domingo después de Epifanía, reanudado** ‡ | Previsto | Previsto | Previsto |
+| 66 | **Quinto Domingo después de Epifanía, reanudado** ‡ | Previsto · [en inglés](../../web/gpt/liturgy/roman-rite/1962/propers/temporal/66-resumed-fifth-after-epiphany.html) | Previsto · [en inglés](../../web/claude/liturgy/roman-rite/1962/propers/temporal/66-resumed-fifth-after-epiphany.html) | Previsto |
+| 67 | **Sexto Domingo después de Epifanía, reanudado** ‡ | Previsto · [en inglés](../../web/gpt/liturgy/roman-rite/1962/propers/temporal/67-resumed-sixth-after-epiphany.html) | Previsto · [en inglés](../../web/claude/liturgy/roman-rite/1962/propers/temporal/67-resumed-sixth-after-epiphany.html) | Previsto |
+
+‡ Un domingo reanudado solo se celebra en los años con más de veinticuatro domingos después de Pentecostés, lo cual depende de la fecha de Pascua: los domingos adicionales antes del último domingo después de Pentecostés retoman los domingos después de Epifanía que la Septuagésima desplazó. Conserva las oraciones, la Epístola y el Evangelio del domingo que reanuda, pero canta el Introito, el Gradual, el Aleluya, el Ofertorio y la Comunión del Vigésimo Tercer Domingo después de Pentecostés, y pertenece al tiempo después de Pentecostés.
+
+### Fiestas que reemplazan un domingo {#feasts-replacing-a-sunday}
+
+| ID | Celebración | ChatGPT | Claude | Gemini |
+| ---: | --- | --- | --- | --- |
+| F01 | **Cristo Rey (último domingo de octubre)** | Previsto · [en inglés](../../web/gpt/liturgy/roman-rite/1962/propers/temporal/f01-christ-the-king.html) | Previsto · [en inglés](../../web/claude/liturgy/roman-rite/1962/propers/temporal/f01-christ-the-king.html) | Previsto |
+| F02 | **Todos los Santos (1 de noviembre)** | Previsto · [en inglés](../../web/gpt/liturgy/roman-rite/1962/propers/temporal/f02-all-saints.html) | Previsto · [en inglés](../../web/claude/liturgy/roman-rite/1962/propers/temporal/f02-all-saints.html) | Previsto |
+| F03 | **Inmaculada Concepción (8 de diciembre)** | Previsto | Previsto · [en inglés](../../web/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception.html) | Previsto · [en inglés](../../web/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception.html) |
+
+## Otras Misas {#other-masses}
+
+| ID | Celebración | ChatGPT | Claude | Gemini |
+| --- | --- | --- | --- | --- |
+| M01 | **La Misa nupcial** | Previsto · [en inglés](../../pdf/gpt/liturgy/roman-rite/1962/propers/ritual/m01-nuptial-mass.pdf) | — | — |

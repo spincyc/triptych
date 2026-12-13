@@ -451,15 +451,18 @@ class PublicAlphaTest(unittest.TestCase):
         self.assertIn('class="triptych-divider" aria-hidden="true"', layout)
         self.assertNotIn("℣", layout)
         self.assertNotIn("℟", layout)
-        self.assertIn(">About</a>", layout)
-        self.assertIn(">Feedback</a>", layout)
+        # The chrome's words are the site's language tables
+        # (release/site-languages.toml); the layout names them by role.
+        english = load_tool().site_strings("en-US")
+        self.assertIn(">{{NAV_ABOUT}}</a>", layout)
+        self.assertIn(">{{NAV_FEEDBACK}}</a>", layout)
+        self.assertEqual((english["nav_about"], english["nav_feedback"]), ("About", "Feedback"))
         # The library is the landing page now; a separate Library entry would be a
         # second name for Home.
         self.assertNotIn(">Library</a>", layout)
-        self.assertIn(
-            "AI Driven Studies in Catholic Faith, Worship, and Law",
-            layout,
-        )
+        self.assertEqual(english["nav_home"], "Home")
+        self.assertIn("<span>{{TAGLINE}}</span>", layout)
+        self.assertEqual(english["tagline"], "AI Driven Studies in Catholic Faith, Worship, and Law")
         self.assertNotIn("Faith · Worship · Law", layout)
         self.assertNotIn("Browse the library", layout)
         self.assertNotIn("Give feedback", layout)
