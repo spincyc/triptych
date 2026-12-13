@@ -653,6 +653,11 @@ and no other guidance restates them:
   (`release_catalog` in `scripts/_document_schema.py`). A catalog never owns another
   language's publication; a Spanish mirror's `Previsto · [en inglés](…)` link
   is a cross-language reference and counts as no one's home.
+- For the 1962 books and theology, the English path has no edition-locale.
+  The language table's `unqualified_collections` entries place `es-us/` just
+  below `liturgy/roman-rite/1962/` or `theology/`. Keep the remaining path,
+  including any companion suffix. The two languages share calendar identities
+  and have distinct manuscripts, source records and review histories.
 - Browser apps (`liturgy/`, `scripture/`, `catena/`, `history/`, `law/`,
   `texts/`, `sources/`, `encyclicals/`, the calendars), `docs/`, `LICENSE`
   and `THIRD_PARTY.md` are not mirrored. A mirror lists them under their

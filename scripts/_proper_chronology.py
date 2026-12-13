@@ -53,6 +53,7 @@ from typing import NamedTuple
 import _calendars
 import _canon
 import _chronology
+import _site_languages
 from _loci import range_to_loci
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -539,7 +540,8 @@ def formulary_state(document: str) -> tuple[str, str]:
 
 def identity_prefix(document: str) -> str:
     """The catalog identity a leaf id claims, e.g. `54`."""
-    if not document.startswith("liturgy/roman-rite/1962/propers/") or any(
+    identity = _site_languages.collection_identity(document)
+    if not identity.startswith("liturgy/roman-rite/1962/propers/") or any(
         part in {"", ".", ".."} for part in document.split("/")
     ):
         raise ChronologyWiringError(f"{document!r} does not name a supported proper family")

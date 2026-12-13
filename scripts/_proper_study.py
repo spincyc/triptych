@@ -197,9 +197,11 @@ def architecture_parity(root: Path, provider: str, document: str) -> None:
 
 
 def identity(root: Path, document: str) -> str:
+    import _site_languages
+
     if any(part in {".", "..", ""} for part in document.split("/")):
         raise ValueError("document must be a canonical relative leaf id")
-    if document.startswith("liturgy/roman-rite/1962/propers/"):
+    if _site_languages.collection_identity(document, language_root(root)).startswith("liturgy/roman-rite/1962/propers/"):
         run(root, sys.executable, str(root / "tools/check-proper-identity"),
             "--document", document)
         return catalog_prefix(root, document) + "library/traditional-latin-mass.md"

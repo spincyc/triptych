@@ -1,6 +1,32 @@
 schema_version = 1
 
 [[deliverables]]
+id = "gpt-es-advent-library-2026-12-13"
+owner = "PROJECT-WORK.md"
+promise = "Prepare GPT U.S. Spanish Advent studies, seasonal handbooks and sacramental references and independently review language support and deployment on the feature branch."
+state = "in_progress"
+
+  [[deliverables.requirements]]
+  id = "gpt-es-advent-studies"
+  criterion = "All four 1962 Advent Sundays and all four U.S. Year B Sundays have Spanish expansive studies, concise studies and homilies with evidence and reviews."
+  status = "open"
+
+  [[deliverables.requirements]]
+  id = "gpt-es-seasons"
+  criterion = "Both forms have Spanish Advent and Christmas handbooks including the Advent primer material, daily guidance and sources."
+  status = "open"
+
+  [[deliverables.requirements]]
+  id = "gpt-es-sacraments"
+  criterion = "The Spanish sacramental treatise and its companion share the seven summaries and comparative material."
+  status = "open"
+
+  [[deliverables.requirements]]
+  id = "gpt-es-integration"
+  criterion = "Check Spanish catalog ownership, reader conversion, language switching, desktop and mobile layout parity and the Pages deployment path, with independent findings in the project register."
+  status = "open"
+
+[[deliverables]]
 id = "claude-es-pc-s01-advent-year-b-2026-11-29"
 owner = "PROJECT-WORK.md"
 promise = "Complete the Claude U.S. Spanish (es-US) postconciliar First Sunday of Advent, Year B (pc-s01) proper-study workflow for Sunday 29 November 2026: produce the Spanish expansive study, concise study and homily, written natively in Spanish with the English counterpart's section architecture, with independent cold reviews and their web readers, on the feature branch; publication to main awaits the maintainer's separate authorization."

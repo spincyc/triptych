@@ -5,7 +5,37 @@ This is Triptych's provider-neutral operational memory. Read it together with
 handoff, and before reporting completion. “Published,” “built,” “committed,”
 “pushed,” “review copy,” and “complete” are different states.
 
-Last reconciled: 2026-12-12.
+Last reconciled: 2026-12-13.
+
+## GPT studies in U.S. Spanish and site review, 13 December 2026
+
+<!-- promised-deliverable: gpt-es-advent-library-2026-12-13 -->
+
+**In progress.** The requested scope is Sundays I–IV of Advent in 1962
+and U.S. Year B, the treatise on the seven sacraments and its companion,
+the Advent primer and the Advent and Christmas handbooks for both forms.
+The 1962 Advent handbook is the volume formerly called the primer. Preserve
+its introduction for newcomers. Review the language setup, deployment,
+integration and layout parity independently. The target is the local
+feature branch. No change to the publication status of the Claude editions
+is implied.
+
+At `e2d2f466b6`, a cold review of the 19 language pairs found matching
+page hierarchies and table layouts. The baseline had no Spanish publications
+to test. On the first such entries the publisher missed links beginning
+with `../../web/` and `../../print/`, so ownership and filtering both
+failed. The corrected recognizer, full treatment identities and prefixed
+shelf checks cover these cases. The reader data and the document catalog
+also need the language record in their reproducible inputs.
+
+Separate findings for the existing site remain open. The saved-position
+helper in `src/web/browser/shared/catalogue-navigation.js` recognizes
+English referrers only. On a direct visit from a Spanish shelf it loses
+the stored scroll position. In `tools/public-alpha`, the description for
+link previews falls back to English on the Spanish Catholic exorcism,
+curriculum, formation and Mariology shelves. The relative language link
+on the 404 page can resolve under a missing nested directory. The browser
+apps and native print controls retain their existing language scope.
 
 ## Claude U.S. Spanish First and Second Sundays of Advent, Year B, and the site language switch
 

@@ -298,8 +298,8 @@ def _owner(root: Path, provider: str, leaf: str) -> Path:
         position = leaf.find(boundary)
         if position >= 0:
             return base / leaf[:position + len(boundary)]
-    if leaf == "theology/sacraments-at-a-glance":
-        return base / "theology/sacraments"
+    if leaf.startswith("theology/") and leaf.endswith("/sacraments-at-a-glance"):
+        return base / leaf.removesuffix("-at-a-glance")
     if leaf.startswith("devotions/novenas/") and leaf.endswith("-daily-prayer"):
         return base / leaf.removesuffix("-daily-prayer")
     return base / leaf

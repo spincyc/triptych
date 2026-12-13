@@ -73,6 +73,20 @@ class RecordTest(unittest.TestCase):
         self.assertEqual(languages.counterpart(EN_LEAF + "-synthesis", "es-US"), ES_LEAF + "-synthesis")
         self.assertEqual(languages.counterpart(ES_LEAF, "en-US"), EN_LEAF)
 
+    def test_a_language_marker_keeps_the_unqualified_english_identity(self):
+        for base, work in (
+            ("liturgy/roman-rite/1962", "propers/temporal/01-first-sunday-of-advent-homily"),
+            ("liturgy/roman-rite/1962", "seasons/christmas"),
+            ("theology", "sacraments-at-a-glance"),
+        ):
+            english, spanish = f"{base}/{work}", f"{base}/es-us/{work}"
+            self.assertEqual(languages.publication_language(spanish), "es-US")
+            self.assertEqual(languages.counterpart(english, "es-US"), spanish)
+            self.assertEqual(languages.counterpart(spanish, "en-US"), english)
+            self.assertEqual(languages.collection_identity(spanish), english)
+        self.assertEqual(languages.publication_language("articles/faith/es-us/example"), "en-US")
+        self.assertEqual(languages.collection_identity(ES_LEAF), ES_LEAF)
+
 
 class RecordValidationTest(unittest.TestCase):
     def record(self, mutate) -> Path:
@@ -180,6 +194,16 @@ class ParityTest(unittest.TestCase):
         site.spanish(f"Año B: [Estudio completo](../../web/claude/{ES_LEAF}.html)")
         publications = {("claude", ES_LEAF): {"catalog": "es/library/liturgy.md"}}
         self.assertEqual(site.errors(publications), [])
+
+    def test_each_treatment_on_a_prefixed_record_needs_its_own_link(self):
+        site = FixtureSite(self)
+        site.spanish(f"Año B: [Síntesis](../../web/claude/{ES_LEAF}-synthesis.html)")
+        publications = {("claude", ES_LEAF + suffix): {"catalog": "es/library/liturgy.md"}
+                        for suffix in ("", "-synthesis", "-homily")}
+        self.assertEqual(site.errors(publications), [
+            f"claude:{ES_LEAF}: not listed on its catalog es/library/liturgy.md",
+            f"claude:{ES_LEAF}-homily: not listed on its catalog es/library/liturgy.md",
+        ])
 
     def test_an_unlisted_spanish_publication_fails(self):
         site = FixtureSite(self)
@@ -309,6 +333,29 @@ class PublisherTest(unittest.TestCase):
         self.assertEqual(self.tool.PAGE_MAP["es/README.md"], "es/index.html")
         self.assertEqual(self.tool.PAGE_MAP["es/library/novus-ordo-liturgy.md"], "es/library/novus-ordo-liturgy.html")
         self.assertEqual([language.tag for language in self.tool.published_languages()], ["en-US", "es-US"])
+
+    def test_a_prefixed_catalog_owns_and_filters_each_spanish_treatment(self):
+        from unittest import mock
+        site = FixtureSite(self)
+        page = "es/library/liturgy.md"
+        keys = [("claude", ES_LEAF + suffix) for suffix in ("", "-synthesis", "-homily")]
+        site.spanish(" · ".join(f"[Leer](../../web/{p}/{leaf}.html)" for p, leaf in keys))
+        with mock.patch.object(self.tool, "ROOT", site.root):
+            homes, *_ = self.tool.catalog_occurrences("gpt", ["gpt", "claude"])
+        for key in keys:
+            self.assertEqual(homes[key], [page])
+        self.assertEqual(homes["gpt", EN_LEAF], ["library/liturgy.md"])
+        text = (site.root / page).read_text()
+        filtered = self.tool.filter_catalog(page, text, set(keys[:2]))
+        self.assertIn(ES_LEAF + "-synthesis.html", filtered)
+        self.assertNotIn(ES_LEAF + "-homily.html", filtered)
+        self.assertEqual(self.tool.source_catalog_ids("[PDF](../../print/gpt/theology/es-us/sacraments.html)"),
+                         [("gpt", "theology/es-us/sacraments")])
+
+    def test_a_duplicate_fallback_does_not_leave_a_second_planned_badge(self):
+        first = "Previsto · [Tratado](../../web/gemini/theology/sacraments.html)"
+        cell = first + " · Previsto · " + self.tool.CATALOGUE_DUPLICATE
+        self.assertEqual(self.tool.collapse_catalogue_cell(cell, "es-US"), first)
 
     def test_chrome_pages_switch_to_their_mirrors(self):
         english = self.switch("README.md", "index.html")

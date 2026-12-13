@@ -46,6 +46,13 @@ language = "es-US"
 # that one edition is translated from the other.
 counterpart = "roman-missal-third-edition-en-us-2011"
 
+# These collections have one underlying edition in both languages. English
+# has no locale segment, so insert this one just below the collection root.
+[[edition_locales]]
+id = "es-us"
+language = "es-US"
+unqualified_collections = ["liturgy/roman-rite/1962", "theology"]
+
 # ---------------------------------------------------------------------------
 # The site's chrome strings, one table per language. Every key of the default
 # language's table must be present in every other table and no other key;
