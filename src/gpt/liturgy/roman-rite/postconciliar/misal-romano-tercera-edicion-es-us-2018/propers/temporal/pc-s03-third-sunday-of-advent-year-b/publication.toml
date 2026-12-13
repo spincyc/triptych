@@ -1,0 +1,57 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[[structure]]
+role = "chronology-inputs"
+source = "research/chronology-inputs.toml"
+
+[document]
+type = "proper-study-v1"
+title = 'III Domingo de Adviento'
+source-line = 'Misal Romano, tercera edición --- Estados Unidos, año B'
+running-head = 'III Domingo de Adviento, año B'
+
+[document.main]
+pdftitle = 'III Domingo de Adviento, año B. Una voz junto al río y una ciudad de fiesta'
+pdfsubject = 'Estudio completo de la Misa del 13 de diciembre de 2026 en Estados Unidos'
+subtitle = 'Una voz junto al río y una ciudad de fiesta'
+occasion-line = 'Estudio completo --- 13 de diciembre de 2026'
+front = 'none'
+body = [
+  { component = 'opening' },
+  { component = 'study-map' },
+  { component = 'texts' },
+  { component = 'treatment' },
+  { component = 'witness-to-the-light' },
+  { component = 'clothed-in-salvation' },
+  { component = 'comparison' },
+]
+apparatus = [{ component = 'apparatus' }]
+
+[document.synthesis]
+pdftitle = 'III Domingo de Adviento, año B. ¿Quién reconoce al que ya llegó?'
+pdfsubject = 'Síntesis de la Misa del 13 de diciembre de 2026 en Estados Unidos'
+subtitle = '¿Quién reconoce al que ya llegó?'
+occasion-line = 'Síntesis --- 13 de diciembre de 2026'
+opening = [
+  { component = 'concise-inventory' },
+  { component = 'concise-overview' },
+]
+body = [
+  { component = 'concise-themes' },
+  { component = 'concise-commentary' },
+  { component = 'concise-apparatus' },
+]
+
+[document.homily]
+pdftitle = 'III Domingo de Adviento, año B. El que está entre ustedes'
+pdfsubject = 'Homilía de la Misa del 13 de diciembre de 2026 en Estados Unidos'
+subtitle = 'El que está entre ustedes'
+occasion-line = 'Homilía --- 13 de diciembre de 2026'
+homily = [{ component = 'spoken' }]
+apparatus = [{ component = 'homily-notes' }]

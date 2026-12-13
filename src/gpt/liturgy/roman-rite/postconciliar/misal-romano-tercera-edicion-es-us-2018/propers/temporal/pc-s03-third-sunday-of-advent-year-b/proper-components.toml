@@ -1,0 +1,187 @@
+schema = 2
+appointed_text_completeness = "rights-limited"
+presentation_contract = "interpretive-pagination-v1"
+chronology_presentation = "orientation-v4"
+format_contract = "propers-format-v1"
+authority_contract = "authority-standing-v1"
+element_keys = ["entrance", "collect", "first-reading", "psalm", "second-reading", "acclamation", "gospel", "offerings", "preface", "communion", "after-communion", "advent-blessing"]
+
+[presentation]
+inventory = "concise-inventory"
+overview = "concise-overview"
+chronology = "concise-chronology"
+themes = "concise-themes"
+commentary = "concise-commentary"
+
+[[components]]
+key = "opening"
+path = "sections/00-apertura.tex"
+kind = "front-matter"
+modes = ["research"]
+element_keys = ["entrance", "collect", "first-reading", "psalm", "second-reading", "acclamation", "gospel", "offerings", "preface", "communion", "after-communion", "advent-blessing"]
+depends_on = []
+references = []
+
+[[components]]
+key = "study-map"
+path = "sections/01-mapa.tex"
+kind = "front-matter"
+modes = ["research"]
+element_keys = ["entrance", "collect", "first-reading", "psalm", "second-reading", "acclamation", "gospel", "offerings", "preface", "communion", "after-communion", "advent-blessing"]
+depends_on = []
+references = []
+
+[[components]]
+key = "texts"
+path = "sections/20-textos.tex"
+kind = "appointed-text"
+modes = ["research"]
+element_keys = ["entrance", "collect", "first-reading", "psalm", "second-reading", "acclamation", "gospel", "offerings", "preface", "communion", "after-communion", "advent-blessing"]
+depends_on = []
+references = ["research/source-bindings.toml"]
+
+[[components]]
+key = "treatment"
+path = "sections/10-lecturas.tex"
+kind = "proper-treatment"
+modes = ["research"]
+element_keys = ["entrance", "collect", "first-reading", "psalm", "second-reading", "acclamation", "gospel", "offerings", "preface", "communion", "after-communion", "advent-blessing"]
+depends_on = []
+references = ["research/scope.md", "research/source-bindings.toml"]
+
+[[components]]
+key = "witness-to-the-light"
+path = "sections/30-testigo.tex"
+kind = "interpretive-lane"
+modes = ["research"]
+element_keys = ["entrance", "collect", "first-reading", "psalm", "second-reading", "acclamation", "gospel", "offerings", "preface", "communion", "after-communion", "advent-blessing"]
+depends_on = []
+references = ["research/interpretations.md"]
+
+[[components]]
+key = "clothed-in-salvation"
+path = "sections/40-vestiduras.tex"
+kind = "interpretive-lane"
+modes = ["research"]
+element_keys = ["entrance", "collect", "first-reading", "psalm", "second-reading", "acclamation", "gospel", "offerings", "preface", "communion", "after-communion", "advent-blessing"]
+depends_on = []
+references = ["research/interpretations.md"]
+
+[[components]]
+key = "comparison"
+path = "sections/50-encuentro.tex"
+kind = "front-matter"
+modes = ["research"]
+element_keys = ["entrance", "collect", "first-reading", "psalm", "second-reading", "acclamation", "gospel", "offerings", "preface", "communion", "after-communion", "advent-blessing"]
+depends_on = []
+references = []
+
+[[components]]
+key = "chronology"
+path = "generated/scriptural-date-location.tex"
+kind = "terminal-apparatus"
+modes = ["research"]
+element_keys = ["entrance", "collect", "first-reading", "psalm", "second-reading", "acclamation", "gospel", "offerings", "preface", "communion", "after-communion", "advent-blessing"]
+depends_on = []
+references = ["research/chronology-annotations.tex", "research/chronology-table.tex"]
+
+[[components]]
+key = "apparatus"
+path = "sections/90-fuentes.tex"
+kind = "terminal-apparatus"
+modes = ["research"]
+element_keys = []
+depends_on = []
+references = ["research/scope.md"]
+
+[[components]]
+key = "concise-inventory"
+path = "sections/sintesis-01-propios.tex"
+kind = "front-matter"
+modes = ["synthesis"]
+element_keys = ["entrance", "collect", "first-reading", "psalm", "second-reading", "acclamation", "gospel", "offerings", "preface", "communion", "after-communion", "advent-blessing"]
+depends_on = []
+references = []
+
+[[components]]
+key = "concise-overview"
+path = "sections/sintesis-02-sentidos.tex"
+kind = "front-matter"
+modes = ["synthesis"]
+element_keys = ["entrance", "collect", "first-reading", "psalm", "second-reading", "acclamation", "gospel", "offerings", "preface", "communion", "after-communion", "advent-blessing"]
+depends_on = []
+references = []
+
+[[components]]
+key = "concise-chronology"
+path = "generated/scriptural-date-location-page.tex"
+kind = "front-matter"
+modes = ["synthesis"]
+element_keys = ["entrance", "collect", "first-reading", "psalm", "second-reading", "acclamation", "gospel", "offerings", "preface", "communion", "after-communion", "advent-blessing"]
+depends_on = []
+references = ["research/chronology-annotations.tex", "research/chronology-table.tex"]
+
+[[components]]
+key = "concise-themes"
+path = "sections/sintesis-04-temas.tex"
+kind = "front-matter"
+modes = ["synthesis"]
+element_keys = ["entrance", "collect", "first-reading", "psalm", "second-reading", "acclamation", "gospel", "offerings", "preface", "communion", "after-communion", "advent-blessing"]
+depends_on = []
+references = []
+
+[[components]]
+key = "concise-commentary"
+path = "sections/sintesis-05-comentario.tex"
+kind = "integrated-commentary"
+modes = ["synthesis"]
+element_keys = ["entrance", "collect", "first-reading", "psalm", "second-reading", "acclamation", "gospel", "offerings", "preface", "communion", "after-communion", "advent-blessing"]
+depends_on = []
+references = ["research/interpretations.md"]
+
+[[components]]
+key = "concise-apparatus"
+path = "sections/sintesis-90-fuentes.tex"
+kind = "terminal-apparatus"
+modes = ["synthesis"]
+element_keys = []
+depends_on = []
+references = []
+
+[[components]]
+key = "spoken"
+path = "sections/homilia-10-predicacion.tex"
+kind = "homily"
+modes = ["homily"]
+element_keys = ["entrance", "collect", "first-reading", "psalm", "second-reading", "acclamation", "gospel", "offerings", "preface", "communion", "after-communion", "advent-blessing"]
+depends_on = []
+references = ["research/interpretations.md"]
+
+[[components]]
+key = "homily-notes"
+path = "sections/homilia-90-nota.tex"
+kind = "terminal-apparatus"
+modes = ["homily"]
+element_keys = []
+depends_on = []
+references = []
+
+[[lanes]]
+key = "witness-to-the-light"
+title = "El hombre que vio amanecer"
+authors = ["Augustine of Hippo", "Thomas Aquinas", "Ambrose of Milan"]
+carrying_authors = ["Augustine of Hippo", "Thomas Aquinas"]
+sources = ["research/interpretations.md", "research/scope.md", "research/source-bindings.toml"]
+component_keys = ["witness-to-the-light"]
+element_keys = ["entrance", "collect", "first-reading", "psalm", "second-reading", "acclamation", "gospel", "offerings", "preface", "communion", "after-communion", "advent-blessing"]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+
+[[lanes]]
+key = "clothed-in-salvation"
+title = "La ropa que se pone Sion"
+authors = ["Jerome", "Thomas Aquinas", "Ambrose of Milan"]
+carrying_authors = ["Jerome", "Thomas Aquinas"]
+sources = ["research/interpretations.md", "research/scope.md", "research/source-bindings.toml"]
+component_keys = ["clothed-in-salvation"]
+element_keys = ["entrance", "collect", "first-reading", "psalm", "second-reading", "acclamation", "gospel", "offerings", "preface", "communion", "after-communion", "advent-blessing"]
+senses = ["literal", "allegorical", "moral", "anagogical"]

@@ -1,0 +1,9 @@
+# Composición de PC-S03-B
+
+El [inventario litúrgico](../instance/manifest.md) da la secuencia y los límites. Los elementos del Misal tienen como única fuente el [formulario común](../../shared/formularies/pc-s03-third-sunday-of-advent/propers/verified.md). Las [opciones](../research/context.md) distinguen el Gradual de las lecturas de la Misa. No se ha documentado la elección local de cantos.
+
+Comprobación del 13 de diciembre de 2026. La [página de los obispos](https://bible.usccb.org/es/bible/lecturas/121326.cfm) identifica la fecha y asigna el número 8 a las lecturas de ese día. Queda por comprobar la numeración del Leccionario mexicano impreso. La advertencia editorial reserva los derechos a la Comisión Episcopal de Pastoral Litúrgica mexicana y avisa que el texto del salmo puede variar entre parroquias. Aquí solo se consignan referencias, sin reproducción ni reconstrucción de la redacción litúrgica.
+
+La rúbrica española de la primera lectura imprime Is 61, 1-2. 10-11. El texto se detiene en el año de gracia antes de retomar el v. 10. La cifra 2a del calendario delimita esa primera cláusula. Queda fuera la segunda mitad sobre el día de la venganza. En el cántico se omiten los vv. 51-52 y 55. La respuesta remite a Is 61, 10b, aunque el cuerpo procede de Lc 1. El aleluya remite únicamente a Is 61, 1. Lc 4, 18 es contexto, sin segunda cita en la página española. El prólogo y el interrogatorio de Juan son dos segmentos. El v. 29 pertenece a la continuación, fuera de la selección.
+
+La transcripción de estudio pertenece a la Biblia de Félix Torres Amat, Barcelona, Montaner y Simón, 1883–1884, de dominio público en los Estados Unidos, edición electrónica de Emendatio bajo CC0. Se conservan las grafías de los versículos. Los rótulos indican los cortes. El control de las citas bíblicas se encuentra en [las fichas de citas](../research/renderings.toml).

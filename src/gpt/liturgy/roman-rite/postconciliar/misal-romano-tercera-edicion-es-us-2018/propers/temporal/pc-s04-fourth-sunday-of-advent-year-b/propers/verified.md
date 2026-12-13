@@ -1,0 +1,9 @@
+# Composición de PC-S04-B
+
+El [inventario litúrgico](../instance/manifest.md) da la secuencia y los límites. Los elementos del Misal tienen como única fuente el [formulario común](../../shared/formularies/pc-s04-fourth-sunday-of-advent/propers/verified.md). Las [opciones](../research/context.md) distinguen el Gradual de las lecturas de la Misa. No se ha documentado la elección local de cantos.
+
+Comprobación del 13 de diciembre de 2026. La [página de los obispos](https://bible.usccb.org/es/bible/lecturas/122026.cfm) identifica la fecha y asigna el número 11 a las lecturas de ese día. Queda por comprobar la numeración del Leccionario mexicano impreso. La advertencia editorial reserva los derechos a la Comisión Episcopal de Pastoral Litúrgica mexicana y avisa que el texto del salmo puede variar entre parroquias. Aquí solo se consignan referencias, sin reproducción ni reconstrucción de la redacción litúrgica.
+
+En 2 Sam 7 se omiten, entre otros, el v. 13 sobre el templo y la segunda mitad del v. 14 sobre la corrección del hijo. El salmo emplea numeración de la Vulgata 88, hebrea 89. La respuesta se inspira en 2a. En Lc 1, 26-38 la página española abre con la misión del ángel. Torres Amat hace explícito al comienzo el mes del embarazo de Isabel y añade una explicación en futuro en el v. 34. La aclamación recoge el consentimiento de María, no el saludo. El Gradual romano, p. 35, interrumpe el v. 21 del Sal 144 (145) después del nombre santo.
+
+La transcripción de estudio pertenece a la Biblia de Félix Torres Amat, Barcelona, Montaner y Simón, 1883–1884, de dominio público en los Estados Unidos, edición electrónica de Emendatio bajo CC0. Se conservan las grafías de los versículos. Los rótulos indican los cortes. El control de las citas bíblicas se encuentra en [las fichas de citas](../research/renderings.toml).
