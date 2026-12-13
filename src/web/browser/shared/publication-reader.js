@@ -2,6 +2,24 @@
 (function () {
   'use strict';
   const installations = new WeakMap();
+  // The reader's words in the default language. A reader in another language
+  // carries its own in `data-reader-strings` (scripts/_publication_reader.py,
+  // SCRIPT_STRINGS; release/site-languages.toml owns every language's words).
+  const ENGLISH = {
+    unavailable: 'That document is unavailable. Choose another document.',
+    sectionLink: 'Section link',
+    selectAndCopy: 'Select and copy the section link.',
+    copied: 'Section link copied.'
+  };
+
+  function readerStrings(root) {
+    const declared = root.getAttribute('data-reader-strings');
+    if (!declared) return ENGLISH;
+    try {
+      const words = JSON.parse(declared);
+      return Object.keys(ENGLISH).every((key) => typeof words[key] === 'string' && words[key]) ? words : ENGLISH;
+    } catch (_) { return ENGLISH; }
+  }
 
   function localDocument(value, base) {
     try {
@@ -24,6 +42,7 @@
     if (installations.has(root)) return installations.get(root);
     const content = root.querySelector('[data-reader-content]');
     if (!content) return null;
+    const words = readerStrings(root);
     const toc = root.querySelector('[data-reader-toc]');
     const toolbar = root.querySelector('.publication-reader__toolbar');
     const selector = root.querySelector('[data-reader-document-select]');
@@ -141,7 +160,7 @@
         const address = option && !option.disabled && option.value &&
           Array.from(selector.options).includes(option) && localDocument(option.value, location.href);
         if (address) location.assign(address.href);
-        else if (status) status.textContent = 'That document is unavailable. Choose another document.';
+        else if (status) status.textContent = words.unavailable;
       });
       const field = selector.closest('.publication-reader__document');
       if (field) field.hidden = false;
@@ -151,7 +170,7 @@
       if (!shareField) {
         const label = document.createElement('label');
         label.className = 'publication-reader__share-field';
-        label.appendChild(document.createTextNode('Section link'));
+        label.appendChild(document.createTextNode(words.sectionLink));
         shareField = document.createElement('input');
         shareField.type = 'url';
         shareField.readOnly = true;
@@ -162,7 +181,7 @@
       shareField.parentElement.hidden = false;
       shareField.focus({preventScroll: true});
       shareField.select();
-      if (status) status.textContent = 'Select and copy the section link.';
+      if (status) status.textContent = words.selectAndCopy;
     }
 
     if (copy) {
@@ -174,7 +193,7 @@
           if (!navigator.clipboard || !navigator.clipboard.writeText) throw new Error('Clipboard unavailable');
           await navigator.clipboard.writeText(address);
           if (shareField) shareField.parentElement.hidden = true;
-          if (status) status.textContent = 'Section link copied.';
+          if (status) status.textContent = words.copied;
         } catch (_) { showShareField(address); }
       });
     }

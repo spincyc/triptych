@@ -7,9 +7,13 @@ from __future__ import annotations
 
 from html import escape
 from html.parser import HTMLParser
+import json
 import posixpath
 import re
 from urllib.parse import quote
+
+import _site_chrome
+import _site_languages
 
 
 SEASONAL_ORDER_1962 = (
@@ -77,15 +81,61 @@ CORE_REFERENCE_KINDS = {
     "calendar-reference": 2,
 }
 LONG_TOC_THRESHOLD = 40
+# The reader's own words in the default language. Every language's words are
+# `reader_*` and `treatment_*` in release/site-languages.toml; these are the
+# English table's values, kept here so an English reader needs no lookup, and
+# tools/tests/test_site_languages.py holds the two equal.
+ENGLISH = {
+    "treatment_synthesis": "Synthesis",
+    "treatment_homily": "Homily",
+    "treatment_full_study_guide": "Full Study Guide",
+    "treatment_full_text": "Full Text",
+    "reader_previous": "Previous",
+    "reader_next": "Next",
+    "reader_previous_celebration": "Previous celebration",
+    "reader_next_celebration": "Next celebration",
+    "reader_previous_document": "Previous document",
+    "reader_next_document": "Next document",
+    "reader_select_celebration": "Sunday / celebration",
+    "reader_select_document": "Document",
+    "reader_copy_section_link": "Copy section link",
+    "reader_progress": "Reading progress",
+    "reader_contents": "Contents",
+    "reader_document_sections": "Document sections",
+    "reader_treatments": "Treatments",
+    "reader_subsections_of": "Subsections of {label}",
+    "reader_document": "Document",
+    "reader_unavailable": "That document is unavailable. Choose another document.",
+    "reader_section_link": "Section link",
+    "reader_select_and_copy": "Select and copy the section link.",
+    "reader_section_link_copied": "Section link copied.",
+}
+# The strings publication-reader.js shows, under the names it reads them by
+# from `data-reader-strings` (a non-default language's reader only).
+SCRIPT_STRINGS = {
+    "unavailable": "reader_unavailable",
+    "sectionLink": "reader_section_link",
+    "selectAndCopy": "reader_select_and_copy",
+    "copied": "reader_section_link_copied",
+}
 
 
-def treatment_label(role: str, kind: str) -> str:
+def language_strings(leaf: str) -> dict | None:
+    """The reader strings of a leaf's language, or None for the default language."""
+    tag = _site_languages.publication_language(leaf)
+    if tag == _site_languages.default_language().tag:
+        return None
+    return _site_chrome.strings(tag)
+
+
+def treatment_label(role: str, kind: str, strings: dict | None = None) -> str:
+    words = strings or ENGLISH
     if role == "synthesis":
-        return "Synthesis"
+        return words["treatment_synthesis"]
     if role == "homily":
-        return "Homily"
+        return words["treatment_homily"]
     if role == "canonical":
-        return "Full Study Guide" if kind.startswith("proper-") else "Full Text"
+        return words["treatment_full_study_guide"] if kind.startswith("proper-") else words["treatment_full_text"]
     return role.replace("-", " ").replace("_", " ").title()
 
 
@@ -178,7 +228,7 @@ def contexts(records: dict, admitted: set, products: dict, routes: set) -> dict:
         product = products.get(f"publication:{provider}/{leaf}", {})
         group["outputs"].append({
             "key": key, "role": output["role"], "href": target,
-            "label": treatment_label(output["role"], record["kind"]),
+            "label": treatment_label(output["role"], record["kind"], language_strings(leaf)),
             "title": product.get("title") or leaf.rsplit("/", 1)[-1].replace("-", " ").title(),
         })
     priority = {"canonical": 0, "synthesis": 1, "homily": 2}
@@ -240,7 +290,7 @@ class _Sections(HTMLParser):
                 break
 
 
-def _render_toc_items(sections: list[tuple[int, str, str]]) -> str:
+def _render_toc_items(sections: list[tuple[int, str, str]], words: dict = ENGLISH) -> str:
     def item_link(identifier: str, label: str) -> str:
         return '<a data-reader-section href="#' + escape(quote(identifier, safe=''), quote=True) + '">' + escape(label) + '</a>'
 
@@ -278,7 +328,7 @@ def _render_toc_items(sections: list[tuple[int, str, str]]) -> str:
         else:
             nested = ''.join(flat_item(child_level, child_id, child_label)
                              for child_level, child_id, child_label in children)
-            summary_label = escape("Subsections of " + label, quote=True)
+            summary_label = escape(words["reader_subsections_of"].replace("{label}", label), quote=True)
             items.append(
                 '<li class="publication-reader__section-level-2 publication-reader__toc-chapter">'
                 + item_link(identifier, label)
@@ -290,7 +340,7 @@ def _render_toc_items(sections: list[tuple[int, str, str]]) -> str:
     return ''.join(items)
 
 
-def wrap(content: str, context: dict, route: str, action: str = "") -> str:
+def wrap(content: str, context: dict, route: str, action: str = "", strings: dict | None = None) -> str:
     """Surround the exact source rendering with static, accessible navigation.
 
     The toolbar is one line: previous, the document selector and next, then
@@ -299,7 +349,12 @@ def wrap(content: str, context: dict, route: str, action: str = "") -> str:
     (`_native_print.reader_action_link`); it leads those actions, before Copy
     section link. Previous and Next show a short word; their accessible names
     keep the full phrase, and the selector's name is its `aria-label`.
+
+    `strings` is the page language's string table when that is not the
+    default language; the reader's words then come from it, and the script's
+    words travel in `data-reader-strings`.
     """
+    words = strings or ENGLISH
     def link(target):
         return escape(posixpath.relpath(target, posixpath.dirname(route) or "."), quote=True)
 
@@ -309,18 +364,18 @@ def wrap(content: str, context: dict, route: str, action: str = "") -> str:
     choices = context["choices"]
     position = next(index for index, row in enumerate(choices) if row["owner"] == context["owner"])
     browse = []
-    for index, direction in ((position - 1, "Previous"), (position + 1, "Next")):
+    for index, direction in ((position - 1, "previous"), (position + 1, "next")):
         if 0 <= index < len(choices):
             choice = choices[index]
             suffix = f" — {choice['label']}" if choice["fallback"] else ""
-            text = direction + (" celebration" if proper else " document")
+            text = words[f"reader_{direction}_" + ("celebration" if proper else "document")]
             browse.append((direction, '<a class="publication-reader__adjacent" rel="' +
-                           ("prev" if direction == "Previous" else "next") + '" href="' + link(choice["href"]) +
+                           ("prev" if direction == "previous" else "next") + '" href="' + link(choice["href"]) +
                            '" title="' + escape(choice["title"] + suffix, quote=True) + '" aria-label="' +
                            escape(text + suffix, quote=True) + '"><span class="publication-reader__adjacent-label">' +
-                           escape(direction) + '</span></a>'))
-    before = next((markup for direction, markup in browse if direction == "Previous"), '')
-    after = next((markup for direction, markup in browse if direction == "Next"), '')
+                           escape(words["reader_" + direction]) + '</span></a>'))
+    before = next((markup for direction, markup in browse if direction == "previous"), '')
+    after = next((markup for direction, markup in browse if direction == "next"), '')
     selector = ''
     if len(choices) > 1:
         shared_prefix = _shared_colon_prefix([choice["title"] for choice in choices])
@@ -332,7 +387,7 @@ def wrap(content: str, context: dict, route: str, action: str = "") -> str:
             option_label = display_title + (" — " + choice["label"] if choice["fallback"] else '')
             title_attr = ' title="' + escape(full_label, quote=True) + '"' if shared_prefix else ''
             options.append('<option value="' + link(choice["href"]) + '"' + title_attr + selected + '>' + escape(option_label) + '</option>')
-        selector_label = "Sunday / celebration" if proper else "Document"
+        selector_label = escape(words["reader_select_celebration"] if proper else words["reader_select_document"], quote=True)
         selector = ('<label class="publication-reader__document" hidden>'
                     '<span class="publication-reader__field-name">' + selector_label + '</span>'
                     '<select data-reader-document-select aria-label="' + selector_label + '">' + ''.join(options) + '</select></label>')
@@ -347,13 +402,13 @@ def wrap(content: str, context: dict, route: str, action: str = "") -> str:
 
     browse_markup = '<div class="publication-reader__browse">' + before + selector + after + '</div>' if (before or selector or after) else ''
     copy_button = ('' if thin_print else
-                   '<button type="button" class="page-action page-action--copy" data-reader-copy-link hidden>Copy section link</button>')
+                   '<button type="button" class="page-action page-action--copy" data-reader-copy-link hidden>' + escape(words["reader_copy_section_link"]) + '</button>')
     actions_markup = (
         '<div class="publication-reader__actions page-actions">' + action + copy_button
         + '<span data-reader-status role="status" aria-live="polite"></span></div>'
         if (action or copy_button) else ''
     )
-    progress_markup = '' if thin_print else '<progress data-reader-progress max="100" value="0" aria-label="Reading progress"></progress>'
+    progress_markup = '' if thin_print else '<progress data-reader-progress max="100" value="0" aria-label="' + escape(words["reader_progress"], quote=True) + '"></progress>'
     toolbar_markup = (
         '<div class="publication-reader__toolbar">' + browse_markup + actions_markup + progress_markup + '</div>'
         if (browse_markup or actions_markup) else ''
@@ -363,22 +418,27 @@ def wrap(content: str, context: dict, route: str, action: str = "") -> str:
         treatments = ''.join('<a href="' + link(output["href"]) + '"' +
                              (' aria-current="page"' if output["key"] == current["key"] and output["href"] == route else '') + '>' +
                              escape(output["label"]) + '</a>' for output in context["outputs"])
-        treatments_markup = '<nav class="publication-reader__treatments" aria-label="Treatments">' + treatments + '</nav>'
+        treatments_markup = '<nav class="publication-reader__treatments" aria-label="' + escape(words["reader_treatments"], quote=True) + '">' + treatments + '</nav>'
     else:
         treatments_markup = ''
 
     if thin_print:
         toc_markup = ''
     else:
-        contents = _render_toc_items(sections)
+        contents = _render_toc_items(sections, words)
         if not contents:
-            contents = '<li><a data-reader-section href="#' + content_id + '">Document</a></li>'
+            contents = ('<li><a data-reader-section href="#' + content_id + '">'
+                        + escape(words["reader_document"]) + '</a></li>')
         toc_markup = (
-            '<details class="publication-reader__toc" data-reader-toc data-reader-contents open><summary>Contents</summary>'
-            '<nav aria-label="Document sections"><ol>' + contents + '</ol></nav></details>'
+            '<details class="publication-reader__toc" data-reader-toc data-reader-contents open><summary>'
+            + escape(words["reader_contents"]) + '</summary>'
+            '<nav aria-label="' + escape(words["reader_document_sections"], quote=True) + '"><ol>'
+            + contents + '</ol></nav></details>'
         )
+    script_strings = ('' if strings is None else ' data-reader-strings="' + escape(json.dumps(
+        {name: strings[key] for name, key in SCRIPT_STRINGS.items()}, ensure_ascii=False), quote=True) + '"')
     return (
-        '<div class="publication-reader">'
+        '<div class="publication-reader"' + script_strings + '>'
         + toolbar_markup
         + identity_markup
         + treatments_markup

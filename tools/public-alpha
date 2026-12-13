@@ -51,6 +51,9 @@ from _proper_components import (
 )
 
 from _site_identity import SITE_NAME, SITE_ORIGIN  # noqa: E402
+import _site_chrome  # noqa: E402
+import _site_languages  # noqa: E402
+import _site_parity  # noqa: E402
 from _tooling import (  # noqa: E402
     Example,
     examples_live_on_the_verbs,
@@ -439,6 +442,14 @@ PAGE_MAP = {
     "library/traditional-latin-mass.md": "library/traditional-latin-mass.html",
     "release/public-alpha/404.md": "404.html",
 }
+# Every other language's mirrors of the English chrome pages, under that
+# language's prefix (`es/README.md` -> `es/index.html`). Which English pages
+# are mirrored is release/site-languages.toml's `mirrored_pages`; a mirror that
+# is missing fails the parity check and the build (scripts/_site_parity.py).
+PAGE_MAP.update({
+    mirror: _site_languages.language(tag).prefix + PAGE_MAP[source]
+    for mirror, (source, tag) in _site_chrome.mirrored_sources(PAGE_MAP).items()
+})
 FIXED_ARTIFACT_INPUT_PATHS = {
     ".github/scripts/pages-native-reference.py",
     ".github/scripts/verify-native-print.py",
@@ -451,6 +462,10 @@ FIXED_ARTIFACT_INPUT_PATHS = {
     "release/public-alpha/assets/site.css",
     "release/public-alpha/assets/social-card.png",
     "release/public-alpha/assets/icon.png",
+    "release/site-languages.toml",
+    "scripts/_site_languages.py",
+    "scripts/_site_chrome.py",
+    "scripts/_site_parity.py",
     "requirements-public-alpha.txt",
     POSTCONCILIAR_TRANSLATIONS_RELATIVE.as_posix(),
     "tools/public-alpha",
@@ -501,6 +516,174 @@ LICENSE_SOURCE_PATHS = {
 }
 SITE_SOURCE_PATHS = set(PAGE_MAP) | FIXED_ARTIFACT_INPUT_PATHS | LICENSE_SOURCE_PATHS
 WEB_PAGE_RE = re.compile(r"web/([a-z0-9-]+)/(.+)\.html")
+PUBLICATION_PAGE_RE = re.compile(r"(web|print)/([a-z0-9-]+)/(.+)\.html")
+
+
+# ---- Site languages (release/site-languages.toml) --------------------------
+#
+# Every page has one language. A chrome page's is its path prefix (`es/...`
+# is Spanish, anything else English); a publication reader's or print page's
+# is its publication's (`_site_languages.publication_language`). The chrome
+# strings come from that language's table, and the header carries a switch to
+# the page's counterpart in each other language (`language_switch`).
+# guidance/corpus-browser-implementation.md, "Site languages", owns the rules.
+
+def default_language_tag() -> str:
+    return _site_languages.default_language().tag
+
+
+def site_strings(tag: str | None = None) -> dict:
+    try:
+        return _site_chrome.strings(tag or default_language_tag())
+    except (KeyError, ValueError) as exc:
+        raise ReleaseError(f"release/site-languages.toml: {exc}") from exc
+
+
+def english_source(source_relative: str) -> str:
+    """The English chrome source a mirror stands for (itself when it is English)."""
+    english = _site_chrome.unprefixed(source_relative)
+    if english != source_relative and _site_chrome.is_mirrored(english):
+        return english
+    return source_relative
+
+
+def page_language(source_relative: str, output_relative: str) -> str:
+    """The language tag of the page built from these paths."""
+    chrome = _site_chrome.path_language(output_relative)
+    if chrome.prefix:
+        return chrome.tag
+    match = PUBLICATION_PAGE_RE.fullmatch(output_relative)
+    if match:
+        return _site_languages.publication_language(match.group(3))
+    return default_language_tag()
+
+
+def target_language(destination: str) -> str:
+    """The language of the page a site-relative destination opens."""
+    return page_language("", destination)
+
+
+def language_page(destination: str, tag: str) -> str | None:
+    """The built chrome page in language `tag` that stands for `destination`, if any."""
+    candidate = _site_languages.language(tag).prefix + _site_chrome.unprefixed(destination)
+    return candidate if candidate in set(PAGE_MAP.values()) else None
+
+
+def published_languages() -> tuple:
+    """The languages this build publishes: the default and each one with a home page."""
+    pages = set(PAGE_MAP.values())
+    return tuple(language for language in _site_languages.languages()
+                 if language.default or language.prefix + "index.html" in pages)
+
+
+def publication_catalog(key: tuple[str, str], publication: dict) -> object:
+    """The catalog page that lists one publication: its kind's, in its language."""
+    catalog = publication.get("catalog")
+    if not isinstance(catalog, str):
+        return catalog
+    return _site_chrome.catalog_page(key[1], catalog)
+
+
+def planned_tag(tag: str) -> str:
+    """The one planned tag: content language `tag` has no edition of yet."""
+    strings = site_strings(tag)
+    return ('<span class="planned-tag">' + html.escape(strings["planned"], quote=False)
+            + '<span class="planned-tag__note">' + html.escape(strings["planned_note"], quote=False)
+            + "</span></span>")
+
+
+def mark_planned_tags(content: str, tag: str) -> str:
+    """Render each planned token in a chrome page's text as the planned tag."""
+    token = site_strings(tag)["planned"]
+    pattern = re.compile(r"(?<![\w-])" + re.escape(token) + r"(?![\w-])")
+    replacement = planned_tag(tag)
+    # Text between tags only: never an attribute, a code span or a block.
+    parts = re.split(r"(<pre\b.*?</pre>|<code\b.*?</code>|<[^>]+>)", content, flags=re.DOTALL)
+    return "".join(part if index % 2 else pattern.sub(replacement, part)
+                   for index, part in enumerate(parts))
+
+
+HREF_RE = re.compile(r'<a\b([^>]*?)\bhref="([^"]*)"([^>]*)>')
+
+
+def mark_cross_language_links(content: str, output_relative: str, tag: str) -> str:
+    """Give each local link to a page in another language its `hreflang`."""
+    parent = PurePosixPath(output_relative).parent.as_posix()
+    parent = "" if parent == "." else parent
+
+    def mark(match: re.Match[str]) -> str:
+        before, href, after = match.groups()
+        if "hreflang=" in before + after or href.startswith(("#", "//")):
+            return match.group(0)
+        parts = urlsplit(html.unescape(href))
+        if parts.scheme or parts.netloc or not parts.path:
+            return match.group(0)
+        destination = posixpath.normpath(posixpath.join(parent, unquote(parts.path)))
+        if destination.startswith("..") or destination == ".":
+            return match.group(0)
+        if parts.path.endswith("/"):
+            destination += "/index.html"
+        other = target_language(destination)
+        if other == tag:
+            return match.group(0)
+        return f'<a{before}href="{href}" hreflang="{other}"{after}>'
+    return HREF_RE.sub(mark, content)
+
+
+def language_counterpart(source_relative: str, output_relative: str, target, trail) -> tuple[str, bool]:
+    """Where the language switch sends a reader of this page who picks `target`.
+
+    Returns (destination, planned). A chrome page opens its mirror; a
+    publication page opens its counterpart edition when one is published.
+    Otherwise the entry is planned and opens the nearest page in `target` that
+    lists the item: the deepest breadcrumb ancestor with a page in that
+    language, else that language's home page.
+    """
+    match = PUBLICATION_PAGE_RE.fullmatch(output_relative)
+    if match and match.group(2) in _reader_providers():
+        provider, leaf = match.group(2), match.group(3)
+        other = _site_languages.counterpart(leaf, target.tag)
+        if other is not None and other != leaf:
+            context = publication_reader_contexts().get((provider, other))
+            if context is not None:
+                return context["current"]["href"], False
+    elif not match:
+        mirror = language_page(output_relative, target.tag)
+        if mirror is not None and english_source(source_relative) in PAGE_MAP:
+            return mirror, False
+    for _label, destination in reversed(trail):
+        nearest = language_page(destination, target.tag)
+        if nearest is not None:
+            return nearest, True
+    return target.prefix + "index.html", True
+
+
+def language_switch(source_relative: str, output_relative: str, tag: str, trail) -> str:
+    """The header's language switch: works without script, one entry per language."""
+    languages = published_languages()
+    if len(languages) < 2:
+        return ""
+    strings = site_strings(tag)
+    current = next(language for language in languages if language.tag == tag)
+    entries = []
+    for language in languages:
+        name = html.escape(language.name, quote=False)
+        attributes = f' hreflang="{language.tag}" lang="{language.tag}"'
+        if language.tag == tag:
+            href = PurePosixPath(output_relative).name
+            entries.append(f'<li><a href="{html.escape(href, quote=True)}"{attributes} aria-current="true">{name}</a></li>')
+            continue
+        destination, planned = language_counterpart(source_relative, output_relative, language, trail)
+        href = relative_link(output_relative, destination)
+        mark = (" " + planned_tag(language.tag)) if planned else ""
+        entries.append(f'<li><a href="{html.escape(href, quote=True)}"{attributes}>{name}{mark}</a></li>')
+    return (
+        '\n      <details class="language-switch">'
+        '<summary><span class="language-switch__label">'
+        + html.escape(strings["language_switch_label"], quote=False) + ': </span>'
+        + f'<span lang="{tag}">' + html.escape(current.name, quote=False) + '</span></summary>'
+        '<ul class="language-switch__list">' + "".join(entries) + '</ul></details>'
+    )
 
 # Matches any provider edition link; provider membership in the manifest's
 # declared provider set is enforced during validation so that a link to an
@@ -4768,8 +4951,16 @@ def catalog_occurrences(
         tuple[str, list[tuple[str, str]], list[tuple[str, str]]]
     ] = []
     undeclared_provider_references: list[tuple[str, str]] = []
-    for path in sorted((ROOT / "library").glob("*.md")):
+    catalog_paths = list((ROOT / "library").glob("*.md"))
+    for language in _site_chrome.prefixed_languages():
+        catalog_paths += (ROOT / language.prefix / "library").glob("*.md")
+    for path in sorted(catalog_paths):
         relative = path.relative_to(ROOT).as_posix()
+        catalog_language = _site_chrome.path_language(relative).tag
+
+        def own_language(found):
+            return [key for key in found
+                    if _site_languages.publication_language(key[1]) == catalog_language]
         text = path.read_text(encoding="utf-8")
         visible = re.sub(
             r"<!--.*?-->", lambda match: "\n" * match.group(0).count("\n"),
@@ -4786,6 +4977,7 @@ def catalog_occurrences(
                     undeclared_provider_references.append(
                         (relative, f"pdf/{link_provider}/{leaf}.pdf")
                     )
+            ids = own_language(ids)
             marked_ids: list[tuple[str, str]] = []
             source_ids = source_catalog_ids(visible_line)
             for link_provider, leaf in source_ids:
@@ -4793,6 +4985,7 @@ def catalog_occurrences(
                     undeclared_provider_references.append(
                         (relative, f"web/print {link_provider}/{leaf}.html")
                     )
+            source_ids = own_language(source_ids)
             for marked_provider, leaf in CATALOG_PUBLICATION_ID_RE.findall(line):
                 resolved_provider = marked_provider or primary
                 if resolved_provider in provider_set:
@@ -4814,7 +5007,7 @@ def catalog_occurrences(
                 publication = publications.get(key) if publications is not None else None
                 if publication is None:
                     raise ReleaseError(f"{relative}: publication reference names undeclared output {key}")
-                if publication.get("catalog") != relative:
+                if publication_catalog(key, publication) != relative:
                     raise ReleaseError(f"{relative}: publication reference must stay in its owning catalog: {key}")
                 if key not in source_ids:
                     raise ReleaseError(f"{relative}: publication reference requires a visible HTML link on the same row: {key}")
@@ -4967,10 +5160,19 @@ def validate_manifest(
             errors.append(f"{label}: selected output is held, not cleared for publication")
 
         catalog = publication.get("catalog")
-        if not isinstance(catalog, str) or not catalog.startswith("library/") or not catalog.endswith(".md"):
+        # A record names its kind's catalog in its own language: `library/...`
+        # for English, `es/library/...` for Spanish (release_catalog in
+        # scripts/_document_schema.py). A record without the prefix still
+        # resolves to its language's mirror (`publication_catalog`).
+        record_language = _site_chrome.path_language(catalog).tag if isinstance(catalog, str) else None
+        if (not isinstance(catalog, str) or not _site_chrome.unprefixed(catalog).startswith("library/")
+                or not catalog.endswith(".md")):
             errors.append(f"{label}: invalid catalog {catalog!r}")
-        elif not (ROOT / catalog).is_file():
-            errors.append(f"{label}: missing catalog {catalog}")
+        elif record_language not in (default_language_tag(), _site_languages.publication_language(key[1])):
+            errors.append(f"{label}: catalog {catalog} is not in the publication's language "
+                          f"{_site_languages.publication_language(key[1])}")
+        elif not (ROOT / publication_catalog(key, publication)).is_file():
+            errors.append(f"{label}: missing catalog {publication_catalog(key, publication)}")
 
         gates = publication.get("gates")
         if not isinstance(gates, list) or any(not isinstance(gate, str) for gate in gates):
@@ -5034,9 +5236,9 @@ def validate_manifest(
                 errors.append(f"{label}: expected at most one catalog link, found {len(homes)}")
             elif not held and len(homes) != 1:
                 errors.append(f"{label}: expected one catalog link, found {len(homes)}")
-            elif homes and homes[0] != publication.get("catalog"):
+            elif homes and homes[0] != publication_catalog(key, publication):
                 errors.append(
-                    f"{label}: manifest catalog {publication.get('catalog')!r} "
+                    f"{label}: manifest catalog {publication_catalog(key, publication)!r} "
                     f"does not match {homes[0]!r}"
                 )
         if marked_homes:
@@ -5045,9 +5247,9 @@ def validate_manifest(
                     f"{label}: expected at most one marked catalog identity, "
                     f"found {len(marked_homes)}"
                 )
-            elif marked_homes[0] != publication.get("catalog"):
+            elif marked_homes[0] != publication_catalog(key, publication):
                 errors.append(
-                    f"{label}: manifest catalog {publication.get('catalog')!r} "
+                    f"{label}: manifest catalog {publication_catalog(key, publication)!r} "
                     f"does not match marked identity {marked_homes[0]!r}"
                 )
         if publication.get("status") == "hold" and not homes and selected_install:
@@ -5072,6 +5274,7 @@ def validate_manifest(
             f"marked identities {[publication_label(item, primary) for item in source_ids_on_line]!r}"
         )
 
+    errors.extend(_site_parity.parity_errors(ROOT, PAGE_MAP, publications))
     if errors:
         raise ReleaseError("Public-alpha policy check failed:\n- " + "\n- ".join(errors))
     return publications
@@ -5471,6 +5674,7 @@ def filter_catalog(
             for provider, leaf in included_ids
         )
 
+    strings = site_strings(_site_chrome.path_language(source).tag)
     retained: list[str] = []
     any_included = False
     for line in markdown_text.splitlines():
@@ -5489,6 +5693,9 @@ def filter_catalog(
                 line = line.replace("**—**", "—").replace("*—*", "—")
                 # A degraded cell holding a PDF and its Read link keeps one dash.
                 line = re.sub(r"—(?:\s*·\s*—)+", "—", line)
+                # A planned tag whose English edition is not in this build
+                # stands alone.
+                line = re.sub(re.escape(strings["planned"]) + r"\s*·\s*—", strings["planned"], line)
             any_included = True
         elif markers:
             if not all(marker_included(marker) for marker in markers):
@@ -5499,19 +5706,19 @@ def filter_catalog(
     if any_included:
         return "\n".join(retained) + "\n"
 
-    title = next((line for line in markdown_text.splitlines() if line.startswith("# ")), "# Library")
+    title = next((line for line in markdown_text.splitlines() if line.startswith("# ")),
+                 "# " + strings["library"])
     back = next(
         (
             line
             for line in markdown_text.splitlines()
-            if re.match(r"^\[Return to [^\]]+\]\([^)]+\)\s*$", line)
+            if re.match(r"^\[" + re.escape(strings["return_to"]) + r" [^\]]+\]\([^)]+\)\s*$", line)
         ),
-        "[Return to the library](../README.md)",
+        strings["return_to_library"],
     )
     return (
         f"{title}\n\n{back}\n\n"
-        '<p class="empty-shelf">No publications from this section are included in this build. '
-        "The private development library may contain works that are still awaiting release review.</p>\n"
+        '<p class="empty-shelf">' + html.escape(strings["empty_shelf"], quote=False) + "</p>\n"
     )
 
 
@@ -5663,7 +5870,8 @@ def source_to_output(
 
 def is_catalogue_source(source_relative: str) -> bool:
     """The landing page and the library shelves: the site's link tables."""
-    return source_relative == "README.md" or source_relative.startswith("library/")
+    role = english_source(source_relative)
+    return role == "README.md" or role.startswith("library/")
 
 
 # Catalogue link labels that name a format rather than a document. Each is
@@ -5678,7 +5886,7 @@ CATALOGUE_DUPLICATE = "\x00"
 TABLE_CELL_SPLIT_RE = re.compile(r"(?<!\\)\|")
 
 
-def catalogue_document_link(label: str, target: str, rewritten: str) -> str:
+def catalogue_document_link(label: str, target: str, rewritten: str, tag: str | None = None) -> str:
     """One uniform catalogue link to a document's page or direct PDF action.
 
     A proper's outputs are named by their declared role (Full Study Guide,
@@ -5694,17 +5902,24 @@ def catalogue_document_link(label: str, target: str, rewritten: str) -> str:
         key == "print" and value == "1" for key, value in parse_qsl(parsed.query)
     )
     edition = PDF_LINK_RE.search(target) or SOURCE_PUBLICATION_LINK_RE.search(target)
+    tag = tag or default_language_tag()
+    if edition and _site_languages.publication_language(edition.groups()[1]) != tag:
+        # A link to another language's edition (a Spanish catalog's `en inglés`)
+        # keeps the label its page wrote; it is a reference, not a home.
+        return f"[{label}]({rewritten})"
+    strings = site_strings(tag)
     declaration = (publication_source_records().get(edition.groups()[:2])
                    if edition and "/propers/" in target else None)
     if declaration and declaration[0]["kind"].startswith("proper-"):
         from _publication_reader import treatment_label
-        label = treatment_label(declaration[1]["role"], declaration[0]["kind"])
+        label = treatment_label(declaration[1]["role"], declaration[0]["kind"], strings)
     elif label.strip() in CATALOGUE_FORMAT_LABELS:
-        label = ("Generate PDF" if direct_pdf else "Print edition") if print_only else "Read"
-    if print_only and label not in {"Generate PDF", "Print edition"}:
+        label = ((strings["format_generate_pdf"] if direct_pdf else strings["format_print_edition"])
+                 if print_only else strings["format_read"])
+    if print_only and label not in {strings["format_generate_pdf"], strings["format_print_edition"]}:
         # The space sits inside the mark, so the link's underline stops at the
         # label while unstyled text still reads `Booklet PDF` / `Booklet print edition`.
-        suffix = " PDF" if direct_pdf else " print edition"
+        suffix = strings["format_pdf_suffix"] if direct_pdf else strings["format_print_edition_suffix"]
         label += f'<span class="catalogue-format">{suffix}</span>'
     return f"[{label}]({rewritten})"
 
@@ -5723,6 +5938,7 @@ def rewrite_links(
     included_ids: set[tuple[str, str]],
 ) -> str:
     catalogue = is_catalogue_source(source_relative)
+    tag = page_language(source_relative, output_relative)
     output_lines: list[str] = []
     for line in markdown_text.splitlines():
         catalog_entry = bool(
@@ -5752,7 +5968,7 @@ def rewrite_links(
                 if destination in seen:
                     return CATALOGUE_DUPLICATE
                 seen.add(destination)
-                return catalogue_document_link(label, target, rewritten)
+                return catalogue_document_link(label, target, rewritten, tag)
             pdf_link = PDF_LINK_RE.search(target)
             if pdf_link:
                 legacy_proper_labels = {
@@ -5764,7 +5980,7 @@ def rewrite_links(
                                if "/propers/" in target and label in legacy_proper_labels else None)
                 if declaration and declaration[0]["kind"].startswith("proper-"):
                     from _publication_reader import treatment_label
-                    label = treatment_label(declaration[1]["role"], declaration[0]["kind"])
+                    label = treatment_label(declaration[1]["role"], declaration[0]["kind"], site_strings(tag))
                 else:
                     label = re.sub(r"\bPDF\b", "Generate PDF" if native_tex_declared()
                                    else "Print / Save as PDF", label)
@@ -5791,7 +6007,8 @@ def rewrite_links(
     return "\n".join(output_lines) + trailing_newline
 
 
-def remove_private_catalog_columns(markdown_text: str) -> str:
+def remove_private_catalog_columns(markdown_text: str, tag: str | None = None) -> str:
+    private = site_strings(tag)["catalog_headers"]["supporting_records"].casefold()
     lines = markdown_text.splitlines()
     output: list[str] = []
     index = 0
@@ -5815,7 +6032,7 @@ def remove_private_catalog_columns(markdown_text: str) -> str:
         removed = {
             number
             for number, heading in enumerate(header)
-            if heading.casefold() == "supporting records"
+            if heading.casefold() == private
         }
         if not removed:
             output.append(lines[index])
@@ -5838,6 +6055,8 @@ def page_title(markdown_text: str) -> str:
     if not match:
         return "Triptych"
     title = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", match.group(1))
+    # A mirror's heading carries its English anchor (`{#...}`); it is not title text.
+    title = re.sub(r"\s*\{[#:][^}]*\}\s*$", "", title)
     return re.sub(r"[*_`]", "", title)
 
 
@@ -5848,20 +6067,24 @@ LIBRARY_RETURN_PREAMBLE_RE = re.compile(
 
 def page_body_markdown(source_relative: str, markdown_text: str) -> str:
     """Normalize source preambles so the shared layout owns chrome and breadcrumbs."""
-    if source_relative == "README.md":
+    role = english_source(source_relative)
+    strings = site_strings(_site_chrome.path_language(source_relative).tag)
+    if role == "README.md":
         match = re.match(
             r"\A#\s+Triptych\s*\n+"
-            r"\*AI Driven Studies in Catholic Faith, Worship, and Law\*\s*\n+"
+            r"\*" + re.escape(strings["tagline"]) + r"\*\s*\n+"
             r"##\s+(.+?)\s*\n",
             markdown_text,
         )
         if match is None:
             return markdown_text
         return f"# {match.group(1)}\n" + markdown_text[match.end():]
-    if source_relative.startswith("library/"):
+    if role.startswith("library/"):
         # Library shelves keep `[Return to ...]` in raw GitHub Markdown, while
         # the built site renders the shared `<nav class="breadcrumb">` above `<h1>`.
-        return LIBRARY_RETURN_PREAMBLE_RE.sub(r"\1", markdown_text, count=1)
+        preamble = re.compile(LIBRARY_RETURN_PREAMBLE_RE.pattern.replace(
+            "Return to", re.escape(strings["return_to"])))
+        return preamble.sub(r"\1", markdown_text, count=1)
     return markdown_text
 
 
@@ -5872,6 +6095,10 @@ def relative_link(output_relative: str, destination: str) -> str:
 
 def page_classes(source_relative: str, output_relative: str) -> str:
     """Return stable semantic classes for the page's reader-facing purpose."""
+    if english_source(source_relative) != source_relative:
+        # A mirror wears its English page's classes.
+        source_relative = english_source(source_relative)
+        output_relative = _site_chrome.unprefixed(output_relative)
     if output_relative.startswith(("web/", "print/", *SOURCE_READER_SHELVES)):
         kind = "reader"
     elif source_relative == "README.md":
@@ -6056,7 +6283,7 @@ def social_meta(output_relative: str, title: str, description: str) -> str:
         ("og:image", card_url),
         ("og:image:width", str(width)),
         ("og:image:height", str(height)),
-        ("og:image:alt", "Three panels of an open triptych, the site's mark."),
+        ("og:image:alt", site_strings(page_language("", output_relative))["social_image_alt"]),
     ]
     names = [
         ("twitter:card", "summary_large_image"),
@@ -6071,6 +6298,7 @@ def social_meta(output_relative: str, title: str, description: str) -> str:
 
 def navigation_state(source_relative: str) -> tuple[str, str, str]:
     """Return aria-current attributes for the stable primary navigation."""
+    source_relative = english_source(source_relative)
     if source_relative == "README.md":
         return (' aria-current="page"', "", "")
     if source_relative == "CONTRIBUTING.md":
@@ -6102,15 +6330,34 @@ def missal_designator(calendar: str) -> str:
     return identity["edition"]
 
 
-def reader_shelf(source_relative: str) -> tuple[str, str] | None:
+def shelf_label(key: str, tag: str | None = None) -> str:
+    """One shelf's breadcrumb label in a language (`shelves` in the string table)."""
+    tag = tag or default_language_tag()
+    label = site_strings(tag)["shelves"].get(key)
+    if label is None:
+        raise ReleaseError(f"release/site-languages.toml: strings.{tag}.shelves has no label for {key!r}")
+    if key.startswith("missal:"):
+        label = label.replace("{designator}", missal_designator(key.removeprefix("missal:")))
+    return label
+
+
+def reader_shelf(source_relative: str, tag: str | None = None) -> tuple[str, str] | None:
     """Resolve a web edition to the reader-facing shelf that owns its subject."""
+    entry = reader_shelf_entry(source_relative)
+    if entry is None:
+        return None
+    return shelf_label(entry[0], tag), entry[1]
+
+
+def reader_shelf_entry(source_relative: str) -> tuple[str, str] | None:
+    """The shelf that owns a page's subject: (its label key, its catalog route)."""
     shelf = source_reader_shelf(source_relative)
     if shelf is not None:
         return shelf[1], shelf[2]
     if source_relative == PICTORIAL_MANIFEST_RELATIVE.as_posix():
-        return missal_designator("roman-1962"), "library/traditional-latin-mass.html"
+        return "missal:roman-1962", "library/traditional-latin-mass.html"
     if source_relative == POSTCONCILIAR_PICTORIAL_MANIFEST_RELATIVE.as_posix():
-        return missal_designator("postconciliar"), "library/novus-ordo-liturgy.html"
+        return "missal:postconciliar", "library/novus-ordo-liturgy.html"
     if source_relative == CALENDAR_ICS_SOURCE_RELATIVE.as_posix():
         return "Liturgy", "library/liturgy.html"
     if source_relative == READING_PLAN_ICS_SOURCE_RELATIVE.as_posix():
@@ -6140,7 +6387,7 @@ def reader_shelf(source_relative: str) -> tuple[str, str] | None:
     normalized = "/" + source_relative.split("/", 1)[-1].split("/", 1)[-1] + "/"
     for marker, calendar, destination in missal_shelves:
         if marker in normalized:
-            return missal_designator(calendar), destination
+            return "missal:" + calendar, destination
     for marker, label, destination in routes:
         if marker in normalized:
             return label, destination
@@ -6164,7 +6411,25 @@ LIBRARY_SHELF_TRAILS: dict[str, tuple[tuple[str, str], ...]] = {
 
 
 def breadcrumb_trail(source_relative: str, output_relative: str) -> tuple[tuple[str, str], ...]:
-    """Return the ancestor trail rendered inside the shared breadcrumb nav."""
+    """Return the ancestor trail rendered inside the shared breadcrumb nav.
+
+    The trail is the English page's, in the page's language: each label from
+    that language's `shelves` table and each ancestor its mirror where the
+    language has one.
+    """
+    tag = page_language(source_relative, output_relative)
+    role = english_source(source_relative)
+    role_output = _site_chrome.unprefixed(output_relative) if role != source_relative else output_relative
+    trail = []
+    for key, destination in english_breadcrumb_keys(role, role_output):
+        if tag != default_language_tag():
+            destination = language_page(destination, tag) or destination
+        trail.append((shelf_label(key, tag), destination))
+    return tuple(trail)
+
+
+def english_breadcrumb_keys(source_relative: str, output_relative: str) -> tuple[tuple[str, str], ...]:
+    """The ancestor trail of an English page: (label key, route) pairs."""
     if source_relative.startswith("library/"):
         return (("Library", "index.html"),) + LIBRARY_SHELF_TRAILS.get(source_relative, ())
     if source_relative.startswith("docs/"):
@@ -6179,7 +6444,7 @@ def breadcrumb_trail(source_relative: str, output_relative: str) -> tuple[tuple[
                 ("The Story of Salvation", "scripture/index.html"),
             )
         return (("Library", "index.html"),)
-    shelf = reader_shelf(source_relative)
+    shelf = reader_shelf_entry(source_relative)
     if shelf is None:
         return ()
     label, destination = shelf
@@ -6192,13 +6457,14 @@ def breadcrumb(source_relative: str, output_relative: str) -> str:
     trail = breadcrumb_trail(source_relative, output_relative)
     if not trail:
         return ""
+    aria_label = site_strings(page_language(source_relative, output_relative))["breadcrumb_label"]
     links = [
         f'<a href="{html.escape(relative_link(output_relative, destination), quote=True)}">'
         f"{html.escape(label)}</a>"
         for label, destination in trail
     ]
     return (
-        '<nav class="breadcrumb" aria-label="Breadcrumb">'
+        '<nav class="breadcrumb" aria-label="' + html.escape(aria_label, quote=True) + '">'
         + '<span aria-hidden="true">›</span>'.join(links)
         + "</nav>"
     )
@@ -6227,29 +6493,36 @@ def add_table_header_scopes(rendered_html: str) -> str:
     )
 
 
-def mark_catalogue_tables(rendered_html: str) -> str:
-    """Opt static landing tables into the shared component; retain every cell."""
+def mark_catalogue_tables(rendered_html: str, tag: str | None = None) -> str:
+    """Opt static landing tables into the shared component; retain every cell.
+
+    Columns are recognized by meaning, in the page's language
+    (`catalog_headers` in release/site-languages.toml).
+    """
+    vocabulary = site_strings(tag)["catalog_headers"]
+    notes = {vocabulary[name] for name in (
+        "focus", "role", "coverage", "course", "best_for", "books_and_territory",
+        "contents", "stable_lessons")}
+    proper_labels = (vocabulary["sunday"], vocabulary["celebration"], vocabulary["guide"])
+
     def mark(match: re.Match) -> str:
         headers = [html.unescape(re.sub(r"<[^>]*>", "", value)).strip()
                    for value in re.findall(r"<th\b[^>]*>(.*?)</th>", match.group(2), re.DOTALL)]
         classes = ["catalogue-table"]
-        has_id = headers[:1] == ["ID"]
+        has_id = headers[:1] == [vocabulary["id"]]
         if len(headers) > 2:
             classes.append(f"catalogue-details-{len(headers) - (2 if has_id else 1)}")
         if has_id:
             classes.append("catalogue-table-id")
-        if headers and headers[-1] in {
-            "Focus", "Role", "Coverage", "Course", "Best for", "Books and territory",
-            "Contents", "Stable lessons and focus",
-        }:
+        if headers and headers[-1] in notes:
             classes.append("catalogue-table-notes")
-        is_handbooks = headers[:1] == ["Season and opening"] and len(headers) >= 4
+        is_handbooks = headers[:1] == [vocabulary["season_and_opening"]] and len(headers) >= 4
         if is_handbooks:
             classes.append("catalogue-table-handbooks")
         proper_three = headers[-3:] == ["ChatGPT", "Claude", "Gemini"] and any(
-            label in headers for label in ("Sunday", "Celebration", "Guide"))
+            label in headers for label in proper_labels)
         proper = proper_three or (headers[-2:] == ["ChatGPT", "Claude"] and any(
-            label in headers for label in ("Sunday", "Celebration", "Guide")))
+            label in headers for label in proper_labels))
         if proper:
             classes.append("catalogue-propers")
         if proper_three:
@@ -6264,7 +6537,7 @@ def mark_catalogue_tables(rendered_html: str) -> str:
             ]
             if any(len(cell) > 3 for cell in first_cells):
                 classes.append("catalogue-propers-id-wide")
-        body = label_catalogue_cells(match.group(3))
+        body = label_catalogue_cells(match.group(3), tag)
         if is_handbooks:
             body = label_handbook_provider_cells(body, headers)
         return '<table class="' + " ".join(classes) + '">' + match.group(2) + body
@@ -6304,7 +6577,16 @@ def label_handbook_provider_cells(body: str, headers: list[str]) -> str:
     return re.sub(r"<tr\b[^>]*>.*?</tr>", annotate_row, body, flags=re.DOTALL)
 
 
-def label_catalogue_cells(body: str) -> str:
+def catalogue_cell_patterns(tag: str | None = None) -> tuple[re.Pattern[str], re.Pattern[str]]:
+    """The absent-cell and cycle-label patterns of one language."""
+    strings = site_strings(tag)
+    absent = "|".join(r"\s+".join(re.escape(word) for word in phrase.split())
+                      for phrase in sorted(strings["absent_cells"], key=len, reverse=True))
+    return (re.compile(r"<td([^>]*)>\s*(" + absent + r"|—)\s*</td>"),
+            re.compile(r"(<td>|<br\s*/?>\s*)(" + re.escape(strings["cycle_label"]) + r" [ABC]):\s*"))
+
+
+def label_catalogue_cells(body: str, tag: str | None = None) -> str:
     """Mark absent editions, inline cycle labels, and link separators.
 
     The middle dot stays in the text, so a page without the stylesheet still
@@ -6312,10 +6594,13 @@ def label_catalogue_cells(body: str) -> str:
     Inline `Year A:` / `Year B:` / `Year C:` prefixes keep one row per week in
     the postconciliar Sunday calendar while distinguishing each Lectionary cycle.
     """
-    body = CATALOGUE_ABSENT_CELL_RE.sub(
+    absent_cell, cycle_label = ((CATALOGUE_ABSENT_CELL_RE, CATALOGUE_CYCLE_LABEL_RE)
+                                if (tag or default_language_tag()) == default_language_tag()
+                                else catalogue_cell_patterns(tag))
+    body = absent_cell.sub(
         lambda found: f'<td{found.group(1)} class="catalogue-absent">{found.group(2)}</td>'
         if "class=" not in found.group(1) else found.group(0), body)
-    body = CATALOGUE_CYCLE_LABEL_RE.sub(
+    body = cycle_label.sub(
         r'\1<span class="catalogue-cycle">\2</span> ', body)
     return re.sub(r"</a>\s*·\s*<a\b",
                   '</a><span class="catalogue-sep"> · </span><a', body)
@@ -6357,6 +6642,7 @@ def reject_unrendered_code_fences(source_relative: str, rendered_html: str) -> N
 
 def reject_internal_reader_labels(source_relative: str, rendered_html: str) -> None:
     """Keep implementation identities out of navigation and catalog prose."""
+    source_relative = english_source(source_relative)
     if source_relative == "README.md" or source_relative.startswith("library/"):
         forbidden = {
             "PC-ANN": "internal postconciliar registry identifier",
@@ -6422,10 +6708,15 @@ def render_page(
         )))
     except MarkdownRenderError as exc:
         raise ReleaseError(str(exc)) from exc
-    catalogue = source_relative == "README.md" or source_relative.startswith("library/")
+    catalogue = is_catalogue_source(source_relative)
+    tag = page_language(source_relative, output_relative)
     if catalogue:
-        content = mark_catalogue_tables(content)
+        content = mark_catalogue_tables(content, tag)
     reject_unrendered_code_fences(source_relative, content)
+    if tag != default_language_tag():
+        if english_source(source_relative) != source_relative:
+            content = mark_planned_tags(content, tag)
+        content = mark_cross_language_links(content, output_relative, tag)
     if output_relative.startswith("web/"):
         from _web_reader_markup import ReaderMarkupError, expand
         try:
@@ -6460,7 +6751,8 @@ def render_page(
             '<script src="' + relative_link(output_relative, "shared/catalogue-navigation.js")
             + '" defer></script>' if catalogue else ""
         ) + reader_body + body_extra,
-        declared_description=SITE_DESCRIPTION if source_relative == "README.md" else "",
+        declared_description=(site_strings(tag)["site_description"]
+                              if english_source(source_relative) == "README.md" else ""),
         actions=actions,
     )
 
@@ -6519,14 +6811,17 @@ def wrap_in_layout(
         head_extra += print_head
         body_extra += print_body
     template = (TEMPLATE_ROOT / "layout.html").read_text(encoding="utf-8")
+    tag = page_language(source_relative, output_relative)
+    strings = site_strings(tag)
     if declared_robots:
         robots = f'<meta name="robots" content="{html.escape(declared_robots)}">'
         banner = ""
     elif preview:
         robots = f'<meta name="robots" content="{ROBOTS_DIRECTIVES}">'
         banner = (
-            '<aside class="release-banner preview" aria-label="Edition status">'
-            "<strong>Preview.</strong> Local review copy; not for distribution.</aside>"
+            '<aside class="release-banner preview" aria-label="'
+            + html.escape(strings["banner_label"], quote=True) + '">'
+            + strings["preview_banner"] + "</aside>"
         )
     elif requires_unadvertised_controls(authorization):
         robots = f'<meta name="robots" content="{ROBOTS_DIRECTIVES}">'
@@ -6553,6 +6848,16 @@ def wrap_in_layout(
     ):
         social += social_meta(output_relative, title, description)
     home_current, about_current, feedback_current = navigation_state(source_relative)
+
+    def chrome(destination: str) -> str:
+        page = language_page(destination, tag) if tag != default_language_tag() else None
+        return relative_link(output_relative, page or destination)
+    license_path = relative_link(output_relative, "license.html")
+    third_party_path = relative_link(output_relative, "third-party.html")
+    licensing = (strings["footer_licensing"]
+                 .replace("{license}", html.escape(license_path, quote=True))
+                 .replace("{third_party}", html.escape(third_party_path, quote=True))
+                 .replace("{planned}", planned_tag(tag)))
     replacements = {
         "{{CONTENT_ELEMENT}}": content_element,
         "{{PAGE_CLASS}}": page_class,
@@ -6562,11 +6867,21 @@ def wrap_in_layout(
         "{{ICON_PATH}}": relative_link(output_relative, SITE_ICON_RELATIVE),
         "{{ASSET_PATH}}": relative_link(output_relative, "assets/site.css"),
         "{{HEAD_EXTRA}}": head_extra,
-        "{{HOME_PATH}}": relative_link(output_relative, "index.html"),
-        "{{ABOUT_PATH}}": relative_link(output_relative, "about.html"),
-        "{{CONTRIBUTING_PATH}}": relative_link(output_relative, "contributing.html"),
-        "{{LICENSE_PATH}}": relative_link(output_relative, "license.html"),
-        "{{THIRD_PARTY_PATH}}": relative_link(output_relative, "third-party.html"),
+        "{{LANG}}": tag,
+        "{{SKIP_LINK}}": html.escape(strings["skip_link"], quote=False),
+        "{{TAGLINE}}": html.escape(strings["tagline"], quote=False),
+        "{{NAV_LABEL}}": html.escape(strings["nav_label"], quote=True),
+        "{{NAV_HOME}}": html.escape(strings["nav_home"], quote=False),
+        "{{NAV_ABOUT}}": html.escape(strings["nav_about"], quote=False),
+        "{{NAV_FEEDBACK}}": html.escape(strings["nav_feedback"], quote=False),
+        "{{LANGUAGE_SWITCH}}": language_switch(
+            source_relative, output_relative, tag, breadcrumb_trail(source_relative, output_relative)),
+        "{{FOOTER_DISCLAIMER}}": html.escape(strings["footer_disclaimer"], quote=False),
+        "{{FOOTER_LICENSING}}": licensing,
+        "{{FOOTER_PRIVACY}}": html.escape(strings["footer_privacy"], quote=False),
+        "{{HOME_PATH}}": chrome("index.html"),
+        "{{ABOUT_PATH}}": chrome("about.html"),
+        "{{CONTRIBUTING_PATH}}": chrome("contributing.html"),
         "{{MODE_BANNER}}": banner,
         "{{HOME_CURRENT}}": home_current,
         "{{ABOUT_CURRENT}}": about_current,
@@ -6844,13 +7159,15 @@ def render_source_page(
     authorization: dict,
 ) -> str:
     markdown_text = source_markdown(source_relative)
-    if source_relative.startswith("library/"):
+    shelf = english_source(source_relative).startswith("library/")
+    if shelf:
         markdown_text = filter_catalog(source_relative, markdown_text, included_ids)
     markdown_text = rewrite_links(
         source_relative, output_relative, markdown_text, included_ids
     )
-    if source_relative.startswith("library/"):
-        markdown_text = remove_private_catalog_columns(markdown_text)
+    if shelf:
+        markdown_text = remove_private_catalog_columns(
+            markdown_text, page_language(source_relative, output_relative))
     return render_page(
         source_relative,
         markdown_text,
@@ -7101,7 +7418,13 @@ def publication_reader_shell(content: str, relative: str, output_id: str = "", *
     head = '<link rel="stylesheet" href="' + html.escape(relative_link(relative, "shared/publication-reader.css"), quote=True) + '">'
     body = ''.join('<script src="' + html.escape(relative_link(relative, "shared/" + name), quote=True) + '" defer></script>'
                    for name in ("catalogue-navigation.js", "publication-reader.js"))
-    return wrap(content, context, relative, action), head, body
+    tag = page_language("", relative)
+    strings = site_strings(tag) if tag != default_language_tag() else None
+    if strings is not None:
+        # The print action is drawn by scripts/_native_print.py in the default
+        # language; a reader in another language names it in its own.
+        action = action.replace(">Generate PDF</a>", ">" + html.escape(strings["format_generate_pdf"]) + "</a>")
+    return wrap(content, context, relative, action, strings=strings), head, body
 
 
 def render_print_page(relative: str, page: dict, preview: bool, authorization: dict,
@@ -8532,7 +8855,7 @@ def verify_catalog_reachability(
     catalog_local_paths: dict[str, set[str]] = {}
     for key, publication in sorted(included.items()):
         provider, leaf = key
-        catalog_source = publication["catalog"]
+        catalog_source = publication_catalog(key, publication)
         catalog_output = PAGE_MAP.get(catalog_source)
         if catalog_output is None:
             errors.append(

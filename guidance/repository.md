@@ -470,7 +470,8 @@ work was built. `ABOUT.md` is the consumer overview: it begins with
 name in ordinary language.
 
 Each publication has exactly one
-owning catalog under `library/`. A related-resource link on another row of
+owning catalog under `library/`, in its own language
+([language paths](#language-paths)). A related-resource link on another row of
 that same catalog uses an explicit
 `<!-- triptych-publication-reference: [provider:]output-id -->` for each
 repeated HTML destination. A reference must name a declared output owned by
@@ -612,6 +613,53 @@ date where one applies; otherwise use a deliberate reader sequence, keeping a
 canonical work and its derived companions together.
 
 On the 1962 page list the Ordinary first, assembly and calendar references second, seasonal handbooks third, and proper guides in their compact series table. Keep each curriculum's modules and assessment or reference companions together on its owning catalog page, grouped in prerequisite order. Keep novenas and their short forms together on the Prayer page. Every postconciliar entry names its exact books, edition, language, territory, and date; comparative or discursive works remain with their substantive study category.
+
+### Language paths
+
+**The site is published in English and in US Spanish (2026-12-12).** On that
+date the maintainer decided that the site carries a site-wide language switch,
+that the Spanish pages keep the English layout, and that Spanish content not
+yet written is tagged as planned. `release/site-languages.toml` lists the
+languages. `scripts/_site_languages.py` reads its `[[languages]]` and
+`[[edition_locales]]` rows, which decide a publication's language, prefix,
+edition-locale and counterpart; documents, the proper-study workflow, review
+seals and the browser products depend on those decisions, so a row changes
+only by a decision of its own. `scripts/_site_chrome.py` reads its chrome half
+(the `[strings."<tag>"]` tables and `mirrored_pages`), which changes freely and
+which nothing outside the site generator depends on. Paths follow these rules,
+and no other guidance restates them:
+
+- English, the default language, keeps the site root. Every other language
+  has one path prefix (`es/` for `es-US`). Its chrome pages are tracked
+  Markdown mirrors of the English pages the record lists in `mirrored_pages`,
+  at the same relative path under the prefix: `es/README.md`, `es/ABOUT.md`,
+  `es/CONTRIBUTING.md` and `es/library/<section>.md`, published as
+  `es/index.html`, `es/about.html`, `es/contributing.html` and
+  `es/library/<section>.html`. These are permanent public paths like the
+  English ones. No path is redirected and no English path moved.
+- A mirror keeps its English page's headings (with the English heading ids,
+  written `## Texto {#english-id}`), tables, rows and columns in the same order,
+  and translates only the prose. Links to the other mirrors keep their
+  relative targets. A link to content that exists only in English carries the
+  language's planned tag (`Previsto ·`). `scripts/_site_parity.py` enforces
+  this; [corpus-browser-implementation.md](corpus-browser-implementation.md#21-site-languages-2026-12-12)
+  owns the mechanism.
+- A publication's language is its edition-locale's
+  (`misal-romano-tercera-edicion-es-us-2018` is `es-US`). Its readers stay at
+  `web/<provider>/<leaf>.html` and `print/…`, because the leaf id already
+  names the edition-locale. Its owning catalog is its kind's registered
+  catalog under its language's prefix: a Spanish postconciliar proper is
+  owned by `es/library/novus-ordo-liturgy.md`, which its release record names
+  (`release_catalog` in `scripts/_document_schema.py`). A catalog never owns another
+  language's publication; a Spanish mirror's `Previsto · [en inglés](…)` link
+  is a cross-language reference and counts as no one's home.
+- Browser apps (`liturgy/`, `scripture/`, `catena/`, `history/`, `law/`,
+  `texts/`, `sources/`, `encyclicals/`, the calendars), `docs/`, `LICENSE`
+  and `THIRD_PARTY.md` are not mirrored. A mirror lists them under their
+  Spanish names with the planned tag and links the English page. Legal texts
+  say in Spanish that the English text governs.
+- The root landing's seven portals (above) are the same seven, in the same
+  order, on every language's landing.
 
 `CONTRIBUTING.md` keeps an ordinary-language no-Git path, an isolated agent workflow, and an experimental-branch path. Feedback triggers verification rather than becoming authority. Submissions retain ownership, accept the applicable outbound license, and identify third-party material and its distribution basis.
 

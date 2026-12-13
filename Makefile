@@ -537,7 +537,8 @@ DEPLOYMENT_SOURCE_MEMBERS := check-document-catalogue check-curriculum-source-ri
 	check-proper-chronology-current check-source-graph check-document-schemas \
 	deployment-calendar-masses check-generated-documents-current \
 	check-artifact-delivery check-snapshot-delivery check-papal-inputs \
-	deployment-calendar-days deployment-propers deployment-calendar-rubrics deployment-calendar-ics deployment-reading-plan-ics check-mass-ordinary
+	deployment-calendar-days deployment-propers deployment-calendar-rubrics deployment-calendar-ics deployment-reading-plan-ics check-mass-ordinary \
+	check-site-languages
 
 # The print partitions and corpus runner own the canonical checks; the site
 # writer runs its rights prerequisite. Every other deployment gate belongs to
@@ -661,6 +662,13 @@ check-proper-chronology-current:
 # Saved generated snapshots need not be refreshed. One check for every projection.
 check-generated-documents-current:
 	@$(PYTHON) -m unittest tools.tests.test_generated_documents_freshness -v
+
+# The site's languages: string tables, mirrored chrome pages and their layout
+# parity with the English pages (guidance/corpus-browser-implementation.md,
+# "Site languages").
+.PHONY: check-site-languages
+check-site-languages:
+	@$(PYTHON) -m unittest tools.tests.test_site_languages -v
 
 # A work held only inside another record -- a Migne volume, an NPNF anthology,
 # a whole-volume optical layer filed under one of its constituents -- is

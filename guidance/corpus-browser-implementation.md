@@ -2447,3 +2447,114 @@ will re-report the five defects `origin/main` already fixed, because
 still widens the search past the chosen body of law, which `add105f39` fixed on
 `main` with a comment and 712 lines of test. Re-check every finding with
 `git show origin/main:<path>` before calling it live.
+
+## 21. Site languages (2026-12-12)
+
+On 2026-12-12 the maintainer decided that the site is published in English
+and US Spanish, with a site-wide language switch at the header's upper right,
+the same layout in both languages, and a planned tag wherever Spanish content
+does not exist yet. [repository.md](repository.md#language-paths) owns the
+paths; this section owns the mechanism.
+
+**Strings.** All chrome strings come from one table per language in
+`release/site-languages.toml`: the skip link, tagline, navigation, footer,
+preview banner, breadcrumb and shelf labels, catalog header vocabulary,
+absent-cell words, cycle label, format and treatment labels, and the reader
+shell. The reader body's colophon and revision label are the exception (they
+are the print preamble's words): see
+[web-editions.md](web-editions.md#publication-reading-interface). `scripts/_site_chrome.py`
+(not `scripts/_site_languages.py`, which product and workflow code import and
+whose code is therefore a browser-product input) refuses a table whose keys differ from the default language's, whose
+placeholders are unknown or missing, or whose `language_name` is not the
+language's name. A missing Spanish string fails `check`, `build`, `verify` and
+`make check-site-languages`; nothing falls back to English silently. The
+English values are the strings the site carried before the table existed, so
+English pages differ only by the switch.
+
+**Page language.** A chrome page's language is its path prefix's; a reader's
+or print page's is its publication's. `wrap_in_layout` sets `<html lang>`,
+the chrome strings, and navigation to that language's chrome pages. On a
+mirror, every whole-word planned token (`Previsto`) in the text is rendered as
+the planned tag, and every local link to another language's page gets
+`hreflang`.
+
+**The switch.** It is the last item of the primary navigation: a
+`<details class="language-switch">` that opens without script and by
+keyboard. It sits at the header's upper right. On a screen 760px wide or
+narrower, where the navigation takes its own row, `site.css` positions it
+beside the brand, and it still fits at 320px. Its entries carry `hreflang` and `lang`, and the current one
+carries `aria-current`. A chrome page's entry opens its mirror, and a
+publication page's opens its counterpart edition
+(`_site_languages.counterpart`) when that is built. Otherwise the entry
+carries the planned tag and opens the nearest page in that language that
+lists the item: the deepest breadcrumb ancestor with a mirror, else that
+language's home page. From any Spanish page the English entry always resolves.
+The switch renders only when at least two languages publish a home page, so a
+fixture build with one language is unchanged. It is hidden in print, and with
+the rest of the header on pages that hide the header (`reader-instrument.css`
+on `liturgy/day.html` and `liturgy/index.html`). There is no Spanish 404:
+GitHub Pages serves only the root `404.html`, whose switch entry for Spanish is
+planned and opens `es/index.html`.
+
+**The planned tag.** One pill, `.planned-tag`, with a note for assistive
+technology and copied text, «Previsto (aún no disponible en español)». It is
+written `Previsto ·` before a link to an English-only page or edition in the
+mirror's Markdown, and `Previsto` alone in an empty catalog cell. A link to
+an English edition reads `[en inglés]` when the English label was only a
+format or treatment (PDF, Read, Full Study Guide), and keeps its translated
+name otherwise. Repository-only records (`AGENTS.md`, `guidance/`, `src/`) are
+plain text on the English site and get no tag.
+
+**Why tracked Markdown and a parity check.** The mirrors are ordinary tracked
+Markdown that the existing pipeline renders: `filter_catalog`, `rewrite_links`,
+`catalogue_document_link` and `mark_catalogue_tables` all read the page's
+language. This was chosen over generating Spanish pages from the English ones
+with a translation memory. A generator would need its own string inventory
+for about 11,500 words of catalog prose that changes with every release. It
+would also hide the translation from review on the live site, which is where
+the 2026-12-12 decision places review. Tracked mirrors can drift from the
+English layout. `scripts/_site_parity.py` makes that drift a failure instead.
+It runs from `validate_manifest` (`check`, `build`, `verify`) and as
+`make check-site-languages`, one of the deployment source gates. For each mirror
+it requires:
+
+- the English page's headings, levels and ids in order;
+- the same tables with the same row and column counts;
+- in every cell whose English cell links a publication, either a link to an
+  edition in the mirror's language or the planned tag;
+- the planned tag beside every link to another language's edition, in the
+  same cell, item or paragraph (no silent cross-locale fallback,
+  [liturgy-browser-vision.md](liturgy-browser-vision.md));
+- every publication of the mirror's language whose catalog is the mirror to be
+  linked or marked on it.
+
+Readers and browser apps are not mirrored: the site is near GitHub Pages' size
+limit, and a reader's language is its edition's.
+
+**Installing a Spanish publication.** Its record names its kind's catalog
+under the language prefix (`es/library/novus-ordo-liturgy.md`, as
+`release_catalog` writes it); `publication_catalog` also resolves an
+unprefixed record to the same mirror, and `validate_manifest` refuses a
+record whose catalog sits under another language's prefix (an English
+publication naming `es/library/…`). The owning catalog is the Spanish mirror, and the English
+catalog is never edited for it. Replace the planned cell text
+in `es/library/<catalog>.md` with the Spanish edition's links, in the English
+cell's form: `Año B: [Estudio completo](../../web/claude/<leaf>.html) ·
+[Síntesis](../../web/claude/<leaf>-synthesis.html) ·
+[Homilía](../../web/claude/<leaf>-homily.html)`. A held Spanish publication
+without a built reader keeps the planned cell and is bound by a
+`<!-- triptych-publication-id: claude:<leaf> -->` marker in the Spanish
+mirror, exactly as an English one is in its catalog. Catalog ownership
+(`catalog_occurrences`) scans both languages' catalogs and counts a link only
+on a catalog of the publication's own language.
+
+**Bindings and index.** The mirrors, the language record and the three
+modules (`_site_languages`, `_site_chrome`, `_site_parity`) are site sources (`PAGE_MAP`, `FIXED_ARTIFACT_INPUT_PATHS`), bound in
+`release/public-alpha.json`'s site-source inventory like the English pages.
+`es/` is outside the corpus index's scopes (`scripts/_corpus_index.py`): no
+indexed reader or producer reads a chrome page, and `README.md`, `ABOUT.md` and
+`CONTRIBUTING.md`, which `es/` mirrors, are outside it as well.
+
+**Not covered.** Print landing pages (`print/…`), `native-print.js` and the
+browser apps keep English interfaces. A Spanish reader's print page wears
+Spanish chrome, but its print controller's words are English.
