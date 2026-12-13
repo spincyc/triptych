@@ -178,6 +178,28 @@ class ProductSnapshotGates(unittest.TestCase):
         browser.assert_not_called()
         self.assertFalse((self.root/'.scratch/review').exists())
 
+    def test_gzipped_catalogue_declared_in_manifest_is_accepted(self):
+        from _gzip_packs import gzip_bytes
+        (self.data/'structure/act-history/catalogue.json').unlink()
+        gz_raw = gzip_bytes(self.raw)
+        gz_target = self.data/'structure/act-history/catalogue.json.gz'
+        gz_target.write_bytes(gz_raw)
+        (self.data/'structure/act-history/index.json').write_text(
+            json.dumps({'default': 'latin-missal', 'slices': [], 'catalogue_path': 'catalogue.json.gz'})
+        )
+        plan = {'schema': owner.SCHEMA, 'catalogue_sha256': owner.digest(gz_raw), 'entries': ['book']}
+        (self.root/'plan.json').write_text(json.dumps(plan))
+        seen = []
+        def exercise_gz(browser, catalogue, raw, active_plan, source):
+            seen.append((source, raw, catalogue['entries'][0]['id']))
+            self.events.append('exercise')
+        with (patch.object(owner,'verified_products',self.products),
+              patch.object(owner,'Browser',side_effect=self.browser),
+              patch.object(owner,'exercise',side_effect=exercise_gz)):
+            status,stdout,stderr=self.run_main()
+        self.assertEqual(status,0,stderr)
+        self.assertEqual(seen, [(gz_target, gz_raw, 'book')])
+
     def test_failed_verification_never_starts_a_browser(self):
         with (patch.object(owner,'verified_products',side_effect=ValueError('stale descriptor')),
               patch.object(owner,'Browser') as browser):

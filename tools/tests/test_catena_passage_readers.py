@@ -119,8 +119,11 @@ class PassageReadersTest(unittest.TestCase):
             destination = cls.fixture / name
             destination.parent.mkdir(parents=True, exist_ok=True)
             destination.write_text(json.dumps(value))
-        for name in ("bibles.json", "structure/catena/index.json", "structure/catena/scripture",
-                     "structure/paragraphs"):
+        index = json.loads((data / "structure/catena/index.json").read_text(encoding="utf-8"))
+        for key in ("apparatus_packs", "text_packs", "book_packs"):
+            index.pop(key, None)
+        (cls.fixture / "structure/catena/index.json").write_text(json.dumps(index), encoding="utf-8")
+        for name in ("bibles.json", "structure/catena/scripture", "structure/paragraphs"):
             (cls.fixture / name).symlink_to(data / name, target_is_directory=(data / name).is_dir())
 
         base = production.GEN1

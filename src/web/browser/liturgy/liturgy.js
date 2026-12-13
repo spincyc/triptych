@@ -50,7 +50,12 @@
   const MISSAL_MANIFEST = 'structure/propers/index.json';
 
   function structurePath(id) {
-    return 'structure/propers/' + id + '.json';
+    const row = state.missals.find((one) => one.id === id);
+    const plain = 'structure/propers/' + id + '.json';
+    if (row && (row.structureFile === plain || row.structureFile === plain + '.gz')) {
+      return row.structureFile;
+    }
+    return plain;
   }
 
   /* ------------------------------------------------------------------------
@@ -217,12 +222,13 @@
    *            serving prayers must say which book they were read out of.
    *   label    the supplied edition label until the full structure has been fetched.
    */
-  function described(id, label, edition, short) {
+  function described(id, label, edition, short, structureFile) {
     return {
       id: id,
       label: T.missalLabel({id: id, label: label, edition: edition, short: short}, true),
       edition: edition || null,
-      short: short || null
+      short: short || null,
+      structureFile: structureFile || null
     };
   }
 
@@ -251,7 +257,8 @@
     const missals = entries.map((entry) => {
       if (typeof entry === 'string') return described(entry);
       return described(
-        entry.id, entry.label || entry.edition, entry.edition, entry.edition_short);
+        entry.id, entry.label || entry.edition, entry.edition, entry.edition_short,
+        entry.structure_file);
     });
     if (listed) {
       const named = listed.split(',').map(id => id.trim()).filter(Boolean)

@@ -48,6 +48,8 @@
   const scriptureFiles = new Map();
   const fragmentTexts = new Map();
   const paragraphFiles = new Map();
+  const textPacks = T.createPackLoader(16);
+  const appPacks = T.createPackLoader(16);
   const asking = new WeakMap();
   const substitutes = new Map();
   let paragraphs = null;
@@ -171,17 +173,21 @@
   }
 
   function chapterFile(token, chapter) {
-    const path = M.chapterPath(index, token, chapter);
-    if (!path) return Promise.resolve(path === null ? gone('the index record') : null);
-    return cached(chapterFiles, path, gone(path))
-      .then((file) => (M.spineUnreadable(file) ? gone(path) : file));
+    const target = M.chapterTarget(index, token, chapter);
+    if (!target) return Promise.resolve(target === null ? gone('the index record') : null);
+    const label = target.logical || target.path;
+    return cached(chapterFiles, target.path, ABSENT).then((raw) => {
+      const file = raw === ABSENT ? null : (target.packed ? M.bookChapter(raw, target.key) : raw);
+      return M.spineUnreadable(file) ? gone(label) : file;
+    });
   }
 
   function chapterParagraphs(bible, token, chapter) {
-    const path = M.paragraphPath(paragraphs, bible.id, bag(canonEntry(token)).path, chapter, token);
-    return path === null ? Promise.resolve({ unfetched: true })
-      : path ? cached(paragraphFiles, path, ABSENT)
-        .then(seen, () => ({ unfetched: true }))
+    const target = M.paragraphTarget(paragraphs, bible.id, bag(canonEntry(token)).path, chapter, token);
+    return target === null ? Promise.resolve({ unfetched: true })
+      : target ? cached(paragraphFiles, target.path, ABSENT)
+        .then((raw) => (target.packed ? M.paragraphEntry(seen(raw), target.key) : seen(raw)),
+          () => ({ unfetched: true }))
       : Promise.resolve(undefined);
   }
 
@@ -197,18 +203,24 @@
   }
 
   function fragmentText(row) {
-    const path = M.textAsked(row);
+    const target = M.textTarget(index, row);
     const owner = M.rowTransport(row);
-    if (!owner) return Promise.resolve(null);
-    if (!path) return Promise.resolve(M.textCompleted(owner, M.NO_TEXT));
+    if (!owner || !target) return Promise.resolve(null);
+    if (target.mode === 'none') return Promise.resolve(M.textCompleted(owner, M.NO_TEXT));
+    if (target.mode === 'invalid') return Promise.resolve(M.textCompleted(owner, M.textPayload(null)));
     const held = asking.get(owner);
     if (held) return held;
-    const done = fragmentTexts.get(path);
+    const done = fragmentTexts.get(target.path);
     if (done) return Promise.resolve(M.textCompleted(owner, done));
-    const asked = T.loadJSON(path).then(
-      (file) => {
-        const content = M.textPayload(file);
-        if (!fragmentTexts.has(path)) fragmentTexts.set(path, content);
+    const load = target.mode === 'packed'
+      ? Promise.all([textPacks.load(target.textPath), appPacks.load(target.apparatusPath)]).then(([tp, ap]) => {
+        if (M.packMissing(tp, target.id) || M.packMissing(ap, target.id)) throw new T.NotFound(target.id);
+        return M.packedTextPayload(target.id, tp, ap);
+      })
+      : T.loadJSON(target.path).then(M.textPayload);
+    const asked = load.then(
+      (content) => {
+        if (!fragmentTexts.has(target.path)) fragmentTexts.set(target.path, content);
         return M.textCompleted(owner, content);
       },
       (error) => { asking.delete(owner); throw M.textFailed(owner, error); }

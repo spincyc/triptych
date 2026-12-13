@@ -62,6 +62,52 @@ window.ScripturePlan = (function () {
     return num + '-' + stem;
   }
 
+  const PARAGRAPH_PACK_PREFIX = 'structure/paragraphs/';
+  const PARAGRAPH_PACK_SUFFIX = '.json.gz';
+  const SAFE_EDITION_ID = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+
+  /**
+   * Resolve a chapter's paragraph-breaks target from `structure/paragraphs/index.json`:
+   * either an edition gzip pack (`{ packed: true, path, key }`) when `pack_mode === 'edition-gzip'`,
+   * or a direct per-chapter JSON file (`{ packed: false, path, key }`) when `pack_mode` is absent
+   * (fixtures and indexed Lectern). Fails closed (`null`) on unknown or malformed pack metadata.
+   */
+  function paragraphTarget(index, bibleId, token, chapter) {
+    if (!index || typeof index !== 'object' || !index.editions) return null;
+    if (typeof bibleId !== 'string' || !bibleId || !Object.prototype.hasOwnProperty.call(index.editions, bibleId)) {
+      return null;
+    }
+    const edition = index.editions[bibleId];
+    if (!edition || typeof edition !== 'object') return null;
+    const bookPath = canonBookPath(token);
+    const chapterNum = Number(chapter);
+    if (!bookPath || !Number.isInteger(chapterNum) || chapterNum < 1) return null;
+    if (edition.chapters && typeof edition.chapters === 'object') {
+      if (!Object.prototype.hasOwnProperty.call(edition.chapters, token)) return null;
+      const present = edition.chapters[token];
+      if (!Array.isArray(present) || present.indexOf(chapterNum) < 0) return null;
+    }
+    const width = Number.isInteger(index.chapter_digits) && index.chapter_digits > 0
+      ? index.chapter_digits
+      : 3;
+    const key = bookPath + '/' + String(chapterNum).padStart(width, '0');
+    const packMode = Object.prototype.hasOwnProperty.call(index, 'pack_mode') ? index.pack_mode : undefined;
+    if (packMode === undefined || packMode === null) {
+      if (typeof edition.path !== 'string') return null;
+      return { packed: false, path: edition.path + key + '.json', key: key };
+    }
+    if (packMode !== 'edition-gzip') return null;
+    if (index.pack_prefix !== PARAGRAPH_PACK_PREFIX || index.pack_suffix !== PARAGRAPH_PACK_SUFFIX) {
+      return null;
+    }
+    if (!SAFE_EDITION_ID.test(bibleId)) return null;
+    return {
+      packed: true,
+      path: PARAGRAPH_PACK_PREFIX + bibleId + PARAGRAPH_PACK_SUFFIX,
+      key: key
+    };
+  }
+
   /**
    * Resolve a chapter's paragraph-breaks JSON path from `structure/paragraphs/index.json`,
    * or return `null` when the index lists no breaks for that edition/book/chapter.
@@ -707,6 +753,7 @@ window.ScripturePlan = (function () {
     printVolumeHref: printVolumeHref,
     catenaChapterHref: catenaChapterHref,
     canonBookPath: canonBookPath,
+    paragraphTarget: paragraphTarget,
     paragraphFilePath: paragraphFilePath,
     savedBible: savedBible,
     saveBible: saveBible,

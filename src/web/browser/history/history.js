@@ -1257,6 +1257,8 @@
   // The whole history in this session: one promise per fragment, so a reader
   // who walks back and forth across the map pays for each station once.
   const fragments = new Map();
+  const unitPackLoader = typeof T.createPackLoader === 'function' ? T.createPackLoader(16) : null;
+  let indexUnitPacks = null;
 
   function fragment(path) {
     if (!fragments.has(path)) fragments.set(path, T.loadJSON(path));
@@ -2205,14 +2207,44 @@
     });
   }
 
+  function loadUnitFragment(id) {
+    const loadFromPacks = function (packs) {
+      const packPath = packs.prefix + T.bucketName(id, packs.buckets) + packs.suffix;
+      const fetchPack = unitPackLoader
+        ? unitPackLoader.load('structure/act-history/' + packPath)
+        : fragment('structure/act-history/' + packPath);
+      return fetchPack.then(function (pack) {
+        if (!pack || !Object.prototype.hasOwnProperty.call(pack, id)) {
+          throw new Error(id + ' was not found in ' + packPath);
+        }
+        return pack[id];
+      });
+    };
+    const isValidPacks = function (packs) {
+      return Boolean(packs && packs.schema === 'triptych-hash-packs/v1' &&
+        Number.isInteger(packs.buckets) && packs.buckets > 0);
+    };
+    const directFallback = function () {
+      const row = unitIndex.get(id);
+      const path = row && row.path ? row.path : SLICE + '/unit/' + id + '.json';
+      return fragment('structure/act-history/' + path);
+    };
+    if (isValidPacks(indexUnitPacks)) return loadFromPacks(indexUnitPacks);
+    if ((spine && spine.units_path) || indexPending) {
+      return loadIndex().then(function () {
+        if (isValidPacks(indexUnitPacks)) return loadFromPacks(indexUnitPacks);
+        return directFallback();
+      });
+    }
+    return directFallback();
+  }
+
   function openUnit(id) {
     openedUnit = id;
     follow.hidden = false;
     T.clear(unitView);
     unitView.appendChild(T.el('p', 'placeholder', 'Loading ' + id + '…'));
-    const row = unitIndex.get(id);
-    const path = row && row.path ? row.path : SLICE + '/unit/' + id + '.json';
-    fragment('structure/act-history/' + path).then(renderUnit).catch(function (error) {
+    loadUnitFragment(id).then(renderUnit).catch(function (error) {
       T.clear(unitView);
       unitView.appendChild(T.el('p', 'error',
         'That unit’s history could not be read: ' + String(error.message || error)));
@@ -2223,15 +2255,15 @@
   }
 
   /* The index of every unit is itself a file, and it grows with the record, so
-   * it is fetched when a reader asks to browse rather than at load. Following a
-   * prayer from a station needs no index at all: that path is on the row the
-   * station already carries. */
+   * it is fetched when a reader asks to browse rather than at load. */
   let indexPending = null;
 
   function loadIndex() {
     if (indexPending) return indexPending;
     indexButton.hidden = true;
-    indexPending = fragment(ROOT + '/units.json').then(function (payload) {
+    const unitsPath = (spine && spine.units_path) || (SLICE + '/units.json');
+    indexPending = fragment('structure/act-history/' + unitsPath).then(function (payload) {
+      indexUnitPacks = (payload && payload.unit_packs) || null;
       const units = payload.units || [];
       units.forEach(function (unit) { unitIndex.set(unit.unit, unit); });
       T.fillSelect(unitSelect, units.map(function (unit) {
@@ -2244,6 +2276,9 @@
       }));
       unitSelect.disabled = !units.length;
       return units;
+    }).catch(function (error) {
+      indexPending = null;
+      throw error;
     });
     return indexPending;
   }
@@ -2516,6 +2551,14 @@
   const STAGE_HISTORY = 'structure/act-history/stage-history.json';
   let catalogueData = null;
 
+  function safeManifestPath(manifest, field, fallback) {
+    const value = manifest && typeof manifest[field] === 'string' ? manifest[field] : '';
+    if (value && /^[a-z0-9][a-z0-9._/-]*\.json(?:\.gz)?$/.test(value) && value.indexOf('..') === -1) {
+      return 'structure/act-history/' + value;
+    }
+    return fallback;
+  }
+
   function catalogueValid(data) {
     const object = function (value) { return value && typeof value === 'object' && !Array.isArray(value); };
     const string = function (value) { return typeof value === 'string'; };
@@ -2565,7 +2608,8 @@
             (row.certainty !== 'sourced' || e.source.inspection_status === 'inspected');
         }) && Array.isArray(row.comparison_links) && row.comparison_links.every(function (c) {
           return object(c) && /^[a-z0-9][a-z0-9-]*$/.test(c.id || '') &&
-            c.projection_path === 'comparisons/' + c.id + '.json';
+            (c.projection_path === 'comparisons/' + c.id + '.json' ||
+             c.projection_path === 'comparisons/' + c.id + '.json.gz');
         });
     });
   }
@@ -3739,7 +3783,9 @@
       if (!row || typeof row.text_binding!=='string') return false;
       const id=row.text_binding.replace(/^native-book:/,'');
       return /^[a-z0-9][a-z0-9-]*$/.test(id) && row.text_binding==='native-book:'+id &&
-        row.text_projection_path==='native-texts/'+id+'.json' && /^[0-9a-f]{64}$/.test(row.text_binding_sha256);
+        (row.text_projection_path==='native-texts/'+id+'.json' ||
+         row.text_projection_path==='native-texts/'+id+'.json.gz') &&
+        /^[0-9a-f]{64}$/.test(row.text_binding_sha256);
     };
     if (Object.hasOwn(stage,'text_bindings')) {
       if (Object.hasOwn(stage,'text_binding') || stage.text_coverage!=='partial' ||
@@ -3897,7 +3943,8 @@
     rows.forEach(function (row) {
       if (!row || !/^[a-z0-9][a-z0-9-]*$/.test(row.id || '') ||
           !row.left || !row.right || typeof row.apparatus_caveat !== 'string' ||
-          row.projection_path !== 'comparisons/' + row.id + '.json') {
+          (row.projection_path !== 'comparisons/' + row.id + '.json' &&
+           row.projection_path !== 'comparisons/' + row.id + '.json.gz')) {
         list.appendChild(T.el('p', 'error', 'A configured witness comparison has invalid metadata and cannot be opened.'));
         return;
       }
@@ -3994,7 +4041,8 @@
     const query = document.getElementById('catalogue-query');
     const panel = document.getElementById('catalogue-detail');
     try {
-      const data = await T.loadJSON(CATALOGUE);
+      const manifest = await T.loadJSON(MANIFEST).catch(function () { return null; });
+      const data = await T.loadJSON(safeManifestPath(manifest, 'catalogue_path', CATALOGUE));
       if (!catalogueValid(data)) throw new Error('The source catalogue has an unsupported or malformed record.');
       T.doneBootstrapping();
       catalogueData = data;
@@ -4247,10 +4295,13 @@
     let activeLens = 'chronicle';
     let searchTimer = null;
     try {
+      const manifest = await T.loadJSON(MANIFEST).catch(function () { return null; });
+      const stagePath = safeManifestPath(manifest, 'stage_history_path', STAGE_HISTORY);
+      const cataloguePath = safeManifestPath(manifest, 'catalogue_path', CATALOGUE);
       try {
-        data=await T.loadJSON(STAGE_HISTORY);
+        data=await T.loadJSON(stagePath);
       } catch (_fallbackError) {
-        data=await T.loadJSON(CATALOGUE);
+        data=await T.loadJSON(cataloguePath);
       }
       T.doneBootstrapping();
       if (!stageHistoryEnvelopeValid(data) || !stageHistoryValid(data.stage_history)) throw Error('The historical stage projection is missing or malformed.');

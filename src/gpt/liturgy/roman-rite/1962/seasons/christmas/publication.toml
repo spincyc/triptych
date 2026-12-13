@@ -1,0 +1,33 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "liturgy-reference-v1"
+
+[document.main]
+pdftitle = "Christmas: What the Shepherds Heard"
+pdfsubject = "Christmas in the 1962 Roman Rite from First Vespers of the Nativity through None on January 5, with readings and prayers for each day."
+pdfkeywords = "Christmas, Nativity, Roman Missal, Divine Office, Christmas octave, Holy Name, Church Fathers"
+title-style = "series-detail"
+series-line = "A Triptych Seasonal Handbook"
+title = "Christmas"
+subtitle = "What the Shepherds Heard"
+title-detail = '''A handbook for the 1962 Roman Rite'''
+body = [
+  "sections/05-to-the-reader",
+  "sections/10-a-child-in-swaddling-clothes",
+  "sections/15-christmas-at-rome",
+  "sections/20-keeping-the-feast",
+  "sections/30-night-dawn-and-day",
+  "sections/35-witnesses-to-the-child",
+  "sections/40-simeon-and-anna",
+  "sections/45-the-eighth-day",
+  "sections/50-until-the-star",
+]
+apparatus = [
+  "sections/90-the-daily-course",
+  "sections/92-prayers",
+  { source = "sections/95-about", roles = ["scope-appendix"] },
+  { source = "sections/99-references", roles = ["references"] },
+]

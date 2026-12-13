@@ -103,7 +103,7 @@ module.exports = function liturgy(realm) {
   function structure(calendar, roots) {
     const row = data('structure/propers/index.json').missals.find((one) => one.id === calendar);
     const path = row && row.reader_index ? Payload.indexPath(calendar, row)
-      : 'structure/propers/' + calendar + '.json';
+      : Payload.structurePath(calendar, row);
     return Payload.hydrateSync({ structure: data(path), roots, load: data });
   }
   const ordinaryOf = (calendar) => optional('structure/ordinary/' + calendar + '.json');
@@ -1384,8 +1384,13 @@ module.exports = function liturgy(realm) {
   }
 
   /* Discovery: the published index, found and scored by the page's own search. */
+  function searchIndex(calendar) {
+    const row = (data('structure/propers/index.json').missals || []).find((one) => one.id === calendar);
+    return data(Payload.searchPath(calendar, row));
+  }
+
   function catalogue(calendar) {
-    const index = data('structure/propers/search/' + calendar + '.json');
+    const index = searchIndex(calendar);
     // The page's own list presentation: the stated list season, marks and notes.
     const notes = S.listNotes(index.rows);
     return {
@@ -1406,7 +1411,7 @@ module.exports = function liturgy(realm) {
   }
 
   function search(calendar, query) {
-    const index = data('structure/propers/search/' + calendar + '.json');
+    const index = searchIndex(calendar);
     return S.find(index, query).map((hit) => hit.ordinal);
   }
 

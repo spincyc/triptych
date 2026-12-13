@@ -60,7 +60,7 @@ DAY_HASH_KEYS = {
 }
 
 NODE_PRELUDE = r"""
-const productFixturePath = file => require(require('path').join(process.cwd(), 'tools/tests/_product_data.cjs')).repositoryPath(process.cwd(), file);
+const readProductJSON = file => require(require('path').join(process.cwd(), 'tools/tests/_product_data.cjs')).readProductJSON(process.cwd(), file);
 
 const fs = require('fs');
 const C = require('./src/web/browser/liturgy/reader-state.js');
@@ -68,7 +68,7 @@ const A = require('./src/web/browser/liturgy/reader-state-adapters.js');
 const M = require('./src/web/browser/liturgy/assembly-model.js');
 const input = JSON.parse(fs.readFileSync(0, 'utf8'));
 const base = 'src/web/data/structure/';
-const read = (path) => JSON.parse(fs.readFileSync(productFixturePath(path), 'utf8'));
+const read = (path) => readProductJSON(path);
 
 function derive(id, date) {
   return M.derive({

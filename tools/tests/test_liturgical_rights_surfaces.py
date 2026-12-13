@@ -997,7 +997,7 @@ def text_units(value: str, path: Path | None = None) -> list[str]:
     paragraphs = re.split(r"\n\s*\n", value)
     units.extend(paragraphs)
     units.extend(textwrap.dedent(paragraph).strip() for paragraph in paragraphs)
-    suffix = path.suffix.casefold() if path is not None else ""
+    suffix = ".json" if (path is not None and path.name.casefold().endswith(".json.gz")) else (path.suffix.casefold() if path is not None else "")
     if suffix in {".json", ".yaml", ".yml"}:
         try:
             document = json.loads(value) if suffix == ".json" else yaml.safe_load(value)
@@ -2083,8 +2083,12 @@ def download_findings(
         digest = hashlib.sha256(content).hexdigest()
         if digest in digests:
             findings.append(f"{path}: duplicates protected artifact {digests[digest]}")
-        if path.suffix.lower() in text_suffixes:
-            decoded = content.decode("utf-8", errors="replace")
+        if path.suffix.lower() in text_suffixes or path.name.lower().endswith(".json.gz"):
+            raw_text = content
+            if path.name.lower().endswith(".json.gz") and content[:2] == b"\x1f\x8b":
+                import gzip
+                raw_text = gzip.decompress(content)
+            decoded = raw_text.decode("utf-8", errors="replace")
             for identity in present(decoded, ordered_identities, identity_markers):
                 findings.append(f"{path}: exposes protected identity {identity}")
             findings.extend(

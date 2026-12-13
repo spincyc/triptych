@@ -187,7 +187,7 @@ def verify_progression(stages: dict[str, dict], transitions: list[dict]) -> None
 
 def load(root: Path, *, catalogue_ids: set[str], comparisons: dict[str, dict], fingerprint,
          default_tradition_id: str | None = None, catalogue_records: dict[str, dict] | None = None,
-         binding_loader=None) -> dict:
+         binding_loader=None, projection_suffix: str = ".json") -> dict:
     """Read the canonical dossier directory; preserve authored order within files.
 
     The owning engine supplies its shared fingerprint function. Missing dossiers
@@ -330,7 +330,7 @@ def load(root: Path, *, catalogue_ids: set[str], comparisons: dict[str, dict], f
                 bound_inputs[stamp["path"]] = stamp
             if "text_bindings" in row:
                 projections.append({"text_binding": binding_id, "title": payload["title"],
-                                    "text_projection_path": "native-texts/" + binding["id"] + ".json",
+                                    "text_projection_path": "native-texts/" + binding["id"] + projection_suffix,
                                     "text_binding_sha256": binding["sha256"]})
         if "text_bindings" in row:
             row["text_projections"] = projections

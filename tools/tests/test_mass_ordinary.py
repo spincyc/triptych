@@ -37,11 +37,25 @@ from pathlib import Path
 
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _product_data import browser_data_root
+from _product_data import browser_data_root, read_json
 
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "scripts"))
+import _gzip_packs
+
 DATA = browser_data_root(ROOT) / 'structure/ordinary'
 PROPERS = browser_data_root(ROOT) / 'structure/propers'
+
+
+def read_proper_structure(calendar: str) -> dict:
+    return read_json(f"structure/propers/{calendar}.json", ROOT)
+
+
+def read_proper_mass(calendar: str, key: str) -> dict:
+    packed = PROPERS / "mass-packs" / calendar / f"{_gzip_packs.bucket_name(key, 16)}.json.gz"
+    if packed.is_file():
+        return _gzip_packs.read_json_or_gz(packed)[key]["mass"]
+    return json.loads((PROPERS / "mass" / calendar / f"{key}.json").read_text(encoding="utf-8"))["mass"]
 DAY_JS = ROOT / "src" / "web" / "browser" / "liturgy" / "day.js"
 DAY_HTML = ROOT / "src" / "web" / "browser" / "liturgy" / "day.html"
 FORMULARY_JS = ROOT / "src" / "web" / "browser" / "liturgy" / "liturgy.js"
@@ -1154,10 +1168,10 @@ class OrdinarySlots(unittest.TestCase):
         supply every slot name from its own corpus.
         """
         corpus_names = set()
-        for path in PROPERS.glob("*.json"):
+        for path in (*PROPERS.glob("*.json"), *PROPERS.glob("*.json.gz")):
             if path.name == "index.json":
                 continue
-            corpus = json.loads(path.read_text(encoding="utf-8"))
+            corpus = _gzip_packs.read_json_or_gz(path)
             corpus_names.update(
                 proper.get("name")
                 for mass in corpus.get("masses", [])
@@ -1166,8 +1180,10 @@ class OrdinarySlots(unittest.TestCase):
         for name, file in self.files.items():
             path = PROPERS / (name + ".json")
             if not path.is_file():
+                path = PROPERS / (name + ".json.gz")
+            if not path.is_file():
                 self.skipTest("no propers layer written")
-            corpus = json.loads(path.read_text(encoding="utf-8"))
+            corpus = _gzip_packs.read_json_or_gz(path)
             used = {proper.get("name")
                     for mass in corpus.get("masses", [])
                     for proper in mass.get("propers", [])}
@@ -1198,8 +1214,7 @@ class OrdinaryTool(unittest.TestCase):
         ordinary = json.loads((DATA / "postconciliar.json").read_text())
         for key in ("presentation-lord", "ash-wednesday", "lent-1-saturday"):
             with self.subTest(mass=key):
-                payload = PROPERS / "mass" / "postconciliar" / f"{key}.json"
-                propers = json.loads(payload.read_text())["mass"]["propers"]
+                propers = read_proper_mass("postconciliar", key)["propers"]
                 self.tool_module.check_form_seating(
                     ordinary, propers, key, mass=key, full=True,
                 )
@@ -1283,10 +1298,16 @@ class OrdinaryTool(unittest.TestCase):
         script = r"""
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
+const path = require('node:path');
+const zlib = require('node:zlib');
+const P = require('./src/web/browser/liturgy/reader-proper-payload.js');
 const S = require('./src/web/browser/liturgy/ordinary-seating.js');
-const [ordinaryPath, massPath] = process.argv.slice(1);
+const [ordinaryPath, propersDir, calendar, key] = process.argv.slice(1);
 const ordinary = JSON.parse(fs.readFileSync(ordinaryPath));
-const mass = JSON.parse(fs.readFileSync(massPath)).mass;
+const packed = path.join(propersDir, 'mass-packs', calendar, P.bucketName(key, 16) + '.json.gz');
+const mass = fs.existsSync(packed)
+  ? JSON.parse(zlib.gunzipSync(fs.readFileSync(packed)).toString('utf8'))[key].mass
+  : JSON.parse(fs.readFileSync(path.join(propersDir, 'mass', calendar, key + '.json'))).mass;
 const context = {calendar: ordinary.calendar, mass: mass.key, formId: 'main', properRows: mass.propers};
 const facts = S.predicateFacts({date: '2027-03-24', appointments: mass.ordinary_appointments});
 facts['proper-rite-context'] = context;
@@ -1330,7 +1351,7 @@ assert(!S.shownElements(ordinary).some(row => row.element.key === request.key));
 """
         completed = subprocess.run(
             ["node", "-e", script, str(DATA / "roman-1962.json"),
-             str(PROPERS / "mass/roman-1962/holy-wednesday.json")],
+             str(PROPERS), "roman-1962", "holy-wednesday"],
             cwd=ROOT, capture_output=True, text=True)
         self.assertEqual(completed.returncode, 0, completed.stdout + completed.stderr)
 
@@ -1338,11 +1359,17 @@ assert(!S.shownElements(ordinary).some(row => row.element.key === request.key));
         script = r"""
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
+const path = require('node:path');
+const zlib = require('node:zlib');
+const P = require('./src/web/browser/liturgy/reader-proper-payload.js');
 const S = require('./src/web/browser/liturgy/ordinary-seating.js');
-const [ordinaryPath, massesPath] = process.argv.slice(1);
+const [ordinaryPath, propersDir] = process.argv.slice(1);
 const ordinary = JSON.parse(fs.readFileSync(ordinaryPath));
 function assemble(key, choices) {
-  const mass = JSON.parse(fs.readFileSync(massesPath + '/' + key + '.json')).mass;
+  const packed = path.join(propersDir, 'mass-packs', 'postconciliar', P.bucketName(key, 16) + '.json.gz');
+  const mass = fs.existsSync(packed)
+    ? JSON.parse(zlib.gunzipSync(fs.readFileSync(packed)).toString('utf8'))[key].mass
+    : JSON.parse(fs.readFileSync(path.join(propersDir, 'mass', 'postconciliar', key + '.json'))).mass;
   const context = {calendar: ordinary.calendar, mass: key, formId: 'main', choices};
   const prepared = S.prepareProperAppointments(mass.propers, context);
   const rite = {...context, properRows: prepared.rows, properSelections: prepared.selections};
@@ -1383,7 +1410,7 @@ for (const lighting of ['printed-antiphon', 'other-suitable-chant']) {
 """
         result = subprocess.run(
             ["node", "-e", script, str(DATA / "postconciliar.json"),
-             str(PROPERS / "mass/postconciliar")],
+             str(PROPERS)],
             cwd=ROOT, capture_output=True, text=True)
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
 
@@ -1391,10 +1418,16 @@ for (const lighting of ['printed-antiphon', 'other-suitable-chant']) {
         script = r"""
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
+const path = require('node:path');
+const zlib = require('node:zlib');
+const P = require('./src/web/browser/liturgy/reader-proper-payload.js');
 const S = require('./src/web/browser/liturgy/ordinary-seating.js');
-const [ordinaryPath, massPath] = process.argv.slice(1);
+const [ordinaryPath, propersDir, calendar, key] = process.argv.slice(1);
 const ordinary = JSON.parse(fs.readFileSync(ordinaryPath));
-const mass = JSON.parse(fs.readFileSync(massPath)).mass;
+const packed = path.join(propersDir, 'mass-packs', calendar, P.bucketName(key, 16) + '.json.gz');
+const mass = fs.existsSync(packed)
+  ? JSON.parse(zlib.gunzipSync(fs.readFileSync(packed)).toString('utf8'))[key].mass
+  : JSON.parse(fs.readFileSync(path.join(propersDir, 'mass', calendar, key + '.json'))).mass;
 const dismissal = 'main/maundy-dismissal';
 const mandatum = 'main/maundy-mandatum';
 for (const choice of [null, 'solemn', 'authorized-low-mass']) {
@@ -1438,7 +1471,7 @@ for (const choice of [null, 'solemn', 'authorized-low-mass']) {
 """
         completed = subprocess.run(
             ["node", "-e", script, str(DATA / "roman-1962.json"),
-             str(PROPERS / "mass/roman-1962/mass-of-the-lords-supper.json")],
+             str(PROPERS), "roman-1962", "mass-of-the-lords-supper"],
             cwd=ROOT, capture_output=True, text=True)
         self.assertEqual(completed.returncode, 0, completed.stdout + completed.stderr)
 
@@ -1500,7 +1533,7 @@ for (const choice of [null, 'solemn', 'authorized-low-mass']) {
 
     def matthias_seating_case(self):
         ordinary = load("roman-1962")
-        payload = json.loads((PROPERS / "roman-1962.json").read_text(encoding="utf-8"))
+        payload = read_proper_structure("roman-1962")
         mass = next(row for row in payload["masses"]
                     if row["key"] == "s-matthiae-apostoli")
         # Keep the real published candidates and source facts; scope only the
@@ -1603,7 +1636,7 @@ for (const choice of [null, 'solemn', 'authorized-low-mass']) {
         tool = self.tool_module
         ordinary = tool.build(Namespace(root=str(ROOT / "src/sources"),
                                         calendar="roman-1962"))[0]
-        payload = json.loads((PROPERS / "roman-1962.json").read_text(encoding="utf-8"))
+        payload = read_proper_structure("roman-1962")
         mass = next(row for row in payload["masses"]
                     if row["key"] == "s-ioannis-damasceni-confessoris-ecclesiae-doctoris")
         form = {"mass": mass["key"], "form_id": "main",
@@ -1643,7 +1676,7 @@ for (const choice of [null, 'solemn', 'authorized-low-mass']) {
         tool = self.tool_module
         ordinary = tool.build(Namespace(root=str(ROOT / "src/sources"),
                                         calendar="roman-pre-1955"))[0]
-        payload = json.loads((PROPERS / "roman-pre-1955.json").read_text(encoding="utf-8"))
+        payload = read_proper_structure("roman-pre-1955")
         mass = next(row for row in payload["masses"]
                     if row["key"] == "s-ioannis-damasceni-confessoris-ecclesiae-doctoris")
         form = {"mass": mass["key"], "form_id": "main",
@@ -1686,7 +1719,7 @@ process.stdin.on('end', () => {
         self.assertEqual(checked.returncode, 0, checked.stdout + checked.stderr)
     def damascene_seating_case(self):
         ordinary = load("roman-1962")
-        payload = json.loads((PROPERS / "roman-1962.json").read_text(encoding="utf-8"))
+        payload = read_proper_structure("roman-1962")
         mass = next(row for row in payload["masses"]
                     if row["key"] == "s-ioannis-damasceni-confessoris-ecclesiae-doctoris")
         return ordinary, payload, {
@@ -4118,7 +4151,7 @@ class FormularyPage(unittest.TestCase):
             ),
         }
         for missal, (key, count, wanted_digest) in expected.items():
-            file = json.loads((PROPERS / f"{missal}.json").read_text(encoding="utf-8"))
+            file = read_proper_structure(missal)
             mass = next(one for one in file["masses"] if one["key"] == key)
             names = [proper["name"] for proper in mass["propers"]]
             digest = hashlib.sha256(
@@ -4180,7 +4213,7 @@ class FormularyPage(unittest.TestCase):
             "name", "form", "incipit", "text", "translations", "untranslated", "citations"
         )
         for missal, (key, count, wanted_digest) in expected.items():
-            file = json.loads((PROPERS / f"{missal}.json").read_text(encoding="utf-8"))
+            file = read_proper_structure(missal)
             mass = next(one for one in file["masses"] if one["key"] == key)
             rows = [{field: proper.get(field) for field in keys} for proper in mass["propers"]]
             digest = hashlib.sha256(
@@ -4467,7 +4500,7 @@ class ProperPlacementNotesPage(unittest.TestCase):
 # `versicled` would pass while the page they actually load did something else.
 # Only the things that reach the network or the URL are replaced.
 HARNESS = r"""
-const productFixturePath = file => require(require('path').join(process.cwd(), 'tools/tests/_product_data.cjs')).repositoryPath(process.cwd(), file);
+const readProductJSON = file => require(require('path').join(process.cwd(), 'tools/tests/_product_data.cjs')).readProductJSON(process.cwd(), file);
 
 const fs = require('fs');
 const documentListeners = {};
@@ -4534,7 +4567,7 @@ src = src.replace('  start();',
   'seats, seatPropers, shownElements, massEvents };');
 eval(src);
 const P = global.__probe;
-const read = (p) => JSON.parse(fs.readFileSync(productFixturePath(p), 'utf8'));
+const read = (p) => readProductJSON(p);
 const pc = read('src/web/data/structure/ordinary/postconciliar.json');
 const tlm = read('src/web/data/structure/ordinary/roman-1962.json');
 const all = (f) => f.sections.flatMap((s) => s.elements);
@@ -5129,7 +5162,7 @@ process.stdout.write(JSON.stringify(report));
 
 
 PLACEMENT_NOTES_HARNESS = r"""
-const productFixturePath = file => require(require('path').join(process.cwd(), 'tools/tests/_product_data.cjs')).repositoryPath(process.cwd(), file);
+const readProductJSON = file => require(require('path').join(process.cwd(), 'tools/tests/_product_data.cjs')).readProductJSON(process.cwd(), file);
 
 const fs = require('fs');
 const Seating = require('./src/web/browser/liturgy/ordinary-seating.js');
@@ -5138,10 +5171,10 @@ eval(fs.readFileSync(
   'src/web/browser/liturgy/proper-placement-notes.js', 'utf8'));
 
 function events(calendar, massKey) {
-  const ordinary = JSON.parse(fs.readFileSync(productFixturePath(
-    'src/web/data/structure/ordinary/' + calendar + '.json'), 'utf8'));
-  const structure = JSON.parse(fs.readFileSync(productFixturePath(
-    'src/web/data/structure/propers/' + calendar + '.json'), 'utf8'));
+  const ordinary = readProductJSON(
+    'src/web/data/structure/ordinary/' + calendar + '.json');
+  const structure = readProductJSON(
+    'src/web/data/structure/propers/' + calendar + '.json');
   const mass = structure.masses.find((one) => one.key === massKey);
   const shown = Seating.shownElements(ordinary);
   const placed = Seating.seatPropers(mass.propers, Seating.seats(ordinary, shown));

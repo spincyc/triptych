@@ -25,6 +25,11 @@ import tempfile
 
 from _browser_products import ProductError, _validate_recipes, assert_working_output
 from _browser_product_inputs import ADAPTERS
+from _gzip_packs import gunzip_bytes
+
+
+def _is_json_output(name: str) -> bool:
+    return name.endswith(".json") or name.endswith(".json.gz")
 
 
 # Neither act-history nor source-reader reads workflows/ beyond the authority
@@ -256,7 +261,7 @@ def _files(out: Path) -> set[str]:
             raise RecipeError(f"producer output is a symlink: {path.relative_to(out)}")
         if path.is_dir():
             continue
-        if not path.is_file() or path.suffix != ".json":
+        if not path.is_file() or not _is_json_output(path.name):
             raise RecipeError(f"producer output is not a regular JSON file: {path.relative_to(out)}")
         found.add(path.relative_to(out).as_posix())
     return found
@@ -407,7 +412,10 @@ def generate(root: Path, out: Path, product_ids=None, *, environment=None, cache
             # successful command that wrote malformed or non-finite JSON.
             for name in sorted(emitted):
                 source, target = family_out / name, out / name
-                json.loads(source.read_bytes(), parse_constant=lambda value: (_ for _ in ()).throw(RecipeError(f"invalid JSON number {value}")))
+                json.loads(
+                    gunzip_bytes(source.read_bytes()),
+                    parse_constant=lambda value: (_ for _ in ()).throw(RecipeError(f"invalid JSON number {value}")),
+                )
                 if target.exists() or target.is_symlink():
                     raise RecipeError(f"producer output overlaps another family: {name}")
                 target.parent.mkdir(parents=True, exist_ok=True)

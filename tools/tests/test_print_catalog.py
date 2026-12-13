@@ -198,6 +198,31 @@ class SourceFixture(unittest.TestCase):
         self.assertEqual(body.count('¶'), 1)
         self.assertIn('First &amp; verse.', body)
 
+    def test_compact_canonical_json_source_plan_input_matches_indent2_pin_and_rejects_edits(self):
+        base_path = self.root / "src/sources/papal-documents/base-manifest.json"
+        # Freeze the original indent=2 serialization in the source_plan (matching papal manifests).
+        pretty = (json.dumps(self.manifest, ensure_ascii=False, sort_keys=True, indent=2) + "\n").encode("utf-8")
+        self.plan["selection_plan"]["inputs"][0] = {
+            "path": "src/sources/papal-documents/base-manifest.json",
+            "sha256": digest(pretty),
+        }
+        plan_ref = self.freeze("release/papal-documents/inputs/plan.json", self.plan)
+        self.release["source_plan"] = plan_ref
+        self.save_release()
+        # Compact canonical JSON whose indent=2 expansion matches the frozen SHA-256.
+        compact = (json.dumps(self.manifest, ensure_ascii=False, sort_keys=True, separators=(",", ":")) + "\n").encode("utf-8")
+        base_path.write_bytes(compact)
+        pages = catalog.source_pages(self.root)
+        self.assertIn("papal-documents/1903-01-01--fixture--en--1234567890123456.html", pages)
+
+        # Any semantic mutation fails closed immediately.
+        mutated = dict(self.manifest, revision="2099-01-01T00:00:00Z")
+        base_path.write_bytes(
+            (json.dumps(mutated, ensure_ascii=False, sort_keys=True, separators=(",", ":")) + "\n").encode("utf-8")
+        )
+        with self.assertRaisesRegex(catalog.PrintCatalogError, "source evidence SHA-256 mismatch"):
+            catalog.source_pages(self.root)
+
 
 class CorpusTests(unittest.TestCase):
     def test_all_admitted_papal_and_six_full_tracks_without_pdf_reads(self):

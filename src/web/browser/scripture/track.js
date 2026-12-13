@@ -86,6 +86,7 @@
   let lastRenderedTarget = null;
   let paragraphsIndexPromise = null;
   const paragraphCache = new Map();
+  const paragraphPacks = T.createPackLoader(8);
 
   const printing = T.bindPrint({
     root: content,
@@ -121,8 +122,21 @@
   }
 
   function loadChapterParagraphs(index, bibleId, book, chapter) {
-    const path = P.paragraphFilePath(index, bibleId, book, chapter);
-    if (!path) return Promise.resolve(null);
+    const target = P.paragraphTarget(index, bibleId, book, chapter);
+    if (!target) return Promise.resolve(null);
+    if (target.packed) {
+      return paragraphPacks.load(target.path).then(
+        (pack) => {
+          if (!pack || typeof pack !== 'object' || !Object.prototype.hasOwnProperty.call(pack, target.key)) {
+            return null;
+          }
+          const entry = pack[target.key];
+          return entry && entry.breaks && typeof entry.breaks === 'object' ? entry.breaks : null;
+        },
+        () => null
+      );
+    }
+    const path = target.path;
     if (paragraphCache.has(path)) return paragraphCache.get(path);
     const pending = T.loadJSON(path).then(
       (file) => (file && file.breaks && typeof file.breaks === 'object' ? file.breaks : null),

@@ -832,6 +832,26 @@ comparison_ids=["constructed-pair"]
         catalogue = history.catalogue(self.source, self.root, act_loader=lambda path: {})
         self.assertEqual(["links:sharing"], catalogue["comparisons"][0]["relationship_ids"])
         self.assertEqual("comparisons/constructed-pair.json", catalogue["relationships"][0]["comparison_links"][0]["projection_path"])
+        compressed_catalogue = history.catalogue(self.source, self.root, act_loader=lambda path: {}, compressed=True)
+        self.assertEqual("comparisons/constructed-pair.json.gz", compressed_catalogue["comparisons"][0]["projection_path"])
+        self.assertEqual("comparisons/constructed-pair.json.gz",
+                         compressed_catalogue["relationships"][0]["comparison_links"][0]["projection_path"])
+        gz_cat = self.root / "catalogue.json.gz"
+        gz_stage = self.root / "stage-history.json.gz"
+        history.write_catalogue(compressed_catalogue, gz_cat)
+        history.write_catalogue(compressed_catalogue, gz_cat, check=True)
+        history.write_stage_history(history.stage_history_projection(compressed_catalogue), gz_stage)
+        history.write_stage_history(history.stage_history_projection(compressed_catalogue), gz_stage, check=True)
+        from _gzip_packs import is_gzip, read_json_or_gz
+        for target in (gz_cat, gz_stage):
+            raw = target.read_bytes()
+            self.assertTrue(is_gzip(raw))
+            self.assertEqual(raw[4:8], b"\x00\x00\x00\x00")
+            self.assertEqual(raw[9], 255)
+        self.assertEqual(compressed_catalogue, read_json_or_gz(gz_cat))
+        xref_path = self.root / "edition-cross-references.json"
+        history.write_edition_cross_references(compressed_catalogue, xref_path, self.root)
+        self.assertFalse(is_gzip(xref_path.read_bytes()))
         self.source.write_text(self.source.read_text().replace('record_id="research:second"', 'record_id="research:manuscript"'))
         with self.assertRaisesRegex(history.HistoryError, "endpoints do not match"):
             self.compare()

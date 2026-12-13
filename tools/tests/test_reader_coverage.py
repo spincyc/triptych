@@ -11,11 +11,21 @@ import sys
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _product_data import browser_data_root
+from _product_data import browser_data_root, read_json
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
+import _gzip_packs
 import _missal_coverage as coverage
+
+
+def read_data(data_root: Path, rel: str):
+    path = data_root / rel
+    if not path.is_file() and rel.endswith(".json"):
+        gz = data_root / (rel + ".gz")
+        if gz.is_file():
+            path = gz
+    return _gzip_packs.read_json_or_gz(path)
 
 NODE = r"""
 const fs = require('fs');
@@ -219,7 +229,7 @@ class ReaderCoverageTests(unittest.TestCase):
         self.assertEqual(node(op="oration", proper=row, witness="project-created")["text"], "Project study words")
 
     def test_all_souls_witness_gap_does_not_deny_another_held_english_body(self):
-        data = json.loads((browser_data_root(ROOT) / 'structure/propers/roman-1962.json').read_text())
+        data = read_json("structure/propers/roman-1962.json", ROOT)
         mass = next(row for row in data["masses"]
                     if row["key"] == "commemoratione-omnium-fidelium-defunctorum")
         caswall = "edition.edward-caswall.lyra-catholica.london-1849"
@@ -299,8 +309,8 @@ class ReaderCoverageTests(unittest.TestCase):
 
     def test_selected_ordinary_witnesses_respect_the_mass_frame_and_preserve_proper_links(self):
         root = Path(os.environ["TRIPTYCH_COVERAGE_DATA"]) if os.environ.get("TRIPTYCH_COVERAGE_DATA") else browser_data_root(ROOT)
-        ordinary = json.loads((root / "structure/ordinary/postconciliar.json").read_text())
-        structure = json.loads((root / "structure/propers/postconciliar.json").read_text())
+        ordinary = read_data(root, "structure/ordinary/postconciliar.json")
+        structure = read_data(root, "structure/propers/postconciliar.json")
         structure["masses"] = [m for m in structure["masses"] if m["key"] in {"advent-1", "good-friday"}]
         for choice, expected in (("ep-ii", "EP2-A4.pdf"), ("ep-iii", "EP3-A4.pdf")):
             actual = node(op="ordinary-links", structure=structure, ordinary=ordinary,
@@ -343,7 +353,7 @@ class ReaderCoverageTests(unittest.TestCase):
         for family in ("propers", "ordinary"):
             for calendar in ("roman-1962", "postconciliar", "roman-pre-1955"):
                 with self.subTest(family=family, calendar=calendar):
-                    data = json.loads((data_root / "structure" / family / (calendar + ".json")).read_text())
+                    data = read_data(data_root, f"structure/{family}/{calendar}.json")
                     self.assertEqual(data["coverage"]["schema"], coverage.SCHEMA)
                     units = ([unit for mass in data["masses"] for unit in coverage.proper_units(mass)]
                              if family == "propers" else
@@ -357,7 +367,7 @@ class ReaderCoverageTests(unittest.TestCase):
 
     def test_real_easter_sequence_aliases_leave_one_readable_witness(self):
         data_root = Path(os.environ["TRIPTYCH_COVERAGE_DATA"]) if os.environ.get("TRIPTYCH_COVERAGE_DATA") else browser_data_root(ROOT)
-        data = json.loads((data_root / "structure/propers/roman-1962.json").read_text())
+        data = read_data(data_root, "structure/propers/roman-1962.json")
         data["masses"] = [mass for mass in data["masses"] if mass["key"] == "easter-sunday"]
         data["masses"][0]["kind"] = "contract"
         result = node(op="adapt", structure=data)
@@ -368,7 +378,7 @@ class ReaderCoverageTests(unittest.TestCase):
 
     def test_real_mixed_only_proper_accepts_its_body_witness(self):
         data_root = Path(os.environ["TRIPTYCH_COVERAGE_DATA"]) if os.environ.get("TRIPTYCH_COVERAGE_DATA") else browser_data_root(ROOT)
-        data = json.loads((data_root / "structure/propers/roman-1962.json").read_text())
+        data = read_data(data_root, "structure/propers/roman-1962.json")
         mass = next(mass for mass in data["masses"] if mass["key"] == "pentecost-19")
         mixed = next(row for row in mass["propers"] if row["name"] == "Introit")
         self.assertIn("scripture_component", mixed["coverage"])

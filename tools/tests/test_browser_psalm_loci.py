@@ -29,7 +29,7 @@ import subprocess
 import unittest
 from pathlib import Path
 
-from tools.tests._product_data import browser_data_root
+from tools.tests._product_data import browser_data_root, read_json
 
 ROOT = Path(__file__).resolve().parents[2]
 DATA = browser_data_root(ROOT)
@@ -127,9 +127,7 @@ def bible(edition: str) -> dict:
 
 def citation(calendar: str, mass: str, proper: str, ref: str) -> tuple[dict, str]:
     """A tracked structure citation, and the numbering its file declares."""
-    payload = json.loads(
-        (DATA / f"structure/propers/{calendar}.json").read_text(encoding="utf-8")
-    )
+    payload = read_json(f"structure/propers/{calendar}.json", ROOT)
     (found,) = [row for row in payload["masses"] if row["key"] == mass]
     owners = []
     for row in found["propers"]:

@@ -9,7 +9,7 @@ import { createServer } from 'node:http';
 import { mkdtemp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { extname, join, resolve, sep } from 'node:path';
 import process from 'node:process';
-import { gzipSync } from 'node:zlib';
+import { gunzipSync, gzipSync } from 'node:zlib';
 import { refreshCoverage } from './reader_coverage_fixture.mjs';
 
 const ROOT = resolve(process.env.TRIPTYCH_REVIEW_ROOT || resolve(import.meta.dirname, '../..'));
@@ -130,14 +130,17 @@ function staticServer() {
       if (/^src\/web\/data\/[^/]+\/chapters\//.test(relative)) {
         relative = relative.replace(/^src\/web\/data\//, 'src/sources/bibles/');
       }
-      if (SOURCE_ONLY && /^src\/web\/data\/structure\/propers\/[^/]+\.json$/.test(relative)) {
+      if (SOURCE_ONLY && /^src\/web\/data\/structure\/propers\/[^/]+\.json(?:\.gz)?$/.test(relative)) {
         relative = relative.replace('src/web/data/structure/propers', SOURCE_PROPERS);
       }
       const file = resolve(ROOT, relative || 'README.md');
       if (file !== ROOT && !file.startsWith(ROOT + sep)) throw new Error('outside root');
       let body = await readFile(repositoryPath(ROOT, file));
-      if (missingEnglish && relative.endsWith('/structure/propers/roman-1962.json')) {
-        body = Buffer.from(JSON.stringify(withMissingEnglish(body.toString('utf8'))));
+      if (missingEnglish && (relative.endsWith('/structure/propers/roman-1962.json') ||
+          relative.endsWith('/structure/propers/roman-1962.json.gz'))) {
+        const raw = body.length >= 2 && body[0] === 0x1f && body[1] === 0x8b ? gunzipSync(body) : body;
+        const mutated = Buffer.from(JSON.stringify(withMissingEnglish(raw.toString('utf8'))));
+        body = relative.endsWith('.gz') ? gzipSync(mutated) : mutated;
       }
       if (missingEnglish && relative.endsWith('/structure/propers/index.json')) {
         const index = JSON.parse(body);
@@ -839,7 +842,8 @@ async function surfaceOverflow(cdp, name) {
 async function bibleClaimAudit(cdp, debug, calendar) {
   return evaluate(cdp, `(async () => {
     const T = window.Triptych;
-    const structure = await T.loadJSON('structure/propers/${calendar}.json');
+    const idx = await T.loadJSON('structure/propers/index.json');
+    const structure = await T.loadJSON((idx.missals.find(r => r.id === '${calendar}')?.structure_file) || 'structure/propers/${calendar}.json');
     const events = [];
     (window[${JSON.stringify(debug)}].semantic.events || []).forEach(row => {
       if (row.kind === 'proper') events.push(row);
@@ -900,7 +904,8 @@ function assertBibleClaims(rows, label) {
 async function textStructureAudit(cdp, calendar, massKey) {
   return evaluate(cdp, `(async () => {
     const T = window.Triptych;
-    const structure = await T.loadJSON('structure/propers/${calendar}.json');
+    const idx = await T.loadJSON('structure/propers/index.json');
+    const structure = await T.loadJSON((idx.missals.find(r => r.id === '${calendar}')?.structure_file) || 'structure/propers/${calendar}.json');
     const mass = structure.masses.find(row => row.key === ${JSON.stringify(massKey)});
     const clean = text => String(text || '').replace(/\\s+/g, ' ').trim();
     const shown = node => {
@@ -1025,7 +1030,8 @@ function assertCopied(row, label) {
 async function mixedClaimAudit(cdp, calendar, massKey) {
   return evaluate(cdp, `(async () => {
     const T = window.Triptych;
-    const structure = await T.loadJSON('structure/propers/${calendar}.json');
+    const idx = await T.loadJSON('structure/propers/index.json');
+    const structure = await T.loadJSON((idx.missals.find(r => r.id === '${calendar}')?.structure_file) || 'structure/propers/${calendar}.json');
     const bibles = await T.loadJSON('bibles.json');
     const wanted = new URLSearchParams(location.hash.slice(1)).get('bible');
     const bible = bibles.bibles.find(row => row.id === wanted);
@@ -1092,7 +1098,8 @@ async function claimsSurvivePrint(cdp) {
 // contract rather than against a fixed count (C2).
 async function latinExactIncomplete(cdp, calendar) {
   return evaluate(cdp, `(async () => {
-    const structure = await window.Triptych.loadJSON('structure/propers/${calendar}.json');
+    const idx = await window.Triptych.loadJSON('structure/propers/index.json');
+    const structure = await window.Triptych.loadJSON((idx.missals.find(r => r.id === '${calendar}')?.structure_file) || 'structure/propers/${calendar}.json');
     const report = window.Triptych.summarizeCoverage(
       window.Triptych.selectedCoverageUnits(dayReaderDebug.semantic, structure));
     const row = report.languages.find(one => one.lang === 'la');
@@ -1105,7 +1112,8 @@ async function latinExactIncomplete(cdp, calendar) {
 async function unitAbsenceAudit(cdp, calendar) {
   return evaluate(cdp, `(async () => {
     const T = window.Triptych;
-    const structure = await T.loadJSON('structure/propers/${calendar}.json');
+    const idx = await T.loadJSON('structure/propers/index.json');
+    const structure = await T.loadJSON((idx.missals.find(r => r.id === '${calendar}')?.structure_file) || 'structure/propers/${calendar}.json');
     const asked = dayReaderDebug.state.languages.orations;
     const events = [];
     (dayReaderDebug.semantic.events || []).forEach(row => {
@@ -2800,7 +2808,8 @@ async function runAssertions(cdp, base) {
   await test('C2 G11: pre-1955 Day states the inherited, uncollated recension caveat on screen, in Details and in print', async () => {
     await navigateCandidate(cdp, base, STATES.pentecostPre1955);
     const value = await evaluate(cdp, `(async () => {
-      const structure = await window.Triptych.loadJSON('structure/propers/roman-pre-1955.json');
+      const idx = await window.Triptych.loadJSON('structure/propers/index.json');
+      const structure = await window.Triptych.loadJSON((idx.missals.find(r => r.id === 'roman-pre-1955')?.structure_file) || 'structure/propers/roman-pre-1955.json');
       const notice = document.querySelector('#coverage-notice');
       return {
         coverage: structure.recension_coverage,
@@ -2854,7 +2863,8 @@ async function runAssertions(cdp, base) {
   await test('C2 G13: Details reports the explicitly selected formulary and form, and only what remains open', async () => {
     await navigateCandidate(cdp, base, STATES.pentecostPostDayEnglish);
     const value = await evaluate(cdp, `(async () => {
-      const structure = await window.Triptych.loadJSON('structure/propers/postconciliar.json');
+      const idx = await window.Triptych.loadJSON('structure/propers/index.json');
+      const structure = await window.Triptych.loadJSON((idx.missals.find(r => r.id === 'postconciliar')?.structure_file) || 'structure/propers/postconciliar.json');
       const mass = structure.masses.find(row => row.key === 'pentecost');
       return { outcome: dayReaderDebug.outcome, name: mass.name,
         form: (mass.forms || []).find(row => row.id === 'day').name,

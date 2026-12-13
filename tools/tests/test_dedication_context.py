@@ -12,7 +12,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _product_data import browser_data_root
+from _product_data import browser_data_root, read_json
 rubrics = SourceFileLoader("dedication_rubrics_model", str(ROOT / "tools/calendar-rubrics")).load_module()
 days = SourceFileLoader("dedication_days_model", str(ROOT / "tools/calendar-days")).load_module()
 
@@ -153,8 +153,8 @@ class DedicationContextTests(unittest.TestCase):
 
     def test_live_reader_projection_keeps_commemoration_and_unresolved_location_honest(self):
         data = browser_data_root(ROOT)
-        structure = json.loads((data / "structure/propers/roman-1962.json").read_text())
-        ordinary = json.loads((data / "structure/ordinary/roman-1962.json").read_text())
+        structure = read_json("structure/propers/roman-1962.json", ROOT)
+        ordinary = read_json("structure/ordinary/roman-1962.json", ROOT)
         request = json.loads((ROOT / "tools/tests/fixtures/liturgy-reader-state/v1/day-roman-1962-2026-08-02.json").read_text())["requested"]
         self.model("""
           const a=require(process.argv[1].replace('assembly-model.js','reader-state-adapters.js'));

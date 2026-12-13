@@ -24,14 +24,14 @@ from _product_data import browser_data_root
 ROOT = Path(__file__).resolve().parents[2]
 
 NODE = r"""
-const productFixturePath = file => require(require('path').join(process.cwd(), 'tools/tests/_product_data.cjs')).repositoryPath(process.cwd(), file);
+const readProductJSON = file => require(require('path').join(process.cwd(), 'tools/tests/_product_data.cjs')).readProductJSON(process.cwd(), file);
 
 const fs = require('fs');
 const root = process.cwd() + '/src/web/browser/liturgy/';
 const C = require(root + 'reader-state.js');
 const A = require(root + 'reader-state-adapters.js');
 const M = require(root + 'assembly-model.js');
-const read = (p) => JSON.parse(fs.readFileSync(productFixturePath(p), 'utf8'));
+const read = (p) => readProductJSON(p);
 const input = JSON.parse(fs.readFileSync(0, 'utf8'));
 function request(entrance, calendar, date, form, choices) {
   const held = {

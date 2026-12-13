@@ -107,6 +107,7 @@ from _browser_products import (
 )
 from _eucharistic_texts import AdapterError
 from _act_history_preview import PreviewError
+from _gzip_packs import bucket_name, bucket_width, write_gzip_json
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_SOURCE = ROOT / "src/sources/inventories/roman-holy-week-acts-v1.toml"
@@ -4098,6 +4099,26 @@ def unit_histories(order: list[str], acts: dict[str, dict], sets: dict[str, dict
     return histories
 
 
+UNIT_PACK_SCHEMA = "triptych-hash-packs/v1"
+UNIT_PACK_LARGE_THRESHOLD = 500
+UNIT_PACK_LARGE_BUCKETS = 64
+UNIT_PACK_SMALL_BUCKETS = 1
+
+
+def unit_pack_meta(slice_id: str, unit_count: int) -> dict:
+    buckets = (
+        UNIT_PACK_LARGE_BUCKETS
+        if unit_count > UNIT_PACK_LARGE_THRESHOLD
+        else UNIT_PACK_SMALL_BUCKETS
+    )
+    return {
+        "schema": UNIT_PACK_SCHEMA,
+        "buckets": buckets,
+        "prefix": f"{slice_id}/unit-packs/",
+        "suffix": ".json.gz",
+    }
+
+
 def write_json(target: Path, payload: dict) -> None:
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(
@@ -4106,17 +4127,26 @@ def write_json(target: Path, payload: dict) -> None:
     )
 
 
+def write_json_or_gz(target: Path, payload: dict) -> None:
+    if target.name.endswith(".gz"):
+        write_gzip_json(target, payload)
+    else:
+        write_json(target, payload)
+
+
 def fragments(data: dict, root: Path, slice_id: str, *, selected: str | None = None,
-              emit=None) -> dict[str, dict]:
-    """Write one file per station, per state and per unit; return the summaries.
+              emit=None, compressed: bool = False) -> dict[str, dict]:
+    """Write one file per station, per state and per unit (or hash-bucketed packs); return the summaries.
 
     The file names come from `sorted_name`, the same helper the spine's
     `station_path` and `state_path` are built from, so there is one naming rule
     and the page follows the path it was given rather than composing one.
     """
+    suffix = ".json.gz" if compressed else ".json"
+
     def write(target: Path, payload: dict) -> None:
         if selected is None or target.relative_to(root).as_posix() == selected:
-            (emit or write_json)(target, payload)
+            (emit or write_json_or_gz)(target, payload)
 
     vocab = vocabulary_of(data)
     is_law = vocab.name == "law"
@@ -4247,13 +4277,24 @@ def fragments(data: dict, root: Path, slice_id: str, *, selected: str | None = N
                  for field in ("from", "kind", "instrument", "citation", "basis")}
                 for row in receptions_of(act)
             ]
-        write(root / slice_id / "station" / f"{name}.json", {**sets[act_id], "edges": edges})
+        write(root / slice_id / "station" / f"{name}{suffix}", {**sets[act_id], "edges": edges})
         write(
-            root / slice_id / "state" / f"{name}.json",
+            root / slice_id / "state" / f"{name}{suffix}",
             standing(act_id, act, states[act_id], slice_id=slice_id if is_law else None),
         )
-    for unit_id, history in sorted(histories.items()):
-        write(root / slice_id / "unit" / f"{unit_id}.json", history)
+    pack_meta = unit_pack_meta(slice_id, len(histories)) if compressed else None
+    if compressed:
+        assert pack_meta is not None
+        buckets = pack_meta["buckets"]
+        width = bucket_width(buckets)
+        packed: dict[str, dict[str, dict]] = {f"{idx:0{width}d}": {} for idx in range(buckets)}
+        for unit_id, history in sorted(histories.items()):
+            packed[bucket_name(unit_id, buckets)][unit_id] = history
+        for bucket_id, entries in sorted(packed.items()):
+            write(root / slice_id / "unit-packs" / f"{bucket_id}.json.gz", entries)
+    else:
+        for unit_id, history in sorted(histories.items()):
+            write(root / slice_id / "unit" / f"{unit_id}.json", history)
 
     ordered_histories = (
         sorted(
@@ -4276,7 +4317,7 @@ def fragments(data: dict, root: Path, slice_id: str, *, selected: str | None = N
             "left_at": history["left_at"],
             "standing": history["standing"],
             "stations": len(history["stations"]),
-            "path": f"{slice_id}/unit/{history['unit']}.json",
+            **({} if compressed else {"path": f"{slice_id}/unit/{history['unit']}.json"}),
             # Which line the unit belongs to, DERIVED from the act that first
             # carried it rather than typed on the unit. Two codes number
             # independently, so a page that could not tell which body of law a
@@ -4316,8 +4357,9 @@ def fragments(data: dict, root: Path, slice_id: str, *, selected: str | None = N
         if is_law
         else sorted(groups.items())
     )
-    write(root / slice_id / "units.json", {
+    write(root / slice_id / f"units{suffix}", {
         "slice": slice_id,
+        **({"unit_packs": pack_meta} if pack_meta is not None else {}),
         "units": index,
         # The containers themselves, so a reader of the index can be shown
         # `Liber VII` and its subject rather than a slug. Written beside the
@@ -4383,7 +4425,7 @@ def fragments(data: dict, root: Path, slice_id: str, *, selected: str | None = N
         line_order = [line["id"] for line in (data.get("lines") or [])]
         for line_id in sorted(by_line, key=lambda lid: (line_order.index(lid) if lid in line_order else 999, lid)):
             entries = by_line[line_id]
-            shard_rel = f"{slice_id}/search/{line_id}.json"
+            shard_rel = f"{slice_id}/search/{line_id}{suffix}"
             write(root / shard_rel, {
                 "slice": slice_id,
                 "line": line_id,
@@ -4483,17 +4525,22 @@ def write_manifest(root: Path) -> tuple[Path, list[dict]]:
     if not listed:
         return target, listed
     target.parent.mkdir(parents=True, exist_ok=True)
+    manifest: dict[str, object] = {
+        # Named, and not merely first. A reader of this file should not
+        # have to infer the landing slice from row order, and a page
+        # that reads it must not trust that order: sorting is a fact
+        # about names and the landing slice is a judgement about which
+        # one shows a reader what this map is.
+        "default": landing_of(listed),
+        "slices": listed,
+    }
+    if (root / "catalogue.json.gz").is_file():
+        manifest["catalogue_path"] = "catalogue.json.gz"
+    if (root / "stage-history.json.gz").is_file():
+        manifest["stage_history_path"] = "stage-history.json.gz"
     target.write_text(
         json.dumps(
-            {
-                # Named, and not merely first. A reader of this file should not
-                # have to infer the landing slice from row order, and a page
-                # that reads it must not trust that order: sorting is a fact
-                # about names and the landing slice is a judgement about which
-                # one shows a reader what this map is.
-                "default": landing_of(listed),
-                "slices": listed,
-            },
+            manifest,
             ensure_ascii=False,
             sort_keys=True,
             indent=1,
@@ -4504,7 +4551,7 @@ def write_manifest(root: Path) -> tuple[Path, list[dict]]:
     return target, listed
 
 
-def structure(data: dict, out: Path) -> dict:
+def structure(data: dict, out: Path, *, compressed: bool = True) -> dict:
     """Write the browser's map file: the stations in order, whole.
 
     The map is drawn from this and from nothing else, so every field a reader
@@ -4523,8 +4570,8 @@ def structure(data: dict, out: Path) -> dict:
     """
     slice_id = str(data.get("slice"))
     root = out / "structure" / "act-history"
-    totals = fragments(data, root, slice_id)
-    payload = map_payload(data, totals)
+    totals = fragments(data, root, slice_id, compressed=compressed)
+    payload = map_payload(data, totals, compressed=compressed)
     target = root / f"{slice_id}.json"
     write_json(target, payload)
     manifest, listed = write_manifest(root)
@@ -4538,8 +4585,9 @@ def structure(data: dict, out: Path) -> dict:
     }
 
 
-def map_payload(data: dict, totals: dict) -> dict:
+def map_payload(data: dict, totals: dict, *, compressed: bool = False) -> dict:
     """The shared map projection, independent of materialized fragment files."""
+    suffix = ".json.gz" if compressed else ".json"
     rows = graph(data)["rows"]
     known = {act["id"]: act for act in data["acts"]}
     slice_id = str(data.get("slice"))
@@ -4602,8 +4650,8 @@ def map_payload(data: dict, totals: dict) -> dict:
                 "amended": bool(act.get("amends")),
                 # Derived once, here, and read rather than rebuilt. Both are
                 # relative to structure/act-history/.
-                "station_path": f"{slice_id}/station/{sorted_name(str(act['date']), act['id'])}.json",
-                "state_path": f"{slice_id}/state/{sorted_name(str(act['date']), act['id'])}.json",
+                "station_path": f"{slice_id}/station/{sorted_name(str(act['date']), act['id'])}{suffix}",
+                "state_path": f"{slice_id}/state/{sorted_name(str(act['date']), act['id'])}{suffix}",
             }
         )
     vocab = vocabulary_of(data)
@@ -4621,6 +4669,7 @@ def map_payload(data: dict, totals: dict) -> dict:
         "unit_word": vocab.unit_word,
         "extent": data.get("extent"),
         **({"recorded_on": str(data["recorded_on"])} if data.get("recorded_on") else {}),
+        **({"units_path": f"{slice_id}/units.json.gz"} if compressed else {}),
         **({"search_index": f"{slice_id}/search.json"} if vocab.name == "law" else {}),
         **({"witnesses": law_witnesses_summary(data)} if vocab.name == "law" else {}),
         "lines": data.get("lines"),
@@ -4775,11 +4824,11 @@ def build_structure_projection(sources: tuple[Path, ...], out: Path) -> dict:
     if routing.is_file():
         import _eucharistic_texts as eucharistic_texts
         with eucharistic_texts.replay_library(ROOT):
-            catalogue = eucharistic_history.catalogue(routing, ROOT, act_loader=load)
-            eucharistic_history.write_catalogue(catalogue, root / "catalogue.json")
+            catalogue = eucharistic_history.catalogue(routing, ROOT, act_loader=load, compressed=True)
+            eucharistic_history.write_catalogue(catalogue, root / "catalogue.json.gz")
             eucharistic_history.write_stage_history(
                 eucharistic_history.stage_history_projection(catalogue),
-                root / "stage-history.json",
+                root / "stage-history.json.gz",
             )
             for declaration in catalogue["native_texts"]:
                 payload = eucharistic_history.native_text(declaration["adapter_id"], ROOT)
@@ -4787,7 +4836,7 @@ def build_structure_projection(sources: tuple[Path, ...], out: Path) -> dict:
                     raise eucharistic_history.HistoryError("native text binding changed during structure generation")
                 target = root / declaration["projection_path"]
                 target.parent.mkdir(parents=True, exist_ok=True)
-                target.write_bytes(eucharistic_history.json_bytes(payload))
+                target.write_bytes(eucharistic_history.projection_bytes(payload, target))
             adapter_cache: dict[str, dict] = {}
             for declaration in catalogue["comparisons"]:
                 comparison = eucharistic_history.compare(
@@ -4802,6 +4851,7 @@ def build_structure_projection(sources: tuple[Path, ...], out: Path) -> dict:
             eucharistic_history.write_edition_cross_references(
                 catalogue, root / "edition-cross-references.json", ROOT
             )
+            write_manifest(root)
     with _open_directory_path(root, create=False) as (root_fd, safe_root):
         files = structure_files(root_fd, safe_root)
     return {
@@ -6151,7 +6201,8 @@ def main(argv: list[str] | None = None) -> int:
                 return payload
             if arguments.check and arguments.out is None:
                 raise Problem("catalogue --check requires --out")
-            payload = eucharistic_history.catalogue(source, ROOT, act_loader=load)
+            compressed_catalogue = bool(arguments.out is not None and arguments.out.name.endswith(".gz"))
+            payload = eucharistic_history.catalogue(source, ROOT, act_loader=load, compressed=compressed_catalogue)
             if arguments.out is not None:
                 return eucharistic_history.write_catalogue(payload, arguments.out, check=arguments.check)
             return payload

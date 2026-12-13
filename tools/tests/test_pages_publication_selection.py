@@ -24,6 +24,7 @@ ROOT = Path(__file__).resolve().parents[2]
 # Independent coverage contract: changing the gate requires a coverage decision.
 SOURCE_COMMANDS = {
     ("tools/tpt", "document-schema", "check", "--include-sources"),
+    ("scripts/check_tracked_file_sizes.py",),
     ("tools/tpt", "artifact-store", "check"),
     ("tools/tpt", "snapshot-store", "check"),
     ("scripts/_papal_input_receipt.py", "check"),
@@ -120,7 +121,7 @@ def held_repository_inputs(*, prefetch_web):
 def verify_output(manifest, publications, site, include_drafts):
     subprocess.run(["python", "public-alpha.verify_output", str(site), str(include_drafts)], check=True)
 
-def validate_deployment_target(authorization, target):
+def validate_deployment_target(authorization, target, **kwargs):
     subprocess.run(["python", "public-alpha.validate_deployment_target", target], check=True)
 ''')
         self.write("_web_figure_build.py", 'import os\ndef prepare(root, products, output, *, runner, candidates):\n'
@@ -199,6 +200,9 @@ elif args == [".github/scripts/verify-native-print.py", "site-key", "--site", "b
     if not (root / "build/public-alpha/site/index.html").is_file():
         raise SystemExit("print set measured before site build")
     print("b" * 64)
+elif args == [".github/scripts/check-pages-artifact-budget.py", "build/public-alpha/site"]:
+    if not (root / "build/public-alpha/site/index.html").is_file():
+        raise SystemExit("artifact budget measured before site build")
 elif args == ["scripts/_browser_cache_bootstrap.py", "--fetch"]:
     pass  # Optional untrusted candidates; the product build authenticates them.
 elif args == [".github/scripts/bootstrap-web-figures.py", ".scratch/pages-web-figures"]:
@@ -888,6 +892,10 @@ class PagesPublicationSelectionTests(DeploymentFixture, unittest.TestCase):
             "Identify every print bundle in the verified artifact"]["run"])
         self.assertLess(list(steps).index(VERIFY_STEP),
                         list(steps).index("Identify every print bundle in the verified artifact"))
+        self.assertIn("check-pages-artifact-budget.py build/public-alpha/site", steps[
+            "Check Pages artifact budget"]["run"])
+        self.assertLess(list(steps).index("Check Pages artifact budget"),
+                        list(steps).index("Upload verified artifact"))
         verify = jobs["print-verify"]["steps"][-1]
         self.assertIn("join --receipts .scratch/print-shards --shards 8", verify["run"])
         self.assertEqual(verify["env"]["SITE_KEY"], "${{ needs.build.outputs.print-site-key }}")
@@ -896,29 +904,17 @@ class PagesPublicationSelectionTests(DeploymentFixture, unittest.TestCase):
         self.assertEqual(deploy["if"], "github.ref == 'refs/heads/main'")
         self.assertEqual(deploy["permissions"], {"pages": "write", "id-token": "write"})
         self.assertEqual(deploy["environment"]["name"], "github-pages")
-        # Publishing is still the deploy job's only act: the same pinned
-        # deploy-pages, which caps its own wait for Pages at ten minutes, tried
-        # up to three times. Each later attempt runs only after every earlier
-        # one failed, after a pause under the same condition, and the last
-        # failure fails the job.
-        attempts = [step for step in deploy["steps"] if "uses" in step]
-        pauses = [step for step in deploy["steps"] if "uses" not in step]
-        self.assertEqual([step["uses"].partition("@")[0] for step in attempts], ["actions/deploy-pages"] * 3)
-        self.assertEqual(len({step["uses"] for step in attempts}), 1)
-        self.assertEqual([step["id"] for step in attempts], ["deployment", "second-deployment", "third-deployment"])
-        self.assertEqual([step.get("if") for step in attempts], [
-            None,
-            "steps.deployment.outcome == 'failure'",
-            "steps.deployment.outcome == 'failure' && steps.second-deployment.outcome == 'failure'"])
-        self.assertEqual([step.get("continue-on-error") for step in attempts], [True, True, None])
-        self.assertEqual([step.get("with") for step in attempts], [None, None, None])
-        self.assertEqual([step["run"] for step in pauses], ["sleep 30", "sleep 30"])
-        self.assertEqual([step["if"] for step in pauses], [step["if"] for step in attempts[1:]])
-        for pause, attempt in zip(pauses, attempts[1:]):
-            self.assertEqual(deploy["steps"].index(pause) + 1, deploy["steps"].index(attempt))
-        self.assertEqual(deploy["environment"]["url"], "${{ steps.deployment.outputs.page_url"
-                         " || steps.second-deployment.outputs.page_url || steps.third-deployment.outputs.page_url }}")
-        self.assertEqual(deploy["timeout-minutes"], 40)
+        # Publishing is the deploy job's single act: one pinned deploy-pages
+        # step with no retry loop or sleep workarounds.
+        self.assertEqual(len(deploy["steps"]), 1)
+        deployment = deploy["steps"][0]
+        self.assertEqual(deployment["uses"].partition("@")[0], "actions/deploy-pages")
+        self.assertEqual(deployment["id"], "deployment")
+        self.assertNotIn("if", deployment)
+        self.assertNotIn("continue-on-error", deployment)
+        self.assertNotIn("with", deployment)
+        self.assertEqual(deploy["environment"]["url"], "${{ steps.deployment.outputs.page_url }}")
+        self.assertEqual(deploy["timeout-minutes"], 15)
         self.assertNotIn("environment", jobs["build"])
         self.assertNotIn("environment", jobs["print-compile"])
         # Every action outside the build job is pinned to a full commit.

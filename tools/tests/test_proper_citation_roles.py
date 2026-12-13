@@ -9,7 +9,7 @@ from pathlib import Path
 import subprocess
 import unittest
 
-from tools.tests._product_data import browser_data_root
+from tools.tests._product_data import browser_data_root, read_json
 
 ROOT = Path(__file__).resolve().parents[2]
 
@@ -27,7 +27,7 @@ class ProperCitationRoles(unittest.TestCase):
         props, today = tool("mass-propers"), tool("mass-today")
         payload = props.find_mass(ROOT / "src/sources/calendars", "roman-1962", "palm-sunday")
         raw = next(p for p in payload["mass"]["propers"] if p.get("incipit") == "Omnes collaudant nomen tuum")
-        masses = json.loads((browser_data_root(ROOT) / "structure/propers/roman-1962.json").read_text())["masses"]
+        masses = read_json("structure/propers/roman-1962.json", ROOT)["masses"]
         generated = next(p for m in masses if m["key"] == "palm-sunday" for p in m["propers"] if p.get("incipit") == raw["incipit"])
         self.assertEqual([v["reading_role"]["kind"] for v in raw["verses"]], ["embedded-quotation", "following-psalm"])
         for old, verse in zip(generated["citations"], raw["verses"]):

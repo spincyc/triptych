@@ -404,6 +404,8 @@ SITE_FONT_ASSETS = {
 # them for staleness and orphans; copying them into src/web/data as well would
 # put the same verse text in the tree twice.
 BIBLE_FRAGMENT_DIRECTORY = "chapters"
+BIBLE_BOOK_PACK_DIRECTORY = "books"
+BIBLE_BOOK_PACK_SCHEMA = "triptych-bible-book-pack/v1"
 BIBLE_ID_RE = re.compile(r"^[a-z0-9][a-z0-9-]*$")
 BOOK_TOKEN_RE = re.compile(r"^[0-9A-Za-z]+$")
 
@@ -487,6 +489,7 @@ FIXED_ARTIFACT_INPUT_PATHS = {
     "scripts/_publication_reader.py",
     "scripts/_print_document.py",
     "scripts/_print_catalog.py",
+    "scripts/_gzip_packs.py",
     "scripts/_native_tex_publication.py",
     "scripts/_artifact_store.py",
     "scripts/_source_delivery_policy.py",
@@ -1368,6 +1371,30 @@ def prefetch_publication_dependencies(keys: Iterable[tuple[str, str]]) -> None:
     document_assembly().prefetch_dependencies(owners)
 
 
+def _compact_identity_digest(block: object) -> object:
+    if not isinstance(block, dict):
+        return block
+    compacted = {key: value for key, value in block.items() if key != "inputs"}
+    if isinstance(block.get("inputs"), list):
+        compacted["input_count"] = len(block["inputs"])
+    return compacted
+
+
+def manifest_source_identity(identity: dict) -> dict:
+    """Compact publication source identity for PUBLICATION-MANIFEST.json.
+
+    Retains every cryptographic SHA-256 commitment and input count while
+    omitting the quadratic per-output dependency path arrays.
+    """
+    return {
+        **identity,
+        "content": _compact_identity_digest(identity.get("content")),
+        "evidence": _compact_identity_digest(identity.get("evidence")),
+        "render": _compact_identity_digest(identity.get("render")),
+        "output": _compact_identity_digest(identity.get("output")),
+    }
+
+
 def publication_source_identity(provider: str, leaf: str) -> dict:
     from _document_schema import identities
     records = publication_source_records()
@@ -1722,7 +1749,20 @@ def pictorial_gallery_selection() -> tuple[dict[str, set[str]], set[str]]:
     return {leaf: set(paths) for leaf, paths in editions.items()}, set(sources)
 
 
-def pictorial_gallery_data(edition: str | None = None, *, _editions: dict[str, set[str]] | None = None) -> list[dict]:
+def _gallery_destination(default_destination: str, digest: str, *, native_assets: dict | None = None) -> str:
+    if native_assets:
+        native_route = f"native-tex/assets/{digest}.png"
+        if native_route in native_assets:
+            return native_route
+    return default_destination
+
+
+def pictorial_gallery_data(
+    edition: str | None = None,
+    *,
+    _editions: dict[str, set[str]] | None = None,
+    native_assets: dict | None = None,
+) -> list[dict]:
     """Describe exactly the artwork typeset by one edition, or the family union.
 
     An old artwork's review receipt does not make it a current illustration.
@@ -1835,10 +1875,14 @@ def pictorial_gallery_data(edition: str | None = None, *, _editions: dict[str, s
             raise ReleaseError(f"{source_relative}: admitted artwork has no object identity")
         if not all(isinstance(entry[item], int) and entry[item] > 0 for item in ("width", "height")):
             raise ReleaseError(f"{source_relative}: invalid canonical PNG dimensions")
-        destination = (
-            PICTORIAL_GALLERY_ASSET_ROOT
-            / f"{entry['sha256'][:16]}-{Path(source_relative).name}"
-        ).as_posix()
+        destination = _gallery_destination(
+            (
+                PICTORIAL_GALLERY_ASSET_ROOT
+                / f"{entry['sha256'][:16]}-{Path(source_relative).name}"
+            ).as_posix(),
+            entry["sha256"],
+            native_assets=native_assets,
+        )
         cards.append(
             {
                 **entry,
@@ -2090,7 +2134,7 @@ def postconciliar_pictorial_objects() -> list[dict]:
     return sorted(objects.values(), key=lambda item: (item["sort_order"], item["id"]))
 
 
-def postconciliar_pictorial_gallery_data() -> list[dict]:
+def postconciliar_pictorial_gallery_data(*, native_assets: dict | None = None) -> list[dict]:
     """Load and cryptographically verify approved postconciliar dictionary plates."""
     schema = _load_postconciliar_pictorial_toml(POSTCONCILIAR_PICTORIAL_SCHEMA_RELATIVE)
     patterns = _require_mapping(schema.get("id_patterns"), "inventory-schema.id_patterns")
@@ -2182,10 +2226,14 @@ def postconciliar_pictorial_gallery_data() -> list[dict]:
                 raise ReleaseError(f"{art_id}: superseded form {object_id!r} may not appear on a current plate")
 
         source_relative = path.relative_to(ROOT).as_posix()
-        destination = (
-            POSTCONCILIAR_PICTORIAL_GALLERY_ASSET_ROOT
-            / f"{actual_hash[:16]}-{path.name}"
-        ).as_posix()
+        destination = _gallery_destination(
+            (
+                POSTCONCILIAR_PICTORIAL_GALLERY_ASSET_ROOT
+                / f"{actual_hash[:16]}-{path.name}"
+            ).as_posix(),
+            actual_hash,
+            native_assets=native_assets,
+        )
         if destination in seen_destinations:
             raise ReleaseError(f"{art_id}: duplicate postconciliar gallery destination {destination}")
         seen_destinations.add(destination)
@@ -2249,10 +2297,15 @@ def postconciliar_pictorial_gallery_source_paths() -> set[str]:
     return paths
 
 
+def _is_json_data_path(name: str) -> bool:
+    return name.endswith(".json") or name.endswith(".json.gz")
+
+
 def load_json_file(path: Path, label: str) -> object:
+    from _gzip_packs import gunzip_bytes
     try:
-        return json.loads(path.read_text(encoding="utf-8"))
-    except (OSError, json.JSONDecodeError) as exc:
+        return json.loads(gunzip_bytes(path.read_bytes()).decode("utf-8"))
+    except (OSError, UnicodeError, json.JSONDecodeError, ValueError) as exc:
         raise ReleaseError(f"cannot read {label}: {exc}") from exc
 
 
@@ -2318,7 +2371,7 @@ def data_root_edition_ids(relative_paths: Iterable[str]) -> set[str]:
         if (
             len(parts) > 3
             and parts[0] == prefix
-            and parts[2] == BIBLE_FRAGMENT_DIRECTORY
+            and parts[2] in {BIBLE_FRAGMENT_DIRECTORY, BIBLE_BOOK_PACK_DIRECTORY}
         ):
             editions.add(parts[1])
     return editions
@@ -2426,11 +2479,25 @@ def projected_encyclicals_catalogue(
     return json.dumps(catalogue, ensure_ascii=False, sort_keys=True, separators=(",", ":")) + "\n"
 
 
+def projected_bible_manifest(relative: str, source: Path) -> str | None:
+    """Advertise packed per-book Bible transport in the served bibles.json."""
+    if relative != (SITE_DATA_ROOT / "bibles.json").as_posix():
+        return None
+    manifest = load_json_file(source, relative)
+    if not isinstance(manifest, dict) or not isinstance(manifest.get("bibles"), list):
+        raise ReleaseError(f"{relative} must hold a 'bibles' list")
+    projected = dict(manifest)
+    projected["chapter_pack_mode"] = "book-gzip"
+    return json.dumps(projected, ensure_ascii=False, sort_keys=True, separators=(",", ":")) + "\n"
+
+
 def projected_web_data(
     relative: str, source: Path, aliases: dict[str, str]
 ) -> str | None:
-    """The served form of a data file whose PDF links move to public aliases."""
-    projection = projected_document_catalogue(relative, source, aliases)
+    """The served form of a data file whose links or transport projection change."""
+    projection = projected_bible_manifest(relative, source)
+    if projection is None:
+        projection = projected_document_catalogue(relative, source, aliases)
     if projection is None:
         projection = projected_encyclicals_catalogue(relative, source, aliases)
     return projection
@@ -2938,12 +3005,35 @@ class _MissalBibliography:
     def metadata(self, parts, payload):
         """Return the only bibliographic fields exempt from the body-source identity check."""
         public = {}
+        if (
+            len(parts) == 5
+            and parts[:3] == ("structure", "propers", "mass-packs")
+            and SAFE_TYPED_KEY_RE.fullmatch(parts[3])
+            and isinstance(payload, dict)
+        ):
+            calendar = parts[3]
+            for pack_key, entry in payload.items():
+                if (
+                    isinstance(pack_key, str)
+                    and isinstance(entry, dict)
+                    and entry.get("calendar") == calendar
+                ):
+                    public.update(
+                        self.metadata(("structure", "propers", "mass", calendar, f"{pack_key}.json"), entry)
+                    )
+            return public
         if not isinstance(payload, dict) or not isinstance(payload.get("calendar"), str):
             return public
         calendar = payload["calendar"]
         ordinary = parts == ("structure", "ordinary", calendar + ".json")
-        monolith = parts == ("structure", "propers", calendar + ".json")
-        reader = parts == ("structure", "propers", "reader", calendar + ".json")
+        monolith = parts in {
+            ("structure", "propers", calendar + ".json"),
+            ("structure", "propers", calendar + ".json.gz"),
+        }
+        reader = parts in {
+            ("structure", "propers", "reader", calendar + ".json"),
+            ("structure", "propers", "reader", calendar + ".json.gz"),
+        }
         envelope = (len(parts) == 5 and parts[:4] == ("structure", "propers", "mass", calendar))
         if not (ordinary or monolith or reader or envelope) or not SAFE_TYPED_KEY_RE.fullmatch(calendar):
             return public
@@ -3165,28 +3255,33 @@ def _validate_liturgical_public_data(
                 or any(part in {"", ".", ".."} for part in logical_relative.split("/"))
                 or "\\" in logical_relative):
             raise ReleaseError(f"unsafe browser product path: {logical_relative!r}")
-    if path.suffix != ".json":
+    if not _is_json_data_path(path.name):
         return
     parts = relative.parts
     label = (SITE_DATA_ROOT / relative).as_posix()
+    from _gzip_packs import gunzip_bytes
     try:
         raw = path.read_bytes()
-        text = raw.decode("utf-8")
+        text = gunzip_bytes(raw).decode("utf-8")
         payload = json.loads(text)
-    except (OSError, UnicodeError, json.JSONDecodeError) as exc:
+    except (OSError, UnicodeError, json.JSONDecodeError, ValueError) as exc:
         raise ReleaseError(f"cannot read liturgical structure {label}: {exc}") from exc
     reader_metadata = parts[:3] == ("structure", "propers", "reader")
     # A postconciliar Mass envelope is an exact copy of its monolith Mass
     # (`_validate_proper_read_calendar` refuses any difference), so the
     # source-local descriptors are validated once, in the monolith.
-    split_postconciliar_mass = (len(parts) == 5
-                                and parts[:4] == ("structure", "propers", "mass", "postconciliar"))
+    split_postconciliar_mass = (
+        len(parts) == 5
+        and parts[:3] in {("structure", "propers", "mass"), ("structure", "propers", "mass-packs")}
+        and parts[3] == "postconciliar"
+    )
     if reader_metadata and (len(parts) != 4 or proper_reader_binding != hashlib.sha256(raw).hexdigest()):
         raise ReleaseError(f"{label}: reader metadata requires an exact validated source join")
     if parts[:3] == ("structure", "propers", "search"):
         if len(parts) != 4:
             raise ReleaseError(f"{label}: public Proper search must be one calendar file")
-        validate_proper_search_payload(payload, label, path.stem)
+        search_calendar = path.name[:-8] if path.name.endswith(".json.gz") else path.stem
+        validate_proper_search_payload(payload, label, search_calendar)
     if quarantine_match is None:
         quarantine_match = _quarantine_matcher(postconciliar_quarantined_text_hashes())
 
@@ -3213,15 +3308,26 @@ def _validate_liturgical_public_data(
                 f"{matched_hash} reached public-alpha data"
             )
 
+    postconciliar_monolith = parts in {
+        ("structure", "propers", "postconciliar.json"),
+        ("structure", "propers", "postconciliar.json.gz"),
+    }
     name_seen: set[tuple] = set()
     execution_seen: set[tuple] = set()
     actor_sources = None
     actor_seen: set[tuple] = set()
-    def visit_execution(value: object, trail: tuple = (), mass_key: str | None = None) -> None:
+    root_calendar = payload.get("calendar") if isinstance(payload, dict) else None
+    def visit_execution(
+        value: object, trail: tuple = (), mass_key: str | None = None,
+        active_calendar: object = root_calendar,
+    ) -> None:
         nonlocal actor_sources
         if isinstance(value, list):
-            for index, item in enumerate(value): visit_execution(item, trail + (index,), mass_key)
+            for index, item in enumerate(value):
+                visit_execution(item, trail + (index,), mass_key, active_calendar)
         elif isinstance(value, dict):
+            if value.get("schema") == "triptych-propers-read-mass/v1" and isinstance(value.get("calendar"), str):
+                active_calendar = value["calendar"]
             if isinstance(value.get("propers"), list) and isinstance(value.get("key"), str):
                 mass_key = value["key"]
             for key, item in value.items():
@@ -3229,7 +3335,7 @@ def _validate_liturgical_public_data(
                     try:
                         import _source_local_actor_sequences
                         import _missal_coverage
-                        if not isinstance(payload, dict) or payload.get("schema") != "triptych-propers-structure/v1" or payload.get("calendar") != "postconciliar" or parts != ("structure", "propers", "postconciliar.json"):
+                        if not isinstance(payload, dict) or payload.get("schema") != "triptych-propers-structure/v1" or payload.get("calendar") != "postconciliar" or not postconciliar_monolith:
                             raise ValueError("source-local actor sequence outside postconciliar Proper structure")
                         if len(trail) != 4 or trail[0] != "masses" or type(trail[1]) is not int or trail[2] != "propers" or type(trail[3]) is not int:
                             raise ValueError("source-local actor descriptor outside its proper row")
@@ -3260,7 +3366,7 @@ def _validate_liturgical_public_data(
                         import _source_local_actor_sequences
                         if not isinstance(item, dict) or item.get("schema") != "triptych-source-local-publication-owner/v1":
                             raise ValueError("unknown publication owner")
-                        if not isinstance(payload, dict) or payload.get("schema") != "triptych-propers-structure/v1" or payload.get("calendar") != "postconciliar" or parts != ("structure", "propers", "postconciliar.json"):
+                        if not isinstance(payload, dict) or payload.get("schema") != "triptych-propers-structure/v1" or payload.get("calendar") != "postconciliar" or not postconciliar_monolith:
                             raise ValueError("publication owner outside postconciliar Proper structure")
                         if actor_sources is None:
                             actor_sources = _source_local_actor_sequences.load_sources(ROOT / "src/sources/calendars", "postconciliar")
@@ -3296,7 +3402,7 @@ def _validate_liturgical_public_data(
                         target = source["target"]
                         if source.get("schema") == "triptych-oration-conclusion-source/v2":
                             calendar = source["calendar"]
-                            if calendar not in {"roman-1962", "postconciliar"} or payload.get("calendar") != calendar or parts[:2] != ("structure", "propers"):
+                            if calendar not in {"roman-1962", "postconciliar"} or active_calendar != calendar or parts[:2] != ("structure", "propers"):
                                 raise ValueError("conclusion execution outside its source calendar propers")
                             borrowed = value.get("taken_from") or {}
                             owner = borrowed.get("mass") or mass_key
@@ -3326,7 +3432,7 @@ def _validate_liturgical_public_data(
                                 if not isinstance(body, str) or not body or _oration_endings.sha(body) != part["body_sha256"]:
                                     raise ValueError(f"conclusion current {language} body differs")
                         else:
-                            if payload.get("calendar") != "roman-1962" or parts[:2] != ("structure", "propers"):
+                            if active_calendar != "roman-1962" or parts[:2] != ("structure", "propers"):
                                 raise ValueError("conclusion execution outside Roman1962 propers")
                             borrowed = value.get("taken_from") or {}
                             owner = borrowed.get("mass") or mass_key
@@ -3349,7 +3455,7 @@ def _validate_liturgical_public_data(
                     expected = {"schema": "triptych-name-source-coverage/v1", "sources": 2,
                         "historical_named_translations_added": 0, "count_basis": "distinct-exact-recipient-occurrences"}
                     catalog = trail == ("structure",) and parts[:3] == ("structure", "propers", "catalog")
-                    if item != expected or (trail != () and not catalog) or payload.get("calendar") != "roman-1962":
+                    if item != expected or (trail != () and not catalog) or active_calendar != "roman-1962":
                         raise ReleaseError(f"{label} {_address(trail)}: unknown/misplaced finite name coverage")
                 if key == "name_execution_sources":
                     try:
@@ -3361,7 +3467,7 @@ def _validate_liturgical_public_data(
                         if target in name_seen:
                             raise ValueError("repeated finite name recipient")
                         name_seen.add(target)
-                        if payload.get("calendar") != "roman-1962" or parts[:2] != ("structure", "propers"):
+                        if active_calendar != "roman-1962" or parts[:2] != ("structure", "propers"):
                             raise ValueError("finite name source outside Roman1962 propers")
                         if (mass_key, value.get("form_id"), value.get("name")) != target[:3]:
                             raise ValueError("finite name recipient/form/slot differs")
@@ -3376,7 +3482,7 @@ def _validate_liturgical_public_data(
                         "count_basis": "distinct-source-targets", "sources": 6,
                         "whole_body_translations_added": 0, "group_completeness": "context-dependent"}
                     catalog_metadata = trail == ("structure",) and parts[:3] == ("structure", "propers", "catalog")
-                    if item != expected_coverage or (trail != () and not catalog_metadata) or payload.get("calendar") != "roman-1962":
+                    if item != expected_coverage or (trail != () and not catalog_metadata) or active_calendar != "roman-1962":
                         raise ReleaseError(f"{label} {_address(trail)}: unknown or misplaced execution source coverage")
                 if key == "execution_sources":
                     try:
@@ -3389,7 +3495,7 @@ def _validate_liturgical_public_data(
                         if target in execution_seen:
                             raise ValueError("repeated execution source target")
                         execution_seen.add(target)
-                        if payload.get("calendar") != "roman-1962" or parts[:2] != ("structure", "propers"):
+                        if active_calendar != "roman-1962" or parts[:2] != ("structure", "propers"):
                             raise ValueError("execution source outside Roman1962 Proper structure")
                         if (mass_key, value.get("form_id"), value.get("name")) != tuple(source["target"][:3]):
                             raise ValueError("execution source owner mass/form/slot differs")
@@ -3397,11 +3503,11 @@ def _validate_liturgical_public_data(
                             raise ValueError("execution source current owner Latin differs")
                     except (ValueError, KeyError, TypeError) as error:
                         raise ReleaseError(f"{label} {_address(trail)}: {error}") from error
-                visit_execution(item, trail + (key,), mass_key)
+                visit_execution(item, trail + (key,), mass_key, active_calendar)
     visit_execution(payload)
     if (isinstance(payload, dict) and payload.get("schema") == "triptych-propers-structure/v1"
             and payload.get("calendar") == "postconciliar"
-            and parts == ("structure", "propers", "postconciliar.json")):
+            and postconciliar_monolith):
         try:
             import _source_local_actor_sequences
             if actor_sources is None:
@@ -3828,7 +3934,7 @@ def validate_propers_read_payload_sources(
         if ancestor.is_symlink():
             fail(f"symlink in source path {ancestor.relative_to(data_root)}")
     split_paths = set()
-    for split_root in (proper_root / "catalog", proper_root / "mass", proper_root / "reader"):
+    for split_root in (proper_root / "catalog", proper_root / "mass", proper_root / "mass-packs", proper_root / "reader"):
         if split_root.is_symlink():
             fail(f"symlink in split source {split_root.relative_to(data_root)}")
         if not split_root.exists():
@@ -3843,7 +3949,9 @@ def validate_propers_read_payload_sources(
             fail("orphan files exist without a Proper index")
         return {}
 
-    def read(path: Path) -> tuple[object, bytes]:
+    from _gzip_packs import bucket_name, gunzip_bytes
+
+    def read(path: Path) -> tuple[object, bytes, bytes]:
         if path.is_symlink() or not path.is_file():
             fail(f"missing or unsafe file {path.relative_to(data_root)}")
         try:
@@ -3853,11 +3961,12 @@ def validate_propers_read_payload_sources(
                     and PurePosixPath(relative).parts[:3] != ("structure", "propers", "reader")
                     and validated_sources.get(relative) != hashlib.sha256(raw).hexdigest()):
                 fail(f"source bytes lack current public validation: {relative}")
-            return json.loads(raw.decode("utf-8")), raw
-        except (OSError, UnicodeError, json.JSONDecodeError) as exc:
+            plain = gunzip_bytes(raw)
+            return json.loads(plain.decode("utf-8")), raw, plain
+        except (OSError, UnicodeError, json.JSONDecodeError, ValueError) as exc:
             fail(f"invalid JSON at {path.relative_to(data_root)}: {exc}")
 
-    index, _ = read(index_path)
+    index, _, _ = read(index_path)
     if (not isinstance(index, dict) or set(index) != {"default", "missals"}
             or not isinstance(index["missals"], list)):
         fail("index must contain only default and missals")
@@ -3880,11 +3989,25 @@ def validate_propers_read_payload_sources(
             if not isinstance(row["edition_qualification"], str) or not row["edition_qualification"].strip():
                 fail(f"{calendar} index row has an empty edition qualification")
             fields.add("edition_qualification")
+        if "structure_file" in row:
+            if row["structure_file"] not in {
+                f"structure/propers/{calendar}.json",
+                f"structure/propers/{calendar}.json.gz",
+            }:
+                fail(f"{calendar} index row has an unsafe structure_file path")
+            fields.add("structure_file")
+        if "search_file" in row:
+            if row["search_file"] not in {
+                f"structure/propers/search/{calendar}.json",
+                f"structure/propers/search/{calendar}.json.gz",
+            }:
+                fail(f"{calendar} index row has an unsafe search_file path")
+            fields.add("search_file")
         if "reader_index" in row or "reader_file" in row:
             fields.update({"reader_index", "reader_file"})
         if set(row) != fields:
             fail(f"{calendar} index row has unexpected fields")
-        paths, proofs = _validate_proper_read_calendar(data_root, row, read, fail)
+        paths, proofs = _validate_proper_read_calendar(data_root, row, read, fail, bucket_name)
         expected_paths.update(paths)
         reader_proofs.update(proofs)
     if split_paths != expected_paths:
@@ -3894,19 +4017,41 @@ def validate_propers_read_payload_sources(
     return reader_proofs
 
 
-def _validate_proper_read_calendar(data_root: Path, row: dict, read, fail) -> tuple[set[str], dict[str, str]]:
+def _validate_proper_read_calendar(
+    data_root: Path, row: dict, read, fail, bucket_name,
+) -> tuple[set[str], dict[str, str]]:
     calendar = row["id"]
-    proper_root = data_root / "structure/propers"
-    catalog_relative = f"structure/propers/catalog/{calendar}.json"
     mass_prefix = f"structure/propers/mass/{calendar}/"
-    if row["read_payload"] != {"catalog": catalog_relative, "mass_prefix": mass_prefix}:
+    legacy_payload = {
+        "catalog": f"structure/propers/catalog/{calendar}.json",
+        "mass_prefix": mass_prefix,
+    }
+    packed_mass_descriptor = {
+        "schema": "triptych-hash-packs/v1",
+        "buckets": 16,
+        "prefix": f"structure/propers/mass-packs/{calendar}/",
+        "suffix": ".json.gz",
+    }
+    packed_payload = {
+        "catalog": f"structure/propers/catalog/{calendar}.json.gz",
+        "mass_prefix": mass_prefix,
+        "mass_packs": packed_mass_descriptor,
+    }
+    if row["read_payload"] == legacy_payload:
+        packed_mode = False
+        catalog_relative = legacy_payload["catalog"]
+    elif row["read_payload"] == packed_payload:
+        packed_mode = True
+        catalog_relative = packed_payload["catalog"]
+    else:
         fail("read_payload paths must name the fixed calendar catalog and Mass prefix")
     optional_structure_fields = {
         "roman-1962": {"proper_appointment_facts", "execution_source_coverage", "name_execution_source_coverage"},
         "roman-pre-1955": {"advisory", "recension_coverage", "stands_before", "proper_appointment_facts"},
     }.get(calendar, set()) | {"edition_qualification"}
-    monolith_path = proper_root / f"{calendar}.json"
-    monolith, monolith_raw = read(monolith_path)
+    monolith_relative = row.get("structure_file") or f"structure/propers/{calendar}.json"
+    monolith_path = data_root / monolith_relative
+    monolith, _, monolith_plain = read(monolith_path)
     # Source-owned appointment facts are optional generator output. The exact
     # catalog structure comparison below binds their complete value; this
     # transport gate does not redefine or evaluate the source fact contract.
@@ -3921,15 +4066,22 @@ def _validate_proper_read_calendar(data_root: Path, row: dict, read, fail) -> tu
             or monolith.get("schema") != "triptych-propers-structure/v1"
             or not isinstance(monolith.get("masses"), list)):
         fail(f"{monolith_path.relative_to(data_root)}: structure has an invalid schema or Mass list")
-    generation = hashlib.sha256(monolith_raw).hexdigest()
+    source_sha256 = hashlib.sha256(monolith_plain).hexdigest()
+    generation = source_sha256
     reader_proofs = {}
     if "reader_index" in row or "reader_file" in row:
-        reader_relative = f"structure/propers/reader/{calendar}.json"
-        if row.get("reader_index") is not True or row.get("reader_file") != reader_relative:
+        allowed_reader = (
+            f"structure/propers/reader/{calendar}.json.gz"
+            if packed_mode else f"structure/propers/reader/{calendar}.json"
+        )
+        if row.get("reader_index") is not True or row.get("reader_file") != allowed_reader:
             fail("reader paths must name the fixed calendar reader index")
-        reader, reader_raw = read(data_root / reader_relative)
+        reader_relative = allowed_reader
+        reader, reader_raw, _ = read(data_root / reader_relative)
         expected_reader = dict(monolith, reader_index=True,
-                               source_sha256=hashlib.sha256(monolith_raw).hexdigest(), masses=[])
+                               source_sha256=source_sha256, masses=[])
+        if packed_mode:
+            expected_reader["mass_packs"] = packed_mass_descriptor
         for mass in monolith["masses"]:
             if not isinstance(mass, dict) or not isinstance(mass.get("key"), str):
                 fail("reader source has an invalid Mass")
@@ -3948,7 +4100,7 @@ def _validate_proper_read_calendar(data_root: Path, row: dict, read, fail) -> tu
         if reader != dict(expected_reader, generation=generation):
             fail("reader index differs from the exact public source projection or generation")
         reader_proofs[reader_relative] = hashlib.sha256(reader_raw).hexdigest()
-    catalog, _ = read(data_root / catalog_relative)
+    catalog, _, _ = read(data_root / catalog_relative)
     if not isinstance(catalog, dict) or set(catalog) != {
         "schema", "calendar", "generation", "structure", "masses",
     }:
@@ -3983,7 +4135,7 @@ def _validate_proper_read_calendar(data_root: Path, row: dict, read, fail) -> tu
     if rubric_path.parent.is_symlink():
         fail("symlink in inseparable-oration rubric source")
     if rubric_path.exists() or rubric_path.is_symlink():
-        rubrics, _ = read(rubric_path)
+        rubrics, _, _ = read(rubric_path)
         if not isinstance(rubrics, dict) or rubrics.get("calendar") != calendar:
             fail("inseparable-oration rubric source has an invalid calendar")
         commemoration = rubrics.get("commemoration") or {}
@@ -4021,6 +4173,8 @@ def _validate_proper_read_calendar(data_root: Path, row: dict, read, fail) -> tu
     if not isinstance(descriptors, list) or len(descriptors) != len(masses):
         fail("catalog Mass descriptors do not cover the public source")
     expected_paths = {catalog_relative, *reader_proofs}
+    loaded_packs: dict[str, dict] = {}
+    seen_pack_keys: dict[str, set[str]] = {}
     seen_keys = set()
     for ordinal, (mass, descriptor) in enumerate(zip(masses, descriptors)):
         common_mass_fields = {
@@ -4075,9 +4229,23 @@ def _validate_proper_read_calendar(data_root: Path, row: dict, read, fail) -> tu
         }
         if descriptor != expected_descriptor:
             fail(f"catalog descriptor {ordinal} differs from public Mass {key}")
-        relative = f"{mass_prefix}{key}.json"
-        expected_paths.add(relative)
-        envelope, _ = read(data_root / relative)
+        if packed_mode:
+            bucket = bucket_name(key, packed_mass_descriptor["buckets"])
+            pack_relative = f"{packed_mass_descriptor['prefix']}{bucket}{packed_mass_descriptor['suffix']}"
+            expected_paths.add(pack_relative)
+            pack = loaded_packs.get(pack_relative)
+            if pack is None:
+                pack, _, _ = read(data_root / pack_relative)
+                if not isinstance(pack, dict):
+                    fail(f"Mass pack {pack_relative} must be a JSON object")
+                loaded_packs[pack_relative] = pack
+                seen_pack_keys[pack_relative] = set()
+            seen_pack_keys[pack_relative].add(key)
+            envelope = pack.get(key)
+        else:
+            relative = f"{mass_prefix}{key}.json"
+            expected_paths.add(relative)
+            envelope, _, _ = read(data_root / relative)
         if not isinstance(envelope, dict) or set(envelope) != {
             "schema", "calendar", "generation", "mass",
         }:
@@ -4087,6 +4255,10 @@ def _validate_proper_read_calendar(data_root: Path, row: dict, read, fail) -> tu
                 or envelope["generation"] != generation
                 or envelope["mass"] != mass):
             fail(f"Mass {key} envelope differs from its public source")
+    for pack_relative, pack in loaded_packs.items():
+        extra_keys = set(pack) - seen_pack_keys[pack_relative]
+        if extra_keys:
+            fail(f"Mass pack {pack_relative} carries extra Masses: {sorted(extra_keys)!r}")
     return expected_paths, reader_proofs
 
 
@@ -4310,9 +4482,9 @@ def _scan_web_data_files() -> dict[str, Path]:
             continue
         if path.is_symlink() or not path.is_file():
             raise ReleaseError(f"missing or unsafe browser product: {relative}")
-        if path.suffix != ".json":
+        if not _is_json_data_path(path.name):
             raise ReleaseError(
-                "the generated data root must hold JSON only: "
+                "the generated data root must hold JSON or gzipped JSON only: "
                 f"{relative}"
             )
         if PurePosixPath(relative).parts[:3] == ("structure", "propers", "reader"):
@@ -4342,14 +4514,6 @@ def _scan_web_data_files() -> dict[str, Path]:
                 f"offered edition {bible_id} has no fragments at "
                 f"{(BIBLE_SOURCE_ROOT_RELATIVE / bible_id / BIBLE_FRAGMENT_DIRECTORY).as_posix()}"
             )
-        for path in sorted(chapters.rglob("*.json")):
-            if path.is_symlink() or not path.is_file():
-                continue
-            relative = path.relative_to(chapters).as_posix()
-            destination = (
-                SITE_DATA_ROOT / bible_id / BIBLE_FRAGMENT_DIRECTORY / relative
-            ).as_posix()
-            files[destination] = path
 
     # The load-bearing rule: the copy is driven from bibles.json and never from
     # a directory listing. An unpublishable edition is absent from the manifest,
@@ -4364,6 +4528,59 @@ def _scan_web_data_files() -> dict[str, Path]:
             f"{unpublishable!r}"
         )
     return files
+
+
+def bible_book_pack_sources() -> dict[str, tuple[tuple[str, Path], ...]]:
+    """Group each offered Bible edition's chapter JSONs by book for gzipped packs."""
+    if not web_data_manifest_path().is_file():
+        return {}
+    packs: dict[str, tuple[tuple[str, Path], ...]] = {}
+    for bible_id in offered_bible_ids():
+        chapters_root = ROOT / BIBLE_SOURCE_ROOT_RELATIVE / bible_id / BIBLE_FRAGMENT_DIRECTORY
+        if not chapters_root.is_dir():
+            raise ReleaseError(
+                f"offered edition {bible_id} has no fragments at "
+                f"{(BIBLE_SOURCE_ROOT_RELATIVE / bible_id / BIBLE_FRAGMENT_DIRECTORY).as_posix()}"
+            )
+        by_book: dict[str, list[tuple[str, Path]]] = {}
+        for path in sorted(chapters_root.rglob("*.json")):
+            if path.is_symlink() or not path.is_file():
+                continue
+            rel = path.relative_to(chapters_root)
+            if len(rel.parts) != 2:
+                raise ReleaseError(
+                    f"unexpected Bible chapter path under {bible_id}: {rel.as_posix()}"
+                )
+            book_token = rel.parts[0]
+            if not BOOK_TOKEN_RE.fullmatch(book_token):
+                raise ReleaseError(f"unsafe Bible book token under {bible_id}: {book_token!r}")
+            by_book.setdefault(book_token, []).append((path.stem, path))
+        for book_token, entries in sorted(by_book.items()):
+            entries.sort(key=lambda item: (int(item[0]) if item[0].isdigit() else 10**9, item[0]))
+            destination = (
+                SITE_DATA_ROOT / bible_id / BIBLE_BOOK_PACK_DIRECTORY / f"{book_token}.json.gz"
+            ).as_posix()
+            packs[destination] = tuple(entries)
+    return packs
+
+
+def bible_book_pack_bytes(chapter_sources: tuple[tuple[str, Path], ...]) -> bytes:
+    """Serialize one offered Bible book's chapters into a deterministic .json.gz pack."""
+    from _gzip_packs import canonical_json_bytes, gzip_bytes
+    chapters = {}
+    for stem, path in chapter_sources:
+        chapters[stem] = json.loads(path.read_text(encoding="utf-8"))
+    payload = {"schema": BIBLE_BOOK_PACK_SCHEMA, "chapters": chapters}
+    return gzip_bytes(canonical_json_bytes(payload))
+
+
+def bible_source_paths() -> set[str]:
+    """Every canonical Bible chapter file bound by the offered book packs."""
+    return {
+        path.relative_to(ROOT).as_posix()
+        for entries in bible_book_pack_sources().values()
+        for _, path in entries
+    }
 
 
 def structure_loci(
@@ -4449,6 +4666,7 @@ def site_source_paths(manifest: dict | None = None) -> set[str]:
     product_files = set(products.files.values()) if products is not None else set()
     browser.update(path.relative_to(ROOT).as_posix()
                    for path in web_data_files().values() if path not in product_files)
+    browser.update(bible_source_paths())
     if products is not None:
         browser.update(browser_product_source_paths(products, manifest))
     prefetch_publication_dependencies(included)
@@ -5401,6 +5619,7 @@ def artifact_authorization(manifest: dict, included: dict[tuple[str, str], dict]
                 (expires_at.astimezone(timezone.utc), authorization["expires_at"], authorization["timezone"])
             )
         conditions.update(authorization["conditions"])
+        site_sources = dict(sorted(authorization["site_sources"].items()))
         entries.append(
             {
                 "id": authorization_id,
@@ -5410,7 +5629,15 @@ def artifact_authorization(manifest: dict, included: dict[tuple[str, str], dict]
                 "expires_at": authorization["expires_at"],
                 "timezone": authorization["timezone"],
                 "conditions": sorted(authorization["conditions"]),
-                "site_sources": dict(sorted(authorization["site_sources"].items())),
+                "site_sources_sha256": hashlib.sha256(
+                    json.dumps(
+                        site_sources,
+                        ensure_ascii=False,
+                        sort_keys=True,
+                        separators=(",", ":"),
+                    ).encode("utf-8")
+                ).hexdigest(),
+                "site_sources_count": len(site_sources),
             }
         )
     latest_effective = max(effective_candidates)[1] if effective_candidates else None
@@ -5427,8 +5654,68 @@ def artifact_authorization(manifest: dict, included: dict[tuple[str, str], dict]
     }
 
 
-def validate_deployment_target(authorization: dict, deployment_target: str) -> None:
-    """Reject release conditions that the named deployment target cannot enforce."""
+PAGES_SITE_BYTES_WARN = 650_000_000
+PAGES_SITE_BYTES_FAIL = 800_000_000
+PAGES_SITE_FILES_WARN = 12_000
+PAGES_SITE_FILES_FAIL = 20_000
+PAGES_SINGLE_FILE_BYTES_WARN = 10_000_000
+PAGES_SINGLE_FILE_BYTES_FAIL = 20_000_000
+PAGES_MANIFEST_BYTES_FAIL = 5_000_000
+
+
+def artifact_budget_metrics(
+    output: Path | None = None,
+    topology: dict[str, os.stat_result] | None = None,
+) -> dict:
+    """Measure uncompressed site size, file count, largest file, and manifest bytes."""
+    total_bytes = 0
+    total_files = 0
+    largest_path = ""
+    largest_bytes = 0
+    manifest_bytes = 0
+    checksums_bytes = 0
+    if topology is not None:
+        items = (
+            (relative, entry.st_size)
+            for relative, entry in topology.items()
+            if stat.S_ISREG(entry.st_mode)
+        )
+    elif output is not None:
+        items = (
+            (path.relative_to(output).as_posix(), path.stat().st_size)
+            for path in output.rglob("*")
+            if path.is_file() and not path.is_symlink()
+        )
+    else:
+        items = ()
+    for relative, size in items:
+        total_files += 1
+        total_bytes += size
+        if size > largest_bytes:
+            largest_bytes = size
+            largest_path = relative
+        if relative == "PUBLICATION-MANIFEST.json":
+            manifest_bytes = size
+        elif relative == "SHA256SUMS":
+            checksums_bytes = size
+    return {
+        "total_bytes": total_bytes,
+        "total_files": total_files,
+        "largest_path": largest_path,
+        "largest_bytes": largest_bytes,
+        "manifest_bytes": manifest_bytes,
+        "checksums_bytes": checksums_bytes,
+    }
+
+
+def validate_deployment_target(
+    authorization: dict,
+    deployment_target: str,
+    *,
+    output: Path | None = None,
+    topology: dict[str, os.stat_result] | None = None,
+) -> None:
+    """Reject release conditions or artifact budgets the deployment target cannot sustain."""
     if deployment_target != "github-pages":
         raise ReleaseError(f"unsupported deployment target: {deployment_target}")
     if authorization.get("expires_at") or requires_unadvertised_controls(authorization):
@@ -5437,6 +5724,53 @@ def validate_deployment_target(authorization: dict, deployment_target: str) -> N
             "request-time headers or expiration worker; use a host that runs the "
             "generated controls before every HTML and PDF request"
         )
+    if output is None and topology is None:
+        return
+    metrics = artifact_budget_metrics(output=output, topology=topology)
+    failures: list[str] = []
+    warnings: list[str] = []
+    if metrics["total_bytes"] >= PAGES_SITE_BYTES_FAIL:
+        failures.append(
+            f"uncompressed site size {metrics['total_bytes'] / 1_000_000:.2f} MB "
+            f"exceeds github-pages limit {PAGES_SITE_BYTES_FAIL / 1_000_000:.0f} MB"
+        )
+    elif metrics["total_bytes"] >= PAGES_SITE_BYTES_WARN:
+        warnings.append(
+            f"uncompressed site size {metrics['total_bytes'] / 1_000_000:.2f} MB "
+            f"reached github-pages warning threshold {PAGES_SITE_BYTES_WARN / 1_000_000:.0f} MB"
+        )
+    if metrics["total_files"] >= PAGES_SITE_FILES_FAIL:
+        failures.append(
+            f"site file count {metrics['total_files']:,} exceeds github-pages limit {PAGES_SITE_FILES_FAIL:,}"
+        )
+    elif metrics["total_files"] >= PAGES_SITE_FILES_WARN:
+        warnings.append(
+            f"site file count {metrics['total_files']:,} reached github-pages warning threshold {PAGES_SITE_FILES_WARN:,}"
+        )
+    if metrics["largest_bytes"] >= PAGES_SINGLE_FILE_BYTES_FAIL:
+        failures.append(
+            f"largest file {metrics['largest_path']} ({metrics['largest_bytes'] / 1_000_000:.2f} MB) "
+            f"exceeds github-pages single-file limit {PAGES_SINGLE_FILE_BYTES_FAIL / 1_000_000:.0f} MB"
+        )
+    elif metrics["largest_bytes"] >= PAGES_SINGLE_FILE_BYTES_WARN:
+        warnings.append(
+            f"largest file {metrics['largest_path']} ({metrics['largest_bytes'] / 1_000_000:.2f} MB) "
+            f"reached github-pages single-file warning threshold {PAGES_SINGLE_FILE_BYTES_WARN / 1_000_000:.0f} MB"
+        )
+    if metrics["manifest_bytes"] >= PAGES_MANIFEST_BYTES_FAIL:
+        failures.append(
+            f"PUBLICATION-MANIFEST.json ({metrics['manifest_bytes'] / 1_000_000:.2f} MB) "
+            f"exceeds github-pages manifest limit {PAGES_MANIFEST_BYTES_FAIL / 1_000_000:.0f} MB"
+        )
+    if metrics["checksums_bytes"] >= PAGES_MANIFEST_BYTES_FAIL:
+        failures.append(
+            f"SHA256SUMS ({metrics['checksums_bytes'] / 1_000_000:.2f} MB) "
+            f"exceeds github-pages manifest limit {PAGES_MANIFEST_BYTES_FAIL / 1_000_000:.0f} MB"
+        )
+    for warning in warnings:
+        print(f"WARNING: {warning}", file=sys.stderr)
+    if failures:
+        raise ReleaseError("github-pages artifact budget exceeded:\n- " + "\n- ".join(failures))
 
 
 def artifact_manifest_data(
@@ -5462,7 +5796,7 @@ def artifact_manifest_data(
                 "status": "alpha",
                 "print": publication_print_path(provider, leaf),
                 "authorization": authorization_id,
-                "source_identity": publication_source_identity(provider, leaf),
+                "source_identity": manifest_source_identity(publication_source_identity(provider, leaf)),
             }
         )
         if publication_reader_path(provider, leaf) in readers:
@@ -5515,12 +5849,13 @@ def expected_artifact_files(
     expected = set(PAGE_MAP.values())
     has_1962_pictorial = (ROOT / PICTORIAL_MANIFEST_RELATIVE).is_file()
     has_postconciliar_pictorial = (ROOT / POSTCONCILIAR_PICTORIAL_MANIFEST_RELATIVE).is_file()
+    native_assets = native_tex_catalog()["assets"]
     if has_1962_pictorial:
         expected.add(PICTORIAL_GALLERY_OUTPUT)
-        expected.update(card["destination"] for card in pictorial_gallery_data())
+        expected.update(card["destination"] for card in pictorial_gallery_data(native_assets=native_assets))
     if has_postconciliar_pictorial:
         expected.add(POSTCONCILIAR_PICTORIAL_GALLERY_OUTPUT)
-        expected.update(card["destination"] for card in postconciliar_pictorial_gallery_data())
+        expected.update(card["destination"] for card in postconciliar_pictorial_gallery_data(native_assets=native_assets))
     if has_1962_pictorial or has_postconciliar_pictorial:
         expected.add(PICTORIAL_SCRIPT_ASSET)
     if calendar_ics_declared():
@@ -5540,6 +5875,7 @@ def expected_artifact_files(
     for provider, leaf in included:
         expected.add(publication_print_path(provider, leaf))
     expected.update(web_data_files())
+    expected.update(bible_book_pack_sources())
     expected.update(site_font_files())
     expected.update(web_browser_pages())
     expected.update(
@@ -6964,6 +7300,7 @@ BROWSER_PAGE_PRELOADS: dict[str, tuple[str, ...]] = {
     ),
     "law/index.html": (
         "browse/structure/act-history/code-of-canon-law.json",
+        "browse/structure/act-history/code-of-canon-law/units.json.gz",
         "browse/structure/act-history/code-of-canon-law/units.json",
     ),
     "scripture/index.html": (
@@ -6976,9 +7313,12 @@ BROWSER_PAGE_PRELOADS: dict[str, tuple[str, ...]] = {
     "sources/index.html": (
         "browse/structure/sources/index.json",
         "browse/bibles.json",
+        "browse/structure/sources/catalogue/0000.json.gz",
         "browse/structure/sources/catalogue/0000.json",
     ),
     "history/index.html": (
+        "browse/structure/act-history/index.json",
+        "browse/structure/act-history/stage-history.json.gz",
         "browse/structure/act-history/stage-history.json",
     ),
     "texts/index.html": (
@@ -8058,8 +8398,8 @@ def render_reading_plan_ics_page(
     )
 
 
-def render_pictorial_gallery(preview: bool, authorization: dict) -> str:
-    rows = pictorial_dictionary_rows(pictorial_gallery_data())
+def render_pictorial_gallery(preview: bool, authorization: dict, *, native_assets: dict | None = None) -> str:
+    rows = pictorial_dictionary_rows(pictorial_gallery_data(native_assets=native_assets))
     escape = html.escape
     options = ''.join(f'<option value="{escape(row["group_id"])}">{escape(row["group"])}</option>'
                       for index, row in enumerate(rows)
@@ -8494,8 +8834,8 @@ def postconciliar_pictorial_definition_notes(
     return "".join(parts)
 
 
-def render_postconciliar_pictorial_gallery(preview: bool, authorization: dict) -> str:
-    cards = postconciliar_pictorial_gallery_data()
+def render_postconciliar_pictorial_gallery(preview: bool, authorization: dict, *, native_assets: dict | None = None) -> str:
+    cards = postconciliar_pictorial_gallery_data(native_assets=native_assets)
     objects = postconciliar_pictorial_objects()
     objects_by_id = {obj["id"]: obj for obj in objects}
     rows = postconciliar_pictorial_dictionary_rows(cards, objects)
@@ -8918,14 +9258,24 @@ def verify_web_data(
             errors.append(
                 f"{relative}: copied browser/data file does not match its repository source"
             )
+    for relative, chapters in sorted(bible_book_pack_sources().items()):
+        artifact = output / relative
+        if artifact.is_file():
+            expected_hash = hashlib.sha256(bible_book_pack_bytes(chapters)).hexdigest()
+            if sha256(artifact) != expected_hash:
+                errors.append(
+                    f"{relative}: packed Bible book does not match its canonical chapter sources"
+                )
 
     manifest_relative = (SITE_DATA_ROOT / "bibles.json").as_posix()
     if manifest_relative not in actual:
         return errors + ["assembled data root is missing bibles.json"]
     try:
+        manifest_payload = load_json_file(output / manifest_relative, manifest_relative)
         offered = parse_bible_manifest(output / manifest_relative, manifest_relative)
     except ReleaseError as exc:
         return errors + [str(exc)]
+    book_pack_mode = isinstance(manifest_payload, dict) and manifest_payload.get("chapter_pack_mode") == "book-gzip"
 
     # Read back from the artifact rather than from the repository: what the
     # site serves is the only thing a reader can reach, and an edition that is
@@ -8941,13 +9291,17 @@ def verify_web_data(
     # the served structure resolves has verse text beside it, in the numbering
     # that edition declares, since the browser ships no numbering logic of its own.
     loci: dict[str, set[tuple[str, int]]] = {}
-    for path in sorted((data_root / "structure").rglob("*.json")):
+    for path in sorted(
+        p for p in (data_root / "structure").rglob("*")
+        if p.is_file() and _is_json_data_path(p.name)
+    ):
         try:
             structure_loci(
                 load_json_file(path, path.relative_to(output).as_posix()), loci, offered,
             )
         except ReleaseError as exc:
             errors.append(str(exc))
+    pack_chapters_cache: dict[tuple[str, str], set[str]] = {}
     for bible_id in sorted(offered):
         # An edition may legitimately not hold a book at all: the King James
         # and the World English print the Greek additions to Esther and Daniel
@@ -8957,20 +9311,140 @@ def verify_web_data(
         # chapter it has and the artifact lacks is still a defect — asking the
         # artifact would let a lost book excuse its own absence.
         source_chapters = ROOT / BIBLE_SOURCE_ROOT_RELATIVE / bible_id / BIBLE_FRAGMENT_DIRECTORY
-        missing = sorted(
-            f"{token} {chapter}"
-            for token, chapter in loci.get(bible_id, set())
-            if (source_chapters / token / f"{chapter}.json").is_file()
-            and (
-                SITE_DATA_ROOT / bible_id / BIBLE_FRAGMENT_DIRECTORY / token / f"{chapter}.json"
-            ).as_posix()
-            not in actual
-        )
+        missing = []
+        for token, chapter in sorted(loci.get(bible_id, set())):
+            if not (source_chapters / token / f"{chapter}.json").is_file():
+                continue
+            if book_pack_mode:
+                cache_key = (bible_id, token)
+                present = pack_chapters_cache.get(cache_key)
+                if present is None:
+                    pack_rel = (SITE_DATA_ROOT / bible_id / BIBLE_BOOK_PACK_DIRECTORY / f"{token}.json.gz").as_posix()
+                    pack_path = output / pack_rel
+                    if not pack_path.is_file():
+                        present = set()
+                    else:
+                        try:
+                            pack_obj = load_json_file(pack_path, pack_rel)
+                            raw_chapters = pack_obj.get("chapters") if isinstance(pack_obj, dict) else None
+                            present = set(raw_chapters) if isinstance(raw_chapters, dict) else set()
+                        except ReleaseError as exc:
+                            errors.append(str(exc))
+                            present = set()
+                    pack_chapters_cache[cache_key] = present
+                if str(chapter) not in present:
+                    missing.append(f"{token} {chapter}")
+            else:
+                if (
+                    SITE_DATA_ROOT / bible_id / BIBLE_FRAGMENT_DIRECTORY / token / f"{chapter}.json"
+                ).as_posix() not in actual:
+                    missing.append(f"{token} {chapter}")
         if missing:
             errors.append(
                 f"{bible_id}: the structure files cite chapters the artifact has no "
                 f"fragment for: {missing[:10]!r} ({len(missing)} in all)"
             )
+    errors.extend(_verify_catena_source_text_packs(data_root))
+    return errors
+
+
+def _verify_catena_source_text_packs(data_root: Path) -> list[str]:
+    """Prove every packed Catena passage ID resolves in Sources' shared text packs."""
+    catena_index_path = data_root / "structure/catena/index.json"
+    if not catena_index_path.is_file():
+        return []
+    try:
+        catena_index = load_json_file(catena_index_path, "structure/catena/index.json")
+    except ReleaseError as exc:
+        return [str(exc)]
+    if not isinstance(catena_index, dict) or "apparatus_packs" not in catena_index:
+        return []
+    errors: list[str] = []
+    apparatus = catena_index.get("apparatus_packs")
+    text_packs = catena_index.get("text_packs")
+    if (
+        not isinstance(apparatus, dict)
+        or apparatus.get("prefix") != "structure/catena/apparatus-packs/"
+        or apparatus.get("suffix") != ".json.gz"
+        or not isinstance(apparatus.get("buckets"), int)
+        or apparatus["buckets"] < 1
+    ):
+        return ["structure/catena/index.json: invalid apparatus_packs descriptor"]
+    if (
+        not isinstance(text_packs, dict)
+        or text_packs.get("prefix") != "structure/sources/text-packs/"
+        or text_packs.get("suffix") != ".json.gz"
+        or not isinstance(text_packs.get("buckets"), int)
+        or text_packs["buckets"] < 1
+    ):
+        return ["structure/catena/index.json: invalid text_packs descriptor"]
+    sources_index_path = data_root / "structure/sources/index.json"
+    if sources_index_path.is_file():
+        try:
+            sources_index = load_json_file(sources_index_path, "structure/sources/index.json")
+        except ReleaseError as exc:
+            errors.append(str(exc))
+        else:
+            if not isinstance(sources_index, dict) or sources_index.get("text_packs") != text_packs:
+                errors.append(
+                    "structure/catena/index.json: text_packs descriptor disagrees with structure/sources/index.json"
+                )
+    if (data_root / "structure/catena/text").exists():
+        errors.append("structure/catena/text/ must not coexist with apparatus_packs")
+    from _gzip_packs import bucket_name
+    apparatus_dir = data_root / apparatus["prefix"]
+    if not apparatus_dir.is_dir():
+        return errors + ["structure/catena: missing apparatus-packs directory"]
+    source_cache: dict[str, set[str]] = {}
+    missing_passages: list[str] = []
+    duplicated_text_passages: list[str] = []
+    text_buckets = text_packs["buckets"]
+    text_prefix = text_packs["prefix"]
+    text_suffix = text_packs["suffix"]
+    for pack_path in sorted(apparatus_dir.glob("*.json.gz")):
+        rel = pack_path.relative_to(data_root).as_posix()
+        try:
+            entries = load_json_file(pack_path, rel)
+        except ReleaseError as exc:
+            errors.append(str(exc))
+            continue
+        if not isinstance(entries, dict):
+            errors.append(f"{rel}: apparatus pack must be a JSON object")
+            continue
+        for passage_id in sorted(entries):
+            entry = entries[passage_id]
+            if isinstance(entry, dict) and "text" in entry:
+                duplicated_text_passages.append(passage_id)
+            bucket = bucket_name(passage_id, text_buckets)
+            target_rel = f"{text_prefix}{bucket}{text_suffix}"
+            present = source_cache.get(target_rel)
+            if present is None:
+                target_path = data_root / target_rel
+                if not target_path.is_file():
+                    present = set()
+                else:
+                    try:
+                        loaded = load_json_file(target_path, target_rel)
+                        present = {
+                            k for k, v in loaded.items()
+                            if isinstance(v, dict) and isinstance(v.get("text"), str) and v["text"]
+                        } if isinstance(loaded, dict) else set()
+                    except ReleaseError as exc:
+                        errors.append(str(exc))
+                        present = set()
+                source_cache[target_rel] = present
+            if passage_id not in present:
+                missing_passages.append(passage_id)
+    if duplicated_text_passages:
+        errors.append(
+            "catena apparatus packs must not duplicate canonical passage text: "
+            f"{duplicated_text_passages[:10]!r} ({len(duplicated_text_passages)} in all)"
+        )
+    if missing_passages:
+        errors.append(
+            "catena apparatus references passages absent from sources text packs: "
+            f"{missing_passages[:10]!r} ({len(missing_passages)} in all)"
+        )
     return errors
 
 
@@ -9387,6 +9861,7 @@ def _verify_snapshot_contents(
             elif (
                 path.name not in {".nojekyll", "SHA256SUMS", "robots.txt", "_headers"}
                 and path.suffix not in TEXT_SUFFIXES | {".png"}
+                and not (relative.startswith(SITE_DATA_ROOT.as_posix() + "/") and path.name.endswith(".json.gz"))
                 and relative not in WEB_BROWSER_FONT_ASSETS
                 and relative not in SITE_FONT_ASSETS
                 and not declared_native_tex_asset(relative)
@@ -9478,27 +9953,28 @@ def _verify_snapshot_contents(
 
     has_1962_pictorial = (ROOT / PICTORIAL_MANIFEST_RELATIVE).is_file()
     has_postconciliar_pictorial = (ROOT / POSTCONCILIAR_PICTORIAL_MANIFEST_RELATIVE).is_file()
+    native_assets = native_tex_catalog()["assets"]
     if has_1962_pictorial:
         gallery_path = output / PICTORIAL_GALLERY_OUTPUT
-        expected_gallery = render_pictorial_gallery(preview, expected_authorization)
+        expected_gallery = render_pictorial_gallery(preview, expected_authorization, native_assets=native_assets)
         if gallery_path.is_file() and gallery_path.read_text(
             encoding="utf-8", errors="replace"
         ) != expected_gallery:
             errors.append(f"{PICTORIAL_GALLERY_OUTPUT}: generated gallery does not match canonical inputs")
-        for card in pictorial_gallery_data():
+        for card in pictorial_gallery_data(native_assets=native_assets):
             artifact_path = output / card["destination"]
             if artifact_path.is_file() and sha256(artifact_path) != card["sha256"]:
                 errors.append(f"{card['destination']}: gallery PNG does not match canonical bytes")
     if has_postconciliar_pictorial:
         gallery_path = output / POSTCONCILIAR_PICTORIAL_GALLERY_OUTPUT
-        expected_gallery = render_postconciliar_pictorial_gallery(preview, expected_authorization)
+        expected_gallery = render_postconciliar_pictorial_gallery(preview, expected_authorization, native_assets=native_assets)
         if gallery_path.is_file() and gallery_path.read_text(
             encoding="utf-8", errors="replace"
         ) != expected_gallery:
             errors.append(
                 f"{POSTCONCILIAR_PICTORIAL_GALLERY_OUTPUT}: generated gallery does not match canonical inputs"
             )
-        for card in postconciliar_pictorial_gallery_data():
+        for card in postconciliar_pictorial_gallery_data(native_assets=native_assets):
             artifact_path = output / card["destination"]
             if artifact_path.is_file() and sha256(artifact_path) != card["sha256"]:
                 errors.append(f"{card['destination']}: gallery PNG does not match canonical bytes")
@@ -9601,18 +10077,24 @@ def _verify_snapshot_contents(
     )
     native_source_texts = {
         relative for relative, asset in native_tex_catalog()["assets"].items()
-        if asset.get("kind") == "source-text"
+        if asset.get("kind") in {"source-text", "source-bundle", "source-pack"}
     }
     # Privacy, fragment and catalog checks read the same private artifact
     # snapshot. Discard its parsed links and anchors with this verification.
+    from _gzip_packs import gunzip_bytes
     parse_html = cache(parsed_html)
     for path in output.rglob("*"):
         relative = path.relative_to(output).as_posix()
-        if (not path.is_file() or path.suffix not in TEXT_SUFFIXES | {".svg"}
+        is_gzip_json = path.name.endswith(".json.gz")
+        if (not path.is_file() or (path.suffix not in TEXT_SUFFIXES | {".svg"}
+                and not is_gzip_json
                 and path.name not in {"robots.txt", "SHA256SUMS", "_headers"}
-                and relative not in native_source_texts):
+                and relative not in native_source_texts)):
             continue
-        text = path.read_text(encoding="utf-8", errors="replace")
+        if is_gzip_json or (relative in native_source_texts and path.suffix == ".bin"):
+            text = gunzip_bytes(path.read_bytes()).decode("utf-8", errors="replace")
+        else:
+            text = path.read_text(encoding="utf-8", errors="replace")
         privacy_text = public_native_loader_privacy_text(relative, text)
         for literal, pattern, label in privacy_patterns:
             if literal in privacy_text and pattern.search(privacy_text):
@@ -9641,7 +10123,7 @@ def _verify_snapshot_contents(
                             f"{relative}: links to excluded publication "
                             f"{publication_label(excluded_key, primary)}"
                         )
-            elif (path.suffix == ".json" or relative in native_source_texts) and any(
+            elif (path.suffix == ".json" or is_gzip_json or relative in native_source_texts) and any(
                 target in text for target in excluded_targets
             ):
                 errors.append(
@@ -10111,13 +10593,16 @@ def assemble_web_data(
     if pdf_aliases is None:
         pdf_aliases = publication_routes(())
     data_files = web_data_files()
-    available_data = set(data_files)
+    book_packs = bible_book_pack_sources()
+    available_data = set(data_files) | set(book_packs)
     for destination_relative, source in sorted(data_files.items()):
         projection = projected_web_data(destination_relative, source, pdf_aliases)
         if projection is None:
             writer.copy(source, destination_relative)
         else:
             writer.text(destination_relative, projection)
+    for destination_relative, chapter_sources in sorted(book_packs.items()):
+        writer.bytes(destination_relative, bible_book_pack_bytes(chapter_sources))
     for output_relative, source in sorted(web_browser_pages().items()):
         writer.text(
             output_relative,
@@ -10152,12 +10637,15 @@ def _build_site_contents(
         writer.copy(TEMPLATE_ROOT / PICTORIAL_SCRIPT_ASSET, PICTORIAL_SCRIPT_ASSET)
     if calendar_ics_declared() or reading_plan_ics_declared():
         writer.copy(TEMPLATE_ROOT / CALENDAR_ICS_SCRIPT_ASSET, CALENDAR_ICS_SCRIPT_ASSET)
+    native_assets = native_tex_catalog()["assets"]
     if has_1962_pictorial:
-        for card in pictorial_gallery_data():
-            writer.copy(card["source"], card["destination"])
+        for card in pictorial_gallery_data(native_assets=native_assets):
+            if card["destination"] not in native_assets:
+                writer.copy(card["source"], card["destination"])
     if has_postconciliar_pictorial:
-        for card in postconciliar_pictorial_gallery_data():
-            writer.copy(card["source"], card["destination"])
+        for card in postconciliar_pictorial_gallery_data(native_assets=native_assets):
+            if card["destination"] not in native_assets:
+                writer.copy(card["source"], card["destination"])
 
     assemble_web_data(writer, preview, authorization, pdf_aliases)
 
@@ -10197,12 +10685,12 @@ def _build_site_contents(
     if has_1962_pictorial:
         writer.text(
             PICTORIAL_GALLERY_OUTPUT,
-            render_pictorial_gallery(preview, authorization),
+            render_pictorial_gallery(preview, authorization, native_assets=native_assets),
         )
     if has_postconciliar_pictorial:
         writer.text(
             POSTCONCILIAR_PICTORIAL_GALLERY_OUTPUT,
-            render_postconciliar_pictorial_gallery(preview, authorization),
+            render_postconciliar_pictorial_gallery(preview, authorization, native_assets=native_assets),
         )
     if calendar_ics_declared():
         ics_payloads = calendar_ics_payloads()
@@ -10449,6 +10937,7 @@ def main() -> int:
                             manifest, included_publications(publications, False)
                         ),
                         args.deployment_target,
+                        output=output,
                     )
                 print(f"verified {output.relative_to(ROOT)}")
     except ReleaseError as exc:

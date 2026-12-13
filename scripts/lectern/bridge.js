@@ -17,6 +17,7 @@ const fs = require('fs');
 const path = require('path');
 const readline = require('readline');
 const vm = require('vm');
+const zlib = require('zlib');
 
 const ROOT = path.resolve(__dirname, '..', '..');
 // The Python owner supplies immutable, index-verified records on demand.
@@ -82,13 +83,25 @@ function onDisk(relative) {
   return null;
 }
 
+function readUtf8OrGz(file) {
+  const raw = fs.readFileSync(file);
+  if (raw.length >= 2 && raw[0] === 0x1f && raw[1] === 0x8b) {
+    return zlib.gunzipSync(raw).toString('utf8');
+  }
+  return raw.toString('utf8');
+}
+
 function siteFetch(url, options) {
   const relative = String(url).replace(/^\.\.\/browse\//, '').split('#')[0].split('?')[0];
-  const reply = (status, text) => ({
+  const reply = (status, body) => ({
     status: status,
     ok: status >= 200 && status < 300,
-    text: () => Promise.resolve(text),
-    json: () => Promise.resolve(JSON.parse(text)),
+    text: () => Promise.resolve(Buffer.isBuffer(body) ? (body.length >= 2 && body[0] === 0x1f && body[1] === 0x8b ? zlib.gunzipSync(body).toString('utf8') : body.toString('utf8')) : body),
+    arrayBuffer: () => {
+      const buf = Buffer.isBuffer(body) ? body : Buffer.from(body || '', 'utf8');
+      return Promise.resolve(buf.buffer.slice(buf.byteOffset, buf.byteOffset + buf.byteLength));
+    },
+    json: () => Promise.resolve(JSON.parse(Buffer.isBuffer(body) ? (body.length >= 2 && body[0] === 0x1f && body[1] === 0x8b ? zlib.gunzipSync(body).toString('utf8') : body.toString('utf8')) : body)),
   });
   if (INDEXED) {
     try {
@@ -101,7 +114,7 @@ function siteFetch(url, options) {
   if (!file) return Promise.resolve(reply(404, ''));
   try {
     const head = options && options.method === 'HEAD';
-    return Promise.resolve(reply(200, head ? '' : fs.readFileSync(file, 'utf8')));
+    return Promise.resolve(reply(200, head ? '' : fs.readFileSync(file)));
   } catch (error) {
     if (error.code === 'ENOENT' || error.code === 'ENOTDIR') return Promise.resolve(reply(404, ''));
     return Promise.reject(error);
@@ -137,7 +150,7 @@ function read(relative) {
   }
   const file = onDisk(relative);
   if (!file || !fs.existsSync(file)) return undefined;
-  return JSON.parse(fs.readFileSync(file, 'utf8'));
+  return JSON.parse(readUtf8OrGz(file));
 }
 
 const realm = { ROOT, script, read, dom };

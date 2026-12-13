@@ -128,7 +128,11 @@ class ReaderHistoryProductsTests(unittest.TestCase):
         self.assertEqual([], list(self.root.iterdir()))
         act.structure(data, self.root)
         path = self.root / "structure/act-history" / (data["slice"] + ".json")
-        self.assertEqual(path.read_bytes(), reader._json(act.map_payload(data, totals)))
+        self.assertEqual(path.read_bytes(), reader._json(act.map_payload(data, totals, compressed=True)))
+        uncompressed_root = self.root / "uncompressed"
+        act.structure(data, uncompressed_root, compressed=False)
+        uncompressed_path = uncompressed_root / "structure/act-history" / (data["slice"] + ".json")
+        self.assertEqual(uncompressed_path.read_bytes(), reader._json(act.map_payload(data, totals)))
 
     def test_encyclicals_keep_canonical_bytes_and_refuse_withdrawn_rights(self):
         import _encyclicals

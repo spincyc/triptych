@@ -31,6 +31,45 @@ approval gate. Publication to `main` is not yet authorized. The two runs are
 driven on local branches `feature/spanish-s01` and `feature/spanish-s02` and
 merged back into `feature/spanish`.
 
+## GPT Christmas seasonal handbooks, 2026-12-11
+
+<!-- promised-deliverable: gpt-christmas-handbooks-2026-12-11 -->
+
+Two authors prepared separate GPT handbooks from the governing liturgical
+books. *Christmas: What the Shepherds Heard* follows the 1962 time of the
+Nativity through None on 5 January. *Christmas Time: From the Manger to the
+Jordan* follows the U.S. calendar through the Baptism of the Lord, including
+the years it falls on Monday. Both include the Mass, the Hours and a course
+of readings and received prayers for home.
+
+Independent readers worked through the handbooks from their opening pages
+to the references and tried dated overlaps. Their findings, corrections and
+the separate liturgical checks are in each book's `research/` directory.
+Both rite catalogues link their GPT editions.
+
+The reviewed publication trees are `1064d567f0e31c22a45d2286b66f7aa50bc93b4c`
+for the 1962 handbook and `3aa722e3cc6b3b0bf4e170a32288ca23f9afab4b` for the
+U.S. handbook. On reconciliation, both PDFs and both Markdown editions
+matched the reviewed copies byte for byte. During print review the
+revision line was updated to 2026-12-11T17:43:34Z. On the two affected
+pages the date, references and rights notice remained legible and
+unclipped. Images of the other 25 pages matched at 120 dpi.
+
+| Selected print edition | Physical pages inspected | PDF SHA-256 |
+| --- | ---: | --- |
+| *Christmas: What the Shepherds Heard* | 1–12 | `666c8684697d8170ad8cc0ba764fc4d0aa9499943e5d8df8acbde66dd1bdf4b2` |
+| *Christmas Time: From the Manger to the Jordan* | 1–15 | `ad41d88bae41c6bd3a1838142e7f1943885a940bdfa1ce382cda155a16dee852` |
+
+The selected prints use the committed `liturgy-reference-v1` template
+and pdfTeX 1.40.29. Pandoc 3.11 produced the Markdown editions and
+Poppler 26.11.0 rendered the physical pages. The source and content
+validators passed for both books, as did both catalogue ownership tests.
+The full source check verified 11,758 bindings. Two independent browser
+builds agreed across 223,334 files. The web editions
+gained the two Christmas handbooks and their shared index was updated.
+All existing reader editions, including the three Fourth Sunday of Advent
+readers, retained their recorded hashes.
+
 ## GPT Fourth Sunday of Advent in the 1962 Missal
 
 <!-- promised-deliverable: gpt-1962-advent-4-2026-12-20 -->

@@ -18,16 +18,21 @@ import os
 import pathlib
 import shutil
 import subprocess
+import sys
 import tempfile
 import tomllib
 from types import SimpleNamespace
 import unittest
 from unittest import mock
 
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+if str(ROOT / "scripts") not in sys.path:
+    sys.path.insert(0, str(ROOT / "scripts"))
+
+from _gzip_packs import bucket_name, is_gzip, read_json_or_gz
 from tools.tests._product_data import browser_data_root
 
 
-ROOT = pathlib.Path(__file__).resolve().parents[2]
 TPT = ROOT / "tools" / "tpt"
 FAMILY = pathlib.Path("structure/act-history")
 SCRATCH = ROOT / ".scratch/act-history-replay/structure-tests"
@@ -41,21 +46,22 @@ def temporary_directory(**kwargs):
 def comparison_paths() -> set[str]:
     routing = ROOT / "src/sources/inventories/catholic-eucharistic-history-v1.toml"
     configured = tomllib.loads(routing.read_text())
-    return {f"comparisons/{row['id']}.json" for row in configured.get("comparisons", [])}
+    return {f"comparisons/{row['id']}.json.gz" for row in configured.get("comparisons", [])}
 
 
 def expected_file_count() -> int:
     # The four tracked slices (canon-law, roman-holy-week, latin-missal, and
-    # eastern-liturgies) retain 12881 fragments; coverage adds one catalogue,
-    # one thin stage-history projection, one Source Library edition
-    # cross-reference index, one file per comparison and one per bound native
-    # constituent.
-    return 12884 + len(comparison_paths()) + len(native_text_paths())
+    # eastern-liturgies) emit 988 compacted files (4 spines, 4 units.json.gz,
+    # 67 unit-packs, 454 states, 454 stations, 1 search.json, 4 search shards);
+    # coverage adds index.json, catalogue.json.gz, stage-history.json.gz,
+    # plain edition-cross-references.json, one gzipped file per comparison, and
+    # one gzipped file per bound native constituent.
+    return 992 + len(comparison_paths()) + len(native_text_paths())
 
 
 def native_text_paths() -> set[str]:
     dossiers = ROOT / "src/sources/inventories/eucharistic-stages"
-    return {"native-texts/" + binding.removeprefix("native-book:") + ".json"
+    return {"native-texts/" + binding.removeprefix("native-book:") + ".json.gz"
             for path in dossiers.glob("*.json") for stage in json.loads(path.read_text())["stages"]
             for binding in stage.get("text_bindings", [stage["text_binding"]] if stage.get("text_binding") else [])}
 
@@ -144,37 +150,75 @@ class ActHistoryStructureTests(unittest.TestCase):
         self.assertEqual(checked.returncode, 0, checked.stdout + checked.stderr)
         self.assertIn(f"current: {expected_file_count()} files for 4 slices", checked.stdout)
         projected = self.projection_root
-        self.assertTrue((projected / "catalogue.json").is_file())
-        self.assertTrue((projected / "stage-history.json").is_file())
-        stage_history = json.loads((projected / "stage-history.json").read_text())
+        manifest = json.loads((projected / "index.json").read_text())
+        self.assertEqual(manifest.get("catalogue_path"), "catalogue.json.gz")
+        self.assertEqual(manifest.get("stage_history_path"), "stage-history.json.gz")
+        self.assertTrue((projected / "catalogue.json.gz").is_file())
+        self.assertTrue((projected / "stage-history.json.gz").is_file())
+        self.assertTrue(is_gzip((projected / "catalogue.json.gz").read_bytes()))
+        self.assertTrue(is_gzip((projected / "stage-history.json.gz").read_bytes()))
+        stage_history = read_json_or_gz(projected / "stage-history.json.gz")
         self.assertEqual(stage_history["schema"], "triptych-eucharistic-stage-history/v1")
         self.assertIn("tradition_taxonomy", stage_history)
         self.assertIn("by_stage_id", stage_history.get("cross_references", {}))
         self.assertTrue((projected / "edition-cross-references.json").is_file())
+        self.assertFalse(is_gzip((projected / "edition-cross-references.json").read_bytes()))
         edition_xrefs = json.loads((projected / "edition-cross-references.json").read_text())
         self.assertEqual(edition_xrefs["schema"], "triptych-eucharistic-edition-cross-references/v1")
         self.assertEqual(edition_xrefs["count"], len(edition_xrefs["editions"]))
         self.assertGreater(edition_xrefs["count"], 0)
-        catalogue = json.loads((projected / "catalogue.json").read_text())
+        catalogue = read_json_or_gz(projected / "catalogue.json.gz")
         self.assertEqual(comparison_paths(), {path.relative_to(projected).as_posix()
                                              for path in (projected / "comparisons").rglob("*") if path.is_file()})
         self.assertEqual(comparison_paths(), {row["projection_path"] for row in catalogue["comparisons"]})
         self.assertEqual(native_text_paths(), {row["projection_path"] for row in catalogue["native_texts"]})
         self.assertEqual(native_text_paths(), {path.relative_to(projected).as_posix()
-                                              for path in (projected / "native-texts").rglob("*.json")})
+                                              for path in (projected / "native-texts").rglob("*.json.gz")})
         for stage in catalogue["stage_history"]["stages"]:
             for binding in stage.get("text_projections", [stage] if stage.get("text_binding") else []):
-                native = json.loads((projected / binding["text_projection_path"]).read_text())
+                native = read_json_or_gz(projected / binding["text_projection_path"])
                 self.assertEqual(binding["text_binding"], native["adapter_id"])
                 self.assertEqual(binding["text_binding_sha256"], native["binding_sha256"])
                 self.assertIn(stage["id"], native["stage_ids"])
                 self.assertTrue(native["units"])
         for declaration in catalogue["comparisons"]:
-            comparison = json.loads((projected / declaration["projection_path"]).read_text())
+            comparison = read_json_or_gz(projected / declaration["projection_path"])
             self.assertEqual(comparison["id"], declaration["id"])
             self.assertFalse(comparison["historical_ancestry_claimed"])
             self.assertTrue(comparison["left"]["members"])
             self.assertTrue(comparison["right"]["members"])
+        for slice_row in manifest["slices"]:
+            slice_id = slice_row["id"]
+            spine_path = projected / f"{slice_id}.json"
+            self.assertFalse(is_gzip(spine_path.read_bytes()))
+            spine = json.loads(spine_path.read_text())
+            self.assertEqual(spine["units_path"], f"{slice_id}/units.json.gz")
+            self.assertFalse((projected / slice_id / "unit").exists())
+            units_doc = read_json_or_gz(projected / spine["units_path"])
+            packs = units_doc["unit_packs"]
+            self.assertEqual(packs["schema"], "triptych-hash-packs/v1")
+            expected_buckets = 64 if slice_id == "code-of-canon-law" else 1
+            self.assertEqual(packs["buckets"], expected_buckets)
+            pack_files = sorted((projected / slice_id / "unit-packs").glob("*.json.gz"))
+            self.assertEqual(len(pack_files), expected_buckets)
+            if units_doc["units"]:
+                sample = units_doc["units"][0]
+                self.assertNotIn("path", sample)
+                bucket_file = projected / (packs["prefix"] + bucket_name(sample["unit"], packs["buckets"]) + packs["suffix"])
+                self.assertIn(sample["unit"], read_json_or_gz(bucket_file))
+            for st in spine["stations"]:
+                self.assertTrue(st["station_path"].endswith(".json.gz"))
+                self.assertTrue(st["state_path"].endswith(".json.gz"))
+        search_manifest = projected / "code-of-canon-law/search.json"
+        self.assertFalse(is_gzip(search_manifest.read_bytes()))
+        for shard in json.loads(search_manifest.read_text())["shards"]:
+            self.assertTrue(shard["path"].endswith(".json.gz"))
+            self.assertTrue(is_gzip((projected / shard["path"]).read_bytes()))
+        for path in projected.rglob("*.json.gz"):
+            raw = path.read_bytes()
+            self.assertTrue(is_gzip(raw), path)
+            self.assertEqual(raw[4:8], b"\x00\x00\x00\x00", path)
+            self.assertEqual(raw[9], 255, path)
 
     def test_check_refuses_changed_missing_and_orphaned_files_without_writing(self) -> None:
         cases = (
@@ -199,10 +243,10 @@ class ActHistoryStructureTests(unittest.TestCase):
                     name = "index.json"
                     (projection / name).write_text('{"stale":true}\n', encoding="utf-8")
                 elif kind == "missing":
-                    name = "roman-holy-week/units.json"
+                    name = "roman-holy-week/units.json.gz"
                     (projection / name).unlink()
                 elif kind in ("changed-comparison", "missing-comparison"):
-                    catalogue = json.loads((projection / "catalogue.json").read_text())
+                    catalogue = read_json_or_gz(projection / "catalogue.json.gz")
                     name = catalogue["comparisons"][0]["projection_path"]
                     if kind == "missing-comparison":
                         (projection / name).unlink()
@@ -214,7 +258,7 @@ class ActHistoryStructureTests(unittest.TestCase):
                     orphan.parent.mkdir(parents=True, exist_ok=True)
                     orphan.write_text("{}\n", encoding="utf-8")
                 elif kind in ("changed-native-text", "missing-native-text", "orphan-native-text"):
-                    name = sorted(native_text_paths())[0] if kind != "orphan-native-text" else "native-texts/retired-binding.json"
+                    name = sorted(native_text_paths())[0] if kind != "orphan-native-text" else "native-texts/retired-binding.json.gz"
                     if kind == "missing-native-text":
                         (projection / name).unlink()
                     else:
@@ -433,8 +477,9 @@ class ActHistoryStructureTests(unittest.TestCase):
         self.addCleanup(held.cleanup)
         projection = out / "structure" / "act-history"
         (projection / "index.json").write_text('{"stale":true}\n', encoding="utf-8")
-        (projection / "roman-holy-week/units.json").unlink()
+        (projection / "roman-holy-week/units.json.gz").unlink()
         orphan = projection / "latin-missal/unit/retired-prayer.json"
+        orphan.parent.mkdir(parents=True, exist_ok=True)
         orphan.write_text("{}\n", encoding="utf-8")
         sibling = out / "structure" / "not-owned-by-act-history.txt"
         sibling.write_text("keep\n", encoding="utf-8")
@@ -443,7 +488,7 @@ class ActHistoryStructureTests(unittest.TestCase):
         payload = tool.structure_all(out, check_only=False)
         self.assertIn("latin-missal/unit/retired-prayer.json", payload["removed"])
         self.assertIn("index.json", payload["updated"])
-        self.assertIn("roman-holy-week/units.json", payload["updated"])
+        self.assertIn("roman-holy-week/units.json.gz", payload["updated"])
         self.assertEqual(files(self.projection_root), files(projection))
         self.assertEqual("keep\n", sibling.read_text(encoding="utf-8"))
 

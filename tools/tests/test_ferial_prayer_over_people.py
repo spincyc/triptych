@@ -10,7 +10,7 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _product_data import browser_data_root
+from _product_data import browser_data_root, read_json
 
 
 class FerialPrayerOverPeople(unittest.TestCase):
@@ -61,8 +61,8 @@ class FerialPrayerCliTransport(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         data = browser_data_root(ROOT)
-        cls.ordinary = json.loads((data / "structure/ordinary/roman-1962.json").read_text())
-        cls.structure = json.loads((data / "structure/propers/roman-1962.json").read_text())
+        cls.ordinary = read_json("structure/ordinary/roman-1962.json", ROOT)
+        cls.structure = read_json("structure/propers/roman-1962.json", ROOT)
         cls.mass = next(row for row in cls.structure["masses"] if row["key"] == "passion-friday")
         loader = SourceFileLoader("ferial_prayer_cli_transport", str(ROOT / "tools/mass-today"))
         spec = spec_from_loader(loader.name, loader)

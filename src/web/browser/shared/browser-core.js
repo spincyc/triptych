@@ -101,8 +101,21 @@ window.Triptych = (function () {
   const DEFAULT_DATA_ROOT = '../browse';
   const FIXTURE_DATA_ROOT = '../fixture';
 
+  function configuredDataRoot() {
+    if (typeof window !== 'undefined' && typeof window.TRIPTYCH_DATA_BASE_URL === 'string' &&
+        window.TRIPTYCH_DATA_BASE_URL) {
+      return window.TRIPTYCH_DATA_BASE_URL;
+    }
+    if (typeof document !== 'undefined' && typeof document.querySelector === 'function') {
+      const meta = document.querySelector('meta[name="triptych-data-base"]');
+      const value = meta && typeof meta.getAttribute === 'function' ? meta.getAttribute('content') : '';
+      if (value) return value;
+    }
+    return DEFAULT_DATA_ROOT;
+  }
+
   function resolveDataRoot(raw) {
-    if (!raw) return DEFAULT_DATA_ROOT;
+    if (!raw) return String(configuredDataRoot()).replace(/\/+$/, '') || '.';
     if (raw === 'fixture') return FIXTURE_DATA_ROOT;
     return String(raw).replace(/\/+$/, '') || '.';
   }
@@ -111,6 +124,91 @@ window.Triptych = (function () {
 
   function dataPath(path) {
     return DATA_ROOT + '/' + path;
+  }
+
+  function fetchOptions(url, extra) {
+    const opts = Object.assign({}, extra);
+    let sameOrigin = true;
+    try {
+      if (typeof window !== 'undefined' && window.location && window.location.href) {
+        sameOrigin = new URL(url, window.location.href).origin === new URL(window.location.href).origin;
+      }
+    } catch (_) {
+      sameOrigin = true;
+    }
+    opts.credentials = sameOrigin ? 'same-origin' : 'omit';
+    return opts;
+  }
+
+  const UTF8_ENCODER = typeof TextEncoder === 'function' ? new TextEncoder() : null;
+
+  function fnv1a32(text) {
+    const bytes = UTF8_ENCODER ? UTF8_ENCODER.encode(String(text)) : [];
+    let h = 0x811c9dc5;
+    for (let i = 0; i < bytes.length; i += 1) {
+      h ^= bytes[i];
+      h = Math.imul(h, 0x01000193) >>> 0;
+    }
+    return h >>> 0;
+  }
+
+  function bucketName(key, buckets) {
+    const width = Math.max(2, String(buckets - 1).length);
+    return String(fnv1a32(key) % buckets).padStart(width, '0');
+  }
+
+  async function gunzipText(bytes, url) {
+    if (bytes.byteLength < 2 || bytes[0] !== 0x1f || bytes[1] !== 0x8b) {
+      return new TextDecoder('utf-8', { fatal: true }).decode(bytes);
+    }
+    if (typeof DecompressionStream !== 'function' || typeof ReadableStream !== 'function') {
+      throw new Error(url + ' — this browser lacks gzip decompression support (DecompressionStream)');
+    }
+    const stream = new ReadableStream({
+      start: function (controller) {
+        controller.enqueue(bytes);
+        controller.close();
+      }
+    }).pipeThrough(new DecompressionStream('gzip'));
+    const reader = stream.getReader();
+    const decoder = new TextDecoder('utf-8', { fatal: true });
+    let text = '';
+    try {
+      while (true) {
+        const step = await reader.read();
+        if (step.done) break;
+        text += decoder.decode(step.value, { stream: true });
+      }
+      text += decoder.decode();
+      return text;
+    } finally {
+      reader.cancel().catch(function () {});
+    }
+  }
+
+  function createPackLoader(maxEntries) {
+    const limit = Number.isInteger(maxEntries) && maxEntries > 0 ? maxEntries : 16;
+    const cache = new Map();
+    return {
+      load: function (packPath) {
+        if (cache.has(packPath)) {
+          const hit = cache.get(packPath);
+          cache.delete(packPath);
+          cache.set(packPath, hit);
+          return hit;
+        }
+        const pending = loadJSON(packPath);
+        cache.set(packPath, pending);
+        while (cache.size > limit) {
+          cache.delete(cache.keys().next().value);
+        }
+        pending.catch(function () {
+          if (cache.get(packPath) === pending) cache.delete(packPath);
+        });
+        return pending;
+      },
+      clear: function () { cache.clear(); }
+    };
   }
 
   /* ------------------------------------------------------------------------
@@ -213,7 +311,7 @@ window.Triptych = (function () {
     const url = dataPath(path);
     let response;
     try {
-      response = await fetch(url, { credentials: 'same-origin' });
+      response = await fetch(url, fetchOptions(url));
     } catch (error) {
       if (!bootstrapping) {
         throw new Error(url + ' could not be reached: ' + (error.message || error));
@@ -225,9 +323,20 @@ window.Triptych = (function () {
     if (response.status === 404) throw new NotFound(url + ' was not found (404)');
     if (!response.ok) throw new Error(url + ' — HTTP ' + response.status);
 
+    let text;
+    try {
+      if (String(path).endsWith('.gz') && typeof response.arrayBuffer === 'function') {
+        text = await gunzipText(new Uint8Array(await response.arrayBuffer()), url);
+      } else {
+        text = await response.text();
+      }
+    } catch (error) {
+      throw new Error(error && error.message ? error.message : url + ' — could not decode response');
+    }
+
     let value;
     try {
-      value = JSON.parse(await response.text());
+      value = JSON.parse(text);
     } catch (error) {
       throw new Error(url + ' — the response was not valid JSON');
     }
@@ -246,10 +355,9 @@ window.Triptych = (function () {
   async function exists(path) {
     if (inlineMode) return hasInline(path);
     try {
-      const response = await fetch(dataPath(path), {
-        method: 'HEAD',
-        credentials: 'same-origin'
-      });
+      const response = await fetch(dataPath(path), fetchOptions(dataPath(path), {
+        method: 'HEAD'
+      }));
       return response.status !== 404;
     } catch (error) {
       if (bootstrapping) {
@@ -268,36 +376,86 @@ window.Triptych = (function () {
    * --------------------------------------------------------------------- */
 
   const chapterCache = new Map();
+  const bibleBookPacks = createPackLoader(16);
+  let biblePackMode = null;
+  let biblePackModePromise = null;
+
+  function recordBiblePackMode(file) {
+    biblePackMode = (file && file.chapter_pack_mode === 'book-gzip') ? 'book-gzip' : 'chapters';
+    return biblePackMode;
+  }
+
+  function ensureBiblePackMode() {
+    if (inlineMode) return Promise.resolve('chapters');
+    if (biblePackMode !== null) return Promise.resolve(biblePackMode);
+    if (biblePackModePromise) return biblePackModePromise;
+    const url = dataPath('bibles.json');
+    biblePackModePromise = Promise.resolve().then(function () {
+      return fetch(url, fetchOptions(url));
+    }).then(function (response) {
+      if (!response || !response.ok) return recordBiblePackMode(null);
+      return response.text().then(function (text) {
+        return recordBiblePackMode(handedOn(JSON.parse(text), url));
+      });
+    }).catch(function () {
+      return recordBiblePackMode(null);
+    }).finally(function () {
+      biblePackModePromise = null;
+    });
+    return biblePackModePromise;
+  }
 
   function loadChapter(bibleId, book, chapter) {
     const key = bibleId + '|' + book + '|' + chapter;
     const held = chapterCache.get(key);
     if (held) return held;
 
-    const path = bibleId + '/chapters/' + book + '/' + chapter + '.json';
-    const pending = loadJSON(path).then(
-      (fragment) => {
+    const directPath = bibleId + '/chapters/' + book + '/' + chapter + '.json';
+    const packPath = bibleId + '/books/' + book + '.json.gz';
+    const pending = ensureBiblePackMode().then(function (mode) {
+      if (mode === 'book-gzip') {
+        return bibleBookPacks.load(packPath).then(function (pack) {
+          const chapters = pack && pack.chapters;
+          const chapterKey = String(chapter);
+          if (!chapters || typeof chapters !== 'object' ||
+              !Object.prototype.hasOwnProperty.call(chapters, chapterKey)) {
+            return {
+              ok: false,
+              problem:
+                'This edition has no fragment for ' + book + ' ' + chapter +
+                ' (' + packPath + ').'
+            };
+          }
+          const fragment = chapters[chapterKey];
+          const verses = fragment && fragment.verses;
+          if (!verses || typeof verses !== 'object') {
+            return { ok: false, problem: packPath + ' carries no verses' };
+          }
+          return { ok: true, verses: verses };
+        });
+      }
+      return loadJSON(directPath).then(function (fragment) {
         const verses = fragment && fragment.verses;
         if (!verses || typeof verses !== 'object') {
-          return { ok: false, problem: path + ' carries no verses' };
+          return { ok: false, problem: directPath + ' carries no verses' };
         }
         return { ok: true, verses: verses };
-      },
-      (error) => {
-        if (error instanceof NotFound) {
-          return {
-            ok: false,
-            problem:
-              'This edition has no fragment for ' + book + ' ' + chapter +
-              ' (' + path + ').'
-          };
-        }
-        // Evict transient network / HTTP 5xx / parse failures so a later retry
-        // can recover without forcing a full page reload.
-        if (chapterCache.get(key) === pending) chapterCache.delete(key);
-        return { ok: false, transient: true, problem: String(error.message || error) };
+      });
+    }).catch(function (error) {
+      if (error instanceof NotFound) {
+        const where = biblePackMode === 'book-gzip' ? packPath : directPath;
+        return {
+          ok: false,
+          problem:
+            'This edition has no fragment for ' + book + ' ' + chapter +
+            ' (' + where + ').'
+        };
       }
-    );
+      // Evict transient network / HTTP 5xx / parse failures so a later retry
+      // can recover without forcing a full page reload.
+      if (chapterCache.get(key) === pending) chapterCache.delete(key);
+      return { ok: false, transient: true, problem: String(error.message || error) };
+    });
 
     chapterCache.set(key, pending);
     return pending;
@@ -662,6 +820,7 @@ window.Triptych = (function () {
       };
     }
     doneBootstrapping();
+    recordBiblePackMode(file);
     const bibles = (file && file.bibles) || [];
     if (!bibles.length) {
       return { ok: false, message: 'bibles.json lists no translations.' };
@@ -4249,6 +4408,9 @@ window.Triptych = (function () {
     loadReaderJSON: loadReaderJSON,
     exists: exists,
     loadChapter: loadChapter,
+    fnv1a32: fnv1a32,
+    bucketName: bucketName,
+    createPackLoader: createPackLoader,
     addInlineFiles: addInlineFiles,
     setInlineNotice: setInlineNotice,
     isInline: function () { return inlineMode; },

@@ -1,14 +1,13 @@
-import { repositoryPath } from './_product_data.cjs';
+import { readProductJSON } from './_product_data.cjs';
 /* Exact source, semantic, coverage and Ordinary parity for bounded 1962 framed payloads. */
 import assert from 'node:assert/strict';
-import fs from 'node:fs';
 import test from 'node:test';
 import {resolve} from 'node:path';
 import {createRequire} from 'node:module';
 const require=createRequire(import.meta.url);
 const root=resolve(process.env.TRIPTYCH_REVIEW_ROOT || resolve(import.meta.dirname,'../..'));
 const modules=resolve(process.env.TRIPTYCH_FRAMED_PAYLOAD_MODULE_ROOT || root,'src/web/browser/liturgy');
-const json=p=>JSON.parse(fs.readFileSync(repositoryPath(root, 'src/web/data/'+p)));
+const json=p=>readProductJSON(root, 'src/web/data/'+p);
 const State=require(root+'/src/web/browser/liturgy/reader-state.js');
 const A=require(root+'/src/web/browser/liturgy/reader-state-adapters.js');
 const Model=require(root+'/src/web/browser/liturgy/assembly-model.js');
@@ -21,10 +20,21 @@ const full=json('structure/propers/roman-1962.json'),index=json('structure/prope
 index.missals.forEach(row=>{delete row.reader_index;delete row.reader_file;});
 const ordinary=json('structure/ordinary/roman-1962.json'),ordinaryIndex=json('structure/ordinary/index.json');
 const rubrics=json('structure/rubrics/roman-1962.json'),rubricsIndex=json('structure/rubrics/index.json'),year=json('structure/calendar/roman-1962/2026.json'),bibles=json('bibles.json');
-const catalog=json('structure/propers/catalog/roman-1962.json');
-const mono='structure/propers/roman-1962.json',catalogPath='structure/propers/catalog/roman-1962.json';
-const envelopes=new Map(full.masses.map(m=>[m.key,json('structure/propers/mass/roman-1962/'+m.key+'.json')]));
-function loader(requests,corrupt=null){return async p=>{requests.push(p);if(p===mono)return full;if(p===catalogPath)return catalog;if(p.startsWith('structure/propers/mass/roman-1962/')){let e=envelopes.get(p.split('/').at(-1).replace('.json',''));if(corrupt)e=corrupt(structuredClone(e));return e;}throw Error('unexpected '+p)}}
+const romanRow=index.missals.find(row=>row.id==='roman-1962');
+const mono=romanRow.structure_file || 'structure/propers/roman-1962.json';
+const catalogPath=romanRow.read_payload.catalog;
+const catalog=json(catalogPath);
+const packDesc=romanRow.read_payload.mass_packs;
+const packs=new Map();
+if(packDesc){
+ for(let b=0;b<packDesc.buckets;b++){
+  const name=String(b).padStart(Math.max(2,String(packDesc.buckets-1).length),'0');
+  const p=packDesc.prefix+name+packDesc.suffix;
+  packs.set(p,json(p));
+ }
+}
+const envelopes=packDesc?null:new Map(full.masses.map(m=>[m.key,json('structure/propers/mass/roman-1962/'+m.key+'.json')]));
+function loader(requests,corrupt=null){return async p=>{requests.push(p);if(p===mono)return full;if(p===catalogPath)return catalog;if(packDesc&&packs.has(p)){let pack=structuredClone(packs.get(p));if(corrupt)for(const k of Object.keys(pack))pack[k]=corrupt(pack[k]);return pack;}if(!packDesc&&p.startsWith('structure/propers/mass/roman-1962/')){let e=envelopes.get(p.split('/').at(-1).replace('.json',''));if(corrupt)e=corrupt(structuredClone(e));return e;}throw Error('unexpected '+p)}}
 function context(entrance,structure,derived){return A.validationContext({entrance,bibles,rubricsIndex,properIndex:index,ordinaryIndex,structures:{'roman-1962':structure},ordinaries:{'roman-1962':ordinary},derived})}
 function normalize(entrance,parsed,structure,derived){const n=State.normalizeLegacy(parsed,{context:context(entrance,structure,derived),defaults:{date:derived?.date,missal:'roman-1962',bible:'douay-rheims',orations:'la','ordinary-lang':'en'}});assert.equal(n.ok,true,JSON.stringify(n.errors));return n}
 function propersParsed(mass,extra={}) {

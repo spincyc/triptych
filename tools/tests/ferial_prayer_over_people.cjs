@@ -4,9 +4,16 @@
 // controls alter private metadata copies; they never manufacture a prayer.
 const fs = require('fs');
 const path = require('path');
+const zlib = require('zlib');
 const assert = require('node:assert/strict');
 const [root, dataRoot, testCase] = process.argv.slice(2);
-const read = relative => JSON.parse(fs.readFileSync(path.join(dataRoot, relative), 'utf8'));
+const read = relative => {
+  let file = path.join(dataRoot, relative);
+  if (!fs.existsSync(file) && file.endsWith('.json') && fs.existsSync(file + '.gz')) file += '.gz';
+  let raw = fs.readFileSync(file);
+  if (raw.length >= 2 && raw[0] === 0x1f && raw[1] === 0x8b) raw = zlib.gunzipSync(raw);
+  return JSON.parse(raw.toString('utf8'));
+};
 const fixture = name => JSON.parse(fs.readFileSync(path.join(root,
   'tools/tests/fixtures/liturgy-reader-state/v1', name), 'utf8')).requested;
 const S = require(path.join(root, 'src/web/browser/liturgy/ordinary-seating.js'));

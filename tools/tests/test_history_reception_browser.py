@@ -14,12 +14,16 @@ import subprocess
 import tempfile
 import unittest
 from pathlib import Path
+import sys
 
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "scripts"))
+
+from _gzip_packs import read_json_or_gz
 from tools.tests import test_act_history_reception as reception
 from tools.tests import test_browser_truthfulness as browser
 
 
-ROOT = Path(__file__).resolve().parents[2]
 SCRATCH = ROOT / ".scratch/map-recovery"
 
 
@@ -73,8 +77,8 @@ class HistoryReceptionBrowserTests(unittest.TestCase):
             raise AssertionError(generated.stdout + generated.stderr)
         cls.spine = json.loads((output / "structure/act-history/roman-holy-week.json").read_text())
         cls.receiving = next(row for row in cls.spine["stations"] if row["id"] == reception.RECEIVING)
-        cls.edges = json.loads((output / "structure/act-history" /
-                               cls.receiving["station_path"]).read_text())["edges"]
+        cls.edges = read_json_or_gz(output / "structure/act-history" /
+                                    cls.receiving["station_path"])["edges"]
         cls.url = ("/src/web/browser/history/index.html?data=/" +
                    output.relative_to(ROOT).as_posix() +
                    "&slice=roman-holy-week#station=" + reception.RECEIVING)

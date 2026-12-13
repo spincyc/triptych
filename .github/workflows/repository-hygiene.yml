@@ -52,3 +52,19 @@ jobs:
       # setup-python step is warranted.
       - name: Refuse tracked paths the ignore rules exclude
         run: python3 scripts/check_tracked_ignored_paths.py
+
+  tracked-file-sizes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Check out HEAD blobs
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+
+      # Stdlib only; enforces the 45 MB hard ceiling on every tracked file
+      # (zero exceptions) so oversized blobs never re-enter Git history.
+      - name: Refuse oversized tracked files
+        run: python3 scripts/check_tracked_file_sizes.py

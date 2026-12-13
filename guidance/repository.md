@@ -642,7 +642,7 @@ and no other guidance restates them:
   and translates only the prose. Links to the other mirrors keep their
   relative targets. A link to content that exists only in English carries the
   language's planned tag (`Previsto ·`). `scripts/_site_parity.py` enforces
-  this; [corpus-browser-implementation.md](corpus-browser-implementation.md#21-site-languages-2026-12-12)
+  this; [corpus-browser-implementation.md](corpus-browser-implementation.md#22-site-languages-2026-12-12)
   owns the mechanism.
 - A publication's language is its edition-locale's
   (`misal-romano-tercera-edicion-es-us-2018` is `es-US`). Its readers stay at

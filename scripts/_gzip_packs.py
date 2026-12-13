@@ -1,0 +1,78 @@
+"""Deterministic gzip and hash-bucketed pack helpers for generated site data.
+
+Every packed artifact uses mtime=0, portable gzip OS byte 255, and canonical
+compact JSON so independent cold builds on any host reproduce exact bytes.
+"""
+from __future__ import annotations
+
+import gzip
+import json
+from pathlib import Path
+
+GZIP_MAGIC = b"\x1f\x8b"
+_FNV1A_OFFSET = 0x811C9DC5
+_FNV1A_PRIME = 0x01000193
+
+
+def is_gzip(raw: bytes) -> bool:
+    return len(raw) >= 2 and raw[:2] == GZIP_MAGIC
+
+
+def gzip_bytes(raw: bytes, *, compresslevel: int = 9) -> bytes:
+    """Compress raw bytes deterministically across platforms."""
+    compressed = bytearray(gzip.compress(raw, compresslevel=compresslevel, mtime=0))
+    compressed[9] = 255  # Portable gzip OS marker, independent of the host.
+    return bytes(compressed)
+
+
+def gunzip_bytes(raw: bytes) -> bytes:
+    """Decompress gzip bytes, returning non-gzip input unchanged."""
+    return gzip.decompress(raw) if is_gzip(raw) else raw
+
+
+def canonical_json_bytes(value) -> bytes:
+    return (
+        json.dumps(
+            value,
+            ensure_ascii=False,
+            sort_keys=True,
+            separators=(",", ":"),
+            allow_nan=False,
+        )
+        + "\n"
+    ).encode("utf-8")
+
+
+def loads_json_or_gz(raw: bytes):
+    return json.loads(gunzip_bytes(raw).decode("utf-8"))
+
+
+def read_json_or_gz(path: Path):
+    return loads_json_or_gz(path.read_bytes())
+
+
+def write_gzip_json(path: Path, value, *, compresslevel: int = 9) -> bytes:
+    payload = gzip_bytes(canonical_json_bytes(value), compresslevel=compresslevel)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_bytes(payload)
+    return payload
+
+
+def fnv1a32(text: str) -> int:
+    """Deterministic UTF-8 FNV-1a 32-bit hash matching browser-core.js."""
+    h = _FNV1A_OFFSET
+    for byte in text.encode("utf-8"):
+        h ^= byte
+        h = (h * _FNV1A_PRIME) & 0xFFFFFFFF
+    return h
+
+
+def bucket_width(buckets: int) -> int:
+    if buckets < 1:
+        raise ValueError(f"bucket count must be positive: {buckets}")
+    return max(2, len(str(buckets - 1)))
+
+
+def bucket_name(key: str, buckets: int) -> str:
+    idx = fnv1a32(key) % buckets
+    return f"{idx:0{bucket_width(buckets)}d}"

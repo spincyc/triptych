@@ -567,7 +567,34 @@ def _recipes():
     return _validate_recipes(json.loads(_json(RECIPES)))
 
 
-def _validate_manifest(value, *, current_recipes=True):
+from _gzip_packs import gunzip_bytes, gzip_bytes, is_gzip
+
+
+def _is_json_output(name: str) -> bool:
+    return name.endswith(".json") or name.endswith(".json.gz")
+
+
+MANIFEST_BYTES_WARN = 10_000_000
+MANIFEST_BYTES_FAIL = 20_000_000
+PRODUCT_FILES_FAIL = 15_000
+
+
+def _check_manifest_size(raw_bytes: bytes) -> None:
+    size = len(raw_bytes)
+    if size >= MANIFEST_BYTES_FAIL:
+        raise ProductError(
+            f"{MANIFEST_RELATIVE} ({size / 1_000_000:.2f} MB) "
+            f"exceeds limit {MANIFEST_BYTES_FAIL / 1_000_000:.0f} MB"
+        )
+    if size >= MANIFEST_BYTES_WARN:
+        print(
+            f"WARNING: {MANIFEST_RELATIVE} ({size / 1_000_000:.2f} MB) "
+            f"reached warning threshold {MANIFEST_BYTES_WARN / 1_000_000:.0f} MB",
+            file=sys.stderr,
+        )
+
+
+def _validate_manifest(value, *, current_recipes=True, enforce_budgets=True):
     """Validate a descriptor; `current_recipes=False` only for `record` retention."""
     _keys(value, {"schema", "inputs", "recipes", "products", "proof", "editorial_approval"}, "browser product descriptor")
     if value["schema"] != SCHEMA or value["proof"] != PROOF or value["editorial_approval"] is not False:
@@ -598,7 +625,7 @@ def _validate_manifest(value, *, current_recipes=True):
             _relative(name)
             if not any(name == prefix or name.startswith(prefix + "/") for prefix in recipe["output_prefixes"]):
                 raise ProductError(f"browser product path is outside its owning recipe: {name}")
-            if not name.endswith(".json") or name in seen:
+            if not _is_json_output(name) or name in seen:
                 raise ProductError(f"unexpected or overlapping browser product: {name}")
             seen.add(name)
             _keys(identity, {"sha256", "bytes"}, "browser output identity")
@@ -614,12 +641,18 @@ def _validate_manifest(value, *, current_recipes=True):
         raise ProductError("browser product family membership differs from recipes")
     if value["inputs"] != _aggregate({product["id"]: product["inputs"] for product in value["products"]}):
         raise ProductError("browser product aggregate inputs differ from its family inputs")
+    if enforce_budgets and len(seen) >= PRODUCT_FILES_FAIL:
+        raise ProductError(
+            f"browser products emitted {len(seen):,} files, exceeding limit {PRODUCT_FILES_FAIL:,}"
+        )
     return value
 
 
 def load_manifest(root: Path) -> dict:
     try:
-        return _validate_manifest(_decode(_read(_safe_directory(root), MANIFEST_RELATIVE)))
+        raw = _read(_safe_directory(root), MANIFEST_RELATIVE)
+        _check_manifest_size(raw)
+        return _validate_manifest(_decode(raw))
     except ProductError as error:
         raise ProductError(f"browser product descriptor is missing, invalid, or stale: {error}") from error
 
@@ -681,7 +714,7 @@ def _inventory(target: Path, *, allow_parallel: bool = True) -> dict:
             original = entry.stat(follow_symlinks=False)
             if stat.S_ISDIR(original.st_mode):
                 subdirs.append((entry.name, original, name))
-            elif stat.S_ISREG(original.st_mode) and original.st_nlink == 1 and name.endswith(".json"):
+            elif stat.S_ISREG(original.st_mode) and original.st_nlink == 1 and _is_json_output(name):
                 digest, size = safe_files._file_hash_at(directory, entry.name, name)
                 out[name] = {"sha256": digest, "bytes": size}
             else:
@@ -759,7 +792,7 @@ def candidate_hint(files: dict) -> dict:
         _relative(name)
         _keys(identity, {"sha256", "bytes"}, "browser candidate file")
         _digest(identity["sha256"])
-        if not name.endswith(".json") or type(identity["bytes"]) is not int or identity["bytes"] < 0:
+        if not _is_json_output(name) or type(identity["bytes"]) is not int or identity["bytes"] < 0:
             raise ProductError("invalid browser candidate file extent or suffix")
     return {"files_sha256": _sha(_json(files)), "count": len(files),
             "bytes": sum(identity["bytes"] for identity in files.values())}
@@ -1110,17 +1143,19 @@ def _candidate_family_data(cache_root, key, prefix):
 def _refresh_history_fingerprints(body: bytes, name: str, inputs: dict) -> bytes | None:
     """Propose bytes for a current proof. Candidate paths never select file reads."""
     try:
-        payload = _decode(body)
+        compressed = name.endswith(".json.gz") and is_gzip(body)
+        payload = _decode(gunzip_bytes(body) if compressed else body)
         if not isinstance(payload, dict):
             return None
-        if name.endswith("/stage-history.json"):
+        logical = name[:-3] if name.endswith(".json.gz") else name
+        if logical.endswith("/stage-history.json"):
             stages = payload.get("stage_history")
             if not isinstance(stages, dict):
                 return None
             groups = [stages.get("inputs")]
         else:
             groups = [payload.get("inputs")]
-            if name.endswith("/catalogue.json"):
+            if logical.endswith("/catalogue.json"):
                 stages = payload.get("stage_history")
                 if not isinstance(stages, dict):
                     return None
@@ -1138,7 +1173,8 @@ def _refresh_history_fingerprints(body: bytes, name: str, inputs: dict) -> bytes
                     row.update(sha256=record["sha256"], byte_size=record["bytes"])
         # The history producer uses compact JSON. Formatting changes are
         # ordinary misses, since the current proof checks the complete bytes.
-        return (json.dumps(payload, ensure_ascii=False, sort_keys=True, separators=(",", ":")) + "\n").encode()
+        raw = (json.dumps(payload, ensure_ascii=False, sort_keys=True, separators=(",", ":")) + "\n").encode()
+        return gzip_bytes(raw) if compressed else raw
     except (ProductError, RecursionError, UnicodeError):
         return None
 
@@ -1157,7 +1193,7 @@ def _recover_history_candidate(root, product, entries, cache_root, inputs):
         if previous.keys() != wanted.keys():
             continue
         changed = [name for name in wanted if previous[name] != wanted[name]]
-        if any(not re.fullmatch(r"structure/act-history/(?:catalogue|stage-history|comparisons/[a-z0-9-]+)\.json", name)
+        if any(not re.fullmatch(r"structure/act-history/(?:catalogue|stage-history|comparisons/[a-z0-9-]+)\.json(?:\.gz)?", name)
                or previous[name]["bytes"] > 2 * wanted[name]["bytes"] for name in changed):
             continue
         with tempfile.TemporaryDirectory(prefix="history-", dir=_scratch(root)) as temporary:
@@ -1346,7 +1382,9 @@ def record(root: Path, *, cache_root=None) -> dict:
         # Another family's recipe change does not invalidate this family's
         # proof: a family is retained only when its own recipe, and so its
         # content-addressed key, is unchanged.
-        previous = _validate_manifest(_decode(_read(root, MANIFEST_RELATIVE)), current_recipes=False)
+        previous = _validate_manifest(
+            _decode(_read(root, MANIFEST_RELATIVE)), current_recipes=False, enforce_budgets=False
+        )
     except ProductError:
         previous = None
     if previous:
@@ -1386,8 +1424,10 @@ def record(root: Path, *, cache_root=None) -> dict:
         descriptor_after = _read(root, MANIFEST_RELATIVE) if os.path.lexists(root / MANIFEST_RELATIVE) else None
         if descriptor_before != descriptor_after:
             raise ProductError("browser product descriptor changed during recording; no descriptor was written")
+        serialized = (json.dumps(manifest, ensure_ascii=False, sort_keys=True, indent=1) + "\n").encode("utf-8")
+        _check_manifest_size(serialized)
         try:
-            safe_files.atomic_write(root, MANIFEST_RELATIVE, (json.dumps(manifest, ensure_ascii=False, sort_keys=True, indent=1) + "\n").encode("utf-8"), scratch=_scratch(root))
+            safe_files.atomic_write(root, MANIFEST_RELATIVE, serialized, scratch=_scratch(root))
         except (OSError, safe_files.SafeFileError) as error:
             raise ProductError(f"cannot safely write product descriptor: {error}") from error
     return manifest

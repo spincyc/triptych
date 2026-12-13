@@ -639,6 +639,7 @@ def edition_set_key(renders: dict[str, str], revision: str) -> str:
 def site_key(site: Path, revision: str) -> str:
     """Read the actual verified artifact including the mountable raw and gzip source bytes."""
     import _native_print_bundles as bundles
+    from _gzip_packs import loads_json_or_gz
     from _native_tex_publication import _source_pack_assets
     source = site / bundles.SOURCE_ROUTE
     _need(source.is_dir() and not source.is_symlink(), "missing native source bundle directory")
@@ -651,19 +652,29 @@ def site_key(site: Path, revision: str) -> str:
     assets = {}
     renders = {}
     for path in source.iterdir():
-        _need(path.is_file() and not path.is_symlink() and path.suffix == ".json",
+        is_gz = path.name.endswith(".json.gz")
+        _need(path.is_file() and not path.is_symlink() and (is_gz or path.suffix == ".json"),
               "unexpected native print bundle route: " + path.name)
-        bundle = json.loads(path.read_bytes())
+        bundle = loads_json_or_gz(path.read_bytes())
+        stem = path.name[:-8] if is_gz else path.stem
         _need(isinstance(bundle, dict) and bundle.get("source_revision") == revision
-              and path.stem == bundle.get("content_sha256") and _HASH.fullmatch(path.stem),
+              and stem == bundle.get("content_sha256") and _HASH.fullmatch(stem),
               "native print bundle revision or content route differs: " + path.name)
         _need(bundle.get("render_sha256") is not None, "native print bundle lacks its render identity")
         _source_pack_assets(bundle, packs)  # includes validate_bundle and recomputes render_identity
+        packed_shas = {
+            member["sha256"]
+            for pack in bundle.get("sourcePacks", [])
+            for member in pack["files"]
+        }
         for row in bundle["files"]:
             if row["encoding"] != "url":
                 continue
+            target = source / row["href"]  # validate_bundle already constrained its exact route
+            if (row["href"].endswith(".bin") and row["sha256"] in packed_shas
+                    and not target.exists() and not target.is_symlink()):
+                continue
             if row["href"] not in assets:
-                target = source / row["href"]  # validate_bundle already constrained its exact route
                 _need(target.is_file() and not target.is_symlink(), "missing native source asset")
                 assets[row["href"]] = target.stat().st_size, _file_sha(target)
             _need(assets[row["href"]] == (row["bytes"], row["sha256"]), "native source asset differs")

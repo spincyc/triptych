@@ -1,12 +1,20 @@
 'use strict';
 
 const assert = require('node:assert/strict');
+const fs = require('node:fs');
 const path = require('node:path');
+const zlib = require('node:zlib');
 const adapters = require('../../src/web/browser/liturgy/reader-state-adapters.js');
 const model = require('../../src/web/browser/liturgy/assembly-model.js');
 const state = require('../../src/web/browser/liturgy/reader-state.js');
 const edition = 'roman-pre-1955';
-const load = name => require(path.resolve(process.argv[2], 'structure', name));
+const load = name => {
+  let file = path.resolve(process.argv[2], 'structure', name);
+  if (!fs.existsSync(file) && file.endsWith('.json') && fs.existsSync(file + '.gz')) file += '.gz';
+  let raw = fs.readFileSync(file);
+  if (raw.length >= 2 && raw[0] === 0x1f && raw[1] === 0x8b) raw = zlib.gunzipSync(raw);
+  return JSON.parse(raw.toString('utf8'));
+};
 const structure = load('propers/' + edition + '.json');
 const rubrics = load('rubrics/' + edition + '.json');
 const ordinary = load('ordinary/' + edition + '.json');

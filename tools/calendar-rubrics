@@ -56,6 +56,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from _browser_products import ProductError, assert_working_output, committed_data_root, working_data_root  # noqa: E402
 
 import _calendars  # noqa: E402
+import _gzip_packs  # noqa: E402
 from _tooling import (  # noqa: E402
     Example,
     examples_live_on_the_verbs,
@@ -1582,6 +1583,13 @@ def run_model(payload: dict) -> dict:
     harness = (
         "const model = require(process.argv[1]);\n"
         "const fs = require('fs');\n"
+        "const zlib = require('zlib');\n"
+        "const readJsonOrGz = (file) => {\n"
+        "  const actual = fs.existsSync(file) ? file : (file.endsWith('.json') && fs.existsSync(file + '.gz') ? file + '.gz' : file);\n"
+        "  const raw = fs.readFileSync(actual);\n"
+        "  const text = raw.length >= 2 && raw[0] === 0x1f && raw[1] === 0x8b ? zlib.gunzipSync(raw).toString('utf8') : raw.toString('utf8');\n"
+        "  return JSON.parse(text);\n"
+        "};\n"
         "let raw = '';\n"
         "process.stdin.on('data', (chunk) => { raw += chunk; });\n"
         "process.stdin.on('end', () => {\n"
@@ -1603,7 +1611,7 @@ def run_model(payload: dict) -> dict:
         "      const dedicationRule=one.rubrics.dedication_anniversary_context;\n"
         "      if (dedicationRule && result.options.some(branch=>(branch.readable||[]).some(row=>"
         " row.state==='said' && dedicationRule.keys.includes(row.key)))) {\n"
-        "        const structure=one.structure || (one.structurePath ? JSON.parse(fs.readFileSync(one.structurePath,'utf8')) : null);\n"
+        "        const structure=one.structure || (one.structurePath ? readJsonOrGz(one.structurePath) : null);\n"
         "        if (structure) result.options=result.options.map(branch=>{\n"
         "          if (branch.dedicationSelection) return branch;\n"
         "          const context=model.dedicationAnniversaryChoices({derived:result,rubrics:one.rubrics,structure,territory:branch.option});\n"
@@ -2123,14 +2131,19 @@ def run_day(arguments: argparse.Namespace) -> dict:
         except SourceError as error:
             problems.append(f"{name}: {error}")
             continue
+        propers_path = data / "structure" / "propers" / f"{name}.json"
+        if not propers_path.is_file():
+            gz_path = data / "structure" / "propers" / f"{name}.json.gz"
+            if gz_path.is_file():
+                propers_path = gz_path
         case = {"id": name, "date": date, "year": year, "rubrics": payload,
-                "structurePath": str(data / "structure" / "propers" / f"{name}.json")}
+                "structurePath": str(propers_path)}
         if getattr(arguments, "oration_mass", None) or getattr(arguments, "dedication_location", None):
             case.update(orationOwner=getattr(arguments, "oration_mass", None),
                         dedicationLocation=getattr(arguments, "dedication_location", None),
                         territory=getattr(arguments, "territory", None),
                         mass=getattr(arguments, "mass", None),
-                        structure=json.loads((data / "structure" / "propers" / f"{name}.json").read_text(encoding="utf-8")))
+                        structure=_gzip_packs.read_json_or_gz(propers_path))
         cases.append(case)
     if not cases:
         raise SourceError("; ".join(problems) or f"no calendar carries a year file for {civil_year}")

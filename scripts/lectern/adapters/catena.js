@@ -40,6 +40,27 @@ module.exports = function catena(realm) {
    * asked about, or a fragment's text could not be matched to its row. */
   const files = new Map();
   const ABSENT = { absent: true };
+  function makePackLoader(limit) {
+    if (typeof T.createPackLoader === 'function') return T.createPackLoader(limit);
+    const cache = new Map();
+    return {
+      load: function (packPath) {
+        if (cache.has(packPath)) {
+          const hit = cache.get(packPath);
+          cache.delete(packPath);
+          cache.set(packPath, hit);
+          return hit;
+        }
+        const pending = T.loadJSON(packPath);
+        cache.set(packPath, pending);
+        while (cache.size > limit) cache.delete(cache.keys().next().value);
+        pending.catch(() => { if (cache.get(packPath) === pending) cache.delete(packPath); });
+        return pending;
+      }
+    };
+  }
+  const textPacks = makePackLoader(16);
+  const appPacks = makePackLoader(16);
   function cached(where, absent) {
     if (!files.has(where)) {
       files.set(where, T.loadJSON(where).then((file) => file, (error) => {
@@ -103,9 +124,11 @@ module.exports = function catena(realm) {
 
   async function chapterFile(token, chapter) {
     const { index } = await start();
-    const where = M.chapterPath(index, token, chapter);
-    if (!where) return { where, file: where === null ? unfetched('the index record') : null };
-    const file = await cached(where, unfetched(where));
+    const target = M.chapterTarget(index, token, chapter);
+    if (!target) return { where: target, file: target === null ? unfetched('the index record') : null };
+    const where = target.logical || target.path;
+    const raw = await cached(target.path, ABSENT);
+    const file = raw === ABSENT ? null : (target.packed ? M.bookChapter(raw, target.key) : raw);
     return { where, file: M.spineUnreadable(file) ? unfetched(where) : file };
   }
 
@@ -143,10 +166,13 @@ module.exports = function catena(realm) {
         chapter: (nativeBook, number) => T.loadChapter(bible.id, nativeBook, number),
         paragraphs: (nativeBook, number) => {
           const native = canon.books.find((one) => one.token === nativeBook);
-          const path = M.paragraphPath(paragraphs, bible.id, M.bag(native).path, number, nativeBook);
-          return path === null ? Promise.resolve({ unfetched: true })
-            : path ? cached(path, ABSENT).then(
-              (file) => (file === ABSENT ? undefined : file), () => ({ unfetched: true }))
+          const target = M.paragraphTarget(paragraphs, bible.id, M.bag(native).path, number, nativeBook);
+          return target === null ? Promise.resolve({ unfetched: true })
+            : target ? cached(target.path, ABSENT).then(
+              (raw) => {
+                const seen = raw === ABSENT ? undefined : raw;
+                return target.packed ? M.paragraphEntry(seen, target.key) : seen;
+              }, () => ({ unfetched: true }))
               : Promise.resolve(undefined);
         },
         pick: (citation) => T.editionLoci(citation, bible),
@@ -308,29 +334,40 @@ module.exports = function catena(realm) {
 
   async function body(token, chapter, voice, id, verses = '') { // catena.js:119, :298
     if (!M.parseVerses(verses)) throw new Error('The commentary verse selection is invalid.');
+    const { index, canon } = await start();
     const { file } = await chapterFile(token, chapter);
     const row = M.chapterFragments(file).find((one) => one.id === id);
     if (!row) throw new Error('no fragment ' + id + ' stands under this chapter');
     if (row.text_refused) return { missing: true, said: row.text_note };
-    const where = M.textAsked(row);
+    const target = M.textTarget(index, row);
     const owner = M.rowTransport(row);
-    if (!owner) return { missing: true, said: 'This fragment cannot be opened.' };
+    if (!owner || !target) return { missing: true, said: 'This fragment cannot be opened.' };
     let completed;
-    if (!where) completed = M.textCompleted(owner, M.NO_TEXT);
+    if (target.mode === 'none') completed = M.textCompleted(owner, M.NO_TEXT);
+    else if (target.mode === 'invalid') completed = M.textCompleted(owner, M.textPayload(null));
     else {
       try {
-        completed = M.textCompleted(owner, M.textPayload(await T.loadJSON(where)));
+        if (target.mode === 'packed') {
+          const [tp, ap] = await Promise.all([textPacks.load(target.textPath), appPacks.load(target.apparatusPath)]);
+          if (M.packMissing(tp, target.id) || M.packMissing(ap, target.id)) {
+            const NotFoundCtor = typeof T.NotFound === 'function' ? T.NotFound : Error;
+            throw new NotFoundCtor(target.id);
+          }
+          completed = M.textCompleted(owner, M.packedTextPayload(target.id, tp, ap));
+        } else {
+          completed = M.textCompleted(owner, M.textPayload(await T.loadJSON(target.path)));
+        }
       } catch (error) {
         completed = M.textFailed(owner, error);
       }
     }
     if (!M.bodyAsked(row, completed)) return { missing: true, said: 'This fragment cannot be opened.' };
     if (completed.failed) {
-      return { missing: true, said: M.failureSaid(completed.error instanceof T.NotFound, completed.error) };
+      const missing = typeof T.NotFound === 'function' && completed.error instanceof T.NotFound;
+      return { missing: true, said: M.failureSaid(missing, completed.error) };
     }
     const content = completed.content;
     const say = M.bodySaying(content);
-    const { canon } = await start();
     const book = canon.books.find((one) => one.token === token);
     const snippets = say.missing ? [] : M.matchingSnippets(content, token, chapter, verses).map((snippet) => ({
       id: snippet.id, text: snippet.text,

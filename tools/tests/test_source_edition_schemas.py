@@ -420,5 +420,122 @@ class SourceDiscoverySchemaTests(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     self.check()
 
+
+class PackedSourceProjectionSchemaTests(unittest.TestCase):
+    def setUp(self):
+        import _gzip_packs
+        from tools.tests.test_source_discovery import fixture, reader
+
+        self._gzip_packs = _gzip_packs
+        self.reader = reader
+        temporary = tempfile.TemporaryDirectory()
+        self.addCleanup(temporary.cleanup)
+        self.root = Path(temporary.name)
+        self.data = self.root / "data"
+        self.files = {}
+        built = fixture(3)
+        disc = reader.discovery_files(built, gzip_shards=True, extra_manifest=reader._pack_manifest())
+        for name, body in disc.items():
+            rel = "structure/sources/" + name
+            path = self.data / rel
+            path.parent.mkdir(parents=True, exist_ok=True)
+            if isinstance(body, bytes):
+                path.write_bytes(body)
+            else:
+                path.write_text(body, encoding="utf-8")
+            self.files[rel] = path
+        ed_buckets = {}
+        tx_buckets = {}
+        for work in built["works"]:
+            for edition in work["editions"]:
+                logical = "structure/sources/" + work["directory"] + edition["file"]
+                passages = []
+                for idx in range(edition["passages"]):
+                    pid = f"passage.{edition['id']}.{idx + 1}"
+                    is_readable = idx < edition["readable"]
+                    if is_readable:
+                        passages.append({
+                            "id": pid, "locus": str(idx + 1), "states": [], "verified_on": None,
+                            "readable": True, "artifact_id": f"art.{edition['id']}",
+                            "artifact_type": "text", "media_type": "text/plain",
+                            "rights": "public-domain", "rights_jurisdiction": "global",
+                            "storage": "tracked", "source_url": "https://example.org",
+                            "segment_id": None, "context": None, "notes": None,
+                            "rights_basis": "PD", "source": "inline", "words": 4,
+                            "text_path": f"structure/sources/text/{pid}.json",
+                        })
+                        tx_b = _gzip_packs.bucket_name(pid, 512)
+                        tx_buckets.setdefault(tx_b, {})[pid] = {"id": pid, "text": "Four packed source words."}
+                    else:
+                        passages.append({
+                            "id": pid, "locus": str(idx + 1), "states": [], "verified_on": None,
+                            "readable": False, "artifact_id": f"art.{edition['id']}",
+                            "artifact_type": "text", "media_type": "text/plain",
+                            "rights": "restricted", "rights_jurisdiction": "global",
+                            "storage": "remote", "source_url": "https://example.org",
+                            "segment_id": None, "withheld": "rights", "reason": "Restricted.",
+                        })
+                full = {
+                    "schema": "triptych-source-reader/v1",
+                    "work": {"id": work["id"], "title": work["title"]},
+                    "edition": {"id": edition["id"], "title": edition["title"]},
+                    "artifacts": [{
+                        "id": f"art.{edition['id']}", "artifact_type": "text",
+                        "media_type": "text/plain", "rights": "public-domain",
+                        "rights_jurisdiction": "global", "storage": "tracked",
+                        "source_url": "https://example.org", "rights_basis": "PD",
+                    }],
+                    "passages": passages,
+                }
+                ed_b = _gzip_packs.bucket_name(logical, 256)
+                ed_buckets.setdefault(ed_b, {})[logical] = reader.compact_edition_payload(full)
+        for b, mapping in ed_buckets.items():
+            rel = f"structure/sources/edition-packs/{b}.json.gz"
+            path = self.data / rel
+            _gzip_packs.write_gzip_json(path, mapping)
+            self.files[rel] = path
+        for b, mapping in tx_buckets.items():
+            rel = f"structure/sources/text-packs/{b}.json.gz"
+            path = self.data / rel
+            _gzip_packs.write_gzip_json(path, mapping)
+            self.files[rel] = path
+        self.products = SimpleNamespace(data_root=self.data, files=self.files)
+        self.manifest = json.loads(self.files["structure/sources/index.json"].read_text(encoding="utf-8"))
+        self.logical = "src/web/data/structure/sources/index.json"
+
+    def check(self):
+        schemas._source_projection(self.root, self.logical, self.manifest, self.products)
+
+    def test_packed_projection_passes_and_rejects_partial_or_leaking_editions(self):
+        self.check()
+        # Partial pack descriptor fails closed.
+        partial = dict(self.manifest)
+        del partial["text_packs"]
+        with self.assertRaisesRegex(ValueError, "partial pack descriptors"):
+            schemas._source_projection(self.root, self.logical, partial, self.products)
+        # Stray legacy file in packed projection fails closed.
+        legacy = "structure/sources/text/stray.json"
+        legacy_path = self.data / legacy
+        legacy_path.parent.mkdir(parents=True, exist_ok=True)
+        legacy_path.write_text("{}", encoding="utf-8")
+        self.files[legacy] = legacy_path
+        with self.assertRaisesRegex(ValueError, "legacy unpacked"):
+            self.check()
+        del self.files[legacy]
+        legacy_path.unlink()
+        # Withheld passage carrying forbidden text_path fails validation cleanly.
+        bad_withheld = {
+            "schema": "triptych-source-reader/v1",
+            "work": {"id": "w"},
+            "edition": {"id": "e"},
+            "artifacts": [],
+            "passages": [{
+                "id": "p.1", "readable": False, "reason": "Restricted.",
+                "text_path": "structure/sources/text/p.1.json",
+            }],
+        }
+        with self.assertRaisesRegex(ValueError, "forbidden field text_path"):
+            schemas.validate_edition_payload(bad_withheld, "src/web/data/structure/sources/editions/w/e.json")
+
 if __name__ == "__main__":
     unittest.main()

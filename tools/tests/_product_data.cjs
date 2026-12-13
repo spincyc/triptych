@@ -3,7 +3,9 @@
 // Test-only bridge to the Python product locator. Resolving a path never builds
 // products; callers must prepare the committed cache or select an explicit fixture.
 const { execFileSync } = require('node:child_process');
+const fs = require('node:fs');
 const path = require('node:path');
+const zlib = require('node:zlib');
 const roots = new Map();
 
 function browserDataRoot(root) {
@@ -29,4 +31,21 @@ function repositoryPath(root, relative) {
   return path.join(browserDataRoot(root), product);
 }
 
-module.exports = { browserDataRoot, repositoryPath };
+function repositoryFile(root, relative) {
+  const resolved = repositoryPath(root, relative);
+  if (fs.existsSync(resolved)) return resolved;
+  if (resolved.endsWith('.json') && fs.existsSync(resolved + '.gz')) {
+    return resolved + '.gz';
+  }
+  return resolved;
+}
+
+function readProductJSON(root, relative) {
+  let raw = fs.readFileSync(repositoryFile(root, relative));
+  if (raw.length >= 2 && raw[0] === 0x1f && raw[1] === 0x8b) {
+    raw = zlib.gunzipSync(raw);
+  }
+  return JSON.parse(raw.toString('utf8'));
+}
+
+module.exports = { browserDataRoot, repositoryPath, repositoryFile, readProductJSON };

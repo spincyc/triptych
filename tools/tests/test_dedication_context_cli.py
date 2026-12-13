@@ -14,7 +14,7 @@ from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "tools/tests"))
-from _product_data import browser_data_root
+from _product_data import browser_data_root, read_json
 
 rubrics = SourceFileLoader("dedication_cli_rubrics", str(ROOT / "tools/calendar-rubrics")).load_module()
 today = SourceFileLoader("dedication_cli_today", str(ROOT / "tools/mass-today")).load_module()
@@ -25,7 +25,7 @@ class DedicationContextCliTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.data = browser_data_root(ROOT)
-        cls.structure = json.loads((cls.data / "structure/propers/roman-1962.json").read_text())
+        cls.structure = read_json("structure/propers/roman-1962.json", ROOT)
         index = days.load_calendar(rubrics.DEFAULT_ROOT, "roman-1962")
         years = days.build_years(index, [2026, 2027])
         days.with_fixed(index, [2026])
@@ -121,9 +121,9 @@ class DedicationContextCliTests(unittest.TestCase):
                          "set TRIPTYCH_DEDICATION_CLI=1 for live contextual CLI/browser parity")
     def test_live_contextual_cli_parity_and_forged_attestation_refusal(self):
         harness = r"""
-          const fs=require('fs'),assert=require('assert/strict'),path=require('path');
+          const fs=require('fs'),assert=require('assert/strict'),path=require('path'),zlib=require('zlib');
           const root=process.argv[1],base=process.argv[2],date=process.argv[3],relation=process.argv[4],lang=process.argv[5];
-          const read=p=>JSON.parse(fs.readFileSync(path.join(base,p),'utf8'));
+          const read=p=>{let f=path.join(base,p);if(!fs.existsSync(f)&&f.endsWith('.json')&&fs.existsSync(f+'.gz'))f+='.gz';let b=fs.readFileSync(f);if(b.length>=2&&b[0]===0x1f&&b[1]===0x8b)b=zlib.gunzipSync(b);return JSON.parse(b.toString('utf8'));};
           const M=require(root+'/src/web/browser/liturgy/assembly-model.js'),A=require(root+'/src/web/browser/liturgy/reader-state-adapters.js'),C=require(root+'/src/web/browser/liturgy/reader-state.js');
           const rubrics=read('structure/rubrics/roman-1962.json'),year=read('structure/calendar/roman-1962/2026.json');
           const structure=read('structure/propers/roman-1962.json'),ordinary=read('structure/ordinary/roman-1962.json');

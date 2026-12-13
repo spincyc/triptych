@@ -9,6 +9,7 @@ import { createServer } from 'node:http';
 import { access, mkdir, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
 import { extname, join, resolve, sep } from 'node:path';
 import process from 'node:process';
+import { gunzipSync, gzipSync } from 'node:zlib';
 import { refreshCoverage, readerTools, fixtureRequest, verifyRealWitnesses, allSoulsEnglishRoles } from './reader_coverage_fixture.mjs';
 
 const ROOT = resolve(import.meta.dirname, '../..');
@@ -167,8 +168,11 @@ function staticServer() {
         delete index.missals.find(row => row.id === 'postconciliar').reader_index;
         body = Buffer.from(JSON.stringify(index));
       }
-      if (relative === 'src/web/data/structure/propers/postconciliar.json') {
-        body = Buffer.from(withAuthoredForms(body.toString('utf8')));
+      if (relative === 'src/web/data/structure/propers/postconciliar.json' ||
+          relative === 'src/web/data/structure/propers/postconciliar.json.gz') {
+        const raw = body.length >= 2 && body[0] === 0x1f && body[1] === 0x8b ? gunzipSync(body) : body;
+        const mutated = Buffer.from(withAuthoredForms(raw.toString('utf8')));
+        body = relative.endsWith('.gz') ? gzipSync(mutated) : mutated;
       }
       if (relative === 'src/web/data/structure/ordinary/index.json') {
         body = Buffer.from(withMultipleOrdinaryIndexGroups(body.toString('utf8')));

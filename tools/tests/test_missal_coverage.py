@@ -795,7 +795,7 @@ class RealCorpusCoverageTests(unittest.TestCase):
 
 class ExpectedInventoryTests(unittest.TestCase):
     def test_supreme_pontiff_alternatives_have_source_bound_public_study_translations(self):
-        from _product_data import browser_data_root
+        from _product_data import read_json
 
         mass = "commune-summorum-pontificum"
         edition = "triptych.roman-1962-latin-proper-editorial-projection.common-pontiff-five-2026-11-12."
@@ -818,7 +818,7 @@ class ExpectedInventoryTests(unittest.TestCase):
         absences = ledger.get("untranslated", [])
         self.assertFalse(any(r["reason"]["kind"] == "rights-withheld" for r in absences))
         self.assertFalse(any(r["mass"] == mass and r["proper"] in witnesses for r in absences))
-        published = json.loads((browser_data_root(ROOT) / "structure/propers/roman-1962.json").read_text())
+        published = read_json("structure/propers/roman-1962.json", ROOT)
         restricted = [unit["target_id"] for m in published["masses"] for unit in coverage.proper_units(m)
                       if english(unit)["availability"] == "not-publishable"]
         self.assertEqual(restricted, [])

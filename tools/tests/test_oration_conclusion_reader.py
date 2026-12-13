@@ -12,9 +12,9 @@ ROOT = Path(__file__).resolve().parents[2]
 class OrationConclusionReaderTests(unittest.TestCase):
     def test_actual_group_projection_and_intermediate_drift(self):
         script = r"""
-const fs=require('fs'),assert=require('assert/strict'),path=require('path');
+const fs=require('fs'),zlib=require('zlib'),assert=require('assert/strict'),path=require('path');
 const A=require('./src/web/browser/liturgy/reader-state-adapters'),M=require('./src/web/browser/liturgy/assembly-model');
-const data=process.argv[1],read=p=>JSON.parse(fs.readFileSync(path.join(data,p)));
+const data=process.argv[1],read=p=>{let f=path.join(data,p);if(!fs.existsSync(f)&&f.endsWith('.json')&&fs.existsSync(f+'.gz'))f+='.gz';const b=fs.readFileSync(f);return JSON.parse(b.length>=2&&b[0]===0x1f&&b[1]===0x8b?zlib.gunzipSync(b).toString('utf8'):b.toString('utf8'));};
 const structure=read('structure/propers/roman-1962.json'),rubrics=read('structure/rubrics/roman-1962.json'),year=read('structure/calendar/roman-1962/2026.json');
 assert.ok(structure.masses.some(m=>m.propers.some(p=>p.conclusion_execution?.length)), 'prepare activated conclusion products');
 function project(date,language,owner=structure){
@@ -105,9 +105,9 @@ console.log('PASS source-owned groups and changed-intermediate refusal');
 
     def test_spaced_proper_name_uses_exact_nested_coverage_identity(self):
         script = r"""
-const fs=require('fs'),path=require('path'),assert=require('assert/strict');
+const fs=require('fs'),zlib=require('zlib'),path=require('path'),assert=require('assert/strict');
 const A=require('./src/web/browser/liturgy/reader-state-adapters');
-const read=p=>JSON.parse(fs.readFileSync(path.join(process.argv[1],p)));
+const read=p=>{let f=path.join(process.argv[1],p);if(!fs.existsSync(f)&&f.endsWith('.json')&&fs.existsSync(f+'.gz'))f+='.gz';const b=fs.readFileSync(f);return JSON.parse(b.length>=2&&b[0]===0x1f&&b[1]===0x8b?zlib.gunzipSync(b).toString('utf8'):b.toString('utf8'));};
 const structure=read('structure/propers/roman-1962.json'),ordinary=read('structure/ordinary/roman-1962.json');
 const request={schema:'triptych-liturgy-reader-state/v1',entrance:'propers',civilDate:null,
  edition:{id:'roman-1962'},formulary:{id:'ash-wednesday'},bible:{id:'douay-rheims',numbering:'vulgate'},

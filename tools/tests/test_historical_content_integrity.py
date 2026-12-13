@@ -21,7 +21,7 @@ from importlib.util import module_from_spec, spec_from_loader
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _product_data import browser_data_root
+from _product_data import browser_data_root, data_file, read_json
 
 ROOT = Path(__file__).resolve().parents[2]
 CALENDARS = ROOT / "src" / "sources" / "calendars"
@@ -245,11 +245,9 @@ class HistoricalProperIntegrityTest(unittest.TestCase):
                     [ST_AUGUSTINE_ENGLISH_COLLECT],
                 )
 
-                generated_path = PROPER_STRUCTURES / f"{calendar}.json"
+                generated_path = data_file(f"structure/propers/{calendar}.json", ROOT)
                 if generated_path.is_file():
-                    generated = json.loads(
-                        generated_path.read_text(encoding="utf-8")
-                    )
+                    generated = read_json(f"structure/propers/{calendar}.json", ROOT)
                     generated_mass = next(
                         mass
                         for mass in generated["masses"]
@@ -366,9 +364,7 @@ class HistoricalProperIntegrityTest(unittest.TestCase):
         )
         document = _calendars.load_document(CALENDARS, "roman-pre-1955")
         source_masses = _calendars.mass_index(document)
-        generated = json.loads(
-            (PROPER_STRUCTURES / "roman-pre-1955.json").read_text(encoding="utf-8")
-        )
+        generated = read_json("structure/propers/roman-pre-1955.json", ROOT)
         # Public context names the bounded witness without exposing its
         # protected source-study identity. All other coverage facts survive.
         expected_coverage = copy.deepcopy(raw["recension_coverage"])
@@ -440,11 +436,7 @@ class HistoricalProperIntegrityTest(unittest.TestCase):
     def test_non_recension_structures_do_not_invent_recension_coverage(self):
         for calendar in ("roman-1962", "postconciliar"):
             with self.subTest(calendar=calendar):
-                payload = json.loads(
-                    (PROPER_STRUCTURES / f"{calendar}.json").read_text(
-                        encoding="utf-8"
-                    )
-                )
+                payload = read_json(f"structure/propers/{calendar}.json", ROOT)
                 self.assertNotIn("recension_coverage", payload)
                 self.assertNotIn("advisory", payload)
                 self.assertNotIn("stands_before", payload)
@@ -464,9 +456,7 @@ class HistoricalProperIntegrityTest(unittest.TestCase):
                         sentinel_texts.add(text)
 
         for calendar in HISTORICAL_CALENDARS:
-            payload = json.loads(
-                (PROPER_STRUCTURES / f"{calendar}.json").read_text(encoding="utf-8")
-            )
+            payload = read_json(f"structure/propers/{calendar}.json", ROOT)
             for mass in payload["masses"]:
                 for proper in mass.get("propers") or []:
                     self.assertNotEqual(

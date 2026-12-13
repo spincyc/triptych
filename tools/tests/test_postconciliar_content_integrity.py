@@ -27,7 +27,7 @@ from pathlib import Path
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _product_data import browser_data_root
+from _product_data import browser_data_root, read_json
 
 ROOT = Path(__file__).resolve().parents[2]
 CALENDARS = ROOT / "src" / "sources" / "calendars"
@@ -531,9 +531,7 @@ class PostconciliarContentIntegrityTest(unittest.TestCase):
         self.assertEqual(
             public_status, {"state": "partial", "scope": "missal-formulary"}
         )
-        structure = json.loads(
-            (browser_data_root(ROOT) / 'structure/propers/postconciliar.json').read_text()
-        )
+        structure = read_json("structure/propers/postconciliar.json", ROOT)
         # Use this Mass's actual public reading events, with the source-owned
         # status projected by the same function used by calendar_structure.
         structure["masses"] = [mass for mass in structure["masses"] if mass["key"] == key]

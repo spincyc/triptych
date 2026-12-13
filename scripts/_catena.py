@@ -65,6 +65,7 @@ from _browser_products import ProductError, assert_working_output, committed_dat
 import _canon  # noqa: E402
 import _catena_scope  # noqa: E402
 import _catena_snippets  # noqa: E402
+import _gzip_packs  # noqa: E402
 import _loci  # noqa: E402
 import _paragraphs  # noqa: E402
 import _projection  # noqa: E402
@@ -2932,6 +2933,14 @@ def blocked_for_book(root: Path, token: str, *, scope=None, edges=None) -> list[
 
 
 TEXT_DIRECTORY = "text"
+PACK_SCHEMA = "triptych-hash-packs/v1"
+BOOK_PACKS_SCHEMA = "triptych-catena-book-packs/v1"
+BOOK_PACK_SCHEMA = "triptych-catena-book-pack/v1"
+APPARATUS_PACKS_DIRECTORY = "apparatus-packs"
+APPARATUS_PACK_BUCKETS = 128
+BOOK_PACKS_DIRECTORY = "books"
+SOURCES_TEXT_PACKS_PREFIX = "structure/sources/text-packs/"
+SOURCES_TEXT_PACK_BUCKETS = 512
 
 # A fragment's text file is named by its passage id, so the name is checked
 # rather than trusted: these ids reach a URL the browser builds, and a `..` or a
@@ -2993,8 +3002,17 @@ def _serialise(payload: Any) -> str:
     return json.dumps(payload, ensure_ascii=False, separators=(",", ":"), sort_keys=True) + "\n"
 
 
-def _orphans(directory: Path, files: dict[Path, str]) -> list[Path]:
-    """Tracked JSON under this directory that the pass did not produce.
+def _gzip_json(payload: Any) -> bytes:
+    """Canonical compact JSON compressed deterministically for packed browser files."""
+    return _gzip_packs.gzip_bytes(_gzip_packs.canonical_json_bytes(payload))
+
+
+def _as_bytes(body: str | bytes) -> bytes:
+    return bytes(body) if isinstance(body, (bytes, bytearray)) else body.encode("utf-8")
+
+
+def _orphans(directory: Path, files: dict[Path, str | bytes]) -> list[Path]:
+    """Tracked JSON or gzipped JSON under this directory that the pass did not produce.
 
     An emit owns its whole directory. A file left behind after the record that
     produced it stopped being derived is the failure that looks like success:
@@ -3005,16 +3023,18 @@ def _orphans(directory: Path, files: dict[Path, str]) -> list[Path]:
     if not directory.is_dir():
         return []
     kept = {path.resolve() for path in files}
-    return [
-        path for path in sorted(directory.rglob("*.json")) if path.resolve() not in kept
-    ]
+    found = sorted({*directory.rglob("*.json"), *directory.rglob("*.json.gz")})
+    return [path for path in found if path.resolve() not in kept]
 
 
-def _emit(directory: Path, files: dict[Path, str]) -> None:
+def _emit(directory: Path, files: dict[Path, str | bytes]) -> None:
     """Write what was built, then remove what this pass did not write."""
     for path, body in files.items():
         path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text(body, encoding="utf-8")
+        if isinstance(body, (bytes, bytearray)):
+            path.write_bytes(body)
+        else:
+            path.write_text(body, encoding="utf-8")
     for stale in _orphans(directory, files):
         stale.unlink()
     for empty in sorted(directory.rglob("*"), reverse=True):
@@ -3022,7 +3042,7 @@ def _emit(directory: Path, files: dict[Path, str]) -> None:
             empty.rmdir()
 
 
-def _drift(directory: Path, files: dict[Path, str]) -> tuple[list[Path], list[Path]]:
+def _drift(directory: Path, files: dict[Path, str | bytes]) -> tuple[list[Path], list[Path]]:
     """Compare the selected output with current sources: (checked, drifted).
 
     BYTES, NOT A SUMMARY, and nothing written — not even a directory, because a
@@ -3033,7 +3053,7 @@ def _drift(directory: Path, files: dict[Path, str]) -> tuple[list[Path], list[Pa
     drifted = [
         path
         for path, body in files.items()
-        if not path.is_file() or path.read_text(encoding="utf-8") != body
+        if not path.is_file() or path.read_bytes() != _as_bytes(body)
     ]
     orphans = _orphans(directory, files)
     return (sorted({*files, *orphans}), sorted({*drifted, *orphans}))
@@ -3214,42 +3234,27 @@ def _fold_shared(rows: list[dict[str, Any]]) -> tuple[dict[str, dict[str, Any]],
 @_command_yaml
 def _structure_files(
     root: Path = ROOT, out: Path | None = None
-) -> tuple[Path, dict[Path, str], list[Path]]:
-    """Build what the browser fetches: a spine per chapter, a payload per fragment.
+) -> tuple[Path, dict[Path, str | bytes], list[Path]]:
+    """Build what the browser fetches: packed book spines and apparatus buckets.
 
-    YOU PAY FOR WHAT YOU READ. Two layers, addressed differently on purpose:
+    YOU PAY FOR WHAT YOU READ. Three layers, addressed cleanly:
 
-      `<book>/<chapter>.json`   THE CHAPTER SPINE. Every fragment standing under
-                                this chapter, named and described — author, work,
-                                date, language, extent, edition, rights, review
-                                state, how long — with the leads, the refusals
-                                and the blocked holdings that belong to the same
-                                chapter. IT CONTAINS NO PROSE.
-      `text/<passage_id>.json`  ONE FRAGMENT'S WORDS, stored once, with the two
-                                paragraphs of apparatus that explain them.
-                                Fetched when a reader opens that fragment.
+      `books/<NN-book>.json.gz`             PER-BOOK SPINE PACK. Maps padded
+                                            chapter keys (`"001"`, ...) to each
+                                            chapter's spine (fragments metadata,
+                                            shared edition sources, leads,
+                                            refusals, blocked holdings). NO PROSE.
+      `apparatus-packs/<000..127>.json.gz`  CATENA-ONLY APPARATUS BUCKETS, keyed
+                                            by passage id (`basis`, `date_basis`,
+                                            optional `acknowledgement`, `snippets`,
+                                            `source_record`, `text_structure`).
+                                            NO PROSE: canonical fragment text is
+                                            fetched from `structure/sources/text-packs/`.
+      `scripture/<NN-book>.json`            PER-BOOK CANONICAL SCRIPTURE CITATIONS.
 
-    The two addressings are not an inconsistency, they are the point, and the
-    reason is Rule 6. A fragment may span chapters. Addressed BY chapter it is
-    *named* under both, which is what the page promises; if its TEXT were also
-    stored by chapter it would be *written* into both, which is the
-    multiplication `browser-core.js` forbids and which Rule 6 forbids a second
-    time, because a fragment cut at a boundary attributes to one chapter words
-    written about another. So the spine is chapter-addressed and the payload is
-    content-addressed, and nothing is duplicated but a few hundred bytes of
-    metadata for the handful of fragments that genuinely cross a seam.
-
-    A chapter with nothing at all gets no file. `index.json` lists which chapters
-    of which books have one, so a reader on Genesis 40 fetches nothing beyond the
-    index it already has and is told plainly that nothing is held there. Before
-    this split that reader downloaded 605,923 bytes — 459,992 of prose about
-    chapter 1 and 138,665 of leads about the other forty-nine — to be shown
-    nothing.
-
-    Orphans are removed. A file left behind after the record that produced it
-    stopped being derived is the failure that looks like success: the page would
-    never ask for it and nothing would ever notice it was wrong. So this pass
-    owns the whole directory and deletes what it did not write.
+    `index.json` stays plain JSON and declares `apparatus_packs`, `text_packs`,
+    and `book_packs` beside `canon`, `held`, `voices`, `absences`, and
+    `chapter_digits`.
 
     Every file is built in memory and none is written here, so `--check` can
     hold the tracked bytes against what the sources produce now without writing
@@ -3258,9 +3263,9 @@ def _structure_files(
     """
     out = out or working_data_root(root)
     written: list[Path] = []
-    files: dict[Path, str] = {}
+    files: dict[Path, str | bytes] = {}
     directory = out / "structure" / "catena"
-    texts = directory / TEXT_DIRECTORY
+    apparatus_buckets: dict[str, dict[str, Any]] = {}
     books = canon(root)
     folders = {
         book["token"]: f"{number:0{_canon.BOOK_NUMBER_WIDTH}d}-{_canon._name_form(book['token'])}"
@@ -3309,8 +3314,8 @@ def _structure_files(
             elif row.get("voice") == TRANSLATION:
                 voices.add(f"{TRANSLATION}:{row.get('language') or ''}")
 
-        # The payload, written once per fragment, and the metadata that stays
-        # behind in every chapter spine that names it.
+        # Catena-only apparatus (no duplicate `text` prose), bucketed by passage
+        # id; metadata stays behind in each chapter spine that names it.
         metadata: dict[str, dict[str, Any]] = {}
         for row in rows:
             fragment = dict(row)
@@ -3322,10 +3327,13 @@ def _structure_files(
             identifier = fragment["id"]
             if not SAFE_ID.fullmatch(identifier):
                 raise CatenaError(f"passage id is not safe as a filename: {identifier!r}")
-            path = texts / f"{identifier}.json"
-            if path not in files:
-                files[path] = _serialise({"id": identifier, **carried})
-                written.append(path)
+            bucket = _gzip_packs.bucket_name(identifier, APPARATUS_PACK_BUCKETS)
+            bucket_map = apparatus_buckets.setdefault(bucket, {})
+            if identifier not in bucket_map:
+                bucket_map[identifier] = {
+                    "id": identifier,
+                    **{name: value for name, value in carried.items() if name != "text"},
+                }
             # What the reader is about to fetch, said before they fetch it, and
             # in words rather than bytes: a reader chooses by length of reading.
             fragment["text_words"] = len(str(carried["text"]).split())
@@ -3338,6 +3346,11 @@ def _structure_files(
             chapters,
         ))
 
+    for bucket, mapping in sorted(apparatus_buckets.items()):
+        pack_path = directory / APPARATUS_PACKS_DIRECTORY / f"{bucket}.json.gz"
+        files[pack_path] = _gzip_json(mapping)
+        written.append(pack_path)
+
     batch_answers = _chapters_touched_batch(root, batch_requests)
     for book_idx, (book, token, folder, chapters, rows, leads, held_back, metadata) in enumerate(active_books):
         standing = batch_answers[book_idx * 2]
@@ -3346,6 +3359,7 @@ def _structure_files(
 
         present: list[int] = []
         commentary_chapters = []
+        book_chapters: dict[str, dict[str, Any]] = {}
         for chapter in chapters:
             here = [metadata[one] for one in standing.get(chapter, ())]
             leads_here = leads.get(str(chapter)) or []
@@ -3363,35 +3377,37 @@ def _structure_files(
                     "chapter": chapter, "fragments": len(here),
                     "english": sum(fold_language(row["language"]) == "en" for row in here),
                 })
-            path = directory / folder / _canon.chapter_name(chapter, width)
             shared, slim = _fold_shared(here)
-            files[path] = _serialise(
-                {
-                    "token": token,
-                    "name": book["name"],
-                    "chapter": chapter,
-                    "chapters": book["last_chapter"],
-                    "numbering": _projection.CANONICAL,
-                    # Where a fragment's words are, said once for the file. The
-                    # page composes `text_prefix + id + ".json"`; writing the
-                    # path per fragment restated the id and the directory
-                    # 1,351 times over.
-                    "text_prefix": f"structure/catena/{TEXT_DIRECTORY}/",
-                    "sources": shared,
-                    "fragments": slim,
-                    "leads": leads_here,
-                    "refusals": refused_here,
-                    "blocked": blocked_here,
-                    # Which languages this chapter is actually held in. The
-                    # selector on the page reads this, and it is counted rather
-                    # than assumed so that a chapter held in Latin alone says so
-                    # instead of offering an English that is not there.
-                    "languages": sorted(
-                        {str(one["language"]) for one in here if one.get("language")}
-                    ),
-                },
+            padded = f"{int(chapter):0{width}d}"
+            book_chapters[padded] = {
+                "token": token,
+                "name": book["name"],
+                "chapter": chapter,
+                "chapters": book["last_chapter"],
+                "numbering": _projection.CANONICAL,
+                # Where a fragment's words are logically addressed, kept for
+                # E1 namespace containment and direct-mode parity.
+                "text_prefix": f"structure/catena/{TEXT_DIRECTORY}/",
+                "sources": shared,
+                "fragments": slim,
+                "leads": leads_here,
+                "refusals": refused_here,
+                "blocked": blocked_here,
+                # Which languages this chapter is actually held in. The
+                # selector on the page reads this, and it is counted rather
+                # than assumed so that a chapter held in Latin alone says so
+                # instead of offering an English that is not there.
+                "languages": sorted(
+                    {str(one["language"]) for one in here if one.get("language")}
+                ),
+            }
+
+        if book_chapters:
+            book_pack_path = directory / BOOK_PACKS_DIRECTORY / f"{folder}.json.gz"
+            files[book_pack_path] = _gzip_json(
+                {"schema": BOOK_PACK_SCHEMA, "chapters": book_chapters}
             )
-            written.append(path)
+            written.append(book_pack_path)
 
         index.append(
             {
@@ -3431,6 +3447,23 @@ def _structure_files(
             "voices": sorted(voices),
             "texts": f"structure/catena/{TEXT_DIRECTORY}/",
             "scripture": "structure/catena/scripture/",
+            "apparatus_packs": {
+                "schema": PACK_SCHEMA,
+                "buckets": APPARATUS_PACK_BUCKETS,
+                "prefix": f"structure/catena/{APPARATUS_PACKS_DIRECTORY}/",
+                "suffix": ".json.gz",
+            },
+            "text_packs": {
+                "schema": PACK_SCHEMA,
+                "buckets": SOURCES_TEXT_PACK_BUCKETS,
+                "prefix": SOURCES_TEXT_PACKS_PREFIX,
+                "suffix": ".json.gz",
+            },
+            "book_packs": {
+                "schema": BOOK_PACKS_SCHEMA,
+                "prefix": f"structure/catena/{BOOK_PACKS_DIRECTORY}/",
+                "suffix": ".json.gz",
+            },
             # Which held works do not reach a language, and why. Written ONCE
             # for the whole catena and keyed by the work id every chapter
             # spine's `sources` entry carries, rather than repeated into each
@@ -3487,6 +3520,9 @@ def structure_drift(
 # says which is which.
 
 PARAGRAPHS_DIRECTORY = "paragraphs"
+PARAGRAPHS_PACK_MODE = "edition-gzip"
+PARAGRAPHS_PACK_PREFIX = f"structure/{PARAGRAPHS_DIRECTORY}/"
+PARAGRAPHS_PACK_SUFFIX = ".json.gz"
 
 
 def _index_bible(root: Path = ROOT) -> Any:
@@ -3497,17 +3533,14 @@ def _index_bible(root: Path = ROOT) -> Any:
 
 def _paragraph_files(
     root: Path = ROOT, out: Path | None = None
-) -> tuple[Path, dict[Path, str], list[Path]]:
-    """One file per edition per chapter that opens a paragraph anywhere in it.
+) -> tuple[Path, dict[Path, str | bytes], list[Path]]:
+    """One gzipped pack per edition holding every chapter that opens a paragraph.
 
-    `<edition>/<NN-book>/<chapter>.json`, carrying the verses at which a
-    paragraph opens and, for each, whether the EDITION prints the mark or this
-    project projected it. A chapter with no break has no file, so a reader on a
-    chapter that runs on pays nothing and the 404 is the answer.
-
-    Additive on the same terms as everything else: an edition adds its own
-    chapters and rewrites nothing, and a corrected projection rewrites the
-    chapters it touches and no page.
+    `<edition>.json.gz` maps `"<NN-book>/<CCC>"` to that chapter's paragraph
+    payload (`edition`, `token`, `chapter`, `breaks`), carrying the verses at
+    which a paragraph opens and whether the EDITION prints the mark or this
+    project projected it. `index.json` stays plain JSON and declares
+    `pack_mode: "edition-gzip"` beside each edition's chapter inventory.
 
     Built in memory and written by `paragraph_structure`, for the reason
     `_structure_files` gives: one serialisation, shared by the write and the
@@ -3523,11 +3556,13 @@ def _paragraph_files(
     width = len(str(max(int(book["last_chapter"]) for book in books)))
     directory = out / "structure" / PARAGRAPHS_DIRECTORY
     written: list[Path] = []
-    files: dict[Path, str] = {}
+    files: dict[Path, str | bytes] = {}
     editions: dict[str, Any] = {}
     for identifier, record in module.EDITIONS.items():
         if not record.get("publishable"):
             continue
+        if not SAFE_ID.fullmatch(identifier):
+            raise CatenaError(f"edition id is not safe as a filename: {identifier!r}")
         artifacts = root / "src/sources/works" / str(record["artifacts"])
         if not artifacts.is_dir():
             continue
@@ -3536,21 +3571,22 @@ def _paragraph_files(
         for (token, chapter, verse), kind in found.items():
             by_chapter.setdefault((token, chapter), {})[str(verse)] = kind
         chapters_by_book: dict[str, list[int]] = {}
+        pack: dict[str, dict[str, Any]] = {}
         for (token, chapter), marks in sorted(by_chapter.items()):
             folder = folders.get(token)
             if folder is None:
                 continue
             chapters_by_book.setdefault(token, []).append(chapter)
-            path = directory / identifier / folder / _canon.chapter_name(chapter, width)
-            files[path] = _serialise(
-                {
-                    "edition": identifier,
-                    "token": token,
-                    "chapter": chapter,
-                    "breaks": dict(sorted(marks.items(), key=lambda one: int(one[0]))),
-                },
-            )
-            written.append(path)
+            key = f"{folder}/{int(chapter):0{width}d}"
+            pack[key] = {
+                "edition": identifier,
+                "token": token,
+                "chapter": chapter,
+                "breaks": dict(sorted(marks.items(), key=lambda one: int(one[0]))),
+            }
+        pack_path = directory / f"{identifier}{PARAGRAPHS_PACK_SUFFIX}"
+        files[pack_path] = _gzip_json(pack)
+        written.append(pack_path)
         editions[identifier] = dict(
             _paragraphs.counts(found),
             path=f"structure/{PARAGRAPHS_DIRECTORY}/{identifier}/",
@@ -3568,6 +3604,9 @@ def _paragraph_files(
             "concurring": concurring,
             "positions": positions,
             "chapter_digits": width,
+            "pack_mode": PARAGRAPHS_PACK_MODE,
+            "pack_prefix": PARAGRAPHS_PACK_PREFIX,
+            "pack_suffix": PARAGRAPHS_PACK_SUFFIX,
         }
     )
     written.append(path)

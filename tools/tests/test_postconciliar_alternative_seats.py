@@ -13,7 +13,7 @@ import tomllib
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _product_data import browser_data_root
+from _product_data import browser_data_root, read_json
 
 ROOT = Path(os.environ.get("TRIPTYCH_REVIEW_ROOT", Path(__file__).resolve().parents[2]))
 DATA_ROOT = Path(os.environ.get("TRIPTYCH_ALTERNATIVE_SEAT_ROOT", ROOT))
@@ -36,9 +36,9 @@ class NormalAlternativeSeats(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         source = tomllib.loads((DATA_ROOT / "src/sources/inventories/postconciliar-ordo-missae-v1.toml").read_text())
-        cls.ordinary = json.loads((browser_data_root(ROOT) / 'structure/ordinary/postconciliar.json').read_text())
+        cls.ordinary = read_json('structure/ordinary/postconciliar.json', ROOT)
         cls.ordinary["slots"] = O.slot_table(source, cls.ordinary["sections"], "postconciliar")
-        cls.propers = json.loads((browser_data_root(ROOT) / 'structure/propers/postconciliar.json').read_text())
+        cls.propers = read_json('structure/propers/postconciliar.json', ROOT)
         cls.index = {mass["key"]: mass for mass in cls.propers["masses"]}
 
     @classmethod

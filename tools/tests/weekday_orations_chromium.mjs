@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-import { repositoryPath } from './_product_data.cjs';
+import { readProductJSON, repositoryPath } from './_product_data.cjs';
 
 /* Source-served, real-browser checks for the explicit weekday prayer selection. */
 
@@ -350,7 +350,7 @@ try {
   assert.deepEqual(await properEvents(), dedicationOriginal, 'a URL does not attest the actual venue');
   checks++;
 
-  const structure = JSON.parse(await readFile(repositoryPath(ROOT, 'src/web/data/structure/propers/postconciliar.json'), 'utf8'));
+  const structure = readProductJSON(ROOT, 'src/web/data/structure/propers/postconciliar.json');
   const supper = structure.masses.find(mass=>mass.key === 'mass-of-the-lords-supper');
   const hymns = supper.propers.filter(proper=>['Hymn at the Transfer of the Blessed Sacrament',
     'Chant at the Place of Reposition'].includes(proper.name));
@@ -386,7 +386,7 @@ try {
   }
   checks++;
 
-  const roman = JSON.parse(await readFile(repositoryPath(ROOT, 'src/web/data/structure/propers/roman-1962.json'), 'utf8'));
+  const roman = readProductJSON(ROOT, 'src/web/data/structure/propers/roman-1962.json');
   const sourcePrayer = (mass,name) => roman.masses.find(row=>row.key === mass).propers.find(row=>row.name === name);
   const literal = (proper,language) => language === 'la' ? proper.text : proper.translations.find(row=>row.lang === 'en').text;
   const endingRoute = (date,language,display='selected',mass=null) => '#' + new URLSearchParams({date,missal:'roman-1962',bible:'douay-rheims',orations:language,'text-display':display,...(mass?{mass}:{})});

@@ -13,7 +13,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 
 NODE = r"""
-const productFixturePath = file => require(require('path').join(process.cwd(), 'tools/tests/_product_data.cjs')).repositoryPath(process.cwd(), file);
+const productData = require(require('path').join(process.cwd(), 'tools/tests/_product_data.cjs'));
+const readProductJSON = file => productData.readProductJSON(process.cwd(), file);
 
 const fs = require('fs');
 const C = require('./src/web/browser/liturgy/reader-state.js');
@@ -64,7 +65,7 @@ function adapt(key, ids, selected, ordinary) {
   const heldMass = mass(key, ids);
   const heldRequest = request(key, selected, ordinary);
   const ordinaryFile = ordinary
-    ? JSON.parse(fs.readFileSync(productFixturePath('src/web/data/structure/ordinary/roman-1962.json'), 'utf8'))
+    ? readProductJSON('src/web/data/structure/ordinary/roman-1962.json')
     : null;
   if (ordinaryFile) ordinaryFile.calendar = 'synthetic-edition';
   // 2026-11-13: proper-rite declarations are edition-bound and refuse a
@@ -109,10 +110,10 @@ function projection(result) {
 let output;
 if (input.op === 'appointment-boundary') {
   const Seating = require('./src/web/browser/liturgy/ordinary-seating.js');
-  const structure = JSON.parse(fs.readFileSync(productFixturePath(
-    'src/web/data/structure/propers/roman-1962.json'), 'utf8'));
-  const ordinary = JSON.parse(fs.readFileSync(productFixturePath(
-    'src/web/data/structure/ordinary/roman-1962.json'), 'utf8'));
+  const structure = readProductJSON(
+    'src/web/data/structure/propers/roman-1962.json');
+  const ordinary = readProductJSON(
+    'src/web/data/structure/ordinary/roman-1962.json');
   const heldMass = structure.masses.find((one) => one.key === 'commune-summorum-pontificum');
   const conditional = heldMass.propers.find((proper) =>
     proper.ordinary_disposition && proper.ordinary_disposition.kind === 'conditional');
@@ -305,11 +306,19 @@ function placedRows(placed) {
   return rows;
 }
 
+const zlib = require('zlib');
+function readJsonOrGz(file) {
+  const actual = fs.existsSync(file) ? file : (file.endsWith('.json') && fs.existsSync(file + '.gz') ? file + '.gz' : file);
+  const raw = fs.readFileSync(actual);
+  const text = raw.length >= 2 && raw[0] === 0x1f && raw[1] === 0x8b ? zlib.gunzipSync(raw).toString('utf8') : raw.toString('utf8');
+  return JSON.parse(text);
+}
+
 for (const calendar of calendars) {
-  const structure = JSON.parse(fs.readFileSync(
-    structureRoot + '/structure/propers/' + calendar + '.json', 'utf8'));
-  const ordinary = JSON.parse(fs.readFileSync(
-    structureRoot + '/structure/ordinary/' + calendar + '.json', 'utf8'));
+  const structure = readJsonOrGz(
+    structureRoot + '/structure/propers/' + calendar + '.json');
+  const ordinary = readJsonOrGz(
+    structureRoot + '/structure/ordinary/' + calendar + '.json');
   const stats = report.calendars[calendar] = {
     masses: 0, forms: 0, full: 0, nonfull: 0, sourceOccurrences: 0,
     plainOccurrences: 0, alternativeOccurrences: 0, unplacedOccurrences: 0,

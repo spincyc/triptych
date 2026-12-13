@@ -16,9 +16,12 @@ import posixpath
 import re
 from urllib.parse import urlsplit
 
+from _gzip_packs import gzip_bytes
+
 SCHEMA = "triptych-native-tex-publication/v1"
 RUNTIME_ROUTE = "native-tex/runtime.json"
 INPUT_PATHS = (
+    "scripts/_gzip_packs.py",
     "scripts/_native_tex_publication.py",
     "scripts/_native_print_bundles.py",
     "scripts/_native_tex_assets.py",
@@ -61,7 +64,9 @@ def _route(value: str) -> str:
           and not PurePosixPath(value).is_absolute()
           and PurePosixPath(value).suffix.lower() not in
               {".pdf", ".ps", ".zip", ".tar", ".tex", ".sty", ".aux", ".log"}
-          and (not value.lower().endswith(".gz") or value.endswith(".fmt.gz")),
+          and (not value.lower().endswith(".gz")
+               or value.endswith(".fmt.gz")
+               or (value.startswith("native-tex/sources/") and value.endswith(".json.gz"))),
           "unsafe native TeX publication route: " + repr(value))
     return value
 
@@ -115,7 +120,7 @@ def _gzip_runtime_payloads(group: list, runtime_assets: dict) -> tuple[dict, lis
     files, expanded_bytes = [], 0
     buffer = io.BytesIO()
     # GzipFile fixes both the timestamp and the platform-dependent header.
-    with gzip.GzipFile(fileobj=buffer, filename="", mode="wb", mtime=0, compresslevel=6) as packed:
+    with gzip.GzipFile(fileobj=buffer, filename="", mode="wb", mtime=0, compresslevel=9) as packed:
         for (sha256, byte_count), route in group:
             path = Path(runtime_assets[route]["path"])
             _need(path.is_file() and not path.is_symlink(),
@@ -131,7 +136,9 @@ def _gzip_runtime_payloads(group: list, runtime_assets: dict) -> tuple[dict, lis
                   "native runtime payload changed while packing: " + route)
             files.append({"sha256": sha256, "bytes": byte_count, "offset": expanded_bytes})
             expanded_bytes += byte_count
-    asset = _asset(buffer.getvalue(), kind="runtime")
+    raw = bytearray(buffer.getvalue())
+    raw[9] = 255
+    asset = _asset(bytes(raw), kind="runtime")
     return asset, files, expanded_bytes
 
 
@@ -303,6 +310,8 @@ def build_catalog(root: Path, *, documents: dict, revision: str,
           "native TeX source bundles differ from current public admissions or revision")
     assets, selections = {}, {}
     declared_source_assets = set()
+    packed_text_assets = set()
+    unpacked_source_assets = set()
     for identity, descriptor in sorted(source_catalog["bundles"].items()):
         route = _route(descriptor.get("route"))
         _need(route.startswith("native-tex/sources/") and route.endswith(".json"),
@@ -322,10 +331,13 @@ def build_catalog(root: Path, *, documents: dict, revision: str,
               and bundle.get("document") == admitted["document"]
               and bundle.get("edition") == admitted["edition"],
               "native source bundle substitutes another edition: " + identity)
-        _need(route not in assets or assets[route] == asset,
-              "native source bundle route collision")
         declared_source_assets.add(route)
-        assets[route] = asset
+        bundle_packs = _source_pack_assets(bundle, source_catalog["assets"])
+        packed_shas = {
+            member["sha256"]
+            for pack in bundle.get("sourcePacks", [])
+            for member in pack["files"]
+        }
         for source_file in bundle.get("files", []):
             if source_file.get("encoding") != "url":
                 continue
@@ -346,16 +358,40 @@ def build_catalog(root: Path, *, documents: dict, revision: str,
             _need(target not in assets or assets[target] == artwork,
                   "native artwork transport collision")
             declared_source_assets.add(target)
-            assets[target] = artwork
-        for target, packed in _source_pack_assets(bundle, source_catalog["assets"]).items():
+            if kind == "source-text" and target.endswith(".bin") and source_file["sha256"] in packed_shas:
+                packed_text_assets.add(target)
+            else:
+                unpacked_source_assets.add(target)
+                assets[target] = artwork
+        for target, packed in bundle_packs.items():
             _need(target not in assets or assets[target] == packed, "native source pack transport collision")
             declared_source_assets.add(target)
             assets[target] = packed
-        selections[identity] = {"bundle_href": route,
-                                "bundle_sha256": asset["sha256"],
-                                "bundle_bytes": asset["bytes"]}
+        published_bundle = dict(bundle)
+        if "source_inputs" in published_bundle:
+            source_inputs = published_bundle.pop("source_inputs")
+            published_bundle["source_inputs_sha256"] = _digest(_json(source_inputs))
+            published_bundle["source_inputs_count"] = len(source_inputs)
+        published_bundle.pop("computed_source_inputs", None)
+        if "content_sha256" in published_bundle:
+            unsigned = {k: v for k, v in published_bundle.items() if k != "content_sha256"}
+            # Match _native_print_bundles.canonical() and native-tex.js (no trailing newline).
+            published_bundle["content_sha256"] = _digest(_json(unsigned)[:-1])
+            bundle_stem = published_bundle["content_sha256"]
+        else:
+            bundle_stem = PurePosixPath(route).stem
+        published_route = _route(f"native-tex/sources/{bundle_stem}.json.gz")
+        published_asset = _asset(gzip_bytes(_json(published_bundle)), kind="source-bundle")
+        _need(published_route not in assets or assets[published_route] == published_asset,
+              "native source bundle route collision")
+        assets[published_route] = published_asset
+        selections[identity] = {"bundle_href": published_route,
+                                "bundle_sha256": published_asset["sha256"],
+                                "bundle_bytes": published_asset["bytes"]}
     _need(set(source_catalog.get("assets", {})) == declared_source_assets,
           "unowned native source bundle would reach publication")
+    for obsolete in packed_text_assets - unpacked_source_assets:
+        assets.pop(obsolete, None)
 
     expected_runtime = _runtime_records(runtime_manifest)
     _need(expected_runtime and set(expected_runtime) == set(runtime_paths),
@@ -379,6 +415,27 @@ def build_catalog(root: Path, *, documents: dict, revision: str,
         assets.update(packed_assets)
     runtime_manifest["engines"], compressed_assets = _engine_transports(runtime_manifest.get("engines"), assets)
     assets.update(compressed_assets)
+    # Drop raw runtime files that are 100% delivered via gzipped texPacks or engine transports.
+    replaced_runtime = {row["url"] for row in runtime_manifest.get("texFiles", [])} if packs else set()
+    kept_runtime = set()
+    def _collect_direct_runtime(value):
+        if isinstance(value, list):
+            for item in value:
+                _collect_direct_runtime(item)
+        elif isinstance(value, dict):
+            if "url" in value and "transport" not in value:
+                kept_runtime.add(value["url"])
+            for key, item in value.items():
+                if key not in {"correspondingSource", "texFiles", "texPacks", "transport"}:
+                    _collect_direct_runtime(item)
+    _collect_direct_runtime(runtime_manifest)
+    for engine_resources in (runtime_manifest.get("engines") or {}).values():
+        if isinstance(engine_resources, dict):
+            for pin in engine_resources.values():
+                if isinstance(pin, dict) and "transport" in pin and "url" in pin:
+                    replaced_runtime.add(pin["url"])
+    for route in replaced_runtime - kept_runtime:
+        assets.pop(route, None)
     runtime_asset = _asset(_json(runtime_manifest), kind="runtime-manifest")
     assets[RUNTIME_ROUTE] = runtime_asset
     source_paths = source_catalog.get("source_paths")

@@ -343,5 +343,293 @@ class LegalAccuracyAndSearchTests(unittest.TestCase):
         self.assertEqual(out, ["cic83-lib-i", "cic83-lib-i-tit-iv"])
 
 
+class PackedAndFallbackAdapterTests(unittest.TestCase):
+    """Lectern law and history adapters read both hash-packed .json.gz and plain .json fallbacks."""
+
+    def run_node(self, script: str, payload: dict) -> dict:
+        try:
+            result = subprocess.run(
+                ["node", "-e", script, str(ROOT)],
+                input=json.dumps(payload),
+                capture_output=True,
+                text=True,
+                check=False,
+                timeout=30,
+            )
+        except FileNotFoundError:  # pragma: no cover
+            raise unittest.SkipTest("node is not installed") from None
+        if result.returncode != 0:
+            raise AssertionError(result.stderr or result.stdout)
+        return json.loads(result.stdout)
+
+    def test_law_adapter_reads_packed_units_and_legacy_fixture_fallback(self) -> None:
+        script = r"""
+const fs = require('node:fs');
+const path = require('node:path');
+const vm = require('node:vm');
+const ROOT = process.argv[1];
+const input = JSON.parse(fs.readFileSync(0, 'utf8'));
+const BROWSER = path.join(ROOT, 'src', 'web', 'browser');
+
+function makeAdapter(files) {
+  const reads = [];
+  const loaded = new Set();
+  globalThis.window = globalThis;
+  globalThis.self = globalThis;
+  globalThis.location = { search: '', hash: '', pathname: '/' };
+  globalThis.document = { getElementById: () => null, querySelector: () => null, currentScript: null };
+  const realm = {
+    ROOT,
+    script(rel) {
+      if (loaded.has(rel)) return;
+      vm.runInThisContext(fs.readFileSync(path.join(BROWSER, rel), 'utf8'), { filename: rel });
+      loaded.add(rel);
+    },
+    read(rel) {
+      reads.push(rel);
+      return Object.prototype.hasOwnProperty.call(files, rel) ? files[rel] : undefined;
+    },
+  };
+  delete require.cache[require.resolve(path.join(ROOT, 'scripts/lectern/adapters/law.js'))];
+  return { api: require(path.join(ROOT, 'scripts/lectern/adapters/law.js'))(realm), reads };
+}
+
+// 1. Packed mode: units_path -> units.json.gz, unit_packs -> 64 buckets, search/station/state .json.gz
+const unitId = 'cic83-c-1095-1';
+const filesPacked = {};
+const tmp = makeAdapter({});
+const T = globalThis.Triptych;
+const bucket = T.bucketName(unitId, 64);
+const packPath = 'code-of-canon-law/unit-packs/' + bucket + '.json.gz';
+filesPacked['structure/act-history/code-of-canon-law.json'] = {
+  schema: 'triptych-act-map/v1', slice: 'code-of-canon-law', vocabulary: 'law',
+  group_key: 'divisions', group_word: 'division', unit_word: 'canon',
+  units_path: 'code-of-canon-law/units.json.gz',
+  search_index: 'code-of-canon-law/search.json',
+  lines: [{ id: 'johanno-pauline', label: '1983 CIC' }],
+  stations: [{
+    id: 'sacrae-disciplinae-leges-1983', line: 'johanno-pauline', date: '1983-01-25',
+    title: 'Sacrae Disciplinae Leges', station_kind: 'promulgated', parents: [],
+    station_path: 'code-of-canon-law/station/1983-01-25-sacrae-disciplinae-leges-1983.json.gz',
+    state_path: 'code-of-canon-law/state/1983-01-25-sacrae-disciplinae-leges-1983.json.gz',
+    changed: { units_entered: 1 },
+  }],
+  commonality: [],
+};
+filesPacked['structure/act-history/code-of-canon-law/units.json.gz'] = {
+  slice: 'code-of-canon-law',
+  unit_packs: { schema: 'triptych-hash-packs/v1', buckets: 64, prefix: 'code-of-canon-law/unit-packs/', suffix: '.json.gz' },
+  units: [{ unit: unitId, name: 'can. 1095 §1', mass: 'cic83-lib-iv', division: 'cic83-lib-iv', slot: 'can-1095-01', line: 'johanno-pauline', standing: true, entered_at: 'sacrae-disciplinae-leges-1983', left_at: null, order: 1, has_text: true, has_translation: false }],
+  divisions: [{ division: 'cic83-lib-iv', designation: 'Liber IV', title: 'Sanctifying Office' }],
+};
+filesPacked['structure/act-history/' + packPath] = {
+  [unitId]: {
+    unit: unitId, name: 'can. 1095 §1', mass: 'cic83-lib-iv', slot: 'can-1095-01',
+    standing: true, entered_at: 'sacrae-disciplinae-leges-1983', left_at: null,
+    stations: [{ act: 'sacrae-disciplinae-leges-1983', date: '1983-01-25', line: 'johanno-pauline', state: 'entered', after: { text: 'Sunt incapaces matrimonii contrahendi.' } }],
+  },
+};
+filesPacked['structure/act-history/code-of-canon-law/search.json'] = {
+  schema: 'triptych-law-search/v1', slice: 'code-of-canon-law',
+  shards: [{ line: 'johanno-pauline', path: 'code-of-canon-law/search/johanno-pauline.json.gz', units: 1, with_latin: 1, with_english: 0 }],
+};
+filesPacked['structure/act-history/code-of-canon-law/search/johanno-pauline.json.gz'] = {
+  slice: 'code-of-canon-law', line: 'johanno-pauline',
+  units: [{ u: unitId, n: 'can. 1095 §1', d: 'cic83-lib-iv', o: 1, s: 1, la: 'Sunt incapaces matrimonii contrahendi.', en: '', r: 'Liber IV' }],
+};
+filesPacked['structure/act-history/code-of-canon-law/station/1983-01-25-sacrae-disciplinae-leges-1983.json.gz'] = {
+  act: 'sacrae-disciplinae-leges-1983', units: [], divisions: [], edges: {}, totals: { units_entered: 1 },
+};
+filesPacked['structure/act-history/code-of-canon-law/state/1983-01-25-sacrae-disciplinae-leges-1983.json.gz'] = {
+  act: 'sacrae-disciplinae-leges-1983', divisions: [{ division: 'cic83-lib-iv', title: 'Sanctifying Office', units: [{ unit: unitId, name: 'can. 1095 §1', text: 'Sunt incapaces matrimonii contrahendi.' }] }], totals: { divisions: 1, units: 1 },
+};
+
+const packed = makeAdapter(filesPacked);
+const packedCanon = packed.api.lookup('c. 1095', '', 'latin');
+const packedSearch = packed.api.search('incapaces', '', 'all');
+const packedAct = packed.api.act('sacrae-disciplinae-leges-1983', 'latin');
+const packedState = packed.api.state('sacrae-disciplinae-leges-1983');
+
+// 2. Fallback mode: real plain .json development fixture (no units_path, no unit_packs)
+const fixtureRoot = path.join(ROOT, 'src/web/browser/fixture');
+const fixtureFiles = {};
+function loadFixtureTree(dir) {
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) loadFixtureTree(full);
+    else if (entry.name.endsWith('.json')) {
+      fixtureFiles[path.relative(fixtureRoot, full).split(path.sep).join('/')] = JSON.parse(fs.readFileSync(full, 'utf8'));
+    }
+  }
+}
+loadFixtureTree(path.join(fixtureRoot, 'structure/act-history'));
+const fallback = makeAdapter(fixtureFiles);
+const fallbackCanon = fallback.api.lookup('c. 1095', '', 'bilingual');
+
+process.stdout.write(JSON.stringify({
+  packedView: packedCanon.view,
+  packedText: packedCanon.paragraphs[0].now.body.text,
+  packedSearchCount: packedSearch.total_canons,
+  packedActId: packedAct.id,
+  packedStateUnits: packedState.divisions[0].units.length,
+  packedReads: packed.reads,
+  fallbackView: fallbackCanon.view,
+  fallbackUnits: fallbackCanon.paragraphs.map((p) => p.unit),
+  fallbackReads: fallback.reads,
+}));
+"""
+        got = self.run_node(script, {})
+        self.assertEqual(got["packedView"], "canon")
+        self.assertIn("Sunt incapaces", got["packedText"])
+        self.assertEqual(got["packedSearchCount"], 1)
+        self.assertEqual(got["packedActId"], "sacrae-disciplinae-leges-1983")
+        self.assertEqual(got["packedStateUnits"], 1)
+        self.assertIn("structure/act-history/code-of-canon-law/units.json.gz", got["packedReads"])
+        self.assertTrue(any("/unit-packs/" in p and p.endswith(".json.gz") for p in got["packedReads"]))
+        self.assertFalse(any("/unit/" in p for p in got["packedReads"]))
+        self.assertEqual(got["fallbackView"], "canon")
+        self.assertIn("cic83-c-1095-1", got["fallbackUnits"])
+        self.assertIn("structure/act-history/code-of-canon-law/units.json", got["fallbackReads"])
+        self.assertIn("structure/act-history/code-of-canon-law/unit/cic83-c-1095-1.json", got["fallbackReads"])
+
+    def test_history_adapter_reads_packed_units_and_gz_catalogue_with_json_fallback(self) -> None:
+        script = r"""
+const fs = require('node:fs');
+const path = require('node:path');
+const vm = require('node:vm');
+const ROOT = process.argv[1];
+const BROWSER = path.join(ROOT, 'src', 'web', 'browser');
+
+function makeHistory(files) {
+  const reads = [];
+  const loaded = new Set();
+  globalThis.window = globalThis;
+  globalThis.self = globalThis;
+  globalThis.location = { search: '', hash: '', pathname: '/' };
+  globalThis.document = { getElementById: () => null, querySelector: () => null, currentScript: null };
+  const realm = {
+    ROOT,
+    script(rel) {
+      if (loaded.has(rel)) return;
+      vm.runInThisContext(fs.readFileSync(path.join(BROWSER, rel), 'utf8'), { filename: rel });
+      loaded.add(rel);
+    },
+    read(rel) {
+      reads.push(rel);
+      return Object.prototype.hasOwnProperty.call(files, rel) ? files[rel] : undefined;
+    },
+  };
+  delete require.cache[require.resolve(path.join(ROOT, 'scripts/lectern/adapters/history.js'))];
+  return { api: require(path.join(ROOT, 'scripts/lectern/adapters/history.js'))(realm), reads };
+}
+
+const baseCatalogue = (suffix) => ({
+  schema: 'triptych-eucharistic-history/v1',
+  entries: [],
+  limitations: ['Test only.'],
+  text_sets: [],
+  comparisons: [{
+    id: 'pair-a', kind: 'same-prayer-witness-comparison',
+    left: { text_set: 'left', unit_ids: ['u1'] },
+    right: { text_set: 'right', unit_ids: ['u2'] },
+    apparatus_caveat: 'Test caveat.',
+    projection_path: 'comparisons/pair-a' + suffix,
+  }],
+  stage_history: {
+    schema: 'triptych-eucharistic-stages/v1',
+    traditions: [{ id: 'tr', label: 'Tradition', scope: 'Scope.' }],
+    sources: [{ id: 'src', title: 'Source', inspection: 'Inspected', status: 'inspected' }],
+    stages: [{
+      id: 'st1', tradition_id: 'tr', status: 'documented', date_kind: 'attestation',
+      text_coverage: 'not-transcribed', label: 'Stage 1', date_label: '1570',
+      scope: 'Scope', summary: 'Summary', witness_label: 'Witness', limitations: 'Limits',
+      reception: 'Reception', components: ['ordinary'], witness_ids: [],
+      evidence: [{ source_id: 'src', locus: 'p. 1', claim: 'Claim' }],
+      start_year: 1570, end_year: 1570,
+    }],
+    transitions: [],
+    gaps: [],
+    limitations: [],
+  },
+});
+
+const packedFiles = {
+  'structure/act-history/index.json': {
+    default: 'roman-holy-week',
+    slices: [{ id: 'roman-holy-week', vocabulary: 'missal', stations: 1, lines: 1 }],
+    catalogue_path: 'catalogue.json.gz',
+    stage_history_path: 'stage-history.json.gz',
+  },
+  'structure/act-history/catalogue.json.gz': baseCatalogue('.json.gz'),
+  'structure/act-history/roman-holy-week.json': {
+    schema: 'triptych-act-map/v1', slice: 'roman-holy-week', vocabulary: 'missal',
+    group_key: 'masses', group_word: 'mass', unit_word: 'unit',
+    units_path: 'roman-holy-week/units.json.gz',
+    lines: [{ id: 'typica', label: 'Typica' }],
+    stations: [{ id: 'quo-primum-1570', line: 'typica', date: '1570-07-14', title: 'Quo primum', parents: [], station_kind: 'promulgated', changed: {} }],
+  },
+  'structure/act-history/roman-holy-week/units.json.gz': {
+    slice: 'roman-holy-week',
+    unit_packs: { schema: 'triptych-hash-packs/v1', buckets: 1, prefix: 'roman-holy-week/unit-packs/', suffix: '.json.gz' },
+    units: [{ unit: 'hw.oratio', name: 'Collect', mass: 'palms', slot: 'oratio', standing: true, entered_at: 'quo-primum-1570', left_at: null }],
+  },
+  'structure/act-history/roman-holy-week/unit-packs/00.json.gz': {
+    'hw.oratio': {
+      unit: 'hw.oratio', name: 'Collect', standing: true, entered_at: 'quo-primum-1570', left_at: null,
+      stations: [{ act: 'quo-primum-1570', date: '1570-07-14', title: 'Quo primum', state: 'entered', after: { incipit: 'Omnipotens' } }],
+    },
+  },
+};
+
+const plainFiles = {
+  'structure/act-history/index.json': {
+    default: 'roman-holy-week',
+    slices: [{ id: 'roman-holy-week', vocabulary: 'missal', stations: 1, lines: 1 }],
+  },
+  'structure/act-history/catalogue.json': baseCatalogue('.json'),
+  'structure/act-history/roman-holy-week.json': {
+    schema: 'triptych-act-map/v1', slice: 'roman-holy-week', vocabulary: 'missal',
+    group_key: 'masses', group_word: 'mass', unit_word: 'unit',
+    lines: [{ id: 'typica', label: 'Typica' }],
+    stations: [{ id: 'quo-primum-1570', line: 'typica', date: '1570-07-14', title: 'Quo primum', parents: [], station_kind: 'promulgated', changed: {} }],
+  },
+  'structure/act-history/roman-holy-week/units.json': {
+    slice: 'roman-holy-week',
+    units: [{ unit: 'hw.oratio', name: 'Collect', mass: 'palms', slot: 'oratio', standing: true, entered_at: 'quo-primum-1570', left_at: null, path: 'roman-holy-week/unit/hw.oratio.json' }],
+  },
+  'structure/act-history/roman-holy-week/unit/hw.oratio.json': {
+    unit: 'hw.oratio', name: 'Collect', standing: true, entered_at: 'quo-primum-1570', left_at: null,
+    stations: [{ act: 'quo-primum-1570', date: '1570-07-14', title: 'Quo primum', state: 'entered', after: { incipit: 'Omnipotens' } }],
+  },
+};
+
+const packed = makeHistory(packedFiles);
+const packedOpening = packed.api.opening();
+const packedUnit = packed.api.unit('roman-holy-week', 'hw.oratio');
+
+const plain = makeHistory(plainFiles);
+const plainOpening = plain.api.opening();
+const plainUnit = plain.api.unit('roman-holy-week', 'hw.oratio');
+
+process.stdout.write(JSON.stringify({
+  packedRouted: packedOpening.comparisons[0].routed,
+  packedUnitTitle: packedUnit.title,
+  packedReads: packed.reads,
+  plainRouted: plainOpening.comparisons[0].routed,
+  plainUnitTitle: plainUnit.title,
+  plainReads: plain.reads,
+}));
+"""
+        got = self.run_node(script, {})
+        self.assertTrue(got["packedRouted"])
+        self.assertEqual(got["packedUnitTitle"], "Collect")
+        self.assertIn("structure/act-history/catalogue.json.gz", got["packedReads"])
+        self.assertIn("structure/act-history/roman-holy-week/unit-packs/00.json.gz", got["packedReads"])
+        self.assertTrue(got["plainRouted"])
+        self.assertEqual(got["plainUnitTitle"], "Collect")
+        self.assertIn("structure/act-history/catalogue.json", got["plainReads"])
+        self.assertIn("structure/act-history/roman-holy-week/unit/hw.oratio.json", got["plainReads"])
+
+
 if __name__ == "__main__":  # pragma: no cover
     unittest.main()

@@ -145,8 +145,11 @@ class PublicAlphaSourceFirstTest(unittest.TestCase):
         self.assertEqual(artifact["publications"][0]["print"], "print/gpt/work.html")
         self.assertEqual(
             artifact["publications"][0]["source_identity"],
-            self.tool.publication_source_identity("gpt", "work"),
+            self.tool.manifest_source_identity(self.tool.publication_source_identity("gpt", "work")),
         )
+        self.assertNotIn("inputs", artifact["publications"][0]["source_identity"]["render"])
+        self.assertNotIn("site_sources", artifact["authorization"]["authorizations"][0])
+        self.assertIn("site_sources_sha256", artifact["authorization"]["authorizations"][0])
         self.assertNotIn("pdf_sha256", artifact["publications"][0])
         self.assertEqual(candidate["publications"][0]["source"], "src/gpt/work/main.tex")
 

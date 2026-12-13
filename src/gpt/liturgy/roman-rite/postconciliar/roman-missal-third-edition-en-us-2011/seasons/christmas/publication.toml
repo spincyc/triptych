@@ -1,0 +1,30 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "liturgy-reference-v1"
+
+[document.main]
+pdftitle = "Christmas Time: From the Manger to the Jordan"
+pdfsubject = "Keeping Christmas in the dioceses of the United States, at Mass, in the Liturgy of the Hours, and at home."
+pdfkeywords = "Christmas Time, Nativity, Holy Family, Epiphany, Baptism of the Lord, United States Lectionary"
+title-style = "series-detail"
+series-line = "A Triptych Seasonal Handbook"
+title = "Christmas Time"
+subtitle = "From the Manger to the Jordan"
+title-detail = "The Roman Missal and the United States Lectionary"
+body = [
+  "sections/05-finding-today",
+  "sections/10-the-feast",
+  "sections/20-praying-christmas",
+  "sections/30-nativity",
+  "sections/40-octave",
+  "sections/50-before-epiphany",
+  "sections/60-epiphany",
+  "sections/70-jordan",
+]
+apparatus = [
+  { source = "sections/90-edition", roles = ["scope-appendix"] },
+  { source = "sections/99-references", roles = ["references"] },
+]

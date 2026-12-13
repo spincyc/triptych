@@ -14,9 +14,12 @@ from pathlib import Path
 
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _product_data import browser_data_root
+from _product_data import browser_data_root, read_json
 
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "scripts"))
+import _gzip_packs  # noqa: E402
+
 DATA = browser_data_root(ROOT) / 'structure/propers'
 
 
@@ -34,7 +37,7 @@ class ProperSearchTests(unittest.TestCase):
         cls.generator = load_tool(ROOT / "tools/mass-propers", "proper_search_generator_test")
         cls.release = load_tool(ROOT / "tools/public-alpha", "proper_search_release_test")
         cls.structures = {
-            calendar: json.loads((DATA / f"{calendar}.json").read_text(encoding="utf-8"))
+            calendar: read_json(f"structure/propers/{calendar}.json", ROOT)
             for calendar in ("roman-1962", "postconciliar", "roman-pre-1955")
         }
         cls.search = {
@@ -112,9 +115,11 @@ class ProperSearchTests(unittest.TestCase):
     def test_tracked_indexes_rederive_exactly(self) -> None:
         for calendar, index in self.search.items():
             with self.subTest(calendar=calendar):
-                path = DATA / "search" / f"{calendar}.json"
-                self.assertEqual(path.read_text(encoding="utf-8"),
-                                 self.generator._serialise(index))
+                path = DATA / "search" / f"{calendar}.json.gz"
+                self.assertEqual(
+                    path.read_bytes(),
+                    _gzip_packs.gzip_bytes(_gzip_packs.canonical_json_bytes(index)),
+                )
 
     def test_scoped_check_preserves_siblings_and_unscoped_check_sees_orphans(self) -> None:
         scratch = Path(os.environ.get("TRIPTYCH_SEARCH_TEST_SCRATCH",

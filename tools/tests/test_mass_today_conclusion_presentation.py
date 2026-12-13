@@ -14,11 +14,12 @@ import unittest
 ROOT = Path(os.environ.get("TRIPTYCH_REVIEW_ROOT", Path(__file__).resolve().parents[2]))
 sys.path.insert(0, str(ROOT / "tools/tests"))
 from _mass_today_native_fixture import load_today
-from _product_data import browser_data_root
+from _product_data import data_file
 
-FIXTURE_SCRIPT = r"""const fs=require('fs'),assert=require('assert');
+FIXTURE_SCRIPT = r"""const fs=require('fs'),zlib=require('zlib'),assert=require('assert');
 const C=require(process.argv[1]);
-const structure=JSON.parse(fs.readFileSync(process.argv[2]));
+let raw=fs.readFileSync(process.argv[2]);if(raw.length>=2&&raw[0]===0x1f&&raw[1]===0x8b)raw=zlib.gunzipSync(raw);
+const structure=JSON.parse(raw.toString('utf8'));
 const targets=[
  {kind:'display',target:['commune-unius-martyris-3','main','Postcommunion','all',1]},
  {kind:'display',target:['comm-s-mennae-martyris','main','Postcommunion','all',1]},
@@ -63,7 +64,7 @@ class MassTodayConclusionPresentationTests(unittest.TestCase):
     def setUpClass(cls):
         cls.today = load_today()
         helper = os.environ.get("TRIPTYCH_REVIEW_CONCLUSION_HELPER", str(ROOT / "src/web/browser/liturgy/oration-conclusions.js"))
-        structure = browser_data_root(ROOT) / "structure/propers/roman-1962.json"
+        structure = data_file("structure/propers/roman-1962.json", ROOT)
         result = subprocess.run(["node", "-e", FIXTURE_SCRIPT, helper, str(structure)],
                                 cwd=ROOT, capture_output=True, text=True, check=True)
         cls.cases = json.loads(result.stdout)

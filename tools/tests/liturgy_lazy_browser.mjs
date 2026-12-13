@@ -194,11 +194,11 @@ try {
   assert.equal(after.outcome, before.outcome, JSON.stringify({page, hash, before:before.error, after:after.error}));
   assert.equal(afterText, text, page + hash + ' text');
   assert.deepEqual(after.semantic, before.semantic, page + hash + ' semantic');
-  assert.ok(afterResources.every(row => !/propers\/[^/]+\.json$/.test(row.path) || row.path.endsWith('/index.json')),
+  assert.ok(afterResources.every(row => !/propers\/[^/]+\.json(?:\.gz)?$/.test(row.path) || row.path.endsWith('/index.json')),
     'deployed reader never fetches a complete calendar: ' + JSON.stringify(afterResources));
   assert.ok(afterResources.some(row => row.path.includes('/reader/')), 'producer reader_file was requested');
   assert.ok(afterResources.every(row => !row.path.includes('/catalog/')), 'no duplicate catalog');
-  const masses = Object.keys(after.loads).filter(p => p.includes('/propers/mass/'));
+  const masses = Object.keys(after.loads).filter(p => p.includes('/propers/mass/') || p.includes('/propers/mass-packs/'));
   assert.ok(masses.length < 15, JSON.stringify(masses));
   reports.push({page, hash, outcome:after.outcome, masses:masses.length,
     fullProperBytes:beforeResources.reduce((total, row) => total + row.bytes, 0),

@@ -59,6 +59,7 @@ const consoleProblems = [];
 function mime(path) {
   return ({
     '.css': 'text/css; charset=utf-8',
+    '.gz': 'application/gzip',
     '.html': 'text/html; charset=utf-8',
     '.js': 'text/javascript; charset=utf-8',
     '.json': 'application/json; charset=utf-8',
@@ -507,7 +508,7 @@ async function failurePath(cdp, base) {
     const real = window.fetch;
     window.__refused = [];
     window.fetch = (url, init) => {
-      if (/structure\\/catena\\/[0-9]/.test(String(url))) {
+      if (/structure\\/catena\\/(?:books\\/)?[0-9]/.test(String(url))) {
         window.__refused.push(String(url));
         return Promise.reject(new TypeError('failed to fetch'));
       }

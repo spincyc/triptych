@@ -13,6 +13,7 @@ from pathlib import Path
 import re
 import tomllib
 
+import _gzip_packs
 import _print_catalog
 from _bible_artifacts import select_book_index
 
@@ -90,6 +91,8 @@ def _read(path):
                         merged[key] = value
             return merged
         return data
+    if path.name.endswith(".json.gz"):
+        return _gzip_packs.read_json_or_gz(path)
     if path.suffix == ".json":
         return json.loads(path.read_text(encoding="utf-8"))
     import yaml
@@ -97,8 +100,104 @@ def _read(path):
     return yaml.load(path.read_text(encoding="utf-8"), Loader=loader)
 
 
+_PACK_SCHEMA = "triptych-hash-packs/v1"
+_EDITION_PACK_PREFIX = "structure/sources/edition-packs/"
+_TEXT_PACK_PREFIX = "structure/sources/text-packs/"
+_ARTIFACT_SHARED_FIELDS = (
+    "artifact_type",
+    "media_type",
+    "rights",
+    "rights_jurisdiction",
+    "storage",
+    "source_url",
+)
+_WITHHELD_FORBIDDEN_FIELDS = (
+    "text",
+    "text_path",
+    "acknowledgement",
+    "rights_basis",
+    "context",
+    "notes",
+    "source",
+    "words",
+)
+
+
+def _valid_pack_descriptor(spec, expected_prefix, logical):
+    _need(
+        isinstance(spec, dict)
+        and spec.get("schema") == _PACK_SCHEMA
+        and type(spec.get("buckets")) is int
+        and 0 < spec["buckets"] <= 4096
+        and spec.get("prefix") == expected_prefix
+        and spec.get("suffix") == ".json.gz",
+        f"{logical}: invalid pack descriptor for {expected_prefix}",
+    )
+
+
+def validate_edition_payload(
+    payload,
+    logical_path,
+    *,
+    expected_work_id=None,
+    expected_edition_id=None,
+    expected_passages=None,
+    expected_readable=None,
+):
+    """Validate an edition payload in either compacted (packed) or full (unpacked) form."""
+    _need(isinstance(payload, dict), f"{logical_path}: edition payload must be an object")
+    _need(payload.get("schema") == "triptych-source-reader/v1", f"{logical_path}: invalid edition schema")
+    work = payload.get("work")
+    edition = payload.get("edition")
+    artifacts = payload.get("artifacts")
+    passages = payload.get("passages")
+    _need(isinstance(work, dict) and isinstance(work.get("id"), str) and work["id"],
+          f"{logical_path}: missing work metadata")
+    _need(isinstance(edition, dict) and isinstance(edition.get("id"), str) and edition["id"],
+          f"{logical_path}: missing edition metadata")
+    if expected_work_id is not None:
+        _need(work["id"] == expected_work_id, f"{logical_path}: work id disagrees with catalogue")
+    if expected_edition_id is not None:
+        _need(edition["id"] == expected_edition_id, f"{logical_path}: edition id disagrees with catalogue")
+    _need(isinstance(artifacts, list) and all(isinstance(one, dict) for one in artifacts),
+          f"{logical_path}: invalid artifacts list")
+    _need(isinstance(passages, list) and all(isinstance(one, dict) for one in passages),
+          f"{logical_path}: invalid passages list")
+    by_artifact = {one["id"]: one for one in artifacts if isinstance(one.get("id"), str) and one["id"]}
+    readable_ids = []
+    for row in passages:
+        pid = row.get("id")
+        _need(isinstance(pid, str) and pid, f"{logical_path}: passage missing id")
+        readable = row.get("readable")
+        _need(type(readable) is bool, f"{logical_path}: passage {pid} has non-boolean readable flag")
+        art = by_artifact.get(row.get("artifact_id"))
+        rights = row["rights"] if "rights" in row else (art.get("rights") if art else None)
+        if readable:
+            _need(type(row.get("words")) is int and row["words"] >= 0,
+                  f"{logical_path}: readable passage {pid} missing word count")
+            _need(isinstance(row.get("source"), str) and row["source"],
+                  f"{logical_path}: readable passage {pid} missing source")
+            _need(isinstance(rights, str) and rights,
+                  f"{logical_path}: readable passage {pid} missing rights")
+            if "text_path" in row:
+                _need(row["text_path"] == f"structure/sources/text/{pid}.json",
+                      f"{logical_path}: readable passage {pid} has unexpected text_path")
+            readable_ids.append(pid)
+        else:
+            _need(isinstance(row.get("reason"), str) and row["reason"].strip(),
+                  f"{logical_path}: withheld passage {pid} missing reason")
+            for forbidden in _WITHHELD_FORBIDDEN_FIELDS:
+                _need(forbidden not in row,
+                      f"{logical_path}: withheld passage {pid} carries forbidden field {forbidden}")
+    if expected_passages is not None:
+        _need(len(passages) == expected_passages, f"{logical_path}: passage count disagrees with catalogue")
+    if expected_readable is not None:
+        _need(len(readable_ids) == expected_readable, f"{logical_path}: readable count disagrees with catalogue")
+    return readable_ids
+
+
 def _source_projection(root, logical, data, products):
-    """Validate every discovery shard through the held product membership."""
+    """Validate every discovery shard (and packed/unpacked editions when present)."""
     counted = data.get("counted")
     _need(isinstance(counted, dict) and all(type(value) is int and value >= 0
           for value in counted.values()), f"{logical}: invalid projection counts")
@@ -110,13 +209,22 @@ def _source_projection(root, logical, data, products):
           f"{logical}: invalid source discovery manifest")
     _need(data.get("root") == "structure/sources/" and data.get("texts") == "structure/sources/text/",
           f"{logical}: invalid source discovery roots")
+    has_edition_packs = "edition_packs" in data
+    has_text_packs = "text_packs" in data
+    _need(has_edition_packs == has_text_packs, f"{logical}: partial pack descriptors are invalid")
+    if has_edition_packs:
+        _valid_pack_descriptor(data["edition_packs"], _EDITION_PACK_PREFIX, logical)
+        _valid_pack_descriptor(data["text_packs"], _TEXT_PACK_PREFIX, logical)
     totals = dict(works=0, editions=0, passages=0, readable=0)
     identities = set()
     expected = set()
+    expected_editions = {}
     for number, shard in enumerate(data["shards"]):
-        relative = f"structure/sources/catalogue/{number:04d}.json"
-        message = f"{BROWSER_DATA}/{relative}: invalid source discovery shard"
-        _need(isinstance(shard, dict) and shard.get("path") == relative and
+        stem = f"structure/sources/catalogue/{number:04d}"
+        allowed = (stem + ".json", stem + ".json.gz")
+        relative = shard.get("path") if isinstance(shard, dict) else None
+        message = f"{BROWSER_DATA}/{relative or (stem + '.json')}: invalid source discovery shard"
+        _need(isinstance(shard, dict) and relative in allowed and
               type(shard.get("works")) is int and 0 < shard["works"] <= 128, message)
         expected.add(relative)
         matches = _family_paths(root, [BROWSER_DATA + "/" + relative], products)
@@ -153,6 +261,8 @@ def _source_projection(root, logical, data, products):
                       type(edition[6]) is int and type(edition[7]) is int and 0 <= edition[7] <= edition[6] and
                       isinstance(edition[8], list) and all(label(right, False) for right in edition[8]),
                       message + " has invalid edition metadata")
+                logical_edition = f"structure/sources/{row[5]}{labels[edition[5]]}"
+                expected_editions[logical_edition] = (row[0], edition[0], edition[6], edition[7])
                 totals["editions"] += 1
                 totals["passages"] += edition[6]
                 totals["readable"] += edition[7]
@@ -160,11 +270,99 @@ def _source_projection(root, logical, data, products):
     if products is not None:
         actual = {name for name in products.files if name.startswith(prefix)}
     else:
+        catalogue_dir = Path(root) / BROWSER_DATA / prefix
         actual = {path.relative_to(Path(root) / BROWSER_DATA).as_posix()
-                  for path in (Path(root) / BROWSER_DATA / prefix).glob("*.json")}
+                  for path in ({*catalogue_dir.glob("*.json"), *catalogue_dir.glob("*.json.gz")})}
     _need(actual == expected, f"{logical}: source discovery shard membership differs")
     _need(all(counted.get(key) == value for key, value in totals.items()),
           f"{logical}: projection identity/counts disagree")
+    if has_edition_packs:
+        _validate_packed_sources(root, logical, data, expected_editions, products)
+    else:
+        _validate_unpacked_editions_if_present(root, logical, expected_editions, products)
+
+
+def _validate_packed_sources(root, logical, data, expected_editions, products):
+    ed_spec = data["edition_packs"]
+    tx_spec = data["text_packs"]
+    buckets_map = {}
+    for logical_edition, meta in expected_editions.items():
+        bucket = _gzip_packs.bucket_name(logical_edition, ed_spec["buckets"])
+        pack_rel = f"{ed_spec['prefix']}{bucket}{ed_spec['suffix']}"
+        buckets_map.setdefault(pack_rel, {})[logical_edition] = meta
+    if products is not None:
+        actual_ed_packs = {name for name in products.files if name.startswith(ed_spec["prefix"])}
+        actual_tx_packs = {name for name in products.files if name.startswith(tx_spec["prefix"])}
+        legacy = {
+            name for name in products.files
+            if name.startswith(("structure/sources/editions/", "structure/sources/text/"))
+        }
+    else:
+        data_dir = Path(root) / BROWSER_DATA
+        ed_dir = data_dir / ed_spec["prefix"]
+        tx_dir = data_dir / tx_spec["prefix"]
+        actual_ed_packs = {
+            path.relative_to(data_dir).as_posix()
+            for path in ({*ed_dir.glob("*.json"), *ed_dir.glob("*.json.gz")})
+        } if ed_dir.is_dir() else set()
+        actual_tx_packs = {
+            path.relative_to(data_dir).as_posix()
+            for path in ({*tx_dir.glob("*.json"), *tx_dir.glob("*.json.gz")})
+        } if tx_dir.is_dir() else set()
+        legacy = {
+            path.relative_to(data_dir).as_posix()
+            for sub in ("structure/sources/editions", "structure/sources/text")
+            if (data_dir / sub).is_dir()
+            for path in (data_dir / sub).rglob("*.json")
+        }
+    _need(not legacy, f"{logical}: packed source projection contains legacy unpacked files")
+    _need(actual_ed_packs == set(buckets_map), f"{logical}: edition pack membership differs")
+    expected_tx_packs = set()
+    for pack_rel, expected_members in sorted(buckets_map.items()):
+        matches = _family_paths(root, [BROWSER_DATA + "/" + pack_rel], products)
+        _need(len(matches) == 1, f"{BROWSER_DATA}/{pack_rel}: missing from verified membership")
+        pack = _read(matches[0][1])
+        _need(isinstance(pack, dict) and set(pack) == set(expected_members),
+              f"{BROWSER_DATA}/{pack_rel}: edition pack keys disagree with catalogue")
+        for logical_edition, (work_id, edition_id, passage_count, readable_count) in expected_members.items():
+            readable_ids = validate_edition_payload(
+                pack[logical_edition],
+                f"{BROWSER_DATA}/{logical_edition}",
+                expected_work_id=work_id,
+                expected_edition_id=edition_id,
+                expected_passages=passage_count,
+                expected_readable=readable_count,
+            )
+            for pid in readable_ids:
+                bucket = _gzip_packs.bucket_name(pid, tx_spec["buckets"])
+                expected_tx_packs.add(f"{tx_spec['prefix']}{bucket}{tx_spec['suffix']}")
+    _need(actual_tx_packs == expected_tx_packs, f"{logical}: text pack membership differs")
+
+
+def _validate_unpacked_editions_if_present(root, logical, expected_editions, products):
+    prefix = "structure/sources/editions/"
+    if products is not None:
+        actual = {name for name in products.files if name.startswith(prefix)}
+    else:
+        ed_dir = Path(root) / BROWSER_DATA / prefix
+        actual = {
+            path.relative_to(Path(root) / BROWSER_DATA).as_posix()
+            for path in ed_dir.rglob("*.json")
+        } if ed_dir.is_dir() else set()
+    if not actual:
+        return
+    _need(actual == set(expected_editions), f"{logical}: unpacked edition file membership differs")
+    for logical_edition, (work_id, edition_id, passage_count, readable_count) in sorted(expected_editions.items()):
+        matches = _family_paths(root, [BROWSER_DATA + "/" + logical_edition], products)
+        _need(len(matches) == 1, f"{BROWSER_DATA}/{logical_edition}: missing from verified membership")
+        validate_edition_payload(
+            _read(matches[0][1]),
+            f"{BROWSER_DATA}/{logical_edition}",
+            expected_work_id=work_id,
+            expected_edition_id=edition_id,
+            expected_passages=passage_count,
+            expected_readable=readable_count,
+        )
 
 
 def source_types(root):

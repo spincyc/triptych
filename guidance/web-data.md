@@ -1329,3 +1329,64 @@ guidance page.
 `check-calendar-masses` refuses a `source_id` that resolves to no record in the
 source library, in the propers and in the sidecar alike. An id that names
 nothing is worse than none at all: it reads as provenance and answers nothing.
+
+## Packed `.json.gz` transport, data-origin seam, and artifact budgets
+
+All files tracked in Git remain uncompressed plaintext. Generated browser
+products (`build/browser-data` / `.scratch/browser-data`) and the published
+`build/public-alpha/site/browse/` tree use deterministic `.json.gz` packs
+(`scripts/_gzip_packs.py`: `compresslevel=9`, `mtime=0`, OS byte `255`,
+FNV-1a-32 UTF-8 bucket hashing) to keep the GitHub Pages artifact well within
+static-hosting limits:
+
+- **Browser baseline:** Clients must support native
+  `DecompressionStream('gzip')` (Chrome 80+, Firefox 113+, Safari 16.4+, Node
+  18+); no JS gunzip polyfill or uncompressed `native-tex` fallback ships.
+- **Pack layout:** Top-level manifests (`bibles.json`,
+  `structure/<family>/index.json`, `structure/act-history/<slice>.json`) remain
+  plain `.json` and declare their pack transport metadata (`text_packs`,
+  `edition_packs`, `apparatus_packs`, `book_packs`, `unit_packs`, `mass_packs`,
+  `pack_mode`, `chapter_pack_mode`). Indexed Lectern and `?data=fixture` omit
+  pack descriptors so browser models fall back transparently to single logical
+  `.json` paths.
+  - `paragraphs`: per-edition `structure/paragraphs/<edition>.json.gz` (7 packs).
+  - `sources`: 512 hash buckets `structure/sources/text-packs/<000..511>.json.gz`,
+    256 hash buckets `structure/sources/edition-packs/<000..255>.json.gz` (with
+    repeated artifact metadata folded onto `artifacts[]`), and gzipped
+    `catalogue/*.json.gz` shards.
+  - `catena`: per-book `structure/catena/books/<NN-book>.json.gz` and 128
+    textless apparatus buckets `structure/catena/apparatus-packs/<000..127>.json.gz`;
+    canonical passage `text` is read from `sources`'s shared `text-packs` and
+    cross-family referential integrity is verified by `tools/public-alpha verify`.
+  - `act-history`: 64-bucket `code-of-canon-law/unit-packs/<00..63>.json.gz`
+    (1-bucket packs for smaller slices) plus gzipped `catalogue.json.gz`,
+    `stage-history.json.gz`, `units.json.gz`, `state/*.json.gz`,
+    `station/*.json.gz`, `comparisons/*.json.gz`, `search/*.json.gz`, and
+    `native-texts/*.json.gz`. `edition-cross-references.json` remains plain `.json`.
+  - `propers`: 16-bucket `structure/propers/mass-packs/<cal>/<00..15>.json.gz`
+    plus gzipped `<cal>.json.gz`, `reader/<cal>.json.gz`, `catalog/<cal>.json.gz`,
+    and `search/<cal>.json.gz`.
+  - **Bible chapters:** Canonical chapters remain untouched under
+    `src/sources/bibles/<edition>/chapters/` in Git; `tools/public-alpha` packs
+    offered editions per book into `browse/<edition>/books/<Book>.json.gz` and
+    advertises `"chapter_pack_mode": "book-gzip"` in the served `browse/bibles.json`.
+- **Data-origin seam:** `browser-core.js` resolves `window.TRIPTYCH_DATA_BASE_URL`
+  or `<meta name="triptych-data-base">` (overridden by `?data=`) and sets
+  `credentials: 'omit'` on cross-origin fetches; `native-tex.js` resolves
+  `window.TRIPTYCH_DATA_ORIGIN` or `<meta name="triptych-data-origin">` so bulk
+  read-only data can move to external object storage (e.g., Cloudflare R2) by
+  configuration if the compacted corpus ever approaches hosting ceilings.
+- **Hard budget gates:**
+  - Tracked Git files: warn >= 25 MB, fail >= 45 MB (zero exceptions;
+    `scripts/check_tracked_file_sizes.py`, wired into `make check-document-schemas`
+    and `.github/workflows/repository-hygiene.yml`).
+  - `release/browser-products.json`: warn >= 10 MB, fail >= 20 MB; total
+    browser-product output files < 15,000 (`scripts/_browser_products.py`).
+  - GitHub Pages site (`tools/public-alpha verify --deployment-target github-pages`
+    and `.github/scripts/check-pages-artifact-budget.py` before upload):
+    uncompressed warn >= 650 MB / fail >= 800 MB; compressed `tar.gz` warn >=
+    400 MB / fail >= 500 MB; file count warn >= 12,000 / fail >= 20,000; single
+    file warn >= 10 MB / fail >= 20 MB; `PUBLICATION-MANIFEST.json` and
+    `SHA256SUMS` < 5 MB each.
+  - All privacy, quarantine, and liturgical rights scanners decompress
+    `.json.gz` payloads and `native-tex/source-packs/*.bin` before inspection.

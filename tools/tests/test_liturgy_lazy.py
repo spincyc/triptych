@@ -16,6 +16,7 @@ SETUP = r"""
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
+const zlib = require('node:zlib');
 const Payload = require('./src/web/browser/liturgy/reader-proper-payload.js');
 globalThis.LiturgyReaderProperPayload = Payload;
 const Day = require('./src/web/browser/liturgy/day-read-payload.js');
@@ -156,22 +157,90 @@ for (const reader_file of ['../foreign.json', 'structure/propers/postconciliar.j
 })().catch(error => { console.error(error); process.exitCode = 1; });
 """)
 
+    def test_packed_mass_packs_hydration_and_validation(self) -> None:
+        self.node(r"""
+const full = {schema: 'triptych-propers-structure/v1', calendar: 'roman-1962', masses: [
+  {key: 'principal', name: 'Principal', kind: 'seasonal', season: 'unrelated',
+   forms: [{id: 'main', name: 'Main', ordinal: 1, propers: []}],
+   propers: [{taken_from: {mass: 'common'}}]},
+  {key: 'common', name: 'Common', kind: 'common', propers: []},
+  {key: 'unrelated', name: 'Unrelated', kind: 'seasonal', propers: []}
+]};
+const packsDesc = {schema: 'triptych-hash-packs/v1', buckets: 4,
+  prefix: 'structure/propers/mass-packs/roman-1962/', suffix: '.json.gz'};
+function packedFixture(source, desc = packsDesc) {
+  const structure = {...indexed(source), mass_packs: desc};
+  const packs = new Map();
+  for (const mass of source.masses) {
+    const where = desc.prefix + Payload.bucketName(mass.key, desc.buckets) + desc.suffix;
+    if (!packs.has(where)) packs.set(where, {});
+    packs.get(where)[mass.key] = {schema: Payload.MASS_SCHEMA, calendar: source.calendar, generation, mass};
+  }
+  const requests = [];
+  const load = where => {
+    requests.push(where);
+    if (where === `structure/propers/reader/${source.calendar}.json.gz`) return structure;
+    assert.ok(packs.has(where), where);
+    return packs.get(where);
+  };
+  return {structure, requests, load, packs};
+}
+const one = packedFixture(full);
+const hydrated = Payload.hydrateSync({...one, roots: 'principal'});
+assert.deepEqual(hydrated.masses.filter(m => !m.payload).map(m => m.key), ['principal', 'common']);
+assert.ok(hydrated.masses.find(m => m.key === 'unrelated').payload);
+assert.equal(new Set(one.requests).size, one.requests.length, 'each needed bucket loads once');
+(async () => {
+  const two = packedFixture(full);
+  const index = {missals: [{id: 'roman-1962', reader_index: true,
+    reader_file: 'structure/propers/reader/roman-1962.json.gz',
+    read_payload: {catalog: 'structure/propers/catalog/roman-1962.json.gz',
+      mass_prefix: 'structure/propers/mass/roman-1962/', mass_packs: packsDesc}}]};
+  const loaded = await Day.loadStructure({load: async where => two.load(where), index,
+    missal: 'roman-1962', parsed: {recognized: {mass: 'principal'}, present: ['mass']},
+    mode: 'read', needsOrdinary: false, derived: {options: [{readable: [{key: 'principal'}]}]}});
+  assert.deepEqual(loaded, hydrated);
+  for (const bad of [
+    {...packsDesc, schema: 'other/v1'},
+    {...packsDesc, buckets: 0},
+    {...packsDesc, prefix: 'structure/propers/mass-packs/other/'},
+    {...packsDesc, suffix: '.json'},
+    {...packsDesc, extra: true}
+  ]) {
+    const invalid = packedFixture(full, bad);
+    assert.throws(() => Payload.hydrateSync({...invalid, roots: 'principal'}), /mass_packs/);
+    assert.equal(invalid.requests.length, 0);
+  }
+  const missingKey = packedFixture(full);
+  assert.throws(() => Payload.hydrateSync({...missingKey, roots: 'principal', load: () => ({})}), /disagrees/);
+  assert.ok(missingKey.structure.masses[0].payload);
+})().catch(error => { console.error(error); process.exitCode = 1; });
+""")
+
     @unittest.skipUnless(os.environ.get("TRIPTYCH_TEST_PROPER_DATA_ROOT"),
                          "set TRIPTYCH_TEST_PROPER_DATA_ROOT for generated Pages payloads")
     def test_generated_pages_manifest_and_every_mass_use_the_reader_route(self) -> None:
         self.node(r"""
 (async () => {
   const root = process.env.TRIPTYCH_TEST_PROPER_DATA_ROOT;
-  const data = relative => JSON.parse(fs.readFileSync(path.join(root, relative), 'utf8'));
+  const data = relative => {
+    let file = path.join(root, relative);
+    if (!fs.existsSync(file) && file.endsWith('.json') && fs.existsSync(file + '.gz')) file += '.gz';
+    let raw = fs.readFileSync(file);
+    if (raw.length >= 2 && raw[0] === 0x1f && raw[1] === 0x8b) raw = zlib.gunzipSync(raw);
+    return JSON.parse(raw.toString('utf8'));
+  };
   const index = data('structure/propers/index.json');
   let checked = 0;
   for (const row of index.missals) {
-    const calendar = row.id, full = data(`structure/propers/${calendar}.json`);
-    assert.equal(row.reader_file, `structure/propers/reader/${calendar}.json`);
+    const calendar = row.id, full = data(row.structure_file || `structure/propers/${calendar}.json`);
+    assert.equal(row.reader_file, `structure/propers/reader/${calendar}.json.gz`);
+    assert.equal(row.structure_file, `structure/propers/${calendar}.json.gz`);
+    assert.equal(row.search_file, `structure/propers/search/${calendar}.json.gz`);
     assert.equal(row.reader_index, true);
     const requests = [], cache = new Map();
     const load = where => {
-      assert.ok(where === row.reader_file || where.startsWith(`structure/propers/mass/${calendar}/`), where);
+      assert.ok(where === row.reader_file || where.startsWith(`structure/propers/mass-packs/${calendar}/`), where);
       if (!cache.has(where)) { requests.push(where); cache.set(where, data(where)); }
       return cache.get(where);
     };
@@ -187,7 +256,7 @@ for (const reader_file of ['../foreign.json', 'structure/propers/postconciliar.j
       checked++;
     }
     assert.deepEqual(structure.masses, full.masses);
-    assert.equal(requests.length, full.masses.length + 1, 'each source body is fetched once');
+    assert.equal(requests.length, row.read_payload.mass_packs.buckets + 1, 'each pack bucket is fetched once');
   }
   assert.equal(index.missals.length, 3);
   assert.ok(checked > 1500, `${checked} source Masses`);
@@ -211,7 +280,13 @@ for (const reader_file of ['../foreign.json', 'structure/propers/postconciliar.j
     def test_real_calendars_keep_mass_and_day_adapter_results(self) -> None:
         self.node(r"""
 const DATA = process.env.TRIPTYCH_TEST_BROWSER_DATA_ROOT;
-const data = relative => JSON.parse(fs.readFileSync(path.join(DATA, relative), 'utf8'));
+const data = relative => {
+  let file = path.join(DATA, relative);
+  if (!fs.existsSync(file) && file.endsWith('.json') && fs.existsSync(file + '.gz')) file += '.gz';
+  let raw = fs.readFileSync(file);
+  if (raw.length >= 2 && raw[0] === 0x1f && raw[1] === 0x8b) raw = zlib.gunzipSync(raw);
+  return JSON.parse(raw.toString('utf8'));
+};
 const Adapters = require('./src/web/browser/liturgy/reader-state-adapters.js');
 const Model = require('./src/web/browser/liturgy/assembly-model.js');
 let comparisons = 0, successes = 0;

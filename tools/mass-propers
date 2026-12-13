@@ -25,6 +25,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from _browser_products import ProductError, assert_working_output, committed_data_root, working_data_root  # noqa: E402
 
 import _calendars  # noqa: E402
+import _gzip_packs  # noqa: E402
 from _session_derivations import session_derived  # noqa: E402
 import _missal_coverage  # noqa: E402
 import _oration_execution  # noqa: E402
@@ -4808,7 +4809,18 @@ def _serialise_structure(payload: dict) -> str:
 
 READ_CATALOG_SCHEMA = "triptych-propers-read-catalog/v1"
 READ_MASS_SCHEMA = "triptych-propers-read-mass/v1"
+MASS_PACKS_SCHEMA = "triptych-hash-packs/v1"
+MASS_PACKS_BUCKETS = 16
 READ_MASS_KEY = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*\Z")
+
+
+def mass_packs_descriptor(calendar: str) -> dict:
+    return {
+        "schema": MASS_PACKS_SCHEMA,
+        "buckets": MASS_PACKS_BUCKETS,
+        "prefix": f"structure/propers/mass-packs/{calendar}/",
+        "suffix": ".json.gz",
+    }
 
 
 def _designation_qualification(root: Path, calendar: str) -> dict:
@@ -4842,13 +4854,20 @@ def contributed_bodies(structure: dict) -> int:
     return total
 
 
-def reader_structure(structure: dict, *, structure_body: str | None = None) -> dict:
+def reader_structure(
+    structure: dict,
+    *,
+    structure_body: str | None = None,
+    mass_packs: dict | None = None,
+) -> dict:
     """Navigation and qualifications from the public projection, without bodies."""
     # The thin bytes determine the shared reader generation. Bind the complete
     # served structure too, so a body-only edit cannot reuse that generation.
     body = _serialise_structure(structure) if structure_body is None else structure_body
     source_sha256 = hashlib.sha256(body.encode("utf-8")).hexdigest()
     result = dict(structure, reader_index=True, source_sha256=source_sha256)
+    if mass_packs is not None:
+        result["mass_packs"] = mass_packs
     result["masses"] = []
     for mass in structure["masses"]:
         row = {key: value for key, value in mass.items() if key not in {"propers", "forms", "january_prayer_sources", "off_date_chants"}}
@@ -5017,15 +5036,17 @@ def run_structure(arguments: argparse.Namespace) -> dict:
     refuse_symlink_output(out, search_dir)
     catalog_dir = propers_dir / "catalog"
     mass_dir = propers_dir / "mass"
+    mass_packs_dir = propers_dir / "mass-packs"
     reader_dir = propers_dir / "reader"
     refuse_symlink_output(out, catalog_dir)
     refuse_symlink_output(out, mass_dir)
+    refuse_symlink_output(out, mass_packs_dir)
     refuse_symlink_output(out, reader_dir)
     root = Path(arguments.root)
     tokens = book_tokens()
     names = [arguments.calendar] if arguments.calendar else calendars(root)
     written, counts, refused, withheld, withheld_latin = [], {}, [], [], []
-    files: dict[Path, str] = {}
+    files: dict[Path, bytes] = {}
     built_by_name: dict[str, dict] = {}
     targets_token = _STRUCTURE_TARGETS.set({})
     overlays_token = _STRUCTURE_OVERLAYS.set({})
@@ -5065,32 +5086,48 @@ def run_structure(arguments: argparse.Namespace) -> dict:
             # `--out` is the data root the page is served from, so both generators
             # take the same one: the manifest lands at its head and the structure
             # files under `structure/`.
-            path = propers_dir / f"{name}.json"
+            path = propers_dir / f"{name}.json.gz"
             refuse_symlink_output(out, path)
             structure_body = _serialise_structure(built)
-            files[path] = structure_body
+            files[path] = _gzip_packs.gzip_bytes(structure_body.encode("utf-8"))
             written.append(str(path))
-            reader = reader_structure(built, structure_body=structure_body)
+            reader = reader_structure(
+                built,
+                structure_body=structure_body,
+                mass_packs=mass_packs_descriptor(name),
+            )
             generation = hashlib.sha256((_compact(reader) + "\n").encode("utf-8")).hexdigest()
-            reader_path = reader_dir / f"{name}.json"
+            reader_path = reader_dir / f"{name}.json.gz"
             refuse_symlink_output(out, reader_path)
-            files[reader_path] = _compact(dict(reader, generation=generation)) + "\n"
+            files[reader_path] = _gzip_packs.gzip_bytes(
+                _gzip_packs.canonical_json_bytes(dict(reader, generation=generation))
+            )
             written.append(str(reader_path))
             catalog, mass_payloads = read_payloads(built, generation)
-            catalog_path = catalog_dir / f"{name}.json"
+            catalog_path = catalog_dir / f"{name}.json.gz"
             refuse_symlink_output(out, catalog_path)
-            files[catalog_path] = _serialise_structure(catalog)
+            files[catalog_path] = _gzip_packs.gzip_bytes(
+                _gzip_packs.canonical_json_bytes(catalog)
+            )
             written.append(str(catalog_path))
-            calendar_mass_dir = mass_dir / name
-            refuse_symlink_output(out, calendar_mass_dir)
+            calendar_packs_dir = mass_packs_dir / name
+            refuse_symlink_output(out, calendar_packs_dir)
+            buckets: dict[str, dict[str, dict]] = {}
             for key, payload in mass_payloads.items():
-                mass_path = calendar_mass_dir / f"{key}.json"
-                refuse_symlink_output(out, mass_path)
-                files[mass_path] = _compact(payload) + "\n"
-                written.append(str(mass_path))
-            search_path = search_dir / f"{name}.json"
+                bucket = _gzip_packs.bucket_name(key, MASS_PACKS_BUCKETS)
+                buckets.setdefault(bucket, {})[key] = payload
+            for bucket in sorted(buckets):
+                pack_path = calendar_packs_dir / f"{bucket}.json.gz"
+                refuse_symlink_output(out, pack_path)
+                files[pack_path] = _gzip_packs.gzip_bytes(
+                    _gzip_packs.canonical_json_bytes(buckets[bucket])
+                )
+                written.append(str(pack_path))
+            search_path = search_dir / f"{name}.json.gz"
             refuse_symlink_output(out, search_path)
-            files[search_path] = _serialise(search_structure(built))
+            files[search_path] = _gzip_packs.gzip_bytes(
+                _gzip_packs.canonical_json_bytes(search_structure(built))
+            )
             written.append(str(search_path))
             cited = [
                 citation
@@ -5121,8 +5158,11 @@ def run_structure(arguments: argparse.Namespace) -> dict:
     # stop the page probing for missals would itself advertise a 404.
     listed = []
     for name in calendars(root):
-        where = propers_dir / f"{name}.json"
-        refuse_symlink_output(out, where)
+        where_gz = propers_dir / f"{name}.json.gz"
+        where_plain = propers_dir / f"{name}.json"
+        refuse_symlink_output(out, where_gz)
+        refuse_symlink_output(out, where_plain)
+        where = where_gz if (where_gz in files or where_gz.is_file()) else where_plain
         # Built this run OR already there: `files` holds what this run produced
         # and has not yet written, which under `--check` it never will.
         if where not in files and not where.exists():
@@ -5130,7 +5170,11 @@ def run_structure(arguments: argparse.Namespace) -> dict:
         # Offered only where the missal contributes actual text of its own;
         # a structure of placeholders and inherited bodies stays data, not a
         # choice (promise missal-reader-contribution-filter).
-        served = built_by_name[name] if name in built_by_name else json.loads(where.read_text(encoding="utf-8"))
+        served = (
+            built_by_name[name]
+            if name in built_by_name
+            else _gzip_packs.read_json_or_gz(where)
+        )
         if contributed_bodies(served) <= 0:
             continue
         document = load_calendar(root, name)
@@ -5139,15 +5183,43 @@ def run_structure(arguments: argparse.Namespace) -> dict:
             "edition": document.get("edition"),
             "edition_short": document.get("edition_short"),
             **_designation_qualification(root, name),
+            "structure_file": (
+                f"structure/propers/{name}.json.gz"
+                if where == where_gz
+                else f"structure/propers/{name}.json"
+            ),
         }
-        catalog_path = catalog_dir / f"{name}.json"
-        if catalog_path in files or catalog_path.is_file():
+        search_gz = search_dir / f"{name}.json.gz"
+        search_plain = search_dir / f"{name}.json"
+        if search_gz in files or search_gz.is_file():
+            entry["search_file"] = f"structure/propers/search/{name}.json.gz"
+        elif search_plain in files or search_plain.is_file():
+            entry["search_file"] = f"structure/propers/search/{name}.json"
+        catalog_gz = catalog_dir / f"{name}.json.gz"
+        catalog_plain = catalog_dir / f"{name}.json"
+        if catalog_gz in files or catalog_gz.is_file():
+            read_payload: dict[str, object] = {
+                "catalog": f"structure/propers/catalog/{name}.json.gz",
+                "mass_prefix": f"structure/propers/mass/{name}/",
+            }
+            calendar_packs_dir = mass_packs_dir / name
+            has_packs = any(p.parent == calendar_packs_dir for p in files) or (
+                calendar_packs_dir.is_dir() and any(calendar_packs_dir.glob("*.json.gz"))
+            )
+            if has_packs:
+                read_payload["mass_packs"] = mass_packs_descriptor(name)
+            entry["read_payload"] = read_payload
+        elif catalog_plain in files or catalog_plain.is_file():
             entry["read_payload"] = {
                 "catalog": f"structure/propers/catalog/{name}.json",
                 "mass_prefix": f"structure/propers/mass/{name}/",
             }
-        reader_path = reader_dir / f"{name}.json"
-        if reader_path in files or reader_path.is_file():
+        reader_gz = reader_dir / f"{name}.json.gz"
+        reader_plain = reader_dir / f"{name}.json"
+        if reader_gz in files or reader_gz.is_file():
+            entry["reader_index"] = True
+            entry["reader_file"] = f"structure/propers/reader/{name}.json.gz"
+        elif reader_plain in files or reader_plain.is_file():
             entry["reader_index"] = True
             entry["reader_file"] = f"structure/propers/reader/{name}.json"
         listed.append(entry)
@@ -5167,7 +5239,7 @@ def run_structure(arguments: argparse.Namespace) -> dict:
                 ),
                 "missals": listed,
             }
-        )
+        ).encode("utf-8")
         written.append(str(manifest))
 
     # Only an unscoped run owns the complete directory. A scoped regeneration
@@ -5178,10 +5250,11 @@ def run_structure(arguments: argparse.Namespace) -> dict:
         expected = set(files)
         orphaned = sorted(
             path
-            for directory in (propers_dir, search_dir, catalog_dir, mass_dir, reader_dir)
+            for directory in (propers_dir, search_dir, catalog_dir, mass_dir, mass_packs_dir, reader_dir)
             if directory.is_dir()
-            for path in (directory.glob("*.json") if directory == propers_dir
-                         else directory.rglob("*.json"))
+            for pattern in ("*.json", "*.json.gz")
+            for path in (directory.glob(pattern) if directory == propers_dir
+                         else directory.rglob(pattern))
             if path not in expected
         )
 
@@ -5192,7 +5265,7 @@ def run_structure(arguments: argparse.Namespace) -> dict:
         drifted = sorted(
             str(path)
             for path, body in files.items()
-            if not path.is_file() or path.read_text(encoding="utf-8") != body
+            if not path.is_file() or path.read_bytes() != body
         )
         drifted.extend(str(path) for path in orphaned)
         drifted.sort()
@@ -5212,7 +5285,7 @@ def run_structure(arguments: argparse.Namespace) -> dict:
 
     for path, body in files.items():
         path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text(body, encoding="utf-8")
+        path.write_bytes(body)
     for path in orphaned:
         path.unlink()
 

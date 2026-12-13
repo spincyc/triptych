@@ -531,10 +531,18 @@
       derivations.set(derivationKey, derived);
       window.dayReaderDebug.derivations += 1;
     }
+    const structurePathOf = function (id) {
+      const row = ((manifests.propersIndex && manifests.propersIndex.missals) || []).find(function (one) {
+        return one.id === id;
+      });
+      const reader = window.LiturgyReaderProperPayload;
+      if (reader && typeof reader.structurePath === 'function') return reader.structurePath(id, row);
+      return (row && row.structure_file) || ('structure/propers/' + id + '.json');
+    };
     const primaryStructure = DayReadPayload ? DayReadPayload.loadStructure({
       load: load, index: manifests.propersIndex, missal: missal,
       parsed: parsed, derived: derived, mode: requestedMode, needsOrdinary: needsOrdinary
-    }) : load('structure/propers/' + missal + '.json');
+    }) : load(structurePathOf(missal));
     let peerStructure = null;
     let peerDerived = null;
     if (peer) {
@@ -544,7 +552,7 @@
       peerStructure = DayReadPayload ? DayReadPayload.loadStructure({
         load: load, index: manifests.propersIndex, missal: peer,
         parsed: parsed, derived: peerDerived, mode: requestedMode, needsOrdinary: false
-      }) : load('structure/propers/' + peer + '.json');
+      }) : load(structurePathOf(peer));
     }
     const selectedStructures = await Promise.all([primaryStructure, peerStructure]);
     let structure = selectedStructures[0];
@@ -558,7 +566,7 @@
     }
     const orationOwner = parsed.present.indexOf('oration-mass') >= 0;
     const dedication = requestedMode !== 'compare' ? runtime.dedicationAttestation : null;
-    if (dedication) structure = await load('structure/propers/' + missal + '.json');
+    if (dedication) structure = await load(structurePathOf(missal));
     if (orationOwner) {
       derived = Model.selectWeekdayOrations({
         derived: derived, rubrics: rows[0], year: rows[1], structure: structure,

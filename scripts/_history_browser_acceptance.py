@@ -19,6 +19,7 @@ import urllib.request
 
 from _browser_products import verified_products
 import _artifact_store
+from _gzip_packs import loads_json_or_gz
 from _safe_files import read_file
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -209,9 +210,25 @@ class Browser:
             self.server.server_close()
         if self.fd is not None: os.close(self.fd)
 
+def catalogue_relative_path(data_root):
+    base = Path(data_root) / 'structure/act-history'
+    manifest = base / 'index.json'
+    if manifest.is_file():
+        try:
+            declared = json.loads(manifest.read_bytes()).get('catalogue_path')
+        except (OSError, ValueError, AttributeError):
+            declared = None
+        if isinstance(declared, str) and re.fullmatch(r'[a-z0-9][a-z0-9._/-]*\.json(?:\.gz)?', declared) and '..' not in declared:
+            return declared
+    if (base / 'catalogue.json.gz').is_file():
+        return 'catalogue.json.gz'
+    return 'catalogue.json'
+
+
 def exercise(b,catalogue,raw,plan,source):
     history=catalogue['stage_history']
-    b.check('fresh-served-catalogue',b.fetch('../browse/structure/act-history/catalogue.json')==raw)
+    served_catalogue='../browse/structure/act-history/'+catalogue_relative_path(b.data_root)
+    b.check('fresh-served-catalogue',b.fetch(served_catalogue)==raw)
     pins=source_owner_pins(b.root,catalogue['inputs'])
     b.check('fresh-source-owners',all(p['sha256']==r['sha256'] and p['byte_size']==r['byte_size'] for p,r in zip(pins,catalogue['inputs'])),
             {'file_bytes':sum(p['verification']=='file-bytes' for p in pins),
@@ -280,7 +297,7 @@ def exercise(b,catalogue,raw,plan,source):
         order=b.js('return [...document.querySelectorAll("#timeline-detail .native-text-fold")].map(e=>e.dataset.textBinding)')
         b.check('native-order:'+binding,order==[d['text_binding'] for d in descriptors(stage)],order)
         data=b.fetch('../browse/structure/act-history/'+declaration['projection_path'])
-        payload=json.loads(data)
+        payload=loads_json_or_gz(data)
         b.check('native-source-served:'+binding,data==(b.data_root/'structure/act-history'/declaration['projection_path']).read_bytes())
         b.check('native-lazy:'+binding,b.js('return !document.querySelector(arguments[0]).open&&!document.querySelector(arguments[0]).querySelector(".native-text-body")',selector))
         b.check('native-not-prefetched:'+binding,b.js('return !performance.getEntriesByType("resource").some(e=>e.name.endsWith(arguments[0]))','/structure/act-history/'+declaration['projection_path']))
@@ -319,12 +336,12 @@ def exercise(b,catalogue,raw,plan,source):
         b.key('\ue007')
         b.wait('return document.querySelectorAll(arguments[0])[arguments[1]].querySelectorAll(".held-text").length===2',selector,index)
         data=b.fetch('../browse/structure/act-history/'+row['projection_path'])
-        payload=json.loads(data)
+        payload=loads_json_or_gz(data)
         result=b.js('const e=document.querySelectorAll(arguments[0])[arguments[1]];return {words:[...e.querySelectorAll(".held-text")].map(n=>n.textContent),text:e.textContent,caveat:e.querySelector(".comparison-caveat").textContent}',selector,index)
         b.check('comparison:'+identifier,result['words']==[payload['left']['joined_source_text'],payload['right']['joined_source_text']] and result['caveat']==payload['apparatus_caveat'] and payload['unified_diff'] in result['text'])
         b.check('comparison-source-served:'+identifier,data==(b.data_root/'structure/act-history'/row['projection_path']).read_bytes())
         b.capture('comparison-'+identifier,selector,index)
-    b.check('final-catalogue-stable',b.fetch('../browse/structure/act-history/catalogue.json')==raw and source.read_bytes()==raw)
+    b.check('final-catalogue-stable',b.fetch(served_catalogue)==raw and source.read_bytes()==raw)
     b.check('final-owners-stable',source_owner_pins(b.root,catalogue['inputs'],expected=pins)==pins)
     log=b.call('POST','/log',{'type':'browser'})
     b.save('browser-log',log)
@@ -349,11 +366,11 @@ def main(argv=None, *, examples=()):
         local_url(args.url)
         requested_plan=json.loads(inside(root,args.plan).read_text())
         with verified_products(root,product_ids=['act-history']) as products:
-            verified=products.data_root/'structure/act-history/catalogue.json'
+            verified=products.data_root/'structure/act-history'/catalogue_relative_path(products.data_root)
             source=inside(root,args.catalogue) if args.catalogue else verified
             raw=source.read_bytes()
             if raw!=verified.read_bytes(): raise ValueError('frozen catalogue does not match verified current browser products')
-            catalogue=json.loads(raw)
+            catalogue=loads_json_or_gz(raw)
             plan=validate_plan(requested_plan,catalogue,raw)
             out=owned_output(root,args.out)
             site=inside(root,args.site).resolve() if args.site else None

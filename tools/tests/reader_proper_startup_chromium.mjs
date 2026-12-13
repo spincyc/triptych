@@ -6,6 +6,7 @@ import { spawn } from 'node:child_process';
 import { createServer } from 'node:http';
 import { mkdir, mkdtemp, readFile, rm } from 'node:fs/promises';
 import { extname, resolve, sep } from 'node:path';
+import { gunzipSync, gzipSync } from 'node:zlib';
 
 const ROOT = resolve(process.env.TRIPTYCH_STARTUP_ROOT || resolve(import.meta.dirname, '../..'));
 const OVERLAY = process.env.TRIPTYCH_STARTUP_OVERLAY;
@@ -28,6 +29,11 @@ const server = createServer(async (request, response) => {
       try { body = await readFile(resolve(OVERLAY, relative)); } catch { /* unchanged source */ }
     }
     body ??= await readFile(repositoryPath(ROOT, file));
+    if (corrupt && relative.includes('/propers/mass-packs/roman-1962/')) {
+      const value = JSON.parse(gunzipSync(body).toString('utf8'));
+      for (const row of Object.values(value)) row.generation = '0'.repeat(64);
+      body = gzipSync(Buffer.from(JSON.stringify(value)));
+    }
     if (corrupt && relative.includes('/propers/mass/roman-1962/')) {
       const value = JSON.parse(body.toString());
       value.generation = '0'.repeat(64);
@@ -94,7 +100,8 @@ try {
     assert.equal(result.title,title);
     assert.equal(result.hints.length,total);
     for (const url of result.hints) assert.equal(counts.get(new URL(url).pathname),1,url+' must transfer once');
-    assert.equal(counts.has('/src/web/data/structure/propers/roman-1962.json'),false,
+    assert.equal(counts.has('/src/web/data/structure/propers/roman-1962.json.gz') ||
+      counts.has('/src/web/data/structure/propers/roman-1962.json'),false,
       'a valid bounded Read link retains its selected-Mass path');
     assert.equal(counts.has('/src/web/data/structure/ordinary/roman-1962.json'),false,
       'Read does not warm Ordinary text');
@@ -111,7 +118,8 @@ try {
   const fallback = await navigate('index.html',PROPERS);
   assert.equal(fallback.title,'In Commemoratione Omnium Fidelium Defunctorum');
   assert.equal(fallback.outcome,'ready');
-  assert.equal(counts.get('/src/web/data/structure/propers/roman-1962.json'),1,
+  assert.equal((counts.get('/src/web/data/structure/propers/roman-1962.json.gz') ||
+    counts.get('/src/web/data/structure/propers/roman-1962.json')),1,
     'a hinted Mass with a bad generation must use the validated monolith fallback');
   checks++;
   process.stdout.write(JSON.stringify({status:'pass',checks})+'\n');

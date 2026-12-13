@@ -3,12 +3,19 @@
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
+const zlib = require('node:zlib');
 const [structureDir, calendarDir] = process.argv.slice(2);
 const browser = path.resolve(__dirname, '../../src/web/browser/liturgy');
 const A = require(path.join(browser, 'reader-state-adapters.js'));
 const M = require(path.join(browser, 'assembly-model.js'));
 const C = require(path.join(browser, 'reader-state.js'));
-const read = (root, file) => JSON.parse(fs.readFileSync(path.join(root, file)));
+const read = (root, file) => {
+  let target = path.join(root, file);
+  if (!fs.existsSync(target) && target.endsWith('.json') && fs.existsSync(target + '.gz')) target += '.gz';
+  let raw = fs.readFileSync(target);
+  if (raw.length >= 2 && raw[0] === 0x1f && raw[1] === 0x8b) raw = zlib.gunzipSync(raw);
+  return JSON.parse(raw.toString('utf8'));
+};
 const calendar = 'roman-1962';
 const structure = read(structureDir, 'propers/roman-1962.json');
 const ordinary = read(structureDir, 'ordinary/roman-1962.json');

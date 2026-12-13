@@ -2,13 +2,15 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import vm from 'node:vm';
+import zlib from 'node:zlib';
 import {createRequire} from 'node:module';
 const root=path.resolve(process.argv[2] || path.join(import.meta.dirname,'../..'));
 const require=createRequire(import.meta.url);
 const {browserDataRoot}=require(path.join(root,'tools/tests/_product_data.cjs'));
 const data=process.argv[3] || browserDataRoot(root);
 const core=process.argv[4] || path.join(root,'src/web/browser/shared/browser-core.js');
-const canonical=JSON.parse(fs.readFileSync(path.join(data,'structure/propers/postconciliar.json'))).masses
+const readData=rel=>{let f=path.join(data,rel);if(!fs.existsSync(f)&&f.endsWith('.json')&&fs.existsSync(f+'.gz'))f+='.gz';let b=fs.readFileSync(f);if(b.length>=2&&b[0]===0x1f&&b[1]===0x8b)b=zlib.gunzipSync(b);return JSON.parse(b.toString('utf8'));};
+const canonical=readData('structure/propers/postconciliar.json').masses
  .filter(m=>['advent-december-21','lent-5-thursday'].includes(m.key))
  .map(m=>({mass:m.key,proper:m.propers.find(p=>p.name==='Entrance Antiphon'&&p.form_id==='main')}));
 assert.equal(canonical.length,2);
