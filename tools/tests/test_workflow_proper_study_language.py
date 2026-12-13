@@ -373,8 +373,11 @@ class PreambleLanguageTests(unittest.TestCase):
         for macro in ("tptlabelelement", "tptlabeltextreference", "tptlabelwhatitsays",
                       "tptlabelsense", "tptlabelsynthesis", "tptlabelcitation",
                       "tptlabellocation", "tptlabeldate", "tptlabelpassage",
-                      "tptlabeloccurrenceplace"):
+                      "tptlabeloccurrenceplace", "tptlabelhomily"):
             self.assertIn("\\renewcommand{\\" + macro + "}", spanish)
+        homily = (ROOT / "src/common/propers-homily.tex").read_text(encoding="utf-8")
+        self.assertIn(r"\runninghead{\tptlabelhomily}", homily)
+        self.assertIn(r"\renewcommand{\tptlabelhomily}{Homilía}", spanish)
 
 
 if __name__ == "__main__":
