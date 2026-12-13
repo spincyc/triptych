@@ -1,0 +1,45 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = 'theology-reference-v1'
+
+[document.main]
+pdftitle = 'Los siete sacramentos'
+pdfsubject = 'Teología sacramental en la Escritura, los Padres y santo Tomás de Aquino'
+title = 'Los siete sacramentos'
+subtitle = 'Palabras visibles del Verbo hecho carne'
+kind-line = 'Tratado de teología sacramental a la luz de la Escritura, los Padres de la Iglesia y santo Tomás de Aquino'
+note = 'Con un cuadro comparativo, un glosario, una guía de la iniciación en las veinticuatro Iglesias católicas y siete fichas de consulta.'
+tocdepth = '2'
+emergencystretch = '2em'
+contents-style = '\small'
+headings = 'standard'
+body = [
+  'sections/10-initiation-introduction',
+  'sections/11-baptism',
+  'sections/12-confirmation',
+  'sections/13-eucharist',
+  'sections/20-healing-introduction',
+  'sections/21-penance',
+  'sections/22-anointing',
+  'sections/30-communion-introduction',
+  'sections/31-orders',
+  'sections/32-matrimony',
+  'sections/40-synthesis',
+  { source = 'sections/90-references', roles = ['references'] },
+  '\clearpage',
+]
+appendix = [
+  { source = 'sections/91-scope-terms-qualifications', roles = ['scope-appendix'] },
+  'fragments/full-matrix',
+  { source = 'sections/14-churches-initiation', roles = ['exposition'] },
+  'summaries/baptism',
+  'summaries/confirmation',
+  'summaries/eucharist',
+  'summaries/penance',
+  'summaries/anointing',
+  'summaries/orders',
+  'summaries/matrimony',
+]
