@@ -2,12 +2,12 @@
 
 **Registry scope:** postconciliar Roman Rite, celebrated in Spanish; dioceses of the United States of America
 **Registry established:** 2026-12-12
-**Specific additions:** none yet. Each target is added, disposed and dated by the run that resolves it, as under the English edition-locale.
+**Specific additions:** `PC-S01-B`, disposed and dated 2026-12-12, with its shared formulary owner `temporal/shared/formularies/pc-s01-first-sunday-of-advent/`. Each target is added, disposed and dated by the run that resolves it, as under the English edition-locale.
 **Provider:** Anthropic Claude
 
 This non-publishable directory records how this edition-locale adopts and resolves [the stable postconciliar proper registry](../../../../../../../../guidance/liturgy/postconciliar-propers-registry.md). Guide architecture remains in [the postconciliar proper profile](../../../../../../../../guidance/liturgy/postconciliar-propers.md). This edition record adopts the stable registry's keys, slugs, canonical order and counts without alteration; it adds no key and infers none. Slugs stay in English.
 
-The maintainer opened this edition-locale on 2026-12-12 for the Spanish editions of two of Claude's leaves under [the English edition-locale](../../../roman-missal-third-edition-en-us-2011/propers/registry/README.md); [the production plan](../../../../../../../../guidance/liturgy/propers-production-plan.md) holds the authorization and its terms. Each Spanish leaf may read its English counterpart's research records as leads, each re-verified. It imports nothing from that edition-locale: the shared Missal formulary owners named in these records live under this edition-locale's own `temporal/shared/` tree. None has been opened yet; each is opened at the stable registry's fixed path by the run that first consumes it.
+The maintainer opened this edition-locale on 2026-12-12 for the Spanish editions of two of Claude's leaves under [the English edition-locale](../../../roman-missal-third-edition-en-us-2011/propers/registry/README.md); [the production plan](../../../../../../../../guidance/liturgy/propers-production-plan.md) holds the authorization and its terms. Each Spanish leaf may read its English counterpart's research records as leads, each re-verified. It imports nothing from that edition-locale: the shared Missal formulary owners named in these records live under this edition-locale's own `temporal/shared/` tree. Each is opened at the stable registry's fixed path by the run that first consumes it; the first, for `PC-S01`, was opened on 2026-12-12.
 
 ## Edition identity
 
@@ -27,8 +27,8 @@ A reader-facing Spanish name is the title of the day in the calendar's *Títulos
 
 ## Records
 
-- [Formula dispositions](formula-dispositions.md) records which stable-registry targets this edition has evaluated; at establishment, none.
-- [2026 occurrences](occurrences-2026.md) records dated national-calendar results for the targets that have publication leaves; at establishment, none.
+- [Formula dispositions](formula-dispositions.md) records which stable-registry targets this edition has evaluated; at establishment none, and `PC-S01-B` since 2026-12-12.
+- [2026 occurrences](occurrences-2026.md) records dated national-calendar results for the targets that have publication leaves; at establishment none, and `PC-S01-B` (29 November 2026) since 2026-12-12.
 
 A target absent from these records is **unassessed**, which is not the same as `not-present-in-edition`. No collection-completeness claim follows from the leaves that exist. These records do not replace a leaf manifest, a leaf composition audit, a shared formulary audit, or a research scope.
 
