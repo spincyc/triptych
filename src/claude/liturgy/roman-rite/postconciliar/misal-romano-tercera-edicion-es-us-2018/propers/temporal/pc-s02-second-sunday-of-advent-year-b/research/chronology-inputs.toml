@@ -1,0 +1,126 @@
+# Appointment-query input for tools/tpt proper-chronology. It carries citations
+# and ownership only. It authors no date and is not a chronology source.
+# Written on 2026-12-12 by the research stage (iteration 0) of proper-study run
+# d021b7e0f3afa090. Citations are those of research/context.md (the Ordo
+# lectionum Missae no. 5 and the es-US owner's formulary); Missal elements are
+# owned by the es-US Second Sunday of Advent shared owner, Lectionary elements
+# by this leaf. The printed refs here are the chronology tool's citation form;
+# the documents print the Spanish liturgical style of research/context.md.
+#
+# - Entrance antiphon: the Missal's own locator, Cf. Is 30, 19.30, with Cf.,
+#   so the relationship is adaptation (owner finding 4). Its gladness of heart
+#   answers to 30:29, which the Missal does not cite: entered as an identified
+#   basis. Isaiah's numbers agree in the Nova Vulgata and the Clementine.
+# - Responsorial psalm: the Ordo's Vulgate numbering, Ps 84, 9ab-10. 11-12.
+#   13-14, with the response v. 8; the Hebrew is Psalm 85 with the same verse
+#   numbers. The Mexican Leccionario's printed locator is unread (scope.md
+#   section 6).
+# - Acclamation: Luke 3:4, 6, printed without Cf. in the Ordo (no. 4, taken by
+#   reference at no. 5). Keyed acclamation, so the Gospel-pericope rule gives
+#   it no row; it still receives a narrated-event row (John preaches at the
+#   Jordan), because the shared corpus binds that event to Luke 3:1-6 as well
+#   as Mark 1:1-8 (scope.md section 9; propers/verified.md, Chronology).
+# - Communion antiphon: printed Bar 5, 5; 4, 36 without Cf., but recast (owner
+#   finding 4; scope.md section 2), so the relationship is adaptation while the
+#   printed ref keeps the witness's form.
+# - Collect, Prayer over the Offerings, Preface, Prayer after Communion and
+#   solemn blessing: composed texts with no scriptural locator.
+schema = 1
+record_type = "proper-chronology-inputs"
+document = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b"
+calendar = "postconciliar"
+formula = "PC-S02-B"
+shared_owner = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s02-second-sunday-of-advent/propers/verified.md"
+
+[[elements]]
+key = "entrance-antiphon"
+name = "Antífona de entrada"
+owner = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s02-second-sunday-of-advent/propers/verified.md"
+citations = [
+  { ref = "Cf. Isaiah 30:19, 30", citation = "Isaiah 30:19, 30", system = "vulgate", kind = "adaptation" },
+  { ref = "Isaiah 30:29", citation = "Isaiah 30:29", system = "vulgate", kind = "identified-basis" },
+]
+
+[[elements]]
+key = "collect"
+name = "Oración colecta"
+owner = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s02-second-sunday-of-advent/propers/verified.md"
+citations = []
+non_scriptural_reason = "Composed oration with no scriptural locator. Its people hastening to meet the Son recall the hastening of 2 Peter 3:12 only by an editor's comparison; no verse is its source."
+
+[[elements]]
+key = "first-reading"
+name = "Primera lectura"
+owner = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/propers/verified.md"
+citations = [
+  { ref = "Isaiah 40:1-5, 9-11", citation = "Isaiah 40:1-5, 9-11", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "responsorial-psalm"
+name = "Salmo responsorial"
+owner = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/propers/verified.md"
+citations = [
+  { ref = "Psalm 84:9ab-10, 11-12, 13-14", citation = "Psalm 84:9ab-10, 11-12, 13-14", system = "vulgate", kind = "appointed" },
+  { ref = "Psalm 84:8", citation = "Psalm 84:8", system = "vulgate", kind = "response" },
+]
+
+[[elements]]
+key = "second-reading"
+name = "Segunda lectura"
+owner = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/propers/verified.md"
+citations = [
+  { ref = "2 Peter 3:8-14", citation = "2 Peter 3:8-14", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "acclamation"
+name = "Aclamación antes del Evangelio"
+owner = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/propers/verified.md"
+citations = [
+  { ref = "Luke 3:4, 6", citation = "Luke 3:4, 6", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "gospel"
+name = "Evangelio"
+owner = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/propers/verified.md"
+citations = [
+  { ref = "Mark 1:1-8", citation = "Mark 1:1-8", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "prayer-over-offerings"
+name = "Oración sobre las ofrendas"
+owner = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s02-second-sunday-of-advent/propers/verified.md"
+citations = []
+non_scriptural_reason = "Composed oration with no scriptural locator, repeated on the Advent weekdays (owner finding 3)."
+
+[[elements]]
+key = "preface"
+name = "Prefacio"
+owner = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s02-second-sunday-of-advent/propers/verified.md"
+citations = []
+non_scriptural_reason = "Preface I of Advent, De duobus adventibus Christi: a composed text with no scriptural locator."
+
+[[elements]]
+key = "communion-antiphon"
+name = "Antífona de la Comunión"
+owner = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s02-second-sunday-of-advent/propers/verified.md"
+citations = [
+  { ref = "Baruch 5:5; 4:36", citation = "Baruch 5:5; 4:36", system = "vulgate", kind = "adaptation" },
+]
+
+[[elements]]
+key = "prayer-after-communion"
+name = "Oración después de la Comunión"
+owner = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s02-second-sunday-of-advent/propers/verified.md"
+citations = []
+non_scriptural_reason = "Composed oration with no scriptural locator."
+
+[[elements]]
+key = "solemn-blessing"
+name = "Bendición solemne"
+owner = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s02-second-sunday-of-advent/propers/verified.md"
+citations = []
+non_scriptural_reason = "The Advent solemn blessing, a composed text with no scriptural locator."

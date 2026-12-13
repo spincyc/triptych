@@ -1,0 +1,152 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b"
+provider = "claude"
+run_id = "d021b7e0f3afa090"
+workflow = "proper-study"
+workflow_version = 22
+stage = "study-review"
+iteration = 4
+disposition = "CHANGES_REQUIRED"
+standing = 1
+accepted_count = 1
+advisory_count = 4
+observation_count = 4
+
+[[stages]]
+stage = "research-review"
+iteration = 2
+disposition = "PASS"
+run_id = "d021b7e0f3afa090"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 1
+advisory_count = 1
+observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 4
+disposition = "CHANGES_REQUIRED"
+run_id = "d021b7e0f3afa090"
+workflow = "proper-study"
+workflow_version = 22
+standing = 1
+accepted_count = 0
+advisory_count = 3
+observation_count = 4
+
+[[findings]]
+stage = "study-review"
+id = "STU-027"
+severity = "blocking"
+location = "sections/20-la-voz.tex L16-18, L70-71, L118-120, L146, L169, L201-202, L218, L239-241; sections/40-la-paciencia.tex L97-98, L117"
+problem = "Through section 20, the study poses a question of its own and then has a Father 'answer' it. Twice it gives a Father a question he does not ask. editorial.md ('A text does what texts do') says: a Father 'says, preaches, writes, asks or prays', and «'Answer' is for someone answering a question actually put». 'Let emphasis come from content' rules out a 'question answered in the next breath'. 'Write to the reader with gravity and wonder' records that the maintainer named 'answers' among phrases 'inhuman in their artificiality'. The earlier STU-005 repair took «responde» away from liturgical texts but did not reach the Fathers. Instances: (1) 20 L16-18: «San Gregorio … se pregunta por qué el Bautista se llama a sí mismo voz, y responde desde la experiencia ordinaria de hablar». In Hom. 7, 2 Gregory asks no such question; he states «Joannes ergo vocem se esse asserit, quia Verbum praecedit». (2) 20 L70-71: «¿Qué camino pueden abrir unos hombres a Dios? San Gregorio responde que el camino va hacia el corazón». The question is the study's, and a Father answers it in the next breath. (3) 20 L118-120: Augustine «se preguntó qué justicia es esa. Responde que…». En. in Ps. 84, 16 asks nothing; it says «Justitia illa est quae est in confessione peccatorum». (4) 20 L146: «San Gregorio responde a la pregunta con precisión». The question at L140-145 is the study's, and «con precisión» is a verdict on the Father. (5) 20 L169: «La respuesta de Gregorio y la de Ambrosio coinciden». (6) 20 L201-202: «¿Quién hace ese trabajo? Los Padres dan dos respuestas que no se excluyen». Again a question of the study's, answered in the next breath. (7) 20 L218: «San Cirilo de Alejandría da la otra respuesta». (8) 20 L239-241: «las dos respuestas no se excluyen», which also restates L202. In section 40: (9) L97-98: «¿dónde queda la paciencia de que habla Pedro? San Gregorio responde en su homilía sobre Lucas», although Hom. 20, 10 does not take up Peter; (10) L117: «La respuesta de los dos Padres a la dificultad coincide con la de Pedro». Not counted, because the question was actually put: 20 L14 and L159 (Jn 1, 22; Lc 3, 15); 30 L81 (Cyril raises the Nahum objection himself); 40 L3-4, L10-14 and L36, and 10 L136-138 (2 Peter answers the scoffers). Eight instances in one section make this a recurring register pattern."
+required_result = "No Father is said to answer a question he did not hear, or to ask one he did not ask. Where the study raises a question, the paragraph works through it in plain statements of what each Father says. The study's own comparisons are stated once, as the study's. Suggested rewrites: (1) 20 L16-18: «San Gregorio, predicando sobre el texto de Juan, explica por qué el Bautista se llama a sí mismo voz, y lo explica con lo que todos saben del hablar.» (2) 20 L70-71: «En Marcos, la misma orden la da Juan a quienes acuden al Jordán. Para san Gregorio, ese camino va hacia el corazón.» (3) 20 L118-120: «San Agustín lo predicó con el texto de los Setenta, Iustitia ante eum praeibit, «la justicia irá delante de él». Para él, esa justicia es la primera justicia del hombre: castigarse a sí mismo por el mal que ha hecho, es decir, confesar los pecados.» (4) 20 L146: «Según san Gregorio, que comenta la misma frase en Lucas, Juan no solo predicó un bautismo de penitencia…» (5) 20 L169: «Gregorio y Ambrosio coinciden en lo esencial:» (6) 20 L201-204: delete «¿Quién hace ese trabajo? Los Padres dan dos respuestas que no se excluyen.» and open with «San Gregorio y san Jerónimo ven ese trabajo cumplido en los oyentes cuando se les predica.» (7) 20 L218: «Para san Cirilo de Alejandría, en cambio, el camino quedó allanado porque Cristo lo allanó.» (8) 20 L240: «…las dos lecturas no se excluyen.» (9) 40 L98: «San Gregorio, en su homilía sobre Lucas, explica qué son el árbol y el hacha.» (10) 40 L117: «Así leídos, los dos Padres hablan, como Pedro, de un plazo concedido que tiene término, como lo tiene el año que pide el viñador de la parábola.» The next reviewer should check each rewritten sentence's attribution against its source, so that no inference of the study's moves into a Father's mouth."
+repair_target = "study"
+
+[[accepted]]
+stage = "research-review"
+id = "RES-009"
+severity = "accepted"
+location = "propers/verified.md, table 'What this stage checked, and what it relied on', row 'Spanish study text' (and the header's 'Collated: 2026-12-12'); research/source-bindings.toml bindings 77 and 78 (loci and context) and binding 31 (the sentence on the translator's notes)"
+problem = "Some bookkeeping was not brought up to date after the iteration-2 re-read. verified.md still says the Torres Amat verse files were checked against six leaves fetched on 12 December, but its finding 6 now rests on the nine leaves read on 13 December (scope.md section 6). Binding 77 (leaf AI159 0339) has loci ['2Pet.3.8'] and a context that names only the translator's note, although the leaf was read on 13 December for the italics of 2 Pet 3:8-10. Binding 78 (leaf AI159 0342) says the italics of 'vv. 11-15' were checked, although the 13 December reading covered the continuation of v. 10 through v. 14. Binding 31 says that the translator's notes to 2 Peter 3:10 and 3:14 are reported in scope.md, but section 3.5 reports only the notes on vv. 8 and 15. The leaves print note 11 on v. 10 and note 1 on v. 14. None of this changes an inventory, a quotation or a claim, and the complete inventory and the list of leaves read stand correctly in renderings.toml and scope.md section 6."
+required_result = "If the research is reopened for another reason: name the nine leaves read on 13 December in verified.md's 'Spanish study text' row; widen bindings 77 and 78 to the verses read for italics (2Pet.3.8-10 on leaf 0339 and 2Pet.3.10-14 on leaf 0342) and re-pin their dispositions; and either report the notes on 2 Pet 3:10 and 3:14 in scope.md section 3.5 or drop them from binding 31's sentence."
+accepted_because = "These are internal research records that no reader sees. The authoritative inventory and leaf list are correct in renderings.toml and scope.md section 6. Changing the two binding contexts would re-pin their dispositions and send source registration round again, only to align statements that mislead no author."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-008"
+severity = "advisory"
+location = "research/renderings.toml key ta-is-40-9-11 (notes); research/source-bindings.toml binding 31 (context: 'every verse used agrees with the scan'); research/scope.md section 2, row 'Is 40:10'; the edition's scan-collation record (artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-collation-6fcf70b4), row Is.40.10, outcome 'agrees'"
+problem = "On leaf AI158 0196 (printed p. 314; re-fetched, SHA-256 47d36ada… matches), Isaias 40:10 is printed «Hé aquí que viene el Señor vuestro Dios con infinito poder», and «que» is in roman type, so it is the translator's text, not an addition. The tracked verse text (verse-text-27-isaias-9713dff8, the source_id of ta-is-40-9-11) reads «Hé aquí viene el Señor vuestro Dios …», without «que». The scan-collation row Is.40.10 records 'agrees', binding 31 says that every verse used agrees with the scan, and the ta-is-40-9-11 note, which now inventories this verse's italics, does not mention the omission. An author who quotes v. 10 from the transcription and marks the five italic additions as the note instructs would print a sentence one word short of the 1884 print. The sense is unchanged. Every other keyed verse was compared word for word with its leaf and agrees: Is 30:18-19 and 29-30, Is 40:1-5, 9 and 11, Sal 84:8-14, 2 Pe 3:8-14, Mc 1:1-8, Lc 3:4-6, and Bar 4:36 and 5:5."
+required_result = "Add to the ta-is-40-9-11 note that the transcription omits «que» at v. 10 and that a quotation follows the print («Hé aquí que viene el Señor …»). Narrow binding 31's 'every verse used agrees' to name this exception. Through source registration, record the reading in the edition's scan-corrections table (Is.40.10, AI158 0196, transcription «Hé aquí viene», printed «Hé aquí que viene») and set that collation row's outcome to 'differs'. If the research is not reopened, the study author should quote v. 10 in the printed form."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-028"
+severity = "advisory"
+location = "sections/30-el-consuelo.tex L150-152"
+problem = "The sentence says that for Cyril «las ovejas recién paridas» are the believers who come from Israel. Cyril reads the Septuagint of Is 40, 11, «τὰς ἐν γαστρὶ ἐχούσας», ewes with young, not ewes that have just given birth. He explains them as «τοὺς ἤδη τὸν ἐπ᾽ αὐτῷ λόγον ὠδίνοντας, ὡς ἀπό γε τῶν νομικῶν διδαγμάτων, προφητικῶν κηρυγμάτων»: those already in labour with the word about Christ from the teaching of the Law and the preaching of the prophets (In Is. III, 4, 22; PG 70; bound passage 3.4.22). «Recién paridas» is Torres Amat's rendering of the Vulgate's fetas (05 L94). The sentence therefore pins Cyril's reading to the wrong image and drops his reason, which is what makes the reading intelligible. research/scope.md L167 has it right ('the ewes with young the believers from Israel'). The identification with Israel is right, and the slip is isolated."
+required_result = "Cyril's image and reason are given as he gives them. Rewrite: «Cirilo, que lee en los Setenta «las que están preñadas», los entiende de otro modo, pero en la misma dirección: los corderos son los gentiles recién nacidos a la fe, y las ovejas preñadas, los creyentes venidos de Israel, que por la Ley y los profetas llevaban ya dentro la palabra sobre Cristo.»"
+
+[[advisories]]
+stage = "study-review"
+id = "STU-029"
+severity = "advisory"
+location = "sections/20-la-voz.tex L31; sections/30-el-consuelo.tex L209; sections/40-la-paciencia.tex L56-58"
+problem = "Three paragraphs end on an asserted-significance or maxim closer instead of the plain point, one in each section (editorial.md, 'Say it once' and the list of closers named in the review criteria). 20 L31: «Con esto Gregorio da a Juan un oficio exacto.» passes a verdict on an argument that has just been laid out. 30 L209: «Isaías anuncia una buena noticia, y Marcos dice dónde empieza.» is a balanced antithesis that ends the subsection on a phrase rather than on the fact it rests on. 40 L56-58: «La pregunta de los burladores queda invertida: lo que ellos tomaban como prueba de que la promesa había fallado es, en la carta, prueba de que Dios quiere salvar.» is a paradox closer that restates Bede and Torres Amat, just given. With one instance per section this stays advisory."
+required_result = "Each paragraph ends on its content. Rewrites: at 20 L31, delete the sentence and begin «San Ambrosio, comentando el paso paralelo de Lucas, pone la voz y la Palabra en orden de rango.» At 30 L209: «…así traduce también Torres Amat («oh tú que evangelizas á Jerusalem»), y el nombre que Marcos da a su libro, Evangelio, es de la misma raíz.» At 40 L56-58, delete the sentence."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-030"
+severity = "advisory"
+location = "sections/30-el-consuelo.tex (second interpretation): L29-48, L205-209, anagogical sense L232-233"
+problem = "The second interpretation uses the second reading only in one clause of its anagogical sense («cielos nuevos y tierra nueva, donde habita la justicia (2 Pe 3, 13)»). It never brings in the Gospel's promise of the one who will baptize with the Holy Spirit (Mc 1, 8), although its own thread is the Spirit as Consoler dwelling in the faithful (Jerome and Cyril, L29-44). research/interpretations.md, in this reading's element table, assigns 2 Pe 3, 13 as 'the comfort's last horizon' (Bede on 3:13) and Mc 1, 8 as 'the comfort's giver' (Bede on 1:8). Bede on 3:13 is in PL 93.82D-83A (IA OCR, normalized): «Justitia habitat in futuro saeculo, quia tunc cuique fidelium pro modo sui certaminis reddetur corona justitiae, quod in hac vita nequaquam fieri potest». Both elements are present, and the Gospel is used through Gregory's solace (L44-48) and the evangelizas paragraph, so the reading engages the formulary, but thinly. Advisory."
+required_result = "The second interpretation gives the second reading and Mc 1, 8 a sentence each where its argument uses them. For example, after L44: «Juan, en el Evangelio, anuncia al que bautizará con el Espíritu Santo (Mc 1, 8); leído junto a Jerónimo y Cirilo, el Consolador que habita en los fieles es don del que viene detrás de Juan.» And in the shepherd or nations paragraph: «La segunda lectura pone el término de ese consuelo: cielos nuevos y tierra nueva, en los que habita la justicia (2 Pe 3, 13); Beda explica que allí cada fiel recibirá la corona de justicia según su combate, lo que en esta vida no se cumple.»"
+
+[[observations]]
+stage = "study-review"
+location = "sections/30-el-consuelo.tex L50-100; sections/20-la-voz.tex L138-152; sections/40-la-paciencia.tex L10-58"
+note = "Consequential-difficulty test. Is 40, 2, the 'double' (30 L50-100), checked at three loci: Jerome, In Is. XI on 40, 1-2 (bound 11.40.1: Lc 12, 47; «Nec idem est solvi peccata atque dimitti»; the paralytic; «purgata … per poenas»); Cyril, In Is. III, 4, 19 (he raises Nah 1, 9 himself and answers with the father who thinks even moderate correction excessive; Ps 102, 8. 10); Aquinas, Parma 14, c. 40 (culpa against poena; «Sed contra. Nahum i … duplicia … quantum ad poenam corporis et animae»). Each inference is reported accurately, and the prose teaches the question and makes the answers intelligible: pass. Mc 1, 4 against Gregory, Hom. 20, 2 («baptismum quod peccata solveret, quia dare non poterat, praedicabat … umbra veritatis»): accurate and intelligible, pass. The delay of 2 Pe 3, 8-9 against Bede, PL 93.81B-D (OCR): the rejected thousand-year judgment day, «in cognitione divinae virtutis … aequaliter constant», «Qui ergo omnia novit tempora … ut electorum prius summa … adimpleatur», and Ap 6, 11: accurate, pass."
+
+[[observations]]
+stage = "study-review"
+location = "sections/10-cada-texto.tex L126-129; research/scope.md L176"
+note = "Augustine's lemma is printed «Audiam quid loquetur in me». The artifact (En. in Ps. 84, 10, Wikisource part 9 Latin text) opens and closes the section with «loquetur», with one «loquitur» in between, so the study is right. The scope.md row for 84.10 gives «loquatur», a slip in a research record that no reader sees. Not a finding."
+
+[[observations]]
+stage = "study-review"
+location = "research/scope.md L236"
+note = "Carried from iteration 3. The research table still records Theodoret on Bar 5, 7 as 'the levelled mountains are the nations that bore no fruit of godliness'. The study no longer uses that reading (STU-023 repaired). If the research is reopened, the row should read: mountains = the Babylonians overthrown; the fruitless nations = the woods of v. 8, which escorted Israel home. The bound transcription 105.3 is damaged at exactly this point."
+
+[[observations]]
+stage = "study-review"
+location = "sections/30-el-consuelo.tex L108, L167"
+note = "Carried from iteration 3. Typography: inside spanishwitness block quotations, the quoted scriptural words use “ ”. In a display quotation the inner quotation is first-level, and Spanish usage would put it in « ». Minor; not a finding."
