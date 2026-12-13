@@ -804,6 +804,62 @@ supersedes the 1,363 words recorded above for the iteration 0 text.
 - `tools/tpt document-types refresh --check`: current.
 - Content preflight, homily edition and the whole leaf: passed.
 
+## Author-study, proper-study v22, run `a376c3d1b764965d`, iteration 6
+
+Reentry after the artifact gates (iteration 0) found the study and synthesis
+review seals stale. A change to the shared print templates alone had caused
+it: `common/propers-format` gained a running-head label for the homily
+(`\tptlabelhomily`), `common/propers-language-es-us` set it to «Homilía», and
+the homily-only `common/propers-homily` used it. The stage carried the stale
+study review as its one finding and made no text change. The study loads the
+first two templates but neither its entrypoint nor any of its sections uses
+that label or the running head, so its output, content and anchors are as
+reviewed. No section, research record, rendering, binding, manifest or
+generation record was edited. This record was sealed to that stage, which
+did not write this section: it was added afterwards, at installation, from
+the stage's own report, and it changes nothing in the study.
+
+### Checks run at this stage
+
+- `tools/tpt document-types refresh --check`: current.
+- `scripts/_proper_study.py check --phase content` with presentation,
+  format, authority, orientation and orientation-v4 requirements: passed.
+- Content preflight, every check (among them `spanish-verb-forms`,
+  `english-leakage`, `citation-format`, `quotation-sources` and
+  `provenance-matches-run` with this run's header): passed.
+- Web-edition probe of the study: passed.
+
+Study review iteration 5 then reviewed the unchanged study under the current
+templates and passed it, with three advisories (STU-032, STU-034, STU-035).
+
+## Derive-synthesis, iteration 3
+
+### Scope
+
+Reentry on the same stale seal, after study review iteration 5. The stage
+made no text change. `synthesis.tex` loads `common/propers-format` and
+`common/propers-language-es-us`, in the order the renewal needs, and never
+loads `common/propers-homily`, so the new label leaves the concise study's
+source, rendering and labels as they were. Its files
+(`sections/concise/01-inventario`, `02-panorama`, `04-temas`,
+`10-comentario`, `90-aparato`, `synthesis.tex`, the generated page 2 and the
+synthesis table of `publication.toml`) were unchanged since synthesis review
+iteration 2. No file was written; the standing advisories SYN-011 and SYN-012
+were not acted on. This section was added afterwards, at installation, from
+the stage's own report.
+
+### Checks run at this stage
+
+- `tools/tpt document-types refresh --check`: current.
+- Content preflight, synthesis edition, every check (and
+  `provenance-matches-run` with this run's header): passed.
+- `check-proper-components --phase content --edition synthesis` and
+  `check-generation-metadata`: passed.
+- No print proof was made.
+
+Synthesis review iteration 3 then reviewed the unchanged concise study and
+passed it, with four advisories (SYN-301 to SYN-304).
+
 ## Derive-homily, iteration 2
 
 ### Scope
@@ -960,3 +1016,97 @@ recorded for iteration 2.
   pueblo…») describe Jerome's petition on Is 64, 7 (Vulgate) as put in the
   people's mouth, where Jerome gives it to «nos», those who call on the name
   (HOM-013). Both studies are sealed to this stage and were not edited.
+
+## Reviews and gates recorded by the engine
+
+These are the engine's results for run `a376c3d1b764965d` when installation began. Each SHA-256
+was computed again from the result file submitted for that packet. The terminal publication gates
+had not run. The run's status lists every gate transition: the scope gate and every research,
+synthesis and homily preflight passed; study preflight 0 failed (the component contract's Spanish
+sense labels, repaired at author-study iteration 1) and every later study preflight passed;
+artifact gates 0 failed and returned the run to author-study, and artifact gates 1 passed.
+
+| Stage, iteration | Result | Findings and observations | Result SHA-256 |
+| --- | --- | --- | --- |
+| research-review 0 | CHANGES_REQUIRED | blocking RES-001 to RES-003; advisory RES-004 to RES-006; 5 observations | `618dead5668f3b110a7306a7766120d4f436a55d5ac0624f61b5555e0d117d92` |
+| research-review 1 | CHANGES_REQUIRED | blocking RES-007, RES-008; advisory RES-009; 4 observations | `9ac288438261969a20e8c3cc10c1ad27bc9c0a585c29eadd4fbeea1e097623a0` |
+| research-review 2 | PASS | advisory RES-010; 3 observations | `540de8e5b96e35d27c5b9f027ca2c27f82877011a3889e8d18a762c7e018f25b` |
+| study-review 0 | CHANGES_REQUIRED | blocking STU-001 to STU-005; advisory STU-006 to STU-013; 3 observations | `667bd1bab68b079e0d1b79efddda019425f99aedb93e187e7bdca98104821638` |
+| study-review 1 | CHANGES_REQUIRED | blocking STU-014, STU-015; advisory STU-016 to STU-019; 1 observation | `edcd86a1a48a3cf8b6d475e029e91492cb9df09fbf8c8c662b6e25f77868bde9` |
+| study-review 2 | CHANGES_REQUIRED | blocking STU-020; advisory STU-021 to STU-026; 3 observations | `376f5730d633a862865323f3f084393637a923c1642766a59d641bc050d2e0b8` |
+| study-review 3 | PASS | advisory STU-027 to STU-031; 8 observations | `b64719cdf2a723b76abf93234f35510aac09c1eab3a1b7ae6bb88d7ecf86f856` |
+| synthesis-review 0 | CHANGES_REQUIRED | blocking SYN-001; advisory SYN-002 to SYN-005; 1 observation | `8a6ebe957b9fcb7f9151a03c85004fc9309d85b4397bccd9eb83526eaa826ead` |
+| synthesis-review 1 | CHANGES_REQUIRED | blocking SYN-007 (routed to the study); advisory SYN-006, SYN-008 to SYN-010; 3 observations | `116d3cc5e6b419a71f6e9c152e19045d75b368fcd7ab46ef551f2613870e25b6` |
+| study-review 4 | PASS | advisory STU-032, STU-033; 6 observations | `989ecda99edbfc368c0a49fe6b2849874353f2f7fe342662015893c1e231eaff` |
+| synthesis-review 2 | PASS | advisory SYN-011, SYN-012; 4 observations | `aa03415cf06b1f3748ceab5ed27ca6e9796533f834aad974c301259b2063d4a6` |
+| homily-review 0 | CHANGES_REQUIRED | blocking HOM-001; advisory HOM-002 to HOM-008 | `6f10942b027c17f77bf745f4af662cb58f895071a78d1310211611d5bfb66d30` |
+| homily-review 1 | PASS | advisory HOM-001 to HOM-005 (ids reused by that review); 1 observation | `9e041c0e4095e33b013d653e68a35cfda60158064f95c80cd5ecc923b821e326` |
+| study-review 5 | PASS | advisory STU-032, STU-034, STU-035; 6 observations | `cd172492da1ab4e93ff42eb77d418b440d82f44d01ff2d7e7c8cb8066a79ee24` |
+| synthesis-review 3 | PASS | advisory SYN-301 to SYN-304; 2 observations | `b4f455f247c73bdf62e4f50ecfd2111187eec56fd4184a879323cc5f1bc1f511` |
+| homily-review 2 | CHANGES_REQUIRED | blocking HOM-010; advisory HOM-011 to HOM-013; 2 observations | `b9f7d19bc8dff025b2daab8279bfeebb86246d47bd35a76b90e49e693e65e846` |
+| homily-review 3 | PASS | advisory HOM-014; 1 observation | `21e44bdb0a58587d63d13b1d7cba9d982221c5f2429cee6d45d34dcac8e96fe5` |
+| generate-web 0 | PASS | none | `d555b5287d62672754be5e959d0ffcbe9d4591c5bfb3359afacb02740750cedf` |
+| web-review 0 | PASS | advisory WEB-001; 3 observations | `5a8ae8d20724981970a192839fffa24491642fff08eeaea1b7b2ea8d14446de0` |
+
+Study reviews 4 and 5, synthesis review 3 and homily reviews 2 and 3 followed the run's two
+returns to author-study: on SYN-007, and after artifact gates 0. Two of the web review's
+observations concern the shared chronology generator (the Isaiah row's unlabelled Vulgate
+numbering and the Psalm 79 setting's cross-reference to an entry without one). The advisories and
+observations of the passing reviews are in `evaluations/blocking-findings-v1.toml`.
+
+## Install-publication, iteration 0
+
+Recorded 13 December 2026 in the same run by a fresh Claude Code harness subagent (dispatched
+reasoning effort high). No finding was forwarded. No prose, evidence record, component manifest or
+entrypoint was changed.
+
+- **Review closure.** The research, study, synthesis, homily and web seals were computed again with
+  the pipeline's own commands. No input of the research, study, synthesis or homily seal has
+  changed since the leaf checkpoint. The web seal also covers five files of the site's web tooling
+  (`Makefile`, `tools/web-edition`, `scripts/_publication_reader.py`, `scripts/_site_chrome.py`,
+  `scripts/_site_parity.py`) that the language-switch and Spanish-notice commits after the
+  checkpoint changed; the conversion they produce is unchanged (below). The publication gates verify
+  each seal against the accepted review.
+- **Web conversion.** A new conversion of the study is byte-identical to the reviewed one, SHA-256
+  `c9736e0088f7c7625a9c800131fae6c6a8841813680cc189aa9489c2b1429acd`.
+- **Release records.** One for each output (study, `-synthesis`, `-homily`), status `alpha`, under the
+  standing `perpetual-public-repository-2026` authorization. Each derives its catalog,
+  `es/library/novus-ordo-liturgy.md`, from its edition-locale.
+- **Catalog.** The Claude cell of the First Sunday of Advent row in `es/library/novus-ordo-liturgy.md`
+  now reads «Año B: Estudio completo · Síntesis · Homilía», linking the three Spanish web readers in
+  place of the planned tag and the link to the English edition, and the page carries this
+  provider's marker. No PDF is linked. The other providers' cells and the English catalog are
+  unchanged. The link to the English edition went with the planned tag because the site's
+  language-parity check accepts a link to another language's edition only beside that tag.
+- **Web inspection.** `web-edition.toml` records web-review 0 as the study reader's inspection. The
+  synthesis and homily readers are converter-verified only.
+- **Checks.** The publication-phase source check with every presentation contract and the
+  conversion check of the three readers pass.
+- **The refusal.** The first attempt closed this record before the source inventory, the browser
+  products and the release bindings were to be refreshed, because the leaf's files are inputs to
+  them. The inventory tool then refused the Claude inventory refresh: it held the recorded es-US
+  edition-proper owner, whose two roots are the edition's existing directories, to the owner's full
+  four-root definition. Installation stopped there, with nothing refreshed.
+- **The first fix.** The inventory tool was then corrected so that a refresh admits a later
+  locale's first shared root; the five review seals were the same before and after the correction.
+  A second fresh Claude Code harness subagent (dispatched reasoning effort high) resumed this
+  iteration. It checked the writes above against the packet and the owning tools and kept them, and
+  added the sections for author-study iteration 6 and derive-synthesis iteration 3 above from those
+  stages' own reports. It then refreshed the Claude source inventory, recorded the browser products
+  from two cold builds, and re-recorded the release bindings for this installation's paths alone.
+- **The second refusal.** `tools/tpt public-alpha check` for this document then reported
+  `expected one catalog link, found 0` for the study, `-synthesis` and `-homily`. The tool read a
+  catalog's edition links with a pattern that allowed at most one `../`, which fits `library/`; the
+  Spanish catalog sits in `es/library/` and links `../../web/claude/…`, so none of its three links
+  was found. Installation stopped there.
+- **The second fix and the completion.** The tool's pattern was then corrected to accept a link from
+  any depth; the five review seals again matched the accepted reviews after the correction. A third
+  fresh Claude Code harness subagent (dispatched reasoning effort high) completed this iteration. It
+  checked the writes above against the packet and the owning tools and kept them. With this record
+  closed, the Claude source inventory was refreshed, classified and checked against its review; the
+  browser products were recorded from two cold builds and checked; the release bindings were
+  re-recorded for this installation's paths, then refreshed in full to adopt the site sources that
+  the language-switch, Spanish-notice and tool-correction commits had changed, and checked; and
+  `tools/tpt public-alpha check` for this document, the document-library checks and
+  `tools/tpt web-edition check` for this leaf passed. The terminal publication gates run after this
+  stage.
