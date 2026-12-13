@@ -2461,7 +2461,7 @@ paths; this section owns the mechanism.
 preview banner, breadcrumb and shelf labels, catalog header vocabulary,
 absent-cell words, cycle label, format and treatment labels, and the reader
 shell. The reader body's colophon and revision label are the exception (they
-are the print preamble's words): see
+are the print preamble's words in the leaf's language): see
 [web-editions.md](web-editions.md#publication-reading-interface). `scripts/_site_chrome.py`
 (not `scripts/_site_languages.py`, which product and workflow code import and
 whose code is therefore a browser-product input) refuses a table whose keys differ from the default language's, whose
