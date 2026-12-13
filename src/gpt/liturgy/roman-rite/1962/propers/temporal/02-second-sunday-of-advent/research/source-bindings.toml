@@ -100,10 +100,10 @@ source_fingerprint = "sha256:04b581584ed78f861cef34251b2da71ddc94429cd7228ea8cc6
 
 [[bindings]]
 source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-27-isaias-7c9a1228"
-loci = ["Is.30.1-33"]
+loci = ["Is.30.1-33", "Is.35.4-6", "Is.61.1"]
 role = "textual-control"
 states = ["cataloged", "acquired", "inspected"]
-context = "Checked extent: isaias 30. Complete appointed chapters checked for literary context and the Missal’s selection."
+context = "Isaiah 30 and the adapted Introit. God's coming to save, healings and the proclamation to prisoners in the light of Matthew 11."
 source_fingerprint = "sha256:41639d5457be3a0a6446fe59d3c59c7561aacfef7bc43089f650a7353452bbf8"
 
 [[bindings]]
@@ -417,3 +417,19 @@ loci = ["Matthew 11:9, Gregory (Hom. in Ev. 6.5, as the CCEL label reads Greg, H
 states = ["cataloged", "acquired", "inspected"]
 context = "English comparison for Gregory VI, under the compiler’s attribution in the Oxford Catena. The existing passage records inspection only."
 source_fingerprint = "sha256:bcfd6f4bbebfd53ba0575adc151bd4cadcc8582f97feb1ed615c613962e15b17"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-02-exodus-56072879"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Public-domain study translation with its own verse numbering. Native locus: Exodus 23:20."
+source_fingerprint = "sha256:2cf6c449848a14ea55e8a13f58e765a62bd457d60ed057db356b06fbf9d35227"
+loci = ["Ex.23.20"]
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-44-malachias-0085acf6"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Public-domain study translation with its own verse numbering. Native locus: Malachias 3:1."
+source_fingerprint = "sha256:9b9df8d7a2bbd53cddefaf98818bbd7b8f7876fa69a9177160e4552853a47455"
+loci = ["Mal.3.1"]

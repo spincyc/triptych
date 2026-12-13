@@ -3,7 +3,17 @@ record_type = "web-edition"
 document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b"
 eligibility = "eligible"
 blocking_constructs = []
-reviewed = "2026-12-02"
-inspected = "2026-12-02"
-inspected_by = "GPT, proper-study v20 run 31147b2117c42595, web-review iteration 0"
-inspection = "Compared the eight authored components, 45 notes, 22 chronology rows and 22 date-evidence entries with the source in word order. Checked the rendered article in Chromium at widths of 390 and 1280 pixels and followed all 91 internal links. Markdown SHA-256 892e9d6ea9afd40536be6096fc654132a1c63c62eb5105628bc2fbcac5ed5615."
+reviewed = "2026-12-12"
+inspected = "2026-12-12"
+inspected_by = "OpenAI GPT-6, Codex, Advent editorial review of 09b477b4ed"
+inspection = "Local Chromium preview with the site renderer and reading styles at 390 and 1280 pixels. No page overflow. Checked the opening and the 14 rows of the Mass table. Matched 234 stretches of ten or more words from the TeX after normalization. All 107 fragment links resolve, including 53 footnote returns. Markdown SHA-256 5d32fbf808b9086998a9611594b2d1337ea6417626c42fc5025e6faff703f8b2."
+
+[companions.synthesis]
+inspected = "2026-12-12"
+inspected_by = "OpenAI GPT-6, Codex, Advent editorial review of 09b477b4ed"
+inspection = "Local Chromium preview with the site renderer and reading styles at 390 and 1280 pixels. No page overflow. The inventory, four senses and 22 chronology rows are present. Matched 87 stretches of ten or more words from the TeX after normalization. All 66 fragment links resolve, including 33 footnote returns. Markdown SHA-256 84a1a44309f2b16e98ddde374a76d33af8d1e0fd23447d518a09a0712700518b."
+
+[companions.homily]
+inspected = "2026-12-12"
+inspected_by = "OpenAI GPT-6, Codex, Advent editorial review of 09b477b4ed"
+inspection = "Local Chromium preview with the site renderer and reading styles at 390 and 1280 pixels. No page overflow. Compared every spoken paragraph with the TeX after normalizing punctuation, emphasis and letter case. Checked the title and opening on screen. Markdown SHA-256 043803134f5e526940dfe5e8415bbf70275a89a43bc291a15076a8f225c26e81."

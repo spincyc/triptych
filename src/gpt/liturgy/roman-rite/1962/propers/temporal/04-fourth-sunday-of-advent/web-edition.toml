@@ -3,7 +3,17 @@ record_type = "web-edition"
 document = "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"
 eligibility = "eligible"
 blocking_constructs = []
-reviewed = "2026-12-11"
-inspected = "2026-12-11"
-inspected_by = "gpt, proper-study v21 run d5906c99bd9b2f93, web-review iteration 1"
-inspection = "Compared the revised chronology notes with the cited sources and the canonical TeX. Inspection of the Markdown and site-rendered HTML confirmed eleven bilingual appointments, two interpretations with four senses each, eighteen chronology rows, forty-five notes with return links and the internal fragment targets. External URLs matched the source. No browser viewport or live external links were tested. Conversion SHA-256 87123e67cb33b103013d6276b4b7b1c5e8ee2c9328e108da4a531c3ded0152d3."
+reviewed = "2026-12-12"
+inspected = "2026-12-12"
+inspected_by = "OpenAI GPT-6, Codex, December editorial review of 3337b2b48f"
+inspection = "Local Chromium preview using the site Markdown renderer and reading styles. Tested widths of 390 and 1280 pixels with no page overflow. Compared the Simeon opening, the two readings of Luke 3:6 and the chronology with the TeX. Checked the eleven appointments, eighteen chronology rows, 51 note returns and all 112 fragment links. Markdown SHA-256 5cdad1fa4a7dc580e6abe2dd4eadc788b47ea1c258f54ee01b522162be3120eb."
+
+[companions.synthesis]
+inspected = "2026-12-12"
+inspected_by = "OpenAI GPT-6, Codex, December editorial review of 3337b2b48f"
+inspection = "Local Chromium preview using the site Markdown renderer and reading styles. Tested widths of 390 and 1280 pixels with no page overflow. Checked the eleven entries, four senses and eighteen chronology rows. Located the Jordan event separately from the date of writing. All 60 fragment links resolve, including 30 note returns. The inventory can scroll within its container on a narrow screen. Markdown SHA-256 1fdaa529ba0e67b8fef170005e894936ee92be00f426a27c6392369c7a02ee0b."
+
+[companions.homily]
+inspected = "2026-12-12"
+inspected_by = "OpenAI GPT-6, Codex, December editorial review of 3337b2b48f"
+inspection = "Local Chromium preview using the site Markdown renderer and reading styles. Tested widths of 390 and 1280 pixels with no page overflow. Compared the opening, the transition from the Hail Mary to Communion and the separate delivery note and references with the source. The spoken text is continuous. Markdown SHA-256 4d8a3e64a840ca434204618129adbfe43a92b0339dbaf5b7e15f021c9b664b89."

@@ -62,8 +62,8 @@ loci = ["christmas-handbook-pc-christmas-time-2022-2023"]
 role = "direct-witness"
 states = ["cataloged", "inspected"]
 source_fingerprint = "sha256:f139058d35f9f29d65f337bf12c867884e3dccdad751b83364374a8dcb71cfd9"
-claim_keys = ["us-occurrence"]
-context = "The existing territorial calendar collation was used to check this weekday of Christmas, octave displacement, January memorials and the date and weekday of the Baptism."
+claim_keys = ["us-occurrence", "ordinary-time-transition"]
+context = "Sunday Christmas with the Holy Family on Friday. After the January 9 Monday Baptism, Tuesday may use no. 306 alone or combine it with no. 305."
 
 [[bindings]]
 source_id = "passage.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2024.christmas-handbook-pc-christmas-time-2023-2024"
@@ -71,8 +71,8 @@ loci = ["christmas-handbook-pc-christmas-time-2023-2024"]
 role = "direct-witness"
 states = ["cataloged", "inspected"]
 source_fingerprint = "sha256:d40e843c33f5950c69aa4b29627d77e822f8092ee5177e055ad272f7b6fe9d29"
-claim_keys = ["us-occurrence"]
-context = "The existing territorial calendar collation was used to check this weekday of Christmas, octave displacement, January memorials and the date and weekday of the Baptism."
+claim_keys = ["us-occurrence", "ordinary-time-transition"]
+context = "Monday Christmas, Holy Family on December 31, Monday Baptism on January 8. The January 9 entry confirms the alternative combination of nos. 305 and 306 and Psalter Week I."
 
 [[bindings]]
 source_id = "passage.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2025.christmas-handbook-pc-christmas-time-2024-2025"
@@ -98,8 +98,8 @@ loci = ["christmas-handbook-pc-christmas-time-2026-2027"]
 role = "direct-witness"
 states = ["cataloged", "inspected"]
 source_fingerprint = "sha256:109ae510d1de75fbf124c2d10427fbbf7c42bc5bb84aadfd4fcd5e1c60bf59e4"
-claim_keys = ["us-occurrence"]
-context = "The existing territorial calendar collation was used to check this weekday of Christmas, octave displacement, January memorials and the date and weekday of the Baptism."
+claim_keys = ["us-occurrence", "ordinary-time-transition"]
+context = "Friday Christmas, Holy Family in place of John, memorials of Seton and Neumann after Epiphany and the return to Monday of Week I after the Sunday Baptism."
 
 [[bindings]]
 source_id = "passage.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2028.christmas-handbook-pc-christmas-time-2027-2028"
@@ -442,3 +442,66 @@ states = ["cataloged", "inspected"]
 source_fingerprint = "sha256:dc8aded0fa870528a5cf7e655ce2975a45e86c6d52923e08fd343a82b1cbabfe"
 claim_keys = ["discipline"]
 context = "The U.S. rule is cited at the registered locus and cross-checked in the publicly presented decree or statement."
+
+[[bindings]]
+source_id = "passage.gregory-the-great.homiliae-in-evangelia.latin-migne-pl76-garnier-1878.8.1-masses-and-census"
+loci = ["8.1"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:3017bba2b3d80619e2f827087e38700209c36cc8ec22046511d28153bff2c47e"
+claim_keys = ["history"]
+context = "Gregory explains his brevity on Christmas Day by the three Masses and interprets the registration in Luke in terms of eternal life. It establishes a custom already practiced in his time, not its date of origin."
+
+[[bindings]]
+source_id = "passage.gregory-the-great.homiliae-in-evangelia.latin-migne-pl76-garnier-1878.8.1-bethlehem"
+loci = ["8.1"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:633acfe9159b8614d58657b3a7a025cacaf62794b130248cae8639b44de5facf"
+claim_keys = ["history"]
+context = "The meaning of Bethlehem and the living bread in the preacher's own explanation of Luke 2."
+
+[[bindings]]
+source_id = "passage.gregory-the-great.homiliae-in-evangelia.latin-migne-pl76-garnier-1878.8.1-manger"
+loci = ["8.1"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:8406eabfe5cdbd7b5a283c92fd84a1666adbffb836cd3b3d950d23fb052d78d6"
+claim_keys = ["history"]
+context = "Gregory goes on from the place of birth to the manger as the place where Christ feeds the faithful."
+
+[[bindings]]
+source_id = "passage.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.christmas-handbook-1962-hist-hadrianum-humanae-substantiae"
+loci = ["Natale Domini, Alia after the day Mass, printed p. 13, PDF p. 71"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:396d0014c27d9e251acc9e262992a1e40c980b9fb5960a711ae375da9f0099d8"
+claim_keys = ["history"]
+context = "An alternative prayer after the Day Mass in the sacramentary supplies the historical comparison with the modern Collect of the Day."
+
+[[bindings]]
+source_id = "passage.nicene-and-post-nicene-fathers.series-2-volume-12.new-york-1895.christmas-handbooks-leo-sermo-26.2"
+loci = ["Leo the Great, Sermo XXVI.2"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:c9718caec3c0bd1ee1444032827f6ee99cbfb32815f0358db18d5335c145aebd"
+claim_keys = ["readings-for-home"]
+context = "Leo's application to persons baptized at widely separated times explains why Christians celebrate their own birth in the Nativity."
+
+[[bindings]]
+source_id = "passage.nicene-and-post-nicene-fathers.series-1-volume-7.new-york-1888.christmas-handbooks-augustine-tractate-36.1"
+loci = ["Augustine, Tractate XXXVI on John, 1"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:194d40862ab1d682fde0189a25877be49514f09ed645c00f19d4203f0e4991cb"
+claim_keys = ["readings-for-home"]
+context = "The disciple at supper and the eternal Word in Augustine's exposition, read privately alongside the Easter Gospel on December 27."
+
+[[bindings]]
+source_id = "passage.nicene-and-post-nicene-fathers.series-2-volume-13.new-york-1898.christmas-handbooks-hymn-4-mary-lullaby"
+loci = ["Ephraim Syrus, Hymns on the Nativity, Hymn IV"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:fe9d441ae1f92487353452781bad892a6d6b4437f2dfdbee42792d40d1fbfae4"
+claim_keys = ["readings-for-home"]
+context = "Mary's imagined lullaby in Hymn IV. The comparison to the need at Cana on January 7 is the handbook's own."

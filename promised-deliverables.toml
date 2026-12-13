@@ -93,6 +93,37 @@ state = "in_progress"
   status = "open"
   evidence = ["PROJECT-WORK.md"]
 
+[[deliverables]]
+id = "gpt-december-reader-revision-2026-12-12"
+owner = "PROJECT-WORK.md"
+promise = "Review and improve all GPT Advent Sunday propers in both Roman calendars and both Christmas handbooks, checking the sources and each revised reader."
+state = "complete"
+
+  [[deliverables.requirements]]
+  id = "advent-iv-readers"
+  criterion = "The 1962 full study, concise guide and homily receive an editorial and source review, with corrections and independent readings recorded."
+  status = "pass"
+  evidence = ["src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/production-review.md"]
+
+  [[deliverables.requirements]]
+  id = "christmas-readers"
+  criterion = "Each Christmas handbook receives its own liturgical, editorial and independent reader review, including practical use of the prayer course."
+  status = "pass"
+  evidence = ["src/gpt/liturgy/roman-rite/1962/seasons/christmas/research/cold-review.md", "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/research/cold-review.md"]
+
+  [[deliverables.requirements]]
+  id = "advent-series"
+  criterion = "All three readers for each of the remaining 1962 Sundays and each U.S. Year B Sunday receive the same editorial and evidence review."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md", "src/index/readers.json"]
+
+  [[deliverables.requirements]]
+  id = "reader-verification"
+  criterion = "The revised sources, content and conversions pass their validators and the reader metadata is reconciled."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md", "release/browser-products.json", "src/index/readers.json"]
+
+[[deliverables]]
 id = "gpt-christmas-handbooks-2026-12-11"
 owner = "PROJECT-WORK.md"
 promise = "Create separate GPT Christmas seasonal handbooks for the 1962 Roman Rite and the postconciliar Roman Rite in the United States."
@@ -3748,7 +3779,7 @@ state = "in_progress"
   id = "source-aware-catalogue-tooling"
   criterion = "The existing history browser consumes a deterministic source-aware catalogue with separate acquisition, transcription and collation statuses, explicit dating uncertainty, and links to accepted stations; discovery records cannot silently create historical acts or ancestry."
   status = "pass"
-  evidence = ["scripts/_eucharistic_history.py", "src/web/data/structure/act-history/catalogue.json", "src/web/browser/history/history.js", "tools/tests/test_eucharistic_history.py", "tools/tests/test_history_catalogue.py"]
+  evidence = ["scripts/_eucharistic_history.py", "src/web/data/structure/act-history/catalogue.json.gz", "src/web/browser/history/history.js", "tools/tests/test_eucharistic_history.py", "tools/tests/test_history_catalogue.py"]
 
   [[deliverables.requirements]]
   id = "bounded-source-acquisitions"

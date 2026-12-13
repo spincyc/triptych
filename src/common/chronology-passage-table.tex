@@ -3,6 +3,8 @@
 \newenvironment{chronologypassagetable}
   {\fontsize{9.5}{11.5}\selectfont\renewcommand{\arraystretch}{1.0}%
    \setlength{\LTpre}{.1em}\setlength{\LTpost}{0pt}%
+   % Twelve passage groups and the date key share one page on Advent IV B.
+   \setlength{\aboverulesep}{.2ex}\setlength{\belowrulesep}{.25ex}%
    \begin{longtable}{@{}>{\raggedright\arraybackslash}p{.20\linewidth}@{\hspace{2\tabcolsep}}p{\dimexpr.80\linewidth-2\tabcolsep\relax}@{}}
    \toprule\textbf{Passage} & \begin{tabular}[t]{@{}p{.38\textwidth}l@{}}\textbf{Context} & \textbf{Date}\end{tabular}\\
    \midrule\endhead}

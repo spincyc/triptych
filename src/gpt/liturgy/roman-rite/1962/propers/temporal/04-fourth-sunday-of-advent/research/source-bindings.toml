@@ -8,7 +8,7 @@ role = "official-control"
 states = ["cataloged", "acquired", "inspected"]
 context = "Vatican page images control rank, occurrence, commemoration, Mass Ordinary and proper boundaries."
 source_fingerprint = "sha256:489586789f24da05ee18ba23686f134dd71e18c7a91bd4b22190fa922d10dd76"
-loci = ["RG 11a, 15 (PDF 10), 20–21 and 30a (PDF 11), 91 row 6 (PDF 14–15), 109 and 111a (PDF 16), 128a (PDF 18)", "RGMR 427, 431–432b and 434a (PDF 29), 475a–476 (PDF 31), 494b and 500–501 (PDF 32)", "LIII, [14]–15, 293; nos. 88–97, 1082"]
+loci = ["RG 11a, 15 (PDF 10), 20–21 and 30a (PDF 11), 91 row 6 (PDF 14–15), 109 and 111a (PDF 16), 128a (PDF 18)", "RGMR 427, 431–432b and 434a (PDF 29), 475a–476 (PDF 31), 494b and 500–501 (PDF 32)", "LIII, [1]–2, [14]–15, 293; nos. 1, 2, 4, 6, 8, 88–97, 1082"]
 
 [[bindings]]
 source_id = "artifact.catholic-church.missale-romanum.benziger-iuxta-typicam-1962.ia-djvu-ocr"
@@ -148,7 +148,7 @@ role = "textual-control"
 states = ["cataloged", "acquired", "inspected"]
 context = "Biblical context, numbering and comparison with the liturgical selection."
 source_fingerprint = "sha256:ed47ecb092ecb6256fb84450e8ad39d0debf2efe6c65442199a76a7fb1a8b98b"
-loci = ["Matt.1.22-23"]
+loci = ["Matt.1.20-23"]
 
 [[bindings]]
 source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
@@ -164,7 +164,7 @@ role = "textual-control"
 states = ["cataloged", "acquired", "inspected"]
 context = "Public-domain Challoner English for the Introit psalm verse and both Gradual verses, ending before the final duration in verse 21. Psalm 79:3 is a parallel to the Collect."
 source_fingerprint = "sha256:04b581584ed78f861cef34251b2da71ddc94429cd7228ea8cc6585a2aa4a5a41"
-loci = ["Ps.18.1-15", "Ps.79.3", "Ps.144.1-21"]
+loci = ["Ps.18.1-15", "Ps.79.2-3", "Ps.85.8-10", "Ps.144.1-21"]
 
 [[bindings]]
 source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-27-isaias-0eb1c68d"
@@ -180,7 +180,7 @@ role = "textual-control"
 states = ["cataloged", "acquired", "inspected"]
 context = "Public-domain Challoner English for the Introit through “a saviour” and the Communion from “Behold” to “Emmanuel.” Isaiah 40 supplies the prophetic context for the Gospel."
 source_fingerprint = "sha256:41639d5457be3a0a6446fe59d3c59c7561aacfef7bc43089f650a7353452bbf8"
-loci = ["Is.7.1-25", "Is.40.1-31", "Is.45.1-26"]
+loci = ["Is.7.1-25", "Is.11.1-2", "Is.40.1-31", "Is.45.1-26"]
 
 [[bindings]]
 source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-49-luke-28ae5d9a"
@@ -188,7 +188,7 @@ role = "textual-control"
 states = ["cataloged", "acquired", "inspected"]
 context = "Biblical context, numbering and comparison with the liturgical selection."
 source_fingerprint = "sha256:c5eb7131bf4e265eeb034ea4bcbceb09f8cddff2c696746f2b4545321b823993"
-loci = ["Luke.1.1-80", "Luke.3.1-38"]
+loci = ["Luke.1.1-80", "Luke.2.25-35", "Luke.3.1-38"]
 
 [[bindings]]
 source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-49-luke-d8269c33"
@@ -196,7 +196,7 @@ role = "textual-control"
 states = ["cataloged", "acquired", "inspected"]
 context = "Public-domain Challoner English for the Gospel and the two speeches joined in the Offertory. The Missal drops the opening connective in Luke 3:1 and inserts Mary’s name in Luke 1:28."
 source_fingerprint = "sha256:b6acab91674d3bbe04726da30c835175a133104d3db53fcf3f8e45b1d5b4ba6e"
-loci = ["Luke.1.1-80", "Luke.3.1-38"]
+loci = ["Luke.1.1-80", "Luke.2.25-35", "Luke.3.1-38", "Luke.23.39-43"]
 
 [[bindings]]
 source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-53-1-corinthians-82f86d50"
@@ -212,7 +212,7 @@ role = "textual-control"
 states = ["cataloged", "acquired", "inspected"]
 context = "Public-domain Challoner English for all five verses of the Epistle after the liturgical introduction. The other loci give Paul’s audience, circumstances and argument."
 source_fingerprint = "sha256:86aa4aafa5cb1a66218d81b3f7735715d33eac0a1b62c9c471499728c0838a11"
-loci = ["1Cor.1.2", "1Cor.3.1-23", "1Cor.4.1-21", "1Cor.16.8"]
+loci = ["1Cor.1.2", "1Cor.1.10-13", "1Cor.3.1-23", "1Cor.4.1-21", "1Cor.15.10", "1Cor.16.8"]
 
 [[bindings]]
 source_id = "passage.jerome.commentarii-in-isaiam.1865-vallarsi-migne-pl24.isaiah-45-8"
@@ -577,3 +577,11 @@ context = "Four consecutive paragraphs collated with the 1924 scan on the Offert
 source_fingerprint = "sha256:9593765d817afe6fc0770fe0a8231dfeaf61ce5c32a945467e35697360f738f9"
 loci = ["Fourth Sunday of Advent, pp. 354–355, from “The Offertory is from St Luke” to “sins in his Blood”"]
 verified_on = "2026-12-11"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-51-acts-73f7a420"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Peter and John heal a man at the Temple gate. The crowd gathers at Solomon’s porch. Peter asks why they credit the apostles with power to make him walk."
+source_fingerprint = "sha256:dd87be0f13bd98112feedd55e3532a9a4dcbbfe28dee45371197dbc842acd2da"
+loci = ["Acts.3.1-12"]
