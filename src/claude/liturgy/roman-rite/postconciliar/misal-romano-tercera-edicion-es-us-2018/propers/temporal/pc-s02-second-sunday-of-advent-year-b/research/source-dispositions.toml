@@ -17,6 +17,29 @@
 # Clementine Matthew 3:1) and for bindings 85-89 (the five Torres Amat scan
 # leaves this stage registered).
 #
+# Reconciled on 2026-12-13 by the source-registration stage (iteration 0)
+# of proper-study run afcf740e1cc0fab3 after that run's research: the pins
+# of bindings 31, 33, 34, 52, 77 and 78 follow their changed contexts and
+# those of 61, 64 and 65 the contexts this stage corrected (the evidence was
+# reread; the source fingerprints did not change). The loci and extents of
+# bindings 52, 77 and 78 now include the verses research read again. Rows
+# were added for bindings 90-97, the PG 81, Morin and PG 26 page images this
+# stage registered.
+#
+# Reconciled again on 2026-12-13 by the source-registration stage
+# (iteration 1) of the same run after its research repair: the pin and
+# reason of binding 94 (Morin p. 321) follow its widened context, after this
+# stage reread the page and Morin's note on its own render; the source
+# fingerprint did not change. No row was added.
+#
+# Reconciled again on 2026-12-13 by the source-registration stage
+# (iteration 2) of the same run after research read the whole first
+# tractate of Morin's Tractatus in Marci evangelium: the pins and reasons
+# of bindings 94, 95 and 96 (pp. 321, 322, 324) follow their restated
+# contexts, after this stage reread the pages on its own render; the source
+# fingerprints did not change. Rows were added for bindings 98-102, the
+# Morin leaves 0335 and 0337-0340 (pp. 323, 325-328) this stage registered.
+#
 # admitted        verified passages, controlled by the bound witness, with a
 #                 canonical Scripture edge already in the Catena
 # deferred        read and used here, not yet an admissible Catena fragment;
@@ -36,6 +59,8 @@
 #   scripture-extent          the source's Scripture reach is unresolved
 #   author-standing           author-standing-v1.toml has no row for the author
 #   copy-text-identification  the printing a transcription follows is unknown
+#   composition-date          the work record's composition date is unknown,
+#                             so the fragment cannot be placed in time
 #
 # Scripture extents are canonical Vulgate numbering: Psalm 84 is Hebrew 85,
 # Psalm 101 is Hebrew 102.
@@ -378,13 +403,13 @@ reason = "Scripture text bound as a study text or textual control; Bible text, n
 [[sources]]
 id = "torres-amat-scan-collation"
 binding_index = 31
-binding_sha256 = "07fde442f95befd88fed30c07608c839ad6fd070653918db8c9995635c36ff23"
+binding_sha256 = "04a36c4645413492af6143ca36f2daad0a54c02c1c87fcbe541053435a048e4d"
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-collation-6fcf70b4"
 source_fingerprint = "sha256:f1362b5de25da338b996be18f102dee062fe333fe77a222c6282a5521ad6febc"
 locus = "Isa.30.18-30; Isa.40.1-11; Ps.84.1-14; 2Pet.3.8-15; Mark.1.1-8; Luke.3.4-6; Bar.4.36; Bar.5.5"
 relationship = "not-commentary"
 disposition = "not-commentary"
-reason = "Project-created collation table of the Spanish study text against its scan leaves; a textual control, not commentary."
+reason = "Project-created collation table of the Spanish study text against its scan leaves; a textual control, not commentary. Research (run afcf740e1cc0fab3) found on 2026-12-13, and this stage confirmed on its own render of leaf AI158 0196, that at Isaias 40:10 the print reads «Hé aquí que viene» where the transcription has «Hé aquí viene», so the table's 'agrees' for Is.40.10 is wrong; the leaf's quotation follows the print (research/renderings.toml key ta-is-40-9-11). The table and its corrections table are shared with the First Sunday's leaf and were not replaced here (research/scope.md section 6)."
 
 [[sources]]
 id = "gregory-hom-evang-7-1-4"
@@ -401,25 +426,25 @@ passage_ids = ["passage.gregory-the-great.homiliae-in-evangelia.wikisource-web-2
 [[sources]]
 id = "gregory-hom-evang-20-1-15"
 binding_index = 33
-binding_sha256 = "5d5703f30f3e36871f0fce48cb2e94012aed81b37924d88ee032d1eda96e56d9"
+binding_sha256 = "79f3b8f207664319567bb6114148313bb68756abf8109ec32f98e8d34d9e474d"
 source_id = "passage.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.20.1-15-luke-3"
 source_fingerprint = "sha256:187402534b5614297fe419162b98befe7e51e28d32c67e02124bf68648347439"
 locus = "20.1-15"
 relationship = "direct-exegesis"
 disposition = "admitted"
-reason = "Gregory's homily on Luke 3:1-11, read whole in Latin; it expounds the acclamation's verses (Luke 3:4, 6) and the Isaian testimony. Verified passage with its canonical edge."
+reason = "Gregory's homily on Luke 3:1-11, read whole in Latin; it expounds the acclamation's verses (Luke 3:4, 6) and the Isaian testimony. Verified passage with its canonical edge. Re-pinned on 2026-12-13 after research reported his second distinction at 20.3 (the nations filled with grace, Judaea emptied of its swelling), which this stage confirmed in the passage text."
 passage_ids = ["passage.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.20.1-15-luke-3"]
 
 [[sources]]
 id = "augustine-en-ps-84"
 binding_index = 34
-binding_sha256 = "04c0ad772e8b5c7cf75fb03c2d4a5bb93edcf9e608a5245a774464c7b51987f0"
+binding_sha256 = "9242c957beb87704516f9bc3691170151c7801f389b893fc0fb79dd5a69f53d9"
 source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-9-latin-text"
 source_fingerprint = "sha256:4ec924c6b55bfe5458a51ad4efa23e437507b846582d1d62cca86f8d68cc730d"
 locus = "84.1-16"
 relationship = "direct-exegesis"
 disposition = "admitted"
-reason = "Augustine's whole enarratio on Psalm 84, read in Latin in the bound text artifact; each section is a verified passage controlled by that artifact with its own canonical edge. Carries the responsorial psalm."
+reason = "Augustine's whole enarratio on Psalm 84, read in Latin in the bound text artifact; each section is a verified passage controlled by that artifact with its own canonical edge. Carries the responsorial psalm. Re-pinned on 2026-12-13 after research restated 84.9 (per patientiam is Romans 8:24-25, what is awaited is videre quod credimus) and 84.10 (lemma loquetur, once loquitur); this stage confirmed both in the passage text."
 passage_ids = ["passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-1", "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-2", "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-3", "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-4", "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-5", "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-6", "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-7", "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-8", "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-9", "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-10", "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-11", "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-12", "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-13", "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-14", "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-15", "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-16"]
 
 [[sources]]
@@ -646,15 +671,15 @@ passage_ids = ["passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wiki
 [[sources]]
 id = "bede-in-ii-petri-3-8-13-pl93-page-images"
 binding_index = 52
-binding_sha256 = "a172216045d70001ffe964fbe0f80e4289e3887f259c39d77cd719220cbe1ee2"
+binding_sha256 = "2c24f95f347520deaba3fadec976d9013089fd6d0bab7e46f11564c54816d065"
 source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-93.paris-1862.internet-archive-pdf-40ec766e"
 source_fingerprint = "sha256:4a9a348e0f1a579c3529c5e1e6b43a0f218dcc3413e3d5a34d23ce77eb512684"
-locus = "Super epistolas catholicas, II Peter III on vv. 8, 9, 13, PL 93 cols. 81-82"
+locus = "Super epistolas catholicas, II Peter III on vv. 8-10, 13, PL 93 cols. 81-82"
 relationship = "direct-exegesis"
 disposition = "deferred"
-reason = "Read on the page images: God's equal knowledge of all times (v. 8), the delay until the number of the elect is filled (v. 9), justice in the world to come (v. 13). The library holds no Latin passage for these verses (only an AI translation's), so they cannot be admitted. Bede on vv. 14-15 on the same images is admitted through bindings 79-80; the v. 10 comment was not re-read."
+reason = "Read on the page images: God's equal knowledge of all times (v. 8), the delay until the number of the elect is filled (v. 9), the fire that will consume two elements and renew two (v. 10, col. 82 C, read by research on 2026-12-13 and by this stage on its own render of the same page), justice in the world to come (v. 13). The library holds no Latin passage for these verses (only an AI translation's), so they cannot be admitted. Bede on vv. 14-15 on the same images is admitted through bindings 79-80."
 missing_criteria = ["verified-transcription", "tracked-text-controller", "passage-record"]
-scripture_extents = [{ token = "2Pet", first_chapter = 3, first_verse = 8, last_chapter = 3, last_verse = 9 }, { token = "2Pet", first_chapter = 3, first_verse = 13, last_chapter = 3, last_verse = 13 }]
+scripture_extents = [{ token = "2Pet", first_chapter = 3, first_verse = 8, last_chapter = 3, last_verse = 10 }, { token = "2Pet", first_chapter = 3, first_verse = 13, last_chapter = 3, last_verse = 13 }]
 
 [[sources]]
 id = "bede-in-ii-petri-pl93-ocr"
@@ -771,13 +796,13 @@ passage_ids = ["passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-s
 [[sources]]
 id = "cyril-in-lucam-3-4-6"
 binding_index = 61
-binding_sha256 = "0081c7a9daa5f3b28e8d21b355aeb7bce79bcc2acb9f27594f6ee5d37e891ced"
+binding_sha256 = "2dffae4537fa6cc4e7cf5aa6cbf9902f330689b43c0deb18950e9ef883f4c0b8"
 source_id = "passage.cyril-of-alexandria.commentary-on-luke.2026-sophia-scriptura-pg72-greek.luke-03-04-06"
 source_fingerprint = "sha256:1a8e40fa3ac3cd800b75c7ded85f5068de4c6304e96e823b1823b8f5800c894d"
 locus = "3.4-3.6"
 relationship = "direct-exegesis"
 disposition = "admitted"
-reason = "Cyril on Luke 3:4-6 (Greek catena-transmitted text, PG 72), the acclamation's verses. Verified passage with its canonical edge."
+reason = "Cyril on Luke 3:4-6 (Greek catena-transmitted text, PG 72), the acclamation's verses. Verified passage with its canonical edge. Four sentences in the passage text (Joshua and John on straight hearts and paths; the soul's straightness as its intellect as created; its turning aside called vice; 'if we remain as we were made, we are in virtue') are Athanasius, Vita Antonii 20, almost word for word, as PG 26 col. 873 A-B shows (binding 97); they are not credited to Cyril. Whether Cyril quoted the Life or a compiler joined it to his text was not determined. The admission covers the rest of the passage; the shared passage record and its edge are unchanged and the attribution is reported for a corpus revision."
 passage_ids = ["passage.cyril-of-alexandria.commentary-on-luke.2026-sophia-scriptura-pg72-greek.luke-03-04-06"]
 
 [[sources]]
@@ -808,25 +833,25 @@ passage_ids = ["passage.cassiodorus.expositio-psalmorum.2026-11-30-latin-monumen
 [[sources]]
 id = "theodoret-in-baruch-4-36"
 binding_index = 64
-binding_sha256 = "b517702d82a5154a62e875de7ab6d592286bfc9b092e3348c8171f087c2f2e63"
+binding_sha256 = "1c6e4181da46547ff267d65554d550e9191cbf95d50e8f7c73e0a04bae261175"
 source_id = "passage.theodoret-of-cyrus.commentarius-in-ieremiam-baruch-et-lamentationes.2026-sophia-scriptura-pg81-greek.104-36"
 source_fingerprint = "sha256:218f6c70963f55d25f19d708a69fa9979ac0a9f0ef21b9dcfbb81b216847c5a3"
 locus = "104.36"
 relationship = "direct-exegesis"
 disposition = "admitted"
-reason = "Theodoret on Baruch 4:36, a source of the Communion antiphon (Greek, PG 81). Verified passage with its canonical edge."
+reason = "Theodoret on Baruch 4:36, a source of the Communion antiphon (Greek, PG 81). Verified passage with its canonical edge. The page image of its printed copy-text (PG 81 col. 777 B, binding 90) confirms the comment's one sentence; the transcription misreads letters of the lemma, which the print controls."
 passage_ids = ["passage.theodoret-of-cyrus.commentarius-in-ieremiam-baruch-et-lamentationes.2026-sophia-scriptura-pg81-greek.104-36"]
 
 [[sources]]
 id = "theodoret-in-baruch-5-3"
 binding_index = 65
-binding_sha256 = "2ca18ddd89b9a8bebfebe7aabcc3eeb1c3a8ee56b5a6920147f2047ee1af1c75"
+binding_sha256 = "b38cdaabfd62f36fbbbebb0cacc63dc0e38e44df32689494ecba807e1c47ca22"
 source_id = "passage.theodoret-of-cyrus.commentarius-in-ieremiam-baruch-et-lamentationes.2026-sophia-scriptura-pg81-greek.105-3"
 source_fingerprint = "sha256:ae7a7f29fcce0093eb16eed01ee34a904ebbee4def82343f5839187edad4a5fd"
 locus = "105.3"
 relationship = "direct-exegesis"
 disposition = "admitted"
-reason = "Theodoret on Baruch 5:3-9, including the antiphon's 5:5. Verified passage with its canonical edge."
+reason = "Theodoret on Baruch 5:3-9, including the antiphon's 5:5. Verified passage with its canonical edge, admitted for the reading of 5:3-4 that it carries whole. Against the printed copy-text (PG 81 cols. 777-780, bindings 90-91) the transcription drops printed lines at 5:5-9, among them the identification of the mountains of 5:7 with the Babylonians and the woods of 5:8 with the intervening nations; for those verses the page images control, and they are deferred under bindings 90-91. The shared passage record is unchanged and the omission is reported for a corpus revision."
 passage_ids = ["passage.theodoret-of-cyrus.commentarius-in-ieremiam-baruch-et-lamentationes.2026-sophia-scriptura-pg81-greek.105-3"]
 
 [[sources]]
@@ -955,28 +980,28 @@ scripture_extents = [{ token = "Is", first_chapter = 40, first_verse = 1, last_c
 [[sources]]
 id = "torres-amat-note-2-pet-3-8"
 binding_index = 77
-binding_sha256 = "e2580fd7a7f8e75724d81d8ec3fe14e15fd4a662eb50fbfebdda8839360d7182"
+binding_sha256 = "1f77155d22e1efcaa441cb01c78406a1721645f352b04f070872b473593d60c2"
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai159-leaf-0339-fed06926"
 source_fingerprint = "sha256:ebc00abe00fbf16fcbb253ebce878c11520584b2087ec492f3e036f046c52c1e"
-locus = "Torres Amat, note on 2 Peter 3:8 (leaf AI159 0339)"
+locus = "Torres Amat, notes 10 and 11 on 2 Peter 3:8 and 3:10 (leaf AI159 0339)"
 relationship = "direct-exegesis"
 disposition = "deferred"
-reason = "The translator's note on 2 Peter 3:8 read on the scan leaf; untranscribed, and no standing row for the translator."
+reason = "The translator's notes on 2 Peter 3:8 (for God nothing is past or to come, all is present) and 3:10 (the thief: suddenly, at the least expected hour), read on the scan leaf by research and confirmed by this stage on its own render; untranscribed, and no standing row for the translator."
 missing_criteria = ["passage-record", "verified-transcription", "author-standing"]
-scripture_extents = [{ token = "2Pet", first_chapter = 3, first_verse = 8, last_chapter = 3, last_verse = 8 }]
+scripture_extents = [{ token = "2Pet", first_chapter = 3, first_verse = 8, last_chapter = 3, last_verse = 10 }]
 
 [[sources]]
 id = "torres-amat-note-2-pet-3-15"
 binding_index = 78
-binding_sha256 = "0c42f2957b105dd0fb258666e35dc33dcac82a8c9bcb22522f59e595ba45f0fc"
+binding_sha256 = "928cdc4ed6c81084b2d7137fb60e045a665db557c1e5fa24b01aa64b3bd492d6"
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai159-leaf-0342-673cd562"
 source_fingerprint = "sha256:ebac2c9a21833a18680b62bf93b57f322d67bb8b5208382c7d134236f02f6b73"
-locus = "Torres Amat, note on 2 Peter 3:15 (leaf AI159 0342)"
+locus = "Torres Amat, notes 1 and 2 on 2 Peter 3:14 and 3:15 (leaf AI159 0342)"
 relationship = "direct-exegesis"
 disposition = "deferred"
-reason = "The translator's note on 2 Peter 3:15 read on the scan leaf; untranscribed, and no standing row for the translator."
+reason = "The translator's notes on 2 Peter 3:14 (peace with God and neighbour) and 3:15 (the second coming is delayed only to give the world more time for penance), read on the scan leaf by research and confirmed by this stage on its own render; untranscribed, and no standing row for the translator."
 missing_criteria = ["passage-record", "verified-transcription", "author-standing"]
-scripture_extents = [{ token = "2Pet", first_chapter = 3, first_verse = 15, last_chapter = 3, last_verse = 15 }]
+scripture_extents = [{ token = "2Pet", first_chapter = 3, first_verse = 14, last_chapter = 3, last_verse = 15 }]
 
 [[sources]]
 id = "bede-in-ii-petri-3-14"
@@ -1122,3 +1147,170 @@ locus = "Luke.3.4-6 (leaf AI159 0076, printed p. 85)"
 relationship = "not-commentary"
 disposition = "not-commentary"
 reason = "Scan leaf of the Spanish study text, read only for the italic type of the translator's additions at Luke 3:4-6; a textual control of the verse text, not commentary. The translator's notes on the leaf were not used."
+
+[[sources]]
+id = "theodoret-in-baruch-pg81-col-777"
+binding_index = 90
+binding_sha256 = "2fa3593958575c8ad79dc69f4a06dcf652a2513396d63c8b911595dc438eaa82"
+source_id = "artifact.theodoret-of-cyrus.commentarius-in-ieremiam-baruch-et-lamentationes.1864-migne-pg-81.ia-leaf-0399-9fce3c85"
+source_fingerprint = "sha256:0c9cc339eda76e6cb72ce1a809273ce75d6d480b42b5806adfcc5d1ed88ea58b"
+locus = "104.36; 105.3"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "PG 81 cols. 777-778, the printed copy-text of the passages admitted under bindings 64 and 65: Theodoret on Baruch 4:36 (col. 777 B) and 5:3-6 (cols. 777 C-D), read on the page image. A remote page image cannot carry a passage text; the excerpts it controls are already admitted through the transcription, and the words that transcription drops at 5:5-6 have no checked passage text."
+missing_criteria = ["verified-transcription", "tracked-text-controller", "passage-record"]
+scripture_extents = [{ token = "Bar", first_chapter = 4, first_verse = 36, last_chapter = 4, last_verse = 36 }, { token = "Bar", first_chapter = 5, first_verse = 3, last_chapter = 5, last_verse = 6 }]
+
+[[sources]]
+id = "theodoret-in-baruch-pg81-col-780"
+binding_index = 91
+binding_sha256 = "2623d1a056d9c49c4c9fbde620e7a07f82b0dd57d22eb6a795b085b9ca4ad10a"
+source_id = "artifact.theodoret-of-cyrus.commentarius-in-ieremiam-baruch-et-lamentationes.1864-migne-pg-81.ia-leaf-0400-dd1f98f0"
+source_fingerprint = "sha256:81232dec24bb842f646458a51cff744490d39039817b5d1c6a340aff160fb4c0"
+locus = "105.3"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "PG 81 cols. 779-780: Theodoret on Baruch 5:7-9 (col. 780 A-C), read on the page image, including the printed lines the transcription of binding 65 drops (the mountains as the Babylonians at 5:7, the woods as the intervening nations at 5:8). Used as context only. No passage record holds the printed text, and a remote page image cannot carry one."
+missing_criteria = ["verified-transcription", "tracked-text-controller", "passage-record"]
+scripture_extents = [{ token = "Bar", first_chapter = 5, first_verse = 7, last_chapter = 5, last_verse = 9 }]
+
+[[sources]]
+id = "jerome-tract-marc-1-p319"
+binding_index = 92
+binding_sha256 = "119c0ab29a34ab145e4453f295853fb707ee7078e98c06cfce59ff611aa5f9d6"
+source_id = "artifact.jerome.tractatus-in-marci-evangelium.1897-morin-anecdota-maredsolana-3-2.ia-leaf-0331-c04a17be"
+source_fingerprint = "sha256:e9763b9a2cdcb9dfbafed93e75fc14a9024cd761c3b2a45e76c6577f05400574"
+locus = "Tractatus in Marci evangelium I, printed p. 319 (Mark 1:1-3)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Jerome, Tractatus in Marci evangelium I, Morin p. 319, on Mark 1:1-3, read on the page image: the voice before the word, 'servus praecedit dominum'. Used as support for Reading 1. Not admissible: no passage record or checked transcription, a remote page image only, the homily's natural excerpts are not fixed, no Catena edge records the work, and the work record has no composition date. Jerome has a standing row."
+missing_criteria = ["verified-transcription", "tracked-text-controller", "passage-record", "natural-excerpt-boundary", "canonical-scripture-edge", "composition-date"]
+scripture_extents = [{ token = "Mark", first_chapter = 1, first_verse = 1, last_chapter = 1, last_verse = 3 }]
+
+[[sources]]
+id = "jerome-tract-marc-1-p320"
+binding_index = 93
+binding_sha256 = "b44f8d8899a2bd0bf96d9774bc3ba63b165fabb9df387079b8fa1c9fc0864cf3"
+source_id = "artifact.jerome.tractatus-in-marci-evangelium.1897-morin-anecdota-maredsolana-3-2.ia-leaf-0332-25aec9e4"
+source_fingerprint = "sha256:22d70e3f5faa4b11355cd9bd0c5236f68d6d3d42b05a14e74f00c7d376e9e3ff"
+locus = "Tractatus in Marci evangelium I, printed p. 320 (Mark 1:2-4)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Morin p. 320, on Mark 1:2-4, read on the page image: Porphyry's charge and Jerome's answer to Isaiah's name at Mark 1:2; John 'fuit', the Lord 'erat'. Used as support for Reading 1 and for the Mark 1:2 question. Not admissible for the reasons given at Morin p. 319."
+missing_criteria = ["verified-transcription", "tracked-text-controller", "passage-record", "natural-excerpt-boundary", "canonical-scripture-edge", "composition-date"]
+scripture_extents = [{ token = "Mark", first_chapter = 1, first_verse = 2, last_chapter = 1, last_verse = 4 }]
+
+[[sources]]
+id = "jerome-tract-marc-1-p321"
+binding_index = 94
+binding_sha256 = "af7875ce526feed91f8948e39038cb54fb3eb2579e69f37198d64b6ac321ca27"
+source_id = "artifact.jerome.tractatus-in-marci-evangelium.1897-morin-anecdota-maredsolana-3-2.ia-leaf-0333-d578d083"
+source_fingerprint = "sha256:45c37d773628b1691b2f4ff1ff80b01524fe27c6d9bbedbfc0d2082319607e4f"
+locus = "Tractatus in Marci evangelium I, printed p. 321 (Mark 1:4-6)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Morin p. 321, on Mark 1:4-6, read on the page image: 'Illud datum est in paenitentia, hoc in gratia. Ibi paenitentia tribuitur, ibi venia: hic victoria', which on its face gives pardon to John's baptism; John bears 'legis umbram', and the Jordan, the descending river, is the Law that 'licet baptizat, tamen deorsum est'. Used as support for Reading 1 for the order of herald and Lord, of the Law and the Gospel and of the two baptisms, not for whether John's baptism could give the remission. It is read with p. 325 (binding 99), where the same homily places the true remission in Christ's blood: on John's venia it differs on its face from Gregory, on where the true remission lies it is close to him. Morin's note to l. 7, quoting Jerome's Contra Luciferianos 7, and his note to p. 325, l. 18, which refers back to it, are the editor's apparatus and are not fragments of this work. Re-pinned on 2026-12-13 after research reported the second sentence, and again the same day after research read the whole homily; this stage confirmed both on its own render of the pages. Not admissible for the reasons given at Morin p. 319."
+missing_criteria = ["verified-transcription", "tracked-text-controller", "passage-record", "natural-excerpt-boundary", "canonical-scripture-edge", "composition-date"]
+scripture_extents = [{ token = "Mark", first_chapter = 1, first_verse = 4, last_chapter = 1, last_verse = 6 }]
+
+[[sources]]
+id = "jerome-tract-marc-1-p322"
+binding_index = 95
+binding_sha256 = "551201eebc95ee6b36017e32d03e18cf9a35e7a7344826c848e7e37af781355d"
+source_id = "artifact.jerome.tractatus-in-marci-evangelium.1897-morin-anecdota-maredsolana-3-2.ia-leaf-0334-c4bd364e"
+source_fingerprint = "sha256:3bdfb47a9ef02c0cbc07ff42131415f4107e17ff47e8bb145843d0c1afb26934"
+locus = "Tractatus in Marci evangelium I, printed p. 322 (Mark 1:6)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Morin p. 322, on Mark 1:6, read in part at research iterations 0 and 1 and whole at iteration 2: the camel hair and the girdle as the Law; 'oportet evangelium crescere, me autem legem minui', and the Law in John could not wear the tunic of the Lamb 'qui tollit peccata mundi' (ll. 18-24). Reported beside pp. 321 and 325 as part of the homily's Law-before-Gospel line (research/scope.md section 3.7; section 4, item 4). Re-pinned on 2026-12-13 after the whole reading, which this stage confirmed on its own render; the binding's role is now reception. Not admissible for the reasons given at Morin p. 319."
+missing_criteria = ["verified-transcription", "tracked-text-controller", "passage-record", "natural-excerpt-boundary", "canonical-scripture-edge", "composition-date"]
+scripture_extents = [{ token = "Mark", first_chapter = 1, first_verse = 6, last_chapter = 1, last_verse = 6 }]
+
+[[sources]]
+id = "jerome-tract-marc-1-p324"
+binding_index = 96
+binding_sha256 = "8294f94f7cb9d22cdd24fc17ff5b1f65b354ed79a8b38526b40ea8448104df8b"
+source_id = "artifact.jerome.tractatus-in-marci-evangelium.1897-morin-anecdota-maredsolana-3-2.ia-leaf-0336-790a62c9"
+source_fingerprint = "sha256:0706cba98e3c75e3e704ae58c9641a6e19496f8820857c2f5d497e964e0e5d7e"
+locus = "Tractatus in Marci evangelium I, printed p. 324 (Mark 1:6-8)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Morin p. 324, on Mark 1:6-8, read on the page image: 'Quoniam in lege initia erant, in evangelio perfectio' (ll. 11-12) and 'Ego, qui visibilis sum, do aquam visibilem: ille invisibilis dat Spiritum invisibilem' (ll. 32-33). Used as support for Reading 1. Re-pinned on 2026-12-13 after research read the whole homily, p. 323 (binding 98) included. Not admissible for the reasons given at Morin p. 319."
+missing_criteria = ["verified-transcription", "tracked-text-controller", "passage-record", "natural-excerpt-boundary", "canonical-scripture-edge", "composition-date"]
+scripture_extents = [{ token = "Mark", first_chapter = 1, first_verse = 6, last_chapter = 1, last_verse = 8 }]
+
+[[sources]]
+id = "athanasius-vita-antonii-20-pg26"
+binding_index = 97
+binding_sha256 = "6a3f876cb37ad4e94d778ee062328109ae61d6f698c31852efb340d7bcdc4edd"
+source_id = "artifact.athanasius-of-alexandria.vita-antonii.1857-migne-pg-26.ia-leaf-0453-3847ddba"
+source_fingerprint = "sha256:ed9772d8d79733e5916cbc3041c7c1f71e583f95810f3b3482a8a47045f3e65f"
+locus = "20"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Athanasius, Vita Antonii 20 (PG 26 col. 873 A-B), read on the page image only to identify four sentences in the Cyril catena text on Luke 3:4-6 (binding 61) as the Life's. Used as an attribution control, not as commentary on this Sunday's Scripture; no fragment claim is made."
+
+[[sources]]
+id = "jerome-tract-marc-1-p323"
+binding_index = 98
+binding_sha256 = "98365fab683f55aa283b4037665b6feb4f5e572213241e1c26cd482f78713cdf"
+source_id = "artifact.jerome.tractatus-in-marci-evangelium.1897-morin-anecdota-maredsolana-3-2.ia-leaf-0335-8487717a"
+source_fingerprint = "sha256:3d6246b63760590aa5f82029d6cf549b340d356fce38e96e18b8c189869dd67d"
+locus = "Tractatus in Marci evangelium I, printed p. 323 (Mark 1:6)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Morin p. 323, on Mark 1:6, read whole on the page image at research iteration 2: the leathern girdle as the Law against the golden girdle of the heart; the locust as the Law that could not lift men to heaven, the kingdom of heaven being preached in the Gospel alone (ll. 12-17); the wild honey. Reported as context for the homily's Law-before-Gospel line; it does not speak of remission. Not admissible for the reasons given at Morin p. 319."
+missing_criteria = ["verified-transcription", "tracked-text-controller", "passage-record", "natural-excerpt-boundary", "canonical-scripture-edge", "composition-date"]
+scripture_extents = [{ token = "Mark", first_chapter = 1, first_verse = 6, last_chapter = 1, last_verse = 6 }]
+
+[[sources]]
+id = "jerome-tract-marc-1-p325"
+binding_index = 99
+binding_sha256 = "13243e1213afa4403dfa0e3e5c73be5fc9dfc8af4bfcf8d567b6017201dc2e68"
+source_id = "artifact.jerome.tractatus-in-marci-evangelium.1897-morin-anecdota-maredsolana-3-2.ia-leaf-0337-331eef8a"
+source_fingerprint = "sha256:5c20723cb0ffe9f73dd2067dc7d646d68916ccaf424b5adc05c69cf8d7bc2f5c"
+locus = "Tractatus in Marci evangelium I, printed p. 325 (Mark 1:9-11)"
+relationship = "analogue"
+disposition = "deferred"
+reason = "Morin p. 325, on Mark 1:9-11, read whole on the page image at research iteration 2, with its apparatus and notes: on 'Et baptizatus est in Iordane a Iohanne' (ll. 16-20), 'In baptisma Domini omnia peccata dimittuntur. Sed quasi praevium quoddam est baptismi Salvatoris: ceterum vera remissio peccatorum in Xpisti sanguine est, in Trinitatis mysterio'; FL read 'praelium ... et' for 'praevium ... est', and Morin's note to l. 18 refers to his note at p. 321, l. 7. Used with p. 321 (binding 94) for what the homily says of remission bearing on Mark 1:4; the homily expounds Mark 1:9, outside the appointed Gospel. Not enlisted for the claim that John's baptism could not give the remission; the subject of 'quasi praevium', the sense of 'baptisma Domini' and the FL reading are open. Not admissible for the reasons given at Morin p. 319."
+missing_criteria = ["verified-transcription", "tracked-text-controller", "passage-record", "natural-excerpt-boundary", "canonical-scripture-edge", "composition-date"]
+scripture_extents = [{ token = "Mark", first_chapter = 1, first_verse = 9, last_chapter = 1, last_verse = 11 }]
+
+[[sources]]
+id = "jerome-tract-marc-1-p326"
+binding_index = 100
+binding_sha256 = "b61c6523494bceff23a88b5860985b792b020cf413b33507d9e619e8158a1ce2"
+source_id = "artifact.jerome.tractatus-in-marci-evangelium.1897-morin-anecdota-maredsolana-3-2.ia-leaf-0338-36da96ad"
+source_fingerprint = "sha256:97611a941f983f03f971fc61996f38f5fd47dc97833e7657457dc6bc54836ba4"
+locus = "Tractatus in Marci evangelium I, printed p. 326 (Mark 1:10-12)"
+relationship = "analogue"
+disposition = "deferred"
+reason = "Morin p. 326, on Mark 1:10-12, read whole on the page image at research iteration 2: the opened heavens, the dove as likeness, the Spirit remaining on Christ. Read so that the account of the whole homily rests on every page; it does not touch remission and supports no reading. Not admissible for the reasons given at Morin p. 319."
+missing_criteria = ["verified-transcription", "tracked-text-controller", "passage-record", "natural-excerpt-boundary", "canonical-scripture-edge", "composition-date"]
+scripture_extents = [{ token = "Mark", first_chapter = 1, first_verse = 10, last_chapter = 1, last_verse = 12 }]
+
+[[sources]]
+id = "jerome-tract-marc-1-p327"
+binding_index = 101
+binding_sha256 = "012a0fa7b09c6094b22365e4b88daead785ce31e8dc83a6f8711f84eb4fe3c88"
+source_id = "artifact.jerome.tractatus-in-marci-evangelium.1897-morin-anecdota-maredsolana-3-2.ia-leaf-0339-53dec11b"
+source_fingerprint = "sha256:93d4cc149c73192bcff94f393b3880f114a6534ce86d3a68957b4630f1ce7ee4"
+locus = "Tractatus in Marci evangelium I, printed p. 327 (Mark 1:10-12)"
+relationship = "analogue"
+disposition = "deferred"
+reason = "Morin p. 327, on Mark 1:10-12, read whole on the page image at research iteration 2: the Spirit who came and went from the prophets remains on the Saviour; the Spirit drives him into the desert, solitude its proper seat. Morin's note to l. 15, citing Cassiodorus for Jerome's exposition of Mark, is the editor's apparatus. Read so that the account of the whole homily rests on every page; it does not touch remission and supports no reading. Not admissible for the reasons given at Morin p. 319."
+missing_criteria = ["verified-transcription", "tracked-text-controller", "passage-record", "natural-excerpt-boundary", "canonical-scripture-edge", "composition-date"]
+scripture_extents = [{ token = "Mark", first_chapter = 1, first_verse = 10, last_chapter = 1, last_verse = 12 }]
+
+[[sources]]
+id = "jerome-tract-marc-1-p328"
+binding_index = 102
+binding_sha256 = "4214a39c1918ec87a21c08e099cfd1d92fde47e885176fe79f94b8a8f42929bf"
+source_id = "artifact.jerome.tractatus-in-marci-evangelium.1897-morin-anecdota-maredsolana-3-2.ia-leaf-0340-28909a78"
+source_fingerprint = "sha256:cafed6d25335997437abcdfc3847f349ae3271c3428cb119fc00261344baf4bf"
+locus = "Tractatus in Marci evangelium I, printed p. 328, ll. 1-8 (Mark 1:12)"
+relationship = "analogue"
+disposition = "deferred"
+reason = "Morin p. 328, ll. 1-8, on Mark 1:12, read on the page image at research iteration 2: the end of the first tractate (prayer in solitude), which fixes where the homily ends before the heading '[IN MARC. I, 13-31]'. It does not touch remission and supports no reading; the following tractate on the same page was not used. Not admissible for the reasons given at Morin p. 319."
+missing_criteria = ["verified-transcription", "tracked-text-controller", "passage-record", "natural-excerpt-boundary", "canonical-scripture-edge", "composition-date"]
+scripture_extents = [{ token = "Mark", first_chapter = 1, first_verse = 12, last_chapter = 1, last_verse = 12 }]

@@ -1,20 +1,46 @@
 # Celebration context and complete appointed inventory
 
-Resolved on 12 December 2026 for the `proper-study` v22 production of this new
-Claude postconciliar leaf in Spanish (es-US), run `d021b7e0f3afa090`, seeded at
-commit `5418aa425577cd5e87cca0daa2b3dcdeca0bb67e`. This is the leaf's first
-resolution. It is a research record and is written in English.
+First resolved on 12 December 2026 for the `proper-study` v22 production of
+this Claude postconciliar leaf in Spanish (es-US), run `d021b7e0f3afa090`,
+seeded at commit `5418aa425577cd5e87cca0daa2b3dcdeca0bb67e`. Re-resolved on
+13 December 2026 for the `proper-study` v22 run `afcf740e1cc0fab3`, seeded at
+commit `00bcf8e75357b0fa9a716e6dfd6f66493736f9d2`, which opened from that run's
+records and accepted none of them. It is a research record and is written in
+English.
+
+**What the re-resolution checked again (13 December 2026).** Fresh copies of
+the 2026 and 2027 national calendars, the 1981 *Ordo lectionum Missae* scan,
+the 2002 Missal and the chapter VIII General Instruction capture were fetched
+whole from their recorded locations and each matched its registered SHA-256
+and byte size before any page was read. In them were read again: the 6
+December entries (2026 printed p. 45; 2027 printed p. 11), the 2027 cycles
+table (printed p. 5), the Spanish appendix's opening (printed p. 51), note 6
+(printed p. 52), the Spanish proper calendar's December entries (printed
+p. 53) and the *Títulos litúrgicos* list (printed p. 54); the *Ordo*'s no. 5
+and the no. 4 Alleluia it refers to (artifact p. 60, page image),
+*Praenotanda* no. 93 (artifact p. 40) and no. 119 with note 123 (artifact
+p. 48); the Missal's formulary (physical pp. 87–88), Preface rubric (p. 311),
+Advent solemn blessing (p. 370), Universal Norms 5, 40, 59 and 60 and the
+General Calendar on 6 December (pp. 64–65, 67, 70, 81); and General
+Instruction nos. 372 and 374. Each agrees with what this record states. The
+seven Torres Amat verse files were re-hashed against their registrations and
+contain every appointed verse; the calendar finding aids, the shared-owner
+resolver and the Makefile edges were run again (see the rows below). The
+witnesses not re-read on 13 December are named under *Sources read for this
+resolution*. Nothing in this
+record's inventory, boundaries, branches or title changed at the
+re-resolution; the changes are to its account of what is outstanding.
 
 The research handoff `workflows/handoffs/spanish-advent-2026-12-12/pc-s02.md`
 was read as preliminary leads. So were the English counterpart's records that
-the handoff pins by digest, of which this stage opened
+the handoff pins by digest, of which each resolution opened
 `research/context.md` only, after checking its SHA-256 against the handoff
 (`e9ef4e05…`). Every locus that record pointed to and that this record uses
 was read again at its source on 12 December 2026; nothing here rests on the
 counterpart's reading. The counterpart's study, concise study and homily, its
 other leaf files, the English edition-locale's shared owner for this Sunday,
 any other provider's leaf, the other Spanish leaf and every 1962 record were
-not opened. Nothing in this record comes from the 1962 calendar, Missal or
+not opened at either resolution. Nothing in this record comes from the 1962 calendar, Missal or
 propers, including those for the same civil Sunday. This record settles what
 is studied. It contains no study prose, no Spanish of the *Misal* or the
 *Leccionario*, and no review verdict; research collates the sources and may
@@ -28,9 +54,9 @@ correct it from evidence.
 | Stable registry | `guidance/liturgy/postconciliar-propers-registry.md`: parent `PC-S02`, Second Sunday of Advent, stem `pc-s02-second-sunday-of-advent`; registered keys `PC-S02-A`, `PC-S02-B`, `PC-S02-C` for Lectionary nos. 4, 5, 6. Slugs stay in English |
 | Formula key and slug | `PC-S02-B`; the full slug is the stem plus `-year-b`. No form, branch or occurrence suffix is admitted. Every reading of no. 5 has one form only, so the target carries no reading branch |
 | Registry checks | The Ordinary Time owner arithmetic does not apply to a `PC-S` parent outside Ordinary Time II–XXXIII. The owner rule for such a parent is `temporal/shared/formularies/<required-slug-stem>/`, here `pc-s02-second-sunday-of-advent`. No. 5 for Year B agrees with both national calendars and with the *Ordo lectionum Missae* below |
-| Edition disposition | [Formula dispositions](../../../registry/formula-dispositions.md), row `PC-S02-B`, added at this resolution: adopted as the stable registry lists it, with no cycle expansion. Dated result in [2026 occurrences](../../../registry/occurrences-2026.md), row `PC-S02-B`, added at this resolution. The registry [README](../../../registry/README.md) records the addition and the owner's opening. `scripts/_proper_study.py::postconciliar_shared_owner` resolves the row to the owner below |
-| Canonical Missal owner | [Second Sunday of Advent](../../shared/formularies/pc-s02-second-sunday-of-advent/propers/verified.md), at the registry-fixed path under this edition-locale, opened at this resolution and shared with the Year A and Year C targets. It alone carries the formulary's witnesses, locators, element boundaries, variation check and rights disposition; this record cites its result and restates none of its evidence. Nothing is imported from the English edition-locale |
-| Build edge | Added at this resolution: the Makefile declares, against `$(POSTCONCILIAR_ES_US_ROOT)`, `temporal/shared/formularies/pc-s02-second-sunday-of-advent/propers/verified.md` as a prerequisite of this identity's study, `-synthesis` and `-homily` PDFs, and the edition-locale's `registry/*.md` as a prerequisite of every PDF under it |
+| Edition disposition | [Formula dispositions](../../../registry/formula-dispositions.md), row `PC-S02-B`, added at the first resolution: adopted as the stable registry lists it, with no cycle expansion. Dated result in [2026 occurrences](../../../registry/occurrences-2026.md), row `PC-S02-B`, added at the first resolution. The registry [README](../../../registry/README.md) records the addition and the owner's opening. Both rows were checked again on 13 December 2026 against the re-read witnesses and stand unchanged. `scripts/_proper_study.py::postconciliar_shared_owner` resolves the row to the owner below (run again on 13 December 2026) |
+| Canonical Missal owner | [Second Sunday of Advent](../../shared/formularies/pc-s02-second-sunday-of-advent/propers/verified.md), at the registry-fixed path under this edition-locale, opened at the first resolution and shared with the Year A and Year C targets. It alone carries the formulary's witnesses, locators, element boundaries, variation check and rights disposition; this record cites its result and restates none of its evidence. Its formulary table was checked again on 13 December 2026 against a fresh copy of the 2002 Missal and stands unchanged. Nothing is imported from the English edition-locale |
+| Build edge | Added at the first resolution: the Makefile declares, against `$(POSTCONCILIAR_ES_US_ROOT)`, `temporal/shared/formularies/pc-s02-second-sunday-of-advent/propers/verified.md` as a prerequisite of this identity's study, `-synthesis` and `-homily` PDFs, and the edition-locale's `registry/*.md` as a prerequisite of every PDF under it. On 13 December 2026 `make -n -p PROVIDER=claude` listed the owner record and the three registry records among the prerequisites of all three PDFs |
 | Missal | *Misal Romano, tercera edición*, for the dioceses of the United States of America, Spanish: confirmed 1 July 2016 (Prot. n. 170/14), usable from Pentecost 2018, required from the First Sunday of Advent, 2 December 2018; © 2014 USCCB–CEM, United States proper texts © 2017 USCCB (`src/sources/inventories/liturgical-spanish-us-rights-v1.toml` `[the_misal_romano]`, verified there on 12 December 2026). **Not held and not read.** Latin base *Missale Romanum*, editio typica tertia (2002), *reimpressio emendata* (2008), read for the formulary through the owner |
 | Leccionario | The Mexican *Leccionarios* I–III of the Comisión Episcopal de Pastoral Litúrgica of the Conferencia Episcopal Mexicana (© 1987, fifth edition September 2004), as the USCCB publishes their readings in Spanish at <https://bible.usccb.org/es>, by the maintainer's choice of 12 December 2026 (registry README; rights record `[the_leccionario]`). No United States Spanish *Leccionario* is in use; the 2009 book is not used. The printed Mexican volumes were not inspected, so whether they print no. 5 at this Sunday is unverified; the number used here is the *Ordo*'s and the national calendars' |
 | Other controlling books | *Ordo lectionum Missae*, editio typica altera (1981), no. 5, and its *Praenotanda*; the *Normae universales de anno liturgico et de calendario* and the *Calendarium Romanum generale*, read in the Latin printed in the 2002 Missal; the General Instruction for the United States (see *General Instruction states read*); the USCCB *Liturgical Calendar for the Dioceses of the United States of America* for 2026 and 2027, with the 2027 calendar's Spanish appendix |
@@ -54,9 +80,12 @@ tiempo*, begins on printed p. 54 (PDF p. 56); the first entry of its group
 *Tiempo de Adviento y Tiempo de Navidad* is printed «[I, II, III, IV] Domingo
 de Adviento». This Sunday's title in that list is therefore «II Domingo de
 Adviento». Read on 12 December 2026 in the text layer of the hash-matched
-copy described under *Dated official witnesses*. The passage had not been
-registered; this stage registered it as
-`passage.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2027.titulos-liturgicos-adviento-y-navidad`.
+copy described under *Dated official witnesses*, and read again on 13
+December 2026 in a fresh copy that matched the same hash, with the same
+result. The passage had not been registered; the first resolution registered
+it as
+`passage.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2027.titulos-liturgicos-adviento-y-navidad`,
+and it is bound in `research/source-bindings.toml`.
 
 The rights position is `[celebration_titles]` in
 `src/sources/inventories/liturgical-spanish-us-rights-v1.toml`: the single
@@ -66,14 +95,15 @@ list by date and page; the list itself is not reproduced.
 The USCCB's Spanish readings page for the date heads the day differently. The
 rights record, which read that page on 12 December 2026, records the Advent
 pages' headings as «Primer Domingo de Adviento» and «Segundo Domingo de
-Adviento». This stage could not read the page itself (see *Dated official
+Adviento». Neither resolution read the page itself (see *Dated official
 witnesses*). That heading is quoted only as the page prints it and only where
 the page is the thing cited; the leaf's name for the day is the list's form.
 
 ## Occurrence on 6 December 2026
 
 **Computation (finding aid only).** `tools/tpt calendar-days day --calendar
-postconciliar --date 2026-12-06 --json` returns two candidates: `advent-2`,
+postconciliar --date 2026-12-06 --json` (run on 12 and again on 13 December
+2026, with the same answer) returns two candidates: `advent-2`,
 Second Sunday of Advent (temporal, First Sunday of Advent + 7), and
 `saint-nicholas-bishop`, an optional memorial pinned to 6 December; season
 Advent, Sunday cycle B, weekday cycle I, liturgical year 2027, nothing
@@ -83,9 +113,10 @@ Advent begins with Evening Prayer I of the Sunday that falls on or nearest
 Sunday. The liturgical year ends in 2027: `2027 mod 3 = 2` is Year B.
 
 **Precedence (finding aid only).** `tools/tpt calendar-rubrics day --calendar
-postconciliar --date 2026-12-06 --json` returns `advent-2` as the settled
+postconciliar --date 2026-12-06 --json` (run again on 13 December 2026)
+returns `advent-2` as the settled
 winner on the basis `place-2-great-day` (locus “NUALC 59 table 2; NUALC 5”).
-The governing loci were read on 12 December 2026 in the Latin *Normae
+The governing loci were read on 12 December 2026, and again on 13 December, in the Latin *Normae
 universales* printed in the 2002 Missal (see the owner for the artifact and its
 hash): no. 5 (physical pp. 64–65), under which the Sundays of Advent, Lent and
 Easter take precedence over every feast of the Lord and every solemnity, and a
@@ -106,14 +137,14 @@ taken only on weekdays, so it brings nothing into this Sunday.
 
 | Witness | Identity and check | What it states |
 | --- | --- | --- |
-| USCCB, *Liturgical Calendar for the Dioceses of the United States of America* 2027 | Registered artifact `artifact.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2027.usccb-pdf-d7997b57`. A fresh copy fetched from the recorded publisher URL on 12 December 2026 matched the registered SHA-256 `d7997b57de96fdbf6433af917a65597b108c720c930f3c39356bf0f5058074ce` and 662,348 bytes before any page was read. Restricted; not retained | Printed p. 5 (PDF p. 7): the principal celebrations of the liturgical year 2027, which begins with the First Sunday of Advent on 29 November 2026; Sunday cycle Year B from 29 November 2026 to 21 November 2027; the Lectionary and Missal identities of the English edition. Printed p. 11 (PDF p. 13), under the heading *Year B – Weekdays I*, read in the text layer: 6 December, Sunday, Second Sunday of Advent, violet; Is 40:1-5, 9-11 / 2 Pt 3:8-14 / Mk 1:1-8; Lectionary (5); Psalter Week II. No other celebration and no bracketed optional memorial stands on the date. Spanish appendix: miscellaneous note 6 (printed p. 52, PDF p. 54) says in Spanish that the liturgical year 2027 begins on the First Sunday of Advent, 29 November 2026; the proper calendar of the United States in Spanish (PDF p. 55) has nothing on 6 December (its December entries are the Immaculate Conception on 8 December and Our Lady of Guadalupe on 12 December); the *Títulos litúrgicos* list (printed p. 54, PDF p. 56) as above |
-| USCCB, *Liturgical Calendar for the Dioceses of the United States of America* 2026 | Registered artifact `artifact.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2026.usccb-pdf-4bd9add0`. A fresh copy fetched from the recorded publisher URL on 12 December 2026 matched the registered SHA-256 `4bd9add07512396a2323aa977bc4816a5fad6348262e12740bcee97c77372d02` and 839,777 bytes. Restricted; not retained | Printed p. 45 (PDF p. 47), under *Year B – Weekdays I*: the same entry for 6 December as the 2027 calendar, with the same citations, Lectionary number, Psalter week and colour, and no other celebration on the date |
-| USCCB, Spanish readings page for 6 December 2026, <https://bible.usccb.org/es/bible/lecturas/120626.cfm> | No state of this page is registered. A direct request on 12 December 2026 was answered HTTP 403 with a 15,748-byte connection-check page (SHA-256 `487b4536…`); no attempt was made to defeat it, and the page's content was not read by this stage. The rights record holds the state read on 12 December 2026 (55,772 bytes, SHA-256 `ea549b7471252933a0ab4f85bb2f88b9f90da95edb32ba2ff72770213adb0c69`, unregistered). The Internet Archive lists captures of the URL, the latest dated 7 December 2026; none is registered and none was read here | Recorded in `liturgical-spanish-us-rights-v1.toml`, not re-read here: the day's heading «Segundo Domingo de Adviento»; the readings headed «Lectionary: 5»; the notice that the readings are taken from the CEM's *Leccionarios* I–III, used with permission; and the caution that the page prints Mexico's responsorial psalms and that a parish may use a different text. **Not read by anyone for this leaf:** the page's Spanish citations of each reading, its psalm locator and response, its acclamation verse, and the verses its psalm strophes actually sing. Research must read a registered state of the page before the documents say anything the page alone would show |
+| USCCB, *Liturgical Calendar for the Dioceses of the United States of America* 2027 | Registered artifact `artifact.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2027.usccb-pdf-d7997b57`. Fresh copies fetched from the recorded publisher URL on 12 and 13 December 2026 each matched the registered SHA-256 `d7997b57de96fdbf6433af917a65597b108c720c930f3c39356bf0f5058074ce` and 662,348 bytes before any page was read. Restricted; not retained | Printed p. 5 (PDF p. 7): the principal celebrations of the liturgical year 2027, which begins with the First Sunday of Advent on 29 November 2026; Sunday cycle Year B from 29 November 2026 to 21 November 2027; the Lectionary and Missal identities of the English edition. Printed p. 11 (PDF p. 13), under the heading *Year B – Weekdays I*, read in the text layer: 6 December, Sunday, Second Sunday of Advent, violet; Is 40:1-5, 9-11 / 2 Pt 3:8-14 / Mk 1:1-8; Lectionary (5); Psalter Week II. No other celebration and no bracketed optional memorial stands on the date. Spanish appendix: miscellaneous note 6 (printed p. 52, PDF p. 54) says in Spanish that the liturgical year 2027 begins on the First Sunday of Advent, 29 November 2026; the proper calendar of the United States in Spanish (PDF p. 55) has nothing on 6 December (its December entries are the Immaculate Conception on 8 December and Our Lady of Guadalupe on 12 December); the *Títulos litúrgicos* list (printed p. 54, PDF p. 56) as above |
+| USCCB, *Liturgical Calendar for the Dioceses of the United States of America* 2026 | Registered artifact `artifact.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2026.usccb-pdf-4bd9add0`. Fresh copies fetched from the recorded publisher URL on 12 and 13 December 2026 each matched the registered SHA-256 `4bd9add07512396a2323aa977bc4816a5fad6348262e12740bcee97c77372d02` and 839,777 bytes. Restricted; not retained | Printed p. 45 (PDF p. 47), under *Year B – Weekdays I*: the same entry for 6 December as the 2027 calendar, with the same citations, Lectionary number, Psalter week and colour, and no other celebration on the date |
+| USCCB, Spanish readings page for 6 December 2026, <https://bible.usccb.org/es/bible/lecturas/120626.cfm> | No state of this page is registered. A direct request on 12 December 2026 was answered HTTP 403 with a 15,748-byte connection-check page (SHA-256 `487b4536…`); no attempt was made to defeat it, and the page's content was not read for this leaf. The rights record holds the state it read on 12 December 2026 (55,772 bytes, SHA-256 `ea549b7471252933a0ab4f85bb2f88b9f90da95edb32ba2ff72770213adb0c69`, unregistered). The Internet Archive lists captures of the URL, the latest dated 7 December 2026; none is registered and none was read. On 13 December 2026 the production's coordinator decided that the page stays unread and that no other route to it is to be tried; the re-resolution made no request to it | Recorded in `liturgical-spanish-us-rights-v1.toml`, not re-read here: the day's heading «Segundo Domingo de Adviento»; the readings headed «Lectionary: 5»; the notice that the readings are taken from the CEM's *Leccionarios* I–III, used with permission; and the caution that the page prints Mexico's responsorial psalms and that a parish may use a different text. **Not read by anyone for this leaf, and under the coordinator's decision not to be read:** the page's Spanish citations of each reading, its psalm locator and response, its acclamation verse, and the verses its psalm strophes actually sing. The documents therefore cite each reading by *Leccionario* no. 5 and the *Ordo*'s Latin boundaries verified on the 1981 scan, link to the page without describing what it prints, and say that the Spanish psalm division and acclamation are unverified against it |
 
 Computation, precedence and both calendars agree on the celebration, the
 cycle, the Lectionary number and every reading's chapter and verses; nothing
-fails closed. The Spanish readings page's own citations remain unread (see
-*Remaining verification for research*).
+fails closed. The Spanish readings page's own citations remain unread, by the
+coordinator's decision (see *Remaining verification for research*).
 
 **The days around it.** The 2027 calendar gives Monday 7 December to the
 Memorial of Saint Ambrose (no. 181) and Tuesday 8 December to the Solemnity of
@@ -133,10 +164,11 @@ used*). Missal elements are cited to the owner, whose record holds their
 locators, incipits and findings. Lectionary boundaries were read in the two
 national calendars and in the *Ordo lectionum Missae*, editio typica altera
 (1981), no. 5, *Dominica secunda Adventus*, Year B, read on 12 December 2026
+and again on 13 December 2026
 in the page image (130 dpi) of printed p. 6, artifact p. 60, of the registered
 scan
 `artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e`
-(fresh copy from the recorded Internet Archive location, SHA-256
+(fresh copies from the recorded Internet Archive location on each date, SHA-256
 `ed4bc14e6c5f885be9cb220f4edbdd23c1db749b53c1489058d6e54cfaf7fd0d`, 21,487,058
 bytes, matched before reading). The same page carries Year A (no. 4), whose
 Alleluia verse no. 5 takes by reference.
@@ -154,7 +186,7 @@ is the Hebrew.
 | 1 | `entrance-antiphon` | Antífona de entrada *Populus Sion, ecce Dominus veniet*; Cf. Is 30, 19. 30; owner | Introductory Rites, at the entrance. A free adaptation, marked *Cf.* by the Missal (owner, finding 4) | required |
 | 2 | `collect` | Oración colecta *Omnipotens et misericors Deus, in tui occursum Filii festinantes*; owner | Concludes the Introductory Rites. No Gloria precedes it on this Sunday. Long conclusion | required |
 | 3 | `first-reading` | Primera lectura: Is 40, 1-5. 9-11; *Leccionario* no. 5 | Liturgy of the Word. One form only, in two segments. Opens with the double command to console God's people (v. 1) and runs through the voice in the desert, the levelled valleys and mountains and the glory of the Lord seen by all flesh (v. 5); omits vv. 6–8 (all flesh is grass; the word of God stands for ever); resumes with the herald on the high mountain who tells the cities of Judah *Ecce Deus vester* (v. 9), the Lord coming in strength with his reward (v. 10) and the shepherd gathering the lambs (v. 11). Ends before v. 12. The *Ordo* prints the titulus *Parate viam Domini* and the incipit *Consolamini, consolamini populum meum* | required |
-| 4 | `responsorial-psalm` | Salmo responsorial: Sal 84 (85), 9ab-10. 11-12. 13-14; R. (8); *Leccionario* no. 5 | After the first reading. Three strophes. Vv. 1–7, v. 8 except as the response, and v. 9cd are not sung. The *Ordo* prints *Ps 84, 9ab-10. 11-12. 13-14* and the response (v. 8) *Ostende nobis, Domine, misericordiam tuam, et salutare tuum da nobis*, which agrees word for word with the tracked Clementine v. 8. Hebrew and Vulgate verse numbers coincide in this psalm, both counting the title as v. 1. The Mexican psalter's text and the verses the USCCB page sings are unread (see the rights record's `psalm_caution`) | required |
+| 4 | `responsorial-psalm` | Salmo responsorial: Sal 84 (85), 9ab-10. 11-12. 13-14; R. (8); *Leccionario* no. 5 | After the first reading. Three strophes. Vv. 1–7, v. 8 except as the response, and v. 9c are not sung (the *Nova Vulgata* prints v. 9 in three lines; 9ab ends with *et sanctos suos*, so the unsung remainder is the third line, *et ad eos, qui convertuntur corde*; corrected by the research stage on 13 December 2026 from "9cd"). The *Ordo* prints *Ps 84, 9ab-10. 11-12. 13-14* and the response (v. 8) *Ostende nobis, Domine, misericordiam tuam, et salutare tuum da nobis*, which agrees word for word with the tracked Clementine v. 8. Hebrew and Vulgate verse numbers coincide in this psalm, both counting the title as v. 1. The Mexican psalter's text and the verses the USCCB page sings are unread (see the rights record's `psalm_caution`) | required |
 | 5 | `second-reading` | Segunda lectura: 2 Pe 3, 8-14; *Leccionario* no. 5 | One form only. Opens with the one day and the thousand years with the Lord (v. 8) and runs through the Lord's patience, the day coming like a thief, the question what manner of people they ought to be, the waiting for new heavens and a new earth, to the charge to be found spotless and at peace (v. 14). V. 15 is not read. The *Ordo* prints the titulus *Novos caelos et terram novam exspectamus* and the incipit *Unum hoc non lateat vos, carissimi* | required |
 | 6 | `acclamation` | Aclamación antes del Evangelio: Lc 3, 4. 6; *Leccionario* no. 5 | Before the Gospel. The *Ordo* prints *Ut supra, n. 4*, and no. 4 gives *Lc 3, 4. 6: Parate viam Domini, rectas facite semitas eius; videbit omnis caro salutare Dei*, without *Cf.* The verse is Luke's citation of Isaiah 40:3–5 with v. 5 omitted | required |
 | 7 | `gospel` | Evangelio: Mc 1, 1-8; *Leccionario* no. 5 | One form only. The title verse (v. 1); the citation of the messenger and the voice in the desert (vv. 2–3); John baptizing in the desert, the people confessing their sins in the Jordan, his clothing and food (vv. 4–6); his preaching of one mightier who will baptize with the Holy Spirit (vv. 7–8). Ends before v. 9. The *Ordo* prints the titulus *Rectas facite semitas Domini* and the incipit *Initium Evangelii Iesu Christi Filii Dei* | required |
@@ -262,17 +294,22 @@ and agree with the rows above.
 ## Spanish names used
 
 From `src/sources/inventories/liturgical-terms-es-us-v1.toml`, which records
-each form's source and whether it was read there:
+each form's source and whether it was read there. Its «USCCB page» is the
+Spanish readings page for 29 November 2026 (`112926.cfm`), not this Sunday's,
+and the termbase itself warns that its sources were read through a fetch that
+summarised each page. The states below are the termbase's, checked against it
+on 13 December 2026; the re-resolution did not re-read the IGMR or the USCCB
+page:
 
 | Unit | Spanish name | Termbase state |
 | --- | --- | --- |
 | Entrance Antiphon | Antífona de entrada | verified (IGMR-es n. 256) |
 | Collect | Oración colecta | verified (IGMR-es nn. 54, 259) |
-| First Reading | Primera lectura | verified (USCCB page heading; IGMR-es n. 128) |
+| First Reading | Primera lectura | verified (USCCB page heading, 29 November 2026; IGMR-es n. 128) |
 | Responsorial Psalm | Salmo responsorial | verified (IGMR-es n. 61) |
-| Second Reading | Segunda lectura | verified |
-| Gospel Acclamation | Aclamación antes del Evangelio | verified (USCCB page heading) |
-| Gospel | Evangelio | verified |
+| Second Reading | Segunda lectura | verified (USCCB page heading, 29 November 2026; IGMR-es n. 130) |
+| Gospel Acclamation | Aclamación antes del Evangelio | verified (USCCB page heading, 29 November 2026) |
+| Gospel | Evangelio | verified (USCCB page heading, 29 November 2026; IGMR-es n. 60) |
 | Prayer over the Offerings | Oración sobre las ofrendas | verified (IGMR-es n. 77) |
 | Preface | Prefacio | verified (IGMR-es nn. 79a, 216) |
 | Communion Antiphon | Antífona de la Comunión | **unverified**: the *Misal* was not read; IGMR-es n. 269 has «antífona de Comunión» without the article |
@@ -360,7 +397,7 @@ proclaimed sense.
 
 ## Sources read for this resolution
 
-The existing source library was read before anything was fetched: the artifact
+**First resolution, 12 December 2026.** The existing source library was read before anything was fetched: the artifact
 records of both national calendars, the 2002 Missal, the 2008 *Notitiae*
 variation list, the 1981 *Ordo* and its registered passages, the registered
 General Instruction states, the Torres Amat edition (work, edition, book index,
@@ -382,60 +419,94 @@ fetched directly on 12 December 2026 (HTTP 200, 58,239 bytes, SHA-256
 matches no registered state of the page, and only nos. 1509 and 1513 were
 relied on. Nothing fetched is retained in the repository.
 
+**Re-resolution, 13 December 2026.** The existing records were read first:
+this leaf's context, manifest and composition audit, the es-US owner, the
+edition registry, the Makefile edges, the research handoff (whose generated
+block the driver had checked current), the counterpart's `research/context.md`
+after checking its SHA-256 against the handoff (`e9ef4e05…`, unchanged), the
+artifact and passage records named above, the Spanish rights record, the
+termbase and the production plan's authorization. The prior run's results and
+the leaf's `evaluations/blocking-findings-v1.toml` were read as carry-forward
+evidence, not as acceptance. Then fetched whole from their recorded locations
+and matched to their registered hashes before reading: both national calendars
+(`4bd9add0…`, `d7997b57…`), the 1981 *Ordo* scan (`ed4bc14e…`), the 2002
+Missal (`0b458944…`) and the chapter VIII General Instruction capture
+(`dbdf98d9…`). The chapter II and VII captures, the *Notitiae* issue, the *Nova
+Vulgata* pages, the *Book of Blessings* transcription and the *Ordo*'s
+artifact pp. 33 and 151–152 were not re-read at this stage; their rows above
+rest on the first resolution and on the prior run's research and review, and
+are open to this run's research. The USCCB Spanish readings page was not
+approached. Nothing fetched is retained in the repository.
+
 ## Remaining verification for research
 
-- **The Spanish readings page.** Read a registered state of
-  <https://bible.usccb.org/es/bible/lecturas/120626.cfm> (or register one)
-  before the documents rely on it: its Spanish citation of each reading, the
-  psalm locator, response and the verses its strophes sing (Mexico's psalter),
-  the acclamation verse, and the heading as it prints it. Where the page's
-  citations differ from the *Ordo*'s, keep both, as the edition registry does
-  for the First Sunday.
-- **Register and bind what was read here.** Bind the Missal (physical pp.
-  64–65, 67, 70–71, 81, 84–96, 311, 370–371, 379), the *Ordo* (artifact pp. 33,
-  40, 48, 60, 151–152), both national calendars (2026 printed p. 45; 2027
-  printed pp. 5, 11, 51–54, PDF pp. 7, 13, 53–56), the three General
-  Instruction states, the *Notitiae* list, the *Nova Vulgata* Isaiah page, the
-  Torres Amat verse files and scan collation, and the new title passage in
-  `research/source-bindings.toml`. The *Book of Blessings* transcription state
-  `697ad9d4…` needs registration, or the documents must not rely on it.
-  *Done by source registration on 12 December 2026:* that state is
-  registered as a restricted artifact under
-  `work.catholic-church.de-benedictionibus` and bound (binding 74), and the
-  bindings of the Missal and both calendars now carry the pages above.
-- **Isaiah 40:1, 40:9 and the glosses.** Compare the *Nova Vulgata*, the
-  Clementine and the Hebrew at vv. 1, 3, 5, 9 and 10, and check the Torres Amat
-  scan for the italic additions in vv. 5 and 10, before any quotation.
-- **Psalm 84 (85):9.** How the Mexican psalter numbers and divides v. 9, and
-  how v. 9's last member stands in the Hebrew, the Vulgate and the *Nova
-  Vulgata*.
-- **Mark 1:2–3.** The composite citation (Malachi 3:1 with Isaiah 40:3), the
-  textual difference between *in Isaia propheta* and the variant that reads
-  "in the prophets", and the title verse's *Filii Dei*: passage-level research of the
-  Gospel.
-- **The owner's open questions.** Through the owner: the antiphons against the
-  *Nova Vulgata* and any older Latin source; the early witnesses of the
-  orations; the antecedents of the Preface and blessing; the Spanish
-  altar-book collation (not possible while the *Misal* is not held).
+The prior run's research and source registration already acted on most of the
+items below, and its records stand in the leaf (`research/scope.md`,
+`research/renderings.toml`, `research/source-bindings.toml`,
+`research/source-dispositions.toml`, the chronology records, `propers/verified.md`,
+`instance/manifest.md` and `research/review-dependencies.toml`). They are
+carry-forward evidence for this run, never inherited verification: this run's
+research re-checks each at its source before relying on it.
+
+- **The Spanish readings page: closed by decision.** On 13 December 2026 the
+  production's coordinator decided that
+  <https://bible.usccb.org/es/bible/lecturas/120626.cfm> stays unread and that
+  no workaround is to be tried. Its Spanish citations, its psalm locator,
+  response and sung verses (Mexico's psalter) and its acclamation verse
+  therefore stay unverified against the Spanish page, and the records and
+  documents say so. Readings are cited by *Leccionario* no. 5 and the *Ordo*'s
+  Latin boundaries verified on the 1981 scan (Is 40, 1-5. 9-11; Sal 84 (85),
+  9ab-10. 11-12. 13-14, R. 8; 2 Pe 3, 8-14; Lc 3, 4. 6; Mc 1, 1-8). The page's
+  heading «Segundo Domingo de Adviento» is quoted, if at all, only as the
+  rights record reports it.
+- **Registrations and bindings.** The pages read here (Missal physical pp.
+  64–65, 67, 70–71, 81, 84–96, 311, 370–371, 379; *Ordo* artifact pp. 33, 40,
+  48, 60, 151–152; 2026 calendar printed p. 45; 2027 calendar printed pp. 5,
+  11, 51–54, PDF pp. 7, 13, 53–56), the three General Instruction states, the
+  *Notitiae* list, the *Nova Vulgata* pages, the Torres Amat verse files and
+  scan collation, the title passage and the *Book of Blessings* transcription
+  state `697ad9d4…` were registered and bound by the prior run's source
+  registration (the last as binding 74). Source registration in this run
+  confirms that every source this run actually reads is bound with the loci
+  read, and binds anything new.
+- **Isaiah 40, Psalm 84 (85):9, 2 Peter 3 and Mark 1:2–3.** The *Nova
+  Vulgata*, Clementine and Hebrew comparisons at Is 40:1–10, the division of
+  Ps 84:9 in the Latin editions, the readings of 2 Pt 3:10 and 3:12, the
+  composite citation at Mk 1:2–3 with *in Isaia propheta*, and the Torres Amat
+  italic additions are recorded in `propers/verified.md` findings 1–6 and the
+  `ta-*` notes of `research/renderings.toml`. Re-check what the documents
+  quote. The prior review's advisory on Is 40:10 (the verse file omits
+  «que», which the scan prints in roman type; RES-008) is still open in the
+  edition's scan collation and in the `ta-is-40-9-11` note. The Mexican
+  psalter's division of v. 9 cannot be read (see above).
+- **The owner's open questions.** Through the owner: the antiphons' older
+  Latin sources, the early witnesses of the orations, the antecedents of the
+  Preface and blessing; the Spanish altar-book collation stays impossible while
+  the *Misal* is not held (owner finding 5).
 - **The Spanish General Instruction.** If a state of the USCCB's Spanish text
   can be registered, check nos. 48, 61, 62, 87, 355, 365, 372 and 374 against
-  the English United States state read here.
-- **Chronology.** Write `research/chronology-inputs.toml` against the twelve
-  keys above, in order, with the owner as `shared_owner`, and generate the
-  annotations and table with `tools/tpt proper-chronology` under the
-  presentation the three-document profile requires. The psalm is the *Ordo*'s
-  Psalm 84, Hebrew 85, with v. 9 partial; the Entrance antiphon is an
-  adaptation of Isaiah 30:19, 30 (with 30:29 recorded by the owner); the
-  Communion antiphon is Baruch 5:5 and 4:36, in that order; the acclamation is
-  Luke 3:4, 6. The orations, Preface and blessing are not Scripture. No
-  biblical date is asserted in this record.
-- **Instance and leaf audit.** Write `instance/manifest.md` and
-  `propers/verified.md` in line with this record: the keys and order above,
-  the branch IDs, the witnesses actually read and their states, the Spanish
-  title and its source, and the unread Spanish readings page kept open.
+  the English United States states read here. No route to it is open now.
+- **Chronology.** `research/chronology-inputs.toml` gives the twelve keys
+  above, in order, with the owner as `shared_owner`; the record, annotations
+  and table were generated under `orientation-v4`. The record pins, by hash,
+  the stable registry, this edition-locale's `README.md` and
+  `formula-dispositions.md`, `instance/manifest.md`, `propers/verified.md`,
+  the chronology inputs and the owner's `propers/verified.md`; all seven
+  matched on 13 December 2026. Any change to one of them requires
+  regenerating the record and annotations with `tools/tpt proper-chronology`
+  before research review. The psalm is the *Ordo*'s Psalm 84, Hebrew 85, with
+  v. 9 partial; the Entrance antiphon is an adaptation of Isaiah 30:19, 30
+  (with 30:29 recorded by the owner); the Communion antiphon is Baruch 5:5 and
+  4:36, in that order; the acclamation is Luke 3:4, 6. The orations, Preface
+  and blessing are not Scripture. No biblical date is asserted in this record.
+- **Instance and leaf audit.** `instance/manifest.md` and `propers/verified.md`
+  agree with this record's keys, order, branch IDs, title and witnesses, and
+  `propers/verified.md` records the coordinator's decision on the Spanish page.
+  They were left unchanged at the re-resolution so that the chronology record
+  stays current.
 - **Dependencies.** `research/review-dependencies.toml` declares the external
   owners relied on: the Second Sunday of Advent owner under this edition-locale
-  and this edition-locale's registry records (`README.md`,
-  `formula-dispositions.md`, `occurrences-2026.md`); the Spanish rights record
-  and termbase; the Latin rights record; and, as computation inputs only,
-  `src/sources/calendars/postconciliar/propers.yaml` and `rubrics.yaml`.
+  and this edition-locale's registry directory; the Spanish rights record and
+  termbase; the Latin rights record; and, as computation inputs only,
+  `src/sources/calendars/postconciliar/propers.yaml` and `rubrics.yaml`, with
+  the research's further finding aids and chronology corpus.

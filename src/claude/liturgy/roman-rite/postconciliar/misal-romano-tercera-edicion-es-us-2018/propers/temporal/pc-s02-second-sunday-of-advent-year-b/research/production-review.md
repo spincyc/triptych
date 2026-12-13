@@ -433,3 +433,571 @@ orientation-v4 requirements: pass. `check-proper-components` in the scope
 phase and, for the research edition, in the content phase: pass.
 `tools/tpt web-edition` into the run's author-study iteration-4 probe root:
 converts.
+
+## Author-study, run afcf740e1cc0fab3, iteration 0
+
+Revised 13 December 2026 in `proper-study` v22, run `afcf740e1cc0fab3`
+(workflow digest `26fd63bbfbd4…`, seed commit `00bcf8e75357…`), stage
+`author-study`, iteration 0, by `claude-opus-5-5` in a fresh Claude Code
+harness subagent (dispatched reasoning effort high). The study was opened
+from the one committed by run `d021b7e0f3afa090` and checked against this
+run's research records, accepted at research review iteration 2. Where the
+records support the earlier study it was kept. The standing findings of that
+run's fifth study review (STU-027 blocking; STU-028 to STU-030 advisory) were
+decided on the evidence. No research record was changed.
+
+### Changes the research records required
+
+- **Jerome, *Tractatus in Marci evangelium* I (Morin, pp. 319-328).** The
+  homily is now used where the records place it, read on the registered
+  page images (leaves 0331-0333 and 0337 fetched again; each SHA-256 matches
+  its artifact id). In «Cada texto en su lugar», on Mc 1, 1, *Initium
+  evangelii, finis legis est* (p. 319); on Mc 1, 2, his third explanation of
+  Isaiah's name (pp. 319-320), placed between his two in the commentary on
+  Matthew and Bede's two. In the first interpretation, John the voice and
+  the Lord *sermo*, *servus praecedit dominum* (p. 319), and *Ego, qui
+  visibilis sum, do aquam visibilem* (p. 324) beside Gregory, Ambrose and
+  Cyril. In «Lo que la voz no puede dar», a paragraph of its own: *illud
+  datum est in paenitentia, hoc in gratia*, then *Ibi paenitentia
+  tribuitur, ibi venia: hic victoria* (p. 321), which on its face gives
+  John's baptism the pardon Gregory denies it; *vera remissio peccatorum in
+  Xpisti sanguine est, in Trinitatis mysterio* (p. 325), close to Gregory on
+  where the true remission lies; the *quasi praevium quoddam* clause with
+  its subject unnamed and the reading of other witnesses (FL *praelium …
+  et*) that calls nothing forerunner. The homily is not counted with
+  Gregory, Bede and Ambrose, the witnesses are not called unanimous, and the
+  homily is not said to be silent on remission (scope section 4, item 4;
+  bindings 94 and 99). The four senses of the first interpretation name it
+  in the allegorical sense. Referencias gains the entry, and the scope
+  appendix and the rights paragraph name Morin's edition, with the authorship
+  resting on his restoration.
+- **Augustine, *En. in Ps.* 84, 11** is given with his whole list: the land
+  where the prophet was born, from which Christ was first preached, the
+  apostles, the prophets, the patriarchs, the temple, Abraham's seed and the
+  Virgin Mary who bore Christ.
+- **Augustine, *En. in Ps.* 84, 9** in the third interpretation now says
+  what he says: we still pray «danos tu salvación» because God gave Christ as
+  man and will give him as God; we are sons in hope; Rom 8, 25 is Paul's; and
+  what is awaited with patience is to see what we believe.
+- **Gregory, Hom. 7, 3 and 20, 4** are now used: the mind John's baptism
+  did not wash with pardon; John himself a valley, else not filled with the
+  Spirit of grace. Gregory's own question in 7, 3 (why does he baptize who
+  does not forgive sins by baptism) replaces the earlier statement that
+  Gregory and Bede ask the study's question. The Gregory entry in
+  Referencias now reads 7, 1-3 and 20, 2-4, 7 and 10.
+- **The four senses of the first interpretation** follow
+  `research/interpretations.md`: Bede's daily baptism in the Spirit and the
+  teachers who still cry (Jerome) are in the moral sense; the anagogical
+  sense rests on Gregory's two forerunners (7, 1); the allegorical sense
+  keeps Jerome's desert of the pagan peoples.
+- **Theodoret on Bar 5, 3-4**: the names belong to the Jerusalem of his own
+  day, made bright and famous by the saving Passion; Referencias cites PG 81,
+  cols. 777-780, the page images the records now rely on.
+
+### Standing findings
+
+- **STU-027 (blocking).** Every instance was rewritten so that no Father
+  answers a question he was not asked or asks one he did not ask, and each
+  comparison is stated once as the study's. Section 20: Gregory «explica» why
+  the Baptist calls himself voice, by what his hearers know of their own
+  speech; the study's question about what way men can open to God is gone
+  («Para san Gregorio, ese camino va hacia el corazón»); Augustine's
+  *Justitia illa est quae est in confessione peccatorum* is given as a
+  statement; «Según él» for Gregory on Luke; «Gregorio y Ambrosio dividen,
+  pues, del mismo modo»; the question «¿Quién hace ese trabajo?» and «dos
+  respuestas» are gone, and the Fathers are said not to put the work in the
+  same hands; Cyril «atribuye el trabajo a Cristo»; the closing sentence says
+  Ambrose's distinction «permite tener juntas las dos explicaciones».
+  Section 40: the question about Peter's patience is gone; Gregory and
+  Ambrose are said to comment the axe in Luke and to speak there of
+  patience; the link to Peter is stated as the study's reading, with the
+  axe already placed and the one year asked. In passing, the same pattern was
+  removed from the opening (two sentences) and from the last paragraph of the
+  comparison («explicación» for «respuesta»).
+- **STU-028 (advisory).** Cyril reads the Septuagint's ewes with young; the
+  sentence gives them as believers from Israel who through the teaching of
+  the Law and the preaching of the prophets already carried the word about
+  Christ (PG 70, 3.4.22).
+- **STU-029 (advisory).** The verdict sentence after Gregory in section 20
+  and the paradox closer in section 40 were deleted; the evangelizas
+  paragraph in section 30 ends on the shared root of Marcos's title.
+- **STU-030 (advisory).** The second interpretation gives Mc 1, 8 a sentence,
+  as the study's reading beside Jerome and Cyril, and 2 Pe 3, 13 a paragraph
+  with Bede on that verse (the crown of justice according to each one's
+  contest); its anagogical sense names Bede.
+
+### Also changed
+
+The Aquinas rendering in section 20 begins «Preparen», the ustedes form.
+Nested quotation marks inside three own renderings are now « ».
+
+### Size
+
+About 12,180 words of the study's own Spanish from the opening through the
+comparison, counted on this run's web probe Markdown outside block
+quotations, and about 2,400 words of quotation. By the same count the
+committed study of run `d021b7e0f3afa090` (its iteration-4 probe) has about
+11,320 (the 11,620 recorded there came from a slightly different count). No
+block quotation was added or removed (45 renderings).
+
+### Checks run at this stage
+
+One at a time, from the repository root: `tools/tpt document-types refresh`:
+current. `check-content-preflight` on the research edition (every check) and
+`provenance-matches-run` with this run's header: pass. The proper-study
+content check with the presentation, format, authority and orientation-v4
+requirements and language es-US: pass. `check-proper-components` in the
+scope phase and, for the research edition, in the content phase: pass.
+`tools/tpt web-edition` into the run's author-study iteration-0 probe root:
+converts.
+
+### Research defects left for the reviewer
+
+Three research-review advisories stand in the records: RES-013 (the
+homily's own p. 321 parallel of John and his baptism as forerunners is not
+reported as such), RES-014 (the provenance of Morin's siglum χ is not
+stated) and RES-015 (a miscount of shared authors in the comparison of
+`research/interpretations.md`). The study does not depend on them: it
+quotes the p. 321 parallel itself and calls the witnesses only «los testigos
+que cita el editor».
+
+## Author-study, run afcf740e1cc0fab3, iteration 1
+
+Run `afcf740e1cc0fab3` of `proper-study` v22 (workflow digest
+`26fd63bbfbd4…`, seed commit `00bcf8e75357…`), stage `author-study`,
+iteration 1, by `claude-opus-5-5` in a fresh Claude Code harness subagent
+(dispatched reasoning effort high). A repair of the study for the four
+blocking findings of this run's first cold study review (STU-031 to
+STU-034). No research record was changed, and no source was read again: the
+repairs rest on the research records as accepted at research review
+iteration 2.
+
+### Blocking findings
+
+- **STU-031 (Jerome's homily on Mark at Mc 1, 4).** The paragraph on the
+  homily is now two. The first keeps p. 321 as it was (*illud … hoc in
+  gratia*; *Ibi paenitentia tribuitur, ibi venia: hic victoria*). The second
+  gives p. 325, ll. 16-20, in order and in the study's own Spanish, as
+  `scope.md` section 3.7 transcribes it: Jesus, who had no sin, is baptized
+  as a sinner, which is great mercy; in the Lord's baptism all sins are
+  forgiven; this is as a kind of forerunner of the Saviour's baptism (the
+  subject left unexpressed, as in the Latin); the true remission of sins is
+  in Christ's blood, in the mystery of the Trinity. It then says that the
+  homily does not say whether the Lord's baptism is the one Jesus receives
+  from John or the one he gives, and so does not say what it calls a
+  forerunner, and keeps the conclusion: close to Gregory on where the true
+  remission is, the *venia* of p. 321 neither withdrawn nor defined. The
+  reading of F and L (*praelium … et* for *praevium … est*) is now in the
+  scope appendix, in the paragraph on the cited authors, as Morin's
+  apparatus gives it; the body no longer speaks of the editor's witnesses.
+  The sigla are reported without saying what manuscripts they are, since
+  Morin's account of the witnesses was not read (`scope.md` section 3.7).
+- **STU-032 (the Communion antiphon in the first interpretation).** In «Quién
+  allana el camino», after Cyril, a paragraph gives the antiphon's words
+  (Jerusalem stands on the height and looks at the joy that comes to her from
+  her God) and the two verses of Baruch that follow its first verse: the Lord
+  brings back her children, and God has decreed to bring low every mountain
+  and fill the valleys so that Israel may walk (Bar 5, 6-7, checked in the
+  registered Torres Amat text). It says that the antiphon does not sing
+  verse 7, and states as the study's own comparison that in Baruch's chapter
+  the one who levels the way is God, as in Cyril. No Father is credited with
+  the link and the antiphon is given no further role.
+- **STU-033 (paragraphs ending one sentence late).** All eleven listed
+  closers were cut or replaced: 10 (Prayer after Communion) ends on the
+  Collect's two petitions; 20 (Preface and Entrance antiphon) ends on the
+  antiphon's voice; 20 (Gregory 7, 2) goes from the quotation to Jn 14, 23
+  and the vices that close the door; 20 (Augustine) ends on Mc 1, 5; 20
+  (Gregory and Ambrose) passes from their division to 2 Pe 3, 9; 30 (Gregory
+  7, 2) ends on Gregory; 30 (the double) ends on Jerome's two causes; 30
+  (Entrance antiphon) states the link, *in laetitia cordis vestri*; 40
+  (Rupert) ends on *Venite, benedicti*; 40 (the axe and the fig tree) ends on
+  the granted time that has an end; 40 (Augustine 84, 9) ends on the
+  Communion antiphon's *quae veniet*. Three more closers of the same kind
+  were cut: 20 «Juan solo puede anunciar porque antes ha oído»; 30 «El
+  mandato … pasa así, en Jerónimo, a la Iglesia para el mundo»; and the
+  paraphrase of Augustine's «danos a tu Cristo» just after the quotation.
+- **STU-034 (one formula for the study's own links).** The thirteen listed
+  instances and one more in the opening («Leídos uno junto a otro») were
+  rewritten so that each link says why one text bears on the other: the
+  Preface's humility seen in the herald who goes before the Word; the
+  Spirit in whom Jerome and Cyril see the comfort fulfilled is the Spirit
+  with which, in Mc 1, 8, the one who comes will baptize; the sacrifice
+  Augustine names is the one by which, in the Church's faith, sins are
+  expiated; those who say the Prayer after Communion have just been fed,
+  like the shepherd's flock; Augustine and Jerome see Christ in the psalm's
+  petition and in Isaiah's coming God; the Communion antiphon is sung while
+  the faithful come to receive; Gregory and Ambrose comment on Luke, not on
+  2 Peter, and describe the same granted time; the day is hastened by what
+  God waits for in 2 Pe 3, 9, because the letter joins hastening to
+  holiness; the letter's reason, that all this is to be dissolved, holds
+  for the two prayers about earthly things. The three leads no longer
+  share a skeleton or make «la Misa» the subject of their thesis; the
+  first ends on what the one who comes does, the second states its thesis
+  from Is 40, 1, the third opens on the scoffers' question and takes the
+  Preface's two comings as the Preface's own words.
+
+### Advisories cleared in passing
+
+STU-035: the opening no longer tours the book; the sentences announcing the
+comparison, the texts and the last appendix are gone, and the Torres Amat
+notice stays. STU-037: the comparison row is «Qué precede al perdón», with
+each cell matching the prose beneath the table, and the first row is «Texto
+de partida». STU-038: «Algo antes, en II, 67» for Ambrose; «habla de los dos
+precursores de las dos venidas» for Gregory 7, 1; the blessing's «tres
+invocaciones nombran»; «tres partes» for the first reading. Not cleared:
+STU-036 (the first interpretation's anagogical sense still rests on
+Gregory 7, 1, as `research/interpretations.md` gives it, whose fullest home
+is the third interpretation) and STU-039 (the inline Latin quotations from
+the homily on Mark, Gregory, Jerome and Bede still have no key in
+`research/renderings.toml`, a research-owned record; the new p. 325 passage
+is given in the study's own words and adds no quotation).
+
+### Size
+
+About 11,980 words of the study's own Spanish from the opening through the
+comparison, counted on this iteration's web probe Markdown outside block
+quotations by the same count that gave about 12,180 at iteration 0, and
+about 2,400 words of quotation. No block quotation was added or removed (45
+renderings).
+
+### Checks run at this stage
+
+One at a time, from the repository root: `tools/tpt document-types refresh`:
+current. `check-content-preflight` on the research edition (every check) and
+`provenance-matches-run` with this run's header: pass. The proper-study
+content check with the presentation, format, authority and orientation-v4
+requirements and language es-US: pass. `check-proper-components` in the
+scope phase and, for the research edition, in the content phase: pass.
+`tools/tpt web-edition` into the run's author-study iteration-1 probe root:
+converts.
+
+## Derive-synthesis, run afcf740e1cc0fab3, iteration 0
+
+The concise study was derived natively in Spanish from the accepted expansive
+study (`main.tex` and its components, unchanged) and the reviewed research
+records, also unchanged. The packet carried no prior, carried or advisory
+findings, so no dispositions are owed. The counterpart's concise architecture
+is kept: the same component keys, kinds and order, an `opening` region of the
+inventory and the overview, and a `body` region of the themes, a page break,
+the commentary and the apparatus.
+
+### What the concise study contains
+
+- `[document.synthesis]` in `publication.toml`: metadata, regions, and
+  components placed by key. `synthesis.tex` and
+  `generated/scriptural-date-location-page.tex` were written by
+  `tools/tpt document-types refresh`, not by hand.
+- `sections/sintesis/01-inventario.tex`: the map of the Mass in twelve rows,
+  with orations by Latin incipit and a description from the Latin, and readings
+  by the Latin *Ordo* limits and *Leccionario* n. 5.
+- `sections/sintesis/02-panorama.tex`: exactly four overview rows, Literal,
+  Alegórico, Moral and Anagógico.
+- `sections/sintesis/04-temas.tex`: the thesis, then the themes in the order
+  of the Mass under five headings. The one Torres Amat quotation (Mc 1, 3)
+  carries the study-text notice.
+- `sections/sintesis/10-comentario.tex`: the three interpretations compared
+  across six questions (who John is; what comes before forgiveness; who makes
+  the way level; when all flesh sees the salvation of God; the people of Sion
+  and Jerusalem on high; how one waits for the one who delays), with the
+  authors interleaved, then a four-column table of the four senses of each
+  interpretation. Eleven block quotations, each from a key in
+  `research/renderings.toml` and given exactly as in the expansive study.
+- `sections/sintesis/90-aparato.tex`: the scope and sources note (options,
+  texts not reproduced, the uncollated Spanish readings page and the unverified
+  psalm division, the Torres Amat notice, author notes, chronology, rights),
+  then `\section*{Referencias}` listing only the sources and loci cited in the
+  concise text.
+- `proper-components.toml`: the concise components' `references` now name
+  what each one draws on (`research/renderings.toml` for the commentary;
+  `propers/verified.md` and `research/scope.md` for the themes;
+  `research/context.md` and `research/source-bindings.toml` for the
+  apparatus). Mode membership is unchanged and truthful: the six concise
+  components are `synthesis` only.
+- `generation-metadata.tex`: one contribution line with this packet's header,
+  without a timestamp.
+
+### Bounds observed
+
+- The study's advisories are not carried over. STU-036: the first
+  interpretation's anagogical sense rests on Jerome's «ver la gloria del Señor
+  y la salvación de Dios» and Jn 14, 23, not Gregory 7, 1. STU-039: no inline
+  Latin quotation from a Father; the Fathers are quoted only in keyed block
+  quotations or paraphrased. STU-040: Honorius and Rupert are cited only for
+  the two antiphons the earlier Mass shared, with no contrast of Sundays and
+  no office name. STU-041: the prayer over the offerings, the Preface and the
+  Augustine *praeibit* point are described once, in plain words. STU-042:
+  Aquinas is paraphrased, and Ambrose's rule and Gregory's statement on John's
+  baptism are set side by side without crediting either with the other's
+  formula.
+- No Missal or *Leccionario* Spanish is reproduced. The USCCB Spanish
+  readings page was not read; its address is printed. No source record was
+  added, and nothing names the Spanish IGMR, augustinus.it, the USCCB
+  *Lecturas* pages or the BAC Augustine editions. The four Athanasius
+  sentences of the Lc 3, 4-6 catena are not used. Is 40, 10 is not quoted
+  from Torres Amat.
+- Own renderings use *ustedes* (Jerome on Is 40, 9); Torres Amat keeps its
+  own forms (Mc 1, 8).
+- The study's own links are marked as its own: the *expiata* link through
+  Augustine 84, 13; the reading of the prayer over the offerings in each
+  interpretation; the people at the Communion as Baruch's gathered children.
+
+### Size
+
+Twelve pages in an author-side pdfLaTeX build in the stage's scratch area,
+using a placeholder revision stamp marked as uncommitted sources. This is not
+a print proof. Page 1 holds the title, map and overview; page 2 is the
+generated date-and-location page; the themes run over pages 3 and 4; the
+commentary starts on page 5; the apparatus and *Referencias* end on page 12.
+The zref markers in that build fall on those pages. About 6,540 words of the
+concise study's own Spanish outside block quotations, counted on the five
+authored components with the TeX commands removed (inventory 320, overview
+230, themes 1,410, commentary 3,680, apparatus 900), plus about 330 words of
+block quotation. `tools/tpt web-edition` converts the leaf, but its Markdown
+is the expansive edition, so the count was not taken from it.
+
+### Checks run at this stage
+
+These were run one at a time from the repository root.
+
+- `tools/tpt document-types refresh --leaf …`, then `--check`: current.
+- `scripts/_proper_study.py check` (content phase, synthesis edition, with
+  every presentation, format, authority, orientation and orientation-v4
+  requirement, source mode): pass.
+- `check-content-preflight --edition synthesis`: every check passed
+  (references-used, identifiers-resolve, bindings-valid,
+  restricted-not-reproduced, relation-coverage, unquoted-not-quoted,
+  structural-meta-labels, house-voice, section-references, spanish-verb-forms,
+  english-leakage, citation-format, quotation-sources,
+  chronology-record-current, chronology-annotations-current,
+  chronology-claims-supported), and so did provenance-matches-run with this
+  run's header.
+- `check-proper-components`, scope and content phases, for both the synthesis
+  and research editions: valid. The artifacts phase passed against the scratch
+  build.
+- `--list-synthesis` selects this leaf.
+
+### Matters for the reviewers
+
+- The generated date-and-location page notes that its rows are, for now, in
+  English. That text comes from the projection, not from this stage.
+- The commentary condenses the expansive study's argument on Jerome's
+  *Tractatus* (pp. 321, 325) to three claims: he grants John's baptism
+  *venia*; he leaves unclear which baptism of the Lord he means; and he places
+  true forgiveness in Christ's blood. The apparatus keeps the F and L
+  variants at p. 325.
+
+## Derive-synthesis, run afcf740e1cc0fab3, iteration 1
+
+A repair of the concise study for the two blocking findings of this run's
+first cold synthesis review. The expansive study and the research records are
+unchanged; no source record was added.
+
+### Blocking findings
+
+- SYN-001, repaired. The scope note (`sections/sintesis/90-aparato.tex`) now
+  says only that Honorius of Autun and Rupert of Deutz are cited for what they
+  say of the entrance and Communion antiphons. No sentence of the concise
+  study's components mentions the Mass they commented on, its collect or
+  readings, or that it sang these chants (searched for «reforma», «anterior»,
+  «aquella Misa», «otra colecta», «otras lecturas»). The expansive study's
+  single clause in its scope appendix is untouched.
+- SYN-002, repaired. In «Quién allana el camino»
+  (`sections/sintesis/10-comentario.tex`) each Father keeps his own verb:
+  Gregory, on Luke 3, 5, *omnis vallis implebitur*, as the registered
+  Wikisource text of *Homiliae in Evangelia* 20, 3 reads; Jerome, on Isaiah
+  40, 4, *exaltabitur*, as his lemma in the registered PL 24 passage 11.40.3
+  reads. The *Nova Vulgata*'s *exaltetur* is placed in Isaiah. The other
+  places where the concise study names a Father's wording (Augustine's
+  «irá delante», Jerome's and Cyril's text of Is 40, 2, Jerome's *salutare
+  Dei* at Is 40, 5 and 40, 9, Augustine's *exurentur*) were checked against
+  the research rows and, for Jerome, the passage records; none credits a
+  Father with another's word.
+
+### Advisories cleared in the same files
+
+- SYN-004: the entrance antiphon's verses are described as Isaiah 30, 19 and
+  30, 30 say them, the joy of the heart is assigned to verse 29, and
+  *ad salvandas gentes* is named as the antiphon's addition.
+- SYN-005: only *salutare Dei* is said to be absent from the first reading's
+  Latin.
+- SYN-006: the page-1 row of the Prayer after Communion gives both petitions
+  from the Latin.
+- SYN-007: Gregory's homily is named beside Luke 14, 11.
+- SYN-008: the themes page says what *humilitatis* qualifies (*precibus* and
+  *hostiis*).
+- SYN-009: Jerome on Is 30, 18 and Bede on the thousand years are left to the
+  commentary; the commentary no longer restates the *expiata*/*dimissa*
+  contrast, the Is 30, 18 sentence or Bede's reason for the delay, and builds
+  on them (who read which word; Bede's appeal to Revelation 6, 11). The
+  commentary's sentence on Honorius and the Gentiles was shortened so that it
+  does not repeat the reworded themes sentence.
+- SYN-003 was left as it stands. The concise table's anagogical sense of the
+  first interpretation follows study-review advisory STU-036, which the brief
+  for this stage says not to undo, and Gregory's «toda carne lo verá en el
+  juicio» stays under Anagógico in the concise table. The two documents still
+  differ there; the study's rows are its owner's to settle at a re-entry.
+
+### Size
+
+About 6,817 words of the concise study's own Spanish outside block
+quotations, counted on the five authored components with comments and TeX
+commands removed (inventory 349, overview 232, themes 1,418, commentary
+3,857, apparatus 961), plus 326 words of block quotation. This count strips
+TeX differently from iteration 0's figure (6,540); the repair itself changed
+the text by a few dozen words net. No block quotation was added or removed
+(11). No print build was made at this iteration.
+
+### Checks run at this stage
+
+Run one at a time from the repository root.
+
+- `tools/tpt document-types refresh --check --leaf …`: current.
+- `scripts/_proper_study.py check` (content phase, synthesis edition, with
+  every presentation, format, authority, orientation and orientation-v4
+  requirement, source mode): pass.
+- `check-content-preflight --edition synthesis`: every check passed
+  (references-used, identifiers-resolve, bindings-valid,
+  restricted-not-reproduced, relation-coverage, unquoted-not-quoted,
+  structural-meta-labels, house-voice, section-references, spanish-verb-forms,
+  english-leakage, citation-format, quotation-sources,
+  chronology-record-current, chronology-annotations-current,
+  chronology-claims-supported), and so did provenance-matches-run with this
+  run's header.
+- `check-proper-components`, scope and content phases, synthesis edition:
+  valid. `--list-synthesis` selects this leaf.
+
+### Matters for the reviewers
+
+- The expansive study, not edited here, still says at
+  `sections/10-cada-texto.tex` lines 158-160 that the first reading's Latin
+  lacks «toda carne verá la salvación de Dios» (SYN-005), and its four senses
+  differ from the concise table as SYN-003 describes.
+- Jerome's commentary on Is 40, 3-5 gives both his own version
+  (*exaltabitur*) and the Septuagint's (*implebitur*), and his exposition
+  speaks of *impletio vallium*. The concise sentence states his lemma, as the
+  study does.
+
+## Derive-homily, run afcf740e1cc0fab3, iteration 0
+
+### What was written
+
+- `sections/homilia/10-homilia.tex` (component `homily-body`): the spoken
+  homily in Spanish (es-US), addressed to *ustedes*, for a U.S. Hispanic adult
+  parish assembly on 6 December 2026. It is plain paragraphs with no headings.
+- `sections/homilia/90-nota.tex` (component `homily-note`): the terminal note
+  (the Mass and assembly, the relation to the study, one disagreement, the
+  texts and the preacher's own links, length) and `Referencias`.
+- `[document.homily]` in `publication.toml`, with Spanish metadata, closing
+  `body-colophon`, the `homily` region holding `homily-body` and the
+  `apparatus` region holding `homily-note`. `homily.tex` was generated by
+  `tools/tpt document-types refresh` and was not written by hand.
+- `proper-components.toml`: the two homily components' `references` now name
+  `research/renderings.toml` (both) and `research/context.md` and
+  `research/source-bindings.toml` (note). Their modes were already `homily`.
+- A derive-homily line in `generation-metadata.tex`.
+
+### Argument and relation to the interpretations
+
+The homily follows the first interpretation (the voice before the Word). It
+starts from the difficulty in Mc 1, 4 and 1, 8: John preaches a baptism for
+the forgiveness of sins, yet he says that only the one coming after him
+baptizes with the Holy Spirit. Gregory (*Hom. in Ev.* 20, 2; 7, 3) resolves
+it: John preached that forgiveness because he could not give it. Jerome's
+*Tractatus* is reported in one sentence as speaking differently, with both
+p. 321 and p. 325 kept together. The way is prepared in the heart (Gregory
+7, 2), by becoming a valley (20, 3-4 on Lc 3, 5, with Lc 14, 11 and John's
+sandal), and by confession (Augustine, *En. Ps.* 84, 16, with *praeibit*
+named in the note). Ambrose II, 79 separates man's work of penance from God's
+gift, which leads into the prayer over the offerings.
+
+From the second interpretation it adds Jerome on Is 40, 1-2 (the cause of
+comfort is forgiveness) and on Is 40, 9-11 (the God who comes is Christ, the
+good shepherd), joining Isaiah's comfort to the forgiveness John preached.
+From the third interpretation it adds 2 Pe 3, 3-4. 9 with the first Advent
+preface: the time between the comings is God's patience awaiting conversion.
+
+The single response comes from that argument and is said once: before
+Christmas, seek the sacrament of reconciliation, where the confession made at
+the Jordan and Christ's forgiveness come together. The close joins Augustine
+84, 9 to the Communion antiphon (Bar 5, 5; 4, 36) and ends without a maxim.
+The homily does not enter the point where the first and third
+interpretations contradict each other on Is 40, 5 / Lc 3, 6. The note says
+so.
+
+### The decisive textual detail
+
+The verb in Mc 1, 4 (and Lc 3, 3): John *preached* a baptism for the
+forgiveness of sins. Read with Gregory (*quia dare non poterat,
+praedicabat*), it changes how the hearer understands both John and the
+sacrament they are asked to seek.
+
+### Bounds observed
+
+- Three quotations from the Fathers, each from a keyed rendering in
+  `renderings.toml`, given inline:
+  - augustine-enps-84-16-confitere, in full;
+  - ambrose-lc-2-79-opus-hominis, in full;
+  - augustine-enps-84-9-da-nobis-christum, as a contiguous excerpt.
+- Everything else from the Fathers is paraphrased.
+- Scripture is described in the preacher's words. No sentence is offered as
+  the proclaimed *Leccionario* Spanish, which was not read or compared.
+- The orations are described from the 2002 Latin without the *Misal*'s
+  Spanish wording.
+- Carried defects avoided:
+  - no Honorius (STU-040);
+  - no claim that Gregory and Ambrose divide alike (STU-042(2));
+  - no Aquinas;
+  - no Theodoret;
+  - no unkeyed inline quotation (STU-039);
+  - no Is 40, 5 claim about the Nova Vulgata.
+- The Is 40, 10 Torres Amat form is not used because the homily quotes no
+  Torres Amat.
+- No Athanasius material is attributed to Cyril, and no Cyril is used.
+- No invented anecdote, clerical identity, refrain, rhetorical
+  question-and-answer, or roll call of the propers.
+
+### Size
+
+- The spoken body has 1,382 words.
+- At 120 to 130 words a minute that is about 10.6 to 11.5 minutes. This is
+  estimated from the count; the homily was not read aloud or timed.
+- The terminal note has about 1,040 words, including the references.
+
+### Checks run at this stage
+
+Run one at a time from the repository root, after confirming free memory.
+
+- `tools/tpt document-types refresh --check --leaf …`: current.
+- `scripts/_proper_study.py check` (content phase, homily edition, with every
+  presentation, format, authority, orientation and orientation-v4
+  requirement, source mode): pass.
+- `check-content-preflight --edition homily`: every check passed:
+  references-used, identifiers-resolve, bindings-valid,
+  restricted-not-reproduced, relation-coverage, unquoted-not-quoted,
+  structural-meta-labels, house-voice, section-references,
+  spanish-verb-forms, english-leakage, citation-format, quotation-sources,
+  chronology-record-current, chronology-annotations-current and
+  chronology-claims-supported. provenance-matches-run also passed with this
+  run's header.
+- `check-proper-components`, content phase, homily edition: valid.
+  `--list-homily` selects this leaf.
+- `check-generation-metadata` for this leaf: valid.
+- Trial `pdflatex` outside the repository (no make target):
+  - The document typeset to four pages with no TeX error and no overfull
+    box.
+  - The run then stopped while embedding fonts, because this host has no
+    generated `pdftex.map`.
+  - That compile used a placeholder revision stamp and disabled microtype
+    expansion, so it is not the release build.
+
+### Matters for the reviewers
+
+- Upstream, not edited here:
+  - `sections/10-cada-texto.tex` still states the Is 40, 5 Latin imprecisely
+    (SYN-005).
+  - The study's four senses differ from the concise table, as SYN-003
+    describes.
+  - The study advisories STU-039 to STU-042 stand.
+- Gregory's sentence on the vices that close the heart and Jerome's gloss on
+  «hablar al corazón» are paraphrased from the study's report of them. The
+  Gn 34 example is omitted.

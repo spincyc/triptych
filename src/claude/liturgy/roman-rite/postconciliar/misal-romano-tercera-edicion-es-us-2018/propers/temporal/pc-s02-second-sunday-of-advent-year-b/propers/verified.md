@@ -3,7 +3,7 @@
 **Formula:** `PC-S02-B`, II Domingo de Adviento, ciclo B
 **Canonical Missal owner:** [Second Sunday of Advent (es-US)](../../shared/formularies/pc-s02-second-sunday-of-advent/propers/verified.md)
 **Identity record:** [`instance/manifest.md`](../instance/manifest.md)
-**Collated:** 2026-12-12, research stage (iteration 0) of the `proper-study` v22 production, run `d021b7e0f3afa090`
+**Collated:** 2026-12-12, research stage (iteration 0) of the `proper-study` v22 production, run `d021b7e0f3afa090`; the study-text rows re-read on 2026-12-13 (research iteration 2 of that run, and research iteration 0 of run `afcf740e1cc0fab3`)
 **Provider:** Anthropic Claude
 
 This record verifies the composition of the target: which units make up this
@@ -21,7 +21,7 @@ this record states what the research stage re-checked and found.
 | Missal elements, order, rubrics | The owner. The research stage re-read the 2002 Latin in a fresh copy matched to `0b458944…` (physical pp. 87–88, 311, 370–371); nothing differs from the owner's table |
 | Lectionary Latin | The *Nova Vulgata* (*Praenotanda* 119), re-fetched from the Holy See's site on 12 December 2026, each page byte-identical to its registered state: Isaiah (204,149 bytes), Psalms (269,126), 2 Peter (13,359), Mark (82,944), Luke (140,188), Baruch (31,177) |
 | Older Latin and Greek | The tracked Clementine Vulgate at the same loci and Malachi 3:1; Swete's Septuagint at Psalm 84 |
-| Spanish study text | The Torres Amat verse files, checked against six scan leaves fetched by IIIF on 12 December 2026, each matching the edition's scan-collation hash (`research/scope.md` section 6) |
+| Spanish study text | The Torres Amat verse files, checked against six scan leaves fetched by IIIF on 12 December 2026 and against all nine leaves that carry a keyed extent, fetched again and read for italic type on 13 December 2026 (AI158 0050, 0190, 0191, 0196, 0281; AI159 0050, 0076, 0339, 0342), each matching the edition's scan-collation hash (`research/scope.md` section 6). Finding 6 rests on the nine. At Is 40, 10 the transcription omits «que» («Hé aquí que viene» in the print), found on 13 December 2026 |
 | The Spanish *Leccionario* and *Misal* | **Not read.** The USCCB Spanish readings page for the date answered HTTP 403 at context resolution and was not approached again (`research/scope.md` sections 6 and 8) |
 
 ## Ordered textual units
@@ -83,7 +83,9 @@ leaf (`src/sources/inventories/liturgical-spanish-us-rights-v1.toml`).
    «enviado») must be omitted or marked when quoted. The complete
    verse-by-verse inventory of the italic additions, read on the scan
    leaves, is in the notes of the `ta-*` keys of `research/renderings.toml`;
-   Is 30, 30 «majestuosa» is roman and is not an addition.
+   Is 30, 30 «majestuosa» is roman and is not an addition. At Is 40, 10 the
+   transcription drops a word of the print, «que» («Hé aquí que viene»); a
+   quotation follows the print.
 
 ## Relationship classes
 

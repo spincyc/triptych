@@ -153,7 +153,7 @@ path = "sections/sintesis/04-temas.tex"
 modes = ["synthesis"]
 depends_on = ["concise-overview"]
 element_keys = ["entrance-antiphon", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
-references = ["format.tex", "research/interpretations.md"]
+references = ["format.tex", "propers/verified.md", "research/interpretations.md", "research/scope.md"]
 
 [[components]]
 key = "concise-commentary"
@@ -162,7 +162,7 @@ path = "sections/sintesis/10-comentario.tex"
 modes = ["synthesis"]
 depends_on = ["concise-themes"]
 element_keys = ["entrance-antiphon", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
-references = ["format.tex", "research/interpretations.md", "research/scope.md"]
+references = ["format.tex", "research/interpretations.md", "research/scope.md", "research/renderings.toml"]
 
 [[components]]
 key = "concise-apparatus"
@@ -171,7 +171,7 @@ path = "sections/sintesis/90-aparato.tex"
 modes = ["synthesis"]
 depends_on = []
 element_keys = ["entrance-antiphon", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
-references = ["format.tex", "propers/verified.md", "research/scope.md", "research/interpretations.md"]
+references = ["format.tex", "propers/verified.md", "research/context.md", "research/scope.md", "research/interpretations.md", "research/source-bindings.toml"]
 
 # --- Homily (homily.tex), written at the derive-homily stage -------------------
 
@@ -182,7 +182,7 @@ path = "sections/homilia/10-homilia.tex"
 modes = ["homily"]
 depends_on = []
 element_keys = ["entrance-antiphon", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
-references = ["format.tex", "propers/verified.md", "research/interpretations.md"]
+references = ["format.tex", "propers/verified.md", "research/interpretations.md", "research/renderings.toml"]
 
 [[components]]
 key = "homily-note"
@@ -191,7 +191,7 @@ path = "sections/homilia/90-nota.tex"
 modes = ["homily"]
 depends_on = ["homily-body"]
 element_keys = ["entrance-antiphon", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
-references = ["format.tex", "propers/verified.md", "research/interpretations.md", "research/scope.md"]
+references = ["format.tex", "propers/verified.md", "research/context.md", "research/scope.md", "research/interpretations.md", "research/renderings.toml", "research/source-bindings.toml"]
 
 # --- Interpretations of the whole Mass ----------------------------------------
 #
