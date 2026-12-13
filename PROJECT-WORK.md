@@ -55,6 +55,25 @@ Checks included weekday and Sunday navigation, the Christmas octave,
 the transferred Immaculate Conception, Epiphany and the Baptism of
 the Lord. The U.S. postconciliar pair is in 505a64010a.
 
+All eight Sunday owners have three Spanish treatments. The studies use
+the Latin texts and Spanish biblical witnesses for 1962, and identified
+liturgical assignments, commentary and separately identified biblical
+witnesses for U.S. Year B. The shared chronology still supplies its
+evidence rows in English, with Spanish introductions. Each Sunday has
+its own `research/production-review.md`. Independent readers tried a
+date and passage lookup in the concise text, assessed the homily as
+spoken prose and read the full exposition and references. The source
+owners record the changes made after those readings.
+
+These are local alpha candidates. No formal proper-study workflow
+acceptance, specialist clearance or finished print edition is claimed.
+The First Sunday samples in 1962 and Year B ran to 16 and 17 pages
+respectively. Both concise samples ran to seven. They fall short of
+the finished-print profile (20–50 and about 10–12 pages). The two
+interpretations, their evidence and the four-page orientation are
+available for further review. A print release would require substantive
+development and another review.
+
 ## Claude U.S. Spanish First and Second Sundays of Advent, Year B, and the site language switch
 
 <!-- promised-deliverable: claude-es-pc-s01-advent-year-b-2026-11-29 -->

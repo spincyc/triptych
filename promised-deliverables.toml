@@ -9,7 +9,18 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "gpt-es-advent-studies"
   criterion = "All four 1962 Advent Sundays and all four U.S. Year B Sundays have Spanish expansive studies, concise studies and homilies with evidence and reviews."
-  status = "open"
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/production-review.md",
+  ]
 
   [[deliverables.requirements]]
   id = "gpt-es-seasons"
