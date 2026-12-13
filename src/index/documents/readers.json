@@ -1,5 +1,5 @@
 {
- "generation_commit": "0d50e01e9aa669d1a868adfbaa5b04422a5c3cef",
+ "generation_commit": "5f398ac8a8b7924fbbda4bf59a989365c91c10a2",
  "readers": {
   "claude/articles/canon-law/clerical-celibacy-chastity-and-continence": {
    "canonical": "articles/canon-law/clerical-celibacy-chastity-and-continence",
@@ -13668,6 +13668,850 @@
    "source_format": "latex",
    "title": "The Institute of Christ the King Sovereign Priest: African Origins, Canonial Identity, and Global Expansion"
   },
+  "gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent": {
+   "canonical": "liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-13",
+      "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+      "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 2 fragment links resolved. Matched 30 passages of ten or more words from the TeX after normalization. Markdown SHA-256 29de30b53ae9db509bde1a0c2be59352d929a0e3a86a629b3891472b2950555d."
+     },
+     "synthesis": {
+      "inspected": "2026-12-13",
+      "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+      "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 45 fragment links resolved. Matched 80 passages of ten or more words from the TeX after normalization. Markdown SHA-256 c2e48f75b7b0e76eace582e7481293c8464d5ed1d97578db1b521545848c71c4."
+     }
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent",
+    "eligibility": "eligible",
+    "inspected": "2026-12-13",
+    "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+    "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 103 fragment links resolved. Matched 183 passages of ten or more words from the TeX after normalization. Markdown SHA-256 5c718e29185d7018c9c6e4d87e691fe742f4486caaab1ab9b298bfef5d4b37f7.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-13",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent/main.tex",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent",
+   "edition": "main",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Primer domingo de Adviento · El día que se acerca y el fruto de la tierra"
+  },
+  "gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent-homily": {
+   "canonical": "liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-13",
+      "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+      "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 2 fragment links resolved. Matched 30 passages of ten or more words from the TeX after normalization. Markdown SHA-256 29de30b53ae9db509bde1a0c2be59352d929a0e3a86a629b3891472b2950555d."
+     },
+     "synthesis": {
+      "inspected": "2026-12-13",
+      "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+      "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 45 fragment links resolved. Matched 80 passages of ten or more words from the TeX after normalization. Markdown SHA-256 c2e48f75b7b0e76eace582e7481293c8464d5ed1d97578db1b521545848c71c4."
+     }
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent",
+    "eligibility": "eligible",
+    "inspected": "2026-12-13",
+    "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+    "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 103 fragment links resolved. Matched 183 passages of ten or more words from the TeX after normalization. Markdown SHA-256 5c718e29185d7018c9c6e4d87e691fe742f4486caaab1ab9b298bfef5d4b37f7.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-13",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent/homily.tex",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent-homily",
+   "edition": "homily",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent-homily",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Primer domingo de Adviento · Cuando apenas empieza a amanecer"
+  },
+  "gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent-synthesis": {
+   "canonical": "liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-13",
+      "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+      "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 2 fragment links resolved. Matched 30 passages of ten or more words from the TeX after normalization. Markdown SHA-256 29de30b53ae9db509bde1a0c2be59352d929a0e3a86a629b3891472b2950555d."
+     },
+     "synthesis": {
+      "inspected": "2026-12-13",
+      "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+      "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 45 fragment links resolved. Matched 80 passages of ten or more words from the TeX after normalization. Markdown SHA-256 c2e48f75b7b0e76eace582e7481293c8464d5ed1d97578db1b521545848c71c4."
+     }
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent",
+    "eligibility": "eligible",
+    "inspected": "2026-12-13",
+    "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+    "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 103 fragment links resolved. Matched 183 passages of ten or more words from the TeX after normalization. Markdown SHA-256 5c718e29185d7018c9c6e4d87e691fe742f4486caaab1ab9b298bfef5d4b37f7.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-13",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent/proper-components.toml",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent-synthesis",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Primer domingo de Adviento · Dos esperas en una misma misa"
+  },
+  "gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent": {
+   "canonical": "liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-13",
+      "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+      "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 2 fragment links resolved. Matched 35 passages of ten or more words from the TeX after normalization. Markdown SHA-256 c52f55b53f85695976172075b2b1a3bbe67cab95c0032c29a5c006b0cc449b07."
+     },
+     "synthesis": {
+      "inspected": "2026-12-13",
+      "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+      "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 49 fragment links resolved. Matched 87 passages of ten or more words from the TeX after normalization. Markdown SHA-256 d70e3abc724d37b2efdbe31a84d7f1c30372cd9eb0315e768a1f5aa6d98325b6."
+     }
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent",
+    "eligibility": "eligible",
+    "inspected": "2026-12-13",
+    "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+    "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 109 fragment links resolved. Matched 187 passages of ten or more words from the TeX after normalization. Markdown SHA-256 2114221b4295336228cb636d33dcf51eac0df8e170bb40b4a3d9adb57de24680.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-13",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent/main.tex",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent",
+   "edition": "main",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Segundo domingo de Adviento · La pregunta que llega desde la cárcel"
+  },
+  "gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent-homily": {
+   "canonical": "liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-13",
+      "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+      "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 2 fragment links resolved. Matched 35 passages of ten or more words from the TeX after normalization. Markdown SHA-256 c52f55b53f85695976172075b2b1a3bbe67cab95c0032c29a5c006b0cc449b07."
+     },
+     "synthesis": {
+      "inspected": "2026-12-13",
+      "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+      "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 49 fragment links resolved. Matched 87 passages of ten or more words from the TeX after normalization. Markdown SHA-256 d70e3abc724d37b2efdbe31a84d7f1c30372cd9eb0315e768a1f5aa6d98325b6."
+     }
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent",
+    "eligibility": "eligible",
+    "inspected": "2026-12-13",
+    "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+    "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 109 fragment links resolved. Matched 187 passages of ten or more words from the TeX after normalization. Markdown SHA-256 2114221b4295336228cb636d33dcf51eac0df8e170bb40b4a3d9adb57de24680.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-13",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent/homily.tex",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent-homily",
+   "edition": "homily",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent-homily",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Segundo domingo de Adviento · Lo que Juan alcanza a oír"
+  },
+  "gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent-synthesis": {
+   "canonical": "liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-13",
+      "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+      "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 2 fragment links resolved. Matched 35 passages of ten or more words from the TeX after normalization. Markdown SHA-256 c52f55b53f85695976172075b2b1a3bbe67cab95c0032c29a5c006b0cc449b07."
+     },
+     "synthesis": {
+      "inspected": "2026-12-13",
+      "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+      "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 49 fragment links resolved. Matched 87 passages of ten or more words from the TeX after normalization. Markdown SHA-256 d70e3abc724d37b2efdbe31a84d7f1c30372cd9eb0315e768a1f5aa6d98325b6."
+     }
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent",
+    "eligibility": "eligible",
+    "inspected": "2026-12-13",
+    "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+    "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 109 fragment links resolved. Matched 187 passages of ten or more words from the TeX after normalization. Markdown SHA-256 2114221b4295336228cb636d33dcf51eac0df8e170bb40b4a3d9adb57de24680.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-13",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent/proper-components.toml",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent-synthesis",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Segundo domingo de Adviento · Los enviados de Juan y la esperanza de Israel"
+  },
+  "gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent": {
+   "canonical": "liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-13",
+      "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+      "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 2 fragment links resolved. Matched 32 passages of ten or more words from the TeX after normalization. Markdown SHA-256 cabf93e33168f36c61b48c677649ec72e050b438dc85427cb7938a4b899f034e."
+     },
+     "synthesis": {
+      "inspected": "2026-12-13",
+      "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+      "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 30 fragment links resolved. Matched 57 passages of ten or more words from the TeX after normalization. Markdown SHA-256 92fb930abb3c33e690e6c4049ab683e8ccbc02c2e781376e68ee695d60073f3a."
+     }
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent",
+    "eligibility": "eligible",
+    "inspected": "2026-12-13",
+    "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+    "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 76 fragment links resolved. Matched 161 passages of ten or more words from the TeX after normalization. Markdown SHA-256 48d761f256f7ac9aa4bd3a4ec00cc7535de2ef5fcc51d87692471d58cb38abf9.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-13",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent/main.tex",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent",
+   "edition": "main",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Tercer Domingo de Adviento · El Señor se hace prójimo"
+  },
+  "gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent-homily": {
+   "canonical": "liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-13",
+      "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+      "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 2 fragment links resolved. Matched 32 passages of ten or more words from the TeX after normalization. Markdown SHA-256 cabf93e33168f36c61b48c677649ec72e050b438dc85427cb7938a4b899f034e."
+     },
+     "synthesis": {
+      "inspected": "2026-12-13",
+      "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+      "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 30 fragment links resolved. Matched 57 passages of ten or more words from the TeX after normalization. Markdown SHA-256 92fb930abb3c33e690e6c4049ab683e8ccbc02c2e781376e68ee695d60073f3a."
+     }
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent",
+    "eligibility": "eligible",
+    "inspected": "2026-12-13",
+    "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+    "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 76 fragment links resolved. Matched 161 passages of ten or more words from the TeX after normalization. Markdown SHA-256 48d761f256f7ac9aa4bd3a4ec00cc7535de2ef5fcc51d87692471d58cb38abf9.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-13",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent/homily.tex",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent-homily",
+   "edition": "homily",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent-homily",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Tercer Domingo de Adviento · Cuando se alegra el amigo"
+  },
+  "gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent-synthesis": {
+   "canonical": "liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-13",
+      "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+      "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 2 fragment links resolved. Matched 32 passages of ten or more words from the TeX after normalization. Markdown SHA-256 cabf93e33168f36c61b48c677649ec72e050b438dc85427cb7938a4b899f034e."
+     },
+     "synthesis": {
+      "inspected": "2026-12-13",
+      "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+      "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 30 fragment links resolved. Matched 57 passages of ten or more words from the TeX after normalization. Markdown SHA-256 92fb930abb3c33e690e6c4049ab683e8ccbc02c2e781376e68ee695d60073f3a."
+     }
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent",
+    "eligibility": "eligible",
+    "inspected": "2026-12-13",
+    "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+    "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 76 fragment links resolved. Matched 161 passages of ten or more words from the TeX after normalization. Markdown SHA-256 48d761f256f7ac9aa4bd3a4ec00cc7535de2ef5fcc51d87692471d58cb38abf9.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-13",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent/proper-components.toml",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent-synthesis",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Tercer Domingo de Adviento · La dicha de oír a otro"
+  },
+  "gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent": {
+   "canonical": "liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-13",
+      "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+      "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 2 fragment links resolved. Matched 37 passages of ten or more words from the TeX after normalization. Markdown SHA-256 052509d1e9f921603d6cbbd12634680767c087e014fa765c290ab98141b2ca80."
+     },
+     "synthesis": {
+      "inspected": "2026-12-13",
+      "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+      "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 28 fragment links resolved. Matched 62 passages of ten or more words from the TeX after normalization. Markdown SHA-256 3441de60f1070b360c0fc964db4167ea375899d2cc23341893123b73bea4f908."
+     }
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent",
+    "eligibility": "eligible",
+    "inspected": "2026-12-13",
+    "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+    "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 77 fragment links resolved. Matched 168 passages of ten or more words from the TeX after normalization. Markdown SHA-256 bea34f373aa9235d6af82cde874bea52424e17b9ac09418419f63c33df871b96.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-13",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/main.tex",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent",
+   "edition": "main",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Cuarto Domingo de Adviento · El Salvador al que todos verán"
+  },
+  "gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent-homily": {
+   "canonical": "liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-13",
+      "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+      "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 2 fragment links resolved. Matched 37 passages of ten or more words from the TeX after normalization. Markdown SHA-256 052509d1e9f921603d6cbbd12634680767c087e014fa765c290ab98141b2ca80."
+     },
+     "synthesis": {
+      "inspected": "2026-12-13",
+      "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+      "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 28 fragment links resolved. Matched 62 passages of ten or more words from the TeX after normalization. Markdown SHA-256 3441de60f1070b360c0fc964db4167ea375899d2cc23341893123b73bea4f908."
+     }
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent",
+    "eligibility": "eligible",
+    "inspected": "2026-12-13",
+    "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+    "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 77 fragment links resolved. Matched 168 passages of ten or more words from the TeX after normalization. Markdown SHA-256 bea34f373aa9235d6af82cde874bea52424e17b9ac09418419f63c33df871b96.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-13",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/homily.tex",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent-homily",
+   "edition": "homily",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent-homily",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Cuarto Domingo de Adviento · El día en que Dios nos alabe"
+  },
+  "gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent-synthesis": {
+   "canonical": "liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-13",
+      "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+      "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 2 fragment links resolved. Matched 37 passages of ten or more words from the TeX after normalization. Markdown SHA-256 052509d1e9f921603d6cbbd12634680767c087e014fa765c290ab98141b2ca80."
+     },
+     "synthesis": {
+      "inspected": "2026-12-13",
+      "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+      "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 28 fragment links resolved. Matched 62 passages of ten or more words from the TeX after normalization. Markdown SHA-256 3441de60f1070b360c0fc964db4167ea375899d2cc23341893123b73bea4f908."
+     }
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent",
+    "eligibility": "eligible",
+    "inspected": "2026-12-13",
+    "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+    "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 77 fragment links resolved. Matched 168 passages of ten or more words from the TeX after normalization. Markdown SHA-256 bea34f373aa9235d6af82cde874bea52424e17b9ac09418419f63c33df871b96.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-13",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/proper-components.toml",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent-synthesis",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Cuarto Domingo de Adviento · El camino y el corazón"
+  },
+  "gpt/liturgy/roman-rite/1962/es-us/seasons/advent": {
+   "canonical": "liturgy/roman-rite/1962/es-us/seasons/advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/es-us/seasons/advent"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "liturgy/roman-rite/1962/es-us/seasons/advent",
+    "eligibility": "eligible",
+    "inspected": "2026-12-13",
+    "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+    "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 153 fragment links resolved. Matched 363 passages of ten or more words from the TeX after normalization. Markdown SHA-256 c1e51aa9cad0dee417d0d52a32374d6576e8afbe1ca4ad600c14d45ac37e7f08.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-13",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/es-us/seasons/advent/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/es-us/seasons/advent/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/es-us/seasons/advent",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/es-us/seasons/advent",
+   "edition": "main",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/es-us/seasons/advent/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/es-us/seasons/advent",
+   "kind": "seasonal-handbook-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Adviento. En vela hasta que venga el Señor"
+  },
+  "gpt/liturgy/roman-rite/1962/es-us/seasons/christmas": {
+   "canonical": "liturgy/roman-rite/1962/es-us/seasons/christmas",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/es-us/seasons/christmas"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "liturgy/roman-rite/1962/es-us/seasons/christmas",
+    "eligibility": "eligible",
+    "inspected": "2026-12-13",
+    "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+    "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 100 fragment links resolved. Matched 165 passages of ten or more words from the TeX after normalization. Markdown SHA-256 6e6bedfb95041820b7f32251ff4e1c574dafdf066a1788472b70b17ca4d388bf.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-13",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/es-us/seasons/christmas/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/es-us/seasons/christmas/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/es-us/seasons/christmas",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/es-us/seasons/christmas",
+   "edition": "main",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/es-us/seasons/christmas/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/es-us/seasons/christmas",
+   "kind": "seasonal-handbook-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Navidad. Lo que oyeron los pastores"
+  },
   "gpt/liturgy/roman-rite/1962/ordinary/00-ordinary-of-the-mass": {
    "canonical": "liturgy/roman-rite/1962/ordinary/00-ordinary-of-the-mass",
    "command": [
@@ -17227,6 +18071,850 @@
    "source_format": "latex",
    "title": "The Order of Mass: A Mystagogy of the Postconciliar Roman Rite"
   },
+  "gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-13",
+      "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+      "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 1 fragment links resolved. Matched 29 passages of ten or more words from the TeX after normalization. Markdown SHA-256 82cf0bb2ea19a8bf239ad58c1ba1947854febbcab51c4f53d86928a281b55df7."
+     },
+     "synthesis": {
+      "inspected": "2026-12-13",
+      "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+      "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 23 fragment links resolved. Matched 62 passages of ten or more words from the TeX after normalization. Markdown SHA-256 71ed777e0a290862a982753249dc8dfced7057aaacff3ae2c7268c0140fb2d9c."
+     }
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-12-13",
+    "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+    "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 55 fragment links resolved. Matched 193 passages of ten or more words from the TeX after normalization. Markdown SHA-256 d3bdd554648d11034caf67c416b39ff7baf36050ad7f2d860db74702fad9bd50.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-13",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/main.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b",
+   "edition": "main",
+   "entrypoint": "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b",
+   "kind": "proper-postconciliar",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "I Domingo de Adviento, año B. La viña y la casa en la noche"
+  },
+  "gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b-homily": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-13",
+      "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+      "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 1 fragment links resolved. Matched 29 passages of ten or more words from the TeX after normalization. Markdown SHA-256 82cf0bb2ea19a8bf239ad58c1ba1947854febbcab51c4f53d86928a281b55df7."
+     },
+     "synthesis": {
+      "inspected": "2026-12-13",
+      "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+      "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 23 fragment links resolved. Matched 62 passages of ten or more words from the TeX after normalization. Markdown SHA-256 71ed777e0a290862a982753249dc8dfced7057aaacff3ae2c7268c0140fb2d9c."
+     }
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-12-13",
+    "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+    "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 55 fragment links resolved. Matched 193 passages of ten or more words from the TeX after normalization. Markdown SHA-256 d3bdd554648d11034caf67c416b39ff7baf36050ad7f2d860db74702fad9bd50.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-13",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/homily.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b-homily",
+   "edition": "homily",
+   "entrypoint": "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b-homily",
+   "kind": "proper-postconciliar",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "I Domingo de Adviento, año B. El trabajo de cada uno"
+  },
+  "gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b-synthesis": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-13",
+      "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+      "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 1 fragment links resolved. Matched 29 passages of ten or more words from the TeX after normalization. Markdown SHA-256 82cf0bb2ea19a8bf239ad58c1ba1947854febbcab51c4f53d86928a281b55df7."
+     },
+     "synthesis": {
+      "inspected": "2026-12-13",
+      "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+      "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 23 fragment links resolved. Matched 62 passages of ten or more words from the TeX after normalization. Markdown SHA-256 71ed777e0a290862a982753249dc8dfced7057aaacff3ae2c7268c0140fb2d9c."
+     }
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-12-13",
+    "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+    "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 55 fragment links resolved. Matched 193 passages of ten or more words from the TeX after normalization. Markdown SHA-256 d3bdd554648d11034caf67c416b39ff7baf36050ad7f2d860db74702fad9bd50.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-13",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/proper-components.toml",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b-synthesis",
+   "kind": "proper-postconciliar",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "I Domingo de Adviento, año B. ¿Cómo se aprende a velar?"
+  },
+  "gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-13",
+      "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+      "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 1 fragment links resolved. Matched 34 passages of ten or more words from the TeX after normalization. Markdown SHA-256 f1b5950a8e7d09f612195877cbe9aee71039fcf3e5c656d329d99b2166c7ff28."
+     },
+     "synthesis": {
+      "inspected": "2026-12-13",
+      "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+      "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 27 fragment links resolved. Matched 70 passages of ten or more words from the TeX after normalization. Markdown SHA-256 3607875ec853bbae5ad67dc6ec14bf81e719083980d30e3f2b578574ba0a833d."
+     }
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-12-13",
+    "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+    "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 65 fragment links resolved. Matched 198 passages of ten or more words from the TeX after normalization. Markdown SHA-256 87e01d38d77169ef51eb7376e8151baafdeb114d4d1796ab680d67b46db427e8.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-13",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/main.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+   "edition": "main",
+   "entrypoint": "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+   "kind": "proper-postconciliar",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "II Domingo de Adviento, año B. El brazo que recoge a los corderos"
+  },
+  "gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b-homily": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-13",
+      "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+      "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 1 fragment links resolved. Matched 34 passages of ten or more words from the TeX after normalization. Markdown SHA-256 f1b5950a8e7d09f612195877cbe9aee71039fcf3e5c656d329d99b2166c7ff28."
+     },
+     "synthesis": {
+      "inspected": "2026-12-13",
+      "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+      "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 27 fragment links resolved. Matched 70 passages of ten or more words from the TeX after normalization. Markdown SHA-256 3607875ec853bbae5ad67dc6ec14bf81e719083980d30e3f2b578574ba0a833d."
+     }
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-12-13",
+    "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+    "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 65 fragment links resolved. Matched 198 passages of ten or more words from the TeX after normalization. Markdown SHA-256 87e01d38d77169ef51eb7376e8151baafdeb114d4d1796ab680d67b46db427e8.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-13",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/homily.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b-homily",
+   "edition": "homily",
+   "entrypoint": "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b-homily",
+   "kind": "proper-postconciliar",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "II Domingo de Adviento, año B. La paciencia de Dios con nosotros"
+  },
+  "gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b-synthesis": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-13",
+      "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+      "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 1 fragment links resolved. Matched 34 passages of ten or more words from the TeX after normalization. Markdown SHA-256 f1b5950a8e7d09f612195877cbe9aee71039fcf3e5c656d329d99b2166c7ff28."
+     },
+     "synthesis": {
+      "inspected": "2026-12-13",
+      "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+      "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 27 fragment links resolved. Matched 70 passages of ten or more words from the TeX after normalization. Markdown SHA-256 3607875ec853bbae5ad67dc6ec14bf81e719083980d30e3f2b578574ba0a833d."
+     }
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-12-13",
+    "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+    "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 65 fragment links resolved. Matched 198 passages of ten or more words from the TeX after normalization. Markdown SHA-256 87e01d38d77169ef51eb7376e8151baafdeb114d4d1796ab680d67b46db427e8.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-13",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/proper-components.toml",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b-synthesis",
+   "kind": "proper-postconciliar",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "II Domingo de Adviento, año B. ¿Quién abre el camino?"
+  },
+  "gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-13",
+      "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+      "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 2 fragment links resolved. Matched 32 passages of ten or more words from the TeX after normalization. Markdown SHA-256 2d5f7a5ddf334fc81e2ad0ac88a8bac1e430943dd19250b7693a03b462246e50."
+     },
+     "synthesis": {
+      "inspected": "2026-12-13",
+      "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+      "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 28 fragment links resolved. Matched 61 passages of ten or more words from the TeX after normalization. Markdown SHA-256 0e498df78618d79a0bdc43bec9c3b357a8066b7edd45f3fa1ba6f63854600520."
+     }
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-12-13",
+    "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+    "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 79 fragment links resolved. Matched 187 passages of ten or more words from the TeX after normalization. Markdown SHA-256 75bd68c4019501b1a237321b6bf32af62f1b085a991468e7a9611da7ca00e60e.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-13",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/main.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b",
+   "edition": "main",
+   "entrypoint": "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b",
+   "kind": "proper-postconciliar",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "III Domingo de Adviento, año B. Una voz junto al río y una ciudad de fiesta"
+  },
+  "gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b-homily": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-13",
+      "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+      "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 2 fragment links resolved. Matched 32 passages of ten or more words from the TeX after normalization. Markdown SHA-256 2d5f7a5ddf334fc81e2ad0ac88a8bac1e430943dd19250b7693a03b462246e50."
+     },
+     "synthesis": {
+      "inspected": "2026-12-13",
+      "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+      "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 28 fragment links resolved. Matched 61 passages of ten or more words from the TeX after normalization. Markdown SHA-256 0e498df78618d79a0bdc43bec9c3b357a8066b7edd45f3fa1ba6f63854600520."
+     }
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-12-13",
+    "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+    "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 79 fragment links resolved. Matched 187 passages of ten or more words from the TeX after normalization. Markdown SHA-256 75bd68c4019501b1a237321b6bf32af62f1b085a991468e7a9611da7ca00e60e.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-13",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/homily.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b-homily",
+   "edition": "homily",
+   "entrypoint": "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b-homily",
+   "kind": "proper-postconciliar",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "III Domingo de Adviento, año B. El que está entre ustedes"
+  },
+  "gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b-synthesis": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-13",
+      "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+      "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 2 fragment links resolved. Matched 32 passages of ten or more words from the TeX after normalization. Markdown SHA-256 2d5f7a5ddf334fc81e2ad0ac88a8bac1e430943dd19250b7693a03b462246e50."
+     },
+     "synthesis": {
+      "inspected": "2026-12-13",
+      "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+      "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 28 fragment links resolved. Matched 61 passages of ten or more words from the TeX after normalization. Markdown SHA-256 0e498df78618d79a0bdc43bec9c3b357a8066b7edd45f3fa1ba6f63854600520."
+     }
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-12-13",
+    "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+    "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 79 fragment links resolved. Matched 187 passages of ten or more words from the TeX after normalization. Markdown SHA-256 75bd68c4019501b1a237321b6bf32af62f1b085a991468e7a9611da7ca00e60e.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-13",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/proper-components.toml",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b-synthesis",
+   "kind": "proper-postconciliar",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "III Domingo de Adviento, año B. ¿Quién reconoce al que ya llegó?"
+  },
+  "gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-13",
+      "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+      "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 2 fragment links resolved. Matched 35 passages of ten or more words from the TeX after normalization. Markdown SHA-256 03d8d464c9e186693308791aec7a2aa118cf458b920af74ac4cbda4125d1c93c."
+     },
+     "synthesis": {
+      "inspected": "2026-12-13",
+      "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+      "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 25 fragment links resolved. Matched 81 passages of ten or more words from the TeX after normalization. Markdown SHA-256 77f798da4242c1d14269a1972c00e58894d842f62bcac93640e2d19e041268ce."
+     }
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-12-13",
+    "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+    "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 81 fragment links resolved. Matched 244 passages of ten or more words from the TeX after normalization. Markdown SHA-256 99ea4381151e22a5da29df56d50adcfec0c84e3def9c009948214d076c03e388.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-13",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/main.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b",
+   "edition": "main",
+   "entrypoint": "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b",
+   "kind": "proper-postconciliar",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "IV Domingo de Adviento, año B. El rey que oyó la promesa y la Virgen que la recibió"
+  },
+  "gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b-homily": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-13",
+      "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+      "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 2 fragment links resolved. Matched 35 passages of ten or more words from the TeX after normalization. Markdown SHA-256 03d8d464c9e186693308791aec7a2aa118cf458b920af74ac4cbda4125d1c93c."
+     },
+     "synthesis": {
+      "inspected": "2026-12-13",
+      "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+      "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 25 fragment links resolved. Matched 81 passages of ten or more words from the TeX after normalization. Markdown SHA-256 77f798da4242c1d14269a1972c00e58894d842f62bcac93640e2d19e041268ce."
+     }
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-12-13",
+    "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+    "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 81 fragment links resolved. Matched 244 passages of ten or more words from the TeX after normalization. Markdown SHA-256 99ea4381151e22a5da29df56d50adcfec0c84e3def9c009948214d076c03e388.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-13",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/homily.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b-homily",
+   "edition": "homily",
+   "entrypoint": "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b-homily",
+   "kind": "proper-postconciliar",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "IV Domingo de Adviento, año B. Cuando cambian los planes"
+  },
+  "gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b-synthesis": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-13",
+      "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+      "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 2 fragment links resolved. Matched 35 passages of ten or more words from the TeX after normalization. Markdown SHA-256 03d8d464c9e186693308791aec7a2aa118cf458b920af74ac4cbda4125d1c93c."
+     },
+     "synthesis": {
+      "inspected": "2026-12-13",
+      "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+      "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 25 fragment links resolved. Matched 81 passages of ten or more words from the TeX after normalization. Markdown SHA-256 77f798da4242c1d14269a1972c00e58894d842f62bcac93640e2d19e041268ce."
+     }
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-12-13",
+    "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+    "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 81 fragment links resolved. Matched 244 passages of ten or more words from the TeX after normalization. Markdown SHA-256 99ea4381151e22a5da29df56d50adcfec0c84e3def9c009948214d076c03e388.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-13",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/proper-components.toml",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b-synthesis",
+   "kind": "proper-postconciliar",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "IV Domingo de Adviento, año B. ¿Qué casa le dará el Señor a David?"
+  },
+  "gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/advent": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/advent"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/advent",
+    "eligibility": "eligible",
+    "inspected": "2026-12-13",
+    "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+    "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 57 fragment links resolved. Matched 197 passages of ten or more words from the TeX after normalization. Markdown SHA-256 3320e468cc37256f0e1afe471a692b4d082f3c7c6e5c9616fa277df93292f572.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-13",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/advent/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/advent/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/advent",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/advent",
+   "edition": "main",
+   "entrypoint": "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/advent/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/advent",
+   "kind": "seasonal-handbook-postconciliar",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Adviento. A la espera del Señor"
+  },
+  "gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas",
+    "eligibility": "eligible",
+    "inspected": "2026-12-13",
+    "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+    "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 70 fragment links resolved. Matched 186 passages of ten or more words from the TeX after normalization. Markdown SHA-256 5ae7dae999b1ebbd5e3cc8906dde347bfcdc3a85dd3b2624415952aa81723eaa.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-13",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas",
+   "edition": "main",
+   "entrypoint": "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas",
+   "kind": "seasonal-handbook-postconciliar",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Tiempo de Navidad. Del pesebre al Jordán"
+  },
   "gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-r07-all-saints-abc": {
    "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-r07-all-saints-abc",
    "command": [
@@ -19802,6 +21490,105 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "Angels and the Gift of Being: A Thomistic Study of Nature, Grace, and Ministry"
+  },
+  "gpt/theology/es-us/sacraments": {
+   "canonical": "theology/es-us/sacraments",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/theology/es-us/sacraments"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "theology/es-us/sacraments",
+    "eligibility": "eligible",
+    "inspected": "2026-12-13",
+    "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+    "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 80 fragment links resolved. Matched 342 passages of ten or more words from the TeX after normalization. Markdown SHA-256 199462a41265d5e3fd5d83668758ca2ec339092ea14ad5506c2bbf77586e8071.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-13",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/theology/es-us/sacraments/generation-metadata.tex",
+    "src/gpt/theology/es-us/sacraments/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/theology/es-us/sacraments",
+    "src/common"
+   ],
+   "document": "theology/es-us/sacraments",
+   "edition": "main",
+   "entrypoint": "src/gpt/theology/es-us/sacraments/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/theology/es-us/sacraments",
+   "kind": "sacraments",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Los siete sacramentos"
+  },
+  "gpt/theology/es-us/sacraments-at-a-glance": {
+   "canonical": "theology/es-us/sacraments-at-a-glance",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/theology/es-us/sacraments-at-a-glance"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "theology/es-us/sacraments-at-a-glance",
+    "eligibility": "eligible",
+    "inspected": "2026-12-13",
+    "inspected_by": "OpenAI GPT-6, Codex, U.S. Spanish Advent review",
+    "inspection": "Local Chromium with the site renderer, reader and styles at 390 and 1280 pixels. No page overflow. All 10 fragment links resolved. Matched 131 passages of ten or more words from the TeX after normalization. Markdown SHA-256 60b46bdc6f0b13e695ff07630940eb757e59efeb31765363c5abe99a828a8f80.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-13",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/theology/es-us/sacraments-at-a-glance/generation-metadata.tex",
+    "src/gpt/theology/es-us/sacraments-at-a-glance/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/theology/es-us/sacraments-at-a-glance",
+    "src/common"
+   ],
+   "document": "theology/es-us/sacraments-at-a-glance",
+   "edition": "main",
+   "entrypoint": "src/gpt/theology/es-us/sacraments-at-a-glance/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/theology/es-us/sacraments-at-a-glance",
+   "kind": "sacraments-summary",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Los siete sacramentos en síntesis"
   },
   "gpt/theology/heresies/heresies-in-catholic-history": {
    "canonical": "theology/heresies/heresies-in-catholic-history",
