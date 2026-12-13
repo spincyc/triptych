@@ -102,6 +102,9 @@ class EngineFixture:
         if not source_mode:
             legacy_workflow(self.workflow)
         self.workflow['document_discovery'].pop('validator')
+        # The language is derived by a repository command, which a fixture
+        # replaces like the validator: a 1962 identity is in the default language.
+        self.workflow['argument_schema']['language']['derived'] = 'echo en-US'
         # Hash actual fixture source bytes at dispatch and validation, without
         # substituting engine sealing, result validation, or routing methods.
         (self.root / 'seal.py').write_text(

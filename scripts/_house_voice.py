@@ -129,6 +129,16 @@ SECTIONING = re.compile(r"\\section\*?\Z")
 EXEMPT_SECTION = re.compile(
     r"\A(?:References|Appendix\b.*|Scriptural Date and Location"
     r"|Note on Sources and Delivery|Source and [Dd]elivery [Nn]ote)\Z")
+# The same sections in a Spanish (es-US) leaf, as lane P heads them: the
+# reference list, the scope appendix and the dates appendix, the generated
+# chronology page and its evidence subsection, and the homily's note. Read
+# only for an es-US leaf, beside the English names, which such a leaf must not
+# print and `english-leakage` refuses if it does.
+SPANISH = "es-US"
+SPANISH_EXEMPT_SECTION = re.compile(
+    r"\A(?:Referencias|Ap[\u00e9e]ndice\b.*"
+    r"|Fecha y lugar de los textos b[\u00edi]blicos|Fundamento de cada fecha"
+    r"|Nota sobre (?:las )?fuentes\b.*)\Z")
 INTERPRETIVE = "The Propers: Interpretive Possibilities"
 PROPOSAL = re.compile(r"\\begin\{proposal\}")
 PFIELD = re.compile(r"\\pfield\{([^{}]*)\}\s*\{")
@@ -193,7 +203,12 @@ def _plain(text: str) -> str:
     return " ".join(text.replace("{", " ").replace("}", " ").split())
 
 
-def _heads(text: str) -> list[tuple[int, str]]:
+def _exempt_name(name: str, language: str | None = None) -> bool:
+    return bool(EXEMPT_SECTION.match(name) or (
+        language == SPANISH and SPANISH_EXEMPT_SECTION.match(name)))
+
+
+def _heads(text: str, language: str | None = None) -> list[tuple[int, str]]:
     """Every section heading, including one written through an alias.
 
     A sectioning command counts wherever it stands at the start of a line,
@@ -208,13 +223,14 @@ def _heads(text: str) -> list[tuple[int, str]]:
         name = _plain(text[opening + 1:stop - 1])
         if SECTIONING.search(hit.group(0).strip()):
             found.append((hit.start(), name))
-        elif (EXEMPT_SECTION.match(name) or name == INTERPRETIVE) and \
+        elif (_exempt_name(name, language) or name == INTERPRETIVE) and \
                 not text[stop:].split("\n", 1)[0].strip():
             found.append((hit.start(), name))
     return found
 
 
-def exempt(text: str) -> tuple[str, list[tuple[int, str]]]:
+def exempt(text: str, language: str | None = None
+           ) -> tuple[str, list[tuple[int, str]]]:
     """The file with every protected region cut out, and what went unread.
 
     Markup survives this pass: the run-in label rule reads `\\textbf{...}`,
@@ -230,10 +246,10 @@ def exempt(text: str) -> tuple[str, list[tuple[int, str]]]:
     """
     text = _uncomment(text)
     unread: list[tuple[int, str]] = []
-    heads = _heads(text)
+    heads = _heads(text, language)
     for index, (at, name) in enumerate(heads):
         stop = heads[index + 1][0] if index + 1 < len(heads) else len(text)
-        if EXEMPT_SECTION.match(name):
+        if _exempt_name(name, language):
             text = _cut(text, at, stop)
         elif name == INTERPRETIVE:
             if not PFIELD.search(text, at, stop):
@@ -299,6 +315,10 @@ WORK_NAMED = _pattern(rf"\b(?:this|the) {SELF}\b")
 # and a bare noun do not, and those are the three that carried the false
 # positives.
 CLAUSE_OPENER = re.compile(r"\b(?:and|but|or|nor|yet|so)\Z", re.I)
+# Spanish coordinating conjunctions, and the inverted marks that open a
+# Spanish question or exclamation before its first word.
+SPANISH_CLAUSE_OPENER = re.compile(r"\b(?:y|e|pero|o|u|ni|mas|sino)\Z", re.I)
+SPANISH_OPENING_MARKS = "\u00bf\u00a1"
 CLAUSE_ENDING = ".;:!?"
 # A sentence in this corpus ends inside its quotation marks as often as
 # outside them -- ``they print ``Pseudo-Chrys.'' The guide names the source
@@ -308,7 +328,7 @@ CLOSERS = "'’\"”)]}"
 PARAGRAPH_BREAK = re.compile(r"\n[ \t\r]*\n[ \t\r\n]*\Z")
 
 
-def begins_a_clause(text: str, start: int) -> bool:
+def begins_a_clause(text: str, start: int, spanish: bool = False) -> bool:
     """Whether what stands at `start` opens a clause of its own.
 
     This is the whole difference between a sentence subject and the subject of
@@ -325,6 +345,8 @@ def begins_a_clause(text: str, start: int) -> bool:
     not a clause boundary either.
     """
     head = text[:start].rstrip(" \t\r")
+    if spanish:
+        head = head.rstrip(SPANISH_OPENING_MARKS).rstrip(" \t\r")
     if not head:
         return True
     if head.endswith("\n"):
@@ -336,8 +358,30 @@ def begins_a_clause(text: str, start: int) -> bool:
     closed = head.rstrip(CLOSERS)
     if head.endswith("---") or (closed and closed[-1] in CLAUSE_ENDING):
         return True
-    return bool(CLAUSE_OPENER.search(head))
+    return bool((SPANISH_CLAUSE_OPENER if spanish else CLAUSE_OPENER)
+                .search(head))
 
+
+# The work as the subject of a Spanish sentence: "Este estudio sostiene",
+# "La guía no afirma". The same two tests as the English rule -- the name opens
+# a clause and a finite verb follows it -- so that "En este estudio se lee" and
+# "el texto que este estudio cita" are left alone. This is the one house-voice
+# rule an es-US leaf is screened by in Spanish: the others name English forms,
+# and the register they guard in Spanish is judged by the reviewer.
+SPANISH_SELF = (r"(?:estudio|gu[\u00edi]a|documento|publicaci[\u00f3o]n"
+                r"|repositorio|proyecto)")
+SPANISH_WORK_NAMED = _pattern(rf"\b(?:este|esta|el|la) {SPANISH_SELF}\b")
+SPANISH_FOLLOWS_A_SUBJECT = _pattern(
+    r"(?:dice|dijo|afirma|afirm\u00f3|imprime|recoge|registra|presenta"
+    r"|sostiene|trata|cita|usa|utiliza|adopta|sigue|propone|ofrece|lee|toma"
+    r"|llama|nombra|omite|prefiere|deja|declina|da|hace|es|fue|era|ha|hab\u00eda"
+    r"|tiene|tuvo|puede|podr\u00eda|debe|deber\u00eda|quiere|no|nunca|se"
+    r"|reconoce|se\u00f1ala|subraya|observa|muestra|explica|considera"
+    r"|entiende|interpreta|examina|analiza|estudia|re\u00fane|compara|expone"
+    r"|busca|intenta|pretende|evita|mantiene|conserva|sit\u00faa|coloca"
+    r"|reproduce|traduce|parafrasea|compone|ser\u00e1|seguir\u00e1"
+    r"|presentar\u00e1|mostrar\u00e1|ofrecer\u00e1|lleva|carga|defiende"
+    r"|concluye|asume|declara|insiste|niega|rechaza)\b")
 
 # Every rule, and whether it claims to have found a *subject*. A rule that
 # does is run only where its words begin a clause; `guidance/editorial.md`
@@ -626,7 +670,8 @@ def _is_the_subject(text: str, hit: re.Match) -> bool:
                                              .lstrip())))
 
 
-def unscreened(source: str) -> list[tuple[int, str]]:
+def unscreened(source: str, language: str | None = None
+               ) -> list[tuple[int, str]]:
     """Every region of the file no rule could be run over, with its line.
 
     A non-answer, said outright. `proposal-fields` beside this reports "not in
@@ -635,10 +680,11 @@ def unscreened(source: str) -> list[tuple[int, str]]:
     """
     marked = _uncomment(source)
     return [(marked.count("\n", 0, at) + 1, name)
-            for at, name in exempt(source)[1]]
+            for at, name in exempt(source, language)[1]]
 
 
-def house_voice(source: str) -> list[tuple[int, str, str]]:
+def house_voice(source: str, language: str | None = None
+                ) -> list[tuple[int, str, str]]:
     """Every place the file speaks about itself instead of about a source.
 
     Returns `(line, what the rule saw, the sentence it saw it in)`, sorted by
@@ -646,7 +692,7 @@ def house_voice(source: str) -> list[tuple[int, str, str]]:
     text, a witness or a fact in the subject position throughout -- or, where
     `unscreened` names a region, a file part of which no rule was run over.
     """
-    marked = exempt(source)[0]
+    marked = exempt(source, language)[0]
     words = prose(marked)
     found: list[tuple[int, str, str]] = []
     for label, rule, subject in RULES:
@@ -658,6 +704,13 @@ def house_voice(source: str) -> list[tuple[int, str, str]]:
         if _is_the_subject(words, hit):
             found.append((hit.start(), "the work is the subject",
                           _quote(source, *hit.span())))
+    if language == SPANISH:
+        for hit in SPANISH_WORK_NAMED.finditer(words):
+            if (begins_a_clause(words, hit.start(), spanish=True)
+                    and SPANISH_FOLLOWS_A_SUBJECT.match(
+                        words[hit.end():hit.end() + 80].lstrip())):
+                found.append((hit.start(), "the work is the subject",
+                              _quote(source, *hit.span())))
     for hit in RUN_IN_LABEL.finditer(marked):
         found.append((hit.start(), "a run-in label prints the discipline",
                       _quote(source, *hit.span())))

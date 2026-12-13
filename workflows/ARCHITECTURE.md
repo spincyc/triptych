@@ -169,6 +169,15 @@ state.
    substitute `{argument}` placeholders from the run's normalized arguments.
    A packet is the whole instruction; nothing in it is left for a worker to
    interpolate.
+   A stage may also declare `fragments_when`: a list of
+   `{"when": {<argument>: <value>, ...}, "fragments": [...]}` entries. An entry's
+   fragments are appended, in declared order, after the stage's own fragments
+   whenever every named argument has exactly that value. This is how one
+   pipeline compiles different instructions for a run in another language
+   (`proper-study` v22 attaches its Spanish fragments when `language` is
+   `es-US`), while a run outside every condition compiles the bytes it
+   compiled before. The digest covers every conditional fragment, whether or
+   not a given run matches it.
 3. **Build header**: a deterministic preamble containing:
    - `WORKFLOW`: workflow id and version
    - `WORKFLOW_DIGEST`: digest of the workflow source (below)
@@ -224,6 +233,23 @@ state.
 Compilation writes nothing. The compiled bytes are written to
 `packets/<stage>-<iteration>.txt` by the commit that also records the state
 they belong to, so a packet exists if and only if the run reached it.
+
+### Derived arguments
+
+An argument whose schema entry declares `derived` is never supplied. At seed,
+after defaults, the engine runs the declared command from the repository root
+with the run's arguments substituted. It requires exit status 0 and a single
+token on stdout (`[A-Za-z0-9][A-Za-z0-9._-]{0,63}`), which it stores as the
+argument. A seed that supplies the argument is refused, and so is a failing
+command or a malformed value. A derived argument may not also be required or
+defaulted, and it may not be the document argument.
+
+The value is then an ordinary normalized argument. It enters the run id and
+every packet's `ARGS`, which binds it to the run at seed. A gate that depends
+on it re-derives it rather than trusting it: the `proper-study` scope gate
+refuses a run whose `language` no longer matches the identity. The command is
+part of the pipeline JSON and so of the digest. The launcher's `--help` lists
+derived arguments as such and refuses their flags.
 
 ### Document discovery
 

@@ -2,6 +2,12 @@
 \input{common/preamble}
 \input{common/propers-format}
 \input{common/propers-homily}
+%% A publication outside the site's default language loads its language's
+%% fixed text (captions, table heads, notices) after the shared formats and
+%% before the leaf's own; a default-language entrypoint gets no line here.
+%@ if language
+\input{common/propers-language-@{language}}
+%@ end
 \renewcommand{\tptheadsunday}{@{running-head}}
 %@ input? format
 %@ region preamble

@@ -1,6 +1,6 @@
 {
   "id": "proper-study",
-  "version": 21,
+  "version": 22,
   "description": "Source-first proper study, concise study and standalone homily, with independent reviews",
   "default_effort": "high",
   "document_argument": "proper",
@@ -40,6 +40,11 @@
       "required": false,
       "default": "none",
       "description": "Repository-relative preliminary research dossier path; evidence leads only"
+    },
+    "language": {
+      "type": "string",
+      "derived": "python3 scripts/_proper_study.py language --document {proper}",
+      "description": "Publication language tag, derived at seed from the identity's edition-locale by release/site-languages.toml; never passed"
     }
   },
   "stages": [
@@ -52,8 +57,8 @@
       "checks": [
         {
           "id": "authorized-identity",
-          "command": "python3 scripts/_proper_study.py check --provider {provider} --document {proper} --date {date} --phase scope --mode source",
-          "required_result": "An exact registered identity, edition-locale and provider authorization are required before research."
+          "command": "python3 scripts/_proper_study.py check --provider {provider} --document {proper} --date {date} --phase scope --mode source --language {language} --research-handoff {research_handoff}",
+          "required_result": "An exact registered identity, edition-locale and provider authorization are required before research; the run's derived language must still be the identity's publication language, and a supplied research handoff must be a file in this checkout."
         }
       ],
       "pass_transition": "resolve-context",
@@ -73,7 +78,18 @@
         "proper-study/resolve-context.md"
       ],
       "result_schema": "worker-result.json",
-      "next": "research"
+      "next": "research",
+      "fragments_when": [
+        {
+          "when": {
+            "language": "es-US"
+          },
+          "fragments": [
+            "proper-study/contract-es.md",
+            "proper-study/resolve-context-es.md"
+          ]
+        }
+      ]
     },
     {
       "id": "research",
@@ -92,7 +108,18 @@
       "repairs": [
         "research"
       ],
-      "reports_repairs": true
+      "reports_repairs": true,
+      "fragments_when": [
+        {
+          "when": {
+            "language": "es-US"
+          },
+          "fragments": [
+            "proper-study/contract-es.md",
+            "proper-study/research-es.md"
+          ]
+        }
+      ]
     },
     {
       "id": "source-registration",
@@ -111,7 +138,18 @@
       "repairs": [
         "research"
       ],
-      "reports_repairs": true
+      "reports_repairs": true,
+      "fragments_when": [
+        {
+          "when": {
+            "language": "es-US"
+          },
+          "fragments": [
+            "proper-study/contract-es.md",
+            "proper-study/source-registration-es.md"
+          ]
+        }
+      ]
     },
     {
       "id": "research-preflight",
@@ -164,7 +202,19 @@
       "review_scope": true,
       "records_standing_findings": true,
       "review_input_command": "python3 scripts/_proper_study.py seal --provider {provider} --document {proper} --review research --review-contract proper-study-v5 --mode source",
-      "review_input_repair_target": "research"
+      "review_input_repair_target": "research",
+      "fragments_when": [
+        {
+          "when": {
+            "language": "es-US"
+          },
+          "fragments": [
+            "proper-study/contract-es.md",
+            "proper-study/review-es.md",
+            "proper-study/research-review-es.md"
+          ]
+        }
+      ]
     },
     {
       "id": "author-study",
@@ -183,7 +233,18 @@
       "repairs": [
         "study"
       ],
-      "reports_repairs": true
+      "reports_repairs": true,
+      "fragments_when": [
+        {
+          "when": {
+            "language": "es-US"
+          },
+          "fragments": [
+            "proper-study/contract-es.md",
+            "proper-study/author-study-es.md"
+          ]
+        }
+      ]
     },
     {
       "id": "study-preflight",
@@ -253,6 +314,26 @@
           "required_result": "This edition must pass the owning section-references check: its sections are unnumbered, so name a section in words and never by \\ref."
         },
         {
+          "id": "spanish-verb-forms",
+          "command": "tools/tpt check-content-preflight --provider {provider} --document {proper} --edition research --check spanish-verb-forms",
+          "required_result": "A Spanish (es-US) edition must pass the owning spanish-verb-forms check: the study's own prose addresses the assembly as ustedes and never in vosotros forms; quoted witnesses keep their own wording."
+        },
+        {
+          "id": "english-leakage",
+          "command": "tools/tpt check-content-preflight --provider {provider} --document {proper} --edition research --check english-leakage",
+          "required_result": "A Spanish (es-US) edition must pass the owning english-leakage check: Spanish Mass-part names, no English function-word runs and no untranslated headings."
+        },
+        {
+          "id": "citation-format",
+          "command": "tools/tpt check-content-preflight --provider {provider} --document {proper} --edition research --check citation-format",
+          "required_result": "A Spanish (es-US) edition must pass the owning citation-format check: Spanish liturgical citation style (Is 63, 16b-17. 19b; 64, 2b-7) and both psalm numberings."
+        },
+        {
+          "id": "quotation-sources",
+          "command": "tools/tpt check-content-preflight --provider {provider} --document {proper} --edition research --check quotation-sources",
+          "required_result": "A Spanish (es-US) edition must pass the owning quotation-sources check: every block quotation names a registered Spanish witness, the Spanish study Bible or a labelled own rendering from an identified original, through research/renderings.toml; never an English voice."
+        },
+        {
           "id": "chronology-record-current",
           "command": "tools/tpt check-content-preflight --provider {provider} --document {proper} --edition research --check chronology-record-current",
           "required_result": "This edition must pass the owning chronology-record-current check."
@@ -310,7 +391,18 @@
       "review_scope": true,
       "records_standing_findings": true,
       "review_input_command": "python3 scripts/_proper_study.py seal --provider {provider} --document {proper} --review study --mode source",
-      "review_input_repair_target": "study"
+      "review_input_repair_target": "study",
+      "fragments_when": [
+        {
+          "when": {
+            "language": "es-US"
+          },
+          "fragments": [
+            "proper-study/contract-es.md",
+            "proper-study/review-es.md"
+          ]
+        }
+      ]
     },
     {
       "id": "derive-synthesis",
@@ -329,7 +421,18 @@
       "repairs": [
         "synthesis"
       ],
-      "reports_repairs": true
+      "reports_repairs": true,
+      "fragments_when": [
+        {
+          "when": {
+            "language": "es-US"
+          },
+          "fragments": [
+            "proper-study/contract-es.md",
+            "proper-study/derive-synthesis-es.md"
+          ]
+        }
+      ]
     },
     {
       "id": "synthesis-preflight",
@@ -394,6 +497,26 @@
           "required_result": "This edition must pass the owning section-references check: its sections are unnumbered, so name a section in words and never by \\ref."
         },
         {
+          "id": "spanish-verb-forms",
+          "command": "tools/tpt check-content-preflight --provider {provider} --document {proper} --edition synthesis --check spanish-verb-forms",
+          "required_result": "A Spanish (es-US) edition must pass the owning spanish-verb-forms check: the study's own prose addresses the assembly as ustedes and never in vosotros forms; quoted witnesses keep their own wording."
+        },
+        {
+          "id": "english-leakage",
+          "command": "tools/tpt check-content-preflight --provider {provider} --document {proper} --edition synthesis --check english-leakage",
+          "required_result": "A Spanish (es-US) edition must pass the owning english-leakage check: Spanish Mass-part names, no English function-word runs and no untranslated headings."
+        },
+        {
+          "id": "citation-format",
+          "command": "tools/tpt check-content-preflight --provider {provider} --document {proper} --edition synthesis --check citation-format",
+          "required_result": "A Spanish (es-US) edition must pass the owning citation-format check: Spanish liturgical citation style (Is 63, 16b-17. 19b; 64, 2b-7) and both psalm numberings."
+        },
+        {
+          "id": "quotation-sources",
+          "command": "tools/tpt check-content-preflight --provider {provider} --document {proper} --edition synthesis --check quotation-sources",
+          "required_result": "A Spanish (es-US) edition must pass the owning quotation-sources check: every block quotation names a registered Spanish witness, the Spanish study Bible or a labelled own rendering from an identified original, through research/renderings.toml; never an English voice."
+        },
+        {
           "id": "chronology-record-current",
           "command": "tools/tpt check-content-preflight --provider {provider} --document {proper} --edition synthesis --check chronology-record-current",
           "required_result": "This edition must pass the owning chronology-record-current check."
@@ -455,7 +578,18 @@
       "review_scope": true,
       "records_standing_findings": true,
       "review_input_command": "python3 scripts/_proper_study.py seal --provider {provider} --document {proper} --review synthesis --mode source",
-      "review_input_repair_target": "synthesis"
+      "review_input_repair_target": "synthesis",
+      "fragments_when": [
+        {
+          "when": {
+            "language": "es-US"
+          },
+          "fragments": [
+            "proper-study/contract-es.md",
+            "proper-study/review-es.md"
+          ]
+        }
+      ]
     },
     {
       "id": "derive-homily",
@@ -474,7 +608,18 @@
       "repairs": [
         "homily"
       ],
-      "reports_repairs": true
+      "reports_repairs": true,
+      "fragments_when": [
+        {
+          "when": {
+            "language": "es-US"
+          },
+          "fragments": [
+            "proper-study/contract-es.md",
+            "proper-study/derive-homily-es.md"
+          ]
+        }
+      ]
     },
     {
       "id": "homily-preflight",
@@ -537,6 +682,26 @@
           "id": "section-references",
           "command": "tools/tpt check-content-preflight --provider {provider} --document {proper} --edition homily --check section-references",
           "required_result": "This edition must pass the owning section-references check: its sections are unnumbered, so name a section in words and never by \\ref."
+        },
+        {
+          "id": "spanish-verb-forms",
+          "command": "tools/tpt check-content-preflight --provider {provider} --document {proper} --edition homily --check spanish-verb-forms",
+          "required_result": "A Spanish (es-US) edition must pass the owning spanish-verb-forms check: the study's own prose addresses the assembly as ustedes and never in vosotros forms; quoted witnesses keep their own wording."
+        },
+        {
+          "id": "english-leakage",
+          "command": "tools/tpt check-content-preflight --provider {provider} --document {proper} --edition homily --check english-leakage",
+          "required_result": "A Spanish (es-US) edition must pass the owning english-leakage check: Spanish Mass-part names, no English function-word runs and no untranslated headings."
+        },
+        {
+          "id": "citation-format",
+          "command": "tools/tpt check-content-preflight --provider {provider} --document {proper} --edition homily --check citation-format",
+          "required_result": "A Spanish (es-US) edition must pass the owning citation-format check: Spanish liturgical citation style (Is 63, 16b-17. 19b; 64, 2b-7) and both psalm numberings."
+        },
+        {
+          "id": "quotation-sources",
+          "command": "tools/tpt check-content-preflight --provider {provider} --document {proper} --edition homily --check quotation-sources",
+          "required_result": "A Spanish (es-US) edition must pass the owning quotation-sources check: every block quotation names a registered Spanish witness, the Spanish study Bible or a labelled own rendering from an identified original, through research/renderings.toml; never an English voice."
         },
         {
           "id": "chronology-record-current",
@@ -604,7 +769,19 @@
       "review_scope": true,
       "records_standing_findings": true,
       "review_input_command": "python3 scripts/_proper_study.py seal --provider {provider} --document {proper} --review homily --mode source",
-      "review_input_repair_target": "homily"
+      "review_input_repair_target": "homily",
+      "fragments_when": [
+        {
+          "when": {
+            "language": "es-US"
+          },
+          "fragments": [
+            "proper-study/contract-es.md",
+            "proper-study/review-es.md",
+            "proper-study/homily-review-es.md"
+          ]
+        }
+      ]
     },
     {
       "id": "build-artifacts",
@@ -623,7 +800,17 @@
       "repairs": [
         "artifacts"
       ],
-      "reports_repairs": true
+      "reports_repairs": true,
+      "fragments_when": [
+        {
+          "when": {
+            "language": "es-US"
+          },
+          "fragments": [
+            "proper-study/contract-es.md"
+          ]
+        }
+      ]
     },
     {
       "id": "artifact-gates",
@@ -692,7 +879,17 @@
       "repairs": [
         "publication"
       ],
-      "reports_repairs": true
+      "reports_repairs": true,
+      "fragments_when": [
+        {
+          "when": {
+            "language": "es-US"
+          },
+          "fragments": [
+            "proper-study/contract-es.md"
+          ]
+        }
+      ]
     },
     {
       "id": "web-review",
@@ -731,7 +928,18 @@
       "review_scope": true,
       "records_standing_findings": true,
       "review_input_command": "python3 scripts/_proper_study.py seal --provider {provider} --document {proper} --review web --mode source",
-      "review_input_repair_target": "publication"
+      "review_input_repair_target": "publication",
+      "fragments_when": [
+        {
+          "when": {
+            "language": "es-US"
+          },
+          "fragments": [
+            "proper-study/contract-es.md",
+            "proper-study/review-es.md"
+          ]
+        }
+      ]
     },
     {
       "id": "install-publication",
@@ -750,7 +958,18 @@
       "repairs": [
         "publication"
       ],
-      "reports_repairs": true
+      "reports_repairs": true,
+      "fragments_when": [
+        {
+          "when": {
+            "language": "es-US"
+          },
+          "fragments": [
+            "proper-study/contract-es.md",
+            "proper-study/install-publication-es.md"
+          ]
+        }
+      ]
     },
     {
       "id": "publication-gates",

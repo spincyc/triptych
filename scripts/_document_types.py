@@ -50,6 +50,13 @@ Template language (line oriented; everything else is copied verbatim):
                         built-in ``document`` (the leaf's TeX-root path, for a
                         path that must sit inside a macro body, such as
                         ``\\input{@{document}/generation-metadata}%``)
+                        The built-in ``language`` is the leaf's publication
+                        language, lower-cased (``es-us``), when it is not the
+                        site's default language, and empty when it is
+                        (``release/site-languages.toml`` decides from the
+                        identity's edition-locale), so ``%@ if language``
+                        keeps a language's lines out of every default-language
+                        entrypoint
 
 A region entry that looks like a leaf-relative path (no backslash, braces or
 whitespace) becomes ``\\input{<document>/<entry>}``; any other string is raw TeX
@@ -95,7 +102,7 @@ END = re.compile(r"%@\s*end\s*\Z")
 PATH_ENTRY = re.compile(r"[A-Za-z0-9_][A-Za-z0-9_./-]*\Z")
 OUTPUT_ROLES = ("canonical", "synthesis", "homily")
 # A reference every template may make without declaring it.
-BUILTIN_FIELDS = ("document", "provider")
+BUILTIN_FIELDS = ("document", "provider", "language")
 RESERVED_TEMPLATE_NAMES = frozenset({"main.tex", "synthesis.tex", "homily.tex"})
 
 
@@ -628,6 +635,10 @@ def _field(decl: Declaration, edition: Edition, name: str) -> str:
         return decl.document
     if name == "provider":
         return decl.provider
+    if name == "language":
+        # The leaf is src/<provider>/<document> beneath its checkout.
+        root = decl.leaf.parents[len(Path(decl.document).parts) + 1]
+        return publication_language_field(root, decl.document)
     if name in edition.options:
         # The chosen value, already one of the type's own fragment names, so a
         # template may build a path from it (``shared/@{form}-ceremony``).
@@ -635,6 +646,15 @@ def _field(decl: Declaration, edition: Edition, name: str) -> str:
     if name not in edition.fields:
         raise DocumentTypeError(f"{edition.template}: field {name!r} is not declared by its edition")
     return _resolved(decl, edition, name, "field")
+
+
+def publication_language_field(root: Path, document: str) -> str:
+    """The built-in ``language``: "" for the default language, else its tag lower-cased."""
+    import _site_languages
+
+    table = root if (root / _site_languages.RECORD).is_file() else ROOT
+    tag = _site_languages.publication_language(document, table)
+    return "" if tag == _site_languages.default_language(table).tag else tag.lower()
 
 
 def header(decl: Declaration, edition: Edition) -> str:

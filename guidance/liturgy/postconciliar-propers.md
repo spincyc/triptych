@@ -185,6 +185,123 @@ Where this leaves an element without English, say so in that element's
 own place rather than in a general disclaimer. An honest gap is a
 finding; a quiet substitution is a defect.
 
+## Published text in Spanish (es-US)
+
+The maintainer's decision of 12 December 2026 (recorded with its two
+authorizations in [the production plan](propers-production-plan.md)) opened the
+first editions in a language other than English. This section owns their
+conventions; the rest of this profile and the
+[three-document contract](propers-three-documents.md) apply unchanged. A leaf's
+language is never inferred here: `release/site-languages.toml`, read through
+`scripts/_site_languages.py`, decides it from the edition-locale, and
+`proper-study` v22 derives it into the run (`workflows/OPERATOR.md`).
+
+**The books and the assembly.** The edition-locale
+`misal-romano-tercera-edicion-es-us-2018` governs a leaf by the *Misal Romano,
+tercera edición* for the dioceses of the United States (© 2014 USCCB–CEM;
+mandatory from 2 December 2018), the Mexican *Leccionario* as it is used in
+the United States (no United States Spanish *Leccionario* exists), and the
+United States calendar. The reader is a U.S. Hispanic Catholic; the homily
+speaks to a U.S. Hispanic adult parish assembly, and every document addresses
+its readers as *ustedes*, never in *vosotros* forms.
+
+**The relation to the English edition.** A Spanish leaf is the same
+provider's study of the same identity as its counterpart under
+`roman-missal-third-edition-en-us-2011` (`scripts/_site_languages.py
+counterpart`). That is its only relation to another leaf:
+
+- its research may read the counterpart's research records as leads, each
+  locus re-verified, through a tracked handoff dossier whose generated part
+  `python3 scripts/_proper_study.py handoff` derives (the counterpart's
+  records pinned by digest, its section architecture, and a claim skeleton of
+  interpretation keys, claims, loci and quotation slots);
+- it keeps the counterpart's section architecture — the same component keys
+  and kinds in the same regions and order, the same interpretations and
+  element keys — so that the two languages share one layout. The content,
+  artifact and publication gates refuse a departure; file names, headings and
+  every sentence are the Spanish edition's own;
+- its three documents are written natively in Spanish from the research and
+  from Spanish or original-language sources. Its authors never read or
+  paraphrase the counterpart's sections, and nothing in it is a translation of
+  the English prose.
+
+**Text control and rights.** Orations of the *Misal Romano* are given by
+their Latin incipit from the *editio typica* and a Spanish description of what
+they ask; no Spanish text of the *Misal* is printed or closely paraphrased
+(the USCCB states that permission to post the liturgical texts online is
+typically not granted). The *Leccionario* text is not reproduced. Readings are
+cited by their *Leccionario* number and boundaries, with a link to the USCCB's
+Spanish readings page for the date
+(`https://bible.usccb.org/es/bible/lecturas/MMDDYY.cfm`). The Scripture study
+text is the Torres Amat Bible (the 1883–84 Barcelona printing, through the
+registered Emendatio CC0 transcription); where Scripture first appears and in
+the scope appendix a standing notice says that it is a public-domain study
+text, not the text proclaimed at Mass, and names the *Leccionario* as the
+controlling Spanish. No text for vocal prayer is composed or translated
+([editorial standard](../editorial.md#rights-quotation-and-received-prayer)).
+
+**Quotations.** Every quotation is from an identified Spanish witness or is
+the study's own labelled rendering from the original language, under the
+[editorial standard's rendering rule](../editorial.md#rights-quotation-and-received-prayer).
+Seek the published Spanish translation first: for magisterial texts the Holy
+See's Spanish (the *Catecismo*, the Second Vatican Council, encyclicals, the
+*Instrucción General del Misal Romano*, the *Directorio homilético*); for
+the Fathers, Aquinas and other authors, an identified published Spanish
+translation that research has registered, else the study's own rendering from
+the registered Latin, Greek or Hebrew witness. `research/renderings.toml`
+records every quotation's key, witness, locus, language and voice
+(`published-translation`, `own-rendering` with its original witness and
+language, or `scripture-study-text`), and every block quotation is a
+`spanishwitness` environment naming its key.
+
+**Style.** These defaults are recorded for the maintainer to change: RAE
+orthography; « » quotation marks, with “ ” nested and ‘ ’ inside those;
+Spanish book names and abbreviations and the Spanish liturgical citation
+style (*Is 63, 16b-17. 19b; 64, 2b-7*); psalms cited with both numberings and
+the system named, as *Sal 79 (80)*; the Sunday's title as the *Títulos
+litúrgicos* list appended to the USCCB calendar for that liturgical year prints
+it; the Spanish names of
+the parts of the Mass in `src/sources/inventories/liturgical-terms-es-us-v1.toml`;
+and `\section*{Referencias}` for the used-reference list.
+
+**Gates and review.** The content preflights add `spanish-verb-forms`,
+`english-leakage`, `citation-format` and `quotation-sources` for a Spanish
+leaf, and the English-only screens either test the Spanish form or say that
+they do not apply. Every cold review adds native-Spanish criteria: doctrine,
+quotation integrity, U.S. Hispanic register, whether the prose sounds
+translated, *vosotros* forms, English leakage, false friends and citation
+style. A native Spanish-speaking priest reads the published pages; his
+reading is not a gate of any kind, and what he finds enters a later revision
+run. The family catalog of a Spanish leaf is `es/library/novus-ordo-liturgy.md`,
+whose cycle cell reads `Año B: [Estudio completo](…) · [Síntesis](…) ·
+[Homilía](…)`.
+
+**Print.** The document type derives the publication language from the
+identity. For es-US it inputs `common/propers-language-es-us` after the shared
+formats, and that file sets the following in Spanish:
+
+- the table heads and the contents title;
+- the rights colophon (`\TriptychSetLanguage{es-US}`, defined in
+  `common/preamble`);
+- the revision label.
+
+The label reads `Última revisión · Last revised (UTC):`. It keeps the English
+phrase because the rendered-PDF revision check finds the derived stamp by
+that phrase.
+
+The generated Scriptural Date and Location page prints its own fixed text in
+Spanish and says that the table rows and their evidence stay in English. The
+rows, the chronology table's heads and the evidence come from the shared
+chronology corpus, which has no Spanish labels yet.
+
+The web edition currently keeps the English rights notice and revision label.
+Its converter inserts both and audits them in English.
+
+pdfLaTeX sets the Spanish under T1 and UTF-8. It does not use babel, because
+babel is not established in all three pinned toolchains, so the Spanish is
+hyphenated with the format's default patterns. A Spanish hyphenation choice is
+a recorded follow-up.
+
 ## Research and claim discipline
 
 New `proper-study` runs follow the [three-document profile's version-15

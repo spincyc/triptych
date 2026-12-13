@@ -53,6 +53,9 @@ SOURCE_DISPOSITIONS_CONTRACT = "proper-study-v5"
 RESEARCH_REVIEW_CONTRACTS = (RESEARCH_REVIEW_CONTRACT, CHRONOLOGY_READS_CONTRACT,
                            SOURCE_DISPOSITIONS_CONTRACT)
 SOURCE_DISPOSITIONS = "research/source-dispositions.toml"
+# The per-leaf record of every quotation's witness, language and voice in a
+# second-language edition; the quotation-sources preflight reads it.
+RENDERINGS = "research/renderings.toml"
 SOURCE_DISPOSITIONS_SCHEMA = "proper-study-source-dispositions-v1"
 SOURCE_ADMISSION_INPUTS = (
     "scripts/_proper_study.py", "scripts/_catena.py", "scripts/_canon.py",
@@ -100,17 +103,100 @@ def digest(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
+def language(root: Path, document: str) -> str:
+    """The publication language of an identity, as `release/site-languages.toml` decides it."""
+    import _site_languages
+
+    return _site_languages.publication_language(document, language_root(root))
+
+
+def language_root(root: Path) -> Path:
+    """The checkout whose language table governs `root` (a fixture root may lack one)."""
+    import _site_languages
+
+    return root if (root / _site_languages.RECORD).is_file() else ROOT
+
+
+def catalog_prefix(root: Path, document: str) -> str:
+    """The site path of the identity's language: "" for the default, "es/" for es-US.
+
+    A family catalog in another language is the same page under that
+    language's prefix (`es/library/novus-ordo-liturgy.md`); the language
+    table owns the prefix, and nothing here names a language.
+    """
+    import _site_languages
+
+    return _site_languages.language(language(root, document), language_root(root)).prefix
+
+
+def language_seal(root: Path, document: str) -> dict | None:
+    """The language a non-default-language review was sealed under.
+
+    The language table and its reader decide which language's rules a review
+    applies, so for a publication outside the default language both are
+    review inputs; changing either during a run invalidates its reviews. A
+    default-language seal stays exactly as it was before languages existed.
+    """
+    import _site_languages
+
+    tag = language(root, document)
+    if tag == _site_languages.default_language(language_root(root)).tag:
+        return None
+    return {"tag": tag, "files": {name: digest(language_root(root) / name) for name in (
+        _site_languages.RECORD, "scripts/_site_languages.py")}}
+
+
+def architecture_parity(root: Path, provider: str, document: str) -> None:
+    """A second-language edition keeps its counterpart's section architecture.
+
+    The same provider's study of the same identity in the default language is
+    the counterpart (`scripts/_site_languages.counterpart`). Where it exists,
+    every edition both leaves declare lists the same component keys and kinds
+    in the same regions and order, and the interpretations and element keys
+    are the same, so the two languages share one layout. Headings, file names
+    and every sentence remain the edition's own.
+    """
+    import _proper_handoff
+    import _site_languages
+
+    if language(root, document) == _site_languages.default_language(language_root(root)).tag:
+        return
+    try:
+        _, other, counterpart = _proper_handoff.counterpart_leaf(root, provider, document)
+    except ValueError:
+        return
+    leaf = leaf_path(root, provider, document)
+    mine = {(edition, region): keys for edition, region, keys in _proper_handoff.architecture(leaf)}
+    theirs = {(edition, region): keys
+              for edition, region, keys in _proper_handoff.architecture(counterpart)}
+    editions = {edition for edition, _ in mine} & {edition for edition, _ in theirs}
+    for edition in sorted(editions):
+        left = {region: keys for (name, region), keys in mine.items() if name == edition}
+        right = {region: keys for (name, region), keys in theirs.items() if name == edition}
+        if left != right:
+            raise ValueError(f"{edition} edition does not keep the section architecture of its "
+                             f"counterpart {provider}/{other}: {left} != {right}")
+    mine_manifest, theirs_manifest = (tomllib.loads((path / "proper-components.toml").read_text())
+                                      for path in (leaf, counterpart))
+    for key in ("element_keys",):
+        if mine_manifest.get(key) != theirs_manifest.get(key):
+            raise ValueError(f"{key} differ from the counterpart {provider}/{other}")
+    if [lane["key"] for lane in mine_manifest.get("lanes", [])] != \
+            [lane["key"] for lane in theirs_manifest.get("lanes", [])]:
+        raise ValueError(f"interpretations differ from the counterpart {provider}/{other}")
+
+
 def identity(root: Path, document: str) -> str:
     if any(part in {".", "..", ""} for part in document.split("/")):
         raise ValueError("document must be a canonical relative leaf id")
     if document.startswith("liturgy/roman-rite/1962/propers/"):
         run(root, sys.executable, str(root / "tools/check-proper-identity"),
             "--document", document)
-        return "library/traditional-latin-mass.md"
+        return catalog_prefix(root, document) + "library/traditional-latin-mass.md"
     from _proper_chronology_inputs import registered_target
 
     registered_target(document, root)
-    return "library/novus-ordo-liturgy.md"
+    return catalog_prefix(root, document) + "library/novus-ordo-liturgy.md"
 
 
 def leaf_path(root: Path, provider: str, document: str) -> Path:
@@ -122,8 +208,38 @@ def leaf_path(root: Path, provider: str, document: str) -> Path:
     return leaf
 
 
-def scope(root: Path, provider: str, document: str) -> str:
+def research_handoff(root: Path, value: str, provider: str | None = None,
+                     document: str | None = None) -> None:
+    """A supplied research dossier is a readable file inside the checkout.
+
+    It carries leads, never verification. A dossier that carries the generated
+    block of `scripts/_proper_handoff.py` must carry it as the counterpart's
+    records derive it now, so a run is never seeded on pointers, digests or an
+    architecture that have since moved; the hand-written rest is not checked.
+    """
+    if value == "none":
+        return
+    path = Path(value)
+    if path.is_absolute() or any(part in {"..", ""} for part in value.split("/")):
+        raise ValueError("research handoff must be a repository-relative path")
+    if not (root / path).resolve().is_relative_to(root.resolve()) or not (root / path).is_file():
+        raise ValueError(f"research handoff {value} is not a file in this checkout")
+    import _proper_handoff
+
+    text = (root / path).read_text(encoding="utf-8")
+    if provider is not None and document is not None and _proper_handoff.BEGIN in text:
+        _proper_handoff.check(root / path, _proper_handoff.render(root, provider, document))
+
+
+def scope(root: Path, provider: str, document: str, *, expected_language: str | None = None,
+          handoff: str | None = None) -> str:
     catalog = identity(root, document)
+    if expected_language is not None and expected_language != language(root, document):
+        raise ValueError(f"run language {expected_language} is not this identity's publication "
+                         f"language {language(root, document)} (release/site-languages.toml); "
+                         "seed a new run")
+    if handoff is not None:
+        research_handoff(root, handoff, provider, document)
     leaf_path(root, provider, document)
     plan = (root / "guidance/liturgy/propers-production-plan.md").read_text()
     needle = f"provider `{provider}`, identity `{document}`."
@@ -777,6 +893,9 @@ def review_inputs(root: Path, provider: str, document: str, review: str, *,
     for path in paths:
         validate_liturgical_family(leaf, root / "src" / provider, path)
     value["files"] = {str(path.relative_to(root)): digest(path) for path in sorted(paths)}
+    sealed_language = language_seal(root, document)
+    if sealed_language is not None:
+        value["language"] = sealed_language
     return value
 
 
@@ -843,7 +962,14 @@ def source_state(root: Path, provider: str, document: str, *, run_gates: bool = 
 
 PROVIDER_LABELS = {"gpt": "GPT", "claude": "Claude", "gemini": "Gemini"}
 PROVIDER_COLUMNS = {"ChatGPT": "gpt", "Claude": "claude", "Gemini": "gemini"}
-CATALOG_LINK = re.compile(r"\[([^\]]*)\]\(\.\./(?:pdf|web)/([a-z]+)/[^)]*\)")
+# A catalog links its readers relative to its own directory: `../web/...` from
+# `library/`, `../../web/...` from a language's `es/library/`.
+CATALOG_LINK = re.compile(r"\[([^\]]*)\]\((?:\.\./)+(?:pdf|web)/([a-z]+)/[^)]*\)")
+
+
+def catalog_root_link(catalog: str) -> str:
+    """The relative path from a catalog page back to the site root."""
+    return "../" * (len(Path(catalog).parts) - 1)
 
 
 def catalog_cell_providers(text: str, row: str, row_links: list[str], primary: str | None) -> None:
@@ -904,6 +1030,7 @@ def publication(root: Path, provider: str, document: str, *, mode: str = "print"
     data = manifest(leaf)
     text = (root / catalog).read_text()
     release = json.loads((root / "release/public-alpha.json").read_text())
+    up = catalog_root_link(catalog)
     row_links = []
     for output_mode, suffix in EDITIONS.items():
         output = document + suffix
@@ -919,8 +1046,8 @@ def publication(root: Path, provider: str, document: str, *, mode: str = "print"
             record.get("status")) != (1, output, catalog, "alpha") or record.get("authorization") not in release.get("authorizations", {}):
             raise ValueError(f"release record does not authorize {output_mode} for this catalog")
         if mode == "print":
-            row_links.append(f"](../pdf/{provider}/{output}.pdf)")
-    row_links.append(f"](../web/{provider}/{document}.html)")
+            row_links.append(f"]({up}pdf/{provider}/{output}.pdf)")
+    row_links.append(f"]({up}web/{provider}/{document}.html)")
     primary = release.get("provider")
     rows = [line for line in text.splitlines() if all(link in line for link in row_links)
             and (provider, document) not in {(named or primary, leaf_id)
@@ -929,7 +1056,7 @@ def publication(root: Path, provider: str, document: str, *, mode: str = "print"
         raise ValueError("one catalog row must link " + (
             "all three PDFs and canonical web edition" if mode == "print" else "the canonical web edition"))
     if mode == "source" and any(
-            f"](../pdf/{provider}/{document}{suffix}.pdf)" in rows[0]
+            f"]({up}pdf/{provider}/{document}{suffix}.pdf)" in rows[0]
             for suffix in EDITIONS.values()):
         raise ValueError("source publication catalog must not link absent site PDFs")
     catalog_cell_providers(text, rows[0], row_links, release.get("provider"))
@@ -966,17 +1093,23 @@ def check(root: Path, provider: str, document: str, phase: str,
           require_format: bool = False, require_authority: bool = False,
           require_orientation: bool = False, require_orientation_v2: bool = False,
           require_orientation_v3: bool = False, require_orientation_v4: bool = False,
-          require_source_dispositions: bool = False, mode: str = "print") -> None:
+          require_source_dispositions: bool = False, mode: str = "print",
+          expected_language: str | None = None, handoff: str | None = None) -> None:
     if mode not in {"source", "print"}:
         raise ValueError("publication mode must be source or print")
-    scope(root, provider, document)
+    scope(root, provider, document, expected_language=expected_language, handoff=handoff)
     leaf = leaf_path(root, provider, document)
     if phase == "scope":
         return
     reference_only_contract(root, provider, document, require_manifest=phase != "research")
     if phase == "research":
-        for name in ("research/context.md", "research/scope.md", "research/interpretations.md",
-                     "research/source-bindings.toml"):
+        required = ["research/context.md", "research/scope.md", "research/interpretations.md",
+                    "research/source-bindings.toml"]
+        # A second-language edition records the source and voice of every
+        # quotation before prose exists (proper-study v22).
+        if language_seal(root, document) is not None:
+            required.append(RENDERINGS)
+        for name in required:
             if not (leaf / name).is_file() or not (leaf / name).read_text().strip():
                 raise ValueError(f"missing nonempty research artifact: {name}")
         run(root, sys.executable, str(root / "tools/check-content-preflight"),
@@ -1002,6 +1135,8 @@ def check(root: Path, provider: str, document: str, phase: str,
         raise ValueError("orientation-v2 or later is required")
     if require_orientation_v3 and declared in ("orientation-v1", "orientation-v2"):
         raise ValueError("orientation-v3 or later is required")
+    if phase in {"content", "artifacts", "publication"}:
+        architecture_parity(root, provider, document)
     if phase == "content":
         components(root, provider, document, "content", edition)
     elif phase == "artifacts":
@@ -1015,8 +1150,9 @@ def check(root: Path, provider: str, document: str, phase: str,
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("action", choices=("identity", "check", "snapshot", "snapshot-web", "seal",
-                                          "source-dispositions", "binding-digests"))
+    parser.add_argument("action", choices=("identity", "language", "check", "snapshot", "snapshot-web",
+                                          "seal", "source-dispositions", "binding-digests",
+                                          "handoff"))
     parser.add_argument("--root", type=Path, default=ROOT)
     parser.add_argument("--provider", choices=("gpt", "claude", "gemini"), default="gpt")
     parser.add_argument("--document", required=True)
@@ -1042,6 +1178,18 @@ def main() -> int:
     parser.add_argument("--require-source-dispositions", action="store_true",
                         help="require exact source registration and explicit fragment admission dispositions (proper-study v15)")
     parser.add_argument("--date", default="undated")
+    parser.add_argument("--language",
+                        help="the run's derived publication language; the scope gate refuses a "
+                             "run whose language is no longer the identity's (proper-study v22)")
+    parser.add_argument("--research-handoff",
+                        help="the run's research dossier path, or none; must be a file in this "
+                             "checkout (proper-study v22)")
+    parser.add_argument("--counterpart-language", default=None,
+                        help="[handoff] the language of the leaf whose research supplies the "
+                             "leads (default: the site's default language)")
+    parser.add_argument("--handoff-check", type=Path,
+                        help="[handoff] verify that this dossier's generated part is current "
+                             "instead of printing it")
     parser.add_argument("--review", choices=("research", "study", "synthesis", "homily", "visual", "web"))
     parser.add_argument("--review-contract", choices=RESEARCH_REVIEW_CONTRACTS,
                         help="explicit versioned research seal; omitted for historical review receipts")
@@ -1064,7 +1212,20 @@ def main() -> int:
                                            "binding_sha256": binding_digest(binding)}
                                           for index, binding in enumerate(bindings, 1)]}, sort_keys=True))
             return 0
-        if args.action == "identity":
+        if args.action == "language":
+            identity(root, args.document)
+            print(language(root, args.document))
+            return 0
+        if args.action == "handoff":
+            import _proper_handoff
+
+            text = _proper_handoff.render(root, args.provider, args.document,
+                                          counterpart_language=args.counterpart_language)
+            if args.handoff_check is None:
+                sys.stdout.write(text)
+                return 0
+            _proper_handoff.check(root / args.handoff_check, text)
+        elif args.action == "identity":
             identity(root, args.document)
         elif args.action == "source-dispositions":
             if args.mode == "source":
@@ -1085,7 +1246,8 @@ def main() -> int:
                   require_orientation_v2=args.require_orientation_v2,
                   require_orientation_v3=args.require_orientation_v3,
                   require_orientation_v4=args.require_orientation_v4,
-                  require_source_dispositions=args.require_source_dispositions, mode=args.mode)
+                  require_source_dispositions=args.require_source_dispositions, mode=args.mode,
+                  expected_language=args.language, handoff=args.research_handoff)
     except (OSError, ValueError, KeyError, subprocess.TimeoutExpired) as error:
         print(f"proper-study: {error}", file=sys.stderr)
         return 1

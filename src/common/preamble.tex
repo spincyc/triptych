@@ -162,7 +162,7 @@
     \AIDocumentRevisionTimestampValue\space(uncommitted sources)}}
 \newcommand{\AIDisplayDocumentRevisionTimestamp}{%
   \ifAIDocumentRevisionRendered\else
-    \textbf{Last revised (UTC):} \AIDocumentRevisionTimestampValue\\
+    \textbf{\TriptychRevisedLabel} \AIDocumentRevisionTimestampValue\\
     \global\AIDocumentRevisionRenderedtrue
   \fi}
 % Every supported build (Make, tools/print-document, native print bundles)
@@ -216,6 +216,45 @@
 % terminal content and must not create a rights-only page.  The license covers
 % only project-created contributions, not incorporated source material whose
 % rights or public-domain status remain independent.
+% The fixed words of the revision stamp and the rights colophon, in the
+% site's default language. A publication in another language selects that
+% language's words with \TriptychSetLanguage{<tag>}, which its
+% common/propers-language-<tag>.tex calls. The revision label keeps the
+% phrase `Last revised (UTC):' in every language, because the rendered-PDF
+% revision check (tools/check-generation-metadata) finds the derived stamp by
+% that phrase.
+\newcommand{\TriptychRevisedLabel}{Last revised (UTC):}
+\newcommand{\TriptychRightsNoticeText}{%
+  \textbf{Reuse and rights.} To the extent Triptych holds the rights,
+  project-created content and design are licensed under
+  \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}. Scripture,
+  liturgical or official texts, received prayers or hymns, quotations, fonts,
+  and other third-party material retain their own status; public-domain material
+  remains public domain. Identify changes. Attribution implies neither Triptych
+  nor ecclesiastical approval. See \texttt{LICENSE} and
+  \texttt{THIRD\_PARTY.md} in the source.}
+\makeatletter
+% es-US: the same colophon in the project's own Spanish.
+\@namedef{TriptychRevisedLabel@es-US}{Última revisión · Last revised (UTC):}
+\@namedef{TriptychRightsNoticeText@es-US}{%
+  \textbf{Reutilización y derechos.} En la medida en que Triptych es titular
+  de los derechos, el contenido y el diseño creados por el proyecto se
+  distribuyen bajo la licencia
+  \href{https://creativecommons.org/licenses/by/4.0/deed.es}{CC BY 4.0}. La
+  Sagrada Escritura, los textos litúrgicos u oficiales, las oraciones o los
+  himnos recibidos, las citas, las tipografías y el demás material de terceros
+  conservan su propia condición; el material de dominio público sigue siendo
+  de dominio público. Indique los cambios. La atribución no implica la
+  aprobación de Triptych ni la aprobación eclesiástica. Véanse
+  \texttt{LICENSE} y \texttt{THIRD\_PARTY.md} en las fuentes.}
+\newcommand{\TriptychSetLanguage}[1]{%
+  \@ifundefined{TriptychRightsNoticeText@#1}%
+    {\errmessage{No publication notices for language #1 in common/preamble}}%
+    {\expandafter\let\expandafter\TriptychRevisedLabel
+       \csname TriptychRevisedLabel@#1\endcsname
+     \expandafter\let\expandafter\TriptychRightsNoticeText
+       \csname TriptychRightsNoticeText@#1\endcsname}}
+\makeatother
 \newif\ifTriptychRightsNoticeRendered
 \newcommand{\TriptychRightsNotice}{%
   \ifTriptychRightsNoticeRendered\else
@@ -234,14 +273,7 @@
   \vspace{0.35em}%
   \fontsize{7}{7.8}\selectfont
   \AIDisplayDocumentRevisionTimestamp
-  \textbf{Reuse and rights.} To the extent Triptych holds the rights,
-  project-created content and design are licensed under
-  \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}. Scripture,
-  liturgical or official texts, received prayers or hymns, quotations, fonts,
-  and other third-party material retain their own status; public-domain material
-  remains public domain. Identify changes. Attribution implies neither Triptych
-  nor ecclesiastical approval. See \texttt{LICENSE} and
-  \texttt{THIRD\_PARTY.md} in the source.
+  \TriptychRightsNoticeText
   \end{minipage}
   \endgroup
   \fi

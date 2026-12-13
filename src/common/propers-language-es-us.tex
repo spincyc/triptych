@@ -1,0 +1,28 @@
+% Proper-study fixed text in Spanish (es-US). The proper-study-v1 document type
+% inputs this file after common/preamble and common/propers-format (and
+% common/propers-homily) in every entrypoint of a leaf whose publication
+% language, as release/site-languages.toml derives it from the identity, is
+% es-US; a default-language entrypoint never loads it. It restates words
+% only: every layout stays with the shared formats.
+%
+% No babel: the three pinned toolchains do not all carry it, so Spanish
+% hyphenation patterns are not selected here and line breaking uses the
+% format's default patterns (a recorded follow-up).
+
+% The rights colophon and the revision stamp (common/preamble).
+\TriptychSetLanguage{es-US}
+\frenchspacing
+\renewcommand{\contentsname}{Índice}
+
+% Table heads (common/propers-format).
+\renewcommand{\tptlabelelement}{Elemento}
+\renewcommand{\tptlabeltextreference}{Texto y referencia}
+\renewcommand{\tptlabelwhatitsays}{Lo que dice}
+\renewcommand{\tptlabelsense}{Sentido}
+\renewcommand{\tptlabelsynthesis}{Síntesis}
+\renewcommand{\tptlabelcitation}{Cita}
+\renewcommand{\tptlabellocation}{Lugar}
+\renewcommand{\tptlabeldate}{Fecha}
+\renewcommand{\tptlabelpassage}{Pasaje}
+\renewcommand{\tptlabeloccurrenceplace}{Acontecimiento y lugar}
+\renewcommand{\dossierunit}{Propio}

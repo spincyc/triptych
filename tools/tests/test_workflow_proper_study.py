@@ -331,6 +331,9 @@ class ExecutionTests(unittest.TestCase):
             pipeline_path = root / "workflows/pipelines/proper-study.json"
             pipeline = json.loads(pipeline_path.read_text())
             pipeline["document_discovery"].pop("validator")
+            # The language is derived by a repository command, which a fixture
+            # replaces like the validator: a 1962 identity is in the default language.
+            pipeline["argument_schema"]["language"]["derived"] = "echo en-US"
             for stage in pipeline["stages"]:
                 if "review_input_command" in stage:
                     stage["review_input_command"] = "python3 -c 'import json; print(json.dumps({\"fixture\": \"stable\"}))'"
@@ -402,6 +405,9 @@ class ReviewSealExecutionTests(unittest.TestCase):
         path = self.root / "workflows/pipelines/proper-study.json"
         pipeline = legacy_workflow(json.loads(path.read_text()))
         pipeline["document_discovery"].pop("validator")
+        # The language is derived by a repository command, which a fixture
+        # replaces like the validator: a 1962 identity is in the default language.
+        pipeline["argument_schema"]["language"]["derived"] = "echo en-US"
         for stage in pipeline["stages"]:
             if "review_input_command" in stage:
                 name = stage["id"].removesuffix("-review")

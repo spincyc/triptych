@@ -1,0 +1,388 @@
+# The Spanish (es-US) liturgical termbase the content preflight screens by.
+#
+# `scripts/_spanish_screens.py` carries the screens' own copies of these
+# lists, and `tools/tests/test_spanish_screens.py` holds the two to each
+# other: a term added here and not there, or there and not here, fails the
+# suite. Every entry names the source its Spanish form rests on and says
+# whether that form was read in it (`verified = true`) or is a convention
+# recorded here without being read (`verified = false`).
+#
+# Sources read on 2026-12-12:
+# - igmr-es: Ordenación General del Misal Romano (Institutio Generalis Missalis
+#   Romani, third typical edition), Spanish translation on the Holy See's web
+#   site, https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_sp.html
+# - usccb-lecturas-2026-11-29: USCCB, Lecturas de Hoy, First Sunday of Advent,
+#   29 November 2026, https://bible.usccb.org/es/bible/lecturas/112926.cfm
+# - cec-es: Catecismo de la Iglesia Católica, Spanish text on the Holy See's
+#   web site, https://www.vatican.va/archive/catechism_sp/p1s1c1_sp.html and
+#   https://www.vatican.va/archive/catechism_sp/p1s1c2a3_sp.html
+#
+# Each was read through a fetch that summarised the page; an entry marked
+# verified quotes the wording the summary returned, and a reviewer reading the
+# page itself should confirm it before relying on it.
+
+schema = 1
+record_type = "liturgical-termbase"
+id = "inventory.liturgical-terms-es-us-v1"
+language = "es-US"
+audited_on = "2026-12-12"
+
+[[sources]]
+key = "igmr-es"
+title = "Ordenación General del Misal Romano, Spanish translation (vatican.va)"
+url = "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_sp.html"
+read_on = "2026-12-12"
+
+[[sources]]
+key = "usccb-lecturas-2026-11-29"
+title = "USCCB, Lecturas de Hoy, 29 de noviembre de 2026 (Primer Domingo de Adviento)"
+url = "https://bible.usccb.org/es/bible/lecturas/112926.cfm"
+read_on = "2026-12-12"
+
+[[sources]]
+key = "cec-es"
+title = "Catecismo de la Iglesia Católica, Spanish text (vatican.va)"
+url = "https://www.vatican.va/archive/catechism_sp/index_sp.html"
+read_on = "2026-12-12"
+
+[[sources]]
+key = "misal-romano-2018"
+title = "Misal Romano, tercera edición (USCCB / Conferencia del Episcopado Mexicano, 2018)"
+read_on = ""
+notes = "The printed altar book was not read for this termbase; entries resting on it are unverified."
+
+[[sources]]
+key = "house-decision-es-us"
+title = "Maintainer decision: the Spanish studies address a United States Hispanic audience"
+read_on = "2026-12-12"
+notes = "es-US prose addresses its readers with ustedes, as the USCCB Spanish readings do; vosotros stands only in quoted witnesses."
+
+# --- Mass-part names ---------------------------------------------------------
+# `english` is what the english-leakage screen refuses in Spanish prose;
+# `spanish` is the name it tells the author to use.
+
+[[mass_parts]]
+english = "Entrance Antiphon"
+spanish = "Antífona de entrada"
+source = "igmr-es"
+locus = "n. 256: \"Entonces el ministro o el sacerdote dice la antífona de entrada.\""
+verified = true
+
+[[mass_parts]]
+english = "Collect"
+spanish = "Oración colecta"
+source = "igmr-es"
+locus = "n. 54: \"la oración que suele llamarse “colecta”\"; n. 259: \"la oración colecta\""
+verified = true
+
+[[mass_parts]]
+english = "First Reading"
+spanish = "Primera lectura"
+source = "usccb-lecturas-2026-11-29"
+locus = "section heading \"Primera lectura\"; also igmr-es n. 128, \"la primera lectura\""
+verified = true
+
+[[mass_parts]]
+english = "Responsorial Psalm"
+spanish = "Salmo responsorial"
+source = "igmr-es"
+locus = "n. 61: \"sigue el salmo responsorial\" (the USCCB page heads it \"Salmo Responsorial\")"
+verified = true
+
+[[mass_parts]]
+english = "Second Reading"
+spanish = "Segunda lectura"
+source = "usccb-lecturas-2026-11-29"
+locus = "section heading \"Segunda lectura\"; also igmr-es n. 130, \"una segunda lectura\""
+verified = true
+
+[[mass_parts]]
+english = "Gospel Acclamation"
+spanish = "Aclamación antes del Evangelio"
+source = "usccb-lecturas-2026-11-29"
+locus = "section heading \"Aclamación antes del Evangelio\""
+verified = true
+
+[[mass_parts]]
+english = "Alleluia Verse"
+spanish = "Aclamación antes del Evangelio"
+source = "usccb-lecturas-2026-11-29"
+locus = "section heading \"Aclamación antes del Evangelio\" (the English page's Alleluia)"
+verified = true
+
+[[mass_parts]]
+english = "Gospel"
+spanish = "Evangelio"
+source = "usccb-lecturas-2026-11-29"
+locus = "section heading \"Evangelio\"; igmr-es n. 60, \"La lectura del Evangelio\""
+verified = true
+
+[[mass_parts]]
+english = "Prayer over the Offerings"
+spanish = "Oración sobre las ofrendas"
+source = "igmr-es"
+locus = "n. 77: \"una sola oración sobre las ofrendas\""
+verified = true
+
+[[mass_parts]]
+english = "Preface"
+spanish = "Prefacio"
+source = "igmr-es"
+locus = "n. 79a: \"en el Prefacio\"; n. 216: \"El prefacio\""
+verified = true
+
+[[mass_parts]]
+english = "Communion Antiphon"
+spanish = "Antífona de la Comunión"
+source = "misal-romano-2018"
+locus = "not read; igmr-es n. 269 has \"la antífona de Comunión\", without the article"
+verified = false
+
+[[mass_parts]]
+english = "Prayer after Communion"
+spanish = "Oración después de la Comunión"
+source = "igmr-es"
+locus = "n. 89: \"la oración después de la Comunión\""
+verified = true
+
+[[mass_parts]]
+english = "Solemn Blessing"
+spanish = "Bendición solemne"
+source = "igmr-es"
+locus = "n. 185: \"la fórmula de bendición solemne\""
+verified = true
+
+[[mass_parts]]
+english = "Homily"
+spanish = "Homilía"
+source = "igmr-es"
+locus = "n. 65: \"La homilía es parte de la Liturgia\""
+verified = true
+
+# --- Scripture book abbreviations -------------------------------------------
+# What the citation-format screen accepts before a number. Spanish editions
+# differ; a form verified in one source is recorded with it, and the others
+# are the conventional Spanish abbreviations, recorded unverified.
+
+[[books]]
+spanish = ["Gn"]
+book = "Genesis"
+source = "cec-es"
+locus = "n. 29: \"Gn 3,8-10\""
+verified = true
+
+[[books]]
+spanish = ["Ex"]
+book = "Exodus"
+source = "cec-es"
+locus = "not read"
+verified = false
+
+[[books]]
+spanish = ["Lv", "Nm", "Dt", "Jos", "Jue", "Rut", "Sam", "S", "Re", "Cr", "Esd", "Neh", "Tob", "Tb", "Jdt", "Est", "Mac", "Job", "Jb"]
+book = "Leviticus to Job"
+source = "cec-es"
+locus = "not read"
+verified = false
+
+[[books]]
+spanish = ["Sal"]
+book = "Psalms"
+source = "cec-es"
+locus = "n. 30: \"Sal 105,3\"; n. 112: \"Sal 22,15\""
+verified = true
+
+[[books]]
+spanish = ["Prov", "Pr", "Ecl", "Qo", "Cant", "Ct", "Sab", "Eclo", "Si"]
+book = "Proverbs to Sirach"
+source = "cec-es"
+locus = "not read"
+verified = false
+
+[[books]]
+spanish = ["Sb"]
+book = "Wisdom"
+source = "cec-es"
+locus = "n. 32: \"Sb 13,1-9\""
+verified = true
+
+[[books]]
+spanish = ["Is"]
+book = "Isaiah"
+source = "cec-es"
+locus = "n. 141: \"Is 50,4\""
+verified = true
+
+[[books]]
+spanish = ["Jr", "Lm"]
+book = "Jeremiah, Lamentations"
+source = "cec-es"
+locus = "n. 120: \"Jr y Lm\""
+verified = true
+
+[[books]]
+spanish = ["Jer", "Lam", "Bar", "Ba", "Ez", "Dn", "Os", "Jl", "Am", "Abd", "Miq", "Mi", "Nah", "Na", "Hab", "Ha", "Sof", "Ag", "Zac", "Za", "Mal", "Ml"]
+book = "Jeremiah to Malachi"
+source = "cec-es"
+locus = "not read"
+verified = false
+
+[[books]]
+spanish = ["Jon"]
+book = "Jonah"
+source = "cec-es"
+locus = "n. 29: \"Jon 1,3\""
+verified = true
+
+[[books]]
+spanish = ["Mt"]
+book = "Matthew"
+source = "cec-es"
+locus = "n. 29: \"Mt 13,22\""
+verified = true
+
+[[books]]
+spanish = ["Mc"]
+book = "Mark"
+source = "cec-es"
+locus = "n. 129: \"Mc 12,29-31\""
+verified = true
+
+[[books]]
+spanish = ["Lc"]
+book = "Luke"
+source = "cec-es"
+locus = "n. 108: \"Lc 24, 45\""
+verified = true
+
+[[books]]
+spanish = ["Jn"]
+book = "John"
+source = "cec-es"
+locus = "not read"
+verified = false
+
+[[books]]
+spanish = ["Hch"]
+book = "Acts"
+source = "cec-es"
+locus = "n. 28: \"Hch 17, 26-28\""
+verified = true
+
+[[books]]
+spanish = ["Rm"]
+book = "Romans"
+source = "cec-es"
+locus = "n. 32: \"Rm 1,19-20\"; n. 114: \"Rm 12, 6\""
+verified = true
+
+[[books]]
+spanish = ["Rom"]
+book = "Romans"
+source = "misal-romano-2018"
+locus = "not read"
+verified = false
+
+[[books]]
+spanish = ["Cor", "Co"]
+book = "1-2 Corinthians"
+source = "cec-es"
+locus = "n. 117: \"1 Cor 10, 2\"; n. 130: \"1 Co 15, 28\""
+verified = true
+
+[[books]]
+spanish = ["Flp"]
+book = "Philippians"
+source = "cec-es"
+locus = "n. 133: \"Flp 3,8\""
+verified = true
+
+[[books]]
+spanish = ["Ts"]
+book = "1-2 Thessalonians"
+source = "cec-es"
+locus = "n. 104: \"1 Ts 2,13\""
+verified = true
+
+[[books]]
+spanish = ["Hb"]
+book = "Hebrews"
+source = "cec-es"
+locus = "n. 102: \"Hb 1,1-3\""
+verified = true
+
+[[books]]
+spanish = ["Pe"]
+book = "1-2 Peter"
+source = "cec-es"
+locus = "n. 128: \"1 Pe 3,21\""
+verified = true
+
+[[books]]
+spanish = ["Ap"]
+book = "Revelation"
+source = "cec-es"
+locus = "n. 117: \"Ap 21,1- 22,5\""
+verified = true
+
+[[books]]
+spanish = ["Gál", "Gal", "Ga", "Ef", "Col", "Tes", "Tim", "Tm", "Tit", "Tt", "Flm", "Heb", "Sant", "St", "Pd", "Jds", "Judas"]
+book = "Galatians to Jude"
+source = "cec-es"
+locus = "not read"
+verified = false
+
+# --- Citation punctuation ----------------------------------------------------
+
+[[citation_style]]
+rule = "chapter, verse with a comma; verses joined with a period; groups with a semicolon"
+example = "Is 63, 16b-17. 19b; 64, 2b-7"
+source = "usccb-lecturas-2026-11-29"
+locus = "Primera lectura: \"Isaías 63, 16b-17. 19b; 64, 2b-7\"; Evangelio: \"Marcos 13, 33-37\""
+verified = true
+
+[[citation_style]]
+rule = "psalms cited with both numberings, or the numbering named once in the leaf"
+example = "Sal 79 (80)"
+source = "house-decision-es-us"
+locus = "the USCCB page prints \"Salmo 79, 2ac y 3b. 15-16. 18-19\", the liturgical (Greek) numbering only"
+verified = true
+
+# --- Refused vosotros forms -------------------------------------------------
+# es-US prose addresses its readers with ustedes. The forms below are refused
+# in the study's own Spanish and stand only inside a quoted witness.
+
+[[vosotros]]
+kind = "pronoun"
+forms = ["vosotros", "vosotras"]
+source = "usccb-lecturas-2026-11-29"
+locus = "Evangelio, Mc 13, 33: \"Velen y estén preparados, porque no saben cuándo llegará el momento\" (ustedes forms)"
+verified = true
+
+[[vosotros]]
+kind = "possessive"
+forms = ["vuestro", "vuestra", "vuestros", "vuestras"]
+source = "house-decision-es-us"
+locus = "the ustedes possessive is su, sus"
+verified = true
+
+[[vosotros]]
+kind = "clitic"
+forms = ["os"]
+source = "house-decision-es-us"
+locus = "the ustedes clitic is los, las, les, se; `Os` before a number is Hosea and is not refused"
+verified = true
+
+[[vosotros]]
+kind = "verb ending"
+forms = ["áis", "éis", "ís", "abais", "íais", "arais", "ierais", "aseis", "ieseis", "areis", "iereis"]
+source = "house-decision-es-us"
+locus = "second-person plural endings of the vosotros paradigm; nouns in -ís (país, anís, cutís, París) are excepted"
+verified = true
+
+[[vosotros]]
+kind = "imperative"
+forms = ["velad", "estad", "mirad", "preparad", "allanad", "enderezad", "venid", "haced", "decid", "oíd", "escuchad", "levantad", "orad", "vigilad", "aguardad", "esperad", "consolad", "abrid", "tomad", "comed", "bebed", "guardad", "amad", "perdonad", "dad", "andad", "buscad", "llamad", "pedid", "temed", "gozad", "alzad", "cantad", "aclamad", "bendecid", "alabad", "servid", "seguid", "recibid", "permaneced", "vivid", "despertad", "sabed", "convertíos", "alegraos", "levantaos", "preparaos", "regocijaos", "consolaos", "vestíos", "quedaos", "estaos"]
+source = "usccb-lecturas-2026-11-29"
+locus = "Evangelio, Mc 13, 33: \"Velen\" where a vosotros text has \"Velad\"; `id`, `sed` and `creed` are left out because Latin and English print them"
+verified = true

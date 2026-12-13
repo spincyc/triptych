@@ -662,6 +662,20 @@ Liturgical claims identify the rite, use or form, typical edition, calendar, lan
 
 ## Rights, quotation, and received prayer
 
+A quotation in the publication's language is either an identified published
+translation, cited with its translator and locus, or the work's own rendering
+from the original-language witness at its locus, said to be the work's own
+where it stands ("in this study's own English of the Latin", "en traducción
+propia del latín") and in the references. Never render a translation: a
+rendering made from an English, French or other modern version is neither the
+author's words nor any published witness, and it is refused even where no
+translation into the publication's language exists — quote the original with
+the work's own rendering, or paraphrase and cite. Seek the published
+translation first where one exists; an own rendering may stand beside it only
+where the argument turns on wording the published one does not keep, and says
+so. This governs commentary, doctrine and history; a text for vocal prayer
+follows the stricter rule at the end of this section.
+
 Quote only what the argument requires. Record the known author, source, attribution, license, permission, public-domain basis, or legal exception at the nearest useful source record. Online availability, age, official status, and citation do not establish permission. Do not place complete scans, bulk OCR, or third-party corpora in publication leaves when a focused record and stable citation suffice. Reusable external evidence enters the provider-neutral source library under `guidance/sources.md`, with exact binary delivery separate from tracked textual sources; acquisition alone does not justify quotation or publication use.
 
 The repository license does not relicense Scripture, official or liturgical text, received prayers or hymns, third-party translations, quotations, images, fonts, or other external material. Put a local notice wherever excluded wording could reasonably be mistaken for project-owned expression.

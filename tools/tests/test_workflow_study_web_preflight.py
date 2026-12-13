@@ -39,6 +39,9 @@ class StudyWebPreflightTests(unittest.TestCase):
         pipeline = json.loads(path.read_text())
         self.assertGreaterEqual(pipeline["version"], 11)
         pipeline["document_discovery"].pop("validator")
+        # The language is derived by a repository command, which a fixture
+        # replaces like the validator: a 1962 identity is in the default language.
+        pipeline["argument_schema"]["language"]["derived"] = "echo en-US"
         self.stages = {stage["id"]: stage for stage in pipeline["stages"]}
         gate = self.stages["study-preflight"]
         self.assertEqual(gate["fail_transition"], "author-study")

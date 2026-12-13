@@ -75,6 +75,14 @@ no common Sunday leaf above these roots. Check indirect dependencies as well as 
 imports: this boundary covers every oration, chant, reading, and optional
 branch, not only the Gospel or the final document title.
 
+A second site language is a separate edition-locale under the same family,
+never a variant inside the first: the Spanish (es-US) postconciliar studies
+stand under `misal-romano-tercera-edicion-es-us-2018` with their own owner,
+research and reviews. What such an edition may take from the same provider's
+study of the same identity in English — its research as leads and its section
+architecture, never its prose — is owned by the postconciliar profile's
+[Published text in Spanish (es-US)](postconciliar-propers.md#published-text-in-spanish-es-us).
+
 ## One owner, three reading experiences
 
 One canonical leaf owns its research, exact source loci, interpretation audit,

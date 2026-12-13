@@ -118,6 +118,18 @@ ESCALATION = "escalation"
 # namespace outright, so the two can never mean the same placeholder.
 RUN_IDENTITY_PREFIX = "run."
 
+# An argument the workflow derives from the others rather than takes from the
+# command line: its spec names a command whose one-line output is the value.
+# The value joins the normalized arguments at seed, so it is part of the run id,
+# the manifest and every packet's ARGS line exactly as a typed argument is, and
+# it is never re-derived afterwards: a run keeps the value it was seeded with.
+DERIVED = "derived"
+DERIVED_VALUE = re.compile(r"[A-Za-z0-9][A-Za-z0-9._-]{0,63}")
+# Fragments a stage adds only for runs whose arguments match. The stage's own
+# `fragments` list is unchanged by their presence, so a run that matches none
+# compiles exactly the bytes the stage would compile without them.
+FRAGMENTS_WHEN = "fragments_when"
+
 # Dispositions
 PASS = "PASS"
 CHANGES_REQUIRED = "CHANGES_REQUIRED"
@@ -513,6 +525,10 @@ class WorkflowEngine:
         schemas: set[str] = set()
         for stage in workflow["stages"]:
             fragments.update(stage.get("fragments", []))
+            # A conditional fragment is guidance some run of this workflow is
+            # driven by, so its bytes are covered whichever run is asking.
+            for entry in stage.get(FRAGMENTS_WHEN, []):
+                fragments.update(entry["fragments"])
             # A lane's own fragments are guidance a run is driven by exactly as
             # much as the stage's are, and for a fan-out stage they are most of
             # it. The pipeline JSON above covers their *names*; only this covers
@@ -640,6 +656,35 @@ class WorkflowEngine:
         )
         return response
 
+    def _derive_argument(
+        self, workflow: dict[str, Any], name: str, template: str,
+        args: dict[str, str],
+    ) -> str:
+        """Run a derived argument's command and return its one-line value.
+
+        The command is shell-quoted like a gate command, runs from the
+        repository root, and must exit 0 printing one token. Anything else
+        fails the seed closed: a run never starts on a guessed value.
+        """
+        command = _substitute_args(template, args, quote=True)
+        try:
+            proc = subprocess.run(
+                command, shell=True, capture_output=True, text=True,
+                cwd=self.repo_root, timeout=300,
+            )
+        except subprocess.TimeoutExpired:
+            raise WorkflowError(
+                f"{workflow['id']}: deriving {name!r} timed out: {command}"
+            ) from None
+        value = proc.stdout.strip()
+        if proc.returncode != 0 or not DERIVED_VALUE.fullmatch(value):
+            detail = (proc.stderr or proc.stdout or "").strip()
+            raise WorkflowError(
+                f"{workflow['id']}: cannot derive argument {name!r}"
+                + (f": {detail}" if detail else "")
+            )
+        return value
+
     def _validate_document_argument(
         self, workflow: dict[str, Any], args: dict[str, str],
     ) -> None:
@@ -697,6 +742,18 @@ class WorkflowEngine:
         for arg_name, arg_spec in arg_schema.items():
             if arg_name not in args and "default" in arg_spec:
                 args[arg_name] = str(arg_spec["default"])
+        # Derived arguments come last, from the arguments already settled.
+        supplied = self.normalize_args(raw_args)
+        for arg_name, arg_spec in arg_schema.items():
+            if DERIVED not in arg_spec:
+                continue
+            if arg_name in supplied:
+                raise WorkflowError(
+                    f"argument {arg_name!r} is derived by the workflow and "
+                    f"cannot be supplied"
+                )
+            args[arg_name] = self._derive_argument(
+                workflow, arg_name, arg_spec[DERIVED], args)
 
         run_id = self.compute_run_id(
             workflow["id"], workflow["version"], commit, args
@@ -2159,7 +2216,7 @@ class WorkflowEngine:
         # Load fragments in declared order. Argument placeholders are
         # substituted here so that no worker has to infer what {proper} or
         # {provider} meant; the packet is the whole instruction.
-        fragment_paths = list(stage.get("fragments", []))
+        fragment_paths = _stage_fragments(stage, args)
         if lane is not None:
             fragment_paths += list(lane.get("fragments", []))
         body = ""
@@ -4428,6 +4485,8 @@ def _validate_workflow(data: dict[str, Any], path: Path) -> None:
                 f"uses to name the run's own identity"
             )
 
+    _validate_derived_arguments(path, data)
+
     doc_arg = data.get("document_argument")
     if doc_arg is not None and doc_arg not in data.get("argument_schema", {}):
         raise WorkflowError(
@@ -4519,6 +4578,8 @@ def _validate_workflow(data: dict[str, Any], path: Path) -> None:
                     or len(set(selected)) != len(selected)):
                 raise WorkflowError(f"{path}: {sid}: review_input_stages must be a nonempty list of unique stage IDs")
 
+        _validate_conditional_fragments(
+            path, sid, stage, set(data.get("argument_schema", {})))
         _validate_execution(path, sid, stype, stage)
         _validate_repair_routes(path, sid, stype, stage)
         _validate_repairs(path, sid, stage)
@@ -5243,6 +5304,60 @@ def _validate_repair_routes(
                 f"{path}: {sid}: duplicate repair target: {target}"
             )
         seen.add(target)
+
+
+def _stage_fragments(stage: dict[str, Any],
+                     args: dict[str, str]) -> list[str]:
+    """The stage's fragments for a run with these arguments, in packet order.
+
+    The stage's own list comes first and unchanged; each `fragments_when`
+    entry whose every condition equals the run's argument follows, in
+    declaration order.
+    """
+    paths = list(stage.get("fragments", []))
+    for entry in stage.get(FRAGMENTS_WHEN, []):
+        if all(args.get(key) == value for key, value in entry["when"].items()):
+            paths += list(entry["fragments"])
+    return paths
+
+
+def _validate_conditional_fragments(
+    path: Path, sid: str, stage: dict[str, Any], arguments: set[str],
+) -> None:
+    entries = stage.get(FRAGMENTS_WHEN)
+    if entries is None:
+        return
+    problem = (
+        f"{path}: {sid}: '{FRAGMENTS_WHEN}' is a nonempty list of objects, "
+        f"each with a nonempty 'when' map from declared argument names to "
+        f"string values and a nonempty 'fragments' list"
+    )
+    if not isinstance(entries, list) or not entries:
+        raise WorkflowError(problem)
+    for entry in entries:
+        if (not isinstance(entry, dict) or set(entry) != {"when", "fragments"}
+                or not isinstance(entry["when"], dict) or not entry["when"]
+                or any(key not in arguments or not isinstance(value, str)
+                       for key, value in entry["when"].items())
+                or not isinstance(entry["fragments"], list)
+                or not entry["fragments"]
+                or any(not isinstance(item, str) or not item
+                       for item in entry["fragments"])):
+            raise WorkflowError(problem)
+
+
+def _validate_derived_arguments(path: Path, data: dict[str, Any]) -> None:
+    for name, spec in data.get("argument_schema", {}).items():
+        if not isinstance(spec, dict) or DERIVED not in spec:
+            continue
+        if (not isinstance(spec[DERIVED], str) or not spec[DERIVED].strip()
+                or spec.get("required") or "default" in spec
+                or name == data.get("document_argument")):
+            raise WorkflowError(
+                f"{path}: argument {name!r}: a derived argument names a "
+                f"nonempty command and is neither required, defaulted nor "
+                f"the document argument"
+            )
 
 
 def _stage_execution(stage: dict[str, Any]) -> dict[str, Any]:

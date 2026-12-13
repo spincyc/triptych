@@ -116,6 +116,11 @@ NOT_IN_THE_GATE = (
 # synthesis-preflight runs it.
 AFTER_THE_GATE = (
     "section-references",
+    # proper-study v22's Spanish screens, which bind only an es-US leaf.
+    "spanish-verb-forms",
+    "english-leakage",
+    "citation-format",
+    "quotation-sources",
 )
 
 LOADER = importlib.machinery.SourceFileLoader(

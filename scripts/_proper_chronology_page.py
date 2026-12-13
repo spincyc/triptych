@@ -146,6 +146,106 @@ ABSENT_V4 = {
 }
 
 
+# The page's fixed words in a publication outside the site's default language,
+# keyed by tag (release/site-languages.toml derives the tag from the identity).
+# Only the words the page itself writes are restated: the rows, the evidence
+# notes and the table heads come from the chronology corpus and
+# common/chronology-table.tex and stay in the corpus's English, which the
+# introduction and legend say. A language without an entry here is refused.
+PAGE_TEXT = {
+    "es-US": {
+        "heading": "Fecha y lugar de los textos bíblicos",
+        "evidence-subheading": "Fundamento de cada fecha",
+        "evidence-heading": "Apéndice: fundamento de las fechas bíblicas",
+        "section-intro": (
+            "Cada pasaje que la Misa lee o canta de la Sagrada Escritura, en orden "
+            "canónico. La columna del contexto distingue el acontecimiento o el "
+            "escenario, la época del autor al que se atribuye el texto y la redacción "
+            "o formación del texto; la columna de la fecha da una orientación de "
+            "calendario. Un intervalo de propuestas resume la extensión de las fechas "
+            "numéricas que dan las fuentes, con los vacíos entre propuestas. Las "
+            "ocasiones y los acontecimientos sin fecha se distinguen de las fechas de "
+            "composición. Las alternativas completas y su fundamento siguen a la tabla. "
+            "La tabla y su fundamento proceden del corpus cronológico del proyecto y "
+            "se presentan, por ahora, en inglés."
+        ),
+        "evidence-intro": (
+            "Para cada pasaje, tal como lo nombra la tabla: qué se fecha, cómo se "
+            "pondera cada respuesta, las palabras de la fuente y las fuentes citadas. "
+            "Donde no se da fecha, se dice así y no se suple ninguna."
+        ),
+        "legend": (
+            "\\emph{c.}: aproximadamente. Los intervalos de propuestas resumen las "
+            "alternativas numéricas, con sus vacíos. \\emph{Disputed}: sin respuesta "
+            "preferida. La época de un autor no fecha la ocasión de un poema. "
+            "\\emph{(derived)} señala un cálculo a partir de las fuentes. Las filas se "
+            "presentan, por ahora, en inglés."
+        ),
+        "block-legend": (
+            "\\emph{c.} = aproximadamente. Los intervalos pueden incluir vacíos; una "
+            "fecha disputada (\\emph{disputed}) no tiene respuesta preferida. La época "
+            "de un autor no fecha un poema. Las filas se presentan, por ahora, en inglés."
+        ),
+        "block-derived": " \\emph{(derived)} señala una fecha calculada.",
+        "block-pointer": ("Fuentes: véase \\emph{Fecha y lugar de los textos bíblicos} en el "
+                          "estudio completo."),
+        "page-pointer": (
+            "El fundamento de cada fecha, con sus fuentes, se expone en la sección "
+            "\\emph{Fecha y lugar de los textos bíblicos} del estudio completo."
+        ),
+        "sheet-pointer": (
+            "El fundamento de cada fecha, con sus fuentes, se expone en el apéndice "
+            "\\emph{Fundamento de las fechas bíblicas}."
+        ),
+        "absent": {
+            wiring.NO_CALENDAR_FORMULARY: (
+                "Aquí no se fecha ningún pasaje. Este propio lo señala un rito y no un "
+                "día, y las fuentes de calendario consultadas no contienen formulario "
+                "para él. Es un límite de esas fuentes, no una afirmación de que el rito "
+                "no señale Escritura, y no se suple ninguna fecha de otra parte."
+            ),
+            "appointment-input-pending": (
+                "Todavía no se fecha aquí ningún pasaje. Las citas señaladas para este "
+                "propio aún no se han registrado como consulta revisada del corpus "
+                "cronológico, de modo que no se ha consultado ningún pasaje y no se "
+                "suple ninguna fecha de otra parte."
+            ),
+            "no-scripture": (
+                "Aquí no se fecha ningún pasaje: no se encontró Escritura señalada para "
+                "este propio."
+            ),
+        },
+    },
+}
+
+
+def page_text(document: str, root: Path, *, reader: bool) -> dict:
+    """The page's fixed words for the identity's publication language."""
+    import _site_languages
+
+    table = root if (Path(root) / _site_languages.RECORD).is_file() else wiring.ROOT
+    tag = _site_languages.publication_language(document, table)
+    if tag == _site_languages.default_language(table).tag:
+        return {
+            "heading": HEADING,
+            "evidence-subheading": "Evidence for each date",
+            "evidence-heading": EVIDENCE_HEADING,
+            "section-intro": SECTION_INTRO,
+            "evidence-intro": EVIDENCE_INTRO_V4 if reader else EVIDENCE_INTRO,
+            "legend": PAGE_LEGEND,
+            "block-legend": (r"\emph{c.} = approximately. Spans can include gaps; disputed dates "
+                             "have no preferred answer. An author's era does not date a poem."),
+            "block-derived": r" \emph{(derived)} marks a calculated date.",
+            "block-pointer": r"Sources: see \emph{Scriptural Date and Location} in the full study.",
+            "page-pointer": PAGE_POINTER,
+            "sheet-pointer": SHEET_POINTER,
+            "absent": {**ABSENT, **ABSENT_V4} if reader else ABSENT,
+        }
+    if tag not in PAGE_TEXT:
+        raise wiring.ChronologyWiringError(
+            f"{document}: the Scriptural Date and Location page has no fixed text in {tag}")
+    return PAGE_TEXT[tag]
+
 # --- Source labels -------------------------------------------------------------
 
 
@@ -696,39 +796,41 @@ def render(found: wiring.AnnotationProjection | None, *, document: str, variant:
         raise wiring.ChronologyWiringError("the generated page reads orientation-v3 or orientation-v4 rows")
     why = absent_reason(found, absent)
     reader = found is not None and found.presentation == wiring.ORIENTATION_V4
-    absent_text = {**ABSENT, **ABSENT_V4} if reader else ABSENT
-    evidence_intro = EVIDENCE_INTRO_V4 if reader else EVIDENCE_INTRO
+    text = page_text(document, root, reader=reader)
+    absent_text = text["absent"]
+    pending = absent_text["appointment-input-pending"]
     lines = _header(document, variant)
     if variant in (SHEET, EVIDENCE):
         return "\n".join(lines + _guide_variant(found, why, document, variant, root, corpus_root,
-                                                absent_text, evidence_intro)) + "\n"
-    lines += ["\\runninghead{" + HEADING + "}", "\\section{" + HEADING + "}"]
+                                                text)) + "\n"
+    heading = text["heading"]
+    lines += ["\\runninghead{" + heading + "}", "\\section{" + heading + "}"]
     if variant == SECTION:
-        lines += ["\\label{" + SECTION_LABEL + "}", "", "{\\small " + SECTION_INTRO + "\\par}",
+        lines += ["\\label{" + SECTION_LABEL + "}", "", "{\\small " + text["section-intro"] + "\\par}",
                   "\\medskip"]
     else:
         lines.append("\\zlabel{triptych:concise:chronology:start}")
     if why:
-        lines.append("{\\small\\noindent " + absent_text.get(why, ABSENT["appointment-input-pending"]) + "\\par}")
+        lines.append("{\\small\\noindent " + absent_text.get(why, pending) + "\\par}")
     else:
         lines += ["\\input{" + document + "/" + ANNOTATIONS + "}",
                   "\\input{" + document + "/" + TABLE + "}"]
     if variant == SECTION:
         if not why:
-            lines += ["", "\\subsection{Evidence for each date}", "\\label{" + EVIDENCE_LABEL + "}",
-                      "{\\small " + evidence_intro + "\\par}", "{\\small"]
+            lines += ["", "\\subsection{" + text["evidence-subheading"] + "}",
+                      "\\label{" + EVIDENCE_LABEL + "}",
+                      "{\\small " + text["evidence-intro"] + "\\par}", "{\\small"]
             lines += _notes(found, root, corpus_root)  # type: ignore[arg-type]
             lines.append("\\par}")
     else:
         if not why:
             if wiring.passage_block_table(found):
-                legend = (r"\emph{c.} = approximately. Spans can include gaps; disputed dates have no preferred answer. "
-                          "An author's era does not date a poem.")
+                legend = text["block-legend"]
                 if any('(derived)' in claim.display_label for row in found.orientation_rows for claim in row.group.claims):
-                    legend += r" \emph{(derived)} marks a calculated date."
-                pointer = r"Sources: see \emph{Scriptural Date and Location} in the full study."
+                    legend += text["block-derived"]
+                pointer = text["block-pointer"]
             else:
-                legend, pointer = PAGE_LEGEND, PAGE_POINTER
+                legend, pointer = text["legend"], text["page-pointer"]
             lines += ["\\smallskip", "{\\footnotesize\\noindent " + legend + " " + pointer + "\\par}"]
         lines.append("\\zlabel{triptych:concise:chronology:end}")
         # Page 2's running head is its own (propers-format's
@@ -741,23 +843,24 @@ def render(found: wiring.AnnotationProjection | None, *, document: str, variant:
 
 
 def _guide_variant(found, why: str, document: str, variant: str, root: Path,
-                   corpus_root: Path | None, absent_text: dict[str, str] = ABSENT,
-                   evidence_intro: str = EVIDENCE_INTRO) -> list[str]:
+                   corpus_root: Path | None, text: dict) -> list[str]:
     """The two variants of a one- or two-document guide (unnumbered headings,
     no page-two markers or running head, which those guides do not load)."""
+    absent_text = text["absent"]
+    pending = absent_text["appointment-input-pending"]
     if variant == EVIDENCE:
         if why:
             return ["% No passage is dated, so there is no evidence appendix."]
-        return (["\\section*{" + EVIDENCE_HEADING + "}", "\\label{" + EVIDENCE_LABEL + "}",
-                 "{\\small " + evidence_intro + "\\par}", "{\\small"]
+        return (["\\section*{" + text["evidence-heading"] + "}", "\\label{" + EVIDENCE_LABEL + "}",
+                 "{\\small " + text["evidence-intro"] + "\\par}", "{\\small"]
                 + _notes(found, root, corpus_root) + ["\\par}"])
-    lines = ["\\section*{" + HEADING + "}", "\\label{" + SECTION_LABEL + "}"]
+    lines = ["\\section*{" + text["heading"] + "}", "\\label{" + SECTION_LABEL + "}"]
     if why:
-        return lines + ["{\\small\\noindent " + absent_text.get(why, ABSENT["appointment-input-pending"]) + "\\par}"]
+        return lines + ["{\\small\\noindent " + absent_text.get(why, pending) + "\\par}"]
     return lines + ["\\input{" + document + "/" + ANNOTATIONS + "}",
                     "\\input{" + document + "/" + TABLE + "}",
                     "\\smallskip",
-                    "{\\footnotesize\\noindent " + PAGE_LEGEND + " " + SHEET_POINTER + "\\par}"]
+                    "{\\footnotesize\\noindent " + text["legend"] + " " + text["sheet-pointer"] + "\\par}"]
 
 
 def projection(document: str, *, root: Path = wiring.ROOT, provider: str = "claude",

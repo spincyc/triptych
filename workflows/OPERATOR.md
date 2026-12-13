@@ -16,7 +16,7 @@ preserves the established first four pages for the concise companion when
 printed, while its remaining argument and the expansive study follow their
 distinct roles. Read
 `guidance/liturgy/propers-three-documents.md` for the owning standard. The
-`proper-study` workflow is at version 21. Its current path publishes source
+`proper-study` workflow is at version 22. Its current path publishes source
 and reader editions; optional print rendering is separate. The version
 paragraphs below retain the contracts of earlier runs.
 
@@ -47,7 +47,7 @@ same-edition owner. All Souls requires one complete adopted expansion; mixed or
 partial shapes fail closed. Other postconciliar families require an explicit
 registry resolver rather than a grammar-only pass.
 
-### Current source and reader path: version 21
+### Current source and reader path: version 22
 
 The sequence is context, research, reusable source registration, cold research
 review, expansive study and cold review, concise study and cold review, homily
@@ -70,6 +70,43 @@ new worker with no authoring conversation history, exactly the compiled packet
 and its result destination. Never prefill a PASS from preparatory work or use
 an author as the cold reviewer of that work. Follow each packet's repair route;
 the linear diagram shows the passing path, not permission to bypass a loop.
+
+Version 22 makes the workflow language-aware without changing an English
+run's work. At seed, the engine derives the run's `language` argument from the
+identity: `python3 scripts/_proper_study.py language --document {proper}`
+reads the edition-locale through `release/site-languages.toml` and returns
+`en-US` or `es-US`. The argument is never passed. `seed --language` is
+refused, and the derived tag is part of the run id and every packet header.
+The scope gate re-derives it and refuses a run whose tag no longer matches.
+
+For es-US, the same stages compile with the Spanish fragments that the
+pipeline attaches through `fragments_when`. The study, synthesis and homily
+preflights add `spanish-verb-forms`, `english-leakage`, `citation-format` and
+`quotation-sources`, which pass English with "not applicable".
+
+A non-default-language review seal also records the language table and its
+reader. Research must write `research/renderings.toml`. From content onward,
+the gates hold the leaf's section architecture to its default-language
+counterpart's. The catalog row goes to the language's own catalog
+(`es/library/novus-ordo-liturgy.md`).
+
+A `--research-handoff` dossier that carries the generated block of
+`python3 scripts/_proper_study.py handoff` must match the counterpart's
+records as they now stand. Regenerate it before seeding if they have moved.
+
+The rules are in
+[Published text in Spanish](../guidance/liturgy/postconciliar-propers.md#published-text-in-spanish-es-us).
+The first runs are seeded as:
+
+```sh
+tools/tpt proper-study liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b \
+  seed --provider claude --date 2026-11-29 \
+  --audience "asamblea parroquial hispana de adultos en los Estados Unidos" \
+  --research-handoff workflows/handoffs/spanish-advent-2026-12-12/pc-s01.md
+```
+
+An English run's packets differ from version 21 only in the version, the
+digest and the `language` argument.
 
 Version 21 adds `section-references` to the study, synthesis and homily
 preflights. The propers format leaves every section unnumbered, so a `\ref`

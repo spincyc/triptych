@@ -109,8 +109,11 @@ CHECKS = (LEAF_CHECKS + STRUCTURAL_CHECKS + (RUN_CHECK,)
           + CHRONOLOGY_CHECKS + PROSE_CHECKS)
 # Written after this pipeline was retired, so its frozen gate cannot declare
 # it. It binds only leaves that state `proper-study` v21 or later, and that
-# workflow's study, synthesis and homily preflights run it.
-LATER_CHECKS = ("section-references",)
+# workflow's study, synthesis and homily preflights run it. The four Spanish
+# screens followed with v22; they bind only an es-US leaf and say "not
+# applicable" of any other.
+LATER_CHECKS = ("section-references", "spanish-verb-forms", "english-leakage",
+                "citation-format", "quotation-sources")
 LATER_STAGES = ("study-preflight", "synthesis-preflight", "homily-preflight")
 # The five names a gate command may substitute from the run itself, and the
 # option each is handed to the tool as.

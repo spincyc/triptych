@@ -23,6 +23,7 @@ from _corpus import (  # noqa: E402
     active_tex,
 )
 from _house_voice import house_voice, unscreened  # noqa: E402
+import _spanish_screens as es  # noqa: E402
 from _tooling import Example, with_examples  # noqa: E402
 
 DEFAULT_ROOT = Path(__file__).resolve().parents[1]
@@ -40,13 +41,17 @@ EXAMPLES = {
                 "chronology-annotations-current: research/chronology-annotations.tex carries the complete live projection for 7 scriptural elements and 15 projected candidates",
                 "chronology-claims-supported: 13 generated orientation rows with exact passage reach and complete candidates",
                 "chronology-record-current: 7 scriptural elements, 15 corpus assertions carried, current with the corpus",
+                "citation-format: not applicable: publication language en-US",
+                "english-leakage: not applicable: publication language en-US",
                 "house-voice: 17 reader-facing files, no sentence taking the guide, its apparatus or the repository as its subject; not screened: sections/50-interpretive.tex:2 marks no \\pfield in 'The Propers: Interpretive Possibilities', so the protected exploratory notice cannot be told from the proposals and no rule ran over that section",
                 "identifiers-resolve: the leaf prints no source identifier",
                 "proposal-fields: not in scope: sections/50-interpretive.tex marks no proposal with \\begin{proposal}, so no proposal's fields can be read from the source",
+                "quotation-sources: not applicable: publication language en-US",
                 "references-used: 29 entries, every one used in the body",
                 "relation-coverage: 4 relations, every element key claimed by the unit that carries its evidence",
                 "restricted-not-reproduced: 98 bound sources, 45 of them restricted, none reproduced",
                 "section-references: not in scope: only a schema-2 proper study is set on the unnumbered propers format",
+                "spanish-verb-forms: not applicable: publication language en-US",
                 "structural-meta-labels: not in scope: the leaf does not state proper v24 or later or proper-finish v2 or later",
                 "unquoted-not-quoted: 0 sources declared unquoted, none attributed a quotation",
             ),
@@ -154,14 +159,18 @@ EXAMPLES = {
                 "chronology-annotations-current",
                 "chronology-claims-supported",
                 "chronology-record-current",
+                "citation-format",
+                "english-leakage",
                 "house-voice",
                 "identifiers-resolve",
                 "proposal-fields",
                 "provenance-matches-run",
+                "quotation-sources",
                 "references-used",
                 "relation-coverage",
                 "restricted-not-reproduced",
                 "section-references",
+                "spanish-verb-forms",
                 "structural-meta-labels",
                 "unquoted-not-quoted",
             ),
@@ -480,16 +489,21 @@ def fold(text: str) -> str:
 # short-title or aliased form. The section ends at the next `\section`,
 # starred or not, for the same reason.
 REFERENCES = re.compile(r"\\section\*?\{References\}")
+# An es-US leaf heads the same list `\section*{Referencias}`; an English
+# heading in such a leaf is `english-leakage`'s to refuse.
+SPANISH_REFERENCES = re.compile(
+    r"\\section\*?\{" + es.REFERENCES_HEADING + r"\}")
 SECTION = re.compile(r"\\section\*?\{")
 
 
 def split_leaf(leaf: Path,
-               edition: str = LEAF_EDITION) -> tuple[str, str]:
+               edition: str = LEAF_EDITION,
+               heading: re.Pattern = REFERENCES) -> tuple[str, str]:
     """The leaf's References section and everything else, as two strings."""
     references, body = "", []
     for path in leaf_tex(leaf, edition):
         text = edition_text(leaf, path, edition)
-        start = REFERENCES.search(text)
+        start = heading.search(text)
         if not start:
             body.append(text)
             continue
@@ -555,7 +569,7 @@ book historical history exact great church mass witness witnesses
 POSSESSIVE = re.compile(r"['\u2019]s$")
 
 
-def anchors(item: str) -> set[str]:
+def anchors(item: str, weak_words: frozenset = frozenset()) -> set[str]:
     """The capitalised words that identify a References entry.
 
     An entry is named in the body by its author's surname or by a short form
@@ -583,19 +597,24 @@ def anchors(item: str) -> set[str]:
         if len(folded) < 4:
             continue
         if (folded in COMMON or folded in GENERIC
-                or POSSESSIVE.sub("", folded) in GENERIC):
+                or POSSESSIVE.sub("", folded) in GENERIC
+                or folded in weak_words):
             weak.add(folded)
         else:
             found.add(folded)
     return found or weak
 
 
-def weak_anchors(item: str) -> bool:
-    """Whether the entry's anchors are only common or generic words."""
-    names = anchors(item)
+def weak_anchors(item: str, weak_words: frozenset = frozenset()) -> bool:
+    """Whether the entry's anchors are only common or generic words.
+
+    `weak_words` adds a language's own common and generic words: an es-US
+    leaf passes `_spanish_screens.COMMON | GENERIC`, an English one nothing.
+    """
+    names = anchors(item, weak_words)
     return bool(names) and all(
         name in COMMON or name in GENERIC
-        or POSSESSIVE.sub("", name) in GENERIC
+        or POSSESSIVE.sub("", name) in GENERIC or name in weak_words
         for name in names)
 
 
@@ -798,12 +817,12 @@ def _range_label(low: int, high: int) -> str:
     return f"{low}" + (f"-{high}" if high != low else "")
 
 
-def title_words(item: str) -> set[str]:
+def title_words(item: str, weak_words: frozenset = frozenset()) -> set[str]:
     """The entry's anchors that stand in one of its `\\work{...}` titles."""
     titled = set()
     for title in WORK_TITLE.findall(item):
         titled |= {fold(word) for word in NAME.findall(prose(title))}
-    return titled & anchors(item)
+    return titled & anchors(item, weak_words)
 
 
 def entry_loci(item: str) -> list[tuple[str, str, str, tuple]]:
@@ -959,7 +978,9 @@ def _roman(number: int) -> str:
 class CitedLoci:
     """The body of one edition, read once for every locus of every entry."""
 
-    def __init__(self, body: str, items: list[str]):
+    def __init__(self, body: str, items: list[str],
+                 weak_words: frozenset = frozenset()):
+        self.weak_words = weak_words
         self.text = _locus_text(body)
         self.folded = fold(self.text)
         self.verses: list[tuple[int, int, int, int]] = []
@@ -1008,11 +1029,11 @@ class CitedLoci:
         """
         owners: dict[str, set[int]] = {}
         for index, item in enumerate(items):
-            if weak_anchors(item):
+            if weak_anchors(item, self.weak_words):
                 continue
-            for name in anchors(item):
+            for name in anchors(item, self.weak_words):
                 owners.setdefault(name, set()).add(index)
-        titled = [title_words(item) for item in items]
+        titled = [title_words(item, self.weak_words) for item in items]
         words = sorted(
             (hit.start(), hit.end(), name)
             for name in owners
@@ -1135,29 +1156,43 @@ def check_references_used(leaf: Path, root: Path,
     discovering entries the body never touches. The loci an entry names are
     held to the same rule; `entry_loci` says which and why.
     """
-    references, body = split_leaf(leaf, edition)
+    # An es-US leaf is read the same way with three Spanish equivalents: its
+    # list is headed Referencias, the Spanish words every such entry and body
+    # share identify nothing, and its loci are written `Is 63, 16b-17. 19b`
+    # and `Sal 79 (80), 2`, which `_spanish_screens.english_loci` rewrites
+    # into the shapes `entry_loci` and `CitedLoci` read, in the entries and
+    # the body alike.
+    spanish = es.spanish(leaf, root)
+    references, body = split_leaf(
+        leaf, edition, SPANISH_REFERENCES if spanish else REFERENCES)
     if not references:
-        return (["the leaf prints no References section"], "")
+        return ([f"the leaf prints no "
+                 f"{es.REFERENCES_HEADING if spanish else 'References'} "
+                 f"section"], "")
+    weak_words = es.COMMON | es.GENERIC if spanish else frozenset()
     used = fold(prose(body))
     unused = []
     items = reference_items(references)
+    locus_items = [es.english_loci(item) for item in items] if spanish else items
     judge_loci = (edition in LOCUS_EDITIONS and three_document_study(leaf))
-    cited = CitedLoci(body, items) if judge_loci else None
+    cited = (CitedLoci(es.english_loci(body) if spanish else body,
+                       locus_items, weak_words)
+             if judge_loci else None)
     loci = 0
     for index, item in enumerate(items):
-        names = anchors(item)
+        names = anchors(item, weak_words)
         if not names:
             continue
         hits = [bool(re.search(r"\b" + re.escape(name), used))
                 for name in names]
         excerpt = " ".join(prose(item).split())[:120]
-        if not (all(hits) if weak_anchors(item) else any(hits)):
+        if not (all(hits) if weak_anchors(item, weak_words) else any(hits)):
             unused.append("References entry is cited nowhere in the body: "
                           + excerpt)
             continue
         if not judge_loci:
             continue
-        every = entry_loci(item)
+        every = entry_loci(locus_items[index])
         keyed = sum(family == KEYED for family, *_rest in every)
         named = [(kind, label, key) for family, kind, label, key in every
                  if cited.judged(index, family, keyed)]
@@ -1173,6 +1208,9 @@ def check_references_used(leaf: Path, root: Path,
     summary = f"{len(items)} entries, every one used in the body"
     if loci:
         summary += f", and the {loci} loci held to it every one cited there"
+    if spanish:
+        summary += (f" (es-US: read under {es.REFERENCES_HEADING}, with Spanish "
+                    f"common words and Spanish citation loci)")
     return unused, summary
 
 
@@ -3431,10 +3469,11 @@ def check_house_voice(leaf: Path, root: Path,
                  f"prints"], "")
     problems = []
     unread = []
+    language = es.leaf_language(leaf, root)
     for path in files:
         where = path.relative_to(leaf).as_posix()
         text = edition_text(leaf, path, edition)
-        for line, saw, quotation in house_voice(text):
+        for line, saw, quotation in house_voice(text, language):
             # Not `!r`: the quotation is the file's own bytes, backslashes and
             # all, so that a worker can search for it. `repr` would double
             # every backslash and hand back a string that is not in the file,
@@ -3446,15 +3485,24 @@ def check_house_voice(leaf: Path, root: Path,
                 f"and delete nothing it was about: every difference, "
                 f"negative result, bound, denominator, rights basis and "
                 f"attribution stands after the repair")
-        for line, section in unscreened(text):
+        for line, section in unscreened(text, language):
             unread.append(f"{where}:{line} marks no \\pfield in "
                           f"{section!r}, so the protected exploratory notice "
                           f"cannot be told from the proposals and no rule "
                           f"ran over that section")
+    # An es-US leaf is screened by the one rule with a fixed Spanish form, the
+    # work as the subject of its sentence ("Este estudio sostiene"); the
+    # others name English forms, and the summary says they did not apply.
+    spanish_scope = ""
+    if language == es.SPANISH:
+        spanish_scope = (
+            "; es-US: the work-as-subject rule read in Spanish, the "
+            "phrase rules not applicable for es-US: they name English forms, "
+            "and the register they guard is judged by the reviewer")
     if not unread:
         return problems, (f"{len(files)} reader-facing files, no sentence "
                           f"taking the guide, its apparatus or the repository "
-                          f"as its subject")
+                          f"as its subject{spanish_scope}")
     # The summary is printed on a pass and the problems on a refusal, so a
     # scope statement carried only by the summary is invisible on exactly the
     # leaves a reviser is reading. Said in both places, and never on its own:
@@ -3466,7 +3514,8 @@ def check_house_voice(leaf: Path, root: Path,
                         f"to be read by hand")
     return problems, (f"{len(files)} reader-facing files, no sentence taking "
                       f"the guide, its apparatus or the repository as its "
-                      f"subject; not screened: {'; '.join(unread)}")
+                      f"subject; not screened: {'; '.join(unread)}"
+                      f"{spanish_scope}")
 
 
 INTERPRETIVE = "The Propers: Interpretive Possibilities"
@@ -3686,13 +3735,15 @@ TABLE_BLOCK = re.compile(
 ROW_END = re.compile(r"(?<!\\)\\\\(?!\\)")
 
 
-def _structural_label(text: str) -> str | None:
+def _structural_label(text: str,
+                      labels: frozenset = FORBIDDEN_STRUCTURAL_LABELS
+                      ) -> str | None:
     """Return the canonical forbidden label, but only for an exact label."""
     visible = COMMAND.sub(" ", text).replace("{", " ").replace("}", " ")
     visible = " ".join(visible.replace("~", " ").split())
     visible = visible.strip(" \t\r\n:.;\u2013\u2014-")
     normalized = fold(visible)
-    return normalized if normalized in FORBIDDEN_STRUCTURAL_LABELS else None
+    return normalized if normalized in labels else None
 
 
 def _heading_calls(text: str) -> list[tuple[str, str, int]]:
@@ -3853,7 +3904,8 @@ def _table_heading_calls(
 
 
 def _run_in_calls(
-    text: str, table_ranges: list[tuple[int, int]]
+    text: str, table_ranges: list[tuple[int, int]],
+    plain: tuple[re.Pattern, ...] = (PLAIN_RUN_IN,),
 ) -> list[tuple[str, str, int]]:
     """Styled or punctuated labels at a source-line opening, not word hits."""
     found = []
@@ -3864,10 +3916,13 @@ def _run_in_calls(
             line_start = text.rfind("\n", 0, start) + 1
             if RUN_IN_LEAD.fullmatch(text[line_start:start]):
                 found.append(("run-in label", argument, start))
-    for match in PLAIN_RUN_IN.finditer(text):
-        if any(begin <= match.start() < end for begin, end in table_ranges):
-            continue
-        found.append(("run-in label", match.group("label"), match.start()))
+    for pattern in plain:
+        for match in pattern.finditer(text):
+            if any(begin <= match.start() < end
+                   for begin, end in table_ranges):
+                continue
+            found.append(("run-in label", match.group("label"),
+                          match.start()))
     return found
 
 
@@ -3907,6 +3962,11 @@ def check_structural_meta_labels(
     if not bound:
         return [], f"not in scope: {why}"
 
+    # An es-US leaf is held to the same five labels in Spanish as well.
+    spanish = es.spanish(leaf, root)
+    labels = (FORBIDDEN_STRUCTURAL_LABELS | es.STRUCTURAL_LABELS if spanish
+              else FORBIDDEN_STRUCTURAL_LABELS)
+    plain = (PLAIN_RUN_IN, es.PLAIN_RUN_IN) if spanish else (PLAIN_RUN_IN,)
     problems = []
     surfaces = 0
     titled_boxes = _titled_box_names(leaf, edition)
@@ -3919,7 +3979,7 @@ def check_structural_meta_labels(
                 _heading_calls(text)
                 + _box_and_custom_table_calls(text, titled_boxes)
                 + table_calls
-                + _run_in_calls(text, table_ranges)
+                + _run_in_calls(text, table_ranges, plain)
             )
         except ValueError as exc:
             problems.append(
@@ -3929,7 +3989,7 @@ def check_structural_meta_labels(
         surfaces += len(calls)
         seen = set()
         for kind, value, start in calls:
-            label = _structural_label(value)
+            label = _structural_label(value, labels)
             if label is None:
                 continue
             line = text.count("\n", 0, start) + 1
@@ -3944,7 +4004,8 @@ def check_structural_meta_labels(
             )
     return problems, (
         f"{surfaces} headings, box titles, run-in labels, and table headings "
-        f"inspected, with no forbidden structural meta-label ({why})"
+        f"inspected, with no forbidden structural meta-label ({why}"
+        + ("; es-US: the Spanish forms read too" if spanish else "") + ")"
     )
 
 
@@ -3995,25 +4056,168 @@ def check_section_references(leaf: Path, root: Path,
                       f"to by number")
 
 
+# --- The Spanish screens ----------------------------------------------------
+#
+# Four checks that hold an es-US leaf's own Spanish to what an English leaf is
+# held to by its language alone. `scripts/_spanish_screens.py` owns the rules
+# and says what each reads; an en-US leaf is told the check does not apply
+# and nothing in it is read. The language is `_site_languages`'s answer for
+# the leaf's identity, never a guess from its path.
+
+
+def _spanish_files(leaf: Path, root: Path, edition: str
+                   ) -> tuple[str, list[Path]]:
+    """The leaf's language, and the reader-facing files its prose stands in.
+
+    The generated Scriptural Date and Location page and the table it reads
+    are a projection the chronology checks hold, and are left out.
+    """
+    language = es.leaf_language(leaf, root)
+    if language != es.SPANISH:
+        return language, []
+    return language, [path for path in reader_facing(leaf, edition)
+                      if not es.generated(leaf, path)]
+
+
+def _no_prose(edition: str, leaf: Path) -> list[str]:
+    return [f"the {edition} scope typesets no reader-facing .tex file: no "
+            f"entry file of {', '.join(entry_files(leaf, edition))} is there "
+            f"to say what it prints"]
+
+
+def check_spanish_verb_forms(leaf: Path, root: Path,
+                             edition: str = LEAF_EDITION
+                             ) -> tuple[list[str], str]:
+    """The study's own Spanish addresses its readers with ustedes."""
+    language, files = _spanish_files(leaf, root, edition)
+    if language != es.SPANISH:
+        return [], es.not_applicable(language)
+    if not files:
+        return _no_prose(edition, leaf), ""
+    problems = []
+    for path in files:
+        problems += es.verb_form_problems(
+            path.relative_to(leaf).as_posix(), edition_text(leaf, path, edition))
+    return problems, (f"{len(files)} reader-facing files, no vosotros form in "
+                      f"the study's own Spanish; quoted witnesses not read")
+
+
+def check_english_leakage(leaf: Path, root: Path,
+                          edition: str = LEAF_EDITION
+                          ) -> tuple[list[str], str]:
+    """No English Mass-part name, English sentence or English heading."""
+    language, files = _spanish_files(leaf, root, edition)
+    if language != es.SPANISH:
+        return [], es.not_applicable(language)
+    if not files:
+        return _no_prose(edition, leaf), ""
+    problems = []
+    for path in files:
+        problems += es.leakage_problems(
+            path.relative_to(leaf).as_posix(), edition_text(leaf, path, edition))
+    return problems, (f"{len(files)} reader-facing files, no English Mass-part "
+                      f"name, run of {es.STOPWORD_RUN} English function words "
+                      f"or English heading in the study's own Spanish")
+
+
+def check_citation_format(leaf: Path, root: Path,
+                          edition: str = LEAF_EDITION
+                          ) -> tuple[list[str], str]:
+    """Scripture cited the Spanish way: `Is 63, 16b-17. 19b`, `Sal 79 (80)`."""
+    language, files = _spanish_files(leaf, root, edition)
+    if language != es.SPANISH:
+        return [], es.not_applicable(language)
+    if not files:
+        return _no_prose(edition, leaf), ""
+    texts = [(path.relative_to(leaf).as_posix(),
+              edition_text(leaf, path, edition)) for path in files]
+    stated = es.numbering_stated([text for _where, text in texts])
+    problems = []
+    for where, text in texts:
+        problems += es.citation_problems(where, text, stated)
+    psalms = ("the leaf names the psalm numbering it follows" if stated
+              else "every psalm with both numberings")
+    return problems, (f"{len(files)} reader-facing files, every Scripture "
+                      f"citation in Spanish form and {psalms}")
+
+
+def check_quotation_sources(leaf: Path, root: Path,
+                            edition: str = LEAF_EDITION
+                            ) -> tuple[list[str], str]:
+    """Every Spanish block quotation names a recorded, non-English rendering.
+
+    Contract: a Spanish block quotation is written only as
+    `\\begin{spanishwitness}{<printed label>}{<rendering key>}`, the key names a
+    rendering in `research/renderings.toml`, every source id there resolves in
+    the library, and no rendering is printed from or made from an English
+    witness. The bare `quote`, `quotation`, `verse` and `englishwitness`
+    environments are refused in an es-US leaf.
+    """
+    language, files = _spanish_files(leaf, root, edition)
+    if language != es.SPANISH:
+        return [], es.not_applicable(language)
+    if not files:
+        return _no_prose(edition, leaf), ""
+    problems, witnesses = [], []
+    for path in files:
+        where = path.relative_to(leaf).as_posix()
+        text = edition_text(leaf, path, edition)
+        for at, environment in es.bare_quotations(text):
+            problems.append(
+                f"{where}:{es.line_of(text, at)}: \\begin{{{environment}}} in "
+                f"an es-US leaf; a Spanish block quotation is "
+                f"\\begin{{spanishwitness}}{{<label>}}{{<rendering key>}}")
+        for at, label, key in es.spanish_witnesses(text):
+            line = es.line_of(text, at)
+            if label is None or not key:
+                problems.append(
+                    f"{where}:{line}: spanishwitness names no rendering key; "
+                    f"write \\begin{{spanishwitness}}{{<label>}}{{<key>}}")
+                continue
+            witnesses.append((where, line, label, key.strip()))
+    used = {key for *_rest, key in witnesses}
+    record_problems, records = es.rendering_problems(leaf, root, used)
+    problems += record_problems
+    for where, line, label, key in witnesses:
+        if key not in records:
+            if (leaf / es.RENDERINGS).is_file():
+                problems.append(
+                    f"{where}:{line}: spanishwitness names rendering {key!r}, "
+                    f"which {es.RENDERINGS} does not record")
+            continue
+        problems += es.label_problems(where, line, label, key, records[key])
+    if not witnesses and not records:
+        return problems, ("no Spanish block quotation and no renderings "
+                          "record")
+    return problems, (f"{len(witnesses)} Spanish block quotations, every one "
+                      f"naming one of {len(records)} recorded renderings, "
+                      f"none printed from or rendered from an English witness")
+
+
 # Every check takes `(leaf, root, edition)` whether or not the edition changes
 # what it reads, so that `main` dispatches one way and a check cannot be added
-# that quietly ignores the flag it was handed. Seven of the thirteen narrow --
-# they read the leaf's prose through `leaf_tex` or `reader_facing` -- and the
-# rest read one record for the whole leaf, where an edition is not a thing a
-# TOML file has. `synthesis-preflight` runs only the narrowing ones, for the
-# reason its own required_result lines give.
+# that quietly ignores the flag it was handed. Seven of the thirteen English
+# checks narrow -- they read the leaf's prose through `leaf_tex` or
+# `reader_facing` -- and the rest read one record for the whole leaf, where an
+# edition is not a thing a TOML file has. `synthesis-preflight` runs only the
+# narrowing ones, for the reason its own required_result lines give. The four
+# Spanish screens narrow too, and say "not applicable" over an en-US leaf.
 CHECKS = {
     "bindings-valid": check_bindings_valid,
     "chronology-annotations-current": check_chronology_annotations_current,
     "chronology-claims-supported": check_chronology_claims_supported,
     "chronology-record-current": check_chronology_record_current,
+    "citation-format": check_citation_format,
+    "english-leakage": check_english_leakage,
     "house-voice": check_house_voice,
     "identifiers-resolve": check_identifiers_resolve,
     "proposal-fields": check_proposal_fields,
+    "quotation-sources": check_quotation_sources,
     "references-used": check_references_used,
     "relation-coverage": check_relation_coverage,
     "restricted-not-reproduced": check_restricted_not_reproduced,
     "section-references": check_section_references,
+    "spanish-verb-forms": check_spanish_verb_forms,
     "structural-meta-labels": check_structural_meta_labels,
     "unquoted-not-quoted": check_unquoted_not_quoted,
 }
