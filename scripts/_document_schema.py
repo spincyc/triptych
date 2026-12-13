@@ -524,9 +524,22 @@ def release_record(root: Path, path: Path) -> dict:
 
 
 def release_catalog(root: Path, provider: str, output: str) -> str | None:
-    """The catalog a release record's owning kind registers, if it has one."""
+    """The catalog a release record's owning kind registers, if it has one.
+
+    The kind registers its default-language catalog. An output whose
+    edition-locale publishes in another site language is catalogued in that
+    language's copy, beneath its prefix (`es/library/...`), as
+    `release/site-languages.toml` decides from the identity.
+    """
     kind = release_kind(root, provider, output)
-    return _definition(root, kind).get("catalog") if kind else None
+    catalog = _definition(root, kind).get("catalog") if kind else None
+    if not catalog:
+        return catalog
+    import _site_languages
+
+    table = root if (Path(root) / _site_languages.RECORD).is_file() else _site_languages.ROOT
+    tag = _site_languages.publication_language(output, table)
+    return _site_languages.language(tag, table).prefix + catalog
 
 
 def minimal_release_record(root: Path, provider: str, output: str, record: dict) -> dict:
