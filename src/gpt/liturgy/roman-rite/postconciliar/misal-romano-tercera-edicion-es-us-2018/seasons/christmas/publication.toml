@@ -1,0 +1,30 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "liturgy-reference-v1"
+
+[document.main]
+pdftitle = "Tiempo de Navidad. Del pesebre al Jordán"
+pdfsubject = "La Natividad del Señor, su octava, la Epifanía y el Bautismo del Señor en las diócesis de Estados Unidos."
+pdfkeywords = "Navidad, Natividad, Sagrada Familia, Epifanía, Bautismo del Señor"
+title-style = "series-detail"
+series-line = "Triptych · Guías del año litúrgico"
+title = "Tiempo de Navidad"
+subtitle = "Del pesebre al Jordán"
+title-detail = "Misal Romano y Leccionario en español para la Misa en Estados Unidos"
+body = [
+  "sections/05-hoy",
+  "sections/10-historia",
+  "sections/20-oracion",
+  "sections/30-natividad",
+  "sections/40-octava",
+  "sections/50-enero",
+  "sections/60-epifania",
+  "sections/70-jordan",
+]
+apparatus = [
+  { source = "sections/90-libros", roles = ["scope-appendix"] },
+  { source = "sections/99-referencias", roles = ["references"] },
+]

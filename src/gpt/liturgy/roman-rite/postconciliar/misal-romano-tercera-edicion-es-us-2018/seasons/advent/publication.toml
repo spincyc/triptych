@@ -1,0 +1,29 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "liturgy-reference-v1"
+
+[document.main]
+pdftitle = "Adviento. A la espera del Señor"
+pdfsubject = "Guía de oración para las cuatro semanas de Adviento en las diócesis de Estados Unidos."
+pdfkeywords = "Adviento, profetas, liturgia, lecturas, oración, Navidad"
+title-style = "series-detail"
+series-line = "Triptych · Guías del año litúrgico"
+title = "Adviento"
+subtitle = "A la espera del Señor"
+title-detail = "Misal Romano y Leccionario en español para la Misa en Estados Unidos"
+body = [
+  "sections/05-comenzar",
+  "sections/10-historia",
+  "sections/20-esperanza",
+  "sections/30-misa-y-horas",
+  "sections/40-domingos",
+  "sections/50-entre-semana",
+  "sections/60-belen",
+]
+apparatus = [
+  { source = "sections/90-libros", roles = ["scope-appendix"] },
+  { source = "sections/99-referencias", roles = ["references"] },
+]
