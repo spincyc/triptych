@@ -138,13 +138,13 @@ reason = "The complete biblical chapters supply the scriptural text and the lite
 [[sources]]
 id = "challoner-isaiah"
 binding_index = 13
-binding_sha256 = "6af580e3257a49ec14106a7368083c5947ad92beb02cae9402096c08e006e11d"
+binding_sha256 = "e0d21e7acb4a0714cf9cc9693689587cf8ade29be6b7b1e0919f4b9fc6427492"
 source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-27-isaias-7c9a1228"
 source_fingerprint = "sha256:41639d5457be3a0a6446fe59d3c59c7561aacfef7bc43089f650a7353452bbf8"
-locus = "Is.30.1-33"
+locus = "Is.30.1-33, Is.35.4-6, Is.61.1"
 relationship = "not-commentary"
 disposition = "not-commentary"
-reason = "The complete biblical chapters supply the scriptural text and the literary boundaries around the appointed selections."
+reason = "The Isaiah passages supply the context for the Introit and the promises recalled in the answer Jesus sends to John."
 
 [[sources]]
 id = "challoner-baruch"
@@ -738,3 +738,25 @@ disposition = "deferred"
 reason = "The exact CCEL passage already has a compiler-owned Catena edge and explicitly records inspection only. Its verified state has not been established for this handoff. The reader can consult the complete Latin homily and the separately attested Bute excerpts."
 missing_criteria = ["verified-constituent-passage-and-edition-control"]
 scripture_extents = [{ token = "Matt", first_chapter = 11, first_verse = 9, last_chapter = 11, last_verse = 9 }]
+
+[[sources]]
+id = "challoner-exodus"
+binding_index = 53
+binding_sha256 = "f4a93b13054c0b5ca197a3bb85320da45ca8b2d917c35c035b9639303e3a5494"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-02-exodus-56072879"
+source_fingerprint = "sha256:2cf6c449848a14ea55e8a13f58e765a62bd457d60ed057db356b06fbf9d35227"
+locus = "Ex.23.20"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Biblical wording for the promise of the messenger in Matthew 11:10."
+
+[[sources]]
+id = "challoner-malachias"
+binding_index = 54
+binding_sha256 = "1c062f68fafd0bf47146cfdd4d380b2296b39a81a33c0b9ec2a43ad2ea80989e"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-44-malachias-0085acf6"
+source_fingerprint = "sha256:9b9df8d7a2bbd53cddefaf98818bbd7b8f7876fa69a9177160e4552853a47455"
+locus = "Mal.3.1"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Biblical wording for the promise of the messenger in Matthew 11:10."

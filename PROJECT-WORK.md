@@ -7,16 +7,25 @@ handoff, and before reporting completion. “Published,” “built,” “commi
 
 Last reconciled: 2026-12-12.
 
-## GPT Advent IV and Christmas editorial review, 12 December 2026
+## GPT Advent propers and Christmas editorial review, 12 December 2026
 
 <!-- promised-deliverable: gpt-december-reader-revision-2026-12-12 -->
 
-The requested set comprises the 1962 Fourth Sunday of Advent study, concise
-guide and homily and the two Christmas handbooks on main at `18c40ebdc0`.
-The author records identify GPT-6 without an exact variant. Separate readers
+The original five editions on main at `18c40ebdc0` were the three 1962
+Fourth Sunday of Advent readers and the two Christmas handbooks. The
+author records identify GPT-6 without an exact variant. Separate readers
 tested all five texts. The Advent collation and review are recorded in
 `research/production-review.md` and the calendar and prayer exercises in
-each handbook's `research/cold-review.md`. Reader verification is in progress.
+each handbook's `research/cold-review.md`. The editorial work is in
+`3337b2b48f` and the web inspections in `7bced3985a`.
+
+The extension covers the other three 1962 Sundays and all four U.S. Year B
+Sundays. The full studies, concise guides and homilies bring the total to
+24 Advent readers and two Christmas handbooks. Each Sunday had its own
+editor and a different reader. Each reader started with the concise guide,
+tried a chronology lookup, read the homily once and then checked the full
+study. The findings and responses are in each Sunday's production review.
+Verification of the revisions is in progress.
 The December 11 production and print records below describe the earlier texts.
 
 ## GPT Christmas seasonal handbooks, 2026-12-11

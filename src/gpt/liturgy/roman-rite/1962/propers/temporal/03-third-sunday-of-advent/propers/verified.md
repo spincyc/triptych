@@ -6,11 +6,11 @@ Visually collated on 1 December 2026. T is the 1962 Vatican typical edition, pri
 
 ## 1. Introit
 
-T 85L no. 21, P 91R, L 111. Philippians 4:4–6 adapted, with Vulgate Ps 84:2 (common modern 85:1). The chant adds *enim* and omits the supplication and thanksgiving of the Epistle. L preserves these differences in English. The psalm verse ends at Jacob. T 82L no. 1, P 87 and L 104 supply the doxology and the repeat of the antiphon alone.
+T 85L no. 21, P 91R, L 111. The older rank on L p. 110 is second class. T p. 4 governs the first-class Sunday. Philippians 4:4–6 adapted, with Vulgate Ps 84:2 (common modern 85:1). The chant adds *enim* and omits the supplication and thanksgiving of the Epistle. L preserves these differences in English. The psalm verse ends at Jacob. T 82L no. 1, P 87 and L 104 supply the doxology and the repeat of the antiphon alone.
 
 **Latin.** Gaudete in Domino semper: iterum dico, gaudete. Modestia vestra nota sit omnibus hominibus: Dominus enim prope est. Nihil solliciti sitis: sed in omni oratione petitiones vestrae innotescant apud Deum. **Ps.** Benedixisti, Domine, terram tuam: avertisti captivitatem Iacob. **V.** Gloria Patri, et Filio, et Spiritui Sancto. Sicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen. **Repeat:** Gaudete in Domino through *apud Deum*.
 
-**Study English (L adapted antiphon and doxology, D psalm verse).** Rejoice in the Lord always: again I say, rejoice. Let your modesty be known to all men: for the Lord is nigh. Be nothing solicitous; but in everything by prayer let your requests be made known to God. **Ps.** Lord, thou hast blessed thy land: thou hast turned away the captivity of Jacob. **V.** Glory be to the Father, and to the Son, and to the Holy Ghost. As it was in the beginning, is now, and ever shall be, world without end. Amen. **Repeat:** Rejoice in the Lord through *made known to God*.
+**Study English (L adapted antiphon and doxology, D psalm verse).** Rejoice in the Lord always; again I say, rejoice. Let your modesty be known to all men: for the Lord is nigh. Be nothing solicitous; but in everything by prayer let your requests be made known to God. **Ps.** Lord, thou hast blessed thy land: thou hast turned away the captivity of Jacob. **V.** Glory be to the Father, and to the Son, and to the Holy Ghost. As it was in the beginning, is now, and ever shall be, world without end. Amen. **Repeat:** Rejoice in the Lord through *made known to God*.
 
 ## 2. Collect
 
@@ -22,11 +22,11 @@ T 85L no. 22, P 91R, L 111. T gives the conclusion cue through *in unitate*, P t
 
 ## 3. Epistle
 
-T 85R no. 23, P 91R–92L, L 111–112. Phil 4:4–7. P prints *Dominus enim prope est* also in the lesson. T and L omit *enim* there. Guéranger’s Duffy edition, Advent p. 211, also prints the lesson without *enim*. The Clementine biblical v. 5 corroborates *Dominus prope est*. The chant and the Epistle are distinct at that word. The liturgical incipit and explicit are longer than D's verse boundaries.
+T 85R no. 23, P 91R–92L, L 111–112. Phil 4:4–7. P prints *Dominus enim prope est* also in the lesson. T and L omit *enim* there. Guéranger’s Duffy edition, Advent p. 211, also prints the lesson without *enim*. The Clementine biblical v. 5 corroborates *Dominus prope est*. The chant and the Epistle are distinct at that word. L supplies the liturgical title, “Brethren” and the final “our Lord.” D has colons after “always” and “solicitous” in vv. 4 and 6. L p. 110 instead has semicolons at both places in the Introit.
 
 **Latin.** Lectio Epistolae beati Pauli Apostoli ad Philippenses. Fratres: Gaudete in Domino semper: iterum dico, gaudete. Modestia vestra nota sit omnibus hominibus: Dominus prope est. Nihil solliciti sitis: sed in omni oratione et obsecratione, cum gratiarum actione, petitiones vestrae innotescant apud Deum. Et pax Dei, quae exsuperat omnem sensum, custodiat corda vestra, et intellegentias vestras, in Christo Iesu Domino nostro.
 
-**Study English (D, liturgical frames from L).** Lesson from the Epistle of blessed Paul the apostle to the Philippians. Brethren: Rejoice in the Lord always; again, I say, rejoice. Let your modesty be known to all men. The Lord is nigh. Be nothing solicitous; but in every thing, by prayer and supplication, with thanksgiving, let your petitions be made known to God. And the peace of God, which surpasseth all understanding, keep your hearts and minds in Christ Jesus our Lord.
+**Study English (D, liturgical frames from L).** Lesson from the Epistle of blessed Paul the apostle to the Philippians. Brethren: Rejoice in the Lord always: again, I say, rejoice. Let your modesty be known to all men. The Lord is nigh. Be nothing solicitous: but in every thing, by prayer and supplication, with thanksgiving, let your petitions be made known to God. And the peace of God, which surpasseth all understanding, keep your hearts and minds in Christ Jesus our Lord.
 
 ## 4. Gradual
 
@@ -46,11 +46,11 @@ T 86L no. 25, P 92L, L 112. A composed acclamation drawing on Ps 79:3b (80:2b), 
 
 ## 6. Gospel
 
-T 86L no. 26, P 92L–R, L 112–113. John 1:19–28. The appointed proclamation starts *In illo tempore: Miserunt*, replacing the narrative opening of biblical v. 19; v. 28 ends the reading. The historical L Latin column on leaf 113 skips *qui ante me factus est* after *venturus est*, but its facing English preserves “who is preferred before me.” T, P and the Clementine Vulgate attest the Latin clause. Verse 29 is a different day.
+T 86L no. 26, P 92L–R, L 112–113. John 1:19–28. The appointed proclamation starts *In illo tempore: Miserunt*, replacing the narrative opening of biblical v. 19; v. 28 ends the reading. The historical L Latin column on leaf 113 skips *qui ante me factus est* after *venturus est*, but its facing English preserves “who is preferred before me.” T, P and the Clementine Vulgate attest the Latin clause. L provides the title and the opening through “Who art thou?” with “At that time:” and “to John” where D has the narrative introduction and “to him.” D supplies vv. 20–28. Verse 29 introduces the next day.
 
 **Latin.** Sequentia sancti Evangelii secundum Ioannem. In illo tempore: Miserunt Iudaei ab Ierosolymis sacerdotes et levitas ad Ioannem, ut interrogarent eum: Tu quis es? Et confessus est, et non negavit: et confessus est: Quia non sum ego Christus. Et interrogaverunt eum: Quid ergo? Elias es tu? Et dixit: Non sum. Propheta es tu? Et respondit: Non. Dixerunt ergo ei: Quis es, ut responsum demus his, qui miserunt nos? Quid dicis de te ipso? Ait: Ego vox clamantis in deserto: Dirigite viam Domini, sicut dixit Isaias propheta. Et qui missi fuerant, erant ex pharisaeis. Et interrogaverunt eum, et dixerunt ei: Quid ergo baptizas, si tu non es Christus, neque Elias, neque propheta? Respondit eis Ioannes, dicens: Ego baptizo in aqua: medius autem vestrum stetit, quem vos nescitis. Ipse est, qui post me venturus est, qui ante me factus est: cuius ego non sum dignus ut solvam eius corrigiam calceamenti. Haec in Bethania facta sunt trans Iordanem, ubi erat Ioannes baptizans.
 
-**Study English (D, L introduction).** Continuation of the holy Gospel according to St. John. At that time, the Jews sent from Jerusalem priests and Levites to John, to ask him, Who art thou? And he confessed and did not deny: and he confessed: I am not the Christ. And they asked him: What then? Art thou Elias? And he said: I am not. Art thou the prophet? And he answered: No. They said therefore unto him: Who art thou, that we may give an answer to them that sent us? What sayest thou of thyself? He said: I am the voice of one crying in the wilderness, make straight the way of the Lord, as said the prophet Isaias. And they that were sent were of the Pharisees. And they asked him and said to him: Why then dost thou baptize, if thou be not Christ, nor Elias, nor the prophet? John answered them, saying: I baptize with water: but there hath stood one in the midst of you, whom you know not. The same is he that shall come after me, who is preferred before me: the latchet of whose shoe I am not worthy to loose. These things were done in Bethania, beyond the Jordan, where John was baptizing.
+**Study English (L through the question in v. 19, D from v. 20).** Continuation of the holy Gospel according to St. John. At that time: the Jews sent from Jerusalem priests and Levites to John, to ask him, Who art thou? And he confessed and did not deny: and he confessed: I am not the Christ. And they asked him: What then? Art thou Elias? And he said: I am not. Art thou the prophet? And he answered: No. They said therefore unto him: Who art thou, that we may give an answer to them that sent us? What sayest thou of thyself? He said: I am the voice of one crying in the wilderness, make straight the way of the Lord, as said the prophet Isaias. And they that were sent were of the Pharisees. And they asked him and said to him: Why then dost thou baptize, if thou be not Christ, nor Elias, nor the prophet? John answered them, saying: I baptize with water: but there hath stood one in the midst of you, whom you know not. The same is he that shall come after me, who is preferred before me: the latchet of whose shoe I am not worthy to loose. These things were done in Bethania, beyond the Jordan, where John was baptizing.
 
 ## 7. Offertory
 
@@ -62,7 +62,7 @@ T 86L no. 27, P 92R, L 113. Vulgate Ps 84:2–3a (common modern 85:1–2a). T he
 
 ## 8. Secret
 
-T 86R no. 28, P 92R, L 113. The Latin speaks of the *hostia*, the sacrificial offering, as the subject of *peragat* and *operetur*. Both verbs belong to one petition. The abbreviation expands by the first formula on L p. 819 (leaf 818).
+T 86R no. 28, P 92R, L 113. The Latin speaks of the *hostia*, the sacrificial offering, as the subject of *peragat* and *operetur*. Both verbs belong to one petition. For the full conclusion see T 83R no. 8 and L p. 819 (leaf 818), first formula.
 
 **Latin.** Devotionis nostrae tibi, quaesumus, Domine, hostia iugiter immoletur: quae et sacri peragat instituta mysterii, et salutare tuum in nobis mirabiliter operetur. Per Dominum nostrum Iesum Christum, Filium tuum: Qui tecum vivit et regnat in unitate Spiritus Sancti, Deus: per omnia saecula saeculorum. R. Amen.
 
@@ -139,7 +139,7 @@ Where the Clementine has *Deus vester* and *salvabit vos*, and D has “your God
 
 ## 11. Postcommunion
 
-T 86R no. 30, P 92R, L 114. Latin *a vitiis* and plural *festa ventura* are rendered by L as “from our sins” and singular “the coming festival.” First ordinary conclusion, L p. 819, leaf 818. The next heading in T and P is Ember Wednesday; the older L directions for additional prayers do not apply.
+T 86R no. 30, P 92R, L 114. Latin *a vitiis* and plural *festa ventura* are rendered by L as “from our sins” and singular “the coming festival.” First ordinary conclusion, T 83R no. 8 and L p. 819, leaf 818. The next heading in T and P is Ember Wednesday; the older L directions for additional prayers do not apply.
 
 **Latin.** Imploramus, Domine, clementiam tuam: ut haec divina subsidia, a vitiis expiatos, ad festa ventura nos praeparent. Per Dominum nostrum Iesum Christum, Filium tuum: Qui tecum vivit et regnat in unitate Spiritus Sancti, Deus: per omnia saecula saeculorum. R. Amen.
 
