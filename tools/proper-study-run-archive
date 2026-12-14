@@ -214,8 +214,12 @@ APOSTROPHE_WORD_SLASH = re.compile(
 # A UNC root needs a host name (or the `.` and `?` device prefixes) after its
 # backslashes, so a TeX line break quoted before closing punctuation, as in
 # "(\\)", is prose; \\host, \\host\share, \\.\pipe and \\?\C: still refuse.
+# An ellipsis before a slash elides a repository path's head, as in
+# "…/pc-s01-first-sunday-of-advent-year-b/main.tex", so it joins them too;
+# an elision that leaves a system root standing ("…/home/user/x") still refuses.
 FILESYSTEM_PATH = re.compile(
-    r"(?<![\w./\\*])/+[^/\s\"'`<>()[\]{},;|\\][^\s\"'`<>()[\]{},;|\\]*"
+    r"(?<![\w./\\*\u2026])/+[^/\s\"'`<>()[\]{},;|\\][^\s\"'`<>()[\]{},;|\\]*"
+    r"|(?:\u2026|\.\.\.)/+(?:home|Users|root|tmp|var|etc|usr|opt|mnt|media|srv|private|proc|run)(?=/|[\s\"'`<>()[\]{},;|]|$)"
     r"|(?<!\w)[A-Za-z]:[\\/]"
     r"|(?<![\w./\\])\\{2,}(?=[\w.?])[^\s\\/]+"
     r"|\bfile://", re.I)

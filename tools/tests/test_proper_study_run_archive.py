@@ -510,6 +510,22 @@ class PublicDerivativeTests(Fixture):
         self.assertEqual((dest / path.name).read_bytes(), path.read_bytes())
         self.assertEqual((dest / "packets/scope-gate-0000.txt").read_bytes(), packet.read_bytes())
 
+    def test_an_elided_repository_path_is_not_a_filesystem_path(self) -> None:
+        path, _ = self.retained_result(
+            notes=["Read \u2026/pc-s01-first-sunday-of-advent-year-b/main.tex and "
+                   "\u2026/propers/registry/{formula-dispositions,occurrences-2026}.md."])
+        dest = self.archived()
+        self.assertEqual((dest / path.name).read_bytes(), path.read_bytes())
+
+    def test_an_elision_that_leaves_a_system_root_still_refuses(self) -> None:
+        for text in ("Kept in \u2026/home/user/evidence.json.",
+                     "Kept in .../tmp/x/evidence.json.",
+                     "Kept in \u2026 /home/user/evidence.json."):
+            with self.subTest(text=text):
+                self.build()
+                self.retained_result(summary=text)
+                self.assertIn("private absolute filesystem path", self.refusal())
+
     def test_absolute_paths_with_glob_segments_still_refuse(self) -> None:
         for text in ("Kept in /tmp/*/evidence.json.",
                      "Searched * /etc/passwd.",
