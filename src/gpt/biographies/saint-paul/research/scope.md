@@ -55,8 +55,8 @@ witnesses make a Roman martyrdom under Nero probable and establish an Ostian
 memorial in Gaius's received report, whose precise date was not independently
 audited. Beheading is an early received tradition; release,
 Spain, a second arrest, the exact year and day, and personal bone identity
-remain differently graded; Tre Fontane was not collated as a publication
-claim.
+remain differently graded. The Tre Fontane account belongs to the history
+of local devotion.
 
 Paul's Jewish identity is continuous through the evidence. The call radically
 reorders his life and his account of Torah, righteousness, and the nations,
@@ -192,8 +192,8 @@ The publication covers:
 9. Jerusalem arrest, Caesarean custody, final voyage, Acts' open ending,
    release, Spain, second-arrest hypotheses, and martyrdom;
 10. Ostian memorial, basilica, sarcophagus, 2009 announcement and scientific
-    limit, the current U.S. 29 June solemnity, and explicit deferral of
-    uncollated relic, iconographic, patronage, and sacred-geography leads;
+    limit, the U.S. 29 June solemnity, and the local Tre Fontane account.
+    Uncollated relic, iconographic and patronage leads stay in the audit;
 11. a dedicated tradition review; and
 12. a final synthesis, detailed chronology, and references.
 
@@ -250,7 +250,7 @@ The publication covers:
 - No promoted Muratorian Spain claim; no critical edition was inspected.
 - The ancient 29 June entry is verified; its origin, intervening transmission,
   and any Appian bodily translation remain unresolved.
-- No historical claim from uncollated art, patronage, Tre Fontane, Mamertine,
+- No historical claim from uncollated art, patronage, Mamertine,
   local relic, exact-last-words, or detailed martyr-act leads.
 - No forensic authentication of sarcophagus contents.
 - No images. Depth is carried by evidence, sustained narrative, chronology,
@@ -369,3 +369,23 @@ This is internal production review only; it grants no independent editorial, spe
 - **Verdict:** **no material change**. The changed passage is not new Pauline
   biographical evidence. Rebaseline is intentionally left to the ledger-owning
   task.
+
+## Closing chapters, 13 December 2026
+
+The revised chapters follow the exchange between Rome and Corinth, the
+Ostian memorial, the joint feast and the tomb, then return to the churches
+known through Paul's letters. They preserve the closing paragraph on grace
+and communal life. The scope of reception remains bounded to 16 July 2026.
+The Tre Fontane guide documents a local tradition. The exact execution
+place, date, custody of the remains and individual identification remain
+unresolved. The chapter on tradition retains Thecla's literary portrait.
+Proposed visual attributes, patronage catalogues and unexamined observances
+remain research questions. No new quotation, translation or image enters
+the work. Earlier print inspections do not cover the revision.
+
+The [independent reading and response](cold-review.md) covers the whole
+canonical text before the final corrections. The companion changes
+clarify the call, Phoebe's ministry, justification, the order of the
+hearings and the early accounts of martyrdom. The last paragraph on
+grace remains unchanged. The amended short phrase from First Clement
+follows the existing public-domain translation.

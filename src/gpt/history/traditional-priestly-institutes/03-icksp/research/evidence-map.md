@@ -5,12 +5,12 @@
 
 | Claim or module | Evidence class | Principal source alignment | Confidence and required qualification |
 | --- | --- | --- | --- |
-| The ICKSP is an independent institutional line rather than an SSPX or FSSP offshoot | Institutional origin records; negative comparison | ICKSP multi-language histories; N. 181/2008; TPI-01 and TPI-02 source records | High for the located positive genealogy and absence of a claimed branch point in founding sources; not proof that no individual ever had contact with another body |
+| The ICKSP is an independent institutional line rather than an SSPX or FSSP offshoot | Institutional origin records; negative comparison | ICKSP multi-language histories; N. 181/2008; TPI-01 and TPI-02 source records | High for the located positive genealogy and absence of a claimed branch point in founding sources; Quoëx had studied at Écône before joining at Moissac |
 | John Paul II ordained 88 priests in St. Peter’s on 24 Jun 1979 | Official papal event record | Vatican homily and Angelus, especially Angelus para. 2 | High; official pages do not print a roster |
 | Wach and Mora were among the 1979 ordinands | Participant institutional identification paired with official event | ICKSP “L’Istituto” and U.S. history; Vatican event pages | High as a repeated institutional identification; not represented as a Vatican-named fact |
 | The future founders’ formation was associated with Genoa, Cardinal Siri, and later Rome | Institutional memory | ICKSP Italian and U.S. histories | Moderate to high as self-history; original seminary and study registers not checked |
 | The Opus Sacerdotale began independently in 1964 from a 1963 initiative around Étienne Catta | Modern historical reconstruction | Jacquemin, *RHEF* 93 (2007), 175–189 | High for the older association’s history; not ICKSP foundation |
-| Wach and the emerging formation project had a bounded association with Opus Sacerdotale and a French stage | Scholarly association lead; institutional memory | Jacquemin p. 188; Polish and Italian ICKSP histories | Moderate; no agreement, register, or exact chronology or location established |
+| Wach and the emerging formation project had a bounded association with Opus Sacerdotale and a French stage | Scholarly association lead; institutional memory | Jacquemin p. 188; Polish and Italian ICKSP histories | Moderate; no agreement or register located. See Hull and Meissonnier below for Moissac |
 | Opus Sacerdotale and ICKSP were not shown to be one continuous juridical person | Consequential negative result; Roman founder identification | No succession act located; N. 181/2008 names Wach and Mora as founders | Moderate to high and cutoff-bound; association is preserved without invented succession |
 | The Institute reports diocesan erection at Mouila on 1 Sep 1990 by Bishop Obamba | Repeated participant institutional memory | ICKSP Italian and U.S. histories | High for stable institutional memory; original decree not located, so clauses are not reconstructed |
 | Obamba invited missionary work and reportedly appointed Wach vicar general | Participant institutional memory | ICKSP “Chi siamo” and U.S. history | Moderate to high; original invitation and appointment not located |
@@ -51,7 +51,7 @@
 | Chicago's general policy effective 25 Jan 2022 required archiepiscopal permission for private or public 1962-Missal celebrations and specified written affirmations | Official local policy | Chicago Catholic publication of the archdiocesan policy | High for general local requirements; the policy does not name the shrine or explain the later suspension |
 | Public Masses at the Chicago shrine have been suspended since 1 Aug 2022 | Current participant notice | ICKSP Chicago page | High for the exact statement; no cause, expulsion, or complete scope added |
 | Contemporary Chicago explanations were disputed and the individual act/file is unavailable | Official general context; journalism; negative finding | 2016 property release; 2022 general policy; Catholic News Agency report; no individual decree/correspondence located | Moderate; property ownership and general policy do not establish the suspension's definitive motive or an adjudicated breach |
-| Later local records show ICKSP reception at Warren, Oswego, and Tampa | Official diocesan acts and notices | Worcester 14 Sep 2023 decree listing with *Catholic Free Press* entrustment report; Syracuse 2025/2026 notices; St. Petersburg 2025 appointment/current directory | High for those places and dates; does not create universal exemption |
+| Later local records show ICKSP reception at Warren, Oswego, and Tampa | Official diocesan acts and notices | Worcester 14 Sep 2023 decree listing with *Catholic Free Press* entrustment report; Syracuse spring 2025 announcement of intended June service and 2 July 2026 confirmation of Institute direction; St. Petersburg 2025 appointment/current directory | High for those places and dates; does not create universal exemption |
 | Francis received Wach and entourage on 24 Jun 2024 | Official audience record | Holy See Press Office bulletin | High; no transcript or legal act printed |
 | Names of companions and private encouragement come from ICKSP | Participant communiqué | ICKSP audience page | High as participant report; not legislation or official transcript |
 | *Le Parisien* published allegations about male governance, expenditure, ecclesial culture, and formation in 2023 | Journalism | Four-part series landing and installments | High that allegations were published; not adjudicated facts |
@@ -70,7 +70,7 @@
 | “The Vatican named Wach and Mora among the 88 men ordained in 1979.” | Their names come from ICKSP records; the Vatican homily and Angelus contain no roster. |
 | “The priestly ordination in 1979 canonically founded the Institute.” | It ordained future founders. Institutional formation developed later, and diocesan erection is dated to 1990. |
 | “Opus Sacerdotale and ICKSP are one continuous society.” | Connection and inheritance are documented, but no juridical succession act was located. |
-| “The exact French location, opening date, and curriculum are established.” | No original house, agreement, register, or formation plan was located; Moissac remains an unverified later lead. |
+| “The exact French location, opening date, and curriculum are established.” | Two accounts place students at Moissac. The precise opening day, agreement and curriculum remain unknown. |
 | “The Institute was founded only at Gricigliano.” | Institutional records date the first canonical erection to Mouila, Gabon. |
 | “A legal transfer from Mouila to Florence is known.” | No transfer instrument was located; each setting’s role is described without inventing one. |
 | “The operative 2008 line calls ICKSP a clerical society.” | N. 181/2008 says society of apostolic life of pontifical right; priestly character is established elsewhere in the decree and institutional sources. |
@@ -90,3 +90,22 @@
 | “Former-Sister claims are findings against every ICKSP priest.” | The women’s group was separately erected as a public association in 2008 and no later status act was located; alleged links are reported specifically and require competent investigation. |
 | “A Vatican investigation of the Sisters was publicly confirmed and underway.” | Former candidates reported being told of a plan; the reporting itself said it was unclear whether one had begun, and no official notice was located. |
 | “No public outcome means nothing happened privately.” | Public-source absence is cutoff-bound and does not establish the contents of unpublished files. |
+
+## Founding scenes and concluding comparison, 13 December 2026
+
+| Claim | Source and confidence | Limit |
+| --- | --- | --- |
+| John Paul II speaks of discerning a vocation in seminary and receiving the Church’s seal | Homily §§2–3, high | Address to the whole group |
+| Wach worked for Oddi. Mora served in the Roman vicariate. Young men sought formation by the late 1980s | Italian *L’Istituto* opening, Polish history and U.S. timeline, moderate | Retrospectives. Hull gives 1988–1990. Exact dates unknown |
+| Obamba asked in Paris for future missionaries and Wach promised help | *Le missioni in Africa*, origins, moderate | The Institute’s recollection, including Wach’s understanding of Providence. Neither the date nor the bishop's exact words are known |
+| Forest missions, chapels, schools, dispensaries and baptisms | Same account, origins and recollection, moderate | No statistics or independent appraisal of outcomes |
+| Martelli gift and wish for daily Mass, Benedictine withdrawal, alterations to the villa | *Il Seminario: Gricigliano* and *Chi siamo*, moderate | Retrospectives, not the wording of a deed. Silvano Piovanelli's name and office follow the Holy See Press Office |
+| Seminary combines philosophy, theology, common tasks and prayer | U.S. *Vocations to the Priesthood*, high for self-description | Neither a dated first curriculum nor an evaluation |
+| Where priests serve still depends on the local bishop | Canons 733 and 738, Tampa, Oswego and Chicago acts and notices above, high for the distinction | Historical synthesis. Neither a local permission nor a suspension resolves universal liturgical law |
+| Opus house in Moissac in 1988 and move in 1990 | Hull, *AD2000*, October 1991, p. 12. Moderate, consistent with the Institute's two years | Reported years only. No house register or agreement. Hull's claim of Commission approval is unconfirmed |
+| Quoëx came to Moissac in 1989 after studying at Écône and later taught at Gricigliano | Meissonnier memorial, opening biography. Moderate | One man's itinerary does not establish institutional descent |
+| Obamba's office, love of French literature and need for pastors | John Paul II, Libreville, 19 February 1982, greeting, high for office. Wach in *Gricigliano* 3, pp. 33–34, personal memory | Retrospective account of motives, no transcript |
+| 1990 institution, 1991 house, Saint-Kisito and cathedral ordinations including Direz's diaconate | *Gricigliano* 3, p. 6, moderate for the seminary's retrospective | Neither the original decrees nor the ordination register. No precise date for Saint-Kisito or ordinations |
+| Benedictine priory closed for lack of vocations after fifteen years | *Il Seminario: Gricigliano*, Martelli history. Moderate | The Institute's account of the abbot's decision |
+| Annual dedication to Mary, patrons and motto | Polish history, *Patroni Instytutu* and passage following the 2016 approval, high for self-description | A stated ideal and practice |
+| Diaconate makes a cleric. It incardinates an already definitively incorporated member of a clerical society there unless its constitutions provide otherwise | 1983 Code, canons 266 §§1–2 and 736 §1. High for general law | Canon 268 §2 addresses a cleric's prior bond. No personal status inferred |

@@ -4,7 +4,7 @@
 
 **Historical and mutable-status cutoff:** 2026-07-17
 
-**Online verification date:** 2026-07-17
+**Online verification dates:** 2026-07-17 and selected checks on 2026-12-13
 
 This audit records sources actually used. Public legal acts control their own dispositions; institutional pages establish dated self-description; journalism establishes attributed public claims and responses, not adjudicated facts. No source listed here is treated as supplying facts outside its stated role.
 
@@ -17,7 +17,7 @@ This audit records sources actually used. Public legal acts control their own di
 | ICKSP, “L’Istituto” | [Italian institutional page](https://www.icrss.it/info/), especially statements on founders, Genoa/Siri, papal ordination, Roman work, two years in France, 1990 diocesan erection, Mouila, Gricigliano, and older scale, accessed 2026-07-17 | Institutional identification of Wach and Mora in 1979 cohort; founder formation and early sequence | Participant retrospective. The online page is internally dated to 2014 and its figures are not current. Its claim that the Sister decree gave a broader status is controlled by N. 182/2008. No page prose reproduced. |
 | ICKSP, “Chi siamo” | [Italian institutional page](https://www.icrss.it/info/chi-siamo/), especially foundation and history sections, accessed 2026-07-17 | Reported 1 Sep 1990 erection, Obamba invitation and vicar-general appointment, Mayer/Piovanelli/Gricigliano sequence, charism | Participant retrospective verified. It contains stale values framed as growth “in 23 years” and says the women were canonically founded in 2004. Used as dated memory, not current scale. |
 | ICKSP, United States “History” | [Institutional timeline](https://www.institute-christ-king.org/history), entries 1979–2021, accessed 2026-07-17 | Founder identification, Mouila, Gricigliano, 1996 first U.S. invitation, Chicago, Sister 2001 date, 2008 status | Participant retrospective verified. Sister 2001 date is preserved against the Italian 2004 statement. “Religious community” and celebratory claims do not replace legal acts. |
-| ICKSP Poland, institutional history | [Polish institutional page](https://www.icrss.pl/instytut/o-instytucie), section associating the emerging community with Opus Sacerdotale, accessed 2026-07-17 | Institutional identification of the French priestly-association connection | Participant source. Used only for the association lead; no independent juridical continuity inferred and no Polish wording reproduced. |
+| ICKSP Poland, institutional history | [Polish institutional page](https://www.icrss.pl/instytut/o-instytucie), section associating the emerging community with Opus Sacerdotale, accessed 2026-07-17 | Institutional identification of the French priestly-association connection | Participant source. Also used for *Patroni Instytutu* on 2026-12-13. Annual dedication to Our Lady and choice of patrons. No independent juridical continuity inferred and no Polish wording reproduced. |
 | Albert Jacquemin, “L’Opus sacerdotale” | [Persée record and page images](https://www.persee.fr/doc/rhef_0048-7988_2007_num_93_230_4329), *Revue d’histoire de l’Église de France* 93, no. 230 (2007), 175–189, DOI 10.1484/J.RHEF.2.305002, especially pp. 175–176 and concluding inheritance discussion p. 188, accessed 2026-07-17 | Independent origin of Opus Sacerdotale in 1963–1964; purpose; bounded Wach/ICKSP association in the inheritance discussion | Scholarly historical reconstruction. Page images checked; no facsimile or extended prose incorporated. The article does not establish an ICKSP succession act or exact French chronology or location. |
 
 ## Controlling erection acts and canon law
@@ -26,7 +26,7 @@ This audit records sources actually used. Public legal acts control their own di
 | --- | --- | --- | --- |
 | PCED, *Saeculorum Rex*, N. 181/2008 | [Official hosted four-page Latin scan](https://www.clerus.org/clerus/dati/2008-10/07-20/Decreto_approvazione_7.10.08.pdf), 7 Oct 2008, preamble pp. 1–3 and dispositive clauses pp. 3–4, accessed 2026-07-17; checked-file SHA-256 `f74520164db843db8e87939537b726c08af08c631f235c77addae745fe6d0c32` | Pontifical-right society erection; five-year experimental constitutions; common life *ad instar canonicorum*; extraordinary-form liturgy; founders; lay oblates; distinct Sister status; renewable six-year prior general | Controlling Roman primary act visually checked against the scan. The operative formula says society of apostolic life of pontifical right and does not itself use “clerical.” It does not enumerate four 1962 books. Latin paraphrased; no project translation or image incorporated. |
 | PCED, Sister Adorers decree, N. 182/2008 | [Official hosted one-page Latin scan](https://www.clerus.org/clerus/dati/2008-10/17-20/Decreto_approvazione_b%29_7%5B1%5D.10.08.pdf), 7 Oct 2008, complete dispositive text, accessed 2026-07-17; checked-file SHA-256 `ddeef8a55b51f854e9535e9b319350602c1daa7860e607264ace8f1b774770b6` | Separate public association of faithful, erected experimentally for three years; constitutions approved for three years | Controlling Roman primary act visually checked. It does not erect the women as a society of apostolic life. Latin paraphrased; no image or project translation. |
-| 1983 Code of Canon Law, societies of apostolic life | [Official English canons 573–746](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann573-746_en.html), especially cann. 578–597, 731–746; [official English canons 232–293](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann232-293_en.html), especially can. 266 §2; accessed 2026-07-17 | Society/common-life anatomy; application through can. 732; houses; formation; government; local bishop; incardination and clerical-state boundary | Controlling universal law at cutoff. General historical explanation only; full ICKSP proper law and individual facts remain required for application. No legal advice. |
+| 1983 Code of Canon Law, John Paul II, Latin Church | Official English [canons 266 §§1–2 and 268 §2](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann208-329_en.html), [578–597](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann573-606_en.html) and [731–746](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann731-746_en.html), links and relevant provisions rechecked 2026-12-13 | Clerical status and incardination, common life, formation, houses and the bishop’s authority | General law through 17 July 2026. See also canons 733, 736 and 738. No application to a named member. Official text paraphrased. |
 | ICKSP, public extract of statutes and constitutions | [French institutional page](https://www.icrsp.org/00Presentation/Presentation.htm), public extract and seminary description, accessed 2026-07-17 | Purpose, missionary finality, patrons, Gricigliano formation, 1962-book institutional self-description | Participant publication of an extract, not the complete approved constitutions. Used by paraphrase and not projected backward as the exact wording of N. 181/2008. |
 | ICKSP, pontifical-right celebration page | [Institutional page](https://www.icrsp.org/Droit-Pontifical/Droit-Pontifical.htm), account of 7 Oct 2008, accessed 2026-07-17 | Contemporary reception, reading of decrees, offices, dated early scale | Participant celebration. Its caption suggesting equivalent Sister pontifical-right treatment is controlled by N. 182/2008. Site expressly restricts image republication; no image used. |
 
@@ -66,7 +66,7 @@ This audit records sources actually used. Public legal acts control their own di
 | Catholic News Agency, Chicago | [Report](https://www.catholicnewsagency.com/news/251967/public-masses-suspended-at-chicagos-shrine-of-christ-the-king), 4 Aug 2022, sections on statements and conflicting explanations, accessed 2026-07-17 | Public event and contemporaneous disagreement | News report, not controlling decree. No public decree or full correspondence located. Summarized, not quoted. |
 | Diocese of Worcester | [Official decrees page](https://worcesterdiocese.org/decrees-and-officials), entry and linked decree “establishing St. Paul Oratory, Warren and St. Stanislaus Parish,” 14 Sep 2023, accessed 2026-07-17 | Later diocesan oratory structure and local reception | Official diocesan record. Establishes Worcester only, not a universal faculty. |
 | *The Catholic Free Press*, Warren | [Diocesan newspaper report](https://catholicfreepress.org/news/new-clergy-arrive-many-grateful-that-institute-will-continue-latin-mass-in-warren), Tanya Connor, 19 Oct 2023, opening account and episcopal-entrustment paragraphs, accessed 2026-07-17 | Bishop’s entrustment of St. Paul Oratory to ICKSP and arrival of a canon and clerical oblate | Diocesan journalism paired with the decree listing. Establishes local service; member explanations of category and spirituality remain attributed. Narrow paraphrase only. |
-| Diocese of Syracuse | [Official Spring 2025 assignments](https://syracusediocese.org/news/pastoral-assignments-spring-2025), closing Oswego notice; [bishop’s current statement](https://syracusediocese.org/news/statement-from-bishop-douglas-j-lucia-on-sspx-vatican-decree), 2 Jul 2026, Oswego status; accessed 2026-07-17 | ICKSP priest and brother received at St. Mary of the Assumption Shrine in Jun 2025; current diocesan shrine relationship | Official diocesan sources. The 2026 page’s principal topic is another body; only its exact Oswego confirmation is used. |
+| Diocese of Syracuse | [Official Spring 2025 assignments](https://syracusediocese.org/news/pastoral-assignments-spring-2025), closing Oswego notice; [bishop’s current statement](https://syracusediocese.org/news/statement-from-bishop-douglas-j-lucia-on-sspx-vatican-decree), 2 Jul 2026, Oswego status; accessed 2026-07-17 | A priest and brother were announced for June 2025. In July 2026 the bishop identified the Institute as directing the diocesan shrine. Neither statement dates both arrivals. | Official diocesan sources. The 2026 page’s principal topic is another body; only its exact Oswego confirmation is used. |
 | Diocese of Saint Petersburg | [Official clergy change](https://www.dosp.org/clergy-changes-july-21-2025/), 21 Jul 2025, appointment effective 1 Sep; [current shrine directory](https://www.dosp.org/parishes/epiphany-of-our-lord-shrine-tampa/), accessed 2026-07-17 | ICKSP presentation and rector appointment at Epiphany Shrine, Tampa; current location | Official diocesan administrative records. Local appointment does not prove universal exemption. |
 
 ## Reputation-sensitive reporting and right of reply
@@ -81,7 +81,7 @@ This audit records sources actually used. Public legal acts control their own di
 
 - No Vatican 1979 roster naming Wach or Mora was located.
 - No original Genoa/Rome formation register used for the founders was located.
-- No original French residence, hosting, curriculum, or association agreement establishing the exact location was located; later identification with Moissac remains unverified in the checked set.
+- No original French residence, hosting, curriculum, or association agreement establishing the exact location was located; the December review below adds two published accounts naming Moissac.
 - No juridical succession instrument from Opus Sacerdotale to ICKSP was located.
 - No original Mouila erection decree of 1 September 1990 or Wach vicar-general appointment was located.
 - No original early Florence/Gricigliano house, seminary, reception, property, or transfer act was located.
@@ -118,3 +118,92 @@ This audit records sources actually used. Public legal acts control their own di
 The revised source received two settled LaTeX passes on 2026-07-17. Generation-metadata validation passed. The final log scan found no fatal error, undefined reference, overfull or underfull box, or LaTeX/package warning. The resulting PDF is 27 letter-size pages and 319,899 bytes; title and subject metadata are present, all fonts are embedded, subsetted, and Unicode-mapped, and `qpdf --check` reports no syntax or stream-encoding error. Layout-preserving extraction produced 1,389 lines, 12,951 words, and 97,633 bytes with no unresolved drafting marker. Every page was visually inspected for clipping, overflow, broken tables, malformed headings, and anomalous spill pages. The reviewed build was installed at the canonical `doc/gpt/history/traditional-priestly-institutes/03-icksp.pdf` path and is byte-identical to the checked build. Installed SHA-256: `2e0bbc4df67e1e4887559ec6e989a8607dec18abf99fec73940ea73285323776`.
 
 The 17 July 2026 `perpetual-public-repository-2026` supplement clears public distribution only for the exact installed PDF bytes recorded above. It does not authorize changed bytes and is not an independent work-specific rights analysis, including the link and source-site review named above, or historical, theological, liturgical, canon-law, reputation-sensitive, specialist, or ecclesial review. The rights and specialist reviews remain outstanding as maturity limitations, not distribution holds for those exact bytes.
+
+## Founding narrative and conclusion, 13 December 2026
+
+Selected sources revisited for the history through 17 July 2026. All new
+uses are factual paraphrases. The original publishers retain rights in their
+texts and images.
+
+- John Paul II, 24 June 1979, ordination homily §§2–3 and Angelus §2 above.
+  The homily recalls the path through home, school, parish and seminary
+  and the Church's sacramental seal. The Angelus speaks prospectively.
+  The count of fifteen countries comes from its list. Neither gives a roster.
+- The Italian *L’Istituto* (2014 opening, first four paragraphs) identifies
+  both priests, Siri, the doctorate studies, Oddi and the vicariate, the
+  two years in France and Wach's service under two bishops. The Polish
+  history immediately before *Z Afryki do Włoch* names the Opus and
+  places the idea before 1988. The U.S. timeline says by 1988. Jacquemin
+  p. 175 identifies the country priests, Chiché and the Council. For the
+  later connection, see the earlier p. 188 inspection above.
+- Institute, [Le missioni in Africa](https://www.icrss.it/info/le-missioni-in-africa/),
+  *Gli inizi delle nostre missioni*, first four paragraphs, and *Ricordo
+  dei nostri missionari*. The Paris setting, Obamba's conditional offer,
+  Wach's promise and his understanding of Providence come from this
+  institutional retrospective. It also describes forest missions, chapels,
+  schools, dispensaries, malaria and baptisms. No transcript, date of the
+  meeting or signed terms. The undated page does not establish current
+  officeholders or numbers.
+- Institute, [Il Seminario: Gricigliano](https://www.icrss.it/vocazioni/il-seminario-gricigliano/),
+  introduction and *La Provvidenza ci dona un Seminario*, and *Chi siamo*,
+  *Dall’Africa all’Italia*. The Martelli gift, vineyards, olive groves,
+  daily Mass, closing of the priory after fifteen years for lack of vocations in Italy, Mayer's help, Piovanelli's reception
+  and the later additions to the house are the Institute's recollection.
+  The [Holy See Press Office biography](https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_piovanelli_s.html)
+  identifies the archbishop as Silvano Piovanelli (1983–2001), correcting
+  the first name Silvio on institutional pages. It supplies no house decree.
+- Institute, [Vocations to the Priesthood](https://www.institute-christ-king.org/vocations/seminary/),
+  *Formation*, *A Community Lifestyle*, *Prayer Life* and *Our Seminary*.
+  Undated description of study, common work and prayer, used for the
+  program the Institute describes, not the exact routine of its first class.
+- For the closing comparison, the Syracuse assignment and diocesan
+  statement on Oswego, Saint Petersburg appointment of John O'Connor
+  on presentation by the provincial, Chicago property release and shrine
+  notice were revisited at the links above, with [canons 733 and 738](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann731-746_en.html).
+  Diocesan direction of public worship does not settle the reasons for
+  the Chicago suspension. No new disposition of the reported concerns
+  or update of the historical endpoint is claimed.
+
+### Further source checks, 13 December 2026
+
+- Geoffrey Hull, [“France and the revival of traditional Catholicism”](https://www.ad2000.com.au/articles/1991/oct1991p12_711.html),
+  *AD2000* 4.9 (October 1991), p. 12. In the paragraphs after his interview
+  with Pierre Lourdelet, Hull attributes the opening at Moissac in 1988 to
+  the Opus and describes the move to Gricigliano in 1990. This is a near-
+  contemporary report with a partisan interpretation. His claim of
+  Commission approval on 1 September is distinct from the Institute's
+  report of a diocesan erection that day. No Commission act for that date
+  was established. The attribution of motives to the French hierarchy
+  is also unconfirmed. Neither is used as a finding.
+- Brice Meissonnier, memorial translated by S. Tribe, [“The Life, Work
+  and Ambitions of Liturgical Scholar and Artist, Abbé Franck Quoëx”](https://www.liturgicalartsjournal.com/2018/01/the-life-work-and-ambitions-of.html),
+  *Liturgical Arts Journal*, 2 January 2018, opening biography. Écône
+  (1986), Moissac (1989), Gricigliano and teaching liturgy. A personal
+  itinerary in a later memorial, with no claim about the whole class.
+  Together these two accounts supersede the earlier unverified place name.
+- John Paul II, [Libreville homily](https://www.vatican.va/content/john-paul-ii/fr/homilies/1982/documents/hf_jp-ii_hom_19820219_libreville-gabon.html),
+  19 February 1982, greeting to the bishops, identifies Cyriaque Obamba
+  as bishop of Mouila. No evidence there for the later Paris meeting.
+- Saint Philip Neri Seminary, [*Gricigliano*, no. 3 (2015)](https://www.icrsp.org/Publicationsbis/Revue-2015/01-36.pdf),
+  SHA-256 `39892a7e0a1a5f9b4cd632aae9c5e478a42a26aafcdb76f17a6fcf4a69de6b64`.
+  Page images inspected. “Fondation à Mouila,” p. 6, distinguishes the
+  1 September 1990 diocesan erection and appointment from the 25 July
+  1991 establishment of the house, and describes the former residence,
+  Ngounié, Saint-Kisito parish and orders conferred in the cathedral,
+  specifically Direz's diaconate. The article gives no ordination date.
+  Gilles Wach, signed postface, pp. 33–34, recalls Obamba's conversation,
+  interest in French literature and wish for pastors who would teach and
+  administer the sacraments. Paris and the conditional terms come from
+  the Italian history, not the postface. The annual dedication to Our Lady
+  and the explanation of the patrons follow the Polish history, *Patroni
+  Instytutu*, paragraphs 2–3.
+- Canon 266 §§1–2 and 268 §2 were also compared with the [Latin text](https://www.vatican.va/archive/cod-iuris-canonici/latin/documents/cic_liberII_la.html).
+  The Italian oblate page, paragraph beginning “Dopo il primo anno,”
+  distinguishes possible stages in formation. Neither the title nor
+  minor orders nor subdiaconate confers clerical status under canon 266.
+  The Syracuse spring assignment notice is prospective. The diocesan
+  statement dated 2 July 2026 confirms direction of the shrine only.
+
+These uses are paraphrases and factual identifiers. Rights in the texts,
+translations and photographs remain with their holders. No page image,
+translation or extract is republished.

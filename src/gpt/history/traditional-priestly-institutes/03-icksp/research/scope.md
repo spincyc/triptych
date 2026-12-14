@@ -9,7 +9,7 @@
 - Genre: repeatable source-first institutional history with bounded canonical, liturgical, and reputation-sensitive modules
 - Principal institutions: Institute of Christ the King Sovereign Priest (ICKSP); Holy See; Pontifical Commission *Ecclesia Dei* (PCED); dioceses receiving ICKSP houses and apostolates; Sister Adorers of the Royal Heart of Jesus Christ Sovereign Priest; Opus Sacerdotale
 - Principal jurisdictions: universal law of the Latin Church; ICKSP proper law; public acts of PCED and the competent curial dicasteries; diocesan acts and agreements in places served
-- Principal geographies: Rome and Genoa; the bounded French passage; Mouila and other works in Gabon; Gricigliano and Florence; representative European and North American apostolates
+- Principal geographies: Rome and Genoa; the French formation house at Moissac; Mouila and other works in Gabon; Gricigliano and Florence; representative European and North American apostolates
 - Principal languages of evidence: English, French, Italian, Latin, Polish
 - Historical terminal date and mutable-status cutoff: 2026-07-17
 
@@ -25,7 +25,7 @@ The governing thesis is that the ICKSP is an independent institutional line, not
 
 - Wach and Mora’s Roman and Genoese formation as institutional memory, paired with the official Vatican record of the 24 June 1979 ordination ceremony.
 - The exact source boundary: John Paul II’s homily and Angelus confirm the ceremony and eighty-eight ordinands but do not name Wach or Mora; their presence is identified by the Institute.
-- The Opus Sacerdotale’s independent 1964 origin, its later association with Wach, and the bounded French bridge without claiming juridical continuity, a precise opening date, or a verified town.
+- The Opus Sacerdotale’s independent 1964 origin, its later association with Wach, and the accounts of the formation house at Moissac by Geoffrey Hull and Brice Meissonnier.
 - The reported diocesan erection at Mouila on 1 September 1990 by Bishop Cyriaque Siméon Obamba, Wach’s reported appointment as vicar general, and continued African mission, with the missing original acts stated.
 - Gricigliano’s emergence as motherhouse and international seminary in the Archdiocese of Florence, the reported assistance of Cardinal Augustin Mayer and reception by Cardinal Silvano Piovanelli, and the missing original Florence instrument.
 - Canonical anatomy under the 1983 Code, particularly canons 266 §2, 578–597 as applied through canon 732, and 731–746.
@@ -43,7 +43,7 @@ The governing thesis is that the ICKSP is an independent institutional line, not
 - Chicago’s 2016 property transfer, general 2022 archdiocesan liturgical policy, public-Mass suspension since 1 August 2022, and later local reception at representative Warren, Oswego, and Tampa works, demonstrating bishop-specific variation rather than a universal exemption or prohibition.
 - The Holy See’s record of the 24 June 2024 papal audience, paired with the ICKSP participant account; no legal effect is inferred.
 - One bounded public-scrutiny section: the 2023 *Le Parisien* claims and Wach’s response; the 2026 former-Sister claims and the Sister superior’s response; the distinction between the women’s association and the male society; and the absence of a checked public Holy See outcome.
-- A claim audit, dated timeline, and references grouped by function.
+- A claim audit in the evidence map, a dated timeline, and references grouped by function.
 - Cross-reference to TPI-01 and TPI-02 only where needed to prevent institutional collapse or duplicated SSPX/FSSP history.
 
 ## Excluded or bounded
@@ -52,7 +52,7 @@ The governing thesis is that the ICKSP is an independent institutional line, not
 - Any claim that shared use of older Roman liturgical books or common former-PCED supervision creates institutional descent or shared proper law.
 - Full biographies of Wach, Mora, Obamba, Siri, Oddi, Mayer, Piovanelli, or every member, bishop, benefactor, or critic.
 - Reconstruction of unpublished formation records, constitutions, directories, chapter acts, personnel files, financial records, property agreements, visitation testimony, or safeguarding files.
-- A definitive date, location, or legal account for the French stage beyond the checked institutional and scholarly evidence; Moissac is retained only as an unverified later lead.
+- A precise opening date, curriculum, agreement or juridical succession at Moissac. Hull supplies the years and Meissonnier places one candidate there.
 - Clauses of the original 1990 Mouila and early Florence acts, neither of which was located.
 - An assumption that all current “clerical oblates” are clerics under canon 266, or that minor orders alone create canonical clerical status.
 - An assumption that the Sister Adorers became a society of apostolic life after 2008. No checked later status-changing act was located.
@@ -90,7 +90,7 @@ The governing thesis is that the ICKSP is an independent institutional line, not
 - N. 182/2008 erects the women *in Associationem fidelium publicam ad experimentum et ad triennium* and approves their constitutions for three years.
 - Canon 732 imports defined institute norms while respecting a society’s nature; it does not turn a society of apostolic life into a religious institute.
 - Canon 733 requires prior written episcopal consent for a house; canon 738 preserves the local ordinary’s authority over public worship, care of souls, and apostolate.
-- Canon 266 §2 is used to explain when a definitively incorporated member of a clerical society becomes incardinated, with the constitutional exception preserved. It is not used to classify every ICKSP oblate as a cleric.
+- Under canon 266 §§1–2 ordination as deacon incardinates an already definitively incorporated member in his clerical society unless its constitutions provide otherwise. Canon 268 §2 concerns a person already a cleric. It is not used to classify every ICKSP oblate as a cleric.
 - Universal liturgical stages: *Summorum Pontificum* (2007), PCED decommissioning (2019), *Traditionis custodes* (2021), the Divine Worship *Responsa* (2021), and the 2023 rescript.
 - N. 181/2008 describes worship according to the then-termed extraordinary form; it does not itself enumerate four 1962 books in the manner of the FSSP acts.
 - No published ICKSP-named universal exemption, faculty, or later papal liturgical act was located through the cutoff.
@@ -117,7 +117,7 @@ This canonical and liturgical module is a study aid, not legal or pastoral advic
 
 - The Vatican’s 1979 pages do not name Wach or Mora; their inclusion is supplied by ICKSP records.
 - No original seminary records from Genoa or Roman study files were checked.
-- No original agreement, house register, or formation plan establishing the exact location or chronology of the French stage was located.
+- Hull and Meissonnier name Moissac. No original agreement, house register or formation plan was located.
 - The exact legal and practical relation between the Opus Sacerdotale and the emerging ICKSP remains incompletely documented.
 - The original 1 September 1990 Mouila erection act and Wach vicar-general appointment were not located.
 - The original early Florence erection, reception, property, or seminary acts were not located.
@@ -168,3 +168,21 @@ This canonical and liturgical module is a study aid, not legal or pastoral advic
 ## Compact-rights-colophon production review — 2026-07-19
 
 The settled 26-page PDF, SHA-256 `13452bf4f13cccda67a9723201a49a0ff3a43cde9aa7d90ce253e38f82be5635`, is the exact repository-reviewed build snapshot. The final log was warning-free; generation metadata, `qpdf` structure, PDF title/page metadata, embedded and subsetted fonts with Unicode maps, and nonempty text extraction passed their gates. Repository production review inspected every physical page; the compact final-page reuse-and-rights colophon is readable, unclipped, non-overlapping, remains with terminal content, and creates no rights-only spill page. The installed PDF is byte-identical to this reviewed build. This reviewed build supersedes every earlier production snapshot. This exact current snapshot has release-specific distribution clearance under the 20 July 2026 dated rights supplement. That operational decision supplies no independent review or ecclesiastical approval.
+
+## Founding narrative and conclusion, 13 December 2026
+
+The revision follows the candidates from Rome and France to the decisions
+that gave the society a home in Gabon and its seminary a home in Tuscany.
+It draws on the Institute’s recollections of the Paris conversation and
+the Martelli bequest. Both are retrospective. The historical and legal
+cutoff remains 17 July 2026. The claim-by-claim comparison is preserved in
+the evidence map and the relevant chapters. The conclusion now asks where
+the priests could serve. The additional sources are paraphrased, with no
+new translation, image or third-party quotation. The old print inspections
+apply only to their recorded editions.
+
+The [independent reading and response](cold-review.md) prompted further
+checks on the formation house at Moissac and one student's earlier
+training at Écône. The seminary's 2015 account distinguishes the society
+in 1990 from its house in 1991. The revision also clarifies the role of
+diaconal ordination and the limits of the Oswego assignment notice.
