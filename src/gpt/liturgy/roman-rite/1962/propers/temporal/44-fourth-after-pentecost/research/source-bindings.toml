@@ -1,72 +1,279 @@
-schema = 1
+schema = 2
 record_type = "bindings"
 document = "liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost"
 
 [[bindings]]
-source_id = "corpus.augustine.de-civitate-dei.bilingual-tracer-2026-07-22"
-role = "lead"
-states = ["cataloged", "acquired"]
-context = "The complete retained Dods 1871 English and Hoffmann CSEL 40 Latin text representations are available for broader examination. This proper guide used one bounded locus as related illumination and did not search or inspect all of City of God."
-source_fingerprint = "sha256:8376e0d2b3fffdf571a534220acf57717808a93bb4bed4c6d4b5cda7f7613148"
-
-[[bindings]]
-source_id = "artifact.augustine.de-civitate-dei.dods-1871.pg45305-body-lf"
-loci = ["19.13"]
-role = "lead"
-states = ["cataloged", "acquired", "searched"]
-context = "A literal raw-line locator search of the exact English volume found the tranquility-of-order definition before chapter inspection. It was a locator for an analogue, not a search for direct commentary on the Collect."
-search_scope = "Exact normalized Dods 1871 volume II artifact, books 14-22 and retained historical matter."
-searched_on = "2026-07-22"
-search_mode = "raw-line-literal-casefold-v1"
-query = "The peace of all things is the tranquillity of order."
-method = "Replayable scripts/source-library physical-line literal search."
-matching_line_count = 1
-source_fingerprint = "sha256:6bd16ca34656e4a17b7967a6b8ce070ebb4fdffa9b8c855088ab3e08e30bf996"
-
-[[bindings]]
-source_id = "artifact.augustine.de-civitate-dei.hoffmann-csel40-1899-1900.csel40-2-tei"
-loci = ["19.13"]
-role = "lead"
-states = ["cataloged", "acquired", "searched"]
-context = "A literal raw-XML-line locator search of the exact Latin volume found the peace definition before chapter and apparatus inspection. The query did not normalize markup or cross physical lines."
-search_scope = "Exact Hoffmann CSEL 40.2 TEI artifact at pinned csel-dev commit 2813e3a52b4206df0324299e5110e5bd0d95cee4."
-searched_on = "2026-07-22"
-search_mode = "raw-line-literal-casefold-v1"
-query = "pax omnium rerum tranquillitas"
-method = "Replayable scripts/source-library physical-line literal search."
-matching_line_count = 1
-source_fingerprint = "sha256:c8c46915ec1d5dd7bf34a4332481bd214a4c8c42aadf62da985ec3fd29224b9a"
-
-[[bindings]]
-source_id = "passage.augustine.de-civitate-dei.dods-1871.19.13"
-loci = ["19.13"]
-role = "analogue"
-states = ["cataloged", "acquired", "inspected"]
-context = "The complete chapter was read for the definition of peace across bodily, rational, domestic, civic, celestial, and universal orders and for the temporal/final distinction. It remains related illumination rather than evidence that Augustine commented on this formulary."
-source_fingerprint = "sha256:2f4dbc9e35831b62c2e7ad725662fe3ee594bf13b56d46d9be499c577c9786c8"
-
-[[bindings]]
-source_id = "passage.augustine.de-civitate-dei.hoffmann-csel40-1899-1900.19.13"
-loci = ["19.13"]
-role = "textual-control"
-states = ["cataloged", "acquired", "inspected"]
-context = "The complete Latin TEI chapter and apparatus were read to control the wording behind the analogue. The key phrase crosses XML lines, and the inspection is not represented as page-image collation or direct commentary on the Collect."
-source_fingerprint = "sha256:43591ddff880bb6f2748e7ee97d63a72f4efb2a2dceac755415629547af7643a"
-
-[[bindings]]
 source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
-loci = ["Fourth Sunday after Pentecost formulary, printed pages 382-383, PDF pages 463-464"]
+loci = ["pp. 382–383, nos. 1472–1481", "p. 293, no. 1082", "p. 216, no. 1015", "RG 9–16, 91, 108–112 and RGMR as listed in context.md"]
 role = "textual-control"
 states = ["cataloged", "acquired", "inspected", "verified"]
-context = "The exact CMAA-hosted facsimile of the 1962 Vatican typical edition is the baseline witness visually collated for the complete appointed formulary."
-verified_on = "2026-07-14"
+context = "Sunday, assigned Preface and Ordo checked against the images. See context.md for the full rubrical loci."
+verified_on = "2026-12-13"
 source_fingerprint = "sha256:489586789f24da05ee18ba23686f134dd71e18c7a91bd4b22190fa922d10dd76"
 
 [[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.benziger-iuxta-typicam-1962.ia-djvu-ocr"
+loci = ["57816–57971", "49729–49785", "43711–43716"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Focused Benziger retrieval. Recognition errors excluded from the text."
+source_fingerprint = "sha256:5c2d162e9079b438862a80692742bb1e85a16c60e9730040aeef4a0275a32144"
+
+[[bindings]]
 source_id = "artifact.catholic-church.missale-romanum.benziger-iuxta-typicam-1962.ia-djvu"
-loci = ["Fourth Sunday after Pentecost formulary, printed pages 376-377, DjVu pages 453-454"]
-role = "analogue"
+loci = ["Benziger pp. 376–377, DjVu 453–454"]
+role = "textual-control"
 states = ["cataloged", "acquired", "inspected", "verified"]
-context = "The exact Internet Archive DjVu of the 1962 Benziger edition was compared as a secondary image witness; its variants and distinct pagination do not control the Vatican typical-edition transcription."
+context = "Secondary image variants preserved from the July collation only."
 verified_on = "2026-07-14"
 source_fingerprint = "sha256:8f68b01f48faa23fbd6fb830e8e7e5008a5e7aec2289ee37506b617d02cd515a"
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missale-romanum-1862-text-f34bc7cf"
+loci = ["48432–48603", "40815–40880"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "Pustet locator only. Damaged text resolved on images."
+source_fingerprint = "sha256:efd4426beabe5385be4e5df4542255c488fe460dee069ab999231255702d5b0f"
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.ia-facsimile-pdf-363d6fc3"
+loci = ["Pustet pp. 322–324, PDF 408R–410L", "PDF 299R", "pp. 251–252, PDF 337R–338L"]
+role = "rights-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Independent Latin antecedent for the Sunday, doxology and Preface."
+verified_on = "2026-12-13"
+source_fingerprint = "sha256:53cf8c027d0647a872a62d51ef6884807380f4b5050ae98f65506b3578ce4fd8"
+
+[[bindings]]
+source_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.internet-archive-facsimile-pdf-6cf3c3d0"
+loci = ["pp. 652–655", "p. 757", "pp. 772–774"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Lasance and Walsh historical English for prayers, adaptations, frames, doxology, dialogue, Preface and Sanctus."
+verified_on = "2026-12-13"
+source_fingerprint = "sha256:376ca4e5db5bd3291c6c11b085c73dafdd1a09a8a7af523652257183cc25d645"
+
+[[bindings]]
+source_id = "artifact.holy-see.acta-apostolicae-sedis.volume-52-1960.vatican-ocr-pdf-c734079d"
+loci = ["AAS 52 (1960), p. 637, nn. 237–238"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Office rule for the Gloria, checked in context stage."
+source_fingerprint = "sha256:81a7d012c7b0dca864e8070cd06bc7377e30c50e4cfd6097ce32d667c7eefa7d"
+
+[[bindings]]
+source_id = "artifact.holy-see.acta-apostolicae-sedis.volume-52-1960.ia-microfilm-issue-pdf-51e41032"
+loci = ["AAS 52 (1960), p. 637, nn. 237–238"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Office rule for the Gloria, checked in context stage."
+source_fingerprint = "sha256:75d50fdf3fc3a5cfb79b1863ee631d4670b0110592b6e87a878ca157cbc5522f"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-21-psalms-578f023d"
+loci = ["Ps.9.1-39", "Ps.12.1-6", "Ps.17.1-51", "Ps.26.1-14", "Ps.78.1-13"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Challoner Scripture and context for the appointments."
+source_fingerprint = "sha256:04b581584ed78f861cef34251b2da71ddc94429cd7228ea8cc6585a2aa4a5a41"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-49-luke-d8269c33"
+loci = ["Luke.1.1-4", "Luke.4.30-44", "Luke.5.1-39"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Challoner Scripture and context for the appointments."
+source_fingerprint = "sha256:b6acab91674d3bbe04726da30c835175a133104d3db53fcf3f8e45b1d5b4ba6e"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-52-romans-4d45c497"
+loci = ["Rom.1.1-7", "Rom.7.21-25", "Rom.8.1-39", "Rom.15.22-33", "Rom.16.1-3", "Rom.16.22"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Challoner Scripture and context for the appointments."
+source_fingerprint = "sha256:1b6036a02c7bcc743d143f4f4e17bb6927cb1f4d8dfff9115aeb3250cf287c64"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-09-1-kings-7f8a0c63"
+loci = ["1Kings.13.1-2", "1Kings.16.13"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "Challoner Kings, traditional Douay numbering, for David and Saul."
+source_fingerprint = "sha256:2625f554ce298f823d5de124e8d5b3ba904cf57387e5ef8276199dd99d6513be"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-10-2-kings-43e91e43"
+loci = ["2Kings.2.4", "2Kings.5.3-5", "2Kings.22.1-3"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "Challoner Kings, traditional Douay numbering, for David and Saul."
+source_fingerprint = "sha256:061272147044e3f69c09a97f95c580308b2ef47bfbb3f353a01b1cbbb345e106"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-50-john-27b8f3ed"
+loci = ["John.21.1-14"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "Second catch used by Augustine."
+source_fingerprint = "sha256:4498ea55e49e3577649969ed0bcf456423b8aec2f9edda55586c37190dfe77a4"
+
+[[bindings]]
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+loci = ["9.6,10", "12.3-6", "17.1-4", "26.1-4", "78.12-13"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "Augustine, Expositions. Vulgate psalm followed by section. For CCEL headings, including the second XII, see scope.md."
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+
+[[bindings]]
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+loci = ["Ps 9 nn. 4, 8–9", "Ps 12 nn. 4–5", "Ps 17 nn. 1–2", "Ps 26 nn. 1–3", "Ps 78 nn. 1, 8–10"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "Bellarmine on the five psalms. See scope.md for exact commentary lines and verse offsets."
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-11.ccel-web-2026-09-17.ccel-text-8bdb50c6"
+loci = ["Homily 14 on Romans, Rom 8:19–24, lines 40496–40678"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "Chrysostom on bondage, hope and adoption."
+source_fingerprint = "sha256:7d98baa780dd6a78202b5e9f7bd92f641eae103c1a9e2deb89f324578bc47cab"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.super-romanos.2026-12-03-corpus-thomisticum.chapters-5-11-1e03c508"
+loci = ["8.l4", "8.l5"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "Aquinas in Latin on the range of creature and firstfruits, [86202–86203]."
+source_fingerprint = "sha256:b1f6cdbe42669cf9c67fce994f23f8adf7043ae13032845cac96b53266e4beda"
+
+[[bindings]]
+source_id = "artifact.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.cyril-on-luke-02-sermons-12-25-01eecdb0"
+loci = ["On Luke, notes on 5:2, 4, 8, pp. 73–74"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "Cyril on the fishermen, sign, assistance and reverence."
+source_fingerprint = "sha256:d35ef345afed6bdb64afe438a359fb7bcbe17cc9091bbe0f2d65a765bd149bf9"
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-7.ccel-web-2026-09-17.ccel-text-266502c9"
+loci = ["Tractate 122.7 on John, lines 36385–36452"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "Augustine directly compares Luke 5 to the second catch while expounding John 21. Preserve the native John locus."
+source_fingerprint = "sha256:10294711891b3ca7163bf578e02d0a027dbd110257bdaf2fb0b89b65ffe858de"
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-3.ccel-web-2026-12-03.ccel-text-cc8d3ff7"
+loci = ["On the Trinity I.4.7, lines 1279–1308"]
+role = "analogue"
+states = ["cataloged", "acquired", "inspected"]
+context = "Augustine on unity, equality and inseparable work. Doctrinal comparison for the Preface."
+source_fingerprint = "sha256:67bf0b1398ebca27b986caf15bf78baef58a2efac660eff81738b597570aa6d9"
+
+[[bindings]]
+source_id = "artifact.ildefonso-schuster.the-sacramentary.burns-oates-washbourne-english-1927.ia-scan-volume-3-410f6d11"
+loci = ["The Sacramentary III, pp. 95–99, PDF 111–115"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "Direct commentary on the older Sunday with the same ten printed elements. Does not expound the assigned Preface."
+source_fingerprint = "sha256:765e56515c01f4983b213615c6241c91fdb853e38d082a70ca61373369b43f6c"
+
+[[bindings]]
+source_id = "artifact.holy-see.acta-apostolicae-sedis.volume-4-1912.internet-archive-vatican-ocr-pdf-e071e825"
+loci = ["AAS 4 (1912), p. 464, VI–VII"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Luke before Acts and the end of the imprisonment in the 1912 responsa."
+source_fingerprint = "sha256:46757a7e52dba390f8e3054e0da5c2896688d183110222ffb1102f4dcf687721"
+
+[[bindings]]
+source_id = "artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03731a-f5f96f04-article-text"
+loci = ["Biblical Chronology on the Nativity, 7 BC"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "Historical Catholic Encyclopedia article for the named chronology question."
+source_fingerprint = "sha256:f8dd64daaeb2a33bcb9843f89a3b9572d7dda801f56a3c8092c534c536cc7eed"
+
+[[bindings]]
+source_id = "artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03738a-5eb03e5b-article-text"
+loci = ["General Chronology on the Nativity, Rome 750 and 3 BC"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "Historical Catholic Encyclopedia article for the named chronology question."
+source_fingerprint = "sha256:f05c8e31ca06decdffb3ed7f5260eb25a1908d50ba9984368d7937e7044f6edf"
+
+[[bindings]]
+source_id = "artifact.catholic-encyclopedia.volume-4.new-york-1908.newadvent-04642b-f1c0bed3-article-text"
+loci = ["King David, opening paragraph (line 3), usual chronology and later estimates", "lines 11 and 13, death of Saul and David’s accession at Hebron"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "Corbett gives 1055–1015 BC as the usual chronology of David’s reign and reports estimates thirty to fifty years later. His account places Saul’s death before David’s accession at Hebron."
+source_fingerprint = "sha256:f6d97140146a6cb3adcbb583db08c82f18a5f42f59b85e884f8feabb8380640d"
+
+[[bindings]]
+source_id = "artifact.catholic-encyclopedia.volume-12.new-york-1911.newadvent-12533a-cb9d9a25-article-text"
+loci = ["Psalms, titles and David’s persecution by Saul, line 80", "Messianic interpretation, line 303"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "Drum associates Ps 17 (Hebrew 18) with Saul’s persecution of David and includes the psalm among prophecies of the Messiah’s coming and kingdom."
+source_fingerprint = "sha256:fb390d86dc25dc07c596f9fc077086505507490f09a054b5a5c25ff17ab4c7f7"
+
+[[bindings]]
+source_id = "artifact.catholic-encyclopedia.volume-5.new-york-1909.newadvent-05485a-66d722ae-article-text"
+loci = ["Epistle to the Ephesians, reference to Romans in 58"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "Historical Catholic Encyclopedia article for the named chronology question."
+source_fingerprint = "sha256:1f1fff0c74949e159b7c41798a891333e64322a070bdbc6ded225800858f1456"
+
+[[bindings]]
+source_id = "artifact.catholic-encyclopedia.volume-11.new-york-1911.newadvent-11567b-bff0dda8-article-text"
+loci = ["St. Paul, chronological table and Romans in 57"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "Historical Catholic Encyclopedia article for the named chronology question."
+source_fingerprint = "sha256:83263e9b6b864dbc2776538285f276ac7740d8e39098d077148ce421ca998f4f"
+
+[[bindings]]
+source_id = "artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c-article-text"
+loci = ["The New Testament, chronology of writings and Luke about 70"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "Historical Catholic Encyclopedia article for the named chronology question."
+source_fingerprint = "sha256:0a5a9e3b92db7d3a9953343ff8b1a04ec7baa2a01adbf31eadc28dc4e8f410d4"
+
+[[bindings]]
+source_id = "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-13-usccb-web.psalms-introduction-eff6920a"
+loci = ["NABRE introduction to Psalms, paragraph on superscriptions and date"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "Current check of the dating limit. The engine retains its own earlier citation."
+source_fingerprint = "sha256:98b60061e2a932cbd0a71ac849f2b1bea77b56e57b8d2e5af595798135c87361"
+
+[[bindings]]
+source_id = "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-13-usccb-web.psalms-introduction-58efe4f3"
+loci = ["NABRE introduction to Psalms, paragraph on superscriptions and date"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "Current check of the dating limit. The engine retains its own earlier citation."
+source_fingerprint = "sha256:9bf5bc7f8ab440d085f8d887d73435c42840f72f82d3596ff8801230ba40eb04"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+loci = ["Ps.9.5", "Ps.9.9-10", "Ps.12.3-6", "Ps.17.1-4", "Ps.26.1-4", "Ps.78.1", "Ps.78.8-10"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "Matched the lemmata in the two Psalm commentaries against the Clementine verses, including titles."
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-28-jeremias-b95e824b"
+loci = ["Jer.16.16"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "Cyril explains the prophet’s fishers and hunters in his note on Luke 5:2. This additional link concerns his exposition alone."
+source_fingerprint = "sha256:c98fbf3b45d0574987077decf419c93dd9b50901a4a298cd7df79eb64a54cdbe"

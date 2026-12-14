@@ -199,9 +199,24 @@ cover local browser layouts at 390 and 1280 pixels. They include the
 results of comparing the conversions with the source and opening the
 twenty-four Latin answer sections.
 
-The Fourth Sunday research and source registration are underway. The three
-Sunday readers, shared checks and index remain open. No deployment or
-print release is part of this request.
+The Fourth Sunday after Pentecost research covers eleven appointments,
+34 witnesses and 45 dispositions. The third independent reading accepted
+the research after corrections to the accounts of the passages and the
+attribution of four psalms. The reference era of David is distinct from
+the occasion or composition of a psalm. The reusable witnesses and
+chronology changes are in `f791bdf617`. Replaying the sources uncovered
+reversed record order on cache hits. The repair in `2ee570f3dc` passed
+68 library tests, 32 reader tests and a strict replay of all 860 files.
+The chronology changes passed 45 tests.
+
+The shared chronology also changes the live annotations of GPT 41, 43,
+45 and 48 and Claude 48 in the 1962 temporal cycle. All five conversions
+passed. A separate content check requested a `proper-components.toml`
+in each of these older guides. None of the five had that manifest at
+`a450480501`. Their individual sources remain unchanged.
+
+The three Sunday readers, shared checks and index remain open. No
+deployment or print release is part of this request.
 
 ## GPT Advent propers and Christmas editorial review, 12 December 2026
 
