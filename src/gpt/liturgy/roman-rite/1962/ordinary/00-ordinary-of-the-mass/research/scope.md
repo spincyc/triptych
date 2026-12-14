@@ -17,7 +17,7 @@ The revised exposition follows natural textual and ritual movements rather than 
 
 ## Publication order
 
-After title and contents, the publication begins with its governing theological thesis and usable map of the received action, then follows the movements and whole-order synthesis. The terminal **Scope, Edition, and Qualifications** appendix owns the complete object boundary, exact edition and language, forms of celebration, editorial numbering and `O00` status, historical range, source classes, method, current-law exclusion, translation and rights controls, and review limits. The development history and adjacent Leonine-prayer history follow that apparatus, then references and generation metadata. A rubrical condition or historical uncertainty that changes one movement remains beside that movement.
+After title and contents, the publication begins with the priest’s return to the lowest step and a map of the Mass, then follows the movements and whole-order synthesis. The terminal **Scope, Edition, and Qualifications** appendix owns the complete object boundary, exact edition and language, forms of celebration, editorial numbering, historical range, source classes, method, current-law exclusion, translation and rights controls, and review limits. The development history and adjacent Leonine-prayer history follow that apparatus, then references and generation metadata. A rubrical condition or historical uncertainty that changes one movement remains beside that movement.
 
 ## Source roles
 
@@ -85,3 +85,9 @@ boundaries. This exact edition is ready for rebaselining.
 
 The new Catechism 1322--1323 records add no leaf-specific evidence and change
 no consequential claim. Both candidates support no material change.
+
+## Entrance and opening revision on 13 December 2026
+
+The revised opening, outline and entrance follow the ministers' actions and the sounds heard in church. Later passages take up the books and vessels introduced at the entrance. The additional checks and their limits are recorded in the source audit and unit source matrix. The earlier production reviews and distribution clearances apply only to the artifacts they identify.
+
+The independent blind comparison and whole-work findings, their disposition and the limits of the subsequent source checks are in [cold-review.md](cold-review.md). The Holy Thursday and Easter Vigil rites are discussed only at points that change the usual order. The examples from these Masses and Corpus Christi describe the function of the propers.

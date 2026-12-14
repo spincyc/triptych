@@ -7,14 +7,14 @@ type = "liturgy-reference-v1"
 
 [document.main]
 pdftitle = 'The Ordinary and Order of the Mass'
-pdfsubject = 'A movement-by-movement, source-critical mystagogy of the stable texts and ritual sequence in the 1962 Roman Order of Mass, with the post-Mass Leonine prayers'
+pdfsubject = 'The prayers and ceremonies of the 1962 Roman Missal, with the Leonine prayers after Low Mass'
 closing = "footnotesize"
 title = 'The Ordinary and Order of the Mass'
 subtitle = 'A mystagogy of the 1962 Roman Order'
-title-detail = 'Each movement interpreted according to its own text, action, voice, and history'
-title-notice = 'Catalog preface O00: the stable framework studied before the variable propers. See the appendices for edition, method, provenance, and use qualifications.'
+title-detail = 'The prayers and ceremonies of Low Mass, sung Mass and Solemn Mass'
+title-notice = 'With a history of the Leonine prayers after Low Mass'
 body = [
-  { source = 'sections/00-scope-thesis', roles = ['scope-appendix'] },
+  { source = 'sections/00-scope-thesis', roles = ['exposition', 'scope-appendix'] },
   'sections/05-structural-map',
   'sections/20-entrance',
   'sections/30-word',
