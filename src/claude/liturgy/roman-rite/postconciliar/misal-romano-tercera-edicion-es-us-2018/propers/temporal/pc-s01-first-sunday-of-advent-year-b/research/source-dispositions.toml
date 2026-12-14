@@ -1,0 +1,1101 @@
+schema = 1
+contract = "proper-study-source-dispositions-v1"
+document = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b"
+numbering = "vulgate"
+
+# Reusable-source handoff written on 2026-12-12 by the source-registration stage
+# (iteration 0) of proper-study run a376c3d1b764965d, and extended on
+# 2026-12-13 (iteration 1) for bindings 61-76 and the changed binding 20. The
+# research stage (iteration 2) added the rows for bindings 77-81, the five
+# Jerome PL 24 passages it bound, on 2026-12-13; the source-registration
+# stage (iteration 2) checked and confirmed them the same day. One or more rows per
+# binding of research/source-bindings.toml, in binding order. Admitted rows
+# name existing verified passages under their bound witness; the canonical
+# edges in src/sources/commentary/fragment-loci own their extents. Deferred
+# and rejected rows keep the candidate in the queue with its missing
+# criteria. Scripture extents use Vulgate numbering (the Leccionario's
+# Is 63, 19b is Vulgate 64:1). No disposition grants reproduction rights.
+
+[[sources]]
+id = "torres-amat-isaias-63-64"
+binding_index = 1
+binding_sha256 = "a2e487acb434f69b441ac4da47c04a20b24a7b9c12b2dabee4cf139c5101136d"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-27-isaias-9713dff8"
+source_fingerprint = "sha256:b81e6cd426c20e59fcea120154be288e57ae38cfe63ca3acad7419ce9da48461"
+locus = "Isaias 63:15-64:9 (Torres Amat, Vulgate division)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Public-domain Spanish study text of the first reading, read for wording and division; Scripture, not commentary on it."
+
+[[sources]]
+id = "torres-amat-salmos-24-79-84"
+binding_index = 2
+binding_sha256 = "eb259644cbbf6834520547d378cc783f162e94e42b1b8183b3ba120dc06db622"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
+source_fingerprint = "sha256:27b466bd733b9a016c2d61a5897a0a18f39c92095f65b024ebff4b2206e749e0"
+locus = "Salmos 24:1-3; 79:1-4, 15-20; 84:8, 13 (Torres Amat)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Study text of the antiphons, psalm and acclamation; Scripture, not commentary."
+
+[[sources]]
+id = "torres-amat-1-corintios-1-3-9"
+binding_index = 3
+binding_sha256 = "e740a41230b2b36282eb6acb0898ae98857907df30ab82999a4a17657be634e0"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-53-1-corintios-b8295cde"
+source_fingerprint = "sha256:11d31a79ef79a43c77e201be7efd5bdc0d22efd94f060891232993c79330ce88"
+locus = "1 Corintios 1:3-9 (Torres Amat)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Study text of the second reading; Scripture, not commentary."
+
+[[sources]]
+id = "torres-amat-marcos-13-32-37"
+binding_index = 4
+binding_sha256 = "280cfc02003c047684e8dfe34558500df3f62ca5f51db9c49323b549f22e7cda"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-48-marcos-2985cc80"
+source_fingerprint = "sha256:9ffa69f2f18a74670cb12340352de5de493c3b742f4897d8d8e0128af0029a2f"
+locus = "Marcos 13:32-37 (Torres Amat)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Study text of the Gospel and the verse before it; Scripture, not commentary."
+
+[[sources]]
+id = "torres-amat-scan-collation"
+binding_index = 5
+binding_sha256 = "e136c18fc9cd65db68b72cb84318fe9c3bba267db0c2c7bd5d6a1d730b77cd2f"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-collation-6fcf70b4"
+source_fingerprint = "sha256:f1362b5de25da338b996be18f102dee062fe333fe77a222c6282a5521ad6febc"
+locus = "Collation rows for Is 63:15-64:12, Ps 79, 1 Cor 1:3-9, Mark 13:33-37"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Repository collation table of the Torres Amat transcription against its scan; a textual control."
+
+[[sources]]
+id = "torres-amat-scan-correction-ps-79-15"
+binding_index = 6
+binding_sha256 = "6cfb80add4bbc8ad5d72ca153d5be7101e0758e277ac8572a1503fa9e31ac3a9"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-corrections-713b360d"
+source_fingerprint = "sha256:79142ff1e415cd29c40db41431a314fa78167a7196522269a49bcec7ea69e928"
+locus = "Correction row for Ps 79:15"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Repository correction table for the Torres Amat transcription; a textual control."
+
+[[sources]]
+id = "torres-amat-verse-aliases"
+binding_index = 7
+binding_sha256 = "dda9dfb82e623c95186b10fc31fb7ac85bb6c4d767af73334ceef1473dd20fc8"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-aliases-fb680fb9"
+source_fingerprint = "sha256:b43f826c3837619de09c2c1058722602a1bec44c4e404fcf0182696e06e782f2"
+locus = "Alias rows for Is 63-64, Ps 24, 79, 84"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Repository versification alias table; a textual control."
+
+[[sources]]
+id = "clementine-isaias-63-64"
+binding_index = 8
+binding_sha256 = "cd0ad9463b81f95a8b047215de0859aa1ad0ae43beff03bfe0cd50a7aebe5d91"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-27-isaias-0eb1c68d"
+source_fingerprint = "sha256:c8ebe298666fd689c0132d046e7f8fa2dfd6c20878929f328179eceec44e8ef5"
+locus = "Isaias 63:16-64:8 (Clementine Vulgate)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Vulgate text and division behind Torres Amat and the Fathers' lemmata; Scripture, not commentary."
+
+[[sources]]
+id = "clementine-psalmi-24-79-84"
+binding_index = 9
+binding_sha256 = "8fb15792148b14c6138fab972a9a056fa5e831af3ea920c23a2f08f7a2530e89"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+locus = "Psalmi 24:1-3; 79:4, 15-18; 84:8, 13 (Clementine Vulgate)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Comparison text for the antiphons, response and acclamation; Scripture, not commentary."
+
+[[sources]]
+id = "clementine-1-corinthios-1-3-9"
+binding_index = 10
+binding_sha256 = "3a6ff57cb850cea51d1d15a7335ad25847e09762d925487e9b7dba48f98fcea7"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-53-1-corinthians-82f86d50"
+source_fingerprint = "sha256:c82beb331c7ee02b49e217eb826eb024d8c87614af17bbb662f8374cd5880b74"
+locus = "1 Corinthios 1:3-9 (Clementine Vulgate)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Vulgate of the second reading as Aquinas comments it; Scripture, not commentary."
+
+[[sources]]
+id = "clementine-marcus-13-32-37"
+binding_index = 11
+binding_sha256 = "d3cb9d2531ebc6382987c92136964c648f03f6abc8024e4524f61fd68d37e9e8"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-48-mark-ab7b8b95"
+source_fingerprint = "sha256:b735f8e604c3e75982f2a5b38d3f9340c60bf3764ae851e54be2a26cc50846fe"
+locus = "Marcus 13:32-37 (Clementine Vulgate)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Vulgate of the Gospel as Bede comments it; Scripture, not commentary."
+
+[[sources]]
+id = "nova-vulgata-isaiae-63-64"
+binding_index = 12
+binding_sha256 = "7aec19f3471e0477a896f32fe272b97107dbf438db6e58967317c6ee90a8a5e0"
+source_id = "artifact.catholic-church.nova-vulgata.vatican-official-web.liber-isaiae-9c9c78c4"
+source_fingerprint = "sha256:7474801b08df997852f5b4e259bb9bde5ca768542176bebac839ced9b61c78bc"
+locus = "Liber Isaiae 63:15-64:11 (Nova Vulgata)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Ordo's Latin of the first reading; Scripture, not commentary."
+
+[[sources]]
+id = "nova-vulgata-psalmi-24-79-84"
+binding_index = 13
+binding_sha256 = "362d4c9cc038c76cb15d5f1790e9c87bff4ecefd2ef3b615e63803fe0661044a"
+source_id = "artifact.catholic-church.nova-vulgata.vatican-official-web.liber-psalmorum-e508ed1c"
+source_fingerprint = "sha256:d7b77bb9bb036a5e365322b04439dbc2bd2d4f737ac7ed0a2e892a0533a3f8e9"
+locus = "Psalmi 25(24), 80(79), 85(84) (Nova Vulgata)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Latin of the antiphons and psalm in the typical edition's psalter; Scripture, not commentary."
+
+[[sources]]
+id = "missale-romanum-2002-advent-1"
+binding_index = 14
+binding_sha256 = "7b082e055d94ed208d7810bf1c97f3d4e977b55561ff985a2b856a1959fadfca"
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.secondary-digital-pdf-0b458944"
+source_fingerprint = "sha256:1cb25c1744f5977f70958c52c1b0cd3ee4aa100bdf216e36ae0da42b092fbce4"
+locus = "Missale Romanum 2002, pp. 64-65, 67-68, 70-71, 80, 82-83, 311, 370; PDF pp. 390, 399, 403, 406, 410"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Typical edition of the formulary, Preface, blessing, norms and rubrics; an official liturgical control, not Scripture commentary."
+
+[[sources]]
+id = "ordo-lectionum-1981-no-2"
+binding_index = 15
+binding_sha256 = "686b6f0dea03c7fb464dbd128483d67e67d0f36e364b59d27a07501dc4c0bbc2"
+source_id = "artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e"
+source_fingerprint = "sha256:2296f2ff27bc0f11a41b7dcd2fdc09291f317bb57991d7e0dad0c08f7e7d206e"
+locus = "Ordo lectionum Missae 1981, Praenotanda nos. 67, 93, 119, 123; no. 2; nos. 173-174"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Typical edition of the Lectionary order; an official liturgical control."
+
+[[sources]]
+id = "usccb-calendar-2026-11-29"
+binding_index = 16
+binding_sha256 = "6b0c6edfae52bf832832bf5d9efa5a44fc074768ab12bd0fc3f51e58bb41e449"
+source_id = "artifact.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2026.usccb-pdf-4bd9add0"
+source_fingerprint = "sha256:6b03a6d576295053daafb5d76c438d24b48393994e5795a1b2aad2a8dd0340c0"
+locus = "USCCB liturgical calendar 2026, 29 November"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "National calendar for the day and its readings citation; an official control."
+
+[[sources]]
+id = "usccb-calendar-2027-spanish-appendix"
+binding_index = 17
+binding_sha256 = "d88eba1cfa2e6de43ce1daaca711ed495c391d52867879322e2be47a31d7bc93"
+source_id = "artifact.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2027.usccb-pdf-d7997b57"
+source_fingerprint = "sha256:5968dc15a47039738f00ffdf0b412a94d165d0de22650fbe8bbf4327f4490fdc"
+locus = "USCCB liturgical calendar 2027, p. 11 and Spanish appendix p. 51 note 1"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "National calendar and its Spanish appendix; an official control."
+
+[[sources]]
+id = "usccb-calendar-2027-titulos-adviento"
+binding_index = 18
+binding_sha256 = "9de0c02f8c1a7a6a9d451a7fbc4149af35a8b862717f6eaff00d0c6798c0d354"
+source_id = "passage.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2027.titulos-liturgicos-tiempo-de-adviento"
+source_fingerprint = "sha256:ffb74322f9a66c45028d2d4b77b0afe9ae2a3843f13b887c2143b4a79fde0a2c"
+locus = "titulos-liturgicos-tiempo-de-adviento"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Spanish liturgical title of the day; an official control."
+
+[[sources]]
+id = "notitiae-44-2008-variations"
+binding_index = 19
+binding_sha256 = "44bb11d246c5d549cb5482584cc69a4c16d4f2738d72a5764fd496ecbad7c6b6"
+source_id = "artifact.holy-see.notitiae.volume-44-numbers-503-504-2008.official-pdf-74c8d174"
+source_fingerprint = "sha256:7aef8dc5b395801039529b65229dbc9b4cbe2dbf48ebf23452814b18af135031"
+locus = "Notitiae 44 (2008), PDF p. 51 (printed p. 369)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The 2008 list of variations in the Missal; an official control."
+
+[[sources]]
+id = "jerome-in-isaiam-xvii-wikitext-is-63-17-64-8"
+binding_index = 20
+binding_sha256 = "7a020b0b44444832fba2e4b6051a89698ca63ff42c98a22194555d506e5b578e"
+source_id = "artifact.jerome.commentarii-in-isaiam.2026-12-02-wikisource-migne.book-17-wikitext-e75c7efe"
+source_fingerprint = "sha256:daa991da1257434b65fb295d53f190ed8dffc3d4a2e6930d3149a1ed7937c973"
+locus = "Commentarii in Isaiam XVII, lemma (Vers. 18, 19.) on Is 63:17-19 and the comments on Is 64:1-8, Vallarsi pp. 756-765 (tracked Latin Wikisource book XVII)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Read in the tracked, licensed Latin for every Jerome locus the study renders (God not the cause of error; Convertere ... sive converte nos, with no psalm cited, pp. 757-758; the cry and Descendisti, the lemma opening on p. 758 and the sentences quoted on pp. 759-760; ordo praeposterus; the face clause of Ps 79:4 at 64:7, p. 764; desperandum est, p. 765). No passage record under this Wikisource controller holds these comments, and the excerpt bounds within book XVII were not fixed. The comments are held at L3 in the bound and admitted Sophia Scriptura PL 24 passages 17-63-18, 17-64-1, 17-64-4, 17-64-6, 17-64-7 and 17-64-8 (rows jerome-in-isaiam-sophia-17-63-18, -17-64-1, -17-64-4, -17-64-6, -17-64-7 and -17-64-8); all but 17-64-4, which is read as support and not quoted, hold the sentences rendered. This row keeps the Wikisource excerpt in the queue rather than substituting another controller."
+missing_criteria = ["passage-record", "natural-excerpt-boundary"]
+scripture_extents = [
+  { token = "Is", first_chapter = 63, first_verse = 17, last_chapter = 63, last_verse = 19 },
+  { token = "Is", first_chapter = 64, first_verse = 1, last_chapter = 64, last_verse = 8 },
+]
+
+[[sources]]
+id = "jerome-in-isaiam-sophia-17-64-1"
+binding_index = 21
+binding_sha256 = "ae81eca083777f0b1d63c083535ead7d0ad157841f89756f4fb58c8c0b1bca18"
+source_id = "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.17-64-1"
+source_fingerprint = "sha256:b299631121063db0af7de4ed4ce12bd5e9551c8990f57b3f8f08084a0ba7c3ab"
+locus = "Commentarii in Isaiam 17.64.1 (on Vulgate Is 64:1-3)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Existing verified passage with its canonical edge, read here as a cross-check of the Wikisource Latin; not quoted."
+passage_ids = [
+  "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.17-64-1",
+]
+
+[[sources]]
+id = "jerome-in-isaiam-sophia-17-63-15"
+binding_index = 22
+binding_sha256 = "499adf71d53871fac776a041073624d60e847cd2ed69b11beb7a038b9cff8f37"
+source_id = "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.17-63-15"
+source_fingerprint = "sha256:7cd05342c230bb3e2747ba1a09d019589364360aaa9e6cd1363775b77b3d5e54"
+locus = "Commentarii in Isaiam 17.63.15 (on Is 63:15-16)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Existing verified passage with its canonical edge, read as the lead into Jerome on 63:17; not quoted."
+passage_ids = [
+  "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.17-63-15",
+]
+
+[[sources]]
+id = "aquinas-super-isaiam-c-63-64"
+binding_index = 23
+binding_sha256 = "995ec6a37a77e02a15c11821a8541714527cdbf9e3de5d6505237e256f2e9f56"
+source_id = "artifact.thomas-aquinas.expositio-super-isaiam-ad-litteram.2026-11-23-corpus-thomisticum.chapters-50-66-5300798b"
+source_fingerprint = "sha256:22ba450dad5ea54b90bfd0503a3ab4661fc400d960caa9a3b87d84eef6935289"
+locus = "Expositio super Isaiam ad litteram, c. 63 [85023] and c. 64 [85024] (Corpus Thomisticum)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Read whole in the restricted Corpus Thomisticum delivery, refetched and hash-matched (permittendo; convertere with Ps 89 and Lam 5:21; the senses of dirumperes and descendisti; praeposterus ordo). Each chapter is one paragraph in this delivery, so the natural excerpt is not fixed; the only held witness is restricted with unresolved rights, and no passage record holds it."
+missing_criteria = ["publishable-controller", "tracked-text-controller", "passage-record", "natural-excerpt-boundary"]
+scripture_extents = [
+  { token = "Is", first_chapter = 63, first_verse = 1, last_chapter = 64, last_verse = 12 },
+]
+
+[[sources]]
+id = "augustine-en-ps-79-1-4-latin-part-8"
+binding_index = 24
+binding_sha256 = "6209f0b86a09618c39bbb779ebd43b93ecbe01f5c6ceefd76c68af1fad935bef"
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.wikisource-part-8-latin-text"
+source_fingerprint = "sha256:16b6bd931cc8d47c8c4027712cd065055300b817e371a88ac4d44029bc704d4e"
+locus = "Enarrationes in Psalmos 79.1-4 (tracked Latin, part 8)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The four verified passages of §§1-4 are controlled by this tracked Latin and carry canonical edges (Ps 79:1, 79:2, 79:3, 79:4). Latin control of the BAC Spanish of §§1-4."
+passage_ids = [
+  "passage.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.79.1",
+  "passage.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.79.2",
+  "passage.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.79.3",
+  "passage.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.79.4",
+]
+
+[[sources]]
+id = "augustine-en-ps-79-12-14-latin-part-8"
+binding_index = 24
+binding_sha256 = "6209f0b86a09618c39bbb779ebd43b93ecbe01f5c6ceefd76c68af1fad935bef"
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.wikisource-part-8-latin-text"
+source_fingerprint = "sha256:16b6bd931cc8d47c8c4027712cd065055300b817e371a88ac4d44029bc704d4e"
+locus = "Enarrationes in Psalmos 79.12 (vers. 15, 16) and 79.14 (vers. 18-20), tracked Latin, part 8, line 15"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Read in the tracked Latin (the son of man as Christ; Vivificabis nos). Each section is headed by its verse numbers, which fix the candidate extents, but no passage record holds §12 or §14."
+missing_criteria = ["passage-record"]
+scripture_extents = [
+  { token = "Ps", first_chapter = 79, first_verse = 15, last_chapter = 79, last_verse = 16 },
+  { token = "Ps", first_chapter = 79, first_verse = 18, last_chapter = 79, last_verse = 20 },
+]
+
+[[sources]]
+id = "augustine-en-ps-79-1"
+binding_index = 25
+binding_sha256 = "f0f83845712ded9f7b4385f3e4d64eff8a7c21657ea81159aa2ba714cc0f19bc"
+source_id = "passage.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.79.1"
+source_fingerprint = "sha256:b9c98fb5d67d026c3e404ebf09c6721251d6bbd4b154717305568cff06fc0a54"
+locus = "Enarrationes in Psalmos 79.1"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Existing verified passage with its canonical edge (Ps 79:1)."
+passage_ids = [
+  "passage.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.79.1",
+]
+
+[[sources]]
+id = "augustine-en-ps-79-2"
+binding_index = 26
+binding_sha256 = "e459f763138edd96bf268ae31bbf4518274f94a7761cbc6b7db6c5dd84400a3d"
+source_id = "passage.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.79.2"
+source_fingerprint = "sha256:079e52e8318dbe49e2f4dacffeaf5725285650ab5a714bb624d2717a825f6964"
+locus = "Enarrationes in Psalmos 79.2"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Existing verified passage with its canonical edge (Ps 79:2)."
+passage_ids = [
+  "passage.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.79.2",
+]
+
+[[sources]]
+id = "augustine-en-ps-79-3"
+binding_index = 27
+binding_sha256 = "140fa627c78657652649ceb27e4f4c07f15c2fb2b41d5526e5681f8e8ce346ad"
+source_id = "passage.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.79.3"
+source_fingerprint = "sha256:ba08a6c80e00263dcb8780bae4c990154b02f43f2494cafef65d53ced1651684"
+locus = "Enarrationes in Psalmos 79.3"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Existing verified passage with its canonical edge (Ps 79:3)."
+passage_ids = [
+  "passage.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.79.3",
+]
+
+[[sources]]
+id = "augustine-en-ps-79-4"
+binding_index = 28
+binding_sha256 = "f6dd721ca717d28411e9b41b791855a02ed10b76a7594065d866671fa85673f5"
+source_id = "passage.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.79.4"
+source_fingerprint = "sha256:d3af79c769f12df5ada3cadef90b350543dc7375ad533478fa2388a5ffc0a884"
+locus = "Enarrationes in Psalmos 79.4"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Existing verified passage with its canonical edge (Ps 79:4)."
+passage_ids = [
+  "passage.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.79.4",
+]
+
+[[sources]]
+id = "augustine-en-ps-84-9-latin"
+binding_index = 29
+binding_sha256 = "c336663c495c7f5f430a36d851556f9291a9aee6ef9e0f32a362a28e0807b576"
+source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-9"
+source_fingerprint = "sha256:25636de5bca634bcc0985b00cfd47c09b6edc0d951ab6aa27198c5a399fa8824"
+locus = "Enarrationes in Psalmos 84.9"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Existing verified passage with its canonical edge (Ps 84:8, the acclamation verse)."
+passage_ids = [
+  "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-9",
+]
+
+[[sources]]
+id = "augustine-en-ps-84-15-latin"
+binding_index = 30
+binding_sha256 = "6e02f846f2d762082e10f05073ceb5709c23704c79b531182098dbb5cf77edc3"
+source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-15"
+source_fingerprint = "sha256:c71cd7f717bac744593687d9a7cef338269def172287e4db276e68e3e3d20ee0"
+locus = "Enarrationes in Psalmos 84.15"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Existing verified passage with its canonical edge (Ps 84:13, the Communion antiphon)."
+passage_ids = [
+  "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-15",
+]
+
+[[sources]]
+id = "augustine-en-ps-84-16-latin"
+binding_index = 31
+binding_sha256 = "3a8517467c51bae783e961a966f3ad53b427141a4f53486a0fedb5a10808a749"
+source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-16"
+source_fingerprint = "sha256:49d085a0e6b043d8436604d6d4d13b7f676c05f56a39a5861c0e5feff7e495a0"
+locus = "Enarrationes in Psalmos 84.16"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Existing verified passage with its canonical edge (Ps 84:14); support only."
+passage_ids = [
+  "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-16",
+]
+
+[[sources]]
+id = "augustine-en-ps-24-augustinus-it-latin-lead"
+binding_index = 32
+binding_sha256 = "e8a59ac13a47d443729e1cc61e2995b5883445c07498932de289dd033ac8d817"
+source_id = "artifact.augustine.enarrationes-in-psalmos.latin-augustinus-it-web-2026-09-05.augustinus-it-ps024-614fe703"
+locus = "Enarrationes in Psalmos 24.1-3 (augustinus.it Latin)"
+relationship = "lead"
+disposition = "lead"
+reason = "Registered remote state not read: its server answered the refetch with an HTTP 999 error page. Whether its bytes still match is unknown. The Latin of this enarratio was read in Wikisource part 3 instead."
+
+[[sources]]
+id = "jerome-in-matthaeum-iv-11"
+binding_index = 33
+binding_sha256 = "61f0d719b89de479b51d2dadcf94f3578c25913bfa5278107084eae6966839a1"
+source_id = "passage.jerome.commentariorum-in-evangelium-matthaei.2026-sophia-scriptura-pl26-latin.liber-4-11"
+source_fingerprint = "sha256:4ed3849cd0ad1ac53e9903d59d78dcce212f402a4ea93662cffb93788f87932a"
+locus = "Commentarii in Matthaeum IV, unit 4.11 (on Matt 24:32-36)"
+relationship = "analogue"
+disposition = "admitted"
+reason = "Existing verified passage with its canonical edge (Matt 24:32-36), the Matthean parallel of Mark 13:32; anchored to the verses Jerome expounds."
+passage_ids = [
+  "passage.jerome.commentariorum-in-evangelium-matthaei.2026-sophia-scriptura-pl26-latin.liber-4-11",
+]
+
+[[sources]]
+id = "jerome-in-matthaeum-iv-12"
+binding_index = 34
+binding_sha256 = "6856e5462beed996eb9d2c20532ea1e034dd125caa7eaf72c8144a3f53d3f565"
+source_id = "passage.jerome.commentariorum-in-evangelium-matthaei.2026-sophia-scriptura-pl26-latin.liber-4-12"
+source_fingerprint = "sha256:02e0d62f2b783fd14e682fc1c77e13766fab55783832a969cfa1e087f9ba4eab"
+locus = "Commentarii in Matthaeum IV, unit 4.12 (on Matt 24:37-51)"
+relationship = "analogue"
+disposition = "admitted"
+reason = "Existing verified passage with its canonical edge (Matt 24:37-51), the Matthean parallel of the watching command; anchored to the verses Jerome expounds."
+passage_ids = [
+  "passage.jerome.commentariorum-in-evangelium-matthaei.2026-sophia-scriptura-pl26-latin.liber-4-12",
+]
+
+[[sources]]
+id = "bede-in-marcum-mark-13-32-37"
+binding_index = 35
+binding_sha256 = "587745b1526203b406930e010277b348582e9a572a967db30d19a3fc70deb11c"
+source_id = "artifact.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.latin-text-b8197766"
+source_fingerprint = "sha256:9e285d13912af5525a8cb174038628032d14538d9d7b2c3d2cfafc67661ad02a"
+locus = "In Marci evangelium expositio on Mark 13:32-37 (tracked Latin)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The two verified passages, controlled by this tracked Latin, carry canonical edges (Mark 13:32; Mark 13:33-37). Bede's 13:32-33 is Jerome's and his man-abroad sentence and Vigilat qui triad are Gregory's, as the passages' own context records; his own comment on 13:34-37 is the study's rendering."
+passage_ids = [
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-13-32",
+  "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-13-33-37",
+]
+
+[[sources]]
+id = "gregory-hom-evang-9-1-matt-25-14"
+binding_index = 36
+binding_sha256 = "79551687873f0d73f0509097b3f19add608d402447bc2a1811a9f77330a07f45"
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.complete-extracted-text-dc25dd69"
+source_fingerprint = "sha256:dd03fd6ff09944af5ba01e741418ae3278e9bc68a08acb4d0cd4538129984eea"
+locus = "Homiliae in Evangelia 9.1 (lectio Matt 25:14-30), tracked Latin"
+relationship = "analogue"
+disposition = "deferred"
+reason = "Read for 'Carnis enim locus proprius terra est', on the man going abroad, which Bede reuses on Mark 13:34; anchored to Matt 25:14, which Gregory expounds. Section 1 opens as a general admonition, so the bounds on the verse are not fixed, and no passage record holds it."
+missing_criteria = ["passage-record", "natural-excerpt-boundary"]
+scripture_extents = [
+  { token = "Matt", first_chapter = 25, first_verse = 14, last_chapter = 25, last_verse = 14 },
+]
+
+[[sources]]
+id = "gregory-hom-evang-13-luke-12-35-40"
+binding_index = 36
+binding_sha256 = "79551687873f0d73f0509097b3f19add608d402447bc2a1811a9f77330a07f45"
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.complete-extracted-text-dc25dd69"
+source_fingerprint = "sha256:dd03fd6ff09944af5ba01e741418ae3278e9bc68a08acb4d0cd4538129984eea"
+locus = "Homiliae in Evangelia 13.2-6, within the verified passage 13.1-6 (lines 143-145)"
+relationship = "analogue"
+disposition = "admitted"
+reason = "The study reads §§2-6 (the knock of sickness; Vigilat qui ...; the watches as ages; the last hour kept hidden), which lie within the existing verified passage of §§1-6 controlled by this tracked Latin; its canonical edge is Luke 12:35-40, the pericope Gregory expounds, not Mark 13."
+passage_ids = [
+  "passage.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.13.1-6-luke-12",
+]
+
+[[sources]]
+id = "augustine-ep-199-1-3-mark-13-35-37"
+binding_index = 37
+binding_sha256 = "dd0981e011e09342b2aae7cfedd8e98caa339c8447a3742ca8839d65d69b5eff"
+source_id = "artifact.augustine.epistula-199.2026-11-23-augustinus-it.letter-199-5b570f96"
+source_fingerprint = "sha256:a3e9ab711c47ed0a74b45b4a6d4d97f780b839abbdd2540b746b26d1efef3b43"
+locus = "Epistula 199, 1.2-1.3 (augustinus.it Latin)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Read whole in the restricted delivery, refetched and hash-matched. 1.3 quotes and expounds Mark 13:35-37 (to whom 'omnibus dico' is said; vigilare debet omnis christianus); 1.2 leads into it from 2 Thess 2:2 and 1 Thess 5:4-5. The only held witness is restricted with unresolved rights, the letter's argument runs on across several texts so the excerpt is not bounded, and no passage record holds it."
+missing_criteria = ["publishable-controller", "tracked-text-controller", "passage-record", "natural-excerpt-boundary"]
+scripture_extents = [
+  { token = "Mark", first_chapter = 13, first_verse = 35, last_chapter = 13, last_verse = 37 },
+]
+
+[[sources]]
+id = "chrysostom-hom-mt-77-greek"
+binding_index = 38
+binding_sha256 = "6426594837571d6114bc9148d685cb501c01c301d88eed0ea132c1d39f83a5f8"
+source_id = "artifact.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-field-greek.complete-normalized-582e48e9"
+source_fingerprint = "sha256:8bc780a9df75aebe4cd482b68ee65481949d9a3b9948a6854eca7139e0a340f0"
+locus = "In Matthaeum homilia 77, 2-3 (Field Greek), within the verified passage homily-77"
+relationship = "analogue"
+disposition = "admitted"
+reason = "Read in the tracked Greek; the existing verified passage of homily 77, controlled by this artifact, carries the canonical edge Matt 24:32-51, the Matthean parallel Chrysostom expounds."
+passage_ids = [
+  "passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-field-greek.homily-77",
+]
+
+[[sources]]
+id = "chrysostom-hom-1-cor-2-greek"
+binding_index = 39
+binding_sha256 = "a5ec046ff836d7ac41b823cba857a09352f789cbffbbb334d828fcfc7b0da8ad"
+source_id = "artifact.john-chrysostom.homilies-on-first-corinthians.2026-sophia-scriptura-pg61-greek.complete-normalized-b0125f64"
+source_fingerprint = "sha256:ce13ef0b24860ac00efad18dc47b8f0abfc60598c56b90087bc6cf9b290e2e41"
+locus = "In epistulam I ad Corinthios homilia 2, units 2.1-2.3 (PG 61 Greek), within the verified passage homily-02"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Read in the tracked Greek; the existing verified passage of homily 2, controlled by this artifact, carries the canonical edge 1 Cor 1:4-9."
+passage_ids = [
+  "passage.john-chrysostom.homilies-on-first-corinthians.2026-sophia-scriptura-pg61-greek.homily-02",
+]
+
+[[sources]]
+id = "aquinas-super-i-cor-c1-l1"
+binding_index = 40
+binding_sha256 = "f94d81a1e31a7a3154e7d2bfc265e8f6f3ba98c6e430dd61b23466a0cd44443f"
+source_id = "artifact.thomas-aquinas.super-i-ad-corinthios.latin-corpusthomisticum-web-2026-07-26.c1c-html-8be5b71c"
+source_fingerprint = "sha256:b19414609ff57fc7c9dd943ed4bc54893a47bc6fe1fb131964a23ce1e0c6a47a"
+locus = "Super I ad Corinthios c. 1, lectio 1, [86234] (Corpus Thomisticum)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Read whole in the restricted delivery, refetched and hash-matched (blessed in spe; confirmabit usque in finem vitae; sine crimine in die mortis; God's fidelity). Lecture 1 expounds 1 Cor 1:1-9; the numbered paragraph's natural bounds within it were not fixed, the only held witness is restricted with unresolved rights, and no passage record holds it."
+missing_criteria = ["publishable-controller", "tracked-text-controller", "passage-record", "natural-excerpt-boundary"]
+scripture_extents = [
+  { token = "1Cor", first_chapter = 1, first_verse = 1, last_chapter = 1, last_verse = 9 },
+]
+
+[[sources]]
+id = "augustine-en-ps-24-bac-spanish"
+binding_index = 41
+binding_sha256 = "aa91630051d56e600d4f51fd5effb0cd77d3a80db5d3d97c20fdc1b49167c201"
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-12-spanish-bac-augustinus-it.esposizione-salmo-026-82576268"
+source_fingerprint = "sha256:5e6a0af62dff1dc10e1f5a47dd2cdce79b63272060a3651ccfd5a0c83e35533f"
+locus = "Exposición del Salmo 24, §§1-3 and 10 (BAC Spanish, augustinus.it)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The only witness of this Spanish is a restricted delivery whose rightsholders reserve reproduction, so it cannot control a published fragment, and no passage record holds the excerpt. The study quotes it briefly with translator and locus; corpus admission of the Augustine excerpt runs through the Latin."
+missing_criteria = ["publishable-controller", "tracked-text-controller", "passage-record"]
+scripture_extents = [
+  { token = "Ps", first_chapter = 24, first_verse = 1, last_chapter = 24, last_verse = 3 },
+  { token = "Ps", first_chapter = 24, first_verse = 10, last_chapter = 24, last_verse = 10 },
+]
+
+[[sources]]
+id = "augustine-en-ps-79-bac-spanish"
+binding_index = 42
+binding_sha256 = "509fa0d5d857ecbd67e631d3fe45c12fd063664cca8d8d3cdd09e81c006c624c"
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-12-spanish-bac-augustinus-it.esposizione-salmo-098-a172bbb0"
+source_fingerprint = "sha256:f6452c0511f2eec3474f0b7797901880775f2cb4b26ea1650a2dc68acc050b8c"
+locus = "Salmo 79, §§1-4, 12 and 14 (BAC Spanish, augustinus.it)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The only witness of this Spanish is a restricted delivery whose rightsholders reserve reproduction, so it cannot control a published fragment, and no passage record holds the excerpt. The study quotes it briefly with translator and locus; corpus admission of the Augustine excerpt runs through the Latin."
+missing_criteria = ["publishable-controller", "tracked-text-controller", "passage-record"]
+scripture_extents = [
+  { token = "Ps", first_chapter = 79, first_verse = 1, last_chapter = 79, last_verse = 4 },
+  { token = "Ps", first_chapter = 79, first_verse = 15, last_chapter = 79, last_verse = 16 },
+  { token = "Ps", first_chapter = 79, first_verse = 18, last_chapter = 79, last_verse = 20 },
+]
+
+[[sources]]
+id = "augustine-en-ps-84-bac-spanish"
+binding_index = 43
+binding_sha256 = "330e9a48db28aedba02921a350a991c53ee57a0c6c20c70f5f5ac1c18dc44765"
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-12-spanish-bac-augustinus-it.esposizione-salmo-103-d8ad496f"
+source_fingerprint = "sha256:824f44ccd5b8ad90129064701f894f9f413b678aea5a366202bfe9e2929a1460"
+locus = "Salmo 84, §§9, 15 and 16 (BAC Spanish, augustinus.it)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The only witness of this Spanish is a restricted delivery whose rightsholders reserve reproduction, so it cannot control a published fragment, and no passage record holds the excerpt. The study quotes it briefly with translator and locus; corpus admission of the Augustine excerpt runs through the Latin."
+missing_criteria = ["publishable-controller", "tracked-text-controller", "passage-record"]
+scripture_extents = [
+  { token = "Ps", first_chapter = 84, first_verse = 8, last_chapter = 84, last_verse = 8 },
+  { token = "Ps", first_chapter = 84, first_verse = 13, last_chapter = 84, last_verse = 14 },
+]
+
+[[sources]]
+id = "augustine-ep-199-bac-spanish"
+binding_index = 44
+binding_sha256 = "72a7dd0fb48d0905a278332f23f4ac0a825d7e30218c07a252c7e625feb066a1"
+source_id = "artifact.augustine.epistula-199.2026-12-12-spanish-bac-augustinus-it.lettera-204-02b0c100"
+source_fingerprint = "sha256:96f01d730aa2801f16b0bdecd276bffdc30e898ab3916a976bca14d47add3efc"
+locus = "Carta 199, §§2-3 (BAC Spanish, augustinus.it)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The only witness of this Spanish is a restricted delivery whose rightsholders reserve reproduction, so it cannot control a published fragment, and no passage record holds the excerpt. The study quotes it briefly with translator and locus; corpus admission of the Augustine excerpt runs through the Latin. As with the Latin, the letter's argument is not bounded at these paragraphs."
+missing_criteria = ["publishable-controller", "tracked-text-controller", "passage-record", "natural-excerpt-boundary"]
+scripture_extents = [
+  { token = "Mark", first_chapter = 13, first_verse = 35, last_chapter = 13, last_verse = 37 },
+]
+
+[[sources]]
+id = "augustinus-it-spanish-copyright-note"
+binding_index = 45
+binding_sha256 = "4ecd56eb5ab390057bb88164571934edf68cc25eb868f58c1c0ff010b7ed0841"
+source_id = "artifact.augustinus-it.spanish-copyright-notice.2026-12-12-web-state.copyright-html-24f243b7"
+source_fingerprint = "sha256:81a92547b1394d4a02a8c40bd1a3860ac6f83c5cb1f95378f0f678cae6997cb3"
+locus = "Nota de copyright; Normas de enlaces"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Rights evidence for the Spanish translations; not commentary."
+
+[[sources]]
+id = "augustinus-it-spanish-welcome-page"
+binding_index = 46
+binding_sha256 = "02031f6687ef58e21cfadcbd90623193b857ccadb04be4b7f99106575e27a4a9"
+source_id = "artifact.augustinus-it.spanish-welcome-page.2026-12-12-web-state.benvenuto-html-0a4160af"
+source_fingerprint = "sha256:df9ba420e27f2328f8962145e2cf2e706f28a3525614fbbe01833a7d7824f527"
+locus = "Bienvenido"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Edition statement (BAC, FAE) behind the translator credits; not commentary."
+
+[[sources]]
+id = "augustine-en-ps-24-latin-wikisource-part-3"
+binding_index = 47
+binding_sha256 = "f599e6a047a46358c931ccc459ebefffc0cfb8da5c56952a94974040235b9521"
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-12-latin-migne-wikisource.wikisource-part-3-raw-7dc03d0b"
+source_fingerprint = "sha256:a181317bc0a5b10741b8d0656190db37b04361536d91e1b838654267acd4e246"
+locus = "Enarrationes in Psalmos 24.1-3, 10 (tracked raw Wikisource part 3, line 121)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Read in the tracked, licensed Latin. Each section is headed by its verse number, which fixes the candidate extents, but no passage record holds these sections under this controller. The corpus holds the same sections at L3 only in the 1888 English, and no Latin passage of this enarratio exists yet."
+missing_criteria = ["passage-record"]
+scripture_extents = [
+  { token = "Ps", first_chapter = 24, first_verse = 1, last_chapter = 24, last_verse = 3 },
+  { token = "Ps", first_chapter = 24, first_verse = 10, last_chapter = 24, last_verse = 10 },
+]
+
+[[sources]]
+id = "augustine-en-wikisource-part-3-html-licence"
+binding_index = 48
+binding_sha256 = "a2c3e0a91016df791bb87b5b7461c3a5b99b9234e888c5dd8e06bb3a282c7df0"
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-12-latin-migne-wikisource.wikisource-part-3-html-283a3d28"
+source_fingerprint = "sha256:6d9d11e234657fa0b8055f69fcf57e1e4922a3ab243ebdc05e7df0632cdb6765"
+locus = "Copyright footer and revision of Wikisource part 3"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Rights evidence for the retained raw text; not commentary."
+
+[[sources]]
+id = "cyril-catechesis-15-1-greek"
+binding_index = 49
+binding_sha256 = "5441f9e2f8150c3e612804136756c4afe596fb22778c3f1a8ae2de060fe4ebdd"
+source_id = "artifact.cyril-of-jerusalem.catechetical-lectures.2026-sophia-scriptura-pg33-greek.complete-greek-json-165ed5d1"
+source_fingerprint = "sha256:4691c529723d72c49af2a8f8ad603f22b88925600b7a5506b29253748a392a48"
+locus = "Catecheses 15.1, Sophia Scriptura unit cyril-jerusalem-catecheses/15.1 (PG 33:869a)"
+relationship = "doctrinal-illumination"
+disposition = "deferred"
+reason = "Read in the tracked Greek for the two comings. It is doctrinal catechesis, not exposition of a bounded Scripture passage: the verses it quotes do not fix what it expounds, so no extent is proposed and none is inferred from this leaf's appointment. The work's locus grammar cannot express Catechesis 15.1, no passage record holds it, and the Greek is uncorrected OCR not collated with the PG 33 page images."
+missing_criteria = ["scripture-extent", "canonical-fragment-edge", "work-locus-grammar", "passage-record", "page-image-collation"]
+scripture_extents = []
+
+[[sources]]
+id = "cyril-catecheses-sophia-work-page"
+binding_index = 50
+binding_sha256 = "17d44532f6db709fe683d7c8970228d575af13b93633caea18a904f70c0218cd"
+source_id = "artifact.cyril-of-jerusalem.catechetical-lectures.2026-sophia-scriptura-pg33-greek.work-page-html-25aeb166"
+source_fingerprint = "sha256:ff69c00ca81172815391b28a27f0aec855bb73b639b4745750160a4e64d3cb46"
+locus = "Sophia Scriptura work page (edition and rights statements)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Edition and rights evidence for the Greek; not commentary."
+
+[[sources]]
+id = "oshb-wlc-isaiah-63-64"
+binding_index = 51
+binding_sha256 = "69f2ca8fc40ccf010cd7bf755e38036a65f613b8dac6aaf34b699a5cf0e1db89"
+source_id = "artifact.hebrew-bible.masoretic-text.oshb-morphhb-db6c5c9b.wlc-isaiah-xml-0807678d"
+source_fingerprint = "sha256:de9cbcc92161d3a4c7269e297d2054bd1bd79fcf961f1dfc288fc06fc2a7ca8f"
+locus = "Isa.63.17, 63.19, 64.1-2, 64.4 (WLC, Hebrew numbering)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Hebrew text of the first reading; a textual control, not commentary."
+
+[[sources]]
+id = "oshb-wlc-psalm-80"
+binding_index = 52
+binding_sha256 = "efc0bd1ddfe8a68e3b279732cf48f49710f3baae7faf28854006f73592c27917"
+source_id = "artifact.hebrew-bible.masoretic-text.oshb-morphhb-db6c5c9b.wlc-psalms-xml-f8ca52eb"
+source_fingerprint = "sha256:e5c1e778f26189655c3b388e2d9cd3577a8b2212e347ae88eb90bae999bee5d8"
+locus = "Ps.80.4, 80.15-16, 80.18 (WLC, Hebrew numbering)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Hebrew text of the psalm; a textual control, not commentary."
+
+[[sources]]
+id = "catecismo-671-673"
+binding_index = 53
+binding_sha256 = "bd220e198960cefd6fc1b7567a33096c2a939a15633f713bc5f05673a9e458fd"
+source_id = "artifact.catholic-church.catechism.2026-12-12-spanish-vatican-web.p1s2c2a7-4a702e15"
+source_fingerprint = "sha256:b03c6a03f61184f4777d319d76a7702ddab2aff3968a9e07232381b95d121fd7"
+locus = "Catecismo de la Iglesia Católica, nos. 671-673 (Holy See Spanish)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Magisterial catechesis on the time of waiting and the coming in glory, quoted as the Church's teaching; it cites Mark 13:33-37 among other texts but is not an exposition of a bounded passage."
+
+[[sources]]
+id = "usccb-lecturas-2026-11-29"
+binding_index = 54
+binding_sha256 = "db893355d1eca6294c2ebf35ce0a93c52e6d2a5143ec316fb3cceeff8a16dc8d"
+source_id = "artifact.united-states-conference-of-catholic-bishops.lecturas-diarias.2026-12-12-page-for-2026-11-29.leccionario-2-0d1391ba"
+source_fingerprint = "sha256:e2a6d6e7b98c7cdcbb258f0e8a7381d4b1f5f5bcad0c7f7b3c6fcbcb81313d4e"
+locus = "Lecturas diarias, Primer Domingo de Adviento, Lectionary 2"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The United States Spanish readings page and its Leccionario citations; an official control."
+
+[[sources]]
+id = "igmr-es-chapter-ii-2026-10-07"
+binding_index = 55
+binding_sha256 = "831ead4bc6561085538e1d070c5364dded2a1a4924d774ade2dde70607fafac3"
+source_id = "artifact.catholic-church.institutio-generalis-missalis-romani.2019-spanish-us-usccb-web.wayback-2026-10-07-chapter-ii-4bc66e8c"
+source_fingerprint = "sha256:e0a8d09513aa04de4d27d179a8a0875fd45b82ac2aaa7a754b79b6de494cdbdd"
+locus = "Instrucción General nos. 48, 51, 53, 61-63, 66, 68, 74, 86, 87"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Official instruction governing the branch rows; an official control."
+
+[[sources]]
+id = "igmr-es-chapter-vii-2026-06-13"
+binding_index = 56
+binding_sha256 = "9170e8eab953c32a62a182cba251b6b75d2eb821939d47d979edcb807a21cf23"
+source_id = "artifact.catholic-church.institutio-generalis-missalis-romani.2019-spanish-us-usccb-web.wayback-2026-06-13-chapter-vii-fd465f07"
+source_fingerprint = "sha256:e58b47d8b1543ba16350b8bd94ce07316ccf7e8dfb436827d9fe73d207dd1cfb"
+locus = "Instrucción General nos. 363-365"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Official instruction on the choice of Mass and texts; an official control."
+
+[[sources]]
+id = "igmr-es-chapter-viii-2026-03-10"
+binding_index = 57
+binding_sha256 = "2b9f9e8d0fefe653a0661066b1ac7a9cb372ca3d3884b37e6ec75fcbca874efe"
+source_id = "artifact.catholic-church.institutio-generalis-missalis-romani.2019-spanish-us-usccb-web.wayback-2026-03-10-chapter-viii-35b6e579"
+source_fingerprint = "sha256:2a927f7a5d965689d66bfdc25b7ebcd2c6df34d258c6cf8a8fba7b9aff9ef04f"
+locus = "Instrucción General nos. 372-376"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Official instruction on Masses for various needs; an official control."
+
+[[sources]]
+id = "igmr-es-landing-notices-2026-04-22"
+binding_index = 58
+binding_sha256 = "ffc3d70b7199df7e886e58f30eb68d39ef901b125eb0a888fbe1abe1da2d9381"
+source_id = "artifact.catholic-church.institutio-generalis-missalis-romani.2019-spanish-us-usccb-web.wayback-2026-04-22-landing-637626d9"
+source_fingerprint = "sha256:a2f779a167b7b38e4894795bc17b3bee1ee055e42871979c7ceb669cd144e7a6"
+locus = "Instrucción General, Spanish landing page notices"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Rights and confirmation evidence; not commentary."
+
+[[sources]]
+id = "bellarmine-explanatio-1611-ps-79-4"
+binding_index = 59
+binding_sha256 = "f8df3e7c4624e258764ac827ac52212ec88312d16a78798fba29560d88a78592"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1611-brescia-bozzola.internet-archive-djvu-text-0edd3ea8"
+source_fingerprint = "sha256:bea3f024f61616e53d70bc21bfecf66412524d087dd5fdf413d06cd5c77dd605"
+locus = "Explanatio in Psalmos (Brescia 1611), Psalm LXXIX verse 4, Internet Archive OCR lines 53778-53958"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Opened as the Latin of Bellarmine on Ps 79:4. Only the uncorrected two-column OCR was read and it is illegible there, so neither the comment's wording nor its bounds could be established; no passage record holds it. The corpus holds Bellarmine on this psalm only in the abridged 1866 English. Not used by the study."
+missing_criteria = ["page-image-collation", "passage-record", "natural-excerpt-boundary"]
+scripture_extents = [
+  { token = "Ps", first_chapter = 79, first_verse = 4, last_chapter = 79, last_verse = 4 },
+]
+
+[[sources]]
+id = "cyril-catechesis-15-1-3-aciprensa-spanish"
+binding_index = 60
+binding_sha256 = "86501113915b5416b4dfaa13c6b248d31fa0d01d60a8d4f7cecaecd0df0156ed"
+source_id = "artifact.cyril-of-jerusalem.catechetical-lectures.2026-12-12-aciprensa-spanish-web.recurso-2710-101cf8ef"
+source_fingerprint = "sha256:81b3b8dcf4627fafc00c8c6164689ed98576cc604aefb27df6c7ab8909973c7d"
+locus = "De las catequesis de Jerusalén (Catequesis 15, 1-3), aciprensa.com resource 2710"
+relationship = "doctrinal-illumination"
+disposition = "rejected"
+reason = "Read and set aside: the page names no translator and no source edition, so the rendering cannot be credited, and its rights are reserved, so it cannot control a published fragment. As catechesis its Scripture reach is unresolved, as for the Greek."
+missing_criteria = ["edition-translator-credit", "publishable-controller", "scripture-extent"]
+scripture_extents = []
+
+[[sources]]
+id = "cyril-alex-in-isaiam-5-5-22"
+binding_index = 61
+binding_sha256 = "cffd078d04d2f8f8f1f02639fdfb883ce1d9f808df569d0bd97eec8ec9f2acae"
+source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.5-5-22"
+source_fingerprint = "sha256:b3b7c566cfa3c23dcf28634691d2f08eaead86b30d2c8894e64221df04c50858"
+locus = "Commentarius in Isaiam 5.5.22 (on LXX Is 63:16-19)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Existing verified passage, controlled by the tracked PG 70 Greek (SHA-256 matched), with its canonical edge at Is 63:16-19; the original of the own rendering cirilo-alej-is-63-17."
+passage_ids = [
+  "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.5-5-22",
+]
+
+[[sources]]
+id = "cyril-alex-in-isaiam-5-5-23"
+binding_index = 62
+binding_sha256 = "24f1414daedadaf636e11ab00d8e98abc3fbac1309368d7a527c5181bc8b54f2"
+source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.5-5-23"
+source_fingerprint = "sha256:2610ea0e3a08e1f35e75976551b77a58b15aa7eec0bee5486a5319ef1ff41fbc"
+locus = "Commentarius in Isaiam 5.5.23 (on LXX Is 63:19b-64:2, Vulgate 64:1-3)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Existing verified passage with its canonical edge at Is 64:1-3; a contrasting reading on a Septuagint text without the descent, the original of cirilo-alej-is-64-1-3."
+passage_ids = [
+  "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.5-5-23",
+]
+
+[[sources]]
+id = "cyril-alex-in-isaiam-5-5-24"
+binding_index = 63
+binding_sha256 = "a349c4c6fa9494208a8027c566b4fe8b09f71d03ec7fee628c892e51902a81dc"
+source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.5-5-24"
+source_fingerprint = "sha256:bc37be3358271b1aafbb2b3268c2f4f339d0f4e2eb192f944eeb5590a88f58b0"
+locus = "Commentarius in Isaiam 5.5.24 (on LXX Is 64:2-4a, Vulgate 64:3-5a)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Existing verified passage with its canonical edge at Is 64:3-5; read as support and not quoted."
+passage_ids = [
+  "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.5-5-24",
+]
+
+[[sources]]
+id = "cyril-alex-in-isaiam-5-6-1"
+binding_index = 64
+binding_sha256 = "f8e5b004368763cc4bc9c5c5b7e0e42c066eb0b634ba8f5d4de87f7f2198ae0b"
+source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.5-6-1"
+source_fingerprint = "sha256:1b6660fcdb58542792bd52269f99d9e4989dcd65335aede10003650bb7780cbb"
+locus = "Commentarius in Isaiam 5.6.1 (on LXX Is 64:4b-6, Vulgate 64:5b-7)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Existing verified passage with its canonical edge at Is 64:5-7; the study's real disagreement with Jerome and Aquinas on 64:5 and the original of cirilo-alej-is-64-5. The application against Israel after Christ is recorded as read and not used."
+passage_ids = [
+  "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.5-6-1",
+]
+
+[[sources]]
+id = "cyril-alex-in-isaiam-5-6-2"
+binding_index = 65
+binding_sha256 = "c71973e4df64a91dbfaf71dd1391b01c707b1b146cfed0f080b2a77fc1b93294"
+source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.5-6-2"
+source_fingerprint = "sha256:ea11b01489c3e13114c02852a6f2c37be4be6cbba6c73ed37fbd7c6d284b6900"
+locus = "Commentarius in Isaiam 5.6.2 (on LXX Is 64:7-11, Vulgate 64:8-12)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Existing verified passage with its canonical edge at Is 64:8-12; the original of cirilo-alej-is-64-8."
+passage_ids = [
+  "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.5-6-2",
+]
+
+[[sources]]
+id = "athanasian-expositio-ps-24"
+binding_index = 66
+binding_sha256 = "e77e02c2a03b35e8a4c52f3e783f558545946bb37072a26fc5a39504f664c4a4"
+source_id = "passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek.24"
+source_fingerprint = "sha256:ac413904ffe0adab4b2cbbdc9d86b44cf2431fa28dea98a648cf2d7369e0d6a9"
+locus = "Expositiones in Psalmos, Ps 24 (PG 27:143-146)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Existing verified passage, controlled by the tracked PG 27 Greek (SHA-256 matched), with its canonical edge at Ps 24:1-22; the edge records the work as printed under Athanasius's name and partly a catena, and the study cites it so. Support only."
+passage_ids = [
+  "passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek.24",
+]
+
+[[sources]]
+id = "athanasian-expositio-ps-79"
+binding_index = 67
+binding_sha256 = "fa82f14b446028a36b5fa0df33d9aedcf0948bfb93f9d0e28f5800dafca539fd"
+source_id = "passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek.79"
+source_fingerprint = "sha256:9c0c184075e8f29e63e20cc885d86f1db947d796adfd9b0f362bfbe02b6571a7"
+locus = "Expositiones in Psalmos, Ps 79 (PG 27:359-362)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Existing verified passage with its canonical edge at Ps 79:1-20, under the same attribution caution; the original of atanasio-sal-79."
+passage_ids = [
+  "passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek.79",
+]
+
+[[sources]]
+id = "athanasian-expositio-ps-84"
+binding_index = 68
+binding_sha256 = "75199a6ba7007a0ac89132efe9c6c8b6474308fbaba6fa27dd57cc1156ec0738"
+source_id = "passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek.84"
+source_fingerprint = "sha256:c29f8796fe07e4081efa26b28a75edc8cd0ab8514b6242b400b05d36dc089768"
+locus = "Expositiones in Psalmos, Ps 84 (PG 27:369-374)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Existing verified passage with its canonical edge at Ps 84:1-14, under the same attribution caution; the original of atanasio-sal-84-13."
+passage_ids = [
+  "passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek.84",
+]
+
+[[sources]]
+id = "aquinas-super-psalmos-24-n1"
+binding_index = 69
+binding_sha256 = "729f131574960e910a4efc1e9f9e9b1f2d1a1f6fa2445faf972340694d747e0f"
+source_id = "passage.thomas-aquinas.super-psalmos.latin-corpusthomisticum-web-2026-07-28.psalm-24-n1"
+source_fingerprint = "sha256:c85ca1d3d5844f0fa2f7e96ee196e4c5bea6654ffd462d12065f3f78f1fe62b9"
+locus = "Super Psalmos 24, n. 1 ([86993], on Ps 24:1-3a, through neque irrideant me inimici mei)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Verified passage of Reginald's reportatio, reread here in the restricted Corpus Thomisticum response (receipt matched, 271,127 bytes). The controller's transcription and revision are not publishable and its bytes are not retained, and no canonical fragment edge records the paragraph; the study uses it as support and renders it from the Latin."
+missing_criteria = ["publishable-controller", "tracked-text-controller", "canonical-fragment-edge"]
+scripture_extents = [
+  { token = "Ps", first_chapter = 24, first_verse = 1, last_chapter = 24, last_verse = 3 },
+]
+
+[[sources]]
+id = "aquinas-super-psalmos-24-n2"
+binding_index = 70
+binding_sha256 = "2e3ac2c79e1439602756cabad4579dfd20b923e61f9de7449aebf22997bbd5d6"
+source_id = "passage.thomas-aquinas.super-psalmos.latin-corpusthomisticum-web-2026-07-28.psalm-24-n2"
+source_fingerprint = "sha256:d314682203f251460f4dd7933ce81aaf8b4c92fd39ababc77c44bf18d4974945"
+locus = "Super Psalmos 24, n. 2 ([86994], on Ps 24:3b, etenim universi qui sustinent te)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Verified passage in the same restricted response, reread here: those who wait cum longanimitate, with Hab 2:3. Same controller and edge gaps; the original of aquino-sal-24-1-3."
+missing_criteria = ["publishable-controller", "tracked-text-controller", "canonical-fragment-edge"]
+scripture_extents = [
+  { token = "Ps", first_chapter = 24, first_verse = 3, last_chapter = 24, last_verse = 3 },
+]
+
+[[sources]]
+id = "bernard-missus-est-1-1"
+binding_index = 71
+binding_sha256 = "076032260c297c8c054f8454ca5815aadbd0187669c4fe4e8905d4f166a535ba"
+source_id = "passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.1.1"
+source_fingerprint = "sha256:30e1a94a5d5fbedc69fce371e4e851bbb17ad46d90b006d023a0e0b125773561"
+locus = "Homiliae super Missus est 1, 1 (PL 183:55-57)"
+relationship = "analogue"
+disposition = "admitted"
+reason = "Existing verified passage, controlled by the tracked checked reading of PL 183, with its canonical edge at Luke 1:26-27, the verses Bernard expounds; his use of Ps 84:13 is an application within that homily, not an exposition of the psalm."
+passage_ids = [
+  "passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.1.1",
+]
+
+[[sources]]
+id = "bernard-missus-est-1-3"
+binding_index = 72
+binding_sha256 = "73f7025eca1bf215b1179af10a44f8971a3a7efb414457b56f1bf080bdaca12d"
+source_id = "passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.1.3"
+source_fingerprint = "sha256:44f6da74855c8ef817f7ba22e553524b883647e439365db40ef71792504950b8"
+locus = "Homiliae super Missus est 1, 3 (PL 183:57-58)"
+relationship = "analogue"
+disposition = "admitted"
+reason = "Existing verified passage with its canonical edge at Luke 1:26 (with John 1:46, Ps 131:11 and Is 40:8); Ps 84:13 is cited there, not expounded. The original of bernardo-missus-est-1-3."
+passage_ids = [
+  "passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.1.3",
+]
+
+[[sources]]
+id = "jerome-in-matthaeum-pl26-artifact"
+binding_index = 73
+binding_sha256 = "2ff110f428ad5c23c228b810c85b7b54cee4e906a3e885f0829f89771d0e028f"
+source_id = "artifact.jerome.commentariorum-in-evangelium-matthaei.2026-sophia-scriptura-pl26-latin.complete-normalized-aed86f23"
+source_fingerprint = "sha256:ad72e3e396d7c287fd7d939fb708103d6ae2c7c13e68819ea6778aa3d231bd4d"
+locus = "Commentarii in Matthaeum IV, units 4.11 and 4.12, in the complete PL 26 Latin"
+relationship = "analogue"
+disposition = "admitted"
+reason = "The tracked PL 26 Latin (SHA-256 matched) controls, through its complete-work segment, the two verified passages already admitted at bindings 33 and 34, with canonical edges at Matt 24:32-36 and 24:37-51; bound as the original witness of jeronimo-mt-24-36-42."
+passage_ids = [
+  "passage.jerome.commentariorum-in-evangelium-matthaei.2026-sophia-scriptura-pl26-latin.liber-4-11",
+  "passage.jerome.commentariorum-in-evangelium-matthaei.2026-sophia-scriptura-pl26-latin.liber-4-12",
+]
+
+[[sources]]
+id = "pl-183-ocr-search-advent-sermons"
+binding_index = 74
+binding_sha256 = "c1b4b0a2ae8aaf19308f22f8ece56e4fdce3af98d41076d593ba03232940971e"
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.ia-djvu-text-44995734"
+source_fingerprint = "sha256:ba80b44158f6808dfcaec11a477f2f009d5ed4c9442d5e82a226c07ce7e2f33d"
+locus = "PL 183 OCR text, columns 35-56 (Sermones in Adventu) and the whole volume, searched"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Tracked OCR text (SHA-256 matched) searched for the wording of Ps 24:1-3 and 84:8, 13: no citation in the Advent sermons' columns, a negative bounded by OCR quality and literal search; the search located Super Missus est 1, 1 and 1, 3, which are bound and admitted through the checked reading. A search control, not commentary evidence."
+
+[[sources]]
+id = "gregory-nyssa-inscriptiones-search"
+binding_index = 75
+binding_sha256 = "3f1a451e1c128ff4eef4ad109490cc14c5907e9153850abe6e78bd199536a08b"
+source_id = "artifact.gregory-of-nyssa.in-inscriptiones-psalmorum.2026-sophia-scriptura-pg44-greek.complete-normalized-263b5738"
+source_fingerprint = "sha256:1805078bdf157eb4c5e0ec19a85fd5f32d2891891a87feeb6bcfee212f54dccf"
+locus = "In inscriptiones Psalmorum, PG 44 Greek, every unit searched"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Tracked Greek (SHA-256 matched) searched for the wording of Ps 24:1-3, Ps 79:9 and its refrain, and Ps 84:8, 11, 13: the work expounds the psalm titles and order, and the only epistrepson hemas found is Ps 89:13. A bounded negative-search control, not commentary on these verses."
+
+[[sources]]
+id = "aquinas-super-psalmos-24-n3"
+binding_index = 76
+binding_sha256 = "f7f2571c6838f87c4979438843b82f70be052e3e7074e4c7ee110b01dd888c59"
+source_id = "passage.thomas-aquinas.super-psalmos.latin-corpusthomisticum-web-2026-07-28.psalm-24-n3"
+source_fingerprint = "sha256:abe86c700fecc3fd115d4e9437026dc5615908b779d6c1447b60681a4a2ea647"
+locus = "Super Psalmos 24, n. 3 ([86995], on Ps 24:4a, Confundantur omnes iniqua agentes supervacue)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Verified passage in the same restricted response, read by research and reread here as the close of the comment on the antiphon's verses; not used by the study. Same controller and edge gaps as nn. 1-2."
+missing_criteria = ["publishable-controller", "tracked-text-controller", "canonical-fragment-edge"]
+scripture_extents = [
+  { token = "Ps", first_chapter = 24, first_verse = 4, last_chapter = 24, last_verse = 4 },
+]
+
+[[sources]]
+id = "jerome-in-isaiam-sophia-17-63-18"
+binding_index = 77
+binding_sha256 = "abc9d3c4b44dde473e771efd1f6f51af7d1dfcc82244ca4ed6f12d28abd291e6"
+source_id = "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.17-63-18"
+source_fingerprint = "sha256:ec3df4bd3787ce81a836b760daab0d1c3a63c580191877b014ada4302b520fff"
+locus = "Commentarii in Isaiam 17.63.18 (on Vulgate Is 63:17-19)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Existing verified passage, cut from the tracked PL 24 Latin (SHA-256 matched), with its canonical edge at Is 63:17-19; it holds the comment on 63:17 that jeronimo-is-63-17 renders from the Wikisource Latin, and gives the PL columns that rendering's locus cites."
+passage_ids = [
+  "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.17-63-18",
+]
+
+[[sources]]
+id = "jerome-in-isaiam-sophia-17-64-4"
+binding_index = 78
+binding_sha256 = "067aeffc029c307fdd0183daf80104768b5bd3b2ddb47c6b02805085ce716440"
+source_id = "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.17-64-4"
+source_fingerprint = "sha256:e39436aaad011b5700787082eafe18b2bf6b35fce69c3acb71a40c3e56f278aa"
+locus = "Commentarii in Isaiam 17.64.4 (on Vulgate Is 64:4-5a; its lemma ends at recordabuntur tui)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Existing verified passage with its canonical edge at Is 64:4-5; read as support (Paul's 1 Cor 2:9 as a paraphrase of Is 64:4) and not quoted."
+passage_ids = [
+  "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.17-64-4",
+]
+
+[[sources]]
+id = "jerome-in-isaiam-sophia-17-64-6"
+binding_index = 79
+binding_sha256 = "028d385c336e10a6b3861189e3795f525d2715bdaceef7063008502285471d6f"
+source_id = "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.17-64-6"
+source_fingerprint = "sha256:7096bb69f75732d3787239557fbbc74d43989c8813156df2cf5e5cf26bdf3d73"
+locus = "Commentarii in Isaiam 17.64.6 (on Vulgate Is 64:6; its lemma opens at 64:5b, Ecce tu iratus es)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Existing verified passage with its canonical edge at Is 64:6; it holds Ordo praeposterus and tua tantum salvabimur misericordia, which jeronimo-is-64-5-6 renders from the Wikisource Latin, and gives the PL columns that rendering's locus cites. The lemma it comments begins with Vulgate 64:5b; the edge stays at 64:6 as the canonical record fixes it."
+passage_ids = [
+  "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.17-64-6",
+]
+
+[[sources]]
+id = "jerome-in-isaiam-sophia-17-64-7"
+binding_index = 80
+binding_sha256 = "7af0294e9794ecf7f89e81e4b949ddab414db8e71b1641c05312680ed4d15334"
+source_id = "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.17-64-7"
+source_fingerprint = "sha256:78d8761dd3d9a501d85ebee1be5a8f42d0ae2fc417529a6726c94d56dee0cca1"
+locus = "Commentarii in Isaiam 17.64.7 (on Vulgate Is 64:7)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Existing verified passage with its canonical edge at Is 64:7; it holds Ostende faciem tuam, et salvi erimus, the face clause of Ps 79:4 that jeronimo-is-64-7 renders from the Wikisource Latin."
+passage_ids = [
+  "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.17-64-7",
+]
+
+[[sources]]
+id = "jerome-in-isaiam-sophia-17-64-8"
+binding_index = 81
+binding_sha256 = "345faea2829053a83eed83dda87318d6119a7e3d99b61483688cae39f6bcc716"
+source_id = "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.17-64-8"
+source_fingerprint = "sha256:0480bb9c4043fa54d210ff9c925d7fe23a8cb8af8f58953e91afddc8695ed2d0"
+locus = "Commentarii in Isaiam 17.64.8 (on Vulgate Is 64:8-12)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Existing verified passage with its canonical edge at Is 64:8-12; it holds Si nostra consideremus merita, desperandum est, which jeronimo-is-64-8 renders from the Wikisource Latin, and gives the PL columns that rendering's locus cites. The applications to the Roman destruction and to the soul are recorded as read and not used."
+passage_ids = [
+  "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.17-64-8",
+]

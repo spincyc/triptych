@@ -1,0 +1,14 @@
+{
+  "disposition": "FAIL",
+  "findings": [
+    {
+      "check": "component-contract",
+      "id": "GATE-COMPONENT-CONTRACT",
+      "problem": "command exited 1: proper-study: proper-component error: <repo>/src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/proper-components.toml: lane rend-the-heavens requires four ordered sense labels: Literal, Aleg\u00f3rico, Moral, Anag\u00f3gico",
+      "required_result": "The schema-2 component graph must faithfully describe this edition and its complete interpretive lanes.",
+      "severity": "blocking"
+    }
+  ],
+  "iteration": 0,
+  "stage": "study-preflight"
+}

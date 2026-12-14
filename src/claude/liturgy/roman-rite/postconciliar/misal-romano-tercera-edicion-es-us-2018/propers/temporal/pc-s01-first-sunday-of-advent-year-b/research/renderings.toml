@@ -1,0 +1,508 @@
+schema = 1
+record_type = "proper-study-renderings"
+document = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b"
+language = "es-US"
+
+# The source and voice of every quotation the studies may print. Written on
+# 2026-12-12 by the research stage (iteration 0) of proper-study run
+# a376c3d1b764965d.
+#
+# Order of preference followed (research-es): the Holy See's published Spanish
+# for a magisterial text; an identified published Spanish translation of a
+# Father; otherwise the study's own Spanish rendering from the registered
+# original-language witness, printed under a label that says «traducción
+# propia» and names the language. No entry rests on an English translation.
+#
+# Scripture is quoted from the registered Torres Amat verse texts, exactly as
+# printed (1884 spelling, Vulgate numbering), with both numberings. Torres Amat
+# is a study text, not the Leccionario; no reading, psalm, response or verse of
+# the Leccionario and no text of the Misal is quoted anywhere.
+#
+# Every source_id and original_source_id below is registered. The four Spanish
+# published translations read at augustinus.it (BAC, under the patronage of
+# the Federación Agustiniana Española), the page of the Holy See's Spanish
+# Catechism and the Greek of Cyril of Jerusalem's Catecheses, which research
+# proposed ids for, were registered by the source-registration stage
+# (iteration 0) of the same run, which put the retrieval date first in the
+# Spanish edition ids, in line with the library's edition naming; the Cyril id
+# stands as proposed. research/scope.md section 6 gives the receipts.
+
+# ---- Scripture: Torres Amat study text --------------------------------------
+
+[[renderings]]
+key = "ta-is-63-16-17"
+voice = "scripture-study-text"
+language = "es"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-27-isaias-9713dff8"
+locus = "Is 63, 16b-17 (Leccionario); Torres Amat Is 63:16b-17"
+notes = "63:16b begins at the second confession of the Lord as Father («Sí, tú, oh Señor, eres nuestro Padre…»); 63:16a is context. *verdadero* and *Sí* in 63:16 are italic additions of the print, flattened in the transcription (scan collation AI158 leaf 0215): check the scan before cutting the verse there."
+
+[[renderings]]
+key = "ta-is-64-1"
+voice = "scripture-study-text"
+language = "es"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-27-isaias-9713dff8"
+locus = "Is 63, 19b (Leccionario); Torres Amat Is 64:1"
+notes = "The whole Torres Amat verse: the cry that the Lord rend the heavens and come down, and the mountains melting. Torres Amat follows the Vulgate chapter division."
+
+[[renderings]]
+key = "ta-is-64-3b"
+voice = "scripture-study-text"
+language = "es"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-27-isaias-9713dff8"
+locus = "Is 64, 2b (Leccionario); Torres Amat Is 64:3b"
+notes = "Second member only («has descendido del cielo, y al verte los montes, se han derretido»); 64:3a is the omitted 64, 2a and is shown as context. *del cielo* is an italic addition of the print, flattened in the transcription; say so where it is printed."
+
+[[renderings]]
+key = "ta-is-64-4-8"
+voice = "scripture-study-text"
+language = "es"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-27-isaias-9713dff8"
+locus = "Is 64, 3-7 (Leccionario); Torres Amat Is 64:4-8"
+notes = "Includes 64:5 (Leccionario 64, 4), «Mas tú ahora estás enojado contra nosotros, porque hemos pecado… y con todo, por tu misericordia seremos salvos», and 64:8 (Leccionario 64, 7), the clay and the potter. The reading ends with 64:8; 64:9 is not read."
+
+[[renderings]]
+key = "ta-sal-24-1-3"
+voice = "scripture-study-text"
+language = "es"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
+locus = "Sal 24 (25), 1-3; Torres Amat Ps 24:1-3"
+notes = "Source of the Entrance antiphon, never the antiphon. The title opening v. 1 is excluded. V. 3 renders the Vulgate *sustinent* («ninguno que espere en tí»), not the antiphon's *exspectant*."
+
+[[renderings]]
+key = "ta-sal-79-2-3"
+voice = "scripture-study-text"
+language = "es"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
+locus = "Sal 79 (80), 2ac y 3b; Torres Amat Ps 79:2-3"
+notes = "Mark v. 2b (the people of Joseph as sheep) and v. 3a as not sung."
+
+[[renderings]]
+key = "ta-sal-79-4"
+voice = "scripture-study-text"
+language = "es"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
+locus = "Sal 79 (80), 4; Torres Amat Ps 79:4"
+notes = "The verse the response is drawn from, in the Vulgate's sense («Oh Dios, conviértenos á tí…»). Never presented as the response sung in this edition, which has no verb of conversion (propers/verified.md finding 2)."
+
+[[renderings]]
+key = "ta-sal-79-15-16"
+voice = "scripture-study-text"
+language = "es"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
+locus = "Sal 79 (80), 15-16; Torres Amat Ps 79:15-16"
+notes = "79:15: the print reads *y atiendo*, a misprint for the imperative; the transcription gives *y atiende* (scan-corrections row). State the correction wherever 79:15 is printed. 79:16 ends with the son of man, as the Vulgate does; the Spanish psalm here has a shoot (propers/verified.md finding 2)."
+
+[[renderings]]
+key = "ta-sal-79-18-19"
+voice = "scripture-study-text"
+language = "es"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
+locus = "Sal 79 (80), 18-19; Torres Amat Ps 79:18-19"
+notes = "V. 18 «sobre el Hijo del hombre»: the Latin's and the Hebrew's words, not the Spanish psalm's."
+
+[[renderings]]
+key = "ta-sal-84-8"
+voice = "scripture-study-text"
+language = "es"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
+locus = "Sal 84 (85), 8; Torres Amat Ps 84:8"
+notes = "Source of the acclamation's verse («Muéstranos, Señor, tu misericordia, y danos tu salud»), not the verse as sung."
+
+[[renderings]]
+key = "ta-sal-84-13"
+voice = "scripture-study-text"
+language = "es"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
+locus = "Sal 84 (85), 13; Torres Amat Ps 84:13"
+notes = "Source of the Communion antiphon. Its opening «Por lo que» answers to the *Etenim* the antiphon omits; say so."
+
+[[renderings]]
+key = "ta-1cor-1-3-9"
+voice = "scripture-study-text"
+language = "es"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-53-1-corintios-b8295cde"
+locus = "1 Cor 1, 3-9; Torres Amat 1 Cor 1:3-9"
+notes = "Numberings coincide. Vosotros forms stand only inside the quotation. V. 9 adds «en sus promesas», which the Clementine does not have."
+
+[[renderings]]
+key = "ta-mc-13-33-37"
+voice = "scripture-study-text"
+language = "es"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-48-marcos-2985cc80"
+locus = "Mc 13, 33-37; Torres Amat Mark 13:33-37"
+notes = "Numberings coincide. V. 33 keeps *orad*; v. 34 has no noun for the Vulgate's *potestatem*."
+
+[[renderings]]
+key = "ta-mc-13-32"
+voice = "scripture-study-text"
+language = "es"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-48-marcos-2985cc80"
+locus = "Mc 13, 32 (context, not read); Torres Amat Mark 13:32"
+notes = "Context only, before the appointed text. Torres Amat adds «para revelároslo» to the Son's not knowing, an interpretive expansion the Clementine does not have; if printed, say so."
+
+# ---- Published Spanish translations -----------------------------------------
+
+[[renderings]]
+key = "agustin-sal-24-1"
+voice = "published-translation"
+language = "es"
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-12-spanish-bac-augustinus-it.esposizione-salmo-026-82576268"
+locus = "Exposición del Salmo 24, 1"
+translator = "José Cosgaya García, OSA; revisión de Pío de Luis Vizcaíno, OSA (Obras completas de san Agustín, BAC, bajo el patrocinio de la Federación Agustiniana Española, según augustinus.it)"
+notes = "«Cristo habla, pero en el papel de la Iglesia…». Latin control: En. in Ps. 24, 1 (Wikisource Migne part 3; the registered augustinus.it Latin page artifact.augustine.enarrationes-in-psalmos.latin-augustinus-it-web-2026-09-05.augustinus-it-ps024-614fe703). Section numbers agree between the Spanish and the Migne Latin."
+
+[[renderings]]
+key = "agustin-sal-24-2-3"
+voice = "published-translation"
+language = "es"
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-12-spanish-bac-augustinus-it.esposizione-salmo-026-82576268"
+locus = "Exposición del Salmo 24, 2-3"
+translator = "José Cosgaya García, OSA; revisión de Pío de Luis Vizcaíno, OSA (BAC, según augustinus.it)"
+notes = "§2 «Confío, pues, ya en ti; no me sonrojaré»; §3 «Pues ninguno de quienes te aguardan será confundido», the translator's Spanish of Augustine's psalter *qui te exspectant*. Quote the clause with its sentence; do not cut §2's «Confío, pues, ya en ti» from the contrast with confidence in oneself that governs it."
+
+[[renderings]]
+key = "agustin-sal-24-10"
+voice = "published-translation"
+language = "es"
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-12-spanish-bac-augustinus-it.esposizione-salmo-026-82576268"
+locus = "Exposición del Salmo 24, 10"
+translator = "José Cosgaya García, OSA; revisión de Pío de Luis Vizcaíno, OSA (BAC, según augustinus.it)"
+notes = "«todos los caminos del Señor son las dos venidas del Hijo de Dios…», on v. 10, outside the antiphon's verses: illumination of the Preface's theme, never presented as Augustine's comment on the antiphon."
+
+[[renderings]]
+key = "agustin-sal-79-1-2"
+voice = "published-translation"
+language = "es"
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-12-spanish-bac-augustinus-it.esposizione-salmo-098-a172bbb0"
+locus = "Exposición del Salmo 79, 1-2"
+translator = "Miguel Fuertes Lanero, OSA (BAC, según augustinus.it)"
+notes = "§1 the psalm sings of the coming of the Lord and of his vine, head and body; §2 «Se lo invoca, se lo espera, se desea que venga». Latin control: passages 79.1-79.2 of the Migne Wikisource edition of 2026-12-03."
+
+[[renderings]]
+key = "agustin-sal-79-3"
+voice = "published-translation"
+language = "es"
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-12-spanish-bac-augustinus-it.esposizione-salmo-098-a172bbb0"
+locus = "Exposición del Salmo 79, 3"
+translator = "Miguel Fuertes Lanero, OSA (BAC, según augustinus.it)"
+notes = "«Crucificado en tu debilidad, resucita por tu poder. Despierta tu poder, y ven a salvarnos». Latin control: passage 79.3."
+
+[[renderings]]
+key = "agustin-sal-79-4"
+voice = "published-translation"
+language = "es"
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-12-spanish-bac-augustinus-it.esposizione-salmo-098-a172bbb0"
+locus = "Exposición del Salmo 79, 4"
+translator = "Miguel Fuertes Lanero, OSA (BAC, según augustinus.it)"
+notes = "«¡Oh Dios!, conviértenos. Te hemos dado la espalda, y si tú no nos conviertes, no nos convertiremos». On v. 4, which this edition's response does not word as a petition for conversion: present it as Augustine's reading of the Latin verse. Latin control: passage 79.4."
+
+[[renderings]]
+key = "agustin-sal-79-12"
+voice = "published-translation"
+language = "es"
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-12-spanish-bac-augustinus-it.esposizione-salmo-098-a172bbb0"
+locus = "Exposición del Salmo 79, 12"
+translator = "Miguel Fuertes Lanero, OSA (BAC, según augustinus.it)"
+notes = "On vv. 15-16: «¡Dios de los ejércitos, vuélvete!… Y sobre el hijo del hombre, a quien afianzaste para ti». The paragraph addresses hearers in vosotros forms; quote around them or keep them inside the quotation. The son of man is the Latin's (propers/verified.md finding 2). Latin control: Migne section 12 in the registered part-8 Latin text (no passage record)."
+
+[[renderings]]
+key = "agustin-sal-79-14"
+voice = "published-translation"
+language = "es"
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-12-spanish-bac-augustinus-it.esposizione-salmo-098-a172bbb0"
+locus = "Exposición del Salmo 79, 14"
+translator = "Miguel Fuertes Lanero, OSA (BAC, según augustinus.it)"
+notes = "On vv. 18-20: «Nos vivificarás, e invocaremos tu nombre… Primero amábamos la tierra, no a ti». Latin control: Migne section 14 in the registered part-8 Latin text."
+
+[[renderings]]
+key = "agustin-sal-84-9"
+voice = "published-translation"
+language = "es"
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-12-spanish-bac-augustinus-it.esposizione-salmo-103-d8ad496f"
+locus = "Exposición del Salmo 84, 9"
+translator = "Miguel Fuertes Lanero, OSA (BAC, según augustinus.it)"
+notes = "On v. 8, the acclamation's verse: «Tu salvación, tu Cristo…». Latin control: passage 84-9 (latin-migne-corpus-corporum-wikisource-web-2026-09-05)."
+
+[[renderings]]
+key = "agustin-sal-84-15"
+voice = "published-translation"
+language = "es"
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-12-spanish-bac-augustinus-it.esposizione-salmo-103-d8ad496f"
+locus = "Exposición del Salmo 84, 15"
+translator = "Miguel Fuertes Lanero, OSA (BAC, según augustinus.it)"
+notes = "On v. 13, the Communion antiphon's verse: «Tú puedes tener pecados; pero no tendrás buen fruto si no te lo concede aquel a quien se los confiesas». Latin control: passage 84-15."
+
+[[renderings]]
+key = "agustin-sal-84-16"
+voice = "published-translation"
+language = "es"
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-12-spanish-bac-augustinus-it.esposizione-salmo-103-d8ad496f"
+locus = "Exposición del Salmo 84, 16"
+translator = "Miguel Fuertes Lanero, OSA (BAC, según augustinus.it)"
+notes = "On v. 14: confession of sins opens the way for God to come. Latin control: passage 84-16. Support only."
+
+[[renderings]]
+key = "agustin-carta-199-2-3"
+voice = "published-translation"
+language = "es"
+source_id = "artifact.augustine.epistula-199.2026-12-12-spanish-bac-augustinus-it.lettera-204-02b0c100"
+locus = "Carta 199, 2-3 (a Hesiquio)"
+translator = "Lope Cilleruelo, OSA; revisión de Pío de Luis, OSA (BAC, según augustinus.it)"
+notes = "§2 «Luego una cosa es ignorar los tiempos y otra la corrupción de las costumbres…» and «Como cada cual sea hallado en el último día de su vida, así será hallado en el último día del mundo…»; §3 on Mark 13:35-37, «Vendrá para cada uno el día… Por eso debe vigilar todo cristiano». The page's section numbers 2-3 are the Latin's 1.2-1.3 (artifact.augustine.epistula-199.2026-11-23-augustinus-it.letter-199-5b570f96). The translation quotes Scripture in vosotros forms; keep them inside the quotation."
+
+[[renderings]]
+key = "cec-672-673"
+voice = "published-translation"
+language = "es"
+source_id = "artifact.catholic-church.catechism.2026-12-12-spanish-vatican-web.p1s2c2a7-4a702e15"
+locus = "Catecismo de la Iglesia Católica, 672-673"
+translator = "Traducción oficial publicada por la Santa Sede (vatican.va); no nombra traductor"
+notes = "672: «Es un tiempo de espera y de vigilia (cf. Mt 25, 1-13; Mc 13, 33-37)»; 673: the coming in glory is imminent though «no nos toca conocer el tiempo y el momento». Quote the sentence whole, with its citations."
+
+# ---- Own renderings from the original language ------------------------------
+
+[[renderings]]
+key = "jeronimo-is-63-17"
+voice = "own-rendering"
+language = "es"
+original_source_id = "artifact.jerome.commentarii-in-isaiam.2026-12-02-wikisource-migne.book-17-wikitext-e75c7efe"
+original_language = "la"
+original_locus = "In Isaiam XVII, lemma (Vers. 18, 19.) on Is 63:17-19 (Vulgate), the comment on 63:17 (Vallarsi pp. 756-757; Sophia Scriptura unit 17.63.18, PL 24:641c-643c as that record gives it)"
+locus = "Jerónimo, Comentario a Isaías XVII, sobre Is 63, 17"
+notes = "«Non quo Deus erroris causa sit et duritiae, sed quo illius patientia, nostram exspectantis salutem…»; «Convertere, ait, Domine, sive converte nos propter servos tuos» (Vallarsi p. 757). Jerome cites no psalm here: do not present «converte nos» as his citation of the psalm refrain. No published Spanish of the commentary was located online; the study renders from the Latin."
+
+[[renderings]]
+key = "jeronimo-is-64-1-3"
+voice = "own-rendering"
+language = "es"
+original_source_id = "artifact.jerome.commentarii-in-isaiam.2026-12-02-wikisource-migne.book-17-wikitext-e75c7efe"
+original_language = "la"
+original_locus = "In Isaiam XVII, on Is 64:1-3 (Vulgate) (Vallarsi pp. 758-760: the lemma opens on p. 758; «et qui semper promitteris…» stands on p. 759 and «Pulchreque juxta Hebraicum… Descendisti, Verbum caro factum es» on p. 760; Sophia Scriptura unit 17.64.1, PL 24:643c-645b as that record gives it)"
+locus = "Jerónimo, Comentario a Isaías XVII, sobre Is 64, 1-3 (Vulgata)"
+notes = "«Utinam disrumperes coelos, et descenderes; et qui semper promitteris, tu aliquando promissa compleres»; «quasi exauditi essent… Descendisti, Verbum caro factum es». Keep the governing «Pulchreque juxta Hebraicum, quasi exauditi essent» with the clause."
+
+[[renderings]]
+key = "jeronimo-is-64-5-6"
+voice = "own-rendering"
+language = "es"
+original_source_id = "artifact.jerome.commentarii-in-isaiam.2026-12-02-wikisource-migne.book-17-wikitext-e75c7efe"
+original_language = "la"
+original_locus = "In Isaiam XVII, lemma (Vers. 6.) on Is 64:5b-6 (Vulgate) (Vallarsi p. 762; Sophia Scriptura unit 17.64.6, PL 24:647b-647c as that record gives it)"
+locus = "Jerónimo, Comentario a Isaías XVII, sobre Is 64, 5b-6 (Vulgata)"
+notes = "«Ordo praeposterus. Non quia tu iratus es, nos peccavimus; sed quia nos peccavimus, tu iratus es… Sive juxta Hebraicum, qui semper fuimus in peccatis, tua tantum salvabimur misericordia». The paragraph's later contrast of the Law's justice with the Gospel's is not used."
+
+[[renderings]]
+key = "jeronimo-is-64-7"
+voice = "own-rendering"
+language = "es"
+original_source_id = "artifact.jerome.commentarii-in-isaiam.2026-12-02-wikisource-migne.book-17-wikitext-e75c7efe"
+original_language = "la"
+original_locus = "In Isaiam XVII, on Is 64:7 (Vulgate) (Vallarsi p. 764; Sophia Scriptura unit 17.64.7, PL 24:647c-649b as that record gives it)"
+locus = "Jerónimo, Comentario a Isaías XVII, sobre Is 64, 7 (Vulgata; Leccionario 64, 6)"
+notes = "«atque dicemus, Ostende faciem tuam, et salvi erimus (Ps. LXXIX, 4)»: Jerome's join of the hidden face (Is 64:7 Vulgate; Leccionario 64, 6) to the face clause of the refrain verse, Ps 79:4. It is made here, not at Is 63:17, and it is the face clause, not «converte nos», that he cites."
+
+[[renderings]]
+key = "jeronimo-is-64-8"
+voice = "own-rendering"
+language = "es"
+original_source_id = "artifact.jerome.commentarii-in-isaiam.2026-12-02-wikisource-migne.book-17-wikitext-e75c7efe"
+original_language = "la"
+original_locus = "In Isaiam XVII, on Is 64:8 (Vulgate) (Vallarsi p. 765; Sophia Scriptura unit 17.64.8, PL 24:649b-651d as that record gives it)"
+locus = "Jerónimo, Comentario a Isaías XVII, sobre Is 64, 8 (Vulgata; Leccionario 64, 7)"
+notes = "«Si nostra consideremus merita, desperandum est. Si tuam autem clementiam… audemus preces fundere… tamen scientes esse nos filios, audemus dicere…»."
+
+[[renderings]]
+key = "jeronimo-mt-24-36-42"
+voice = "own-rendering"
+language = "es"
+original_source_id = "artifact.jerome.commentariorum-in-evangelium-matthaei.2026-sophia-scriptura-pl26-latin.complete-normalized-aed86f23"
+original_language = "la"
+original_locus = "Commentarii in Matthaeum IV, on Matt 24:36 and 24:42-43 (Sophia Scriptura units 4.11-4.12; PL 26)"
+locus = "Jerónimo, Comentario a Mateo IV, sobre Mt 24, 36 y 24, 42-43"
+notes = "«ut semper incerti de adventu judicis, sic quotidie vivant, quasi die alia judicandi sint» (the OCR reads «aha» for «alia»); «Et non dixit, quia nescimus… sed nescitis». Bede repeats these on Mark 13:32-33: credit Jerome."
+
+[[renderings]]
+key = "aquino-is-63-17"
+voice = "own-rendering"
+language = "es"
+original_source_id = "artifact.thomas-aquinas.expositio-super-isaiam-ad-litteram.2026-11-23-corpus-thomisticum.chapters-50-66-5300798b"
+original_language = "la"
+original_locus = "Super Isaiam c. 63, [85023]"
+locus = "Tomás de Aquino, Comentario a Isaías, c. 63"
+notes = "«fecisti, permittendo, non immittens gratiam… indurasti, permisisti»; «convertere, de ira ad misericordiam, propter servos»; with Ps 89:13 *convertere, domine, usquequo* and Lam 5:21 *converte nos, domine et convertemur*. He does not cite Ps 79."
+
+[[renderings]]
+key = "aquino-is-64-1-5"
+voice = "own-rendering"
+language = "es"
+original_source_id = "artifact.thomas-aquinas.expositio-super-isaiam-ad-litteram.2026-11-23-corpus-thomisticum.chapters-50-66-5300798b"
+original_language = "la"
+original_locus = "Super Isaiam c. 64, [85024]"
+locus = "Tomás de Aquino, Comentario a Isaías, c. 64"
+notes = "*dirumperes*: «vel exinanires temetipsum… et carnem assumeres»; *descendisti*: «ad judicandum nos: praeteritum pro futuro. Vel in uterum virginis. Vel melius, secundum litteralem sensum… quando descendisti ut liberares populum tuum de Aegypto»; *occurristi laetanti… Mystice Simeoni*; «praeposterus ordo… et tamen salvabimur, tua misericordia». Keep his ranking («Vel melius») when quoting the senses."
+
+[[renderings]]
+key = "aquino-1cor-1-7-9"
+voice = "own-rendering"
+language = "es"
+original_source_id = "artifact.thomas-aquinas.super-i-ad-corinthios.latin-corpusthomisticum-web-2026-07-26.c1c-html-8be5b71c"
+original_language = "la"
+original_locus = "Super I ad Corinthios c. 1, lectio 1, [86234]"
+locus = "Tomás de Aquino, Comentario a la Primera Carta a los Corintios, c. 1, lección 1"
+notes = "«confirmabit vos… usque in finem, scilicet vitae vestrae… qui sine crimine invenitur in die mortis, sine crimine perveniet ad diem iudicii»; «Non autem videretur esse fidelis Deus, si nos vocaret ad societatem filii et nobis denegaret, quantum in ipso est, ea, per quae pervenire ad eum possemus»."
+
+[[renderings]]
+key = "crisostomo-1cor-hom-2"
+voice = "own-rendering"
+language = "es"
+original_source_id = "artifact.john-chrysostom.homilies-on-first-corinthians.2026-sophia-scriptura-pg61-greek.complete-normalized-b0125f64"
+original_language = "grc"
+original_locus = "In epistulam I ad Corinthios homilia 2, 1-2 (PG 61; Sophia Scriptura units 2.1-2.2)"
+locus = "Juan Crisóstomo, Homilías sobre la Primera Carta a los Corintios, 2, 1-2"
+notes = "«Οὐδὲ γὰρ ἐγκώμιον τοῦτο ἦν αὐτῶν, ἀλλὰ τῆς τοῦ Θεοῦ χάριτος»; «Ἀποκάλυψιν δὲ λέγει, δεικνὺς ὅτι εἰ καὶ μὴ ὁρᾶται, ἀλλ᾽ ἔστι, καὶ πάρεστι καὶ νῦν, καὶ τότε φανήσεται. Ὑπομονῆς οὖν χρεία»; *Βεβαιώσει* and *Ἀνεγκλήτους* show them still shaken; «Πιστὸς… τουτέστιν ἀληθής. Εἰ δὲ ἀληθής, ἃ ἐπηγγείλατο καὶ ποιήσει». The digitization is OCR: check each clause against the PG page before printing it."
+
+[[renderings]]
+key = "crisostomo-mt-hom-77"
+voice = "own-rendering"
+language = "es"
+original_source_id = "artifact.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-field-greek.complete-normalized-582e48e9"
+original_language = "grc"
+original_locus = "In Matthaeum homilia 77, 2-3 (Field; on Matt 24:36-44)"
+locus = "Juan Crisóstomo, Homilías sobre el Evangelio de Mateo, 77, 2-3"
+notes = "«Οὐκ εἶπεν, οὐκ οἶδα, ἀλλ᾽, οὐκ οἴδατε… ἵνα γρηγορῶσιν, ἵνα ἀεὶ ἕτοιμοι ὦσι»; §3: he tells neither the common end nor each one's death, «ἀεὶ αὐτοὺς βουλόμενος τοῦτο προσδοκᾶν». On Matthew's parallel, not on Mark: say so."
+
+[[renderings]]
+key = "gregorio-hom-9-1"
+voice = "own-rendering"
+language = "es"
+original_source_id = "artifact.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.complete-extracted-text-dc25dd69"
+original_language = "la"
+original_locus = "Homiliae in Evangelia I, 9, 1"
+locus = "Gregorio Magno, Homilías sobre los Evangelios, 9, 1"
+notes = "«Carnis enim locus proprius terra est»: the man going abroad is Christ ascended. On Matt 25:14 (the talents), which Bede carries over to Mark 13:34: credit Gregory."
+
+[[renderings]]
+key = "gregorio-hom-13-3"
+voice = "own-rendering"
+language = "es"
+original_source_id = "artifact.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.complete-extracted-text-dc25dd69"
+original_language = "la"
+original_locus = "Homiliae in Evangelia I, 13, 3"
+locus = "Gregorio Magno, Homilías sobre los Evangelios, 13, 3"
+notes = "The *Vigilat qui…* triad (he watches who keeps the eyes of the mind open to the true light, who keeps by deeds what he believes, who drives off from himself the darkness of torpor and negligence). On Luke 12:35-40: say so."
+
+[[renderings]]
+key = "gregorio-hom-13-5-6"
+voice = "own-rendering"
+language = "es"
+original_source_id = "artifact.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.complete-extracted-text-dc25dd69"
+original_language = "la"
+original_locus = "Homiliae in Evangelia I, 13, 5-6"
+locus = "Gregorio Magno, Homilías sobre los Evangelios, 13, 5-6"
+notes = "§5 the night watches as the ages of life, with «neque sic desperandum est»; §6 «Horam vero ultimam Dominus noster idcirco voluit nobis esse incognitam, ut semper possit esse suspecta…». Gregory's watches are those of Luke 12:38, read as the ages of life, not Mark's four: say so."
+
+[[renderings]]
+key = "beda-mc-13-34-37"
+voice = "own-rendering"
+language = "es"
+original_source_id = "artifact.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.latin-text-b8197766"
+original_language = "la"
+original_locus = "In Marci evangelium expositio, on Mark 13:34 and 13:37"
+locus = "Beda el Venerable, Exposición sobre el Evangelio de Marcos, sobre Mc 13, 34 y 13, 37"
+notes = "Bede's own: «concessa sancti Spiritus gratia, facultatem tribuit bonis operibus serviendi»; the porter as «ordini pastorum ac rectorum spiritalium»; «Non apostoli tantum… sed et omnes vigilare praecipimur. Universi januas cordium nostrorum…»; «Unusquisque enim pro se reddet rationem Deo». His man-abroad sentence and *Vigilat qui* triad are Gregory's; his notes on 13:32-33 are Jerome's."
+
+[[renderings]]
+key = "cirilo-cat-15-1"
+voice = "own-rendering"
+language = "es"
+original_source_id = "artifact.cyril-of-jerusalem.catechetical-lectures.2026-sophia-scriptura-pg33-greek.complete-greek-json-165ed5d1"
+original_language = "grc"
+original_locus = "Catecheses 15, 1 (PG 33)"
+locus = "Cirilo de Jerusalén, Catequesis 15, 1"
+notes = "«Χριστοῦ παρουσίαν καταγγέλλομεν, οὐ μίαν μόνον, ἀλλὰ καὶ δευτέραν…»; the two descents, the first hidden «ὡς ἐπὶ πόκον» (as rain on the fleece), the second manifest; «Οὐχ ἱστάμεθα τοίνυν ἐπὶ τῇ πρώτῃ παρουσίᾳ μόνον, ἀλλὰ καὶ τὴν δευτέραν προσδοκῶμεν». The Greek is an OCR transcription with errors in this section (for example «diti)νων» for αἰώνων): render only clauses whose reading is certain. An unattributed Spanish text of 15.1-3 on aciprensa.com names no translator and is not used."
+
+# ---- Added at iteration 1 of the research stage -----------------------------
+# Own renderings from witnesses read after the cold research review. Each
+# original_source_id is a verified passage record bound in
+# research/source-bindings.toml.
+
+[[renderings]]
+key = "cirilo-alej-is-63-17"
+voice = "own-rendering"
+language = "es"
+original_source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.5-5-22"
+original_language = "grc"
+original_locus = "Commentarius in Isaiam 5.5.22, on LXX Is 63:16-19 (Vulgate 63:16-19; PG 70)"
+locus = "Cirilo de Alejandría, Comentario a Isaías 5.5.22, sobre Is 63, 17"
+notes = "«Πλὴν καταμαλθάξαι δυνάμενος ὁ τῶν ὅλων Θεὸς, ἀπηνῆ καὶ ἄθραυστον ἔχειν αὐτοὺς συγκεχώρηκε νοῦν. Καὶ ταύτης ἕνεκα τῆς αἰτίας, ὅτι μὴ τρυφερὰς ἀπέφηνεν αὐτὰς, αὐτὸς σκληρῦναι λέγεται» (OCR: χεχώρηκε, ἵνεχα, σχληρῦναι); before it, «Ἐσκλήρυναν μὲν γὰρ αὐτοὶ τὰς ἑαυτῶν καρδίας». Do not render the surrounding application to Israel fallen from Christ."
+
+[[renderings]]
+key = "cirilo-alej-is-64-1-3"
+voice = "own-rendering"
+language = "es"
+original_source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.5-5-23"
+original_language = "grc"
+original_locus = "Commentarius in Isaiam 5.5.23, on LXX Is 63:19b-64:2 (Vulgate 64:1-3; PG 70)"
+locus = "Cirilo de Alejandría, Comentario a Isaías 5.5.23, sobre Is 64, 1-3 (Vulgata)"
+notes = "«Ἐὰν γὰρ ἀνοίξῃς τὸν οὐρανὸν, τῇ καθόδῳ τῆς ὀργῆς δηλονότι»; the mountains «δυνάμεις δὲ μᾶλλον τὰς πονηράς, διὰ πολλὴν ἄγαν ὑπεροψίαν, ὄρεσι τοῖς ὑψηλοτάτοις εὖ μάλα παρεικασμένας» (OCR: παρειχασμένας). Say that his Septuagint reads «if you open the heaven» and has no «come down» or «you came down»."
+
+[[renderings]]
+key = "cirilo-alej-is-64-5"
+voice = "own-rendering"
+language = "es"
+original_source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.5-6-1"
+original_language = "grc"
+original_locus = "Commentarius in Isaiam 5.6.1, on LXX Is 64:4b-6 (Vulgate 64:5b-7; Hebrew 64:4b-6; PG 70)"
+locus = "Cirilo de Alejandría, Comentario a Isaías 5.6.1, sobre Is 64, 4 (hebreo; Vulgata 64, 5)"
+notes = "«Ἔδοξέ τισι τῶν ἐξηγητῶν… ἵνα τοιοῦτον ᾖ τὸ λεγόμενον· “Ἰδοὺ ἡμεῖς ἡμάρτομεν, ὠργίσθης δὲ σύ”»; «Οἶμαι δὲ δεῖν ἐκεῖνο εἰπεῖν… τὸ τοὺς ὑπ᾽ αὐτῇ γεγονότας ἀνικάνως ἔχειν πρός γε τὸ δύνασθαι διαφυγεῖν τῆς ἁμαρτίας τὴν ἔφοδον»; «Χωρὶς ἐμοῦ οὐ δύνασθε ποιεῖν οὐδέν»; «ὠργίσθης τοίνυν ἐφ᾽ οἷς δηλονότι πεπαρῳνήκαμεν». The OCR has gaps marked «…» in this unit: render only clauses whose reading is certain. Do not render the following denial of justice to Israel after Christ."
+
+[[renderings]]
+key = "cirilo-alej-is-64-8"
+voice = "own-rendering"
+language = "es"
+original_source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.5-6-2"
+original_language = "grc"
+original_locus = "Commentarius in Isaiam 5.6.2, on LXX Is 64:7-8 (Vulgate 64:8-9; PG 70)"
+locus = "Cirilo de Alejandría, Comentario a Isaías 5.6.2, sobre Is 64, 7 (hebreo; Vulgata 64, 8)"
+notes = "«Παρακαλοῦσι γὰρ ὡς Δημιουργὸν ποιημάτων ἰδίων θέσθαι τινὰ λόγον, καὶ νεῖμαι φειδῶ τοῖς παρ᾽ αὐτοῦ παρενηνεγμένοις εἰς τὸ εἶναι, καὶ ζῆν» (OCR: ξῇν); they ask «οὐ τὸ μηδὲ ὅλως ὀργίζεσθαι» but that the wrath be tempered. Do not render the framing of their offence against the Son or the lament for Jerusalem after the Cross."
+
+[[renderings]]
+key = "atanasio-sal-79"
+voice = "own-rendering"
+language = "es"
+original_source_id = "passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek.79"
+original_language = "grc"
+original_locus = "Expositiones in Psalmos, Ps 79, hypothesis and vv. 19-20 (PG 27:359-362)"
+locus = "Exposiciones de los Salmos atribuidas a san Atanasio, Sal 79"
+notes = "Hypothesis: «Ἱκετείαν οὖν προβάλλεται, ἀξιῶν ἐπιφάνειαν γενέσθαι τοῦ Σωτῆρος ἡμῶν»; v. 20: «Συνεχῶς τὴν ἱκεσίαν προβάλλεται, ἐπισπεύδων τὴν ἐπιφάνειαν γενέσθαι τοῦ Μονογενοῦς, δι᾽ οὗ καὶ σωθήσονται»; v. 19: «οὐκ ἄν ποτε ἀποστῶμεν ἀπὸ σοῦ… τουτέστι Χριστιανοί». The label names the work as printed under Athanasius's name (PG 27 is partly a catena). The son of man of vv. 16 and 18 is the Greek's, not the Spanish psalm's."
+
+[[renderings]]
+key = "atanasio-sal-84-13"
+voice = "own-rendering"
+language = "es"
+original_source_id = "passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek.84"
+original_language = "grc"
+original_locus = "Expositiones in Psalmos, Ps 84:10-13 (PG 27:369-374)"
+locus = "Exposiciones de los Salmos atribuidas a san Atanasio, Sal 84, 10-13"
+notes = "v. 10: «Τὴν μετὰ σαρκὸς οἰκονομίαν τοῦ Μονογενοῦς διὰ τούτων σημαίνει»; v. 13: «Ὅταν, φησί, καθ᾽ ὑπερβολὴν χρηστότητος ἐπιλάμψῃ τοῖς ἐπὶ τῆς γῆς ὁ Κύριος, τότε καὶ ἡμεῖς, νοητὴ ὑπάρχοντες γῆ, τοὺς πνευματικοὺς καρποὺς ἀποδώσομεν τῆς δικαιοσύνης». Label as above."
+
+[[renderings]]
+key = "aquino-sal-24-1-3"
+voice = "own-rendering"
+language = "es"
+original_source_id = "passage.thomas-aquinas.super-psalmos.latin-corpusthomisticum-web-2026-07-28.psalm-24-n2"
+original_language = "la"
+original_locus = "Super Psalmos 24, nn. 1-2 ([86993]-[86994], reportatio of Reginald of Piperno; Corpus Thomisticum)"
+locus = "Tomás de Aquino, Comentario a los Salmos, Sal 24, 1-3"
+notes = "[86993]: «ego levavi animam meam ad te per contemplationem, bonitatem tuam inspiciens, et per amorem»; «fiduciam talem habemus per Christum ad Deum, non quod sufficientes simus cogitare a nobis aliquid». [86994]: «Illi sustinent eum qui cum longanimitate eum expectant: Habac. 2: si moram fecerit, expecta eum, quia veniens veniet». He comments on the Vulgate's «sustinent», not the antiphon's «exspectant». The [86993] clauses are controlled by passage 24.n1, also bound."
+
+[[renderings]]
+key = "bernardo-missus-est-1-3"
+voice = "own-rendering"
+language = "es"
+original_source_id = "passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.1.3"
+original_language = "la"
+original_locus = "Homiliae super Missus est 1, 3 (PL 183:57-58); also 1, 1 (PL 183:55-57)"
+locus = "Bernardo de Claraval, Homilías sobre «Missus est» 1, 3"
+notes = "1, 3: «Christus autem hujus seminis et horum florum non immerito fructus esse intelligitur, dicente David: Dominus dabit benignitatem, et terra nostra dabit fructum suum». 1, 1: «quando Domino dante benignitatem, et terra nostra reddente fructum suum… misericordia et veritas obviaverunt sibi». An application of Ps 84:13 in a homily on Luke 1:26-27, not an exposition of the psalm: say so."

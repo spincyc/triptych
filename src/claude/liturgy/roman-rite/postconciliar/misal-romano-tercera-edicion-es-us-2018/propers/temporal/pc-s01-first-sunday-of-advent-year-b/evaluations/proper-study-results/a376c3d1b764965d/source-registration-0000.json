@@ -1,0 +1,200 @@
+{
+  "admitted_passage_ids": [
+    "passage.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.79.1",
+    "passage.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.79.2",
+    "passage.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.79.3",
+    "passage.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.79.4",
+    "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-15",
+    "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-16",
+    "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-9",
+    "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-13-32",
+    "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-13-33-37",
+    "passage.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.13.1-6-luke-12",
+    "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.17-63-15",
+    "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.17-64-1",
+    "passage.jerome.commentariorum-in-evangelium-matthaei.2026-sophia-scriptura-pl26-latin.liber-4-11",
+    "passage.jerome.commentariorum-in-evangelium-matthaei.2026-sophia-scriptura-pl26-latin.liber-4-12",
+    "passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-field-greek.homily-77",
+    "passage.john-chrysostom.homilies-on-first-corinthians.2026-sophia-scriptura-pg61-greek.homily-02"
+  ],
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/research/source-dispositions.toml",
+  "checks": {
+    "binding-digests": "ran; digests used for every row",
+    "make check-sources": "pass on the final run",
+    "source-dispositions --mode source": "pass",
+    "tools/source-library validate": "pass (artifact=14888 edition=15695 work=11520 bindings=11701)",
+    "tools/tpt source-reader structure --strict": "pass, written to .scratch/browser-data-work",
+    "tools/tpt source-reader structure --strict --check": "pass (current)"
+  },
+  "deferred_or_rejected": [
+    {
+      "disposition": "deferred",
+      "id": "jerome-in-isaiam-xvii-wikitext-is-63-17-64-8",
+      "missing_criteria": [
+        "passage-record",
+        "natural-excerpt-boundary"
+      ]
+    },
+    {
+      "disposition": "deferred",
+      "id": "aquinas-super-isaiam-c-63-64",
+      "missing_criteria": [
+        "publishable-controller",
+        "tracked-text-controller",
+        "passage-record",
+        "natural-excerpt-boundary"
+      ]
+    },
+    {
+      "disposition": "deferred",
+      "id": "augustine-en-ps-79-12-14-latin-part-8",
+      "missing_criteria": [
+        "passage-record"
+      ]
+    },
+    {
+      "disposition": "deferred",
+      "id": "gregory-hom-evang-9-1-matt-25-14",
+      "missing_criteria": [
+        "passage-record",
+        "natural-excerpt-boundary"
+      ]
+    },
+    {
+      "disposition": "deferred",
+      "id": "augustine-ep-199-1-3-mark-13-35-37",
+      "missing_criteria": [
+        "publishable-controller",
+        "tracked-text-controller",
+        "passage-record",
+        "natural-excerpt-boundary"
+      ]
+    },
+    {
+      "disposition": "deferred",
+      "id": "aquinas-super-i-cor-c1-l1",
+      "missing_criteria": [
+        "publishable-controller",
+        "tracked-text-controller",
+        "passage-record",
+        "natural-excerpt-boundary"
+      ]
+    },
+    {
+      "disposition": "deferred",
+      "id": "augustine-en-ps-24-bac-spanish",
+      "missing_criteria": [
+        "publishable-controller",
+        "tracked-text-controller",
+        "passage-record"
+      ]
+    },
+    {
+      "disposition": "deferred",
+      "id": "augustine-en-ps-79-bac-spanish",
+      "missing_criteria": [
+        "publishable-controller",
+        "tracked-text-controller",
+        "passage-record"
+      ]
+    },
+    {
+      "disposition": "deferred",
+      "id": "augustine-en-ps-84-bac-spanish",
+      "missing_criteria": [
+        "publishable-controller",
+        "tracked-text-controller",
+        "passage-record"
+      ]
+    },
+    {
+      "disposition": "deferred",
+      "id": "augustine-ep-199-bac-spanish",
+      "missing_criteria": [
+        "publishable-controller",
+        "tracked-text-controller",
+        "passage-record",
+        "natural-excerpt-boundary"
+      ]
+    },
+    {
+      "disposition": "deferred",
+      "id": "augustine-en-ps-24-latin-wikisource-part-3",
+      "missing_criteria": [
+        "passage-record"
+      ]
+    },
+    {
+      "disposition": "deferred",
+      "id": "cyril-catechesis-15-1-greek",
+      "missing_criteria": [
+        "scripture-extent",
+        "canonical-scripture-edge",
+        "work-locus-grammar",
+        "passage-record",
+        "page-image-collation"
+      ]
+    },
+    {
+      "disposition": "deferred",
+      "id": "bellarmine-explanatio-1611-ps-79-4",
+      "missing_criteria": [
+        "page-image-collation",
+        "passage-record",
+        "natural-excerpt-boundary"
+      ]
+    },
+    {
+      "disposition": "rejected",
+      "id": "cyril-catechesis-15-1-3-aciprensa-spanish",
+      "missing_criteria": [
+        "edition-translator-credit",
+        "publishable-controller",
+        "scripture-extent"
+      ]
+    }
+  ],
+  "disposition": "PASS",
+  "inventory_diff": {
+    "claude-classification-review-v1.toml": "one new row for the leaf: finding-aid, historical-primary, institutional-current, liturgical, magisterial, patristic, repository-internal, scholastic, scripture; snapshots resealed; audited_on left at 2026-12-09.",
+    "claude-publications-v1.toml": "publication_count 85->86, files 3783->3798; es-US owner roots gain propers/temporal/shared; new document for the pc-s01 leaf (sources-categorized) and its 14 leaf files plus the shared formulary verified.md; refreshed hashes for the three es-US registry files changed by earlier stages; snapshot updated. No other rows changed.",
+    "source-family-migration-v1.toml": "canonical_catalog_snapshot and snapshot only (families = [], so catalog acceptance is allowed)."
+  },
+  "iteration": 0,
+  "notes": [
+    "propers/verified.md (context-owned) still describes the readings page as unregistered; it is now registered as ...lecturas-diarias.2026-12-12-page-for-2026-11-29.leccionario-2-0d1391ba. Not edited.",
+    "augustinus.it's link norms forbid deep links. The source_url fields are identity metadata; a publication should point readers to www.augustinus.it.",
+    "Coordination: pc-s02 may register the same augustinus.it copyright and welcome pages, the Spanish IGMR captures, or a lecturas page. The work and edition ids created here should be reused there.",
+    "Independence: no closed material was opened; counterpart research and dispositions were read as leads only."
+  ],
+  "registered_source_ids": [
+    "artifact.augustine.enarrationes-in-psalmos.2026-12-12-spanish-bac-augustinus-it.esposizione-salmo-026-82576268",
+    "artifact.augustine.enarrationes-in-psalmos.2026-12-12-spanish-bac-augustinus-it.esposizione-salmo-098-a172bbb0",
+    "artifact.augustine.enarrationes-in-psalmos.2026-12-12-spanish-bac-augustinus-it.esposizione-salmo-103-d8ad496f",
+    "artifact.augustine.epistula-199.2026-12-12-spanish-bac-augustinus-it.lettera-204-02b0c100",
+    "artifact.augustinus-it.spanish-copyright-notice.2026-12-12-web-state.copyright-html-24f243b7",
+    "artifact.augustinus-it.spanish-welcome-page.2026-12-12-web-state.benvenuto-html-0a4160af",
+    "artifact.augustine.enarrationes-in-psalmos.2026-12-12-latin-migne-wikisource.wikisource-part-3-raw-7dc03d0b",
+    "artifact.augustine.enarrationes-in-psalmos.2026-12-12-latin-migne-wikisource.wikisource-part-3-html-283a3d28",
+    "artifact.cyril-of-jerusalem.catechetical-lectures.2026-sophia-scriptura-pg33-greek.complete-greek-json-165ed5d1",
+    "artifact.cyril-of-jerusalem.catechetical-lectures.2026-sophia-scriptura-pg33-greek.work-page-html-25aeb166",
+    "artifact.hebrew-bible.masoretic-text.oshb-morphhb-db6c5c9b.wlc-isaiah-xml-0807678d",
+    "artifact.hebrew-bible.masoretic-text.oshb-morphhb-db6c5c9b.wlc-psalms-xml-f8ca52eb",
+    "artifact.catholic-church.catechism.2026-12-12-spanish-vatican-web.p1s2c2a7-4a702e15",
+    "artifact.united-states-conference-of-catholic-bishops.lecturas-diarias.2026-12-12-page-for-2026-11-29.leccionario-2-0d1391ba",
+    "artifact.catholic-church.institutio-generalis-missalis-romani.2019-spanish-us-usccb-web.wayback-2026-10-07-chapter-ii-4bc66e8c",
+    "artifact.catholic-church.institutio-generalis-missalis-romani.2019-spanish-us-usccb-web.wayback-2026-06-13-chapter-vii-fd465f07",
+    "artifact.catholic-church.institutio-generalis-missalis-romani.2019-spanish-us-usccb-web.wayback-2026-03-10-chapter-viii-35b6e579",
+    "artifact.catholic-church.institutio-generalis-missalis-romani.2019-spanish-us-usccb-web.wayback-2026-04-22-landing-637626d9",
+    "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1611-brescia-bozzola.internet-archive-djvu-text-0edd3ea8",
+    "artifact.cyril-of-jerusalem.catechetical-lectures.2026-12-12-aciprensa-spanish-web.recurso-2710-101cf8ef"
+  ],
+  "stage": "source-registration",
+  "summary": "Registered 20 new artifacts (11 editions, 3 works) for every source research and context resolution read but had not registered; bound them as bindings 41-60; wrote research/source-dispositions.toml (62 rows over 60 bindings: 16 admitted, 13 deferred, 1 rejected, 31 not-commentary, 1 lead; 16 distinct admitted passages). Every renderings source_id and original_source_id resolves (Augustine Spanish and CEC ids moved to date-first edition ids). scope.md's matrix and section 6 reconciled, with Bellarmine 1611 and the aciprensa Cyril page added as inspected and unused. Checks: source-dispositions, source-library validate, source-reader structure --strict and --check, make check-sources all pass after a scoped Claude inventory refresh, a classification for the new leaf, and catalog acceptance in the bootstrap family ledger.",
+  "tool_defect": "tools/source-inventory refresh refuses an edition-proper owner whose recorded roots were written as the existing-only subset once a new root such as propers/temporal/shared appears: validation with allow_source_drift requires the full rule definition, and the legacy exception covers only the en-US owner. The error was 'claude-publications-v1.toml: owners[5] does not match explicit ownership rules'. Workaround in data only: before refreshing, set the es-US owner roots to the rule's four-root form and resealed the snapshot to the value the tool reported. Refresh then rewrote the owner from the tree. tools/ was not edited. A run of refresh with no path argument rewrote the GPT publications-v1.toml audited_on date; that one line was put back to 2026-12-11 by hand, and the GPT file has no diff.",
+  "tracked_payloads": [
+    "enarrationes-part-3.wiki (CC BY-SA 4.0)",
+    "Cyril source.json (CC0)",
+    "OSHB Isa.xml and Ps.xml (CC BY 4.0)"
+  ]
+}

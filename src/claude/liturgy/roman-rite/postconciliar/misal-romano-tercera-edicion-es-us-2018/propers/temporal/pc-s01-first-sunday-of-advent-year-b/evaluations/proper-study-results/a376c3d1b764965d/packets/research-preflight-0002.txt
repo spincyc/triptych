@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: 26fd63bbfbd4cb9d8f7edf329c000acd8b22a3e6ba13dcfaada20fc5b7349a74
+RUN_ID: a376c3d1b764965d
+COMMIT: 5418aa425577cd5e87cca0daa2b3dcdeca0bb67e
+STAGE: research-preflight
+ITERATION: 2
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2026-11-29","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b","provider":"claude","research_handoff":"workflows/handoffs/spanish-advent-2026-12-12/pc-s01.md"}
+DOCUMENT_ROOT: src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-009","location":"src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/research/scope.md section 7 (Counterpart leads: re-verified, changed, dropped) and section 10 (Leads left open); research/interpretations.md element tables, Collect, Preface and Prayer over the Offerings rows","problem":"The handoff's claim skeleton carries three counterpart element warrants taken from the English owner's findings. For the Collect: 'the prayer was an Advent prayer in the Gelasian (owner finding 6)'. For the Prayer over the Offerings: 'Verona no. 372 (owner finding 7)'. For the Preface: 'the Verona Ascension prayer', with 'Verona *sperare* replaced by *vigilantes\u2026 exspectare* (owner finding 8)'. The Spanish records rightly do not carry them: the Collect and Prayer over the Offerings rows are [synthesis], and the Preface rows cite Universal Norms 39 and the Missal's own words. The es-US owner's verified.md leaves 'the antecedents of the orations, the Preface and the blessing (research)' outstanding, and research/context.md lists the same owner question in its remaining plan. But scope.md section 7 does not record the drop or its reason, and section 10 does not list the antecedents as open. The Spanish review contract requires scope.md to record every counterpart lead as re-verified, changed or dropped.","required_result":"Under Dropped in scope.md section 7, record the three owner-finding leads (Gelasian Collect; Verona no. 372 behind the Prayer over the Offerings; the Verona Ascension prayer behind the Preface, with sperare replaced by vigilantes\u2026 exspectare) and why they were not carried: the es-US owner has not verified the antecedents and no sacramentary witness was read. List the antecedents of the orations, Preface and blessing in section 10. Alternatively, re-verify them at a held sacramentary witness and bind it.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

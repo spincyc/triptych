@@ -125,6 +125,19 @@ gained the two Christmas handbooks and their shared index was updated.
 All existing reader editions, including the three Fourth Sunday of Advent
 readers, retained their recorded hashes.
 
+**pc-s01: accepted on `feature/spanish-s01`, not yet merged.** Run
+`a376c3d1b764965d` (proper-study v22) reached ACCEPTED on 2026-12-14 with
+66 packets, 66 results and 29 interventions and no escalations. The
+[cycles record](workflows/reviews/claude-es-pc-s01-production-2026-12-12/CYCLES.md)
+gives the eleven cycles, the host interventions and what is left for other
+owners; the engine record is archived in the leaf. The
+[Spanish catalog](es/library/novus-ordo-liturgy.md) links the study,
+concise study and homily readers, and the release records, inventories and
+browser products are current. Native print: the concise study and homily
+compile; the study fails on a Latin Modern italic small-caps shape in the
+shared `spanishwitness` label style, a shared-template fix the coordinator
+is making. Merge into `feature/spanish`, `main` and Pages remain open.
+
 ## GPT Fourth Sunday of Advent in the 1962 Missal
 
 <!-- promised-deliverable: gpt-1962-advent-4-2026-12-20 -->

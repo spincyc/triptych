@@ -1,0 +1,6 @@
+{
+  "encoded": false,
+  "stage": "install-publication",
+  "text": "Host note for install-publication 0. Base state: commits 0a640bc81d (sources and shared records), 982d84adad (leaf checkpoint), the coordinator's web-tooling cherry-picks 63b3e33380 and 17c0a0e3eb, and 2f892bc0ff (generate-web receipt and evaluation record after web-review 0 passed); the tree is clean. The installer is cleared to run tools/browser-products record and check (heavy: one at a time under the memory rule) and to write this publication's release, Spanish catalog cell, inventory, classification and rights records, the document catalog, web-edition.toml inspection and production-audit entry, by the owning tools. It does not run tools/browser-products build or make targets that trigger it; the native TeX runtime is already verified in .scratch/native-tex-runtime. Read-only context: the accepted review results research-review 0-2, study-review 0-5, synthesis-review 0-3, homily-review 0-3, web-review 0, and generate-web 0. Other productions run in separate worktrees; keep shared-file changes to this publication's own entries. If an owning tool refuses for a tool defect, stop and report the exact error; no workaround in tools or data. No print export is requested. The driver commits the installation. No content conclusion.",
+  "timestamp": "2026-12-13T18:27:02Z"
+}

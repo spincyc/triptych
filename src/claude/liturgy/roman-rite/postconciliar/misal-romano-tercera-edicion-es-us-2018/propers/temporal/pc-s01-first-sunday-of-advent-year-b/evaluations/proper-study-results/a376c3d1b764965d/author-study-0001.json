@@ -1,0 +1,14 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/main.tex",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "GATE-COMPONENT-CONTRACT",
+      "note": "English sense labels replaced by the es-US labels in all three lanes; scripts/_proper_study.py check --phase content --edition research with all required contracts now exits 0.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "stage": "author-study",
+  "summary": "Repaired the study preflight's component-contract failure: the four-senses labels in all three interpretations (sections/20-rasgar-los-cielos.tex, 30-velar-a-la-puerta.tex, 40-barro-y-alfarero.tex) now read Literal., Aleg\u00f3rico., Moral., Anag\u00f3gico. No other study prose, quotation or manifest changed. Every study-preflight check now passes when run serially, unquoted-not-quoted included, and so does provenance-matches-run. The web probe converts with the Spanish labels. research/production-review.md records iteration 1."
+}

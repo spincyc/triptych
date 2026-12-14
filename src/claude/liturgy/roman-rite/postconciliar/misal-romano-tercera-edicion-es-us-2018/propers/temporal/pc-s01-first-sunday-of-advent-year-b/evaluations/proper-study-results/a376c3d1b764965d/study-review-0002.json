@@ -1,0 +1,561 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "STU-020",
+      "location": "sections/10-cada-texto.tex:188-195; research/production-review.md:65-67",
+      "problem": "The paragraph on the Passion says that in Mark's Passion narrative \u00abreaparecen palabras de este pasaje\u00bb and gives as its first instance \u00abSeg\u00fan la Vulgata, Jes\u00fas lleg\u00f3 vespere a la cena (14, 17)\u00bb. The registered Clementine Vulgate reads \u00absero, an media nocte, an galli cantu, an mane\u00bb at Mk 13, 35; vespere is the word of 14, 17 only (the Nova Vulgata has the same two different words). The first piece of evidence offered for a verbal echo is therefore false, and production-review.md records the observation as read in the registered Clementine. The sentence is also ungrammatical: after the main clause, \u00ab; que en Getseman\u00ed\u2026 ; que el gallo cant\u00f3\u2026 y que mane llevaron\u2026\u00bb hang without a governing verb. And \u00abtres veces, encontr\u00f3 dormidos a los disc\u00edpulos (invenit eos dormientes, 14, 37. 40)\u00bb gives the Latin phrase for two verses; the third coming (14, 41) has \u00abvenit tertio\u2026 Dormite jam\u00bb.",
+      "repair_target": "study",
+      "required_result": "Claim only the verbal links the Vulgate has: invenit eos dormientes (14, 37. 40) against inveniat vos dormientes (13, 36), the cock (gallus\u2026 cantavit, 14, 72, against galli cantu) and mane (15, 1). Either drop the evening link or state it as a correspondence of hour with different Latin words (sero, vespere); if a verbal link is wanted, ground it in the Greek opse and opsias and say so. Give the sentence a governing verb and make the count match the verses cited. Plain rewrite: \u00abEl relato de la Pasi\u00f3n, que Marcos empieza inmediatamente, recorre las mismas horas. Jes\u00fas llega a la cena al atardecer (14, 17); en Getseman\u00ed encuentra dormidos a los disc\u00edpulos (invenit eos dormientes, 14, 37. 40), como en 13, 36 se teme que el due\u00f1o los encuentre dormidos (inveniat vos dormientes), y vuelve por tercera vez (14, 41); el gallo canta tras las negaciones de Pedro (14, 72), y mane llevan a Jes\u00fas ante Pilato (15, 1).\u00bb Correct the production-review note to match.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-021",
+      "location": "sections/20-rasgar-los-cielos.tex:100-102",
+      "problem": "The study puts its own question (\u00abSi el ruego de Isa\u00edas fue escuchado en la Encarnaci\u00f3n, \u00bfpor qu\u00e9 la Iglesia lo repite cada Adviento?\u00bb) and says that Cyril of Jerusalem \u00abcontesta\u00bb it. Catechesis 15, 1, read in the registered Greek, proclaims two comings of Christ and says we await the second; it does not take up Isaiah's prayer or its repetition and does not cite Isaiah 64. editorial.md: \u00ab\"Answer\" is for someone answering a question actually put\u00bb, and \u00abno question answered in the next breath\u00bb. Isolated instance.",
+      "required_result": "Credit Cyril with what he says and state the link to Isaiah as the study's inference. Plain rewrite: \u00abSan Cirilo de Jerusal\u00e9n, al comienzo de la catequesis que dedica a la segunda venida, ense\u00f1a que hay dos venidas de Cristo: [cita]. Le\u00eddo con \u00e9l, el ruego de Isa\u00edas, escuchado en la Encarnaci\u00f3n, puede dirigirse tambi\u00e9n a la segunda.\u00bb",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-022",
+      "location": "sections/20-rasgar-los-cielos.tex:120-121; sections/30-velar-a-la-puerta.tex:54-55, 137-144, 180; sections/40-barro-y-alfarero.tex:193-196; the Preface paraphrase also at sections/00-apertura.tex:44, sections/05-textos.tex:197-199, sections/10-cada-texto.tex:209-210, sections/40-barro-y-alfarero.tex:188-189",
+      "problem": "Several elements are mentioned without the argument using them, and the same paraphrase is carried from section to section. \u00abLa oraci\u00f3n sobre las ofrendas pide que la piedad que Dios da a vivir ahora se vuelva premio de la redenci\u00f3n eterna\u00bb stands word for word in the first interpretation (20:120-121) and the second (30:137-138), connected in neither to what precedes or follows. In the second interpretation the acclamation has a sentence of its own that the paragraph does not use (30:54-55), and 30:137-144 runs four elements in a row of clauses; in the third the solemn blessing is appended to the Preface paragraph (40:193-196). The Preface's \u00ablos que ahora velan\u2026 lo que se atreven a esperar\u00bb recurs in six places. The profile allows a lightly touched text a clause; editorial.md (\u00abSay it once\u00bb) forbids carrying a phrase from section to section as a refrain. Advisory: residue of the earlier element-coverage repairs, not a pattern recurring through one section's argument.",
+      "required_result": "Where an interpretation does not use an element, give it at most a clause attached to a point the section makes, or leave it to the section on each text; do not repeat one sentence in two interpretations. Plain rewrites: in 20:120-121 delete the offerings sentence, so the paragraph ends with Chrysostom's \u00abHace falta, pues, paciencia\u00bb; in 30:137-139 delete it and begin \u00abLa oraci\u00f3n despu\u00e9s de la Comuni\u00f3n llama a los fieles caminantes\u2026\u00bb; in 30:141-143 shorten to \u00abEl Prefacio los llama vigilantes, los que velan\u00bb, since 05 and 10 have already given the whole clause.",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-023",
+      "location": "sections/50-comparacion.tex:53; sections/40-barro-y-alfarero.tex:190; sections/90-aparato.tex:43",
+      "problem": "00-apertura (lines 62-66) promises that where Torres Amat's numbering departs from the Leccionario's both numbers are given, and the study elsewhere labels Vulgate numbers (\u00abIs 64, 3 (Vulgata)\u00bb, \u00abIs 64, 7 (Vulgata; Leccionario 64, 6)\u00bb). Three running-text citations give the Vulgate number alone: \u00abJer\u00f3nimo oye en Is 64, 1\u00bb (Leccionario 63, 19b), \u00absobre Is 64, 8\u00bb (Leccionario 64, 7) and, in the scope appendix, \u00aba Is 64, 8\u00bb. A reader using the Leccionario finds 64, 1 in the omitted segment and 64, 8 after the end of the reading.",
+      "required_result": "Give both numbers, as the opening promises: \u00abIs 63, 19b (Vulgata 64, 1)\u00bb and \u00abIs 64, 7 (Vulgata 64, 8)\u00bb.",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-024",
+      "location": "sections/10-cada-texto.tex:200-201, 207-208; sections/30-velar-a-la-puerta.tex:21, 88-90",
+      "problem": "Four small slips of quotation or verbal precision. (1) 10:207-208 prints the Preface as \u00abin gloria maiestatis\u00bb; the editio typica reads \u00abin suae gloria maiestatis\u00bb, and 05:197-198 itself renders \u00aben la gloria de su majestad\u00bb: a word is dropped inside a Latin quotation without an ellipsis. (2) 10:200-201, \u00abla redenci\u00f3n eterna, de la que esa piedad se convierte en premio\u00bb, is muddled Spanish and turns the Latin round (quod nostrae devotioni concedis effici temporali, tuae nobis fiat praemium redemptionis aeternae: what is granted to devotion in time is to become for us the reward of eternal redemption). (3) 30:88-90 calls iustis operibus and servat operando \u00abla misma palabra\u00bb; they are a noun and a verb of one root. (4) 30:21 renders Jerome's \u00abquasi die alia judicandi sint\u00bb (the reading renderings.toml records) as \u00abcomo si ese mismo d\u00eda\u00bb, which renders Bede's \u00abilla\u00bb, not the witness named.",
+      "required_result": "(1) Print \u00abin suae gloria maiestatis\u00bb. (2) Rewrite, for example: \u00abPone en relaci\u00f3n dos tiempos y pide que lo que Dios concede vivir a la piedad de los fieles en este tiempo se les convierta en premio de la redenci\u00f3n eterna.\u00bb (3) Say \u00abla palabra de la misma ra\u00edz que la segunda frase de Gregorio\u00bb or \u00abobras justas\u2026, como en la segunda frase de Gregorio, donde vela el que guarda con sus obras lo que cree\u00bb. (4) Render the reading recorded (\u00abcomo si al d\u00eda siguiente hubieran de ser juzgados\u00bb), or name the witness whose reading is followed.",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-025",
+      "location": "sections/90-aparato.tex:62, 65-66",
+      "problem": "\u00abque se genera a partir de un registro com\u00fan a todas las ediciones y cuyas filas est\u00e1n en ingl\u00e9s\u00bb describes repository mechanics (generation, a shared record, rows); editorial.md: \u00abApparatus may use the precise scholarly term, never repository mechanics.\u00bb \u00abNo se ley\u00f3 el Bendicional espa\u00f1ol.\u00bb stands alone at the end of a paragraph about commentaries, and the reader is not told what it would have supplied (the blessing of the Advent wreath).",
+      "required_result": "Plain rewrites: \u00abLa fecha y el lugar de cada pasaje b\u00edblico, con sus fundamentos, se tratan en el ap\u00e9ndice Fecha y lugar de los textos b\u00edblicos, cuyas entradas est\u00e1n en ingl\u00e9s.\u00bb and \u00abNo se consult\u00f3 el Bendicional espa\u00f1ol, que trae la bendici\u00f3n de la corona de Adviento.\u00bb",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-026",
+      "location": "sections/10-cada-texto.tex:114-116, 123-124; sections/20-rasgar-los-cielos.tex:95-96",
+      "problem": "Three sentences add nothing at their place. 10:114-116, \u00abSeg\u00fan la Instrucci\u00f3n General del Misal Romano (n. 61), el salmo responsorial se canta despu\u00e9s de la primera lectura\u00bb, interrupts a paragraph about the refrain and the verb \u0161\u00fbb with a fact the argument does not use; 10:123-124, \u00abLa petici\u00f3n de conversi\u00f3n es, por tanto, del lat\u00edn y del hebreo, no de la respuesta espa\u00f1ola\u00bb, restates the sentence before it; 20:95-96, \u00abEn los dos salmos, pues, Agust\u00edn entiende que lo que se pide es Cristo\u00bb, restates the two sentences before it. editorial.md: \u00abA paragraph ends when its information ends.\u00bb Scattered, not recurring through one section.",
+      "required_result": "Delete the three sentences; if the General Instruction is wanted, cite it where the psalm's place in the rite matters to the argument.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 2,
+  "observations": [
+    {
+      "location": "sections/20-rasgar-los-cielos.tex; sections/40-barro-y-alfarero.tex; sections/50-comparacion.tex",
+      "note": "Jerome on Is 63:17-64:8, Aquinas on Is 63-64 and 1 Cor 1, and Cyril of Alexandria 5.6.1 were checked in the registered texts; every rendering and every account of their disagreements checked is accurate, including Jerome's Exodus 4:22 where the Migne print has \u00abEzech.\u00bb."
+    },
+    {
+      "location": "sections/05-textos.tex",
+      "note": "The Torres Amat witnesses for Is 63:16-17; 64:1, 3-8 and Mk 13:33-37 match the tracked verse text word for word, with the unread parts marked."
+    },
+    {
+      "location": "generated/scriptural-date-location.tex",
+      "note": "Not reviewed as prose. Its title matches what 00 and 90 call it; no authored sentence restates or contradicts its dates."
+    }
+  ],
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/00-apertura.tex",
+          "references": [
+            "propers/verified.md",
+            "research/context.md",
+            "research/scope.md",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "appointed-texts",
+          "kind": "appointed-text",
+          "path": "sections/05-textos.tex",
+          "references": [
+            "propers/verified.md",
+            "research/context.md",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [
+            "appointed-texts"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "each-element",
+          "kind": "proper-treatment",
+          "path": "sections/10-cada-texto.tex",
+          "references": [
+            "propers/verified.md",
+            "research/context.md",
+            "research/scope.md",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [
+            "each-element"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "rend-the-heavens",
+          "kind": "interpretive-lane",
+          "path": "sections/20-rasgar-los-cielos.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [
+            "each-element"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "watch-at-the-door",
+          "kind": "interpretive-lane",
+          "path": "sections/30-velar-a-la-puerta.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [
+            "each-element"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "clay-and-faithful-potter",
+          "kind": "interpretive-lane",
+          "path": "sections/40-barro-y-alfarero.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [
+            "rend-the-heavens",
+            "watch-at-the-door",
+            "clay-and-faithful-potter"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "comparison",
+          "kind": "front-matter",
+          "path": "sections/50-comparacion.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "communion-antiphon"
+          ],
+          "key": "scriptural-date-location",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex",
+            "research/chronology.toml",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "liturgical-resolution",
+          "kind": "terminal-apparatus",
+          "path": "sections/85-resolucion-liturgica.tex",
+          "references": [
+            "instance/manifest.md",
+            "research/context.md",
+            "propers/verified.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "study-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/90-aparato.tex",
+          "references": [
+            "propers/verified.md",
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b",
+      "element_keys": [
+        "entrance-antiphon",
+        "collect",
+        "first-reading",
+        "responsorial-psalm",
+        "second-reading",
+        "acclamation",
+        "gospel",
+        "prayer-over-offerings",
+        "preface",
+        "communion-antiphon",
+        "prayer-after-communion",
+        "solemn-blessing"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Jerome",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Cyril of Jerusalem",
+            "Cyril of Alexandria",
+            "Athanasius of Alexandria",
+            "Bernard of Clairvaux",
+            "John Chrysostom",
+            "Gregory the Great",
+            "Bede"
+          ],
+          "carrying_authors": [
+            "Jerome",
+            "Augustine of Hippo",
+            "Cyril of Jerusalem",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "rend-the-heavens"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "rend-the-heavens",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Jerome",
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Gregory the Great",
+            "Bede",
+            "Thomas Aquinas"
+          ],
+          "carrying_authors": [
+            "Jerome",
+            "Augustine of Hippo",
+            "Gregory the Great",
+            "John Chrysostom",
+            "Bede"
+          ],
+          "component_keys": [
+            "watch-at-the-door"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "watch-at-the-door",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Jerome",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Cyril of Alexandria",
+            "Bede"
+          ],
+          "carrying_authors": [
+            "Jerome",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Cyril of Alexandria"
+          ],
+          "component_keys": [
+            "clay-and-faithful-potter"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "clay-and-faithful-potter",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-date-location",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b",
+    "files": {
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/generated/scriptural-date-location.tex": "5838085a3e82abc4d8402e6597a19056584fba01649f82b3691671310ada1672",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/instance/manifest.md": "c8bfef0678dcec284aeb7db6bc5b51a30a2536bbb04f7e6710c9549d7fc78789",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/main.tex": "64bfd9497b763b07906ccd9e4851f5a186a70dcc998aadd1d5ef1cf7a172bcad",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/propers/verified.md": "e3eeb9ad8b67fa9bc241cbe87ed4a281b2030a432007e80aec9a85bcc5c555ca",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/research/chronology-annotations.tex": "e359f14be1cbf4f38ba769c74ea4da66c12abe7187edfbe1ccf1ac5094e25c25",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/research/chronology-table.tex": "f3e96fde5470d767bdeb5886d4c9961d7c91845c659a45d71d3c440aa47d79e5",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/research/chronology.toml": "07e814d19c31ddb1a2797d1dadac89a41792d24a9362c47591329f911630a9d3",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/research/context.md": "a6b4f27cbed1a9e1141dbd0d7aec0b9503e67a0502086a95031a3ca0e86151dc",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/research/interpretations.md": "90700726943b7a12ac7e220ed1ee291d140dc5e4f6aff74d227ecc5c933a1004",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/research/renderings.toml": "9d42beb689ab4b45bdc33907e1120d170fba754a6ffe460f1b277c7c0103168b",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/research/scope.md": "cc6e012ab8cab7e0ce0dc1850cab10cee60086becb36f8f44a5afe92a489fb5c",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/research/source-bindings.toml": "6630258ac94c1f51fcd2d4def688573546397006b390cd397d6a592468cae4d6",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/sections/00-apertura.tex": "41df7ca9cf387f00aac84c744c720f3c233f70e64822a82d33e60c2ef08fae44",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/sections/05-textos.tex": "2279c61533f757fb5d3c74ad54beb12481ee7aa30168b7b63e2c01571e56c536",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/sections/10-cada-texto.tex": "dd1d55cf248d57dacdd15d5575c9b81d1a7d3a48d1d71fafc6d3bc470d011c71",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/sections/20-rasgar-los-cielos.tex": "4093d406186cd8a197545cddfad0c501d78de6f95f06bcede73a788fbc51f262",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/sections/30-velar-a-la-puerta.tex": "85a018cb2303d298633ac70f8f8eb3a85dbab83a0d04463571d699cba4b52882",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/sections/40-barro-y-alfarero.tex": "0aa2c2867655e00e7b97b1d22efeb3cab6512a4a328218fdac10970ca6d3120f",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/sections/50-comparacion.tex": "a95166ee01f768dcb42294caf0a8c3ef2d09c3005f9d2b0edfdafbe7453cf026",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/sections/85-resolucion-liturgica.tex": "67d752c8f1405fd954fa10700a93c037c1805badfd68924f4a517bbe5863c7d0",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/sections/90-aparato.tex": "02d8b500f02debe60a3eea8ed44adc1d58f0ff5a756aa46eec1dcd975df47e84",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "d353add6da26015a96f58d7ca97def49b75fab461c61fc50cf70f7421e94d6b1",
+      "src/common/propers-format.tex": "d2eb5c8b577ba56f5f22e5054792e39497bd5efa6e9e60bbff8c9ba47f15d1fc",
+      "src/common/propers-language-es-us.tex": "d5bc86915a9131ff5b7b220732e5b7ad071dd8c77a1043503774cae9248c3195"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "26fd63bbfbd4cb9d8f7edf329c000acd8b22a3e6ba13dcfaada20fc5b7349a74",
+            "a376c3d1b764965d",
+            "5418aa425577cd5e87cca0daa2b3dcdeca0bb67e",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s01-first-sunday-of-advent-year-b",
+        "edition_locale": "misal-romano-tercera-edicion-es-us-2018",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "claude",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "Artifact: the Claude Spanish (es-US) expansive study of the postconciliar I Domingo de Adviento, A\u00f1o B (29 November 2026), document root src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b, reviewed cold against packet study-review-0002 (SHA-256 verified; all 21 sealed review inputs re-hashed and matching). Read in full: sections 00, 05, 10, 20, 30, 40, 50 and 90 (85 read for context only, not reviewed), research/production-review.md, research/interpretations.md, research/renderings.toml, propers/verified.md, the owner's verified.md, and the editorial, three-documents and postconciliar guidance. Evidence checked against registered witnesses: the Clementine Vulgate at Mark 13-15; Jerome, In Isaiam XVII (Wikisource Migne text) on Is 63:17, 64:1-3, 64:4, 64:5b-6, 64:7 and 64:8; Cyril of Alexandria, In Isaiam 5.6.1 (Greek); Aquinas, Super Isaiam (cis50) and Super I ad Cor. (c1c), fetched again from Corpus Thomisticum with bytes matching the registered hashes; Bede on Mark 13:32-37; Jerome on Matthew 24:36-43; Gregory, Hom. in Ev. 9 and 13; Augustine, En. in Ps. 79.4 and 84.9, 84.15 (Latin); Cyril of Jerusalem, Cat. 15.1 (Greek); the 2002 Latin of the Prayer over the Offerings (local inventory); and the tracked Torres Amat text of Is 63:16-64:8 and Mk 13:33-37, which the study reproduces exactly. The study has three distinct interpretations, each with its own four senses and at least two Fathers or doctors with developed contributions; attributions are accurate wherever checked, real disagreements are kept (Jerome, Thomas and Cyril of Alexandria on Is 63:17, Is 64:1-3 and Is 64:4), the Spanish psalm and response are not made to say what only the Latin says, and no vosotros appears outside quotations of Torres Amat. Consequential-difficulty test: interpretation 1 at Is 64:1-3 (Vulgate descendisti: Jerome's Incarnation against Thomas's literal Egypt and Sinai and Cyril's wrath on the powers) passes; interpretation 2 at Mk 13:32 (the Son's not knowing the hour: Jerome against Arius and Eunomius, Acts 1:7, copied by Bede, with Chrysostom) passes; interpretation 3 at Is 64:4 (iratus es, et peccavimus: Jerome and Thomas's ordo praeposterus against Cyril of Alexandria's kept order) passes. Blocking: STU-020, a false verbal claim in the Passion paragraph of 10-cada-texto (Mk 13:35 reads sero, not vespere) in an ungrammatical sentence, recorded in production-review.md as checked. Advisory: STU-021 to STU-026 (a Father credited with answering the study's own question; element mentions and refrains not used by the argument; Vulgate numbers given alone; four small quotation or verbal-precision slips; repository mechanics in the scope appendix; sentences that add nothing). Limits: the Spanish BAC pages of Augustine could not be re-fetched (the site returned a block page), so those quotations rest on the renderings record and the passed quotation preflight; the restricted Missal PDF was not opened, so the Preface reading in STU-024 rests on the editio typica wording and on the study's own rendering in 05; one attempt to read evaluations/blocking-findings-v1.toml was refused by the permission system and not retried; no print or browser build was run. No closed material (other providers' leaves, the English counterpart's prose or evaluations, production records, the 1962 leaves, the other Spanish run, or the run record) was opened. Verdict: CHANGES_REQUIRED on STU-020."
+}
