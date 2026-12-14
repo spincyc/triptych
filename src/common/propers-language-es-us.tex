@@ -9,13 +9,11 @@
 % hyphenation patterns are not selected here and line breaking uses the
 % format's default patterns (a recorded follow-up).
 
-% Genre-neutral Spanish hooks (notices, contents heading, shared preamble tables).
+% Genre-neutral Spanish hooks (notices, \frenchspacing, \contentsname, shared preamble tables).
 \input{common/language-es-us}
 
-% The rights colophon and the revision stamp (common/preamble).
+% Keep the language notice call explicit here for standalone inspection.
 \TriptychSetLanguage{es-US}
-\frenchspacing
-\renewcommand{\contentsname}{Índice}
 
 % Table heads and running head (common/propers-format and common/propers-homily).
 \renewcommand{\tptlabelelement}{Elemento}

@@ -580,10 +580,12 @@ Every universal voice, plain-prose, pedagogical, and blind-review rule above
 applies with full force to Spanish (`es-US`) publications across every genre —
 proper studies, concise studies, homilies, seasonal handbooks, theological
 treatises, reference works, biographies, and articles. Write natively in warm,
-reverent, classic, dignified U.S. Hispanic Catholic Spanish (*ustedes*, never
-*vosotros* outside verbatim quoted historical witnesses such as Torres Amat or
-classic translations), never as translated English prose and never in synthetic
-academic jargon.
+reverent, classic, dignified U.S. Hispanic Catholic Spanish (*ustedes* in both
+the study's own prose and its own labelled renderings from Latin, Greek, or
+Hebrew — `own-rendering` blocks are checked by `spanish-verb-forms`; only
+verbatim published Spanish translations and Scripture such as Torres Amat keep
+*vosotros*), never as translated English prose and never in synthetic academic
+jargon.
 
 - **Typography, idiom, and received Catholic vocabulary.** Follow RAE
   orthography, angular quotation marks `«...»` with `“...”` nested inside (and

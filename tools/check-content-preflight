@@ -1735,7 +1735,8 @@ def check_restricted_not_reproduced(
 
     # An es-US leaf's set passages are `spanishwitness` blocks; a restricted
     # source named in one is refused exactly as in `namedtranslation`.
-    for attribution in attributed_blocks(leaf, edition, es.spanish(leaf, root)):
+    spanish_leaf = es.spanish(leaf, root)
+    for attribution in attributed_blocks(leaf, edition, spanish_leaf):
         credited = fold(prose(attribution))
         for source_id in restricted:
             naming = sorted(
@@ -1749,6 +1750,47 @@ def check_restricted_not_reproduced(
                     f"artifact is registered {RESTRICTED} and may not be "
                     f"reproduced: "
                     f"{' '.join(prose(attribution).split())[:90]}")
+
+    # For es-US leaves, also resolve every `spanishwitness` block's key through
+    # `research/renderings.toml` directly to its registered `source_id`, so a
+    # restricted published translation or Scripture text cannot pass merely
+    # because its Spanish display label shares no English/Latin slug token.
+    if spanish_leaf:
+        renderings_path = leaf / es.RENDERINGS
+        by_key: dict[str, dict] = {}
+        if renderings_path.is_file():
+            try:
+                rdata = tomllib.loads(renderings_path.read_text(encoding="utf-8"))
+                rows = rdata.get("renderings", [])
+                if isinstance(rows, list):
+                    by_key = {
+                        row["key"]: row for row in rows
+                        if isinstance(row, dict) and isinstance(row.get("key"), str)
+                    }
+            except (OSError, tomllib.TOMLDecodeError):
+                by_key = {}
+        for path in reader_facing(leaf, edition):
+            if es.generated(leaf, path):
+                continue
+            where = path.relative_to(leaf).as_posix()
+            text = edition_text(leaf, path, edition)
+            for at, _label, key in es.spanish_witnesses(text):
+                if not key:
+                    continue
+                key = key.strip()
+                row = by_key.get(key)
+                if not row:
+                    continue
+                voice = row.get("voice")
+                source_id = row.get("source_id")
+                if (voice in ("published-translation", "scripture-study-text")
+                        and isinstance(source_id, str) and source_id
+                        and source_is_restricted(records, source_id) is True):
+                    line = es.line_of(text, at)
+                    problems.append(
+                        f"{where}:{line}: spanishwitness {key!r} ({voice}) reproduces "
+                        f"{source_id}, whose artifact is registered {RESTRICTED} "
+                        f"and may not be reproduced")
 
     return sorted(set(problems)), (
         f"{len(bound)} bound sources, {len(restricted)} of them restricted, "
@@ -4219,9 +4261,11 @@ def check_english_leakage(leaf: Path, root: Path,
     if not files:
         return _no_prose(edition, leaf), ""
     problems = []
+    is_1962 = es.is_1962_leaf(leaf, root)
     for path in files:
         problems += es.leakage_problems(
-            path.relative_to(leaf).as_posix(), edition_text(leaf, path, edition))
+            path.relative_to(leaf).as_posix(), edition_text(leaf, path, edition),
+            is_1962=is_1962)
     return problems, (f"{len(files)} reader-facing files, no English Mass-part "
                       f"name, run of {es.STOPWORD_RUN} English function words "
                       f"or English heading in the study's own Spanish")

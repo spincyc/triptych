@@ -39,8 +39,10 @@ For appointed liturgical texts and Mass-part names
 - **Postconciliar (`misal-romano-tercera-edicion-es-us-2018`):** give each
   oration by its Latin incipit and a Spanish description, never a Spanish text;
   do not reproduce or closely paraphrase *Misal Romano* or *Leccionario*
-  Spanish wording; use the postconciliar Mass-part names (`[[mass_parts]]`) and
-  *Instrucción General del Misal Romano* (IGMR).
+  Spanish wording; never describe what the proclaimed Spanish *Leccionario*
+  says by inferring from Latin or Torres Amat (verify on `bible.usccb.org/es`
+  or state the limitation plainly); use the postconciliar Mass-part names
+  (`[[mass_parts]]`) and *Instrucción General del Misal Romano* (IGMR).
 - **1962 (`liturgy/roman-rite/1962/es-us/propers/...`):** present the verified
   1962 *Missale Romanum* Latin text as `guidance/liturgy/roman-1962-propers.md`
   requires, with Spanish descriptions of the orations, the public-domain Torres
@@ -54,8 +56,10 @@ Put the Torres Amat notice where Scripture first appears and in the scope
 appendix, and the used references under `\section*{Referencias}`.
 
 Write from *inside* the Catholic faith in natural, classic, elegant U.S.
-Hispanic Catholic Spanish (*ustedes*, never *vosotros* outside verbatim quoted
-witnesses) — never as a translator:
+Hispanic Catholic Spanish (*ustedes* in both prose and `own-rendering`
+`spanishwitness` blocks — `spanish-verb-forms` reads `own-rendering` bodies;
+only verbatim `published-translation` and `scripture-study-text` witnesses keep
+*vosotros*) — never as a translator:
 
 - **No Spanish AI jargon or synthetic clichés:** refuse *arquitectura*,
   *bisagra*, *horizonte*, *matriz* (outside a literal table), *andamiaje*,
@@ -79,4 +83,7 @@ witnesses) — never as a translator:
   printed), never a thin 14–18-page outline.
 
 The Spanish preflight checks are `spanish-verb-forms`, `english-leakage`,
-`citation-format` and `quotation-sources`; run them before submission.
+`citation-format` and `quotation-sources`; run them before submission. Across
+revision cycles, preserve all prior iteration labels in
+`generation-metadata.tex` and all recorded word counts in
+`production-review.md`.

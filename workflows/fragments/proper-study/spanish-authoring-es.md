@@ -16,8 +16,13 @@ together with the rite-specific rules in
 
 - Write natively in classic, warm, reverent, dignified U.S. Hispanic Catholic
   Spanish for adult parishioners — never as translated English prose. Address
-  readers and listeners with *ustedes*; never use *vosotros* forms outside
-  verbatim quoted historical witnesses (such as Torres Amat).
+  readers and listeners with *ustedes* throughout both the study's own prose
+  and its own labelled renderings (`own-rendering` `spanishwitness` blocks are
+  the study's own Spanish and are checked by `spanish-verb-forms`); only
+  verbatim published Spanish translations and Scripture (`published-translation`
+  and `scripture-study-text`, such as Torres Amat) keep *vosotros*. Do not wrap
+  an entire `own-rendering` block in outer `«...»`; reserve `«...»` inside an
+  `own-rendering` for genuine inner quotations.
 - Use RAE orthography, angular quotation marks `«...»` with `“...”` nested
   inside (and `‘...’` inside those), and Spanish liturgical citations
   (*Is 63, 16b-17. 19b; 64, 2b-7*; psalms with both numberings, e.g.,
@@ -93,10 +98,12 @@ together with the rite-specific rules in
   `\section*{Referencias}`.
 - **Postconciliar (`misal-romano-tercera-edicion-es-us-2018`):** Latin incipits
   with Spanish descriptions of orations; no *Misal Romano* or *Leccionario*
-  Spanish text reproduced or closely paraphrased; USCCB *Títulos litúrgicos*
-  for celebration titles; Mass-part names from `[[mass_parts]]` in
-  `liturgical-terms-es-us-v1.toml` (*Instrucción General del Misal Romano*,
-  IGMR).
+  Spanish text reproduced or closely paraphrased; never describe what the
+  proclaimed Spanish *Leccionario* says by inferring from Latin or Torres Amat
+  — verify on `bible.usccb.org/es` or state the limitation explicitly; USCCB
+  *Títulos litúrgicos* for celebration titles; Mass-part names from
+  `[[mass_parts]]` in `liturgical-terms-es-us-v1.toml` (*Instrucción General
+  del Misal Romano*, IGMR).
 - **1962 (`liturgy/roman-rite/1962/es-us/...`):** Verified 1962 *Missale
   Romanum* Latin text with Spanish descriptions of orations; Torres Amat study
   text with its standing notice; no copyrighted Spanish hand-missal text and no
@@ -105,6 +112,15 @@ together with the rite-specific rules in
   *Colecta*, *Epístola*, *Gradual*, *Aleluya*, *Tracto*, *Evangelio*,
   *Ofertorio*, *Secreta*, *Prefacio*, *Comunión*, *Poscomunión*, *Último
   Evangelio*).
+- **Torres Amat collation, patristic context, and revision records:** check
+  Torres Amat verses against the registered scan collation and correction
+  artifacts (`scan-collation-*`, `scan-corrections-*`) and preserve italic
+  editorial glosses without attributing them to the sacred text; read whole
+  patristic homilies and pericopes in context (noting ecclesiastical censures
+  such as Origen or Theodoret of Cyrus per Constantinople II where relevant);
+  never bind English web transcriptions as proxies in Spanish leaves; and
+  preserve prior iteration labels in `generation-metadata.tex` and word counts
+  in `production-review.md` across revision cycles.
 
 ## Substantive depth and extent parity (web-primary and print alike)
 

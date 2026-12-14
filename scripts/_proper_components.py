@@ -369,11 +369,20 @@ def format_sources(data: dict, leaf: Path, provider_root: Path,
                                  + ", ".join(expected_senses))
 
 
+def _leaf_identity_and_root(leaf: Path) -> tuple[str, Path | None]:
+    """Resolve provider-relative document identity and repository root for a leaf path."""
+    parts = Path(leaf).resolve().parts
+    for index in range(len(parts) - 2, -1, -1):
+        if parts[index] == "src" and parts[index + 1] in PROVIDERS and index + 2 < len(parts):
+            repo_root = Path(*parts[:index]) if index else Path("/")
+            return "/".join(parts[index + 2:]), repo_root
+    return Path(leaf).as_posix(), None
+
+
 def sense_labels(leaf: Path) -> list[str]:
     """The ordered sense labels for the leaf's publication language."""
-    import _site_languages
-
-    tag = _site_languages.publication_language(Path(leaf).as_posix())
+    document, repo_root = _leaf_identity_and_root(leaf)
+    tag = _leaf_language(document, repo_root)
     if tag not in SENSE_LABELS:
         raise ValueError(f"no four-senses labels are defined for language {tag}")
     return SENSE_LABELS[tag]
@@ -662,6 +671,10 @@ def validate_liturgical_family(leaf: Path, provider_root: Path, target: Path) ->
         raise ValueError(f"include crosses the {family} calendar/proper boundary")
     if family == target_family == "postconciliar" and Path(document).parts[3] != Path(target_id).parts[3]:
         raise ValueError("include crosses the postconciliar edition/locale boundary")
+    if family == target_family == "roman-1962":
+        repo_root = provider_root.resolve().parent.parent
+        if _leaf_language(document, repo_root) != _leaf_language(target_id, repo_root):
+            raise ValueError("include crosses the roman-1962 edition/locale boundary")
 
 
 def relative_id(value: object, field: str) -> str:

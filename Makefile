@@ -1826,7 +1826,6 @@ POSTCONCILIAR_ES_US := liturgy/roman-rite/postconciliar/misal-romano-tercera-edi
 POSTCONCILIAR_ES_US_TEMPORAL := $(POSTCONCILIAR_ES_US)/temporal
 define REGISTER_ES_US_FORMULARY
 $(filter $(BUILD_ROOT)/$(POSTCONCILIAR_ES_US_TEMPORAL)/$(1)-year-%,$(BUILD_PDFS)): \
-	$(POSTCONCILIAR_ES_US_REGISTRY) \
 	$(wildcard $(SOURCE_ROOT)/$(POSTCONCILIAR_ES_US_TEMPORAL)/shared/formularies/$(1)/propers/verified.md)
 endef
 $(foreach stem,$(notdir $(wildcard $(SOURCE_ROOT)/$(POSTCONCILIAR_ES_US_TEMPORAL)/shared/formularies/*)),\

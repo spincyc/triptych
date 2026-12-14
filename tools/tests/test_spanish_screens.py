@@ -240,6 +240,32 @@ class SpanishVerbForms(SpanishLeaf, unittest.TestCase):
         )
         self.assertEqual(self.check("spanish-verb-forms")[0], [])
 
+    def test_preterite_irregular_enclitic_and_reflexive_vosotros_are_refused(self):
+        sample = (
+            "Amasteis, dijisteis, fuisteis, visteis, oísteis, hicisteis, "
+            "sois, vais, dais, veis, erais, ibais, "
+            "miradlo, hacedlo, escuchadme, dadnos, decidnos, oídlo, "
+            "alzaos, poneos, arrepentíos, revestíos."
+        )
+        problems = ES.verb_form_problems("test.tex", sample)
+        for token in (
+            "Amasteis", "dijisteis", "fuisteis", "visteis", "oísteis", "hicisteis",
+            "sois", "vais", "dais", "veis", "erais", "ibais",
+            "miradlo", "hacedlo", "escuchadme", "dadnos", "decidnos", "oídlo",
+            "alzaos", "poneos", "arrepentíos", "revestíos",
+        ):
+            self.assertIn(repr(token), "\n".join(problems))
+        self.assertEqual(len(problems), 22)
+
+    def test_non_verb_aos_eos_ios_nouns_and_adjectives_pass(self):
+        self.replace(
+            "Pablo da gracias",
+            "Ante el caos, baos, naos, laos, taos y paos, los hebreos, "
+            "fariseos, caldeos y judíos contemporáneos, con deseos rectos, "
+            "cruzan ríos sin desvíos impíos ni vacíos. Pablo da gracias",
+        )
+        self.assertEqual(self.check("spanish-verb-forms")[0], [])
+
 
 class EnglishLeakage(SpanishLeaf, unittest.TestCase):
     def test_an_english_mass_part_name_is_refused(self):
@@ -268,6 +294,33 @@ class EnglishLeakage(SpanishLeaf, unittest.TestCase):
         self.assertIn("scriptural-date-location.tex", files)
         self.assertEqual(self.check("english-leakage")[0], [])
         self.assertEqual(self.check("citation-format")[0], [])
+
+    def test_1962_english_mass_parts_are_refused_with_calendar_aware_collect(self):
+        sample = (
+            "El Introit abre la Misa, seguido por el Collect, la Epistle, "
+            "el Gradual, el Tract, el Offertory, el Secret, el Postcommunion "
+            "y el Last Gospel."
+        )
+        pc_problems = "\n".join(ES.leakage_problems("test.tex", sample, is_1962=False))
+        tlm_problems = "\n".join(ES.leakage_problems("test.tex", sample, is_1962=True))
+        for term, replacement in (
+            ("Introit", "Introito"),
+            ("Epistle", "Epístola"),
+            ("Tract", "Tracto"),
+            ("Offertory", "Ofertorio"),
+            ("Secret", "Secreta"),
+            ("Postcommunion", "Poscomunión"),
+            ("Last Gospel", "Último Evangelio"),
+        ):
+            self.assertIn(repr(term), pc_problems)
+            self.assertIn(repr(replacement), pc_problems)
+            self.assertIn(repr(term), tlm_problems)
+            self.assertIn(repr(replacement), tlm_problems)
+        self.assertNotIn("Gradual", pc_problems)
+        self.assertNotIn("Gradual", tlm_problems)
+        self.assertIn("'Oración colecta'", pc_problems)
+        self.assertIn("'Colecta'", tlm_problems)
+        self.assertNotIn("'Oración colecta'", tlm_problems)
 
 
 class CitationFormat(SpanishLeaf, unittest.TestCase):
@@ -313,6 +366,23 @@ class CitationFormat(SpanishLeaf, unittest.TestCase):
         self.assertIn("Is 63:16-17", ES.english_loci("Isaías 63, 16-17"))
         self.assertIn("Mk 13:33-37", ES.english_loci("Marcos 13, 33-37"))
         self.assertIn("Ps 79:2 (80)", ES.english_loci("Salmo 79 (80), 2"))
+
+    def test_expanded_english_usccb_book_names_are_refused_without_spanish_false_positives(self):
+        bad = (
+            "Véase 2 Pt 3:8, 1 Sm 16:1, Baruch 5:1, Sirach 24:1, Proverbs 8:22, "
+            "Prv 8:22, 1 Chr 17:1, Tobit 13:1, Judith 13:18, Malachi 3:1, "
+            "Jude 1:14, 1 Macc 4:52, 2 Maccabees 7:9, Ruth 1:16, Jonah 3:4, "
+            "Ezra 1:1, Nehemiah 8:1, Obadiah 1:15, Sg 2:1, 2 Ti 3:16, Qoh 1:2, "
+            "Jb 19:25."
+        )
+        problems = ES.citation_problems("test.tex", bad, True)
+        self.assertEqual(len(problems), 22, problems)
+        good = (
+            "Véase 2 Pe 3, 8; 1 Sam 16, 1; Bar 5, 1; Eclo 24, 1; Prov 8, 22; "
+            "Sab 7, 26; 1 Cr 17, 1; Tob 13, 1; Judit 13, 18; Rut 1, 16; "
+            "1 Mac 4, 52; Tit 2, 11; Jds 1, 14; Jb 19, 25; Sal 79 (80), 2."
+        )
+        self.assertEqual(ES.citation_problems("test.tex", good, True), [])
 
 
 class QuotationSources(SpanishLeaf, unittest.TestCase):
@@ -618,6 +688,50 @@ class AdaptedEnglishScreens(SpanishLeaf, unittest.TestCase):
             "artifact.usccb.misal-romano.tercera-2018.restricted",
         )
 
+    def test_restricted_not_reproduced_resolves_spanishwitness_key_through_renderings(self):
+        art_dir = (self.root / "src/sources/works/augustine/enarrationes-in-psalmos/"
+                   "editions/bac-spanish/artifacts/ps24")
+        art_dir.mkdir(parents=True)
+        (art_dir / "artifact.toml").write_text(
+            'schema = 1\nrecord_type = "artifact"\n'
+            'id = "artifact.augustine.enarrationes-in-psalmos.bac-spanish.ps24"\n'
+            'edition_id = "edition.augustine.enarrationes-in-psalmos.bac-spanish"\n'
+            'storage = "restricted"\nrights_status = "restricted"\n',
+            encoding="utf-8",
+        )
+        (self.leaf / "research/source-bindings.toml").write_text(
+            'schema = 1\nrecord_type = "publication-source-bindings"\n'
+            '[[bindings]]\n'
+            'source_id = "artifact.augustine.enarrationes-in-psalmos.bac-spanish.ps24"\n'
+            'role = "direct-witness"\n',
+            encoding="utf-8",
+        )
+        # Unused restricted published-translation entry in renderings.toml passes.
+        self.renderings(extra=(
+            '\n[[renderings]]\n'
+            'key = "agustin-bac-sal-24"\n'
+            'voice = "published-translation"\n'
+            'language = "es"\n'
+            'source_id = "artifact.augustine.enarrationes-in-psalmos.bac-spanish.ps24"\n'
+            'translator = "Balbino Martín Pérez"\n'
+            'locus = "Sal 24, 1"\n'
+        ))
+        self.assertEqual(self.check("restricted-not-reproduced")[0], [])
+        # Rendering it in spanishwitness with a Spanish display label sharing no
+        # English/Latin slug tokens is still caught via renderings.toml.
+        self.replace(
+            "\\section*{Referencias}",
+            "\\begin{spanishwitness}{San Agustín, Exposición del Salmo 24}{agustin-bac-sal-24}\n"
+            "Texto protegido de prueba.\n"
+            "\\end{spanishwitness}\n\n\\section*{Referencias}",
+        )
+        self.refused(
+            "restricted-not-reproduced",
+            "agustin-bac-sal-24",
+            "artifact.augustine.enarrationes-in-psalmos.bac-spanish.ps24",
+            "restricted",
+        )
+
     def test_spanish_chronology_prose_date_scanners_and_english_silence(self):
         self.assertEqual(
             PREFLIGHT._date_signature("después del 70 d. C.", spanish=True),
@@ -677,6 +791,24 @@ class OwnRenderingsSayUstedes(SpanishLeaf, unittest.TestCase):
                      "Ojalá rasgaras los cielos, pues dijiste: «velad».")
         self.assertEqual(self.check("spanish-verb-forms")[0], [])
 
+    def test_outer_guillemets_around_an_own_rendering_do_not_bypass_verb_forms(self):
+        self.replace(
+            "Ojalá rasgaras los cielos y descendieras.",
+            "«Vosotros tenéis que mirar esto y decidnos qué hicisteis.»",
+        )
+        problems = self.refused(
+            "spanish-verb-forms", "jeronimo-is-17",
+            "'Vosotros'", "'tenéis'", "'decidnos'", "'hicisteis'",
+        )
+        self.assertEqual(len(problems), 4)
+
+    def test_outer_guillemets_around_own_rendering_still_preserve_inner_quote(self):
+        self.replace(
+            "Ojalá rasgaras los cielos y descendieras.",
+            "«Ojalá rasgaras los cielos, pues dijiste: «velad».»",
+        )
+        self.assertEqual(self.check("spanish-verb-forms")[0], [])
+
     def test_a_published_translation_keeps_its_forms(self):
         path = self.leaf / "research/renderings.toml"
         path.write_text(path.read_text().replace(
@@ -723,10 +855,29 @@ class SpanishSenseLabels(unittest.TestCase):
         import _proper_components as components
         spanish = ROOT / "src/claude" / SPANISH_DOC
         english = ROOT / "src/claude" / ENGLISH_DOC
+        spanish_1962 = (ROOT / "src/gemini/liturgy/roman-rite/1962/es-us/"
+                        "propers/temporal/01-first-sunday-of-advent")
+        english_1962 = (ROOT / "src/gemini/liturgy/roman-rite/1962/"
+                        "propers/temporal/01-first-sunday-of-advent")
         self.assertEqual(components.sense_labels(spanish),
+                         ["Literal", "Alegórico", "Moral", "Anagógico"])
+        self.assertEqual(components.sense_labels(spanish_1962),
                          ["Literal", "Alegórico", "Moral", "Anagógico"])
         self.assertEqual(components.sense_labels(english),
                          ["Literal", "Allegorical", "Moral", "Anagogical"])
+        self.assertEqual(components.sense_labels(english_1962),
+                         ["Literal", "Allegorical", "Moral", "Anagogical"])
+
+    def test_1962_cross_locale_include_boundary_is_enforced(self):
+        import _proper_components as components
+        provider = ROOT / "src/gemini"
+        leaf_es = provider / "liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent"
+        leaf_en = provider / "liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent"
+        components.validate_liturgical_family(leaf_es, provider, leaf_es / "sections/01-opening.tex")
+        with self.assertRaisesRegex(ValueError, "roman-1962 edition/locale boundary"):
+            components.validate_liturgical_family(leaf_es, provider, leaf_en / "sections/01-opening.tex")
+        with self.assertRaisesRegex(ValueError, "roman-1962 edition/locale boundary"):
+            components.validate_liturgical_family(leaf_en, provider, leaf_es / "sections/01-opening.tex")
 
 
 class TheEnglishLeafIsUntouched(SpanishLeaf, unittest.TestCase):
@@ -788,6 +939,10 @@ class TheTermbaseIsTheScreensVocabulary(unittest.TestCase):
             {entry["english"]: entry["spanish"]
              for entry in self.data["mass_parts"]},
             ES.ENGLISH_MASS_PARTS)
+        terms_1962 = {entry["english"]: entry["spanish"]
+                      for entry in self.data["mass_parts_1962"]}
+        for english, spanish in ES.ENGLISH_MASS_PARTS_1962_EXTRA.items():
+            self.assertEqual(terms_1962.get(english), spanish)
 
     def test_the_books_are_the_citation_screen_s(self):
         listed = [form for entry in self.data["books"]
@@ -802,6 +957,7 @@ class TheTermbaseIsTheScreensVocabulary(unittest.TestCase):
         self.assertEqual(tuple(forms["possessive"]), ES.VOSOTROS_POSSESSIVES)
         self.assertEqual(tuple(forms["clitic"]), ES.VOSOTROS_CLITIC)
         self.assertEqual(tuple(forms["verb ending"]), ES.VOSOTROS_ENDINGS)
+        self.assertEqual(tuple(forms["irregular"]), ES.VOSOTROS_IRREGULARS)
         self.assertEqual(tuple(forms["imperative"]), ES.VOSOTROS_IMPERATIVES)
 
     def test_the_tool_lists_the_four_checks(self):

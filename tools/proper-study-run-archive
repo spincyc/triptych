@@ -129,7 +129,8 @@ INTERVENTION_POINTER = "/text"
 INTERVENTIONS_NEED_POLICY = (
     "--redact-interventions applies the selected path policies to intervention text, so it "
     "needs at least one of --redact-repository-paths, --redact-worker-scratch, "
-    "--redact-user-home, --redact-repository-ancestors or --redact-home-relative-paths"
+    "--redact-user-home, --redact-repository-ancestors, --redact-home-relative-paths or "
+    "--redact-elided-home-paths"
 )
 INTERVENTION_FLAGS_EXCLUSIVE = (
     "--redact-intervention-worker-scratch and --redact-interventions are alternatives: "
@@ -161,6 +162,12 @@ INTERVENTION_HOME_RELATIVE_POLICY = "home-relative-path-in-intervention-text-v1"
 INTERVENTION_HOME_RELATIVE_OPERATION = (
     "replace each whole home-relative path token (a tilde, a slash and what follows) with "
     "<home-relative-path> in an intervention's text string, keeping no part of the subpath"
+)
+INTERVENTION_ELIDED_HOME_POLICY = "elided-home-path-in-intervention-text-v1"
+INTERVENTION_ELIDED_HOME_OPERATION = (
+    "replace each whole path token whose user directory is already elided (/home/…/..., "
+    "/Users/…/...) with <elided-home-path> in an intervention's text string, keeping no "
+    "part of the subpath"
 )
 # A home-relative token: ~/ and everything up to the next delimiter.
 HOME_RELATIVE_PATH = re.compile(r"(?<![\w./\\~])~/[^\s\"'`<>()[\]{},;|\\]*")
@@ -233,9 +240,9 @@ APOSTROPHE_WORD_SLASH = re.compile(
 # an elision that leaves a system root standing ("…/home/user/x") still refuses.
 FILESYSTEM_PATH = re.compile(
     r"(?<![\w./\\*\u2026}])(?!/+full/(?:max|full|\^?!?\d*,\d*|pct:[\d.]+)/!?\d+(?:\.\d+)?"
-    r"/(?:default|color|gray|bitonal)\.[a-z0-9]+\b)"
+    r"/(?:default|color|gray|bitonal)\.[a-z0-9]+(?=$|[\s\"'`<>()[\]{},;|?&#]))"
     r"/+[^/\s\"'`<>()[\]{},;|\\][^\s\"'`<>()[\]{},;|\\]*"
-    r"|(?:\u2026|\.\.\.)/+(?:home|Users|root|tmp|var|etc|usr|opt|mnt|media|srv|private|proc|run)(?=/|[\s\"'`<>()[\]{},;|]|$)"
+    r"|(?:\u2026|\.\.\.|})/+(?:home|Users|root|tmp|var|etc|usr|opt|mnt|media|srv|private|proc|run)(?=/|[\s\"'`<>()[\]{},;|]|$)"
     r"|(?<!\w)[A-Za-z]:[\\/]"
     r"|(?<![\w./\\])\\{2,}(?=[\w.?])[^\s\\/]+"
     r"|\bfile://", re.I)
@@ -854,15 +861,15 @@ def redact_intervention_repository(value: str, root: Path) -> tuple[str, int]:
 INTERVENTION_TEXT_POLICIES = frozenset({
     INTERVENTION_REPOSITORY_POLICY, INTERVENTION_WORKER_SCRATCH_POLICY,
     INTERVENTION_USER_HOME_POLICY, INTERVENTION_REPO_ANCESTOR_POLICY,
-    INTERVENTION_HOME_RELATIVE_POLICY,
+    INTERVENTION_HOME_RELATIVE_POLICY, INTERVENTION_ELIDED_HOME_POLICY,
 })
 
 
 def intervention_text_redacted(receipt: dict | None) -> bool:
     """Whether a receipt names a --redact-interventions policy.
 
-    Receipt schema 8 is written by both intervention opt-ins, so its number
-    alone cannot say which ran; the policy names can.
+    Receipt schemas 8 and 9 can be written by intervention opt-ins, so the
+    schema number alone cannot say which ran; the policy names can.
     """
     return receipt is not None and any(
         operation["policy"] in INTERVENTION_TEXT_POLICIES
@@ -872,7 +879,8 @@ def intervention_text_redacted(receipt: dict | None) -> bool:
 def intervention_policies(root: Path, *, repository_paths: bool,
                           worker_scratch: list[str] | None, user_home: str | None,
                           ancestors: list[str] | None,
-                          home_relative_paths: bool) -> list[tuple]:
+                          home_relative_paths: bool,
+                          elided_home_paths: bool = False) -> list[tuple]:
     """The selected path policies, in fixed order, as applied to intervention text."""
     policies = []
     if repository_paths:
@@ -891,6 +899,9 @@ def intervention_policies(root: Path, *, repository_paths: bool,
     if home_relative_paths:
         policies.append((INTERVENTION_HOME_RELATIVE_POLICY, INTERVENTION_HOME_RELATIVE_OPERATION,
                          redact_home_relative))
+    if elided_home_paths:
+        policies.append((INTERVENTION_ELIDED_HOME_POLICY, INTERVENTION_ELIDED_HOME_OPERATION,
+                         redact_elided_home))
     return policies
 
 
@@ -1038,7 +1049,8 @@ def derivative(root: Path, archive: Archive, files: dict[str, bytes], *,
             root, repository_paths=redact_repository_paths, worker_scratch=worker_scratch,
             user_home=user_home,
             ancestors=ancestors if redact_repository_ancestors else None,
-            home_relative_paths=redact_home_relative_paths)
+            home_relative_paths=redact_home_relative_paths,
+            elided_home_paths=redact_elided_home_paths)
         if not interventions:
             raise ArchiveError(INTERVENTIONS_NEED_POLICY)
         redact_intervention_files(files, output, changes, interventions)
@@ -1118,7 +1130,7 @@ def record_text(archive: Archive, cycles: str, receipt: dict | None = None) -> s
         scopes.append("removal of current-repository-root prefixes in canonical "
                       "top-level `artifact_path` strings")
         redaction_note = "The only permitted changes are " + "; ".join(scopes) + ". "
-    elif receipt is not None and receipt["schema"] in (4, 5, 6, 7, 8):
+    elif receipt is not None and receipt["schema"] >= 4:
         policies = {operation["policy"] for operation in receipt["operations"]}
         many = {"operation": WORKER_SCRATCH_OPERATION_MANY, "policy": WORKER_SCRATCH_POLICY}
         directory = "directories" if many in receipt["operations"] else "directory"
@@ -1146,7 +1158,8 @@ def record_text(archive: Archive, cycles: str, receipt: dict | None = None) -> s
                           "slash and what follows) in result strings with `<home-relative-path>`")
         if ELIDED_HOME_POLICY in policies:
             scopes.append("replacement of each whole path token whose user directory is already "
-                          "elided (`/home/…/...`) in result strings with `<elided-home-path>`")
+                          "elided (a leading home or Users root, an ellipsis and what follows) "
+                          "in result strings with `<elided-home-path>`")
         if INTERVENTION_SCRATCH_POLICY in policies:
             scopes.append("replacement of the same declared worker scratch directory with "
                           "`<worker-scratch>` where it begins a path in a recorded driver "
@@ -1168,7 +1181,11 @@ def record_text(archive: Archive, cycles: str, receipt: dict | None = None) -> s
         if INTERVENTION_HOME_RELATIVE_POLICY in policies:
             scopes.append("replacement of each whole home-relative path token with "
                           f"`<home-relative-path>` {text}")
-        redaction_note ="The only permitted changes are " + "; ".join(scopes) + ". "
+        if INTERVENTION_ELIDED_HOME_POLICY in policies:
+            scopes.append("replacement of each whole path token whose user directory is already "
+                          "elided (a leading home or Users root, an ellipsis and what follows) "
+                          f"with `<elided-home-path>` {text}")
+        redaction_note = "The only permitted changes are " + "; ".join(scopes) + ". "
     lines = [
         "# Actual engine results",
         "",
@@ -1316,7 +1333,8 @@ def archive_run(root: Path, run_id: str, cycles: str, output: str | None,
                if redact_worker_scratch is not None else None)
     if redact_interventions and not (redact_repository_paths or scratch or redact_user_home
                                      or redact_repository_ancestors
-                                     or redact_home_relative_paths):
+                                     or redact_home_relative_paths
+                                     or redact_elided_home_paths):
         raise ArchiveError(INTERVENTIONS_NEED_POLICY)
     home = Path.home().resolve().as_posix() if redact_user_home else None
     archive = collect(root, run_id)
@@ -1404,11 +1422,12 @@ def main(argv: list[str] | None = None) -> int:
             "records every changed JSON pointer without recording the replaced paths.\n\n"
             "--redact-interventions is an eighth opt-in, and needs at least one of the\n"
             "path policies above: it applies the selected repository-root, worker-scratch,\n"
-            "user-home, repository-ancestor and home-relative policies to the top-level\n"
-            "`text` string of each interventions/*.json, and to nothing else in it. There\n"
-            "the bare checkout root becomes <repository>. (--redact-worker-scratch may be\n"
-            "given more than once.) Receipt schema 8 records every changed JSON pointer\n"
-            "under the intervention policies' own names; residual paths still refuse.\n\n"
+            "user-home, repository-ancestor, home-relative and elided-home policies to the\n"
+            "top-level `text` string of each interventions/*.json, and to nothing else in it.\n"
+            "There the bare checkout root becomes <repository>. (--redact-worker-scratch may\n"
+            "be given more than once.) Receipt schema 8 (or 9 with --redact-elided-home-paths)\n"
+            "records every changed JSON pointer under the intervention policies' own names;\n"
+            "residual paths still refuse.\n\n"
             "--redact-elided-home-paths is a ninth opt-in: each whole path token whose\n"
             "user directory is already elided (/home/…/..., /Users/.../...) in retained\n"
             "result strings becomes <elided-home-path>, keeping no part of the subpath;\n"

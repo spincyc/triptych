@@ -9,7 +9,8 @@ research record. Record the edition and rite specifics for this identity:
     `edition.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2027`,
     the liturgical year that opens on 29 November 2026; the list begins on
     printed p. 54, PDF p. 56, and its first entry gives the Advent Sundays).
-    Register the passage that carries the Advent titles if none is registered.
+    Reuse an existing registered passage under `usccb/liturgical-calendar-2027`
+    (such as `titulos-liturgicos-*`) before registering a new one.
     Never choose between «I Domingo» and «Primer Domingo» by preference: the
     USCCB readings pages' own heading is quoted only as that page prints it.
     The rights position is `[celebration_titles]` in

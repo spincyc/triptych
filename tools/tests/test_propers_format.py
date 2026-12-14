@@ -34,7 +34,8 @@ class ProperFormatTests(unittest.TestCase):
         common = self.root / "src/common"
         common.mkdir()
         # propers-format inputs the shared chronology table's environment.
-        for name in ("preamble", "propers-format", "propers-homily", "chronology-table"):
+        for name in ("preamble", "propers-format", "propers-homily",
+                     "chronology-table", "language-es-us"):
             shutil.copyfile(ROOT / "src/common" / f"{name}.tex", common / f"{name}.tex")
         for mode, name in components.ENTRYPOINTS.items():
             entry = self.leaf / name
@@ -336,27 +337,50 @@ class ProperFormatTests(unittest.TestCase):
                          "requires TeX and Poppler")
     def test_a_spanish_witness_may_open_with_an_elision_mark(self):
         # The environment's opening ended in \nopagebreak, which takes an
-        # optional numeric argument: a Torres Amat quotation that opened with
-        # [\dots] was read as \nopagebreak[\dots] and the study stopped with
-        # "Missing number, treated as zero".
+        # optional numeric argument: a quotation that opened with [\dots] was
+        # read as \nopagebreak[\dots] and stopped with "Missing number,
+        # treated as zero". Cover propers-format's spanishwitness and
+        # englishwitness as well as language-es-us's standalone fallback.
         build = self.root / "build"
         build.mkdir()
-        source = build / "elision.tex"
         common = (self.root / "src/common").as_posix()
-        source.write_text(
-            "\\input{" + common + "/preamble}\n\\input{" + common + "/propers-format}\n"
-            "\\begin{document}\n"
-            "\\begin{spanishwitness}{Is 40, 9-11 \\textperiodcentered\\ Torres Amat}{ta-is-40-9-11}\n"
-            "[\\dots] Subete sobre un alto monte.\n"
-            "\\end{spanishwitness}\n\\end{document}\n")
-        (build / "elision.revision.tex").write_text(PROBE_REVISION, encoding="utf-8")
-        result = subprocess.run(["pdflatex", "-interaction=nonstopmode", "-halt-on-error",
-                                 source.name], cwd=build, capture_output=True, text=True,
-                                env=self.tex_env())
-        self.assertEqual(result.returncode, 0, result.stdout[-2500:])
-        text = subprocess.run(["pdftotext", "elision.pdf", "-"], cwd=build,
-                              capture_output=True, text=True, check=True).stdout
-        self.assertIn("[. . . ] Subete sobre un alto monte.", text)
+        cases = (
+            (
+                "elision",
+                "\\input{" + common + "/preamble}\n\\input{" + common + "/propers-format}\n"
+                "\\begin{document}\n"
+                "\\begin{spanishwitness}{Is 40, 9-11 \\textperiodcentered\\ Torres Amat}{ta-is-40-9-11}\n"
+                "[\\dots] Subete sobre un alto monte.\n"
+                "\\end{spanishwitness}\n"
+                "\\begin{englishwitness}{Isa 40:9 \\textperiodcentered\\ Douay-Rheims}\n"
+                "[\\dots] Get thee up upon a high mountain.\n"
+                "\\end{englishwitness}\n\\end{document}\n",
+                ("[. . . ] Subete sobre un alto monte.",
+                 "[. . . ] Get thee up upon a high mountain."),
+            ),
+            (
+                "elision-fallback",
+                "\\input{" + common + "/preamble}\n\\input{" + common + "/language-es-us}\n"
+                "\\begin{document}\n"
+                "\\begin{spanishwitness}{Is 40, 9-11 \\textperiodcentered\\ Torres Amat}{ta-is-40-9-11}\n"
+                "[\\dots] Subete sobre un alto monte.\n"
+                "\\end{spanishwitness}\n\\end{document}\n",
+                ("[. . . ] Subete sobre un alto monte.",),
+            ),
+        )
+        for stem, tex, expected in cases:
+            with self.subTest(stem=stem):
+                source = build / f"{stem}.tex"
+                source.write_text(tex, encoding="utf-8")
+                (build / f"{stem}.revision.tex").write_text(PROBE_REVISION, encoding="utf-8")
+                result = subprocess.run(["pdflatex", "-interaction=nonstopmode", "-halt-on-error",
+                                         source.name], cwd=build, capture_output=True, text=True,
+                                        env=self.tex_env())
+                self.assertEqual(result.returncode, 0, result.stdout[-2500:])
+                text = subprocess.run(["pdftotext", f"{stem}.pdf", "-"], cwd=build,
+                                      capture_output=True, text=True, check=True).stdout
+                for snippet in expected:
+                    self.assertIn(snippet, text)
 
     @unittest.skipUnless(shutil.which("pdflatex"), "requires TeX")
     def test_every_heading_gets_its_own_link_anchor(self):

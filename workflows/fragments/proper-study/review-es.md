@@ -39,8 +39,14 @@ instances:
   quotation uses `spanishwitness` matching `research/renderings.toml`, drawn
   directly from an identified Spanish witness or the study's own labelled
   rendering from the original language (Latin, Greek, Hebrew, Aramaic, Syriac)
-  — never an English-mediated translation of a Father, saint, or council, and
-  never omitted in favor of generic summary. Fail English URLs or
+  — never an English-mediated translation of a Father, saint, or council, never
+  an unofficial English web transcription bound as a Spanish proxy, and never
+  omitted in favor of generic summary. Check that Torres Amat verses respect
+  the registered scan collation/correction artifacts and keep italic editorial
+  glosses clearly distinguished from the sacred text, and that patristic
+  quotations reflect whole homilies/pericopes read in context (with relevant
+  ecclesiastical censures such as Origen or Theodoret of Cyrus per
+  Constantinople II noted where appropriate). Fail English URLs or
   English-language books directed to Spanish readers where Spanish or
   original-language primary sources exist, and fail any missing required
   third-party or CC BY-SA license attribution.
@@ -48,7 +54,9 @@ instances:
   - *Postconciliar (`misal-romano-tercera-edicion-es-us-2018`):* Scripture from
     Torres Amat with its standing notice; orations by Latin incipit and Spanish
     description only; no *Misal Romano* or *Leccionario* Spanish wording
-    reproduced or closely paraphrased; Sunday/feast title as the USCCB *Títulos
+    reproduced or closely paraphrased; fail any description of proclaimed
+    Spanish *Leccionario* wording inferred from Latin or Torres Amat without
+    `bible.usccb.org/es` verification; Sunday/feast title as the USCCB *Títulos
     litúrgicos* print it; postconciliar Mass-part names (`[[mass_parts]]` in
     `src/sources/inventories/liturgical-terms-es-us-v1.toml`) and *Instrucción
     General del Misal Romano* (IGMR).
@@ -60,8 +68,10 @@ instances:
     *Gradual*, *Aleluya*, *Tracto*, *Evangelio*, *Ofertorio*, *Secreta*,
     *Prefacio*, *Comunión*, *Poscomunión*, *Último Evangelio*).
 - **Register for U.S. Hispanic adults:** natural, dignified, read-aloud
-  Spanish; *ustedes*, never *vosotros* outside verbatim quoted historical
-  witnesses; neither Peninsular nor stilted; clear to a parishioner.
+  Spanish; *ustedes* throughout both prose and `own-rendering` `spanishwitness`
+  blocks (`spanish-verb-forms` scans `own-rendering` bodies; only verbatim
+  `published-translation` and `scripture-study-text` witnesses keep
+  *vosotros*); neither Peninsular nor stilted; clear to a parishioner.
 - **Translationese ("¿suena a traducción?"), English leakage, false friends,
   and citation style:** fail English word order, *el hecho de que* calques,
   stacked passives/gerund chains, English title capitalization, English
@@ -70,12 +80,14 @@ instances:
   *aplicar*, *soportar*, *introducir*, *actualmente*), and non-Spanish
   Scripture citations (require Spanish book names, *Is 63, 16b-17. 19b*, and
   both psalm numberings such as *Sal 79 (80)* or *Sal 24 (25)*).
-- **Substantive depth and extent parity (web-primary and print alike):** fail
-  skeletal Spanish drafts even when no PDF is exported — an expansive study
-  must deliver full-study exposition (roughly 6,000–10,000 words; 20–50 pages
-  if printed, never a 14–18-page outline), and a concise study must deliver
-  genuine interleaved comparison (roughly 3,200–4,500 words; 10–12 pages if
-  printed, never a 6–8-page abstract).
+- **Substantive depth, extent parity, and revision records (web-primary and
+  print alike):** fail skeletal Spanish drafts even when no PDF is exported —
+  an expansive study must deliver full-study exposition (roughly 6,000–10,000
+  words; 20–50 pages if printed, never a 14–18-page outline), and a concise
+  study must deliver genuine interleaved comparison (roughly 3,200–4,500 words;
+  10–12 pages if printed, never a 6–8-page abstract). Across revision cycles,
+  verify that `generation-metadata.tex` preserves prior iteration labels and
+  `production-review.md` preserves recorded word counts.
 
 The section architecture matches the counterpart's by gate; judge the Spanish
 as Spanish, never by comparison with the English prose, which you do not read.

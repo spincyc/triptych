@@ -534,7 +534,11 @@ class PublicDerivativeTests(Fixture):
         self.assertEqual((dest / path.name).read_bytes(), path.read_bytes())
 
     def test_a_root_beside_a_iiif_suffix_still_refuses(self) -> None:
-        for text in ("Saved (/tmp/full/max/0/default.jpg).", "Saved (/home/user/x)."):
+        for text in ("Saved (/tmp/full/max/0/default.jpg).",
+                     "Saved (/home/user/x).",
+                     "Saved {a,b}/home/alice/secret.",
+                     "Saved {a,b}/etc/passwd.",
+                     "Saved /full/max/0/default.jpg/home/alice/secret."):
             with self.subTest(text=text):
                 self.build()
                 self.retained_result(summary=text)
@@ -557,6 +561,11 @@ class PublicDerivativeTests(Fixture):
                                            "replacements": 1,
                                            "policy": ARCHIVER.ELIDED_HOME_POLICY}])
         self.assertNotIn(".scratch/lanes", (dest / ARCHIVER.REDACTION_RECEIPT).read_text())
+        record = (dest / "record.md").read_text()
+        self.assertIn("`<elided-home-path>`", record)
+        self.assertIn("The only permitted changes are", record)
+        self.assertNotIn("Only current-repository-root prefixes in top-level `notes` strings were removed.",
+                         record)
 
     def test_a_named_home_directory_still_refuses_with_the_elided_home_policy(self) -> None:
         self.retained_result(commands=[{"command": "python3 /home/user/tool.py", "exit_code": 0}])
@@ -1380,6 +1389,38 @@ class InterventionRedactionTests(Fixture):
         self.assertIn("private absolute filesystem path", self.refusal(
             output=self.root / "unselected", redact_interventions=True,
             redact_home_relative_paths=True))
+
+    def test_elided_home_paths_in_intervention_text_with_schema_9_record(self) -> None:
+        self.intervene(0, "Ran python3 /home/\u2026/.scratch/lanes/tool.py check.")
+        self.intervene(1, "Clean intervention.")
+        self.assertIn("private absolute filesystem path",
+                      self.refusal(redact_elided_home_paths=True))
+        dest = self.archived(redact_interventions=True, redact_elided_home_paths=True)
+        self.assertEqual(
+            json.loads((dest / "interventions/0000.json").read_text())["text"],
+            "Ran python3 <elided-home-path> check.",
+        )
+        receipt = json.loads((dest / ARCHIVER.REDACTION_RECEIPT).read_text())
+        self.assertEqual(receipt["schema"], 9)
+        self.assertEqual(receipt["operations"], [
+            {"policy": ARCHIVER.ELIDED_HOME_POLICY,
+             "operation": ARCHIVER.ELIDED_HOME_OPERATION},
+            {"policy": ARCHIVER.INTERVENTION_ELIDED_HOME_POLICY,
+             "operation": ARCHIVER.INTERVENTION_ELIDED_HOME_OPERATION},
+        ])
+        rows = {row["path"]: row for row in receipt["files"]}
+        self.assertEqual(rows["interventions/0000.json"]["changes"], [
+            {"json_pointer": "/text", "replacements": 1,
+             "policy": ARCHIVER.INTERVENTION_ELIDED_HOME_POLICY},
+        ])
+        record = (dest / "record.md").read_text()
+        self.assertIn("and so is the `text` string of each intervention", record)
+        self.assertIn("in each intervention's top-level `text` string", record)
+        self.assertIn("`<elided-home-path>`", record)
+        self.assertIn("Their `text` strings are public derivatives under the intervention policies above",
+                      record)
+        self.assertNotIn("Only current-repository-root prefixes in top-level `notes` strings were removed.",
+                         record)
 
     def test_the_flag_needs_a_path_policy(self) -> None:
         self.intervene(0, "Cold-reviewer envelope; scratch closed.")

@@ -194,7 +194,11 @@ VOSOTROS_CLITIC = ("os",)
 # future endings, and the imperfect and subjunctive endings in -ais/-eis
 # that follow a fixed stem vowel.
 VOSOTROS_ENDINGS = ("áis", "éis", "ís", "abais", "íais", "arais", "ierais",
-                    "aseis", "ieseis", "areis", "iereis")
+                    "aseis", "ieseis", "areis", "iereis",
+                    "asteis", "isteis", "ísteis")
+# Monosyllabic and irregular vosotros verb forms that carry no accent mark and
+# do not end in a fixed VOSOTROS_ENDINGS suffix.
+VOSOTROS_IRREGULARS = ("sois", "vais", "dais", "veis", "erais", "ibais")
 # Nouns and numerals that end in -ís or -éis and are not vosotros verb forms.
 # (`Asís` is handled contextually in `verb_form_problems` so lowercase verb
 # `asís` of asir stays refused while `de/en/a Asís` is allowed.)
@@ -207,6 +211,47 @@ NOT_VERBS = frozenset({
     "yemenís", "ceutís", "alhelís", "frenesís", "carmesís", "popurrís",
     "berberís", "zahorís", "manís", "ajís", "guaranís",
     "lis", "tris", "bis", "chis",
+})
+# Nouns and proper names ending in -aos that are not -ar reflexive imperatives.
+NOT_AOS_VERBS = frozenset({
+    "caos", "baos", "naos", "laos", "taos", "paos",
+    "cacaos", "bacalaos", "saraos", "calaos", "talaos", "graos", "praos",
+    "chaos", "curazaos", "menelaos", "nicolaos", "estanislaos", "ladislaos",
+    "wenceslaos",
+})
+# Enclitic vosotros imperatives: -ad/-ed/-id/-íd + object pronoun
+# (miradlo, hacedlo, escuchadme, dadnos, decidnos, oídlo).
+VOSOTROS_ENCLITIC_IMPERATIVE = re.compile(
+    r"\A[^\W\d_]+(?:ad|ed|id|íd)(?:lo|la|los|las|le|les|me|nos)\Z"
+)
+# Enumerated -er (-eos) and -ir (-íos) reflexive vosotros imperatives. Blanket
+# -eos/-íos suffix matching cannot be used because Spanish has an open class of
+# common nouns and adjectives in -eos/-íos (hebreos, fariseos, caldeos, deseos,
+# aéreos, contemporáneos, idóneos, judíos, impíos, ríos, vacíos, desvíos, ...).
+VOSOTROS_REFLEXIVE_EOS_IOS = frozenset({
+    "poneos", "disponeos", "componeos", "oponeos", "proponeos", "exponeos",
+    "imponeos", "volveos", "devolveos", "envolveos", "revolveos", "resolveos",
+    "deteneos", "absteneos", "manteneos", "sosteneos", "conteneos", "ateneos",
+    "haceos", "deshaceos", "moveos", "conmoveos", "cogeos", "acogeos",
+    "recogeos", "protegeos", "meteos", "someteos", "comprometeos", "escondeos",
+    "defendeos", "extendeos", "atendeos", "entendeos", "tendeos",
+    "desprendeos", "temeos", "creeos", "veos", "proveeos", "traeos", "caeos",
+    "doleos", "atreveos", "bebeos", "comeos", "rompeos", "perdeos", "vendeos",
+    "venceos", "convenceos", "compadeceos", "fortaleceos", "obedeceos",
+    "conoceos", "reconoceos", "ofreceos", "pareceos", "permaneceos",
+    "complaceos", "enriqueceos", "estableceos", "entristeceos",
+    "convertíos", "vestíos", "revestíos", "desvestíos", "arrepentíos",
+    "reuníos", "uníos", "ceñíos", "rendíos", "decidíos", "dirigíos",
+    "erguíos", "eximíos", "fundíos", "confundíos", "heríos", "hundíos",
+    "instruíos", "construíos", "destruíos", "huíos", "conducíos",
+    "introducíos", "medíos", "moríos", "nutríos", "oíos", "partíos",
+    "repartíos", "compartíos", "pedíos", "despedíos", "percibíos", "recibíos",
+    "permitíos", "persuadíos", "preveníos", "veníos", "referíos", "reíos",
+    "sonreíos", "repetíos", "resistíos", "resumíos", "consumíos", "salíos",
+    "seguíos", "sentíos", "servíos", "subíos", "sumíos", "teñíos", "vivíos",
+    "dormíos", "abríos", "cubríos", "descubríos", "escribíos", "inscribíos",
+    "divertíos", "advertíos", "sacudíos", "corregíos", "elegíos", "afligíos",
+    "sumergíos", "ungíos", "abatíos", "combatíos", "redimíos", "dividíos",
 })
 # The imperatives a liturgical text puts in the plural, closed: `id`, `sed`
 # and `creed` are left out because Latin and English print them too.
@@ -234,11 +279,20 @@ def vosotros_form(word: str, after: str) -> str | None:
         if word == "Os" and re.match(r"[\s~.]*\d", after):
             return None
         return "the clitic"
+    if lower in VOSOTROS_IRREGULARS:
+        return "the irregular verb"
     if lower in VOSOTROS_IMPERATIVES:
         return "the imperative"
+    if lower in VOSOTROS_REFLEXIVE_EOS_IOS or (
+            lower.endswith("aos") and len(lower) >= 4
+            and lower not in NOT_AOS_VERBS):
+        return "the reflexive imperative"
+    if VOSOTROS_ENCLITIC_IMPERATIVE.fullmatch(lower):
+        return "the enclitic imperative"
     if len(lower) >= 4 and lower not in NOT_VERBS:
         for ending in VOSOTROS_ENDINGS:
-            if lower.endswith(ending) and len(lower) > len(ending) + 1:
+            min_stem = 1 if len(ending) >= 4 else 2
+            if lower.endswith(ending) and len(lower) >= len(ending) + min_stem:
                 return "the verb ending"
     return None
 
@@ -288,6 +342,31 @@ def opened_renderings(text: str, keys: frozenset[str]
         end = hit.end() - len("\\end{spanishwitness}")
         clean = _blank(clean, end, hit.end())
         clean = _blank(clean, hit.start(), at)
+        # If the entire own-rendering body is wrapped in outer block-level
+        # guillemets «...», blank only those outer marks so own_prose()'s
+        # QUOTED regex does not blank the whole rendering, while genuine inner
+        # quotations «...» inside the body remain intact.
+        body = clean[at:end]
+        left_rel = len(body) - len(body.lstrip())
+        right_rel = len(body.rstrip()) - 1
+        while right_rel > left_rel and body[right_rel] in ".;:!?":
+            right_rel -= 1
+        if (left_rel < right_rel and body[left_rel] == "«"
+                and body[right_rel] == "»"):
+            depth = 0
+            wraps_all = True
+            for idx in range(left_rel, right_rel + 1):
+                ch = body[idx]
+                if ch == "«":
+                    depth += 1
+                elif ch == "»":
+                    depth -= 1
+                    if depth == 0 and idx < right_rel:
+                        wraps_all = False
+                        break
+            if wraps_all and depth == 0:
+                clean = _blank(clean, at + right_rel, at + right_rel + 1)
+                clean = _blank(clean, at + left_rel, at + left_rel + 1)
         opened.append((at, end, arguments[1]))
     return clean, opened
 
@@ -355,11 +434,25 @@ ENGLISH_MASS_PARTS = {
     "Homily": "Homilía",
     "Gospel": "Evangelio",
 }
-# Longest first, so "Prayer after Communion" is reported once, as itself.
+# 1962 Missale Romanum English Mass-part names that do not collide with valid
+# Spanish words (e.g. "Gradual" is identical in both languages and is omitted).
+# `Collect` stays in ENGLISH_MASS_PARTS with calendar-aware advice ("Colecta"
+# on 1962 leaves vs. "Oración colecta" on postconciliar leaves).
+ENGLISH_MASS_PARTS_1962_EXTRA = {
+    "Introit": "Introito",
+    "Epistle": "Epístola",
+    "Tract": "Tracto",
+    "Offertory": "Ofertorio",
+    "Secret": "Secreta",
+    "Postcommunion": "Poscomunión",
+    "Last Gospel": "Último Evangelio",
+}
+_ALL_ENGLISH_MASS_PARTS = {**ENGLISH_MASS_PARTS, **ENGLISH_MASS_PARTS_1962_EXTRA}
+# Longest first, so "Prayer after Communion" and "Last Gospel" are reported once.
 MASS_PART = re.compile(
     r"(?<![^\W\d_])(" + "|".join(
         re.escape(term).replace(r"\ ", r"\s+")
-        for term in sorted(ENGLISH_MASS_PARTS, key=len, reverse=True))
+        for term in sorted(_ALL_ENGLISH_MASS_PARTS, key=len, reverse=True))
     + r")s?(?![^\W\d_])", re.I)
 # English function words that are not Spanish (nor common Latin) words.
 # Left out because Spanish or Latin print them: a, no, me, he, son, con, de,
@@ -396,13 +489,22 @@ def _headings(text: str) -> list[tuple[int, str]]:
     return found
 
 
-def leakage_problems(where: str, text: str) -> list[str]:
+def is_1962_leaf(leaf: Path, root: Path) -> bool:
+    """Whether `leaf` belongs to the 1962 Roman Rite."""
+    doc = leaf_document(leaf, root)
+    return doc.startswith("liturgy/roman-rite/1962/") or "/liturgy/roman-rite/1962/" in doc
+
+
+def leakage_problems(where: str, text: str, *, is_1962: bool = False) -> list[str]:
     words = own_prose(text)
     problems = []
     for hit in MASS_PART.finditer(words):
         term = " ".join(hit.group(1).split())
-        spanish_term = next(value for key, value in ENGLISH_MASS_PARTS.items()
-                            if key.lower() == term.lower())
+        if is_1962 and term.lower() == "collect":
+            spanish_term = "Colecta"
+        else:
+            spanish_term = next(value for key, value in _ALL_ENGLISH_MASS_PARTS.items()
+                                if key.lower() == term.lower())
         problems.append(
             f"{where}:{line_of(words, hit.start())}: English Mass-part name "
             f"{term!r} in Spanish prose; the Spanish Missal and Lectionary "
@@ -497,18 +599,20 @@ _SPANISH_BOOK_MAP = {**SPANISH_BOOKS, **SPANISH_BOOK_NAMES}
 # `Daniel`) are not refused as English book names.
 ENGLISH_BOOKS = (
     "Gen", "Genesis", "Exod", "Exodus", "Lev", "Leviticus", "Num", "Numbers",
-    "Deut", "Deuteronomy", "Josh", "Joshua", "Judg", "Judges", "Kgs",
-    "Kings", "Chron", "Chronicles", "Paralipomenon", "Esth", "Esther",
-    "Ps", "Pss", "Psalm", "Psalms", "Eccl", "Eccles", "Ecclesiastes",
-    "Song", "Wis", "Wisdom", "Ecclus", "Ecclesiasticus", "Isa", "Isaiah",
-    "Isaias", "Jeremiah", "Jeremias", "Lamentations", "Ezek", "Ezekiel",
-    "Ezechiel", "Dan", "Daniel", "Hos", "Hosea", "Osee", "Mic", "Micah",
-    "Zeph", "Zephaniah", "Hag", "Haggai", "Zech", "Zechariah", "Matt",
+    "Deut", "Deuteronomy", "Josh", "Joshua", "Judg", "Judges", "Ruth", "Sm",
+    "Kgs", "Kings", "Chr", "Chron", "Chronicles", "Paralipomenon", "Ezra",
+    "Nehemiah", "Tobit", "Judith", "Esth", "Esther", "Macc", "Maccabees",
+    "Jb", "Ps", "Pss", "Psalm", "Psalms", "Prv", "Proverbs", "Eccl", "Eccles",
+    "Ecclesiastes", "Qoh", "Sg", "Song", "Wis", "Wisdom", "Sirach", "Ecclus",
+    "Ecclesiasticus", "Isa", "Isaiah", "Isaias", "Jeremiah", "Jeremias",
+    "Lamentations", "Baruch", "Ezek", "Ezekiel", "Ezechiel", "Dan", "Daniel",
+    "Hos", "Hosea", "Osee", "Obadiah", "Jonah", "Mic", "Micah", "Zeph",
+    "Zephaniah", "Hag", "Haggai", "Zech", "Zechariah", "Malachi", "Matt",
     "Matthew", "Mk", "Mark", "Lk", "Luke", "John", "Acts", "Romans",
     "Corinthians", "Galatians", "Eph", "Ephesians", "Phil", "Philippians",
-    "Colossians", "Thess", "Thessalonians", "Timothy", "Titus", "Philem",
-    "Phlm", "Hebrews", "Jas", "James", "Pet", "Peter", "Rev", "Revelation",
-    "Apoc", "Apocalypse")
+    "Colossians", "Thess", "Thessalonians", "Timothy", "Ti", "Titus", "Philem",
+    "Phlm", "Hebrews", "Jas", "James", "Pt", "Pet", "Peter", "Jude", "Rev",
+    "Revelation", "Apoc", "Apocalypse")
 _ALL_BOOKS = sorted(set(_SPANISH_BOOK_MAP) | set(ENGLISH_BOOKS), key=len,
                     reverse=True)
 SPACE = r"[ \t~\u00a0]*"

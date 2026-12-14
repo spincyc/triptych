@@ -428,6 +428,63 @@ retains the historical edition’s uncorrected OCR for discovery. The page image
 on pp. 71–72 control the retelling. The edition record distinguishes Taylor’s
 editorial credit from the unidentified translator. [Edition and rights](src/sources/works/thomas-nimmo-taylor/soeur-therese-of-lisieux/editions/burns-oates-fifteenth-thousand/edition.toml)
 
+### Spanish Advent study witnesses (12 December 2026)
+
+**Hebrew Bible (Masoretic Text), Isaiah and Psalms — Open Scriptures Hebrew
+Bible (`MorphHB`).** Triptych retains the unmodified OSIS XML book files
+`Isa.xml` (1,548,674 bytes, `wlc-isaiah-xml-0807678d`) and `Ps.xml` (1,925,090
+bytes, `wlc-psalms-xml-f8ca52eb`) from the Open Scriptures Hebrew Bible Project
+repository (`openscriptures/morphhb`, commit
+`db6c5c9b46b8f39346f10915ddb1a70dcd429901`). The underlying Westminster
+Leningrad Codex text is in the public domain; the Open Scriptures Hebrew Bible
+lemma and morphology markup is licensed under [Creative Commons Attribution 4.0
+International](https://creativecommons.org/licenses/by/4.0/) with attribution
+to the Open Scriptures Hebrew Bible Project. Both files keep their upstream
+license and are not offered under Triptych's CC BY 4.0 grant.
+[MorphHB README](https://raw.githubusercontent.com/openscriptures/morphhb/db6c5c9b46b8f39346f10915ddb1a70dcd429901/README.md)
+· [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**Saint Cyril of Jerusalem, *Catechetical Lectures* (Sophia Scriptura complete
+data file).** Triptych retains the unmodified JSON delivery `source.json`
+(1,590,122 bytes, `complete-greek-json-165ed5d1`, 462 units). The Greek text
+(`o`) is an uncorrected OCR transcription of J.-P. Migne, *Patrologia Graeca*
+33 (Paris, 1857), cols. 331–1128 (reprinting Touttée, 1720), which is public
+domain in the United States; the file also carries Sophia Scriptura's paired
+English translation by Claude (Anthropic, field `t`, not used as a witness in
+Spanish studies), notes, and structured data dedicated under
+[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The retained
+file keeps its own status and is excluded from Triptych's CC BY 4.0 grant.
+[Sophia Scriptura work page](https://sophiascriptura.com/fathers/cyril-jerusalem-catecheses/)
+· [Data file](https://sophiascriptura.com/data/idx/text/cyril-jerusalem-catecheses.json)
+· [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+
+**Saint Augustine of Hippo, *De civitate Dei*, Book XX (José Cayetano Díaz de
+Beyral Spanish translation).** Triptych retains the stripped plain-text file
+`libro-xx.txt` (171,612 bytes, `book-20-text-a30cf0a2`), derived deterministically
+offline from the remote Spanish Wikisource wikitext (`book-20-wikitext-6eb32a91`)
+by removing every header template, heading template, wiki link, category, and
+HTML tag so no CC BY-SA 4.0 contributor markup remains in the tracked bytes.
+Díaz de Beyral's Spanish translation (published no later than 1893) is public
+domain in the United States by publication date, and Augustine's Latin is
+ancient. The text is an uncollated web transcription (not a facsimile) and is
+excluded from Triptych's CC BY 4.0 grant.
+
+**Saint Augustine of Hippo, *Enarrationes in Psalmos*, Part 3 (Psalms XXI–XXX,
+Latin Wikisource raw wikitext — CC BY-SA 4.0 carve-out).** Triptych retains the
+unmodified raw Latin wikitext `enarrationes-part-3.wiki` (127,039 bytes,
+`wikisource-part-3-raw-7dc03d0b`, `wgRevisionId` 230392), whose banner credits
+Corpus Corporum (University of Zurich) and Latin Wikisource contributors for
+the transcription of J.-P. Migne's 1841 printing. While Augustine's ancient
+Latin and Migne's 1841 printing are public domain in the United States, this
+retained raw wikitext file is explicitly carved out under [Creative Commons
+Attribution-ShareAlike 4.0
+International](https://creativecommons.org/licenses/by-sa/4.0/) and is not
+offered under Triptych's CC BY 4.0 license; reusers must preserve attribution,
+the license link, and ShareAlike terms where required.
+[Latin Wikisource page](https://la.wikisource.org/wiki/Enarrationes_in_Psalmos_(ed._Migne)/3)
+· [Contributor history](https://la.wikisource.org/wiki/Enarrationes_in_Psalmos_(ed._Migne)/3?action=history)
+· [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+
 ## Liturgical and Scriptural Texts
 
 Scripture, Missal formularies, Orders of Mass, rubrics, chants, and texts from
