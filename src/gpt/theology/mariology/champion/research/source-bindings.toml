@@ -1,4 +1,4 @@
-schema = 1
+schema = 2
 record_type = "bindings"
 document = "theology/mariology/champion"
 
@@ -7,7 +7,7 @@ source_id = "edition.catholic-church.catechism.english-vatican-archive-2003"
 loci = ["4-10", "65-67", "302-314", "309-314", "426-429", "849-856", "970", "1210-1498", "1817-1821", "2221-2231", "2683-2684"]
 role = "official-control"
 states = ["cataloged"]
-context = "The rendered bibliography identifies the archived Holy See English index for the publication's Catechism ranges. The migration audit additionally retains paragraphs 4-10 and the overlapping 309-314 safeguard from the claim record. Except for the separately bound and checked paragraph 970, the broader archived list remains catalog-only."
+context = "The revised references use 4-10, 65-67, 302-314, 426-429, 970, 1385-1389, 1422-1498 and 2221-2231. The broader ranges remain from the legacy source audit. Paragraph 970 has a separate verified binding."
 
 [[bindings]]
 source_id = "edition.catholic-church.catechism.english-vatican-web-2026-07-23"
@@ -58,3 +58,63 @@ states = ["cataloged", "acquired", "inspected", "verified"]
 context = "The complete official English articles were checked for the Champion study's controlling boundary that Revelation reaches its fullness in Christ and no new public revelation is expected before his return. The Catechism and CDF discussion supply the separate private-revelation assent and usefulness distinctions."
 verified_on = "2026-07-23"
 source_fingerprint = "sha256:6f292e1fa2c049d8266f998a7073012f950ddb8ec9992b64c9c00cf4d46fba64"
+
+[[bindings]]
+source_id = "edition.eliza-allen-starr.patron-saints.baltimore-piet-1883-archive-scan"
+loci = ["St. Lioba, pp. 298-301"]
+role = "context"
+states = ["cataloged"]
+context = "Historical report of the visit, the interpreter, three appearances and the school. Read on page images for the December revision. The first printing has not been collated."
+
+[[bindings]]
+source_id = "edition.peter-pernin.finger-of-god-is-there.english-montreal-lovell-1874-cihm-scan"
+loci = ["Appendix, pp. 94-102"]
+role = "context"
+states = ["cataloged"]
+context = "Canadiana images 100-108. The children, school, grounds, two fires, preservation, caveat and invitation to visit. The school capacity on p. 98 supplies no enrollment total."
+
+[[bindings]]
+source_id = "work.national-shrine-of-our-lady-of-champion.apparition-narrative-and-timeline"
+loci = ["Our Story", "Shrine Historical Timeline"]
+role = "context"
+states = ["cataloged"]
+context = "Shrine reception, catechesis, dates of building, life of the school, refugees and cattle. December live pages compared with the 2023 history. No identity with an archived web edition asserted."
+
+[[bindings]]
+source_id = "edition.diocese-of-green-bay.decree-apparitions-1859-2010.english-shrine-web-2026-07-25"
+loci = ["pp. 1-4"]
+role = "official-control"
+states = ["cataloged"]
+context = "Signed act, 8 December 2010. Recitals on the message, school, favors and fire, inquiry, and exact scope and force of p. 4. Rechecked from the shrine PDF."
+
+[[bindings]]
+source_id = "edition.holy-see.cdf-norms-apparitions-1978.english-vatican-web-2026-07-25"
+loci = ["Preliminary note a-c", "I-III"]
+role = "official-control"
+states = ["cataloged"]
+context = "Historical discipline in effect when Bishop Ricken judged the events."
+
+[[bindings]]
+source_id = "artifact.holy-see.norms-supernatural-phenomena-2024.english-vatican-web-2026-12-09.official-english-3ed142fa"
+loci = ["nn. 11-13", "nn. 17-23", "art. 18", "art. 19", "art. 20", "art. 21", "art. 22", "art. 23", "art. 24", "art. 26", "art. 27"]
+role = "currentness-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-13"
+source_fingerprint = "sha256:afce285b51bf535565b3b8e570946d488053dec4249a32fd5715e142ae077c5d"
+context = "Current competence and procedure, six conclusions, distinction from the causes of saints, effective date and repeal. Compared with the historical 2010 decision."
+
+[[bindings]]
+source_id = "artifact.holy-see.mater-populi-fidelis.english-vatican-web-2026-11-30.html-8326475d"
+loci = ["34", "37"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-13"
+source_fingerprint = "sha256:1e3dd68e364427455c8df1e7d51f9758bdacad0fa8226fdf5df8e41840461ca9"
+context = "Paragraphs 34 and 37(b). Cana and the error of supposing a lack of mercy in Christ. Controls the reading of the warning to Adele."
+
+[[bindings]]
+source_id = "edition.papal.john-paul-ii.hf-jp-ii-exh-16101979-catechesi-tradendae.2026-10-26-vatican-en"
+loci = ["5", "20", "23-24"]
+role = "official-control"
+states = ["cataloged"]
+context = "Purpose of catechesis, sacraments and community. Read from the Holy See site in December. No claim to identity with an archived October file."

@@ -7,11 +7,10 @@ type = 'theology-reference-v1'
 
 [document.main]
 pdftitle = 'Champion: Apparitions, Catechetical Mission, and Ecclesial Judgment'
-pdfsubject = 'The 1859 apparitions to Adele Brise, documentary strata, catechetical mission, 1871 fire tradition, 2010 decree, and later ecclesial reception'
+pdfsubject = 'Adele Brise and the children of the Belgian settlement in Wisconsin, the apparitions of 1859, the fire of 1871 and the judgment of the Bishop of Green Bay in 2010'
 title = 'Champion'
 subtitle = 'Apparitions, Catechetical Mission,\\and Ecclesial Judgment'
-kind-line = '''Adele Brise, the documentary strata,\\the 1871 preservation, and the Church's reception'''
-note = 'Status, corpus, date, method, and use qualifications appear in the appendices.'
+kind-line = '''Adele Brise and the children\\of the Belgian settlement in Wisconsin'''
 emergencystretch = '2.5em'
 body = [
   'sections/00-method-status',
@@ -26,7 +25,7 @@ body = [
   'sections/90-pastoral-reception',
 ]
 appendix = [
-  '\championapparatusappendix',
+  { source = 'sections/94-scope', roles = ['scope-appendix'] },
   { source = 'sections/95-timeline', roles = ['timeline'] },
   { source = 'sections/99-references', roles = ['references'] },
   '''

@@ -1,10 +1,10 @@
 # Champion 1871 Fire-Claim Audit
 
-Checked through 2026-07-16. This audit governs every reference to the October 1871 fire in the publication.
+Renewed 2026-12-13. This audit governs every reference to the October 1871 fire in the publication.
 
 ## Minimum verified claim
 
-On the night of 8–9 October 1871, destructive fires affected northeastern Wisconsin on both sides of Green Bay. A fire threatened the Robinsonville chapel, school, community, and enclosed grounds associated with Adele Brise. Peter Pernin's 1874 appendix reports narrowly that Adele's “pious girls” hastened to the chapel, carried a Marian statue in procession, and prayed; he says they waited for a lull or turned another way when wind and flame blocked them. By morning the school, chapel, and surrounding fence remained while neighboring houses and fences had burned. He says the fence was charred in several places and the fire did not cross the narrow path into the enclosure. The wider refugee crowd, possessions, livestock, and rain belong to the later shrine narrative unless another early source is produced. That later narrative and Bishop Ricken's 2010 decree receive the preservation as a significant answer-to-prayer tradition and spiritual fruit.
+On the night of 8–9 October 1871, destructive fires affected northeastern Wisconsin on both sides of Green Bay. A fire threatened the Robinsonville chapel, school, community, and enclosed grounds associated with Adele Brise. Peter Pernin's 1874 appendix reports narrowly that Adele's “pious girls” hastened to the chapel, carried a Marian statue in procession, and prayed; he says they waited for a lull or turned another way when wind and flame blocked them. By morning the school, chapel, and surrounding fence remained while neighboring houses and fences had burned. He says the fence was charred in several places and the fire did not cross the narrow path into the enclosure. The wider refugee crowd, cattle and rain belong to the later shrine narrative unless another early source is produced. That later narrative and Bishop Ricken's 2010 decree receive the preservation as a significant answer-to-prayer tradition and spiritual fruit.
 
 ## Geographic safeguard
 
@@ -40,3 +40,11 @@ No checked early source identifies the reported 1859 warning as a prediction of 
 ## Rights and source status
 
 Pernin's 1874 text is public domain. Only short phrases are quoted. The Canadiana page images and OCR remain external evidence. Modern shrine wording and official decree text retain their own status and are quoted only as needed for source and juridic precision.
+
+## Evidence renewed 13 December 2026
+
+The two sides of the bay are distinguished on p. 94. Pages 94 and 99 explicitly attribute protection to Our Lady. Pages 98–99 describe the enclosure and processions in ordinary times. The account of the night follows on pp. 99–100. The damaged part of the text on p. 99 is unnecessary to the narrative. The opening lines of p. 100 describe the women carrying the statue while kneeling. Page 101 records Pernin's caveat, and pp. 101–102 invite a visit and conversation with Adele even if a visitor goes home unconvinced.
+
+[The shrine’s “Our Story”](https://championshrine.org/our-story/) under “The Fire” supplies refugees and cattle. The [2023 history](https://championshrine.org/wp-content/uploads/2023/08/The-National-Shrine-of-Our-Lady-of-Champion-History.pdf) on p. 6 supplies the rain. The wording differs from Pernin on p. 100. The fire recital of the signed 2010 decree is on p. 2. Its operative judgment is on p. 4.
+
+Searches of the shrine and diocese for livestock, possessions and belongings, followed by broader searches for Robinsonville, the Belgian settlement, the chapel, Adele Brise and the 1871 fire, located secondary embellishments. No passage in the three witnesses just named establishes what household goods refugees brought. The narrative now omits possessions. It also declines to decide how many people were there, how the fire stopped or whether the boundary remained completely unscathed.
