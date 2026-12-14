@@ -1,0 +1,20 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.augustine.de-civitate-dei.2026-12-12-diaz-de-beyral-spanish-wikisource.book-20-text-a30cf0a2"
+edition_id = "edition.augustine.de-civitate-dei.2026-12-12-diaz-de-beyral-spanish-wikisource"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This file carries the Spanish translation alone. Díaz de Beyral's translation was published no later than 1893 (the Madrid printing cited by the translator's Wikisource author page) and is in the United States public domain by publication date; the Latin it translates is ancient. Every header template, heading template, link and poem tag contributed at es.wikisource.org has been removed by the stated transformation, so nothing licensed CC BY-SA 4.0 remains in these bytes."
+rights_jurisdiction = "United States"
+provenance = "Derived by script on 2026-12-12 from the exact parent delivery named in `derived_from`, hashed on receipt; nothing reached the network and no source text passed through a language model."
+retrieved = "2026-12-12"
+sha256 = "a30cf0a2b5737e2b7c358edcf8c117fb712f97763de8464d816ffa431bd389c9"
+byte_size = 171612
+path = "src/sources/works/augustine/de-civitate-dei/editions/2026-12-12-diaz-de-beyral-spanish-wikisource/artifacts/book-20-text-a30cf0a2/libro-xx.txt"
+derived_from = "artifact.augustine.de-civitate-dei.2026-12-12-diaz-de-beyral-spanish-wikisource.book-20-wikitext-6eb32a91"
+transformation = "Deterministic and offline. Over the exact parent bytes, in order: drop HTML comments; drop the one {{encabezado ...}} header template whole; replace each {{t2|...}} and {{t3|...}} heading template by its text; drop category links; replace each [[target|label]] link by its label and each [[target]] by its target; drop <poem>, </poem>, <small> and </small> tags; refuse the input if any template brace or angle bracket remains; strip trailing spaces from each line, trim blank lines at both ends, collapse runs of three or more line feeds to two, and end with one line feed."
+encoding = "utf-8"
+indexable = true
+notes = "Book XX of Díaz de Beyral's Spanish De civitate Dei entire, as the Spanish Wikisource transcription gives it: the chapter-heading list, then thirty chapters, 308 lines. Not a facsimile and not collated against any printing; the copy text is unidentified (see the edition notes), and the transcription carries visible typing errors (for example «e Apocalipsis», «Diluvió»). Chapter XVIII (on 2 Peter 3:3-13) and chapter XXIV (Psalm 101:26-28 with 2 Peter 3:10-11) have the same division as the Latin chapters 18 and 24, and the translation renders Augustine's quotations of 2 Peter in its own Spanish."

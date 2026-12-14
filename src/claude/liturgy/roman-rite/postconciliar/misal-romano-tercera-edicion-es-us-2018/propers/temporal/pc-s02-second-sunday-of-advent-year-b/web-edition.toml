@@ -1,0 +1,10 @@
+schema = 1
+record_type = "web-edition"
+document = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b"
+
+eligibility = "eligible"
+blocking_constructs = []
+reviewed = "2026-12-13"
+inspected = "2026-12-13"
+inspected_by = "Anthropic Claude (claude-opus-5-5): proper-study v22 run afcf740e1cc0fab3 independent web-review iteration 0"
+inspection = "Iteration 0 of the web review, a fresh cold reviewer, passed the Spanish (es-US) study reader's conversion of current canonical sources with one advisory (WEB-001, kept in evaluations/blocking-findings-v1.toml) and no blocking finding. It reconverted the sources with tools/web-edition and every fidelity audit, reproducing the reviewed bytes; compared the reader word by word against the study's sections and generated date appendix; checked every spanishwitness quotation, element-key anchor, four-senses list, table and internal link; read the prose for native Spanish register; and rendered the reader with the site's pinned renderer, reader shell with es-US strings and stylesheets in headless Chromium at 1280 px, at 500-600 px and at 390 px. The site's full page wrapper, header language switch, breadcrumbs, previous/next, Generar PDF action and scripted behaviours were not inspected. The engine sealed as its review inputs the study's current source identities and the conversion it judged (conversion SHA-256 6598c8d5863483bb4bedc8b8a41bd000af00fc34e97178bee3c3a3c0921552f0, as in research/web-artifact.json). At installation the conversion was reconverted from current sources with tools/web-edition and every converter fidelity audit, reproducing the reviewed bytes, and the sealed review inputs still matched. The synthesis and homily readers and all PDFs were outside this inspection."

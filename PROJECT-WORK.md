@@ -138,6 +138,25 @@ compile; the study fails on a Latin Modern italic small-caps shape in the
 shared `spanishwitness` label style, a shared-template fix the coordinator
 is making. Merge into `feature/spanish`, `main` and Pages remain open.
 
+**Second Sunday: accepted on `feature/spanish-s02`, not yet merged.** Run
+`afcf740e1cc0fab3` (`proper-study` v22, seeded at `00bcf8e753`) reached
+ACCEPTED on 2026-12-14 with no escalations and no standing findings.
+- The expansive study, concise study and homily passed their fresh cold
+  reviews: research at the third round, the study and the concise study at
+  the second, and the homily and web reader at the first.
+- The publication gates passed.
+- The Claude cell of the Second Sunday row in the
+  [Spanish Novus Ordo catalog](es/library/novus-ordo-liturgy.md) links the
+  three readers.
+- The engine record is archived in the leaf.
+- The [cycles record](workflows/reviews/claude-es-pc-s02-production-2026-12-12/CYCLES.md)
+  also covers the earlier run `d021b7e0f3afa090`, which stopped at study
+  review 4 when the review did not terminate, and the abandoned run
+  `74a8ad11a2301f55`.
+
+Publication to `main` and the Pages deploy remain open until the maintainer
+authorizes them.
+
 ## GPT Fourth Sunday of Advent in the 1962 Missal
 
 <!-- promised-deliverable: gpt-1962-advent-4-2026-12-20 -->

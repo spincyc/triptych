@@ -1,0 +1,38 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/main.tex",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "STU-031",
+      "note": "p. 325 given whole, in order, in the study's own words with no new quotation; the open sense of baptisma Domini stated; F/L reading moved to the scope appendix ('en su aparato, F y L leen praelium por praevium y et por est'), sigla not described as manuscripts because Morin's account of witnesses was not read; conclusion kept.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "STU-032",
+      "note": "One paragraph in \u00abQui\u00e9n allana el camino\u00bb: the antiphon's words, Bar 5, 6-7, the statement that the antiphon does not sing v. 7, and the study's own comparison with Cyril (God levels the way); no Father credited, no closing roll call.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "STU-033",
+      "note": "Eleven listed closers removed or replaced (rewrites a, c, d, e taken in substance; b taken nearly verbatim); three further closers of the same pattern also removed.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "STU-034",
+      "note": "Fourteen instances (13 listed plus the opening's \u00abLe\u00eddos uno junto a otro\u00bb) rewritten with the reason for each link and with varied markers; rewrite (a) adapted to \u00abNinguno de los dos cita aqu\u00ed a Marcos, pero ese Esp\u00edritu es el mismo con que...\u00bb, (b) recast to cover both prayers about earthly things, (c) adapted as \u00abEl prefacio habla de dos venidas ...; en esta interpretaci\u00f3n...\u00bb. A reviewer may judge whether the new markers themselves read as varied enough.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": [
+    "Files changed: sections/00-apertura.tex, 10-cada-texto.tex, 20-la-voz.tex, 30-el-consuelo.tex, 40-la-paciencia.tex, 50-comparacion.tex, 90-alcance-y-referencias.tex; generation-metadata.tex (one contribution line with this packet's header); research/production-review.md (new section). main.tex and generated files: refresh reports current. No research record, source record, tool or workflow file edited.",
+    "Size: about 11,980 words of the study's own Spanish, opening through comparison, outside block quotations (same count gave about 12,180 at iteration 0); about 2,400 words of quotation; 45 block quotations, none added or removed.",
+    "Checks (one at a time, free -g checked; final run after the last edit): tools/tpt document-types refresh: current; check-content-preflight --edition research, all checks: pass (citation-format, english-leakage, spanish-verb-forms, quotation-sources 45/45, references-used 25, house-voice, etc.); provenance-matches-run with this run's header: pass; scripts/_proper_study.py check --phase content --edition research --mode source --require-presentation --require-format --require-authority --require-orientation --require-orientation-v4 --language es-US: pass; check-proper-components scope and content (research): pass; tools/tpt web-edition into build/tpt-runs/afcf740e1cc0fab3/artifacts/author-study-1/web-probe: converts.",
+    "Advisories: STU-035 cleared (opening no longer tours the book; Torres Amat notice kept). STU-037 cleared (row \u00abQu\u00e9 precede al perd\u00f3n\u00bb, cells matched to the prose; first row \u00abTexto de partida\u00bb). STU-038 cleared, all four wordings. STU-036 not cleared: the first interpretation's anagogical sense still rests on Gregory 7, 1 as research/interpretations.md gives it; developing 7, 1 in the first interpretation would repeat the third interpretation's fullest treatment. STU-039 not cleared: the inline Latin quotations (Tractatus, Gregory 20, 2 and 7, 3, Jerome on Is 40, 2, Bede on 2 Pe 3, 14) still lack keys in research/renderings.toml, a research-owned record to be completed at its next reentry; the new p. 325 passage adds no quotation.",
+    "Research defects (not edited): RES-013, RES-014, RES-015 still stand in the records, as reported at iteration 0; STU-039's renderings-record gap as above. The study does not depend on them.",
+    "Coordinator rules held: no 'H\u00e9 aqu\u00ed viene'; nothing from Vita Antonii credited to Cyril; own renderings in ustedes; four-senses labels unchanged; readings cited by Leccionario n. 5 and Latin Ordo boundaries; USCCB page not fetched.",
+    "No closed material opened (no counterpart prose, no other leaves, no workflows/reviews). No git writes, no sub-agents, no source records added. One stray scratch file was briefly written to /tmp during a check and deleted at once."
+  ],
+  "stage": "author-study",
+  "summary": "Repaired the expansive Spanish (es-US) study for STU-031 to STU-034. STU-031: the Tractatus paragraph is now two; the second gives Morin p. 325, ll. 16-20, in order and in the study's own Spanish (great mercy that the sinless one is baptized as a sinner; in the Lord's baptism all sins are forgiven; this is as a kind of forerunner of the Saviour's baptism, subject unexpressed as in the Latin; the true remission is in Christ's blood, in the mystery of the Trinity), then states plainly that the homily does not say whether the Lord's baptism is the one Jesus receives or the one he gives, and so not what it calls a forerunner, and keeps the conclusion (close to Gregory on where the true remission is; p. 321's venia neither withdrawn nor defined). The F/L reading (praelium ... et) moved to the scope appendix as Morin's apparatus gives it. STU-032: the first interpretation gives the Communion antiphon's words in \u00abQui\u00e9n allana el camino\u00bb and sets Bar 5, 6-7 (checked in the registered Torres Amat text) beside Cyril as the study's own comparison, with no role beyond that. STU-033: all eleven listed closers cut or replaced by the stated link, plus three more of the same kind (20 \u00abJuan solo puede anunciar...\u00bb, 30 \u00abEl mandato ... pasa as\u00ed...\u00bb, and a paraphrase of Augustine's \u00abdanos a tu Cristo\u00bb). STU-034: the thirteen listed instances plus \u00abLe\u00eddos uno junto a otro\u00bb in the opening rewritten so that each link gives the reason it rests on, with varied wording; the three leads no longer share a skeleton or make \u00abla Misa\u00bb their subject. Advisories cleared: STU-035, STU-037, STU-038; not cleared: STU-036, STU-039 (research-owned record). Provenance line and production record added. All checks pass; the web probe converts."
+}

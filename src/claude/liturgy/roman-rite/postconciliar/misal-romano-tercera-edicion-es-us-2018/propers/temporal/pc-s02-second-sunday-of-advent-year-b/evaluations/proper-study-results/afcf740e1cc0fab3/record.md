@@ -1,0 +1,50 @@
+# Actual engine results
+
+Workflow `proper-study`, version 22, digest `26fd63bbfbd4cb9d8f7edf329c000acd8b22a3e6ba13dcfaada20fc5b7349a74`.
+Run `afcf740e1cc0fab3`; seed commit `00bcf8e75357b0fa9a716e6dfd6f66493736f9d2`. Terminal disposition **ACCEPTED**.
+
+The result JSON files are explicitly declared public derivatives of the verified engine-retained bytes, and so is the `text` string of each intervention. Only current-repository-root prefixes in top-level `notes` strings were removed. The native run is unchanged; original and archived hashes and every changed JSON pointer/count are in `redaction-receipt.json`. All other input files remain exact. A stage's PASS records only its own completed work; publication acceptance is the terminal gate's. The engine supplies any `review_inputs` seal; workers do not author it. The interventions are the driver's records of host facts the packets do not carry, and the driver's account of every cycle is in `workflows/reviews/claude-es-pc-s02-production-2026-12-12/CYCLES.md`.
+
+| Stage | Iteration | Disposition | Packet SHA-256 | Accepted result SHA-256 | Archived result SHA-256 |
+| --- | ---: | --- | --- | --- | --- |
+| scope-gate | 0 | PASS | `e842e711835487b0f322b4496cd173ad3c3a1b93804d7e0784b1efef37ccf655` | `c2c5dc73384dcaa82e6a0b0b6d655a49fd9f0d8345607513add762f6826c4e2d` | `c2c5dc73384dcaa82e6a0b0b6d655a49fd9f0d8345607513add762f6826c4e2d` |
+| resolve-context | 0 | PASS | `62eee149b91368d27cfbd9b988fe0854c48a07c22cff7feb9ac62d31e5d4fad0` | `3c72f550b2029864abf339acfd4b8158efcdcf9ce7cc6f78c9e1175be2924939` | `3c72f550b2029864abf339acfd4b8158efcdcf9ce7cc6f78c9e1175be2924939` |
+| research | 0 | PASS | `6f1d8036fcfed6fc973d1ac9d59855b4c801d6cbf0c96ff34294bb348f433301` | `b95db899c91a886e787b216ad8134efa41c9d2c715691ebc07bdfadc82c64bf4` | `14bb53ea2eb77f587c63835d7468bac00d8e9f8ca080a8e9a02143db43f1eaef` |
+| source-registration | 0 | PASS | `9364edacd359a6037ce9428fe2cfcda8fe4c7e25d48fc1d589a522aa11404a08` | `d222444188268dddf8dc3b75a5f6d650900e3ca9359ff63cd0d747ecfa1dbbd1` | `d222444188268dddf8dc3b75a5f6d650900e3ca9359ff63cd0d747ecfa1dbbd1` |
+| research-preflight | 0 | PASS | `135e4140210770a15197a23df5a39497e4e6366e1d1dc69d5823498271190c0e` | `d9c4c5d71ce61eb0186e720a8b7c42807d1ab40d1053516f4841a9f45c9468f1` | `d9c4c5d71ce61eb0186e720a8b7c42807d1ab40d1053516f4841a9f45c9468f1` |
+| research-review | 0 | CHANGES_REQUIRED | `a08dba4dd90f766211b5a856b88eabe893b46612c67e35cc8c2968b77738dd11` | `732f684109edf350316d24bc949813b0aac9275f02173b4452d02f70eca7d6e5` | `732f684109edf350316d24bc949813b0aac9275f02173b4452d02f70eca7d6e5` |
+| research | 1 | PASS | `b06efba8aa3370d28b6cf460da63b5e614f4da088a5e75a0f038db78006af06a` | `a8d524e690b2d4576355f03b06ff066587f81956d826b50b6ae0098ac73403b5` | `dd1ca5697c8e31507bcfe16792cf0059b0da35bc7d9cd75abbf668d44c2bed22` |
+| source-registration | 1 | PASS | `ec560427c4451227fec617f40a5fddcc0d46393b21be69354b4c5fa5143ef889` | `aba2c2fdb5986e8b2e07868ff3110808cfa73fb60ad0392256112152334662e9` | `aba2c2fdb5986e8b2e07868ff3110808cfa73fb60ad0392256112152334662e9` |
+| research-preflight | 1 | PASS | `6ae7fd791b0dc74b0ddae84f8fc0cd475ae1a601feec51cee9b266c2d1662ffe` | `3d41e3743c4cd6ecf837fcb791516f7a053ba74c59eeb7aa7a2100847f40b2c9` | `3d41e3743c4cd6ecf837fcb791516f7a053ba74c59eeb7aa7a2100847f40b2c9` |
+| research-review | 1 | CHANGES_REQUIRED | `ea7ef52c4695e13d63a996468b2a2fe735f1a2b7fee3ccf28446bb518b5ab5a0` | `ef6971d35430e6ecb70beefffd0b7ae973ddb4a59b863a5f06ffa57105aa2cde` | `ef6971d35430e6ecb70beefffd0b7ae973ddb4a59b863a5f06ffa57105aa2cde` |
+| research | 2 | PASS | `e31500ce1d9356d981b80313ced47d2c1175081ea0e3d5983558b6578c1427a1` | `79fac462336f3be77582d2d83c5cb44a8d539cfd9978d425e9f3c47e8a27129f` | `79fac462336f3be77582d2d83c5cb44a8d539cfd9978d425e9f3c47e8a27129f` |
+| source-registration | 2 | PASS | `0e9986a546f7751cc884b33f48e21305bcf3159a3f34b5197b11d57c1f6d680e` | `318df8f74c57034b425950d2acd8d3f45eb64dc117445d1bc9acd2f3f261cce0` | `318df8f74c57034b425950d2acd8d3f45eb64dc117445d1bc9acd2f3f261cce0` |
+| research-preflight | 2 | PASS | `fa1b2344d1985ef8986744a2a1a53e882f8143652cb9f4a25d2db78f468744d8` | `4826841d9cf1db8e180ed8cb4eba89546e06958edef59f53b3bd0b25143da4b9` | `4826841d9cf1db8e180ed8cb4eba89546e06958edef59f53b3bd0b25143da4b9` |
+| research-review | 2 | PASS | `d0a98f99162f96bfb78c3f509dfb45101dcbd7b92839f10de41c7319ab1bdc9d` | `02aceff9231c5a8b7ea3330d60e02d4bb11d10d1ad08bd54af4a21634cfc513e` | `02aceff9231c5a8b7ea3330d60e02d4bb11d10d1ad08bd54af4a21634cfc513e` |
+| author-study | 0 | PASS | `a1e1e4cbb333486c20d59ca5f2e63a26976bd9e9a34b18729f2d9e3cb546d052` | `424931f7e0442938a3b304ecb069b24a7d9ce4ccfa0cb95be64a600915b1c08d` | `424931f7e0442938a3b304ecb069b24a7d9ce4ccfa0cb95be64a600915b1c08d` |
+| study-preflight | 0 | PASS | `099043824a4d6423d3e8eabbedb3ac6183dcf49356f2698a3777a4f645e5f224` | `db4f430efb6baf21bb53a26e3ace3bc17674c5b6c4e65d8af259ee8366a0f0ae` | `db4f430efb6baf21bb53a26e3ace3bc17674c5b6c4e65d8af259ee8366a0f0ae` |
+| study-review | 0 | CHANGES_REQUIRED | `fb0cdda55a051bea5fd4457af3d591042910e99f6073ff4a8b6adc8f49027de9` | `3276e7657e6f33ec050d3f38eb5cfa2145cbe463405ad1ace4f0f2c47259e917` | `3276e7657e6f33ec050d3f38eb5cfa2145cbe463405ad1ace4f0f2c47259e917` |
+| author-study | 1 | PASS | `188021916ca8ad8f2b6973e42a56bde4ef7fdb7116d358adc144930ef2c63c27` | `bd129210478f56a304447d321c699bccf9c6d35a611bff471bfc65cf2fa71a73` | `bd129210478f56a304447d321c699bccf9c6d35a611bff471bfc65cf2fa71a73` |
+| study-preflight | 1 | PASS | `7b5f779c85bbd31c5f478cfb6f0f41aba05bf402c22fe23be6a1a8bbefcf4275` | `64cc916498497445157cff08a5427e9162b4d673fa3d872e7e211df5c9e04202` | `64cc916498497445157cff08a5427e9162b4d673fa3d872e7e211df5c9e04202` |
+| study-review | 1 | PASS | `a4ca290d5a1b3073ee800a65d001ef36cc24d11c0b502528faf8074eb05678f3` | `f88b02da90d00015bf6b4a799013e01eaf7f63b67fec6ad0f999c48892abf6cb` | `f88b02da90d00015bf6b4a799013e01eaf7f63b67fec6ad0f999c48892abf6cb` |
+| derive-synthesis | 0 | PASS | `0bdf3cea801b470976b3487df0e137b37c6f95a8bd0b47456f90452afdec71b1` | `f0cb0b5afb237ca513754c6485d40342f4e06eedf3b41d53555e96abd71020ae` | `f0cb0b5afb237ca513754c6485d40342f4e06eedf3b41d53555e96abd71020ae` |
+| synthesis-preflight | 0 | PASS | `9dfdd2c7c7d6c8d46101f103e73d54b265bc300582b8adbe72b81cf55899d174` | `67b87db41056e0690c03027475a5706f18334b8a627effc6e088c72dc2725ad3` | `67b87db41056e0690c03027475a5706f18334b8a627effc6e088c72dc2725ad3` |
+| synthesis-review | 0 | CHANGES_REQUIRED | `67117999b7f894a3822e4a83521a6b19807ad22f94d4f54e9cb45d53ed2b93fe` | `2199cd1d3fce812527a6b2221fe938a02fd579eab8755dc51cc9569ebbd9232d` | `2199cd1d3fce812527a6b2221fe938a02fd579eab8755dc51cc9569ebbd9232d` |
+| derive-synthesis | 1 | PASS | `4c6b23dded1e1a327c4d98b9d3796edb76e2423bf39fc3a269a8433b38a888a0` | `a359bbe8e7f846677f8a78a03dd235567a49b01a4cfe585b08de7f16317682ea` | `a359bbe8e7f846677f8a78a03dd235567a49b01a4cfe585b08de7f16317682ea` |
+| synthesis-preflight | 1 | PASS | `e310105b17852be8755f26cc739b49dd281dad3f8a2362d1fce20221888ab7e9` | `6e1973b0386d22a673b2f14206bbd01007c3c41624ed78abd9fac4f7055f4055` | `6e1973b0386d22a673b2f14206bbd01007c3c41624ed78abd9fac4f7055f4055` |
+| synthesis-review | 1 | PASS | `3968254e9ec7fc1460a2819241a3f897612c41868d65e5cc2d6130aba82489ea` | `4fff9c526a8b4841e6818cf982547d5b25390c2ee6301b291b99475d294d3ebb` | `4fff9c526a8b4841e6818cf982547d5b25390c2ee6301b291b99475d294d3ebb` |
+| derive-homily | 0 | PASS | `6d5fb9835a5b3ab8b5a941d7daa2c8a789d34788f12f9d51fc21921ba33a9612` | `7b47d52d2844e0933e6fce03bdfda569fe489e397086288c2ef75efe83120f31` | `7b47d52d2844e0933e6fce03bdfda569fe489e397086288c2ef75efe83120f31` |
+| homily-preflight | 0 | PASS | `7f8d395783263d36f76157fe633ed7d8cc28ed7d6d0a9823196618a579296cad` | `38c3abc374b62eb01fe47799b263dc88821ecda5d4aac8a36d1adbda83d9b628` | `38c3abc374b62eb01fe47799b263dc88821ecda5d4aac8a36d1adbda83d9b628` |
+| homily-review | 0 | PASS | `690507905a4514243c7d84bfa7bcd7ce929cb3dfc553aafaa57d888af3bd7159` | `849adbdfb3694e9effb738ebc01a87c445398fab508f7058a46078218a865f41` | `849adbdfb3694e9effb738ebc01a87c445398fab508f7058a46078218a865f41` |
+| build-artifacts | 0 | PASS | `d42ae321867eaba7e0135658d377355b5d5b36fe1207105b356ab35817449e55` | `43b7bd928b87cbab200b1bd10e06ac613211e8a54ab705ab776df2d06f3b6ea6` | `43b7bd928b87cbab200b1bd10e06ac613211e8a54ab705ab776df2d06f3b6ea6` |
+| artifact-gates | 0 | PASS | `512f4c7e2f66afb38e9042dd953e406e3e6f89bfbd1c0ab9219ff54159a38281` | `97af5c9c6c70bfc4459030f6b4c4d3ef1c5d44f458a9759ff4ab5fcbb5607d3c` | `97af5c9c6c70bfc4459030f6b4c4d3ef1c5d44f458a9759ff4ab5fcbb5607d3c` |
+| generate-web | 0 | PASS | `147488fd29d312d887103d6515b3be2bc347a859010a9417046a81065eead6ba` | `f13ee3391991689f39743e5ea7d6e490774089ee041c7302bbaa5eab62f50f2d` | `f13ee3391991689f39743e5ea7d6e490774089ee041c7302bbaa5eab62f50f2d` |
+| web-review | 0 | PASS | `71a3db312f247e9308ce800adff18f6890414f788c3cbb0440faff96879f823a` | `9b7da094eead67d9bc9020c2ee69d6d883e22f2fe43253a617a02ca9b1517f3a` | `9b7da094eead67d9bc9020c2ee69d6d883e22f2fe43253a617a02ca9b1517f3a` |
+| install-publication | 0 | PASS | `9096b71d3d8a8899714110f84f0a18613042bda8119e6250797643140ec465f4` | `b01f3ddbb67d7f31c45ea98bb96af2960230796e8dff12d3a7e8ebf2f6cedbff` | `b566591f587a7bf4a613ffe6d158bfae0c9e20c0d696fe939c098e264e26059c` |
+| publication-gates | 0 | PASS | `32aaf540273ec333f6b9ab2919c910cccf189b50a056632ad75ae4bd752a9abe` | `87e27f47187bceefeff0205ab007611fe381e50491f82a337afa2b2f1cdd7d2a` | `87e27f47187bceefeff0205ab007611fe381e50491f82a337afa2b2f1cdd7d2a` |
+
+The run recorded 35 results over 35 packets, all of which are preserved verbatim under `packets/`.
+
+`interventions/` holds the 27 manual interventions this run recorded. They are unencoded workflow debt, not acceptances. Their `text` strings are public derivatives under the intervention policies above; `redaction-receipt.json` names each one changed.
+
+`terminal-status.json` and `terminal-replay.json` are the engine's own terminal records. A terminal replay reports `deterministic: null` by design and checks the saved packet's integrity, which it confirms.

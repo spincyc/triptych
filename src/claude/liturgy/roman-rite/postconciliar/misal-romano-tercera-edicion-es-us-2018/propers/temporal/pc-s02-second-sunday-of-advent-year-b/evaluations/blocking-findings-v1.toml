@@ -1,0 +1,369 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b"
+provider = "claude"
+run_id = "afcf740e1cc0fab3"
+workflow = "proper-study"
+workflow_version = 22
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+standing = 0
+accepted_count = 0
+advisory_count = 17
+observation_count = 23
+
+[[stages]]
+stage = "homily-review"
+iteration = 0
+disposition = "PASS"
+run_id = "afcf740e1cc0fab3"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 6
+observation_count = 3
+
+[[stages]]
+stage = "research-review"
+iteration = 2
+disposition = "PASS"
+run_id = "afcf740e1cc0fab3"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 3
+observation_count = 2
+
+[[stages]]
+stage = "study-review"
+iteration = 1
+disposition = "PASS"
+run_id = "afcf740e1cc0fab3"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 5
+observation_count = 7
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 1
+disposition = "PASS"
+run_id = "afcf740e1cc0fab3"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 11
+
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "afcf740e1cc0fab3"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-001"
+severity = "advisory"
+location = "sections/homilia/10-homilia.tex 62-66 (San Ambrosio, Expositio evangelii secundum Lucam II, 79)"
+problem = "The sentence that gives Ambrose's division of labour, at the hinge of the argument, cannot be followed on one hearing. The listener hears that Juan «responde hablando del agua y del Espíritu» (63-64) and then that he «respondió con los hechos y no con palabras» (64-65), which sounds like a contradiction. Ambrose (CSEL 32/4, registered passage 2.78, at II, 79) says that John «non uerbo, sed opere declarauit non esse se Christum». He did not say in words that he was not the Christ: he showed it by his visible work, baptizing with water. The «enim» sentence gives the reason. The homily leaves out what the deed showed, so the quotation's «Porque» has nothing to explain. Its second half, «colmar la gracia del misterio», leaves «misterio» (here the sacrament) for a parish listener to work out. The attribution is accurate, and the preacher has already stated the point plainly at 59-62, so the argument survives. The Ambrose sentence adds confusion where it should add support."
+required_result = "Give Ambrose's point so a listener can follow it on one hearing: what John showed, how, and why. For example: «San Ambrosio comenta el pasaje de Lucas en que la gente se pregunta si Juan será el Mesías. Juan, dice Ambrosio, no les dijo con palabras que no lo era: lo mostró con lo que hacía, porque bautizaba solo con agua. Y da la razón: «Porque obra del hombre es hacer penitencia de sus pecados; don de Dios es colmar la gracia del misterio». La penitencia era cosa de la gente que bajaba al río; la gracia del sacramento solo la da Dios.» Or keep the first half of the quotation and give the second in plain words: «…obra del hombre es hacer penitencia de sus pecados; la gracia, dice, es don de Dios.»"
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-002"
+severity = "advisory"
+location = "sections/homilia/10-homilia.tex 103-107 (San Agustín, Enarrationes in Psalmos 84, 9: «Lo compara con la petición del pan de cada día»)"
+problem = "The sentence understates Augustine and loses the step the paragraph needs. In 84, 9 (registered PL 37 transcription) the petition for daily bread is his reason for still asking («quia dicimus illi, Panem nostrum quotidianum da nobis hodie»). He then identifies the bread: «Et quis est panis noster, nisi ipse qui dixit, Ego sum panis vivus, qui de coelo descendi?». The renderings record for this quotation (augustine-enps-84-9-da-nobis-christum) asks that it be given with the sentences that say why we still ask. The homily's next sentences go to Communion, which is where Augustine's identification of Christ with the bread asked for each day would take the listener. As written, the move to Communion rests on a comparison Augustine does not make."
+required_result = "The sentence gives Augustine's reason and his identification of the bread with Christ, in the preacher's words. For example: «Y da la razón: también pedimos cada día el pan de cada día, y ese pan, dice, es Cristo, el que dijo: Yo soy el pan vivo bajado del cielo.» or «La razón, dice Agustín, es que cada día pedimos nuestro pan, y nuestro pan es Cristo mismo.»"
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-003"
+severity = "advisory"
+location = "sections/homilia/10-homilia.tex 16-17 («se fija en el verbo»), 45-46 («Y para mostrar lo que era, dijo»), 61-62 («ni en las suyas»), 78 («Jerónimo lee estas palabras de Cristo»)"
+problem = "Four phrases whose reference a listener hearing them once cannot settle. (1) 17: spoken aloud, «se fija en el verbo» sounds the same as «el Verbo», the Word of God, and the homily names the verb only two sentences later. (2) 45: after Gregory's «dice» (44), «dijo» has no stated subject. It is Juan (Mc 1, 7, which Gregory quotes at Hom. in Ev. 20, 4). (3) 62: «ni en las suyas» can mean the people's hands or Juan's. (4) 78: «leer estas palabras de Cristo» is not ordinary Spanish for 'to read these words as speaking of Christ'. A parishioner hears 'words Christ said', and these are Isaiah's words, not Christ's. What follows clears up each one, so none misleads for long. Together they are the homily's main lapses in oral clarity."
+required_result = "Each phrase names what it refers to. For example: (1) «se fija en una palabra: predicaba»; (2) «Y Juan, para mostrar lo que era, dijo que no era digno…»; (3) «no estaba en manos de ellos ni en las de Juan»; (4) «Jerónimo entiende que estas palabras hablan de Cristo.»"
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-004"
+severity = "advisory"
+location = "sections/homilia/10-homilia.tex 67-69 (oración sobre las ofrendas: «que nos socorra con su indulgencia»)"
+problem = "In the Church's received Spanish, «indulgencia» is a defined term: the Catecismo (n. 1471) uses it for the remission of temporal punishment that the Church grants. The homily's one practical response is the sacrament of reconciliation, so a parishioner can hear that sense here, although the Latin indulgentia of Placare, Domine means God's clemency. The standing synthesis-review observation records that the U.S. Spanish Misal itself renders the word «benevolencia». The description is the homily's own and accurate to the Latin; only the word is at fault."
+required_result = "Use a plain word for God's pardoning mercy that is neither the Catecismo's technical term nor the Misal's own wording. For example: «Le pedimos que nos socorra con su perdón allí donde no tenemos méritos que alegar.» or «…con su clemencia…»."
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-005"
+severity = "advisory"
+location = "sections/homilia/10-homilia.tex 88-93 and 103-105; sections/homilia/90-nota.tex 49-51 («el texto castellano del Leccionario no se cotejó»)"
+problem = "The homily was written without the Leccionario text the assembly has just heard. The note says it was not collated, and research recorded the USCCB page as refusing access. On 13 December 2026 the USCCB Spanish readings page for 6 December 2026 answered (HTTP 200; SHA-256 ea549b7471252933a0ab4f85bb2f88b9f90da95edb32ba2ff72770213adb0c69). It was read for comparison only, and nothing from it is reproduced here. At two points where the argument turns, the homily's wording departs from what the assembly heard. (1) 103-105: the response printed there asks God for «el Salvador», not for «su salvación». So «El salmo pedía … su salvación. San Agustín dice que esa salvación es Cristo» presents as Augustine's insight what the people have just sung almost word for word (the page notes that a parish may use a different psalm text). (2) 88-93: the Gospel and second reading printed there share one word family, «bautismo de arrepentimiento» (Mc 1, 4) and «que todos se arrepientan» (2 Pe 3, 9). The homily says «penitencia» and «convertirse», so the link it draws at 92-93, «la misma penitencia que se predicaba junto al Jordán», cannot be heard in the words the people heard. Nothing the homily says is false: its wording follows the Latin and Greek."
+required_result = "The author reads the page and brings the homily's own words into line with what is proclaimed, reproducing no Leccionario sentence. For example: (1) «Agustín leía en su salmo 'danos tu salvación', y dice que esa salvación es Cristo: el Salvador que pedimos en la respuesta.»; (2) «lo que Dios espera en él es que nos arrepintamos: el mismo arrepentimiento que Juan predicaba junto al Jordán». The note's sentence saying the Leccionario was not collated then states what was read."
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-006"
+severity = "advisory"
+location = "sections/homilia/90-nota.tex 44-46 («los manuscritos F y L leen \\latin{praelium} por \\latin{praevium} y \\latin{et} por \\latin{est}»)"
+problem = "The variant readings are left in Latin for the reader to work out. The note renders «praevium» earlier («una especie de precursor»), but not «praelium» ('combate') or the effect of reading «et» for «est». The reader is given only the conclusion («no se llama precursor a nada»). This is a single instance, in the apparatus."
+required_result = "Render each Latin word the sentence depends on where it stands. For example: «los manuscritos F y L leen \\latin{praelium}, «combate», donde Morin imprime \\latin{praevium}, «precursor», y \\latin{et}, «y», por \\latin{est}, «es»; con esa lectura la frase no llama precursor a nada.»"
+
+[[advisories]]
+stage = "research-review"
+id = "RES-013"
+severity = "advisory"
+location = "research/scope.md: section 3.7, the Tractatus row (line 301), which quotes '*Baptismum Iohannis praecessit baptismum Salvatoris … Illud datum est in paenitentia, hoc in gratia*' and gives open point (a), 'it may be John's baptism, as Morin's cross-reference and the *Altercatio* suggest'; section 4, item 4 (lines 434-436 and 458-462); section 10, the Tractatus bullet (lines 891-902). research/interpretations.md: Reading 1, the Jerome clause (lines 136-141); consequential-difficulty item 1 (lines 393-406)."
+problem = "The research does not report the homily's own nearest parallel to the sentence whose subject it leaves open. On p. 321, ll. 6-7 (leaf 0333, re-fetched, SHA-256 d578d083… matching) the homily says: 'Sicut Iohannes Baptista praecursor fuit Domini Salvatoris, sic et baptismum Iohannis Baptistae praecursor fuit baptismi Salvatoris.' Two lines later it says 'Illud datum est in paenitentia, hoc in gratia. Ibi paenitentia tribuitur, ibi venia: hic victoria'. On p. 325, l. 18 (leaf 0337, SHA-256 331eef8a… matching) it says 'Sed quasi praevium quoddam est baptismi Salvatoris', with the same genitive. Morin's note to p. 325, l. 18 ('Cf. not. ad p. 321, l. 7') points to the note keyed to the lemma 'sic et baptismum Iohannis', that is, to this very line. The research quotes p. 321 with an ellipsis over ll. 6-7. Section 4, item 4 gives those lines only as a paraphrase ('sets John's baptism before the Saviour's, as John went before the Saviour'). When it lists what the unexpressed subject of 'quasi praevium quoddam est' may be, it credits the John's-baptism option only to Morin's cross-reference and to the Altercatio, which is Jerome writing elsewhere and was not opened. Neither the interpretations record nor section 10 names the homily's own line. Also, the baptism the Lord receives in the lemma at p. 325, l. 16 is given 'a Iohanne', so the candidates named in (a) and (b) are not wholly distinct. Nothing the research states is false. It keeps the subject open, which RES-010 allowed, so no document is led into a false claim. But on the very question RES-010 put, how p. 325 bears on the venia of p. 321, it names the editor and another work as the evidence when the whole homily gives nearer evidence in its own words. The defect is isolated and its repair is one sentence in each place, so it is advisory."
+required_result = "In scope.md section 3.7, quote p. 321, ll. 5-9 without the ellipsis. In open point (a), in section 4, item 4, and in the section 10 bullet, first say that the homily itself, at p. 321, l. 7, calls John's baptism 'praecursor … baptismi Salvatoris'. Say that p. 325, l. 18 has the same 'baptismi Salvatoris' after 'quasi praevium quoddam est', and that Morin's note to l. 18 refers to the note on that line. Then give Morin's quotation of the Altercatio as further, external support. Note that the baptism in the lemma at p. 325, l. 16 is the one Jesus received from John. The subject may stay formally unexpressed. Carry the same sentence into interpretations.md, in Reading 1's Jerome clause and in consequential-difficulty item 1. For example: 'The homily's own words at p. 321, l. 7 (\"sic et baptismum Iohannis Baptistae praecursor fuit baptismi Salvatoris\") are the nearest parallel to p. 325, l. 18 (\"quasi praevium quoddam est baptismi Salvatoris\"), and Morin's note to l. 18 points to that line; the subject at p. 325 is still not expressed.'"
+
+[[advisories]]
+stage = "research-review"
+id = "RES-014"
+severity = "advisory"
+location = "research/scope.md section 3.7, the Tractatus row (line 301): 'one of his witnesses is the Venice 1549 edition of Chrysostom's works by Erasmus, which divides it into three homilies, so the text also circulated under Chrysostom's name', set against 'The sigla are reported as Morin prints them; his account of the witnesses was not read' in the same row and section 10 (lines 897-898: 'Not read: Morin's account of his witnesses (the sigla F, L, A and χ)')."
+problem = "The research identifies the witness χ as Erasmus's Venice 1549 Chrysostom, yet says in the same row and in section 10 that it did not read Morin's account of his witnesses. None of the pages read identifies χ: note 1 on p. 319 says only 'Habitus die dominica, et quidem una totus, etsi tribus in χ constat homiliis'. The edition record (edition.jerome.tractatus-in-marci-evangelium.1897-morin-anecdota-maredsolana-3-2) says the sigla list (χ = the Venice 1549 Chrysostom, t. II fol. 263-271) was read only in the item's OCR text, as a finding aid. The research thus states as fact something it says it did not read, and does not say where the identification came from. It also draws an inference from it: 'so the text also circulated under Chrysostom's name'. No reading rests on it, so this is an advisory provenance slip in a statement of what was read."
+required_result = "Either attribute the identification of χ to Morin's list of sigla as read in the item's OCR text, as the edition record states, not checked on a page image, and qualify section 10's 'Not read' to match; or drop the identification and the inference drawn from it."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-015"
+severity = "advisory"
+location = "research/interpretations.md, Comparison, opening paragraph (lines 362-363: 'Readings 1 and 3 share Gregory and Bede; Readings 1 and 2 share Jerome, Cyril and Augustine')."
+problem = "The sentence understates which carrying authors the readings share. Reading 1 lists Gregory, Ambrose, Augustine, Jerome, Cyril and Bede (lines 91-155). Reading 3 lists Bede, Jerome, Gregory, Ambrose and Augustine (lines 286-313). Readings 1 and 3 therefore share five carrying authors, not two, and Readings 2 and 3 share Jerome and Augustine, which the paragraph omits. A study that takes its Comparison from this sentence would misstate which Fathers stand behind more than one reading. The text did not change this round and the slip is isolated, so it is advisory."
+required_result = "State the shared carrying authors as the reading lists give them, with the loci where it matters. For example: 'Readings 1 and 3 share Gregory, Ambrose, Augustine, Jerome and Bede, at different loci except Gregory 7.1; Readings 1 and 2 share Jerome, Cyril and Augustine; Readings 2 and 3 share Jerome and Augustine.'"
+
+[[advisories]]
+stage = "study-review"
+id = "STU-036"
+severity = "advisory"
+location = "sections/20-la-voz.tex 311-314 (four senses, Anagógico)"
+problem = "This standing advisory is still true after the repair. The first interpretation's anagogical sense rests on Gregory's two forerunners (Homiliae in Evangelia 7, 1: Elijah before the second coming, as forerunner of the judge). Section 20 never presents or argues that homily; it is quoted and argued only in the third interpretation (40:117-126), where it is also that reading's allegorical sense (40:218-219). The sense's second sentence, the blessing's prayer for eternal life at the second coming, is close to the clause that ends 30's anagogical sense (30:252-253). The sense is accurate to Gregory, but it distils nothing this interpretation has given the reader."
+required_result = "Do one of two things. Either the first interpretation develops Gregory 7, 1 where it treats the Preface (20:65-70), so that the anagogical sense distils something argued. Or the anagogical sense is drawn from what section 20 does develop and differs in substance from 40's allegorical sense. For example: «Los que ahora preparan el camino merecerán ver la gloria del Señor y la salvación de Dios (Jerónimo); el Padre y el Hijo harán morada en quien guarda la palabra (Jn 14, 23, citado por Gregorio).»"
+
+[[advisories]]
+stage = "study-review"
+id = "STU-039"
+severity = "advisory"
+location = "research/renderings.toml against inline quotations at sections/10-cada-texto.tex 172-173; sections/20-la-voz.tex 53, 56-57, 156-158, 163, 183-187; sections/30-el-consuelo.tex 70-71; sections/40-la-paciencia.tex 177-178"
+problem = "This standing advisory is still true; renderings.toml has not changed for these quotations. renderings.toml says it records every quotation the three documents may print, by key. The study also prints inline Latin quotations with its own Spanish renderings, and none has a key. From the Tractatus: «Initium evangelii, finis legis est», «servus praecedit dominum», «Ego, qui visibilis sum ...», «illud datum est in paenitentia, hoc in gratia» and «Ibi paenitentia tribuitur, ibi venia: hic victoria». From Gregory: «baptismum quod peccata solveret, quia dare non poterat, praedicabat» and «mentem per veniam non lavat». From Jerome: «nec idem est solvi peccata atque dimitti». From Bede: «ille solum perfecte mundus est, qui divino judicio mundus est». I checked each again in this iteration against its witness: Morin pp. 319, 321 and 324 on the page images, Gregory 20, 2 and 7, 3, Jerome PL 24 on Is 40, 1-2, and Bede PL 93.83. Each is accurate."
+required_result = "Either each printed inline quotation has a key in research/renderings.toml giving its witness, locus and voice, which is a research-owned record to complete at the next research re-entry, or the study gives these points in its own words without printing the Latin as quoted text."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-040"
+severity = "advisory"
+location = "sections/30-el-consuelo.tex 199-201 and 216; sections/90-alcance-y-referencias.tex 61-64"
+problem = "The second reading identifies Honorius's Mass by its Sunday number and narrates another Sunday's office: «Honorio de Autun contrapone este domingo al primero: el oficio del primero señala la vocación de los judíos, y el de este ... la de los gentiles» (199-201). It also names his office by its theme: «En el oficio de la vocación de los gentiles, Honorio oye en la antífona ...» (216). guidance/liturgy/propers-three-documents.md, 'Liturgical commentators', says to identify his Mass by its elements, never by its Sunday number, and that the readings do not mention his other chants or the Mass they belonged to; what another Sunday's Mass contained stays in the research records. The scope appendix (90:61-64) says Honorius is cited «solo por lo que dicen de las antífonas de entrada y de Comunión», and 30:199-201 contradicts it. The research does give a statement that rests on the shared Introit: scope.md, the Honorius row at line 238, and interpretations.md 480 record that *ad salvandas gentes* signifies the calling of the Gentiles. The prose has only to cite that. It is advisory because the passage is settled prose from earlier rounds, the fix is one sentence, and the reader is not misled about this formulary."
+required_result = "30:199-201 cites Honorius only for what he says of the shared Introit, with no first-Sunday contrast and no Sunday number, e.g. «Honorio de Autun oye en esas palabras, \\latin{ad salvandas gentes}, la vocación de los gentiles.» 30:216 drops the office's name, e.g. «Honorio oye en esta antífona al orden de los profetas, que aplaude a la Iglesia venida de las naciones.» The scope appendix's one clause on the difference stays as it is."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-041"
+severity = "advisory"
+location = "sections/40-la-paciencia.tex 6-9 and 127-130; sections/10-cada-texto.tex 128-132 with sections/20-la-voz.tex 124-139 (and 90:51-52); sections/20-la-voz.tex 204-206 with sections/30-el-consuelo.tex 87-89"
+problem = "Several restatements go against editorial.md 'Say it once'. (1) Within section 40, the lead added by this run's STU-034 repair (6-9: «El prefacio habla de dos venidas y de los fieles que, entre una y otra, esperan velando») is repeated 120 lines later (127-129: «El prefacio nombra las dos venidas ... y coloca entre ellas a los fieles, que esperan velando»). The second instance's «con los mismos términos de humildad y de majestad» (128) also has no near antecedent: it points back to Jerome on Is 30, 27 at 83-86. (2) The textual note on Augustine's *praeibit* against *ambulabit*, with the remark that his argument also rests on the shared second half of the verse, is given in nearly the same words at 10:128-132 and 20:136-139, and once more in the appendix (90:51-52). (3) The Prayer over the Offerings is described with the identical clause «donde no hay méritos que valgan» at 20:205 and 30:89. Mentioning that prayer in each interpretation is required, because each reading must engage every element, and each reading ties it to a different Father: Ambrose in 20, Cyril in 30, Bede in 40. Only the reused wording is the defect. These are scattered instances of different kinds, not one refrain running through the argument, so the finding is advisory."
+required_result = "(1) The lead of 40 states only the reading's thesis, e.g. «Sobre esa respuesta se construye la tercera interpretación: el tiempo que falta es a la vez plazo de misericordia y vigilia.» The Preface stays at 127-130, tied to its source, e.g. «El prefacio nombra las dos venidas con el mismo par de humildad y majestad que Jerónimo usa sobre Is 30, 27, y coloca entre ellas a los fieles, que esperan velando.» (2) Section 20 keeps only what its argument needs, e.g. «Agustín leía \\latin{praeibit}; su argumento descansa en la segunda mitad del versículo, que todos los textos comparten.» The full textual note stays at 10:128-132. (3) 30:87-89 refers to the prayer in its own reading's terms without repeating 20's clause, e.g. «La oración sobre las ofrendas apela a esa misma compasión de padre.»"
+
+[[advisories]]
+stage = "study-review"
+id = "STU-042"
+severity = "advisory"
+location = "sections/20-la-voz.tex 249 and 178-179; sections/30-el-consuelo.tex 163"
+problem = "Three isolated wording defects. (1) 20:249 renders Aquinas's *Parate, per conversionem a malo* (recorded at renderings.toml key aquinas-is-40-3-conversio) as «Preparen: por la conversión del mal». In Spanish, «la conversión del mal» reads as the conversion of evil itself, not a turning away from evil. (2) 20:178-179, «Gregorio y Ambrosio dividen, pues, del mismo modo: lo que Juan pide, la penitencia, es un acto del hombre ...», credits Gregory with Ambrose's formula that penance is man's work and grace God's gift. Gregory (20, 2, checked) says only that John's baptism could not forgive and that forgiveness is given in Christ's baptism. The agreement is the study's inference, and the sentence presents it as a division both Fathers make. (3) 30:163, «La segunda lectura dice dónde termina ese camino», has no antecedent. The paragraph before it is about the shepherd feeding his flock; the nearest «senda» is at 30:145."
+required_result = "(1) «Preparen: apartándose del mal. [...]» or «Preparen: por la conversión que aparta del mal. [...]». (2) The agreement is marked as the study's, e.g. «En esto Ambrosio y Gregorio coinciden: lo que Juan pide, la penitencia, toca al hombre que oye; el perdón que anuncia solo lo da Dios.» or «Ambrosio lo dice con una fórmula; Gregorio, del bautismo que Juan no podía dar.» (3) «La segunda lectura dice adónde lleva esa venida: ...» or «La segunda lectura dice en qué termina la esperanza de los fieles: ...»."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-003"
+severity = "advisory"
+location = "sections/sintesis/10-comentario.tex:385-392 and 400 (comparisontable, row Anagógico), against sections/20-la-voz.tex:306-314 and sections/40-la-paciencia.tex:218-220, 225-228"
+problem = "This advisory from iteration 0 still stands, unchanged. Derive-synthesis iteration 1 left it as it was (research/production-review.md:834-838), and the study was not re-entered. For the first interpretation, the concise study gives the anagogical sense as «Ver la gloria del Señor (Jerónimo); la morada del Padre y del Hijo (Jn 14, 23)». The accepted study gives Elijah as precursor of the judge (Gregory, Homiliae in Evangelia 7, 1) with the blessing's eternal life, and it puts Jn 14, 23 under Moral. For the third interpretation, the concise study moves «Toda carne verá a Cristo en el juicio (Gregorio)» from the study's Alegórico to Anagógico. The concise study follows study-review advisory STU-036, but a reader of both documents meets different four-sense distillations of the same interpretations. No new source claim is involved: every element is argued in the study, and in Gregory 7, 2 Jn 14, 23 describes the present way to the heart, not the end."
+required_result = "The two documents give the same four-sense distillation. Preferred route: when the study is next re-entered, it adopts STU-036's wording for the first interpretation's anagogical sense. It also settles, in both documents, whether Gregory's «toda carne lo verá en el juicio» is allegorical or anagogical. If the study is not re-entered, the concise table and 10-comentario.tex:385-392 follow the study's rows."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-010"
+severity = "advisory"
+location = "sections/sintesis/90-aparato.tex:89 (Referencias, Gregorio Magno entry)"
+problem = "The references list Gregory's Homiliae in Evangelia as «7, 1-3 y 20, 2-4, 7 y 10». The concise study cites 20, 2 (10-comentario.tex:75), 20, 3 (:181), 20, 7 (:251) and 20, 10 (:344), but nothing from 20, 4. That section (John as himself a valley filled with grace, the sandal strap, the friend of the bridegroom) is checked in the registered Wikisource passage 20.1-15-luke-3, and the concise study uses none of it. The references-used preflight passes because the range «20, 2-4» is satisfied by 20, 2 and 20, 3. The list therefore names one locus the concise study does not draw on."
+required_result = "The entry reads «Homiliae in Evangelia 7, 1-3 y 20, 2-3, 7 y 10», or the concise study cites 20, 4 at a sentence that uses it."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-001"
+severity = "advisory"
+location = "sections/90-alcance-y-referencias.tex 57-60 («Los autores citados»); web edition line 763"
+problem = "The scope appendix leaves Morin's variant readings for the reader to construe. It prints «Morin imprime *quasi praevium quoddam est*; en su aparato, F y L leen *praelium* por *praevium* y *et* por *est*, y con esa lectura la frase no llama precursor a nada», with no Spanish for *praelium* ('combate') and no account of what reading *et* ('y') for *est* ('es') does to the clause. The sigla F and L are also unexplained. The study body glosses the phrase once («como una especie de precursor», 20-la-voz.tex 195), but the appendix sentence is not intelligible without Latin. The registered CSEL/Morin readings are not in question. This is the only instance in the canonical study, so it is advisory. The homily note's identical sentence is standing advisory HOM-006."
+required_result = "Render each Latin word the sentence depends on where it stands, and name the sigla as manuscripts. For example: «En la página 325 de esa edición, línea 18, Morin imprime *quasi praevium quoddam est*, «es como una especie de precursor»; en su aparato, los manuscritos F y L leen *praelium*, «combate», en lugar de *praevium*, y *et*, «y», en lugar de *est*, «es», y con esa lectura la frase no llama precursor a nada.» Or shorter: «…los manuscritos F y L leen *praelium*, «combate», donde Morin imprime *praevium*, «precursor», y *et*, «y», por *est*, «es»…»."
+
+[[observations]]
+stage = "homily-review"
+location = "research/source-bindings.toml (header comment) and research/scope.md sections 6 and 8, which record the USCCB Spanish readings page as unbound after HTTP 403"
+note = "On 13 December 2026 https://bible.usccb.org/es/bible/lecturas/120626.cfm answered a plain request with HTTP 200 (55,772 bytes, SHA-256 ea549b7471252933a0ab4f85bb2f88b9f90da95edb32ba2ff72770213adb0c69). It carries the Mexican Leccionario text for 6 December 2026 and says its psalms are Mexico's and that a parish may use another text. Research could register and bind it; HOM-005 uses it for comparison only."
+
+[[observations]]
+stage = "homily-review"
+location = "src/sources/works/jerome/tractatus-in-marci-evangelium/editions/1897-morin-anecdota-maredsolana-3-2/artifacts/ia-leaf-0333-d578d083 and ia-leaf-0337-331eef8a (source_url)"
+note = "The recorded IIIF URLs returned HTTP 404 twice on 13 December 2026, although earlier stages of this run fetched all ten leaves by the same route. This review relied on the registered artifact notes and this run's research-review observation for pp. 321 and 325."
+
+[[observations]]
+stage = "homily-review"
+location = "sections/30-el-consuelo.tex 182-183; sections/sintesis/10-comentario.tex 292-293"
+note = "Both studies say «Agustín compara esa petición … con la del pan de cada día», the sentence HOM-002 reports in the homily. In En. in Ps. 84, 9 the petition for daily bread is Augustine's reason for still asking, and the bread is Christ («Et quis est panis noster, nisi ipse qui dixit, Ego sum panis vivus…»). This lies outside this stage's deliverable."
+
+[[observations]]
+stage = "research-review"
+location = "Morin, Anecdota Maredsolana III.2, pp. 319-328 (IIIF leaves 0331-0340); research/scope.md sections 3.7, 4 (item 4), 5, 6, 10 and 11; research/interpretations.md, Reading 1, Comparison, consequential-difficulty item 1 and the author list; research/source-bindings.toml and research/source-dispositions.toml, bindings 92-96 and 98-102"
+note = "RES-010 is cleared. All ten leaves were re-fetched by the recorded IIIF route (/full/max/0/default.jpg). Each SHA-256 matches its registered artifact: 0331 c04a17be, 0332 25aec9e4, 0333 d578d083, 0334 c4bd364e, 0335 8487717a, 0336 790a62c9, 0337 331eef8a, 0338 36da96ad, 0339 53dec11b, 0340 28909a78. Read whole with apparatus and notes, they show the following. P. 325, ll. 16-20, its apparatus to ll. 17-19 and Morin's note to l. 18 are as the research quotes them. 'Venia' occurs only at p. 321, l. 9. Sins forgiven ('dimittuntur', 'remissio') occur only at p. 325, ll. 17-19, and the Lamb 'qui tollit peccata mundi' only at p. 322, l. 22. The lemmas at p. 320, l. 22 and p. 321, l. 4 stop at 'baptizans et praedicans', so 'in remissionem peccatorum' is never quoted. P. 323, ll. 12-17 and p. 324, ll. 11-12 and 27-33 match the research. Pp. 326 to 328, l. 8 do not touch remission, and the homily ends at p. 328, l. 8, before '[IN MARC. I, 13-31]'. Note 1 at p. 319 reads 'Habitus die dominica, et quidem una totus', and the note to p. 327, l. 15 cites Cassiodorus. The claims of silence are withdrawn, the statements of pages read are corrected, and the Tractatus is not enlisted for Reading 1's second clause. `scripts/_proper_study.py check --phase research --mode source --require-source-dispositions` exits 0."
+
+[[observations]]
+stage = "research-review"
+location = "research/interpretations.md, consequential-difficulty item 1 (Reading 1, Mark 1:4); research/scope.md section 4, item 4"
+note = "Consequential-difficulty test, performed against the cited witnesses. Gregory, Hom. 20.2 (registered passage 20.1-15) reads: 'baptismum suum in remissionem peccatorum dare non potuit. Remissio etenim peccatorum in solo nobis baptismo Christi tribuitur'. Gregory 7.3 reads: 'peccata solvere non valens … sed tamen mentem per veniam non lavat'. Ambrose, CSEL passage record 2.78, at the section the research cites as II.79, reads: 'aqua enim corpus abluitur, spiritu animae delicta mundantur … aliud fuit baptismum paenitentiae, aliud est baptismum gratiae, istud ex utroque illud ex uno … opus enim hominis est gerere paenitentiam delictorum, dei munus est gratiam inplere mysterii'. Jerome's Tractatus was read at pp. 321 and 325 on the page images. Outcome: each inference is reported accurately. The claim's second clause rests on Gregory, with Bede transmitting him and Ambrose dividing the two baptisms. The Tractatus is rightly kept apart, with both of its passages. Pass."
+
+[[observations]]
+stage = "study-review"
+location = "sections/20-la-voz.tex 143-202 (consequential-difficulty test, first interpretation)"
+note = "Test: Mc 1, 4 «bautismo de penitencia para la remision de los pecados», checked at its loci. Gregory Hom. 20, 2 (registered Wikisource passage) reads *baptismum quod peccata solveret, quia dare non poterat, praedicabat* and *Remissio ... peccatorum in solo nobis baptismo Christi tribuitur*. Jerome's Tractatus, on Morin's page images: p. 321, ll. 5-9 (leaf 0333, SHA-256 d578d083… matched) has *Illud datum est in paenitentia, hoc in gratia. Ibi paenitentia tribuitur, ibi venia: hic victoria*; p. 325, ll. 16-20 (leaf 0337, SHA-256 331eef8a… matched) has *Grandis misericordia ... In baptisma Domini omnia peccata dimittuntur. Sed quasi praevium quoddam est baptismi Salvatoris: ceterum vera remissio peccatorum in Xpisti sanguine est, in Trinitatis mysterio*. Ambrose II, 79 has *opus enim hominis est gerere paenitentiam delictorum, dei munus est gratiam inplere mysterii*. Outcome: the study reports each inference in its own order, states that the homily leaves unclear which baptism it means, and does not resolve the tension between the *venia* of p. 321 and Gregory. The question is taught and the inference is intelligible. Pass."
+
+[[observations]]
+stage = "study-review"
+location = "sections/30-el-consuelo.tex 51-99 (consequential-difficulty test, second interpretation)"
+note = "Test: the «doble» of Is 40, 2, checked at Jerome XI on Is 40, 1-2 (PL 24, passage 11.40.1) and Cyril III, 4, 19 (PG 70). Jerome: *Causaque consolationis, remissio peccatorum est: et causa remissionis, quoniam suscepit de manu Domini duplicia*; then Lc 12, 47; *non solvantur peccata nostra, nisi de manu Domini receperimus ea. Nec idem est solvi peccata, atque dimitti* (Mt 9, 2 for *dimitti*, *purgata ... et soluta per poenas* for *solvi*); Babylon and Rome. Cyril: the Nahum objection (*Οὐκ ἐκδικήσει Κύριος δὶς*) and the answer of the fond father; *μετρίως ... καὶ οὐκ ἰσοῤῥόπως*; Ps 102, 8. 10. Outcome: accurate. Assigning Jerusalem to the second case is marked as the study's own («Según esta distinción»), and it fits Jerome's gloss on the Septuagint's *solutum est*. Pass."
+
+[[observations]]
+stage = "study-review"
+location = "sections/50-comparacion.tex 28-37; sections/20-la-voz.tex 209-216; sections/40-la-paciencia.tex 132-147 (consequential-difficulty test, the acclamation)"
+note = "Test: Lc 3, 6 «toda carne verá la salvación de Dios». Jerome XI on Is 40, 3-5 (11.40.3): fulfilled when the Lord was baptized in the Jordan; *caro ... quia prius Sanctum Spiritum non habebat*; *usque hodie ... videre mereamur*. Gregory 20, 7: *omnis caro accipitur omnis homo ... in hac vita omnis homo videre non potuit*, so the prophet looks to the last judgement. Outcome: the disagreement is real and is kept as a disagreement. The first reading rests on Jerome, the third on Gregory. Pass."
+
+[[observations]]
+stage = "study-review"
+location = "sections/40-la-paciencia.tex 70-86; workflows/handoffs/spanish-advent-2026-12-12/pc-s02.md"
+note = "The handoff's lead placed *ut quem in humilitate contempsimus, in majestate timeamus* on Is 30, 18. In the registered PL 24 passage 10.30.27 it is on Is 30, 27, which is where the study and research place it. The Is 30, 18 rendering (*Grandis clementia Dei ... ne ferire cogatur*; *beati ... qui exspectant Dominum exspectantem conversionem suam*) matches passage 9.30.17."
+
+[[observations]]
+stage = "study-review"
+location = "sections/40-la-paciencia.tex 21-57 and 168-178; sections/30-el-consuelo.tex 165-168; sections/20-la-voz.tex 222-227"
+note = "Bede checked. 2 Pe 3, 8 (*in cognitione divinae virtutis, et praeterita, et futura, et praesentia aequaliter constant*), 3, 9 (*Ideoque adhuc differt, ut electorum prius summa, quam cum Patre ante saecula decrevit, adimpleatur*; Ap 6, 11) and 3, 13 (*corona justitiae ... pro modo sui certaminis*) were read in the tracked PL 93 OCR, artifact ia-djvu-ocr-36b5deeb, whose SHA-256 36b5deeb… was recomputed and matches. 3, 14 (Lc 12, 37; *ille solum perfecte mundus est, qui divino judicio mundus est*) and 3, 15 were read in the registered passages. Mc 1, 8 (*quotidie cum per gratiam ejusdem Spiritus ad agenda quae Deo placent accendimur*) was read in passage I.Mc.1.4-8. All renderings are accurate."
+
+[[observations]]
+stage = "study-review"
+location = "sections/10-cada-texto.tex 161-196; sections/20-la-voz.tex 50-61"
+note = "Morin p. 319 (leaf 0331, SHA-256 c04a17be… matched) has *Iohannes Baptista vox dicitur, et Dominus noster Iesus sermo: servus praecedit dominum* and *Initium evangelii, finis legis est*, along with the Malachi search. P. 324 (leaf 0336, SHA-256 790a62c9… matched) has *Ego, qui visibilis sum, do aquam visibilem: ille invisibilis*. Jerome In Mt. I on 3, 3 (PL 26 passage liber-1.5) gives the two explanations of Isaiah's name, scribal error and *de diversis testimoniis ... unum corpus*, and *ut purus in viis purissimis ambularet*. Cyril III, 4, 19 carries the lamp (*Λύχνῳ δὲ παρεικάζει τὸ Γράμμα ... τὸν μακάριον Βαπτιστήν*), and III, 4, 20 matches the rendering at 20:254-265."
+
+[[observations]]
+stage = "study-review"
+location = "sections/90-alcance-y-referencias.tex 116-117"
+note = "The references list the U.S. English GIRM and the English Book of Blessings rather than the Spanish IGMR or the Bendicional. That is what research read, and no quotation from either is printed, so it is honest apparatus and not a finding."
+
+[[observations]]
+stage = "synthesis-review"
+location = "build/tpt-runs/afcf740e1cc0fab3/packets/synthesis-review-0001.txt; REVIEW_INPUTS"
+note = "The packet SHA-256 is 3968254e…89ea, as dispatched, and all 21 REVIEW_INPUTS file hashes were recomputed and match, at the start and again before writing this result."
+
+[[observations]]
+stage = "synthesis-review"
+location = "sections/sintesis/04-temas.tex; sections/sintesis/10-comentario.tex"
+note = "Cold recovery from the concise prose alone gives three distinct answers. (1) John is the voice before the Word: the way is prepared in the heart by hearing, confession and conversion, and forgiveness and the levelling belong to the one who comes (Gregory, Ambrose, Cyril; Jerome's Jordan fulfilment). (2) The comfort is God's own coming: its cause is forgiveness after a penalty borne (Jerome's «doble», Cyril's father), those who have the Spirit console, the salvation asked for is Christ (Augustine), and the people is the Church of the nations (Honorius, Jerome). (3) The delay is patience: God holds back his hand for conversion (Jerome on Is 30, 18; Bede on the number of the elect), all flesh sees in the judgment (Gregory), and watching is keeping clean and at peace (Bede). Interleaving is genuine across six questions, each with all three answers and their authors."
+
+[[observations]]
+stage = "synthesis-review"
+location = "generated/scriptural-date-location-page.tex; research/chronology-table.tex, research/chronology-annotations.tex"
+note = "Page-2 lookup on the actual table. Primera lectura «Is. 40:1--5, 9--11» leads to 'Jerusalem hears consolation. A herald announces the Lord to Judah' with two datings: traditional attribution to Isaiah's ministry in Judah and Jerusalem, B.C. 740--701, and a prophecy-given row on the exiles from Babylon, c. 538 B.C. Evangelio «Mark 1:1--8» leads to 'John preaches repentance at the Jordan', A.D. 27--29, with composition proposals spanning A.D. 38--70. Segunda lectura «2 Pet. 3:8--14» gives A.D. 63--65. The lookup is usable. Rows are in English as the page footnote says; that belongs to the shared projection."
+
+[[observations]]
+stage = "synthesis-review"
+location = "sections/sintesis/90-aparato.tex:42-44; sections/sintesis/10-comentario.tex:214-218"
+note = "Iteration-0 blocking findings verified repaired. SYN-001: a grep of all concise components for reforma, anterior, otra colecta, otras lecturas, Excita and primer domingo finds no mention of the Mass before the reform, and Honorius (PL 172 OCR, IV.100) and Rupert (PL 170 OCR, III.3) were each re-read and are used only for the two antiphons. SYN-002: Gregory 20, 3 reads «Omnis vallis implebitur» and Jerome's lemma on Is 40, 4 reads exaltabitur, as the concise now says. Advisories SYN-004 to SYN-009 are also cleared in the text."
+
+[[observations]]
+stage = "synthesis-review"
+location = "sections/sintesis/01-inventario.tex:4, 10, 13; sections/sintesis/10-comentario.tex:164, 201-203, 282"
+note = "The oration descriptions were compared with the US Spanish Misal texts printed on the USCCB page 'Comentario sobre las oraciones propias de Adviento del Misal Romano' (usccb.org/es). The collect description shares «ocupación terrena» and «al encuentro del Hijo», and the Prayer after Communion description shares «Saciados» and «alimento». Each is the literal rendering of the Latin (opera terreni actus, in occursum, Repleti cibo). The syntax and the other words differ («detengan» not «sirva de obstáculo», «pesar con sabiduría lo terreno y adherirse a lo celestial» not «valorar sabiamente las cosas de la tierra y poner nuestro corazón en las del cielo»). The offerings description follows indulgentiae and suffragia meritorum, not the Misal's «benevolencia» and «merecimientos». No description reconstructs the Misal text, so no close paraphrase."
+
+[[observations]]
+stage = "synthesis-review"
+location = "sections/sintesis/10-comentario.tex:152-158, 330-333, 360-368, 385-389, 244-247; sections/sintesis/90-aparato.tex:38"
+note = "The Bede loci that the iteration-0 review could not locate were found in the registered PL 93 OCR (36b5deeb…, OCR lines about 5440-5720), and each matches. On 2 Pe 3, 8: «praeterita, et futura, et praesentia aequaliter constant», against those who stretch the day of judgment. On 3, 9: «ut electorum prius summa … adimpleatur», with the martyrs of the Apocalypse. On 3, 13: «pro modo sui certaminis reddetur corona justitiae, quod in hac vita nequaquam fieri potest». On 3, 14: «Vigilat namque qui se a sordibus vitiorum immunem custodit …» and «perfecte mundus est, qui divino judicio mundus est». On 3, 15: «longanimiter exspectat, ut plures salventur». Bede on Mc 1, 4 repeats Gregory 20, 2's «baptisma quod peccata solveret, quia dare non poterat, praedicabat» word for word, and on Mc 1, 8 gives the daily baptism in the Spirit, both as stated."
+
+[[observations]]
+stage = "synthesis-review"
+location = "sections/sintesis/10-comentario.tex:20-35, 81-99, 120-131, 204-209, 276-281, 348-351"
+note = "Further source checks match the concise study. Ambrose II, 67, 68, 73, 76 and 79 were mapped by transcription segment in the CSEL passage records, and each locus holds its claim. Cyril PG 70 III, 4, 19 (the father's «doble», the lamp), III, 4, 20 (the road made smooth because he abolished sin in the flesh) and III, 4, 22 (lambs the Gentiles, ewes with young the believers from Israel) were checked in the Greek. Aquinas, Parma OCR c. 40: culpae dimissio against poenarum finitio, and duplicia as poena corporis et animae. Augustine Enarr. 84, 13: the truth sprung from the earth born of the Virgin to offer the sacrifice of the cross. Morin p. 321 reads «Ibi paenitentia tribuitur, ibi venia: hic victoria», and Morin p. 325 has «quasi praevium quoddam est baptismi Salvatoris» with the apparatus «praelium FL», «et FL». Both page images were re-fetched by IIIF into scratch and match their registered SHA-256."
+
+[[observations]]
+stage = "synthesis-review"
+location = "sections/sintesis/04-temas.tex:80-82; sections/sintesis/10-comentario.tex:370-371"
+note = "Both places attribute properantes to the Nova Vulgata only. The clementine Vulgate also reads «properantes in adventum», which Torres Amat, the study text the reader holds, renders «corriendo á esperar la venida». The study says so at 40-la-paciencia.tex:185-186. Nothing false is stated, but a reader comparing with Torres Amat is not told why the verb differs."
+
+[[observations]]
+stage = "synthesis-review"
+location = "sections/10-cada-texto.tex:156-159 (expansive study, outside REVIEW_SCOPE) against sections/sintesis/04-temas.tex:87-89"
+note = "The two documents now differ on a point of fact. The study still says that «videbit omnis caro salutare Dei, toda carne verá la salvación de Dios» are words the first reading's Latin lacks, but the Nova Vulgata of Is 40, 5 has videbit omnis caro, and only salutare Dei is absent. The concise study, after the SYN-005 repair, states this precisely. The study's sentence is the study owner's to settle at a re-entry; production-review.md:871-874 already flags it."
+
+[[observations]]
+stage = "synthesis-review"
+location = "sections/sintesis/01-inventario.tex, 04-temas.tex, 10-comentario.tex, 90-aparato.tex (moved passages)"
+note = "Native Spanish check of the moved passages found clean register. Vosotros and vuestro appear only inside Torres Amat quotations (Mc 1, 8; Is 40, 9). Own renderings use ustedes. No English leakage, English quotation marks or listed false friend was found, and no gerund chains. Citation style is Spanish (Is 40, 1-5. 9-11; Sal 84 (85)). The preflights spanish-verb-forms, english-leakage, citation-format, house-voice, quotation-sources, restricted-not-reproduced, references-used, structural-meta-labels and section-references all pass on the synthesis edition."
+
+[[observations]]
+stage = "synthesis-review"
+location = "research/production-review.md:674-878; generation-metadata.tex"
+note = "No machine path, invented review event or unsupported verification claim was found. The preflight results this record reports were reproduced at this review, including provenance-matches-run against the packet header (proper-study v22, digest 26fd63bb…, run afcf740e1cc0fab3, seed 00bcf8e7…). The record states that no print build was made at iteration 1 and gives about 6,817 own words; this review did not recount them. The author's case for leaving SYN-003 was read and not adopted as a verdict, and the finding stays advisory."
