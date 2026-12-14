@@ -23,6 +23,7 @@ import tomllib
 # requires every file in tools/ to be a registered tool, stays clean.
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
+import _site_languages  # noqa: E402
 from _tooling import (  # noqa: E402
     Example,
     examples_live_on_the_verbs,
@@ -442,6 +443,7 @@ def _file_kind(relative: str) -> str:
 
 def _document_shape(document: str, provider: str = DEFAULT_PROVIDER) -> tuple[str, list[dict[str, str]], str]:
     local = {"id": document, "relationship": "local"}
+    base = _site_languages.collection_identity(document)
     if document.startswith("curriculums/ecclesiastical-latin/"):
         return (
             "mixed",
@@ -470,7 +472,7 @@ def _document_shape(document: str, provider: str = DEFAULT_PROVIDER) -> tuple[st
             ],
             "derived-companion",
         )
-    if document.startswith("theology/") and document.endswith("/sacraments-at-a-glance"):
+    if base == "theology/sacraments-at-a-glance":
         return (
             "inherited",
             [
@@ -542,8 +544,15 @@ def _document_shape(document: str, provider: str = DEFAULT_PROVIDER) -> tuple[st
                 "relationship": "source-owner",
             }
         )
-    if document == "liturgy/roman-rite/1962/propers/ritual/m01-nuptial-mass":
-        edges.append({"id": "theology/sacraments", "relationship": "render-import"})
+    if base == "liturgy/roman-rite/1962/propers/ritual/m01-nuptial-mass":
+        sacraments = (
+            _site_languages.counterpart(
+                "theology/sacraments",
+                _site_languages.publication_language(document),
+            )
+            or "theology/sacraments"
+        )
+        edges.append({"id": sacraments, "relationship": "render-import"})
     if document == "theology/mariology/angelus":
         edges.append(
             {

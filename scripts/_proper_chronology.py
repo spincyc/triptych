@@ -53,7 +53,6 @@ from typing import NamedTuple
 import _calendars
 import _canon
 import _chronology
-import _site_languages
 from _loci import range_to_loci
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -502,7 +501,7 @@ APPOINTED = "appointed"
 NO_CALENDAR_FORMULARY = "no-calendar-formulary"
 
 
-def formulary_state(document: str) -> tuple[str, str]:
+def formulary_state(document: str, root: Path = ROOT) -> tuple[str, str]:
     """`(state, reason)`: does the calendar appoint this identity a formulary?
 
     A ritual identity — `m01`, in `ritual/m01-nuptial-mass` — is appointed by
@@ -524,7 +523,7 @@ def formulary_state(document: str) -> tuple[str, str]:
     is imply the rite appoints no Scripture — it appoints a great deal — so
     the reason travels with the state wherever the state is printed.
     """
-    prefix = identity_prefix(document)
+    prefix = identity_prefix(document, root)
     if RITUAL.match(prefix):
         return NO_CALENDAR_FORMULARY, (
             f"identity {prefix!r} is a ritual Mass, appointed by a rite and "
@@ -538,14 +537,27 @@ def formulary_state(document: str) -> tuple[str, str]:
     return APPOINTED, ""
 
 
-def identity_prefix(document: str) -> str:
+def _base_document(document: str, root: Path = ROOT) -> str:
+    """Drop an unqualified-collection language marker without opening extra files for default 1962 ids."""
+    if document.startswith("liturgy/roman-rite/1962/propers/"):
+        return document
+    import _site_languages
+
+    table = root if (root / _site_languages.RECORD).is_file() else _site_languages.ROOT
+    try:
+        return _site_languages.collection_identity(document, table)
+    except ValueError as exc:
+        raise ChronologyWiringError(str(exc)) from exc
+
+
+def identity_prefix(document: str, root: Path = ROOT) -> str:
     """The catalog identity a leaf id claims, e.g. `54`."""
-    identity = _site_languages.collection_identity(document)
-    if not identity.startswith("liturgy/roman-rite/1962/propers/") or any(
-        part in {"", ".", ".."} for part in document.split("/")
-    ):
+    if any(part in {"", ".", ".."} for part in document.split("/")):
         raise ChronologyWiringError(f"{document!r} does not name a supported proper family")
-    slug = document.rstrip("/").rpartition("/")[2]
+    base = _base_document(document, root)
+    if not base.startswith("liturgy/roman-rite/1962/propers/"):
+        raise ChronologyWiringError(f"{document!r} does not name a supported proper family")
+    slug = base.rstrip("/").rpartition("/")[2]
     matched = PREFIX.match(slug)
     if matched is None:
         raise ChronologyWiringError(
@@ -562,7 +574,7 @@ def _calendar_document(root: Path) -> dict:
 
 def mass_of(document: str, root: Path = ROOT) -> tuple[str, dict]:
     """The calendar mass entry whose registry value is this leaf's identity."""
-    prefix = identity_prefix(document)
+    prefix = identity_prefix(document, root)
     calendar = _calendar_document(root)
     found = [
         (key, mass)
@@ -661,7 +673,7 @@ def appointed(document: str, root: Path = ROOT) -> list[tuple]:
     scriptural elements would leave a reader unable to tell an element with no
     Scripture from one this pass forgot.
     """
-    if formulary_state(document)[0] != APPOINTED:
+    if formulary_state(document, root)[0] != APPOINTED:
         return []
     calendar = _calendar_document(root)
     numbering = str(calendar.get("psalm_numbering") or "")
@@ -1095,7 +1107,7 @@ def dossier(
             raise ChronologyWiringError(str(exc)) from exc
         state, reason = APPOINTED, ""
     else:
-        state, reason = formulary_state(document)
+        state, reason = formulary_state(document, root)
     if state != APPOINTED:
         # Empty, and valid: the record exists, says which identity it is for,
         # and says in the corpus's absence why it lists nothing. A gate can

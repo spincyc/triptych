@@ -12,7 +12,7 @@ examinen textos verificados en la lengua original y comparaciones visuales entre
 las conexiones entre tradiciones en Previsto · [Panorama de las tradiciones](../../history/?view=overview),
 Previsto · [Catálogo de fuentes](../../history/?view=catalogue),
 Previsto · [Origen, desarrollo y promulgación de los ritos católicos](../../docs/catholic-rites-history.md)
-(Previsto · [Plan de investigación profunda](../../docs/catholic-rites-deep-research-plan.md)) y el
+(Previsto · [Plan de investigación a fondo](../../docs/catholic-rites-deep-research-plan.md)) y el
 repositorio Git paralelo derivado [`spincyc/acta-missalis`](https://github.com/spincyc/acta-missalis).
 
 | Colección | Contenido |

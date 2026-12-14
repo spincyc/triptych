@@ -371,6 +371,61 @@ the ICEL Missal, the Knox Bible, the Jerusalem and New Jerusalem Bibles,
 the RSV and NRSV, the NABRE, the Grail psalms — are never reproduced,
 at any length that would substitute for the book.
 
+## Published text in Spanish (es-US)
+
+Spanish (`es-US`) 1962 proper guides stand under the `es-us/` collection infix
+at `src/<provider>/liturgy/roman-rite/1962/es-us/propers/<calendar-family>/<slug>/`
+([language paths](../repository.md#language-paths)), with their owning catalog
+at `es/library/traditional-latin-mass.md`. They share the canonical 1962
+temporal, feast, and ritual identities defined above, keep their own research,
+`research/renderings.toml`, and cold reviews, and never cross into the
+postconciliar family.
+
+- **Voice, register, and prose discipline:** Follow
+  [Natural, authentically Catholic Spanish prose (es-US)](../editorial.md#natural-authentically-catholic-spanish-prose-es-us)
+  — warm, classic, dignified U.S. Hispanic Catholic Spanish (*ustedes*, never
+  *vosotros* outside verbatim quoted historical witnesses), zero Spanish AI
+  jargon or compiler-intent claims, zero secular-audience apologetics or
+  external-observer framing, and zero audit or collation narration in body
+  prose. Write natively from verified Spanish and original-language research
+  records while keeping the same provider's English counterpart section
+  architecture where one exists; never translate or paraphrase the English
+  counterpart's prose.
+- **Liturgical texts, Scripture study text, and rights:** Present the verified
+  1962 *Missale Romanum* Latin text (backed by public-domain antecedent proof
+  under [Finding-aid coverage boundary](#finding-aid-coverage-boundary) above),
+  accompanied by clear Spanish descriptions of the orations (*Colecta*,
+  *Secreta*, *Poscomunión*). Where no lawful public-domain Spanish 1962 hand
+  missal is held, never reproduce a copyrighted Spanish hand missal and never
+  compose or translate a vocal prayer text
+  ([Rights, quotation, and received prayer](../editorial.md#rights-quotation-and-received-prayer)).
+  Use the registered public-domain Torres Amat Bible (1883–84 Barcelona
+  printing / Emendatio CC0 transcription) as the Spanish Scripture study text,
+  placing the standing Torres Amat notice where Scripture first appears and in
+  the scope appendix, and cite psalms with Vulgate numbering first and Hebrew
+  in parentheses (*Sal 24 (25)*).
+- **Quotations, Mass-part terminology, citations, and print/web mechanics:**
+  Follow the shared Spanish quotation (`spanishwitness` backed by
+  `research/renderings.toml`), typography (`«...»` with `“...”` nested),
+  Spanish citation punctuation (*Rm 13, 11-14*), `\section*{Referencias}`,
+  content preflight (`spanish-verb-forms`, `english-leakage`,
+  `citation-format`, `quotation-sources`), and print/web language-hook
+  (`common/propers-language-es-us.tex`) conventions in
+  [Published text in Spanish (es-US)](postconciliar-propers.md#published-text-in-spanish-es-us).
+  Name the 1962 Mass parts using the traditional Spanish forms recorded in
+  `src/sources/inventories/liturgical-terms-es-us-v1.toml`
+  (`[[mass_parts_1962]]`: *Introito*, *Colecta*, *Epístola*, *Gradual*,
+  *Aleluya*, *Tracto*, *Secuencia*, *Evangelio*, *Ofertorio*, *Secreta*,
+  *Prefacio*, *Comunión*, *Poscomunión*, *Último Evangelio*). Never quote
+  Fathers or saints through English-mediated translations, prefer Spanish or
+  original-language primary URLs and editions for Spanish readers, and preserve
+  every required third-party or CC BY-SA attribution.
+- **Substantive depth parity:** Hold Spanish 1962 studies to the full
+  three-document extent across web-primary and print releases alike (20–50 pp.
+  / ~6,000–10,000 words expansive study; 10–12 pp. / ~3,200–4,500 words concise
+  study; 1,300–1,700 spoken-word homily), as owned by
+  [the three-document profile](propers-three-documents.md).
+
 ## Evidence and Claim Discipline
 
 Research is claim-driven, not quota-driven. Prefer primary, official, edition-identified, and direct sources. For each retained witness, identify the author, work, exact locus, edition or stable link, and source role. Distinguish direct exegesis of an appointed passage from doctrinal illumination. A catena, anthology, search result, OCR transcription, or secondary citation is only a lead until the underlying source and attribution are checked. Preserve material disagreement and uncertainty rather than manufacturing consensus.

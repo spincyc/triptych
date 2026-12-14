@@ -1407,38 +1407,43 @@ DECLARES_UNQUOTED = re.compile(
 # The same declarations as an es-US leaf's Referencias write them.
 SPANISH_DECLARES_UNQUOTED = re.compile(
     r"(no se cita\b|no se citan\b|no citad[oa]s?\b|nunca se cita|sin cita textual"
-    r"|solo se resumen?\b|sólo se resumen?\b|se resume sin citar|resumid[oa]s? sin citar"
-    r"|no se reproduce|no se reproducen|no se transcriben?\b|no se usó|no se usaron"
-    r"|no se utiliza|no se utilizó|texto protegido no se reproduce)", re.I)
+    r"|sin reproducir\b|solo se resumen?\b|sólo se resumen?\b|se resume sin citar"
+    r"|resumid[oa]s? sin citar|no se reproduce|no se reproducen|no se transcriben?\b"
+    r"|no se usó|no se usaron|no se utiliza|no se utilizó"
+    r"|texto protegido no se reproduce)", re.I)
 
 TITLED = re.compile(r"\\(?:work|emph|textit|sourceurl)\{")
 
 
-def attributed_author(item: str) -> str | None:
+def attributed_author(item: str, weak_words: frozenset = frozenset()) -> str | None:
     """The surname a References entry is attributed to, if it names one.
 
-    Only the words before the entry's first title carry the author, and only
-    the last of them is the surname. Nothing else in an entry is safe to
-    match a quotation's attribution against: an entry about the 2002 typical
-    edition is headed by the work, and matching its title would credit it
-    with every passage printed from the 1962 one; an entry naming a homily
-    on Luke would claim every Lucan pericope in the guide. An entry with no
-    author is not checked, because there is nothing in it that identifies
-    the source and only the source.
+    Only the author clause before the entry's first title (and before any
+    following comma clause, such as `, sermon for the Nineteenth Sunday after
+    Pentecost,`) carries the author, and only the last non-generic word of it
+    is the surname. Nothing else in an entry is safe to match a quotation's
+    attribution against: an entry about the 2002 typical edition is headed by
+    the work, and matching its title would credit it with every passage printed
+    from the 1962 one; an entry naming a homily on Luke or a sermon for
+    Pentecost would claim every Lucan pericope or Pentecost heading in the
+    guide. An entry with no author is not checked, because there is nothing in
+    it that identifies the source and only the source.
     """
-    head = prose(TITLED.split(item, maxsplit=1)[0])
+    head = prose(TITLED.split(item, maxsplit=1)[0]).split(",", 1)[0]
     names = [fold(word) for word in NAME.findall(head)]
-    names = [name for name in names if name not in COMMON]
+    names = [name for name in names
+             if name not in COMMON and name not in GENERIC
+             and name not in weak_words]
     return names[-1] if names else None
 
 
-# `namedtranslation` and the `sourcecard` it is built on are the two
-# environments whose argument names the witness a printed passage was taken
-# from. A quotation elsewhere in the prose is not attributable mechanically:
-# the same paragraph routinely quotes an original whose only translation is
-# the one being declared unquoted, and testing for it refuses four published
-# leaves that are correct.
-BASE_ATTRIBUTED = ("namedtranslation", "sourcecard")
+# `namedtranslation`, `sourcecard`, and `englishwitness` are the default
+# environments whose first argument names the witness a printed passage was
+# taken from. A quotation elsewhere in the prose is not attributable
+# mechanically: the same paragraph routinely quotes an original whose only
+# translation is the one being declared unquoted, and testing for it refuses
+# four published leaves that are correct.
+BASE_ATTRIBUTED = ("namedtranslation", "sourcecard", "englishwitness")
 # An es-US leaf sets each printed passage in `spanishwitness`, whose first
 # argument is the printed label naming the witness, as `namedtranslation`'s is.
 SPANISH_ATTRIBUTED = ("spanishwitness",)
@@ -1507,8 +1512,8 @@ def check_unquoted_not_quoted(leaf: Path, root: Path,
         if not (DECLARES_UNQUOTED.search(flat)
                 or (spanish and SPANISH_DECLARES_UNQUOTED.search(flat))):
             continue
-        author = attributed_author(item)
-        if author and author not in weak_words:
+        author = attributed_author(item, weak_words)
+        if author:
             declared.append((author, flat[:80]))
     problems = []
     for attribution in attributed_blocks(leaf, edition, spanish):
@@ -2115,8 +2120,60 @@ BETWEEN_ERALESS_SPAN = re.compile(
     r"(?ix)\bbetween\s+[0-9]{2,3}\s+and\s+[0-9]{2,3}\b"
 )
 
+# Spanish equivalents used only on es-US leaves, so English leaves never see
+# them and Spanish prose dates (`70 d. C.`, `538 a. C.`, `hacia el 70 d. C.`,
+# `después del 70 d. C.`, `antes del 165 a. C.`, `entre 70 y 80 d. C.`) are
+# held to the same corpus answer without matching bibliographic `ed. C.` or
+# `Washington, D.C. 2018`.
+SPANISH_ERA_SUFFIX = r"\b[da]\.\s*C\."
+SPANISH_YEAR_OR_SPAN = (
+    r"(?:entre\s+(?:el\s+)?(?:a[nñ]o\s+)?[0-9]+\s+y\s+(?:el\s+)?[0-9]+"
+    r"|[0-9]+(?:\s*(?:-{1,2}|–|—|to|or|y|o|a(?!\.))\s*[0-9]+)?)"
+)
+SPANISH_HEDGE_WORD = (
+    rf"(?:{HEDGE_WORD}"
+    r"|(?:hacia|alrededor\s+de(?:l)?|cerca\s+de(?:l)?|aprox(?:imadamente)?\.?)\s+)"
+)
+SPANISH_DATE_QUALIFIER = (
+    r"(?:post-|pre-|after\s+|before\s+"
+    r"|despu[eé]s\s+de(?:l)?\s+|antes\s+de(?:l)?\s+"
+    r"|posterior\s+a(?:l)?\s+|anterior\s+a(?:l)?\s+|tras\s+(?:el\s+)?)?"
+    rf"(?:{SPANISH_HEDGE_WORD})?"
+    r"(?:(?:the\s+)?years?\s+|(?:el\s+)?(?:a[nñ]os?\s+)?)?"
+)
+PRINTED_SPANISH_CHRONOLOGY_DATE = (
+    rf"\b{SPANISH_DATE_QUALIFIER}(?:{ERA}\s*~?\s*{SPANISH_YEAR_OR_SPAN}\b"
+    rf"|{SPANISH_YEAR_OR_SPAN}\s*~?\s*(?:{ERA}|{SPANISH_ERA_SUFFIX}))"
+    r"(?:\s+\(approx(?:imately)?\.?\)|\s+\(aprox(?:imadamente)?\.?\))?"
+    r"(?:\s+date\b)?"
+)
+SPANISH_MANUAL_CHRONOLOGY_DATE = re.compile(
+    PRINTED_SPANISH_CHRONOLOGY_DATE, re.I | re.X
+)
+ERA_IN_SPANISH_DATE = re.compile(rf"(?:{ERA}|{SPANISH_ERA_SUFFIX})", re.I)
+SPANISH_YEAR_HEDGE = re.compile(
+    r"(?i:\b(?:hacia|alrededor\s+de(?:l)?|cerca\s+de(?:l)?)\s+"
+    r"(?:(?:el\s+)?(?:a[nñ]os?\s+)?)[0-9])"
+    r"|(?i:\baprox(?:imadamente)?\.?\b)"
+)
+SPANISH_QUALIFIED_ERALESS_DATE = re.compile(
+    r"(?ix)\b(?:post-|pre-|after\s+|before\s+"
+    r"|despu[eé]s\s+de(?:l)?\s+|antes\s+de(?:l)?\s+"
+    r"|posterior\s+a(?:l)?\s+|anterior\s+a(?:l)?\s+"
+    rf"|{SPANISH_HEDGE_WORD})"
+    r"(?:(?:the\s+)?years?\s+|(?:el\s+)?(?:a[nñ]os?\s+)?)?"
+    rf"(?!{ERA}\b){YEAR_OR_SPAN}\b"
+)
+SPANISH_BETWEEN_ERALESS_SPAN = re.compile(
+    r"(?ix)\b(?:between\s+[0-9]{2,3}\s+and\s+[0-9]{2,3}"
+    r"|entre\s+(?:el\s+)?[0-9]{2,3}\s+y\s+(?:el\s+)?[0-9]{2,3})\b"
+)
+SPANISH_ERA_MAP = {"DC": "AD", "AC": "BC"}
 
-def _date_signature(value: str) -> tuple[str, str, tuple[int, ...]] | None:
+
+def _date_signature(
+    value: str, *, spanish: bool = False
+) -> tuple[str, str, tuple[int, ...]] | None:
     """The era, temporal relation and years in one TeX-neutral date.
 
     Direction and precision are meaning, not typography: a post-A.D. 70
@@ -2133,16 +2190,29 @@ def _date_signature(value: str) -> tuple[str, str, tuple[int, ...]] | None:
     an approximate "c. A.D. 57".
     """
     normalized = _normalized_label(value)
-    era = ERA_IN_DATE.search(normalized)
+    era = (ERA_IN_SPANISH_DATE if spanish else ERA_IN_DATE).search(normalized)
     if era is None:
         return None
     era_key = re.sub(r"[^A-Za-z]", "", era.group(0)).upper()
+    if spanish:
+        era_key = SPANISH_ERA_MAP.get(era_key, era_key)
     years = tuple(int(item) for item in re.findall(r"[0-9]+", normalized))
     lowered = normalized.lower()
-    approximate = _wiring().hedges_the_year(normalized)
-    if re.search(r"(?:\bpost-|\bafter\s+)", lowered):
+    approximate = _wiring().hedges_the_year(normalized) or (
+        spanish and bool(SPANISH_YEAR_HEDGE.search(normalized))
+    )
+    after_re = (
+        r"(?:\bpost-|\bafter\s+|\bdespu[eé]s\s+de(?:l)?\s+"
+        r"|\bposterior\s+a(?:l)?\s+|\btras\s+(?:el\s+)?)"
+        if spanish else r"(?:\bpost-|\bafter\s+)"
+    )
+    before_re = (
+        r"(?:\bpre-|\bbefore\s+|\bantes\s+de(?:l)?\s+|\banterior\s+a(?:l)?\s+)"
+        if spanish else r"(?:\bpre-|\bbefore\s+)"
+    )
+    if re.search(after_re, lowered):
         relation = "after"
-    elif re.search(r"(?:\bpre-|\bbefore\s+)", lowered):
+    elif re.search(before_re, lowered):
         relation = "before"
     elif approximate:
         relation = "approximate"
@@ -3262,13 +3332,18 @@ def check_chronology_claims_supported(leaf: Path, root: Path,
             key=lambda item: item[1], reverse=True,
         ):
             prose_only = prose_only[:at] + " " + prose_only[stop:]
-        for match in (MANUAL_CHRONOLOGY_DATE.finditer(prose_only)
+        spanish = es.spanish(leaf, root)
+        manual_date_pattern = (
+            SPANISH_MANUAL_CHRONOLOGY_DATE if spanish else MANUAL_CHRONOLOGY_DATE
+        )
+        prose_scan = _untied(prose_only) if spanish else prose_only
+        for match in (manual_date_pattern.finditer(prose_scan)
                       if manual_prose_bound else ()):
             printed_date = match.group(0)
-            signature = _date_signature(printed_date)
+            signature = _date_signature(printed_date, spanish=spanish)
             if signature in supported_date_signatures:
                 continue
-            line = prose_only.count("\n", 0, match.start()) + 1
+            line = prose_scan.count("\n", 0, match.start()) + 1
             problems.append(
                 f"{name}:{line}: manual chronology date "
                 f"{_normalized_label(printed_date)!r} is absent from this "
@@ -3285,14 +3360,21 @@ def check_chronology_claims_supported(leaf: Path, root: Path,
             args[0] for args, _at, _stop in _macro_calls(text, "dossierprose", 1)
         )
         if manual_prose_bound and dossier_prose:
+            dossier_scan = _untied(dossier_prose) if spanish else dossier_prose
             era_qualified_spans = tuple(
                 (match.start(), match.end())
-                for match in MANUAL_CHRONOLOGY_DATE.finditer(dossier_prose)
+                for match in manual_date_pattern.finditer(dossier_scan)
+            )
+            eraless_patterns = (
+                (SPANISH_QUALIFIED_ERALESS_DATE, BARE_ERALESS_SPAN,
+                 SPANISH_BETWEEN_ERALESS_SPAN)
+                if spanish else
+                (QUALIFIED_ERALESS_DATE, BARE_ERALESS_SPAN,
+                 BETWEEN_ERALESS_SPAN)
             )
             era_less = []
-            for pattern in (QUALIFIED_ERALESS_DATE, BARE_ERALESS_SPAN,
-                            BETWEEN_ERALESS_SPAN):
-                era_less.extend(pattern.finditer(dossier_prose))
+            for pattern in eraless_patterns:
+                era_less.extend(pattern.finditer(dossier_scan))
             last_end = -1
             for match in sorted(
                 era_less, key=lambda item: (item.start(), -(item.end() - item.start()))
@@ -3303,15 +3385,17 @@ def check_chronology_claims_supported(leaf: Path, root: Path,
                 # Do not reclassify an era-qualified date or an explicitly
                 # named chapter span as an unbound date. Verse ranges are
                 # excluded by BARE_ERALESS_SPAN's colon lookbehind.
-                before = dossier_prose[max(0, match.start() - 40):match.start()]
+                before = dossier_scan[max(0, match.start() - 40):match.start()]
+                chapter_re = (
+                    r"(?i)(?:chapters?|cap[ií]tulos?)\s*~?\s*$"
+                    if spanish else r"(?i)chapters?\s*~?\s*$"
+                )
                 if any(
                     match.start() < stop and match.end() > at
                     for at, stop in era_qualified_spans
-                ) or re.search(
-                    r"(?i)chapters?\s*~?\s*$", before
-                ):
+                ) or re.search(chapter_re, before):
                     continue
-                line = dossier_prose.count("\n", 0, match.start()) + 1
+                line = dossier_scan.count("\n", 0, match.start()) + 1
                 problems.append(
                     f"{name}:{line}: manual chronology date "
                     f"{_normalized_label(match.group(0))!r} omits its era. "

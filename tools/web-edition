@@ -3188,14 +3188,78 @@ def list_item_shortfalls(
 
 
 # A publication in another language selects its own words for the rights
-# colophon and the revision stamp with \TriptychSetLanguage{<tag>}, which its
-# common/propers-language-<tag>.tex calls. The words are common/preamble.tex's
-# (`\@namedef{TriptychRightsNoticeText@<tag>}`,
+# colophon, the revision stamp, and web-shim fixed labels with
+# \TriptychSetLanguage{<tag>}, which its common/language-<tag>.tex or
+# common/propers-language-<tag>.tex calls. The notice words are
+# common/preamble.tex's (`\@namedef{TriptychRightsNoticeText@<tag>}`,
 # `\@namedef{TriptychRevisedLabel@<tag>}`), the one table of them for both
 # editions: the web shim states the default language's, and `notice_overrides`
-# restates the shim's two notices in the selected language from that table.
+# restates the shim's notices and localized shim labels in the selected language.
 SET_LANGUAGE_RE = re.compile(r"\\TriptychSetLanguage\s*\{([^{}]+)\}")
 DEFAULT_NOTICE_LABELS = ("Reuse and rights.", "Last revised (UTC):")
+SHIM_LANGUAGE_OVERRIDES: dict[str, tuple[tuple[str, str], ...]] = {
+    "es-US": (
+        # Shared preamble and proper-format table labels.
+        ("tptlabelproper", "Propio"),
+        ("tptlabelmissaltext", "Texto / referencia del Misal de 1962"),
+        ("tptlabelscripturalaxis", "Eje bíblico"),
+        ("tptlabelconnection", "Conexión"),
+        ("tptlabelsense", "Sentido"),
+        ("tptlabelsynthesis", "Síntesis"),
+        ("tptlabelthread", "Hilo"),
+        ("tptlabelwitness", "Testimonio"),
+        ("tptlabeltextstatus", "Texto / condición de la fuente"),
+        ("tptlabelinterpretivecontribution", "Aporte interpretativo"),
+        ("tptlabelbranchid", "ID de variante"),
+        ("tptlabelbranchtrigger", "Autoridad y condición"),
+        ("tptlabelbranchstatus", "Estado"),
+        ("tptlabelbranchunits", "Elementos afectados"),
+        ("tptlabelbranchresolution", "Resolución"),
+        # Postconciliar resolution appendix and tables.
+        ("tptwebpcresolutionappendix", "Apéndice: Resolución litúrgica"),
+        ("tptwebinstancefield", "Campo"),
+        ("tptwebinstancevalue", "Instancia litúrgica resuelta"),
+        ("tptwebtextualunit", "Unidad textual"),
+        ("tptwebtextcitation", "Texto / cita"),
+        ("tptwebscriptureunit", "Unidad textual / alternativa"),
+        ("tptwebscripturecitation", "Cita"),
+        ("tptwebscripturelocation", "Lugar"),
+        ("tptwebscripturedate", "Fecha"),
+        # Prayer, seasonal-handbook, and theological box labels.
+        ("tptwebdaylabel", "Día"),
+        ("tptweboperativetext", "Texto dispositivo"),
+        ("tptwebdefinedtext", "Texto definido"),
+        ("tptwebreceivedtext", "Texto recibido"),
+        ("tptwebdisciplinebox", "Disciplina vigente"),
+        ("tptwebdogmasynopsis", "Sinopsis"),
+        ("tptwebtextualmovement", "Movimiento textual:"),
+        ("tptwebprincipalloci", "Lugares principales:"),
+        ("tptwebdoctrinalcenter", "Centro doctrinal:"),
+        ("tptwebscripturalcenter", "Centro bíblico:"),
+        ("tptwebgracesought", "Gracia pedida:"),
+        ("tptwebconcreteact", "Acto concreto:"),
+        ("tptwebtextstatus", "Texto y condición:"),
+        ("tptweblatin", "Latín."),
+        ("tptwebvernacular", "Español."),
+        ("tptwebprayerlabel", "Oración:"),
+        # Sacrament summary shell and four summary tables.
+        ("tptwebsummarysuffix", "en síntesis"),
+        ("tptwebsummaryidentity", "Identidad"),
+        ("tptwebsummarydefinition", "Definición y cumplimiento"),
+        ("tptwebsummarycondition", "Condición"),
+        ("tptwebsummaryfulfillment", "Cumplimiento metafísico / ritual"),
+        ("tptwebsummaryordinary", "Orden ordinario"),
+        ("tptwebsummaryextraordinary", "Caso extraordinario o límite"),
+        ("tptwebsummaryaxis", "Eje"),
+        ("tptwebsummarycreation", "Creación / alianza"),
+        ("tptwebsummarychristpasch", "Cristo y Pascua"),
+        ("tptwebsummarychurch", "Iglesia y demás sacramentos"),
+        ("tptwebsummarylastend", "Fin último"),
+        ("tptwebsummarywitnessclass", "Clase de testimonio"),
+        ("tptwebsummaryloci", "Lugares principales"),
+        ("tptwebsummaryclaim", "Afirmación rectora"),
+    ),
+}
 
 
 def notice_language(preamble: str) -> str | None:
@@ -3221,13 +3285,18 @@ def language_notices(tag: str) -> tuple[str, str]:
 
 
 def notice_overrides(tag: str | None) -> str:
-    """The shim's two notices restated in the selected language; nothing for the default."""
+    """The shim's notices and localized labels restated in the selected language; nothing for the default."""
     if tag is None:
         return ""
     rights, revised = language_notices(tag)
+    labels = "".join(
+        f"\\renewcommand{{\\{name}}}{{{value}}}\n"
+        for name, value in SHIM_LANGUAGE_OVERRIDES.get(tag, ())
+    )
     return ("\\renewcommand{\\AIDocumentRevisionTimestamp}[1]"
             f"{{\\par\\textbf{{{revised}}} #1\\par}}\n"
-            f"\\renewcommand{{\\TriptychRightsNotice}}{{%\n  \\par{rights}\\par}}\n")
+            f"\\renewcommand{{\\TriptychRightsNotice}}{{%\n  \\par{rights}\\par}}\n"
+            + labels)
 
 
 def notice_labels(tag: str | None) -> tuple[str, str]:
@@ -3636,8 +3705,9 @@ def convert_markdown(provider: str, leaf: str, *, selected: dict | None = None,
         if failures:
             raise ConversionError("\n".join(failures))
     notice_tag = notice_language(preamble)
+    overrides = notice_overrides(notice_tag)
     shim_source = (shim_path.read_text(encoding="utf-8") + "\n" + web_figures.SHIM_ADDITIONS
-                   + "\n" + notice_overrides(notice_tag))
+                   + "\n" + overrides)
     shim_text, shim_bracketed = guard_opening_brackets(
         terminate_swallowers(fix_column_specs(set_text_dashes(shim_source)))
     )
@@ -3787,7 +3857,9 @@ def convert_markdown(provider: str, leaf: str, *, selected: dict | None = None,
         rendered_anchors,
         required_anchors,
         bracketed,
-        shim_path.read_text(encoding="utf-8") + "\n" + local_definitions(preamble),
+        (shim_path.read_text(encoding="utf-8")
+         + ("\n" + overrides if overrides else "")
+         + "\n" + local_definitions(preamble)),
         assembled_body,
         semantic_graph is not None,
         int(quotation_count.group(1)),
@@ -4204,6 +4276,9 @@ SHARED_CACHES = frozenset((
     "_proper_chronology_page._bible_titles", "_proper_chronology_page._book_short_names",
     "_proper_chronology_page._source_records",
     "_psalms._concordance", "_psalms.witness_merges",
+    # Filled by `_document_schema.derived_kind_and_outputs` during
+    # `reader_outputs()`; keyed by repository root, never by a leaf.
+    "_site_languages.load",
 ))
 # What this process shares with the conversions it forks: the work tree's
 # revision state (`repository`), and whether it ever converted a leaf.

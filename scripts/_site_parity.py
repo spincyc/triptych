@@ -15,8 +15,8 @@ For each mirror it requires:
   mirror heading names its English page's id explicitly: `## Texto {#text}`);
 - the same tables, each with the same columns and the same number of rows;
 - in every table cell whose English cell links a publication, either a link to
-  a publication in the mirror's language or the language's planned tag
-  (`Previsto`);
+  a publication in the mirror's language or a fallback publication link beside
+  the language's planned tag (`Previsto`);
 - beside every link to a publication in another language, anywhere on the
   page, the planned tag in the same cell, item or paragraph: a mirror never
   offers another language's edition as if it were its own
@@ -40,6 +40,8 @@ from _markdown_render import render_markdown
 
 PUBLICATION_PATH_RE = re.compile(
     r"^(?:(?:web|print)/([a-z0-9-]+)/(.+)\.html|pdf/([a-z0-9-]+)/(.+)\.pdf)$")
+RELATIVE_PUBLICATION_RE = re.compile(
+    r"^(?:\.\./)*(?:(?:web|print)/([a-z0-9-]+)/(.+)\.html|pdf/([a-z0-9-]+)/(.+)\.pdf)$")
 COMMENT_RE = re.compile(r"<!--.*?-->", re.DOTALL)
 PUBLICATION_ID_MARKER_RE = re.compile(r"<!--\s*triptych-publication-id:\s*(?:([a-z0-9-]+):)?(\S+?)\s*-->")
 BLOCKS = {"td", "th", "li", "p", "dd", "dt"}
@@ -57,9 +59,14 @@ class _Structure(HTMLParser):
         self._blocks: list[dict] = []
         self._row: list | None = None
         self._section = "tbody"
+        self._code_depth = 0
 
     def handle_starttag(self, tag, attrs):
         attributes = dict(attrs)
+        if tag in ("code", "pre"):
+            if self._blocks and self._code_depth == 0:
+                self._blocks[-1]["text"].append(" ")
+            self._code_depth += 1
         if re.fullmatch(r"h[1-6]", tag):
             self.headings.append((int(tag[1]), attributes.get("id") or ""))
         elif tag == "table":
@@ -82,6 +89,10 @@ class _Structure(HTMLParser):
             self._blocks[-1]["hrefs"].append(attributes["href"])
 
     def handle_endtag(self, tag):
+        if tag in ("code", "pre") and self._code_depth > 0:
+            self._code_depth -= 1
+            if self._blocks and self._code_depth == 0:
+                self._blocks[-1]["text"].append(" ")
         if tag in BLOCKS and self._blocks and self._blocks[-1]["tag"] == tag:
             self._blocks.pop()
         elif tag == "table" and self._tables:
@@ -91,7 +102,7 @@ class _Structure(HTMLParser):
             self._row = None
 
     def handle_data(self, data):
-        if self._blocks:
+        if self._blocks and self._code_depth == 0:
             self._blocks[-1]["text"].append(data)
 
 
@@ -114,6 +125,13 @@ def _publication(source: str, href: str) -> tuple[str, str] | None:
     provider = match.group(1) or match.group(3)
     leaf = match.group(2) or match.group(4)
     return provider, leaf
+
+
+def _wrong_depth_publication(source: str, href: str) -> bool:
+    path = href.split("#", 1)[0].split("?", 1)[0]
+    if not path or re.match(r"^[A-Za-z][A-Za-z0-9+.-]*:", path) or path.startswith("/"):
+        return False
+    return RELATIVE_PUBLICATION_RE.match(path) is not None and _publication(source, href) is None
 
 
 def _planned(block: dict, token: str) -> bool:
@@ -150,14 +168,18 @@ def mirror_errors(root: Path, english: str, mirror: str, tag: str, languages_roo
             for column, (english_cell, mirror_cell) in enumerate(zip(english_row, mirror_row), 1):
                 if not any(_publication(english, href) for href in english_cell["hrefs"]):
                     continue
-                own = any((found_id := _publication(mirror, href)) is not None
-                          and _site_languages.publication_language(found_id[1], record) == tag
-                          for href in mirror_cell["hrefs"])
-                if not own and not _planned(mirror_cell, token):
+                found_ids = [found_id for href in mirror_cell["hrefs"]
+                             if (found_id := _publication(mirror, href)) is not None]
+                own = any(_site_languages.publication_language(leaf, record) == tag
+                          for _provider, leaf in found_ids)
+                if not own and not (_planned(mirror_cell, token) and found_ids):
                     errors.append(f"{mirror}: table {number}, row {row_number}, column {column} "
                                   f"links a publication in {english} but holds neither a {tag} "
-                                  f"edition nor the planned tag {token!r}")
+                                  f"edition nor a fallback link with the planned tag {token!r}")
     for block in target.blocks:
+        for href in block["hrefs"]:
+            if _wrong_depth_publication(mirror, href):
+                errors.append(f"{mirror}: publication link has wrong relative depth: {href}")
         foreign = [href for href in block["hrefs"]
                    if (found_id := _publication(mirror, href)) is not None
                    and _site_languages.publication_language(found_id[1], record) != tag]
@@ -176,7 +198,7 @@ def catalog_errors(root: Path, publications: dict | None, languages_root: Path |
         if not isinstance(catalog, str):
             continue
         page = _site_chrome.catalog_page(leaf, catalog, record)
-        if not _site_chrome.path_language(page, record).prefix:
+        if _site_chrome.path_language(page, record).default:
             continue
         path = root / page
         if not path.is_file():

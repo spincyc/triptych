@@ -31,6 +31,7 @@ SEASONAL_ORDER_1962 = (
 )
 SEASONAL_ORDER_POSTCONCILIAR = (
     "advent",
+    "christmas",
     "christmas-time",
     "ordinary-time",
     "lent",
@@ -139,22 +140,24 @@ def treatment_label(role: str, kind: str, strings: dict | None = None) -> str:
     return role.replace("-", " ").replace("_", " ").title()
 
 
-def _browse_collection(provider: str, owner: str, kind: str) -> tuple[str, str, str]:
+def _browse_collection(provider: str, owner: str, kind: str) -> tuple[str, str, str, str]:
+    leaf = owner.removeprefix(provider + "/")
+    language = _site_languages.publication_language(leaf)
+    base = _site_languages.collection_identity(leaf)
     parent = posixpath.dirname(owner)
     if kind in SERVER_GUIDE_KINDS:
-        return (provider, parent, "altar-server-guides")
+        return (provider, language, parent, "altar-server-guides")
     if kind in CORE_REFERENCE_KINDS:
-        leaf = owner.removeprefix(provider + "/")
-        if leaf.startswith("liturgy/roman-rite/1962/"):
+        if base.startswith("liturgy/roman-rite/1962/"):
             rite_root = provider + "/liturgy/roman-rite/1962"
-        elif leaf.startswith("liturgy/roman-rite/postconciliar/"):
+        elif base.startswith("liturgy/roman-rite/postconciliar/"):
             rite_root = provider + "/liturgy/roman-rite/postconciliar"
         elif posixpath.basename(parent) in {"ordinary", "reference"}:
             rite_root = posixpath.dirname(parent)
         else:
             rite_root = parent
-        return (provider, rite_root, "liturgy-core-reference")
-    return (provider, parent, kind)
+        return (provider, language, rite_root, "liturgy-core-reference")
+    return (provider, language, parent, kind)
 
 
 def _rank_key(slug: str, order: tuple[str, ...], owner: str) -> tuple[int, str, str]:

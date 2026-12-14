@@ -76,7 +76,12 @@ class NativeAdmissionTests(unittest.TestCase):
             if identity.startswith("papal:"):
                 self.assertTrue(name.endswith("-" + identity.rpartition("/")[2] + ".pdf"), name)
             if identity.startswith("publication:"):
-                self.assertTrue(name.endswith("-" + identity.split(":")[1].split("/")[0] + ".pdf"), name)
+                provider, _, leaf = identity.split(":", 1)[1].partition("/")
+                import _site_languages
+                tag = _site_languages.publication_language(leaf, ROOT)
+                suffix = (f"-{provider}.pdf" if tag == _site_languages.default_language(ROOT).tag
+                          else f"-{provider}-{tag.lower()}.pdf")
+                self.assertTrue(name.endswith(suffix), (name, suffix))
         prefix = "publication:{}/liturgy/roman-rite/1962/propers/temporal/f02-all-saints-synthesis"
         self.assertEqual(names[prefix.format("claude")], "1962-f02-all-saints-synthesis-claude.pdf")
         self.assertEqual(names[prefix.format("gpt")], "1962-f02-all-saints-synthesis-gpt.pdf")

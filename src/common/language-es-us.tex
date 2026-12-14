@@ -1,0 +1,38 @@
+% Genre-neutral publication fixed text in Spanish (es-US). Document types
+% (liturgy-reference-v1, theology-reference-v1) and standalone Spanish
+% entrypoints input this file after common/preamble when a publication's
+% language is es-US; a default-language entrypoint never loads it. It restates
+% words only: every layout stays with the shared preamble and leaf formats.
+%
+% No hyphenation package is loaded here because the three pinned toolchains do
+% not all carry Spanish hyphenation patterns, so line breaking uses the
+% format's default patterns (a recorded follow-up).
+
+% The rights colophon and the revision stamp (common/preamble).
+\TriptychSetLanguage{es-US}
+\frenchspacing
+\renewcommand{\contentsname}{Índice}
+
+% Genre-neutral table heads (common/preamble).
+\renewcommand{\tptlabelproper}{Propio}
+\renewcommand{\tptlabelmissaltext}{Texto / referencia del Misal de 1962}
+\renewcommand{\tptlabelscripturalaxis}{Eje bíblico}
+\renewcommand{\tptlabelconnection}{Conexión}
+\renewcommand{\tptlabelsense}{Sentido}
+\renewcommand{\tptlabelsynthesis}{Síntesis}
+\renewcommand{\tptlabelthread}{Hilo}
+\renewcommand{\tptlabelwitness}{Testimonio}
+\renewcommand{\tptlabeltextstatus}{Texto / condición de la fuente}
+\renewcommand{\tptlabelinterpretivecontribution}{Aporte interpretativo}
+
+% A quotation in a Spanish publication: its printed witness label, then the
+% key of its entry in the leaf's research/renderings.toml, which names the
+% published translation or the study's own labelled rendering it sets. The
+% key is for the quotation-sources check and is never printed. Define it only
+% when common/propers-format has not already done so, so loading both files
+% never collides.
+\makeatletter
+\@ifundefined{spanishwitness}{%
+  \newenvironment{spanishwitness}[2]{\begin{quote}\textsc{#1}\par\nopagebreak}{\end{quote}}%
+}{}
+\makeatother

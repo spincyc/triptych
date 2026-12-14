@@ -8,9 +8,12 @@ in another language, rather than matching edition-locale names themselves.
 
 A publication identity is the provider-relative leaf id, such as
 `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/
-propers/temporal/pc-s01-first-sunday-of-advent-year-b`. Its language follows
-from the edition-locale segment it contains; an identity under no listed
-edition-locale is in the default language.
+propers/temporal/pc-s01-first-sunday-of-advent-year-b` or
+`theology/es-us/sacraments`. Its language follows from its edition-locale
+segment or, under `unqualified_collections`, from the language marker inserted
+immediately below the collection root; an identity carrying neither is in the
+default language. Combining multiple markers or carrying a leading site-chrome
+prefix (`es/...`) on a publication identity is refused.
 """
 
 from __future__ import annotations
@@ -47,10 +50,14 @@ def load(root: Path = ROOT) -> SiteLanguages:
     if data.get("schema_version") != 1 or data.get("record_type") != "site-languages":
         raise ValueError(f"{RECORD}: unsupported record")
     languages = []
+    seen_prefixes: set[str] = set()
     for row in data.get("languages", []):
         tag, name, prefix = row["tag"], row["name"], row["prefix"]
         if prefix and not prefix.endswith("/"):
             raise ValueError(f"{RECORD}: prefix of {tag} must end in '/'")
+        if prefix in seen_prefixes:
+            raise ValueError(f"{RECORD}: duplicate language prefix {prefix!r}")
+        seen_prefixes.add(prefix)
         languages.append(Language(tag, name, bool(row.get("default")), prefix))
     defaults = [language for language in languages if language.default]
     if len(defaults) != 1 or defaults[0].prefix:
@@ -61,8 +68,11 @@ def load(root: Path = ROOT) -> SiteLanguages:
     locale_language: dict[str, str] = {}
     counterparts: dict[str, str] = {}
     collections: dict[str, tuple[str, ...]] = {}
+    language_collections: dict[str, list[str]] = {}
     for row in data.get("edition_locales", []):
         locale, tag = row["id"], row["language"]
+        if not isinstance(locale, str) or locale in ("", ".", "..") or "/" in locale:
+            raise ValueError(f"{RECORD}: invalid edition-locale {locale!r}")
         if tag not in tags:
             raise ValueError(f"{RECORD}: {locale} names unknown language {tag}")
         if locale in locale_language:
@@ -77,10 +87,20 @@ def load(root: Path = ROOT) -> SiteLanguages:
                     or any(not isinstance(path, str) or any(
                         part in ("", ".", "..") for part in path.split("/")) for path in paths)):
                 raise ValueError(f"{RECORD}: invalid unqualified collections for {locale}")
+            assigned = language_collections.setdefault(tag, [])
+            for path in paths:
+                for existing in assigned:
+                    if path == existing or path.startswith(existing + "/") or existing.startswith(path + "/"):
+                        raise ValueError(
+                            f"{RECORD}: overlapping unqualified collection {path!r} for {tag}"
+                        )
+                assigned.append(path)
             collections[locale] = tuple(paths)
     for locale, other in counterparts.items():
         if other not in locale_language:
             raise ValueError(f"{RECORD}: counterpart {other} of {locale} is not listed")
+        if other in collections:
+            raise ValueError(f"{RECORD}: counterpart {other} of {locale} cannot be an unqualified-collections marker")
         if locale_language[other] == locale_language[locale]:
             raise ValueError(f"{RECORD}: counterpart {other} of {locale} is in the same language")
         if other in counterparts:
@@ -103,20 +123,54 @@ def language(tag: str, root: Path = ROOT) -> Language:
     raise KeyError(tag)
 
 
+def _reject_site_prefix(cleaned: str, identity: str, data: SiteLanguages) -> None:
+    for candidate in data.languages:
+        if candidate.prefix and (cleaned.startswith(candidate.prefix)
+                                 or cleaned == candidate.prefix.rstrip("/")):
+            raise ValueError(
+                f"{identity}: publication identity cannot carry site language prefix {candidate.prefix!r}"
+            )
+
+
+def _unqualified_matches(cleaned: str, data: SiteLanguages) -> list[tuple[str, str]]:
+    matches: list[tuple[str, str]] = []
+    for marker, bases in data.unqualified_collections.items():
+        for base in bases:
+            if cleaned.startswith(f"{base}/{marker}/"):
+                matches.append((marker, base))
+    return matches
+
+
+def _match_locale(identity: str, root: Path = ROOT) -> tuple[str | None, str | None]:
+    data = load(root)
+    cleaned = identity.strip("/")
+    _reject_site_prefix(cleaned, identity, data)
+    regular = [part for part in cleaned.split("/")
+               if part in data.locale_language and part not in data.unqualified_collections]
+    unqualified = _unqualified_matches(cleaned, data)
+    if len(regular) + len(unqualified) > 1:
+        raise ValueError(f"{identity}: more than one edition-locale segment")
+    if unqualified:
+        marker, base = unqualified[0]
+        rest = cleaned.removeprefix(f"{base}/{marker}/")
+        stripped = f"{base}/{rest}"
+        if _unqualified_matches(stripped, data) or marker in rest.split("/"):
+            raise ValueError(f"{identity}: more than one edition-locale segment")
+        return marker, base
+    if regular:
+        return regular[0], None
+    return None, None
+
+
 def edition_locale(identity: str, root: Path = ROOT) -> str | None:
     """The listed edition-locale segment of a publication identity, if any."""
-    data = load(root)
-    found = [part for part in identity.strip("/").split("/") if part in data.locale_language
-             and (part not in data.unqualified_collections or any(
-                 identity.startswith(f"{base}/{part}/") for base in data.unqualified_collections[part]))]
-    if len(found) > 1:
-        raise ValueError(f"{identity}: more than one edition-locale segment")
-    return found[0] if found else None
+    locale, _ = _match_locale(identity, root)
+    return locale
 
 
 def publication_language(identity: str, root: Path = ROOT) -> str:
     """The language tag of one publication identity."""
-    locale = edition_locale(identity, root)
+    locale, _ = _match_locale(identity, root)
     if locale is None:
         return default_language(root).tag
     return load(root).locale_language[locale]
@@ -124,35 +178,64 @@ def publication_language(identity: str, root: Path = ROOT) -> str:
 
 def collection_identity(identity: str, root: Path = ROOT) -> str:
     """Drop a language-only marker for checks against a shared registry."""
-    locale = edition_locale(identity, root)
-    if locale is not None and locale in load(root).unqualified_collections:
-        return identity.replace(f"/{locale}/", "/", 1)
-    return identity
+    cleaned = identity.strip("/")
+    locale, base = _match_locale(identity, root)
+    if locale is not None and base is not None:
+        return f"{base}/" + cleaned.removeprefix(f"{base}/{locale}/")
+    return cleaned
+
+
+def _counterpart_group(data: SiteLanguages, locale: str) -> set[str]:
+    """Every edition-locale transitively paired with `locale`."""
+    adjacency: dict[str, set[str]] = {}
+    for left, right in data.counterparts.items():
+        adjacency.setdefault(left, set()).add(right)
+        adjacency.setdefault(right, set()).add(left)
+    group = {locale}
+    frontier = [locale]
+    while frontier:
+        current = frontier.pop()
+        for neighbor in adjacency.get(current, ()):
+            if neighbor not in group:
+                group.add(neighbor)
+                frontier.append(neighbor)
+    return group
 
 
 def counterpart(identity: str, tag: str, root: Path = ROOT) -> str | None:
     """The identity of this publication's counterpart in language `tag`.
 
-    The counterpart is the same relative identity under the paired
-    edition-locale. Whether that publication exists is the caller's question;
-    this answers only where it would be. A publication already in `tag` is its
-    own counterpart.
+    For edition-locale identities, the counterpart is the same relative identity
+    under the paired edition-locale in `tag`. For collections using
+    `unqualified_collections` markers, the marker is stripped to the collection
+    identity for the default language or replaced with `tag`'s marker for that
+    collection. Whether that publication exists is the caller's question; this
+    answers only where it would be. A publication already in `tag` is its own
+    counterpart.
     """
-    if publication_language(identity, root) == tag:
-        return identity
-    locale = edition_locale(identity, root)
+    language(tag, root)
+    cleaned = identity.strip("/")
     data = load(root)
-    if locale in data.unqualified_collections and tag == default_language(root).tag:
-        return collection_identity(identity, root)
-    if locale is None:
+    locale, base = _match_locale(cleaned, root)
+    default_tag = default_language(root).tag
+    current_tag = default_tag if locale is None else data.locale_language[locale]
+    if current_tag == tag:
+        return cleaned
+    if locale is None or base is not None:
+        canonical = f"{base}/" + cleaned.removeprefix(f"{base}/{locale}/") if base is not None else cleaned
+        if tag == default_tag:
+            return canonical
         for marker, collections in data.unqualified_collections.items():
-            for base in collections:
-                if tag == data.locale_language[marker] and identity.startswith(base + "/"):
-                    return f"{base}/{marker}/" + identity.removeprefix(base + "/")
+            if data.locale_language[marker] != tag:
+                continue
+            for candidate_base in collections:
+                if canonical.startswith(candidate_base + "/"):
+                    return f"{candidate_base}/{marker}/" + canonical.removeprefix(candidate_base + "/")
         return None
-    paired = data.counterparts.get(locale) or next(
-        (other for other, mine in data.counterparts.items() if mine == locale), None)
-    if paired is None or data.locale_language[paired] != tag:
+    matches = [other for other in _counterpart_group(data, locale)
+               if other != locale and data.locale_language[other] == tag]
+    if len(matches) != 1:
         return None
-    parts = identity.strip("/").split("/")
+    paired = matches[0]
+    parts = cleaned.split("/")
     return "/".join(paired if part == locale else part for part in parts)

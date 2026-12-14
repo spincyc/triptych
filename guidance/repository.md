@@ -644,20 +644,30 @@ and no other guidance restates them:
   language's planned tag (`Previsto ·`). `scripts/_site_parity.py` enforces
   this; [corpus-browser-implementation.md](corpus-browser-implementation.md#22-site-languages-2026-12-12)
   owns the mechanism.
-- A publication's language is its edition-locale's
-  (`misal-romano-tercera-edicion-es-us-2018` is `es-US`). Its readers stay at
+- A publication's language follows from its listed `edition-locale` segment
+  (`misal-romano-tercera-edicion-es-us-2018` is `es-US`) or, for collections
+  whose English paths carry no edition-locale, from its declared
+  `unqualified_collections` language infix in `release/site-languages.toml`
+  — placing `es-us/` immediately below `liturgy/roman-rite/1962/` or
+  `theology/` (`liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent`,
+  `liturgy/roman-rite/1962/es-us/seasons/advent`, `theology/es-us/sacraments`,
+  `theology/es-us/sacraments-at-a-glance`), while keeping the remaining path
+  and any companion suffix unchanged. An identity carrying neither a listed
+  `edition-locale` nor a declared `unqualified_collections` infix is in the
+  default language (`en-US`); double-marked paths and stray leading site-chrome
+  prefixes (`es/...`) on publication identities are refused
+  (`scripts/_site_languages.py`). Schema classification strips the infix via
+  `collection_identity()` and resolves companion ownership within the same
+  language marker (`scripts/_document_schema.py`). Readers stay at
   `web/<provider>/<leaf>.html` and `print/…`, because the leaf id already
-  names the edition-locale. Its owning catalog is its kind's registered
-  catalog under its language's prefix: a Spanish postconciliar proper is
-  owned by `es/library/novus-ordo-liturgy.md`, which its release record names
-  (`release_catalog` in `scripts/_document_schema.py`). A catalog never owns another
-  language's publication; a Spanish mirror's `Previsto · [en inglés](…)` link
-  is a cross-language reference and counts as no one's home.
-- For the 1962 books and theology, the English path has no edition-locale.
-  The language table's `unqualified_collections` entries place `es-us/` just
-  below `liturgy/roman-rite/1962/` or `theology/`. Keep the remaining path,
-  including any companion suffix. The two languages share calendar identities
-  and have distinct manuscripts, source records and review histories.
+  identifies the language. The two languages share calendar identities and have
+  distinct manuscripts, source records and review histories. Its owning catalog
+  is its kind's registered catalog under its language's prefix — e.g.
+  `es/library/novus-ordo-liturgy.md`, `es/library/traditional-latin-mass.md`, or
+  `es/library/faith.md` — which its release record names (`release_catalog` in
+  `scripts/_document_schema.py`). A catalog never owns another language's
+  publication; a Spanish mirror's `Previsto · [en inglés](…)` link is a
+  cross-language reference and counts as no one's home.
 - Browser apps (`liturgy/`, `scripture/`, `catena/`, `history/`, `law/`,
   `texts/`, `sources/`, `encyclicals/`, the calendars), `docs/`, `LICENSE`
   and `THIRD_PARTY.md` are not mirrored. A mirror lists them under their

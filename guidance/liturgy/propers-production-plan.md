@@ -519,6 +519,38 @@ revision and review. It adds no other Sunday or provider.
 
 - Authorized 2026-12-13: provider `gpt`, identity `liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost`.
 
+On 13 December 2026 the maintainer also established Gemini's `es-US`
+postconciliar proper registry under
+`src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/registry/`
+and authorized Gemini's U.S. Spanish Advent I–III proper studies in both rites
+— postconciliar Year B under `misal-romano-tercera-edicion-es-us-2018` and
+1962 under the unified `es-us/` collection infix
+(`liturgy/roman-rite/1962/es-us/propers/temporal/...`; see
+[language paths](../repository.md#language-paths)) — on
+`feature/triptych/spanish`. Each Spanish proper study follows the same terms
+stated for 12 December 2026 and the universal Spanish prose standard in
+`guidance/editorial.md`: written natively in classic, authentically Catholic
+U.S. Spanish (*ustedes*) from verified Spanish and original-language witnesses
+while keeping the section architecture of Gemini's English counterpart and
+without translating English prose. For the 1962 Spanish propers, where no
+public-domain Spanish 1962 hand missal is held, Scripture study texts use the
+held Torres Amat Bible and verified 1962 Latin liturgical formulas are
+presented in Latin with Spanish description rather than invented or translated
+vocal prayer texts. The same 13 December 2026 decision authorizes on
+`feature/triptych/spanish` Gemini's Spanish seasonal handbooks for Advent and
+Christmas in both rites
+(`liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/{advent,christmas}`
+and `liturgy/roman-rite/1962/es-us/seasons/{advent,christmas}`) and Gemini's
+Spanish sacramental treatise and at-a-glance companion
+(`theology/es-us/sacraments` and `theology/es-us/sacraments-at-a-glance`).
+
+- Authorized 2026-12-13: provider `gemini`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b`.
+- Authorized 2026-12-13: provider `gemini`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b`.
+- Authorized 2026-12-13: provider `gemini`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b`.
+- Authorized 2026-12-13: provider `gemini`, identity `liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent`.
+- Authorized 2026-12-13: provider `gemini`, identity `liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent`.
+- Authorized 2026-12-13: provider `gemini`, identity `liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent`.
+
 ### Reference-only publication scope
 
 An additional authorization here replaces full appointed-text reproduction

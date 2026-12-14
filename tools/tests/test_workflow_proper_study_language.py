@@ -29,7 +29,9 @@ sys.path.insert(0, str(ROOT / "scripts"))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import _document_types as document_types  # noqa: E402
+import _proper_chronology as chronology  # noqa: E402
 import _proper_chronology_page as chronology_page  # noqa: E402
+import _proper_components as components  # noqa: E402
 import _proper_handoff as handoff  # noqa: E402
 import _proper_study as study  # noqa: E402
 from _workflow import WorkflowEngine, WorkflowError, _validate_workflow  # noqa: E402
@@ -43,6 +45,8 @@ ES_S01 = TEMPORAL_ES + "pc-s01-first-sunday-of-advent-year-b"
 ES_S02 = TEMPORAL_ES + "pc-s02-second-sunday-of-advent-year-b"
 EN_S01 = TEMPORAL_EN + "pc-s01-first-sunday-of-advent-year-b"
 TLM = "liturgy/roman-rite/1962/propers/temporal/57-seventeenth-after-pentecost"
+TLM_01 = "liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent"
+ES_TLM_01 = "liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent"
 HANDOFFS = "workflows/handoffs/spanish-advent-2026-12-12"
 SPANISH_CHECKS = ("spanish-verb-forms", "english-leakage", "citation-format", "quotation-sources")
 
@@ -379,6 +383,248 @@ class PreambleLanguageTests(unittest.TestCase):
         self.assertEqual((fmt + homily).count(r"\newcommand{\tptlabelhomily}"), 1)
         self.assertIn(r"\runninghead{\tptlabelhomily}", homily)
         self.assertIn(r"\renewcommand{\tptlabelhomily}{Homilía}", spanish)
+
+
+class Spanish1962AndComponentFixesTests(unittest.TestCase):
+    def test_1962_spanish_language_derivation_identity_handoff_and_chronology(self):
+        self.assertEqual(study.language(ROOT, ES_TLM_01), "es-US")
+        self.assertEqual(study.identity(ROOT, ES_TLM_01),
+                         "es/library/traditional-latin-mass.md")
+        seal = study.language_seal(ROOT, ES_TLM_01)
+        self.assertEqual(seal, {
+            "tag": "es-US",
+            "decided": {
+                "prefix": "es/",
+                "edition_locale": "es-us",
+                "counterpart": TLM_01,
+            },
+        })
+        self.assertEqual(components.liturgical_family(ES_TLM_01), "roman-1962")
+        self.assertEqual(
+            components.derived_fields({"schema": 2}, ROOT / "src/claude" / ES_TLM_01)["calendar"],
+            "roman-1962",
+        )
+        # Identity checker accepts es-us/ 1962 registered ids and refuses unregistered slugs or stray es/ prefixes.
+        import subprocess
+        ok = subprocess.run(
+            [sys.executable, str(ROOT / "tools/check-proper-identity"),
+             "--document", ES_TLM_01],
+            capture_output=True, text=True, cwd=ROOT,
+        )
+        self.assertEqual(ok.returncode, 0, ok.stderr)
+        self.assertIn(ES_TLM_01, ok.stdout)
+        for bad_doc in (
+            "liturgy/roman-rite/1962/es-us/propers/temporal/99-invented-sunday",
+            "es/" + TLM_01,
+        ):
+            bad = subprocess.run(
+                [sys.executable, str(ROOT / "tools/check-proper-identity"),
+                 "--document", bad_doc],
+                capture_output=True, text=True, cwd=ROOT,
+            )
+            self.assertNotEqual(bad.returncode, 0, bad_doc)
+        # Handoff resolves the English 1962 counterpart cleanly.
+        rendered = handoff.render(ROOT, "claude", ES_TLM_01)
+        self.assertIn(f"Counterpart (en-US): `claude/{TLM_01}`", rendered)
+        # Chronology wiring resolves 1962 Advent 1 identically under es-us/.
+        self.assertEqual(chronology.identity_prefix(ES_TLM_01, ROOT), "01")
+        self.assertEqual(chronology.mass_of(ES_TLM_01, ROOT),
+                         chronology.mass_of(TLM_01, ROOT))
+        self.assertEqual(chronology.appointed(ES_TLM_01, ROOT),
+                         chronology.appointed(TLM_01, ROOT))
+        es_dossier = chronology.dossier(ES_TLM_01, ROOT, provider="claude")
+        en_dossier = chronology.dossier(TLM_01, ROOT, provider="claude")
+        self.assertEqual(es_dossier.document, ES_TLM_01)
+        self.assertEqual(es_dossier.calendar, "roman-1962")
+        self.assertEqual(es_dossier.mass, en_dossier.mass)
+        self.assertEqual(
+            [(e.key, e.loci) for e in es_dossier.elements],
+            [(e.key, e.loci) for e in en_dossier.elements],
+        )
+
+    def test_reference_only_contract_accepts_spanish_1962_proper(self):
+        root = Path(tempfile.mkdtemp(dir=SCRATCH))
+        self.addCleanup(shutil.rmtree, root, ignore_errors=True)
+        (root / "guidance/liturgy").mkdir(parents=True)
+        (root / "guidance/liturgy/propers-production-plan.md").write_text(
+            f"- Authorized reference-only 2026-12-13: provider `claude`, identity `{ES_TLM_01}`.\n"
+            f"- Authorized reference-only 2026-12-13: provider `claude`, identity `{ES_S01}`.\n",
+            encoding="utf-8",
+        )
+        leaf = root / "src/claude" / ES_TLM_01
+        for name in study.REFERENCE_ONLY_RECORDS:
+            target = leaf / name
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_text(study.REFERENCE_ONLY_DECLARATION + "\n", encoding="utf-8")
+        (leaf / "proper-components.toml").write_text(
+            'schema = 2\nappointed_text_completeness = "reference-only"\n',
+            encoding="utf-8",
+        )
+        # Authorized 1962 es-us proper must pass reference_only_contract().
+        study.reference_only_contract(root, "claude", ES_TLM_01, require_manifest=True)
+        # Postconciliar Spanish proper must still be refused.
+        pc_leaf = root / "src/claude" / ES_S01
+        (pc_leaf / "research").mkdir(parents=True)
+        (pc_leaf / "proper-components.toml").write_text(
+            'schema = 2\nappointed_text_completeness = "reference-only"\n',
+            encoding="utf-8",
+        )
+        with self.assertRaisesRegex(ValueError, "1962 proper profile"):
+            study.reference_only_contract(root, "claude", ES_S01, require_manifest=True)
+
+    def test_spanish_four_senses_labels_pass_spanish_and_fail_english(self):
+        from tools.tests.test_proper_components_v2 import fixture
+
+        def build(document: str, sense_labels: tuple[str, ...]):
+            root = Path(tempfile.mkdtemp(dir=SCRATCH))
+            self.addCleanup(shutil.rmtree, root, ignore_errors=True)
+            data, path, provider = fixture(root)
+            old_leaf = path.parent
+            leaf = provider / document
+            leaf.parent.mkdir(parents=True, exist_ok=True)
+            shutil.move(str(old_leaf), str(leaf))
+            path = leaf / components.MANIFEST
+            data["document"] = document
+            data["calendar"] = "postconciliar" if "/postconciliar/" in document else "roman-1962"
+            data["outputs"].update({
+                "research": document,
+                "synthesis": f"{document}-synthesis",
+                "homily": f"{document}-homily",
+                "web": document,
+            })
+            data["format_contract"] = components.FORMAT_CONTRACT
+            common = root / "src/common"
+            common.mkdir(parents=True, exist_ok=True)
+            for name in ("preamble", "propers-format", "propers-homily", "chronology-table"):
+                shutil.copyfile(ROOT / "src/common" / f"{name}.tex", common / f"{name}.tex")
+            for mode, name in components.ENTRYPOINTS.items():
+                entry = leaf / name
+                body = entry.read_text().replace("\\input{proper/", f"\\input{{{document}/")
+                if mode == "homily":
+                    body = body.replace(
+                        f"\\input{{{document}/sermon.tex}}",
+                        f"\\begin{{properhomily}}\n\\input{{{document}/sermon.tex}}\n"
+                        "\\end{properhomily}",
+                    )
+                body = body.replace(
+                    r"\begin{document}",
+                    "\\begin{document}\n\\propertitle{T}{S}{E}{O}",
+                )
+                imports = "\\input{common/preamble}\n\\input{common/propers-format}\n"
+                if mode == "homily":
+                    imports += "\\input{common/propers-homily}\n"
+                entry.write_text(imports + body)
+            for lane in data["lanes"]:
+                (leaf / f"{lane['key']}.tex").write_text(
+                    f"\\properlane{{{lane['key']}}}{{Lectura}}\n"
+                    "\\subsection{Argumento}\nTexto.\n"
+                    "\\begin{fourSenses}\n"
+                    + "\n".join(f"\\item[{label}.] Explicación." for label in sense_labels)
+                    + "\n\\end{fourSenses}\n",
+                    encoding="utf-8",
+                )
+            return data, path, provider
+
+        es_labels = ("Literal", "Alegórico", "Moral", "Anagógico")
+        en_labels = ("Literal", "Allegorical", "Moral", "Anagogical")
+        for es_doc in (ES_S01, ES_TLM_01):
+            data, path, provider = build(es_doc, es_labels)
+            components.audit_v2(data, path, provider)
+            data_bad, path_bad, provider_bad = build(es_doc, en_labels)
+            with self.assertRaisesRegex(ValueError, "four ordered sense labels"):
+                components.audit_v2(data_bad, path_bad, provider_bad)
+        data_en, path_en, provider_en = build(TLM_01, en_labels)
+        components.audit_v2(data_en, path_en, provider_en)
+        data_en_bad, path_en_bad, provider_en_bad = build(TLM_01, es_labels)
+        with self.assertRaisesRegex(ValueError, "four ordered sense labels"):
+            components.audit_v2(data_en_bad, path_en_bad, provider_en_bad)
+
+    def test_research_phase_validates_renderings_toml_contents(self):
+        root = Path(tempfile.mkdtemp(dir=SCRATCH))
+        self.addCleanup(shutil.rmtree, root, ignore_errors=True)
+        leaf = root / "src/claude" / ES_TLM_01
+        (leaf / "research").mkdir(parents=True)
+        (root / "guidance/liturgy").mkdir(parents=True)
+        (root / "guidance/liturgy/propers-production-plan.md").write_text(
+            f"- Authorized 2026-12-13: provider `claude`, identity `{ES_TLM_01}`.\n",
+            encoding="utf-8",
+        )
+        ed = root / "src/sources/works/douay/bible/editions/challoner"
+        ed.mkdir(parents=True)
+        (ed / "edition.toml").write_text(
+            'schema = 1\nrecord_type = "edition"\n'
+            'id = "edition.douay.bible.challoner"\n'
+            'work_id = "work.douay.bible"\nlanguage = "en-US"\n',
+            encoding="utf-8",
+        )
+        for name in ("context.md", "scope.md", "interpretations.md"):
+            (leaf / "research" / name).write_text("ok\n", encoding="utf-8")
+        (leaf / "research/source-bindings.toml").write_text("bindings = []\n", encoding="utf-8")
+        (leaf / "research/review-dependencies.toml").write_text("paths = []\n", encoding="utf-8")
+
+        def run_research():
+            with patch.object(study, "identity", return_value="es/library/traditional-latin-mass.md"), \
+                    patch.object(study, "run"):
+                study.check(root, "claude", ES_TLM_01, "research", None)
+
+        # Corrupt (non-empty!) renderings.toml must fail in phase == "research".
+        (leaf / "research/renderings.toml").write_text("not = [valid toml\n", encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "invalid research/renderings.toml"):
+            run_research()
+
+        # Syntactically valid TOML naming an English witness must also fail.
+        (leaf / "research/renderings.toml").write_text(
+            'schema = 1\nrecord_type = "proper-study-renderings"\n'
+            f'document = "{ES_TLM_01}"\nlanguage = "es-US"\n\n'
+            '[[renderings]]\nkey = "bad-en"\nvoice = "scripture-study-text"\n'
+            'language = "es"\nsource_id = "edition.douay.bible.challoner"\nlocus = "Rm 13, 11"\n',
+            encoding="utf-8",
+        )
+        with self.assertRaisesRegex(ValueError, "English witness"):
+            run_research()
+
+        # Valid renderings.toml passes phase == "research".
+        (leaf / "research/renderings.toml").write_text(
+            'schema = 1\nrecord_type = "proper-study-renderings"\n'
+            f'document = "{ES_TLM_01}"\nlanguage = "es-US"\nrenderings = []\n',
+            encoding="utf-8",
+        )
+        run_research()
+
+    def test_source_inventory_maps_spanish_sacraments_companions(self):
+        si_loader = importlib.machinery.SourceFileLoader(
+            "source_inventory_es", str(ROOT / "tools/source-inventory"))
+        si_spec = importlib.util.spec_from_loader(si_loader.name, si_loader)
+        si = importlib.util.module_from_spec(si_spec)
+        si_loader.exec_module(si)
+        self.assertEqual(
+            si._document_shape("theology/es-us/sacraments-at-a-glance"),
+            ("inherited",
+             [{"id": "theology/es-us/sacraments", "relationship": "derived-source-owner"}],
+             "derived-companion"),
+        )
+        self.assertEqual(
+            si._document_shape("liturgy/roman-rite/1962/es-us/propers/ritual/m01-nuptial-mass"),
+            ("local",
+             [{"id": "liturgy/roman-rite/1962/es-us/propers/ritual/m01-nuptial-mass",
+               "relationship": "local"},
+              {"id": "theology/es-us/sacraments", "relationship": "render-import"}],
+             "canonical"),
+        )
+
+    def test_spanish_fragments_cover_both_postconciliar_and_1962(self):
+        frags = ROOT / "workflows/fragments/proper-study"
+        self.assertIn("liturgy/roman-rite/1962/es-us/propers/",
+                      (frags / "contract-es.md").read_text(encoding="utf-8"))
+        self.assertIn("Missale Romanum",
+                      (frags / "resolve-context-es.md").read_text(encoding="utf-8"))
+        self.assertIn("Alegórico",
+                      (frags / "author-study-es.md").read_text(encoding="utf-8"))
+        self.assertIn("Missale Romanum",
+                      (frags / "derive-homily-es.md").read_text(encoding="utf-8"))
+        install = (frags / "install-publication-es.md").read_text(encoding="utf-8")
+        self.assertIn("es/library/novus-ordo-liturgy.md", install)
+        self.assertIn("es/library/traditional-latin-mass.md", install)
 
 
 if __name__ == "__main__":

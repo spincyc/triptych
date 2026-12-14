@@ -41,13 +41,13 @@ Todo se construye a la vista en
 las herramientas que las presentan y las comprobaciones que autorizan una publicación. El texto
 plano canónico, las secciones estructuradas y los estilos compartidos permanecen en el repositorio;
 los PDF opcionales se componen a petición a partir de esas fuentes. Actualizar el texto o el
-estilo no exige mantener ni reconstruir una colección de PDF. Las pruebas exactas
-de las fuentes binarias se guardan aparte, con sus hashes y derechos
-registrados, y pueden abrirse sin conexión una vez obtenido el paquete verificado
+estilo no exige mantener ni reconstruir una colección de PDF. La evidencia binaria exacta
+de las fuentes se guarda aparte, con sus *hashes* y derechos
+registrados, y puede abrirse sin conexión una vez obtenido el paquete verificado
 correspondiente. Una copia del repositorio no contiene por sí sola todos los escaneos ni los demás
 testigos binarios. Las correcciones y
 las preguntas son bienvenidas como un
-[issue](https://github.com/spincyc/triptych/issues) o por correo a
+[*issue*](https://github.com/spincyc/triptych/issues) o por correo a
 <71109625+spincyc@users.noreply.github.com>.
 
 ## Reutilización {#reuse}

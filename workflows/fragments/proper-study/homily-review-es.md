@@ -1,6 +1,31 @@
 # Spanish homily review
 
 Listen to the homily as a U.S. Hispanic parish assembly would hear it read
-aloud: natural spoken Spanish, *ustedes*, sentences a listener can follow once,
-the readings named as the *Leccionario* proclaimed them, and no phrase that
-sounds translated from English.
+aloud, under `guidance/editorial.md` (§ "Natural, authentically Catholic
+Spanish prose (es-US)") and
+`workflows/fragments/proper-study/spanish-authoring-es.md`, across both
+postconciliar (`misal-romano-tercera-edicion-es-us-2018`) and 1962
+(`liturgy/roman-rite/1962/es-us/...`) celebrations:
+
+- **Natural spoken Spanish and length:** warm, reverent, dignified preaching
+  addressed to *ustedes* (never *vosotros* outside verbatim quoted historical
+  witnesses), sentences a listener can follow on one hearing, no phrase that
+  sounds translated from English, and 1,300–1,700 spoken words (~10–12 minutes
+  at an unhurried pace).
+- **Rite-accurate naming of texts:** the readings and chants named as the
+  congregation hears them — from the *Leccionario* in postconciliar Masses
+  (*Primera lectura*, *Salmo responsorial*, *Segunda lectura*, *Evangelio*), or
+  the *Epístola*, *Evangelio*, and proper chants (*Introito*, *Gradual*,
+  *Ofertorio*, *Comunión*) of the 1962 *Missale Romanum* in 1962 — without
+  reproducing copyrighted liturgical translations or composing vocal prayers.
+- **No AI jargon or secular-audience apologetics:** fail Spanish AI clichés
+  (*horizonte*, *arquitectura*, *bisagra*, *en clave de*, *espejos luminosos*,
+  *contraste sorprendente*, *cierra el arco*, *distinción luminosa*),
+  external-observer Catholic voice (*la teología católica enseña*, *los
+  católicos creen*), or defensive modern-audience hedging (*para el oyente
+  moderno*, *sin caer en magia ni fatalismo*).
+- **Source integrity in the terminal note:** primary-source Spanish or original
+  witnesses cited cleanly under `\section*{Referencias}` (never English-mediated
+  patristic quotes, never English URLs/books sent to Spanish readers where
+  Spanish or original sources exist, and all required CC BY-SA or rights
+  attributions preserved).

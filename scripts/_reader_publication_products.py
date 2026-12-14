@@ -29,8 +29,9 @@ WORKER_POLL = 0.1
 # it; source edits followed by a byte-identical revert remain inside its history.
 HISTORY_PATHS = (
     "src", ":(exclude)src/index", "scripts", "tools", ":(exclude)tools/tests",
-    "web", "release/publications", "workflows/pipelines", "workflows/fragments",
-    "workflows/schema", "guidance/liturgy/postconciliar-propers-registry.md", "requirements*.txt",
+    "web", "release/publications", "release/site-languages.toml", "workflows/pipelines",
+    "workflows/fragments", "workflows/schema",
+    "guidance/liturgy/postconciliar-propers-registry.md", "requirements*.txt",
     "LICENSE", "THIRD_PARTY.md",
 )
 

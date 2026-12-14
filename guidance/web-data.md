@@ -210,7 +210,9 @@ project records, review records no producer reads, and code outside every
 closure belong to no key. A rights or
 publication record is an input only of a family that reads it: `documents`
 and `web-editions` read `release/publications/` and the publication language
-table `release/site-languages.toml`, `act-history` hashes the liturgical-text
+table `release/site-languages.toml` (and the tracked discovery index binds
+`release/site-languages.toml` in `SURFACES['documents']` and `HISTORY_PATHS`),
+`act-history` hashes the liturgical-text
 publication policy, and `propers` and `sources` read the reviewed authority
 records their recipes name. Publication does not rest on these keys: current
 rights/withheld-text filters, publishable-edition and hold/withdrawal

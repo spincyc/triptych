@@ -5,10 +5,14 @@ record_type = "site-languages"
 # language is decided. `scripts/_site_languages.py` reads this file; nothing
 # else maps an edition-locale to a language.
 #
-# A publication's language follows from its edition-locale: the path segment
+# A publication's language follows from its edition-locale (the path segment
 # under `liturgy/roman-rite/<family>/` that names the governing books and
-# territory (guidance/repository.md). A publication under no listed
-# edition-locale is in the default language.
+# territory) or, for collections with one underlying edition in both languages
+# (`unqualified_collections`, such as `liturgy/roman-rite/1962` and
+# `theology`), from a language marker inserted just below the collection root
+# (`es-us/` for `es-US`; guidance/repository.md). A publication carrying
+# neither is in the default language; double-marking or a leading site-chrome
+# prefix (`es/...`) on a publication identity is refused.
 #
 # On 2026-12-12 the maintainer added Spanish for the United States, the first
 # language after English, with a site-wide language switch in the header and

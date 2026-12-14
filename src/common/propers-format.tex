@@ -93,14 +93,19 @@
 \newcommand{\tptlabelelement}{Element}
 \newcommand{\tptlabeltextreference}{Text and reference}
 \newcommand{\tptlabelwhatitsays}{What it says}
-\newcommand{\tptlabelsense}{Sense}
-\newcommand{\tptlabelsynthesis}{Synthesis}
+\providecommand{\tptlabelsense}{Sense}
+\providecommand{\tptlabelsynthesis}{Synthesis}
 \newcommand{\tptlabelcitation}{Citation}
 \newcommand{\tptlabellocation}{Location}
 \newcommand{\tptlabeldate}{Date}
 \newcommand{\tptlabelpassage}{Passage}
 \newcommand{\tptlabeloccurrenceplace}{Occurrence and place}
 \newcommand{\tptlabelhomily}{Homily}
+\providecommand{\tptlabelbranchid}{Branch ID}
+\providecommand{\tptlabelbranchtrigger}{Authority and trigger}
+\providecommand{\tptlabelbranchstatus}{Status}
+\providecommand{\tptlabelbranchunits}{Units affected}
+\providecommand{\tptlabelbranchresolution}{Resolution}
 
 % Exact-width tables: internal gutters are deducted, not added to the measure.
 \newenvironment{maptable}
@@ -179,5 +184,5 @@
 \newenvironment{branchtable}
 {\footnotesize\renewcommand{\arraystretch}{1.08}%
  \begin{longtable}{@{}>{\raggedright\arraybackslash}p{.20\linewidth}>{\raggedright\arraybackslash}p{.26\linewidth}>{\raggedright\arraybackslash}p{.10\linewidth}>{\raggedright\arraybackslash}p{.12\linewidth}>{\raggedright\arraybackslash}p{\dimexpr.32\linewidth-8\tabcolsep\relax}@{}}
- \toprule\textbf{Branch ID} & \textbf{Authority and trigger} & \textbf{Status} & \textbf{Units affected} & \textbf{Resolution}\\\midrule\endhead}
+ \toprule\textbf{\tptlabelbranchid} & \textbf{\tptlabelbranchtrigger} & \textbf{\tptlabelbranchstatus} & \textbf{\tptlabelbranchunits} & \textbf{\tptlabelbranchresolution}\\\midrule\endhead}
 {\bottomrule\end{longtable}}

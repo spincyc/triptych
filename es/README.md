@@ -22,9 +22,9 @@
 | --- | --- |
 | Previsto · **[Misal de hoy](../liturgy/day.html)** | La Misa que corresponde a hoy, en ambos misales, con la rúbrica que explica cada elección. |
 | Previsto · [Los propios de la Misa](../liturgy/) | Cualquier Misa, en cualquiera de los dos misales. |
-| Previsto · [Calendarios litúrgicos (.ics)](../liturgy/calendars/index.html) | Calendarios iCalendar anuales de 12 meses (2026–2036) para ambos misales, con fiestas principales y secundarias, biografías de santos y meditaciones diarias, a los que pueden suscribirse. |
+| Previsto · [Calendarios litúrgicos (.ics)](../liturgy/calendars/index.html) | Calendarios iCalendar anuales de 12 meses (2026-2036) para ambos misales, con fiestas principales y secundarias, biografías de santos y meditaciones diarias, a los que pueden suscribirse. |
 | Previsto · [La historia de la salvación](../scripture/) | Un plan de lectura cronológico en tres niveles acumulativos (48, 120 o 365 lecturas), en siete traducciones. |
-| Previsto · [Calendarios de la historia de la salvación (.ics)](../scripture/calendars/index.html) | Calendarios `.ics` anuales de 12 meses (2026–2036) para leer la Biblia en un año en cada nivel, con las lecturas completas de la Douay-Rheims dentro de cada entrada. |
+| Previsto · [Calendarios de la historia de la salvación (.ics)](../scripture/calendars/index.html) | Calendarios `.ics` anuales de 12 meses (2026-2036) para leer la Biblia en un año en cada nivel, con las lecturas completas de la Douay-Rheims dentro de cada entrada. |
 | Previsto · [Catena Omnia](../catena/) | Un capítulo y los comentarios que se conservan sobre él, del más antiguo al más reciente. |
 | Previsto · [Cómo cambió el Misal](../history/?view=timeline) | Estados fechados de los libros y cambios concretos dentro de tradiciones determinadas, con testigos, lagunas de evidencia y comparaciones de textos. |
 | Previsto · [Catálogo de libros eucarísticos](../history/?view=catalogue) | Libros históricos candidatos de las tradiciones católicas, sus fuentes y las lagunas de cobertura. |
@@ -43,5 +43,5 @@ Previsto · [Documentos papales](../docs/papal-documents.md) ·
 Previsto · [Acta Missalis (repositorio Git paralelo)](../docs/acta-missalis-publication.md)
 
 El repositorio guarda el texto plano, los datos estructurados, las fuentes y las
-herramientas que están detrás de estas lecturas. Para generar un PDF compuesto en su navegador o imprimir una edición, vean
+herramientas que están detrás de estos lectores. Para generar un PDF compuesto en su navegador o imprimir una edición, vean
 Previsto · [Impresión](../docs/printing.md).

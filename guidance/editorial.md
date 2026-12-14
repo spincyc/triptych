@@ -574,6 +574,91 @@ residual appendix/pipeline leaks, unexpanded acronyms, and an accidental ICEL
 quotation that initial authoring passes had missed, confirming why blind review
 remains mandatory for every genre.
 
+### Natural, authentically Catholic Spanish prose (es-US)
+
+Every universal voice, plain-prose, pedagogical, and blind-review rule above
+applies with full force to Spanish (`es-US`) publications across every genre —
+proper studies, concise studies, homilies, seasonal handbooks, theological
+treatises, reference works, biographies, and articles. Write natively in warm,
+reverent, classic, dignified U.S. Hispanic Catholic Spanish (*ustedes*, never
+*vosotros* outside verbatim quoted historical witnesses such as Torres Amat or
+classic translations), never as translated English prose and never in synthetic
+academic jargon.
+
+- **Typography, idiom, and received Catholic vocabulary.** Follow RAE
+  orthography, angular quotation marks `«...»` with `“...”` nested inside (and
+  `‘...’` inside those), and Spanish liturgical Scripture citations (*Is 63,
+  16b-17. 19b; 64, 2b-7*; *Sal 79 (80)*). Draw naturally on the received
+  Spanish of the *Catecismo de la Iglesia Católica*, the *Misal Romano*, and
+  classic Hispanic Catholic prose. Avoid English word order, stacked passive or
+  gerund chains, *el hecho de que* calques, and false friends (*realizar* for
+  "realize", *eventualmente* for "eventually", *asistir* for "assist",
+  *aplicar* for "apply", *soportar* for "support", *actualmente* for
+  "actually", *introducir* for "introduce").
+- **Ban Spanish AI jargon and synthetic metaphors.** Do not fill body prose,
+  headings, tables, or homilies with *arquitectura* (*teológica*, *litúrgica*,
+  *del rito*, *de los doce elementos*, *eclesial*, *venerable*), *bisagra*
+  (*textos bisagra*), *horizonte* / *doble horizonte* / *horizonte
+  hermenéutico*, *matriz* (except where a profile names a literal comparison
+  table), *andamiaje*, *entramado*, *en clave de* (*en clave trinitaria /
+  misionera / penitencial / mariológica / combativa y relacional*), *tensión
+  fecunda*, *diálogo fecundo*, *distinción luminosa*, *espejo teológico*,
+  *arco* (*arco litúrgico / pastoral / transparente*, *cierra el arco*, *sella
+  el arco*), *articulan con total coherencia*, *columna vertebral* (*columna
+  vertebral lírica*), *quicio*, *atalaya*, *pórtico*, *contrapunto*, *eje
+  vertebrador*, *itinerario hermenéutico*, *mapa conceptual*, *nudos
+  exegéticos*, *esculpir un contraste microscópico*, *tejer / entrelazar /
+  hilvanar* clichés, or *anclan*. Never assert unsupported compiler intent
+  (*deliberado*, *deliberadamente*, *intención litúrgica deliberada*,
+  *paradoja deliberada*) without a cited historical witness establishing that
+  intent: state plainly what the text keeps, omits, or sets side by side. Never
+  use *lectura* for one of a study's interpretive lanes, where it collides with
+  the Mass readings (*las lecturas*): write *interpretación*, *vía*, or the
+  Father's name.
+- **Ban excessive apologizing to secular audiences and external-observer
+  voice.** Write from *inside* the Catholic faith with calm clarity, charity,
+  and authority, never from a defense dock. Do not stage modern skepticism or a
+  secular reader (*para el lector secular moderno*, *para el lector moderno*,
+  *para el oído moderno*, *para la sensibilidad moderna / contemporánea*,
+  *sorprende al lector moderno / apresurado*, *puede parecer duro o arcaico*),
+  and do not hedge dogma, fasting, penance, judgment, hierarchy, sacraments, or
+  1962 rubrics with nervous disclaimers (*sin caer en magia ni fatalismo*, *no
+  es superstición ni automatismo*, *no pretende imponer*, *lejos de ser un mero
+  rito*). Do not narrate the Church from across the street (*la teología
+  católica sostiene/enseña que*, *los católicos creen*, *la fe católica
+  guarda*) where natural insider prose says *la Iglesia enseña*, *confesamos*,
+  or *santo Tomás muestra*.
+- **Keep production, repository, and audit self-narration out of reader
+  prose.** Do not repeat *formulario* or *los diez/doce elementos* where *la
+  Misa*, *las lecturas*, *los cantos*, or *las oraciones* read naturally. Never
+  leak repository paths, collation notes, source-role banners, or defensive
+  guardrail recitations (*verificado palabra por palabra*, *sin colación
+  local*, *sin reconstrucción*, *expuesto analíticamente*, *consultado en su
+  traducción inglesa*, *testigos principales / testigos de apoyo*,
+  *estrictamente en las antífonas compartidas*, *glosas*) into body prose,
+  concise studies, or homilies; record verification bounds and historical
+  censures once, concisely, in the scope appendix or *Referencias*.
+- **Primary-source Spanish/original witnesses, URLs, and license
+  attributions.** Never quote patristic, conciliar, papal, or saintly witnesses
+  through English-mediated translations
+  ([Rights, quotation, and received prayer](#rights-quotation-and-received-prayer)),
+  and do not omit primary-source quotations in favor of thin paraphrase. Quote
+  identified Spanish witnesses first (Holy See Spanish, published Spanish
+  translations with translator, edition, and rights) or render directly from
+  the registered original language (Latin, Greek, Hebrew, Aramaic, Syriac),
+  labelled transparently as *traducción propia del latín/griego* inside
+  `spanishwitness` backed by `research/renderings.toml` where a profile uses
+  it. Do not send Spanish readers to English URLs or English-language books
+  when Spanish or original-language primary sources exist. Preserve every
+  required third-party license attribution — including CC BY-SA attributions
+  where applicable — in the owning source record, local notice, and
+  *Referencias*.
+- **Full substantive parity across languages.** A Spanish publication is an
+  equal, complete companion to the English corpus, never an abridged outline.
+  Every genre's depth, prayer-text, primary-source quotation, and extent
+  standards apply unchanged across languages and across web-primary and print
+  editions alike.
+
 ## Illustration and page composition
 
 When a publication uses illustrations, compose each page or spread as one

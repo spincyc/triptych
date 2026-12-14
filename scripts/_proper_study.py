@@ -293,7 +293,10 @@ def reference_only_contract(root: Path, provider: str, document: str, *,
         return
     if not authorized:
         raise ValueError("reference-only requires production-plan authorization for this exact provider and identity")
-    if not document.startswith("liturgy/roman-rite/1962/propers/"):
+    import _site_languages
+
+    if not _site_languages.collection_identity(document, language_root(root)).startswith(
+            "liturgy/roman-rite/1962/propers/"):
         raise ValueError("reference-only production requires the 1962 proper profile")
     declaration = re.compile(r"appointed_text_completeness\s*=")
     for name, lines in records.items():
@@ -1119,11 +1122,18 @@ def check(root: Path, provider: str, document: str, phase: str,
                     "research/source-bindings.toml"]
         # A second-language edition records the source and voice of every
         # quotation before prose exists (proper-study v22).
-        if language_seal(root, document) is not None:
+        sealed_language = language_seal(root, document)
+        if sealed_language is not None:
             required.append(RENDERINGS)
         for name in required:
             if not (leaf / name).is_file() or not (leaf / name).read_text().strip():
                 raise ValueError(f"missing nonempty research artifact: {name}")
+        if sealed_language is not None and sealed_language["tag"] == "es-US":
+            import _spanish_screens as es
+
+            problems, _records = es.rendering_problems(leaf, root, set())
+            if problems:
+                raise ValueError("invalid research/renderings.toml:\n" + "\n".join(problems))
         run(root, sys.executable, str(root / "tools/check-content-preflight"),
             "--root", str(root), "--provider", provider, "--document", document,
             "--check", "bindings-valid")

@@ -15,7 +15,7 @@ Las notas útiles pueden ser breves:
 - «Un sacerdote debería poder encontrar más rápido la respuesta pastoral. Conserven las fuentes, pero aclaren la estructura».
 - «Al documento le falta una objeción o una autoridad importante. Investíguenla en todo el texto, no solo aquí».
 
-Si pueden, indiquen el documento y la página o sección, pero basta con una observación general. Revisen la revisión propuesta y envíen otra nota; varias rondas breves pueden mejorar mucho un documento.
+Si pueden, indiquen el documento y la página o sección, pero basta con una observación general. Revisen el cambio propuesto y envíen otra nota; varias rondas breves pueden mejorar mucho un documento.
 
 ## Más avanzado: ejecuten ustedes mismos un agente {#more-advanced-run-an-agent-yourself}
 
@@ -56,7 +56,7 @@ Git guarda los archivos y el historial del proyecto. Un agente de programación 
    solo se genera cuando se solicita una edición. Los cambios de estilo o de estructura
    no exigen reconstruir ni publicar una colección de PDF. Vean
    Previsto · [Impresión](../docs/printing.md).
-6. Antes de cada envío (*push*), el agente debe examinar el rango exacto que sale,
+6. Antes de cada envío (*push*), el agente debe examinar el rango exacto de envíos salientes,
    confirmar que cada objeto que se vuelve accesible está destinado a hacerse público y
    ejecutar las comprobaciones que exige la guía afectada. Enviar a `origin/main`
    pone en marcha el flujo de GitHub Pages y autoriza ese intento automático de
@@ -83,7 +83,7 @@ registren un segmento en la edición de esa parte y apúntenlo al
 único artefacto exacto del contenedor; no dupliquen ni reasignen falsamente los
 bytes del contenedor. Reutilicen la identidad y la evidencia canónicas; no copien en las demás
 publicaciones la interpretación ni el juicio de suficiencia de quien la usa. Registren la vía
-de obtención, el hash del artefacto cuando se obtuvieron los bytes
+de obtención, el *hash* del artefacto cuando se obtuvieron los bytes
 y la base de derechos de todo lo que se proponga versionar. Puede conservarse una fuente
 completa con búsqueda o un segmento delimitado con búsqueda cuando es
 lícito y de tamaño razonable, pero poseerlo o buscar en él no significa que

@@ -30,8 +30,8 @@ SURFACES = {
     'liturgy': ('src/sources', 'src/gpt', 'src/claude', 'src/gemini'),
     'history': ('src/sources', 'src/gpt', 'src/claude', 'src/gemini', 'src/common', 'web',
                 'guidance/liturgical-text-publication-policy.md'),
-    'documents': ('src', 'web', 'release/publications', 'workflows/fragments',
-                  'workflows/pipelines', 'workflows/schema',
+    'documents': ('src', 'web', 'release/publications', 'release/site-languages.toml',
+                  'workflows/fragments', 'workflows/pipelines', 'workflows/schema',
                   'guidance/liturgy/postconciliar-propers-registry.md'),
 }
 ORDER = ('commentary', 'sources', 'liturgy', 'history', 'documents')

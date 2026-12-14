@@ -32,6 +32,8 @@
   const printRoot = new URL('../print/', document.currentScript.src);
   const siteRoot = new URL('../', document.currentScript.src);
   const libraryRoot = new URL('library/', siteRoot);
+  const esRoot = new URL('es/', siteRoot);
+  const esLibraryRoot = new URL('es/library/', siteRoot);
 
   function position(value) {
     return value && Number.isFinite(value.x) && Number.isFinite(value.y) &&
@@ -59,8 +61,11 @@
         (referrer.pathname.startsWith(webRoot.pathname) ||
          referrer.pathname.startsWith(printRoot.pathname) ||
          referrer.pathname.startsWith(libraryRoot.pathname) ||
+         referrer.pathname.startsWith(esLibraryRoot.pathname) ||
          referrer.pathname === siteRoot.pathname ||
-         referrer.pathname === siteRoot.pathname + 'index.html');
+         referrer.pathname === siteRoot.pathname + 'index.html' ||
+         referrer.pathname === esRoot.pathname ||
+         referrer.pathname === esRoot.pathname + 'index.html');
     } catch (_) { return false; }
   }
 

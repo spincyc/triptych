@@ -303,7 +303,7 @@ def _link(route: str, target: str) -> str:
     return html.escape(posixpath.relpath(path, posixpath.dirname(route) or ".") + hash_ + fragment, quote=True)
 
 
-def reader_action_link(route: str, target: str) -> str:
+def reader_action_link(route: str, target: str, label: str = "Generate PDF") -> str:
     """The one Generate PDF action a document page carries at its top.
 
     It links to the edition's print page with `print=1`. A plain click
@@ -316,20 +316,20 @@ def reader_action_link(route: str, target: str) -> str:
     """
     _need(target.startswith("print/") and target.endswith(".html"), "invalid print page route")
     return ('<a class="native-print-action page-action page-action--pdf" href="'
-            + _link(route, target) + '?print=1">Generate PDF</a>')
+            + _link(route, target) + '?print=1">' + html.escape(label, quote=False) + '</a>')
 
 
-def reader_action(route: str, target: str) -> str:
+def reader_action(route: str, target: str, label: str = "Generate PDF") -> str:
     """The Generate PDF action of a page without the reader toolbar.
 
     The publisher sets it at the end of the page's breadcrumb row
     (`tools/public-alpha`, `page_bar`), never in a row of its own.
     """
-    return '<p class="page-actions print-actions">' + reader_action_link(route, target) + '</p>'
+    return '<p class="page-actions print-actions">' + reader_action_link(route, target, label) + '</p>'
 
 
 def landing(identity: str, route: str, context: dict, *, label: str, reader: str | None = None,
-            reader_label: str = "Read this edition online") -> dict:
+            reader_label: str = "Read this edition online", lang: str | None = None) -> dict:
     """One small print page: identity, the native controls and a way back to reading."""
     row = context["documents"].get(identity)
     _need(row is not None, "native print output is not publicly admitted: " + identity)
@@ -343,7 +343,9 @@ def landing(identity: str, route: str, context: dict, *, label: str, reader: str
     reading = ('<p class="native-print-landing__reader"><a href="' + _link(route, reader)
                + '">' + html.escape(reader_label) + '</a></p>') if reader else ""
     head, tail = extras(route, wasm=wasm)
-    body = ('<article class="native-print-landing" data-print-edition="' + html.escape(identity, quote=True) + '">'
+    lang_attr = f' lang="{html.escape(lang, quote=True)}"' if lang else ""
+    body = ('<article class="native-print-landing"' + lang_attr + ' data-print-edition="'
+            + html.escape(identity, quote=True) + '">'
             + '<header><h1>' + html.escape(row["title"]) + '</h1><p class="native-print-landing__label">'
             + html.escape(label) + '</p></header><p>' + note + '</p>'
             + controls(identity, route, context) + reading + '</article>')
@@ -371,7 +373,8 @@ def site_context(root: Path, *, documents=None, revision=None, endpoint=None, na
 _FILING = frozenset((
     "liturgy roman-rite propers temporal sanctoral ritual general-calendar ordinary reference "
     "articles faith canon-law scripture biographies theology mariology heresies history "
-    "devotions novenas curriculums roman-missal-third-edition-en-us-2011 2008-latin-2011-us-english").split())
+    "devotions novenas curriculums roman-missal-third-edition-en-us-2011 "
+    "misal-romano-tercera-edicion-es-us-2018 2008-latin-2011-us-english").split())
 # Vatican page identities embed the act's date and incipit:
 # ``hf-l-xiii-enc-15051891-rerum-novarum`` (DDMMYYYY) or ``...-19260430-...``.
 _VATICAN = re.compile(r"(?:^|\.)hf-[a-z0-9-]*?-([0-9]{8})-([a-z0-9-]+?)(?:\.([a-z0-9.-]+))?\Z")
@@ -402,11 +405,19 @@ def download_name(identity: str, row: dict) -> str:
     """
     family, _, rest = identity.partition(":")
     if family == "publication":
-        provider, *path = rest.split("/")
+        import _site_languages
+        provider, _, leaf_id = rest.partition("/")
+        tag = _site_languages.publication_language(leaf_id)
+        default_tag = _site_languages.default_language().tag
+        locale = _site_languages.edition_locale(leaf_id)
+        base = _site_languages.collection_identity(leaf_id)
+        path = base.split("/")
         leaf = path[-1]
-        kept = [part for part in path[:-1] if part not in _FILING
+        kept = [part for part in path[:-1] if part not in _FILING and part != locale
                 and not (part == "postconciliar" and leaf.startswith("pc-"))]
         stem = _slug("-".join(kept + [leaf])) + "-" + provider
+        if tag != default_tag:
+            stem += "-" + _slug(tag)
     elif family == "bible":
         stem = _slug(rest) + "-bible"
     elif family == "reading-plan":

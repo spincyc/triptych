@@ -16,6 +16,10 @@ MANIFEST = "proper-components.toml"
 MODES = ("research", "synthesis", "homily")
 ENTRYPOINTS = {"research": "main.tex", "synthesis": "synthesis.tex", "homily": "homily.tex"}
 SENSES = {"literal", "allegorical", "moral", "anagogical"}
+SENSE_LABELS = {
+    "en-US": ["Literal", "Allegorical", "Moral", "Anagogical"],
+    "es-US": ["Literal", "Alegórico", "Moral", "Anagógico"],
+}
 KEY = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
 KINDS = {"front-matter", "appointed-text", "proper-treatment", "interpretive-lane",
          "integrated-commentary", "homily", "terminal-apparatus"}
@@ -345,10 +349,11 @@ def format_sources(data: dict, leaf: Path, provider_root: Path,
                 raise ValueError("homily terminal apparatus must follow the spoken columns")
 
     if "research" in modes:
-        import _site_languages
-
-        expected_senses = SENSE_LABELS.get(
-            _site_languages.publication_language(data["document"]), SENSE_LABELS["en-US"])
+        document = data.get("document") or leaf.resolve().relative_to(provider_root.resolve()).as_posix()
+        language = _leaf_language(document, provider_root.parent.parent)
+        expected_senses = SENSE_LABELS.get(language)
+        if expected_senses is None:
+            raise ValueError(f"no fourSenses labels defined for language {language!r}")
         for lane in data["lanes"]:
             source = "\n".join(tex_source(leaf / records[key]["path"])
                                for key in lane["component_keys"])
@@ -358,19 +363,10 @@ def format_sources(data: dict, leaf: Path, provider_root: Path,
             senses = re.findall(r"\\begin\{fourSenses\}(.*?)\\end\{fourSenses\}", source, re.S)
             if len(senses) != 1:
                 raise ValueError(f"lane {lane['key']} requires one shared fourSenses block")
-            labels = re.findall(r"\\item\[([^\]]+)\.\]", senses[0])
+            labels = re.findall(r"\\item\[([^\W\d_]+)\.\]", senses[0])
             if labels != expected_senses:
                 raise ValueError(f"lane {lane['key']} requires four ordered sense labels: "
                                  + ", ".join(expected_senses))
-
-
-# The four senses' labels in each publication language, in their fixed order.
-# A study prints its labels in its own language: an es-US leaf names the senses
-# as the Catechism's Spanish text does (CEC 115-117).
-SENSE_LABELS = {
-    "en-US": ["Literal", "Allegorical", "Moral", "Anagogical"],
-    "es-US": ["Literal", "Alegórico", "Moral", "Anagógico"],
-}
 
 
 def sense_labels(leaf: Path) -> list[str]:
@@ -589,8 +585,52 @@ def presentation_artifacts(data: dict, destination: Path, modes: tuple) -> None:
                 raise ValueError(f"{label} must resolve to physical page {expected[label]}")
 
 
+def _site_languages_module():
+    import sys
+
+    scripts = str(Path(__file__).resolve().parent)
+    if scripts not in sys.path:
+        sys.path.insert(0, scripts)
+    try:
+        import _site_languages
+    except ModuleNotFoundError:
+        return None
+    return _site_languages
+
+
+def _language_table_root(site_languages, root: Path | None) -> Path | None:
+    if root is not None and (root / site_languages.RECORD).is_file():
+        return root
+    if (site_languages.ROOT / site_languages.RECORD).is_file():
+        return site_languages.ROOT
+    return None
+
+
+def _leaf_language(document: str, root: Path | None = None) -> str:
+    site_languages = _site_languages_module()
+    if site_languages is None:
+        return "en-US"
+    table_root = _language_table_root(site_languages, root)
+    if table_root is None:
+        return "en-US"
+    return site_languages.publication_language(document, table_root)
+
+
+def _unprefixed(document: str, root: Path | None = None) -> str:
+    site_languages = _site_languages_module()
+    if site_languages is None:
+        return document
+    table_root = _language_table_root(site_languages, root)
+    if table_root is None:
+        return document
+    try:
+        return site_languages.collection_identity(document, table_root)
+    except ValueError:
+        return document
+
+
 def liturgical_family(document: str) -> str | None:
-    parts = Path(document).parts
+    parts = Path(_unprefixed(document)).parts
     if parts[:3] == ("liturgy", "roman-rite", "1962"):
         return "roman-1962"
     if parts[:3] == ("liturgy", "roman-rite", "postconciliar"):
@@ -697,7 +737,8 @@ def derived_fields(data: dict, leaf: Path | None) -> dict:
         return result
     result["document"] = document
     if schema == 2:
-        family = document.split("/")[2] if document.startswith("liturgy/roman-rite/") else ""
+        unprefixed = _unprefixed(document)
+        family = unprefixed.split("/")[2] if unprefixed.startswith("liturgy/roman-rite/") else ""
         if family in CALENDARS:
             result["calendar"] = CALENDARS[family]
     completeness = data.get("appointed_text_completeness")

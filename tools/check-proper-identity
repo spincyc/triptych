@@ -129,6 +129,11 @@ def parse_identity(document: str) -> Identity:
     """Split a canonical leaf id into its class and identity prefix."""
     if not document:
         raise ValueError("no document id given")
+    if any(part in {"", ".", ".."} for part in document.split("/")):
+        raise ValueError(
+            f"{document!r} is not a 1962 propers leaf id; expected "
+            f"{COLLECTION}/<{'|'.join(CLASSES)}>/<slug>"
+        )
     head, _, tail = _site_languages.collection_identity(document).rpartition("/")
     klass_head, _, klass = head.rpartition("/")
     if klass_head != COLLECTION or klass not in CLASSES:

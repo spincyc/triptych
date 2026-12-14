@@ -9,7 +9,9 @@ season should be able to begin that day.
 
 ## Collection identity
 
-A publication lives at `src/<provider>/liturgy/roman-rite/1962/seasons/<season>`.
+A publication lives at `src/<provider>/liturgy/roman-rite/1962/seasons/<season>`
+for English and at `src/<provider>/liturgy/roman-rite/1962/es-us/seasons/<season>`
+for U.S. Spanish ([language paths](../repository.md#language-paths)).
 Use the lower-case English season name and identify the books, calendar,
 territorial scope and any subdivisions covered. The universal reference is
 the 1962 Roman Rite under the 1960 *Codex Rubricarum*. The provider's leaf
@@ -19,11 +21,13 @@ The [editorial standard](../editorial.md), [repository guidance](../repository.m
 [document schemas](../document-schemas.md) and [source policy](../sources.md) apply.
 
 List the seasons in liturgical order under “Seasonal Handbooks” in
-`library/traditional-latin-mass.md`. Each row identifies the season,
-its recurring liturgical opening, and the available provider editions.
-Use the opening named in the rubrics across years. Advent also has an
-italic cue above the Sunday Propers Calendar, with a
-`triptych-publication-reference` for each edition.
+`library/traditional-latin-mass.md` (and for Spanish editions, under “Manuales
+de los tiempos litúrgicos” in `es/library/traditional-latin-mass.md`). Each row
+identifies the season, its recurring liturgical opening, and the available
+provider editions. Use the opening named in the rubrics across years. Advent
+also has an italic cue above the Sunday Propers Calendar (`*Advent handbook*` /
+`*Manual de Adviento*`), with a `triptych-publication-reference` for each
+edition.
 The [Proper of Time profile](roman-1962-propers.md#reader-list-presentation)
 owns that presentation. Keep the published reader paths stable.
 
@@ -156,7 +160,32 @@ now. Give the short practical answer where needed and the full canons and
 territorial authority in the scope appendix. Identify local customs by
 time and place and present personal disciplines as counsel.
 
-## Shape of a volume and review
+## Shape of a volume, depth floor, and review
+
+A complete seasonal handbook — across every language and across web-primary and
+print editions alike — delivers sustained historical, liturgical (Mass and
+Office), patristic/magisterial, and week-by-week/day-by-day devotional
+exposition across every week and occurring day of the season: typically
+**22,000–35,000 words** (roughly 55–85 physical pages if printed), never a
+skeletal ~14-page summary with abbreviated daily courses or zero printed
+prayers. Every volume prints actual received public-domain prayers the reader
+can pray; a handbook that leaves the reader without printable prayer texts or
+direct primary-source patristic quotations fails review.
+
+Spanish (`es-US`) handbooks additionally follow
+[Natural, authentically Catholic Spanish prose (es-US)](../editorial.md#natural-authentically-catholic-spanish-prose-es-us).
+Where no lawful public-domain Spanish 1962 hand missal is held, print the
+verified public-domain 1962 Latin collects, antiphons, hymns, and Breviary
+prayers alongside clear Spanish explanation, and print public-domain Torres
+Amat Scripture and canticles (*Benedictus*, *Magnificat*, *Nunc dimittis*,
+psalms) with the standing Torres Amat study-text notice — never compose or
+translate vocal prayer texts and never leave the volume with zero printed
+prayers. Quote Fathers, popes, Councils, and saints directly inside
+`spanishwitness` backed by `research/renderings.toml` (from identified Spanish
+witnesses or labelled own renderings directly from Latin, Greek, or Hebrew —
+never English-mediated translations), direct Spanish readers to Spanish or
+original-language sources where available, and preserve every required CC BY-SA
+or third-party attribution.
 
 Put the short word to the reader first, then the theology and history,
 then preparation for prayer and the sacraments. Walk through the weeks in
@@ -170,7 +199,8 @@ easy to find. A synopsis draws its teaching from the reviewed full study.
 Keep `research/scope.md` (boundaries, chapter plan and the passage that
 makes each chapter worth reading), `research/source-audit.md` (claims,
 exact loci, quotation checks and limits), `research/source-bindings.toml`,
-and `research/cold-review.md`. The academic and devotional claims are
+`research/renderings.toml` (for Spanish editions), and `research/cold-review.md`.
+The academic and devotional claims are
 reviewed against their sources. A fresh reader reads the whole in order
 and tries a week and a day, including an overlap, with only what the
 publication gives them. Record and resolve the findings, check the

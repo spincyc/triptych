@@ -2,7 +2,7 @@
 
 [Volver a Liturgia](liturgy.md)
 
-Los estudios en español de la Misa conocida como *Novus Ordo* siguen el *Misal Romano* para las diócesis de los Estados Unidos (2018) y las lecturas del *Leccionario* mexicano que publica la USCCB. Los estudios en inglés siguen la edición estadounidense de 2011 y su Leccionario. Sigan las ediciones posconciliares y su relación con los libros romanos anteriores en Previsto · **[Los libros eucarísticos a lo largo de la historia (Misal Romano posconciliar)](../../history/?view=timeline)**, o suscríbanse a Previsto · [calendarios litúrgicos anuales de 12 meses (.ics, 2026-2036)](../../liturgy/calendars/index.html).
+La Misa comúnmente llamada *Novus Ordo*, estudiada a partir del *Misal Romano* latino de 2008: los estudios en español siguen el *Misal Romano* para las diócesis de los Estados Unidos (2018) y las lecturas del *Leccionario* mexicano que publica en línea la USCCB; los estudios en inglés siguen la edición estadounidense de 2011 y su Leccionario. Sigan las ediciones posconciliares y su relación con los libros romanos anteriores en Previsto · **[Los libros eucarísticos a lo largo de la historia (Misal Romano posconciliar)](../../history/?view=timeline)**, o suscríbanse a Previsto · [calendarios litúrgicos anuales de 12 meses (.ics, 2026-2036)](../../liturgy/calendars/index.html).
 
 [Obras básicas y de referencia](#core-and-reference-works) ·
 [Manuales de los tiempos litúrgicos](#seasonal-handbooks) ·

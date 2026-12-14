@@ -31,11 +31,19 @@ the lossless canonical sources; the publication manifest references
 does not promote schema-1 or pre-component leaves to schema 2, restamp research,
 or erase declared legacy order, authority, format, or chronology exceptions.
 
-The three reading experiences are source deliverables. Physical page counts,
-pagination, typography, auxiliary-file evidence, and PDF inspection below apply
-when a print edition is exported with `tools/print-document` under
-[printing](../../docs/printing.md). Ordinary source/HTML publication validates
-the source and evidence closure and reviewed web output without compiling PDFs.
+The three reading experiences are source deliverables. Physical pagination
+mechanics, typography, auxiliary-file page-placement evidence, and PDF visual
+inspection below apply when a print edition is exported with
+`tools/print-document` under [printing](../../docs/printing.md). **Substantive
+depth and extent targets apply to every published edition across every language
+— web-primary and print alike:** 20–50 pages (roughly 6,000–10,000 words of
+substantive exposition) for the expansive study, approximately 10–12 pages
+(roughly 3,200–4,500 words) for the concise study, and 1,300–1,700 spoken words
+(~10–12 minutes) for the homily. Ordinary source/HTML publication validates the
+source and evidence closure and reviewed web output without compiling PDFs,
+never by waiving those substantive depth floors: a skeletal 14–18-page
+expansive study or 6–8-page concise abstract fails study or synthesis review
+even when no PDF is exported.
 
 [Editorial](../editorial.md), [repository](../repository.md),
 [sources](../sources.md), and [calendar computation](calendar-computation.md)
@@ -75,13 +83,19 @@ no common Sunday leaf above these roots. Check indirect dependencies as well as 
 imports: this boundary covers every oration, chant, reading, and optional
 branch, not only the Gospel or the final document title.
 
-A second site language is a separate edition-locale under the same family,
-never a variant inside the first: the Spanish (es-US) postconciliar studies
-stand under `misal-romano-tercera-edicion-es-us-2018` with their own owner,
-research and reviews. What such an edition may take from the same provider's
-study of the same identity in English — its research as leads and its section
-architecture, never its prose — is owned by the postconciliar profile's
-[Published text in Spanish (es-US)](postconciliar-propers.md#published-text-in-spanish-es-us).
+A second site language never shares a leaf with English: Spanish (`es-US`)
+postconciliar studies stand under `misal-romano-tercera-edicion-es-us-2018`,
+and Spanish 1962 studies stand under `liturgy/roman-rite/1962/es-us/propers/`
+([language paths](../repository.md#language-paths)), each with its own owner,
+research, `research/renderings.toml`, and reviews. What a Spanish edition may
+take from the same provider's English counterpart — its research as leads and
+its section architecture, never its prose — and its quotation, citation, voice,
+and rights standards are owned by
+[Natural, authentically Catholic Spanish prose (es-US)](../editorial.md#natural-authentically-catholic-spanish-prose-es-us),
+the postconciliar profile's
+[Published text in Spanish (es-US)](postconciliar-propers.md#published-text-in-spanish-es-us),
+and the 1962 profile's
+[Published text in Spanish (es-US)](roman-1962-propers.md#published-text-in-spanish-es-us).
 
 ## One owner, three reading experiences
 
@@ -379,10 +393,13 @@ development. These are reader outcomes, not compulsory paragraph labels or a
 fixed rhetorical template.
 
 For an ordinary Sunday, roughly 6,000–10,000 words of substantive exposition
-is a useful planning range, not a quota. The finished expansive PDF occupies
-20–50 physical pages, including its terminal apparatus. Evidence and reader
-value determine the treatment within that range; reviewers must reject a thin
-outline masquerading as expansive or repetition used to reach the minimum.
+(with direct primary-source quotations and developed patristic reasoning) is
+the baseline planning floor across every language and across web-primary and
+print releases alike, not a quota. The finished expansive PDF occupies 20–50
+physical pages, including its terminal apparatus. Evidence and reader value
+determine the treatment within that range; reviewers must reject a thin
+14–18-page outline masquerading as expansive — even when no PDF is exported —
+as well as repetition used to reach the minimum.
 
 Historical orientation can accompany the passage in the study's prose. A date
 asserted for Scripture still comes from the shared chronology corpus under
@@ -411,12 +428,16 @@ compression. Introduce no new source-dependent claim: a needed new claim goes
 back through research and review of the expansive study.
 
 The finished concise PDF targets 10–12 physical pages, including the opening
-four pages and terminal apparatus. The earlier 1,500–2,500-word and one-third
+four pages and terminal apparatus, and web-primary / HTML-only runs are held to
+the same substantive extent across every language: roughly 3,200–4,500 words
+integrating the interpretations' actual patristic and exegetical reasoning
+rather than bulleted theme recaps. The earlier 1,500–2,500-word and one-third
 planning limits are superseded. Concision means selecting and integrating the
-long study's strongest explanations; it does not mean a five-page abstract.
-After the opening, develop the interpretive differences through the actual
-exegetical reasoning and pertinent whole-formulary connections. Do not reach
-the target through enlarged type, repeated summaries or copied appendices.
+long study's strongest explanations; reviewers must reject a skeletal 6–8-page
+abstract even when no PDF is exported. After the opening, develop the
+interpretive differences through the actual exegetical reasoning and pertinent
+whole-formulary connections. Do not reach the target through enlarged type,
+repeated summaries or copied appendices.
 
 ### The first four pages
 
@@ -558,9 +579,11 @@ evade the revised requirement, and old accepted results are not restamped.
 
 Write after both studies pass cold review. Address an adult parish assembly
 unless the task names another audience. Default to approximately 10–12 minutes
-at an unhurried speaking pace; record the spoken word count and estimated pace
-in the production audit. A timed human delivery is a distinct event and must
-never be claimed merely from that estimate.
+at an unhurried speaking pace — roughly **1,300–1,700 spoken words** across
+all published editions and languages (including `es-US`), web-primary and print
+alike; record the spoken word count and estimated pace in the production audit.
+A timed human delivery is a distinct event and must never be claimed merely
+from that estimate.
 
 The spoken body must be ready to read verbatim. It is continuous preaching,
 not an outline, commentary about preaching, stage directions, a lesson plan,

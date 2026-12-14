@@ -195,10 +195,19 @@ VOSOTROS_CLITIC = ("os",)
 # that follow a fixed stem vowel.
 VOSOTROS_ENDINGS = ("áis", "éis", "ís", "abais", "íais", "arais", "ierais",
                     "aseis", "ieseis", "areis", "iereis")
-# Nouns and numerals that share a verb ending.
-NOT_VERBS = frozenset({"país", "anís", "cutís", "parís", "luís",
-                       "maravedís", "adonís", "tamarís", "colibrís",
-                       "lis", "tris", "bis", "chis", "dieciséis", "veintiséis"})
+# Nouns and numerals that end in -ís or -éis and are not vosotros verb forms.
+# (`Asís` is handled contextually in `verb_form_problems` so lowercase verb
+# `asís` of asir stays refused while `de/en/a Asís` is allowed.)
+NOT_VERBS = frozenset({
+    "dieciséis", "veintiséis",
+    "país", "anís", "cutís", "parís", "luís",
+    "maravedís", "adonís", "tamarís", "colibrís",
+    "rabís", "israelís", "sefardís", "rubís", "esquís", "maniquís",
+    "jabalís", "bisturís", "marroquís", "parchís", "iranís", "iraquís",
+    "yemenís", "ceutís", "alhelís", "frenesís", "carmesís", "popurrís",
+    "berberís", "zahorís", "manís", "ajís", "guaranís",
+    "lis", "tris", "bis", "chis",
+})
 # The imperatives a liturgical text puts in the plural, closed: `id`, `sed`
 # and `creed` are left out because Latin and English print them too.
 VOSOTROS_IMPERATIVES = (
@@ -457,9 +466,35 @@ SPANISH_BOOKS = {
     "Sant": "Jas", "St": "Jas", "Pe": "Pt", "Pd": "Pt", "Jds": "Jude",
     "Judas": "Jude", "Ap": "Rev",
 }
+# Full Spanish book names (beyond the termbase abbreviations in SPANISH_BOOKS)
+# so `citation-format` catches colon citations like `Isaías 63:16-17`,
+# `Marcos 13:33-37`, and `Salmo 79:2`, and `english_loci` rewrites Spanish
+# full-name citations (`Isaías 63, 16-17`) for `references-used`.
+SPANISH_BOOK_NAMES = {
+    "Génesis": "Gn", "Éxodo": "Ex", "Levítico": "Lv", "Números": "Nm",
+    "Deuteronomio": "Dt", "Josué": "Jos", "Jueces": "Jgs", "Samuel": "Sm",
+    "Reyes": "Kgs", "Crónicas": "Chr", "Esdras": "Ezr", "Nehemías": "Neh",
+    "Tobías": "Tb", "Judit": "Jdt", "Ester": "Est", "Macabeos": "Mac",
+    "Salmo": "Ps", "Salmos": "Ps", "salmo": "Ps", "salmos": "Ps",
+    "Proverbios": "Prv", "Eclesiastés": "Qoh", "Cohélet": "Qoh",
+    "Cantar de los Cantares": "Cant", "Cantar": "Cant", "Sabiduría": "Wis",
+    "Eclesiástico": "Sir", "Sirácida": "Sir", "Sirácide": "Sir",
+    "Isaías": "Is", "Jeremías": "Jer", "Lamentaciones": "Lam", "Baruc": "Bar",
+    "Ezequiel": "Ez", "Daniel": "Dn", "Oseas": "Hos", "Joel": "Jl",
+    "Amós": "Am", "Abdías": "Ob", "Jonás": "Jon", "Miqueas": "Mi",
+    "Nahúm": "Nah", "Habacuc": "Hab", "Sofonías": "Zep", "Ageo": "Hg",
+    "Zacarías": "Zec", "Malaquías": "Mal", "Mateo": "Mt", "Marcos": "Mk",
+    "Lucas": "Lk", "Juan": "Jn", "Hechos de los Apóstoles": "Acts",
+    "Hechos": "Acts", "Romanos": "Rom", "Corintios": "Cor", "Gálatas": "Gal",
+    "Efesios": "Eph", "Filipenses": "Phil", "Colosenses": "Col",
+    "Tesalonicenses": "Thes", "Timoteo": "Tim", "Tito": "Ti",
+    "Filemón": "Phlm", "Hebreos": "Heb", "Santiago": "Jas", "Pedro": "Pt",
+    "Apocalipsis": "Rev",
+}
+_SPANISH_BOOK_MAP = {**SPANISH_BOOKS, **SPANISH_BOOK_NAMES}
 # The English and Douay forms a Spanish citation never uses. Forms both
-# languages print (`Mt`, `Jn`, `Is`, `Rom`, `Heb`, `Col`, `Mal`, `Am`) are
-# not here.
+# languages print (`Mt`, `Jn`, `Is`, `Rom`, `Heb`, `Col`, `Mal`, `Am`,
+# `Daniel`) are not refused as English book names.
 ENGLISH_BOOKS = (
     "Gen", "Genesis", "Exod", "Exodus", "Lev", "Leviticus", "Num", "Numbers",
     "Deut", "Deuteronomy", "Josh", "Joshua", "Judg", "Judges", "Kgs",
@@ -474,10 +509,12 @@ ENGLISH_BOOKS = (
     "Colossians", "Thess", "Thessalonians", "Timothy", "Titus", "Philem",
     "Phlm", "Hebrews", "Jas", "James", "Pet", "Peter", "Rev", "Revelation",
     "Apoc", "Apocalypse")
-_ALL_BOOKS = sorted(set(SPANISH_BOOKS) | set(ENGLISH_BOOKS), key=len,
+_ALL_BOOKS = sorted(set(_SPANISH_BOOK_MAP) | set(ENGLISH_BOOKS), key=len,
                     reverse=True)
-BOOK = r"(?:" + "|".join(re.escape(book) for book in _ALL_BOOKS) + r")"
 SPACE = r"[ \t~\u00a0]*"
+BOOK = r"(?:" + "|".join(
+    re.escape(book).replace(r"\ ", r"[ \t~\u00a0]+") for book in _ALL_BOOKS
+) + r")"
 # A book, then a number: `1 Cor 1, 3`, `Isa. 63:16`, `Ps~80`.
 CITED_BOOK = re.compile(
     r"(?<![\w.])(?:[1-4]" + SPACE + r")?(" + BOOK + r")\.?" + SPACE
@@ -506,12 +543,13 @@ def citation_problems(where: str, text: str, stated: bool) -> list[str]:
     words = own_prose(text)
     problems = []
     for hit in CITED_BOOK.finditer(words):
-        book = hit.group(1)
+        book = " ".join(
+            hit.group(1).replace("~", " ").replace("\u00a0", " ").split())
         tail = words[hit.end():hit.end() + 24]
         reach = CITED_REACH.match(words, hit.end())
         cited = " ".join(words[hit.start():reach.end()].split()).rstrip(
             " ,.;")
-        if book in ENGLISH_BOOKS and book not in SPANISH_BOOKS:
+        if book in ENGLISH_BOOKS and book not in _SPANISH_BOOK_MAP:
             problems.append(
                 f"{where}:{line_of(words, hit.start())}: {cited!r} cites by "
                 f"the English book name {book!r}; es-US prose cites by the "
@@ -551,8 +589,9 @@ GROUP = re.compile(
     + VERSES + r"))?")
 SPANISH_CITATION = re.compile(
     r"(?<![\w.])((?:[1-4]" + SPACE + r")?)("
-    + "|".join(re.escape(book) for book in
-               sorted(SPANISH_BOOKS, key=len, reverse=True))
+    + "|".join(
+        re.escape(book).replace(r"\ ", r"[ \t~\u00a0]+")
+        for book in sorted(_SPANISH_BOOK_MAP, key=len, reverse=True))
     + r")\.?(" + SPACE + r")(?=\d)")
 
 
@@ -568,8 +607,8 @@ def english_loci(text: str) -> str:
     `references-used` parses loci as `Book chapter:verse`, with the corpus's
     English abbreviations. An es-US leaf writes `Is 63, 16b-17. 19b; 64, 2b-7`
     and `Sal 79 (80), 2`, and the parser would read the comma as two psalms
-    and say nothing. Only citations led by a Spanish book abbreviation are
-    rewritten -- `Is 63:16-17, 19; 64:2-7`, `Ps 79:2 (80)` -- so the same
+    and say nothing. Only citations led by a Spanish book abbreviation or name
+    are rewritten -- `Is 63:16-17, 19; 64:2-7`, `Ps 79:2 (80)` -- so the same
     rewriting applied to the References and to the body leaves both comparable
     and every other word where it was.
     """
@@ -578,6 +617,8 @@ def english_loci(text: str) -> str:
         if hit.start() < at:
             continue
         number, book, space = hit.group(1), hit.group(2), hit.group(3)
+        book_key = " ".join(
+            book.replace("~", " ").replace("\u00a0", " ").split())
         groups, cursor = [], hit.end()
         while True:
             group = GROUP.match(text, cursor)
@@ -597,7 +638,7 @@ def english_loci(text: str) -> str:
         if not groups:
             continue
         out.append(text[at:hit.start()])
-        out.append(number + SPANISH_BOOKS[book] + (space or " ")
+        out.append(number + _SPANISH_BOOK_MAP[book_key] + (space or " ")
                    + "; ".join(groups))
         at = cursor
     out.append(text[at:])
@@ -673,9 +714,21 @@ RENDERING_FIELDS = {"key", "voice", "language", "source_id", "locus",
 KEY = re.compile(r"\A[a-z0-9][a-z0-9.-]*\Z")
 WITNESS_OPEN = re.compile(r"\\begin\{spanishwitness\}")
 BARE_OPEN = re.compile(r"\\begin\{(" + "|".join(BARE_QUOTATIONS) + r")\}")
+RECORD_FIELDS = ("id", "record_type", "segment_id", "artifact_id",
+                 "edition_id", "work_id", "language", "languages")
 RECORD_FIELD = re.compile(
-    r'^(id|record_type|edition_id|artifact_id|work_id) = "([^"]*)"$'
+    r'^(id|record_type|segment_id|edition_id|artifact_id|work_id) = "([^"]*)"$'
     r'|^(language) = "([^"]*)"$|^(languages) = \[([^\]]*)\]$')
+_BCP47_TAG = re.compile(
+    r"\A([A-Za-z]{2,3})(?:[-_](?:[A-Z][a-z]{3}|[A-Z]{2}|[0-9]{3}))+\Z"
+)
+_UNDERSCORE_TAG = re.compile(r"\A([A-Za-z]{2,3})(?:_[a-zA-Z0-9]{2,4})+\Z")
+_LOWER_NON_ISO639_REGIONS = frozenset({
+    "us", "gb", "mx", "au", "nz", "pr", "pe", "ec", "gt", "bo", "do",
+    "hn", "py", "ni", "uy", "cn", "tw", "hk", "sg", "ph", "cl", "ve",
+})
+_LIST_TAG = re.compile(r"\A([a-z]{2,3})(?:[-_][a-z0-9]{2,8})*\Z")
+_PARSED_RECORD_CACHE: dict[Path, tuple[tuple[int, int], dict | None]] = {}
 
 
 def spanish_witnesses(text: str) -> list[tuple[int, str | None, str | None]]:
@@ -703,20 +756,78 @@ def bare_quotations(text: str) -> list[tuple[int, str]]:
 
 
 def language_codes(value) -> frozenset[str] | None:
-    """A registered language field as a set of codes, None when unreadable."""
+    """A registered language field as a set of primary codes, or None.
+
+    Parses BCP 47 primary subtags (`en-US`, `en-GB`, `es-419`, `grc-Latn`,
+    `zh_cn`) while preserving lowercase hyphenated bilingual strings (`la-en`,
+    `grc-la`, `cop-ar`) as multiple language codes.
+    """
     if value is None:
         return None
-    parts = value if isinstance(value, list) else re.split(r"[-;,\s]+", value)
     codes = set()
-    for part in parts:
-        part = part.strip().strip('"').lower().replace("_", "-")
-        if not part:
+    if isinstance(value, list):
+        for item in value:
+            if not isinstance(item, str):
+                return None
+            token = item.strip().strip('"').lower()
+            if not token:
+                continue
+            hit = _LIST_TAG.fullmatch(token)
+            if hit is None:
+                return None
+            primary = hit.group(1)
+            codes.add(LANGUAGE_ALIASES.get(primary, primary))
+        return frozenset(codes) or None
+    if not isinstance(value, str):
+        return None
+    for raw in re.split(r"[;,\s]+", value.strip()):
+        token = raw.strip().strip('"')
+        if not token:
             continue
-        part = part.split("-")[0] if isinstance(value, list) else part
-        if not re.fullmatch(r"[a-z]{2,3}", part):
-            return None
-        codes.add(LANGUAGE_ALIASES.get(part, part))
+        hit = _BCP47_TAG.fullmatch(token) or _UNDERSCORE_TAG.fullmatch(token)
+        if hit is not None:
+            primary = hit.group(1).lower()
+            codes.add(LANGUAGE_ALIASES.get(primary, primary))
+            continue
+        lowered = token.lower()
+        if re.fullmatch(r"[a-z]{2,3}", lowered):
+            codes.add(LANGUAGE_ALIASES.get(lowered, lowered))
+            continue
+        if "-" in lowered:
+            subtags = lowered.split("-")
+            if (len(subtags) == 2 and re.fullmatch(r"[a-z]{2,3}", subtags[0])
+                    and subtags[1] in _LOWER_NON_ISO639_REGIONS):
+                codes.add(LANGUAGE_ALIASES.get(subtags[0], subtags[0]))
+                continue
+            if all(re.fullmatch(r"[a-z]{2,3}", part) for part in subtags):
+                for part in subtags:
+                    codes.add(LANGUAGE_ALIASES.get(part, part))
+                continue
+        return None
     return frozenset(codes) or None
+
+
+def _read_source_fields(path: Path) -> dict | None:
+    try:
+        stat = path.stat()
+    except OSError:
+        return None
+    stamp = (stat.st_mtime_ns, stat.st_size)
+    cached = _PARSED_RECORD_CACHE.get(path)
+    if cached is not None and cached[0] == stamp:
+        return cached[1]
+    try:
+        data = tomllib.loads(path.read_text(encoding="utf-8"))
+    except (OSError, tomllib.TOMLDecodeError):
+        _PARSED_RECORD_CACHE[path] = (stamp, None)
+        return None
+    record_id = data.get("id")
+    if not isinstance(record_id, str) or not record_id:
+        _PARSED_RECORD_CACHE[path] = (stamp, None)
+        return None
+    fields = {key: data[key] for key in RECORD_FIELDS if key in data}
+    _PARSED_RECORD_CACHE[path] = (stamp, fields)
+    return fields
 
 
 class SourceIndex:
@@ -741,22 +852,8 @@ class SourceIndex:
             return
         self.read.add(directory)
         for path in sorted(directory.rglob("*.toml")):
-            fields: dict = {}
-            with path.open(encoding="utf-8") as handle:
-                for number, line in enumerate(handle):
-                    if number > 60:
-                        break
-                    hit = RECORD_FIELD.match(line.rstrip("\n"))
-                    if not hit:
-                        continue
-                    if hit.group(1):
-                        fields.setdefault(hit.group(1), hit.group(2))
-                    elif hit.group(3):
-                        fields.setdefault("language", hit.group(4))
-                    else:
-                        fields.setdefault("languages", re.findall(
-                            r'"([^"]*)"', hit.group(6)))
-            if "id" in fields:
+            fields = _read_source_fields(path)
+            if fields is not None:
                 self.records.setdefault(fields["id"], fields)
 
     def get(self, source_id: str) -> dict | None:
@@ -775,7 +872,7 @@ class SourceIndex:
         return self.records.get(source_id)
 
     def language(self, source_id: str) -> frozenset[str] | None:
-        """The language the record's words are in, walked to its edition."""
+        """The language the record's words are in, walked to its edition/work."""
         seen = set()
         current = source_id
         while current and current not in seen:
@@ -783,16 +880,27 @@ class SourceIndex:
             record = self.get(current)
             if record is None:
                 return None
-            if "language" in record:
+            if record.get("language"):
                 return language_codes(record["language"])
-            parent = record.get("edition_id") or (
-                None if record.get("record_type") == "artifact"
-                else record.get("artifact_id"))
+            if record.get("languages"):
+                return language_codes(record["languages"])
+            kind = record.get("record_type")
+            if kind == "passage":
+                parent = (record.get("segment_id") or record.get("artifact_id")
+                          or record.get("edition_id") or record.get("work_id"))
+            elif kind == "segment":
+                parent = (record.get("artifact_id") or record.get("edition_id")
+                          or record.get("work_id"))
+            elif kind == "artifact":
+                parent = record.get("edition_id") or record.get("work_id")
+            elif kind == "edition":
+                parent = record.get("work_id")
+            else:
+                parent = (record.get("segment_id") or record.get("artifact_id")
+                          or record.get("edition_id") or record.get("work_id"))
             if parent:
                 current = parent
                 continue
-            if "languages" in record:
-                return language_codes(record["languages"])
             return None
         return None
 

@@ -352,20 +352,40 @@ def _sacraments(root: Path, record: dict, view: SourceView, errors: list[str]) -
         _once(errors, treatments, view, "seven sacramental treatments")
     initiation = role_paths(root, record, "initiation-table")
     _once(errors, initiation, view, "initiation table")
-    spanish = publication_language(record["leaf"]) == "es-US"
+    table_root = root if (root / "release/site-languages.toml").is_file() else Path(__file__).resolve().parents[2]
+    spanish = publication_language(record["leaf"], table_root) == "es-US"
     for source in initiation:
-        churches = []
         rows = table_rows(source.read_text(encoding="utf-8"))
-        # The Spanish table states the adult order once above the table.
-        # Each row gives tradition, Church name and the order for children.
-        if spanish and not any(len(r) == 3 and _normal(_plain(r[1])) == "iglesia católica" for r in rows):
-            errors.append("Spanish initiation table requires an Iglesia católica column")
-        for row in rows:
-            if len(row) != (3 if spanish else 5) or r"\textbf" in row[1]:
-                continue
-            name = _normal(_plain(row[1]))
-            if (spanish and name and all(_plain(c) for c in row)) or (not spanish and "Church" in row[1]):
-                churches.append(name)
+        if spanish:
+            # Spanish editions use either the 5-column layout (Iglesia in col 2)
+            # or a 3-column layout (Tradición, Iglesia católica, Orden).
+            five_col = [
+                _normal(_plain(row[1])) for row in rows
+                if len(row) == 5 and "iglesia" in _plain(row[1]).casefold()
+                and r"\textbf" not in row[1] and all(_plain(c) for c in row)
+            ]
+            has_three_col_header = any(
+                len(row) == 3 and _normal(_plain(row[1])) == "iglesia católica" for row in rows
+            )
+            three_col = [
+                _normal(_plain(row[1])) for row in rows
+                if len(row) == 3 and r"\textbf" not in row[1]
+                and _normal(_plain(row[1])) not in ("", "iglesia católica")
+                and all(_plain(c) for c in row)
+            ]
+            if five_col:
+                churches = five_col
+            elif has_three_col_header:
+                churches = three_col
+            else:
+                if any(len(row) == 3 for row in rows):
+                    errors.append("Spanish initiation table requires an Iglesia católica column")
+                churches = []
+        else:
+            churches = [
+                _normal(_plain(row[1])) for row in rows
+                if len(row) == 5 and "Church" in row[1] and r"\textbf" not in row[1]
+            ]
         if len(churches) != 24 or len(set(churches)) != 24:
             errors.append(f"initiation table must have 24 distinct Church rows (found {len(churches)}, distinct {len(set(churches))})")
     if record["kind"] == "sacraments-summary":

@@ -178,9 +178,8 @@ RECIPES = (
     _recipe("catena", "structure/catena", ["scripts/_catena.py", "--root", "{root}", "structure"], _SOURCE,
             ["src/web/browser/catena/catena-model.js"], excludes=_REVIEW_RECORDS, delivery="browser-data"),
     # Assembly resolves both provider-owned inputs and fallbacks under src/;
-    # its postconciliar projection also reads the fixed registry authority.
-    # The catalog and conversion both resolve publication languages from
-    # the release table, outside either producer's source trees.
+    # its postconciliar projection and language resolution also read the fixed
+    # registry authority and site language table.
     _recipe("documents", "structure/documents", ["tools/document-library", "structure"],
             ["src", "web", "workflows/fragments", "workflows/pipelines", "workflows/schema", "release/publications"],
             ["guidance/liturgy/postconciliar-propers-registry.md", "release/site-languages.toml"],

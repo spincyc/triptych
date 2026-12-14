@@ -140,6 +140,12 @@ SPANISH_EXEMPT_SECTION = re.compile(
     r"|Fecha y lugar de los textos b[\u00edi]blicos|Fundamento de cada fecha"
     r"|Nota sobre (?:las )?fuentes\b.*)\Z")
 INTERPRETIVE = "The Propers: Interpretive Possibilities"
+SPANISH_INTERPRETIVE = re.compile(
+    r"\A(?:Los propios:\s*posibilidades interpretativas"
+    r"|Posibilidades interpretativas\b.*"
+    r"|Propuestas? (?:interpretativas?|editorial(?:es)?)\b.*)\Z",
+    re.I,
+)
 PROPOSAL = re.compile(r"\\begin\{proposal\}")
 PFIELD = re.compile(r"\\pfield\{([^{}]*)\}\s*\{")
 # The profile's fifth field, in every heading it allows: "end with the
@@ -149,6 +155,12 @@ PFIELD = re.compile(r"\\pfield\{([^{}]*)\}\s*\{")
 # heads the field `Disconfirming condition` is inside it, and reading only
 # `limit` stripped the carve-out from that proposal.
 LIMIT_FIELD = re.compile(r"\b(?:limits?|alternatives?|disconfirming)\b", re.I)
+SPANISH_LIMIT_FIELD = re.compile(
+    r"\b(?:l[ií]mites?|alternativas?|refutaci[oó]n|condici[oó]n\s+refutadora"
+    r"|condici[oó]n\s+desconfirmadora|desconfirmaci[oó]n"
+    r"|propuesta\s+editorial)\b",
+    re.I,
+)
 # Arguments that are typeset as machine text or are not typeset at all. A
 # `\texttt{research/scope.md}` is a path the profile tells the guide to print;
 # it is not the guide taking itself as a subject.
@@ -208,6 +220,11 @@ def _exempt_name(name: str, language: str | None = None) -> bool:
         language == SPANISH and SPANISH_EXEMPT_SECTION.match(name)))
 
 
+def _is_interpretive(name: str, language: str | None = None) -> bool:
+    return name == INTERPRETIVE or (
+        language == SPANISH and bool(SPANISH_INTERPRETIVE.match(name)))
+
+
 def _heads(text: str, language: str | None = None) -> list[tuple[int, str]]:
     """Every section heading, including one written through an alias.
 
@@ -223,7 +240,7 @@ def _heads(text: str, language: str | None = None) -> list[tuple[int, str]]:
         name = _plain(text[opening + 1:stop - 1])
         if SECTIONING.search(hit.group(0).strip()):
             found.append((hit.start(), name))
-        elif (_exempt_name(name, language) or name == INTERPRETIVE) and \
+        elif (_exempt_name(name, language) or _is_interpretive(name, language)) and \
                 not text[stop:].split("\n", 1)[0].strip():
             found.append((hit.start(), name))
     return found
@@ -251,7 +268,7 @@ def exempt(text: str, language: str | None = None
         stop = heads[index + 1][0] if index + 1 < len(heads) else len(text)
         if _exempt_name(name, language):
             text = _cut(text, at, stop)
-        elif name == INTERPRETIVE:
+        elif _is_interpretive(name, language):
             if not PFIELD.search(text, at, stop):
                 unread.append((at, name))
                 text = _cut(text, at, stop)
@@ -259,7 +276,9 @@ def exempt(text: str, language: str | None = None
             first = PROPOSAL.search(text, at, stop)
             text = _cut(text, at, first.start() if first else stop)
     for hit in list(PFIELD.finditer(text)):
-        if LIMIT_FIELD.search(hit.group(1)):
+        field_name = hit.group(1)
+        if LIMIT_FIELD.search(field_name) or (
+                language == SPANISH and SPANISH_LIMIT_FIELD.search(field_name)):
             text = _cut(text, hit.start(), _closing(text, hit.end() - 1))
     return text, unread
 
@@ -324,7 +343,7 @@ CLAUSE_ENDING = ".;:!?"
 # outside them -- ``they print ``Pseudo-Chrys.'' The guide names the source
 # that way'' -- and a closing `''` read as an ordinary word ends the sentence
 # test one character early.
-CLOSERS = "'’\"”)]}"
+CLOSERS = "'’\"”»)]}"
 PARAGRAPH_BREAK = re.compile(r"\n[ \t\r]*\n[ \t\r\n]*\Z")
 
 
@@ -610,7 +629,7 @@ QUOTED = 300
 # sentence, and a quotation that stopped at one of them would hand a worker
 # half a clause.
 SENTENCE_END = re.compile(
-    r"[.!?][\"'\u2019\u201d)\}\]]*\s+(?=[\\A-Z\u201c`\"])")
+    r"[.!?][\"'\u2019\u201d\u00bb)\}\]]*\s+(?=[\\A-Z\u00c0-\u00dd\u201c\u00ab\u00bf\u00a1`\"])")
 
 
 def _quote(source: str, start: int, stop: int) -> str:

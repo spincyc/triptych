@@ -76,7 +76,7 @@ requirements = ["Common order, exactly nine distinct days, received hymns/prayer
 
 [[types]]
 kind = "proper-1962"
-patterns = ["liturgy/roman-rite/1962/propers/temporal/*", "liturgy/roman-rite/1962/es-us/propers/temporal/*", "liturgy/roman-rite/1962/propers/ritual/*"]
+patterns = ["liturgy/roman-rite/1962/propers/temporal/*", "liturgy/roman-rite/1962/propers/ritual/*"]
 profile = "guidance/liturgy/roman-1962-propers.md"
 catalog = "library/traditional-latin-mass.md"
 required_roles = ["scope", "appointed-source", "retrieved-source"]
@@ -117,7 +117,7 @@ requirements = ["Day, precedence, impediment, category admission and assembly ar
 
 [[types]]
 kind = "seasonal-handbook-1962"
-patterns = ["liturgy/roman-rite/1962/seasons/*", "liturgy/roman-rite/1962/es-us/seasons/*"]
+patterns = ["liturgy/roman-rite/1962/seasons/*"]
 profile = "guidance/liturgy/roman-1962-seasonal-handbooks.md"
 catalog = "library/traditional-latin-mass.md"
 required_roles = ["scope", "source-audit"]
@@ -275,7 +275,7 @@ requirements = ["Declared edition-locale, territory, jurisdiction, and as-of dat
 
 [[types]]
 kind = "sacraments-summary"
-patterns = ["theology/sacraments-at-a-glance", "theology/es-us/sacraments-at-a-glance"]
+patterns = ["theology/sacraments-at-a-glance"]
 profile = "guidance/theology/sacramental-reference.md"
 catalog = "library/faith.md"
 required_roles = ["sacrament-matrix", "sacrament-lexicon", "sacrament-summaries", "initiation-table"]
@@ -283,7 +283,7 @@ requirements = ["Exactly imported matrix, lexicon, seven canonical summaries, in
 
 [[types]]
 kind = "sacraments"
-patterns = ["theology/sacraments", "theology/es-us/sacraments"]
+patterns = ["theology/sacraments"]
 profile = "guidance/theology/sacramental-reference.md"
 catalog = "library/faith.md"
 required_roles = ["scope", "source-audit", "sacrament-matrix", "sacrament-summaries", "initiation-table"]

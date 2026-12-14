@@ -225,10 +225,10 @@
 % The fixed words of the revision stamp and the rights colophon, in the
 % site's default language. A publication in another language selects that
 % language's words with \TriptychSetLanguage{<tag>}, which its
-% common/propers-language-<tag>.tex calls. The revision label keeps the
-% phrase `Last revised (UTC):' in every language, because the rendered-PDF
-% revision check (tools/check-generation-metadata) finds the derived stamp by
-% that phrase.
+% common/language-<tag>.tex or common/propers-language-<tag>.tex calls. The
+% revision label keeps the phrase `Last revised (UTC):' in every language,
+% because the rendered-PDF revision check (tools/check-generation-metadata)
+% finds the derived stamp by that phrase.
 \newcommand{\TriptychRevisedLabel}{Last revised (UTC):}
 \newcommand{\TriptychRightsNoticeText}{%
   \textbf{Reuse and rights.} To the extent Triptych holds the rights,
@@ -286,9 +286,23 @@
 }
 \AtEndDocument{\TriptychRightsNotice}
 
+% Fixed table heads for shared preamble tables, one macro each, so a
+% publication language's file (common/language-<tag>.tex, loaded after this
+% preamble) restates the words without restating a table.
+\newcommand{\tptlabelproper}{Proper}
+\newcommand{\tptlabelmissaltext}{1962 Missal text / reference}
+\newcommand{\tptlabelscripturalaxis}{Scriptural axis}
+\newcommand{\tptlabelconnection}{Connection}
+\providecommand{\tptlabelsense}{Sense}
+\providecommand{\tptlabelsynthesis}{Synthesis}
+\newcommand{\tptlabelthread}{Thread}
+\newcommand{\tptlabelwitness}{Witness}
+\newcommand{\tptlabeltextstatus}{Text / source status}
+\newcommand{\tptlabelinterpretivecontribution}{Interpretive contribution}
+
 \newenvironment{properstable}
 {\footnotesize\begin{longtable}{>{\raggedright\arraybackslash}p{0.15\linewidth}>{\raggedright\arraybackslash}p{0.25\linewidth}>{\raggedright\arraybackslash}p{0.18\linewidth}>{\raggedright\arraybackslash}p{0.34\linewidth}}
-\textbf{Proper} & \textbf{1962 Missal text / reference} & \textbf{Scriptural axis} & \textbf{Connection}\\
+\textbf{\tptlabelproper} & \textbf{\tptlabelmissaltext} & \textbf{\tptlabelscripturalaxis} & \textbf{\tptlabelconnection}\\
 \midrule
 \endhead}
 {\bottomrule\end{longtable}}
@@ -297,14 +311,14 @@
 {\vspace{-0.35em}\begingroup\footnotesize\renewcommand{\arraystretch}{1.10}%
 \noindent\hspace*{\dimexpr0.04\linewidth-4\tabcolsep\relax}%
 \begin{tabular}{>{\bfseries\raggedright\arraybackslash}p{0.15\linewidth}>{\raggedright\arraybackslash}p{\dimexpr0.77\linewidth+4\tabcolsep\relax}}
-\textbf{Sense} & \textbf{Synthesis}\\
+\textbf{\tptlabelsense} & \textbf{\tptlabelsynthesis}\\
 \midrule}
 {\bottomrule\end{tabular}\par\endgroup}
 
 \newenvironment{connectionstable}
 {\small\begin{longtable}{>{\bfseries\raggedright\arraybackslash}p{0.18\linewidth}>{\raggedright\arraybackslash}p{0.74\linewidth}}
 \toprule
-\textbf{Thread} & \textbf{Synthesis}\\
+\textbf{\tptlabelthread} & \textbf{\tptlabelsynthesis}\\
 \midrule
 \endhead}
 {\bottomrule\end{longtable}}
@@ -312,7 +326,7 @@
 \newenvironment{witnessstable}
 {\small\begin{longtable}{>{\raggedright\arraybackslash}p{0.2\linewidth}>{\raggedright\arraybackslash}p{0.34\linewidth}>{\raggedright\arraybackslash}p{0.38\linewidth}}
 \toprule
-\textbf{Witness} & \textbf{Text / source status} & \textbf{Interpretive contribution}\\
+\textbf{\tptlabelwitness} & \textbf{\tptlabeltextstatus} & \textbf{\tptlabelinterpretivecontribution}\\
 \midrule
 \endhead}
 {\bottomrule\end{longtable}}

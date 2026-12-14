@@ -17,6 +17,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
+import _document_schema as schema  # noqa: E402
+import _native_print as native  # noqa: E402
 import _publication_reader as reader  # noqa: E402
 import _site_chrome as chrome  # noqa: E402
 import _site_languages as languages  # noqa: E402
@@ -26,6 +28,10 @@ ES_LEAF = ("liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-
            "propers/temporal/pc-s01-first-sunday-of-advent-year-b")
 EN_LEAF = ("liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/"
            "propers/temporal/pc-s01-first-sunday-of-advent-year-b")
+ES_THEOLOGY_LEAF = "theology/es-us/sacraments"
+EN_THEOLOGY_LEAF = "theology/sacraments"
+ES_1962_LEAF = "liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent"
+EN_1962_LEAF = "liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent"
 
 
 def english_chrome_sources(root: Path = ROOT) -> list[str]:
@@ -76,16 +82,135 @@ class RecordTest(unittest.TestCase):
     def test_a_language_marker_keeps_the_unqualified_english_identity(self):
         for base, work in (
             ("liturgy/roman-rite/1962", "propers/temporal/01-first-sunday-of-advent-homily"),
+            ("liturgy/roman-rite/1962", "propers/ritual/m01-nuptial-mass"),
             ("liturgy/roman-rite/1962", "seasons/christmas"),
             ("theology", "sacraments-at-a-glance"),
         ):
             english, spanish = f"{base}/{work}", f"{base}/es-us/{work}"
+            self.assertEqual(languages.edition_locale(spanish), "es-us")
             self.assertEqual(languages.publication_language(spanish), "es-US")
+            self.assertEqual(languages.publication_language(f"/{spanish}/"), "es-US")
             self.assertEqual(languages.counterpart(english, "es-US"), spanish)
             self.assertEqual(languages.counterpart(spanish, "en-US"), english)
+            self.assertEqual(languages.counterpart(spanish, "es-US"), spanish)
             self.assertEqual(languages.collection_identity(spanish), english)
+            self.assertEqual(languages.collection_identity(f"/{spanish}/"), english)
+        self.assertEqual(chrome.catalog_page(ES_THEOLOGY_LEAF, "library/faith.md"), "es/library/faith.md")
+        self.assertEqual(chrome.catalog_page(ES_1962_LEAF, "library/traditional-latin-mass.md"),
+                         "es/library/traditional-latin-mass.md")
         self.assertEqual(languages.publication_language("articles/faith/es-us/example"), "en-US")
+        self.assertIsNone(languages.counterpart("articles/faith/example", "es-US"))
         self.assertEqual(languages.collection_identity(ES_LEAF), ES_LEAF)
+        with self.assertRaises(KeyError):
+            languages.counterpart(EN_THEOLOGY_LEAF, "xx-XX")
+
+    def test_double_marked_and_stray_site_prefix_identities_are_refused(self):
+        for bad in (
+            "es/theology/sacraments",
+            "es/theology/es-us/sacraments",
+            "es/" + ES_LEAF,
+            "theology/es-us/es-us/sacraments",
+            "theology/es-us/sub/es-us/sacraments",
+            "liturgy/roman-rite/1962/es-us/" + ES_LEAF,
+        ):
+            with self.subTest(identity=bad):
+                for fn in (languages.edition_locale, languages.publication_language, languages.collection_identity):
+                    with self.assertRaises(ValueError):
+                        fn(bad)
+                with self.assertRaises(ValueError):
+                    languages.counterpart(bad, "en-US")
+
+    def test_document_schema_classifies_all_unqualified_spanish_genres_and_owners(self):
+        for leaf, expected_kind in (
+            ("liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent", "proper-1962"),
+            ("liturgy/roman-rite/1962/es-us/propers/ritual/m01-nuptial-mass", "proper-1962"),
+            ("liturgy/roman-rite/1962/es-us/seasons/advent", "seasonal-handbook-1962"),
+            ("liturgy/roman-rite/1962/es-us/ordinary/00-ordinary-of-the-mass", "mass-ordinary"),
+            ("liturgy/roman-rite/1962/es-us/reference/assembling-the-mass", "assembly-reference"),
+            ("theology/es-us/sacraments", "sacraments"),
+            ("theology/es-us/sacraments-at-a-glance", "sacraments-summary"),
+            ("theology/es-us/virtues", "virtues"),
+        ):
+            with self.subTest(leaf=leaf):
+                self.assertEqual(schema.classify(ROOT, ROOT / "src/gpt" / leaf), expected_kind)
+        self.assertEqual(
+            schema._owner(ROOT, "gpt", "theology/es-us/sacraments-at-a-glance"),
+            ROOT / "src/gpt/theology/es-us/sacraments",
+        )
+        self.assertEqual(
+            schema._owner(ROOT, "gpt", "theology/foo/sacraments-at-a-glance"),
+            ROOT / "src/gpt/theology/foo/sacraments-at-a-glance",
+        )
+        with self.assertRaises(schema.SchemaError):
+            schema.classify(ROOT, ROOT / "src/gpt/es/theology/sacraments")
+
+    def test_three_language_counterpart_equivalence_group(self):
+        temporary = Path(tempfile.mkdtemp())
+        self.addCleanup(shutil.rmtree, temporary)
+        (temporary / "release").mkdir()
+        (temporary / languages.RECORD).write_text("""
+schema_version = 1
+record_type = "site-languages"
+
+[[languages]]
+tag = "en-US"
+name = "English"
+default = true
+prefix = ""
+
+[[languages]]
+tag = "es-US"
+name = "Español"
+default = false
+prefix = "es/"
+
+[[languages]]
+tag = "fr-FR"
+name = "Français"
+default = false
+prefix = "fr/"
+
+[[edition_locales]]
+id = "roman-missal-en-us"
+language = "en-US"
+
+[[edition_locales]]
+id = "misal-romano-es-us"
+language = "es-US"
+counterpart = "roman-missal-en-us"
+
+[[edition_locales]]
+id = "missel-romain-fr-fr"
+language = "fr-FR"
+counterpart = "roman-missal-en-us"
+
+[[edition_locales]]
+id = "es-us"
+language = "es-US"
+unqualified_collections = ["liturgy/roman-rite/1962", "theology"]
+
+[[edition_locales]]
+id = "fr-fr"
+language = "fr-FR"
+unqualified_collections = ["liturgy/roman-rite/1962", "theology"]
+""", encoding="utf-8")
+        en_p = "liturgy/roman-rite/postconciliar/roman-missal-en-us/propers/temporal/advent-1"
+        es_p = "liturgy/roman-rite/postconciliar/misal-romano-es-us/propers/temporal/advent-1"
+        fr_p = "liturgy/roman-rite/postconciliar/missel-romain-fr-fr/propers/temporal/advent-1"
+        self.assertEqual(languages.counterpart(es_p, "fr-FR", temporary), fr_p)
+        self.assertEqual(languages.counterpart(fr_p, "es-US", temporary), es_p)
+        self.assertEqual(languages.counterpart(en_p, "fr-FR", temporary), fr_p)
+        self.assertEqual(languages.counterpart(fr_p, "en-US", temporary), en_p)
+        self.assertEqual(languages.counterpart("theology/es-us/sacraments", "fr-FR", temporary),
+                         "theology/fr-fr/sacraments")
+        self.assertEqual(languages.counterpart("theology/fr-fr/sacraments", "es-US", temporary),
+                         "theology/es-us/sacraments")
+        self.assertEqual(languages.counterpart("theology/fr-fr/sacraments", "en-US", temporary),
+                         "theology/sacraments")
+        self.assertEqual(languages.counterpart("liturgy/roman-rite/1962/es-us/seasons/advent", "fr-FR", temporary),
+                         "liturgy/roman-rite/1962/fr-fr/seasons/advent")
+        with self.assertRaises(ValueError):
+            languages.publication_language("theology/es-us/fr-fr/sacraments", temporary)
 
 
 class RecordValidationTest(unittest.TestCase):
@@ -127,6 +252,28 @@ class RecordValidationTest(unittest.TestCase):
         root = self.record(lambda text: text.replace('language_name = "Español"', 'language_name = "Spanish"'))
         with self.assertRaisesRegex(ValueError, "language_name"):
             chrome.load(root)
+
+    def test_overlapping_and_duplicate_unqualified_collections_are_refused(self):
+        root = self.record(lambda text: text.replace(
+            'unqualified_collections = ["liturgy/roman-rite/1962", "theology"]',
+            'unqualified_collections = ["theology", "theology/sacraments"]',
+        ))
+        with self.assertRaisesRegex(ValueError, "overlapping unqualified collection"):
+            languages.load(root)
+        root2 = self.record(lambda text: text.replace(
+            'unqualified_collections = ["liturgy/roman-rite/1962", "theology"]',
+            'unqualified_collections = ["liturgy/roman-rite/1962", "theology"]\n\n'
+            '[[edition_locales]]\nid = "es-us-dup"\nlanguage = "es-US"\n'
+            'unqualified_collections = ["theology"]',
+        ))
+        with self.assertRaisesRegex(ValueError, "overlapping unqualified collection"):
+            languages.load(root2)
+        root3 = self.record(lambda text: text.replace(
+            'counterpart = "roman-missal-third-edition-en-us-2011"',
+            'counterpart = "es-us"',
+        ))
+        with self.assertRaisesRegex(ValueError, "unqualified-collections marker"):
+            languages.load(root3)
 
 
 class FixtureSite:
@@ -204,6 +351,49 @@ class ParityTest(unittest.TestCase):
             f"claude:{ES_LEAF}: not listed on its catalog es/library/liturgy.md",
             f"claude:{ES_LEAF}-homily: not listed on its catalog es/library/liturgy.md",
         ])
+
+    def test_an_unlisted_prefixed_record_catalog_fails(self):
+        site = FixtureSite(self)
+        site.spanish(f"Año B: Previsto · [en inglés](../../web/claude/{EN_LEAF}.html)")
+        publications = {("claude", ES_LEAF): {"catalog": "es/library/liturgy.md"}}
+        errors = site.errors(publications)
+        self.assertEqual(len(errors), 1)
+        self.assertIn("not listed on its catalog es/library/liturgy.md", errors[0])
+
+    def test_all_three_outputs_of_a_spanish_proper_are_checked_individually(self):
+        site = FixtureSite(self)
+        site.spanish(f"Año B: [Estudio completo](../../web/claude/{ES_LEAF}.html) · "
+                     f"[Síntesis](../../web/claude/{ES_LEAF}-synthesis.html) · "
+                     f"[Homilía](../../web/claude/{ES_LEAF}-homily.html)")
+        publications = {
+            ("claude", ES_LEAF): {"catalog": "es/library/liturgy.md"},
+            ("claude", ES_LEAF + "-synthesis"): {"catalog": "es/library/liturgy.md"},
+            ("claude", ES_LEAF + "-homily"): {"catalog": "es/library/liturgy.md"},
+        }
+        self.assertEqual(site.errors(publications), [])
+        site.spanish(f"Año B: [Estudio completo](../../web/claude/{ES_LEAF}.html)")
+        errors = site.errors(publications)
+        self.assertEqual(len(errors), 2)
+        self.assertTrue(any(ES_LEAF + "-synthesis" in error for error in errors), errors)
+        self.assertTrue(any(ES_LEAF + "-homily" in error for error in errors), errors)
+
+    def test_bare_planned_without_fallback_link_fails_when_english_links_an_edition(self):
+        site = FixtureSite(self)
+        site.spanish("Previsto")
+        errors = site.errors()
+        self.assertTrue(any("row 1, column 3" in error for error in errors), errors)
+
+    def test_wrong_relative_depth_publication_link_fails(self):
+        site = FixtureSite(self)
+        site.spanish(f"Año B: Previsto · [en inglés](../web/claude/{EN_LEAF}.html)")
+        errors = site.errors()
+        self.assertTrue(any("wrong relative depth" in error for error in errors), errors)
+
+    def test_code_span_planned_token_does_not_satisfy_planned_check(self):
+        site = FixtureSite(self)
+        site.spanish(f"Año B: `Previsto` · [en inglés](../../web/claude/{EN_LEAF}.html)")
+        errors = site.errors()
+        self.assertTrue(any("without the planned tag" in error for error in errors), errors)
 
     def test_an_unlisted_spanish_publication_fails(self):
         site = FixtureSite(self)
@@ -305,6 +495,60 @@ class ReaderStringsTest(unittest.TestCase):
         page = reader.wrap('<h2 id="a">A</h2><p>x</p>', context, f"web/claude/{EN_LEAF}.html")
         self.assertNotIn("data-reader-strings", page)
         self.assertIn("<summary>Contents</summary>", page)
+
+    def test_browse_collection_separates_languages_and_groups_spanish_collections(self):
+        records, products, routes = {}, {}, set()
+
+        def add(leaf, kind, *, provider="claude"):
+            key = (provider, leaf)
+            records[key] = ({"id": f"{provider}/{leaf}", "kind": kind}, {"id": f"{provider}/{leaf}", "role": "canonical"})
+            routes.add(f"web/{provider}/{leaf}.html")
+            products[f"publication:{provider}/{leaf}"] = {"title": leaf.rsplit("/", 1)[-1]}
+
+        en_pc_ord = "liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/ordinary/00-order-of-mass"
+        en_pc_cal = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/reference/liturgical-calendar"
+        es_pc_ord = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/ordinary/00-order-of-mass"
+        es_pc_cal = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/reference/liturgical-calendar"
+        add(en_pc_ord, "mass-ordinary")
+        add(en_pc_cal, "calendar-reference")
+        add(es_pc_ord, "mass-ordinary")
+        add(es_pc_cal, "calendar-reference")
+
+        en_1962_ord = "liturgy/roman-rite/1962/ordinary/00-ordinary-of-the-mass"
+        es_1962_ord = "liturgy/roman-rite/1962/es-us/ordinary/00-ordinary-of-the-mass"
+        es_1962_cal = "liturgy/roman-rite/1962/es-us/reference/liturgical-calendar"
+        add(en_1962_ord, "mass-ordinary")
+        add(es_1962_ord, "mass-ordinary")
+        add(es_1962_cal, "calendar-reference")
+
+        es_1962_p1 = "liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent"
+        es_1962_p2 = "liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent"
+        en_1962_p1 = "liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent"
+        add(es_1962_p1, "proper-1962")
+        add(es_1962_p2, "proper-1962")
+        add(en_1962_p1, "proper-1962")
+
+        for slug in ("lent", "christmas", "advent", "ordinary-time"):
+            add(f"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/{slug}",
+                "seasonal-handbook-postconciliar")
+
+        ctxs = reader.contexts(records, set(records), products, routes)
+        self.assertEqual([row["owner"] for row in ctxs[("claude", en_pc_ord)]["choices"]],
+                         [f"claude/{en_pc_ord}", f"claude/{en_pc_cal}"])
+        self.assertEqual([row["owner"] for row in ctxs[("claude", es_pc_ord)]["choices"]],
+                         [f"claude/{es_pc_ord}", f"claude/{es_pc_cal}"])
+        self.assertEqual([row["owner"] for row in ctxs[("claude", en_1962_ord)]["choices"]],
+                         [f"claude/{en_1962_ord}"])
+        self.assertEqual([row["owner"] for row in ctxs[("claude", es_1962_ord)]["choices"]],
+                         [f"claude/{es_1962_ord}", f"claude/{es_1962_cal}"])
+        self.assertEqual([row["owner"] for row in ctxs[("claude", es_1962_p1)]["choices"]],
+                         [f"claude/{es_1962_p1}", f"claude/{es_1962_p2}"])
+        self.assertEqual(
+            [row["owner"].rsplit("/", 1)[-1] for row in ctxs[(
+                "claude", "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/advent"
+            )]["choices"]],
+            ["advent", "christmas", "ordinary-time", "lent"],
+        )
 
 
 class PublisherTest(unittest.TestCase):
@@ -437,6 +681,294 @@ class PublisherTest(unittest.TestCase):
         self.assertEqual(trail, (("Biblioteca", "es/index.html"), ("Liturgia", "es/library/liturgy.html")))
         english = self.tool.breadcrumb_trail("library/novus-ordo-liturgy.md", "library/novus-ordo-liturgy.html")
         self.assertEqual(english, (("Library", "index.html"), ("Liturgy", "library/liturgy.html")))
+
+    def test_unqualified_collection_spanish_switch_and_breadcrumbs(self):
+        en_route = f"web/claude/{EN_THEOLOGY_LEAF}.html"
+        es_route = f"web/claude/{ES_THEOLOGY_LEAF}.html"
+        planned = self.switch(f"web/claude/{EN_THEOLOGY_LEAF}.md", en_route, self.contexts(EN_THEOLOGY_LEAF))
+        self.assertIn('es/library/faith.html" hreflang="es-US"', planned)
+        self.assertIn('<span class="planned-tag">Previsto', planned)
+        installed = self.switch(f"web/claude/{EN_THEOLOGY_LEAF}.md", en_route,
+                                self.contexts(EN_THEOLOGY_LEAF, ES_THEOLOGY_LEAF))
+        self.assertIn('href="es-us/sacraments.html" hreflang="es-US"', installed)
+        self.assertNotIn("planned-tag", installed)
+        reverse = self.switch(f"web/claude/{ES_THEOLOGY_LEAF}.md", es_route,
+                              self.contexts(EN_THEOLOGY_LEAF, ES_THEOLOGY_LEAF))
+        self.assertIn('aria-current="true">Español</a>', reverse)
+        self.assertIn('href="../sacraments.html" hreflang="en-US"', reverse)
+        self.assertEqual(self.tool.page_language("", es_route), "es-US")
+        self.assertEqual(
+            self.tool.breadcrumb_trail(f"web/claude/{ES_1962_LEAF}.md", f"web/claude/{ES_1962_LEAF}.html"),
+            (("Biblioteca", "es/index.html"), ("El rito romano de 1962", "es/library/traditional-latin-mass.html")),
+        )
+
+    def test_depth_two_links_in_spanish_catalogs_are_discovered_and_filtered(self):
+        line = (f"| **Primer Domingo** | Previsto · [en inglés](../../web/claude/{EN_LEAF}.html) | "
+                f"[Estudio](../../web/claude/{ES_LEAF}.html) · "
+                f"[Imprimir](../../print/claude/{ES_THEOLOGY_LEAF}.html) |")
+        self.assertEqual(
+            self.tool.source_catalog_ids(line),
+            [("claude", EN_LEAF), ("claude", ES_LEAF), ("claude", ES_THEOLOGY_LEAF)],
+        )
+        self.assertEqual(
+            self.tool.PDF_LINK_RE.findall(f"[PDF](../../pdf/claude/{ES_THEOLOGY_LEAF}.pdf)"),
+            [("claude", ES_THEOLOGY_LEAF)],
+        )
+        self.assertEqual(
+            self.tool.WEB_LINK_RE.findall(f"[Leer](../../web/claude/{ES_THEOLOGY_LEAF}.html)"),
+            [("claude", ES_THEOLOGY_LEAF)],
+        )
+
+        # catalog_occurrences() sees depth-2 links on es/library/*.md for own-language editions only.
+        from unittest import mock
+        temporary = Path(tempfile.mkdtemp())
+        self.addCleanup(shutil.rmtree, temporary)
+        (temporary / "library").mkdir()
+        (temporary / "es/library").mkdir(parents=True)
+        (temporary / "library/faith.md").write_text(
+            f"# Faith\n\n| W | C |\n| --- | --- |\n| S | [Read](../web/claude/{EN_THEOLOGY_LEAF}.html) |\n",
+            encoding="utf-8",
+        )
+        (temporary / "es/library/faith.md").write_text(
+            f"# Fe {{#faith}}\n\n| W | C |\n| --- | --- |\n"
+            f"| S | [Leer](../../web/claude/{ES_THEOLOGY_LEAF}.html) · "
+            f"Previsto · [en inglés](../../web/claude/{EN_THEOLOGY_LEAF}.html) |\n",
+            encoding="utf-8",
+        )
+        with mock.patch.object(self.tool, "ROOT", temporary):
+            occurrences, _, _, _, _ = self.tool.catalog_occurrences("gpt", ["gpt", "claude"])
+        self.assertEqual(occurrences[("claude", EN_THEOLOGY_LEAF)], ["library/faith.md"])
+        self.assertEqual(occurrences[("claude", ES_THEOLOGY_LEAF)], ["es/library/faith.md"])
+
+        # filter_catalog() handles depth-2 links and collapses adjacent Previsto tokens.
+        catalog = (
+            "# Fe {#faith}\n\n"
+            "[Volver a la biblioteca](../README.md)\n\n"
+            "| Obra | ChatGPT | Claude |\n"
+            "| --- | --- | --- |\n"
+            f"| **A** | Previsto · [Tratado](../../pdf/gpt/{EN_THEOLOGY_LEAF}.pdf) · "
+            f"Previsto · [en inglés](../../web/gpt/{EN_THEOLOGY_LEAF}.html) | "
+            f"[Leer](../../web/claude/{ES_THEOLOGY_LEAF}.html) |\n"
+            f"| **B** | Previsto · [en inglés](../../web/gpt/held.html) | — |\n"
+        )
+        filtered = self.tool.filter_catalog("es/library/faith.md", catalog, {("claude", ES_THEOLOGY_LEAF)})
+        self.assertNotIn("**B**", filtered)
+        self.assertIn("| **A** | Previsto |", filtered)
+        self.assertNotIn("Previsto · Previsto", filtered)
+        empty = self.tool.filter_catalog("es/library/faith.md", catalog, set())
+        self.assertIn(chrome.strings("es-US")["empty_shelf"], empty)
+
+    def test_collapse_catalogue_cell_strips_orphaned_planned_tokens(self):
+        from unittest import mock
+        dup = self.tool.CATALOGUE_DUPLICATE
+        self.assertEqual(
+            self.tool.collapse_catalogue_cell(f"Previsto · [Título](a.html) · Previsto · {dup}", "es-US"),
+            "Previsto · [Título](a.html)",
+        )
+        self.assertEqual(
+            self.tool.collapse_catalogue_cell(
+                f"Previsto · [Tratado](a.html) · Previsto · {dup} · Previsto · [En síntesis](b.html)", "es-US"
+            ),
+            "Previsto · [Tratado](a.html) · Previsto · [En síntesis](b.html)",
+        )
+        self.assertEqual(
+            self.tool.collapse_catalogue_cell("Previsto · Previsto", "es-US"),
+            "Previsto",
+        )
+        row = (
+            f"| **La muerte** | Previsto · [Título](../../web/gpt/{EN_THEOLOGY_LEAF}.html) · "
+            f"Previsto · [en inglés](../../pdf/gpt/{EN_THEOLOGY_LEAF}.pdf) |"
+        )
+        with mock.patch.object(
+            self.tool, "source_to_output", return_value=f"../../web/gpt/{EN_THEOLOGY_LEAF}.html"
+        ):
+            rewritten = self.tool.rewrite_links(
+                "es/library/faith.md", "es/library/faith.html", row, {("gpt", EN_THEOLOGY_LEAF)}
+            )
+        self.assertEqual(
+            rewritten,
+            f"| **La muerte** | Previsto · [Título](../../web/gpt/{EN_THEOLOGY_LEAF}.html) |",
+        )
+
+    def test_social_description_uses_language_fallback_and_strips_planned_notes(self):
+        marked = self.tool.mark_planned_tags(
+            "<p>Previsto · <a href='../../encyclicals/'>Encíclicas papales</a> "
+            "incluye resúmenes generados con IA y ediciones históricas en latín y en inglés.</p>",
+            "es-US",
+        )
+        description = self.tool.social_description(marked, "", tag="es-US")
+        self.assertNotIn("aún no disponible", description)
+        self.assertNotIn("Previsto", description)
+        self.assertTrue(description.startswith("Encíclicas papales incluye"))
+        self.assertEqual(
+            self.tool.social_description('<p class="lede">Cargando…</p>', "", tag="es-US"),
+            chrome.strings("es-US")["site_description"],
+        )
+
+    def test_social_meta_emits_og_locale_and_layout_emits_reciprocal_hreflang(self):
+        from unittest import mock
+        en_social = self.tool.social_meta("index.html", "Triptych", "Desc")
+        es_social = self.tool.social_meta("es/index.html", "Triptych", "Desc")
+        self.assertIn('<meta property="og:locale" content="en_US">', en_social)
+        self.assertIn('<meta property="og:locale" content="es_US">', es_social)
+
+        en_page = self.tool.wrap_in_layout(
+            "library/faith.md", "library/faith.html", "page-shell page-catalog",
+            "Faith", "", "<p>Faith catalog description long enough for social card testing here.</p>",
+            False, {},
+        )
+        es_page = self.tool.wrap_in_layout(
+            "es/library/faith.md", "es/library/faith.html", "page-shell page-catalog",
+            "Fe", "", "<p>Descripción del catálogo de fe suficientemente larga para las pruebas sociales.</p>",
+            False, {},
+        )
+        for page in (en_page, es_page):
+            self.assertIn('<link rel="alternate" hreflang="en-US" href="https://mystago.gy/library/faith.html">', page)
+            self.assertIn('<link rel="alternate" hreflang="es-US" href="https://mystago.gy/es/library/faith.html">', page)
+            self.assertIn('<link rel="alternate" hreflang="x-default" href="https://mystago.gy/library/faith.html">', page)
+
+        preview_page = self.tool.wrap_in_layout(
+            "library/faith.md", "library/faith.html", "page-shell page-catalog",
+            "Faith", "", "<p>Preview copy.</p>", True, {},
+        )
+        self.assertNotIn('rel="alternate"', preview_page)
+        self.assertNotIn(self.tool.SITE_ORIGIN, preview_page)
+
+        with mock.patch.object(self.tool, "publication_reader_contexts",
+                               return_value=self.contexts(EN_THEOLOGY_LEAF, ES_THEOLOGY_LEAF)), \
+                mock.patch.object(self.tool, "_reader_providers", return_value={"gpt", "claude", "gemini"}):
+            en_alt = self.tool.language_alternates(
+                f"web/claude/{EN_THEOLOGY_LEAF}.md", f"web/claude/{EN_THEOLOGY_LEAF}.html", "en-US", ()
+            )
+            es_alt = self.tool.language_alternates(
+                f"web/claude/{ES_THEOLOGY_LEAF}.md", f"web/claude/{ES_THEOLOGY_LEAF}.html", "es-US", ()
+            )
+            print_alt = self.tool.language_alternates(
+                f"print/claude/{EN_THEOLOGY_LEAF}.html", f"print/claude/{EN_THEOLOGY_LEAF}.html", "en-US", ()
+            )
+        self.assertEqual(en_alt, es_alt)
+        self.assertIn(f'hreflang="es-US" href="https://mystago.gy/web/claude/{ES_THEOLOGY_LEAF}.html"', en_alt)
+        self.assertIn(f'hreflang="x-default" href="https://mystago.gy/web/claude/{EN_THEOLOGY_LEAF}.html"', en_alt)
+        self.assertEqual(print_alt, "")
+
+    def test_catalogue_document_link_discloses_pdf_on_cross_language_print_only_links(self):
+        direct = self.tool.catalogue_document_link(
+            "en inglés",
+            f"../../pdf/gpt/{EN_THEOLOGY_LEAF}.pdf",
+            f"../../print/gpt/{EN_THEOLOGY_LEAF}.html?print=1",
+            "es-US",
+        )
+        self.assertEqual(
+            direct,
+            f'[en inglés<span class="catalogue-format"> PDF</span>](../../print/gpt/{EN_THEOLOGY_LEAF}.html?print=1)',
+        )
+        print_view = self.tool.catalogue_document_link(
+            "Guía",
+            f"../../pdf/gpt/{EN_THEOLOGY_LEAF}.pdf",
+            f"../../print/gpt/{EN_THEOLOGY_LEAF}.html",
+            "es-US",
+        )
+        self.assertEqual(
+            print_view,
+            f'[Guía<span class="catalogue-format"> edición impresa</span>](../../print/gpt/{EN_THEOLOGY_LEAF}.html)',
+        )
+        web = self.tool.catalogue_document_link(
+            "en inglés",
+            f"../../web/gpt/{EN_THEOLOGY_LEAF}.html",
+            f"../../web/gpt/{EN_THEOLOGY_LEAF}.html",
+            "es-US",
+        )
+        self.assertEqual(web, f"[en inglés](../../web/gpt/{EN_THEOLOGY_LEAF}.html)")
+
+    def test_native_print_spanish_landing_and_download_names(self):
+        identity = f"publication:claude/{ES_LEAF}"
+        row = {"id": identity, "output_id": identity, "document": identity, "edition": "main",
+               "title": "Primer Domingo de Adviento"}
+        ctx = {"documents": {identity: row}, "source_revision": "a" * 40, "endpoint": "", "archives": {}}
+        page = native.landing(identity, f"print/claude/{ES_LEAF}.html", ctx,
+                              label="Claude edition · Estudio completo", lang="en-US")
+        self.assertIn('<article class="native-print-landing" lang="en-US" data-print-edition=', page["html"])
+        self.assertIn("Claude edition · Estudio completo", page["html"])
+        self.assertIn(
+            ">Generar PDF</a>",
+            native.reader_action(f"web/claude/{ES_LEAF}.html", f"print/claude/{ES_LEAF}.html", "Generar PDF"),
+        )
+        self.assertEqual(
+            native.download_name(f"publication:claude/{ES_LEAF}", row),
+            "pc-s01-first-sunday-of-advent-year-b-claude-es-us.pdf",
+        )
+        self.assertEqual(
+            native.download_name(f"publication:claude/{ES_LEAF}-homily", row),
+            "pc-s01-first-sunday-of-advent-year-b-homily-claude-es-us.pdf",
+        )
+        self.assertEqual(
+            native.download_name(f"publication:claude/{EN_LEAF}", row),
+            "pc-s01-first-sunday-of-advent-year-b-claude.pdf",
+        )
+        self.assertEqual(
+            native.download_name(f"publication:claude/{ES_THEOLOGY_LEAF}", row),
+            "sacraments-claude-es-us.pdf",
+        )
+        self.assertEqual(
+            native.download_name(f"publication:claude/{ES_1962_LEAF}", row),
+            "1962-01-first-sunday-of-advent-claude-es-us.pdf",
+        )
+        from unittest import mock
+        route = f"web/claude/{ES_THEOLOGY_LEAF}.html"
+        print_route = f"print/claude/{ES_THEOLOGY_LEAF}.html"
+        with mock.patch.object(self.tool, "native_print_pages", return_value={"readers": {route: print_route}}), \
+                mock.patch.object(self.tool, "publication_reader_shell", side_effect=lambda c, *a, **k: (c, "", "")), \
+                mock.patch.object(self.tool, "publication_reader_contexts", return_value={}), \
+                mock.patch.object(self.tool, "_reader_providers", return_value={"gpt", "claude", "gemini"}):
+            rendered = self.tool.render_page(
+                f"web/claude/{ES_THEOLOGY_LEAF}.md", "# Los siete sacramentos\n\nTexto.\n", route, False, {}
+            )
+        self.assertIn(">Generar PDF</a>", rendered)
+        self.assertNotIn(">Generate PDF</a>", rendered)
+
+    def test_site_css_and_catalogue_navigation_support_spanish_ui(self):
+        css = (ROOT / "release/public-alpha/assets/site.css").read_text(encoding="utf-8")
+        self.assertIn(".site-header nav { display: flex; align-items: center;", css)
+        self.assertIn("z-index: 60;", css)
+        self.assertIn("font-size: max(0.75rem, 0.75em);", css)
+        self.assertIn(':root:lang(es) .page-shell.reading .toc::before { content: "Contenido"; }', css)
+        self.assertIn(".language-switch > summary { border-color: ButtonText; }", css)
+        js = (ROOT / "src/web/browser/shared/catalogue-navigation.js").read_text(encoding="utf-8")
+        self.assertIn("new URL('es/', siteRoot)", js)
+        self.assertIn("new URL('es/library/', siteRoot)", js)
+
+    def test_document_library_preserves_rite_shelf_anchors_for_spanish_catalogs(self):
+        import importlib.machinery
+        import importlib.util
+        loader = importlib.machinery.SourceFileLoader("triptych_document_library_test",
+                                                      str(ROOT / "tools/document-library"))
+        spec = importlib.util.spec_from_loader(loader.name, loader)
+        doc_lib = importlib.util.module_from_spec(spec)
+        sys.modules[spec.name] = doc_lib
+        spec.loader.exec_module(doc_lib)
+        self.assertEqual(
+            doc_lib.catalog_page_href("es/library/novus-ordo-liturgy.md", "proper-postconciliar", ES_LEAF),
+            "es/library/novus-ordo-liturgy.html#sunday-propers-calendar",
+        )
+        self.assertEqual(
+            doc_lib.catalog_page_href("es/library/novus-ordo-liturgy.md", "seasonal-handbook-postconciliar", ES_LEAF),
+            "es/library/novus-ordo-liturgy.html#seasonal-handbooks",
+        )
+        self.assertEqual(
+            doc_lib.catalog_page_href("es/library/traditional-latin-mass.md", "proper-1962", ES_1962_LEAF),
+            "es/library/traditional-latin-mass.html#sunday-propers-calendar",
+        )
+        self.assertEqual(
+            doc_lib.catalog_page_href(
+                "es/library/traditional-latin-mass.md", "proper-1962",
+                "liturgy/roman-rite/1962/es-us/propers/ritual/nuptial-mass",
+            ),
+            "es/library/traditional-latin-mass.html#other-masses",
+        )
+        self.assertEqual(
+            doc_lib.catalog_page_href("es/library/faith.md", "sacraments", ES_THEOLOGY_LEAF),
+            "es/library/faith.html",
+        )
 
 
 def load_web_edition():

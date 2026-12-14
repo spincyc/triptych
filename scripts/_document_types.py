@@ -54,7 +54,7 @@ Template language (line oriented; everything else is copied verbatim):
                         language, lower-cased (``es-us``), when it is not the
                         site's default language, and empty when it is
                         (``release/site-languages.toml`` decides from the
-                        identity's edition-locale), so ``%@ if language``
+                        identity), so ``%@ if language``
                         keeps a language's lines out of every default-language
                         entrypoint
 
@@ -896,9 +896,11 @@ class Assembly:
             return set()
         paths = {leaf / PUBLICATION, *decl.type.path.rglob("*.tex"),
                  decl.type.path / TYPE_MANIFEST}
-        software = self.root / "scripts/_document_types.py"
-        if software.is_file():
-            paths.add(software)
+        for name in ("scripts/_document_types.py", "scripts/_site_languages.py",
+                     "release/site-languages.toml"):
+            candidate = self.root / name
+            if candidate.is_file():
+                paths.add(candidate)
         if (leaf / COMPONENTS).is_file():
             paths.add(leaf / COMPONENTS)
         projections = self.projections if self.projections is not None else discover_projections()
@@ -997,7 +999,9 @@ class Assembly:
                 dependency for dependency in self.dependencies(leaf)
                 if not dependency.is_relative_to(decl.type.path)
                 and dependency not in {leaf / PUBLICATION, leaf / COMPONENTS,
-                                       self.root / "scripts/_document_types.py"}
+                                       self.root / "scripts/_document_types.py",
+                                       self.root / "scripts/_site_languages.py",
+                                       self.root / "release/site-languages.toml"}
                 and dependency.relative_to(self.root).parts[0] in {"src", "scripts"})
             self._content_dependencies[leaf] = held
         return set(held)

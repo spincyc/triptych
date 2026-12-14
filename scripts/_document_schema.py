@@ -276,11 +276,23 @@ def _identity(root: Path, leaf_dir: Path) -> tuple[str, str]:
     return _id(relative)
 
 
+def _language_table_root(root: Path) -> Path:
+    import _site_languages
+
+    return root if (Path(root) / _site_languages.RECORD).is_file() else _site_languages.ROOT
+
+
 def classify(root: Path, leaf_dir: Path) -> str:
+    import _site_languages
+
     root = Path(root).resolve()
     _, leaf = _identity(root, Path(leaf_dir))
+    try:
+        unqualified = _site_languages.collection_identity(leaf, _language_table_root(root))
+    except ValueError as exc:
+        raise SchemaError(str(exc)) from exc
     for item in registry(root)["types"]:
-        if any(fnmatch.fnmatchcase(leaf, pattern) for pattern in item["patterns"]):
+        if any(fnmatch.fnmatchcase(unqualified, pattern) for pattern in item["patterns"]):
             return item["kind"]
     raise SchemaError(f"no registered document genre for {leaf}")
 
@@ -293,14 +305,17 @@ def _definition(root: Path, kind: str) -> dict:
 
 
 def _owner(root: Path, provider: str, leaf: str) -> Path:
+    import _site_languages
+
+    unqualified = _site_languages.collection_identity(leaf, _language_table_root(root))
     base = root / "src" / provider
     for boundary in ("curriculums/ecclesiastical-latin", "/altar-server-guides", "/roman-sanctuary-dictionary"):
         position = leaf.find(boundary)
         if position >= 0:
             return base / leaf[:position + len(boundary)]
-    if leaf.startswith("theology/") and leaf.endswith("/sacraments-at-a-glance"):
+    if unqualified == "theology/sacraments-at-a-glance":
         return base / leaf.removesuffix("-at-a-glance")
-    if leaf.startswith("devotions/novenas/") and leaf.endswith("-daily-prayer"):
+    if unqualified.startswith("devotions/novenas/") and unqualified.endswith("-daily-prayer"):
         return base / leaf.removesuffix("-daily-prayer")
     return base / leaf
 
@@ -537,7 +552,7 @@ def release_catalog(root: Path, provider: str, output: str) -> str | None:
         return catalog
     import _site_languages
 
-    table = root if (Path(root) / _site_languages.RECORD).is_file() else _site_languages.ROOT
+    table = _language_table_root(root)
     tag = _site_languages.publication_language(output, table)
     return _site_languages.language(tag, table).prefix + catalog
 

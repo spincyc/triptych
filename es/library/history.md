@@ -6,7 +6,7 @@ Previsto · **[Los libros eucarísticos a lo largo de la historia](../../history
 interactiva, para todos los ritos, de los libros eucarísticos católicos, sus recensiones, los testimonios
 verificados en la lengua original y las conexiones documentadas entre tradiciones,
 acompañada de Previsto · [Origen, desarrollo y promulgación de los ritos católicos](../../docs/catholic-rites-history.md),
-de Previsto · [Plan de investigación profunda y conciliación cruzada](../../docs/catholic-rites-deep-research-plan.md)
+de Previsto · [Plan de investigación a fondo y conciliación cruzada](../../docs/catholic-rites-deep-research-plan.md)
 y del repositorio Git paralelo derivado [`spincyc/acta-missalis`](https://github.com/spincyc/acta-missalis).
 
 | Colección | Contenido |

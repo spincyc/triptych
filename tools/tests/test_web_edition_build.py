@@ -402,5 +402,25 @@ class WorkerSelectionTests(unittest.TestCase):
                          {"record": {"id": self.identity}, "dependencies": dependencies})
 
 
+class ShimLanguageOverrideTests(unittest.TestCase):
+    """Non-default language shim overrides match macros defined in scripts/web-shim.tex."""
+
+    def test_every_spanish_shim_override_targets_a_defined_web_shim_macro(self):
+        shim = (ROOT / "scripts/web-shim.tex").read_text(encoding="utf-8")
+        self.assertIn(r"\newenvironment{spanishwitness}[2]", shim)
+        overrides = DRIVER.notice_overrides("es-US")
+        self.assertTrue(DRIVER.SHIM_LANGUAGE_OVERRIDES["es-US"])
+        for name, value in DRIVER.SHIM_LANGUAGE_OVERRIDES["es-US"]:
+            self.assertIn(
+                f"\\newcommand{{\\{name}}}",
+                shim,
+                f"missing base macro \\{name} in scripts/web-shim.tex",
+            )
+            self.assertIn(f"\\renewcommand{{\\{name}}}{{{value}}}\n", overrides)
+
+    def test_site_languages_cache_is_a_declared_shared_cache(self):
+        self.assertIn("_site_languages.load", DRIVER.SHARED_CACHES)
+
+
 if __name__ == "__main__":
     unittest.main()

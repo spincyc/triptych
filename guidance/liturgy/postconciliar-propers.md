@@ -187,13 +187,22 @@ finding; a quiet substitution is a defect.
 
 ## Published text in Spanish (es-US)
 
-The maintainer's decision of 12 December 2026 (recorded with its two
+The maintainer's decision of 12 December 2026 (recorded with its
 authorizations in [the production plan](propers-production-plan.md)) opened the
-first editions in a language other than English. This section owns their
-conventions; the rest of this profile and the
-[three-document contract](propers-three-documents.md) apply unchanged. A leaf's
+first editions in a language other than English. This section owns the
+postconciliar Spanish (`es-US`) conventions and the shared Spanish quotation
+and preflight mechanics; universal Spanish prose, anti-AI-jargon, and
+anti-secular-apologetics rules live in
+[Natural, authentically Catholic Spanish prose (es-US)](../editorial.md#natural-authentically-catholic-spanish-prose-es-us),
+and 1962-specific Spanish conventions live in
+[Published text in Spanish (es-US)](roman-1962-propers.md#published-text-in-spanish-es-us).
+The rest of this profile and the
+[three-document contract](propers-three-documents.md) — including its
+full substantive depth and extent floors across web-primary and print editions
+alike — apply unchanged. A leaf's
 language is never inferred here: `release/site-languages.toml`, read through
-`scripts/_site_languages.py`, decides it from the edition-locale, and
+`scripts/_site_languages.py`, decides it from the edition-locale (or declared
+`unqualified_collections` infix), and
 `proper-study` v22 derives it into the run (`workflows/OPERATOR.md`).
 
 **The books and the assembly.** The edition-locale
@@ -242,10 +251,16 @@ controlling Spanish. No text for vocal prayer is composed or translated
 
 **Quotations.** Every quotation is from an identified Spanish witness or is
 the study's own labelled rendering from the original language, under the
-[editorial standard's rendering rule](../editorial.md#rights-quotation-and-received-prayer).
+[editorial standard's rendering rule](../editorial.md#rights-quotation-and-received-prayer)
+(never an English-mediated translation of a Father, saint, or council, and
+never omitted in favor of thin summary).
 Seek the published Spanish translation first: for magisterial texts the Holy
-See's Spanish (the *Catecismo*, the Second Vatican Council, encyclicals, the
-*Instrucción General del Misal Romano*, the *Directorio homilético*); for
+See's and USCCB's Spanish (the *Catecismo de la Iglesia Católica*, the Second
+Vatican Council, encyclicals, the *Instrucción General del Misal Romano*
+[IGMR — USCCB U.S. Spanish title, headed *Ordenación General del Misal Romano*
+(OGMR) on the Holy See's 2003 Spanish web page; see
+`src/sources/inventories/liturgical-terms-es-us-v1.toml`], the *Directorio
+homilético*); for
 the Fathers, Aquinas and other authors, an identified published Spanish
 translation that research has registered, else the study's own rendering from
 the registered Latin, Greek or Hebrew witness. `research/renderings.toml`
@@ -255,7 +270,9 @@ language, or `scripture-study-text`), and every block quotation is a
 `spanishwitness` environment naming its key. An own rendering is the study's
 Spanish: where its original addresses hearers in the plural it says
 *ustedes*, and `spanish-verb-forms` reads it. A published translation and
-Scripture keep their own forms, Torres Amat's *vosotros* included.
+Scripture keep their own forms, Torres Amat's *vosotros* included. Prefer
+Spanish or original-language primary URLs and editions for Spanish readers,
+and preserve every required third-party or CC BY-SA attribution.
 
 **Style.** These defaults are recorded for the maintainer to change: RAE
 orthography; « » quotation marks, with “ ” nested and ‘ ’ inside those;
@@ -273,14 +290,18 @@ check requires of an es-US leaf.
 **Gates and review.** The content preflights add `spanish-verb-forms`,
 `english-leakage`, `citation-format` and `quotation-sources` for a Spanish
 leaf, and the English-only screens either test the Spanish form or say that
-they do not apply. Every cold review adds native-Spanish criteria: doctrine,
-quotation integrity, U.S. Hispanic register, whether the prose sounds
-translated, *vosotros* forms, English leakage, false friends and citation
-style. A native Spanish-speaking priest reads the published pages; his
-reading is not a gate of any kind, and what he finds enters a later revision
-run. The family catalog of a Spanish leaf is `es/library/novus-ordo-liturgy.md`,
-whose cycle cell reads `Año B: [Estudio completo](…) · [Síntesis](…) ·
-[Homilía](…)`.
+they do not apply. Every cold review adds native-Spanish criteria
+([Natural, authentically Catholic Spanish prose (es-US)](../editorial.md#natural-authentically-catholic-spanish-prose-es-us)
+and `workflows/fragments/proper-study/review-es.md`): doctrine,
+authentically Catholic insider voice (zero secular-audience apologetics), zero
+Spanish AI jargon or audit/process leaks, quotation and attribution integrity,
+U.S. Hispanic register, whether the prose sounds translated, *vosotros* forms,
+English leakage, false friends, citation style, and full depth/extent parity
+across web-primary and print releases alike. A native Spanish-speaking priest
+reads the published pages; his reading is not a gate of any kind, and what he
+finds enters a later revision run. The family catalog of a Spanish leaf is
+`es/library/novus-ordo-liturgy.md`, whose cycle cell reads
+`Año B: [Estudio completo](…) · [Síntesis](…) · [Homilía](…)`.
 
 **Print.** The document type derives the publication language from the
 identity. For es-US it inputs `common/propers-language-es-us` after the shared
@@ -300,9 +321,9 @@ Spanish and says that the table rows and their evidence stay in English. The
 rows, the chronology table's heads and the evidence come from the shared
 chronology corpus, which has no Spanish labels yet.
 
-The web converter inserts and audits the same Spanish rights notice and
-bilingual revision label as the print edition. See the
-[web edition profile](../web-editions.md).
+The web edition's language-switched chrome, shared Spanish rights notice, and
+bilingual revision label follow
+[web-editions.md](../web-editions.md#publication-reading-interface).
 
 pdfLaTeX sets the Spanish under T1 and UTF-8. It does not use babel, because
 babel is not established in all three pinned toolchains, so the Spanish is

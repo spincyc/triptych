@@ -231,6 +231,15 @@ class SpanishVerbForms(SpanishLeaf, unittest.TestCase):
         self.replace("Pablo da gracias", "Si os asís a la cruz, Pablo da gracias")
         self.refused("spanish-verb-forms", "'asís'")
 
+    def test_numerals_and_plurals_in_eis_and_is_are_not_verbs(self):
+        self.replace(
+            "Pablo da gracias",
+            "Dieciséis y veintiséis rabís, israelís, rubís, esquís, maniquís, "
+            "jabalís, bisturís, marroquís, parchís y San Francisco de "
+            "Asís no son verbos. Pablo da gracias",
+        )
+        self.assertEqual(self.check("spanish-verb-forms")[0], [])
+
 
 class EnglishLeakage(SpanishLeaf, unittest.TestCase):
     def test_an_english_mass_part_name_is_refused(self):
@@ -279,6 +288,31 @@ class CitationFormat(SpanishLeaf, unittest.TestCase):
                      "(Sal 79, 2-3; los salmos se citan según la numeración "
                      "de la Vulgata)")
         self.assertEqual(self.check("citation-format")[0], [])
+
+    def test_full_spanish_book_names_with_colons_are_refused(self):
+        for bad, expected in (
+            ("Isaías 63:16-17", "'Isaías 63:16-17'"),
+            ("Marcos 13:33-37", "'Marcos 13:33-37'"),
+            ("Salmo 79:2", "'Salmo 79:2'"),
+            ("1 Corintios 1:3-9", "'1 Corintios 1:3-9'"),
+            ("Daniel 7:13", "'Daniel 7:13'"),
+        ):
+            with self.subTest(citation=bad):
+                self.write("research", STUDY.replace("Is 63, 16b-17. 19b; 64, 2b-7", bad))
+                self.refused("citation-format", expected, "colon")
+
+    def test_full_spanish_book_names_with_spanish_punctuation_pass_and_map_loci(self):
+        self.replace("(Is 63, 16b-17. 19b; 64, 2b-7)",
+                     "(Isaías 63, 16b-17. 19b; 64, 2b-7)")
+        self.replace("(Mc 13, 33-37)", "(Marcos 13, 33-37)")
+        self.replace("(Sal 79 (80), 2-3)", "(Salmo 79 (80), 2-3)")
+        self.replace("Biblia Torres Amat, Is 63, 16-17.",
+                     "Biblia Torres Amat, Isaías 63, 16-17.")
+        self.assertEqual(self.check("citation-format")[0], [])
+        self.assertEqual(self.check("references-used")[0], [])
+        self.assertIn("Is 63:16-17", ES.english_loci("Isaías 63, 16-17"))
+        self.assertIn("Mk 13:33-37", ES.english_loci("Marcos 13, 33-37"))
+        self.assertIn("Ps 79:2 (80)", ES.english_loci("Salmo 79 (80), 2"))
 
 
 class QuotationSources(SpanishLeaf, unittest.TestCase):
@@ -330,6 +364,127 @@ class QuotationSources(SpanishLeaf, unittest.TestCase):
         path.write_text(path.read_text().replace(self.document, "elsewhere"))
         self.refused("quotation-sources", "document must be")
 
+    def test_bcp47_tags_and_bilingual_strings_parse_accurately(self):
+        self.assertEqual(ES.language_codes("en-US"), frozenset({"en"}))
+        self.assertEqual(ES.language_codes("en-GB"), frozenset({"en"}))
+        self.assertEqual(ES.language_codes("es-419"), frozenset({"es"}))
+        self.assertEqual(ES.language_codes("es-US"), frozenset({"es"}))
+        self.assertEqual(ES.language_codes(["en-US"]), frozenset({"en"}))
+        self.assertEqual(ES.language_codes(["es-419"]), frozenset({"es"}))
+        self.assertEqual(ES.language_codes("la-en"), frozenset({"la", "en"}))
+        self.assertEqual(ES.language_codes("grc-la"), frozenset({"grc", "la"}))
+        self.assertEqual(ES.language_codes("grc-Latn"), frozenset({"grc"}))
+        self.assertEqual(ES.language_codes("zh_cn"), frozenset({"zh"}))
+
+    def test_en_us_witness_and_es_419_witness_are_classified_correctly(self):
+        works = self.root / "src/sources/works"
+        for author, work, edition, lang in (
+            ("usccb", "nabre", "2011", "en-US"),
+            ("celam", "biblia", "latam", "es-419"),
+        ):
+            path = works / author / work / "editions" / edition
+            path.mkdir(parents=True)
+            (path / "edition.toml").write_text(
+                'schema = 1\nrecord_type = "edition"\n'
+                f'id = "edition.{author}.{work}.{edition}"\n'
+                f'work_id = "work.{author}.{work}"\n'
+                f'language = "{lang}"\n',
+                encoding="utf-8",
+            )
+        self.renderings(witness_source="edition.usccb.nabre.2011")
+        self.refused("quotation-sources", "is an English witness")
+        self.renderings(witness_source="edition.celam.biblia.latam")
+        self.assertEqual(self.check("quotation-sources")[0], [])
+
+    def test_language_field_after_line_60_is_not_missed(self):
+        path = (self.root / "src/sources/works/late-author/late-work/editions/e1")
+        path.mkdir(parents=True)
+        padding = "".join(f"# comment line {i}\n" for i in range(70))
+        (path / "edition.toml").write_text(
+            'schema = 1\nrecord_type = "edition"\n'
+            'id = "edition.late-author.late-work.e1"\n'
+            'work_id = "work.late-author.late-work"\n'
+            + padding
+            + 'language = "en"\n',
+            encoding="utf-8",
+        )
+        self.renderings(witness_source="edition.late-author.late-work.e1")
+        self.refused("quotation-sources", "is an English witness")
+
+    def test_schema_2_passage_walks_segment_artifact_edition_work(self):
+        base = self.root / "src/sources/works/augustine/sermons"
+        ed = base / "editions/en-1990"
+        art = ed / "artifacts/pdf"
+        seg = art / "segments/s1"
+        pas = ed / "passages"
+        for d in (base, ed, art, seg, pas):
+            d.mkdir(parents=True, exist_ok=True)
+        (base / "work.toml").write_text(
+            'schema = 2\nrecord_type = "work"\n'
+            'id = "work.augustine.sermons"\nlanguage = "la"\n',
+            encoding="utf-8",
+        )
+        (ed / "edition.toml").write_text(
+            'schema = 2\nrecord_type = "edition"\n'
+            'id = "edition.augustine.sermons.en-1990"\n'
+            'work_id = "work.augustine.sermons"\nlanguage = "en-GB"\n',
+            encoding="utf-8",
+        )
+        (art / "artifact.toml").write_text(
+            'schema = 2\nrecord_type = "artifact"\n'
+            'id = "artifact.augustine.sermons.en-1990.pdf"\n'
+            'edition_id = "edition.augustine.sermons.en-1990"\n',
+            encoding="utf-8",
+        )
+        (seg / "segment.toml").write_text(
+            'schema = 2\nrecord_type = "segment"\n'
+            'id = "segment.augustine.sermons.en-1990.pdf.s1"\n'
+            'artifact_id = "artifact.augustine.sermons.en-1990.pdf"\n',
+            encoding="utf-8",
+        )
+        (pas / "p1.toml").write_text(
+            'schema = 2\nrecord_type = "passage"\n'
+            'id = "passage.augustine.sermons.en-1990.p1"\n'
+            'segment_id = "segment.augustine.sermons.en-1990.pdf.s1"\n',
+            encoding="utf-8",
+        )
+        self.renderings(witness_source="passage.augustine.sermons.en-1990.p1")
+        self.refused("quotation-sources", "is an English witness")
+
+        # When an edition omits language, walk further to work_id.
+        ed_la = base / "editions/la-plain"
+        art_la = ed_la / "artifacts/pdf"
+        seg_la = art_la / "segments/s1"
+        pas_la = ed_la / "passages"
+        for d in (ed_la, art_la, seg_la, pas_la):
+            d.mkdir(parents=True, exist_ok=True)
+        (ed_la / "edition.toml").write_text(
+            'schema = 2\nrecord_type = "edition"\n'
+            'id = "edition.augustine.sermons.la-plain"\n'
+            'work_id = "work.augustine.sermons"\n',
+            encoding="utf-8",
+        )
+        (art_la / "artifact.toml").write_text(
+            'schema = 2\nrecord_type = "artifact"\n'
+            'id = "artifact.augustine.sermons.la-plain.pdf"\n'
+            'edition_id = "edition.augustine.sermons.la-plain"\n',
+            encoding="utf-8",
+        )
+        (seg_la / "segment.toml").write_text(
+            'schema = 2\nrecord_type = "segment"\n'
+            'id = "segment.augustine.sermons.la-plain.pdf.s1"\n'
+            'artifact_id = "artifact.augustine.sermons.la-plain.pdf"\n',
+            encoding="utf-8",
+        )
+        (pas_la / "p1.toml").write_text(
+            'schema = 2\nrecord_type = "passage"\n'
+            'id = "passage.augustine.sermons.la-plain.p1"\n'
+            'segment_id = "segment.augustine.sermons.la-plain.pdf.s1"\n',
+            encoding="utf-8",
+        )
+        self.renderings(own_source="passage.augustine.sermons.la-plain.p1")
+        self.assertEqual(self.check("quotation-sources")[0], [])
+
 
 class AdaptedEnglishScreens(SpanishLeaf, unittest.TestCase):
     def test_a_spanish_leaf_without_referencias_is_refused(self):
@@ -376,6 +531,131 @@ class AdaptedEnglishScreens(SpanishLeaf, unittest.TestCase):
                 "\\section{Apéndice: fundamento de las fechas bíblicas}\n"
                 "Este estudio fecha el texto.\n")
         self.assertEqual(_house_voice.house_voice(text, "es-US"), [])
+
+    def test_spanish_sentence_after_guillemets_is_screened(self):
+        text = "«Velad.» Este estudio sostiene que el profeta espera.\n"
+        found = _house_voice.house_voice(text, "es-US")
+        self.assertEqual(len(found), 1)
+        self.assertEqual(found[0][1], "the work is the subject")
+        self.assertIn("Este estudio sostiene", found[0][2])
+
+    def test_spanish_interpretive_section_and_limit_fields_are_exempt(self):
+        text = (
+            "\\section*{Los propios: posibilidades interpretativas}\n"
+            "Este estudio propone una lectura exploratoria.\n"
+            "\\begin{proposal}{Una lectura}\n"
+            "\\pfield{Anclajes}{La colecta y el evangelio.}\n"
+            "\\pfield{Límite más fuerte}{Hay un límite. Este estudio reconoce ese límite.}\n"
+            "\\pfield{Propuesta editorial}{Es un enlace. Esta publicación propone ese enlace.}\n"
+            "\\end{proposal}\n"
+        )
+        self.assertEqual(_house_voice.house_voice(text, "es-US"), [])
+        self.assertEqual(_house_voice.unscreened(text, "es-US"), [])
+        # Outside the limit/editorial fields, work-as-subject still fires.
+        bad = text.replace(
+            "La colecta y el evangelio.",
+            "La colecta y el evangelio. Este estudio sostiene el vínculo.",
+        )
+        found = _house_voice.house_voice(bad, "es-US")
+        self.assertEqual(len(found), 1)
+        self.assertIn("Este estudio sostiene", found[0][2])
+        # Unmarked Spanish interpretive section is honestly reported unread.
+        unmarked = (
+            "\\section*{Propuesta editorial}\n"
+            "Este estudio propone una lectura sin marcas.\n"
+        )
+        self.assertEqual(_house_voice.house_voice(unmarked, "es-US"), [])
+        self.assertEqual(_house_voice.unscreened(unmarked, "es-US"),
+                         [(1, "Propuesta editorial")])
+
+    def test_unquoted_not_quoted_reads_referencias_and_spanish_declarations(self):
+        self.assertEqual(self.check("unquoted-not-quoted")[0], [])
+        for phrase in ("no se cita; sólo se resume", "no se transcribe", "sin reproducir"):
+            with self.subTest(phrase=phrase):
+                self.write(
+                    "research",
+                    STUDY.replace(
+                        "\\item San Jerónimo, \\work{Commentarii in Isaiam} XVII, PL~24.",
+                        f"\\item San Jerónimo, \\work{{Commentarii in Isaiam}} XVII, PL~24 ({phrase}).",
+                    ),
+                )
+                self.refused("unquoted-not-quoted", "jeronimo")
+
+    def test_restricted_not_reproduced_inspects_spanishwitness_and_englishwitness(self):
+        art_dir = (self.root / "src/sources/works/usccb/misal-romano/"
+                   "editions/tercera-2018/artifacts/restricted")
+        art_dir.mkdir(parents=True)
+        (art_dir / "artifact.toml").write_text(
+            'schema = 1\nrecord_type = "artifact"\n'
+            'id = "artifact.usccb.misal-romano.tercera-2018.restricted"\n'
+            'edition_id = "edition.usccb.misal-romano.tercera-2018"\n'
+            'storage = "restricted"\nrights_status = "restricted"\n',
+            encoding="utf-8",
+        )
+        (self.leaf / "research/source-bindings.toml").write_text(
+            'schema = 1\nrecord_type = "publication-source-bindings"\n'
+            '[[bindings]]\n'
+            'source_id = "artifact.usccb.misal-romano.tercera-2018.restricted"\n'
+            'role = "official-control"\n',
+            encoding="utf-8",
+        )
+        self.assertEqual(self.check("restricted-not-reproduced")[0], [])
+        self.replace(
+            "\\begin{spanishwitness}{Torres Amat, Isaías 63, 16}{torres-amat-is-63-16}",
+            "\\begin{spanishwitness}{Misal Romano, tercera edición}{torres-amat-is-63-16}",
+        )
+        self.refused(
+            "restricted-not-reproduced",
+            "artifact.usccb.misal-romano.tercera-2018.restricted",
+            "restricted",
+        )
+        self.write(
+            "research",
+            STUDY + "\n\\begin{englishwitness}{Misal Romano, tercera}\nText.\n\\end{englishwitness}\n",
+        )
+        self.refused(
+            "restricted-not-reproduced",
+            "artifact.usccb.misal-romano.tercera-2018.restricted",
+        )
+
+    def test_spanish_chronology_prose_date_scanners_and_english_silence(self):
+        self.assertEqual(
+            PREFLIGHT._date_signature("después del 70 d. C.", spanish=True),
+            ("AD", "after", (70,)),
+        )
+        self.assertEqual(
+            PREFLIGHT._date_signature("antes del 165 a. C.", spanish=True),
+            ("BC", "before", (165,)),
+        )
+        self.assertEqual(
+            PREFLIGHT._date_signature("hacia el 70 d. C.", spanish=True),
+            ("AD", "approximate", (70,)),
+        )
+        self.assertEqual(
+            PREFLIGHT._date_signature("entre 70 y 80 d. C.", spanish=True),
+            ("AD", "exact", (70, 80)),
+        )
+        sample = (
+            "Compuesto hacia el 70 d. C., después del año 70 d. C., "
+            "antes del 165 a. C., y entre 570 y 536 a. C. "
+            "Edición de C. Feltoe, ed. C. Schenkl (Washington, D.C. 2018)."
+        )
+        matches = [m.group(0) for m in PREFLIGHT.SPANISH_MANUAL_CHRONOLOGY_DATE.finditer(sample)]
+        self.assertEqual(
+            matches,
+            ["hacia el 70 d. C.", "después del año 70 d. C.",
+             "antes del 165 a. C.", "entre 570 y 536 a. C."],
+        )
+        # English scanner does not match Spanish era markers or qualifiers.
+        self.assertEqual(
+            [m.group(0) for m in PREFLIGHT.MANUAL_CHRONOLOGY_DATE.finditer(sample)],
+            [],
+        )
+        dossier = "hacia el 70, después del 70, antes del 165, entre 70 y 80"
+        self.assertTrue(PREFLIGHT.SPANISH_QUALIFIED_ERALESS_DATE.search(dossier))
+        self.assertTrue(PREFLIGHT.SPANISH_BETWEEN_ERALESS_SPAN.search(dossier))
+        self.assertIsNone(PREFLIGHT.QUALIFIED_ERALESS_DATE.search(dossier))
+        self.assertIsNone(PREFLIGHT.BETWEEN_ERALESS_SPAN.search(dossier))
 
 
 class OwnRenderingsSayUstedes(SpanishLeaf, unittest.TestCase):

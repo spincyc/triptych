@@ -441,7 +441,7 @@ a:focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 3px; }
   line-height: 1.32;
 }
 
-.site-header nav { display: flex; gap: 1.35rem; font-family: var(--font-ui); font-size: var(--text-ui); font-weight: 500; }
+.site-header nav { display: flex; align-items: center; gap: 1.35rem; font-family: var(--font-ui); font-size: var(--text-ui); font-weight: 500; }
 .site-header nav a { color: var(--ink); text-decoration: none; }
 .site-header nav a:hover { color: var(--rubric-dark); text-decoration: underline; text-underline-offset: 0.25rem; }
 
@@ -457,7 +457,7 @@ a:focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 3px; }
   gap: 0.3rem;
   min-height: var(--control-compact);
   padding: 0 0.6rem;
-  border: 1px solid var(--line);
+  border: 1px solid var(--muted);
   border-radius: var(--radius);
   background: var(--panel);
   color: var(--ink);
@@ -476,14 +476,14 @@ a:focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 3px; }
   transform: translateY(-0.15em) rotate(45deg);
 }
 .language-switch[open] > summary::after { transform: translateY(0.1em) rotate(-135deg); }
-.language-switch > summary:hover { border-color: var(--hairline-strong); }
+.language-switch > summary:hover { border-color: var(--ink-soft); }
 .language-switch > summary:focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 2px; }
 .language-switch__label { color: var(--muted); }
 .language-switch__list {
   position: absolute;
   top: calc(100% + 0.3rem);
   right: 0;
-  z-index: 20;
+  z-index: 60;
   min-width: 100%;
   max-width: calc(100vw - 2rem);
   margin: 0;
@@ -517,7 +517,7 @@ a:focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 3px; }
   background: color-mix(in srgb, var(--gold) 10%, var(--surface));
   color: var(--ink-soft);
   font-family: var(--font-ui);
-  font-size: 0.75em;
+  font-size: max(0.75rem, 0.75em);
   font-style: normal;
   font-weight: 500;
   line-height: 1.5;
@@ -533,6 +533,12 @@ a:focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 3px; }
   clip: rect(0 0 0 0);
   clip-path: inset(50%);
   white-space: nowrap;
+}
+@media (forced-colors: active) {
+  .language-switch > summary { border-color: ButtonText; }
+  .language-switch > summary:focus-visible { outline-color: Highlight; }
+  .language-switch__list { border-color: CanvasText; background: Canvas; }
+  .planned-tag { border-color: CanvasText; }
 }
 
 .release-banner {
@@ -1006,6 +1012,7 @@ html:has(.sanctuary-table) { scroll-behavior: auto; }
   font-weight: 600;
   letter-spacing: 0.015em;
 }
+:root:lang(es) .page-shell.reading .toc::before { content: "Contenido"; }
 .page-shell.reading .toc ul { margin: 0; }
 .page-shell.reading .toc li + li { margin-top: 0.25rem; }
 .page-shell.reading dl { margin: 1rem 0 1.4rem; }

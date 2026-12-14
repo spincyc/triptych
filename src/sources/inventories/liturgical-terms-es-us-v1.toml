@@ -1,16 +1,25 @@
 # The Spanish (es-US) liturgical termbase the content preflight screens by.
 #
-# `scripts/_spanish_screens.py` carries the screens' own copies of these
-# lists, and `tools/tests/test_spanish_screens.py` holds the two to each
-# other: a term added here and not there, or there and not here, fails the
-# suite. Every entry names the source its Spanish form rests on and says
-# whether that form was read in it (`verified = true`) or is a convention
-# recorded here without being read (`verified = false`).
+# `scripts/_spanish_screens.py` carries the screens' own copies of the
+# postconciliar `[[mass_parts]]`, `[[books]]`, and `[[vosotros]]` lists, and
+# `tools/tests/test_spanish_screens.py` holds the two to each other: a term
+# added to those tables and not there, or there and not here, fails the suite.
+# `[[mass_parts_1962]]` records the traditional Spanish names for the 1962
+# *Missale Romanum* parts separately, and `[[document_titles]]` reconciles
+# official Spanish document titles (notably IGMR vs. OGMR). Every entry names
+# the source its Spanish form rests on and says whether that form was read in
+# it (`verified = true`) or is a convention recorded here without being read
+# (`verified = false`).
 #
 # Sources read on 2026-12-12:
-# - igmr-es: Ordenación General del Misal Romano (Institutio Generalis Missalis
-#   Romani, third typical edition), Spanish translation on the Holy See's web
-#   site, https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_sp.html
+# - igmr-es: Institutio Generalis Missalis Romani (third typical edition),
+#   Spanish translation on the Holy See's web site under the title
+#   *Ordenación General del Misal Romano* (OGMR; from Spain's *Misal*),
+#   https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_sp.html
+# - igmr-usccb-es: USCCB Spanish web page titled *Instrucción General del
+#   Misal Romano* (IGMR; © 2019 USCCB, accompanying the 2018 U.S. *Misal
+#   Romano, tercera edición*), verified via Wayback capture in
+#   `src/sources/inventories/liturgical-spanish-us-rights-v1.toml`
 # - usccb-lecturas-2026-11-29: USCCB, Lecturas de Hoy, First Sunday of Advent,
 #   29 November 2026, https://bible.usccb.org/es/bible/lecturas/112926.cfm
 # - cec-es: Catecismo de la Iglesia Católica, Spanish text on the Holy See's
@@ -26,12 +35,21 @@ record_type = "liturgical-termbase"
 id = "inventory.liturgical-terms-es-us-v1"
 language = "es-US"
 audited_on = "2026-12-12"
+updated_on = "2026-12-14"
 
 [[sources]]
 key = "igmr-es"
-title = "Ordenación General del Misal Romano, Spanish translation (vatican.va)"
+title = "Ordenación General del Misal Romano (Institutio Generalis Missalis Romani, third typical edition, Spanish translation on vatican.va)"
 url = "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_sp.html"
 read_on = "2026-12-12"
+notes = "The Holy See's 2003 Spanish web page heads the document 'Ordenación General del Misal Romano' (OGMR). U.S. Spanish prose in Triptych prefers the USCCB title 'Instrucción General del Misal Romano' (IGMR); both refer to the same Institutio Generalis Missalis Romani."
+
+[[sources]]
+key = "igmr-usccb-es"
+title = "USCCB, Instrucción General del Misal Romano (Spanish web page for the dioceses of the United States)"
+url = "https://www.usccb.org/es/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal"
+read_on = "2026-12-12"
+notes = "Verified via Wayback raw capture of 2026-04-22 in liturgical-spanish-us-rights-v1.toml; establishes 'Instrucción General del Misal Romano' (IGMR) as the official U.S. Spanish title."
 
 [[sources]]
 key = "usccb-lecturas-2026-11-29"
@@ -52,10 +70,29 @@ read_on = ""
 notes = "The printed altar book was not read for this termbase; entries resting on it are unverified."
 
 [[sources]]
+key = "missale-romanum-1962-es-convention"
+title = "Traditional Spanish names for parts of the 1962 Missale Romanum"
+read_on = ""
+notes = "No Spanish 1962 hand missal is held in this repository; entries citing this key record received traditional Spanish equivalents corresponding to the verified 1962 Latin headings and remain marked verified = false until collated against a held Spanish 1962 witness."
+
+[[sources]]
 key = "house-decision-es-us"
 title = "Maintainer decision: the Spanish studies address a United States Hispanic audience"
 read_on = "2026-12-12"
 notes = "es-US prose addresses its readers with ustedes, as the USCCB Spanish readings do; vosotros stands only in quoted witnesses."
+
+# --- Reconciled liturgical document titles -----------------------------------
+
+[[document_titles]]
+latin = "Institutio Generalis Missalis Romani"
+preferred_spanish = "Instrucción General del Misal Romano"
+preferred_abbreviation = "IGMR"
+alternate_spanish = "Ordenación General del Misal Romano"
+alternate_abbreviation = "OGMR"
+source = "igmr-usccb-es"
+locus = "USCCB U.S. Spanish title 'Instrucción General del Misal Romano' (IGMR); Holy See 2003 Spanish web page (igmr-es) prints 'Ordenación General del Misal Romano' (OGMR)"
+verified = true
+notes = "Use 'Instrucción General del Misal Romano' (IGMR) in U.S. Spanish (es-US) prose; note OGMR only when quoting or citing the Holy See's 2003 web title directly."
 
 # --- Mass-part names ---------------------------------------------------------
 # `english` is what the english-leakage screen refuses in Spanish prose;
@@ -158,6 +195,139 @@ spanish = "Homilía"
 source = "igmr-es"
 locus = "n. 65: \"La homilía es parte de la Liturgia\""
 verified = true
+
+# --- 1962 Missale Romanum Mass-part and calendar names -----------------------
+# Traditional Spanish names corresponding to the verified 1962 Latin headings.
+# Kept in `[[mass_parts_1962]]` so `[[mass_parts]]` remains synchronized with
+# the postconciliar `ENGLISH_MASS_PARTS` screen in `scripts/_spanish_screens.py`.
+
+[[mass_parts_1962]]
+english = "Introit"
+latin = "Introitus"
+spanish = "Introito"
+source = "missale-romanum-1962-es-convention"
+locus = "received Spanish equivalent of 1962 Missale Romanum heading Introitus"
+verified = false
+
+[[mass_parts_1962]]
+english = "Collect"
+latin = "Oratio"
+spanish = "Colecta"
+source = "igmr-es"
+locus = "n. 54: \"la oración que suele llamarse “colecta”\"; traditional 1962 Spanish short name"
+verified = true
+
+[[mass_parts_1962]]
+english = "Epistle"
+latin = "Epistola"
+spanish = "Epístola"
+source = "missale-romanum-1962-es-convention"
+locus = "received Spanish equivalent of 1962 Missale Romanum heading Epistola"
+verified = false
+
+[[mass_parts_1962]]
+english = "Gradual"
+latin = "Graduale"
+spanish = "Gradual"
+source = "missale-romanum-1962-es-convention"
+locus = "received Spanish equivalent of 1962 Missale Romanum heading Graduale"
+verified = false
+
+[[mass_parts_1962]]
+english = "Alleluia"
+latin = "Alleluia"
+spanish = "Aleluya"
+source = "missale-romanum-1962-es-convention"
+locus = "received Spanish equivalent of 1962 Missale Romanum heading Alleluia"
+verified = false
+
+[[mass_parts_1962]]
+english = "Tract"
+latin = "Tractus"
+spanish = "Tracto"
+source = "missale-romanum-1962-es-convention"
+locus = "received Spanish equivalent of 1962 Missale Romanum heading Tractus"
+verified = false
+
+[[mass_parts_1962]]
+english = "Sequence"
+latin = "Sequentia"
+spanish = "Secuencia"
+source = "missale-romanum-1962-es-convention"
+locus = "received Spanish equivalent of 1962 Missale Romanum heading Sequentia"
+verified = false
+
+[[mass_parts_1962]]
+english = "Gospel"
+latin = "Evangelium"
+spanish = "Evangelio"
+source = "usccb-lecturas-2026-11-29"
+locus = "section heading \"Evangelio\"; igmr-es n. 60, \"La lectura del Evangelio\""
+verified = true
+
+[[mass_parts_1962]]
+english = "Offertory"
+latin = "Offertorium"
+spanish = "Ofertorio"
+source = "missale-romanum-1962-es-convention"
+locus = "received Spanish equivalent of 1962 Missale Romanum heading Offertorium"
+verified = false
+
+[[mass_parts_1962]]
+english = "Secret"
+latin = "Secreta"
+spanish = "Secreta"
+source = "missale-romanum-1962-es-convention"
+locus = "received Spanish equivalent of 1962 Missale Romanum heading Secreta"
+verified = false
+
+[[mass_parts_1962]]
+english = "Preface"
+latin = "Praefatio"
+spanish = "Prefacio"
+source = "igmr-es"
+locus = "n. 79a: \"en el Prefacio\"; n. 216: \"El prefacio\""
+verified = true
+
+[[mass_parts_1962]]
+english = "Communion"
+latin = "Communio"
+spanish = "Comunión"
+source = "missale-romanum-1962-es-convention"
+locus = "received Spanish equivalent of 1962 Missale Romanum heading Communio"
+verified = false
+
+[[mass_parts_1962]]
+english = "Postcommunion"
+latin = "Postcommunio"
+spanish = "Poscomunión"
+source = "missale-romanum-1962-es-convention"
+locus = "received Spanish equivalent of 1962 Missale Romanum heading Postcommunio"
+verified = false
+
+[[mass_parts_1962]]
+english = "Last Gospel"
+latin = "Ultimum Evangelium"
+spanish = "Último Evangelio"
+source = "missale-romanum-1962-es-convention"
+locus = "received Spanish equivalent of 1962 Missale Romanum concluding Gospel (Jn 1, 1-14)"
+verified = false
+
+[[mass_parts_1962]]
+english = "Ember Days"
+latin = "Quatuor Tempora"
+spanish = "Témporas"
+source = "missale-romanum-1962-es-convention"
+locus = "received Spanish equivalent of 1962 Missale Romanum Quatuor Tempora"
+verified = false
+
+[[mass_parts_1962]]
+english = "Station"
+latin = "Statio"
+spanish = "Estación"
+source = "missale-romanum-1962-es-convention"
+locus = "received Spanish equivalent of 1962 Missale Romanum Roman stational heading Statio"
+verified = false
 
 # --- Scripture book abbreviations -------------------------------------------
 # What the citation-format screen accepts before a number. Spanish editions

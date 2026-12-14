@@ -512,8 +512,11 @@ enhancement JavaScript. Session/history position recovery yields to explicit
 section links and remains usable with storage unavailable.
 
 **A reader in another language speaks that language (2026-12-12).** A
-publication's language is its edition-locale's
-([language paths](repository.md#language-paths)). A Spanish reader is wrapped
+publication's language follows from its listed `edition-locale` segment
+(`misal-romano-tercera-edicion-es-us-2018`) or its declared
+`unqualified_collections` infix (`liturgy/roman-rite/1962/es-us/...`,
+`theology/es-us/...`), as settled in
+[language paths](repository.md#language-paths). A Spanish reader is wrapped
 in the same layout with `es-US` chrome: `<html lang="es-US">`, the Spanish
 header, footer and breadcrumbs, and breadcrumbs leading to the Spanish
 catalog. The reader's own words (Previous and Next, the selector, Contents,
@@ -524,18 +527,20 @@ shows travel in the shell's `data-reader-strings` attribute, which only a
 non-default language's reader carries, so English readers are byte-identical
 to before. The reader body's own rights colophon and revision label are the
 print edition's words, not the site table's: a leaf in another language calls
-`\TriptychSetLanguage{<tag>}` (from `common/propers-language-<tag>.tex`), and
-`tools/web-edition` restates the shim's two notices in that language from
-`common/preamble.tex`'s `TriptychRightsNoticeText@<tag>` and
-`TriptychRevisedLabel@<tag>`, then audits for that language's labels. So
-both editions share one source of those words. Release catalog discovery
-also reads `release/site-languages.toml` through the document schema.
-The `documents` and `web-editions` browser recipes declare that table
-alongside `src/` so a language change invalidates the affected products.
+`\TriptychSetLanguage{<tag>}` (from `common/language-<tag>.tex` or
+`common/propers-language-<tag>.tex`), and
+`tools/web-edition` restates the shim's notices and localized environment
+labels in that language from `common/preamble.tex`'s
+`TriptychRightsNoticeText@<tag>` and `TriptychRevisedLabel@<tag>`, then audits
+for that language's labels. So both editions share one source of those words.
+Release catalog discovery also reads `release/site-languages.toml` through the
+document schema, and the `documents` and `web-editions` browser-product recipes
+declare that table alongside `src/` so a language change invalidates the
+affected products.
 A Spanish reader's Previous and Next stay within Spanish publications:
-siblings are grouped by edition-locale directory. The header's language switch
-opens the counterpart edition when it is published and is marked planned when
-it is not.
+siblings are grouped by publication language and collection. The header's
+language switch opens the counterpart edition when it is published and is
+marked planned when it is not.
 
 Keep this interface opt-in. It does not restyle the Missal or other browser
 apps, and screen layout does not alter the native print edition's source or

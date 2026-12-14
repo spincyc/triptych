@@ -688,13 +688,82 @@ def language_switch(source_relative: str, output_relative: str, tag: str, trail)
         '<ul class="language-switch__list">' + "".join(entries) + '</ul></details>'
     )
 
+
+def language_alternates(source_relative: str, output_relative: str, tag: str, trail) -> str:
+    """Reciprocal `<link rel="alternate" hreflang>` links for non-planned counterparts."""
+    languages = published_languages()
+    if len(languages) < 2:
+        return ""
+    match = PUBLICATION_PAGE_RE.fullmatch(output_relative)
+    if match and match.group(2) in _reader_providers():
+        self_context = publication_reader_contexts().get((match.group(2), match.group(3)))
+        if self_context is None or self_context["current"]["href"] != output_relative:
+            return ""
+    alternates: list[tuple[str, str]] = []
+    default_href: str | None = None
+    has_other = False
+    for language in languages:
+        if language.tag == tag:
+            destination, planned = output_relative, False
+        else:
+            destination, planned = language_counterpart(source_relative, output_relative, language, trail)
+            if planned:
+                continue
+            has_other = True
+        href = public_site_url(destination)
+        alternates.append((language.tag, href))
+        if language.default:
+            default_href = href
+    if not has_other:
+        return ""
+    if default_href is not None:
+        alternates.append(("x-default", default_href))
+    return "".join(
+        f'\n  <link rel="alternate" hreflang="{html.escape(lang, quote=True)}" href="{html.escape(href, quote=True)}">'
+        for lang, href in alternates
+    )
+
+
+def not_found_base_head() -> str:
+    """Resolve `404.html` relative assets and links when served at a nested path.
+
+    GitHub Pages serves root `404.html` at the missing URL's path (such as
+    `/es/missing/path`), where relative `assets/site.css`, `index.html`, and
+    `es/index.html` links would otherwise resolve against the missing directory.
+    Static HTML links remain relative so `verify_links`, offline files, and
+    subpath previews (`/triptych/404.html`) stay portable; this synchronous
+    head script inserts `<base>` before icon/stylesheet links only when loaded
+    at a nested HTTP(S) path and keeps `#fragment` skip links on the current
+    page.
+    """
+    return (
+        "\n  <script>(function(){"
+        "if(location.protocol!=='http:'&&location.protocol!=='https:')return;"
+        "var p=location.pathname;"
+        "var h=location.hostname;"
+        "var root=(h.endsWith('.github.io')||h==='127.0.0.1'||h==='localhost'||h==='[::1]')"
+        "&&p.indexOf('/triptych/')===0?'/triptych/':'/';"
+        "if(p.slice(root.length).indexOf('/')===-1)return;"
+        "var b=document.createElement('base');"
+        "b.href=root;"
+        "document.head.appendChild(b);"
+        "document.addEventListener('DOMContentLoaded',function(){"
+        "var here=location.pathname+location.search;"
+        "document.querySelectorAll('a[href^=\"#\"]').forEach(function(a){"
+        "a.setAttribute('href',here+a.getAttribute('href'));"
+        "});"
+        "});"
+        "}());</script>"
+    )
+
+
 # Matches any provider edition link; provider membership in the manifest's
 # declared provider set is enforced during validation so that a link to an
 # undeclared provider is a hard error rather than silently unmatched text.
-PDF_LINK_RE = re.compile(r"(?:\.\./)?pdf/([a-z0-9-]+)/([^)#\s]+)\.pdf(?:#[^)]*)?")
+PDF_LINK_RE = re.compile(r"(?:\.\./)*pdf/([a-z0-9-]+)/([^)#\s]+)\.pdf(?:#[^)]*)?")
 # Catalog links to a reviewed web edition. Catalog counting rules read only
 # PDF links, so a Read link never adds or moves a publication's one home.
-WEB_LINK_RE = re.compile(r"(?:\.\./)?web/([a-z0-9-]+)/([^)#\s]+)\.html(?:#[^)]*)?")
+WEB_LINK_RE = re.compile(r"(?:\.\./)*web/([a-z0-9-]+)/([^)#\s]+)\.html(?:#[^)]*)?")
 # A catalog links an edition from its own depth: `library/` one level down,
 # a language's `es/library/` two. Where the link resolves is the site
 # verifier's question; this one reads which edition it names.
@@ -6033,8 +6102,10 @@ def filter_catalog(
                 # A degraded cell holding a PDF and its Read link keeps one dash.
                 line = re.sub(r"—(?:\s*·\s*—)+", "—", line)
                 # A planned tag whose English edition is not in this build
-                # stands alone.
-                line = re.sub(re.escape(strings["planned"]) + r"\s*·\s*—", strings["planned"], line)
+                # stands alone, and adjacent duplicates collapse to one.
+                planned_re = r"(?<![\w-])" + re.escape(strings["planned"]) + r"(?![\w-])"
+                line = re.sub(planned_re + r"\s*·\s*—", strings["planned"], line)
+                line = re.sub(planned_re + r"(?:\s*·\s*" + planned_re + r")+", strings["planned"], line)
             any_included = True
         elif markers:
             if not all(marker_included(marker) for marker in markers):
@@ -6242,19 +6313,22 @@ def catalogue_document_link(label: str, target: str, rewritten: str, tag: str | 
     )
     edition = PDF_LINK_RE.search(target) or SOURCE_PUBLICATION_LINK_RE.search(target)
     tag = tag or default_language_tag()
-    if edition and _site_languages.publication_language(edition.groups()[1]) != tag:
-        # A link to another language's edition (a Spanish catalog's `en inglés`)
-        # keeps the label its page wrote; it is a reference, not a home.
-        return f"[{label}]({rewritten})"
     strings = site_strings(tag)
-    declaration = (publication_source_records().get(edition.groups()[:2])
-                   if edition and "/propers/" in target else None)
-    if declaration and declaration[0]["kind"].startswith("proper-"):
-        from _publication_reader import treatment_label
-        label = treatment_label(declaration[1]["role"], declaration[0]["kind"], strings)
-    elif label.strip() in CATALOGUE_FORMAT_LABELS:
-        label = ((strings["format_generate_pdf"] if direct_pdf else strings["format_print_edition"])
-                 if print_only else strings["format_read"])
+    # A link to another language's edition (a Spanish catalog's `en inglés`)
+    # keeps the label its page wrote (it is a reference, not a home), while
+    # still disclosing print-only formats below.
+    cross_language = bool(
+        edition and _site_languages.publication_language(edition.groups()[1]) != tag
+    )
+    if not cross_language:
+        declaration = (publication_source_records().get(edition.groups()[:2])
+                       if edition and "/propers/" in target else None)
+        if declaration and declaration[0]["kind"].startswith("proper-"):
+            from _publication_reader import treatment_label
+            label = treatment_label(declaration[1]["role"], declaration[0]["kind"], strings)
+        elif label.strip() in CATALOGUE_FORMAT_LABELS:
+            label = ((strings["format_generate_pdf"] if direct_pdf else strings["format_print_edition"])
+                     if print_only else strings["format_read"])
     if print_only and label not in {strings["format_generate_pdf"], strings["format_print_edition"]}:
         # The space sits inside the mark, so the link's underline stops at the
         # label while unstyled text still reads `Booklet PDF` / `Booklet print edition`.
@@ -6264,14 +6338,25 @@ def catalogue_document_link(label: str, target: str, rewritten: str, tag: str | 
 
 
 def collapse_catalogue_cell(cell: str, tag: str | None = None) -> str:
-    """Remove a dropped duplicate link together with one adjacent separator."""
-    if CATALOGUE_DUPLICATE in cell and tag and tag != default_language_tag():
-        planned = re.escape(site_strings(tag)["planned"])
-        cell = re.sub(r"(?<![\w-])" + planned + r"\s*·\s*" + CATALOGUE_DUPLICATE,
-                      CATALOGUE_DUPLICATE, cell)
+    """Remove a dropped duplicate link together with its separator and any attached planned tag."""
+    planned_token: str | None = None
+    if tag:
+        try:
+            planned_token = site_strings(tag)["planned"]
+        except ReleaseError:
+            planned_token = tag
+    if planned_token:
+        token_re = r"(?<![\w-])" + re.escape(planned_token) + r"(?![\w-])"
+        cell = re.sub(r"\s*·\s*" + token_re + r"\s*·\s*" + CATALOGUE_DUPLICATE, "", cell)
+        cell = re.sub(token_re + r"\s*·\s*" + CATALOGUE_DUPLICATE + r"\s*·\s*", "", cell)
+        cell = re.sub(token_re + r"\s*·\s*" + CATALOGUE_DUPLICATE, "", cell)
     cell = re.sub(r"\s*·\s*" + CATALOGUE_DUPLICATE, "", cell)
     cell = re.sub(CATALOGUE_DUPLICATE + r"\s*·\s*", "", cell)
-    return cell.replace(CATALOGUE_DUPLICATE, "")
+    cell = cell.replace(CATALOGUE_DUPLICATE, "")
+    if planned_token:
+        token_re = r"(?<![\w-])" + re.escape(planned_token) + r"(?![\w-])"
+        cell = re.sub(token_re + r"(?:\s*·\s*" + token_re + r")+", planned_token, cell)
+    return cell
 
 
 def rewrite_links(
@@ -6552,6 +6637,8 @@ def png_dimensions(path: Path) -> tuple[int, int]:
 
 PARAGRAPH_RE = re.compile(r"<p\b[^>]*>(.*?)</p>", re.DOTALL)
 LEDE_RE = re.compile(r'<p class="lede"[^>]*>(.*?)</p>', re.DOTALL)
+PLANNED_TAG_NOTE_RE = re.compile(r'<span class="planned-tag__note">.*?</span>', re.DOTALL)
+PLANNED_TAG_RE = re.compile(r'<span class="planned-tag">.*?</span>(?:\s*·\s*)?', re.DOTALL)
 MARKUP_RE = re.compile(r"<[^>]+>")
 # Long enough that a breadcrumb ("Return to the library"), a running head or a
 # script's "Loading…" placeholder cannot be mistaken for the page's own prose,
@@ -6561,14 +6648,15 @@ DESCRIPTION_FLOOR = 55
 DESCRIPTION_CEILING = 300
 
 
-def social_description(content: str, declared: str) -> str:
+def social_description(content: str, declared: str, tag: str | None = None) -> str:
     """Describe the page from what the page already says.
 
     A description authored beside a page is a second copy of its opening, and
     the two drift; the reader's own lede cannot. So the order is: what the page
     declared for itself, then its opening paragraph, then — only for a page
     whose opening the script writes after load, and which therefore has no
-    static prose at all — the site's standing description.
+    static prose at all — the site's standing description in the page's
+    language.
     """
     if declared:
         return declared
@@ -6579,10 +6667,12 @@ def social_description(content: str, declared: str) -> str:
     lede = LEDE_RE.search(content)
     candidates = [lede] if lede else PARAGRAPH_RE.finditer(content)
     for match in candidates:
-        text = " ".join(html.unescape(MARKUP_RE.sub("", match.group(1))).split())
+        cleaned = PLANNED_TAG_NOTE_RE.sub("", match.group(1))
+        cleaned = PLANNED_TAG_RE.sub("", cleaned)
+        text = " ".join(html.unescape(MARKUP_RE.sub("", cleaned)).split())
         if len(text) >= DESCRIPTION_FLOOR:
             return shorten_description(text)
-    return SITE_DESCRIPTION
+    return site_strings(tag)["site_description"]
 
 
 def shorten_description(text: str) -> str:
@@ -6617,16 +6707,18 @@ def social_meta(output_relative: str, title: str, description: str) -> str:
     width, height = png_dimensions(card)
     page_url = public_site_url(output_relative)
     card_url = public_site_url(SOCIAL_CARD_RELATIVE)
+    tag = page_language("", output_relative)
     properties = [
         ("og:type", "website"),
         ("og:site_name", SITE_NAME),
+        ("og:locale", tag.replace("-", "_")),
         ("og:title", title),
         ("og:description", description),
         ("og:url", page_url),
         ("og:image", card_url),
         ("og:image:width", str(width)),
         ("og:image:height", str(height)),
-        ("og:image:alt", site_strings(page_language("", output_relative))["social_image_alt"]),
+        ("og:image:alt", site_strings(tag)["social_image_alt"]),
     ]
     names = [
         ("twitter:card", "summary_large_image"),
@@ -7079,7 +7171,7 @@ def render_page(
     actions = ""
     if action and not reader_head:
         from _native_print import reader_action
-        actions = reader_action(output_relative, target)
+        actions = reader_action(output_relative, target, site_strings(tag)["format_generate_pdf"])
     return wrap_in_layout(
         source_relative,
         output_relative,
@@ -7178,18 +7270,26 @@ def wrap_in_layout(
     else:
         robots = '<meta name="robots" content="index, follow">'
         banner = ""
-    description = social_description(content, declared_description)
-    # Only the public, advertised artifact carries link-preview metadata. Its
-    # URLs are absolute and name the one public origin, which a preview or an
-    # unadvertised copy is deliberately not; such a copy would otherwise hand a
-    # reader the public page it was built to stand apart from.
+    description = social_description(content, declared_description, tag=tag)
+    trail = breadcrumb_trail(source_relative, output_relative)
+    # Only the public, advertised artifact carries link-preview metadata and
+    # absolute hreflang alternates. Their URLs name the one public origin, which
+    # a preview or an unadvertised copy is deliberately not; such a copy would
+    # otherwise hand a reader the public page it was built to stand apart from.
     social = f'\n  <meta name="description" content="{html.escape(description)}">'
-    if (
+    advertised = (
         not preview
         and not requires_unadvertised_controls(authorization)
         and not declared_robots
-    ):
+    )
+    if advertised:
         social += social_meta(output_relative, title, description)
+    alternates = (
+        language_alternates(source_relative, output_relative, tag, trail)
+        if advertised
+        else ""
+    )
+    head_base = not_found_base_head() if output_relative == "404.html" else ""
     home_current, about_current, feedback_current = navigation_state(source_relative)
 
     def chrome(destination: str) -> str:
@@ -7206,6 +7306,8 @@ def wrap_in_layout(
         "{{PAGE_CLASS}}": page_class,
         "{{DOCUMENT_TITLE}}": html.escape(document_title(title)),
         "{{ROBOTS}}": robots,
+        "{{HEAD_BASE}}": head_base,
+        "{{ALTERNATES}}": alternates,
         "{{SOCIAL}}": social,
         "{{ICON_PATH}}": relative_link(output_relative, SITE_ICON_RELATIVE),
         "{{ASSET_PATH}}": relative_link(output_relative, "assets/site.css"),
@@ -7217,8 +7319,7 @@ def wrap_in_layout(
         "{{NAV_HOME}}": html.escape(strings["nav_home"], quote=False),
         "{{NAV_ABOUT}}": html.escape(strings["nav_about"], quote=False),
         "{{NAV_FEEDBACK}}": html.escape(strings["nav_feedback"], quote=False),
-        "{{LANGUAGE_SWITCH}}": language_switch(
-            source_relative, output_relative, tag, breadcrumb_trail(source_relative, output_relative)),
+        "{{LANGUAGE_SWITCH}}": language_switch(source_relative, output_relative, tag, trail),
         "{{FOOTER_DISCLAIMER}}": html.escape(strings["footer_disclaimer"], quote=False),
         "{{FOOTER_LICENSING}}": licensing,
         "{{FOOTER_PRIVACY}}": html.escape(strings["footer_privacy"], quote=False),
@@ -7678,11 +7779,16 @@ def native_print_pages() -> dict:
         for identity in sorted(documents):
             family, _, name = identity.partition(":")
             reader_label = "Read this edition online"
+            landing_lang = None
             if family == "publication":
                 provider, _, leaf = name.partition("/")
                 record, output = records[(provider, leaf)]
+                tag = _site_languages.publication_language(leaf)
+                strings = site_strings(tag) if tag != default_language_tag() else None
+                if strings is not None:
+                    landing_lang = default_language_tag()
                 label = (PROVIDER_LABELS.get(provider, provider) + " edition · "
-                         + treatment_label(output["role"], record["kind"]))
+                         + treatment_label(output["role"], record["kind"], strings))
                 reader = publication_reader_path(provider, leaf)
                 reader = reader if reader in reviewed else None
                 route = print_route(identity)
@@ -7700,7 +7806,7 @@ def native_print_pages() -> dict:
             if route in pages:
                 raise ReleaseError(f"print routes collide: {route}")
             pages[route] = landing(identity, route, context, label=label, reader=reader,
-                                   reader_label=reader_label)
+                                   reader_label=reader_label, lang=landing_lang)
             if reader and family != "bible":
                 readers[reader] = route
         if web_data_manifest_path().is_file():

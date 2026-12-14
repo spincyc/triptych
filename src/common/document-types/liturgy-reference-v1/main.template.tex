@@ -1,5 +1,11 @@
 %% liturgy-reference-v1: one deep-study sequence with typed front and back.
 \input{common/preamble}
+%% A publication outside the site's default language loads its language's
+%% fixed text (captions, table heads, notices) after the shared preamble and
+%% before the leaf's own; a default-language entrypoint gets no line here.
+%@ if language
+\input{common/language-@{language}}
+%@ end
 %@ option headings
 %@ input? format
 \hypersetup{

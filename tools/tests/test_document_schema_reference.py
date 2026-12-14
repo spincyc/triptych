@@ -157,6 +157,30 @@ class ReferenceFixture(unittest.TestCase):
         self.assertEqual([], check(self.root, record))
         table.write_text(table.read_text().replace("Nombre 23", "Nombre 22"))
         self.assertTrue(any("24 distinct Church rows" in e for e in check(self.root, record)))
+        table.write_text(
+            r"\begin{longtable}{lll} Tradición & \textbf{Comunidad} & Orden\\"
+            + "".join(rf"Latina & Nombre {n} & B-C-E\\" for n in range(24))
+            + r"\end{longtable}")
+        errors = check(self.root, record)
+        self.assertTrue(any("Iglesia católica" in e for e in errors), errors)
+
+    def test_spanish_sacraments_accepts_five_column_layout_and_refuses_bad_shapes(self):
+        record = self.sacraments(owner="theology/es-us/sacraments")
+        table = self.path(record, "sections/14-churches-initiation.tex")
+        table.write_text(
+            r"\begin{tabularx}{\linewidth}{XXXXX}"
+            r"Tradición & \textbf{Iglesia \latin{sui iuris}} & Condición & Orden & Disciplina\\"
+            + "".join(rf"Latina & Iglesia católica {n} & Patriarcal & B-C-E & Norma\\" for n in range(24))
+            + r"\end{tabularx}")
+        self.assertEqual([], check(self.root, record))
+        table.write_text(table.read_text().replace("Iglesia católica 23", "Iglesia católica 22"))
+        self.assertTrue(any("24 distinct Church rows" in e for e in check(self.root, record)))
+        table.write_text(
+            r"\begin{tabularx}{\linewidth}{XXXX}"
+            r"Tradición & \textbf{Iglesia} & Orden & Disciplina\\"
+            + "".join(rf"Latina & Iglesia católica {n} & B-C-E & Norma\\" for n in range(24))
+            + r"\end{tabularx}")
+        self.assertTrue(any("24 distinct Church rows" in e for e in check(self.root, record)))
 
     def test_sacramental_companion_rejects_independent_prose(self):
         record = self.sacraments(companion=True)
