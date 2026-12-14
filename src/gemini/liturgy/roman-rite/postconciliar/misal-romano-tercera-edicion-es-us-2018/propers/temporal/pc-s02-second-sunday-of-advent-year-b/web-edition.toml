@@ -1,6 +1,20 @@
 schema = 1
 record_type = "web-edition"
 document = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b"
+
 eligibility = "eligible"
 blocking_constructs = []
-reviewed = "2026-12-13"
+reviewed = "2026-12-14"
+inspected = "2026-12-14"
+inspected_by = "Gemini 3.1 Pro, Antigravity Spanish reconciliation & verification"
+inspection = "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 12 fragment links resolved. Zero raw TeX macros, zero empty table headers. 21057 rendered words. Markdown SHA-256 6d074aecf7076ac94471a1abef03f13567fbb7db7399e4aa60c4a890ac3c4c57."
+
+[companions.synthesis]
+inspected = "2026-12-14"
+inspected_by = "Gemini 3.1 Pro, Antigravity Spanish reconciliation & verification"
+inspection = "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 5618 rendered words. Markdown SHA-256 f5650b7152a6a67e75b1cf65e29d640b44dc84e36941f00a65c3f22682585106."
+
+[companions.homily]
+inspected = "2026-12-14"
+inspected_by = "Gemini 3.1 Pro, Antigravity Spanish reconciliation & verification"
+inspection = "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2075 rendered words. Markdown SHA-256 406f08565e6e86bedb911f9e2e37b169683b3df8763b39ca705899d983adca2a."

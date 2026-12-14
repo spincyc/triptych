@@ -1,7 +1,11 @@
 schema = 1
 record_type = "web-edition"
 document = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas"
+
 eligibility = "eligible"
-contents = true
 blocking_constructs = []
+contents = true
 reviewed = "2026-12-14"
+inspected = "2026-12-14"
+inspected_by = "Gemini 3.1 Pro, Antigravity Spanish reconciliation & verification"
+inspection = "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 139 fragment links resolved. Zero raw TeX macros, zero empty table headers. 34366 rendered words. Markdown SHA-256 9d8c1551af379dcd839822148b8900ecbc450c1f3983fec332a602c223b60971."

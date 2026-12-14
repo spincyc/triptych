@@ -1,6 +1,20 @@
 schema = 1
 record_type = "web-edition"
 document = "liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent"
+
 eligibility = "eligible"
 blocking_constructs = []
 reviewed = "2026-12-14"
+inspected = "2026-12-14"
+inspected_by = "Gemini 3.1 Pro, Antigravity Spanish reconciliation & verification"
+inspection = "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 75 fragment links resolved. Zero raw TeX macros, zero empty table headers. 13933 rendered words. Markdown SHA-256 01b679de51a94f09a470dde36871ccde6cb2db6bdad7a8484a160e8c24861be7."
+
+[companions.synthesis]
+inspected = "2026-12-14"
+inspected_by = "Gemini 3.1 Pro, Antigravity Spanish reconciliation & verification"
+inspection = "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 46 fragment links resolved. Zero raw TeX macros, zero empty table headers. 5841 rendered words. Markdown SHA-256 f8154102b40fc09a6fbd7125798240052b7987abe058be99e45d2fe8c1ecd17a."
+
+[companions.homily]
+inspected = "2026-12-14"
+inspected_by = "Gemini 3.1 Pro, Antigravity Spanish reconciliation & verification"
+inspection = "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2031 rendered words. Markdown SHA-256 356a0f310d45a7c37f9a654d385e8997b2463ca72ce95f7f8fba8cbc1a16f89a."

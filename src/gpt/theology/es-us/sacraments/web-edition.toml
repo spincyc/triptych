@@ -8,3 +8,6 @@ blocking_constructs = ["landscape"]
 rationale = "Tres bloques apaisados recogen el cuadro comparativo de nueve columnas de los siete sacramentos, el léxico metafísico y sacramental y la tabla de iniciación de las veinticuatro Iglesias católicas sui iuris; en la edición web las tablas anchas se desplazan horizontalmente."
 contents = true
 reviewed = "2026-12-14"
+inspected = "2026-12-14"
+inspected_by = "Gemini 3.1 Pro, Antigravity Spanish reconciliation & verification"
+inspection = "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 6 fragment links resolved. Zero raw TeX macros, zero empty table headers. 47212 rendered words. Markdown SHA-256 3c2632928e4b1ca10b36bdee5a945d0bf0f6e4cf8a3b7e074d92675c65787371."

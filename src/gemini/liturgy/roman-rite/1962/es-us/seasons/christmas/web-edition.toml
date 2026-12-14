@@ -3,6 +3,9 @@ record_type = "web-edition"
 document = "liturgy/roman-rite/1962/es-us/seasons/christmas"
 
 eligibility = "eligible"
-contents = true
 blocking_constructs = []
-reviewed = "2026-12-13"
+contents = true
+reviewed = "2026-12-14"
+inspected = "2026-12-14"
+inspected_by = "Gemini 3.1 Pro, Antigravity Spanish reconciliation & verification"
+inspection = "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 46 fragment links resolved. Zero raw TeX macros, zero empty table headers. 29303 rendered words. Markdown SHA-256 03688296e4b9e9c8bd1b21bef86c377c48d8dd368b976acec120c313a60877f8."
