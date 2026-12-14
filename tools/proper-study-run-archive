@@ -105,6 +105,13 @@ REPO_ANCESTOR_OPERATION = (
     "replace elided strict ancestor prefixes of the current repository (<ancestor>/...) "
     "with <repository-ancestor>/... in any retained result string"
 )
+ELIDED_HOME_POLICY = "elided-home-path-in-result-strings-v1"
+ELIDED_HOME_PLACEHOLDER = "<elided-home-path>"
+ELIDED_HOME_OPERATION = (
+    "replace each whole path token whose user directory is already elided (/home/…/..., "
+    "/Users/…/...) with <elided-home-path> in any retained result string, keeping no part "
+    "of the subpath"
+)
 HOME_RELATIVE_POLICY = "home-relative-path-in-result-strings-v1"
 HOME_RELATIVE_PLACEHOLDER = "<home-relative-path>"
 HOME_RELATIVE_OPERATION = (
@@ -157,6 +164,10 @@ INTERVENTION_HOME_RELATIVE_OPERATION = (
 )
 # A home-relative token: ~/ and everything up to the next delimiter.
 HOME_RELATIVE_PATH = re.compile(r"(?<![\w./\\~])~/[^\s\"'`<>()[\]{},;|\\]*")
+# A home path whose user segment is already an ellipsis: /home/…/x, /Users/.../x.
+ELIDED_HOME_PATH = re.compile(
+    r"(?<![\w./\\~])/+(?:home|Users)/(?:\u2026|\.\.\.)(?:/[^\s\"'`<>()[\]{},;|\\]*)?"
+    r"(?=$|[\s\"'`<>()[\]{},;|\\])")
 OPERATION_HANDLE =re.compile(r"\baggregate\s+session\s*[0-9]+\b", re.I)
 HTTP_URL = re.compile(r"https?://[^\s<>\"'`]+", re.I)
 # A template root such as <repo>/ or <worker scratch>/ is prose, not a machine
@@ -214,11 +225,16 @@ APOSTROPHE_WORD_SLASH = re.compile(
 # A UNC root needs a host name (or the `.` and `?` device prefixes) after its
 # backslashes, so a TeX line break quoted before closing punctuation, as in
 # "(\\)", is prose; \\host, \\host\share, \\.\pipe and \\?\C: still refuse.
+# A brace group before a slash ("{a,b}/artifact.toml") is a relative path's
+# head, and a IIIF image request's suffix ("(/full/max/0/default.jpg)") is part
+# of an image URL, so neither is a root; the system-root guard still holds.
 # An ellipsis before a slash elides a repository path's head, as in
 # "…/pc-s01-first-sunday-of-advent-year-b/main.tex", so it joins them too;
 # an elision that leaves a system root standing ("…/home/user/x") still refuses.
 FILESYSTEM_PATH = re.compile(
-    r"(?<![\w./\\*\u2026])/+[^/\s\"'`<>()[\]{},;|\\][^\s\"'`<>()[\]{},;|\\]*"
+    r"(?<![\w./\\*\u2026}])(?!/+full/(?:max|full|\^?!?\d*,\d*|pct:[\d.]+)/!?\d+(?:\.\d+)?"
+    r"/(?:default|color|gray|bitonal)\.[a-z0-9]+\b)"
+    r"/+[^/\s\"'`<>()[\]{},;|\\][^\s\"'`<>()[\]{},;|\\]*"
     r"|(?:\u2026|\.\.\.)/+(?:home|Users|root|tmp|var|etc|usr|opt|mnt|media|srv|private|proc|run)(?=/|[\s\"'`<>()[\]{},;|]|$)"
     r"|(?<!\w)[A-Za-z]:[\\/]"
     r"|(?<![\w./\\])\\{2,}(?=[\w.?])[^\s\\/]+"
@@ -769,6 +785,37 @@ def redact_repository_ancestor_tree(value, pointer: str, ancestors: list[str],
     return value
 
 
+def redact_elided_home(value: str) -> tuple[str, int]:
+    """Replace each whole elided-home path token (/home/…/...) outside source URLs."""
+    pieces, count, start = [], 0, 0
+    for match in HTTP_URL.finditer(value):
+        text, changed = ELIDED_HOME_PATH.subn(ELIDED_HOME_PLACEHOLDER,
+                                              value[start:match.start()])
+        pieces.extend((text, match.group()))
+        count += changed
+        start = match.end()
+    text, changed = ELIDED_HOME_PATH.subn(ELIDED_HOME_PLACEHOLDER, value[start:])
+    return "".join([*pieces, text]), count + changed
+
+
+def redact_elided_home_tree(value, pointer: str, changed: list) -> object:
+    """Apply the elided-home policy to every string of a result."""
+    if isinstance(value, str):
+        redacted, count = redact_elided_home(value)
+        if count:
+            changed.append({"json_pointer": pointer, "replacements": count,
+                            "policy": ELIDED_HOME_POLICY})
+        return redacted
+    if isinstance(value, list):
+        return [redact_elided_home_tree(item, f"{pointer}/{index}", changed)
+                for index, item in enumerate(value)]
+    if isinstance(value, dict):
+        return {key: redact_elided_home_tree(
+                    item, pointer + "/" + key.replace("~", "~0").replace("/", "~1"), changed)
+                for key, item in value.items()}
+    return value
+
+
 def redact_home_relative(value: str) -> tuple[str, int]:
     """Replace each whole home-relative path token (~/...) outside source URLs."""
     pieces, count, start = [], 0, 0
@@ -900,7 +947,8 @@ def derivative(root: Path, archive: Archive, files: dict[str, bytes], *,
                redact_repository_ancestors: bool = False,
                redact_home_relative_paths: bool = False,
                intervention_worker_scratch: bool = False,
-               redact_interventions: bool = False) -> tuple[dict[str, bytes], dict]:
+               redact_interventions: bool = False,
+               redact_elided_home_paths: bool = False) -> tuple[dict[str, bytes], dict]:
     """An explicit public derivative of verified native bytes, never a new verdict."""
     if intervention_worker_scratch and worker_scratch is None:
         raise ArchiveError("--redact-intervention-worker-scratch needs --redact-worker-scratch DIR")
@@ -917,7 +965,8 @@ def derivative(root: Path, archive: Archive, files: dict[str, bytes], *,
     per_policy = (redact_operation_handles or relativize_artifact_paths
                   or worker_scratch is not None or user_home is not None
                   or redact_repository_ancestors or redact_home_relative_paths
-                  or intervention_worker_scratch or redact_interventions)
+                  or intervention_worker_scratch or redact_interventions
+                  or redact_elided_home_paths)
     operations = []
     if redact_repository_paths:
         operations.append((REDACTION_POLICY, PATH_OPERATION,
@@ -964,6 +1013,8 @@ def derivative(root: Path, archive: Archive, files: dict[str, bytes], *,
             data = redact_repository_ancestor_tree(data, "", ancestors, changed)
         if redact_home_relative_paths:
             data = redact_home_relative_tree(data, "", changed)
+        if redact_elided_home_paths:
+            data = redact_elided_home_tree(data, "", changed)
         if changed:
             output[row.result_file] = (json.dumps(data, ensure_ascii=False, sort_keys=True,
                                                  indent=2) + "\n").encode("utf-8")
@@ -1001,7 +1052,8 @@ def derivative(root: Path, archive: Archive, files: dict[str, bytes], *,
                   for name in sorted(files)],
     }
     if per_policy:
-        receipt["schema"] = (8 if intervention_worker_scratch or redact_interventions
+        receipt["schema"] = (9 if redact_elided_home_paths
+                             else 8 if intervention_worker_scratch or redact_interventions
                              else 7 if redact_home_relative_paths
                              else 6 if redact_repository_ancestors
                              else 5 if user_home is not None
@@ -1027,6 +1079,9 @@ def derivative(root: Path, archive: Archive, files: dict[str, bytes], *,
         if redact_home_relative_paths:
             receipt["operations"].append(
                 {"policy": HOME_RELATIVE_POLICY, "operation": HOME_RELATIVE_OPERATION})
+        if redact_elided_home_paths:
+            receipt["operations"].append(
+                {"policy": ELIDED_HOME_POLICY, "operation": ELIDED_HOME_OPERATION})
         if intervention_worker_scratch:
             receipt["operations"].append(
                 {"policy": INTERVENTION_SCRATCH_POLICY,
@@ -1089,6 +1144,9 @@ def record_text(archive: Archive, cycles: str, receipt: dict | None = None) -> s
         if HOME_RELATIVE_POLICY in policies:
             scopes.append("replacement of each whole home-relative path token (a tilde, a "
                           "slash and what follows) in result strings with `<home-relative-path>`")
+        if ELIDED_HOME_POLICY in policies:
+            scopes.append("replacement of each whole path token whose user directory is already "
+                          "elided (`/home/…/...`) in result strings with `<elided-home-path>`")
         if INTERVENTION_SCRATCH_POLICY in policies:
             scopes.append("replacement of the same declared worker scratch directory with "
                           "`<worker-scratch>` where it begins a path in a recorded driver "
@@ -1241,7 +1299,8 @@ def archive_run(root: Path, run_id: str, cycles: str, output: str | None,
                 redact_repository_ancestors: bool = False,
                 redact_home_relative_paths: bool = False,
                 redact_intervention_worker_scratch: bool = False,
-                redact_interventions: bool = False) -> tuple[Path, Archive]:
+                redact_interventions: bool = False,
+                redact_elided_home_paths: bool = False) -> tuple[Path, Archive]:
     if Path(cycles).is_absolute() or ".." in PurePosixPath(cycles).parts or not cycles:
         raise ArchiveError(
             "--cycles must be a repository-relative path, because record.md is "
@@ -1272,7 +1331,8 @@ def archive_run(root: Path, run_id: str, cycles: str, output: str | None,
     receipt = None
     if (redact_repository_paths or redact_operation_handles or relativize_artifact_paths
             or scratch is not None or home is not None or redact_repository_ancestors
-            or redact_home_relative_paths or redact_intervention_worker_scratch):
+            or redact_home_relative_paths or redact_intervention_worker_scratch
+            or redact_elided_home_paths):
         files, receipt = derivative(root, archive, files,
                                     redact_repository_paths=redact_repository_paths,
                                     redact_operation_handles=redact_operation_handles,
@@ -1282,7 +1342,8 @@ def archive_run(root: Path, run_id: str, cycles: str, output: str | None,
                                     redact_repository_ancestors=redact_repository_ancestors,
                                     redact_home_relative_paths=redact_home_relative_paths,
                                     intervention_worker_scratch=redact_intervention_worker_scratch,
-                                    redact_interventions=redact_interventions)
+                                    redact_interventions=redact_interventions,
+                                    redact_elided_home_paths=redact_elided_home_paths)
         files[REDACTION_RECEIPT] = (json.dumps(receipt, ensure_ascii=False, sort_keys=True,
                                             indent=2) + "\n").encode("utf-8")
     else:
@@ -1348,6 +1409,11 @@ def main(argv: list[str] | None = None) -> int:
             "the bare checkout root becomes <repository>. (--redact-worker-scratch may be\n"
             "given more than once.) Receipt schema 8 records every changed JSON pointer\n"
             "under the intervention policies' own names; residual paths still refuse.\n\n"
+            "--redact-elided-home-paths is a ninth opt-in: each whole path token whose\n"
+            "user directory is already elided (/home/…/..., /Users/.../...) in retained\n"
+            "result strings becomes <elided-home-path>, keeping no part of the subpath;\n"
+            "a named user directory still refuses. Receipt schema 9 records every\n"
+            "changed JSON pointer without recording the replaced paths.\n\n"
             "--redact-intervention-worker-scratch, the narrower alternative to it that\n"
             "archived run 0b5aaace6f7454a3, is used with --redact-worker-scratch DIR:\n"
             "DIR becomes <worker-scratch> where it begins a path token in any string of\n"
@@ -1412,6 +1478,12 @@ def main(argv: list[str] | None = None) -> int:
         "in retained result strings; record per-policy JSON pointers and hashes",
     )
     parser.add_argument(
+        "--redact-elided-home-paths", action="store_true",
+        help="replace each whole path token whose user directory is already elided "
+        "(/home/…/...) with <elided-home-path> in retained result strings; record per-policy "
+        "JSON pointers and hashes",
+    )
+    parser.add_argument(
         "--redact-intervention-worker-scratch", action="store_true",
         help="with --redact-worker-scratch DIR, also replace DIR with <worker-scratch> where it "
         "begins a path in a recorded driver intervention; record per-policy JSON pointers "
@@ -1443,7 +1515,8 @@ def main(argv: list[str] | None = None) -> int:
                                     redact_home_relative_paths=args.redact_home_relative_paths,
                                     redact_intervention_worker_scratch=(
                                         args.redact_intervention_worker_scratch),
-                                    redact_interventions=args.redact_interventions)
+                                    redact_interventions=args.redact_interventions,
+                                    redact_elided_home_paths=args.redact_elided_home_paths)
     except ArchiveError as error:
         print(f"{ERROR}{error}", file=sys.stderr)
         return 1

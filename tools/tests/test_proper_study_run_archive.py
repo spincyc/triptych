@@ -526,6 +526,43 @@ class PublicDerivativeTests(Fixture):
                 self.retained_result(summary=text)
                 self.assertIn("private absolute filesystem path", self.refusal())
 
+    def test_brace_groups_and_iiif_suffixes_are_not_filesystem_paths(self) -> None:
+        path, _ = self.retained_result(
+            notes=["Registered {\u2026}/artifact.toml and {a,b}/passages/one.toml.",
+                   "Leaf image https://iiif.example/iiif/x/0333 (/full/max/0/default.jpg)."])
+        dest = self.archived()
+        self.assertEqual((dest / path.name).read_bytes(), path.read_bytes())
+
+    def test_a_root_beside_a_iiif_suffix_still_refuses(self) -> None:
+        for text in ("Saved (/tmp/full/max/0/default.jpg).", "Saved (/home/user/x)."):
+            with self.subTest(text=text):
+                self.build()
+                self.retained_result(summary=text)
+                self.assertIn("private absolute filesystem path", self.refusal())
+
+    def test_an_elided_home_path_becomes_a_whole_placeholder_with_schema_9_receipt(self) -> None:
+        path, original = self.retained_result(
+            commands=[{"command": "python3 /home/\u2026/.scratch/lanes/runs/seal-compare.py run",
+                       "exit_code": 0}])
+        self.assertIn("private absolute filesystem path", self.refusal())
+        dest = self.archived(redact_elided_home_paths=True)
+        archived = json.loads((dest / path.name).read_text())
+        self.assertEqual(archived["commands"][0]["command"], "python3 <elided-home-path> run")
+        receipt = json.loads((dest / ARCHIVER.REDACTION_RECEIPT).read_text())
+        self.assertEqual(receipt["schema"], 9)
+        self.assertIn({"policy": ARCHIVER.ELIDED_HOME_POLICY,
+                       "operation": ARCHIVER.ELIDED_HOME_OPERATION}, receipt["operations"])
+        row = next(item for item in receipt["files"] if item["path"] == path.name)
+        self.assertEqual(row["changes"], [{"json_pointer": "/commands/0/command",
+                                           "replacements": 1,
+                                           "policy": ARCHIVER.ELIDED_HOME_POLICY}])
+        self.assertNotIn(".scratch/lanes", (dest / ARCHIVER.REDACTION_RECEIPT).read_text())
+
+    def test_a_named_home_directory_still_refuses_with_the_elided_home_policy(self) -> None:
+        self.retained_result(commands=[{"command": "python3 /home/user/tool.py", "exit_code": 0}])
+        self.assertIn("private absolute filesystem path",
+                      self.refusal(redact_elided_home_paths=True))
+
     def test_absolute_paths_with_glob_segments_still_refuse(self) -> None:
         for text in ("Kept in /tmp/*/evidence.json.",
                      "Searched * /etc/passwd.",
