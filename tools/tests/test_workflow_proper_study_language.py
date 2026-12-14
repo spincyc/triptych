@@ -374,8 +374,9 @@ class PreambleLanguageTests(unittest.TestCase):
                       "tptlabelsense", "tptlabelsynthesis", "tptlabelcitation",
                       "tptlabellocation", "tptlabeldate", "tptlabelpassage",
                       "tptlabeloccurrenceplace", "tptlabelhomily"):
-            self.assertIn("\\renewcommand{\\" + macro + "}", spanish)
+            self.assertEqual(spanish.count("\\renewcommand{\\" + macro + "}"), 1, macro)
         homily = (ROOT / "src/common/propers-homily.tex").read_text(encoding="utf-8")
+        self.assertEqual((fmt + homily).count(r"\newcommand{\tptlabelhomily}"), 1)
         self.assertIn(r"\runninghead{\tptlabelhomily}", homily)
         self.assertIn(r"\renewcommand{\tptlabelhomily}{Homilía}", spanish)
 
