@@ -1,0 +1,92 @@
+# Auxiliar de localización legible por máquina (NO texto de publicación)
+#
+# Formulario objetivo: Dominica tertia Adventus (Tercer Domingo de Adviento / Domingo Gaudete)
+# Edición litúrgica: Missale Romanum ex decreto SS. Concilii Tridentini restitutum,
+#   Summorum Pontificum cura recognitum, editio typica (Ciudad del Vaticano: Typis
+#   Polyglottis Vaticanis, 1962; decreto SCR Novo rubricarum corpore, 23 de junio de 1962).
+# Identidad canónica en español (es-US):
+#   liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent
+# Clave de calendario: roman-1962 / advent-3 (registro '03')
+# Modo de publicación: texto latino completo (appointed_text_completeness = "complete")
+# Re-verificado para la edición es-US el: 2026-12-13
+#
+# Testigo facsímil de control 1962 (cotejado visualmente a 300/400 dpi el 2026-12-01 y
+# registrado en passage.catholic-church.missale-romanum.vatican-typica-1962.temporal-advent-3-scriptural-propers-and-rubrics-collation-2026-12-01):
+#   Source ID: artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf
+#   URL: https://media.churchmusicassociation.org/pdf/missale62.pdf
+#   SHA-256 registrado: 648fdb8fe830ed65a08aa4a95de6f94424c533ddf2398c8fc26b18735fd3518a
+#   Tamaño: 82815941 bytes
+#   Lugar impreso: Proprium de tempore, pp. 4-5 (unidades 21-30); Rubricae generales p. XX (RG 128 a, 131, 137)
+#   Hojas PDF: pp. 85-86 (unidades 21-30); p. 18 (RG 128 a, 131, 137)
+#   Fila de objetivos esperados: roman-1962.temporal.advent-3
+#   Almacenamiento / Derechos: storage = "remote", rights_status = "unresolved"
+#
+# Testigo facsímil anterior a 1931 en dominio público que corrobora los diez propios:
+#   Source ID: artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a
+#   SHA-256 registrado: 9873693a2937c6a573ed050351b30c545b7464b87b06390785e504fb0aac7005
+#   Lugar impreso: Proprium de Tempore, Dominica III Adventus, pp. 6-7 (PDF pp. 120-121)
+#   Pasaje registrado: passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.temporal-advent-3-ten-propers-collation-2026-12-01
+#
+# Ordo institucional fechado (13 de diciembre de 2026; storage = "restricted", HTML fuera de Git):
+#   Source ID: artifact.fssp-france.ordo-du-mois.2026-11-29-web.ordo-84aa7cd5
+#   Pasaje registrado: passage.fssp-france.ordo-du-mois.2026-11-29-web.advent-3-2026-12-13
+#   Confirma: Dimanche 13 décembre : 3e dimanche de l'Avent (1ère classe, Rose), sin santa Lucía.
+#
+# Testigo bíblico de estudio en español (dominio público; NO texto litúrgico oficial):
+#   Félix Torres Amat, Sagrada Biblia (Barcelona: Montaner y Simón, 1883-1884; transcripción CC0 Emendatio)
+#   Artefactos verificados en src/sources/works/felix-torres-amat/sagrada-biblia/editions/1883-barcelona-montaner-y-simon/artifacts/:
+#     - verse-text-57-filipenses-0c281109 (Flp 4, 4-7)
+#     - verse-text-21-salmos-cf02dd5e (Sal 79, 2-3; Sal 84, 2-3, numeración Vulgata)
+#     - verse-text-50-juan-0467ac80 (Jn 1, 19-28)
+#     - verse-text-27-isaias-9713dff8 (Is 35, 4)
+#   Nota de derechos sobre las oraciones: ningún misal manual en español en dominio público está
+#   registrado en src/sources/; por ello las tres oraciones latinas (Colecta, Secreta, Poscomunión)
+#   y el Aleluya se presentan en su latín verificado acompañado de exposición descriptiva en español,
+#   sin componer ni reproducir traducciones de oración vocal.
+
+========================================================================
+CONTROL 1: src/sources/calendars/roman-1962/propers.yaml (advent-3, líneas 937-1065)
+========================================================================
+- key: advent-3 (registry '03', season: advent)
+- ordinary_appointments: preface trinitate (CMAA PDF p. 86 / impresa p. 5)
+- Introit: Gaudete in Domino — Phil 4:4-6; Ps 84:2
+- Collect: Aurem tuam, quaesumus, Domine, precibus nostris accommoda: et mentis nostrae tenebras gratia tuae visitationis illustra: Qui vivis et regnas cum Deo Patre in unitate.
+- Epistle: Phil 4:4-7
+- Gradual: Qui sedes, Domine — Ps 79:2-3, 2
+- Alleluia: Alleluia, alleluia. V. Excita, Domine, potentiam tuam, et veni, ut salvos facias nos. Alleluia. (omitido en ferias de Adviento que reanudan esta Misa)
+- Gospel: John 1:19-28
+- Offertory: Benedixisti, Domine — Ps 84:2 y Ps 84:3a (remisisti iniquitatem plebis tuae) bajo reclamo impreso Ps. 84, 2
+- Secret: Devotionis nostrae tibi, quaesumus, Domine, hostia jugiter immoletur: quae et sacri peragat instituta mysterii, et salutare tuum in nobis mirabiliter operetur. Per Dominum.
+- Communion: Dicite: pusillanimes — Isa 35:4 (adaptado)
+- Postcommunion: Imploramus, Domine, clementiam tuam: ut haec divina subsidia, a vitiis expiatos, ad festa ventura nos praeparent. Per Dominum.
+
+========================================================================
+CONTROL 2: Misales históricos en dominio público (Pustet 1862 y Tournai 1889)
+========================================================================
+- Pustet Ratisbona 1862 (artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missale-romanum-1862-text-f34bc7cf, líneas 13678-13832):
+  Concuerda en los diez cuerpos con variantes documentadas: Epístola v. 5 imprime «Dominus enim prope est»; Comunión imprime dativo «Dicite pusillanimis : Confortamini»; añade referencias a las oraciones estacionales pre-1955.
+- Tournai Desclée 1889 (artifact.catholic-church.missale-romanum.1889-tournai-desclee-leo-xiii-recognitum.ia-djvu-ocr-715f57fd, líneas 11265-11500):
+  Concuerda con 1962 en Epístola v. 5 (omite «enim») y en el vocativo de la Comunión («Dicite : Pusillanimes»), mientras imprime íntegras las oraciones estacionales abolidas en 1960.
+
+========================================================================
+CONTROL 3: Texto bíblico de estudio Torres Amat (1883-1884, verbatim)
+========================================================================
+Flp 4, 4: Vivid siempre alegres en el Señor: vivid alegres, repito.
+Flp 4, 5: Sea vuestra modestia patente á todos los hombres: el Señor está cerca.
+Flp 4, 6: No os inquieteis por la solicitud de cosa alguna: mas en todo presentad á Dios vuestras peticiones por medio de la oracion, y de las plegarias, acompañadas de hacimiento de gracias.
+Flp 4, 7: Y la paz de Dios, que sobrepuja á todo entendimiento, sea la guardia de vuestros corazones, y de vuestros sentimientos, en Jesu-Christo.
+Sal 84, 2 (Vg.): Oh Señor, tú has derramado la bendicion sobre tu tierra: tú has libertado del cautiverio á Jacob.
+Sal 84, 3 (Vg.): Perdonado has las maldades de tu pueblo: has sepultado todos sus pecados.
+Sal 79, 2 (Vg.): Escucha, oh tú pastor de Israél, tú que apacientas el pueblo de Joseph, como á ovejas.—Tú que estás sentado sobre los querubines, manifiéstate
+Sal 79, 3 (Vg.): Delante de Ephraim, de Benjamin y de Manassés.—Ostenta tu poder, y ven á salvarnos.
+Jn 1, 19: Y hé aquí el testimonio que dió Juan á favor de Jesus, cuando los Judíos le enviaron de Jerusalem sacerdotes y Levitas, para preguntarle: ¿Tú quién eres?
+Jn 1, 20: Él confesó la verdad, y no la negó: antes protestó claramente: Yo no soy el Christo.
+Jn 1, 21: ¿Pues quién eres? le dijeron: ¿Eres tú Elías? Y dijo: No lo soy. ¿Eres tú el Profeta? Respondió: No.
+Jn 1, 22: ¿Pues quién eres tú, le dijeron, para que podamos dar alguna respuesta á los que nos han enviado? ¿Qué dices de tí mismo?
+Jn 1, 23: Yo soy, dijo entonces, la voz del que clama en el desierto: Enderezad el camino del Señor, como lo tiene dicho el Profeta Isaías.
+Jn 1, 24: Es de saber que los enviados eran de la secta de los Phariséos.
+Jn 1, 25: Y le preguntaron de nuevo, diciendo: ¿Pues cómo bautizas, si tú no eres el Christo, ni Elías, ni el Profeta?
+Jn 1, 26: Respondióles Juan, diciendo: Yo bautizo con agua: pero en medio de vosotros está uno, á quien no conoceis.
+Jn 1, 27: Él es el que ha de venir despues de mí, el cual ha sido preferido á mí, y á quien yo no soy digno de desatar la correa de su zapato.
+Jn 1, 28: Todo esto sucedió en Bethania, la que está á la otra parte del Jordan, donde Juan estaba bautizando.
+Is 35, 4: Decid á los pusilánimes: Ea, buen ánimo, y no temais: mirad á vuestro Dios que viene á ejecutar una justa venganza. Dios mismo en persona vendrá, y os salvará.

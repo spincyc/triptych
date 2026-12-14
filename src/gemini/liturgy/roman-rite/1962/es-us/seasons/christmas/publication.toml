@@ -1,0 +1,41 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "liturgy-reference-v1"
+
+[document.main]
+pdftitle = "Celebrar la Navidad: Manual del tiempo de Navidad en el rito romano de 1962"
+pdfsubject = "Manual del tiempo de Navidad en el rito romano de 1962 (desde las Primeras Vísperas del 24 de diciembre hasta Nona del 5 de enero): teología de la Encarnación y del admirable intercambio; desarrollo histórico del 25 de diciembre, las tres Misas, la Octava, el 1 de enero y el Santísimo Nombre de Jesús; oración, Iglesia doméstica, fiesta, precepto y derecho canónico vigente e histórico; las tres Misas de Navidad, el cortejo de Cristo (san Esteban, san Juan y los Santos Inocentes), el Domingo dentro de la Octava, santo Tomás de Canterbury y san Silvestre, la Octava de Navidad y Circuncisión, el Santísimo Nombre de Jesús y las ferias y sábados marianos del 2 al 5 de enero; con recorrido diario perpetuo, oraciones e himnos latinos recibidos, cánticos bíblicos de estudio, apéndice de alcance y referencias."
+pdfkeywords = "Navidad, tiempo de Navidad, rito romano de 1962, Encarnación, tres Misas, Octava de Navidad, san Esteban, san Juan, Santos Inocentes, Circuncisión, Santísimo Nombre de Jesús, Padres de la Iglesia, oración"
+title-style = "series-detail"
+series-line = "Manual de los tiempos litúrgicos de Triptych"
+title = "Celebrar la Navidad"
+subtitle = "Manual del tiempo de Navidad en el rito romano de 1962"
+title-detail = '''\textit{Missale Romanum} y \textit{Breviarium Romanum} de 1962\\[0.35em]
+según el \textit{Codex Rubricarum} del 26 de julio de 1960'''
+title-notice = '''Para los horarios de Misa de su parroquia y las obligaciones locales de precepto
+o penitencia, consulten su diócesis y el calendario parroquial; \textit{Acerca de este
+libro} explica los libros litúrgicos, los textos bíblicos de estudio y la disciplina
+canónica que aquí se citan.'''
+body = [
+  "sections/01-entrar-en-la-fiesta",
+  "sections/02-el-admirable-intercambio",
+  "sections/03-como-roma-formo-la-navidad",
+  "sections/04-oracion-hogar-y-fiesta",
+  "sections/05-primeras-visperas-y-misa-de-medianoche",
+  "sections/06-misas-de-la-aurora-y-del-dia",
+  "sections/07-el-cortejo-de-cristo",
+  "sections/08-domingo-dentro-de-la-octava",
+  "sections/09-dias-dentro-de-la-octava",
+  "sections/10-la-octava-de-navidad-y-la-circuncision",
+  "sections/11-santisimo-nombre-de-jesus",
+  "sections/12-ferias-de-enero-y-umbral-de-epifania",
+]
+apparatus = [
+  "sections/90-recorrido-diario",
+  "sections/92-oraciones-recibidas",
+  { source = "sections/95-acerca-de-este-libro", roles = ["scope-appendix"] },
+  { source = "sections/99-referencias", roles = ["references"] },
+]

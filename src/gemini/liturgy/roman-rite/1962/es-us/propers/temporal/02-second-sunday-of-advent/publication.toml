@@ -1,0 +1,72 @@
+[[structure]]
+role = "context"
+source = "research/context.md"
+
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "source-dispositions"
+source = "research/source-dispositions.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[document]
+type = "proper-study-v1"
+running-head = "Segundo Domingo de Adviento (1962)"
+
+[document.main]
+pdftitle = "Segundo Domingo de Adviento: Estudio del Misal Romano de 1962"
+pdfsubject = "Estudio extenso desde las fuentes sobre los propios de Dominica secunda Adventus en el Missale Romanum de 1962 (domingo 6 de diciembre de 2026)"
+title = "Segundo Domingo de Adviento"
+subtitle = "Estudio extenso de los propios de la Misa (\\textit{Dominica secunda Adventus})"
+source-line = "\\textit{Missale Romanum} (1962) --- \\textit{Dominica secunda Adventus}, I clase (\\textit{Statio ad S. Crucem in Ierusalem})"
+occasion-line = "Domingo 6 de diciembre de 2026 --- Calendario Romano General universal"
+body = [
+  { component = "opening" },
+  { component = "appointed-text" },
+  { component = "proper-treatment" },
+  { component = "lane-cross-scandal" },
+  { component = "lane-praising-city" },
+  { component = "lane-pilgrim-ascent" },
+  { component = "comparison" },
+]
+apparatus = [
+  { component = "study-scope" },
+  { component = "study-references" },
+]
+
+[document.synthesis]
+pdftitle = "Segundo Domingo de Adviento: Estudio conciso (Misal Romano de 1962)"
+pdfsubject = "Estudio comparativo conciso sobre los propios de Dominica secunda Adventus en el Missale Romanum de 1962 (domingo 6 de diciembre de 2026)"
+title = "Segundo Domingo de Adviento"
+subtitle = "Estudio conciso de los propios de la Misa (\\textit{Dominica secunda Adventus})"
+source-line = "\\textit{Missale Romanum} (1962) --- \\textit{Dominica secunda Adventus}, I clase (\\textit{Statio ad S. Crucem in Ierusalem})"
+occasion-line = "Domingo 6 de diciembre de 2026 --- Calendario Romano General universal"
+opening = [
+  { component = "concise-inventory" },
+  { component = "concise-overview" },
+]
+body = [
+  { component = "concise-themes" },
+  "\\clearpage",
+  { component = "concise-commentary" },
+  { component = "concise-apparatus" },
+]
+
+[document.homily]
+pdftitle = "Segundo Domingo de Adviento: Homilía (Misal Romano de 1962)"
+pdfsubject = "Homilía y nota de fuentes para Dominica secunda Adventus en el Missale Romanum de 1962 (domingo 6 de diciembre de 2026)"
+title = "Segundo Domingo de Adviento"
+subtitle = "Homilía para una asamblea parroquial adulta (\\textit{Dominica secunda Adventus})"
+source-line = "\\textit{Missale Romanum} (1962) --- \\textit{Dominica secunda Adventus}, I clase (\\textit{Statio ad S. Crucem in Ierusalem})"
+occasion-line = "Domingo 6 de diciembre de 2026 --- Calendario Romano General universal"
+homily = [
+  { component = "homily-spoken" },
+]
+apparatus = [
+  { component = "homily-note" },
+]

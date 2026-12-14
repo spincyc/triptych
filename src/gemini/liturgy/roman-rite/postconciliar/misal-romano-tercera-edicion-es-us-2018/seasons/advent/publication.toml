@@ -1,0 +1,39 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "liturgy-reference-v1"
+
+[document.main]
+pdftitle = "En vela ante el Señor que viene: Manual de Adviento en el rito romano posconciliar"
+pdfsubject = "Manual del tiempo de Adviento en el rito romano posconciliar para las diócesis de los Estados Unidos en español: las dos etapas y las tres venidas de Cristo; desarrollo histórico desde Zaragoza hasta la tercera edición típica y el Misal Romano de 2018; la Misa, la Liturgia de las Horas y la Iglesia doméstica; disciplina vigente, sobriedad litúrgica y calendario propio de los Estados Unidos incluyendo el 8 y el 12 de diciembre; las cuatro semanas en los ciclos A, B y C del Leccionario, las ferias privilegiadas del 17 al 24 de diciembre, las grandes antífonas «O» y el umbral de Belén; con recorrido diario perpetuo, oraciones e himnos latinos recibidos y cánticos bíblicos de estudio, apéndice de alcance y referencias."
+pdfkeywords = "Adviento, rito romano posconciliar, Misal Romano, Leccionario, Liturgia de las Horas, Inmaculada Concepción, Nuestra Señora de Guadalupe, Antífonas O, Padres de la Iglesia, Belén"
+title-style = "series-detail"
+series-line = "Manual de los tiempos litúrgicos de Triptych"
+title = "En vela ante el Señor que viene"
+subtitle = "Manual de Adviento en el rito romano posconciliar"
+title-detail = '''\textit{Missale Romanum} (tercera edición típica, 2002/2008) y \textit{Misal Romano, tercera edición} para las diócesis de los Estados Unidos (2018)\\[0.35em]
+con el \textit{Leccionario} mexicano en uso en los Estados Unidos y la \textit{Liturgia de las Horas}'''
+title-notice = '''Para los horarios de Misa de su parroquia, los avisos del calendario local y
+las disposiciones diocesanas, consulten su diócesis y el boletín parroquial; al
+final de este manual constan los libros normativos, los límites de derechos de
+autor y la disciplina vigente de la Iglesia.'''
+body = [
+  "sections/01-entrar-en-el-tiempo",
+  "sections/02-dos-etapas-y-tres-venidas",
+  "sections/03-historia-hasta-la-tercera-edicion",
+  "sections/04-misa-horas-e-iglesia-domestica",
+  "sections/05-ley-disciplina-y-calendario-de-estados-unidos",
+  "sections/06-primera-semana",
+  "sections/07-segunda-semana-y-fiestas-marianas",
+  "sections/08-tercera-semana",
+  "sections/09-del-17-al-24-de-diciembre-y-cuarta-semana",
+  "sections/10-el-umbral-de-belen",
+]
+apparatus = [
+  "sections/90-recorrido-diario",
+  "sections/92-oraciones-recibidas",
+  { source = "sections/95-acerca-de-este-libro", roles = ["scope-appendix"] },
+  { source = "sections/99-referencias", roles = ["references"] },
+]

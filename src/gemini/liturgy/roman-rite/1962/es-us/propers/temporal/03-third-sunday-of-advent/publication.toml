@@ -1,0 +1,72 @@
+[[structure]]
+role = "context"
+source = "research/context.md"
+
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "source-dispositions"
+source = "research/source-dispositions.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[document]
+type = "proper-study-v1"
+running-head = "Tercer Domingo de Adviento (1962)"
+
+[document.main]
+pdftitle = "Tercer Domingo de Adviento: estudio del Misal Romano de 1962"
+pdfsubject = "Estudio amplio basado en fuentes primarias para la Dominica tertia Adventus en el Missale Romanum de 1962 (domingo 13 de diciembre de 2026)"
+title = "Tercer Domingo de Adviento"
+subtitle = "Estudio amplio del Propio de la Misa (\\textit{Dominica tertia Adventus})"
+source-line = "\\textit{Missale Romanum} (1962) --- \\textit{Dominica tertia Adventus}, I clase (\\textit{Statio ad S. Petrum})"
+occasion-line = "Domingo 13 de diciembre de 2026 --- Calendario Romano General universal"
+body = [
+  { component = "opening" },
+  { component = "appointed-text" },
+  { component = "proper-treatment" },
+  { component = "lane-hidden-presence" },
+  { component = "lane-joy-under-trial" },
+  { component = "lane-ordered-joy" },
+  { component = "lane-stational-vigil" },
+  { component = "comparison" },
+]
+apparatus = [
+  { component = "study-scope" },
+  { component = "study-references" },
+]
+
+[document.synthesis]
+pdftitle = "Tercer Domingo de Adviento: estudio conciso del Misal Romano de 1962"
+pdfsubject = "Estudio comparativo conciso para la Dominica tertia Adventus en el Missale Romanum de 1962 (domingo 13 de diciembre de 2026)"
+title = "Tercer Domingo de Adviento"
+subtitle = "Estudio comparativo conciso del Propio de la Misa (\\textit{Dominica tertia Adventus})"
+source-line = "\\textit{Missale Romanum} (1962) --- \\textit{Dominica tertia Adventus}, I clase (\\textit{Statio ad S. Petrum})"
+occasion-line = "Domingo 13 de diciembre de 2026 --- Calendario Romano General universal"
+opening = [
+  { component = "concise-inventory" },
+  { component = "concise-overview" },
+]
+body = [
+  { component = "concise-themes" },
+  { component = "concise-commentary" },
+  { component = "concise-apparatus" },
+]
+
+[document.homily]
+pdftitle = "Tercer Domingo de Adviento: homilía (Misal Romano de 1962)"
+pdfsubject = "Homilía hablada y nota sobre fuentes para la Dominica tertia Adventus en el Missale Romanum de 1962 (domingo 13 de diciembre de 2026)"
+title = "Tercer Domingo de Adviento"
+subtitle = "Homilía para una asamblea parroquial adulta (\\textit{Dominica tertia Adventus})"
+source-line = "\\textit{Missale Romanum} (1962) --- \\textit{Dominica tertia Adventus}, I clase (\\textit{Statio ad S. Petrum})"
+occasion-line = "Domingo 13 de diciembre de 2026 --- Calendario Romano General universal"
+homily = [
+  { component = "homily-spoken" },
+]
+apparatus = [
+  { component = "homily-note" },
+]

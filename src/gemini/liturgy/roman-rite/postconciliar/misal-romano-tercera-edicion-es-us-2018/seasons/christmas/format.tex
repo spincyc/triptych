@@ -1,0 +1,35 @@
+% El Verbo se hizo carne (edición Gemini, es-US): formato local.
+% Solo presentación tipográfica; el contenido pertenece a las secciones.
+%
+% Hoja apta para edición web: sin landscape, sin multicols, sin TikZ y sin
+% pares de minipages.
+
+\usepackage{xurl}
+\providecommand{\work}[1]{\textit{#1}}
+
+\setlength{\emergencystretch}{3.0em}
+\widowpenalty=10000
+\clubpenalty=10000
+\displaywidowpenalty=10000
+
+% Mantener intactos en una sola página los recuadros de oraciones, antífonas e himnos.
+\renewtcolorbox{massbox}[1]{
+  enhanced,
+  colback=white,
+  colframe=black,
+  colbacktitle=white,
+  coltitle=black,
+  boxrule=0.55pt,
+  sharp corners,
+  left=7pt,
+  right=7pt,
+  top=4pt,
+  bottom=4pt,
+  toptitle=3pt,
+  bottomtitle=3pt,
+  titlerule=0.45pt,
+  before skip=8pt,
+  after skip=8pt,
+  title={#1},
+  fonttitle=\small\bfseries
+}

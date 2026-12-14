@@ -1,0 +1,41 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "liturgy-reference-v1"
+
+[document.main]
+pdftitle = "Velar en Adviento: Manual del tiempo de Adviento en el rito romano de 1962"
+pdfsubject = "Manual del tiempo de Adviento en el rito romano de 1962 para lectores católicos de habla hispana en los Estados Unidos: las tres venidas del Señor; el desarrollo histórico desde Zaragoza y las Galias hasta los libros típicos de 1962; la oración, la Iglesia doméstica y las obras de misericordia; la penitencia, la confesión y la distinción entre la disciplina histórica, el derecho de 1962 y la ley canónica vigente; las cuatro semanas de Adviento, la Inmaculada Concepción y el contexto guadalupano, el domingo Gaudete, las Témporas de invierno y la Misa Rorate, las siete grandes antífonas «O», la Vigilia de la Natividad y el misterio de Belén; con recorrido diario perpetuo, oraciones e himnos latinos recibidos y cánticos bíblicos de estudio, apéndice de alcance y referencias."
+pdfkeywords = "Adviento, rito romano de 1962, Missale Romanum, Breviarium Romanum, Codex Rubricarum, Padres de la Iglesia, Témporas de invierno, Misa Rorate, Antífonas O, Belén, ayuno, oración, confesión"
+title-style = "series-detail"
+series-line = "Manual de los tiempos litúrgicos de Triptych"
+title = "Velar en Adviento"
+subtitle = "Manual del tiempo de Adviento en el rito romano de 1962"
+title-detail = '''\textit{Missale Romanum} y \textit{Breviarium Romanum} de 1962\\[0.35em]
+bajo el \textit{Codex Rubricarum} del 26 de julio de 1960'''
+title-notice = '''Para los horarios litúrgicos de su parroquia y las obligaciones locales de
+precepto o penitencia, consulten su diócesis y el boletín parroquial; el
+apéndice \textit{Acerca de este libro} detalla los libros litúrgicos, los textos
+de estudio y el derecho eclesiástico citados aquí.'''
+body = [
+  "sections/01-entrar-en-la-vigilia",
+  "sections/02-tres-venidas-y-un-solo-senor",
+  "sections/03-como-aprendio-la-iglesia-a-esperar",
+  "sections/04-oracion-hogar-y-misericordia",
+  "sections/05-penitencia-confesion-y-ley",
+  "sections/06-primera-semana",
+  "sections/07-segunda-semana",
+  "sections/08-tercera-semana",
+  "sections/09-temporas-de-invierno",
+  "sections/10-cuarta-semana-y-grandes-antifonas",
+  "sections/11-vigilia-de-navidad",
+  "sections/12-belen-y-la-noche-santa",
+]
+apparatus = [
+  "sections/90-recorrido-diario",
+  "sections/92-oraciones-recibidas",
+  { source = "sections/95-acerca-de-este-libro", roles = ["scope-appendix"] },
+  { source = "sections/99-referencias", roles = ["references"] },
+]

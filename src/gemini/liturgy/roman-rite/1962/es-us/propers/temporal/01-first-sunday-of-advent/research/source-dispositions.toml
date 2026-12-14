@@ -1,0 +1,1223 @@
+# Reusable-source and Catena admission dispositions for Primer Domingo de Adviento (1962, es-US).
+# Reconciled deterministically against research/source-bindings.toml on 2026-12-13.
+
+schema = 1
+contract = "proper-study-source-dispositions-v1"
+document = "liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent"
+numbering = "vulgate"
+
+[[sources]]
+id = "missale-1962-cmaa-facsimile-pdf"
+binding_index = 1
+binding_sha256 = "d13d570da4f5a51d7aa191dd6eb221f2f30d28f65de10710d7d45c336890b2bf"
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
+source_fingerprint = "sha256:489586789f24da05ee18ba23686f134dd71e18c7a91bd4b22190fa922d10dd76"
+locus = "Dominica prima Adventus, pp. 1-2 (PDF pp. 82-83)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Control litúrgico oficial del Misal Romano de 1962; no es comentario bíblico."
+
+[[sources]]
+id = "missale-1962-advent-1-orations-collation"
+binding_index = 2
+binding_sha256 = "f70ee5717c5e7558c5ef301e4ecbd3308fbc0810aedfe052c6f400859dcceb47"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.temporal-advent-1-orations"
+source_fingerprint = "sha256:e61eebeb0768ad1a5cf1779419470f3c351baa2dec6f33ed39f693b038f40f40"
+locus = "Colecta, Secreta y Poscomunión de Dominica I Adventus (unidades 2, 8, 10)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Control de colación litúrgica de las tres oraciones de 1962; no es comentario bíblico."
+
+[[sources]]
+id = "missale-1962-advent-1-epistle-collation"
+binding_index = 3
+binding_sha256 = "ec32ed586da78c55a859b76580429ad3eff514d619047b657f0983fba28a991a"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.primary-advent-1-epistle-word-collation-2026-10-20"
+source_fingerprint = "sha256:bce284b5deb8cb26cd0cdd3656cd08c3ce008c51c1093ae8e623e9580a194e56"
+locus = "Epístola de Dominica I Adventus (Rm 13, 11-14a, unidad 3)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Control textual litúrgico de la Epístola de 1962; no es comentario bíblico."
+
+[[sources]]
+id = "missale-1962-advent-1-station-heading"
+binding_index = 4
+binding_sha256 = "90000062c1ad91443222e29f38d3d385fbdb5a853121838a07e595d328623edd"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.advent-primer-20261119-advent-christmas-stations"
+source_fingerprint = "sha256:9507fce3b0e7a1a1674561f6bbbb04a5d71e560d795e7f76b772dd60c1b6cd2b"
+locus = "Statio ad S. Mariam maiorem (p. 1 / PDF p. 82)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Rúbrica estacional del Misal de 1962; no es comentario bíblico."
+
+[[sources]]
+id = "missale-1962-advent-1-scriptural-propers-and-rubrics-collation"
+binding_index = 5
+binding_sha256 = "6b6a887b17d4f76f10be7df23b36bb90aa90c7eb20e46eb9a25ef8d52103847b"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.temporal-advent-1-scriptural-propers-and-rubrics-collation-2026-11-25"
+source_fingerprint = "sha256:d6e1e1fe86a58bfa75d64e0c98fcdda5925eb5b3d61e60fc8b831a0d78700f7a"
+locus = "Encabezamientos, rúbricas y propios bíblicos de Dominica prima Adventus (unidades 1, 4, 5, 6, 7, 9)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Registro de colación litúrgica oficial; no es comentario bíblico."
+
+[[sources]]
+id = "missale-1962-rubricae-generales-missalis"
+binding_index = 6
+binding_sha256 = "95ae75d37b932a665b40d8d5492ba728178531654aed8666d2d253ca188265d9"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.rubricae-generales-missalis"
+source_fingerprint = "sha256:33a6853806d9d65ee4a5e322277e7656ca592fb02d9b995f655c2767f992ce84"
+locus = "Rubricae generales Missalis, nn. 424-432 y 466-510"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto normativo de rúbricas del Misal; no es comentario bíblico."
+
+[[sources]]
+id = "missale-1962-comm-saturnini-29-nov"
+binding_index = 7
+binding_sha256 = "06b140da477ef2fdeb3d601c0162769cad0a816dec853166be9d6e378dfe6f05"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.phase2-comm-s-saturnini-martyris-orations-recheck-2026-10-22"
+source_fingerprint = "sha256:133e22b39a66d826a9419232a9b09d038e7bff885a6b74c443978281114cbe11"
+locus = "Conmemoración de san Saturnino mártir (29 de noviembre)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Colación del calendario santoral para resolver la ocurrencia del 29 de noviembre de 2026; no es comentario bíblico."
+
+[[sources]]
+id = "editorial-projection-advent-1-collect"
+binding_index = 8
+binding_sha256 = "7b85d614960322ccfe085d4e00dd59109bf94c56c76bb4083f7183f8ee249b1c"
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-09-03.advent-1-collect"
+source_fingerprint = "sha256:b2b3aacd5fa1e349a7a2f488f3e909a463f844c53657a69f3a973339eb9fa667"
+locus = "Colecta Excita, quaesumus (1962)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto litúrgico primario de la Colecta; no es comentario bíblico."
+
+[[sources]]
+id = "editorial-projection-advent-1-secret"
+binding_index = 9
+binding_sha256 = "592f032a476d243d5ef3366d2f4becfb1ef5f80ca3306db68ad94663d2c7f863"
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-09-03.advent-1-secret"
+source_fingerprint = "sha256:ce9ab77f09b4c581bf7b5c112185f48b49b349683f3ce2d639ce1014ce5f4cc0"
+locus = "Secreta Haec sacra nos (1962)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto litúrgico primario de la Secreta; no es comentario bíblico."
+
+[[sources]]
+id = "editorial-projection-advent-1-postcommunion"
+binding_index = 10
+binding_sha256 = "ee5b44ecb5fbecf6dc5f5368cb2668cf2ebdc97afeae0b44ea667cffbc856896"
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-09-03.advent-1-postcommunion"
+source_fingerprint = "sha256:0298372b31045d2310cb1c8648054da94bc6b7cc10e09d0c70beb84a4b8d6b9e"
+locus = "Poscomunión Suscipiamus, Domine (1962)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto litúrgico primario de la Poscomunión; no es comentario bíblico."
+
+[[sources]]
+id = "editorial-projection-advent-1-epistle"
+binding_index = 11
+binding_sha256 = "3b39636343d9539110b9ccb0e8f9dd0b0927e2ebef9ad05bac98d8be473a227b"
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-10-20.primary-advent-1-epistle"
+source_fingerprint = "sha256:b8dd9bde3255b257f46b039d578e9371ead50e3b128ec73296d038de17a4d1ce"
+locus = "Epístola de Dominica I Adventus (Rm 13, 11-14a)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto litúrgico primario de la Epístola; no es comentario bíblico."
+
+[[sources]]
+id = "missale-pustet-1862-advent-1"
+binding_index = 12
+binding_sha256 = "92d3e284851d402883c618c0aa385f31456f7774da57058cf572f243d804b95a"
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missale-romanum-1862-text-f34bc7cf"
+source_fingerprint = "sha256:efd4426beabe5385be4e5df4542255c488fe460dee069ab999231255702d5b0f"
+locus = "Dominica I Adventus, pp. 1-3"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Misal latino anterior a 1931 en dominio público; no es comentario bíblico."
+
+[[sources]]
+id = "missale-tournai-1889-advent-1"
+binding_index = 13
+binding_sha256 = "5eaae1e4a851739c7dc88ed1120ccaabd53fca4ecaa9e3cf2b789c2bf8964d8c"
+source_id = "artifact.catholic-church.missale-romanum.1889-tournai-desclee-leo-xiii-recognitum.ia-djvu-ocr-715f57fd"
+source_fingerprint = "sha256:1e2fa64e68288f89f1e52927076ec6f28c9bbf68e9feabcb6ed4ba4235d194ce"
+locus = "Dominica I Adventus, líneas 10746-10995"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Misal latino anterior a 1931 en dominio público; no es comentario bíblico."
+
+[[sources]]
+id = "missale-tours-mame-1922-advent-1-epistle"
+binding_index = 14
+binding_sha256 = "2a2c02d9fdf1671321c6afb8a0051c7fc9d1135afb12b434231bbca8607c9abe"
+source_id = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.adapted-primary-readings-la-checked-e3a67098"
+source_fingerprint = "sha256:73b8db18243b8ce0fa2442202f4639612183e4288252f83d9dc54ce15876a5e6"
+locus = "Dominica I Adventus, Epístola, p. 2"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Testigo litúrgico latino anterior a 1931; no es comentario bíblico."
+
+[[sources]]
+id = "cummiskey-1861-trinity-and-common-prefaces"
+binding_index = 15
+binding_sha256 = "1d958ac3af72bb295247c46422076027bacbd2568da6d078784c37408dd5204c"
+source_id = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.praefationes-la"
+source_fingerprint = "sha256:4dd570d15a594e4ab3b870a81e16e96c4802adaf6907f2f26dd29b76fdaae4ff"
+locus = "Praefatio de SS. Trinitate y Praefatio communis"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Testigo litúrgico latino anterior a 1931; no es comentario bíblico."
+
+[[sources]]
+id = "aas-52-1960-codex-rubricarum-segment"
+binding_index = 16
+binding_sha256 = "e7ce86b1ad4ff05fce6d5ebba24b61eab51bbb5ee7137d2fd3088744f0c4fa7c"
+source_id = "segment.catholic-church.rubricae-breviarii-et-missalis-romani.latin-aas-52-1960.aas-52-1960-pages-597-740"
+source_fingerprint = "sha256:99b9d84223f3698f1d43229d0b0e28b639070ce3f4be3c6dad3b841212af8650"
+locus = "AAS 52 (1960), pp. 597-740"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Legislación litúrgica promulgada; no es comentario bíblico."
+
+[[sources]]
+id = "aas-52-1960-rg-11"
+binding_index = 17
+binding_sha256 = "cf8398968c5fa865eadd772dcde22260d36c8284eda9e99ae7c22020dc1d4727"
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-n-11"
+source_fingerprint = "sha256:2e532db18520e09220660589cc9f884013594095145c3ddd201ea90b28108994"
+locus = "RG 11"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Rúbrica litúrgica oficial del Codex rubricarum (AAS 52, 1960); no es comentario bíblico."
+
+[[sources]]
+id = "aas-52-1960-rg-15"
+binding_index = 18
+binding_sha256 = "2a71f416c0334ec3b8a5307a1875d1111bdaa5b0de79303c1722b2bb079bba90"
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-n-15"
+source_fingerprint = "sha256:f2d23dea01ef2313547285ec663d0c2cb798587609a9b3cc0a6ec26992939cc8"
+locus = "RG 15"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Rúbrica litúrgica oficial del Codex rubricarum (AAS 52, 1960); no es comentario bíblico."
+
+[[sources]]
+id = "aas-52-1960-rg-20"
+binding_index = 19
+binding_sha256 = "f9bcb81469adc869083041f9538f69adb179a07057d6541dec198cae2451918a"
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-n-20"
+source_fingerprint = "sha256:8743e239509513b90235f4459a2e7cd71c155c471796d31663e372d81ac6bca5"
+locus = "RG 20"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Rúbrica litúrgica oficial del Codex rubricarum (AAS 52, 1960); no es comentario bíblico."
+
+[[sources]]
+id = "aas-52-1960-rg-24-25"
+binding_index = 20
+binding_sha256 = "e6c0b191b4c6114dea976b10fbc518bd53b72b94a0c4fb2cd872fb1df6e9d806"
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-nn-24-25"
+source_fingerprint = "sha256:93272fbb1357d0facfe30dace275fe8343799dad47a7288eb1e2f5d2436f4bbb"
+locus = "RG 24-25"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Rúbrica litúrgica oficial del Codex rubricarum (AAS 52, 1960); no es comentario bíblico."
+
+[[sources]]
+id = "aas-52-1960-rg-71"
+binding_index = 21
+binding_sha256 = "6b77a7cca577d4eabc3809a5ac31b736ef29bb3535d4a38168adbe7997fa1bf7"
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-n-71"
+source_fingerprint = "sha256:ea51ae0e3415f72558bc2af42dbae005775d533d4e562e753b4dce2eec25ac27"
+locus = "RG 71"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Rúbrica litúrgica oficial del Codex rubricarum (AAS 52, 1960); no es comentario bíblico."
+
+[[sources]]
+id = "aas-52-1960-rg-91-tabella"
+binding_index = 22
+binding_sha256 = "64dba710942855d737ee52671ea5c8b42187554115b239bfea90fc8f847add61"
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-n-91-tabella"
+source_fingerprint = "sha256:481f0e79f6d8a63ff2e9e97c9c6c2da1c522327ccf6cbff1582c5fb45cdd56c7"
+locus = "RG 91"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Rúbrica litúrgica oficial del Codex rubricarum (AAS 52, 1960); no es comentario bíblico."
+
+[[sources]]
+id = "aas-52-1960-rg-109"
+binding_index = 23
+binding_sha256 = "f556124f7c6e4283e63499e8a7b851278db5a8d74f9477b8a62fd734ac73d3ea"
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-n-109"
+source_fingerprint = "sha256:616918d69863262b141ac58be07855fe25091fdebe569306754e14496ab4de0e"
+locus = "RG 109"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Rúbrica litúrgica oficial del Codex rubricarum (AAS 52, 1960); no es comentario bíblico."
+
+[[sources]]
+id = "aas-52-1960-rg-111-a"
+binding_index = 24
+binding_sha256 = "3e590312fea0a30d821a6d92c914ccf8a94a960a97f0e1d007604cde55293522"
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-n-111-a"
+source_fingerprint = "sha256:69435d78b9b5e513062ff3e93539a3e41f383a77fdfc4298ed06719dfeeff32c"
+locus = "RG 111 a"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Rúbrica litúrgica oficial del Codex rubricarum (AAS 52, 1960); no es comentario bíblico."
+
+[[sources]]
+id = "aas-52-1960-rg-131"
+binding_index = 25
+binding_sha256 = "f4ea0e5c25b8109563585e0d3c1ac5ee6eb3f60bb4a09c12f8e216fd88556c1c"
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-n-131"
+source_fingerprint = "sha256:be44965aafdfd303cad3bc6848db14fa9c8c66406a1f9a86d38114411a856186"
+locus = "RG 131"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Rúbrica litúrgica oficial del Codex rubricarum (AAS 52, 1960); no es comentario bíblico."
+
+[[sources]]
+id = "aas-52-1960-rg-137"
+binding_index = 26
+binding_sha256 = "60a97878070d64fad674980f31fcc83855020ef2442b0219682db20b544dd9de"
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-n-137"
+source_fingerprint = "sha256:efeba9361129f692653ca8f52bd0be548cfbf32d5b09ca68c5165d44f35f3af6"
+locus = "RG 137"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Rúbrica litúrgica oficial del Codex rubricarum (AAS 52, 1960); no es comentario bíblico."
+
+[[sources]]
+id = "aas-52-1960-rgmr-299"
+binding_index = 27
+binding_sha256 = "2da2fe0560bf39d92838be6a70e389acec93dbf4755b2157d43abcdfcb82c5e0"
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-missalis-n-299"
+source_fingerprint = "sha256:ba322ea0a01a577dc7bc8136adc20aeef38de4e529b9bbfb48897b4e76a70d9c"
+locus = "RGMR 299"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Rúbrica litúrgica oficial del Codex rubricarum (AAS 52, 1960); no es comentario bíblico."
+
+[[sources]]
+id = "aas-52-1960-rgmr-507"
+binding_index = 28
+binding_sha256 = "47828163c0aa26cc051dc48633e7a8563acd1a506a08521e2c8daa074fbe51c2"
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-missalis-n-507"
+source_fingerprint = "sha256:b98b470c11092ed4a9ce240f8e7d67e68e33ad60bd21443966c35eee6b999935"
+locus = "RGMR 507"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Rúbrica litúrgica oficial del Codex rubricarum (AAS 52, 1960); no es comentario bíblico."
+
+[[sources]]
+id = "fssp-france-ordo-2026-11-29"
+binding_index = 29
+binding_sha256 = "7cf57574c6827762ad270845a67fc2d69055b60be5f81e93942a6210e0b4593e"
+source_id = "artifact.fssp-france.ordo-du-mois.2026-11-22-web.ordo-2404c50f"
+source_fingerprint = "sha256:49f53c4ba80e2c8846cd999f70e4d97f21fe26e7b9b0d2a1bd032e30c93989c6"
+locus = "29 de noviembre de 2026 (Primer Domingo de Adviento, I clase, morado)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Ordo institucional fechado para control de vigencia; no es comentario bíblico."
+
+[[sources]]
+id = "icrsp-france-ordo-2026-11-29"
+binding_index = 30
+binding_sha256 = "75a612da58348c1e8a8f3beaee58608dcdc1d49b19c20b635e54888c52b930c1"
+source_id = "artifact.icrsp-france.ordo.2026-11-22-web.ordo-973580cb"
+source_fingerprint = "sha256:952915df8799fa6c04f8c9b0ccfd3fdcd3b3b940486d55497459800dbb32cf78"
+locus = "29 de noviembre de 2026 (Primer Domingo de Adviento)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Ordo institucional fechado para control de vigencia; no es comentario bíblico."
+
+[[sources]]
+id = "hadrianum-wilson-1915-advent-1-collect"
+binding_index = 31
+binding_sha256 = "19ab14e45df7d0f747454395b035dd6a10237a97ae997cf377027029e49404d4"
+source_id = "passage.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.advent-sundays-a3"
+source_fingerprint = "sha256:a3f85dd3a13af74b00126f8bcfe2a5e484f094225491532387e297af33219590"
+locus = "Hadrianum, Dominica prima, p. 113 (Colecta)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Sacramentario litúrgico antiguo; no es comentario bíblico."
+
+[[sources]]
+id = "hadrianum-wilson-1915-advent-1-secret-postcommunion"
+binding_index = 32
+binding_sha256 = "953b82a89b7241b84ff27173b6d560cc3a4fad7a0828deb9d11dd7b62ad7fc7f"
+source_id = "artifact.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.pdf-text-layout-6ca97fd7"
+source_fingerprint = "sha256:0da5f3259e645fa4908aa632beef47483824fccf4e5b83ddc7e60b0f313fe9bb"
+locus = "Hadrianum, Dominica prima, p. 113 (Secreta y Poscomunión)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Sacramentario litúrgico antiguo; no es comentario bíblico."
+
+[[sources]]
+id = "gelasianum-wilson-1894-advent-five-missae"
+binding_index = 33
+binding_sha256 = "976b8ab64a42794577c5793cdbc50e5d1fac7bf06d2a8e288f1274fd0b0138d5"
+source_id = "passage.catholic-church.sacramentarium-gelasianum-vetus.wilson-1894.advent-five-missae-a3"
+source_fingerprint = "sha256:091980ed3c68fbbb1abccba128dc3bdab93d9de8c87b37f8c0f963d79bfe5f80"
+locus = "Sacramentario Gelasiano II, LXXX-LXXXIV, pp. 214-218"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Sacramentario litúrgico antiguo; no es comentario bíblico."
+
+[[sources]]
+id = "gelasianum-wilson-1894-intro-five-advent-missae"
+binding_index = 34
+binding_sha256 = "e0f327d549b32cf475c85e25cdaba87629ee2a8e784a4b46fc087a1b47c32d84"
+source_id = "passage.catholic-church.sacramentarium-gelasianum-vetus.wilson-1894.intro-five-advent-missae-a3"
+source_fingerprint = "sha256:d2979455475ec33c0ee5dc2ae893bd84932f4002cb6ac0f8ff9abcf13a52c695"
+locus = "Wilson 1894, Introducción, p. lxxi"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Estudio histórico-litúrgico; no es comentario bíblico."
+
+[[sources]]
+id = "vulgate-clementine-psalms-control"
+binding_index = 35
+binding_sha256 = "a6b378b2b5cf5dd45ce64cc803f0deb33d939629ee26380f21d9012b0ccf55cd"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+locus = "Sal 24, 1-4; 84, 8. 13; 79, 1-4; 47, 9-12 (Vulgata)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto bíblico canónico latino; no es comentario."
+
+[[sources]]
+id = "vulgate-clementine-romans-control"
+binding_index = 36
+binding_sha256 = "0b8ca45e7653043666f1e26728c07db366fac053dd1b4eb9cf5913008063455b"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-52-romans-b5092f0e"
+source_fingerprint = "sha256:ea1ee4fa64e6aba7f80af9f1c6ef053bdfaaed70f99b318dbe7d10ed2db4b697"
+locus = "Rm 13, 1-14 (Vulgata)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto bíblico canónico latino; no es comentario."
+
+[[sources]]
+id = "vulgate-clementine-luke-control"
+binding_index = 37
+binding_sha256 = "da3a3fcc3f14a218387fa9d95daaf13208c7fd166fec61ff80db0c107abbc348"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-49-luke-28ae5d9a"
+source_fingerprint = "sha256:c5eb7131bf4e265eeb034ea4bcbceb09f8cddff2c696746f2b4545321b823993"
+locus = "Lc 21, 1-38 (Vulgata)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto bíblico canónico latino; no es comentario."
+
+[[sources]]
+id = "torres-amat-1883-salmos"
+binding_index = 38
+binding_sha256 = "dc2bd4b2139f4d251cca8a421da5673e8beb462822d128c8df9e8a899393f566"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
+source_fingerprint = "sha256:27b466bd733b9a016c2d61a5897a0a18f39c92095f65b024ebff4b2206e749e0"
+locus = "Sal 24 (25), 1-5; Sal 84 (85), 8. 12-14 (Torres Amat 1883-1884)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Traducción bíblica española de dominio público usada como texto de estudio; no es comentario."
+
+[[sources]]
+id = "torres-amat-1883-romanos"
+binding_index = 39
+binding_sha256 = "020ab60ca46dfc2218791d1ff7f3ee0ba79abba9e2c40ea0843464f07c3e522c"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-52-romanos-873e1b3c"
+source_fingerprint = "sha256:a0c4084e1ddc6597ef891a73d6bbd4b2bb8122ad2fd1d1d4f4c1050c34c3ba74"
+locus = "Rm 13, 10-14 (Torres Amat 1883-1884)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Traducción bíblica española de dominio público usada como texto de estudio; no es comentario."
+
+[[sources]]
+id = "torres-amat-1883-lucas"
+binding_index = 40
+binding_sha256 = "bfa3af540938dde7f4fb6fdc7d566e66b933efb79c0c534f4edfb07df125e9f9"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-49-lucas-4892c304"
+source_fingerprint = "sha256:eff7e7bffbecf72c6176dffecd2f30fbc02c51adcddbf44a686882df35d27786"
+locus = "Lc 21, 24-36 (Torres Amat 1883-1884)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Traducción bíblica española de dominio público usada como texto de estudio; no es comentario."
+
+[[sources]]
+id = "gregory-hom-1-luke-21-la"
+binding_index = 41
+binding_sha256 = "bf2d3e7d2d6101c15c3a3929cc6992b7bddfdb2d44fc57de7c2dae2607a7d225"
+source_id = "passage.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.1.1-5-luke-21"
+source_fingerprint = "sha256:10ea6f9bd6c4202b893416ad9054f94b6355362d4b93f55783820b29c90c23c3"
+locus = "Homilia I in Evangelia §§1-6 (Lc 21, 25-33)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.1.1-5-luke-21"]
+reason = "Pasaje latino verificado y admitido en la Catena sobre Lc 21, 25-33."
+
+[[sources]]
+id = "gregory-hom-1-1-migne-la"
+binding_index = 42
+binding_sha256 = "6f534adba9bdce5f5af65065934fefe7d527b96dbb4cf4fd8dbd9abeac49e3cd"
+source_id = "passage.gregory-the-great.homiliae-in-evangelia.latin-migne-pl76-garnier-1878.1.1"
+source_fingerprint = "sha256:8fe4b7f83462549cbcd2bd54d63813193b33908f18b2b3f024434e7ba0875c3c"
+locus = "Homilia I §1 (PL 76, col. 1077 C)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = []
+missing_criteria = ["natural-excerpt-boundary", "scripture-extent"]
+reason = "Prólogo de dos frases en PL 76; la homilía completa ya está admitida en 1.1-5-luke-21."
+
+[[sources]]
+id = "gregory-hom-1-5-migne-la"
+binding_index = 43
+binding_sha256 = "207d61384d6b2a0f3a447e9707b8bd408a57c46718d348253fb977ad535a51ea"
+source_id = "passage.gregory-the-great.homiliae-in-evangelia.latin-migne-pl76-garnier-1878.1.5"
+source_fingerprint = "sha256:f6141548700309f22ba242674d96fa700ad63f8da8c578b151ae444724313d84"
+locus = "Homilia I §5 (PL 76, col. 1080 C-D)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [
+  { token = "Luke", first_chapter = 21, first_verse = 25, last_chapter = 21, last_verse = 26 },
+]
+missing_criteria = ["lemma-exposition-admission-policy"]
+reason = "Párrafo inicial de §5 en PL 76; la homilía completa ya está admitida en 1.1-5-luke-21."
+
+[[sources]]
+id = "ambrose-in-lucam-csel-10-36-la"
+binding_index = 44
+binding_sha256 = "068687b86868cdf859d868a2fd21dd46217b26af234a862dda917769496c9cb4"
+source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-csel32-latin.10-36"
+source_fingerprint = "sha256:84e65747523ebebf0f08556a4bd906b0783b64576d17f53ae84ff7904e8529aa"
+locus = "Expositio Evangelii secundum Lucam X, 36-45 (CSEL 32/4)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [
+  { token = "Luke", first_chapter = 21, first_verse = 25, last_chapter = 21, last_verse = 30 },
+]
+missing_criteria = ["catena-admission-review"]
+reason = "Pasaje latino crítico CSEL 32/4 verificado directamente como base de la traducción propia del latín; su admisión separada en Catena está pendiente (X, 44 ya está admitido en Migne)."
+
+[[sources]]
+id = "ambrose-in-lucam-luke-21-29-la"
+binding_index = 45
+binding_sha256 = "483a6e562f585921ba0af9234cc4a099d89f1b48e3c3835b25d3e1b5c4d8e1f3"
+source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-07-25.luke-21-29"
+source_fingerprint = "sha256:4ba3d50dc85dd210cc63282c9aabc070de4b4ae9b9ad05053e656cbc62f404a9"
+locus = "Expositio Evangelii secundum Lucam X, 44 (Lc 21, 29-30)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-07-25.luke-21-29"]
+reason = "Pasaje latino verificado y admitido en la Catena sobre Lc 21, 29-30."
+
+[[sources]]
+id = "cyril-luke-21-25-28-grc"
+binding_index = 46
+binding_sha256 = "0b450cee05d05090be7eb1a41ecf2012ee025ee24e02d04d4e453bc1edb63a31"
+source_id = "passage.cyril-of-alexandria.commentary-on-luke.2026-sophia-scriptura-pg72-greek.luke-21-25-28"
+source_fingerprint = "sha256:ab22f6a1e36addaf347379559e36cd4bb143554dc26d2bc573ff51771964259a"
+locus = "In Lucae Evangelium, sobre Lc 21, 25-28 (PG 72, griego)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [
+  { token = "Luke", first_chapter = 21, first_verse = 25, last_chapter = 21, last_verse = 28 },
+]
+missing_criteria = ["catena-admission-review"]
+reason = "Pasaje griego verificado directamente como testigo original de San Cirilo; pendiente de revisión para admisión en Catena."
+
+[[sources]]
+id = "cyril-luke-21-29-38-grc"
+binding_index = 47
+binding_sha256 = "99c135416046441b65469101eec21d35805bedf4757924ea808e733c75fdbad6"
+source_id = "passage.cyril-of-alexandria.commentary-on-luke.2026-sophia-scriptura-pg72-greek.luke-21-29-38"
+source_fingerprint = "sha256:8ee1a95133c1215199656e74d3ef5cc7a275588fb412d077892e54c26eca8df3"
+locus = "In Lucae Evangelium, sobre Lc 21, 29-33 (PG 72, griego)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [
+  { token = "Luke", first_chapter = 21, first_verse = 29, last_chapter = 21, last_verse = 33 },
+]
+missing_criteria = ["catena-admission-review"]
+reason = "Pasaje griego verificado directamente para Lc 21, 29-33; pendiente de revisión para admisión en Catena."
+
+[[sources]]
+id = "bede-in-lucam-luke-21-28-la"
+binding_index = 48
+binding_sha256 = "3d856b579cb47e9dfcd522b45c040542d7328e92f64928548dc06ebfef90554e"
+source_id = "passage.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-21-28"
+source_fingerprint = "sha256:99cb19a087ce2a7a94e9603f8c25366a3c8f27f8dbbbcf8ea6239e37371e85d9"
+locus = "In Lucae Evangelium expositio VI, Lc 21, 28"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-21-28"]
+reason = "Pasaje latino verificado y admitido en la Catena."
+
+[[sources]]
+id = "bede-in-lucam-luke-21-29-la"
+binding_index = 49
+binding_sha256 = "47fa3fe0f10cb2561f3a7ea10a9f87ccc1e4635d11f44b40574eb57d227e7931"
+source_id = "passage.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-21-29"
+source_fingerprint = "sha256:45f7af1d54d2de2c34fbab2f6d3058aa32ddbef6f8e1da516af53afa76b7daea"
+locus = "In Lucae Evangelium expositio VI, Lc 21, 29"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-21-29"]
+reason = "Pasaje latino verificado y admitido en la Catena."
+
+[[sources]]
+id = "bede-in-lucam-luke-21-32-la"
+binding_index = 50
+binding_sha256 = "57a5db36342b26e6b828cdef39fe1c7b701ab98dba5fe4b553b88c93ce43731a"
+source_id = "passage.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-21-32"
+source_fingerprint = "sha256:a7fc419a90ba2002a27b990fa90f84cf26d755df8c358b236661790ffac0e5eb"
+locus = "In Lucae Evangelium expositio VI, Lc 21, 32"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-21-32"]
+reason = "Pasaje latino verificado y admitido en la Catena."
+
+[[sources]]
+id = "bede-in-lucam-luke-21-33-la"
+binding_index = 51
+binding_sha256 = "fbc92fafc24114b6de67ce8fd848a1daaa672a0b4a80feaaf60009bdde7623d4"
+source_id = "passage.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-21-33"
+source_fingerprint = "sha256:50036d44434fe094277fe9f5911d57f31a7d41dbd22c90d40c259e4c8a2158d1"
+locus = "In Lucae Evangelium expositio VI, Lc 21, 33"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-21-33"]
+reason = "Pasaje latino verificado y admitido en la Catena."
+
+[[sources]]
+id = "augustine-de-civitate-dei-20-npnf"
+binding_index = 52
+binding_sha256 = "d1f6307ae1a5df4a1e6085600be2ea9be7f758deea98bbdf762b652b5cbc722a"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-2.ccel-web-2026-09-17.ccel-text-5c973fed"
+source_fingerprint = "sha256:d48d0173d4a33ee386cf96d9ed5275e8d78c8871b318188acd35db8860611a11"
+locus = "De civitate Dei XX, 14, 16 y 24 (NPNF I, 2)"
+relationship = "analogue"
+disposition = "deferred"
+scripture_extents = [
+  { token = "Apoc", first_chapter = 20, first_verse = 9, last_chapter = 21, last_verse = 1 },
+  { token = "1 Cor", first_chapter = 7, first_verse = 31, last_chapter = 7, last_verse = 31 },
+  { token = "2 Pet", first_chapter = 3, first_verse = 6, last_chapter = 3, last_verse = 11 },
+]
+missing_criteria = ["checked-passage-extraction", "original-latin-collation"]
+reason = "Análogo patrístico en texto inglés CCEL sin copia latina local para esos capítulos; citado solo en prosa analítica."
+
+[[sources]]
+id = "chrysostom-hom-rom-24-grc"
+binding_index = 53
+binding_sha256 = "5a45213d285220297a39b6beaf0e9cf366b95e46ba70badebb202dda28ea5006"
+source_id = "passage.john-chrysostom.homilies-on-romans.2026-sophia-scriptura-pg60-greek.homily-24"
+source_fingerprint = "sha256:264dd2728f385d4ec34f1f6f08e516c8108f455d3e680eca1a9b05581e877ef1"
+locus = "Homiliae in Epistolam ad Romanos, Hom. XXIV (PG 60, griego)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [
+  { token = "Rom", first_chapter = 13, first_verse = 11, last_chapter = 13, last_verse = 14 },
+]
+missing_criteria = ["catena-admission-review"]
+reason = "Testigo original griego verificado directamente para las traducciones propias; pendiente de revisión de admisión en Catena."
+
+[[sources]]
+id = "augustine-confessions-8-12-29"
+binding_index = 54
+binding_sha256 = "05889df49f5a1cdd61bde033e76d2d28f619c495ead336b544716adddc6c09f2"
+source_id = "passage.nicene-and-post-nicene-fathers.series-1-volume-1.new-york-1886.augustine-confessiones-8.12.29"
+source_fingerprint = "sha256:6143c6ee3a95d37f07ba91a965cd63ef381bb5ba0af9949a6d54f8d0e01d90f1"
+locus = "Confesiones VIII, 12, 29 (Rm 13, 13-14)"
+relationship = "analogue"
+disposition = "rejected"
+scripture_extents = [
+  { token = "Rom", first_chapter = 13, first_verse = 13, last_chapter = 13, last_verse = 14 },
+]
+missing_criteria = ["direct-lemma-exposition"]
+reason = "Relato autobiográfico de conversión (cita incidental, no comentario continuo de lema); retenido fuera de la Catena."
+
+[[sources]]
+id = "augustine-enarr-ps24-1-2"
+binding_index = 55
+binding_sha256 = "94fbdaecf07377c17152d7b433c2d0b3f06f0e84a2d39a882766d4b99dc0e119"
+source_id = "passage.augustine.enarrationes-in-psalmos.1888-english-npnf-anonymous-first-thirty.24.1-2"
+source_fingerprint = "sha256:e8e35174b2d63db0ccdd0ab215ff85bed5a13ec02c2f523eaa0e936dcbf293ed"
+locus = "Enarratio in Psalmum XXIV, 1-2"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-english-npnf-anonymous-first-thirty.24.1-2"]
+reason = "Pasaje verificado y admitido en la Catena sobre Sal 24, 1-2."
+
+[[sources]]
+id = "augustine-enarr-ps24-3"
+binding_index = 56
+binding_sha256 = "e11b755bf2fee02a989d6983fd127d37495b0f69f84342072a9bae432e8ff15c"
+source_id = "passage.augustine.enarrationes-in-psalmos.1888-english-npnf-anonymous-first-thirty.24.3"
+source_fingerprint = "sha256:f156d9faa7af95febcbf82f9756c8500e8c3454575a04ed639bfb4062dac8daf"
+locus = "Enarratio in Psalmum XXIV, 3"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-english-npnf-anonymous-first-thirty.24.3"]
+reason = "Pasaje verificado y admitido en la Catena sobre Sal 24, 3."
+
+[[sources]]
+id = "augustine-enarr-ps24-4"
+binding_index = 57
+binding_sha256 = "e21b0d2425d115ebb9aa65275f54e10a41e0c90b504d1d868b5a20d822d1fffb"
+source_id = "passage.augustine.enarrationes-in-psalmos.1888-english-npnf-anonymous-first-thirty.24.4"
+source_fingerprint = "sha256:58513e9071faa2042ade59a407f380c0bb34fddd1a301fe3c9928218ef222cb8"
+locus = "Enarratio in Psalmum XXIV, 4"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-english-npnf-anonymous-first-thirty.24.4"]
+reason = "Pasaje verificado y admitido en la Catena sobre Sal 24, 4."
+
+[[sources]]
+id = "augustine-enarr-ps84-9-la"
+binding_index = 58
+binding_sha256 = "15c4d053a5d47b38863d7bf543a5285a31c3bd11a933a602d4b22b02a6303b69"
+source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-9"
+source_fingerprint = "sha256:25636de5bca634bcc0985b00cfd47c09b6edc0d951ab6aa27198c5a399fa8824"
+locus = "Enarratio in Psalmum LXXXIV, 9 (PL 37, latín)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-9"]
+reason = "Pasaje latino verificado y admitido en la Catena sobre el Salmo 84 (85)."
+
+[[sources]]
+id = "augustine-enarr-ps84-13-la"
+binding_index = 59
+binding_sha256 = "62c4e6df599a25f8197f1eadcfc846c980139806839a5ae493b4ac61ae12417a"
+source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-13"
+source_fingerprint = "sha256:784f79ae91d9cb0bff413b31fe8334390bae00034dfa220ef6a1eff358f60f59"
+locus = "Enarratio in Psalmum LXXXIV, 13 (PL 37, latín)"
+relationship = "analogue"
+disposition = "admitted"
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-13"]
+reason = "Pasaje latino verificado y admitido en la Catena sobre el Salmo 84 (85)."
+
+[[sources]]
+id = "augustine-enarr-ps84-14-la"
+binding_index = 60
+binding_sha256 = "0bdba03679bca699138f05ffe0bc5b0bade8d2d156adede21328fcff04a5f64b"
+source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-14"
+source_fingerprint = "sha256:8ff6746795f8dc174258e9d43d362c6de7dba0d7fda9a80717e6805e0caec2ee"
+locus = "Enarratio in Psalmum LXXXIV, 14 (PL 37, latín)"
+relationship = "analogue"
+disposition = "admitted"
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-14"]
+reason = "Pasaje latino verificado y admitido en la Catena sobre el Salmo 84 (85)."
+
+[[sources]]
+id = "augustine-enarr-ps84-15-la"
+binding_index = 61
+binding_sha256 = "70c39d235be6cc5528cfb3e18dce512000cd1aea8c42600830f57155adf81e35"
+source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-15"
+source_fingerprint = "sha256:c71cd7f717bac744593687d9a7cef338269def172287e4db276e68e3e3d20ee0"
+locus = "Enarratio in Psalmum LXXXIV, 15 (PL 37, latín)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-15"]
+reason = "Pasaje latino verificado y admitido en la Catena sobre el Salmo 84 (85)."
+
+[[sources]]
+id = "augustine-enarr-ps84-16-la"
+binding_index = 62
+binding_sha256 = "0552690f57758ddcf8eabd9046e7141daa14f05f395c2e812352809271358c9f"
+source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-16"
+source_fingerprint = "sha256:49d085a0e6b043d8436604d6d4d13b7f676c05f56a39a5861c0e5feff7e495a0"
+locus = "Enarratio in Psalmum LXXXIV, 16 (PL 37, latín)"
+relationship = "analogue"
+disposition = "admitted"
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-16"]
+reason = "Pasaje latino verificado y admitido en la Catena sobre el Salmo 84 (85)."
+
+[[sources]]
+id = "augustine-sermo-185-1-pl38"
+binding_index = 63
+binding_sha256 = "aa87cdc26bbb96111a8c3e5349406762a5d428b58100f79a4ab502c9fc7d8dfa"
+source_id = "passage.augustine.sermo-185.1845-migne-pl38.185.1"
+source_fingerprint = "sha256:b65d5ec10cf3f85e96f17b0f941a4291e6dbe54d2047451dfea66a322618777c"
+locus = "Sermo 185, 1 (PL 38, sobre Sal 84 [85], 12)"
+relationship = "analogue"
+disposition = "deferred"
+scripture_extents = [
+  { token = "Ps", first_chapter = 84, first_verse = 12, last_chapter = 84, last_verse = 12 },
+]
+missing_criteria = ["composition-date", "catena-work-alias-reconciliation"]
+reason = "Pasaje latino verificado de PL 38; admisión en Catena pendiente de fecha y alias de obra."
+
+[[sources]]
+id = "aquinas-postilla-ps24-parma-14"
+binding_index = 64
+binding_sha256 = "43dfbb0dfd723411d3c9e8a0ae94de05bbebe52a482c251795072e259bd46417"
+source_id = "artifact.thomas-aquinas.opera-omnia-volume-14.1863-parma.ia-complete-ocr-02c6dc25"
+source_fingerprint = "sha256:31b59669c8b760c4cdad3cd9e682a73e60b6f9f94fda17edb12e01095c3ae5cc"
+locus = "In Psalmos Davidis Expositio, Sal 24, 1-4 (Parma, vol. 14, pp. 229-230)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [
+  { token = "Ps", first_chapter = 24, first_verse = 1, last_chapter = 24, last_verse = 4 },
+]
+missing_criteria = ["facsimile-collation-of-raw-ocr", "checked-passage-extraction"]
+reason = "Original latino de Parma vol. 14 en OCR; pendiente de colación facsímil y extracción de pasaje para Catena."
+
+[[sources]]
+id = "bellarmine-ps24-1-3"
+binding_index = 65
+binding_sha256 = "70e34647e4b02b20b064f428087abd90c42cb01fe883f68d5c3ffefa99b30eea"
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-24-verses-1-3"
+source_fingerprint = "sha256:2efdbe7f29f9997b17219eb13e7f836f68975f8e76468aaa4cb3a03af77d9154"
+locus = "Explanatio in Psalmos, Sal 24, 1-3"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-24-verses-1-3"]
+reason = "Pasaje verificado y admitido en la Catena (citado en prosa analítica por no haber edición latina o española en src/sources/)."
+
+[[sources]]
+id = "bellarmine-ps24-4-5"
+binding_index = 66
+binding_sha256 = "fa1cdeb2745252fac591b822b8b1f2b6a2d6cbf7c6ad6bab22e9c907d05ed376"
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-24-verses-4-5"
+source_fingerprint = "sha256:87555f99251a028bc2100fbaa59926d8429fd2738a0e827ff501470370b442c0"
+locus = "Explanatio in Psalmos, Sal 24, 4-5"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-24-verses-4-5"]
+reason = "Pasaje verificado y admitido en la Catena (citado en prosa analítica por no haber edición latina o española en src/sources/)."
+
+[[sources]]
+id = "bellarmine-ps79-2-4"
+binding_index = 67
+binding_sha256 = "78e6f5269a5a40331c560c37e43f553e6bf4333878b40f3a312949a0016a5fab"
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-79-verses-2-4"
+source_fingerprint = "sha256:c8dd33737cc3e0c5e04b0e7faf222bb8bc48c5a7882d635af198efe6db88859c"
+locus = "Explanatio in Psalmos, Sal 79, 2-4"
+relationship = "analogue"
+disposition = "admitted"
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-79-verses-2-4"]
+reason = "Pasaje verificado y admitido en la Catena (citado en prosa analítica por no haber edición latina o española en src/sources/)."
+
+[[sources]]
+id = "bellarmine-ps84-8"
+binding_index = 68
+binding_sha256 = "9ddf1ff5b4fce627e40b007cad8e88deb170b00f2ab82d7afb8920914ead0b15"
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-84-verse-8"
+source_fingerprint = "sha256:0fd361933dd54fbebaeec4a1fefeb0875c15954abb49cd45afab6714bf92f5ab"
+locus = "Explanatio in Psalmos, Sal 84, 8"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-84-verse-8"]
+reason = "Pasaje verificado y admitido en la Catena (citado en prosa analítica por no haber edición latina o española en src/sources/)."
+
+[[sources]]
+id = "bellarmine-ps84-13"
+binding_index = 69
+binding_sha256 = "654dc0d7dad85f34f41a54a9d5df0b30151086ce1637a0613cc8302dd5fc32cb"
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-84-verse-13"
+source_fingerprint = "sha256:9839f6d8153620dcd60f3a2a65fe800538b27aad61c6b2fcf100eb2b40f305d8"
+locus = "Explanatio in Psalmos, Sal 84, 13"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-84-verse-13"]
+reason = "Pasaje verificado y admitido en la Catena (citado en prosa analítica por no haber edición latina o española en src/sources/)."
+
+[[sources]]
+id = "bernard-missus-est-1-1-la"
+binding_index = 70
+binding_sha256 = "0e4212c674d3d58c552e0903adecaf19d0513aa6f27f446ad49c6b9b22699998"
+source_id = "passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.1.1"
+source_fingerprint = "sha256:30e1a94a5d5fbedc69fce371e4e851bbb17ad46d90b006d023a0e0b125773561"
+locus = "Homiliae super Missus est, Hom. I, 1 (PL 183, latín)"
+relationship = "analogue"
+disposition = "deferred"
+scripture_extents = [
+  { token = "Ps", first_chapter = 84, first_verse = 13, last_chapter = 84, last_verse = 13 },
+]
+missing_criteria = ["author-standing-registration", "catena-admission-review"]
+reason = "Pasaje latino verificado en PL 183; diferido mientras se registra bernard-of-clairvaux en author-standing-v1.toml."
+
+[[sources]]
+id = "bernard-missus-est-1-3-la"
+binding_index = 71
+binding_sha256 = "35addaf4a8bac203f4753dc6f6c69ae9e5883bf3c43ef7cce5116a61077dcd2c"
+source_id = "passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.1.3"
+source_fingerprint = "sha256:44f6da74855c8ef817f7ba22e553524b883647e439365db40ef71792504950b8"
+locus = "Homiliae super Missus est, Hom. I, 3 (PL 183, latín)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [
+  { token = "Ps", first_chapter = 84, first_verse = 13, last_chapter = 84, last_verse = 13 },
+  { token = "Ps", first_chapter = 131, first_verse = 11, last_chapter = 131, last_verse = 11 },
+]
+missing_criteria = ["author-standing-registration", "catena-admission-review"]
+reason = "Pasaje latino verificado en PL 183; diferido mientras se registra bernard-of-clairvaux en author-standing-v1.toml."
+
+[[sources]]
+id = "bernard-in-adventu-3-4"
+binding_index = 72
+binding_sha256 = "9b4f2350e480d3595135466e3672e9a78a30cb0e56eb7fb378dc2f35101b9946"
+source_id = "passage.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.bernard-in-adventu-3.4-three-comings"
+source_fingerprint = "sha256:952908152fc81e2a0e470884d2cdb9cb129e29557d09adff729cb59f61e51b81"
+locus = "Sermo III in Adventu, 3-4"
+relationship = "doctrinal-illumination"
+disposition = "deferred"
+scripture_extents = [
+  { token = "John", first_chapter = 14, first_verse = 23, last_chapter = 14, last_verse = 23 },
+]
+missing_criteria = ["author-standing-registration"]
+reason = "Diferido por registro pendiente de bernard-of-clairvaux en author-standing-v1.toml."
+
+[[sources]]
+id = "bernard-in-adventu-4-1"
+binding_index = 73
+binding_sha256 = "a477f02194766a16b2da7ec492adf058ebc4cb5d7990e6e55b5cfa88e5c3f8b6"
+source_id = "passage.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.bernard-in-adventu-4.1-two-advents"
+source_fingerprint = "sha256:4b3de0fecbbabefead16b3dd7b307eb25bd19de87660b29c6d464afadd9e58bf"
+locus = "Sermo IV in Adventu, 1"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Exordio homilético sin exposición continua de un lema bíblico."
+
+[[sources]]
+id = "bernard-in-adventu-5-1"
+binding_index = 74
+binding_sha256 = "2a306cb6affa457487a2c35295553babc211688e1f0a744ac688f8538f6588bb"
+source_id = "passage.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.bernard-in-adventu-5.1"
+source_fingerprint = "sha256:81a882e73b8fdc6c5d83b2c991aa5888225cd356ae0f870461d4c18272a437e5"
+locus = "Sermo V in Adventu, 1"
+relationship = "doctrinal-illumination"
+disposition = "deferred"
+scripture_extents = [
+  { token = "John", first_chapter = 14, first_verse = 23, last_chapter = 14, last_verse = 23 },
+]
+missing_criteria = ["author-standing-registration"]
+reason = "Diferido por registro pendiente de bernard-of-clairvaux en author-standing-v1.toml."
+
+[[sources]]
+id = "bernard-in-adventu-5-2"
+binding_index = 75
+binding_sha256 = "360caba9592a0085de07f002ea4fa46e51c8dca9f7374347a770640dcfac1c2e"
+source_id = "passage.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.bernard-in-adventu-5.2"
+source_fingerprint = "sha256:9a96496bb91b2bd65f571481529b1a4966d5c49ad6f6b01e114873a30ad3df98"
+locus = "Sermo V in Adventu, 2"
+relationship = "doctrinal-illumination"
+disposition = "deferred"
+scripture_extents = [
+  { token = "John", first_chapter = 14, first_verse = 23, last_chapter = 14, last_verse = 23 },
+]
+missing_criteria = ["author-standing-registration"]
+reason = "Diferido por registro pendiente de bernard-of-clairvaux en author-standing-v1.toml."
+
+[[sources]]
+id = "bernard-in-adventu-5-3"
+binding_index = 76
+binding_sha256 = "06ed0ea149965fb09225a6ad7358b7d0656a31613ea01c3ebf5d2a1a355bac8d"
+source_id = "passage.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.bernard-in-adventu-5.3"
+source_fingerprint = "sha256:4aab383ab75dfca4b8563bd57ca4a509185b8241bbbba728e03a4d119b8be1ee"
+locus = "Sermo V in Adventu, 3"
+relationship = "doctrinal-illumination"
+disposition = "deferred"
+scripture_extents = [
+  { token = "John", first_chapter = 14, first_verse = 23, last_chapter = 14, last_verse = 23 },
+]
+missing_criteria = ["author-standing-registration"]
+reason = "Diferido por registro pendiente de bernard-of-clairvaux en author-standing-v1.toml."
+
+[[sources]]
+id = "bernard-in-adventu-2-p19"
+binding_index = 77
+binding_sha256 = "7f8023023c93acf1ae81505843dd977edd1731ad698b8ac95ea1028df27c7a86"
+source_id = "artifact.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.ia-djvu-text-a66ad9a3"
+source_fingerprint = "sha256:7d7edebc95dca1e4cf1a7074359b2be96f8752ec435a17537ea6a4d303e02219"
+locus = "In Adventu II, p. 19 (Browne & Nolan 1921)"
+relationship = "analogue"
+disposition = "deferred"
+scripture_extents = [
+  { token = "Is", first_chapter = 11, first_verse = 1, last_chapter = 11, last_verse = 1 },
+  { token = "Cant", first_chapter = 2, first_verse = 1, last_chapter = 2, last_verse = 1 },
+]
+missing_criteria = ["author-standing-registration", "facsimile-collation-of-raw-ocr"]
+reason = "Análogo mariano en OCR inglés; diferido por registro pendiente de autor y colación."
+
+[[sources]]
+id = "leo-sermo-12-4"
+binding_index = 78
+binding_sha256 = "0f4d4b187dd81267bae112048f68933e9993ecaaccf73b8339e65b2e1f4c33ae"
+source_id = "passage.nicene-and-post-nicene-fathers.series-2-volume-12.new-york-1895.leo-sermo-12.4"
+source_fingerprint = "sha256:c1bbd40e3745d1c757b7f35f6193e5cd0fa5e3f9db3d35ad5d6a4aa01ed0501b"
+locus = "Sermo XII, 4 (ayuno del décimo mes)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Homilía estacional sin exposición continua de un lema bíblico."
+
+[[sources]]
+id = "leo-sermo-17-1"
+binding_index = 79
+binding_sha256 = "d212bd3c88271df33a1e740a6ebf924ad7ed7e7caed5375b7351b43b787fdec8"
+source_id = "passage.nicene-and-post-nicene-fathers.series-2-volume-12.new-york-1895.leo-sermo-17.1"
+source_fingerprint = "sha256:60b8559212f0c86f81875bb7b0a79e3bc864d900639e71df3acb6a8c7f5e1691"
+locus = "Sermo XVII, 1 (ayuno del décimo mes)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Homilía estacional sin exposición continua de un lema bíblico."
+
+[[sources]]
+id = "leo-sermo-19-1"
+binding_index = 80
+binding_sha256 = "cfdc7314ccf0a1af11ae577d9f3375344a74b1a0d0c8b47634b6c98394ed59aa"
+source_id = "passage.nicene-and-post-nicene-fathers.series-2-volume-12.new-york-1895.leo-sermo-19.1"
+source_fingerprint = "sha256:eaba6dbf0aaea7ba7678947e30397b94536bbaaf1b0d7a7940fa84a27e81ef63"
+locus = "Sermo XIX, 1 (sobre Lc 21, 34)"
+relationship = "analogue"
+disposition = "deferred"
+scripture_extents = [
+  { token = "Luke", first_chapter = 21, first_verse = 34, last_chapter = 21, last_verse = 34 },
+]
+missing_criteria = ["constituent-work-registration", "original-latin-collation"]
+reason = "Pasaje verificado de NPNF sobre el versículo contiguo Lc 21, 34; pendiente de registro de obra constituyente."
+
+[[sources]]
+id = "schuster-sacramentary-vol1-advent-1"
+binding_index = 81
+binding_sha256 = "b8f0678c6066218f5604618f132f0f602693aa16512f60f3a9d27bbdb615f14d"
+source_id = "artifact.ildefonso-schuster.the-sacramentary.1924-burns-oates-washbourne-volume-1-english.isidore-machine-text-e78f3515"
+source_fingerprint = "sha256:ba1999084cfbd51b025743c26d07fc6b441d12c5bdd506f9d5ce07c875628280"
+locus = "The Sacramentary, vol. I, pp. 319-323"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+scripture_extents = []
+missing_criteria = ["scripture-extent", "checked-passage-extraction", "formulary-locus-registration"]
+reason = "Comentario litúrgico completo del formulario en texto OCR inglés; pendiente de extracción y registro en formulary-loci.yaml."
+
+[[sources]]
+id = "gueranger-liturgical-year-vol1-advent-1"
+binding_index = 82
+binding_sha256 = "265fe53a51e8375773753ce511af0b3ce096356e0881d72d44523b1f830d7d14"
+source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1870-volume-1.ia-djvu-text-45b59caa"
+source_fingerprint = "sha256:1d8034d8c49335cfa0b95c6473da3bab76378c97bf83cf22648ab1410635864c"
+locus = "The Liturgical Year, vol. I, pp. 127-138"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+scripture_extents = []
+missing_criteria = ["scripture-extent", "checked-passage-extraction", "formulary-locus-registration"]
+reason = "Comentario litúrgico en OCR inglés; testigo de apoyo pendiente de extracción y registro."
+
+[[sources]]
+id = "durandus-rationale-vi-2-gloria"
+binding_index = 83
+binding_sha256 = "91a42916b6d9523f4bd5c6ec087c6adbba0393017d91b5bd4d1bb3fb4cf3f207"
+source_id = "passage.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.vi.2-gloria"
+source_fingerprint = "sha256:e5cf17e0ea116bf99fc8b2f5165f04ed8cc8ce01158ddf5186dd9c40be408de7"
+locus = "Rationale divinorum officiorum VI, 2 (Gloria)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Tratado litúrgico medieval sin exposición de lema bíblico."
+
+[[sources]]
+id = "durandus-rationale-vi-2-alleluia"
+binding_index = 84
+binding_sha256 = "83de8434f7e7d04e515d53267a530cd0431f54166b27776705c5d22357bb524a"
+source_id = "passage.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.vi.2-alleluia"
+source_fingerprint = "sha256:5bca80680b06a7e561d0a46a87f4188384f479be2cfa0dbc72f94ef6bb8d592c"
+locus = "Rationale divinorum officiorum VI, 2 (Aleluya)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Tratado litúrgico medieval sin exposición de lema bíblico."
+
+[[sources]]
+id = "durandus-rationale-vi-3-ocr"
+binding_index = 85
+binding_sha256 = "c586211c97b500f2e9a6a56e75fc36b9948558aab5ee12679ded1a441936acac"
+source_id = "artifact.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.ia-djvu-ocr-b9b266dd"
+source_fingerprint = "sha256:5be12620687e1829e19de144d3c79009d8b9dce221c126174799a60e3facbb4a"
+locus = "Rationale divinorum officiorum VI, 3, fols. 259r, 261r-261v"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+scripture_extents = []
+missing_criteria = ["scripture-extent", "facsimile-collation-of-raw-ocr", "formulary-locus-registration"]
+reason = "Comentario litúrgico latino en OCR; diferido hasta colación y registro de formulary-loci.yaml."
+
+[[sources]]
+id = "sicard-mitrale-v-1-duplex"
+binding_index = 86
+binding_sha256 = "7a2a00db4ceb8b45288f7c6ac857e81a433fdfd049110101e3e93d866a03c446"
+source_id = "passage.sicard-of-cremona.mitrale.latin-migne-pl-213.v.1-duplex"
+source_fingerprint = "sha256:1ea96114bb0d07f13603487e69a8f9ac3b8405271b9189e35172c315232284bc"
+locus = "Mitrale V, 1 (PL 213)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Tratado litúrgico medieval sobre el sentido del Adviento; no es comentario bíblico."
+
+[[sources]]
+id = "sicard-mitrale-v-2-ocr"
+binding_index = 87
+binding_sha256 = "f3b41006be4e95af8bc17d122db9b34f6b2c1362a0d4b48140376f2932ae65a9"
+source_id = "artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.ia-djvu-ocr-ea9fd813"
+source_fingerprint = "sha256:f7ef227833c6454f7bea588021ba7c000d14f6dc1220746e710f6f3d8a19f761"
+locus = "Mitrale V, 2 (PL 213, cols. 204-206)"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+scripture_extents = []
+missing_criteria = ["scripture-extent", "facsimile-collation-of-raw-ocr", "formulary-locus-registration"]
+reason = "Comentario litúrgico latino en OCR; diferido hasta colación y registro de formulary-loci.yaml."
+
+[[sources]]
+id = "rupert-de-divinis-officiis-iii-2-gloria"
+binding_index = 88
+binding_sha256 = "b02d51d4cee5fbdce50220f85680dec7e1d58a2514c9508ec6c819dfad7440f1"
+source_id = "passage.rupert-of-deutz.de-divinis-officiis.latin-migne-pl-170.iii.2-gloria"
+source_fingerprint = "sha256:6b9581e11ff5d8cca0737845ad28104bc91347e133ca9f16a71117d3507cd2e3"
+locus = "De divinis officiis III, 2 (PL 170, col. 58)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Tratado litúrgico medieval; citado solo por los elementos compartidos con 1962."
+
+[[sources]]
+id = "beleth-summa-lxiv-triplex"
+binding_index = 89
+binding_sha256 = "ef559376dbdb2527dbbd196911024ec3892b5616cd8c7db05ef33e9c71c85266"
+source_id = "passage.john-beleth.summa-de-ecclesiasticis-officiis.latin-migne-pl-202.lxiv-triplex"
+source_fingerprint = "sha256:fccc8df9c6cac89c81afc7194afeb3c5dc6437545a81d29bb5619bdc364cc464"
+locus = "Summa de ecclesiasticis officiis LXIV (PL 202, col. 72)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Manual litúrgico medieval sin exposición de lema bíblico."
+
+[[sources]]
+id = "beleth-summa-lxiv-omitted"
+binding_index = 90
+binding_sha256 = "d2dbb2a2e95e1525f26e4997cf57174c3423c34a67ededbbe4ecb3e81c458a5e"
+source_id = "passage.john-beleth.summa-de-ecclesiasticis-officiis.latin-migne-pl-202.lxiv-omitted"
+source_fingerprint = "sha256:d6abecc1fc8e607d5e55e14e69e5122a486711a6d41349472a6169b611524bee"
+locus = "Summa de ecclesiasticis officiis LXIV (PL 202, col. 71)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Manual litúrgico medieval sin exposición de lema bíblico."
+
+[[sources]]
+id = "lapide-romans-13-11-14-antwerp-1614"
+binding_index = 91
+binding_sha256 = "72809a38d2e9b856943576e9e697be2b6e261057bd35d7106a368075532dfa91"
+source_id = "artifact.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.ia-djvu-text-197365b2"
+source_fingerprint = "sha256:aa41c60535fe74b07ae88130bf2c70aba39ae301cac11cc10b42d19bc717db58"
+locus = "Commentaria in omnes D. Pauli Epistolas, Rm 13, 11-14 (Amberes 1614, pp. 195-198)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [
+  { token = "Rom", first_chapter = 13, first_verse = 11, last_chapter = 13, last_verse = 14 },
+]
+missing_criteria = ["facsimile-collation-of-raw-ocr", "checked-passage-extraction"]
+reason = "Comentario latino en OCR de 1614; pendiente de colación y extracción para Catena."
+
+[[sources]]
+id = "chronology-nabre-psalms-intro"
+binding_index = 92
+binding_sha256 = "a50a44ff6413c30396204d240796481cf8187d1a68e2839ac0a32c62063e6946"
+source_id = "passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-07-28.psalms-introduction"
+source_fingerprint = "sha256:9d846d7a068a2f4ff21fbe83aa4460c0a7c96864afb26ad6692af23b96ab63df"
+locus = "NABRE Psalms Introduction"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Testigo del corpus compartido de cronología o geografía bíblica; no es comentario exegético."
+
+[[sources]]
+id = "chronology-ce-vol4-corbett-david"
+binding_index = 93
+binding_sha256 = "d9f9f45fe0ff301cd7830d73136387f1180fd22bec4df718a831ce741e092cd6"
+source_id = "passage.catholic-encyclopedia.volume-4.new-york-1908.corbett-david-usual-chronology"
+source_fingerprint = "sha256:30d1a361aacee847739689e156a7295bac16a72c00c0840ff4991950cd2a5af0"
+locus = "Catholic Encyclopedia, vol. 4 (David)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Testigo del corpus compartido de cronología o geografía bíblica; no es comentario exegético."
+
+[[sources]]
+id = "chronology-ce-vol5-romans-ad58"
+binding_index = 94
+binding_sha256 = "ace44ad8f8bca11d12104d4dbda3ba7d5e7b8d974a847701c6220dc5b5ffd2e8"
+source_id = "artifact.catholic-encyclopedia.volume-5.new-york-1909.newadvent-05485a-66d722ae"
+source_fingerprint = "sha256:bbcdca954f4a180c33006965ca005db2ec0cb7a806fd248fbb46b620aab60e21"
+locus = "Catholic Encyclopedia, vol. 5 (Romanos)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Testigo del corpus compartido de cronología o geografía bíblica; no es comentario exegético."
+
+[[sources]]
+id = "chronology-ce-vol11-romans-ad57"
+binding_index = 95
+binding_sha256 = "b0539ef5a9d3be250c0734de374c466849c12fe4c4966a9bf894ef98399d8452"
+source_id = "artifact.catholic-encyclopedia.volume-11.new-york-1911.newadvent-11567b-bff0dda8"
+source_fingerprint = "sha256:8cfc6ed92e4e3a2b5adfde15bf732276a529799b74311cdd8aaef65ea407f469"
+locus = "Catholic Encyclopedia, vol. 11 (Romanos)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Testigo del corpus compartido de cronología o geografía bíblica; no es comentario exegético."
+
+[[sources]]
+id = "chronology-ce-vol12-korah-psalms"
+binding_index = 96
+binding_sha256 = "c078583ec0a0d2eaac0a5b0d05add3c8c2110de0bf56bf15b3edd46e931ee432"
+source_id = "artifact.catholic-encyclopedia.volume-12.new-york-1911.newadvent-12533a-cb9d9a25"
+source_fingerprint = "sha256:a45edaa02c597859c21897168d5ad908a5553f79b45d2ae027503d3af827ea8b"
+locus = "Catholic Encyclopedia, vol. 12 (Salmos de los hijos de Coré)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Testigo del corpus compartido de cronología o geografía bíblica; no es comentario exegético."
+
+[[sources]]
+id = "historical-geography-ce-vol13-romans-corinth"
+binding_index = 97
+binding_sha256 = "08d6cee8855df475497c6d0b70f38aa19e898b8cfd1ef1c5a54d1c497b725b8e"
+source_id = "artifact.catholic-encyclopedia.volume-13.new-york-1912.newadvent-13156a-dd2f7a55-article-text"
+source_fingerprint = "sha256:fedd118877912cde7fb28425f92cb308549496c23f3024e1e745c7b1974dc51e"
+locus = "Catholic Encyclopedia, vol. 13 (Romanos, Corinto)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Testigo del corpus compartido de cronología o geografía bíblica; no es comentario exegético."
+
+[[sources]]
+id = "chronology-ce-vol14-luke-ad70"
+binding_index = 98
+binding_sha256 = "8c53500e85a8543465a5e7df484cb7f3e819c5f801df1f484881d0be088f07a9"
+source_id = "artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c"
+source_fingerprint = "sha256:72ff1c7fff77b396328a616ee182353295403d927a4943dea9aae7de2863a792"
+locus = "Catholic Encyclopedia, vol. 14 (Evangelio de Lucas)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Testigo del corpus compartido de cronología o geografía bíblica; no es comentario exegético."
+
+[[sources]]
+id = "chronology-pbc-1912-luke-responsa"
+binding_index = 99
+binding_sha256 = "9f3ab9d28b89841d4a43061a81c829c58b9159e1a0af4eaebba8d48deefcb67d"
+source_id = "passage.pontifical-biblical-commission.de-auctore-tempore-et-veritate-evangeliorum-marci-et-lucae.latin-aas-4-1912.responsa-i-ix"
+source_fingerprint = "sha256:bfd0d8ccb0b19b093c81145ef7a767e5ceca93476dff495d146e0d8c0672631f"
+locus = "Pontificia Comisión Bíblica, AAS 4 (1912), pp. 463-465"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Testigo del corpus compartido de cronología o geografía bíblica; no es comentario exegético."
+
+[[sources]]
+id = "chronology-ce-vol8-maas-olivet"
+binding_index = 100
+binding_sha256 = "e613d1c6d5a29426ed4e49d02b15d8c5dac9ca4921dcfd87cc7161ac1e3ed5eb"
+source_id = "passage.catholic-encyclopedia.volume-8.new-york-1910.maas-ninth-journey-olivet-prophecies"
+source_fingerprint = "sha256:8e7dce5aefd9ac207bef92f2b0f013a7761aa2d4a08eeef27ffad6218f7fcd8b"
+locus = "Catholic Encyclopedia, vol. 8 (Maas, discurso del Templo)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Testigo del corpus compartido de cronología o geografía bíblica; no es comentario exegético."
+
+[[sources]]
+id = "chronology-ce-vol8-maas-era"
+binding_index = 101
+binding_sha256 = "64068616b5b5ab3a7e2342d98160401ecb92e5f95e962e4f3d3e9a3deb0aac13"
+source_id = "passage.catholic-encyclopedia.volume-8.new-york-1910.maas-era-calibration-auc-782"
+source_fingerprint = "sha256:eeb5d31669ea23a33bdd2bec50123294238fb058e77cf5dbfca33f19c9e746a4"
+locus = "Catholic Encyclopedia, vol. 8 (Maas, calibración de la era)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Testigo del corpus compartido de cronología o geografía bíblica; no es comentario exegético."

@@ -1,0 +1,31 @@
+% Leaf-local preamble for the Spanish (es-US) Gemini sacramental reference treatise.
+\def\TriptychPrintEdition{}
+\usepackage{pdflscape}
+\usepackage{ragged2e}
+\input{theology/es-us/sacraments/summary-preamble}
+\renewcommand{\sectionguard}{\Needspace*{7\baselineskip}}
+
+\ifdefined\TriptychPrintEdition
+\newcommand{\sacramentMatrixTitle}{Apéndice \thesection: Matriz comparativa de los siete sacramentos}
+\newcommand{\churchesInitiationTitle}{Apéndice \thesection: La iniciación cristiana en las veinticuatro Iglesias católicas}
+\else
+\newcommand{\sacramentMatrixTitle}{Matriz comparativa de los siete sacramentos}
+\newcommand{\churchesInitiationTitle}{La iniciación cristiana en las veinticuatro Iglesias católicas}
+\fi
+
+\newcommand{\sacramentMatrixPageHook}{%
+  \refstepcounter{section}%
+  \label{app:seven-sacrament-matrix}%
+  \addcontentsline{toc}{section}{\protect\numberline{\thesection}Matriz comparativa de los siete sacramentos}%
+}
+
+\newcommand{\churchesInitiationPageHook}{%
+  \refstepcounter{section}%
+  \label{app:initiation-table}%
+  \addcontentsline{toc}{section}{\protect\numberline{\thesection}La iniciación cristiana en las veinticuatro Iglesias católicas}%
+}
+
+\newcommand{\sacramentLexiconPageHook}{%
+  \phantomsection
+  \addcontentsline{toc}{subsection}{Léxico metafísico y sacramental}%
+}

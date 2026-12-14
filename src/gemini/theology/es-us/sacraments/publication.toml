@@ -1,0 +1,63 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = 'theology-reference-v1'
+
+[document.main]
+pdftitle = 'Los siete sacramentos'
+pdfsubject = 'Teología sacramental católica en la Sagrada Escritura, los Padres de la Iglesia, santo Tomás de Aquino, los concilios ecuménicos y el derecho canónico latino y oriental'
+title = 'Los siete sacramentos'
+subtitle = 'Los misterios de Cristo en la vida de la Iglesia'
+kind-line = 'Tratado patrístico, tomista, conciliar y canónico sobre el signo, la causalidad, la gracia, la comunión y la gloria'
+note = 'Referencia de estudio; no es un catecismo oficial, un libro litúrgico ni un dictamen canónico. El alcance, el léxico y las delimitaciones figuran en los apéndices finales.'
+tocdepth = '2'
+emergencystretch = '1.5em'
+contents-style = '\footnotesize'
+headings = 'standard'
+closing = 'none'
+body = [
+  'sections/10-initiation-introduction',
+  'sections/11-baptism',
+  'sections/12-confirmation',
+  'sections/13-eucharist',
+  'sections/20-healing-introduction',
+  'sections/21-penance',
+  'sections/22-anointing',
+  'sections/30-communion-introduction',
+  'sections/31-orders',
+  'sections/32-matrimony',
+  'sections/40-synthesis',
+  { source = 'sections/90-references', roles = ['references'] },
+  '\clearpage',
+]
+appendix = [
+  { source = 'sections/91-scope-terms-qualifications', roles = ['scope-appendix'] },
+  'fragments/full-matrix',
+  { source = 'sections/14-churches-initiation', roles = ['exposition'] },
+  '''
+\renewcommand{\sacramentSummaryPageHook}[1]{%
+  \refstepcounter{section}%
+  \addcontentsline{toc}{section}{\protect\numberline{\thesection}#1 en síntesis}%
+}
+\ifdefined\TriptychPrintEdition
+\renewcommand{\sacramentSummaryTitlePrefix}{Apéndice \thesection:\space}
+\else
+\renewcommand{\sacramentSummaryTitlePrefix}{}
+\fi''',
+  'summaries/baptism',
+  'summaries/confirmation',
+  'summaries/eucharist',
+  'summaries/penance',
+  'summaries/anointing',
+  'summaries/orders',
+  '\renewcommand{\sacramentSummaryEnd}{\par\endgroup}',
+  'summaries/matrimony',
+  '''
+\begingroup
+\fontsize{7}{7.8}\selectfont''',
+  'generation-metadata',
+  '\endgroup',
+  '\TriptychRightsNotice',
+]

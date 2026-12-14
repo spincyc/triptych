@@ -1,0 +1,59 @@
+% Shared one-page sacrament-summary architecture owned by the Spanish treatise
+% and imported by the at-a-glance companion and any future ritual-Mass consumer.
+% Environment names and Spanish header labels match scripts/web-shim.tex and
+% tools/web-edition SHIM_LANGUAGE_OVERRIDES["es-US"] for exact web fidelity.
+\newcommand{\sacramentSummaryKicker}{}
+\newcommand{\sacramentSummaryPageHook}[1]{}
+\newcommand{\sacramentSummaryTitlePrefix}{}
+
+\newcommand{\sacramentSummaryStart}[3]{%
+  \newpage
+  \sacramentSummaryPageHook{#1}%
+  \begingroup
+  \footnotesize
+  \setlength{\parskip}{0.30em}%
+  \begin{center}
+    \sacramentSummaryKicker
+    {\Large\bfseries \sacramentSummaryTitlePrefix#1 en síntesis}\\[0.14em]
+    {\small #2}\\[0.12em]
+    {\footnotesize\itshape #3}
+  \end{center}
+  \vspace{-0.35em}
+}
+
+\newcommand{\sacramentSummaryEnd}{%
+  \par\endgroup
+  \newpage
+}
+
+\newenvironment{summaryidentity}
+{\begingroup\scriptsize\renewcommand{\arraystretch}{1.04}%
+\tabularx{\linewidth}{>{\bfseries\raggedright\arraybackslash}p{0.155\linewidth}>{\raggedright\arraybackslash}X}
+\toprule
+\textbf{Identidad} & \textbf{Definición y cumplimiento}\\
+\midrule}
+{\bottomrule\endtabularx\endgroup}
+
+\newenvironment{summaryconstitution}
+{\begingroup\scriptsize\renewcommand{\arraystretch}{1.04}%
+\tabularx{\linewidth}{>{\bfseries\raggedright\arraybackslash}p{0.14\linewidth}>{\raggedright\arraybackslash}p{0.255\linewidth}>{\raggedright\arraybackslash}p{0.26\linewidth}>{\raggedright\arraybackslash}X}
+\toprule
+\textbf{Condición} & \textbf{Cumplimiento metafísico / ritual} & \textbf{Orden ordinario} & \textbf{Caso extraordinario o límite}\\
+\midrule}
+{\bottomrule\endtabularx\endgroup}
+
+\newenvironment{summaryeconomy}
+{\begingroup\scriptsize\renewcommand{\arraystretch}{1.04}%
+\tabularx{\linewidth}{>{\bfseries\raggedright\arraybackslash}p{0.125\linewidth}>{\raggedright\arraybackslash}p{0.19\linewidth}>{\raggedright\arraybackslash}p{0.235\linewidth}>{\raggedright\arraybackslash}p{0.235\linewidth}>{\raggedright\arraybackslash}X}
+\toprule
+\textbf{Eje} & \textbf{Creación / alianza} & \textbf{Cristo y Pascua} & \textbf{Iglesia y demás sacramentos} & \textbf{Fin último}\\
+\midrule}
+{\bottomrule\endtabularx\endgroup}
+
+\newenvironment{summarywitnesses}
+{\begingroup\scriptsize\renewcommand{\arraystretch}{1.04}%
+\tabularx{\linewidth}{>{\bfseries\raggedright\arraybackslash}p{0.145\linewidth}>{\raggedright\arraybackslash}p{0.21\linewidth}>{\raggedright\arraybackslash}X}
+\toprule
+\textbf{Clase de testimonio} & \textbf{Lugares principales} & \textbf{Afirmación rectora}\\
+\midrule}
+{\bottomrule\endtabularx\endgroup}
