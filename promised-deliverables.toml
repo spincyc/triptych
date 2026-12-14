@@ -4,7 +4,7 @@ schema_version = 1
 id = "gpt-study-integration-2026-12-14"
 owner = "PROJECT-WORK.md"
 promise = "Rebase the seven GPT study revisions and two additions onto main, reconcile the Spanish release and push the verified result to origin/main."
-state = "in_progress"
+state = "complete"
 
   [[deliverables.requirements]]
   id = "rebase"
@@ -16,16 +16,18 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "verification"
   criterion = "Regenerate the shared records and verify the combined site and print inputs before publication."
-  status = "open"
+  status = "pass"
   evidence = ["src/sources/inventories/publications-v1.toml", "release/browser-products.json", "release/public-alpha.json", "src/index/readers.json", "PROJECT-WORK.md"]
   check = "path_exists"
 
   [[deliverables.requirements]]
   id = "push"
   criterion = "Confirm the reconciled commit reached origin/main by fast-forward and record the automatic Pages result."
-  status = "open"
+  status = "pass"
   evidence = ["PROJECT-WORK.md"]
-  check = "path_exists"
+  check = "contains"
+  path = "PROJECT-WORK.md"
+  needle = "https://github.com/spincyc/triptych/actions/runs/49336250824"
 
 [[deliverables]]
 id = "gpt-es-advent-library-2026-12-13"

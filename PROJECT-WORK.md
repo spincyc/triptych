@@ -11,9 +11,10 @@ Last reconciled: 2026-12-14.
 
 <!-- promised-deliverable: gpt-study-integration-2026-12-14 -->
 
-The follow-up request authorizes rebasing the 13 December revisions,
-reconciling them with the Spanish release and pushing to `origin/main`.
-The work below from `a450480501` now follows `d77d936ebc`. All thirteen
+**Pushed to main and verified live.** The follow-up request covered
+rebasing the 13 December revisions, reconciling them with the Spanish
+release and pushing to `origin/main`. The studies that began at
+`a450480501` now follow `d77d936ebc`. All thirteen
 reader sources survived the replay unchanged. The original Fourth Sunday
 production record still identifies the seed used for that review. Its
 scope commit now appears in this history as `0c006a83d7`.
@@ -50,8 +51,16 @@ Two builds from an empty cache agreed. Across all 201 affected readers,
 including 20 in Spanish, only revision timestamps and their checksums
 changed. Removing the timestamps reproduced the inspected text of all
 thirteen study readers. The document catalogue matched the regenerated
-index. The correction updates the browser manifest and its release
-binding. The next publication needs a fresh Pages result and live check.
+index. The correction in `b5ec1ba1ec` updated the browser manifest and
+its release binding. The existing cache also reproduced all 3,081 files.
+
+After the local site passed verification, `origin/main` advanced by
+fast-forward to [`f2e20f36bf`](https://github.com/spincyc/triptych/commit/f2e20f36bf900786d9993fb7fb1cdeebdd3032b2).
+The [successful Pages run](https://github.com/spincyc/triptych/actions/runs/49336250824)
+verified 856 compiled print editions against the site and deployed it.
+All thirteen live readers and five catalogue pages matched the verified
+local HTML byte for byte. The [1962 catalogue](https://mystago.gy/library/traditional-latin-mass.html)
+links to the full Fourth Sunday study, concise study and homily.
 
 ## GPT studies in U.S. Spanish and site review, 13 December 2026
 
