@@ -49,12 +49,24 @@ provider = "gpt"
 run_id = "590b76bf552c95d9"
 workflow = "proper-study"
 workflow_version = 21
-stage = "research-review"
-iteration = 2
+stage = "homily-review"
+iteration = 1
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 0
+advisory_count = 3
+observation_count = 0
+
+[[stages]]
+stage = "homily-review"
+iteration = 1
+disposition = "PASS"
+run_id = "590b76bf552c95d9"
+workflow = "proper-study"
+workflow_version = 21
+standing = 0
+accepted_count = 0
+advisory_count = 1
 observation_count = 0
 
 [[stages]]
@@ -68,3 +80,51 @@ standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 1
+disposition = "PASS"
+run_id = "590b76bf552c95d9"
+workflow = "proper-study"
+workflow_version = 21
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 0
+disposition = "PASS"
+run_id = "590b76bf552c95d9"
+workflow = "proper-study"
+workflow_version = 21
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-003"
+severity = "advisory"
+location = "sections/00-opening.tex:40 and sections/concise/01-inventory.tex:10, Secret rows"
+problem = "The two study tables summarize the first petition as asking God to receive our gifts or to receive them with favor. In the 1962 Missal, p. 383, no. 1479, the priest asks God to be appeased as he receives them (Lasance and Walsh, p. 655). A reader consulting the tables alone can miss the plea for mercy. Both studies explain it accurately in the body (sections/20-commentary.tex:218–225 and sections/concise/04-themes.tex:83–85), as does the revised homily at line 44."
+required_result = "When revising the tables, retain the plea for mercy in the short entries. The expansive row could read “The priest asks God to be appeased and to turn our wills to himself.” The concise row could read “As God receives our gifts, we ask him to be appeased and to draw even our rebellious wills to himself.”"
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-001"
+severity = "advisory"
+location = "sections/concise/02-overview.tex:5, Moral row"
+problem = "The row opens with the relief that yielding can bring, leaving the reader to infer the warning. The commentary at lines 64–69 makes Bellarmine’s two possible causes of relief clear, but a reader consulting the row alone misses the question of conscience."
+required_result = "Put the choice in the row itself. For example, “When a temptation passes, we can ask whether we resisted it or gave in.” Keep the following point about unity."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-002"
+severity = "advisory"
+location = "sections/concise/04-themes.tex:13–17, A place to worship"
+problem = "The reference to old friends who cannot understand the convert’s change blurs a distinction in Augustine, Expositions on the Psalms XXVII §§2–3. Some people mock him and others hope to help him by dissuading him. Their different motives help explain why the pressure to change sides can be so hard to withstand."
+required_result = "Keep the two motives visible in the short retelling. For example, “Some mock the change in him. Others think they are doing him a kindness by trying to talk him out of it.”"
