@@ -269,3 +269,33 @@ prepared three pdfTeX editions and compiled them one at a time:
 
 Integration with `feature/spanish` and `main`, and publication, are outside
 this run's authority.
+
+## Addendum: the study's print compile after the small-caps rule
+
+The study's first compile failed on `Font shape 'T1/lmr/m/scit' undefined`:
+- The shared `spanishwitness` label is set in `\textsc`.
+- Three labels in `sections/05-textos.tex` name the *Leccionario* in italics.
+- Latin Modern has no italic small caps.
+
+The coordinator's `08d3c5e8ba` (from `6bf8d15f9f`) changes only
+`src/common/preamble.tex`. It adds a shape-change rule that sets
+small caps with italic as slanted small caps (`scsl`), which is what LaTeX
+had been substituting. The printed result is therefore unchanged, and there
+is no warning. The leaf was not edited.
+
+The preamble is outside the editions' revision closure. All three editions
+still carry the stamp `2026-12-13T17:54:19Z` (`982d84adad`), with
+`uncommitted: false`, before and after the change.
+
+The study was then re-run on its own: `native-print-compile prepare --only`,
+then `compile --jobs 1`, with the same private TeX configuration, runtime
+`wasmtex-2026-47ff73bab1a2e548` and source revision `08d3c5e8ba`. It
+**passed** in two passes:
+- 30 pages;
+- PDF SHA-256 `3825d098da0ae417ccf54ffd1de5da23aebe48a087d327f8c55933d5a7e44628`
+  (536,151 bytes);
+- no problems and no font warnings in the log.
+
+With the concise study (13 pages) and the homily (4 pages), all three
+print editions now compile. The open item for the study's print edition
+above is closed by this change.
