@@ -1,0 +1,539 @@
+# Source bindings for Fourth Sunday of Advent (1962 Missale Romanum).
+# All source_id values and source_fingerprint digests resolved mechanically
+# against tools/source-library on 2026-12-14.
+
+schema = 2
+record_type = "bindings"
+document = "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Proprium de tempore, Dominica quarta Adventus, printed pp. 14-15 (PDF pp. 95-96, units 88-97)"]
+context = "Controlling 1962 Vatican typical edition facsimile PDF (storage = remote, rights unresolved); referenced via registered 1962 page-image collation passages for Advent IV orations, Alleluia, rubricae generales, and surrounding sanctoral/vigil controls."
+source_fingerprint = "sha256:489586789f24da05ee18ba23686f134dd71e18c7a91bd4b22190fa922d10dd76"
+verified_on = "2026-12-14"
+notes = "Remote facsimile control; preexisting Latin proper bodies travel lawfully under 17 U.S.C. 103(b) paired with registered pre-1931 public-domain Missals (Pustet 1862, Tournai 1889, Tours Mame 1922)."
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.temporal-advent-4-orations"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Registered 1962 Vatican typical edition page-image collation verifying Collect (unit 89, p. 14 L / PDF p. 95 L), Alleluia (unit 92, p. 14 R / PDF p. 95 R), Secret (unit 95, p. 15 L / PDF p. 96 L), Postcommunion (unit 97, p. 15 R / PDF p. 96 R), and local rubrics of Dominica quarta Adventus."
+source_fingerprint = "sha256:84657cc381dcc41fa132794a504160bdfa5177eab34e8fc4d8f950cba3cd7005"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.rubricae-generales-missalis"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "1962 Missal front-matter Rubricae generales Missalis nn. 424-432, 466-510: Gloria Patri retained (427-429), Gloria in excelsis omitted (431-432), Credo (475-476), Secret (480-481), Trinity Preface (494 b), common Communicantes/Hanc igitur (500-501), Postcommunion (505), Ite missa est (507), Last Gospel John 1:1-14 (509-510)."
+source_fingerprint = "sha256:33a6853806d9d65ee4a5e322277e7656ca592fb02d9b995f655c2767f992ce84"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.temporal-s-thomae-apostoli-orations"
+role = "context"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "1962 Proprium Sanctorum control for St. Thomas Apostle (21 December, 2nd class, red), confirming that Monday 21 December 2026 carries no Advent IV vigil on 20 December (suppressed in 1960) and interrupts the ferial reuse of the Sunday Mass before Tuesday 22 and Wednesday 23 December."
+source_fingerprint = "sha256:86b4837608eb62f98baf4a07677bca37f7d506f42fce92f27e7575657c943988"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.temporal-vigil-nativity-lord-orations"
+role = "context"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "1962 Proprium de tempore control for the Vigil of the Nativity (24 December, 1st class under RG 30 a), bounding the Fourth Week of Advent in 2026."
+source_fingerprint = "sha256:bfb1d49b7a3349582ffb9322c617078dea1fbe5a4b125c469d7f6e123d151c5b"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "segment.catholic-church.rubricae-breviarii-et-missalis-romani.latin-aas-52-1960.aas-52-1960-pages-597-740"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex rubricarum (1960) promulgated in AAS 52 (1960), pp. 597-740 (RG 11 a, 15, 30 a, 91, 128 a, 131, 137; RGMR 299, 431-432, 475-476, 482, 494 b, 498, 507, 509-510; Variationes II.13, IV.18) governing Advent IV occurrence on 20 December 2026, violet vestments, dalmatics, single orations, and weekday repetitions."
+source_fingerprint = "sha256:99b9d84223f3698f1d43229d0b0e28b639070ce3f4be3c6dad3b841212af8650"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-n-11"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex rubricarum (1960) RG 11 a (AAS 52 p. 598): Sundays I-IV of Advent are Sundays of the 1st class."
+source_fingerprint = "sha256:2e532db18520e09220660589cc9f884013594095145c3ddd201ea90b28108994"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-n-15"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex rubricarum (1960) RG 15 (AAS 52 p. 598): precedence of 1st-class Sundays in occurrence."
+source_fingerprint = "sha256:f2d23dea01ef2313547285ec663d0c2cb798587609a9b3cc0a6ec26992939cc8"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-n-30"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex rubricarum (1960) RG 30 (AAS 52 p. 601): classifies Vigils of 1st class (Nativity on 24 December) and confirms the suppression of minor vigils such as the former Vigil of St. Thomas on 20 December."
+source_fingerprint = "sha256:8a50c0d4b964cd724e7c7fce70ecd5ddb82e3e4b07a355d8465e448e6d4c1371"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-n-91-tabella"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex rubricarum (1960) RG 91 Table of Precedence (AAS 52 pp. 610-612): places 1st-class Sundays of Advent at row 6."
+source_fingerprint = "sha256:481f0e79f6d8a63ff2e9e97c9c6c2da1c522327ccf6cbff1582c5fb45cdd56c7"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-n-131"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex rubricarum (1960) RG 131 (AAS 52 p. 620): restricts rose vestments strictly to the Third Sunday of Advent and Fourth Sunday of Lent, confirming violet (RG 128 a) on the Fourth Sunday of Advent."
+source_fingerprint = "sha256:be44965aafdfd303cad3bc6848db14fa9c8c66406a1f9a86d38114411a856186"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-n-137"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex rubricarum (1960) RG 137 (AAS 52 p. 621): dalmatic and tunicle retained by deacon and subdeacon in Advent Mass; folded chasubles abolished."
+source_fingerprint = "sha256:efeba9361129f692653ca8f52bd0be548cfbf32d5b09ca68c5165d44f35f3af6"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "passage.acta-papal-archives.aas.050.1958-acta-aas-050.instructio-de-musica-sacra-n-81-a"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Sacred Congregation of Rites, Instructio de musica sacra et sacra liturgia (3 September 1958), n. 81 a (AAS 50 p. 654): prohibits solo organ playing on the Fourth Sunday of Advent (permitting only voice accompaniment)."
+source_fingerprint = "sha256:aa4cbc6a44838d8acb8ddb5d68b7e6d441922e77677d81ed44c7e316d2754f56"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "passage.fssp-france.ordo-du-mois.2026-12-11-web.2026-12-20"
+role = "context"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "FSSP France December 2026 Ordo witness confirming Sunday, 20 December 2026 as 4e dimanche de l'Avent, 1ere classe, Violet, with no impeded sanctoral commemoration."
+source_fingerprint = "sha256:d549ed474f530b0a3b8c1ad51a8a3cf5f098140ac6ce6b57ef7fb0ad89d0ac3f"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.pustet-ratisbon-1862.advent-4-orations"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Public-domain 1862 Pustet Ratisbon Missale Romanum passage covering Dominica quarta Adventus Collect, Alleluia, Secret, and Postcommunion (printed pp. 13-14; text lines 14619-14736)."
+source_fingerprint = "sha256:2f8366701a0be5336b49e816e380980cbd8db6083d10be91ab0672125530c09e"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missale-romanum-1862-text-f34bc7cf"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Proprium de tempore, Dominica quarta Adventus, lines 14604-14746 (all 10 proper items, station heading, ferial rubric)"]
+context = "Public-domain 1862 Pustet Ratisbon Missale Romanum complete text layer inspected across lines 14604-14746 for all ten Advent IV propers, Statio ad XII Apostolos heading, and ferial Alleluia omission rubric."
+source_fingerprint = "sha256:efd4426beabe5385be4e5df4542255c488fe460dee069ab999231255702d5b0f"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.1889-tournai-desclee-leo-xiii-recognitum.ia-djvu-ocr-715f57fd"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Proprium de tempore, Dominica quarta Adventus, lines 12353-12540"]
+context = "Public-domain 1889 Tournai Desclee Missale Romanum (editio typica Leonis XIII) inspected across lines 12353-12540 corroborating all ten Advent IV propers, heading, station, and Trinity Preface rubric."
+source_fingerprint = "sha256:1e2fa64e68288f89f1e52927076ec6f28c9bbf68e9feabcb6ed4ba4235d194ce"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.coldrev-1962-ordinary-praefatio-de-ss-trinitate"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Public-domain 1922 Tours Mame Missale Romanum checked Latin witness for the Praefatio de Sanctissima Trinitate appointed on the Fourth Sunday of Advent."
+source_fingerprint = "sha256:8a551581f6b017c183867bbee9125ef70fdbf307f26594b6ecab9023693e46e4"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.publish-phase1-advent-4--main--collect--all--1"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Public-domain Lasance/Walsh New Roman Missal (Benziger revised 1945, p. 130) verbatim historical English translation of the Advent IV Collect."
+source_fingerprint = "sha256:b3e0dbcecfc95b8e89fae2c31cd57f23ba0fe8e9787a74714314f33114e47d9b"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-orations-core39-2026-10-23-publish-advent-4--main--alleluia--all--1"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Public-domain Lasance/Walsh New Roman Missal (1945, p. 131) verbatim historical English translation of the Advent IV Alleluia verse."
+source_fingerprint = "sha256:a6277f8d80b779cf2be8cbec4acd2d05647a8001d20d5b3a83252adf862f9c34"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.publish-phase1-advent-4--main--secret--all--1"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Public-domain Lasance/Walsh New Roman Missal (1945, p. 132) verbatim historical English translation of the Advent IV Secret."
+source_fingerprint = "sha256:479c59945f209be5b091d4d20d05853c28bcc8ff34ebdc3c3dbc3af237f42d52"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.publish-phase1-advent-4--main--postcommunion--all--1"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Public-domain Lasance/Walsh New Roman Missal (1945, p. 132) verbatim historical English translation of the Advent IV Postcommunion."
+source_fingerprint = "sha256:48d80088068570f58ccd68fba346302adc8d863ad8aa8dd8907978188ca6321a"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.english-completion-20261029-ordinary-prefaces-complete-a-trinitate"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Public-domain Lasance/Walsh New Roman Missal (1945) verbatim historical English translation of the Preface of the Most Holy Trinity."
+source_fingerprint = "sha256:77a1ad4d1f2bc3794150553e6484910871cbf310165093197ebefc89daff1192"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Ps.18.2", "Ps.18.6", "Ps.144.18", "Ps.144.21"]
+context = "Clementine Vulgate Psalms text control used to collate the Introit psalm verse (Ps 18:2) and Gradual (Ps 144:18, 21, noting Roman Psalter adaptations)."
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-27-isaias-0eb1c68d"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Is.7.14", "Is.40.3-5", "Is.45.8"]
+context = "Clementine Vulgate Isaias text control used to collate the Introit antiphon (Is 45:8, noting omission of final clause), Gospel citation (Is 40:3-5), and Communion antiphon (Is 7:14, noting omission of opening sign-clause)."
+source_fingerprint = "sha256:c8ebe298666fd689c0132d046e7f8fa2dfd6c20878929f328179eceec44e8ef5"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-49-luke-28ae5d9a"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Luke.1.28", "Luke.1.42", "Luke.3.1-6"]
+context = "Clementine Vulgate Luke text control used to collate the Gospel (Luke 3:1-6, noting omission of autem and In illo tempore) and Offertory composite (Luke 1:28 + 1:42 with inserted Maria)."
+source_fingerprint = "sha256:c5eb7131bf4e265eeb034ea4bcbceb09f8cddff2c696746f2b4545321b823993"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-53-1-corinthians-82f86d50"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["1Cor.4.1-5"]
+context = "Clementine Vulgate 1 Corinthians text control used to collate the Epistle (1 Cor 4:1-5, noting liturgical prefix Fratres:)."
+source_fingerprint = "sha256:c82beb331c7ee02b49e217eb826eb024d8c87614af17bbb662f8374cd5880b74"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-21-psalms-578f023d"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Ps.18.2", "Ps.144.18", "Ps.144.21"]
+context = "Public-domain Douay-Rheims (Challoner) Psalms verbatim English text for Ps 18:2 and Ps 144:18, 21."
+source_fingerprint = "sha256:04b581584ed78f861cef34251b2da71ddc94429cd7228ea8cc6585a2aa4a5a41"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-27-isaias-7c9a1228"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Is.7.14", "Is.40.3-5", "Is.45.8"]
+context = "Public-domain Douay-Rheims (Challoner) Isaias verbatim English text for Is 45:8, Is 40:3-5, and Is 7:14 (clean text free of the 1899 OCR errors in Is 40:6-7)."
+source_fingerprint = "sha256:41639d5457be3a0a6446fe59d3c59c7561aacfef7bc43089f650a7353452bbf8"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-49-luke-d8269c33"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Luke.1.28", "Luke.1.42", "Luke.3.1-6"]
+context = "Public-domain Douay-Rheims (Challoner) Luke verbatim English text for Luke 3:1-6 and Luke 1:28, 42."
+source_fingerprint = "sha256:b6acab91674d3bbe04726da30c835175a133104d3db53fcf3f8e45b1d5b4ba6e"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-53-1-corinthians-ffc4f260"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["1Cor.4.1-5"]
+context = "Public-domain Douay-Rheims (Challoner) 1 Corinthians verbatim English text for 1 Cor 4:1-5."
+source_fingerprint = "sha256:86aa4aafa5cb1a66218d81b3f7735715d33eac0a1b62c9c471499728c0838a11"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "artifact.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.advent-sundays-a3-checked-text-4215f99a"
+role = "context"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Gregorian Hadrianum Sacramentary (Wilson 1915, checked text p. 116): attests DIE DOMINICA UACAT with Excita Domine potentiam tuam (without quaesumus), Sacrificiis praesentibus (shared with Ember Saturday), and Sumptis muneribus (effectus)."
+source_fingerprint = "sha256:7ef75a354b159045b1f320663cb9042ed0cbbcb870f9aef75547682a9f916660"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "artifact.catholic-church.sacramentarium-gelasianum-vetus.wilson-1894.historical-book-ocr-e4500b54"
+role = "context"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["I.lxvi (p. 110, Sumptis muneribus reading affectus); II.lxxxii-lxxxiii (pp. 216-217, Sumptis muneribus reading effectus and Sacrificiis praesentibus)"]
+context = "Old Gelasian Sacramentary (Wilson 1894): attests Sacrificiis praesentibus at II.lxxxiii (p. 217) and Sumptis muneribus at I.lxvi (p. 110, affectus) and II.lxxxii (p. 216, effectus)."
+source_fingerprint = "sha256:2d64972c72d09c7bfef6a319f05023a9752ba6eb5a5da0a57c90829339f3f5b2"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "artifact.catholic-church.sacramentarium-veronense.feltoe-1896.feltoe-sacrificiis-20261112"
+role = "context"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Veronese (Leonine) Sacramentary (Feltoe 1896): earliest Roman attestation of the Secret formula Sacrificiis praesentibus, Domine, quaesumus, intende placatus, ut et devotioni nostrae proficiant et saluti."
+source_fingerprint = "sha256:43b7073f231eae6d594bd80dc01cde4f01f8a9d79baa1e5d0fc0c9484d0d1380"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.complete-extracted-text-dc25dd69"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["20.1-10"]
+context = "St. Gregory the Great, Homilia XX in Evangelia (PL 76, cols. 1159-1168): direct exegesis of Luke 3:1-6 (imperial synchronism, John's baptism as umbra veritatis, valleys and mountains, John remaining apud se vallis, wrathful minds softened to meekness, and omnis caro referring to the Last Judgment)."
+source_fingerprint = "sha256:dd03fd6ff09944af5ba01e741418ae3278e9bc68a08acb4d0cd4538129984eea"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "passage.gregory-the-great.homiliae-in-evangelia.latin-migne-pl76-garnier-1878.20-heading"
+role = "context"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Migne PL 76 checked heading of Homily XX establishing its original liturgical delivery on December Ember Saturday (Sabbato quatuor temporum ante Natalem Christi) in the Basilica of St. John Baptist (Lateran)."
+source_fingerprint = "sha256:d99703a06fe1f49c37beb4ae39e6503587bad95e3c4b4eca60871dcefe30bc88"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.csel-32-4-schenkl-1902.ambrose-expositio-lucae-2.26-checked-text-c65747b6"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "St. Ambrose of Milan, Expositio Evangelii secundum Lucam, Book II, § 26 (CSEL 32.4): Mary's faith and spiritual motherhood of every faithful soul ('secundum fidem tamen omnium fructus est Christus')."
+source_fingerprint = "sha256:9964a0eb610e5f664483db884572468d6b424dc4a36705322572059e28e6fdba"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.wikisource-liber-ii-4084596e"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["2.8", "2.9", "2.24", "2.67", "2.73"]
+context = "St. Ambrose, Expositio Evangelii secundum Lucam, Book II (PL 15 / CSEL 32.4): direct exegesis of Luke 1:28-29 (salutation reserved to Mary alone), Luke 1:42, and Luke 3:2-4 (the Word coming to John in the desert so the Church begins not from man but from the Word, John as figure of the Law, voice inferior to Word)."
+source_fingerprint = "sha256:3847ea12c5eedcafb3dc33024c78f997d518de28e1a0f88b547de5e54777886e"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "segment.john-chrysostom.homilies-on-first-corinthians.ccel-web-2026-09-28.complete-first-corinthians"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Homily X §§ 5-6 (1 Cor 4:1-2: ministers of Christ vs. faction, stewards administering master's goods faithfully); Homily XI §§ 1-3 (1 Cor 4:3-5: unperceived sins, exactness of God's judgment, open discipline vs. partisan comparison)"]
+context = "St. John Chrysostom, Homilies on First Corinthians (NPNF Series 1 Vol. 12, Chambers), Homily X §§ 5-6 on 1 Cor 4:1-2 and Homily XI §§ 1-3 on 1 Cor 4:3-5."
+source_fingerprint = "sha256:4b7c994acd79c1d7ba0a93aed86c70b377d4ce6d05ad8cdbf20d7dd465b792ed"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "artifact.john-chrysostom.homilies-on-first-corinthians.2026-sophia-scriptura-pg61-greek.complete-normalized-b0125f64"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Homily X (1 Cor 4:1-2: ὑπηρέτας, οἰκονόμους, τὰ δεσποτικά) and Homily XI (1 Cor 4:3-5: ἀκρίβεια, οἰκονομία)"]
+context = "St. John Chrysostom, In Epistulam I ad Corinthios, Greek original (Migne PG 61): verified original Greek terminology for Homilies X and XI underlying 1 Cor 4:1-5."
+source_fingerprint = "sha256:ce13ef0b24860ac00efad18dc47b8f0abfc60598c56b90087bc6cf9b290e2e41"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "segment.augustine.enarrationes-in-psalmos.1888-english-npnf-anonymous-first-thirty.psalm-19"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["18.2,6"]
+context = "St. Augustine, Expositions on the Book of Psalms (NPNF1 Vol. 8), Psalm 18 [Heb. 19], §§ 2 and 6: direct exegesis of the Introit psalm verse (Caeli enarrant) and the Bridegroom emerging from the Virgin's womb."
+source_fingerprint = "sha256:784073d9b4e108c71f549be5942c2e44d206552e8152b50f91ec5ea4b88e923f"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "segment.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-cxlv"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["144.16-18"]
+context = "St. Augustine, Expositions on the Book of Psalms (NPNF1 Vol. 8, Coxe), Psalm 144 [Heb. 145], §§ 16-18: direct exegesis of the Gradual verses (Ps 144:18, 21)."
+source_fingerprint = "sha256:e67c01a5efb2e0be0109f40848c51d412e03c976f36897e18679f72abc87299b"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "artifact.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.complete-normalized-7305191e"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["90.2", "90.3"]
+context = "St. Augustine, Tractatus in Ioannis Evangelium, Tractate XC (PL 35): directly quotes and expounds 1 Cor 4:5 on the darkness of human hearts (cordium tenebrae), distinguishing human temptation to suspicion from settled judgments."
+source_fingerprint = "sha256:e9fa51e69d508ddf56c998e057b5bd066f03e9e6a36ff8e0221db5ffb457971d"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "artifact.jerome.commentarii-in-isaiam.2025-03-14-wikisource-migne-book-3.isaiah-7-10-16-latin-20a269c0"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Book III, on Isaiah 7:14 (PL 24, cols. 107-110: almah as virgo abscondita et secreta, Ezekiel's closed gate, Luke 1:35, Emmanuel)"]
+context = "St. Jerome, Commentarii in Isaiam, Book III on Is 7:14: philological and exegetical exposition of almah/virgo, the marvel required by a divine sign, and the title Emmanuel."
+source_fingerprint = "sha256:d6d76f8cdb0f189c2d7b1636a373e65c474a5c67c7de17a47f1521bef58bed1f"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "artifact.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.complete-normalized-431d312b"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Book XI, on Is 40:3-5 (Jordan revelation & Joel's Spirit on omnis caro); Book XIII, on Is 45:8 (duplex interpretatio: Cyrus vs. Christ, clouds reversing Is 5:6, human creation of the Savior)"]
+context = "St. Jerome, Commentarii in Isaiam (PL 24 Latin): Book XI on Is 40:3-5 (diverging from Gregory's Last Judgment reading of omnis caro by referring it to the Jordan revelation and the Spirit poured on all flesh) and Book XIII on Is 45:8 (twofold interpretation of Cyrus and Christ)."
+source_fingerprint = "sha256:b5513f7e6e6eea6a841fc084dea6793299a1246680289155574a7522747be167"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "artifact.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.cyril-on-luke-01-sermons-01-11-text-3081e336"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Commentary on Luke, Luke 3:6 fragment and Sermons VII-X on Luke 3:7-17 (Payne Smith 1859, pp. 34-39)"]
+context = "St. Cyril of Alexandria, Commentary on Luke (Payne Smith 1859): Christ as the Father's salvation seen by all flesh (Gentiles and remnant of Israel) and John's humility declining the Master's honors."
+source_fingerprint = "sha256:d26d00b8b270644187dee196147a6e5c2091ae67b36ef4f6b32e7fd1364a3ad3"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "artifact.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.complete-normalized-c3efafb6"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["1.4.21", "1.4.22"]
+context = "St. Cyril of Alexandria, Commentarius in Isaiam (PG 70 Greek), Book I Oratio IV on Is 7:14: refutes applying the oracle to Ahaz's wife and Hezekiah, joins Is 7:14 directly to Luke 1:35, and expounds butter and honey alongside essential divine holiness."
+source_fingerprint = "sha256:7ee59b8047bbd905779365871cfa66fe453583d06202c26db90d563e41ca312c"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "segment.bernard-of-clairvaux.homiliae-super-missus-est.1921-dublin-luddy.checked-reading"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Homily II § 11 (Is 7:14 & Mary's double sanctity of virginity and humility); Homily III §§ 1-8 (Luke 1:28 & 1:42: secret chamber, fulness of grace surpassing Stephen and the Apostles, Lord with her by harmony of will)"]
+context = "St. Bernard of Clairvaux, Homilies in Praise of the Blessed Virgin Mary (Super Missus Est), trans. Ailbe J. Luddy (Dublin: Browne & Nolan, 1921): direct exposition of Is 7:14, Luke 1:28, and Luke 1:42."
+source_fingerprint = "sha256:048b66f89d7908821a064487455de20f5983811e60fe4058f8594e4f65c36ee2"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "passage.thomas-aquinas.catena-aurea-in-lucam.1843-1865-english-oxford-composite-ia.gregory-on-luke-3-6"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "St. Thomas Aquinas, Catena Aurea on Luke 3:6 (Oxford 1843 English): records Gregory's Last Judgment reading alongside Cyril and Chrysostom on Luke 3:6."
+source_fingerprint = "sha256:22e3b9cd6b8705bdae8b77e3950d7d49d654817c042f27ddae5ec3d8ebd4530c"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "passage.thomas-aquinas.catena-aurea-in-lucam.1843-1865-english-oxford-composite-ia.chrysostom-on-luke-3-6"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "St. Thomas Aquinas, Catena Aurea on Luke 3:6 (Oxford 1843 English): Greek patristic excerpt attributed to Chrysostom reading 'all flesh' as universal Gospel extension turning mankind to meekness."
+source_fingerprint = "sha256:e54a807734ecfdc36c08e0b7897d8f502522103a927c941bd9147ae24ec749a3"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.opera-omnia-volume-14.1863-parma.ia-complete-ocr-02c6dc25"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Expositio super Isaiam ad litteram, cap. 7 (Parma Vol. 14, pp. 462-463): Ecce virgo concipiet, sign de deorsum (virgin) and desursum (God born), butter as humanity and honey gathered from heaven's dew as divinity"]
+context = "St. Thomas Aquinas, Expositio super Isaiam ad litteram, cap. 7 (Parma 1863 Vol. 14): direct exposition of Is 7:14 uniting the Virgin's birth from below and God's descent from above, noting honey gathered from heaven's dew (de rore caeli)."
+source_fingerprint = "sha256:31b59669c8b760c4cdad3cd9e682a73e60b6f9f94fda17edb12e01095c3ae5cc"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.2006-english-dominicans-gutenberg-secunda-secundae.pg18755-body-13b14d17"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["II-II.60.2.corpus", "II-II.60.3.corpus", "II-II.60.4.corpus"]
+context = "St. Thomas Aquinas, Summa Theologiae II-II, q. 60, arts. 2-4 (Fathers of the English Dominican Province): doctrinal codification of lawful judgment vs. rash judgment from suspicion under 1 Cor 4:5."
+source_fingerprint = "sha256:a85980f155106dc475c0a698619c509a12e9ec9f175ff42dd4f11734323234e9"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.1920-english-dominicans-web-2026-09-29.tertia-q30-text-fb2d3ba8"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["III.30.1.corpus", "III.30.4.corpus"]
+context = "St. Thomas Aquinas, Summa Theologiae III, q. 30, arts. 1 and 4: expounds the spiritual wedlock between the Son of God and human nature requiring Mary's consent and the threefold structure of Luke 1:28."
+source_fingerprint = "sha256:a0e5a116025d9ce3ac0666602a96fed900d5142e3dd8a3e4ed81b295d5555324"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006.pg19950-body-4597132e"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["III.38.1.corpus", "III.38.3.corpus"]
+context = "St. Thomas Aquinas, Summa Theologiae III, q. 38, arts. 1 and 3: doctrinal clarification of John's baptism of penance unto remission of sins (Luke 3:3)."
+source_fingerprint = "sha256:44bb2918bacdd01a424eae980d78ad285fcea31c85426a00800aafd120952178"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Psalm 18, exps. 1-5 (heavens & Apostles proclaiming God's glory); Psalm 144, exps. 18-20 (five conditions of calling on God in truth: faith, hope, charity, desire, attention)"]
+context = "St. Robert Bellarmine, Commentary on the Book of Psalms (trans. O'Sullivan, 1866): direct exegesis of Ps 18:2 (Introit verse) and Ps 144:18-21 (Gradual)."
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "artifact.cornelius-a-lapide.commentarius-in-isaiam-prophetam.lapide-org-latin.complete-reading-text-c15d67c3"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Commentarius in Isaiam, Canones XI, Aenigmata XLIII, and Caput XLV, vers. 8 (prophetic leap from Cyrus to Christ, Council of Seville Canon 13 on two natures, dew and virgin earth)"]
+context = "Cornelius a Lapide, Commentarius in Isaiam Prophetam (Latin): direct commentary on Is 45:8 synthesizing patristic and scholastic readings of Rorate caeli."
+source_fingerprint = "sha256:f348375f36fda5601da2d5f9796fd918fe31b7c02098293c74e6478c1cd0c709"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "artifact.ildefonso-schuster.the-sacramentary.1924-burns-oates-washbourne-volume-1-english.isidore-machine-text-e78f3515"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Volume 1, pp. 351-356 (Saturday in Ember Week Communion & Postcommunion; Fourth Sunday of Advent: Dominica vacat, Statio ad SS. XII Apostolos & St. Eugenia, Rorate gentle dew vs. Second Coming, in deserto interior recollection, Ave Maria Offertory, Secret devotio as consecration by vow, Emmanuel, Sumptis muneribus frequent Communion)"]
+context = "Bl. Alfredo Ildefonso Schuster, The Sacramentary, Vol. 1 (1924), pp. 351-356: comprehensive historical and spiritual commentary on the entire Fourth Sunday of Advent formulary."
+source_fingerprint = "sha256:ba1999084cfbd51b025743c26d07fc6b441d12c5bdd506f9d5ce07c875628280"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "artifact.ildefonso-schuster.the-sacramentary.1924-burns-oates-washbourne-volume-1-english.fourth-advent-offertory-secret-communion-ae3805d2"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Checked text of Bl. Alfredo Ildefonso Schuster, The Sacramentary, Vol. 1, pp. 354-355 on the Advent IV Offertory (Ave Maria), Secret (devotio as consecration), and Communion (Emmanuel)."
+source_fingerprint = "sha256:9593765d817afe6fc0770fe0a8231dfeaf61ce5c32a945467e35697360f738f9"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1870-volume-1.ia-djvu-text-45b59caa"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["vol-i-p-243", "vol-i-p-251"]
+context = "Dom Prosper Gueranger, The Liturgical Year, Vol. 1: Advent (1870), pp. 243-251: liturgical and spiritual exposition of the Fourth Sunday of Advent Mass."
+source_fingerprint = "sha256:1d8034d8c49335cfa0b95c6473da3bab76378c97bf83cf22648ab1410635864c"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "artifact.bernold-of-constance.micrologus-de-ecclesiasticis-observationibus.latin-migne-pl-151.ia-djvu-ocr-f7de4b32"
+role = "context"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Caput XXIX, De vacantibus Dominicis (Migne PL 151, cols. 1002-1004)"]
+context = "Bernold of Constance, Micrologus de ecclesiasticis observationibus, ch. XXIX (PL 151, cols. 1002-1004): historical explanation of the four vacant Sundays after Ember Saturdays (citing St. Leo I to Dioscorus, St. Gelasius, and St. Gregory's Homily XX) and the borrowing of Ember Wednesday chants."
+source_fingerprint = "sha256:d18f2adf9a8a4257e4b9826ccbdb1d910b32559fefc9cadede2219c903d8a9bf"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "artifact.john-beleth.summa-de-ecclesiasticis-officiis.latin-migne-pl-202.ia-djvu-ocr-22b781bf"
+role = "context"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Caput L, Quibus horis celebretur missa (Migne PL 202, cols. 56-57)"]
+context = "John Beleth, Summa de ecclesiasticis officiis, ch. L (PL 202, cols. 56-57): testifies that Ember Saturday Mass was celebrated late on Saturday because of sacred orders, extending into the following Sunday."
+source_fingerprint = "sha256:8364cabda52e3c0490a6ba2aced518d8ebe2c2b59f25ad29727ddb7cd4156904"
+verified_on = "2026-12-14"
+
+[[bindings]]
+source_id = "artifact.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.ia-djvu-ocr-b9b266dd"
+role = "context"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Book VI, Cap. VIII (De quarta feria Quatuor Temporum, pp. 168-169: Rorate coeli, Prope est Dominus, Ave Maria, Ecce Virgo)"]
+context = "William Durandus, Rationale divinorum officiorum, Book VI (Lyon 1612), pp. 168-169: medieval liturgical witness to the Ember Wednesday chants shared with Advent IV (Rorate coeli, Prope est Dominus, Ave Maria, Ecce Virgo)."
+source_fingerprint = "sha256:5be12620687e1829e19de144d3c79009d8b9dce221c126174799a60e3facbb4a"
+verified_on = "2026-12-14"

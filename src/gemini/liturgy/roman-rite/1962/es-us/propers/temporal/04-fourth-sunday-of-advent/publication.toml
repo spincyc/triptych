@@ -1,0 +1,72 @@
+[[structure]]
+role = "context"
+source = "research/context.md"
+
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "source-dispositions"
+source = "research/source-dispositions.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[document]
+type = "proper-study-v1"
+running-head = "Cuarto Domingo de Adviento (1962)"
+
+[document.main]
+pdftitle = "Cuarto Domingo de Adviento: estudio del Misal Romano de 1962"
+pdfsubject = "Estudio amplio basado en fuentes primarias para la Dominica quarta Adventus en el Missale Romanum de 1962 (domingo 20 de diciembre de 2026)"
+title = "Cuarto Domingo de Adviento"
+subtitle = "Estudio amplio del Propio de la Misa (\\textit{Dominica quarta Adventus})"
+source-line = "\\textit{Missale Romanum} (1962) --- \\textit{Dominica quarta Adventus}, I clase (\\textit{Statio ad SS. XII Apostolos})"
+occasion-line = "Domingo 20 de diciembre de 2026 --- Calendario Romano General universal"
+body = [
+  { component = "opening" },
+  { component = "appointed-text" },
+  { component = "proper-treatment" },
+  { component = "lane-straightening-the-way" },
+  { component = "lane-faithful-stewardship" },
+  { component = "lane-virginal-dew-emmanuel" },
+  { component = "lane-vacant-sunday-sacrament" },
+  { component = "comparison" },
+]
+apparatus = [
+  { component = "study-scope" },
+  { component = "study-references" },
+]
+
+[document.synthesis]
+pdftitle = "Cuarto Domingo de Adviento: estudio conciso del Misal Romano de 1962"
+pdfsubject = "Estudio comparativo conciso para la Dominica quarta Adventus en el Missale Romanum de 1962 (domingo 20 de diciembre de 2026)"
+title = "Cuarto Domingo de Adviento"
+subtitle = "Estudio comparativo conciso del Propio de la Misa (\\textit{Dominica quarta Adventus})"
+source-line = "\\textit{Missale Romanum} (1962) --- \\textit{Dominica quarta Adventus}, I clase (\\textit{Statio ad SS. XII Apostolos})"
+occasion-line = "Domingo 20 de diciembre de 2026 --- Calendario Romano General universal"
+opening = [
+  { component = "concise-inventory" },
+  { component = "concise-overview" },
+]
+body = [
+  { component = "concise-themes" },
+  { component = "concise-commentary" },
+  { component = "concise-apparatus" },
+]
+
+[document.homily]
+pdftitle = "Cuarto Domingo de Adviento: homilía (Misal Romano de 1962)"
+pdfsubject = "Homilía hablada y nota sobre fuentes para la Dominica quarta Adventus en el Missale Romanum de 1962 (domingo 20 de diciembre de 2026)"
+title = "Cuarto Domingo de Adviento"
+subtitle = "Homilía para una asamblea parroquial adulta (\\textit{Dominica quarta Adventus})"
+source-line = "\\textit{Missale Romanum} (1962) --- \\textit{Dominica quarta Adventus}, I clase (\\textit{Statio ad SS. XII Apostolos})"
+occasion-line = "Domingo 20 de diciembre de 2026 --- Calendario Romano General universal"
+homily = [
+  { component = "homily-spoken" },
+]
+apparatus = [
+  { component = "homily-note" },
+]

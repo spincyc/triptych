@@ -1,0 +1,21 @@
+schema = 1
+record_type = "web-edition"
+document = "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"
+
+eligibility = "eligible"
+blocking_constructs = []
+contents = true
+reviewed = "2026-12-14"
+inspected = "2026-12-14"
+inspected_by = "Gemini, Antigravity Wave 2 Advent verification"
+inspection = "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 18 fragment links resolved. Zero raw TeX macros, zero empty table headers. 22988 rendered words. Markdown SHA-256 544e496d6a77ce256a49993f6b886dd65bc1a1dbf9f47f1ee9d76670ccc0ce27."
+
+[companions.synthesis]
+inspected = "2026-12-14"
+inspected_by = "Gemini, Antigravity Wave 2 Advent verification"
+inspection = "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 5 fragment links resolved. Zero raw TeX macros, zero empty table headers. 6252 rendered words. Markdown SHA-256 dd393f6e098c3a802d7ab1ea67b1ae0392628a894703e4948867a2d5772494b3."
+
+[companions.homily]
+inspected = "2026-12-14"
+inspected_by = "Gemini, Antigravity Wave 2 Advent verification"
+inspection = "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 2 fragment links resolved. Zero raw TeX macros, zero empty table headers. 3192 rendered words. Markdown SHA-256 dec82b49e6f2c7dffc429f21225c54b7f8e086a2160143e42a1e169be9bd04e8."

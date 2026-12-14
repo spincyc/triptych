@@ -1,0 +1,20 @@
+schema = 1
+record_type = "web-edition"
+document = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-a"
+
+eligibility = "eligible"
+blocking_constructs = []
+reviewed = "2026-12-14"
+inspected = "2026-12-14"
+inspected_by = "Gemini, Antigravity Wave 2 Advent verification"
+inspection = "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 11 fragment links resolved. Zero raw TeX macros, zero empty table headers. 19617 rendered words. Markdown SHA-256 dc3e9f2ffa66b526a65d09020788461067830fe21d5cbe0e2d9220cbda7768c4."
+
+[companions.synthesis]
+inspected = "2026-12-14"
+inspected_by = "Gemini, Antigravity Wave 2 Advent verification"
+inspection = "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 6186 rendered words. Markdown SHA-256 24f342f5aa2ed8b0f1a734292a8f8ff68ebfb6f0286a8593b2eac3e8185ca2e1."
+
+[companions.homily]
+inspected = "2026-12-14"
+inspected_by = "Gemini, Antigravity Wave 2 Advent verification"
+inspection = "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2313 rendered words. Markdown SHA-256 3acb671d5ac233cb62cb6cdd0e14e5224857404068861f98075b9daa495bdc4f."

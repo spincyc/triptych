@@ -1,0 +1,97 @@
+schema = 1
+record_type = "proper-chronology-inputs"
+document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"
+calendar = "postconciliar"
+formula = "PC-S04-B"
+shared_owner = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s04-fourth-sunday-of-advent/propers/verified.md"
+
+[[elements]]
+key = "entrance-antiphon"
+name = "Entrance Antiphon"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s04-fourth-sunday-of-advent/propers/verified.md"
+citations = [
+  { ref = "Isaiah 45:8", citation = "Isaiah 45:8", system = "vulgate", kind = "adaptation" },
+]
+
+[[elements]]
+key = "collect"
+name = "Collect"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s04-fourth-sunday-of-advent/propers/verified.md"
+citations = []
+non_scriptural_reason = "Composed Roman Missal Collect (incipit Gratiam tuam; collated public-domain Latin body from Mame 1922 p. 4, word-identical with the 2002 Missal); no appointed biblical pericope."
+
+[[elements]]
+key = "first-reading"
+name = "First Reading"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/propers/verified.md"
+citations = [
+  { ref = "2 Samuel 7:1-5, 8b-12, 14a, 16", citation = "2 Samuel 7:1-5, 8b-12, 14a, 16", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "responsorial-psalm"
+name = "Responsorial Psalm"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/propers/verified.md"
+citations = [
+  { ref = "Psalm 89:2-3, 4-5, 27, 29", citation = "Psalm 89:2-3, 4-5, 27, 29", system = "hebrew", kind = "appointed" },
+]
+
+[[elements]]
+key = "second-reading"
+name = "Second Reading"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/propers/verified.md"
+citations = [
+  { ref = "Romans 16:25-27", citation = "Romans 16:25-27", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "gospel-acclamation"
+name = "Gospel Acclamation"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/propers/verified.md"
+citations = [
+  { ref = "Luke 1:38", citation = "Luke 1:38", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "gospel"
+name = "Gospel"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/propers/verified.md"
+citations = [
+  { ref = "Luke 1:26-38", citation = "Luke 1:26-38", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "prayer-over-the-offerings"
+name = "Prayer over the Offerings"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s04-fourth-sunday-of-advent/propers/verified.md"
+citations = []
+non_scriptural_reason = "Composed Roman Missal Prayer over the Offerings (incipit Altari tuo; modern Latin and ICEL English withheld offline); no appointed biblical pericope."
+
+[[elements]]
+key = "preface-of-advent-ii"
+name = "Preface II of Advent"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s04-fourth-sunday-of-advent/propers/verified.md"
+citations = []
+non_scriptural_reason = "Composed seasonal Preface of Advent (postconciliar:preface:advent-2 in missal-expected-targets-v1.toml; exact title, date-boundary rubric, and body unextracted offline); no appointed biblical pericope."
+
+[[elements]]
+key = "communion-antiphon"
+name = "Communion Antiphon"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s04-fourth-sunday-of-advent/propers/verified.md"
+citations = [
+  { ref = "Isaiah 7:14", citation = "Isaiah 7:14", system = "vulgate", kind = "adaptation" },
+]
+
+[[elements]]
+key = "prayer-after-communion"
+name = "Prayer after Communion"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s04-fourth-sunday-of-advent/propers/verified.md"
+citations = []
+non_scriptural_reason = "Composed Roman Missal Prayer after Communion (incipit Sumpto pignore; modern Latin and ICEL English withheld offline); no appointed biblical pericope."
+
+[[elements]]
+key = "solemn-blessing-advent"
+name = "Optional Solemn Blessing for Advent"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s04-fourth-sunday-of-advent/propers/verified.md"
+citations = []
+non_scriptural_reason = "Composed optional liturgical blessing formula for Advent (GIRM 90; 2008 Variationes p. 616); no appointed biblical pericope."

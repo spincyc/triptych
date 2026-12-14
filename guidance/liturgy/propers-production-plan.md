@@ -551,6 +551,48 @@ Spanish sacramental treatise and at-a-glance companion
 - Authorized 2026-12-13: provider `gemini`, identity `liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent`.
 - Authorized 2026-12-13: provider `gemini`, identity `liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent`.
 
+On 14 December 2026 the maintainer authorized Gemini's Fourth Sunday of Advent
+three-document proper studies for Sunday, 20 December 2026, in both rites and
+both languages (English and U.S. Spanish under `es-us/` and
+`misal-romano-tercera-edicion-es-us-2018`) on `feature/triptych/spanish`,
+bringing Gemini to full Advent I–IV parity in both English and Spanish while
+preserving reciprocal EN ↔ ES counterpart navigation. Each English leaf is an
+independent Gemini production under its own calendar family borrowing nothing
+from any other provider or from the other rite; each Spanish leaf is written
+natively in classic, authentically Catholic U.S. Spanish (*ustedes*) under the
+terms stated for 12–13 December 2026 and `guidance/editorial.md`, keeping the
+section architecture of Gemini's English counterpart and using verified Spanish
+and original-language primary witnesses without translating English prose or
+reproducing restricted Spanish liturgical texts.
+
+- Authorized 2026-12-14: provider `gemini`, identity `liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent`.
+- Authorized 2026-12-14: provider `gemini`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b`.
+- Authorized 2026-12-14: provider `gemini`, identity `liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent`.
+- Authorized 2026-12-14: provider `gemini`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b`.
+
+On 14 December 2026 the maintainer further authorized Gemini's remaining U.S.
+Spanish postconciliar Advent Sunday proper studies — Years A and C for the
+First through Fourth Sundays of Advent under
+`misal-romano-tercera-edicion-es-us-2018` (`PC-S01-A`, `PC-S02-A`, `PC-S03-A`,
+`PC-S04-A`, `PC-S01-C`, `PC-S02-C`, `PC-S03-C`, `PC-S04-C`) — completing all
+twelve postconciliar Advent Sunday targets (Years A, B, and C) in Spanish on
+`feature/triptych/spanish`. Each leaf consumes the existing canonical shared
+Missal formulary owner (`shared/formularies/pc-s01..04-*`) under Gemini's
+`es-US` edition-locale, follows the three-document contract and Spanish prose
+and rights rules in `guidance/editorial.md` and `postconciliar-propers.md`,
+and explicitly records its local verification boundary where offline
+`bible.usccb.org/es` daily-reading pages for Year A or Year C dates are not
+locally cached.
+
+- Authorized 2026-12-14: provider `gemini`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-a`.
+- Authorized 2026-12-14: provider `gemini`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-a`.
+- Authorized 2026-12-14: provider `gemini`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-a`.
+- Authorized 2026-12-14: provider `gemini`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-a`.
+- Authorized 2026-12-14: provider `gemini`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-c`.
+- Authorized 2026-12-14: provider `gemini`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-c`.
+- Authorized 2026-12-14: provider `gemini`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-c`.
+- Authorized 2026-12-14: provider `gemini`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-c`.
+
 ### Reference-only publication scope
 
 An additional authorization here replaces full appointed-text reproduction

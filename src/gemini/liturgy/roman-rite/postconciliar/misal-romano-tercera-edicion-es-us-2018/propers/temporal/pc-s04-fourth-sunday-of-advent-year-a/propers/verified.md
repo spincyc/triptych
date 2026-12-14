@@ -1,0 +1,66 @@
+# Verificación de la composición del objetivo — IV Domingo de Adviento, Año A (`PC-S04-A`)
+
+- **Identidad de registro:** `PC-S04-A` (padre `PC-S04`, slug `pc-s04-fourth-sunday-of-advent-year-a`)
+- **Propietario canónico compartido del formulario del Misal:** [`../../shared/formularies/pc-s04-fourth-sunday-of-advent/propers/verified.md`](../../shared/formularies/pc-s04-fourth-sunday-of-advent/propers/verified.md) — único propietario de la colación del formulario fijo del Misal, evidencia de ediciones, localizadores, sumas de comprobación, auditoría de variaciones, régimen de derechos del Misal, cuerpo latino de *Gratiam tuam* y antecedentes sacramentarios. Esta hoja remite a ese propietario y no duplica su evidencia ni sus resúmenes analíticos.
+- **Ocurrencia fechada:** [`instance/manifest.md`](../instance/manifest.md) y [`propers/registry/occurrences-2025.md`](../../../registry/occurrences-2025.md) (`2025-12-21`, Año litúrgico 2026, Año A, Ciclo ferial II no rector; feria privilegiada del 21 de diciembre y memoria libre de san Pedro Canisio, presbítero y doctor, omitidas sin traslado ni conmemoración conforme a **NUALC nn. 5, 14, 59 puesto 2 frente a puestos 9 y 12, 60**; Prefacio II de Adviento para el tramo del 17 al 24 de diciembre).
+- **Localizador del Leccionario:** *Ordo Lectionum Missae*, *editio typica altera* (1981), **n. 10** (Año A), verificado localmente mediante `src/sources/calendars/postconciliar/propers.yaml` y `src/sources/inventories/postconciliar-seasonal-collation-v1.toml`; *Leccionarios* I–III (CEM CEPL © 1987, 5.ª ed. sept. 2004) según los publica la USCCB en español (**Leccionario n. 10**, enlace del día: <https://bible.usccb.org/es/bible/lecturas/122125.cfm>). **Límite de verificación sin conexión:** la página viva del 21 de diciembre de 2025 no está almacenada localmente; no se infiere ninguna redacción concreta ni variante de corte del *Leccionario* mexicano.
+- **Integridad del texto señalado:** `rights-limited`
+- **Fecha de colación:** 2026-12-14
+
+---
+
+## 1. Inventario ordenado de unidades textuales (`PC-S04-A`)
+
+| # | Fase litúrgica | Unidad textual | Propietario | Cita / identificador | Estado y alternativas cerradas |
+| :-: | :--- | :--- | :--- | :--- | :--- |
+| 1 | Ritos iniciales | Antífona de entrada | Propietario compartido del Misal | *Rorate, caeli* (`Is 45, 8`) | Obligatoria salvo canto aprobado en EE. UU. (IGMR 48; `pc-s04-a-entrance-chant`); verificación y límites en el propietario compartido. |
+| 2 | Ritos iniciales | Acto penitencial / Aspersión | Ordinario de la Misa | *Ordo Missae* nn. 3–6; IGMR 51 | Acto penitencial (A/B/C) o aspersión dominical (`pc-s04-a-penitential-or-sprinkling`). |
+| 3 | Ritos iniciales | *Gloria in excelsis* | Ordinario de la Misa | IGMR 53 | **Omitido** en los domingos de Adviento (`pc-s04-a-gloria`). |
+| 4 | Ritos iniciales | Oración colecta | Propietario compartido del Misal | *Gratiam tuam* | Obligatoria; cuerpo latino verificado de dominio público, conclusión larga (IGMR 54) y régimen de derechos en el propietario compartido. |
+| 5 | Liturgia de la Palabra | Primera lectura | Leccionario Año A (esta hoja) | **Is 7, 10-14** | Obligatoria; forma única de cinco versículos (OLM 1981 n. 10; Leccionario n. 10). |
+| 6 | Liturgia de la Palabra | Salmo responsorial | Leccionario Año A (esta hoja) | **Sal 23 (24), 1-2. 3-4ab. 5-6** (R/. cf. `7c` y `10b`) | Obligatoria; salmo primario del Año A (OLM 1981 n. 10; Leccionario n. 10). Alternativa estacional cerrada: salmo común de Adviento (`Sal 24 (25)` o `Sal 84 (85)`) o *Graduale* (IGMR 61; `pc-s04-a-responsorial-psalm-common`). Se mantiene la advertencia oficial de la USCCB sobre el salterio del Leccionario mexicano. |
+| 7 | Liturgia de la Palabra | Segunda lectura | Leccionario Año A (esta hoja) | **Rm 1, 1-7** | Obligatoria; forma única continua de siete versículos (OLM 1981 n. 10; Leccionario n. 10). |
+| 8 | Liturgia de la Palabra | Secuencia | Ordinario de la Misa | IGMR 64 | **No aplicable** en Adviento (`pc-s04-a-sequence`). |
+| 9 | Liturgia de la Palabra | Aclamación antes del Evangelio | Leccionario Año A (esta hoja) | **Aleluya** — *Ecce virgo concipiet* (**Mt 1, 23**) | Obligatoria (OLM 1981 n. 10; IGMR 62–63; anticipa la cita profética del Evangelio del día). |
+| 10 | Liturgia de la Palabra | Evangelio | Leccionario Año A (esta hoja) | **Mt 1, 18-24** | Obligatoria; forma única de siete versículos (`Mt 1, 25` queda fuera del corte de OLM 1981 n. 10 y se trata solo como contexto literario). |
+| 11 | Liturgia de la Palabra | Homilía, Credo y Oración universal | Ordinario de la Misa | IGMR 68; *Ordo Missae* | Homilía, Credo (niceno o Símbolo de los Apóstoles, `pc-s04-a-creed-form`) y Oración universal obligatorios. |
+| 12 | Liturgia Eucarística | Canto del ofertorio | Ordinario de la Misa | IGMR 74 | Opciones cantadas permitidas (`pc-s04-a-offertory-chant`). |
+| 13 | Liturgia Eucarística | Oración sobre las ofrendas | Propietario compartido del Misal | *Altari tuo* | Obligatoria; íncipit latino, derechos, conclusión breve (IGMR 77) y límites en el propietario compartido. |
+| 14 | Liturgia Eucarística | Prefacio y Plegaria Eucarística | Propietario compartido / Ordinario | **Prefacio II de Adviento** (`postconciliar:preface:advent-2`, 17–24 de diciembre) + Plegaria Eucarística I, II o III (IV excluida) | Variante acoplada (`pc-s04-a-preface-and-ep`, IGMR 79, 364, 365a–d); límites abiertos del Prefacio II en el propietario compartido. |
+| 15 | Rito de la Comunión | Antífona de la Comunión | Propietario compartido del Misal | *Ecce Virgo concipiet* (`Is 7, 14`) | Obligatoria salvo canto aprobado en EE. UU. (IGMR 87; `pc-s04-a-communion-chant`); reitera el oráculo de la primera lectura y del Aleluya/Evangelio. |
+| 16 | Rito de la Comunión | Oración después de la Comunión | Propietario compartido del Misal | *Sumpto pignore* | Obligatoria; íncipit latino, derechos, conclusión breve (IGMR 89) y límites en el propietario compartido. |
+| 17 | Ritos de conclusión | Bendición final y despedida (Bendición solemne facultativa) | Propietario compartido / Ordinario | IGMR 90; propietario compartido | Bendición ordinaria obligatoria; Bendición solemne de Adviento (*In Adventu*) u Oración sobre el pueblo facultativas (`pc-s04-a-solemn-blessing`). |
+
+---
+
+## 2. Colación del Leccionario, cortes de perícopas y control de versículos (Año A, n. 10)
+
+### Testigos rectores del Leccionario
+
+1. **Edición típica latina (*Ordo Lectionum Missae*, 1981):** `artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e` (p. 62 del artefacto / p. 8 impresa, verificada mediante `src/sources/calendars/postconciliar/propers.yaml` líneas 1326–1520 y `src/sources/inventories/postconciliar-seasonal-collation-v1.toml`).
+2. **OLM *Praenotanda*:** pasajes verificados `praenotanda-65`, `66`, `69`, `70-71`, `77`.
+3. **USCCB *Lecturas del día* en español (`2025-12-21`):** enlace oficial <https://bible.usccb.org/es/bible/lecturas/122125.cfm> (Leccionario n. 10; página no almacenada localmente; texto protegido del Leccionario mexicano CEM CEPL no retenido ni reproducido).
+
+### Control versículo por versículo contra Torres Amat (1883–1884), colaciones de facsímiles, Vulgata Clementina y griego
+
+Todos los pasajes bíblicos señalados se verificaron directamente en los archivos TSV de la **Sagrada Biblia de Félix Torres Amat** (`edition.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon`, transcripción CC0 Emendatio, ortografía de 1884 conservada al pie de la letra), comprobados contra el par vigente de colación facsímil `scan-collation-f5fb50f1` y `scan-corrections-26102476` (ninguna de las tres erratas registradas —`Sal 79, 15`, `Is 40, 10`, `Mc 13, 4`— afecta a los pasajes de este domingo; los versículos de `Is 7`, `Is 45, 8`, `Sal 23`, `Rm 1` y `Mt 1` no figuran entre los 191 versículos colacionados en facsímil, por lo que se cotejaron directamente contra la **Vulgata Clementina** [`ebible-latvuc`], la concordancia sálmica [`psalm-numbering-ee3c7757`] y el texto griego bizantino de Mateo [`ccat-csv-mat-1f31b338`], identificando expresamente las aclaraciones explicativas intercaladas por Torres Amat que en 1883–1884 figuraban en cursiva):
+
+| Unidad del Leccionario | Cita OLM 1981 (n. 10) | Artefacto Torres Amat verificado | Observaciones de límites, versificación y aclaraciones explicativas de Torres Amat |
+| :--- | :--- | :--- | :--- |
+| **Antífona de entrada (pista bíblica)** | `Is 45, 8` | `verse-text-27-isaias-9713dff8` (`27-isaias.tsv`) | Correspondencia 1:1 con la Vulgata (`Rorate, caeli, desuper... ego Dominus creavi eum`). La Septuaginta diverge (*alégrese el cielo... lluevan justicia... germine misericordia... te creé*), distinción expuesta por san Jerónimo (*In Is.* XIII). |
+| **Primera lectura** | `Is 7, 10-14` | `verse-text-27-isaias-9713dff8` (`27-isaias.tsv`) | Correspondencia 1:1 con la Vulgata. El contexto inmediato (`7, 1-9` y `7, 15-17`) explica la crisis siro-efraimita y la comida de manteca y miel del niño. Aclaraciones explicativas de Torres Amat ausentes de la Vulgata: «á tu gusto» y «ó prodigio» (`7, 11`), y «ó Dios con nosotros» (`7, 14`). |
+| **Salmo responsorial** | `Sal 23 (24), 1-2. 3-4ab. 5-6` (R/. cf. `7c` y `10b`) | `verse-text-21-salmos-cf02dd5e` (`21-salmos.tsv`) | **Concordancia sálmica verificada (`psalm-numbering-ee3c7757`):** el Salmo 23 de la Vulgata y de Torres Amat corresponde exactamente al Salmo 24 hebreo con desplazamiento 0 en todos los versículos (`1–10`). El versículo 1 de Torres Amat incluye la inscripción antigua («Para el primer dia de la semana: Salmo de David», *Prima sabbati. Psalmus David*). El Leccionario corta el v. 4 en `4ab` (manos puras, corazón limpio, alma no entregada en vano), omitiendo `4c` («ni hecho juramentos engañosos á su prójimo»). Los vv. `7–10` (de donde procede la referencia del estribillo `cf. 7c y 10b` sobre el «Rey de la gloria») completan la liturgia de entrada del salmo. |
+| **Segunda lectura** | `Rm 1, 1-7` | `verse-text-52-romanos-873e1b3c` (`52-romanos.tsv`) | Correspondencia 1:1 de versículos en la Vulgata; saludo continuo de siete versículos. En la Vulgata (`1, 4`), `qui praedestinatus est` corresponde al griego `τοῦ ὁρισθέντος` («declarado / constituido»). Torres Amat traslada «Jesu-Christo nuestro Señor» del cierre del v. 4 al v. 3, y añade las aclaraciones explicativas «divina» y «predicar» (`1, 1`), «para ser» y «soberano» (`1, 4`), «la virtud de» (`1, 5`), «contados» y «á ella por» (`1, 6`). |
+| **Aclamación antes del Evangelio** | `Mt 1, 23` (*Ecce virgo concipiet*) | `verse-text-47-mateo-ffe80191` (`47-mateo.tsv`) | Anticipa la cita de `Is 7, 14` contenida en el Evangelio del día; Mateo lee «pondrán» (`καλέσουσιν` / `vocabunt`) frente al singular hebreo y de la Vulgata en Isaías (`vocabitur` / `vocabis`) y añade la traducción «que traducido significa Dios con nosotros». |
+| **Evangelio** | `Mt 1, 18-24` | `verse-text-47-mateo-ffe80191` (`47-mateo.tsv`) | Correspondencia 1:1 con la Vulgata y el griego bizantino (`MAT.csv`); siete versículos continuos. OLM n. 10 concluye en el v. 24 (la obediencia de José al despertar), dejando `Mt 1, 25` fuera del corte litúrgico de este domingo. Variantes griegas registradas en `MAT.csv`: `γέννησις` vs. `γένεσις` (`1, 18`), `παραδειγματίσαι` vs. `δειγματίσαι` (`1, 19`), `Διεγερθείς` vs. `Ἐγερθείς` (`1, 24`). Aclaraciones explicativas de Torres Amat: «en tu casa» (`1, 20`), «ó librarle» (`1, 21`), y «ó tocado» en el v. 25 (contexto). |
+| **Antífona de la Comunión (pista bíblica)** | `Is 7, 14` | `verse-text-27-isaias-9713dff8` (`27-isaias.tsv`) | Correspondencia 1:1 con la Vulgata (`Ecce virgo concipiet, et pariet filium, et vocabitur nomen ejus Emmanuel`). En el Año A, este mismo versículo resuena en la primera lectura, en el Aleluya y el Evangelio (`Mt 1, 23`) y al acercarse a la Comunión. |
+
+---
+
+## 3. Régimen de derechos y texto de estudio en español
+
+Conforme a `src/sources/inventories/liturgical-spanish-us-rights-v1.toml` y `guidance/liturgy/postconciliar-propers.md`:
+
+- No se reproduce, reconstruye ni parafrasea de cerca ningún texto español del *Misal Romano, tercera edición* (© 2014 USCCB–CEM / © 2017 USCCB) ni del *Leccionario* mexicano (© 1987 CEM CEPL), incluidas las antífonas responsoriales y estrofas del salmo.
+- El texto bíblico de estudio en español proviene íntegramente de los artefactos rastreados de la **Sagrada Biblia de Félix Torres Amat** (Barcelona: Montaner y Simón, 1883–1884; transcripción CC0 Emendatio), conservando su ortografía original y acompañado en la primera cita bíblica y en el apéndice de alcance por el aviso permanente de que es un texto de estudio en dominio público y **no** el texto proclamado en la Misa, señalando el *Leccionario* n. 10 como texto litúrgico rector en español.
+- No se compone ni traduce ninguna oración vocal. La oración colecta (*Gratiam tuam*) imprime únicamente el cuerpo latino verificado de dominio público referido al propietario compartido del formulario con una descripción indirecta original en español; las demás oraciones del Misal (*Altari tuo*, Prefacio II de Adviento, *Sumpto pignore* y Bendición solemne) comparecen únicamente por su íncipit o título estructural y función litúrgica, sin reconstruir ni sugerir peticiones retenidas.

@@ -1,0 +1,97 @@
+schema = 1
+record_type = "proper-chronology-inputs"
+document = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-a"
+calendar = "postconciliar"
+formula = "PC-S02-A"
+shared_owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s02-second-sunday-of-advent/propers/verified.md"
+
+[[elements]]
+key = "entrance-antiphon"
+name = "Antífona de entrada"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s02-second-sunday-of-advent/propers/verified.md"
+citations = [
+  { ref = "Isaiah 30:19, 30", citation = "Isaiah 30:19, 30", system = "vulgate", kind = "adaptation" },
+]
+
+[[elements]]
+key = "collect"
+name = "Oración colecta"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s02-second-sunday-of-advent/propers/verified.md"
+citations = []
+non_scriptural_reason = "Oración colecta compuesta del Misal Romano (íncipit Omnipotens et misericors Deus) adaptada del antecedente gelasiano antiguo Festinantes (Wilson 1894, p. 219); sin perícopa bíblica señalada."
+
+[[elements]]
+key = "first-reading"
+name = "Primera lectura"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-a/propers/verified.md"
+citations = [
+  { ref = "Isaiah 11:1-10", citation = "Isaiah 11:1-10", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "responsorial-psalm"
+name = "Salmo responsorial"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-a/propers/verified.md"
+citations = [
+  { ref = "Psalm 72:2, 7-8, 12-13, 17", citation = "Psalm 72:2, 7-8, 12-13, 17", system = "hebrew", kind = "appointed" },
+]
+
+[[elements]]
+key = "second-reading"
+name = "Segunda lectura"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-a/propers/verified.md"
+citations = [
+  { ref = "Romans 15:4-9", citation = "Romans 15:4-9", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "gospel-acclamation"
+name = "Aclamación antes del Evangelio"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-a/propers/verified.md"
+citations = [
+  { ref = "Luke 3:4, 6", citation = "Luke 3:4, 6", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "gospel"
+name = "Evangelio"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-a/propers/verified.md"
+citations = [
+  { ref = "Matthew 3:1-12", citation = "Matthew 3:1-12", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "prayer-over-the-offerings"
+name = "Oración sobre las ofrendas"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s02-second-sunday-of-advent/propers/verified.md"
+citations = []
+non_scriptural_reason = "Oración sobre las ofrendas compuesta del Misal Romano (íncipit Placare, Domine) procedente de la secreta gelasiana antigua de Adviento (Wilson 1894, p. 214); sin perícopa bíblica señalada."
+
+[[elements]]
+key = "preface-of-advent-i"
+name = "Prefacio I de Adviento"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s02-second-sunday-of-advent/propers/verified.md"
+citations = []
+non_scriptural_reason = "Prefacio estacional compuesto de Adviento (postconciliar:preface:advent-1; título, rúbrica de fechas y cuerpo sin extraer sin conexión); sin perícopa bíblica señalada."
+
+[[elements]]
+key = "communion-antiphon"
+name = "Antífona de la Comunión"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s02-second-sunday-of-advent/propers/verified.md"
+citations = [
+  { ref = "Baruch 5:5; 4:36", citation = "Baruch 5:5; 4:36", system = "vulgate", kind = "adaptation" },
+]
+
+[[elements]]
+key = "prayer-after-communion"
+name = "Oración después de la Comunión"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s02-second-sunday-of-advent/propers/verified.md"
+citations = []
+non_scriptural_reason = "Oración después de la Comunión compuesta del Misal Romano (íncipit Repleti cibo), reelaboración sustancial del Ad complendum del Hadrianum (Wilson 1915, p. 113); sin perícopa bíblica señalada."
+
+[[elements]]
+key = "solemn-blessing-advent"
+name = "Bendición solemne de Adviento (opcional)"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s02-second-sunday-of-advent/propers/verified.md"
+citations = []
+non_scriptural_reason = "Fórmula facultativa de bendición solemne de Adviento (IGMR 90; Variationes de 2008 p. 616); sin perícopa bíblica señalada."

@@ -1,0 +1,937 @@
+schema = 1
+contract = "proper-study-source-dispositions-v1"
+document = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-a"
+numbering = "vulgate"
+
+[[sources]]
+id = "lead-01"
+binding_index = 1
+binding_sha256 = "86ab730aab654169b34c021d8ba93b1c0259f2ad220f4dbd7fe2eb460c634502"
+source_id = "edition.catholic-church.missale-romanum.vatican-typica-tertia-reimpressio-emendata-2008"
+locus = "Edición típica latina rectora (2008, reimpressio emendata); páginas impresas de Dominica I Adventus no disponibles en copia local."
+relationship = "lead"
+disposition = "lead"
+reason = "Referencia catalográfica no inspeccionada en copia local; registrada únicamente como pista de alcance y control."
+
+[[sources]]
+id = "control-02"
+binding_index = 2
+binding_sha256 = "084a1dcbc6aca9ede83ccb45f474cb3936bed9a4245bd8de667467b2b277e9af"
+source_id = "passage.holy-see.reimpressio-emendata-missalis-romani-notice-2008.italian-notitiae-503-504.edition-status"
+source_fingerprint = "sha256:2b6afb5f0ceae280b31d66ef7f53b6520ba156439d7991acb69e6b2d3e1e9f14"
+locus = "Aviso oficial en Notitiae 44 (2008) que establece el carácter de reimpresión enmendada del Missale Romanum de 2008."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fuente litúrgica, normativa, histórica o bíblica primaria empleada como control de texto, rúbrica o calendario; no es comentario bíblico."
+
+[[sources]]
+id = "control-03"
+binding_index = 3
+binding_sha256 = "86280e2db573702d246109a2e371545c05c50c7902faf60ff1b6747ad1a78207"
+source_id = "passage.holy-see.variationes-et-additiones-missalis-romani-2008.latin-notitiae-503-504.ordo-missae"
+source_fingerprint = "sha256:2adbe473be8db34ca022017182eb56cf39a82dfc18936922ef12bf7931a2bb34"
+locus = "Variaciones del Ordo Missae de 2008 en Notitiae 44 (2008): tres fórmulas adicionales de despedida (n. 144) y rúbrica de invitación a la bendición solemne (Inclinate vos ad benedictionem, p. 616)."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fuente litúrgica, normativa, histórica o bíblica primaria empleada como control de texto, rúbrica o calendario; no es comentario bíblico."
+
+[[sources]]
+id = "control-04"
+binding_index = 4
+binding_sha256 = "d4e592490d8d20f51192777062e8a0025de0afe0f4d6eadca4c1fba897fff7e5"
+source_id = "segment.holy-see.variationes-et-additiones-missalis-romani-2008.latin-notitiae-503-504.notitiae-pages-368-387"
+source_fingerprint = "sha256:395f4b1fe8b9422dc93be2ca7eaa0930af88620c5ce8a8735d20a625ddeaae7e"
+locus = "Segmento de la lista curial de variaciones de 2008 inspeccionado únicamente en metadatos; las páginas de Dominica I Adventus permanecen sin colación local."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fuente litúrgica, normativa, histórica o bíblica primaria empleada como control de texto, rúbrica o calendario; no es comentario bíblico."
+
+[[sources]]
+id = "control-05"
+binding_index = 5
+binding_sha256 = "7620b993314d19ccc1f52461e2d16f23c77b873b30d6d9893207631b4673ae4e"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-tertia-2002.historical-antiphon-advent-1-main-communion-antiphon-1"
+source_fingerprint = "sha256:fb1fa4e92d4a18c198dfcc1b3c531578947e0bac08549d749376edcd9bc964e8"
+locus = "Colación verificada de la Antífona de la Comunión Dominus dabit benignitatem (Sal 84 [85], 13) en el PDF digital secundario de 2002, p. 83."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fuente litúrgica, normativa, histórica o bíblica primaria empleada como control de texto, rúbrica o calendario; no es comentario bíblico."
+
+[[sources]]
+id = "control-06"
+binding_index = 6
+binding_sha256 = "86923f0c47333171291986434a3a2d9b201604b9d07ba62f79bb18f5c887518f"
+source_id = "passage.triptych.postconciliar-latin-proper-editorial-projection.2026-11-24-historical-antiphons.dominus-dabit-benignitatem-et-terra-ac58ce43-la"
+source_fingerprint = "sha256:553e89c6ca4af8e9a570a6df08a090b00118820b8683702b9d58a86f43970928"
+locus = "Transcripción verificada de dominio público de la Antífona de la Comunión latina Dominus dabit benignitatem, et terra nostra dabit fructum suum. (Sal 84, 13)."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fuente litúrgica, normativa, histórica o bíblica primaria empleada como control de texto, rúbrica o calendario; no es comentario bíblico."
+
+[[sources]]
+id = "control-07"
+binding_index = 7
+binding_sha256 = "5b8b626f489587a91bf5e530dca1e3bb176b31d67f8bffbf3e3c7aaf448487c8"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-tertia-2002.english-completion-20261029-postconciliar-phase3-temporal-advent-1-main-prayer-over-the-offerings-all-1-comparison"
+source_fingerprint = "sha256:f69d91a2c9fce26bd16fd3a2da3ead948e96afde9e0e9f11716fb5cfbe7fadc7"
+locus = "Comparación acotada de la Oración sobre las ofrendas (Suscipe, quaesumus, Domine, PDF 2002 pp. 82-83) con el Sacramentarium Veronense XXVIIII.372; cuerpo moderno protegido omitido."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fuente litúrgica, normativa, histórica o bíblica primaria empleada como control de texto, rúbrica o calendario; no es comentario bíblico."
+
+[[sources]]
+id = "control-08"
+binding_index = 8
+binding_sha256 = "732fda68c2c4be59554a525fc804a979dcd7ddecc4498cbf8e2c0a2dadba0f25"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-tertia-2002.ordo-missae-ritus-initiales-et-liturgia-verbi"
+source_fingerprint = "sha256:d6153b6020191437ba020eadb3fe528f63811b6e0e6ee1688e0e9b955383787e"
+locus = "Control del Ordo Missae (nn. 1-20, PDF pp. 303-308): aspersión dominical, homilía obligatoria, Credo niceno con permiso del Símbolo de los Apóstoles y oración universal."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fuente litúrgica, normativa, histórica o bíblica primaria empleada como control de texto, rúbrica o calendario; no es comentario bíblico."
+
+[[sources]]
+id = "control-09"
+binding_index = 9
+binding_sha256 = "c4081219d15e463b5121ac5c692e80b9caa82aa2a88ee9f7f52619f784d9b2df"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-tertia-2002.ordo-missae-praefationes"
+source_fingerprint = "sha256:1510b3329da044329e3650fbd1471a2d340762e33b1f143353f893161e1ecff9"
+locus = "Control del Ordo Missae (Praefationes, PDF pp. 311-346): verifica la existencia de dos prefacios de Adviento sin incluir sus cuerpos protegidos."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fuente litúrgica, normativa, histórica o bíblica primaria empleada como control de texto, rúbrica o calendario; no es comentario bíblico."
+
+[[sources]]
+id = "control-10"
+binding_index = 10
+binding_sha256 = "825984a51cace96addecb1a910d938f8bafa15ce7fc0f1c4d3908d2477980232"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-tertia-2002.ordo-missae-prex-eucharistica-i"
+source_fingerprint = "sha256:b38af5e9dcf6ed152a3f4ac51f812e6a0e98a13aa821346d14f486c7be3f6a46"
+locus = "Control del Canon Romano (nn. 83-98): confirma que no existe Communicantes ni Hanc igitur propio para Adviento."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fuente litúrgica, normativa, histórica o bíblica primaria empleada como control de texto, rúbrica o calendario; no es comentario bíblico."
+
+[[sources]]
+id = "control-11"
+binding_index = 11
+binding_sha256 = "592be3e4a19e5e8600e050d8462b0d810a5b38bf33248bc96bf6d21715a98ee1"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-tertia-2002.ordo-missae-preces-eucharisticae-ii-iv"
+source_fingerprint = "sha256:515211715135fc5df2a02ac56b05a97a42acef4d0317d8f209126ad3cb4b1df1"
+locus = "Control de las Plegarias Eucarísticas II-IV (nn. 99-123), incluido el prefacio invariable de la Plegaria IV."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fuente litúrgica, normativa, histórica o bíblica primaria empleada como control de texto, rúbrica o calendario; no es comentario bíblico."
+
+[[sources]]
+id = "control-12"
+binding_index = 12
+binding_sha256 = "8d74ba0c05254eefb4ffdd875a52732fa724096b0241514081274bd4449f1d83"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-tertia-2002.ordo-missae-ritus-communionis-et-conclusionis"
+source_fingerprint = "sha256:d5f83769b23e8b066b785242b6f1720f769f6477bac7c946d9495b7ecd77bc8c"
+locus = "Control de los ritos de Comunión y conclusión (nn. 124-146, PDF pp. 366-370): Oración después de la Comunión y bendición antes del Ite, missa est."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fuente litúrgica, normativa, histórica o bíblica primaria empleada como control de texto, rúbrica o calendario; no es comentario bíblico."
+
+[[sources]]
+id = "control-13"
+binding_index = 13
+binding_sha256 = "cc31dffb88abca6a93ffc00d5111bb37d2bc4cd9b6c32003e684948651595f81"
+source_id = "passage.congregation-for-divine-worship-and-the-discipline-of-the-sacraments.decree-implementing-canon-838-2021.english-press-office-bulletin-2021-10-22.40"
+source_fingerprint = "sha256:f3012ca07f33f9810d747aa9ee1d1703815375518296472f6e0f4393599a5e8b"
+locus = "Postquam Summus Pontifex n. 40: atribuye a las conferencias episcopales los derechos de autor de las traducciones litúrgicas vernáculas."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fuente litúrgica, normativa, histórica o bíblica primaria empleada como control de texto, rúbrica o calendario; no es comentario bíblico."
+
+[[sources]]
+id = "control-14"
+binding_index = 14
+binding_sha256 = "68ea771b3360f228ec0609ba72767716af928eb79b65a5bf908e4b91382afbd1"
+source_id = "passage.united-states-conference-of-catholic-bishops.guidelines-publication-liturgical-books.2025-first-printing.publication-scope-and-rightsholder-terms"
+source_fingerprint = "sha256:c542fb81e1895a3572be88f6dbd4ad6aa5c20b20389c1e46713a7ca6a824c130"
+locus = "Directrices de la USCCB (2025), alcance de licencias y titularidad de derechos para textos litúrgicos en inglés y español."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fuente litúrgica, normativa, histórica o bíblica primaria empleada como control de texto, rúbrica o calendario; no es comentario bíblico."
+
+[[sources]]
+id = "control-15"
+binding_index = 15
+binding_sha256 = "ef93537495fa1400f8650307dc322270b88249b12a0c885cd51e667b5d60029b"
+source_id = "passage.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2026.principal-celebrations-and-cycles"
+source_fingerprint = "sha256:de37a5abe41f8ce4d266781ea631cd79b904bd3e1fcc59281dd8d96ff64952ed"
+locus = "Calendario litúrgico USCCB 2026: verifica el domingo 30 de noviembre de 2025 como apertura del Año litúrgico 2026 (Año A, Ciclo ferial II)."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fuente litúrgica, normativa, histórica o bíblica primaria empleada como control de texto, rúbrica o calendario; no es comentario bíblico."
+
+[[sources]]
+id = "lead-16"
+binding_index = 16
+binding_sha256 = "1ec6b219f22aa2e16b175bb232deb1b79969513957bd7da428579509eb981b2f"
+source_id = "artifact.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2027.usccb-pdf-d7997b57"
+locus = "PDF restringido del Calendario litúrgico USCCB 2027 (p. 54 impresa / p. 56 PDF para el apéndice Títulos litúrgicos, ya auditado en liturgical-spanish-us-rights-v1.toml)."
+relationship = "lead"
+disposition = "lead"
+reason = "Referencia catalográfica no inspeccionada en copia local; registrada únicamente como pista de alcance y control."
+
+[[sources]]
+id = "lead-17"
+binding_index = 17
+binding_sha256 = "a1d1b5faccc120713ef5bc7058657edbf2280c79815da8c50a73cce327d90d5c"
+source_id = "artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e"
+locus = "PDF restringido del OLM 1981 (editio typica altera); los Praenotanda verificados constan en enlaces individuales."
+relationship = "lead"
+disposition = "lead"
+reason = "Referencia catalográfica no inspeccionada en copia local; registrada únicamente como pista de alcance y control."
+
+[[sources]]
+id = "control-18"
+binding_index = 18
+binding_sha256 = "17a40c36d1f48ef2fb23a5c3f9028046484cfca33bf20ac5f2adb006d7e03c22"
+source_id = "passage.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.praenotanda-65"
+source_fingerprint = "sha256:7b894f3e99d80cec0ac5aef7a8ef902f21068368ce35cc67ef4b53850b0195a7"
+locus = "OLM Praenotanda n. 65 (latín): independencia del ciclo dominical trienal y del ciclo ferial bienal."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fuente litúrgica, normativa, histórica o bíblica primaria empleada como control de texto, rúbrica o calendario; no es comentario bíblico."
+
+[[sources]]
+id = "control-19"
+binding_index = 19
+binding_sha256 = "8ac741617739e333e279ce10f6466063618539d38290388f27c10ee4e76a5a9c"
+source_id = "passage.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.praenotanda-66"
+source_fingerprint = "sha256:cd47bd917a8d3777aba5c9446db2d705efe55db6fcb0b868489dc78c90679ec9"
+locus = "OLM Praenotanda n. 66.2 y nota 102 (latín): cálculo de los años A, B y C (2026 mod 3 = 1 -> Año A) y apertura en el I Domingo de Adviento del año civil anterior."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fuente litúrgica, normativa, histórica o bíblica primaria empleada como control de texto, rúbrica o calendario; no es comentario bíblico."
+
+[[sources]]
+id = "control-20"
+binding_index = 20
+binding_sha256 = "ce1a0702af1035ca3da847d70e12ccf4e1f057965c27b0ed30e7217fe5969b78"
+source_id = "passage.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.praenotanda-69"
+source_fingerprint = "sha256:decb97fc41c60bdc58686b2780de9104007ef269b445e329c7350a90edab0736"
+locus = "OLM Praenotanda n. 69 (latín): ordenación bienal de las ferias del Tiempo Ordinario (Ciclo II en años pares como 2026)."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fuente litúrgica, normativa, histórica o bíblica primaria empleada como control de texto, rúbrica o calendario; no es comentario bíblico."
+
+[[sources]]
+id = "control-21"
+binding_index = 21
+binding_sha256 = "a7c4a0d7ade74ea27f4dc5a25484322565645cc67d295723ad38b75069961349"
+source_id = "passage.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.praenotanda-70-71"
+source_fingerprint = "sha256:15d213e75f7150f57c6c64105d2a5574395aafc288e4b1334995c2ad8f13daa6"
+locus = "OLM Praenotanda nn. 70-71 (latín): distinción entre lecturas propias y comunes."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fuente litúrgica, normativa, histórica o bíblica primaria empleada como control de texto, rúbrica o calendario; no es comentario bíblico."
+
+[[sources]]
+id = "control-22"
+binding_index = 22
+binding_sha256 = "13f60da2ac47a6162f75a6ba323bf5d3088625520015e1d41850439cd97b929d"
+source_id = "passage.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.praenotanda-76"
+source_fingerprint = "sha256:f86e2c085861f6e15634507d116d17cfebee591f484962c5c42c8166121828ed"
+locus = "OLM Praenotanda n. 76 (latín): criterios pastorales sobre textos difíciles en domingos y solemnidades."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fuente litúrgica, normativa, histórica o bíblica primaria empleada como control de texto, rúbrica o calendario; no es comentario bíblico."
+
+[[sources]]
+id = "control-23"
+binding_index = 23
+binding_sha256 = "84618b93beb1b7e76ed16911e032670e1001c211d82f1ea0f81ff17e57b796d9"
+source_id = "passage.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.praenotanda-77"
+source_fingerprint = "sha256:c9c447087489051d9df4338e2805fbbef07d430f83ef12ab6e386214c7c28f72"
+locus = "OLM Praenotanda n. 77 (latín): tradición pastoral de omitir versículos (aquí Sal 121, 3 y Rm 13, 14b) preservando el sentido esencial del texto."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fuente litúrgica, normativa, histórica o bíblica primaria empleada como control de texto, rúbrica o calendario; no es comentario bíblico."
+
+[[sources]]
+id = "control-24"
+binding_index = 24
+binding_sha256 = "10811213df1f097c42ae040c3b518e60c1c6993a0dc048695b9d9e3a1b50c3ba"
+source_id = "passage.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.praenotanda-80"
+source_fingerprint = "sha256:78cf666668ce1d80426a0677b783843894fa3b50507489fdb83959a483a82b05"
+locus = "OLM Praenotanda n. 80 (latín, capa textual inspeccionada): formas larga y breve cuando están previstas."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fuente litúrgica, normativa, histórica o bíblica primaria empleada como control de texto, rúbrica o calendario; no es comentario bíblico."
+
+[[sources]]
+id = "control-25"
+binding_index = 25
+binding_sha256 = "39d872cb2779a72a4fb3df0fee71465b08a7591b42932147a3edb7aebb9bcfd3"
+source_id = "passage.catholic-church.normae-universales-de-anno-liturgico-et-de-calendario.latin-missale-romanum-typica-tertia-2002.complete-text"
+source_fingerprint = "sha256:1948ec8437574493ad66c9a7245df102242a2e05442f3d192dbc3a3fe316a7e0"
+locus = "NUALC (2002): inicio del Adviento (n. 40), frontera del año litúrgico (n. 44), puesto 2 de la Tabla de los días litúrgicos (n. 59) y omisión sin traslado ni conmemoración de la fiesta de san Andrés Apóstol (puesto 7, n. 60)."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fuente litúrgica, normativa, histórica o bíblica primaria empleada como control de texto, rúbrica o calendario; no es comentario bíblico."
+
+[[sources]]
+id = "control-26"
+binding_index = 26
+binding_sha256 = "ceb1e7f8ec82ec7872fe8e37c62e765d830c885a601102b1fb239e4cd73fdf17"
+source_id = "passage.catholic-church.institutio-generalis-missalis-romani.latin-missale-romanum-typica-tertia-2002.53"
+source_fingerprint = "sha256:7e53c076d942ad2eac21f273f1678f8be9e3e2907c5cecf396cbe7117f3a1a8e"
+locus = "IGMR latina (2002) n. 53: omisión del Gloria los domingos de Adviento."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fuente litúrgica, normativa, histórica o bíblica primaria empleada como control de texto, rúbrica o calendario; no es comentario bíblico."
+
+[[sources]]
+id = "control-27"
+binding_index = 27
+binding_sha256 = "994ae24bc3d85ec3c99f39a50d391a1194f8c97c4260792bfde6be9affb7ec37"
+source_id = "passage.catholic-church.institutio-generalis-missalis-romani.latin-missale-romanum-typica-tertia-2002.temporal-orations-20261112-three-rule-54"
+source_fingerprint = "sha256:4a9bdd02c72ea5b124b478c882bf550be8caa89e8000769dcb10effc6ea36f4f"
+locus = "IGMR latina (2002) n. 54: norma de una sola oración colecta."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fuente litúrgica, normativa, histórica o bíblica primaria empleada como control de texto, rúbrica o calendario; no es comentario bíblico."
+
+[[sources]]
+id = "control-28"
+binding_index = 28
+binding_sha256 = "1ba3b865e0681ae3d2bec7db9a24336af5e59acd4ccb649e2ba998b9848af20e"
+source_id = "passage.catholic-church.institutio-generalis-missalis-romani.latin-missale-romanum-typica-tertia-2002.68"
+source_fingerprint = "sha256:1008310127b4cd5b07e3d260a4d7d1844a303162d1e07c469b9d307e26eb9569"
+locus = "IGMR latina (2002) n. 68: profesión de fe en domingos y solemnidades."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fuente litúrgica, normativa, histórica o bíblica primaria empleada como control de texto, rúbrica o calendario; no es comentario bíblico."
+
+[[sources]]
+id = "control-29"
+binding_index = 29
+binding_sha256 = "808bf5ab8503f889ac54bd7b501444a1699d93db5df63cf2aeeb3e073c7b51c4"
+source_id = "passage.catholic-church.institutio-generalis-missalis-romani.latin-missale-romanum-typica-tertia-2002.temporal-orations-20261112-three-rule-77"
+source_fingerprint = "sha256:59460220ee87696f1c34c716aaa0bb7a2133e2760b8d276c1a8bf2c0d376dcb3"
+locus = "IGMR latina (2002) n. 77: norma de una sola oración sobre las ofrendas."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fuente litúrgica, normativa, histórica o bíblica primaria empleada como control de texto, rúbrica o calendario; no es comentario bíblico."
+
+[[sources]]
+id = "control-30"
+binding_index = 30
+binding_sha256 = "f66e542595f6aaa6c5fd506ff0b40703469ba06857ff2f51b697e8c2a1a36bd7"
+source_id = "passage.catholic-church.institutio-generalis-missalis-romani.latin-missale-romanum-typica-tertia-2002.modern-short-conclusions-20261112-89"
+source_fingerprint = "sha256:2da17e5a7a4418c5235b25a70ac713b9d7f38232962134e4e4b3f9c8ce07a01e"
+locus = "IGMR latina (2002) n. 89: finalidad de la oración después de la Comunión."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fuente litúrgica, normativa, histórica o bíblica primaria empleada como control de texto, rúbrica o calendario; no es comentario bíblico."
+
+[[sources]]
+id = "control-31"
+binding_index = 31
+binding_sha256 = "68765436ac9876dc9d059b01d72f4f7439b2a4bf5689872dfdcbfff08dddf684"
+source_id = "passage.catholic-church.institutio-generalis-missalis-romani.latin-missale-romanum-typica-tertia-2002.355"
+source_fingerprint = "sha256:55ee892ff582093aa7a6eb4287769add41763e07d5fc316b8ed96148ce0f2906"
+locus = "IGMR latina (2002) n. 355: orden de precedencia y exclusión de conmemoraciones (omisión de san Andrés el 30 de noviembre de 2025)."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fuente litúrgica, normativa, histórica o bíblica primaria empleada como control de texto, rúbrica o calendario; no es comentario bíblico."
+
+[[sources]]
+id = "control-32"
+binding_index = 32
+binding_sha256 = "dabf5433521ee5ac3d540f16462c91212cae1065cad10589eec437030c834718"
+source_id = "passage.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021.48"
+source_fingerprint = "sha256:1c4e998ab16caffc29376658c96e0aee4d4f67e2065f6fdd26eec15f2ee6637e"
+locus = "Adaptación estadounidense de la IGMR n. 48: cuatro opciones para el canto de entrada y recitación de la antífona si no hay canto."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fuente litúrgica, normativa, histórica o bíblica primaria empleada como control de texto, rúbrica o calendario; no es comentario bíblico."
+
+[[sources]]
+id = "control-33"
+binding_index = 33
+binding_sha256 = "3d0ff157b6e92b961a48735a8907280ba810d4a5a7800ee7fe0337c6345eb051"
+source_id = "passage.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021.51"
+source_fingerprint = "sha256:18c72b3b3e8d7d9f61ee36adb54dc67598ed6edb5755c05ce783920c636e8421"
+locus = "IGMR n. 51: acto penitencial y aspersión dominical facultativa."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fuente litúrgica, normativa, histórica o bíblica primaria empleada como control de texto, rúbrica o calendario; no es comentario bíblico."
+
+[[sources]]
+id = "control-34"
+binding_index = 34
+binding_sha256 = "2f967ba0b87a834a1aa9bb9583e28283d285112f781849cb11dec0b527ba7d23"
+source_id = "passage.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021.61"
+source_fingerprint = "sha256:11ce929f4eec5ab84fcabd8001ce5cff34106b8788a2dfaa1b691ddbe3a2ecac"
+locus = "Adaptación estadounidense de la IGMR n. 61: salmo responsorial, salmos comunes del tiempo y colecciones aprobadas (sin himnos ni cantos no salmódicos)."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fuente litúrgica, normativa, histórica o bíblica primaria empleada como control de texto, rúbrica o calendario; no es comentario bíblico."
+
+[[sources]]
+id = "control-35"
+binding_index = 35
+binding_sha256 = "0f9ac28569e7efb8c25e5dab0a1aa537adf0e01a38a2ab397478d419f2d5093a"
+source_id = "passage.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021.62"
+source_fingerprint = "sha256:6f4fe2fe0fc2fa3f6e9154be1d1028ed5a5870c04d43ce99cf83bc1afc6643ba"
+locus = "IGMR n. 62: Aleluya y versículo antes del Evangelio fuera de Cuaresma."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fuente litúrgica, normativa, histórica o bíblica primaria empleada como control de texto, rúbrica o calendario; no es comentario bíblico."
+
+[[sources]]
+id = "control-36"
+binding_index = 36
+binding_sha256 = "3669f0132c38b9c651f1e6c38e0f094a4b9bd89b6bd1b2f380980bb3d6736379"
+source_id = "passage.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021.64"
+source_fingerprint = "sha256:57be8b985ebbd147da949ea488505c409b3b4cac721d6c86d5d5c75e70cd8e6d"
+locus = "IGMR n. 64: no aplicabilidad de la secuencia en Adviento."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fuente litúrgica, normativa, histórica o bíblica primaria empleada como control de texto, rúbrica o calendario; no es comentario bíblico."
+
+[[sources]]
+id = "control-37"
+binding_index = 37
+binding_sha256 = "431e0ab6d48431d5bc1421c1ae3e3eb5e82646941a5b34aac16d732919f62b4d"
+source_id = "passage.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021.74"
+source_fingerprint = "sha256:c5ee5ad97103e81dada06b906685e5ce02d241ffab5731b4df32538831dfde47"
+locus = "IGMR n. 74: canto de ofertorio según las normas del canto de entrada."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fuente litúrgica, normativa, histórica o bíblica primaria empleada como control de texto, rúbrica o calendario; no es comentario bíblico."
+
+[[sources]]
+id = "control-38"
+binding_index = 38
+binding_sha256 = "5bfc83cfb8484851b4915d4b864cbf5bfc6fa22b2fa8fc372e1ff285c5599f1a"
+source_id = "passage.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021.79"
+source_fingerprint = "sha256:e31e2a9acc2b329acaca95b7efea24b2637fd3240a5ae6df962cfacc4c5b183e"
+locus = "IGMR n. 79: elementos principales de la Plegaria Eucarística y acción de gracias expresada en el Prefacio."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fuente litúrgica, normativa, histórica o bíblica primaria empleada como control de texto, rúbrica o calendario; no es comentario bíblico."
+
+[[sources]]
+id = "control-39"
+binding_index = 39
+binding_sha256 = "421c63cc0ffdecd56c737697005f968d586672619d9c8665b6fe34d9aa88b287"
+source_id = "passage.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021.87"
+source_fingerprint = "sha256:b535cac724fb5a4cebadd8ec9b5bb827a07e6a4925cc5008a5840d7f7237962a"
+locus = "Adaptación estadounidense de la IGMR n. 87: cuatro opciones de canto de Comunión y recitación de la antífona si no hay canto."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fuente litúrgica, normativa, histórica o bíblica primaria empleada como control de texto, rúbrica o calendario; no es comentario bíblico."
+
+[[sources]]
+id = "control-40"
+binding_index = 40
+binding_sha256 = "7b75f8832a0d627fc5d557bec1fe4e052bdc6a1f608023689fe1ee60d61581c0"
+source_id = "passage.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021.90"
+source_fingerprint = "sha256:b999adee24a73e5a07e7798b19c1474f79118bf36123e5c422bf5631c0ecdf2d"
+locus = "IGMR n. 90: ritos de conclusión, bendición ordinaria o solemne / oración sobre el pueblo y envío a las buenas obras."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fuente litúrgica, normativa, histórica o bíblica primaria empleada como control de texto, rúbrica o calendario; no es comentario bíblico."
+
+[[sources]]
+id = "control-41"
+binding_index = 41
+binding_sha256 = "701a603354dd772258a50db173e5772a43a91fb21a23e586f1e804d72106a0a7"
+source_id = "passage.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021.364"
+source_fingerprint = "sha256:5536f40f7871974896739cf5e5f08c21775eb73c4cd00aee43444be90009f0f2"
+locus = "IGMR n. 364: finalidad de los prefacios del Misal."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fuente litúrgica, normativa, histórica o bíblica primaria empleada como control de texto, rúbrica o calendario; no es comentario bíblico."
+
+[[sources]]
+id = "control-42"
+binding_index = 42
+binding_sha256 = "c46c0c978921a7cae8724baa0bc48237c043221d4b81dffee7a56790e484bbe0"
+source_id = "passage.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021.365-a"
+source_fingerprint = "sha256:9c6183bc680379bd89d1f53e6118200439049345c236e8cf55a0efe93732852a"
+locus = "IGMR n. 365a: uso dominical de la Plegaria Eucarística I."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fuente litúrgica, normativa, histórica o bíblica primaria empleada como control de texto, rúbrica o calendario; no es comentario bíblico."
+
+[[sources]]
+id = "control-43"
+binding_index = 43
+binding_sha256 = "253a21dc8dd7e692e8f86343bd2bbd4de8c687f74c72412ee00a5ddccba7b347"
+source_id = "passage.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021.365-b"
+source_fingerprint = "sha256:55ff9568ce6ec9c09c8c9633c8371955dde89062888e95394f91657579a65420"
+locus = "IGMR n. 365b: uso de la Plegaria Eucarística II con otros prefacios propios."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fuente litúrgica, normativa, histórica o bíblica primaria empleada como control de texto, rúbrica o calendario; no es comentario bíblico."
+
+[[sources]]
+id = "control-44"
+binding_index = 44
+binding_sha256 = "0e8eb8ef0220aeddb7fc5d167010a9c19274078ea0a98f1e852a9cb21638ce14"
+source_id = "passage.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021.365-c"
+source_fingerprint = "sha256:f37ecd39631a88df3048669a071f590b9221cf3f6ba3ef00b2a62bb9f1136314"
+locus = "IGMR n. 365c: preferencia dominical de la Plegaria Eucarística III con prefacio propio."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fuente litúrgica, normativa, histórica o bíblica primaria empleada como control de texto, rúbrica o calendario; no es comentario bíblico."
+
+[[sources]]
+id = "control-45"
+binding_index = 45
+binding_sha256 = "5da21c71bc65b142df0965cf722f4bf44507a84807a32070b11146965d77b35a"
+source_id = "passage.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021.365-d"
+source_fingerprint = "sha256:7197153b7137a151997474608d070bb179b73f5c08f22be4c8b6a3c6842bb70d"
+locus = "IGMR n. 365d: exclusión de la Plegaria Eucarística IV por tener prefacio invariable."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fuente litúrgica, normativa, histórica o bíblica primaria empleada como control de texto, rúbrica o calendario; no es comentario bíblico."
+
+[[sources]]
+id = "control-46"
+binding_index = 46
+binding_sha256 = "36361b99bd383e5db592bb824820e0c90b79aab60ac71891a8f1c15ce69d23ca"
+source_id = "passage.catholic-church.sacramentarium-veronense.feltoe-1896.english-completion-20261029-postconciliar-phase3-temporal-advent-1-main-prayer-over-the-offerings-all-1-source"
+source_fingerprint = "sha256:6abc0bc6464fa479167a5950a6831ad8f3ea95f9ddf6804697a35bd9f45156f9"
+locus = "Antecedente histórico de la Oración sobre las ofrendas (Sacramentarium Veronense XXVIIII.372, Feltoe 1896, p. 74 / PDF p. 98)."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fuente litúrgica, normativa, histórica o bíblica primaria empleada como control de texto, rúbrica o calendario; no es comentario bíblico."
+
+[[sources]]
+id = "control-47"
+binding_index = 47
+binding_sha256 = "5f7469896ec05a928fd46a5eb73f063cc9196977f2e7e273cec5e93960df515f"
+source_id = "artifact.catholic-church.sacramentarium-gelasianum-vetus.wilson-1894.historical-book-ocr-e4500b54"
+source_fingerprint = "sha256:2d64972c72d09c7bfef6a319f05023a9752ba6eb5a5da0a57c90829339f3f5b2"
+locus = "Antecedente histórico de la Colecta (Sacramentarium Gelasianum Vetus II.lxxxiv, Postcommunio 683, Wilson 1894, p. 218, OCR líneas 20493-20499; término dañado '^^^' en línea 20495 conservado)."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fuente litúrgica, normativa, histórica o bíblica primaria empleada como control de texto, rúbrica o calendario; no es comentario bíblico."
+
+[[sources]]
+id = "control-48"
+binding_index = 48
+binding_sha256 = "d3b5b3e6752d4b8744cc32e9e7f0585ba19005720fb77ed9439856d73db02bd4"
+source_id = "artifact.catholic-church.sacramentarium-gelasianum-vetus.wilson-1894.advent-missae-a3-checked-text-d4a8d64a"
+source_fingerprint = "sha256:064101d0f1e91eb3478348ed662161dc60605a9b1f9b5e6bb4a371ef2c77b724"
+locus = "Encabezados cotejados de las Misas de Adviento en Wilson (1894, pp. 214-218), confirmando la sección LXXXIV en p. 218."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fuente litúrgica, normativa, histórica o bíblica primaria empleada como control de texto, rúbrica o calendario; no es comentario bíblico."
+
+[[sources]]
+id = "control-49"
+binding_index = 49
+binding_sha256 = "31fc4095aef787ae176978ca1de27f24678920e5ba7bef594fd24085a29e2c53"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
+source_fingerprint = "sha256:27b466bd733b9a016c2d61a5897a0a18f39c92095f65b024ebff4b2206e749e0"
+locus = "Félix Torres Amat (1883-1884), texto bíblico de estudio en español de dominio público para Sal 24 (25), Sal 84 (85) y Sal 121 (122)."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fuente litúrgica, normativa, histórica o bíblica primaria empleada como control de texto, rúbrica o calendario; no es comentario bíblico."
+
+[[sources]]
+id = "control-50"
+binding_index = 50
+binding_sha256 = "061ba1b9470cfff4fd8ea72f3d49583f6ce8d441c62455e274d614021dd209be"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-27-isaias-9713dff8"
+source_fingerprint = "sha256:b81e6cd426c20e59fcea120154be288e57ae38cfe63ca3acad7419ce9da48461"
+locus = "Félix Torres Amat (1883-1884), texto bíblico de estudio en español de dominio público para Is 2, 1-5 (nótese la glosa original en cursiva 'ó de su Mesías' en el v. 5, no atribuible al texto sagrado)."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fuente litúrgica, normativa, histórica o bíblica primaria empleada como control de texto, rúbrica o calendario; no es comentario bíblico."
+
+[[sources]]
+id = "control-51"
+binding_index = 51
+binding_sha256 = "3c415025b20808d91f5b098cabe41fbaf38282dc94b1b5e54805025b6119d23b"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-52-romanos-873e1b3c"
+source_fingerprint = "sha256:a0c4084e1ddc6597ef891a73d6bbd4b2bb8122ad2fd1d1d4f4c1050c34c3ba74"
+locus = "Félix Torres Amat (1883-1884), texto bíblico de estudio en español de dominio público para Rm 13, 11-14a (con glosa original en cursiva 'de la eternidad' en el v. 12)."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fuente litúrgica, normativa, histórica o bíblica primaria empleada como control de texto, rúbrica o calendario; no es comentario bíblico."
+
+[[sources]]
+id = "control-52"
+binding_index = 52
+binding_sha256 = "d210d5a3b16552f17690b0134de77a416d4053a32e5eb980ceea20941bdeddc1"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-47-mateo-ffe80191"
+source_fingerprint = "sha256:04e4919b2acb76f233b78b8b6fc6061f4d0fa392334ff054953545c7a7c3e446"
+locus = "Félix Torres Amat (1883-1884), texto bíblico de estudio en español de dominio público para Mt 24, 37-44 (con contexto del v. 36 omitido y glosas originales en cursiva en vv. 40-41)."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fuente litúrgica, normativa, histórica o bíblica primaria empleada como control de texto, rúbrica o calendario; no es comentario bíblico."
+
+[[sources]]
+id = "control-53"
+binding_index = 53
+binding_sha256 = "8a8a214c43fc45e7414108b455221f6f0d31d97defa41d1dff8c074f588d4bf0"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-collation-6fcf70b4"
+source_fingerprint = "sha256:f1362b5de25da338b996be18f102dee062fe333fe77a222c6282a5521ad6febc"
+locus = "Registro de colación contra facsímil de Torres Amat (1883-1884): verifica acuerdo en Sal 24, 1-3 y Sal 84, 8. 13; confirma que Is 2, Sal 121, Rm 13 y Mt 24 aún no están cubiertos."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fuente litúrgica, normativa, histórica o bíblica primaria empleada como control de texto, rúbrica o calendario; no es comentario bíblico."
+
+[[sources]]
+id = "control-54"
+binding_index = 54
+binding_sha256 = "9d73f2751232be7baef3ba63ca73b3c16731eb259ea0381e1ec2cecf2626c7db"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-corrections-26102476"
+source_fingerprint = "sha256:dcae97418be41f8dee31b480b3e5f54e31f7c0aabacbbb8151f2353d46957e08"
+locus = "Registro de correcciones contra facsímil de Torres Amat (1883-1884): sin correcciones pendientes sobre los pasajes citados del I Domingo de Adviento, Año A."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fuente litúrgica, normativa, histórica o bíblica primaria empleada como control de texto, rúbrica o calendario; no es comentario bíblico."
+
+[[sources]]
+id = "control-55"
+binding_index = 55
+binding_sha256 = "d5be6e22f6b6ecffafb4143902660b02688c4317ef89a7223bc52613931688d8"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+locus = "Vulgata Clementina latina para Sal 24, Sal 84 y Sal 121 (control frente a las citas patrísticas latinas y a Torres Amat)."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fuente litúrgica, normativa, histórica o bíblica primaria empleada como control de texto, rúbrica o calendario; no es comentario bíblico."
+
+[[sources]]
+id = "control-56"
+binding_index = 56
+binding_sha256 = "c9c1356113e5e94bc3eb8b73542a0228e0563c1f734cef28f4cd1f84256e7597"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-27-isaias-0eb1c68d"
+source_fingerprint = "sha256:c8ebe298666fd689c0132d046e7f8fa2dfd6c20878929f328179eceec44e8ef5"
+locus = "Vulgata Clementina latina para Is 2, 1-5."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fuente litúrgica, normativa, histórica o bíblica primaria empleada como control de texto, rúbrica o calendario; no es comentario bíblico."
+
+[[sources]]
+id = "control-57"
+binding_index = 57
+binding_sha256 = "3170eb35016ae710bb053048f4a509475cffa030261affea9beb08951b9adcb6"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-52-romans-b5092f0e"
+source_fingerprint = "sha256:ea1ee4fa64e6aba7f80af9f1c6ef053bdfaaed70f99b318dbe7d10ed2db4b697"
+locus = "Vulgata Clementina latina para Rm 13, 11-14."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fuente litúrgica, normativa, histórica o bíblica primaria empleada como control de texto, rúbrica o calendario; no es comentario bíblico."
+
+[[sources]]
+id = "control-58"
+binding_index = 58
+binding_sha256 = "af173a15760a4bdea89d18ebcca84dda4b47d7e11dd96abcb6d615f2ec9a8b48"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-47-matthew-2d02758d"
+source_fingerprint = "sha256:da1db83ff564af32d9e8dab7773456aa467a354ded799029638be74368323843"
+locus = "Vulgata Clementina latina para Mt 24, 36-44."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fuente litúrgica, normativa, histórica o bíblica primaria empleada como control de texto, rúbrica o calendario; no es comentario bíblico."
+
+[[sources]]
+id = "jerome-in-isaiam-2-1-5-latin"
+binding_index = 59
+binding_sha256 = "839e0d93375bb22c424f5083a4cdd68c1008d53e31bea12288a7fe2747de1bac"
+source_id = "artifact.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.complete-normalized-431d312b"
+source_fingerprint = "sha256:b5513f7e6e6eea6a841fc084dea6793299a1246680289155574a7522747be167"
+locus = "San Jerónimo, Commentarii in Isaiam, lib. I, sobre Is 2, 1-5 (latín, PL 24, Sophia Scriptura CC-BY-SA-4.0): Verbum quod vidit, domus Dei Jacob contra maniqueos, de Sion egredietur lex, pax Romana y arado espiritual de Cristo."
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Testigo latino original (PL 24, Sophia Scriptura) inspeccionado directamente para traducción propia al español; esta edición aún no tiene pasajes constituyentes registrados en fragment-loci.yaml."
+missing_criteria = ["constituent-passage-registration", "canonical-scripture-edge"]
+scripture_extents = [{ token = "Is", first_chapter = 2, first_verse = 1, last_chapter = 2, last_verse = 5 }]
+
+[[sources]]
+id = "jerome-in-matthaeum-24-36-44-latin"
+binding_index = 60
+binding_sha256 = "bae382c9942bf0ca7d6721fa698ecec99cc1e42960cc51b28ea7cc0ad1a21249"
+source_id = "artifact.jerome.commentariorum-in-evangelium-matthaei.2026-sophia-scriptura-pl26-latin.complete-normalized-aed86f23"
+source_fingerprint = "sha256:ad72e3e396d7c287fd7d939fb708103d6ae2c7c13e68819ea6778aa3d231bd4d"
+locus = "San Jerónimo, Commentarii in Evangelium Matthaei, lib. IV, sobre Mt 24, 36-44 (latín, PL 26, Sophia Scriptura CC-BY-SA-4.0): ciencia divina del Hijo, espera en vilo (pendulae exspectationis incerto), breve paz engañosa (1 Ts 5, 3) y discernimiento en el campo y el molino."
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Testigo latino original (PL 26, Sophia Scriptura) inspeccionado directamente para traducción propia al español; esta edición aún no tiene pasajes constituyentes registrados en fragment-loci.yaml."
+missing_criteria = ["constituent-passage-registration", "canonical-scripture-edge"]
+scripture_extents = [{ token = "Matt", first_chapter = 24, first_verse = 36, last_chapter = 24, last_verse = 44 }]
+
+[[sources]]
+id = "chrysostom-in-isaiam-2-1-5-greek"
+binding_index = 61
+binding_sha256 = "940d7cba23b8424afb9426f198bb031a09d1d2c7ccee2648ff3bf6c1d0e4be50"
+source_id = "artifact.john-chrysostom.commentarius-in-isaiam.2026-sophia-scriptura-pg56-greek.complete-normalized-da92950e"
+source_fingerprint = "sha256:f1dcbfa6a12be30f81d78ccf4b0e672b13121ed4e2927b3d3e24f2c53d328e45"
+locus = "San Juan Crisóstomo, Commentarius in Isaiam, cap. 2, sobre Is 2, 1-5 (griego, PG 56, Sophia Scriptura CC0-1.0): la Iglesia como monte invencible semejante al diamante, salida de la nueva ley desde Sión, fin de las guerras locales y luz de los mandamientos."
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Testigo griego original (PG 56, Sophia Scriptura) inspeccionado directamente para traducción propia al español; esta edición aún no tiene pasajes constituyentes registrados en fragment-loci.yaml."
+missing_criteria = ["constituent-passage-registration", "canonical-scripture-edge"]
+scripture_extents = [{ token = "Is", first_chapter = 2, first_verse = 1, last_chapter = 2, last_verse = 5 }]
+
+[[sources]]
+id = "chrysostom-hom-rom-24-greek"
+binding_index = 62
+binding_sha256 = "b511ee2d0aeece20ae0e8e766ae8e84d2fb03ddd4b13a18ee62592b92e33c670"
+source_id = "artifact.john-chrysostom.homilies-on-romans.2026-sophia-scriptura-pg60-greek.complete-normalized-71d37424"
+source_fingerprint = "sha256:ccf48aafab5a87b7d96fdcdd43f9b97809aa4afa03938c25903f3b98600cad6f"
+locus = "San Juan Crisóstomo, Homilía XXIV sobre Romanos, sobre Rm 13, 11-14 (griego, PG 60, Sophia Scriptura CC0-1.0): proximidad del Rey y canto de la golondrina antes del alba, armas de luz que hacen al cristiano soldado y esposo, y Cristo mismo dado como vestidura."
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Testigo griego original (PG 60, Sophia Scriptura) inspeccionado directamente para traducción propia al español; esta edición aún no tiene pasajes constituyentes registrados en fragment-loci.yaml."
+missing_criteria = ["constituent-passage-registration", "canonical-scripture-edge"]
+scripture_extents = [{ token = "Rom", first_chapter = 13, first_verse = 11, last_chapter = 13, last_verse = 14 }]
+
+[[sources]]
+id = "chrysostom-hom-matt-77-greek"
+binding_index = 63
+binding_sha256 = "8deb5a4523bb3055c9d3dcb0e66e10914dba0c453ebab7ab0c483e6f497b8c97"
+source_id = "artifact.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-field-greek.complete-normalized-582e48e9"
+source_fingerprint = "sha256:8bc780a9df75aebe4cd482b68ee65481949d9a3b9948a6854eca7139e0a340f0"
+locus = "San Juan Crisóstomo, Homilía LXXVII sobre Mateo, sobre Mt 24, 36-44 (griego, ed. Field, Sophia Scriptura CC0-1.0): sabiduría oculta del Hijo, insensibilidad de los impíos ante el arca mientras los justos sufren, igualdad social en el juicio (Ex 11, 5) e ignorancia de la hora común y personal."
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Testigo griego original (ed. Field, Sophia Scriptura) inspeccionado directamente para traducción propia al español; esta edición aún no tiene pasajes constituyentes registrados en fragment-loci.yaml."
+missing_criteria = ["constituent-passage-registration", "canonical-scripture-edge"]
+scripture_extents = [{ token = "Matt", first_chapter = 24, first_verse = 36, last_chapter = 24, last_verse = 44 }]
+
+[[sources]]
+id = "cyril-alexandria-in-isaiam-2-1-5-greek"
+binding_index = 64
+binding_sha256 = "b37866bc942a135aeeeed376ea6eb5070ea672e5ca431e39319760238e713582"
+source_id = "artifact.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.complete-normalized-c3efafb6"
+source_fingerprint = "sha256:7ee59b8047bbd905779365871cfa66fe453583d06202c26db90d563e41ca312c"
+locus = "San Cirilo de Alejandría, Commentarius in Isaiam, lib. I, or. 2, sobre Is 2, 1-5 (griego, PG 70, Sophia Scriptura CC0-1.0): Sión espiritual y ciudad sobre el monte (Mt 5, 14), atracción interior por gracia, paz dada por Cristo (Jn 14, 27) y caminar en Cristo luz del mundo."
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Testigo griego original (PG 70, Sophia Scriptura) inspeccionado directamente para traducción propia al español; esta edición aún no tiene pasajes constituyentes registrados en fragment-loci.yaml."
+missing_criteria = ["constituent-passage-registration", "canonical-scripture-edge"]
+scripture_extents = [{ token = "Is", first_chapter = 2, first_verse = 1, last_chapter = 2, last_verse = 5 }]
+
+[[sources]]
+id = "aquinas-super-isaiam-cap-2-latin"
+binding_index = 65
+binding_sha256 = "694b0544d6f79ce4cd0d7f3ebef6a4b843c05d503efcda3e6eddce69410d22f3"
+source_id = "artifact.thomas-aquinas.opera-omnia-volume-14.1863-parma.ia-complete-ocr-02c6dc25"
+source_fingerprint = "sha256:31b59669c8b760c4cdad3cd9e682a73e60b6f9f94fda17edb12e01095c3ae5cc"
+locus = "Santo Tomás de Aquino, Expositio super Isaiam ad litteram, cap. 2, sobre Is 2, 1-5 (latín, ed. Parma, t. 14, 1863, OCR de Internet Archive sin colación leonina): conveniencia de la Encarnación en los últimos días tras la humillación de la soberbia, y Sed contra sobre las guerras posteriores resuelto hacia la paz de Cristo consumada en el futuro."
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Edición latina de Parma (t. 14, 1863, OCR de Internet Archive) inspeccionada para traducción propia de Super Isaiam cap. 2; requiere colación crítica contra edición leonina y registro de pasajes."
+missing_criteria = ["critical-edition-collation", "constituent-passage-registration", "canonical-scripture-edge"]
+scripture_extents = [{ token = "Is", first_chapter = 2, first_verse = 1, last_chapter = 2, last_verse = 5 }]
+
+[[sources]]
+id = "hilary-tract-ps-121-latin"
+binding_index = 66
+binding_sha256 = "346de59bbefb0c36abd103b3667c65a60c06d30ad4ac37932c09f9c1cfabe748"
+source_id = "artifact.hilary-of-poitiers.tractatus-super-psalmos.2026-sophia-scriptura-csel22-latin.complete-normalized-fd522d1d"
+source_fingerprint = "sha256:3dd64c98d7c9f580993d259f11dea0d2ef91d430b046d30b234a16b269856f03"
+locus = "San Hilario de Poitiers, Tractatus in Psalmum CXXI, §§1-18 (latín, CSEL 22, Sophia Scriptura CC-BY-SA-4.0): Jerusalén celeste edificada de piedras vivas, unidad in idipsum, cita expresa de Is 2, 3 en el v. 4, sentido griego de rogate (interrogar/aprender la paz) y abundancia sacramental."
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Testigo latino original (CSEL 22, Sophia Scriptura) inspeccionado directamente para traducción propia de Sal 121 (y cita expresa de Is 2, 3); esta edición aún no tiene pasajes constituyentes registrados en fragment-loci.yaml."
+missing_criteria = ["constituent-passage-registration", "canonical-scripture-edge"]
+scripture_extents = [{ token = "Ps", first_chapter = 121, first_verse = 1, last_chapter = 121, last_verse = 9 }, { token = "Is", first_chapter = 2, first_verse = 3, last_chapter = 2, last_verse = 3 }]
+
+[[sources]]
+id = "hilary-in-matthaeum-cap-26-latin"
+binding_index = 67
+binding_sha256 = "b89f553b5c9e4b21f1d23159f8685302f2927539bc1efd85379ce87034dc07b7"
+source_id = "artifact.hilary-of-poitiers.commentarius-in-matthaeum.2026-sophia-scriptura-pl9-latin.complete-normalized-b134b4d2"
+source_fingerprint = "sha256:eaf63d5171e6e8b29cd4193a7c7910387ab2115378cca8d84e9d13c3957fcb1f"
+locus = "San Hilario de Poitiers, Commentarius in Matthaeum, cap. 26, sobre Mt 24, 36-44 (latín, PL 9, Sophia Scriptura CC-BY-SA-4.0): inestimable misericordia del silencio sobre el día, discernimiento entre fieles e infieles en el campo y el molino de la Ley, y lectura del ladrón como el diablo."
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Testigo latino original (PL 9, Sophia Scriptura) inspeccionado directamente para traducción propia de Mt 24, 36-44; esta edición aún no tiene pasajes constituyentes registrados en fragment-loci.yaml."
+missing_criteria = ["constituent-passage-registration", "canonical-scripture-edge"]
+scripture_extents = [{ token = "Matt", first_chapter = 24, first_verse = 36, last_chapter = 24, last_verse = 44 }]
+
+[[sources]]
+id = "augustine-enarr-ps-24-latin"
+binding_index = 68
+binding_sha256 = "3e356e6dc017a14605d05221cb8460e4ec7345615fb8c3c0a131411d4158e2f6"
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-12-latin-migne-wikisource.wikisource-part-3-raw-7dc03d0b"
+source_fingerprint = "sha256:690aa5f2b309598647869eff1044ca2d85995501166c2b51227915f134a1db44"
+locus = "San Agustín de Hipona, Enarratio in Psalmum XXIV, §§1-3, 8 y 10 (latín, Migne/Wikisource CC-BY-SA-4.0): Cristo que habla en persona de la Iglesia, elevación del alma pisoteada por deseos carnales y los dos caminos de misericordia y verdad como las dos venidas del Hijo de Dios."
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Testigo latino original (Migne/Wikisource, parte 3) inspeccionado directamente para traducción propia de Sal 24 (25), §§1-3, 8 y 10; carece de pasajes constituyentes registrados en fragment-loci.yaml."
+missing_criteria = ["constituent-passage-registration", "canonical-scripture-edge"]
+scripture_extents = [{ token = "Ps", first_chapter = 24, first_verse = 1, last_chapter = 24, last_verse = 10 }]
+
+[[sources]]
+id = "augustine-enarr-ps-84-latin"
+binding_index = 69
+binding_sha256 = "3c779cd83d76a7cef1f9bf97599f433dd6886020f6059ee314eed29edf86fe01"
+source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-9-latin-text"
+source_fingerprint = "sha256:4ec924c6b55bfe5458a51ad4efa23e437507b846582d1d62cca86f8d68cc730d"
+locus = "San Agustín de Hipona, Enarratio in Psalmum LXXXIV, §§1, 9-10 y 12-16 (latín, Migne/Corpus Corporum/Wikisource): Dios médico y luz en v. 8, paz perfecta de la ciudad celeste en v. 9, abrazo de justicia y paz, confesión como surco y lluvia de suavitas en v. 13 que trueca la embriaguez en sobriedad y visita el trabajo cotidiano."
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Testigo latino original (Migne/Corpus Corporum/Wikisource, parte 9) inspeccionado directamente para traducción propia de Sal 84 (85), §§1, 9-10 y 12-16; carece de pasajes constituyentes registrados en fragment-loci.yaml."
+missing_criteria = ["constituent-passage-registration", "canonical-scripture-edge"]
+scripture_extents = [{ token = "Ps", first_chapter = 84, first_verse = 8, last_chapter = 84, last_verse = 14 }]
+
+[[sources]]
+id = "gregory-pl76-hom-1-1-latin"
+binding_index = 70
+binding_sha256 = "20e273a27cc9b90dfd6d0c3e02b72623e44b4d60c52af68b58590d5dd5d2c043"
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.latin-migne-pl76-garnier-1878.1.1-opening-checked-text-d5bae2e1"
+source_fingerprint = "sha256:2200a8f7f375e979e9b078dac0dd0acd0daf9c1174dabe21bfce8a46b745f8dc"
+locus = "San Gregorio Magno, Homiliae in Evangelia, Homilía I, §1 (latín, PL 76 Garnier 1878, texto cotejado): advertencia sobre las señales que preceden al fin para temer menos la venida cuanto más se la prevé."
+relationship = "analogue"
+disposition = "deferred"
+reason = "Extracto latino cotejado en facsímil de Homilía 1, §1 sobre Lc 21, 25-33; se emplea como paralelo de vigilancia en Adviento."
+missing_criteria = ["natural-extent-complete-unit", "constituent-passage-registration"]
+scripture_extents = [{ token = "Luke", first_chapter = 21, first_verse = 25, last_chapter = 21, last_verse = 33 }]
+
+[[sources]]
+id = "gregory-pl76-hom-1-5-latin"
+binding_index = 71
+binding_sha256 = "c0316ebff3f8170a21d2489c70bdc361db436bf89e0bf2a1a0cca7ca0da1b061"
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.latin-migne-pl76-garnier-1878.1.5-world-grown-old-checked-text-7989f99e"
+source_fingerprint = "sha256:bdb1e8a0ce204232e802af75c91acaaf14f6a0b39d9d677cc101ab635ef8ba0c"
+locus = "San Gregorio Magno, Homiliae in Evangelia, Homilía I, §5 (latín, PL 76 Garnier 1878, texto cotejado): el mundo envejecido que enseña a no amar lo que perece sino a mirar hacia la eternidad."
+relationship = "analogue"
+disposition = "deferred"
+reason = "Extracto latino cotejado en facsímil de Homilía 1, §5 sobre Lc 21, 25-33; se emplea como paralelo de vigilancia en Adviento."
+missing_criteria = ["natural-extent-complete-unit", "constituent-passage-registration"]
+scripture_extents = [{ token = "Luke", first_chapter = 21, first_verse = 25, last_chapter = 21, last_verse = 33 }]
+
+[[sources]]
+id = "gregory-hom-13-luke-12-latin"
+binding_index = 72
+binding_sha256 = "760f2101f27f7890ecfefa4ff7344af44d830ff68d98ba5cc265ea6cad807154"
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.complete-extracted-text-dc25dd69"
+source_fingerprint = "sha256:dd03fd6ff09944af5ba01e741418ae3278e9bc68a08acb4d0cd4538129984eea"
+locus = "San Gregorio Magno, Homiliae in Evangelia, Homilía XIII, §§3 y 5-6 (latín, Wikisource CC-BY-SA-3.0): definición de la vigilancia con cita expresa de Rm 13, 11, el ladrón como la muerte imprevista y la hora oculta para preparar el corazón sin interrupción."
+relationship = "analogue"
+disposition = "admitted"
+reason = "Reutiliza el pasaje latino verificado y admitido 13.1-6-luke-12 controlado por este artefacto, que enlaza explícitamente Rm 13, 11 con la vigilancia y la imagen del ladrón (Lc 12, 39-40 / Mt 24, 43-44)."
+passage_ids = ["passage.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.13.1-6-luke-12"]
+
+[[sources]]
+id = "leo-sermo-19-1-latin"
+binding_index = 73
+binding_sha256 = "585edb15fe9938f555c7c818daec74dc0c1d7b237b307cfd29e633a712d7c2bc"
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-54.1881-paris-garnier.leo-sermo-19.1-cavete-ne-graventur-checked-text-3c40ef78"
+source_fingerprint = "sha256:2ba12a0ece2113055c9deee08dee92f28349b333038958ba4a43f35ecd89221d"
+locus = "San León Magno, Sermo XIX, §1 (latín, PL 54 Garnier 1881, texto cotejado): el día anunciado, aunque oculto, está cercano y exige guardarse de la embriaguez y los afanes seculares."
+relationship = "doctrinal-illumination"
+disposition = "deferred"
+reason = "Extracto latino cotejado de Sermo XIX, §1 (PL 54) sobre Lc 21, 34; carece de registro de obra constituyente, grupo de alias y unidad homilética completa."
+missing_criteria = ["constituent-work-registration", "work-alias-group", "natural-extent-complete-unit"]
+scripture_extents = [{ token = "Luke", first_chapter = 21, first_verse = 34, last_chapter = 21, last_verse = 34 }]
+
+[[sources]]
+id = "bernard-in-adventu-3-4-latin"
+binding_index = 74
+binding_sha256 = "b4cc358a37d7ed78b861ae43ee60dfc1169428c86da6e891fdff257e5f774440"
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-adventu-3.4-triplicem-adventum-checked-text-83c9a85d"
+source_fingerprint = "sha256:eca7aa5a77abb61817d53314cf3a812a67af1aaa3807e80426da33fd719ebdbe"
+locus = "San Bernardo de Claraval, In Adventu Domini, Sermo III, §4 (latín, PL 183, texto cotejado): triple venida de Cristo (ad homines, in homines, contra homines) y morada interior en quien guarda su palabra."
+relationship = "doctrinal-illumination"
+disposition = "deferred"
+reason = "Extracto latino cotejado de In Adventu Domini 3, §4 (PL 183) sobre las tres venidas y Jn 14, 23; carece de registro de obra constituyente y unidad homilética completa."
+missing_criteria = ["constituent-work-registration", "work-alias-group", "natural-extent-complete-unit"]
+scripture_extents = [{ token = "John", first_chapter = 14, first_verse = 23, last_chapter = 14, last_verse = 23 }]
+
+[[sources]]
+id = "bernard-in-adventu-5-1-latin"
+binding_index = 75
+binding_sha256 = "a802949771dec088797d682b809799cc528714b6f1c12959157fd0ef39be5dd1"
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-adventu-5.1-checked-text-3ba65d87"
+source_fingerprint = "sha256:3ab0475425ce23dd8df96b7998a4e604193a299ee8d678686697d0fa6d70c57a"
+locus = "San Bernardo de Claraval, In Adventu Domini, Sermo V, §1 (latín, PL 183, texto cotejado): la venida intermedia, oculta en espíritu y virtud, como camino real entre la primera venida en carne y la última en gloria."
+relationship = "doctrinal-illumination"
+disposition = "deferred"
+reason = "Extracto latino cotejado de In Adventu Domini 5, §1 (PL 183) sobre la venida intermedia oculta en espíritu y virtud; carece de registro de obra constituyente y unidad homilética completa."
+missing_criteria = ["constituent-work-registration", "work-alias-group", "natural-extent-complete-unit"]
+scripture_extents = [{ token = "John", first_chapter = 14, first_verse = 23, last_chapter = 14, last_verse = 23 }]
+
+[[sources]]
+id = "prosper-expositio-ps-121-latin"
+binding_index = 76
+binding_sha256 = "5fd24edf02a1fc08f67bf7bed32632c4fd396bcf61ab7927f666aa3d085a378f"
+source_id = "artifact.prosper-of-aquitaine.expositio-psalmorum-c-cl.2026-sophia-scriptura-pl51-latin.complete-normalized-8b671ff6"
+source_fingerprint = "sha256:920d85926854d2b56f2d2c0f3698eda05eb4367f8b6a29c87ec5d120a43e7ea6"
+locus = "Próspero de Aquitania (escritor eclesiástico), Expositio Psalmorum, Sal 121 (latín, PL 51, Sophia Scriptura CC-BY-SA-4.0): alegría anticipada de la fe en camino, subida por don de la gracia y la caridad como fuerza de Jerusalén."
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Testigo latino original (PL 51, Sophia Scriptura) de escritor eclesiástico inspeccionado directamente para Sal 121 (122); carece de pasajes constituyentes registrados en fragment-loci.yaml."
+missing_criteria = ["constituent-passage-registration", "canonical-scripture-edge"]
+scripture_extents = [{ token = "Ps", first_chapter = 121, first_verse = 1, last_chapter = 121, last_verse = 9 }]
+
+[[sources]]
+id = "cassiodorus-expositio-ps-121-latin"
+binding_index = 77
+binding_sha256 = "0884b8fd42820fdfa9431b273f4d458fd9b09b2fb4e3cc192d690eed0dcd6bec"
+source_id = "artifact.cassiodorus.expositio-psalmorum.latin-corpus-corporum-monumenta-web-2026-09-22.monumenta-ps121-apparatus-latin-text"
+source_fingerprint = "sha256:8fc8c4cc464f1f6b3d3d35771a11b396c6d4a6da08ff40c9c2c12dadaa1aefc8"
+locus = "Casiodoro (escritor eclesiástico), Expositio Psalmorum, Sal 121 (latín, Monumenta, dominio público): ascenso en el tercer grado de humildad, rogate como examen de conciencia, y las torres como los mártires que defienden la ciudad de Dios."
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Testigo latino original (Monumenta) de escritor eclesiástico inspeccionado directamente para Sal 121 (122); carece de pasajes constituyentes registrados en fragment-loci.yaml."
+missing_criteria = ["constituent-passage-registration", "canonical-scripture-edge"]
+scripture_extents = [{ token = "Ps", first_chapter = 121, first_verse = 1, last_chapter = 121, last_verse = 9 }]
+
+[[sources]]
+id = "cassiodorus-expositio-ps-84-latin"
+binding_index = 78
+binding_sha256 = "6a9531d2093c798892d814fe60ec6d9f678dd6f870d5fc32840d1dc38fb9a3cb"
+source_id = "artifact.cassiodorus.expositio-psalmorum.2026-11-30-latin-monumenta.cassiodorus-ps84-b6b528d3"
+source_fingerprint = "sha256:ecb7dfb16cc0ca5e77258b4742e2d47210999772f931912d1c7172ac6432b283"
+locus = "Casiodoro (escritor eclesiástico), Expositio Psalmorum, Sal 84, vv. 8 y 13 (latín, Monumenta, dominio público): pedir ver la misericordia con ojos purificados de la fe, y la benignidad del Señor que concede la lluvia de lágrimas de confesión."
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Testigo latino original (Monumenta) de escritor eclesiástico inspeccionado directamente para Sal 84 (85), vv. 8 y 13; carece de pasajes constituyentes registrados en fragment-loci.yaml."
+missing_criteria = ["constituent-passage-registration", "canonical-scripture-edge"]
+scripture_extents = [{ token = "Ps", first_chapter = 84, first_verse = 8, last_chapter = 84, last_verse = 13 }]
+
+[[sources]]
+id = "ambrosiaster-in-rom-13-11-14-latin"
+binding_index = 79
+binding_sha256 = "f30ff210051c71f9c33fb220fa2e3efcc98bea6d12f81ee7d745b4c2e1cf76c4"
+source_id = "artifact.ambrosiaster.commentarius-in-epistolam-ad-romanos.2026-sophia-scriptura-pl17-latin.complete-normalized-dca9bb5d"
+source_fingerprint = "sha256:d057fa0e81204679ad83841bf99ca4a7af3ea9cc799c36c41930f49ff88bdb2a"
+locus = "Ambrosiaster (escritor eclesiástico), Commentarius in Epistolam ad Romanos, 13, 11-14 (latín, PL 17, Sophia Scriptura CC-BY-SA-4.0): la noche como el hombre viejo renovado por el bautismo, la verdad como vida pública y la prohibición de coser harapos viejos sobre la vestidura de Cristo."
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Testigo latino original (PL 17, Sophia Scriptura) de escritor eclesiástico inspeccionado directamente para Rm 13, 11-14; carece de pasajes constituyentes registrados en fragment-loci.yaml."
+missing_criteria = ["constituent-passage-registration", "canonical-scripture-edge"]
+scripture_extents = [{ token = "Rom", first_chapter = 13, first_verse = 11, last_chapter = 13, last_verse = 14 }]
+
+[[sources]]
+id = "lapide-in-matthaeum-24-37-44-latin"
+binding_index = 80
+binding_sha256 = "e2fc23989a2ac4632db61c90a9b8fe7242cdcae5f0c1dd8b803d770c12d3bd09"
+source_id = "artifact.cornelius-a-lapide.commentarius-in-evangelium-secundum-matthaeum.lapide-org-latin.complete-reading-text-3abb846f"
+source_fingerprint = "sha256:e4385e2e850f6514368f6b5736e2b74b22b5537f83dc0f5f48bc795a5502cc0f"
+locus = "Cornelio a Lápide (escritor eclesiástico), Commentarius in Evangelium secundum Matthaeum, 24, 37-44 (latín, Lapide.org CC0-1.0): síntesis de Jerónimo y Crisóstomo, cita de san Agustín (Ep. 80/199) sobre muerte particular y juicio final, crítica al engaño de aplazar la conversión un año más, y respuesta a Hilario sobre la imagen del ladrón."
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Testigo latino limpio (Lapide.org) de escritor eclesiástico inspeccionado directamente para Mt 24, 37-44; carece de pasajes constituyentes registrados en fragment-loci.yaml."
+missing_criteria = ["constituent-passage-registration", "canonical-scripture-edge"]
+scripture_extents = [{ token = "Matt", first_chapter = 24, first_verse = 37, last_chapter = 24, last_verse = 44 }]
+
+[[sources]]
+id = "theodoret-in-rom-13-11-14-greek"
+binding_index = 81
+binding_sha256 = "713d09f08cd59855da1d55cd449f21e5926e0a109a87509008f62586ba18a7f4"
+source_id = "artifact.theodoret-of-cyrus.interpretatio-epistolae-ad-romanos.2026-sophia-scriptura-pg82-greek.complete-normalized-44e3165d"
+source_fingerprint = "sha256:02c8de2d072fc78e0221ee2fabc7730fc556ee59c4d55e9bbc9b35322960080f"
+locus = "Teodoreto de Ciro (escritor eclesiástico con censura de Constantinopla II en 553 sobre los Tres Capítulos; usado solo como nota gramatical contextual), Interpretatio Epistolae ad Romanos 13, 14 (griego, PG 82, Sophia Scriptura CC0-1.0): revestirse de Cristo no ordena recibir otro bautismo, sino mirar el manto ya recibido."
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Testigo griego original (PG 82, Sophia Scriptura) de escritor eclesiástico con censura de Constantinopla II (553) en los Tres Capítulos; usado exclusivamente como apunte gramatical contextual sobre Rm 13, 14 y sin pasajes registrados en fragment-loci.yaml."
+missing_criteria = ["constituent-passage-registration", "canonical-scripture-edge"]
+scripture_extents = [{ token = "Rom", first_chapter = 13, first_verse = 11, last_chapter = 13, last_verse = 14 }]
