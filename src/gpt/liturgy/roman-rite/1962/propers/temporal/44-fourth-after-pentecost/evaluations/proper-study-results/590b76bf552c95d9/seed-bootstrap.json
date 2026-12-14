@@ -1,0 +1,20 @@
+{
+  "bootstrap_version": 1,
+  "instructions": "EXECUTION POLICY: PROGRAM GATE\n\nThis stage is run by tpt. Do not start any subagent for it.\n\n1. This stage is a program gate. No AI worker runs it.\n2. Run: tools/tpt proper-study liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost advance 590b76bf552c95d9 --run-gate\n3. Follow the next packet tpt emits.\n4. Stop only at ACCEPTED or BLOCKED.",
+  "iteration": 0,
+  "normalized_args": {
+    "audience": "adult parish assembly",
+    "date": "undated",
+    "proper": "liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost",
+    "provider": "gpt",
+    "research_handoff": "none"
+  },
+  "packet_hash": "2ec2dc31c895185483fc49d8cb2857413ef248a4fae62270b208d3e80cbc6994",
+  "packet_path": "build/tpt-runs/590b76bf552c95d9/packets/scope-gate-0000.txt",
+  "repo_commit": "129c51c1520ed94779bc8e860f6cc55e35a5ffd3",
+  "run_id": "590b76bf552c95d9",
+  "stage": "scope-gate",
+  "workflow_digest": "e49c29fd1786b5d6288c0497d85ac0abe0afb96d9508dca1824c68def1bd8eef",
+  "workflow_id": "proper-study",
+  "workflow_version": 21
+}

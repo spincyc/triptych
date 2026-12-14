@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v21
+WORKFLOW_DIGEST: e49c29fd1786b5d6288c0497d85ac0abe0afb96d9508dca1824c68def1bd8eef
+RUN_ID: 590b76bf552c95d9
+COMMIT: 129c51c1520ed94779bc8e860f6cc55e35a5ffd3
+STAGE: research-preflight
+ITERATION: 2
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"undated","proper":"liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-002","location":"research/source-bindings.toml:217\u2013223, research/source-dispositions.toml:453\u2013462 and research/scope.md:234\u2013249","problem":"The local entry for Drum\u2019s Psalms cites only line 303 on the Messianic reading. The chronology corpus also uses line 80, which assigns Vulgate Ps 17 to David\u2019s persecution by Saul. The sealed corpus documents this source, but the local account leaves unexplained why the Communion has a reign-of-Saul row alongside the title\u2019s deliverance.","required_result":"Identify line 80 beside line 303 in the local record and reconcile the disposition. Explain that Drum places the persecution within Saul\u2019s reign, while the title speaks of deliverance from Saul.","severity":"advisory"},{"id":"RES-003","location":"research/scope.md:231\u2013233","problem":"Saying Bellarmine\u2019s reading of Ps 78 differs from the critical bound suggests competing dates. In the O\u2019Sullivan text, Ps 78 n. 1, line 2807, Bellarmine identifies the people whose part the prophet takes. The NABRE paragraph addresses composition. The following sentence rightly preserves the reading as reception.","required_result":"Distinguish the questions explicitly. For example, \u201cBellarmine hears the prophet speaking for the people under Antiochus. He gives no date here for the psalm\u2019s composition.\u201d","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

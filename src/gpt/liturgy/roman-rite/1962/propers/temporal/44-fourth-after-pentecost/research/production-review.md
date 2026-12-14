@@ -394,3 +394,21 @@ the metadata correction.
 This check covered source and evidence metadata. It did not repeat
 the inspection of external witnesses. Web review of the revised study
 is pending. No print export was requested or assessed.
+
+## Web review after the second editorial pass, 13 December 2026
+
+The independent reviewer passed the revised study at web review
+iteration 1 of run `590b76bf552c95d9` with no findings. The opening
+table now gives both petitions of the Secret. The reviewer compared
+the whole study and 58 notes with the TeX and checked all twenty
+chronology rows. The coordinator inspected the concise study and
+homily separately at 390 and 1280 pixels. Fresh conversions of the three
+entrypoints matched the [recorded inspections](../web-edition.toml).
+The study also matched the [reviewed conversion](web-artifact.json)
+byte for byte. The homily’s text and conversion hash are unchanged.
+
+The [catalog](../../../../../../../../../library/traditional-latin-mass.md)
+lists the study, synthesis and homily together in the ChatGPT column
+of row 44. Each output has its own local alpha record under the standing
+authorization. The concise study’s citation advisory SYN-003 remains
+open. No print edition was exported or assessed. No deployment was made.

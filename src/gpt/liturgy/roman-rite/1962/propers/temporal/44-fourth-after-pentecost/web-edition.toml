@@ -5,3 +5,16 @@ document = "liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost"
 eligibility = "eligible"
 blocking_constructs = []
 reviewed = "2026-12-13"
+inspected = "2026-12-13"
+inspected_by = "OpenAI GPT-6, Codex, proper-study 590b76bf552c95d9, web-review 1"
+inspection = "Compared the complete study and 58 notes with the TeX, including both petitions of the Secret in the revised table. Checked all eleven appointments, both interpretations and their four senses, twenty chronology rows, 126 internal links, external URLs, revision and rights notice. Sampled the local reader in Chromium at 390 and 1280 pixels. Markdown SHA-256 d2f79941fd8bc4f4881daac5e85e026fd541251ecce79573b82af1668ff30d89."
+
+[companions.synthesis]
+inspected = "2026-12-13"
+inspected_by = "OpenAI GPT-6, Codex, December study revisions"
+inspection = "Local Chromium preview using the site renderer and reader styles at 390 and 1280 pixels. Checked the eleven entries including both petitions of the Secret, the four senses, the contrast between mockery and friendly pressure and the twenty chronology rows. Both wide tables scrolled to their last column on the phone. All 91 fragment links resolve and 70 passages of ten or more words match the TeX after normalization. No page overflow. Markdown SHA-256 e5b9d412b0232ca9a31d34eaf0000e18578b0c5fa798a6dfd28c903a2eadeaca."
+
+[companions.homily]
+inspected = "2026-12-13"
+inspected_by = "OpenAI GPT-6, Codex, December study revisions"
+inspection = "Local Chromium preview using the site renderer and reader styles at 390 and 1280 pixels. Compared the entire spoken body to the TeX in order after normalizing case, whitespace and punctuation. Checked the separation of the source note and references. Both fragment links resolve. No page overflow. Markdown SHA-256 8ad1b722c091879a1e8ac7498b3daf6e2e5d98fbaa55ea27e12decfe2a2dff8c."

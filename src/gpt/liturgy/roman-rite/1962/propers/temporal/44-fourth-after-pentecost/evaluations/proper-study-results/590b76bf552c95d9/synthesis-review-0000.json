@@ -1,0 +1,311 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "SYN-001",
+      "location": "sections/concise/02-overview.tex:5, Moral row",
+      "problem": "The row opens with the relief that yielding can bring, leaving the reader to infer the warning. The commentary at lines 64\u201369 makes Bellarmine\u2019s two possible causes of relief clear, but a reader consulting the row alone misses the question of conscience.",
+      "required_result": "Put the choice in the row itself. For example, \u201cWhen a temptation passes, we can ask whether we resisted it or gave in.\u201d Keep the following point about unity.",
+      "severity": "advisory"
+    },
+    {
+      "id": "SYN-002",
+      "location": "sections/concise/04-themes.tex:13\u201317, A place to worship",
+      "problem": "The reference to old friends who cannot understand the convert\u2019s change blurs a distinction in Augustine, Expositions on the Psalms XXVII \u00a7\u00a72\u20133. Some people mock him and others hope to help him by dissuading him. Their different motives help explain why the pressure to change sides can be so hard to withstand.",
+      "required_result": "Keep the two motives visible in the short retelling. For example, \u201cSome mock the change in him. Others think they are doing him a kindness by trying to talk him out of it.\u201d",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-inventory",
+          "kind": "front-matter",
+          "path": "sections/concise/01-inventory.tex",
+          "references": [
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-overview",
+          "kind": "front-matter",
+          "path": "sections/concise/02-overview.tex",
+          "references": [
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-chronology",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/chronology.toml",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-themes",
+          "kind": "front-matter",
+          "path": "sections/concise/04-themes.tex",
+          "references": [
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-commentary",
+          "kind": "integrated-commentary",
+          "path": "sections/concise/10-commentary.tex",
+          "references": [
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "concise-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/concise/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Cyril of Alexandria",
+            "Alfredo Ildefonso Schuster",
+            "Thomas Aquinas"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Cyril of Alexandria",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "component_keys": [
+            "help-and-freedom"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "help-and-freedom",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Cyril of Alexandria",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "firstfruits-and-glory"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "firstfruits-and-glory",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost/generated/scriptural-date-location-page.tex": "7fcba2682a4086ad32aadbbd448e441a06b17973ceb05ae98cf43e734bdc5ace",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost/research/chronology-annotations.tex": "9a355a81c3e3d50f91ebc3d39d60ac446ebfb418904a545ac8c69f83a90f246a",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost/research/chronology-table.tex": "480343c0356d4eec6d42e1693c858fbed4317f6eaea60d72775c014845379ef2",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost/research/chronology.toml": "53fdd1874221b6b22f511b34b9515fce0b8bdec1a05002e6135deef916d4b9ac",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost/research/context.md": "61b7aada83c2f0f045e65960a01ec7ca4e18b8808a3a5550ef78a9a14716eddf",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost/research/interpretations.md": "d90f12d9325b6738667f737b228fc028c97735e44e1fb87fa54057a61b108103",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost/research/scope.md": "6344d29ebf6c1d4d6b9e190427ea231ce2a0c516a795b0d28e99dc0fb01848c2",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost/research/source-bindings.toml": "cb6a77d096558260753f702f3ee941e51d2f9c26024b44af007aa4a334285262",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost/sections/concise/01-inventory.tex": "f27422a4212cff60fc49785931235b30508413fa91f19289c461f6550fffd566",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost/sections/concise/02-overview.tex": "8213f2a191f78ac189b22c20c05f72d3385214873b0d8d9cd712792e2cdcaa89",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost/sections/concise/04-themes.tex": "2a3e8ebedc3cd26f0a733fa87871c6d42f3eae7e1a9af4ec1b14a481cbe3a10d",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost/sections/concise/10-commentary.tex": "aa844712237559b2218713e3fa3aeaf583932aaa234ca1fab2a40ba3bad76592",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost/sections/concise/90-apparatus.tex": "ee12a3bfbe3192660010f3526c2e9990b5ee84246fdb300826652c62d067b7e5",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost/synthesis.tex": "6698915337b0d9950e7b2b9c5de77495e90f381a3d196a9207540532be89b32d"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "21",
+            "e49c29fd1786b5d6288c0497d85ac0abe0afb96d9508dca1824c68def1bd8eef",
+            "590b76bf552c95d9",
+            "129c51c1520ed94779bc8e860f6cc55e35a5ffd3",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "PASS for Simon and the Two Boats, the concise study of the Fourth Sunday after Pentecost, after checking the eleven appointments, four overview rows and interleaved commentary against the expansive study, the 1962 Missal, Lasance and Walsh, Challoner, Schuster III 96\u201399, the psalm expositions, Cyril on Luke 5, Augustine on John 122.7 and the Trinity I.4.7, Chrysostom\u2019s Homily 14 on Romans and Aquinas on Romans 8, lectures 4\u20135. Before consulting the longer study I could distinguish the grace that wins Simon\u2019s free consent (commentary lines 34\u201349) from the bodily redemption and lasting unity still awaited after the catch (167\u2013191, 221\u2013250), and the rendered HTML table clearly pairs Luke 5:1\u201311 with Simon\u2019s call on the lake of Genesareth and an unresolved event date, with disputed composition dates on the next row (HTML preview only, with no print pagination assessed)."
+}

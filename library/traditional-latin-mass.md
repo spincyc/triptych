@@ -171,7 +171,7 @@ Pentecost. The winter guide is planned. [1962 Missal, RGMR 298](https://www.cler
 | 41 | **Second Sunday after Pentecost** | [Full Study Guide](../pdf/gpt/liturgy/roman-rite/1962/propers/temporal/41-second-after-pentecost.pdf) | Planned | Planned |
 | 42 | **Most Sacred Heart of Jesus** | Planned | Planned | Planned |
 | 43 | **Third Sunday after Pentecost** | [Full Study Guide](../pdf/gpt/liturgy/roman-rite/1962/propers/temporal/43-third-after-pentecost.pdf) · [Read](../web/gpt/liturgy/roman-rite/1962/propers/temporal/43-third-after-pentecost.html) | Planned | Planned |
-| 44 | **Fourth Sunday after Pentecost** | [Full Study Guide](../pdf/gpt/liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost.pdf) · [Read](../web/gpt/liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost.html) | Planned | Planned |
+| 44 | **Fourth Sunday after Pentecost** | [Full Study Guide](../web/gpt/liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost.html) · [Synthesis](../web/gpt/liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost-synthesis.html) · [Homily](../web/gpt/liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost-homily.html) | Planned | Planned |
 | 45 | **Fifth Sunday after Pentecost** | [Full Study Guide](../pdf/gpt/liturgy/roman-rite/1962/propers/temporal/45-fifth-after-pentecost.pdf) | Planned | Planned |
 | 46 | **Sixth Sunday after Pentecost** | [Full Study Guide](../pdf/gpt/liturgy/roman-rite/1962/propers/temporal/46-sixth-after-pentecost.pdf) | Planned | Planned |
 | 47 | **Seventh Sunday after Pentecost** | [Full Study Guide](../pdf/gpt/liturgy/roman-rite/1962/propers/temporal/47-seventh-after-pentecost.pdf) | Planned | Planned |

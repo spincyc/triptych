@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "590b76bf552c95d9"
 workflow = "proper-study"
 workflow_version = 21
-stage = "homily-review"
-iteration = 2
+stage = "web-review"
+iteration = 1
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 2
+advisory_count = 1
 observation_count = 0
 
 [[stages]]
@@ -107,14 +107,14 @@ observation_count = 0
 
 [[stages]]
 stage = "web-review"
-iteration = 0
+iteration = 1
 disposition = "PASS"
 run_id = "590b76bf552c95d9"
 workflow = "proper-study"
 workflow_version = 21
 standing = 0
 accepted_count = 0
-advisory_count = 1
+advisory_count = 0
 observation_count = 0
 
 [[advisories]]
@@ -124,11 +124,3 @@ severity = "advisory"
 location = "sections/concise/04-themes.tex:11–12, 19–20, A place to worship"
 problem = "The opening says we sing the fall of the enemies twice. The note cites the psalm and Augustine, and Missal no. 1472 prints the antiphon once. The direction to repeat it appears in the General Rubrics of the Roman Missal, no. 427, p. XXXI, cited in the expansive commentary but missing from the concise note."
 required_result = "Add a short citation to the existing note for the repetition, such as “For the repeated antiphon, see the 1962 Missal, General Rubrics of the Roman Missal, no. 427.”"
-
-[[advisories]]
-stage = "web-review"
-id = "WEB-001"
-severity = "advisory"
-location = "build/web/gpt/liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost.md lines 29–41, The Mass in order, local Chromium preview at 390 px"
-problem = "The 560 px table scrolls within a 311 px area. The opening view hides the entire “What it says” column. Bringing that column fully into view moves every element name off screen, so a reader must scroll back to match a summary to its prayer or chant. All the text remains accessible."
-required_result = "At narrow widths, keep each element name visible with its explanation, for example by stacking the three cells within each row. Preserve the full references and desktop table."

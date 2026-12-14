@@ -1,0 +1,15 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "STALE-RESEARCH-REVIEW",
+      "note": "The unmodified proper-study-v5 seal exited successfully after 934 seconds and matched the entire recorded input object. The timeout is reproducible under current load. A fresh independent review still requires the engine to finish its seal within 600 seconds.",
+      "outcome": "not-repaired"
+    }
+  ],
+  "iteration": 3,
+  "notes": "Research records written on this reentry: none. I rechecked the Missal images at pp. 382\u2013383 and 293, the eleven appointments, the two interpretations against key loci, the eight discovery receipts and formulary result, and the twenty chronology rows. The existing seal's 1,820 file hashes and 16 chronology and 8 admission computation hashes all matched current bytes independently. The full JSON returned by the specified command also matched the previous recorded review inputs, including all 11 chronology citations and all 28 declared dependencies. No acquisition or registration changed. Source-registration can use .scratch/astra-research/handoff.json and .scratch/astra-research/receipts.md with the downloads, headers and receipts there, the three PDFs in .scratch/astra-context and .scratch/astra-register/benziger.djvu. The two additional Clementine TSVs are under src/sources/works/catholic-church/vulgata-clementina/editions/ebible-latvuc/artifacts/verse-text-21-psalms-d20e21f8 and verse-text-28-jeremias-b95e824b. For current loci use research/source-bindings.toml, research/source-dispositions.toml and research/scope.md. No fresh independent review is claimed.",
+  "stage": "research",
+  "summary": "I verified all 34 source hashes and reproduced the complete research review inputs without changing the research records. The exact source-mode seal matched the previous review inputs but took 934 seconds, exceeding the workflow's 600-second limit."
+}

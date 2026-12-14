@@ -1,0 +1,366 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "STU-001",
+      "location": "sections/40-firstfruits-and-glory.tex:112\u2013115",
+      "problem": "\u201cIn the word \u2018unwilling\u2019\u201d presents a gloss as the exact word Chrysostom expounds. Both Homily 14 on Romans 8:20 (NPNF I.11, immediately before verse 21) and the Epistle printed in sections/10-appointed-text.tex:44 read \u201cnot willingly.\u201d The distinction matters here because Chrysostom explicitly denies that Paul attributes the power of judgment to creation.",
+      "repair_target": "study",
+      "required_result": "Quote the shared wording in this close reading. \u201cIn the words \u2018not willingly\u2019 Chrysostom hears how completely the fate of creation depends on Christ\u2019s care.\u201d The surrounding explanation of personification and dependence on Christ is supported.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-002",
+      "location": "sections/90-apparatus.tex:68\u201369, 76\u201378",
+      "problem": "The references omit the translator of On the Trinity I.4.7. The Homilies on Romans entry gives the earlier Oxford division of work, leaving the credits of the cited NPNF edition incomplete.",
+      "required_result": "Follow the works\u2019 title pages in NPNF I.3 and I.11. Credit Arthur West Haddan for On the Trinity, revised by William G. T. Shedd, and J. B. Morris and W. H. Simcox for Homilies on Romans, revised by George B. Stevens.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/00-opening.tex",
+          "references": [
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "appointed-text",
+          "kind": "appointed-text",
+          "path": "sections/10-appointed-text.tex",
+          "references": [
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "propers/verified.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "commentary",
+          "kind": "proper-treatment",
+          "path": "sections/20-commentary.tex",
+          "references": [
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "help-and-freedom",
+          "kind": "interpretive-lane",
+          "path": "sections/30-help-and-freedom.tex",
+          "references": [
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "firstfruits-and-glory",
+          "kind": "interpretive-lane",
+          "path": "sections/40-firstfruits-and-glory.tex",
+          "references": [
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "comparison",
+          "kind": "front-matter",
+          "path": "sections/50-comparison.tex",
+          "references": [
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "historical-appendix",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/chronology.toml",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "study-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Cyril of Alexandria",
+            "Alfredo Ildefonso Schuster",
+            "Thomas Aquinas"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Cyril of Alexandria",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "component_keys": [
+            "help-and-freedom"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "help-and-freedom",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Cyril of Alexandria",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "firstfruits-and-glory"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "firstfruits-and-glory",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost/generated/scriptural-date-location.tex": "d121d5f221fddcb27f987aa9dbf846f518291552a2376a029049360265e6cbfe",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost/main.tex": "7a2f357ca79366b1157721e97e62901faaa1a98caa88cdebd4b11a63e20915e4",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost/propers/verified.md": "535e78d7549fdc4aee6382a4ef6677e354544ec3daa94f341712691bcdc5b4f8",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost/research/chronology-annotations.tex": "9a355a81c3e3d50f91ebc3d39d60ac446ebfb418904a545ac8c69f83a90f246a",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost/research/chronology-table.tex": "480343c0356d4eec6d42e1693c858fbed4317f6eaea60d72775c014845379ef2",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost/research/chronology.toml": "53fdd1874221b6b22f511b34b9515fce0b8bdec1a05002e6135deef916d4b9ac",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost/research/context.md": "61b7aada83c2f0f045e65960a01ec7ca4e18b8808a3a5550ef78a9a14716eddf",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost/research/interpretations.md": "d90f12d9325b6738667f737b228fc028c97735e44e1fb87fa54057a61b108103",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost/research/scope.md": "6344d29ebf6c1d4d6b9e190427ea231ce2a0c516a795b0d28e99dc0fb01848c2",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost/research/source-bindings.toml": "cb6a77d096558260753f702f3ee941e51d2f9c26024b44af007aa4a334285262",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost/sections/00-opening.tex": "c565132aa840828a58239fdafc3321f1fb4efaa236571124cd3dcd621fe296e3",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost/sections/10-appointed-text.tex": "b6c6e57558ce3026404080bdc70d2bd80fe40003e3a6abb570da14c4f4d76ad3",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost/sections/20-commentary.tex": "79e6b28040a6e814b2bb9b5b13eea68da606a3c0816e35d588a67f41455f691e",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost/sections/30-help-and-freedom.tex": "35b38e6e55eb74042efedfd65c0028f30e1a170518f83eba5a67832d3889dc4f",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost/sections/40-firstfruits-and-glory.tex": "20833403a4058a305c3976b1656de73e9de15b822687719725ff41d6edbd28b2",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost/sections/50-comparison.tex": "ad07471095e1a07de73024026558e16c959a7fa2c5685a3d6fe9c324044af7a7",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost/sections/90-apparatus.tex": "729d5d9a1b3949893ad9f7c99f25a5cb12d69ea756ce72029ea1b8d9d00da464"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "21",
+            "e49c29fd1786b5d6288c0497d85ac0abe0afb96d9508dca1824c68def1bd8eef",
+            "590b76bf552c95d9",
+            "129c51c1520ed94779bc8e860f6cc55e35a5ffd3",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "The expansive 1962 Fourth Sunday after Pentecost study needs one quotation corrected after review of both readings across all eleven texts against the Vatican, Pustet and Lasance missals, Challoner and six commentators, excluding generated dates and web and print presentation. Schuster (III, p. 98) supports the distinction between habitual resistance and the free decision made with grace in 30-help-and-freedom, lines 16\u201329, and Chrysostom (Homily 14 on Romans 8:23) shows in 40-firstfruits-and-glory, lines 14\u201323, why those already adopted still await the redemption of their bodies."
+}

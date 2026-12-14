@@ -1,0 +1,195 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-003",
+      "location": "sections/00-opening.tex:40 and sections/concise/01-inventory.tex:10, Secret rows",
+      "problem": "The two study tables summarize the first petition as asking God to receive our gifts or to receive them with favor. In the 1962 Missal, p. 383, no. 1479, the priest asks God to be appeased as he receives them (Lasance and Walsh, p. 655). A reader consulting the tables alone can miss the plea for mercy. Both studies explain it accurately in the body (sections/20-commentary.tex:218\u2013225 and sections/concise/04-themes.tex:83\u201385), as does the revised homily at line 44.",
+      "required_result": "When revising the tables, retain the plea for mercy in the short entries. The expansive row could read \u201cThe priest asks God to be appeased and to turn our wills to himself.\u201d The concise row could read \u201cAs God receives our gifts, we ask him to be appeased and to draw even our rebellious wills to himself.\u201d",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 1,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homily/10-body.tex",
+          "references": [
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Cyril of Alexandria",
+            "Alfredo Ildefonso Schuster",
+            "Thomas Aquinas"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Cyril of Alexandria",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "component_keys": [
+            "help-and-freedom"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "help-and-freedom",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Cyril of Alexandria",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "firstfruits-and-glory"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "firstfruits-and-glory",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec",
+      "src/common/propers-homily.tex": "bd8098dbbd899d7942bad73ffbe7f7dba30d63d59df363a81745a8f68125499b",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost/homily.tex": "14556f95d815c17cbc2032f548249efe1813d7345e99fa37c3ed5f0fcf6e73fe",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost/research/context.md": "61b7aada83c2f0f045e65960a01ec7ca4e18b8808a3a5550ef78a9a14716eddf",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost/research/interpretations.md": "d90f12d9325b6738667f737b228fc028c97735e44e1fb87fa54057a61b108103",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost/research/scope.md": "6344d29ebf6c1d4d6b9e190427ea231ce2a0c516a795b0d28e99dc0fb01848c2",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost/research/source-bindings.toml": "cb6a77d096558260753f702f3ee941e51d2f9c26024b44af007aa4a334285262",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost/sections/homily/10-body.tex": "3c1a8c55514701f832330d302c1b709aba9e53169a770bab0db8879a5b12967b",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost/sections/homily/90-apparatus.tex": "5014e0944173e925bc1283f02d44b3e190d1fb821464b4f0f5683ac8cec6d03e"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "21",
+            "e49c29fd1786b5d6288c0497d85ac0abe0afb96d9508dca1824c68def1bd8eef",
+            "590b76bf552c95d9",
+            "129c51c1520ed94779bc8e860f6cc55e35a5ffd3",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "\u201cWhy Simon Was Afraid\u201d passes after comparison with both studies, the 1962 Missal, Lasance and Walsh, Challoner, Cyril, Schuster, Bellarmine, Augustine and Chrysostom. Simon has already obeyed when he asks Jesus to leave (lines 24\u201340), so fear can persist even as we choose to make amends, and the revised Secret and Schuster passages (42\u201359) support that appeal in 1,139 spoken words (estimated 10 minutes 51 seconds at 105 words per minute, no timed delivery)."
+}

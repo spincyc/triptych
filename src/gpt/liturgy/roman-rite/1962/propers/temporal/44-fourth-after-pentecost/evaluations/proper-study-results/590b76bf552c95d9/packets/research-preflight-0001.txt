@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v21
+WORKFLOW_DIGEST: e49c29fd1786b5d6288c0497d85ac0abe0afb96d9508dca1824c68def1bd8eef
+RUN_ID: 590b76bf552c95d9
+COMMIT: 129c51c1520ed94779bc8e860f6cc55e35a5ffd3
+STAGE: research-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"undated","proper":"liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-002","location":"research/scope.md:228\u2013230, research/source-bindings.toml:211, research/source-dispositions.toml:448 and research/chronology-annotations.tex:75","problem":"The precise source of the conventional 1055 BC figure is the opening paragraph of Corbett\u2019s King David, line 3 in the bound article text. The account of the accession in the body gives the sequence at Hebron. The present locator points readers to the latter discussion for the year, and the research omits Corbett\u2019s immediately following report of reign dates thirty to fifty years later.","required_result":"Identify the opening paragraph for the conventional date and the later accession narrative for the sequence. Record the other dating Corbett reports in the evidence, keeping the displayed limit on Saul\u2019s reign explicitly tied to the conventional chronology and separate from the date of Psalm 17.","severity":"advisory"},{"id":"RES-003","location":"propers/verified.md:187","problem":"Lasance p. 653, PDF 651, opens the English Epistle with \u201cBrethren, I reckon\u201d. The collation quotes \u201cBrethren:\u201d with the colon of the Latin address.","required_result":"Quote \u201cBrethren,\u201d with its printed comma or quote just the word without punctuation. Keep the added liturgical address separate from the Douay text.","severity":"advisory"},{"id":"RES-004","location":"research/scope.md:32\u201337","problem":"The Pustet reference calls the images facing pages. PDF 409 shows one printed page, 323, and the division between 409L and 409R is the column break within Luke 5:1.","required_result":"Describe the images as two-column pages and identify L and R as left and right columns. The existing page numbers can stand.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

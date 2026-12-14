@@ -1,0 +1,14 @@
+{
+  "artifact_path": "release/public-alpha.json",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "GATE-RELEASE-BINDINGS",
+      "note": "The scoped refresh added all 15 missing source records and retired the obsolete Augustine 19.13 binding, preserving the source file and all 31,696 other bindings.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "stage": "install-publication",
+  "summary": "I refreshed only the 16 reviewed paths in release/public-alpha.json and its rights record at release/rights/public-alpha-2026-07-15.md, verified the resulting set against the gate log and checked all 31,711 file hashes and both digests. All five reviews still match current inputs, the three readers match src/gpt/liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost/web-edition.toml and their alpha records, the fresh conversion matches build/web/gpt/liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost.md, and all 13 browser products passed the 3,044-file check."
+}

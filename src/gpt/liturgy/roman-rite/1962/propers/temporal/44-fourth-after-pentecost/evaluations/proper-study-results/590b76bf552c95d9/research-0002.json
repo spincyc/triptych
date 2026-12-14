@@ -1,0 +1,15 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-001",
+      "note": "Each scoped binding cites its own Douay title. The four new rows report the usual reign c. 1055\u20131015 BC and Corbett\u2019s alternative 30\u201350 years later. The Asaph heading, unresolved occasions, composition limits and separate relations for Psalm 17 remain intact.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 2,
+  "notes": "Updated src/sources/chronology/bindings.yaml and coverage.tsv and this leaf\u2019s research/chronology.toml, chronology-annotations.tex, chronology-table.tex, scope.md, source-bindings.toml and source-dispositions.toml. Verified the appointments against Missal pp. 382\u2013383 and the headings in the registered Challoner text. Checked 2 Kings 5:3\u20135, Corbett lines 3, 11 and 13, Drum lines 80 and 303 and Bellarmine line 2807. The chronology computation includes the relevant Douay chapters and Corbett passage. Corpus validation, coverage, record and orientation-v4 currency, eight query and adapter tests, source-library validation and the source-dispositions check passed. Live projections also show the new attribution for GPT 41 at Ps 17:3 and GPT 45 at Ps 26:1. Those leaves were not edited. No new acquisitions. Registration should refresh the source inventory and family ledger and use the current loci for bindings 13 and 27. Original receipt list and artifact paths are in .scratch/astra-research/receipts.md and .scratch/astra-research/handoff.json, with headers, downloads and receipts in .scratch/astra-research, the three PDFs in .scratch/astra-context and the Benziger image file at .scratch/astra-register/benziger.djvu. Other witnesses already have registered source owners.",
+  "stage": "research",
+  "summary": "Restored the traditional attribution to David for the eight appointed verses of Psalms 9, 12, 17 and 26. The twenty chronology rows distinguish his reign from the occasions and composition of the psalms, and the research now explains Drum\u2019s historical setting and Bellarmine\u2019s account of the speaker in Psalm 78."
+}
