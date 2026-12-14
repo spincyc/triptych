@@ -167,6 +167,19 @@ with its Spanish chrome pages. The two Claude leaves are not yet authorized for
 `main`. Their runs are driven on local branches `feature/spanish-s01` and
 `feature/spanish-s02` and merged back into `feature/spanish`.
 
+## GPT study revisions, 13 December 2026
+
+<!-- promised-deliverable: gpt-study-revisions-2026-12-13 -->
+
+The requested local revisions cover *Bread from Heaven*, *Champion*, the
+Rosary meditations, the close of *Saint Paul*, sacramental initiation, the
+Institute of Christ the King's founding narrative and the opening rites of
+both Mass expositions. The two additions are the first two Ecclesiastical
+Latin packets and the 1962 Fourth Sunday after Pentecost, including the
+concise study and homily. The work begins from `a450480501`. Source revisions,
+independent reading and local checks are in progress. No publication or
+deployment is part of this request.
+
 ## GPT Advent propers and Christmas editorial review, 12 December 2026
 
 <!-- promised-deliverable: gpt-december-reader-revision-2026-12-12 -->

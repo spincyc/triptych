@@ -513,6 +513,12 @@ These authorizations cover preparation on the feature branch.
 - Authorized 2026-12-13: provider `gpt`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b`.
 - Authorized 2026-12-13: provider `gpt`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b`.
 
+The maintainer's 13 December 2026 request brings the existing GPT Fourth
+Sunday after Pentecost (1962) under the three-document contract for local
+revision and review. It adds no other Sunday or provider.
+
+- Authorized 2026-12-13: provider `gpt`, identity `liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost`.
+
 ### Reference-only publication scope
 
 An additional authorization here replaces full appointed-text reproduction
