@@ -31,16 +31,27 @@ in 56 English editions and “Homilía” in ten Spanish editions. The
 combined inventory in `1adc509a06` covers 184 GPT publications and
 5,174 source files. The source library validated 12,484 bindings.
 
-Both independent browser builds agreed on 3,081 files. The thirteen
-readers match their inspected Markdown and all 36 Spanish readers match
-the base. The 100 source library and reader tests passed. The release
-check found zero stale bindings after refreshing the 269 study inputs,
-two catalogue pages and two shared print files.
+The first independent browser builds agreed on 3,081 files. Before
+transfer the thirteen readers matched their inspected Markdown and
+all 36 Spanish readers matched the base. The 100 source library and
+reader tests passed. The release check found zero stale bindings after
+refreshing the 269 study inputs, two catalogue pages and two shared
+print files.
 
-The GitHub transfer preserved each source tree and commit message.
-GitHub supplied new commit IDs and dates. Regenerate the index and
-verify the site against that history before advancing `main`. Check
-the automatic Pages publication separately.
+The GitHub transfer preserved the source trees and commit messages.
+The regenerated index covered 197,576 files. After local site
+verification, `origin/main` advanced by fast-forward to `2fbee3ebbb`.
+All eight print partitions passed in the [first Pages run](https://github.com/spincyc/triptych/actions/runs/49322202901).
+The build and source checks stopped publication. The local cache still
+held the earlier revision times. GitHub had assigned new author dates,
+which determine the “Last revised” line.
+
+Two builds from an empty cache agreed. Across all 201 affected readers,
+including 20 in Spanish, only revision timestamps and their checksums
+changed. Removing the timestamps reproduced the inspected text of all
+thirteen study readers. The document catalogue matched the regenerated
+index. The correction updates the browser manifest and its release
+binding. The next publication needs a fresh Pages result and live check.
 
 ## GPT studies in U.S. Spanish and site review, 13 December 2026
 
