@@ -8,6 +8,12 @@
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
 \usepackage{lmodern}
+% Latin Modern has no italic small caps. An italic title inside small caps
+% (a spanishwitness label) takes the slanted small caps LaTeX substitutes
+% anyway, now by rule, so a print build sees no undefined font shape.
+\ifdefined\DeclareFontShapeChangeRule
+  \DeclareFontShapeChangeRule{sc}{it}{scsl}{sc}
+\fi
 \usepackage{microtype}
 \usepackage{array}
 \usepackage{booktabs}
