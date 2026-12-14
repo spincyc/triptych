@@ -1591,6 +1591,192 @@ state = "complete"
   ]
 
 [[deliverables]]
+id = "claude-es-pc-s04-advent-year-b-2026-12-20"
+owner = "PROJECT-WORK.md"
+promise = "Complete the Claude U.S. Spanish (es-US) postconciliar Fourth Sunday of Advent, Year B (pc-s04) proper-study run for Sunday 20 December 2026: the expansive study, concise study and homily written natively in Spanish with the English counterpart's section architecture, with independent cold reviews and their web readers, on the feature branch; publication to main awaits the maintainer's separate authorization."
+state = "in_progress"
+
+  [[deliverables.requirements]]
+  id = "claude-es-pc-s04-authorized"
+  criterion = "The production plan records the maintainer's one-provider authorization for the exact Claude es-US pc-s04 identity."
+  status = "pass"
+  evidence = ["guidance/liturgy/propers-production-plan.md"]
+  check = "contains"
+  path = "guidance/liturgy/propers-production-plan.md"
+  needle = "- Authorized 2026-12-14: provider `claude`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b`."
+
+  [[deliverables.requirements]]
+  id = "claude-es-pc-s04-native-acceptance"
+  criterion = "A real proper-study version-22 run for provider claude, identity liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b, date 2026-12-20, reaches ACCEPTED with every required fresh cold review, and its results are archived in the leaf with a cycles record."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-es-pc-s04-reviewed-publications"
+  criterion = "The three Spanish editions pass their gates and reviews and compile through native print; the web readers are reviewed and current; es/library/novus-ordo-liturgy.md, the inventories and the release records are current and the publication gates pass on the feature branch."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+[[deliverables]]
+id = "claude-es-pc-s03-advent-year-b-2026-12-13"
+owner = "PROJECT-WORK.md"
+promise = "Complete the Claude U.S. Spanish (es-US) postconciliar Third Sunday of Advent, Year B (pc-s03) proper-study run for Sunday 13 December 2026: the expansive study, concise study and homily written natively in Spanish with the English counterpart's section architecture, with independent cold reviews and their web readers, on the feature branch; publication to main awaits the maintainer's separate authorization."
+state = "in_progress"
+
+  [[deliverables.requirements]]
+  id = "claude-es-pc-s03-authorized"
+  criterion = "The production plan records the maintainer's one-provider authorization for the exact Claude es-US pc-s03 identity."
+  status = "pass"
+  evidence = ["guidance/liturgy/propers-production-plan.md"]
+  check = "contains"
+  path = "guidance/liturgy/propers-production-plan.md"
+  needle = "- Authorized 2026-12-14: provider `claude`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b`."
+
+  [[deliverables.requirements]]
+  id = "claude-es-pc-s03-native-acceptance"
+  criterion = "A real proper-study version-22 run for provider claude, identity liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b, date 2026-12-13, reaches ACCEPTED with every required fresh cold review, and its results are archived in the leaf with a cycles record."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-es-pc-s03-reviewed-publications"
+  criterion = "The three Spanish editions pass their gates and reviews and compile through native print; the web readers are reviewed and current; es/library/novus-ordo-liturgy.md, the inventories and the release records are current and the publication gates pass on the feature branch."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+[[deliverables]]
+id = "claude-es-pc-christmas-handbook-2026-12-14"
+owner = "PROJECT-WORK.md"
+promise = "Write Claude's U.S. Spanish (es-US) postconciliar Christmas handbook at liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas natively in Spanish with its English counterpart's section architecture under guidance/liturgy/postconciliar-seasonal-handbooks.md, independently cold-review and remediate it, and install its reader and catalog entry on the feature branch; publication to main awaits the maintainer's separate authorization."
+state = "in_progress"
+
+  [[deliverables.requirements]]
+  id = "claude-es-pc-christmas-handbook-authorized"
+  criterion = "The production plan records the maintainer's 14 December 2026 decision covering this Claude Spanish identity."
+  status = "pass"
+  evidence = ["guidance/liturgy/propers-production-plan.md"]
+  check = "contains"
+  path = "guidance/liturgy/propers-production-plan.md"
+  needle = "`liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas`"
+
+  [[deliverables.requirements]]
+  id = "claude-es-pc-christmas-handbook-written"
+  criterion = "The Spanish leaf exists with its publication declaration, research scope, source audit and research/renderings.toml, written natively in Spanish from Spanish or original-language witnesses, and passes its profile's source and content gates."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-es-pc-christmas-handbook-cold-review"
+  criterion = "An independent blind-reader cold review under guidance/editorial.md and the profile, and a fresh verification of its remediation, are recorded with dispositions in the leaf's research/cold-review.md."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-es-pc-christmas-handbook-installed"
+  criterion = "The web reader is converted and inspected, es/library/novus-ordo-liturgy.md links it in the Claude cell, the release record, inventories, browser products and corpus index are current, and the edition compiles through native print."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+[[deliverables]]
+id = "claude-es-1962-advent-handbook-2026-12-14"
+owner = "PROJECT-WORK.md"
+promise = "Write Claude's U.S. Spanish (es-US) 1962 Advent handbook at liturgy/roman-rite/1962/es-us/seasons/advent natively in Spanish with its English counterpart's section architecture under guidance/liturgy/roman-1962-seasonal-handbooks.md, independently cold-review and remediate it, and install its reader and catalog entry on the feature branch; publication to main awaits the maintainer's separate authorization."
+state = "in_progress"
+
+  [[deliverables.requirements]]
+  id = "claude-es-1962-advent-handbook-authorized"
+  criterion = "The production plan records the maintainer's 14 December 2026 decision covering this Claude Spanish identity."
+  status = "pass"
+  evidence = ["guidance/liturgy/propers-production-plan.md"]
+  check = "contains"
+  path = "guidance/liturgy/propers-production-plan.md"
+  needle = "`liturgy/roman-rite/1962/es-us/seasons/{advent,christmas}`"
+
+  [[deliverables.requirements]]
+  id = "claude-es-1962-advent-handbook-written"
+  criterion = "The Spanish leaf exists with its publication declaration, research scope, source audit and research/renderings.toml, written natively in Spanish from Spanish or original-language witnesses, and passes its profile's source and content gates."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-es-1962-advent-handbook-cold-review"
+  criterion = "An independent blind-reader cold review under guidance/editorial.md and the profile, and a fresh verification of its remediation, are recorded with dispositions in the leaf's research/cold-review.md."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-es-1962-advent-handbook-installed"
+  criterion = "The web reader is converted and inspected, es/library/traditional-latin-mass.md links it in the Claude cell, the release record, inventories, browser products and corpus index are current, and the edition compiles through native print."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+[[deliverables]]
+id = "claude-es-1962-christmas-handbook-2026-12-14"
+owner = "PROJECT-WORK.md"
+promise = "Write Claude's U.S. Spanish (es-US) 1962 Christmas handbook at liturgy/roman-rite/1962/es-us/seasons/christmas natively in Spanish with its English counterpart's section architecture under guidance/liturgy/roman-1962-seasonal-handbooks.md, independently cold-review and remediate it, and install its reader and catalog entry on the feature branch; publication to main awaits the maintainer's separate authorization."
+state = "in_progress"
+
+  [[deliverables.requirements]]
+  id = "claude-es-1962-christmas-handbook-authorized"
+  criterion = "The production plan records the maintainer's 14 December 2026 decision covering this Claude Spanish identity."
+  status = "pass"
+  evidence = ["guidance/liturgy/propers-production-plan.md"]
+  check = "contains"
+  path = "guidance/liturgy/propers-production-plan.md"
+  needle = "`liturgy/roman-rite/1962/es-us/seasons/{advent,christmas}`"
+
+  [[deliverables.requirements]]
+  id = "claude-es-1962-christmas-handbook-written"
+  criterion = "The Spanish leaf exists with its publication declaration, research scope, source audit and research/renderings.toml, written natively in Spanish from Spanish or original-language witnesses, and passes its profile's source and content gates."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-es-1962-christmas-handbook-cold-review"
+  criterion = "An independent blind-reader cold review under guidance/editorial.md and the profile, and a fresh verification of its remediation, are recorded with dispositions in the leaf's research/cold-review.md."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-es-1962-christmas-handbook-installed"
+  criterion = "The web reader is converted and inspected, es/library/traditional-latin-mass.md links it in the Claude cell, the release record, inventories, browser products and corpus index are current, and the edition compiles through native print."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+[[deliverables]]
+id = "claude-es-guadalupe-2026-12-14"
+owner = "PROJECT-WORK.md"
+promise = "Write Claude's U.S. Spanish (es-US) Guadalupe apparition study at theology/es-us/mariology/guadalupe natively in Spanish with its English counterpart's section architecture under guidance/theology/mariology.md, independently cold-review and remediate it, and install its reader and catalog entry on the feature branch; publication to main awaits the maintainer's separate authorization."
+state = "in_progress"
+
+  [[deliverables.requirements]]
+  id = "claude-es-guadalupe-authorized"
+  criterion = "The production plan records the maintainer's 14 December 2026 decision covering this Claude Spanish identity."
+  status = "pass"
+  evidence = ["guidance/liturgy/propers-production-plan.md"]
+  check = "contains"
+  path = "guidance/liturgy/propers-production-plan.md"
+  needle = "`theology/es-us/mariology/guadalupe`"
+
+  [[deliverables.requirements]]
+  id = "claude-es-guadalupe-written"
+  criterion = "The Spanish leaf exists with its publication declaration, research scope, source audit and research/renderings.toml, written natively in Spanish from Spanish or original-language witnesses, and passes its profile's source and content gates."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-es-guadalupe-cold-review"
+  criterion = "An independent blind-reader cold review under guidance/editorial.md and the profile, and a fresh verification of its remediation, are recorded with dispositions in the leaf's research/cold-review.md."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-es-guadalupe-installed"
+  criterion = "The web reader is converted and inspected, es/library/mariology.md links it in the Claude cell, the release record, inventories, browser products and corpus index are current, and the edition compiles through native print."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+[[deliverables]]
 id = "gpt-study-integration-2026-12-14"
 owner = "PROJECT-WORK.md"
 promise = "Rebase the seven GPT study revisions and two additions onto main, reconcile the Spanish release and push the verified result to origin/main."

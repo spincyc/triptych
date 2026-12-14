@@ -2149,6 +2149,34 @@ tool could not establish available memory, so these are print proofs.
 The shared checks are recorded with the other Spanish editions above.
 The integration record above tracks the move to the public branch.
 
+## Claude U.S. Spanish second wave, 14 December 2026
+
+<!-- promised-deliverable: claude-es-pc-s04-advent-year-b-2026-12-20 -->
+<!-- promised-deliverable: claude-es-pc-s03-advent-year-b-2026-12-13 -->
+<!-- promised-deliverable: claude-es-pc-christmas-handbook-2026-12-14 -->
+<!-- promised-deliverable: claude-es-1962-advent-handbook-2026-12-14 -->
+<!-- promised-deliverable: claude-es-1962-christmas-handbook-2026-12-14 -->
+<!-- promised-deliverable: claude-es-guadalupe-2026-12-14 -->
+
+**In progress on `feature/triptych/spanish`; nothing pushed.** On 2026-12-14
+the maintainer asked for Claude's next wave of U.S. Spanish editions, chosen
+from the Spanish shelves' Claude cells that are still planned and whose
+English Claude counterpart is accepted:
+- the postconciliar Fourth and Third Sundays of Advent, Year B (`pc-s04` for
+  20 December, then `pc-s03` for 13 December), as `proper-study` v22 runs
+  seeded with the handoffs in `workflows/handoffs/spanish-advent-2026-12-14/`;
+- the postconciliar Christmas handbook;
+- the 1962 Christmas handbook, and the 1962 Advent handbook (added the same
+  day; Claude has no English postconciliar Advent handbook to pair with);
+- the Guadalupe apparition study, the first Spanish Mariology work, for which
+  `guidance/theology/mariology.md` gained its Spanish provision.
+
+The authorization and its terms are in
+`guidance/liturgy/propers-production-plan.md`. Each work is written natively in
+Spanish with its English counterpart's section architecture, reviewed cold by
+fresh readers, and installed with its reader and Claude catalog cell.
+Publication to `main` is not part of this request.
+
 ## Spanish (es-US) reconciliation, Gemini library, and GPT/Claude scholarly upgrade, 14 December 2026
 
 **Local alpha reconciliation and independent verification on `feature/triptych/spanish` (ready for fast-forward push onto `origin/main` `c572f42c01`).** Rebased onto `origin/main` (`c572f42c01`), reconciled the Spanish (`es-US`) site infrastructure, tooling, source metadata, and editorial guidance, added 12 native Gemini Spanish leaves (24 publications) under unified `es-us/` paths, independently cold-reviewed, upgraded, cold-verified, and remediated all 14 GPT Spanish leaves (30 publications) plus the GPT postconciliar registry and shared formulary owners, and independently cold-reviewed, remediated, and cold-verified both merged Claude Spanish leaves (`pc-s01` and `pc-s02`, 6 publications) for a total of 60 U.S. Spanish alpha publications across 28 leaves.

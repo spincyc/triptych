@@ -744,6 +744,26 @@ own calendar, with Year B in the U.S. postconciliar editions.
 - Authorized 2026-12-21: provider `gpt`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b`.
 - Authorized 2026-12-21: provider `gpt`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b`.
 
+On 14 December 2026 the maintainer opened Claude's second wave of U.S.
+Spanish editions on `feature/triptych/spanish`, on the terms stated for
+12 December 2026. It covers the U.S. postconciliar Third and Fourth Sundays of
+Advent, Year B (`pc-s03` for Sunday 13 December and `pc-s04` for Sunday
+20 December 2026), under the current three-document contract. Each is the
+Spanish edition of Claude's own accepted English study of the same identity.
+The same decision covers four more Claude works under their own profiles:
+- the postconciliar Christmas handbook
+  (`liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas`);
+- the 1962 Advent and Christmas handbooks
+  (`liturgy/roman-rite/1962/es-us/seasons/{advent,christmas}`);
+- the Guadalupe apparition study (`theology/es-us/mariology/guadalupe`).
+
+Each is written natively in Spanish with its English counterpart's section
+architecture. Publication to main is not part of this decision. It opens these
+identities for that one provider and nothing else.
+
+- Authorized 2026-12-14: provider `claude`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b`.
+- Authorized 2026-12-14: provider `claude`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b`.
+
 ### Reference-only publication scope
 
 An additional authorization here replaces full appointed-text reproduction
