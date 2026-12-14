@@ -4,7 +4,7 @@ schema_version = 1
 id = "gpt-es-advent-library-2026-12-13"
 owner = "PROJECT-WORK.md"
 promise = "Prepare GPT U.S. Spanish Advent studies, seasonal handbooks and sacramental references and independently review language support and deployment on the feature branch."
-state = "in_progress"
+state = "complete"
 
   [[deliverables.requirements]]
   id = "gpt-es-advent-studies"
@@ -49,7 +49,20 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "gpt-es-integration"
   criterion = "Check Spanish catalog ownership, reader conversion, language switching, desktop and mobile layout parity and the Pages deployment path, with independent findings in the project register."
-  status = "open"
+  status = "pass"
+  check = "contains"
+  path = "PROJECT-WORK.md"
+  needle = "Local GitHub Pages artifact verification passed."
+  evidence = [
+    "PROJECT-WORK.md",
+    "es/library/traditional-latin-mass.md",
+    "es/library/novus-ordo-liturgy.md",
+    "es/library/faith.md",
+    "release/site-languages.toml",
+    "release/browser-products.json",
+    "release/public-alpha.json",
+    "tools/tests/test_site_languages.py",
+  ]
 
 [[deliverables]]
 id = "claude-es-pc-s01-advent-year-b-2026-11-29"

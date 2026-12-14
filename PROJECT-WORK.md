@@ -11,22 +11,21 @@ Last reconciled: 2026-12-13.
 
 <!-- promised-deliverable: gpt-es-advent-library-2026-12-13 -->
 
-**In progress.** The requested scope is Sundays I–IV of Advent in 1962
-and U.S. Year B, the treatise on the seven sacraments and its companion,
-the Advent primer and the Advent and Christmas handbooks for both forms.
-The 1962 Advent handbook is the volume formerly called the primer. Preserve
-its introduction for newcomers. Review the language setup, deployment,
-integration and layout parity independently. The target is the local
-feature branch. No change to the publication status of the Claude editions
-is implied.
+**Local alpha editions and independent site review.** The 30 U.S.
+Spanish editions cover Advent Sundays I–IV for 1962 and Year B, the
+seven sacraments and their quick reference, and Advent and Christmas
+handbooks for both forms. The 1962 Advent handbook is the book formerly
+called the primer. Its first section introduces Advent to newcomers.
+The work is on `feature/triptych/spanish` and leaves the other providers'
+publication status unchanged. No branch was pushed or deployed.
 
 At `e2d2f466b6`, a cold review of the 19 language pairs found matching
 page hierarchies and table layouts. The baseline had no Spanish publications
 to test. On the first such entries the publisher missed links beginning
 with `../../web/` and `../../print/`, so ownership and filtering both
 failed. The corrected recognizer, full treatment identities and prefixed
-shelf checks cover these cases. The reader data and the document catalog
-also need the language record in their reproducible inputs.
+shelf checks cover these cases. The reader and document catalog builds
+now both track the language table among their inputs.
 
 Separate findings for the existing site remain open. The saved-position
 helper in `src/web/browser/shared/catalogue-navigation.js` recognizes
@@ -88,7 +87,57 @@ canonical shelf per output. Each Spanish `web-edition.toml` records
 the inspection at 390 and 1280 CSS pixels and the Markdown hash.
 The 30 readers resolved all 1,384 internal fragment links at both
 widths. The two revised handbooks were checked again in 268c37b640.
-The independent review of the assembled Pages artifact remains open.
+The `Generar PDF` action on every Spanish reader also produced a PDF
+in Chromium using the local site's WebAssembly compiler. All 30 page
+counts and extracted texts matched the command-line print builds after
+whitespace normalization. The popover after the Spanish action uses
+English for progress, cancellation and saving.
+
+The local site at 5b83d23e44 passed the source gates. The deployment
+checks covered 341 documents, 487 declared outputs and 13 source
+families. `make check-sources` and the independent corpus replay passed.
+The browser products reproduced all 30 reviewed texts in two clean
+builds. The release inventory contains 32,210 site inputs after 517
+additions and 22 updated hashes. The standing authorization is unchanged.
+The Pages artifact had 6,962 files and measured 615.32 MB uncompressed.
+The compressed archive (448.38 MB) and largest native TeX download
+(11.34 MB) exceeded warning thresholds but stayed below the respective
+500 MB and 20 MB limits.
+
+Local GitHub Pages artifact verification passed. The two sides of
+`pages-site` ran separately. `make check-deployment-sources` passed.
+After the rights and product checks, the first assembly stopped because
+the local print work directory was outside the repository. Restoring
+the default work directory let `tools/tpt public-alpha build
+--prepared-products --figure-runner host` assemble the site. Both
+`tools/tpt public-alpha verify --deployment-target github-pages` and
+the independent Pages artifact budget check passed. These results
+cover the local build. The hosted workflow and production deployment
+were outside this review.
+
+Chromium checked 49 English and Spanish page pairs at both widths.
+The 19 pairs of general pages matched in navigation, heading levels,
+table structure and page classes. The 30 pairs of publications passed
+the language, navigation, fragment and page-width checks. Twenty-nine
+English counterparts are web readers. The English sacramental quick
+reference opens its print page. The switches on all 485 publications
+and their print pages reached existing destinations. Each of the 425
+English editions without a Spanish counterpart had a planned marker
+and linked to a Spanish page. Switching languages twice returned to the
+original handbook, 1962 study, Year B study and sacramental treatise.
+
+Reopening the 1962 study with a saved vertical position of 800 pixels
+restored 800 from the English shelf and zero from the Spanish shelf.
+The four English link descriptions and the relative switch in `404.html`
+were also present in the assembled site. These findings are separate
+from the catalogue fixes required to publish Spanish entries.
+
+In the 204-test publishing and proper identity run, five tests gave
+nine errors including subtests. The same cases reproduced against
+the publisher and fixtures at e2d2f466b6, with identical hashes for
+the propers data. Eight lookups expect plain JSON files shipped as
+gzip. A temporary test root omits the pre-1955 Palm Sunday source.
+All three real calendars passed the split-payload validator.
 
 ## Claude U.S. Spanish First and Second Sundays of Advent, Year B, and the site language switch
 
