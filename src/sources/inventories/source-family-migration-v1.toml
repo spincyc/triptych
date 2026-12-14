@@ -2,13 +2,13 @@ migration_ledger_schema = 1
 record_type = "reviewed-source-family-migration-ledger"
 audited_on = "2026-12-14"
 inventory_path = "src/sources/inventories/publications-v1.toml"
-inventory_snapshot = "sha256:252ec1f65cf04744ee81bf51dd9221db616b5b324b3b0d27378c3cff3c8a8cbc"
+inventory_snapshot = "sha256:0f93709227145a2dec5b8df357e3cb1c636896481ef87f555e7ccdabea322b42"
 classification_review_path = "src/sources/inventories/classification-review-v1.toml"
-classification_snapshot = "sha256:1ba4fd92e44c4f17ac7697c93b8b2201a31bdda8c355e5153328af74d754d3cc"
-canonical_catalog_snapshot = "sha256:6a13f04c3d9d8d2d86f113069aae82b8aa159c1ea088e938ba3855911ba20462"
+classification_snapshot = "sha256:07fbac1eda99b84c839059cbb7de626f81ae86c86eecdfe50fa0353e06a43111"
+canonical_catalog_snapshot = "sha256:d9ef377e2a70877b2255c431b902078831754779aca19453ec0df6085ecfb032"
 coverage_granularity = "owner-record-family"
 atomic_citation_coverage = false
-snapshot = "sha256:204852ddf0fcdbea486268d79bf91d8f8f2b10bb55c8732c6773702bf15acf8a"
+snapshot = "sha256:942c54c1e3700bc9d114cb2b4bad71cfc5643bbdb3a0522c8d568eb4b115951c"
 families = []
 
 [[review_units]]
@@ -108,7 +108,7 @@ review_state = "pending"
 
 [[review_units]]
 owner_id = "articles/scripture/john-6-bread-from-heaven"
-surface_snapshot = "sha256:4914c7c571ade0ef8c291cb3a6de3314b4ef67a8a361e75b1fdc647697bdc113"
+surface_snapshot = "sha256:a3829f834d22e023ac4b9b7d0b83c99c52cd49e1ace91a753e937b6dc6d2c33e"
 review_state = "pending"
 
 [[review_units]]
@@ -133,7 +133,7 @@ review_state = "pending"
 
 [[review_units]]
 owner_id = "biographies/saint-paul"
-surface_snapshot = "sha256:7e43d787d05af1042759995c5952d009c3f6a47982d6f56095b4a4bba94fa342"
+surface_snapshot = "sha256:e41abf833e87e25afb2257d220eadc6f261e8de6c0582036df8998a1f4a9a465"
 review_state = "pending"
 
 [[review_units]]
@@ -163,7 +163,7 @@ review_state = "pending"
 
 [[review_units]]
 owner_id = "curriculums/ecclesiastical-latin/00-memory-workbook"
-surface_snapshot = "sha256:43e4e7126dc155bb6b272fa84e570a4737c7c5494ae9bf82afd6ec2f4c1f107e"
+surface_snapshot = "sha256:037b39d7d1c535e0836516fd0152c0d1fe5f65740c59c935439da989763803b0"
 review_state = "pending"
 
 [[review_units]]
@@ -173,12 +173,12 @@ review_state = "pending"
 
 [[review_units]]
 owner_id = "curriculums/ecclesiastical-latin/01-foundations/01-form-case-and-agreement"
-surface_snapshot = "sha256:35d9a26cd4a244c6483d6aa54453d9f0906d2fb612b1b7110d57946887031e71"
+surface_snapshot = "sha256:1f13ab5f3f1e83ad7be6c32873a99511773f730a78edac5ffcff86ec0a539859"
 review_state = "pending"
 
 [[review_units]]
 owner_id = "curriculums/ecclesiastical-latin/01-foundations/02-noun-systems"
-surface_snapshot = "sha256:f871e03eb78c2becc4fb92fd0a72f197c0e1c7d23214a31c45fdc37f627e5877"
+surface_snapshot = "sha256:9f1c127a6fc91187ab36c0537b9fe53130d85ed367017655296017f18ca3b55f"
 review_state = "pending"
 
 [[review_units]]
@@ -398,7 +398,7 @@ review_state = "pending"
 
 [[review_units]]
 owner_id = "history/traditional-priestly-institutes/03-icksp"
-surface_snapshot = "sha256:e58056e8f2c1daf555503d3a9c4974208a2862af57efaa6741620086b40d2c84"
+surface_snapshot = "sha256:38b7fddc885253b478429704ae0439d3c8d3fbbf37bd5b639ae7813f988e479a"
 review_state = "pending"
 
 [[review_units]]
@@ -433,7 +433,7 @@ review_state = "pending"
 
 [[review_units]]
 owner_id = "liturgy/roman-rite/1962/ordinary/00-ordinary-of-the-mass"
-surface_snapshot = "sha256:40cb2fe55c2704938a41e21d124237d606ee09ccd831e73a2481a47b5ee433b1"
+surface_snapshot = "sha256:164f7181ee6306f8ad7df7e9500875079854c1bf8662f91e1220ccd12de29a3d"
 review_state = "pending"
 
 [[review_units]]
@@ -478,7 +478,7 @@ review_state = "pending"
 
 [[review_units]]
 owner_id = "liturgy/roman-rite/1962/propers/temporal/44-fourth-after-pentecost"
-surface_snapshot = "sha256:8eca88dc62a0b51e374a37ff311721993c15a14816d92204099892d829ed6fb6"
+surface_snapshot = "sha256:5f6e25631e42c60e8d76a2021bdd60f13451e90e60a6cbeeadc66e7c436ca573"
 review_state = "pending"
 
 [[review_units]]
@@ -678,7 +678,7 @@ review_state = "pending"
 
 [[review_units]]
 owner_id = "liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/ordinary/00-order-of-mass"
-surface_snapshot = "sha256:6872d914e7ee18d30161b84ee2bf52659252eab8181e9067370f48a0d42096c4"
+surface_snapshot = "sha256:cc73712a8cd9f82a538c9b4d12cb9c3ba3e7197c9e904e2a7b4d3cb98e8af33b"
 review_state = "pending"
 
 [[review_units]]
@@ -848,7 +848,7 @@ review_state = "pending"
 
 [[review_units]]
 owner_id = "owner.curriculums.ecclesiastical-latin"
-surface_snapshot = "sha256:887666d51a5b6106b7606dacb6817d362f685f6fe5d8c080a95b1752b26bda30"
+surface_snapshot = "sha256:4378f454d1b5858dcd5a0e70b928d94220daafcdee9f97c1202e7722112418de"
 review_state = "pending"
 
 [[review_units]]
@@ -938,7 +938,7 @@ review_state = "pending"
 
 [[review_units]]
 owner_id = "theology/mariology/champion"
-surface_snapshot = "sha256:7053bea3f6cd5cfb3c78b6e1ff57d68692729b5c093f5bfdc0c8f4b5f395e657"
+surface_snapshot = "sha256:39614d47a81329fb9ccadd0681f63c4a87ff174d6556b0b687bbc1d91bfd6363"
 review_state = "pending"
 
 [[review_units]]
@@ -978,12 +978,12 @@ review_state = "pending"
 
 [[review_units]]
 owner_id = "theology/mariology/rosary"
-surface_snapshot = "sha256:717904de6a4fb5b6c0f0be0b3d379117551349552cdfc4e1560b49935817a434"
+surface_snapshot = "sha256:4c6599df1b5d62ea0f85f054f53f70e8330038024044d9012b5fa5e5244b9304"
 review_state = "pending"
 
 [[review_units]]
 owner_id = "theology/sacraments"
-surface_snapshot = "sha256:57f25b0cee945859357b1c090a19f2789308db9bd95f6f7ec02e3c168d8973d1"
+surface_snapshot = "sha256:72e69b0da1c32e73ba72f144fff6a5f0edf338510ae60f6f81f758efb5bbc1a1"
 review_state = "pending"
 
 [[review_units]]
