@@ -439,6 +439,8 @@ class SourceLibraryTests(unittest.TestCase):
             with patch.object(SOURCE_LIBRARY, "_load_source_records", side_effect=AssertionError("unexpected cache miss")):
                 warm = SOURCE_LIBRARY.load_library(self.root)
             self.assertEqual(cold, warm)
+            # Dictionary equality ignores the order used to break ties in the reader.
+            self.assertEqual(list(cold.records), list(warm.records))
             self.assertEqual(
                 SOURCE_LIBRARY.source_fingerprint(cold, PASSAGE_ID),
                 SOURCE_LIBRARY.source_fingerprint(warm, PASSAGE_ID),

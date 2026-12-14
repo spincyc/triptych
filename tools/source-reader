@@ -487,9 +487,10 @@ def corpus(library) -> list[dict]:
     from _proper_qualified_latin import cache_fingerprint
     import _reviewed_permissions
     qualified_key = cache_fingerprint(library.root) + _reviewed_permissions.fingerprint(library.root)
+    code = code_fingerprint(__file__, ROOT / "tools" / "source-library")
     return cached_json(
         ROOT / "build" / "source-reader-corpus",
-        f"{fingerprint}-{code_fingerprint(__file__)}-{qualified_key}",
+        f"{fingerprint}-{code}-{qualified_key}",
         lambda: _corpus(library),
     )
 

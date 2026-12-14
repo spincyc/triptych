@@ -3641,8 +3641,10 @@ def _library_from_json(held: dict[str, Any], *, consume: bool = False) -> Librar
     raw_records = held["records"]
     records: dict[str, Record] = {}
     if consume:
-        while raw_records:
-            record_id, row = raw_records.popitem()
+        # Release each row as we rebuild it, preserving manifest order for
+        # passages with the same locus. popitem() would reverse that order.
+        for record_id in tuple(raw_records):
+            row = raw_records.pop(record_id)
             records[record_id] = Record(
                 path=Path(row["path"]),
                 record_type=sys.intern(row["record_type"]),
